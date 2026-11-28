@@ -4,10 +4,10 @@
     "bloco_id": 7,
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
+    "contextualizada": true,
     "habilidade_saeb": "D25",
     "ativa": true,
-    "enunciado": "Qual é o resultado da soma <span class=\"frac\"><span>2</span><span>7</span></span> + <span class=\"frac\"><span>3</span><span>7</span></span>?",
+    "enunciado": "Maria bebeu <span class=\"frac\"><span>2</span><span>7</span></span> de uma garrafa de suco pela manhã e <span class=\"frac\"><span>3</span><span>7</span></span> da mesma garrafa à tarde. Que fração da garrafa ela bebeu ao todo?",
     "alternativas": [
       "<span class=\"frac\"><span>5</span><span>14</span></span>",
       "<span class=\"frac\"><span>6</span><span>7</span></span>",
@@ -15,7 +15,7 @@
       "<span class=\"frac\"><span>6</span><span>49</span></span>"
     ],
     "correta": "C",
-    "explicacao_acerto": "Correto! Denominadores iguais: repetimos o 7 e somamos 2 + 3 = 5, resultando em <span class=\"frac\"><span>5</span><span>7</span></span>.",
+    "explicacao_acerto": "Correto! As duas partes são de sétimos: repetimos o 7 e somamos 2 + 3 = 5, resultando em <span class=\"frac\"><span>5</span><span>7</span></span> da garrafa.",
     "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>7</span></span>. Quando os denominadores são iguais, não somamos os números de baixo: mantemos o 7."
   },
   {
@@ -99,10 +99,10 @@
     "bloco_id": 7,
     "tipo": "multipla_escolha",
     "dificuldade": "media",
-    "contextualizada": false,
+    "contextualizada": true,
     "habilidade_saeb": "D25",
     "ativa": true,
-    "enunciado": "Calcule a soma <span class=\"frac\"><span>1</span><span>2</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "enunciado": "Em uma receita, Paulo usou <span class=\"frac\"><span>1</span><span>2</span></span> de xícara de leite e <span class=\"frac\"><span>1</span><span>4</span></span> de xícara de água. Que fração de xícara de líquido ele usou ao todo?",
     "alternativas": [
       "<span class=\"frac\"><span>2</span><span>6</span></span>",
       "<span class=\"frac\"><span>1</span><span>6</span></span>",
@@ -110,8 +110,8 @@
       "<span class=\"frac\"><span>3</span><span>4</span></span>"
     ],
     "correta": "D",
-    "explicacao_acerto": "Correto! Como <span class=\"frac\"><span>1</span><span>2</span></span> = <span class=\"frac\"><span>2</span><span>4</span></span>, fazemos <span class=\"frac\"><span>2</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>.",
-    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. Não some 1+1 e 2+4! Troque <span class=\"frac\"><span>1</span><span>2</span></span> pela equivalente <span class=\"frac\"><span>2</span><span>4</span></span> e some <span class=\"frac\"><span>2</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>."
+    "explicacao_acerto": "Correto! Como <span class=\"frac\"><span>1</span><span>2</span></span> = <span class=\"frac\"><span>2</span><span>4</span></span>, fazemos <span class=\"frac\"><span>2</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span> de xícara.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. Não some 1 + 1 e 2 + 4! Troque <span class=\"frac\"><span>1</span><span>2</span></span> pela equivalente <span class=\"frac\"><span>2</span><span>4</span></span> e some <span class=\"frac\"><span>2</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>."
   },
   {
     "id": "b07_q07",
@@ -327,10 +327,10 @@
     "bloco_id": 8,
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
+    "contextualizada": true,
     "habilidade_saeb": "D25",
     "ativa": true,
-    "enunciado": "Calcule 3 × (<span class=\"frac\"><span>2</span><span>7</span></span>).",
+    "enunciado": "Cada pedaço de fita mede <span class=\"frac\"><span>2</span><span>7</span></span> de metro. Quantos metros de fita há em 3 pedaços iguais a esse?",
     "alternativas": [
       "<span class=\"frac\"><span>6</span><span>21</span></span>",
       "<span class=\"frac\"><span>5</span><span>7</span></span>",
@@ -338,7 +338,7 @@
       "<span class=\"frac\"><span>6</span><span>7</span></span>"
     ],
     "correta": "D",
-    "explicacao_acerto": "Correto! Multiplicamos o inteiro apenas pelo numerador: <span class=\"frac\"><span>3 × 2</span><span>7</span></span> = <span class=\"frac\"><span>6</span><span>7</span></span>.",
+    "explicacao_acerto": "Correto! Multiplicamos o inteiro apenas pelo numerador: 3 × <span class=\"frac\"><span>2</span><span>7</span></span> = <span class=\"frac\"><span>6</span><span>7</span></span> de metro.",
     "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>6</span><span>7</span></span>. Como 3 = <span class=\"frac\"><span>3</span><span>1</span></span>, multiplicamos 3 × 2 = 6 e mantemos o denominador 7."
   },
   {
@@ -485,7 +485,7 @@
     "enunciado": "Calcule (<span class=\"frac\"><span>5</span><span>6</span></span>) ÷ 5.",
     "alternativas": [
       "<span class=\"frac\"><span>25</span><span>6</span></span>",
-      "<span class=\"frac\"><span>5</span><span>30</span></span>",
+      "<span class=\"frac\"><span>1</span><span>30</span></span>",
       "1",
       "<span class=\"frac\"><span>1</span><span>6</span></span>"
     ],
@@ -669,10 +669,10 @@
     "bloco_id": 9,
     "tipo": "multipla_escolha",
     "dificuldade": "media",
-    "contextualizada": false,
+    "contextualizada": true,
     "habilidade_saeb": "D25",
     "ativa": true,
-    "enunciado": "Calcule 10 − 3,65.",
+    "enunciado": "Pedro tinha R$ 10,00 e comprou um lanche de R$ 3,65. Quantos reais sobraram?",
     "alternativas": [
       "7,35",
       "7,65",
@@ -680,8 +680,8 @@
       "6,45"
     ],
     "correta": "C",
-    "explicacao_acerto": "Correto! Escrevendo 10,00 − 3,65, encontramos 6,35.",
-    "explicacao_erro": "A resposta certa é 6,35. Transforme 10 em 10,00 antes de subtrair 3,65."
+    "explicacao_acerto": "Correto! Escrevendo 10,00 − 3,65, encontramos R$ 6,35.",
+    "explicacao_erro": "A resposta certa é 6,35. Transforme 10 em 10,00 antes de subtrair 3,65, alinhando as vírgulas."
   },
   {
     "id": "b09_q07",

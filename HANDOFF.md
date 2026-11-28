@@ -7,12 +7,12 @@ aqui está só o que foi feito, as decisões tomadas e o que falta.
 
 | Parte | Situação |
 | :--- | :--- |
-| `app-matematica-9ano/` (PWA do aluno) | **Funciona.** Teste no navegador (Chromium, 390 px) sem erros: cadastro, missão de 5 questões, retomada após recarregar, resultado, lição, service worker. Também testados (`tests/e2e-aluno.mjs`, 15 verificações, todas passando): desafio diário, exportação (download, Copiar JSON, `export_log`), freeze/streak e avanço de bloco por tempo, simulando datas. |
+| `app-matematica-9ano/` (PWA do aluno) | **Funciona.** Teste no navegador (Chromium, 390 px) sem erros: cadastro, missão de 5 questões, retomada após recarregar, resultado, lição, service worker. Também testados (`tests/e2e-aluno.mjs`, 19 verificações, todas passando): desafio diário, exportação (download, Copiar JSON, `export_log`), freeze/streak e avanço de bloco por tempo, simulando datas. |
 | Conteúdo (`content_version` 1.1.1) | **Completo: 10 lições + 150 questões** em 3 lotes (`lote1` blocos 1–3, `lote2` blocos 4–6, `lote3` blocos 7–10). Escritos por outra IA; contas conferidas uma a uma. Alternativas reembaralhadas: a letra com 3 (em vez de 4) gira entre os blocos, então o total das 150 questões fica A 38, B 38, C 37, D 37. Frações convertidas de "5/8" para `<span class="frac">`. |
 | `materiais/avaliacao-diagnostica.md` | Avaliação diagnóstica Pré (Versão A) e Pós (Versão B), 20 questões SAEB, com gabarito. Gabarito conferido e redistribuído (5 A, 5 B, 5 C e 5 D em cada versão; "Todos/Todas..." fica sempre em D). É material de papel, o app não usa. |
 | Ícones PNG do PWA | Gerados a partir de `icons/icone.svg`. |
-| `painel-professor-9ano/` | **Partes 3.1 a 3.6 prontas e testadas:** casca com 4 abas, validador em 4 níveis com avisos leves, importação em lote com desfazer, aba Painel (4 cards, busca, filtros, tabela com mini-mapa de blocos e detecção de risco) e modal de detalhe do aluno (clique no nome), aba Exportar com relatório CSV e PDF. Falta: configurações/backup (3.7). A aba Configurações ainda mostra só um aviso. |
-| Testes automatizados | `app-matematica-9ano/tests/e2e-aluno.mjs` (Playwright, ponta a ponta). Unitários (`tests/motor-*.test.mjs`, `node --test`, 52 testes passando): streak, gamification, adaptive e session-builder. Falta cobrir `session-runner`, `cadastro` e `resumos` (usam o repositório/Dexie). |
+| `painel-professor-9ano/` | **Partes 3.1 a 3.7 prontas e testadas:** casca com 4 abas, validador em 4 níveis com avisos leves, importação em lote com desfazer, aba Painel (4 cards, busca, filtros, tabela com mini-mapa de blocos e detecção de risco) e modal de detalhe do aluno (clique no nome), aba Exportar com relatório CSV e PDF, aba Configurações (código e nome da turma, metas, limites de risco, backup, restauração e apagar dados). **Painel completo.** |
+| Testes automatizados | `app-matematica-9ano/tests/e2e-aluno.mjs` (Playwright, ponta a ponta). Unitários (`tests/motor-*.test.mjs`, `node --test`, 52 testes passando): streak, gamification, adaptive e session-builder. `tests/motor-cadastro.test.mjs` cobre as partes puras de `cadastro` (com Dexie falso). Falta `session-runner` e `resumos` (usam o repositório/Dexie; só o e2e cobre). |
 
 ## Motores (ferramentas/)
 
@@ -113,7 +113,7 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
 
 ## Próximos passos (em ordem)
 
-1. ~~Testar o restante do app do aluno~~ (feito: `tests/e2e-aluno.mjs`). Não coberto: avanço de bloco por 20 questões e 80%, modo reforço/dominado.
+1. ~~Testar o restante do app do aluno~~ (feito: `tests/e2e-aluno.mjs`). Avanço por 20 questões e 80% e modos reforço/dominado agora cobertos no e2e (`tests/e2e-aluno.mjs`).
 2. ~~Testes unitários dos módulos puros de `js/motor/`~~ (feito: `tests/motor-*.test.mjs`).
 3. Painel do professor (`painel-professor-9ano/`), seção 5.2 e Prompt 2. Dividido em partes (o painel precisa ler o snapshot de `js/export/snapshot.js`):
    - ~~3.1 Casca~~ (feito).
@@ -122,8 +122,13 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
    - ~~3.4 Aba Painel: `metrics.js`, `risk-detector.js`, `tab-painel.js`~~ (feito).
    - ~~3.5 Detalhe do aluno: `detalhe-aluno.js`, `modal-aluno.js`, estilos em `css/componentes.css`~~ (feito).
    - ~~3.6 Relatórios: `dados-relatorio.js`, `csv-exporter.js`, `pdf-exporter.js`, `tab-exportar.js`~~ (feito).
-   - 3.7 Configurações: `backup.js`, `tab-config.js`.
-4. QA da seção 7.1 (modo avião, Android de entrada).
+   - ~~3.7 Configurações: `backup.js`, `tab-config.js`~~ (feito).
+4. QA da seção 7.1 (modo avião, Android de entrada): roteiro pronto em `materiais/roteiro-qa.md`; falta executar nos 2 aparelhos físicos (só o professor). Já simulado: `tests/e2e-offline.mjs` (modo avião, tela de Android pequeno, CPU 4x mais lenta, cadastro, sessão, recarregar, trilha e perfil) passa.
+   - Motor de cálculo pronto (`ferramentas/conferir-calculo.mjs`): 47 questões resolvidas pelo resolvedor automático, 97 por conta escrita em `ferramentas/calculo/solucoes.mjs`, 6 por leitura (texto/contagem). Gabarito conferido em todas as 150. Achado b08_q11 (B = 5/30 valia o mesmo que D = 1/6) corrigido: B agora é 1/30 (`content_version` 1.1.2).
+   - Motor de teoria pronto (`ferramentas/conferir-teoria.mjs`). Desvios do padrão ainda abertos, para o professor decidir: (a) ~~parágrafos com mais de 40 palavras~~ (feito: blocos 1 e 2 reescritos, `content_version` 1.1.3); (b) faltam questões contextualizadas: bloco 4 (6 de 7 a 8), bloco 5 (6 de 7 a 8), bloco 7 (7 de 9), bloco 8 (8 de 9), bloco 9 (8 de 9); (c) exemplo 3 do bloco 5 é conta pura, não problema contextualizado. **(b) e (c) aplicados** a partir de `materiais/propostas-contextualizadas.md`, aprovadas pelo professor (`content_version` 1.2.0). Os 3 motores (cálculo, teoria, testes) passam sem avisos.
+   - Revisão pedagógica do conteúdo: ficha pronta em `materiais/revisao-conteudo.md` (gerada por `ferramentas/exportar-revisao.mjs`); falta o professor revisar e passar as correções.
+5. Publicação: workflow `.github/workflows/publicar.yml` pronto (app na raiz do site e painel em `/painel/`, GitHub Pages), testado em subpasta e offline. Falta o professor ativar Pages (Source: GitHub Actions) e levar a branch para a `main`; passo a passo em `materiais/publicacao.md`.
+6. Ainda sem teste unitário: `session-runner`/`resumos` (unitários; dependem do Dexie, hoje cobertos só pelo e2e).
 
 ## Decisões do painel
 
@@ -136,6 +141,7 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
 - Atenção: o critério de streak sozinho marca muitos alunos (17 de 24 nos dados de teste). Se o professor achar alarmista, ajustar `meta_streak` em Configurações (parte 3.7) ou mudar a regra.
 - **Detalhe do aluno (3.5):** abre ao clicar no nome na tabela (`<dialog>`; fecha com Esc, botão Fechar ou clique fora). Mostra situação e motivos de risco, faixa de uso (alta/média/baixa adesão), XP, nível, moedas, streak, recorde, bloco atual, sessões, acerto no período (segue o filtro da tabela), tempo médio por questão, exportações, domínio dos 10 blocos em barras, 10 últimas sessões e os 12 badges. Cálculo em `js/analytics/detalhe-aluno.js` (testes em `tests/detalhe-aluno.test.mjs`). A faixa de uso ainda não tem coluna na tabela; só aparece no detalhe.
 - **Relatórios (3.6):** 13 colunas (código, nome, situação, motivos, faixa de uso, sessões por semana, streak, XP, nível, acerto no período, bloco atual, última exportação, dias sem exportar). Filtros: período (início, 30 dias, personalizado) e situação (todos, atenção e em risco, só atenção, só em dia). CSV com BOM, separador `;` e proteção contra fórmula do Excel (texto iniciado por `=`, `+`, `-`, `@` ganha apóstrofo). PDF A4 paisagem, jsPDF carregado só ao clicar (`vendor/`), célula Situação colorida. Arquivos `relatorio_{turma}_{AAAA-MM-DD}.csv|pdf`. Testes: `tests/relatorios.test.mjs` e e2e.
+- **Configurações (3.7):** salva código/nome da turma e 4 números (meta de sessões, meta de streak, acerto mínimo, dias sem exportar), todos inteiros com faixa validada. Backup é um JSON com todas as tabelas (`tipo` e `backup_version` 1); restaurar substitui tudo de uma vez (confirmação, depois recarrega a página). "Apagar dados dos alunos" limpa alunos, respostas e histórico de importação, mas mantém a configuração; pede confirmação. Trocar o código da turma não reabre arquivos já importados, só vale para as próximas importações. Testes no `tests/e2e-painel.mjs`.
 - O painel não tem PWA nem service worker. Para testar: `cd painel-professor-9ano && python3 -m http.server 8081`.
 
 ## Observações sobre o conteúdo
@@ -146,7 +152,7 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
 
 ## Ideias futuras
 
-- **RA (Registro do Aluno):** desligado por enquanto, por decisão do professor. Hoje o app não pede o RA no cadastro; ele cria sozinho um código aleatório de 6 caracteres (ex.: `K7Q2M9`, sem I, L, O, 0, 1), guardado em `perfil.ra`, que identifica o aluno no painel (aparece como "Código"). O contrato de dados (schema 1.0) não mudou: o campo `perfil.ra` continua existindo. Para religar: `EXIGIR_RA = true` em `app-matematica-9ano/js/motor/cadastro.js`, devolver o campo no `js/ui/onboarding.js` (label, input, erro e `ra: form.ra.value`), voltar o texto "nome, RA e acertos" do aviso e a linha do perfil, e trocar "Código" por "RA" nas telas do painel. Alunos já cadastrados com RA continuam funcionando (o valor antigo vira o código). Atenção: o termo LGPD da especificação (seção 7.2) cita o RA; ajustar o texto impresso enquanto estiver desligado.
+- **RA (Registro do Aluno):** desligado por enquanto, por decisão do professor. Hoje o app não pede o RA no cadastro; ele cria sozinho um código aleatório de 6 caracteres (ex.: `K7Q2M9`, sem I, L, O, 0, 1), guardado em `perfil.ra`, que identifica o aluno no painel (aparece como "Código"). O contrato de dados (schema 1.0) não mudou: o campo `perfil.ra` continua existindo. Para religar: `EXIGIR_RA = true` em `app-matematica-9ano/js/motor/cadastro.js`, devolver o campo no `js/ui/onboarding.js` (label, input, erro e `ra: form.ra.value`), voltar o texto "nome, RA e acertos" do aviso e a linha do perfil, e trocar "Código" por "RA" nas telas do painel. Alunos já cadastrados com RA continuam funcionando (o valor antigo vira o código). O termo LGPD impresso já foi ajustado para o app sem RA: `materiais/termo-lgpd.md`.
 
 - **Código da turma:** desligado por decisão do professor (segue o mesmo molde do RA). O cadastro pede só nome e aceite do aviso; a turma é a do conteúdo (`meta.turma_codigo`, 9A-2026). Para religar: `EXIGIR_CODIGO_TURMA = true` em `app-matematica-9ano/js/motor/cadastro.js` e devolver o campo `codigo` em `js/ui/onboarding.js`. O validador do painel (nível 4) continua exigindo a turma igual à configurada, e o snapshot continua trazendo `turma_codigo`.
 

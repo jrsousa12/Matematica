@@ -23,7 +23,7 @@ Origem: `.claude/skills/protocolo-token/` (comando `/protocolo-token`). Resumo d
 - **Público:** o dono é professor e não programa; explicar em português simples.
 - **Idioma:** sempre PT-BR, inclusive resumos, avisos e mensagens de commit.
 - **Limite de arquivo:** nenhum arquivo de código acima de 300 linhas (ideal abaixo de 200). Ao ler um acima do limite, propor plano de modularização antes de editar. Nunca editar arquivo acima do limite sem perguntar.
-- **Exceções toleradas:** nenhuma decidida. `app-matematica-9ano/css/componentes.css` tem 304 linhas (aguarda decisão do dono).
+- **Exceções toleradas:** nenhuma. `componentes.css` foi dividido (agora `componentes.css` 195 linhas + `telas.css` 110).
 - **Edição e leitura:** editar só o trecho, sem reescrever o arquivo. Ler só o necessário, com `grep` e intervalos de linhas. Arquivos de dados (`js/data/*.json`) nunca inteiros: localizar com `grep` e ler o trecho.
 - **Plano antes do código** em tarefas complexas, validado com o dono.
 - **Comandos silenciosos:** usar `-q` ou filtrar a saída (`| tail -2`, `| grep -E "(FAIL|PASS|Error)"`). Nunca despejar logs inteiros.
@@ -41,6 +41,10 @@ Origem: `.claude/skills/protocolo-token/` (comando `/protocolo-token`). Resumo d
 - Painel do professor: servir com `cd painel-professor-9ano && python3 -m http.server 8081`; testes unitários com `cd painel-professor-9ano && node --test 2>&1 | grep -E "^# (pass|fail)"`; ponta a ponta com `node tests/e2e-painel.mjs` (sobe o próprio servidor e usa os snapshots de teste).
 - Verificação rápida (motor): `node ferramentas/verificar.mjs` (na raiz). Confere a regra dos 300 linhas, a lista `ARQUIVOS` do `sw.js` e roda os testes unitários. Imprime só OK/AVISO/FALHA. Rodar antes de cada commit.
 - Snapshots de teste para o painel (motor): `node ferramentas/gerar-snapshots.mjs [--hoje AAAA-MM-DD] [--semente N]`. Gera 24 alunos fictícios (faixas alta, média, baixa, risco de acerto e sem exportar), 1 exportação antiga repetida e 9 arquivos com defeito em `problemas/`. Usa as regras reais do motor do app. A saída vai para `ferramentas/saida/snapshots/` (fora do git).
+- Teste de modo avião (Android pequeno, CPU lenta): com o servidor ativo, `cd app-matematica-9ano && node tests/e2e-offline.mjs`.
+- Ficha de revisão do conteúdo (motor): `node ferramentas/exportar-revisao.mjs` gera `materiais/revisao-conteudo.md` (lições e questões legíveis, com caixas para o professor). Rodar de novo se o conteúdo mudar.
+- Motor de cálculo (motor): `node ferramentas/conferir-calculo.mjs [--detalhe]` confere o gabarito das 150 questões com contas exatas (frações, decimais, %). Contas escritas à mão em `ferramentas/calculo/solucoes.mjs` (`SOLUCOES` e `LIDAS`); ao criar ou mudar questão, adicionar a conta. Testes: `node --test ferramentas/calculo/`. O `verificar.mjs` já roda tudo (divergência vira AVISO).
+- Motor de teoria (motor): `node ferramentas/conferir-teoria.mjs` confere o padrão da seção 2.2 (3 a 4 parágrafos de até 40 palavras, 3 exemplos com passos e resposta, 15 questões por bloco, 5/6/4 por dificuldade, proporção de contextualizadas, SAEB, explicações, sem emoji nem imagem). O `verificar.mjs` roda (desvio vira AVISO).
 - Lint e build: não há (arquivos estáticos).
 - Arquivos gerados automaticamente: `ferramentas/saida/` (snapshots de teste; não editar nem versionar).
 - Próximas tarefas: ver `HANDOFF.md`.
