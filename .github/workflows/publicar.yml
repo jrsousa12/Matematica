@@ -1,4 +1,5 @@
-# Publica o app do aluno (raiz do site) e o painel do professor (/painel/) no GitHub Pages.
+# Publica a pagina inicial, o app do aluno (/app-matematica-9ano/) e o painel (/painel-professor-9ano/)
+# no GitHub Pages, com os mesmos enderecos de sempre (quem ja instalou o app nao perde nada).
 # Roda a cada atualização da branch principal e pode ser disparado a mão (aba Actions).
 name: Publicar no GitHub Pages
 
@@ -27,10 +28,9 @@ jobs:
       - name: Montar o site
         run: |
           mkdir _site
-          cp -r app-matematica-9ano/. _site/
-          mkdir _site/painel
-          cp -r painel-professor-9ano/. _site/painel/
-          rm -rf _site/tests _site/painel/tests
+          cp index.html _site/
+          cp -r app-matematica-9ano painel-professor-9ano _site/
+          rm -rf _site/app-matematica-9ano/tests _site/painel-professor-9ano/tests
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
