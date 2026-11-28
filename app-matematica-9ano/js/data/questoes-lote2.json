@@ -42,10 +42,10 @@
     "bloco_id": 4,
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
+    "contextualizada": true,
     "habilidade_saeb": "D20",
     "ativa": true,
-    "enunciado": "Qual é o resultado de (−32) ÷ 4?",
+    "enunciado": "Um mergulhador está a −32 metros de profundidade. Ele chegou até ali descendo em 4 etapas iguais. Qual foi a variação de profundidade em cada etapa, em metros?",
     "alternativas": [
       "−8",
       "8",
@@ -53,8 +53,8 @@
       "−4"
     ],
     "correta": "A",
-    "explicacao_acerto": "Correto! 32 ÷ 4 = 8; como os sinais são diferentes, o quociente é −8.",
-    "explicacao_erro": "A resposta certa é −8. Na divisão com sinais diferentes (− e +), o resultado é negativo: −8."
+    "explicacao_acerto": "Correto! 32 ÷ 4 = 8; como os sinais são diferentes, cada etapa vale −8 metros.",
+    "explicacao_erro": "A resposta certa é −8. Descer é variação negativa, e dividir um número negativo por um positivo dá resultado negativo: −8."
   },
   {
     "id": "b04_q04",
@@ -308,10 +308,10 @@
     "bloco_id": 5,
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
+    "contextualizada": true,
     "habilidade_saeb": "D19",
     "ativa": true,
-    "enunciado": "Calcule o resultado de (4 + 3) × 5.",
+    "enunciado": "Em um cinema, 4 adultos e 3 crianças pagaram ingressos de mesmo preço, R$ 5 cada. Quantos reais foram pagos ao todo?",
     "alternativas": [
       "19",
       "23",
@@ -319,8 +319,8 @@
       "12"
     ],
     "correta": "C",
-    "explicacao_acerto": "Correto! Os parênteses vêm primeiro: 4 + 3 = 7, e 7 × 5 = 35.",
-    "explicacao_erro": "A resposta certa é 35. Como há parênteses em (4 + 3), resolvemos a soma primeiro (7) e multiplicamos por 5."
+    "explicacao_acerto": "Correto! Todos pagaram o mesmo valor. Primeiro contamos as pessoas: 4 + 3 = 7, e 7 × 5 = 35 reais.",
+    "explicacao_erro": "A resposta certa é 35. Os 5 reais valem para cada pessoa, então primeiro somamos as pessoas (4 + 3 = 7) e depois multiplicamos por 5."
   },
   {
     "id": "b05_q03",

@@ -609,13 +609,13 @@ Obs.: ____________________
     - Erro: A resposta certa é 35. Sinais iguais na multiplicação dão positivo: (−5) × (−7) = +35.
     - Obs.: ____________________
 
-- [ ] **b04_q03** (fácil) Qual é o resultado de (−32) ÷ 4?
+- [ ] **b04_q03** (fácil, contextualizada) Um mergulhador está a −32 metros de profundidade. Ele chegou até ali descendo em 4 etapas iguais. Qual foi a variação de profundidade em cada etapa, em metros?
     - A) −8  **(correta)**
     - B) 8
     - C) −28
     - D) −4
-    - Acerto: Correto! 32 ÷ 4 = 8; como os sinais são diferentes, o quociente é −8.
-    - Erro: A resposta certa é −8. Na divisão com sinais diferentes (− e +), o resultado é negativo: −8.
+    - Acerto: Correto! 32 ÷ 4 = 8; como os sinais são diferentes, cada etapa vale −8 metros.
+    - Erro: A resposta certa é −8. Descer é variação negativa, e dividir um número negativo por um positivo dá resultado negativo: −8.
     - Obs.: ____________________
 
 - [ ] **b04_q04** (fácil, contextualizada) Em um jogo de perguntas, cada resposta errada vale −5 pontos. Se Rafael errou 6 perguntas, quantos pontos ele fez nesses erros?
@@ -759,14 +759,14 @@ Calcule (15 − 7) × 3 − 10 ÷ 2.
 
 
 
-**Exemplo 3 — Expressão com inteiros (SAEB)**
+**Exemplo 3 — Problema contextualizado (SAEB)**
 
-Calcule (−4) × 5 + (−18) ÷ (−3).
+Em um jogo, cada resposta errada vale −4 pontos. Rafael errou 5 respostas. Depois, uma penalidade de −18 pontos foi dividida igualmente entre 3 jogadores. Qual é a pontuação de Rafael, somando seus erros e a parte dele na penalidade?
 
-- Passo 1: Calculamos a multiplicação: (−4) × 5 = −20.
-- Passo 2: Calculamos a divisão: (−18) ÷ (−3) = +6.
-- Passo 3: Somamos os resultados: −20 + 6 = −14.
-- Resposta: −14.
+- Passo 1: Multiplicação dos erros: 5 × (−4) = −20.
+- Passo 2: Divisão da penalidade: (−18) ÷ 3 = −6.
+- Passo 3: Somamos os dois resultados: −20 + (−6) = −26.
+- Resposta: −26 pontos.
 
 
 
@@ -783,13 +783,13 @@ Obs.: ____________________
     - Erro: A resposta certa é 19. Nunca some antes de multiplicar: faça primeiro 3 × 5 = 15 e depois 4 + 15 = 19.
     - Obs.: ____________________
 
-- [ ] **b05_q02** (fácil) Calcule o resultado de (4 + 3) × 5.
+- [ ] **b05_q02** (fácil, contextualizada) Em um cinema, 4 adultos e 3 crianças pagaram ingressos de mesmo preço, R$ 5 cada. Quantos reais foram pagos ao todo?
     - A) 19
     - B) 23
     - C) 35  **(correta)**
     - D) 12
-    - Acerto: Correto! Os parênteses vêm primeiro: 4 + 3 = 7, e 7 × 5 = 35.
-    - Erro: A resposta certa é 35. Como há parênteses em (4 + 3), resolvemos a soma primeiro (7) e multiplicamos por 5.
+    - Acerto: Correto! Todos pagaram o mesmo valor. Primeiro contamos as pessoas: 4 + 3 = 7, e 7 × 5 = 35 reais.
+    - Erro: A resposta certa é 35. Os 5 reais valem para cada pessoa, então primeiro somamos as pessoas (4 + 3 = 7) e depois multiplicamos por 5.
     - Obs.: ____________________
 
 - [ ] **b05_q03** (fácil) Qual é o resultado de 18 − 12 ÷ 3?
@@ -1135,12 +1135,12 @@ Obs.: ____________________
 
 ### Questões
 
-- [ ] **b07_q01** (fácil) Qual é o resultado da soma (2/7) + (3/7)?
+- [ ] **b07_q01** (fácil, contextualizada) Maria bebeu (2/7) de uma garrafa de suco pela manhã e (3/7) da mesma garrafa à tarde. Que fração da garrafa ela bebeu ao todo?
     - A) (5/14)
     - B) (6/7)
     - C) (5/7)  **(correta)**
     - D) (6/49)
-    - Acerto: Correto! Denominadores iguais: repetimos o 7 e somamos 2 + 3 = 5, resultando em (5/7).
+    - Acerto: Correto! As duas partes são de sétimos: repetimos o 7 e somamos 2 + 3 = 5, resultando em (5/7) da garrafa.
     - Erro: A resposta certa é (5/7). Quando os denominadores são iguais, não somamos os números de baixo: mantemos o 7.
     - Obs.: ____________________
 
@@ -1180,13 +1180,13 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/2). Subtraindo (5/6) − (2/6) temos (3/6), e dividindo cima e baixo por 3 chegamos a (1/2).
     - Obs.: ____________________
 
-- [ ] **b07_q06** (média) Calcule a soma (1/2) + (1/4).
+- [ ] **b07_q06** (média, contextualizada) Em uma receita, Paulo usou (1/2) de xícara de leite e (1/4) de xícara de água. Que fração de xícara de líquido ele usou ao todo?
     - A) (2/6)
     - B) (1/6)
     - C) (2/4)
     - D) (3/4)  **(correta)**
-    - Acerto: Correto! Como (1/2) = (2/4), fazemos (2/4) + (1/4) = (3/4).
-    - Erro: A resposta certa é (3/4). Não some 1+1 e 2+4! Troque (1/2) pela equivalente (2/4) e some (2/4) + (1/4) = (3/4).
+    - Acerto: Correto! Como (1/2) = (2/4), fazemos (2/4) + (1/4) = (3/4) de xícara.
+    - Erro: A resposta certa é (3/4). Não some 1 + 1 e 2 + 4! Troque (1/2) pela equivalente (2/4) e some (2/4) + (1/4) = (3/4).
     - Obs.: ____________________
 
 - [ ] **b07_q07** (média) Qual é o resultado de (3/4) − (1/2)?
@@ -1333,12 +1333,12 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 5. Calcular (1/4) de 20 é o mesmo que dividir 20 em 4 partes iguais (20 ÷ 4 = 5).
     - Obs.: ____________________
 
-- [ ] **b08_q03** (fácil) Calcule 3 × ((2/7)).
+- [ ] **b08_q03** (fácil, contextualizada) Cada pedaço de fita mede (2/7) de metro. Quantos metros de fita há em 3 pedaços iguais a esse?
     - A) (6/21)
     - B) (5/7)
     - C) (2/21)
     - D) (6/7)  **(correta)**
-    - Acerto: Correto! Multiplicamos o inteiro apenas pelo numerador: (3 × 2/7) = (6/7).
+    - Acerto: Correto! Multiplicamos o inteiro apenas pelo numerador: 3 × (2/7) = (6/7) de metro.
     - Erro: A resposta certa é (6/7). Como 3 = (3/1), multiplicamos 3 × 2 = 6 e mantemos o denominador 7.
     - Obs.: ____________________
 
@@ -1540,13 +1540,13 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 6,60. De 13,40 para 14,00 faltam 0,60; de 14 para 20 faltam 6. Total: R$ 6,60.
     - Obs.: ____________________
 
-- [ ] **b09_q06** (média) Calcule 10 − 3,65.
+- [ ] **b09_q06** (média, contextualizada) Pedro tinha R$ 10,00 e comprou um lanche de R$ 3,65. Quantos reais sobraram?
     - A) 7,35
     - B) 7,65
     - C) 6,35  **(correta)**
     - D) 6,45
-    - Acerto: Correto! Escrevendo 10,00 − 3,65, encontramos 6,35.
-    - Erro: A resposta certa é 6,35. Transforme 10 em 10,00 antes de subtrair 3,65.
+    - Acerto: Correto! Escrevendo 10,00 − 3,65, encontramos R$ 6,35.
+    - Erro: A resposta certa é 6,35. Transforme 10 em 10,00 antes de subtrair 3,65, alinhando as vírgulas.
     - Obs.: ____________________
 
 - [ ] **b09_q07** (média) Qual é o produto 1,4 × 0,6?
