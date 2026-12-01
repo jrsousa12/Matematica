@@ -20,7 +20,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 - `verificar.mjs`: regra dos 300 linhas, `ARQUIVOS` do `sw.js` e testes unitários. Exceções de tamanho ficam na constante `EXCECOES`.
 - `gerar-snapshots.mjs` + `simulador.mjs`: alunos fictícios ("Aluno Teste NN", RA 900001 em diante) simulados com as regras reais do app; mesma semente, mesmos arquivos. Em `problemas/`: 9 arquivos com defeito (JSON quebrado, schema errado, turma diferente e 3 avisos leves).
 - `buscar.mjs`: buscador de linhas para não ler arquivos grandes inteiros (padrão, intervalo, `--id` de questão/bloco, `--resumo`). Uso em "Comandos úteis" do `CLAUDE.md`.
-- `conferir-calculo.mjs`, `conferir-teoria.mjs`, `conferir-diagnostica.mjs`, `conferir-versoes.mjs` e `conferir-estrutura.mjs`: conferidores de conteúdo (gabarito, padrão da seção 2.2, avaliação diagnóstica, versões/ficha em dia e formato das questões). O `verificar.mjs` roda os cinco.
+- `conferir-calculo.mjs`, `conferir-teoria.mjs`, `conferir-diagnostica.mjs`, `conferir-versoes.mjs` e `conferir-estrutura.mjs`: conferidores de conteúdo (gabarito, padrão da seção 2.2, avaliação diagnóstica, versões/ficha em dia e formato das questões). O `verificar.mjs` roda os cinco. `analisar-questoes.mjs`: acerto real por questão x dificuldade marcada, com as exportações dos alunos (uso depois que a turma usar o app).
 
 ## Próximos passos (só o que está aberto)
 
