@@ -156,6 +156,8 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
 
 - **Código da turma:** desligado por decisão do professor (segue o mesmo molde do RA). O cadastro pede só nome e aceite do aviso; a turma é a do conteúdo (`meta.turma_codigo`, 9A-2026). Para religar: `EXIGIR_CODIGO_TURMA = true` em `app-matematica-9ano/js/motor/cadastro.js` e devolver o campo `codigo` em `js/ui/onboarding.js`. O validador do painel (nível 4) continua exigindo a turma igual à configurada, e o snapshot continua trazendo `turma_codigo`.
 
+- **Fluxo com outra IA (adiado por decisão do professor, para economizar plano):** a cada etapa o Claude escreve um pedido de código completo (o que fazer, arquivos, regras do projeto, exemplos de entrada e saída, critério de pronto = `node ferramentas/verificar.mjs` passando); outra IA escreve o código; o professor cola no repositório e volta ao Claude só para revisar (`verificar.mjs`, testes e `git diff`). Plano: criar `materiais/modelo-pedido-codigo.md` e o primeiro pedido (coluna de faixa de uso no painel). Não iniciar sem o professor pedir.
+
 ## Git
 
 Branch de trabalho: `ccr-ab0b94ca-7p89bs`. Não há servidor nem build; qualquer hospedagem estática (ex.: GitHub Pages) serve.
