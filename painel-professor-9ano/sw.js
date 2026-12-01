@@ -1,0 +1,99 @@
+// Service worker do painel: deixa o painel instalavel e funcionando sem internet.
+// Bibliotecas (vendor/) e icones: cache primeiro. Pagina e codigo: rede primeiro (limite de 3 s), depois cache,
+// assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
+// Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
+
+const VERSAO = 'painel-v1.0.0';
+
+const ARQUIVOS = [
+  './',
+  'css/componentes.css',
+  'css/layout.css',
+  'css/tokens.css',
+  'icons/icone-192.png',
+  'icons/icone-512.png',
+  'icons/icone-maskable-512.png',
+  'icons/icone-maskable.svg',
+  'icons/icone.svg',
+  'index.html',
+  'js/analytics/detalhe-aluno.js',
+  'js/analytics/metrics.js',
+  'js/analytics/risk-detector.js',
+  'js/app.js',
+  'js/db/backup.js',
+  'js/db/schema.js',
+  'js/db/teacher-repo.js',
+  'js/import/avisos.js',
+  'js/import/batch-processor.js',
+  'js/import/undo-manager.js',
+  'js/import/validator.js',
+  'js/reports/csv-exporter.js',
+  'js/reports/dados-relatorio.js',
+  'js/reports/pdf-exporter.js',
+  'js/router.js',
+  'js/ui/comum.js',
+  'js/ui/modal-aluno.js',
+  'js/ui/tab-config.js',
+  'js/ui/tab-exportar.js',
+  'js/ui/tab-importar.js',
+  'js/ui/tab-painel.js',
+  'js/util/datas.js',
+  'manifest.webmanifest',
+  'vendor/dexie.min.js',
+  'vendor/jspdf.plugin.autotable.min.js',
+  'vendor/jspdf.umd.min.js'
+];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(
+    caches.open(VERSAO)
+      .then((cache) => cache.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'reload' }))))
+      .then(() => self.skipWaiting())
+  );
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((chaves) => Promise.all(chaves.filter((c) => c !== VERSAO).map((c) => caches.delete(c))))
+      .then(() => self.clients.claim())
+  );
+});
+
+function comLimite(promessa, ms) {
+  return new Promise((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error('tempo esgotado')), ms);
+    promessa.then((r) => { clearTimeout(t); resolve(r); }, (e) => { clearTimeout(t); reject(e); });
+  });
+}
+
+async function redePrimeiro(request) {
+  const cache = await caches.open(VERSAO);
+  try {
+    const resposta = await comLimite(fetch(request), 3000);
+    if (resposta && resposta.ok) cache.put(request, resposta.clone());
+    return resposta;
+  } catch (e) {
+    const salvo = await cache.match(request, { ignoreSearch: true });
+    if (salvo) return salvo;
+    if (request.mode === 'navigate') return cache.match('index.html');
+    throw e;
+  }
+}
+
+async function cachePrimeiro(request) {
+  const salvo = await caches.match(request, { ignoreSearch: true });
+  if (salvo) return salvo;
+  const resposta = await fetch(request);
+  if (resposta && resposta.ok) (await caches.open(VERSAO)).put(request, resposta.clone());
+  return resposta;
+}
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+  const estatico = url.pathname.includes('/vendor/') || url.pathname.includes('/icons/');
+  event.respondWith(estatico ? cachePrimeiro(request) : redePrimeiro(request));
+});
