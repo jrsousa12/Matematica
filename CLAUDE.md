@@ -47,6 +47,7 @@ Origem: `.claude/skills/protocolo-token/` (comando `/protocolo-token`). Resumo d
 - Motor de teoria (motor): `node ferramentas/conferir-teoria.mjs` confere o padrão da seção 2.2 (3 a 4 parágrafos de até 40 palavras, 3 exemplos com passos e resposta, 15 questões por bloco, 5/6/4 por dificuldade, proporção de contextualizadas, SAEB, explicações, sem emoji nem imagem). O `verificar.mjs` roda (desvio vira AVISO).
 - Avaliação diagnóstica (motor): `node ferramentas/conferir-diagnostica.mjs` confere o gabarito das versões A (Pré) e B (Pós) com contas exatas (contas em `ferramentas/calculo/solucoes-diagnostica.mjs`) e a distribuição das letras. O `verificar.mjs` roda.
 - Testes do `session-runner` e `resumos`: `tests/motor-runner.test.mjs`, com banco falso em memória (`tests/auxiliar-banco-falso.mjs`); entram no `node --test` do app.
+- Painel instalável (PWA): `cd painel-professor-9ano && node tests/e2e-instalavel.mjs` (sobe o próprio servidor; confere manifesto, ícones, erros de instalação do Chrome e abertura sem internet). Todo arquivo novo do painel entra na lista `ARQUIVOS` do `painel-professor-9ano/sw.js` (o `verificar.mjs` confere).
 - Lint e build: não há (arquivos estáticos).
 - Arquivos gerados automaticamente: `ferramentas/saida/` (snapshots de teste; não editar nem versionar).
 - Próximas tarefas: ver `HANDOFF.md`.

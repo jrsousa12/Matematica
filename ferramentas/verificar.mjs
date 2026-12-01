@@ -48,24 +48,24 @@ function verificarTamanho() {
 }
 
 // (2) Lista ARQUIVOS do sw.js
-function verificarSw() {
-  const sw = readFileSync(join(APP, 'sw.js'), 'utf8');
+function verificarSw(pasta = APP, nome = 'app') {
+  const sw = readFileSync(join(pasta, 'sw.js'), 'utf8');
   const bloco = sw.match(/const ARQUIVOS = \[([\s\S]*?)\];/);
   if (!bloco) return falha('sw.js: lista ARQUIVOS não encontrada');
   const listados = [...bloco[1].matchAll(/'([^']+)'/g)].map((m) => m[1]).filter((a) => a !== './');
   const reais = ['index.html', 'manifest.webmanifest', 'icons', 'vendor', 'css', 'js']
     .flatMap((n) => {
-      const c = join(APP, n);
+      const c = join(pasta, n);
       if (!existsSync(c)) return [];
       if (!statSync(c).isDirectory()) return [c];
       return readdirSync(c, { recursive: true }).map((r) => join(c, r)).filter((r) => statSync(r).isFile());
     })
-    .map((f) => relative(APP, f).split('\\').join('/'));
+    .map((f) => relative(pasta, f).split('\\').join('/'));
   const faltam = reais.filter((f) => !listados.includes(f));
   const sobram = listados.filter((f) => !reais.includes(f));
   faltam.forEach((f) => falha(`sw.js: ${f} existe mas não está em ARQUIVOS (não funcionará offline)`));
   sobram.forEach((f) => falha(`sw.js: ${f} está em ARQUIVOS mas o arquivo não existe (a instalação falha)`));
-  if (!faltam.length && !sobram.length) ok(`sw.js: os ${listados.length} arquivos do app estão na lista ARQUIVOS`);
+  if (!faltam.length && !sobram.length) ok(`sw.js: os ${listados.length} arquivos do ${nome} estão na lista ARQUIVOS`);
 }
 
 // (3) Testes unitários (app do aluno e painel do professor)
@@ -106,6 +106,7 @@ function verificarTeoria() {
 
 verificarTamanho();
 verificarSw();
+verificarSw(join(RAIZ, 'painel-professor-9ano'), 'painel');
 verificarTestes();
 verificarCalculo();
 verificarTeoria();

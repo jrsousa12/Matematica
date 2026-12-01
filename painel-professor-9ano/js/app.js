@@ -16,4 +16,12 @@ async function iniciar() {
   }
 }
 
+function registrarServiceWorker() {
+  if (!('serviceWorker' in navigator)) return;
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => { /* sem service worker o painel segue funcionando online */ });
+  });
+}
+
+registrarServiceWorker();
 iniciar();
