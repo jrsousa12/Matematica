@@ -252,7 +252,7 @@ Obs.: ____________________
 - [ ] **b02_q03** (fácil, contextualizada) Uma caixa contém 24 garrafas de água. Quantas garrafas há em 6 caixas iguais a essa?
     - A) 124 (por que está errada: Faltou somar o 2 que subiu: 6 × 2 = 12, mais 2 dá 14.)
     - B) 144  **(correta)**
-    - C) 148 (por que está errada: Nas unidades, 6 × 4 = 24: fica 4 e sobem 2. Confira: 24 × 6 = 144.)
+    - C) 1224 (por que está errada: Os resultados 6 × 2 = 12 e 6 × 4 = 24 foram escritos lado a lado. Das 24 unidades fica 4 e sobem 2: 12 + 2 = 14.)
     - D) 30 (por que está errada: Isso é 24 + 6. São 6 caixas de 24, então multiplica-se.)
     - Acerto: Correto! 24 × 6 = 144 garrafas.
     - Erro: A resposta certa é 144. Como cada caixa tem 24 garrafas, multiplicamos 24 × 6 = 144.
@@ -270,7 +270,7 @@ Obs.: ____________________
 - [ ] **b02_q05** (fácil) Qual é o resto da divisão de 47 por 6?
     - A) 7 (por que está errada: 7 é o quociente (6 × 7 = 42). A pergunta pede o resto, o que sobra.)
     - B) 1 (por que está errada: 6 × 8 = 48 passa de 47. Use 6 × 7 = 42 e veja quanto sobra.)
-    - C) 4 (por que está errada: Confira a subtração: 47 − 42 = 5.)
+    - C) 11 (por que está errada: Com 6 × 6 = 36 sobram 11, mas o resto precisa ser menor que o divisor: o 6 ainda cabe mais uma vez.)
     - D) 5  **(correta)**
     - Acerto: Correto! 6 × 7 = 42, e para chegar em 47 faltam 5 unidades (resto 5).
     - Erro: A resposta certa é 5. O múltiplo de 6 mais próximo sem passar de 47 é 42 (6 × 7), sobrando 47 − 42 = 5.
@@ -278,8 +278,8 @@ Obs.: ____________________
 
 - [ ] **b02_q06** (média) Qual é o resultado de 125 × 14?
     - A) 625 (por que está errada: A segunda linha não foi deslocada: 125 × 10 = 1.250, e não 125.)
-    - B) 1.650 (por que está errada: Confira a primeira linha: 125 × 4 = 500, e não 400.)
-    - C) 1.730 (por que está errada: Confira as linhas: 125 × 4 = 500 e 125 × 10 = 1.250, que somam 1.750.)
+    - B) 1.650 (por que está errada: Faltou o "vai um" em 125 × 4: 4 × 1 + 1 = 5, então dá 500, e não 400.)
+    - C) 1.254 (por que está errada: 125 × 14 foi feito como 125 × 10 + 4. O certo é 125 × 10 + 125 × 4 = 1.250 + 500.)
     - D) 1.750  **(correta)**
     - Acerto: Correto! 125 × 4 = 500 e 125 × 10 = 1.250; somando os dois, temos 1.750.
     - Erro: A resposta certa é 1.750. Lembre-se de deslocar uma casa na segunda linha: 500 + 1.250 = 1.750.
@@ -297,7 +297,7 @@ Obs.: ____________________
 - [ ] **b02_q08** (média, contextualizada) Carla comprou uma bicicleta em 12 parcelas iguais de R$ 85. Qual foi o valor total pago pela bicicleta?
     - A) R$ 920 (por que está errada: Na soma 850 + 170, faltou a centena do 170.)
     - B) R$ 255 (por que está errada: A segunda linha vale 85 × 10 = 850 (desloque uma casa), e não 85.)
-    - C) R$ 1.010 (por que está errada: Confira as linhas: 85 × 2 = 170 e 85 × 10 = 850, que somam 1.020.)
+    - C) R$ 97 (por que está errada: Isso é 85 + 12. São 12 parcelas de R$ 85, então multiplica-se.)
     - D) R$ 1.020  **(correta)**
     - Acerto: Correto! 85 × 12 = 1.020 reais.
     - Erro: A resposta certa é R$ 1.020. Multiplicamos 85 × 2 = 170 e somamos com 85 × 10 = 850, dando 1.020.
@@ -306,7 +306,7 @@ Obs.: ____________________
 - [ ] **b02_q09** (média, contextualizada) Um auditório tem 28 fileiras com 16 poltronas em cada fileira. Quantas pessoas sentadas esse auditório comporta no máximo?
     - A) 448  **(correta)**
     - B) 348 (por que está errada: Na soma 168 + 280, faltou levar o 1 das dezenas para as centenas.)
-    - C) 428 (por que está errada: Confira as linhas: 28 × 6 = 168 e 28 × 10 = 280, que somam 448.)
+    - C) 44 (por que está errada: Isso é 28 + 16. São 28 fileiras de 16 poltronas, então multiplica-se.)
     - D) 196 (por que está errada: A segunda linha não foi deslocada: 28 × 10 = 280, e não 28.)
     - Acerto: Correto! 28 × 16 = 448 poltronas.
     - Erro: A resposta certa é 448. Multiplique o número de fileiras pelo de poltronas: 28 × 16 = 448.
@@ -315,8 +315,8 @@ Obs.: ____________________
 - [ ] **b02_q10** (média) Em uma divisão exata, o divisor é 14 e o quociente é 23. Qual é o dividendo?
     - A) 322  **(correta)**
     - B) 37 (por que está errada: Isso é 14 + 23. O dividendo é o divisor vezes o quociente.)
-    - C) 312 (por que está errada: Confira a conta: 14 × 3 = 42 e 14 × 20 = 280, que somam 322.)
-    - D) 292 (por que está errada: Confira a conta: 14 × 3 = 42 e 14 × 20 = 280, que somam 322.)
+    - C) 70 (por que está errada: A segunda linha não foi deslocada: 14 × 20 = 280, e não 28.)
+    - D) 9 (por que está errada: Isso é 23 − 14. O dividendo é o divisor vezes o quociente.)
     - Acerto: Correto! Dividendo = divisor × quociente = 14 × 23 = 322.
     - Erro: A resposta certa é 322. Na divisão exata, multiplicamos o divisor pelo quociente: 14 × 23 = 322.
     - Obs.: ____________________
@@ -339,7 +339,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 13. Em 12 viagens atravessam 144 alunos (12 × 12), mas sobram 10 alunos que exigem uma 13ª viagem.
     - Obs.: ____________________
 
-- [ ] **b02_q13** (difícil) Qual é o maior número natural que, ao ser dividido por 9, deixa quociente 15 e o maior resto possível?
+- [ ] **b02_q13** (difícil) Qual número natural, dividido por 9, deixa quociente 15 e o maior resto possível?
     - A) 143  **(correta)**
     - B) 135 (por que está errada: 135 deixa resto 0. O maior resto possível na divisão por 9 é 8.)
     - C) 144 (por que está errada: Com 144, o 9 cabe mais uma vez (144 ÷ 9 = 16). O resto precisa ser menor que 9.)
@@ -460,7 +460,7 @@ Obs.: ____________________
     - A) 14  **(correta)**
     - B) 2 (por que está errada: Foi feito 8 − 6, mas − (−6) vira +6.)
     - C) −14 (por que está errada: − (−6) vira +6, e 8 + 6 = 14 é positivo.)
-    - D) −2 (por que está errada: Os dois sinais de menos viram mais: 8 + 6 = 14.)
+    - D) −2 (por que está errada: O sinal de menos foi parar no 8. O 8 é positivo; só o −6 muda: 8 + 6 = 14.)
     - Acerto: Correto! O oposto de −6 é +6, então 8 + 6 = 14.
     - Erro: A resposta certa é 14. Dois sinais de menos seguidos viram soma: 8 − (−6) = 8 + 6 = 14.
     - Obs.: ____________________
@@ -474,7 +474,7 @@ Obs.: ____________________
     - Erro: A resposta certa é −5. Transformamos − (−10) em +10: ficamos com −15 + 10 = −5.
     - Obs.: ____________________
 
-- [ ] **b03_q08** (média, contextualizada) Um submarino estava a −120 metros de profundidade e subiu 45 metros. A que profundidade ele está agora?
+- [ ] **b03_q08** (média, contextualizada) Um submarino estava na posição −120 m (120 m abaixo da superfície) e subiu 45 m. Qual é a sua nova posição?
     - A) −165 m (por que está errada: Subir aproxima da superfície: soma-se 45, e não se subtrai.)
     - B) 75 m (por que está errada: Subindo 45 m a partir de −120 m, o submarino ainda está abaixo da superfície: a posição é negativa.)
     - C) −75 m  **(correta)**
@@ -486,7 +486,7 @@ Obs.: ____________________
 - [ ] **b03_q09** (média, contextualizada) Em um campeonato de futebol, o time A tem saldo de gols igual a −4 e o time B tem saldo igual a +7. Qual é a diferença de gols entre o saldo do time B e o do time A?
     - A) 3 (por que está errada: Foi feito 7 − 4, mas a diferença é 7 − (−4) = 7 + 4.)
     - B) −11 (por que está errada: A diferença B − A é 7 − (−4) = +11, positiva.)
-    - C) −3 (por que está errada: A diferença é 7 − (−4) = 7 + 4 = 11. Na reta, de −4 até 7 são 11 unidades.)
+    - C) −3 (por que está errada: Os sinais foram invertidos (−7 + 4). A diferença é 7 − (−4) = 7 + 4 = 11.)
     - D) 11  **(correta)**
     - Acerto: Correto! A diferença é (+7) − (−4) = 7 + 4 = 11 gols.
     - Erro: A resposta certa é 11. Na reta numérica, de −4 até +7 existem 4 + 7 = 11 unidades de distância.
@@ -494,15 +494,15 @@ Obs.: ____________________
 
 - [ ] **b03_q10** (média) Resolva a expressão: −10 + 18 − 12 + 3.
     - A) 1 (por que está errada: Os positivos somam 21 e os negativos −22. O negativo é maior, então o resultado é −1.)
-    - B) −7 (por que está errada: Confira passo a passo: −10 + 18 = 8; 8 − 12 = −4; −4 + 3 = −1.)
+    - B) −7 (por que está errada: O +3 foi subtraído. No fim é −4 + 3 = −1.)
     - C) −1  **(correta)**
-    - D) 7 (por que está errada: Confira passo a passo: −10 + 18 = 8; 8 − 12 = −4; −4 + 3 = −1.)
+    - D) 43 (por que está errada: Todos os números foram somados, ignorando os sinais de menos.)
     - Acerto: Correto! Positivos: 18 + 3 = 21. Negativos: −10 − 12 = −22. Total: 21 − 22 = −1.
     - Erro: A resposta certa é −1. Agrupe os positivos (+21) e os negativos (−22): 21 − 22 = −1.
     - Obs.: ____________________
 
 - [ ] **b03_q11** (média, contextualizada) Um elevador partiu do 2º subsolo (−2), subiu 7 andares e depois desceu 3 andares. Em qual andar ele parou?
-    - A) 8º andar (por que está errada: O elevador partiu do 2º subsolo (−2): −2 + 7 − 3 = 2.)
+    - A) 8º andar (por que está errada: Os 3 andares de descida foram somados. Descer é subtrair: 5 − 3 = 2.)
     - B) 12º andar (por que está errada: Tudo foi somado como se o elevador só subisse e partisse do 2º andar. Ele partiu de −2 e desceu 3.)
     - C) 2º subsolo (por que está errada: O sinal está errado: −2 + 7 = 5, já acima do térreo, e 5 − 3 = 2, positivo.)
     - D) 2º andar  **(correta)**
@@ -514,7 +514,7 @@ Obs.: ____________________
     - A) 15 °C  **(correta)**
     - B) 3 °C (por que está errada: Foi feito 9 − 6, mas a mínima é −6: 9 − (−6) = 15.)
     - C) −15 °C (por que está errada: A amplitude é a máxima menos a mínima, e dá um valor positivo.)
-    - D) −3 °C (por que está errada: A amplitude é a máxima menos a mínima: 9 − (−6) = 15.)
+    - D) −3 °C (por que está errada: Foi feito 6 − 9, com a mínima sem sinal menos a máxima. O certo é 9 − (−6) = 15.)
     - Acerto: Correto! Máxima menos mínima: 9 − (−6) = 9 + 6 = 15 °C.
     - Erro: A resposta certa é 15 °C. Para ir de −6 °C até +9 °C, a temperatura subiu 6 graus até o zero e mais 9 graus acima dele (6 + 9 = 15 °C).
     - Obs.: ____________________
@@ -530,16 +530,16 @@ Obs.: ____________________
 
 - [ ] **b03_q14** (difícil, contextualizada) Ana tinha R$ 150 na conta. Pagou uma conta de R$ 210, recebeu um Pix de R$ 95 e depois pagou outra conta de R$ 60. Qual ficou o saldo final de Ana?
     - A) R$ 25 (por que está errada: Saiu mais dinheiro do que entrou (270 contra 245), então o saldo é negativo.)
-    - B) −R$ 35 (por que está errada: Confira: entradas 150 + 95 = 245; saídas 210 + 60 = 270; 245 − 270 = −25.)
+    - B) −R$ 215 (por que está errada: O Pix foi tirado da conta, mas Pix recebido é entrada de dinheiro.)
     - C) −R$ 25  **(correta)**
-    - D) R$ 35 (por que está errada: Confira: entradas 150 + 95 = 245; saídas 210 + 60 = 270. O saldo fica negativo.)
+    - D) R$ 35 (por que está errada: R$ 35 é o saldo antes de pagar a última conta. Falta tirar os R$ 60: 35 − 60 = −25.)
     - Acerto: Correto! Entradas: 150 + 95 = 245. Saídas: 210 + 60 = 270. Saldo: 245 − 270 = −25 reais.
     - Erro: A resposta certa é −R$ 25. Some tudo que entrou (150 + 95 = 245) e subtraia tudo que saiu (210 + 60 = 270): 245 − 270 = −25.
     - Obs.: ____________________
 
 - [ ] **b03_q15** (difícil) Se a = −12 e b = −7, qual é o valor de a − b + (−5)?
     - A) −24 (por que está errada: Foi feito −12 − 7 − 5, mas − b = − (−7) = +7.)
-    - B) 0 (por que está errada: Confira passo a passo: −12 + 7 = −5, e −5 − 5 = −10.)
+    - B) 0 (por que está errada: O + (−5) foi trocado por +5. O certo é −12 + 7 − 5 = −10.)
     - C) −10  **(correta)**
     - D) −14 (por que está errada: Os sinais foram trocados: − (−7) vira +7, e + (−5) vira −5.)
     - Acerto: Correto! (−12) − (−7) + (−5) = −12 + 7 − 5 = −5 − 5 = −10.
@@ -609,7 +609,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 35. Sinais iguais na multiplicação dão positivo: (−5) × (−7) = +35.
     - Obs.: ____________________
 
-- [ ] **b04_q03** (fácil, contextualizada) Um mergulhador está a −32 metros de profundidade. Ele chegou até ali descendo em 4 etapas iguais. Qual foi a variação de profundidade em cada etapa, em metros?
+- [ ] **b04_q03** (fácil, contextualizada) Um mergulhador está na posição −32 m (32 m abaixo do nível do mar). Ele chegou até ali descendo em 4 etapas iguais. Qual foi a variação de posição em cada etapa, em metros?
     - A) −8  **(correta)**
     - B) 8 (por que está errada: Descer é variação negativa: (−32) ÷ 4 = −8.)
     - C) −28 (por que está errada: Foi feito −32 + 4. A descida foi repartida em 4 etapas, então divide-se.)
@@ -656,7 +656,7 @@ Obs.: ____________________
 
 - [ ] **b04_q08** (média) Qual número inteiro multiplicado por (−6) resulta em 42?
     - A) 7 (por que está errada: Teste: 7 × (−6) = −42, e não 42.)
-    - B) −36 (por que está errada: Procura-se o número que, vezes −6, dá 42: é a divisão 42 ÷ (−6).)
+    - B) −252 (por que está errada: Isso é 42 × (−6). Procura-se o número que, vezes −6, dá 42: 42 ÷ (−6).)
     - C) −7  **(correta)**
     - D) 48 (por que está errada: Foi feito 42 + 6. O certo é dividir: 42 ÷ (−6) = −7.)
     - Acerto: Correto! (−7) × (−6) = +42, pois sinais iguais dão positivo.
@@ -674,8 +674,8 @@ Obs.: ____________________
 
 - [ ] **b04_q10** (média) Calcule o valor de (−80) ÷ (−5) ÷ (−2).
     - A) 8 (por que está errada: (−80) ÷ (−5) = +16, e 16 ÷ (−2) dá negativo.)
-    - B) −32 (por que está errada: Divisões seguidas se resolvem da esquerda para a direita: (−80) ÷ (−5) = 16, depois 16 ÷ (−2) = −8.)
-    - C) 32 (por que está errada: Divisões seguidas se resolvem da esquerda para a direita: (−80) ÷ (−5) = 16, depois 16 ÷ (−2) = −8.)
+    - B) −32 (por que está errada: A segunda divisão foi feita primeiro. Divisões seguidas vão da esquerda para a direita: 16 ÷ (−2) = −8.)
+    - C) 16 (por que está errada: 16 é o resultado da primeira divisão. Falta dividir por −2: 16 ÷ (−2) = −8.)
     - D) −8  **(correta)**
     - Acerto: Correto! (−80) ÷ (−5) = +16; depois (+16) ÷ (−2) = −8.
     - Erro: A resposta certa é −8. Resolvendo da esquerda para a direita: (−80) ÷ (−5) = 16, e 16 ÷ (−2) = −8.
@@ -719,7 +719,7 @@ Obs.: ____________________
 
 - [ ] **b04_q15** (difícil, contextualizada) A temperatura em uma montanha caiu de +6 °C para −14 °C em um intervalo de 5 horas. Em média, quantos graus a temperatura variou por hora?
     - A) 4 °C (por que está errada: A temperatura caiu, então a variação é negativa.)
-    - B) −2 °C (por que está errada: A variação total é −14 − 6 = −20, e −20 ÷ 5 = −4.)
+    - B) −8 °C (por que está errada: Foi feito −14 + 6 e faltou dividir por 5. A variação é −14 − 6 = −20, e −20 ÷ 5 = −4.)
     - C) −4 °C  **(correta)**
     - D) −20 °C (por que está errada: −20 °C é a variação total. Falta dividir pelas 5 horas.)
     - Acerto: Correto! Variação total: (−14) − 6 = −20 °C. Dividindo por 5 horas: (−20) ÷ 5 = −4 °C por hora.
