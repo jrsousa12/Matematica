@@ -111,22 +111,21 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
 - Distratores = erros reais do 9º ano. Variar a posição da correta.
 - Proporção contextualizada: blocos 1–5 com 7–8 de 15; blocos 6–10 com 9 de 15.
 
-## Próximos passos (em ordem)
+## Próximos passos (só o que está aberto)
 
-1. ~~Testar o restante do app do aluno~~ (feito: `tests/e2e-aluno.mjs`). Avanço por 20 questões e 80% e modos reforço/dominado agora cobertos no e2e (`tests/e2e-aluno.mjs`).
-2. ~~Testes unitários dos módulos puros de `js/motor/`~~ (feito: `tests/motor-*.test.mjs`).
-3. Painel do professor (`painel-professor-9ano/`), seção 5.2 e Prompt 2. Dividido em partes (o painel precisa ler o snapshot de `js/export/snapshot.js`):
-   - ~~3.1 Casca~~ (feito).
-   - ~~3.2 Validador: `validator.js` + `avisos.js`, testes em `tests/validator.test.mjs`~~ (feito).
-   - ~~3.3 Importação em lote: `teacher-repo.js`, `batch-processor.js`, `undo-manager.js`, `tab-importar.js`~~ (feito).
-   - ~~3.4 Aba Painel: `metrics.js`, `risk-detector.js`, `tab-painel.js`~~ (feito).
-   - ~~3.5 Detalhe do aluno: `detalhe-aluno.js`, `modal-aluno.js`, estilos em `css/componentes.css`~~ (feito).
-   - ~~3.6 Relatórios: `dados-relatorio.js`, `csv-exporter.js`, `pdf-exporter.js`, `tab-exportar.js`~~ (feito).
-   - ~~3.7 Configurações: `backup.js`, `tab-config.js`~~ (feito).
+1. **Revisão pedagógica do conteúdo (professor):** ficha pronta em `materiais/revisao-conteudo.md` (gerada por `ferramentas/exportar-revisao.mjs`; não ler inteira, ver `CLAUDE.md`). Falta o professor revisar e passar as correções.
+2. **Rituais e survey:** `materiais/rituais-semanais.md` é rascunho, aguarda revisão do professor.
+3. **Conferir no `HANDOFF.md` e nos materiais o ano de 2027** (o código da turma já é `9A-2027`; o termo e as datas impressas devem bater).
+4. Itens só quando o professor pedir (ver `CLAUDE.md` e "Ideias futuras"): modelos de documentos (ano que vem) e fluxo com outra IA.
+
+## Histórico (já feito, para consulta)
+
+- Testes do app do aluno (`tests/e2e-aluno.mjs`, inclui avanço por 20 questões e 80% e modos reforço/dominado) e testes unitários de `js/motor/` (`tests/motor-*.test.mjs`).
+- Painel do professor, partes 3.1 a 3.7 (casca, validador, importação em lote, aba Painel, detalhe do aluno, relatórios CSV/PDF, configurações): todas feitas e testadas.
 4. QA da seção 7.1 (modo avião, Android de entrada): roteiro pronto em `materiais/roteiro-qa.md`; **QA nos 2 aparelhos físicos concluído pelo professor (sem bugs críticos relatados).** Já simulado: `tests/e2e-offline.mjs` (modo avião, tela de Android pequeno, CPU 4x mais lenta, cadastro, sessão, recarregar, trilha e perfil) passa.
    - Motor de cálculo pronto (`ferramentas/conferir-calculo.mjs`): 47 questões resolvidas pelo resolvedor automático, 97 por conta escrita em `ferramentas/calculo/solucoes.mjs`, 6 por leitura (texto/contagem). Gabarito conferido em todas as 150. Achado b08_q11 (B = 5/30 valia o mesmo que D = 1/6) corrigido: B agora é 1/30 (`content_version` 1.1.2).
    - Motor de teoria pronto (`ferramentas/conferir-teoria.mjs`). Desvios do padrão ainda abertos, para o professor decidir: (a) ~~parágrafos com mais de 40 palavras~~ (feito: blocos 1 e 2 reescritos, `content_version` 1.1.3); (b) faltam questões contextualizadas: bloco 4 (6 de 7 a 8), bloco 5 (6 de 7 a 8), bloco 7 (7 de 9), bloco 8 (8 de 9), bloco 9 (8 de 9); (c) exemplo 3 do bloco 5 é conta pura, não problema contextualizado. **(b) e (c) aplicados** a partir de `materiais/propostas-contextualizadas.md`, aprovadas pelo professor (`content_version` 1.2.0). Os 3 motores (cálculo, teoria, testes) passam sem avisos.
-   - Revisão pedagógica do conteúdo: ficha pronta em `materiais/revisao-conteudo.md` (gerada por `ferramentas/exportar-revisao.mjs`); falta o professor revisar e passar as correções.
+- Revisão pedagógica: ver "Próximos passos".
 5. Publicação: automática pelo GitHub Pages a partir da `main` (Source: Deploy from a branch), com página inicial, `/app-matematica-9ano/` e `/painel-professor-9ano/`. O workflow `.github/workflows/publicar.yml` foi removido por duplicar a publicação (disputavam o mesmo endereço). Conferido pelo professor; passo a passo em `materiais/publicacao.md`.
 6. ~~Testes de `session-runner` e `resumos`~~ (feito: `tests/motor-runner.test.mjs`, banco falso em memória). Também prontos: coluna "Uso" (faixa de adesão) na tabela do painel, `ferramentas/conferir-diagnostica.mjs` (gabarito Pré e Pós conferido) e `materiais/rituais-semanais.md` (rituais, survey da Semana 5 e marcos; rascunho para revisão do professor).
 
