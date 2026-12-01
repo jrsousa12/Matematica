@@ -96,6 +96,9 @@ try {
   confere('card Alunos ativos bate', cards[0] === `${ativos} de ${turma.length}`, `${cards[0]} esperado ${ativos} de ${turma.length}`);
   confere('card Alunos em risco bate', cards[3] === String(emRisco), `${cards[3]} esperado ${emRisco}`);
   confere('tabela tem 1 linha por aluno', (await page.$$('#tabela tbody tr')).length === turma.length);
+  const faixas = await page.$$eval('#tabela tbody tr td:nth-child(4)', (tds) => tds.map((t) => t.textContent.trim()));
+  confere('coluna Uso mostra a faixa de adesão de cada aluno', faixas.length === turma.length && faixas.every((f) => /^(Alta|Média|Baixa) adesão$/.test(f)));
+  confere('as 3 faixas de uso aparecem nos dados de teste', new Set(faixas).size === 3);
   confere('mini-mapa tem 10 blocos por aluno', (await page.$$('#tabela tbody tr:first-child .mapa__bloco')).length === 10);
 
   await page.fill('input[name=busca]', '900005');
@@ -129,7 +132,7 @@ try {
   const [dlCsv] = await Promise.all([page.waitForEvent('download'), page.click('#csv')]);
   const caminhoCsv = await dlCsv.path();
   const bytes = readFileSync(caminhoCsv);
-  confere('CSV tem BOM UTF-8 e nome do relatório', bytes[0] === 0xEF && bytes[1] === 0xBB && bytes[2] === 0xBF && /^relatorio_9A-2026_.*\.csv$/.test(dlCsv.suggestedFilename()), dlCsv.suggestedFilename());
+  confere('CSV tem BOM UTF-8 e nome do relatório', bytes[0] === 0xEF && bytes[1] === 0xBB && bytes[2] === 0xBF && /^relatorio_9A-2027_.*\.csv$/.test(dlCsv.suggestedFilename()), dlCsv.suggestedFilename());
   const linhasCsv = bytes.toString('utf8').trim().split('\r\n');
   confere('CSV tem cabeçalho e 24 alunos', linhasCsv.length === 25 && linhasCsv[0].includes('Código;Nome;Situação'), String(linhasCsv.length));
   const [dlPdf] = await Promise.all([page.waitForEvent('download'), page.click('#pdf')]);
@@ -150,7 +153,7 @@ try {
   const [dlBk] = await Promise.all([page.waitForEvent('download'), page.click('#baixar-backup')]);
   const caminhoBk = await dlBk.path();
   const bk = JSON.parse(readFileSync(caminhoBk, 'utf8'));
-  confere('backup traz 24 alunos e a config nova', bk.tabelas.alunos.length === 24 && bk.tabelas.config.some((c) => c.key === 'meta_streak' && c.value === 5) && /^backup-painel_9A-2026_.*\.json$/.test(dlBk.suggestedFilename()), dlBk.suggestedFilename());
+  confere('backup traz 24 alunos e a config nova', bk.tabelas.alunos.length === 24 && bk.tabelas.config.some((c) => c.key === 'meta_streak' && c.value === 5) && /^backup-painel_9A-2027_.*\.json$/.test(dlBk.suggestedFilename()), dlBk.suggestedFilename());
   await page.click('#resetar');
   await page.waitForFunction(() => /apagados/.test(document.getElementById('aviso-reset').textContent));
   await page.goto('http://localhost:8081/#/painel');

@@ -14,3 +14,6 @@ export function pilula(texto, cor) {
 export function numeroBr(n, casas = 0) {
   return Number(n).toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas });
 }
+
+// Faixas de uso da pesquisa (rotulo e cor), usadas na tabela e no detalhe do aluno.
+export const FAIXAS = { alta: ['Alta adesão', 'verde'], media: ['Média adesão', 'amarelo'], baixa: ['Baixa adesão', 'vermelho'] };

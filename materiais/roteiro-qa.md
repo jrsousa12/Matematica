@@ -5,7 +5,7 @@ Preencha uma cópia desta tabela por aparelho. Marque `[x]` quando passar; se fa
 
 - Aparelho 1: ______________ (modelo / Android) Navegador: ________
 - Aparelho 2: ______________ (modelo / Android) Navegador: ________
-- Endereço do app: ______________________  Data do teste: ___/___/2026
+- Endereço do app: ______________________  Data do teste: ___/___/2027
 
 ## A. Instalação e uso offline
 - [ ] Abrir o endereço do app com internet e esperar carregar por completo.
