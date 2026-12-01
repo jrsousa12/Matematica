@@ -16,6 +16,10 @@ Leia-o antes de começar qualquer tarefa e atualize-o ao terminar.
 - **Conteúdo pedagógico** (lições e questões) é do professor-autor: proponha, mas não publique conteúdo sem revisão.
 - **Respostas em português.**
 
+## Para o ano que vem (não fazer agora)
+
+- **Enviar modelos de documentos.** Pedido do professor, só para o ano que vem. Não iniciar sem ele pedir. (Hoje a aba Documentos do painel tem apenas o termo LGPD e a avaliação diagnóstica.)
+
 ## Protocolo de economia de tokens (protocolo-token)
 
 Origem: `.claude/skills/protocolo-token/` (comando `/protocolo-token`). Resumo das regras que valem aqui:
