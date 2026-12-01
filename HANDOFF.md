@@ -26,8 +26,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 1. **Revisão pedagógica do conteúdo (professor):** ficha pronta em `materiais/revisao-conteudo.md` (gerada por `ferramentas/exportar-revisao.mjs`; não ler inteira, ver `CLAUDE.md`). Falta o professor revisar e passar as correções.
 2. **Rituais e survey:** `materiais/rituais-semanais.md` é rascunho, aguarda revisão do professor.
-3. **Conferir no `HANDOFF.md` e nos materiais o ano de 2027** (o código da turma já é `9A-2027`; o termo e as datas impressas devem bater).
-4. Itens só quando o professor pedir (ver `CLAUDE.md` e "Ideias futuras" em `REFERENCIA.md`): modelos de documentos (ano que vem) e fluxo com outra IA.
+3. Itens só quando o professor pedir (ver `CLAUDE.md` e "Ideias futuras" em `REFERENCIA.md`): modelos de documentos (ano que vem) e fluxo com outra IA.
 
 ## Observações sobre o conteúdo
 
