@@ -19,6 +19,10 @@ Mapa do código, decisões já tomadas, formato do conteúdo e histórico estão
 
 - **Enviar modelos de documentos.** Pedido do professor, só para o ano que vem. Não iniciar sem ele pedir. (Hoje a aba Documentos do painel tem apenas o termo LGPD e a avaliação diagnóstica.)
 
+## Planejado, antes de a turma começar (fazer só com plano validado pelo professor)
+
+- **Registrar a alternativa escolhida pelo aluno.** Hoje a exportação guarda só acerto ou erro. Gravar a letra escolhida em cada resposta mostra quais distratores atraem os alunos e quais nunca são escolhidos (base para trocar distratores com dados). Mexe em três partes: esquema da exportação (`schema_version`), app do aluno (guardar a letra na resposta) e painel (importar e mostrar). Passos: (1) plano curto validado com o professor, (2) esquema e importação com compatibilidade para exportações antigas, (3) app, (4) painel e `analisar-questoes.mjs` passando a mostrar o distrator mais escolhido, (5) testes e `verificar.mjs`. Precisa ser feito **antes** de a turma começar: depois, os dados antigos ficam sem a letra. Não iniciar sem o professor pedir; modelo recomendado: Opus.
+
 ## Protocolo de economia de tokens (protocolo-token)
 
 Origem: `.claude/skills/protocolo-token/` (comando `/protocolo-token`). Resumo das regras que valem aqui:
