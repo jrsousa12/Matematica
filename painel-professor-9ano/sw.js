@@ -3,13 +3,17 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.0.0';
+const VERSAO = 'painel-v1.1.0';
 
 const ARQUIVOS = [
   './',
   'css/componentes.css',
   'css/layout.css',
   'css/tokens.css',
+  'documentos/avaliacao-diagnostica-gabarito.pdf',
+  'documentos/avaliacao-diagnostica-versao-a-pre.pdf',
+  'documentos/avaliacao-diagnostica-versao-b-pos.pdf',
+  'documentos/termo-lgpd.pdf',
   'icons/icone-192.png',
   'icons/icone-512.png',
   'icons/icone-maskable-512.png',
@@ -34,6 +38,7 @@ const ARQUIVOS = [
   'js/ui/comum.js',
   'js/ui/modal-aluno.js',
   'js/ui/tab-config.js',
+  'js/ui/tab-documentos.js',
   'js/ui/tab-exportar.js',
   'js/ui/tab-importar.js',
   'js/ui/tab-painel.js',

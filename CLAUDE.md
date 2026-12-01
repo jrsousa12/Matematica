@@ -16,6 +16,10 @@ Leia-o antes de começar qualquer tarefa e atualize-o ao terminar.
 - **Conteúdo pedagógico** (lições e questões) é do professor-autor: proponha, mas não publique conteúdo sem revisão.
 - **Respostas em português.**
 
+## Para o ano que vem (não fazer agora)
+
+- **Enviar modelos de documentos.** Pedido do professor, só para o ano que vem. Não iniciar sem ele pedir. (Hoje a aba Documentos do painel tem apenas o termo LGPD e a avaliação diagnóstica.)
+
 ## Protocolo de economia de tokens (protocolo-token)
 
 Origem: `.claude/skills/protocolo-token/` (comando `/protocolo-token`). Resumo das regras que valem aqui:
@@ -48,6 +52,7 @@ Origem: `.claude/skills/protocolo-token/` (comando `/protocolo-token`). Resumo d
 - Avaliação diagnóstica (motor): `node ferramentas/conferir-diagnostica.mjs` confere o gabarito das versões A (Pré) e B (Pós) com contas exatas (contas em `ferramentas/calculo/solucoes-diagnostica.mjs`) e a distribuição das letras. O `verificar.mjs` roda.
 - Testes do `session-runner` e `resumos`: `tests/motor-runner.test.mjs`, com banco falso em memória (`tests/auxiliar-banco-falso.mjs`); entram no `node --test` do app.
 - Painel instalável (PWA): `cd painel-professor-9ano && node tests/e2e-instalavel.mjs` (sobe o próprio servidor; confere manifesto, ícones, erros de instalação do Chrome e abertura sem internet). Todo arquivo novo do painel entra na lista `ARQUIVOS` do `painel-professor-9ano/sw.js` (o `verificar.mjs` confere).
+- Documentos do painel (motor): `node ferramentas/gerar-documentos.mjs` gera os 4 PDFs da aba Documentos em `painel-professor-9ano/documentos/` (termo LGPD, avaliação diagnóstica Versão A, Versão B e gabarito) a partir de `materiais/avaliacao-diagnostica.md` e `ferramentas/documentos/termo.html`. Rodar de novo se o texto mudar; os PDFs novos já estão na lista do `sw.js` do painel.
 - Lint e build: não há (arquivos estáticos).
 - Arquivos gerados automaticamente: `ferramentas/saida/` (snapshots de teste; não editar nem versionar).
 - Próximas tarefas: ver `HANDOFF.md`.
