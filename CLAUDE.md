@@ -40,13 +40,13 @@ Origem: `.claude/skills/protocolo-token/` (comando `/protocolo-token`). Resumo d
 
 Rodar sempre na raiz do repositório, salvo indicação. Cada motor explica o uso no cabeçalho do próprio arquivo.
 
-- **Verificação rápida (rodar antes de cada commit):** `node ferramentas/verificar.mjs` (tamanho dos arquivos, `ARQUIVOS` dos `sw.js`, testes unitários e os 3 conferidores; imprime OK/AVISO/FALHA).
+- **Verificação rápida (rodar antes de cada commit):** `node ferramentas/verificar.mjs` (tamanho dos arquivos, `ARQUIVOS` dos `sw.js`, testes unitários e os 5 conferidores; imprime OK/AVISO/FALHA).
 - **Buscador de linhas:** `node ferramentas/buscar.mjs <arquivo|dados> <padrão> [--contexto N] [--max N]`; também `--linhas A-B`, `--id b01_q01`, `--resumo`. `dados` = JSON de `app-matematica-9ano/js/data/`. Usar no lugar de ler arquivos grandes.
 - **Servir o app do aluno:** `cd app-matematica-9ano && python3 -m http.server 8080`. **Painel:** `cd painel-professor-9ano && python3 -m http.server 8081`.
 - **Testes unitários:** `cd app-matematica-9ano && node --test 2>&1 | grep -E "^# (pass|fail)"` (idem em `painel-professor-9ano` e `ferramentas`).
 - **Testes ponta a ponta (Playwright):** app do aluno com servidor ativo: `cd app-matematica-9ano && node tests/e2e-aluno.mjs` e `node tests/e2e-offline.mjs` (modo avião). Painel (sobe o próprio servidor): `cd painel-professor-9ano && node tests/e2e-painel.mjs` e `node tests/e2e-instalavel.mjs`.
 - **Conteúdo:** `app-matematica-9ano/js/data/` (`blocos.json`, `licoes-loteN.json`, `questoes-loteN.json`). Ao mudar, subir `content_version` em `blocos.json` e `VERSAO` em `sw.js`. Ao criar ou mudar questão, adicionar a conta em `ferramentas/calculo/solucoes.mjs`.
-- **Motores de conferência:** `conferir-calculo.mjs [--detalhe]` (gabarito das 150 questões), `conferir-teoria.mjs` (padrão da seção 2.2 da especificação), `conferir-diagnostica.mjs` (avaliação Pré e Pós). Todos já rodam no `verificar.mjs`.
+- **Motores de conferência:** `conferir-calculo.mjs [--detalhe]` (gabarito das 150 questões), `conferir-teoria.mjs` (padrão da seção 2.2 da especificação), `conferir-diagnostica.mjs` (avaliação Pré e Pós), `conferir-versoes.mjs` (`content_version` = `VERSAO` do `sw.js` e ficha `revisao-conteudo.md` em dia; não altera nada) e `conferir-estrutura.mjs` (4 alternativas, motivo de cada errada, tags, 5/6/4 por bloco, letras equilibradas). Todos já rodam no `verificar.mjs`.
 - **Geradores:** `exportar-revisao.mjs` (ficha `materiais/revisao-conteudo.md`), `gerar-documentos.mjs` (4 PDFs em `painel-professor-9ano/documentos/`), `gerar-snapshots.mjs [--hoje AAAA-MM-DD] [--semente N]` (alunos fictícios para o painel; saída em `ferramentas/saida/`, fora do git). Rodar de novo se o texto ou o conteúdo mudar.
 - Todo arquivo novo do app ou do painel entra na lista `ARQUIVOS` do respectivo `sw.js` (o `verificar.mjs` confere).
 - Lint e build: não há (arquivos estáticos). Próximas tarefas: ver `HANDOFF.md`.

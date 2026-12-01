@@ -1,0 +1,48 @@
+// Motor de versões: confere se o conteúdo e o cache do app estão em dia.
+// Uso (na raiz): node ferramentas/conferir-versoes.mjs   (imprime OK / FALHA; FALHA = esqueceu de atualizar algo)
+// Confere: (1) content_version do blocos.json == VERSAO do sw.js do app (mat9-vX.Y.Z);
+// (2) cada lote citado em blocos.json existe e todo JSON de dados abre; (3) a ficha materiais/revisao-conteudo.md
+// é igual à que o exportar-revisao.mjs geraria agora (o arquivo é restaurado no fim, nada é alterado).
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
+const DADOS = join(RAIZ, 'app-matematica-9ano/js/data');
+const FICHA = join(RAIZ, 'materiais/revisao-conteudo.md');
+let falhas = 0;
+const ok = (m) => console.log(`OK     ${m}`);
+const falha = (m) => { falhas += 1; console.log(`FALHA  ${m}`); };
+
+// (2) JSONs de dados abrem
+const jsons = {};
+for (const f of readdirSync(DADOS).filter((n) => n.endsWith('.json'))) {
+  try { jsons[f] = JSON.parse(readFileSync(join(DADOS, f), 'utf8')); } catch (e) { falha(`${f}: JSON inválido (${e.message})`); }
+}
+const blocos = jsons['blocos.json'];
+if (!blocos) { falha('blocos.json não encontrado ou inválido'); process.exit(1); }
+
+// (1) content_version x VERSAO do sw.js
+const sw = readFileSync(join(RAIZ, 'app-matematica-9ano/sw.js'), 'utf8').match(/const VERSAO = ['"]([^'"]+)['"]/);
+if (!sw) falha('sw.js do app: VERSAO não encontrada');
+else if (sw[1] !== `mat9-v${blocos.content_version}`) falha(`content_version ${blocos.content_version} não combina com VERSAO ${sw[1]} do sw.js (esperado mat9-v${blocos.content_version})`);
+else ok(`content_version ${blocos.content_version} combina com VERSAO ${sw[1]}`);
+
+// (2) lotes citados existem
+const citados = JSON.stringify(blocos.lotes || []).match(/[\w.-]+\.json/g) || [];
+const ausentes = citados.filter((f) => !jsons[f]);
+ausentes.forEach((f) => falha(`blocos.json cita ${f}, que não existe`));
+if (!ausentes.length) ok(`${Object.keys(jsons).length} arquivos de dados abrem; lotes citados existem`);
+
+// (3) ficha de revisão em dia
+const antes = readFileSync(FICHA, 'utf8');
+const r = spawnSync(process.execPath, ['ferramentas/exportar-revisao.mjs'], { cwd: RAIZ, encoding: 'utf8' });
+const depois = readFileSync(FICHA, 'utf8');
+writeFileSync(FICHA, antes);
+if (r.status !== 0) falha(`exportar-revisao.mjs falhou: ${r.stderr.trim().split('\n').pop()}`);
+else if (antes !== depois) falha('materiais/revisao-conteudo.md está desatualizada: rode node ferramentas/exportar-revisao.mjs');
+else ok('materiais/revisao-conteudo.md está em dia com o conteúdo');
+
+console.log(falhas ? `\n${falhas} falha(s).` : '\nTudo certo.');
+process.exit(falhas ? 1 : 0);

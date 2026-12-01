@@ -104,6 +104,22 @@ function verificarTeoria() {
   else linhas.forEach((l) => aviso(`motor de teoria: ${l.slice(6)}`));
 }
 
+// (7) Versões e ficha de revisão em dia. Falha = esqueceu de subir VERSAO ou de regerar a ficha.
+function verificarVersoes() {
+  const r = spawnSync(process.execPath, ['ferramentas/conferir-versoes.mjs'], { cwd: RAIZ, encoding: 'utf8' });
+  const linhas = `${r.stdout}${r.stderr}`.split('\n').filter((l) => /^FALHA /.test(l));
+  if (r.status === 0) ok('versões: content_version, sw.js e ficha de revisão em dia');
+  else linhas.forEach((l) => falha(`versões: ${l.slice(7)}`));
+}
+
+// (8) Estrutura das questões. Defeito = FALHA; desequilíbrio (letras, dificuldade) = AVISO.
+function verificarEstrutura() {
+  const r = spawnSync(process.execPath, ['ferramentas/conferir-estrutura.mjs'], { cwd: RAIZ, encoding: 'utf8' });
+  const linhas = `${r.stdout}${r.stderr}`.split('\n').filter((l) => /^(FALHA|AVISO) /.test(l));
+  if (r.status === 0 && !linhas.length) ok('estrutura: 150 questões com 4 alternativas, motivos e tags em ordem');
+  else linhas.forEach((l) => (l.startsWith('FALHA') ? falha : aviso)(`estrutura: ${l.slice(6)}`));
+}
+
 verificarTamanho();
 verificarSw();
 verificarSw(join(RAIZ, 'painel-professor-9ano'), 'painel');
@@ -111,5 +127,7 @@ verificarTestes();
 verificarCalculo();
 verificarTeoria();
 verificarDiagnostica();
+verificarVersoes();
+verificarEstrutura();
 console.log(falhas ? `\n${falhas} falha(s).` : '\nTudo certo.');
 process.exit(falhas ? 1 : 0);
