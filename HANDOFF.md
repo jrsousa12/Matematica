@@ -9,7 +9,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Parte | Situação |
 | :--- | :--- |
 | `app-matematica-9ano/` (PWA do aluno) | **Funciona.** `tests/e2e-aluno.mjs` (19 verificações) cobre cadastro, missão, retomada, lição, desafio, exportação, freeze/streak e avanço de bloco. |
-| Conteúdo (`content_version` 1.2.2) | **Completo: 10 lições + 150 questões** em 3 lotes (blocos 1–3, 4–6, 7–10). Contas conferidas. Letras certas equilibradas (A 38, B 38, C 37, D 37). Frações em `<span class="frac">`. |
+| Conteúdo (`content_version` 1.2.3) | **Completo: 10 lições + 150 questões** em 3 lotes (blocos 1–3, 4–6, 7–10). Contas conferidas. Letras certas equilibradas (A 38, B 38, C 37, D 37). Frações em `<span class="frac">`. |
 | `materiais/avaliacao-diagnostica.md` | Avaliação diagnóstica Pré (Versão A) e Pós (Versão B), 20 questões SAEB, com gabarito. Gabarito conferido e redistribuído (5 A, 5 B, 5 C e 5 D em cada versão; "Todos/Todas..." fica sempre em D). É material de papel, o app não usa. |
 | Ícones PNG do PWA | Gerados a partir de `icons/icone.svg`. |
 | `painel-professor-9ano/` | **Completo (partes 3.1 a 3.7) e testado:** 5 cards na aba Painel (o 5º é a taxa de exportação da semana), validador, importação com desfazer, aba Painel, detalhe do aluno, relatórios CSV/PDF, configurações, aba Documentos e instalável. |
@@ -24,7 +24,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 ## Próximos passos (só o que está aberto)
 
-1. **Revisão pedagógica conjunta, bloco por bloco (em andamento):** Bloco 1 com correções aplicadas (lição ex. 3, erro da q06, q12 passou a média e q10 a difícil para manter 5/6/4). Falta: aprovar os motivos de cada alternativa errada do Bloco 1 (campo `explicacao_alternativas`) e seguir para os Blocos 2 a 10, escrevendo os motivos junto. Ficha: `materiais/revisao-conteudo.md` (não ler inteira).
+1. **Revisão pedagógica conjunta, bloco por bloco (em andamento):** Bloco 1 **concluído** (correções aplicadas, motivos das 45 alternativas erradas em `explicacao_alternativas`, q10 B e q13 A/C trocadas por erros reais). Próximo: Bloco 2, trazendo lição, questões e motivos das alternativas erradas juntos. Ficha: `materiais/revisao-conteudo.md` (não ler inteira).
 2. **Rituais e survey:** `materiais/rituais-semanais.md` é rascunho, aguarda revisão do professor.
 3. Itens só quando o professor pedir (ver `CLAUDE.md` e "Ideias futuras" em `REFERENCIA.md`): modelos de documentos (ano que vem) e fluxo com outra IA.
 

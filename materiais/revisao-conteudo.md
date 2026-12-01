@@ -39,7 +39,7 @@ Calcule 504 − 168.
 Uma escola recebeu 420 livros novos e passou a ter 1.150 livros na biblioteca. Quantos livros já existiam antes?
 
 - Passo 1: Queremos saber a quantidade inicial antes do acréscimo, então fazemos 1.150 − 420.
-- Passo 2: Unidades: 0 − 0 = 0. Dezenas: 5 − 2 = 3. Centenas: 11 − 4 = 7.
+- Passo 2: Unidades: 0 − 0 = 0. Dezenas: 5 − 2 = 3. Centenas: 1 milhar e 1 centena formam 11 centenas; 11 − 4 = 7.
 - Resposta: Já existiam 730 livros.
 
 
@@ -49,117 +49,117 @@ Obs.: ____________________
 ### Questões
 
 - [ ] **b01_q01** (fácil) Qual é o resultado de 246 + 138?
-    - A) 374
-    - B) 3714
+    - A) 374 (por que está errada: Faltou o "vai um": 6 + 8 = 14, então nas dezenas fica 1 + 4 + 3 = 8.)
+    - B) 3714 (por que está errada: O 14 foi escrito inteiro. Fica só o 4 nas unidades e o 1 vai para as dezenas.)
     - C) 384  **(correta)**
-    - D) 484
+    - D) 484 (por que está errada: O 1 que "vai" foi para a centena, mas o certo é a dezena. Nas centenas, 2 + 1 = 3.)
     - Acerto: Correto! 6 + 8 = 14 (vai 1), 1 + 4 + 3 = 8 e 2 + 1 = 3, resultando em 384.
     - Erro: A resposta certa é 384. Ao somar as unidades (6 + 8 = 14), não esqueça de levar 1 dezena para a coluna seguinte.
     - Obs.: ____________________
 
 - [ ] **b01_q02** (fácil) Calcule o valor de 695 − 241.
-    - A) 444
-    - B) 456
-    - C) 936
+    - A) 444 (por que está errada: Erro nas dezenas: 9 − 4 = 5.)
+    - B) 456 (por que está errada: Nas unidades foi feito 5 + 1. O certo é 5 − 1 = 4.)
+    - C) 936 (por que está errada: Esse é o resultado da adição. A questão pede subtração.)
     - D) 454  **(correta)**
     - Acerto: Correto! Subtraindo cada ordem: 5 − 1 = 4, 9 − 4 = 5 e 6 − 2 = 4.
     - Erro: A resposta certa é 454. Subtraia unidade de unidade (5 − 1), dezena de dezena (9 − 4) e centena de centena (6 − 2).
     - Obs.: ____________________
 
 - [ ] **b01_q03** (fácil, contextualizada) Lucas tinha 85 figurinhas e ganhou mais 47 de seu primo. Com quantas figurinhas Lucas ficou?
-    - A) 122
+    - A) 122 (por que está errada: Faltou o "vai um": 5 + 7 = 12, então nas dezenas fica 1 + 8 + 4 = 13.)
     - B) 132  **(correta)**
-    - C) 1212
-    - D) 38
+    - C) 1212 (por que está errada: Foram escritos 12 e 12 lado a lado. O 1 das unidades vai para as dezenas.)
+    - D) 38 (por que está errada: Isso é 85 − 47. Quem ganha figurinhas fica com mais, então é adição.)
     - Acerto: Correto! 85 + 47 = 132 figurinhas.
     - Erro: A resposta certa é 132. Como Lucas ganhou figurinhas, somamos 85 + 47 (5 + 7 = 12, vai 1 para as dezenas).
     - Obs.: ____________________
 
 - [ ] **b01_q04** (fácil, contextualizada) Em uma sala de cinema há 180 lugares. Em uma sessão, 125 lugares foram ocupados. Quantos lugares ficaram vazios?
-    - A) 65
-    - B) 45
+    - A) 65 (por que está errada: Depois de trocar 1 dezena por 10 unidades, o 8 vira 7. Então 7 − 2 = 5, e não 6.)
+    - B) 45 (por que está errada: Erro nas dezenas: depois da troca, o certo é 7 − 2 = 5.)
     - C) 55  **(correta)**
-    - D) 305
+    - D) 305 (por que está errada: Isso é 180 + 125. "Ficaram vazios" pede o que sobra, que é uma subtração.)
     - Acerto: Correto! 180 − 125 = 55 lugares vazios.
     - Erro: A resposta certa é 55. Na subtração 180 − 125, trocamos 1 dezena por 10 unidades: 10 − 5 = 5 e 7 − 2 = 5.
     - Obs.: ____________________
 
 - [ ] **b01_q05** (fácil) Qual número completa corretamente a igualdade: 430 + ___ = 700?
-    - A) 370
+    - A) 370 (por que está errada: Na conta 700 − 430, a centena trocada deixa o 7 como 6. Então 6 − 4 = 2, e não 3.)
     - B) 270  **(correta)**
-    - C) 330
-    - D) 1130
+    - C) 330 (por que está errada: Nas dezenas, o 0 − 3 virou 3 − 0. Não se inverte: troca-se 1 centena. Confira: 430 + 330 = 760.)
+    - D) 1130 (por que está errada: Isso é 430 + 700. Para achar o número que falta, faz-se 700 − 430.)
     - Acerto: Correto! Fazendo a operação inversa, 700 − 430 = 270.
     - Erro: A resposta certa é 270. Para descobrir o valor que falta na soma, fazemos 700 − 430 = 270.
     - Obs.: ____________________
 
 - [ ] **b01_q06** (média) Qual é o resultado de 1.408 − 659?
-    - A) 851
+    - A) 851 (por que está errada: Nas unidades e nas dezenas foi feito "o maior menos o menor" (9 − 8 e 5 − 0). Quando o algarismo de cima é menor, é preciso trocar.)
     - B) 749  **(correta)**
-    - C) 759
-    - D) 849
+    - C) 759 (por que está errada: Depois de emprestar para as unidades, a dezena ficou 9. Então 9 − 5 = 4, e não 5.)
+    - D) 849 (por que está errada: A centena 4 já tinha emprestado e virou 3. Então 13 − 6 = 7, e não 8.)
     - Acerto: Correto! Com as trocas nas dezenas e centenas, 1.408 − 659 = 749.
-    - Erro: A resposta certa é 749. Cuidado ao subtrair 0 − 5 nas dezenas: é preciso emprestar da centena (que vira 3, tornando a dezena 9).
+    - Erro: A resposta certa é 749. Nas unidades, 8 é menor que 9 e a dezena é 0: trocamos 1 centena por 10 dezenas e 1 dezena por 10 unidades (18 − 9 = 9). Dezenas: 9 − 5 = 4. Nas centenas, 3 é menor que 6: trocamos 1 milhar por 10 centenas (13 − 6 = 7).
     - Obs.: ____________________
 
 - [ ] **b01_q07** (média, contextualizada) Mariana comprou um caderno por R$ 28 e uma mochila por R$ 115. Se ela pagou com uma nota de R$ 200, quanto recebeu de troco?
-    - A) R$ 67
-    - B) R$ 143
+    - A) R$ 67 (por que está errada: Na conta 200 − 143, as trocas deixam a dezena com 9. Então 9 − 4 = 5, e não 6.)
+    - B) R$ 143 (por que está errada: Esse é o total gasto. O troco é o que sobra dos R$ 200.)
     - C) R$ 57  **(correta)**
-    - D) R$ 63
+    - D) R$ 63 (por que está errada: Nas unidades, o 0 − 3 virou 3 − 0. O certo é trocar 1 dezena por 10 unidades.)
     - Acerto: Correto! O gasto foi 28 + 115 = 143, e o troco foi 200 − 143 = 57 reais.
     - Erro: A resposta certa é R$ 57. Primeiro somamos os gastos (28 + 115 = 143) e depois subtraímos do valor pago (200 − 143 = 57).
     - Obs.: ____________________
 
 - [ ] **b01_q08** (média, contextualizada) Na campanha de arrecadação de alimentos, o 9º A arrecadou 348 kg e o 9º B arrecadou 79 kg a mais que o 9º A. Quantos quilogramas o 9º B arrecadou?
     - A) 427 kg  **(correta)**
-    - B) 417 kg
-    - C) 269 kg
-    - D) 327 kg
+    - B) 417 kg (por que está errada: Faltou o 1 que veio das unidades (8 + 9 = 17). Nas dezenas fica 1 + 4 + 7 = 12.)
+    - C) 269 kg (por que está errada: Isso é 348 − 79. "A mais" indica somar.)
+    - D) 327 kg (por que está errada: Faltou levar o 1 das dezenas (12) para as centenas: 3 + 1 = 4.)
     - Acerto: Correto! 348 + 79 = 427 kg arrecadados pelo 9º B.
     - Erro: A resposta certa é 427 kg. '79 kg a mais' significa somar 348 + 79 = 427.
     - Obs.: ____________________
 
 - [ ] **b01_q09** (média) Em uma subtração, o subtraendo é 385 e o resto (diferença) é 419. Qual é o minuendo?
-    - A) 34
+    - A) 34 (por que está errada: Isso é 419 − 385. O minuendo é o maior número, a soma 385 + 419.)
     - B) 804  **(correta)**
-    - C) 794
-    - D) 704
+    - C) 794 (por que está errada: Faltou o "vai um" das unidades (5 + 9 = 14).)
+    - D) 704 (por que está errada: Faltou levar o 1 das dezenas (1 + 8 + 1 = 10) para as centenas.)
     - Acerto: Correto! O minuendo é a soma do subtraendo com o resto: 385 + 419 = 804.
     - Erro: A resposta certa é 804. Se algo menos 385 dá 419, então esse número é 385 + 419 = 804.
     - Obs.: ____________________
 
-- [ ] **b01_q10** (média, contextualizada) Um ônibus saiu do terminal com 32 passageiros. Na primeira parada, subiram 14 e desceram 9. Na segunda parada, subiram 7 e desceram 11. Com quantos passageiros o ônibus seguiu viagem?
-    - A) 37
-    - B) 29
+- [ ] **b01_q10** (difícil, contextualizada) Um ônibus saiu do terminal com 32 passageiros. Na primeira parada, subiram 14 e desceram 9. Na segunda parada, subiram 7 e desceram 11. Com quantos passageiros o ônibus seguiu viagem?
+    - A) 37 (por que está errada: Esse é o número depois da 1ª parada. Ainda faltou a 2ª.)
+    - B) 19 (por que está errada: Os 7 que subiram foram subtraídos. Quem sobe entra no ônibus, então soma.)
     - C) 33  **(correta)**
-    - D) 41
+    - D) 41 (por que está errada: Na 2ª parada, "subiu" e "desceu" foram trocados. Quem sobe soma (+7) e quem desce subtrai (−11).)
     - Acerto: Correto! 32 + 14 − 9 = 37; depois 37 + 7 − 11 = 33 passageiros.
     - Erro: A resposta certa é 33. Somamos quem sobe e subtraímos quem desce: 32 + 14 − 9 + 7 − 11 = 33.
     - Obs.: ____________________
 
 - [ ] **b01_q11** (média) Calcule: 2.345 + 678 + 92.
     - A) 3.115  **(correta)**
-    - B) 3.015
-    - C) 3.105
-    - D) 2.915
+    - B) 3.015 (por que está errada: Nas dezenas, 1 + 4 + 7 + 9 = 21. Vão 2 para as centenas, e não 1.)
+    - C) 3.105 (por que está errada: Faltou o 1 que veio das unidades. Nas dezenas é 1 + 4 + 7 + 9 = 21.)
+    - D) 2.915 (por que está errada: Faltaram os 2 que vieram das dezenas. Nas centenas, 2 + 3 + 6 = 11.)
     - Acerto: Correto! Alinhando pelas unidades, 2.345 + 678 + 92 = 3.115.
     - Erro: A resposta certa é 3.115. Alinhe todos os números pela direita (unidades): 5 + 8 + 2 = 15 (vai 1).
     - Obs.: ____________________
 
-- [ ] **b01_q12** (difícil, contextualizada) Pedro nasceu em 2011 e sua mãe nasceu em 1984. Em que ano a mãe de Pedro completou 40 anos?
+- [ ] **b01_q12** (média, contextualizada) Pedro nasceu em 2011 e sua mãe nasceu em 1984. Em que ano a mãe de Pedro completou 40 anos?
     - A) 2024  **(correta)**
-    - B) 2027
-    - C) 2051
-    - D) 2021
+    - B) 2027 (por que está errada: 27 é a diferença de idade entre mãe e filho (2011 − 1984). A pergunta é outra.)
+    - C) 2051 (por que está errada: Isso é 2011 + 40, com o ano de nascimento de Pedro. A pergunta é sobre a mãe.)
+    - D) 2021 (por que está errada: Na conta 1984 + 40, as unidades não mudam (4 + 0 = 4), então o ano termina em 4.)
     - Acerto: Correto! Como a mãe nasceu em 1984, ela completou 40 anos em 1984 + 40 = 2024.
     - Erro: A resposta certa é 2024. O ano de nascimento de Pedro (2011) é uma informação extra; basta somar 1984 + 40.
     - Obs.: ____________________
 
 - [ ] **b01_q13** (difícil, contextualizada) Uma loja tinha 1.250 camisetas no estoque. Na segunda-feira vendeu 380, na terça-feira vendeu 415 e na quarta-feira recebeu uma reposição de 300 camisetas. Quantas camisetas há no estoque agora?
-    - A) 1.345
-    - B) 455
-    - C) 855
+    - A) 2.345 (por que está errada: As vendas foram somadas, mas vender tira camisetas do estoque.)
+    - B) 455 (por que está errada: Faltou somar a reposição de 300 camisetas que chegou na quarta.)
+    - C) 155 (por que está errada: A reposição foi subtraída, mas ela acrescenta camisetas.)
     - D) 755  **(correta)**
     - Acerto: Correto! 1.250 − 380 − 415 = 455; somando a reposição de 300, temos 755 camisetas.
     - Erro: A resposta certa é 755. Subtraia as vendas (1.250 − 380 − 415 = 455) e depois some a reposição (+ 300 = 755).
@@ -167,17 +167,17 @@ Obs.: ____________________
 
 - [ ] **b01_q14** (difícil) A soma de dois números é 950. Se um dos números for aumentado em 120 e o outro for diminuído em 75, qual será a nova soma?
     - A) 995  **(correta)**
-    - B) 905
-    - C) 1.145
-    - D) 755
+    - B) 905 (por que está errada: Os sinais foram trocados: o número foi aumentado em 120 e diminuído em 75.)
+    - C) 1.145 (por que está errada: Os 75 foram somados, mas um dos números foi diminuído.)
+    - D) 755 (por que está errada: Os 120 foram subtraídos, mas um dos números foi aumentado.)
     - Acerto: Correto! O ganho líquido na soma é +120 − 75 = +45. Logo, 950 + 45 = 995.
     - Erro: A resposta certa é 995. Somamos 120 ao total (1.070) e subtraímos 75 em seguida (1.070 − 75 = 995).
     - Obs.: ____________________
 
 - [ ] **b01_q15** (difícil, contextualizada) Na tabela de pontos de uma gincana, a Equipe Azul tem 1.480 pontos e a Equipe Verde tem 1.195 pontos. Na última prova, a Equipe Verde ganhou 350 pontos e a Equipe Azul ganhou 90 pontos. Quem venceu e por qual diferença de pontos?
-    - A) Equipe Verde, por 25 pontos
-    - B) Equipe Azul, por 55 pontos
-    - C) Equipe Verde, por 65 pontos
+    - A) Equipe Verde, por 25 pontos (por que está errada: A diferença está certa, mas o vencedor não. A Azul ficou com 1.570 e a Verde com 1.545.)
+    - B) Equipe Azul, por 55 pontos (por que está errada: Confira a Verde: 1.195 + 350 = 1.545 (9 + 5 = 14, vai 1).)
+    - C) Equipe Verde, por 65 pontos (por que está errada: A Verde ganhou mais pontos na última prova, mas não o bastante para passar a Azul.)
     - D) Equipe Azul, por 25 pontos  **(correta)**
     - Acerto: Correto! Azul ficou com 1.480 + 90 = 1.570 e Verde com 1.195 + 350 = 1.545. Diferença: 1.570 − 1.545 = 25 pontos.
     - Erro: A resposta certa é Equipe Azul, por 25 pontos. Azul: 1.480 + 90 = 1.570; Verde: 1.195 + 350 = 1.545. A diferença é 25.
