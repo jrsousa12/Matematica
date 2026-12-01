@@ -32,7 +32,7 @@
         "enunciado": "Uma escola recebeu 420 livros novos e passou a ter 1.150 livros na biblioteca. Quantos livros já existiam antes?",
         "passos": [
           "Passo 1: Queremos saber a quantidade inicial antes do acréscimo, então fazemos 1.150 − 420.",
-          "Passo 2: Unidades: 0 − 0 = 0. Dezenas: 5 − 2 = 3. Centenas: 11 − 4 = 7.",
+          "Passo 2: Unidades: 0 − 0 = 0. Dezenas: 5 − 2 = 3. Centenas: 1 milhar e 1 centena formam 11 centenas; 11 − 4 = 7.",
           "Resposta: Já existiam 730 livros."
         ]
       }

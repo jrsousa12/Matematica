@@ -23,7 +23,8 @@ for (const b of blocosLista.sort((x, y) => x.ordem - y.ordem)) {
   L.push('### Questões', '');
   for (const q of questoes.filter((x) => x.bloco_id === b.id)) {
     L.push(`- [ ] **${q.id}** (${dif[q.dificuldade] || q.dificuldade}${q.contextualizada ? ', contextualizada' : ''}) ${limpa(q.enunciado)}`);
-    q.alternativas.forEach((a, i) => L.push(`    - ${'ABCD'[i]}) ${limpa(a)}${'ABCD'[i] === q.correta ? '  **(correta)**' : ''}`));
+    const motivo = (x) => (q.explicacao_alternativas?.[x] ? ` (por que está errada: ${limpa(q.explicacao_alternativas[x])})` : '');
+    q.alternativas.forEach((a, i) => L.push(`    - ${'ABCD'[i]}) ${limpa(a)}${'ABCD'[i] === q.correta ? '  **(correta)**' : motivo('ABCD'[i])}`));
     L.push(`    - Acerto: ${limpa(q.explicacao_acerto)}`, `    - Erro: ${limpa(q.explicacao_erro)}`, '    - Obs.: ____________________', '');
   }
 }

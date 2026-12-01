@@ -37,6 +37,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 - **Desafio diário:** 1 por dia (`config.desafio_data`), questão difícil do bloco atual ou anteriores; +15 XP só se acertar. Não conta para streak.
 - **Código da turma** vem de `blocos.json` (`turma.codigo`); o onboarding só aceita esse código.
 - **Lembrete de exportação:** a partir de 7 dias desde a última exportação (ou desde o cadastro).
+- **Motivo por alternativa errada** (pedido do professor, 01/12/2026): campo opcional `explicacao_alternativas` na questão, `{ "A": "...", ... }` só com as 3 letras erradas. Na prática, quem erra vê "Por que a X está errada" e depois a `explicacao_erro`. O `conferir-teoria.mjs` valida o campo e avisa quantas questões ainda não o têm.
 
 ## Formato do conteúdo (o que `seed.js` espera)
 
@@ -76,7 +77,8 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
   "enunciado": "Quanto é 2.345 + 1.432?",
   "alternativas": ["3.677", "3.777", "913", "3.787"],
   "correta": "B",
-  "explicacao_acerto": "...", "explicacao_erro": "..."
+  "explicacao_acerto": "...", "explicacao_erro": "...",
+  "explicacao_alternativas": { "A": "...", "C": "...", "D": "..." }
 }]
 ```
 - `correta` é a **letra** (A–D); `alternativas` em ordem A–D, sem embaralhamento no app. Se o conteúdo vier com `correta` igual ao texto da alternativa, converta para a letra.

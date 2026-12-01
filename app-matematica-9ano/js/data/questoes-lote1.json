@@ -111,7 +111,7 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Com as trocas nas dezenas e centenas, 1.408 − 659 = 749.",
-    "explicacao_erro": "A resposta certa é 749. Cuidado ao subtrair 0 − 5 nas dezenas: é preciso emprestar da centena (que vira 3, tornando a dezena 9)."
+    "explicacao_erro": "A resposta certa é 749. Nas unidades, 8 é menor que 9 e a dezena é 0: trocamos 1 centena por 10 dezenas e 1 dezena por 10 unidades (18 − 9 = 9). Dezenas: 9 − 5 = 4. Nas centenas, 3 é menor que 6: trocamos 1 milhar por 10 centenas (13 − 6 = 7)."
   },
   {
     "id": "b01_q07",
@@ -174,7 +174,7 @@
     "id": "b01_q10",
     "bloco_id": 1,
     "tipo": "multipla_escolha",
-    "dificuldade": "media",
+    "dificuldade": "dificil",
     "contextualizada": true,
     "habilidade_saeb": "D19",
     "ativa": true,
@@ -212,7 +212,7 @@
     "id": "b01_q12",
     "bloco_id": 1,
     "tipo": "multipla_escolha",
-    "dificuldade": "dificil",
+    "dificuldade": "media",
     "contextualizada": true,
     "habilidade_saeb": "D19",
     "ativa": true,
