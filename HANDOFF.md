@@ -12,13 +12,13 @@ aqui está só o que foi feito, as decisões tomadas e o que falta.
 | `materiais/avaliacao-diagnostica.md` | Avaliação diagnóstica Pré (Versão A) e Pós (Versão B), 20 questões SAEB, com gabarito. Gabarito conferido e redistribuído (5 A, 5 B, 5 C e 5 D em cada versão; "Todos/Todas..." fica sempre em D). É material de papel, o app não usa. |
 | Ícones PNG do PWA | Gerados a partir de `icons/icone.svg`. |
 | `painel-professor-9ano/` | **Partes 3.1 a 3.7 prontas e testadas:** casca com 4 abas, validador em 4 níveis com avisos leves, importação em lote com desfazer, aba Painel (4 cards, busca, filtros, tabela com mini-mapa de blocos e detecção de risco) e modal de detalhe do aluno (clique no nome), aba Exportar com relatório CSV e PDF, aba Configurações (código e nome da turma, metas, limites de risco, backup, restauração e apagar dados). **Painel completo.** |
-| Testes automatizados | `app-matematica-9ano/tests/e2e-aluno.mjs` (Playwright, ponta a ponta). Unitários (`tests/motor-*.test.mjs`, `node --test`, 52 testes passando): streak, gamification, adaptive e session-builder. `tests/motor-cadastro.test.mjs` cobre as partes puras de `cadastro` (com Dexie falso). Falta `session-runner` e `resumos` (usam o repositório/Dexie; só o e2e cobre). |
+| Testes automatizados | `app-matematica-9ano/tests/e2e-aluno.mjs` (Playwright, ponta a ponta). Unitários (`tests/motor-*.test.mjs`, `node --test`, 65 testes passando no app e 27 no painel): streak, gamification, adaptive, session-builder, cadastro, `session-runner` e `resumos` (estes com banco falso em memória). |
 
 ## Motores (ferramentas/)
 
 - `verificar.mjs`: regra dos 300 linhas, `ARQUIVOS` do `sw.js` e testes unitários. Exceções de tamanho ficam na constante `EXCECOES`.
 - `gerar-snapshots.mjs` + `simulador.mjs`: alunos fictícios (nomes "Aluno Teste NN", RA 900001 em diante) simulados desde 16/02/2026 com as regras reais de streak, XP, domínio e badges. Mesma semente gera os mesmos arquivos. Em `problemas/`: JSON quebrado, arquivo que não é snapshot, schema 2.0, sem RA, tipo errado, turma diferente e 3 casos de aviso leve (XP ×10, data futura, domínio 100% incoerente com as respostas).
-- Ainda não criado: conferidor de conteúdo dos lotes (fazer quando houver conteúdo novo ou correção).
+- `conferir-calculo.mjs`, `conferir-teoria.mjs` e `conferir-diagnostica.mjs`: conferidores de conteúdo (gabarito, padrão da seção 2.2 e avaliação diagnóstica). O `verificar.mjs` roda os três.
 
 ## Regras obrigatórias (da especificação)
 

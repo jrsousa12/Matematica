@@ -13,7 +13,7 @@ const APP = join(RAIZ, 'app-matematica-9ano');
 const LIMITE_IDEAL = 250;
 const LIMITE = 300;
 // Arquivos acima do limite com decisão pendente do dono (viram AVISO, não FALHA).
-const EXCECOES = { 'app-matematica-9ano/css/componentes.css': 'aguarda decisão do dono' };
+const EXCECOES = {};
 const IGNORAR = new Set(['vendor', 'node_modules', '.git', 'saida', 'data']);
 
 let falhas = 0;
