@@ -50,6 +50,19 @@ const letras = Object.fromEntries(LETRAS.map((l) => [l, questoes.filter((q) => q
 const media = questoes.length / 4;
 LETRAS.forEach((l) => { if (Math.abs(letras[l] - media) > media * 0.15) aviso(`letra ${l} é a certa em ${letras[l]} questões (média ${media.toFixed(1)}); redistribuir`); });
 
+// Posição numérica da correta entre as 4 alternativas (só questões 100% numéricas): o ideal é ~25% em cada posição.
+const numero = (t) => { const m = String(t).replace(/<[^>]+>/g, '').replace(/\./g, '').replace(',', '.').replace('−', '-').match(/-?\d+(\.\d+)?/); return m ? Number(m[0]) : null; };
+const posicoes = [0, 0, 0, 0];
+for (const q of questoes) {
+  const v = q.alternativas.map(numero);
+  if (v.some((x) => x === null) || new Set(v).size < 4) continue;
+  posicoes[v.filter((x) => x < v['ABCD'.indexOf(q.correta)]).length]++;
+}
+const totalNum = posicoes.reduce((a, b) => a + b, 0);
+posicoes.forEach((n, i) => {
+  if (Math.abs(n - totalNum / 4) > totalNum / 4 * 0.3) aviso(`valor numérico da correta é o ${['menor', '2º menor', '2º maior', 'maior'][i]} em ${n} de ${totalNum} questões (ideal ~${(totalNum / 4).toFixed(0)}); variar os distratores`);
+});
+
 if (!falhas && !avisos) console.log(`OK     estrutura: ${questoes.length} questões, letras ${LETRAS.map((l) => `${l} ${letras[l]}`).join(', ')}`);
 console.log(falhas ? `\n${falhas} falha(s), ${avisos} aviso(s).` : avisos ? `\n${avisos} aviso(s).` : '\nTudo certo.');
 process.exit(falhas ? 1 : 0);

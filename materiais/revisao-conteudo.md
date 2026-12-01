@@ -883,10 +883,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **b05_q13** (difícil, contextualizada) Para uma festa, 4 amigos dividiram igualmente uma conta de R$ 180 e cada um ainda deu R$ 5 de gorjeta ao garçom. Quanto cada amigo gastou no total?
-    - A) R$ 50  **(correta)**
+    - A) R$ 50,00  **(correta)**
     - B) R$ 46,25 (por que está errada: A gorjeta também foi dividida por 4. Cada amigo deu R$ 5 inteiros: 45 + 5.)
-    - C) R$ 40 (por que está errada: A gorjeta foi subtraída. Ela é um gasto a mais: 45 + 5.)
-    - D) R$ 65 (por que está errada: Cada amigo recebeu a gorjeta de todos (4 × 5 = 20). Cada um deu só R$ 5.)
+    - C) R$ 40,00 (por que está errada: A gorjeta foi subtraída. Ela é um gasto a mais: 45 + 5.)
+    - D) R$ 65,00 (por que está errada: Cada amigo recebeu a gorjeta de todos (4 × 5 = 20). Cada um deu só R$ 5.)
     - Acerto: Correto! 180 ÷ 4 + 5 = 45 + 5 = 50 reais por pessoa.
     - Erro: A resposta certa é R$ 50. Primeiro divide a conta por 4 (180 ÷ 4 = 45) e depois soma os R$ 5 individuais de gorjeta (50).
     - Obs.: ____________________
@@ -1145,7 +1145,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **b07_q02** (fácil) Calcule (7/9) − (4/9) e simplifique o resultado.
-    - A) (3/0) (por que está errada: Os denominadores também foram subtraídos (9 − 9 = 0). O 9 se mantém.)
+    - A) (3/9) (por que está errada: A subtração está certa (3/9), mas o enunciado pede o resultado simplificado: dividindo por 3, 3/9 = 1/3.)
     - B) (11/9) (por que está errada: Foi feita a soma. A conta é subtração: 7 − 4 = 3.)
     - C) (1/3)  **(correta)**
     - D) (3/18) (por que está errada: Os denominadores foram somados. Com denominadores iguais, o 9 se mantém.)
@@ -1443,7 +1443,7 @@ Obs.: ____________________
 
 - [ ] **b08_q15** (difícil, contextualizada) Um recipiente com (3/2) de litro de detergente será usado para encher frascos menores de (3/10) de litro cada. Quantos frascos completos poderão ser enchidos?
     - A) (9/20) de frasco (por que está errada: Foi feito (3/2) × (3/10). Para saber quantos frascos, divide-se.)
-    - B) 15 frascos (por que está errada: Faltou o 3 do denominador: (3/2) × (10/3) = (30/6) = 5.)
+    - B) 15 frascos (por que está errada: O 3 do numerador do segundo fator ficou fora da conta de baixo: 30 ÷ 2 = 15. O correto é 30 ÷ 6 = 5.)
     - C) 5 frascos  **(correta)**
     - D) (1/5) de frasco (por que está errada: A ordem foi trocada: a conta é (3/2) ÷ (3/10).)
     - Acerto: Correto! ((3/2)) ÷ ((3/10)) = ((3/2)) × ((10/3)) = (30/6) = 5 frascos.
@@ -1540,13 +1540,13 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 6,60. De 13,40 para 14,00 faltam 0,60; de 14 para 20 faltam 6. Total: R$ 6,60.
     - Obs.: ____________________
 
-- [ ] **b09_q06** (média, contextualizada) Pedro tinha R$ 10,00 e comprou um lanche de R$ 3,65. Quantos reais sobraram?
-    - A) 7,35 (por que está errada: Depois da troca, o 10 vira 9: 9 − 3 = 6, e não 7.)
-    - B) 7,65 (por que está errada: Foram tirados só os R$ 3. Os 65 centavos também precisam ser subtraídos.)
-    - C) 6,35  **(correta)**
-    - D) 6,45 (por que está errada: Confira os centavos: 100 − 65 = 35.)
-    - Acerto: Correto! Escrevendo 10,00 − 3,65, encontramos R$ 6,35.
-    - Erro: A resposta certa é 6,35. Transforme 10 em 10,00 antes de subtrair 3,65, alinhando as vírgulas.
+- [ ] **b09_q06** (média, contextualizada) Ana comprou 3 canetas de R$ 2,40 cada e pagou com uma nota de R$ 10,00. Quanto ela recebeu de troco?
+    - A) R$ 7,20 (por que está errada: Parou na multiplicação: 3 × 2,40 = 7,20 é o gasto, não o troco. Falta subtrair de 10,00.)
+    - B) R$ 3,80 (por que está errada: A multiplicação foi errada (3 × 2,40 = 7,20, e não 6,20). Confira as casas decimais.)
+    - C) R$ 2,80  **(correta)**
+    - D) R$ 17,20 (por que está errada: O gasto foi somado ao valor pago. O troco é o que sobra: 10,00 − 7,20.)
+    - Acerto: Correto! Primeiro, 3 × 2,40 = 7,20. Depois, o troco é 10,00 − 7,20 = R$ 2,80.
+    - Erro: A resposta certa é R$ 2,80. Calcule primeiro o total das canetas (3 × 2,40) e só depois subtraia de R$ 10,00.
     - Obs.: ____________________
 
 - [ ] **b09_q07** (média) Qual é o produto 1,4 × 0,6?

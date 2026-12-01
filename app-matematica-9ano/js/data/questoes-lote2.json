@@ -657,10 +657,10 @@
     "ativa": true,
     "enunciado": "Para uma festa, 4 amigos dividiram igualmente uma conta de R$ 180 e cada um ainda deu R$ 5 de gorjeta ao garçom. Quanto cada amigo gastou no total?",
     "alternativas": [
-      "R$ 50",
+      "R$ 50,00",
       "R$ 46,25",
-      "R$ 40",
-      "R$ 65"
+      "R$ 40,00",
+      "R$ 65,00"
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! 180 ÷ 4 + 5 = 45 + 5 = 50 reais por pessoa.",

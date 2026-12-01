@@ -33,7 +33,7 @@
     "ativa": true,
     "enunciado": "Calcule <span class=\"frac\"><span>7</span><span>9</span></span> − <span class=\"frac\"><span>4</span><span>9</span></span> e simplifique o resultado.",
     "alternativas": [
-      "<span class=\"frac\"><span>3</span><span>0</span></span>",
+      "<span class=\"frac\"><span>3</span><span>9</span></span>",
       "<span class=\"frac\"><span>11</span><span>9</span></span>",
       "<span class=\"frac\"><span>1</span><span>3</span></span>",
       "<span class=\"frac\"><span>3</span><span>18</span></span>"
@@ -42,7 +42,7 @@
     "explicacao_acerto": "Correto! <span class=\"frac\"><span>7</span><span>9</span></span> − <span class=\"frac\"><span>4</span><span>9</span></span> = <span class=\"frac\"><span>3</span><span>9</span></span>. Simplificando por 3, obtemos <span class=\"frac\"><span>1</span><span>3</span></span>.",
     "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>3</span></span>. Subtraindo os numeradores temos <span class=\"frac\"><span>3</span><span>9</span></span>, que dividido por 3 em cima e embaixo dá <span class=\"frac\"><span>1</span><span>3</span></span>.",
     "explicacao_alternativas": {
-      "A": "Os denominadores também foram subtraídos (9 − 9 = 0). O 9 se mantém.",
+      "A": "A subtração está certa (3/9), mas o enunciado pede o resultado simplificado: dividindo por 3, 3/9 = 1/3.",
       "B": "Foi feita a soma. A conta é subtração: 7 − 4 = 3.",
       "D": "Os denominadores foram somados. Com denominadores iguais, o 9 se mantém."
     }
@@ -715,7 +715,7 @@
     "explicacao_erro": "A resposta certa é 5 frascos. Dividimos o total pela capacidade de cada frasco: (<span class=\"frac\"><span>3</span><span>2</span></span>) × (<span class=\"frac\"><span>10</span><span>3</span></span>) = <span class=\"frac\"><span>30</span><span>6</span></span> = 5.",
     "explicacao_alternativas": {
       "A": "Foi feito <span class=\"frac\"><span>3</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>10</span></span>. Para saber quantos frascos, divide-se.",
-      "B": "Faltou o 3 do denominador: <span class=\"frac\"><span>3</span><span>2</span></span> × <span class=\"frac\"><span>10</span><span>3</span></span> = <span class=\"frac\"><span>30</span><span>6</span></span> = 5.",
+      "B": "O 3 do numerador do segundo fator ficou fora da conta de baixo: 30 ÷ 2 = 15. O correto é 30 ÷ 6 = 5.",
       "D": "A ordem foi trocada: a conta é <span class=\"frac\"><span>3</span><span>2</span></span> ÷ <span class=\"frac\"><span>3</span><span>10</span></span>."
     }
   },
@@ -847,20 +847,20 @@
     "contextualizada": true,
     "habilidade_saeb": "D25",
     "ativa": true,
-    "enunciado": "Pedro tinha R$ 10,00 e comprou um lanche de R$ 3,65. Quantos reais sobraram?",
+    "enunciado": "Ana comprou 3 canetas de R$ 2,40 cada e pagou com uma nota de R$ 10,00. Quanto ela recebeu de troco?",
     "alternativas": [
-      "7,35",
-      "7,65",
-      "6,35",
-      "6,45"
+      "R$ 7,20",
+      "R$ 3,80",
+      "R$ 2,80",
+      "R$ 17,20"
     ],
     "correta": "C",
-    "explicacao_acerto": "Correto! Escrevendo 10,00 − 3,65, encontramos R$ 6,35.",
-    "explicacao_erro": "A resposta certa é 6,35. Transforme 10 em 10,00 antes de subtrair 3,65, alinhando as vírgulas.",
+    "explicacao_acerto": "Correto! Primeiro, 3 × 2,40 = 7,20. Depois, o troco é 10,00 − 7,20 = R$ 2,80.",
+    "explicacao_erro": "A resposta certa é R$ 2,80. Calcule primeiro o total das canetas (3 × 2,40) e só depois subtraia de R$ 10,00.",
     "explicacao_alternativas": {
-      "A": "Depois da troca, o 10 vira 9: 9 − 3 = 6, e não 7.",
-      "B": "Foram tirados só os R$ 3. Os 65 centavos também precisam ser subtraídos.",
-      "D": "Confira os centavos: 100 − 65 = 35."
+      "A": "Parou na multiplicação: 3 × 2,40 = 7,20 é o gasto, não o troco. Falta subtrair de 10,00.",
+      "B": "A multiplicação foi errada (3 × 2,40 = 7,20, e não 6,20). Confira as casas decimais.",
+      "D": "O gasto foi somado ao valor pago. O troco é o que sobra: 10,00 − 7,20."
     }
   },
   {
