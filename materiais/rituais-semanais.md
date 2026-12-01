@@ -13,7 +13,7 @@ Regra de ouro: **1 decisão por semana**, sem cobrança pública e sem ranking.
 | Fim de semana | 30 a 45 min | Importar os arquivos no painel, olhar os 5 indicadores abaixo e **tomar 1 decisão** para a semana seguinte. |
 
 ## Os 5 indicadores do fim de semana
-O painel mostra os 4 primeiros em cards. O 5º você calcula olhando a coluna "Última exportação" da tabela (quantos alunos exportaram nesta semana, dividido pelo total).
+O painel mostra os 5 em cards (o 5º é "Exportação da semana", que conta quem exportou nos últimos 7 dias).
 
 1. **Alunos ativos** (fizeram missão nos últimos 7 dias).
 2. **Sessões por semana por aluno ativo** (meta 3 ou mais).

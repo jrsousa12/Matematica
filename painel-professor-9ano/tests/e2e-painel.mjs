@@ -95,6 +95,9 @@ try {
   const cards = await page.$$eval('.resumo__valor', (e) => e.map((x) => x.textContent));
   confere('card Alunos ativos bate', cards[0] === `${ativos} de ${turma.length}`, `${cards[0]} esperado ${ativos} de ${turma.length}`);
   confere('card Alunos em risco bate', cards[3] === String(emRisco), `${cards[3]} esperado ${emRisco}`);
+  const exportaram = turma.filter((s) => s.export_log.ultima_exportacao.slice(0, 10) >= '2026-03-15').length;
+  const taxa = `${Math.round((exportaram / turma.length) * 100)}%`;
+  confere('card Exportação da semana bate', cards[4] === taxa, `${cards[4]} esperado ${taxa}`);
   confere('tabela tem 1 linha por aluno', (await page.$$('#tabela tbody tr')).length === turma.length);
   const faixas = await page.$$eval('#tabela tbody tr td:nth-child(4)', (tds) => tds.map((t) => t.textContent.trim()));
   confere('coluna Uso mostra a faixa de adesão de cada aluno', faixas.length === turma.length && faixas.every((f) => /^(Alta|Média|Baixa) adesão$/.test(f)));

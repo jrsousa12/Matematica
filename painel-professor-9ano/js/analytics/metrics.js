@@ -6,6 +6,8 @@ import { detectarRisco } from './risk-detector.js';
 
 export const TOTAL_BLOCOS = 10;
 const DIAS_ATIVO = 7;
+const DIAS_EXPORTACAO = 7; // "exportou na semana" = última exportação nos últimos 7 dias (contando hoje)
+export const META_EXPORTACAO = 90; // taxa de exportação semanal da especificação (seção 1), em %
 
 const dia = (iso) => String(iso).slice(0, 10);
 const media = (lista) => (lista.length ? lista.reduce((a, b) => a + b, 0) / lista.length : null);
@@ -57,7 +59,8 @@ function calcularAluno(item, periodo, semanas, hojeDia, config) {
   };
 }
 
-// Resumo da turma para os 4 cards: ativos, sessões por semana (por aluno ativo), acerto médio e alunos em risco.
+// Resumo da turma para os 5 cards: ativos, sessões por semana (por aluno ativo), acerto médio, alunos em risco
+// e taxa de exportação da semana (relativa a hoje, não ao período do filtro).
 export function calcularTurma(itens, filtro, hojeDia, config) {
   const periodo = resolverPeriodo(filtro, itens, hojeDia);
   const semanas = Math.max(1, (diferencaDias(periodo.inicio, periodo.fim) + 1) / 7);
@@ -72,7 +75,9 @@ export function calcularTurma(itens, filtro, hojeDia, config) {
       ativos: ativos.length,
       sessoesPorSemana: media(ativos.map((a) => a.sessoesPorSemana)),
       acertoMedio: totalRespostas ? Math.round((totalAcertos / totalRespostas) * 100) : null,
-      emRisco: alunos.filter((a) => a.risco.nivel !== 'ok').length
+      emRisco: alunos.filter((a) => a.risco.nivel !== 'ok').length,
+      exportaram: alunos.filter((a) => a.diasSemExportar < DIAS_EXPORTACAO).length,
+      taxaExportacao: alunos.length ? Math.round((alunos.filter((a) => a.diasSemExportar < DIAS_EXPORTACAO).length / alunos.length) * 100) : null
     }
   };
 }
