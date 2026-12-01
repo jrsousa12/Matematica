@@ -18,6 +18,7 @@ aqui está só o que foi feito, as decisões tomadas e o que falta.
 
 - `verificar.mjs`: regra dos 300 linhas, `ARQUIVOS` do `sw.js` e testes unitários. Exceções de tamanho ficam na constante `EXCECOES`.
 - `gerar-snapshots.mjs` + `simulador.mjs`: alunos fictícios (nomes "Aluno Teste NN", RA 900001 em diante) simulados desde 16/02/2026 com as regras reais de streak, XP, domínio e badges. Mesma semente gera os mesmos arquivos. Em `problemas/`: JSON quebrado, arquivo que não é snapshot, schema 2.0, sem RA, tipo errado, turma diferente e 3 casos de aviso leve (XP ×10, data futura, domínio 100% incoerente com as respostas).
+- `buscar.mjs`: buscador de linhas para não ler arquivos grandes inteiros (padrão, intervalo, `--id` de questão/bloco, `--resumo`). Uso em "Comandos úteis" do `CLAUDE.md`.
 - `conferir-calculo.mjs`, `conferir-teoria.mjs` e `conferir-diagnostica.mjs`: conferidores de conteúdo (gabarito, padrão da seção 2.2 e avaliação diagnóstica). O `verificar.mjs` roda os três.
 
 ## Regras obrigatórias (da especificação)
