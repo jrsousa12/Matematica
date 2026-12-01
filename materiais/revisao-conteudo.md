@@ -492,7 +492,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 11. Na reta numérica, de −4 até +7 existem 4 + 7 = 11 unidades de distância.
     - Obs.: ____________________
 
-- [ ] **b03_q10** (média) Resolva a expressão: −10 + 18 − 12 + 3.
+- [ ] **b03_q10** (difícil) Resolva a expressão: −10 + 18 − 12 + 3.
     - A) 1 (por que está errada: Os positivos somam 21 e os negativos −22. O negativo é maior, então o resultado é −1.)
     - B) −7 (por que está errada: O +3 foi subtraído. No fim é −4 + 3 = −1.)
     - C) −1  **(correta)**
@@ -510,7 +510,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 2º andar. Fazemos −2 + 7 = 5, e depois 5 − 3 = 2.
     - Obs.: ____________________
 
-- [ ] **b03_q12** (difícil, contextualizada) Em uma cidade fria, a temperatura mínima foi de −6 °C e a máxima foi de +9 °C. Qual foi a amplitude térmica (diferença entre a máxima e a mínima) nesse dia?
+- [ ] **b03_q12** (média, contextualizada) Em uma cidade fria, a temperatura mínima foi de −6 °C e a máxima foi de +9 °C. Qual foi a amplitude térmica (diferença entre a máxima e a mínima) nesse dia?
     - A) 15 °C  **(correta)**
     - B) 3 °C (por que está errada: Foi feito 9 − 6, mas a mínima é −6: 9 − (−6) = 15.)
     - C) −15 °C (por que está errada: A amplitude é a máxima menos a mínima, e dá um valor positivo.)
@@ -672,7 +672,7 @@ Obs.: ____________________
     - Erro: A resposta certa é −24 °C. Como a temperatura cai 3 °C por hora (−3), em 8 horas temos 8 × (−3) = −24 °C.
     - Obs.: ____________________
 
-- [ ] **b04_q10** (média) Calcule o valor de (−80) ÷ (−5) ÷ (−2).
+- [ ] **b04_q10** (difícil) Calcule o valor de (−80) ÷ (−5) ÷ (−2).
     - A) 8 (por que está errada: (−80) ÷ (−5) = +16, e 16 ÷ (−2) dá negativo.)
     - B) −32 (por que está errada: A segunda divisão foi feita primeiro. Divisões seguidas vão da esquerda para a direita: 16 ÷ (−2) = −8.)
     - C) 16 (por que está errada: 16 é o resultado da primeira divisão. Falta dividir por −2: 16 ÷ (−2) = −8.)
@@ -708,7 +708,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 58 pontos. Calcule 14 × 5 = 70 e some com os pontos dos erros: 6 × (−2) = −12. Assim, 70 − 12 = 58.
     - Obs.: ____________________
 
-- [ ] **b04_q14** (difícil) Qual é o valor de (−1) × (−1) × (−1) × (−1) × (−1)?
+- [ ] **b04_q14** (média) Qual é o valor de (−1) × (−1) × (−1) × (−1) × (−1)?
     - A) 1 (por que está errada: São 5 fatores negativos (quantidade ímpar), então o resultado é negativo.)
     - B) −1  **(correta)**
     - C) −5 (por que está errada: Os −1 foram somados. A operação é multiplicação, e 1 × 1 sempre dá 1.)
@@ -999,7 +999,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (2/7). O denominador é o total de dias da semana (7) e o numerador são os dias de chuva (2).
     - Obs.: ____________________
 
-- [ ] **b06_q06** (média, contextualizada) João comeu (3/4) de uma pizza e Pedro comeu (5/8) de outra pizza do mesmo tamanho. Quem comeu mais pizza?
+- [ ] **b06_q06** (difícil, contextualizada) João comeu (3/4) de uma pizza e Pedro comeu (5/8) de outra pizza do mesmo tamanho. Quem comeu mais pizza?
     - A) Pedro, pois 5 é maior que 3 (por que está errada: Não basta olhar o numerador: quartos são pedaços maiores que oitavos.)
     - B) João, pois (3/4) equivale a (6/8)  **(correta)**
     - C) Os dois comeram a mesma quantidade (por que está errada: (3/4) = (6/8), que é maior que (5/8).)
@@ -1071,7 +1071,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 6. Multiplicando o denominador 3 por 1, 2, 3, 4, 5 e 6 obtemos denominadores 3, 6, 9, 12, 15 e 18 (todos menores que 20).
     - Obs.: ____________________
 
-- [ ] **b06_q14** (difícil, contextualizada) Uma jarra com capacidade de 1 litro contém 600 mL de suco. Qual fração irredutível representa a parte VAZIA da jarra?
+- [ ] **b06_q14** (média, contextualizada) Uma jarra com capacidade de 1 litro contém 600 mL de suco. Qual fração irredutível representa a parte VAZIA da jarra?
     - A) (3/5) (por que está errada: (3/5) é a parte cheia (600 mL). A pergunta pede a parte vazia.)
     - B) (6/10) (por que está errada: (6/10) é a parte cheia, e ainda não simplificada. A pergunta pede a parte vazia.)
     - C) (4/6) (por que está errada: Foi feito 400 sobre 600. O denominador é a jarra toda, 1.000 mL.)

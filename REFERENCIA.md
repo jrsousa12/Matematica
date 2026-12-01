@@ -38,6 +38,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 - **Código da turma** vem de `blocos.json` (`turma.codigo`); o onboarding só aceita esse código.
 - **Lembrete de exportação:** a partir de 7 dias desde a última exportação (ou desde o cadastro).
 - **Motivo por alternativa errada** (pedido do professor, 01/12/2026): campo opcional `explicacao_alternativas` na questão, `{ "A": "...", ... }` só com as 3 letras erradas. Na prática, quem erra vê "Por que a X está errada" e depois a `explicacao_erro`. Desde a versão 1.3.0 as 150 questões têm o campo, e o `conferir-teoria.mjs` o exige (questão nova sem ele dá FALHA). Alternativas erradas devem representar um erro real de aluno.
+- **Dificuldade revisada** (01/12/2026, `content_version` 1.3.1): trocas de rótulo entre pares do mesmo bloco, mantendo 5/6/4: b03_q12↔q10, b04_q14↔q10, b06_q14↔q06. Julgamento só pelo enunciado, sem dados de alunos; conferir depois com a taxa de acerto por questão.
 
 ## Formato do conteúdo (o que `seed.js` espera)
 
