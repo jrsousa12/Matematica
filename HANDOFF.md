@@ -69,7 +69,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 ```json
 {
   "content_version": "1.0.0",
-  "turma": { "codigo": "9A-2026", "nome": "9º Ano A" },
+  "turma": { "codigo": "9A-2027", "nome": "9º Ano A" },
   "lotes": ["lote1"],
   "blocos": [
     { "id": 1, "ordem": 1, "titulo": "Adição e subtração com naturais", "camada": "1 — Fundamentos", "descricao": "..." }
@@ -133,7 +133,7 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
 ## Decisões do painel
 
 - Banco `painel_matematica_9ano`. Tabelas de dados do aluno usam chave composta com o RA (`[ra+id]`, `[ra+bloco_id]`), para não colidir entre alunos.
-- Configuração padrão (`config`): turma `9A-2026`, meta 3 sessões/semana, meta de streak 3, risco com acerto < 50% e > 10 dias sem exportar.
+- Configuração padrão (`config`): turma `9A-2027`, meta 3 sessões/semana, meta de streak 3, risco com acerto < 50% e > 10 dias sem exportar.
 - **Validador (4 níveis):** 1 JSON válido; 2 estrutura do schema 1.0; 3 tipos e valores; 4 turma igual à configurada. Falhou um nível, os seguintes não rodam. Campos extras são aceitos. Avisos leves (não bloqueiam): data de exportação no futuro (tolerância 24 h), XP total maior que sessões + bônus de bloco (100) + desafio (15/dia) + 10, domínio do bloco diferente das respostas.
 - **Importação:** por RA vale a exportação mais recente, inclusive contra o que já está no banco (igual ou mais antiga é "ignorada"). Arquivos ignorados também mostram seus avisos. Desfazer vale só para o **último** lote (a foto dos anteriores é descartada); lote que não mudou nada não pode ser desfeito.
 - **Cards da aba Painel (escolha minha, a especificação só diz "4 cards"):** alunos ativos (missão nos 7 dias até o fim do período), sessões por semana por aluno ativo (meta 3), acerto médio do período, alunos em risco. Só sessões `missao` contam como prática; o `desafio` não.
@@ -154,7 +154,7 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
 
 - **RA (Registro do Aluno):** desligado por enquanto, por decisão do professor. Hoje o app não pede o RA no cadastro; ele cria sozinho um código aleatório de 6 caracteres (ex.: `K7Q2M9`, sem I, L, O, 0, 1), guardado em `perfil.ra`, que identifica o aluno no painel (aparece como "Código"). O contrato de dados (schema 1.0) não mudou: o campo `perfil.ra` continua existindo. Para religar: `EXIGIR_RA = true` em `app-matematica-9ano/js/motor/cadastro.js`, devolver o campo no `js/ui/onboarding.js` (label, input, erro e `ra: form.ra.value`), voltar o texto "nome, RA e acertos" do aviso e a linha do perfil, e trocar "Código" por "RA" nas telas do painel. Alunos já cadastrados com RA continuam funcionando (o valor antigo vira o código). O termo LGPD impresso já foi ajustado para o app sem RA: `materiais/termo-lgpd.md`.
 
-- **Código da turma:** desligado por decisão do professor (segue o mesmo molde do RA). O cadastro pede só nome e aceite do aviso; a turma é a do conteúdo (`meta.turma_codigo`, 9A-2026). Para religar: `EXIGIR_CODIGO_TURMA = true` em `app-matematica-9ano/js/motor/cadastro.js` e devolver o campo `codigo` em `js/ui/onboarding.js`. O validador do painel (nível 4) continua exigindo a turma igual à configurada, e o snapshot continua trazendo `turma_codigo`.
+- **Código da turma:** desligado por decisão do professor (segue o mesmo molde do RA). O cadastro pede só nome e aceite do aviso; a turma é a do conteúdo (`meta.turma_codigo`, 9A-2027). Para religar: `EXIGIR_CODIGO_TURMA = true` em `app-matematica-9ano/js/motor/cadastro.js` e devolver o campo `codigo` em `js/ui/onboarding.js`. O validador do painel (nível 4) continua exigindo a turma igual à configurada, e o snapshot continua trazendo `turma_codigo`.
 
 - **Fluxo com outra IA (adiado por decisão do professor, para economizar plano):** a cada etapa o Claude escreve um pedido de código completo (o que fazer, arquivos, regras do projeto, exemplos de entrada e saída, critério de pronto = `node ferramentas/verificar.mjs` passando); outra IA escreve o código; o professor cola no repositório e volta ao Claude só para revisar (`verificar.mjs`, testes e `git diff`). Plano: criar `materiais/modelo-pedido-codigo.md` e o primeiro pedido (coluna de faixa de uso no painel). Não iniciar sem o professor pedir.
 

@@ -18,4 +18,4 @@ Estudante: ___________________________ | Responsável: _________________________
 
 (  ) Autorizo a participação.
 
-Assinatura: ______________________ Data: ___/___/2026
+Assinatura: ______________________ Data: ___/___/2027

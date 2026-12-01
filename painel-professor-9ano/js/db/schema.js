@@ -19,7 +19,7 @@ db.version(1).stores({
 });
 
 export const CONFIG_PADRAO = {
-  turma_codigo: '9A-2026',
+  turma_codigo: '9A-2027',
   turma_nome: '9º Ano A',
   meta_sessoes_semana: 3,
   meta_streak: 3,

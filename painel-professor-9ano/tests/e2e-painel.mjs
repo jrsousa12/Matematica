@@ -132,7 +132,7 @@ try {
   const [dlCsv] = await Promise.all([page.waitForEvent('download'), page.click('#csv')]);
   const caminhoCsv = await dlCsv.path();
   const bytes = readFileSync(caminhoCsv);
-  confere('CSV tem BOM UTF-8 e nome do relatório', bytes[0] === 0xEF && bytes[1] === 0xBB && bytes[2] === 0xBF && /^relatorio_9A-2026_.*\.csv$/.test(dlCsv.suggestedFilename()), dlCsv.suggestedFilename());
+  confere('CSV tem BOM UTF-8 e nome do relatório', bytes[0] === 0xEF && bytes[1] === 0xBB && bytes[2] === 0xBF && /^relatorio_9A-2027_.*\.csv$/.test(dlCsv.suggestedFilename()), dlCsv.suggestedFilename());
   const linhasCsv = bytes.toString('utf8').trim().split('\r\n');
   confere('CSV tem cabeçalho e 24 alunos', linhasCsv.length === 25 && linhasCsv[0].includes('Código;Nome;Situação'), String(linhasCsv.length));
   const [dlPdf] = await Promise.all([page.waitForEvent('download'), page.click('#pdf')]);
@@ -153,7 +153,7 @@ try {
   const [dlBk] = await Promise.all([page.waitForEvent('download'), page.click('#baixar-backup')]);
   const caminhoBk = await dlBk.path();
   const bk = JSON.parse(readFileSync(caminhoBk, 'utf8'));
-  confere('backup traz 24 alunos e a config nova', bk.tabelas.alunos.length === 24 && bk.tabelas.config.some((c) => c.key === 'meta_streak' && c.value === 5) && /^backup-painel_9A-2026_.*\.json$/.test(dlBk.suggestedFilename()), dlBk.suggestedFilename());
+  confere('backup traz 24 alunos e a config nova', bk.tabelas.alunos.length === 24 && bk.tabelas.config.some((c) => c.key === 'meta_streak' && c.value === 5) && /^backup-painel_9A-2027_.*\.json$/.test(dlBk.suggestedFilename()), dlBk.suggestedFilename());
   await page.click('#resetar');
   await page.waitForFunction(() => /apagados/.test(document.getElementById('aviso-reset').textContent));
   await page.goto('http://localhost:8081/#/painel');

@@ -7,7 +7,7 @@
 ## PARTE 1 — VERSÃO A (PRÉ-PILOTO — SEMANA -1)
 
 **Escola:** __________________________________________________  
-**Nome:** _______________________________________ **RA:** ___________ **Turma:** ______ **Data:** ___/___/2026
+**Nome:** _______________________________________ **RA:** ___________ **Turma:** ______ **Data:** ___/___/2027
 
 > **Instruções:** Leia cada questão com atenção e marque apenas **uma** alternativa correta. Não use calculadora.
 
@@ -178,7 +178,7 @@
 *(Mesma matriz de habilidades e dificuldade da Versão A, com valores e contextos renovados)*
 
 **Escola:** __________________________________________________  
-**Nome:** _______________________________________ **RA:** ___________ **Turma:** ______ **Data:** ___/___/2026
+**Nome:** _______________________________________ **RA:** ___________ **Turma:** ______ **Data:** ___/___/2027
 
 ---
 
