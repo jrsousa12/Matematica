@@ -88,6 +88,14 @@ function verificarCalculo() {
   else linhas.forEach((l) => aviso(`motor de cálculo: ${l.slice(6)}`));
 }
 
+// (6) Avaliacao diagnostica (Pre e Pos): gabarito conferido com contas. Divergencia vira AVISO.
+function verificarDiagnostica() {
+  const r = spawnSync(process.execPath, ['ferramentas/conferir-diagnostica.mjs'], { cwd: RAIZ, encoding: 'utf8' });
+  const linhas = `${r.stdout}${r.stderr}`.split('\n').filter((l) => /^(FALHA|AVISO) /.test(l) && !/avaliação diagnóstica:/.test(l));
+  if (r.status === 0 && !linhas.length) ok('avaliação diagnóstica: gabarito das versões A e B confere com as contas');
+  else linhas.forEach((l) => aviso(`avaliação diagnóstica: ${l.slice(6)}`));
+}
+
 // (5) Motor de teoria: padrao da especificacao (licoes e questoes). Desvio vira AVISO (decisao do professor).
 function verificarTeoria() {
   const r = spawnSync(process.execPath, ['ferramentas/conferir-teoria.mjs'], { cwd: RAIZ, encoding: 'utf8' });
@@ -101,5 +109,6 @@ verificarSw();
 verificarTestes();
 verificarCalculo();
 verificarTeoria();
+verificarDiagnostica();
 console.log(falhas ? `\n${falhas} falha(s).` : '\nTudo certo.');
 process.exit(falhas ? 1 : 0);

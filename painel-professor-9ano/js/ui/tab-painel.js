@@ -6,7 +6,7 @@ import { lerConfig } from '../db/schema.js';
 import { calcularTurma, TOTAL_BLOCOS } from '../analytics/metrics.js';
 import { corDominio } from '../analytics/risk-detector.js';
 import { formatarDiaBr, hoje } from '../util/datas.js';
-import { esc, pilula, numeroBr } from './comum.js';
+import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
 import { abrirModalAluno } from './modal-aluno.js';
 
 const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
@@ -46,6 +46,7 @@ function linha(a) {
   return `<tr><td><button type="button" class="link-aluno" data-ra="${esc(a.ra)}">${esc(a.nome)}</button><br><span class="suave">Código ${esc(a.ra)}</span></td>
     <td>${pilula(rotulo, cor)}<div class="suave motivos">${esc(a.risco.motivos.join('; '))}</div></td>
     <td class="num">${numeroBr(a.sessoesPorSemana, 1)}</td>
+    <td>${pilula(...FAIXAS[a.faixa])}</td>
     <td class="num">${a.acerto === null ? '-' : `${a.acerto}%`}</td>
     <td class="num">${a.streak}</td>
     <td>${formatarDiaBr(a.ultimaExportacao)}</td>
@@ -55,7 +56,7 @@ function linha(a) {
 function htmlTabela(alunos) {
   if (!alunos.length) return '<p class="suave">Nenhum aluno corresponde aos filtros.</p>';
   return `<div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Aluno</th><th>Situação</th>
-    <th class="num">Sessões/sem.</th><th class="num">Acerto</th><th class="num">Streak</th><th>Última exportação</th><th>Blocos</th></tr></thead>
+    <th class="num">Sessões/sem.</th><th>Uso</th><th class="num">Acerto</th><th class="num">Streak</th><th>Última exportação</th><th>Blocos</th></tr></thead>
     <tbody>${alunos.map(linha).join('')}</tbody></table></div>`;
 }
 

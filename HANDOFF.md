@@ -128,7 +128,7 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
    - Motor de teoria pronto (`ferramentas/conferir-teoria.mjs`). Desvios do padrão ainda abertos, para o professor decidir: (a) ~~parágrafos com mais de 40 palavras~~ (feito: blocos 1 e 2 reescritos, `content_version` 1.1.3); (b) faltam questões contextualizadas: bloco 4 (6 de 7 a 8), bloco 5 (6 de 7 a 8), bloco 7 (7 de 9), bloco 8 (8 de 9), bloco 9 (8 de 9); (c) exemplo 3 do bloco 5 é conta pura, não problema contextualizado. **(b) e (c) aplicados** a partir de `materiais/propostas-contextualizadas.md`, aprovadas pelo professor (`content_version` 1.2.0). Os 3 motores (cálculo, teoria, testes) passam sem avisos.
    - Revisão pedagógica do conteúdo: ficha pronta em `materiais/revisao-conteudo.md` (gerada por `ferramentas/exportar-revisao.mjs`); falta o professor revisar e passar as correções.
 5. Publicação: workflow `.github/workflows/publicar.yml` pronto (página inicial na raiz, app em `/app-matematica-9ano/` e painel em `/painel-professor-9ano/`, GitHub Pages), testado em subpasta e offline. Publicado e conferido pelo professor (os três endereços abrem); passo a passo em `materiais/publicacao.md`.
-6. Ainda sem teste unitário: `session-runner`/`resumos` (unitários; dependem do Dexie, hoje cobertos só pelo e2e).
+6. ~~Testes de `session-runner` e `resumos`~~ (feito: `tests/motor-runner.test.mjs`, banco falso em memória). Também prontos: coluna "Uso" (faixa de adesão) na tabela do painel, `ferramentas/conferir-diagnostica.mjs` (gabarito Pré e Pós conferido) e `materiais/rituais-semanais.md` (rituais, survey da Semana 5 e marcos; rascunho para revisão do professor).
 
 ## Decisões do painel
 

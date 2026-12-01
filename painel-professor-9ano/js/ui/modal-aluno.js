@@ -3,10 +3,9 @@
 import { montarDetalhe } from '../analytics/detalhe-aluno.js';
 import { corDominio } from '../analytics/risk-detector.js';
 import { formatarDataHoraBr, formatarDiaBr } from '../util/datas.js';
-import { esc, pilula, numeroBr } from './comum.js';
+import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
 
 const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
-const FAIXAS = { alta: ['Alta adesão', 'verde'], media: ['Média adesão', 'amarelo'], baixa: ['Baixa adesão', 'vermelho'] };
 
 const fato = (rotulo, valor) => `<div class="fato"><dt>${rotulo}</dt><dd>${valor}</dd></div>`;
 

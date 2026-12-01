@@ -96,6 +96,9 @@ try {
   confere('card Alunos ativos bate', cards[0] === `${ativos} de ${turma.length}`, `${cards[0]} esperado ${ativos} de ${turma.length}`);
   confere('card Alunos em risco bate', cards[3] === String(emRisco), `${cards[3]} esperado ${emRisco}`);
   confere('tabela tem 1 linha por aluno', (await page.$$('#tabela tbody tr')).length === turma.length);
+  const faixas = await page.$$eval('#tabela tbody tr td:nth-child(4)', (tds) => tds.map((t) => t.textContent.trim()));
+  confere('coluna Uso mostra a faixa de adesão de cada aluno', faixas.length === turma.length && faixas.every((f) => /^(Alta|Média|Baixa) adesão$/.test(f)));
+  confere('as 3 faixas de uso aparecem nos dados de teste', new Set(faixas).size === 3);
   confere('mini-mapa tem 10 blocos por aluno', (await page.$$('#tabela tbody tr:first-child .mapa__bloco')).length === 10);
 
   await page.fill('input[name=busca]', '900005');
