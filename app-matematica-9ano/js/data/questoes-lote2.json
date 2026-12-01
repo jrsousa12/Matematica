@@ -376,7 +376,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Primeiro multiplicamos 3 × 5 = 15, depois somamos 4 + 15 = 19.",
-    "explicacao_erro": "A resposta certa é 19. Nunca some antes de multiplicar: faça primeiro 3 × 5 = 15 e depois 4 + 15 = 19."
+    "explicacao_erro": "A resposta certa é 19. Nunca some antes de multiplicar: faça primeiro 3 × 5 = 15 e depois 4 + 15 = 19.",
+    "explicacao_alternativas": {
+      "A": "Foi somado 4 + 3 antes de multiplicar. A multiplicação vem primeiro: 3 × 5 = 15.",
+      "C": "Todos os números foram somados. O sinal entre 3 e 5 é de multiplicação.",
+      "D": "O 4 foi multiplicado pelo 5. Quem multiplica o 5 é o 3: 4 + 15 = 19."
+    }
   },
   {
     "id": "b05_q02",
@@ -395,7 +400,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! Todos pagaram o mesmo valor. Primeiro contamos as pessoas: 4 + 3 = 7, e 7 × 5 = 35 reais.",
-    "explicacao_erro": "A resposta certa é 35. Os 5 reais valem para cada pessoa, então primeiro somamos as pessoas (4 + 3 = 7) e depois multiplicamos por 5."
+    "explicacao_erro": "A resposta certa é 35. Os 5 reais valem para cada pessoa, então primeiro somamos as pessoas (4 + 3 = 7) e depois multiplicamos por 5.",
+    "explicacao_alternativas": {
+      "A": "Só as crianças pagaram R$ 5 nessa conta. Cada pessoa paga R$ 5: (4 + 3) × 5.",
+      "B": "Só os adultos pagaram R$ 5 nessa conta. Cada pessoa paga R$ 5: (4 + 3) × 5.",
+      "D": "Foi somado 4 + 3 + 5. O preço vale para cada uma das 7 pessoas: 7 × 5."
+    }
   },
   {
     "id": "b05_q03",
@@ -409,12 +419,17 @@
     "alternativas": [
       "2",
       "14",
-      "15",
+      "4",
       "6"
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Primeiro a divisão: 12 ÷ 3 = 4. Depois a subtração: 18 − 4 = 14.",
-    "explicacao_erro": "A resposta certa é 14. A divisão tem prioridade sobre a subtração: faça 12 ÷ 3 = 4 e depois 18 − 4 = 14."
+    "explicacao_erro": "A resposta certa é 14. A divisão tem prioridade sobre a subtração: faça 12 ÷ 3 = 4 e depois 18 − 4 = 14.",
+    "explicacao_alternativas": {
+      "A": "A subtração foi feita primeiro. A divisão vem antes: 12 ÷ 3 = 4.",
+      "C": "4 é só o resultado de 12 ÷ 3. Falta tirar de 18: 18 − 4 = 14.",
+      "D": "Foi feito só 18 − 12, ignorando a divisão por 3."
+    }
   },
   {
     "id": "b05_q04",
@@ -433,7 +448,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! 3 × 12 = 36 reais gastos; 50 − 36 = 14 reais de troco.",
-    "explicacao_erro": "A resposta certa é 50 − 3 × 12 = R$ 14. Primeiro calculamos o gasto (3 × 12 = 36) e subtraímos de 50."
+    "explicacao_erro": "A resposta certa é 50 − 3 × 12 = R$ 14. Primeiro calculamos o gasto (3 × 12 = 36) e subtraímos de 50.",
+    "explicacao_alternativas": {
+      "A": "Os parênteses mudam a conta para 47 × 12. O certo é tirar o gasto: 50 − 3 × 12.",
+      "B": "A expressão está certa, mas o valor não: 3 × 12 = 36 e 50 − 36 = 14.",
+      "C": "Comprar gasta dinheiro: o gasto é subtraído de 50, e não somado."
+    }
   },
   {
     "id": "b05_q05",
@@ -452,7 +472,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! Divisão e multiplicação têm a mesma prioridade; resolvemos da esquerda para a direita: 24 ÷ 4 = 6, e 6 × 2 = 12.",
-    "explicacao_erro": "A resposta certa é 12. Entre divisão e multiplicação, resolve-se quem vem primeiro da esquerda para a direita: 24 ÷ 4 = 6, depois 6 × 2 = 12."
+    "explicacao_erro": "A resposta certa é 12. Entre divisão e multiplicação, resolve-se quem vem primeiro da esquerda para a direita: 24 ÷ 4 = 6, depois 6 × 2 = 12.",
+    "explicacao_alternativas": {
+      "B": "A multiplicação foi feita primeiro. Divisão e multiplicação vão da esquerda para a direita.",
+      "C": "6 é o resultado de 24 ÷ 4. Falta multiplicar por 2.",
+      "D": "A divisão por 4 foi ignorada: 24 ÷ 4 = 6, e 6 × 2 = 12."
+    }
   },
   {
     "id": "b05_q06",
@@ -471,7 +496,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Parênteses: 8 + 4 = 12. Multiplicação: 2 × 12 = 24. Subtração: 30 − 24 = 6.",
-    "explicacao_erro": "A resposta certa é 6. Faça os parênteses (8 + 4 = 12), multiplique por 2 (24) e subtraia de 30 (30 − 24 = 6)."
+    "explicacao_erro": "A resposta certa é 6. Faça os parênteses (8 + 4 = 12), multiplique por 2 (24) e subtraia de 30 (30 − 24 = 6).",
+    "explicacao_alternativas": {
+      "A": "Foi feito 30 − 2 primeiro. A multiplicação vem antes da subtração: 2 × 12 = 24.",
+      "C": "Faltou multiplicar por 2: 2 × 12 = 24, e 30 − 24 = 6.",
+      "D": "Os parênteses foram ignorados (2 × 8 + 4 = 20). Primeiro 8 + 4 = 12."
+    }
   },
   {
     "id": "b05_q07",
@@ -490,7 +520,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! (−5) × 3 = −15 e 20 ÷ (−4) = −5. Somando: −15 + (−5) = −20.",
-    "explicacao_erro": "A resposta certa é −20. Resolva (−5) × 3 = −15 e 20 ÷ (−4) = −5 separadamente, depois junte: −15 − 5 = −20."
+    "explicacao_erro": "A resposta certa é −20. Resolva (−5) × 3 = −15 e 20 ÷ (−4) = −5 separadamente, depois junte: −15 − 5 = −20.",
+    "explicacao_alternativas": {
+      "A": "O sinal da divisão está errado: 20 ÷ (−4) = −5, então −15 − 5 = −20.",
+      "B": "O produto (−5) × 3 é negativo: −15, e não +15.",
+      "D": "Os dois resultados são negativos (−15 e −5), então a soma é negativa."
+    }
   },
   {
     "id": "b05_q08",
@@ -509,7 +544,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! 1ª hora (R$ 8) + 4 horas adicionais (4 × 3 = R$ 12) = 8 + 4 × 3 = 20 reais.",
-    "explicacao_erro": "A resposta certa é R$ 20. Das 5 horas, 1 custa R$ 8 e as outras 4 custam R$ 3 cada: 8 + 4 × 3 = 20."
+    "explicacao_erro": "A resposta certa é R$ 20. Das 5 horas, 1 custa R$ 8 e as outras 4 custam R$ 3 cada: 8 + 4 × 3 = 20.",
+    "explicacao_alternativas": {
+      "B": "Foi feito (8 + 3) × 5. A 1ª hora custa R$ 8 e só as outras 4 custam R$ 3.",
+      "C": "A 1ª hora foi cobrada duas vezes. As horas adicionais são 4: 8 + 4 × 3.",
+      "D": "Todas as horas foram cobradas a R$ 3. A primeira custa R$ 8."
+    }
   },
   {
     "id": "b05_q09",
@@ -522,13 +562,18 @@
     "enunciado": "Resolva: 10 − [6 − (4 − 9)].",
     "alternativas": [
       "9",
-      "19",
+      "21",
       "−1",
       "1"
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! Parênteses: 4 − 9 = −5. Colchetes: 6 − (−5) = 11. Final: 10 − 11 = −1.",
-    "explicacao_erro": "A resposta certa é −1. Dentro dos parênteses dá −5; nos colchetes temos 6 − (−5) = 11; por fim, 10 − 11 = −1."
+    "explicacao_erro": "A resposta certa é −1. Dentro dos parênteses dá −5; nos colchetes temos 6 − (−5) = 11; por fim, 10 − 11 = −1.",
+    "explicacao_alternativas": {
+      "A": "(4 − 9) dá −5, e 6 − (−5) = 11: dois sinais de menos viram mais.",
+      "B": "Foi feito 10 + 11. O sinal antes dos colchetes é de menos: 10 − 11.",
+      "D": "10 − 11 dá negativo, pois 11 é maior que 10."
+    }
   },
   {
     "id": "b05_q10",
@@ -543,11 +588,16 @@
       "60",
       "72",
       "48",
-      "38"
+      "13"
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! 2 × 15 + 3 × 10 − 12 = 30 + 30 − 12 = 48 bombons.",
-    "explicacao_erro": "A resposta certa é 48. Total inicial: 2 × 15 + 3 × 10 = 60. Tirando 12, restam 48."
+    "explicacao_erro": "A resposta certa é 48. Total inicial: 2 × 15 + 3 × 10 = 60. Tirando 12, restam 48.",
+    "explicacao_alternativas": {
+      "A": "60 é o total de bombons. Faltou tirar os 12 que foram comidos.",
+      "B": "Os 12 bombons comidos foram somados. Comer tira bombons: 60 − 12.",
+      "D": "Foi contada só uma caixa de cada tipo. São 2 caixas de 15 e 3 de 10."
+    }
   },
   {
     "id": "b05_q11",
@@ -566,7 +616,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! Os parênteses garantem que o desconto seja feito antes da divisão: 780 ÷ 6 = 130 reais.",
-    "explicacao_erro": "A resposta certa é (900 − 120) ÷ 6 = R$ 130. Como o desconto vem antes do parcelamento, precisamos dos parênteses."
+    "explicacao_erro": "A resposta certa é (900 − 120) ÷ 6 = R$ 130. Como o desconto vem antes do parcelamento, precisamos dos parênteses.",
+    "explicacao_alternativas": {
+      "A": "Sem parênteses, só o desconto é dividido por 6. O desconto vem antes: (900 − 120) ÷ 6.",
+      "B": "O preço foi parcelado antes do desconto. Primeiro tira-se o desconto: (900 − 120) ÷ 6.",
+      "C": "O desconto foi somado. Desconto diminui o preço: 900 − 120."
+    }
   },
   {
     "id": "b05_q12",
@@ -585,7 +640,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! Parênteses: −4 + 7 = 3. Multiplicação: (−3) × 3 = −9. Divisão: (−15) ÷ 3 = −5. Final: −9 − (−5) = −9 + 5 = −4.",
-    "explicacao_erro": "A resposta certa é −4. Temos (−3) × 3 − (−5) = −9 + 5 = −4."
+    "explicacao_erro": "A resposta certa é −4. Temos (−3) × 3 − (−5) = −9 + 5 = −4.",
+    "explicacao_alternativas": {
+      "B": "− (−5) vira +5: −9 + 5 = −4.",
+      "C": "(−3) × 3 é −9, e − (−5) é +5: −9 + 5 = −4.",
+      "D": "−9 + 5 dá negativo, pois 9 é maior que 5."
+    }
   },
   {
     "id": "b05_q13",
@@ -604,7 +664,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! 180 ÷ 4 + 5 = 45 + 5 = 50 reais por pessoa.",
-    "explicacao_erro": "A resposta certa é R$ 50. Primeiro divide a conta por 4 (180 ÷ 4 = 45) e depois soma os R$ 5 individuais de gorjeta (50)."
+    "explicacao_erro": "A resposta certa é R$ 50. Primeiro divide a conta por 4 (180 ÷ 4 = 45) e depois soma os R$ 5 individuais de gorjeta (50).",
+    "explicacao_alternativas": {
+      "B": "A gorjeta também foi dividida por 4. Cada amigo deu R$ 5 inteiros: 45 + 5.",
+      "C": "A gorjeta foi subtraída. Ela é um gasto a mais: 45 + 5.",
+      "D": "Cada amigo recebeu a gorjeta de todos (4 × 5 = 20). Cada um deu só R$ 5."
+    }
   },
   {
     "id": "b05_q14",
@@ -623,7 +688,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! (20 − 8) ÷ 2 + 2 = 12 ÷ 2 + 2 = 6 + 2 = 8.",
-    "explicacao_erro": "A resposta certa é (20 − 8) ÷ 2 + 2. Calculando: 12 ÷ 2 + 2 = 6 + 2 = 8."
+    "explicacao_erro": "A resposta certa é (20 − 8) ÷ 2 + 2. Calculando: 12 ÷ 2 + 2 = 6 + 2 = 8.",
+    "explicacao_alternativas": {
+      "A": "Teste: 8 ÷ 2 + 2 = 6, e 20 − 6 = 14, e não 8.",
+      "C": "Teste: 2 + 2 = 4, 8 ÷ 4 = 2, e 20 − 2 = 18, e não 8.",
+      "D": "Teste: 20 − 4 = 16, e 16 + 2 = 18, e não 8."
+    }
   },
   {
     "id": "b05_q15",
@@ -642,7 +712,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! 60 + (−20) + 6 = 46 pontos.",
-    "explicacao_erro": "A resposta certa é 6 × 10 + 5 × (−4) + 3 × 2 = 46. Somamos cada resultado: 60 − 20 + 6 = 46."
+    "explicacao_erro": "A resposta certa é 6 × 10 + 5 × (−4) + 3 × 2 = 46. Somamos cada resultado: 60 − 20 + 6 = 46.",
+    "explicacao_alternativas": {
+      "A": "Erro de sinal: − 5 × (−4) vira +20. As derrotas tiram pontos: + 5 × (−4).",
+      "B": "Todos os jogos e todos os pontos foram juntados. Cada resultado tem a sua pontuação.",
+      "C": "Os empates valem +2, então somam: + 3 × 2."
+    }
   },
   {
     "id": "b06_q01",
@@ -661,7 +736,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! Se ela comeu 3 de 8 pedaços, sobraram 8 − 3 = 5 pedaços de 8, ou seja, <span class=\"frac\"><span>5</span><span>8</span></span>.",
-    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>8</span></span>. Atenção à pergunta: ela pede a parte que SOBROU (8 − 3 = 5 pedaços), e não a que foi comida (<span class=\"frac\"><span>3</span><span>8</span></span>)."
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>8</span></span>. Atenção à pergunta: ela pede a parte que SOBROU (8 − 3 = 5 pedaços), e não a que foi comida (<span class=\"frac\"><span>3</span><span>8</span></span>).",
+    "explicacao_alternativas": {
+      "B": "<span class=\"frac\"><span>3</span><span>8</span></span> é a parte que Marina comeu. A pergunta pede a parte que sobrou.",
+      "C": "Numerador e denominador foram trocados. O total de pedaços (8) fica embaixo.",
+      "D": "O denominador é o total de pedaços (8), e não os que sobraram."
+    }
   },
   {
     "id": "b06_q02",
@@ -680,7 +760,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! Multiplicando numerador e denominador por 3: 2 × 3 = 6 e 5 × 3 = 15 (<span class=\"frac\"><span>6</span><span>15</span></span>).",
-    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>6</span><span>15</span></span>. Para obter uma fração equivalente, multiplique cima e baixo pelo mesmo número: 2 × 3 = 6 e 5 × 3 = 15."
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>6</span><span>15</span></span>. Para obter uma fração equivalente, multiplique cima e baixo pelo mesmo número: 2 × 3 = 6 e 5 × 3 = 15.",
+    "explicacao_alternativas": {
+      "A": "O 2 foi multiplicado por 2 e o 5 por 3. Os dois precisam ser multiplicados pelo mesmo número.",
+      "B": "Só o denominador foi multiplicado. O numerador também precisa: 2 × 2 = 4.",
+      "C": "Numerador e denominador foram trocados."
+    }
   },
   {
     "id": "b06_q03",
@@ -699,7 +784,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! Dividindo numerador e denominador por 4: 12 ÷ 4 = 3 e 16 ÷ 4 = 4.",
-    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. <span class=\"frac\"><span>6</span><span>8</span></span> ainda pode ser dividida por 2; dividindo <span class=\"frac\"><span>12</span><span>16</span></span> diretamente por 4 chegamos à irredutível <span class=\"frac\"><span>3</span><span>4</span></span>."
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. <span class=\"frac\"><span>6</span><span>8</span></span> ainda pode ser dividida por 2; dividindo <span class=\"frac\"><span>12</span><span>16</span></span> diretamente por 4 chegamos à irredutível <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>6</span><span>8</span></span> ainda pode ser dividida por 2: <span class=\"frac\"><span>6</span><span>8</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>.",
+      "B": "Numerador e denominador foram trocados. O 12 fica em cima: 12 ÷ 4 = 3.",
+      "D": "Numerador e denominador precisam ser divididos pelo mesmo número: 12 ÷ 4 = 3 e 16 ÷ 4 = 4."
+    }
   },
   {
     "id": "b06_q04",
@@ -718,7 +808,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! 7 é exatamente a metade de 14, portanto <span class=\"frac\"><span>7</span><span>14</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
-    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>7</span><span>14</span></span>. Simplificando <span class=\"frac\"><span>7</span><span>14</span></span> por 7, obtemos <span class=\"frac\"><span>1</span><span>2</span></span> (metade)."
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>7</span><span>14</span></span>. Simplificando <span class=\"frac\"><span>7</span><span>14</span></span> por 7, obtemos <span class=\"frac\"><span>1</span><span>2</span></span> (metade).",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>1</span><span>3</span></span> é um terço: 1 de 3 partes, menos que a metade.",
+      "B": "2 é menos que a metade de 5 (que seria 2,5).",
+      "D": "4 é mais que a metade de 6 (que seria 3): <span class=\"frac\"><span>4</span><span>6</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>."
+    }
   },
   {
     "id": "b06_q05",
@@ -737,7 +832,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! 2 dias de chuva em um total de 7 dias da semana: <span class=\"frac\"><span>2</span><span>7</span></span>.",
-    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>2</span><span>7</span></span>. O denominador é o total de dias da semana (7) e o numerador são os dias de chuva (2)."
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>2</span><span>7</span></span>. O denominador é o total de dias da semana (7) e o numerador são os dias de chuva (2).",
+    "explicacao_alternativas": {
+      "B": "Numerador e denominador foram trocados. O total de dias (7) fica embaixo.",
+      "C": "5 são os dias sem chuva. O denominador é o total da semana, 7.",
+      "D": "<span class=\"frac\"><span>5</span><span>7</span></span> são os dias sem chuva. A pergunta é sobre os dias com chuva."
+    }
   },
   {
     "id": "b06_q06",
@@ -756,7 +856,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Transformando <span class=\"frac\"><span>3</span><span>4</span></span> em oitavos (×2), temos <span class=\"frac\"><span>6</span><span>8</span></span>, que é maior que <span class=\"frac\"><span>5</span><span>8</span></span>.",
-    "explicacao_erro": "A resposta certa é João, pois <span class=\"frac\"><span>3</span><span>4</span></span> equivale a <span class=\"frac\"><span>6</span><span>8</span></span>. Igualando os denominadores, comparamos <span class=\"frac\"><span>6</span><span>8</span></span> com <span class=\"frac\"><span>5</span><span>8</span></span>."
+    "explicacao_erro": "A resposta certa é João, pois <span class=\"frac\"><span>3</span><span>4</span></span> equivale a <span class=\"frac\"><span>6</span><span>8</span></span>. Igualando os denominadores, comparamos <span class=\"frac\"><span>6</span><span>8</span></span> com <span class=\"frac\"><span>5</span><span>8</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Não basta olhar o numerador: quartos são pedaços maiores que oitavos.",
+      "C": "<span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>6</span><span>8</span></span>, que é maior que <span class=\"frac\"><span>5</span><span>8</span></span>.",
+      "D": "Denominador maior significa pedaços menores, e não mais pizza."
+    }
   },
   {
     "id": "b06_q07",
@@ -768,14 +873,19 @@
     "ativa": true,
     "enunciado": "Qual número deve substituir o X para que as frações <span class=\"frac\"><span>4</span><span>7</span></span> e X/35 sejam equivalentes?",
     "alternativas": [
-      "15",
+      "32",
       "28",
       "5",
       "20"
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! Como 7 × 5 = 35, multiplicamos o numerador também por 5: 4 × 5 = 20.",
-    "explicacao_erro": "A resposta certa é 20. De 7 para 35 multiplicamos por 5; fazendo o mesmo em cima, 4 × 5 = 20."
+    "explicacao_erro": "A resposta certa é 20. De 7 para 35 multiplicamos por 5; fazendo o mesmo em cima, 4 × 5 = 20.",
+    "explicacao_alternativas": {
+      "A": "Foi somado 28 ao 4, como de 7 para 35. Em frações equivalentes multiplica-se: 4 × 5 = 20.",
+      "B": "O 4 foi multiplicado por 7. O fator é 5 (7 × 5 = 35): 4 × 5 = 20.",
+      "C": "5 é o fator (35 ÷ 7). Falta multiplicar o 4 por ele."
+    }
   },
   {
     "id": "b06_q08",
@@ -794,7 +904,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Bolas verdes: 20 − 8 − 7 = 5. A fração <span class=\"frac\"><span>5</span><span>20</span></span> simplificada por 5 dá <span class=\"frac\"><span>1</span><span>4</span></span>.",
-    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>4</span></span>. Há 5 bolas verdes em 20 (<span class=\"frac\"><span>5</span><span>20</span></span>), que simplificando por 5 resulta na fração irredutível <span class=\"frac\"><span>1</span><span>4</span></span>."
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>4</span></span>. Há 5 bolas verdes em 20 (<span class=\"frac\"><span>5</span><span>20</span></span>), que simplificando por 5 resulta na fração irredutível <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>5</span><span>20</span></span> está certa, mas não é irredutível: divida cima e baixo por 5.",
+      "C": "<span class=\"frac\"><span>3</span><span>4</span></span> são as bolas que não são verdes (15 de 20).",
+      "D": "15 são as bolas azuis e vermelhas (8 + 7). As verdes são 5."
+    }
   },
   {
     "id": "b06_q09",
@@ -813,7 +928,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! Dividindo 3 por 4 obtemos 0,75.",
-    "explicacao_erro": "A resposta certa é 0,75. Uma fração representa uma divisão: 3 ÷ 4 = 0,75."
+    "explicacao_erro": "A resposta certa é 0,75. Uma fração representa uma divisão: 3 ÷ 4 = 0,75.",
+    "explicacao_alternativas": {
+      "B": "Os algarismos 3 e 4 foram juntados. A fração é a divisão 3 ÷ 4.",
+      "C": "Os algarismos 3 e 4 foram juntados. A fração é a divisão 3 ÷ 4.",
+      "D": "0,25 é <span class=\"frac\"><span>1</span><span>4</span></span>. <span class=\"frac\"><span>3</span><span>4</span></span> é três vezes isso: 0,75."
+    }
   },
   {
     "id": "b06_q10",
@@ -832,7 +952,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! Simplificando <span class=\"frac\"><span>3</span><span>6</span></span> por 3 obtemos <span class=\"frac\"><span>1</span><span>2</span></span>, que é a mesma fração lida por Ana.",
-    "explicacao_erro": "A resposta certa é Ana e Carla. <span class=\"frac\"><span>3</span><span>6</span></span> simplificado por 3 é igual a <span class=\"frac\"><span>1</span><span>2</span></span>."
+    "explicacao_erro": "A resposta certa é Ana e Carla. <span class=\"frac\"><span>3</span><span>6</span></span> simplificado por 3 é igual a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>2</span><span>3</span></span> é maior que <span class=\"frac\"><span>1</span><span>2</span></span>: 2 de 3 partes passa da metade.",
+      "B": "<span class=\"frac\"><span>3</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>, e <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>4</span><span>6</span></span>: são diferentes.",
+      "D": "<span class=\"frac\"><span>3</span><span>6</span></span> simplificada por 3 dá <span class=\"frac\"><span>1</span><span>2</span></span>, igual à de Ana."
+    }
   },
   {
     "id": "b06_q11",
@@ -851,7 +976,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! 7 ÷ 2 = 3,5, que fica exatamente no meio entre 3 e 4.",
-    "explicacao_erro": "A resposta certa é Entre 3 e 4. Dividindo 7 por 2 encontramos 3,5, número situado entre 3 e 4."
+    "explicacao_erro": "A resposta certa é Entre 3 e 4. Dividindo 7 por 2 encontramos 3,5, número situado entre 3 e 4.",
+    "explicacao_alternativas": {
+      "A": "7 ÷ 2 = 3,5, que passa de 3.",
+      "C": "Entre 7 e 8 estaria 7,5. <span class=\"frac\"><span>7</span><span>2</span></span> é 7 ÷ 2 = 3,5.",
+      "D": "Entre 0 e 1 ficam as frações com numerador menor que o denominador."
+    }
   },
   {
     "id": "b06_q12",
@@ -870,7 +1000,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Usando denominador 12: Tiago = <span class=\"frac\"><span>10</span><span>12</span></span>, Mateus = <span class=\"frac\"><span>9</span><span>12</span></span> e Lucas = <span class=\"frac\"><span>8</span><span>12</span></span>.",
-    "explicacao_erro": "A resposta certa é Tiago, Mateus e Lucas. Com denominador comum 12: <span class=\"frac\"><span>5</span><span>6</span></span> = <span class=\"frac\"><span>10</span><span>12</span></span> (1º), <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span> (2º) e <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>8</span><span>12</span></span> (3º)."
+    "explicacao_erro": "A resposta certa é Tiago, Mateus e Lucas. Com denominador comum 12: <span class=\"frac\"><span>5</span><span>6</span></span> = <span class=\"frac\"><span>10</span><span>12</span></span> (1º), <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span> (2º) e <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>8</span><span>12</span></span> (3º).",
+    "explicacao_alternativas": {
+      "A": "Essa ordem vai do mais distante para o mais perto.",
+      "C": "<span class=\"frac\"><span>5</span><span>6</span></span> = <span class=\"frac\"><span>10</span><span>12</span></span> é maior que <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span>.",
+      "D": "<span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span> é maior que <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>8</span><span>12</span></span>."
+    }
   },
   {
     "id": "b06_q13",
@@ -889,7 +1024,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! São elas: <span class=\"frac\"><span>1</span><span>3</span></span>, <span class=\"frac\"><span>2</span><span>6</span></span>, <span class=\"frac\"><span>3</span><span>9</span></span>, <span class=\"frac\"><span>4</span><span>12</span></span>, <span class=\"frac\"><span>5</span><span>15</span></span> e <span class=\"frac\"><span>6</span><span>18</span></span> (6 frações).",
-    "explicacao_erro": "A resposta certa é 6. Multiplicando o denominador 3 por 1, 2, 3, 4, 5 e 6 obtemos denominadores 3, 6, 9, 12, 15 e 18 (todos menores que 20)."
+    "explicacao_erro": "A resposta certa é 6. Multiplicando o denominador 3 por 1, 2, 3, 4, 5 e 6 obtemos denominadores 3, 6, 9, 12, 15 e 18 (todos menores que 20).",
+    "explicacao_alternativas": {
+      "B": "Faltou contar uma. Os denominadores são 3, 6, 9, 12, 15 e 18.",
+      "C": "A 7ª seria <span class=\"frac\"><span>7</span><span>21</span></span>, com denominador 21, que não é menor que 20.",
+      "D": "19 é o limite. Contam só os múltiplos de 3 menores que 20: 3, 6, 9, 12, 15 e 18."
+    }
   },
   {
     "id": "b06_q14",
@@ -908,7 +1048,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! 1 litro = 1.000 mL. A parte vazia é 1.000 − 600 = 400 mL. A fração <span class=\"frac\"><span>400</span><span>1000</span></span> simplificada por 200 é <span class=\"frac\"><span>2</span><span>5</span></span>.",
-    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>2</span><span>5</span></span>. Como 1 L = 1.000 mL, faltam 400 mL para encher. Simplificando <span class=\"frac\"><span>400</span><span>1000</span></span> por 200, obtemos <span class=\"frac\"><span>2</span><span>5</span></span>."
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>2</span><span>5</span></span>. Como 1 L = 1.000 mL, faltam 400 mL para encher. Simplificando <span class=\"frac\"><span>400</span><span>1000</span></span> por 200, obtemos <span class=\"frac\"><span>2</span><span>5</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>3</span><span>5</span></span> é a parte cheia (600 mL). A pergunta pede a parte vazia.",
+      "B": "<span class=\"frac\"><span>6</span><span>10</span></span> é a parte cheia, e ainda não simplificada. A pergunta pede a parte vazia.",
+      "C": "Foi feito 400 sobre 600. O denominador é a jarra toda, 1.000 mL."
+    }
   },
   {
     "id": "b06_q15",
@@ -927,6 +1072,11 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! Em <span class=\"frac\"><span>2</span><span>3</span></span>, 2 + 3 = 5. Como 35 ÷ 5 = 7, multiplicamos cima e baixo por 7: <span class=\"frac\"><span>14</span><span>21</span></span> (14 + 21 = 35).",
-    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>14</span><span>21</span></span>. Verifique: 14 + 21 = 35, e dividindo ambos por 7 voltamos exatamente para <span class=\"frac\"><span>2</span><span>3</span></span>."
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>14</span><span>21</span></span>. Verifique: 14 + 21 = 35, e dividindo ambos por 7 voltamos exatamente para <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>10</span><span>15</span></span> é equivalente, mas 10 + 15 = 25, e não 35.",
+      "B": "15 + 20 = 35, mas <span class=\"frac\"><span>15</span><span>20</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>, que não é equivalente a <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "C": "12 + 23 = 35, mas <span class=\"frac\"><span>12</span><span>23</span></span> não é equivalente a <span class=\"frac\"><span>2</span><span>3</span></span>."
+    }
   }
 ]

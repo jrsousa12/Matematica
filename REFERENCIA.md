@@ -37,7 +37,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 - **Desafio diário:** 1 por dia (`config.desafio_data`), questão difícil do bloco atual ou anteriores; +15 XP só se acertar. Não conta para streak.
 - **Código da turma** vem de `blocos.json` (`turma.codigo`); o onboarding só aceita esse código.
 - **Lembrete de exportação:** a partir de 7 dias desde a última exportação (ou desde o cadastro).
-- **Motivo por alternativa errada** (pedido do professor, 01/12/2026): campo opcional `explicacao_alternativas` na questão, `{ "A": "...", ... }` só com as 3 letras erradas. Na prática, quem erra vê "Por que a X está errada" e depois a `explicacao_erro`. O `conferir-teoria.mjs` valida o campo e avisa quantas questões ainda não o têm.
+- **Motivo por alternativa errada** (pedido do professor, 01/12/2026): campo opcional `explicacao_alternativas` na questão, `{ "A": "...", ... }` só com as 3 letras erradas. Na prática, quem erra vê "Por que a X está errada" e depois a `explicacao_erro`. Desde a versão 1.3.0 as 150 questões têm o campo, e o `conferir-teoria.mjs` o exige (questão nova sem ele dá FALHA). Alternativas erradas devem representar um erro real de aluno.
 
 ## Formato do conteúdo (o que `seed.js` espera)
 

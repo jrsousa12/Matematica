@@ -66,7 +66,7 @@ for (const b of blocos) {
     if (!q.habilidade_saeb) falha(`${q.id}: sem habilidade do SAEB`);
     if (!q.explicacao_acerto || !q.explicacao_erro) falha(`${q.id}: falta explicação de acerto ou de erro`);
     verTexto(q.id, [q.enunciado, ...q.alternativas, q.explicacao_acerto, q.explicacao_erro].join(' '));
-    // Motivo de cada alternativa errada (opcional enquanto a revisão não termina)
+    // Motivo de cada alternativa errada (obrigatório)
     const motivos = q.explicacao_alternativas;
     if (motivos) {
       const erradas = ['A', 'B', 'C', 'D'].filter((x) => x !== q.correta);
@@ -76,7 +76,7 @@ for (const b of blocos) {
     }
   });
   const semMotivo = cont((q) => !q.explicacao_alternativas);
-  if (semMotivo) aviso(`${nome}: ${semMotivo} questões ainda sem motivo por alternativa errada`);
+  if (semMotivo) falha(`${nome}: ${semMotivo} questões sem motivo por alternativa errada (explicacao_alternativas)`);
   // dificuldade difícil serve de Desafio Diário: precisa existir no bloco
   if (!di) falha(`${nome}: sem questão difícil para o desafio diário`);
 }
