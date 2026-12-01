@@ -1,6 +1,6 @@
 # Rituais semanais, survey da Semana 5 e marcos de ir ou não ir
 
-Roteiro do professor para as 10 semanas do piloto (especificação, seção 7.3). Rascunho para sua revisão.
+Roteiro do professor para as 10 semanas do piloto (especificação, seção 7.3). Revisado e aprovado pelo professor.
 Regra de ouro: **1 decisão por semana**, sem cobrança pública e sem ranking.
 
 ## Rotina da semana

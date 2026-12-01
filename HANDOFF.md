@@ -25,7 +25,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 ## Próximos passos (só o que está aberto)
 
 1. **Revisão pedagógica conjunta: concluída nos 10 blocos** (motivo de cada alternativa errada em `explicacao_alternativas`, distratores sem erro claro trocados por erros reais, enunciados corrigidos). Falta só o professor testar no celular e apontar o que quiser ajustar. Ficha: `materiais/revisao-conteudo.md` (não ler inteira).
-2. **Rituais e survey:** `materiais/rituais-semanais.md` é rascunho, aguarda revisão do professor.
+2. **Rituais e survey:** `materiais/rituais-semanais.md` revisado e aprovado pelo professor (concluído).
 3. Itens só quando o professor pedir (ver `CLAUDE.md` e "Ideias futuras" em `REFERENCIA.md`): modelos de documentos (ano que vem) e fluxo com outra IA.
 
 ## Observações sobre o conteúdo
