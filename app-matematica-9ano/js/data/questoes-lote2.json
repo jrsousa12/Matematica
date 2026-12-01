@@ -16,7 +16,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Sinais diferentes na multiplicação dão negativo: 8 × 3 = 24, logo −24.",
-    "explicacao_erro": "A resposta certa é −24. Multiplicamos 8 × 3 = 24 e aplicamos a regra: sinais diferentes (− com +) dão negativo."
+    "explicacao_erro": "A resposta certa é −24. Multiplicamos 8 × 3 = 24 e aplicamos a regra: sinais diferentes (− com +) dão negativo.",
+    "explicacao_alternativas": {
+      "A": "Sinais diferentes (− com +) dão resultado negativo.",
+      "C": "Foi somado 8 + 3. A operação é multiplicação.",
+      "D": "Foi feito (−8) + 3. A operação é multiplicação."
+    }
   },
   {
     "id": "b04_q02",
@@ -35,7 +40,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! Na multiplicação, sinais iguais (− com −) resultam em número positivo: +35.",
-    "explicacao_erro": "A resposta certa é 35. Sinais iguais na multiplicação dão positivo: (−5) × (−7) = +35."
+    "explicacao_erro": "A resposta certa é 35. Sinais iguais na multiplicação dão positivo: (−5) × (−7) = +35.",
+    "explicacao_alternativas": {
+      "A": "Na multiplicação, sinais iguais (− com −) dão resultado positivo.",
+      "B": "Foi feito (−5) + (−7). A operação é multiplicação.",
+      "C": "Foi somado 5 + 7. A operação é multiplicação."
+    }
   },
   {
     "id": "b04_q03",
@@ -54,7 +64,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! 32 ÷ 4 = 8; como os sinais são diferentes, cada etapa vale −8 metros.",
-    "explicacao_erro": "A resposta certa é −8. Descer é variação negativa, e dividir um número negativo por um positivo dá resultado negativo: −8."
+    "explicacao_erro": "A resposta certa é −8. Descer é variação negativa, e dividir um número negativo por um positivo dá resultado negativo: −8.",
+    "explicacao_alternativas": {
+      "B": "Descer é variação negativa: (−32) ÷ 4 = −8.",
+      "C": "Foi feito −32 + 4. A descida foi repartida em 4 etapas, então divide-se.",
+      "D": "4 é o número de etapas. Falta dividir: (−32) ÷ 4."
+    }
   },
   {
     "id": "b04_q04",
@@ -73,7 +88,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! 6 × (−5) = −30 pontos.",
-    "explicacao_erro": "A resposta certa é −30. Multiplicamos 6 erros por −5 pontos cada: 6 × (−5) = −30."
+    "explicacao_erro": "A resposta certa é −30. Multiplicamos 6 erros por −5 pontos cada: 6 × (−5) = −30.",
+    "explicacao_alternativas": {
+      "A": "Cada erro tira pontos: 6 × (−5) é negativo.",
+      "B": "Foi feito −5 − 6. São 6 erros de −5 pontos, então multiplica-se.",
+      "C": "Foi feito 6 + (−5). São 6 erros de −5 pontos, então multiplica-se."
+    }
   },
   {
     "id": "b04_q05",
@@ -92,7 +112,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! Sinais iguais na divisão (− com −) resultam em +5.",
-    "explicacao_erro": "A resposta certa é 5. Dividindo 45 por 9 temos 5, e sinais iguais na divisão dão positivo."
+    "explicacao_erro": "A resposta certa é 5. Dividindo 45 por 9 temos 5, e sinais iguais na divisão dão positivo.",
+    "explicacao_alternativas": {
+      "B": "Na divisão, sinais iguais (− com −) dão resultado positivo.",
+      "C": "Foi feito −45 + 9. A operação é divisão.",
+      "D": "Foi feito 45 − 9. A operação é divisão."
+    }
   },
   {
     "id": "b04_q06",
@@ -111,7 +136,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! (−2) × (−3) = +6; depois (+6) × (−4) = −24.",
-    "explicacao_erro": "A resposta certa é −24. Multiplicando aos pares: (−2) × (−3) = +6, e depois (+6) × (−4) = −24."
+    "explicacao_erro": "A resposta certa é −24. Multiplicando aos pares: (−2) × (−3) = +6, e depois (+6) × (−4) = −24.",
+    "explicacao_alternativas": {
+      "B": "São 3 fatores negativos (quantidade ímpar), então o resultado é negativo.",
+      "C": "Os números foram somados. A operação é multiplicação.",
+      "D": "Os números foram somados e o sinal se perdeu. Multiplique: o resultado é −24."
+    }
   },
   {
     "id": "b04_q07",
@@ -130,7 +160,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! (−360) ÷ 4 = −90 reais para cada irmão.",
-    "explicacao_erro": "A resposta certa é −R$ 90. Como é uma dívida dividida por 4, fazemos (−360) ÷ 4 = −90."
+    "explicacao_erro": "A resposta certa é −R$ 90. Como é uma dívida dividida por 4, fazemos (−360) ÷ 4 = −90.",
+    "explicacao_alternativas": {
+      "A": "É uma dívida: (−360) ÷ 4 dá resultado negativo.",
+      "C": "Foi feito −360 + 4. A dívida é dividida entre os irmãos.",
+      "D": "4 × 80 = 320, e não 360. Confira: 360 ÷ 4 = 90."
+    }
   },
   {
     "id": "b04_q08",
@@ -149,7 +184,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! (−7) × (−6) = +42, pois sinais iguais dão positivo.",
-    "explicacao_erro": "A resposta certa é −7. Para o produto com −6 dar positivo (+42), o outro fator também precisa ser negativo: 42 ÷ (−6) = −7."
+    "explicacao_erro": "A resposta certa é −7. Para o produto com −6 dar positivo (+42), o outro fator também precisa ser negativo: 42 ÷ (−6) = −7.",
+    "explicacao_alternativas": {
+      "A": "Teste: 7 × (−6) = −42, e não 42.",
+      "B": "Procura-se o número que, vezes −6, dá 42: é a divisão 42 ÷ (−6).",
+      "D": "Foi feito 42 + 6. O certo é dividir: 42 ÷ (−6) = −7."
+    }
   },
   {
     "id": "b04_q09",
@@ -168,7 +208,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! 8 × (−3) = −24 °C.",
-    "explicacao_erro": "A resposta certa é −24 °C. Como a temperatura cai 3 °C por hora (−3), em 8 horas temos 8 × (−3) = −24 °C."
+    "explicacao_erro": "A resposta certa é −24 °C. Como a temperatura cai 3 °C por hora (−3), em 8 horas temos 8 × (−3) = −24 °C.",
+    "explicacao_alternativas": {
+      "A": "A temperatura cai, então o resultado fica abaixo de zero.",
+      "B": "Foi feito −3 − 8. São 8 quedas de 3 °C: 8 × (−3).",
+      "D": "Foi feito 8 + (−3). São 8 quedas de 3 °C: 8 × (−3)."
+    }
   },
   {
     "id": "b04_q10",
@@ -187,7 +232,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! (−80) ÷ (−5) = +16; depois (+16) ÷ (−2) = −8.",
-    "explicacao_erro": "A resposta certa é −8. Resolvendo da esquerda para a direita: (−80) ÷ (−5) = 16, e 16 ÷ (−2) = −8."
+    "explicacao_erro": "A resposta certa é −8. Resolvendo da esquerda para a direita: (−80) ÷ (−5) = 16, e 16 ÷ (−2) = −8.",
+    "explicacao_alternativas": {
+      "A": "(−80) ÷ (−5) = +16, e 16 ÷ (−2) dá negativo.",
+      "B": "Divisões seguidas se resolvem da esquerda para a direita: (−80) ÷ (−5) = 16, depois 16 ÷ (−2) = −8.",
+      "C": "Divisões seguidas se resolvem da esquerda para a direita: (−80) ÷ (−5) = 16, depois 16 ÷ (−2) = −8."
+    }
   },
   {
     "id": "b04_q11",
@@ -206,7 +256,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! 5 × (−25) = −125 reais.",
-    "explicacao_erro": "A resposta certa é −R$ 125. Multiplicamos 5 dias por −25 reais: 5 × (−25) = −125."
+    "explicacao_erro": "A resposta certa é −R$ 125. Multiplicamos 5 dias por −25 reais: 5 × (−25) = −125.",
+    "explicacao_alternativas": {
+      "A": "O saldo diminuiu todo dia, então a variação é negativa.",
+      "C": "Foi feito −25 − 5. São 5 dias de −25: 5 × (−25).",
+      "D": "Isso dá 4 dias. São 5: 5 × (−25) = −125."
+    }
   },
   {
     "id": "b04_q12",
@@ -225,7 +280,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! 2 × (−4) × (−3) = (−8) × (−3) = +24.",
-    "explicacao_erro": "A resposta certa é 24. Substituindo: 2 × (−4) = −8, e (−8) × (−3) = +24."
+    "explicacao_erro": "A resposta certa é 24. Substituindo: 2 × (−4) = −8, e (−8) × (−3) = +24.",
+    "explicacao_alternativas": {
+      "A": "Dois fatores negativos dão positivo: (−8) × (−3) = +24.",
+      "B": "x e y foram somados. O ponto significa multiplicar: 2 × (−4) × (−3).",
+      "D": "Foi feito 2 · (x + y). O ponto significa multiplicar x por y também."
+    }
   },
   {
     "id": "b04_q13",
@@ -244,7 +304,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! Acertos: 14 × 5 = 70. Erros: 6 × (−2) = −12. Total: 70 − 12 = 58 pontos.",
-    "explicacao_erro": "A resposta certa é 58 pontos. Calcule 14 × 5 = 70 e some com os pontos dos erros: 6 × (−2) = −12. Assim, 70 − 12 = 58."
+    "explicacao_erro": "A resposta certa é 58 pontos. Calcule 14 × 5 = 70 e some com os pontos dos erros: 6 × (−2) = −12. Assim, 70 − 12 = 58.",
+    "explicacao_alternativas": {
+      "A": "Os 12 pontos dos erros foram somados. Cada erro vale −2, então eles tiram 12 pontos.",
+      "B": "Faltou descontar os erros: 6 × (−2) = −12.",
+      "C": "Foi descontado 1 ponto por erro. Cada erro vale −2: 6 × (−2) = −12."
+    }
   },
   {
     "id": "b04_q14",
@@ -263,7 +328,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Multiplicando 1 por ele mesmo sempre dá 1; como há 5 fatores negativos (quantidade ímpar), o sinal final é negativo: −1.",
-    "explicacao_erro": "A resposta certa é −1. Como há uma quantidade ímpar de fatores negativos (5 fatores), o produto final fica negativo: −1."
+    "explicacao_erro": "A resposta certa é −1. Como há uma quantidade ímpar de fatores negativos (5 fatores), o produto final fica negativo: −1.",
+    "explicacao_alternativas": {
+      "A": "São 5 fatores negativos (quantidade ímpar), então o resultado é negativo.",
+      "C": "Os −1 foram somados. A operação é multiplicação, e 1 × 1 sempre dá 1.",
+      "D": "Os números foram somados e o sinal se perdeu. Multiplicando, o resultado é −1."
+    }
   },
   {
     "id": "b04_q15",
@@ -282,7 +352,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! Variação total: (−14) − 6 = −20 °C. Dividindo por 5 horas: (−20) ÷ 5 = −4 °C por hora.",
-    "explicacao_erro": "A resposta certa é −4 °C. De +6 °C para −14 °C houve uma queda de 20 °C (−20). Dividindo por 5 horas, temos −4 °C/h."
+    "explicacao_erro": "A resposta certa é −4 °C. De +6 °C para −14 °C houve uma queda de 20 °C (−20). Dividindo por 5 horas, temos −4 °C/h.",
+    "explicacao_alternativas": {
+      "A": "A temperatura caiu, então a variação é negativa.",
+      "B": "A variação total é −14 − 6 = −20, e −20 ÷ 5 = −4.",
+      "D": "−20 °C é a variação total. Falta dividir pelas 5 horas."
+    }
   },
   {
     "id": "b05_q01",

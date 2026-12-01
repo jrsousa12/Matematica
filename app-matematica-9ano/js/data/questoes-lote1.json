@@ -376,7 +376,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! 7 × 8 = 56 (vai 5); 7 × 3 = 21, mais 5 dá 26. Resultado: 266.",
-    "explicacao_erro": "A resposta certa é 266. Multiplique 7 × 8 = 56 (fica 6 e sobe 5) e depois 7 × 3 + 5 = 26."
+    "explicacao_erro": "A resposta certa é 266. Multiplique 7 × 8 = 56 (fica 6 e sobe 5) e depois 7 × 3 + 5 = 26.",
+    "explicacao_alternativas": {
+      "A": "Faltou somar o 5 que subiu: 7 × 3 = 21, mais 5 dá 26.",
+      "B": "Em 7 × 8 = 56 sobem 5, e não 4: 21 + 5 = 26.",
+      "D": "Em 7 × 8 = 56 sobem 5, e não 6: 21 + 5 = 26."
+    }
   },
   {
     "id": "b02_q02",
@@ -395,7 +400,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! 31 ÷ 5 = 6 (resto 1); baixando o 5 fica 15 ÷ 5 = 3. Resultado: 63.",
-    "explicacao_erro": "A resposta certa é 63. Divida 31 por 5 (dá 6 e sobra 1) e junte o resto 1 com o 5, formando 15 ÷ 5 = 3."
+    "explicacao_erro": "A resposta certa é 63. Divida 31 por 5 (dá 6 e sobra 1) e junte o resto 1 com o 5, formando 15 ÷ 5 = 3.",
+    "explicacao_alternativas": {
+      "B": "O 1 é o resto de 31 ÷ 5. Ele se junta ao 5 e forma 15, e 15 ÷ 5 = 3.",
+      "C": "5 × 6 = 30 ainda cabe em 31, então o primeiro algarismo é 6, e não 5.",
+      "D": "5 × 7 = 35 passa de 31, então o primeiro algarismo é 6, e não 7."
+    }
   },
   {
     "id": "b02_q03",
@@ -414,7 +424,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! 24 × 6 = 144 garrafas.",
-    "explicacao_erro": "A resposta certa é 144. Como cada caixa tem 24 garrafas, multiplicamos 24 × 6 = 144."
+    "explicacao_erro": "A resposta certa é 144. Como cada caixa tem 24 garrafas, multiplicamos 24 × 6 = 144.",
+    "explicacao_alternativas": {
+      "A": "Faltou somar o 2 que subiu: 6 × 2 = 12, mais 2 dá 14.",
+      "C": "Nas unidades, 6 × 4 = 24: fica 4 e sobem 2. Confira: 24 × 6 = 144.",
+      "D": "Isso é 24 + 6. São 6 caixas de 24, então multiplica-se."
+    }
   },
   {
     "id": "b02_q04",
@@ -433,7 +448,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! 96 ÷ 8 = 12 lápis para cada grupo.",
-    "explicacao_erro": "A resposta certa é 12. Fazemos 96 ÷ 8: 9 ÷ 8 = 1 (sobra 1) e 16 ÷ 8 = 2."
+    "explicacao_erro": "A resposta certa é 12. Fazemos 96 ÷ 8: 9 ÷ 8 = 1 (sobra 1) e 16 ÷ 8 = 2.",
+    "explicacao_alternativas": {
+      "A": "8 × 14 = 112 passa de 96 lápis.",
+      "C": "8 × 11 = 88, e sobram 8 lápis: ainda dá mais 1 para cada grupo.",
+      "D": "Isso é 96 − 8. Repartir em partes iguais é dividir."
+    }
   },
   {
     "id": "b02_q05",
@@ -452,7 +472,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! 6 × 7 = 42, e para chegar em 47 faltam 5 unidades (resto 5).",
-    "explicacao_erro": "A resposta certa é 5. O múltiplo de 6 mais próximo sem passar de 47 é 42 (6 × 7), sobrando 47 − 42 = 5."
+    "explicacao_erro": "A resposta certa é 5. O múltiplo de 6 mais próximo sem passar de 47 é 42 (6 × 7), sobrando 47 − 42 = 5.",
+    "explicacao_alternativas": {
+      "A": "7 é o quociente (6 × 7 = 42). A pergunta pede o resto, o que sobra.",
+      "B": "6 × 8 = 48 passa de 47. Use 6 × 7 = 42 e veja quanto sobra.",
+      "C": "Confira a subtração: 47 − 42 = 5."
+    }
   },
   {
     "id": "b02_q06",
@@ -471,7 +496,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! 125 × 4 = 500 e 125 × 10 = 1.250; somando os dois, temos 1.750.",
-    "explicacao_erro": "A resposta certa é 1.750. Lembre-se de deslocar uma casa na segunda linha: 500 + 1.250 = 1.750."
+    "explicacao_erro": "A resposta certa é 1.750. Lembre-se de deslocar uma casa na segunda linha: 500 + 1.250 = 1.750.",
+    "explicacao_alternativas": {
+      "A": "A segunda linha não foi deslocada: 125 × 10 = 1.250, e não 125.",
+      "B": "Confira a primeira linha: 125 × 4 = 500, e não 400.",
+      "C": "Confira as linhas: 125 × 4 = 500 e 125 × 10 = 1.250, que somam 1.750."
+    }
   },
   {
     "id": "b02_q07",
@@ -490,7 +520,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! 6 ÷ 6 = 1; como 1 é menor que 6, vai 0 no quociente; 18 ÷ 6 = 3. Total: 103.",
-    "explicacao_erro": "A resposta certa é 103. Ao baixar o 1, ele não dá para dividir por 6, então colocamos 0 no quociente antes de baixar o 8."
+    "explicacao_erro": "A resposta certa é 103. Ao baixar o 1, ele não dá para dividir por 6, então colocamos 0 no quociente antes de baixar o 8.",
+    "explicacao_alternativas": {
+      "A": "Faltou o 0 no quociente: ao baixar o 1, ele não dá para dividir por 6.",
+      "B": "O 0 entra no meio, quando baixamos o 1, e não no fim: 1, 0, 3.",
+      "D": "O último passo é 18 ÷ 6 = 3, e não 8."
+    }
   },
   {
     "id": "b02_q08",
@@ -509,7 +544,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! 85 × 12 = 1.020 reais.",
-    "explicacao_erro": "A resposta certa é R$ 1.020. Multiplicamos 85 × 2 = 170 e somamos com 85 × 10 = 850, dando 1.020."
+    "explicacao_erro": "A resposta certa é R$ 1.020. Multiplicamos 85 × 2 = 170 e somamos com 85 × 10 = 850, dando 1.020.",
+    "explicacao_alternativas": {
+      "A": "Na soma 850 + 170, faltou a centena do 170.",
+      "B": "A segunda linha vale 85 × 10 = 850 (desloque uma casa), e não 85.",
+      "C": "Confira as linhas: 85 × 2 = 170 e 85 × 10 = 850, que somam 1.020."
+    }
   },
   {
     "id": "b02_q09",
@@ -528,7 +568,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! 28 × 16 = 448 poltronas.",
-    "explicacao_erro": "A resposta certa é 448. Multiplique o número de fileiras pelo de poltronas: 28 × 16 = 448."
+    "explicacao_erro": "A resposta certa é 448. Multiplique o número de fileiras pelo de poltronas: 28 × 16 = 448.",
+    "explicacao_alternativas": {
+      "B": "Na soma 168 + 280, faltou levar o 1 das dezenas para as centenas.",
+      "C": "Confira as linhas: 28 × 6 = 168 e 28 × 10 = 280, que somam 448.",
+      "D": "A segunda linha não foi deslocada: 28 × 10 = 280, e não 28."
+    }
   },
   {
     "id": "b02_q10",
@@ -547,7 +592,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! Dividendo = divisor × quociente = 14 × 23 = 322.",
-    "explicacao_erro": "A resposta certa é 322. Na divisão exata, multiplicamos o divisor pelo quociente: 14 × 23 = 322."
+    "explicacao_erro": "A resposta certa é 322. Na divisão exata, multiplicamos o divisor pelo quociente: 14 × 23 = 322.",
+    "explicacao_alternativas": {
+      "B": "Isso é 14 + 23. O dividendo é o divisor vezes o quociente.",
+      "C": "Confira a conta: 14 × 3 = 42 e 14 × 20 = 280, que somam 322.",
+      "D": "Confira a conta: 14 × 3 = 42 e 14 × 20 = 280, que somam 322."
+    }
   },
   {
     "id": "b02_q11",
@@ -566,7 +616,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! 1.260 ÷ 18 = 70 caixas.",
-    "explicacao_erro": "A resposta certa é 70. Como 18 × 7 = 126, então 1.260 ÷ 18 = 70."
+    "explicacao_erro": "A resposta certa é 70. Como 18 × 7 = 126, então 1.260 ÷ 18 = 70.",
+    "explicacao_alternativas": {
+      "A": "18 × 60 = 1.080, e sobram 180 bombons: dá para montar mais caixas.",
+      "B": "18 × 75 = 1.350 passa de 1.260 bombons.",
+      "D": "18 × 80 = 1.440 passa de 1.260 bombons."
+    }
   },
   {
     "id": "b02_q12",
@@ -585,7 +640,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! 154 ÷ 12 = 12 viagens com resto 10. Precisamos de mais 1 viagem para esses 10 alunos, totalizando 13.",
-    "explicacao_erro": "A resposta certa é 13. Em 12 viagens atravessam 144 alunos (12 × 12), mas sobram 10 alunos que exigem uma 13ª viagem."
+    "explicacao_erro": "A resposta certa é 13. Em 12 viagens atravessam 144 alunos (12 × 12), mas sobram 10 alunos que exigem uma 13ª viagem.",
+    "explicacao_alternativas": {
+      "A": "Em 12 viagens atravessam 144 estudantes. Os 10 que sobram também precisam atravessar.",
+      "C": "13 viagens já levam até 156 estudantes, mais do que os 154.",
+      "D": "10 é o resto (154 − 144), o número de estudantes que sobram, e não o de viagens."
+    }
   },
   {
     "id": "b02_q13",
@@ -604,7 +664,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! O maior resto possível na divisão por 9 é 8. Assim, 9 × 15 + 8 = 135 + 8 = 143.",
-    "explicacao_erro": "A resposta certa é 143. O resto deve ser menor que o divisor 9, então o maior resto é 8. Logo: 9 × 15 + 8 = 143."
+    "explicacao_erro": "A resposta certa é 143. O resto deve ser menor que o divisor 9, então o maior resto é 8. Logo: 9 × 15 + 8 = 143.",
+    "explicacao_alternativas": {
+      "B": "135 deixa resto 0. O maior resto possível na divisão por 9 é 8.",
+      "C": "Com 144, o 9 cabe mais uma vez (144 ÷ 9 = 16). O resto precisa ser menor que 9.",
+      "D": "136 deixa resto 1. O maior resto possível na divisão por 9 é 8."
+    }
   },
   {
     "id": "b02_q14",
@@ -623,7 +688,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! Total de mangas: 15 × 20 = 300. Boas: 300 − 18 = 282. Venda: 282 × 3 = 846 reais.",
-    "explicacao_erro": "A resposta certa é R$ 846. Primeiro ache as mangas boas (15 × 20 − 18 = 282) e depois multiplique por R$ 3."
+    "explicacao_erro": "A resposta certa é R$ 846. Primeiro ache as mangas boas (15 × 20 − 18 = 282) e depois multiplique por R$ 3.",
+    "explicacao_alternativas": {
+      "A": "Faltou tirar as 18 mangas estragadas: 300 × 3 = 900 conta mangas que não foram vendidas.",
+      "B": "As 18 mangas foram tiradas do dinheiro. Tire das mangas antes: (300 − 18) × 3.",
+      "C": "282 é o número de mangas boas. Falta multiplicar por R$ 3."
+    }
   },
   {
     "id": "b02_q15",
@@ -642,7 +712,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! 34 × 26 é o mesmo que 34 × 25 mais uma vez o 34: 850 + 34 = 884.",
-    "explicacao_erro": "A resposta certa é 884. Aumentar 1 no segundo fator significa somar uma vez o primeiro fator (34): 850 + 34 = 884."
+    "explicacao_erro": "A resposta certa é 884. Aumentar 1 no segundo fator significa somar uma vez o primeiro fator (34): 850 + 34 = 884.",
+    "explicacao_alternativas": {
+      "A": "Foi somado 25 (o outro fator). Passar de 25 para 26 soma mais um 34.",
+      "C": "Foi somado 1 ao resultado. Passar de 25 para 26 soma mais um 34.",
+      "D": "Isso é 35 × 26: o 34 também mudou. Só o 25 vira 26."
+    }
   },
   {
     "id": "b03_q01",
@@ -661,7 +736,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Sinais diferentes: subtraímos 9 − 4 = 5 e mantemos o sinal do maior módulo (−9), resultando em −5.",
-    "explicacao_erro": "A resposta certa é −5. Você deve 9 e paga 4: ainda fica devendo 5 (−5)."
+    "explicacao_erro": "A resposta certa é −5. Você deve 9 e paga 4: ainda fica devendo 5 (−5).",
+    "explicacao_alternativas": {
+      "A": "O sinal ficou errado: o número de maior valor é o −9, então o resultado é negativo.",
+      "C": "Foi somado 9 + 4. Com sinais diferentes, subtrai-se: 9 − 4.",
+      "D": "Foi somado 9 + 4 e o sinal se perdeu. Com sinais diferentes, subtrai-se e fica o sinal do −9."
+    }
   },
   {
     "id": "b03_q02",
@@ -680,7 +760,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Sinais iguais na adição: somamos 7 + 6 = 13 e conservamos o sinal negativo (−13).",
-    "explicacao_erro": "A resposta certa é −13. Na soma de dois números negativos, juntamos as dívidas: −7 com −6 dá −13 (não vira positivo!)."
+    "explicacao_erro": "A resposta certa é −13. Na soma de dois números negativos, juntamos as dívidas: −7 com −6 dá −13 (não vira positivo!).",
+    "explicacao_alternativas": {
+      "A": "Dois negativos somados não viram positivo: juntar dívidas dá uma dívida maior.",
+      "C": "Foi feito 7 − 6. Com sinais iguais, soma-se 7 + 6 e mantém-se o sinal −.",
+      "D": "Foi feito 7 − 6 e o sinal se perdeu. Com sinais iguais, soma-se e mantém-se o sinal −."
+    }
   },
   {
     "id": "b03_q03",
@@ -699,7 +784,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! (−40) + 100 = +60 reais.",
-    "explicacao_erro": "A resposta certa é R$ 60. O depósito de 100 quita a dívida de 40 e ainda sobram 60 reais positivos."
+    "explicacao_erro": "A resposta certa é R$ 60. O depósito de 100 quita a dívida de 40 e ainda sobram 60 reais positivos.",
+    "explicacao_alternativas": {
+      "B": "O depósito de 100 é maior que a dívida de 40, então o saldo fica positivo.",
+      "C": "O saldo de −40 é uma dívida. O depósito primeiro paga a dívida: (−40) + 100.",
+      "D": "Depositar aumenta o saldo: é (−40) + 100, e não −40 − 100."
+    }
   },
   {
     "id": "b03_q04",
@@ -718,7 +808,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! 5 − 12 = −7.",
-    "explicacao_erro": "A resposta certa é −7. Como estamos tirando 12 de 5, o resultado fica abaixo de zero: 12 − 5 = 7, com sinal negativo (−7)."
+    "explicacao_erro": "A resposta certa é −7. Como estamos tirando 12 de 5, o resultado fica abaixo de zero: 12 − 5 = 7, com sinal negativo (−7).",
+    "explicacao_alternativas": {
+      "A": "Tirar 12 de 5 passa do zero, então o resultado é negativo.",
+      "B": "Foi somado 5 + 12. A conta é 12 − 5, com sinal negativo.",
+      "C": "Foi somado 5 + 12. Tirando 12 de 5, o resultado fica abaixo de zero."
+    }
   },
   {
     "id": "b03_q05",
@@ -737,7 +832,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! 4 − 9 = −5 °C.",
-    "explicacao_erro": "A resposta certa é −5 °C. Ao cair 9 graus a partir de 4 °C, a temperatura passa pelo zero e chega a −5 °C."
+    "explicacao_erro": "A resposta certa é −5 °C. Ao cair 9 graus a partir de 4 °C, a temperatura passa pelo zero e chega a −5 °C.",
+    "explicacao_alternativas": {
+      "B": "Caindo 9 graus a partir de 4 °C, a temperatura passa do zero e fica negativa.",
+      "C": "Foi feito −4 − 9, mas o termômetro começou em +4 °C.",
+      "D": "Foi somado 4 + 9, mas a temperatura caiu."
+    }
   },
   {
     "id": "b03_q06",
@@ -756,7 +856,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! O oposto de −6 é +6, então 8 + 6 = 14.",
-    "explicacao_erro": "A resposta certa é 14. Dois sinais de menos seguidos viram soma: 8 − (−6) = 8 + 6 = 14."
+    "explicacao_erro": "A resposta certa é 14. Dois sinais de menos seguidos viram soma: 8 − (−6) = 8 + 6 = 14.",
+    "explicacao_alternativas": {
+      "B": "Foi feito 8 − 6, mas − (−6) vira +6.",
+      "C": "− (−6) vira +6, e 8 + 6 = 14 é positivo.",
+      "D": "Os dois sinais de menos viram mais: 8 + 6 = 14."
+    }
   },
   {
     "id": "b03_q07",
@@ -775,7 +880,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! (−15) + 10 = −5.",
-    "explicacao_erro": "A resposta certa é −5. Transformamos − (−10) em +10: ficamos com −15 + 10 = −5."
+    "explicacao_erro": "A resposta certa é −5. Transformamos − (−10) em +10: ficamos com −15 + 10 = −5.",
+    "explicacao_alternativas": {
+      "A": "Foi feito −15 − 10, mas − (−10) vira +10.",
+      "B": "Em −15 + 10, o 15 tem maior valor e é negativo, então o resultado é negativo.",
+      "C": "Foi somado 15 + 10. O certo é −15 + 10."
+    }
   },
   {
     "id": "b03_q08",
@@ -794,7 +904,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! Subir é somar positivo: (−120) + 45 = −75 metros.",
-    "explicacao_erro": "A resposta certa é −75 m. Como o submarino subiu, aproximou-se da superfície: −120 + 45 = −75 m."
+    "explicacao_erro": "A resposta certa é −75 m. Como o submarino subiu, aproximou-se da superfície: −120 + 45 = −75 m.",
+    "explicacao_alternativas": {
+      "A": "Subir aproxima da superfície: soma-se 45, e não se subtrai.",
+      "B": "Subindo 45 m a partir de −120 m, o submarino ainda está abaixo da superfície: a posição é negativa.",
+      "D": "Foi somado 120 + 45, como se o submarino estivesse acima da superfície."
+    }
   },
   {
     "id": "b03_q09",
@@ -813,7 +928,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! A diferença é (+7) − (−4) = 7 + 4 = 11 gols.",
-    "explicacao_erro": "A resposta certa é 11. Na reta numérica, de −4 até +7 existem 4 + 7 = 11 unidades de distância."
+    "explicacao_erro": "A resposta certa é 11. Na reta numérica, de −4 até +7 existem 4 + 7 = 11 unidades de distância.",
+    "explicacao_alternativas": {
+      "A": "Foi feito 7 − 4, mas a diferença é 7 − (−4) = 7 + 4.",
+      "B": "A diferença B − A é 7 − (−4) = +11, positiva.",
+      "C": "A diferença é 7 − (−4) = 7 + 4 = 11. Na reta, de −4 até 7 são 11 unidades."
+    }
   },
   {
     "id": "b03_q10",
@@ -832,7 +952,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! Positivos: 18 + 3 = 21. Negativos: −10 − 12 = −22. Total: 21 − 22 = −1.",
-    "explicacao_erro": "A resposta certa é −1. Agrupe os positivos (+21) e os negativos (−22): 21 − 22 = −1."
+    "explicacao_erro": "A resposta certa é −1. Agrupe os positivos (+21) e os negativos (−22): 21 − 22 = −1.",
+    "explicacao_alternativas": {
+      "A": "Os positivos somam 21 e os negativos −22. O negativo é maior, então o resultado é −1.",
+      "B": "Confira passo a passo: −10 + 18 = 8; 8 − 12 = −4; −4 + 3 = −1.",
+      "D": "Confira passo a passo: −10 + 18 = 8; 8 − 12 = −4; −4 + 3 = −1."
+    }
   },
   {
     "id": "b03_q11",
@@ -851,7 +976,12 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! (−2) + 7 = +5 (5º andar); depois 5 − 3 = +2 (2º andar).",
-    "explicacao_erro": "A resposta certa é 2º andar. Fazemos −2 + 7 = 5, e depois 5 − 3 = 2."
+    "explicacao_erro": "A resposta certa é 2º andar. Fazemos −2 + 7 = 5, e depois 5 − 3 = 2.",
+    "explicacao_alternativas": {
+      "A": "O elevador partiu do 2º subsolo (−2): −2 + 7 − 3 = 2.",
+      "B": "Tudo foi somado como se o elevador só subisse e partisse do 2º andar. Ele partiu de −2 e desceu 3.",
+      "C": "O sinal está errado: −2 + 7 = 5, já acima do térreo, e 5 − 3 = 2, positivo."
+    }
   },
   {
     "id": "b03_q12",
@@ -870,7 +1000,12 @@
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! Máxima menos mínima: 9 − (−6) = 9 + 6 = 15 °C.",
-    "explicacao_erro": "A resposta certa é 15 °C. Para ir de −6 °C até +9 °C, a temperatura subiu 6 graus até o zero e mais 9 graus acima dele (6 + 9 = 15 °C)."
+    "explicacao_erro": "A resposta certa é 15 °C. Para ir de −6 °C até +9 °C, a temperatura subiu 6 graus até o zero e mais 9 graus acima dele (6 + 9 = 15 °C).",
+    "explicacao_alternativas": {
+      "B": "Foi feito 9 − 6, mas a mínima é −6: 9 − (−6) = 15.",
+      "C": "A amplitude é a máxima menos a mínima, e dá um valor positivo.",
+      "D": "A amplitude é a máxima menos a mínima: 9 − (−6) = 15."
+    }
   },
   {
     "id": "b03_q13",
@@ -889,7 +1024,12 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! (−14) − (−8) = −14 + 8 = −6.",
-    "explicacao_erro": "A resposta certa é −8. Para sair de −14 e chegar em −6 precisamos somar +8, o que equivale a subtrair −8."
+    "explicacao_erro": "A resposta certa é −8. Para sair de −14 e chegar em −6 precisamos somar +8, o que equivale a subtrair −8.",
+    "explicacao_alternativas": {
+      "A": "Teste: −14 − 8 = −22, e não −6.",
+      "C": "Teste: −14 − (−20) = −14 + 20 = 6, positivo, e não −6.",
+      "D": "Teste: −14 − 20 = −34, e não −6."
+    }
   },
   {
     "id": "b03_q14",
@@ -908,7 +1048,12 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! Entradas: 150 + 95 = 245. Saídas: 210 + 60 = 270. Saldo: 245 − 270 = −25 reais.",
-    "explicacao_erro": "A resposta certa é −R$ 25. Some tudo que entrou (150 + 95 = 245) e subtraia tudo que saiu (210 + 60 = 270): 245 − 270 = −25."
+    "explicacao_erro": "A resposta certa é −R$ 25. Some tudo que entrou (150 + 95 = 245) e subtraia tudo que saiu (210 + 60 = 270): 245 − 270 = −25.",
+    "explicacao_alternativas": {
+      "A": "Saiu mais dinheiro do que entrou (270 contra 245), então o saldo é negativo.",
+      "B": "Confira: entradas 150 + 95 = 245; saídas 210 + 60 = 270; 245 − 270 = −25.",
+      "D": "Confira: entradas 150 + 95 = 245; saídas 210 + 60 = 270. O saldo fica negativo."
+    }
   },
   {
     "id": "b03_q15",
@@ -927,6 +1072,11 @@
     ],
     "correta": "C",
     "explicacao_acerto": "Correto! (−12) − (−7) + (−5) = −12 + 7 − 5 = −5 − 5 = −10.",
-    "explicacao_erro": "A resposta certa é −10. Substituindo os valores: (−12) − (−7) − 5 = −12 + 7 − 5 = −10."
+    "explicacao_erro": "A resposta certa é −10. Substituindo os valores: (−12) − (−7) − 5 = −12 + 7 − 5 = −10.",
+    "explicacao_alternativas": {
+      "A": "Foi feito −12 − 7 − 5, mas − b = − (−7) = +7.",
+      "B": "Confira passo a passo: −12 + 7 = −5, e −5 − 5 = −10.",
+      "D": "Os sinais foram trocados: − (−7) vira +7, e + (−5) vira −5."
+    }
   }
 ]
