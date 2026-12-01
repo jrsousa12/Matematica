@@ -70,6 +70,18 @@ test('cards: ativos, sessões por semana, acerto e risco', () => {
   assert.equal(t.alunos[2].risco.nivel, 'risco');
 });
 
+test('card de exportação: últimos 7 dias contando hoje, independente do filtro', () => {
+  const itens = [
+    aluno('1', { exportou: '2026-03-20' }), // hoje
+    aluno('2', { exportou: '2026-03-14' }), // 6 dias atrás: ainda conta
+    aluno('3', { exportou: '2026-03-13' }), // 7 dias atrás: fora da semana
+    aluno('4', { exportou: '2026-03-01' })
+  ];
+  const t = calcularTurma(itens, { tipo: 'inicio' }, HOJE, CONFIG);
+  assert.equal(t.resumo.exportaram, 2);
+  assert.equal(t.resumo.taxaExportacao, 50);
+});
+
 test('desafio diário não conta como sessão de prática', () => {
   const itens = [aluno('1', { dias: ['2026-03-19'], desafio: ['2026-03-18', '2026-03-19'] })];
   const t = calcularTurma(itens, { tipo: '30d' }, HOJE, CONFIG);
@@ -78,5 +90,5 @@ test('desafio diário não conta como sessão de prática', () => {
 
 test('turma vazia não quebra', () => {
   const t = calcularTurma([], { tipo: 'inicio' }, HOJE, CONFIG);
-  assert.deepEqual(t.resumo, { total: 0, ativos: 0, sessoesPorSemana: null, acertoMedio: null, emRisco: 0 });
+  assert.deepEqual(t.resumo, { total: 0, ativos: 0, sessoesPorSemana: null, acertoMedio: null, emRisco: 0, exportaram: 0, taxaExportacao: null });
 });

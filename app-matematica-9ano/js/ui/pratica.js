@@ -49,13 +49,20 @@ function telaQuestao(sessao, questao) {
     </div>`;
 }
 
-function feedback(resultado, terminou) {
+// Motivo do erro da alternativa marcada (campo opcional explicacao_alternativas).
+function motivoDoErro(q, letra) {
+  const motivo = q.explicacao_alternativas?.[letra];
+  return motivo ? `<p class="pequeno"><strong>Por que a ${letra} está errada:</strong> ${motivo}</p>` : '';
+}
+
+function feedback(resultado, terminou, letraMarcada) {
   const q = resultado.questao;
   const titulo = resultado.correta ? 'Muito bem!' : `Quase. A resposta certa é ${resultado.letraCorreta}.`;
   const texto = resultado.correta ? q.explicacao_acerto : q.explicacao_erro;
   return `<div class="pilha">
     <div class="feedback ${resultado.correta ? 'feedback--acerto' : 'feedback--erro'}">
       <p class="feedback__titulo">${titulo} <span class="pequeno">+${resultado.xp} XP</span></p>
+      ${resultado.correta ? '' : motivoDoErro(q, letraMarcada)}
       <p class="pequeno">${texto}</p>
     </div>
     <button class="botao" id="proxima">${terminou ? 'Ver resultado' : 'Próxima questão'}</button>
@@ -99,7 +106,7 @@ export async function render(container, params, { navegar }) {
       if (!r.correta) botao.classList.add('alternativa--errada');
       const terminou = runner.sessaoTerminada(r.sessao);
       const area = container.querySelector('#area-feedback');
-      area.innerHTML = feedback(r, terminou);
+      area.innerHTML = feedback(r, terminou, LETRAS[indice]);
       container.querySelector('#sair').classList.add('oculto');
       const proxima = area.querySelector('#proxima');
       proxima.focus();

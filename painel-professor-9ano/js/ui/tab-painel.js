@@ -1,9 +1,9 @@
-// Aba Painel: 4 cards de resumo, busca, filtros e tabela de alunos com mini-mapa de blocos.
+// Aba Painel: 5 cards de resumo, busca, filtros e tabela de alunos com mini-mapa de blocos.
 // Só desenha; os cálculos estão em js/analytics/.
 
 import { lerBase } from '../db/teacher-repo.js';
 import { lerConfig } from '../db/schema.js';
-import { calcularTurma, TOTAL_BLOCOS } from '../analytics/metrics.js';
+import { calcularTurma, META_EXPORTACAO, TOTAL_BLOCOS } from '../analytics/metrics.js';
 import { corDominio } from '../analytics/risk-detector.js';
 import { formatarDiaBr, hoje } from '../util/datas.js';
 import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
@@ -30,6 +30,7 @@ function htmlCards(r, config) {
     ${cartao('Sessões por semana', uso, `por aluno ativo (meta ${config.meta_sessoes_semana})`, corUso)}
     ${cartao('Acerto médio', r.acertoMedio === null ? '-' : `${r.acertoMedio}%`, 'respostas do período', r.acertoMedio === null ? 'cinza' : r.acertoMedio >= 60 ? 'verde' : 'amarelo')}
     ${cartao('Alunos em risco', r.emRisco, 'pelo menos 1 sinal de alerta', r.emRisco ? 'vermelho' : 'verde')}
+    ${cartao('Exportação da semana', r.taxaExportacao === null ? '-' : `${r.taxaExportacao}%`, `${r.exportaram} de ${r.total} nos últimos 7 dias (meta ${META_EXPORTACAO}%)`, r.taxaExportacao === null ? 'cinza' : r.taxaExportacao >= META_EXPORTACAO ? 'verde' : 'amarelo')}
   </div>`;
 }
 

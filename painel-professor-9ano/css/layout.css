@@ -70,15 +70,16 @@ h1 { margin: 0 0 var(--esp-2); font-size: var(--texto-xl); }
   box-shadow: var(--sombra);
 }
 
-/* Grade de cards de resumo: 4 colunas em tela larga, menos em telas menores. */
+/* Grade de cards de resumo: 5 colunas em tela larga, menos em telas menores. */
 .grade-resumo {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: var(--esp-4);
 }
 
 @media (max-width: 900px) {
   .grade-resumo { grid-template-columns: repeat(2, 1fr); }
+  .grade-resumo > :last-child { grid-column: 1 / -1; }
 }
 
 @media (max-width: 560px) {

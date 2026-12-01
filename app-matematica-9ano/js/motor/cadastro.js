@@ -1,5 +1,5 @@
 // Regras de cadastro do aluno (validacao de turma e nome) e criacao do perfil.
-// RA desligado por enquanto (ideia futura, ver HANDOFF.md): o app cria sozinho um codigo aleatorio
+// RA desligado por enquanto (ideia futura, ver REFERENCIA.md): o app cria sozinho um codigo aleatorio
 // que fica em perfil.ra e identifica o aluno no painel. Para voltar a pedir o RA: EXIGIR_RA = true
 // e reativar o campo em js/ui/onboarding.js.
 // Codigo da turma tambem desligado: o aluno entra na turma padrao do conteudo (meta.turma_codigo).
