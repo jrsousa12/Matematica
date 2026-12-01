@@ -13,7 +13,7 @@ const pasta = join(raiz, 'ferramentas', 'saida', 'snapshots');
 if (!existsSync(join(pasta, 'problemas'))) {
   execFileSync('node', [join(raiz, 'ferramentas', 'gerar-snapshots.mjs'), '--hoje', '2026-03-20', '--semente', '9'], { stdio: 'ignore' });
 }
-const opcoes = { turma_codigo: '9A-2026', agora: new Date('2026-03-21T12:00:00-03:00') };
+const opcoes = { turma_codigo: '9A-2027', agora: new Date('2026-03-21T12:00:00-03:00') };
 const ler = (...partes) => readFileSync(join(pasta, ...partes), 'utf8');
 const validar = (nome) => validarSnapshot(ler('problemas', nome), opcoes);
 
@@ -58,7 +58,7 @@ for (const [arquivo, padrao] of AVISOS) {
 }
 
 test('aceita exportação de aluno sem nenhuma sessão', () => {
-  const s = JSON.parse(ler('9A-2026_900001_2026-03-20.json'));
+  const s = JSON.parse(ler('9A-2027_900001_2026-03-20.json'));
   Object.assign(s, { sessoes: [], respostas: [], dominio_bloco: [], badges: [] });
   s.progresso.xp_total = 0;
   const r = validarSnapshot(JSON.stringify(s), opcoes);
