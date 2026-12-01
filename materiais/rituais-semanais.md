@@ -9,10 +9,12 @@ Regra de ouro: **1 decisão por semana**, sem cobrança pública e sem ranking.
 | :-- | :-: | :-- |
 | Segunda | 5 a 10 min | Abrir o bloco da semana em sala: mostrar a lição do bloco no app e lembrar que a missão do dia vale a sequência (streak). Lembrar da exportação de sexta. |
 | Quarta | 2 a 3 min | Checkpoint rápido, sem cobrança pública: "Quem travou? Quem não conseguiu abrir o app?". Resolver problemas técnicos (instalação, sem espaço, perdeu o app). |
-| Sexta | 5 min | Ritual de exportação: cada aluno abre Perfil > Exportar e envia o arquivo a você (se o download falhar, usa "Copiar JSON"). Conversa individual, em particular, com quem quebrou a sequência. |
+| Sexta | 5 min | Ritual de exportação: cada aluno abre Perfil > Exportar progresso e envia o arquivo a você (se o download falhar, toca em "Não baixou? Mostrar o texto do arquivo" e usa "Copiar JSON"). Conversa individual, em particular, com quem quebrou a sequência. |
 | Fim de semana | 30 a 45 min | Importar os arquivos no painel, olhar os 5 indicadores abaixo e **tomar 1 decisão** para a semana seguinte. |
 
 ## Os 5 indicadores do fim de semana
+O painel mostra os 4 primeiros em cards. O 5º você calcula olhando a coluna "Última exportação" da tabela (quantos alunos exportaram nesta semana, dividido pelo total).
+
 1. **Alunos ativos** (fizeram missão nos últimos 7 dias).
 2. **Sessões por semana por aluno ativo** (meta 3 ou mais).
 3. **Acerto médio** do período.
