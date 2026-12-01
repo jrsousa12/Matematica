@@ -24,9 +24,9 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 ## Próximos passos (só o que está aberto)
 
-1. **Revisão pedagógica conjunta: concluída nos 10 blocos** (motivo de cada alternativa errada em `explicacao_alternativas`, distratores sem erro claro trocados por erros reais, enunciados corrigidos). Falta só o professor testar no celular e apontar o que quiser ajustar. Ficha: `materiais/revisao-conteudo.md` (não ler inteira).
-2. **Distratores: aplicados** (conteúdo 1.3.3). A correta ficou equilibrada entre menor, 2º menor, 2º maior e maior valor (33/33/33/32). Proposta original em `materiais/proposta-distratores.md`.
-3. **Rituais e survey:** `materiais/rituais-semanais.md` revisado e aprovado pelo professor (concluído).
+1. **Teste no celular (professor).** Abrir o app do aluno no celular, instalar como PWA e usar também offline (modo avião). Anotar o bloco ou o ID (ex.: `b03_q07`) do que quiser ajustar. Conferir com atenção `b09_q06` (reescrita), `b07_q02` (alternativa 3/9) e as 26 trocas de distratores em `materiais/proposta-distratores.md`.
+2. **Registrar a alternativa escolhida (planejar antes de fazer).** Hoje a exportação guarda só acerto ou erro. Gravar a letra escolhida mostraria quais distratores atraem os alunos (e quais nunca são escolhidos). Mexe no esquema da exportação, no app e no painel; fazer **antes** de a turma começar, senão os dados antigos ficam sem essa informação. Exige plano validado com o professor (modelo recomendado: Opus).
+3. **Rodar `analisar-questoes.mjs` no primeiro mês de uso** (quando houver 10+ respostas por questão): `node ferramentas/analisar-questoes.mjs <pasta-das-exportações>`. Rever os rótulos de dificuldade com dados reais e ajustar as faixas em `FAIXAS` se preciso.
 4. Itens só quando o professor pedir (ver `CLAUDE.md` e "Ideias futuras" em `REFERENCIA.md`): modelos de documentos (ano que vem) e fluxo com outra IA.
 
 ## Observações sobre o conteúdo
