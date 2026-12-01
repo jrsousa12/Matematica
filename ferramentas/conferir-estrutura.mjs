@@ -51,7 +51,10 @@ const media = questoes.length / 4;
 LETRAS.forEach((l) => { if (Math.abs(letras[l] - media) > media * 0.15) aviso(`letra ${l} é a certa em ${letras[l]} questões (média ${media.toFixed(1)}); redistribuir`); });
 
 // Posição numérica da correta entre as 4 alternativas (só questões 100% numéricas): o ideal é ~25% em cada posição.
-const numero = (t) => { const m = String(t).replace(/<[^>]+>/g, '').replace(/\./g, '').replace(',', '.').replace('−', '-').match(/-?\d+(\.\d+)?/); return m ? Number(m[0]) : null; };
+const numero = (t) => {
+  const f = String(t).match(/<span class="frac"><span>(\d+)<\/span><span>(\d+)<\/span><\/span>/);
+  if (f) return (String(t).startsWith('−') ? -1 : 1) * Number(f[1]) / Number(f[2]);
+  const m = String(t).replace(/<[^>]+>/g, '').replace(/\./g, '').replace(',', '.').replace('−', '-').match(/-?\d+(\.\d+)?/); return m ? Number(m[0]) : null; };
 const posicoes = [0, 0, 0, 0];
 for (const q of questoes) {
   const v = q.alternativas.map(numero);

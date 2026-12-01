@@ -25,8 +25,9 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 ## Próximos passos (só o que está aberto)
 
 1. **Revisão pedagógica conjunta: concluída nos 10 blocos** (motivo de cada alternativa errada em `explicacao_alternativas`, distratores sem erro claro trocados por erros reais, enunciados corrigidos). Falta só o professor testar no celular e apontar o que quiser ajustar. Ficha: `materiais/revisao-conteudo.md` (não ler inteira).
-2. **Rituais e survey:** `materiais/rituais-semanais.md` revisado e aprovado pelo professor (concluído).
-3. Itens só quando o professor pedir (ver `CLAUDE.md` e "Ideias futuras" em `REFERENCIA.md`): modelos de documentos (ano que vem) e fluxo com outra IA.
+2. **Distratores (aguardando o professor):** `materiais/proposta-distratores.md` troca 1 distrator em 26 questões para a correta não ficar quase sempre no meio (hoje: menor 22, 2º menor 52, 2º maior 32, maior 25; com a proposta, 33/33/33/32). Professor marca o que aprova; depois aplicar, regerar a ficha, subir versão para 1.3.3 e rodar `verificar.mjs`.
+3. **Rituais e survey:** `materiais/rituais-semanais.md` revisado e aprovado pelo professor (concluído).
+4. Itens só quando o professor pedir (ver `CLAUDE.md` e "Ideias futuras" em `REFERENCIA.md`): modelos de documentos (ano que vem) e fluxo com outra IA.
 
 ## Observações sobre o conteúdo
 
