@@ -52,7 +52,7 @@ Obs.: ____________________
     - A) 374 (por que está errada: Faltou o "vai um": 6 + 8 = 14, então nas dezenas fica 1 + 4 + 3 = 8.)
     - B) 3714 (por que está errada: O 14 foi escrito inteiro. Fica só o 4 nas unidades e o 1 vai para as dezenas.)
     - C) 384  **(correta)**
-    - D) 484 (por que está errada: O 1 que "vai" foi para a centena, mas o certo é a dezena. Nas centenas, 2 + 1 = 3.)
+    - D) 108 (por que está errada: Foi feita a subtração 246 − 138. A pergunta pede a adição.)
     - Acerto: Correto! 6 + 8 = 14 (vai 1), 1 + 4 + 3 = 8 e 2 + 1 = 3, resultando em 384.
     - Erro: A resposta certa é 384. Ao somar as unidades (6 + 8 = 14), não esqueça de levar 1 dezena para a coluna seguinte.
     - Obs.: ____________________
@@ -133,7 +133,7 @@ Obs.: ____________________
     - A) 37 (por que está errada: Esse é o número depois da 1ª parada. Ainda faltou a 2ª.)
     - B) 19 (por que está errada: Os 7 que subiram foram subtraídos. Quem sobe entra no ônibus, então soma.)
     - C) 33  **(correta)**
-    - D) 41 (por que está errada: Na 2ª parada, "subiu" e "desceu" foram trocados. Quem sobe soma (+7) e quem desce subtrai (−11).)
+    - D) 23 (por que está errada: Na 1ª parada, "subiu" e "desceu" foram trocados. Quem sobe soma (+14) e quem desce subtrai (−9).)
     - Acerto: Correto! 32 + 14 − 9 = 37; depois 37 + 7 − 11 = 33 passageiros.
     - Erro: A resposta certa é 33. Somamos quem sobe e subtraímos quem desce: 32 + 14 − 9 + 7 − 11 = 33.
     - Obs.: ____________________
@@ -235,7 +235,7 @@ Obs.: ____________________
     - A) 216 (por que está errada: Faltou somar o 5 que subiu: 7 × 3 = 21, mais 5 dá 26.)
     - B) 256 (por que está errada: Em 7 × 8 = 56 sobem 5, e não 4: 21 + 5 = 26.)
     - C) 266  **(correta)**
-    - D) 276 (por que está errada: Em 7 × 8 = 56 sobem 5, e não 6: 21 + 5 = 26.)
+    - D) 246 (por que está errada: Em 7 × 8 = 56 sobem 5, e não 3: 21 + 5 = 26.)
     - Acerto: Correto! 7 × 8 = 56 (vai 5); 7 × 3 = 21, mais 5 dá 26. Resultado: 266.
     - Erro: A resposta certa é 266. Multiplique 7 × 8 = 56 (fica 6 e sobe 5) e depois 7 × 3 + 5 = 26.
     - Obs.: ____________________
@@ -244,7 +244,7 @@ Obs.: ____________________
     - A) 63  **(correta)**
     - B) 61 (por que está errada: O 1 é o resto de 31 ÷ 5. Ele se junta ao 5 e forma 15, e 15 ÷ 5 = 3.)
     - C) 53 (por que está errada: 5 × 6 = 30 ainda cabe em 31, então o primeiro algarismo é 6, e não 5.)
-    - D) 73 (por que está errada: 5 × 7 = 35 passa de 31, então o primeiro algarismo é 6, e não 7.)
+    - D) 60 (por que está errada: Só o 300 foi dividido (300 ÷ 5 = 60). Faltam os 15: 15 ÷ 5 = 3.)
     - Acerto: Correto! 31 ÷ 5 = 6 (resto 1); baixando o 5 fica 15 ÷ 5 = 3. Resultado: 63.
     - Erro: A resposta certa é 63. Divida 31 por 5 (dá 6 e sobra 1) e junte o resto 1 com o 5, formando 15 ÷ 5 = 3.
     - Obs.: ____________________
@@ -252,7 +252,7 @@ Obs.: ____________________
 - [ ] **b02_q03** (fácil, contextualizada) Uma caixa contém 24 garrafas de água. Quantas garrafas há em 6 caixas iguais a essa?
     - A) 124 (por que está errada: Faltou somar o 2 que subiu: 6 × 2 = 12, mais 2 dá 14.)
     - B) 144  **(correta)**
-    - C) 1224 (por que está errada: Os resultados 6 × 2 = 12 e 6 × 4 = 24 foram escritos lado a lado. Das 24 unidades fica 4 e sobem 2: 12 + 2 = 14.)
+    - C) 120 (por que está errada: Faltou multiplicar o 4: 6 × 20 = 120, mais 6 × 4 = 24.)
     - D) 30 (por que está errada: Isso é 24 + 6. São 6 caixas de 24, então multiplica-se.)
     - Acerto: Correto! 24 × 6 = 144 garrafas.
     - Erro: A resposta certa é 144. Como cada caixa tem 24 garrafas, multiplicamos 24 × 6 = 144.
@@ -261,7 +261,7 @@ Obs.: ____________________
 - [ ] **b02_q04** (fácil, contextualizada) Um professor quer dividir igualmente 96 lápis entre 8 grupos de alunos. Quantos lápis cada grupo receberá?
     - A) 14 (por que está errada: 8 × 14 = 112 passa de 96 lápis.)
     - B) 12  **(correta)**
-    - C) 11 (por que está errada: 8 × 11 = 88, e sobram 8 lápis: ainda dá mais 1 para cada grupo.)
+    - C) 104 (por que está errada: Foi feito 96 + 8. Repartir em partes iguais é dividir: 96 ÷ 8 = 12.)
     - D) 88 (por que está errada: Isso é 96 − 8. Repartir em partes iguais é dividir.)
     - Acerto: Correto! 96 ÷ 8 = 12 lápis para cada grupo.
     - Erro: A resposta certa é 12. Fazemos 96 ÷ 8: 9 ÷ 8 = 1 (sobra 1) e 16 ÷ 8 = 2.
@@ -289,7 +289,7 @@ Obs.: ____________________
     - A) 13 (por que está errada: Faltou o 0 no quociente: ao baixar o 1, ele não dá para dividir por 6.)
     - B) 130 (por que está errada: O 0 entra no meio, quando baixamos o 1, e não no fim: 1, 0, 3.)
     - C) 103  **(correta)**
-    - D) 108 (por que está errada: O último passo é 18 ÷ 6 = 3, e não 8.)
+    - D) 100 (por que está errada: Só o 600 foi dividido (600 ÷ 6 = 100). Faltam os 18: 18 ÷ 6 = 3.)
     - Acerto: Correto! 6 ÷ 6 = 1; como 1 é menor que 6, vai 0 no quociente; 18 ÷ 6 = 3. Total: 103.
     - Erro: A resposta certa é 103. Ao baixar o 1, ele não dá para dividir por 6, então colocamos 0 no quociente antes de baixar o 8.
     - Obs.: ____________________
@@ -349,7 +349,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **b02_q14** (difícil, contextualizada) Um comerciante comprou 15 caixas com 20 mangas em cada uma. No transporte, 18 mangas estragaram e o restante foi vendido a R$ 3 cada manga. Quanto ele arrecadou com a venda?
-    - A) R$ 900 (por que está errada: Faltou tirar as 18 mangas estragadas: 300 × 3 = 900 conta mangas que não foram vendidas.)
+    - A) R$ 54 (por que está errada: R$ 54 é o valor das 18 mangas estragadas (18 × 3). A pergunta pede o que foi arrecadado com as boas.)
     - B) R$ 882 (por que está errada: As 18 mangas foram tiradas do dinheiro. Tire das mangas antes: (300 − 18) × 3.)
     - C) R$ 282 (por que está errada: 282 é o número de mangas boas. Falta multiplicar por R$ 3.)
     - D) R$ 846  **(correta)**
@@ -415,7 +415,7 @@ Obs.: ____________________
     - A) 5 (por que está errada: O sinal ficou errado: o número de maior valor é o −9, então o resultado é negativo.)
     - B) −5  **(correta)**
     - C) −13 (por que está errada: Foi somado 9 + 4. Com sinais diferentes, subtrai-se: 9 − 4.)
-    - D) 13 (por que está errada: Foi somado 9 + 4 e o sinal se perdeu. Com sinais diferentes, subtrai-se e fica o sinal do −9.)
+    - D) −36 (por que está errada: Foi feita a multiplicação (−9) × 4. A operação é adição.)
     - Acerto: Correto! Sinais diferentes: subtraímos 9 − 4 = 5 e mantemos o sinal do maior módulo (−9), resultando em −5.
     - Erro: A resposta certa é −5. Você deve 9 e paga 4: ainda fica devendo 5 (−5).
     - Obs.: ____________________
@@ -522,7 +522,7 @@ Obs.: ____________________
 - [ ] **b03_q13** (difícil) Qual número inteiro deve ser colocado no lugar de X para que a igualdade (−14) − X = −6 seja verdadeira?
     - A) 8 (por que está errada: Teste: −14 − 8 = −22, e não −6.)
     - B) −8  **(correta)**
-    - C) −20 (por que está errada: Teste: −14 − (−20) = −14 + 20 = 6, positivo, e não −6.)
+    - C) −6 (por que está errada: −6 é o resultado da igualdade, e não o X. Teste: −14 − (−6) = −8, e não −6.)
     - D) 20 (por que está errada: Teste: −14 − 20 = −34, e não −6.)
     - Acerto: Correto! (−14) − (−8) = −14 + 8 = −6.
     - Erro: A resposta certa é −8. Para sair de −14 e chegar em −6 precisamos somar +8, o que equivale a subtrair −8.
@@ -612,7 +612,7 @@ Obs.: ____________________
 - [ ] **b04_q03** (fácil, contextualizada) Um mergulhador está na posição −32 m (32 m abaixo do nível do mar). Ele chegou até ali descendo em 4 etapas iguais. Qual foi a variação de posição em cada etapa, em metros?
     - A) −8  **(correta)**
     - B) 8 (por que está errada: Descer é variação negativa: (−32) ÷ 4 = −8.)
-    - C) −28 (por que está errada: Foi feito −32 + 4. A descida foi repartida em 4 etapas, então divide-se.)
+    - C) 128 (por que está errada: Foi feito 32 × 4. A descida foi repartida em 4 etapas, então divide-se: (−32) ÷ 4.)
     - D) −4 (por que está errada: 4 é o número de etapas. Falta dividir: (−32) ÷ 4.)
     - Acerto: Correto! 32 ÷ 4 = 8; como os sinais são diferentes, cada etapa vale −8 metros.
     - Erro: A resposta certa é −8. Descer é variação negativa, e dividir um número negativo por um positivo dá resultado negativo: −8.
@@ -631,7 +631,7 @@ Obs.: ____________________
     - A) 5  **(correta)**
     - B) −5 (por que está errada: Na divisão, sinais iguais (− com −) dão resultado positivo.)
     - C) −36 (por que está errada: Foi feito −45 + 9. A operação é divisão.)
-    - D) 36 (por que está errada: Foi feito 45 − 9. A operação é divisão.)
+    - D) −54 (por que está errada: Foi feito (−45) + (−9). A operação é divisão.)
     - Acerto: Correto! Sinais iguais na divisão (− com −) resultam em +5.
     - Erro: A resposta certa é 5. Dividindo 45 por 9 temos 5, e sinais iguais na divisão dão positivo.
     - Obs.: ____________________
@@ -656,7 +656,7 @@ Obs.: ____________________
 
 - [ ] **b04_q08** (média) Qual número inteiro multiplicado por (−6) resulta em 42?
     - A) 7 (por que está errada: Teste: 7 × (−6) = −42, e não 42.)
-    - B) −252 (por que está errada: Isso é 42 × (−6). Procura-se o número que, vezes −6, dá 42: 42 ÷ (−6).)
+    - B) 252 (por que está errada: Foi feito 42 × 6, sem o sinal. Procura-se o número que, vezes −6, dá 42: 42 ÷ (−6).)
     - C) −7  **(correta)**
     - D) 48 (por que está errada: Foi feito 42 + 6. O certo é dividir: 42 ÷ (−6) = −7.)
     - Acerto: Correto! (−7) × (−6) = +42, pois sinais iguais dão positivo.
@@ -841,7 +841,7 @@ Obs.: ____________________
     - A) R$ 20  **(correta)**
     - B) R$ 55 (por que está errada: Foi feito (8 + 3) × 5. A 1ª hora custa R$ 8 e só as outras 4 custam R$ 3.)
     - C) R$ 23 (por que está errada: A 1ª hora foi cobrada duas vezes. As horas adicionais são 4: 8 + 4 × 3.)
-    - D) R$ 15 (por que está errada: Todas as horas foram cobradas a R$ 3. A primeira custa R$ 8.)
+    - D) R$ 40 (por que está errada: Todas as horas foram cobradas a R$ 8. Só a 1ª custa R$ 8; as outras 4 custam R$ 3.)
     - Acerto: Correto! 1ª hora (R$ 8) + 4 horas adicionais (4 × 3 = R$ 12) = 8 + 4 × 3 = 20 reais.
     - Erro: A resposta certa é R$ 20. Das 5 horas, 1 custa R$ 8 e as outras 4 custam R$ 3 cada: 8 + 4 × 3 = 20.
     - Obs.: ____________________
@@ -1064,7 +1064,7 @@ Obs.: ____________________
 
 - [ ] **b06_q13** (difícil) Quantas frações equivalentes a (1/3) têm denominador menor que 20?
     - A) 6  **(correta)**
-    - B) 5 (por que está errada: Faltou contar uma. Os denominadores são 3, 6, 9, 12, 15 e 18.)
+    - B) 18 (por que está errada: 18 é o maior denominador (6/18). A pergunta pede quantas frações: 3, 6, 9, 12, 15 e 18 são 6.)
     - C) 7 (por que está errada: A 7ª seria (7/21), com denominador 21, que não é menor que 20.)
     - D) 19 (por que está errada: 19 é o limite. Contam só os múltiplos de 3 menores que 20: 3, 6, 9, 12, 15 e 18.)
     - Acerto: Correto! São elas: (1/3), (2/6), (3/9), (4/12), (5/15) e (6/18) (6 frações).
@@ -1343,7 +1343,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **b08_q04** (fácil, contextualizada) Em uma caixa com 30 bombons, (2/5) são de morango. Quantos bombons são de morango?
-    - A) 6 (por que está errada: 6 é (1/5) de 30. Falta multiplicar por 2.)
+    - A) 75 (por que está errada: A fração foi invertida (5/2 de 30). 2/5 de 30 é 30 ÷ 5 × 2 = 12.)
     - B) 15 (por que está errada: 15 é a metade de 30. (2/5) é menos que a metade.)
     - C) 18 (por que está errada: 18 são os (3/5) que não são de morango.)
     - D) 12  **(correta)**
@@ -1427,7 +1427,7 @@ Obs.: ____________________
     - A) R$ 66,00 (por que está errada: 40 foi dividido por (3/5). Mas R$ 40 é a parte que sobrou, (2/5).)
     - B) R$ 100,00  **(correta)**
     - C) R$ 200,00 (por que está errada: Foi feito 40 × 5, como se R$ 40 fosse (1/5). R$ 40 são (2/5).)
-    - D) R$ 120,00 (por que está errada: Foi feito 40 × 3. Os R$ 40 são os (2/5) que sobraram: (1/5) = R$ 20.)
+    - D) R$ 24,00 (por que está errada: Foi calculado 3/5 de 40. Os R$ 40 são os 2/5 que sobraram: 1/5 = R$ 20, e o total é R$ 100.)
     - Acerto: Correto! Se gastou (3/5), sobraram (2/5), que valem R$ 40. Então (1/5) vale R$ 20, e o total ((5/5)) é 5 × 20 = R$ 100,00.
     - Erro: A resposta certa é R$ 100,00. Os R$ 40 que sobraram correspondem a (2/5) do total. Assim, (1/5) = R$ 20, e (5/5) = R$ 100.
     - Obs.: ____________________
@@ -1551,7 +1551,7 @@ Obs.: ____________________
 
 - [ ] **b09_q07** (média) Qual é o produto 1,4 × 0,6?
     - A) 8,4 (por que está errada: Foi contada só 1 casa decimal. 1,4 e 0,6 têm 2 casas juntos.)
-    - B) 0,084 (por que está errada: Foram contadas 3 casas decimais. 1,4 e 0,6 têm 2 casas juntos.)
+    - B) 84 (por que está errada: A vírgula foi esquecida: 14 × 6 = 84, mas 1,4 e 0,6 têm 2 casas decimais juntos.)
     - C) 0,84  **(correta)**
     - D) 2,0 (por que está errada: Foi feita a soma. A conta é multiplicação.)
     - Acerto: Correto! 14 × 6 = 84. Como há 2 casas decimais no total (1 em cada fator), o resultado é 0,84.
@@ -1570,7 +1570,7 @@ Obs.: ____________________
 - [ ] **b09_q09** (média, contextualizada) Quatro amigos dividiram igualmente uma conta de R$ 54,00 na lanchonete. Quanto cada amigo pagou?
     - A) R$ 216,00 (por que está errada: Foi feito 54 × 4. Dividir a conta é 54 ÷ 4.)
     - B) R$ 13,20 (por que está errada: O resto 2 virou 20 centavos. Os R$ 2 que sobram, divididos por 4, dão R$ 0,50.)
-    - C) R$ 50,00 (por que está errada: Foi feito 54 − 4. Repartir é dividir.)
+    - C) R$ 13,00 (por que está errada: O resto foi ignorado. Os R$ 2 que sobram, divididos por 4, dão R$ 0,50.)
     - D) R$ 13,50  **(correta)**
     - Acerto: Correto! 54 ÷ 4 = 13 com resto 2; 2 reais divididos por 4 dão 0,50. Total: R$ 13,50.
     - Erro: A resposta certa é R$ 13,50. Metade de 54 é 27, e metade de 27 é 13,50.
@@ -1615,7 +1615,7 @@ Obs.: ____________________
 - [ ] **b09_q14** (difícil) Calcule o valor da expressão: 3,5 × 2 − 1,25 × 4.
     - A) 2  **(correta)**
     - B) 23 (por que está errada: A subtração foi feita antes da última multiplicação. Multiplicações vêm primeiro.)
-    - C) 1,5 (por que está errada: Faça as multiplicações primeiro: 3,5 × 2 = 7 e 1,25 × 4 = 5.)
+    - C) 10,5 (por que está errada: A subtração foi feita antes: 3,5 × (2 − 1,25) × 4. As multiplicações vêm primeiro: 7 − 5 = 2.)
     - D) 3 (por que está errada: 1,25 × 4 = 5, e não 4.)
     - Acerto: Correto! 3,5 × 2 = 7,0 e 1,25 × 4 = 5,0. Subtraindo: 7,0 − 5,0 = 2.
     - Erro: A resposta certa é 2. Resolva as multiplicações primeiro: 3,5 × 2 = 7 e 1,25 × 4 = 5; depois faça 7 − 5 = 2.
@@ -1706,7 +1706,7 @@ Obs.: ____________________
     - A) R$ 4,00  **(correta)**
     - B) R$ 36,00 (por que está errada: R$ 36 é o preço com desconto. A pergunta pede só o desconto.)
     - C) R$ 10,00 (por que está errada: 10 é a porcentagem, e não o valor em reais.)
-    - D) R$ 0,40 (por que está errada: Foi dividido por 100 (isso é 1%). 10% é dividir por 10.)
+    - D) R$ 44,00 (por que está errada: O desconto foi somado ao preço. A pergunta pede só o desconto: 10% de 40 = 4.)
     - Acerto: Correto! 10% de R$ 40,00 é 40 ÷ 10 = R$ 4,00.
     - Erro: A resposta certa é R$ 4,00. A pergunta pede apenas o valor do desconto (10% de 40 = 4), e não o preço final.
     - Obs.: ____________________
@@ -1732,7 +1732,7 @@ Obs.: ____________________
 - [ ] **b10_q07** (média, contextualizada) O aluguel de uma casa era R$ 800,00 e teve um reajuste (aumento) de 5%. Qual é o novo valor do aluguel?
     - A) R$ 840,00  **(correta)**
     - B) R$ 805,00 (por que está errada: Foram somados R$ 5. O aumento é 5% de 800 = R$ 40.)
-    - C) R$ 850,00 (por que está errada: 5% de 800 é 40, e não 50.)
+    - C) R$ 40,00 (por que está errada: R$ 40 é só o aumento. O novo valor é 800 + 40.)
     - D) R$ 760,00 (por que está errada: O aumento foi subtraído. Reajuste aumenta o valor.)
     - Acerto: Correto! 10% de 800 é 80, logo 5% é 40 reais. Novo valor: 800 + 40 = R$ 840,00.
     - Erro: A resposta certa é R$ 840,00. 5% de 800 é 40 reais; somando ao aluguel antigo temos R$ 840,00.
@@ -1741,7 +1741,7 @@ Obs.: ____________________
 - [ ] **b10_q08** (média, contextualizada) Em uma turma de 40 alunos, 30% vão de ônibus para a escola. Quantos alunos vão de ônibus?
     - A) 30 alunos (por que está errada: 30 é a porcentagem, e não o número de alunos.)
     - B) 12 alunos  **(correta)**
-    - C) 4 alunos (por que está errada: 4 é 10% de 40. Falta multiplicar por 3.)
+    - C) 70 alunos (por que está errada: Foi feito 40 + 30, somando alunos com porcentagem. 30% de 40 = 12.)
     - D) 28 alunos (por que está errada: 28 são os alunos que não vão de ônibus.)
     - Acerto: Correto! 10% de 40 é 4; logo 30% é 3 × 4 = 12 alunos.
     - Erro: A resposta certa é 12 alunos. Calcule 10% de 40 (que é 4) e multiplique por 3: 4 × 3 = 12.
@@ -1751,14 +1751,14 @@ Obs.: ____________________
     - A) 35 (por que está errada: 35 é a porcentagem. Falta calcular 35% de 120.)
     - B) 42  **(correta)**
     - C) 36 (por que está errada: 36 é só 30%. Faltou somar os 5% (6).)
-    - D) 48 (por que está errada: 48 é 40% de 120. 35% é 30% + 5% = 36 + 6.)
+    - D) 12 (por que está errada: 12 é 10% de 120. 35% é 30% + 5% = 36 + 6.)
     - Acerto: Correto! 30% de 120 = 36 e 5% de 120 = 6. Somando: 36 + 6 = 42.
     - Erro: A resposta certa é 42. Separe em 30% (3 × 12 = 36) + 5% (metade de 12 = 6): 36 + 6 = 42.
     - Obs.: ____________________
 
 - [ ] **b10_q10** (média, contextualizada) De um total de 50 laranjas em uma caixa, 15 estavam estragadas. Qual porcentagem das laranjas estava estragada?
     - A) 15% (por que está errada: 15 é o número de laranjas. A porcentagem compara com o total de 50.)
-    - B) 35% (por que está errada: 35 é o número de laranjas boas, e não a porcentagem de estragadas.)
+    - B) 3% (por que está errada: 15 ÷ 50 = 0,3, que é 30%. A vírgula ficou no lugar errado.)
     - C) 70% (por que está errada: 70% são as laranjas boas. A pergunta pede as estragadas.)
     - D) 30%  **(correta)**
     - Acerto: Correto! 15 em 50 equivale a 30 em 100 (dobrando cima e baixo), ou seja, 30%.
@@ -1777,7 +1777,7 @@ Obs.: ____________________
 - [ ] **b10_q12** (difícil, contextualizada) Uma bicicleta custa R$ 600,00 à vista. Se for comprada a prazo, tem um acréscimo de 12% e o total é dividido em 4 parcelas iguais. Qual é o valor de cada parcela?
     - A) R$ 168,00  **(correta)**
     - B) R$ 153,00 (por que está errada: Foram somados R$ 12. O acréscimo é 12% de 600 = R$ 72.)
-    - C) R$ 180,00 (por que está errada: 12% de 600 é 72, e não 120.)
+    - C) R$ 150,00 (por que está errada: R$ 150 é 600 ÷ 4, sem o acréscimo de 12%.)
     - D) R$ 72,00 (por que está errada: R$ 72 é só o acréscimo. Total: 600 + 72 = 672, dividido por 4.)
     - Acerto: Correto! 12% de 600 = 72 reais. Total a prazo: 600 + 72 = 672. Dividindo por 4: 672 ÷ 4 = R$ 168,00.
     - Erro: A resposta certa é R$ 168,00. O acréscimo é 12% de 600 = R$ 72, totalizando R$ 672,00; dividido por 4 dá R$ 168,00.

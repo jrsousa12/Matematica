@@ -59,7 +59,7 @@
     "alternativas": [
       "−8",
       "8",
-      "−28",
+      "128",
       "−4"
     ],
     "correta": "A",
@@ -67,7 +67,7 @@
     "explicacao_erro": "A resposta certa é −8. Descer é variação negativa, e dividir um número negativo por um positivo dá resultado negativo: −8.",
     "explicacao_alternativas": {
       "B": "Descer é variação negativa: (−32) ÷ 4 = −8.",
-      "C": "Foi feito −32 + 4. A descida foi repartida em 4 etapas, então divide-se.",
+      "C": "Foi feito 32 × 4. A descida foi repartida em 4 etapas, então divide-se: (−32) ÷ 4.",
       "D": "4 é o número de etapas. Falta dividir: (−32) ÷ 4."
     }
   },
@@ -108,7 +108,7 @@
       "5",
       "−5",
       "−36",
-      "36"
+      "−54"
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! Sinais iguais na divisão (− com −) resultam em +5.",
@@ -116,7 +116,7 @@
     "explicacao_alternativas": {
       "B": "Na divisão, sinais iguais (− com −) dão resultado positivo.",
       "C": "Foi feito −45 + 9. A operação é divisão.",
-      "D": "Foi feito 45 − 9. A operação é divisão."
+      "D": "Foi feito (−45) + (−9). A operação é divisão."
     }
   },
   {
@@ -178,7 +178,7 @@
     "enunciado": "Qual número inteiro multiplicado por (−6) resulta em 42?",
     "alternativas": [
       "7",
-      "−252",
+      "252",
       "−7",
       "48"
     ],
@@ -187,7 +187,7 @@
     "explicacao_erro": "A resposta certa é −7. Para o produto com −6 dar positivo (+42), o outro fator também precisa ser negativo: 42 ÷ (−6) = −7.",
     "explicacao_alternativas": {
       "A": "Teste: 7 × (−6) = −42, e não 42.",
-      "B": "Isso é 42 × (−6). Procura-se o número que, vezes −6, dá 42: 42 ÷ (−6).",
+      "B": "Foi feito 42 × 6, sem o sinal. Procura-se o número que, vezes −6, dá 42: 42 ÷ (−6).",
       "D": "Foi feito 42 + 6. O certo é dividir: 42 ÷ (−6) = −7."
     }
   },
@@ -540,7 +540,7 @@
       "R$ 20",
       "R$ 55",
       "R$ 23",
-      "R$ 15"
+      "R$ 40"
     ],
     "correta": "A",
     "explicacao_acerto": "Correto! 1ª hora (R$ 8) + 4 horas adicionais (4 × 3 = R$ 12) = 8 + 4 × 3 = 20 reais.",
@@ -548,7 +548,7 @@
     "explicacao_alternativas": {
       "B": "Foi feito (8 + 3) × 5. A 1ª hora custa R$ 8 e só as outras 4 custam R$ 3.",
       "C": "A 1ª hora foi cobrada duas vezes. As horas adicionais são 4: 8 + 4 × 3.",
-      "D": "Todas as horas foram cobradas a R$ 3. A primeira custa R$ 8."
+      "D": "Todas as horas foram cobradas a R$ 8. Só a 1ª custa R$ 8; as outras 4 custam R$ 3."
     }
   },
   {
@@ -1018,7 +1018,7 @@
     "enunciado": "Quantas frações equivalentes a <span class=\"frac\"><span>1</span><span>3</span></span> têm denominador menor que 20?",
     "alternativas": [
       "6",
-      "5",
+      "18",
       "7",
       "19"
     ],
@@ -1026,7 +1026,7 @@
     "explicacao_acerto": "Correto! São elas: <span class=\"frac\"><span>1</span><span>3</span></span>, <span class=\"frac\"><span>2</span><span>6</span></span>, <span class=\"frac\"><span>3</span><span>9</span></span>, <span class=\"frac\"><span>4</span><span>12</span></span>, <span class=\"frac\"><span>5</span><span>15</span></span> e <span class=\"frac\"><span>6</span><span>18</span></span> (6 frações).",
     "explicacao_erro": "A resposta certa é 6. Multiplicando o denominador 3 por 1, 2, 3, 4, 5 e 6 obtemos denominadores 3, 6, 9, 12, 15 e 18 (todos menores que 20).",
     "explicacao_alternativas": {
-      "B": "Faltou contar uma. Os denominadores são 3, 6, 9, 12, 15 e 18.",
+      "B": "18 é o maior denominador (6/18). A pergunta pede quantas frações: 3, 6, 9, 12, 15 e 18 são 6.",
       "C": "A 7ª seria <span class=\"frac\"><span>7</span><span>21</span></span>, com denominador 21, que não é menor que 20.",
       "D": "19 é o limite. Contam só os múltiplos de 3 menores que 20: 3, 6, 9, 12, 15 e 18."
     }
