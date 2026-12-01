@@ -172,6 +172,18 @@ try {
   await page.waitForFunction(() => document.getElementById('aviso-backup').textContent.length > 0);
   confere('arquivo que não é backup é recusado', /backup|arquivo/i.test(await page.textContent('#aviso-backup')));
 
+  // ---- Aba Documentos
+  await page.goto('http://localhost:8081/#/documentos');
+  await page.waitForSelector('.lista-documentos');
+  confere('aba Documentos aparece na barra', (await page.$$('.abas a')).length === 5 && (await page.textContent('.abas a[data-aba=documentos]')) === 'Documentos');
+  const links = await page.$$eval('.lista-documentos a[target=_blank]', (as) => as.map((a) => a.getAttribute('href')));
+  confere('aba Documentos lista 4 PDFs (termo, prova A, prova B e gabarito)', links.length === 4 && links.every((l) => l.endsWith('.pdf')), links.join(','));
+  for (const l of links) {
+    const r = await page.request.get('http://localhost:8081/' + l);
+    const corpo = r.ok() ? (await r.body()).subarray(0, 4).toString() : '';
+    confere(`PDF ${l} abre e é um PDF de verdade`, corpo === '%PDF');
+  }
+
   if (process.env.CAPTURA) await page.screenshot({ path: process.env.CAPTURA });
 
   confere('nenhum erro no console', erros.length === 0, erros.join(' | '));

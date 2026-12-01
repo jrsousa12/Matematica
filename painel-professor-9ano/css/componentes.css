@@ -72,3 +72,9 @@ h2 { margin: var(--esp-5) 0 var(--esp-2); font-size: var(--texto-lg); }
 .badges { display: flex; flex-wrap: wrap; gap: var(--esp-2); }
 .link-aluno { padding: 0; border: 0; background: none; color: var(--cor-primaria); font: inherit; font-weight: 700; text-align: left; cursor: pointer; text-decoration: underline; }
 .link-aluno:focus-visible { outline: 3px solid var(--cor-primaria); outline-offset: 2px; }
+
+/* Aba Documentos */
+.lista-documentos { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.lista-documentos li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
+.lista-documentos li span { flex: 1 1 12rem; font-weight: 600; }
+a.botao { display: inline-block; text-decoration: none; }

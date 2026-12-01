@@ -42,7 +42,7 @@ try {
     const cache = await caches.open(nomes[0]);
     return (await cache.keys()).map((r) => new URL(r.url).pathname.split('/painel-professor-9ano/')[1] || './');
   });
-  confere('cache guarda as bibliotecas de PDF e os ícones', ['vendor/jspdf.umd.min.js', 'vendor/jspdf.plugin.autotable.min.js', 'vendor/dexie.min.js', 'icons/icone-512.png'].every((a) => cacheados.includes(a)), cacheados.join(','));
+  confere('cache guarda as bibliotecas de PDF, os ícones e os documentos', ['vendor/jspdf.umd.min.js', 'vendor/jspdf.plugin.autotable.min.js', 'vendor/dexie.min.js', 'icons/icone-512.png', 'documentos/termo-lgpd.pdf', 'documentos/avaliacao-diagnostica-versao-a-pre.pdf'].every((a) => cacheados.includes(a)), cacheados.join(','));
 
   await ctx.setOffline(true);
   await page.reload();
