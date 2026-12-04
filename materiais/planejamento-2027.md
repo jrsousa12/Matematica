@@ -130,3 +130,17 @@ Técnicas (resolvidas na Fase 1, com recomendação para o professor aprovar):
 - **Verdadeiro ou falso:** peso menor no cálculo de domínio (o chute acerta metade das vezes).
 - **Questões por variação:** análise de acerto pelo modelo, não por variação.
 - **Tamanho:** conteúdo baixado por bimestre; na exportação, respostas antigas resumidas por habilidade.
+
+## 8. Uso em sala ao longo do ano (04/12/2026)
+
+- **Nota de participação:** o uso vale um pouco de nota, por missões feitas no bimestre (não por acerto). O painel calcula
+  e mostra no relatório. Efeito na pesquisa: a pergunta 1 ("hábito sem obrigação externa") passa a medir hábito com um
+  incentivo pequeno; registrar isso no relatório.
+- **Férias, recessos e feriados:** marcados no calendário publicado pelo painel. Nesses períodos o streak congela (não gasta
+  freeze) e aparece uma **missão de férias opcional** com XP extra.
+- **Acesso:** a turma, em geral, tem celular e internet, mas o app prepara três saídas para quem não tiver:
+  **celular compartilhado** (mais de um aluno no mesmo aparelho, escolhe quem vai estudar ao abrir), **atualização no Wi-Fi da
+  escola** (o painel avisa quem está com conteúdo antigo) e **material impresso** equivalente à missão.
+- **Acessibilidade e inclusão:** letra maior e alto contraste nas configurações do aluno; **leitura em voz alta** do enunciado
+  com a voz do próprio celular; **trilha adaptada** para alunos com plano individual (marcados no painel: questões mais fáceis e
+  missão menor).
