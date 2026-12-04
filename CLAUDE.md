@@ -44,7 +44,7 @@ Origem: `.claude/skills/protocolo-token/` (comando `/protocolo-token`). Resumo d
 
 Rodar sempre na raiz do repositório, salvo indicação. Cada motor explica o uso no cabeçalho do próprio arquivo.
 
-- **Verificação rápida (rodar antes de cada commit):** `node ferramentas/verificar.mjs` (tamanho dos arquivos, `ARQUIVOS` dos `sw.js`, testes unitários e os 5 conferidores; imprime OK/AVISO/FALHA).
+- **Verificação rápida (rodar antes de cada commit):** `node ferramentas/verificar.mjs` (tamanho dos arquivos, `ARQUIVOS` dos `sw.js`, testes unitários, os 5 conferidores de conteúdo e o de figuras; imprime OK/AVISO/FALHA).
 - **Buscador de linhas:** `node ferramentas/buscar.mjs <arquivo|dados> <padrão> [--contexto N] [--max N]`; também `--linhas A-B`, `--id b01_q01`, `--resumo`. `dados` = JSON de `app-matematica-9ano/js/data/`. Usar no lugar de ler arquivos grandes.
 - **Servir o app do aluno:** `cd app-matematica-9ano && python3 -m http.server 8080`. **Painel:** `cd painel-professor-9ano && python3 -m http.server 8081`.
 - **Testes unitários:** `cd app-matematica-9ano && node --test 2>&1 | grep -E "^# (pass|fail)"` (idem em `painel-professor-9ano` e `ferramentas`).

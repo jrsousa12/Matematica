@@ -25,7 +25,29 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 ## Próximos passos (só o que está aberto)
 
-0. **Planejamento 2027 (validado pelo professor em 04/12/2026).** Ano letivo inteiro, organizado pela matriz do SAEB alinhada à BNCC, 50+ questões por habilidade, 4 formatos de questão, lições em telas, avanço misto, revisão espaçada, missão de 8 questões, diagnóstica por bimestre, simulados, medalhas, nota de participação, pausa nas férias, celular compartilhado e acessibilidade. Tudo em `materiais/planejamento-2027.md` (seções 1 a 8); vira a especificação v4.0. Pendente: calendário escolar 2027 (professor vai informar). **Fase 0 em andamento.** Parte 1 feita: matriz oficial (Inep 2022, 59 habilidades) transcrita em `materiais/habilidades.json`. Parte 2 proposta: encaixe das 150 questões em `materiais/encaixe-questoes.md` (8 habilidades cobertas, 4 dúvidas), **aguardando validação do professor**; a troca no JSON fica para a Fase 1. Parte 3 proposta: 59 habilidades nos 4 bimestres (13, 15, 17 e 14) e o que fica pronto em fevereiro x durante o ano, em `materiais/distribuicao-bimestres.md` (3 dúvidas, entre elas a data do SAEB), **aguardando validação do professor**. **Motor de figuras e explicações feito** (pedido do professor): 25 moldes em `app-matematica-9ano/js/figuras/`, comandos e guia em `ferramentas/figuras/` (`LEIA.md`); o app ainda não o usa (entra com o campo `figura` na Fase 1); o teste com listas em PDF/Docs ficou para o futuro. **Próximo passo:** o professor validar as partes 2 e 3 e olhar a folha de revisão das figuras (`figura.mjs folha`); depois, Fase 1 (formato do conteúdo), começando por um plano. Os itens abaixo seguem valendo, ajustados ao novo plano.
+0. **Planejamento 2027 (validado em 04/12/2026)** em `materiais/planejamento-2027.md`: ano letivo inteiro pela matriz SAEB/BNCC; vira a especificação v4.0. Situação por fase:
+
+   | Fase | Situação |
+   | :--- | :--- |
+   | 0, parte 1: matriz | **Feita.** 59 habilidades (Inep 2022) em `materiais/habilidades.json`. |
+   | 0, parte 2: encaixe das 150 questões | **Proposta, aguardando o professor.** `materiais/encaixe-questoes.md` (8 habilidades cobertas). |
+   | 0, parte 3: habilidades por bimestre | **Proposta, aguardando o professor.** `materiais/distribuicao-bimestres.md` (13, 15, 17 e 14; ~520 questões novas até fevereiro). |
+   | Motor de figuras e explicações (pedido extra) | **Feito e no `main`.** 25 moldes em `app-matematica-9ano/js/figuras/`; guia `ferramentas/figuras/LEIA.md`; o app ainda não usa. Teste com listas em PDF/Docs: futuro. |
+   | 1: formato do conteúdo | **Próxima.** Começar por um plano curto para o professor validar (ver roteiro abaixo). |
+   | 2 a 8 | Não iniciadas (dependem da Fase 1). |
+
+   **Decisões que esperam o professor** (perguntar no início da próxima conversa, antes do plano da Fase 1):
+   - Encaixe (parte 2): b06_q01 e b06_q05 ficam em 9N1.7 e ganham figura? `b03_q15`/`b04_q12` (valor numérico) e `b03_q13`/`b04_q08`/`b07_q15` ("qual número completa") ficam em 9N1.5? `b04_q15` fica em 9N2.1? `b06_q08`/`b06_q14` ficam em 9N1.8?
+   - Bimestres (parte 3): data do SAEB 2027 (sugestão: liberar o 4º bimestre nas primeiras 4 semanas); a escola segue um livro didático cuja ordem devemos acompanhar? Gráficos (9E1.2, 9E2.1) ficam no 1º bimestre?
+   - Calendário escolar 2027 (início e fim de cada bimestre): o professor vai informar; até lá, 4 bimestres de ~10 semanas.
+
+   **Roteiro do plano da Fase 1** (o que o plano precisa decidir; recomendações já registradas no planejamento, seção 7):
+   - Esquema novo da questão: `habilidade` (código da matriz), 4 tipos (múltipla escolha, numérica digitada, verdadeiro ou falso, com figura), campo `figura` (`{ molde, dados, descricao? }` do motor), `fonte`, `ativa` (nunca apagar), IDs fixos.
+   - Lição em telas (exemplo resolvido, exercício guiado, ficha-resumo), podendo usar os moldes `passos` e `resolucao`.
+   - Migração das 150 questões pelo encaixe aprovado; adaptar os conferidores (`conferir-estrutura`, `conferir-teoria`, `conferir-calculo`) e a ficha de revisão por habilidade.
+   - Conteúdo baixado por bimestre (tamanho) e compatibilidade com o app atual durante a troca.
+   - Partes pequenas: plano, depois esquema e conferidores, depois migração, cada uma validada.
+
 1. **Teste no celular (professor).** Abrir o app do aluno no celular, instalar como PWA e usar também offline (modo avião). Anotar o bloco ou o ID (ex.: `b03_q07`) do que quiser ajustar. Conferir com atenção `b09_q06` (reescrita), `b07_q02` (alternativa 3/9) e as 26 trocas de distratores em `materiais/proposta-distratores.md`.
 2. **Registrar a alternativa escolhida** (agora parte do schema 2.0, Fase 2 do planejamento 2027). Hoje a exportação guarda só acerto ou erro. Gravar a letra escolhida mostraria quais distratores atraem os alunos (e quais nunca são escolhidos). Mexe no esquema da exportação, no app e no painel; fazer **antes** de a turma começar, senão os dados antigos ficam sem essa informação. Exige plano validado com o professor (modelo recomendado: Opus).
 3. **Rodar `analisar-questoes.mjs` no primeiro mês de uso** (quando houver 10+ respostas por questão): `node ferramentas/analisar-questoes.mjs <pasta-das-exportações>`. Rever os rótulos de dificuldade com dados reais e ajustar as faixas em `FAIXAS` se preciso.
