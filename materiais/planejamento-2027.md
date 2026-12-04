@@ -110,3 +110,23 @@ Organização futura (fora do prazo de fevereiro): **simulado SAEB completo** (t
 
 Ainda aberto: **calendário escolar 2027** (início e fim de cada bimestre), que o professor vai informar. Sem ele, a Fase 0 usa
 4 bimestres de cerca de 10 semanas como provisório.
+
+## 7. Pontas soltas fechadas antes da Fase 0 (04/12/2026)
+
+Decididas pelo professor:
+
+- **Troca ou perda de celular:** o aluno abre o último JSON exportado no celular novo e o app volta de onde parou (sem servidor).
+- **Turmas:** uma turma em 2027, mas os formatos (exportação, painel, liberação, simulados) já guardam o código da turma,
+  para abrir várias depois sem refazer nada.
+- **Pesquisa:** diagnóstica de papel Pré em fevereiro e Pós em novembro, cruzada com as faixas de uso; as 3 perguntas do
+  piloto continuam, medidas por bimestre. A seção 1.2 da especificação será reescrita na v4.0.
+- **Revisão do conteúdo:** ficha no computador, um arquivo por lote, organizado por habilidade (como a `revisao-conteudo.md`);
+  o professor anota os IDs a mudar.
+
+Técnicas (resolvidas na Fase 1, com recomendação para o professor aprovar):
+
+- **IDs fixos:** questão nunca é apagada, só desativada (`ativa: false`); o ID não muda quando o texto muda.
+- **Resposta digitada:** aceitar vírgula ou ponto, fração e negativo; gravar o valor digitado quando errado.
+- **Verdadeiro ou falso:** peso menor no cálculo de domínio (o chute acerta metade das vezes).
+- **Questões por variação:** análise de acerto pelo modelo, não por variação.
+- **Tamanho:** conteúdo baixado por bimestre; na exportação, respostas antigas resumidas por habilidade.
