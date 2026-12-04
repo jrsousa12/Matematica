@@ -22,15 +22,37 @@ Rascunho para o professor validar. Nada aqui foi implementado. Depois de aprovad
 
 ## 2. Como cada decisão funciona sem servidor
 
-- **Liberação pelo professor:** o painel gera um arquivo `calendario.json` (quais habilidades estão abertas e desde quando),
+- **Liberação pelo professor (decidido: pelos dois caminhos):** o painel gera um arquivo `calendario.json` (quais habilidades estão abertas e desde quando),
   publicado junto com o app no GitHub Pages. O celular baixa sozinho quando tiver internet, como já acontece com o conteúdo.
   Alternativa sem internet: o painel mostra um código curto (ex.: `L-4K7P`) que o aluno digita.
 - **Simulado montado no painel:** o painel transforma a escolha (habilidades, quantidade, semente) num código curto.
   O aluno digita o código e o app monta a mesma prova para todos, sem servidor. O resultado sai na exportação.
-- **Avanço misto (proposta de regra, a validar):** domínio por habilidade = acerto nas últimas 10 questões dela.
+- **Avanço misto (aprovado):** domínio por habilidade = acerto nas últimas 10 questões dela.
   Abaixo de 50%: reforço (questões mais fáceis e lição sugerida). De 50% a 79%: prática normal. 80% ou mais com 20 questões:
   habilidade "dominada", medalha, e ela passa a aparecer só na revisão espaçada.
-- **Medalhas:** bronze (60%), prata (80%), ouro (80% mantido após revisão de 21 dias). Números a validar.
+- **Medalhas:** bronze (60%), prata (80%), ouro (80% mantido após revisão de 21 dias). Aprovado.
+
+### Missão diária (aprovado em 04/12/2026)
+
+- **8 questões, cerca de 10 minutos.** Concluir a missão é o que vale o dia do streak (freeze semanal continua igual).
+- **Divisão:** até **3 de revisão espaçada** (as que venceram hoje: erros e habilidades antigas, nos intervalos de 1, 3, 7 e 21 dias);
+  o resto vem da habilidade liberada em que o aluno está (reforço, se o domínio estiver abaixo de 50%). Sem revisão vencida,
+  as 8 são de prática. Revisão que não coube fica para o dia seguinte, sempre a mais atrasada primeiro.
+- **Retomada:** continua salvando a cada resposta, como hoje.
+- **Depois da missão (opcional, vale XP e não vale streak):**
+  - **Desafio OBMEP do dia:** 1 questão difícil, no lugar do desafio diário atual.
+  - **Treino livre:** o aluno escolhe uma habilidade liberada e pratica quanto quiser.
+  - **Mini-simulado da semana:** 10 questões misturando o que já foi liberado; uma vez por semana.
+  - **Lições e fichas-resumo:** reler tudo o que já foi liberado.
+
+### Diagnóstica no app (aprovado em 04/12/2026)
+
+- **Uma por bimestre**, aberta quando o professor libera o bimestre: **2 questões por habilidade daquele bimestre** (cerca de 15 minutos).
+- **Uso:** com 0 de 2, a habilidade começa em reforço (lição sugerida e questões mais fáceis); com 2 de 2, começa com domínio
+  adiantado; com 1 de 2, prática normal. Não conta XP de acerto, só o bônus de concluir, para o aluno não "chutar rápido".
+- **Questões próprias da diagnóstica:** ficam fora da missão e do treino (não podem já ter sido vistas).
+- **No painel:** resultado por habilidade e por aluno, para o professor planejar a aula do bimestre.
+- A diagnóstica de **papel** (Pré e Pós) continua separada, para a pesquisa.
 
 ## 3. Produção do banco de questões
 
@@ -59,7 +81,7 @@ Prioridade decidida: **estrutura nova + conteúdo do 1º bimestre prontos no pri
 | 1. Formato do conteúdo | Esquema novo (habilidade, 4 tipos de questão, figura SVG, lição em telas, fonte), migração das 150, conferidores adaptados | Professor + `verificar.mjs` | Opus (plano), Sonnet (código) |
 | 2. Exportação 2.0 | Schema 2.0 com letra escolhida, tipo de questão e simulados; painel importa 1.0 e 2.0 | Testes | Opus |
 | 3. App do aluno | Avanço misto, revisão espaçada, novos formatos, lições em telas, mapa do ano, medalhas, diagnóstica no app | Testes + celular | Sonnet, em partes pequenas |
-| 4. Simulados | Mini semanal, bimestral, SAEB completo e por código | Testes | Sonnet |
+| 4. Simulados | Mini semanal, bimestral e por código (SAEB completo fica para o futuro) | Testes | Sonnet |
 | 5. Painel | Liberação (calendário/código), montar simulado, relatórios por habilidade e distrator mais escolhido | Testes | Sonnet |
 | 6. Ferramentas de produção | Geradores por variação, pacote de pedido para Gemini/DeepSeek, conversor do modelo do professor | Professor | Sonnet |
 | 7. Conteúdo do 1º bimestre | Lições e 50+ questões por habilidade do bimestre | **Professor (revisão)** | Opus para revisão pedagógica |
@@ -70,8 +92,8 @@ As fases 3, 4 e 5 só começam depois de 0, 1 e 2 aprovadas: elas definem o form
 
 ## 5. Riscos
 
-- **Tamanho:** é praticamente um app novo em cerca de 10 semanas. Se apertar, o corte sugerido é deixar o simulado SAEB completo
-  e os desafios OBMEP para o 2º bimestre (o mini-simulado e a liberação são indispensáveis desde o início).
+- **Tamanho:** é praticamente um app novo em cerca de 10 semanas. O simulado SAEB completo já saiu do prazo (organização futura);
+  se apertar, o próximo corte sugerido é deixar os desafios OBMEP para o 2º bimestre (o mini-simulado e a liberação são indispensáveis desde o início).
 - **Revisão do professor:** 50 questões por habilidade é muito texto para revisar. Os geradores por variação e a revisão por lote
   são o que torna isso viável.
 - **Dados antigos:** o schema 2.0 precisa ler as exportações 1.0, mesmo que não haja turma usando o 1.0.
@@ -79,11 +101,12 @@ As fases 3, 4 e 5 só começam depois de 0, 1 e 2 aprovadas: elas definem o form
   Pós em novembro, faixas de uso por bimestre).
 - **Termo LGPD:** dados continuam no celular e no JSON; o termo só muda no texto do período (ano inteiro em vez de 10 semanas).
 
-## 6. Pontos ainda abertos (para fechar na Fase 0)
+## 6. Pontos fechados e abertos
 
-1. Liberação: arquivo publicado, código digitado ou os dois?
-2. Números das regras de domínio e medalhas (seção 2).
-3. Simulado SAEB completo: tempo e número de questões (a prova real tem 2 blocos de 13 itens de Matemática por aluno).
-4. Missão diária: continua 10–15 minutos? Quantas questões de revisão espaçada no máximo por missão?
-5. Diagnóstica no app: quantas questões e quais habilidades (sugestão: 2 por eixo da matriz, cerca de 15 minutos).
-6. Calendário escolar 2027 (início e fim de cada bimestre) para o mapa do ano.
+Fechados em 04/12/2026: liberação pelos dois caminhos; regras de domínio e medalhas; missão diária e diagnóstica no app (seção 2).
+
+Organização futura (fora do prazo de fevereiro): **simulado SAEB completo** (tempo e número de questões; a prova real tem
+2 blocos de 13 itens de Matemática por aluno).
+
+Ainda aberto: **calendário escolar 2027** (início e fim de cada bimestre), que o professor vai informar. Sem ele, a Fase 0 usa
+4 bimestres de cerca de 10 semanas como provisório.
