@@ -41,6 +41,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 - **Dificuldade revisada** (01/12/2026, `content_version` 1.3.1): trocas de rótulo entre pares do mesmo bloco, mantendo 5/6/4: b03_q12↔q10, b04_q14↔q10, b06_q14↔q06. Julgamento só pelo enunciado, sem dados de alunos; conferir depois com a taxa de acerto por questão.
 - **Ajustes de enunciado e alternativas** (01/12/2026, `content_version` 1.3.2): `b09_q06` reescrita (duas etapas, não repetia a `b09_q05`); `b07_q02` trocou a alternativa com denominador 0 por 3/9 (não simplificada); `b08_q15` motivo da alternativa B corrigido; `b05_q13` com o mesmo formato monetário. Tamanho das alternativas conferido: variação mínima. Resolvido em 1.3.3: um distrator trocado em 26 questões (`materiais/proposta-distratores.md`) deixou a posição numérica da correta equilibrada (33/33/33/32); o `conferir-estrutura.mjs` avisa se desequilibrar de novo.
 
+- **Planejamento 2027** (03 e 04/12/2026): o professor refez o planejamento do piloto de 10 semanas para o ano letivo inteiro, pela matriz do SAEB/BNCC. Todas as decisões estão em `materiais/planejamento-2027.md`; até a especificação v4.0 ser escrita, esse arquivo prevalece sobre a v3.0 no que conflitar.
+
 ## Formato do conteúdo (o que `seed.js` espera)
 
 `js/data/blocos.json`

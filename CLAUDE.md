@@ -3,7 +3,7 @@
 Este arquivo é carregado automaticamente em toda sessão e contém **como trabalhar** neste repositório.
 A **especificação completa v3.0** (fonte de verdade do projeto) está em `ESPECIFICACAO.md`: não é carregada sozinha; consultar só o trecho necessário com `node ferramentas/buscar.mjs ESPECIFICACAO.md "<assunto>" --contexto 3` (ou `--linhas A-B`).
 
-O estado atual e os próximos passos estão em `HANDOFF.md` (leia antes de começar qualquer tarefa e atualize ao terminar).
+O estado atual e os próximos passos estão em `HANDOFF.md`. **Planejamento 2027 validado** (ano letivo, matriz SAEB/BNCC) em `materiais/planejamento-2027.md`: prevalece sobre a v3.0 onde conflitar (leia antes de começar qualquer tarefa e atualize ao terminar).
 Mapa do código, decisões já tomadas, formato do conteúdo e histórico estão em `REFERENCIA.md`: consultar só por trecho, com `ferramentas/buscar.mjs`.
 
 ## Como trabalhar
@@ -21,7 +21,7 @@ Mapa do código, decisões já tomadas, formato do conteúdo e histórico estão
 
 ## Planejado, antes de a turma começar (fazer só com plano validado pelo professor)
 
-- **Registrar a alternativa escolhida pelo aluno.** Hoje a exportação guarda só acerto ou erro. Gravar a letra escolhida em cada resposta mostra quais distratores atraem os alunos e quais nunca são escolhidos (base para trocar distratores com dados). Mexe em três partes: esquema da exportação (`schema_version`), app do aluno (guardar a letra na resposta) e painel (importar e mostrar). Passos: (1) plano curto validado com o professor, (2) esquema e importação com compatibilidade para exportações antigas, (3) app, (4) painel e `analisar-questoes.mjs` passando a mostrar o distrator mais escolhido, (5) testes e `verificar.mjs`. Precisa ser feito **antes** de a turma começar: depois, os dados antigos ficam sem a letra. Não iniciar sem o professor pedir; modelo recomendado: Opus.
+- **Registrar a alternativa escolhida pelo aluno.** Hoje a exportação guarda só acerto ou erro. Gravar a letra escolhida em cada resposta mostra quais distratores atraem os alunos e quais nunca são escolhidos (base para trocar distratores com dados). Mexe em três partes: esquema da exportação (`schema_version`), app do aluno (guardar a letra na resposta) e painel (importar e mostrar). Passos: (1) plano curto validado com o professor, (2) esquema e importação com compatibilidade para exportações antigas, (3) app, (4) painel e `analisar-questoes.mjs` passando a mostrar o distrator mais escolhido, (5) testes e `verificar.mjs`. Precisa ser feito **antes** de a turma começar: depois, os dados antigos ficam sem a letra. Não iniciar sem o professor pedir; modelo recomendado: Opus. **Atualização 04/12/2026:** entra no schema 2.0 do planejamento 2027 (`materiais/planejamento-2027.md`, Fase 2).
 
 ## Protocolo de economia de tokens (protocolo-token)
 
