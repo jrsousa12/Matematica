@@ -43,6 +43,14 @@
   --altura-barra: 64px;
   --largura-max: 560px;
   --transicao: 160ms ease;
+
+  /* Motor de figuras (js/figuras/): cores dos desenhos */
+  --fig-destaque: #2a52be;
+  --fig-preenche: #9db4f0;
+  --fig-suave: #e3e9fb;
+  --fig-grade: #c9d1e3;
+  --fig-fundo: #ffffff;
+  --fig-alerta: #c2410c;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -67,5 +75,17 @@
     --cor-streak: #ff9a62;
     --cor-moeda: #f0cf5a;
     --sombra: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --fig-destaque: #7f9cff;
+    --fig-preenche: #3d5aa8;
+    --fig-suave: #232a3a;
+    --fig-grade: #333c50;
+    --fig-fundo: #1a202d;
+    --fig-alerta: #ff9a62;
+    --fig-s1: #7f9cff;
+    --fig-s2: #ff9a62;
+    --fig-s3: #5fd08f;
+    --fig-s4: #b9a0ff;
+    --fig-s5: #f0cf5a;
+    --fig-s6: #5fc9e0;
   }
 }

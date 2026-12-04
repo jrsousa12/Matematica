@@ -2,7 +2,7 @@
 
 Ideia do professor: um motor que desenha as figuras das questões, guarda cada padrão e o reaproveita sempre que uma questão
 nova tiver um padrão já conhecido. Padrão novo é analisado uma vez, vira modelo e entra no acervo. Inspirado no motor de
-questões do projeto de Física (`Projeto-Plataforma-de-Fisica`, `build/novas.py`). **Nada implementado; aguarda validação.**
+questões do projeto de Física (`Projeto-Plataforma-de-Fisica`, `build/novas.py`). **Feito em 04/12/2026** (25 moldes; guia em `ferramentas/figuras/LEIA.md`). Falta: usar no app (Fase 1) e o conversor de PDF/Docs (futuro).
 
 ## Como funciona no projeto de Física (o que vamos copiar)
 

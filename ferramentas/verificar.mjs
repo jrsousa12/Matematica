@@ -1,7 +1,7 @@
 // Motor: verificação rápida do repositório. Imprime só OK / AVISO / FALHA.
 // Uso (na raiz do repositório): node ferramentas/verificar.mjs
 // Confere: (1) tamanho dos arquivos .js/.css (regra dos 300), (2) lista ARQUIVOS do sw.js,
-// (3) testes unitários (node --test) do app do aluno e do painel.
+// (3) testes unitários (node --test) do app do aluno e do painel, (4-8) conferidores de conteúdo e (9) motor de figuras.
 
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative, dirname } from 'node:path';
@@ -120,6 +120,14 @@ function verificarEstrutura() {
   else linhas.forEach((l) => (l.startsWith('FALHA') ? falha : aviso)(`estrutura: ${l.slice(6)}`));
 }
 
+// (9) Motor de figuras: moldes, desenhos, figuras do conteúdo e catálogo. Defeito = FALHA; texto sobreposto = AVISO.
+function verificarFiguras() {
+  const r = spawnSync(process.execPath, ['ferramentas/conferir-figuras.mjs'], { cwd: RAIZ, encoding: 'utf8' });
+  const linhas = `${r.stdout}${r.stderr}`.split('\n').filter((l) => /^(FALHA|AVISO) /.test(l));
+  if (r.status === 0 && !linhas.length) ok('figuras: moldes desenham sem erro, conteúdo válido e catálogo em dia');
+  else linhas.forEach((l) => (l.startsWith('FALHA') ? falha : aviso)(`figuras: ${l.slice(6).trim()}`));
+}
+
 verificarTamanho();
 verificarSw();
 verificarSw(join(RAIZ, 'painel-professor-9ano'), 'painel');
@@ -129,5 +137,6 @@ verificarTeoria();
 verificarDiagnostica();
 verificarVersoes();
 verificarEstrutura();
+verificarFiguras();
 console.log(falhas ? `\n${falhas} falha(s).` : '\nTudo certo.');
 process.exit(falhas ? 1 : 0);

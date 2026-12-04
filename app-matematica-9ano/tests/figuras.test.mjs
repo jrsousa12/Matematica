@@ -1,0 +1,104 @@
+// Testes do motor de figuras (js/figuras/). Rodar: cd app-matematica-9ano && node --test
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { MOLDES, desenhar, validar, calcular } from '../js/figuras/figuras.js';
+import { num, quebrar, encaixar } from '../js/figuras/pecas.js';
+import { escalaEixo } from '../js/figuras/moldes-graficos.js';
+import { textoFuncao } from '../js/figuras/moldes-plano.js';
+import { fechaCubo } from '../js/figuras/moldes-planificacao.js';
+import { contagem } from '../js/figuras/moldes-solidos.js';
+
+const conta = (svg, re) => (svg.match(re) ?? []).length;
+
+test('todo molde desenha o próprio exemplo, com descrição e SVG acessível', () => {
+  for (const [nome, m] of Object.entries(MOLDES)) {
+    const r = desenhar({ molde: nome, dados: m.exemplo });
+    assert.deepEqual(r.erros, [], nome);
+    assert.match(r.svg, /^<svg [^>]*role="img"/, nome);
+    assert.ok(r.descricao.length > 10, nome);
+  }
+});
+
+test('números em pt-BR com vírgula e menos tipográfico', () => {
+  assert.equal(num(2.5), '2,5');
+  assert.equal(num(-3), '−3');
+  assert.equal(num(1234.5), '1.234,5');
+});
+
+test('fração em pizza: 3 de 8 pintadas; 11 de 4 pede 3 círculos', () => {
+  const r = desenhar({ molde: 'fracao_pizza', dados: { partes: 8, pintadas: 3 } });
+  assert.equal(conta(r.svg, /class="fg-passo"/g), 3);
+  assert.match(desenhar({ molde: 'fracao_pizza', dados: { partes: 4, pintadas: 11 } }).descricao, /^3 círculos/);
+  assert.ok(validar({ molde: 'fracao_pizza', dados: { partes: 4, pintadas: 9, inteiros: 2 } })[0].includes('não cabem'));
+});
+
+test('reta numérica recusa passo que não divide o intervalo e ponto fora', () => {
+  assert.ok(validar({ molde: 'reta_numerica', dados: { inicio: 0, fim: 1, passo: 0.3 } }).length);
+  assert.ok(validar({ molde: 'reta_numerica', dados: { inicio: 0, fim: 2, passo: 0.5, pontos: [{ valor: 3 }] } }).length);
+  assert.deepEqual(validar({ molde: 'reta_numerica', dados: { inicio: 0, fim: 1, passo: 0.1 } }), []);
+});
+
+test('triângulo: barra lados impossíveis, ângulo reto falso e ângulo escrito errado', () => {
+  assert.match(validar({ molde: 'triangulo', dados: { lados: [2, 3, 6] } })[0], /não existe triângulo/);
+  assert.match(validar({ molde: 'triangulo', dados: { lados: [5, 4, 4], reto: 'C' } })[0], /não é reto/);
+  assert.match(validar({ molde: 'triangulo', dados: { lados: [3, 3, 3], rotulosAngulos: ['70°', null, null] } })[0], /mede 60/);
+  assert.deepEqual(validar({ molde: 'triangulo', dados: { lados: [5, 4, 3], reto: 'C' } }), []);
+  assert.match(validar({ molde: 'triangulo', dados: { forma: 'escaleno', rotulosAngulos: ['50°', '60°', '80°'] } })[0], /somam 190/);
+});
+
+test('paralelas: ângulo escrito tem de bater com a inclinação', () => {
+  assert.deepEqual(validar({ molde: 'paralelas_transversal', dados: { angulo: 60, rotulos: { 2: '120°', 5: '60°' } } }), []);
+  assert.match(validar({ molde: 'paralelas_transversal', dados: { angulo: 60, rotulos: { 4: '60°' } } })[0], /mede 120/);
+});
+
+test('Tales, semelhança, circunferência e Pitágoras conferem a matemática', () => {
+  assert.ok(validar({ molde: 'tales', dados: { esquerda: ['4', '6'], direita: ['6', '8'] } }).length);
+  assert.deepEqual(validar({ molde: 'tales', dados: { esquerda: ['4', '6'], direita: ['6', '9'] } }), []);
+  assert.ok(validar({ molde: 'semelhantes', dados: { lados: [4, 3, 2.5], razao: 2, rotulos1: ['4', null, null], rotulos2: ['6', null, null] } }).length);
+  assert.ok(validar({ molde: 'circunferencia', dados: { elementos: ['angulo_central', 'angulo_inscrito'], rotulos: { angulo_central: '80°', angulo_inscrito: '30°' } } }).length);
+  assert.ok(validar({ molde: 'pitagoras', dados: { a: 3, b: 4, hipotenusa: 6 } }).length);
+});
+
+test('balança: só aceita equilíbrio verdadeiro e escreve a equação', () => {
+  assert.ok(validar({ molde: 'balanca', dados: { esquerda: ['x', 'x', 3], direita: [11], valorX: 5 } }).length);
+  assert.deepEqual(calcular({ molde: 'balanca', dados: { esquerda: ['x', 'x', 3], direita: [11], valorX: 4 } }), ['equação: 2x + 3 = 11']);
+});
+
+test('planificação: reconhece o que fecha um cubo', () => {
+  assert.equal(fechaCubo([[1, 0], [0, 1], [1, 1], [2, 1], [3, 1], [1, 2]]), true);
+  assert.equal(fechaCubo([[0, 0], [1, 0], [2, 0], [3, 0], [4, 0], [5, 0]]), false);
+  assert.equal(fechaCubo([[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1]]), false);
+  assert.equal(fechaCubo([[0, 0], [1, 0], [1, 1], [2, 1], [2, 2], [3, 2]]), true);
+});
+
+test('sólidos: vértices, faces e arestas (Euler)', () => {
+  assert.deepEqual(contagem({ tipo: 'prisma', lados: 5 }), { vertices: 10, faces: 7, arestas: 15 });
+  assert.deepEqual(contagem({ tipo: 'piramide', lados: 4 }), { vertices: 5, faces: 5, arestas: 8 });
+  assert.equal(contagem({ tipo: 'cilindro' }), null);
+});
+
+test('malha e plano: área, perímetro, distância e ponto médio', () => {
+  assert.match(calcular({ molde: 'malha_quadriculada', dados: { colunas: 6, linhas: 4, figuras: [{ pontos: [[0, 0], [4, 0], [4, 3], [0, 3]] }] } })[0], /área 12 .* perímetro 14/);
+  assert.match(calcular({ molde: 'plano_cartesiano', dados: { x: [0, 5], y: [0, 5], pontos: [{ x: 0, y: 0, rotulo: 'A' }, { x: 3, y: 4, rotulo: 'B' }], segmentos: [['A', 'B']] } })[0], /comprimento 5, ponto médio \(1,5, 2\)/);
+  assert.equal(textoFuncao({ a: 1, b: 0, c: -4 }), 'y = x² − 4');
+  assert.equal(textoFuncao({ a: -1, b: 3 }), 'y = −x + 3');
+});
+
+test('registro: molde inexistente, campo desconhecido e figura animada', () => {
+  assert.match(validar({ molde: 'nada', dados: {} })[0], /não existe/);
+  assert.match(validar({ molde: 'angulo', dados: { graus: 30, cor: 'azul' } })[0], /desconhecido/);
+  assert.match(desenhar({ molde: 'angulo', dados: { graus: 30 } }, { animado: true }).svg, /fg-animado/);
+  assert.doesNotMatch(desenhar({ molde: 'angulo', dados: { graus: 30 } }).svg, /fg-animado/);
+});
+
+test('explicação valida a figura de dentro', () => {
+  const ruim = { passos: ['a'], figura: { molde: 'fracao_pizza', dados: { partes: 0, pintadas: 1 } } };
+  assert.match(validar({ molde: 'passos', dados: ruim })[0], /^figura:/);
+});
+
+test('peças: escala de eixo redonda, quebra de linha e encaixe proporcional', () => {
+  assert.deepEqual(escalaEixo(22), { passo: 5, max: 25 });
+  assert.deepEqual(quebrar('um dois três quatro', 9), ['um dois', 'três', 'quatro']);
+  const { pts } = encaixar([[0, 0], [2, 1]], 100, 100, 0);
+  assert.deepEqual(pts, [[0, 75], [100, 25]]);
+});
