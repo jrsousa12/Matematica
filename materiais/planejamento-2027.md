@@ -88,6 +88,9 @@ Prioridade decidida: **estrutura nova + conteúdo do 1º bimestre prontos no pri
 | 8. QA pré-turma | Roteiro da seção 7.1 refeito, 2 celulares, modo avião | Professor | Haiku |
 | Durante o ano | Lote de cada bimestre pronto até 3 semanas antes de o bimestre começar | Professor | Sonnet/Opus |
 
+Fase 0 (04/12/2026): matriz em `habilidades.json`; propostas de encaixe (`encaixe-questoes.md`) e de distribuição por
+bimestre (`distribuicao-bimestres.md`) aguardando validação.
+
 As fases 3, 4 e 5 só começam depois de 0, 1 e 2 aprovadas: elas definem o formato de que todo o resto depende.
 
 ## 5. Riscos
