@@ -64,7 +64,7 @@ function pintarOpcoes(el, q) {
 
 export function montarQuestao(el, q, aoTerminar) {
   el.innerHTML = `
-    <span class="tipo">${NOME_TIPO[q.tipo]}</span>
+    <span class="tipo">${NOME_TIPO[q.tipo]}</span>${q.nivel ? ` <span class="tipo tipo--nivel">Nível ${q.nivel}</span>` : ''}
     <p class="enunciado">${esc(q.enunciado)}</p>
     <div class="resposta">${corpo(q)}</div>
     <p class="aviso suave" role="status"></p>
