@@ -10,18 +10,18 @@ import { fileURLToPath } from 'node:url';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const app = join(fileURLToPath(import.meta.url), '..', '..');
-const ARQ = ['index.html', 'manifest.webmanifest', 'sw.js', 'css', 'js', 'icons', 'vendor'];
+const ARQ = ['index.html', 'manifest.webmanifest', 'sw.js', 'css', 'js', 'icons'];
 const pasta = mkdtempSync(join(tmpdir(), 'revisao7-'));
 const site = join(pasta, 'revisao-setimo-ano');
-const ANTIGO = 'https://exemplo.invalid/versao-antiga';
-const novo = readFileSync(join(app, 'js/ui/tela-inicio.js'), 'utf8').match(/ENDERECO = '([^']*)'/)[1];
+const ANTIGO = 'Versão antiga da revisão';
+const novo = readFileSync(join(app, 'js/ui/tela-inicio.js'), 'utf8').match(/<h1>([^<]*)<\/h1>/)[1];
 
 function publicar(antiga) {
   rmSync(site, { recursive: true, force: true });
   ARQ.forEach((a) => cpSync(join(app, a), join(site, a), { recursive: true }));
   if (!antiga) return;
   const trocar = (arq, de, para) => writeFileSync(join(site, arq), readFileSync(join(site, arq), 'utf8').replace(de, para));
-  trocar('js/ui/tela-inicio.js', /ENDERECO = '[^']*'/, `ENDERECO = '${ANTIGO}'`);
+  trocar('js/ui/tela-inicio.js', /<h1>[^<]*<\/h1>/, `<h1>${ANTIGO}</h1>`);
   trocar('sw.js', /const VERSAO = '[^']*'/, "const VERSAO = 'versao-antiga'");
   trocar('js/app.js', /\/\/ Chegou versão nova[\s\S]*?\n {2}\}\);\n/, ''); // a versão antiga não se recarregava sozinha
 }
@@ -43,18 +43,18 @@ const browser = await chromium.launch();
 try {
   const page = await (await browser.newContext()).newPage();
   const URL = 'http://localhost:8099/revisao-setimo-ano/';
-  const qr = () => page.evaluate(() => document.querySelector('.qr__link')?.textContent ?? '').catch(() => '');
+  const titulo = () => page.evaluate(() => document.querySelector('.abertura h1')?.textContent ?? '').catch(() => '');
   publicar(true);
   await page.goto(URL);
   await page.evaluate(() => navigator.serviceWorker.ready);
   await page.reload();
-  await page.waitForSelector('.qr__link');
-  confere('versão antiga instalada', (await qr()) === ANTIGO, await qr());
+  await page.waitForSelector('.abertura h1');
+  confere('versão antiga instalada', (await titulo()) === ANTIGO, await titulo());
   publicar(false);
   await page.goto(URL);
   let visto = '';
-  for (let i = 0; i < 20 && visto !== novo; i++) { await page.waitForTimeout(500); visto = await qr(); }
-  confere('primeira abertura depois da atualização já mostra o QR novo (até 10 s)', visto === novo, visto);
+  for (let i = 0; i < 20 && visto !== novo; i++) { await page.waitForTimeout(500); visto = await titulo(); }
+  confere('primeira abertura depois da atualização já mostra a tela nova (até 10 s)', visto === novo, visto);
 } catch (e) {
   confere('teste rodou até o fim', false, e.message);
 } finally {

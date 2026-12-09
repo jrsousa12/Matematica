@@ -76,7 +76,7 @@ test('sw.js: ARQUIVOS lista exatamente os arquivos do app', async () => {
   const raiz = new URL('..', import.meta.url).pathname;
   const sw = readFileSync(raiz + 'sw.js', 'utf8');
   const listados = [...sw.match(/const ARQUIVOS = \[([\s\S]*?)\];/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]).filter((a) => a !== './');
-  const doApp = ['index.html', 'manifest.webmanifest', ...['css', 'icons', 'js', 'vendor'].flatMap((d) =>
+  const doApp = ['index.html', 'manifest.webmanifest', ...['css', 'icons', 'js'].flatMap((d) =>
     readdirSync(raiz + d, { recursive: true }).map((r) => `${d}/${r}`).filter((r) => statSync(raiz + r).isFile()))];
   assert.deepEqual([...listados].sort(), [...doApp].sort());
 });

@@ -1,9 +1,9 @@
 // Service worker da Revisão 7º ano: deixa o app instalável e funcionando sem internet (mesmo modelo do painel).
-// Biblioteca (vendor/) e ícones: cache primeiro. Página e código: rede primeiro (limite de 3 s), depois cache,
+// Ícones: cache primeiro. Página e código: rede primeiro (limite de 3 s), depois cache,
 // assim uma atualização publicada chega ao aluno sem precisar mexer em nada.
 // Todo arquivo novo do app entra em ARQUIVOS (o teste tests/motor.test.js confere).
 
-const VERSAO = 'revisao7-v1.0.2';
+const VERSAO = 'revisao7-v1.1.0';
 
 const ARQUIVOS = [
   './',
@@ -32,8 +32,7 @@ const ARQUIVOS = [
   'js/ui/tela-conteudo.js',
   'js/ui/tela-inicio.js',
   'js/ui/tela-jogos.js',
-  'manifest.webmanifest',
-  'vendor/qrcode.js'
+  'manifest.webmanifest'
 ];
 
 self.addEventListener('install', (event) => {
@@ -93,6 +92,6 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  const estatico = url.pathname.includes('/vendor/') || url.pathname.includes('/icons/');
+  const estatico = url.pathname.includes('/icons/');
   event.respondWith(estatico ? cachePrimeiro(request) : redePrimeiro(request));
 });
