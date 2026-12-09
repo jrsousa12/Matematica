@@ -3,6 +3,7 @@
 import { resumoHome } from '../motor/resumos.js';
 import { iniciarMissao, iniciarDesafio } from '../motor/session-runner.js';
 import { esc, toast, formatarNumero } from './comum.js';
+import { ICONES } from './icones.js';
 
 function textoStreak(r) {
   if (r.streak === 'feito_hoje') return 'Missão de hoje concluída. Volte amanhã para manter a sequência.';
@@ -10,46 +11,53 @@ function textoStreak(r) {
   return 'Conclua uma missão para começar a sua sequência.';
 }
 
-function cardMissao(r) {
+function missao(r) {
+  const icone = `${ICONES.alvo}`;
   if (r.sessaoEmAndamento) {
     const feitas = r.sessaoEmAndamento.itens.length;
-    return `<section class="card card--destaque pilha-sm">
-      <span class="rotulo">Missão em andamento</span>
+    return `<section class="lousa__missao">
+      <span class="rotulo">${icone} Missão em andamento</span>
       <h2>Continue de onde parou</h2>
-      <p class="pequeno">${feitas} de ${r.sessaoEmAndamento.fontes.length} questões respondidas.</p>
-      <button class="botao" data-acao="missao">Continuar missão</button>
+      <p>${feitas} de ${r.sessaoEmAndamento.fontes.length} questões respondidas.</p>
+      <button class="botao botao--claro" data-acao="missao">Continuar missão</button>
     </section>`;
   }
-  const titulo = r.sessoesHoje > 0 ? 'Quer praticar mais?' : 'Missão do dia';
-  const texto = r.sessoesHoje > 0
-    ? 'Você já concluiu a missão de hoje. Uma nova prática também vale XP.'
-    : '5 questões rápidas. Leva cerca de 10 minutos.';
-  return `<section class="card card--destaque pilha-sm">
-    <span class="rotulo">${titulo}</span>
+  const feita = r.sessoesHoje > 0;
+  return `<section class="lousa__missao">
+    <span class="rotulo">${icone} ${feita ? 'Missão de hoje feita' : 'Missão do dia'}</span>
     <h2>${esc(r.bloco.titulo)}</h2>
-    <p class="pequeno">${texto}</p>
-    <button class="botao" data-acao="missao">${r.sessoesHoje > 0 ? 'Nova prática' : 'Começar missão'}</button>
-    <a class="botao botao--fantasma" href="#/licao/${r.bloco.id}">Revisar a lição do bloco</a>
+    <p>${feita ? 'Quer praticar mais? Uma nova prática também vale XP.' : '5 questões rápidas. Leva cerca de 10 minutos.'}</p>
+    <button class="botao botao--claro" data-acao="missao">${feita ? 'Nova prática' : 'Começar missão'}</button>
   </section>`;
 }
 
+function atalho(icone, corpo) {
+  return `<section class="card atalho"><span class="atalho__icone">${ICONES[icone]}</span>
+    <div class="atalho__corpo pilha-sm">${corpo}</div></section>`;
+}
+
 function cardDesafio(r) {
+  const titulo = '<span class="rotulo">Desafio diário</span>';
   if (r.sessaoEmAndamento) {
-    return `<section class="card pilha-sm"><span class="rotulo">Desafio diário</span>
-      <p class="pequeno suave">Termine a missão em andamento para liberar o desafio.</p></section>`;
+    return atalho('raio', `${titulo}<p class="pequeno suave">Termine a missão em andamento para liberar o desafio.</p>`);
   }
   if (r.desafioEmAndamento) {
-    return `<section class="card pilha-sm"><span class="rotulo">Desafio diário</span>
-      <p class="pequeno">Você tem um desafio aberto.</p>
-      <button class="botao botao--secundario" data-acao="desafio">Continuar desafio</button></section>`;
+    return atalho('raio', `${titulo}<p class="pequeno">Você tem um desafio aberto.</p>
+      <button class="botao botao--secundario" data-acao="desafio">Continuar desafio</button>`);
   }
   if (!r.desafioDisponivel) {
-    return `<section class="card pilha-sm"><span class="rotulo">Desafio diário</span>
-      <p class="pequeno suave">Desafio de hoje já feito. Amanhã tem outro.</p></section>`;
+    return atalho('raio', `${titulo}<p class="pequeno suave">Desafio de hoje já feito. Amanhã tem outro.</p>`);
   }
-  return `<section class="card pilha-sm"><span class="rotulo">Desafio diário</span>
-    <p class="pequeno">Uma questão difícil, estilo SAEB e OBMEP. Acertou, ganha +15 XP extra.</p>
-    <button class="botao botao--secundario" data-acao="desafio">Aceitar desafio</button></section>`;
+  return atalho('raio', `${titulo}<p class="pequeno">Uma questão difícil, estilo SAEB e OBMEP. Acertou, ganha +15 XP extra.</p>
+    <button class="botao botao--secundario" data-acao="desafio">Aceitar desafio</button>`);
+}
+
+function cardBloco(r) {
+  const dominio = r.dominioBloco === null ? 'Ainda sem respostas' : `${r.dominioBloco}% de acerto`;
+  return atalho('livro', `<span class="rotulo">Bloco ${r.bloco.ordem} de 10</span>
+    <p><strong>${esc(r.bloco.titulo)}</strong></p>
+    <p class="pequeno suave">${dominio}</p>
+    <a class="botao botao--fantasma botao--compacto" href="#/licao/${r.bloco.id}">Revisar a lição do bloco</a>`);
 }
 
 function cardExportacao(r) {
@@ -64,41 +72,40 @@ function cardExportacao(r) {
   </section>`;
 }
 
+function lousa(r) {
+  const p = r.progresso;
+  const inicial = esc((r.nome || '?').trim().charAt(0).toUpperCase());
+  return `<section class="lousa" aria-label="Seu progresso">
+    <div class="lousa__topo">
+      <span class="lousa__avatar" aria-hidden="true">${inicial}</span>
+      <div class="lousa__ola"><span>Olá,</span><h1>${esc(r.nome)}</h1></div>
+    </div>
+    <div class="selos" aria-label="Seus números">
+      <span class="selo selo--chama" title="dias seguidos">${ICONES.chama}${p.streak_atual} <small>${p.streak_atual === 1 ? 'dia' : 'dias'}<span class="sr"> seguidos</span></small></span>
+      <span class="selo selo--estrela">${ICONES.estrela}${formatarNumero(p.xp_total)} <small>XP</small></span>
+      <span class="selo selo--moeda">${ICONES.moeda}${formatarNumero(p.moedas)} <small>moedas</small></span>
+    </div>
+    <div class="lousa__nivel">
+      <div class="linha linha--entre"><strong>Nível ${r.nivel.nivel}</strong>
+        <span>${r.nivel.faltam ? `faltam ${r.nivel.faltam} XP` : 'nível máximo'}</span></div>
+      <div class="barra-progresso" role="progressbar" aria-valuemin="0" aria-valuemax="100"
+        aria-valuenow="${r.nivel.percentual}"><span style="width:${r.nivel.percentual}%"></span></div>
+      <p class="lousa__nota">${textoStreak(r)} ${r.freezeDisponivel
+    ? 'Proteção da semana disponível.' : 'Proteção da semana já usada.'}</p>
+    </div>
+    ${missao(r)}
+  </section>`;
+}
+
 export async function render(container, params, { navegar }) {
   const r = await resumoHome();
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
-  const dominio = r.dominioBloco === null ? 'Ainda sem respostas' : `${r.dominioBloco}% de acerto`;
   container.innerHTML = `
     <div class="pilha">
-      <div class="pilha-sm">
-        <h1>Olá, ${esc(r.nome)}</h1>
-        <p class="suave pequeno">${textoStreak(r)}</p>
-      </div>
-      <div class="indicadores" aria-label="Seus números">
-        <div class="indicador indicador--streak"><strong>${r.progresso.streak_atual}</strong>
-          <span class="pequeno">dias seguidos</span></div>
-        <div class="indicador indicador--xp"><strong>${formatarNumero(r.progresso.xp_total)}</strong>
-          <span class="pequeno">XP</span></div>
-        <div class="indicador indicador--moeda"><strong>${formatarNumero(r.progresso.moedas)}</strong>
-          <span class="pequeno">moedas</span></div>
-      </div>
-      <section class="card pilha-sm">
-        <div class="linha linha--entre"><strong>Nível ${r.nivel.nivel}</strong>
-          <span class="pequeno suave">${r.nivel.faltam ? `faltam ${r.nivel.faltam} XP` : 'nível máximo'}</span></div>
-        <div class="barra-progresso" role="progressbar" aria-valuemin="0" aria-valuemax="100"
-          aria-valuenow="${r.nivel.percentual}"><span style="width:${r.nivel.percentual}%"></span></div>
-        <p class="pequeno suave">${r.freezeDisponivel
-    ? 'Proteção da semana disponível: se faltar 1 dia, sua sequência fica protegida.'
-    : 'Proteção da semana já usada. Não falte até domingo.'}</p>
-      </section>
+      ${lousa(r)}
       ${cardExportacao(r)}
-      ${cardMissao(r)}
       ${cardDesafio(r)}
-      <section class="card pilha-sm">
-        <span class="rotulo">Bloco ${r.bloco.ordem} de 10</span>
-        <p><strong>${esc(r.bloco.titulo)}</strong></p>
-        <p class="pequeno suave">${dominio}</p>
-      </section>
+      ${cardBloco(r)}
     </div>`;
 
   container.querySelectorAll('[data-acao]').forEach((botao) => {

@@ -1,0 +1,98 @@
+/* Tela inicial: cartao "lousa" no topo (nome, nivel, XP, missao do dia) e cartoes discretos abaixo. */
+
+.icone { flex: none; vertical-align: -3px; }
+
+.lousa {
+  position: relative;
+  overflow: hidden;
+  padding: var(--esp-5) var(--esp-4) var(--esp-4);
+  border-radius: calc(var(--raio) + 4px);
+  background: linear-gradient(160deg, var(--cor-lousa-1), var(--cor-lousa-2));
+  color: #ffffff;
+  box-shadow: 0 18px 40px -18px rgba(20, 50, 160, 0.7);
+}
+
+.lousa h1, .lousa h2 { color: #ffffff; }
+
+.lousa__topo { display: flex; align-items: center; gap: var(--esp-3); }
+
+.lousa__avatar {
+  flex: 0 0 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ffe08a, var(--cor-ouro));
+  color: #3a2600;
+  font-family: var(--fonte-titulo);
+  font-size: var(--texto-xl);
+  font-weight: 800;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.25);
+}
+
+.lousa__ola { flex: 1; min-width: 0; }
+.lousa__ola span { display: block; font-size: var(--texto-sm); opacity: 0.8; }
+.lousa__ola h1 { font-size: var(--texto-lg); overflow-wrap: anywhere; }
+
+.selos { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin-top: var(--esp-4); }
+
+.selo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  font-weight: 700;
+  font-size: var(--texto-sm);
+}
+
+.selo small { font-weight: 500; opacity: 0.8; font-size: var(--texto-xs); }
+.selo--chama .icone { color: #ffa36b; }
+.selo--estrela .icone { color: #ffd66b; }
+.selo--moeda .icone { color: #ffe08a; }
+
+.lousa__nivel { margin-top: var(--esp-4); font-size: var(--texto-sm); }
+.lousa__nivel .linha--entre { opacity: 0.9; }
+
+.lousa .barra-progresso { margin-top: 6px; height: 10px; background: rgba(255, 255, 255, 0.15); }
+.lousa .barra-progresso > span { background: linear-gradient(90deg, #ffd66b, var(--cor-ouro)); }
+
+.lousa__nota { margin-top: var(--esp-2); font-size: var(--texto-xs); opacity: 0.8; }
+
+.lousa__missao {
+  margin-top: var(--esp-4);
+  padding: var(--esp-4);
+  border-radius: var(--raio);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.lousa__missao .rotulo { color: #cfdcff; display: inline-flex; align-items: center; gap: 6px; }
+.lousa__missao h2 { margin-top: var(--esp-1); font-size: var(--texto-md); }
+.lousa__missao p { margin-top: var(--esp-1); font-size: var(--texto-sm); opacity: 0.85; }
+.lousa__missao .botao { margin-top: var(--esp-3); }
+
+/* Botao claro: usado sobre o fundo escuro da lousa */
+.botao--claro {
+  background: #ffffff;
+  color: var(--cor-lousa-1);
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* Cartoes abaixo da lousa: compactos, com icone a esquerda */
+.atalho { display: flex; gap: var(--esp-3); align-items: flex-start; }
+
+.atalho__icone {
+  flex: 0 0 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--raio-sm);
+  background: var(--cor-primaria-suave);
+  color: var(--cor-primaria);
+}
+
+.atalho__icone .icone { width: 22px; height: 22px; }
+.atalho__corpo { flex: 1; min-width: 0; }
+.atalho__corpo .botao { margin-top: var(--esp-3); }
