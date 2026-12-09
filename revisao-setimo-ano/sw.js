@@ -3,7 +3,7 @@
 // assim uma atualização publicada chega ao aluno sem precisar mexer em nada.
 // Todo arquivo novo do app entra em ARQUIVOS (o teste tests/motor.test.js confere).
 
-const VERSAO = 'revisao7-v1.1.0';
+const VERSAO = 'revisao7-v1.2.0';
 
 const ARQUIVOS = [
   './',
@@ -20,6 +20,7 @@ const ARQUIVOS = [
   'js/app.js',
   'js/dados/conteudo.js',
   'js/dados/pares-memoria.js',
+  'js/dados/questoes-geradas.js',
   'js/dados/questoes.js',
   'js/motor/corrigir.js',
   'js/motor/gerador.js',

@@ -30,12 +30,16 @@ test('corrigir cada formato', () => {
   assert.ok(!corrigir(a, ['2', '1']));
 });
 
-test('banco de questões: 11 por tema, formatos válidos', () => {
+test('banco de questões: 50 ou mais por tema, níveis 1 a 3, formatos válidos', () => {
   for (const tema of ['regra', 'juros', 'prob']) {
-    assert.equal(QUESTOES.filter((q) => q.tema === tema).length, 11, tema);
+    const qs = QUESTOES.filter((q) => q.tema === tema);
+    assert.ok(qs.length >= 50, tema);
+    for (const n of [1, 2, 3]) assert.ok(qs.filter((q) => q.nivel === n).length >= 15, `${tema} nível ${n}`);
   }
+  assert.equal(new Set(QUESTOES.map((q) => q.id)).size, QUESTOES.length);
   for (const q of QUESTOES) {
     assert.ok(q.explicacao, q.enunciado);
+    assert.ok([1, 2, 3].includes(q.nivel), q.id);
     if (q.tipo === 'multipla') assert.equal(new Set(q.alternativas).size, 4, q.enunciado);
     if (q.tipo === 'associar') assert.equal(new Set(q.pares.map((p) => p[1])).size, q.pares.length, q.enunciado);
   }
