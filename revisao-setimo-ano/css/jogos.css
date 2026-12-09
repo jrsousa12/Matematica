@@ -1,0 +1,39 @@
+/* Tela do QR code e jogos (memória e desafio relâmpago). */
+.abertura { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--esp-5); align-items: center; }
+@media (max-width: 760px) { .abertura { grid-template-columns: minmax(0, 1fr); } }
+.qr { display: grid; justify-items: center; gap: var(--esp-2); text-align: center; border-top: 8px solid var(--noite); }
+.qr__codigo { width: min(100%, 360px); aspect-ratio: 1; padding: 14px; background: #fff; border-radius: 18px; border: 2px solid var(--cor-borda); }
+.qr__codigo svg { display: block; width: 100%; height: 100%; }
+.qr__dica { font: 800 1.15rem var(--display); color: var(--cor-primaria-forte); margin: 0; }
+.qr__link { font-size: 0.8rem; color: var(--cor-texto-suave); overflow-wrap: anywhere; margin: 0; }
+.abertura h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.05; letter-spacing: -0.01em; }
+.temas-chips { display: grid; gap: var(--esp-2); margin: var(--esp-4) 0; padding: 0; list-style: none; }
+.temas-chips li { display: flex; align-items: center; gap: var(--esp-3); padding: var(--esp-2) var(--esp-3); border-radius: 14px; background: var(--cor-superficie); box-shadow: var(--sombra); font-weight: 700; }
+.temas-chips .n { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--c); color: #fff; font: 800 1rem var(--display); }
+
+.memoria { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--esp-2); margin: var(--esp-4) 0; }
+@media (max-width: 560px) { .memoria { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.carta {
+  min-height: 100px; padding: var(--esp-2);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font: 700 0.9rem/1.3 var(--fonte); border: 2px solid transparent; border-radius: 16px;
+  color: #fff; cursor: pointer; transition: transform 0.15s;
+  background:
+    radial-gradient(circle at 20% 25%, rgba(255, 255, 255, 0.35) 1px, transparent 1.6px),
+    radial-gradient(circle at 75% 70%, rgba(255, 255, 255, 0.3) 1px, transparent 1.6px),
+    var(--noite);
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.22);
+}
+.carta:hover { transform: translateY(-2px); }
+.carta svg { width: 46px; height: 46px; }
+.carta--virada { background: var(--cor-superficie); color: var(--cor-texto); border-color: var(--s2); box-shadow: none; }
+.carta--par { background: var(--cor-verde-suave); color: var(--cor-texto); border-color: var(--cor-verde); cursor: default; transform: none; box-shadow: none; }
+
+.placar-jogo { display: flex; flex-wrap: wrap; gap: var(--esp-2); font-weight: 800; }
+.placar-jogo span { padding: var(--esp-1) var(--esp-3); border-radius: 999px; background: var(--cor-superficie); box-shadow: var(--sombra); }
+
+.relogio { font: 800 2rem/1.2 var(--display) !important; font-variant-numeric: tabular-nums; color: var(--cor-primaria-forte); }
+.relogio--fim { color: var(--cor-vermelho); }
+.relampago .opcoes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.relampago .opcao { justify-content: center; text-align: center; font: 800 1.15rem var(--display); padding: var(--esp-3); }
+@media (max-width: 400px) { .relampago .opcoes { grid-template-columns: minmax(0, 1fr); } }
