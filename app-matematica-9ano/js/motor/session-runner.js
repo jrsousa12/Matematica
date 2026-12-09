@@ -125,7 +125,7 @@ export async function responder(sessao, indiceAlternativa) {
 
   const resposta = {
     id: novoId('r'), sessao_id: sessao.id, questao_id: questao.id, bloco_id: questao.bloco_id,
-    correta, tempo_seg: tempo, respondida_em: quando
+    correta, resposta: LETRAS[indiceAlternativa], tempo_seg: tempo, respondida_em: quando
   };
   const s = { ...sessao, itens: [...sessao.itens], blocos_revisao: [...sessao.blocos_revisao] };
   s.itens.push({ ...sessao.corrente, bloco_id: questao.bloco_id, correta, alternativa: LETRAS[indiceAlternativa] });

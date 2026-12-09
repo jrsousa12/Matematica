@@ -56,7 +56,7 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
 | `habilidade` | Código da matriz (`9N1.5`). Substitui `bloco_id`. |
 | `tipo` | `multipla_escolha`, `numerica` ou `verdadeiro_falso`. |
 | `origem` | `missao`, `revisao`, `reforco`, `desafio`, `treino`, `simulado` ou `diagnostica`. |
-| `resposta` | **O que o aluno respondeu:** letra (`"A"` a `"D"`), `"V"` ou `"F"`, ou o texto digitado exatamente como foi escrito (`"0,75"`, `"3/5"`, `"-2"`). `null` só em arquivo 1.0 convertido ("não registrada"). |
+| `resposta` | **O que o aluno respondeu:** letra (`"A"` a `"D"`), `"V"` ou `"F"`, ou o texto digitado exatamente como foi escrito (`"0,75"`, `"3/5"`, `"-2"`). `null` só em arquivo 1.0 convertido sem a letra ("não registrada"); desde a versão 1.3.4 o app de hoje já grava a letra no 1.0. |
 | `correta` | Verdadeiro ou falso. |
 
 ## 6. Resumo das respostas antigas

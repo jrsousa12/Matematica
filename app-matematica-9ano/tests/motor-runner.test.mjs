@@ -71,9 +71,12 @@ test('erro: dá 2 XP de participação e coloca a questão na fila de revisão e
   await novoAluno();
   const sessao = await runner.iniciarMissao();
   const q = await runner.questaoCorrente(sessao);
-  const r = await runner.responder(sessao, (LETRAS.indexOf(q.correta) + 1) % 4);
+  const errada = LETRAS[(LETRAS.indexOf(q.correta) + 1) % 4];
+  const r = await runner.responder(sessao, LETRAS.indexOf(errada));
   assert.equal(r.correta, false);
   assert.equal(r.xp, 2);
+  const gravada = (await repo.listarRespostas()).find((x) => x.questao_id === q.id);
+  assert.equal(gravada.resposta, errada, 'a letra escolhida fica gravada na resposta (schema 2.0, parte 2c)');
   const fila = (await repo.listarFila()).find((f) => f.questao_id === q.id);
   assert.equal(fila.proxima_revisao, '2026-02-19');
 });
