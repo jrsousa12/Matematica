@@ -1,5 +1,5 @@
 // Aba Atividades: escolher um tema (ou todos misturados) e responder a sequência de questões.
-// #/atividades mostra o menu; #/atividades/regra (juros, prob, todos) começa a sequência.
+// #atividades mostra o menu; #atividades-regra (juros, prob, todos) começa a sequência.
 
 import { TEMAS } from '../dados/conteudo.js';
 import { QUESTOES } from '../dados/questoes.js';
@@ -7,7 +7,7 @@ import { embaralhar } from '../motor/util.js';
 import { montarQuestao } from './questao-tela.js';
 import { esc, lerRecorde, salvarRecorde } from './comum.js';
 
-const TODOS = { id: 'todos', titulo: 'Todos os temas misturados', resumo: '12 questões sorteadas dos três temas.' };
+const TODOS = { id: 'todos', cor: 'var(--noite)', titulo: 'Todos os temas misturados', resumo: '12 questões sorteadas dos três temas.' };
 const QTD_MISTURADO = 12;
 
 function recordeTexto(id, total) {
@@ -23,10 +23,10 @@ function menu(el) {
     <div class="grade grade--2">
       ${opcoes.map((t) => {
         const total = t.id === 'todos' ? QTD_MISTURADO : QUESTOES.filter((q) => q.tema === t.id).length;
-        return `<section class="cartao escolha${t.id === 'todos' ? ' escolha--verde' : ''}">
+        return `<section class="cartao escolha" style="--c:${t.cor}">
           <strong>${esc(t.titulo)}</strong>
           <p class="suave">${t.id === 'todos' ? esc(t.resumo) : `${total} questões.`} ${esc(recordeTexto(t.id, total))}</p>
-          <a class="botao botao--primario" href="#/atividades/${t.id}">Começar</a>
+          <a class="botao botao--primario" href="#atividades-${t.id}">Começar</a>
         </section>`;
       }).join('')}
     </div>`;
@@ -45,7 +45,7 @@ function sequencia(el, id) {
     <div class="progresso"><span data-p="num"></span><span data-p="acertos"></span></div>
     <span class="barra"><span data-p="barra"></span></span>
     <section class="cartao" data-p="questao"></section>
-    <div class="barra-acao"><a class="botao" href="#/atividades">Voltar às atividades</a></div>`;
+    <div class="barra-acao"><a class="botao" href="#atividades">Voltar às atividades</a></div>`;
   const caixa = el.querySelector('[data-p="questao"]');
 
   function atualizarTopo() {
@@ -56,6 +56,7 @@ function sequencia(el, id) {
 
   function mostrar() {
     atualizarTopo();
+    el.style.setProperty('--c', TEMAS.find((t) => t.id === lista[atual].tema).cor);
     montarQuestao(caixa, lista[atual], (acertou) => {
       if (acertou) acertos++;
       atual++;
@@ -76,13 +77,16 @@ function sequencia(el, id) {
     const frase = pct >= 80 ? 'Excelente! Você domina este assunto.'
       : pct >= 50 ? 'Bom trabalho! Revise as explicações das questões que errou.'
         : 'Vale a pena reler o conteúdo e tentar de novo.';
+    el.style.setProperty('--c', tema.cor);
+    caixa.classList.add('resultado');
     caixa.innerHTML = `
+      <svg class="clau" viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>
       <h2>Resultado</h2>
       <p class="placar">${acertos} de ${lista.length}</p>
       <p>${frase}${recorde ? ' Novo recorde neste aparelho!' : ''}</p>
       <div class="barra-acao">
-        <a class="botao botao--primario" href="#/atividades/${id}" data-acao="repetir">Fazer de novo</a>
-        ${id !== 'todos' ? `<a class="botao" href="#/conteudo/${id}">Rever o conteúdo</a>` : ''}
+        <a class="botao botao--primario" href="#atividades-${id}" data-acao="repetir">Fazer de novo</a>
+        ${id !== 'todos' ? `<a class="botao" href="#conteudo-${id}">Rever o conteúdo</a>` : ''}
       </div>`;
     caixa.querySelector('[data-acao="repetir"]').addEventListener('click', (e) => { e.preventDefault(); sequencia(el, id); });
   }

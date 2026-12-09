@@ -21,7 +21,7 @@ export function iniciar(el) {
         <p>Você tem <strong>${DURACAO} segundos</strong>. Cada acerto vale 1 ponto. Cada erro tira <strong>${PENALIDADE} segundos</strong> do relógio.</p>
         <p class="suave">Tenha papel e lápis por perto. ${r == null ? '' : `Recorde neste aparelho: ${r} acertos.`}</p>
         <div class="barra-acao"><button class="botao botao--primario" type="button" data-acao="comecar">Começar</button>
-          <a class="botao" href="#/jogos">Voltar aos jogos</a></div>
+          <a class="botao" href="#jogos">Voltar aos jogos</a></div>
       </section>`;
     el.querySelector('[data-acao="comecar"]').addEventListener('click', jogar);
   }
@@ -72,12 +72,13 @@ export function iniciar(el) {
       const novo = salvarRecorde('relampago', pontos);
       el.innerHTML = `
         <h1>Desafio relâmpago</h1>
-        <section class="cartao">
+        <section class="cartao resultado">
+          <svg class="clau" viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>
           <h2>Tempo esgotado!</h2>
           <p class="placar">${pontos} acertos</p>
           <p>${erros === 0 ? 'Nenhum erro!' : `Erros: ${erros}.`} ${novo ? 'Novo recorde neste aparelho!' : ''}</p>
           <div class="barra-acao"><button class="botao botao--primario" type="button" data-acao="denovo">Jogar de novo</button>
-            <a class="botao" href="#/jogos">Voltar aos jogos</a></div>
+            <a class="botao" href="#jogos">Voltar aos jogos</a></div>
         </section>`;
       el.querySelector('[data-acao="denovo"]').addEventListener('click', jogar);
     }

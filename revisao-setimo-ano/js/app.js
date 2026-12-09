@@ -1,5 +1,5 @@
 // Navegação por hash entre as 4 abas. Cada aba é um módulo com renderizar(elemento, partes).
-// partes = o que vem depois do nome da aba no endereço (ex.: #/conteudo/juros → ['juros']).
+// partes = o que vem depois do nome da aba no endereço (ex.: #conteudo-juros → ['juros']).
 
 import * as inicio from './ui/tela-inicio.js';
 import * as conteudo from './ui/tela-conteudo.js';
@@ -16,7 +16,7 @@ const ABAS = {
 let limparAnterior = null;
 
 function renderizar() {
-  const partes = location.hash.replace(/^#\/?/, '').split('/');
+  const partes = location.hash.replace(/^#\/?/, '').split(/[-/]/);
   const nome = ABAS[partes[0]] ? partes[0] : 'inicio';
   const aba = ABAS[nome];
   document.querySelectorAll('.abas a').forEach((a) => {
@@ -39,5 +39,5 @@ function renderizar() {
 }
 
 window.addEventListener('hashchange', renderizar);
-if (!location.hash) location.replace('#/inicio');
+if (!location.hash) location.replace('#inicio');
 renderizar();

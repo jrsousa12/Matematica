@@ -1,32 +1,45 @@
-/* Variáveis de design do painel. Cores semânticas: verde, amarelo, vermelho e cinza. */
+/* VOICE everyday, estudo para alunos de 12 anos, no visual "Estude com a Clau"
+   IDEA o caderno da Clau: papel creme, faixa azul-noite com estrelas, uma cor por tema
+   PICTURE na abertura, o QR code grande com a corujinha Clau ao lado
+   COLOUR creme #faf6ee, azul-noite #2c3b6e, verde-água (regra), azul (juros), roxo (probabilidade)
+   TYPE Baloo 2 nos títulos + Nunito no texto
+   LAYOUT celular: coluna única e menu embaixo; computador: menu no topo e duas colunas */
 :root {
-  --cor-fundo: #f4f6fb;
-  --cor-superficie: #ffffff;
-  --cor-superficie-2: #eef1f8;
-  --cor-borda: #d5dbe8;
-  --cor-texto: #1b2333;
-  --cor-texto-suave: #4f5b73;
+  color-scheme: light dark;
+  --noite: light-dark(#2c3b6e, #34478f);
+  --cor-fundo: light-dark(#faf6ee, #141827);
+  --cor-superficie: light-dark(#ffffff, #212840);
+  --cor-superficie-2: light-dark(#f4efe4, #2a2f45);
+  --cor-borda: light-dark(#e8dfcd, #394262);
+  --cor-texto: light-dark(#232842, #eceef7);
+  --cor-texto-suave: light-dark(#5f647c, #a9aec6);
 
-  --cor-primaria: #2a52be;
-  --cor-primaria-forte: #1d3d94;
-  --cor-primaria-suave: #e3e9fb;
+  --cor-primaria: light-dark(#2c3b6e, #6f84d8);
+  --cor-primaria-forte: light-dark(#2c3b6e, #b4c1f5);
+  --cor-primaria-suave: light-dark(#eaedf9, #2b3558);
   --cor-sobre-primaria: #ffffff;
 
-  --cor-verde: #1e7a46;
-  --cor-verde-suave: #dff3e7;
-  --cor-amarelo: #8a5a00;
-  --cor-amarelo-suave: #fff1cf;
-  --cor-vermelho: #b3261e;
-  --cor-vermelho-suave: #fbe3e1;
-  --cor-cinza: #5b6478;
-  --cor-cinza-suave: #e6e9f0;
+  --s1: light-dark(#188a81, #3cc2b6);
+  --s2: light-dark(#2b78c5, #5ea4ea);
+  --s3: light-dark(#7a5cc0, #a58ae6);
 
-  --fonte: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+  --cor-verde: light-dark(#2a9a5f, #5cd18f);
+  --cor-verde-suave: light-dark(#e4f5ea, #1b3a2b);
+  --cor-amarelo: light-dark(#7d6200, #f3d77a);
+  --cor-amarelo-suave: light-dark(#fff6d3, #3a331f);
+  --cor-amarelo-borda: light-dark(#efd26b, #8a7330);
+  --cor-vermelho: light-dark(#d4493f, #f07b77);
+  --cor-vermelho-suave: light-dark(#fdebe9, #45232a);
+  --cor-cinza: light-dark(#5f647c, #a9aec6);
+  --cor-cinza-suave: light-dark(#f0edf9, #2c2948);
+
+  --display: "Baloo 2", "Nunito", ui-rounded, system-ui, sans-serif;
+  --fonte: "Nunito", ui-rounded, "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
   --texto-xs: 0.8125rem;
   --texto-sm: 0.9375rem;
   --texto-md: 1rem;
-  --texto-lg: 1.25rem;
-  --texto-xl: 1.625rem;
+  --texto-lg: 1.2rem;
+  --texto-xl: 1.9rem;
 
   --esp-1: 4px;
   --esp-2: 8px;
@@ -35,8 +48,9 @@
   --esp-5: 24px;
   --esp-6: 32px;
 
-  --raio: 12px;
-  --raio-sm: 8px;
-  --sombra: 0 1px 2px rgba(20, 30, 60, 0.06), 0 4px 14px rgba(20, 30, 60, 0.06);
-  --largura-max: 1200px;
+  --raio: 22px;
+  --raio-sm: 14px;
+  --sombra: 0 1px 0 rgba(44, 59, 110, 0.06), 0 10px 24px -14px rgba(44, 59, 110, 0.35);
 }
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }

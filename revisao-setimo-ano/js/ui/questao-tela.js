@@ -83,9 +83,10 @@ export function montarQuestao(el, q, aoTerminar) {
     el.querySelectorAll('input, select').forEach((c) => { c.disabled = true; });
     el.querySelector('.retorno-area').innerHTML = `
       <div class="retorno ${acertou ? 'retorno--certo' : 'retorno--errado'}">
-        <strong>${acertou ? 'Certo!' : 'Ainda não.'}</strong>
+        <svg class="clau" viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>
+        <div><strong>${acertou ? 'Isso mesmo!' : 'Quase! Vamos ver juntos.'}</strong>
         ${acertou ? '' : `<p>Resposta certa: <strong>${esc(respostaCerta(q))}</strong></p>`}
-        <p>${esc(q.explicacao)}</p>
+        <p>${esc(q.explicacao)}</p></div>
       </div>`;
     aoTerminar(acertou);
   }

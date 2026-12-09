@@ -6,6 +6,7 @@ const fr = (a, b) => `<span class="fr"><span>${a}</span><span>${b}</span></span>
 export const TEMAS = [
   {
     id: 'regra',
+    cor: 'var(--s1)',
     titulo: 'Regra de três simples',
     resumo: 'Grandezas diretamente e inversamente proporcionais e como achar o valor que falta.',
     html: `
@@ -45,6 +46,7 @@ export const TEMAS = [
   },
   {
     id: 'juros',
+    cor: 'var(--s2)',
     titulo: 'Juros simples',
     resumo: 'Capital, taxa, tempo, juros e montante. Compras à vista e a prazo.',
     html: `
@@ -87,6 +89,7 @@ export const TEMAS = [
   },
   {
     id: 'prob',
+    cor: 'var(--s3)',
     titulo: 'Espaço amostral e probabilidade',
     resumo: 'Resultados possíveis de um experimento e a chance de um evento acontecer.',
     html: `

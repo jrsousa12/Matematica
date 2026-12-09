@@ -25,9 +25,9 @@ export function iniciar(el) {
       <div class="placar-jogo"><span data-p="jogadas">Jogadas: 0</span><span data-p="pares">Pares: 0 de ${QTD_PARES}</span>
         <span>${recorde == null ? 'Sem recorde' : `Recorde: ${recorde} jogadas`}</span></div>
       <div class="memoria">${cartas.map((c, i) =>
-        `<button class="carta" type="button" data-i="${i}" aria-label="Carta ${i + 1}, virada para baixo"><span class="carta__verso">?</span></button>`).join('')}</div>
+        `<button class="carta" type="button" data-i="${i}" aria-label="Carta ${i + 1}, virada para baixo"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg></button>`).join('')}</div>
       <div data-p="fim" aria-live="polite"></div>
-      <div class="barra-acao"><button class="botao" type="button" data-acao="novo">Novo jogo</button><a class="botao" href="#/jogos">Voltar aos jogos</a></div>`;
+      <div class="barra-acao"><button class="botao" type="button" data-acao="novo">Novo jogo</button><a class="botao" href="#jogos">Voltar aos jogos</a></div>`;
     el.querySelector('[data-acao="novo"]').addEventListener('click', novoJogo);
 
     const botoes = [...el.querySelectorAll('.carta')];
@@ -38,7 +38,7 @@ export function iniciar(el) {
     };
     const esconder = (i) => {
       botoes[i].classList.remove('carta--virada');
-      botoes[i].innerHTML = '<span class="carta__verso">?</span>';
+      botoes[i].innerHTML = '<svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>';
       botoes[i].setAttribute('aria-label', `Carta ${i + 1}, virada para baixo`);
     };
 
@@ -65,7 +65,7 @@ export function iniciar(el) {
   function fim(jogadas) {
     const novo = salvarRecorde('memoria', jogadas, false);
     el.querySelector('[data-p="fim"]').innerHTML = `
-      <section class="cartao"><h2>Parabéns!</h2>
+      <section class="cartao resultado"><svg class="clau" viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg><h2>Parabéns!</h2>
         <p class="placar">${jogadas} jogadas</p>
         <p>${esc(novo ? 'Novo recorde neste aparelho!' : `O mínimo possível é ${QTD_PARES} jogadas. Tente de novo!`)}</p></section>`;
   }
