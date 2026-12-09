@@ -58,6 +58,48 @@ Rodar sempre na raiz do repositório, salvo indicação. Cada motor explica o us
 - Todo arquivo novo do app ou do painel entra na lista `ARQUIVOS` do respectivo `sw.js` (o `verificar.mjs` confere).
 - Lint e build: não há (arquivos estáticos). Próximas tarefas: ver `HANDOFF.md`.
 
+## Revisão 7º ano (ramo `revisao-setimo-ano`)
+
+App separado do projeto principal, feito em 09/12/2026 para uma revisão pontual do 7º ano. Temas: regra de três simples (direta e inversa), juros simples (sem compostos), espaço amostral e probabilidade. Visual "Aprendendo com a Clau".
+
+- **Onde está:** pasta `revisao-setimo-ano/`. O ramo `revisao-setimo-ano` tem tudo. O `main` recebe **só a pasta** e o cartão da página inicial (`index.html` da raiz): nada do 2027 e nada do `HANDOFF.md`.
+- **Endereço:** https://jrsousa12.github.io/Matematica/revisao-setimo-ano/ (GitHub Pages, publicado do `main`). O artefato do claude.ai foi apagado a pedido do professor, e o QR code foi removido do app.
+- **Abas:** Início, Conteúdo (um texto por tema), Atividades e Jogos.
+  - Atividades: tema e nível (1, 2, 3 ou Misturado), rodadas de 10 questões, recorde por nível. Rota `#atividades-<tema>-<nível>`.
+  - Jogos: memória (pares) e relâmpago (60 s; o erro tira 3 s e mostra a explicação).
+- **Código:** ES modules sem build.
+  - `js/app.js`: rotas por `#aba-sub` e registro do service worker.
+  - `js/ui/`: telas, `questao-tela.js` (4 formatos: multipla, vf, numero, associar).
+  - `js/motor/`: `corrigir.js`, `gerador.js` (do relâmpago), `util.js`.
+  - `js/dados/`: `conteudo.js`, `questoes.js` (AUTORAIS + GERADAS), `questoes-geradas.js` (não editar à mão), `pares-memoria.js`.
+  - `css/`: `tokens.css`, `layout.css`, `componentes.css`, `jogos.css`.
+- **Instalável e sem internet:**
+  - `manifest.webmanifest` e `sw.js`: rede primeiro com `no-cache` e limite de 3 s, depois cache; ao ativar, recarrega as janelas abertas.
+  - Mudou qualquer arquivo: subir `VERSAO` no `sw.js`. Arquivo novo entra em `ARQUIVOS`.
+- **Banco de questões:** 55 por tema (15 múltipla, 20 V/F meio a meio, 15 numéricas, 5 associar), com nível 1, 2 ou 3 (15 ou mais de cada).
+  - 33 escritas à mão (ids `r01`–`r11`, `j01`–`j11`, `p01`–`p11`).
+  - 132 do motor gerador (`r12`–`r55` etc.).
+  - A primeira alternativa é a certa (a tela embaralha). `motivos` explicam as erradas; `erros` são as respostas erradas previstas das numéricas; `conta` só existe nas geradas.
+- **Motores** (rodar na raiz do repositório):
+  - **Gerador:** `node revisao-setimo-ano/ferramentas/gerar-questoes.mjs`.
+    - Modelos por tema e nível em `revisao-setimo-ano/ferramentas/gerador/` (`base.mjs`, `regra.mjs`, `juros.mjs`, `prob.mjs`), com semente fixa.
+    - Para mudar uma questão gerada, mude o modelo e rode de novo.
+  - **Revisão:** `node revisao-setimo-ano/ferramentas/conferir-revisao.mjs [--detalhe]`.
+    - Refaz a conta de toda questão com frações exatas (`ferramentas/calculo/racional.mjs`) e aplica as regras 2027 (com versão local quando faltam no `main`).
+    - Confere as cotas por formato e nível e o V/F meio a meio.
+    - Gera a ficha do professor `revisao-setimo-ano/revisao-questoes.md`.
+- **Testes** (dentro de `revisao-setimo-ano/`):
+  - `node --test` (unitários, 8).
+  - `node tests/e2e-instalavel.mjs` (instalável e offline, porta 8086).
+  - `node tests/e2e-atualizacao.mjs` (versão antiga é trocada pela nova na 1ª abertura, porta 8099).
+- **Levar ao `main`:**
+  1. Criar a cópia de trabalho: `git worktree add -B main-revisao <pasta temporária> origin/main`.
+  2. Nela, trocar a pasta: `git rm -rq revisao-setimo-ano && git checkout revisao-setimo-ano -- revisao-setimo-ano`.
+  3. Rodar os testes e o motor de revisão, fazer o commit e `git push origin HEAD:main`.
+  4. Remover a cópia de trabalho e o ramo `main-revisao`.
+- **Pendente:** o professor revisar as 132 questões geradas na ficha.
+- **Destino:** depois do uso, o professor decide se exclui o ramo ou se leva a revisão para o app principal.
+
 ## Regras de código (resumo da seção 5)
 
 - Máximo de ~250–300 linhas por arquivo `.js` ou `.css`, responsabilidade única.
