@@ -30,23 +30,15 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
    | Fase | Situação |
    | :--- | :--- |
    | 0, parte 1: matriz | **Feita.** 59 habilidades (Inep 2022) em `materiais/habilidades.json`. |
-   | 0, parte 2: encaixe das 150 questões | **Proposta, aguardando o professor.** `materiais/encaixe-questoes.md` (8 habilidades cobertas). |
-   | 0, parte 3: habilidades por bimestre | **Proposta, aguardando o professor.** `materiais/distribuicao-bimestres.md` (13, 15, 17 e 14; ~520 questões novas até fevereiro). |
+   | 0, parte 2: encaixe das 150 questões | **Validada (09/12/2026).** `materiais/encaixe-questoes.md`: todas as propostas aceitas (8 habilidades cobertas). |
+   | 0, parte 3: habilidades por bimestre | **Validada (09/12/2026).** `materiais/distribuicao-bimestres.md`: 11, 17, 17 e 14 (gráficos no 2º); SAEB pela saída A; sem livro didático; ~420 questões novas até fevereiro. |
    | Motor de figuras e explicações (pedido extra) | **Feito e no `main`.** 25 moldes em `app-matematica-9ano/js/figuras/`; guia `ferramentas/figuras/LEIA.md`; o app ainda não usa. Teste com listas em PDF/Docs: futuro. |
-   | 1: formato do conteúdo | **Próxima.** Começar por um plano curto para o professor validar (ver roteiro abaixo). |
+   | 1: formato do conteúdo | **Plano (parte 1a) pronto, aguardando o professor:** `materiais/plano-fase1.md`. Depois: partes 1b a 1e. |
    | 2 a 8 | Não iniciadas (dependem da Fase 1). |
 
-   **Decisões que esperam o professor** (perguntar no início da próxima conversa, antes do plano da Fase 1):
-   - Encaixe (parte 2): b06_q01 e b06_q05 ficam em 9N1.7 e ganham figura? `b03_q15`/`b04_q12` (valor numérico) e `b03_q13`/`b04_q08`/`b07_q15` ("qual número completa") ficam em 9N1.5? `b04_q15` fica em 9N2.1? `b06_q08`/`b06_q14` ficam em 9N1.8?
-   - Bimestres (parte 3): data do SAEB 2027 (sugestão: liberar o 4º bimestre nas primeiras 4 semanas); a escola segue um livro didático cuja ordem devemos acompanhar? Gráficos (9E1.2, 9E2.1) ficam no 1º bimestre?
-   - Calendário escolar 2027 (início e fim de cada bimestre): o professor vai informar; até lá, 4 bimestres de ~10 semanas.
-
-   **Roteiro do plano da Fase 1** (o que o plano precisa decidir; recomendações já registradas no planejamento, seção 7):
-   - Esquema novo da questão: `habilidade` (código da matriz), 4 tipos (múltipla escolha, numérica digitada, verdadeiro ou falso, com figura), campo `figura` (`{ molde, dados, descricao? }` do motor), `fonte`, `ativa` (nunca apagar), IDs fixos.
-   - Lição em telas (exemplo resolvido, exercício guiado, ficha-resumo), podendo usar os moldes `passos` e `resolucao`.
-   - Migração das 150 questões pelo encaixe aprovado; adaptar os conferidores (`conferir-estrutura`, `conferir-teoria`, `conferir-calculo`) e a ficha de revisão por habilidade.
-   - Conteúdo baixado por bimestre (tamanho) e compatibilidade com o app atual durante a troca.
-   - Partes pequenas: plano, depois esquema e conferidores, depois migração, cada uma validada.
+   **Próximo passo:** o professor responde as 6 perguntas da seção 6 de `materiais/plano-fase1.md`; com o plano validado,
+   registrar as respostas nele e começar a parte 1b (esquema, leitor único, `conferir-estrutura` novo e 4 questões de exemplo).
+   Ainda aberto: calendário escolar 2027 (o professor vai informar; até lá, 4 bimestres de ~10 semanas).
 
 1. **Teste no celular (professor).** Abrir o app do aluno no celular, instalar como PWA e usar também offline (modo avião). Anotar o bloco ou o ID (ex.: `b03_q07`) do que quiser ajustar. Conferir com atenção `b09_q06` (reescrita), `b07_q02` (alternativa 3/9) e as 26 trocas de distratores em `materiais/proposta-distratores.md`.
 2. **Registrar a alternativa escolhida** (agora parte do schema 2.0, Fase 2 do planejamento 2027). Hoje a exportação guarda só acerto ou erro. Gravar a letra escolhida mostraria quais distratores atraem os alunos (e quais nunca são escolhidos). Mexe no esquema da exportação, no app e no painel; fazer **antes** de a turma começar, senão os dados antigos ficam sem essa informação. Exige plano validado com o professor (modelo recomendado: Opus).

@@ -1,6 +1,6 @@
 # Encaixe das 150 questões atuais na matriz nova (Fase 0, parte 2)
 
-Esta é uma proposta para o professor validar. Nenhuma questão foi alterada. As habilidades estão em `materiais/habilidades.json`
+**Validado pelo professor em 09/12/2026:** todas as propostas das dúvidas abaixo foram aceitas. Nenhuma questão foi alterada ainda. As habilidades estão em `materiais/habilidades.json`
 (Inep 2022). A troca no conteúdo do app (`habilidade_saeb` de "D19" para "9N1.5" etc.) acontece na Fase 1, depois de aprovada.
 
 ## Regra usada
@@ -39,7 +39,7 @@ Esta é uma proposta para o professor validar. Nenhuma questão foi alterada. As
 
 Total: 150 questões em **8 das 59 habilidades**, todas de Números.
 
-## Dúvidas para o professor decidir
+## Dúvidas (decididas em 09/12/2026: valem as propostas)
 
 1. **b06_q01 e b06_q05 em 9N1.7:** a habilidade fala em "representação pictórica", mas hoje essas questões não têm figura.
    Proposta: manter em 9N1.7 e ganhar figura (SVG) na Fase 1, quando o formato novo existir.

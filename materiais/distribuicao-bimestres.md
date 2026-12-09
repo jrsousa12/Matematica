@@ -1,6 +1,6 @@
 # Distribuição das 59 habilidades pelos 4 bimestres (Fase 0, parte 3)
 
-Proposta para o professor validar. Nada foi implementado. As habilidades estão em `materiais/habilidades.json` (Inep 2022)
+**Validada pelo professor em 09/12/2026** (gráficos passaram para o 2º bimestre; SAEB: saída A; sem livro didático a seguir). Nada foi implementado. As habilidades estão em `materiais/habilidades.json` (Inep 2022)
 e o encaixe das 150 questões atuais em `materiais/encaixe-questoes.md`.
 
 Calendário **provisório** (o oficial de 2027 ainda não chegou): 4 bimestres de cerca de 10 semanas. Dá em média
@@ -11,11 +11,12 @@ Calendário **provisório** (o oficial de 2027 ainda não chegou): 4 bimestres d
 1. **Recomposição primeiro:** o 1º bimestre retoma Números, onde já existem questões (o app atual vira a base).
 2. **Pré-requisito antes:** frações antes de porcentagem; valor numérico e expressões antes de equação; ângulos antes de
    semelhança; semelhança antes de Pitágoras; plano cartesiano antes de função.
-3. **Tabelas e gráficos cedo:** aparecem em toda a prova do SAEB, então entram já no 1º bimestre e voltam pela revisão espaçada.
+3. **Tabelas e gráficos cedo:** aparecem em toda a prova do SAEB; entram no 2º bimestre (decisão de 09/12/2026, porque dependem
+   do formato com figura) e voltam pela revisão espaçada.
 4. **Produção viável em fevereiro:** o 1º bimestre é o mais fácil de gerar por variação (números), que é o que precisa estar
    pronto no primeiro dia.
 
-## 1º bimestre: Números e leitura de dados (13 habilidades)
+## 1º bimestre: Números (11 habilidades)
 
 | Ordem | Habilidade | Questões que já existem |
 | :---: | :--- | :---: |
@@ -30,10 +31,8 @@ Calendário **provisório** (o oficial de 2027 ainda não chegou): 4 bimestres d
 | 9 | 9N2.3 Porcentagem | 14 |
 | 10 | 9N1.11 Primos, múltiplos, divisores, fatoração | 0 |
 | 11 | 9N2.4 Problemas de MMC e MDC | 0 |
-| 12 | 9E1.2 Representar dados em tabelas e gráficos | 0 |
-| 13 | 9E2.1 Problemas com tabelas e gráficos | 0 |
 
-## 2º bimestre: Reais, álgebra do 1º grau e médias (15 habilidades)
+## 2º bimestre: Reais, álgebra do 1º grau, gráficos e médias (17 habilidades)
 
 | Ordem | Habilidade |
 | :---: | :--- |
@@ -50,8 +49,10 @@ Calendário **provisório** (o oficial de 2027 ainda não chegou): 4 bimestres d
 | 11 | 9A2.1 Proporcionalidade direta e inversa, escalas |
 | 12 | 9N2.2 Contagem (princípio multiplicativo) |
 | 13 | 9E2.4 Probabilidade |
-| 14 | 9E1.5 Calcular média, moda e mediana |
-| 15 | 9E1.4 Interpretar média, moda, mediana e amplitude |
+| 14 | 9E1.2 Representar dados em tabelas e gráficos |
+| 15 | 9E2.1 Problemas com tabelas e gráficos |
+| 16 | 9E1.5 Calcular média, moda e mediana |
+| 17 | 9E1.4 Interpretar média, moda, mediana e amplitude |
 
 ## 3º bimestre: Geometria plana, medidas e sólidos (17 habilidades)
 
@@ -94,33 +95,28 @@ Calendário **provisório** (o oficial de 2027 ainda não chegou): 4 bimestres d
 | 13 | 9E2.3 Passos de uma pesquisa |
 | 14 | 9E2.2 Argumentar com base em tabelas e gráficos |
 
-Conferência: 13 + 15 + 17 + 14 = **59**, cada habilidade uma vez só (N 15, A 13, G 18, M 4, E 9).
+Conferência: 11 + 17 + 17 + 14 = **59**, cada habilidade uma vez só (N 15, A 13, G 18, M 4, E 9).
 
 ## O que fica pronto em fevereiro e o que entra durante o ano
 
 | Pronto no primeiro dia (fevereiro) | Entra durante o ano |
 | :--- | :--- |
 | Estrutura nova do app e do painel (Fases 1 a 6) | Lote do 2º bimestre: até 3 semanas antes de o 2º bimestre começar |
-| 13 habilidades do 1º bimestre: lições em telas e 50+ questões cada | Lote do 3º bimestre: idem |
-| Diagnóstica do 1º bimestre no app (26 questões próprias, 2 por habilidade) | Lote do 4º bimestre: idem |
+| 11 habilidades do 1º bimestre: lições em telas e 50+ questões cada | Lote do 3º bimestre: idem |
+| Diagnóstica do 1º bimestre no app (22 questões próprias, 2 por habilidade) | Lote do 4º bimestre: idem |
 | Liberação (calendário e código), missão, revisão espaçada, mini-simulado | Diagnóstica de cada bimestre, junto com o lote |
-| Formato com figura (o 1º bimestre já precisa: frações e gráficos) | Simulado bimestral (o 1º no fim do 1º bimestre) |
+| Formato com figura (o 1º bimestre já precisa: frações) | Simulado bimestral (o 1º no fim do 1º bimestre) |
 | Diagnóstica de papel Pré | Desafios OBMEP, se precisar cortar (ver "Riscos" do planejamento) |
 | | Diagnóstica de papel Pós (novembro); simulado SAEB completo fica para depois |
 
-**Volume do 1º bimestre:** 13 x 50 = 650 questões. Já existem cerca de 130 que contam (9N1.5 e 9N2.1 completas; as outras
-6 com 1 a 14). Faltam **cerca de 520 questões novas, mais 26 da diagnóstica**, até fevereiro. A maior parte (operações,
-conversões, porcentagem, MMC/MDC) dá para fazer por gerador de variação; as de tabelas e gráficos precisam de figura e
-são as mais trabalhosas.
+**Volume do 1º bimestre:** 11 x 50 = 550 questões. Já existem cerca de 130 que contam (9N1.5 e 9N2.1 completas; as outras
+6 com 1 a 14). Faltam **cerca de 420 questões novas, mais 22 da diagnóstica**, até fevereiro. A maior parte (operações,
+conversões, porcentagem, MMC/MDC) dá para fazer por gerador de variação; as de frações com figura são as mais trabalhosas.
 
-## Pontos para o professor decidir
+## Decisões do professor (09/12/2026)
 
-1. **Data do SAEB 2027.** O SAEB é aplicado em anos ímpares, normalmente entre o fim de outubro e meados de novembro, ou seja,
-   no meio do 4º bimestre. Com esta ordem, função e 2º grau chegam perto da prova. Duas saídas:
-   - **A (sugerida):** manter a ordem e liberar as 14 habilidades do 4º bimestre nas primeiras 4 semanas dele, deixando o
-     resto para simulados e revisão;
-   - **B:** antecipar função afim e plano cartesiano (9G2.8, 9A1.5, 9A1.8, 9A2.5) para o fim do 3º bimestre, que fica com 21.
-2. **Ordem igual à do livro?** Se a escola segue um livro didático, vale alinhar a ordem dos bimestres à dele, para o app
-   acompanhar a aula. O professor pode indicar o livro ou trocar habilidades de lugar nesta tabela.
-3. **1º bimestre menor, se o volume apertar:** 9E1.2 e 9E2.1 (gráficos) podem ser liberadas por último ou ir para o 2º
-   bimestre, já que dependem do formato com figura.
+1. **SAEB 2027:** saída A. A ordem fica; as 14 habilidades do 4º bimestre são liberadas nas primeiras 4 semanas dele e o
+   resto do bimestre vira simulados e revisão.
+2. **Livro didático:** a escola não segue um livro; vale a ordem desta tabela.
+3. **Gráficos (9E1.2 e 9E2.1):** passaram para o 2º bimestre (antes de média, moda e mediana).
+4. **Calendário escolar 2027:** o professor ainda vai informar; até lá, 4 bimestres de cerca de 10 semanas.
