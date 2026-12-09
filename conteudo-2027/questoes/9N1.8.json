@@ -1,8 +1,240 @@
 [
   {
-    "id": "9N1.8_q001", "habilidade": "9N1.8", "tipo": "verdadeiro_falso",
-    "dificuldade": "facil", "contextualizada": false, "uso": "pratica", "ativa": true,
-    "fonte": { "tipo": "ia", "referencia": "exemplo do formato 2027 (parte 1b), aguarda revisão do professor" },
+    "id": "b06_q02",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D23)"
+    },
+    "enunciado": "Qual das frações abaixo é equivalente a <span class=\"frac\"><span>2</span><span>5</span></span>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>15</span></span>",
+      "<span class=\"frac\"><span>2</span><span>10</span></span>",
+      "<span class=\"frac\"><span>5</span><span>2</span></span>",
+      "<span class=\"frac\"><span>6</span><span>15</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Multiplicando numerador e denominador por 3: 2 × 3 = 6 e 5 × 3 = 15 (<span class=\"frac\"><span>6</span><span>15</span></span>).",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>6</span><span>15</span></span>. Para obter uma fração equivalente, multiplique cima e baixo pelo mesmo número: 2 × 3 = 6 e 5 × 3 = 15.",
+    "explicacao_alternativas": {
+      "A": "O 2 foi multiplicado por 2 e o 5 por 3. Os dois precisam ser multiplicados pelo mesmo número.",
+      "B": "Só o denominador foi multiplicado. O numerador também precisa: 2 × 2 = 4.",
+      "C": "Numerador e denominador foram trocados."
+    }
+  },
+  {
+    "id": "b06_q03",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D23)"
+    },
+    "enunciado": "Simplificando a fração <span class=\"frac\"><span>12</span><span>16</span></span> até torná-la irredutível, obtemos:",
+    "alternativas": [
+      "<span class=\"frac\"><span>6</span><span>8</span></span>",
+      "<span class=\"frac\"><span>4</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Dividindo numerador e denominador por 4: 12 ÷ 4 = 3 e 16 ÷ 4 = 4.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. <span class=\"frac\"><span>6</span><span>8</span></span> ainda pode ser dividida por 2; dividindo <span class=\"frac\"><span>12</span><span>16</span></span> diretamente por 4 chegamos à irredutível <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>6</span><span>8</span></span> ainda pode ser dividida por 2: <span class=\"frac\"><span>6</span><span>8</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>.",
+      "B": "Numerador e denominador foram trocados. O 12 fica em cima: 12 ÷ 4 = 3.",
+      "D": "Numerador e denominador precisam ser divididos pelo mesmo número: 12 ÷ 4 = 3 e 16 ÷ 4 = 4."
+    }
+  },
+  {
+    "id": "b06_q07",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D23)"
+    },
+    "enunciado": "Qual número deve substituir o X para que as frações <span class=\"frac\"><span>4</span><span>7</span></span> e X/35 sejam equivalentes?",
+    "alternativas": [
+      "32",
+      "28",
+      "5",
+      "20"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como 7 × 5 = 35, multiplicamos o numerador também por 5: 4 × 5 = 20.",
+    "explicacao_erro": "A resposta certa é 20. De 7 para 35 multiplicamos por 5; fazendo o mesmo em cima, 4 × 5 = 20.",
+    "explicacao_alternativas": {
+      "A": "Foi somado 28 ao 4, como de 7 para 35. Em frações equivalentes multiplica-se: 4 × 5 = 20.",
+      "B": "O 4 foi multiplicado por 7. O fator é 5 (7 × 5 = 35): 4 × 5 = 20.",
+      "C": "5 é o fator (35 ÷ 7). Falta multiplicar o 4 por ele."
+    }
+  },
+  {
+    "id": "b06_q08",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D22)"
+    },
+    "enunciado": "Uma caixa tem 20 bolas: 8 são azuis, 7 são vermelhas e o restante é verde. Qual fração irredutível representa as bolas verdes?",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>20</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>15</span><span>20</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Bolas verdes: 20 − 8 − 7 = 5. A fração <span class=\"frac\"><span>5</span><span>20</span></span> simplificada por 5 dá <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>4</span></span>. Há 5 bolas verdes em 20 (<span class=\"frac\"><span>5</span><span>20</span></span>), que simplificando por 5 resulta na fração irredutível <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>5</span><span>20</span></span> está certa, mas não é irredutível: divida cima e baixo por 5.",
+      "C": "<span class=\"frac\"><span>3</span><span>4</span></span> são as bolas que não são verdes (15 de 20).",
+      "D": "15 são as bolas azuis e vermelhas (8 + 7). As verdes são 5."
+    }
+  },
+  {
+    "id": "b06_q10",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D23)"
+    },
+    "enunciado": "Três amigos leram partes de um mesmo livro: Ana leu <span class=\"frac\"><span>1</span><span>2</span></span>, Bruno leu <span class=\"frac\"><span>2</span><span>3</span></span> e Carla leu <span class=\"frac\"><span>3</span><span>6</span></span>. Quais amigos leram exatamente a mesma quantidade?",
+    "alternativas": [
+      "Ana e Bruno",
+      "Bruno e Carla",
+      "Ana e Carla",
+      "Nenhum deles"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Simplificando <span class=\"frac\"><span>3</span><span>6</span></span> por 3 obtemos <span class=\"frac\"><span>1</span><span>2</span></span>, que é a mesma fração lida por Ana.",
+    "explicacao_erro": "A resposta certa é Ana e Carla. <span class=\"frac\"><span>3</span><span>6</span></span> simplificado por 3 é igual a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>2</span><span>3</span></span> é maior que <span class=\"frac\"><span>1</span><span>2</span></span>: 2 de 3 partes passa da metade.",
+      "B": "<span class=\"frac\"><span>3</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>, e <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>4</span><span>6</span></span>: são diferentes.",
+      "D": "<span class=\"frac\"><span>3</span><span>6</span></span> simplificada por 3 dá <span class=\"frac\"><span>1</span><span>2</span></span>, igual à de Ana."
+    }
+  },
+  {
+    "id": "b06_q13",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D23)"
+    },
+    "enunciado": "Quantas frações equivalentes a <span class=\"frac\"><span>1</span><span>3</span></span> têm denominador menor que 20?",
+    "alternativas": [
+      "6",
+      "18",
+      "7",
+      "19"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! São elas: <span class=\"frac\"><span>1</span><span>3</span></span>, <span class=\"frac\"><span>2</span><span>6</span></span>, <span class=\"frac\"><span>3</span><span>9</span></span>, <span class=\"frac\"><span>4</span><span>12</span></span>, <span class=\"frac\"><span>5</span><span>15</span></span> e <span class=\"frac\"><span>6</span><span>18</span></span> (6 frações).",
+    "explicacao_erro": "A resposta certa é 6. Multiplicando o denominador 3 por 1, 2, 3, 4, 5 e 6 obtemos denominadores 3, 6, 9, 12, 15 e 18 (todos menores que 20).",
+    "explicacao_alternativas": {
+      "B": "18 é o maior denominador (6/18). A pergunta pede quantas frações: 3, 6, 9, 12, 15 e 18 são 6.",
+      "C": "A 7ª seria <span class=\"frac\"><span>7</span><span>21</span></span>, com denominador 21, que não é menor que 20.",
+      "D": "19 é o limite. Contam só os múltiplos de 3 menores que 20: 3, 6, 9, 12, 15 e 18."
+    }
+  },
+  {
+    "id": "b06_q14",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D22)"
+    },
+    "enunciado": "Uma jarra com capacidade de 1 litro contém 600 mL de suco. Qual fração irredutível representa a parte VAZIA da jarra?",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>6</span><span>10</span></span>",
+      "<span class=\"frac\"><span>4</span><span>6</span></span>",
+      "<span class=\"frac\"><span>2</span><span>5</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 1 litro = 1.000 mL. A parte vazia é 1.000 − 600 = 400 mL. A fração <span class=\"frac\"><span>400</span><span>1000</span></span> simplificada por 200 é <span class=\"frac\"><span>2</span><span>5</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>2</span><span>5</span></span>. Como 1 L = 1.000 mL, faltam 400 mL para encher. Simplificando <span class=\"frac\"><span>400</span><span>1000</span></span> por 200, obtemos <span class=\"frac\"><span>2</span><span>5</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>3</span><span>5</span></span> é a parte cheia (600 mL). A pergunta pede a parte vazia.",
+      "B": "<span class=\"frac\"><span>6</span><span>10</span></span> é a parte cheia, e ainda não simplificada. A pergunta pede a parte vazia.",
+      "C": "Foi feito 400 sobre 600. O denominador é a jarra toda, 1.000 mL."
+    }
+  },
+  {
+    "id": "b06_q15",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D23)"
+    },
+    "enunciado": "A soma do numerador com o denominador de uma fração equivalente a <span class=\"frac\"><span>2</span><span>3</span></span> é igual a 35. Qual é essa fração?",
+    "alternativas": [
+      "<span class=\"frac\"><span>10</span><span>15</span></span>",
+      "<span class=\"frac\"><span>15</span><span>20</span></span>",
+      "<span class=\"frac\"><span>12</span><span>23</span></span>",
+      "<span class=\"frac\"><span>14</span><span>21</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Em <span class=\"frac\"><span>2</span><span>3</span></span>, 2 + 3 = 5. Como 35 ÷ 5 = 7, multiplicamos cima e baixo por 7: <span class=\"frac\"><span>14</span><span>21</span></span> (14 + 21 = 35).",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>14</span><span>21</span></span>. Verifique: 14 + 21 = 35, e dividindo ambos por 7 voltamos exatamente para <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>10</span><span>15</span></span> é equivalente, mas 10 + 15 = 25, e não 35.",
+      "B": "15 + 20 = 35, mas <span class=\"frac\"><span>15</span><span>20</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>, que não é equivalente a <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "C": "12 + 23 = 35, mas <span class=\"frac\"><span>12</span><span>23</span></span> não é equivalente a <span class=\"frac\"><span>2</span><span>3</span></span>."
+    }
+  },
+  {
+    "id": "9N1.8_q001",
+    "habilidade": "9N1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia",
+      "referencia": "exemplo do formato 2027 (parte 1b), aprovado pelo professor em 09/12/2026"
+    },
     "enunciado": "As frações <span class=\"frac\"><span>2</span><span>3</span></span> e <span class=\"frac\"><span>4</span><span>9</span></span> são equivalentes.",
     "correta": false,
     "explicacao_acerto": "Correto, é falso! O numerador foi multiplicado por 2 e o denominador por 3. Para ser equivalente, os dois são multiplicados pelo mesmo número: <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>4</span><span>6</span></span>.",

@@ -19,16 +19,15 @@ function lerJson(caminho, erros) {
   }
 }
 
-// Lê uma subpasta (questoes/ ou licoes/): um arquivo por habilidade, com o código no nome (9N1.5.json).
-function lerPorHabilidade(pasta, sub, erros, formato) {
+// Lê uma subpasta (questoes/ ou licoes/): um arquivo por habilidade, com o código no nome (9N1.5.json), sempre uma lista.
+function lerPorHabilidade(pasta, sub, erros) {
   const dir = join(pasta, sub);
   if (!existsSync(dir)) return [];
   return readdirSync(dir).filter((f) => f.endsWith('.json')).sort().flatMap((f) => {
     const dados = lerJson(join(dir, f), erros);
     if (dados === null) return [];
-    const itens = formato === 'lista' ? dados : [dados];
-    if (formato === 'lista' && !Array.isArray(dados)) { erros.push(`${sub}/${f}: precisa ser uma lista [ ... ] de questões`); return []; }
-    return itens.map((item) => ({ ...item, arquivo: `${sub}/${f}`, habilidadeDoArquivo: f.replace(/\.json$/, '') }));
+    if (!Array.isArray(dados)) { erros.push(`${sub}/${f}: precisa ser uma lista [ ... ]`); return []; }
+    return dados.map((item) => ({ ...item, arquivo: `${sub}/${f}`, habilidadeDoArquivo: f.replace(/\.json$/, '') }));
   });
 }
 
@@ -40,8 +39,8 @@ export function lerConteudo(pasta = PASTA) {
   return {
     indice: indice ?? { habilidades: [] },
     matriz,
-    questoes: lerPorHabilidade(pasta, 'questoes', erros, 'lista'),
-    licoes: lerPorHabilidade(pasta, 'licoes', erros, 'objeto'),
+    questoes: lerPorHabilidade(pasta, 'questoes', erros),
+    licoes: lerPorHabilidade(pasta, 'licoes', erros),
     erros,
   };
 }

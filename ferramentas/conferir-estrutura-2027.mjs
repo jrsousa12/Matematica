@@ -4,7 +4,7 @@
 // IDs e enunciados únicos, figuras válidas, lições em telas e, no conjunto, proporção de dificuldade, letras e V/F por habilidade.
 import { lerConteudo } from './conteudo/leitor.mjs';
 import { conferirQuestao } from './conteudo/regras-questao.mjs';
-import { conferirConjunto, conferirLicao } from './conteudo/regras-conjunto.mjs';
+import { conferirConjunto, conferirLicao, conferirLicoes } from './conteudo/regras-conjunto.mjs';
 import { validar as validarFigura } from '../app-matematica-9ano/js/figuras/figuras.js';
 
 const c = lerConteudo();
@@ -37,7 +37,8 @@ for (const q of c.questoes) {
   if (enunciados.has(chave)) falha(`${nome}: enunciado igual ao de ${enunciados.get(chave)}`);
   enunciados.set(chave, nome);
 }
-for (const l of c.licoes) conferirLicao(l, ctx).forEach((p) => falha(`lição ${l.arquivo}: ${p}`));
+for (const l of c.licoes) conferirLicao(l, ctx).forEach((p) => falha(`lição ${l.id ?? '?'} (${l.arquivo}): ${p}`));
+conferirLicoes(c.licoes).forEach(falha);
 conferirConjunto(c.questoes).forEach(aviso);
 
 const porTipo = {};

@@ -1,0 +1,1766 @@
+[
+  {
+    "id": "b01_q03",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Lucas tinha 85 figurinhas e ganhou mais 47 de seu primo. Com quantas figurinhas Lucas ficou?",
+    "alternativas": [
+      "122",
+      "132",
+      "1212",
+      "38"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 85 + 47 = 132 figurinhas.",
+    "explicacao_erro": "A resposta certa é 132. Como Lucas ganhou figurinhas, somamos 85 + 47 (5 + 7 = 12, vai 1 para as dezenas).",
+    "explicacao_alternativas": {
+      "A": "Faltou o \"vai um\": 5 + 7 = 12, então nas dezenas fica 1 + 8 + 4 = 13.",
+      "C": "Foram escritos 12 e 12 lado a lado. O 1 das unidades vai para as dezenas.",
+      "D": "Isso é 85 − 47. Quem ganha figurinhas fica com mais, então é adição."
+    }
+  },
+  {
+    "id": "b01_q04",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Em uma sala de cinema há 180 lugares. Em uma sessão, 125 lugares foram ocupados. Quantos lugares ficaram vazios?",
+    "alternativas": [
+      "65",
+      "45",
+      "55",
+      "305"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 180 − 125 = 55 lugares vazios.",
+    "explicacao_erro": "A resposta certa é 55. Na subtração 180 − 125, trocamos 1 dezena por 10 unidades: 10 − 5 = 5 e 7 − 2 = 5.",
+    "explicacao_alternativas": {
+      "A": "Depois de trocar 1 dezena por 10 unidades, o 8 vira 7. Então 7 − 2 = 5, e não 6.",
+      "B": "Erro nas dezenas: depois da troca, o certo é 7 − 2 = 5.",
+      "D": "Isso é 180 + 125. \"Ficaram vazios\" pede o que sobra, que é uma subtração."
+    }
+  },
+  {
+    "id": "b01_q07",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Mariana comprou um caderno por R$ 28 e uma mochila por R$ 115. Se ela pagou com uma nota de R$ 200, quanto recebeu de troco?",
+    "alternativas": [
+      "R$ 67",
+      "R$ 143",
+      "R$ 57",
+      "R$ 63"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O gasto foi 28 + 115 = 143, e o troco foi 200 − 143 = 57 reais.",
+    "explicacao_erro": "A resposta certa é R$ 57. Primeiro somamos os gastos (28 + 115 = 143) e depois subtraímos do valor pago (200 − 143 = 57).",
+    "explicacao_alternativas": {
+      "A": "Na conta 200 − 143, as trocas deixam a dezena com 9. Então 9 − 4 = 5, e não 6.",
+      "B": "Esse é o total gasto. O troco é o que sobra dos R$ 200.",
+      "D": "Nas unidades, o 0 − 3 virou 3 − 0. O certo é trocar 1 dezena por 10 unidades."
+    }
+  },
+  {
+    "id": "b01_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Na campanha de arrecadação de alimentos, o 9º A arrecadou 348 kg e o 9º B arrecadou 79 kg a mais que o 9º A. Quantos quilogramas o 9º B arrecadou?",
+    "alternativas": [
+      "427 kg",
+      "417 kg",
+      "269 kg",
+      "327 kg"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 348 + 79 = 427 kg arrecadados pelo 9º B.",
+    "explicacao_erro": "A resposta certa é 427 kg. '79 kg a mais' significa somar 348 + 79 = 427.",
+    "explicacao_alternativas": {
+      "B": "Faltou o 1 que veio das unidades (8 + 9 = 17). Nas dezenas fica 1 + 4 + 7 = 12.",
+      "C": "Isso é 348 − 79. \"A mais\" indica somar.",
+      "D": "Faltou levar o 1 das dezenas (12) para as centenas: 3 + 1 = 4."
+    }
+  },
+  {
+    "id": "b01_q10",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Um ônibus saiu do terminal com 32 passageiros. Na primeira parada, subiram 14 e desceram 9. Na segunda parada, subiram 7 e desceram 11. Com quantos passageiros o ônibus seguiu viagem?",
+    "alternativas": [
+      "37",
+      "19",
+      "33",
+      "23"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 32 + 14 − 9 = 37; depois 37 + 7 − 11 = 33 passageiros.",
+    "explicacao_erro": "A resposta certa é 33. Somamos quem sobe e subtraímos quem desce: 32 + 14 − 9 + 7 − 11 = 33.",
+    "explicacao_alternativas": {
+      "A": "Esse é o número depois da 1ª parada. Ainda faltou a 2ª.",
+      "B": "Os 7 que subiram foram subtraídos. Quem sobe entra no ônibus, então soma.",
+      "D": "Na 1ª parada, \"subiu\" e \"desceu\" foram trocados. Quem sobe soma (+14) e quem desce subtrai (−9)."
+    }
+  },
+  {
+    "id": "b01_q12",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Pedro nasceu em 2011 e sua mãe nasceu em 1984. Em que ano a mãe de Pedro completou 40 anos?",
+    "alternativas": [
+      "2024",
+      "2027",
+      "2051",
+      "2021"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Como a mãe nasceu em 1984, ela completou 40 anos em 1984 + 40 = 2024.",
+    "explicacao_erro": "A resposta certa é 2024. O ano de nascimento de Pedro (2011) é uma informação extra; basta somar 1984 + 40.",
+    "explicacao_alternativas": {
+      "B": "27 é a diferença de idade entre mãe e filho (2011 − 1984). A pergunta é outra.",
+      "C": "Isso é 2011 + 40, com o ano de nascimento de Pedro. A pergunta é sobre a mãe.",
+      "D": "Na conta 1984 + 40, as unidades não mudam (4 + 0 = 4), então o ano termina em 4."
+    }
+  },
+  {
+    "id": "b01_q13",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Uma loja tinha 1.250 camisetas no estoque. Na segunda-feira vendeu 380, na terça-feira vendeu 415 e na quarta-feira recebeu uma reposição de 300 camisetas. Quantas camisetas há no estoque agora?",
+    "alternativas": [
+      "2.345",
+      "455",
+      "155",
+      "755"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 1.250 − 380 − 415 = 455; somando a reposição de 300, temos 755 camisetas.",
+    "explicacao_erro": "A resposta certa é 755. Subtraia as vendas (1.250 − 380 − 415 = 455) e depois some a reposição (+ 300 = 755).",
+    "explicacao_alternativas": {
+      "A": "As vendas foram somadas, mas vender tira camisetas do estoque.",
+      "B": "Faltou somar a reposição de 300 camisetas que chegou na quarta.",
+      "C": "A reposição foi subtraída, mas ela acrescenta camisetas."
+    }
+  },
+  {
+    "id": "b01_q15",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Na tabela de pontos de uma gincana, a Equipe Azul tem 1.480 pontos e a Equipe Verde tem 1.195 pontos. Na última prova, a Equipe Verde ganhou 350 pontos e a Equipe Azul ganhou 90 pontos. Quem venceu e por qual diferença de pontos?",
+    "alternativas": [
+      "Equipe Verde, por 25 pontos",
+      "Equipe Azul, por 55 pontos",
+      "Equipe Verde, por 65 pontos",
+      "Equipe Azul, por 25 pontos"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Azul ficou com 1.480 + 90 = 1.570 e Verde com 1.195 + 350 = 1.545. Diferença: 1.570 − 1.545 = 25 pontos.",
+    "explicacao_erro": "A resposta certa é Equipe Azul, por 25 pontos. Azul: 1.480 + 90 = 1.570; Verde: 1.195 + 350 = 1.545. A diferença é 25.",
+    "explicacao_alternativas": {
+      "A": "A diferença está certa, mas o vencedor não. A Azul ficou com 1.570 e a Verde com 1.545.",
+      "B": "Confira a Verde: 1.195 + 350 = 1.545 (9 + 5 = 14, vai 1).",
+      "C": "A Verde ganhou mais pontos na última prova, mas não o bastante para passar a Azul."
+    }
+  },
+  {
+    "id": "b02_q03",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Uma caixa contém 24 garrafas de água. Quantas garrafas há em 6 caixas iguais a essa?",
+    "alternativas": [
+      "124",
+      "144",
+      "120",
+      "30"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 24 × 6 = 144 garrafas.",
+    "explicacao_erro": "A resposta certa é 144. Como cada caixa tem 24 garrafas, multiplicamos 24 × 6 = 144.",
+    "explicacao_alternativas": {
+      "A": "Faltou somar o 2 que subiu: 6 × 2 = 12, mais 2 dá 14.",
+      "C": "Faltou multiplicar o 4: 6 × 20 = 120, mais 6 × 4 = 24.",
+      "D": "Isso é 24 + 6. São 6 caixas de 24, então multiplica-se."
+    }
+  },
+  {
+    "id": "b02_q04",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Um professor quer dividir igualmente 96 lápis entre 8 grupos de alunos. Quantos lápis cada grupo receberá?",
+    "alternativas": [
+      "14",
+      "12",
+      "104",
+      "88"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 96 ÷ 8 = 12 lápis para cada grupo.",
+    "explicacao_erro": "A resposta certa é 12. Fazemos 96 ÷ 8: 9 ÷ 8 = 1 (sobra 1) e 16 ÷ 8 = 2.",
+    "explicacao_alternativas": {
+      "A": "8 × 14 = 112 passa de 96 lápis.",
+      "C": "Foi feito 96 + 8. Repartir em partes iguais é dividir: 96 ÷ 8 = 12.",
+      "D": "Isso é 96 − 8. Repartir em partes iguais é dividir."
+    }
+  },
+  {
+    "id": "b02_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Carla comprou uma bicicleta em 12 parcelas iguais de R$ 85. Qual foi o valor total pago pela bicicleta?",
+    "alternativas": [
+      "R$ 920",
+      "R$ 255",
+      "R$ 97",
+      "R$ 1.020"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 85 × 12 = 1.020 reais.",
+    "explicacao_erro": "A resposta certa é R$ 1.020. Multiplicamos 85 × 2 = 170 e somamos com 85 × 10 = 850, dando 1.020.",
+    "explicacao_alternativas": {
+      "A": "Na soma 850 + 170, faltou a centena do 170.",
+      "B": "A segunda linha vale 85 × 10 = 850 (desloque uma casa), e não 85.",
+      "C": "Isso é 85 + 12. São 12 parcelas de R$ 85, então multiplica-se."
+    }
+  },
+  {
+    "id": "b02_q09",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Um auditório tem 28 fileiras com 16 poltronas em cada fileira. Quantas pessoas sentadas esse auditório comporta no máximo?",
+    "alternativas": [
+      "448",
+      "348",
+      "44",
+      "196"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 28 × 16 = 448 poltronas.",
+    "explicacao_erro": "A resposta certa é 448. Multiplique o número de fileiras pelo de poltronas: 28 × 16 = 448.",
+    "explicacao_alternativas": {
+      "B": "Na soma 168 + 280, faltou levar o 1 das dezenas para as centenas.",
+      "C": "Isso é 28 + 16. São 28 fileiras de 16 poltronas, então multiplica-se.",
+      "D": "A segunda linha não foi deslocada: 28 × 10 = 280, e não 28."
+    }
+  },
+  {
+    "id": "b02_q11",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Uma fábrica produziu 1.260 bombons e vai embalá-los em caixas com 18 bombons cada. Quantas caixas completas serão montadas?",
+    "alternativas": [
+      "60",
+      "75",
+      "70",
+      "80"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 1.260 ÷ 18 = 70 caixas.",
+    "explicacao_erro": "A resposta certa é 70. Como 18 × 7 = 126, então 1.260 ÷ 18 = 70.",
+    "explicacao_alternativas": {
+      "A": "18 × 60 = 1.080, e sobram 180 bombons: dá para montar mais caixas.",
+      "B": "18 × 75 = 1.350 passa de 1.260 bombons.",
+      "D": "18 × 80 = 1.440 passa de 1.260 bombons."
+    }
+  },
+  {
+    "id": "b02_q12",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Para uma excursão, 154 estudantes precisam atravessar um rio em barcos que levam no máximo 12 estudantes por viagem. Qual é o número mínimo de viagens necessárias para atravessar todos?",
+    "alternativas": [
+      "12",
+      "13",
+      "14",
+      "10"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 154 ÷ 12 = 12 viagens com resto 10. Precisamos de mais 1 viagem para esses 10 alunos, totalizando 13.",
+    "explicacao_erro": "A resposta certa é 13. Em 12 viagens atravessam 144 alunos (12 × 12), mas sobram 10 alunos que exigem uma 13ª viagem.",
+    "explicacao_alternativas": {
+      "A": "Em 12 viagens atravessam 144 estudantes. Os 10 que sobram também precisam atravessar.",
+      "C": "13 viagens já levam até 156 estudantes, mais do que os 154.",
+      "D": "10 é o resto (154 − 144), o número de estudantes que sobram, e não o de viagens."
+    }
+  },
+  {
+    "id": "b02_q14",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Um comerciante comprou 15 caixas com 20 mangas em cada uma. No transporte, 18 mangas estragaram e o restante foi vendido a R$ 3 cada manga. Quanto ele arrecadou com a venda?",
+    "alternativas": [
+      "R$ 54",
+      "R$ 882",
+      "R$ 282",
+      "R$ 846"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Total de mangas: 15 × 20 = 300. Boas: 300 − 18 = 282. Venda: 282 × 3 = 846 reais.",
+    "explicacao_erro": "A resposta certa é R$ 846. Primeiro ache as mangas boas (15 × 20 − 18 = 282) e depois multiplique por R$ 3.",
+    "explicacao_alternativas": {
+      "A": "R$ 54 é o valor das 18 mangas estragadas (18 × 3). A pergunta pede o que foi arrecadado com as boas.",
+      "B": "As 18 mangas foram tiradas do dinheiro. Tire das mangas antes: (300 − 18) × 3.",
+      "C": "282 é o número de mangas boas. Falta multiplicar por R$ 3."
+    }
+  },
+  {
+    "id": "b03_q03",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "A conta bancária de João estava com saldo negativo de −R$ 40. Ele depositou R$ 100. Qual é o novo saldo?",
+    "alternativas": [
+      "R$ 60",
+      "−R$ 60",
+      "R$ 140",
+      "−R$ 140"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! (−40) + 100 = +60 reais.",
+    "explicacao_erro": "A resposta certa é R$ 60. O depósito de 100 quita a dívida de 40 e ainda sobram 60 reais positivos.",
+    "explicacao_alternativas": {
+      "B": "O depósito de 100 é maior que a dívida de 40, então o saldo fica positivo.",
+      "C": "O saldo de −40 é uma dívida. O depósito primeiro paga a dívida: (−40) + 100.",
+      "D": "Depositar aumenta o saldo: é (−40) + 100, e não −40 − 100."
+    }
+  },
+  {
+    "id": "b03_q05",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Um termômetro marcava 4 °C e a temperatura caiu 9 °C durante a noite. Qual passou a ser a temperatura?",
+    "alternativas": [
+      "−5 °C",
+      "5 °C",
+      "−13 °C",
+      "13 °C"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 4 − 9 = −5 °C.",
+    "explicacao_erro": "A resposta certa é −5 °C. Ao cair 9 graus a partir de 4 °C, a temperatura passa pelo zero e chega a −5 °C.",
+    "explicacao_alternativas": {
+      "B": "Caindo 9 graus a partir de 4 °C, a temperatura passa do zero e fica negativa.",
+      "C": "Foi feito −4 − 9, mas o termômetro começou em +4 °C.",
+      "D": "Foi somado 4 + 9, mas a temperatura caiu."
+    }
+  },
+  {
+    "id": "b03_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Um submarino estava na posição −120 m (120 m abaixo da superfície) e subiu 45 m. Qual é a sua nova posição?",
+    "alternativas": [
+      "−165 m",
+      "75 m",
+      "−75 m",
+      "165 m"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Subir é somar positivo: (−120) + 45 = −75 metros.",
+    "explicacao_erro": "A resposta certa é −75 m. Como o submarino subiu, aproximou-se da superfície: −120 + 45 = −75 m.",
+    "explicacao_alternativas": {
+      "A": "Subir aproxima da superfície: soma-se 45, e não se subtrai.",
+      "B": "Subindo 45 m a partir de −120 m, o submarino ainda está abaixo da superfície: a posição é negativa.",
+      "D": "Foi somado 120 + 45, como se o submarino estivesse acima da superfície."
+    }
+  },
+  {
+    "id": "b03_q09",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Em um campeonato de futebol, o time A tem saldo de gols igual a −4 e o time B tem saldo igual a +7. Qual é a diferença de gols entre o saldo do time B e o do time A?",
+    "alternativas": [
+      "3",
+      "−11",
+      "−3",
+      "11"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A diferença é (+7) − (−4) = 7 + 4 = 11 gols.",
+    "explicacao_erro": "A resposta certa é 11. Na reta numérica, de −4 até +7 existem 4 + 7 = 11 unidades de distância.",
+    "explicacao_alternativas": {
+      "A": "Foi feito 7 − 4, mas a diferença é 7 − (−4) = 7 + 4.",
+      "B": "A diferença B − A é 7 − (−4) = +11, positiva.",
+      "C": "Os sinais foram invertidos (−7 + 4). A diferença é 7 − (−4) = 7 + 4 = 11."
+    }
+  },
+  {
+    "id": "b03_q11",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Um elevador partiu do 2º subsolo (−2), subiu 7 andares e depois desceu 3 andares. Em qual andar ele parou?",
+    "alternativas": [
+      "8º andar",
+      "12º andar",
+      "2º subsolo",
+      "2º andar"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (−2) + 7 = +5 (5º andar); depois 5 − 3 = +2 (2º andar).",
+    "explicacao_erro": "A resposta certa é 2º andar. Fazemos −2 + 7 = 5, e depois 5 − 3 = 2.",
+    "explicacao_alternativas": {
+      "A": "Os 3 andares de descida foram somados. Descer é subtrair: 5 − 3 = 2.",
+      "B": "Tudo foi somado como se o elevador só subisse e partisse do 2º andar. Ele partiu de −2 e desceu 3.",
+      "C": "O sinal está errado: −2 + 7 = 5, já acima do térreo, e 5 − 3 = 2, positivo."
+    }
+  },
+  {
+    "id": "b03_q12",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Em uma cidade fria, a temperatura mínima foi de −6 °C e a máxima foi de +9 °C. Qual foi a amplitude térmica (diferença entre a máxima e a mínima) nesse dia?",
+    "alternativas": [
+      "15 °C",
+      "3 °C",
+      "−15 °C",
+      "−3 °C"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Máxima menos mínima: 9 − (−6) = 9 + 6 = 15 °C.",
+    "explicacao_erro": "A resposta certa é 15 °C. Para ir de −6 °C até +9 °C, a temperatura subiu 6 graus até o zero e mais 9 graus acima dele (6 + 9 = 15 °C).",
+    "explicacao_alternativas": {
+      "B": "Foi feito 9 − 6, mas a mínima é −6: 9 − (−6) = 15.",
+      "C": "A amplitude é a máxima menos a mínima, e dá um valor positivo.",
+      "D": "Foi feito 6 − 9, com a mínima sem sinal menos a máxima. O certo é 9 − (−6) = 15."
+    }
+  },
+  {
+    "id": "b03_q14",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Ana tinha R$ 150 na conta. Pagou uma conta de R$ 210, recebeu um Pix de R$ 95 e depois pagou outra conta de R$ 60. Qual ficou o saldo final de Ana?",
+    "alternativas": [
+      "R$ 25",
+      "−R$ 215",
+      "−R$ 25",
+      "R$ 35"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Entradas: 150 + 95 = 245. Saídas: 210 + 60 = 270. Saldo: 245 − 270 = −25 reais.",
+    "explicacao_erro": "A resposta certa é −R$ 25. Some tudo que entrou (150 + 95 = 245) e subtraia tudo que saiu (210 + 60 = 270): 245 − 270 = −25.",
+    "explicacao_alternativas": {
+      "A": "Saiu mais dinheiro do que entrou (270 contra 245), então o saldo é negativo.",
+      "B": "O Pix foi tirado da conta, mas Pix recebido é entrada de dinheiro.",
+      "D": "R$ 35 é o saldo antes de pagar a última conta. Falta tirar os R$ 60: 35 − 60 = −25."
+    }
+  },
+  {
+    "id": "b04_q03",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Um mergulhador está na posição −32 m (32 m abaixo do nível do mar). Ele chegou até ali descendo em 4 etapas iguais. Qual foi a variação de posição em cada etapa, em metros?",
+    "alternativas": [
+      "−8",
+      "8",
+      "128",
+      "−4"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 32 ÷ 4 = 8; como os sinais são diferentes, cada etapa vale −8 metros.",
+    "explicacao_erro": "A resposta certa é −8. Descer é variação negativa, e dividir um número negativo por um positivo dá resultado negativo: −8.",
+    "explicacao_alternativas": {
+      "B": "Descer é variação negativa: (−32) ÷ 4 = −8.",
+      "C": "Foi feito 32 × 4. A descida foi repartida em 4 etapas, então divide-se: (−32) ÷ 4.",
+      "D": "4 é o número de etapas. Falta dividir: (−32) ÷ 4."
+    }
+  },
+  {
+    "id": "b04_q04",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Em um jogo de perguntas, cada resposta errada vale −5 pontos. Se Rafael errou 6 perguntas, quantos pontos ele fez nesses erros?",
+    "alternativas": [
+      "30",
+      "−11",
+      "−1",
+      "−30"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 6 × (−5) = −30 pontos.",
+    "explicacao_erro": "A resposta certa é −30. Multiplicamos 6 erros por −5 pontos cada: 6 × (−5) = −30.",
+    "explicacao_alternativas": {
+      "A": "Cada erro tira pontos: 6 × (−5) é negativo.",
+      "B": "Foi feito −5 − 6. São 6 erros de −5 pontos, então multiplica-se.",
+      "C": "Foi feito 6 + (−5). São 6 erros de −5 pontos, então multiplica-se."
+    }
+  },
+  {
+    "id": "b04_q07",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Uma dívida de −R$ 360 será dividida igualmente entre 4 irmãos. Qual valor representará a parte de cada irmão?",
+    "alternativas": [
+      "R$ 90",
+      "−R$ 90",
+      "−R$ 356",
+      "−R$ 80"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! (−360) ÷ 4 = −90 reais para cada irmão.",
+    "explicacao_erro": "A resposta certa é −R$ 90. Como é uma dívida dividida por 4, fazemos (−360) ÷ 4 = −90.",
+    "explicacao_alternativas": {
+      "A": "É uma dívida: (−360) ÷ 4 dá resultado negativo.",
+      "C": "Foi feito −360 + 4. A dívida é dividida entre os irmãos.",
+      "D": "4 × 80 = 320, e não 360. Confira: 360 ÷ 4 = 90."
+    }
+  },
+  {
+    "id": "b04_q09",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Um freezer baixa a temperatura interna em 3 °C a cada hora. Se ele parte de 0 °C, qual será a temperatura após 8 horas?",
+    "alternativas": [
+      "24 °C",
+      "−11 °C",
+      "−24 °C",
+      "−5 °C"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 8 × (−3) = −24 °C.",
+    "explicacao_erro": "A resposta certa é −24 °C. Como a temperatura cai 3 °C por hora (−3), em 8 horas temos 8 × (−3) = −24 °C.",
+    "explicacao_alternativas": {
+      "A": "A temperatura cai, então o resultado fica abaixo de zero.",
+      "B": "Foi feito −3 − 8. São 8 quedas de 3 °C: 8 × (−3).",
+      "D": "Foi feito 8 + (−3). São 8 quedas de 3 °C: 8 × (−3)."
+    }
+  },
+  {
+    "id": "b04_q11",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Durante 5 dias seguidos, o saldo bancário de Carlos variou −R$ 25 por dia. Qual foi a variação total no período?",
+    "alternativas": [
+      "R$ 125",
+      "−R$ 125",
+      "−R$ 30",
+      "−R$ 100"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 5 × (−25) = −125 reais.",
+    "explicacao_erro": "A resposta certa é −R$ 125. Multiplicamos 5 dias por −25 reais: 5 × (−25) = −125.",
+    "explicacao_alternativas": {
+      "A": "O saldo diminuiu todo dia, então a variação é negativa.",
+      "C": "Foi feito −25 − 5. São 5 dias de −25: 5 × (−25).",
+      "D": "Isso dá 4 dias. São 5: 5 × (−25) = −125."
+    }
+  },
+  {
+    "id": "b04_q13",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Em uma prova de 20 questões, cada acerto vale +5 pontos e cada erro vale −2 pontos. Se Beatriz acertou 14 questões e errou as outras 6, qual foi sua pontuação final?",
+    "alternativas": [
+      "82 pontos",
+      "70 pontos",
+      "64 pontos",
+      "58 pontos"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Acertos: 14 × 5 = 70. Erros: 6 × (−2) = −12. Total: 70 − 12 = 58 pontos.",
+    "explicacao_erro": "A resposta certa é 58 pontos. Calcule 14 × 5 = 70 e some com os pontos dos erros: 6 × (−2) = −12. Assim, 70 − 12 = 58.",
+    "explicacao_alternativas": {
+      "A": "Os 12 pontos dos erros foram somados. Cada erro vale −2, então eles tiram 12 pontos.",
+      "B": "Faltou descontar os erros: 6 × (−2) = −12.",
+      "C": "Foi descontado 1 ponto por erro. Cada erro vale −2: 6 × (−2) = −12."
+    }
+  },
+  {
+    "id": "b04_q15",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "A temperatura em uma montanha caiu de +6 °C para −14 °C em um intervalo de 5 horas. Em média, quantos graus a temperatura variou por hora?",
+    "alternativas": [
+      "4 °C",
+      "−8 °C",
+      "−4 °C",
+      "−20 °C"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Variação total: (−14) − 6 = −20 °C. Dividindo por 5 horas: (−20) ÷ 5 = −4 °C por hora.",
+    "explicacao_erro": "A resposta certa é −4 °C. De +6 °C para −14 °C houve uma queda de 20 °C (−20). Dividindo por 5 horas, temos −4 °C/h.",
+    "explicacao_alternativas": {
+      "A": "A temperatura caiu, então a variação é negativa.",
+      "B": "Foi feito −14 + 6 e faltou dividir por 5. A variação é −14 − 6 = −20, e −20 ÷ 5 = −4.",
+      "D": "−20 °C é a variação total. Falta dividir pelas 5 horas."
+    }
+  },
+  {
+    "id": "b05_q02",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "Em um cinema, 4 adultos e 3 crianças pagaram ingressos de mesmo preço, R$ 5 cada. Quantos reais foram pagos ao todo?",
+    "alternativas": [
+      "19",
+      "23",
+      "35",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Todos pagaram o mesmo valor. Primeiro contamos as pessoas: 4 + 3 = 7, e 7 × 5 = 35 reais.",
+    "explicacao_erro": "A resposta certa é 35. Os 5 reais valem para cada pessoa, então primeiro somamos as pessoas (4 + 3 = 7) e depois multiplicamos por 5.",
+    "explicacao_alternativas": {
+      "A": "Só as crianças pagaram R$ 5 nessa conta. Cada pessoa paga R$ 5: (4 + 3) × 5.",
+      "B": "Só os adultos pagaram R$ 5 nessa conta. Cada pessoa paga R$ 5: (4 + 3) × 5.",
+      "D": "Foi somado 4 + 3 + 5. O preço vale para cada uma das 7 pessoas: 7 × 5."
+    }
+  },
+  {
+    "id": "b05_q04",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "Lúcia tinha R$ 50 e comprou 3 cadernos de R$ 12 cada. Qual expressão representa o troco que Lúcia recebeu e qual é seu valor?",
+    "alternativas": [
+      "(50 − 3) × 12 = R$ 564",
+      "50 − 3 × 12 = R$ 35",
+      "50 + 3 × 12 = R$ 86",
+      "50 − 3 × 12 = R$ 14"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3 × 12 = 36 reais gastos; 50 − 36 = 14 reais de troco.",
+    "explicacao_erro": "A resposta certa é 50 − 3 × 12 = R$ 14. Primeiro calculamos o gasto (3 × 12 = 36) e subtraímos de 50.",
+    "explicacao_alternativas": {
+      "A": "Os parênteses mudam a conta para 47 × 12. O certo é tirar o gasto: 50 − 3 × 12.",
+      "B": "A expressão está certa, mas o valor não: 3 × 12 = 36 e 50 − 36 = 14.",
+      "C": "Comprar gasta dinheiro: o gasto é subtraído de 50, e não somado."
+    }
+  },
+  {
+    "id": "b05_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "Um estacionamento cobra R$ 8 pela primeira hora e R$ 3 por cada hora adicional. Quanto pagará um motorista que deixar o carro por 5 horas?",
+    "alternativas": [
+      "R$ 20",
+      "R$ 55",
+      "R$ 23",
+      "R$ 40"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 1ª hora (R$ 8) + 4 horas adicionais (4 × 3 = R$ 12) = 8 + 4 × 3 = 20 reais.",
+    "explicacao_erro": "A resposta certa é R$ 20. Das 5 horas, 1 custa R$ 8 e as outras 4 custam R$ 3 cada: 8 + 4 × 3 = 20.",
+    "explicacao_alternativas": {
+      "B": "Foi feito (8 + 3) × 5. A 1ª hora custa R$ 8 e só as outras 4 custam R$ 3.",
+      "C": "A 1ª hora foi cobrada duas vezes. As horas adicionais são 4: 8 + 4 × 3.",
+      "D": "Todas as horas foram cobradas a R$ 8. Só a 1ª custa R$ 8; as outras 4 custam R$ 3."
+    }
+  },
+  {
+    "id": "b05_q10",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "Duas caixas têm 15 bombons cada e outras três caixas têm 10 bombons cada. Se 12 bombons foram comidos, quantos restaram?",
+    "alternativas": [
+      "60",
+      "72",
+      "48",
+      "13"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2 × 15 + 3 × 10 − 12 = 30 + 30 − 12 = 48 bombons.",
+    "explicacao_erro": "A resposta certa é 48. Total inicial: 2 × 15 + 3 × 10 = 60. Tirando 12, restam 48.",
+    "explicacao_alternativas": {
+      "A": "60 é o total de bombons. Faltou tirar os 12 que foram comidos.",
+      "B": "Os 12 bombons comidos foram somados. Comer tira bombons: 60 − 12.",
+      "D": "Foi contada só uma caixa de cada tipo. São 2 caixas de 15 e 3 de 10."
+    }
+  },
+  {
+    "id": "b05_q11",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "Em uma loja, um celular de R$ 900 teve um desconto de R$ 120 e o restante foi dividido em 6 parcelas iguais. Qual expressão calcula o valor de cada parcela?",
+    "alternativas": [
+      "900 − 120 ÷ 6 = R$ 880",
+      "900 ÷ 6 − 120 = R$ 30",
+      "(900 + 120) ÷ 6 = R$ 170",
+      "(900 − 120) ÷ 6 = R$ 130"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Os parênteses garantem que o desconto seja feito antes da divisão: 780 ÷ 6 = 130 reais.",
+    "explicacao_erro": "A resposta certa é (900 − 120) ÷ 6 = R$ 130. Como o desconto vem antes do parcelamento, precisamos dos parênteses.",
+    "explicacao_alternativas": {
+      "A": "Sem parênteses, só o desconto é dividido por 6. O desconto vem antes: (900 − 120) ÷ 6.",
+      "B": "O preço foi parcelado antes do desconto. Primeiro tira-se o desconto: (900 − 120) ÷ 6.",
+      "C": "O desconto foi somado. Desconto diminui o preço: 900 − 120."
+    }
+  },
+  {
+    "id": "b05_q13",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "Para uma festa, 4 amigos dividiram igualmente uma conta de R$ 180 e cada um ainda deu R$ 5 de gorjeta ao garçom. Quanto cada amigo gastou no total?",
+    "alternativas": [
+      "R$ 50,00",
+      "R$ 46,25",
+      "R$ 40,00",
+      "R$ 65,00"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 180 ÷ 4 + 5 = 45 + 5 = 50 reais por pessoa.",
+    "explicacao_erro": "A resposta certa é R$ 50. Primeiro divide a conta por 4 (180 ÷ 4 = 45) e depois soma os R$ 5 individuais de gorjeta (50).",
+    "explicacao_alternativas": {
+      "B": "A gorjeta também foi dividida por 4. Cada amigo deu R$ 5 inteiros: 45 + 5.",
+      "C": "A gorjeta foi subtraída. Ela é um gasto a mais: 45 + 5.",
+      "D": "Cada amigo recebeu a gorjeta de todos (4 × 5 = 20). Cada um deu só R$ 5."
+    }
+  },
+  {
+    "id": "b05_q15",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D20)"
+    },
+    "enunciado": "Um atleta ganha +10 pontos por vitória, −4 pontos por derrota e +2 pontos por empate. Após 6 vitórias, 5 derrotas e 3 empates, qual expressão fornece sua pontuação total?",
+    "alternativas": [
+      "6 × 10 − 5 × (−4) + 3 × 2 = 86",
+      "(6 + 5 + 3) × (10 − 4 + 2) = 112",
+      "6 × 10 + 5 × (−4) − 3 × 2 = 34",
+      "6 × 10 + 5 × (−4) + 3 × 2 = 46"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 60 + (−20) + 6 = 46 pontos.",
+    "explicacao_erro": "A resposta certa é 6 × 10 + 5 × (−4) + 3 × 2 = 46. Somamos cada resultado: 60 − 20 + 6 = 46.",
+    "explicacao_alternativas": {
+      "A": "Erro de sinal: − 5 × (−4) vira +20. As derrotas tiram pontos: + 5 × (−4).",
+      "B": "Todos os jogos e todos os pontos foram juntados. Cada resultado tem a sua pontuação.",
+      "C": "Os empates valem +2, então somam: + 3 × 2."
+    }
+  },
+  {
+    "id": "b07_q01",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Maria bebeu <span class=\"frac\"><span>2</span><span>7</span></span> de uma garrafa de suco pela manhã e <span class=\"frac\"><span>3</span><span>7</span></span> da mesma garrafa à tarde. Que fração da garrafa ela bebeu ao todo?",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>14</span></span>",
+      "<span class=\"frac\"><span>6</span><span>7</span></span>",
+      "<span class=\"frac\"><span>5</span><span>7</span></span>",
+      "<span class=\"frac\"><span>6</span><span>49</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! As duas partes são de sétimos: repetimos o 7 e somamos 2 + 3 = 5, resultando em <span class=\"frac\"><span>5</span><span>7</span></span> da garrafa.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>7</span></span>. Quando os denominadores são iguais, não somamos os números de baixo: mantemos o 7.",
+    "explicacao_alternativas": {
+      "A": "Os denominadores foram somados. Com denominadores iguais, o 7 se mantém.",
+      "B": "Os numeradores foram multiplicados (2 × 3). Na adição, eles são somados.",
+      "D": "Foi feita uma multiplicação. A pergunta pede a soma <span class=\"frac\"><span>2</span><span>7</span></span> + <span class=\"frac\"><span>3</span><span>7</span></span>."
+    }
+  },
+  {
+    "id": "b07_q03",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Para fazer um bolo, Júlia usou <span class=\"frac\"><span>2</span><span>5</span></span> de um pacote de farinha de manhã e mais <span class=\"frac\"><span>1</span><span>5</span></span> à tarde. Que fração do pacote de farinha ela usou ao todo?",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>10</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>2</span><span>5</span></span>",
+      "<span class=\"frac\"><span>1</span><span>5</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>5</span></span> + <span class=\"frac\"><span>1</span><span>5</span></span> = <span class=\"frac\"><span>3</span><span>5</span></span> do pacote.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>5</span></span>. Somamos apenas os numeradores (2 + 1 = 3) e mantemos o denominador 5.",
+    "explicacao_alternativas": {
+      "A": "Os denominadores foram somados. Com denominadores iguais, o 5 se mantém.",
+      "C": "<span class=\"frac\"><span>2</span><span>5</span></span> é só a farinha da manhã. Falta somar a da tarde.",
+      "D": "<span class=\"frac\"><span>1</span><span>5</span></span> é só a farinha da tarde. A pergunta pede o total."
+    }
+  },
+  {
+    "id": "b07_q05",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Um tanque estava com <span class=\"frac\"><span>5</span><span>6</span></span> de sua capacidade de água. Foram gastos <span class=\"frac\"><span>2</span><span>6</span></span> dessa capacidade para regar o jardim. Que fração da capacidade restou no tanque?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>3</span><span>12</span></span>",
+      "<span class=\"frac\"><span>7</span><span>6</span></span>",
+      "<span class=\"frac\"><span>2</span><span>6</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>5</span><span>6</span></span> − <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>3</span><span>6</span></span>, que simplificado por 3 equivale a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>2</span></span>. Subtraindo <span class=\"frac\"><span>5</span><span>6</span></span> − <span class=\"frac\"><span>2</span><span>6</span></span> temos <span class=\"frac\"><span>3</span><span>6</span></span>, e dividindo cima e baixo por 3 chegamos a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_alternativas": {
+      "B": "Os denominadores foram somados. Com denominadores iguais, o 6 se mantém.",
+      "C": "Foi feita a soma. Água gasta sai do tanque, então se subtrai.",
+      "D": "<span class=\"frac\"><span>2</span><span>6</span></span> é o que foi gasto. A pergunta pede o que restou."
+    }
+  },
+  {
+    "id": "b07_q06",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Em uma receita, Paulo usou <span class=\"frac\"><span>1</span><span>2</span></span> de xícara de leite e <span class=\"frac\"><span>1</span><span>4</span></span> de xícara de água. Que fração de xícara de líquido ele usou ao todo?",
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>6</span></span>",
+      "<span class=\"frac\"><span>1</span><span>8</span></span>",
+      "<span class=\"frac\"><span>2</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como <span class=\"frac\"><span>1</span><span>2</span></span> = <span class=\"frac\"><span>2</span><span>4</span></span>, fazemos <span class=\"frac\"><span>2</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span> de xícara.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. Não some 1 + 1 e 2 + 4! Troque <span class=\"frac\"><span>1</span><span>2</span></span> pela equivalente <span class=\"frac\"><span>2</span><span>4</span></span> e some <span class=\"frac\"><span>2</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foram somados cima com cima e baixo com baixo. Troque <span class=\"frac\"><span>1</span><span>2</span></span> por <span class=\"frac\"><span>2</span><span>4</span></span> antes.",
+      "B": "Foi feita a multiplicação <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>1</span><span>4</span></span>. A pergunta pede a soma.",
+      "C": "<span class=\"frac\"><span>2</span><span>4</span></span> é só o leite convertido. Falta somar a água, <span class=\"frac\"><span>1</span><span>4</span></span>."
+    }
+  },
+  {
+    "id": "b07_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Em uma viagem, Marcos dirigiu <span class=\"frac\"><span>2</span><span>5</span></span> do percurso pela manhã e <span class=\"frac\"><span>3</span><span>10</span></span> à tarde. Que fração do percurso ele já percorreu?",
+    "alternativas": [
+      "<span class=\"frac\"><span>7</span><span>10</span></span>",
+      "<span class=\"frac\"><span>5</span><span>15</span></span>",
+      "<span class=\"frac\"><span>4</span><span>10</span></span>",
+      "<span class=\"frac\"><span>5</span><span>10</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Transformando <span class=\"frac\"><span>2</span><span>5</span></span> em décimos (<span class=\"frac\"><span>4</span><span>10</span></span>), somamos <span class=\"frac\"><span>4</span><span>10</span></span> + <span class=\"frac\"><span>3</span><span>10</span></span> = <span class=\"frac\"><span>7</span><span>10</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>7</span><span>10</span></span>. Igualamos os denominadores: <span class=\"frac\"><span>2</span><span>5</span></span> = <span class=\"frac\"><span>4</span><span>10</span></span>, e <span class=\"frac\"><span>4</span><span>10</span></span> + <span class=\"frac\"><span>3</span><span>10</span></span> = <span class=\"frac\"><span>7</span><span>10</span></span>.",
+    "explicacao_alternativas": {
+      "B": "Foram somados cima com cima e baixo com baixo. Converta <span class=\"frac\"><span>2</span><span>5</span></span> em <span class=\"frac\"><span>4</span><span>10</span></span> antes.",
+      "C": "<span class=\"frac\"><span>4</span><span>10</span></span> é só a parte da manhã. Falta somar a da tarde, <span class=\"frac\"><span>3</span><span>10</span></span>.",
+      "D": "<span class=\"frac\"><span>2</span><span>5</span></span> não vale <span class=\"frac\"><span>2</span><span>10</span></span>. Convertendo, <span class=\"frac\"><span>2</span><span>5</span></span> = <span class=\"frac\"><span>4</span><span>10</span></span>."
+    }
+  },
+  {
+    "id": "b07_q10",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Uma jarra tem <span class=\"frac\"><span>3</span><span>4</span></span> de litro de suco. Se Bebeto beber <span class=\"frac\"><span>1</span><span>3</span></span> de litro, quanto suco restará na jarra?",
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>1</span></span> de litro",
+      "<span class=\"frac\"><span>5</span><span>12</span></span> de litro",
+      "<span class=\"frac\"><span>2</span><span>12</span></span> de litro",
+      "<span class=\"frac\"><span>13</span><span>12</span></span> de litro"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Com denominador 12: <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span> e <span class=\"frac\"><span>1</span><span>3</span></span> = <span class=\"frac\"><span>4</span><span>12</span></span>. Subtraindo: <span class=\"frac\"><span>9</span><span>12</span></span> − <span class=\"frac\"><span>4</span><span>12</span></span> = <span class=\"frac\"><span>5</span><span>12</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>12</span></span> de litro. Converta para denominador 12: <span class=\"frac\"><span>9</span><span>12</span></span> − <span class=\"frac\"><span>4</span><span>12</span></span> = <span class=\"frac\"><span>5</span><span>12</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foram subtraídos cima com cima e baixo com baixo. Converta para denominador 12.",
+      "C": "Só o denominador foi trocado. Os numeradores também mudam: <span class=\"frac\"><span>9</span><span>12</span></span> e <span class=\"frac\"><span>4</span><span>12</span></span>.",
+      "D": "Foi feita a soma. Bebeto bebeu suco, então se subtrai."
+    }
+  },
+  {
+    "id": "b07_q11",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Para pintar um muro, João pintou <span class=\"frac\"><span>1</span><span>4</span></span> no sábado e <span class=\"frac\"><span>2</span><span>3</span></span> no domingo. Que fração do muro ainda falta pintar?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>12</span></span>",
+      "<span class=\"frac\"><span>11</span><span>12</span></span>",
+      "<span class=\"frac\"><span>3</span><span>7</span></span>",
+      "<span class=\"frac\"><span>4</span><span>7</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Ele já pintou <span class=\"frac\"><span>1</span><span>4</span></span> + <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>3</span><span>12</span></span> + <span class=\"frac\"><span>8</span><span>12</span></span> = <span class=\"frac\"><span>11</span><span>12</span></span>. Portanto, falta <span class=\"frac\"><span>12</span><span>12</span></span> − <span class=\"frac\"><span>11</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>12</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>12</span></span>. Somando o que já foi pintado temos <span class=\"frac\"><span>3</span><span>12</span></span> + <span class=\"frac\"><span>8</span><span>12</span></span> = <span class=\"frac\"><span>11</span><span>12</span></span>; para completar o muro (<span class=\"frac\"><span>12</span><span>12</span></span>), falta <span class=\"frac\"><span>1</span><span>12</span></span>.",
+    "explicacao_alternativas": {
+      "B": "<span class=\"frac\"><span>11</span><span>12</span></span> é o que já foi pintado. A pergunta pede o que falta.",
+      "C": "Foram somados cima com cima e baixo com baixo, e falta tirar do muro inteiro.",
+      "D": "Foram somados cima com cima e baixo com baixo (<span class=\"frac\"><span>3</span><span>7</span></span>) antes de tirar do inteiro."
+    }
+  },
+  {
+    "id": "b07_q12",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Carla dividiu seu dia da seguinte forma: <span class=\"frac\"><span>1</span><span>3</span></span> dormindo, <span class=\"frac\"><span>1</span><span>4</span></span> na escola e <span class=\"frac\"><span>1</span><span>6</span></span> fazendo tarefas e esportes. Que fração do dia sobrou livre para Carla?",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>13</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>5</span><span>12</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Com denominador 12: <span class=\"frac\"><span>4</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> + <span class=\"frac\"><span>2</span><span>12</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span>. Sobrou <span class=\"frac\"><span>12</span><span>12</span></span> − <span class=\"frac\"><span>9</span><span>12</span></span> = <span class=\"frac\"><span>3</span><span>12</span></span>, que simplificado por 3 é <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>4</span></span>. Somando as atividades: <span class=\"frac\"><span>4</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> + <span class=\"frac\"><span>2</span><span>12</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span>. O tempo livre é <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>3</span><span>4</span></span> é o tempo ocupado. A pergunta pede o tempo livre.",
+      "B": "Foram somados cima com cima e baixo com baixo. Use denominador 12.",
+      "D": "Faltou contar as tarefas e esportes (<span class=\"frac\"><span>1</span><span>6</span></span>)."
+    }
+  },
+  {
+    "id": "b07_q14",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Uma receita pede <span class=\"frac\"><span>3</span><span>4</span></span> de xícara de açúcar, mas Maria só tem <span class=\"frac\"><span>2</span><span>5</span></span> de xícara em casa. Quanto de açúcar falta para Maria completar a receita?",
+    "alternativas": [
+      "<span class=\"frac\"><span>7</span><span>20</span></span> de xícara",
+      "<span class=\"frac\"><span>1</span><span>1</span></span> de xícara",
+      "<span class=\"frac\"><span>1</span><span>20</span></span> de xícara",
+      "<span class=\"frac\"><span>23</span><span>20</span></span> de xícara"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3</span><span>4</span></span> − <span class=\"frac\"><span>2</span><span>5</span></span> = <span class=\"frac\"><span>15</span><span>20</span></span> − <span class=\"frac\"><span>8</span><span>20</span></span> = <span class=\"frac\"><span>7</span><span>20</span></span> de xícara.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>7</span><span>20</span></span> de xícara. Igualando o denominador para 20: <span class=\"frac\"><span>15</span><span>20</span></span> − <span class=\"frac\"><span>8</span><span>20</span></span> = <span class=\"frac\"><span>7</span><span>20</span></span>.",
+    "explicacao_alternativas": {
+      "B": "Foram subtraídos cima com cima e baixo com baixo. Use denominador 20.",
+      "C": "Só o denominador foi trocado. Os numeradores também mudam: <span class=\"frac\"><span>15</span><span>20</span></span> e <span class=\"frac\"><span>8</span><span>20</span></span>.",
+      "D": "Foi feita a soma. Para saber quanto falta, subtrai-se."
+    }
+  },
+  {
+    "id": "b08_q02",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Quanto é <span class=\"frac\"><span>1</span><span>4</span></span> de 20 reais?",
+    "alternativas": [
+      "R$ 15",
+      "R$ 5",
+      "R$ 16",
+      "R$ 80"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Dividimos 20 por 4 e multiplicamos por 1: 20 ÷ 4 = 5 reais.",
+    "explicacao_erro": "A resposta certa é R$ 5. Calcular <span class=\"frac\"><span>1</span><span>4</span></span> de 20 é o mesmo que dividir 20 em 4 partes iguais (20 ÷ 4 = 5).",
+    "explicacao_alternativas": {
+      "A": "R$ 15 são os outros <span class=\"frac\"><span>3</span><span>4</span></span>. <span class=\"frac\"><span>1</span><span>4</span></span> de 20 é 20 ÷ 4.",
+      "C": "Foi feito 20 − 4. <span class=\"frac\"><span>1</span><span>4</span></span> de 20 é dividir 20 em 4 partes.",
+      "D": "Foi feito 20 × 4. <span class=\"frac\"><span>1</span><span>4</span></span> de 20 é 20 ÷ 4."
+    }
+  },
+  {
+    "id": "b08_q03",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Cada pedaço de fita mede <span class=\"frac\"><span>2</span><span>7</span></span> de metro. Quantos metros de fita há em 3 pedaços iguais a esse?",
+    "alternativas": [
+      "<span class=\"frac\"><span>6</span><span>21</span></span>",
+      "<span class=\"frac\"><span>5</span><span>7</span></span>",
+      "<span class=\"frac\"><span>2</span><span>21</span></span>",
+      "<span class=\"frac\"><span>6</span><span>7</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Multiplicamos o inteiro apenas pelo numerador: 3 × <span class=\"frac\"><span>2</span><span>7</span></span> = <span class=\"frac\"><span>6</span><span>7</span></span> de metro.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>6</span><span>7</span></span>. Como 3 = <span class=\"frac\"><span>3</span><span>1</span></span>, multiplicamos 3 × 2 = 6 e mantemos o denominador 7.",
+    "explicacao_alternativas": {
+      "A": "O denominador também foi multiplicado. Como 3 = <span class=\"frac\"><span>3</span><span>1</span></span>, só o numerador muda.",
+      "B": "Foi somado 2 + 3. São 3 pedaços de <span class=\"frac\"><span>2</span><span>7</span></span>: 3 × 2 = 6.",
+      "C": "Foi feita uma divisão. São 3 pedaços, então se multiplica."
+    }
+  },
+  {
+    "id": "b08_q04",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Em uma caixa com 30 bombons, <span class=\"frac\"><span>2</span><span>5</span></span> são de morango. Quantos bombons são de morango?",
+    "alternativas": [
+      "75",
+      "15",
+      "18",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 30 ÷ 5 = 6, e 6 × 2 = 12 bombons.",
+    "explicacao_erro": "A resposta certa é 12. Divida o total pelo denominador (30 ÷ 5 = 6) e multiplique pelo numerador (6 × 2 = 12).",
+    "explicacao_alternativas": {
+      "A": "A fração foi invertida (5/2 de 30). 2/5 de 30 é 30 ÷ 5 × 2 = 12.",
+      "B": "15 é a metade de 30. <span class=\"frac\"><span>2</span><span>5</span></span> é menos que a metade.",
+      "C": "18 são os <span class=\"frac\"><span>3</span><span>5</span></span> que não são de morango."
+    }
+  },
+  {
+    "id": "b08_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Uma garrafa contém <span class=\"frac\"><span>3</span><span>4</span></span> de litro de suco. Maria bebeu metade (<span class=\"frac\"><span>1</span><span>2</span></span>) desse suco. Que fração de litro ela bebeu?",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>4</span><span>6</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Metade de <span class=\"frac\"><span>3</span><span>4</span></span> é (<span class=\"frac\"><span>1</span><span>2</span></span>) × (<span class=\"frac\"><span>3</span><span>4</span></span>) = <span class=\"frac\"><span>3</span><span>8</span></span> de litro.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>8</span></span>. Calcular <span class=\"frac\"><span>1</span><span>2</span></span> de <span class=\"frac\"><span>3</span><span>4</span></span> significa multiplicar: (<span class=\"frac\"><span>1</span><span>2</span></span>) × (<span class=\"frac\"><span>3</span><span>4</span></span>) = <span class=\"frac\"><span>3</span><span>8</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foi feita uma divisão. Metade de algo é multiplicar por <span class=\"frac\"><span>1</span><span>2</span></span>.",
+      "B": "Foi feito <span class=\"frac\"><span>3</span><span>4</span></span> − <span class=\"frac\"><span>1</span><span>2</span></span>. Metade de <span class=\"frac\"><span>3</span><span>4</span></span> é <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span>.",
+      "D": "Foram somados cima com cima e baixo com baixo. Metade de <span class=\"frac\"><span>3</span><span>4</span></span> é <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span>."
+    }
+  },
+  {
+    "id": "b08_q09",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Uma fita de 6 metros será cortada em pedaços de <span class=\"frac\"><span>3</span><span>4</span></span> de metro cada. Quantos pedaços serão obtidos?",
+    "alternativas": [
+      "8 pedaços",
+      "4 pedaços",
+      "24 pedaços",
+      "18 pedaços"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Dividimos 6 por <span class=\"frac\"><span>3</span><span>4</span></span>: 6 × (<span class=\"frac\"><span>4</span><span>3</span></span>) = <span class=\"frac\"><span>24</span><span>3</span></span> = 8 pedaços.",
+    "explicacao_erro": "A resposta certa é 8 pedaços. Fazemos 6 ÷ (<span class=\"frac\"><span>3</span><span>4</span></span>) = 6 × (<span class=\"frac\"><span>4</span><span>3</span></span>) = 24 ÷ 3 = 8.",
+    "explicacao_alternativas": {
+      "B": "Foi feito 6 × <span class=\"frac\"><span>3</span><span>4</span></span> = 4,5. Para saber quantos pedaços cabem, divide-se.",
+      "C": "Faltou dividir por 3: 6 × 4 = 24, e 24 ÷ 3 = 8.",
+      "D": "Foi feito 6 × 3. O certo é 6 × <span class=\"frac\"><span>4</span><span>3</span></span>."
+    }
+  },
+  {
+    "id": "b08_q10",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Um livro tem 180 páginas. Rafael já leu <span class=\"frac\"><span>5</span><span>6</span></span> do livro. Quantas páginas ainda faltam para Rafael terminar a leitura?",
+    "alternativas": [
+      "30 páginas",
+      "150 páginas",
+      "36 páginas",
+      "144 páginas"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Se ele leu <span class=\"frac\"><span>5</span><span>6</span></span>, falta <span class=\"frac\"><span>1</span><span>6</span></span>. Como 180 ÷ 6 = 30, faltam 30 páginas.",
+    "explicacao_erro": "A resposta certa é 30 páginas. <span class=\"frac\"><span>5</span><span>6</span></span> de 180 são 150 páginas (já lidas); logo, faltam 180 − 150 = 30 páginas.",
+    "explicacao_alternativas": {
+      "B": "150 são as páginas já lidas. A pergunta pede as que faltam.",
+      "C": "Foi feito 180 ÷ 5. O denominador é 6: falta <span class=\"frac\"><span>1</span><span>6</span></span> do livro.",
+      "D": "Foi usado 180 ÷ 5 = 36. O denominador é 6: <span class=\"frac\"><span>5</span><span>6</span></span> de 180 = 150."
+    }
+  },
+  {
+    "id": "b08_q12",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Em uma escola, <span class=\"frac\"><span>2</span><span>3</span></span> dos alunos praticam esportes, e <span class=\"frac\"><span>3</span><span>4</span></span> dos que praticam esportes jogam futsal. Que fração do total de alunos da escola joga futsal?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>5</span><span>7</span></span>",
+      "<span class=\"frac\"><span>8</span><span>9</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3</span><span>4</span></span> de <span class=\"frac\"><span>2</span><span>3</span></span> é (<span class=\"frac\"><span>3</span><span>4</span></span>) × (<span class=\"frac\"><span>2</span><span>3</span></span>) = <span class=\"frac\"><span>6</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>2</span></span>. Multiplicamos as frações: (<span class=\"frac\"><span>2</span><span>3</span></span>) × (<span class=\"frac\"><span>3</span><span>4</span></span>) = <span class=\"frac\"><span>6</span><span>12</span></span>, que simplificado é <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_alternativas": {
+      "B": "Foram somados cima com cima e baixo com baixo. \"<span class=\"frac\"><span>3</span><span>4</span></span> dos que praticam\" é multiplicar.",
+      "C": "Foi feita uma divisão. \"<span class=\"frac\"><span>3</span><span>4</span></span> dos que praticam\" é <span class=\"frac\"><span>3</span><span>4</span></span> × <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "D": "<span class=\"frac\"><span>1</span><span>3</span></span> são os alunos que não praticam esportes."
+    }
+  },
+  {
+    "id": "b08_q13",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Pedro gastou <span class=\"frac\"><span>3</span><span>5</span></span> do dinheiro que tinha e ainda ficou com R$ 40,00. Quanto dinheiro Pedro tinha inicialmente?",
+    "alternativas": [
+      "R$ 66,00",
+      "R$ 100,00",
+      "R$ 200,00",
+      "R$ 24,00"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Se gastou <span class=\"frac\"><span>3</span><span>5</span></span>, sobraram <span class=\"frac\"><span>2</span><span>5</span></span>, que valem R$ 40. Então <span class=\"frac\"><span>1</span><span>5</span></span> vale R$ 20, e o total (<span class=\"frac\"><span>5</span><span>5</span></span>) é 5 × 20 = R$ 100,00.",
+    "explicacao_erro": "A resposta certa é R$ 100,00. Os R$ 40 que sobraram correspondem a <span class=\"frac\"><span>2</span><span>5</span></span> do total. Assim, <span class=\"frac\"><span>1</span><span>5</span></span> = R$ 20, e <span class=\"frac\"><span>5</span><span>5</span></span> = R$ 100.",
+    "explicacao_alternativas": {
+      "A": "40 foi dividido por <span class=\"frac\"><span>3</span><span>5</span></span>. Mas R$ 40 é a parte que sobrou, <span class=\"frac\"><span>2</span><span>5</span></span>.",
+      "C": "Foi feito 40 × 5, como se R$ 40 fosse <span class=\"frac\"><span>1</span><span>5</span></span>. R$ 40 são <span class=\"frac\"><span>2</span><span>5</span></span>.",
+      "D": "Foi calculado 3/5 de 40. Os R$ 40 são os 2/5 que sobraram: 1/5 = R$ 20, e o total é R$ 100."
+    }
+  },
+  {
+    "id": "b08_q15",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Um recipiente com <span class=\"frac\"><span>3</span><span>2</span></span> de litro de detergente será usado para encher frascos menores de <span class=\"frac\"><span>3</span><span>10</span></span> de litro cada. Quantos frascos completos poderão ser enchidos?",
+    "alternativas": [
+      "<span class=\"frac\"><span>9</span><span>20</span></span> de frasco",
+      "15 frascos",
+      "5 frascos",
+      "<span class=\"frac\"><span>1</span><span>5</span></span> de frasco"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (<span class=\"frac\"><span>3</span><span>2</span></span>) ÷ (<span class=\"frac\"><span>3</span><span>10</span></span>) = (<span class=\"frac\"><span>3</span><span>2</span></span>) × (<span class=\"frac\"><span>10</span><span>3</span></span>) = <span class=\"frac\"><span>30</span><span>6</span></span> = 5 frascos.",
+    "explicacao_erro": "A resposta certa é 5 frascos. Dividimos o total pela capacidade de cada frasco: (<span class=\"frac\"><span>3</span><span>2</span></span>) × (<span class=\"frac\"><span>10</span><span>3</span></span>) = <span class=\"frac\"><span>30</span><span>6</span></span> = 5.",
+    "explicacao_alternativas": {
+      "A": "Foi feito <span class=\"frac\"><span>3</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>10</span></span>. Para saber quantos frascos, divide-se.",
+      "B": "O 3 do numerador do segundo fator ficou fora da conta de baixo: 30 ÷ 2 = 15. O correto é 30 ÷ 6 = 5.",
+      "D": "A ordem foi trocada: a conta é <span class=\"frac\"><span>3</span><span>2</span></span> ÷ <span class=\"frac\"><span>3</span><span>10</span></span>."
+    }
+  },
+  {
+    "id": "b09_q03",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Um salgado custa R$ 4,50 e um suco custa R$ 3,25. Quanto custam os dois juntos?",
+    "alternativas": [
+      "R$ 7,25",
+      "R$ 8,75",
+      "R$ 7,75",
+      "R$ 1,25"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 4,50 + 3,25 = 7,75 reais.",
+    "explicacao_erro": "A resposta certa é R$ 7,75. Somando os centavos (50 + 25 = 75) e os reais (4 + 3 = 7), temos R$ 7,75.",
+    "explicacao_alternativas": {
+      "A": "Confira os centavos: 50 + 25 = 75.",
+      "B": "Confira os reais: 4 + 3 = 7.",
+      "D": "Foi feita a subtração. \"Os dois juntos\" pede soma."
+    }
+  },
+  {
+    "id": "b09_q05",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Beatriz pagou uma compra de R$ 13,40 com uma nota de R$ 20,00. Quanto ela recebeu de troco?",
+    "alternativas": [
+      "R$ 7,60",
+      "R$ 7,40",
+      "R$ 6,40",
+      "R$ 6,60"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 20,00 − 13,40 = 6,60 reais.",
+    "explicacao_erro": "A resposta certa é R$ 6,60. De 13,40 para 14,00 faltam 0,60; de 14 para 20 faltam 6. Total: R$ 6,60.",
+    "explicacao_alternativas": {
+      "A": "Depois da troca, o 20 vira 19: 19 − 13 = 6, e não 7.",
+      "B": "Os 40 centavos foram copiados em vez de subtraídos: 20,00 − 13,40.",
+      "C": "Nos centavos, 0 − 40 pede troca: 100 − 40 = 60 centavos."
+    }
+  },
+  {
+    "id": "b09_q06",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Ana comprou 3 canetas de R$ 2,40 cada e pagou com uma nota de R$ 10,00. Quanto ela recebeu de troco?",
+    "alternativas": [
+      "R$ 7,20",
+      "R$ 3,80",
+      "R$ 2,80",
+      "R$ 17,20"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Primeiro, 3 × 2,40 = 7,20. Depois, o troco é 10,00 − 7,20 = R$ 2,80.",
+    "explicacao_erro": "A resposta certa é R$ 2,80. Calcule primeiro o total das canetas (3 × 2,40) e só depois subtraia de R$ 10,00.",
+    "explicacao_alternativas": {
+      "A": "Parou na multiplicação: 3 × 2,40 = 7,20 é o gasto, não o troco. Falta subtrair de 10,00.",
+      "B": "A multiplicação foi errada (3 × 2,40 = 7,20, e não 6,20). Confira as casas decimais.",
+      "D": "O gasto foi somado ao valor pago. O troco é o que sobra: 10,00 − 7,20."
+    }
+  },
+  {
+    "id": "b09_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "O metro de um tecido custa R$ 14,50. Quanto custarão 3 metros desse mesmo tecido?",
+    "alternativas": [
+      "R$ 43,50",
+      "R$ 42,50",
+      "R$ 43,05",
+      "R$ 17,50"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 14,50 × 3 = 43,50 reais.",
+    "explicacao_erro": "A resposta certa é R$ 43,50. Multiplicamos 14 × 3 = 42 e 0,50 × 3 = 1,50; somando, dá R$ 43,50.",
+    "explicacao_alternativas": {
+      "B": "Os 50 centavos não foram multiplicados por 3: 0,50 × 3 = 1,50.",
+      "C": "0,50 × 3 = 1,50: são 50 centavos, e não 5. O total é 43,50.",
+      "D": "Foi somado 14,50 + 3. São 3 metros a R$ 14,50: multiplica-se."
+    }
+  },
+  {
+    "id": "b09_q09",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Quatro amigos dividiram igualmente uma conta de R$ 54,00 na lanchonete. Quanto cada amigo pagou?",
+    "alternativas": [
+      "R$ 216,00",
+      "R$ 13,20",
+      "R$ 13,00",
+      "R$ 13,50"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 54 ÷ 4 = 13 com resto 2; 2 reais divididos por 4 dão 0,50. Total: R$ 13,50.",
+    "explicacao_erro": "A resposta certa é R$ 13,50. Metade de 54 é 27, e metade de 27 é 13,50.",
+    "explicacao_alternativas": {
+      "A": "Foi feito 54 × 4. Dividir a conta é 54 ÷ 4.",
+      "B": "O resto 2 virou 20 centavos. Os R$ 2 que sobram, divididos por 4, dão R$ 0,50.",
+      "C": "O resto foi ignorado. Os R$ 2 que sobram, divididos por 4, dão R$ 0,50."
+    }
+  },
+  {
+    "id": "b09_q11",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Em uma corrida de revezamento, os três atletas de uma equipe fizeram os tempos: 12,45 s, 11,8 s e 12,05 s. Qual foi o tempo total da equipe?",
+    "alternativas": [
+      "35,30 s",
+      "36,20 s",
+      "36,30 s",
+      "25,48 s"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 12,45 + 11,80 + 12,05 = 36,30 segundos.",
+    "explicacao_erro": "A resposta certa é 36,30 s. Lembre-se de escrever 11,8 como 11,80 para alinhar corretamente as casas decimais.",
+    "explicacao_alternativas": {
+      "A": "Faltou o \"vai um\" dos décimos para os inteiros.",
+      "B": "Faltou o \"vai um\" dos centésimos: 5 + 0 + 5 = 10.",
+      "D": "O 11,8 foi alinhado errado. Escreva 11,80, vírgula sob vírgula."
+    }
+  },
+  {
+    "id": "b09_q12",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Um motorista abasteceu 25 litros de gasolina a R$ 5,80 o litro e pagou com R$ 150,00. Quanto sobrou de troco?",
+    "alternativas": [
+      "R$ 5,00",
+      "R$ 119,20",
+      "R$ 145,00",
+      "R$ 25,00"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 25 × 5,80 = 145,00 reais. Troco: 150,00 − 145,00 = R$ 5,00.",
+    "explicacao_erro": "A resposta certa é R$ 5,00. O valor abastecido foi 25 × 5,80 = R$ 145,00; subtraindo de R$ 150,00 sobram R$ 5,00.",
+    "explicacao_alternativas": {
+      "B": "Foram tirados 25 e 5,80 separadamente. O gasto é 25 × 5,80 = 145.",
+      "C": "R$ 145 é o valor gasto. A pergunta pede o troco.",
+      "D": "Os 80 centavos foram esquecidos: 25 × 5,80 = 145, e não 125."
+    }
+  },
+  {
+    "id": "b09_q13",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Uma jarra contém 1,8 litro de suco que será distribuído igualmente em copos de 0,15 litro. Quantos copos cheios serão servidos?",
+    "alternativas": [
+      "120 copos",
+      "12 copos",
+      "1,2 copos",
+      "15 copos"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Igualando duas casas decimais: 1,80 ÷ 0,15 = 180 ÷ 15 = 12 copos.",
+    "explicacao_erro": "A resposta certa é 12 copos. Escreva 1,8 como 1,80 e corte as vírgulas: 180 ÷ 15 = 12.",
+    "explicacao_alternativas": {
+      "A": "A vírgula foi tirada só de um número. Escreva 1,80 e 0,15 e tire das duas: 180 ÷ 15.",
+      "C": "A vírgula ficou errada: 180 ÷ 15 = 12 copos.",
+      "D": "15 vem da capacidade de cada copo (0,15 L), e não é o número de copos."
+    }
+  },
+  {
+    "id": "b09_q15",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Uma caixa vazia pesa 0,45 kg. Ao colocar 12 pacotes iguais de café dentro dela, o peso total passa a ser 6,45 kg. Quanto pesa cada pacote de café?",
+    "alternativas": [
+      "0,50 kg",
+      "0,54 kg",
+      "5,00 kg",
+      "0,45 kg"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Só os pacotes pesam 6,45 − 0,45 = 6,00 kg. Dividindo por 12 pacotes: 6 ÷ 12 = 0,50 kg (500 g).",
+    "explicacao_erro": "A resposta certa é 0,50 kg. Primeiro tire o peso da caixa vazia (6,45 − 0,45 = 6 kg) e depois divida 6 kg por 12 pacotes (0,5 kg).",
+    "explicacao_alternativas": {
+      "B": "Faltou tirar o peso da caixa antes de dividir.",
+      "C": "6 ÷ 12 dá menos que 1: são 0,5 kg.",
+      "D": "0,45 kg é o peso da caixa vazia."
+    }
+  }
+]

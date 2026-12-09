@@ -1,0 +1,30 @@
+[
+  {
+    "id": "b06_q04",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D21)"
+    },
+    "enunciado": "Qual fração representa a metade de um inteiro?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>3</span></span>",
+      "<span class=\"frac\"><span>2</span><span>5</span></span>",
+      "<span class=\"frac\"><span>7</span><span>14</span></span>",
+      "<span class=\"frac\"><span>4</span><span>6</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 7 é exatamente a metade de 14, portanto <span class=\"frac\"><span>7</span><span>14</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>7</span><span>14</span></span>. Simplificando <span class=\"frac\"><span>7</span><span>14</span></span> por 7, obtemos <span class=\"frac\"><span>1</span><span>2</span></span> (metade).",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>1</span><span>3</span></span> é um terço: 1 de 3 partes, menos que a metade.",
+      "B": "2 é menos que a metade de 5 (que seria 2,5).",
+      "D": "4 é mais que a metade de 6 (que seria 3): <span class=\"frac\"><span>4</span><span>6</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>."
+    }
+  }
+]

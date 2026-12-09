@@ -1,13 +1,1623 @@
 [
   {
-    "id": "9N1.5_q001", "habilidade": "9N1.5", "tipo": "numerica",
-    "dificuldade": "media", "contextualizada": false, "uso": "pratica", "ativa": true,
-    "fonte": { "tipo": "ia", "referencia": "exemplo do formato 2027 (parte 1b), aguarda revisão do professor" },
+    "id": "b01_q01",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Qual é o resultado de 246 + 138?",
+    "alternativas": [
+      "374",
+      "3714",
+      "384",
+      "108"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 6 + 8 = 14 (vai 1), 1 + 4 + 3 = 8 e 2 + 1 = 3, resultando em 384.",
+    "explicacao_erro": "A resposta certa é 384. Ao somar as unidades (6 + 8 = 14), não esqueça de levar 1 dezena para a coluna seguinte.",
+    "explicacao_alternativas": {
+      "A": "Faltou o \"vai um\": 6 + 8 = 14, então nas dezenas fica 1 + 4 + 3 = 8.",
+      "B": "O 14 foi escrito inteiro. Fica só o 4 nas unidades e o 1 vai para as dezenas.",
+      "D": "Foi feita a subtração 246 − 138. A pergunta pede a adição."
+    }
+  },
+  {
+    "id": "b01_q02",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Calcule o valor de 695 − 241.",
+    "alternativas": [
+      "444",
+      "456",
+      "936",
+      "454"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Subtraindo cada ordem: 5 − 1 = 4, 9 − 4 = 5 e 6 − 2 = 4.",
+    "explicacao_erro": "A resposta certa é 454. Subtraia unidade de unidade (5 − 1), dezena de dezena (9 − 4) e centena de centena (6 − 2).",
+    "explicacao_alternativas": {
+      "A": "Erro nas dezenas: 9 − 4 = 5.",
+      "B": "Nas unidades foi feito 5 + 1. O certo é 5 − 1 = 4.",
+      "C": "Esse é o resultado da adição. A questão pede subtração."
+    }
+  },
+  {
+    "id": "b01_q05",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Qual número completa corretamente a igualdade: 430 + ___ = 700?",
+    "alternativas": [
+      "370",
+      "270",
+      "330",
+      "1130"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Fazendo a operação inversa, 700 − 430 = 270.",
+    "explicacao_erro": "A resposta certa é 270. Para descobrir o valor que falta na soma, fazemos 700 − 430 = 270.",
+    "explicacao_alternativas": {
+      "A": "Na conta 700 − 430, a centena trocada deixa o 7 como 6. Então 6 − 4 = 2, e não 3.",
+      "C": "Nas dezenas, o 0 − 3 virou 3 − 0. Não se inverte: troca-se 1 centena. Confira: 430 + 330 = 760.",
+      "D": "Isso é 430 + 700. Para achar o número que falta, faz-se 700 − 430."
+    }
+  },
+  {
+    "id": "b01_q06",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Qual é o resultado de 1.408 − 659?",
+    "alternativas": [
+      "851",
+      "749",
+      "759",
+      "849"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Com as trocas nas dezenas e centenas, 1.408 − 659 = 749.",
+    "explicacao_erro": "A resposta certa é 749. Nas unidades, 8 é menor que 9 e a dezena é 0: trocamos 1 centena por 10 dezenas e 1 dezena por 10 unidades (18 − 9 = 9). Dezenas: 9 − 5 = 4. Nas centenas, 3 é menor que 6: trocamos 1 milhar por 10 centenas (13 − 6 = 7).",
+    "explicacao_alternativas": {
+      "A": "Nas unidades e nas dezenas foi feito \"o maior menos o menor\" (9 − 8 e 5 − 0). Quando o algarismo de cima é menor, é preciso trocar.",
+      "C": "Depois de emprestar para as unidades, a dezena ficou 9. Então 9 − 5 = 4, e não 5.",
+      "D": "A centena 4 já tinha emprestado e virou 3. Então 13 − 6 = 7, e não 8."
+    }
+  },
+  {
+    "id": "b01_q09",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Em uma subtração, o subtraendo é 385 e o resto (diferença) é 419. Qual é o minuendo?",
+    "alternativas": [
+      "34",
+      "804",
+      "794",
+      "704"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! O minuendo é a soma do subtraendo com o resto: 385 + 419 = 804.",
+    "explicacao_erro": "A resposta certa é 804. Se algo menos 385 dá 419, então esse número é 385 + 419 = 804.",
+    "explicacao_alternativas": {
+      "A": "Isso é 419 − 385. O minuendo é o maior número, a soma 385 + 419.",
+      "C": "Faltou o \"vai um\" das unidades (5 + 9 = 14).",
+      "D": "Faltou levar o 1 das dezenas (1 + 8 + 1 = 10) para as centenas."
+    }
+  },
+  {
+    "id": "b01_q11",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Calcule: 2.345 + 678 + 92.",
+    "alternativas": [
+      "3.115",
+      "3.015",
+      "3.105",
+      "2.915"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Alinhando pelas unidades, 2.345 + 678 + 92 = 3.115.",
+    "explicacao_erro": "A resposta certa é 3.115. Alinhe todos os números pela direita (unidades): 5 + 8 + 2 = 15 (vai 1).",
+    "explicacao_alternativas": {
+      "B": "Nas dezenas, 1 + 4 + 7 + 9 = 21. Vão 2 para as centenas, e não 1.",
+      "C": "Faltou o 1 que veio das unidades. Nas dezenas é 1 + 4 + 7 + 9 = 21.",
+      "D": "Faltaram os 2 que vieram das dezenas. Nas centenas, 2 + 3 + 6 = 11."
+    }
+  },
+  {
+    "id": "b01_q14",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "A soma de dois números é 950. Se um dos números for aumentado em 120 e o outro for diminuído em 75, qual será a nova soma?",
+    "alternativas": [
+      "995",
+      "905",
+      "1.145",
+      "755"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O ganho líquido na soma é +120 − 75 = +45. Logo, 950 + 45 = 995.",
+    "explicacao_erro": "A resposta certa é 995. Somamos 120 ao total (1.070) e subtraímos 75 em seguida (1.070 − 75 = 995).",
+    "explicacao_alternativas": {
+      "B": "Os sinais foram trocados: o número foi aumentado em 120 e diminuído em 75.",
+      "C": "Os 75 foram somados, mas um dos números foi diminuído.",
+      "D": "Os 120 foram subtraídos, mas um dos números foi aumentado."
+    }
+  },
+  {
+    "id": "b02_q01",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Qual é o resultado de 38 × 7?",
+    "alternativas": [
+      "216",
+      "256",
+      "266",
+      "246"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 7 × 8 = 56 (vai 5); 7 × 3 = 21, mais 5 dá 26. Resultado: 266.",
+    "explicacao_erro": "A resposta certa é 266. Multiplique 7 × 8 = 56 (fica 6 e sobe 5) e depois 7 × 3 + 5 = 26.",
+    "explicacao_alternativas": {
+      "A": "Faltou somar o 5 que subiu: 7 × 3 = 21, mais 5 dá 26.",
+      "B": "Em 7 × 8 = 56 sobem 5, e não 4: 21 + 5 = 26.",
+      "D": "Em 7 × 8 = 56 sobem 5, e não 3: 21 + 5 = 26."
+    }
+  },
+  {
+    "id": "b02_q02",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Calcule o quociente de 315 ÷ 5.",
+    "alternativas": [
+      "63",
+      "61",
+      "53",
+      "60"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 31 ÷ 5 = 6 (resto 1); baixando o 5 fica 15 ÷ 5 = 3. Resultado: 63.",
+    "explicacao_erro": "A resposta certa é 63. Divida 31 por 5 (dá 6 e sobra 1) e junte o resto 1 com o 5, formando 15 ÷ 5 = 3.",
+    "explicacao_alternativas": {
+      "B": "O 1 é o resto de 31 ÷ 5. Ele se junta ao 5 e forma 15, e 15 ÷ 5 = 3.",
+      "C": "5 × 6 = 30 ainda cabe em 31, então o primeiro algarismo é 6, e não 5.",
+      "D": "Só o 300 foi dividido (300 ÷ 5 = 60). Faltam os 15: 15 ÷ 5 = 3."
+    }
+  },
+  {
+    "id": "b02_q05",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Qual é o resto da divisão de 47 por 6?",
+    "alternativas": [
+      "7",
+      "1",
+      "11",
+      "5"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 6 × 7 = 42, e para chegar em 47 faltam 5 unidades (resto 5).",
+    "explicacao_erro": "A resposta certa é 5. O múltiplo de 6 mais próximo sem passar de 47 é 42 (6 × 7), sobrando 47 − 42 = 5.",
+    "explicacao_alternativas": {
+      "A": "7 é o quociente (6 × 7 = 42). A pergunta pede o resto, o que sobra.",
+      "B": "6 × 8 = 48 passa de 47. Use 6 × 7 = 42 e veja quanto sobra.",
+      "C": "Com 6 × 6 = 36 sobram 11, mas o resto precisa ser menor que o divisor: o 6 ainda cabe mais uma vez."
+    }
+  },
+  {
+    "id": "b02_q06",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Qual é o resultado de 125 × 14?",
+    "alternativas": [
+      "625",
+      "1.650",
+      "1.254",
+      "1.750"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 125 × 4 = 500 e 125 × 10 = 1.250; somando os dois, temos 1.750.",
+    "explicacao_erro": "A resposta certa é 1.750. Lembre-se de deslocar uma casa na segunda linha: 500 + 1.250 = 1.750.",
+    "explicacao_alternativas": {
+      "A": "A segunda linha não foi deslocada: 125 × 10 = 1.250, e não 125.",
+      "B": "Faltou o \"vai um\" em 125 × 4: 4 × 1 + 1 = 5, então dá 500, e não 400.",
+      "C": "125 × 14 foi feito como 125 × 10 + 4. O certo é 125 × 10 + 125 × 4 = 1.250 + 500."
+    }
+  },
+  {
+    "id": "b02_q07",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Calcule o resultado de 618 ÷ 6.",
+    "alternativas": [
+      "13",
+      "130",
+      "103",
+      "100"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 6 ÷ 6 = 1; como 1 é menor que 6, vai 0 no quociente; 18 ÷ 6 = 3. Total: 103.",
+    "explicacao_erro": "A resposta certa é 103. Ao baixar o 1, ele não dá para dividir por 6, então colocamos 0 no quociente antes de baixar o 8.",
+    "explicacao_alternativas": {
+      "A": "Faltou o 0 no quociente: ao baixar o 1, ele não dá para dividir por 6.",
+      "B": "O 0 entra no meio, quando baixamos o 1, e não no fim: 1, 0, 3.",
+      "D": "Só o 600 foi dividido (600 ÷ 6 = 100). Faltam os 18: 18 ÷ 6 = 3."
+    }
+  },
+  {
+    "id": "b02_q10",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Em uma divisão exata, o divisor é 14 e o quociente é 23. Qual é o dividendo?",
+    "alternativas": [
+      "322",
+      "37",
+      "70",
+      "9"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Dividendo = divisor × quociente = 14 × 23 = 322.",
+    "explicacao_erro": "A resposta certa é 322. Na divisão exata, multiplicamos o divisor pelo quociente: 14 × 23 = 322.",
+    "explicacao_alternativas": {
+      "B": "Isso é 14 + 23. O dividendo é o divisor vezes o quociente.",
+      "C": "A segunda linha não foi deslocada: 14 × 20 = 280, e não 28.",
+      "D": "Isso é 23 − 14. O dividendo é o divisor vezes o quociente."
+    }
+  },
+  {
+    "id": "b02_q13",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Qual número natural, dividido por 9, deixa quociente 15 e o maior resto possível?",
+    "alternativas": [
+      "143",
+      "135",
+      "144",
+      "136"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O maior resto possível na divisão por 9 é 8. Assim, 9 × 15 + 8 = 135 + 8 = 143.",
+    "explicacao_erro": "A resposta certa é 143. O resto deve ser menor que o divisor 9, então o maior resto é 8. Logo: 9 × 15 + 8 = 143.",
+    "explicacao_alternativas": {
+      "B": "135 deixa resto 0. O maior resto possível na divisão por 9 é 8.",
+      "C": "Com 144, o 9 cabe mais uma vez (144 ÷ 9 = 16). O resto precisa ser menor que 9.",
+      "D": "136 deixa resto 1. O maior resto possível na divisão por 9 é 8."
+    }
+  },
+  {
+    "id": "b02_q15",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 2 (descritor antigo D19)"
+    },
+    "enunciado": "Sabendo que 34 × 25 = 850, qual é o resultado de 34 × 26 sem precisar refazer toda a conta?",
+    "alternativas": [
+      "875",
+      "884",
+      "851",
+      "910"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 34 × 26 é o mesmo que 34 × 25 mais uma vez o 34: 850 + 34 = 884.",
+    "explicacao_erro": "A resposta certa é 884. Aumentar 1 no segundo fator significa somar uma vez o primeiro fator (34): 850 + 34 = 884.",
+    "explicacao_alternativas": {
+      "A": "Foi somado 25 (o outro fator). Passar de 25 para 26 soma mais um 34.",
+      "C": "Foi somado 1 ao resultado. Passar de 25 para 26 soma mais um 34.",
+      "D": "Isso é 35 × 26: o 34 também mudou. Só o 25 vira 26."
+    }
+  },
+  {
+    "id": "b03_q01",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Qual é o resultado de (−9) + 4?",
+    "alternativas": [
+      "5",
+      "−5",
+      "−13",
+      "−36"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Sinais diferentes: subtraímos 9 − 4 = 5 e mantemos o sinal do maior módulo (−9), resultando em −5.",
+    "explicacao_erro": "A resposta certa é −5. Você deve 9 e paga 4: ainda fica devendo 5 (−5).",
+    "explicacao_alternativas": {
+      "A": "O sinal ficou errado: o número de maior valor é o −9, então o resultado é negativo.",
+      "C": "Foi somado 9 + 4. Com sinais diferentes, subtrai-se: 9 − 4.",
+      "D": "Foi feita a multiplicação (−9) × 4. A operação é adição."
+    }
+  },
+  {
+    "id": "b03_q02",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Calcule o valor de (−7) + (−6).",
+    "alternativas": [
+      "13",
+      "−13",
+      "−1",
+      "1"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Sinais iguais na adição: somamos 7 + 6 = 13 e conservamos o sinal negativo (−13).",
+    "explicacao_erro": "A resposta certa é −13. Na soma de dois números negativos, juntamos as dívidas: −7 com −6 dá −13 (não vira positivo!).",
+    "explicacao_alternativas": {
+      "A": "Dois negativos somados não viram positivo: juntar dívidas dá uma dívida maior.",
+      "C": "Foi feito 7 − 6. Com sinais iguais, soma-se 7 + 6 e mantém-se o sinal −.",
+      "D": "Foi feito 7 − 6 e o sinal se perdeu. Com sinais iguais, soma-se e mantém-se o sinal −."
+    }
+  },
+  {
+    "id": "b03_q04",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Qual é o resultado de 5 − 12?",
+    "alternativas": [
+      "7",
+      "−17",
+      "17",
+      "−7"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 5 − 12 = −7.",
+    "explicacao_erro": "A resposta certa é −7. Como estamos tirando 12 de 5, o resultado fica abaixo de zero: 12 − 5 = 7, com sinal negativo (−7).",
+    "explicacao_alternativas": {
+      "A": "Tirar 12 de 5 passa do zero, então o resultado é negativo.",
+      "B": "Foi somado 5 + 12. A conta é 12 − 5, com sinal negativo.",
+      "C": "Foi somado 5 + 12. Tirando 12 de 5, o resultado fica abaixo de zero."
+    }
+  },
+  {
+    "id": "b03_q06",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Calcule o valor de 8 − (−6).",
+    "alternativas": [
+      "14",
+      "2",
+      "−14",
+      "−2"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O oposto de −6 é +6, então 8 + 6 = 14.",
+    "explicacao_erro": "A resposta certa é 14. Dois sinais de menos seguidos viram soma: 8 − (−6) = 8 + 6 = 14.",
+    "explicacao_alternativas": {
+      "B": "Foi feito 8 − 6, mas − (−6) vira +6.",
+      "C": "− (−6) vira +6, e 8 + 6 = 14 é positivo.",
+      "D": "O sinal de menos foi parar no 8. O 8 é positivo; só o −6 muda: 8 + 6 = 14."
+    }
+  },
+  {
+    "id": "b03_q07",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Qual é o resultado de (−15) − (−10)?",
+    "alternativas": [
+      "−25",
+      "5",
+      "25",
+      "−5"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (−15) + 10 = −5.",
+    "explicacao_erro": "A resposta certa é −5. Transformamos − (−10) em +10: ficamos com −15 + 10 = −5.",
+    "explicacao_alternativas": {
+      "A": "Foi feito −15 − 10, mas − (−10) vira +10.",
+      "B": "Em −15 + 10, o 15 tem maior valor e é negativo, então o resultado é negativo.",
+      "C": "Foi somado 15 + 10. O certo é −15 + 10."
+    }
+  },
+  {
+    "id": "b03_q10",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Resolva a expressão: −10 + 18 − 12 + 3.",
+    "alternativas": [
+      "1",
+      "−7",
+      "−1",
+      "43"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Positivos: 18 + 3 = 21. Negativos: −10 − 12 = −22. Total: 21 − 22 = −1.",
+    "explicacao_erro": "A resposta certa é −1. Agrupe os positivos (+21) e os negativos (−22): 21 − 22 = −1.",
+    "explicacao_alternativas": {
+      "A": "Os positivos somam 21 e os negativos −22. O negativo é maior, então o resultado é −1.",
+      "B": "O +3 foi subtraído. No fim é −4 + 3 = −1.",
+      "D": "Todos os números foram somados, ignorando os sinais de menos."
+    }
+  },
+  {
+    "id": "b03_q13",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Qual número inteiro deve ser colocado no lugar de X para que a igualdade (−14) − X = −6 seja verdadeira?",
+    "alternativas": [
+      "8",
+      "−8",
+      "−6",
+      "20"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! (−14) − (−8) = −14 + 8 = −6.",
+    "explicacao_erro": "A resposta certa é −8. Para sair de −14 e chegar em −6 precisamos somar +8, o que equivale a subtrair −8.",
+    "explicacao_alternativas": {
+      "A": "Teste: −14 − 8 = −22, e não −6.",
+      "C": "−6 é o resultado da igualdade, e não o X. Teste: −14 − (−6) = −8, e não −6.",
+      "D": "Teste: −14 − 20 = −34, e não −6."
+    }
+  },
+  {
+    "id": "b03_q15",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Se a = −12 e b = −7, qual é o valor de a − b + (−5)?",
+    "alternativas": [
+      "−24",
+      "0",
+      "−10",
+      "−14"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (−12) − (−7) + (−5) = −12 + 7 − 5 = −5 − 5 = −10.",
+    "explicacao_erro": "A resposta certa é −10. Substituindo os valores: (−12) − (−7) − 5 = −12 + 7 − 5 = −10.",
+    "explicacao_alternativas": {
+      "A": "Foi feito −12 − 7 − 5, mas − b = − (−7) = +7.",
+      "B": "O + (−5) foi trocado por +5. O certo é −12 + 7 − 5 = −10.",
+      "D": "Os sinais foram trocados: − (−7) vira +7, e + (−5) vira −5."
+    }
+  },
+  {
+    "id": "b04_q01",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Qual é o resultado de (−8) × 3?",
+    "alternativas": [
+      "24",
+      "−24",
+      "−11",
+      "−5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Sinais diferentes na multiplicação dão negativo: 8 × 3 = 24, logo −24.",
+    "explicacao_erro": "A resposta certa é −24. Multiplicamos 8 × 3 = 24 e aplicamos a regra: sinais diferentes (− com +) dão negativo.",
+    "explicacao_alternativas": {
+      "A": "Sinais diferentes (− com +) dão resultado negativo.",
+      "C": "Foi somado 8 + 3. A operação é multiplicação.",
+      "D": "Foi feito (−8) + 3. A operação é multiplicação."
+    }
+  },
+  {
+    "id": "b04_q02",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Calcule o produto (−5) × (−7).",
+    "alternativas": [
+      "−35",
+      "−12",
+      "12",
+      "35"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Na multiplicação, sinais iguais (− com −) resultam em número positivo: +35.",
+    "explicacao_erro": "A resposta certa é 35. Sinais iguais na multiplicação dão positivo: (−5) × (−7) = +35.",
+    "explicacao_alternativas": {
+      "A": "Na multiplicação, sinais iguais (− com −) dão resultado positivo.",
+      "B": "Foi feito (−5) + (−7). A operação é multiplicação.",
+      "C": "Foi somado 5 + 7. A operação é multiplicação."
+    }
+  },
+  {
+    "id": "b04_q05",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Calcule (−45) ÷ (−9).",
+    "alternativas": [
+      "5",
+      "−5",
+      "−36",
+      "−54"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Sinais iguais na divisão (− com −) resultam em +5.",
+    "explicacao_erro": "A resposta certa é 5. Dividindo 45 por 9 temos 5, e sinais iguais na divisão dão positivo.",
+    "explicacao_alternativas": {
+      "B": "Na divisão, sinais iguais (− com −) dão resultado positivo.",
+      "C": "Foi feito −45 + 9. A operação é divisão.",
+      "D": "Foi feito (−45) + (−9). A operação é divisão."
+    }
+  },
+  {
+    "id": "b04_q06",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Qual é o resultado de (−2) × (−3) × (−4)?",
+    "alternativas": [
+      "−24",
+      "24",
+      "−9",
+      "9"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! (−2) × (−3) = +6; depois (+6) × (−4) = −24.",
+    "explicacao_erro": "A resposta certa é −24. Multiplicando aos pares: (−2) × (−3) = +6, e depois (+6) × (−4) = −24.",
+    "explicacao_alternativas": {
+      "B": "São 3 fatores negativos (quantidade ímpar), então o resultado é negativo.",
+      "C": "Os números foram somados. A operação é multiplicação.",
+      "D": "Os números foram somados e o sinal se perdeu. Multiplique: o resultado é −24."
+    }
+  },
+  {
+    "id": "b04_q08",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Qual número inteiro multiplicado por (−6) resulta em 42?",
+    "alternativas": [
+      "7",
+      "252",
+      "−7",
+      "48"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (−7) × (−6) = +42, pois sinais iguais dão positivo.",
+    "explicacao_erro": "A resposta certa é −7. Para o produto com −6 dar positivo (+42), o outro fator também precisa ser negativo: 42 ÷ (−6) = −7.",
+    "explicacao_alternativas": {
+      "A": "Teste: 7 × (−6) = −42, e não 42.",
+      "B": "Foi feito 42 × 6, sem o sinal. Procura-se o número que, vezes −6, dá 42: 42 ÷ (−6).",
+      "D": "Foi feito 42 + 6. O certo é dividir: 42 ÷ (−6) = −7."
+    }
+  },
+  {
+    "id": "b04_q10",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Calcule o valor de (−80) ÷ (−5) ÷ (−2).",
+    "alternativas": [
+      "8",
+      "−32",
+      "16",
+      "−8"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (−80) ÷ (−5) = +16; depois (+16) ÷ (−2) = −8.",
+    "explicacao_erro": "A resposta certa é −8. Resolvendo da esquerda para a direita: (−80) ÷ (−5) = 16, e 16 ÷ (−2) = −8.",
+    "explicacao_alternativas": {
+      "A": "(−80) ÷ (−5) = +16, e 16 ÷ (−2) dá negativo.",
+      "B": "A segunda divisão foi feita primeiro. Divisões seguidas vão da esquerda para a direita: 16 ÷ (−2) = −8.",
+      "C": "16 é o resultado da primeira divisão. Falta dividir por −2: 16 ÷ (−2) = −8."
+    }
+  },
+  {
+    "id": "b04_q12",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Se x = −4 e y = −3, qual é o valor de 2 · x · y?",
+    "alternativas": [
+      "−24",
+      "14",
+      "24",
+      "−14"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2 × (−4) × (−3) = (−8) × (−3) = +24.",
+    "explicacao_erro": "A resposta certa é 24. Substituindo: 2 × (−4) = −8, e (−8) × (−3) = +24.",
+    "explicacao_alternativas": {
+      "A": "Dois fatores negativos dão positivo: (−8) × (−3) = +24.",
+      "B": "x e y foram somados. O ponto significa multiplicar: 2 × (−4) × (−3).",
+      "D": "Foi feito 2 · (x + y). O ponto significa multiplicar x por y também."
+    }
+  },
+  {
+    "id": "b04_q14",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "Qual é o valor de (−1) × (−1) × (−1) × (−1) × (−1)?",
+    "alternativas": [
+      "1",
+      "−1",
+      "−5",
+      "5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Multiplicando 1 por ele mesmo sempre dá 1; como há 5 fatores negativos (quantidade ímpar), o sinal final é negativo: −1.",
+    "explicacao_erro": "A resposta certa é −1. Como há uma quantidade ímpar de fatores negativos (5 fatores), o produto final fica negativo: −1.",
+    "explicacao_alternativas": {
+      "A": "São 5 fatores negativos (quantidade ímpar), então o resultado é negativo.",
+      "C": "Os −1 foram somados. A operação é multiplicação, e 1 × 1 sempre dá 1.",
+      "D": "Os números foram somados e o sinal se perdeu. Multiplicando, o resultado é −1."
+    }
+  },
+  {
+    "id": "b05_q01",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "Qual é o valor de 4 + 3 × 5?",
+    "alternativas": [
+      "35",
+      "19",
+      "12",
+      "23"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Primeiro multiplicamos 3 × 5 = 15, depois somamos 4 + 15 = 19.",
+    "explicacao_erro": "A resposta certa é 19. Nunca some antes de multiplicar: faça primeiro 3 × 5 = 15 e depois 4 + 15 = 19.",
+    "explicacao_alternativas": {
+      "A": "Foi somado 4 + 3 antes de multiplicar. A multiplicação vem primeiro: 3 × 5 = 15.",
+      "C": "Todos os números foram somados. O sinal entre 3 e 5 é de multiplicação.",
+      "D": "O 4 foi multiplicado pelo 5. Quem multiplica o 5 é o 3: 4 + 15 = 19."
+    }
+  },
+  {
+    "id": "b05_q03",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "Qual é o resultado de 18 − 12 ÷ 3?",
+    "alternativas": [
+      "2",
+      "14",
+      "4",
+      "6"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Primeiro a divisão: 12 ÷ 3 = 4. Depois a subtração: 18 − 4 = 14.",
+    "explicacao_erro": "A resposta certa é 14. A divisão tem prioridade sobre a subtração: faça 12 ÷ 3 = 4 e depois 18 − 4 = 14.",
+    "explicacao_alternativas": {
+      "A": "A subtração foi feita primeiro. A divisão vem antes: 12 ÷ 3 = 4.",
+      "C": "4 é só o resultado de 12 ÷ 3. Falta tirar de 18: 18 − 4 = 14.",
+      "D": "Foi feito só 18 − 12, ignorando a divisão por 3."
+    }
+  },
+  {
+    "id": "b05_q05",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "Calcule 24 ÷ 4 × 2.",
+    "alternativas": [
+      "12",
+      "3",
+      "6",
+      "48"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Divisão e multiplicação têm a mesma prioridade; resolvemos da esquerda para a direita: 24 ÷ 4 = 6, e 6 × 2 = 12.",
+    "explicacao_erro": "A resposta certa é 12. Entre divisão e multiplicação, resolve-se quem vem primeiro da esquerda para a direita: 24 ÷ 4 = 6, depois 6 × 2 = 12.",
+    "explicacao_alternativas": {
+      "B": "A multiplicação foi feita primeiro. Divisão e multiplicação vão da esquerda para a direita.",
+      "C": "6 é o resultado de 24 ÷ 4. Falta multiplicar por 2.",
+      "D": "A divisão por 4 foi ignorada: 24 ÷ 4 = 6, e 6 × 2 = 12."
+    }
+  },
+  {
+    "id": "b05_q06",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D20)"
+    },
+    "enunciado": "Qual é o valor de 30 − 2 × (8 + 4)?",
+    "alternativas": [
+      "336",
+      "6",
+      "18",
+      "10"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Parênteses: 8 + 4 = 12. Multiplicação: 2 × 12 = 24. Subtração: 30 − 24 = 6.",
+    "explicacao_erro": "A resposta certa é 6. Faça os parênteses (8 + 4 = 12), multiplique por 2 (24) e subtraia de 30 (30 − 24 = 6).",
+    "explicacao_alternativas": {
+      "A": "Foi feito 30 − 2 primeiro. A multiplicação vem antes da subtração: 2 × 12 = 24.",
+      "C": "Faltou multiplicar por 2: 2 × 12 = 24, e 30 − 24 = 6.",
+      "D": "Os parênteses foram ignorados (2 × 8 + 4 = 20). Primeiro 8 + 4 = 12."
+    }
+  },
+  {
+    "id": "b05_q07",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D20)"
+    },
+    "enunciado": "Calcule o resultado de (−5) × 3 + 20 ÷ (−4).",
+    "alternativas": [
+      "−10",
+      "10",
+      "−20",
+      "20"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (−5) × 3 = −15 e 20 ÷ (−4) = −5. Somando: −15 + (−5) = −20.",
+    "explicacao_erro": "A resposta certa é −20. Resolva (−5) × 3 = −15 e 20 ÷ (−4) = −5 separadamente, depois junte: −15 − 5 = −20.",
+    "explicacao_alternativas": {
+      "A": "O sinal da divisão está errado: 20 ÷ (−4) = −5, então −15 − 5 = −20.",
+      "B": "O produto (−5) × 3 é negativo: −15, e não +15.",
+      "D": "Os dois resultados são negativos (−15 e −5), então a soma é negativa."
+    }
+  },
+  {
+    "id": "b05_q09",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D20)"
+    },
+    "enunciado": "Resolva: 10 − [6 − (4 − 9)].",
+    "alternativas": [
+      "9",
+      "21",
+      "−1",
+      "1"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Parênteses: 4 − 9 = −5. Colchetes: 6 − (−5) = 11. Final: 10 − 11 = −1.",
+    "explicacao_erro": "A resposta certa é −1. Dentro dos parênteses dá −5; nos colchetes temos 6 − (−5) = 11; por fim, 10 − 11 = −1.",
+    "explicacao_alternativas": {
+      "A": "(4 − 9) dá −5, e 6 − (−5) = 11: dois sinais de menos viram mais.",
+      "B": "Foi feito 10 + 11. O sinal antes dos colchetes é de menos: 10 − 11.",
+      "D": "10 − 11 dá negativo, pois 11 é maior que 10."
+    }
+  },
+  {
+    "id": "b05_q12",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D20)"
+    },
+    "enunciado": "Calcule o valor de (−3) × (−4 + 7) − (−15) ÷ 3.",
+    "alternativas": [
+      "−4",
+      "−14",
+      "14",
+      "4"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Parênteses: −4 + 7 = 3. Multiplicação: (−3) × 3 = −9. Divisão: (−15) ÷ 3 = −5. Final: −9 − (−5) = −9 + 5 = −4.",
+    "explicacao_erro": "A resposta certa é −4. Temos (−3) × 3 − (−5) = −9 + 5 = −4.",
+    "explicacao_alternativas": {
+      "B": "− (−5) vira +5: −9 + 5 = −4.",
+      "C": "(−3) × 3 é −9, e − (−5) é +5: −9 + 5 = −4.",
+      "D": "−9 + 5 dá negativo, pois 9 é maior que 5."
+    }
+  },
+  {
+    "id": "b05_q14",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D20)"
+    },
+    "enunciado": "Onde devemos colocar parênteses na expressão 20 − 8 ÷ 2 + 2 para que o resultado seja 8?",
+    "alternativas": [
+      "20 − (8 ÷ 2 + 2)",
+      "(20 − 8) ÷ 2 + 2",
+      "20 − 8 ÷ (2 + 2)",
+      "(20 − 8 ÷ 2) + 2"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! (20 − 8) ÷ 2 + 2 = 12 ÷ 2 + 2 = 6 + 2 = 8.",
+    "explicacao_erro": "A resposta certa é (20 − 8) ÷ 2 + 2. Calculando: 12 ÷ 2 + 2 = 6 + 2 = 8.",
+    "explicacao_alternativas": {
+      "A": "Teste: 8 ÷ 2 + 2 = 6, e 20 − 6 = 14, e não 8.",
+      "C": "Teste: 2 + 2 = 4, 8 ÷ 4 = 2, e 20 − 2 = 18, e não 8.",
+      "D": "Teste: 20 − 4 = 16, e 16 + 2 = 18, e não 8."
+    }
+  },
+  {
+    "id": "b07_q02",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Calcule <span class=\"frac\"><span>7</span><span>9</span></span> − <span class=\"frac\"><span>4</span><span>9</span></span> e simplifique o resultado.",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>9</span></span>",
+      "<span class=\"frac\"><span>11</span><span>9</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>18</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>7</span><span>9</span></span> − <span class=\"frac\"><span>4</span><span>9</span></span> = <span class=\"frac\"><span>3</span><span>9</span></span>. Simplificando por 3, obtemos <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>3</span></span>. Subtraindo os numeradores temos <span class=\"frac\"><span>3</span><span>9</span></span>, que dividido por 3 em cima e embaixo dá <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "explicacao_alternativas": {
+      "A": "A subtração está certa (3/9), mas o enunciado pede o resultado simplificado: dividindo por 3, 3/9 = 1/3.",
+      "B": "Foi feita a soma. A conta é subtração: 7 − 4 = 3.",
+      "D": "Os denominadores foram somados. Com denominadores iguais, o 9 se mantém."
+    }
+  },
+  {
+    "id": "b07_q04",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Qual fração falta para completar um inteiro em <span class=\"frac\"><span>5</span><span>8</span></span> + ___ = 1?",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>13</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Um inteiro equivale a <span class=\"frac\"><span>8</span><span>8</span></span>. Fazendo <span class=\"frac\"><span>8</span><span>8</span></span> − <span class=\"frac\"><span>5</span><span>8</span></span>, obtemos <span class=\"frac\"><span>3</span><span>8</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>8</span></span>. Como 1 inteiro = <span class=\"frac\"><span>8</span><span>8</span></span>, faltam 8 − 5 = 3 oitavos (<span class=\"frac\"><span>3</span><span>8</span></span>).",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>5</span><span>8</span></span> é o que já existe. Falta o que completa <span class=\"frac\"><span>8</span><span>8</span></span>.",
+      "C": "Foi somado <span class=\"frac\"><span>5</span><span>8</span></span> + 1. Para achar o que falta, subtrai-se: 1 − <span class=\"frac\"><span>5</span><span>8</span></span>.",
+      "D": "O denominador continua 8: as partes ainda são oitavos."
+    }
+  },
+  {
+    "id": "b07_q07",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Qual é o resultado de <span class=\"frac\"><span>3</span><span>4</span></span> − <span class=\"frac\"><span>1</span><span>2</span></span>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>2</span></span>",
+      "<span class=\"frac\"><span>5</span><span>4</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3</span><span>4</span></span> − <span class=\"frac\"><span>2</span><span>4</span></span> = <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>4</span></span>. Transformando <span class=\"frac\"><span>1</span><span>2</span></span> em <span class=\"frac\"><span>2</span><span>4</span></span>, subtraímos: <span class=\"frac\"><span>3</span><span>4</span></span> − <span class=\"frac\"><span>2</span><span>4</span></span> = <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foram subtraídos cima com cima e baixo com baixo. Troque <span class=\"frac\"><span>1</span><span>2</span></span> por <span class=\"frac\"><span>2</span><span>4</span></span> antes.",
+      "B": "Foi feita a soma. A conta é subtração: <span class=\"frac\"><span>3</span><span>4</span></span> − <span class=\"frac\"><span>2</span><span>4</span></span>.",
+      "C": "Foi feito 3 − 1 sem converter <span class=\"frac\"><span>1</span><span>2</span></span> em <span class=\"frac\"><span>2</span><span>4</span></span>."
+    }
+  },
+  {
+    "id": "b07_q09",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Calcule <span class=\"frac\"><span>1</span><span>3</span></span> + <span class=\"frac\"><span>2</span><span>5</span></span>.",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>15</span></span>",
+      "<span class=\"frac\"><span>11</span><span>15</span></span>",
+      "<span class=\"frac\"><span>7</span><span>15</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Com denominador comum 15: <span class=\"frac\"><span>1</span><span>3</span></span> = <span class=\"frac\"><span>5</span><span>15</span></span> e <span class=\"frac\"><span>2</span><span>5</span></span> = <span class=\"frac\"><span>6</span><span>15</span></span>. Somando: <span class=\"frac\"><span>5</span><span>15</span></span> + <span class=\"frac\"><span>6</span><span>15</span></span> = <span class=\"frac\"><span>11</span><span>15</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>11</span><span>15</span></span>. O MMC de 3 e 5 é 15: <span class=\"frac\"><span>5</span><span>15</span></span> + <span class=\"frac\"><span>6</span><span>15</span></span> = <span class=\"frac\"><span>11</span><span>15</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foram somados cima com cima e baixo com baixo. Iguale os denominadores para 15.",
+      "B": "Só o denominador foi trocado. Os numeradores também mudam: <span class=\"frac\"><span>5</span><span>15</span></span> e <span class=\"frac\"><span>6</span><span>15</span></span>.",
+      "D": "Só <span class=\"frac\"><span>1</span><span>3</span></span> foi convertida. <span class=\"frac\"><span>2</span><span>5</span></span> também vira <span class=\"frac\"><span>6</span><span>15</span></span>."
+    }
+  },
+  {
+    "id": "b07_q13",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Calcule o valor da expressão: 2 − <span class=\"frac\"><span>3</span><span>5</span></span> + <span class=\"frac\"><span>1</span><span>10</span></span>.",
+    "alternativas": [
+      "0",
+      "<span class=\"frac\"><span>17</span><span>10</span></span>",
+      "<span class=\"frac\"><span>13</span><span>10</span></span>",
+      "<span class=\"frac\"><span>3</span><span>2</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Escrevendo todos com denominador 10: <span class=\"frac\"><span>20</span><span>10</span></span> − <span class=\"frac\"><span>6</span><span>10</span></span> + <span class=\"frac\"><span>1</span><span>10</span></span> = <span class=\"frac\"><span>15</span><span>10</span></span>, que simplificado por 5 é <span class=\"frac\"><span>3</span><span>2</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>2</span></span>. Como 2 = <span class=\"frac\"><span>20</span><span>10</span></span> e <span class=\"frac\"><span>3</span><span>5</span></span> = <span class=\"frac\"><span>6</span><span>10</span></span>, temos <span class=\"frac\"><span>20</span><span>10</span></span> − <span class=\"frac\"><span>6</span><span>10</span></span> + <span class=\"frac\"><span>1</span><span>10</span></span> = <span class=\"frac\"><span>15</span><span>10</span></span> = <span class=\"frac\"><span>3</span><span>2</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Os numeradores foram operados sem igualar os denominadores. O 2 vale <span class=\"frac\"><span>20</span><span>10</span></span>.",
+      "B": "Confira: 2 = <span class=\"frac\"><span>20</span><span>10</span></span> e <span class=\"frac\"><span>3</span><span>5</span></span> = <span class=\"frac\"><span>6</span><span>10</span></span>; <span class=\"frac\"><span>20</span><span>10</span></span> − <span class=\"frac\"><span>6</span><span>10</span></span> + <span class=\"frac\"><span>1</span><span>10</span></span> = <span class=\"frac\"><span>15</span><span>10</span></span>.",
+      "C": "O + <span class=\"frac\"><span>1</span><span>10</span></span> foi subtraído. Ele é somado: <span class=\"frac\"><span>14</span><span>10</span></span> + <span class=\"frac\"><span>1</span><span>10</span></span>."
+    }
+  },
+  {
+    "id": "b07_q15",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "Qual fração somada com <span class=\"frac\"><span>2</span><span>3</span></span> resulta em <span class=\"frac\"><span>5</span><span>4</span></span>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>1</span></span>",
+      "<span class=\"frac\"><span>1</span><span>12</span></span>",
+      "<span class=\"frac\"><span>23</span><span>12</span></span>",
+      "<span class=\"frac\"><span>7</span><span>12</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Fazemos <span class=\"frac\"><span>5</span><span>4</span></span> − <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>15</span><span>12</span></span> − <span class=\"frac\"><span>8</span><span>12</span></span> = <span class=\"frac\"><span>7</span><span>12</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>7</span><span>12</span></span>. Para descobrir o valor que falta, subtraímos: <span class=\"frac\"><span>5</span><span>4</span></span> − <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>15</span><span>12</span></span> − <span class=\"frac\"><span>8</span><span>12</span></span> = <span class=\"frac\"><span>7</span><span>12</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foram subtraídos cima com cima e baixo com baixo. Use denominador 12.",
+      "B": "Só o denominador foi trocado. Os numeradores também mudam: <span class=\"frac\"><span>15</span><span>12</span></span> e <span class=\"frac\"><span>8</span><span>12</span></span>.",
+      "C": "Foi feita a soma. Para achar o que falta, subtrai-se: <span class=\"frac\"><span>5</span><span>4</span></span> − <span class=\"frac\"><span>2</span><span>3</span></span>."
+    }
+  },
+  {
+    "id": "b08_q01",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Qual é o resultado da multiplicação (<span class=\"frac\"><span>2</span><span>3</span></span>) × (<span class=\"frac\"><span>4</span><span>5</span></span>)?",
+    "alternativas": [
+      "<span class=\"frac\"><span>6</span><span>8</span></span>",
+      "<span class=\"frac\"><span>8</span><span>15</span></span>",
+      "<span class=\"frac\"><span>10</span><span>12</span></span>",
+      "<span class=\"frac\"><span>8</span><span>8</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Multiplicamos numerador com numerador (2 × 4 = 8) e denominador com denominador (3 × 5 = 15).",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>8</span><span>15</span></span>. Na multiplicação de frações, multiplicamos cima com cima (2 × 4 = 8) e baixo com baixo (3 × 5 = 15).",
+    "explicacao_alternativas": {
+      "A": "Foram somados cima com cima e baixo com baixo. Na multiplicação, multiplica-se.",
+      "C": "A multiplicação foi feita em cruz. É cima com cima e baixo com baixo.",
+      "D": "Os denominadores foram somados. Eles também são multiplicados: 3 × 5."
+    }
+  },
+  {
+    "id": "b08_q05",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Qual é o resultado da divisão (<span class=\"frac\"><span>1</span><span>2</span></span>) ÷ (<span class=\"frac\"><span>1</span><span>4</span></span>)?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>8</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "2",
+      "4"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Mantemos <span class=\"frac\"><span>1</span><span>2</span></span> e multiplicamos pelo inverso de <span class=\"frac\"><span>1</span><span>4</span></span> (que é <span class=\"frac\"><span>4</span><span>1</span></span>): (<span class=\"frac\"><span>1</span><span>2</span></span>) × 4 = 2.",
+    "explicacao_erro": "A resposta certa é 2. Pense: quantas vezes <span class=\"frac\"><span>1</span><span>4</span></span> cabe dentro de <span class=\"frac\"><span>1</span><span>2</span></span>? Duas vezes! Pela regra: (<span class=\"frac\"><span>1</span><span>2</span></span>) × (<span class=\"frac\"><span>4</span><span>1</span></span>) = <span class=\"frac\"><span>4</span><span>2</span></span> = 2.",
+    "explicacao_alternativas": {
+      "A": "Foi feita a multiplicação. Na divisão, inverte-se a segunda fração.",
+      "B": "A ordem foi trocada: a conta é <span class=\"frac\"><span>1</span><span>2</span></span> ÷ <span class=\"frac\"><span>1</span><span>4</span></span>, e não <span class=\"frac\"><span>1</span><span>4</span></span> ÷ <span class=\"frac\"><span>1</span><span>2</span></span>.",
+      "D": "Faltou multiplicar pelo <span class=\"frac\"><span>1</span><span>2</span></span>: <span class=\"frac\"><span>1</span><span>2</span></span> × 4 = 2."
+    }
+  },
+  {
+    "id": "b08_q06",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Calcule (<span class=\"frac\"><span>3</span><span>4</span></span>) × (<span class=\"frac\"><span>8</span><span>9</span></span>) e simplifique o resultado.",
+    "alternativas": [
+      "<span class=\"frac\"><span>24</span><span>36</span></span>",
+      "<span class=\"frac\"><span>11</span><span>13</span></span>",
+      "<span class=\"frac\"><span>3</span><span>2</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3 × 8</span><span>4 × 9</span></span> = <span class=\"frac\"><span>24</span><span>36</span></span>. Simplificando por 12, chegamos a <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>2</span><span>3</span></span>. O produto dá <span class=\"frac\"><span>24</span><span>36</span></span>, mas é preciso simplificar dividindo cima e baixo por 12 para obter <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Faltou simplificar: dividindo por 12, fica <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "B": "Foram somados cima com cima e baixo com baixo. Na multiplicação, multiplica-se.",
+      "C": "Numerador e denominador foram trocados: <span class=\"frac\"><span>24</span><span>36</span></span> simplifica para <span class=\"frac\"><span>2</span><span>3</span></span>."
+    }
+  },
+  {
+    "id": "b08_q07",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Qual é o resultado de (<span class=\"frac\"><span>4</span><span>5</span></span>) ÷ (<span class=\"frac\"><span>2</span><span>3</span></span>)?",
+    "alternativas": [
+      "<span class=\"frac\"><span>8</span><span>15</span></span>",
+      "<span class=\"frac\"><span>6</span><span>5</span></span>",
+      "<span class=\"frac\"><span>5</span><span>6</span></span>",
+      "<span class=\"frac\"><span>6</span><span>8</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! (<span class=\"frac\"><span>4</span><span>5</span></span>) × (<span class=\"frac\"><span>3</span><span>2</span></span>) = <span class=\"frac\"><span>12</span><span>10</span></span>, que simplificado por 2 é <span class=\"frac\"><span>6</span><span>5</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>6</span><span>5</span></span>. Invertemos a segunda fração e multiplicamos: (<span class=\"frac\"><span>4</span><span>5</span></span>) × (<span class=\"frac\"><span>3</span><span>2</span></span>) = <span class=\"frac\"><span>12</span><span>10</span></span> = <span class=\"frac\"><span>6</span><span>5</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foi feita a multiplicação sem inverter a segunda fração.",
+      "C": "A primeira fração foi invertida. Só a segunda se inverte.",
+      "D": "Foram somados cima com cima e baixo com baixo. Na divisão, multiplica-se pelo inverso."
+    }
+  },
+  {
+    "id": "b08_q11",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Calcule (<span class=\"frac\"><span>5</span><span>6</span></span>) ÷ 5.",
+    "alternativas": [
+      "<span class=\"frac\"><span>25</span><span>6</span></span>",
+      "<span class=\"frac\"><span>1</span><span>30</span></span>",
+      "<span class=\"frac\"><span>6</span><span>25</span></span>",
+      "<span class=\"frac\"><span>1</span><span>6</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Dividir por 5 é multiplicar por <span class=\"frac\"><span>1</span><span>5</span></span>: (<span class=\"frac\"><span>5</span><span>6</span></span>) × (<span class=\"frac\"><span>1</span><span>5</span></span>) = <span class=\"frac\"><span>5</span><span>30</span></span> = <span class=\"frac\"><span>1</span><span>6</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>6</span></span>. Como 5 = <span class=\"frac\"><span>5</span><span>1</span></span>, invertemos para <span class=\"frac\"><span>1</span><span>5</span></span>: (<span class=\"frac\"><span>5</span><span>6</span></span>) × (<span class=\"frac\"><span>1</span><span>5</span></span>) = <span class=\"frac\"><span>1</span><span>6</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foi feita a multiplicação. Dividir por 5 é multiplicar por <span class=\"frac\"><span>1</span><span>5</span></span>.",
+      "B": "O 5 foi aplicado duas vezes. Basta <span class=\"frac\"><span>5</span><span>6</span></span> × <span class=\"frac\"><span>1</span><span>5</span></span> = <span class=\"frac\"><span>5</span><span>30</span></span> = <span class=\"frac\"><span>1</span><span>6</span></span>.",
+      "C": "A primeira fração foi invertida. Só o 5 se inverte, virando <span class=\"frac\"><span>1</span><span>5</span></span>."
+    }
+  },
+  {
+    "id": "b08_q14",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "Calcule o valor de (<span class=\"frac\"><span>2</span><span>3</span></span>) × (<span class=\"frac\"><span>3</span><span>4</span></span>) ÷ (<span class=\"frac\"><span>1</span><span>2</span></span>).",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>4</span><span>9</span></span>",
+      "1",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (<span class=\"frac\"><span>2</span><span>3</span></span>) × (<span class=\"frac\"><span>3</span><span>4</span></span>) = <span class=\"frac\"><span>6</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>. Depois, (<span class=\"frac\"><span>1</span><span>2</span></span>) ÷ (<span class=\"frac\"><span>1</span><span>2</span></span>) = 1.",
+    "explicacao_erro": "A resposta certa é 1. A multiplicação inicial dá <span class=\"frac\"><span>6</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>; dividindo <span class=\"frac\"><span>1</span><span>2</span></span> por <span class=\"frac\"><span>1</span><span>2</span></span> obtemos 1.",
+    "explicacao_alternativas": {
+      "A": "Foi feita a multiplicação por <span class=\"frac\"><span>1</span><span>2</span></span>. Dividir por <span class=\"frac\"><span>1</span><span>2</span></span> é multiplicar por 2.",
+      "B": "A divisão foi feita antes da multiplicação. Resolve-se da esquerda para a direita.",
+      "D": "<span class=\"frac\"><span>1</span><span>2</span></span> é só o resultado da multiplicação. Falta dividir por <span class=\"frac\"><span>1</span><span>2</span></span>."
+    }
+  },
+  {
+    "id": "b09_q01",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Qual é o resultado de 3,4 + 2,35?",
+    "alternativas": [
+      "5,39",
+      "5,75",
+      "2,69",
+      "57,5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Alinhando a vírgula, 3,40 + 2,35 = 5,75.",
+    "explicacao_erro": "A resposta certa é 5,75. Complete com zero para igualar as casas: 3,40 + 2,35 = 5,75 (não some 4 com 35!).",
+    "explicacao_alternativas": {
+      "A": "Foi somado 4 com 35. Escreva 3,40 e some vírgula sob vírgula.",
+      "C": "O 3,4 foi alinhado pela direita, como se fosse 0,34. Alinhe vírgula sob vírgula.",
+      "D": "A vírgula ficou no lugar errado: 3,40 + 2,35 = 5,75."
+    }
+  },
+  {
+    "id": "b09_q02",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Calcule 8,6 − 3,2.",
+    "alternativas": [
+      "5,8",
+      "5,4",
+      "11,8",
+      "4,4"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 6 − 2 = 4 décimos e 8 − 3 = 5 inteiros: 5,4.",
+    "explicacao_erro": "A resposta certa é 5,4. Subtraia décimo de décimo (6 − 2 = 4) e inteiro de inteiro (8 − 3 = 5).",
+    "explicacao_alternativas": {
+      "A": "Nos décimos foi feito 6 + 2. O certo é 6 − 2 = 4.",
+      "C": "Foi feita a soma. A conta é subtração.",
+      "D": "Foi feita uma troca desnecessária: 6 é maior que 2, então não se empresta do inteiro."
+    }
+  },
+  {
+    "id": "b09_q04",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Qual é o resultado de 4,28 × 10?",
+    "alternativas": [
+      "428",
+      "42,8",
+      "0,428",
+      "4,280"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Multiplicar por 10 desloca a vírgula uma casa para a direita: 42,8.",
+    "explicacao_erro": "A resposta certa é 42,8. Ao multiplicar por 10, a vírgula anda 1 casa para a direita.",
+    "explicacao_alternativas": {
+      "A": "A vírgula andou 2 casas (isso é × 100).",
+      "C": "A vírgula andou para a esquerda (isso é ÷ 10).",
+      "D": "Um zero no fim não muda o número: 4,280 = 4,28."
+    }
+  },
+  {
+    "id": "b09_q07",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Qual é o produto 1,4 × 0,6?",
+    "alternativas": [
+      "8,4",
+      "84",
+      "0,84",
+      "2,0"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 14 × 6 = 84. Como há 2 casas decimais no total (1 em cada fator), o resultado é 0,84.",
+    "explicacao_erro": "A resposta certa é 0,84. Multiplique 14 × 6 = 84 e conte 2 casas decimais da direita para a esquerda: 0,84.",
+    "explicacao_alternativas": {
+      "A": "Foi contada só 1 casa decimal. 1,4 e 0,6 têm 2 casas juntos.",
+      "B": "A vírgula foi esquecida: 14 × 6 = 84, mas 1,4 e 0,6 têm 2 casas decimais juntos.",
+      "D": "Foi feita a soma. A conta é multiplicação."
+    }
+  },
+  {
+    "id": "b09_q10",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Calcule 7,5 ÷ 1,5.",
+    "alternativas": [
+      "0,5",
+      "50",
+      "6",
+      "5"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Igualando as casas decimais (eliminando a vírgula), 75 ÷ 15 = 5.",
+    "explicacao_erro": "A resposta certa é 5. Multiplicando ambos por 10 para tirar a vírgula, temos 75 ÷ 15 = 5.",
+    "explicacao_alternativas": {
+      "A": "A vírgula ficou errada: 75 ÷ 15 = 5.",
+      "B": "Só o 7,5 virou 75. Os dois números precisam ser multiplicados por 10.",
+      "C": "Foi feita a subtração. A conta é divisão."
+    }
+  },
+  {
+    "id": "b09_q14",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "Calcule o valor da expressão: 3,5 × 2 − 1,25 × 4.",
+    "alternativas": [
+      "2",
+      "23",
+      "10,5",
+      "3"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 3,5 × 2 = 7,0 e 1,25 × 4 = 5,0. Subtraindo: 7,0 − 5,0 = 2.",
+    "explicacao_erro": "A resposta certa é 2. Resolva as multiplicações primeiro: 3,5 × 2 = 7 e 1,25 × 4 = 5; depois faça 7 − 5 = 2.",
+    "explicacao_alternativas": {
+      "B": "A subtração foi feita antes da última multiplicação. Multiplicações vêm primeiro.",
+      "C": "A subtração foi feita antes: 3,5 × (2 − 1,25) × 4. As multiplicações vêm primeiro: 7 − 5 = 2.",
+      "D": "1,25 × 4 = 5, e não 4."
+    }
+  },
+  {
+    "id": "9N1.5_q001",
+    "habilidade": "9N1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia",
+      "referencia": "exemplo do formato 2027 (parte 1b), aprovado pelo professor em 09/12/2026"
+    },
     "enunciado": "Calcule −<span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>2</span></span>. Escreva a resposta como fração.",
     "resposta": "-1/4",
     "erros_previstos": [
-      { "resposta": "1/4", "motivo": "O sinal ficou de fora: −3/4 é maior em módulo que 1/2, então o resultado é negativo." },
-      { "resposta": "-2/6", "motivo": "Numeradores e denominadores foram somados entre si. Antes de somar, as frações precisam ter o mesmo denominador." }
+      {
+        "resposta": "1/4",
+        "motivo": "O sinal ficou de fora: −3/4 é maior em módulo que 1/2, então o resultado é negativo."
+      },
+      {
+        "resposta": "-2/6",
+        "motivo": "Numeradores e denominadores foram somados entre si. Antes de somar, as frações precisam ter o mesmo denominador."
+      }
     ],
     "explicacao_acerto": "Correto! Com denominador 4: −<span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>2</span><span>4</span></span> = −<span class=\"frac\"><span>1</span><span>4</span></span>.",
     "explicacao_erro": "Escreva <span class=\"frac\"><span>1</span><span>2</span></span> como <span class=\"frac\"><span>2</span><span>4</span></span> para ter o mesmo denominador. Depois, −3 + 2 = −1, então o resultado é −<span class=\"frac\"><span>1</span><span>4</span></span>."

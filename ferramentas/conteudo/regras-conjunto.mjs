@@ -42,13 +42,15 @@ export function conferirConjunto(questoes) {
 const palavras = (t) => String(t).replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length;
 const texto = (v) => typeof v === 'string' && v.trim() !== '';
 
-// Lição: { habilidade, titulo, provisoria?, telas: [...], ficha: [3 a 6 textos] }.
+// Lição: { id, habilidade, titulo, provisoria?, telas: [...], ficha: [3 a 6 textos] }. O arquivo licoes/<habilidade>.json é uma lista:
+// a habilidade pode ter várias lições provisórias (as antigas b01...b10), mas só uma definitiva (conferido em conferirLicoes).
 // Telas: { tipo: "texto", texto, figura? } | { tipo: "exemplo", titulo, enunciado, passos[] } | { tipo: "guiado", questao, dica }.
 // Lição provisória (convertida das 10 atuais) pode ficar sem guiado e sem ficha até a Fase 7.
 export function conferirLicao(l, ctx) {
   const p = [];
   if (!ctx.habilidades.has(l.habilidade)) p.push(`habilidade "${l.habilidade}" não está na matriz nem no indice.json`);
   if (l.habilidadeDoArquivo && l.habilidade !== l.habilidadeDoArquivo) p.push(`está no arquivo ${l.arquivo}, mas a habilidade é ${l.habilidade}`);
+  if (!texto(l.id)) p.push('sem "id"');
   if (!texto(l.titulo)) p.push('sem "titulo"');
   if (!Array.isArray(l.telas) || !l.telas.length) return [...p, 'sem "telas"'];
   l.telas.forEach((t, i) => {
@@ -68,6 +70,20 @@ export function conferirLicao(l, ctx) {
   if (!l.provisoria) {
     if (!l.telas.some((t) => t.tipo === 'guiado')) p.push('falta a tela "guiado" (só a lição provisória pode ficar sem)');
     if (!Array.isArray(l.ficha) || l.ficha.length < 3 || l.ficha.length > 6 || !l.ficha.every(texto)) p.push('"ficha" precisa de 3 a 6 itens');
+  }
+  return p;
+}
+
+// Conjunto das lições: IDs únicos e no máximo uma lição definitiva (não provisória) por habilidade.
+export function conferirLicoes(licoes) {
+  const p = [], ids = new Set(), definitivas = new Set();
+  for (const l of licoes) {
+    if (l.id && ids.has(l.id)) p.push(`lição ${l.id}: ID repetido`);
+    ids.add(l.id);
+    if (!l.provisoria) {
+      if (definitivas.has(l.habilidade)) p.push(`${l.habilidade}: mais de uma lição definitiva (só as provisórias podem ser várias)`);
+      definitivas.add(l.habilidade);
+    }
   }
   return p;
 }

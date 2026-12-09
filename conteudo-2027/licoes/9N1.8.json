@@ -1,0 +1,52 @@
+[
+  {
+    "id": "b06",
+    "habilidade": "9N1.8",
+    "titulo": "Frações: representação, equivalência e comparação",
+    "provisoria": true,
+    "telas": [
+      {
+        "tipo": "texto",
+        "texto": "Uma fração representa uma ou mais partes iguais de um todo dividido. O número de baixo (denominador) diz em quantas partes iguais o todo foi dividido; o de cima (numerador) diz quantas partes pegamos."
+      },
+      {
+        "tipo": "texto",
+        "texto": "Frações equivalentes representam a mesma quantidade mesmo com números diferentes. Para encontrá-las, multiplicamos ou dividimos o numerador e o denominador pelo mesmo número (simplificação)."
+      },
+      {
+        "tipo": "texto",
+        "texto": "Para comparar duas frações com denominadores diferentes, podemos transformá-las em frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador para comparar os decimais."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Simplificação de fração",
+        "enunciado": "Encontre a fração irredutível equivalente a <span class=\"frac\"><span>18</span><span>24</span></span>.",
+        "passos": [
+          "Passo 1: Dividimos numerador e denominador por 6 (maior divisor comum): 18 ÷ 6 = 3 e 24 ÷ 6 = 4.",
+          "Passo 2: Como 3 e 4 não têm divisores comuns além de 1, <span class=\"frac\"><span>3</span><span>4</span></span> é irredutível.",
+          "Resposta: <span class=\"frac\"><span>3</span><span>4</span></span>."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Comparação de frações",
+        "enunciado": "Qual fração é maior: <span class=\"frac\"><span>2</span><span>3</span></span> ou <span class=\"frac\"><span>3</span><span>5</span></span>?",
+        "passos": [
+          "Passo 1: Igualamos os denominadores para 15: <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>10</span><span>15</span></span> e <span class=\"frac\"><span>3</span><span>5</span></span> = <span class=\"frac\"><span>9</span><span>15</span></span>.",
+          "Passo 2: Como <span class=\"frac\"><span>10</span><span>15</span></span> tem numerador maior que <span class=\"frac\"><span>9</span><span>15</span></span>, <span class=\"frac\"><span>2</span><span>3</span></span> é maior.",
+          "Resposta: <span class=\"frac\"><span>2</span><span>3</span></span>."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 3 — Problema contextualizado (SAEB)",
+        "enunciado": "Em uma turma de 30 alunos, 18 praticam algum esporte. Que fração irredutível representa os alunos que praticam esporte?",
+        "passos": [
+          "Passo 1: Montamos a fração parte/todo: <span class=\"frac\"><span>18</span><span>30</span></span>.",
+          "Passo 2: Simplificamos dividindo cima e baixo por 6: 18 ÷ 6 = 3 e 30 ÷ 6 = 5.",
+          "Resposta: <span class=\"frac\"><span>3</span><span>5</span></span>."
+        ]
+      }
+    ]
+  }
+]

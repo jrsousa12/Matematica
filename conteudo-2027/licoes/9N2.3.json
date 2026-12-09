@@ -1,0 +1,52 @@
+[
+  {
+    "id": "b10",
+    "habilidade": "9N2.3",
+    "titulo": "Porcentagem básica",
+    "provisoria": true,
+    "telas": [
+      {
+        "tipo": "texto",
+        "texto": "Porcentagem significa uma razão por 100. O símbolo % indica quantas partes estamos tomando de cada 100: por exemplo, 25% = <span class=\"frac\"><span>25</span><span>100</span></span> = 0,25."
+      },
+      {
+        "tipo": "texto",
+        "texto": "Algumas porcentagens são muito rápidas de calcular de cabeça: 50% é a metade (dividir por 2), 25% é um quarto (dividir por 4), 10% é a décima parte (dividir por 10) e 1% é dividir por 100."
+      },
+      {
+        "tipo": "texto",
+        "texto": "Em problemas de desconto, calculamos o valor da porcentagem e subtraímos do preço original. Em problemas de acréscimo ou juros, somamos ao valor inicial."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Cálculo direto de porcentagem",
+        "enunciado": "Calcule 20% de 150.",
+        "passos": [
+          "Passo 1: Sabemos que 10% de 150 é 150 ÷ 10 = 15.",
+          "Passo 2: Como 20% é o dobro de 10%, fazemos 15 × 2 = 30.",
+          "Resposta: 30."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Desconto em compra (SAEB)",
+        "enunciado": "Uma jaqueta de R$ 160,00 está com 25% de desconto à vista. Quanto custará a jaqueta com o desconto?",
+        "passos": [
+          "Passo 1: Calculamos 25% de 160 (um quarto de 160): 160 ÷ 4 = 40 reais de desconto.",
+          "Passo 2: Subtraímos o desconto do valor original: 160 − 40 = 120.",
+          "Resposta: R$ 120,00."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 3 — Taxa percentual (parte pelo todo)",
+        "enunciado": "Em uma prova de 25 questões, Lucas acertou 20. Qual foi sua porcentagem de acertos?",
+        "passos": [
+          "Passo 1: Montamos a fração de acertos: <span class=\"frac\"><span>20</span><span>25</span></span>.",
+          "Passo 2: Multiplicamos cima e baixo por 4 para o denominador virar 100: <span class=\"frac\"><span>20 × 4</span><span>25 × 4</span></span> = <span class=\"frac\"><span>80</span><span>100</span></span>.",
+          "Resposta: 80%."
+        ]
+      }
+    ]
+  }
+]

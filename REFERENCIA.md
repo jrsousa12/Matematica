@@ -47,6 +47,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 - **Matriz oficial do 9º ano** (04/12/2026, Fase 0, parte 1): fonte é a "Matriz de Referência de Matemática – BNCC" do Inep (2022, Quadro 3, enviada pelo professor como a matriz do Saeb para 2027). Transcrita em `materiais/habilidades.json`: 59 habilidades (Números 15, Álgebra 13, Geometria 18, Grandezas e Medidas 4, Probabilidade e Estatística 9), código oficial (ex.: `9N2.3`) como ID. O arquivo fica em `materiais/` até a Fase 1 definir o formato do app; os espaços colados do PDF foram corrigidos, sem mudar palavras.
 - **Fase 0 validada** (09/12/2026): encaixe das 150 questões como proposto; bimestres com 11, 17, 17 e 14 habilidades (gráficos 9E1.2 e 9E2.1 passaram para o 2º, antes de médias); SAEB 2027 pela saída A (4º bimestre liberado nas primeiras 4 semanas); a escola não segue livro didático. Plano da Fase 1 em `materiais/plano-fase1.md`, validado no mesmo dia: pasta separada `conteudo-2027/` (um arquivo por habilidade, app sem mudança até a Fase 3); 3 tipos (múltipla escolha, numérica, verdadeiro ou falso) e figura opcional em qualquer um; numérica aceita formas equivalentes salvo quando a questão pede uma forma; V/F com uma afirmação; 10 lições atuais viram provisórias do 1º bimestre; dificuldade por proporção por habilidade (~1/3, 2/5, 1/4).
 - **Parte 1b da Fase 1** (09/12/2026): `forma` da numérica só tem `fracao_irredutivel` e `decimal`; um separador sozinho é decimal; o módulo `resposta-numerica.js` fica no app (lista `ARQUIVOS`, sem subir `VERSAO`, como as figuras) para o app e os conferidores usarem o mesmo código; `conferir-figuras` também olha `conteudo-2027/`.
+- **Parte 1c da Fase 1** (09/12/2026): as 4 questões de exemplo e a regra "1.250 = 1,25" foram aprovadas. As 150 questões migradas mantêm o ID e o texto; ganham `fonte: autoral` com a referência "app 2026, bloco N (descritor antigo DNN)". **Várias lições por habilidade:** `licoes/<habilidade>.json` vira lista; cada lição tem `id`; só as provisórias podem ser várias (uma definitiva por habilidade). Sem cópias: lições dos blocos 1–5 e 7–9 em 9N1.5, bloco 6 em 9N1.8, bloco 10 em 9N2.3; as outras habilidades (ex.: 9N2.1) ficam sem lição até a Fase 7. O equilíbrio de letras, que era por bloco, passou a ser por habilidade e dá AVISO em 9N1.5 e 9N2.1 (decisão do professor).
 
 ## Formato do conteúdo (o que `seed.js` espera)
 
@@ -103,7 +104,8 @@ O app ainda não lê esta pasta (passa a ler na Fase 3). Leitor único: `ferrame
 `ferramentas/conteudo/regras-questao.mjs` e `regras-conjunto.mjs`; conferidor `ferramentas/conferir-estrutura-2027.mjs` (no `verificar.mjs`).
 
 - `indice.json`: `content_version` e `habilidades: [{ codigo, titulo, bimestre, ordem }]` (as 59 da matriz, gerado de `materiais/distribuicao-bimestres.md`).
-- `questoes/<habilidade>.json`: lista de questões da habilidade (ex.: `questoes/9N1.5.json`). `licoes/<habilidade>.json`: uma lição.
+- `questoes/<habilidade>.json`: lista de questões da habilidade (ex.: `questoes/9N1.5.json`). `licoes/<habilidade>.json`: lista de lições (várias provisórias, no máximo uma definitiva).
+- Migração do conteúdo antigo: `node ferramentas/migrar-2027.mjs [--teste]` (encaixe lido de `materiais/encaixe-questoes.md`; pode rodar de novo, não duplica e mantém as questões novas).
 
 Campos de toda questão: `id` (antigas mantêm `b06_q01`; novas `9N1.5_q001`), `habilidade` (igual ao nome do arquivo),
 `tipo`, `dificuldade` (`facil`/`media`/`dificil`), `contextualizada`, `uso` (`pratica`/`diagnostica`), `ativa` (nunca apagar, só `false`),
@@ -120,7 +122,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
   vírgula ou ponto, fração `a/b`, `-` ou `−`. Um único `.` ou `,` é decimal (`1.250` = 1,25); com os dois (`1.250,5`), o ponto separa milhar.
   Sem `forma`, vale qualquer escrita equivalente (0,5 = 1/2 = 2/4). Texto que não é número não conta como erro: o app pede de novo.
   Valor certo na forma errada mostra "o valor está certo, mas a questão pede...". Erro previsto casa por valor.
-- **Lição:** `{ habilidade, titulo, provisoria?, telas, ficha }`. Telas: `{ tipo: "texto", texto (até 40 palavras), figura? }`,
+- **Lição:** `{ id, habilidade, titulo, provisoria?, telas, ficha }` (`id`: `b01`...`b10` nas antigas). Telas: `{ tipo: "texto", texto (até 40 palavras), figura? }`,
   `{ tipo: "exemplo", titulo, enunciado, passos }`, `{ tipo: "guiado", questao (sem id, regras do tipo), dica }`. `ficha`: 3 a 6 itens.
   Lição `provisoria: true` (as 10 atuais convertidas) pode ficar sem guiado e sem ficha até a Fase 7.
 - **Equilíbrio (AVISO), por habilidade, só questões de prática ativas:** dificuldade ~1/3, 2/5, 1/4 com folga de 12 pontos (a partir de 12 questões);

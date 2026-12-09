@@ -5,7 +5,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { lerConteudo } from './leitor.mjs';
 import { conferirQuestao } from './regras-questao.mjs';
-import { conferirConjunto, conferirLicao } from './regras-conjunto.mjs';
+import { conferirConjunto, conferirLicao, conferirLicoes } from './regras-conjunto.mjs';
+import { lerListaQuestoes, lerEncaixe, converterQuestao, converterLicao, juntar } from './migracao.mjs';
 
 const ctx = { habilidades: new Set(['9N1.5', '9N1.7']) };
 const base = {
@@ -67,7 +68,7 @@ test('conjunto: proporção de dificuldade, letras e V/F por habilidade', () => 
 });
 
 test('lição: telas, limite de palavras, guiado e ficha', () => {
-  const ok = { habilidade: '9N1.5', titulo: 'Somar', telas: [{ tipo: 'texto', texto: 'Somar é juntar.' },
+  const ok = { id: '9N1.5', habilidade: '9N1.5', titulo: 'Somar', telas: [{ tipo: 'texto', texto: 'Somar é juntar.' },
     { tipo: 'exemplo', titulo: 'Ex.', enunciado: '1 + 1', passos: ['Resposta: 2'] },
     { tipo: 'guiado', questao: num, dica: 'Conte nos dedos.' }], ficha: ['a', 'b', 'c'] };
   assert.deepEqual(conferirLicao(ok, ctx), []);
@@ -76,6 +77,11 @@ test('lição: telas, limite de palavras, guiado e ficha', () => {
   const longo = { tipo: 'texto', texto: 'palavra '.repeat(41) };
   assert.ok(conferirLicao({ ...ok, telas: [longo, ...ok.telas] }, ctx).some((p) => p.includes('máximo 40')));
   assert.ok(conferirLicao({ ...ok, telas: [{ tipo: 'video' }] }, ctx).some((p) => p.includes('não existe')));
+  assert.ok(conferirLicao({ ...ok, id: undefined }, ctx).some((p) => p.includes('"id"')));
+  const prov = { ...ok, id: 'b01', provisoria: true };
+  assert.deepEqual(conferirLicoes([prov, { ...prov, id: 'b02' }, ok]), [], 'várias provisórias e uma definitiva');
+  assert.ok(conferirLicoes([ok, { ...ok, id: 'outra' }]).some((p) => p.includes('mais de uma')));
+  assert.ok(conferirLicoes([prov, prov]).some((p) => p.includes('repetido')));
 });
 
 test('leitor aponta JSON quebrado e arquivo que não é lista', () => {
@@ -89,4 +95,25 @@ test('leitor aponta JSON quebrado e arquivo que não é lista', () => {
     assert.equal(c.erros.length, 2);
     assert.equal(c.questoes.length, 0);
   } finally { rmSync(dir, { recursive: true }); }
+});
+
+test('migração: encaixe, conversão de questão e lição, junção sem duplicar', () => {
+  assert.deepEqual(lerListaQuestoes('b06: 04; b10: 01 a 03, 05'), ['b06_q04', 'b10_q01', 'b10_q02', 'b10_q03', 'b10_q05']);
+  const md = '## Proposta por habilidade\n| 9N1.1 Escrever | 1 | b06: 04 |\n| 9N2.3 Porcentagem | 2 | b10: 01 a 02 |\n';
+  assert.equal(lerEncaixe(md).get('b10_q02'), '9N2.3');
+  assert.throws(() => lerEncaixe(md.replace('| 2 |', '| 3 |')), /diz 3/);
+  assert.throws(() => lerEncaixe(md.replace('b10: 01 a 02', 'b06: 04, 05')), /aparece em/);
+  const antiga = { id: 'b01_q01', bloco_id: 1, habilidade_saeb: 'D19', tipo: 'multipla_escolha', dificuldade: 'facil',
+    contextualizada: false, ativa: true, enunciado: 'Quanto é 1 + 1?', alternativas: me.alternativas, correta: 'A',
+    explicacao_acerto: 'Isso.', explicacao_erro: 'É 2.', explicacao_alternativas: me.explicacao_alternativas };
+  const nova = converterQuestao(antiga, '9N1.5');
+  assert.deepEqual(conferirQuestao(nova, ctx), []);
+  assert.equal(nova.bloco_id, undefined);
+  const licao = converterLicao({ bloco_id: 6, titulo: 'Frações', paragrafos: ['a', 'b'], exemplos: [{ titulo: 'E', enunciado: 'x', passos: ['y'] }] });
+  assert.equal(licao.id, 'b06');
+  assert.equal(licao.habilidade, '9N1.8');
+  assert.deepEqual(licao.telas.map((t) => t.tipo), ['texto', 'texto', 'exemplo']);
+  const junto = juntar([nova], [{ id: 'b01_q01' }, { id: '9N1.5_q001' }]);
+  assert.deepEqual(junto.map((q) => q.id), ['b01_q01', '9N1.5_q001']);
+  assert.equal(junto[0], nova, 'a antiga é substituída pela conversão nova');
 });

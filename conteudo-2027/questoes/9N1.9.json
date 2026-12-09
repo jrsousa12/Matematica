@@ -1,0 +1,58 @@
+[
+  {
+    "id": "b06_q09",
+    "habilidade": "9N1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D21)"
+    },
+    "enunciado": "Qual número decimal corresponde à fração <span class=\"frac\"><span>3</span><span>4</span></span>?",
+    "alternativas": [
+      "0,75",
+      "0,34",
+      "3,4",
+      "0,25"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Dividindo 3 por 4 obtemos 0,75.",
+    "explicacao_erro": "A resposta certa é 0,75. Uma fração representa uma divisão: 3 ÷ 4 = 0,75.",
+    "explicacao_alternativas": {
+      "B": "Os algarismos 3 e 4 foram juntados. A fração é a divisão 3 ÷ 4.",
+      "C": "Os algarismos 3 e 4 foram juntados. A fração é a divisão 3 ÷ 4.",
+      "D": "0,25 é <span class=\"frac\"><span>1</span><span>4</span></span>. <span class=\"frac\"><span>3</span><span>4</span></span> é três vezes isso: 0,75."
+    }
+  },
+  {
+    "id": "b10_q05",
+    "habilidade": "9N1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 10 (descritor antigo D28)"
+    },
+    "enunciado": "A fração <span class=\"frac\"><span>3</span><span>4</span></span> equivale a qual porcentagem?",
+    "alternativas": [
+      "34%",
+      "30%",
+      "25%",
+      "75%"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como <span class=\"frac\"><span>1</span><span>4</span></span> = 25%, então <span class=\"frac\"><span>3</span><span>4</span></span> = 3 × 25% = 75%.",
+    "explicacao_erro": "A resposta certa é 75%. Multiplicando cima e baixo de <span class=\"frac\"><span>3</span><span>4</span></span> por 25 obtemos <span class=\"frac\"><span>75</span><span>100</span></span> = 75%.",
+    "explicacao_alternativas": {
+      "A": "Os algarismos 3 e 4 foram juntados. <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>75</span><span>100</span></span>.",
+      "B": "Só o 3 foi multiplicado por 10. Multiplique cima e baixo por 25.",
+      "C": "25% é <span class=\"frac\"><span>1</span><span>4</span></span>. <span class=\"frac\"><span>3</span><span>4</span></span> é três vezes isso: 75%."
+    }
+  }
+]

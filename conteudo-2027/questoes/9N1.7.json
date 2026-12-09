@@ -1,11 +1,86 @@
 [
   {
-    "id": "9N1.7_q001", "habilidade": "9N1.7", "tipo": "multipla_escolha",
-    "dificuldade": "facil", "contextualizada": false, "uso": "pratica", "ativa": true,
-    "fonte": { "tipo": "ia", "referencia": "exemplo do formato 2027 (parte 1b), aguarda revisão do professor" },
+    "id": "b06_q01",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D22)"
+    },
+    "enunciado": "Uma barra de chocolate foi dividida em 8 pedaços iguais e Marina comeu 3 pedaços. Que fração representa a parte que sobrou da barra?",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>8</span><span>5</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Se ela comeu 3 de 8 pedaços, sobraram 8 − 3 = 5 pedaços de 8, ou seja, <span class=\"frac\"><span>5</span><span>8</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>8</span></span>. Atenção à pergunta: ela pede a parte que SOBROU (8 − 3 = 5 pedaços), e não a que foi comida (<span class=\"frac\"><span>3</span><span>8</span></span>).",
+    "explicacao_alternativas": {
+      "B": "<span class=\"frac\"><span>3</span><span>8</span></span> é a parte que Marina comeu. A pergunta pede a parte que sobrou.",
+      "C": "Numerador e denominador foram trocados. O total de pedaços (8) fica embaixo.",
+      "D": "O denominador é o total de pedaços (8), e não os que sobraram."
+    }
+  },
+  {
+    "id": "b06_q05",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D22)"
+    },
+    "enunciado": "Em uma semana de 7 dias, choveu em 2 dias. Qual fração representa os dias da semana em que choveu?",
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>7</span></span>",
+      "<span class=\"frac\"><span>7</span><span>2</span></span>",
+      "<span class=\"frac\"><span>2</span><span>5</span></span>",
+      "<span class=\"frac\"><span>5</span><span>7</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2 dias de chuva em um total de 7 dias da semana: <span class=\"frac\"><span>2</span><span>7</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>2</span><span>7</span></span>. O denominador é o total de dias da semana (7) e o numerador são os dias de chuva (2).",
+    "explicacao_alternativas": {
+      "B": "Numerador e denominador foram trocados. O total de dias (7) fica embaixo.",
+      "C": "5 são os dias sem chuva. O denominador é o total da semana, 7.",
+      "D": "<span class=\"frac\"><span>5</span><span>7</span></span> são os dias sem chuva. A pergunta é sobre os dias com chuva."
+    }
+  },
+  {
+    "id": "9N1.7_q001",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia",
+      "referencia": "exemplo do formato 2027 (parte 1b), aprovado pelo professor em 09/12/2026"
+    },
     "enunciado": "A barra abaixo foi dividida em partes iguais. Que fração da barra está pintada?",
-    "figura": { "molde": "fracao_barra", "dados": { "partes": 8, "pintadas": 3 } },
-    "alternativas": ["<span class=\"frac\"><span>5</span><span>8</span></span>", "<span class=\"frac\"><span>3</span><span>5</span></span>", "<span class=\"frac\"><span>3</span><span>8</span></span>", "<span class=\"frac\"><span>8</span><span>3</span></span>"],
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 8,
+        "pintadas": 3
+      }
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>8</span><span>3</span></span>"
+    ],
     "correta": "C",
     "explicacao_acerto": "Correto! A barra tem 8 partes iguais e 3 estão pintadas: <span class=\"frac\"><span>3</span><span>8</span></span>.",
     "explicacao_erro": "Conte as partes: são 8 no total (denominador) e 3 pintadas (numerador). A fração é <span class=\"frac\"><span>3</span><span>8</span></span>.",

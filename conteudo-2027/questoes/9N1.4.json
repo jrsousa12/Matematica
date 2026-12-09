@@ -1,0 +1,86 @@
+[
+  {
+    "id": "b06_q06",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D23)"
+    },
+    "enunciado": "João comeu <span class=\"frac\"><span>3</span><span>4</span></span> de uma pizza e Pedro comeu <span class=\"frac\"><span>5</span><span>8</span></span> de outra pizza do mesmo tamanho. Quem comeu mais pizza?",
+    "alternativas": [
+      "Pedro, pois 5 é maior que 3",
+      "João, pois <span class=\"frac\"><span>3</span><span>4</span></span> equivale a <span class=\"frac\"><span>6</span><span>8</span></span>",
+      "Os dois comeram a mesma quantidade",
+      "Pedro, pois 8 é maior que 4"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Transformando <span class=\"frac\"><span>3</span><span>4</span></span> em oitavos (×2), temos <span class=\"frac\"><span>6</span><span>8</span></span>, que é maior que <span class=\"frac\"><span>5</span><span>8</span></span>.",
+    "explicacao_erro": "A resposta certa é João, pois <span class=\"frac\"><span>3</span><span>4</span></span> equivale a <span class=\"frac\"><span>6</span><span>8</span></span>. Igualando os denominadores, comparamos <span class=\"frac\"><span>6</span><span>8</span></span> com <span class=\"frac\"><span>5</span><span>8</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Não basta olhar o numerador: quartos são pedaços maiores que oitavos.",
+      "C": "<span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>6</span><span>8</span></span>, que é maior que <span class=\"frac\"><span>5</span><span>8</span></span>.",
+      "D": "Denominador maior significa pedaços menores, e não mais pizza."
+    }
+  },
+  {
+    "id": "b06_q11",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D21)"
+    },
+    "enunciado": "Na reta numérica, entre quais dois números inteiros consecutivos está localizada a fração <span class=\"frac\"><span>7</span><span>2</span></span>?",
+    "alternativas": [
+      "Entre 2 e 3",
+      "Entre 3 e 4",
+      "Entre 7 e 8",
+      "Entre 0 e 1"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 7 ÷ 2 = 3,5, que fica exatamente no meio entre 3 e 4.",
+    "explicacao_erro": "A resposta certa é Entre 3 e 4. Dividindo 7 por 2 encontramos 3,5, número situado entre 3 e 4.",
+    "explicacao_alternativas": {
+      "A": "7 ÷ 2 = 3,5, que passa de 3.",
+      "C": "Entre 7 e 8 estaria 7,5. <span class=\"frac\"><span>7</span><span>2</span></span> é 7 ÷ 2 = 3,5.",
+      "D": "Entre 0 e 1 ficam as frações com numerador menor que o denominador."
+    }
+  },
+  {
+    "id": "b06_q12",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 6 (descritor antigo D23)"
+    },
+    "enunciado": "Em uma corrida, Lucas já completou <span class=\"frac\"><span>2</span><span>3</span></span> do percurso, Mateus completou <span class=\"frac\"><span>3</span><span>4</span></span> e Tiago completou <span class=\"frac\"><span>5</span><span>6</span></span>. Qual é a ordem do que está mais perto da chegada para o mais distante?",
+    "alternativas": [
+      "Lucas, Mateus e Tiago",
+      "Tiago, Mateus e Lucas",
+      "Mateus, Tiago e Lucas",
+      "Tiago, Lucas e Mateus"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Usando denominador 12: Tiago = <span class=\"frac\"><span>10</span><span>12</span></span>, Mateus = <span class=\"frac\"><span>9</span><span>12</span></span> e Lucas = <span class=\"frac\"><span>8</span><span>12</span></span>.",
+    "explicacao_erro": "A resposta certa é Tiago, Mateus e Lucas. Com denominador comum 12: <span class=\"frac\"><span>5</span><span>6</span></span> = <span class=\"frac\"><span>10</span><span>12</span></span> (1º), <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span> (2º) e <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>8</span><span>12</span></span> (3º).",
+    "explicacao_alternativas": {
+      "A": "Essa ordem vai do mais distante para o mais perto.",
+      "C": "<span class=\"frac\"><span>5</span><span>6</span></span> = <span class=\"frac\"><span>10</span><span>12</span></span> é maior que <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span>.",
+      "D": "<span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span> é maior que <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>8</span><span>12</span></span>."
+    }
+  }
+]
