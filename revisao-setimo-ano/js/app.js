@@ -38,6 +38,13 @@ function renderizar() {
   window.scrollTo(0, 0);
 }
 
+// Instalável e sem internet: só onde o navegador deixa (no claude.ai a página roda isolada e segue só online).
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => { /* sem service worker o app segue funcionando online */ });
+  });
+}
+
 window.addEventListener('hashchange', renderizar);
 if (!location.hash) location.replace('#inicio');
 renderizar();

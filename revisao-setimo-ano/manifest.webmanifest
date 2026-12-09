@@ -1,0 +1,19 @@
+{
+  "name": "Revisão de Matemática — 7º Ano",
+  "short_name": "Revisão 7º",
+  "description": "Revisão de regra de três, juros simples e probabilidade com a Clau: conteúdo, atividades e jogos, mesmo sem internet.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./index.html#inicio",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#faf6ee",
+  "theme_color": "#2c3b6e",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -70,3 +70,13 @@ test('motor de revisão passa sem falhas', async () => {
   const { execFileSync } = await import('node:child_process');
   execFileSync('node', [new URL('../ferramentas/conferir-revisao.mjs', import.meta.url).pathname], { stdio: 'pipe' });
 });
+
+test('sw.js: ARQUIVOS lista exatamente os arquivos do app', async () => {
+  const { readFileSync, readdirSync, statSync } = await import('node:fs');
+  const raiz = new URL('..', import.meta.url).pathname;
+  const sw = readFileSync(raiz + 'sw.js', 'utf8');
+  const listados = [...sw.match(/const ARQUIVOS = \[([\s\S]*?)\];/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]).filter((a) => a !== './');
+  const doApp = ['index.html', 'manifest.webmanifest', ...['css', 'icons', 'js', 'vendor'].flatMap((d) =>
+    readdirSync(raiz + d, { recursive: true }).map((r) => `${d}/${r}`).filter((r) => statSync(raiz + r).isFile()))];
+  assert.deepEqual([...listados].sort(), [...doApp].sort());
+});
