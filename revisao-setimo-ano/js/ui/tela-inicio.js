@@ -1,10 +1,10 @@
 // Tela inicial: QR code grande para o aluno abrir a revisão no celular, com a Clau e os três temas.
-// ENDERECO é o link publicado no claude.ai; vazio, o QR usa o endereço da própria página.
+// ENDERECO é o link do GitHub Pages (versão instalável); vazio, o QR usa o endereço da própria página.
 
 import { TEMAS } from '../dados/conteudo.js';
 import { esc } from './comum.js';
 
-export const ENDERECO = 'https://claude.ai/artifact/PAdRHs9PWzZkZv5mQmdrwv';
+export const ENDERECO = 'https://jrsousa12.github.io/Matematica/revisao-setimo-ano/';
 
 // Desenha o QR como SVG (biblioteca qrcode-generator em vendor/qrcode.js).
 function qrSvg(texto) {
