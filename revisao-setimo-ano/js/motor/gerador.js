@@ -1,5 +1,5 @@
 // Gera as perguntas do Desafio relâmpago com números sorteados.
-// Cada pergunta: { tema, texto, opcoes: [4 textos], correta: texto }. Função pura.
+// Cada pergunta: { tema, texto, opcoes: [4 textos], correta: texto, explicacao: texto }. Função pura.
 
 import { embaralhar, sortear, reais } from './util.js';
 
@@ -25,7 +25,8 @@ function direta(rand) {
   if (c === a) c += 1;
   const certa = c * preco;
   const texto = `${a} cadernos custam ${reais(a * preco)}. Quanto custam ${c} cadernos iguais?`;
-  return { tema: 'Regra de três', texto, ...opcoesNumericas(certa, [certa + preco, certa - preco, a * preco + c], reais, rand) };
+  const explicacao = `Diretas: cada caderno custa ${reais(a * preco)} ÷ ${a} = ${reais(preco)}. Então ${c} · ${reais(preco)} = ${reais(certa)}.`;
+  return { tema: 'Regra de três', texto, explicacao, ...opcoesNumericas(certa, [certa + preco, certa - preco, a * preco + c], reais, rand) };
 }
 
 function inversa(rand) {
@@ -39,7 +40,8 @@ function inversa(rand) {
   const errada = Math.round((dias * novo) / pedreiros);
   const texto = `${pedreiros} pedreiros fazem um muro em ${dias} dias. Em quantos dias ${novo === 1 ? '1 pedreiro faz' : `${novo} pedreiros fazem`} o mesmo muro?`;
   const fmt = (n) => (n === 1 ? '1 dia' : `${n} dias`);
-  return { tema: 'Regra de três', texto, ...opcoesNumericas(certa, [errada, dias, certa + 2], fmt, rand) };
+  const explicacao = `Inversas: mais pedreiros, menos dias. O muro vale ${pedreiros} · ${dias} = ${total} dias de trabalho de 1 pedreiro; ${total} ÷ ${novo} = ${fmt(certa)}.`;
+  return { tema: 'Regra de três', texto, explicacao, ...opcoesNumericas(certa, [errada, dias, certa + 2], fmt, rand) };
 }
 
 function juros(rand) {
@@ -48,7 +50,8 @@ function juros(rand) {
   const meses = sortear(2, 6, rand);
   const j = (capital * taxa * meses) / 100;
   const texto = `Juros simples de ${reais(capital)} a ${taxa}% ao mês durante ${meses} meses:`;
-  return { tema: 'Juros simples', texto, ...opcoesNumericas(j, [capital + j, (capital * taxa) / 100, j * 2], reais, rand) };
+  const explicacao = `Por mês: ${taxa}% de ${reais(capital)} = ${reais((capital * taxa) / 100)}. Em ${meses} meses: ${reais((capital * taxa) / 100)} · ${meses} = ${reais(j)}.`;
+  return { tema: 'Juros simples', texto, explicacao, ...opcoesNumericas(j, [capital + j, (capital * taxa) / 100, j * 2], reais, rand) };
 }
 
 function probabilidade(rand) {
@@ -59,7 +62,8 @@ function probabilidade(rand) {
   const certa = `${verm}/${total}`;
   const lista = embaralhar([certa, `${azuis}/${total}`, `${verm}/${azuis}`, `1/${total}`], rand);
   const texto = `Uma caixa tem ${verm} bolas vermelhas e ${azuis} azuis. Qual a probabilidade de sortear uma vermelha?`;
-  return { tema: 'Probabilidade', texto, opcoes: [...new Set(lista)].length === 4 ? lista : embaralhar([certa, `${azuis}/${total}`, `${verm}/${azuis}`, `${total}/${verm}`], rand), correta: certa };
+  const explicacao = `Possíveis: ${verm} + ${azuis} = ${total} bolas. Favoráveis: ${verm} vermelhas. p = ${verm}/${total}.`;
+  return { tema: 'Probabilidade', texto, explicacao, opcoes: [...new Set(lista)].length === 4 ? lista : embaralhar([certa, `${azuis}/${total}`, `${verm}/${azuis}`, `${total}/${verm}`], rand), correta: certa };
 }
 
 const GERADORES = [direta, inversa, juros, probabilidade];

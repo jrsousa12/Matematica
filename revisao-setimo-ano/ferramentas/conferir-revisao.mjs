@@ -2,7 +2,8 @@
 // Uso (na raiz do repositório): node revisao-setimo-ano/ferramentas/conferir-revisao.mjs [--detalhe]
 // 1. Estrutura: regras do formato 2027 (ferramentas/conteudo/regras-questao.mjs), com motivo em toda alternativa errada.
 // 2. Cálculo: refaz a conta de cada questão (escrita lendo só o enunciado) com frações exatas (ferramentas/calculo/racional.mjs).
-// 3. Conjunto: 10 por tema, IDs e enunciados únicos, V/F por tema.
+// 3. Conjunto: 11 por tema (3 múltipla, 4 V/F, 3 numéricas, 1 associar), V/F meio a meio, IDs e enunciados únicos.
+// Explicações: toda questão tem explicação; toda alternativa errada tem motivo; toda numérica tem erro previsto com motivo.
 // 4. Ficha: revisao-setimo-ano/revisao-questoes.md, com caixas para o professor marcar.
 import { writeFileSync } from 'node:fs';
 import { problemasDoTipo } from '../../ferramentas/conteudo/regras-questao.mjs';
@@ -17,6 +18,7 @@ const SOLUCOES = {
   j01: '500 × 2% × 3', j02: '1200 + 1200 × 5% × 4', j05: '(230 - 200) ÷ 200', j07: '800 × 3% × 5',
   j08: '10 × 55 - 500', j10: '60 ÷ (400 × 5%)', j09: { expr: '10% × 2', igual: '20%' },
   p02: '6', p03: '3 ÷ 6', p05: '3 ÷ (3 + 5)', p08: '3 ÷ 10 × 100', p09: '2 × 2',
+  r11: { expr: '4 ÷ 2 × 10', igual: '5' }, j11: { expr: '1000 × 2% × 2', igual: '200' }, p11: { expr: '2 ÷ (2 + 6)', igual: '1 ÷ 3' },
   p06: ['1 ÷ 2', '1 ÷ 4', '3 ÷ 4', '1 ÷ 5'], p04: { expr: '0 ÷ 6', igual: '0' }, p10: { expr: '6 ÷ 6', igual: '100%' },
 };
 // Questões de conceito: resposta que eu dou lendo o enunciado (o motor compara com o gabarito).
@@ -46,6 +48,7 @@ function para2027(q) {
 
 function estrutura(q) {
   if (!q.explicacao?.trim()) falha(q, 'sem explicação');
+  if (q.tipo === 'numero' && !(q.erros ?? []).length) falha(q, 'numérica sem erro previsto (o aluno que errar fica sem o motivo)');
   if (q.tipo === 'associar') {
     if (!Array.isArray(q.pares) || q.pares.length < 3) return falha(q, 'associar precisa de 3 pares ou mais');
     if (new Set(q.pares.map((p) => p[0])).size < q.pares.length) falha(q, 'coluna da esquerda repetida');
@@ -113,14 +116,20 @@ if (new Set(QUESTOES.map((q) => q.enunciado)).size < QUESTOES.length) falha({ id
 const NOMES = { regra: 'Regra de três', juros: 'Juros simples', prob: 'Probabilidade' };
 for (const tema of Object.keys(NOMES)) {
   const qs = QUESTOES.filter((q) => q.tema === tema);
-  if (qs.length !== 10) falha({ id: tema }, `${qs.length} questões (o combinado é 10)`);
+  const META = { multipla: 3, vf: 4, numero: 3, associar: 1 };
+  for (const [tipo, n] of Object.entries(META)) {
+    const tem = qs.filter((q) => q.tipo === tipo).length;
+    if (tem !== n) falha({ id: tema }, `${tem} questões de ${tipo} (o combinado é ${n})`);
+  }
   const vf = qs.filter((q) => q.tipo === 'vf');
   const v = vf.filter((q) => q.resposta).length;
   const tipos = ['multipla', 'vf', 'numero', 'associar'].map((t) => qs.filter((q) => q.tipo === t).length).join('/');
   console.log(`OK    ${NOMES[tema]}: ${qs.length} questões (múltipla/VF/numérica/associar = ${tipos}); V/F: ${v} com gabarito Verdadeiro e ${vf.length - v} com Falso`);
-  if (vf.length >= 3 && (v === 0 || v === vf.length)) aviso(`${NOMES[tema]}: todas as V/F têm a mesma resposta`);
+  if (v * 2 !== vf.length) falha({ id: tema }, `V/F desequilibradas: ${v} Verdadeiro e ${vf.length - v} Falso`);
 }
 console.log(`${cont.falhas ? 'FALHA' : 'OK   '} ${cont.conta} conferidas por conta, ${cont.lida} por leitura (de ${QUESTOES.length})`);
+const motivos = QUESTOES.reduce((s, q) => s + (q.motivos?.length ?? 0) + (q.erros?.length ?? 0), 0);
+console.log(`OK    explicações: ${QUESTOES.filter((q) => q.explicacao?.trim()).length} de ${QUESTOES.length} questões; ${motivos} motivos de erro (alternativas erradas e erros previstos)`);
 if (cont.sem.length) aviso(`${cont.sem.length} sem conferência (conferir a mão): ${cont.sem.join(' ')}`);
 
 // Ficha do professor

@@ -70,6 +70,11 @@ Gerada por `node revisao-setimo-ano/ferramentas/conferir-revisao.mjs`. Marque `[
     - Explicação: É assim que a proporção fica correta quando uma grandeza aumenta e a outra diminui.
     - Obs.: ____________________
 
+- [ ] **r11** (verdadeiro ou falso) Se 2 kg de arroz servem 10 pessoas, então 4 kg servem 5 pessoas.
+    - Gabarito: **Falso**
+    - Explicação: Arroz e pessoas são diretamente proporcionais: dobrando o arroz, dobram as pessoas. 4 kg servem 20 pessoas.
+    - Obs.: ____________________
+
 ## Juros simples
 
 - [ ] **j01** (numérica) Um capital de R$ 500,00 foi aplicado a juros simples de 2% ao mês durante 3 meses. Quanto rendeu de juros?
@@ -120,16 +125,22 @@ Gerada por `node revisao-setimo-ano/ferramentas/conferir-revisao.mjs`. Marque `[
     - Explicação: J = 800 · 3/100 · 5 = 24 · 5 = R$ 120,00.
     - Obs.: ____________________
 
-- [ ] **j08** (numérica) Um celular custa R$ 500,00 à vista ou 10 parcelas de R$ 55,00. Quantos reais de juros paga quem compra a prazo?
-    - Resposta: **R$ 50**
-    - Erro previsto 550: R$ 550,00 é o total a prazo. Os juros são o que passa dos R$ 500,00.
-    - Erro previsto 5: R$ 5,00 é a diferença em uma parcela só (55 − 50). São 10 parcelas.
+- [ ] **j08** (múltipla escolha) Um celular custa R$ 500,00 à vista ou 10 parcelas de R$ 55,00. Quantos reais de juros paga quem compra a prazo?
+    - R$ 50,00  **(correta)**
+    - R$ 550,00 (por que está errada: R$ 550,00 é o total a prazo. Os juros são o que passa dos R$ 500,00.)
+    - R$ 5,00 (por que está errada: R$ 5,00 é a diferença em uma parcela só (55 − 50). São 10 parcelas.)
+    - R$ 55,00 (por que está errada: R$ 55,00 é o valor de uma parcela, não os juros.)
     - Explicação: 10 · 55 = 550. Juros: 550 − 500 = R$ 50,00.
     - Obs.: ____________________
 
 - [ ] **j09** (verdadeiro ou falso) Uma taxa de juros simples de 10% ao mês, durante 2 meses, gera 20% de juros sobre o capital.
     - Gabarito: **Verdadeiro**
     - Explicação: No juro simples, a taxa se repete igual a cada mês: 10% + 10% = 20%.
+    - Obs.: ____________________
+
+- [ ] **j11** (verdadeiro ou falso) R$ 1.000,00 aplicados a juros simples de 2% ao mês rendem R$ 200,00 de juros em 2 meses.
+    - Gabarito: **Falso**
+    - Explicação: Por mês: 1 000 · 2/100 = 20. Em 2 meses: 20 · 2 = R$ 40,00, não R$ 200,00.
     - Obs.: ____________________
 
 - [ ] **j10** (numérica) Em quantos meses R$ 400,00, a juros simples de 5% ao mês, rendem R$ 60,00 de juros?
@@ -196,15 +207,19 @@ Gerada por `node revisao-setimo-ano/ferramentas/conferir-revisao.mjs`. Marque `[
     - Explicação: p = 3/10 = 30/100 = 30%.
     - Obs.: ____________________
 
-- [ ] **p09** (múltipla escolha) Quantos resultados tem o espaço amostral do lançamento de duas moedas?
-    - 4  **(correta)**
-    - 2 (por que está errada: 2 são os resultados de uma moeda só.)
-    - 3 (por que está errada: (cara, coroa) e (coroa, cara) são resultados diferentes: a primeira moeda muda.)
-    - 6 (por que está errada: 6 são os resultados de um dado, não de duas moedas.)
+- [ ] **p09** (numérica) Quantos resultados tem o espaço amostral do lançamento de duas moedas?
+    - Resposta: **4 resultados**
+    - Erro previsto 2: 2 são os resultados de uma moeda só.
+    - Erro previsto 3: (cara, coroa) e (coroa, cara) são resultados diferentes: a primeira moeda muda.
     - Explicação: (cara, cara), (cara, coroa), (coroa, cara) e (coroa, coroa): 4 resultados.
     - Obs.: ____________________
 
 - [ ] **p10** (verdadeiro ou falso) Ao lançar um dado comum, sair um número menor que 7 é um evento certo, com probabilidade 100%.
     - Gabarito: **Verdadeiro**
     - Explicação: Todos os 6 resultados são menores que 7: p = 6/6 = 1 = 100%.
+    - Obs.: ____________________
+
+- [ ] **p11** (verdadeiro ou falso) Uma caixa tem 2 bolas vermelhas e 6 azuis. A probabilidade de sortear uma vermelha é 1/3.
+    - Gabarito: **Falso**
+    - Explicação: São 2 + 6 = 8 bolas, e 2 são vermelhas: p = 2/8 = 1/4. O 1/3 aparece quando se divide vermelhas por azuis.
     - Obs.: ____________________

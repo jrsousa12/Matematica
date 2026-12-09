@@ -30,9 +30,9 @@ test('corrigir cada formato', () => {
   assert.ok(!corrigir(a, ['2', '1']));
 });
 
-test('banco de questões: 10 por tema, formatos válidos', () => {
+test('banco de questões: 11 por tema, formatos válidos', () => {
   for (const tema of ['regra', 'juros', 'prob']) {
-    assert.equal(QUESTOES.filter((q) => q.tema === tema).length, 10, tema);
+    assert.equal(QUESTOES.filter((q) => q.tema === tema).length, 11, tema);
   }
   for (const q of QUESTOES) {
     assert.ok(q.explicacao, q.enunciado);
@@ -51,6 +51,7 @@ test('gerador: 4 opções diferentes, com a certa entre elas', () => {
     assert.equal(d.opcoes.length, 4, d.texto);
     assert.equal(new Set(d.opcoes).size, 4, d.texto);
     assert.ok(d.opcoes.includes(d.correta), d.texto);
+    assert.ok(d.explicacao && d.explicacao.includes(d.correta.replace(/ dias?$/, '')), `explicação sem a resposta: ${d.texto}`);
   }
 });
 

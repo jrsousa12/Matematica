@@ -18,7 +18,7 @@ export function iniciar(el) {
     el.innerHTML = `
       <h1>Desafio relâmpago</h1>
       <section class="cartao">
-        <p>Você tem <strong>${DURACAO} segundos</strong>. Cada acerto vale 1 ponto. Cada erro tira <strong>${PENALIDADE} segundos</strong> do relógio.</p>
+        <p>Você tem <strong>${DURACAO} segundos</strong>. Cada acerto vale 1 ponto. Cada erro tira <strong>${PENALIDADE} segundos</strong> do relógio, e a Clau mostra a conta certa com o relógio parado.</p>
         <p class="suave">Tenha papel e lápis por perto. ${r == null ? '' : `Recorde neste aparelho: ${r} acertos.`}</p>
         <div class="barra-acao"><button class="botao botao--primario" type="button" data-acao="comecar">Começar</button>
           <a class="botao" href="#jogos">Voltar aos jogos</a></div>
@@ -57,13 +57,22 @@ export function iniciar(el) {
         if (b.dataset.valor === d.correta) {
           pontos++;
           el.querySelector('[data-p="pontos"]').textContent = `Acertos: ${pontos}`;
+          pausa = setTimeout(() => (restante > 0 ? pergunta() : fim()), 400);
         } else {
           erros++;
           b.classList.add('opcao--errada');
           restante -= PENALIDADE;
           mostrarTempo();
+          // Relógio parado enquanto o aluno lê a explicação (a penalidade já foi descontada).
+          clearInterval(relogio);
+          caixa.insertAdjacentHTML('beforeend', `
+            <div class="retorno retorno--errado"><svg class="clau" viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>
+              <div><strong>Menos ${PENALIDADE} segundos. Veja a conta:</strong><p>${esc(d.explicacao)}</p></div></div>
+            <div class="barra-acao"><button class="botao botao--primario" type="button" data-acao="seguir">Continuar</button></div>`);
+          const seguir = caixa.querySelector('[data-acao="seguir"]');
+          seguir.focus();
+          seguir.addEventListener('click', () => { if (restante > 0) { ligarRelogio(); pergunta(); } else fim(); });
         }
-        pausa = setTimeout(() => (restante > 0 ? pergunta() : fim()), b.dataset.valor === d.correta ? 400 : 1200);
       }));
     }
 
@@ -83,11 +92,14 @@ export function iniciar(el) {
       el.querySelector('[data-acao="denovo"]').addEventListener('click', jogar);
     }
 
-    relogio = setInterval(() => {
-      restante--;
-      mostrarTempo();
-      if (restante <= 0) fim();
-    }, 1000);
+    function ligarRelogio() {
+      relogio = setInterval(() => {
+        restante--;
+        mostrarTempo();
+        if (restante <= 0) fim();
+      }, 1000);
+    }
+    ligarRelogio();
     pergunta();
   }
 
