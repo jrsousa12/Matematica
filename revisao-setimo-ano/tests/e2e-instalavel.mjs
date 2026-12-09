@@ -38,8 +38,8 @@ try {
   await page.waitForTimeout(800);
   await ctx.setOffline(true);
   await page.reload();
-  await page.waitForSelector('.qr svg', { timeout: 5000 });
-  confere('sem internet: tela inicial com o QR code', true);
+  await page.waitForSelector('.temas-chips li', { timeout: 5000 });
+  confere('sem internet: tela inicial com os temas', true);
   await page.goto(URL + 'index.html#atividades-juros');
   await page.waitForSelector('[data-acao="responder"]', { timeout: 5000 });
   confere('sem internet: atividade abre', true);

@@ -1,11 +1,10 @@
-/* Tela do QR code e jogos (memória e desafio relâmpago). */
+/* Tela inicial (capa com a Clau) e jogos (memória e desafio relâmpago). */
 .abertura { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--esp-5); align-items: center; }
 @media (max-width: 760px) { .abertura { grid-template-columns: minmax(0, 1fr); } }
-.qr { display: grid; justify-items: center; gap: var(--esp-2); text-align: center; border-top: 8px solid var(--noite); }
-.qr__codigo { width: min(100%, 360px); aspect-ratio: 1; padding: 14px; background: #fff; border-radius: 18px; border: 2px solid var(--cor-borda); }
-.qr__codigo svg { display: block; width: 100%; height: 100%; }
-.qr__dica { font: 800 1.15rem var(--display); color: var(--cor-primaria-forte); margin: 0; }
-.qr__link { font-size: 0.8rem; color: var(--cor-texto-suave); overflow-wrap: anywhere; margin: 0; }
+.capa { display: grid; justify-items: center; gap: var(--esp-2); text-align: center; border-top: 8px solid var(--noite); }
+.capa__clau { width: min(100%, 300px); aspect-ratio: 1; }
+.capa__dica { font: 800 1.4rem var(--display); color: var(--cor-primaria-forte); margin: 0; }
+@media (max-width: 760px) { .capa { display: none; } }
 .abertura h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.05; letter-spacing: -0.01em; }
 .temas-chips { display: grid; gap: var(--esp-2); margin: var(--esp-4) 0; padding: 0; list-style: none; }
 .temas-chips li { display: flex; align-items: center; gap: var(--esp-3); padding: var(--esp-2) var(--esp-3); border-radius: 14px; background: var(--cor-superficie); box-shadow: var(--sombra); font-weight: 700; }
