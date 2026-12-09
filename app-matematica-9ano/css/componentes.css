@@ -37,25 +37,28 @@
   padding: var(--esp-3) var(--esp-4);
   border: 2px solid transparent;
   border-radius: var(--raio);
-  background: var(--cor-primaria);
+  background: var(--botao-fundo);
+  box-shadow: var(--botao-sombra);
   color: var(--cor-sobre-primaria);
   font-weight: 700;
   font-size: var(--texto-md);
   text-decoration: none;
-  transition: transform var(--transicao), background var(--transicao);
+  transition: transform var(--transicao), box-shadow var(--transicao);
 }
 
-.botao:active { transform: scale(0.98); }
+.botao:active { transform: translateY(2px); box-shadow: none; }
 .botao:disabled { opacity: 0.55; cursor: not-allowed; }
 
 .botao--secundario {
   background: var(--cor-superficie);
+  box-shadow: none;
   color: var(--cor-primaria);
   border-color: var(--cor-primaria);
 }
 
 .botao--fantasma {
   background: transparent;
+  box-shadow: none;
   color: var(--cor-primaria);
   min-height: 44px;
 }

@@ -1,16 +1,23 @@
 /* Variaveis de design. Paleta com contraste AA sobre fundo claro e escuro. */
 :root {
-  --cor-fundo: #f4f6fb;
+  --cor-fundo: #f3f6fd;
+  --cor-grade: rgba(37, 82, 224, 0.07);
   --cor-superficie: #ffffff;
-  --cor-superficie-2: #eef1f8;
-  --cor-borda: #d5dbe8;
-  --cor-texto: #1b2333;
-  --cor-texto-suave: #4f5b73;
+  --cor-superficie-2: #eef2fc;
+  --cor-borda: #e0e6f4;
+  --cor-texto: #14203a;
+  --cor-texto-suave: #55617e;
 
-  --cor-primaria: #2a52be;
-  --cor-primaria-forte: #1d3d94;
-  --cor-primaria-suave: #e3e9fb;
+  /* Azul vivo (identidade inspirada no app Conta Comigo, em azul) */
+  --cor-primaria: #2552e0;
+  --cor-primaria-forte: #1a3db0;
+  --cor-primaria-suave: #e7edff;
   --cor-sobre-primaria: #ffffff;
+  --botao-fundo: linear-gradient(180deg, #3d6bf5, #2552e0);
+  --botao-sombra: 0 3px 0 #1a3db0, 0 10px 22px -10px rgba(37, 82, 224, 0.7);
+  --cor-lousa-1: #0f1f4f;
+  --cor-lousa-2: #1d3b98;
+  --cor-ouro: #f6b93b;
 
   --cor-sucesso: #1e7a46;
   --cor-sucesso-suave: #dff3e7;
@@ -24,11 +31,12 @@
 
   --fonte: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
   --fonte-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --texto-xs: 0.8125rem;
-  --texto-sm: 0.9375rem;
-  --texto-md: 1.0625rem;
-  --texto-lg: 1.25rem;
-  --texto-xl: 1.625rem;
+  --fonte-titulo: ui-rounded, "SF Pro Rounded", "Inter Display", "Segoe UI Variable Display", system-ui, -apple-system, Roboto, sans-serif;
+  --texto-xs: 0.875rem;
+  --texto-sm: 1rem;
+  --texto-md: 1.125rem;
+  --texto-lg: 1.375rem;
+  --texto-xl: 1.75rem;
 
   --esp-1: 4px;
   --esp-2: 8px;
@@ -37,15 +45,15 @@
   --esp-5: 24px;
   --esp-6: 32px;
 
-  --raio: 14px;
-  --raio-sm: 8px;
-  --sombra: 0 1px 2px rgba(20, 30, 60, 0.06), 0 4px 14px rgba(20, 30, 60, 0.06);
+  --raio: 20px;
+  --raio-sm: 12px;
+  --sombra: 0 1px 2px rgba(20, 40, 120, 0.05), 0 8px 24px -10px rgba(30, 60, 160, 0.22);
   --altura-barra: 64px;
   --largura-max: 560px;
   --transicao: 160ms ease;
 
   /* Motor de figuras (js/figuras/): cores dos desenhos */
-  --fig-destaque: #2a52be;
+  --fig-destaque: #2552e0;
   --fig-preenche: #9db4f0;
   --fig-suave: #e3e9fb;
   --fig-grade: #c9d1e3;
@@ -55,16 +63,20 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --cor-fundo: #11151f;
-    --cor-superficie: #1a202d;
-    --cor-superficie-2: #232a3a;
-    --cor-borda: #333c50;
+    --cor-fundo: #0d1224;
+    --cor-grade: rgba(140, 170, 255, 0.05);
+    --cor-superficie: #172036;
+    --cor-superficie-2: #1f2a45;
+    --cor-borda: #2a3658;
     --cor-texto: #e8ecf5;
     --cor-texto-suave: #a9b3c8;
-    --cor-primaria: #7f9cff;
-    --cor-primaria-forte: #a7bbff;
-    --cor-primaria-suave: #24305a;
-    --cor-sobre-primaria: #0d1530;
+    --cor-primaria: #8aa6ff;
+    --cor-primaria-forte: #b0c3ff;
+    --cor-primaria-suave: #222f5c;
+    --cor-sobre-primaria: #ffffff;
+    --botao-sombra: 0 3px 0 #142f8a, 0 10px 22px -10px rgba(0, 0, 0, 0.8);
+    --cor-lousa-1: #0f1a45;
+    --cor-lousa-2: #233f9e;
     --cor-sucesso: #5fd08f;
     --cor-sucesso-suave: #173826;
     --cor-erro: #ff8a80;
@@ -74,7 +86,7 @@
     --cor-xp: #b9a0ff;
     --cor-streak: #ff9a62;
     --cor-moeda: #f0cf5a;
-    --sombra: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --sombra: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 10px 28px -12px rgba(0, 0, 0, 0.7);
     --fig-destaque: #7f9cff;
     --fig-preenche: #3d5aa8;
     --fig-suave: #232a3a;
