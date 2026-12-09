@@ -6,7 +6,6 @@
 // Explicações: toda questão tem explicação; toda alternativa errada tem motivo; toda numérica tem erro previsto com motivo.
 // 4. Ficha: revisao-setimo-ano/revisao-questoes.md, com caixas para o professor marcar.
 import { writeFileSync } from 'node:fs';
-import { problemasDoTipo } from '../../ferramentas/conteudo/regras-questao.mjs';
 import { avaliar, valorAlternativa, ultimoNumero } from '../../ferramentas/calculo/racional.mjs';
 import { QUESTOES } from '../js/dados/questoes.js';
 import { lerNumero } from '../js/motor/util.js';
@@ -26,6 +25,22 @@ const LIDAS = {
   r02: false, r05: true, r10: true, r09: 'a · d = b · c', j03: true, j04: false, p01: '{cara, coroa}', p07: false,
   j06: ['Valor inicial emprestado ou aplicado', 'Valor pago pelo uso do dinheiro', 'Capital mais juros', 'Porcentagem cobrada por período'],
 };
+
+// Regras do formato 2027 quando o repositório as tem; sem elas (ex.: no main), as mesmas regras em versão local.
+const texto = (v) => typeof v === 'string' && v.trim() !== '';
+function regrasLocais(q) {
+  const p = [];
+  if (q.tipo === 'multipla_escolha') {
+    if (q.alternativas?.length !== 4 || !q.alternativas.every(texto)) return ['precisa de 4 alternativas com texto'];
+    if (new Set(q.alternativas.map((a) => a.trim())).size < 4) p.push('alternativas repetidas');
+    'BCD'.split('').forEach((l) => { if (!texto(q.explicacao_alternativas?.[l])) p.push(`alternativa ${l} sem motivo do erro`); });
+  } else if (q.tipo === 'numerica') {
+    (q.erros_previstos ?? []).forEach((e, i) => { if (!texto(e?.motivo)) p.push(`erro previsto ${i + 1}: sem "motivo"`); });
+  } else if (typeof q.correta !== 'boolean') p.push('"correta" precisa ser true ou false');
+  return p;
+}
+let problemasDoTipo = regrasLocais;
+try { ({ problemasDoTipo } = await import('../../ferramentas/conteudo/regras-questao.mjs')); } catch { /* usa as regras locais */ }
 
 const detalhe = process.argv.includes('--detalhe');
 const cont = { falhas: 0, avisos: 0, conta: 0, lida: 0, sem: [] };
