@@ -33,11 +33,12 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
    | 0, parte 2: encaixe das 150 questões | **Validada (09/12/2026).** `materiais/encaixe-questoes.md`: todas as propostas aceitas (8 habilidades cobertas). |
    | 0, parte 3: habilidades por bimestre | **Validada (09/12/2026).** `materiais/distribuicao-bimestres.md`: 11, 17, 17 e 14 (gráficos no 2º); SAEB pela saída A; sem livro didático; ~420 questões novas até fevereiro. |
    | Motor de figuras e explicações (pedido extra) | **Feito e no `main`.** 25 moldes em `app-matematica-9ano/js/figuras/`; guia `ferramentas/figuras/LEIA.md`; o app ainda não usa. Teste com listas em PDF/Docs: futuro. |
-   | 1: formato do conteúdo | **Plano (parte 1a) pronto, aguardando o professor:** `materiais/plano-fase1.md`. Depois: partes 1b a 1e. |
+   | 1: formato do conteúdo | **Plano (parte 1a) validado em 09/12/2026** (6 recomendações aceitas): `materiais/plano-fase1.md`. **Próxima: parte 1b.** |
    | 2 a 8 | Não iniciadas (dependem da Fase 1). |
 
-   **Próximo passo:** o professor responde as 6 perguntas da seção 6 de `materiais/plano-fase1.md`; com o plano validado,
-   registrar as respostas nele e começar a parte 1b (esquema, leitor único, `conferir-estrutura` novo e 4 questões de exemplo).
+   **Próximo passo: parte 1b** de `materiais/plano-fase1.md`: descrever o esquema novo em `REFERENCIA.md`, criar o leitor
+   único do formato novo, o `conferir-estrutura` novo com testes e 4 questões de exemplo em `conteudo-2027/` (uma de cada
+   tipo e uma com figura). O app do aluno não muda nesta fase.
    Ainda aberto: calendário escolar 2027 (o professor vai informar; até lá, 4 bimestres de ~10 semanas).
 
 1. **Teste no celular (professor).** Abrir o app do aluno no celular, instalar como PWA e usar também offline (modo avião). Anotar o bloco ou o ID (ex.: `b03_q07`) do que quiser ajustar. Conferir com atenção `b09_q06` (reescrita), `b07_q02` (alternativa 3/9) e as 26 trocas de distratores em `materiais/proposta-distratores.md`.

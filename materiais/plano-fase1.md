@@ -1,6 +1,6 @@
-# Plano da Fase 1: formato novo do conteúdo (proposta, 09/12/2026)
+# Plano da Fase 1: formato novo do conteúdo (validado em 09/12/2026)
 
-Proposta para o professor validar. Nada foi implementado. Base: `planejamento-2027.md` (seções 1, 3 e 7),
+**Validado pelo professor em 09/12/2026: as 6 recomendações da seção 6 foram aceitas.** Nada foi implementado ainda. Base: `planejamento-2027.md` (seções 1, 3 e 7),
 `encaixe-questoes.md` e `distribuicao-bimestres.md` (ambos validados em 09/12/2026).
 
 **O que a Fase 1 entrega:** o formato novo das questões e das lições, as 150 questões atuais migradas para ele e os
@@ -74,7 +74,7 @@ guiado e a ficha-resumo são escritos na Fase 7, com a revisão do professor.
 | 1d | `conferir-calculo`, `conferir-teoria` e a ficha por habilidade no formato novo; `verificar.mjs` verde | Sonnet |
 | 1e | Figura em `b06_q01` e `b06_q05` (decisão do encaixe), para o professor revisar | Sonnet |
 
-## 6. O que o professor precisa decidir
+## 6. Decisões do professor (todas aceitas em 09/12/2026)
 
 1. **Pasta separada** (`conteudo-2027/`) e app sem mudança até a Fase 3? (recomendado)
 2. **"Com figura" não é um tipo à parte:** qualquer questão pode ter figura. (recomendado; o planejamento falava em 4 tipos)
