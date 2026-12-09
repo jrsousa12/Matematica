@@ -55,3 +55,26 @@ test('resolvedor automático: resolve conta direta e recusa problema em texto', 
   assert.equal(resolverDireto('Lucas tinha 85 figurinhas e ganhou mais 47. Quantas ficou?'), null);
   assert.ok(new Q(2n, 4n).igual(new Q(1n, 2n)));
 });
+
+test('conferência por conta: numérica, múltipla escolha e verdadeiro ou falso (formato 2027)', async () => {
+  const { conferirPorConta } = await import('./conferir-questao.mjs');
+  const rodar = (q) => {
+    const cont = { auto: 0, manual: 0, lida: 0, vf: 0, pendente: [], repetidas: [] }, falhas = [];
+    conferirPorConta(q, { cont, falha: (_, m) => falhas.push(m), detalhe: false });
+    return { cont, falhas };
+  };
+  assert.equal(rodar({ id: 'x', tipo: 'numerica', enunciado: 'Calcule 3 + 4.', resposta: '7' }).falhas.length, 0);
+  assert.match(rodar({ id: 'x', tipo: 'numerica', enunciado: 'Calcule 3 + 4.', resposta: '8' }).falhas[0], /a "resposta" diz 8/);
+  assert.deepEqual(rodar({ id: 'x', tipo: 'numerica', enunciado: 'Quantas ficou?', resposta: '8' }).cont.pendente, ['x']);
+  const me = { id: 'x', tipo: 'multipla_escolha', enunciado: 'Calcule 3 + 4.', alternativas: ['6', '7', '8', '9'], correta: 'A' };
+  assert.match(rodar(me).falhas[0], /letra B/);
+  assert.equal(rodar({ id: 'x', tipo: 'verdadeiro_falso', correta: true }).cont.vf, 1);
+});
+
+test('regras de texto: emoji, tags e texto simples da ficha', async () => {
+  const { problemasDeTexto, textoSimples } = await import('../conteudo/regras-texto.mjs');
+  assert.deepEqual(problemasDeTexto('2<sup>3</sup> e <span class="frac"><span>1</span><span>2</span></span>'), []);
+  assert.equal(problemasDeTexto('Muito bem 😀').length, 1);
+  assert.match(problemasDeTexto('<div>x</div>')[0], /div/);
+  assert.equal(textoSimples('−<span class="frac"><span>3</span><span>4</span></span> e 2<sup>3</sup>'), '−(3/4) e 2^3');
+});

@@ -1,12 +1,11 @@
 // Gera materiais/revisao-conteudo.md: lições e questões em texto corrido, com caixas para o professor revisar.
-// Uso: node ferramentas/exportar-revisao.mjs
+// Uso: node ferramentas/exportar-revisao.mjs   (formato 2027, por habilidade: exportar-revisao-2027.mjs)
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { textoSimples } from './conteudo/regras-texto.mjs';
 const dir = 'app-matematica-9ano/js/data/';
 const ler = (p) => JSON.parse(readFileSync(dir + p, 'utf8'));
 const lote = (pre) => readdirSync(dir).filter((f) => f.startsWith(pre) && f.endsWith('.json')).sort().flatMap(ler);
-const limpa = (t) => String(t)
-  .replace(/<span class="frac"><span>(.*?)<\/span><span>(.*?)<\/span><\/span>/g, '($1/$2)')
-  .replace(/<sup>(.*?)<\/sup>/g, '^$1').replace(/<sub>(.*?)<\/sub>/g, '_$1').replace(/<[^>]+>/g, '');
+const limpa = textoSimples;
 const blocos = ler('blocos.json'); const blocosLista = Array.isArray(blocos) ? blocos : blocos.blocos;
 const licoes = lote('licoes-lote'); const questoes = lote('questoes-lote');
 const dif = { facil: 'fácil', media: 'média', dificil: 'difícil' };

@@ -1,5 +1,5 @@
 {
-  "content_version": "2027.0.2",
+  "content_version": "2027.0.3",
   "origem": "materiais/distribuicao-bimestres.md (validada em 09/12/2026)",
   "habilidades": [
     {"codigo": "9N1.5", "titulo": "Calcular as quatro operações com reais", "bimestre": 1, "ordem": 1},

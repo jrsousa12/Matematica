@@ -109,6 +109,9 @@ test('migração: encaixe, conversão de questão e lição, junção sem duplic
   const nova = converterQuestao(antiga, '9N1.5');
   assert.deepEqual(conferirQuestao(nova, ctx), []);
   assert.equal(nova.bloco_id, undefined);
+  const ajustada = converterQuestao(antiga, '9N1.5', { b01_q01: { enunciado: 'Veja a figura.', figura: { molde: 'fracao_barra', dados: { partes: 2, pintadas: 1 } } } });
+  assert.equal(ajustada.enunciado, 'Veja a figura.');
+  assert.deepEqual(conferirQuestao(ajustada, ctx), [], 'ajuste com figura continua válido');
   const licao = converterLicao({ bloco_id: 6, titulo: 'Frações', paragrafos: ['a', 'b'], exemplos: [{ titulo: 'E', enunciado: 'x', passos: ['y'] }] });
   assert.equal(licao.id, 'b06');
   assert.equal(licao.habilidade, '9N1.8');

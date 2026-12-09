@@ -41,15 +41,31 @@ export function lerEncaixe(markdown) {
   return mapa;
 }
 
-// Questão antiga (bloco_id, habilidade_saeb) -> questão 2027. Texto, alternativas, gabarito e explicações não mudam.
-export function converterQuestao(q, habilidade) {
+// Ajustes feitos só no formato 2027, reaplicados a cada migração (sem eles, rodar a migração de novo apagaria a mudança).
+// Parte 1e (decisão do encaixe, item 1): b06_q01 e b06_q05 ficam em 9N1.7 e ganham figura; o enunciado passa a citar a figura.
+export const AJUSTES = {
+  b06_q01: {
+    enunciado: 'Uma barra de chocolate foi dividida em 8 pedaços iguais, e Marina comeu os 3 pedaços pintados na figura. Que fração representa a parte que sobrou da barra?',
+    figura: { molde: 'fracao_barra', dados: { partes: 8, pintadas: 3 }, descricao: 'Barra de chocolate dividida em 8 pedaços iguais, com 3 pedaços pintados (os que Marina comeu).' },
+  },
+  b06_q05: {
+    enunciado: 'Em uma semana de 7 dias, choveu em 2 dias, pintados na figura. Qual fração representa os dias da semana em que choveu?',
+    figura: { molde: 'fracao_barra', dados: { partes: 7, pintadas: 2 }, descricao: 'Barra dividida em 7 partes iguais (os dias da semana), com 2 partes pintadas (os dias de chuva).' },
+  },
+};
+
+// Questão antiga (bloco_id, habilidade_saeb) -> questão 2027. Texto, alternativas, gabarito e explicações não mudam,
+// salvo o que estiver em AJUSTES (enunciado e figura).
+export function converterQuestao(q, habilidade, ajustes = AJUSTES) {
+  const ajuste = ajustes[q.id] ?? {};
   const nova = {
     id: q.id, habilidade, tipo: q.tipo, dificuldade: q.dificuldade, contextualizada: q.contextualizada,
     uso: 'pratica', ativa: q.ativa,
     fonte: { tipo: 'autoral', referencia: `app 2026, bloco ${q.bloco_id} (descritor antigo ${q.habilidade_saeb})` },
-    enunciado: q.enunciado,
+    enunciado: ajuste.enunciado ?? q.enunciado,
   };
-  if (q.figura) nova.figura = q.figura;
+  const figura = ajuste.figura ?? q.figura;
+  if (figura) nova.figura = figura;
   nova.alternativas = q.alternativas;
   nova.correta = q.correta;
   nova.explicacao_acerto = q.explicacao_acerto;

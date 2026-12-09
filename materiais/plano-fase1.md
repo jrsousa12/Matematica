@@ -1,6 +1,6 @@
 # Plano da Fase 1: formato novo do conteúdo (validado em 09/12/2026)
 
-**Validado pelo professor em 09/12/2026: as 6 recomendações da seção 6 foram aceitas.** Nada foi implementado ainda. Base: `planejamento-2027.md` (seções 1, 3 e 7),
+**Validado pelo professor em 09/12/2026: as 6 recomendações da seção 6 foram aceitas.** **Partes 1b a 1e feitas em 09/12/2026** (1e aguarda a revisão do professor). Base: `planejamento-2027.md` (seções 1, 3 e 7),
 `encaixe-questoes.md` e `distribuicao-bimestres.md` (ambos validados em 09/12/2026).
 
 **O que a Fase 1 entrega:** o formato novo das questões e das lições, as 150 questões atuais migradas para ele e os

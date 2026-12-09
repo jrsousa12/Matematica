@@ -1,0 +1,79 @@
+// Conferência por conta de UMA questão (usada pelo conferir-calculo.mjs, no conteúdo antigo e no formato 2027).
+// conferirPorConta(q, ctx): ctx = { cont, falha(q, msg), detalhe }. cont = { auto, manual, lida, pendente[], repetidas[], vf }.
+// Múltipla escolha: a conta tem de cair na letra marcada como correta (e só nela).
+// Numérica (2027): a conta tem de dar o valor de "resposta". Verdadeiro ou falso: não há conta, só é contado.
+import { avaliar, valorAlternativa, ultimoNumero } from './racional.mjs';
+import { resolverDireto, limparEnunciado } from './auto.mjs';
+import { SOLUCOES, LIDAS } from './solucoes.mjs';
+
+// Alternativa do tipo "50 - 3 x 12 = R$ 14": a conta da esquerda tem de dar o valor da direita.
+function consistente(texto) {
+  const m = texto.match(/^(.*?)=\s*(?:R\$\s*)?(-?[−\d.,]+)\s*$/);
+  if (!m) return true;
+  try { return avaliar(m[1]).igual(avaliar(m[2])); } catch { return true; }
+}
+const mdc = (a, b) => (b ? mdc(b, a % b) : a);
+function irredutivel(texto) {
+  const m = texto.match(/(\d+)\/(\d+)/);
+  return !m || mdc(Number(m[1]), Number(m[2])) === 1;
+}
+
+// Resolve o enunciado: automático, senão a solução escrita em solucoes.mjs. Devolve { origem, r } ou { erro } ou null.
+function resolver(q) {
+  const r = resolverDireto(q.enunciado);
+  if (r) return { origem: 'auto', r };
+  if (!SOLUCOES[q.id]) return null;
+  const sol = typeof SOLUCOES[q.id] === 'string' ? { expr: SOLUCOES[q.id] } : SOLUCOES[q.id];
+  try { return { origem: 'manual', r: { ...sol, valor: avaliar(sol.expr) } }; }
+  catch (e) { return { erro: `solucao escrita invalida (${e.message})` }; }
+}
+
+function conferirMultipla(q, { cont, falha, detalhe }) {
+  const valores = q.alternativas.map((a) => valorAlternativa(limparEnunciado(a)));
+  const certa = 'ABCD'.indexOf(q.correta);
+  // Estrutura: 4 alternativas, letra valida, sem alternativas repetidas.
+  if (q.alternativas.length !== 4 || certa < 0) return falha(q, 'alternativas/letra invalidas');
+  const textos = q.alternativas.map((a) => limparEnunciado(a));
+  if (new Set(textos).size < 4) falha(q, 'alternativas repetidas');
+  const nums = valores.filter(Boolean).map(String);
+  if (nums.length === 4 && new Set(nums).size < 4) cont.repetidas.push(q.id);
+
+  const res = resolver(q);
+  if (res?.erro) return falha(q, res.erro);
+  if (!res && LIDAS[q.id]) {
+    cont.lida++;
+    if (LIDAS[q.id] !== q.correta) falha(q, `[leitura] resolvi pelo enunciado e achei a letra ${LIDAS[q.id]}, mas o gabarito diz ${q.correta}`);
+    return;
+  }
+  if (!res) return void cont.pendente.push(q.id);
+  const { origem, r } = res;
+  cont[origem]++;
+  let vals = valores;
+  if (r.texto !== undefined) vals = textos.map(ultimoNumero);          // resposta em frase: vale o ultimo numero
+  if (r.avaliarAlt) vals = textos.map((t) => { try { return avaliar(t); } catch { return null; } }); // a propria alternativa e uma conta
+  const achadas = vals.map((v, i) => (v && v.igual(r.valor) && (!r.texto || textos[i].includes(r.texto)) ? i : -1)).filter((i) => i >= 0);
+  if (!achadas.length) falha(q, `[${origem}] ${r.expr} = ${r.valor} nao esta nas alternativas`);
+  else if (!achadas.includes(certa)) falha(q, `[${origem}] ${r.expr} = ${r.valor} esta na letra ${'ABCD'[achadas[0]]}, mas o gabarito diz ${q.correta}`);
+  else if (r.irredutivel && !irredutivel(textos[certa])) falha(q, `a resposta certa "${textos[certa]}" nao esta simplificada`);
+  else if (achadas.length > 1 && !r.irredutivel) falha(q, `[${origem}] ${r.expr} = ${r.valor} vale para as letras ${achadas.map((i) => 'ABCD'[i]).join(' e ')} (duas respostas certas)`);
+  else if (!consistente(textos[certa])) falha(q, `a alternativa certa "${textos[certa]}" tem conta e resultado diferentes`);
+  else if (detalhe) console.log(`ok    ${q.id} [${origem}] ${r.expr} = ${r.valor}`);
+}
+
+function conferirNumerica(q, { cont, falha, detalhe }) {
+  const res = resolver(q);
+  if (res?.erro) return falha(q, res.erro);
+  if (!res) return void cont.pendente.push(q.id);
+  const { origem, r } = res;
+  cont[origem]++;
+  let gab;
+  try { gab = avaliar(String(q.resposta)); } catch { return falha(q, `"resposta" ${JSON.stringify(q.resposta)} nao e um numero`); }
+  if (!gab.igual(r.valor)) falha(q, `[${origem}] ${r.expr} = ${r.valor}, mas a "resposta" diz ${q.resposta}`);
+  else if (detalhe) console.log(`ok    ${q.id} [${origem}] ${r.expr} = ${r.valor}`);
+}
+
+export function conferirPorConta(q, ctx) {
+  if (q.tipo === 'numerica') return conferirNumerica(q, ctx);
+  if (q.tipo === 'verdadeiro_falso') return void ctx.cont.vf++;
+  return conferirMultipla(q, ctx);
+}

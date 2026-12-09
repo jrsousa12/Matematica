@@ -1,6 +1,8 @@
 // Motor de teoria: confere se lições e questões seguem o padrão da especificação (seção 2.2).
 // Uso: node ferramentas/conferir-teoria.mjs   (imprime OK / AVISO / FALHA; FALHA = fora do padrão)
+// O formato 2027 (conteudo-2027/) tem o seu próprio: conferir-teoria-2027.mjs.
 import { readFileSync, readdirSync } from 'node:fs';
+import { palavras, problemasDeTexto } from './conteudo/regras-texto.mjs';
 
 const dir = 'app-matematica-9ano/js/data/';
 const ler = (f) => JSON.parse(readFileSync(dir + f, 'utf8'));
@@ -12,16 +14,7 @@ const licoes = lote('licoes-lote'), questoes = lote('questoes-lote');
 let falhas = 0, avisos = 0;
 const falha = (m) => { falhas++; console.log(`FALHA ${m}`); };
 const aviso = (m) => { avisos++; console.log(`AVISO ${m}`); };
-const palavras = (t) => String(t).replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
-const EMOJI = /\p{Extended_Pictographic}/u;
-const TAGS_OK = new Set(['sup', 'sub', 'span', 'b', 'strong', 'em', 'i']);
-const tagsRuins = (t) => [...String(t).matchAll(/<\/?\s*([a-z0-9]+)/gi)].map((m) => m[1].toLowerCase()).filter((x) => !TAGS_OK.has(x));
-const verTexto = (onde, texto) => {
-  if (EMOJI.test(texto)) falha(`${onde}: tem emoji`);
-  const ruins = tagsRuins(texto);
-  if (ruins.length) falha(`${onde}: HTML fora do padrão (${[...new Set(ruins)].join(', ')})`);
-  if (/<img|src=|http/i.test(texto)) falha(`${onde}: imagem ou link externo`);
-};
+const verTexto = (onde, texto) => problemasDeTexto(texto).forEach((p) => falha(`${onde}: ${p}`));
 
 for (const b of blocos) {
   const nome = `bloco ${b.id}`;

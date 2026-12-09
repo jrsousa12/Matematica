@@ -1,7 +1,7 @@
 // Motor: verificação rápida do repositório. Imprime só OK / AVISO / FALHA.
 // Uso (na raiz do repositório): node ferramentas/verificar.mjs
 // Confere: (1) tamanho dos arquivos .js/.css (regra dos 300), (2) lista ARQUIVOS do sw.js,
-// (3) testes unitários (node --test) do app do aluno e do painel, (4-8) conferidores de conteúdo (8b: formato 2027) e (9) motor de figuras.
+// (3) testes unitários (node --test) do app do aluno e do painel, (4-8) conferidores de conteúdo (4b, 5b e 8b: formato 2027) e (9) motor de figuras.
 
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative, dirname } from 'node:path';
@@ -88,6 +88,15 @@ function verificarCalculo() {
   else linhas.forEach((l) => aviso(`motor de cálculo: ${l.slice(6)}`));
 }
 
+// (4b) Motor de calculo no formato 2027 (conteudo-2027/). Divergencia vira AVISO, como no antigo.
+function verificarCalculo2027() {
+  const r = spawnSync(process.execPath, ['ferramentas/conferir-calculo.mjs', '--2027'], { cwd: RAIZ, encoding: 'utf8' });
+  const resumo = `${r.stdout}`.match(/^OK\s+(\d+ conferidas.*)$/m);
+  const linhas = `${r.stdout}${r.stderr}`.split('\n').filter((l) => l.startsWith('FALHA ') && !/conferidas pelo/.test(l));
+  if (r.status === 0) ok(`motor de cálculo 2027: gabarito confere com as contas${resumo ? ` (${resumo[1].replace(/ \(de (\d+) no formato 2027\)/, ', de $1')})` : ''}`);
+  else linhas.forEach((l) => aviso(`motor de cálculo 2027: ${l.slice(6)}`));
+}
+
 // (6) Avaliacao diagnostica (Pre e Pos): gabarito conferido com contas. Divergencia vira AVISO.
 function verificarDiagnostica() {
   const r = spawnSync(process.execPath, ['ferramentas/conferir-diagnostica.mjs'], { cwd: RAIZ, encoding: 'utf8' });
@@ -102,6 +111,14 @@ function verificarTeoria() {
   const linhas = `${r.stdout}${r.stderr}`.split('\n').filter((l) => /^FALHA /.test(l) && !/padrão da especificação/.test(l));
   if (r.status === 0) ok('motor de teoria: lições e questões seguem o padrão da especificação');
   else linhas.forEach((l) => aviso(`motor de teoria: ${l.slice(6)}`));
+}
+
+// (5b) Motor de teoria no formato 2027. Fora do padrão vira AVISO (decisão do professor), como no antigo.
+function verificarTeoria2027() {
+  const r = spawnSync(process.execPath, ['ferramentas/conferir-teoria-2027.mjs'], { cwd: RAIZ, encoding: 'utf8' });
+  const linhas = `${r.stdout}${r.stderr}`.split('\n').filter((l) => /^(FALHA|AVISO) /.test(l));
+  if (r.status === 0 && !linhas.length) ok('motor de teoria 2027: questões e lições seguem o padrão da especificação');
+  else linhas.forEach((l) => aviso(`motor de teoria 2027: ${l.slice(6)}`));
 }
 
 // (7) Versões e ficha de revisão em dia. Falha = esqueceu de subir VERSAO ou de regerar a ficha.
@@ -142,7 +159,9 @@ verificarSw();
 verificarSw(join(RAIZ, 'painel-professor-9ano'), 'painel');
 verificarTestes();
 verificarCalculo();
+verificarCalculo2027();
 verificarTeoria();
+verificarTeoria2027();
 verificarDiagnostica();
 verificarVersoes();
 verificarEstrutura();

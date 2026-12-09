@@ -13,7 +13,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | `materiais/avaliacao-diagnostica.md` | Avaliação diagnóstica Pré (Versão A) e Pós (Versão B), 20 questões SAEB, com gabarito. Gabarito conferido e redistribuído (5 A, 5 B, 5 C e 5 D em cada versão; "Todos/Todas..." fica sempre em D). É material de papel, o app não usa. |
 | Ícones PNG do PWA | Gerados a partir de `icons/icone.svg`. |
 | `painel-professor-9ano/` | **Completo (partes 3.1 a 3.7) e testado:** 5 cards na aba Painel (o 5º é a taxa de exportação da semana), validador, importação com desfazer, aba Painel, detalhe do aluno, relatórios CSV/PDF, configurações, aba Documentos e instalável. |
-| Testes automatizados | E2E (Playwright): `tests/e2e-aluno.mjs`, `e2e-offline.mjs`, `e2e-painel.mjs`, `e2e-instalavel.mjs`. Unitários (`node --test`): 84 no app, 28 no painel, 23 em `ferramentas/`. |
+| Conteúdo 2027 (`conteudo-2027/`, `content_version` 2027.0.3) | **Fase 1 feita.** 154 questões (150 migradas + 4 de exemplo) em 8 habilidades e 10 lições provisórias. Conferidos por estrutura, cálculo e teoria no formato novo. Ficha por habilidade: `materiais/revisao-conteudo-2027.md`. O app ainda não lê esta pasta (Fase 3). |
+| Testes automatizados | E2E (Playwright): `tests/e2e-aluno.mjs`, `e2e-offline.mjs`, `e2e-painel.mjs`, `e2e-instalavel.mjs`. Unitários (`node --test`): 84 no app, 28 no painel, 26 em `ferramentas/`. |
 
 ## Motores (ferramentas/)
 
@@ -21,7 +22,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 - `verificar.mjs`: regra dos 300 linhas, `ARQUIVOS` do `sw.js` e testes unitários. Exceções de tamanho ficam na constante `EXCECOES`.
 - `gerar-snapshots.mjs` + `simulador.mjs`: alunos fictícios ("Aluno Teste NN", RA 900001 em diante) simulados com as regras reais do app; mesma semente, mesmos arquivos. Em `problemas/`: 9 arquivos com defeito (JSON quebrado, schema errado, turma diferente e 3 avisos leves).
 - `buscar.mjs`: buscador de linhas para não ler arquivos grandes inteiros (padrão, intervalo, `--id` de questão/bloco, `--resumo`). Uso em "Comandos úteis" do `CLAUDE.md`.
-- `conferir-calculo.mjs`, `conferir-teoria.mjs`, `conferir-diagnostica.mjs`, `conferir-versoes.mjs` e `conferir-estrutura.mjs`: conferidores de conteúdo (gabarito, padrão da seção 2.2, avaliação diagnóstica, versões/ficha em dia e formato das questões). O `verificar.mjs` roda os cinco. `analisar-questoes.mjs`: acerto real por questão x dificuldade marcada, com as exportações dos alunos (uso depois que a turma usar o app).
+- `conferir-calculo.mjs`, `conferir-teoria.mjs`, `conferir-diagnostica.mjs`, `conferir-versoes.mjs` e `conferir-estrutura.mjs`: conferidores de conteúdo (gabarito, padrão da seção 2.2, avaliação diagnóstica, versões/ficha em dia e formato das questões). O `verificar.mjs` roda os cinco e, no formato 2027, `conferir-estrutura-2027.mjs`, `conferir-calculo.mjs --2027` e `conferir-teoria-2027.mjs`. `exportar-revisao-2027.mjs` gera a ficha por habilidade. `analisar-questoes.mjs`: acerto real por questão x dificuldade marcada, com as exportações dos alunos (uso depois que a turma usar o app).
 
 ## Próximos passos (só o que está aberto)
 
@@ -33,14 +34,15 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
    | 0, parte 2: encaixe das 150 questões | **Validada (09/12/2026).** `materiais/encaixe-questoes.md`: todas as propostas aceitas (8 habilidades cobertas). |
    | 0, parte 3: habilidades por bimestre | **Validada (09/12/2026).** `materiais/distribuicao-bimestres.md`: 11, 17, 17 e 14 (gráficos no 2º); SAEB pela saída A; sem livro didático; ~420 questões novas até fevereiro. |
    | Motor de figuras e explicações (pedido extra) | **Feito e no `main`.** 25 moldes em `app-matematica-9ano/js/figuras/`; guia `ferramentas/figuras/LEIA.md`; o app ainda não usa. Teste com listas em PDF/Docs: futuro. |
-   | 1: formato do conteúdo | Plano (1a) validado em 09/12/2026: `materiais/plano-fase1.md`. Parte 1b feita e aprovada (4 questões de exemplo). **Parte 1c feita (09/12/2026):** `ferramentas/migrar-2027.mjs` levou as 150 questões (8 habilidades) e as 10 lições (provisórias, em 9N1.5, 9N1.8 e 9N2.3) para `conteudo-2027/`. **Próxima: parte 1d.** |
-   | 2 a 8 | Não iniciadas (dependem da Fase 1). |
+   | 1: formato do conteúdo | **Feita (09/12/2026).** Partes 1a a 1e: formato novo, 150 questões e 10 lições migradas, conferidores de cálculo e teoria e ficha por habilidade (`materiais/revisao-conteudo-2027.md`) no formato novo, `verificar.mjs` verde. **Falta o professor revisar a parte 1e:** figuras em `b06_q01` e `b06_q05` (enunciado cita "pintados na figura"). |
+   | 2: schema 2.0 da exportação | **Próxima.** Inclui registrar a letra escolhida (item 2 abaixo). Começa por um plano curto validado com o professor. |
+   | 3 a 8 | Não iniciadas. |
 
-   **Decisão pendente (professor):** ao juntar os blocos por habilidade, as letras certas ficaram desequilibradas:
-   9N1.5 tem B em 19 de 57 (A 11, C 14, D 13) e 9N2.1 tem A em 19 de 63 (B 11, C 17, D 16). Dá só AVISO.
-   Pode ficar assim ou ser redistribuído depois (trocar a ordem das alternativas no conteúdo antigo e rodar a migração de novo).
-   **Próximo passo: parte 1d** de `materiais/plano-fase1.md`: `conferir-calculo`, `conferir-teoria` e a ficha de revisão
-   por habilidade lendo o formato novo; `verificar.mjs` verde. O app do aluno não muda nesta fase.
+   **Decisões pendentes (professor):**
+   - Letras certas desequilibradas ao juntar os blocos por habilidade (só AVISO): 9N1.5 tem B em 19 de 57 e 9N2.1 tem B em 11 de 63.
+     Pode ficar assim ou ser redistribuído depois (trocar a ordem das alternativas no conteúdo antigo e rodar a migração de novo).
+   - 9N1.1, 9N1.7 e 9N1.9 não têm questão difícil (AVISO do `conferir-teoria-2027`): resolve-se com as questões novas do 1º bimestre (Fase 7).
+   **Próximo passo: plano da Fase 2** (schema 2.0 da exportação, com a letra escolhida), validado com o professor antes do código.
    Ainda aberto: calendário escolar 2027 (o professor vai informar; até lá, 4 bimestres de ~10 semanas).
 
 1. **Teste no celular (professor).** Abrir o app do aluno no celular, instalar como PWA e usar também offline (modo avião). Anotar o bloco ou o ID (ex.: `b03_q07`) do que quiser ajustar. Conferir com atenção `b09_q06` (reescrita), `b07_q02` (alternativa 3/9) e as 26 trocas de distratores em `materiais/proposta-distratores.md`.

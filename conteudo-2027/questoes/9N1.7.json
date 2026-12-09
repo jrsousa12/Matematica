@@ -11,7 +11,15 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 6 (descritor antigo D22)"
     },
-    "enunciado": "Uma barra de chocolate foi dividida em 8 pedaços iguais e Marina comeu 3 pedaços. Que fração representa a parte que sobrou da barra?",
+    "enunciado": "Uma barra de chocolate foi dividida em 8 pedaços iguais, e Marina comeu os 3 pedaços pintados na figura. Que fração representa a parte que sobrou da barra?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 8,
+        "pintadas": 3
+      },
+      "descricao": "Barra de chocolate dividida em 8 pedaços iguais, com 3 pedaços pintados (os que Marina comeu)."
+    },
     "alternativas": [
       "<span class=\"frac\"><span>5</span><span>8</span></span>",
       "<span class=\"frac\"><span>3</span><span>8</span></span>",
@@ -39,7 +47,15 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 6 (descritor antigo D22)"
     },
-    "enunciado": "Em uma semana de 7 dias, choveu em 2 dias. Qual fração representa os dias da semana em que choveu?",
+    "enunciado": "Em uma semana de 7 dias, choveu em 2 dias, pintados na figura. Qual fração representa os dias da semana em que choveu?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 7,
+        "pintadas": 2
+      },
+      "descricao": "Barra dividida em 7 partes iguais (os dias da semana), com 2 partes pintadas (os dias de chuva)."
+    },
     "alternativas": [
       "<span class=\"frac\"><span>2</span><span>7</span></span>",
       "<span class=\"frac\"><span>7</span><span>2</span></span>",

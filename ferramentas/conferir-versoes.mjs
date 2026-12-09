@@ -2,11 +2,13 @@
 // Uso (na raiz): node ferramentas/conferir-versoes.mjs   (imprime OK / FALHA; FALHA = esqueceu de atualizar algo)
 // Confere: (1) content_version do blocos.json == VERSAO do sw.js do app (mat9-vX.Y.Z);
 // (2) cada lote citado em blocos.json existe e todo JSON de dados abre; (3) a ficha materiais/revisao-conteudo.md
-// é igual à que o exportar-revisao.mjs geraria agora (o arquivo é restaurado no fim, nada é alterado).
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+// é igual à que o exportar-revisao.mjs geraria agora (o arquivo é restaurado no fim, nada é alterado);
+// (4) a ficha materiais/revisao-conteudo-2027.md (formato 2027, por habilidade) é igual à que o exportar-revisao-2027.mjs geraria.
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { gerarFicha2027, FICHA_2027 } from './exportar-revisao-2027.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DADOS = join(RAIZ, 'app-matematica-9ano/js/data');
@@ -43,6 +45,10 @@ writeFileSync(FICHA, antes);
 if (r.status !== 0) falha(`exportar-revisao.mjs falhou: ${r.stderr.trim().split('\n').pop()}`);
 else if (antes !== depois) falha('materiais/revisao-conteudo.md está desatualizada: rode node ferramentas/exportar-revisao.mjs');
 else ok('materiais/revisao-conteudo.md está em dia com o conteúdo');
+
+// (4) ficha 2027 em dia (compara com o texto gerado agora, sem gravar nada)
+if (!existsSync(FICHA_2027) || readFileSync(FICHA_2027, 'utf8') !== gerarFicha2027().texto) falha('materiais/revisao-conteudo-2027.md está desatualizada: rode node ferramentas/exportar-revisao-2027.mjs');
+else ok('materiais/revisao-conteudo-2027.md está em dia com o conteudo-2027');
 
 console.log(falhas ? `\n${falhas} falha(s).` : '\nTudo certo.');
 process.exit(falhas ? 1 : 0);

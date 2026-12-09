@@ -43,7 +43,9 @@ export const SOLUCOES = {
   b10_q02: '10% × 230', b10_q03: '25% × 60', b10_q04: '10% × 40', b10_q05: '3 ÷ 4', b10_q06: '200 × (1 - 15%)',
   b10_q07: '800 × (1 + 5%)', b10_q08: '40 × 30%', b10_q09: '35% × 120', b10_q10: '15 ÷ 50',
   b10_q11: '80 × (1 - 75%)', b10_q12: '600 × (1 + 12%) ÷ 4', b10_q13: '120 ÷ (1 - 20%)',
-  b10_q14: '20% × 50% × 300', b10_q15: '8 ÷ 32'
+  b10_q14: '20% × 50% × 300', b10_q15: '8 ÷ 32',
+  // Formato 2027 (questões novas)
+  '9N1.5_q001': '-3/4 + 1/2', '9N1.7_q001': '3/8', '9N2.3_q001': '80 × (1 - 25%)'
 };
 
 // Respostas em texto ou contagem, sem conta direta: a LETRA que eu obtive resolvendo so pelo enunciado
