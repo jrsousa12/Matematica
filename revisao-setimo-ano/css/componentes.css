@@ -1,0 +1,71 @@
+/* Componentes: botões, cartões de tema, frações, caixas de destaque e questões. */
+.botao {
+  display: inline-block;
+  padding: var(--esp-2) var(--esp-4);
+  border: 1px solid var(--cor-borda); border-radius: var(--raio-sm);
+  background: var(--cor-superficie); color: var(--cor-texto);
+  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.botao:hover { background: var(--cor-superficie-2); }
+.botao:focus-visible { outline: 3px solid var(--cor-primaria); outline-offset: 2px; }
+.botao:disabled { opacity: 0.55; cursor: default; }
+.botao--primario { background: var(--cor-primaria); border-color: var(--cor-primaria); color: var(--cor-sobre-primaria); }
+.botao--primario:hover { background: var(--cor-primaria-forte); }
+.barra-acao { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-3); margin: var(--esp-4) 0 0; }
+
+/* Cartão de escolha (tema, atividade ou jogo). */
+.escolha { display: flex; flex-direction: column; gap: var(--esp-2); border-left: 6px solid var(--cor-primaria); }
+.escolha--verde { border-left-color: var(--cor-verde); }
+.escolha--amarelo { border-left-color: #d9a400; }
+.escolha strong { font-size: var(--texto-lg); }
+.escolha p { margin: 0; }
+.escolha .botao { align-self: start; margin-top: auto; }
+
+/* Sub-abas do conteúdo. */
+.subabas { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin: var(--esp-4) 0; }
+.subabas button[aria-pressed="true"] { background: var(--cor-primaria-suave); border-color: var(--cor-primaria); color: var(--cor-primaria-forte); }
+
+/* Fração empilhada: numerador sobre denominador. */
+.fr { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 2px; font-size: 0.95em; line-height: 1.15; }
+.fr > span:first-child { border-bottom: 1.5px solid currentColor; padding: 0 3px; }
+.fr > span:last-child { padding: 0 3px; }
+.conta { margin: var(--esp-3) 0; padding: var(--esp-3) var(--esp-4); background: var(--cor-superficie-2); border-radius: var(--raio-sm); font-variant-numeric: tabular-nums; overflow-x: auto; }
+.conta p { margin: var(--esp-1) 0; }
+
+.destaque { margin: var(--esp-4) 0; padding: var(--esp-3) var(--esp-4); border-radius: var(--raio-sm); background: var(--cor-primaria-suave); border-left: 5px solid var(--cor-primaria); }
+.destaque--atencao { background: var(--cor-amarelo-suave); border-left-color: #d9a400; }
+.destaque p { margin: var(--esp-1) 0; }
+
+.tabela { border-collapse: collapse; margin: var(--esp-3) 0; font-size: var(--texto-sm); }
+.tabela th, .tabela td { padding: var(--esp-2) var(--esp-4); border: 1px solid var(--cor-borda); text-align: center; }
+.tabela th { background: var(--cor-primaria-suave); }
+
+/* Questões das atividades. */
+.progresso { display: flex; justify-content: space-between; gap: var(--esp-3); font-size: var(--texto-sm); color: var(--cor-texto-suave); }
+.barra { display: block; height: 8px; margin: var(--esp-2) 0 var(--esp-4); background: var(--cor-cinza-suave); border-radius: 4px; overflow: hidden; }
+.barra > span { display: block; height: 100%; background: var(--cor-primaria); transition: width 0.3s; }
+.tipo { display: inline-block; padding: 1px var(--esp-2); border-radius: 999px; font-size: var(--texto-xs); font-weight: 700; background: var(--cor-cinza-suave); color: var(--cor-cinza); }
+.enunciado { font-size: var(--texto-lg); margin: var(--esp-3) 0; }
+.opcoes { display: grid; gap: var(--esp-2); }
+.opcao { text-align: left; padding: var(--esp-3) var(--esp-4); }
+.opcao[aria-pressed="true"] { border-color: var(--cor-primaria); background: var(--cor-primaria-suave); }
+.opcao--certa { border-color: var(--cor-verde) !important; background: var(--cor-verde-suave) !important; }
+.opcao--errada { border-color: var(--cor-vermelho) !important; background: var(--cor-vermelho-suave) !important; }
+.opcoes--vf { grid-template-columns: 1fr 1fr; }
+.campo { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-2); }
+.campo input, .associar select {
+  padding: var(--esp-2) var(--esp-3); font: inherit; color: var(--cor-texto);
+  background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm);
+}
+.campo input { width: 10em; font-size: var(--texto-lg); }
+.associar { display: grid; gap: var(--esp-2); }
+.associar label { display: grid; grid-template-columns: 1fr 1fr; gap: var(--esp-3); align-items: center; }
+.associar select { width: 100%; }
+@media (max-width: 560px) { .associar label { grid-template-columns: 1fr; gap: var(--esp-1); } }
+
+.retorno { margin: var(--esp-4) 0 0; padding: var(--esp-3) var(--esp-4); border-radius: var(--raio-sm); }
+.retorno--certo { background: var(--cor-verde-suave); color: var(--cor-verde); }
+.retorno--errado { background: var(--cor-vermelho-suave); color: var(--cor-vermelho); }
+.retorno p { margin: var(--esp-1) 0; color: var(--cor-texto); }
+.retorno strong { display: block; }
+.placar { font-size: 2.5rem; font-weight: 700; color: var(--cor-primaria-forte); margin: var(--esp-2) 0; }
