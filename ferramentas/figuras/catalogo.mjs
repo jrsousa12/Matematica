@@ -2,7 +2,7 @@
 // O catálogo é gerado: não editar à mão. Cada molde leva uma "impressão digital" do desenho do exemplo;
 // se o desenho mudar, o catálogo fica desatualizado e o conferidor avisa (mudança visual sempre de propósito).
 import { createHash } from 'node:crypto';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GRUPOS, MOLDES, desenhar } from '../../app-matematica-9ano/js/figuras/figuras.js';
@@ -11,6 +11,7 @@ import { largura } from '../../app-matematica-9ano/js/figuras/pecas.js';
 export const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '../..');
 export const ARQ_CATALOGO = join(RAIZ, 'ferramentas/figuras/FIGURAS.md');
 const DADOS = join(RAIZ, 'app-matematica-9ano/js/data');
+const PASTAS_2027 = ['questoes', 'licoes'].map((p) => join(RAIZ, 'conteudo-2027', p));
 
 export const impressao = (svg) => createHash('sha1').update(svg).digest('hex').slice(0, 8);
 
@@ -24,7 +25,8 @@ export function figurasDoConteudo() {
       else Object.entries(v).forEach(([k, x]) => andar(x, v.id ? `${v.id}.${k}` : `${onde}.${k}`));
     }
   };
-  readdirSync(DADOS).filter((f) => f.endsWith('.json')).forEach((f) => andar(JSON.parse(readFileSync(join(DADOS, f), 'utf8')), f));
+  [DADOS, ...PASTAS_2027].filter(existsSync).forEach((dir) => readdirSync(dir).filter((f) => f.endsWith('.json'))
+    .forEach((f) => andar(JSON.parse(readFileSync(join(dir, f), 'utf8')), f)));
   return achadas;
 }
 

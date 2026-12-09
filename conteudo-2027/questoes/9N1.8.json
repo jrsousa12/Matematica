@@ -1,0 +1,11 @@
+[
+  {
+    "id": "9N1.8_q001", "habilidade": "9N1.8", "tipo": "verdadeiro_falso",
+    "dificuldade": "facil", "contextualizada": false, "uso": "pratica", "ativa": true,
+    "fonte": { "tipo": "ia", "referencia": "exemplo do formato 2027 (parte 1b), aguarda revisão do professor" },
+    "enunciado": "As frações <span class=\"frac\"><span>2</span><span>3</span></span> e <span class=\"frac\"><span>4</span><span>9</span></span> são equivalentes.",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! O numerador foi multiplicado por 2 e o denominador por 3. Para ser equivalente, os dois são multiplicados pelo mesmo número: <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>4</span><span>6</span></span>.",
+    "explicacao_erro": "É falso. De <span class=\"frac\"><span>2</span><span>3</span></span> para <span class=\"frac\"><span>4</span><span>9</span></span>, o numerador foi multiplicado por 2 e o denominador por 3. Frações equivalentes multiplicam os dois pelo mesmo número: <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>4</span><span>6</span></span>."
+  }
+]

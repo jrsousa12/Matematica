@@ -1,0 +1,15 @@
+[
+  {
+    "id": "9N1.5_q001", "habilidade": "9N1.5", "tipo": "numerica",
+    "dificuldade": "media", "contextualizada": false, "uso": "pratica", "ativa": true,
+    "fonte": { "tipo": "ia", "referencia": "exemplo do formato 2027 (parte 1b), aguarda revisão do professor" },
+    "enunciado": "Calcule −<span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>2</span></span>. Escreva a resposta como fração.",
+    "resposta": "-1/4",
+    "erros_previstos": [
+      { "resposta": "1/4", "motivo": "O sinal ficou de fora: −3/4 é maior em módulo que 1/2, então o resultado é negativo." },
+      { "resposta": "-2/6", "motivo": "Numeradores e denominadores foram somados entre si. Antes de somar, as frações precisam ter o mesmo denominador." }
+    ],
+    "explicacao_acerto": "Correto! Com denominador 4: −<span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>2</span><span>4</span></span> = −<span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_erro": "Escreva <span class=\"frac\"><span>1</span><span>2</span></span> como <span class=\"frac\"><span>2</span><span>4</span></span> para ter o mesmo denominador. Depois, −3 + 2 = −1, então o resultado é −<span class=\"frac\"><span>1</span><span>4</span></span>."
+  }
+]

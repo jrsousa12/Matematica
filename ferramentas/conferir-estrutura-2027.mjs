@@ -1,0 +1,48 @@
+// Motor de estrutura do conteúdo 2027 (pasta conteudo-2027/, formato novo). O conteúdo antigo segue no conferir-estrutura.mjs.
+// Uso (na raiz): node ferramentas/conferir-estrutura-2027.mjs   (FALHA = defeito; AVISO = desequilíbrio para o professor decidir)
+// Confere: leitura dos arquivos, indice.json igual à matriz (59 habilidades, bimestre e ordem), regras de cada tipo de questão,
+// IDs e enunciados únicos, figuras válidas, lições em telas e, no conjunto, proporção de dificuldade, letras e V/F por habilidade.
+import { lerConteudo } from './conteudo/leitor.mjs';
+import { conferirQuestao } from './conteudo/regras-questao.mjs';
+import { conferirConjunto, conferirLicao } from './conteudo/regras-conjunto.mjs';
+import { validar as validarFigura } from '../app-matematica-9ano/js/figuras/figuras.js';
+
+const c = lerConteudo();
+let falhas = 0, avisos = 0;
+const falha = (m) => { falhas += 1; console.log(`FALHA ${m}`); };
+const aviso = (m) => { avisos += 1; console.log(`AVISO ${m}`); };
+
+c.erros.forEach(falha);
+
+// Índice: as 59 habilidades da matriz, cada uma uma vez, com bimestre 1-4 e ordem sem repetição.
+const codigosMatriz = new Set(c.matriz.map((h) => h.codigo));
+const vistos = new Set(), ordens = new Set();
+for (const h of c.indice.habilidades) {
+  if (!codigosMatriz.has(h.codigo)) falha(`indice.json: ${h.codigo} não está na matriz`);
+  if (vistos.has(h.codigo)) falha(`indice.json: ${h.codigo} repetida`);
+  if (![1, 2, 3, 4].includes(h.bimestre) || !Number.isInteger(h.ordem)) falha(`indice.json: ${h.codigo} sem bimestre (1 a 4) ou ordem`);
+  if (ordens.has(`${h.bimestre}-${h.ordem}`)) falha(`indice.json: ordem ${h.ordem} repetida no ${h.bimestre}º bimestre`);
+  vistos.add(h.codigo); ordens.add(`${h.bimestre}-${h.ordem}`);
+}
+[...codigosMatriz].filter((k) => !vistos.has(k)).forEach((k) => falha(`indice.json: falta a habilidade ${k}`));
+
+const ctx = { habilidades: new Set([...vistos].filter((k) => codigosMatriz.has(k))), validarFigura };
+const ids = new Map(), enunciados = new Map();
+for (const q of c.questoes) {
+  const nome = q.id ?? `(sem id em ${q.arquivo})`;
+  conferirQuestao(q, ctx).forEach((p) => falha(`${nome}: ${p}`));
+  if (ids.has(q.id)) falha(`${nome}: ID repetido (também em ${ids.get(q.id)})`);
+  ids.set(q.id, q.arquivo);
+  const chave = `${q.enunciado}|${JSON.stringify(q.figura ?? null)}`;
+  if (enunciados.has(chave)) falha(`${nome}: enunciado igual ao de ${enunciados.get(chave)}`);
+  enunciados.set(chave, nome);
+}
+for (const l of c.licoes) conferirLicao(l, ctx).forEach((p) => falha(`lição ${l.arquivo}: ${p}`));
+conferirConjunto(c.questoes).forEach(aviso);
+
+const porTipo = {};
+c.questoes.forEach((q) => { porTipo[q.tipo] = (porTipo[q.tipo] ?? 0) + 1; });
+const resumo = Object.entries(porTipo).map(([t, n]) => `${t} ${n}`).join(', ') || 'nenhuma';
+if (!falhas && !avisos) console.log(`OK     estrutura 2027: ${c.questoes.length} questões (${resumo}), ${c.licoes.length} lições, ${vistos.size} habilidades no índice`);
+console.log(falhas ? `\n${falhas} falha(s), ${avisos} aviso(s).` : avisos ? `\n${avisos} aviso(s).` : '\nTudo certo.');
+process.exit(falhas ? 1 : 0);

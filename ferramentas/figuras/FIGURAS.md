@@ -14,7 +14,7 @@ Fração em círculos divididos em partes iguais (pizza); mais de um círculo pa
 
 Exemplo: `{"molde":"fracao_pizza","dados":{"partes":8,"pintadas":3}}`
 
-### `fracao_barra` (9N1.7, 9N1.8; usado 0x; impressão d292450f)
+### `fracao_barra` (9N1.7, 9N1.8; usado 1x; impressão d292450f)
 
 Fração em barras retangulares divididas em partes iguais; mais de uma barra para frações maiores que 1.
 

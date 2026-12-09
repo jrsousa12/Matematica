@@ -31,6 +31,7 @@ const ARQUIVOS = [
   'js/motor/streak.js',
   'js/motor/cadastro.js',
   'js/motor/resumos.js',
+  'js/motor/resposta-numerica.js',
   'js/ui/comum.js',
   'js/ui/onboarding.js',
   'js/ui/home.js',

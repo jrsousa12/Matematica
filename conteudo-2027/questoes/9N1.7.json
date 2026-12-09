@@ -1,0 +1,18 @@
+[
+  {
+    "id": "9N1.7_q001", "habilidade": "9N1.7", "tipo": "multipla_escolha",
+    "dificuldade": "facil", "contextualizada": false, "uso": "pratica", "ativa": true,
+    "fonte": { "tipo": "ia", "referencia": "exemplo do formato 2027 (parte 1b), aguarda revisão do professor" },
+    "enunciado": "A barra abaixo foi dividida em partes iguais. Que fração da barra está pintada?",
+    "figura": { "molde": "fracao_barra", "dados": { "partes": 8, "pintadas": 3 } },
+    "alternativas": ["<span class=\"frac\"><span>5</span><span>8</span></span>", "<span class=\"frac\"><span>3</span><span>5</span></span>", "<span class=\"frac\"><span>3</span><span>8</span></span>", "<span class=\"frac\"><span>8</span><span>3</span></span>"],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A barra tem 8 partes iguais e 3 estão pintadas: <span class=\"frac\"><span>3</span><span>8</span></span>.",
+    "explicacao_erro": "Conte as partes: são 8 no total (denominador) e 3 pintadas (numerador). A fração é <span class=\"frac\"><span>3</span><span>8</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>5</span><span>8</span></span> é a parte que não está pintada.",
+      "B": "O denominador é o total de partes (8), e não só as partes sem pintura.",
+      "D": "Numerador e denominador foram trocados: o total de partes fica embaixo."
+    }
+  }
+]

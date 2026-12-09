@@ -46,6 +46,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 - **Motor de figuras e explicações** (04/12/2026, pedido do professor, inspirado no motor do projeto de Física): a questão guarda só `{ molde, dados }` e o app desenha em SVG; padrão novo vira molde e entra no acervo. Fica em `app-matematica-9ano/js/figuras/` (um código só para o celular e as ferramentas), já na lista `ARQUIVOS` do `sw.js` mas **ainda não usado pelo app** (o campo `figura` entra no formato novo, Fase 1); por isso o `VERSAO` não subiu. Cores pelas variáveis `--fig-*` do `tokens.css`. Conferidor `conferir-figuras.mjs` no `verificar.mjs`; catálogo gerado `ferramentas/figuras/FIGURAS.md`. O teste com listas em PDF/Docs ficou para o futuro (decisão do professor).
 - **Matriz oficial do 9º ano** (04/12/2026, Fase 0, parte 1): fonte é a "Matriz de Referência de Matemática – BNCC" do Inep (2022, Quadro 3, enviada pelo professor como a matriz do Saeb para 2027). Transcrita em `materiais/habilidades.json`: 59 habilidades (Números 15, Álgebra 13, Geometria 18, Grandezas e Medidas 4, Probabilidade e Estatística 9), código oficial (ex.: `9N2.3`) como ID. O arquivo fica em `materiais/` até a Fase 1 definir o formato do app; os espaços colados do PDF foram corrigidos, sem mudar palavras.
 - **Fase 0 validada** (09/12/2026): encaixe das 150 questões como proposto; bimestres com 11, 17, 17 e 14 habilidades (gráficos 9E1.2 e 9E2.1 passaram para o 2º, antes de médias); SAEB 2027 pela saída A (4º bimestre liberado nas primeiras 4 semanas); a escola não segue livro didático. Plano da Fase 1 em `materiais/plano-fase1.md`, validado no mesmo dia: pasta separada `conteudo-2027/` (um arquivo por habilidade, app sem mudança até a Fase 3); 3 tipos (múltipla escolha, numérica, verdadeiro ou falso) e figura opcional em qualquer um; numérica aceita formas equivalentes salvo quando a questão pede uma forma; V/F com uma afirmação; 10 lições atuais viram provisórias do 1º bimestre; dificuldade por proporção por habilidade (~1/3, 2/5, 1/4).
+- **Parte 1b da Fase 1** (09/12/2026): `forma` da numérica só tem `fracao_irredutivel` e `decimal`; um separador sozinho é decimal; o módulo `resposta-numerica.js` fica no app (lista `ARQUIVOS`, sem subir `VERSAO`, como as figuras) para o app e os conferidores usarem o mesmo código; `conferir-figuras` também olha `conteudo-2027/`.
 
 ## Formato do conteúdo (o que `seed.js` espera)
 
@@ -95,6 +96,35 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
 - HTML simples permitido: `<sup>`, `<sub>`, frações `<span class="frac"><span>3</span><span>4</span></span>`. Usar `−` (U+2212), `×`, `÷`.
 - Distratores = erros reais do 9º ano. Variar a posição da correta.
 - Proporção contextualizada: blocos 1–5 com 7–8 de 15; blocos 6–10 com 9 de 15.
+
+## Formato do conteúdo 2027 (`conteudo-2027/`, Fase 1)
+
+O app ainda não lê esta pasta (passa a ler na Fase 3). Leitor único: `ferramentas/conteudo/leitor.mjs`; regras em
+`ferramentas/conteudo/regras-questao.mjs` e `regras-conjunto.mjs`; conferidor `ferramentas/conferir-estrutura-2027.mjs` (no `verificar.mjs`).
+
+- `indice.json`: `content_version` e `habilidades: [{ codigo, titulo, bimestre, ordem }]` (as 59 da matriz, gerado de `materiais/distribuicao-bimestres.md`).
+- `questoes/<habilidade>.json`: lista de questões da habilidade (ex.: `questoes/9N1.5.json`). `licoes/<habilidade>.json`: uma lição.
+
+Campos de toda questão: `id` (antigas mantêm `b06_q01`; novas `9N1.5_q001`), `habilidade` (igual ao nome do arquivo),
+`tipo`, `dificuldade` (`facil`/`media`/`dificil`), `contextualizada`, `uso` (`pratica`/`diagnostica`), `ativa` (nunca apagar, só `false`),
+`fonte: { tipo, referencia }` (`autoral`, `variacao` e `publica` exigem `referencia`, `ia`), `enunciado`, `explicacao_acerto`, `explicacao_erro`
+e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de figuras. Campo fora da lista dá FALHA (pega erro de digitação).
+
+| Tipo | Campos próprios |
+| :--- | :--- |
+| `multipla_escolha` | `alternativas` (4), `correta` (letra A–D), `explicacao_alternativas` (motivo das 3 erradas) |
+| `numerica` | `resposta` (texto, ex.: `"-1/4"`), `forma` opcional (`fracao_irredutivel` ou `decimal`), `erros_previstos: [{ resposta, motivo }]` opcional |
+| `verdadeiro_falso` | `correta` (`true`/`false`); uma afirmação só, no `enunciado` |
+
+- **Resposta numérica** (`app-matematica-9ano/js/motor/resposta-numerica.js`, o mesmo código no app e no conferidor): aceita inteiro,
+  vírgula ou ponto, fração `a/b`, `-` ou `−`. Um único `.` ou `,` é decimal (`1.250` = 1,25); com os dois (`1.250,5`), o ponto separa milhar.
+  Sem `forma`, vale qualquer escrita equivalente (0,5 = 1/2 = 2/4). Texto que não é número não conta como erro: o app pede de novo.
+  Valor certo na forma errada mostra "o valor está certo, mas a questão pede...". Erro previsto casa por valor.
+- **Lição:** `{ habilidade, titulo, provisoria?, telas, ficha }`. Telas: `{ tipo: "texto", texto (até 40 palavras), figura? }`,
+  `{ tipo: "exemplo", titulo, enunciado, passos }`, `{ tipo: "guiado", questao (sem id, regras do tipo), dica }`. `ficha`: 3 a 6 itens.
+  Lição `provisoria: true` (as 10 atuais convertidas) pode ficar sem guiado e sem ficha até a Fase 7.
+- **Equilíbrio (AVISO), por habilidade, só questões de prática ativas:** dificuldade ~1/3, 2/5, 1/4 com folga de 12 pontos (a partir de 12 questões);
+  letra certa (a partir de 8 de múltipla escolha); verdadeiras entre 30% e 70% (a partir de 6 V/F).
 
 ## Histórico (já feito, para consulta)
 

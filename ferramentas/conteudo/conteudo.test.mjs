@@ -1,0 +1,92 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { lerConteudo } from './leitor.mjs';
+import { conferirQuestao } from './regras-questao.mjs';
+import { conferirConjunto, conferirLicao } from './regras-conjunto.mjs';
+
+const ctx = { habilidades: new Set(['9N1.5', '9N1.7']) };
+const base = {
+  id: '9N1.5_q001', habilidade: '9N1.5', dificuldade: 'facil', contextualizada: false, uso: 'pratica', ativa: true,
+  fonte: { tipo: 'autoral' }, enunciado: 'Quanto é 1 + 1?', explicacao_acerto: 'Isso.', explicacao_erro: 'É 2.',
+};
+const me = { ...base, tipo: 'multipla_escolha', alternativas: ['2', '3', '1', '11'], correta: 'A', explicacao_alternativas: { B: 'b', C: 'c', D: 'd' } };
+const num = { ...base, tipo: 'numerica', resposta: '2', erros_previstos: [{ resposta: '11', motivo: 'Juntou os algarismos.' }] };
+const vf = { ...base, tipo: 'verdadeiro_falso', enunciado: '1 + 1 = 2.', correta: true };
+const tem = (q, trecho) => assert.ok(conferirQuestao(q, ctx).some((p) => p.includes(trecho)), `esperava "${trecho}"`);
+
+test('questões corretas dos 3 tipos passam', () => {
+  for (const q of [me, num, vf]) assert.deepEqual(conferirQuestao(q, ctx), [], q.tipo);
+});
+
+test('o conteúdo real de conteudo-2027/ é lido e passa', () => {
+  const c = lerConteudo();
+  assert.deepEqual(c.erros, []);
+  assert.equal(c.indice.habilidades.length, 59);
+  const ctxReal = { habilidades: new Set(c.indice.habilidades.map((h) => h.codigo)) };
+  c.questoes.forEach((q) => assert.deepEqual(conferirQuestao(q, ctxReal), [], q.id));
+  assert.ok(c.questoes.some((q) => q.figura));
+});
+
+test('múltipla escolha: alternativas, letra e motivos', () => {
+  tem({ ...me, alternativas: ['2', '3', '1'] }, '4 alternativas');
+  tem({ ...me, correta: 'E' }, '"correta"');
+  tem({ ...me, explicacao_alternativas: { B: 'b', C: 'c' } }, 'alternativa D sem motivo');
+  tem({ ...me, alternativas: ['2', '2', '1', '11'] }, 'repetidas');
+});
+
+test('numérica: resposta legível, forma e erros previstos', () => {
+  tem({ ...num, resposta: 'dois' }, 'consiga ler');
+  tem({ ...num, resposta: '4/2', forma: 'fracao_irredutivel' }, 'forma pedida');
+  tem({ ...num, forma: 'romano' }, '"forma"');
+  tem({ ...num, erros_previstos: [{ resposta: '4/2', motivo: 'x' }] }, 'mesmo valor');
+  tem({ ...num, erros_previstos: [{ resposta: '3' }] }, 'sem "motivo"');
+});
+
+test('verdadeiro ou falso, campos comuns, figura e habilidade', () => {
+  tem({ ...vf, correta: 'V' }, 'true ou false');
+  tem({ ...vf, alternativas: ['a'] }, 'campo(s) que não existem');
+  tem({ ...me, habilidade: '9X9.9' }, 'não está na matriz');
+  tem({ ...me, id: 'q1' }, 'ID fora do padrão');
+  tem({ ...me, fonte: { tipo: 'publica' } }, 'referencia');
+  tem({ ...me, uso: 'prova' }, '"uso"');
+  tem({ ...me, figura: { molde: 'nao_existe', dados: {} } }, 'figura:');
+  tem({ ...me, enunciado: 'Quanto é <sup>2?' }, 'desbalanceada');
+});
+
+test('conjunto: proporção de dificuldade, letras e V/F por habilidade', () => {
+  const lista = Array.from({ length: 12 }, (_, i) => ({ ...me, id: `9N1.5_q${100 + i}`, correta: 'A', dificuldade: 'facil' }));
+  const avisos = conferirConjunto(lista);
+  assert.ok(avisos.some((a) => a.includes('fáceis')));
+  assert.ok(avisos.some((a) => a.includes('letra A')));
+  assert.deepEqual(conferirConjunto(lista.slice(0, 3)), [], 'poucas questões não geram aviso');
+  const vfs = Array.from({ length: 6 }, (_, i) => ({ ...vf, id: `9N1.5_q${200 + i}` }));
+  assert.ok(conferirConjunto(vfs).some((a) => a.includes('verdadeiras')));
+});
+
+test('lição: telas, limite de palavras, guiado e ficha', () => {
+  const ok = { habilidade: '9N1.5', titulo: 'Somar', telas: [{ tipo: 'texto', texto: 'Somar é juntar.' },
+    { tipo: 'exemplo', titulo: 'Ex.', enunciado: '1 + 1', passos: ['Resposta: 2'] },
+    { tipo: 'guiado', questao: num, dica: 'Conte nos dedos.' }], ficha: ['a', 'b', 'c'] };
+  assert.deepEqual(conferirLicao(ok, ctx), []);
+  assert.ok(conferirLicao({ ...ok, ficha: ['a'] }, ctx).some((p) => p.includes('ficha')));
+  assert.deepEqual(conferirLicao({ ...ok, telas: ok.telas.slice(0, 2), ficha: undefined, provisoria: true }, ctx), []);
+  const longo = { tipo: 'texto', texto: 'palavra '.repeat(41) };
+  assert.ok(conferirLicao({ ...ok, telas: [longo, ...ok.telas] }, ctx).some((p) => p.includes('máximo 40')));
+  assert.ok(conferirLicao({ ...ok, telas: [{ tipo: 'video' }] }, ctx).some((p) => p.includes('não existe')));
+});
+
+test('leitor aponta JSON quebrado e arquivo que não é lista', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'conteudo-'));
+  try {
+    mkdirSync(join(dir, 'questoes'));
+    writeFileSync(join(dir, 'indice.json'), '{"habilidades": []}');
+    writeFileSync(join(dir, 'questoes', '9N1.5.json'), '[{ quebrado');
+    writeFileSync(join(dir, 'questoes', '9N1.7.json'), '{"id": "x"}');
+    const c = lerConteudo(dir);
+    assert.equal(c.erros.length, 2);
+    assert.equal(c.questoes.length, 0);
+  } finally { rmSync(dir, { recursive: true }); }
+});
