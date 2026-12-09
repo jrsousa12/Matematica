@@ -18,6 +18,9 @@
   --cor-lousa-1: #0f1f4f;
   --cor-lousa-2: #1d3b98;
   --cor-ouro: #f6b93b;
+  /* verde e vermelho vivos da correcao (fundo de letra branca em negrito) */
+  --cor-certo-vivo: #12935f;
+  --cor-errado-vivo: #d93a4e;
 
   --cor-sucesso: #1e7a46;
   --cor-sucesso-suave: #dff3e7;
@@ -77,6 +80,8 @@
     --botao-sombra: 0 3px 0 #142f8a, 0 10px 22px -10px rgba(0, 0, 0, 0.8);
     --cor-lousa-1: #0f1a45;
     --cor-lousa-2: #233f9e;
+    --cor-certo-vivo: #1f9e69;
+    --cor-errado-vivo: #d8475a;
     --cor-sucesso: #5fd08f;
     --cor-sucesso-suave: #173826;
     --cor-erro: #ff8a80;

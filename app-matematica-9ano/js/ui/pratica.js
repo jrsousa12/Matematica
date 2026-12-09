@@ -3,6 +3,7 @@
 
 import * as runner from '../motor/session-runner.js';
 import { NOME_DIFICULDADE } from './comum.js';
+import { ICONES } from './icones.js';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
 
@@ -34,7 +35,7 @@ function telaQuestao(sessao, questao) {
         <span>${rotuloFonte(sessao)} · ${NOME_DIFICULDADE[questao.dificuldade] || ''}</span>
         <span>Questão ${n} de ${sessao.fontes.length}</span>
       </div>
-      <section class="card pilha">
+      <section class="card card--questao pilha">
         <div class="enunciado">${questao.enunciado}</div>
         <ul class="alternativas" role="list">
           ${questao.alternativas.map((alt, i) => `
@@ -61,7 +62,8 @@ function feedback(resultado, terminou, letraMarcada) {
   const texto = resultado.correta ? q.explicacao_acerto : q.explicacao_erro;
   return `<div class="pilha">
     <div class="feedback ${resultado.correta ? 'feedback--acerto' : 'feedback--erro'}">
-      <p class="feedback__titulo">${titulo} <span class="pequeno">+${resultado.xp} XP</span></p>
+      <p class="feedback__titulo"><span class="feedback__selo" aria-hidden="true">${resultado.correta ? ICONES.certo : ICONES.errado}</span>
+        <span class="feedback__texto">${titulo}</span> <span class="feedback__xp">+${resultado.xp} XP</span></p>
       ${resultado.correta ? '' : motivoDoErro(q, letraMarcada)}
       <p class="pequeno">${texto}</p>
     </div>

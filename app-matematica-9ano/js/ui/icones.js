@@ -10,5 +10,7 @@ export const ICONES = {
   alvo: svg('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/>'),
   raio: svg('<path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="currentColor" fill-opacity=".25"/>'),
   livro: svg('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>'),
+  certo: svg('<path d="m5 12.5 4.5 4.5L19 7.5" stroke-width="3"/>'),
+  errado: svg('<path d="M7 7l10 10M17 7 7 17" stroke-width="3"/>'),
   escudo: svg('<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/>')
 };

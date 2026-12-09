@@ -118,67 +118,17 @@
 
 .pontos span {
   width: 28px;
-  height: 8px;
+  height: 10px;
+  transition: width var(--transicao);
   border-radius: 999px;
   background: var(--cor-borda);
 }
 
 .pontos .certo { background: var(--cor-sucesso); }
 .pontos .errado { background: var(--cor-erro); }
-.pontos .atual { background: var(--cor-primaria); }
+.pontos .atual { background: var(--botao-fundo); width: 40px; }
 
-/* Questao e alternativas */
-.enunciado {
-  font-size: var(--texto-md);
-  line-height: 1.6;
-}
-
-.alternativas {
-  display: grid;
-  gap: var(--esp-2);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.alternativa {
-  display: flex;
-  align-items: center;
-  gap: var(--esp-3);
-  width: 100%;
-  min-height: 56px;
-  padding: var(--esp-3);
-  text-align: left;
-  border: 2px solid var(--cor-borda);
-  border-radius: var(--raio);
-  background: var(--cor-superficie);
-}
-
-.alternativa__letra {
-  flex: 0 0 32px;
-  height: 32px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--cor-superficie-2);
-  font-weight: 700;
-}
-
-.alternativa:disabled { cursor: default; opacity: 1; }
-.alternativa--correta { border-color: var(--cor-sucesso); background: var(--cor-sucesso-suave); }
-.alternativa--correta .alternativa__letra { background: var(--cor-sucesso); color: #fff; }
-.alternativa--errada { border-color: var(--cor-erro); background: var(--cor-erro-suave); }
-.alternativa--errada .alternativa__letra { background: var(--cor-erro); color: #fff; }
-
-.feedback {
-  border-radius: var(--raio);
-  padding: var(--esp-4);
-  border-left: 6px solid;
-}
-
-.feedback--acerto { background: var(--cor-sucesso-suave); border-color: var(--cor-sucesso); }
-.feedback--erro { background: var(--cor-erro-suave); border-color: var(--cor-erro); }
-.feedback__titulo { font-weight: 800; margin-bottom: var(--esp-1); }
+/* Questao, alternativas e correcao: ver questao.css */
 
 /* Fracoes em CSS: <span class="frac"><span>3</span><span>4</span></span> */
 .frac {
