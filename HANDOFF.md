@@ -35,14 +35,14 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
    | 0, parte 3: habilidades por bimestre | **Validada (09/12/2026).** `materiais/distribuicao-bimestres.md`: 11, 17, 17 e 14 (gráficos no 2º); SAEB pela saída A; sem livro didático; ~420 questões novas até fevereiro. |
    | Motor de figuras e explicações (pedido extra) | **Feito e no `main`.** 25 moldes em `app-matematica-9ano/js/figuras/`; guia `ferramentas/figuras/LEIA.md`; o app ainda não usa. Teste com listas em PDF/Docs: futuro. |
    | 1: formato do conteúdo | **Feita (09/12/2026).** Partes 1a a 1e: formato novo, 150 questões e 10 lições migradas, conferidores de cálculo e teoria e ficha por habilidade (`materiais/revisao-conteudo-2027.md`) no formato novo, `verificar.mjs` verde. **Falta o professor revisar a parte 1e:** figuras em `b06_q01` e `b06_q05` (enunciado cita "pintados na figura"). |
-   | 2: schema 2.0 da exportação | **Próxima.** Inclui registrar a letra escolhida (item 2 abaixo). Começa por um plano curto validado com o professor. |
+   | 2: schema 2.0 da exportação | **Plano proposto (09/12/2026), aguarda validação:** `materiais/plano-fase2.md` (5 partes, 2a a 2e, e 5 recomendações na seção 7). Inclui registrar a letra escolhida (item 2 abaixo). |
    | 3 a 8 | Não iniciadas. |
 
    **Decisões pendentes (professor):**
    - Letras certas desequilibradas ao juntar os blocos por habilidade (só AVISO): 9N1.5 tem B em 19 de 57 e 9N2.1 tem B em 11 de 63.
      Pode ficar assim ou ser redistribuído depois (trocar a ordem das alternativas no conteúdo antigo e rodar a migração de novo).
    - 9N1.1, 9N1.7 e 9N1.9 não têm questão difícil (AVISO do `conferir-teoria-2027`): resolve-se com as questões novas do 1º bimestre (Fase 7).
-   **Próximo passo: plano da Fase 2** (schema 2.0 da exportação, com a letra escolhida), validado com o professor antes do código.
+   **Próximo passo: o professor validar `materiais/plano-fase2.md`** (responder às 5 recomendações da seção 7); depois, parte 2a.
    Ainda aberto: calendário escolar 2027 (o professor vai informar; até lá, 4 bimestres de ~10 semanas).
 
 1. **Teste no celular (professor).** Abrir o app do aluno no celular, instalar como PWA e usar também offline (modo avião). Anotar o bloco ou o ID (ex.: `b03_q07`) do que quiser ajustar. Conferir com atenção `b09_q06` (reescrita), `b07_q02` (alternativa 3/9) e as 26 trocas de distratores em `materiais/proposta-distratores.md`.
