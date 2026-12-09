@@ -94,7 +94,7 @@ Fase 0 (04/12/2026): matriz em `habilidades.json`; encaixe (`encaixe-questoes.md
 
 Fase 1 (09/12/2026, plano em `plano-fase1.md`): **feita.** Pasta `conteudo-2027/` com 154 questões (150 migradas e 4 de exemplo)
 e 10 lições provisórias; conferidores de estrutura, cálculo e teoria e ficha por habilidade no formato novo; `verificar.mjs` verde.
-A parte 1e (figura em `b06_q01` e `b06_q05`) aguarda a revisão do professor. **Próxima: Fase 2.**
+A parte 1e (figura em `b06_q01` e `b06_q05`) aguarda a revisão do professor. **Fase 2 em andamento** (plano `plano-fase2.md` validado em 09/12/2026; parte 2a feita: `schema-2.0.md`).
 
 As fases 3, 4 e 5 só começam depois de 0, 1 e 2 aprovadas: elas definem o formato de que todo o resto depende.
 

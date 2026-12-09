@@ -1,0 +1,97 @@
+# Schema 2.0 da exportação do aluno (Fase 2, parte 2a, 09/12/2026)
+
+Base: `plano-fase2.md` (validado em 09/12/2026, as 5 recomendações aceitas). Exemplo completo e válido:
+`painel-professor-9ano/tests/exemplo-2.0.json` (também serve de base para os testes da parte 2b).
+
+**Para que serve o arquivo:** (1) o painel do professor lê o progresso do aluno; (2) na troca de celular, o aluno abre o
+último arquivo exportado e o app volta de onde parou. Por isso o arquivo leva **tudo** o que o app precisa para continuar.
+
+Convenções: datas com hora no formato `2027-04-20T19:32:10-03:00` (fuso do celular); só a data, `2027-04-20`.
+Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou vier errado.
+
+## 1. Cabeçalho e perfil
+
+| Campo | O que é |
+| :--- | :--- |
+| `schema_version` | **Obrigatório.** `"2.0"`. O painel aceita `"1.0"` e `"2.0"`. |
+| `exported_at` | **Obrigatório.** Quando o arquivo foi gerado. |
+| `app_version`, `content_version` | Versão do app e do conteúdo no momento da exportação. |
+| `turma_codigo` | **Obrigatório.** Ex.: `9A-2027`. Tem de bater com a turma do painel. |
+| `perfil` | **Obrigatório.** `nome`, `ra` (obrigatório) e `criado_em`. |
+
+## 2. Progresso
+
+`progresso` (**obrigatório**): `xp_total`, `nivel` (1 a 10), `moedas`, `streak_atual`, `streak_recorde`,
+`freezes_usados_semana` (números, nunca negativos), `semana_ref`, `ultima_missao_data` e **`habilidade_atual`**
+(a habilidade liberada em que o aluno está praticando). Saem `bloco_atual` e `blocos_concluidos`.
+
+## 3. Liberação e preferências
+
+- `liberacao`: `origem` (`calendario` ou `codigo`), `calendario_versao` (data do último calendário baixado),
+  `codigos` (os códigos digitados, ex.: `L-4K7P`) e `habilidades` (cada uma com `desde`, a data em que abriu).
+  O painel usa isso para avisar quem está com a liberação atrasada.
+- `preferencias`: `letra_grande`, `alto_contraste`, `leitura_voz` e `trilha_adaptada` (verdadeiro ou falso).
+  A trilha adaptada é marcada pelo professor; o app só guarda.
+
+## 4. Sessões
+
+`sessoes` (**obrigatório**, pode ser vazia): uma por missão, treino, simulado etc. já concluído.
+
+| Campo | O que é |
+| :--- | :--- |
+| `id`, `data` | Identificador e quando terminou. |
+| `tipo` | `missao`, `desafio`, `treino`, `mini_simulado`, `simulado_codigo`, `diagnostica` ou `ferias`. |
+| `codigo` | Só em `simulado_codigo`: o código que o aluno digitou (ex.: `S-7QK2`). |
+| `content_version` | Versão do conteúdo quando a sessão foi feita. **Garante o significado das letras gravadas** se o conteúdo mudar depois. |
+| `habilidades` | Habilidades que apareceram na sessão. |
+| `questoes_ids`, `xp_ganho`, `acertos`, `total` | Como no 1.0. |
+
+## 5. Respostas
+
+`respostas` (**obrigatório**, pode ser vazia): uma por questão respondida, nos bimestres ainda abertos.
+
+| Campo | O que é |
+| :--- | :--- |
+| `id`, `sessao_id`, `questao_id`, `tempo_seg`, `respondida_em` | Como no 1.0. |
+| `habilidade` | Código da matriz (`9N1.5`). Substitui `bloco_id`. |
+| `tipo` | `multipla_escolha`, `numerica` ou `verdadeiro_falso`. |
+| `origem` | `missao`, `revisao`, `reforco`, `desafio`, `treino`, `simulado` ou `diagnostica`. |
+| `resposta` | **O que o aluno respondeu:** letra (`"A"` a `"D"`), `"V"` ou `"F"`, ou o texto digitado exatamente como foi escrito (`"0,75"`, `"3/5"`, `"-2"`). `null` só em arquivo 1.0 convertido ("não registrada"). |
+| `correta` | Verdadeiro ou falso. |
+
+## 6. Resumo das respostas antigas
+
+`resumo_respostas`: quando um bimestre é encerrado, as respostas dele saem de `respostas` e viram uma linha **por questão**:
+`questao_id`, `habilidade`, `bimestre`, `vezes`, `acertos` e `escolhas` (quantas vezes cada resposta foi dada, ex.:
+`{ "B": 2, "C": 1 }`). Na numérica, `escolhas` guarda até 5 respostas diferentes mais frequentes e junta o resto em `"outras"`.
+Assim o arquivo fica pequeno e a contagem de distratores continua inteira.
+
+## 7. Domínio por habilidade e revisão espaçada
+
+- `dominio_habilidade` (**obrigatório**, pode ser vazia; substitui `dominio_bloco`): por habilidade,
+  `ultimas` (as últimas 10 respostas, da mais antiga para a mais nova, com `questao_id` e `correta`), `total` e
+  `acertos_total` (de todo o ano), `situacao` (`reforco`, `pratica` ou `dominada`), `medalha` (`bronze`, `prata`, `ouro`
+  ou `null`) e `medalha_em`. O peso menor do verdadeiro ou falso é calculado pelo app a partir do `questao_id`.
+- `revisao`: a fila da revisão espaçada. Cada item tem `tipo_item` (`questao`, para um erro, ou `habilidade`, para uma
+  habilidade antiga), `item` (o ID da questão ou o código da habilidade), `habilidade`, `etapa` (1, 3, 7 ou 21 dias),
+  `proxima` (data) e `tentativas`.
+
+## 8. Badges e registro de exportações
+
+`badges` (**obrigatório**, pode ser vazia) e `export_log`: iguais ao 1.0.
+
+## 9. Como o painel lê um arquivo 1.0
+
+O arquivo 1.0 é convertido para o 2.0 ao entrar, sem mudar o arquivo original:
+
+- `bloco_id` de cada resposta e sessão vira `habilidade`, pela habilidade da questão no `conteudo-2027/`
+  (os IDs das 150 questões não mudaram); sem a questão, pelo encaixe do bloco.
+- `resposta` fica `null`; `tipo` vira `multipla_escolha`; `origem` vem do tipo da sessão (`missao` ou `desafio`).
+- `dominio_bloco` vira `dominio_habilidade` só com `total` e `acertos_total` (as `ultimas` ficam vazias).
+- `liberacao`, `preferencias`, `revisao` e `resumo_respostas` ficam vazios; `habilidade_atual` vem do `bloco_atual`.
+
+## 10. Regras que o validador confere (parte 2b)
+
+Mantém os 4 níveis de hoje (JSON válido, estrutura, tipos e valores, turma). No nível 3 do 2.0 entram:
+`resposta` coerente com o `tipo` (letra A a D, V ou F, ou texto não vazio), `habilidade` com formato de código da matriz,
+`tipo`, `origem`, `situacao` e `medalha` dentro das listas acima, e `acertos` nunca maior que `total`.

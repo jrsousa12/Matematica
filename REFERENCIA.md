@@ -157,6 +157,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 - **Configurações (3.7):** código/nome da turma e 4 números (meta de sessões e de streak, acerto mínimo, dias sem exportar), inteiros com faixa validada. Backup é um JSON com todas as tabelas (`backup_version` 1); restaurar substitui tudo, com confirmação. "Apagar dados dos alunos" mantém a configuração. Trocar o código da turma só vale para as próximas importações. Teste: `e2e-painel.mjs`.
 - **Aba Documentos (5ª aba do painel, pedido do professor):** `js/ui/tab-documentos.js` lista o termo LGPD e a avaliação diagnóstica (A Pré, B Pós e gabarito), com "Abrir para imprimir" e "Baixar PDF". PDFs em `painel-professor-9ano/documentos/` (offline), gerados por `gerar-documentos.mjs`. Cabeçalho da prova sem RA (Escola, Nome, Turma e Data, 2027). Teste: `e2e-painel.mjs`.
 - **Painel instalável (PWA):** `manifest.webmanifest`, ícones em `icons/` e `sw.js` (precache de tudo, inclusive jsPDF; bibliotecas e ícones cache primeiro, página e código rede primeiro com limite de 3 s). Dados dos alunos ficam no IndexedDB, fora do service worker. Escopo próprio, separado do app do aluno. Teste: `tests/e2e-instalavel.mjs`.
+- **Schema 2.0 (09/12/2026, `materiais/schema-2.0.md`):** `content_version` vai em cada sessão (garante o significado das letras gravadas se o conteúdo mudar); resumo de bimestre encerrado é por questão, com `escolhas` (na numérica, as 5 respostas mais frequentes e o resto em `"outras"`); arquivo 1.0 é convertido ao entrar, com `resposta: null`.
 
 ## Ideias futuras
 

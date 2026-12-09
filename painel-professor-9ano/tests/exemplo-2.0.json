@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.0",
+  "exported_at": "2027-04-20T19:32:10-03:00",
+  "app_version": "2.0.0",
+  "content_version": "2027.1.0",
+  "turma_codigo": "9A-2027",
+  "perfil": { "nome": "Aluno Teste 01", "ra": "900001", "criado_em": "2027-02-08T18:01:44-03:00" },
+  "progresso": {
+    "xp_total": 1840,
+    "nivel": 6,
+    "moedas": 610,
+    "streak_atual": 4,
+    "streak_recorde": 12,
+    "freezes_usados_semana": 0,
+    "semana_ref": "2027-W16",
+    "ultima_missao_data": "2027-04-20",
+    "habilidade_atual": "9N1.7"
+  },
+  "liberacao": {
+    "origem": "calendario",
+    "calendario_versao": "2027-04-14",
+    "codigos": [],
+    "habilidades": [
+      { "habilidade": "9N1.5", "desde": "2027-02-08" },
+      { "habilidade": "9N2.1", "desde": "2027-02-08" },
+      { "habilidade": "9N1.7", "desde": "2027-04-12" }
+    ]
+  },
+  "preferencias": { "letra_grande": false, "alto_contraste": false, "leitura_voz": true, "trilha_adaptada": false },
+  "sessoes": [
+    {
+      "id": "s_0412_1",
+      "data": "2027-04-12T19:10:02-03:00",
+      "tipo": "diagnostica",
+      "content_version": "2027.1.0",
+      "habilidades": ["9N1.7"],
+      "questoes_ids": ["9N1.7_q101", "9N1.7_q102"],
+      "xp_ganho": 20,
+      "acertos": 1,
+      "total": 2
+    },
+    {
+      "id": "s_0420_1",
+      "data": "2027-04-20T19:30:40-03:00",
+      "tipo": "missao",
+      "content_version": "2027.1.0",
+      "habilidades": ["9N1.5", "9N1.7"],
+      "questoes_ids": ["b01_q14", "9N1.7_q012", "9N1.7_q030"],
+      "xp_ganho": 35,
+      "acertos": 2,
+      "total": 3
+    },
+    {
+      "id": "s_0420_2",
+      "data": "2027-04-20T19:31:55-03:00",
+      "tipo": "simulado_codigo",
+      "codigo": "S-7QK2",
+      "content_version": "2027.1.0",
+      "habilidades": ["9N1.5", "9N2.1"],
+      "questoes_ids": ["b02_q03"],
+      "xp_ganho": 10,
+      "acertos": 1,
+      "total": 1
+    }
+  ],
+  "respostas": [
+    { "id": "r_0412_1", "sessao_id": "s_0412_1", "questao_id": "9N1.7_q101", "habilidade": "9N1.7", "tipo": "multipla_escolha", "origem": "diagnostica", "resposta": "B", "correta": false, "tempo_seg": 48, "respondida_em": "2027-04-12T19:08:30-03:00" },
+    { "id": "r_0412_2", "sessao_id": "s_0412_1", "questao_id": "9N1.7_q102", "habilidade": "9N1.7", "tipo": "verdadeiro_falso", "origem": "diagnostica", "resposta": "V", "correta": true, "tempo_seg": 21, "respondida_em": "2027-04-12T19:09:55-03:00" },
+    { "id": "r_0420_1", "sessao_id": "s_0420_1", "questao_id": "b01_q14", "habilidade": "9N1.5", "tipo": "multipla_escolha", "origem": "revisao", "resposta": "A", "correta": true, "tempo_seg": 35, "respondida_em": "2027-04-20T19:28:10-03:00" },
+    { "id": "r_0420_2", "sessao_id": "s_0420_1", "questao_id": "9N1.7_q012", "habilidade": "9N1.7", "tipo": "numerica", "origem": "missao", "resposta": "0,75", "correta": true, "tempo_seg": 62, "respondida_em": "2027-04-20T19:29:20-03:00" },
+    { "id": "r_0420_3", "sessao_id": "s_0420_1", "questao_id": "9N1.7_q030", "habilidade": "9N1.7", "tipo": "numerica", "origem": "missao", "resposta": "3/5", "correta": false, "tempo_seg": 70, "respondida_em": "2027-04-20T19:30:35-03:00" },
+    { "id": "r_0420_4", "sessao_id": "s_0420_2", "questao_id": "b02_q03", "habilidade": "9N2.1", "tipo": "multipla_escolha", "origem": "simulado", "resposta": "B", "correta": true, "tempo_seg": 40, "respondida_em": "2027-04-20T19:31:50-03:00" }
+  ],
+  "resumo_respostas": [
+    { "questao_id": "b01_q06", "habilidade": "9N1.5", "bimestre": 1, "vezes": 3, "acertos": 2, "escolhas": { "B": 2, "C": 1 } },
+    { "questao_id": "9N1.5_q051", "habilidade": "9N1.5", "bimestre": 1, "vezes": 2, "acertos": 1, "escolhas": { "-4": 1, "4": 1 } }
+  ],
+  "dominio_habilidade": [
+    {
+      "habilidade": "9N1.5",
+      "ultimas": [
+        { "questao_id": "b01_q06", "correta": true },
+        { "questao_id": "b01_q14", "correta": true }
+      ],
+      "total": 64,
+      "acertos_total": 51,
+      "situacao": "dominada",
+      "medalha": "prata",
+      "medalha_em": "2027-03-30T19:02:11-03:00"
+    },
+    {
+      "habilidade": "9N1.7",
+      "ultimas": [
+        { "questao_id": "9N1.7_q101", "correta": false },
+        { "questao_id": "9N1.7_q102", "correta": true },
+        { "questao_id": "9N1.7_q012", "correta": true },
+        { "questao_id": "9N1.7_q030", "correta": false }
+      ],
+      "total": 4,
+      "acertos_total": 2,
+      "situacao": "pratica",
+      "medalha": null,
+      "medalha_em": null
+    }
+  ],
+  "revisao": [
+    { "tipo_item": "questao", "item": "9N1.7_q030", "habilidade": "9N1.7", "etapa": 1, "proxima": "2027-04-21", "tentativas": 1 },
+    { "tipo_item": "habilidade", "item": "9N1.5", "habilidade": "9N1.5", "etapa": 21, "proxima": "2027-05-11", "tentativas": 3 }
+  ],
+  "badges": [
+    { "id": "primeiro_passo", "conquistada": true, "conquistada_em": "2027-02-08T18:20:02-03:00" }
+  ],
+  "export_log": { "ultima_exportacao": "2027-04-20T19:32:10-03:00", "total_exportacoes": 9 }
+}
