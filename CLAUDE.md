@@ -21,7 +21,7 @@ Mapa do código, decisões já tomadas, formato do conteúdo e histórico estão
 
 ## Planejado, antes de a turma começar (fazer só com plano validado pelo professor)
 
-- **Registrar a alternativa escolhida pelo aluno.** Hoje a exportação guarda só acerto ou erro. Gravar a letra escolhida em cada resposta mostra quais distratores atraem os alunos e quais nunca são escolhidos (base para trocar distratores com dados). Mexe em três partes: esquema da exportação (`schema_version`), app do aluno (guardar a letra na resposta) e painel (importar e mostrar). Passos: (1) plano curto validado com o professor, (2) esquema e importação com compatibilidade para exportações antigas, (3) app, (4) painel e `analisar-questoes.mjs` passando a mostrar o distrator mais escolhido, (5) testes e `verificar.mjs`. Precisa ser feito **antes** de a turma começar: depois, os dados antigos ficam sem a letra. Não iniciar sem o professor pedir; modelo recomendado: Opus. **Atualização 04/12/2026:** entra no schema 2.0 do planejamento 2027 (`materiais/planejamento-2027.md`, Fase 2).
+- **Registrar a alternativa escolhida pelo aluno.** Hoje a exportação guarda só acerto ou erro. Gravar a letra escolhida em cada resposta mostra quais distratores atraem os alunos e quais nunca são escolhidos (base para trocar distratores com dados). Mexe em três partes: esquema da exportação (`schema_version`), app do aluno (guardar a letra na resposta) e painel (importar e mostrar). Passos: (1) plano curto validado com o professor, (2) esquema e importação com compatibilidade para exportações antigas, (3) app, (4) painel e `analisar-questoes.mjs` passando a mostrar o distrator mais escolhido, (5) testes e `verificar.mjs`. Precisa ser feito **antes** de a turma começar: depois, os dados antigos ficam sem a letra. Não iniciar sem o professor pedir; modelo recomendado: Opus. **Atualização 04/12/2026:** entra no schema 2.0 do planejamento 2027 (`materiais/planejamento-2027.md`, Fase 2). **Atualização 09/12/2026:** plano validado (`materiais/plano-fase2.md`); feitos o formato (`materiais/schema-2.0.md`), o validador e o conversor do painel e a gravação da letra no app (versão 1.3.4). Faltam as partes 2d e 2e.
 
 ## Protocolo de economia de tokens (protocolo-token)
 
@@ -57,6 +57,13 @@ Rodar sempre na raiz do repositório, salvo indicação. Cada motor explica o us
 - **Geradores:** `exportar-revisao.mjs` (ficha `materiais/revisao-conteudo.md`), `exportar-revisao-2027.mjs` (ficha por habilidade `materiais/revisao-conteudo-2027.md`; mesma regra: nunca ler inteira), `gerar-documentos.mjs` (4 PDFs em `painel-professor-9ano/documentos/`), `gerar-snapshots.mjs [--hoje AAAA-MM-DD] [--semente N]` (alunos fictícios para o painel; saída em `ferramentas/saida/`, fora do git). Rodar de novo se o texto ou o conteúdo mudar.
 - Todo arquivo novo do app ou do painel entra na lista `ARQUIVOS` do respectivo `sw.js` (o `verificar.mjs` confere).
 - Lint e build: não há (arquivos estáticos). Próximas tarefas: ver `HANDOFF.md`.
+
+## Identidade visual do app do aluno (pedido do professor, 09/12/2026)
+
+- Estilo do app Conta Comigo (repositório `jrsousa12/projeto-sophie`, `app-conta-comigo/css/tema.css`), **em azul**: botões com degradê e sombra de "degrau", cantos de 20 px, fundo quadriculado leve, títulos em letra arredondada, letra e botões grandes.
+- Cores e medidas só em `app-matematica-9ano/css/tokens.css` (claro e escuro); não espalhar cor fixa nas telas.
+- **Sem emojis**: ícones e o mascote são desenhados em SVG. Mascote: bicho ou personagem, nome e telas ainda a definir com o professor.
+- Andamento (partes V1 a V4): ver `HANDOFF.md`. Mudou o visual: subir `content_version` e `VERSAO` do `sw.js` e mostrar fotos (claro e escuro) ao professor.
 
 ## Regras de código (resumo da seção 5)
 
