@@ -64,3 +64,8 @@ test('gerador: contas certas', () => {
     assert.equal(Number(j.correta.replace(/\D/g, '')), (c * t * m) / 100, j.texto);
   }
 });
+
+test('motor de revisão passa sem falhas', async () => {
+  const { execFileSync } = await import('node:child_process');
+  execFileSync('node', [new URL('../ferramentas/conferir-revisao.mjs', import.meta.url).pathname], { stdio: 'pipe' });
+});

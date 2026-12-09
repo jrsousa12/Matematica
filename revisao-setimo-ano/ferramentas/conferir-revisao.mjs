@@ -1,0 +1,146 @@
+// Motor de revisão da Revisão 7º ano: passa as 30 questões pelos motores do projeto e gera a ficha do professor.
+// Uso (na raiz do repositório): node revisao-setimo-ano/ferramentas/conferir-revisao.mjs [--detalhe]
+// 1. Estrutura: regras do formato 2027 (ferramentas/conteudo/regras-questao.mjs), com motivo em toda alternativa errada.
+// 2. Cálculo: refaz a conta de cada questão (escrita lendo só o enunciado) com frações exatas (ferramentas/calculo/racional.mjs).
+// 3. Conjunto: 10 por tema, IDs e enunciados únicos, V/F por tema.
+// 4. Ficha: revisao-setimo-ano/revisao-questoes.md, com caixas para o professor marcar.
+import { writeFileSync } from 'node:fs';
+import { problemasDoTipo } from '../../ferramentas/conteudo/regras-questao.mjs';
+import { avaliar, valorAlternativa, ultimoNumero } from '../../ferramentas/calculo/racional.mjs';
+import { QUESTOES } from '../js/dados/questoes.js';
+import { lerNumero } from '../js/motor/util.js';
+
+// Contas escritas a partir do enunciado. vf: a afirmação é verdadeira se expr = igual. associar: uma conta por par.
+const SOLUCOES = {
+  r01: '40 ÷ 5 × 8', r03: '12 ÷ 3 × 5', r04: '4 × 6 ÷ 8', r07: '80 × 3 ÷ 60', r08: '6 ÷ 30 × 35',
+  r06: ['12 × 3 ÷ 1', '2 × 20 ÷ 5', '60 × 35 ÷ 30', '4 × 25 ÷ 10'],
+  j01: '500 × 2% × 3', j02: '1200 + 1200 × 5% × 4', j05: '(230 - 200) ÷ 200', j07: '800 × 3% × 5',
+  j08: '10 × 55 - 500', j10: '60 ÷ (400 × 5%)', j09: { expr: '10% × 2', igual: '20%' },
+  p02: '6', p03: '3 ÷ 6', p05: '3 ÷ (3 + 5)', p08: '3 ÷ 10 × 100', p09: '2 × 2',
+  p06: ['1 ÷ 2', '1 ÷ 4', '3 ÷ 4', '1 ÷ 5'], p04: { expr: '0 ÷ 6', igual: '0' }, p10: { expr: '6 ÷ 6', igual: '100%' },
+};
+// Questões de conceito: resposta que eu dou lendo o enunciado (o motor compara com o gabarito).
+const LIDAS = {
+  r02: false, r05: true, r10: true, r09: 'a · d = b · c', j03: true, j04: false, p01: '{cara, coroa}', p07: false,
+  j06: ['Valor inicial emprestado ou aplicado', 'Valor pago pelo uso do dinheiro', 'Capital mais juros', 'Porcentagem cobrada por período'],
+};
+
+const detalhe = process.argv.includes('--detalhe');
+const cont = { falhas: 0, avisos: 0, conta: 0, lida: 0, sem: [] };
+const falha = (q, m) => { cont.falhas++; console.log(`FALHA ${q.id}: ${m}`); };
+const aviso = (m) => { cont.avisos++; console.log(`AVISO ${m}`); };
+const ok = (q, m) => { if (detalhe) console.log(`ok    ${q.id}: ${m}`); };
+const fmt = (n) => String(n).replace('.', ',');
+
+// Questão no formato 2027, para usar as regras do projeto (a certa vira a letra A; o app embaralha na tela).
+function para2027(q) {
+  if (q.tipo === 'multipla') {
+    const motivos = Object.fromEntries((q.motivos ?? []).map((m, i) => ['BCD'[i], m]));
+    return { tipo: 'multipla_escolha', alternativas: q.alternativas, correta: 'A', explicacao_alternativas: motivos };
+  }
+  if (q.tipo === 'numero') {
+    return { tipo: 'numerica', resposta: fmt(q.resposta), erros_previstos: (q.erros ?? []).map((e) => ({ resposta: fmt(e.resposta), motivo: e.motivo })) };
+  }
+  return { tipo: 'verdadeiro_falso', correta: q.resposta };
+}
+
+function estrutura(q) {
+  if (!q.explicacao?.trim()) falha(q, 'sem explicação');
+  if (q.tipo === 'associar') {
+    if (!Array.isArray(q.pares) || q.pares.length < 3) return falha(q, 'associar precisa de 3 pares ou mais');
+    if (new Set(q.pares.map((p) => p[0])).size < q.pares.length) falha(q, 'coluna da esquerda repetida');
+    if (new Set(q.pares.map((p) => p[1])).size < q.pares.length) falha(q, 'coluna da direita repetida (duas ligações certas)');
+    return;
+  }
+  problemasDoTipo(para2027(q)).forEach((p) => falha(q, `[regras 2027] ${p}`));
+  if (q.tipo === 'numero') {
+    if (lerNumero(fmt(q.resposta)) !== q.resposta) falha(q, 'o app não lê a própria resposta');
+    (q.erros ?? []).forEach((e) => { if (lerNumero(fmt(e.resposta)) !== e.resposta) falha(q, `o app não lê o erro previsto ${fmt(e.resposta)}`); });
+  }
+}
+
+function calculo(q) {
+  const sol = SOLUCOES[q.id];
+  if (sol === undefined) {
+    if (!(q.id in LIDAS)) return cont.sem.push(q.id);
+    cont.lida++;
+    const gab = q.tipo === 'vf' ? q.resposta : q.tipo === 'multipla' ? q.alternativas[0] : q.pares?.map((p) => p[1]);
+    if (JSON.stringify(gab) !== JSON.stringify(LIDAS[q.id])) falha(q, `[leitura] respondi ${JSON.stringify(LIDAS[q.id])}, mas o gabarito diz ${JSON.stringify(gab)}`);
+    else ok(q, 'leitura confere');
+    return;
+  }
+  cont.conta++;
+  try {
+    if (q.tipo === 'associar') {
+      sol.forEach((expr, i) => {
+        const v = avaliar(expr);
+        const lado = q.pares[i][1];
+        const achado = valorAlternativa(lado) ?? ultimoNumero(lado);
+        const outros = q.pares.filter((p, k) => k !== i && (valorAlternativa(p[1]) ?? ultimoNumero(p[1]))?.igual(v));
+        if (!achado?.igual(v)) falha(q, `par ${i + 1}: ${expr} = ${v}, mas está ligado a "${lado}"`);
+        else if (outros.length) falha(q, `par ${i + 1}: ${expr} = ${v} também serve para "${outros[0][1]}"`);
+      });
+      return ok(q, 'todos os pares conferem');
+    }
+    if (q.tipo === 'vf') {
+      const verdade = avaliar(sol.expr).igual(avaliar(sol.igual));
+      if (verdade !== q.resposta) falha(q, `${sol.expr} ${verdade ? '=' : '≠'} ${sol.igual}, mas o gabarito diz ${q.resposta ? 'Verdadeiro' : 'Falso'}`);
+      return ok(q, `${sol.expr} = ${sol.igual}`);
+    }
+    const v = avaliar(sol);
+    if (q.tipo === 'numero') {
+      if (!v.igual(avaliar(fmt(q.resposta)))) return falha(q, `${sol} = ${v}, mas a resposta é ${fmt(q.resposta)}`);
+      (q.erros ?? []).forEach((e) => { if (v.igual(avaliar(fmt(e.resposta)))) falha(q, `erro previsto ${fmt(e.resposta)} é igual à resposta certa`); });
+      return ok(q, `${sol} = ${v}`);
+    }
+    const valores = q.alternativas.map(valorAlternativa);
+    const achadas = valores.map((x, i) => (x?.igual(v) ? i : -1)).filter((i) => i >= 0);
+    if (!achadas.length) falha(q, `${sol} = ${v} não está nas alternativas`);
+    else if (achadas[0] !== 0) falha(q, `${sol} = ${v} é "${q.alternativas[achadas[0]]}", mas a marcada como certa é "${q.alternativas[0]}"`);
+    else if (achadas.length > 1) falha(q, `${sol} = ${v} vale para mais de uma alternativa`);
+    else ok(q, `${sol} = ${v}`);
+  } catch (e) {
+    falha(q, `conta inválida (${e.message})`);
+  }
+}
+
+QUESTOES.forEach((q) => { estrutura(q); calculo(q); });
+
+// Conjunto
+const ids = QUESTOES.map((q) => q.id);
+if (new Set(ids).size < ids.length) falha({ id: 'conjunto' }, 'IDs repetidos');
+if (new Set(QUESTOES.map((q) => q.enunciado)).size < QUESTOES.length) falha({ id: 'conjunto' }, 'enunciados repetidos');
+const NOMES = { regra: 'Regra de três', juros: 'Juros simples', prob: 'Probabilidade' };
+for (const tema of Object.keys(NOMES)) {
+  const qs = QUESTOES.filter((q) => q.tema === tema);
+  if (qs.length !== 10) falha({ id: tema }, `${qs.length} questões (o combinado é 10)`);
+  const vf = qs.filter((q) => q.tipo === 'vf');
+  const v = vf.filter((q) => q.resposta).length;
+  const tipos = ['multipla', 'vf', 'numero', 'associar'].map((t) => qs.filter((q) => q.tipo === t).length).join('/');
+  console.log(`OK    ${NOMES[tema]}: ${qs.length} questões (múltipla/VF/numérica/associar = ${tipos}); V/F: ${v} com gabarito Verdadeiro e ${vf.length - v} com Falso`);
+  if (vf.length >= 3 && (v === 0 || v === vf.length)) aviso(`${NOMES[tema]}: todas as V/F têm a mesma resposta`);
+}
+console.log(`${cont.falhas ? 'FALHA' : 'OK   '} ${cont.conta} conferidas por conta, ${cont.lida} por leitura (de ${QUESTOES.length})`);
+if (cont.sem.length) aviso(`${cont.sem.length} sem conferência (conferir a mão): ${cont.sem.join(' ')}`);
+
+// Ficha do professor
+const NOME_TIPO = { multipla: 'múltipla escolha', vf: 'verdadeiro ou falso', numero: 'numérica', associar: 'associar' };
+const L = ['# Revisão 7º ano: ficha das questões (professor-autor)', '',
+  'Gerada por `node revisao-setimo-ano/ferramentas/conferir-revisao.mjs`. Marque `[x]` quando revisar e anote correções em "Obs.".', ''];
+for (const [tema, nome] of Object.entries(NOMES)) {
+  L.push(`## ${nome}`, '');
+  for (const q of QUESTOES.filter((x) => x.tema === tema)) {
+    L.push(`- [ ] **${q.id}** (${NOME_TIPO[q.tipo]}) ${q.enunciado}`);
+    if (q.tipo === 'multipla') q.alternativas.forEach((a, i) => L.push(`    - ${a}${i === 0 ? '  **(correta)**' : ` (por que está errada: ${q.motivos?.[i - 1] ?? "SEM MOTIVO"})`}`));
+    if (q.tipo === 'vf') L.push(`    - Gabarito: **${q.resposta ? 'Verdadeiro' : 'Falso'}**`);
+    if (q.tipo === 'numero') {
+      L.push(`    - Resposta: **${[q.prefixo, fmt(q.resposta), q.unidade].filter(Boolean).join(' ')}**`);
+      (q.erros ?? []).forEach((e) => L.push(`    - Erro previsto ${fmt(e.resposta)}: ${e.motivo}`));
+    }
+    if (q.tipo === 'associar') q.pares.forEach(([e, d]) => L.push(`    - ${e} → **${d}**`));
+    L.push(`    - Explicação: ${q.explicacao}`, '    - Obs.: ____________________', '');
+  }
+}
+writeFileSync(new URL('../revisao-questoes.md', import.meta.url), L.join('\n'));
+console.log('OK    ficha gerada: revisao-setimo-ano/revisao-questoes.md');
+process.exit(cont.falhas ? 1 : 0);

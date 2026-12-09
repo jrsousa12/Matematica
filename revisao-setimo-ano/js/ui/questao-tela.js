@@ -2,7 +2,7 @@
 // montarQuestao(el, questao, aoTerminar) chama aoTerminar(acertou) quando o aluno responde.
 
 import { corrigir, respostaCerta, NOME_TIPO } from '../motor/corrigir.js';
-import { embaralhar } from '../motor/util.js';
+import { embaralhar, lerNumero } from '../motor/util.js';
 import { esc } from './comum.js';
 
 function corpo(q) {
@@ -40,6 +40,16 @@ function lerResposta(el, q) {
   }
   const valores = [...el.querySelectorAll('select')].map((s) => s.value);
   return valores.includes('') ? undefined : valores;
+}
+
+// Motivo da resposta errada que o aluno deu: da alternativa marcada ou de um erro previsto na numérica.
+function motivoDoErro(q, resposta) {
+  if (q.tipo === 'multipla') return q.motivos?.[q.alternativas.indexOf(resposta) - 1] ?? '';
+  if (q.tipo === 'numero') {
+    const n = lerNumero(resposta);
+    return q.erros?.find((e) => n !== null && Math.abs(e.resposta - n) < 1e-9)?.motivo ?? '';
+  }
+  return '';
 }
 
 function pintarOpcoes(el, q) {
@@ -85,6 +95,7 @@ export function montarQuestao(el, q, aoTerminar) {
       <div class="retorno ${acertou ? 'retorno--certo' : 'retorno--errado'}">
         <svg class="clau" viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>
         <div><strong>${acertou ? 'Isso mesmo!' : 'Quase! Vamos ver juntos.'}</strong>
+        ${acertou || !motivoDoErro(q, resposta) ? '' : `<p>${esc(motivoDoErro(q, resposta))}</p>`}
         ${acertou ? '' : `<p>Resposta certa: <strong>${esc(respostaCerta(q))}</strong></p>`}
         <p>${esc(q.explicacao)}</p></div>
       </div>`;
