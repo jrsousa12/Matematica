@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.2.0';
+const VERSAO = 'painel-v1.2.1';
 
 const ARQUIVOS = [
   './',
@@ -29,6 +29,10 @@ const ARQUIVOS = [
   'js/db/teacher-repo.js',
   'js/import/avisos.js',
   'js/import/batch-processor.js',
+  'js/import/conversor-1-para-2.js',
+  'js/import/regras-1.js',
+  'js/import/regras-2.js',
+  'js/import/regras-comuns.js',
   'js/import/undo-manager.js',
   'js/import/validator.js',
   'js/reports/csv-exporter.js',

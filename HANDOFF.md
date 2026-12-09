@@ -14,7 +14,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Ícones PNG do PWA | Gerados a partir de `icons/icone.svg`. |
 | `painel-professor-9ano/` | **Completo (partes 3.1 a 3.7) e testado:** 5 cards na aba Painel (o 5º é a taxa de exportação da semana), validador, importação com desfazer, aba Painel, detalhe do aluno, relatórios CSV/PDF, configurações, aba Documentos e instalável. |
 | Conteúdo 2027 (`conteudo-2027/`, `content_version` 2027.0.3) | **Fase 1 feita.** 154 questões (150 migradas + 4 de exemplo) em 8 habilidades e 10 lições provisórias. Conferidos por estrutura, cálculo e teoria no formato novo. Ficha por habilidade: `materiais/revisao-conteudo-2027.md`. O app ainda não lê esta pasta (Fase 3). |
-| Testes automatizados | E2E (Playwright): `tests/e2e-aluno.mjs`, `e2e-offline.mjs`, `e2e-painel.mjs`, `e2e-instalavel.mjs`. Unitários (`node --test`): 84 no app, 28 no painel, 26 em `ferramentas/`. |
+| Testes automatizados | E2E (Playwright): `tests/e2e-aluno.mjs`, `e2e-offline.mjs`, `e2e-painel.mjs`, `e2e-instalavel.mjs`. Unitários (`node --test`): 84 no app, 50 no painel, 26 em `ferramentas/`. |
 
 ## Motores (ferramentas/)
 
@@ -35,14 +35,14 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
    | 0, parte 3: habilidades por bimestre | **Validada (09/12/2026).** `materiais/distribuicao-bimestres.md`: 11, 17, 17 e 14 (gráficos no 2º); SAEB pela saída A; sem livro didático; ~420 questões novas até fevereiro. |
    | Motor de figuras e explicações (pedido extra) | **Feito e no `main`.** 25 moldes em `app-matematica-9ano/js/figuras/`; guia `ferramentas/figuras/LEIA.md`; o app ainda não usa. Teste com listas em PDF/Docs: futuro. |
    | 1: formato do conteúdo | **Feita (09/12/2026).** Partes 1a a 1e: formato novo, 150 questões e 10 lições migradas, conferidores de cálculo e teoria e ficha por habilidade (`materiais/revisao-conteudo-2027.md`) no formato novo, `verificar.mjs` verde. **Falta o professor revisar a parte 1e:** figuras em `b06_q01` e `b06_q05` (enunciado cita "pintados na figura"). |
-   | 2: schema 2.0 da exportação | **Em andamento.** Plano `materiais/plano-fase2.md` validado (09/12/2026, as 5 recomendações aceitas). **Parte 2a feita:** formato em `materiais/schema-2.0.md`, exemplo em `painel-professor-9ano/tests/exemplo-2.0.json`. Próxima: 2b (validador do 2.0 e conversor 1.0 no painel). Inclui registrar a letra escolhida (item 2 abaixo). |
+   | 2: schema 2.0 da exportação | **Em andamento.** Plano `materiais/plano-fase2.md` validado (09/12/2026, as 5 recomendações aceitas). **Partes 2a e 2b feitas:** formato em `materiais/schema-2.0.md`, exemplo em `painel-professor-9ano/tests/exemplo-2.0.json`; o validador do painel lê 1.0 e 2.0 e há o conversor 1.0 → 2.0 (a importação ainda aceita só o 1.0). Próxima: 2c (o app de hoje grava a letra escolhida). Inclui registrar a letra escolhida (item 2 abaixo). |
    | 3 a 8 | Não iniciadas. |
 
    **Decisões pendentes (professor):**
    - Letras certas desequilibradas ao juntar os blocos por habilidade (só AVISO): 9N1.5 tem B em 19 de 57 e 9N2.1 tem B em 11 de 63.
      Pode ficar assim ou ser redistribuído depois (trocar a ordem das alternativas no conteúdo antigo e rodar a migração de novo).
    - 9N1.1, 9N1.7 e 9N1.9 não têm questão difícil (AVISO do `conferir-teoria-2027`): resolve-se com as questões novas do 1º bimestre (Fase 7).
-   **Próximo passo: parte 2b da Fase 2** (painel: validador do 2.0, conversor 1.0 → 2.0 e testes).
+   **Próximo passo: parte 2c da Fase 2** (o app de hoje grava a letra escolhida em cada resposta, campo `resposta`).
    Ainda aberto: calendário escolar 2027 (o professor vai informar; até lá, 4 bimestres de ~10 semanas).
 
 1. **Teste no celular (professor).** Abrir o app do aluno no celular, instalar como PWA e usar também offline (modo avião). Anotar o bloco ou o ID (ex.: `b03_q07`) do que quiser ajustar. Conferir com atenção `b09_q06` (reescrita), `b07_q02` (alternativa 3/9) e as 26 trocas de distratores em `materiais/proposta-distratores.md`.

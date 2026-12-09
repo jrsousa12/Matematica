@@ -87,10 +87,13 @@ O arquivo 1.0 é convertido para o 2.0 ao entrar, sem mudar o arquivo original:
 - `bloco_id` de cada resposta e sessão vira `habilidade`, pela habilidade da questão no `conteudo-2027/`
   (os IDs das 150 questões não mudaram); sem a questão, pelo encaixe do bloco.
 - `resposta` fica `null`; `tipo` vira `multipla_escolha`; `origem` vem do tipo da sessão (`missao` ou `desafio`).
-- `dominio_bloco` vira `dominio_habilidade` só com `total` e `acertos_total` (as `ultimas` ficam vazias).
-- `liberacao`, `preferencias`, `revisao` e `resumo_respostas` ficam vazios; `habilidade_atual` vem do `bloco_atual`.
+- `dominio_habilidade` é recalculado pelas respostas de cada habilidade (`total`, `acertos_total` e as `ultimas` 10);
+  a `situacao` segue a regra do planejamento (abaixo de 50%, reforço; 80% ou mais com 20 respondidas, dominada); sem medalha.
+  O `dominio_bloco` do 1.0 sai (um bloco antigo pode cobrir mais de uma habilidade).
+- `liberacao`, `preferencias`, `revisao` e `resumo_respostas` ficam vazios; `habilidade_atual` vem do `bloco_atual`;
+  o arquivo convertido ganha `convertido_de: "1.0"`. Código: `painel-professor-9ano/js/import/conversor-1-para-2.js`.
 
-## 10. Regras que o validador confere (parte 2b)
+## 10. Regras que o validador confere (parte 2b, feita: `js/import/regras-2.js`)
 
 Mantém os 4 níveis de hoje (JSON válido, estrutura, tipos e valores, turma). No nível 3 do 2.0 entram:
 `resposta` coerente com o `tipo` (letra A a D, V ou F, ou texto não vazio), `habilidade` com formato de código da matriz,

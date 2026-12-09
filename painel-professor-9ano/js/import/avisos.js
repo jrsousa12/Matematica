@@ -26,9 +26,9 @@ function avisoXp(s) {
   return [];
 }
 
-// O domínio de cada bloco deve bater com as respostas registradas (quando há respostas).
+// O domínio de cada bloco deve bater com as respostas registradas (quando há respostas). Só no schema 1.0.
 function avisoDominio(s) {
-  if (!s.respostas.length) return [];
+  if (!s.respostas.length || !Array.isArray(s.dominio_bloco)) return [];
   const avisos = [];
   for (const d of s.dominio_bloco) {
     const doBloco = s.respostas.filter((r) => r.bloco_id === d.bloco_id);

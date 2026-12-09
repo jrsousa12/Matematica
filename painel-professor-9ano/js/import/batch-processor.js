@@ -2,7 +2,7 @@
 // Regras: valida cada arquivo; por RA fica só a exportação mais recente (inclusive contra o que já está no banco).
 
 import { db } from '../db/schema.js';
-import { validarSnapshot } from './validator.js';
+import { validarSnapshot, VERSOES_IMPORTAVEIS } from './validator.js';
 import { guardarFotoDoLote } from './undo-manager.js';
 import { lerAlunoCompleto, substituirSnapshot } from '../db/teacher-repo.js';
 import { isoLocal } from '../util/datas.js';
@@ -25,7 +25,7 @@ function prepararCandidatos(arquivos, config) {
   const itens = [];
   const melhorPorRa = new Map();
   for (const arq of arquivos) {
-    const r = validarSnapshot(arq.texto, { turma_codigo: config.turma_codigo });
+    const r = validarSnapshot(arq.texto, { turma_codigo: config.turma_codigo, versoes: VERSOES_IMPORTAVEIS });
     if (!r.ok) {
       itens.push(item(arq.nome, 'erro', { ra: r.ra, mensagem: `Nível ${r.nivel_falha}: ${r.erros[0]}` }));
       continue;

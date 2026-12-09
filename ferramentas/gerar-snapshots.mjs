@@ -71,7 +71,7 @@ const copia = () => JSON.parse(JSON.stringify(validos[1].snap));
 const problemas = {
   'json-quebrado.json': '{ "schema_version": "1.0", "perfil": { "nome": "Aluno ',
   'nao-e-snapshot.json': json({ titulo: 'lista de compras', itens: ['arroz', 'feijão'] }),
-  'schema-desconhecido.json': json({ ...copia(), schema_version: '2.0' }),
+  'schema-desconhecido.json': json({ ...copia(), schema_version: '9.9' }),
   'sem-ra.json': json((() => { const s = copia(); delete s.perfil.ra; return s; })()),
   'tipo-errado.json': json((() => { const s = copia(); s.progresso.xp_total = 'muito'; return s; })()),
   'turma-diferente.json': json({ ...copia(), turma_codigo: '9B-2026' }),

@@ -1,6 +1,6 @@
 # Plano da Fase 2: exportação no schema 2.0 (validado em 09/12/2026)
 
-**Validado pelo professor em 09/12/2026: as 5 recomendações da seção 7 foram aceitas.** **Parte 2a feita:** `schema-2.0.md` e `painel-professor-9ano/tests/exemplo-2.0.json`.
+**Validado pelo professor em 09/12/2026: as 5 recomendações da seção 7 foram aceitas.** **Parte 2a feita:** `schema-2.0.md` e `painel-professor-9ano/tests/exemplo-2.0.json`. **Parte 2b feita:** validador lê 1.0 e 2.0 (`regras-1.js`, `regras-2.js`, `regras-comuns.js`), conversor `conversor-1-para-2.js`, 22 testes em `tests/schema-2.test.mjs`; a importação ainda aceita só o 1.0 (`VERSOES_IMPORTAVEIS`) até o painel guardar habilidades.
 
 Base: `planejamento-2027.md` (seções 1, 2, 5, 7 e 8) e `plano-fase1.md` (formato das questões em `conteudo-2027/`).
 

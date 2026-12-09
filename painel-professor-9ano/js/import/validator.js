@@ -1,20 +1,25 @@
 // Validação de arquivos de exportação dos alunos, em 4 níveis (função pura, sem banco).
 //   Nível 1: o arquivo é um JSON válido e um objeto.
-//   Nível 2: estrutura do schema 1.0 (versão e blocos obrigatórios).
-//   Nível 3: tipos e valores dos campos.
+//   Nível 2: versão aceita e estrutura (perfil, progresso e listas obrigatórias).
+//   Nível 3: tipos e valores dos campos (regras-1.js para o schema 1.0, regras-2.js para o 2.0).
 //   Nível 4: o arquivo pertence à turma configurada no painel.
 // Se um nível falha, os seguintes não são avaliados. Se passa, ainda pode haver avisos leves.
 
 import { gerarAvisos } from './avisos.js';
+import { ehObjeto } from './regras-comuns.js';
+import { estrutura1, valores1 } from './regras-1.js';
+import { estrutura2, valores2 } from './regras-2.js';
 
-export const SCHEMA_ACEITO = '1.0';
+const REGRAS = {
+  '1.0': { estrutura: estrutura1, valores: valores1 },
+  '2.0': { estrutura: estrutura2, valores: valores2 }
+};
 
-const LISTAS = ['sessoes', 'respostas', 'dominio_bloco', 'badges'];
-const NUMEROS_PROGRESSO = ['xp_total', 'nivel', 'moedas', 'streak_atual', 'streak_recorde', 'freezes_usados_semana'];
-
-const ehObjeto = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
-const ehNumero = (v) => typeof v === 'number' && Number.isFinite(v);
-const ehTexto = (v) => typeof v === 'string' && v.trim() !== '';
+// Versões que o validador conhece.
+export const VERSOES_CONHECIDAS = Object.keys(REGRAS);
+// Versões que o painel já sabe guardar no banco e mostrar. O 2.0 entra quando o painel passar a usar
+// as habilidades (até lá, o validador confere o 2.0, mas a importação recusa com mensagem clara).
+export const VERSOES_IMPORTAVEIS = ['1.0'];
 
 function nivel1(texto) {
   let dados;
@@ -27,55 +32,15 @@ function nivel1(texto) {
   return { dados, erros: [] };
 }
 
-function nivel2(s) {
-  const erros = [];
-  if (s.schema_version === undefined) erros.push('Não é um arquivo de exportação do app (falta "schema_version").');
-  else if (s.schema_version !== SCHEMA_ACEITO) {
-    erros.push(`Versão de schema não suportada: ${s.schema_version} (o painel lê a ${SCHEMA_ACEITO}).`);
+function nivel2(s, versoes) {
+  if (s.schema_version === undefined) return ['Não é um arquivo de exportação do app (falta "schema_version").'];
+  if (!versoes.includes(s.schema_version)) {
+    return [`Versão de schema não suportada: ${s.schema_version} (o painel lê ${versoes.join(' e ')}).`];
   }
-  if (erros.length) return erros;
-  if (!ehObjeto(s.perfil)) erros.push('Falta o bloco "perfil".');
-  else if (!ehTexto(s.perfil.ra)) erros.push('O código do aluno (perfil.ra) está ausente ou vazio.');
-  if (!ehObjeto(s.progresso)) erros.push('Falta o bloco "progresso".');
-  if (!ehTexto(s.turma_codigo)) erros.push('Falta o código da turma.');
-  if (!ehTexto(s.exported_at)) erros.push('Falta a data de exportação.');
-  for (const lista of LISTAS) {
-    if (!Array.isArray(s[lista])) erros.push(`Falta a lista "${lista}".`);
-  }
-  return erros;
+  return REGRAS[s.schema_version].estrutura(s);
 }
 
-function nivel3(s) {
-  const erros = [];
-  if (!ehTexto(s.perfil.nome)) erros.push('O nome do aluno está ausente ou vazio.');
-  if (Number.isNaN(Date.parse(s.exported_at))) erros.push('A data de exportação não é válida.');
-  for (const campo of NUMEROS_PROGRESSO) {
-    const v = s.progresso[campo];
-    if (!ehNumero(v)) erros.push(`progresso.${campo} deve ser um número (veio ${JSON.stringify(v)}).`);
-    else if (v < 0) erros.push(`progresso.${campo} não pode ser negativo (veio ${v}).`);
-  }
-  const nivel = s.progresso.nivel;
-  if (ehNumero(nivel) && (nivel < 1 || nivel > 10)) erros.push(`progresso.nivel deve estar entre 1 e 10 (veio ${nivel}).`);
-  s.sessoes.forEach((x, i) => {
-    if (!ehObjeto(x) || !ehTexto(x.id) || !ehTexto(x.data) || !ehNumero(x.acertos) || !ehNumero(x.total)) {
-      erros.push(`Sessão ${i + 1} com campos inválidos (id, data, acertos e total).`);
-    }
-  });
-  s.respostas.forEach((x, i) => {
-    if (!ehObjeto(x) || !ehTexto(x.id) || !ehNumero(x.bloco_id) || typeof x.correta !== 'boolean' || !ehTexto(x.respondida_em)) {
-      erros.push(`Resposta ${i + 1} com campos inválidos (id, bloco_id, correta e respondida_em).`);
-    }
-  });
-  s.dominio_bloco.forEach((x, i) => {
-    if (!ehObjeto(x) || !ehNumero(x.bloco_id) || !ehNumero(x.acertos) || !ehNumero(x.total) || x.acertos > x.total) {
-      erros.push(`Domínio ${i + 1} com campos inválidos (bloco_id, acertos e total).`);
-    }
-  });
-  s.badges.forEach((x, i) => {
-    if (!ehObjeto(x) || !ehTexto(x.id)) erros.push(`Badge ${i + 1} sem identificador.`);
-  });
-  return erros.slice(0, 10);
-}
+const nivel3 = (s) => REGRAS[s.schema_version].valores(s).slice(0, 10);
 
 function nivel4(s, turmaEsperada) {
   if (s.turma_codigo === turmaEsperada) return [];
@@ -83,10 +48,10 @@ function nivel4(s, turmaEsperada) {
 }
 
 // Retorna { ok, nivel_falha, erros[], avisos[], snapshot, ra }. Nunca lança exceção.
-export function validarSnapshot(texto, { turma_codigo, agora = new Date() } = {}) {
+export function validarSnapshot(texto, { turma_codigo, agora = new Date(), versoes = VERSOES_CONHECIDAS } = {}) {
   const etapas = [
     () => nivel1(texto),
-    (r) => ({ erros: nivel2(r.dados) }),
+    (r) => ({ erros: nivel2(r.dados, versoes) }),
     (r) => ({ erros: nivel3(r.dados) }),
     (r) => ({ erros: nivel4(r.dados, turma_codigo) })
   ];

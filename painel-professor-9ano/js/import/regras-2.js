@@ -1,0 +1,81 @@
+// Regras do schema 2.0 (ano por habilidades), níveis 2 e 3 do validador. Formato: materiais/schema-2.0.md.
+
+import { ehObjeto, ehNumero, ehTexto, estruturaBasica, valoresBasicos } from './regras-comuns.js';
+
+const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
+const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao'];
+
+export const HABILIDADE = /^9[NAGME]\d+\.\d+$/;
+export const TIPOS_SESSAO = ['missao', 'desafio', 'treino', 'mini_simulado', 'simulado_codigo', 'diagnostica', 'ferias'];
+export const TIPOS_QUESTAO = ['multipla_escolha', 'numerica', 'verdadeiro_falso'];
+export const ORIGENS = ['missao', 'revisao', 'reforco', 'desafio', 'treino', 'simulado', 'diagnostica'];
+const SITUACOES = ['reforco', 'pratica', 'dominada'];
+const MEDALHAS = [null, 'bronze', 'prata', 'ouro'];
+const ETAPAS = [1, 3, 7, 21];
+
+const contagemOk = (acertos, total) => ehNumero(acertos) && ehNumero(total) && acertos >= 0 && acertos <= total;
+
+export function estrutura2(s) {
+  const erros = estruturaBasica(s, LISTAS);
+  for (const lista of LISTAS_OPCIONAIS) {
+    if (s[lista] !== undefined && !Array.isArray(s[lista])) erros.push(`"${lista}" deveria ser uma lista.`);
+  }
+  for (const bloco of ['liberacao', 'preferencias']) {
+    if (s[bloco] !== undefined && !ehObjeto(s[bloco])) erros.push(`"${bloco}" deveria ser um objeto.`);
+  }
+  return erros;
+}
+
+// A resposta tem de combinar com o tipo da questão (null só vem de arquivo 1.0 convertido).
+export function respostaCoerente(tipo, resposta) {
+  if (resposta === null) return true;
+  if (tipo === 'multipla_escolha') return ['A', 'B', 'C', 'D'].includes(resposta);
+  if (tipo === 'verdadeiro_falso') return resposta === 'V' || resposta === 'F';
+  return ehTexto(resposta);
+}
+
+function resposta(x) {
+  return ehObjeto(x) && ehTexto(x.id) && ehTexto(x.questao_id) && HABILIDADE.test(x.habilidade) &&
+    TIPOS_QUESTAO.includes(x.tipo) && ORIGENS.includes(x.origem) && typeof x.correta === 'boolean' &&
+    ehTexto(x.respondida_em) && respostaCoerente(x.tipo, x.resposta);
+}
+
+function sessao(x) {
+  return ehObjeto(x) && ehTexto(x.id) && ehTexto(x.data) && TIPOS_SESSAO.includes(x.tipo) && contagemOk(x.acertos, x.total);
+}
+
+function dominio(x) {
+  return ehObjeto(x) && HABILIDADE.test(x.habilidade) && contagemOk(x.acertos_total, x.total) &&
+    SITUACOES.includes(x.situacao) && MEDALHAS.includes(x.medalha ?? null) &&
+    Array.isArray(x.ultimas) && x.ultimas.length <= 10;
+}
+
+function resumo(x) {
+  return ehObjeto(x) && ehTexto(x.questao_id) && HABILIDADE.test(x.habilidade) && contagemOk(x.acertos, x.vezes) && ehObjeto(x.escolhas);
+}
+
+function itemRevisao(x) {
+  return ehObjeto(x) && ['questao', 'habilidade'].includes(x.tipo_item) && ehTexto(x.item) &&
+    ETAPAS.includes(x.etapa) && ehTexto(x.proxima);
+}
+
+const CONFERENCIAS = [
+  ['sessoes', sessao, 'Sessão', 'id, data, tipo, acertos e total'],
+  ['respostas', resposta, 'Resposta', 'id, questão, habilidade, tipo, origem, resposta, correta e data'],
+  ['dominio_habilidade', dominio, 'Domínio', 'habilidade, acertos, total, situação, medalha e últimas'],
+  ['resumo_respostas', resumo, 'Resumo', 'questão, habilidade, vezes, acertos e escolhas'],
+  ['revisao', itemRevisao, 'Item de revisão', 'tipo, item, etapa e data']
+];
+
+export function valores2(s) {
+  const erros = valoresBasicos(s);
+  if (s.progresso.habilidade_atual != null && !HABILIDADE.test(s.progresso.habilidade_atual)) {
+    erros.push(`progresso.habilidade_atual não é um código da matriz (veio ${JSON.stringify(s.progresso.habilidade_atual)}).`);
+  }
+  for (const [lista, ok, nome, campos] of CONFERENCIAS) {
+    (s[lista] || []).forEach((x, i) => {
+      if (!ok(x)) erros.push(`${nome} ${i + 1} com campos inválidos (${campos}).`);
+    });
+  }
+  return erros;
+}
