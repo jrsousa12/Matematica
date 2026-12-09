@@ -41,7 +41,15 @@ function renderizar() {
 // Instalável e sem internet (GitHub Pages ou qualquer hospedagem estática).
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').catch(() => { /* sem service worker o app segue funcionando online */ });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
+      .then((reg) => reg.update())
+      .catch(() => { /* sem service worker o app segue funcionando online */ });
+  });
+  // Chegou versão nova do app: recarrega uma vez para o aluno já ver a atualizada.
+  const tinhaVersao = Boolean(navigator.serviceWorker.controller);
+  let recarregou = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (tinhaVersao && !recarregou) { recarregou = true; location.reload(); }
   });
 }
 

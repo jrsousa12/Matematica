@@ -3,7 +3,7 @@
 // assim uma atualização publicada chega ao aluno sem precisar mexer em nada.
 // Todo arquivo novo do app entra em ARQUIVOS (o teste tests/motor.test.js confere).
 
-const VERSAO = 'revisao7-v1.0.1';
+const VERSAO = 'revisao7-v1.0.2';
 
 const ARQUIVOS = [
   './',
@@ -44,12 +44,18 @@ self.addEventListener('install', (event) => {
   );
 });
 
+// Ao ativar uma versão nova: apaga as antigas e recarrega as telas abertas (inclusive as da versão anterior,
+// que não sabem se recarregar sozinhas), para o aluno não ficar vendo conteúdo velho.
 self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((chaves) => Promise.all(chaves.filter((c) => c !== VERSAO).map((c) => caches.delete(c))))
-      .then(() => self.clients.claim())
-  );
+  event.waitUntil((async () => {
+    const antigas = (await caches.keys()).filter((c) => c !== VERSAO);
+    await Promise.all(antigas.map((c) => caches.delete(c)));
+    await self.clients.claim();
+    if (!antigas.length) return;
+    const telas = await self.clients.matchAll({ type: 'window' });
+    // Sem await: a tela só recarrega depois que esta ativação termina (esperar aqui travaria as duas).
+    telas.forEach((t) => t.navigate(t.url).catch(() => null));
+  })());
 });
 
 function comLimite(promessa, ms) {
@@ -62,7 +68,8 @@ function comLimite(promessa, ms) {
 async function redePrimeiro(request) {
   const cache = await caches.open(VERSAO);
   try {
-    const resposta = await comLimite(fetch(request), 3000);
+    // no-cache: sempre pergunta ao servidor se há versão nova (o GitHub Pages manda guardar por 10 min).
+    const resposta = await comLimite(fetch(request, { cache: 'no-cache' }), 3000);
     if (resposta && resposta.ok) cache.put(request, resposta.clone());
     return resposta;
   } catch (e) {
