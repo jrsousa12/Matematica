@@ -2,6 +2,7 @@
 // rotina diaria (freeze, virada semanal, avanco de bloco) e roteador.
 
 import { carregarConteudo } from './db/seed.js';
+import { carregarConteudo2027 } from './db/seed-2027.js';
 import { obterPerfil } from './db/progress-repo.js';
 import { rotinaDiaria } from './motor/session-runner.js';
 import { iniciarRouter, renderizar } from './router.js';
@@ -55,6 +56,9 @@ async function boot() {
       '<p>Abra o aplicativo uma vez com internet para baixar o conteúdo.</p></div>';
     return;
   }
+  try {
+    await carregarConteudo2027();
+  } catch (erro) { /* as telas de hoje seguem com os blocos */ }
   await executarRotina();
   observarViradaDeDia();
   iniciarRouter();

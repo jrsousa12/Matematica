@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.3.8';
+const VERSAO = 'mat9-v1.3.9';
 
 const ARQUIVOS = [
   './',
@@ -25,9 +25,11 @@ const ARQUIVOS = [
   'js/util/ids.js',
   'js/db/schema.js',
   'js/db/seed.js',
+  'js/db/seed-2027.js',
   'js/db/progress-repo.js',
   'js/motor/session-builder.js',
   'js/motor/session-runner.js',
+  'js/motor/migracao-2027.js',
   'js/motor/adaptive.js',
   'js/motor/gamification.js',
   'js/motor/streak.js',
@@ -65,7 +67,12 @@ const ARQUIVOS = [
   'js/data/licoes-lote2.json',
   'js/data/questoes-lote2.json',
   'js/data/licoes-lote3.json',
-  'js/data/questoes-lote3.json'
+  'js/data/questoes-lote3.json',
+  'js/data/2027/indice.json',
+  'js/data/2027/bimestre-1.json',
+  'js/data/2027/bimestre-2.json',
+  'js/data/2027/bimestre-3.json',
+  'js/data/2027/bimestre-4.json'
 ];
 
 self.addEventListener('install', (event) => {

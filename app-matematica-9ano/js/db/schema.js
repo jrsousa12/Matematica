@@ -27,6 +27,17 @@ db.version(1).stores({
   config: 'key'
 });
 
+// Versão 2 (Fase 3, ano por habilidades): só soma tabelas; as da versão 1 continuam iguais enquanto as telas
+// novas não ficam prontas. Conteúdo 2027 em tabelas próprias (os IDs b01_q01... existem nos dois formatos).
+db.version(2).stores({
+  habilidades: 'codigo, bimestre, ordem',
+  questoes_hab: 'id, habilidade, dificuldade, tipo',
+  licoes_hab: 'id, habilidade',
+  respostas: 'id, sessao_id, questao_id, bloco_id, habilidade, respondida_em',
+  dominio_habilidade: 'habilidade',
+  revisao: 'questao_id, habilidade, proxima'
+});
+
 export const CHAVE_ALUNO = 'aluno';
 
 export const CONFIG_PADRAO = {
