@@ -31,7 +31,7 @@ function situacao(ultimas, total) {
   return 'pratica';
 }
 
-function dominioPorHabilidade(respostas) {
+export function dominioPorHabilidade(respostas) {
   const porHab = new Map();
   const ordenadas = [...respostas].sort((a, b) => String(a.respondida_em).localeCompare(String(b.respondida_em)));
   for (const r of ordenadas) {
