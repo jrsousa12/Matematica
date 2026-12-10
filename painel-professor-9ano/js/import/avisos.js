@@ -26,8 +26,8 @@ function avisoXp(s) {
   return [];
 }
 
-// O domínio de cada bloco deve bater com as respostas registradas (quando há respostas). Só no schema 1.0.
-function avisoDominio(s) {
+// O domínio de cada bloco deve bater com as respostas registradas (quando há respostas). Schema 1.0.
+function avisoDominioBloco(s) {
   if (!s.respostas.length || !Array.isArray(s.dominio_bloco)) return [];
   const avisos = [];
   for (const d of s.dominio_bloco) {
@@ -40,6 +40,28 @@ function avisoDominio(s) {
   return avisos;
 }
 
+// Schema 2.0: total e acertos de cada habilidade = respostas + resumos de bimestres encerrados dessa habilidade.
+function avisoDominioHabilidade(s) {
+  const resumos = Array.isArray(s.resumo_respostas) ? s.resumo_respostas : [];
+  if (!Array.isArray(s.dominio_habilidade) || (!s.respostas.length && !resumos.length)) return [];
+  const conta = new Map();
+  const somar = (hab, vezes, acertos) => {
+    const c = conta.get(hab) ?? { total: 0, acertos: 0 };
+    conta.set(hab, { total: c.total + vezes, acertos: c.acertos + acertos });
+  };
+  s.respostas.forEach((r) => somar(r.habilidade, 1, r.correta ? 1 : 0));
+  resumos.forEach((r) => somar(r.habilidade, Number(r.vezes) || 0, Number(r.acertos) || 0));
+  const avisos = [];
+  for (const d of s.dominio_habilidade) {
+    const c = conta.get(d.habilidade) ?? { total: 0, acertos: 0 };
+    if (c.total !== d.total || c.acertos !== d.acertos_total) {
+      avisos.push(`O domínio da habilidade ${d.habilidade} (${d.acertos_total}/${d.total}) não bate com as respostas (${c.acertos}/${c.total}).`);
+    }
+  }
+  return avisos;
+}
+
 export function gerarAvisos(s, agora = new Date()) {
-  return [...avisoData(s, agora), ...avisoXp(s), ...avisoDominio(s)];
+  const dominio = s.schema_version === '2.0' ? avisoDominioHabilidade(s) : avisoDominioBloco(s);
+  return [...avisoData(s, agora), ...avisoXp(s), ...dominio];
 }

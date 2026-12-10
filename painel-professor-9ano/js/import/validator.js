@@ -34,6 +34,9 @@ function nivel1(texto) {
 
 function nivel2(s, versoes) {
   if (s.schema_version === undefined) return ['Não é um arquivo de exportação do app (falta "schema_version").'];
+  if (!versoes.includes(s.schema_version) && REGRAS[s.schema_version]) {
+    return [`O arquivo está no formato novo (${s.schema_version}, app de 2027), que o painel ainda não importa.`];
+  }
   if (!versoes.includes(s.schema_version)) {
     return [`Versão de schema não suportada: ${s.schema_version} (o painel lê ${versoes.join(' e ')}).`];
   }

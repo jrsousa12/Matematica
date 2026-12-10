@@ -30,3 +30,37 @@ test('usa só a exportação mais recente de cada RA, sem repetir respostas', ()
   assert.equal(alunos, 1);
   assert.equal(respostas.length, 2);
 });
+
+// Parte 2e: distratores e resumos do schema 2.0.
+import { contarDistratores } from './analise-distratores.mjs';
+
+const q4 = [{ id: 'x1', habilidade: '9N1.5', tipo: 'multipla_escolha', dificuldade: 'media', alternativas: ['a', 'b', 'c', 'd'], correta: 'B' }];
+const letras = (seq) => [...seq].map((l) => ({ questao_id: 'x1', resposta: l, correta: l === 'B' }));
+
+test('distrator mais escolhido, o que nunca sai e o distrator forte', () => {
+  const [l] = contarDistratores(letras('BBBBBCCCCAA'), [], q4, 10);
+  assert.deepEqual(l.maisEscolhido, { resposta: 'C', vezes: 4 });
+  assert.deepEqual(l.nunca, ['D']);
+  assert.equal(l.forte, false);
+  const [f] = contarDistratores(letras('BBBBCCCCCA'), [], q4, 10);
+  assert.equal(f.forte, true);
+});
+
+test('com poucas respostas não diz "nunca"; resposta sem letra é contada à parte', () => {
+  const [l] = contarDistratores([...letras('BBC'), { questao_id: 'x1', correta: true }], [], q4, 10);
+  assert.deepEqual(l.nunca, []);
+  assert.equal(l.semLetra, 1);
+  assert.equal(l.n, 3);
+});
+
+test('resumos do 2.0 entram nas escolhas e na taxa de acerto', () => {
+  const resumo = [{ questao_id: 'x1', habilidade: '9N1.5', vezes: 8, acertos: 5, escolhas: { B: 5, A: 2, D: 1 } }];
+  const [l] = contarDistratores(letras('BC'), resumo, q4, 10);
+  assert.deepEqual(l.escolhas, { B: 6, C: 1, A: 2, D: 1 });
+  assert.deepEqual(l.nunca, []);
+  const r = calcular(letras('BC'), q4, 10, resumo);
+  assert.equal(r.linhas[0].n, 10);
+  assert.equal(r.linhas[0].taxa, 60);
+  const { resumos } = juntarRespostas([{ exported_at: '2027-05-01', perfil: { ra: '1' }, respostas: [], resumo_respostas: resumo }]);
+  assert.equal(resumos.length, 1);
+});

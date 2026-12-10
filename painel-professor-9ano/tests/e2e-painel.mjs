@@ -15,6 +15,11 @@ if (!existsSync(join(pasta, 'problemas'))) {
 }
 const validos = readdirSync(pasta).filter((f) => f.endsWith('.json')).map((f) => join(pasta, f));
 const problemas = readdirSync(join(pasta, 'problemas')).map((f) => join(pasta, 'problemas', f));
+const pasta2 = join(raiz, 'ferramentas', 'saida', 'snapshots-2.0');
+if (!existsSync(join(pasta2, 'problemas'))) {
+  execFileSync('node', [join(raiz, 'ferramentas', 'gerar-snapshots.mjs'), '--hoje', '2026-03-20', '--semente', '9', '--schema', '2.0'], { stdio: 'ignore' });
+}
+const validos2 = readdirSync(pasta2).filter((f) => f.endsWith('.json')).map((f) => join(pasta2, f));
 
 let falhas = 0;
 const confere = (nome, ok, extra = '') => {
@@ -74,6 +79,13 @@ try {
   confere('desfazer devolve o estado anterior', JSON.stringify(restaurado.sort()) === JSON.stringify(antes.sort()));
   confere('botão desfazer some depois de usado', (await page.$('#desfazer')) === null);
   confere('histórico lista os 3 lotes', (await page.$$('#historico tbody tr')).length === 3);
+
+  // Schema 2.0 (Fase 2): o painel reconhece o formato novo e recusa com mensagem clara, sem mexer no banco.
+  resumo = await importar(validos2.slice(0, 3));
+  confere('lote 2.0: 3 recusados', /3 arquivo\(s\) lido\(s\): 0 novo\(s\), 0 atualizado\(s\), 0 ignorado\(s\), 3 com erro/.test(resumo), resumo);
+  const msg2 = await page.textContent('#relatorio .tabela');
+  confere('mensagem clara para o 2.0', msg2.includes('formato novo (2.0, app de 2027)'));
+  confere('o lote 2.0 não mexeu no banco', JSON.stringify((await alunosNoBanco()).sort()) === JSON.stringify(antes.sort()));
 
   // Aba Painel: números esperados calculados à parte, direto dos arquivos (exportação mais recente de cada RA).
   const maisRecentes = new Map();

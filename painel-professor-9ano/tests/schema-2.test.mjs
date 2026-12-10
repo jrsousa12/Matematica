@@ -26,7 +26,7 @@ test('o arquivo de exemplo 2.0 é válido', () => {
 test('a importação do painel ainda recusa o 2.0 com mensagem clara', () => {
   const r = validar(exemplo(), { versoes: VERSOES_IMPORTAVEIS });
   assert.equal(r.nivel_falha, 2);
-  assert.match(r.erros[0], /não suportada: 2\.0/);
+  assert.match(r.erros[0], /formato novo \(2\.0, app de 2027\), que o painel ainda não importa/);
 });
 
 const ESTRUTURA = [
@@ -127,4 +127,15 @@ test('a letra gravada no 1.0 (parte 2c) passa para o 2.0', () => {
   const [, s] = antigos[0];
   const comLetra = { ...s, respostas: s.respostas.map((r, i) => (i === 0 ? { ...r, resposta: 'B' } : r)) };
   assert.equal(converter1para2(comLetra, mapa).respostas[0].resposta, 'B');
+});
+
+test('aviso de domínio no 2.0: confere dominio_habilidade com respostas e resumos', () => {
+  const avisosDominio = (s) => validar(s).avisos.filter((a) => a.includes('habilidade'));
+  const s = exemplo(); // o exemplo é resumido: 9N1.5 tem 1 resposta (certa) + resumos de 5 vezes com 3 acertos
+  Object.assign(s.dominio_habilidade[0], { total: 6, acertos_total: 4 });
+  assert.deepEqual(avisosDominio(s), []);
+  s.dominio_habilidade[0].acertos_total = s.dominio_habilidade[0].total;
+  const avisos = avisosDominio(s);
+  assert.equal(avisos.length, 1);
+  assert.match(avisos[0], new RegExp(`habilidade ${s.dominio_habilidade[0].habilidade.replace('.', '\\.')} `));
 });
