@@ -38,13 +38,15 @@ export function gravarVisual(valor, disponiveis = [VISUAL_PADRAO]) {
   return v;
 }
 
-// Ajustes de Configurações (V6.2b e V6.8): som, vibração, animações (ligados por padrão) e alto contraste (desligado).
+// Ajustes de Configurações (V6.2b e V6.8): som, vibração, animações (ligados por padrão), alto contraste e
+// notificação de versão nova (desligados).
 // Guardados como 'sim' ou 'nao' no aparelho; não entram na exportação.
 export const PREFERENCIAS = {
   som: { chave: 'mat9_som', padrao: true },
   vibracao: { chave: 'mat9_vibracao', padrao: true },
   animacoes: { chave: 'mat9_animacoes', padrao: true },
-  contraste: { chave: 'mat9_contraste', padrao: false }
+  contraste: { chave: 'mat9_contraste', padrao: false },
+  notificacao: { chave: 'mat9_notificacao', padrao: false } // versão nova por notificação (js/ui/notificacao-versao.js)
 };
 
 export function lerPreferencia(nome) {

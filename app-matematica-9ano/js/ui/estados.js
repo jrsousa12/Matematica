@@ -34,13 +34,8 @@ export const htmlCarregando = () => htmlEstado('carregando', { frase: 'Carregand
 export const htmlErro = () => htmlEstado('erro', { titulo: 'Algo deu errado',
   frase: 'Seu progresso está salvo. Tente voltar ao início.', acao: { texto: 'Voltar ao início', href: '#/home' } });
 
-// Avisos de internet e de atualização (o app funciona sem internet; a atualização chega sozinha).
+// Avisos de internet (o app funciona sem internet). O aviso de versão nova fica em aviso-versao.js.
 export function observarRedeEAtualizacao() {
   window.addEventListener('offline', () => toast('Sem internet. Tudo continua funcionando; seu progresso fica salvo.', 4000));
   window.addEventListener('online', () => toast('Internet de volta.'));
-  if (!('serviceWorker' in navigator)) return;
-  const tinhaControle = Boolean(navigator.serviceWorker.controller);
-  navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (tinhaControle) toast('Conteúdo novo chegou: o app foi atualizado.', 4000);
-  });
 }

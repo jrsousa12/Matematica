@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.3.0';
+const VERSAO = 'painel-v1.3.2';
 
 const ARQUIVOS = [
   './',
@@ -57,6 +57,7 @@ const ARQUIVOS = [
   'js/reports/dados-relatorio.js',
   'js/reports/pdf-exporter.js',
   'js/router.js',
+  'js/ui/aviso-versao.js',
   'js/ui/comum.js',
   'js/ui/modal-aluno.js',
   'js/ui/tab-config.js',
@@ -80,6 +81,11 @@ self.addEventListener('install', (event) => {
       .then((cache) => cache.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'reload' }))))
       .then(() => self.skipWaiting())
   );
+});
+
+// A página pergunta a versão (js/ui/aviso-versao.js) para avisar o professor.
+self.addEventListener('message', (event) => {
+  if (event.data === 'versao' && event.ports[0]) event.ports[0].postMessage(VERSAO);
 });
 
 self.addEventListener('activate', (event) => {

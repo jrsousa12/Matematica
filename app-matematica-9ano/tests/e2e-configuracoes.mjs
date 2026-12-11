@@ -4,7 +4,8 @@ import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
 
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
-const P = await novaPessoa(browser, '2027-02-15', { viewport: { width: 360, height: 740 } });
+const P = await novaPessoa(browser, '2027-02-15', { viewport: { width: 360, height: 740 },
+  permissions: ['clipboard-read', 'clipboard-write', 'notifications'] });
 const { page } = P;
 await P.abrir(); await P.cadastrar('Aluno Config');
 await P.abrir('#/perfil');
@@ -36,9 +37,22 @@ await page.click('[data-pref="vibracao"][data-valor="nao"]');
 ok(await pref('vibracao') === 'nao', 'vibração desligada e guardada');
 await page.click('[data-letra="grande"]');
 
+// Notificação de versão nova: vem desligada; ligar (o celular permite) guarda para o app e para o service worker.
+const avisoSW = () => page.evaluate(async () => (await (await caches.open('mat9-avisos')).match('notificar'))?.text() ?? null);
+ok(await pressionado('notificacao', 'nao') === 'true', 'notificação de versão nova começa desligada');
+await page.click('[data-pref="notificacao"][data-valor="sim"]');
+await page.waitForSelector('[data-pref="notificacao"][data-valor="sim"][aria-pressed="true"]');
+ok(await pressionado('notificacao', 'sim') === 'true' && await avisoSW() === 'sim', 'notificação ligada e guardada (app e service worker)');
+await page.click('[data-pref="notificacao"][data-valor="nao"]');
+await page.waitForSelector('[data-pref="notificacao"][data-valor="nao"][aria-pressed="true"]');
+ok(await pressionado('notificacao', 'nao') === 'true' && await avisoSW() === 'nao', 'notificação desligada de novo');
+await page.click('[data-pref="notificacao"][data-valor="sim"]');
+await page.waitForFunction(() => localStorage.getItem('mat9_notificacao') === 'sim');
+
 await P.abrir('#/configuracoes');
 ok(await marca('animacoes') === 'off' && await marca('contraste') === 'alto', 'depois de reabrir o app, as marcas continuam');
 ok(await pressionado('som', 'nao') === 'true', 'depois de reabrir, o som continua desligado');
+ok(await pressionado('notificacao', 'sim') === 'true', 'depois de reabrir, a notificação continua ligada');
 ok(await page.evaluate(() => document.documentElement.dataset.letra) === 'grande', 'a letra grande continua');
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'sem rolagem para o lado');
 

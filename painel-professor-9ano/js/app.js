@@ -2,6 +2,7 @@
 
 import { garantirConfigPadrao, lerConfig } from './db/schema.js';
 import { iniciarRouter } from './router.js';
+import { registrarComAvisoDeVersao } from './ui/aviso-versao.js';
 
 async function iniciar() {
   try {
@@ -16,12 +17,5 @@ async function iniciar() {
   }
 }
 
-function registrarServiceWorker() {
-  if (!('serviceWorker' in navigator)) return;
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').catch(() => { /* sem service worker o painel segue funcionando online */ });
-  });
-}
-
-registrarServiceWorker();
+registrarComAvisoDeVersao();
 iniciar();
