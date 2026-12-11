@@ -35,9 +35,10 @@
 .trilha__corpo { flex: 1; min-width: 0; }
 
 /* Badges */
-.badges { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-2); }
+.badges { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 6.5rem), 1fr)); gap: var(--esp-2); }
 
 .badge {
+  overflow-wrap: break-word;
   padding: var(--esp-3) var(--esp-2);
   border-radius: var(--raio-sm);
   text-align: center;
@@ -109,3 +110,7 @@
   font-weight: 600;
 }
 .lista-revisao { list-style: none; margin: 0; padding: 0; }
+
+/* Tamanho da letra (Perfil): três botões lado a lado; o escolhido fica azul */
+.opcoes-letra { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-2); }
+.opcoes-letra .botao[aria-pressed="true"] { background: var(--botao-fundo); color: var(--cor-sobre-primaria); border-color: transparent; }

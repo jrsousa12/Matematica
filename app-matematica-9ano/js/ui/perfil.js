@@ -4,6 +4,7 @@ import { resumoPerfil } from '../motor/resumos.js';
 import * as snap from '../export/snapshot.js';
 import { esc, abrirModal, toast, formatarNumero } from './comum.js';
 import { formatarDiaBr } from '../util/datas.js';
+import { cartaoAjustes, ligarAjustes } from './ajustes.js';
 
 function badgesHtml(badges) {
   return `<div class="badges">${badges.map((b) => `
@@ -108,8 +109,11 @@ export async function render(container, params, ctx) {
         <h2>Conquistas (${r.badges.filter((b) => b.conquistada).length} de ${r.badges.length})</h2>
         ${badgesHtml(r.badges)}
       </section>
+
+      ${cartaoAjustes()}
     </div>`;
 
+  ligarAjustes(container);
   const recarregar = () => render(container, [], ctx);
   container.querySelector('#exportar').addEventListener('click', () => abrirExportacao(recarregar));
   if (params[0] === 'exportar') {

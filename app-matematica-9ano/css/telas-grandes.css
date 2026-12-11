@@ -1,0 +1,57 @@
+/* Tablet (700 px ou mais) e computador (1100 px ou mais). No celular nada daqui vale, exceto o efeito do mouse.
+   Medidas em tokens.css; plano em materiais/plano-visual-telas-grandes.md. */
+
+/* Efeito ao passar o mouse (só em aparelhos com mouse; o toque não tem "passar por cima") */
+@media (hover: hover) {
+  .botao:not(:disabled):hover { filter: brightness(1.06); }
+  .botao--secundario:not(:disabled):hover,
+  .botao--fantasma:not(:disabled):hover { border-color: var(--cor-primaria); }
+  .barra-inferior a:hover { color: var(--cor-primaria); }
+}
+
+@media (min-width: 700px) {
+  /* Barra de cima: o título acompanha a borda do conteúdo em vez de ficar colado no canto da tela */
+  .app-topo {
+    padding-left: max(var(--esp-4), calc((100% - var(--largura-max)) / 2 + var(--esp-4)));
+    padding-right: max(var(--esp-4), calc((100% - var(--largura-max)) / 2 + var(--esp-4)));
+  }
+
+  #conteudo {
+    padding-left: var(--esp-5);
+    padding-right: var(--esp-5);
+  }
+
+  /* Barra de baixo: os três botões agrupados no centro, com ícone e nome lado a lado */
+  .barra-inferior {
+    grid-template-columns: repeat(3, minmax(0, 168px));
+    justify-content: center;
+    align-content: center;
+    gap: var(--esp-4);
+  }
+
+  .barra-inferior a {
+    flex-direction: row;
+    gap: var(--esp-2);
+    height: 44px;
+    border-radius: var(--raio-sm);
+    font-size: var(--texto-sm);
+  }
+
+  .barra-inferior a[aria-current="page"] {
+    background: var(--cor-primaria-suave);
+  }
+
+  /* Janelas (exportar, avisos): centralizadas, com os quatro cantos arredondados */
+  .modal-fundo {
+    align-items: center;
+    padding: var(--esp-5);
+  }
+
+  .modal {
+    max-width: var(--largura-janela);
+    max-height: 86vh;
+    padding-bottom: var(--esp-5);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+  }
+}

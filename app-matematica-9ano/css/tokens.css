@@ -53,6 +53,10 @@
   --sombra: 0 1px 2px rgba(20, 40, 120, 0.05), 0 8px 24px -10px rgba(30, 60, 160, 0.22);
   --altura-barra: 64px;
   --largura-max: 560px;
+  --largura-janela: 560px;
+  /* tamanho da letra: tela (sobe no tablet e no computador) x ajuste do aluno no Perfil */
+  --escala-tela: 100%;
+  --escala-letra: 1;
   --transicao: 160ms ease;
 
   /* Motor de figuras (js/figuras/): cores dos desenhos */
@@ -106,3 +110,16 @@
     --fig-s6: #5fc9e0;
   }
 }
+
+/* Tablet e computador (plano em materiais/plano-visual-telas-grandes.md) */
+@media (min-width: 700px) {
+  :root { --largura-max: 720px; --escala-tela: 106.25%; }
+}
+
+@media (min-width: 1100px) {
+  :root { --largura-max: 1040px; --escala-tela: 112.5%; }
+}
+
+/* Ajuste "Tamanho da letra" do Perfil (js/ui/ajustes.js) */
+:root[data-letra="grande"] { --escala-letra: 1.125; }
+:root[data-letra="maior"] { --escala-letra: 1.25; }
