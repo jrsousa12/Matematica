@@ -1,0 +1,43 @@
+# Etapa 8 — Jogos rápidos (usam o banco ou listas curtas)
+
+O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jogos"** (onde fica na barra de baixo, moedas e XP dos jogos, molde de rodada comum, como no 5A `app-aluna/js/rodada-jogo.js` e no LB `js/rodada.js`). **Opus** no plano; depois **Sonnet** por jogo.
+
+### F8.0 Molde de jogo e lugar dos jogos no app
+- **O que é:** molde comum (abrir rodada, acertou/errou, próximo, fim) e a tela que lista os jogos.
+- **Onde ver:** 5A `app-aluna/js/rodada-jogo.js`, `telas/jogos-geral.js`; LB `js/rodada.js` e `build/nova-brincadeira.js`.
+- **Decidir:** lugar na barra (hoje 4 botões) e se jogo dá moedas.
+- **Tamanho:** médio · **Opus**.
+
+### F8.1 Jogo da Memória
+- **No 9º ano:** pares expressão ↔ valor, equação ↔ raiz, figura ↔ fórmula da área.
+- **Onde ver:** 5A `telas/memoria.js`, `motor/memoria.js`; CC `games/memoria.js`, `games/memoria-pares.js`; LB `js/telas/memoria.js`.
+
+### F8.2 Relâmpago 60 s
+- **No 9º ano:** potências, raízes, notação científica, porcentagem, com números sorteados (contas simples).
+- **Onde ver:** CC `games/relampago.js`; 5A `telas/jogo.js`, `motor/contas-sorteadas.js`; BIO `js/telas/relampago.js`.
+
+### F8.3 Decida rápido
+- **No 9º ano:** "Racional ou irracional?", "É função?", "Semelhantes ou não?".
+- **Onde ver:** CC `games/ordem.js` (Importa a ordem?); 5A `motor/jogos.js`, `fichas-jogos.js`.
+
+### F8.4 Ligar pares
+- **No 9º ano:** gráfico ↔ lei da função, número ↔ ponto da reta.
+- **Onde ver:** 5A `telas/ligar.js`, `motor/ligar-pares.js`; BIO `js/quiz-pares.js`.
+
+### F8.5 Mitos ou verdades
+- **No 9º ano:** erros comuns de álgebra ("(a+b)² = a²+b²?"), com explicação; usa os motivos dos distratores.
+- **Onde ver:** BIO (Mitos ou Verdades); 5A `#jogo/mitos-<matéria>` em `motor/jogos.js`.
+
+### F8.6 Qual é? (pistas)
+- **No 9º ano:** até 3 pistas para adivinhar a figura, o número ou a função.
+- **Onde ver:** 5A `telas/pistas.js`, `motor/pistas.js`; BIO `js/qual-bioma.js`.
+
+### F8.7 Classifique (arrastar para a caixa)
+- **No 9º ano:** números em N, Z, Q, irracionais; triângulos; funções crescentes/decrescentes.
+- **Onde ver:** 5A `telas/classifique.js`, `motor/classifique.js`, `arrastar.js`; 8A `jogos.js`.
+
+### F8.8 Ordenar na reta
+- **No 9º ano:** pôr números reais em ordem (frações, raízes, decimais).
+- **Onde ver:** 5A `motor/trem-fracoes.js`, `telas/ordem.js`; LB `js/telas/trem.js`.
+
+Tamanho: pequeno a médio por jogo (as listas de pares e pistas são conteúdo do professor).

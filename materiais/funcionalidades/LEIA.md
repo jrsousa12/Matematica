@@ -1,0 +1,52 @@
+# Funcionalidades dos outros projetos, em etapas
+
+Origem: levantamento de 11/12/2026 nos 7 outros repositórios do professor. Aqui só entra o que o app do 9º ano e o painel **ainda não têm** (o que já existe está no fim deste arquivo).
+Cada etapa é um arquivo. Cada item tem um código (F1.1, F1.2…), onde ver no outro projeto, como ficaria aqui, o que mexe, o que o professor precisa decidir, tamanho e modelo indicado.
+
+## Regras
+
+- **Uma etapa por vez, e só quando o professor pedir.** Dentro da etapa, um item por vez (ou os itens pequenos juntos, se o professor quiser).
+- **Antes do código:** plano curto do item, validado pelo professor (em especial os marcados "Decidir").
+- **Prioridade:** a Etapa 2 do visual (16/12/2026) e as tarefas já abertas no `HANDOFF.md` vêm antes.
+- **Regras do app valem para tudo:** sem emojis (ícones SVG em `js/ui/icones*.js`), cores só por token (`css/tokens*.css`), visual V6 (céu e folha), arquivos com até 300 linhas, arquivo novo na lista `ARQUIVOS` do `sw.js`, subir `content_version` e `VERSAO`, testes e `node ferramentas/verificar.mjs`.
+- **Ao terminar um item:** marcar na tabela abaixo (✅ e data), atualizar `HANDOFF.md` e registrar decisões em `REFERENCIA.md` ("Decisões").
+- **Item recusado pelo professor:** marcar ❌ na tabela, com o motivo, e não propor de novo.
+
+## Como ver o código de outro projeto
+
+Os repositórios são públicos. Baixar só para ler, fora do repositório (na pasta temporária da sessão):
+`git clone -q --depth 1 https://github.com/jrsousa12/<repositório>.git`
+Ler só o arquivo indicado (com `grep` e intervalos de linhas), nunca copiar sem adaptar ao formato daqui (Dexie, módulos, tokens, sem emojis).
+
+| Sigla | Projeto | Repositório |
+|---|---|---|
+| 5A | Estude com a Clau (5º ano) | `Projeto-5-ano` |
+| LB | Ler e Brincar | `Ler-e-Brincar` |
+| CC | Conta Comigo | `Projeto-Sophie` |
+| 8A | Animais (8º ano) | `Projeto-8-ano` |
+| BIO | Biomas | `Biomas-Brasileiros` |
+| OND | Ondulatória | `App-Ondulat-ria` |
+| FIS | Plataforma de Física | `Projeto-Plataforma-de-Fisica` |
+
+## Etapas (ordem sugerida; o professor pode mudar)
+
+| Etapa | Arquivo | Itens | Situação |
+|---|---|---|---|
+| 1. Aplicativo essencial | `etapa-01-aplicativo.md` | 7 | aguardando |
+| 2. Acessibilidade e perfis | `etapa-02-acessibilidade.md` | 6 | aguardando |
+| 3. Prática: erros e revisão | `etapa-03-pratica-erros.md` | 6 | aguardando |
+| 4. Estudo: apoio à lição | `etapa-04-estudo-apoio.md` | 6 | aguardando |
+| 5. Prova e tempo | `etapa-05-prova-tempo.md` | 6 | aguardando |
+| 6. Tipos de questão novos | `etapa-06-tipos-questao.md` | 7 | aguardando |
+| 7. Motivação | `etapa-07-motivacao.md` | 9 | aguardando |
+| 8. Jogos rápidos (usam o banco) | `etapa-08-jogos-rapidos.md` | 9 | aguardando |
+| 9. Jogos e laboratórios interativos | `etapa-09-jogos-interativos.md` | 13 | aguardando |
+| 10. Estudo: materiais extras | `etapa-10-estudo-extras.md` | 9 | aguardando |
+| 11. Painel: acompanhar e mandar tarefas | `etapa-11-painel-tarefas.md` | 6 | aguardando |
+| 12. Painel: ferramentas do professor | `etapa-12-painel-ferramentas.md` | 9 | aguardando |
+| 13. Outros (decisões maiores) | `etapa-13-outros.md` | 6 | aguardando |
+| Referência | `referencia-outras-materias.md` | jogos de Português, Ciências e anos iniciais (só como modelo) | — |
+
+## Já temos (não entram)
+
+Instalável e offline; aviso e notificação de versão nova; sair e continuar depois; botão voltar do celular; diálogos sem `alert`; rolagem até a explicação; estados especiais ("nada por aqui", sem internet); cadastro e tour; tamanho da letra; som, vibração e animações; alto contraste; tema escuro automático; temas do céu e 3 visuais; mapa com liberação; lição em telas com passo guiado; ficha-resumo (salvar como imagem); correção com o motivo de cada errada; revisão espaçada; treino adaptativo; desempenho por habilidade; níveis de dificuldade; missão do dia; simulados (mini e por código); desafio diário; XP, níveis, medalhas, conquistas e sequência com folga; moedas e Loja (dica, proteção, temas); mapa da jornada (céu); exportar e restaurar com lembrete; painel com importação e desfazer, risco, liberação, simulados, distratores, CSV/PDF e termo LGPD; teclado do computador; telas grandes.
