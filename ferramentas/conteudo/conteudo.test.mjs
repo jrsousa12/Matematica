@@ -67,12 +67,29 @@ test('conjunto: proporção de dificuldade, letras e V/F por habilidade', () => 
   assert.ok(conferirConjunto(vfs).some((a) => a.includes('verdadeiras')));
 });
 
+const FICHA = { topicos: ['Somar é juntar.', 'Subtrair é tirar.', 'Confira com a operação inversa.'],
+  exemplo: { enunciado: '1 + 1', resposta: '2' }, cuidado: 'Não junte os algarismos.' };
+
+test('lição V6.5: ideia, atenção, destaque [[ ]] e ficha', () => {
+  const telas = [{ tipo: 'ideia', texto: 'Somar é [[juntar]].' }, { tipo: 'atencao', erro: 'Juntar 1 e 1 e escrever 11.', certo: '1 + 1 = 2.' },
+    { tipo: 'exemplo', titulo: 'Ex.', enunciado: '7 + 5', passos: ['7 + 5 = [[12]]', 'Resposta: 12'] },
+    { tipo: 'guiado', questao: num, dica: 'Conte nos dedos.' }];
+  const l = { id: '9N1.5', habilidade: '9N1.5', titulo: 'Somar', telas, ficha: FICHA };
+  assert.deepEqual(conferirLicao(l, ctx), []);
+  const mal = { tipo: 'exemplo', titulo: 'Ex.', enunciado: '7 + 5', passos: ['7 + 5 = [[12]', 'vazio [[]]'] };
+  assert.equal(conferirLicao({ ...l, telas: [mal, ...telas] }, ctx).filter((p) => p.includes('[[ ]]')).length, 2);
+  assert.ok(conferirLicao({ ...l, telas: [{ tipo: 'atencao', erro: 'x' }, ...telas] }, ctx).some((p) => p.includes('"certo"')));
+  assert.ok(conferirLicao({ ...l, ficha: { ...FICHA, cuidado: '' } }, ctx).some((p) => p.includes('cuidado')));
+  assert.ok(conferirLicao({ ...l, ficha: { ...FICHA, exemplo: { enunciado: 'x' } } }, ctx).some((p) => p.includes('exemplo')));
+});
+
 test('lição: telas, limite de palavras, guiado e ficha', () => {
   const ok = { id: '9N1.5', habilidade: '9N1.5', titulo: 'Somar', telas: [{ tipo: 'texto', texto: 'Somar é juntar.' },
     { tipo: 'exemplo', titulo: 'Ex.', enunciado: '1 + 1', passos: ['Resposta: 2'] },
-    { tipo: 'guiado', questao: num, dica: 'Conte nos dedos.' }], ficha: ['a', 'b', 'c'] };
+    { tipo: 'guiado', questao: num, dica: 'Conte nos dedos.' }], ficha: FICHA };
   assert.deepEqual(conferirLicao(ok, ctx), []);
-  assert.ok(conferirLicao({ ...ok, ficha: ['a'] }, ctx).some((p) => p.includes('ficha')));
+  assert.ok(conferirLicao({ ...ok, ficha: { ...FICHA, topicos: ['a'] } }, ctx).some((p) => p.includes('topicos')));
+  assert.ok(conferirLicao({ ...ok, ficha: ['a', 'b', 'c'] }, ctx).some((p) => p.includes('ficha')), 'ficha antiga (lista) não vale mais');
   assert.deepEqual(conferirLicao({ ...ok, telas: ok.telas.slice(0, 2), ficha: undefined, provisoria: true }, ctx), []);
   const longo = { tipo: 'texto', texto: 'palavra '.repeat(41) };
   assert.ok(conferirLicao({ ...ok, telas: [longo, ...ok.telas] }, ctx).some((p) => p.includes('máximo 40')));

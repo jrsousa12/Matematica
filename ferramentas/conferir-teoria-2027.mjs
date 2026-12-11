@@ -22,10 +22,11 @@ for (const q of c.questoes) {
 
 for (const l of c.licoes) {
   const nome = `lição ${l.id} (${l.habilidade})`;
-  verTexto(nome, l.titulo, ...(l.ficha ?? []));
+  const f = l.ficha ?? {};
+  verTexto(`${nome}, ficha`, ...(Array.isArray(f.topicos) ? f.topicos : []), f.exemplo?.enunciado, f.exemplo?.resposta, f.cuidado);
   (l.telas ?? []).forEach((t, i) => {
     const onde = `${nome}, tela ${i + 1}`;
-    verTexto(onde, t.texto, t.titulo, t.enunciado, t.dica, ...(t.passos ?? []));
+    verTexto(onde, t.texto, t.titulo, t.enunciado, t.dica, t.erro, t.certo, ...(t.passos ?? []));
     if (t.tipo === 'exemplo') {
       if ((t.passos ?? []).length < 2) falha(`${onde}: exemplo com menos de 2 passos`);
       if (!t.resposta && !(t.passos ?? []).some((p) => /Resposta/i.test(p))) falha(`${onde}: exemplo sem resposta final`);
