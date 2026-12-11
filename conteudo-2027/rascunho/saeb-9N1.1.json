@@ -1,0 +1,529 @@
+[
+  {
+    "id": "9N1.1_q051",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Como se escreve por extenso o número decimal 0,7?",
+    "explicacao_acerto": "Correto! Como há apenas uma casa decimal após a vírgula, 0,7 lê-se sete décimos.",
+    "explicacao_erro": "A resposta certa é sete décimos. Uma casa decimal representa os décimos, logo 0,7 = sete décimos.",
+    "alternativas": [
+      "Sete centésimos",
+      "Sete décimos",
+      "Sete milésimos",
+      "Sete inteiros"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Sete centésimos seria 0,07, com duas casas após a vírgula.",
+      "C": "Sete milésimos seria 0,007, com três casas após a vírgula.",
+      "D": "Sete inteiros seria apenas o número 7, sem parte decimal."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q052",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração representa 'três quintos'?",
+    "explicacao_acerto": "Correto! O numerador é 3 (três) e o denominador é 5 (quintos), formando <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>5</span></span>. Na escrita da fração, 'três' fica em cima (numerador) e 'quintos' indica denominador 5.",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>50</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>3</span><span>15</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Numerador e denominador foram invertidos (cinco terços).",
+      "B": "O denominador 50 representa quinquagésimos, e não quintos.",
+      "D": "O denominador 15 representa quinze avos, e não quintos."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q053",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma receita de bolo, pede-se 'um quarto de litro' de leite. Qual número em algarismos representa essa fração?",
+    "explicacao_acerto": "Correto! Um quarto significa 1 parte de 4 partes iguais, representado por <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>4</span></span>. O numerador é 1 (um) e o denominador é 4 (quarto).",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>4</span><span>1</span></span>",
+      "<span class=\"frac\"><span>1</span><span>40</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Quatro sobre um representa quatro inteiros, e não um quarto.",
+      "C": "Um sobre quarenta representa um quarenta avos.",
+      "D": "Um sobre dois representa metade (meio litro)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q054",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual número decimal corresponde à leitura 'dois inteiros e cinco centésimos'?",
+    "explicacao_acerto": "Correto! Dois inteiros ficam antes da vírgula e cinco centésimos ocupam a segunda casa decimal: 2,05.",
+    "explicacao_erro": "A resposta certa é 2,05. Os centésimos exigem duas casas após a vírgula, então colocamos 0 nos décimos e 5 nos centésimos.",
+    "alternativas": [
+      "2,5",
+      "2,005",
+      "0,25",
+      "2,05"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "O número 2,5 lê-se dois inteiros e cinco décimos.",
+      "B": "O número 2,005 lê-se dois inteiros e cinco milésimos.",
+      "C": "O número 0,25 lê-se vinte e cinco centésimos, sem parte inteira."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q055",
+    "habilidade": "9N1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva em algarismos o número 'quatro inteiros e oito décimos'. Escreva a resposta na forma decimal.",
+    "explicacao_acerto": "Correto! Quatro inteiros antes da vírgula e oito na casa dos décimos formam 4,8.",
+    "explicacao_erro": "Coloque o 4 na parte inteira, a vírgula e o 8 na primeira casa decimal (décimos): 4,8.",
+    "resposta": "4,8",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "4,08",
+        "motivo": "Escreveu oito centésimos em vez de oito décimos."
+      },
+      {
+        "resposta": "48",
+        "motivo": "Esqueceu de colocar a vírgula separando os inteiros dos décimos."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q056",
+    "habilidade": "9N1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma corrida, um atleta completou 'dois terços' da prova. Escreva essa fração em algarismos como fração irredutível.",
+    "explicacao_acerto": "Correto! Dois terços tem numerador 2 e denominador 3, escrevendo-se <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "O número 2 vai no numerador e 'terços' indica denominador 3, formando <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "resposta": "2/3",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "3/2",
+        "motivo": "Inverteu numerador e denominador."
+      },
+      {
+        "resposta": "2/13",
+        "motivo": "Confundiu terços com treze avos."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q057",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um termômetro marcou 36,8 °C em um paciente. Como se lê esse número decimal em língua materna?",
+    "explicacao_acerto": "Correto! Antes da vírgula temos 36 inteiros e, na primeira casa decimal, 8 décimos.",
+    "explicacao_erro": "A resposta certa é trinta e seis inteiros e oito décimos, pois há apenas uma casa decimal após a vírgula.",
+    "alternativas": [
+      "Trinta e seis inteiros e oito centésimos",
+      "Trinta e seis inteiros e oito décimos",
+      "Trezentos e sessenta e oito décimos",
+      "Trinta e seis inteiros e oito milésimos"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Centésimos exigiriam duas casas decimais (36,08).",
+      "C": "Embora equivalente em valor, a leitura padrão separa a parte inteira (36) da decimal (8 décimos).",
+      "D": "Milésimos exigiriam três casas decimais (36,008)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q058",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Como se lê a fração <span class=\"frac\"><span>7</span><span>12</span></span>?",
+    "explicacao_acerto": "Correto! Para denominadores maiores que 10 que não são potências de 10, lemos o denominador seguido de 'avos': sete doze avos.",
+    "explicacao_erro": "A resposta certa é sete doze avos. Lemos o numerador (sete) e o denominador (doze) acompanhado da palavra 'avos'.",
+    "alternativas": [
+      "Sete décimos segundos",
+      "Doze sétimos",
+      "Sete doze avos",
+      "Sete vigésimos"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Denominadores maiores que 10 (exceto potências de 10) são lidos seguidos da palavra 'avos'.",
+      "B": "Doze sétimos corresponde à fração invertida.",
+      "D": "Vigésimos corresponde ao denominador 20, e não 12."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q059",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual número em algarismos corresponde a 'quinze milésimos'?",
+    "explicacao_acerto": "Correto! Os milésimos ocupam até a terceira casa decimal após a vírgula, resultando em 0,015.",
+    "explicacao_erro": "A resposta certa é 0,015. Para escrever quinze milésimos, preencha três casas decimais terminando em 15: 0,015.",
+    "alternativas": [
+      "0,015",
+      "0,15",
+      "1,5",
+      "0,0015"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "O número 0,15 representa quinze centésimos.",
+      "C": "O número 1,5 representa um inteiro e cinco décimos.",
+      "D": "O número 0,0015 tem quatro casas decimais (quinze décimos de milésimo)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q060",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em uma pesquisa escolar, 'nove centésimos' dos estudantes preferem xadrez. Qual fração representa essa parte?",
+    "explicacao_acerto": "Correto! Centésimos indica denominador 100, então nove centésimos escreve-se <span class=\"frac\"><span>9</span><span>100</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>9</span><span>100</span></span>. O numerador é 9 e 'centésimos' corresponde ao denominador 100.",
+    "alternativas": [
+      "<span class=\"frac\"><span>9</span><span>10</span></span>",
+      "<span class=\"frac\"><span>100</span><span>9</span></span>",
+      "<span class=\"frac\"><span>9</span><span>1000</span></span>",
+      "<span class=\"frac\"><span>9</span><span>100</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Nove sobre dez representa nove décimos.",
+      "B": "Cem sobre nove inverte o numerador e o denominador.",
+      "C": "Nove sobre mil representa nove milésimos."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q061",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é a escrita por extenso do número 1,24?",
+    "explicacao_acerto": "Correto! O número tem 1 inteiro antes da vírgula e 24 ocupando duas casas decimais (centésimos).",
+    "explicacao_erro": "A resposta certa é um inteiro e vinte e quatro centésimos, pois o 24 ocupa até a segunda casa após a vírgula.",
+    "alternativas": [
+      "Um inteiro e vinte e quatro décimos",
+      "Um inteiro e vinte e quatro centésimos",
+      "Um inteiro e vinte e quatro milésimos",
+      "Cento e vinte e quatro inteiros"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Décimos correspondem a apenas uma casa decimal após a vírgula.",
+      "C": "Milésimos correspondem a três casas decimais após a vírgula.",
+      "D": "A vírgula separa 1 inteiro da parte decimal, não sendo 124 inteiros."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q062",
+    "habilidade": "9N1.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Escreva em algarismos o número 'três inteiros e quarenta e dois milésimos'. Escreva a resposta na forma decimal.",
+    "explicacao_acerto": "Correto! Três inteiros antes da vírgula e 42 ocupando até a terceira casa decimal formam 3,042.",
+    "explicacao_erro": "Os milésimos exigem três casas decimais. Coloque 3 antes da vírgula e 042 depois: 3,042.",
+    "resposta": "3,042",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "3,42",
+        "motivo": "Escreveu quarenta e dois centésimos (duas casas) em vez de milésimos (três casas)."
+      },
+      {
+        "resposta": "3,0042",
+        "motivo": "Colocou dois zeros após a vírgula, criando quatro casas decimais."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q063",
+    "habilidade": "9N1.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Lucas comprou um parafuso com espessura de 'cinco décimos' de centímetro. Escreva essa medida na forma decimal.",
+    "explicacao_acerto": "Correto! Cinco décimos ocupa a primeira casa após a vírgula, escrevendo-se 0,5.",
+    "explicacao_erro": "Como não há parte inteira, colocamos 0 antes da vírgula e 5 na casa dos décimos: 0,5.",
+    "resposta": "0,5",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "0,05",
+        "motivo": "Escreveu cinco centésimos em vez de cinco décimos."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Escreveu cinco inteiros em vez de cinco décimos."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q064",
+    "habilidade": "9N1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A fração <span class=\"frac\"><span>4</span><span>100</span></span> é lida em língua materna como 'quatro centésimos'.",
+    "explicacao_acerto": "Correto! Quando o denominador é 100, usamos a leitura 'centésimos', logo 4/100 é quatro centésimos.",
+    "explicacao_erro": "Frações com denominador 100 são lidas como centésimos, portanto 4/100 lê-se quatro centésimos.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q065",
+    "habilidade": "9N1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Os números 0,4 e 0,40 representam a mesma quantidade, embora o primeiro seja lido como quatro décimos e o segundo como quarenta centésimos.",
+    "explicacao_acerto": "Correto! Acrescentar zeros à direita na parte decimal não altera o valor do número, apenas a forma de leitura.",
+    "explicacao_erro": "Quatro décimos (4/10) e quarenta centésimos (40/100) são equivalentes e valem a mesma quantidade.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q066",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual alternativa associa corretamente o número 'doze inteiros e sete milésimos' à sua representação em algarismos?",
+    "explicacao_acerto": "Correto! Doze inteiros ficam antes da vírgula e sete milésimos ocupam a terceira casa decimal: 12,007.",
+    "explicacao_erro": "A resposta certa é 12,007. Preencha as casas de décimos e centésimos com zero para o 7 ficar nos milésimos.",
+    "alternativas": [
+      "12,007",
+      "12,07",
+      "12,7",
+      "0,127"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "O número 12,07 representa doze inteiros e sete centésimos.",
+      "C": "O número 12,7 representa doze inteiros e sete décimos.",
+      "D": "O número 0,127 representa cento e vinte e sete milésimos."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q067",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Em uma competição de salto, a diferença entre o primeiro e o segundo colocado foi de 'dezoito centésimos' de metro. Como essa medida aparece no placar eletrônico em metros?",
+    "explicacao_acerto": "Correto! Dezoito centésimos ocupam duas casas após a vírgula sem parte inteira: 0,18 m.",
+    "explicacao_erro": "A resposta certa é 0,18 m. Como são centésimos, o número 18 ocupa as duas primeiras casas decimais após o zero.",
+    "alternativas": [
+      "1,80 m",
+      "0,018 m",
+      "0,18 m",
+      "18,00 m"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O valor 1,80 m representa um inteiro e oitenta centésimos.",
+      "B": "O valor 0,018 m representa dezoito milésimos.",
+      "D": "O valor 18,00 m representa dezoito metros inteiros."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q068",
+    "habilidade": "9N1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é a leitura correta da fração <span class=\"frac\"><span>11</span><span>1000</span></span>?",
+    "explicacao_acerto": "Correto! Denominador 1.000 lê-se 'milésimos', portanto <span class=\"frac\"><span>11</span><span>1000</span></span> é onze milésimos.",
+    "explicacao_erro": "A resposta certa é onze milésimos. Quando o denominador é 1.000, lemos o numerador seguido da palavra 'milésimos'.",
+    "alternativas": [
+      "Onze centésimos",
+      "Onze mil avos",
+      "Mil onze avos",
+      "Onze milésimos"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Centésimos seria para denominador 100, e não 1.000.",
+      "B": "Potências de 10 como 10, 100 e 1.000 têm nomes próprios (décimos, centésimos, milésimos), sem usar 'avos'.",
+      "C": "Numerador e denominador foram trocados na leitura."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q069",
+    "habilidade": "9N1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Escreva em algarismos o número decimal correspondente a 'cento e cinco milésimos'. Escreva a resposta na forma decimal.",
+    "explicacao_acerto": "Correto! Cento e cinco milésimos ocupam exatamente as três casas decimais após o zero: 0,105.",
+    "explicacao_erro": "Como 105 já possui três algarismos e os milésimos ocupam três casas decimais, escrevemos 0,105.",
+    "resposta": "0,105",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "0,0105",
+        "motivo": "Colocou um zero extra após a vírgula, formando quatro casas decimais."
+      },
+      {
+        "resposta": "1,05",
+        "motivo": "Separou o 1 como parte inteira, escrevendo um inteiro e cinco centésimos."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.1_q070",
+    "habilidade": "9N1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "O número decimal 0,035 lê-se 'trinta e cinco centésimos'.",
+    "explicacao_acerto": "Correto, é falso! Como 0,035 possui três casas decimais, sua leitura correta é 'trinta e cinco milésimos'.",
+    "explicacao_erro": "É falso. Trinta e cinco centésimos seria 0,35 (duas casas decimais); com três casas, 0,035 lê-se trinta e cinco milésimos.",
+    "correta": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  }
+]

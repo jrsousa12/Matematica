@@ -1,0 +1,447 @@
+[
+  {
+    "id": "9N1.8_q051",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração é equivalente a <span class=\"frac\"><span>2</span><span>3</span></span>?",
+    "explicacao_acerto": "Correto! Multiplicando numerador e denominador de <span class=\"frac\"><span>2</span><span>3</span></span> por 2, obtemos <span class=\"frac\"><span>4</span><span>6</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>4</span><span>6</span></span>. Para obter uma fração equivalente, multiplique cima e baixo pelo mesmo número (× 2).",
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>6</span></span>",
+      "<span class=\"frac\"><span>2</span><span>6</span></span>",
+      "<span class=\"frac\"><span>4</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Apenas o denominador foi multiplicado por 2, enquanto o numerador permaneceu 2.",
+      "C": "Apenas o numerador foi multiplicado por 2, enquanto o denominador permaneceu 3.",
+      "D": "Foi somado 1 ao numerador e 1 ao denominador, o que não gera fração equivalente."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q052",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a forma irredutível da fração <span class=\"frac\"><span>12</span><span>18</span></span>?",
+    "explicacao_acerto": "Correto! Dividindo numerador e denominador de <span class=\"frac\"><span>12</span><span>18</span></span> por 6, chegamos à fração irredutível <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>2</span><span>3</span></span>. Divida 12 e 18 pelo maior divisor comum (6) para tornar a fração irredutível.",
+    "alternativas": [
+      "<span class=\"frac\"><span>6</span><span>9</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>4</span><span>6</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "6/9 é equivalente, mas ainda pode ser simplificada por 3.",
+      "C": "Houve erro na divisão dos termos por 6.",
+      "D": "4/6 é equivalente, mas ainda pode ser simplificada por 2."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q053",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Ana acertou <span class=\"frac\"><span>3</span><span>5</span></span> das questões de um simulado e Bruno acertou <span class=\"frac\"><span>6</span><span>10</span></span> do mesmo simulado. Quem acertou mais questões?",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3</span><span>5</span></span> e <span class=\"frac\"><span>6</span><span>10</span></span> são frações equivalentes, então ambos acertaram a mesma quantidade.",
+    "explicacao_erro": "A resposta certa é que os dois acertaram a mesma quantidade, pois <span class=\"frac\"><span>3</span><span>5</span></span> = <span class=\"frac\"><span>6</span><span>10</span></span>.",
+    "alternativas": [
+      "Ana acertou mais questões.",
+      "Bruno acertou mais questões.",
+      "Os dois acertaram a mesma quantidade de questões.",
+      "Não é possível saber sem o total de questões."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "As duas frações representam exatamente a mesma proporção do simulado.",
+      "B": "Embora 6 e 10 sejam números maiores, 6/10 simplificado por 2 é igual a 3/5.",
+      "D": "Como as frações são equivalentes, a proporção de acertos é idêntica para qualquer total."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q054",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual valor de x torna verdadeira a igualdade <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>x</span><span>20</span></span>?",
+    "explicacao_acerto": "Correto! Como 4 × 5 = 20, multiplicamos o numerador 3 por 5, obtendo x = 15.",
+    "explicacao_erro": "A resposta certa é 15. De 4 para 20 multiplicamos por 5; fazendo o mesmo no numerador: 3 × 5 = 15.",
+    "alternativas": [
+      "12",
+      "16",
+      "19",
+      "15"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "12/20 simplifica para 3/5, e não 3/4.",
+      "B": "16/20 simplifica para 4/5, e não 3/4.",
+      "C": "Foi somado 16 ao numerador (3 + 16 = 19) em vez de multiplicar por 5."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q055",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual das frações abaixo NÃO é equivalente a <span class=\"frac\"><span>4</span><span>7</span></span>?",
+    "explicacao_acerto": "Correto! Multiplicando 4/7 por 3, obtemos <span class=\"frac\"><span>12</span><span>21</span></span>, e não <span class=\"frac\"><span>12</span><span>24</span></span> (que vale 1/2).",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>12</span><span>24</span></span>. Todas as outras são múltiplos de <span class=\"frac\"><span>4</span><span>7</span></span>, enquanto <span class=\"frac\"><span>12</span><span>24</span></span> equivale a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "alternativas": [
+      "<span class=\"frac\"><span>8</span><span>14</span></span>",
+      "<span class=\"frac\"><span>12</span><span>24</span></span>",
+      "<span class=\"frac\"><span>20</span><span>35</span></span>",
+      "<span class=\"frac\"><span>16</span><span>28</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "8/14 é equivalente, pois resulta de multiplicar 4/7 por 2.",
+      "C": "20/35 é equivalente, pois resulta de multiplicar 4/7 por 5.",
+      "D": "16/28 é equivalente, pois resulta de multiplicar 4/7 por 4."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q056",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Para fazer um suco, Carla usou <span class=\"frac\"><span>3</span><span>4</span></span> de litro de água. Qual fração equivalente com denominador 100 representa essa mesma quantidade de água?",
+    "explicacao_acerto": "Correto! Como 4 × 25 = 100, multiplicamos 3 × 25 = 75, formando <span class=\"frac\"><span>75</span><span>100</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>75</span><span>100</span></span>. Multiplique numerador e denominador de <span class=\"frac\"><span>3</span><span>4</span></span> por 25.",
+    "alternativas": [
+      "<span class=\"frac\"><span>30</span><span>100</span></span>",
+      "<span class=\"frac\"><span>25</span><span>100</span></span>",
+      "<span class=\"frac\"><span>75</span><span>100</span></span>",
+      "<span class=\"frac\"><span>34</span><span>100</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "30/100 equivale a 3/10, e não 3/4.",
+      "B": "25/100 equivale a 1/4, e não 3/4.",
+      "D": "Os algarismos 3 e 4 foram apenas juntados no numerador."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q057",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Reduzindo as frações <span class=\"frac\"><span>2</span><span>3</span></span> e <span class=\"frac\"><span>3</span><span>4</span></span> ao mesmo denominador comum positivo menor possível, quais frações obtemos?",
+    "explicacao_acerto": "Correto! O MMC(3, 4) = 12; multiplicando 2/3 por 4 e 3/4 por 3, obtemos <span class=\"frac\"><span>8</span><span>12</span></span> e <span class=\"frac\"><span>9</span><span>12</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>8</span><span>12</span></span> e <span class=\"frac\"><span>9</span><span>12</span></span>. Use o denominador comum 12: 2 × 4 = 8 e 3 × 3 = 9.",
+    "alternativas": [
+      "<span class=\"frac\"><span>8</span><span>12</span></span> e <span class=\"frac\"><span>9</span><span>12</span></span>",
+      "<span class=\"frac\"><span>2</span><span>12</span></span> e <span class=\"frac\"><span>3</span><span>12</span></span>",
+      "<span class=\"frac\"><span>6</span><span>12</span></span> e <span class=\"frac\"><span>9</span><span>12</span></span>",
+      "<span class=\"frac\"><span>8</span><span>7</span></span> e <span class=\"frac\"><span>9</span><span>7</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Os numeradores originais foram mantidos sem multiplicar pelos fatores correspondentes.",
+      "C": "O primeiro numerador deveria ser 2 × 4 = 8, e não 6.",
+      "D": "Os denominadores foram somados (3 + 4 = 7) em vez de usar o MMC (12)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q058",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é a fração irredutível equivalente a <span class=\"frac\"><span>36</span><span>48</span></span>?",
+    "explicacao_acerto": "Correto! Dividindo 36 e 48 por 12, chegamos a <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. Simplifique <span class=\"frac\"><span>36</span><span>48</span></span> dividindo numerador e denominador por 12.",
+    "alternativas": [
+      "<span class=\"frac\"><span>6</span><span>8</span></span>",
+      "<span class=\"frac\"><span>9</span><span>12</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "6/8 é equivalente, mas ainda pode ser dividida por 2.",
+      "B": "9/12 é equivalente, mas ainda pode ser dividida por 3.",
+      "C": "Houve erro na divisão por 12 (36 ÷ 12 = 3, e não 2)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q059",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em uma receita de bolo, a xícara medidora marca apenas em oitavos. Para medir <span class=\"frac\"><span>3</span><span>2</span></span> de xícara de farinha, quantos oitavos de xícara devem ser usados?",
+    "explicacao_acerto": "Correto! Multiplicando <span class=\"frac\"><span>3</span><span>2</span></span> por 4 em cima e embaixo, temos <span class=\"frac\"><span>12</span><span>8</span></span>, ou seja, 12 oitavos.",
+    "explicacao_erro": "A resposta certa é 12. Como 2 × 4 = 8, multiplique o numerador 3 por 4: 3 × 4 = 12 oitavos.",
+    "alternativas": [
+      "6",
+      "12",
+      "4",
+      "16"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "6/8 equivale a 3/4, que é metade de 3/2.",
+      "C": "4/8 equivale a 1/2, e não 3/2.",
+      "D": "16/8 equivale a 2 xícaras inteiras."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q060",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Determine o valor de y na equivalência <span class=\"frac\"><span>5</span><span>8</span></span> = <span class=\"frac\"><span>35</span><span>y</span></span>.",
+    "explicacao_acerto": "Correto! Como 5 × 7 = 35, multiplicamos 8 × 7 = 56.",
+    "explicacao_erro": "Observe que 35 ÷ 5 = 7. Multiplique o denominador 8 por 7 para encontrar y = 56.",
+    "conta": "8 × 35 ÷ 5",
+    "resposta": "56",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "38",
+        "motivo": "Somou 30 ao denominador em vez de multiplicar 8 por 7."
+      },
+      {
+        "resposta": "40",
+        "motivo": "Multiplicou 8 por 5 em vez de multiplicar 8 por 7."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q061",
+    "habilidade": "9N1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "As frações <span class=\"frac\"><span>14</span><span>21</span></span> e <span class=\"frac\"><span>10</span><span>15</span></span> são equivalentes entre si.",
+    "explicacao_acerto": "Correto! Simplificando <span class=\"frac\"><span>14</span><span>21</span></span> por 7 obtemos <span class=\"frac\"><span>2</span><span>3</span></span>, e simplificando <span class=\"frac\"><span>10</span><span>15</span></span> por 5 também obtemos <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "Ambas se reduzem à mesma fração irredutível <span class=\"frac\"><span>2</span><span>3</span></span>, portanto são equivalentes.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q062",
+    "habilidade": "9N1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Ao multiplicar o numerador e o denominador da fração <span class=\"frac\"><span>2</span><span>5</span></span> por 4, obtemos a fração equivalente <span class=\"frac\"><span>8</span><span>20</span></span>.",
+    "explicacao_acerto": "Correto! Multiplicando cima e baixo por 4 temos 2 × 4 = 8 e 5 × 4 = 20, formando <span class=\"frac\"><span>8</span><span>20</span></span>.",
+    "explicacao_erro": "Multiplicar numerador e denominador pelo mesmo número (4) preserva o valor da fração: <span class=\"frac\"><span>8</span><span>20</span></span>.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q063",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Uma fração equivalente a <span class=\"frac\"><span>3</span><span>5</span></span> tem a soma de seu numerador com seu denominador igual a 64. Qual é essa fração?",
+    "explicacao_acerto": "Correto! Como 3 + 5 = 8 e 64 ÷ 8 = 8, multiplicamos 3 e 5 por 8, obtendo <span class=\"frac\"><span>24</span><span>40</span></span> (24 + 40 = 64).",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>24</span><span>40</span></span>. A soma base é 3 + 5 = 8; como 64 ÷ 8 = 8, multiplique cima e baixo por 8.",
+    "alternativas": [
+      "<span class=\"frac\"><span>24</span><span>40</span></span>",
+      "<span class=\"frac\"><span>20</span><span>44</span></span>",
+      "<span class=\"frac\"><span>30</span><span>50</span></span>",
+      "<span class=\"frac\"><span>18</span><span>30</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "20 + 44 = 64, mas 20/44 simplifica para 5/11, e não 3/5.",
+      "C": "30/50 é equivalente a 3/5, mas a soma 30 + 50 é 80, e não 64.",
+      "D": "18/30 é equivalente a 3/5, mas a soma 18 + 30 é 48, e não 64."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q064",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Três amigos compraram barras de chocolate iguais. Pedro comeu <span class=\"frac\"><span>4</span><span>6</span></span> da sua, Lucas comeu <span class=\"frac\"><span>6</span><span>9</span></span> da sua e Mateus comeu <span class=\"frac\"><span>8</span><span>15</span></span> da sua. Quais amigos comeram exatamente a mesma quantidade?",
+    "explicacao_acerto": "Correto! Tanto <span class=\"frac\"><span>4</span><span>6</span></span> quanto <span class=\"frac\"><span>6</span><span>9</span></span> simplificam para <span class=\"frac\"><span>2</span><span>3</span></span>, logo Pedro e Lucas comeram a mesma quantidade.",
+    "explicacao_erro": "A resposta certa é Pedro e Lucas. Simplificando as frações: <span class=\"frac\"><span>4</span><span>6</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span> e <span class=\"frac\"><span>6</span><span>9</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "alternativas": [
+      "Lucas e Mateus",
+      "Pedro e Mateus",
+      "Pedro e Lucas",
+      "Todos os três comeram a mesma quantidade"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "6/9 equivale a 2/3, enquanto 8/15 não equivale a 2/3.",
+      "B": "4/6 equivale a 2/3, que é diferente de 8/15.",
+      "D": "Mateus comeu 8/15, que é menor que os 2/3 comidos por Pedro e Lucas."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q065",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é a fração irredutível equivalente a <span class=\"frac\"><span>108</span><span>144</span></span>?",
+    "explicacao_acerto": "Correto! O MDC(108, 144) = 36; dividindo ambos por 36, obtemos <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. Divida 108 e 144 sucessivamente por 2 e por 3 (ou direto por 36) até chegar a <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "alternativas": [
+      "<span class=\"frac\"><span>9</span><span>12</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>6</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "9/12 ainda pode ser simplificada por 3.",
+      "B": "Houve erro na simplificação (108 ÷ 36 = 3, e não 2).",
+      "C": "6/8 ainda pode ser simplificada por 2."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q066",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Uma fração equivalente a <span class=\"frac\"><span>4</span><span>9</span></span> tem denominador igual a 108. Qual é o numerador dessa fração?",
+    "explicacao_acerto": "Correto! Como 108 ÷ 9 = 12, multiplicamos o numerador 4 por 12, obtendo 48.",
+    "explicacao_erro": "Divida 108 por 9 para achar o fator (12) e multiplique pelo numerador 4: 4 × 12 = 48.",
+    "conta": "4 × 108 ÷ 9",
+    "resposta": "48",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Encontrou o fator multiplicativo (108 ÷ 9 = 12), mas esqueceu de multiplicar por 4."
+      },
+      {
+        "resposta": "243",
+        "motivo": "Multiplicou 9 × 108 ÷ 4 em vez de 4 × 108 ÷ 9."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.8_q067",
+    "habilidade": "9N1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Existe uma fração equivalente a <span class=\"frac\"><span>3</span><span>7</span></span> cujo denominador é 50.",
+    "explicacao_acerto": "Correto, é falso! Como 3/7 já é irredutível e 50 não é múltiplo de 7, nenhuma fração equivalente a 3/7 tem denominador 50.",
+    "explicacao_erro": "É falso. Como 3/7 é irredutível, todos os denominadores equivalentes precisam ser múltiplos de 7, e 50 não é divisível por 7.",
+    "correta": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  }
+]

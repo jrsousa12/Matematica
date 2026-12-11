@@ -1,0 +1,473 @@
+[
+  {
+    "id": "9N1.7_q051",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um retângulo foi dividido em 6 partes iguais e 5 dessas partes foram pintadas. Qual fração representa a parte pintada?",
+    "explicacao_acerto": "Correto! O total de partes iguais vai no denominador (6) e as partes pintadas vão no numerador (5): <span class=\"frac\"><span>5</span><span>6</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>6</span></span>. Coloque as partes pintadas em cima (5) e o total de divisões iguais embaixo (6).",
+    "alternativas": [
+      "<span class=\"frac\"><span>6</span><span>5</span></span>",
+      "<span class=\"frac\"><span>5</span><span>6</span></span>",
+      "<span class=\"frac\"><span>1</span><span>6</span></span>",
+      "<span class=\"frac\"><span>5</span><span>1</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Numerador e denominador foram invertidos.",
+      "C": "Essa fração representa a parte que ficou sem pintar.",
+      "D": "O total de partes iguais (6) deve ficar no denominador, e não 1."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q052",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pizza foi cortada em 8 fatias iguais. Lucas comeu 3 fatias e sua irmã comeu 2 fatias. Qual fração da pizza representa as fatias que SOBRARAM?",
+    "explicacao_acerto": "Correto! Foram comidas 3 + 2 = 5 fatias, sobrando 8 − 5 = 3 fatias de 8, ou seja, <span class=\"frac\"><span>3</span><span>8</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>8</span></span>. Sobraram 8 − 5 = 3 fatias do total de 8 fatias iguais.",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>8</span><span>3</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Essa fração representa o total de fatias comidas (3 + 2 = 5), e não as que sobraram.",
+      "B": "O denominador deve ser o total de fatias da pizza inteira (8), e não as 5 comidas.",
+      "D": "Numerador e denominador foram trocados de posição."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q053",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um círculo foi dividido em 4 setores iguais e 3 deles estão coloridos. Qual fração representa a parte colorida?",
+    "explicacao_acerto": "Correto! 3 partes coloridas em um total de 4 partes iguais formam a fração <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. O numerador é 3 (partes coloridas) e o denominador é 4 (total de partes).",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>4</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>1</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Essa fração representa apenas a parte que ficou em branco.",
+      "C": "Numerador e denominador foram invertidos.",
+      "D": "O denominador indica em quantas partes o círculo foi dividido (4), e não 1."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q054",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para representar pictoricamente a fração <span class=\"frac\"><span>7</span><span>10</span></span> em uma barra dividida em 10 quadradinhos iguais, quantos quadradinhos devem ser pintados?",
+    "explicacao_acerto": "Correto! O numerador 7 indica exatamente quantas partes devem ser pintadas.",
+    "explicacao_erro": "A resposta certa é 7. Em uma figura já dividida em 10 partes iguais, pintamos o número de partes indicado no numerador (7).",
+    "alternativas": [
+      "10",
+      "3",
+      "17",
+      "7"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Pintar 10 quadradinhos representaria o inteiro completo (10/10).",
+      "B": "3 é a quantidade de quadradinhos que ficarão em branco.",
+      "C": "Foram somados numerador e denominador (7 + 10)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q055",
+    "habilidade": "9N1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Uma faixa foi dividida em 9 partes iguais e 4 partes estão pintadas de azul. Escreva a fração irredutível que representa a parte pintada de azul.",
+    "explicacao_acerto": "Correto! 4 partes pintadas de um total de 9 partes iguais formam <span class=\"frac\"><span>4</span><span>9</span></span>.",
+    "explicacao_erro": "Coloque as 4 partes pintadas no numerador e as 9 partes totais no denominador: <span class=\"frac\"><span>4</span><span>9</span></span>.",
+    "resposta": "4/9",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "5/9",
+        "motivo": "Escreveu a fração da parte não pintada em vez da parte pintada."
+      },
+      {
+        "resposta": "9/4",
+        "motivo": "Inverteu numerador e denominador."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q056",
+    "habilidade": "9N1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma bandeja tem 12 empadas iguais, e 5 delas já foram vendidas. Escreva a fração irredutível que representa as empadas que AINDA ESTÃO na bandeja.",
+    "explicacao_acerto": "Correto! Restaram 12 − 5 = 7 empadas de um total de 12, o que equivale a <span class=\"frac\"><span>7</span><span>12</span></span>.",
+    "explicacao_erro": "Subtraia as vendidas do total (12 − 5 = 7) e mantenha o denominador 12: <span class=\"frac\"><span>7</span><span>12</span></span>.",
+    "resposta": "7/12",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "5/12",
+        "motivo": "Escreveu a fração das empadas vendidas em vez das que restaram."
+      },
+      {
+        "resposta": "7/5",
+        "motivo": "Usou o número de vendidas no denominador em vez do total de 12 empadas."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q057",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Duas barras idênticas foram divididas em 4 partes iguais cada uma. A primeira barra está totalmente pintada e a segunda tem 3 partes pintadas. Qual fração imprópria representa o total pintado?",
+    "explicacao_acerto": "Correto! Cada inteiro tem 4 partes, e foram pintadas 4 + 3 = 7 partes, formando <span class=\"frac\"><span>7</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>7</span><span>4</span></span>. O denominador indica em quantas partes cada barra foi dividida (4), e o numerador conta todas as partes pintadas (4 + 3 = 7).",
+    "alternativas": [
+      "<span class=\"frac\"><span>7</span><span>8</span></span>",
+      "<span class=\"frac\"><span>7</span><span>4</span></span>",
+      "<span class=\"frac\"><span>4</span><span>7</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Os denominadores das duas barras foram somados (4 + 4 = 8), mas a unidade continua dividida em 4 partes.",
+      "C": "Numerador e denominador foram invertidos.",
+      "D": "Foi considerada apenas a segunda barra, esquecendo a primeira barra inteira."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q058",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na lanchonete, dois sanduíches inteiros foram cortados ao meio cada um, e mais meio sanduíche foi colocado no prato. Qual fração representa a quantidade total de sanduíches no prato?",
+    "explicacao_acerto": "Correto! Dois sanduíches inteiros têm 4 metades; com mais 1 metade, temos 5 metades, ou <span class=\"frac\"><span>5</span><span>2</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>2</span></span>. Cada sanduíche vale 2 metades: 2 + 2 + 1 = 5 metades (<span class=\"frac\"><span>5</span><span>2</span></span>).",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>2</span></span>",
+      "<span class=\"frac\"><span>5</span><span>2</span></span>",
+      "<span class=\"frac\"><span>2</span><span>5</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O denominador é 2 (metades), e não 4.",
+      "B": "3/2 representa apenas um sanduíche e meio, faltando um sanduíche inteiro.",
+      "D": "Numerador e denominador foram invertidos."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q059",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual representação pictórica corresponde à fração <span class=\"frac\"><span>9</span><span>5</span></span>?",
+    "explicacao_acerto": "Correto! Como <span class=\"frac\"><span>9</span><span>5</span></span> é maior que 1, precisamos de dois inteiros divididos em 5 partes, pintando 5 + 4 = 9 partes.",
+    "explicacao_erro": "A resposta certa é a primeira opção. O denominador 5 indica a divisão de cada inteiro, e 9 partes pintadas exigem 1 inteiro (5 partes) mais 4 partes do segundo.",
+    "alternativas": [
+      "Duas figuras iguais divididas em 5 partes cada, com 5 partes pintadas na primeira e 4 na segunda.",
+      "Uma figura dividida em 9 partes iguais, com 5 partes pintadas.",
+      "Duas figuras iguais divididas em 9 partes cada, com todas as partes pintadas.",
+      "Uma figura dividida em 5 partes iguais, com 4 partes pintadas."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Isso representaria a fração menor que a unidade 5/9.",
+      "C": "Isso representaria 18/9, que equivale a 2 inteiros.",
+      "D": "Isso representaria apenas 4/5, faltando um inteiro completo (5/5)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q060",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Um quadrado grande foi dividido em 16 quadradinhos iguais e 12 estão pintados. Qual fração irredutível representa a região pintada?",
+    "explicacao_acerto": "Correto! A fração pintada é <span class=\"frac\"><span>12</span><span>16</span></span>, que simplificada por 4 resulta em <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. Escreva <span class=\"frac\"><span>12</span><span>16</span></span> e divida numerador e denominador por 4.",
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>3</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Numerador e denominador foram invertidos na simplificação.",
+      "B": "1/4 representa a parte não pintada (4 de 16 quadradinhos).",
+      "C": "Houve erro ao dividir 12 e 16 por 4."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q061",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Três tortas iguais foram divididas em 6 fatias cada. Se 13 fatias foram servidas aos convidados, qual fração representa a quantidade de tortas servidas?",
+    "explicacao_acerto": "Correto! Como cada torta foi dividida em 6 partes e 13 fatias foram servidas, temos <span class=\"frac\"><span>13</span><span>6</span></span> de torta.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>13</span><span>6</span></span>. Cada torta inteira corresponde a 6 fatias (denominador 6), e foram servidas 13 fatias.",
+    "alternativas": [
+      "<span class=\"frac\"><span>13</span><span>18</span></span>",
+      "<span class=\"frac\"><span>13</span><span>6</span></span>",
+      "<span class=\"frac\"><span>6</span><span>13</span></span>",
+      "<span class=\"frac\"><span>5</span><span>6</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "13/18 indica a fração em relação ao total das 3 tortas juntas, mas a unidade torta tem denominador 6.",
+      "C": "Numerador e denominador foram invertidos.",
+      "D": "5/6 representa apenas o que sobrou da terceira torta."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q062",
+    "habilidade": "9N1.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Três círculos idênticos foram divididos em 3 setores iguais cada. Dois círculos estão totalmente pintados e o terceiro tem 2 setores pintados. Escreva a fração imprópria irredutível que representa o total pintado.",
+    "explicacao_acerto": "Correto! Cada círculo tem 3 partes, e foram pintadas 3 + 3 + 2 = 8 partes, formando <span class=\"frac\"><span>8</span><span>3</span></span>.",
+    "explicacao_erro": "Mantenha o denominador 3 (partes de um círculo) e some as partes pintadas: 3 + 3 + 2 = 8, logo <span class=\"frac\"><span>8</span><span>3</span></span>.",
+    "resposta": "8/3",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "8/9",
+        "motivo": "Somou os setores dos 3 círculos no denominador em vez de manter a divisão de 1 círculo (3)."
+      },
+      {
+        "resposta": "6/3",
+        "motivo": "Contou apenas os dois círculos inteiros pintados."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q063",
+    "habilidade": "9N1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Uma fração cujo numerador é maior que o denominador representa sempre uma quantidade maior que uma figura inteira.",
+    "explicacao_acerto": "Correto! Quando o numerador supera o denominador, precisamos de mais de um inteiro para representar a fração.",
+    "explicacao_erro": "Se o numerador é maior que o denominador, a fração é imprópria e vale mais que 1 unidade inteira.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q064",
+    "habilidade": "9N1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Dois retângulos iguais divididos em 5 partes, com todas as partes pintadas, representam a fração <span class=\"frac\"><span>10</span><span>5</span></span> ou 2 inteiros.",
+    "explicacao_acerto": "Correto! São 10 partes pintadas de figuras divididas em 5 partes cada, ou seja, <span class=\"frac\"><span>10</span><span>5</span></span> = 2.",
+    "explicacao_erro": "Cada retângulo tem 5 partes, totalizando 10 partes pintadas: <span class=\"frac\"><span>10</span><span>5</span></span> = 2 inteiros.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q065",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Um retângulo foi dividido em 3 faixas verticais iguais. A primeira faixa foi dividida ao meio e apenas 1 dessas metades foi pintada. Qual fração do retângulo inteiro está pintada?",
+    "explicacao_acerto": "Correto! Se cada uma das 3 faixas fosse dividida ao meio, o retângulo teria 6 partes iguais, e 1 delas está pintada: <span class=\"frac\"><span>1</span><span>6</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>6</span></span>. Metade de <span class=\"frac\"><span>1</span><span>3</span></span> equivale a dividir o retângulo todo em 3 × 2 = 6 partes iguais, pintando 1 parte.",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>6</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>5</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "1/3 seria a faixa vertical inteira pintada, e não apenas a metade dela.",
+      "C": "1/2 seria metade do retângulo inteiro, e não metade de uma das três faixas.",
+      "D": "Os números 3 e 2 foram somados no denominador em vez de multiplicados."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q066",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Para uma festa, foram compradas 4 barras de chocolate iguais, cada uma dividida em 6 quadradinhos. Após a festa, sobraram 3 barras inteiras e 2 quadradinhos da quarta barra. Qual fração irredutível representa a quantidade de barras que SOBROU?",
+    "explicacao_acerto": "Correto! Sobraram 3 × 6 + 2 = 20 quadradinhos de barras de 6 quadradinhos, ou seja, <span class=\"frac\"><span>20</span><span>6</span></span> = <span class=\"frac\"><span>10</span><span>3</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>10</span><span>3</span></span>. Cada barra tem 6 quadradinhos; sobraram 18 + 2 = 20 quadradinhos, formando <span class=\"frac\"><span>20</span><span>6</span></span>, que simplifica por 2 para <span class=\"frac\"><span>10</span><span>3</span></span>.",
+    "alternativas": [
+      "<span class=\"frac\"><span>20</span><span>24</span></span>",
+      "<span class=\"frac\"><span>5</span><span>6</span></span>",
+      "<span class=\"frac\"><span>10</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>2</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Essa é a fração em relação ao total das 4 barras juntas (20 de 24 quadradinhos), e não em relação a 1 barra.",
+      "B": "5/6 é menor que 1 inteiro, mas sobraram mais de 3 barras inteiras.",
+      "D": "3/2 equivale a apenas 1 barra e meia."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q067",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Em uma figura formada por 8 triângulos iguais, 6 estão pintados. Se dividirmos cada triângulo ao meio, quantos triângulos menores ficarão pintados e qual será a fração equivalente?",
+    "explicacao_acerto": "Correto! Dobrando as divisões, os 8 triângulos viram 16 e os 6 pintados viram 12, resultando em <span class=\"frac\"><span>12</span><span>16</span></span>.",
+    "explicacao_erro": "A resposta certa é 12 triângulos menores; <span class=\"frac\"><span>12</span><span>16</span></span>. Multiplicando numerador e denominador por 2, temos <span class=\"frac\"><span>12</span><span>16</span></span>.",
+    "alternativas": [
+      "6 triângulos menores; <span class=\"frac\"><span>6</span><span>16</span></span>",
+      "12 triângulos menores; <span class=\"frac\"><span>12</span><span>8</span></span>",
+      "3 triângulos menores; <span class=\"frac\"><span>3</span><span>4</span></span>",
+      "12 triângulos menores; <span class=\"frac\"><span>12</span><span>16</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "O total de triângulos dobrou para 16, então os 6 pintados também dobram para 12.",
+      "B": "O denominador também precisa dobrar para 16, pois agora há 16 triângulos menores na figura.",
+      "C": "Ao dividir ao meio, a quantidade de triângulos dobra em vez de diminuir pela metade."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.7_q068",
+    "habilidade": "9N1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Se um círculo é dividido em 4 partes desiguais (umas maiores e outras menores) e 1 parte é pintada, essa parte pintada representa exatamente 1/4 do círculo.",
+    "explicacao_acerto": "Correto, é falso! Para representar uma fração como 1/4, a figura precisa ser dividida em partes exatamente iguais.",
+    "explicacao_erro": "É falso. O conceito de fração exige que o inteiro seja dividido em partes de mesmo tamanho (áreas iguais).",
+    "correta": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  }
+]

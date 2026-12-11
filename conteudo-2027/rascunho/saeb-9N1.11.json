@@ -1,0 +1,530 @@
+[
+  {
+    "id": "9N1.11_q071",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual número é igual a √49?",
+    "explicacao_acerto": "Correto! Como 7 × 7 = 49, temos √49 = 7.",
+    "explicacao_erro": "A resposta certa é 7. Procure o número não negativo que multiplicado por ele mesmo dá 49: 7 × 7 = 49.",
+    "alternativas": [
+      "7",
+      "24,5",
+      "14",
+      "9"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "49 foi dividido por 2 em vez de extrair a raiz quadrada.",
+      "C": "14 é 7 × 2, mas 14² = 196.",
+      "D": "9² = 81, e não 49."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q072",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Entre quais dois números inteiros consecutivos está localizado o valor de √10?",
+    "explicacao_acerto": "Correto! Como 3² = 9 e 4² = 16, e 9 < 10 < 16, temos 3 < √10 < 4.",
+    "explicacao_erro": "A resposta certa é 3 e 4. Compare 10 com os quadrados perfeitos mais próximos: 9 < 10 < 16, logo 3 < √10 < 4.",
+    "alternativas": [
+      "2 e 3",
+      "3 e 4",
+      "4 e 5",
+      "9 e 11"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Entre 2 e 3 estão raízes de números entre 4 e 9.",
+      "C": "Entre 4 e 5 estão raízes de números entre 16 e 25.",
+      "D": "9 e 11 são os inteiros vizinhos de 10, e não de √10."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q073",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um jardim quadrado tem área de 64 m². Qual é a medida do lado desse jardim?",
+    "explicacao_acerto": "Correto! A área do quadrado é lado × lado; como 8 × 8 = 64, o lado mede √64 = 8 m.",
+    "explicacao_erro": "A resposta certa é 8 m. Extraia a raiz quadrada da área: √64 = 8 m.",
+    "alternativas": [
+      "32 m",
+      "16 m",
+      "8 m",
+      "6 m"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "64 foi dividido por 2 em vez de calcular √64.",
+      "B": "64 foi dividido por 4 (perímetro dividido por 4), mas 64 m² é a área.",
+      "D": "6 × 6 = 36 m², que é menor que 64 m²."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q074",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o valor de ∛8?",
+    "explicacao_acerto": "Correto! Como 2 × 2 × 2 = 8, temos ∛8 = 2.",
+    "explicacao_erro": "A resposta certa é 2. Na raiz cúbica de 8, buscamos o número que elevado ao cubo dá 8: 2³ = 8.",
+    "alternativas": [
+      "4",
+      "2,66...",
+      "8",
+      "2"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "4 é 8 ÷ 2, mas 4³ = 64.",
+      "B": "8 foi dividido por 3 em vez de calcular a raiz cúbica.",
+      "C": "8³ = 512, e não 8."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q075",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule o valor de √121.",
+    "explicacao_acerto": "Correto! Como 11 × 11 = 121, temos √121 = 11.",
+    "explicacao_erro": "Multiplique 11 × 11 = 121, portanto √121 = 11.",
+    "resposta": "11",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "60,5",
+        "motivo": "Dividiu 121 por 2 em vez de extrair a raiz quadrada."
+      },
+      {
+        "resposta": "12",
+        "motivo": "Confundiu com 12² = 144."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q076",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma caixa cúbica tem volume igual a 27 cm³. Qual é a medida da aresta dessa caixa em centímetros?",
+    "explicacao_acerto": "Correto! Como 3 × 3 × 3 = 27, a aresta mede ∛27 = 3 cm.",
+    "explicacao_erro": "O volume do cubo é aresta³. Como 3³ = 27, a aresta mede 3 cm.",
+    "resposta": "3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Dividiu 27 por 3 em vez de extrair a raiz cúbica (∛27)."
+      },
+      {
+        "resposta": "27",
+        "motivo": "Repetiu o valor do volume em vez da aresta."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q077",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual número inteiro está mais próximo do valor de √45?",
+    "explicacao_acerto": "Correto! Como 36 < 45 < 49 e 45 está bem mais perto de 49 (49 − 45 = 4) do que de 36 (45 − 36 = 9), √45 ≈ 6,7, mais próximo de 7.",
+    "explicacao_erro": "A resposta certa é 7. Compare 45 com 36 (6²) e 49 (7²): como 45 está mais perto de 49, √45 aproxima-se mais de 7.",
+    "alternativas": [
+      "6",
+      "7",
+      "8",
+      "22"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "6² = 36 (distância 9 até 45), enquanto 7² = 49 (distância 4 até 45).",
+      "C": "8² = 64, que está bem acima de 45.",
+      "D": "45 foi dividido por 2 em vez de estimar √45."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q078",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é o valor de ∛(−64)?",
+    "explicacao_acerto": "Correto! Como (−4) × (−4) × (−4) = −64, temos ∛(−64) = −4.",
+    "explicacao_erro": "A resposta certa é −4. Na raiz cúbica (índice ímpar), o sinal negativo é mantido: (−4)³ = −64.",
+    "alternativas": [
+      "8",
+      "4",
+      "−4",
+      "Não existe nos números reais"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "8 é a raiz quadrada de +64.",
+      "B": "(+4)³ = +64, e não −64.",
+      "D": "Raiz quadrada de negativo não existe nos reais, mas raiz cúbica de número negativo existe e é negativa."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q079",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um terreno quadrado tem área de 50 m². O comprimento de cada lado desse terreno está entre:",
+    "explicacao_acerto": "Correto! Como 7² = 49 e 8² = 64, e 49 < 50 < 64, o lado √50 mede aproximadamente 7,07 m (entre 7 m e 8 m).",
+    "explicacao_erro": "A resposta certa é 7 m e 8 m. Como 49 < 50 < 64, temos 7 < √50 < 8.",
+    "alternativas": [
+      "7 m e 8 m",
+      "6 m e 7 m",
+      "8 m e 9 m",
+      "24 m e 26 m"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Entre 6 m e 7 m a área estaria entre 36 m² e 49 m².",
+      "C": "Entre 8 m e 9 m a área estaria entre 64 m² e 81 m².",
+      "D": "50 foi dividido por 2 em vez de extrair a raiz quadrada."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q080",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual das expressões abaixo tem valor igual a 5?",
+    "explicacao_acerto": "Correto! Como 5 × 5 × 5 = 125, temos ∛125 = 5.",
+    "explicacao_erro": "A resposta certa é ∛125. Elevando 5 ao cubo obtemos 5³ = 125, logo ∛125 = 5.",
+    "alternativas": [
+      "√10",
+      "∛25",
+      "√15",
+      "∛125"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "√10 vale aproximadamente 3,16.",
+      "B": "∛25 vale aproximadamente 2,92 (5 é √25, raiz quadrada).",
+      "C": "√15 vale aproximadamente 3,87."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q081",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é o valor de √0,36?",
+    "explicacao_acerto": "Correto! Como 0,6 × 0,6 = 0,36 (ou √(36/100) = 6/10), temos √0,36 = 0,6.",
+    "explicacao_erro": "A resposta certa é 0,6. Escreva 0,36 como 36/100: √(36/100) = 6/10 = 0,6.",
+    "alternativas": [
+      "0,18",
+      "0,6",
+      "0,06",
+      "6"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "0,36 foi dividido por 2 em vez de extrair a raiz quadrada.",
+      "C": "0,06 × 0,06 = 0,0036, e não 0,36.",
+      "D": "6 × 6 = 36, e não 0,36."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q082",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Calcule o valor da expressão √81 + ∛64.",
+    "explicacao_acerto": "Correto! Como √81 = 9 e ∛64 = 4, a soma é 9 + 4 = 13.",
+    "explicacao_erro": "Calcule cada raiz separadamente: √81 = 9 e ∛64 = 4 (pois 4³ = 64). Depois some: 9 + 4 = 13.",
+    "conta": "9 + 4",
+    "resposta": "13",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "Calculou √64 = 8 em vez de ∛64 = 4 (9 + 8 = 17)."
+      },
+      {
+        "resposta": "12",
+        "motivo": "Errou uma das raízes ao somar."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q083",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Entre quais dois inteiros consecutivos está ∛30? Escreva o MENOR desses dois inteiros.",
+    "explicacao_acerto": "Correto! Como 3³ = 27 e 4³ = 64, temos 3 < ∛30 < 4, sendo 3 o menor inteiro.",
+    "explicacao_erro": "Compare 30 com os cubos perfeitos: 3³ = 27 e 4³ = 64. Como 27 < 30 < 64, o menor inteiro é 3.",
+    "resposta": "3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "Estimou a raiz quadrada √30 (entre 5 e 6) em vez da raiz cúbica ∛30."
+      },
+      {
+        "resposta": "4",
+        "motivo": "Escreveu o maior inteiro (4³ = 64) em vez do menor (3³ = 27)."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q084",
+    "habilidade": "9N1.11",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O valor de √72 está localizado entre 8 e 9.",
+    "explicacao_acerto": "Correto! Como 8² = 64 e 9² = 81, e 64 < 72 < 81, temos 8 < √72 < 9.",
+    "explicacao_erro": "Como 64 < 72 < 81, extraindo a raiz quadrada concluímos que √72 está entre 8 e 9.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q085",
+    "habilidade": "9N1.11",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A raiz cúbica de 216 é igual a 6.",
+    "explicacao_acerto": "Correto! Multiplicando 6 × 6 × 6 = 36 × 6 = 216, confirmamos que ∛216 = 6.",
+    "explicacao_erro": "Como 6³ = 6 × 6 × 6 = 216, a raiz cúbica de 216 é 6.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q086",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual das alternativas ordena corretamente os números 4 ; √19 e ∛60 em ordem crescente?",
+    "explicacao_acerto": "Correto! Como ∛60 < ∛64 = 4 e 4 = √16 < √19, a ordem crescente é ∛60 < 4 < √19.",
+    "explicacao_erro": "A resposta certa é ∛60 < 4 < √19. Compare cada radical com o 4: ∛60 < ∛64 = 4 e √19 > √16 = 4.",
+    "alternativas": [
+      "∛60 < 4 < √19",
+      "4 < ∛60 < √19",
+      "√19 < 4 < ∛60",
+      "∛60 < √19 < 4"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Como 4³ = 64 e 60 < 64, temos ∛60 < 4.",
+      "C": "Como 4² = 16 e 19 > 16, temos √19 > 4.",
+      "D": "√19 é maior que 4 (pois √19 > √16 = 4)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q087",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um reservatório cúbico tem capacidade de 1.000 litros (1 m³). Se outro reservatório cúbico tiver metade desse volume (0,5 m³), a medida da sua aresta em metros será:",
+    "explicacao_acerto": "Correto! Como o volume do cubo é V = a³, para V = 0,5 m³ a aresta é a = ∛0,5 m.",
+    "explicacao_erro": "A resposta certa é ∛0,5 m. Como o volume do cubo é a³, isolando a aresta temos a = ∛V = ∛0,5 m.",
+    "alternativas": [
+      "0,5 m",
+      "√0,5 m",
+      "∛0,5 m",
+      "0,25 m"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Se a aresta fosse 0,5 m, o volume seria 0,5³ = 0,125 m³.",
+      "B": "√0,5 corresponde ao lado de um quadrado de área 0,5 m², e não à aresta de um cubo.",
+      "D": "0,25³ = 0,015625 m³, muito menor que 0,5 m³."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q088",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Simplificando a expressão √50 + √18, qual resultado obtemos?",
+    "explicacao_acerto": "Correto! Fatorando: √50 = √(25 × 2) = 5√2 e √18 = √(9 × 2) = 3√2; somando: 5√2 + 3√2 = 8√2.",
+    "explicacao_erro": "A resposta certa é 8√2. Fatore os radicandos: √50 = 5√2 e √18 = 3√2, somando 8√2.",
+    "alternativas": [
+      "√68",
+      "34",
+      "16√2",
+      "8√2"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Não se pode somar diretamente os radicandos de raízes quadradas (√50 + √18 ≠ √68).",
+      "B": "50 + 18 = 68, e 34 é apenas a metade de 68.",
+      "C": "Foi somado 5 + 3 = 8, mas dobrado indevidamente para 16√2."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q089",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Quantos números inteiros existem entre √12 e √95?",
+    "explicacao_acerto": "Correto! Como √12 ≈ 3,46 e √95 ≈ 9,74, os inteiros entre eles são 4, 5, 6, 7, 8 e 9, totalizando 6 números.",
+    "explicacao_erro": "Determine os limites: 3 < √12 < 4 e 9 < √95 < 10. Os inteiros nesse intervalo são 4, 5, 6, 7, 8 e 9 (6 números).",
+    "resposta": "6",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Incluiu o 3 (3² = 9 < 12) ou o 10 (10² = 100 > 95) na contagem."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Subtraíu 9 − 4 = 5 sem incluir ambos os extremos (4, 5, 6, 7, 8, 9)."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N1.11_q090",
+    "habilidade": "9N1.11",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Para quaisquer números reais positivos a e b, a igualdade √(a + b) = √a + √b é sempre verdadeira.",
+    "explicacao_acerto": "Correto, é falso! Por exemplo, √(9 + 16) = √25 = 5, enquanto √9 + √16 = 3 + 4 = 7.",
+    "explicacao_erro": "É falso. A raiz quadrada não se distribui na adição: √(9 + 16) = 5, mas √9 + √16 = 3 + 4 = 7.",
+    "correta": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  }
+]
