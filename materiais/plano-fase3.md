@@ -1,6 +1,6 @@
 # Plano da Fase 3: app do aluno por habilidades (validado em 10/12/2026)
 
-**Validado pelo professor em 10/12/2026: as 6 recomendações da seção 3 foram aceitas.** **Parte 3a feita (10/12/2026):** `publicar-conteudo.mjs` copia o conteúdo para `app-matematica-9ano/js/data/2027/`; banco local versão 2 (só soma tabelas; as telas de hoje continuam com os blocos); respostas e sessões antigas ganham a habilidade; versão 1.3.9.
+**Fase 3 concluída em 11/12/2026 (partes 3a a 3i, versão 1.4.0; decisões de implementação em `REFERENCIA.md`, "Fase 3 concluída").** **Validado pelo professor em 10/12/2026: as 6 recomendações da seção 3 foram aceitas.** **Parte 3a feita (10/12/2026):** `publicar-conteudo.mjs` copia o conteúdo para `app-matematica-9ano/js/data/2027/`; banco local versão 2 (só soma tabelas; as telas de hoje continuam com os blocos); respostas e sessões antigas ganham a habilidade; versão 1.3.9.
 
 Base: `planejamento-2027.md` (seções 1, 2, 7 e 8), `plano-fase1.md` (formato em `conteudo-2027/`) e `schema-2.0.md`.
 

@@ -2,6 +2,7 @@
 
 import { cadastrar, turmaConfigurada } from '../motor/cadastro.js';
 import { esc } from './comum.js';
+import { abrirRestauracao } from './restaurar.js';
 
 export async function render(container, params, { navegar }) {
   const turma = await turmaConfigurada();
@@ -37,8 +38,15 @@ export async function render(container, params, { navegar }) {
         <button class="botao" type="submit">Começar</button>
         ${turma.nome ? `<p class="pequeno suave centro">Turma: ${esc(turma.nome)}</p>` : ''}
       </form>
+
+      <section class="card pilha-sm">
+        <h2>Trocou de celular?</h2>
+        <p class="pequeno suave">Se você já usava o app, recupere o seu progresso pelo último arquivo exportado.</p>
+        <button class="botao botao--secundario" type="button" id="restaurar">Restaurar meu progresso</button>
+      </section>
     </div>`;
 
+  container.querySelector('#restaurar').addEventListener('click', () => abrirRestauracao(navegar));
   const form = container.querySelector('#form-cadastro');
   form.addEventListener('submit', async (e) => {
     e.preventDefault();

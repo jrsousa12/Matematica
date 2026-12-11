@@ -71,7 +71,7 @@ Assim o arquivo fica pequeno e a contagem de distratores continua inteira.
 - `dominio_habilidade` (**obrigatório**, pode ser vazia; substitui `dominio_bloco`): por habilidade,
   `ultimas` (as últimas 10 respostas, da mais antiga para a mais nova, com `questao_id` e `correta`), `total` e
   `acertos_total` (de todo o ano), `situacao` (`reforco`, `pratica` ou `dominada`), `medalha` (`bronze`, `prata`, `ouro`
-  ou `null`) e `medalha_em`. O peso menor do verdadeiro ou falso é calculado pelo app a partir do `questao_id`.
+  ou `null`) e `medalha_em`. Cada item de `ultimas` traz também `peso` (1, ou 0,5 no verdadeiro ou falso); por isso `total` e `acertos_total` podem ter meio ponto.
 - `revisao`: a fila da revisão espaçada. Cada item tem `tipo_item` (`questao`, para um erro, ou `habilidade`, para uma
   habilidade antiga), `item` (o ID da questão ou o código da habilidade), `habilidade`, `etapa` (1, 3, 7 ou 21 dias),
   `proxima` (data) e `tentativas`.

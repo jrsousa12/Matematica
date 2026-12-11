@@ -1,4 +1,4 @@
-// Banco falso em memoria que imita o pedacinho do Dexie usado pelo app, para testar session-runner e resumos
+// Banco falso em memoria que imita o pedacinho do Dexie usado pelo app, para testar sessao.js, sessao-fim.js e resumos
 // sem navegador. Uso: import e chamar instalarBancoFalso() ANTES de importar qualquer modulo de js/db.
 import { readFileSync, readdirSync } from 'node:fs';
 
@@ -10,6 +10,7 @@ class Tabela {
   async bulkPut(lista) { for (const o of lista) await this.put(o); }
   async delete(k) { this.linhas.delete(k); }
   async clear() { this.linhas.clear(); }
+  async count() { return this.linhas.size; }
   async toArray() { return [...this.linhas.values()].map((r) => structuredClone(r)); }
   orderBy(campo) {
     const tabela = this;
@@ -43,4 +44,21 @@ export async function carregarConteudo(db) {
   await db.licoes.bulkPut(lote('licoes-lote'));
   await db.questoes.bulkPut(lote('questoes-lote'));
   return { turma: meta.turma };
+}
+
+// Carrega o conteúdo 2027 (habilidades, questões e lições por habilidade) e um calendário com o 1º bimestre aberto.
+export async function carregarConteudo2027(db, desde = '2027-01-01') {
+  const dir = new URL('../js/data/2027/', import.meta.url);
+  const ler = (f) => JSON.parse(readFileSync(new URL(f, dir), 'utf8'));
+  const indice = ler('indice.json');
+  await db.habilidades.bulkPut(indice.habilidades);
+  for (const b of indice.bimestres.filter((x) => x.questoes + x.licoes > 0)) {
+    const p = ler(b.arquivo);
+    await db.questoes_hab.bulkPut(p.questoes);
+    await db.licoes_hab.bulkPut(p.licoes);
+  }
+  await db.meta.put({ key: 'content_version_2027', value: indice.content_version });
+  const abertas = indice.habilidades.filter((h) => h.bimestre === 1).map((h) => ({ codigo: h.codigo, desde }));
+  await db.config.put({ key: 'calendario', value: { versao: desde, habilidades: abertas } });
+  return indice;
 }

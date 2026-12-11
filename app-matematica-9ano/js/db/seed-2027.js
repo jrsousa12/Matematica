@@ -3,7 +3,10 @@
 // Recarrega só quando a content_version 2027 muda. Falha aqui não trava o app: as telas de hoje usam os blocos.
 
 import { db } from './schema.js';
+import * as hab from './hab-repo.js';
 import { mapaHabilidades, marcarRespostas, marcarSessoes } from '../motor/migracao-2027.js';
+import { dominioDeRespostas } from '../motor/dominio.js';
+import { novoErro } from '../motor/revisao.js';
 
 const BASE = 'js/data/2027/';
 const CHAVE_VERSAO = 'content_version_2027';
@@ -47,6 +50,42 @@ export async function marcarHabilidades() {
   return respostas.length;
 }
 
+// Calendário de liberação (js/data/calendario.json): baixa quando há rede; sem rede, vale o último guardado.
+async function baixarCalendario() {
+  try {
+    await hab.salvarCalendario(await lerJson('../calendario.json'));
+    return true;
+  } catch (erro) {
+    return false;
+  }
+}
+
+// Celular que já tinha respostas de 2026: monta o domínio por habilidade e a fila de revisão uma única vez.
+export async function migrarProgressoAntigo() {
+  if (await db.config.get('migracao_habilidades')) return false;
+  const questoes = await db.questoes_hab.toArray();
+  if (!questoes.length) return false;
+  const respostas = await db.respostas.toArray();
+  const tipos = new Map(questoes.map((q) => [q.id, q.tipo]));
+  const mapa = mapaHabilidades(questoes);
+  const dominio = dominioDeRespostas(await marcarRespostasLista(respostas, mapa), (id) => tipos.get(id) || 'multipla_escolha');
+  const antiga = await db.fila_revisao.toArray();
+  const fila = antiga.filter((f) => mapa.questao.has(f.questao_id)).map((f) => ({
+    ...novoErro(f.questao_id, mapa.questao.get(f.questao_id), f.proxima_revisao), proxima: f.proxima_revisao, tentativas: f.tentativas || 0
+  }));
+  await db.transaction('rw', [db.dominio_habilidade, db.revisao_hab, db.config], async () => {
+    if (!(await db.dominio_habilidade.count())) await db.dominio_habilidade.bulkPut(dominio);
+    if (!(await db.revisao_hab.count())) await db.revisao_hab.bulkPut(fila);
+    await db.config.put({ key: 'migracao_habilidades', value: true });
+  });
+  return true;
+}
+
+const marcarRespostasLista = async (respostas, mapa) => {
+  const novas = new Map(marcarRespostas(respostas, mapa).map((r) => [r.id, r]));
+  return respostas.map((r) => novas.get(r.id) || r);
+};
+
 export async function carregarConteudo2027() {
   let atualizado = false;
   try {
@@ -54,6 +93,8 @@ export async function carregarConteudo2027() {
   } catch (erro) {
     // Sem rede e sem cache: segue com o que já estiver no banco.
   }
+  await baixarCalendario();
   const marcadas = await marcarHabilidades();
+  await migrarProgressoAntigo();
   return { atualizado, marcadas };
 }

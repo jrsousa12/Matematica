@@ -1,124 +1,78 @@
-// Fluxo da sessao: exibe a questao, feedback imediato e persiste a cada resposta.
-// Se o navegador fechar, a sessao e retomada a partir de sessao_atual.
+// Fluxo da sessão (missão, treino, desafio e diagnóstica): mostra a questão, corrige na hora e salva a cada
+// resposta. Se o navegador fechar, a sessão continua de onde parou (sessao_atual).
 
-import * as runner from '../motor/session-runner.js';
-import { NOME_DIFICULDADE } from './comum.js';
-import { ICONES } from './icones.js';
+import * as sessoes from '../motor/sessao.js';
+import { concluirSessao } from '../motor/sessao-fim.js';
+import { listarHabilidades } from '../db/hab-repo.js';
+import { NOME_DIFICULDADE, toast, esc } from './comum.js';
+import { corpoQuestao, ligarQuestao, marcarCorrecao, htmlFeedback } from './questao-ui.js';
 
-const LETRAS = ['A', 'B', 'C', 'D'];
+const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica' };
+const ORIGEM = { missao: 'Prática', revisao: 'Revisão', reforco: 'Reforço', treino: 'Treino', desafio: 'Desafio', diagnostica: 'Diagnóstica' };
 
 function pontos(sessao) {
-  const total = sessao.fontes.length;
-  let html = '';
-  for (let i = 0; i < total; i++) {
+  const html = sessao.plano.map((_, i) => {
     const item = sessao.itens[i];
-    let classe = '';
-    if (item) classe = item.correta ? 'certo' : 'errado';
-    else if (i === sessao.itens.length) classe = 'atual';
-    html += `<span class="${classe}"></span>`;
-  }
+    const classe = item ? (sessao.tipo === 'diagnostica' ? 'feito' : item.correta ? 'certo' : 'errado')
+      : i === sessao.itens.length ? 'atual' : '';
+    return `<span class="${classe}"></span>`;
+  }).join('');
   return `<div class="pontos" aria-hidden="true">${html}</div>`;
 }
 
-function rotuloFonte(sessao) {
-  if (sessao.tipo === 'desafio') return 'Desafio diário';
-  const fonte = sessao.corrente ? sessao.corrente.fonte : 'atual';
-  return fonte === 'revisao' ? 'Revisão' : 'Bloco da semana';
-}
-
-function telaQuestao(sessao, questao) {
-  const n = sessao.itens.length + 1;
+function telaQuestao(sessao, questao, titulos) {
+  const item = sessao.corrente;
+  const dif = sessao.tipo === 'diagnostica' ? '' : ` · ${NOME_DIFICULDADE[questao.dificuldade] || ''}`;
   return `
     <div class="pilha">
       ${pontos(sessao)}
       <div class="linha linha--entre pequeno suave">
-        <span>${rotuloFonte(sessao)} · ${NOME_DIFICULDADE[questao.dificuldade] || ''}</span>
-        <span>Questão ${n} de ${sessao.fontes.length}</span>
+        <span>${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)}${dif}</span>
+        <span class="nowrap">Questão ${sessao.itens.length + 1} de ${sessao.plano.length}</span>
       </div>
-      <section class="card card--questao pilha">
-        <div class="enunciado">${questao.enunciado}</div>
-        <ul class="alternativas" role="list">
-          ${questao.alternativas.map((alt, i) => `
-            <li><button class="alternativa" data-indice="${i}">
-              <span class="alternativa__letra" aria-hidden="true">${LETRAS[i]}</span>
-              <span><span class="sr">Alternativa ${LETRAS[i]}: </span>${alt}</span>
-            </button></li>`).join('')}
-        </ul>
-      </section>
+      <section class="card card--questao pilha" data-formato="${questao.tipo}">${corpoQuestao(questao)}</section>
       <div id="area-feedback" aria-live="polite"></div>
       <a class="botao botao--fantasma" href="#/home" id="sair">Sair e continuar depois</a>
     </div>`;
 }
 
-// Motivo do erro da alternativa marcada (campo opcional explicacao_alternativas).
-function motivoDoErro(q, letra) {
-  const motivo = q.explicacao_alternativas?.[letra];
-  return motivo ? `<p class="pequeno"><strong>Por que a ${letra} está errada:</strong> ${motivo}</p>` : '';
-}
-
-function feedback(resultado, terminou, letraMarcada) {
-  const q = resultado.questao;
-  const titulo = resultado.correta ? 'Muito bem!' : `Quase. A resposta certa é ${resultado.letraCorreta}.`;
-  const texto = resultado.correta ? q.explicacao_acerto : q.explicacao_erro;
-  return `<div class="pilha">
-    <div class="feedback ${resultado.correta ? 'feedback--acerto' : 'feedback--erro'}">
-      <p class="feedback__titulo"><span class="feedback__selo" aria-hidden="true">${resultado.correta ? ICONES.certo : ICONES.errado}</span>
-        <span class="feedback__texto">${titulo}</span> <span class="feedback__xp">+${resultado.xp} XP</span></p>
-      ${resultado.correta ? '' : motivoDoErro(q, letraMarcada)}
-      <p class="pequeno">${texto}</p>
-    </div>
-    <button class="botao" id="proxima">${terminou ? 'Ver resultado' : 'Próxima questão'}</button>
-  </div>`;
-}
-
 async function finalizar(sessao, navegar) {
-  await runner.concluirSessao(sessao);
+  await concluirSessao(sessao);
   navegar('resultado');
 }
 
 export async function render(container, params, { navegar }) {
-  const sessao = await runner.sessaoEmAndamento();
-  if (!sessao) {
-    navegar('home');
-    return;
-  }
-  if (runner.sessaoTerminada(sessao)) {
-    await finalizar(sessao, navegar);
-    return;
-  }
-  const questao = await runner.questaoCorrente(sessao);
-  if (!questao) {
-    await finalizar(sessao, navegar);
-    return;
-  }
-  document.getElementById('titulo-pagina').textContent =
-    sessao.tipo === 'desafio' ? 'Desafio diário' : 'Missão do dia';
-  container.innerHTML = telaQuestao(sessao, questao);
+  const sessao = await sessoes.sessaoEmAndamento();
+  if (!sessao) return navegar('home');
+  if (sessoes.sessaoTerminada(sessao)) return finalizar(sessao, navegar);
+  const questao = await sessoes.questaoCorrente(sessao);
+  if (!questao) return finalizar(sessao, navegar);
+  const titulos = new Map((await listarHabilidades()).map((h) => [h.codigo, h.titulo]));
+  document.getElementById('titulo-pagina').textContent = TITULO[sessao.tipo] || 'Prática';
+  container.innerHTML = telaQuestao(sessao, questao, titulos);
+  const area = container.querySelector('#area-feedback');
 
-  let respondida = false;
-  container.querySelectorAll('.alternativa').forEach((botao) => {
-    botao.addEventListener('click', async () => {
-      if (respondida) return;
-      respondida = true;
-      const indice = Number(botao.dataset.indice);
-      container.querySelectorAll('.alternativa').forEach((b) => { b.disabled = true; });
-      const r = await runner.responder(sessao, indice);
-      const indiceCorreto = LETRAS.indexOf(r.letraCorreta);
-      container.querySelectorAll('.alternativa')[indiceCorreto].classList.add('alternativa--correta');
-      if (!r.correta) botao.classList.add('alternativa--errada');
-      const terminou = runner.sessaoTerminada(r.sessao);
-      const area = container.querySelector('#area-feedback');
-      area.innerHTML = feedback(r, terminou, LETRAS[indice]);
-      container.querySelector('#sair').classList.add('oculto');
-      const proxima = area.querySelector('#proxima');
-      proxima.focus();
-      proxima.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      proxima.addEventListener('click', async () => {
-        proxima.disabled = true;
-        if (terminou) await finalizar(r.sessao, navegar);
-        else render(container, params, { navegar });
-      });
+  ligarQuestao(container, questao, async (bruto) => {
+    const r = await sessoes.responder(sessao, bruto);
+    if (!r) {
+      toast('Digite um número, por exemplo 3/4 ou 0,75.');
+      return false;
+    }
+    const terminou = sessoes.sessaoTerminada(r.sessao);
+    if (sessao.tipo === 'diagnostica') { // sem correção na hora: só registra e segue
+      if (terminou) await finalizar(r.sessao, navegar); else render(container, params, { navegar });
+      return true;
+    }
+    marcarCorrecao(container, questao, bruto, r.correta, r.certa);
+    area.innerHTML = htmlFeedback(questao, r, bruto, terminou);
+    container.querySelector('#sair').classList.add('oculto');
+    const proxima = area.querySelector('#proxima');
+    proxima.focus();
+    proxima.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    proxima.addEventListener('click', async () => {
+      proxima.disabled = true;
+      if (terminou) await finalizar(r.sessao, navegar); else render(container, params, { navegar });
     });
+    return true;
   });
 }
-

@@ -1,9 +1,11 @@
-// Dashboard diario: streak, XP, missao do dia, desafio e lembrete de exportacao.
+// Tela inicial: sequência, XP, missão do dia, desafio, diagnóstica, habilidade atual e medalhas.
 
 import { resumoHome } from '../motor/resumos.js';
-import { iniciarMissao, iniciarDesafio } from '../motor/session-runner.js';
-import { esc, toast, formatarNumero } from './comum.js';
+import { iniciarMissao, iniciarDesafio, iniciarDiagnostica } from '../motor/sessao.js';
+import { esc, toast, formatarNumero, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.js';
 import { ICONES } from './icones.js';
+
+const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio' };
 
 function textoStreak(r) {
   if (r.streak === 'feito_hoje') return 'Missão de hoje concluída. Volte amanhã para manter a sequência.';
@@ -12,21 +14,37 @@ function textoStreak(r) {
 }
 
 function missao(r) {
-  const icone = `${ICONES.alvo}`;
-  if (r.sessaoEmAndamento) {
-    const feitas = r.sessaoEmAndamento.itens.length;
+  const icone = ICONES.alvo;
+  const s = r.sessaoEmAndamento;
+  if (s && s.tipo !== 'desafio') {
     return `<section class="lousa__missao">
-      <span class="rotulo">${icone} Missão em andamento</span>
+      <span class="rotulo">${icone} ${ROTULO_SESSAO[s.tipo]} em andamento</span>
       <h2>Continue de onde parou</h2>
-      <p>${feitas} de ${r.sessaoEmAndamento.fontes.length} questões respondidas.</p>
-      <button class="botao botao--claro" data-acao="missao">Continuar missão</button>
+      <p>${s.itens.length} de ${s.plano.length} questões respondidas.</p>
+      <button class="botao botao--claro" data-acao="continuar">Continuar</button>
+    </section>`;
+  }
+  if (r.semLiberacao) {
+    return `<section class="lousa__missao">
+      <span class="rotulo">${icone} Missão do dia</span>
+      <h2>Aguardando liberação</h2>
+      <p>O professor ainda não abriu nenhuma habilidade. Se ele passou um código, digite no Mapa.</p>
+      <a class="botao botao--claro" href="#/mapa">Abrir o mapa</a>
+    </section>`;
+  }
+  if (!r.podeMissao) {
+    return `<section class="lousa__missao">
+      <span class="rotulo">${icone} Missão do dia</span>
+      <h2>Questões em breve</h2>
+      <p>As habilidades abertas ainda não têm questões. Volte em alguns dias.</p>
     </section>`;
   }
   const feita = r.sessoesHoje > 0;
+  const revisao = r.revisaoPendente ? ` ${Math.min(3, r.revisaoPendente)} delas são revisão.` : '';
   return `<section class="lousa__missao">
     <span class="rotulo">${icone} ${feita ? 'Missão de hoje feita' : 'Missão do dia'}</span>
-    <h2>${esc(r.bloco.titulo)}</h2>
-    <p>${feita ? 'Quer praticar mais? Uma nova prática também vale XP.' : '5 questões rápidas. Leva cerca de 10 minutos.'}</p>
+    <h2>${r.habilidade ? esc(r.habilidade.titulo) : 'Prática do dia'}</h2>
+    <p>${feita ? 'Quer praticar mais? Uma nova prática também vale XP.' : `8 questões, cerca de 10 minutos.${revisao}`}</p>
     <button class="botao botao--claro" data-acao="missao">${feita ? 'Nova prática' : 'Começar missão'}</button>
   </section>`;
 }
@@ -38,12 +56,13 @@ function atalho(icone, corpo) {
 
 function cardDesafio(r) {
   const titulo = '<span class="rotulo">Desafio diário</span>';
-  if (r.sessaoEmAndamento) {
-    return atalho('raio', `${titulo}<p class="pequeno suave">Termine a missão em andamento para liberar o desafio.</p>`);
+  if (r.semLiberacao || !r.podeMissao) return '';
+  if (r.sessaoEmAndamento && r.sessaoEmAndamento.tipo !== 'desafio') {
+    return atalho('raio', `${titulo}<p class="pequeno suave">Termine a sessão em andamento para liberar o desafio.</p>`);
   }
-  if (r.desafioEmAndamento) {
+  if (r.sessaoEmAndamento) {
     return atalho('raio', `${titulo}<p class="pequeno">Você tem um desafio aberto.</p>
-      <button class="botao botao--secundario" data-acao="desafio">Continuar desafio</button>`);
+      <button class="botao botao--secundario" data-acao="continuar">Continuar desafio</button>`);
   }
   if (!r.desafioDisponivel) {
     return atalho('raio', `${titulo}<p class="pequeno suave">Desafio de hoje já feito. Amanhã tem outro.</p>`);
@@ -52,12 +71,37 @@ function cardDesafio(r) {
     <button class="botao botao--secundario" data-acao="desafio">Aceitar desafio</button>`);
 }
 
-function cardBloco(r) {
-  const dominio = r.dominioBloco === null ? 'Ainda sem respostas' : `${r.dominioBloco}% de acerto`;
-  return atalho('livro', `<span class="rotulo">Bloco ${r.bloco.ordem} de 10</span>
-    <p><strong>${esc(r.bloco.titulo)}</strong></p>
-    <p class="pequeno suave">${dominio}</p>
-    <a class="botao botao--fantasma botao--compacto" href="#/licao/${r.bloco.id}">Revisar a lição do bloco</a>`);
+function cardDiagnostica(r) {
+  if (r.sessaoEmAndamento || !r.diagnosticas.length) return '';
+  return r.diagnosticas.map((b) => atalho('lapis', `<span class="rotulo">Diagnóstica do ${NOME_BIMESTRE[b]}</span>
+    <p class="pequeno">2 questões por habilidade, cerca de 15 minutos. Ela mostra por onde começar. Não vale XP de acerto.</p>
+    <button class="botao botao--secundario" data-acao="diagnostica" data-bimestre="${b}">Fazer a diagnóstica</button>`)).join('');
+}
+
+function cardHabilidade(r) {
+  if (!r.habilidade) return '';
+  const d = r.dominioAtual;
+  const pct = d.percentual === null ? 'Ainda sem respostas' : `${d.percentual}% de acerto nas últimas 10`;
+  const reforco = d.situacao === 'reforco'
+    ? '<p class="pequeno">Vamos reforçar: as questões ficam mais fáceis. Que tal rever a lição?</p>' : '';
+  const barra = d.percentual === null ? '' : `<div class="barra-progresso barra-progresso--dominio" aria-hidden="true">
+    <span style="width:${d.percentual}%"></span></div>`;
+  return atalho('livro', `<span class="rotulo">Sua habilidade agora ${htmlMedalha(d.medalha)}</span>
+    <p><strong>${esc(r.habilidade.titulo)}</strong></p>
+    <p class="pequeno suave">${NOME_SITUACAO[d.situacao]} · ${pct}</p>${barra}${reforco}
+    <a class="botao botao--fantasma botao--compacto" href="#/habilidade/${r.habilidade.codigo}">Lição, ficha e treino</a>`);
+}
+
+function cardMedalhas(r) {
+  if (r.semLiberacao) return '';
+  const m = r.medalhas;
+  return `<section class="card pilha-sm" aria-label="Suas medalhas">
+    <div class="linha linha--entre"><span class="rotulo">Suas medalhas</span><a class="pequeno link" href="#/mapa">Ver o mapa do ano</a></div>
+    <div class="medalhas">
+      ${['bronze', 'prata', 'ouro'].map((t) => `<span class="medalhas__item ${m[t] ? '' : 'medalhas__item--vazio'}">
+        <span class="medalha medalha--${t}" aria-hidden="true">${ICONES.medalha}</span><strong>${m[t]}</strong><small>${t}</small></span>`).join('')}
+    </div>
+  </section>`;
 }
 
 function cardExportacao(r) {
@@ -101,17 +145,20 @@ export async function render(container, params, { navegar }) {
   const r = await resumoHome();
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
   container.innerHTML = `
-    <div class="pilha">
-      ${lousa(r)}
-      ${cardExportacao(r)}
-      ${cardDesafio(r)}
-      ${cardBloco(r)}
+    <div class="pilha grade-home">
+      <div class="pilha">${lousa(r)}</div>
+      <div class="pilha">${cardExportacao(r)}${cardDiagnostica(r)}${cardDesafio(r)}${cardHabilidade(r)}${cardMedalhas(r)}</div>
     </div>`;
 
   container.querySelectorAll('[data-acao]').forEach((botao) => {
     botao.addEventListener('click', async () => {
       botao.disabled = true;
-      const sessao = botao.dataset.acao === 'missao' ? await iniciarMissao() : await iniciarDesafio();
+      const acao = botao.dataset.acao;
+      let sessao;
+      if (acao === 'continuar') sessao = true;
+      else if (acao === 'missao') sessao = await iniciarMissao();
+      else if (acao === 'desafio') sessao = await iniciarDesafio();
+      else sessao = await iniciarDiagnostica(Number(botao.dataset.bimestre));
       if (!sessao) {
         toast('Não há questões disponíveis agora.');
         botao.disabled = false;

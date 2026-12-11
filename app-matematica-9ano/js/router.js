@@ -1,8 +1,10 @@
-// Navegacao por hash: Onboarding, Home, Trilha, Licao, Pratica, Resultado, Perfil.
+// Navegacao por hash: Onboarding, Home, Mapa, Habilidade, Licao, Ficha, Pratica, Resultado, Perfil.
 
 import * as onboarding from './ui/onboarding.js';
 import * as home from './ui/home.js';
-import * as trilha from './ui/trilha.js';
+import * as mapa from './ui/mapa.js';
+import * as habilidade from './ui/habilidade.js';
+import * as ficha from './ui/ficha.js';
 import * as licao from './ui/licao.js';
 import * as pratica from './ui/pratica.js';
 import * as resultado from './ui/resultado.js';
@@ -12,7 +14,9 @@ import { obterPerfil } from './db/progress-repo.js';
 const ROTAS = {
   onboarding: { modulo: onboarding, titulo: 'Bem-vindo', barra: false },
   home: { modulo: home, titulo: 'Início', barra: true, aba: 'home' },
-  trilha: { modulo: trilha, titulo: 'Trilha', barra: true, aba: 'trilha' },
+  mapa: { modulo: mapa, titulo: 'Mapa do ano', barra: true, aba: 'mapa' },
+  habilidade: { modulo: habilidade, titulo: 'Habilidade', barra: true, aba: 'mapa' },
+  ficha: { modulo: ficha, titulo: 'Ficha-resumo', barra: false },
   licao: { modulo: licao, titulo: 'Lição', barra: false },
   pratica: { modulo: pratica, titulo: 'Prática', barra: false },
   resultado: { modulo: resultado, titulo: 'Resultado', barra: false },

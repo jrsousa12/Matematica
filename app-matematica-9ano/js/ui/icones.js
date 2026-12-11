@@ -12,5 +12,9 @@ export const ICONES = {
   livro: svg('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>'),
   certo: svg('<path d="m5 12.5 4.5 4.5L19 7.5" stroke-width="3"/>'),
   errado: svg('<path d="M7 7l10 10M17 7 7 17" stroke-width="3"/>'),
+  medalha: svg('<circle cx="12" cy="9" r="5.5" fill="currentColor" fill-opacity=".25"/><path d="m8.5 13.5-2 7.5 5.5-3 5.5 3-2-7.5"/>'),
+  cadeado: svg('<rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'),
+  refazer: svg('<path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18.5 3v4h-4M5.5 21v-4h4"/>'),
+  lapis: svg('<path d="m4 20 1-4L16.5 4.5a2 2 0 0 1 3 3L8 19z"/>'),
   escudo: svg('<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/>')
 };

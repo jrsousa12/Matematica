@@ -7,8 +7,7 @@
 
 import * as repo from '../db/progress-repo.js';
 import { obterMeta } from '../db/seed.js';
-import { hoje, isoLocal } from '../util/datas.js';
-import { progressoInicial } from '../db/schema.js';
+import { isoLocal } from '../util/datas.js';
 
 export const EXIGIR_RA = false;
 export const EXIGIR_CODIGO_TURMA = false;
@@ -52,10 +51,7 @@ export async function cadastrar(entrada) {
   await repo.salvarPerfil({
     nome: v.dados.nome, ra: v.dados.ra, turma_codigo: turma.codigo, criado_em: isoLocal()
   });
-  const atual = await repo.obterProgresso();
-  if (!atual.bloco_inicio) {
-    await repo.salvarProgresso({ ...progressoInicial(), ...atual, bloco_inicio: hoje() });
-  }
+  await repo.salvarProgresso(await repo.obterProgresso()); // cria o progresso inicial se ainda não existir
   await repo.registrarEvento('onboarding_concluido', { turma: turma.codigo });
   return v;
 }

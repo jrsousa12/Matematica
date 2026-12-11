@@ -1,0 +1,54 @@
+// Troca de celular (Fase 3, parte 3i): lê um arquivo de exportação 2.0 e devolve os registros para o banco.
+// Funções puras, sem banco. O último arquivo exportado leva o aluno de volta ao ponto em que estava
+// (só se perde o que foi feito depois dessa exportação).
+
+import { progressoInicial } from '../db/schema.js';
+import { SCHEMA_VERSION_2 } from './montador-2.js';
+
+const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
+
+// Devolve { ok: true, snapshot } ou { ok: false, erro } com a mensagem para o aluno.
+export function lerExportacao(texto) {
+  let s;
+  try {
+    s = JSON.parse(String(texto ?? '').trim());
+  } catch {
+    return { ok: false, erro: 'O arquivo não é válido (pode estar incompleto). Peça o arquivo de novo ou exporte outra vez.' };
+  }
+  if (!s || typeof s !== 'object' || s.schema_version === undefined) {
+    return { ok: false, erro: 'Este não é um arquivo de progresso do app.' };
+  }
+  if (s.schema_version !== SCHEMA_VERSION_2) {
+    return { ok: false, erro: `Este arquivo é de uma versão antiga do app (${s.schema_version}). Fale com o professor.` };
+  }
+  if (!s.perfil?.nome || !s.perfil?.ra || !s.turma_codigo || !s.progresso || LISTAS.some((l) => !Array.isArray(s[l]))) {
+    return { ok: false, erro: 'O arquivo está incompleto. Exporte de novo no celular antigo.' };
+  }
+  return { ok: true, snapshot: s };
+}
+
+// habilidades: lista do conteúdo ({ codigo, bimestre }) para saber de qual bimestre foi cada diagnóstica.
+export function paraBanco(s, habilidades = []) {
+  const bimestre = new Map(habilidades.map((h) => [h.codigo, h.bimestre]));
+  const diagnostica = {};
+  for (const x of s.sessoes.filter((y) => y.tipo === 'diagnostica')) {
+    const b = bimestre.get((x.habilidades || [])[0]);
+    if (b) diagnostica[b] = String(x.data).slice(0, 10);
+  }
+  const quando = String(s.exported_at).slice(0, 10);
+  return {
+    perfil: { nome: s.perfil.nome, ra: s.perfil.ra, turma_codigo: s.turma_codigo, criado_em: s.perfil.criado_em ?? s.exported_at },
+    progresso: { ...progressoInicial(), ...s.progresso },
+    sessoes: s.sessoes,
+    respostas: s.respostas,
+    dominio: s.dominio_habilidade,
+    revisao: s.revisao || [],
+    badges: s.badges.map((b) => ({ ...b, conquistada: true })),
+    exportLog: s.export_log ?? null,
+    config: {
+      codigos_liberacao: (s.liberacao?.codigos || []).map((codigo) => ({ codigo, em: quando })),
+      preferencias: s.preferencias || {},
+      diagnostica_feita: diagnostica
+    }
+  };
+}

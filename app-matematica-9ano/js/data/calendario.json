@@ -1,0 +1,50 @@
+{
+  "versao": "2026-12-11",
+  "origem": "exemplo escrito à mão na Fase 3 (1º bimestre aberto); o painel passa a gerar este arquivo na Fase 5",
+  "habilidades": [
+    {
+      "codigo": "9N1.5",
+      "desde": "2026-12-01"
+    },
+    {
+      "codigo": "9N2.1",
+      "desde": "2026-12-01"
+    },
+    {
+      "codigo": "9N1.1",
+      "desde": "2026-12-01"
+    },
+    {
+      "codigo": "9N1.2",
+      "desde": "2026-12-01"
+    },
+    {
+      "codigo": "9N1.7",
+      "desde": "2026-12-01"
+    },
+    {
+      "codigo": "9N1.8",
+      "desde": "2026-12-01"
+    },
+    {
+      "codigo": "9N1.9",
+      "desde": "2026-12-01"
+    },
+    {
+      "codigo": "9N1.4",
+      "desde": "2026-12-01"
+    },
+    {
+      "codigo": "9N2.3",
+      "desde": "2026-12-01"
+    },
+    {
+      "codigo": "9N1.11",
+      "desde": "2026-12-01"
+    },
+    {
+      "codigo": "9N2.4",
+      "desde": "2026-12-01"
+    }
+  ]
+}

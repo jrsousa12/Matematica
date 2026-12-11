@@ -1,0 +1,113 @@
+// Telas de questão nos três formatos (Fase 3, parte 3e): múltipla escolha, verdadeiro ou falso e numérica
+// digitada (teclado na tela). Só monta HTML e liga os botões; quem corrige é motor/sessao.js.
+
+import { desenhar } from '../figuras/figuras.js';
+import { ICONES } from './icones.js';
+
+const LETRAS = ['A', 'B', 'C', 'D'];
+export const TECLAS = [
+  ['7', '7'], ['8', '8'], ['9', '9'], ['apagar', 'Apagar'],
+  ['4', '4'], ['5', '5'], ['6', '6'], ['-', '−'],
+  ['1', '1'], ['2', '2'], ['3', '3'], [',', ','],
+  ['0', '0'], ['/', '/']
+];
+
+function figura(q) {
+  if (!q.figura) return '';
+  const f = desenhar(q.figura);
+  if (f.svg) return `<figure class="figura">${f.svg}</figure>`;
+  return f.descricao ? `<p class="pequeno suave">Figura: ${f.descricao}</p>` : '';
+}
+
+function multipla(q) {
+  return `<ul class="alternativas" role="list">${q.alternativas.map((alt, i) => `
+    <li><button class="alternativa" data-indice="${i}" data-valor="${LETRAS[i]}">
+      <span class="alternativa__letra" aria-hidden="true">${LETRAS[i]}</span>
+      <span><span class="sr">Alternativa ${LETRAS[i]}: </span>${alt}</span>
+    </button></li>`).join('')}</ul>`;
+}
+
+function verdadeiroFalso() {
+  return `<ul class="alternativas alternativas--vf" role="list">${[['V', 'Verdadeiro'], ['F', 'Falso']].map(([v, t]) => `
+    <li><button class="alternativa" data-valor="${v}">
+      <span class="alternativa__letra" aria-hidden="true">${v}</span><span>${t}</span>
+    </button></li>`).join('')}</ul>`;
+}
+
+function digitada(q) {
+  const dica = q.forma === 'decimal' ? 'Escreva na forma decimal, com vírgula.'
+    : q.forma === 'fracao_irredutivel' ? 'Escreva como fração simplificada, por exemplo 3/4.'
+      : 'Use o teclado. Frações: 3/4. Decimais: com vírgula.';
+  return `<div class="digitada pilha-sm">
+    <label class="sr" for="digitado">Sua resposta</label>
+    <input id="digitado" class="visor" inputmode="none" autocomplete="off" autocapitalize="off" spellcheck="false"
+      placeholder="Sua resposta">
+    <p class="pequeno suave" id="dica-digitada">${dica}</p>
+    <div class="teclado" role="group" aria-label="Teclado numérico">${TECLAS.map(([t, rotulo]) => `
+      <button type="button" class="tecla tecla--${t === 'apagar' ? 'apagar' : (t === '0' || t === '/') ? 'larga' : 'num'}"
+        data-tecla="${t}" ${t === 'apagar' ? 'aria-label="Apagar"' : ''}>${rotulo}</button>`).join('')}</div>
+    <button class="botao" id="conferir">Conferir</button>
+  </div>`;
+}
+
+export function corpoQuestao(q) {
+  const formato = q.tipo === 'numerica' ? digitada(q) : q.tipo === 'verdadeiro_falso' ? verdadeiroFalso() : multipla(q);
+  return `${figura(q)}<div class="enunciado">${q.enunciado}</div>${formato}`;
+}
+
+// Liga os controles do formato. aoResponder(bruto) devolve uma Promise; a resposta fica travada enquanto ela corre.
+export function ligarQuestao(container, q, aoResponder) {
+  let travada = false;
+  const enviar = async (bruto) => {
+    if (travada) return;
+    travada = true;
+    const ok = await aoResponder(bruto);
+    if (ok === false) travada = false; // texto digitado inválido: pode tentar de novo
+  };
+  if (q.tipo === 'numerica') {
+    const campo = container.querySelector('#digitado');
+    container.querySelectorAll('[data-tecla]').forEach((b) => b.addEventListener('click', () => {
+      if (travada) return;
+      const t = b.dataset.tecla;
+      campo.value = t === 'apagar' ? campo.value.slice(0, -1) : campo.value + t;
+      campo.focus({ preventScroll: true });
+    }));
+    campo.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); container.querySelector('#conferir').click(); } });
+    container.querySelector('#conferir').addEventListener('click', () => enviar(campo.value));
+    return;
+  }
+  container.querySelectorAll('.alternativa').forEach((b) => b.addEventListener('click', () => enviar(b.dataset.valor)));
+}
+
+// Depois de corrigir: trava os controles e pinta certo e errado.
+export function marcarCorrecao(container, q, bruto, correta, certa) {
+  container.querySelectorAll('.alternativa, .tecla, #conferir').forEach((b) => { b.disabled = true; });
+  const campo = container.querySelector('#digitado');
+  if (campo) { campo.readOnly = true; campo.classList.add(correta ? 'visor--certo' : 'visor--errado'); return; }
+  const valorCerto = q.tipo === 'verdadeiro_falso' ? (q.correta ? 'V' : 'F') : q.correta;
+  container.querySelector(`.alternativa[data-valor="${valorCerto}"]`)?.classList.add('alternativa--correta');
+  if (!correta) container.querySelector(`.alternativa[data-valor="${bruto}"]`)?.classList.add('alternativa--errada');
+}
+
+function motivo(q, r, bruto) {
+  if (q.tipo === 'multipla_escolha' && r.motivo) return `<p class="pequeno"><strong>Por que a ${bruto} está errada:</strong> ${r.motivo}</p>`;
+  if (q.tipo === 'numerica' && r.motivo) return `<p class="pequeno">${r.motivo}</p>`;
+  return '';
+}
+
+export function htmlFeedback(q, r, bruto, terminou) {
+  const titulo = r.correta ? 'Muito bem!' : `Quase. A resposta certa é ${r.certa}.`;
+  const extras = [];
+  if (r.dominouAgora) extras.push(`<p class="feedback__extra"><span aria-hidden="true">${ICONES.medalha}</span> Habilidade dominada! Medalha de prata e +100 XP.</p>`);
+  else if (r.medalhaNova) extras.push(`<p class="feedback__extra"><span aria-hidden="true">${ICONES.medalha}</span> Medalha de ${r.medalhaNova}!</p>`);
+  return `<div class="pilha">
+    <div class="feedback ${r.correta ? 'feedback--acerto' : 'feedback--erro'}">
+      <p class="feedback__titulo"><span class="feedback__selo" aria-hidden="true">${r.correta ? ICONES.certo : ICONES.errado}</span>
+        <span class="feedback__texto">${titulo}</span> <span class="feedback__xp">+${r.xp} XP</span></p>
+      ${r.correta ? '' : motivo(q, r, bruto)}
+      <p class="pequeno">${r.correta ? q.explicacao_acerto : q.explicacao_erro}</p>
+      ${extras.join('')}
+    </div>
+    <button class="botao" id="proxima">${terminou ? 'Ver resultado' : 'Próxima questão'}</button>
+  </div>`;
+}

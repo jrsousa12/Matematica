@@ -1,26 +1,38 @@
 // Monta os dados (view-models) que as telas exibem. A UI apenas renderiza.
 
 import * as repo from '../db/progress-repo.js';
-import { hoje, diferencaDias } from '../util/datas.js';
+import * as hab from '../db/hab-repo.js';
+import { diferencaDias } from '../util/datas.js';
 import { progressoNivel, BADGES } from './gamification.js';
 import { situacaoStreak } from './streak.js';
-import { mapaDominio, blocosDisponiveis, AVANCO_DIAS } from './adaptive.js';
-import { desafioDisponivel } from './session-runner.js';
+import { percentualRecente } from './dominio.js';
+import { vencidas } from './revisao.js';
+import { habilidadeAtual } from './liberacao.js';
+import { montarMissao, bimestresComDiagnostica } from './missao.js';
+import { desafioDisponivel } from './sessao.js';
+
+const porHabilidade = (dominio) => new Map(dominio.map((d) => [d.habilidade, d]));
+
+function resumoDominio(d) {
+  if (!d || !d.ultimas.length) return { situacao: 'nova', percentual: null, medalha: d?.medalha ?? null, respondidas: 0 };
+  return { situacao: d.situacao, percentual: percentualRecente(d.ultimas), medalha: d.medalha, respondidas: d.total };
+}
 
 export async function resumoHome() {
-  const dia = hoje();
-  const [perfil, estado, sessao, log, lembreteDias, temDesafio, freezeAtivo] = await Promise.all([
-    repo.obterPerfil(), repo.carregarEstadoMotor(), repo.obterSessaoAtual(), repo.obterExportLog(),
-    repo.obterConfig('lembrete_exportacao_dias'), desafioDisponivel(), repo.obterConfig('freeze_automatico')
+  const estado = await hab.carregarEstado();
+  const { progresso, habilidades, dominio, fila, liberadas, dia } = estado;
+  const [perfil, sessao, log, lembreteDias, temDesafio, freezeAtivo, sessoes, feitas] = await Promise.all([
+    repo.obterPerfil(), repo.obterSessaoAtual(), repo.obterExportLog(), repo.obterConfig('lembrete_exportacao_dias'),
+    desafioDisponivel(), repo.obterConfig('freeze_automatico'), repo.listarSessoes(), repo.obterConfig('diagnostica_feita')
   ]);
-  const { progresso, blocos, dominio } = estado;
-  const bloco = blocos.find((b) => b.id === progresso.bloco_atual) || blocos[0];
-  const dom = mapaDominio(dominio)[progresso.bloco_atual];
-  const sessoesHoje = (await repo.listarSessoes())
-    .filter((s) => s.tipo === 'missao' && String(s.data).slice(0, 10) === dia).length;
+  const dom = porHabilidade(dominio);
+  const comQuestao = new Set(estado.questoes.filter((q) => q.uso !== 'diagnostica').map((q) => q.habilidade));
+  const codigoAtual = progresso.habilidade_atual ?? habilidadeAtual({ liberadas, dominio, comQuestao });
+  const atual = habilidades.find((h) => h.codigo === codigoAtual) ?? null;
   const referencia = log.ultima_exportacao || perfil.criado_em;
   const diasSemExportar = referencia ? diferencaDias(String(referencia).slice(0, 10), dia) : 0;
-  const diasNoBloco = progresso.bloco_inicio ? diferencaDias(progresso.bloco_inicio, dia) : 0;
+  const medalhas = { bronze: 0, prata: 0, ouro: 0 };
+  dominio.forEach((d) => { if (d.medalha) medalhas[d.medalha] += 1; });
 
   return {
     nome: perfil.nome.split(' ')[0],
@@ -28,58 +40,77 @@ export async function resumoHome() {
     nivel: progressoNivel(progresso.xp_total),
     streak: situacaoStreak(progresso, dia),
     freezeDisponivel: freezeAtivo && (progresso.freezes_usados_semana || 0) < 1,
-    bloco,
-    dominioBloco: dom ? dom.percentual : null,
-    diasRestantesBloco: Math.max(0, AVANCO_DIAS - diasNoBloco),
-    sessaoEmAndamento: sessao && sessao.tipo === 'missao' ? sessao : null,
-    desafioEmAndamento: sessao && sessao.tipo === 'desafio' ? sessao : null,
+    habilidade: atual,
+    dominioAtual: atual ? resumoDominio(dom.get(atual.codigo)) : null,
+    semLiberacao: liberadas.length === 0,
+    podeMissao: Boolean(montarMissao(estado)),
+    revisaoPendente: vencidas(fila, dia).length,
+    sessaoEmAndamento: sessao,
     desafioDisponivel: temDesafio,
-    sessoesHoje,
+    sessoesHoje: sessoes.filter((s) => s.tipo === 'missao' && String(s.data).slice(0, 10) === dia).length,
+    diagnosticas: bimestresComDiagnostica(estado, feitas),
+    medalhas,
     lembrarExportacao: diasSemExportar >= (lembreteDias || 7),
     diasSemExportar,
     nuncaExportou: !log.ultima_exportacao
   };
 }
 
-export async function resumoTrilha() {
-  const estado = await repo.carregarEstadoMotor();
-  const { progresso, blocos, questoes } = estado;
-  const dom = mapaDominio(estado.dominio);
-  const disponiveis = new Set(blocosDisponiveis(blocos, questoes));
-  const licoes = new Set((await Promise.all(blocos.map((b) => repo.obterLicao(b.id))))
-    .filter(Boolean).map((l) => l.bloco_id));
-  const ordemAtual = (blocos.find((b) => b.id === progresso.bloco_atual) || { ordem: 1 }).ordem;
-  return blocos.map((b) => {
-    let estadoBloco = 'bloqueado';
-    if (!disponiveis.has(b.id)) estadoBloco = 'em_breve';
-    else if (b.id === progresso.bloco_atual) estadoBloco = 'atual';
-    else if ((progresso.blocos_concluidos || []).includes(b.id) || b.ordem < ordemAtual) estadoBloco = 'concluido';
-    return {
-      ...b,
-      estado: estadoBloco,
-      temLicao: licoes.has(b.id),
-      percentual: dom[b.id] && dom[b.id].total ? dom[b.id].percentual : null,
-      respondidas: dom[b.id] ? dom[b.id].total : 0
-    };
+// Mapa do ano: habilidades por bimestre, com a situação de cada uma.
+export async function resumoMapa() {
+  const estado = await hab.carregarEstado();
+  const licoes = await hab.listarLicoesHab();
+  const dom = porHabilidade(estado.dominio);
+  const abertas = new Map(estado.liberadas.map((l) => [l.codigo, l]));
+  const nQuestoes = new Map();
+  estado.questoes.filter((q) => q.uso !== 'diagnostica' && q.ativa !== false)
+    .forEach((q) => nQuestoes.set(q.habilidade, (nQuestoes.get(q.habilidade) || 0) + 1));
+  const itens = estado.habilidades.map((h) => {
+    const aberta = abertas.has(h.codigo);
+    const n = nQuestoes.get(h.codigo) || 0;
+    const d = resumoDominio(dom.get(h.codigo));
+    let situacao = 'fechada';
+    if (aberta) situacao = n === 0 ? 'em_breve' : d.situacao;
+    return { ...h, situacao, aberta, questoes: n, temLicao: licoes.some((l) => l.habilidade === h.codigo),
+      percentual: d.percentual, medalha: d.medalha, respondidas: d.respondidas };
   });
+  const numeros = [...new Set(itens.map((i) => i.bimestre))].sort((a, b) => a - b);
+  return {
+    bimestres: numeros.map((n) => ({ numero: n, habilidades: itens.filter((i) => i.bimestre === n) })),
+    atual: estado.progresso.habilidade_atual,
+    codigos: estado.codigos.map((c) => c.codigo),
+    calendarioVersao: estado.calendario?.versao ?? null
+  };
+}
+
+export async function resumoHabilidade(codigo) {
+  const mapa = await resumoMapa();
+  const item = mapa.bimestres.flatMap((b) => b.habilidades).find((h) => h.codigo === codigo);
+  if (!item) return null;
+  const licoes = (await hab.listarLicoesHab()).filter((l) => l.habilidade === codigo)
+    .sort((a, b) => a.id.localeCompare(b.id)).map((l) => ({ id: l.id, titulo: l.titulo }));
+  const fila = await hab.listarRevisao();
+  return { ...item, licoes, revisoes: fila.filter((f) => f.habilidade === codigo).length };
 }
 
 export async function resumoPerfil() {
-  const [perfil, progresso, respostas, sessoes, badges, log] = await Promise.all([
+  const [perfil, progresso, respostas, sessoes, badges, log, dominio] = await Promise.all([
     repo.obterPerfil(), repo.obterProgresso(), repo.listarRespostas(), repo.listarSessoes(),
-    repo.listarBadges(), repo.obterExportLog()
+    repo.listarBadges(), repo.obterExportLog(), hab.listarDominioHab()
   ]);
   const conquistadas = new Map(badges.filter((b) => b.conquistada).map((b) => [b.id, b]));
-  const acertos = respostas.filter((r) => r.correta).length;
+  const valem = respostas.filter((r) => r.origem !== 'diagnostica');
+  const acertos = valem.filter((r) => r.correta).length;
   return {
     perfil,
     progresso,
     nivel: progressoNivel(progresso.xp_total),
     estatisticas: {
-      questoes: respostas.length,
-      percentual: respostas.length ? Math.round((acertos / respostas.length) * 100) : null,
+      questoes: valem.length,
+      percentual: valem.length ? Math.round((acertos / valem.length) * 100) : null,
       missoes: sessoes.filter((s) => s.tipo === 'missao').length,
-      desafios: sessoes.filter((s) => s.tipo === 'desafio').length
+      desafios: sessoes.filter((s) => s.tipo === 'desafio').length,
+      dominadas: dominio.filter((d) => d.medalha === 'prata' || d.medalha === 'ouro').length
     },
     badges: BADGES.map((b) => ({ ...b, conquistada: conquistadas.has(b.id),
       conquistada_em: conquistadas.has(b.id) ? conquistadas.get(b.id).conquistada_em : null })),

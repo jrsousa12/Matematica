@@ -1,49 +1,34 @@
-// Geracao do snapshot JSON (schema 1.0), download, compartilhamento e copia.
+// Exportação do progresso no schema 2.0 (ano por habilidades): gera o arquivo, baixa, compartilha ou copia.
+// O formato está em materiais/schema-2.0.md; a montagem (função pura) fica em montador-2.js.
 
 import * as repo from '../db/progress-repo.js';
+import * as hab from '../db/hab-repo.js';
 import { obterMeta } from '../db/seed.js';
 import { isoLocal, hoje } from '../util/datas.js';
+import { montarSnapshot2, SCHEMA_VERSION_2 } from './montador-2.js';
+import { montarLiberacao } from '../motor/liberacao.js';
 
-export const SCHEMA_VERSION = '1.0';
-
-function limpar(registro) {
-  const { key, ...resto } = registro;
-  return resto;
-}
+export const SCHEMA_VERSION = SCHEMA_VERSION_2;
 
 export async function gerarSnapshot() {
-  const quando = isoLocal();
-  const [meta, perfil, progresso, sessoes, respostas, dominio, badges, log] = await Promise.all([
-    obterMeta(), repo.obterPerfil(), repo.obterProgresso(), repo.listarSessoes(), repo.listarRespostas(),
-    repo.listarDominio(), repo.listarBadges(), repo.obterExportLog()
+  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias] = await Promise.all([
+    obterMeta(), hab.obterMetaConteudo(), repo.obterPerfil(), hab.carregarEstado(), repo.listarSessoes(),
+    repo.listarBadges(), repo.obterExportLog(), repo.obterConfig('preferencias')
   ]);
-  const exportLog = { ultima_exportacao: quando, total_exportacoes: (log.total_exportacoes || 0) + 1 };
-  const snapshot = {
-    schema_version: SCHEMA_VERSION,
-    exported_at: quando,
-    app_version: meta.app_version || '1.0.0',
-    content_version: meta.content_version || '1.0.0',
-    turma_codigo: perfil.turma_codigo,
-    perfil: { nome: perfil.nome, ra: perfil.ra },
-    progresso: {
-      xp_total: progresso.xp_total,
-      nivel: progresso.nivel,
-      moedas: progresso.moedas,
-      streak_atual: progresso.streak_atual,
-      streak_recorde: progresso.streak_recorde,
-      freezes_usados_semana: progresso.freezes_usados_semana,
-      semana_ref: progresso.semana_ref,
-      ultima_missao_data: progresso.ultima_missao_data,
-      bloco_atual: progresso.bloco_atual,
-      blocos_concluidos: progresso.blocos_concluidos
-    },
+  return montarSnapshot2({
+    quando: isoLocal(),
+    meta: { app_version: meta.app_version, content_version: conteudo.content_version },
+    perfil,
+    progresso: estado.progresso,
+    liberacao: montarLiberacao({ liberadas: estado.liberadas, calendario: estado.calendario, codigos: estado.codigos }),
+    preferencias,
     sessoes,
-    respostas,
-    dominio_bloco: dominio,
-    badges: badges.filter((b) => b.conquistada),
-    export_log: exportLog
-  };
-  return snapshot;
+    respostas: estado.respostas,
+    dominio: estado.dominio,
+    revisao: estado.fila,
+    badges,
+    log
+  });
 }
 
 export function nomeArquivo(snapshot) {

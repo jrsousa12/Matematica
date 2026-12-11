@@ -98,6 +98,7 @@ export async function render(container, params, ctx) {
           <div class="indicador"><strong>${r.estatisticas.percentual === null ? '-' : `${r.estatisticas.percentual}%`}</strong>
             <span class="pequeno">de acerto</span></div>
           <div class="indicador"><strong>${r.estatisticas.missoes}</strong><span class="pequeno">missões</span></div>
+          <div class="indicador"><strong>${r.estatisticas.dominadas}</strong><span class="pequeno">dominadas</span></div>
         </div>
         <p class="pequeno suave">Maior sequência: ${r.progresso.streak_recorde} dias ·
           Desafios feitos: ${r.estatisticas.desafios}</p>

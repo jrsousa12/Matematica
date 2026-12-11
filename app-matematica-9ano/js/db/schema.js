@@ -38,13 +38,22 @@ db.version(2).stores({
   revisao: 'questao_id, habilidade, proxima'
 });
 
+// Versão 3 (Fase 3): fila de revisão por item (questão ou habilidade), no formato do schema 2.0.
+// A tabela "revisao" da versão 2 (chave questao_id) fica sem uso: a chave primária não pode mudar.
+db.version(3).stores({
+  revisao_hab: 'item, habilidade, proxima'
+});
+
 export const CHAVE_ALUNO = 'aluno';
 
 export const CONFIG_PADRAO = {
   lembrete_exportacao_dias: 7,
   freeze_automatico: true,
   sessao_atual: null,
-  desafio_data: null
+  desafio_data: null,
+  codigos_liberacao: [],      // [{ codigo, em }] digitados pelo aluno
+  diagnostica_feita: {},      // { bimestre: data }
+  preferencias: {}
 };
 
 export function progressoInicial() {
@@ -59,9 +68,7 @@ export function progressoInicial() {
     freezes_usados_semana: 0,
     semana_ref: null,
     dias_congelados: [],
-    bloco_atual: 1,
-    bloco_inicio: null,
-    blocos_concluidos: [],
+    habilidade_atual: null,
     sequencia_acertos: 0
   };
 }

@@ -1,0 +1,72 @@
+/* Lição em telas, ficha-resumo, mapa, medalhas, teclado da questão digitada e verdadeiro ou falso. */
+
+/* Lição e ficha */
+.tela-licao { min-height: 180px; }
+.navegacao-licao { gap: var(--esp-3); }
+.navegacao-licao .botao { width: auto; flex: 1; }
+.pontos .feito { background: var(--cor-primaria); }
+.lista-licoes, .lista-exemplos, .lista-simples { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); }
+.lista-exemplos li { padding: var(--esp-2) 0; border-top: 1px solid var(--cor-borda); }
+
+/* Mapa do ano */
+.mapa { display: grid; gap: var(--esp-5); }
+a.trilha__item { color: inherit; text-decoration: none; }
+.trilha__item--fechada { opacity: 0.6; }
+.trilha__item--em_breve { opacity: 0.8; }
+.trilha__item--dominada .trilha__num { background: var(--cor-certo-vivo); color: #fff; }
+.trilha__item--reforco .trilha__num { background: var(--cor-erro-suave); color: var(--cor-erro); }
+
+/* Medalhas */
+.medalha { display: inline-flex; flex: none; vertical-align: middle; }
+.medalha .icone, .medalhas__item .icone { width: 26px; height: 26px; }
+.medalha--bronze { color: #b4691f; }
+.medalha--prata { color: #7b8794; }
+.medalha--ouro { color: #d79a00; }
+.medalhas { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-3); }
+.medalhas__item { display: grid; justify-items: center; gap: 2px; padding: var(--esp-3); border-radius: var(--raio); background: var(--cor-primaria-suave); }
+.medalhas__item--vazio { opacity: 0.55; }
+.medalhas__item small { text-transform: capitalize; }
+
+/* Verdadeiro ou falso */
+.alternativas--vf { grid-template-columns: 1fr 1fr; }
+
+/* Resposta digitada */
+.visor {
+  width: 100%;
+  min-height: 64px;
+  padding: var(--esp-3) var(--esp-4);
+  font-family: var(--fonte-titulo);
+  font-size: 1.6rem;
+  font-weight: 800;
+  text-align: center;
+  border: 2px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+}
+.visor:focus { border-color: var(--cor-primaria); outline: none; }
+.visor--certo { border-color: var(--cor-certo-vivo); background: var(--cor-sucesso-suave); }
+.visor--errado { border-color: var(--cor-errado-vivo); background: var(--cor-erro-suave); }
+.teclado { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--esp-2); }
+.tecla {
+  min-height: 56px;
+  font-family: var(--fonte-titulo);
+  font-size: 1.3rem;
+  font-weight: 800;
+  border: 2px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  box-shadow: 0 3px 0 var(--cor-borda);
+  color: var(--cor-texto);
+}
+.tecla:active:not(:disabled) { transform: translateY(3px); box-shadow: none; }
+.tecla--larga { grid-column: span 2; }
+.tecla--apagar { font-size: 0.9rem; color: var(--cor-primaria); }
+.tecla:disabled { opacity: 0.5; }
+
+/* Figura da questão e extras da correção */
+.figura { margin: 0; display: grid; justify-items: center; }
+.figura svg { max-width: 100%; height: auto; }
+.feedback__extra { display: flex; align-items: center; gap: var(--esp-2); margin-top: var(--esp-2); font-weight: 700; }
+.nowrap { white-space: nowrap; }
+.link { color: var(--cor-primaria); font-weight: 700; }

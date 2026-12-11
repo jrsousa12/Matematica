@@ -1,0 +1,67 @@
+// Ajudantes dos testes de ponta a ponta do app do aluno (Playwright + servidor estático na porta 8080).
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('playwright');
+
+export const URL_APP = process.env.APP_URL || 'http://localhost:8080/';
+export { chromium };
+
+export function conferidor() {
+  const estado = { falhas: 0 };
+  const ok = (cond, msg) => { console.log(`${cond ? 'OK  ' : 'FALHA'} ${msg}`); if (!cond) estado.falhas++; };
+  return { ok, estado };
+}
+
+// Uma "pessoa" com celular próprio: contexto do navegador, página, relógio simulado e leitura do banco.
+export async function novaPessoa(browser, diaInicial, opcoes = {}) {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, acceptDownloads: true,
+    permissions: ['clipboard-read', 'clipboard-write'], ...opcoes });
+  const page = await ctx.newPage();
+  const erros = [];
+  page.on('pageerror', (e) => erros.push(e.message));
+  page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+  const dia = (iso) => page.clock.setFixedTime(new Date(`${iso}T10:00:00-03:00`));
+  await dia(diaInicial);
+  const abrir = async (hash = '') => {
+    await page.goto(URL_APP + 'index.html?x=' + Date.now());
+    if (hash) await page.evaluate((h) => { location.hash = h; }, hash);
+    await page.waitForTimeout(1100);
+  };
+  const ler = (loja, chave) => page.evaluate(async ([l, c]) => new Promise((res) => {
+    const q = indexedDB.open('app_matematica_9ano');
+    q.onsuccess = () => { const t = q.result.transaction(l).objectStore(l);
+      const g = c === undefined ? t.getAll() : t.get(c); g.onsuccess = () => res(g.result); }; }), [loja, chave]);
+  const gravar = (loja, registros) => page.evaluate(async ([l, rs]) => new Promise((res) => {
+    const q = indexedDB.open('app_matematica_9ano');
+    q.onsuccess = () => { const t = q.result.transaction(l, 'readwrite');
+      rs.forEach((r) => t.objectStore(l).put(r)); t.oncomplete = res; }; }), [loja, registros]);
+  const cadastrar = async (nome) => {
+    await page.fill('#nome', nome);
+    await page.check('input[name=aceite]'); await page.click('button[type=submit]');
+    await page.waitForTimeout(700);
+  };
+  // Responde a questão que está na tela. certa = true acerta; false erra de propósito. Devolve a questão.
+  const responder = async (certa = true) => {
+    const sess = (await ler('config', 'sessao_atual')).value;
+    const q = await ler('questoes_hab', sess.corrente.questao_id);
+    if (q.tipo === 'numerica') {
+      await page.fill('#digitado', certa ? q.resposta : '99999'); await page.click('#conferir');
+    } else if (q.tipo === 'verdadeiro_falso') {
+      await page.click(`.alternativa[data-valor="${(q.correta === certa) ? 'V' : 'F'}"]`);
+    } else {
+      await page.click(`.alternativa[data-valor="${certa ? q.correta : 'ABCD'.replace(q.correta, '')[0]}"]`);
+    }
+    await page.waitForSelector('#proxima');
+    return q;
+  };
+  // Responde a sessão inteira; acertar(i) diz se a questão i deve estar certa.
+  const responderSessao = async (acertar = () => true) => {
+    for (let i = 0; i < 30; i++) {
+      await page.waitForTimeout(150);
+      if (!(await page.locator('[data-formato]').count())) break;
+      await responder(acertar(i));
+      await page.click('#proxima');
+    }
+    await page.waitForTimeout(500);
+  };
+  return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, responder, responderSessao };
+}

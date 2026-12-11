@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.3.9';
+const VERSAO = 'mat9-v1.4.0';
 
 const ARQUIVOS = [
   './',
@@ -19,6 +19,7 @@ const ARQUIVOS = [
   'css/telas.css',
   'css/inicio.css',
   'css/questao.css',
+  'css/licao.css',
   'js/app.js',
   'js/router.js',
   'js/util/datas.js',
@@ -27,10 +28,15 @@ const ARQUIVOS = [
   'js/db/seed.js',
   'js/db/seed-2027.js',
   'js/db/progress-repo.js',
-  'js/motor/session-builder.js',
-  'js/motor/session-runner.js',
+  'js/db/hab-repo.js',
+  'js/motor/sessao.js',
+  'js/motor/sessao-fim.js',
+  'js/motor/missao.js',
+  'js/motor/dominio.js',
+  'js/motor/revisao.js',
+  'js/motor/liberacao.js',
+  'js/motor/avaliar.js',
   'js/motor/migracao-2027.js',
-  'js/motor/adaptive.js',
   'js/motor/gamification.js',
   'js/motor/streak.js',
   'js/motor/cadastro.js',
@@ -40,13 +46,18 @@ const ARQUIVOS = [
   'js/ui/onboarding.js',
   'js/ui/home.js',
   'js/ui/icones.js',
-  'js/ui/trilha.js',
+  'js/ui/mapa.js',
+  'js/ui/habilidade.js',
+  'js/ui/ficha.js',
+  'js/ui/questao-ui.js',
+  'js/ui/restaurar.js',
   'js/ui/licao.js',
   'js/ui/pratica.js',
   'js/ui/resultado.js',
   'js/ui/perfil.js',
   'js/export/snapshot.js',
   'js/export/montador-2.js',
+  'js/export/restaurar-2.js',
   'js/figuras/figuras.js',
   'js/figuras/moldes-algebra.js',
   'js/figuras/moldes-explicacao.js',
@@ -68,6 +79,7 @@ const ARQUIVOS = [
   'js/data/questoes-lote2.json',
   'js/data/licoes-lote3.json',
   'js/data/questoes-lote3.json',
+  'js/data/calendario.json',
   'js/data/2027/indice.json',
   'js/data/2027/bimestre-1.json',
   'js/data/2027/bimestre-2.json',

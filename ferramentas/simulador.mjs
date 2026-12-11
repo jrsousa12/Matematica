@@ -4,8 +4,19 @@
 
 import { registrarMissao, avaliarDiasPerdidos } from '../app-matematica-9ano/js/motor/streak.js';
 import * as gami from '../app-matematica-9ano/js/motor/gamification.js';
-import { atualizarDominio } from '../app-matematica-9ano/js/motor/adaptive.js';
 import { somarDias, diferencaDias, parseDia, isoLocal } from '../app-matematica-9ano/js/util/datas.js';
+
+// Regras do app de 2026 (blocos), mantidas aqui só para gerar alunos fictícios no formato 1.0.
+const XP_BLOCO = 100;
+const MOEDAS_BLOCO = 50;
+function atualizarDominio(registro, blocoId, correta, quando) {
+  const r = registro ? { ...registro } : { bloco_id: blocoId, acertos: 0, total: 0, percentual: 0 };
+  r.total += 1;
+  if (correta) r.acertos += 1;
+  r.percentual = Math.round((r.acertos / r.total) * 100);
+  r.ultima_atualizacao = quando;
+  return r;
+}
 
 // Gerador pseudoaleatório com semente (mesma semente = mesmos arquivos).
 export function criarRng(semente) {
@@ -66,7 +77,7 @@ export function simularAluno({ perfil, inicio, fim, questoes, turma, versoes, rn
     while (p.bloco_atual < bloco) { // avanço por tempo
       const praticou = Boolean(dominio[p.bloco_atual]);
       p.blocos_concluidos = [...p.blocos_concluidos, p.bloco_atual];
-      if (praticou) p = gami.aplicarGanhos(p, gami.XP.bloco, gami.MOEDAS.bloco);
+      if (praticou) p = gami.aplicarGanhos(p, XP_BLOCO, MOEDAS_BLOCO);
       p = { ...p, bloco_atual: p.bloco_atual + 1 };
     }
     p = avaliarDiasPerdidos(p, dia).progresso;

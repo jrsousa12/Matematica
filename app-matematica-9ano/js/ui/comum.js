@@ -1,4 +1,5 @@
 // Utilitarios de apresentacao compartilhados pelas telas (sem regras de negocio).
+import { ICONES } from './icones.js';
 
 export function esc(texto) {
   return String(texto ?? '')
@@ -46,3 +47,16 @@ export function formatarNumero(n) {
 }
 
 export const NOME_DIFICULDADE = { facil: 'Fácil', media: 'Média', dificil: 'Difícil' };
+
+export const NOME_SITUACAO = {
+  nova: 'Ainda não começou', reforco: 'Em reforço', pratica: 'Em prática', dominada: 'Dominada',
+  fechada: 'Ainda fechada', em_breve: 'Questões em breve'
+};
+
+// Medalha desenhada (bronze, prata ou ouro); vazio quando ainda não há.
+export function htmlMedalha(medalha) {
+  if (!medalha) return '';
+  return `<span class="medalha medalha--${medalha}" title="Medalha de ${medalha}">${ICONES.medalha}<span class="sr">Medalha de ${medalha}</span></span>`;
+}
+
+export const NOME_BIMESTRE = ['', '1º bimestre', '2º bimestre', '3º bimestre', '4º bimestre'];

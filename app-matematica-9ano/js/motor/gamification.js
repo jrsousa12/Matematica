@@ -5,13 +5,15 @@ export const XP = {
   erro: 2,
   missao: 20,
   desafio: 15,
-  bloco: 100
+  habilidade: 100,     // ao dominar uma habilidade
+  diagnostica: 30      // ao concluir a diagnóstica (as respostas dela não dão XP)
 };
 
 export const MOEDAS = {
   acerto: 5,
   missao: 20,
-  bloco: 50
+  habilidade: 50,
+  diagnostica: 15
 };
 
 export const CURVA_NIVEIS = [0, 100, 250, 500, 850, 1300, 1900, 2600, 3500, 4500];
@@ -22,11 +24,11 @@ export const BADGES = [
   { id: 'streak_7', titulo: 'Sequência de 7', descricao: '7 dias seguidos de missão.' },
   { id: 'streak_14', titulo: 'Sequência de 14', descricao: '14 dias seguidos de missão.' },
   { id: 'streak_30', titulo: 'Sequência de 30', descricao: '30 dias seguidos de missão.' },
-  { id: 'blocos_1_2', titulo: 'Blocos 1 e 2', descricao: 'Concluiu os blocos 1 e 2.' },
-  { id: 'blocos_3_4', titulo: 'Blocos 3 e 4', descricao: 'Concluiu os blocos 3 e 4.' },
-  { id: 'blocos_5_6', titulo: 'Blocos 5 e 6', descricao: 'Concluiu os blocos 5 e 6.' },
-  { id: 'blocos_7_8', titulo: 'Blocos 7 e 8', descricao: 'Concluiu os blocos 7 e 8.' },
-  { id: 'blocos_9_10', titulo: 'Blocos 9 e 10', descricao: 'Concluiu os blocos 9 e 10.' },
+  { id: 'medalha_bronze', titulo: 'Medalha de bronze', descricao: '60% nas últimas 10 de uma habilidade.' },
+  { id: 'medalha_prata', titulo: 'Medalha de prata', descricao: 'Dominou uma habilidade (80% com 20 questões).' },
+  { id: 'medalha_ouro', titulo: 'Medalha de ouro', descricao: 'Manteve o domínio depois da revisão de 21 dias.' },
+  { id: 'dominadas_3', titulo: '3 habilidades', descricao: 'Dominou 3 habilidades.' },
+  { id: 'dominadas_5', titulo: '5 habilidades', descricao: 'Dominou 5 habilidades.' },
   { id: 'pratica_perfeita', titulo: 'Prática perfeita', descricao: '100% de acerto em uma prática.' },
   { id: 'sequencia_10', titulo: '10 em sequência', descricao: '10 acertos seguidos.' }
 ];
@@ -75,23 +77,24 @@ export function atualizarSequencia(progresso, correta) {
   return { ...progresso, sequencia_acertos: correta ? (progresso.sequencia_acertos || 0) + 1 : 0 };
 }
 
-const PARES_BLOCOS = [
-  ['blocos_1_2', [1, 2]], ['blocos_3_4', [3, 4]], ['blocos_5_6', [5, 6]],
-  ['blocos_7_8', [7, 8]], ['blocos_9_10', [9, 10]]
-];
-
 // Devolve os ids de badges que devem ser conquistados agora (e ainda nao foram).
-// contexto: { progresso, missaoConcluida, acertosSessao, totalSessao }
+// contexto: { progresso, missaoConcluida, acertosSessao, totalSessao, dominio } (dominio: lista por habilidade)
 export function avaliarBadges(contexto, jaConquistadas) {
   const ja = new Set(jaConquistadas);
   const novas = [];
   const add = (id) => { if (!ja.has(id)) { novas.push(id); ja.add(id); } };
-  const { progresso, missaoConcluida, acertosSessao = 0, totalSessao = 0 } = contexto;
+  const { progresso, missaoConcluida, acertosSessao = 0, totalSessao = 0, dominio = [] } = contexto;
 
   if (missaoConcluida) add('primeiro_passo');
   [3, 7, 14, 30].forEach((n) => { if (progresso.streak_atual >= n) add(`streak_${n}`); });
-  const concluidos = new Set(progresso.blocos_concluidos || []);
-  PARES_BLOCOS.forEach(([id, par]) => { if (par.every((b) => concluidos.has(b))) add(id); });
+  const nivelMedalha = { bronze: 1, prata: 2, ouro: 3 };
+  const medalhas = dominio.map((d) => nivelMedalha[d.medalha] || 0);
+  if (medalhas.some((m) => m >= 1)) add('medalha_bronze');
+  if (medalhas.some((m) => m >= 2)) add('medalha_prata');
+  if (medalhas.some((m) => m >= 3)) add('medalha_ouro');
+  const dominadas = medalhas.filter((m) => m >= 2).length;
+  if (dominadas >= 3) add('dominadas_3');
+  if (dominadas >= 5) add('dominadas_5');
   if (missaoConcluida && totalSessao >= 3 && acertosSessao === totalSessao) add('pratica_perfeita');
   if ((progresso.sequencia_acertos || 0) >= 10) add('sequencia_10');
   return novas;

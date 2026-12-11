@@ -11,6 +11,7 @@ const ctx = await browser.newContext({ ...devices['Galaxy S5'], serviceWorkers: 
 const page = await ctx.newPage();
 const erros = [];
 page.on('pageerror', (e) => erros.push(e.message));
+await page.clock.setFixedTime(new Date('2027-02-15T10:00:00-03:00')); // dentro do calendário de exemplo
 const cdp = await ctx.newCDPSession(page);
 await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
 
@@ -32,7 +33,8 @@ const lerSessao = () => page.evaluate(() => new Promise((res) => { const q = ind
   q.onsuccess = () => { const g = q.result.transaction('config').objectStore('config').get('sessao_atual');
     g.onsuccess = () => res(g.result && g.result.value); }; }));
 for (let i = 0; i < 2; i++) {
-  await page.locator('.alternativa').first().click();
+  if (await page.locator('#digitado').count()) { await page.fill('#digitado', '1'); await page.click('#conferir'); }
+  else await page.locator('.alternativa').first().click();
   await page.locator('#proxima').click(); await page.waitForTimeout(400);
 }
 const antes = await lerSessao();
@@ -40,10 +42,12 @@ ok(antes && antes.itens && antes.itens.length >= 2, `sessao salva a cada respost
 await page.reload(); await page.waitForTimeout(1500); // equivale a fechar e reabrir o navegador, ainda offline
 const depois = await lerSessao();
 ok(depois && depois.itens.length === antes.itens.length, 'sessao continua salva apos recarregar offline');
-ok((await page.locator('.alternativa').count()) === 4 || (await page.locator('[data-acao=missao]').count()) === 1,
+ok((await page.locator('[data-formato]').count()) === 1 || (await page.locator('[data-acao=continuar]').count()) === 1,
   'app volta a uma tela utilizavel (questao ou botao de retomar)');
-await page.goto(URL + 'index.html#/trilha'); await page.waitForTimeout(800);
-ok((await page.locator('body').innerText()).includes('Bloco') || (await page.locator('body').innerText()).length > 50, 'trilha abre offline');
+await page.goto(URL + 'index.html#/mapa'); await page.waitForTimeout(800);
+ok((await page.locator('a[data-habilidade]').count()) === 11, 'mapa do ano abre offline, com o calendário guardado');
+await page.goto(URL + 'index.html#/licao/b01'); await page.waitForTimeout(800);
+ok((await page.locator('.tela-licao').count()) === 1, 'lição abre offline');
 await page.goto(URL + 'index.html#/perfil'); await page.waitForTimeout(800);
 ok((await page.locator('body').innerText()).length > 50, 'perfil abre offline');
 

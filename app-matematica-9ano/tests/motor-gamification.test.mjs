@@ -63,9 +63,15 @@ test('badge já conquistada não repete', () => {
   assert.deepEqual(novas, []);
 });
 
-test('badges de blocos exigem os dois blocos do par', () => {
-  assert.deepEqual(avaliarBadges({ progresso: { blocos_concluidos: [1] } }, []), []);
-  assert.deepEqual(avaliarBadges({ progresso: { blocos_concluidos: [1, 2] } }, []), ['blocos_1_2']);
+test('badges de medalhas e de habilidades dominadas', () => {
+  const dom = (...medalhas) => medalhas.map((medalha, i) => ({ habilidade: `h${i}`, medalha }));
+  assert.deepEqual(avaliarBadges({ progresso: {}, dominio: dom(null) }, []), []);
+  assert.deepEqual(avaliarBadges({ progresso: {}, dominio: dom('bronze') }, []), ['medalha_bronze']);
+  assert.deepEqual(avaliarBadges({ progresso: {}, dominio: dom('prata') }, []).sort(), ['medalha_bronze', 'medalha_prata']);
+  assert.ok(avaliarBadges({ progresso: {}, dominio: dom('ouro') }, []).includes('medalha_ouro'));
+  assert.ok(!avaliarBadges({ progresso: {}, dominio: dom('prata', 'prata', 'bronze') }, []).includes('dominadas_3'));
+  assert.ok(avaliarBadges({ progresso: {}, dominio: dom('prata', 'ouro', 'prata') }, []).includes('dominadas_3'));
+  assert.ok(avaliarBadges({ progresso: {}, dominio: dom('prata', 'prata', 'prata', 'prata', 'ouro') }, []).includes('dominadas_5'));
 });
 
 test('prática perfeita: 100% com pelo menos 3 questões', () => {

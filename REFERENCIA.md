@@ -6,24 +6,30 @@ O estado atual e os próximos passos ficam em `HANDOFF.md`.
 ## Mapa do PWA do aluno
 
 ```
-js/app.js            boot: storage.persist, SW, seed, rotinaDiaria, router
-js/router.js         rotas por hash: #/onboarding #/home #/trilha #/licao/:id #/pratica #/resultado #/perfil[/exportar]
+js/app.js            boot: storage.persist, SW, seed, seed-2027 (conteúdo, calendário, migração), rotinaDiaria, router
+js/router.js         rotas por hash: #/onboarding #/home #/mapa #/habilidade/:cod #/licao/:id #/ficha/:cod #/pratica #/resultado #/perfil[/exportar]
 js/util/datas.js     hoje(), somarDias, diferencaDias, semanaIso, isoLocal (com offset -03:00)
 js/util/ids.js       novoId(), embaralhar()
-js/db/schema.js      stores Dexie + progressoInicial() + CONFIG_PADRAO
-js/db/seed.js        carrega js/data/*.json só quando content_version muda (não apaga progresso)
-js/db/seed-2027.js   carrega js/data/2027/ (cópia do conteudo-2027) e marca a habilidade nas respostas antigas
-js/motor/migracao-2027.js  mapa questão/bloco -> habilidade e marcação das respostas e sessões (puras)
-js/db/progress-repo.js  todo acesso ao banco (gravarResposta e gravarConclusao são transações)
+js/db/schema.js      stores Dexie (versão 3: revisao_hab) + progressoInicial() + CONFIG_PADRAO
+js/db/seed.js        conteúdo de 2026 (blocos) e meta da turma; só para a migração e o código da turma
+js/db/seed-2027.js   carrega js/data/2027/ e js/data/calendario.json; marca habilidade nas respostas antigas; migra domínio e fila de 2026 (uma vez)
+js/db/progress-repo.js  perfil, progresso, config, sessão atual, respostas, sessões, badges, eventos, export_log
+js/db/hab-repo.js       conteúdo 2027, domínio, revisão, liberação (calendário e códigos), carregarEstado, gravações em transação, restaurar
+js/motor/dominio.js       domínio por habilidade e medalhas (puras, parte 3b)
+js/motor/revisao.js       revisão espaçada 1-3-7-21 (puras, parte 3c)
+js/motor/liberacao.js     calendário, código curto L-XXXX, habilidade atual (puras, parte 3d)
+js/motor/missao.js        missão de 8, treino, desafio, diagnóstica (puras, parte 3d/3h)
+js/motor/avaliar.js       correção nos 3 formatos (pura, parte 3e)
+js/motor/sessao.js        iniciarMissao/Treino/Desafio/Diagnostica, responder (usa os repos)
+js/motor/sessao-fim.js    concluirSessao, rotinaDiaria, ultimoResultado
 js/motor/streak.js        freeze semanal e streak (funções puras)
 js/motor/gamification.js  XP, moedas, níveis, 12 badges (puras)
-js/motor/adaptive.js      domínio, fila de revisão, modo adaptativo, avanço de bloco (puras)
-js/motor/session-builder.js  planejarSessao, nivelAlvo, escolherProxima, escolherDesafio (puras)
-js/motor/session-runner.js   orquestra: iniciarMissao, responder, concluirSessao, rotinaDiaria (usa o repo)
-js/motor/cadastro.js      validação de turma/nome/RA e criação do perfil
-js/motor/resumos.js       view-models para home, trilha e perfil
-js/export/snapshot.js     JSON schema 1.0, download, navigator.share, copiar
-js/ui/*.js                telas (comum.js = esc, toast, modal)
+js/motor/migracao-2027.js mapa questão/bloco -> habilidade (puras)
+js/motor/cadastro.js      validação de nome e criação do perfil
+js/motor/resumos.js       view-models para início, mapa, habilidade e perfil
+js/export/snapshot.js     exportação 2.0 (montador-2.js), download, navigator.share, copiar
+js/export/restaurar-2.js  lê o arquivo 2.0 e devolve os registros (troca de celular)
+js/ui/*.js                telas (comum.js = esc, toast, modal, medalha; questao-ui.js = os 3 formatos e o teclado)
 js/figuras/*.js           motor de figuras e explicações (25 moldes; entrada: figuras.js; guia: ferramentas/figuras/LEIA.md)
 sw.js                     cache offline; lista ARQUIVOS precisa conter todo arquivo novo
 ```
@@ -54,6 +60,20 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 - **Parte 1e da Fase 1** (09/12/2026, proposta para o professor revisar): `b06_q01` e `b06_q05` ganham figura `fracao_barra` (8 partes, 3 pintadas; 7 partes, 2 pintadas) e o enunciado passa a citar "pintados na figura". Ajustes só do formato 2027 ficam em `AJUSTES` de `conteudo/migracao.mjs`, reaplicados a cada migração (editar `conteudo-2027/` à mão nas questões `bNN_qNN` seria apagado na próxima migração). `content_version` 2027 foi para 2027.0.3.
 - **Parte 2d da Fase 2** (10/12/2026): montador do 2.0 em `app-matematica-9ano/js/export/montador-2.js` (funções puras `montarSnapshot2` e `resumirRespostas`; o app ainda exporta no 1.0 até a Fase 3). Alunos fictícios no 2.0: `gerar-snapshots.mjs --schema 2.0` (saída `ferramentas/saida/snapshots-2.0`; o 1.0 segue igual, os testes do painel dependem dele), `simulador-2027.mjs` (uma habilidade nova por semana, na ordem dos blocos antigos; 3 questões da atual e 2 de revisão; domínio pela mesma função do conversor do painel; fila de revisão = erros ainda não corrigidos; bimestre de 70 dias até o calendário 2027) e `distratores.mjs` (cada questão tem pesos fixos para os 3 distratores, iguais para todos os alunos, às vezes com um que nunca sai; na numérica, erros previstos e 20% de chute).
 - **Plano da Fase 3 validado** (10/12/2026, `materiais/plano-fase3.md`, as 6 recomendações aceitas). **Parte 3a:** o conteúdo 2027 entra no app em `js/data/2027/` (dentro de `js/data/` para o service worker tratar como conteúdo, rede primeiro), gerado por `ferramentas/publicar-conteudo.mjs` (um arquivo por bimestre, um item por linha); `conteudo-2027/` segue como única fonte e o `conferir-versoes.mjs` acusa cópia velha. O banco do celular ganha a versão 2 **somando** tabelas (`habilidades`, `questoes_hab`, `licoes_hab`, `dominio_habilidade`, `revisao`; índice `habilidade` em `respostas`) sem tirar as dos blocos, para as telas de hoje seguirem funcionando até a parte 3g. A cada abertura, respostas e sessões sem habilidade ganham a habilidade pelo encaixe (mesma regra do conversor do painel); `bloco_id` não é apagado. Falha na carga do 2027 não trava o app.
+
+- **Fase 3 concluída** (11/12/2026, partes 3b a 3i; versão 1.4.0). Decisões de implementação:
+  - **Situação** só muda depois de 5 respostas na habilidade (antes vale a diagnóstica, ou prática). **Bronze** exige as 10 últimas respondidas com 60%; **prata** = dominada (80% nas últimas 10 e 20 respondidas, ponderadas); **ouro** = acerto na revisão de 21 dias de uma habilidade dominada com 80% mantido. Medalha nunca se perde; a situação pode voltar de "dominada" para prática.
+  - **V/F vale 0,5** no total e no acerto; cada item de `ultimas` guarda também `peso` (0,5 ou 1).
+  - **Revisão espaçada** (`revisao_hab`, chave `item`): erro em qualquer sessão (menos a diagnóstica) cria item de questão na etapa 1 (amanhã); só a resposta **dada na revisão** avança 1 → 3 → 7 → 21 e encerra; erro na revisão volta para a etapa 1. Habilidade dominada entra como item de habilidade na etapa 1. Questão com erro pendente não volta como prática comum.
+  - **Missão pré-montada** (diferente de 2026): as 8 questões são escolhidas ao começar e guardadas em `sessao_atual.plano`; revisões nas posições 2, 5 e 7 (as mais atrasadas primeiro); o resto da habilidade atual na curva fácil-média-média-difícil-média-difícil-média-fácil (reforço: só fácil e média; diagnóstica 2 de 2: um nível acima até 5 respostas). Preferência: até 1 nível do alvo, depois nunca vista, depois errada, depois a mais antiga. Habilidade com poucas questões é completada pela seguinte; dominadas só entram se todas estiverem dominadas.
+  - **Habilidade atual** = a primeira aberta, com questões, ainda não dominada (ordem do ano). **Treino livre** (8 da habilidade escolhida) e **desafio** valem XP, não valem streak. Mini-simulado fica na Fase 4.
+  - **Liberação:** `js/data/calendario.json` (`{ versao, habilidades: [{ codigo, desde }] }`, rede primeiro como o conteúdo; exemplo escrito à mão com o 1º bimestre aberto desde 01/12/2026, até a Fase 5). **Código curto** `L-` + 4 símbolos do alfabeto sem 0, 1, I e O: os 2 primeiros guardam quantas habilidades, na ordem do ano, estão abertas (0 a 1023); os 2 últimos conferem a digitação. O painel (Fase 5) deve usar `codigoLiberacao()` de `js/motor/liberacao.js`.
+  - **Diagnóstica:** só com questões `uso: "diagnostica"` (ainda não existem no conteúdo; o cartão só aparece quando houver); 2 por habilidade aberta do bimestre; sem correção na hora; sem XP nas respostas, +30 XP e +15 moedas ao concluir; não entra no domínio nem na revisão; uma por bimestre (`config.diagnostica_feita`).
+  - **Lição em telas:** exemplos mostram os passos um a um; o **exercício guiado** é uma questão fácil (múltipla escolha ou V/F) da habilidade, inserida depois do primeiro exemplo, sem gravar resposta. **Ficha-resumo** (`#/ficha/:cod`) junta os textos e as respostas dos exemplos de todas as lições da habilidade.
+  - **XP novos:** dominar habilidade +100 XP e +50 moedas. Badges de blocos trocados por medalha de bronze, prata e ouro e por 3 e 5 habilidades dominadas (continuam 12).
+  - **Troca de celular:** a tela de cadastro tem "Restaurar meu progresso" (arquivo ou texto colado); só aceita 2.0; apaga o progresso do aparelho e grava o do arquivo (a sessão em andamento não vai no arquivo).
+  - **Celular com dados de 2026:** no boot, uma única vez, o domínio por habilidade é refeito com as respostas antigas e a fila antiga vira itens de revisão.
+  - **Saíram do app** `adaptive.js`, `session-builder.js`, `session-runner.js` e a tela da trilha; `ferramentas/simulador.mjs` (alunos fictícios 1.0) guardou uma cópia local das regras de bloco que usava.
 
 ## Formato do conteúdo (o que `seed.js` espera)
 

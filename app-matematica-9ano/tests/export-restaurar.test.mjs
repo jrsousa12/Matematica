@@ -1,0 +1,89 @@
+// Exportação 2.0 de verdade e troca de celular: o arquivo do app passa no validador do painel e, restaurado
+// num celular vazio, devolve o aluno ao ponto em que estava. Banco falso em memória e conteúdo 2027 real.
+import test, { mock } from 'node:test';
+import assert from 'node:assert/strict';
+import { instalarBancoFalso, carregarConteudo2027 } from './auxiliar-banco-falso.mjs';
+import { validarSnapshot } from '../../painel-professor-9ano/js/import/validator.js';
+
+process.env.TZ = 'America/Sao_Paulo';
+instalarBancoFalso();
+const { db } = await import('../js/db/schema.js');
+const repo = await import('../js/db/progress-repo.js');
+const hab = await import('../js/db/hab-repo.js');
+const sessao = await import('../js/motor/sessao.js');
+const fim = await import('../js/motor/sessao-fim.js');
+const snap = await import('../js/export/snapshot.js');
+const { lerExportacao, paraBanco } = await import('../js/export/restaurar-2.js');
+
+const em = (iso) => new Date(`${iso}T10:00:00-03:00`).getTime();
+test.beforeEach(() => mock.timers.enable({ apis: ['Date'], now: em('2027-02-15') }));
+test.afterEach(() => mock.timers.reset());
+
+const resposta = (q, certa) => (q.tipo === 'verdadeiro_falso' ? (q.correta === certa ? 'V' : 'F')
+  : q.tipo === 'numerica' ? (certa ? q.resposta : '99999') : (certa ? q.correta : 'ABCD'.replace(q.correta, '')[0]));
+
+async function alunoComHistorico() {
+  for (const t of Object.values(db.tabelas)) await t.clear();
+  await carregarConteudo2027(db);
+  await db.meta.put({ key: 'app_version', value: '1.4.0' });
+  await repo.salvarPerfil({ nome: 'Maria da Silva', ra: 'K7Q2M9', turma_codigo: '9A-2027', criado_em: '2027-02-01T08:00:00-03:00' });
+  await repo.salvarProgresso(await repo.obterProgresso());
+  let s = await sessao.iniciarMissao();
+  for (let i = 0; s.corrente; i++) s = (await sessao.responder(s, resposta(await sessao.questaoCorrente(s), i !== 2))).sessao;
+  await fim.concluirSessao(s);
+}
+
+test('o arquivo exportado pelo app é um 2.0 válido para o painel', async () => {
+  await alunoComHistorico();
+  const s = await snap.gerarSnapshot();
+  assert.equal(s.schema_version, '2.0');
+  assert.equal(s.respostas.length, 8);
+  assert.ok(s.respostas.every((r) => r.habilidade && r.tipo && r.origem && r.resposta != null));
+  assert.equal(s.sessoes[0].tipo, 'missao');
+  assert.equal(s.progresso.habilidade_atual, '9N1.5');
+  assert.equal(s.revisao.length, 1);
+  assert.equal(s.liberacao.origem, 'calendario');
+  assert.ok(s.liberacao.habilidades.length >= 8);
+  const v = validarSnapshot(snap.serializar(s), { turma_codigo: '9A-2027', agora: new Date('2027-02-16T12:00:00-03:00') });
+  assert.equal(v.ok, true, (v.erros || []).join(' | '));
+  assert.match(snap.nomeArquivo(s), /^9A-2027_K7Q2M9_2027-02-15\.json$/);
+});
+
+test('troca de celular: restaurar o arquivo devolve progresso, domínio e revisão', async () => {
+  await alunoComHistorico();
+  const antes = await snap.gerarSnapshot();
+  const texto = snap.serializar(antes);
+  for (const t of Object.values(db.tabelas)) await t.clear(); // celular novo, vazio
+  await carregarConteudo2027(db);
+  const lido = lerExportacao(texto);
+  assert.equal(lido.ok, true);
+  await hab.restaurarProgresso(paraBanco(lido.snapshot, await hab.listarHabilidades()));
+  const depois = await snap.gerarSnapshot();
+  for (const campo of ['perfil', 'sessoes', 'respostas', 'dominio_habilidade', 'revisao', 'badges']) {
+    assert.deepEqual(depois[campo], antes[campo], campo);
+  }
+  assert.equal(depois.progresso.xp_total, antes.progresso.xp_total);
+  assert.equal(depois.progresso.streak_atual, 1);
+  assert.equal(await repo.obterSessaoAtual(), null);
+  mock.timers.setTime(em('2027-02-16')); // e segue de onde parou: a revisão do erro volta no dia seguinte
+  const m = await sessao.iniciarMissao();
+  assert.equal(m.plano.filter((i) => i.origem === 'revisao').length, 1);
+});
+
+test('restaurar mantém a diagnóstica já feita', async () => {
+  await alunoComHistorico();
+  await repo.definirConfig('diagnostica_feita', { 1: '2027-02-15' });
+  await db.sessoes.put({ id: 'sd', data: '2027-02-15T09:00:00-03:00', tipo: 'diagnostica', habilidades: ['9N1.5'], questoes_ids: [], xp_ganho: 30, acertos: 1, total: 2 });
+  const texto = snap.serializar(await snap.gerarSnapshot());
+  const lido = lerExportacao(texto);
+  const reg = paraBanco(lido.snapshot, await hab.listarHabilidades());
+  assert.deepEqual(reg.config.diagnostica_feita, { 1: '2027-02-15' });
+});
+
+test('mensagens claras para arquivo ruim', () => {
+  assert.match(lerExportacao('{nao é json').erro, /não é válido/);
+  assert.match(lerExportacao('{"a":1}').erro, /não é um arquivo de progresso/);
+  assert.match(lerExportacao('{"schema_version":"1.0"}').erro, /versão antiga do app \(1\.0\)/);
+  assert.match(lerExportacao('{"schema_version":"2.0","perfil":{}}').erro, /incompleto/);
+  assert.equal(lerExportacao('').ok, false);
+});

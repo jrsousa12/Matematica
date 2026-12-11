@@ -1,0 +1,98 @@
+// Fim das sessões e rotina diária (Fase 3): streak, bônus, diagnóstica, medalhas e conquistas.
+
+import * as repo from '../db/progress-repo.js';
+import * as hab from '../db/hab-repo.js';
+import { hoje, isoLocal } from '../util/datas.js';
+import { avaliarDiasPerdidos, registrarMissao } from './streak.js';
+import { definirInicio } from './dominio.js';
+import { resultadoDiagnostica } from './missao.js';
+import { habilidadeAtual } from './liberacao.js';
+import * as gami from './gamification.js';
+
+async function badgesNovas(contexto) {
+  const ja = (await repo.listarBadges()).filter((b) => b.conquistada).map((b) => b.id);
+  return gami.avaliarBadges(contexto, ja);
+}
+
+// Executada ao abrir o app: consome o freeze de dias perdidos e confere a habilidade atual.
+export async function rotinaDiaria() {
+  const dia = hoje();
+  const estado = await hab.carregarEstado();
+  const freezeAtivo = await repo.obterConfig('freeze_automatico');
+  const av = avaliarDiasPerdidos(estado.progresso, dia, freezeAtivo);
+  if (av.freezesConsumidos) await repo.registrarEvento('freeze_consumido', { dias: av.freezesConsumidos });
+  if (av.quebrou) await repo.registrarEvento('streak_quebrado', { data: dia });
+  const comQuestao = new Set(estado.questoes.filter((q) => q.uso !== 'diagnostica').map((q) => q.habilidade));
+  const atual = habilidadeAtual({ liberadas: estado.liberadas, dominio: estado.dominio, comQuestao });
+  const progresso = { ...av.progresso, habilidade_atual: atual };
+  const novas = await badgesNovas({ progresso, dominio: estado.dominio });
+  await repo.salvarProgresso(progresso);
+  await repo.salvarBadges(gami.registrosBadges(novas, isoLocal()));
+  return { freezes: av.freezesConsumidos, quebrou: av.quebrou, badges: novas };
+}
+
+// Conclui a sessão: missão (streak e bônus), diagnóstica (ponto de partida), conquistas e registro.
+export async function concluirSessao(sessao) {
+  const dia = hoje();
+  const quando = isoLocal();
+  const estado = await hab.carregarEstado();
+  const nivelAntes = estado.progresso.nivel;
+  let progresso = estado.progresso;
+  const acertos = sessao.itens.filter((i) => i.correta).length;
+  const total = sessao.itens.length;
+  const missao = sessao.tipo === 'missao' && total > 0;
+  const diag = sessao.tipo === 'diagnostica';
+  let xpExtra = 0;
+  let moedasExtra = 0;
+  let primeiraDoDia = false;
+  let dominios = estado.dominio;
+  const config = {};
+  let diagnostica = null;
+
+  if (missao) {
+    const r = registrarMissao(progresso, dia, await repo.obterConfig('freeze_automatico'));
+    progresso = r.progresso;
+    primeiraDoDia = r.primeiraDoDia;
+    xpExtra += gami.XP.missao + (primeiraDoDia ? gami.bonusStreak(progresso.streak_atual) : 0);
+    moedasExtra += gami.MOEDAS.missao;
+  }
+  if (diag && total > 0) {
+    diagnostica = resultadoDiagnostica(sessao.itens).map((x) => {
+      const reg = definirInicio(dominios.find((d) => d.habilidade === x.habilidade), x.habilidade, x.acertos, x.total);
+      return { ...x, dominio: reg };
+    });
+    const feitas = { ...(await repo.obterConfig('diagnostica_feita')), [sessao.bimestre]: dia };
+    config.diagnostica_feita = feitas;
+    dominios = [...dominios.filter((d) => !diagnostica.some((x) => x.habilidade === d.habilidade)), ...diagnostica.map((x) => x.dominio)];
+    xpExtra += gami.XP.diagnostica;
+    moedasExtra += gami.MOEDAS.diagnostica;
+  }
+  progresso = gami.aplicarGanhos(progresso, xpExtra, moedasExtra);
+
+  const novas = await badgesNovas({ progresso, missaoConcluida: missao, acertosSessao: acertos, totalSessao: total, dominio: dominios });
+  const meta = await hab.obterMetaConteudo();
+  const xpTotal = sessao.xp_ganho + xpExtra;
+  const registro = {
+    id: sessao.id, data: quando, tipo: sessao.tipo, content_version: meta.content_version,
+    habilidades: [...new Set(sessao.itens.map((i) => i.habilidade))],
+    questoes_ids: sessao.itens.map((i) => i.questao_id), xp_ganho: xpTotal, acertos, total
+  };
+  await hab.gravarConclusaoHab({
+    sessao: registro, progresso, badges: gami.registrosBadges(novas, quando),
+    dominios: diagnostica ? diagnostica.map((x) => x.dominio) : [], config
+  });
+  await repo.registrarEvento('sessao_concluida', { id: sessao.id, tipo: sessao.tipo, acertos, total });
+
+  const resumo = {
+    tipo: sessao.tipo, acertos, total, xp: xpTotal, moedas: sessao.moedas_ganhas + moedasExtra,
+    streak: progresso.streak_atual, primeiraDoDia, badges: novas, subiuNivel: progresso.nivel > nivelAntes,
+    nivel: progresso.nivel, dominadas: sessao.dominadas, medalhas: sessao.medalhas,
+    itens: sessao.itens.map((i) => ({ habilidade: i.habilidade, origem: i.origem, correta: i.correta })),
+    diagnostica: diagnostica ? diagnostica.map(({ habilidade, acertos: a, total: t, dominio }) =>
+      ({ habilidade, acertos: a, total: t, inicio: dominio.inicio })) : null
+  };
+  await repo.definirConfig('ultimo_resultado', resumo);
+  return resumo;
+}
+
+export const ultimoResultado = () => repo.obterConfig('ultimo_resultado');
