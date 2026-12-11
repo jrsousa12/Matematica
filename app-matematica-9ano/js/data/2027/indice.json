@@ -1,5 +1,5 @@
 {
-"content_version": "2027.0.3",
+"content_version": "2027.0.4",
 "origem": "gerado por ferramentas/publicar-conteudo.mjs a partir de conteudo-2027/ (não editar à mão)",
 "bimestres": [
 {"numero":1,"arquivo":"bimestre-1.json","questoes":394,"licoes":10},

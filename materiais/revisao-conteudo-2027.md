@@ -1,6 +1,6 @@
 # Revisão do conteúdo 2027, por habilidade (professor-autor)
 
-Versão do conteúdo: 2027.0.3. Gerada por `node ferramentas/exportar-revisao-2027.mjs`; não editar à mão.
+Versão do conteúdo: 2027.0.4. Gerada por `node ferramentas/exportar-revisao-2027.mjs`; não editar à mão.
 Marque `[x]` quando revisar e anote correções na linha "Obs.". Só aparecem as habilidades que já têm questões ou lição.
 
 ## 1º bimestre
@@ -828,7 +828,7 @@ Obs.: ____________________
     - Erro: Escreva (1/2) como (2/4) para ter o mesmo denominador. Depois, −3 + 2 = −1, então o resultado é −(1/4).
     - Obs.: ____________________
 
-- [ ] **9N1.5_q051** (múltipla escolha, fácil, fonte: publica) Qual é o resultado de 485 + 267?
+- [ ] **9N1.5_q051** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado de 485 + 267?
     - A) 742 (por que está errada: Faltou o 'vai um' da soma 5 + 7 = 12 para as dezenas.)
     - B) 752  **(correta)**
     - C) 642 (por que está errada: Faltou somar as centenas de reserva vindas das dezenas e unidades.)
@@ -837,7 +837,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 752. Some 5 + 7 = 12 (fica 2 e vai 1), 1 + 8 + 6 = 15 (fica 5 e vai 1) e 1 + 4 + 2 = 7.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q052** (múltipla escolha, fácil, contextualizada, fonte: publica) Na feira, um feirante vendeu 46 maçãs pela manhã e 38 à tarde. Quantas maçãs ele vendeu ao todo?
+- [ ] **9N1.5_q052** (múltipla escolha, fácil, contextualizada, fonte: autoral) Na feira, um feirante vendeu 46 maçãs pela manhã e 38 à tarde. Quantas maçãs ele vendeu ao todo?
     - A) 84  **(correta)**
     - B) 74 (por que está errada: Faltou levar 1 dezena da soma 6 + 8 = 14.)
     - C) 714 (por que está errada: O 14 foi escrito inteiro sem levar 1 para a casa das dezenas.)
@@ -846,7 +846,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 84. Junte as duas quantidades somando 46 + 38 = 84.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q053** (múltipla escolha, fácil, fonte: publica) Qual é o resultado de (−11) + 6?
+- [ ] **9N1.5_q053** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado de (−11) + 6?
     - A) −17 (por que está errada: Os números foram somados como se ambos fossem negativos (−11 − 6).)
     - B) 17 (por que está errada: Os valores absolutos foram somados e o sinal ficou positivo.)
     - C) −5  **(correta)**
@@ -855,7 +855,7 @@ Obs.: ____________________
     - Erro: A resposta certa é −5. Em sinais diferentes, subtraia os módulos (11 − 6 = 5) e use o sinal do número de maior módulo (−11).
     - Obs.: ____________________
 
-- [ ] **9N1.5_q054** (múltipla escolha, fácil, fonte: publica) Qual é o resultado de 5,4 − 2,1?
+- [ ] **9N1.5_q054** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado de 5,4 − 2,1?
     - A) 7,5 (por que está errada: Foi feita a soma 5,4 + 2,1 em vez da subtração.)
     - B) 3,5 (por que está errada: A parte decimal foi somada (4 + 1) enquanto a inteira foi subtraída.)
     - C) 3,1 (por que está errada: Foi subtraída apenas a parte inteira e repetido o décimo 1.)
@@ -864,7 +864,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 3,3. Subtraia décimos de décimos (4 − 1 = 3) e inteiros de inteiros (5 − 2 = 3).
     - Obs.: ____________________
 
-- [ ] **9N1.5_q055** (numérica, fácil, fonte: publica) Calcule o resultado de 29 × 4. Escreva a resposta na forma decimal.
+- [ ] **9N1.5_q055** (numérica, fácil, fonte: autoral) Calcule o resultado de 29 × 4. Escreva a resposta na forma decimal.
     - Resposta: **116** (forma pedida: decimal)
     - Erro previsto 86: Esqueceu de somar as 3 dezenas do 9 × 4 = 36.
     - Erro previsto 836: Escreveu o 36 inteiro ao lado de 2 × 4 = 8.
@@ -872,7 +872,7 @@ Obs.: ____________________
     - Erro: Multiplique 29 por 4: 4 × 9 = 36 (fica 6 e vai 3) e 4 × 2 = 8, mais 3 dá 11, totalizando 116.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q056** (numérica, fácil, contextualizada, fonte: publica) Em uma banca, 72 laranjas foram divididas igualmente em 8 sacolas. Quantas laranjas ficaram em cada sacola? Escreva a resposta na forma decimal.
+- [ ] **9N1.5_q056** (numérica, fácil, contextualizada, fonte: autoral) Em uma banca, 72 laranjas foram divididas igualmente em 8 sacolas. Quantas laranjas ficaram em cada sacola? Escreva a resposta na forma decimal.
     - Resposta: **9** (forma pedida: decimal)
     - Erro previsto 8: Calculou 64 ÷ 8 em vez de 72 ÷ 8.
     - Erro previsto 64: Subtraiu 72 − 8 em vez de dividir.
@@ -880,7 +880,7 @@ Obs.: ____________________
     - Erro: Faça a divisão 72 ÷ 8 = 9, pois 8 × 9 = 72.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q057** (múltipla escolha, média, fonte: publica) Qual é o resultado de (5/6) − (1/3)?
+- [ ] **9N1.5_q057** (múltipla escolha, média, fonte: autoral) Qual é o resultado de (5/6) − (1/3)?
     - A) (4/3) (por que está errada: Numeradores e denominadores foram subtraídos diretamente (5 − 1 e 6 − 3).)
     - B) (1/2)  **(correta)**
     - C) (4/6) (por que está errada: O numerador foi subtraído, mas (1/3) não foi convertido para (2/6).)
@@ -889,7 +889,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/2). Iguale os denominadores escrevendo (1/3) = (2/6) e faça (5/6) − (2/6) = (3/6), que simplifica para (1/2).
     - Obs.: ____________________
 
-- [ ] **9N1.5_q058** (múltipla escolha, média, fonte: publica) Qual é o valor de (−6) × (−4) ÷ (−3)?
+- [ ] **9N1.5_q058** (múltipla escolha, média, fonte: autoral) Qual é o valor de (−6) × (−4) ÷ (−3)?
     - A) 8 (por que está errada: O sinal negativo final foi esquecido na divisão 24 ÷ (−3).)
     - B) −24 (por que está errada: Foi feita apenas a primeira multiplicação (−6) × (−4) = 24 com sinal trocado.)
     - C) −8  **(correta)**
@@ -898,7 +898,7 @@ Obs.: ____________________
     - Erro: A resposta certa é −8. Resolva na ordem: (−6) × (−4) = +24 e, em seguida, (+24) ÷ (−3) = −8.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q059** (múltipla escolha, média, contextualizada, fonte: publica) Um pacote de arroz custa R$ 18,40 e um pacote de feijão custa R$ 7,85. Quanto custam os dois juntos?
+- [ ] **9N1.5_q059** (múltipla escolha, média, contextualizada, fonte: autoral) Um pacote de arroz custa R$ 18,40 e um pacote de feijão custa R$ 7,85. Quanto custam os dois juntos?
     - A) R$ 26,25  **(correta)**
     - B) R$ 25,25 (por que está errada: Faltou somar 1 real vindo dos centavos (0,40 + 0,85 = 1,25).)
     - C) R$ 26,15 (por que está errada: Houve erro na soma dos centavos 40 + 85.)
@@ -907,7 +907,7 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 26,25. Alinhe as vírgulas e some: 18,40 + 7,85 = 26,25.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q060** (múltipla escolha, média, fonte: publica) Qual é o resultado da multiplicação (−(3/5)) × (10/9)?
+- [ ] **9N1.5_q060** (múltipla escolha, média, fonte: autoral) Qual é o resultado da multiplicação (−(3/5)) × (10/9)?
     - A) (2/3) (por que está errada: O sinal negativo foi esquecido ao multiplicar negativo por positivo.)
     - B) −(30/14) (por que está errada: Os denominadores foram somados (5 + 9) em vez de multiplicados.)
     - C) −(3/2) (por que está errada: A fração resultante foi invertida na hora da simplificação.)
@@ -916,7 +916,7 @@ Obs.: ____________________
     - Erro: A resposta certa é −(2/3). Multiplique cima com cima (3 × 10 = 30) e baixo com baixo (5 × 9 = 45), mantendo o sinal negativo, e simplifique (30/45) por 15.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q061** (múltipla escolha, média, fonte: publica) Qual é o resultado de 9,6 ÷ 0,8?
+- [ ] **9N1.5_q061** (múltipla escolha, média, fonte: autoral) Qual é o resultado de 9,6 ÷ 0,8?
     - A) 1,2 (por que está errada: A vírgula foi mantida no quociente como se dividisse 9,6 por 8.)
     - B) 12  **(correta)**
     - C) 0,12 (por que está errada: A vírgula foi deslocada para a esquerda em vez de igualar as casas decimais.)
@@ -925,7 +925,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 12. Iguale as casas decimais multiplicando por 10: 9,6 ÷ 0,8 = 96 ÷ 8 = 12.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q062** (numérica, média, fonte: publica) Calcule o resultado de (3/8) + (1/4). Escreva a resposta como fração irredutível.
+- [ ] **9N1.5_q062** (numérica, média, fonte: autoral) Calcule o resultado de (3/8) + (1/4). Escreva a resposta como fração irredutível.
     - Resposta: **5/8** (forma pedida: fracao_irredutivel)
     - Erro previsto 4/12: Somou numeradores e denominadores entre si sem igualar os denominadores.
     - Erro previsto 1/3: Somou numeradores e denominadores (4/12) e simplificou.
@@ -933,7 +933,7 @@ Obs.: ____________________
     - Erro: Transforme (1/4) em (2/8) e some os numeradores: (3/8) + (2/8) = (5/8).
     - Obs.: ____________________
 
-- [ ] **9N1.5_q063** (numérica, média, contextualizada, fonte: publica) Uma fita de 4,5 metros será cortada em 3 pedaços de mesmo tamanho. Quantos metros terá cada pedaço? Escreva a resposta na forma decimal.
+- [ ] **9N1.5_q063** (numérica, média, contextualizada, fonte: autoral) Uma fita de 4,5 metros será cortada em 3 pedaços de mesmo tamanho. Quantos metros terá cada pedaço? Escreva a resposta na forma decimal.
     - Resposta: **1,5** (forma pedida: decimal)
     - Erro previsto 15: Esqueceu de colocar a vírgula ao dividir 4,5 por 3.
     - Erro previsto 1,35: Multiplicou 4,5 por 0,3 em vez de dividir por 3.
@@ -941,19 +941,19 @@ Obs.: ____________________
     - Erro: Divida 4,5 por 3: 4 ÷ 3 dá 1 (sobra 1,5), e 1,5 ÷ 3 dá 0,5, resultando em 1,5.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q064** (verdadeiro ou falso, média, fonte: publica) O produto de dois números reais negativos é sempre um número positivo.
+- [ ] **9N1.5_q064** (verdadeiro ou falso, média, fonte: autoral) O produto de dois números reais negativos é sempre um número positivo.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Na multiplicação de números com sinais iguais (negativo × negativo), o resultado é sempre positivo.
     - Erro: Na multiplicação de dois números negativos, os sinais iguais resultam em um produto positivo.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q065** (verdadeiro ou falso, média, fonte: publica) A divisão (2/3) ÷ (1/6) resulta em um número inteiro igual a 4.
+- [ ] **9N1.5_q065** (verdadeiro ou falso, média, fonte: autoral) A divisão (2/3) ÷ (1/6) resulta em um número inteiro igual a 4.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Mantendo (2/3) e multiplicando pelo inverso de (1/6), temos (2/3) × 6 = (12/3) = 4.
     - Erro: Para dividir frações, multiplicamos a primeira pelo inverso da segunda: (2/3) × (6/1) = (12/3) = 4.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q066** (múltipla escolha, difícil, fonte: publica) Qual é o valor da expressão (−(1/2)) + (3/4) × (−(2/3))?
+- [ ] **9N1.5_q066** (múltipla escolha, difícil, fonte: autoral) Qual é o valor da expressão (−(1/2)) + (3/4) × (−(2/3))?
     - A) −1  **(correta)**
     - B) −(1/6) (por que está errada: Foi feita a soma (−(1/2) + (3/4) = (1/4)) antes da multiplicação.)
     - C) 0 (por que está errada: O sinal negativo do produto foi trocado para positivo, anulando −1/2.)
@@ -962,7 +962,7 @@ Obs.: ____________________
     - Erro: A resposta certa é −1. Resolva a multiplicação primeiro: (3/4) × (−(2/3)) = −(6/12) = −(1/2). Depois, −(1/2) − (1/2) = −1.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q067** (múltipla escolha, difícil, contextualizada, fonte: publica) Um tanque tinha 20 litros de água. Foram retirados 4,5 litros de manhã e, à tarde, colocaram o dobro do que havia sido retirado. Com quantos litros o tanque ficou?
+- [ ] **9N1.5_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um tanque tinha 20 litros de água. Foram retirados 4,5 litros de manhã e, à tarde, colocaram o dobro do que havia sido retirado. Com quantos litros o tanque ficou?
     - A) 11 (por que está errada: Os 9 litros colocados à tarde foram subtraídos em vez de somados.)
     - B) 29 (por que está errada: Os 4,5 litros retirados de manhã não foram descontados do total inicial.)
     - C) 24,5  **(correta)**
@@ -971,7 +971,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 24,5. Calcule 20 − 4,5 + 2 × 4,5 = 15,5 + 9 = 24,5 litros.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q068** (múltipla escolha, difícil, fonte: publica) Qual é o resultado de (1,5 − (3/4)) ÷ 0,25?
+- [ ] **9N1.5_q068** (múltipla escolha, difícil, fonte: autoral) Qual é o resultado de (1,5 − (3/4)) ÷ 0,25?
     - A) 0,75 (por que está errada: Foi calculado apenas o valor dentro dos parênteses (1,5 − 0,75 = 0,75).)
     - B) 0,1875 (por que está errada: O resultado 0,75 foi multiplicado por 0,25 em vez de dividido.)
     - C) 6 (por que está errada: Dividiu-se 1,5 por 0,25 sem subtrair antes a fração 3/4.)
@@ -980,7 +980,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 3. Escreva (3/4) como 0,75, subtraia 1,5 − 0,75 = 0,75 e divida 0,75 ÷ 0,25 = 3.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q069** (numérica, difícil, fonte: publica) Calcule o valor de (−(2/5)) ÷ ((4/15)) + 0,5. Escreva a resposta na forma decimal.
+- [ ] **9N1.5_q069** (numérica, difícil, fonte: autoral) Calcule o valor de (−(2/5)) ÷ ((4/15)) + 0,5. Escreva a resposta na forma decimal.
     - Resposta: **-1** (forma pedida: decimal)
     - Erro previsto 2: Esqueceu o sinal negativo da fração −2/5 e fez 1,5 + 0,5.
     - Erro previsto -2: Calculou −1,5 − 0,5 em vez de somar +0,5.
@@ -988,7 +988,7 @@ Obs.: ____________________
     - Erro: Faça (−(2/5)) × (15/4) = −(30/20) = −1,5. Depois, −1,5 + 0,5 = −1.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q070** (verdadeiro ou falso, difícil, fonte: publica) Dividir um número real diferente de zero por 0,5 dá o mesmo resultado que dividir esse número por 2.
+- [ ] **9N1.5_q070** (verdadeiro ou falso, difícil, fonte: autoral) Dividir um número real diferente de zero por 0,5 dá o mesmo resultado que dividir esse número por 2.
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Dividir por 0,5 (que é metade) dobra o número, enquanto dividir por 2 reduz o número à metade.
     - Erro: É falso. Como 0,5 = 1/2, dividir por 0,5 equivale a multiplicar por 2, e não a dividir por 2.
@@ -1567,7 +1567,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,50 kg. Primeiro tire o peso da caixa vazia (6,45 − 0,45 = 6 kg) e depois divida 6 kg por 12 pacotes (0,5 kg).
     - Obs.: ____________________
 
-- [ ] **9N2.1_q051** (múltipla escolha, fácil, contextualizada, fonte: publica) Uma loja tinha 340 cadernos no estoque e recebeu mais 185 unidades. Com quantos cadernos a loja ficou?
+- [ ] **9N2.1_q051** (múltipla escolha, fácil, contextualizada, fonte: autoral) Uma loja tinha 340 cadernos no estoque e recebeu mais 185 unidades. Com quantos cadernos a loja ficou?
     - A) 425 (por que está errada: Faltou levar 1 centena da soma das dezenas (40 + 80 = 120).)
     - B) 525  **(correta)**
     - C) 4125 (por que está errada: O 12 das dezenas foi escrito inteiro sem levar 1 para as centenas.)
@@ -1576,7 +1576,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 525. Some 340 + 185 = 525 cadernos.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q052** (múltipla escolha, fácil, fonte: publica) Qual é o resultado da potência 4^3?
+- [ ] **9N2.1_q052** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado da potência 4^3?
     - A) 12 (por que está errada: Foi feita a multiplicação 4 × 3 em vez de multiplicar o 4 três vezes.)
     - B) 16 (por que está errada: Foi calculado 4^2 = 4 × 4, faltando multiplicar por 4 mais uma vez.)
     - C) 64  **(correta)**
@@ -1585,7 +1585,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 64. Multiplique a base 4 três vezes: 4 × 4 = 16 e 16 × 4 = 64.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q053** (múltipla escolha, fácil, contextualizada, fonte: publica) Um terreno quadrado tem área igual a 81 m^2. Quanto mede cada lado desse terreno?
+- [ ] **9N2.1_q053** (múltipla escolha, fácil, contextualizada, fonte: autoral) Um terreno quadrado tem área igual a 81 m^2. Quanto mede cada lado desse terreno?
     - A) 9 m  **(correta)**
     - B) 20,25 m (por que está errada: A área foi dividida por 4 (perímetro) em vez de extrair a raiz quadrada.)
     - C) 40,5 m (por que está errada: A área foi dividida por 2 em vez de procurar o número que multiplicado por ele mesmo dá 81.)
@@ -1594,7 +1594,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 9 m. A área do quadrado é lado × lado, e 9 × 9 = 81.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q054** (múltipla escolha, fácil, fonte: publica) Como se escreve o número 5.000 em notação científica?
+- [ ] **9N2.1_q054** (múltipla escolha, fácil, fonte: autoral) Como se escreve o número 5.000 em notação científica?
     - A) 50 × 10^2 (por que está errada: Na notação científica, o número antes da potência de 10 deve estar entre 1 e 10.)
     - B) 0,5 × 10^4 (por que está errada: O número 0,5 é menor que 1, não seguindo o padrão da notação científica.)
     - C) 5 × 10^2 (por que está errada: O valor 5 × 10^2 equivale a 500, faltando multiplicar por 10.)
@@ -1603,7 +1603,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 5 × 10^3. Desloque a vírgula 3 casas para a esquerda até obter 5, multiplicando por 10^3.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q055** (numérica, fácil, contextualizada, fonte: publica) Um caderno custa R$ 14,50 e um estojo custa R$ 9,80. Quanto custam os dois itens juntos? Escreva a resposta na forma decimal.
+- [ ] **9N2.1_q055** (numérica, fácil, contextualizada, fonte: autoral) Um caderno custa R$ 14,50 e um estojo custa R$ 9,80. Quanto custam os dois itens juntos? Escreva a resposta na forma decimal.
     - Resposta: **24,3** (forma pedida: decimal)
     - Erro previsto 23,3: Esqueceu de somar 1 real vindo dos centavos (50 + 80 = 130 centavos).
     - Erro previsto 4,7: Subtraiu os preços em vez de somar.
@@ -1611,7 +1611,7 @@ Obs.: ____________________
     - Erro: Some os dois valores alinhando as vírgulas: 14,50 + 9,80 = 24,30.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q056** (numérica, fácil, fonte: publica) Calcule o valor de 2^5 − 10. Escreva a resposta na forma decimal.
+- [ ] **9N2.1_q056** (numérica, fácil, fonte: autoral) Calcule o valor de 2^5 − 10. Escreva a resposta na forma decimal.
     - Resposta: **22** (forma pedida: decimal)
     - Erro previsto 0: Calculou 2 × 5 = 10 e subtraiu 10.
     - Erro previsto 15: Calculou 5^2 = 25 e subtraiu 10.
@@ -1619,7 +1619,7 @@ Obs.: ____________________
     - Erro: Calcule 2^5 = 2 × 2 × 2 × 2 × 2 = 32 e depois faça 32 − 10 = 22.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q057** (múltipla escolha, média, contextualizada, fonte: publica) A distância média entre duas cidades é de 4,2 × 10^4 metros. Qual é essa distância escrita por extenso em algarismos?
+- [ ] **9N2.1_q057** (múltipla escolha, média, contextualizada, fonte: autoral) A distância média entre duas cidades é de 4,2 × 10^4 metros. Qual é essa distância escrita por extenso em algarismos?
     - A) 4.200 m (por que está errada: A vírgula foi deslocada apenas 3 casas em vez de 4.)
     - B) 42.000 m  **(correta)**
     - C) 420.000 m (por que está errada: Foram colocados 4 zeros após o 42 sem descontar a casa decimal do 2.)
@@ -1628,7 +1628,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 42.000 m. Como 10^4 = 10.000, faça 4,2 × 10.000 = 42.000.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q058** (múltipla escolha, média, fonte: publica) Qual é o valor de (−(2/3))^3?
+- [ ] **9N2.1_q058** (múltipla escolha, média, fonte: autoral) Qual é o valor de (−(2/3))^3?
     - A) (8/27) (por que está errada: O sinal negativo foi trocado, mas base negativa com expoente ímpar continua negativa.)
     - B) −(6/9) (por que está errada: Numerador e denominador foram multiplicados por 3 em vez de elevados ao cubo.)
     - C) −(8/27)  **(correta)**
@@ -1637,7 +1637,7 @@ Obs.: ____________________
     - Erro: A resposta certa é −(8/27). Multiplique (−(2/3)) × (−(2/3)) × (−(2/3)) = −(8/27).
     - Obs.: ____________________
 
-- [ ] **9N2.1_q059** (múltipla escolha, média, fonte: publica) Qual é o resultado de √49 + √16 − 5?
+- [ ] **9N2.1_q059** (múltipla escolha, média, fonte: autoral) Qual é o resultado de √49 + √16 − 5?
     - A) 6  **(correta)**
     - B) 11 (por que está errada: Os resultados das raízes foram somados com 5 em vez de subtrair 5.)
     - C) 28 (por que está errada: Os números dentro das raízes foram somados antes de tirar a raiz.)
@@ -1646,7 +1646,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 6. Extraia cada raiz primeiro: √49 = 7 e √16 = 4. Depois, 7 + 4 − 5 = 6.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q060** (múltipla escolha, média, contextualizada, fonte: publica) Uma célula mede aproximadamente 0,0003 mm de diâmetro. Em notação científica, essa medida é:
+- [ ] **9N2.1_q060** (múltipla escolha, média, contextualizada, fonte: autoral) Uma célula mede aproximadamente 0,0003 mm de diâmetro. Em notação científica, essa medida é:
     - A) 3 × 10^4 mm (por que está errada: O expoente ficou positivo, o que representaria 30.000 mm.)
     - B) 3 × 10^−3 mm (por que está errada: A vírgula foi deslocada apenas 3 casas, mas há 4 casas até depois do 3.)
     - C) 0,3 × 10^−3 mm (por que está errada: Na notação científica, o fator multiplicador deve ser maior ou igual a 1 e menor que 10.)
@@ -1655,7 +1655,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 3 × 10^−4 mm. Conte quantas casas a vírgula anda para a direita até ficar após o 3: são 4 casas, logo expoente −4.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q061** (múltipla escolha, média, fonte: publica) Qual é o valor de (0,4)^2 + 0,24?
+- [ ] **9N2.1_q061** (múltipla escolha, média, fonte: autoral) Qual é o valor de (0,4)^2 + 0,24?
     - A) 1,84 (por que está errada: Foi calculado (0,4)^2 = 1,6 em vez de 0,16.)
     - B) 0,4  **(correta)**
     - C) 1,04 (por que está errada: Foi calculado 0,4 × 2 = 0,8 e somado com 0,24.)
@@ -1664,7 +1664,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,4. Multiplique 0,4 × 0,4 = 0,16 e depois some 0,16 + 0,24 = 0,40.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q062** (numérica, média, contextualizada, fonte: publica) Um reservatório tinha 120 litros de água. Foram usados 35% dessa água para lavar o pátio. Quantos litros restaram no reservatório? Escreva a resposta na forma decimal.
+- [ ] **9N2.1_q062** (numérica, média, contextualizada, fonte: autoral) Um reservatório tinha 120 litros de água. Foram usados 35% dessa água para lavar o pátio. Quantos litros restaram no reservatório? Escreva a resposta na forma decimal.
     - Resposta: **78** (forma pedida: decimal)
     - Erro previsto 42: Calculou apenas os 35% gastos (42 litros) e esqueceu de subtrair de 120.
     - Erro previsto 85: Subtraiu 120 − 35 diretamente sem calcular 35% de 120.
@@ -1672,7 +1672,7 @@ Obs.: ____________________
     - Erro: Calcule 35% de 120: 0,35 × 120 = 42 litros usados. Subtraia do total: 120 − 42 = 78 litros.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q063** (numérica, média, fonte: publica) Calcule o valor de (−3)^2 + (−2)^3. Escreva a resposta na forma decimal.
+- [ ] **9N2.1_q063** (numérica, média, fonte: autoral) Calcule o valor de (−3)^2 + (−2)^3. Escreva a resposta na forma decimal.
     - Resposta: **1** (forma pedida: decimal)
     - Erro previsto -17: Calculou (−3)^2 = −9 em vez de +9.
     - Erro previsto 17: Calculou (−2)^3 = +8 em vez de −8.
@@ -1680,19 +1680,19 @@ Obs.: ____________________
     - Erro: Base negativa com expoente par dá positivo: (−3)^2 = 9. Com expoente ímpar dá negativo: (−2)^3 = −8. Some: 9 − 8 = 1.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q064** (verdadeiro ou falso, média, fonte: publica) Todo número natural diferente de zero elevado ao expoente zero é igual a 1.
+- [ ] **9N2.1_q064** (verdadeiro ou falso, média, fonte: autoral) Todo número natural diferente de zero elevado ao expoente zero é igual a 1.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Por definição das propriedades das potências, qualquer número diferente de zero elevado a 0 resulta em 1.
     - Erro: Por propriedade da potenciação, todo número diferente de zero elevado ao expoente zero vale 1.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q065** (verdadeiro ou falso, média, fonte: publica) A raiz quadrada de 144 é igual a 12, pois 12 × 12 = 144.
+- [ ] **9N2.1_q065** (verdadeiro ou falso, média, fonte: autoral) A raiz quadrada de 144 é igual a 12, pois 12 × 12 = 144.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Como 12^2 = 144, temos √144 = 12.
     - Erro: Multiplicando 12 por 12 obtemos 144, o que confirma que √144 = 12.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q066** (múltipla escolha, difícil, contextualizada, fonte: publica) Em um experimento, uma amostra tem 2 × 10^5 bactérias e outra tem 3 × 10^4 bactérias. Qual é o total de bactérias nas duas amostras juntas?
+- [ ] **9N2.1_q066** (múltipla escolha, difícil, contextualizada, fonte: autoral) Em um experimento, uma amostra tem 2 × 10^5 bactérias e outra tem 3 × 10^4 bactérias. Qual é o total de bactérias nas duas amostras juntas?
     - A) 2,3 × 10^5  **(correta)**
     - B) 5 × 10^9 (por que está errada: Os coeficientes e os expoentes foram somados diretamente, o que não se faz na adição.)
     - C) 5 × 10^5 (por que está errada: Os números foram somados como se tivessem a mesma potência de 10.)
@@ -1701,7 +1701,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 2,3 × 10^5. Transforme para o mesmo expoente: 2 × 10^5 + 0,3 × 10^5 = 2,3 × 10^5.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q067** (múltipla escolha, difícil, fonte: publica) Qual é o valor de √((9/25)) + ((1/5))^2?
+- [ ] **9N2.1_q067** (múltipla escolha, difícil, fonte: autoral) Qual é o valor de √((9/25)) + ((1/5))^2?
     - A) (4/5) (por que está errada: A potência ((1/5))^2 foi calculada como (1/5) sem elevar o denominador.)
     - B) (10/25) (por que está errada: A raiz quadrada foi ignorada, somando 9/25 + 1/25.)
     - C) (16/5) (por que está errada: O denominador 25 da soma final foi trocado por 5.)
@@ -1710,7 +1710,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (16/25). Calcule √((9/25)) = (3/5) e ((1/5))^2 = (1/25). Depois, (15/25) + (1/25) = (16/25).
     - Obs.: ____________________
 
-- [ ] **9N2.1_q068** (múltipla escolha, difícil, fonte: publica) Qual é o resultado do produto (3 × 10^4) × (4 × 10^−2) em notação científica?
+- [ ] **9N2.1_q068** (múltipla escolha, difícil, fonte: autoral) Qual é o resultado do produto (3 × 10^4) × (4 × 10^−2) em notação científica?
     - A) 12 × 10^2 (por que está errada: O valor está certo (1.200), mas 12 não está entre 1 e 10 como exige a notação científica.)
     - B) 1,2 × 10^2 (por que está errada: Ao ajustar 12 para 1,2, faltou aumentar 1 unidade no expoente da base 10.)
     - C) 1,2 × 10^3  **(correta)**
@@ -1719,7 +1719,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 1,2 × 10^3. Multiplique 3 × 4 = 12 e conserve a base 10 somando os expoentes: 10^4−2 = 10^2. Ajuste 12 × 10^2 para 1,2 × 10^3.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q069** (numérica, difícil, fonte: publica) Calcule o valor de 5^−2 × 100. Escreva a resposta na forma decimal.
+- [ ] **9N2.1_q069** (numérica, difícil, fonte: autoral) Calcule o valor de 5^−2 × 100. Escreva a resposta na forma decimal.
     - Resposta: **4** (forma pedida: decimal)
     - Erro previsto -2500: Calculou −25 × 100 confundindo expoente negativo com sinal negativo no resultado.
     - Erro previsto 2500: Ignorou o sinal negativo do expoente e calculou 25 × 100.
@@ -1727,7 +1727,7 @@ Obs.: ____________________
     - Erro: Expoente negativo inverte a base: 5^−2 = 1/(5^2) = 1/25. Depois, (1/25) × 100 = 100 ÷ 25 = 4.
     - Obs.: ____________________
 
-- [ ] **9N2.1_q070** (verdadeiro ou falso, difícil, fonte: publica) O valor de −3^2 é igual a 9.
+- [ ] **9N2.1_q070** (verdadeiro ou falso, difícil, fonte: autoral) O valor de −3^2 é igual a 9.
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Sem parênteses, o expoente 2 afeta apenas o 3, então −3^2 = −(3 × 3) = −9.
     - Erro: É falso. Como não há parênteses envolvendo o sinal de menos, calcula-se primeiro 3^2 = 9 e mantém-se o sinal negativo, resultando em −9.
@@ -1748,7 +1748,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (7/14). Simplificando (7/14) por 7, obtemos (1/2) (metade).
     - Obs.: ____________________
 
-- [ ] **9N1.1_q051** (múltipla escolha, fácil, fonte: publica) Como se escreve por extenso o número decimal 0,7?
+- [ ] **9N1.1_q051** (múltipla escolha, fácil, fonte: autoral) Como se escreve por extenso o número decimal 0,7?
     - A) Sete centésimos (por que está errada: Sete centésimos seria 0,07, com duas casas após a vírgula.)
     - B) Sete décimos  **(correta)**
     - C) Sete milésimos (por que está errada: Sete milésimos seria 0,007, com três casas após a vírgula.)
@@ -1757,7 +1757,7 @@ Obs.: ____________________
     - Erro: A resposta certa é sete décimos. Uma casa decimal representa os décimos, logo 0,7 = sete décimos.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q052** (múltipla escolha, fácil, fonte: publica) Qual fração representa 'três quintos'?
+- [ ] **9N1.1_q052** (múltipla escolha, fácil, fonte: autoral) Qual fração representa 'três quintos'?
     - A) (5/3) (por que está errada: Numerador e denominador foram invertidos (cinco terços).)
     - B) (3/50) (por que está errada: O denominador 50 representa quinquagésimos, e não quintos.)
     - C) (3/5)  **(correta)**
@@ -1766,7 +1766,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/5). Na escrita da fração, 'três' fica em cima (numerador) e 'quintos' indica denominador 5.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q053** (múltipla escolha, fácil, contextualizada, fonte: publica) Em uma receita de bolo, pede-se 'um quarto de litro' de leite. Qual número em algarismos representa essa fração?
+- [ ] **9N1.1_q053** (múltipla escolha, fácil, contextualizada, fonte: autoral) Em uma receita de bolo, pede-se 'um quarto de litro' de leite. Qual número em algarismos representa essa fração?
     - A) (1/4)  **(correta)**
     - B) (4/1) (por que está errada: Quatro sobre um representa quatro inteiros, e não um quarto.)
     - C) (1/40) (por que está errada: Um sobre quarenta representa um quarenta avos.)
@@ -1775,7 +1775,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/4). O numerador é 1 (um) e o denominador é 4 (quarto).
     - Obs.: ____________________
 
-- [ ] **9N1.1_q054** (múltipla escolha, fácil, fonte: publica) Qual número decimal corresponde à leitura 'dois inteiros e cinco centésimos'?
+- [ ] **9N1.1_q054** (múltipla escolha, fácil, fonte: autoral) Qual número decimal corresponde à leitura 'dois inteiros e cinco centésimos'?
     - A) 2,5 (por que está errada: O número 2,5 lê-se dois inteiros e cinco décimos.)
     - B) 2,005 (por que está errada: O número 2,005 lê-se dois inteiros e cinco milésimos.)
     - C) 0,25 (por que está errada: O número 0,25 lê-se vinte e cinco centésimos, sem parte inteira.)
@@ -1784,7 +1784,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 2,05. Os centésimos exigem duas casas após a vírgula, então colocamos 0 nos décimos e 5 nos centésimos.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q055** (numérica, fácil, fonte: publica) Escreva em algarismos o número 'quatro inteiros e oito décimos'. Escreva a resposta na forma decimal.
+- [ ] **9N1.1_q055** (numérica, fácil, fonte: autoral) Escreva em algarismos o número 'quatro inteiros e oito décimos'. Escreva a resposta na forma decimal.
     - Resposta: **4,8** (forma pedida: decimal)
     - Erro previsto 4,08: Escreveu oito centésimos em vez de oito décimos.
     - Erro previsto 48: Esqueceu de colocar a vírgula separando os inteiros dos décimos.
@@ -1792,7 +1792,7 @@ Obs.: ____________________
     - Erro: Coloque o 4 na parte inteira, a vírgula e o 8 na primeira casa decimal (décimos): 4,8.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q056** (numérica, fácil, contextualizada, fonte: publica) Em uma corrida, um atleta completou 'dois terços' da prova. Escreva essa fração em algarismos como fração irredutível.
+- [ ] **9N1.1_q056** (numérica, fácil, contextualizada, fonte: autoral) Em uma corrida, um atleta completou 'dois terços' da prova. Escreva essa fração em algarismos como fração irredutível.
     - Resposta: **2/3** (forma pedida: fracao_irredutivel)
     - Erro previsto 3/2: Inverteu numerador e denominador.
     - Erro previsto 2/13: Confundiu terços com treze avos.
@@ -1800,7 +1800,7 @@ Obs.: ____________________
     - Erro: O número 2 vai no numerador e 'terços' indica denominador 3, formando (2/3).
     - Obs.: ____________________
 
-- [ ] **9N1.1_q057** (múltipla escolha, média, contextualizada, fonte: publica) Um termômetro marcou 36,8 °C em um paciente. Como se lê esse número decimal em língua materna?
+- [ ] **9N1.1_q057** (múltipla escolha, média, contextualizada, fonte: autoral) Um termômetro marcou 36,8 °C em um paciente. Como se lê esse número decimal em língua materna?
     - A) Trinta e seis inteiros e oito centésimos (por que está errada: Centésimos exigiriam duas casas decimais (36,08).)
     - B) Trinta e seis inteiros e oito décimos  **(correta)**
     - C) Trezentos e sessenta e oito décimos (por que está errada: Embora equivalente em valor, a leitura padrão separa a parte inteira (36) da decimal (8 décimos).)
@@ -1809,7 +1809,7 @@ Obs.: ____________________
     - Erro: A resposta certa é trinta e seis inteiros e oito décimos, pois há apenas uma casa decimal após a vírgula.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q058** (múltipla escolha, média, fonte: publica) Como se lê a fração (7/12)?
+- [ ] **9N1.1_q058** (múltipla escolha, média, fonte: autoral) Como se lê a fração (7/12)?
     - A) Sete décimos segundos (por que está errada: Denominadores maiores que 10 (exceto potências de 10) são lidos seguidos da palavra 'avos'.)
     - B) Doze sétimos (por que está errada: Doze sétimos corresponde à fração invertida.)
     - C) Sete doze avos  **(correta)**
@@ -1818,7 +1818,7 @@ Obs.: ____________________
     - Erro: A resposta certa é sete doze avos. Lemos o numerador (sete) e o denominador (doze) acompanhado da palavra 'avos'.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q059** (múltipla escolha, média, fonte: publica) Qual número em algarismos corresponde a 'quinze milésimos'?
+- [ ] **9N1.1_q059** (múltipla escolha, média, fonte: autoral) Qual número em algarismos corresponde a 'quinze milésimos'?
     - A) 0,015  **(correta)**
     - B) 0,15 (por que está errada: O número 0,15 representa quinze centésimos.)
     - C) 1,5 (por que está errada: O número 1,5 representa um inteiro e cinco décimos.)
@@ -1827,7 +1827,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,015. Para escrever quinze milésimos, preencha três casas decimais terminando em 15: 0,015.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q060** (múltipla escolha, média, contextualizada, fonte: publica) Em uma pesquisa escolar, 'nove centésimos' dos estudantes preferem xadrez. Qual fração representa essa parte?
+- [ ] **9N1.1_q060** (múltipla escolha, média, contextualizada, fonte: autoral) Em uma pesquisa escolar, 'nove centésimos' dos estudantes preferem xadrez. Qual fração representa essa parte?
     - A) (9/10) (por que está errada: Nove sobre dez representa nove décimos.)
     - B) (100/9) (por que está errada: Cem sobre nove inverte o numerador e o denominador.)
     - C) (9/1000) (por que está errada: Nove sobre mil representa nove milésimos.)
@@ -1836,7 +1836,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (9/100). O numerador é 9 e 'centésimos' corresponde ao denominador 100.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q061** (múltipla escolha, média, fonte: publica) Qual é a escrita por extenso do número 1,24?
+- [ ] **9N1.1_q061** (múltipla escolha, média, fonte: autoral) Qual é a escrita por extenso do número 1,24?
     - A) Um inteiro e vinte e quatro décimos (por que está errada: Décimos correspondem a apenas uma casa decimal após a vírgula.)
     - B) Um inteiro e vinte e quatro centésimos  **(correta)**
     - C) Um inteiro e vinte e quatro milésimos (por que está errada: Milésimos correspondem a três casas decimais após a vírgula.)
@@ -1845,7 +1845,7 @@ Obs.: ____________________
     - Erro: A resposta certa é um inteiro e vinte e quatro centésimos, pois o 24 ocupa até a segunda casa após a vírgula.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q062** (numérica, média, fonte: publica) Escreva em algarismos o número 'três inteiros e quarenta e dois milésimos'. Escreva a resposta na forma decimal.
+- [ ] **9N1.1_q062** (numérica, média, fonte: autoral) Escreva em algarismos o número 'três inteiros e quarenta e dois milésimos'. Escreva a resposta na forma decimal.
     - Resposta: **3,042** (forma pedida: decimal)
     - Erro previsto 3,42: Escreveu quarenta e dois centésimos (duas casas) em vez de milésimos (três casas).
     - Erro previsto 3,0042: Colocou dois zeros após a vírgula, criando quatro casas decimais.
@@ -1853,7 +1853,7 @@ Obs.: ____________________
     - Erro: Os milésimos exigem três casas decimais. Coloque 3 antes da vírgula e 042 depois: 3,042.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q063** (numérica, média, contextualizada, fonte: publica) Lucas comprou um parafuso com espessura de 'cinco décimos' de centímetro. Escreva essa medida na forma decimal.
+- [ ] **9N1.1_q063** (numérica, média, contextualizada, fonte: autoral) Lucas comprou um parafuso com espessura de 'cinco décimos' de centímetro. Escreva essa medida na forma decimal.
     - Resposta: **0,5** (forma pedida: decimal)
     - Erro previsto 0,05: Escreveu cinco centésimos em vez de cinco décimos.
     - Erro previsto 5: Escreveu cinco inteiros em vez de cinco décimos.
@@ -1861,19 +1861,19 @@ Obs.: ____________________
     - Erro: Como não há parte inteira, colocamos 0 antes da vírgula e 5 na casa dos décimos: 0,5.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q064** (verdadeiro ou falso, média, fonte: publica) A fração (4/100) é lida em língua materna como 'quatro centésimos'.
+- [ ] **9N1.1_q064** (verdadeiro ou falso, média, fonte: autoral) A fração (4/100) é lida em língua materna como 'quatro centésimos'.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Quando o denominador é 100, usamos a leitura 'centésimos', logo 4/100 é quatro centésimos.
     - Erro: Frações com denominador 100 são lidas como centésimos, portanto 4/100 lê-se quatro centésimos.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q065** (verdadeiro ou falso, média, fonte: publica) Os números 0,4 e 0,40 representam a mesma quantidade, embora o primeiro seja lido como quatro décimos e o segundo como quarenta centésimos.
+- [ ] **9N1.1_q065** (verdadeiro ou falso, média, fonte: autoral) Os números 0,4 e 0,40 representam a mesma quantidade, embora o primeiro seja lido como quatro décimos e o segundo como quarenta centésimos.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Acrescentar zeros à direita na parte decimal não altera o valor do número, apenas a forma de leitura.
     - Erro: Quatro décimos (4/10) e quarenta centésimos (40/100) são equivalentes e valem a mesma quantidade.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q066** (múltipla escolha, difícil, fonte: publica) Qual alternativa associa corretamente o número 'doze inteiros e sete milésimos' à sua representação em algarismos?
+- [ ] **9N1.1_q066** (múltipla escolha, difícil, fonte: autoral) Qual alternativa associa corretamente o número 'doze inteiros e sete milésimos' à sua representação em algarismos?
     - A) 12,007  **(correta)**
     - B) 12,07 (por que está errada: O número 12,07 representa doze inteiros e sete centésimos.)
     - C) 12,7 (por que está errada: O número 12,7 representa doze inteiros e sete décimos.)
@@ -1882,7 +1882,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 12,007. Preencha as casas de décimos e centésimos com zero para o 7 ficar nos milésimos.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q067** (múltipla escolha, difícil, contextualizada, fonte: publica) Em uma competição de salto, a diferença entre o primeiro e o segundo colocado foi de 'dezoito centésimos' de metro. Como essa medida aparece no placar eletrônico em metros?
+- [ ] **9N1.1_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Em uma competição de salto, a diferença entre o primeiro e o segundo colocado foi de 'dezoito centésimos' de metro. Como essa medida aparece no placar eletrônico em metros?
     - A) 1,80 m (por que está errada: O valor 1,80 m representa um inteiro e oitenta centésimos.)
     - B) 0,018 m (por que está errada: O valor 0,018 m representa dezoito milésimos.)
     - C) 0,18 m  **(correta)**
@@ -1891,7 +1891,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,18 m. Como são centésimos, o número 18 ocupa as duas primeiras casas decimais após o zero.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q068** (múltipla escolha, difícil, fonte: publica) Qual é a leitura correta da fração (11/1000)?
+- [ ] **9N1.1_q068** (múltipla escolha, difícil, fonte: autoral) Qual é a leitura correta da fração (11/1000)?
     - A) Onze centésimos (por que está errada: Centésimos seria para denominador 100, e não 1.000.)
     - B) Onze mil avos (por que está errada: Potências de 10 como 10, 100 e 1.000 têm nomes próprios (décimos, centésimos, milésimos), sem usar 'avos'.)
     - C) Mil onze avos (por que está errada: Numerador e denominador foram trocados na leitura.)
@@ -1900,7 +1900,7 @@ Obs.: ____________________
     - Erro: A resposta certa é onze milésimos. Quando o denominador é 1.000, lemos o numerador seguido da palavra 'milésimos'.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q069** (numérica, difícil, fonte: publica) Escreva em algarismos o número decimal correspondente a 'cento e cinco milésimos'. Escreva a resposta na forma decimal.
+- [ ] **9N1.1_q069** (numérica, difícil, fonte: autoral) Escreva em algarismos o número decimal correspondente a 'cento e cinco milésimos'. Escreva a resposta na forma decimal.
     - Resposta: **0,105** (forma pedida: decimal)
     - Erro previsto 0,0105: Colocou um zero extra após a vírgula, formando quatro casas decimais.
     - Erro previsto 1,05: Separou o 1 como parte inteira, escrevendo um inteiro e cinco centésimos.
@@ -1908,7 +1908,7 @@ Obs.: ____________________
     - Erro: Como 105 já possui três algarismos e os milésimos ocupam três casas decimais, escrevemos 0,105.
     - Obs.: ____________________
 
-- [ ] **9N1.1_q070** (verdadeiro ou falso, difícil, fonte: publica) O número decimal 0,035 lê-se 'trinta e cinco centésimos'.
+- [ ] **9N1.1_q070** (verdadeiro ou falso, difícil, fonte: autoral) O número decimal 0,035 lê-se 'trinta e cinco centésimos'.
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Como 0,035 possui três casas decimais, sua leitura correta é 'trinta e cinco milésimos'.
     - Erro: É falso. Trinta e cinco centésimos seria 0,35 (duas casas decimais); com três casas, 0,035 lê-se trinta e cinco milésimos.
@@ -1920,7 +1920,7 @@ Obs.: ____________________
 
 #### Questões
 
-- [ ] **9N1.2_q051** (múltipla escolha, fácil, fonte: publica) Qual é o número decimal formado pela composição 4 + 0,3 + 0,05?
+- [ ] **9N1.2_q051** (múltipla escolha, fácil, fonte: autoral) Qual é o número decimal formado pela composição 4 + 0,3 + 0,05?
     - A) 4,35  **(correta)**
     - B) 4,035 (por que está errada: O 3 foi colocado nos centésimos e o 5 nos milésimos em vez de décimos e centésimos.)
     - C) 4,8 (por que está errada: Os algarismos 3 e 5 foram somados como se estivessem na mesma ordem (0,3 + 0,5).)
@@ -1929,7 +1929,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 4,35. Alinhe as ordens: 4 + 0,30 + 0,05 = 4,35.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q052** (múltipla escolha, fácil, fonte: publica) Qual é a decomposição aditiva correta do número 7,82?
+- [ ] **9N1.2_q052** (múltipla escolha, fácil, fonte: autoral) Qual é a decomposição aditiva correta do número 7,82?
     - A) 7 + 0,08 + 0,2 (por que está errada: As ordens dos décimos e centésimos foram invertidas.)
     - B) 7 + 0,8 + 0,02  **(correta)**
     - C) 70 + 8 + 0,2 (por que está errada: O 7 representa unidades simples, e não 7 dezenas (70).)
@@ -1938,7 +1938,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 7 + 0,8 + 0,02. Separe cada algarismo pelo seu valor posicional: 7 inteiros, 0,8 nos décimos e 0,02 nos centésimos.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q053** (múltipla escolha, fácil, contextualizada, fonte: publica) Para pagar um lanche, Pedro usou uma cédula de R$ 10,00, três moedas de R$ 1,00 e quatro moedas de R$ 0,10. Qual valor total ele usou?
+- [ ] **9N1.2_q053** (múltipla escolha, fácil, contextualizada, fonte: autoral) Para pagar um lanche, Pedro usou uma cédula de R$ 10,00, três moedas de R$ 1,00 e quatro moedas de R$ 0,10. Qual valor total ele usou?
     - A) R$ 13,04 (por que está errada: Quatro moedas de dez centavos valem R$ 0,40, e não R$ 0,04.)
     - B) R$ 10,34 (por que está errada: As três moedas de R$ 1,00 foram contadas como 30 centavos.)
     - C) R$ 13,40  **(correta)**
@@ -1947,7 +1947,7 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 13,40. Componha o valor: 10 + 3 + 0,40 = 13,40 reais.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q054** (múltipla escolha, fácil, fonte: publica) No número 15,649, qual algarismo ocupa a ordem dos centésimos?
+- [ ] **9N1.2_q054** (múltipla escolha, fácil, fonte: autoral) No número 15,649, qual algarismo ocupa a ordem dos centésimos?
     - A) 1 (por que está errada: O algarismo 1 ocupa a ordem das dezenas.)
     - B) 6 (por que está errada: O algarismo 6 ocupa a ordem dos décimos (primeira casa após a vírgula).)
     - C) 9 (por que está errada: O algarismo 9 ocupa a ordem dos milésimos (terceira casa após a vírgula).)
@@ -1956,7 +1956,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 4. Após a vírgula vêm os décimos (6), os centésimos (4) e os milésimos (9).
     - Obs.: ____________________
 
-- [ ] **9N1.2_q055** (numérica, fácil, fonte: publica) Componha o número decimal dado por 20 + 6 + 0,9. Escreva a resposta na forma decimal.
+- [ ] **9N1.2_q055** (numérica, fácil, fonte: autoral) Componha o número decimal dado por 20 + 6 + 0,9. Escreva a resposta na forma decimal.
     - Resposta: **26,9** (forma pedida: decimal)
     - Erro previsto 26,09: Colocou o 9 na casa dos centésimos em vez dos décimos.
     - Erro previsto 206,9: Juntou 20 e 6 como 206 em vez de somar 20 + 6 = 26.
@@ -1964,7 +1964,7 @@ Obs.: ____________________
     - Erro: Some as partes inteiras (20 + 6 = 26) e acrescente os 9 décimos (0,9), obtendo 26,9.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q056** (numérica, fácil, contextualizada, fonte: publica) Uma régua mediu um lápis com 1 dezena de centímetro, 4 centímetros inteiros e 7 décimos de centímetro. Qual é o comprimento total do lápis em centímetros? Escreva a resposta na forma decimal.
+- [ ] **9N1.2_q056** (numérica, fácil, contextualizada, fonte: autoral) Uma régua mediu um lápis com 1 dezena de centímetro, 4 centímetros inteiros e 7 décimos de centímetro. Qual é o comprimento total do lápis em centímetros? Escreva a resposta na forma decimal.
     - Resposta: **14,7** (forma pedida: decimal)
     - Erro previsto 1,47: Deslocou a vírgula para a esquerda, transformando 14 em 1,4.
     - Erro previsto 14,07: Escreveu 7 centésimos em vez de 7 décimos.
@@ -1972,7 +1972,7 @@ Obs.: ____________________
     - Erro: Junte as ordens: 10 + 4 + 0,7 = 14,7 cm.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q057** (múltipla escolha, média, fonte: publica) Qual número corresponde à expressão 3 × 10 + 5 × 1 + 2 × 0,1 + 8 × 0,01?
+- [ ] **9N1.2_q057** (múltipla escolha, média, fonte: autoral) Qual número corresponde à expressão 3 × 10 + 5 × 1 + 2 × 0,1 + 8 × 0,01?
     - A) 35,028 (por que está errada: O 2 foi colocado nos centésimos e o 8 nos milésimos.)
     - B) 35,28  **(correta)**
     - C) 352,8 (por que está errada: A vírgula foi deslocada uma casa para a direita.)
@@ -1981,7 +1981,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 35,28. Multiplique cada ordem: 30 + 5 + 0,2 + 0,08 = 35,28.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q058** (múltipla escolha, média, fonte: publica) Qual é a decomposição do número 9,06 em adições e multiplicações?
+- [ ] **9N1.2_q058** (múltipla escolha, média, fonte: autoral) Qual é a decomposição do número 9,06 em adições e multiplicações?
     - A) 9 × 1 + 6 × 0,1 (por que está errada: O 6 está na segunda casa decimal (centésimos = 0,01), e não nos décimos (0,1).)
     - B) 9 × 10 + 6 × 0,01 (por que está errada: O 9 ocupa a unidade simples (× 1), e não a dezena (× 10).)
     - C) 9 × 1 + 6 × 0,01  **(correta)**
@@ -1990,7 +1990,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 9 × 1 + 6 × 0,01. Como há um zero nos décimos, o 6 representa 6 centésimos.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q059** (múltipla escolha, média, contextualizada, fonte: publica) Em um cofrinho há 2 notas de R$ 5,00, 7 moedas de R$ 0,50 e 3 moedas de R$ 0,05. Qual é a quantia total no cofrinho?
+- [ ] **9N1.2_q059** (múltipla escolha, média, contextualizada, fonte: autoral) Em um cofrinho há 2 notas de R$ 5,00, 7 moedas de R$ 0,50 e 3 moedas de R$ 0,05. Qual é a quantia total no cofrinho?
     - A) R$ 13,65  **(correta)**
     - B) R$ 13,80 (por que está errada: As 3 moedas de 5 centavos somam R$ 0,15, e não R$ 0,30.)
     - C) R$ 10,85 (por que está errada: As 7 moedas de R$ 0,50 valem R$ 3,50, e não R$ 0,70.)
@@ -1999,7 +1999,7 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 13,65. Some cada grupo: R$ 10,00 + R$ 3,50 + R$ 0,15 = R$ 13,65.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q060** (múltipla escolha, média, fonte: publica) Ao adicionar 3 décimos ao número 12,48, qual número obtemos?
+- [ ] **9N1.2_q060** (múltipla escolha, média, fonte: autoral) Ao adicionar 3 décimos ao número 12,48, qual número obtemos?
     - A) 12,51 (por que está errada: Foram somados 3 centésimos (0,03) em vez de 3 décimos (0,3).)
     - B) 15,48 (por que está errada: Foram somadas 3 unidades inteiras em vez de 3 décimos.)
     - C) 12,483 (por que está errada: O algarismo 3 foi apenas escrito ao final na casa dos milésimos.)
@@ -2008,7 +2008,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 12,78. Alinhe 12,48 + 0,30 = 12,78.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q061** (múltipla escolha, média, fonte: publica) Qual número decimal é formado por 5 centenas, 4 unidades e 9 milésimos?
+- [ ] **9N1.2_q061** (múltipla escolha, média, fonte: autoral) Qual número decimal é formado por 5 centenas, 4 unidades e 9 milésimos?
     - A) 54,009 (por que está errada: Faltou preencher a casa das dezenas com zero (5 centenas = 500).)
     - B) 504,009  **(correta)**
     - C) 504,09 (por que está errada: O 9 foi colocado nos centésimos (0,09) em vez dos milésimos (0,009).)
@@ -2017,7 +2017,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 504,009. Some 500 + 4 = 504 na parte inteira e 0,009 nos milésimos.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q062** (numérica, média, fonte: publica) Calcule o número formado por 8 × 1 + 4 × 0,1 + 5 × 0,001. Escreva a resposta na forma decimal.
+- [ ] **9N1.2_q062** (numérica, média, fonte: autoral) Calcule o número formado por 8 × 1 + 4 × 0,1 + 5 × 0,001. Escreva a resposta na forma decimal.
     - Resposta: **8,405** (forma pedida: decimal)
     - Erro previsto 8,45: Colocou o 5 nos centésimos em vez de deixar zero nos centésimos e 5 nos milésimos.
     - Erro previsto 8,045: Deslocou o 4 para os centésimos.
@@ -2025,7 +2025,7 @@ Obs.: ____________________
     - Erro: Preencha cada ordem: 8 inteiros, 4 décimos, 0 centésimos e 5 milésimos, formando 8,405.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q063** (numérica, média, contextualizada, fonte: publica) Uma balança digital mostrou 2,350 kg. Quantos décimos de quilograma existem além dos 2 kg inteiros (considerando a composição 2 + x + 0,05)? Escreva o valor de x na forma decimal.
+- [ ] **9N1.2_q063** (numérica, média, contextualizada, fonte: autoral) Uma balança digital mostrou 2,350 kg. Quantos décimos de quilograma existem além dos 2 kg inteiros (considerando a composição 2 + x + 0,05)? Escreva o valor de x na forma decimal.
     - Resposta: **0,3** (forma pedida: decimal)
     - Erro previsto 3: Escreveu 3 inteiros em vez de 3 décimos (0,3).
     - Erro previsto 0,03: Escreveu 3 centésimos em vez de 3 décimos.
@@ -2033,19 +2033,19 @@ Obs.: ____________________
     - Erro: Na decomposição 2,35 = 2 + 0,3 + 0,05, a parcela dos décimos é 0,3.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q064** (verdadeiro ou falso, média, fonte: publica) O número 6,25 pode ser decomposto como 6 + 0,2 + 0,05.
+- [ ] **9N1.2_q064** (verdadeiro ou falso, média, fonte: autoral) O número 6,25 pode ser decomposto como 6 + 0,2 + 0,05.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Somando 6 inteiros, 2 décimos (0,2) e 5 centésimos (0,05), obtemos exatamente 6,25.
     - Erro: Cada algarismo de 6,25 vale 6 unidades, 0,2 (dois décimos) e 0,05 (cinco centésimos).
     - Obs.: ____________________
 
-- [ ] **9N1.2_q065** (verdadeiro ou falso, média, fonte: publica) Em 4,73, o algarismo 7 vale 70 centésimos.
+- [ ] **9N1.2_q065** (verdadeiro ou falso, média, fonte: autoral) Em 4,73, o algarismo 7 vale 70 centésimos.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! O 7 está nos décimos (0,7), e 7 décimos equivalem a 70 centésimos (0,70).
     - Erro: Como 1 décimo vale 10 centésimos, 7 décimos (0,7) equivalem a 70 centésimos (0,70).
     - Obs.: ____________________
 
-- [ ] **9N1.2_q066** (múltipla escolha, difícil, fonte: publica) Qual número decimal é equivalente à soma 12 × 0,1 + 15 × 0,01?
+- [ ] **9N1.2_q066** (múltipla escolha, difícil, fonte: autoral) Qual número decimal é equivalente à soma 12 × 0,1 + 15 × 0,01?
     - A) 1,35  **(correta)**
     - B) 12,15 (por que está errada: Os fatores 12 e 15 foram apenas justapostos separados por vírgula.)
     - C) 0,27 (por que está errada: Foram somados 0,12 + 0,15 em vez de 1,2 + 0,15.)
@@ -2054,7 +2054,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 1,35. Calcule cada produto: 12 × 0,1 = 1,20 e 15 × 0,01 = 0,15. Depois some: 1,20 + 0,15 = 1,35.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q067** (múltipla escolha, difícil, contextualizada, fonte: publica) Um caixa eletrônico dispensou 4 notas de R$ 20,00, 3 notas de R$ 2,00, 8 moedas de R$ 0,25 e 6 moedas de R$ 0,05. Qual o valor total dispensado?
+- [ ] **9N1.2_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um caixa eletrônico dispensou 4 notas de R$ 20,00, 3 notas de R$ 2,00, 8 moedas de R$ 0,25 e 6 moedas de R$ 0,05. Qual o valor total dispensado?
     - A) R$ 86,30 (por que está errada: As 8 moedas de R$ 0,25 valem R$ 2,00, mas não foram incluídas na soma.)
     - B) R$ 88,00 (por que está errada: As 6 moedas de R$ 0,05 (R$ 0,30) foram esquecidas na soma final.)
     - C) R$ 88,30  **(correta)**
@@ -2063,7 +2063,7 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 88,30. Calcule: 80 + 6 + 2,00 + 0,30 = 88,30 reais.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q068** (múltipla escolha, difícil, fonte: publica) Qual decomposição fracionária representa corretamente o número 3,47?
+- [ ] **9N1.2_q068** (múltipla escolha, difícil, fonte: autoral) Qual decomposição fracionária representa corretamente o número 3,47?
     - A) 3 + (4/100) + (7/10) (por que está errada: Os denominadores 10 e 100 foram trocados entre os algarismos 4 e 7.)
     - B) 3 + (47/10) (por que está errada: 47 centésimos é 47/100, e não 47/10 (que vale 4,7).)
     - C) 3 + (4/10) + (7/1000) (por que está errada: O 7 está nos centésimos (7/100), e não nos milésimos (7/1000).)
@@ -2072,7 +2072,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 3 + (4/10) + (7/100). O primeiro algarismo após a vírgula fica sobre 10 e o segundo sobre 100.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q069** (numérica, difícil, fonte: publica) Qual número decimal é obtido ao compor 25 × 0,1 + 34 × 0,01 + 6 × 0,001? Escreva a resposta na forma decimal.
+- [ ] **9N1.2_q069** (numérica, difícil, fonte: autoral) Qual número decimal é obtido ao compor 25 × 0,1 + 34 × 0,01 + 6 × 0,001? Escreva a resposta na forma decimal.
     - Resposta: **2,846** (forma pedida: decimal)
     - Erro previsto 2,5346: Apenas juntou os algarismos 25, 34 e 6 sem somar as ordens sobrepostas.
     - Erro previsto 2,84: Esqueceu de somar os 6 milésimos (0,006).
@@ -2080,7 +2080,7 @@ Obs.: ____________________
     - Erro: Transforme cada produto: 25 × 0,1 = 2,500; 34 × 0,01 = 0,340; 6 × 0,001 = 0,006. Somando tudo: 2,846.
     - Obs.: ____________________
 
-- [ ] **9N1.2_q070** (verdadeiro ou falso, difícil, fonte: publica) A decomposição 5 × 1 + 14 × 0,1 resulta no número 5,14.
+- [ ] **9N1.2_q070** (verdadeiro ou falso, difícil, fonte: autoral) A decomposição 5 × 1 + 14 × 0,1 resulta no número 5,14.
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Como 14 × 0,1 = 1,4, a soma 5 + 1,4 resulta em 6,4, e não em 5,14.
     - Erro: É falso. 14 décimos equivalem a 1 inteiro e 4 décimos (1,4), então 5 + 1,4 = 6,4.
@@ -2122,7 +2122,7 @@ Obs.: ____________________
     - Erro: Conte as partes: são 8 no total (denominador) e 3 pintadas (numerador). A fração é (3/8).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q051** (múltipla escolha, fácil, fonte: publica) Um retângulo foi dividido em 6 partes iguais e 5 dessas partes foram pintadas. Qual fração representa a parte pintada?
+- [ ] **9N1.7_q051** (múltipla escolha, fácil, fonte: autoral) Um retângulo foi dividido em 6 partes iguais e 5 dessas partes foram pintadas. Qual fração representa a parte pintada?
     - A) (6/5) (por que está errada: Numerador e denominador foram invertidos.)
     - B) (5/6)  **(correta)**
     - C) (1/6) (por que está errada: Essa fração representa a parte que ficou sem pintar.)
@@ -2131,7 +2131,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (5/6). Coloque as partes pintadas em cima (5) e o total de divisões iguais embaixo (6).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q052** (múltipla escolha, fácil, contextualizada, fonte: publica) Uma pizza foi cortada em 8 fatias iguais. Lucas comeu 3 fatias e sua irmã comeu 2 fatias. Qual fração da pizza representa as fatias que SOBRARAM?
+- [ ] **9N1.7_q052** (múltipla escolha, fácil, contextualizada, fonte: autoral) Uma pizza foi cortada em 8 fatias iguais. Lucas comeu 3 fatias e sua irmã comeu 2 fatias. Qual fração da pizza representa as fatias que SOBRARAM?
     - A) (5/8) (por que está errada: Essa fração representa o total de fatias comidas (3 + 2 = 5), e não as que sobraram.)
     - B) (3/5) (por que está errada: O denominador deve ser o total de fatias da pizza inteira (8), e não as 5 comidas.)
     - C) (3/8)  **(correta)**
@@ -2140,7 +2140,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/8). Sobraram 8 − 5 = 3 fatias do total de 8 fatias iguais.
     - Obs.: ____________________
 
-- [ ] **9N1.7_q053** (múltipla escolha, fácil, fonte: publica) Um círculo foi dividido em 4 setores iguais e 3 deles estão coloridos. Qual fração representa a parte colorida?
+- [ ] **9N1.7_q053** (múltipla escolha, fácil, fonte: autoral) Um círculo foi dividido em 4 setores iguais e 3 deles estão coloridos. Qual fração representa a parte colorida?
     - A) (3/4)  **(correta)**
     - B) (1/4) (por que está errada: Essa fração representa apenas a parte que ficou em branco.)
     - C) (4/3) (por que está errada: Numerador e denominador foram invertidos.)
@@ -2149,7 +2149,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/4). O numerador é 3 (partes coloridas) e o denominador é 4 (total de partes).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q054** (múltipla escolha, fácil, fonte: publica) Para representar pictoricamente a fração (7/10) em uma barra dividida em 10 quadradinhos iguais, quantos quadradinhos devem ser pintados?
+- [ ] **9N1.7_q054** (múltipla escolha, fácil, fonte: autoral) Para representar pictoricamente a fração (7/10) em uma barra dividida em 10 quadradinhos iguais, quantos quadradinhos devem ser pintados?
     - A) 10 (por que está errada: Pintar 10 quadradinhos representaria o inteiro completo (10/10).)
     - B) 3 (por que está errada: 3 é a quantidade de quadradinhos que ficarão em branco.)
     - C) 17 (por que está errada: Foram somados numerador e denominador (7 + 10).)
@@ -2158,7 +2158,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 7. Em uma figura já dividida em 10 partes iguais, pintamos o número de partes indicado no numerador (7).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q055** (numérica, fácil, fonte: publica) Uma faixa foi dividida em 9 partes iguais e 4 partes estão pintadas de azul. Escreva a fração irredutível que representa a parte pintada de azul.
+- [ ] **9N1.7_q055** (numérica, fácil, fonte: autoral) Uma faixa foi dividida em 9 partes iguais e 4 partes estão pintadas de azul. Escreva a fração irredutível que representa a parte pintada de azul.
     - Resposta: **4/9** (forma pedida: fracao_irredutivel)
     - Erro previsto 5/9: Escreveu a fração da parte não pintada em vez da parte pintada.
     - Erro previsto 9/4: Inverteu numerador e denominador.
@@ -2166,7 +2166,7 @@ Obs.: ____________________
     - Erro: Coloque as 4 partes pintadas no numerador e as 9 partes totais no denominador: (4/9).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q056** (numérica, fácil, contextualizada, fonte: publica) Uma bandeja tem 12 empadas iguais, e 5 delas já foram vendidas. Escreva a fração irredutível que representa as empadas que AINDA ESTÃO na bandeja.
+- [ ] **9N1.7_q056** (numérica, fácil, contextualizada, fonte: autoral) Uma bandeja tem 12 empadas iguais, e 5 delas já foram vendidas. Escreva a fração irredutível que representa as empadas que AINDA ESTÃO na bandeja.
     - Resposta: **7/12** (forma pedida: fracao_irredutivel)
     - Erro previsto 5/12: Escreveu a fração das empadas vendidas em vez das que restaram.
     - Erro previsto 7/5: Usou o número de vendidas no denominador em vez do total de 12 empadas.
@@ -2174,7 +2174,7 @@ Obs.: ____________________
     - Erro: Subtraia as vendidas do total (12 − 5 = 7) e mantenha o denominador 12: (7/12).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q057** (múltipla escolha, média, fonte: publica) Duas barras idênticas foram divididas em 4 partes iguais cada uma. A primeira barra está totalmente pintada e a segunda tem 3 partes pintadas. Qual fração imprópria representa o total pintado?
+- [ ] **9N1.7_q057** (múltipla escolha, média, fonte: autoral) Duas barras idênticas foram divididas em 4 partes iguais cada uma. A primeira barra está totalmente pintada e a segunda tem 3 partes pintadas. Qual fração imprópria representa o total pintado?
     - A) (7/8) (por que está errada: Os denominadores das duas barras foram somados (4 + 4 = 8), mas a unidade continua dividida em 4 partes.)
     - B) (7/4)  **(correta)**
     - C) (4/7) (por que está errada: Numerador e denominador foram invertidos.)
@@ -2183,7 +2183,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (7/4). O denominador indica em quantas partes cada barra foi dividida (4), e o numerador conta todas as partes pintadas (4 + 3 = 7).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q058** (múltipla escolha, média, contextualizada, fonte: publica) Na lanchonete, dois sanduíches inteiros foram cortados ao meio cada um, e mais meio sanduíche foi colocado no prato. Qual fração representa a quantidade total de sanduíches no prato?
+- [ ] **9N1.7_q058** (múltipla escolha, média, contextualizada, fonte: autoral) Na lanchonete, dois sanduíches inteiros foram cortados ao meio cada um, e mais meio sanduíche foi colocado no prato. Qual fração representa a quantidade total de sanduíches no prato?
     - A) (5/4) (por que está errada: O denominador é 2 (metades), e não 4.)
     - B) (3/2) (por que está errada: 3/2 representa apenas um sanduíche e meio, faltando um sanduíche inteiro.)
     - C) (5/2)  **(correta)**
@@ -2192,7 +2192,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (5/2). Cada sanduíche vale 2 metades: 2 + 2 + 1 = 5 metades ((5/2)).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q059** (múltipla escolha, média, fonte: publica) Qual representação pictórica corresponde à fração (9/5)?
+- [ ] **9N1.7_q059** (múltipla escolha, média, fonte: autoral) Qual representação pictórica corresponde à fração (9/5)?
     - A) Duas figuras iguais divididas em 5 partes cada, com 5 partes pintadas na primeira e 4 na segunda.  **(correta)**
     - B) Uma figura dividida em 9 partes iguais, com 5 partes pintadas. (por que está errada: Isso representaria a fração menor que a unidade 5/9.)
     - C) Duas figuras iguais divididas em 9 partes cada, com todas as partes pintadas. (por que está errada: Isso representaria 18/9, que equivale a 2 inteiros.)
@@ -2201,7 +2201,7 @@ Obs.: ____________________
     - Erro: A resposta certa é a primeira opção. O denominador 5 indica a divisão de cada inteiro, e 9 partes pintadas exigem 1 inteiro (5 partes) mais 4 partes do segundo.
     - Obs.: ____________________
 
-- [ ] **9N1.7_q060** (múltipla escolha, média, fonte: publica) Um quadrado grande foi dividido em 16 quadradinhos iguais e 12 estão pintados. Qual fração irredutível representa a região pintada?
+- [ ] **9N1.7_q060** (múltipla escolha, média, fonte: autoral) Um quadrado grande foi dividido em 16 quadradinhos iguais e 12 estão pintados. Qual fração irredutível representa a região pintada?
     - A) (4/3) (por que está errada: Numerador e denominador foram invertidos na simplificação.)
     - B) (1/4) (por que está errada: 1/4 representa a parte não pintada (4 de 16 quadradinhos).)
     - C) (2/3) (por que está errada: Houve erro ao dividir 12 e 16 por 4.)
@@ -2210,7 +2210,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/4). Escreva (12/16) e divida numerador e denominador por 4.
     - Obs.: ____________________
 
-- [ ] **9N1.7_q061** (múltipla escolha, média, contextualizada, fonte: publica) Três tortas iguais foram divididas em 6 fatias cada. Se 13 fatias foram servidas aos convidados, qual fração representa a quantidade de tortas servidas?
+- [ ] **9N1.7_q061** (múltipla escolha, média, contextualizada, fonte: autoral) Três tortas iguais foram divididas em 6 fatias cada. Se 13 fatias foram servidas aos convidados, qual fração representa a quantidade de tortas servidas?
     - A) (13/18) (por que está errada: 13/18 indica a fração em relação ao total das 3 tortas juntas, mas a unidade torta tem denominador 6.)
     - B) (13/6)  **(correta)**
     - C) (6/13) (por que está errada: Numerador e denominador foram invertidos.)
@@ -2219,7 +2219,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (13/6). Cada torta inteira corresponde a 6 fatias (denominador 6), e foram servidas 13 fatias.
     - Obs.: ____________________
 
-- [ ] **9N1.7_q062** (numérica, média, fonte: publica) Três círculos idênticos foram divididos em 3 setores iguais cada. Dois círculos estão totalmente pintados e o terceiro tem 2 setores pintados. Escreva a fração imprópria irredutível que representa o total pintado.
+- [ ] **9N1.7_q062** (numérica, média, fonte: autoral) Três círculos idênticos foram divididos em 3 setores iguais cada. Dois círculos estão totalmente pintados e o terceiro tem 2 setores pintados. Escreva a fração imprópria irredutível que representa o total pintado.
     - Resposta: **8/3** (forma pedida: fracao_irredutivel)
     - Erro previsto 8/9: Somou os setores dos 3 círculos no denominador em vez de manter a divisão de 1 círculo (3).
     - Erro previsto 6/3: Contou apenas os dois círculos inteiros pintados.
@@ -2227,7 +2227,7 @@ Obs.: ____________________
     - Erro: Mantenha o denominador 3 (partes de um círculo) e some as partes pintadas: 3 + 3 + 2 = 8, logo (8/3).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q063** (numérica, média, fonte: publica) Uma grade retangular tem 5 linhas e 4 colunas de quadradinhos iguais, com 15 quadradinhos pintados. Escreva a fração irredutível que representa a parte pintada da grade.
+- [ ] **9N1.7_q063** (numérica, média, fonte: autoral) Uma grade retangular tem 5 linhas e 4 colunas de quadradinhos iguais, com 15 quadradinhos pintados. Escreva a fração irredutível que representa a parte pintada da grade.
     - Resposta: **3/4** (forma pedida: fracao_irredutivel)
     - Erro previsto 4/3: Inverteu numerador e denominador da fração 3/4.
     - Erro previsto 1/4: Calculou a fração da parte não pintada (5/20 = 1/4).
@@ -2235,19 +2235,19 @@ Obs.: ____________________
     - Erro: O total de quadradinhos é 5 × 4 = 20. A fração (15/20) dividida por 5 em cima e embaixo dá (3/4).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q064** (verdadeiro ou falso, média, fonte: publica) Uma fração cujo numerador é maior que o denominador representa sempre uma quantidade maior que uma figura inteira.
+- [ ] **9N1.7_q064** (verdadeiro ou falso, média, fonte: autoral) Uma fração cujo numerador é maior que o denominador representa sempre uma quantidade maior que uma figura inteira.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Quando o numerador supera o denominador, precisamos de mais de um inteiro para representar a fração.
     - Erro: Se o numerador é maior que o denominador, a fração é imprópria e vale mais que 1 unidade inteira.
     - Obs.: ____________________
 
-- [ ] **9N1.7_q065** (verdadeiro ou falso, média, fonte: publica) Dois retângulos iguais divididos em 5 partes, com todas as partes pintadas, representam a fração (10/5) ou 2 inteiros.
+- [ ] **9N1.7_q065** (verdadeiro ou falso, média, fonte: autoral) Dois retângulos iguais divididos em 5 partes, com todas as partes pintadas, representam a fração (10/5) ou 2 inteiros.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! São 10 partes pintadas de figuras divididas em 5 partes cada, ou seja, (10/5) = 2.
     - Erro: Cada retângulo tem 5 partes, totalizando 10 partes pintadas: (10/5) = 2 inteiros.
     - Obs.: ____________________
 
-- [ ] **9N1.7_q066** (múltipla escolha, difícil, fonte: publica) Um retângulo foi dividido em 3 faixas verticais iguais. A primeira faixa foi dividida ao meio e apenas 1 dessas metades foi pintada. Qual fração do retângulo inteiro está pintada?
+- [ ] **9N1.7_q066** (múltipla escolha, difícil, fonte: autoral) Um retângulo foi dividido em 3 faixas verticais iguais. A primeira faixa foi dividida ao meio e apenas 1 dessas metades foi pintada. Qual fração do retângulo inteiro está pintada?
     - A) (1/6)  **(correta)**
     - B) (1/3) (por que está errada: 1/3 seria a faixa vertical inteira pintada, e não apenas a metade dela.)
     - C) (1/2) (por que está errada: 1/2 seria metade do retângulo inteiro, e não metade de uma das três faixas.)
@@ -2256,7 +2256,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/6). Metade de (1/3) equivale a dividir o retângulo todo em 3 × 2 = 6 partes iguais, pintando 1 parte.
     - Obs.: ____________________
 
-- [ ] **9N1.7_q067** (múltipla escolha, difícil, contextualizada, fonte: publica) Para uma festa, foram compradas 4 barras de chocolate iguais, cada uma dividida em 6 quadradinhos. Após a festa, sobraram 3 barras inteiras e 2 quadradinhos da quarta barra. Qual fração irredutível representa a quantidade de barras que SOBROU?
+- [ ] **9N1.7_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Para uma festa, foram compradas 4 barras de chocolate iguais, cada uma dividida em 6 quadradinhos. Após a festa, sobraram 3 barras inteiras e 2 quadradinhos da quarta barra. Qual fração irredutível representa a quantidade de barras que SOBROU?
     - A) (20/24) (por que está errada: Essa é a fração em relação ao total das 4 barras juntas (20 de 24 quadradinhos), e não em relação a 1 barra.)
     - B) (5/6) (por que está errada: 5/6 é menor que 1 inteiro, mas sobraram mais de 3 barras inteiras.)
     - C) (10/3)  **(correta)**
@@ -2265,7 +2265,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (10/3). Cada barra tem 6 quadradinhos; sobraram 18 + 2 = 20 quadradinhos, formando (20/6), que simplifica por 2 para (10/3).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q068** (múltipla escolha, difícil, fonte: publica) Em uma figura formada por 8 triângulos iguais, 6 estão pintados. Se dividirmos cada triângulo ao meio, quantos triângulos menores ficarão pintados e qual será a fração equivalente?
+- [ ] **9N1.7_q068** (múltipla escolha, difícil, fonte: autoral) Em uma figura formada por 8 triângulos iguais, 6 estão pintados. Se dividirmos cada triângulo ao meio, quantos triângulos menores ficarão pintados e qual será a fração equivalente?
     - A) 6 triângulos menores; (6/16) (por que está errada: O total de triângulos dobrou para 16, então os 6 pintados também dobram para 12.)
     - B) 12 triângulos menores; (12/8) (por que está errada: O denominador também precisa dobrar para 16, pois agora há 16 triângulos menores na figura.)
     - C) 3 triângulos menores; (3/4) (por que está errada: Ao dividir ao meio, a quantidade de triângulos dobra em vez de diminuir pela metade.)
@@ -2274,7 +2274,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 12 triângulos menores; (12/16). Multiplicando numerador e denominador por 2, temos (12/16).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q069** (numérica, difícil, fonte: publica) Quatro quadrados iguais foram divididos em 8 triângulos cada um. Três quadrados estão totalmente pintados e o quarto tem 6 triângulos pintados. Escreva a fração imprópria irredutível que representa o total pintado.
+- [ ] **9N1.7_q069** (numérica, difícil, fonte: autoral) Quatro quadrados iguais foram divididos em 8 triângulos cada um. Três quadrados estão totalmente pintados e o quarto tem 6 triângulos pintados. Escreva a fração imprópria irredutível que representa o total pintado.
     - Resposta: **15/4** (forma pedida: fracao_irredutivel)
     - Erro previsto 3/4: Considerou só o quarto quadrado: 6 de 8 triângulos, que dá 3/4.
     - Erro previsto 30/32: Usou o total de triângulos dos 4 quadrados (32) no denominador em vez de 8.
@@ -2282,7 +2282,7 @@ Obs.: ____________________
     - Erro: O total de partes pintadas é 24 + 6 = 30, e cada quadrado tem 8 partes: (30/8) = (15/4).
     - Obs.: ____________________
 
-- [ ] **9N1.7_q070** (verdadeiro ou falso, difícil, fonte: publica) Se um círculo é dividido em 4 partes desiguais (umas maiores e outras menores) e 1 parte é pintada, essa parte pintada representa exatamente 1/4 do círculo.
+- [ ] **9N1.7_q070** (verdadeiro ou falso, difícil, fonte: autoral) Se um círculo é dividido em 4 partes desiguais (umas maiores e outras menores) e 1 parte é pintada, essa parte pintada representa exatamente 1/4 do círculo.
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Para representar uma fração como 1/4, a figura precisa ser dividida em partes exatamente iguais.
     - Erro: É falso. O conceito de fração exige que o inteiro seja dividido em partes de mesmo tamanho (áreas iguais).
@@ -2408,7 +2408,7 @@ Obs.: ____________________
     - Erro: É falso. De (2/3) para (4/9), o numerador foi multiplicado por 2 e o denominador por 3. Frações equivalentes multiplicam os dois pelo mesmo número: (2/3) = (4/6).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q051** (múltipla escolha, fácil, fonte: publica) Qual fração é equivalente a (2/3)?
+- [ ] **9N1.8_q051** (múltipla escolha, fácil, fonte: autoral) Qual fração é equivalente a (2/3)?
     - A) (4/6)  **(correta)**
     - B) (2/6) (por que está errada: Apenas o denominador foi multiplicado por 2, enquanto o numerador permaneceu 2.)
     - C) (4/3) (por que está errada: Apenas o numerador foi multiplicado por 2, enquanto o denominador permaneceu 3.)
@@ -2417,7 +2417,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (4/6). Para obter uma fração equivalente, multiplique cima e baixo pelo mesmo número (× 2).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q052** (múltipla escolha, fácil, fonte: publica) Qual é a forma irredutível da fração (12/18)?
+- [ ] **9N1.8_q052** (múltipla escolha, fácil, fonte: autoral) Qual é a forma irredutível da fração (12/18)?
     - A) (6/9) (por que está errada: 6/9 é equivalente, mas ainda pode ser simplificada por 3.)
     - B) (2/3)  **(correta)**
     - C) (3/4) (por que está errada: Houve erro na divisão dos termos por 6.)
@@ -2426,7 +2426,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (2/3). Divida 12 e 18 pelo maior divisor comum (6) para tornar a fração irredutível.
     - Obs.: ____________________
 
-- [ ] **9N1.8_q053** (múltipla escolha, fácil, contextualizada, fonte: publica) Ana acertou (3/5) das questões de um simulado e Bruno acertou (6/10) do mesmo simulado. Quem acertou mais questões?
+- [ ] **9N1.8_q053** (múltipla escolha, fácil, contextualizada, fonte: autoral) Ana acertou (3/5) das questões de um simulado e Bruno acertou (6/10) do mesmo simulado. Quem acertou mais questões?
     - A) Ana acertou mais questões. (por que está errada: As duas frações representam exatamente a mesma proporção do simulado.)
     - B) Bruno acertou mais questões. (por que está errada: Embora 6 e 10 sejam números maiores, 6/10 simplificado por 2 é igual a 3/5.)
     - C) Os dois acertaram a mesma quantidade de questões.  **(correta)**
@@ -2435,7 +2435,7 @@ Obs.: ____________________
     - Erro: A resposta certa é que os dois acertaram a mesma quantidade, pois (3/5) = (6/10).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q054** (múltipla escolha, fácil, fonte: publica) Qual valor de x torna verdadeira a igualdade (3/4) = (x/20)?
+- [ ] **9N1.8_q054** (múltipla escolha, fácil, fonte: autoral) Qual valor de x torna verdadeira a igualdade (3/4) = (x/20)?
     - A) 12 (por que está errada: 12/20 simplifica para 3/5, e não 3/4.)
     - B) 16 (por que está errada: 16/20 simplifica para 4/5, e não 3/4.)
     - C) 19 (por que está errada: Foi somado 16 ao numerador (3 + 16 = 19) em vez de multiplicar por 5.)
@@ -2444,7 +2444,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 15. De 4 para 20 multiplicamos por 5; fazendo o mesmo no numerador: 3 × 5 = 15.
     - Obs.: ____________________
 
-- [ ] **9N1.8_q055** (numérica, fácil, fonte: publica) Simplifique a fração (15/25) até obter sua forma irredutível.
+- [ ] **9N1.8_q055** (numérica, fácil, fonte: autoral) Simplifique a fração (15/25) até obter sua forma irredutível.
     - Resposta: **3/5** (forma pedida: fracao_irredutivel)
     - Erro previsto 5/3: Inverteu numerador e denominador após simplificar.
     - Erro previsto 3/25: Dividiu só o numerador por 5 e não o denominador.
@@ -2452,7 +2452,7 @@ Obs.: ____________________
     - Erro: Divida numerador e denominador por 5: 15 ÷ 5 = 3 e 25 ÷ 5 = 5, resultando em (3/5).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q056** (numérica, fácil, contextualizada, fonte: publica) Em uma turma de 24 alunos, 18 entregaram o trabalho no prazo. Escreva a fração irredutível que representa os alunos que entregaram o trabalho no prazo.
+- [ ] **9N1.8_q056** (numérica, fácil, contextualizada, fonte: autoral) Em uma turma de 24 alunos, 18 entregaram o trabalho no prazo. Escreva a fração irredutível que representa os alunos que entregaram o trabalho no prazo.
     - Resposta: **3/4** (forma pedida: fracao_irredutivel)
     - Erro previsto 3/24: Dividiu só o numerador por 6 e não o denominador.
     - Erro previsto 1/4: Calculou a fração dos alunos que não entregaram (6/24 = 1/4).
@@ -2460,7 +2460,7 @@ Obs.: ____________________
     - Erro: Escreva (18/24) e divida numerador e denominador por 6 para obter (3/4).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q057** (múltipla escolha, média, fonte: publica) Qual das frações abaixo NÃO é equivalente a (4/7)?
+- [ ] **9N1.8_q057** (múltipla escolha, média, fonte: autoral) Qual das frações abaixo NÃO é equivalente a (4/7)?
     - A) (8/14) (por que está errada: 8/14 é equivalente, pois resulta de multiplicar 4/7 por 2.)
     - B) (12/24)  **(correta)**
     - C) (20/35) (por que está errada: 20/35 é equivalente, pois resulta de multiplicar 4/7 por 5.)
@@ -2469,7 +2469,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (12/24). Todas as outras são múltiplos de (4/7), enquanto (12/24) equivale a (1/2).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q058** (múltipla escolha, média, contextualizada, fonte: publica) Para fazer um suco, Carla usou (3/4) de litro de água. Qual fração equivalente com denominador 100 representa essa mesma quantidade de água?
+- [ ] **9N1.8_q058** (múltipla escolha, média, contextualizada, fonte: autoral) Para fazer um suco, Carla usou (3/4) de litro de água. Qual fração equivalente com denominador 100 representa essa mesma quantidade de água?
     - A) (30/100) (por que está errada: 30/100 equivale a 3/10, e não 3/4.)
     - B) (25/100) (por que está errada: 25/100 equivale a 1/4, e não 3/4.)
     - C) (75/100)  **(correta)**
@@ -2478,7 +2478,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (75/100). Multiplique numerador e denominador de (3/4) por 25.
     - Obs.: ____________________
 
-- [ ] **9N1.8_q059** (múltipla escolha, média, fonte: publica) Reduzindo as frações (2/3) e (3/4) ao mesmo denominador comum positivo menor possível, quais frações obtemos?
+- [ ] **9N1.8_q059** (múltipla escolha, média, fonte: autoral) Reduzindo as frações (2/3) e (3/4) ao mesmo denominador comum positivo menor possível, quais frações obtemos?
     - A) (8/12) e (9/12)  **(correta)**
     - B) (2/12) e (3/12) (por que está errada: Os numeradores originais foram mantidos sem multiplicar pelos fatores correspondentes.)
     - C) (6/12) e (9/12) (por que está errada: O primeiro numerador deveria ser 2 × 4 = 8, e não 6.)
@@ -2487,7 +2487,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (8/12) e (9/12). Use o denominador comum 12: 2 × 4 = 8 e 3 × 3 = 9.
     - Obs.: ____________________
 
-- [ ] **9N1.8_q060** (múltipla escolha, média, fonte: publica) Qual é a fração irredutível equivalente a (36/48)?
+- [ ] **9N1.8_q060** (múltipla escolha, média, fonte: autoral) Qual é a fração irredutível equivalente a (36/48)?
     - A) (6/8) (por que está errada: 6/8 é equivalente, mas ainda pode ser dividida por 2.)
     - B) (9/12) (por que está errada: 9/12 é equivalente, mas ainda pode ser dividida por 3.)
     - C) (2/3) (por que está errada: Houve erro na divisão por 12 (36 ÷ 12 = 3, e não 2).)
@@ -2496,7 +2496,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/4). Simplifique (36/48) dividindo numerador e denominador por 12.
     - Obs.: ____________________
 
-- [ ] **9N1.8_q061** (múltipla escolha, média, contextualizada, fonte: publica) Em uma receita de bolo, a xícara medidora marca apenas em oitavos. Para medir (3/2) de xícara de farinha, quantos oitavos de xícara devem ser usados?
+- [ ] **9N1.8_q061** (múltipla escolha, média, contextualizada, fonte: autoral) Em uma receita de bolo, a xícara medidora marca apenas em oitavos. Para medir (3/2) de xícara de farinha, quantos oitavos de xícara devem ser usados?
     - A) 6 (por que está errada: 6/8 equivale a 3/4, que é metade de 3/2.)
     - B) 12  **(correta)**
     - C) 4 (por que está errada: 4/8 equivale a 1/2, e não 3/2.)
@@ -2505,7 +2505,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 12. Como 2 × 4 = 8, multiplique o numerador 3 por 4: 3 × 4 = 12 oitavos.
     - Obs.: ____________________
 
-- [ ] **9N1.8_q062** (numérica, média, fonte: publica) Determine o valor de y na equivalência (5/8) = (35/y).
+- [ ] **9N1.8_q062** (numérica, média, fonte: autoral) Determine o valor de y na equivalência (5/8) = (35/y).
     - Resposta: **56** (forma pedida: decimal)
     - Erro previsto 38: Somou 30 ao denominador em vez de multiplicar 8 por 7.
     - Erro previsto 40: Multiplicou 8 por 5 em vez de multiplicar 8 por 7.
@@ -2513,7 +2513,7 @@ Obs.: ____________________
     - Erro: Observe que 35 ÷ 5 = 7. Multiplique o denominador 8 por 7 para encontrar y = 56.
     - Obs.: ____________________
 
-- [ ] **9N1.8_q063** (numérica, média, fonte: publica) Escreva a fração irredutível equivalente a (42/70).
+- [ ] **9N1.8_q063** (numérica, média, fonte: autoral) Escreva a fração irredutível equivalente a (42/70).
     - Resposta: **3/5** (forma pedida: fracao_irredutivel)
     - Erro previsto 21/70: Dividiu só o numerador por 2 (42 ÷ 2 = 21) e não o denominador.
     - Erro previsto 6/70: Dividiu só o numerador por 7 (42 ÷ 7 = 6) e não o denominador.
@@ -2521,19 +2521,19 @@ Obs.: ____________________
     - Erro: Divida numerador e denominador por 14: 42 ÷ 14 = 3 e 70 ÷ 14 = 5, formando (3/5).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q064** (verdadeiro ou falso, média, fonte: publica) As frações (14/21) e (10/15) são equivalentes entre si.
+- [ ] **9N1.8_q064** (verdadeiro ou falso, média, fonte: autoral) As frações (14/21) e (10/15) são equivalentes entre si.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Simplificando (14/21) por 7 obtemos (2/3), e simplificando (10/15) por 5 também obtemos (2/3).
     - Erro: Ambas se reduzem à mesma fração irredutível (2/3), portanto são equivalentes.
     - Obs.: ____________________
 
-- [ ] **9N1.8_q065** (verdadeiro ou falso, média, fonte: publica) Ao multiplicar o numerador e o denominador da fração (2/5) por 4, obtemos a fração equivalente (8/20).
+- [ ] **9N1.8_q065** (verdadeiro ou falso, média, fonte: autoral) Ao multiplicar o numerador e o denominador da fração (2/5) por 4, obtemos a fração equivalente (8/20).
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Multiplicando cima e baixo por 4 temos 2 × 4 = 8 e 5 × 4 = 20, formando (8/20).
     - Erro: Multiplicar numerador e denominador pelo mesmo número (4) preserva o valor da fração: (8/20).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q066** (múltipla escolha, difícil, fonte: publica) Uma fração equivalente a (3/5) tem a soma de seu numerador com seu denominador igual a 64. Qual é essa fração?
+- [ ] **9N1.8_q066** (múltipla escolha, difícil, fonte: autoral) Uma fração equivalente a (3/5) tem a soma de seu numerador com seu denominador igual a 64. Qual é essa fração?
     - A) (24/40)  **(correta)**
     - B) (20/44) (por que está errada: 20 + 44 = 64, mas 20/44 simplifica para 5/11, e não 3/5.)
     - C) (30/50) (por que está errada: 30/50 é equivalente a 3/5, mas a soma 30 + 50 é 80, e não 64.)
@@ -2542,7 +2542,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (24/40). A soma base é 3 + 5 = 8; como 64 ÷ 8 = 8, multiplique cima e baixo por 8.
     - Obs.: ____________________
 
-- [ ] **9N1.8_q067** (múltipla escolha, difícil, contextualizada, fonte: publica) Três amigos compraram barras de chocolate iguais. Pedro comeu (4/6) da sua, Lucas comeu (6/9) da sua e Mateus comeu (8/15) da sua. Quais amigos comeram exatamente a mesma quantidade?
+- [ ] **9N1.8_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Três amigos compraram barras de chocolate iguais. Pedro comeu (4/6) da sua, Lucas comeu (6/9) da sua e Mateus comeu (8/15) da sua. Quais amigos comeram exatamente a mesma quantidade?
     - A) Lucas e Mateus (por que está errada: 6/9 equivale a 2/3, enquanto 8/15 não equivale a 2/3.)
     - B) Pedro e Mateus (por que está errada: 4/6 equivale a 2/3, que é diferente de 8/15.)
     - C) Pedro e Lucas  **(correta)**
@@ -2551,7 +2551,7 @@ Obs.: ____________________
     - Erro: A resposta certa é Pedro e Lucas. Simplificando as frações: (4/6) = (2/3) e (6/9) = (2/3).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q068** (múltipla escolha, difícil, fonte: publica) Qual é a fração irredutível equivalente a (108/144)?
+- [ ] **9N1.8_q068** (múltipla escolha, difícil, fonte: autoral) Qual é a fração irredutível equivalente a (108/144)?
     - A) (9/12) (por que está errada: 9/12 ainda pode ser simplificada por 3.)
     - B) (2/3) (por que está errada: Houve erro na simplificação (108 ÷ 36 = 3, e não 2).)
     - C) (6/8) (por que está errada: 6/8 ainda pode ser simplificada por 2.)
@@ -2560,7 +2560,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/4). Divida 108 e 144 sucessivamente por 2 e por 3 (ou direto por 36) até chegar a (3/4).
     - Obs.: ____________________
 
-- [ ] **9N1.8_q069** (numérica, difícil, fonte: publica) Uma fração equivalente a (4/9) tem denominador igual a 108. Qual é o numerador dessa fração?
+- [ ] **9N1.8_q069** (numérica, difícil, fonte: autoral) Uma fração equivalente a (4/9) tem denominador igual a 108. Qual é o numerador dessa fração?
     - Resposta: **48** (forma pedida: decimal)
     - Erro previsto 12: Encontrou o fator multiplicativo (108 ÷ 9 = 12), mas esqueceu de multiplicar por 4.
     - Erro previsto 243: Multiplicou 9 × 108 ÷ 4 em vez de 4 × 108 ÷ 9.
@@ -2568,7 +2568,7 @@ Obs.: ____________________
     - Erro: Divida 108 por 9 para achar o fator (12) e multiplique pelo numerador 4: 4 × 12 = 48.
     - Obs.: ____________________
 
-- [ ] **9N1.8_q070** (verdadeiro ou falso, difícil, fonte: publica) Existe uma fração equivalente a (3/7) cujo denominador é 50.
+- [ ] **9N1.8_q070** (verdadeiro ou falso, difícil, fonte: autoral) Existe uma fração equivalente a (3/7) cujo denominador é 50.
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Como 3/7 já é irredutível e 50 não é múltiplo de 7, nenhuma fração equivalente a 3/7 tem denominador 50.
     - Erro: É falso. Como 3/7 é irredutível, todos os denominadores equivalentes precisam ser múltiplos de 7, e 50 não é divisível por 7.
@@ -2598,7 +2598,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 75%. Multiplicando cima e baixo de (3/4) por 25 obtemos (75/100) = 75%.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q051** (múltipla escolha, fácil, fonte: publica) Qual número decimal é equivalente à fração (3/10)?
+- [ ] **9N1.9_q051** (múltipla escolha, fácil, fonte: autoral) Qual número decimal é equivalente à fração (3/10)?
     - A) 0,3  **(correta)**
     - B) 0,03 (por que está errada: 0,03 equivale a 3/100 (três centésimos).)
     - C) 3,0 (por que está errada: 3,0 equivale a 30/10 (três inteiros).)
@@ -2607,7 +2607,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,3. A fração (3/10) representa três décimos, escrito como 0,3.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q052** (múltipla escolha, fácil, fonte: publica) Qual fração irredutível é equivalente ao número decimal 0,5?
+- [ ] **9N1.9_q052** (múltipla escolha, fácil, fonte: autoral) Qual fração irredutível é equivalente ao número decimal 0,5?
     - A) (1/5) (por que está errada: 1/5 equivale a 0,2, e não 0,5.)
     - B) (1/2)  **(correta)**
     - C) (5/1) (por que está errada: 5/1 equivale a 5 inteiros.)
@@ -2616,7 +2616,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/2). Escreva 0,5 como (5/10) e simplifique por 5.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q053** (múltipla escolha, fácil, contextualizada, fonte: publica) Uma garrafa contém (1/4) de litro de suco. Qual número decimal representa essa quantidade em litros?
+- [ ] **9N1.9_q053** (múltipla escolha, fácil, contextualizada, fonte: autoral) Uma garrafa contém (1/4) de litro de suco. Qual número decimal representa essa quantidade em litros?
     - A) 0,4 L (por que está errada: 0,4 equivale a 4/10 (ou 2/5), e não 1/4.)
     - B) 1,4 L (por que está errada: 1,4 equivale a 14/10, que é maior que 1 litro.)
     - C) 0,25 L  **(correta)**
@@ -2625,7 +2625,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,25 L. Divida 1 por 4: 1 ÷ 4 = 0,25.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q054** (múltipla escolha, fácil, fonte: publica) Qual número decimal corresponde a 75%?
+- [ ] **9N1.9_q054** (múltipla escolha, fácil, fonte: autoral) Qual número decimal corresponde a 75%?
     - A) 7,5 (por que está errada: 7,5 equivale a 750%.)
     - B) 0,075 (por que está errada: 0,075 equivale a 7,5%.)
     - C) 75,0 (por que está errada: 75,0 equivale a 7.500%.)
@@ -2634,7 +2634,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,75. Para passar de porcentagem para decimal, divida por 100: 75 ÷ 100 = 0,75.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q055** (numérica, fácil, fonte: publica) Converta a fração (3/5) para a forma decimal.
+- [ ] **9N1.9_q055** (numérica, fácil, fonte: autoral) Converta a fração (3/5) para a forma decimal.
     - Resposta: **0,6** (forma pedida: decimal)
     - Erro previsto 0,35: Apenas juntou o 3 e o 5 após a vírgula em vez de dividir 3 por 5.
     - Erro previsto 3,5: Separou numerador e denominador por vírgula.
@@ -2642,7 +2642,7 @@ Obs.: ____________________
     - Erro: Divida 3 por 5 (ou escreva (6/10)) para obter 0,6.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q056** (numérica, fácil, contextualizada, fonte: publica) Em uma loja, um produto teve desconto de 20%. Escreva essa porcentagem na forma de fração irredutível.
+- [ ] **9N1.9_q056** (numérica, fácil, contextualizada, fonte: autoral) Em uma loja, um produto teve desconto de 20%. Escreva essa porcentagem na forma de fração irredutível.
     - Resposta: **1/5** (forma pedida: fracao_irredutivel)
     - Erro previsto 1/100: Leu 20% como 1/100, usando só o 1 do 20.
     - Erro previsto 1/20: Colocou 20 no denominador em vez de simplificar 20/100.
@@ -2650,7 +2650,7 @@ Obs.: ____________________
     - Erro: Escreva 20% como (20/100) e divida numerador e denominador por 20 para obter (1/5).
     - Obs.: ____________________
 
-- [ ] **9N1.9_q057** (múltipla escolha, média, fonte: publica) Qual porcentagem é equivalente à fração (3/8)?
+- [ ] **9N1.9_q057** (múltipla escolha, média, fonte: autoral) Qual porcentagem é equivalente à fração (3/8)?
     - A) 38% (por que está errada: Os algarismos 3 e 8 foram apenas justapostos.)
     - B) 37,5%  **(correta)**
     - C) 3,75% (por que está errada: A vírgula foi deslocada apenas uma casa em vez de duas ao multiplicar por 100.)
@@ -2659,7 +2659,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 37,5%. Calcule 3 ÷ 8 = 0,375 e multiplique por 100%.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q058** (múltipla escolha, média, contextualizada, fonte: publica) Em uma bateria de celular carregada até 0,45 de sua capacidade total, qual porcentagem da bateria está carregada?
+- [ ] **9N1.9_q058** (múltipla escolha, média, contextualizada, fonte: autoral) Em uma bateria de celular carregada até 0,45 de sua capacidade total, qual porcentagem da bateria está carregada?
     - A) 4,5% (por que está errada: 4,5% corresponde a 0,045.)
     - B) 0,45% (por que está errada: Faltou multiplicar o número decimal por 100.)
     - C) 45%  **(correta)**
@@ -2668,7 +2668,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 45%. Multiplique o decimal 0,45 por 100 para encontrar a porcentagem: 45%.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q059** (múltipla escolha, média, fonte: publica) Qual fração irredutível corresponde ao número decimal 1,25?
+- [ ] **9N1.9_q059** (múltipla escolha, média, fonte: autoral) Qual fração irredutível corresponde ao número decimal 1,25?
     - A) (5/4)  **(correta)**
     - B) (125/100) (por que está errada: 125/100 é equivalente, mas não está na forma irredutível.)
     - C) (6/5) (por que está errada: 6/5 equivale a 1,2, e não 1,25.)
@@ -2677,7 +2677,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (5/4). Escreva 1,25 como (125/100) e simplifique por 25.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q060** (múltipla escolha, média, fonte: publica) Qual número decimal é equivalente à fração (7/20)?
+- [ ] **9N1.9_q060** (múltipla escolha, média, fonte: autoral) Qual número decimal é equivalente à fração (7/20)?
     - A) 0,7 (por que está errada: 0,7 equivale a 7/10, e não 7/20.)
     - B) 0,035 (por que está errada: 0,035 equivale a 7/200.)
     - C) 3,5 (por que está errada: 3,5 equivale a 7/2.)
@@ -2686,7 +2686,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,35. Transforme o denominador em 100 multiplicando por 5: (35/100) = 0,35.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q061** (múltipla escolha, média, contextualizada, fonte: publica) Uma pesquisa mostrou que 0,6 dos moradores de um bairro usam transporte público. Qual fração irredutível representa essa parcela dos moradores?
+- [ ] **9N1.9_q061** (múltipla escolha, média, contextualizada, fonte: autoral) Uma pesquisa mostrou que 0,6 dos moradores de um bairro usam transporte público. Qual fração irredutível representa essa parcela dos moradores?
     - A) (6/10) (por que está errada: 6/10 é equivalente, mas ainda pode ser simplificada por 2.)
     - B) (3/5)  **(correta)**
     - C) (1/6) (por que está errada: 1/6 equivale a aproximadamente 0,166..., e não 0,6.)
@@ -2695,7 +2695,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/5). Escreva 0,6 como (6/10) e divida numerador e denominador por 2.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q062** (numérica, média, fonte: publica) Converta o número decimal 0,36 para fração irredutível.
+- [ ] **9N1.9_q062** (numérica, média, fonte: autoral) Converta o número decimal 0,36 para fração irredutível.
     - Resposta: **9/25** (forma pedida: fracao_irredutivel)
     - Erro previsto 36/10: Usou o denominador 10 em vez de 100: leu 0,36 como décimos.
     - Erro previsto 36/50: Dividiu o denominador por 2 e não o numerador (36/50).
@@ -2703,7 +2703,7 @@ Obs.: ____________________
     - Erro: Escreva 0,36 como (36/100) e divida cima e baixo por 4: (9/25).
     - Obs.: ____________________
 
-- [ ] **9N1.9_q063** (numérica, média, fonte: publica) Qual é a representação decimal da fração (9/4)?
+- [ ] **9N1.9_q063** (numérica, média, fonte: autoral) Qual é a representação decimal da fração (9/4)?
     - Resposta: **2,25** (forma pedida: decimal)
     - Erro previsto 2,1: Deixou o resto 1 após a vírgula em vez de continuar a divisão (10 ÷ 4 = 2,5).
     - Erro previsto 0,225: Deslocou a vírgula uma casa para a esquerda.
@@ -2711,19 +2711,19 @@ Obs.: ____________________
     - Erro: Divida 9 por 4: 9 ÷ 4 = 2,25.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q064** (verdadeiro ou falso, média, fonte: publica) A fração (1/3) tem como representação decimal a dízima periódica 0,333...
+- [ ] **9N1.9_q064** (verdadeiro ou falso, média, fonte: autoral) A fração (1/3) tem como representação decimal a dízima periódica 0,333...
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Ao dividir 1 por 3, o quociente repete o algarismo 3 infinitamente: 0,333...
     - Erro: Dividindo 1 por 3, obtemos o resto 1 repetidamente, gerando a dízima periódica 0,333...
     - Obs.: ____________________
 
-- [ ] **9N1.9_q065** (verdadeiro ou falso, média, fonte: publica) A porcentagem 8% é equivalente ao número decimal 0,08.
+- [ ] **9N1.9_q065** (verdadeiro ou falso, média, fonte: autoral) A porcentagem 8% é equivalente ao número decimal 0,08.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! 8% significa 8/100, que dividido resulta exatamente em 0,08.
     - Erro: Como 8% = 8/100, deslocamos a vírgula duas casas para a esquerda e obtemos 0,08.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q066** (múltipla escolha, difícil, fonte: publica) Qual fração irredutível gera a dízima periódica simples 0,444...?
+- [ ] **9N1.9_q066** (múltipla escolha, difícil, fonte: autoral) Qual fração irredutível gera a dízima periódica simples 0,444...?
     - A) (4/9)  **(correta)**
     - B) (4/10) (por que está errada: 4/10 é o decimal exato 0,4, sem repetição infinita.)
     - C) (2/5) (por que está errada: 2/5 também é o decimal exato 0,4.)
@@ -2732,7 +2732,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (4/9). Para dízimas periódicas simples de um algarismo repetido, o denominador da geratriz é 9.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q067** (múltipla escolha, difícil, contextualizada, fonte: publica) Em uma loja, um desconto de 12,5% foi anunciado em um cartaz. Qual fração irredutível representa esse desconto?
+- [ ] **9N1.9_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Em uma loja, um desconto de 12,5% foi anunciado em um cartaz. Qual fração irredutível representa esse desconto?
     - A) (1/4) (por que está errada: 1/4 equivale a 25%, que é o dobro de 12,5%.)
     - B) (1/12) (por que está errada: 1/12 equivale a aproximadamente 8,33%.)
     - C) (1/8)  **(correta)**
@@ -2741,7 +2741,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/8). Escreva 12,5% como (125/1000) e simplifique por 125.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q068** (múltipla escolha, difícil, fonte: publica) Qual sequência apresenta três representações equivalentes do mesmo número racional?
+- [ ] **9N1.9_q068** (múltipla escolha, difícil, fonte: autoral) Qual sequência apresenta três representações equivalentes do mesmo número racional?
     - A) (3/5) ; 0,35 ; 35% (por que está errada: 3/5 equivale a 0,6 e 60%, e não 0,35.)
     - B) (5/8) ; 0,625 ; 6,25% (por que está errada: 0,625 equivale a 62,5%, e não 6,25%.)
     - C) (2/25) ; 0,8 ; 80% (por que está errada: 2/25 equivale a 0,08 e 8%, e não 0,8.)
@@ -2750,7 +2750,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (7/8) ; 0,875 ; 87,5%. Todas representam o mesmo valor racional.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q069** (numérica, difícil, fonte: publica) Determine a fração geratriz irredutível da dízima periódica 0,151515...
+- [ ] **9N1.9_q069** (numérica, difícil, fonte: autoral) Determine a fração geratriz irredutível da dízima periódica 0,151515...
     - Resposta: **5/33** (forma pedida: fracao_irredutivel)
     - Erro previsto 5/99: Dividiu só o numerador por 3 e não o denominador.
     - Erro previsto 15/100: Tratou a dízima como decimal exato 0,15.
@@ -2758,7 +2758,7 @@ Obs.: ____________________
     - Erro: Como o período 15 tem dois algarismos, a geratriz é (15/99). Simplificando por 3: (5/33).
     - Obs.: ____________________
 
-- [ ] **9N1.9_q070** (verdadeiro ou falso, difícil, fonte: publica) A fração (7/15) possui representação decimal exata (finita).
+- [ ] **9N1.9_q070** (verdadeiro ou falso, difícil, fonte: autoral) A fração (7/15) possui representação decimal exata (finita).
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Como o denominador 15 tem o fator primo 3 (além de 5), a divisão 7 ÷ 15 gera uma dízima periódica (0,4666...).
     - Erro: É falso. Frações irredutíveis só têm decimal exato quando o denominador possui apenas fatores primos 2 e/ou 5; como 15 = 3 × 5, gera dízima.
@@ -2797,7 +2797,7 @@ Obs.: ____________________
     - Erro: A resposta certa é Tiago, Mateus e Lucas. Com denominador comum 12: (5/6) = (10/12) (1º), (3/4) = (9/12) (2º) e (2/3) = (8/12) (3º).
     - Obs.: ____________________
 
-- [ ] **9N1.4_q051** (múltipla escolha, fácil, fonte: publica) Qual dos números abaixo é maior que 0,6?
+- [ ] **9N1.4_q051** (múltipla escolha, fácil, fonte: autoral) Qual dos números abaixo é maior que 0,6?
     - A) 0,65  **(correta)**
     - B) 0,58 (por que está errada: Comparando os décimos, 5 décimos é menor que 6 décimos (0,58 < 0,60).)
     - C) 0,09 (por que está errada: 0,09 tem 0 décimos, sendo menor que 0,60.)
@@ -2806,7 +2806,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,65. Compare a casa dos décimos: 65 centésimos é maior que 60 centésimos (0,6).
     - Obs.: ____________________
 
-- [ ] **9N1.4_q052** (múltipla escolha, fácil, fonte: publica) Qual é a ordem crescente dos números −3, 2, −5 e 0?
+- [ ] **9N1.4_q052** (múltipla escolha, fácil, fonte: autoral) Qual é a ordem crescente dos números −3, 2, −5 e 0?
     - A) 0, 2, −3, −5 (por que está errada: Os números positivos foram colocados antes dos negativos.)
     - B) −3, −5, 0, 2 (por que está errada: Nos negativos, quanto mais distante do zero, menor é o número (−5 < −3).)
     - C) −5, −3, 0, 2  **(correta)**
@@ -2815,7 +2815,7 @@ Obs.: ____________________
     - Erro: A resposta certa é −5, −3, 0, 2. Números negativos ficam à esquerda do zero, sendo −5 menor que −3.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q053** (múltipla escolha, fácil, contextualizada, fonte: publica) Em uma competição de salto em distância, Ana saltou 3,45 m, Bia saltou 3,5 m e Carla saltou 3,42 m. Quem deu o salto mais longo?
+- [ ] **9N1.4_q053** (múltipla escolha, fácil, contextualizada, fonte: autoral) Em uma competição de salto em distância, Ana saltou 3,45 m, Bia saltou 3,5 m e Carla saltou 3,42 m. Quem deu o salto mais longo?
     - A) Bia  **(correta)**
     - B) Ana (por que está errada: 3,45 m é menor que 3,50 m.)
     - C) Carla (por que está errada: 3,42 m foi o menor salto entre as três.)
@@ -2824,7 +2824,7 @@ Obs.: ____________________
     - Erro: A resposta certa é Bia. Escreva 3,5 como 3,50 para comparar: 3,50 > 3,45 > 3,42.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q054** (múltipla escolha, fácil, fonte: publica) Entre as frações (3/7), (5/7), (1/7) e (6/7), qual delas representa o menor valor?
+- [ ] **9N1.4_q054** (múltipla escolha, fácil, fonte: autoral) Entre as frações (3/7), (5/7), (1/7) e (6/7), qual delas representa o menor valor?
     - A) (3/7) (por que está errada: 3/7 é maior que 1/7.)
     - B) (5/7) (por que está errada: 5/7 é maior que 1/7.)
     - C) (6/7) (por que está errada: 6/7 é a maior fração entre as opções.)
@@ -2833,7 +2833,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/7). Com denominadores iguais, basta comparar os numeradores: 1 < 3 < 5 < 6.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q055** (numérica, fácil, fonte: publica) Qual é o maior número entre 2,38 ; 2,4 ; 2,09 e 2,395? Escreva a resposta na forma decimal.
+- [ ] **9N1.4_q055** (numérica, fácil, fonte: autoral) Qual é o maior número entre 2,38 ; 2,4 ; 2,09 e 2,395? Escreva a resposta na forma decimal.
     - Resposta: **2,4** (forma pedida: decimal)
     - Erro previsto 2,395: Achou que o número com mais algarismos decimais era o maior (395 > 4), sem igualar as casas (2,400 > 2,395).
     - Erro previsto 2,38: Comparou 38 com 4 sem considerar o valor posicional dos décimos.
@@ -2841,7 +2841,7 @@ Obs.: ____________________
     - Erro: Compare a casa dos décimos: 2,4 tem 4 décimos, enquanto os demais têm 3 ou 0 décimos, logo 2,4 é o maior.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q056** (numérica, fácil, contextualizada, fonte: publica) Durante a madrugada, quatro cidades registraram temperaturas de −2 °C, 4 °C, −6 °C e 1 °C. Qual foi a menor temperatura registrada (em °C)? Escreva apenas o número.
+- [ ] **9N1.4_q056** (numérica, fácil, contextualizada, fonte: autoral) Durante a madrugada, quatro cidades registraram temperaturas de −2 °C, 4 °C, −6 °C e 1 °C. Qual foi a menor temperatura registrada (em °C)? Escreva apenas o número.
     - Resposta: **-6** (forma pedida: decimal)
     - Erro previsto -2: Confundiu a ordem dos números negativos (−6 é mais frio que −2).
     - Erro previsto 1: Escolheu o menor número positivo ignorando os negativos.
@@ -2849,7 +2849,7 @@ Obs.: ____________________
     - Erro: Nos números negativos, −6 está mais à esquerda do zero que −2, portanto −6 °C é a menor temperatura.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q057** (múltipla escolha, média, fonte: publica) Qual é a ordem crescente correta dos números (3/4), 0,7 e (4/5)?
+- [ ] **9N1.4_q057** (múltipla escolha, média, fonte: autoral) Qual é a ordem crescente correta dos números (3/4), 0,7 e (4/5)?
     - A) (3/4) < 0,7 < (4/5) (por que está errada: 3/4 equivale a 0,75, que é maior que 0,70.)
     - B) 0,7 < (3/4) < (4/5)  **(correta)**
     - C) (4/5) < (3/4) < 0,7 (por que está errada: Essa é a ordem decrescente (0,80 > 0,75 > 0,70).)
@@ -2858,7 +2858,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,7 < (3/4) < (4/5). Em decimais, temos 0,70 < 0,75 < 0,80.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q058** (múltipla escolha, média, contextualizada, fonte: publica) Em uma corrida, Lucas percorreu (5/8) do trajeto, Marina percorreu 65% e Rafael percorreu 0,6. Quem está mais próximo da linha de chegada?
+- [ ] **9N1.4_q058** (múltipla escolha, média, contextualizada, fonte: autoral) Em uma corrida, Lucas percorreu (5/8) do trajeto, Marina percorreu 65% e Rafael percorreu 0,6. Quem está mais próximo da linha de chegada?
     - A) Lucas (por que está errada: 5/8 equivale a 0,625 (62,5%), que é menor que 65%.)
     - B) Rafael (por que está errada: 0,6 equivale a 60%, sendo o menor percurso entre os três.)
     - C) Marina  **(correta)**
@@ -2867,7 +2867,7 @@ Obs.: ____________________
     - Erro: A resposta certa é Marina. Transformando tudo para decimal: Marina = 0,65, Lucas = 0,625 e Rafael = 0,60.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q059** (múltipla escolha, média, fonte: publica) Na reta numérica, o número racional (-7/4) está localizado entre quais dois números inteiros consecutivos?
+- [ ] **9N1.4_q059** (múltipla escolha, média, fonte: autoral) Na reta numérica, o número racional (-7/4) está localizado entre quais dois números inteiros consecutivos?
     - A) −2 e −1  **(correta)**
     - B) −1 e 0 (por que está errada: Entre −1 e 0 estão frações entre −1 e 0, como −3/4.)
     - C) 1 e 2 (por que está errada: O número é negativo, ficando à esquerda do zero.)
@@ -2876,7 +2876,7 @@ Obs.: ____________________
     - Erro: A resposta certa é −2 e −1. Como (-7/4) = −1,75, ele está entre −2 e −1.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q060** (múltipla escolha, média, fonte: publica) Qual das desigualdades abaixo é VERDADEIRA?
+- [ ] **9N1.4_q060** (múltipla escolha, média, fonte: autoral) Qual das desigualdades abaixo é VERDADEIRA?
     - A) (-2/3) > (-1/3) (por que está errada: −2/3 (−0,666...) está mais à esquerda que −1/3 (−0,333...), logo −2/3 < −1/3.)
     - B) −1,4 > −1,25 (por que está errada: −1,40 está mais à esquerda do zero que −1,25, logo −1,4 < −1,25.)
     - C) (2/5) > (1/2) (por que está errada: 2/5 = 0,4 e 1/2 = 0,5, então 2/5 < 1/2.)
@@ -2885,7 +2885,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (-3/4) < (-1/2), pois −0,75 fica à esquerda de −0,50 na reta numérica.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q061** (múltipla escolha, média, contextualizada, fonte: publica) Três pacotes de arroz pesam (5/2) kg, 2,45 kg e (12/5) kg. Qual é o peso do pacote mais leve?
+- [ ] **9N1.4_q061** (múltipla escolha, média, contextualizada, fonte: autoral) Três pacotes de arroz pesam (5/2) kg, 2,45 kg e (12/5) kg. Qual é o peso do pacote mais leve?
     - A) (5/2) kg (por que está errada: 5/2 kg equivale a 2,50 kg, que é o mais pesado.)
     - B) (12/5) kg  **(correta)**
     - C) 2,45 kg (por que está errada: 2,45 kg é mais pesado que 2,40 kg (12/5 kg).)
@@ -2894,7 +2894,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (12/5) kg. Dividindo 12 por 5 temos 2,40 kg, que é menor que 2,45 kg e 2,50 kg.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q062** (numérica, média, fonte: publica) Qual é o maior número inteiro menor que (17/4)?
+- [ ] **9N1.4_q062** (numérica, média, fonte: autoral) Qual é o maior número inteiro menor que (17/4)?
     - Resposta: **4** (forma pedida: decimal)
     - Erro previsto 5: Arredondou para cima (5 é maior que 4,25).
     - Erro previsto 4,25: Escreveu o próprio valor decimal da fração em vez do número inteiro.
@@ -2902,7 +2902,7 @@ Obs.: ____________________
     - Erro: Divida 17 por 4 para obter 4,25. O maior inteiro à esquerda de 4,25 na reta numérica é 4.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q063** (numérica, média, fonte: publica) Entre os números −0,8 ; (-3/4) ; −0,85 e (-4/5), qual é o MAIOR (mais próximo de zero)? Escreva a resposta na forma decimal.
+- [ ] **9N1.4_q063** (numérica, média, fonte: autoral) Entre os números −0,8 ; (-3/4) ; −0,85 e (-4/5), qual é o MAIOR (mais próximo de zero)? Escreva a resposta na forma decimal.
     - Resposta: **-0,75** (forma pedida: decimal)
     - Erro previsto -0,85: Escolheu o número de maior módulo, mas nos negativos −0,85 é o menor.
     - Erro previsto -0,8: Não converteu −3/4 e comparou só −0,8 e −0,85: escolheu −0,8, mas −0,75 está mais perto de zero.
@@ -2910,19 +2910,19 @@ Obs.: ____________________
     - Erro: Transforme as frações em decimais: (-3/4) = −0,75 e (-4/5) = −0,80. O maior deles é −0,75.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q064** (verdadeiro ou falso, média, fonte: publica) Na reta numérica, a fração (5/6) está localizada mais próxima de 1 do que a fração (3/4).
+- [ ] **9N1.4_q064** (verdadeiro ou falso, média, fonte: autoral) Na reta numérica, a fração (5/6) está localizada mais próxima de 1 do que a fração (3/4).
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Falta (1/6) para (5/6) chegar a 1, enquanto falta (1/4) para (3/4); como (1/6) < (1/4), (5/6) está mais perto de 1.
     - Erro: Comparando os decimais: (5/6) ≈ 0,833 e (3/4) = 0,75, portanto (5/6) está mais próximo de 1.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q065** (verdadeiro ou falso, média, fonte: publica) O número −2,08 é maior que o número −2,3.
+- [ ] **9N1.4_q065** (verdadeiro ou falso, média, fonte: autoral) O número −2,08 é maior que o número −2,3.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Igualando as casas decimais (−2,08 e −2,30), −2,08 está mais próximo do zero na reta numérica, sendo maior.
     - Erro: Como −2,3 = −2,30 fica mais à esquerda do zero que −2,08, o número −2,08 é maior.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q066** (múltipla escolha, difícil, fonte: publica) Qual número racional está localizado exatamente no ponto médio entre (1/3) e (1/2) na reta numérica?
+- [ ] **9N1.4_q066** (múltipla escolha, difícil, fonte: autoral) Qual número racional está localizado exatamente no ponto médio entre (1/3) e (1/2) na reta numérica?
     - A) (5/12)  **(correta)**
     - B) (2/5) (por que está errada: 2/5 = 0,40, que está entre 0,333... e 0,50, mas não exatamente na metade (0,4166...).)
     - C) (1/6) (por que está errada: 1/6 é a distância entre 1/3 e 1/2, e não o ponto médio.)
@@ -2931,7 +2931,7 @@ Obs.: ____________________
     - Erro: A resposta certa é (5/12). Calcule a média aritmética: ((1/3) + (1/2)) ÷ 2 = (5/6) ÷ 2 = (5/12).
     - Obs.: ____________________
 
-- [ ] **9N1.4_q067** (múltipla escolha, difícil, contextualizada, fonte: publica) Quatro mergulhadores registraram suas profundidades em relação ao nível do mar: Caio atingiu −18,4 m, Davi atingiu −18,09 m, Enzo atingiu −18,45 m e Fábio atingiu −18,5 m. Qual mergulhador desceu mais fundo (menor cota)?
+- [ ] **9N1.4_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Quatro mergulhadores registraram suas profundidades em relação ao nível do mar: Caio atingiu −18,4 m, Davi atingiu −18,09 m, Enzo atingiu −18,45 m e Fábio atingiu −18,5 m. Qual mergulhador desceu mais fundo (menor cota)?
     - A) Davi (por que está errada: −18,09 m é a cota mais próxima da superfície (maior número entre os quatro).)
     - B) Caio (por que está errada: −18,40 m é menos profundo que −18,50 m.)
     - C) Fábio  **(correta)**
@@ -2940,7 +2940,7 @@ Obs.: ____________________
     - Erro: A resposta certa é Fábio. Quanto mais negativo o valor, maior a profundidade: −18,50 m é o menor número.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q068** (múltipla escolha, difícil, fonte: publica) Considere os números a = (-5/6), b = −0,85 e c = (-4/5). Qual relação de ordem é verdadeira?
+- [ ] **9N1.4_q068** (múltipla escolha, difícil, fonte: autoral) Considere os números a = (-5/6), b = −0,85 e c = (-4/5). Qual relação de ordem é verdadeira?
     - A) a < b < c (por que está errada: −5/6 ≈ −0,833, que é maior que −0,85.)
     - B) c < a < b (por que está errada: −4/5 = −0,80, que é o maior (menos negativo) dos três números.)
     - C) b < c < a (por que está errada: Entre a e c, −0,833... < −0,80, então a < c.)
@@ -2949,7 +2949,7 @@ Obs.: ____________________
     - Erro: A resposta certa é b < a < c. Compare em decimais: −0,85 < −0,833... < −0,80.
     - Obs.: ____________________
 
-- [ ] **9N1.4_q069** (numérica, difícil, fonte: publica) Qual fração irredutível está exatamente na metade do caminho entre (-3/5) e (1/5)?
+- [ ] **9N1.4_q069** (numérica, difícil, fonte: autoral) Qual fração irredutível está exatamente na metade do caminho entre (-3/5) e (1/5)?
     - Resposta: **-1/5** (forma pedida: fracao_irredutivel)
     - Erro previsto -2/5: Somou as frações (−3/5 + 1/5 = −2/5) sem dividir por 2.
     - Erro previsto 2/5: Calculou a metade da distância entre os pontos em vez do ponto médio.
@@ -2957,7 +2957,7 @@ Obs.: ____________________
     - Erro: Some os extremos e divida por 2: ((-3/5) + (1/5)) ÷ 2 = (-1/5).
     - Obs.: ____________________
 
-- [ ] **9N1.4_q070** (verdadeiro ou falso, difícil, fonte: publica) Entre as frações (2/7) e (3/7) não existe nenhum outro número racional.
+- [ ] **9N1.4_q070** (verdadeiro ou falso, difícil, fonte: autoral) Entre as frações (2/7) e (3/7) não existe nenhum outro número racional.
     - Gabarito: **falso**
     - Acerto: Correto, é falso! O conjunto dos racionais é denso: entre duas frações sempre existem infinitos racionais, como (5/14).
     - Erro: É falso. Entre dois números racionais quaisquer existem infinitos outros números racionais (por exemplo, (5/14)).
@@ -3140,7 +3140,7 @@ Obs.: ____________________
     - Erro: Primeiro calcule o desconto: 25% de 80 = 20. Depois tire do preço: 80 − 20 = R$ 60,00.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q051** (múltipla escolha, fácil, fonte: publica) Quanto é 25% de 80?
+- [ ] **9N2.3_q051** (múltipla escolha, fácil, fonte: autoral) Quanto é 25% de 80?
     - A) 20  **(correta)**
     - B) 25 (por que está errada: 25 é apenas o valor da taxa percentual, não 25% de 80.)
     - C) 40 (por que está errada: 40 corresponde a 50% (metade) de 80.)
@@ -3149,7 +3149,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 20. Calcule 0,25 × 80 = 20 (ou divida 80 por 4).
     - Obs.: ____________________
 
-- [ ] **9N2.3_q052** (múltipla escolha, fácil, contextualizada, fonte: publica) Uma camiseta que custava R$ 60,00 recebeu um desconto de 10%. Qual foi o valor do desconto?
+- [ ] **9N2.3_q052** (múltipla escolha, fácil, contextualizada, fonte: autoral) Uma camiseta que custava R$ 60,00 recebeu um desconto de 10%. Qual foi o valor do desconto?
     - A) R$ 10,00 (por que está errada: R$ 10,00 seria o desconto apenas se a camiseta custasse R$ 100,00.)
     - B) R$ 6,00  **(correta)**
     - C) R$ 54,00 (por que está errada: R$ 54,00 é o preço final após o desconto, e não o valor do desconto.)
@@ -3158,7 +3158,7 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 6,00. Para calcular 10% de um valor, divida-o por 10: 60 ÷ 10 = 6.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q053** (múltipla escolha, fácil, contextualizada, fonte: publica) Em uma sala com 40 estudantes, 30 foram aprovados direto na primeira etapa. Qual porcentagem dos estudantes dessa sala foi aprovada direto?
+- [ ] **9N2.3_q053** (múltipla escolha, fácil, contextualizada, fonte: autoral) Em uma sala com 40 estudantes, 30 foram aprovados direto na primeira etapa. Qual porcentagem dos estudantes dessa sala foi aprovada direto?
     - A) 30% (por que está errada: 30 é o número absoluto de alunos, não a porcentagem sobre 40.)
     - B) 70% (por que está errada: 70% de 40 seriam 28 alunos.)
     - C) 75%  **(correta)**
@@ -3167,7 +3167,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 75%. Divida os aprovados pelo total: 30 ÷ 40 = 0,75 = 75%.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q054** (múltipla escolha, fácil, fonte: publica) Quanto é 50% de 146?
+- [ ] **9N2.3_q054** (múltipla escolha, fácil, fonte: autoral) Quanto é 50% de 146?
     - A) 50 (por que está errada: 50 é apenas a taxa percentual.)
     - B) 96 (por que está errada: Foi subtraído 146 − 50 = 96 em vez de calcular a metade.)
     - C) 78 (por que está errada: Erro na divisão de 146 por 2.)
@@ -3176,7 +3176,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 73. Calcular 50% é o mesmo que dividir por 2: 146 ÷ 2 = 73.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q055** (numérica, fácil, fonte: publica) Calcule 15% de 200.
+- [ ] **9N2.3_q055** (numérica, fácil, fonte: autoral) Calcule 15% de 200.
     - Resposta: **30** (forma pedida: decimal)
     - Erro previsto 15: Calculou 15% de 100 em vez de 200.
     - Erro previsto 3: Dividiu por 1.000 em vez de 100.
@@ -3184,7 +3184,7 @@ Obs.: ____________________
     - Erro: Multiplique 15 por 200 e divida por 100: (15 × 200) ÷ 100 = 30.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q056** (numérica, fácil, contextualizada, fonte: publica) Um tênis custa R$ 150,00 e será pago à vista com 20% de desconto. Qual será o valor final pago pelo tênis em reais?
+- [ ] **9N2.3_q056** (numérica, fácil, contextualizada, fonte: autoral) Um tênis custa R$ 150,00 e será pago à vista com 20% de desconto. Qual será o valor final pago pelo tênis em reais?
     - Resposta: **120** (forma pedida: decimal)
     - Erro previsto 30: Calculou apenas o valor do desconto (R$ 30,00), esquecendo de subtrair de R$ 150,00.
     - Erro previsto 130: Subtraíu 20 reais fixos em vez de 20% de 150.
@@ -3192,7 +3192,7 @@ Obs.: ____________________
     - Erro: Calcule 20% de 150 (= 30) e subtraia do preço original: 150 − 30 = 120 reais.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q057** (múltipla escolha, média, contextualizada, fonte: publica) O aluguel de um imóvel era R$ 800,00 e sofreu um reajuste de 12%. Qual passou a ser o novo valor do aluguel?
+- [ ] **9N2.3_q057** (múltipla escolha, média, contextualizada, fonte: autoral) O aluguel de um imóvel era R$ 800,00 e sofreu um reajuste de 12%. Qual passou a ser o novo valor do aluguel?
     - A) R$ 812,00 (por que está errada: Foram somados R$ 12,00 fixos em vez de 12% de R$ 800,00.)
     - B) R$ 896,00  **(correta)**
     - C) R$ 96,00 (por que está errada: R$ 96,00 é apenas o valor do aumento, faltando somar aos R$ 800,00.)
@@ -3201,7 +3201,7 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 896,00. Calcule 12% de 800 (= 96) e some ao aluguel inicial: 800 + 96 = 896.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q058** (múltipla escolha, média, contextualizada, fonte: publica) Após um desconto de 20%, uma mochila passou a custar R$ 96,00. Qual era o preço original dessa mochila antes do desconto?
+- [ ] **9N2.3_q058** (múltipla escolha, média, contextualizada, fonte: autoral) Após um desconto de 20%, uma mochila passou a custar R$ 96,00. Qual era o preço original dessa mochila antes do desconto?
     - A) R$ 115,20 (por que está errada: Foi somado 20% sobre R$ 96,00 (96 × 1,20 = 115,20), mas o desconto incidiu sobre o valor original.)
     - B) R$ 116,00 (por que está errada: Foram somados R$ 20,00 fixos aos R$ 96,00.)
     - C) R$ 120,00  **(correta)**
@@ -3210,7 +3210,7 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 120,00. Como R$ 96,00 representa 80% do preço inicial, divida 96 por 0,80 = 120.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q059** (múltipla escolha, média, fonte: publica) Um número x foi aumentado em 25% e passou a valer 150. Qual é o valor de x?
+- [ ] **9N2.3_q059** (múltipla escolha, média, fonte: autoral) Um número x foi aumentado em 25% e passou a valer 150. Qual é o valor de x?
     - A) 120  **(correta)**
     - B) 125 (por que está errada: Foi subtraído 25 unidades fixas em vez de dividir por 1,25.)
     - C) 112,5 (por que está errada: Foi subtraído 25% de 150 (150 × 0,75 = 112,5).)
@@ -3219,7 +3219,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 120. Como 1,25 × x = 150, divida 150 por 1,25 para obter 120.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q060** (múltipla escolha, média, contextualizada, fonte: publica) Em uma escola com 600 alunos, 35% participam das oficinas de esportes e o restante participa das oficinas de artes. Quantos alunos participam das oficinas de artes?
+- [ ] **9N2.3_q060** (múltipla escolha, média, contextualizada, fonte: autoral) Em uma escola com 600 alunos, 35% participam das oficinas de esportes e o restante participa das oficinas de artes. Quantos alunos participam das oficinas de artes?
     - A) 210 (por que está errada: 210 é a quantidade de alunos nas oficinas de esportes (35% de 600).)
     - B) 350 (por que está errada: 350 não corresponde a 65% de 600.)
     - C) 250 (por que está errada: 250 seria 600 − 350, confundindo 35% com 350 alunos.)
@@ -3228,7 +3228,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 390. Calcule 65% de 600 (ou faça 600 − 210 = 390).
     - Obs.: ____________________
 
-- [ ] **9N2.3_q061** (múltipla escolha, média, fonte: publica) O preço de um produto subiu de R$ 80,00 para R$ 100,00. Qual foi o percentual de aumento?
+- [ ] **9N2.3_q061** (múltipla escolha, média, fonte: autoral) O preço de um produto subiu de R$ 80,00 para R$ 100,00. Qual foi o percentual de aumento?
     - A) 20% (por que está errada: R$ 20,00 foi o aumento em reais, mas R$ 20,00 sobre R$ 80,00 equivale a 25%, e não 20%.)
     - B) 25%  **(correta)**
     - C) 80% (por que está errada: 80% é a razão entre o preço antigo e o novo (80/100).)
@@ -3237,7 +3237,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 25%. Divida o valor do aumento (100 − 80 = 20) pelo preço inicial (80): 20 ÷ 80 = 0,25 = 25%.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q062** (numérica, média, contextualizada, fonte: publica) Um celular que custava R$ 1.200,00 teve um aumento de 8%. Qual é o novo preço do celular em reais?
+- [ ] **9N2.3_q062** (numérica, média, contextualizada, fonte: autoral) Um celular que custava R$ 1.200,00 teve um aumento de 8%. Qual é o novo preço do celular em reais?
     - Resposta: **1296** (forma pedida: decimal)
     - Erro previsto 96: Calculou apenas o valor do aumento (R$ 96,00), esquecendo de somar aos R$ 1.200,00.
     - Erro previsto 1208: Somou 8 reais fixos em vez de 8% de 1.200.
@@ -3245,7 +3245,7 @@ Obs.: ____________________
     - Erro: Calcule 8% de 1.200 (= 96) e some ao valor inicial: 1.200 + 96 = 1.296 reais.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q063** (numérica, média, fonte: publica) Em uma prova de 25 questões, Mariana acertou 22. Qual foi o percentual de acertos de Mariana? Escreva apenas o número (sem o símbolo %).
+- [ ] **9N2.3_q063** (numérica, média, fonte: autoral) Em uma prova de 25 questões, Mariana acertou 22. Qual foi o percentual de acertos de Mariana? Escreva apenas o número (sem o símbolo %).
     - Resposta: **88** (forma pedida: decimal)
     - Erro previsto 12: Calculou o percentual de erros (3 de 25 = 12%) em vez de acertos.
     - Erro previsto 22: Informou o número absoluto de acertos em vez da porcentagem.
@@ -3253,19 +3253,19 @@ Obs.: ____________________
     - Erro: Divida 22 por 25 (= 0,88) e multiplique por 100 para obter 88%.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q064** (verdadeiro ou falso, média, fonte: publica) Calcular 20% de um número é equivalente a dividir esse número por 5.
+- [ ] **9N2.3_q064** (verdadeiro ou falso, média, fonte: autoral) Calcular 20% de um número é equivalente a dividir esse número por 5.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Como 20% = (20/100) = (1/5), multiplicar por 20% é o mesmo que dividir por 5.
     - Erro: 20% corresponde à fração (20/100), que simplificada é (1/5) (divisão por 5).
     - Obs.: ____________________
 
-- [ ] **9N2.3_q065** (verdadeiro ou falso, média, fonte: publica) Um acréscimo de 50% sobre um valor equivale a multiplicá-lo por 1,5.
+- [ ] **9N2.3_q065** (verdadeiro ou falso, média, fonte: autoral) Um acréscimo de 50% sobre um valor equivale a multiplicá-lo por 1,5.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! O valor inicial (100% = 1) somado ao acréscimo (50% = 0,5) resulta no fator multiplicativo 1,5.
     - Erro: Aumentar 50% significa ficar com 100% + 50% = 150%, que na forma decimal é 1,5.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q066** (múltipla escolha, difícil, contextualizada, fonte: publica) Uma bicicleta de R$ 500,00 recebeu um aumento de 20% e, no mês seguinte, um desconto de 15% sobre o novo preço. Qual passou a ser o preço final da bicicleta?
+- [ ] **9N2.3_q066** (múltipla escolha, difícil, contextualizada, fonte: autoral) Uma bicicleta de R$ 500,00 recebeu um aumento de 20% e, no mês seguinte, um desconto de 15% sobre o novo preço. Qual passou a ser o preço final da bicicleta?
     - A) R$ 510,00  **(correta)**
     - B) R$ 525,00 (por que está errada: Foi feita a diferença direta 20% − 15% = +5% sobre R$ 500,00, sem considerar os aumentos sucessivos.)
     - C) R$ 505,00 (por que está errada: Erro no cálculo dos 15% sobre R$ 600,00.)
@@ -3274,7 +3274,7 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 510,00. Primeiro calcule 500 + 20% = 600; depois aplique o desconto de 15% sobre 600: 600 − 90 = 510.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q067** (múltipla escolha, difícil, contextualizada, fonte: publica) Dois descontos sucessivos de 10% e 20% sobre uma mercadoria equivalem a um único desconto de:
+- [ ] **9N2.3_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Dois descontos sucessivos de 10% e 20% sobre uma mercadoria equivalem a um único desconto de:
     - A) 30% (por que está errada: Não se somam diretamente porcentagens sucessivas (10% + 20% = 30%), pois o segundo desconto incide sobre o valor já reduzido.)
     - B) 29% (por que está errada: Erro na multiplicação dos fatores 0,9 × 0,8.)
     - C) 28%  **(correta)**
@@ -3283,7 +3283,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 28%. Multiplique os fatores restantes: 0,90 × 0,80 = 0,72; o desconto único é 1 − 0,72 = 0,28 = 28%.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q068** (múltipla escolha, difícil, contextualizada, fonte: publica) Um comerciante comprou um lote de mercadorias por R$ 400,00 e deseja vendê-lo obtendo um lucro de 35% sobre o preço de custo. Se ele der um desconto de 10% sobre o preço anunciado, por quanto deve anunciar o lote?
+- [ ] **9N2.3_q068** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um comerciante comprou um lote de mercadorias por R$ 400,00 e deseja vendê-lo obtendo um lucro de 35% sobre o preço de custo. Se ele der um desconto de 10% sobre o preço anunciado, por quanto deve anunciar o lote?
     - A) R$ 540,00 (por que está errada: R$ 540,00 é o valor líquido que ele deseja receber (400 × 1,35), mas se anunciar por 540 e der 10% de desconto receberá menos.)
     - B) R$ 594,00 (por que está errada: Foi somado 10% a R$ 540,00 (540 × 1,10 = 594) em vez de dividir por 0,90.)
     - C) R$ 580,00 (por que está errada: Foi somado R$ 40,00 fixos aos R$ 540,00.)
@@ -3292,7 +3292,7 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 600,00. O valor final líquido é 400 × 1,35 = 540; como 540 corresponde a 90% do preço anunciado, faça 540 ÷ 0,9 = 600.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q069** (numérica, difícil, fonte: publica) Uma população cresceu 20% em um ano e 25% no ano seguinte. Qual foi o crescimento percentual acumulado nesses dois anos? Escreva apenas o número (sem o símbolo %).
+- [ ] **9N2.3_q069** (numérica, difícil, fonte: autoral) Uma população cresceu 20% em um ano e 25% no ano seguinte. Qual foi o crescimento percentual acumulado nesses dois anos? Escreva apenas o número (sem o símbolo %).
     - Resposta: **50** (forma pedida: decimal)
     - Erro previsto 45: Somou diretamente 20% + 25% = 45% em vez de multiplicar os fatores 1,20 × 1,25.
     - Erro previsto 150: Informou o fator percentual final (150%) em vez do crescimento acumulado (50%).
@@ -3300,7 +3300,7 @@ Obs.: ____________________
     - Erro: Multiplique os fatores de aumento: 1,20 × 1,25 = 1,50. Subtraindo 1 (100%), o crescimento total foi de 50%.
     - Obs.: ____________________
 
-- [ ] **9N2.3_q070** (verdadeiro ou falso, difícil, fonte: publica) Se o preço de um item triplica (passa a ser 300% do valor inicial), o percentual de aumento foi de 300%.
+- [ ] **9N2.3_q070** (verdadeiro ou falso, difícil, fonte: autoral) Se o preço de um item triplica (passa a ser 300% do valor inicial), o percentual de aumento foi de 300%.
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Passar de 100% para 300% representa um acréscimo de 300% − 100% = 200%.
     - Erro: É falso. O valor final é 300% do inicial, mas o aumento (diferença) é 300% − 100% = 200%.
@@ -3478,7 +3478,7 @@ Obs.: ____________________
     - Erro: É falso. Um número primo precisa ter exatamente dois divisores naturais diferentes; o 1 tem apenas um divisor, que é 1.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q071** (múltipla escolha, fácil, fonte: publica) Qual número é igual a √49?
+- [ ] **9N1.11_q071** (múltipla escolha, fácil, fonte: autoral) Qual número é igual a √49?
     - A) 7  **(correta)**
     - B) 24,5 (por que está errada: 49 foi dividido por 2 em vez de extrair a raiz quadrada.)
     - C) 14 (por que está errada: 14 é 7 × 2, mas 14² = 196.)
@@ -3487,7 +3487,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 7. Procure o número não negativo que multiplicado por ele mesmo dá 49: 7 × 7 = 49.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q072** (múltipla escolha, fácil, fonte: publica) Entre quais dois números inteiros consecutivos está localizado o valor de √10?
+- [ ] **9N1.11_q072** (múltipla escolha, fácil, fonte: autoral) Entre quais dois números inteiros consecutivos está localizado o valor de √10?
     - A) 2 e 3 (por que está errada: Entre 2 e 3 estão raízes de números entre 4 e 9.)
     - B) 3 e 4  **(correta)**
     - C) 4 e 5 (por que está errada: Entre 4 e 5 estão raízes de números entre 16 e 25.)
@@ -3496,7 +3496,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 3 e 4. Compare 10 com os quadrados perfeitos mais próximos: 9 < 10 < 16, logo 3 < √10 < 4.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q073** (múltipla escolha, fácil, contextualizada, fonte: publica) Um jardim quadrado tem área de 64 m². Qual é a medida do lado desse jardim?
+- [ ] **9N1.11_q073** (múltipla escolha, fácil, contextualizada, fonte: autoral) Um jardim quadrado tem área de 64 m². Qual é a medida do lado desse jardim?
     - A) 32 m (por que está errada: 64 foi dividido por 2 em vez de calcular √64.)
     - B) 16 m (por que está errada: 64 foi dividido por 4 (perímetro dividido por 4), mas 64 m² é a área.)
     - C) 8 m  **(correta)**
@@ -3505,7 +3505,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 8 m. Extraia a raiz quadrada da área: √64 = 8 m.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q074** (múltipla escolha, fácil, fonte: publica) Qual é o valor de ∛8?
+- [ ] **9N1.11_q074** (múltipla escolha, fácil, fonte: autoral) Qual é o valor de ∛8?
     - A) 4 (por que está errada: 4 é 8 ÷ 2, mas 4³ = 64.)
     - B) 2,66... (por que está errada: 8 foi dividido por 3 em vez de calcular a raiz cúbica.)
     - C) 8 (por que está errada: 8³ = 512, e não 8.)
@@ -3514,7 +3514,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 2. Na raiz cúbica de 8, buscamos o número que elevado ao cubo dá 8: 2³ = 8.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q075** (numérica, fácil, fonte: publica) Calcule o valor de √121.
+- [ ] **9N1.11_q075** (numérica, fácil, fonte: autoral) Calcule o valor de √121.
     - Resposta: **11** (forma pedida: decimal)
     - Erro previsto 60,5: Dividiu 121 por 2 em vez de extrair a raiz quadrada.
     - Erro previsto 12: Confundiu com 12² = 144.
@@ -3522,7 +3522,7 @@ Obs.: ____________________
     - Erro: Multiplique 11 × 11 = 121, portanto √121 = 11.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q076** (numérica, fácil, contextualizada, fonte: publica) Uma caixa cúbica tem volume igual a 27 cm³. Qual é a medida da aresta dessa caixa em centímetros?
+- [ ] **9N1.11_q076** (numérica, fácil, contextualizada, fonte: autoral) Uma caixa cúbica tem volume igual a 27 cm³. Qual é a medida da aresta dessa caixa em centímetros?
     - Resposta: **3** (forma pedida: decimal)
     - Erro previsto 9: Dividiu 27 por 3 em vez de extrair a raiz cúbica (∛27).
     - Erro previsto 27: Repetiu o valor do volume em vez da aresta.
@@ -3530,7 +3530,7 @@ Obs.: ____________________
     - Erro: O volume do cubo é aresta³. Como 3³ = 27, a aresta mede 3 cm.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q077** (múltipla escolha, média, fonte: publica) Qual número inteiro está mais próximo do valor de √45?
+- [ ] **9N1.11_q077** (múltipla escolha, média, fonte: autoral) Qual número inteiro está mais próximo do valor de √45?
     - A) 6 (por que está errada: 6² = 36 (distância 9 até 45), enquanto 7² = 49 (distância 4 até 45).)
     - B) 7  **(correta)**
     - C) 8 (por que está errada: 8² = 64, que está bem acima de 45.)
@@ -3539,7 +3539,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 7. Compare 45 com 36 (6²) e 49 (7²): como 45 está mais perto de 49, √45 aproxima-se mais de 7.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q078** (múltipla escolha, média, fonte: publica) Qual é o valor de ∛(−64)?
+- [ ] **9N1.11_q078** (múltipla escolha, média, fonte: autoral) Qual é o valor de ∛(−64)?
     - A) 8 (por que está errada: 8 é a raiz quadrada de +64.)
     - B) 4 (por que está errada: (+4)³ = +64, e não −64.)
     - C) −4  **(correta)**
@@ -3548,7 +3548,7 @@ Obs.: ____________________
     - Erro: A resposta certa é −4. Na raiz cúbica (índice ímpar), o sinal negativo é mantido: (−4)³ = −64.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q079** (múltipla escolha, média, contextualizada, fonte: publica) Um terreno quadrado tem área de 50 m². O comprimento de cada lado desse terreno está entre:
+- [ ] **9N1.11_q079** (múltipla escolha, média, contextualizada, fonte: autoral) Um terreno quadrado tem área de 50 m². O comprimento de cada lado desse terreno está entre:
     - A) 7 m e 8 m  **(correta)**
     - B) 6 m e 7 m (por que está errada: Entre 6 m e 7 m a área estaria entre 36 m² e 49 m².)
     - C) 8 m e 9 m (por que está errada: Entre 8 m e 9 m a área estaria entre 64 m² e 81 m².)
@@ -3557,7 +3557,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 7 m e 8 m. Como 49 < 50 < 64, temos 7 < √50 < 8.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q080** (múltipla escolha, média, fonte: publica) Qual das expressões abaixo tem valor igual a 5?
+- [ ] **9N1.11_q080** (múltipla escolha, média, fonte: autoral) Qual das expressões abaixo tem valor igual a 5?
     - A) √10 (por que está errada: √10 vale aproximadamente 3,16.)
     - B) ∛25 (por que está errada: ∛25 vale aproximadamente 2,92 (5 é √25, raiz quadrada).)
     - C) √15 (por que está errada: √15 vale aproximadamente 3,87.)
@@ -3566,7 +3566,7 @@ Obs.: ____________________
     - Erro: A resposta certa é ∛125. Elevando 5 ao cubo obtemos 5³ = 125, logo ∛125 = 5.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q081** (múltipla escolha, média, fonte: publica) Qual é o valor de √0,36?
+- [ ] **9N1.11_q081** (múltipla escolha, média, fonte: autoral) Qual é o valor de √0,36?
     - A) 0,18 (por que está errada: 0,36 foi dividido por 2 em vez de extrair a raiz quadrada.)
     - B) 0,6  **(correta)**
     - C) 0,06 (por que está errada: 0,06 × 0,06 = 0,0036, e não 0,36.)
@@ -3575,7 +3575,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,6. Escreva 0,36 como 36/100: √(36/100) = 6/10 = 0,6.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q082** (numérica, média, fonte: publica) Calcule o valor da expressão √81 + ∛64.
+- [ ] **9N1.11_q082** (numérica, média, fonte: autoral) Calcule o valor da expressão √81 + ∛64.
     - Resposta: **13** (forma pedida: decimal)
     - Erro previsto 17: Calculou √64 = 8 em vez de ∛64 = 4 (9 + 8 = 17).
     - Erro previsto 12: Errou uma das raízes ao somar.
@@ -3583,7 +3583,7 @@ Obs.: ____________________
     - Erro: Calcule cada raiz separadamente: √81 = 9 e ∛64 = 4 (pois 4³ = 64). Depois some: 9 + 4 = 13.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q083** (numérica, média, fonte: publica) Entre quais dois inteiros consecutivos está ∛30? Escreva o MENOR desses dois inteiros.
+- [ ] **9N1.11_q083** (numérica, média, fonte: autoral) Entre quais dois inteiros consecutivos está ∛30? Escreva o MENOR desses dois inteiros.
     - Resposta: **3** (forma pedida: decimal)
     - Erro previsto 5: Estimou a raiz quadrada √30 (entre 5 e 6) em vez da raiz cúbica ∛30.
     - Erro previsto 4: Escreveu o maior inteiro (4³ = 64) em vez do menor (3³ = 27).
@@ -3591,19 +3591,19 @@ Obs.: ____________________
     - Erro: Compare 30 com os cubos perfeitos: 3³ = 27 e 4³ = 64. Como 27 < 30 < 64, o menor inteiro é 3.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q084** (verdadeiro ou falso, média, fonte: publica) O valor de √72 está localizado entre 8 e 9.
+- [ ] **9N1.11_q084** (verdadeiro ou falso, média, fonte: autoral) O valor de √72 está localizado entre 8 e 9.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Como 8² = 64 e 9² = 81, e 64 < 72 < 81, temos 8 < √72 < 9.
     - Erro: Como 64 < 72 < 81, extraindo a raiz quadrada concluímos que √72 está entre 8 e 9.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q085** (verdadeiro ou falso, média, fonte: publica) A raiz cúbica de 216 é igual a 6.
+- [ ] **9N1.11_q085** (verdadeiro ou falso, média, fonte: autoral) A raiz cúbica de 216 é igual a 6.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Multiplicando 6 × 6 × 6 = 36 × 6 = 216, confirmamos que ∛216 = 6.
     - Erro: Como 6³ = 6 × 6 × 6 = 216, a raiz cúbica de 216 é 6.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q086** (múltipla escolha, difícil, fonte: publica) Qual das alternativas ordena corretamente os números 4 ; √19 e ∛60 em ordem crescente?
+- [ ] **9N1.11_q086** (múltipla escolha, difícil, fonte: autoral) Qual das alternativas ordena corretamente os números 4 ; √19 e ∛60 em ordem crescente?
     - A) ∛60 < 4 < √19  **(correta)**
     - B) 4 < ∛60 < √19 (por que está errada: Como 4³ = 64 e 60 < 64, temos ∛60 < 4.)
     - C) √19 < 4 < ∛60 (por que está errada: Como 4² = 16 e 19 > 16, temos √19 > 4.)
@@ -3612,7 +3612,7 @@ Obs.: ____________________
     - Erro: A resposta certa é ∛60  √16 = 4.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q087** (múltipla escolha, difícil, contextualizada, fonte: publica) Um reservatório cúbico tem capacidade de 1.000 litros (1 m³). Se outro reservatório cúbico tiver metade desse volume (0,5 m³), a medida da sua aresta em metros será:
+- [ ] **9N1.11_q087** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um reservatório cúbico tem capacidade de 1.000 litros (1 m³). Se outro reservatório cúbico tiver metade desse volume (0,5 m³), a medida da sua aresta em metros será:
     - A) 0,5 m (por que está errada: Se a aresta fosse 0,5 m, o volume seria 0,5³ = 0,125 m³.)
     - B) √0,5 m (por que está errada: √0,5 corresponde ao lado de um quadrado de área 0,5 m², e não à aresta de um cubo.)
     - C) ∛0,5 m  **(correta)**
@@ -3621,7 +3621,7 @@ Obs.: ____________________
     - Erro: A resposta certa é ∛0,5 m. Como o volume do cubo é a³, isolando a aresta temos a = ∛V = ∛0,5 m.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q088** (múltipla escolha, difícil, fonte: publica) Simplificando a expressão √50 + √18, qual resultado obtemos?
+- [ ] **9N1.11_q088** (múltipla escolha, difícil, fonte: autoral) Simplificando a expressão √50 + √18, qual resultado obtemos?
     - A) √68 (por que está errada: Não se pode somar diretamente os radicandos de raízes quadradas (√50 + √18 ≠ √68).)
     - B) 34 (por que está errada: 50 + 18 = 68, e 34 é apenas a metade de 68.)
     - C) 16√2 (por que está errada: Foi somado 5 + 3 = 8, mas dobrado indevidamente para 16√2.)
@@ -3630,7 +3630,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 8√2. Fatore os radicandos: √50 = 5√2 e √18 = 3√2, somando 8√2.
     - Obs.: ____________________
 
-- [ ] **9N1.11_q089** (numérica, difícil, fonte: publica) Quantos números inteiros existem entre √12 e √95?
+- [ ] **9N1.11_q089** (numérica, difícil, fonte: autoral) Quantos números inteiros existem entre √12 e √95?
     - Resposta: **6** (forma pedida: decimal)
     - Erro previsto 7: Incluiu o 3 (3² = 9  95) na contagem.
     - Erro previsto 5: Subtraíu 9 − 4 = 5 sem incluir ambos os extremos (4, 5, 6, 7, 8, 9).
@@ -3638,7 +3638,7 @@ Obs.: ____________________
     - Erro: Determine os limites: 3 < √12 < 4 e 9 < √95 < 10. Os inteiros nesse intervalo são 4, 5, 6, 7, 8 e 9 (6 números).
     - Obs.: ____________________
 
-- [ ] **9N1.11_q090** (verdadeiro ou falso, difícil, fonte: publica) Para quaisquer números reais positivos a e b, a igualdade √(a + b) = √a + √b é sempre verdadeira.
+- [ ] **9N1.11_q090** (verdadeiro ou falso, difícil, fonte: autoral) Para quaisquer números reais positivos a e b, a igualdade √(a + b) = √a + √b é sempre verdadeira.
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Por exemplo, √(9 + 16) = √25 = 5, enquanto √9 + √16 = 3 + 4 = 7.
     - Erro: É falso. A raiz quadrada não se distribui na adição: √(9 + 16) = 5, mas √9 + √16 = 3 + 4 = 7.
@@ -3650,7 +3650,7 @@ Obs.: ____________________
 
 #### Questões
 
-- [ ] **9N2.4_q051** (múltipla escolha, fácil, fonte: publica) A equação x + 9 = 15 tem como solução no conjunto dos números naturais o valor:
+- [ ] **9N2.4_q051** (múltipla escolha, fácil, fonte: autoral) A equação x + 9 = 15 tem como solução no conjunto dos números naturais o valor:
     - A) 6  **(correta)**
     - B) 24 (por que está errada: Foi somado 15 + 9 = 24 em vez de subtrair 9.)
     - C) 5 (por que está errada: 5 + 9 = 14, e não 15.)
@@ -3659,7 +3659,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 6. Passe o 9 subtraindo: x = 15 − 9 = 6.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q052** (múltipla escolha, fácil, contextualizada, fonte: publica) O triplo de um número somado com 4 é igual a 22. Qual equação representa essa situação?
+- [ ] **9N2.4_q052** (múltipla escolha, fácil, contextualizada, fonte: autoral) O triplo de um número somado com 4 é igual a 22. Qual equação representa essa situação?
     - A) x + 3 + 4 = 22 (por que está errada: x + 3 é o número mais 3, e não o triplo do número (3x).)
     - B) 3x + 4 = 22  **(correta)**
     - C) 3(x + 4) = 22 (por que está errada: 3(x + 4) é o triplo da soma do número com 4.)
@@ -3668,7 +3668,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 3x + 4 = 22. Represente o triplo do número por 3x e some 4.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q053** (múltipla escolha, fácil, fonte: publica) Qual é a raiz da equação 4x − 5 = 19?
+- [ ] **9N2.4_q053** (múltipla escolha, fácil, fonte: autoral) Qual é a raiz da equação 4x − 5 = 19?
     - A) 3,5 (por que está errada: Foi subtraído 5 de 19 (19 − 5 = 14) em vez de somar 5.)
     - B) 14 (por que está errada: 14 é apenas 19 − 5, sem dividir por 4.)
     - C) 6  **(correta)**
@@ -3677,7 +3677,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 6. Some 5 aos dois lados (4x = 24) e divida por 4: x = 6.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q054** (múltipla escolha, fácil, contextualizada, fonte: publica) Carlos comprou 2 cadernos de mesmo preço e pagou com uma nota de R$ 50,00, recebendo R$ 14,00 de troco. Quanto custou cada caderno?
+- [ ] **9N2.4_q054** (múltipla escolha, fácil, contextualizada, fonte: autoral) Carlos comprou 2 cadernos de mesmo preço e pagou com uma nota de R$ 50,00, recebendo R$ 14,00 de troco. Quanto custou cada caderno?
     - A) R$ 32,00 (por que está errada: Foi somado o troco (50 + 14 = 64) em vez de subtrair.)
     - B) R$ 36,00 (por que está errada: R$ 36,00 foi o valor gasto nos 2 cadernos juntos, faltando dividir por 2.)
     - C) R$ 25,00 (por que está errada: R$ 25,00 seria o valor se não houvesse troco.)
@@ -3686,7 +3686,7 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 18,00. Monte a equação 2x + 14 = 50 → 2x = 36 → x = 18.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q055** (numérica, fácil, fonte: publica) Resolva a equação 5x + 3 = 38 e escreva o valor de x.
+- [ ] **9N2.4_q055** (numérica, fácil, fonte: autoral) Resolva a equação 5x + 3 = 38 e escreva o valor de x.
     - Resposta: **7** (forma pedida: decimal)
     - Erro previsto 8,2: Somou 38 + 3 = 41 em vez de subtrair 3.
     - Erro previsto 35: Subtraíu 38 − 3 = 35, mas esqueceu de dividir por 5.
@@ -3694,7 +3694,7 @@ Obs.: ____________________
     - Erro: Subtraia 3 dos dois lados (5x = 35) e divida por 5: x = 7.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q056** (numérica, fácil, contextualizada, fonte: publica) A soma de dois números inteiros consecutivos é igual a 45. Qual é o MENOR desses dois números?
+- [ ] **9N2.4_q056** (numérica, fácil, contextualizada, fonte: autoral) A soma de dois números inteiros consecutivos é igual a 45. Qual é o MENOR desses dois números?
     - Resposta: **22** (forma pedida: decimal)
     - Erro previsto 23: Escreveu o maior dos dois números consecutivos (22 e 23) em vez do menor.
     - Erro previsto 22,5: Dividiu 45 por 2 sem considerar que os números são consecutivos (x e x + 1).
@@ -3702,7 +3702,7 @@ Obs.: ____________________
     - Erro: Represente os números por x e x + 1: 2x + 1 = 45 → 2x = 44 → x = 22.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q057** (múltipla escolha, média, fonte: publica) Qual é a solução da equação 7x − 8 = 3x + 12?
+- [ ] **9N2.4_q057** (múltipla escolha, média, fonte: autoral) Qual é a solução da equação 7x − 8 = 3x + 12?
     - A) 1 (por que está errada: O −8 foi passado subtraindo (12 − 8 = 4) em vez de somar (12 + 8 = 20).)
     - B) 5  **(correta)**
     - C) 2 (por que está errada: Os termos em x foram somados (7x + 3x = 10x) em vez de subtraídos.)
@@ -3711,7 +3711,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 5. Agrupe os termos com x à esquerda (7x − 3x = 4x) e os números à direita (12 + 8 = 20): x = 5.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q058** (múltipla escolha, média, fonte: publica) Resolvendo a equação 3(x − 2) + 4 = 16, encontramos x igual a:
+- [ ] **9N2.4_q058** (múltipla escolha, média, fonte: autoral) Resolvendo a equação 3(x − 2) + 4 = 16, encontramos x igual a:
     - A) 4 (por que está errada: Ao aplicar a distributiva, foi feito 3x − 2 em vez de 3x − 6.)
     - B) 8 (por que está errada: Os sinais de −6 e +4 foram somados como −10.)
     - C) 6  **(correta)**
@@ -3720,7 +3720,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 6. Desenvolva os parênteses: 3x − 6 + 4 = 16 → 3x = 18 → x = 6.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q059** (múltipla escolha, média, contextualizada, fonte: publica) Um retângulo tem perímetro igual a 42 cm. Sabendo que o comprimento mede o dobro da largura, qual é a medida da largura desse retângulo?
+- [ ] **9N2.4_q059** (múltipla escolha, média, contextualizada, fonte: autoral) Um retângulo tem perímetro igual a 42 cm. Sabendo que o comprimento mede o dobro da largura, qual é a medida da largura desse retângulo?
     - A) 7 cm  **(correta)**
     - B) 14 cm (por que está errada: 14 cm é a medida do comprimento (2x), e não da largura (x).)
     - C) 21 cm (por que está errada: 21 cm é a soma de um comprimento com uma largura (semiperímetro), faltando dividir por 3.)
@@ -3729,7 +3729,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 7 cm. Com largura x e comprimento 2x, o perímetro é 2(x + 2x) = 6x = 42 → x = 7 cm.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q060** (múltipla escolha, média, fonte: publica) Qual é a raiz da equação (x/3) + 5 = 9?
+- [ ] **9N2.4_q060** (múltipla escolha, média, fonte: autoral) Qual é a raiz da equação (x/3) + 5 = 9?
     - A) 42 (por que está errada: Foi somado 9 + 5 = 14 antes de multiplicar por 3.)
     - B) 27 (por que está errada: 9 foi multiplicado por 3 sem subtrair o 5 antes.)
     - C) 4 (por que está errada: Foi subtraído 9 − 5 = 4, esquecendo de multiplicar por 3.)
@@ -3738,7 +3738,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 12. Passe o 5 subtraindo ((x/3) = 4) e multiplique por 3: x = 12.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q061** (múltipla escolha, média, contextualizada, fonte: publica) Hoje, a idade de Pedro é o triplo da idade de seu filho. Daqui a 10 anos, a soma das idades dos dois será 68 anos. Qual é a idade atual do filho?
+- [ ] **9N2.4_q061** (múltipla escolha, média, contextualizada, fonte: autoral) Hoje, a idade de Pedro é o triplo da idade de seu filho. Daqui a 10 anos, a soma das idades dos dois será 68 anos. Qual é a idade atual do filho?
     - A) 14 anos (por que está errada: Foi somado 10 apenas uma vez (4x + 10 = 68) em vez de somar 10 anos para cada um.)
     - B) 12 anos  **(correta)**
     - C) 17 anos (por que está errada: 68 foi dividido diretamente por 4 sem descontar os 20 anos futuros.)
@@ -3747,7 +3747,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 12 anos. Some 10 anos às duas idades: (x + 10) + (3x + 10) = 68 → 4x = 48 → x = 12.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q062** (numérica, média, fonte: publica) Determine o valor de x na equação 4(2x − 1) = 3(x + 2) + 5.
+- [ ] **9N2.4_q062** (numérica, média, fonte: autoral) Determine o valor de x na equação 4(2x − 1) = 3(x + 2) + 5.
     - Resposta: **3** (forma pedida: decimal)
     - Erro previsto 1: Errou os sinais ao transpor os termos constantes.
     - Erro previsto 2,2: Somou os termos em x (8x + 3x = 11x) em vez de subtrair.
@@ -3755,7 +3755,7 @@ Obs.: ____________________
     - Erro: Aplique a distributiva: 8x − 4 = 3x + 11. Isolando x: 5x = 15 → x = 3.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q063** (numérica, média, contextualizada, fonte: publica) Em um estacionamento há carros (4 rodas) e motos (2 rodas), totalizando 18 veículos e 56 rodas. Quantos carros há nesse estacionamento?
+- [ ] **9N2.4_q063** (numérica, média, contextualizada, fonte: autoral) Em um estacionamento há carros (4 rodas) e motos (2 rodas), totalizando 18 veículos e 56 rodas. Quantos carros há nesse estacionamento?
     - Resposta: **10** (forma pedida: decimal)
     - Erro previsto 8: Calculou o número de motos (8) em vez do número de carros (10).
     - Erro previsto 14: Dividiu 56 por 4 sem descontar as motos.
@@ -3763,19 +3763,19 @@ Obs.: ____________________
     - Erro: Monte 4x + 2(18 − x) = 56 → 4x + 36 − 2x = 56 → 2x = 20 → x = 10 carros.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q064** (verdadeiro ou falso, média, fonte: publica) O número −3 é raiz da equação 2x + 10 = 4.
+- [ ] **9N2.4_q064** (verdadeiro ou falso, média, fonte: autoral) O número −3 é raiz da equação 2x + 10 = 4.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Substituindo x = −3: 2(−3) + 10 = −6 + 10 = 4, tornando a igualdade verdadeira.
     - Erro: Substitua x por −3: 2 × (−3) + 10 = −6 + 10 = 4, portanto −3 é solução da equação.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q065** (verdadeiro ou falso, média, fonte: publica) As equações 2x + 6 = 14 e 3x − 1 = 11 possuem exatamente a mesma solução.
+- [ ] **9N2.4_q065** (verdadeiro ou falso, média, fonte: autoral) As equações 2x + 6 = 14 e 3x − 1 = 11 possuem exatamente a mesma solução.
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Na primeira, 2x = 8 → x = 4; na segunda, 3x = 12 → x = 4. Ambas têm solução x = 4.
     - Erro: Resolvendo cada uma: 2x = 14 − 6 = 8 → x = 4; e 3x = 11 + 1 = 12 → x = 4.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q066** (múltipla escolha, difícil, fonte: publica) Qual é a solução da equação fracionária (x + 1/2) + (x − 2/3) = 4?
+- [ ] **9N2.4_q066** (múltipla escolha, difícil, fonte: autoral) Qual é a solução da equação fracionária (x + 1/2) + (x − 2/3) = 4?
     - A) 5  **(correta)**
     - B) 4 (por que está errada: O lado direito (4) não foi multiplicado pelo MMC 6.)
     - C) 6 (por que está errada: Erro de sinal ao desenvolver 3(x + 1) + 2(x − 2).)
@@ -3784,7 +3784,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 5. Multiplique a equação por 6: 3(x + 1) + 2(x − 2) = 24 → 5x − 1 = 24 → x = 5.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q067** (múltipla escolha, difícil, contextualizada, fonte: publica) Um tanque estava com (1/3) de sua capacidade cheia. Após receber 150 litros de água, passou a ficar com (3/4) de sua capacidade cheia. Qual é a capacidade total desse tanque em litros?
+- [ ] **9N2.4_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um tanque estava com (1/3) de sua capacidade cheia. Após receber 150 litros de água, passou a ficar com (3/4) de sua capacidade cheia. Qual é a capacidade total desse tanque em litros?
     - A) 450 L (por que está errada: 450 L seria se 150 L correspondesse a 1/3 da capacidade.)
     - B) 600 L (por que está errada: 600 L seria se 150 L correspondesse a 1/4 da capacidade.)
     - C) 360 L  **(correta)**
@@ -3793,7 +3793,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 360 L. Resolva (3x/4) − (x/3) = 150 → (5x/12) = 150 → x = 360 L.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q068** (múltipla escolha, difícil, fonte: publica) Em uma loja, cada camiseta custa R$ 35,00 e há uma taxa fixa de entrega de R$ 15,00 por pedido. Se um cliente pagou R$ 225,00 no total, quantas camisetas ele comprou?
+- [ ] **9N2.4_q068** (múltipla escolha, difícil, fonte: autoral) Em uma loja, cada camiseta custa R$ 35,00 e há uma taxa fixa de entrega de R$ 15,00 por pedido. Se um cliente pagou R$ 225,00 no total, quantas camisetas ele comprou?
     - A) 7 (por que está errada: Foi somado 225 + 15 = 240 em vez de subtrair a taxa de entrega.)
     - B) 5 (por que está errada: 5 × 35 + 15 = R$ 190,00, e não R$ 225,00.)
     - C) 8 (por que está errada: 8 × 35 + 15 = R$ 295,00.)
@@ -3802,7 +3802,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 6. Desconte a entrega (225 − 15 = 210) e divida pelo preço unitário: 210 ÷ 35 = 6.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q069** (numérica, difícil, fonte: publica) Determine o valor de x na equação (2x − 1/3) − (x + 2/4) = 2.
+- [ ] **9N2.4_q069** (numérica, difícil, fonte: autoral) Determine o valor de x na equação (2x − 1/3) − (x + 2/4) = 2.
     - Resposta: **6,8** (forma pedida: decimal)
     - Erro previsto 4,4: Esqueceu de distribuir o sinal negativo para o +2 no numerador −(x + 2).
     - Erro previsto 2: Não multiplicou o 2 do segundo membro pelo MMC 12.
@@ -3810,7 +3810,7 @@ Obs.: ____________________
     - Erro: Multiplique por 12: 4(2x − 1) − 3(x + 2) = 24 → 8x − 4 − 3x − 6 = 24 → 5x = 34 → x = 6,8.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q070** (verdadeiro ou falso, difícil, fonte: publica) A equação 2(x + 3) = 2x + 5 possui infinitas soluções reais.
+- [ ] **9N2.4_q070** (verdadeiro ou falso, difícil, fonte: autoral) A equação 2(x + 3) = 2x + 5 possui infinitas soluções reais.
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Desenvolvendo, temos 2x + 6 = 2x + 5 → 6 = 5, uma igualdade impossível (nenhuma solução).
     - Erro: É falso. Ao simplificar 2x + 6 = 2x + 5, chegamos a 6 = 5, o que mostra que a equação é impossível (não tem solução).

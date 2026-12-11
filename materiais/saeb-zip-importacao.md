@@ -1,7 +1,7 @@
 # Importação do zip de habilidades SAEB (9º ano) — 11/12/2026
 
 Origem: `materiais/origem-saeb/habilidades_saeb_9ano_completo.zip` (11 arquivos, 20 questões cada, 220 no total).
-Origem das questões não informada no arquivo: a fonte está marcada como "publica, a confirmar" em cada questão. Confirmar.
+Fonte definida pelo professor (11/12/2026): as 220 questões estão marcadas como autorais dele (`tipo` "autoral").
 
 ## 1. Situação
 
@@ -49,4 +49,4 @@ Todos aprovados pelo professor ("consolide... ser inseridos").
 
 ## 5. Próximos passos
 
-- Confirmar a fonte das 220 questões (publicação oficial ou autoral). Hoje estão marcadas como "publica, a confirmar".
+- Fonte das 220 questões: marcadas como autorais do professor (11/12/2026).
