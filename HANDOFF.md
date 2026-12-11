@@ -37,13 +37,14 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
    | 1: formato do conteúdo | **Feita (09/12/2026).** Partes 1a a 1e: formato novo, 150 questões e 10 lições migradas, conferidores de cálculo e teoria e ficha por habilidade (`materiais/revisao-conteudo-2027.md`) no formato novo, `verificar.mjs` verde. **Falta o professor revisar a parte 1e:** figuras em `b06_q01` e `b06_q05` (enunciado cita "pintados na figura"). |
    | 2: schema 2.0 da exportação | **Feita (10/12/2026).** Plano `materiais/plano-fase2.md` validado (09/12/2026, as 5 recomendações aceitas). **Partes 2a e 2b feitas:** formato em `materiais/schema-2.0.md`, exemplo em `painel-professor-9ano/tests/exemplo-2.0.json`; o validador do painel lê 1.0 e 2.0 e há o conversor 1.0 → 2.0 (a importação ainda aceita só o 1.0). **Parte 2c feita:** o app de hoje grava a letra escolhida (`resposta`) em cada resposta, ainda no 1.0 (versão 1.3.4). **Parte 2d feita (10/12/2026):** montador do 2.0 (`js/export/montador-2.js`, função pura, versão 1.3.8) e alunos fictícios no 2.0 com distratores realistas (`gerar-snapshots.mjs --schema 2.0`). **Parte 2e feita (10/12/2026): Fase 2 concluída.** `analisar-questoes.mjs` mostra a errada mais escolhida e a alternativa que nunca sai (lê 1.0 e 2.0, com resumos); aviso de domínio incoerente por habilidade no 2.0; E2E do painel: 1.0 importa e 2.0 é recusado com mensagem clara, sem mexer no banco (painel `v1.2.2`). A importação de verdade do 2.0 fica na Fase 5. |
    | 3: app do aluno | **Feita (11/12/2026), partes 3a a 3i**, plano `materiais/plano-fase3.md`; versão 1.4.0. Decisões de implementação em `REFERENCIA.md` ("Fase 3 concluída"). **Falta o professor testar no celular** (pedido no plano ao fim de 3e, 3g e 3i): missão, questão numérica e V/F, lição, mapa, exportar e restaurar em outro celular. A diagnóstica só aparece quando houver questões com `uso: "diagnostica"` (Fase 7). |
-   | 4 a 8 | Não iniciadas. |
+   | 4: simulados | **Plano escrito (11/12/2026), aguardando validação:** `materiais/plano-fase4.md` (partes 4a a 4d e 8 regras com recomendação). |
+   | 5 a 8 | Não iniciadas. |
 
    **Decisões pendentes (professor):**
    - Letras certas desequilibradas ao juntar os blocos por habilidade (só AVISO): 9N1.5 tem B em 19 de 57 e 9N2.1 tem B em 11 de 63.
      Pode ficar assim ou ser redistribuído depois (trocar a ordem das alternativas no conteúdo antigo e rodar a migração de novo).
    - 9N1.1, 9N1.7 e 9N1.9 não têm questão difícil (AVISO do `conferir-teoria-2027`): resolve-se com as questões novas do 1º bimestre (Fase 7).
-   **Próximo passo: Fase 4** (simulados: mini-simulado da semana e simulado por código), depois de o professor testar a Fase 3 no celular.
+   **Próximo passo:** o professor valida as 8 regras de `plano-fase4.md` (e testa a Fase 3 no celular); depois, parte 4a.
    Calendário de liberação: `app-matematica-9ano/js/data/calendario.json` é um exemplo escrito à mão (1º bimestre aberto desde 01/12/2026); o painel passa a gerá-lo na Fase 5.
    Ainda aberto: calendário escolar 2027 (o professor vai informar; até lá, 4 bimestres de ~10 semanas).
 
