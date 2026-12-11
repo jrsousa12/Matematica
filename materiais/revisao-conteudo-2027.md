@@ -1805,3 +1805,175 @@ Obs.: ____________________
     - Acerto: Correto! 25% de 80 é 80 ÷ 4 = 20. Novo preço: 80 − 20 = R$ 60,00.
     - Erro: Primeiro calcule o desconto: 25% de 80 = 20. Depois tire do preço: 80 − 20 = R$ 60,00.
     - Obs.: ____________________
+
+### 9N1.11: Primos, múltiplos, divisores, fatoração
+
+20 questões (6 fáceis, 9 médias, 5 difíceis), 0 lição(ões).
+
+#### Questões
+
+- [ ] **9N1.11_q051** (múltipla escolha, fácil, fonte: ia) O número 29 é classificado como primo ou composto? Por quê?
+    - A) Primo, pois tem apenas dois divisores naturais diferentes: 1 e 29.  **(correta)**
+    - B) Composto, pois termina em algarismo ímpar e pode ser dividido por 3. (por que está errada: O número 29 não é divisível por 3, pois 29 ÷ 3 não dá resto zero.)
+    - C) Primo, pois é maior que 20 e pode ser dividido por 2 e por 5. (por que está errada: O número 29 não é par nem termina em 0 ou 5, então não é divisível por 2 nem por 5.)
+    - D) Composto, pois tem mais de três divisores naturais. (por que está errada: O número 29 só é divisível por 1 e por 29, tendo apenas dois divisores naturais.)
+    - Acerto: Correto! O número 29 só divide exatamente por 1 e por 29, por isso é primo.
+    - Erro: Um número natural maior que 1 é primo quando tem apenas dois divisores: 1 e ele mesmo. Como 29 não divide exatamente por 2, 3, 4 ou 5, ele é primo.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Na feira, um comerciante colocou 24 laranjas divididas igualmente em 6 caixas. Quantas laranjas ficaram em cada caixa?
+    - A) 3 laranjas (por que está errada: Esse valor corresponde a 24 ÷ 8, e não à divisão de 24 por 6 caixas.)
+    - B) 4 laranjas  **(correta)**
+    - C) 6 laranjas (por que está errada: Esse é o número de caixas usadas, e não a quantidade de laranjas em cada caixa.)
+    - D) 8 laranjas (por que está errada: Esse valor corresponde a 24 ÷ 3, trocando o divisor do problema.)
+    - Acerto: Correto! Fazendo 24 ÷ 6 = 4, cada caixa fica com 4 laranjas.
+    - Erro: Divida o total de laranjas pelo número de caixas: 24 ÷ 6 = 4. Assim, 4 é um divisor de 24.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q053** (múltipla escolha, fácil, fonte: ia) Qual é a decomposição do número 18 em fatores primos?
+    - A) 2 × 9 (por que está errada: Embora 2 × 9 seja igual a 18, o número 9 não é primo porque divide por 3.)
+    - B) 3 × 6 (por que está errada: Embora 3 × 6 seja igual a 18, o número 6 não é primo porque divide por 2 e por 3.)
+    - C) 2 × 3^2  **(correta)**
+    - D) 2^2 × 3 (por que está errada: A conta 2^2 × 3 dá 4 × 3 = 12, que é diferente de 18.)
+    - Acerto: Correto! Dividindo 18 por 2 dá 9, e 9 é 3 × 3, o que resulta em 2 × 3^2.
+    - Erro: Para decompor em fatores primos, use apenas números primos: 18 ÷ 2 = 9, 9 ÷ 3 = 3 e 3 ÷ 3 = 1. Isso dá 2 × 3^2.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q054** (múltipla escolha, fácil, fonte: ia) Entre os números a seguir, qual é um número composto?
+    - A) 2 (por que está errada: O número 2 é primo, pois só é divisível por 1 e por 2.)
+    - B) 5 (por que está errada: O número 5 é primo, pois só divide exatamente por 1 e por 5.)
+    - C) 11 (por que está errada: O número 11 é primo, pois tem apenas dois divisores naturais: 1 e 11.)
+    - D) 15  **(correta)**
+    - Acerto: Correto! O número 15 é composto porque tem mais de dois divisores (1, 3, 5 e 15).
+    - Erro: Um número composto tem mais de dois divisores naturais. O 15 pode ser escrito como 3 × 5, então é composto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q055** (múltipla escolha, média, contextualizada, fonte: ia) Uma caixa tem 30 bombons divididos igualmente entre 5 crianças. Quantos bombons cada criança recebe?
+    - A) 6 bombons  **(correta)**
+    - B) 5 bombons (por que está errada: Esse é o número de crianças, e não a quantidade de bombons para cada uma.)
+    - C) 10 bombons (por que está errada: Esse valor corresponde a 30 ÷ 3, e não à divisão por 5 crianças.)
+    - D) 15 bombons (por que está errada: Esse valor corresponde a 30 ÷ 2, dividindo o total apenas pela metade.)
+    - Acerto: Correto! Calculando 30 ÷ 5 = 6, cada criança recebe 6 bombons.
+    - Erro: Reparta os 30 bombons igualmente entre as 5 crianças fazendo 30 ÷ 5 = 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q056** (múltipla escolha, média, fonte: ia) Qual é a decomposição do número 40 em fatores primos?
+    - A) 2^2 × 10 (por que está errada: O número 10 não é primo, pois pode ser dividido por 2 e por 5.)
+    - B) 2^3 × 5  **(correta)**
+    - C) 2 × 4 × 5 (por que está errada: O número 4 não é primo, pois divide por 2.)
+    - D) 2^4 × 5 (por que está errada: A conta 2^4 × 5 dá 16 × 5 = 80, que é o dobro de 40.)
+    - Acerto: Correto! Fazendo 40 ÷ 2 = 20, 20 ÷ 2 = 10, 10 ÷ 2 = 5 e 5 ÷ 5 = 1, obtemos 2^3 × 5.
+    - Erro: Fatore 40 usando só fatores primos: 40 = 8 × 5 = 2^3 × 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q057** (múltipla escolha, média, fonte: ia) Qual é o quociente da divisão exata de 42 por 7, mostrando que 7 é fator de 42?
+    - A) 8 (por que está errada: A multiplicação 7 × 8 dá 56, que é maior que 42.)
+    - B) 9 (por que está errada: A multiplicação 7 × 9 dá 63, que não é igual a 42.)
+    - C) 6  **(correta)**
+    - D) 7 (por que está errada: A multiplicação 7 × 7 dá 49, que passa de 42.)
+    - Acerto: Correto! Como 42 ÷ 7 = 6, o quociente é 6 e 7 × 6 = 42.
+    - Erro: Procure qual número multiplicado por 7 dá 42: 7 × 6 = 42, logo 42 ÷ 7 = 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q058** (múltipla escolha, média, contextualizada, fonte: ia) Na padaria do bairro, foram feitos 48 pães de queijo e embalados em pacotes com 8 unidades cada. Quantos pacotes foram formados?
+    - A) 4 pacotes (por que está errada: O valor 4 × 8 dá 32, faltando pães para completar 48.)
+    - B) 5 pacotes (por que está errada: O valor 5 × 8 dá 40, que é menor que 48.)
+    - C) 8 pacotes (por que está errada: Esse é o número de pães de queijo em cada pacote, e não a quantidade de pacotes.)
+    - D) 6 pacotes  **(correta)**
+    - Acerto: Correto! Dividindo 48 ÷ 8 = 6, foram formados 6 pacotes.
+    - Erro: Divida o total de pães de queijo pela quantidade de cada pacote: 48 ÷ 8 = 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q059** (múltipla escolha, difícil, fonte: ia) Um número natural tem decomposição em fatores primos igual a 2^2 × 3 × 5. Qual é esse número?
+    - A) 60  **(correta)**
+    - B) 30 (por que está errada: O número 30 tem decomposição 2 × 3 × 5, faltando um fator 2.)
+    - C) 45 (por que está errada: O número 45 é 3^2 × 5, e não tem fatores 2.)
+    - D) 120 (por que está errada: O número 120 é 2^3 × 3 × 5, com um fator 2 a mais.)
+    - Acerto: Correto! Calculando 4 × 3 × 5 = 60, encontramos o número 60.
+    - Erro: Resolva a potência 2^2 = 4 e multiplique pelos outros fatores: 4 × 3 = 12 e 12 × 5 = 60.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q060** (múltipla escolha, difícil, contextualizada, fonte: ia) Dois ônibus saem juntos de um ponto às 8h. O primeiro passa a cada 4 minutos e o segundo a cada 3 minutos. Depois de quantos minutos voltarão a sair juntos pela primeira vez?
+    - A) 7 minutos (por que está errada: Somar 4 + 3 não encontra o próximo múltiplo comum dos dois tempos.)
+    - B) 12 minutos  **(correta)**
+    - C) 24 minutos (por que está errada: O número 24 é múltiplo comum, mas não é o menor tempo depois da saída das 8h.)
+    - D) 6 minutos (por que está errada: O número 6 não é múltiplo de 4, pois 6 ÷ 4 não é exato.)
+    - Acerto: Correto! O menor múltiplo comum de 4 e 3 é 12 (4 × 3 = 12), então voltam a sair juntos após 12 minutos.
+    - Erro: Liste os múltiplos de 4 (4, 8, 12, 16...) e de 3 (3, 6, 9, 12...). O primeiro que aparece nos dois é 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q061** (múltipla escolha, difícil, fonte: ia) Um número natural tem decomposição em fatores primos igual a 2^2 × 3^2. Qual é o valor desse número?
+    - A) 12 (por que está errada: Esse valor corresponde a 2^2 × 3, sem elevar o 3 ao quadrado.)
+    - B) 24 (por que está errada: Esse valor corresponde a 2^3 × 3, trocando os expoentes.)
+    - C) 36  **(correta)**
+    - D) 72 (por que está errada: Esse valor corresponde a 2^3 × 3^2, que é o dobro do número pedido.)
+    - Acerto: Correto! Fazendo 2^2 = 4 e 3^2 = 9, temos 4 × 9 = 36.
+    - Erro: Calcule cada potência primeiro: 2^2 = 4 e 3^2 = 9. Depois multiplique: 4 × 9 = 36.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q062** (múltipla escolha, difícil, fonte: ia) A decomposição em fatores primos de 54 é 2 × 3^3. Qual afirmação está correta sobre 54?
+    - A) 54 é um número primo. (por que está errada: O número 54 é composto, pois tem vários divisores além de 1 e 54.)
+    - B) 4 é divisor de 54. (por que está errada: A decomposição de 54 tem apenas um fator 2, então 4 não divide 54 exatamente.)
+    - C) 54 não é múltiplo de 3. (por que está errada: Como 54 = 3 × 18, ele é múltiplo de 3.)
+    - D) 9 é divisor de 54.  **(correta)**
+    - Acerto: Correto! Como 54 tem fator 3^3, ele divide por 9 (3^2), pois 54 ÷ 9 = 6.
+    - Erro: Observe os fatores primos de 54 = 2 × 3^3. Como há pelo menos dois fatores 3 (3 × 3 = 9), 9 é divisor de 54.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q063** (numérica, fácil, fonte: ia) Qual é o resultado da divisão 56 ÷ 8? Escreva a resposta na forma decimal.
+    - Resposta: **7** (forma pedida: decimal)
+    - Erro previsto 8: Confundiu o quociente com o divisor da conta.
+    - Erro previsto 6: Errou a tabuada do 8 ao procurar o número que multiplicado por 8 dá 56.
+    - Acerto: Correto! Fazendo 56 ÷ 8 = 7, pois 7 × 8 = 56.
+    - Erro: Pense em qual número multiplicado por 8 dá 56: 8 × 7 = 56, então 56 ÷ 8 = 7.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q064** (numérica, fácil, contextualizada, fonte: ia) Na feira, Ana comprou 36 maçãs e colocou em sacolas com 4 maçãs em cada uma. Quantas sacolas ela usou? Escreva a resposta na forma decimal.
+    - Resposta: **9** (forma pedida: decimal)
+    - Erro previsto 8: Calculou 32 ÷ 4 em vez de 36 ÷ 4.
+    - Erro previsto 12: Calculou 36 ÷ 3 em vez de dividir por 4 maçãs.
+    - Acerto: Correto! Dividindo 36 ÷ 4 = 9, Ana usou 9 sacolas.
+    - Erro: Divida o total de maçãs pela quantidade em cada sacola: 36 ÷ 4 = 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q065** (numérica, média, fonte: ia) Um número natural tem decomposição em fatores primos igual a 2^3 × 3. Qual é esse número? Escreva a resposta na forma decimal.
+    - Resposta: **24** (forma pedida: decimal)
+    - Erro previsto 18: Calculou 2 × 3^2 em vez de 2^3 × 3.
+    - Erro previsto 12: Calculou 2^2 × 3 em vez de usar 2^3.
+    - Acerto: Correto! Calculando 2^3 = 8 e multiplicando por 3, temos 8 × 3 = 24.
+    - Erro: Resolva primeiro 2^3 = 8 e depois multiplique por 3: 8 × 3 = 24.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q066** (numérica, média, contextualizada, fonte: ia) Em um mercado, um caixa organizou 24 garrafas em 3 caixas com a mesma quantidade em cada uma. Quantas garrafas ficaram em cada caixa? Escreva a resposta na forma decimal.
+    - Resposta: **8** (forma pedida: decimal)
+    - Erro previsto 6: Dividiu 24 por 4 em vez de dividir por 3 caixas.
+    - Erro previsto 72: Multiplicou 24 por 3 em vez de dividir.
+    - Acerto: Correto! Dividindo 24 ÷ 3 = 8, cada caixa ficou com 8 garrafas.
+    - Erro: Divida as 24 garrafas igualmente entre as 3 caixas: 24 ÷ 3 = 8.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q067** (numérica, difícil, fonte: ia) O número 36 é múltiplo de um número natural n e a divisão 36 ÷ n dá resultado 2. Qual é o valor de n? Escreva a resposta na forma decimal.
+    - Resposta: **18** (forma pedida: decimal)
+    - Erro previsto 2: Colocou o resultado da divisão em vez do divisor n.
+    - Erro previsto 72: Multiplicou 36 por 2 em vez de calcular 36 ÷ 2.
+    - Acerto: Correto! Se 36 ÷ n = 2, então n = 36 ÷ 2 = 18, que é divisor de 36.
+    - Erro: Para descobrir n em 36 ÷ n = 2, faça 36 ÷ 2 = 18. Assim, 36 é múltiplo de 18 e 18 é divisor de 36.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q068** (verdadeiro ou falso, média, fonte: ia) O número 2 é o único número natural primo que é par.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! O 2 só divide por 1 e por 2, e qualquer outro número par maior que 2 também divide por 2, sendo composto.
+    - Erro: O número 2 é primo porque tem apenas dois divisores (1 e 2), e todo outro número par maior que 2 é composto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q069** (verdadeiro ou falso, média, fonte: ia) Todo divisor natural de 20 também é divisor natural de 40.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Como 40 é o dobro de 20 (40 = 2 × 20), qualquer número que divide 20 exatamente também divide 40 exatamente.
+    - Erro: Se um número divide 20 sem deixar resto, ele também divide 2 × 20 = 40 sem deixar resto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q070** (verdadeiro ou falso, média, fonte: ia) O número 1 é considerado um número primo porque é o menor número natural diferente de zero.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! O número 1 não é primo porque tem apenas um divisor natural (ele mesmo), e números primos têm dois divisores.
+    - Erro: É falso. Um número primo precisa ter exatamente dois divisores naturais diferentes; o 1 tem apenas um divisor, que é 1.
+    - Obs.: ____________________
