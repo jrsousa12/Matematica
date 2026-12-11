@@ -8,7 +8,7 @@ import { rotinaDiaria } from './motor/sessao-fim.js';
 import { iniciarRouter, renderizar } from './router.js';
 import { hoje } from './util/datas.js';
 
-export const APP_VERSION = '1.4.1';
+export const APP_VERSION = '1.4.2';
 
 let diaDaRotina = null;
 
