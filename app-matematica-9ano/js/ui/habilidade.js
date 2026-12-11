@@ -12,7 +12,7 @@ export async function render(container, params, { navegar }) {
     <span style="width:${h.percentual}%"></span></div>`;
   const podeTreinar = h.aberta && h.questoes > 0;
   container.innerHTML = `
-    <div class="pilha">
+    <div class="pilha grade-2">
       <section class="card pilha-sm">
         <span class="rotulo">${esc(h.codigo)} · ${NOME_BIMESTRE[h.bimestre]} ${htmlMedalha(h.medalha)}</span>
         <h1>${esc(h.titulo)}</h1>
@@ -29,7 +29,7 @@ export async function render(container, params, { navegar }) {
           <a class="botao botao--secundario" href="#/ficha/${h.codigo}">Ficha-resumo</a>`
     : '<p class="pequeno suave">A lição desta habilidade ainda não foi publicada.</p>'}
       </section>
-      <a class="botao botao--fantasma" href="#/mapa">Voltar ao mapa</a>
+      <a class="botao botao--fantasma grade-2__inteiro" href="#/mapa">Voltar ao mapa</a>
     </div>`;
   container.querySelector('#treinar')?.addEventListener('click', async (e) => {
     e.target.disabled = true;

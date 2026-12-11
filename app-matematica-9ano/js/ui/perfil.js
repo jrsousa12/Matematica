@@ -76,7 +76,7 @@ export async function render(container, params, ctx) {
   const r = await resumoPerfil();
   const ultima = r.exportacao.ultima_exportacao;
   container.innerHTML = `
-    <div class="pilha">
+    <div class="pilha grade-2">
       <section class="card pilha-sm">
         <h1>${esc(r.perfil.nome)}</h1>
         <p class="pequeno suave">Turma ${esc(r.perfil.turma_codigo)}</p>
@@ -105,7 +105,7 @@ export async function render(container, params, ctx) {
           Desafios feitos: ${r.estatisticas.desafios}</p>
       </section>
 
-      <section class="pilha-sm">
+      <section class="pilha-sm grade-2__inteiro">
         <h2>Conquistas (${r.badges.filter((b) => b.conquistada).length} de ${r.badges.length})</h2>
         ${badgesHtml(r.badges)}
       </section>

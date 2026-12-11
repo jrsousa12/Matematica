@@ -1,6 +1,6 @@
 # Plano: visual do app do aluno em tablet e computador (parte V5)
 
-Pedido do professor (11/12/2026). Situação: **validado em 11/12/2026** com as decisões da seção 7. **V5a feita** (versão 1.5.5); faltam V5b, V5c e V5d.
+Pedido do professor (11/12/2026). Situação: **validado em 11/12/2026** com as decisões da seção 7. **V5a feita** (versão 1.5.5); **V5b, V5c e V5d feitas** (versão 1.5.6). Plano concluído.
 
 ## 1. Como está hoje
 

@@ -67,6 +67,68 @@ await A.page.click('.opcoes-letra [data-letra="normal"]');
 ok(await tamanhoLetra(A.page) === 16, 'Normal: volta a 16 px');
 ok(A.erros.length === 0, 'ajuste da letra: sem erros no console');
 
+await A.ctx.close();
+
+// ---- Cartões em 2 colunas (V5b), coluna de leitura (V5c) e teclado do computador (V5d)
+const topo = (page, sel, i = 0) => page.locator(sel).nth(i).boundingBox();
+for (const t of TAMANHOS.slice(1)) {
+  const P = await novaPessoa(browser, '2027-02-15', { viewport: { width: t.largura, height: t.altura } });
+  const { page } = P;
+  await P.abrir(); await P.cadastrar('Aluno Colunas');
+  await P.abrir('#/home');
+  const cartoes = '.grade-home > .pilha:last-child > *';
+  if (t.nome === 'computador') {
+    const [lousa, lista] = [await topo(page, '.grade-home > .pilha', 0), await topo(page, '.grade-home > .pilha', 1)];
+    ok(lousa.x + lousa.width < lista.x && Math.abs(lousa.y - lista.y) < 2, 'computador, Início: lousa à esquerda e cartões à direita');
+  } else {
+    const [c1, c2] = [await topo(page, cartoes, 0), await topo(page, cartoes, 1)];
+    ok(Math.abs(c1.y - c2.y) < 2 && c1.x < c2.x, 'tablet, Início: cartões em 2 colunas');
+  }
+  await P.abrir('#/mapa');
+  const [h1, h2] = [await topo(page, '.trilha > li', 0), await topo(page, '.trilha > li', 1)];
+  ok(Math.abs(h1.y - h2.y) < 2, `${t.nome}, Mapa: habilidades lado a lado`);
+  await P.abrir('#/perfil');
+  const [p1, p2] = [await topo(page, '.grade-2 > *', 0), await topo(page, '.grade-2 > *', 1)];
+  ok(Math.abs(p1.y - p2.y) < 2, `${t.nome}, Perfil: cartões em 2 colunas`);
+  ok(await semRolagemLateral(page), `${t.nome}, telas em colunas: sem rolagem para o lado`);
+  await P.ctx.close();
+}
+
+const C = await novaPessoa(browser, '2027-02-15', { viewport: { width: 1366, height: 800 } });
+await C.abrir(); await C.cadastrar('Aluno Teclado');
+const multipla = (await C.ler('questoes_hab')).find((q) => q.tipo === 'multipla_escolha');
+const ids = [multipla.id, '9N1.5_q001', '9N1.8_q001'];
+const plano = ids.map((id) => ({ questao_id: id, origem: 'treino', habilidade: id.split('_')[0], nivel: 1 }));
+await C.gravar('config', [{ key: 'sessao_atual', value: { id: 's_teclado', tipo: 'treino', data: '2027-02-15', plano, itens: [],
+  corrente: plano[0], habilidade_atual: plano[0].habilidade, xp_ganho: 0, moedas_ganhas: 0, dominadas: [], medalhas: [], exibida_em: Date.now() } }]);
+await C.abrir('#/pratica');
+const larguraLeitura = await C.page.evaluate(() => document.getElementById('conteudo').getBoundingClientRect().width);
+ok(larguraLeitura <= 761, `computador, questão: coluna de leitura de no máximo 760 px (tem ${Math.round(larguraLeitura)})`);
+ok(await C.page.locator('.dica-teclado').isVisible(), 'computador: aparece a dica das teclas A, B, C e D');
+await C.page.keyboard.press(multipla.correta.toLowerCase());
+await C.page.waitForSelector('#proxima');
+ok((await C.page.locator('.feedback--acerto').count()) === 1, `tecla ${multipla.correta} responde a múltipla escolha`);
+await C.page.keyboard.press('Enter'); await C.page.waitForTimeout(400);
+ok((await C.page.locator('[data-formato]').getAttribute('data-formato')) === 'numerica', 'Enter vai para a próxima questão');
+const larguraTeclado = (await topo(C.page, '.digitada')).width;
+ok(larguraTeclado <= 441, `computador: teclado numérico com no máximo 440 px (tem ${Math.round(larguraTeclado)})`);
+const numerica = await C.ler('questoes_hab', '9N1.5_q001');
+await C.page.locator('body').click({ position: { x: 5, y: 400 } }); // foco fora do visor
+await C.page.keyboard.type(numerica.resposta.replace(',', '.'));
+ok((await C.page.inputValue('#digitado')) === numerica.resposta, `teclado do computador digita ${numerica.resposta} (ponto vira vírgula)`);
+await C.page.keyboard.press('Backspace');
+await C.page.keyboard.type(numerica.resposta.slice(-1));
+await C.page.keyboard.press('Enter'); await C.page.waitForSelector('#proxima');
+ok((await C.page.locator('.feedback--acerto').count()) === 1, 'Backspace apaga e Enter confere a numérica');
+await C.page.keyboard.press('Enter'); await C.page.waitForTimeout(400);
+const vf = await C.ler('questoes_hab', '9N1.8_q001');
+await C.page.keyboard.press('a'); await C.page.waitForTimeout(200);
+ok((await C.page.locator('#proxima').count()) === 0, 'no verdadeiro ou falso, a tecla A não faz nada');
+await C.page.keyboard.press(vf.correta ? 'v' : 'f'); await C.page.waitForSelector('#proxima');
+ok((await C.page.locator('.feedback--acerto').count()) === 1, 'teclas V e F respondem o verdadeiro ou falso');
+if (FOTOS) await C.page.screenshot({ path: `${PASTA}computador-questao-claro.png` });
+ok(C.erros.length === 0, 'teclado do computador: sem erros no console');
+
 await browser.close();
 console.log(estado.falhas ? `\n${estado.falhas} falha(s).` : '\nTudo certo.');
 process.exit(estado.falhas ? 1 : 0);

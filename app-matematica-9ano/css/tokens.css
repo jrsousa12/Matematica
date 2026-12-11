@@ -54,6 +54,8 @@
   --altura-barra: 64px;
   --largura-max: 560px;
   --largura-janela: 560px;
+  --largura-leitura: 560px; /* telas de estudo (questão, lição, ficha, resultado) */
+  --largura-teclado: 440px;
   /* tamanho da letra: tela (sobe no tablet e no computador) x ajuste do aluno no Perfil */
   --escala-tela: 100%;
   --escala-letra: 1;
@@ -113,11 +115,11 @@
 
 /* Tablet e computador (plano em materiais/plano-visual-telas-grandes.md) */
 @media (min-width: 700px) {
-  :root { --largura-max: 720px; --escala-tela: 106.25%; }
+  :root { --largura-max: 720px; --largura-leitura: 720px; --escala-tela: 106.25%; }
 }
 
 @media (min-width: 1100px) {
-  :root { --largura-max: 1040px; --escala-tela: 112.5%; }
+  :root { --largura-max: 1040px; --largura-leitura: 760px; --escala-tela: 112.5%; }
 }
 
 /* Ajuste "Tamanho da letra" do Perfil (js/ui/ajustes.js) */

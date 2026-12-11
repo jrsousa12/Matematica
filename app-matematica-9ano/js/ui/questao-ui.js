@@ -3,6 +3,7 @@
 
 import { desenhar } from '../figuras/figuras.js';
 import { ICONES } from './icones.js';
+import { ligarTecladoFisico } from './teclado-fisico.js';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
 export const TECLAS = [
@@ -24,14 +25,16 @@ function multipla(q) {
     <li><button class="alternativa" data-indice="${i}" data-valor="${LETRAS[i]}">
       <span class="alternativa__letra" aria-hidden="true">${LETRAS[i]}</span>
       <span><span class="sr">Alternativa ${LETRAS[i]}: </span>${alt}</span>
-    </button></li>`).join('')}</ul>`;
+    </button></li>`).join('')}</ul>
+    <p class="pequeno suave dica-teclado">No computador, você também pode apertar A, B, C ou D.</p>`;
 }
 
 function verdadeiroFalso() {
   return `<ul class="alternativas alternativas--vf" role="list">${[['V', 'Verdadeiro'], ['F', 'Falso']].map(([v, t]) => `
     <li><button class="alternativa" data-valor="${v}">
       <span class="alternativa__letra" aria-hidden="true">${v}</span><span>${t}</span>
-    </button></li>`).join('')}</ul>`;
+    </button></li>`).join('')}</ul>
+    <p class="pequeno suave dica-teclado">No computador, você também pode apertar V ou F.</p>`;
 }
 
 function digitada(q) {
@@ -47,6 +50,7 @@ function digitada(q) {
       <button type="button" class="tecla tecla--${t === 'apagar' ? 'apagar' : (t === '0' || t === '/') ? 'larga' : 'num'}"
         data-tecla="${t}" ${t === 'apagar' ? 'aria-label="Apagar"' : ''}>${rotulo}</button>`).join('')}</div>
     <button class="botao" id="conferir">Conferir</button>
+    <p class="pequeno suave dica-teclado">No computador, digite a resposta e aperte Enter.</p>
   </div>`;
 }
 
@@ -67,6 +71,7 @@ export function ligarQuestao(container, q, aoResponder) {
     const ok = await aoResponder(bruto);
     if (ok === false) travada = false; // texto digitado inválido: pode tentar de novo
   };
+  ligarTecladoFisico(container, q);
   if (q.tipo === 'numerica') {
     const campo = container.querySelector('#digitado');
     container.querySelectorAll('[data-tecla]').forEach((b) => b.addEventListener('click', () => {
