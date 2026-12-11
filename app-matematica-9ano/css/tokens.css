@@ -70,6 +70,10 @@
   --fig-grade: #c9d1e3;
   --fig-fundo: #ffffff;
   --fig-alerta: #c2410c;
+
+  /* Imagem da ficha-resumo (js/ui/ficha-imagem.js): sempre papel claro, também no tema escuro */
+  --ficha-papel: #ffffff; --ficha-tinta: #1a1f36; --ficha-tinta-suave: #5a6390; --ficha-caixa: #eef4fb;
+  --ficha-coral: #b4382b; --ficha-coral-suave: #fdecea; --ficha-faixa: #2552e0;
 }
 
 @media (prefers-color-scheme: dark) {

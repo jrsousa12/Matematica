@@ -3,7 +3,7 @@
 /* Lição (V6.5b): folha com a faixa do bimestre, um desenho por tipo; --licao-bim vem da tela (tokens-ceu) */
 .tela-licao { min-height: 180px; }
 /* :root e .card a mais: vence a borda das peças do visual (visual-ceu.css carrega depois) */
-:root .card.tela-licao.folha-licao { border-top: 8px solid var(--licao-bim, var(--cor-primaria)); }
+:root .card.tela-licao.folha-licao, :root .card.ficha-estudo.folha-licao { border-top: 8px solid var(--licao-bim, var(--cor-primaria)); }
 .destaque { color: var(--licao-bim-texto, var(--cor-primaria)); background: color-mix(in srgb, var(--licao-bim, var(--cor-primaria)) 16%, transparent); font-weight: 700; padding: 0 0.2em; border-radius: 6px; }
 .licao-ideia { font-size: var(--texto-md); line-height: 1.6; }
 .figura--grande svg { width: 100%; max-height: 320px; }
@@ -92,3 +92,9 @@ a.trilha__item { color: inherit; text-decoration: none; }
 .feedback__extra { display: flex; align-items: center; gap: var(--esp-2); margin-top: var(--esp-2); font-weight: 700; }
 .nowrap { white-space: nowrap; }
 .link { color: var(--cor-primaria); font-weight: 700; }
+
+/* Ficha-resumo (V6.5c): ficha de estudo por lição, na cor do bimestre */
+.ficha-estudo h2 { margin: 0; }
+.ficha-exemplo { padding: var(--esp-3); border-radius: var(--raio); background: var(--cor-primaria-suave); }
+.ficha-exemplo p { margin: var(--esp-1) 0 0; }
+.ficha-exemplo__resposta { font-weight: 700; }

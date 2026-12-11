@@ -63,6 +63,19 @@ ok(await page.locator('#revelar:visible').count() === 1, 'exemplo: passos entram
 await page.click('#revelar');
 ok(await page.locator('.passos--todos').count() === 1, 'exemplo: pular mostra todos os passos');
 
+// Ficha-resumo: ficha de estudo da lição nova e "Salvar como imagem"
+await A.abrir('#/ficha/9N1.5');
+ok(await page.locator('.ficha-estudo').count() >= 2, 'ficha mostra uma ficha de estudo por lição (nova e provisórias)');
+const nova = page.locator('.ficha-estudo', { hasText: licao.titulo });
+ok(await nova.locator('.resumo-licao li').count() === licao.ficha.topicos.length, 'ficha nova: tópicos');
+ok(await nova.locator('.ficha-exemplo').count() === 1 && await nova.locator('.atencao__caixa').count() === 1, 'ficha nova: exemplo e "cuidado com"');
+if (FOTOS) await page.screenshot({ path: `${PASTA}light-ficha.png`, fullPage: true });
+const [baixado] = await Promise.all([page.waitForEvent('download'), page.click('#salvar-imagem')]);
+const caminho = await baixado.path();
+const tamanho = (await import('node:fs')).statSync(caminho).size;
+ok(baixado.suggestedFilename() === 'ficha-9N1.5.png' && tamanho > 20000, `"Salvar como imagem" baixa o PNG (${tamanho} bytes)`);
+if (FOTOS) (await import('node:fs')).copyFileSync(caminho, `${PASTA}imagem-ficha-9N1.5.png`);
+
 // Animações desligadas: passos de uma vez, sem botão
 await page.evaluate(() => localStorage.setItem('mat9_animacoes', 'nao'));
 await page.reload(); await page.waitForTimeout(800); await page.click('#avancar'); await page.click('#avancar');
