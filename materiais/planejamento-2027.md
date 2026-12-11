@@ -97,6 +97,8 @@ e 10 lições provisórias; conferidores de estrutura, cálculo e teoria e ficha
 A parte 1e (figura em `b06_q01` e `b06_q05`) aguarda a revisão do professor. **Fase 2 feita (10/12/2026)** (plano `plano-fase2.md`): schema 2.0 com a letra escolhida, validador e conversor no painel, app gravando a letra, montador do 2.0 e distratores no `analisar-questoes.mjs`. Importar o 2.0 no painel de verdade fica na Fase 5.
 **Fase 5 feita (11/12/2026)** (plano `plano-fase5.md`): painel por habilidades, importação do 2.0, abas Habilidades, Liberação e Simulados, distratores e relatório por habilidade.
 
+**Fase 6 feita (11/12/2026)** (plano `plano-fase6.md`): pedido e recebimento de lotes do Gemini, gerador por variação (18 modelos do 1º bimestre), conversor do modelo do professor, rascunho com ficha de revisão e `aprovar-lote`.
+
 As fases 3, 4 e 5 só começam depois de 0, 1 e 2 aprovadas: elas definem o formato de que todo o resto depende.
 
 ## 5. Riscos

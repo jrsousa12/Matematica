@@ -12,7 +12,7 @@ const USOS = ['pratica', 'diagnostica'];
 const TAGS = ['span', 'strong', 'b', 'em', 'i', 'sup', 'sub'];
 const RE_ID = /^(b\d{2}_q\d{2}|9[NAGME][12]\.\d+_q\d{3})$/;
 const COMUNS = ['id', 'habilidade', 'tipo', 'dificuldade', 'contextualizada', 'fonte', 'uso', 'ativa', 'enunciado', 'figura',
-  'explicacao_acerto', 'explicacao_erro', 'arquivo', 'habilidadeDoArquivo'];
+  'explicacao_acerto', 'explicacao_erro', 'conta', 'arquivo', 'habilidadeDoArquivo'];
 const DO_TIPO = {
   multipla_escolha: ['alternativas', 'correta', 'explicacao_alternativas'],
   numerica: ['resposta', 'forma', 'erros_previstos'],
@@ -67,6 +67,7 @@ export function conferirQuestao(q, ctx) {
   ['enunciado', 'explicacao_acerto', 'explicacao_erro'].forEach((c) => { if (!texto(q[c])) p.push(`sem "${c}"`); });
   if (q.figura !== undefined) validarFigura(q.figura).forEach((e) => p.push(`figura: ${e}`));
   p.push(...problemasDoTipo(q));
+  if (q.conta !== undefined && !texto(q.conta)) p.push('"conta" precisa ser um texto com a conta (ex.: "3/4 + 1/2")');
   const aceitos = [...COMUNS, ...(DO_TIPO[q.tipo] ?? [])];
   const estranhos = Object.keys(q).filter((k) => !aceitos.includes(k));
   if (estranhos.length) p.push(`campo(s) que não existem no tipo ${q.tipo}: ${estranhos.join(', ')}`);

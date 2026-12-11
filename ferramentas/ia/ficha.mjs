@@ -17,12 +17,12 @@ function bloco(q, avisos, limpar) {
   return l.join('\n');
 }
 
-export function fichaDoLote({ lote, habilidade, data, total, avisosExtracao, aceitas, recusadas, avisos, avisosLote, limpar }) {
+export function fichaDoLote({ lote, habilidade, data, origem = 'Gerado por IA (Gemini)', total, avisosExtracao, aceitas, recusadas, avisos, avisosLote, limpar }) {
   const cont = (campo) => Object.entries(aceitas.reduce((o, q) => ({ ...o, [q[campo]]: (o[q[campo]] ?? 0) + 1 }), {})).map(([k, v]) => `${k} ${v}`).join(', ') || 'nenhuma';
   const letras = Object.entries(aceitas.filter((q) => q.tipo === 'multipla_escolha').reduce((o, q) => ({ ...o, [q.correta]: (o[q.correta] ?? 0) + 1 }), {})).sort().map(([k, v]) => `${k} ${v}`).join(', ') || 'nenhuma';
   const l = [
     `# Lote ${lote}: revisão (${habilidade}, ${data})`, '',
-    `Gerado por IA (Gemini). **${aceitas.length} aceitas e ${recusadas.length} recusadas** de ${total}. Nada disto está no app: só entra depois que você aprovar.`,
+    `${origem}. **${aceitas.length} aceitas e ${recusadas.length} recusadas** de ${total}. Nada disto está no app: só entra depois que você aprovar.`,
     'Responda, por exemplo: "aprovado" ou "aprovado menos 9N1.11_q055 e q060".', '',
     `- Tipos: ${cont('tipo')}`, `- Dificuldades: ${cont('dificuldade')}`, `- Letra certa (múltipla escolha): ${letras}`, ''];
   [...(avisosExtracao ?? []), ...avisosLote].forEach((a) => l.push(`> AVISO: ${a}`));

@@ -54,7 +54,7 @@ test('processarLote completa os campos, numera e recusa o que está errado', () 
   assert.equal(r.aceitas.length, 1);
   assert.equal(r.aceitas[0].id, '9N1.5_q051');
   assert.equal(r.aceitas[0].fonte.tipo, 'ia');
-  assert.equal(r.aceitas[0].conta, undefined);
+  assert.equal(r.aceitas[0].conta, '3 + 4');   // a conta fica na questão (o publicar retira)
   assert.equal(r.recusadas.length, 3);
   assert.match(r.recusadas[0].problemas.join(), /conta/);
   assert.match(r.recusadas[1].problemas.join(), /enunciado igual/);

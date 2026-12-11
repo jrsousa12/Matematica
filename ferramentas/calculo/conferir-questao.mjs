@@ -20,6 +20,10 @@ function irredutivel(texto) {
 
 // Resolve o enunciado: automático, senão a solução escrita em solucoes.mjs. Devolve { origem, r } ou { erro } ou null.
 function resolver(q) {
+  if (q.conta) {   // conta guardada na própria questão (gerada por variação ou enviada pela IA): vale primeiro
+    try { return { origem: 'manual', r: { expr: q.conta, valor: avaliar(q.conta) } }; }
+    catch (e) { return { erro: `"conta" da questão inválida (${e.message})` }; }
+  }
   const r = resolverDireto(q.enunciado);
   if (r) return { origem: 'auto', r };
   if (!SOLUCOES[q.id]) return null;

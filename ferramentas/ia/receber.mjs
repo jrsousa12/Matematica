@@ -45,14 +45,15 @@ export function conferirConta(q, conta) {
     ? null : { problema: `a conta ${conta} não dá a resposta marcada como certa (a conta dá ${v.d === 1n ? v.n : `${v.n}/${v.d}`})` };
 }
 
-// itens = lista crua da IA. Devolve { aceitas[], recusadas[{ pos, q, problemas }], avisos{id:[texto]}, avisosLote[] }.
-export function processarLote(itens, { habilidade, lote, data, idsExistentes, enunciadosExistentes, habilidades }) {
+// itens = lista crua (da IA, do gerador ou do professor). "fontePadrao" vale para o item que não traz "fonte" própria.
+// A "conta" fica na questão (o conferir-calculo lê; o publicar retira). Devolve { aceitas[], recusadas[{ pos, q, problemas }], avisos{id:[texto]}, avisosLote[] }.
+export function processarLote(itens, { habilidade, lote, data, idsExistentes, enunciadosExistentes, habilidades, fontePadrao }) {
   const aceitas = [], recusadas = [], avisos = {}, vistos = new Set(enunciadosExistentes);
   let n = proximoNumero(habilidade, idsExistentes);
   itens.forEach((bruto, i) => {
-    const { conta, ...resto } = bruto ?? {};
-    const q = { id: `${habilidade}_q${String(n).padStart(3, '0')}`, habilidade, ...resto, uso: 'pratica', ativa: true,
-      fonte: { tipo: 'ia', referencia: `Gemini, lote ${lote}, ${data}` } };
+    const { conta } = bruto ?? {};
+    const q = { id: `${habilidade}_q${String(n).padStart(3, '0')}`, habilidade, ...bruto, uso: 'pratica', ativa: true,
+      fonte: bruto?.fonte ?? fontePadrao ?? { tipo: 'ia', referencia: `Gemini, lote ${lote}, ${data}` } };
     const problemas = conferirQuestao(q, { habilidades });
     const c = conferirConta(q, conta);
     if (c?.problema) problemas.push(c.problema);
@@ -60,7 +61,7 @@ export function processarLote(itens, { habilidade, lote, data, idsExistentes, en
     if (vistos.has(chave)) problemas.push('enunciado igual ao de outra questão (do banco ou deste lote)');
     if (problemas.length) return recusadas.push({ pos: i + 1, q, problemas });
     vistos.add(chave); n += 1;
-    if (c?.aviso) avisos[q.id] = [c.aviso];
+    if (c?.aviso && q.fonte.tipo === 'ia') avisos[q.id] = [c.aviso];   // gerador e professor não precisam de conta (o conferir-calculo avisa depois)
     aceitas.push(q);
   });
   return { aceitas, recusadas, avisos, avisosLote: conferirConjunto(aceitas) };

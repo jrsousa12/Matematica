@@ -15,8 +15,8 @@ export const DESTINO = join(RAIZ, 'app-matematica-9ano', 'js', 'data', '2027');
 export const DESTINO_PAINEL = join(RAIZ, 'painel-professor-9ano', 'js', 'data', '2027');
 export const BIMESTRES = [1, 2, 3, 4];
 
-// Tira os campos que o leitor acrescenta (de qual arquivo veio), que não fazem parte do conteúdo.
-const limpar = ({ arquivo: _a, habilidadeDoArquivo: _h, ...item }) => item;
+// Tira os campos que o leitor acrescenta (de qual arquivo veio) e a "conta" (só serve ao conferir-calculo), que não fazem parte do app.
+const limpar = ({ arquivo: _a, habilidadeDoArquivo: _h, conta: _c, ...item }) => item;
 
 const lista = (itens) => (itens.length ? `[\n${itens.map((i) => JSON.stringify(i)).join(',\n')}\n]` : '[]');
 

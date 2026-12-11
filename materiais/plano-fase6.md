@@ -1,4 +1,6 @@
-# Plano da Fase 6: ferramentas de produção de questões (11/12/2026, aguardando validação)
+# Plano da Fase 6: ferramentas de produção de questões (11/12/2026, aprovado e feito)
+
+**Feito no mesmo dia (partes 6a a 6e).** Diferenças em relação ao plano: o modelo de variação fica em um arquivo por **habilidade** (com 1 a 3 modelos), não por modelo; o nome do rascunho é livre (`--lote`); `conferir-lote.mjs` serve para reconferir depois de mexer à mão. Decisões em `REFERENCIA.md` ("Fase 6 concluída").
 
 Base: `planejamento-2027.md` (seção 3, "Produção do banco de questões"), formato 2027 (`REFERENCIA.md`, "Formato do conteúdo 2027")
 e os conferidores que já existem (`conferir-estrutura-2027`, `conferir-calculo --2027`, `conferir-teoria-2027`, `conferir-figuras`).
