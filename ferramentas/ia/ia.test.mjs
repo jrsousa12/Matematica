@@ -39,6 +39,13 @@ test('proximoNumero começa em 051 e segue o maior ID da habilidade', () => {
   assert.equal(proximoNumero('9N1.5', ['9N1.5_q051', '9N1.5_q052', '9N2.3_q090']), 53);
 });
 
+test('conferirConta: porcentagem aceita a conta que dá o número da porcentagem ou a fração', () => {
+  const q = { tipo: 'multipla_escolha', alternativas: ['30%', '70%', '75%', '80%'], correta: 'C' };
+  assert.equal(conferirConta(q, '(30 ÷ 40) × 100'), null);   // dá 75, número da porcentagem
+  assert.equal(conferirConta(q, '30 ÷ 40'), null);            // dá 3/4, a fração
+  assert.match(conferirConta(q, '(30 ÷ 40) × 90').problema, /não dá/);
+});
+
 test('conferirConta: confere, recusa conta errada, avisa sem conta', () => {
   assert.equal(conferirConta({ tipo: 'multipla_escolha', alternativas: ['6', '7', '8', '9'], correta: 'B' }, '3 + 4'), null);
   assert.match(conferirConta({ tipo: 'multipla_escolha', alternativas: ['6', '7', '8', '9'], correta: 'C' }, '3 + 4').problema, /não dá/);

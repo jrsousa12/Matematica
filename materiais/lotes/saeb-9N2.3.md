@@ -1,18 +1,12 @@
 # Lote saeb-9N2.3: revisão (9N2.3, 2026-12-11)
 
-arquivo habilidades_saeb_9ano_completo.zip (origem não informada no arquivo; confirmar antes de aprovar). **17 aceitas e 3 recusadas** de 20. Nada disto está no app: só entra depois que você aprovar.
+arquivo habilidades_saeb_9ano_completo.zip (origem não informada no arquivo; confirmar antes de aprovar). **20 aceitas e 0 recusadas** de 20. Nada disto está no app: só entra depois que você aprovar.
 Responda, por exemplo: "aprovado" ou "aprovado menos 9N1.11_q055 e q060".
 
-- Tipos: multipla_escolha 9, numerica 5, verdadeiro_falso 3
-- Dificuldades: facil 5, media 8, dificil 4
-- Letra certa (múltipla escolha): A 3, B 2, C 1, D 3
+- Tipos: multipla_escolha 12, numerica 5, verdadeiro_falso 3
+- Dificuldades: facil 6, media 9, dificil 5
+- Letra certa (múltipla escolha): A 3, B 3, C 3, D 3
 
-
-## Recusadas pelos conferidores (não estão no rascunho)
-
-- #3 (multipla_escolha): a conta (30 ÷ 40) × 100 não dá a resposta marcada como certa (a conta dá 75)
-- #11 (multipla_escolha): a conta ((100 - 80) ÷ 80) × 100 não dá a resposta marcada como certa (a conta dá 25)
-- #17 (multipla_escolha): a conta 100 - (90 × 80) ÷ 100 não dá a resposta marcada como certa (a conta dá 28)
 
 ## Questões aceitas
 
@@ -46,7 +40,22 @@ Uma camiseta que custava R$ 60,00 recebeu um desconto de 10%. Qual foi o valor d
 _Acerto:_ Correto! 10% de R$ 60,00 é 60 ÷ 10 = R$ 6,00.
 _Erro:_ A resposta certa é R$ 6,00. Para calcular 10% de um valor, divida-o por 10: 60 ÷ 10 = 6.
 
-### 9N2.3_q053 · múltipla escolha · facil
+### 9N2.3_q053 · múltipla escolha · facil · contextualizada
+
+Em uma sala com 40 estudantes, 30 foram aprovados direto na primeira etapa. Qual porcentagem dos estudantes dessa sala foi aprovada direto?
+
+- A: 30%  
+  _erro:_ 30 é o número absoluto de alunos, não a porcentagem sobre 40.
+- B: 70%  
+  _erro:_ 70% de 40 seriam 28 alunos.
+- C (certa): 75%
+- D: 80%  
+  _erro:_ 80% de 40 seriam 32 alunos.
+
+_Acerto:_ Correto! A razão é (30/40) = (3/4) = 0,75 = 75%.
+_Erro:_ A resposta certa é 75%. Divida os aprovados pelo total: 30 ÷ 40 = 0,75 = 75%.
+
+### 9N2.3_q054 · múltipla escolha · facil
 
 Quanto é 50% de 146?
 
@@ -61,7 +70,7 @@ Quanto é 50% de 146?
 _Acerto:_ Correto! 50% corresponde à metade, e 146 ÷ 2 = 73.
 _Erro:_ A resposta certa é 73. Calcular 50% é o mesmo que dividir por 2: 146 ÷ 2 = 73.
 
-### 9N2.3_q054 · numérica · facil
+### 9N2.3_q055 · numérica · facil
 
 Calcule 15% de 200.
 
@@ -72,7 +81,7 @@ Calcule 15% de 200.
 _Acerto:_ Correto! 15% de 200 = 0,15 × 200 = 30.
 _Erro:_ Multiplique 15 por 200 e divida por 100: (15 × 200) ÷ 100 = 30.
 
-### 9N2.3_q055 · numérica · facil · contextualizada
+### 9N2.3_q056 · numérica · facil · contextualizada
 
 Um tênis custa R$ 150,00 e será pago à vista com 20% de desconto. Qual será o valor final pago pelo tênis em reais?
 
@@ -83,7 +92,7 @@ Um tênis custa R$ 150,00 e será pago à vista com 20% de desconto. Qual será 
 _Acerto:_ Correto! O desconto é 20% de 150 = R$ 30,00; subtraindo: 150 − 30 = R$ 120,00.
 _Erro:_ Calcule 20% de 150 (= 30) e subtraia do preço original: 150 − 30 = 120 reais.
 
-### 9N2.3_q056 · múltipla escolha · media · contextualizada
+### 9N2.3_q057 · múltipla escolha · media · contextualizada
 
 O aluguel de um imóvel era R$ 800,00 e sofreu um reajuste de 12%. Qual passou a ser o novo valor do aluguel?
 
@@ -98,7 +107,7 @@ O aluguel de um imóvel era R$ 800,00 e sofreu um reajuste de 12%. Qual passou a
 _Acerto:_ Correto! 12% de 800 = 0,12 × 800 = R$ 96,00; somando ao valor anterior: 800 + 96 = R$ 896,00.
 _Erro:_ A resposta certa é R$ 896,00. Calcule 12% de 800 (= 96) e some ao aluguel inicial: 800 + 96 = 896.
 
-### 9N2.3_q057 · múltipla escolha · media · contextualizada
+### 9N2.3_q058 · múltipla escolha · media · contextualizada
 
 Após um desconto de 20%, uma mochila passou a custar R$ 96,00. Qual era o preço original dessa mochila antes do desconto?
 
@@ -113,7 +122,7 @@ Após um desconto de 20%, uma mochila passou a custar R$ 96,00. Qual era o preç
 _Acerto:_ Correto! Pagar com 20% de desconto significa pagar 80% (0,8) do valor original: 96 ÷ 0,8 = R$ 120,00.
 _Erro:_ A resposta certa é R$ 120,00. Como R$ 96,00 representa 80% do preço inicial, divida 96 por 0,80 = 120.
 
-### 9N2.3_q058 · múltipla escolha · media
+### 9N2.3_q059 · múltipla escolha · media
 
 Um número x foi aumentado em 25% e passou a valer 150. Qual é o valor de x?
 
@@ -128,7 +137,7 @@ Um número x foi aumentado em 25% e passou a valer 150. Qual é o valor de x?
 _Acerto:_ Correto! Aumentar 25% equivale a multiplicar por 1,25; logo x = 150 ÷ 1,25 = 120.
 _Erro:_ A resposta certa é 120. Como 1,25 × x = 150, divida 150 por 1,25 para obter 120.
 
-### 9N2.3_q059 · múltipla escolha · media · contextualizada
+### 9N2.3_q060 · múltipla escolha · media · contextualizada
 
 Em uma escola com 600 alunos, 35% participam das oficinas de esportes e o restante participa das oficinas de artes. Quantos alunos participam das oficinas de artes?
 
@@ -143,7 +152,22 @@ Em uma escola com 600 alunos, 35% participam das oficinas de esportes e o restan
 _Acerto:_ Correto! Os alunos de artes representam 100% − 35% = 65% de 600, e 0,65 × 600 = 390.
 _Erro:_ A resposta certa é 390. Calcule 65% de 600 (ou faça 600 − 210 = 390).
 
-### 9N2.3_q060 · numérica · media · contextualizada
+### 9N2.3_q061 · múltipla escolha · media
+
+O preço de um produto subiu de R$ 80,00 para R$ 100,00. Qual foi o percentual de aumento?
+
+- A: 20%  
+  _erro:_ R$ 20,00 foi o aumento em reais, mas R$ 20,00 sobre R$ 80,00 equivale a 25%, e não 20%.
+- B (certa): 25%
+- C: 80%  
+  _erro:_ 80% é a razão entre o preço antigo e o novo (80/100).
+- D: 125%  
+  _erro:_ 125% é o fator total (100/80), mas o aumento foi apenas o que passou de 100% (25%).
+
+_Acerto:_ Correto! O aumento foi de R$ 20,00 sobre R$ 80,00: 20 ÷ 80 = 0,25 = 25%.
+_Erro:_ A resposta certa é 25%. Divida o valor do aumento (100 − 80 = 20) pelo preço inicial (80): 20 ÷ 80 = 0,25 = 25%.
+
+### 9N2.3_q062 · numérica · media · contextualizada
 
 Um celular que custava R$ 1.200,00 teve um aumento de 8%. Qual é o novo preço do celular em reais?
 
@@ -154,7 +178,7 @@ Um celular que custava R$ 1.200,00 teve um aumento de 8%. Qual é o novo preço 
 _Acerto:_ Correto! 8% de 1.200 = 0,08 × 1.200 = R$ 96,00; somando: 1.200 + 96 = R$ 1.296,00.
 _Erro:_ Calcule 8% de 1.200 (= 96) e some ao valor inicial: 1.200 + 96 = 1.296 reais.
 
-### 9N2.3_q061 · numérica · media
+### 9N2.3_q063 · numérica · media
 
 Em uma prova de 25 questões, Mariana acertou 22. Qual foi o percentual de acertos de Mariana? Escreva apenas o número (sem o símbolo %).
 
@@ -165,7 +189,7 @@ Em uma prova de 25 questões, Mariana acertou 22. Qual foi o percentual de acert
 _Acerto:_ Correto! (22/25) = (88/100) = 88%.
 _Erro:_ Divida 22 por 25 (= 0,88) e multiplique por 100 para obter 88%.
 
-### 9N2.3_q062 · verdadeiro ou falso · media
+### 9N2.3_q064 · verdadeiro ou falso · media
 
 Calcular 20% de um número é equivalente a dividir esse número por 5.
 
@@ -174,7 +198,7 @@ Calcular 20% de um número é equivalente a dividir esse número por 5.
 _Acerto:_ Correto! Como 20% = (20/100) = (1/5), multiplicar por 20% é o mesmo que dividir por 5.
 _Erro:_ 20% corresponde à fração (20/100), que simplificada é (1/5) (divisão por 5).
 
-### 9N2.3_q063 · verdadeiro ou falso · media
+### 9N2.3_q065 · verdadeiro ou falso · media
 
 Um acréscimo de 50% sobre um valor equivale a multiplicá-lo por 1,5.
 
@@ -183,7 +207,7 @@ Um acréscimo de 50% sobre um valor equivale a multiplicá-lo por 1,5.
 _Acerto:_ Correto! O valor inicial (100% = 1) somado ao acréscimo (50% = 0,5) resulta no fator multiplicativo 1,5.
 _Erro:_ Aumentar 50% significa ficar com 100% + 50% = 150%, que na forma decimal é 1,5.
 
-### 9N2.3_q064 · múltipla escolha · dificil · contextualizada
+### 9N2.3_q066 · múltipla escolha · dificil · contextualizada
 
 Uma bicicleta de R$ 500,00 recebeu um aumento de 20% e, no mês seguinte, um desconto de 15% sobre o novo preço. Qual passou a ser o preço final da bicicleta?
 
@@ -198,7 +222,22 @@ Uma bicicleta de R$ 500,00 recebeu um aumento de 20% e, no mês seguinte, um des
 _Acerto:_ Correto! Após +20%: 500 × 1,20 = R$ 600,00. Após −15%: 600 × 0,85 = R$ 510,00.
 _Erro:_ A resposta certa é R$ 510,00. Primeiro calcule 500 + 20% = 600; depois aplique o desconto de 15% sobre 600: 600 − 90 = 510.
 
-### 9N2.3_q065 · múltipla escolha · dificil · contextualizada
+### 9N2.3_q067 · múltipla escolha · dificil · contextualizada
+
+Dois descontos sucessivos de 10% e 20% sobre uma mercadoria equivalem a um único desconto de:
+
+- A: 30%  
+  _erro:_ Não se somam diretamente porcentagens sucessivas (10% + 20% = 30%), pois o segundo desconto incide sobre o valor já reduzido.
+- B: 29%  
+  _erro:_ Erro na multiplicação dos fatores 0,9 × 0,8.
+- C (certa): 28%
+- D: 15%  
+  _erro:_ 15% é a média aritmética das taxas, não o desconto equivalente.
+
+_Acerto:_ Correto! O fator final é 0,90 × 0,80 = 0,72 (72%), o que representa um desconto total de 100% − 72% = 28%.
+_Erro:_ A resposta certa é 28%. Multiplique os fatores restantes: 0,90 × 0,80 = 0,72; o desconto único é 1 − 0,72 = 0,28 = 28%.
+
+### 9N2.3_q068 · múltipla escolha · dificil · contextualizada
 
 Um comerciante comprou um lote de mercadorias por R$ 400,00 e deseja vendê-lo obtendo um lucro de 35% sobre o preço de custo. Se ele der um desconto de 10% sobre o preço anunciado, por quanto deve anunciar o lote?
 
@@ -213,7 +252,7 @@ Um comerciante comprou um lote de mercadorias por R$ 400,00 e deseja vendê-lo o
 _Acerto:_ Correto! Ele precisa receber 400 × 1,35 = R$ 540,00 após o desconto de 10% (90% do anúncio): 540 ÷ 0,90 = R$ 600,00.
 _Erro:_ A resposta certa é R$ 600,00. O valor final líquido é 400 × 1,35 = 540; como 540 corresponde a 90% do preço anunciado, faça 540 ÷ 0,9 = 600.
 
-### 9N2.3_q066 · numérica · dificil
+### 9N2.3_q069 · numérica · dificil
 
 Uma população cresceu 20% em um ano e 25% no ano seguinte. Qual foi o crescimento percentual acumulado nesses dois anos? Escreva apenas o número (sem o símbolo %).
 
@@ -224,7 +263,7 @@ Uma população cresceu 20% em um ano e 25% no ano seguinte. Qual foi o crescime
 _Acerto:_ Correto! Multiplicando os fatores: 1,20 × 1,25 = 1,50, o que indica um crescimento acumulado de 50%.
 _Erro:_ Multiplique os fatores de aumento: 1,20 × 1,25 = 1,50. Subtraindo 1 (100%), o crescimento total foi de 50%.
 
-### 9N2.3_q067 · verdadeiro ou falso · dificil
+### 9N2.3_q070 · verdadeiro ou falso · dificil
 
 Se o preço de um item triplica (passa a ser 300% do valor inicial), o percentual de aumento foi de 300%.
 

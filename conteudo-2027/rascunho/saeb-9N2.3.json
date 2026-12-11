@@ -62,6 +62,35 @@
     "habilidade": "9N2.3",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma sala com 40 estudantes, 30 foram aprovados direto na primeira etapa. Qual porcentagem dos estudantes dessa sala foi aprovada direto?",
+    "explicacao_acerto": "Correto! A razão é <span class=\"frac\"><span>30</span><span>40</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span> = 0,75 = 75%.",
+    "explicacao_erro": "A resposta certa é 75%. Divida os aprovados pelo total: 30 ÷ 40 = 0,75 = 75%.",
+    "conta": "(30 ÷ 40) × 100",
+    "alternativas": [
+      "30%",
+      "70%",
+      "75%",
+      "80%"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "30 é o número absoluto de alunos, não a porcentagem sobre 40.",
+      "B": "70% de 40 seriam 28 alunos.",
+      "D": "80% de 40 seriam 32 alunos."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.3_q054",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
     "contextualizada": false,
     "enunciado": "Quanto é 50% de 146?",
     "explicacao_acerto": "Correto! 50% corresponde à metade, e 146 ÷ 2 = 73.",
@@ -87,7 +116,7 @@
     }
   },
   {
-    "id": "9N2.3_q054",
+    "id": "9N2.3_q055",
     "habilidade": "9N2.3",
     "tipo": "numerica",
     "dificuldade": "facil",
@@ -116,7 +145,7 @@
     }
   },
   {
-    "id": "9N2.3_q055",
+    "id": "9N2.3_q056",
     "habilidade": "9N2.3",
     "tipo": "numerica",
     "dificuldade": "facil",
@@ -145,7 +174,7 @@
     }
   },
   {
-    "id": "9N2.3_q056",
+    "id": "9N2.3_q057",
     "habilidade": "9N2.3",
     "tipo": "multipla_escolha",
     "dificuldade": "media",
@@ -174,7 +203,7 @@
     }
   },
   {
-    "id": "9N2.3_q057",
+    "id": "9N2.3_q058",
     "habilidade": "9N2.3",
     "tipo": "multipla_escolha",
     "dificuldade": "media",
@@ -203,7 +232,7 @@
     }
   },
   {
-    "id": "9N2.3_q058",
+    "id": "9N2.3_q059",
     "habilidade": "9N2.3",
     "tipo": "multipla_escolha",
     "dificuldade": "media",
@@ -232,7 +261,7 @@
     }
   },
   {
-    "id": "9N2.3_q059",
+    "id": "9N2.3_q060",
     "habilidade": "9N2.3",
     "tipo": "multipla_escolha",
     "dificuldade": "media",
@@ -261,7 +290,36 @@
     }
   },
   {
-    "id": "9N2.3_q060",
+    "id": "9N2.3_q061",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O preço de um produto subiu de R$ 80,00 para R$ 100,00. Qual foi o percentual de aumento?",
+    "explicacao_acerto": "Correto! O aumento foi de R$ 20,00 sobre R$ 80,00: 20 ÷ 80 = 0,25 = 25%.",
+    "explicacao_erro": "A resposta certa é 25%. Divida o valor do aumento (100 − 80 = 20) pelo preço inicial (80): 20 ÷ 80 = 0,25 = 25%.",
+    "conta": "((100 - 80) ÷ 80) × 100",
+    "alternativas": [
+      "20%",
+      "25%",
+      "80%",
+      "125%"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "R$ 20,00 foi o aumento em reais, mas R$ 20,00 sobre R$ 80,00 equivale a 25%, e não 20%.",
+      "C": "80% é a razão entre o preço antigo e o novo (80/100).",
+      "D": "125% é o fator total (100/80), mas o aumento foi apenas o que passou de 100% (25%)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.3_q062",
     "habilidade": "9N2.3",
     "tipo": "numerica",
     "dificuldade": "media",
@@ -290,7 +348,7 @@
     }
   },
   {
-    "id": "9N2.3_q061",
+    "id": "9N2.3_q063",
     "habilidade": "9N2.3",
     "tipo": "numerica",
     "dificuldade": "media",
@@ -319,7 +377,7 @@
     }
   },
   {
-    "id": "9N2.3_q062",
+    "id": "9N2.3_q064",
     "habilidade": "9N2.3",
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
@@ -336,7 +394,7 @@
     }
   },
   {
-    "id": "9N2.3_q063",
+    "id": "9N2.3_q065",
     "habilidade": "9N2.3",
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
@@ -353,7 +411,7 @@
     }
   },
   {
-    "id": "9N2.3_q064",
+    "id": "9N2.3_q066",
     "habilidade": "9N2.3",
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
@@ -382,7 +440,36 @@
     }
   },
   {
-    "id": "9N2.3_q065",
+    "id": "9N2.3_q067",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Dois descontos sucessivos de 10% e 20% sobre uma mercadoria equivalem a um único desconto de:",
+    "explicacao_acerto": "Correto! O fator final é 0,90 × 0,80 = 0,72 (72%), o que representa um desconto total de 100% − 72% = 28%.",
+    "explicacao_erro": "A resposta certa é 28%. Multiplique os fatores restantes: 0,90 × 0,80 = 0,72; o desconto único é 1 − 0,72 = 0,28 = 28%.",
+    "conta": "100 - (90 × 80) ÷ 100",
+    "alternativas": [
+      "30%",
+      "29%",
+      "28%",
+      "15%"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Não se somam diretamente porcentagens sucessivas (10% + 20% = 30%), pois o segundo desconto incide sobre o valor já reduzido.",
+      "B": "Erro na multiplicação dos fatores 0,9 × 0,8.",
+      "D": "15% é a média aritmética das taxas, não o desconto equivalente."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.3_q068",
     "habilidade": "9N2.3",
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
@@ -411,7 +498,7 @@
     }
   },
   {
-    "id": "9N2.3_q066",
+    "id": "9N2.3_q069",
     "habilidade": "9N2.3",
     "tipo": "numerica",
     "dificuldade": "dificil",
@@ -440,7 +527,7 @@
     }
   },
   {
-    "id": "9N2.3_q067",
+    "id": "9N2.3_q070",
     "habilidade": "9N2.3",
     "tipo": "verdadeiro_falso",
     "dificuldade": "dificil",

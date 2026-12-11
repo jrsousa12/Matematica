@@ -37,11 +37,17 @@ export function conferirConta(q, conta) {
   if (!conta) return { aviso: 'sem "conta": cálculo não conferido por programa' };
   let v;
   try { v = avaliar(String(conta)); } catch { return { problema: `a "conta" (${conta}) não pôde ser calculada` }; }
-  let gab;
-  if (q.tipo === 'numerica') { const l = lerNumero(q.resposta); gab = l && l.valor; }
-  else gab = valorAlternativa(limparEnunciado(q.alternativas?.['ABCD'.indexOf(q.correta)] ?? ''));
-  if (!gab) return { aviso: 'a resposta certa não é um número simples: cálculo não conferido por programa' };
-  return String(v.n) === String(gab.n) && String(v.d) === String(gab.d)
+  // Valores aceitos da resposta certa. Porcentagem ("75%"): a conta pode dar a fração (3/4) ou o número da porcentagem (75).
+  let gabs;
+  if (q.tipo === 'numerica') { const l = lerNumero(q.resposta); gabs = [l && l.valor]; }
+  else {
+    const alt = limparEnunciado(q.alternativas?.['ABCD'.indexOf(q.correta)] ?? '');
+    gabs = [valorAlternativa(alt)];
+    if (/%\s*$/.test(alt)) gabs.push(valorAlternativa(alt.replace(/%\s*$/, '')));
+  }
+  if (!gabs[0]) return { aviso: 'a resposta certa não é um número simples: cálculo não conferido por programa' };
+  const bate = gabs.some((g) => g && String(v.n) === String(g.n) && String(v.d) === String(g.d));
+  return bate
     ? null : { problema: `a conta ${conta} não dá a resposta marcada como certa (a conta dá ${v.d === 1n ? v.n : `${v.n}/${v.d}`})` };
 }
 
