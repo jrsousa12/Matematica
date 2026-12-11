@@ -78,3 +78,8 @@ h2 { margin: var(--esp-5) 0 var(--esp-2); font-size: var(--texto-lg); }
 .lista-documentos li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
 .lista-documentos li span { flex: 1 1 12rem; font-weight: 600; }
 a.botao { display: inline-block; text-decoration: none; }
+
+/* Faixa de versão nova (js/ui/aviso-versao.js): fica até o professor clicar no botão. */
+.faixa-versao { position: fixed; left: 50%; bottom: var(--esp-4); z-index: 70; transform: translateX(-50%); width: min(620px, calc(100vw - 2 * var(--esp-4))); display: flex; align-items: center; gap: var(--esp-3); padding: var(--esp-3) var(--esp-4); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); background: var(--cor-superficie); color: var(--cor-texto); box-shadow: 0 4px 16px rgb(0 0 0 / 0.18); }
+.faixa-versao p { margin: 0; flex: 1; font-size: var(--texto-sm); }
+.faixa-versao .botao { background: var(--cor-primaria); border-color: var(--cor-primaria); color: var(--cor-sobre-primaria); }

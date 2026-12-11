@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.7.0';
+const VERSAO = 'mat9-v1.7.1';
 
 const ARQUIVOS = [
   './',
@@ -85,6 +85,7 @@ const ARQUIVOS = [
   'js/ui/loja.js',
   'js/ui/brasoes.js',
   'js/ui/estados.js',
+  'js/ui/aviso-versao.js',
   'js/ui/tour.js',
   'js/ui/pratica.js',
   'js/ui/som.js',
@@ -133,6 +134,11 @@ self.addEventListener('install', (event) => {
       .then((cache) => cache.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'reload' }))))
       .then(() => self.skipWaiting())
   );
+});
+
+// A página pergunta a versão (js/ui/aviso-versao.js) para avisar o aluno.
+self.addEventListener('message', (event) => {
+  if (event.data === 'versao' && event.ports[0]) event.ports[0].postMessage(VERSAO);
 });
 
 self.addEventListener('activate', (event) => {

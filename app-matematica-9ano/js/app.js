@@ -10,6 +10,7 @@ import { aplicarLetra, aplicarPreferencias } from './ui/ajustes.js';
 import { aplicarVisual } from './ui/visual.js';
 import { aplicarTemaGuardado } from './db/loja-repo.js';
 import { observarRedeEAtualizacao } from './ui/estados.js';
+import { registrarComAvisoDeVersao } from './ui/aviso-versao.js';
 import { hoje } from './util/datas.js';
 
 export const APP_VERSION = '1.5.0';
@@ -23,13 +24,6 @@ async function pedirPersistencia() {
       if (!ja) await navigator.storage.persist();
     }
   } catch (e) { /* navegador sem suporte */ }
-}
-
-function registrarServiceWorker() {
-  if (!('serviceWorker' in navigator)) return;
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').catch(() => { /* offline continua via cache */ });
-  });
 }
 
 async function executarRotina() {
@@ -54,7 +48,7 @@ async function boot() {
   aplicarVisual();
   aplicarLetra();
   aplicarPreferencias();
-  registrarServiceWorker();
+  registrarComAvisoDeVersao();
   observarRedeEAtualizacao();
   await pedirPersistencia();
   try {
