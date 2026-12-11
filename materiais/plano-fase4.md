@@ -1,4 +1,6 @@
-# Plano da Fase 4: simulados (aguardando validação do professor)
+# Plano da Fase 4: simulados (validado em 11/12/2026)
+
+**Validado pelo professor em 11/12/2026: as 8 recomendações da seção 3 foram aceitas.**
 
 Base: `planejamento-2027.md` (seções 1, 2 e 4), `plano-fase3.md` e `schema-2.0.md` (sessões `mini_simulado` e `simulado_codigo`).
 
