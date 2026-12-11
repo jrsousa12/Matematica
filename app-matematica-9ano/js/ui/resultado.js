@@ -6,6 +6,7 @@ import { listarHabilidades } from '../db/hab-repo.js';
 import { infoBadge } from '../motor/gamification.js';
 import { esc, htmlMedalha } from './comum.js';
 import { blocoSimulado } from './resultado-simulado.js';
+import { blocoTreinou, blocoRevisar, revelarRecompensas } from './resultado-ceu.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
   mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído' };
@@ -34,32 +35,35 @@ export async function render(container) {
   const sub = r.jaFeito ? `Você fez este simulado em ${r.jaFeito.split('-').reverse().join('/')}.` : diag ? 'Obrigado por responder com calma.' : mensagem(r);
   const pontos = r.itens.map((i) => `<span class="${diag ? 'feito' : i.correta ? 'certo' : 'errado'}"></span>`).join('');
   container.innerHTML = `
-    <div class="pilha">
+    <div class="pilha tela-ceu">
       <div class="pilha-sm centro">
         <span class="rotulo">${ROTULO[r.tipo] || 'Sessão concluída'}</span>
         <h1>${diag ? `${r.total} questões respondidas` : `${r.acertos} de ${r.total} acertos`}</h1>
         <p class="suave">${sub}</p>${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}
         <div class="pontos" aria-hidden="true">${pontos}</div>
       </div>
-      ${r.jaFeito ? '' : `<div class="indicadores">
+      ${r.jaFeito ? '' : `<div class="indicadores recompensa" data-som="moedas">
         <div class="indicador indicador--xp"><strong>+${r.xp}</strong><span class="pequeno">XP</span></div>
         <div class="indicador indicador--moeda"><strong>+${r.moedas}</strong><span class="pequeno">moedas</span></div>
         <div class="indicador indicador--streak"><strong>${r.streak}</strong><span class="pequeno">dias seguidos</span></div>
       </div>`}
-      ${r.subiuNivel ? `<section class="card card--destaque centro"><h2>Você chegou ao nível ${r.nivel}!</h2></section>` : ''}
-      ${r.dominadas.length ? `<section class="card card--destaque centro pilha-sm"><h2>Habilidade dominada!</h2>
+      ${r.subiuNivel ? `<section class="card card--destaque centro recompensa" data-som="nivel"><h2>Você chegou ao nível ${r.nivel}!</h2></section>` : ''}
+      ${r.dominadas.length ? `<section class="card card--destaque centro pilha-sm recompensa" data-som="nivel"><h2>Habilidade dominada!</h2>
         <p>${r.dominadas.map((c) => esc(titulos.get(c) || c)).join(', ')}</p>
         <p class="pequeno">Medalha de prata. Ela agora volta só na revisão.</p></section>` : ''}
       ${r.medalhas.filter((m) => !r.dominadas.includes(m.habilidade) || m.medalha !== 'prata').map((m) => `
-        <section class="card centro pilha-sm">${htmlMedalha(m.medalha)}<p><strong>Medalha de ${m.medalha}</strong>
+        <section class="card centro pilha-sm recompensa">${htmlMedalha(m.medalha)}<p><strong>Medalha de ${m.medalha}</strong>
         <br><span class="pequeno suave">${esc(titulos.get(m.habilidade) || m.habilidade)}</span></p></section>`).join('')}
+      ${diag ? '' : blocoTreinou(r, titulos)}
+      ${blocoRevisar(r)}
       ${diag && r.diagnostica ? blocoDiagnostica(r, titulos) : ''}
       ${simulado}
-      ${badges.length ? `<section class="card pilha-sm"><h2>Nova conquista</h2>
+      ${badges.length ? `<section class="card pilha-sm recompensa"><h2>Nova conquista</h2>
         <div class="badges">${badges.map((b) => `<div class="badge badge--conquistada">
           <strong>${esc(b.titulo)}</strong>${esc(b.descricao)}</div>`).join('')}</div></section>` : ''}
       ${r.tipo === 'missao' && r.primeiraDoDia ? '<p class="pequeno suave centro">Missão de hoje registrada na sua sequência.</p>' : ''}
       <a class="botao" href="#/home">Voltar ao início</a>
       <a class="botao botao--fantasma" href="#/mapa">Ver o mapa do ano</a>
     </div>`;
+  revelarRecompensas(container, r.tipo);
 }

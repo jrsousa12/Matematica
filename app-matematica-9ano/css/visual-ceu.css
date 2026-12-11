@@ -6,7 +6,7 @@
 }
 
 /* ---------- Céu: Início, Mapa, Habilidade e Perfil ---------- */
-:root[data-visual="ceu"] body:not(.sem-barra) {
+:root[data-visual="ceu"] :is(body:not(.sem-barra), body:has(.tela-ceu)) {
   background-color: var(--ceu-1);
   background-image:
     radial-gradient(1.5px 1.5px at 12% 18%, var(--ceu-estrela), transparent 60%),
@@ -22,7 +22,7 @@
 }
 
 /* Texto solto sobre o céu fica claro ... */
-:root[data-visual="ceu"] body:not(.sem-barra) #conteudo {
+:root[data-visual="ceu"] :is(body:not(.sem-barra), body:has(.tela-ceu)) #conteudo {
   --cor-texto: var(--ceu-texto);
   --cor-texto-suave: var(--ceu-texto-suave);
   --cor-primaria: var(--ceu-destaque);
@@ -30,7 +30,7 @@
 }
 
 /* ... e cada cartão é um pedaço de folha, com a tinta de volta */
-:root[data-visual="ceu"] :is(.card, .trilha__item, .badge, .modal, .aviso-toast, .alternativa, .feedback, .campo input) {
+:root[data-visual="ceu"] :is(.card, .indicador, .trilha__item, .badge, .modal, .aviso-toast, .alternativa, .feedback, .campo input) {
   --cor-texto: var(--folha-texto);
   --cor-texto-suave: var(--folha-texto-suave);
   --cor-primaria: var(--folha-primaria);
@@ -38,7 +38,8 @@
 }
 
 /* ---------- Folha: questão, lição, ficha, resultado, cadastro ---------- */
-:root[data-visual="ceu"] body.sem-barra {
+/* (o resultado da missão também volta ao céu: .tela-ceu) */
+:root[data-visual="ceu"] body.sem-barra:not(:has(.tela-ceu)) {
   background-color: var(--cor-fundo);
 }
 

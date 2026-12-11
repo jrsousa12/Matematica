@@ -43,3 +43,7 @@
 /* XP em prêmio: Lilita One grande e roxo */
 :root[data-visual="ceu"] .feedback__xp { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); color: var(--cor-xp); animation: xp-sobe 0.5s ease-out; }
 @keyframes xp-sobe { from { transform: translateY(8px) scale(0.8); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Recompensas do resultado: chegam uma por vez (0,5 s); sem animação aparecem de uma vez */
+.recompensa { transition: transform 0.5s ease-out, opacity 0.5s ease-out; }
+.recompensa--espera { opacity: 0; transform: translateY(16px) scale(0.96); }
