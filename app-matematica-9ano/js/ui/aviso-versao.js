@@ -20,7 +20,7 @@ export function perguntarVersao() {
 }
 
 function mostrarFaixa(versao) {
-  if (document.getElementById('faixa-versao')) return;
+  document.getElementById('faixa-versao')?.remove(); // se chegou outra versão, troca o número
   const el = document.createElement('div');
   el.id = 'faixa-versao';
   el.className = 'card faixa-versao';

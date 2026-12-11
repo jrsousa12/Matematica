@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.7.1';
+const VERSAO = 'mat9-v1.7.2';
 
 const ARQUIVOS = [
   './',
@@ -86,6 +86,7 @@ const ARQUIVOS = [
   'js/ui/brasoes.js',
   'js/ui/estados.js',
   'js/ui/aviso-versao.js',
+  'js/ui/notificacao-versao.js',
   'js/ui/tour.js',
   'js/ui/pratica.js',
   'js/ui/som.js',
@@ -141,12 +142,45 @@ self.addEventListener('message', (event) => {
   if (event.data === 'versao' && event.ports[0]) event.ports[0].postMessage(VERSAO);
 });
 
+// Notificação de versão nova (js/ui/notificacao-versao.js): só se o aluno ligou em Configurações.
+const CACHE_AVISOS = 'mat9-avisos';
+
+async function querNotificacao() {
+  try {
+    const r = await (await caches.open(CACHE_AVISOS)).match('notificar');
+    return Boolean(r) && (await r.text()) === 'sim';
+  } catch (e) { return false; }
+}
+
+async function avisarVersaoNova() {
+  if (!(await querNotificacao())) return;
+  const abertas = await self.clients.matchAll({ type: 'window' });
+  if (abertas.some((c) => c.focused && c.visibilityState === 'visible')) return; // app na frente: a faixa já avisa
+  await self.registration.showNotification('Matemática 9º Ano', {
+    body: `Versão nova (${VERSAO.replace(/^.*-v/, '')}) pronta. Toque para abrir o app.`,
+    icon: 'icons/icone-192.png', tag: 'versao-nova'
+  }).catch(() => { /* sem permissão: não avisa */ });
+}
+
 self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((chaves) => Promise.all(chaves.filter((c) => c !== VERSAO).map((c) => caches.delete(c))))
-      .then(() => self.clients.claim())
-  );
+  event.waitUntil(caches.keys().then(async (chaves) => {
+    const eraAtualizacao = chaves.some((c) => c.startsWith('mat9-v') && c !== VERSAO);
+    await Promise.all(chaves.filter((c) => c !== VERSAO && c !== CACHE_AVISOS).map((c) => caches.delete(c)));
+    await self.clients.claim();
+    // Sem await: a notificação só sai com a versão nova já ativa; esperar aqui travaria a troca de versão.
+    if (eraAtualizacao) avisarVersaoNova();
+  }));
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  event.waitUntil(self.clients.matchAll({ type: 'window' })
+    .then((abertas) => (abertas[0] ? abertas[0].focus() : self.clients.openWindow('./'))));
+});
+
+// Android com Chrome e app instalado: o Chrome acorda o app cerca de uma vez por dia para procurar versão nova.
+self.addEventListener('periodicsync', (event) => {
+  if (event.tag === 'procurar-versao') event.waitUntil(self.registration.update().catch(() => {}));
 });
 
 function comLimite(promessa, ms) {
