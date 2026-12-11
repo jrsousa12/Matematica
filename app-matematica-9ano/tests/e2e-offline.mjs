@@ -29,7 +29,7 @@ await page.check('input[name=aceite]'); await page.click('button[type=submit]');
 await page.waitForTimeout(1200);
 ok((await page.locator('[data-acao=missao]').count()) === 1, 'cadastro offline leva a tela inicial');
 
-await page.click('[data-acao=missao]'); await page.waitForTimeout(500);
+await page.click('[data-acao=missao]'); await page.waitForSelector('#comecar'); await page.click('#comecar'); await page.waitForTimeout(500);
 const lerSessao = () => page.evaluate(() => new Promise((res) => { const q = indexedDB.open('app_matematica_9ano');
   q.onsuccess = () => { const g = q.result.transaction('config').objectStore('config').get('sessao_atual');
     g.onsuccess = () => res(g.result && g.result.value); }; }));

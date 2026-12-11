@@ -19,3 +19,12 @@ export function paraRevisar(itens, tipo, dia) {
   const quantidade = itens.filter((i) => !i.correta).length;
   return quantidade ? { quantidade, quando: somarDias(dia, 1) } : null;
 }
+
+// Resumo do plano da missão para a tela "antes da missão": total, quantas são revisão e as habilidades em ordem.
+export function resumoDoPlano(plano) {
+  return {
+    total: plano.length,
+    revisao: plano.filter((i) => i.origem === 'revisao').length,
+    habilidades: [...new Set(plano.map((i) => i.habilidade))]
+  };
+}

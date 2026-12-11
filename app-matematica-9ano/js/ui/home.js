@@ -25,7 +25,7 @@ function missao(r) {
       <span class="rotulo">${icone} ${ROTULO_SESSAO[s.tipo]} em andamento</span>
       <h2>Continue de onde parou</h2>
       <p>${s.itens.length} de ${s.plano.length} questões respondidas.</p>
-      <button class="botao botao--claro" data-acao="continuar">Continuar</button>
+      <button class="botao" data-acao="continuar">Continuar</button>
     </section>`;
   }
   if (r.semLiberacao) {
@@ -49,7 +49,7 @@ function missao(r) {
     <span class="rotulo">${icone} ${feita ? 'Missão de hoje feita' : 'Missão do dia'}</span>
     <h2>${r.habilidade ? esc(r.habilidade.titulo) : 'Prática do dia'}</h2>
     <p>${feita ? 'Quer praticar mais? Uma nova prática também vale XP.' : `8 questões, cerca de 10 minutos.${revisao}`}</p>
-    <button class="botao botao--claro" data-acao="missao">${feita ? 'Nova prática' : 'Começar missão'}</button>
+    <button class="botao" data-acao="missao">${feita ? 'Nova prática' : 'Começar missão'}</button>
   </section>`;
 }
 

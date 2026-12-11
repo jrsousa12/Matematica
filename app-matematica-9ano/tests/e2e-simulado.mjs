@@ -39,7 +39,7 @@ async function responderProva(P, acertar) {
 // ---- Mini-simulado: só depois da missão do dia
 ok((await texto()).includes('Fica disponível depois da missão de hoje'), 'mini aparece, mas só depois da missão');
 ok((await page.locator('[data-simulado=mini]').count()) === 0, 'sem botão do mini antes da missão');
-await page.click('[data-acao=missao]'); await page.waitForTimeout(300);
+await page.click('[data-acao=missao]'); await page.waitForSelector('#comecar'); await page.click('#comecar'); await page.waitForTimeout(300);
 await A.responderSessao();
 await A.abrir('#/home');
 const xpAntes = (await A.ler('progresso', 'aluno')).xp_total;

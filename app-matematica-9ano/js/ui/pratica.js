@@ -6,6 +6,7 @@ import { concluirSessao } from '../motor/sessao-fim.js';
 import { listarHabilidades } from '../db/hab-repo.js';
 import { NOME_DIFICULDADE, toast, esc } from './comum.js';
 import { tocarSe } from './som.js';
+import { precisaAntes, telaAntes, ligarAntes } from './antes-missao.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao, htmlFeedback } from './questao-ui.js';
 
 const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
@@ -71,6 +72,11 @@ export async function render(container, params, { navegar }) {
   if (!questao) return finalizar(sessao, navegar);
   const titulos = new Map((await listarHabilidades()).map((h) => [h.codigo, h.titulo]));
   document.getElementById('titulo-pagina').textContent = TITULO[sessao.tipo] || 'Prática';
+  if (precisaAntes(sessao)) {
+    container.innerHTML = telaAntes(sessao, titulos);
+    ligarAntes(container, sessao, () => render(container, params, { navegar }));
+    return;
+  }
   container.innerHTML = telaQuestao(sessao, questao, titulos);
   const area = container.querySelector('#area-feedback');
 

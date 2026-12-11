@@ -106,7 +106,7 @@ await C.abrir('#/home');
 ok((await C.page.locator('[data-acao=diagnostica]').count()) === 0, 'a diagnóstica não reaparece depois de feita');
 
 // ---- Troca de celular: o JSON exportado restaura tudo num celular novo
-await C.page.click('[data-acao=missao]'); await C.page.waitForTimeout(300);
+await C.page.click('[data-acao=missao]'); await C.page.waitForSelector('#comecar'); await C.page.click('#comecar'); await C.page.waitForTimeout(300);
 await C.responderSessao();
 await C.abrir('#/perfil');
 await C.page.click('#exportar'); await C.page.waitForTimeout(300);

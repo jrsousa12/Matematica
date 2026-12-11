@@ -47,3 +47,9 @@
 /* Recompensas do resultado: chegam uma por vez (0,5 s); sem animação aparecem de uma vez */
 .recompensa { transition: transform 0.5s ease-out, opacity 0.5s ease-out; }
 .recompensa--espera { opacity: 0; transform: translateY(16px) scale(0.96); }
+
+/* Antes da missão: plano do dia e barrinha de 2,5 s que se esvazia */
+.antes__lista { display: grid; gap: var(--esp-2); padding: var(--esp-4); border-radius: var(--raio); background: rgba(255, 255, 255, 0.08); border: 2px solid rgba(94, 240, 255, 0.35); }
+.antes__tempo { height: 6px; border-radius: 3px; background: rgba(255, 255, 255, 0.15); overflow: hidden; }
+.antes__tempo span { display: block; height: 100%; background: var(--cor-ouro); animation: antes-tempo 2.5s linear forwards; }
+@keyframes antes-tempo { from { width: 100%; } to { width: 0; } }

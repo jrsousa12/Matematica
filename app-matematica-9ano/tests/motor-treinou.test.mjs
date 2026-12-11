@@ -19,3 +19,9 @@ test('erros voltam amanhã; sem erro ou na diagnóstica não há revisão', () =
   assert.equal(paraRevisar(itens, 'diagnostica', '2026-12-11'), null);
   assert.equal(paraRevisar([{ habilidade: 'x', correta: true }], 'missao', '2026-12-11'), null);
 });
+
+test('resumo do plano: total, revisões e habilidades distintas', async () => {
+  const { resumoDoPlano } = await import('../js/motor/treinou.js');
+  const plano = [{ origem: 'missao', habilidade: 'A' }, { origem: 'revisao', habilidade: 'B' }, { origem: 'missao', habilidade: 'A' }];
+  assert.deepEqual(resumoDoPlano(plano), { total: 3, revisao: 1, habilidades: ['A', 'B'] });
+});
