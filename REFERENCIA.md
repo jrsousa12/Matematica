@@ -74,6 +74,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
   - **Troca de celular:** a tela de cadastro tem "Restaurar meu progresso" (arquivo ou texto colado); só aceita 2.0; apaga o progresso do aparelho e grava o do arquivo (a sessão em andamento não vai no arquivo).
   - **Celular com dados de 2026:** no boot, uma única vez, o domínio por habilidade é refeito com as respostas antigas e a fila antiga vira itens de revisão.
   - **Saíram do app** `adaptive.js`, `session-builder.js`, `session-runner.js` e a tela da trilha; `ferramentas/simulador.mjs` (alunos fictícios 1.0) guardou uma cópia local das regras de bloco que usava.
+- **Fase 4, parte 4a** (11/12/2026, versão 1.4.1): mini-simulado em `js/motor/simulado.js`, reaproveitando `indice`, `melhor` e `nivelDe` (agora exportados de `missao.js`). Cotas: partes iguais entre as habilidades liberadas com questão, a sobra para as não dominadas (na ordem do ano); com mais de 10 habilidades entram as 10 primeiras dessa ordem; habilidade com poucas questões passa a vaga adiante. Dificuldade-alvo espalhada de fácil a difícil dentro de cada habilidade; escolha em rodadas (mistura as habilidades) e ordem final por dificuldade. Não usa a fila de revisão. "Uma vez por semana" = semana ISO (segunda a domingo) guardada numa lista `semanasFeitas` (onde guardar: parte 4c).
 
 ## Formato do conteúdo (o que `seed.js` espera)
 

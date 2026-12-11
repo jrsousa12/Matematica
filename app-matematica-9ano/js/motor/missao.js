@@ -11,9 +11,9 @@ export const POSICOES_REVISAO = [1, 4, 6];            // onde as revisões entra
 const NIVEL = { facil: 1, media: 2, dificil: 3 };
 const CURVA = [1, 2, 2, 3, 2, 3, 2, 1];               // dificuldade desejada em cada posição
 const CURVA_REFORCO = [1, 1, 2, 1, 2, 1, 2, 1];       // reforço: só fácil e média
-const nivelDe = (q) => NIVEL[q.dificuldade] || 2;
+export const nivelDe = (q) => NIVEL[q.dificuldade] || 2;
 
-function embaralhar(lista, rand) {
+export function embaralhar(lista, rand) {
   const a = [...lista];
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(rand() * (i + 1));
@@ -37,7 +37,7 @@ const praticaveis = (questoes) => questoes.filter((q) => q.ativa !== false && q.
 
 // Melhor questão para o alvo de dificuldade: no máximo 1 nível longe do alvo, depois nunca vista, errada antes
 // de acertada, a mais próxima do alvo e a respondida há mais tempo.
-function melhor(candidatas, alvo, hist, rand) {
+export function melhor(candidatas, alvo, hist, rand) {
   const chave = (q) => {
     const h = hist.get(q.id);
     const dist = Math.abs(nivelDe(q) - alvo);
@@ -50,7 +50,7 @@ function melhor(candidatas, alvo, hist, rand) {
   })[0] ?? null;
 }
 
-function indice(estado) {
+export function indice(estado) {
   const dominio = new Map(estado.dominio.map((d) => [d.habilidade, d]));
   const abertas = new Set(estado.liberadas.map((l) => l.codigo));
   const ordem = ordenarHabilidades(estado.habilidades).map((h) => h.codigo).filter((c) => abertas.has(c));
