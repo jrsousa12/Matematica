@@ -35,9 +35,11 @@ function comSimulado(arquivo, codigo, prova) {
   const respostas = prova.itens.map((it, i) => {
     const q = porId.get(it.questao_id);
     const certa = i % 2 === 0;
-    const errada = q.tipo === 'multipla_escolha' ? ['A', 'B', 'C', 'D'].find((l) => l !== q.correta) : (q.tipo === 'verdadeiro_falso' ? (q.correta === 'V' ? 'F' : 'V') : '999');
+    // Gabarito: letra na múltipla escolha, true/false no V ou F (o app grava 'V'/'F'), texto em `resposta` na numérica.
+    const [boa, ruim] = q.tipo === 'multipla_escolha' ? [q.correta, ['A', 'B', 'C', 'D'].find((l) => l !== q.correta)]
+      : q.tipo === 'verdadeiro_falso' ? (q.correta ? ['V', 'F'] : ['F', 'V']) : [q.resposta, '999'];
     return { id: `rsim${i}`, sessao_id: 'sim1', questao_id: q.id, habilidade: q.habilidade, tipo: q.tipo, origem: 'simulado', tempo_seg: 30,
-      resposta: certa ? q.correta : errada, correta: certa, respondida_em: '2026-03-21T10:00:00-03:00' };
+      resposta: certa ? boa : ruim, correta: certa, respondida_em: '2026-03-21T10:00:00-03:00' };
   });
   const acertos = respostas.filter((r) => r.correta).length;
   s.sessoes.push({ id: 'sim1', data: '2026-03-21T10:05:00-03:00', tipo: 'simulado_codigo', codigo, content_version: indice.content_version,
@@ -99,7 +101,7 @@ try {
   const codigo = (await page.textContent('#codigo-simulado')).trim();
   confere('código no formato S-XXXX-XXXX', /^S-[2-9A-HJ-NP-Z]{4}-[2-9A-HJ-NP-Z]{4}$/.test(codigo), codigo);
   const prova = montarSimuladoCodigo(conteudo, codigo);
-  const idsPainel = await page.$$eval('#lista-prova .questao-prova .suave', (e) => e.map((x) => x.textContent.split(' · ')[0].trim()));
+  const idsPainel = await page.$$eval('#lista-prova .questao-prova', (e) => e.map((x) => x.dataset.questao));
   confere('a prova do painel é a mesma do app, na mesma ordem', JSON.stringify(idsPainel) === JSON.stringify(prova.itens.map((i) => i.questao_id)), idsPainel.join(','));
   confere('simulado guardado na lista, ainda sem alunos', /Simulado bimestral 1/.test(await page.textContent('#tabela-simulados')) && (await page.$$('#tabela-simulados tbody tr')).length === 1);
 

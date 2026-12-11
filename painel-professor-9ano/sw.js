@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.3.0';
+const VERSAO = 'painel-v1.3.1';
 
 const ARQUIVOS = [
   './',

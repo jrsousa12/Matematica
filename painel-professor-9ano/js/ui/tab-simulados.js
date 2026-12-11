@@ -23,8 +23,8 @@ function htmlQuestao(q) {
   if (!x) return `<li>${esc(q.questao_id)} (questão não encontrada no conteúdo do painel)</li>`;
   const resposta = x.tipo === 'multipla_escolha'
     ? `<ol class="alternativas">${(x.alternativas ?? []).map((a, i) => `<li class="${LETRAS[i] === x.correta ? 'certa' : ''}"><b>${LETRAS[i]})</b> ${a}</li>`).join('')}</ol>`
-    : `<p class="suave">Resposta: <strong>${esc(x.tipo === 'verdadeiro_falso' ? (x.correta === 'V' ? 'Verdadeiro' : 'Falso') : x.correta)}</strong></p>`;
-  return `<li class="questao-prova"><p><span class="suave">${esc(x.id)} · ${esc(q.habilidade)} · ${esc(x.dificuldade ?? '')}</span><br>${x.enunciado}</p>${resposta}</li>`;
+    : `<p class="suave">Resposta: <strong>${esc(x.tipo === 'verdadeiro_falso' ? (x.correta === true || x.correta === 'V' ? 'Verdadeiro' : 'Falso') : (x.resposta ?? x.correta ?? ''))}</strong></p>`;
+  return `<li class="questao-prova" data-questao="${esc(x.id)}"><p><span class="suave">${esc(x.id)} · ${esc(q.habilidade)} · ${esc(x.dificuldade ?? '')}</span><br>${x.enunciado}</p>${resposta}</li>`;
 }
 
 function htmlProva(sim, prova) {
