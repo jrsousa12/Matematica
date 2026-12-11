@@ -138,7 +138,7 @@ O app ainda não lê esta pasta (passa a ler na Fase 3). Leitor único: `ferrame
 
 Campos de toda questão: `id` (antigas mantêm `b06_q01`; novas `9N1.5_q001`), `habilidade` (igual ao nome do arquivo),
 `tipo`, `dificuldade` (`facil`/`media`/`dificil`), `contextualizada`, `uso` (`pratica`/`diagnostica`), `ativa` (nunca apagar, só `false`),
-`fonte: { tipo, referencia }` (`autoral`, `variacao` e `publica` exigem `referencia`, `ia`), `enunciado`, `explicacao_acerto`, `explicacao_erro`
+`fonte: { tipo, referencia }` (`autoral`, `variacao` e `publica` exigem `referencia`; `ia` leva só `{ tipo: "ia" }`, sem autoria: decisão do professor, 11/12/2026), `enunciado`, `explicacao_acerto`, `explicacao_erro`
 e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de figuras. Campo fora da lista dá FALHA (pega erro de digitação).
 
 | Tipo | Campos próprios |

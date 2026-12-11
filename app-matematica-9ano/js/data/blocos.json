@@ -1,5 +1,5 @@
 {
-  "content_version": "1.5.2",
+  "content_version": "1.5.3",
   "turma": { "codigo": "9A-2027", "nome": "9º Ano A" },
   "lotes": ["lote1", "lote2", "lote3"],
   "blocos": [

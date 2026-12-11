@@ -59,7 +59,7 @@ export function processarLote(itens, { habilidade, lote, data, idsExistentes, en
   itens.forEach((bruto, i) => {
     const { conta } = bruto ?? {};
     const q = { id: `${habilidade}_q${String(n).padStart(3, '0')}`, habilidade, ...bruto, uso: 'pratica', ativa: true,
-      fonte: bruto?.fonte ?? fontePadrao ?? { tipo: 'ia', referencia: `Gemini, lote ${lote}, ${data}` } };
+      fonte: bruto?.fonte ?? fontePadrao ?? { tipo: 'ia' } };   // questão da IA não leva autoria (sem referência)
     const problemas = conferirQuestao(q, { habilidades });
     const c = conferirConta(q, conta);
     if (c?.problema) problemas.push(c.problema);
