@@ -99,6 +99,8 @@ A parte 1e (figura em `b06_q01` e `b06_q05`) aguarda a revisão do professor. **
 
 **Fase 6 feita (11/12/2026)** (plano `plano-fase6.md`): pedido e recebimento de lotes do Gemini, gerador por variação (18 modelos do 1º bimestre), conversor do modelo do professor, rascunho com ficha de revisão e `aprovar-lote`.
 
+**Registro (11/12/2026):** antes da Fase 7, o app será alimentado com as questões e os textos da primeira avaliação, fornecidos pelo professor (ver `HANDOFF.md`).
+
 As fases 3, 4 e 5 só começam depois de 0, 1 e 2 aprovadas: elas definem o formato de que todo o resto depende.
 
 ## 5. Riscos
