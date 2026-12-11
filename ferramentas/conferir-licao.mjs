@@ -1,6 +1,6 @@
 // Confere uma lição em rascunho (formato V6.5) e grava a ficha legível para o professor revisar.
 // Uso (na raiz): node ferramentas/conferir-licao.mjs conteudo-2027/rascunho/licao-9N1.5.json
-// Saída: FALHA/OK no terminal e materiais/lotes/licao-<habilidade>.md (o [[número]] aparece em **negrito**).
+// Saída: FALHA/OK no terminal e materiais/lotes/licao-<id>.md, uma por lição (o [[número]] aparece em **negrito**).
 // Aprovada pelo professor, a lição vai para conteudo-2027/licoes/<habilidade>.json e roda publicar-conteudo.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -44,7 +44,7 @@ for (const l of licoes) {
   const p = [...conferirLicao(l, { habilidades, validarFigura }), ...problemasDeTexto(textos.join(' '))];
   p.forEach((m) => console.log(`FALHA lição ${l.id}: ${m}`));
   falhas += p.length;
-  const saida = join('materiais', 'lotes', `licao-${l.habilidade}.md`);
+  const saida = join('materiais', 'lotes', `licao-${l.id}.md`);
   writeFileSync(join(RAIZ, saida), fichaMd(l));
   console.log(`${p.length ? 'FALHA' : 'OK   '} lição ${l.id} (${l.telas.length} telas); ficha para revisar em ${saida}`);
 }

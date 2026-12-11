@@ -74,7 +74,7 @@ test('lição V6.5: ideia, atenção, destaque [[ ]] e ficha', () => {
   const telas = [{ tipo: 'ideia', texto: 'Somar é [[juntar]].' }, { tipo: 'atencao', erro: 'Juntar 1 e 1 e escrever 11.', certo: '1 + 1 = 2.' },
     { tipo: 'exemplo', titulo: 'Ex.', enunciado: '7 + 5', passos: ['7 + 5 = [[12]]', 'Resposta: 12'] },
     { tipo: 'guiado', questao: num, dica: 'Conte nos dedos.' }];
-  const l = { id: '9N1.5', habilidade: '9N1.5', titulo: 'Somar', telas, ficha: FICHA };
+  const l = { id: '9N1.5_l01', habilidade: '9N1.5', titulo: 'Somar', telas, ficha: FICHA };
   assert.deepEqual(conferirLicao(l, ctx), []);
   const mal = { tipo: 'exemplo', titulo: 'Ex.', enunciado: '7 + 5', passos: ['7 + 5 = [[12]', 'vazio [[]]'] };
   assert.equal(conferirLicao({ ...l, telas: [mal, ...telas] }, ctx).filter((p) => p.includes('[[ ]]')).length, 2);
@@ -84,7 +84,7 @@ test('lição V6.5: ideia, atenção, destaque [[ ]] e ficha', () => {
 });
 
 test('lição: telas, limite de palavras, guiado e ficha', () => {
-  const ok = { id: '9N1.5', habilidade: '9N1.5', titulo: 'Somar', telas: [{ tipo: 'texto', texto: 'Somar é juntar.' },
+  const ok = { id: '9N1.5_l01', habilidade: '9N1.5', titulo: 'Somar', telas: [{ tipo: 'texto', texto: 'Somar é juntar.' },
     { tipo: 'exemplo', titulo: 'Ex.', enunciado: '1 + 1', passos: ['Resposta: 2'] },
     { tipo: 'guiado', questao: num, dica: 'Conte nos dedos.' }], ficha: FICHA };
   assert.deepEqual(conferirLicao(ok, ctx), []);
@@ -96,8 +96,9 @@ test('lição: telas, limite de palavras, guiado e ficha', () => {
   assert.ok(conferirLicao({ ...ok, telas: [{ tipo: 'video' }] }, ctx).some((p) => p.includes('não existe')));
   assert.ok(conferirLicao({ ...ok, id: undefined }, ctx).some((p) => p.includes('"id"')));
   const prov = { ...ok, id: 'b01', provisoria: true };
-  assert.deepEqual(conferirLicoes([prov, { ...prov, id: 'b02' }, ok]), [], 'várias provisórias e uma definitiva');
-  assert.ok(conferirLicoes([ok, { ...ok, id: 'outra' }]).some((p) => p.includes('mais de uma')));
+  assert.deepEqual(conferirLicoes([prov, { ...prov, id: 'b02' }, ok, { ...ok, id: '9N1.5_l02' }]), [], 'várias lições por habilidade');
+  assert.ok(conferirLicao({ ...ok, id: '9N1.5' }, ctx).some((p) => p.includes('fora do padrão')));
+  assert.ok(conferirLicao({ ...ok, id: '9N1.7_l01' }, ctx).some((p) => p.includes('fora do padrão')));
   assert.ok(conferirLicoes([prov, prov]).some((p) => p.includes('repetido')));
 });
 
