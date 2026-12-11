@@ -33,7 +33,7 @@ export function numero(txt) {
 export function avaliar(texto) {
   const t = texto.replace(/R\$/g, '').replace(/[−–—]/g, '-').replace(/[×x*]/g, '*').replace(/[÷:/]/g, '/')
     .replace(/\s+/g, '');
-  const tokens = t.match(/\d[\d.,]*|[-+*/()%]/g) || [];
+  const tokens = t.match(/\d[\d.,]*|[-+*/()%^]/g) || [];   // ^ = potencia com expoente inteiro (2^3 = 8)
   if (tokens.join('') !== t) throw new Error(`simbolo nao reconhecido em: ${texto}`);
   let i = 0;
   const prox = () => tokens[i];
@@ -48,7 +48,14 @@ export function avaliar(texto) {
   }
   function posfixo() {
     let v = primario();
-    while (prox() === '%') { i++; v = v.div(new Q(100n)); }
+    while (prox() === '%' || prox() === '^') {
+      if (tokens[i++] === '%') { v = v.div(new Q(100n)); continue; }
+      const e = tokens[i++];
+      if (!/^\d+$/.test(e || '') || Number(e) > 20) throw new Error('expoente invalido');
+      let p = new Q(1n);
+      for (let k = 0; k < Number(e); k++) p = p.vezes(v);
+      v = p;
+    }
     return v;
   }
   function produto() {

@@ -32,8 +32,26 @@ function resolver(q) {
   catch (e) { return { erro: `solucao escrita invalida (${e.message})` }; }
 }
 
+// Decomposição em fatores primos: cada fator (2, 3^2, ...) tem base primo; "2 × 9" não é decomposição.
+function fatoresPrimos(texto) {
+  const partes = texto.split(/[×*]/).map((x) => x.trim());
+  return partes.every((x) => {
+    const m = x.match(/^(\d+)(?:\^(\d+))?$/);
+    if (!m) return false;
+    const n = Number(m[1]);
+    if (n < 2) return false;
+    for (let d = 2; d * d <= n; d++) if (n % d === 0) return false;
+    return true;
+  });
+}
+
+function valorDeExpressao(texto) {
+  try { return avaliar(texto); } catch { return null; }
+}
+
 function conferirMultipla(q, { cont, falha, detalhe }) {
-  const valores = q.alternativas.map((a) => valorAlternativa(limparEnunciado(a)));
+  // Alternativa com expressão (2 × 3^2) vale o resultado da conta; frase com '=' continua sem valor.
+  const valores = q.alternativas.map((a) => valorAlternativa(limparEnunciado(a)) ?? valorDeExpressao(limparEnunciado(a)));
   const certa = 'ABCD'.indexOf(q.correta);
   // Estrutura: 4 alternativas, letra valida, sem alternativas repetidas.
   if (q.alternativas.length !== 4 || certa < 0) return falha(q, 'alternativas/letra invalidas');
@@ -60,11 +78,11 @@ function conferirMultipla(q, { cont, falha, detalhe }) {
   const bate = (v, i) => (v && v.igual(r.valor)) || (porcento[i] && porcento[i].igual(r.valor));
   const achadas = vals.map((v, i) => (bate(v, i) && (!r.texto || textos[i].includes(r.texto)) ? i : -1)).filter((i) => i >= 0);
   // "Forma irredutível": as alternativas equivalentes ainda simplificáveis são distratores legítimos; só a certa pode ser irredutível.
-  const pedeIrredutivel = r.irredutivel || /irredut/i.test(q.enunciado);
+  const forma = r.irredutivel || /irredut/i.test(q.enunciado) ? irredutivel : /fatores primos\?\s*$/i.test(q.enunciado) ? fatoresPrimos : null;
   if (!achadas.length) falha(q, `[${origem}] ${r.expr} = ${r.valor} nao esta nas alternativas`);
   else if (!achadas.includes(certa)) falha(q, `[${origem}] ${r.expr} = ${r.valor} esta na letra ${'ABCD'[achadas[0]]}, mas o gabarito diz ${q.correta}`);
-  else if (pedeIrredutivel && !irredutivel(textos[certa])) falha(q, `a resposta certa "${textos[certa]}" nao esta simplificada`);
-  else if (achadas.length > 1 && !(pedeIrredutivel && achadas.filter((i) => irredutivel(textos[i])).length === 1)) falha(q, `[${origem}] ${r.expr} = ${r.valor} vale para as letras ${achadas.map((i) => 'ABCD'[i]).join(' e ')} (duas respostas certas)`);
+  else if (forma && !forma(textos[certa])) falha(q, `a resposta certa "${textos[certa]}" nao esta na forma pedida`);
+  else if (achadas.length > 1 && !(forma && achadas.filter((i) => forma(textos[i])).length === 1)) falha(q, `[${origem}] ${r.expr} = ${r.valor} vale para as letras ${achadas.map((i) => 'ABCD'[i]).join(' e ')} (duas respostas certas)`);
   else if (!consistente(textos[certa])) falha(q, `a alternativa certa "${textos[certa]}" tem conta e resultado diferentes`);
   else if (detalhe) console.log(`ok    ${q.id} [${origem}] ${r.expr} = ${r.valor}`);
 }

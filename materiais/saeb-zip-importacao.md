@@ -7,7 +7,7 @@ Origem das questões não informada no arquivo: a fonte está marcada como "publ
 
 - **Publicado:** 220 questões aprovadas e gravadas em `conteudo-2027/questoes/` (9N1.2 e 9N2.4 eram habilidades sem questão antes). Publicadas no app e no painel.
 - **Versão do conteúdo:** `content_version` 1.5.2 (blocos.json) e `VERSAO` mat9-v1.5.2 (sw.js).
-- **Verificação:** `verificar.mjs` sem FALHA. Restam 2 avisos antigos, não desta importação (9N1.11 q053 e q056: conta manual sem alternativa correspondente).
+- **Verificação:** `verificar.mjs` sem FALHA e sem AVISO (95 testes das ferramentas passam).
 
 ## 2. Comparação com o banco 2027 (antes da importação)
 
@@ -42,10 +42,11 @@ Todos aprovados pelo professor ("consolide... ser inseridos").
   - porcentagem: mesma regra no conferidor de cálculo;
   - "forma irredutível": alternativas equivalentes ainda simplificáveis são distratores legítimos; só a certa pode ser irredutível (antes, acusava "duas respostas certas" em 9N1.8 q2, q10 e q18);
   - leitura à mão e solução escrita à mão passam antes do automático (9N1.1 q68, 9N1.11 q78 e 9N1.4 q62).
+  - expressões nas alternativas (2 × 3², 2³ × 5) são calculadas (o avaliador aceita potência com expoente inteiro);
+  - "decomposição em fatores primos": só a alternativa com fatores primos de verdade conta ("2 × 9" não é decomposição). Corrigiu 9N1.11 q053 e q056, que eram avisos antigos do banco.
 - `ferramentas/conteudo/regras-texto.mjs`: "<" seguido de espaço é sinal de comparação, não tag HTML (antes, acusava 16 textos com "0,58 < 0,60").
 - Testes novos em `ferramentas/calculo/calculo.test.mjs`; todos os testes das ferramentas passam (94).
 
 ## 5. Próximos passos
 
 - Confirmar a fonte das 220 questões (publicação oficial ou autoral). Hoje estão marcadas como "publica, a confirmar".
-- Os 2 avisos antigos (9N1.11 q053 e q056) são do banco anterior à importação: revisar quando o professor quiser.

@@ -92,6 +92,24 @@ test('conferência por conta: porcentagem, forma irredutível e leitura à mão'
   assert.equal(rodar(raiz).falhas.length, 0);
 });
 
+test('potência e decomposição em fatores primos', async () => {
+  const { conferirPorConta } = await import('./conferir-questao.mjs');
+  const { avaliar } = await import('./racional.mjs');
+  assert.equal(avaliar('2*3^2').toString(), '18');
+  assert.equal(avaliar('2^3*5').toString(), '40');
+  const rodar = (q) => {
+    const cont = { auto: 0, manual: 0, lida: 0, vf: 0, pendente: [], repetidas: [] }, falhas = [];
+    conferirPorConta(q, { cont, falha: (_, m) => falhas.push(m), detalhe: false });
+    return falhas;
+  };
+  const alts = ['2 × 9', '3 × 6', '2 × 3<sup>2</sup>', '2<sup>2</sup> × 3'];
+  const fat = { id: 'x', tipo: 'multipla_escolha', enunciado: 'Qual é a decomposição do número 18 em fatores primos?', alternativas: alts, correta: 'C', conta: '2 × 3 × 3' };
+  assert.equal(rodar(fat).length, 0);
+  assert.match(rodar({ ...fat, correta: 'A' })[0], /forma pedida|letra/);
+  // Sem a pergunta de fatores primos, "2 × 9" e "3 × 6" também contam como respostas certas
+  assert.match(rodar({ ...fat, enunciado: 'Qual é o produto que vale 18?' })[0], /duas respostas certas/);
+});
+
 test('regras de texto: emoji, tags e texto simples da ficha', async () => {
   const { problemasDeTexto, textoSimples } = await import('../conteudo/regras-texto.mjs');
   assert.deepEqual(problemasDeTexto('2<sup>3</sup> e <span class="frac"><span>1</span><span>2</span></span>'), []);
