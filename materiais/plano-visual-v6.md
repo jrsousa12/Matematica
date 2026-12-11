@@ -238,14 +238,14 @@ espera.
 
 | Parte | O que entrega | Por que nessa ordem |
 | :--- | :--- | :--- |
-| **V6.0 Pranchas** | 3 pranchas (A, B, C) com Início, Questão e correção, Mapa e Resultado, claro e escuro, numa página para abrir no celular | Decidir o rumo antes de mexer no app |
+| **V6.0 Pranchas** (feita 11/12/2026) | 13 telas, cada uma nas 3 direções (A, B, C), numa página: Início, Antes da missão, Questão, Acertou, Errou, Resultado, Subiu de nível, Mapa, Lição, Simulado, Perfil, Loja, Abertura | Decidir o rumo antes de mexer no app |
 | **V6.1 Guia visual** | Página viva com letras, cores, ícones, botões, cartões, estados e animações da direção escolhida | O professor aprova "as peças" antes das telas |
 | **V6.2 Fundação** | Letras dentro do app, cores e medidas novas, conjunto de ícones, fundo de céu e de folha | Base de todas as telas |
 | **V6.3 Questão, correção e resultado** | 6.4, 6.5 e 6.6, com o catálogo de movimento | É onde o aluno passa 80% do tempo |
 | **V6.4 Início e "antes da missão"** | 6.2 e 6.3 | Primeira impressão de todo dia |
 | **V6.5 Lição e ficha** | 6.9 e 6.10, com o formato de lição por tipo de tela | Precisa estar pronto antes de escrever as lições da Fase 7 |
 | **V6.6 Mapa do céu e habilidade** | 6.7 e 6.8 | Ilustração mais trabalhosa |
-| **V6.7 Níveis, conquistas e perfil** | 6.12, brasões, selos e nomes dos níveis | Depende dos nomes aprovados |
+| **V6.7 Níveis, conquistas, perfil e Loja** | 6.12, brasões, selos, nomes dos níveis e a Loja com os 3 usos das moedas | Depende dos nomes aprovados |
 | **V6.8 Som, vibração e ajustes** | 5.6 e os ajustes do Perfil | Fecha a "resposta" do app |
 | **V6.9 Abertura, cadastro e estados** | 6.1 e 6.13 | Acabamento |
 | **V6.10 Simulados** | 6.11 | Pequena |
@@ -271,14 +271,16 @@ e escuro em celular, tablet e computador, subir `VERSAO`/`content_version` e reg
 5. Funciona em modo avião e num celular simples sem travar.
 6. Os alunos do teste (V6.11) dão nota 4 ou 5 de 5 para "eu usaria por conta própria".
 
-## 12. Decisões do professor
+## 12. Decisões do professor (respondidas em 11/12/2026)
 
-1. **Direção visual:** A (Constelação, recomendada), B (Caderno de campo) ou C (Arquipélago)? A escolha final pode
-   esperar as pranchas da V6.0.
-2. **Referências:** algum app, jogo ou site de que você ou os alunos gostam (para o visual, não para copiar)?
-3. **Mascote:** entra agora (uma estrela ou um cometa no tema A, ou uma das 4 propostas: cubo, compasso, esquadro,
-   infinito) ou continua adiado? O plano funciona sem mascote.
-4. **Som:** desligado por padrão (recomendado, por causa da sala) ou ligado?
-5. **Moedas:** dar uso (dica numa questão difícil, tema do céu ou proteção da sequência) ou tirar as moedas?
-6. **Nomes dos níveis e cores dos bimestres:** proponho na V6.1, e você aprova.
-7. **Prazo:** aceita o essencial antes da turma (V6.0 a V6.5) e o resto durante o 1º bimestre?
+1. **Direção visual:** escolher olhando as pranchas da V6.0 (13 telas, cada uma nas 3 direções):
+   https://claude.ai/artifact/Et4JzcjCzr2EVAAEMYu6xp (pode ser uma direção ou uma mistura).
+2. **Referência:** a loja da Supercell (Brawl Store): cartões coloridos, faixa "NOVO", oferta do dia, botões de preço grandes.
+3. **Mascote:** depois. O visual segue sem mascote.
+4. **Som:** **ligado por padrão**, com chave no Perfil (e o modo prova do simulado sem som de acerto).
+5. **Moedas:** ganham os três usos, numa **Loja** nova (4º botão da barra: Início, Mapa, Loja, Perfil):
+   dica extra numa questão difícil (~30, não vale no simulado), proteção da sequência (~50) e temas do céu
+   e do visual (~120 a 150, alguns só abrem em níveis mais altos). Moeda só se ganha estudando; nada é pago com dinheiro.
+6. **Nomes dos níveis e cores dos bimestres:** proposta nas pranchas (Faísca, Cometa, Estrela, Constelação, Galáxia);
+   aprovação final na V6.1.
+7. **Prazo:** o essencial logo (V6.0 a V6.5 antes da turma). A Loja entra na V6.7 (junto de níveis e perfil).
