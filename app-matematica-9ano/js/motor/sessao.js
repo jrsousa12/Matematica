@@ -1,4 +1,4 @@
-// Fluxo das sessões do aluno (Fase 3): missão, treino, desafio e diagnóstica.
+// Fluxo das sessões do aluno (Fase 3): missão, treino, desafio e diagnóstica. Simulados (Fase 4): sessao-simulado.js.
 // A UI chama só estas funções. As regras puras ficam em missao.js, dominio.js, revisao.js e avaliar.js.
 // A sessão inteira é planejada ao começar (sessao.plano) e salva a cada resposta: se o app fechar, continua dali.
 
@@ -13,9 +13,13 @@ import { avaliarResposta, respostaCerta } from './avaliar.js';
 import { habilidadeAtual } from './liberacao.js';
 import * as gami from './gamification.js';
 
-const TIPOS = { missao: 'missao', treino: 'treino', desafio: 'desafio', diagnostica: 'diagnostica' };
+const TIPOS = { missao: 'missao', treino: 'treino', desafio: 'desafio', diagnostica: 'diagnostica',
+  mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo' };
 
-async function criarSessao(tipo, planejada, extra = {}) {
+// Sem correção na hora (como numa prova): a diagnóstica e os simulados.
+export const semCorrecao = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo'].includes(sessao?.tipo);
+
+export async function criarSessao(tipo, planejada, extra = {}) {
   if (!planejada) return null;
   const plano = planejada.itens;
   const sessao = {

@@ -53,6 +53,8 @@ export async function carregarEstado() {
   return { habilidades, questoes, dominio, fila, respostas, progresso, dia: hoje(), ...lib };
 }
 
+export const respostasDaSessao = (sessaoId) => db.respostas.where('sessao_id').equals(sessaoId).toArray();
+
 // ---------- Gravação ----------
 // Efeito de uma resposta, numa única transação (se o celular desligar, nada fica pela metade).
 export async function gravarRespostaHab({ resposta, dominio, filaColocar, filaRemover, progresso, sessaoAtual }) {

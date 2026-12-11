@@ -3,7 +3,7 @@
 // preferindo as nunca vistas. Uma vez por semana (segunda a domingo, fuso local).
 // estado: o mesmo da missão { questoes, habilidades, liberadas, dominio, respostas, ... }.
 
-import { indice, melhor, nivelDe } from './missao.js';
+import { indice, melhor, nivelDe, resultadoDiagnostica } from './missao.js';
 import { semanaIso } from '../util/datas.js';
 
 export const TAMANHO_MINI = 10;
@@ -83,4 +83,13 @@ export const semanaDoMini = (dia) => semanaIso(dia);
 // Pode fazer o mini nesta semana? `semanasFeitas`: lista das semanas em que o aluno já concluiu um mini.
 export function miniDisponivel(semanasFeitas, dia) {
   return !(semanasFeitas ?? []).includes(semanaIso(dia));
+}
+
+// Resumo de um simulado para a tela de resultado: por habilidade e as erradas (com a resposta do aluno).
+// itens: [{ questao_id, habilidade, correta, resposta }].
+export function resumoSimulado(itens) { // acertos por habilidade: o mesmo cálculo da diagnóstica
+  return {
+    porHabilidade: resultadoDiagnostica(itens),
+    erradas: itens.filter((i) => !i.correta).map((i) => ({ questao_id: i.questao_id, resposta: i.resposta ?? null }))
+  };
 }

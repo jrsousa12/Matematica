@@ -1,11 +1,14 @@
-// Tela inicial: sequência, XP, missão do dia, desafio, diagnóstica, habilidade atual e medalhas.
+// Tela inicial: sequência, XP, missão do dia, desafio, diagnóstica, simulados, habilidade atual e medalhas.
 
 import { resumoHome } from '../motor/resumos.js';
 import { iniciarMissao, iniciarDesafio, iniciarDiagnostica } from '../motor/sessao.js';
 import { esc, toast, formatarNumero, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.js';
 import { ICONES } from './icones.js';
+import { cardMini, cardCodigo, ligarSimulados } from './home-simulado.js';
+import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
 
-const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio' };
+const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio',
+  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado' };
 
 function textoStreak(r) {
   if (r.streak === 'feito_hoje') return 'Missão de hoje concluída. Volte amanhã para manter a sequência.';
@@ -142,14 +145,15 @@ function lousa(r) {
 }
 
 export async function render(container, params, { navegar }) {
-  const r = await resumoHome();
+  const [r, miniLivre] = await Promise.all([resumoHome(), miniDaSemanaDisponivel()]);
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
   container.innerHTML = `
     <div class="pilha grade-home">
       <div class="pilha">${lousa(r)}</div>
-      <div class="pilha">${cardExportacao(r)}${cardDiagnostica(r)}${cardDesafio(r)}${cardHabilidade(r)}${cardMedalhas(r)}</div>
+      <div class="pilha">${cardExportacao(r)}${cardDiagnostica(r)}${cardDesafio(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}</div>
     </div>`;
 
+  ligarSimulados(container, navegar);
   container.querySelectorAll('[data-acao]').forEach((botao) => {
     botao.addEventListener('click', async () => {
       botao.disabled = true;

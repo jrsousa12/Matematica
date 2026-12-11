@@ -50,6 +50,9 @@ function digitada(q) {
   </div>`;
 }
 
+// Só a figura e o enunciado (revisão das erradas no fim do simulado).
+export const enunciadoQuestao = (q) => `${figura(q)}<div class="enunciado">${q.enunciado}</div>`;
+
 export function corpoQuestao(q) {
   const formato = q.tipo === 'numerica' ? digitada(q) : q.tipo === 'verdadeiro_falso' ? verdadeiroFalso() : multipla(q);
   return `${figura(q)}<div class="enunciado">${q.enunciado}</div>${formato}`;

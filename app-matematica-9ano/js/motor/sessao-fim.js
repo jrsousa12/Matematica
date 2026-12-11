@@ -6,6 +6,7 @@ import { hoje, isoLocal } from '../util/datas.js';
 import { avaliarDiasPerdidos, registrarMissao } from './streak.js';
 import { definirInicio } from './dominio.js';
 import { resultadoDiagnostica } from './missao.js';
+import { resumoSimulado } from './simulado.js';
 import { habilidadeAtual } from './liberacao.js';
 import * as gami from './gamification.js';
 
@@ -31,7 +32,7 @@ export async function rotinaDiaria() {
   return { freezes: av.freezesConsumidos, quebrou: av.quebrou, badges: novas };
 }
 
-// Conclui a sessão: missão (streak e bônus), diagnóstica (ponto de partida), conquistas e registro.
+// Conclui a sessão: missão (streak e bônus), diagnóstica (ponto de partida), simulado (bônus), conquistas e registro.
 export async function concluirSessao(sessao) {
   const dia = hoje();
   const quando = isoLocal();
@@ -42,6 +43,7 @@ export async function concluirSessao(sessao) {
   const total = sessao.itens.length;
   const missao = sessao.tipo === 'missao' && total > 0;
   const diag = sessao.tipo === 'diagnostica';
+  const simulado = ['mini_simulado', 'simulado_codigo'].includes(sessao.tipo) && total > 0;
   let xpExtra = 0;
   let moedasExtra = 0;
   let primeiraDoDia = false;
@@ -67,6 +69,7 @@ export async function concluirSessao(sessao) {
     xpExtra += gami.XP.diagnostica;
     moedasExtra += gami.MOEDAS.diagnostica;
   }
+  if (simulado) { xpExtra += gami.XP.simulado; moedasExtra += gami.MOEDAS.simulado; } // não vale o streak
   progresso = gami.aplicarGanhos(progresso, xpExtra, moedasExtra);
 
   const novas = await badgesNovas({ progresso, missaoConcluida: missao, acertosSessao: acertos, totalSessao: total, dominio: dominios });
@@ -74,6 +77,7 @@ export async function concluirSessao(sessao) {
   const xpTotal = sessao.xp_ganho + xpExtra;
   const registro = {
     id: sessao.id, data: quando, tipo: sessao.tipo, content_version: meta.content_version,
+    ...(sessao.codigo ? { codigo: sessao.codigo } : {}),
     habilidades: [...new Set(sessao.itens.map((i) => i.habilidade))],
     questoes_ids: sessao.itens.map((i) => i.questao_id), xp_ganho: xpTotal, acertos, total
   };
@@ -89,7 +93,9 @@ export async function concluirSessao(sessao) {
     nivel: progresso.nivel, dominadas: sessao.dominadas, medalhas: sessao.medalhas,
     itens: sessao.itens.map((i) => ({ habilidade: i.habilidade, origem: i.origem, correta: i.correta })),
     diagnostica: diagnostica ? diagnostica.map(({ habilidade, acertos: a, total: t, dominio }) =>
-      ({ habilidade, acertos: a, total: t, inicio: dominio.inicio })) : null
+      ({ habilidade, acertos: a, total: t, inicio: dominio.inicio })) : null,
+    codigo: sessao.codigo ?? null,
+    simulado: simulado ? resumoSimulado(sessao.itens) : null
   };
   await repo.definirConfig('ultimo_resultado', resumo);
   return resumo;

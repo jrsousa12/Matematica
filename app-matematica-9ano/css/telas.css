@@ -108,3 +108,4 @@
   font-size: var(--texto-sm);
   font-weight: 600;
 }
+.lista-revisao { list-style: none; margin: 0; padding: 0; }

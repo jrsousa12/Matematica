@@ -2,6 +2,7 @@
 // Uso: com o servidor ativo (porta 8080), node tests/e2e-offline.mjs
 import { createRequire } from 'node:module';
 const { chromium, devices } = createRequire(import.meta.url)('playwright');
+import { criarCodigoSimulado } from '../js/motor/codigo-simulado.js';
 const URL = process.env.APP_URL || 'http://localhost:8080/';
 let falhas = 0;
 const ok = (c, m) => { console.log(`${c ? 'OK  ' : 'FALHA'} ${m}`); if (!c) falhas++; };
@@ -50,6 +51,19 @@ await page.goto(URL + 'index.html#/licao/b01'); await page.waitForTimeout(800);
 ok((await page.locator('.tela-licao').count()) === 1, 'lição abre offline');
 await page.goto(URL + 'index.html#/perfil'); await page.waitForTimeout(800);
 ok((await page.locator('body').innerText()).length > 50, 'perfil abre offline');
+
+// Simulado com código também funciona sem internet (a prova sai só do conteúdo guardado).
+await page.evaluate(() => new Promise((res) => { const q = indexedDB.open('app_matematica_9ano');
+  q.onsuccess = () => { const t = q.result.transaction('config', 'readwrite');
+    t.objectStore('config').put({ key: 'sessao_atual', value: null }); t.oncomplete = res; }; }));
+await page.goto(URL + 'index.html#/home'); await page.waitForTimeout(1000);
+await page.fill('#codigo-simulado', criarCodigoSimulado({ bimestre: 1, mascara: 3, quantidade: 5, semente: 9 }));
+await page.click('#form-simulado button'); await page.waitForTimeout(800);
+ok((await page.locator('#titulo-pagina').innerText()) === 'Simulado', 'simulado com código abre offline');
+if (await page.locator('#digitado').count()) { await page.fill('#digitado', '1'); await page.click('#conferir'); }
+else await page.locator('.alternativa').first().click();
+await page.waitForTimeout(600);
+ok((await page.locator('.feedback').count()) === 0 && (await lerSessao()).itens.length === 1, 'simulado offline grava a resposta sem corrigir na hora');
 
 ok(erros.length === 0, `sem erros de JavaScript (${erros.slice(0, 2).join(' | ')})`);
 await browser.close();

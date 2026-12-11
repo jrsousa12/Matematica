@@ -1,5 +1,5 @@
-// Fluxo da sessão (missão, treino, desafio e diagnóstica): mostra a questão, corrige na hora e salva a cada
-// resposta. Se o navegador fechar, a sessão continua de onde parou (sessao_atual).
+// Fluxo da sessão (missão, treino, desafio, diagnóstica e simulados): mostra a questão, corrige na hora (menos na
+// diagnóstica e nos simulados, que só mostram o resultado no fim) e salva a cada resposta. Se o navegador fechar, a sessão continua de onde parou (sessao_atual).
 
 import * as sessoes from '../motor/sessao.js';
 import { concluirSessao } from '../motor/sessao-fim.js';
@@ -7,13 +7,14 @@ import { listarHabilidades } from '../db/hab-repo.js';
 import { NOME_DIFICULDADE, toast, esc } from './comum.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao, htmlFeedback } from './questao-ui.js';
 
-const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica' };
-const ORIGEM = { missao: 'Prática', revisao: 'Revisão', reforco: 'Reforço', treino: 'Treino', desafio: 'Desafio', diagnostica: 'Diagnóstica' };
+const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
+  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado' };
+const ORIGEM = { missao: 'Prática', revisao: 'Revisão', reforco: 'Reforço', treino: 'Treino', desafio: 'Desafio', diagnostica: 'Diagnóstica', simulado: 'Simulado' };
 
 function pontos(sessao) {
   const html = sessao.plano.map((_, i) => {
     const item = sessao.itens[i];
-    const classe = item ? (sessao.tipo === 'diagnostica' ? 'feito' : item.correta ? 'certo' : 'errado')
+    const classe = item ? (sessoes.semCorrecao(sessao) ? 'feito' : item.correta ? 'certo' : 'errado')
       : i === sessao.itens.length ? 'atual' : '';
     return `<span class="${classe}"></span>`;
   }).join('');
@@ -22,7 +23,7 @@ function pontos(sessao) {
 
 function telaQuestao(sessao, questao, titulos) {
   const item = sessao.corrente;
-  const dif = sessao.tipo === 'diagnostica' ? '' : ` · ${NOME_DIFICULDADE[questao.dificuldade] || ''}`;
+  const dif = sessoes.semCorrecao(sessao) ? '' : ` · ${NOME_DIFICULDADE[questao.dificuldade] || ''}`;
   return `
     <div class="pilha">
       ${pontos(sessao)}
@@ -59,7 +60,7 @@ export async function render(container, params, { navegar }) {
       return false;
     }
     const terminou = sessoes.sessaoTerminada(r.sessao);
-    if (sessao.tipo === 'diagnostica') { // sem correção na hora: só registra e segue
+    if (sessoes.semCorrecao(sessao)) { // sem correção na hora: só registra e segue
       if (terminou) await finalizar(r.sessao, navegar); else render(container, params, { navegar });
       return true;
     }

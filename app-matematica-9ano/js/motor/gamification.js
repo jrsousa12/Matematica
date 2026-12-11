@@ -6,14 +6,16 @@ export const XP = {
   missao: 20,
   desafio: 15,
   habilidade: 100,     // ao dominar uma habilidade
-  diagnostica: 30      // ao concluir a diagnóstica (as respostas dela não dão XP)
+  diagnostica: 30,     // ao concluir a diagnóstica (as respostas dela não dão XP)
+  simulado: 20         // ao concluir um simulado (mini ou por código); não vale o streak
 };
 
 export const MOEDAS = {
   acerto: 5,
   missao: 20,
   habilidade: 50,
-  diagnostica: 15
+  diagnostica: 15,
+  simulado: 10
 };
 
 export const CURVA_NIVEIS = [0, 100, 250, 500, 850, 1300, 1900, 2600, 3500, 4500];
