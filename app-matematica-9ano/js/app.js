@@ -7,6 +7,7 @@ import { obterPerfil } from './db/progress-repo.js';
 import { rotinaDiaria } from './motor/sessao-fim.js';
 import { iniciarRouter, renderizar } from './router.js';
 import { aplicarLetra } from './ui/ajustes.js';
+import { aplicarVisual } from './ui/visual.js';
 import { hoje } from './util/datas.js';
 
 export const APP_VERSION = '1.5.0';
@@ -47,6 +48,7 @@ function observarViradaDeDia() {
 }
 
 async function boot() {
+  aplicarVisual();
   aplicarLetra();
   registrarServiceWorker();
   await pedirPersistencia();

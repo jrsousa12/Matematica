@@ -21,6 +21,8 @@
   /* verde e vermelho vivos da correcao (fundo de letra branca em negrito) */
   --cor-certo-vivo: #12935f;
   --cor-errado-vivo: #d93a4e;
+  --cor-sobre-certo: #ffffff;
+  --peso-titulo: 800;
 
   --cor-sucesso: #1e7a46;
   --cor-sucesso-suave: #dff3e7;

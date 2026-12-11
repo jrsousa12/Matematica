@@ -70,7 +70,7 @@ Rodar sempre na raiz do repositório, salvo indicação. Cada motor explica o us
 ## Identidade visual do app do aluno (pedido do professor, 09/12/2026)
 
 - Estilo do app Conta Comigo (repositório `jrsousa12/projeto-sophie`, `app-conta-comigo/css/tema.css`), **em azul**: botões com degradê e sombra de "degrau", cantos de 20 px, fundo quadriculado leve, títulos em letra arredondada, letra e botões grandes.
-- Cores e medidas só em `app-matematica-9ano/css/tokens.css` (claro e escuro); não espalhar cor fixa nas telas.
+- Cores e medidas só em `app-matematica-9ano/css/tokens.css` e nos tokens de cada visual (`css/tokens-ceu.css`, depois `tokens-caderno.css` e `tokens-ilhas.css`), claro e escuro; não espalhar cor fixa nas telas.
 - **Sem emojis**: ícones e o mascote são desenhados em SVG. Mascote: bicho ou personagem, nome e telas ainda a definir com o professor.
 - Andamento (partes V1 a V4): ver `HANDOFF.md`. Mudou o visual: subir `content_version` e `VERSAO` do `sw.js` e mostrar fotos (claro e escuro) ao professor.
 

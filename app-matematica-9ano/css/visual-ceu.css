@@ -1,0 +1,121 @@
+/* Visual "Constelação" (V6.2, fundação). Só vale com <html data-visual="ceu">; cores em tokens-ceu.css.
+   O céu fica em volta (telas com a barra de baixo); a folha é o estudo (telas sem barra e todos os cartões). */
+
+:root[data-visual="ceu"] body {
+  background-size: var(--tamanho-grade) var(--tamanho-grade);
+}
+
+/* ---------- Céu: Início, Mapa, Habilidade e Perfil ---------- */
+:root[data-visual="ceu"] body:not(.sem-barra) {
+  background-color: var(--ceu-1);
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 18%, var(--ceu-estrela), transparent 60%),
+    radial-gradient(1px 1px at 78% 9%, var(--ceu-estrela), transparent 60%),
+    radial-gradient(1.5px 1.5px at 64% 32%, var(--ceu-estrela), transparent 60%),
+    radial-gradient(1px 1px at 30% 52%, var(--ceu-estrela), transparent 60%),
+    radial-gradient(1.5px 1.5px at 88% 61%, var(--ceu-estrela), transparent 60%),
+    radial-gradient(1px 1px at 8% 79%, var(--ceu-estrela), transparent 60%),
+    radial-gradient(1px 1px at 52% 88%, var(--ceu-estrela), transparent 60%),
+    linear-gradient(180deg, var(--ceu-1) 0%, var(--ceu-2) 55%, var(--ceu-3) 100%);
+  background-size: 100% 100%;
+  background-attachment: fixed;
+}
+
+/* Texto solto sobre o céu fica claro ... */
+:root[data-visual="ceu"] body:not(.sem-barra) #conteudo {
+  --cor-texto: var(--ceu-texto);
+  --cor-texto-suave: var(--ceu-texto-suave);
+  --cor-primaria: var(--ceu-destaque);
+  color: var(--cor-texto);
+}
+
+/* ... e cada cartão é um pedaço de folha, com a tinta de volta */
+:root[data-visual="ceu"] :is(.card, .trilha__item, .badge, .modal, .aviso-toast, .alternativa, .feedback, .campo input) {
+  --cor-texto: var(--folha-texto);
+  --cor-texto-suave: var(--folha-texto-suave);
+  --cor-primaria: var(--folha-primaria);
+  color: var(--cor-texto);
+}
+
+/* ---------- Folha: questão, lição, ficha, resultado, cadastro ---------- */
+:root[data-visual="ceu"] body.sem-barra {
+  background-color: var(--cor-fundo);
+}
+
+/* ---------- Barra de cima e barra de baixo ---------- */
+:root[data-visual="ceu"] .app-topo {
+  background: var(--ceu-1);
+  color: var(--ceu-texto);
+  border-bottom: 0;
+  --cor-texto-suave: var(--ceu-texto-suave);
+}
+
+:root[data-visual="ceu"] .app-topo__titulo { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
+
+:root[data-visual="ceu"] .barra-inferior {
+  background: var(--barra-fundo);
+  border-top: 0;
+}
+
+:root[data-visual="ceu"] .barra-inferior a { color: var(--barra-texto); }
+:root[data-visual="ceu"] .barra-inferior a[aria-current="page"] { color: var(--barra-ativa); }
+:root[data-visual="ceu"] .barra-inferior a svg { width: 28px; height: 28px; }
+:root[data-visual="ceu"] .barra-inferior a:not([aria-current="page"]) svg { opacity: 0.75; }
+
+/* ---------- Peças com "degrau" ---------- */
+:root[data-visual="ceu"] :focus-visible { outline-color: var(--cor-foco); outline-width: 4px; }
+
+:root[data-visual="ceu"] .botao {
+  border: var(--borda-peca) solid var(--cor-contorno);
+  border-radius: var(--raio-peca);
+  font-family: var(--fonte-titulo);
+  font-weight: var(--peso-titulo);
+  letter-spacing: 0.02em;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.14), inset 0 3px 0 rgba(255, 255, 255, 0.45), var(--botao-sombra);
+}
+
+:root[data-visual="ceu"] .botao:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 var(--cor-contorno);
+}
+
+:root[data-visual="ceu"] .botao--secundario,
+:root[data-visual="ceu"] .botao--claro {
+  background: var(--botao-2-fundo);
+  color: var(--botao-2-texto);
+}
+
+:root[data-visual="ceu"] .botao--fantasma {
+  border-color: transparent;
+  box-shadow: none;
+  color: var(--cor-primaria);
+}
+
+:root[data-visual="ceu"] .card,
+:root[data-visual="ceu"] .lousa {
+  border: var(--borda-peca) solid var(--cor-contorno);
+  box-shadow: var(--sombra);
+}
+
+:root[data-visual="ceu"] .trilha__item { border: var(--borda-peca) solid var(--cor-contorno); }
+
+/* Alternativas: letra num quadrado ciano com letra escura (branco no ciano não tem contraste) */
+:root[data-visual="ceu"] .alternativa {
+  border-width: var(--borda-peca);
+  border-radius: var(--raio-peca);
+}
+
+:root[data-visual="ceu"] .alternativa:not(:disabled):hover { border-color: var(--cor-contorno); }
+
+:root[data-visual="ceu"] .alternativa__letra {
+  background: var(--cor-letra);
+  color: var(--cor-sobre-letra);
+  border: 2px solid var(--cor-contorno);
+  border-radius: 10px;
+}
+
+:root[data-visual="ceu"] .alternativa--correta .alternativa__letra { background: var(--cor-certo-vivo); }
+:root[data-visual="ceu"] .alternativa--errada .alternativa__letra { background: var(--cor-errado-vivo); }
+
+:root[data-visual="ceu"] .tecla,
+:root[data-visual="ceu"] .visor { border-width: var(--borda-peca); }

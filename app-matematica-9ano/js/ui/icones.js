@@ -1,9 +1,12 @@
-// Ícones desenhados em SVG (o app não usa emojis). Herdam a cor do texto (currentColor).
+// Ícones desenhados em SVG (o app não usa emojis). Os de linha herdam a cor do texto (currentColor);
+// no visual Constelação, os mesmos nomes vêm coloridos de icones-ceu.js (trocar de visual recarrega a página).
+import { ICONES_CEU } from './icones-ceu.js';
+import { lerVisual } from '../db/preferencias.js';
 
 const svg = (corpo) => `<svg class="icone" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"
   fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${corpo}</svg>`;
 
-export const ICONES = {
+const LINHA = {
   chama: svg('<path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.2 1.2-3.6 2.5-4.8.3 1.6 1.1 2.6 2 3 0-3 .2-5.6.5-8.2z" fill="currentColor" fill-opacity=".25"/>'),
   estrela: svg('<path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8z" fill="currentColor" fill-opacity=".25"/>'),
   moeda: svg('<circle cx="12" cy="12" r="8.5" fill="currentColor" fill-opacity=".25"/><path d="M12 7.5v9M9.5 10a2.5 2 0 0 1 5 0M14.5 14a2.5 2 0 0 1-5 0"/>'),
@@ -18,3 +21,5 @@ export const ICONES = {
   lapis: svg('<path d="m4 20 1-4L16.5 4.5a2 2 0 0 1 3 3L8 19z"/>'),
   escudo: svg('<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/>')
 };
+
+export const ICONES = lerVisual() === 'ceu' ? { ...LINHA, ...ICONES_CEU } : LINHA;

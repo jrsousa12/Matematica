@@ -1,0 +1,137 @@
+/* Visual "Constelação" (V6, guia em materiais/guia-visual-constelacao.md).
+   Vale quando <html data-visual="ceu">. Só cores e medidas; as regras ficam em visual-ceu.css.
+   Dois "lugares": a FOLHA (estudo, cartões; padrão) e o CÉU (fundo do Início, Mapa e Perfil),
+   ligado por .ceu-contexto em visual-ceu.css. Os visuais Caderno e Arquipélago virão em tokens-caderno.css
+   e tokens-ilhas.css, com os mesmos nomes. */
+:root[data-visual="ceu"] {
+  --fonte: "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --fonte-titulo: "Lilita One", "Lexend", system-ui, sans-serif;
+  --peso-titulo: 400;
+
+  /* céu (não muda no modo escuro) */
+  --ceu-1: #0b1240;
+  --ceu-2: #1b1160;
+  --ceu-3: #341470;
+  --ceu-estrela: rgba(255, 255, 255, 0.75);
+  --ceu-texto: #ffffff;
+  --ceu-texto-suave: #c9d2ff;
+  --ceu-destaque: #5ef0ff;
+  --ceu-vidro: rgba(255, 255, 255, 0.08);
+  --ceu-vidro-borda: rgba(160, 185, 255, 0.4);
+  --barra-fundo: rgba(8, 10, 40, 0.94);
+  --barra-texto: #9aa6d9;
+  --barra-ativa: #ffd23f;
+
+  /* folha (estudo) */
+  --cor-fundo: #f7f9ff;
+  --cor-grade: rgba(31, 184, 232, 0.09);
+  --tamanho-grade: 18px;
+  --cor-superficie: #ffffff;
+  --cor-superficie-2: #eef3ff;
+  --cor-borda: #d5dbef;
+  --folha-texto: #1a1f36;
+  --folha-texto-suave: #5a6390;
+  --folha-primaria: #0a6f8f;
+  --cor-texto: var(--folha-texto);
+  --cor-texto-suave: var(--folha-texto-suave);
+  --cor-contorno: #0a0e33;
+
+  --cor-primaria: var(--folha-primaria);
+  --cor-primaria-forte: #08566f;
+  --cor-primaria-suave: #e3f6fd;
+  --cor-letra: #1fb8e8;
+  --cor-sobre-letra: #0a0e33;
+  --cor-foco: #5ef0ff;
+
+  /* peças com "degrau": contorno de 3 px e sombra sólida embaixo */
+  --borda-peca: 3px;
+  --degrau: 5px;
+  --raio: 20px;
+  --raio-peca: 16px;
+  --raio-sm: 12px;
+  --botao-fundo: linear-gradient(180deg, #ffe45c, #ffb800);
+  --botao-sombra: 0 var(--degrau) 0 var(--cor-contorno);
+  --cor-sobre-primaria: #2a1a00;
+  --botao-2-fundo: #ffffff;
+  --botao-2-texto: #0a0e33;
+  --sombra: 0 var(--degrau) 0 var(--cor-contorno);
+
+  --cor-lousa-1: #2a1f8f;
+  --cor-lousa-2: #4b2fb8;
+  --cor-ouro: #ffd23f;
+
+  /* respostas: verde e coral (errar faz parte do estudo, não é bronca), sempre com ícone */
+  --cor-certo-vivo: #2fbf71;
+  --cor-errado-vivo: #ff7a6b;
+  --cor-sobre-certo: #0a0e33;
+  --cor-sucesso: #1a7f42;
+  --cor-sucesso-suave: #e6f9ee;
+  --cor-erro: #c0392b;
+  --cor-erro-suave: #fdecea;
+  --cor-alerta: #8a5a00;
+  --cor-alerta-suave: #fff4cc;
+
+  --cor-xp: #6a3fe0;
+  --cor-streak: #c2550f;
+  --cor-moeda: #8a6a00;
+
+  /* uma cor por bimestre (selo, mapa e destaque na lição) */
+  --bim-1: #1fb8e8; --bim-1-texto: #0a6f8f;
+  --bim-2: #8b5cff; --bim-2-texto: #6a3fe0;
+  --bim-3: #14b88a; --bim-3-texto: #087a5a;
+  --bim-4: #ff8a3d; --bim-4-texto: #b34a0a;
+
+  /* ícones coloridos (js/ui/icones-ceu.js) */
+  --ic-contorno: #0a0e33;
+  --ic-amarelo: #ffd23f;
+  --ic-ciano: #5ef0ff;
+  --ic-roxo: #8b5cff;
+  --ic-laranja: #ff7a2f;
+  --ic-moeda: #ffc21a;
+  --ic-moeda-2: #d98e00;
+  --ic-cinza: #c9d2e8;
+  --ic-verde: #2fbf71;
+  --ic-coral: #ff7a6b;
+  --ic-branco: #ffffff;
+
+  --fig-destaque: #0a6f8f;
+  --fig-preenche: #8fdcf5;
+  --fig-suave: #e3f6fd;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-visual="ceu"] {
+    --cor-fundo: #111637;
+    --cor-grade: rgba(140, 170, 255, 0.06);
+    --cor-superficie: #161c44;
+    --cor-superficie-2: #1f2757;
+    --cor-borda: #2b3470;
+    --folha-texto: #e8ecff;
+    --folha-texto-suave: #9aa6d9;
+    --folha-primaria: #8ee3ff;
+    --cor-texto: var(--folha-texto);
+    --cor-texto-suave: var(--folha-texto-suave);
+    --cor-primaria: var(--folha-primaria);
+    --cor-contorno: #05081e;
+    --cor-primaria-forte: #b8eeff;
+    --cor-primaria-suave: #1d2f5e;
+    --botao-2-fundo: #1f2757;
+    --botao-2-texto: #e8ecff;
+    --cor-sucesso: #7dffb5;
+    --cor-sucesso-suave: #163a2c;
+    --cor-erro: #ffa197;
+    --cor-erro-suave: #45201d;
+    --cor-alerta: #f2c45a;
+    --cor-alerta-suave: #3d3012;
+    --cor-xp: #c4b0ff;
+    --cor-streak: #ffb784;
+    --cor-moeda: #f0cf5a;
+    --bim-1-texto: #8ee3ff;
+    --bim-2-texto: #c4b0ff;
+    --bim-3-texto: #7be8c4;
+    --bim-4-texto: #ffb784;
+    --fig-destaque: #8ee3ff;
+    --fig-preenche: #2a6f8f;
+    --fig-suave: #1d2f5e;
+  }
+}

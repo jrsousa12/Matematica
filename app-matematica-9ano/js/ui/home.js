@@ -4,6 +4,7 @@ import { resumoHome } from '../motor/resumos.js';
 import { iniciarMissao, iniciarDesafio, iniciarDiagnostica } from '../motor/sessao.js';
 import { esc, toast, formatarNumero, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.js';
 import { ICONES } from './icones.js';
+import { nomeDoNivel } from './visual.js';
 import { cardMini, cardCodigo, ligarSimulados } from './home-simulado.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
 
@@ -133,7 +134,7 @@ function lousa(r) {
       <span class="selo selo--moeda">${ICONES.moeda}${formatarNumero(p.moedas)} <small>moedas</small></span>
     </div>
     <div class="lousa__nivel">
-      <div class="linha linha--entre"><strong>Nível ${r.nivel.nivel}</strong>
+      <div class="linha linha--entre"><strong>Nível ${r.nivel.nivel} · ${nomeDoNivel(r.nivel.nivel)}</strong>
         <span>${r.nivel.faltam ? `faltam ${r.nivel.faltam} XP` : 'nível máximo'}</span></div>
       <div class="barra-progresso" role="progressbar" aria-valuemin="0" aria-valuemax="100"
         aria-valuenow="${r.nivel.percentual}"><span style="width:${r.nivel.percentual}%"></span></div>

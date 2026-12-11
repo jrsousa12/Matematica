@@ -5,6 +5,7 @@ import * as snap from '../export/snapshot.js';
 import { esc, abrirModal, toast, formatarNumero } from './comum.js';
 import { formatarDiaBr } from '../util/datas.js';
 import { cartaoAjustes, ligarAjustes } from './ajustes.js';
+import { nomeDoNivel } from './visual.js';
 
 function badgesHtml(badges) {
   return `<div class="badges">${badges.map((b) => `
@@ -80,7 +81,7 @@ export async function render(container, params, ctx) {
       <section class="card pilha-sm">
         <h1>${esc(r.perfil.nome)}</h1>
         <p class="pequeno suave">Turma ${esc(r.perfil.turma_codigo)}</p>
-        <p class="pequeno">Nível <strong>${r.nivel.nivel}</strong> · ${formatarNumero(r.progresso.xp_total)} XP ·
+        <p class="pequeno">Nível <strong>${r.nivel.nivel}</strong> (${nomeDoNivel(r.nivel.nivel)}) · ${formatarNumero(r.progresso.xp_total)} XP ·
           ${formatarNumero(r.progresso.moedas)} moedas</p>
       </section>
 

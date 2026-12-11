@@ -26,7 +26,7 @@
   color: #3a2600;
   font-family: var(--fonte-titulo);
   font-size: var(--texto-xl);
-  font-weight: 800;
+  font-weight: var(--peso-titulo);
   box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.25);
 }
 

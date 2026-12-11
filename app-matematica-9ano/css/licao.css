@@ -13,7 +13,7 @@
 a.trilha__item { color: inherit; text-decoration: none; }
 .trilha__item--fechada { opacity: 0.6; }
 .trilha__item--em_breve { opacity: 0.8; }
-.trilha__item--dominada .trilha__num { background: var(--cor-certo-vivo); color: #fff; }
+.trilha__item--dominada .trilha__num { background: var(--cor-certo-vivo); color: var(--cor-sobre-certo); }
 .trilha__item--reforco .trilha__num { background: var(--cor-erro-suave); color: var(--cor-erro); }
 
 /* Medalhas */
@@ -37,7 +37,7 @@ a.trilha__item { color: inherit; text-decoration: none; }
   padding: var(--esp-3) var(--esp-4);
   font-family: var(--fonte-titulo);
   font-size: 1.6rem;
-  font-weight: 800;
+  font-weight: var(--peso-titulo);
   text-align: center;
   border: 2px solid var(--cor-borda);
   border-radius: var(--raio);
@@ -52,7 +52,7 @@ a.trilha__item { color: inherit; text-decoration: none; }
   min-height: 56px;
   font-family: var(--fonte-titulo);
   font-size: 1.3rem;
-  font-weight: 800;
+  font-weight: var(--peso-titulo);
   border: 2px solid var(--cor-borda);
   border-radius: var(--raio);
   background: var(--cor-superficie);

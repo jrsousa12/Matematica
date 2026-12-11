@@ -86,8 +86,8 @@ de cada visual**, como já aparece nas pranchas: Céu Aurora (Constelação), Fo
 
 | Passo | O que faz |
 | :--- | :--- |
-| 1. V6.1 Guia visual A (feito 11/12, aguarda aprovação; `guia-visual-constelacao.md`) | Letras, cores, ícones, botões, cartões e animações da Constelação, numa página para o professor aprovar |
-| 2. V6.2 Fundação | Marca `data-visual`, bloco de cores "ceu", letras dentro do app, fundo de céu e folha, ícones SVG, dicionário de palavras. **Os lugares de B e C ficam prontos e vazios** |
+| 1. V6.1 Guia visual A (aprovado 11/12; `guia-visual-constelacao.md`) | Letras, cores, ícones, botões, cartões e animações da Constelação, numa página para o professor aprovar |
+| 2. V6.2 Fundação (feita 11/12, versão 1.6.0) | Marca `data-visual`, bloco de cores "ceu", letras dentro do app, fundo de céu e folha, ícones SVG, dicionário de palavras. **Os lugares de B e C ficam prontos e vazios** |
 | 3. V6.2b Configurações | Tela própria pela engrenagem do Perfil (som ligado, animações, letra, alto contraste). O item "Visual do app" só aparece na Etapa 2 |
 | 4. V6.3 Questão, correção e resultado | Na Constelação |
 | 5. V6.4 Início e "antes da missão" | Na Constelação |

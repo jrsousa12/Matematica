@@ -25,7 +25,7 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  font-weight: 800;
+  font-weight: var(--peso-titulo);
   background: var(--cor-superficie-2);
   color: var(--cor-texto-suave);
 }

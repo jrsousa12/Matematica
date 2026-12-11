@@ -1,0 +1,43 @@
+// Visual do app (V6): marca <html data-visual="..."> (tokens-*.css e visual-*.css leem a marca),
+// cor da barra do navegador, ícones da barra de baixo e palavras próprias de cada visual.
+// Hoje só a Constelação ('ceu'); Caderno e Arquipélago entram na Etapa 2 (materiais/plano-visual-v6-escolha.md).
+import { lerVisual } from '../db/preferencias.js';
+import { ICONES_CEU } from './icones-ceu.js';
+
+export const VISUAIS = {
+  ceu: { nome: 'Constelação', corBarra: '#0b1240', icones: ICONES_CEU }
+};
+
+const PALAVRAS = {
+  ceu: {
+    niveis: ['Faísca', 'Cometa', 'Estrela', 'Constelação', 'Galáxia'],
+    voltar: 'Voltar ao céu'
+  }
+};
+
+export const visualAtual = () => lerVisual(Object.keys(VISUAIS));
+
+// Palavra do visual atual (ou do visual pedido). Ex.: palavra('voltar').
+export function palavra(chave, visual = visualAtual()) {
+  return (PALAVRAS[visual] || PALAVRAS.ceu)[chave];
+}
+
+// Nome do nível no visual: os 10 níveis viram 5 nomes, 2 níveis cada (guia V6.1).
+export function nomeDoNivel(nivel, visual = visualAtual()) {
+  const nomes = palavra('niveis', visual);
+  const i = Math.min(nomes.length - 1, Math.max(0, Math.ceil(nivel / 2) - 1));
+  return nomes[i];
+}
+
+export function aplicarVisual(visual = visualAtual()) {
+  const dados = VISUAIS[visual] || VISUAIS.ceu;
+  document.documentElement.dataset.visual = visual;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', dados.corBarra);
+  document.querySelectorAll('.barra-inferior a[data-aba]').forEach((a) => {
+    const nome = { home: 'inicio', mapa: 'mapa', perfil: 'perfil' }[a.dataset.aba];
+    const velho = a.querySelector('svg');
+    if (!nome || !velho || !dados.icones[nome]) return;
+    velho.outerHTML = dados.icones[nome];
+  });
+}

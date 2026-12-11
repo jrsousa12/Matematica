@@ -53,7 +53,7 @@ function verificarSw(pasta = APP, nome = 'app') {
   const bloco = sw.match(/const ARQUIVOS = \[([\s\S]*?)\];/);
   if (!bloco) return falha('sw.js: lista ARQUIVOS não encontrada');
   const listados = [...bloco[1].matchAll(/'([^']+)'/g)].map((m) => m[1]).filter((a) => a !== './');
-  const reais = ['index.html', 'manifest.webmanifest', 'icons', 'documentos', 'vendor', 'css', 'js']
+  const reais = ['index.html', 'manifest.webmanifest', 'icons', 'documentos', 'vendor', 'fontes', 'css', 'js']
     .flatMap((n) => {
       const c = join(pasta, n);
       if (!existsSync(c)) return [];

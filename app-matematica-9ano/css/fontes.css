@@ -1,0 +1,17 @@
+/* Letras do visual V6, dentro do app (funcionam sem internet). Licença livre SIL OFL 1.1: fontes/OFL-*.txt.
+   Só o subconjunto latino (português, acentos, × ÷ −). O navegador só baixa a letra quando um visual a usa. */
+@font-face {
+  font-family: "Lexend";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fontes/lexend.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Lilita One";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fontes/lilita-one.woff2") format("woff2");
+}
