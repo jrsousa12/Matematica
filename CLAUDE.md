@@ -67,12 +67,17 @@ Rodar sempre na raiz do repositório, salvo indicação. Cada motor explica o us
 - Todo arquivo novo do app ou do painel entra na lista `ARQUIVOS` do respectivo `sw.js` (o `verificar.mjs` confere).
 - Lint e build: não há (arquivos estáticos). Próximas tarefas: ver `HANDOFF.md`.
 
-## Identidade visual do app do aluno (pedido do professor, 09/12/2026)
+## Identidade visual do app do aluno (V6, a partir de 11/12/2026)
 
-- Estilo do app Conta Comigo (repositório `jrsousa12/projeto-sophie`, `app-conta-comigo/css/tema.css`), **em azul**: botões com degradê e sombra de "degrau", cantos de 20 px, fundo quadriculado leve, títulos em letra arredondada, letra e botões grandes.
-- Cores e medidas só em `app-matematica-9ano/css/tokens.css` e nos tokens de cada visual (`css/tokens-ceu.css`, depois `tokens-caderno.css` e `tokens-ilhas.css`), claro e escuro; não espalhar cor fixa nas telas.
-- **Sem emojis**: ícones e o mascote são desenhados em SVG. Mascote: bicho ou personagem, nome e telas ainda a definir com o professor.
-- Andamento (partes V1 a V4): ver `HANDOFF.md`. Mudou o visual: subir `content_version` e `VERSAO` do `sw.js` e mostrar fotos (claro e escuro) ao professor.
+- **Três visuais, o aluno escolhe** (plano `materiais/plano-visual-v6-escolha.md`; plano geral `materiais/plano-visual-v6.md`): **Constelação** (`ceu`, "o céu é a jornada, a folha é o estudo"), **Caderno de campo** (`caderno`) e **Arquipélago** (`ilhas`). Pranchas das 13 telas nas 3 direções e o guia: https://claude.ai/artifact/Et4JzcjCzr2EVAAEMYu6xp.
+- **Ordem combinada:** Etapa 1 só a Constelação (V6.1 guia aprovado, V6.2 fundação feita, depois V6.2b Configurações e V6.3 a V6.5); **Etapa 2 na quarta-feira 16/12/2026, depois das 19h** (quando os limites do professor renovam; lembrete agendado às 19h15): Caderno, tela "Escolha o seu visual" com prévia de 4 telas, Arquipélago. Antes da Etapa 2, só a Constelação.
+- **Decisões do professor:** referência Brawl Store (Supercell) para a Loja; mascote depois; som ligado por padrão (simulado em silêncio, sem moedas e sem dica); moedas com 3 usos numa Loja, 4º botão da barra; Configurações pela engrenagem do Perfil; essencial antes da turma.
+- **Como funciona:** marca `<html data-visual="ceu">`; cores de cada visual em `css/tokens-<visual>.css` (mesmos nomes de token); regras em `css/visual-<visual>.css`, todas presas à marca e só com `var()`; ícones coloridos em `js/ui/icones-<visual>.js` (cores `--ic-*`); nomes, palavras e níveis em `js/ui/visual.js` (`palavra`, `nomeDoNivel`: 10 níveis em 5 nomes); escolha guardada em `mat9_visual` (`js/db/preferencias.js`). Valores da Constelação: `materiais/guia-visual-constelacao.md`. Detalhes: `REFERENCIA.md`, "Visual V6.2".
+- **Céu e folha:** telas com a barra de baixo ficam no céu (texto claro); telas de estudo e todo cartão ficam na folha (tinta escura). Peças com "degrau" (contorno 3 px, sombra sólida 5 px), um botão amarelo por tela, certo em verde e errado em coral, sempre com ícone.
+- **Letras dentro do app:** Lexend (texto) e Lilita One (títulos e botões; só peso 400, usar `--peso-titulo`), em `fontes/` com a licença OFL; nunca carregar letra da internet.
+- Cores e medidas só em `css/tokens.css` e nos `css/tokens-<visual>.css` (claro e escuro); não espalhar cor fixa nas telas. Conferir contraste mínimo de 4,5 no texto.
+- **Sem emojis**: ícones desenhados em SVG. Mascote adiado pelo professor.
+- Mudou o visual: subir `content_version` e `VERSAO` do `sw.js`, rodar todos os e2e e mostrar fotos (claro e escuro) ao professor.
 
 ## Regras de código (resumo da seção 5)
 
