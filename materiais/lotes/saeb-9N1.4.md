@@ -1,16 +1,12 @@
 # Lote saeb-9N1.4: revisão (9N1.4, 2026-12-11)
 
-arquivo habilidades_saeb_9ano_completo.zip (origem não informada no arquivo; confirmar antes de aprovar). **19 aceitas e 1 recusadas** de 20. Nada disto está no app: só entra depois que você aprovar.
+arquivo habilidades_saeb_9ano_completo.zip (origem não informada no arquivo; confirmar antes de aprovar). **20 aceitas e 0 recusadas** de 20. Nada disto está no app: só entra depois que você aprovar.
 Responda, por exemplo: "aprovado" ou "aprovado menos 9N1.11_q055 e q060".
 
-- Tipos: multipla_escolha 12, numerica 4, verdadeiro_falso 3
-- Dificuldades: facil 6, media 8, dificil 5
-- Letra certa (múltipla escolha): A 3, B 3, C 3, D 3
+- Tipos: multipla_escolha 12, numerica 5, verdadeiro_falso 3
+- Dificuldades: facil 6, media 9, dificil 5
+- Letra certa (múltipla escolha): A 4, B 2, C 3, D 3
 
-
-## Recusadas pelos conferidores (não estão no rascunho)
-
-- #13 (numerica): erro previsto 2: tem o mesmo valor da resposta certa
 
 ## Questões aceitas
 
@@ -18,9 +14,9 @@ Responda, por exemplo: "aprovado" ou "aprovado menos 9N1.11_q055 e q060".
 
 Qual dos números abaixo é maior que 0,6?
 
-- A: 0,58  
+- A (certa): 0,65
+- B: 0,58  
   _erro:_ Comparando os décimos, 5 décimos é menor que 6 décimos (0,58 < 0,60).
-- B (certa): 0,65
 - C: 0,09  
   _erro:_ 0,09 tem 0 décimos, sendo menor que 0,60.
 - D: 0,599  
@@ -182,7 +178,18 @@ Qual é o maior número inteiro menor que (17/4)?
 _Acerto:_ Correto! Como (17/4) = 4,25, os inteiros menores que ele são 4, 3, 2..., sendo o maior deles o 4.
 _Erro:_ Divida 17 por 4 para obter 4,25. O maior inteiro à esquerda de 4,25 na reta numérica é 4.
 
-### 9N1.4_q063 · verdadeiro ou falso · media
+### 9N1.4_q063 · numérica · media
+
+Entre os números −0,8 ; (-3/4) ; −0,85 e (-4/5), qual é o MAIOR (mais próximo de zero)? Escreva a resposta na forma decimal.
+
+- Resposta: -0,75 (decimal)
+- Erro previsto -0,85: Escolheu o número de maior módulo, mas nos negativos −0,85 é o menor.
+- Erro previsto -0,8: Não converteu −3/4 e comparou só −0,8 e −0,85: escolheu −0,8, mas −0,75 está mais perto de zero.
+
+_Acerto:_ Correto! Convertendo tudo: (-3/4) = −0,75, −0,80, (-4/5) = −0,80 e −0,85. O maior é −0,75.
+_Erro:_ Transforme as frações em decimais: (-3/4) = −0,75 e (-4/5) = −0,80. O maior deles é −0,75.
+
+### 9N1.4_q064 · verdadeiro ou falso · media
 
 Na reta numérica, a fração (5/6) está localizada mais próxima de 1 do que a fração (3/4).
 
@@ -191,7 +198,7 @@ Na reta numérica, a fração (5/6) está localizada mais próxima de 1 do que a
 _Acerto:_ Correto! Falta (1/6) para (5/6) chegar a 1, enquanto falta (1/4) para (3/4); como (1/6) < (1/4), (5/6) está mais perto de 1.
 _Erro:_ Comparando os decimais: (5/6) ≈ 0,833 e (3/4) = 0,75, portanto (5/6) está mais próximo de 1.
 
-### 9N1.4_q064 · verdadeiro ou falso · media
+### 9N1.4_q065 · verdadeiro ou falso · media
 
 O número −2,08 é maior que o número −2,3.
 
@@ -200,7 +207,7 @@ O número −2,08 é maior que o número −2,3.
 _Acerto:_ Correto! Igualando as casas decimais (−2,08 e −2,30), −2,08 está mais próximo do zero na reta numérica, sendo maior.
 _Erro:_ Como −2,3 = −2,30 fica mais à esquerda do zero que −2,08, o número −2,08 é maior.
 
-### 9N1.4_q065 · múltipla escolha · dificil
+### 9N1.4_q066 · múltipla escolha · dificil
 
 Qual número racional está localizado exatamente no ponto médio entre (1/3) e (1/2) na reta numérica?
 
@@ -215,7 +222,7 @@ Qual número racional está localizado exatamente no ponto médio entre (1/3) e 
 _Acerto:_ Correto! Somando (1/3) + (1/2) = (5/6) e dividindo por 2, obtemos (5/12).
 _Erro:_ A resposta certa é (5/12). Calcule a média aritmética: ((1/3) + (1/2)) ÷ 2 = (5/6) ÷ 2 = (5/12).
 
-### 9N1.4_q066 · múltipla escolha · dificil · contextualizada
+### 9N1.4_q067 · múltipla escolha · dificil · contextualizada
 
 Quatro mergulhadores registraram suas profundidades em relação ao nível do mar: Caio atingiu −18,4 m, Davi atingiu −18,09 m, Enzo atingiu −18,45 m e Fábio atingiu −18,5 m. Qual mergulhador desceu mais fundo (menor cota)?
 
@@ -230,7 +237,7 @@ Quatro mergulhadores registraram suas profundidades em relação ao nível do ma
 _Acerto:_ Correto! Igualando as casas decimais: −18,50 < −18,45 < −18,40 < −18,09, logo Fábio desceu mais fundo.
 _Erro:_ A resposta certa é Fábio. Quanto mais negativo o valor, maior a profundidade: −18,50 m é o menor número.
 
-### 9N1.4_q067 · múltipla escolha · dificil
+### 9N1.4_q068 · múltipla escolha · dificil
 
 Considere os números a = (-5/6), b = −0,85 e c = (-4/5). Qual relação de ordem é verdadeira?
 
@@ -245,7 +252,7 @@ Considere os números a = (-5/6), b = −0,85 e c = (-4/5). Qual relação de or
 _Acerto:_ Correto! Em decimais: b = −0,850, a ≈ −0,833 e c = −0,800, logo b < a < c.
 _Erro:_ A resposta certa é b < a < c. Compare em decimais: −0,85 < −0,833... < −0,80.
 
-### 9N1.4_q068 · numérica · dificil
+### 9N1.4_q069 · numérica · dificil
 
 Qual fração irredutível está exatamente na metade do caminho entre (-3/5) e (1/5)?
 
@@ -256,7 +263,7 @@ Qual fração irredutível está exatamente na metade do caminho entre (-3/5) e 
 _Acerto:_ Correto! O ponto médio é ((-3/5) + (1/5)) ÷ 2 = (-2/5) ÷ 2 = (-1/5).
 _Erro:_ Some os extremos e divida por 2: ((-3/5) + (1/5)) ÷ 2 = (-1/5).
 
-### 9N1.4_q069 · verdadeiro ou falso · dificil
+### 9N1.4_q070 · verdadeiro ou falso · dificil
 
 Entre as frações (2/7) e (3/7) não existe nenhum outro número racional.
 
@@ -264,3 +271,8 @@ Entre as frações (2/7) e (3/7) não existe nenhum outro número racional.
 
 _Acerto:_ Correto, é falso! O conjunto dos racionais é denso: entre duas frações sempre existem infinitos racionais, como (5/14).
 _Erro:_ É falso. Entre dois números racionais quaisquer existem infinitos outros números racionais (por exemplo, (5/14)).
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N1.4_q051 → 9N1.4_q051; 9N1.4_q052 → 9N1.4_q052; 9N1.4_q053 → 9N1.4_q053; 9N1.4_q054 → 9N1.4_q054; 9N1.4_q055 → 9N1.4_q055; 9N1.4_q056 → 9N1.4_q056; 9N1.4_q057 → 9N1.4_q057; 9N1.4_q058 → 9N1.4_q058; 9N1.4_q059 → 9N1.4_q059; 9N1.4_q060 → 9N1.4_q060; 9N1.4_q061 → 9N1.4_q061; 9N1.4_q062 → 9N1.4_q062; 9N1.4_q063 → 9N1.4_q063; 9N1.4_q064 → 9N1.4_q064; 9N1.4_q065 → 9N1.4_q065; 9N1.4_q066 → 9N1.4_q066; 9N1.4_q067 → 9N1.4_q067; 9N1.4_q068 → 9N1.4_q068; 9N1.4_q069 → 9N1.4_q069; 9N1.4_q070 → 9N1.4_q070

@@ -1762,5 +1762,543 @@
       "C": "6 ÷ 12 dá menos que 1: são 0,5 kg.",
       "D": "0,45 kg é o peso da caixa vazia."
     }
+  },
+  {
+    "id": "9N2.1_q051",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma loja tinha 340 cadernos no estoque e recebeu mais 185 unidades. Com quantos cadernos a loja ficou?",
+    "explicacao_acerto": "Correto! Somando o estoque inicial com os novos cadernos: 340 + 185 = 525.",
+    "explicacao_erro": "A resposta certa é 525. Some 340 + 185 = 525 cadernos.",
+    "conta": "340 + 185",
+    "alternativas": [
+      "425",
+      "525",
+      "4125",
+      "155"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Faltou levar 1 centena da soma das dezenas (40 + 80 = 120).",
+      "C": "O 12 das dezenas foi escrito inteiro sem levar 1 para as centenas.",
+      "D": "Foi feita a subtração 340 − 185 em vez da soma."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q052",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o resultado da potência 4<sup>3</sup>?",
+    "explicacao_acerto": "Correto! Na potência 4<sup>3</sup>, multiplicamos o 4 por ele mesmo três vezes: 4 × 4 × 4 = 64.",
+    "explicacao_erro": "A resposta certa é 64. Multiplique a base 4 três vezes: 4 × 4 = 16 e 16 × 4 = 64.",
+    "conta": "4 × 4 × 4",
+    "alternativas": [
+      "12",
+      "16",
+      "64",
+      "81"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Foi feita a multiplicação 4 × 3 em vez de multiplicar o 4 três vezes.",
+      "B": "Foi calculado 4<sup>2</sup> = 4 × 4, faltando multiplicar por 4 mais uma vez.",
+      "D": "Foi calculado 3<sup>4</sup> = 81 em vez de 4<sup>3</sup>."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q053",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um terreno quadrado tem área igual a 81 m<sup>2</sup>. Quanto mede cada lado desse terreno?",
+    "explicacao_acerto": "Correto! Como 9 × 9 = 81, a raiz quadrada de 81 é 9, logo cada lado mede 9 m.",
+    "explicacao_erro": "A resposta certa é 9 m. A área do quadrado é lado × lado, e 9 × 9 = 81.",
+    "alternativas": [
+      "9 m",
+      "20,25 m",
+      "40,5 m",
+      "18 m"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A área foi dividida por 4 (perímetro) em vez de extrair a raiz quadrada.",
+      "C": "A área foi dividida por 2 em vez de procurar o número que multiplicado por ele mesmo dá 81.",
+      "D": "Foi calculado o dobro de 9 em vez da medida de um lado."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q054",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Como se escreve o número 5.000 em notação científica?",
+    "explicacao_acerto": "Correto! Como 5.000 = 5 × 1.000 e 1.000 = 10<sup>3</sup>, escrevemos 5 × 10<sup>3</sup>.",
+    "explicacao_erro": "A resposta certa é 5 × 10<sup>3</sup>. Desloque a vírgula 3 casas para a esquerda até obter 5, multiplicando por 10<sup>3</sup>.",
+    "alternativas": [
+      "50 × 10<sup>2</sup>",
+      "0,5 × 10<sup>4</sup>",
+      "5 × 10<sup>2</sup>",
+      "5 × 10<sup>3</sup>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Na notação científica, o número antes da potência de 10 deve estar entre 1 e 10.",
+      "B": "O número 0,5 é menor que 1, não seguindo o padrão da notação científica.",
+      "C": "O valor 5 × 10<sup>2</sup> equivale a 500, faltando multiplicar por 10."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q055",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um caderno custa R$ 14,50 e um estojo custa R$ 9,80. Quanto custam os dois itens juntos? Escreva a resposta na forma decimal.",
+    "explicacao_acerto": "Correto! Somando 14,50 + 9,80, obtemos 24,30 (ou 24,3).",
+    "explicacao_erro": "Some os dois valores alinhando as vírgulas: 14,50 + 9,80 = 24,30.",
+    "conta": "1450/100 + 980/100",
+    "resposta": "24,3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "23,3",
+        "motivo": "Esqueceu de somar 1 real vindo dos centavos (50 + 80 = 130 centavos)."
+      },
+      {
+        "resposta": "4,7",
+        "motivo": "Subtraiu os preços em vez de somar."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q056",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule o valor de 2<sup>5</sup> − 10. Escreva a resposta na forma decimal.",
+    "explicacao_acerto": "Correto! Como 2<sup>5</sup> = 32, subtraindo 10 obtemos 22.",
+    "explicacao_erro": "Calcule 2<sup>5</sup> = 2 × 2 × 2 × 2 × 2 = 32 e depois faça 32 − 10 = 22.",
+    "conta": "2 × 2 × 2 × 2 × 2 - 10",
+    "resposta": "22",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "0",
+        "motivo": "Calculou 2 × 5 = 10 e subtraiu 10."
+      },
+      {
+        "resposta": "15",
+        "motivo": "Calculou 5<sup>2</sup> = 25 e subtraiu 10."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q057",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A distância média entre duas cidades é de 4,2 × 10<sup>4</sup> metros. Qual é essa distância escrita por extenso em algarismos?",
+    "explicacao_acerto": "Correto! Multiplicar 4,2 por 10<sup>4</sup> (10.000) desloca a vírgula 4 casas para a direita, resultando em 42.000 m.",
+    "explicacao_erro": "A resposta certa é 42.000 m. Como 10<sup>4</sup> = 10.000, faça 4,2 × 10.000 = 42.000.",
+    "alternativas": [
+      "4.200 m",
+      "42.000 m",
+      "420.000 m",
+      "420 m"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "A vírgula foi deslocada apenas 3 casas em vez de 4.",
+      "C": "Foram colocados 4 zeros após o 42 sem descontar a casa decimal do 2.",
+      "D": "A vírgula foi deslocada apenas 2 casas para a direita."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q058",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é o valor de (−<span class=\"frac\"><span>2</span><span>3</span></span>)<sup>3</sup>?",
+    "explicacao_acerto": "Correto! Elevando numerador e denominador ao cubo com expoente ímpar, temos −<span class=\"frac\"><span>8</span><span>27</span></span>.",
+    "explicacao_erro": "A resposta certa é −<span class=\"frac\"><span>8</span><span>27</span></span>. Multiplique (−<span class=\"frac\"><span>2</span><span>3</span></span>) × (−<span class=\"frac\"><span>2</span><span>3</span></span>) × (−<span class=\"frac\"><span>2</span><span>3</span></span>) = −<span class=\"frac\"><span>8</span><span>27</span></span>.",
+    "conta": "(-2/3) × (-2/3) × (-2/3)",
+    "alternativas": [
+      "<span class=\"frac\"><span>8</span><span>27</span></span>",
+      "−<span class=\"frac\"><span>6</span><span>9</span></span>",
+      "−<span class=\"frac\"><span>8</span><span>27</span></span>",
+      "−<span class=\"frac\"><span>8</span><span>9</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O sinal negativo foi trocado, mas base negativa com expoente ímpar continua negativa.",
+      "B": "Numerador e denominador foram multiplicados por 3 em vez de elevados ao cubo.",
+      "D": "Apenas o numerador foi elevado ao cubo, enquanto o denominador foi multiplicado por 3."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q059",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é o resultado de √49 + √16 − 5?",
+    "explicacao_acerto": "Correto! Como √49 = 7 e √16 = 4, fazemos 7 + 4 − 5 = 6.",
+    "explicacao_erro": "A resposta certa é 6. Extraia cada raiz primeiro: √49 = 7 e √16 = 4. Depois, 7 + 4 − 5 = 6.",
+    "conta": "7 + 4 - 5",
+    "alternativas": [
+      "6",
+      "11",
+      "28",
+      "16"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Os resultados das raízes foram somados com 5 em vez de subtrair 5.",
+      "C": "Os números dentro das raízes foram somados antes de tirar a raiz.",
+      "D": "O 5 final não foi subtraído da soma 7 + 4."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q060",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma célula mede aproximadamente 0,0003 mm de diâmetro. Em notação científica, essa medida é:",
+    "explicacao_acerto": "Correto! Deslocando a vírgula 4 casas para a direita até o 3, o expoente fica −4: 3 × 10<sup>−4</sup> mm.",
+    "explicacao_erro": "A resposta certa é 3 × 10<sup>−4</sup> mm. Conte quantas casas a vírgula anda para a direita até ficar após o 3: são 4 casas, logo expoente −4.",
+    "alternativas": [
+      "3 × 10<sup>4</sup> mm",
+      "3 × 10<sup>−3</sup> mm",
+      "0,3 × 10<sup>−3</sup> mm",
+      "3 × 10<sup>−4</sup> mm"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "O expoente ficou positivo, o que representaria 30.000 mm.",
+      "B": "A vírgula foi deslocada apenas 3 casas, mas há 4 casas até depois do 3.",
+      "C": "Na notação científica, o fator multiplicador deve ser maior ou igual a 1 e menor que 10."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q061",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é o valor de (0,4)<sup>2</sup> + 0,24?",
+    "explicacao_acerto": "Correto! Como 0,4 × 0,4 = 0,16, somando 0,24 obtemos 0,40 (ou 0,4).",
+    "explicacao_erro": "A resposta certa é 0,4. Multiplique 0,4 × 0,4 = 0,16 e depois some 0,16 + 0,24 = 0,40.",
+    "conta": "(4/10) × (4/10) + 24/100",
+    "alternativas": [
+      "1,84",
+      "0,4",
+      "1,04",
+      "0,32"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Foi calculado (0,4)<sup>2</sup> = 1,6 em vez de 0,16.",
+      "C": "Foi calculado 0,4 × 2 = 0,8 e somado com 0,24.",
+      "D": "Foi calculado (0,4)<sup>2</sup> = 0,08 em vez de 0,16."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q062",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um reservatório tinha 120 litros de água. Foram usados 35% dessa água para lavar o pátio. Quantos litros restaram no reservatório? Escreva a resposta na forma decimal.",
+    "explicacao_acerto": "Correto! 35% de 120 é 42 litros gastos, então restaram 120 − 42 = 78 litros.",
+    "explicacao_erro": "Calcule 35% de 120: 0,35 × 120 = 42 litros usados. Subtraia do total: 120 − 42 = 78 litros.",
+    "conta": "120 - (35/100) × 120",
+    "resposta": "78",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "42",
+        "motivo": "Calculou apenas os 35% gastos (42 litros) e esqueceu de subtrair de 120."
+      },
+      {
+        "resposta": "85",
+        "motivo": "Subtraiu 120 − 35 diretamente sem calcular 35% de 120."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q063",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Calcule o valor de (−3)<sup>2</sup> + (−2)<sup>3</sup>. Escreva a resposta na forma decimal.",
+    "explicacao_acerto": "Correto! Como (−3)<sup>2</sup> = 9 e (−2)<sup>3</sup> = −8, temos 9 + (−8) = 1.",
+    "explicacao_erro": "Base negativa com expoente par dá positivo: (−3)<sup>2</sup> = 9. Com expoente ímpar dá negativo: (−2)<sup>3</sup> = −8. Some: 9 − 8 = 1.",
+    "conta": "(-3) × (-3) + (-2) × (-2) × (-2)",
+    "resposta": "1",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "-17",
+        "motivo": "Calculou (−3)<sup>2</sup> = −9 em vez de +9."
+      },
+      {
+        "resposta": "17",
+        "motivo": "Calculou (−2)<sup>3</sup> = +8 em vez de −8."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q064",
+    "habilidade": "9N2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Todo número natural diferente de zero elevado ao expoente zero é igual a 1.",
+    "explicacao_acerto": "Correto! Por definição das propriedades das potências, qualquer número diferente de zero elevado a 0 resulta em 1.",
+    "explicacao_erro": "Por propriedade da potenciação, todo número diferente de zero elevado ao expoente zero vale 1.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q065",
+    "habilidade": "9N2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A raiz quadrada de 144 é igual a 12, pois 12 × 12 = 144.",
+    "explicacao_acerto": "Correto! Como 12<sup>2</sup> = 144, temos √144 = 12.",
+    "explicacao_erro": "Multiplicando 12 por 12 obtemos 144, o que confirma que √144 = 12.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q066",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Em um experimento, uma amostra tem 2 × 10<sup>5</sup> bactérias e outra tem 3 × 10<sup>4</sup> bactérias. Qual é o total de bactérias nas duas amostras juntas?",
+    "explicacao_acerto": "Correto! 2 × 10<sup>5</sup> = 200.000 e 3 × 10<sup>4</sup> = 30.000, somando 230.000 = 2,3 × 10<sup>5</sup>.",
+    "explicacao_erro": "A resposta certa é 2,3 × 10<sup>5</sup>. Transforme para o mesmo expoente: 2 × 10<sup>5</sup> + 0,3 × 10<sup>5</sup> = 2,3 × 10<sup>5</sup>.",
+    "alternativas": [
+      "2,3 × 10<sup>5</sup>",
+      "5 × 10<sup>9</sup>",
+      "5 × 10<sup>5</sup>",
+      "2,3 × 10<sup>4</sup>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Os coeficientes e os expoentes foram somados diretamente, o que não se faz na adição.",
+      "C": "Os números foram somados como se tivessem a mesma potência de 10.",
+      "D": "O resultado 230.000 foi escrito com expoente 4 em vez de 5."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q067",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é o valor de √(<span class=\"frac\"><span>9</span><span>25</span></span>) + (<span class=\"frac\"><span>1</span><span>5</span></span>)<sup>2</sup>?",
+    "explicacao_acerto": "Correto! Temos √(<span class=\"frac\"><span>9</span><span>25</span></span>) = <span class=\"frac\"><span>3</span><span>5</span></span> = <span class=\"frac\"><span>15</span><span>25</span></span>, e (<span class=\"frac\"><span>1</span><span>5</span></span>)<sup>2</sup> = <span class=\"frac\"><span>1</span><span>25</span></span>, somando <span class=\"frac\"><span>16</span><span>25</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>16</span><span>25</span></span>. Calcule √(<span class=\"frac\"><span>9</span><span>25</span></span>) = <span class=\"frac\"><span>3</span><span>5</span></span> e (<span class=\"frac\"><span>1</span><span>5</span></span>)<sup>2</sup> = <span class=\"frac\"><span>1</span><span>25</span></span>. Depois, <span class=\"frac\"><span>15</span><span>25</span></span> + <span class=\"frac\"><span>1</span><span>25</span></span> = <span class=\"frac\"><span>16</span><span>25</span></span>.",
+    "conta": "3/5 + (1/5) × (1/5)",
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>5</span></span>",
+      "<span class=\"frac\"><span>10</span><span>25</span></span>",
+      "<span class=\"frac\"><span>16</span><span>5</span></span>",
+      "<span class=\"frac\"><span>16</span><span>25</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "A potência (<span class=\"frac\"><span>1</span><span>5</span></span>)<sup>2</sup> foi calculada como <span class=\"frac\"><span>1</span><span>5</span></span> sem elevar o denominador.",
+      "B": "A raiz quadrada foi ignorada, somando 9/25 + 1/25.",
+      "C": "O denominador 25 da soma final foi trocado por 5."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q068",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é o resultado do produto (3 × 10<sup>4</sup>) × (4 × 10<sup>−2</sup>) em notação científica?",
+    "explicacao_acerto": "Correto! Multiplicando 3 × 4 = 12 e somando os expoentes 4 + (−2) = 2, temos 12 × 10<sup>2</sup> = 1,2 × 10<sup>3</sup>.",
+    "explicacao_erro": "A resposta certa é 1,2 × 10<sup>3</sup>. Multiplique 3 × 4 = 12 e conserve a base 10 somando os expoentes: 10<sup>4−2</sup> = 10<sup>2</sup>. Ajuste 12 × 10<sup>2</sup> para 1,2 × 10<sup>3</sup>.",
+    "alternativas": [
+      "12 × 10<sup>2</sup>",
+      "1,2 × 10<sup>2</sup>",
+      "1,2 × 10<sup>3</sup>",
+      "7 × 10<sup>2</sup>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O valor está certo (1.200), mas 12 não está entre 1 e 10 como exige a notação científica.",
+      "B": "Ao ajustar 12 para 1,2, faltou aumentar 1 unidade no expoente da base 10.",
+      "D": "Os coeficientes 3 e 4 foram somados em vez de multiplicados."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q069",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Calcule o valor de 5<sup>−2</sup> × 100. Escreva a resposta na forma decimal.",
+    "explicacao_acerto": "Correto! Como 5<sup>−2</sup> = 1/25, multiplicando por 100 temos 100 ÷ 25 = 4.",
+    "explicacao_erro": "Expoente negativo inverte a base: 5<sup>−2</sup> = 1/(5<sup>2</sup>) = 1/25. Depois, (1/25) × 100 = 100 ÷ 25 = 4.",
+    "conta": "(1/25) × 100",
+    "resposta": "4",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "-2500",
+        "motivo": "Calculou −25 × 100 confundindo expoente negativo com sinal negativo no resultado."
+      },
+      {
+        "resposta": "2500",
+        "motivo": "Ignorou o sinal negativo do expoente e calculou 25 × 100."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
+  },
+  {
+    "id": "9N2.1_q070",
+    "habilidade": "9N2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "O valor de −3<sup>2</sup> é igual a 9.",
+    "explicacao_acerto": "Correto, é falso! Sem parênteses, o expoente 2 afeta apenas o 3, então −3<sup>2</sup> = −(3 × 3) = −9.",
+    "explicacao_erro": "É falso. Como não há parênteses envolvendo o sinal de menos, calcula-se primeiro 3<sup>2</sup> = 9 e mantém-se o sinal negativo, resultando em −9.",
+    "correta": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "publica",
+      "referencia": "habilidades_saeb_9ano_completo.zip (origem a confirmar)"
+    }
   }
 ]

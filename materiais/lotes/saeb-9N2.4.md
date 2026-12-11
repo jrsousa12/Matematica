@@ -271,3 +271,8 @@ A equação 2(x + 3) = 2x + 5 possui infinitas soluções reais.
 
 _Acerto:_ Correto, é falso! Desenvolvendo, temos 2x + 6 = 2x + 5 → 6 = 5, uma igualdade impossível (nenhuma solução).
 _Erro:_ É falso. Ao simplificar 2x + 6 = 2x + 5, chegamos a 6 = 5, o que mostra que a equação é impossível (não tem solução).
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N2.4_q051 → 9N2.4_q051; 9N2.4_q052 → 9N2.4_q052; 9N2.4_q053 → 9N2.4_q053; 9N2.4_q054 → 9N2.4_q054; 9N2.4_q055 → 9N2.4_q055; 9N2.4_q056 → 9N2.4_q056; 9N2.4_q057 → 9N2.4_q057; 9N2.4_q058 → 9N2.4_q058; 9N2.4_q059 → 9N2.4_q059; 9N2.4_q060 → 9N2.4_q060; 9N2.4_q061 → 9N2.4_q061; 9N2.4_q062 → 9N2.4_q062; 9N2.4_q063 → 9N2.4_q063; 9N2.4_q064 → 9N2.4_q064; 9N2.4_q065 → 9N2.4_q065; 9N2.4_q066 → 9N2.4_q066; 9N2.4_q067 → 9N2.4_q067; 9N2.4_q068 → 9N2.4_q068; 9N2.4_q069 → 9N2.4_q069; 9N2.4_q070 → 9N2.4_q070

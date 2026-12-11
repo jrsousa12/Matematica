@@ -271,3 +271,8 @@ A decomposição 5 × 1 + 14 × 0,1 resulta no número 5,14.
 
 _Acerto:_ Correto, é falso! Como 14 × 0,1 = 1,4, a soma 5 + 1,4 resulta em 6,4, e não em 5,14.
 _Erro:_ É falso. 14 décimos equivalem a 1 inteiro e 4 décimos (1,4), então 5 + 1,4 = 6,4.
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N1.2_q051 → 9N1.2_q051; 9N1.2_q052 → 9N1.2_q052; 9N1.2_q053 → 9N1.2_q053; 9N1.2_q054 → 9N1.2_q054; 9N1.2_q055 → 9N1.2_q055; 9N1.2_q056 → 9N1.2_q056; 9N1.2_q057 → 9N1.2_q057; 9N1.2_q058 → 9N1.2_q058; 9N1.2_q059 → 9N1.2_q059; 9N1.2_q060 → 9N1.2_q060; 9N1.2_q061 → 9N1.2_q061; 9N1.2_q062 → 9N1.2_q062; 9N1.2_q063 → 9N1.2_q063; 9N1.2_q064 → 9N1.2_q064; 9N1.2_q065 → 9N1.2_q065; 9N1.2_q066 → 9N1.2_q066; 9N1.2_q067 → 9N1.2_q067; 9N1.2_q068 → 9N1.2_q068; 9N1.2_q069 → 9N1.2_q069; 9N1.2_q070 → 9N1.2_q070

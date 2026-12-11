@@ -24,7 +24,7 @@ function resolver(q) {
     try { return { origem: 'manual', r: { expr: q.conta, valor: avaliar(q.conta) } }; }
     catch (e) { return { erro: `"conta" da questão inválida (${e.message})` }; }
   }
-  const r = resolverDireto(q.enunciado);
+  const r = SOLUCOES[q.id] ? null : resolverDireto(q.enunciado);   // solução escrita à mão vale antes do automático
   if (r) return { origem: 'auto', r };
   if (!SOLUCOES[q.id]) return null;
   const sol = typeof SOLUCOES[q.id] === 'string' ? { expr: SOLUCOES[q.id] } : SOLUCOES[q.id];
@@ -42,24 +42,29 @@ function conferirMultipla(q, { cont, falha, detalhe }) {
   const nums = valores.filter(Boolean).map(String);
   if (nums.length === 4 && new Set(nums).size < 4) cont.repetidas.push(q.id);
 
-  const res = resolver(q);
-  if (res?.erro) return falha(q, res.erro);
-  if (!res && LIDAS[q.id]) {
+  if (LIDAS[q.id] && !q.conta) {   // leitura à mão (resposta em palavra, raiz): vale antes do automático
     cont.lida++;
     if (LIDAS[q.id] !== q.correta) falha(q, `[leitura] resolvi pelo enunciado e achei a letra ${LIDAS[q.id]}, mas o gabarito diz ${q.correta}`);
     return;
   }
+  const res = resolver(q);
+  if (res?.erro) return falha(q, res.erro);
   if (!res) return void cont.pendente.push(q.id);
+  // Porcentagem: a conta pode dar o número da porcentagem (75 para "75%") ou a fração (3/4).
+  const porcento = textos.map((t) => (/%\s*$/.test(t) ? valorAlternativa(t.replace(/%\s*$/, '')) : null));
   const { origem, r } = res;
   cont[origem]++;
   let vals = valores;
   if (r.texto !== undefined) vals = textos.map(ultimoNumero);          // resposta em frase: vale o ultimo numero
   if (r.avaliarAlt) vals = textos.map((t) => { try { return avaliar(t); } catch { return null; } }); // a propria alternativa e uma conta
-  const achadas = vals.map((v, i) => (v && v.igual(r.valor) && (!r.texto || textos[i].includes(r.texto)) ? i : -1)).filter((i) => i >= 0);
+  const bate = (v, i) => (v && v.igual(r.valor)) || (porcento[i] && porcento[i].igual(r.valor));
+  const achadas = vals.map((v, i) => (bate(v, i) && (!r.texto || textos[i].includes(r.texto)) ? i : -1)).filter((i) => i >= 0);
+  // "Forma irredutível": as alternativas equivalentes ainda simplificáveis são distratores legítimos; só a certa pode ser irredutível.
+  const pedeIrredutivel = r.irredutivel || /irredut/i.test(q.enunciado);
   if (!achadas.length) falha(q, `[${origem}] ${r.expr} = ${r.valor} nao esta nas alternativas`);
   else if (!achadas.includes(certa)) falha(q, `[${origem}] ${r.expr} = ${r.valor} esta na letra ${'ABCD'[achadas[0]]}, mas o gabarito diz ${q.correta}`);
-  else if (r.irredutivel && !irredutivel(textos[certa])) falha(q, `a resposta certa "${textos[certa]}" nao esta simplificada`);
-  else if (achadas.length > 1 && !r.irredutivel) falha(q, `[${origem}] ${r.expr} = ${r.valor} vale para as letras ${achadas.map((i) => 'ABCD'[i]).join(' e ')} (duas respostas certas)`);
+  else if (pedeIrredutivel && !irredutivel(textos[certa])) falha(q, `a resposta certa "${textos[certa]}" nao esta simplificada`);
+  else if (achadas.length > 1 && !(pedeIrredutivel && achadas.filter((i) => irredutivel(textos[i])).length === 1)) falha(q, `[${origem}] ${r.expr} = ${r.valor} vale para as letras ${achadas.map((i) => 'ABCD'[i]).join(' e ')} (duas respostas certas)`);
   else if (!consistente(textos[certa])) falha(q, `a alternativa certa "${textos[certa]}" tem conta e resultado diferentes`);
   else if (detalhe) console.log(`ok    ${q.id} [${origem}] ${r.expr} = ${r.valor}`);
 }

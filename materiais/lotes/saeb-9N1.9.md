@@ -1,18 +1,12 @@
 # Lote saeb-9N1.9: revisão (9N1.9, 2026-12-11)
 
-arquivo habilidades_saeb_9ano_completo.zip (origem não informada no arquivo; confirmar antes de aprovar). **17 aceitas e 3 recusadas** de 20. Nada disto está no app: só entra depois que você aprovar.
+arquivo habilidades_saeb_9ano_completo.zip (origem não informada no arquivo; confirmar antes de aprovar). **20 aceitas e 0 recusadas** de 20. Nada disto está no app: só entra depois que você aprovar.
 Responda, por exemplo: "aprovado" ou "aprovado menos 9N1.11_q055 e q060".
 
-- Tipos: multipla_escolha 12, numerica 2, verdadeiro_falso 3
-- Dificuldades: facil 5, media 8, dificil 4
+- Tipos: multipla_escolha 12, numerica 5, verdadeiro_falso 3
+- Dificuldades: facil 6, media 9, dificil 5
 - Letra certa (múltipla escolha): A 3, B 3, C 3, D 3
 
-
-## Recusadas pelos conferidores (não estão no rascunho)
-
-- #6 (numerica): erro previsto 1: tem o mesmo valor da resposta certa
-- #12 (numerica): erro previsto 1: tem o mesmo valor da resposta certa; erro previsto 2: tem o mesmo valor da resposta certa
-- #19 (numerica): erro previsto 1: tem o mesmo valor da resposta certa
 
 ## Questões aceitas
 
@@ -87,7 +81,18 @@ Converta a fração (3/5) para a forma decimal.
 _Acerto:_ Correto! Multiplicando (3/5) por 2 em cima e embaixo temos (6/10) = 0,6.
 _Erro:_ Divida 3 por 5 (ou escreva (6/10)) para obter 0,6.
 
-### 9N1.9_q056 · múltipla escolha · media
+### 9N1.9_q056 · numérica · facil · contextualizada
+
+Em uma loja, um produto teve desconto de 20%. Escreva essa porcentagem na forma de fração irredutível.
+
+- Resposta: 1/5 (fracao_irredutivel)
+- Erro previsto 1/100: Leu 20% como 1/100, usando só o 1 do 20.
+- Erro previsto 1/20: Colocou 20 no denominador em vez de simplificar 20/100.
+
+_Acerto:_ Correto! 20% = (20/100), que simplificado por 20 dá (1/5).
+_Erro:_ Escreva 20% como (20/100) e divida numerador e denominador por 20 para obter (1/5).
+
+### 9N1.9_q057 · múltipla escolha · media
 
 Qual porcentagem é equivalente à fração (3/8)?
 
@@ -102,7 +107,7 @@ Qual porcentagem é equivalente à fração (3/8)?
 _Acerto:_ Correto! Dividindo 3 por 8 temos 0,375, e multiplicando por 100 obtemos 37,5%.
 _Erro:_ A resposta certa é 37,5%. Calcule 3 ÷ 8 = 0,375 e multiplique por 100%.
 
-### 9N1.9_q057 · múltipla escolha · media · contextualizada
+### 9N1.9_q058 · múltipla escolha · media · contextualizada
 
 Em uma bateria de celular carregada até 0,45 de sua capacidade total, qual porcentagem da bateria está carregada?
 
@@ -117,7 +122,7 @@ Em uma bateria de celular carregada até 0,45 de sua capacidade total, qual porc
 _Acerto:_ Correto! 0,45 equivale a (45/100), que corresponde a 45%.
 _Erro:_ A resposta certa é 45%. Multiplique o decimal 0,45 por 100 para encontrar a porcentagem: 45%.
 
-### 9N1.9_q058 · múltipla escolha · media
+### 9N1.9_q059 · múltipla escolha · media
 
 Qual fração irredutível corresponde ao número decimal 1,25?
 
@@ -132,7 +137,7 @@ Qual fração irredutível corresponde ao número decimal 1,25?
 _Acerto:_ Correto! 1,25 = (125/100); dividindo cima e baixo por 25, obtemos (5/4).
 _Erro:_ A resposta certa é (5/4). Escreva 1,25 como (125/100) e simplifique por 25.
 
-### 9N1.9_q059 · múltipla escolha · media
+### 9N1.9_q060 · múltipla escolha · media
 
 Qual número decimal é equivalente à fração (7/20)?
 
@@ -147,7 +152,7 @@ Qual número decimal é equivalente à fração (7/20)?
 _Acerto:_ Correto! Multiplicando (7/20) por 5 em cima e embaixo temos (35/100) = 0,35.
 _Erro:_ A resposta certa é 0,35. Transforme o denominador em 100 multiplicando por 5: (35/100) = 0,35.
 
-### 9N1.9_q060 · múltipla escolha · media · contextualizada
+### 9N1.9_q061 · múltipla escolha · media · contextualizada
 
 Uma pesquisa mostrou que 0,6 dos moradores de um bairro usam transporte público. Qual fração irredutível representa essa parcela dos moradores?
 
@@ -162,7 +167,18 @@ Uma pesquisa mostrou que 0,6 dos moradores de um bairro usam transporte público
 _Acerto:_ Correto! 0,6 = (6/10), que simplificado por 2 resulta em (3/5).
 _Erro:_ A resposta certa é (3/5). Escreva 0,6 como (6/10) e divida numerador e denominador por 2.
 
-### 9N1.9_q061 · numérica · media
+### 9N1.9_q062 · numérica · media
+
+Converta o número decimal 0,36 para fração irredutível.
+
+- Resposta: 9/25 (fracao_irredutivel)
+- Erro previsto 36/10: Usou o denominador 10 em vez de 100: leu 0,36 como décimos.
+- Erro previsto 36/50: Dividiu o denominador por 2 e não o numerador (36/50).
+
+_Acerto:_ Correto! 0,36 = (36/100), e dividindo numerador e denominador por 4 temos (9/25).
+_Erro:_ Escreva 0,36 como (36/100) e divida cima e baixo por 4: (9/25).
+
+### 9N1.9_q063 · numérica · media
 
 Qual é a representação decimal da fração (9/4)?
 
@@ -173,7 +189,7 @@ Qual é a representação decimal da fração (9/4)?
 _Acerto:_ Correto! Dividindo 9 por 4 (ou escrevendo (225/100)), obtemos 2,25.
 _Erro:_ Divida 9 por 4: 9 ÷ 4 = 2,25.
 
-### 9N1.9_q062 · verdadeiro ou falso · media
+### 9N1.9_q064 · verdadeiro ou falso · media
 
 A fração (1/3) tem como representação decimal a dízima periódica 0,333...
 
@@ -182,7 +198,7 @@ A fração (1/3) tem como representação decimal a dízima periódica 0,333...
 _Acerto:_ Correto! Ao dividir 1 por 3, o quociente repete o algarismo 3 infinitamente: 0,333...
 _Erro:_ Dividindo 1 por 3, obtemos o resto 1 repetidamente, gerando a dízima periódica 0,333...
 
-### 9N1.9_q063 · verdadeiro ou falso · media
+### 9N1.9_q065 · verdadeiro ou falso · media
 
 A porcentagem 8% é equivalente ao número decimal 0,08.
 
@@ -191,7 +207,7 @@ A porcentagem 8% é equivalente ao número decimal 0,08.
 _Acerto:_ Correto! 8% significa 8/100, que dividido resulta exatamente em 0,08.
 _Erro:_ Como 8% = 8/100, deslocamos a vírgula duas casas para a esquerda e obtemos 0,08.
 
-### 9N1.9_q064 · múltipla escolha · dificil
+### 9N1.9_q066 · múltipla escolha · dificil
 
 Qual fração irredutível gera a dízima periódica simples 0,444...?
 
@@ -206,7 +222,7 @@ Qual fração irredutível gera a dízima periódica simples 0,444...?
 _Acerto:_ Correto! Uma dízima periódica simples de período 4 tem fração geratriz (4/9).
 _Erro:_ A resposta certa é (4/9). Para dízimas periódicas simples de um algarismo repetido, o denominador da geratriz é 9.
 
-### 9N1.9_q065 · múltipla escolha · dificil · contextualizada
+### 9N1.9_q067 · múltipla escolha · dificil · contextualizada
 
 Em uma loja, um desconto de 12,5% foi anunciado em um cartaz. Qual fração irredutível representa esse desconto?
 
@@ -221,7 +237,7 @@ Em uma loja, um desconto de 12,5% foi anunciado em um cartaz. Qual fração irre
 _Acerto:_ Correto! 12,5% = (125/1000), e dividindo numerador e denominador por 125 obtemos (1/8).
 _Erro:_ A resposta certa é (1/8). Escreva 12,5% como (125/1000) e simplifique por 125.
 
-### 9N1.9_q066 · múltipla escolha · dificil
+### 9N1.9_q068 · múltipla escolha · dificil
 
 Qual sequência apresenta três representações equivalentes do mesmo número racional?
 
@@ -236,7 +252,18 @@ Qual sequência apresenta três representações equivalentes do mesmo número r
 _Acerto:_ Correto! Dividindo 7 por 8 temos 0,875, que corresponde exatamente a 87,5%.
 _Erro:_ A resposta certa é (7/8) ; 0,875 ; 87,5%. Todas representam o mesmo valor racional.
 
-### 9N1.9_q067 · verdadeiro ou falso · dificil
+### 9N1.9_q069 · numérica · dificil
+
+Determine a fração geratriz irredutível da dízima periódica 0,151515...
+
+- Resposta: 5/33 (fracao_irredutivel)
+- Erro previsto 5/99: Dividiu só o numerador por 3 e não o denominador.
+- Erro previsto 15/100: Tratou a dízima como decimal exato 0,15.
+
+_Acerto:_ Correto! A geratriz é (15/99), e simplificando por 3 obtemos (5/33).
+_Erro:_ Como o período 15 tem dois algarismos, a geratriz é (15/99). Simplificando por 3: (5/33).
+
+### 9N1.9_q070 · verdadeiro ou falso · dificil
 
 A fração (7/15) possui representação decimal exata (finita).
 
@@ -244,3 +271,8 @@ A fração (7/15) possui representação decimal exata (finita).
 
 _Acerto:_ Correto, é falso! Como o denominador 15 tem o fator primo 3 (além de 5), a divisão 7 ÷ 15 gera uma dízima periódica (0,4666...).
 _Erro:_ É falso. Frações irredutíveis só têm decimal exato quando o denominador possui apenas fatores primos 2 e/ou 5; como 15 = 3 × 5, gera dízima.
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N1.9_q051 → 9N1.9_q051; 9N1.9_q052 → 9N1.9_q052; 9N1.9_q053 → 9N1.9_q053; 9N1.9_q054 → 9N1.9_q054; 9N1.9_q055 → 9N1.9_q055; 9N1.9_q056 → 9N1.9_q056; 9N1.9_q057 → 9N1.9_q057; 9N1.9_q058 → 9N1.9_q058; 9N1.9_q059 → 9N1.9_q059; 9N1.9_q060 → 9N1.9_q060; 9N1.9_q061 → 9N1.9_q061; 9N1.9_q062 → 9N1.9_q062; 9N1.9_q063 → 9N1.9_q063; 9N1.9_q064 → 9N1.9_q064; 9N1.9_q065 → 9N1.9_q065; 9N1.9_q066 → 9N1.9_q066; 9N1.9_q067 → 9N1.9_q067; 9N1.9_q068 → 9N1.9_q068; 9N1.9_q069 → 9N1.9_q069; 9N1.9_q070 → 9N1.9_q070

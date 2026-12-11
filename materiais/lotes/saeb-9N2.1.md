@@ -271,3 +271,8 @@ O valor de −3^2 é igual a 9.
 
 _Acerto:_ Correto, é falso! Sem parênteses, o expoente 2 afeta apenas o 3, então −3^2 = −(3 × 3) = −9.
 _Erro:_ É falso. Como não há parênteses envolvendo o sinal de menos, calcula-se primeiro 3^2 = 9 e mantém-se o sinal negativo, resultando em −9.
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N2.1_q051 → 9N2.1_q051; 9N2.1_q052 → 9N2.1_q052; 9N2.1_q053 → 9N2.1_q053; 9N2.1_q054 → 9N2.1_q054; 9N2.1_q055 → 9N2.1_q055; 9N2.1_q056 → 9N2.1_q056; 9N2.1_q057 → 9N2.1_q057; 9N2.1_q058 → 9N2.1_q058; 9N2.1_q059 → 9N2.1_q059; 9N2.1_q060 → 9N2.1_q060; 9N2.1_q061 → 9N2.1_q061; 9N2.1_q062 → 9N2.1_q062; 9N2.1_q063 → 9N2.1_q063; 9N2.1_q064 → 9N2.1_q064; 9N2.1_q065 → 9N2.1_q065; 9N2.1_q066 → 9N2.1_q066; 9N2.1_q067 → 9N2.1_q067; 9N2.1_q068 → 9N2.1_q068; 9N2.1_q069 → 9N2.1_q069; 9N2.1_q070 → 9N2.1_q070

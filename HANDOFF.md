@@ -57,7 +57,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 3. **Rodar `analisar-questoes.mjs` no primeiro mês de uso** (quando houver 10+ respostas por questão): `node ferramentas/analisar-questoes.mjs <pasta-das-exportações>`. Rever os rótulos de dificuldade com dados reais e ajustar as faixas em `FAIXAS` se preciso.
 4. Itens só quando o professor pedir (ver `CLAUDE.md` e "Ideias futuras" em `REFERENCIA.md`): modelos de documentos (ano que vem) e fluxo com outra IA.
 
-1. **Zip SAEB 9º ano (11/12/2026):** 220 questões de 11 habilidades viraram 11 lotes de rascunho (`conteudo-2027/rascunho/saeb-*.json`, fichas em `materiais/lotes/saeb-*.md`). Nada publicado. Pendências em `materiais/saeb-zip-importacao.md`: 1 gabarito errado (9N1.4 q13), 9 erros previstos iguais à resposta (decidir a regra) e 3 falsos positivos do validador com porcentagem (9N2.3). Falta o professor aprovar e confirmar a fonte.
+1. **Zip SAEB 9º ano (11/12/2026):** 220 questões de 11 habilidades aprovadas e publicadas (`content_version` 1.5.2). Ajustes de erros previstos e de letra em `materiais/saeb-zip-importacao.md`. Falta confirmar a fonte das questões (marcadas como "publica, a confirmar").
 
 ## Observações sobre o conteúdo
 

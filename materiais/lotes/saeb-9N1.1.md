@@ -271,3 +271,8 @@ O número decimal 0,035 lê-se 'trinta e cinco centésimos'.
 
 _Acerto:_ Correto, é falso! Como 0,035 possui três casas decimais, sua leitura correta é 'trinta e cinco milésimos'.
 _Erro:_ É falso. Trinta e cinco centésimos seria 0,35 (duas casas decimais); com três casas, 0,035 lê-se trinta e cinco milésimos.
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N1.1_q051 → 9N1.1_q051; 9N1.1_q052 → 9N1.1_q052; 9N1.1_q053 → 9N1.1_q053; 9N1.1_q054 → 9N1.1_q054; 9N1.1_q055 → 9N1.1_q055; 9N1.1_q056 → 9N1.1_q056; 9N1.1_q057 → 9N1.1_q057; 9N1.1_q058 → 9N1.1_q058; 9N1.1_q059 → 9N1.1_q059; 9N1.1_q060 → 9N1.1_q060; 9N1.1_q061 → 9N1.1_q061; 9N1.1_q062 → 9N1.1_q062; 9N1.1_q063 → 9N1.1_q063; 9N1.1_q064 → 9N1.1_q064; 9N1.1_q065 → 9N1.1_q065; 9N1.1_q066 → 9N1.1_q066; 9N1.1_q067 → 9N1.1_q067; 9N1.1_q068 → 9N1.1_q068; 9N1.1_q069 → 9N1.1_q069; 9N1.1_q070 → 9N1.1_q070

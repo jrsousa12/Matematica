@@ -9,7 +9,8 @@ export const palavras = (t) => String(t).replace(/<[^>]+>/g, ' ').split(/\s+/).f
 export function problemasDeTexto(texto) {
   const t = String(texto), p = [];
   if (EMOJI.test(t)) p.push('tem emoji');
-  const ruins = [...t.matchAll(/<\/?\s*([a-z0-9]+)/gi)].map((m) => m[1].toLowerCase()).filter((x) => !TAGS_OK.has(x));
+  // "<" seguido de espaço é sinal de comparação ("0,58 < 0,60"), não tag: só conta "<tag" ou "</tag" colados.
+  const ruins = [...t.matchAll(/<\/?([a-z0-9]+)/gi)].map((m) => m[1].toLowerCase()).filter((x) => !TAGS_OK.has(x));
   if (ruins.length) p.push(`HTML fora do padrão (${[...new Set(ruins)].join(', ')})`);
   if (/<img|src=|http/i.test(t)) p.push('imagem ou link externo');
   return p;

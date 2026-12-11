@@ -271,3 +271,8 @@ Dividir um número real diferente de zero por 0,5 dá o mesmo resultado que divi
 
 _Acerto:_ Correto, é falso! Dividir por 0,5 (que é metade) dobra o número, enquanto dividir por 2 reduz o número à metade.
 _Erro:_ É falso. Como 0,5 = 1/2, dividir por 0,5 equivale a multiplicar por 2, e não a dividir por 2.
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N1.5_q051 → 9N1.5_q051; 9N1.5_q052 → 9N1.5_q052; 9N1.5_q053 → 9N1.5_q053; 9N1.5_q054 → 9N1.5_q054; 9N1.5_q055 → 9N1.5_q055; 9N1.5_q056 → 9N1.5_q056; 9N1.5_q057 → 9N1.5_q057; 9N1.5_q058 → 9N1.5_q058; 9N1.5_q059 → 9N1.5_q059; 9N1.5_q060 → 9N1.5_q060; 9N1.5_q061 → 9N1.5_q061; 9N1.5_q062 → 9N1.5_q062; 9N1.5_q063 → 9N1.5_q063; 9N1.5_q064 → 9N1.5_q064; 9N1.5_q065 → 9N1.5_q065; 9N1.5_q066 → 9N1.5_q066; 9N1.5_q067 → 9N1.5_q067; 9N1.5_q068 → 9N1.5_q068; 9N1.5_q069 → 9N1.5_q069; 9N1.5_q070 → 9N1.5_q070

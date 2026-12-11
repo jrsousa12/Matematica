@@ -45,11 +45,15 @@ export const SOLUCOES = {
   b10_q11: '80 × (1 - 75%)', b10_q12: '600 × (1 + 12%) ÷ 4', b10_q13: '120 ÷ (1 - 20%)',
   b10_q14: '20% × 50% × 300', b10_q15: '8 ÷ 32',
   // Formato 2027 (questões novas)
-  '9N1.5_q001': '-3/4 + 1/2', '9N1.7_q001': '3/8', '9N2.3_q001': '80 × (1 - 25%)'
+  '9N1.5_q001': '-3/4 + 1/2', '9N1.7_q001': '3/8', '9N2.3_q001': '80 × (1 - 25%)',
+  // Maior inteiro menor que 17/4 (= 4,25): a resposta é 4, escrita à mão (o motor não faz "maior inteiro menor que")
+  '9N1.4_q062': '4'
 };
 
 // Respostas em texto ou contagem, sem conta direta: a LETRA que eu obtive resolvendo so pelo enunciado
 // (sem olhar o gabarito). Conferencia por leitura, menos forte que a conta acima.
 export const LIDAS = {
-  b06_q06: 'B', b06_q10: 'C', b06_q11: 'B', b06_q12: 'B', b06_q13: 'A', b06_q15: 'D'
+  b06_q06: 'B', b06_q10: 'C', b06_q11: 'B', b06_q12: 'B', b06_q13: 'A', b06_q15: 'D',
+  // Formato 2027: leitura de fração em palavras e raiz cúbica (o motor não calcula estes casos)
+  '9N1.1_q068': 'D', '9N1.11_q078': 'C'
 };

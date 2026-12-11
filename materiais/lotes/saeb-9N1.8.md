@@ -1,18 +1,12 @@
 # Lote saeb-9N1.8: revisão (9N1.8, 2026-12-11)
 
-arquivo habilidades_saeb_9ano_completo.zip (origem não informada no arquivo; confirmar antes de aprovar). **17 aceitas e 3 recusadas** de 20. Nada disto está no app: só entra depois que você aprovar.
+arquivo habilidades_saeb_9ano_completo.zip (origem não informada no arquivo; confirmar antes de aprovar). **20 aceitas e 0 recusadas** de 20. Nada disto está no app: só entra depois que você aprovar.
 Responda, por exemplo: "aprovado" ou "aprovado menos 9N1.11_q055 e q060".
 
-- Tipos: multipla_escolha 12, numerica 2, verdadeiro_falso 3
-- Dificuldades: facil 4, media 8, dificil 5
+- Tipos: multipla_escolha 12, numerica 5, verdadeiro_falso 3
+- Dificuldades: facil 6, media 9, dificil 5
 - Letra certa (múltipla escolha): A 3, B 3, C 3, D 3
 
-
-## Recusadas pelos conferidores (não estão no rascunho)
-
-- #5 (numerica): erro previsto 2: tem o mesmo valor da resposta certa
-- #6 (numerica): erro previsto 1: tem o mesmo valor da resposta certa
-- #13 (numerica): erro previsto 1: tem o mesmo valor da resposta certa; erro previsto 2: tem o mesmo valor da resposta certa
 
 ## Questões aceitas
 
@@ -76,7 +70,29 @@ Qual valor de x torna verdadeira a igualdade (3/4) = (x/20)?
 _Acerto:_ Correto! Como 4 × 5 = 20, multiplicamos o numerador 3 por 5, obtendo x = 15.
 _Erro:_ A resposta certa é 15. De 4 para 20 multiplicamos por 5; fazendo o mesmo no numerador: 3 × 5 = 15.
 
-### 9N1.8_q055 · múltipla escolha · media
+### 9N1.8_q055 · numérica · facil
+
+Simplifique a fração (15/25) até obter sua forma irredutível.
+
+- Resposta: 3/5 (fracao_irredutivel)
+- Erro previsto 5/3: Inverteu numerador e denominador após simplificar.
+- Erro previsto 3/25: Dividiu só o numerador por 5 e não o denominador.
+
+_Acerto:_ Correto! Dividindo 15 e 25 por 5, obtemos (3/5).
+_Erro:_ Divida numerador e denominador por 5: 15 ÷ 5 = 3 e 25 ÷ 5 = 5, resultando em (3/5).
+
+### 9N1.8_q056 · numérica · facil · contextualizada
+
+Em uma turma de 24 alunos, 18 entregaram o trabalho no prazo. Escreva a fração irredutível que representa os alunos que entregaram o trabalho no prazo.
+
+- Resposta: 3/4 (fracao_irredutivel)
+- Erro previsto 3/24: Dividiu só o numerador por 6 e não o denominador.
+- Erro previsto 1/4: Calculou a fração dos alunos que não entregaram (6/24 = 1/4).
+
+_Acerto:_ Correto! Simplificando (18/24) por 6, obtemos (3/4).
+_Erro:_ Escreva (18/24) e divida numerador e denominador por 6 para obter (3/4).
+
+### 9N1.8_q057 · múltipla escolha · media
 
 Qual das frações abaixo NÃO é equivalente a (4/7)?
 
@@ -91,7 +107,7 @@ Qual das frações abaixo NÃO é equivalente a (4/7)?
 _Acerto:_ Correto! Multiplicando 4/7 por 3, obtemos (12/21), e não (12/24) (que vale 1/2).
 _Erro:_ A resposta certa é (12/24). Todas as outras são múltiplos de (4/7), enquanto (12/24) equivale a (1/2).
 
-### 9N1.8_q056 · múltipla escolha · media · contextualizada
+### 9N1.8_q058 · múltipla escolha · media · contextualizada
 
 Para fazer um suco, Carla usou (3/4) de litro de água. Qual fração equivalente com denominador 100 representa essa mesma quantidade de água?
 
@@ -106,7 +122,7 @@ Para fazer um suco, Carla usou (3/4) de litro de água. Qual fração equivalent
 _Acerto:_ Correto! Como 4 × 25 = 100, multiplicamos 3 × 25 = 75, formando (75/100).
 _Erro:_ A resposta certa é (75/100). Multiplique numerador e denominador de (3/4) por 25.
 
-### 9N1.8_q057 · múltipla escolha · media
+### 9N1.8_q059 · múltipla escolha · media
 
 Reduzindo as frações (2/3) e (3/4) ao mesmo denominador comum positivo menor possível, quais frações obtemos?
 
@@ -121,7 +137,7 @@ Reduzindo as frações (2/3) e (3/4) ao mesmo denominador comum positivo menor p
 _Acerto:_ Correto! O MMC(3, 4) = 12; multiplicando 2/3 por 4 e 3/4 por 3, obtemos (8/12) e (9/12).
 _Erro:_ A resposta certa é (8/12) e (9/12). Use o denominador comum 12: 2 × 4 = 8 e 3 × 3 = 9.
 
-### 9N1.8_q058 · múltipla escolha · media
+### 9N1.8_q060 · múltipla escolha · media
 
 Qual é a fração irredutível equivalente a (36/48)?
 
@@ -136,7 +152,7 @@ Qual é a fração irredutível equivalente a (36/48)?
 _Acerto:_ Correto! Dividindo 36 e 48 por 12, chegamos a (3/4).
 _Erro:_ A resposta certa é (3/4). Simplifique (36/48) dividindo numerador e denominador por 12.
 
-### 9N1.8_q059 · múltipla escolha · media · contextualizada
+### 9N1.8_q061 · múltipla escolha · media · contextualizada
 
 Em uma receita de bolo, a xícara medidora marca apenas em oitavos. Para medir (3/2) de xícara de farinha, quantos oitavos de xícara devem ser usados?
 
@@ -151,7 +167,7 @@ Em uma receita de bolo, a xícara medidora marca apenas em oitavos. Para medir (
 _Acerto:_ Correto! Multiplicando (3/2) por 4 em cima e embaixo, temos (12/8), ou seja, 12 oitavos.
 _Erro:_ A resposta certa é 12. Como 2 × 4 = 8, multiplique o numerador 3 por 4: 3 × 4 = 12 oitavos.
 
-### 9N1.8_q060 · numérica · media
+### 9N1.8_q062 · numérica · media
 
 Determine o valor de y na equivalência (5/8) = (35/y).
 
@@ -162,7 +178,18 @@ Determine o valor de y na equivalência (5/8) = (35/y).
 _Acerto:_ Correto! Como 5 × 7 = 35, multiplicamos 8 × 7 = 56.
 _Erro:_ Observe que 35 ÷ 5 = 7. Multiplique o denominador 8 por 7 para encontrar y = 56.
 
-### 9N1.8_q061 · verdadeiro ou falso · media
+### 9N1.8_q063 · numérica · media
+
+Escreva a fração irredutível equivalente a (42/70).
+
+- Resposta: 3/5 (fracao_irredutivel)
+- Erro previsto 21/70: Dividiu só o numerador por 2 (42 ÷ 2 = 21) e não o denominador.
+- Erro previsto 6/70: Dividiu só o numerador por 7 (42 ÷ 7 = 6) e não o denominador.
+
+_Acerto:_ Correto! Dividindo 42 e 70 por 14, obtemos (3/5).
+_Erro:_ Divida numerador e denominador por 14: 42 ÷ 14 = 3 e 70 ÷ 14 = 5, formando (3/5).
+
+### 9N1.8_q064 · verdadeiro ou falso · media
 
 As frações (14/21) e (10/15) são equivalentes entre si.
 
@@ -171,7 +198,7 @@ As frações (14/21) e (10/15) são equivalentes entre si.
 _Acerto:_ Correto! Simplificando (14/21) por 7 obtemos (2/3), e simplificando (10/15) por 5 também obtemos (2/3).
 _Erro:_ Ambas se reduzem à mesma fração irredutível (2/3), portanto são equivalentes.
 
-### 9N1.8_q062 · verdadeiro ou falso · media
+### 9N1.8_q065 · verdadeiro ou falso · media
 
 Ao multiplicar o numerador e o denominador da fração (2/5) por 4, obtemos a fração equivalente (8/20).
 
@@ -180,7 +207,7 @@ Ao multiplicar o numerador e o denominador da fração (2/5) por 4, obtemos a fr
 _Acerto:_ Correto! Multiplicando cima e baixo por 4 temos 2 × 4 = 8 e 5 × 4 = 20, formando (8/20).
 _Erro:_ Multiplicar numerador e denominador pelo mesmo número (4) preserva o valor da fração: (8/20).
 
-### 9N1.8_q063 · múltipla escolha · dificil
+### 9N1.8_q066 · múltipla escolha · dificil
 
 Uma fração equivalente a (3/5) tem a soma de seu numerador com seu denominador igual a 64. Qual é essa fração?
 
@@ -195,7 +222,7 @@ Uma fração equivalente a (3/5) tem a soma de seu numerador com seu denominador
 _Acerto:_ Correto! Como 3 + 5 = 8 e 64 ÷ 8 = 8, multiplicamos 3 e 5 por 8, obtendo (24/40) (24 + 40 = 64).
 _Erro:_ A resposta certa é (24/40). A soma base é 3 + 5 = 8; como 64 ÷ 8 = 8, multiplique cima e baixo por 8.
 
-### 9N1.8_q064 · múltipla escolha · dificil · contextualizada
+### 9N1.8_q067 · múltipla escolha · dificil · contextualizada
 
 Três amigos compraram barras de chocolate iguais. Pedro comeu (4/6) da sua, Lucas comeu (6/9) da sua e Mateus comeu (8/15) da sua. Quais amigos comeram exatamente a mesma quantidade?
 
@@ -210,7 +237,7 @@ Três amigos compraram barras de chocolate iguais. Pedro comeu (4/6) da sua, Luc
 _Acerto:_ Correto! Tanto (4/6) quanto (6/9) simplificam para (2/3), logo Pedro e Lucas comeram a mesma quantidade.
 _Erro:_ A resposta certa é Pedro e Lucas. Simplificando as frações: (4/6) = (2/3) e (6/9) = (2/3).
 
-### 9N1.8_q065 · múltipla escolha · dificil
+### 9N1.8_q068 · múltipla escolha · dificil
 
 Qual é a fração irredutível equivalente a (108/144)?
 
@@ -225,7 +252,7 @@ Qual é a fração irredutível equivalente a (108/144)?
 _Acerto:_ Correto! O MDC(108, 144) = 36; dividindo ambos por 36, obtemos (3/4).
 _Erro:_ A resposta certa é (3/4). Divida 108 e 144 sucessivamente por 2 e por 3 (ou direto por 36) até chegar a (3/4).
 
-### 9N1.8_q066 · numérica · dificil
+### 9N1.8_q069 · numérica · dificil
 
 Uma fração equivalente a (4/9) tem denominador igual a 108. Qual é o numerador dessa fração?
 
@@ -236,7 +263,7 @@ Uma fração equivalente a (4/9) tem denominador igual a 108. Qual é o numerado
 _Acerto:_ Correto! Como 108 ÷ 9 = 12, multiplicamos o numerador 4 por 12, obtendo 48.
 _Erro:_ Divida 108 por 9 para achar o fator (12) e multiplique pelo numerador 4: 4 × 12 = 48.
 
-### 9N1.8_q067 · verdadeiro ou falso · dificil
+### 9N1.8_q070 · verdadeiro ou falso · dificil
 
 Existe uma fração equivalente a (3/7) cujo denominador é 50.
 
@@ -244,3 +271,8 @@ Existe uma fração equivalente a (3/7) cujo denominador é 50.
 
 _Acerto:_ Correto, é falso! Como 3/7 já é irredutível e 50 não é múltiplo de 7, nenhuma fração equivalente a 3/7 tem denominador 50.
 _Erro:_ É falso. Como 3/7 é irredutível, todos os denominadores equivalentes precisam ser múltiplos de 7, e 50 não é divisível por 7.
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N1.8_q051 → 9N1.8_q051; 9N1.8_q052 → 9N1.8_q052; 9N1.8_q053 → 9N1.8_q053; 9N1.8_q054 → 9N1.8_q054; 9N1.8_q055 → 9N1.8_q055; 9N1.8_q056 → 9N1.8_q056; 9N1.8_q057 → 9N1.8_q057; 9N1.8_q058 → 9N1.8_q058; 9N1.8_q059 → 9N1.8_q059; 9N1.8_q060 → 9N1.8_q060; 9N1.8_q061 → 9N1.8_q061; 9N1.8_q062 → 9N1.8_q062; 9N1.8_q063 → 9N1.8_q063; 9N1.8_q064 → 9N1.8_q064; 9N1.8_q065 → 9N1.8_q065; 9N1.8_q066 → 9N1.8_q066; 9N1.8_q067 → 9N1.8_q067; 9N1.8_q068 → 9N1.8_q068; 9N1.8_q069 → 9N1.8_q069; 9N1.8_q070 → 9N1.8_q070

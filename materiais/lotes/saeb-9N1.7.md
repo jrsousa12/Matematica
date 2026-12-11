@@ -1,17 +1,12 @@
 # Lote saeb-9N1.7: revisão (9N1.7, 2026-12-11)
 
-arquivo habilidades_saeb_9ano_completo.zip (origem não informada no arquivo; confirmar antes de aprovar). **18 aceitas e 2 recusadas** de 20. Nada disto está no app: só entra depois que você aprovar.
+arquivo habilidades_saeb_9ano_completo.zip (origem não informada no arquivo; confirmar antes de aprovar). **20 aceitas e 0 recusadas** de 20. Nada disto está no app: só entra depois que você aprovar.
 Responda, por exemplo: "aprovado" ou "aprovado menos 9N1.11_q055 e q060".
 
-- Tipos: multipla_escolha 12, numerica 3, verdadeiro_falso 3
-- Dificuldades: facil 6, media 8, dificil 4
+- Tipos: multipla_escolha 12, numerica 5, verdadeiro_falso 3
+- Dificuldades: facil 6, media 9, dificil 5
 - Letra certa (múltipla escolha): A 3, B 3, C 3, D 3
 
-
-## Recusadas pelos conferidores (não estão no rascunho)
-
-- #13 (numerica): erro previsto 1: tem o mesmo valor da resposta certa
-- #19 (numerica): erro previsto 1: tem o mesmo valor da resposta certa
 
 ## Questões aceitas
 
@@ -183,7 +178,18 @@ Três círculos idênticos foram divididos em 3 setores iguais cada. Dois círcu
 _Acerto:_ Correto! Cada círculo tem 3 partes, e foram pintadas 3 + 3 + 2 = 8 partes, formando (8/3).
 _Erro:_ Mantenha o denominador 3 (partes de um círculo) e some as partes pintadas: 3 + 3 + 2 = 8, logo (8/3).
 
-### 9N1.7_q063 · verdadeiro ou falso · media
+### 9N1.7_q063 · numérica · media
+
+Uma grade retangular tem 5 linhas e 4 colunas de quadradinhos iguais, com 15 quadradinhos pintados. Escreva a fração irredutível que representa a parte pintada da grade.
+
+- Resposta: 3/4 (fracao_irredutivel)
+- Erro previsto 4/3: Inverteu numerador e denominador da fração 3/4.
+- Erro previsto 1/4: Calculou a fração da parte não pintada (5/20 = 1/4).
+
+_Acerto:_ Correto! A grade tem 5 × 4 = 20 quadradinhos; simplificando (15/20) por 5, obtemos (3/4).
+_Erro:_ O total de quadradinhos é 5 × 4 = 20. A fração (15/20) dividida por 5 em cima e embaixo dá (3/4).
+
+### 9N1.7_q064 · verdadeiro ou falso · media
 
 Uma fração cujo numerador é maior que o denominador representa sempre uma quantidade maior que uma figura inteira.
 
@@ -192,7 +198,7 @@ Uma fração cujo numerador é maior que o denominador representa sempre uma qua
 _Acerto:_ Correto! Quando o numerador supera o denominador, precisamos de mais de um inteiro para representar a fração.
 _Erro:_ Se o numerador é maior que o denominador, a fração é imprópria e vale mais que 1 unidade inteira.
 
-### 9N1.7_q064 · verdadeiro ou falso · media
+### 9N1.7_q065 · verdadeiro ou falso · media
 
 Dois retângulos iguais divididos em 5 partes, com todas as partes pintadas, representam a fração (10/5) ou 2 inteiros.
 
@@ -201,7 +207,7 @@ Dois retângulos iguais divididos em 5 partes, com todas as partes pintadas, rep
 _Acerto:_ Correto! São 10 partes pintadas de figuras divididas em 5 partes cada, ou seja, (10/5) = 2.
 _Erro:_ Cada retângulo tem 5 partes, totalizando 10 partes pintadas: (10/5) = 2 inteiros.
 
-### 9N1.7_q065 · múltipla escolha · dificil
+### 9N1.7_q066 · múltipla escolha · dificil
 
 Um retângulo foi dividido em 3 faixas verticais iguais. A primeira faixa foi dividida ao meio e apenas 1 dessas metades foi pintada. Qual fração do retângulo inteiro está pintada?
 
@@ -216,7 +222,7 @@ Um retângulo foi dividido em 3 faixas verticais iguais. A primeira faixa foi di
 _Acerto:_ Correto! Se cada uma das 3 faixas fosse dividida ao meio, o retângulo teria 6 partes iguais, e 1 delas está pintada: (1/6).
 _Erro:_ A resposta certa é (1/6). Metade de (1/3) equivale a dividir o retângulo todo em 3 × 2 = 6 partes iguais, pintando 1 parte.
 
-### 9N1.7_q066 · múltipla escolha · dificil · contextualizada
+### 9N1.7_q067 · múltipla escolha · dificil · contextualizada
 
 Para uma festa, foram compradas 4 barras de chocolate iguais, cada uma dividida em 6 quadradinhos. Após a festa, sobraram 3 barras inteiras e 2 quadradinhos da quarta barra. Qual fração irredutível representa a quantidade de barras que SOBROU?
 
@@ -231,7 +237,7 @@ Para uma festa, foram compradas 4 barras de chocolate iguais, cada uma dividida 
 _Acerto:_ Correto! Sobraram 3 × 6 + 2 = 20 quadradinhos de barras de 6 quadradinhos, ou seja, (20/6) = (10/3).
 _Erro:_ A resposta certa é (10/3). Cada barra tem 6 quadradinhos; sobraram 18 + 2 = 20 quadradinhos, formando (20/6), que simplifica por 2 para (10/3).
 
-### 9N1.7_q067 · múltipla escolha · dificil
+### 9N1.7_q068 · múltipla escolha · dificil
 
 Em uma figura formada por 8 triângulos iguais, 6 estão pintados. Se dividirmos cada triângulo ao meio, quantos triângulos menores ficarão pintados e qual será a fração equivalente?
 
@@ -246,7 +252,18 @@ Em uma figura formada por 8 triângulos iguais, 6 estão pintados. Se dividirmos
 _Acerto:_ Correto! Dobrando as divisões, os 8 triângulos viram 16 e os 6 pintados viram 12, resultando em (12/16).
 _Erro:_ A resposta certa é 12 triângulos menores; (12/16). Multiplicando numerador e denominador por 2, temos (12/16).
 
-### 9N1.7_q068 · verdadeiro ou falso · dificil
+### 9N1.7_q069 · numérica · dificil
+
+Quatro quadrados iguais foram divididos em 8 triângulos cada um. Três quadrados estão totalmente pintados e o quarto tem 6 triângulos pintados. Escreva a fração imprópria irredutível que representa o total pintado.
+
+- Resposta: 15/4 (fracao_irredutivel)
+- Erro previsto 3/4: Considerou só o quarto quadrado: 6 de 8 triângulos, que dá 3/4.
+- Erro previsto 30/32: Usou o total de triângulos dos 4 quadrados (32) no denominador em vez de 8.
+
+_Acerto:_ Correto! Foram pintados 3 × 8 + 6 = 30 triângulos de quadrados de 8 partes: (30/8) simplificado por 2 dá (15/4).
+_Erro:_ O total de partes pintadas é 24 + 6 = 30, e cada quadrado tem 8 partes: (30/8) = (15/4).
+
+### 9N1.7_q070 · verdadeiro ou falso · dificil
 
 Se um círculo é dividido em 4 partes desiguais (umas maiores e outras menores) e 1 parte é pintada, essa parte pintada representa exatamente 1/4 do círculo.
 
@@ -254,3 +271,8 @@ Se um círculo é dividido em 4 partes desiguais (umas maiores e outras menores)
 
 _Acerto:_ Correto, é falso! Para representar uma fração como 1/4, a figura precisa ser dividida em partes exatamente iguais.
 _Erro:_ É falso. O conceito de fração exige que o inteiro seja dividido em partes de mesmo tamanho (áreas iguais).
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N1.7_q051 → 9N1.7_q051; 9N1.7_q052 → 9N1.7_q052; 9N1.7_q053 → 9N1.7_q053; 9N1.7_q054 → 9N1.7_q054; 9N1.7_q055 → 9N1.7_q055; 9N1.7_q056 → 9N1.7_q056; 9N1.7_q057 → 9N1.7_q057; 9N1.7_q058 → 9N1.7_q058; 9N1.7_q059 → 9N1.7_q059; 9N1.7_q060 → 9N1.7_q060; 9N1.7_q061 → 9N1.7_q061; 9N1.7_q062 → 9N1.7_q062; 9N1.7_q063 → 9N1.7_q063; 9N1.7_q064 → 9N1.7_q064; 9N1.7_q065 → 9N1.7_q065; 9N1.7_q066 → 9N1.7_q066; 9N1.7_q067 → 9N1.7_q067; 9N1.7_q068 → 9N1.7_q068; 9N1.7_q069 → 9N1.7_q069; 9N1.7_q070 → 9N1.7_q070

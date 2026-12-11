@@ -271,3 +271,8 @@ Se o preço de um item triplica (passa a ser 300% do valor inicial), o percentua
 
 _Acerto:_ Correto, é falso! Passar de 100% para 300% representa um acréscimo de 300% − 100% = 200%.
 _Erro:_ É falso. O valor final é 300% do inicial, mas o aumento (diferença) é 300% − 100% = 200%.
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N2.3_q051 → 9N2.3_q051; 9N2.3_q052 → 9N2.3_q052; 9N2.3_q053 → 9N2.3_q053; 9N2.3_q054 → 9N2.3_q054; 9N2.3_q055 → 9N2.3_q055; 9N2.3_q056 → 9N2.3_q056; 9N2.3_q057 → 9N2.3_q057; 9N2.3_q058 → 9N2.3_q058; 9N2.3_q059 → 9N2.3_q059; 9N2.3_q060 → 9N2.3_q060; 9N2.3_q061 → 9N2.3_q061; 9N2.3_q062 → 9N2.3_q062; 9N2.3_q063 → 9N2.3_q063; 9N2.3_q064 → 9N2.3_q064; 9N2.3_q065 → 9N2.3_q065; 9N2.3_q066 → 9N2.3_q066; 9N2.3_q067 → 9N2.3_q067; 9N2.3_q068 → 9N2.3_q068; 9N2.3_q069 → 9N2.3_q069; 9N2.3_q070 → 9N2.3_q070

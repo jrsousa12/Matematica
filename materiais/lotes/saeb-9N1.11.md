@@ -271,3 +271,8 @@ Para quaisquer números reais positivos a e b, a igualdade √(a + b) = √a + �
 
 _Acerto:_ Correto, é falso! Por exemplo, √(9 + 16) = √25 = 5, enquanto √9 + √16 = 3 + 4 = 7.
 _Erro:_ É falso. A raiz quadrada não se distribui na adição: √(9 + 16) = 5, mas √9 + √16 = 3 + 4 = 7.
+
+
+---
+**Aprovado em 2026-12-11:** 20 questões entraram no banco.
+IDs definitivos: 9N1.11_q071 → 9N1.11_q071; 9N1.11_q072 → 9N1.11_q072; 9N1.11_q073 → 9N1.11_q073; 9N1.11_q074 → 9N1.11_q074; 9N1.11_q075 → 9N1.11_q075; 9N1.11_q076 → 9N1.11_q076; 9N1.11_q077 → 9N1.11_q077; 9N1.11_q078 → 9N1.11_q078; 9N1.11_q079 → 9N1.11_q079; 9N1.11_q080 → 9N1.11_q080; 9N1.11_q081 → 9N1.11_q081; 9N1.11_q082 → 9N1.11_q082; 9N1.11_q083 → 9N1.11_q083; 9N1.11_q084 → 9N1.11_q084; 9N1.11_q085 → 9N1.11_q085; 9N1.11_q086 → 9N1.11_q086; 9N1.11_q087 → 9N1.11_q087; 9N1.11_q088 → 9N1.11_q088; 9N1.11_q089 → 9N1.11_q089; 9N1.11_q090 → 9N1.11_q090

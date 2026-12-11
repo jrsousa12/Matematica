@@ -71,10 +71,32 @@ test('conferência por conta: numérica, múltipla escolha e verdadeiro ou falso
   assert.equal(rodar({ id: 'x', tipo: 'verdadeiro_falso', correta: true }).cont.vf, 1);
 });
 
+test('conferência por conta: porcentagem, forma irredutível e leitura à mão', async () => {
+  const { conferirPorConta } = await import('./conferir-questao.mjs');
+  const rodar = (q) => {
+    const cont = { auto: 0, manual: 0, lida: 0, vf: 0, pendente: [], repetidas: [] }, falhas = [];
+    conferirPorConta(q, { cont, falha: (_, m) => falhas.push(m), detalhe: false });
+    return { cont, falhas };
+  };
+  // Porcentagem: a conta dá o número (75) e a alternativa é "75%" (= 3/4): confere
+  const pct = { id: 'x', tipo: 'multipla_escolha', enunciado: 'Qual porcentagem?', alternativas: ['30%', '70%', '75%', '80%'], correta: 'C', conta: '(30 ÷ 40) × 100' };
+  assert.equal(rodar(pct).falhas.length, 0);
+  // Forma irredutível: 6/9 vale 2/3 mas não é irredutível, então não é outra resposta certa
+  const irr = { id: 'x', tipo: 'multipla_escolha', enunciado: 'Qual é a forma irredutível da fração 12/18?', alternativas: ['6/9', '2/3', '3/4', '4/6'], correta: 'B', conta: '12 ÷ 18' };
+  assert.equal(rodar(irr).falhas.length, 0);
+  // Sem a pergunta de forma irredutível, o mesmo caso continua sendo duas respostas certas
+  const dup = { ...irr, enunciado: 'Qual é o valor de 12/18?' };
+  assert.match(rodar(dup).falhas[0], /duas respostas certas/);
+  // Leitura à mão tem prioridade sobre o automático (raiz cúbica)
+  const raiz = { id: '9N1.11_q078', tipo: 'multipla_escolha', enunciado: 'Qual é o valor de ∛(−64)?', alternativas: ['8', '4', '−4', 'Não existe'], correta: 'C' };
+  assert.equal(rodar(raiz).falhas.length, 0);
+});
+
 test('regras de texto: emoji, tags e texto simples da ficha', async () => {
   const { problemasDeTexto, textoSimples } = await import('../conteudo/regras-texto.mjs');
   assert.deepEqual(problemasDeTexto('2<sup>3</sup> e <span class="frac"><span>1</span><span>2</span></span>'), []);
   assert.equal(problemasDeTexto('Muito bem 😀').length, 1);
   assert.match(problemasDeTexto('<div>x</div>')[0], /div/);
+  assert.deepEqual(problemasDeTexto('0,58 < 0,60 e 3 <4'), ['HTML fora do padrão (4)']);   // '<' de comparação não é tag; '<4' colado é
   assert.equal(textoSimples('−<span class="frac"><span>3</span><span>4</span></span> e 2<sup>3</sup>'), '−(3/4) e 2^3');
 });
