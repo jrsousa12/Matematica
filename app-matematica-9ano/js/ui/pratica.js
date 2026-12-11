@@ -8,6 +8,9 @@ import { NOME_DIFICULDADE, toast, esc } from './comum.js';
 import { tocarSe } from './som.js';
 import { precisaAntes, telaAntes, ligarAntes } from './antes-missao.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao, htmlFeedback } from './questao-ui.js';
+import { dicaPermitida, alternativaRiscada } from '../motor/loja.js';
+import { obterLoja, usarDica } from '../db/loja-repo.js';
+import { ICONES } from './icones.js';
 
 const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
   mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado' };
@@ -43,9 +46,10 @@ function pontos(sessao) {
 
 function telaQuestao(sessao, questao, titulos) {
   const item = sessao.corrente;
-  const dif = sessoes.semCorrecao(sessao) ? '' : iconeDificuldade(questao);
+  const prova = sessoes.semCorrecao(sessao); // modo prova (V6.10): sóbrio, sem brilho nem correção na hora
+  const dif = prova ? '' : iconeDificuldade(questao);
   return `
-    <div class="pilha">
+    <div class="pilha${prova ? ' modo-prova' : ''}">
       <div class="questao-topo">
         <a class="questao-topo__sair" href="#/home" id="sair" aria-label="Sair e continuar depois" title="Sair e continuar depois">${X}</a>
         ${pontos(sessao)}
@@ -57,6 +61,22 @@ function telaQuestao(sessao, questao, titulos) {
       <section class="card card--questao pilha" data-formato="${questao.tipo}">${corpoQuestao(questao)}</section>
       <div id="area-feedback" aria-live="polite"></div>
     </div>`;
+}
+
+// Dica comprada na Loja (V6.7): só em questão difícil de múltipla escolha, fora de prova; risca uma errada.
+async function oferecerDica(container, sessao, questao) {
+  const loja = await obterLoja();
+  if (sessoes.semCorrecao(sessao) || !dicaPermitida(questao, sessao.tipo, loja)) return;
+  const cartao = container.querySelector('.card--questao');
+  cartao.insertAdjacentHTML('beforeend', `<button class="botao botao--fantasma botao--compacto botao-dica" id="usar-dica">
+    <span aria-hidden="true">${ICONES.dica || ''}</span> Usar uma dica (você tem ${loja.dicas})</button>`);
+  const botao = cartao.querySelector('#usar-dica');
+  botao.addEventListener('click', async () => {
+    const alvo = cartao.querySelector(`.alternativa[data-valor="${alternativaRiscada(questao)}"]`);
+    if (alvo) { alvo.disabled = true; alvo.classList.add('alternativa--riscada'); }
+    botao.remove();
+    await usarDica(questao.id);
+  });
 }
 
 async function finalizar(sessao, navegar) {
@@ -79,6 +99,7 @@ export async function render(container, params, { navegar }) {
   }
   container.innerHTML = telaQuestao(sessao, questao, titulos);
   const area = container.querySelector('#area-feedback');
+  await oferecerDica(container, sessao, questao);
 
   ligarQuestao(container, questao, async (bruto) => {
     const r = await sessoes.responder(sessao, bruto);
@@ -91,6 +112,7 @@ export async function render(container, params, { navegar }) {
       if (terminou) await finalizar(r.sessao, navegar); else render(container, params, { navegar });
       return true;
     }
+    container.querySelector('#usar-dica')?.remove();
     marcarCorrecao(container, questao, bruto, r.correta, r.certa);
     tocarSe(sessao, r.correta ? 'acerto' : 'erro', acertosSeguidos(r.sessao.itens));
     area.innerHTML = htmlFeedback(questao, r, bruto, terminou);

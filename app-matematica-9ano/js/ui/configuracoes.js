@@ -1,10 +1,11 @@
-// Configurações (V6.2b), aberta pela engrenagem do Perfil: tamanho da letra, som, animações e alto contraste.
+// Configurações (V6.2b e V6.8), aberta pela engrenagem do Perfil: letra, som, vibração, animações e alto contraste.
 // Tudo vale só para este aparelho (js/db/preferencias.js). "Visual do app" entra na Etapa 2 (plano do visual V6).
 import { lerPreferencia, gravarPreferencia } from '../db/preferencias.js';
 import { cartaoAjustes, ligarAjustes, aplicarPreferencias } from './ajustes.js';
 
 const ITENS = [
   ['som', 'Som', 'Sons de acerto e de erro. O simulado fica sempre em silêncio.'],
+  ['vibracao', 'Vibração', 'Vibra de leve no acerto, no nível novo e na habilidade dominada. Só em celulares que vibram (Android).'],
   ['animacoes', 'Animações', 'Movimentos e transições. Desligue se incomodam.'],
   ['contraste', 'Alto contraste', 'Cores mais fortes e contornos mais grossos, para ler melhor.']
 ];

@@ -78,7 +78,7 @@ if (FOTOS) (await import('node:fs')).copyFileSync(caminho, `${PASTA}imagem-ficha
 
 // Animações desligadas: passos de uma vez, sem botão
 await page.evaluate(() => localStorage.setItem('mat9_animacoes', 'nao'));
-await page.reload(); await page.waitForTimeout(800); await page.click('#avancar'); await page.click('#avancar');
+await A.abrir(`#/licao/${licao.id}`); await page.click('#avancar'); await page.click('#avancar');
 ok(await page.locator('#revelar:visible').count() === 0, 'sem animações: os passos já aparecem todos');
 
 const B = FOTOS ? (await percorrer('dark')).A : null;

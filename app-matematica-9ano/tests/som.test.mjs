@@ -22,3 +22,13 @@ test('simulado e diagnóstica nunca tocam', () => {
   for (const tipo of ['diagnostica', 'mini_simulado', 'simulado_codigo']) assert.equal(somPermitido({ tipo }), false);
   assert.equal(somPermitido({ tipo: 'missao' }), true); // sem localStorage vale o padrão: ligado
 });
+
+test('V6.8: som do domínio sobe e vibração só no que é bom', async () => {
+  const { planoDoSom: p, planoVibracao } = await import('../js/ui/som.js');
+  const d = p('dominio');
+  assert.equal(d.length, 5);
+  assert.ok(d.every((n, i) => i === 0 || n.f > d[i - 1].f));
+  assert.deepEqual(planoVibracao('acerto'), [25]);
+  assert.deepEqual(planoVibracao('erro'), []);
+  assert.ok(planoVibracao('dominio').length > 1);
+});

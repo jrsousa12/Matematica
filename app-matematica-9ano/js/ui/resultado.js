@@ -28,10 +28,11 @@ function blocoDiagnostica(r, titulos) {
 export async function render(container) {
   const r = await ultimoResultado();
   if (!r) { location.hash = '#/home'; return; }
-  const titulos = new Map((await listarHabilidades()).map((h) => [h.codigo, h.titulo]));
+  const habs = await listarHabilidades();
+  const titulos = new Map(habs.map((h) => [h.codigo, h.titulo]));
   const badges = (r.badges || []).map(infoBadge).filter(Boolean);
   const diag = r.tipo === 'diagnostica';
-  const simulado = r.simulado ? await blocoSimulado(r, titulos) : '';
+  const simulado = r.simulado ? await blocoSimulado(r, titulos, new Map(habs.map((h) => [h.codigo, h.bimestre]))) : '';
   const sub = r.jaFeito ? `Você fez este simulado em ${r.jaFeito.split('-').reverse().join('/')}.` : diag ? 'Obrigado por responder com calma.' : mensagem(r);
   const pontos = r.itens.map((i) => `<span class="${diag ? 'feito' : i.correta ? 'certo' : 'errado'}"></span>`).join('');
   container.innerHTML = `
@@ -48,7 +49,7 @@ export async function render(container) {
         <div class="indicador indicador--streak"><strong>${r.streak}</strong><span class="pequeno">dias seguidos</span></div>
       </div>`}
       ${r.subiuNivel ? `<section class="card card--destaque centro recompensa" data-som="nivel"><h2>Você chegou ao nível ${r.nivel}!</h2></section>` : ''}
-      ${r.dominadas.length ? `<section class="card card--destaque centro pilha-sm recompensa" data-som="nivel"><h2>Habilidade dominada!</h2>
+      ${r.dominadas.length ? `<section class="card card--destaque centro pilha-sm recompensa" data-som="dominio"><h2>Habilidade dominada!</h2>
         <p>${r.dominadas.map((c) => esc(titulos.get(c) || c)).join(', ')}</p>
         <p class="pequeno">Medalha de prata. Ela agora volta só na revisão.</p></section>` : ''}
       ${r.medalhas.filter((m) => !r.dominadas.includes(m.habilidade) || m.medalha !== 'prata').map((m) => `

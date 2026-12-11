@@ -1,0 +1,42 @@
+/* Mapa do céu e página da habilidade (V6.6). --bim vem da tela (cor do bimestre, tokens-ceu.css); sem o visual
+   Constelação cai na cor primária. Só var(); as animações somem com "menos movimento" (configuracoes.css). */
+
+/* ---------- Céu: uma constelação por bimestre ---------- */
+.ceu-mapa { display: grid; gap: var(--esp-4); grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+.constelacao { display: grid; gap: var(--esp-2); }
+.constelacao__cab { display: flex; align-items: baseline; justify-content: space-between; gap: var(--esp-2); }
+.constelacao__cab h2 { margin: 0; font-size: var(--texto-md); }
+.constelacao__cab .pequeno { color: var(--cor-texto-suave); }
+.constelacao__svg { width: 100%; height: auto; overflow: visible; }
+.constelacao--fechada .constelacao__svg { opacity: 0.55; }
+
+.ceu-linha { stroke: var(--ceu-texto-suave, var(--cor-borda)); stroke-width: 0.35; stroke-dasharray: 1 1.2; opacity: 0.45; }
+.ceu-linha--ligada { stroke: var(--bim); stroke-width: 0.7; stroke-dasharray: none; opacity: 1; }
+
+.estrela { cursor: pointer; }
+.estrela__toque { fill: transparent; }
+.estrela__corpo { fill: var(--bim); stroke: var(--bim); stroke-width: 0.4; stroke-linejoin: round; transform-box: fill-box; transform-origin: center; }
+.estrela--apagada .estrela__corpo { fill: var(--ceu-estrela, var(--cor-borda)); stroke: none; opacity: 0.5; }
+.estrela--contorno .estrela__corpo { fill: transparent; stroke-width: 0.6; }
+.estrela--brilhando .estrela__corpo { animation: estrela-pulsa 2.4s ease-in-out infinite; }
+.estrela__halo { fill: var(--bim); opacity: 0.28; }
+.estrela__anel { fill: none; stroke: var(--cor-ouro); stroke-width: 0.6; }
+.estrela--escolhida .estrela__toque { fill: var(--ceu-texto, var(--cor-texto)); opacity: 0.16; }
+@keyframes estrela-pulsa { 50% { transform: scale(1.18); } }
+.ceu-cartao { display: grid; gap: var(--esp-1); justify-items: start; animation: gaveta-sobe 0.2s ease-out; }
+.ceu-cartao .linha { flex-wrap: wrap; }
+.ceu-cartao .botao { width: auto; }
+
+/* ---------- Habilidade: estrela grande com o anel do domínio ---------- */
+.hab-cab__topo { display: flex; align-items: center; gap: var(--esp-3); }
+.hab-cab__topo h1 { margin: 0; font-size: var(--texto-lg); }
+.anel-dominio { width: 104px; height: 104px; flex: none; }
+.anel-dominio__fundo { fill: none; stroke: var(--cor-borda); stroke-width: 10; }
+.anel-dominio__cheio { fill: none; stroke: var(--bim); stroke-width: 10; stroke-linecap: round; }
+.anel-dominio .estrela__corpo { stroke-width: 3; }
+.hab-cab__dominio { margin: 0; }
+
+.caminhos { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-2); }
+.caminho { display: grid; justify-items: center; gap: 2px; width: auto; padding: var(--esp-3) var(--esp-1); min-height: 104px; text-align: center; }
+.caminho small { font-family: var(--fonte); font-size: 0.72rem; font-weight: 400; opacity: 0.85; }
+.caminho__icone .icone { width: 30px; height: 30px; }

@@ -14,8 +14,9 @@ import { desafioDisponivel } from './sessao.js';
 const porHabilidade = (dominio) => new Map(dominio.map((d) => [d.habilidade, d]));
 
 function resumoDominio(d) {
-  if (!d || !d.ultimas.length) return { situacao: 'nova', percentual: null, medalha: d?.medalha ?? null, respondidas: 0 };
-  return { situacao: d.situacao, percentual: percentualRecente(d.ultimas), medalha: d.medalha, respondidas: d.total };
+  if (!d || !d.ultimas.length) return { situacao: 'nova', percentual: null, medalha: d?.medalha ?? null, respondidas: 0, ultimas: 0, certasUltimas: 0 };
+  return { situacao: d.situacao, percentual: percentualRecente(d.ultimas), medalha: d.medalha, respondidas: d.total,
+    ultimas: d.ultimas.length, certasUltimas: d.ultimas.filter((u) => u.correta).length };
 }
 
 export async function resumoHome() {
@@ -72,7 +73,7 @@ export async function resumoMapa() {
     let situacao = 'fechada';
     if (aberta) situacao = n === 0 ? 'em_breve' : d.situacao;
     return { ...h, situacao, aberta, questoes: n, temLicao: licoes.some((l) => l.habilidade === h.codigo),
-      percentual: d.percentual, medalha: d.medalha, respondidas: d.respondidas };
+      percentual: d.percentual, medalha: d.medalha, respondidas: d.respondidas, ultimas: d.ultimas, certasUltimas: d.certasUltimas };
   });
   const numeros = [...new Set(itens.map((i) => i.bimestre))].sort((a, b) => a - b);
   return {

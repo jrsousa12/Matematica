@@ -32,6 +32,8 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
   O painel usa isso para avisar quem está com a liberação atrasada.
 - `preferencias`: `letra_grande`, `alto_contraste`, `leitura_voz` e `trilha_adaptada` (verdadeiro ou falso).
   A trilha adaptada é marcada pelo professor; o app só guarda.
+- `loja` (opcional, desde a versão 1.6.8 do app): `dicas`, `protecoes`, `temas` (comprados), `tema` (o do céu) e
+  `compras` (`item`, `preco`, `em`). Serve só para a troca de celular; o painel ignora.
 
 ## 4. Sessões
 

@@ -11,9 +11,9 @@ import { montarLiberacao } from '../motor/liberacao.js';
 export const SCHEMA_VERSION = SCHEMA_VERSION_2;
 
 export async function gerarSnapshot() {
-  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias] = await Promise.all([
+  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja] = await Promise.all([
     obterMeta(), hab.obterMetaConteudo(), repo.obterPerfil(), hab.carregarEstado(), repo.listarSessoes(),
-    repo.listarBadges(), repo.obterExportLog(), repo.obterConfig('preferencias')
+    repo.listarBadges(), repo.obterExportLog(), repo.obterConfig('preferencias'), repo.obterConfig('loja')
   ]);
   return montarSnapshot2({
     quando: isoLocal(),
@@ -27,7 +27,8 @@ export async function gerarSnapshot() {
     dominio: estado.dominio,
     revisao: estado.fila,
     badges,
-    log
+    log,
+    loja
   });
 }
 

@@ -1,4 +1,5 @@
-// Resultado do simulado (Fase 4, parte 4c): acertos por habilidade e revisão das erradas com a explicação.
+// Resultado do simulado (Fase 4, parte 4c; visual V6.10): acertos por habilidade em barras na cor de cada bimestre
+// e revisão das erradas com a explicação.
 
 import { obterQuestaoHab } from '../db/hab-repo.js';
 import { avaliarResposta, respostaCerta } from '../motor/avaliar.js';
@@ -18,10 +19,13 @@ function textoResposta(q, valor) {
   return esc(valor);
 }
 
-function porHabilidade(lista, titulos) {
+function porHabilidade(lista, titulos, bimestres) {
   return `<section class="card pilha-sm"><h2>Acertos por habilidade</h2>
-    <ul class="lista-simples">${lista.map((h) => `<li><strong>${esc(titulos.get(h.habilidade) || h.habilidade)}</strong>:
-      ${h.acertos} de ${h.total}</li>`).join('')}</ul></section>`;
+    <ul class="lista-simples barras-hab">${lista.map((h) => `<li style="--bim: var(--bim-${bimestres.get(h.habilidade) || 1}, var(--cor-primaria))">
+      <div class="linha linha--entre"><strong>${esc(titulos.get(h.habilidade) || h.habilidade)}</strong>
+        <span class="nowrap">${h.acertos} de ${h.total}</span></div>
+      <div class="barra-progresso barra-progresso--bim" aria-hidden="true"><span style="width:${h.total ? Math.round((h.acertos / h.total) * 100) : 0}%"></span></div>
+    </li>`).join('')}</ul></section>`;
 }
 
 async function revisao(erradas) {
@@ -43,10 +47,10 @@ async function revisao(erradas) {
     <ol class="pilha-sm lista-revisao">${itens.join('')}</ol></section>` : '';
 }
 
-// r.simulado: { porHabilidade, erradas }. titulos: Map código → título da habilidade.
-export async function blocoSimulado(r, titulos) {
+// r.simulado: { porHabilidade, erradas }. titulos e bimestres: Map código → título / bimestre da habilidade.
+export async function blocoSimulado(r, titulos, bimestres = new Map()) {
   if (!r.simulado) return '';
   const fim = r.simulado.erradas.length ? await revisao(r.simulado.erradas)
     : '<section class="card card--destaque centro"><h2>Você acertou todas!</h2></section>';
-  return `${porHabilidade(r.simulado.porHabilidade, titulos)}${fim}`;
+  return `${porHabilidade(r.simulado.porHabilidade, titulos, bimestres)}${fim}`;
 }

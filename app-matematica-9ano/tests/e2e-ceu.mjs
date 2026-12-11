@@ -1,0 +1,116 @@
+// Ponta a ponta das telas do céu (V6.6 em diante): mapa com as constelações e a página da habilidade.
+// Uso: servidor na porta 8080 e  node tests/e2e-ceu.mjs [--fotos]  (fotos claro/escuro em ferramentas/saida/fotos-ceu/)
+import { mkdirSync } from 'node:fs';
+import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+
+const { ok, estado } = conferidor();
+const FOTOS = process.argv.includes('--fotos');
+const PASTA = new URL('../../ferramentas/saida/fotos-ceu/', import.meta.url).pathname;
+if (FOTOS) mkdirSync(PASTA, { recursive: true });
+const browser = await chromium.launch();
+
+// Domínio de mentira: algumas dominadas (uma com ouro), algumas em prática.
+const ultimas = (certas, n = 10) => Array.from({ length: n }, (_, i) => ({ questao_id: `x${i}`, correta: i < certas, peso: 1 }));
+const dom = (habilidade, situacao, certas, medalha = null) => ({ habilidade, ultimas: ultimas(certas), total: 12, acertos_total: certas,
+  situacao, medalha, medalha_em: null, inicio: null, ultima_atualizacao: null });
+
+async function pessoa(esquema) {
+  const A = await novaPessoa(browser, '2027-02-15', { colorScheme: esquema });
+  await A.abrir(); await A.cadastrar('Aluno Céu');
+  const habs = (await A.ler('habilidades')).filter((h) => h.bimestre === 1).sort((a, b) => a.ordem - b.ordem).map((h) => h.codigo);
+  await A.gravar('dominio_habilidade', [dom(habs[0], 'dominada', 10, 'ouro'), dom(habs[1], 'dominada', 9, 'prata'),
+    dom(habs[2], 'dominada', 9, 'prata'), dom(habs[3], 'pratica', 6), dom(habs[4], 'reforco', 3)]);
+  return { A, habs };
+}
+
+// ---- Abertura, cadastro em 2 passos e tour (V6.9)
+{
+  const N = await novaPessoa(browser, '2027-02-15');
+  const { page } = N;
+  await N.abrir();
+  ok(await page.locator('.abertura .ceu-mini').count() === 1 && await page.locator('.estrela--apagada').count() === 59, 'abertura: céu do ano apagado');
+  ok(await page.locator('#nome:visible').count() === 0, 'cadastro: passo 1 mostra o aviso, sem o nome');
+  if (FOTOS) await page.screenshot({ path: `${PASTA}light-abertura.png`, fullPage: true });
+  await page.click('#continuar');
+  ok(await page.locator('#nome:visible').count() === 1 && /Passo 2 de 2/.test(await page.locator('#passo').innerText()), 'cadastro: passo 2 pede o nome');
+  await page.fill('#nome', 'Aluna Nova'); await page.check('input[name=aceite]'); await page.click('button[type=submit]');
+  await page.waitForSelector('#tour-proximo');
+  ok(await page.locator('.tour h1').innerText() === 'O céu é o seu ano', 'tour: 1ª tela é o céu');
+  if (FOTOS) await page.screenshot({ path: `${PASTA}light-tour.png`, fullPage: true });
+  await page.click('#tour-proximo'); await page.click('#tour-proximo');
+  ok(await page.locator('#pular-tour').count() === 0 && (await page.locator('#tour-proximo').innerText()).includes('Começar'), 'tour: 3ª tela termina com "Começar"');
+  await page.click('#tour-proximo'); await page.waitForTimeout(500);
+  ok(await page.locator('[data-acao=missao]').count() === 1, 'tour leva ao Início');
+  await page.evaluate(() => { location.hash = '#/rota-que-quebra'; });
+  ok(N.erros.length === 0, `abertura sem erros no console (${N.erros.slice(0, 2).join(' | ')})`);
+  await N.ctx.close();
+}
+
+for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
+  const { A, habs } = await pessoa(esquema);
+  const { page } = A;
+  await A.abrir('#/mapa');
+  if (esquema === 'light') {
+    ok(await page.locator('.constelacao').count() === 4, 'mapa: uma constelação por bimestre');
+    ok(await page.locator('[data-estrela]').count() === (await A.ler('habilidades')).length, 'mapa: uma estrela por habilidade');
+    ok(await page.locator('.estrela--ouro').count() === 1 && await page.locator('.estrela--acesa').count() === 2, 'mapa: estrelas acesas e de ouro');
+    ok(await page.locator('.ceu-linha--ligada').count() === 2, 'mapa: linha liga as dominadas vizinhas');
+    ok(await page.locator('.estrela--apagada').count() > 0, 'mapa: bimestres fechados ficam apagados');
+    ok(await page.locator('a[data-habilidade]').count() === 11, 'mapa: a lista das habilidades continua');
+  }
+  await page.locator(`[data-estrela="${habs[3]}"]`).click();
+  ok(await page.locator('.ceu-cartao').count() === 1, `mapa (${esquema}): tocar na estrela abre o cartão`);
+  await page.waitForTimeout(400);
+  if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-mapa.png`, fullPage: true });
+  await page.locator('.ceu-cartao a', { hasText: 'Abrir' }).click(); await page.waitForTimeout(400);
+  ok(page.url().endsWith(`#/habilidade/${habs[3]}`), 'cartão leva à habilidade');
+  await A.abrir(`#/habilidade/${habs[0]}`);
+  if (esquema === 'light') {
+    ok(await page.locator('.anel-dominio.estrela--ouro').count() === 1, 'habilidade: estrela grande com anel');
+    ok(/Últimas 10: 10 certas/.test(await page.locator('.hab-cab').innerText()), 'habilidade: "Últimas 10: 10 certas"');
+    ok(await page.locator('.caminho').count() === 3, 'habilidade: três caminhos (Aprender, Lembrar, Treinar)');
+    ok(await page.locator('#treinar:not([disabled])').count() === 1, 'habilidade: Treinar ativo');
+  }
+  if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-habilidade.png`, fullPage: true });
+
+  // ---- Loja (V6.7): moedas, compra, tema do céu e dica
+  const prog = await A.ler('progresso', 'aluno');
+  await A.gravar('progresso', [{ ...prog, moedas: 400, xp_total: 600 }]);
+  await A.abrir('#/loja');
+  if (esquema === 'light') {
+    ok(await page.locator('.barra-inferior a[data-aba="loja"]').count() === 1, 'loja: 4º botão da barra');
+    ok(await page.locator('.item-loja').count() === 5 && await page.locator('.item-loja--oferta').count() === 1, 'loja: 5 itens com uma oferta do dia');
+    await page.click('[data-comprar="dica"]'); await page.click('[data-sim]'); await page.waitForTimeout(300);
+    ok((await A.ler('config', 'loja')).value.dicas === 1, 'loja: comprar dica guarda no estoque');
+    ok((await A.ler('progresso', 'aluno')).moedas < 400, 'loja: a compra desconta as moedas');
+    await page.click('[data-comprar="nebulosa"]'); await page.click('[data-sim]'); await page.waitForTimeout(300);
+    ok(await page.evaluate(() => document.documentElement.dataset.temaCeu) === 'nebulosa', 'loja: tema comprado vai para o céu');
+    ok(await page.locator('[data-item="por-do-sol"] .selo-loja--fechado').count() === 1, 'loja: tema de nível alto fica fechado');
+  }
+  if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-loja.png`, fullPage: true });
+  if (esquema === 'light') {
+    const dificil = (await A.ler('questoes_hab')).find((q) => q.tipo === 'multipla_escolha' && q.dificuldade === 'dificil' && q.habilidade === habs[0]);
+    const plano = [{ questao_id: dificil.id, origem: 'treino', habilidade: dificil.habilidade, nivel: 3 }];
+    await A.gravar('config', [{ key: 'sessao_atual', value: { id: 's_dica', tipo: 'treino', data: '2027-02-15', plano, itens: [], corrente: plano[0],
+      habilidade_atual: dificil.habilidade, xp_ganho: 0, moedas_ganhas: 0, dominadas: [], medalhas: [], exibida_em: Date.now() } }]);
+    await A.abrir('#/pratica');
+    await page.click('#usar-dica'); await page.waitForTimeout(300);
+    ok(await page.locator('.alternativa--riscada').count() === 1, 'dica: risca uma alternativa errada');
+    ok(!(await page.locator('.alternativa--riscada').getAttribute('data-valor')).includes(dificil.correta), 'dica: nunca risca a certa');
+    ok((await A.ler('config', 'loja')).value.dicas === 0, 'dica: gasta do estoque');
+  }
+
+  // ---- Perfil (V6.7): brasão, seu céu e selos
+  await A.abrir('#/perfil');
+  if (esquema === 'light') {
+    ok(await page.locator('.brasao').count() === 1, 'perfil: brasão do nível');
+    ok(await page.locator('.ceu-mini [data-estrela]').count() === (await A.ler('habilidades')).length, 'perfil: "Seu céu" com todas as estrelas');
+    ok(await page.locator('.selo--falta').count() > 0 && /Como ganhar/.test(await page.locator('.selo--falta').first().innerText()), 'perfil: conquista que falta mostra como ganhar');
+  }
+  if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-perfil.png`, fullPage: true });
+  ok(A.erros.length === 0, `sem erros no console (${A.erros.slice(0, 3).join(' | ')})`);
+}
+
+await browser.close();
+console.log(estado.falhas ? `\n${estado.falhas} falha(s)` : '\nTodos os testes passaram');
+process.exit(estado.falhas ? 1 : 0);

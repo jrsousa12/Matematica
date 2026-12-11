@@ -10,10 +10,14 @@ import * as pratica from './ui/pratica.js';
 import * as resultado from './ui/resultado.js';
 import * as perfil from './ui/perfil.js';
 import * as configuracoes from './ui/configuracoes.js';
+import * as loja from './ui/loja.js';
+import * as tour from './ui/tour.js';
+import { htmlCarregando, htmlErro } from './ui/estados.js';
 import { obterPerfil } from './db/progress-repo.js';
 
 const ROTAS = {
   onboarding: { modulo: onboarding, titulo: 'Bem-vindo', barra: false },
+  tour: { modulo: tour, titulo: 'Bem-vindo', barra: false },
   home: { modulo: home, titulo: 'Início', barra: true, aba: 'home' },
   mapa: { modulo: mapa, titulo: 'Mapa do ano', barra: true, aba: 'mapa' },
   habilidade: { modulo: habilidade, titulo: 'Habilidade', barra: true, aba: 'mapa' },
@@ -21,6 +25,7 @@ const ROTAS = {
   licao: { modulo: licao, titulo: 'Lição', barra: false },
   pratica: { modulo: pratica, titulo: 'Prática', barra: false },
   resultado: { modulo: resultado, titulo: 'Resultado', barra: false },
+  loja: { modulo: loja, titulo: 'Loja', barra: true, aba: 'loja' },
   perfil: { modulo: perfil, titulo: 'Perfil', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' }
 };
@@ -58,7 +63,7 @@ export async function renderizar() {
   document.getElementById('titulo-pagina').textContent = rota.titulo;
   document.getElementById('topo-extra').textContent = '';
   marcarAba(rota.aba);
-  container.innerHTML = '<p class="carregando">Carregando...</p>';
+  container.innerHTML = htmlCarregando();
   try {
     if (execucao !== renderizando) return;
     await rota.modulo.render(container, params, { navegar });
@@ -66,10 +71,7 @@ export async function renderizar() {
     container.focus({ preventScroll: true });
   } catch (erro) {
     console.error(erro);
-    container.innerHTML = `<div class="card card--alerta pilha-sm">
-      <h2>Algo deu errado</h2>
-      <p>Seu progresso está salvo. Tente voltar ao início.</p>
-      <a class="botao" href="#/home">Voltar ao início</a></div>`;
+    container.innerHTML = htmlErro();
   }
 }
 

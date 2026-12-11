@@ -1,0 +1,70 @@
+// Loja (V6.7): moedas com 3 usos (decisão do professor, plano V6 seção 12). Regras puras, sem banco.
+// Moeda só se ganha estudando; nada é pago com dinheiro. Estoque e temas ficam em config "loja" e vão na exportação.
+//  - dica: risca uma alternativa errada numa questão difícil de múltipla escolha (missão, treino, revisão; nunca
+//    no simulado nem na diagnóstica). A resposta conta normalmente; o uso fica registrado no log de eventos.
+//  - proteção da sequência: guarda a sequência num dia perdido quando a proteção da semana já foi usada.
+//  - temas do céu: trocam as cores do céu; alguns só abrem em níveis mais altos.
+
+export const ITENS = [
+  { id: 'dica', tipo: 'estoque', nome: 'Dica', preco: 30, maximo: 5, icone: 'dica',
+    descricao: 'Risca uma alternativa errada numa questão difícil. Não vale no simulado.' },
+  { id: 'protecao', tipo: 'estoque', nome: 'Proteção da sequência', preco: 50, maximo: 3, icone: 'escudo',
+    descricao: 'Guarda a sua sequência se você perder um dia a mais na semana.' },
+  { id: 'aurora', tipo: 'tema', nome: 'Céu Aurora', preco: 120, nivel: 1, icone: 'estrela', descricao: 'Verde e azul do norte.' },
+  { id: 'nebulosa', tipo: 'tema', nome: 'Céu Nebulosa', preco: 130, nivel: 3, icone: 'estrela', descricao: 'Rosa e violeta.' },
+  { id: 'por-do-sol', tipo: 'tema', nome: 'Céu Pôr do sol', preco: 150, nivel: 5, icone: 'estrela', descricao: 'Laranja e vinho.' }
+];
+
+const CAMPO_ESTOQUE = { dica: 'dicas', protecao: 'protecoes' };
+
+export const lojaVazia = () => ({ dicas: 0, protecoes: 0, temas: [], tema: null, compras: [] });
+export const normalizarLoja = (l) => ({ ...lojaVazia(), ...(l || {}), temas: [...(l?.temas || [])], compras: [...(l?.compras || [])] });
+
+// Oferta do dia: um item com 20% de desconto, o mesmo para todos no mesmo dia (dia = 'AAAA-MM-DD').
+export function ofertaDoDia(dia) {
+  const n = [...String(dia)].reduce((t, c) => (t * 31 + c.charCodeAt(0)) >>> 0, 7);
+  return ITENS[n % ITENS.length].id;
+}
+export const precoHoje = (item, dia) => (ofertaDoDia(dia) === item.id ? Math.round(item.preco * 0.8) : item.preco);
+
+// { ok, motivo } : nivel = nível do aluno; moedas = saldo.
+export function podeComprar(item, { moedas, nivel, loja, dia }) {
+  const l = normalizarLoja(loja);
+  if (item.tipo === 'tema' && l.temas.includes(item.id)) return { ok: false, motivo: 'Você já tem' };
+  if (item.tipo === 'tema' && nivel < item.nivel) return { ok: false, motivo: `Abre no nível ${item.nivel}` };
+  if (item.tipo === 'estoque' && l[CAMPO_ESTOQUE[item.id]] >= item.maximo) return { ok: false, motivo: `Máximo de ${item.maximo}` };
+  if (moedas < precoHoje(item, dia)) return { ok: false, motivo: 'Moedas insuficientes' };
+  return { ok: true, motivo: '' };
+}
+
+// Compra: devolve { progresso, loja } novos (ou lança erro se não pode).
+export function comprar(item, progresso, loja, { nivel, dia, quando }) {
+  const pode = podeComprar(item, { moedas: progresso.moedas || 0, nivel, loja, dia });
+  if (!pode.ok) throw new Error(pode.motivo);
+  const preco = precoHoje(item, dia);
+  const l = normalizarLoja(loja);
+  if (item.tipo === 'estoque') l[CAMPO_ESTOQUE[item.id]] += 1;
+  else { l.temas.push(item.id); l.tema = item.id; }
+  l.compras.push({ item: item.id, preco, em: quando });
+  return { progresso: { ...progresso, moedas: (progresso.moedas || 0) - preco }, loja: l };
+}
+
+// Escolhe o tema do céu (null = céu de sempre). Só temas comprados.
+export function escolherTema(loja, tema) {
+  const l = normalizarLoja(loja);
+  if (tema !== null && !l.temas.includes(tema)) return l;
+  return { ...l, tema };
+}
+
+// Dica: só em questão difícil de múltipla escolha, fora do simulado e da diagnóstica, com estoque.
+export const dicaPermitida = (q, origem, loja) => normalizarLoja(loja).dicas > 0 && q.tipo === 'multipla_escolha'
+  && q.dificuldade === 'dificil' && !['simulado', 'diagnostica'].includes(origem);
+
+// Qual alternativa errada riscar: uma das 3 erradas, sempre a mesma para a mesma questão.
+export function alternativaRiscada(q) {
+  const erradas = ['A', 'B', 'C', 'D'].filter((x) => x !== q.correta);
+  const n = [...String(q.id || '')].reduce((t, c) => (t * 31 + c.charCodeAt(0)) >>> 0, 3);
+  return erradas[n % erradas.length];
+}
+
+export const gastar = (loja, campo, n = 1) => { const l = normalizarLoja(loja); l[campo] = Math.max(0, l[campo] - n); return l; };

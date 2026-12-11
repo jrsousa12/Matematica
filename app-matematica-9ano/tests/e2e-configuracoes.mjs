@@ -31,6 +31,9 @@ await page.click('[data-pref="contraste"][data-valor="sim"]');
 ok(await marca('contraste') === 'alto', 'alto contraste: marca na página');
 await page.click('[data-pref="som"][data-valor="nao"]');
 ok(await pressionado('som', 'nao') === 'true' && await pref('som') === 'nao', 'som desligado e guardado');
+ok(await pressionado('vibracao', 'sim') === 'true', 'vibração vem ligada');
+await page.click('[data-pref="vibracao"][data-valor="nao"]');
+ok(await pref('vibracao') === 'nao', 'vibração desligada e guardada');
 await page.click('[data-letra="grande"]');
 
 await P.abrir('#/configuracoes');

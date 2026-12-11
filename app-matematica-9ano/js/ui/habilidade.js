@@ -1,41 +1,70 @@
-// Página de uma habilidade: situação, medalha, lições, ficha-resumo e treino livre.
+// Página de uma habilidade (V6.6): estrela grande na cor do bimestre com o domínio em anel (0 a 100%),
+// medalha, "Últimas 10: 7 certas" e três caminhos claros: Aprender (lição), Lembrar (ficha) e Treinar.
 
 import { resumoHabilidade } from '../motor/resumos.js';
+import { estadoEstrela } from '../motor/ceu.js';
 import { iniciarTreino, sessaoEmAndamento } from '../motor/sessao.js';
 import { esc, toast, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.js';
+import { ponta } from './ceu-mapa.js';
+import { ICONES } from './icones.js';
+
+const VOLTA = 2 * Math.PI * 52;
+
+function anel(h) {
+  const pct = h.percentual ?? 0;
+  return `<svg class="anel-dominio estrela--${estadoEstrela(h)}" viewBox="0 0 120 120" aria-hidden="true">
+    <circle class="anel-dominio__fundo" cx="60" cy="60" r="52"/>
+    <circle class="anel-dominio__cheio" cx="60" cy="60" r="52" stroke-dasharray="${((pct / 100) * VOLTA).toFixed(1)} ${VOLTA.toFixed(1)}" transform="rotate(-90 60 60)"/>
+    <polygon class="estrela__corpo" points="${ponta(60, 60, 30)}"/></svg>`;
+}
+
+function caminho(rotulo, detalhe, icone, attrs, classe = 'botao--secundario') {
+  return `<${attrs.startsWith('href') ? 'a' : 'button'} class="botao ${classe} caminho" ${attrs}>
+    <span class="caminho__icone" aria-hidden="true">${icone || ''}</span><span>${rotulo}</span><small>${detalhe}</small>
+  </${attrs.startsWith('href') ? 'a' : 'button'}>`;
+}
 
 export async function render(container, params, { navegar }) {
   const h = await resumoHabilidade(params[0]);
   if (!h) return navegar('mapa');
-  const pct = h.percentual === null ? 'Ainda sem respostas' : `${h.percentual}% de acerto nas últimas 10`;
-  const barra = h.percentual === null ? '' : `<div class="barra-progresso barra-progresso--dominio" aria-hidden="true">
-    <span style="width:${h.percentual}%"></span></div>`;
   const podeTreinar = h.aberta && h.questoes > 0;
+  const dominio = h.percentual === null ? 'Ainda sem respostas' : `${h.percentual}% de domínio`;
+  const ultimas = h.ultimas ? `Últimas ${h.ultimas}: ${h.certasUltimas} ${h.certasUltimas === 1 ? 'certa' : 'certas'}` : '';
+  const primeira = h.licoes[0];
   container.innerHTML = `
-    <div class="pilha grade-2">
-      <section class="card pilha-sm">
-        <span class="rotulo">${esc(h.codigo)} · ${NOME_BIMESTRE[h.bimestre]} ${htmlMedalha(h.medalha)}</span>
-        <h1>${esc(h.titulo)}</h1>
-        <p class="pequeno suave">${NOME_SITUACAO[h.situacao]} · ${pct}</p>${barra}
-        <p class="pequeno suave">${h.questoes} questões${h.revisoes ? ` · ${h.revisoes} em revisão` : ''}</p>
+    <div class="pilha grade-2" style="--bim: var(--bim-${h.bimestre}, var(--cor-primaria))">
+      <section class="card pilha-sm hab-cab">
+        <div class="hab-cab__topo">${anel(h)}
+          <div class="pilha-sm">
+            <span class="rotulo">${esc(h.codigo)} · ${NOME_BIMESTRE[h.bimestre]} ${htmlMedalha(h.medalha)}</span>
+            <h1>${esc(h.titulo)}</h1>
+          </div>
+        </div>
+        <p class="hab-cab__dominio"><strong>${dominio}</strong> · ${NOME_SITUACAO[h.situacao]}</p>
+        ${ultimas ? `<p class="pequeno suave">${ultimas}${h.revisoes ? ` · ${h.revisoes} em revisão` : ''}</p>` : ''}
         ${h.situacao === 'reforco' ? '<p class="pequeno">Dica: reveja a lição antes de treinar.</p>' : ''}
-        ${podeTreinar ? '<button class="botao" id="treinar">Treinar esta habilidade</button>'
-    : '<p class="pequeno suave">O treino abre quando a habilidade estiver liberada e tiver questões.</p>'}
       </section>
       <section class="card pilha-sm">
-        <h2>Lições</h2>
-        ${h.licoes.length ? `<ul class="lista-licoes" role="list">${h.licoes.map((l) => `
-          <li><a class="botao botao--fantasma" href="#/licao/${l.id}">${esc(l.titulo)}</a></li>`).join('')}</ul>
-          <a class="botao botao--secundario" href="#/ficha/${h.codigo}">Ficha-resumo</a>`
-    : '<p class="pequeno suave">A lição desta habilidade ainda não foi publicada.</p>'}
+        <h2>Seus caminhos</h2>
+        <div class="caminhos">
+          ${primeira ? caminho('Aprender', 'Lição', ICONES.livro, `href="#/licao/${esc(primeira.id)}"`)
+    : caminho('Aprender', 'Lição em breve', ICONES.livro, 'disabled')}
+          ${primeira ? caminho('Lembrar', 'Ficha-resumo', ICONES.lapis, `href="#/ficha/${esc(h.codigo)}"`)
+    : caminho('Lembrar', 'Ficha em breve', ICONES.lapis, 'disabled')}
+          ${caminho('Treinar', podeTreinar ? `${h.questoes} questões` : 'Ainda fechado', ICONES.alvo, `id="treinar" ${podeTreinar ? '' : 'disabled'}`, '')}
+        </div>
+        ${h.licoes.length > 1 ? `<h3 class="rotulo">Todas as lições</h3><ul class="lista-licoes" role="list">${h.licoes.map((l) => `
+          <li><a class="botao botao--fantasma botao--compacto" href="#/licao/${esc(l.id)}">${esc(l.titulo)}</a></li>`).join('')}</ul>` : ''}
+        ${podeTreinar ? '' : '<p class="pequeno suave">O treino abre quando a habilidade estiver liberada e tiver questões.</p>'}
       </section>
       <a class="botao botao--fantasma grade-2__inteiro" href="#/mapa">Voltar ao mapa</a>
     </div>`;
-  container.querySelector('#treinar')?.addEventListener('click', async (e) => {
-    e.target.disabled = true;
-    if (await sessaoEmAndamento()) { toast('Termine a sessão em andamento antes de começar um treino.'); e.target.disabled = false; return; }
+  container.querySelector('#treinar:not([disabled])')?.addEventListener('click', async (e) => {
+    const b = e.currentTarget;
+    b.disabled = true;
+    if (await sessaoEmAndamento()) { toast('Termine a sessão em andamento antes de começar um treino.'); b.disabled = false; return; }
     const s = await iniciarTreino(h.codigo);
-    if (!s) { toast('Não há questões disponíveis agora.'); e.target.disabled = false; return; }
+    if (!s) { toast('Não há questões disponíveis agora.'); b.disabled = false; return; }
     navegar('pratica');
   });
 }

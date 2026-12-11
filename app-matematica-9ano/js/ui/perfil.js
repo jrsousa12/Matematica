@@ -1,6 +1,9 @@
-// Perfil: badges, estatisticas e exportacao (download, compartilhar ou copiar JSON).
+// Perfil (V6.7): brasão do nível, "Seu céu" (miniatura do mapa), estatísticas, conquistas em selos (as que faltam
+// em silhueta, com a dica de como ganhar) e exportação (download, compartilhar ou copiar JSON).
 
-import { resumoPerfil } from '../motor/resumos.js';
+import { resumoPerfil, resumoMapa } from '../motor/resumos.js';
+import { brasao, selo } from './brasoes.js';
+import { htmlCeuMini } from './ceu-mapa.js';
 import * as snap from '../export/snapshot.js';
 import { esc, abrirModal, toast, formatarNumero } from './comum.js';
 import { formatarDiaBr } from '../util/datas.js';
@@ -9,9 +12,10 @@ import { nomeDoNivel } from './visual.js';
 
 function badgesHtml(badges) {
   return `<div class="badges">${badges.map((b) => `
-    <div class="badge ${b.conquistada ? 'badge--conquistada' : ''}">
-      <strong>${esc(b.titulo)}</strong>${esc(b.descricao)}
-      ${b.conquistada ? `<br><span class="suave">${formatarDiaBr(b.conquistada_em)}</span>` : ''}
+    <div class="badge selo ${b.conquistada ? 'badge--conquistada' : 'selo--falta'}">
+      ${selo(b.conquistada)}<strong>${esc(b.titulo)}</strong>
+      <span>${b.conquistada ? esc(b.descricao) : `Como ganhar: ${esc(b.descricao)}`}</span>
+      ${b.conquistada ? `<span class="suave">${formatarDiaBr(b.conquistada_em)}</span>` : ''}
     </div>`).join('')}</div>`;
 }
 
@@ -74,7 +78,8 @@ async function abrirExportacao(aoConcluir) {
 }
 
 export async function render(container, params, ctx) {
-  const r = await resumoPerfil();
+  const [r, mapa] = await Promise.all([resumoPerfil(), resumoMapa()]);
+  const nome = nomeDoNivel(r.nivel.nivel);
   const ultima = r.exportacao.ultima_exportacao;
   container.innerHTML = `
     <div class="pilha grade-2">
@@ -85,8 +90,20 @@ export async function render(container, params, ctx) {
             aria-label="Configurações">${ICONES.engrenagem}</a>
         </div>
         <p class="pequeno suave">Turma ${esc(r.perfil.turma_codigo)}</p>
-        <p class="pequeno">Nível <strong>${r.nivel.nivel}</strong> (${nomeDoNivel(r.nivel.nivel)}) · ${formatarNumero(r.progresso.xp_total)} XP ·
-          ${formatarNumero(r.progresso.moedas)} moedas</p>
+        <div class="nivel-perfil">${brasao(r.nivel.nivel, nome)}
+          <div class="pilha-sm">
+            <strong class="nivel-perfil__nome">${nome} · nível ${r.nivel.nivel}</strong>
+            <div class="barra-progresso" aria-hidden="true"><span style="width:${r.nivel.percentual}%"></span></div>
+            <span class="pequeno">${r.nivel.faltam ? `Faltam ${formatarNumero(r.nivel.faltam)} XP para o nível ${r.nivel.nivel + 1}` : 'Nível máximo!'}</span>
+            <span class="pequeno suave">${formatarNumero(r.progresso.xp_total)} XP · ${formatarNumero(r.progresso.moedas)} moedas</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card pilha-sm">
+        <h2>Seu céu</h2>
+        ${htmlCeuMini(mapa.bimestres)}
+        <a class="botao botao--secundario botao--compacto" href="#/mapa">Ver o mapa</a>
       </section>
 
       <section class="card pilha-sm">

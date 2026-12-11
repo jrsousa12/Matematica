@@ -1,6 +1,7 @@
-// Sons do app (V6.3a, guia V6.1): feitos no próprio aparelho com o Web Audio, sem arquivos de áudio.
+// Sons e vibração do app (V6.3a e V6.8, guia V6.1): sons feitos no próprio aparelho com o Web Audio, sem arquivos
+// de áudio; vibração curtinha no acerto, no nível e no domínio (só onde o aparelho vibra, como o Android).
 // Ligados por padrão (Configurações). Simulado e diagnóstica ficam sempre em silêncio. Volume baixo.
-// `planoDoSom` é pura (testada com node --test); `tocar` é a única parte que usa o navegador.
+// `planoDoSom` e `planoVibracao` são puras (testadas com node --test); `tocar` e `vibrar` usam o navegador.
 
 import { lerPreferencia } from '../db/preferencias.js';
 
@@ -18,7 +19,15 @@ export function planoDoSom(evento, seguidas = 1) {
   if (evento === 'erro') return [{ f: 196, t: 0, d: 0.32, tipo: 'triangle' }, { f: 165, t: 0.12, d: 0.36, tipo: 'triangle' }];
   if (evento === 'moedas') return [0, 1, 2].map((i) => ({ f: 1318.5 + i * 160, t: i * 0.07, d: 0.12, tipo: 'sine' }));
   if (evento === 'nivel') return [523.25, 659.25, 783.99, 1046.5].map((f, i) => ({ f, t: i * 0.12, d: i === 3 ? 0.5 : 0.18, tipo: 'triangle' }));
+  if (evento === 'dominio') {
+    return [[523.25, 0], [783.99, 0.1], [1046.5, 0.2], [1318.5, 0.3], [1568, 0.42]].map(([f, t], i) => ({ f, t, d: i === 4 ? 0.6 : 0.16, tipo: 'sine' }));
+  }
   return [];
+}
+
+// Vibração (milissegundos ligado, desligado, ligado...): curtinha no acerto; nada no erro (sem punir).
+export function planoVibracao(evento) {
+  return { acerto: [25], nivel: [40, 60, 40], dominio: [50, 50, 50, 50, 120] }[evento] || [];
 }
 
 // Só toca se o aluno deixou o som ligado e a sessão não é uma prova.
@@ -52,7 +61,17 @@ export function tocar(evento, seguidas = 1) {
   }
 }
 
-// Toca só quando permitido; `sessao` decide o silêncio do simulado.
+const ehProva = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo'].includes(sessao?.tipo);
+export const vibracaoPermitida = (sessao) => lerPreferencia('vibracao') && !ehProva(sessao);
+
+export function vibrar(evento) {
+  const padrao = planoVibracao(evento);
+  if (!padrao.length || typeof navigator === 'undefined' || !navigator.vibrate) return;
+  try { navigator.vibrate(padrao); } catch (e) { /* aparelho sem vibração */ }
+}
+
+// Toca e vibra só quando permitido; `sessao` decide o silêncio do simulado.
 export function tocarSe(sessao, evento, seguidas) {
   if (somPermitido(sessao)) tocar(evento, seguidas);
+  if (vibracaoPermitida(sessao)) vibrar(evento);
 }

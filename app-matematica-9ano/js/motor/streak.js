@@ -29,12 +29,14 @@ export function aplicarViradaSemanal(progresso, diaHoje) {
 }
 
 // Percorre os dias perdidos ate ONTEM, consumindo freezes ou zerando o streak.
-export function avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo = true) {
+// protecoes: quantas "Proteção da sequência" (Loja, V6.7) o aluno tem; cada uma cobre um dia a mais na semana.
+export function avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo = true, protecoes = 0) {
   let p = { ...progresso, dias_congelados: [...(progresso.dias_congelados || [])] };
   const congeladosAntes = p.dias_congelados.length;
   if (!p.streak_atual || !p.ultima_missao_data) {
-    return { progresso: aplicarViradaSemanal(p, diaHoje), freezesConsumidos: 0, quebrou: false };
+    return { progresso: aplicarViradaSemanal(p, diaHoje), freezesConsumidos: 0, quebrou: false, protecoesUsadas: 0 };
   }
+  let protecoesUsadas = 0;
   const ontem = somarDias(diaHoje, -1);
   let dia = somarDias(ultimoDiaCoberto(p), 1);
   let quebrou = false;
@@ -42,6 +44,9 @@ export function avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo = true) {
     const semana = semanaIso(dia);
     if (freezeAtivo && freezesNaSemana(p.dias_congelados, semana) < 1) {
       p.dias_congelados.push(dia);
+    } else if (protecoesUsadas < protecoes) {
+      p.dias_congelados.push(dia);
+      protecoesUsadas += 1;
     } else {
       p.streak_atual = 0;
       quebrou = true;
@@ -49,14 +54,15 @@ export function avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo = true) {
     }
     dia = somarDias(dia, 1);
   }
-  const freezesConsumidos = quebrou ? 0 : p.dias_congelados.length - congeladosAntes;
+  const freezesConsumidos = quebrou ? 0 : p.dias_congelados.length - congeladosAntes - protecoesUsadas;
+  if (quebrou) protecoesUsadas = 0; // não gasta proteção se a sequência quebrou mesmo assim
   p = aplicarViradaSemanal(p, diaHoje);
-  return { progresso: p, freezesConsumidos, quebrou };
+  return { progresso: p, freezesConsumidos, quebrou, protecoesUsadas };
 }
 
 // Registra uma missao concluida hoje. Retorna se foi a primeira missao do dia.
-export function registrarMissao(progresso, diaHoje, freezeAtivo = true) {
-  const { progresso: avaliado } = avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo);
+export function registrarMissao(progresso, diaHoje, freezeAtivo = true, protecoes = 0) {
+  const { progresso: avaliado, protecoesUsadas } = avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo, protecoes);
   const p = { ...avaliado };
   const primeiraDoDia = p.ultima_missao_data !== diaHoje;
   if (primeiraDoDia) {
@@ -64,7 +70,7 @@ export function registrarMissao(progresso, diaHoje, freezeAtivo = true) {
     p.ultima_missao_data = diaHoje;
   }
   p.streak_recorde = Math.max(p.streak_recorde || 0, p.streak_atual);
-  return { progresso: p, primeiraDoDia };
+  return { progresso: p, primeiraDoDia, protecoesUsadas };
 }
 
 // Situacao do streak para exibicao na Home.

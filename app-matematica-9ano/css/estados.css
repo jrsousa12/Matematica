@@ -1,0 +1,25 @@
+/* Estados especiais, abertura e tour (V6.9). Só var(); a estrela que gira some com "menos movimento". */
+
+.estado { display: grid; justify-items: center; gap: var(--esp-2); padding: var(--esp-6, 32px) var(--esp-4); text-align: center; }
+.estado h2, .estado p { margin: 0; }
+.estado__desenho { width: 88px; height: 88px; }
+.estado__gira { transform-box: fill-box; transform-origin: center; animation: estado-gira 1.4s linear infinite; }
+@keyframes estado-gira { to { transform: rotate(360deg); } }
+.estado--erro { color: var(--cor-texto); }
+
+/* Abertura: céu do ano apagado, nome e frase */
+.abertura .ceu-mini, .tour .ceu-mini { max-width: 360px; margin: 0 auto; background: transparent; }
+.abertura h1 { font-size: var(--texto-xl, 2rem); margin: var(--esp-2) 0 0; }
+.passo-cadastro { color: var(--cor-texto-suave); font-weight: 700; }
+
+/* Tour de 3 telas */
+.tour { min-height: 70vh; align-content: center; }
+.tour__pontos { justify-content: center; }
+.tour__desenho { display: grid; place-items: center; min-height: 180px; }
+.tour__icone .icone { width: 120px; height: 120px; }
+
+/* Simulado em modo prova (V6.10): progresso em quadradinhos neutros, sem brilho; barras por habilidade no resultado */
+:root[data-visual="ceu"] .modo-prova .pontos span { clip-path: none; border-radius: 3px; width: 14px; height: 14px; animation: none; }
+:root[data-visual="ceu"] .modo-prova .pontos .atual { background: var(--cor-texto-suave); }
+.barras-hab li { display: grid; gap: var(--esp-1); }
+.barra-progresso--bim > span { background: var(--bim); }

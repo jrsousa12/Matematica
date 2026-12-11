@@ -8,6 +8,8 @@ import { rotinaDiaria } from './motor/sessao-fim.js';
 import { iniciarRouter, renderizar } from './router.js';
 import { aplicarLetra, aplicarPreferencias } from './ui/ajustes.js';
 import { aplicarVisual } from './ui/visual.js';
+import { aplicarTemaGuardado } from './db/loja-repo.js';
+import { observarRedeEAtualizacao } from './ui/estados.js';
 import { hoje } from './util/datas.js';
 
 export const APP_VERSION = '1.5.0';
@@ -34,6 +36,7 @@ async function executarRotina() {
   if (!(await obterPerfil())) return;
   diaDaRotina = hoje();
   await rotinaDiaria();
+  aplicarTemaGuardado();
 }
 
 // Se o app ficar aberto de um dia para o outro, refaz a rotina ao voltar.
@@ -52,6 +55,7 @@ async function boot() {
   aplicarLetra();
   aplicarPreferencias();
   registrarServiceWorker();
+  observarRedeEAtualizacao();
   await pedirPersistencia();
   try {
     await carregarConteudo(APP_VERSION);

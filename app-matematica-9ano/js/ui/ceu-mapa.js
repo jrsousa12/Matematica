@@ -1,0 +1,74 @@
+// Céu do mapa (V6.6): uma constelação por bimestre, uma estrela por habilidade (posições em js/motor/ceu.js).
+// Tocar numa estrela abre um cartão com o nome, o domínio e os caminhos. A lista do mapa continua embaixo
+// (para quem prefere ler e para leitor de tela); por isso as estrelas ficam fora da leitura em voz alta.
+
+import { constelacao, estadoEstrela, linhaLigada, contagemBimestre } from '../motor/ceu.js';
+import { esc, NOME_BIMESTRE, NOME_SITUACAO, htmlMedalha } from './comum.js';
+
+export const ponta = (x, y, r) => Array.from({ length: 10 }, (_, i) => {
+  const a = -Math.PI / 2 + (i * Math.PI) / 5;
+  const raio = i % 2 ? r * 0.45 : r;
+  return `${(x + raio * Math.cos(a)).toFixed(2)},${(y + raio * Math.sin(a)).toFixed(2)}`;
+}).join(' ');
+
+function estrela(h, p, estado) {
+  const halo = estado === 'acesa' || estado === 'ouro' ? `<circle class="estrela__halo" cx="${p.x}" cy="${p.y}" r="4.6"/>` : '';
+  const anel = estado === 'ouro' ? `<circle class="estrela__anel" cx="${p.x}" cy="${p.y}" r="4.2"/>` : '';
+  const r = estado === 'apagada' ? 1.8 : 2.8;
+  return `<g class="estrela estrela--${estado}" data-estrela="${esc(h.codigo)}">
+    <circle class="estrela__toque" cx="${p.x}" cy="${p.y}" r="5.5"/>${halo}${anel}
+    <polygon class="estrela__corpo" points="${ponta(p.x, p.y, r)}"/></g>`;
+}
+
+export function htmlCeu(bimestres) {
+  return `<div class="ceu-mapa">${bimestres.map((b) => {
+    const pos = constelacao(b.habilidades.length, b.numero);
+    const estados = b.habilidades.map(estadoEstrela);
+    const c = contagemBimestre(b.habilidades);
+    const linhas = pos.slice(1).map((p, i) => `<line class="ceu-linha${linhaLigada(estados[i], estados[i + 1]) ? ' ceu-linha--ligada' : ''}"
+      x1="${pos[i].x}" y1="${pos[i].y}" x2="${p.x}" y2="${p.y}"/>`).join('');
+    return `<section class="constelacao${c.abertas ? '' : ' constelacao--fechada'}" style="--bim: var(--bim-${b.numero}, var(--cor-primaria))" data-bimestre="${b.numero}">
+      <div class="constelacao__cab"><h2>${NOME_BIMESTRE[b.numero] || `Bimestre ${b.numero}`}</h2>
+        <span class="pequeno">${c.abertas ? `${c.acesas} de ${c.total} acesas` : 'Ainda fechado'}</span></div>
+      <svg class="constelacao__svg" viewBox="0 0 100 60" aria-hidden="true">${linhas}${b.habilidades.map((h, i) => estrela(h, pos[i], estados[i])).join('')}</svg>
+      <div class="constelacao__cartao"></div></section>`;
+  }).join('')}</div>`;
+}
+
+function cartao(h) {
+  const dominio = h.percentual === null ? NOME_SITUACAO[h.situacao] : `${NOME_SITUACAO[h.situacao]} · ${h.percentual}% de acerto`;
+  const caminhos = h.aberta ? `<div class="linha">
+      <a class="botao botao--compacto" href="#/habilidade/${esc(h.codigo)}">Abrir</a>
+      ${h.temLicao ? `<a class="botao botao--secundario botao--compacto" href="#/ficha/${esc(h.codigo)}">Ficha</a>` : ''}</div>`
+    : '<p class="pequeno suave">Abre quando o professor liberar.</p>';
+  return `<div class="card pilha-sm ceu-cartao">
+    <span class="rotulo">${esc(h.codigo)} ${htmlMedalha(h.medalha)}</span>
+    <strong>${esc(h.titulo)}</strong><span class="pequeno suave">${esc(dominio)}</span>${caminhos}</div>`;
+}
+
+// Liga o toque nas estrelas: um cartão aberto por vez, embaixo da constelação.
+export function ligarCeu(raiz, bimestres) {
+  const porCodigo = new Map(bimestres.flatMap((b) => b.habilidades).map((h) => [h.codigo, h]));
+  raiz.querySelectorAll('[data-estrela]').forEach((g) => g.addEventListener('click', () => {
+    const ja = g.classList.contains('estrela--escolhida');
+    raiz.querySelectorAll('.estrela--escolhida').forEach((e) => e.classList.remove('estrela--escolhida'));
+    raiz.querySelectorAll('.constelacao__cartao').forEach((c) => { c.innerHTML = ''; });
+    if (ja) return;
+    g.classList.add('estrela--escolhida');
+    g.closest('.constelacao').querySelector('.constelacao__cartao').innerHTML = cartao(porCodigo.get(g.dataset.estrela));
+  }));
+}
+
+// "Seu céu" do Perfil: as 4 constelações pequenas, numa figura só (sem toque).
+export function htmlCeuMini(bimestres) {
+  const grupos = bimestres.map((b, k) => {
+    const pos = constelacao(b.habilidades.length, b.numero);
+    const estados = b.habilidades.map(estadoEstrela);
+    const linhas = pos.slice(1).map((p, i) => `<line class="ceu-linha${linhaLigada(estados[i], estados[i + 1]) ? ' ceu-linha--ligada' : ''}"
+      x1="${pos[i].x}" y1="${pos[i].y}" x2="${p.x}" y2="${p.y}"/>`).join('');
+    const estrelas = b.habilidades.map((h, i) => estrela(h, pos[i], estados[i])).join('');
+    return `<g transform="translate(${(k % 2) * 104} ${Math.floor(k / 2) * 64})" style="--bim: var(--bim-${b.numero}, var(--cor-primaria))">${linhas}${estrelas}</g>`;
+  }).join('');
+  const acesas = bimestres.flatMap((b) => b.habilidades.map(estadoEstrela)).filter((e) => e === 'acesa' || e === 'ouro').length;
+  return `<svg class="ceu-mini" viewBox="-4 0 212 128" role="img" aria-label="Seu céu: ${acesas} estrelas acesas">${grupos}</svg>`;
+}

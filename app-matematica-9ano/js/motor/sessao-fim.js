@@ -9,6 +9,14 @@ import { resultadoDiagnostica } from './missao.js';
 import { resumoSimulado } from './simulado.js';
 import { habilidadeAtual } from './liberacao.js';
 import * as gami from './gamification.js';
+import { normalizarLoja, gastar } from './loja.js';
+
+// Proteções da sequência compradas na Loja (V6.7): gasta as usadas e registra o evento.
+async function gastarProtecoes(loja, usadas) {
+  if (!usadas) return;
+  await repo.definirConfig('loja', gastar(loja, 'protecoes', usadas));
+  await repo.registrarEvento('protecao_usada', { dias: usadas });
+}
 
 async function badgesNovas(contexto) {
   const ja = (await repo.listarBadges()).filter((b) => b.conquistada).map((b) => b.id);
@@ -20,7 +28,9 @@ export async function rotinaDiaria() {
   const dia = hoje();
   const estado = await hab.carregarEstado();
   const freezeAtivo = await repo.obterConfig('freeze_automatico');
-  const av = avaliarDiasPerdidos(estado.progresso, dia, freezeAtivo);
+  const loja = normalizarLoja(await repo.obterConfig('loja'));
+  const av = avaliarDiasPerdidos(estado.progresso, dia, freezeAtivo, loja.protecoes);
+  await gastarProtecoes(loja, av.protecoesUsadas);
   if (av.freezesConsumidos) await repo.registrarEvento('freeze_consumido', { dias: av.freezesConsumidos });
   if (av.quebrou) await repo.registrarEvento('streak_quebrado', { data: dia });
   const comQuestao = new Set(estado.questoes.filter((q) => q.uso !== 'diagnostica').map((q) => q.habilidade));
@@ -52,7 +62,9 @@ export async function concluirSessao(sessao) {
   let diagnostica = null;
 
   if (missao) {
-    const r = registrarMissao(progresso, dia, await repo.obterConfig('freeze_automatico'));
+    const loja = normalizarLoja(await repo.obterConfig('loja'));
+    const r = registrarMissao(progresso, dia, await repo.obterConfig('freeze_automatico'), loja.protecoes);
+    await gastarProtecoes(loja, r.protecoesUsadas);
     progresso = r.progresso;
     primeiraDoDia = r.primeiraDoDia;
     xpExtra += gami.XP.missao + (primeiraDoDia ? gami.bonusStreak(progresso.streak_atual) : 0);

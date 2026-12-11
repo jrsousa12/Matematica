@@ -76,3 +76,17 @@ test('situacaoStreak', () => {
   assert.equal(situacaoStreak(base, '2026-02-16'), 'feito_hoje');
   assert.equal(situacaoStreak(base, '2026-02-17'), 'pendente_hoje');
 });
+
+test('proteção da Loja cobre o 2º dia perdido na semana', () => {
+  const r = avaliarDiasPerdidos(base, '2026-02-19', true, 1);
+  assert.equal(r.quebrou, false);
+  assert.equal(r.progresso.streak_atual, 4);
+  assert.equal(r.protecoesUsadas, 1);
+  assert.equal(r.freezesConsumidos, 1);
+});
+
+test('proteção não é gasta quando a sequência quebra mesmo assim', () => {
+  const r = avaliarDiasPerdidos(base, '2026-02-20', true, 1);
+  assert.equal(r.quebrou, true);
+  assert.equal(r.protecoesUsadas, 0);
+});

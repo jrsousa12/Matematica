@@ -34,10 +34,13 @@ export async function novaPessoa(browser, diaInicial, opcoes = {}) {
     const q = indexedDB.open('app_matematica_9ano');
     q.onsuccess = () => { const t = q.result.transaction(l, 'readwrite');
       rs.forEach((r) => t.objectStore(l).put(r)); t.oncomplete = res; }; }), [loja, registros]);
+  // Cadastro em 2 passos (V6.9) e tour pulado.
   const cadastrar = async (nome) => {
+    if (await page.locator('#continuar:visible').count()) await page.click('#continuar');
     await page.fill('#nome', nome);
     await page.check('input[name=aceite]'); await page.click('button[type=submit]');
-    await page.waitForTimeout(700);
+    await page.waitForTimeout(500);
+    if (await page.locator('#pular-tour').count()) { await page.click('#pular-tour'); await page.waitForTimeout(400); }
   };
   // Responde a questão que está na tela. certa = true acerta; false erra de propósito. Devolve a questão.
   const responder = async (certa = true) => {

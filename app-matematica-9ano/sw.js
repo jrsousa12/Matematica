@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.6.6';
+const VERSAO = 'mat9-v1.7.0';
 
 const ARQUIVOS = [
   './',
@@ -26,6 +26,9 @@ const ARQUIVOS = [
   'css/inicio.css',
   'css/questao.css',
   'css/licao.css',
+  'css/mapa-ceu.css',
+  'css/loja.css',
+  'css/estados.css',
   'css/questao-ceu.css',
   'css/telas-grandes.css',
   'css/visual-ceu.css',
@@ -37,6 +40,7 @@ const ARQUIVOS = [
   'js/db/schema.js',
   'js/db/seed.js',
   'js/db/seed-2027.js',
+  'js/db/loja-repo.js',
   'js/db/progress-repo.js',
   'js/db/preferencias.js',
   'js/db/hab-repo.js',
@@ -51,6 +55,8 @@ const ARQUIVOS = [
   'js/motor/liberacao.js',
   'js/motor/licao.js',
   'js/motor/ficha.js',
+  'js/motor/ceu.js',
+  'js/motor/loja.js',
   'js/motor/avaliar.js',
   'js/motor/migracao-2027.js',
   'js/motor/gamification.js',
@@ -75,6 +81,11 @@ const ARQUIVOS = [
   'js/ui/licao.js',
   'js/ui/licao-telas.js',
   'js/ui/ficha-imagem.js',
+  'js/ui/ceu-mapa.js',
+  'js/ui/loja.js',
+  'js/ui/brasoes.js',
+  'js/ui/estados.js',
+  'js/ui/tour.js',
   'js/ui/pratica.js',
   'js/ui/som.js',
   'js/ui/antes-missao.js',

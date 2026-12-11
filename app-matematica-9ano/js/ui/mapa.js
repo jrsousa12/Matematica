@@ -1,10 +1,12 @@
-// Mapa do ano: as habilidades de cada bimestre, abertas ou fechadas, com domínio e medalha.
+// Mapa do ano: o céu com uma constelação por bimestre (V6.6, ceu-mapa.js) e, embaixo, a lista das habilidades
+// de cada bimestre, abertas ou fechadas, com domínio e medalha.
 // Também aceita o código de liberação digitado pelo aluno (quando o professor não usa o calendário).
 
 import { resumoMapa } from '../motor/resumos.js';
 import { aceitarCodigo } from '../db/hab-repo.js';
 import { esc, toast, NOME_BIMESTRE, NOME_SITUACAO, htmlMedalha } from './comum.js';
 import { ICONES } from './icones.js';
+import { htmlCeu, ligarCeu } from './ceu-mapa.js';
 
 function itemHabilidade(h, atual) {
   const detalhe = h.percentual === null ? NOME_SITUACAO[h.situacao] : `${NOME_SITUACAO[h.situacao]} · ${h.percentual}% de acerto`;
@@ -30,8 +32,10 @@ export async function render(container, params, ctx) {
     <div class="pilha">
       <div class="pilha-sm">
         <h1>Mapa do ano</h1>
-        <p class="suave pequeno">Cada habilidade abre quando o professor libera. Domine uma para ganhar a medalha de prata.</p>
+        <p class="suave pequeno">Cada estrela é uma habilidade. Ela acende quando você domina a habilidade. Toque numa estrela.</p>
       </div>
+      ${htmlCeu(mapa.bimestres)}
+      <h2 class="rotulo">Todas as habilidades</h2>
       <div class="mapa">
         ${mapa.bimestres.map((b) => `
           <section class="pilha-sm">
@@ -52,6 +56,7 @@ export async function render(container, params, ctx) {
       </form>
     </div>`;
 
+  ligarCeu(container, mapa.bimestres);
   container.querySelector('#form-codigo').addEventListener('submit', async (e) => {
     e.preventDefault();
     const r = await aceitarCodigo(e.target.codigo.value);

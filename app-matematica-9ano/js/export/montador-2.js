@@ -21,7 +21,8 @@ function limpar(registro) {
 const escolher = (obj, campos) => Object.fromEntries(campos.map((c) => [c, obj[c] ?? null]));
 
 // dados: { quando, meta, perfil, progresso, liberacao, preferencias, sessoes, respostas,
-//          resumo, dominio, revisao, badges, log }. Listas ausentes viram listas vazias.
+//          resumo, dominio, revisao, badges, log, loja }. Listas ausentes viram listas vazias.
+// loja (V6.7, opcional): estoque e temas comprados, para voltarem na troca de celular; o painel ignora.
 export function montarSnapshot2(dados) {
   const { quando, meta = {}, perfil, progresso, log = {} } = dados;
   const lista = (nome) => (dados[nome] || []).map(limpar);
@@ -41,7 +42,8 @@ export function montarSnapshot2(dados) {
     dominio_habilidade: lista('dominio'),
     revisao: lista('revisao'),
     badges: lista('badges').filter((b) => b.conquistada !== false),
-    export_log: { ultima_exportacao: quando, total_exportacoes: (log.total_exportacoes || 0) + 1 }
+    export_log: { ultima_exportacao: quando, total_exportacoes: (log.total_exportacoes || 0) + 1 },
+    ...(dados.loja ? { loja: dados.loja } : {})
   };
 }
 

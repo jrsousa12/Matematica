@@ -135,3 +135,13 @@
     --fig-suave: #1d2f5e;
   }
 }
+
+/* Temas do céu comprados na Loja (V6.7): só trocam as 3 cores do céu (sempre escuras: o texto claro segue legível) */
+:root[data-visual="ceu"] {
+  --tema-aurora-1: #03222b; --tema-aurora-2: #0a4250; --tema-aurora-3: #0f6650;
+  --tema-nebulosa-1: #1a0b33; --tema-nebulosa-2: #3d1259; --tema-nebulosa-3: #6b1f6e;
+  --tema-por-do-sol-1: #2a0d1f; --tema-por-do-sol-2: #5a1a2e; --tema-por-do-sol-3: #8a3a1f;
+}
+:root[data-visual="ceu"][data-tema-ceu="aurora"] { --ceu-1: var(--tema-aurora-1); --ceu-2: var(--tema-aurora-2); --ceu-3: var(--tema-aurora-3); }
+:root[data-visual="ceu"][data-tema-ceu="nebulosa"] { --ceu-1: var(--tema-nebulosa-1); --ceu-2: var(--tema-nebulosa-2); --ceu-3: var(--tema-nebulosa-3); }
+:root[data-visual="ceu"][data-tema-ceu="por-do-sol"] { --ceu-1: var(--tema-por-do-sol-1); --ceu-2: var(--tema-por-do-sol-2); --ceu-3: var(--tema-por-do-sol-3); }

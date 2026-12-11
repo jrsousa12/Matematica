@@ -21,9 +21,9 @@
     padding-right: var(--esp-5);
   }
 
-  /* Barra de baixo: os três botões agrupados no centro, com ícone e nome lado a lado */
+  /* Barra de baixo: os quatro botões agrupados no centro, com ícone e nome lado a lado */
   .barra-inferior {
-    grid-template-columns: repeat(3, minmax(0, 168px));
+    grid-template-columns: repeat(4, minmax(0, 168px));
     justify-content: center;
     align-content: center;
     gap: var(--esp-4);

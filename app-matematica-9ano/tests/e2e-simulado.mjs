@@ -24,6 +24,7 @@ async function responderProva(P, acertar) {
     await P.page.waitForTimeout(200);
     if (!(await P.page.locator('[data-formato]').count())) break;
     ok((await P.page.locator('.feedback').count()) === 0, `simulado não corrige na hora (questão ${i + 1})`);
+    if (i === 0) ok((await P.page.locator('.modo-prova').count()) === 1, 'simulado em modo prova (sóbrio)');
     const sess = (await P.ler('config', 'sessao_atual')).value;
     const q = await P.ler('questoes_hab', sess.corrente.questao_id);
     const certa = acertar(i);
@@ -49,6 +50,7 @@ ok((await page.locator('#titulo-pagina').innerText()) === 'Mini-simulado', 'tít
 const acertosMini = await responderProva(A, (i) => i % 3 !== 0);
 ok((await texto()).toLowerCase().includes('mini-simulado concluído'), 'resultado do mini-simulado');
 ok((await texto()).includes('Acertos por habilidade'), 'resultado mostra os acertos por habilidade');
+ok((await A.page.locator('.barras-hab .barra-progresso--bim').count()) >= 1, 'acertos por habilidade em barras na cor do bimestre');
 const erradasMini = 10 - acertosMini;
 ok((await page.locator('.revisao-errada').count()) === erradasMini, `revisão mostra as ${erradasMini} erradas`);
 ok((await texto()).includes('Sua resposta') && (await texto()).includes('Resposta certa'), 'revisão mostra a resposta do aluno e a certa');

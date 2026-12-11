@@ -35,7 +35,7 @@ export function aplicarVisual(visual = visualAtual()) {
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute('content', dados.corBarra);
   document.querySelectorAll('.barra-inferior a[data-aba]').forEach((a) => {
-    const nome = { home: 'inicio', mapa: 'mapa', perfil: 'perfil' }[a.dataset.aba];
+    const nome = { home: 'inicio', mapa: 'mapa', loja: 'loja', perfil: 'perfil' }[a.dataset.aba];
     const velho = a.querySelector('svg');
     if (!nome || !velho || !dados.icones[nome]) return;
     velho.outerHTML = dados.icones[nome];

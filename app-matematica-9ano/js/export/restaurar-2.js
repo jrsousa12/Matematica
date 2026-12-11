@@ -48,7 +48,8 @@ export function paraBanco(s, habilidades = []) {
     config: {
       codigos_liberacao: (s.liberacao?.codigos || []).map((codigo) => ({ codigo, em: quando })),
       preferencias: s.preferencias || {},
-      diagnostica_feita: diagnostica
+      diagnostica_feita: diagnostica,
+      ...(s.loja ? { loja: s.loja } : {})
     }
   };
 }

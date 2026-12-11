@@ -24,10 +24,14 @@ ok((await page.evaluate(() => navigator.serviceWorker.getRegistrations())).lengt
 await ctx.setOffline(true);
 await page.reload(); await page.waitForTimeout(1500);
 ok((await page.locator('#nome').count()) === 1, 'abre sem internet (tela de cadastro)');
+await page.click('#continuar');
 await page.fill('#nome', 'Aluno Offline');
 await page.check('input[name=aceite]'); await page.click('button[type=submit]');
-await page.waitForTimeout(1200);
-ok((await page.locator('[data-acao=missao]').count()) === 1, 'cadastro offline leva a tela inicial');
+await page.waitForTimeout(1000);
+ok((await page.locator('#tour-proximo').count()) === 1, 'cadastro offline abre o tour');
+for (let i = 0; i < 3; i++) await page.click('#tour-proximo');
+await page.waitForTimeout(800);
+ok((await page.locator('[data-acao=missao]').count()) === 1, 'tour termina na tela inicial');
 
 await page.click('[data-acao=missao]'); await page.waitForSelector('#comecar'); await page.click('#comecar'); await page.waitForTimeout(500);
 const lerSessao = () => page.evaluate(() => new Promise((res) => { const q = indexedDB.open('app_matematica_9ano');
