@@ -1,0 +1,118 @@
+// Monta o "pedido" em texto que o professor cola no Gemini (ou DeepSeek) para gerar questões de UMA habilidade.
+// montarPedido({ habilidade, quantidade, existentes[], exemplos[] }) -> string. Funções puras (testadas em ia.test.mjs).
+import { PROPORCAO } from '../conteudo/regras-conjunto.mjs';
+
+// Reparte N em partes inteiras que somam N, seguindo as proporções (o que sobra vai para a maior parte).
+export function repartir(n, pesos) {
+  const total = Object.values(pesos).reduce((a, b) => a + b, 0);
+  const r = Object.fromEntries(Object.entries(pesos).map(([k, p]) => [k, Math.floor((n * p) / total)]));
+  let resto = n - Object.values(r).reduce((a, b) => a + b, 0);
+  for (const k of Object.keys(pesos).sort((a, b) => pesos[b] - pesos[a])) { if (resto-- > 0) r[k] += 1; }
+  return r;
+}
+
+export function distribuicao(n) {
+  const tipos = repartir(n, { multipla_escolha: 60, numerica: 25, verdadeiro_falso: 15 });
+  const dificuldades = repartir(n, PROPORCAO);
+  const letras = repartir(tipos.multipla_escolha, { A: 1, B: 1, C: 1, D: 1 });
+  const verdadeiras = Math.round(tipos.verdadeiro_falso / 2);
+  return { tipos, dificuldades, letras, verdadeiras, falsas: tipos.verdadeiro_falso - verdadeiras };
+}
+
+const FRAC = '<span class="frac"><span>3</span><span>4</span></span>';
+const FRAC2 = '<span class="frac"><span>1</span><span>4</span></span>';
+const MODELO = `[
+  {
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quanto é ${FRAC} + ${FRAC2}?",
+    "alternativas": ["texto A", "texto B", "texto C", "texto D"],
+    "correta": "B",
+    "explicacao_alternativas": { "A": "motivo do erro A", "C": "motivo do erro C", "D": "motivo do erro D" },
+    "explicacao_acerto": "Correto! (conta resolvida em uma ou duas frases)",
+    "explicacao_erro": "A resposta certa é ... (como chegar nela)",
+    "conta": "3/4 + 1/4"
+  },
+  {
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "... Escreva a resposta como fração irredutível.",
+    "resposta": "-1/4",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [ { "resposta": "1/4", "motivo": "o que o aluno fez de errado" } ],
+    "explicacao_acerto": "Correto! ...",
+    "explicacao_erro": "...",
+    "conta": "-3/4 + 1/2"
+  },
+  {
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Afirmação completa que pode ser julgada.",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! ...",
+    "explicacao_erro": "É falso. ..."
+  }
+]`;
+
+const lista = (o, nomes = {}) => Object.entries(o).map(([k, v]) => `${nomes[k] ?? k}: ${v}`).join('; ');
+
+export function montarPedido({ habilidade, quantidade, existentes = [], exemplos = [] }) {
+  const d = distribuicao(quantidade);
+  const nomesTipo = { multipla_escolha: 'múltipla escolha', numerica: 'numérica', verdadeiro_falso: 'verdadeiro ou falso' };
+  const nomesDif = { facil: 'fáceis', media: 'médias', dificil: 'difíceis' };
+  const ex = exemplos.length
+    ? `\n## Exemplos já aprovados desta habilidade (copie o estilo, não o conteúdo)\n\n\`\`\`json\n${JSON.stringify(exemplos, null, 2)}\n\`\`\`\n` : '';
+  const jaTem = existentes.length
+    ? `\n## Enunciados que já existem (NÃO repita nem faça variação trivial deles)\n\n${existentes.map((e) => `- ${e}`).join('\n')}\n` : '';
+  return `# Pedido: ${quantidade} questões da habilidade ${habilidade.codigo}
+
+Você é professor de Matemática do 9º ano do Ensino Fundamental (Brasil) e vai escrever questões de prática para um aplicativo,
+no estilo do SAEB. Escreva em português do Brasil, linguagem simples para alunos de 14 anos, sem emojis.
+
+## Habilidade (matriz SAEB, 9º ano) ${habilidade.codigo}
+
+${habilidade.texto}
+
+## O que entregar
+
+Responda **somente com um JSON**: uma lista com exatamente ${quantidade} questões, sem texto antes ou depois e sem comentários.
+Se puder, envie dentro de um bloco de código. Cada questão segue um destes três modelos:
+
+\`\`\`json
+${MODELO}
+\`\`\`
+
+## Distribuição obrigatória
+
+- Tipos: ${lista(d.tipos, nomesTipo)}.
+- Dificuldade: ${lista(d.dificuldades, nomesDif)}.
+- Letra da alternativa certa nas questões de múltipla escolha: ${lista(d.letras)} (a certa **não pode** ficar quase sempre em A).
+- Verdadeiro ou falso: ${d.verdadeiras} verdadeiras e ${d.falsas} falsas.
+- Cerca de um terço das questões contextualizadas (situação do dia a dia, com "contextualizada": true).
+
+## Regras
+
+1. Múltipla escolha: 4 alternativas diferentes entre si; "correta" é A, B, C ou D; "explicacao_alternativas" tem um motivo para **cada
+   alternativa errada** (as três letras que não são a certa) e **nenhum** para a certa. As erradas devem vir de erros reais de aluno
+   (esquecer o sinal, somar denominadores, trocar operação...), nunca números aleatórios.
+2. Numérica: "resposta" em texto, como "-3/4", "0,5" ou "12"; "forma" é "fracao_irredutivel" ou "decimal" e o enunciado diz qual forma
+   escrever; "erros_previstos" traz de 1 a 3 respostas erradas comuns, cada uma com "motivo".
+3. Verdadeiro ou falso: "correta" é true ou false (sem aspas). O enunciado é uma afirmação, não uma pergunta.
+4. "conta": para toda questão de cálculo (múltipla escolha e numérica), escreva a conta que resolve o problema usando só números e
+   + - × ÷ ( ) e frações com /, por exemplo "3/4 + 1/2". Ela será conferida por programa: se não bater com a resposta certa, a questão é recusada.
+   Em questão de V/F ou sem cálculo, omita "conta".
+5. Frações no texto (enunciado, alternativas, explicações): use exatamente \`<span class="frac"><span>3</span><span>4</span></span>\`.
+   Potência: \`10<sup>2</sup>\`. Sinal de menos: "−" (U+2212). Multiplicação: "×". Divisão: "÷". Dinheiro: "R$ 12,50".
+   Não use LaTeX, Markdown nem outras tags HTML.
+6. Cada questão tem uma só resposta certa e dá para resolver sem calculadora. Números pequenos e conferidos duas vezes.
+7. "explicacao_acerto" começa com "Correto!" (em V/F falsa: "Correto, é falso!") e mostra a conta em 1 ou 2 frases.
+   "explicacao_erro" mostra o caminho certo, sem repetir o enunciado.
+8. Não escreva os campos "id", "habilidade", "uso", "ativa" nem "fonte": o programa preenche.
+9. Enunciados diferentes entre si: varie números, contextos e o que é pedido.
+${ex}${jaTem}
+Antes de responder, refaça cada conta e confirme a letra certa.
+`;
+}

@@ -1,0 +1,67 @@
+// Recebe a resposta de uma IA: extrai o JSON, completa os campos, confere e separa aceitas de recusadas.
+// Funções puras, sem gravar arquivo (a gravação está em receber-lote.mjs). Testes em ia.test.mjs.
+import { conferirQuestao } from '../conteudo/regras-questao.mjs';
+import { conferirConjunto } from '../conteudo/regras-conjunto.mjs';
+import { avaliar, valorAlternativa } from '../calculo/racional.mjs';
+import { limparEnunciado } from '../calculo/auto.mjs';
+import { lerNumero } from '../../app-matematica-9ano/js/motor/resposta-numerica.js';
+
+// Tira o que a IA costuma colocar fora do JSON (conversa, cerca de código, aspas curvas, vírgula sobrando).
+// Devolve { lista, avisos } ou { erro }.
+export function extrairLista(texto) {
+  const avisos = [];
+  let t = String(texto).replace(/^﻿/, '');
+  const i = t.indexOf('['), f = t.lastIndexOf(']');
+  if (i < 0 || f < i) return { erro: 'não achei uma lista [ ... ] na resposta' };
+  if (t.slice(0, i).trim() || t.slice(f + 1).trim()) avisos.push('havia texto antes ou depois do JSON (ignorado)');
+  t = t.slice(i, f + 1);
+  const tentativas = [t, t.replace(/,(\s*[}\]])/g, '$1'), t.replace(/[“”]/g, '"').replace(/,(\s*[}\]])/g, '$1')];
+  for (let k = 0; k < tentativas.length; k++) {
+    try {
+      const lista = JSON.parse(tentativas[k]);
+      if (k) avisos.push(k === 1 ? 'vírgulas sobrando removidas' : 'aspas curvas trocadas por aspas retas');
+      return Array.isArray(lista) ? { lista, avisos } : { erro: 'o JSON não é uma lista' };
+    } catch (e) { if (k === tentativas.length - 1) return { erro: `JSON inválido (${e.message})` }; }
+  }
+}
+
+// Próximo número livre de ID de uma habilidade (as novas começam em 051; as de exemplo e as antigas ficam abaixo).
+export function proximoNumero(habilidade, ids) {
+  const re = new RegExp(`^${habilidade.replace('.', '\\.')}_q(\\d{3})$`);
+  return Math.max(50, ...ids.map((id) => Number(re.exec(id)?.[1] ?? 0))) + 1;
+}
+
+// A conta que a IA mandou tem de dar a resposta certa. Devolve null (confere), ou um texto (problema ou aviso "sem conta").
+export function conferirConta(q, conta) {
+  if (q.tipo === 'verdadeiro_falso') return null;
+  if (!conta) return { aviso: 'sem "conta": cálculo não conferido por programa' };
+  let v;
+  try { v = avaliar(String(conta)); } catch { return { problema: `a "conta" (${conta}) não pôde ser calculada` }; }
+  let gab;
+  if (q.tipo === 'numerica') { const l = lerNumero(q.resposta); gab = l && l.valor; }
+  else gab = valorAlternativa(limparEnunciado(q.alternativas?.['ABCD'.indexOf(q.correta)] ?? ''));
+  if (!gab) return { aviso: 'a resposta certa não é um número simples: cálculo não conferido por programa' };
+  return String(v.n) === String(gab.n) && String(v.d) === String(gab.d)
+    ? null : { problema: `a conta ${conta} não dá a resposta marcada como certa (a conta dá ${v.d === 1n ? v.n : `${v.n}/${v.d}`})` };
+}
+
+// itens = lista crua da IA. Devolve { aceitas[], recusadas[{ pos, q, problemas }], avisos{id:[texto]}, avisosLote[] }.
+export function processarLote(itens, { habilidade, lote, data, idsExistentes, enunciadosExistentes, habilidades }) {
+  const aceitas = [], recusadas = [], avisos = {}, vistos = new Set(enunciadosExistentes);
+  let n = proximoNumero(habilidade, idsExistentes);
+  itens.forEach((bruto, i) => {
+    const { conta, ...resto } = bruto ?? {};
+    const q = { id: `${habilidade}_q${String(n).padStart(3, '0')}`, habilidade, ...resto, uso: 'pratica', ativa: true,
+      fonte: { tipo: 'ia', referencia: `Gemini, lote ${lote}, ${data}` } };
+    const problemas = conferirQuestao(q, { habilidades });
+    const c = conferirConta(q, conta);
+    if (c?.problema) problemas.push(c.problema);
+    const chave = `${q.enunciado}|${JSON.stringify(q.figura ?? null)}`;
+    if (vistos.has(chave)) problemas.push('enunciado igual ao de outra questão (do banco ou deste lote)');
+    if (problemas.length) return recusadas.push({ pos: i + 1, q, problemas });
+    vistos.add(chave); n += 1;
+    if (c?.aviso) avisos[q.id] = [c.aviso];
+    aceitas.push(q);
+  });
+  return { aceitas, recusadas, avisos, avisosLote: conferirConjunto(aceitas) };
+}
