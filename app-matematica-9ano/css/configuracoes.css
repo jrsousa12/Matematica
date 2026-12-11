@@ -1,0 +1,72 @@
+/* Configurações (V6.2b): "Ligado/Desligado", animações desligadas e alto contraste.
+   Carregado por último para valer sobre os tokens de cada visual (mesma especificidade). Só var() e cores de contraste. */
+.opcoes-2 { grid-template-columns: repeat(2, 1fr); }
+.linha-titulo { display: flex; align-items: center; justify-content: space-between; gap: var(--esp-3); }
+.botao--icone { flex: none; padding-inline: var(--esp-2); }
+.botao--icone .icone { width: 22px; height: 22px; }
+
+/* Animações desligadas pelo aluno (ou "reduzir movimento" do aparelho) */
+:root[data-animacoes="off"] *, :root[data-animacoes="off"] *::before, :root[data-animacoes="off"] *::after {
+  animation: none !important; transition: none !important; scroll-behavior: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Alto contraste: texto sempre na tinta mais forte, contornos grossos e sem tons suaves de fundo */
+:root[data-contraste="alto"] {
+  --cor-texto: #000000;
+  --cor-texto-suave: #1a1a1a;
+  --folha-texto: #000000;
+  --folha-texto-suave: #1a1a1a;
+  --cor-fundo: #ffffff;
+  --cor-grade: transparent;
+  --cor-superficie: #ffffff;
+  --cor-superficie-2: #ffffff;
+  --cor-borda: #000000;
+  --cor-contorno: #000000;
+  --cor-primaria: #00424f;
+  --folha-primaria: #00424f;
+  --cor-primaria-forte: #00262d;
+  --borda-peca: 4px;
+  --ceu-texto-suave: #ffffff;
+  --barra-texto: #ffffff;
+  --cor-sucesso: #00552a;
+  --cor-erro: #8a0f00;
+  --cor-alerta: #5c3c00;
+  --cor-xp: #3a1a9e;
+  --cor-streak: #7a3000;
+  --cor-moeda: #5c4500;
+  --bim-1-texto: #00424f;
+  --bim-2-texto: #3a1a9e;
+  --bim-3-texto: #00552a;
+  --bim-4-texto: #7a3000;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-contraste="alto"] {
+    --cor-texto: #ffffff;
+    --cor-texto-suave: #f2f2f2;
+    --folha-texto: #ffffff;
+    --folha-texto-suave: #f2f2f2;
+    --cor-fundo: #000000;
+    --cor-superficie: #000000;
+    --cor-superficie-2: #000000;
+    --cor-borda: #ffffff;
+    --cor-contorno: #ffffff;
+    --cor-primaria: #8ee3ff;
+    --folha-primaria: #8ee3ff;
+    --cor-primaria-forte: #ffffff;
+    --botao-2-fundo: #000000;
+    --botao-2-texto: #ffffff;
+    --cor-sucesso: #9dffc8;
+    --cor-erro: #ffc2bb;
+    --cor-alerta: #ffe08a;
+    --cor-xp: #e0d4ff;
+    --cor-streak: #ffd1ad;
+    --cor-moeda: #ffe48a;
+    --bim-1-texto: #8ee3ff;
+    --bim-2-texto: #e0d4ff;
+    --bim-3-texto: #9bf2d6;
+    --bim-4-texto: #ffd1ad;
+  }
+}

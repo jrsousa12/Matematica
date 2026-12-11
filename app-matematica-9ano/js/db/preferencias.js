@@ -37,3 +37,26 @@ export function gravarVisual(valor, disponiveis = [VISUAL_PADRAO]) {
   try { localStorage.setItem(CHAVE_VISUAL, v); } catch (e) { /* vale só nesta visita */ }
   return v;
 }
+
+// Ajustes de Configurações (V6.2b): som, animações (ligados por padrão) e alto contraste (desligado por padrão).
+// Guardados como 'sim' ou 'nao' no aparelho; não entram na exportação.
+export const PREFERENCIAS = {
+  som: { chave: 'mat9_som', padrao: true },
+  animacoes: { chave: 'mat9_animacoes', padrao: true },
+  contraste: { chave: 'mat9_contraste', padrao: false }
+};
+
+export function lerPreferencia(nome) {
+  const { chave, padrao } = PREFERENCIAS[nome];
+  try {
+    const v = localStorage.getItem(chave);
+    return v === 'sim' ? true : v === 'nao' ? false : padrao;
+  } catch (e) {
+    return padrao;
+  }
+}
+
+export function gravarPreferencia(nome, ligado) {
+  try { localStorage.setItem(PREFERENCIAS[nome].chave, ligado ? 'sim' : 'nao'); } catch (e) { /* vale só nesta visita */ }
+  return Boolean(ligado);
+}

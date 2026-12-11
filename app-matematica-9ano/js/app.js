@@ -6,7 +6,7 @@ import { carregarConteudo2027 } from './db/seed-2027.js';
 import { obterPerfil } from './db/progress-repo.js';
 import { rotinaDiaria } from './motor/sessao-fim.js';
 import { iniciarRouter, renderizar } from './router.js';
-import { aplicarLetra } from './ui/ajustes.js';
+import { aplicarLetra, aplicarPreferencias } from './ui/ajustes.js';
 import { aplicarVisual } from './ui/visual.js';
 import { hoje } from './util/datas.js';
 
@@ -50,6 +50,7 @@ function observarViradaDeDia() {
 async function boot() {
   aplicarVisual();
   aplicarLetra();
+  aplicarPreferencias();
   registrarServiceWorker();
   await pedirPersistencia();
   try {

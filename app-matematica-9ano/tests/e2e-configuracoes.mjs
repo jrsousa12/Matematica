@@ -1,0 +1,52 @@
+// Ponta a ponta da tela Configurações (V6.2b): engrenagem no Perfil, som, animações, alto contraste e letra guardados.
+// Uso: servidor na porta 8080 e  node tests/e2e-configuracoes.mjs
+import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+
+const { ok, estado } = conferidor();
+const browser = await chromium.launch();
+const P = await novaPessoa(browser, '2027-02-15', { viewport: { width: 360, height: 740 } });
+const { page } = P;
+await P.abrir(); await P.cadastrar('Aluno Config');
+await P.abrir('#/perfil');
+
+const marca = (nome) => page.evaluate((n) => document.documentElement.dataset[n] || null, nome);
+const pressionado = (pref, valor) => page.getAttribute(`[data-pref="${pref}"][data-valor="${valor}"]`, 'aria-pressed');
+const pref = (nome) => page.evaluate((n) => localStorage.getItem('mat9_' + n), nome);
+
+ok(await page.locator('.opcoes-letra [data-letra]').count() === 0, 'o Perfil não tem mais o cartão da letra');
+await page.click('a[aria-label="Configurações"]');
+await page.waitForSelector('[data-pref="som"]');
+ok(page.url().endsWith('#/configuracoes'), 'a engrenagem abre #/configuracoes');
+ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]').count() === 1, 'a aba Perfil continua marcada');
+ok(await pressionado('som', 'sim') === 'true', 'som começa ligado');
+ok(await pressionado('animacoes', 'sim') === 'true', 'animações começam ligadas');
+ok(await pressionado('contraste', 'nao') === 'true', 'alto contraste começa desligado');
+ok(await page.getByText('Visual do app').count() === 0, 'ainda não há "Visual do app" (Etapa 2)');
+
+await page.click('[data-pref="animacoes"][data-valor="nao"]');
+ok(await marca('animacoes') === 'off', 'animações desligadas: marca na página');
+const trans = await page.evaluate(() => getComputedStyle(document.querySelector('.botao')).transitionDuration);
+ok(trans === '0s', 'animações desligadas: transições a 0 s');
+await page.click('[data-pref="contraste"][data-valor="sim"]');
+ok(await marca('contraste') === 'alto', 'alto contraste: marca na página');
+await page.click('[data-pref="som"][data-valor="nao"]');
+ok(await pressionado('som', 'nao') === 'true' && await pref('som') === 'nao', 'som desligado e guardado');
+await page.click('[data-letra="grande"]');
+
+await P.abrir('#/configuracoes');
+ok(await marca('animacoes') === 'off' && await marca('contraste') === 'alto', 'depois de reabrir o app, as marcas continuam');
+ok(await pressionado('som', 'nao') === 'true', 'depois de reabrir, o som continua desligado');
+ok(await page.evaluate(() => document.documentElement.dataset.letra) === 'grande', 'a letra grande continua');
+ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'sem rolagem para o lado');
+
+await page.click('[data-pref="contraste"][data-valor="nao"]');
+await page.click('[data-pref="animacoes"][data-valor="sim"]');
+ok(await marca('contraste') === null && await marca('animacoes') === null, 'ligar de novo tira as marcas');
+await page.click('a:has-text("Voltar ao Perfil")');
+await page.waitForSelector('#exportar');
+ok(page.url().endsWith('#/perfil'), '"Voltar ao Perfil" funciona');
+ok(P.erros.length === 0, 'sem erros no console: ' + P.erros.join(' | '));
+
+await P.ctx.close(); await browser.close();
+console.log(estado.falhas ? `${estado.falhas} FALHA(S)` : 'Tudo certo.');
+process.exit(estado.falhas ? 1 : 0);

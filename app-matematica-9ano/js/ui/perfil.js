@@ -4,7 +4,7 @@ import { resumoPerfil } from '../motor/resumos.js';
 import * as snap from '../export/snapshot.js';
 import { esc, abrirModal, toast, formatarNumero } from './comum.js';
 import { formatarDiaBr } from '../util/datas.js';
-import { cartaoAjustes, ligarAjustes } from './ajustes.js';
+import { ICONES } from './icones.js';
 import { nomeDoNivel } from './visual.js';
 
 function badgesHtml(badges) {
@@ -79,7 +79,11 @@ export async function render(container, params, ctx) {
   container.innerHTML = `
     <div class="pilha grade-2">
       <section class="card pilha-sm">
-        <h1>${esc(r.perfil.nome)}</h1>
+        <div class="linha-titulo">
+          <h1>${esc(r.perfil.nome)}</h1>
+          <a class="botao botao--secundario botao--compacto botao--icone" href="#/configuracoes"
+            aria-label="Configurações">${ICONES.engrenagem}</a>
+        </div>
         <p class="pequeno suave">Turma ${esc(r.perfil.turma_codigo)}</p>
         <p class="pequeno">Nível <strong>${r.nivel.nivel}</strong> (${nomeDoNivel(r.nivel.nivel)}) · ${formatarNumero(r.progresso.xp_total)} XP ·
           ${formatarNumero(r.progresso.moedas)} moedas</p>
@@ -111,10 +115,8 @@ export async function render(container, params, ctx) {
         ${badgesHtml(r.badges)}
       </section>
 
-      ${cartaoAjustes()}
     </div>`;
 
-  ligarAjustes(container);
   const recarregar = () => render(container, [], ctx);
   container.querySelector('#exportar').addEventListener('click', () => abrirExportacao(recarregar));
   if (params[0] === 'exportar') {

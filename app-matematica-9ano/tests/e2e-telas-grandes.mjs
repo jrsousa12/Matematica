@@ -48,7 +48,7 @@ for (const t of TAMANHOS) {
 // ---- Ajuste "Tamanho da letra" no Perfil (celular pequeno, o caso mais apertado)
 const A = await novaPessoa(browser, '2027-02-15', { viewport: { width: 360, height: 740 } });
 await A.abrir(); await A.cadastrar('Aluno Letra');
-await A.abrir('#/perfil');
+await A.abrir('#/configuracoes');
 await A.page.click('.opcoes-letra [data-letra="maior"]');
 ok(await tamanhoLetra(A.page) === 20, 'Muito grande: letra base passa de 16 para 20 px na hora');
 ok((await A.page.getAttribute('.opcoes-letra [data-letra="maior"]', 'aria-pressed')) === 'true', 'o botão escolhido fica marcado');
@@ -57,6 +57,7 @@ for (const tela of TELAS) {
   ok(await semRolagemLateral(A.page), `Muito grande no celular de 360 px, ${tela}: sem rolagem para o lado`);
 }
 ok(await tamanhoLetra(A.page) === 20, 'a escolha continua depois de abrir o app de novo');
+await A.abrir('#/configuracoes');
 if (FOTOS) {
   await A.page.evaluate(() => scrollTo(0, 0));
   await A.page.screenshot({ path: `${PASTA}celular-perfil-letra-muito-grande-topo.png` });

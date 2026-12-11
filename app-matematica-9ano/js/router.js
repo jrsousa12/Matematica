@@ -9,6 +9,7 @@ import * as licao from './ui/licao.js';
 import * as pratica from './ui/pratica.js';
 import * as resultado from './ui/resultado.js';
 import * as perfil from './ui/perfil.js';
+import * as configuracoes from './ui/configuracoes.js';
 import { obterPerfil } from './db/progress-repo.js';
 
 const ROTAS = {
@@ -20,7 +21,8 @@ const ROTAS = {
   licao: { modulo: licao, titulo: 'Lição', barra: false },
   pratica: { modulo: pratica, titulo: 'Prática', barra: false },
   resultado: { modulo: resultado, titulo: 'Resultado', barra: false },
-  perfil: { modulo: perfil, titulo: 'Perfil', barra: true, aba: 'perfil' }
+  perfil: { modulo: perfil, titulo: 'Perfil', barra: true, aba: 'perfil' },
+  configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' }
 };
 
 let renderizando = 0;
