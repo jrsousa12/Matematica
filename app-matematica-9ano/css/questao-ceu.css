@@ -1,0 +1,45 @@
+/* Questão e correção na Constelação (V6.3a): estrelinhas de progresso, dificuldade em traços, X para sair,
+   gaveta da correção e movimento do certo e do errado. Só vale com data-visual="ceu"; só var(); animações
+   somem com "menos movimento" (configuracoes.css). */
+
+.questao-topo { display: flex; align-items: center; gap: var(--esp-3); }
+.questao-topo .pontos { flex: 1; min-width: 0; flex-wrap: wrap; }
+.questao-topo__sair {
+  flex: none; display: grid; place-items: center; width: 48px; height: 48px;
+  border-radius: 50%; color: var(--cor-texto-suave);
+}
+.questao-hab { display: inline-flex; align-items: center; gap: var(--esp-2); min-width: 0; }
+
+/* Dificuldade: 1, 2 ou 3 traços */
+.dif { display: inline-flex; align-items: flex-end; gap: 2px; flex: none; }
+.dif i { width: 5px; border-radius: 2px; background: var(--cor-borda); }
+.dif i:nth-child(1) { height: 8px; }
+.dif i:nth-child(2) { height: 12px; }
+.dif i:nth-child(3) { height: 16px; }
+.dif i.on { background: var(--cor-xp); }
+
+/* Progresso em estrelinhas: uma por questão (a forma muda, a cor continua dizendo certo, errado e atual) */
+:root[data-visual="ceu"] .pontos span {
+  width: 22px; height: 22px; border-radius: 0;
+  clip-path: polygon(50% 0, 62% 35%, 98% 38%, 70% 60%, 80% 96%, 50% 75%, 20% 96%, 30% 60%, 2% 38%, 38% 35%);
+  background: var(--cor-borda);
+}
+:root[data-visual="ceu"] .pontos .certo { background: var(--cor-certo-vivo); }
+:root[data-visual="ceu"] .pontos .errado { background: var(--cor-errado-vivo); }
+:root[data-visual="ceu"] .pontos .feito { background: var(--cor-primaria); }
+:root[data-visual="ceu"] .pontos .atual { width: 28px; height: 28px; background: var(--cor-ouro); animation: brilha 1.6s ease-in-out infinite; }
+@keyframes brilha { 50% { transform: scale(1.12); } }
+
+/* Gaveta da correção: sobe de baixo (0,28 s) */
+.gaveta { animation: gaveta-sobe 0.28s ease-out; }
+@keyframes gaveta-sobe { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Certo brilha verde (0,4 s); errado treme leve (0,3 s), nunca pisca em vermelho */
+:root[data-visual="ceu"] .alternativa--correta { animation: brilho-certo 0.4s ease-out; }
+@keyframes brilho-certo { 0% { box-shadow: 0 0 0 0 var(--cor-certo-vivo); } 60% { box-shadow: 0 0 0 10px transparent; } }
+:root[data-visual="ceu"] .alternativa--errada { animation: treme 0.3s ease-in-out; }
+@keyframes treme { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+
+/* XP em prêmio: Lilita One grande e roxo */
+:root[data-visual="ceu"] .feedback__xp { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); color: var(--cor-xp); animation: xp-sobe 0.5s ease-out; }
+@keyframes xp-sobe { from { transform: translateY(8px) scale(0.8); opacity: 0; } to { transform: none; opacity: 1; } }

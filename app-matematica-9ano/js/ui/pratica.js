@@ -5,11 +5,30 @@ import * as sessoes from '../motor/sessao.js';
 import { concluirSessao } from '../motor/sessao-fim.js';
 import { listarHabilidades } from '../db/hab-repo.js';
 import { NOME_DIFICULDADE, toast, esc } from './comum.js';
+import { tocarSe } from './som.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao, htmlFeedback } from './questao-ui.js';
 
 const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
   mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado' };
 const ORIGEM = { missao: 'Prática', revisao: 'Revisão', reforco: 'Reforço', treino: 'Treino', desafio: 'Desafio', diagnostica: 'Diagnóstica', simulado: 'Simulado' };
+
+const X = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>';
+const TRACOS = { facil: 1, media: 2, dificil: 3 };
+
+// Acertos seguidos até a última resposta (o "plim" sobe meio tom a cada um).
+function acertosSeguidos(itens) {
+  let n = 0;
+  for (let i = itens.length - 1; i >= 0 && itens[i].correta; i--) n++;
+  return n;
+}
+
+// Dificuldade como 1, 2 ou 3 traços (a palavra fica para leitor de tela); some nas provas.
+function iconeDificuldade(q) {
+  const n = TRACOS[q.dificuldade];
+  if (!n) return '';
+  const rotulo = `Dificuldade: ${NOME_DIFICULDADE[q.dificuldade].toLowerCase()}`;
+  return `<span class="dif" role="img" aria-label="${rotulo}" title="${rotulo}">${[1, 2, 3].map((i) => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span>`;
+}
 
 function pontos(sessao) {
   const html = sessao.plano.map((_, i) => {
@@ -23,17 +42,19 @@ function pontos(sessao) {
 
 function telaQuestao(sessao, questao, titulos) {
   const item = sessao.corrente;
-  const dif = sessoes.semCorrecao(sessao) ? '' : ` · ${NOME_DIFICULDADE[questao.dificuldade] || ''}`;
+  const dif = sessoes.semCorrecao(sessao) ? '' : iconeDificuldade(questao);
   return `
     <div class="pilha">
-      ${pontos(sessao)}
+      <div class="questao-topo">
+        <a class="questao-topo__sair" href="#/home" id="sair" aria-label="Sair e continuar depois" title="Sair e continuar depois">${X}</a>
+        ${pontos(sessao)}
+      </div>
       <div class="linha linha--entre pequeno suave">
-        <span>${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)}${dif}</span>
+        <span class="questao-hab">${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)} ${dif}</span>
         <span class="nowrap">Questão ${sessao.itens.length + 1} de ${sessao.plano.length}</span>
       </div>
       <section class="card card--questao pilha" data-formato="${questao.tipo}">${corpoQuestao(questao)}</section>
       <div id="area-feedback" aria-live="polite"></div>
-      <a class="botao botao--fantasma" href="#/home" id="sair">Sair e continuar depois</a>
     </div>`;
 }
 
@@ -65,6 +86,7 @@ export async function render(container, params, { navegar }) {
       return true;
     }
     marcarCorrecao(container, questao, bruto, r.correta, r.certa);
+    tocarSe(sessao, r.correta ? 'acerto' : 'erro', acertosSeguidos(r.sessao.itens));
     area.innerHTML = htmlFeedback(questao, r, bruto, terminou);
     container.querySelector('#sair').classList.add('oculto');
     const proxima = area.querySelector('#proxima');
