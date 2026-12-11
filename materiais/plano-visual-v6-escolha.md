@@ -79,3 +79,31 @@ de cada visual**, como já aparece nas pranchas: Céu Aurora (Constelação), Fo
 3. **Painel do professor:** mostrar qual visual cada aluno escolheu (entra na exportação) ou não precisa?
 4. **Loja:** de acordo com os temas da Loja virarem variações dentro de cada visual (item 6)?
 5. **Prazo:** fazer os três visuais em todo o essencial, aceitando o trabalho maior (item 4)?
+
+## 8. Ordem combinada com o professor (11/12/2026): um visual agora, os outros dois depois
+
+**Etapa 1, a partir de hoje: só a Constelação (A).** O app sai com um visual, mas já preparado para receber os outros.
+
+| Passo | O que faz |
+| :--- | :--- |
+| 1. V6.1 Guia visual A | Letras, cores, ícones, botões, cartões e animações da Constelação, numa página para o professor aprovar |
+| 2. V6.2 Fundação | Marca `data-visual`, bloco de cores "ceu", letras dentro do app, fundo de céu e folha, ícones SVG, dicionário de palavras. **Os lugares de B e C ficam prontos e vazios** |
+| 3. V6.2b Configurações | Tela própria pela engrenagem do Perfil (som ligado, animações, letra, alto contraste). O item "Visual do app" só aparece na Etapa 2 |
+| 4. V6.3 Questão, correção e resultado | Na Constelação |
+| 5. V6.4 Início e "antes da missão" | Na Constelação |
+| 6. V6.5 Lição e ficha | Na Constelação; define o formato das lições da Fase 7 |
+
+**Etapa 2, quarta-feira 16/12/2026 (quando os limites de uso do professor renovam): Caderno (B) e Arquipélago (C).**
+
+| Passo | O que faz |
+| :--- | :--- |
+| 7. Visual B | Guia curto e "roupa" do Caderno nas telas que já existem (bloco de cores, letras, fundo, ícones, palavras) |
+| 8. Escolha do visual | Prancha 14 e depois a tela "Escolha o seu visual" com a gaveta de prévia (4 telas), no cadastro e em Configurações; teste ponta a ponta |
+| 9. Visual C | "Roupa" do Arquipélago nas mesmas telas, já entrando na escolha |
+
+**Regras da divisão:**
+- B e C só "vestem" telas que já estão prontas na A. Se a Etapa 1 não terminar até quarta, termina-se a A primeiro.
+- Quem já usa o app fica na Constelação; quando B e C chegarem, aparece uma vez o aviso "Novos visuais: quer conhecer?".
+- Respostas provisórias às decisões da seção 7 (o professor pode mudar): engrenagem no Perfil; prévia com Início,
+  Questão, Acertou e Mapa; painel mostra o visual de cada aluno (fica para a Etapa 2, junto da exportação);
+  temas da Loja como variações dentro de cada visual; essencial nos três visuais.
