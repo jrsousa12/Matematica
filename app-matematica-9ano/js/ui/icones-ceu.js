@@ -31,5 +31,6 @@ export const ICONES_CEU = {
   lapis: svg(`<path d="M9 35l2-8L29 9a3 3 0 0 1 5 0l1 1a3 3 0 0 1 0 5L17 33z" ${c('amarelo')} ${t}/><path d="M9 35l2-8 6 6z" ${c('contorno')}/>`),
   escudo: svg(`<path d="M22 5l15 6v10c0 10-7 16-15 19C14 37 7 31 7 21V11z" ${c('ciano')} ${t}/>`),
   dica: svg(`<path d="M22 5a12 12 0 0 1 8 21v5H14v-5A12 12 0 0 1 22 5z" ${c('amarelo')} ${t}/><path d="M16 36h12M18 40h8" fill="none" ${t}/>`),
-  som: svg(`<path d="M7 17h7l9-8v26l-9-8H7z" ${c('ciano')} ${t}/><path d="M29 16a8 8 0 0 1 0 12M33 11a14 14 0 0 1 0 22" fill="none" ${t}/>`)
+  som: svg(`<path d="M7 17h7l9-8v26l-9-8H7z" ${c('ciano')} ${t}/><path d="M29 16a8 8 0 0 1 0 12M33 11a14 14 0 0 1 0 22" fill="none" ${t}/>`),
+  cuidado: svg(`<path d="M22 5L40 37H4z" ${c('coral')} ${t}/><path d="M22 16v10M22 31v1" fill="none" style="stroke:var(--ic-contorno)" stroke-width="4" stroke-linecap="round"/>`)
 };

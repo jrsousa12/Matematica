@@ -47,9 +47,9 @@ await A.abrir('#/licao/b01');
 ok(/tela 1 de/i.test(await page.locator('.rotulo').first().innerText()), 'lição abre na tela 1');
 let guiada = false;
 for (let i = 0; i < 12 && !guiada; i++) {
-  if (await page.locator('#revelar').count()) {
-    for (let k = 0; k < 6; k++) if (await page.locator('#revelar:visible').count()) await page.click('#revelar');
-    ok(await page.locator('.passos li:not(.oculto)').count() >= 1, 'exemplo mostra os passos aos poucos');
+  if (await page.locator('#revelar:visible').count()) {
+    await page.click('#revelar');
+    ok(await page.locator('#revelar:visible').count() === 0, 'exemplo: "Mostrar todos os passos" pula a animação');
   }
   if (await page.locator('.tela-licao .rotulo', { hasText: 'Agora é com você' }).count()) { guiada = true; break; }
   await page.click('#avancar');

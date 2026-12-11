@@ -1,81 +1,45 @@
-// Lição em telas curtas (Fase 3, parte 3f): texto, exemplos resolvidos passo a passo e, no meio, um exercício
-// guiado com uma questão fácil da habilidade (não vale XP nem entra no domínio). Ao fim, a ficha-resumo.
-// O conteúdo vem do autor (JSON versionado) e pode ter HTML simples (sup, sub, frac).
+// Lição em telas (Fase 3f; visual V6.5b): um foco por tela (ideia, exemplo, atenção, guiado) e, no fim, o resumo.
+// Estrelinhas de leitura no topo, X para sair, Voltar e Continuar grandes embaixo, folha com a faixa do bimestre.
+// Os passos do exemplo entram um a um (pulável; de uma vez quando o aluno desliga as animações).
+// O exercício guiado não vale XP nem entra no domínio. Desenho de cada tela: licao-telas.js.
 
 import { db } from '../db/schema.js';
 import { registrarEvento } from '../db/progress-repo.js';
-import { listarQuestoesHab } from '../db/hab-repo.js';
+import { listarQuestoesHab, listarHabilidades } from '../db/hab-repo.js';
 import { avaliarResposta, respostaCerta } from '../motor/avaliar.js';
-import { corpoQuestao, ligarQuestao, marcarCorrecao } from './questao-ui.js';
+import { montarTelas } from '../motor/licao.js';
+import { ligarQuestao, marcarCorrecao } from './questao-ui.js';
+import { htmlTela, htmlCorrecaoGuiada } from './licao-telas.js';
 import { esc } from './comum.js';
 
-const passoHtml = (t) => (/^Resposta:/i.test(t) ? `<li class="passo-resposta"><strong>${t}</strong></li>` : `<li>${t}</li>`);
+const X = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>';
+const parado = () => document.documentElement.dataset.animacoes === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-function telaTexto(t) {
-  return `<section class="card pilha-sm tela-licao"><p>${t.texto}</p></section>`;
+function ligarExemplo(area) {
+  const lista = area.querySelector('#passos');
+  const botao = area.querySelector('#revelar');
+  const ultimo = lista.lastElementChild;
+  const terminar = () => { lista.classList.add('passos--todos'); botao.classList.add('oculto'); };
+  if (parado() || !ultimo) { terminar(); return; }
+  lista.classList.add('passos--animado');
+  ultimo.addEventListener('animationend', () => botao.classList.add('oculto'));
+  botao.addEventListener('click', terminar);
 }
 
-function telaExemplo(t) {
-  return `<section class="card pilha-sm exemplo tela-licao">
-    <span class="rotulo">${esc(t.titulo || 'Exemplo')}</span>
-    <p><strong>${t.enunciado}</strong></p>
-    <ul class="passos" id="passos">${t.passos.map((p) => passoHtml(p).replace('<li', '<li class="oculto"')).join('')}</ul>
-    <button class="botao botao--secundario" id="revelar">Mostrar o próximo passo</button>
-  </section>`;
+function ligarGuiado(area, q, aoCorrigir) {
+  area.querySelector('#ver-dica')?.addEventListener('click', (e) => { area.querySelector('#dica').hidden = false; e.currentTarget.classList.add('oculto'); });
+  ligarQuestao(area, q, async (bruto) => {
+    const r = avaliarResposta(q, bruto);
+    const saida = area.querySelector('#resposta-guiada');
+    if (!r.lida) { saida.textContent = 'Digite um número, por exemplo 3/4 ou 0,75.'; return false; }
+    marcarCorrecao(area, q, bruto, r.correta, respostaCerta(q));
+    saida.innerHTML = htmlCorrecaoGuiada(q, r, respostaCerta(q));
+    aoCorrigir();
+    return true;
+  });
 }
 
-function telaGuiada(q) {
-  return `<section class="card pilha tela-licao" data-formato="${q.tipo}">
-    <span class="rotulo">Agora é com você</span>
-    <p class="pequeno suave">Tente resolver. Aqui você pode errar à vontade: não vale XP.</p>
-    ${corpoQuestao(q)}
-    <div id="resposta-guiada" aria-live="polite"></div>
-  </section>`;
-}
-
-function telaFim(licao) {
-  return `<section class="card pilha-sm tela-licao centro">
-    <h2>Fim da lição</h2>
-    <p class="suave">Você pode reler a ficha-resumo quando quiser.</p>
-    <a class="botao" href="#/ficha/${licao.habilidade}">Ver a ficha-resumo</a>
-    <a class="botao botao--secundario" href="#/habilidade/${licao.habilidade}">Treinar esta habilidade</a>
-  </section>`;
-}
-
-// Monta a lista de telas: as da lição, com o exercício guiado depois do primeiro exemplo, e a tela final.
-export function montarTelas(licao, guiada) {
-  const telas = licao.telas.map((t) => ({ ...t }));
-  const i = telas.findIndex((t) => t.tipo === 'exemplo');
-  if (guiada && i >= 0) telas.splice(i + 1, 0, { tipo: 'guiada', questao: guiada });
-  telas.push({ tipo: 'fim' });
-  return telas;
-}
-
-function ligarTela(area, tela) {
-  if (tela.tipo === 'exemplo') {
-    const passos = [...area.querySelectorAll('#passos li')];
-    const botao = area.querySelector('#revelar');
-    botao.addEventListener('click', () => {
-      const prox = passos.find((p) => p.classList.contains('oculto'));
-      if (prox) prox.classList.remove('oculto');
-      if (!passos.some((p) => p.classList.contains('oculto'))) botao.classList.add('oculto');
-    });
-  }
-  if (tela.tipo === 'guiada') {
-    const q = tela.questao;
-    ligarQuestao(area, q, async (bruto) => {
-      const r = avaliarResposta(q, bruto);
-      if (!r.lida) { area.querySelector('#resposta-guiada').textContent = 'Digite um número, por exemplo 3/4 ou 0,75.'; return false; }
-      marcarCorrecao(area, q, bruto, r.correta, respostaCerta(q));
-      area.querySelector('#resposta-guiada').innerHTML = `<div class="feedback ${r.correta ? 'feedback--acerto' : 'feedback--erro'}">
-        <p class="feedback__titulo"><span class="feedback__texto">${r.correta ? 'Muito bem!' : `A resposta certa é ${respostaCerta(q)}.`}</span></p>
-        <p class="pequeno">${r.correta ? q.explicacao_acerto : q.explicacao_erro}</p></div>`;
-      return true;
-    });
-  }
-}
-
-export async function render(container, params, { navegar }) {
+export async function render(container, params) {
   const licao = await db.licoes_hab.get(params[0]);
   if (!licao) {
     container.innerHTML = `<div class="card pilha-sm"><h2>Lição em breve</h2>
@@ -83,31 +47,39 @@ export async function render(container, params, { navegar }) {
     return;
   }
   registrarEvento('licao_aberta', { licao_id: licao.id });
+  const hab = (await listarHabilidades()).find((h) => h.codigo === licao.habilidade);
+  const bim = hab?.bimestre || 1;
   const faceis = (await listarQuestoesHab()).filter((q) => q.habilidade === licao.habilidade && q.dificuldade === 'facil'
     && q.uso !== 'diagnostica' && q.ativa !== false && q.tipo !== 'numerica');
   const telas = montarTelas(licao, faceis[0]);
+  const voltarA = `#/habilidade/${esc(licao.habilidade)}`;
   let n = 0;
 
   const mostrar = () => {
     const t = telas[n];
-    const corpo = t.tipo === 'texto' ? telaTexto(t) : t.tipo === 'exemplo' ? telaExemplo(t)
-      : t.tipo === 'guiada' ? telaGuiada(t.questao) : telaFim(licao);
+    const ultima = n === telas.length - 1;
     container.innerHTML = `
-      <article class="pilha">
+      <article class="pilha licao" style="--licao-bim: var(--bim-${bim}); --licao-bim-texto: var(--bim-${bim}-texto)">
+        <div class="questao-topo">
+          <div class="pontos" aria-hidden="true">${telas.map((_, i) => `<span class="${i < n ? 'feito' : i === n ? 'atual' : ''}"></span>`).join('')}</div>
+          <a class="questao-topo__sair" href="${voltarA}" aria-label="Sair da lição" title="Sair da lição">${X}</a>
+        </div>
         <div class="pilha-sm">
           <span class="rotulo">${esc(licao.habilidade)} · Tela ${n + 1} de ${telas.length}</span>
           <h1>${esc(licao.titulo)}</h1>
-          <div class="pontos" aria-hidden="true">${telas.map((_, i) => `<span class="${i < n ? 'feito' : i === n ? 'atual' : ''}"></span>`).join('')}</div>
         </div>
-        ${corpo}
-        <div class="linha linha--entre navegacao-licao">
+        ${htmlTela(t, licao)}
+        <div class="linha navegacao-licao">
           <button class="botao botao--fantasma" id="voltar" ${n === 0 ? 'disabled' : ''}>Voltar</button>
-          ${n < telas.length - 1 ? '<button class="botao" id="avancar">Continuar</button>'
-    : `<a class="botao botao--fantasma" href="#/habilidade/${licao.habilidade}">Sair</a>`}
+          ${ultima ? `<a class="botao" href="${voltarA}">Concluir</a>`
+    : `<button class="botao${t.tipo === 'guiado' ? ' botao--secundario' : ''}" id="avancar">Continuar</button>`}
         </div>
       </article>`;
-    ligarTela(container.querySelector('.tela-licao'), t);
-    container.querySelector('#voltar').addEventListener('click', () => { n -= 1; mostrar(); });
+    const area = container.querySelector('.tela-licao');
+    if (t.tipo === 'exemplo') ligarExemplo(area);
+    // no guiado o amarelo é o Conferir; o Continuar só fica amarelo depois da correção (um amarelo por tela)
+    if (t.tipo === 'guiado') ligarGuiado(area, t.questao, () => container.querySelector('#avancar')?.classList.remove('botao--secundario'));
+    container.querySelector('#voltar').addEventListener('click', () => { n -= 1; mostrar(); window.scrollTo(0, 0); });
     container.querySelector('#avancar')?.addEventListener('click', () => { n += 1; mostrar(); window.scrollTo(0, 0); });
   };
   mostrar();

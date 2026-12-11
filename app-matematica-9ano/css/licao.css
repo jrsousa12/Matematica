@@ -1,9 +1,31 @@
 /* Lição em telas, ficha-resumo, mapa, medalhas, teclado da questão digitada e verdadeiro ou falso. */
 
-/* Lição e ficha */
+/* Lição (V6.5b): folha com a faixa do bimestre, um desenho por tipo; --licao-bim vem da tela (tokens-ceu) */
 .tela-licao { min-height: 180px; }
-.navegacao-licao { gap: var(--esp-3); }
-.navegacao-licao .botao { width: auto; flex: 1; }
+/* :root e .card a mais: vence a borda das peças do visual (visual-ceu.css carrega depois) */
+:root .card.tela-licao.folha-licao { border-top: 8px solid var(--licao-bim, var(--cor-primaria)); }
+.destaque { color: var(--licao-bim-texto, var(--cor-primaria)); background: color-mix(in srgb, var(--licao-bim, var(--cor-primaria)) 16%, transparent); font-weight: 700; padding: 0 0.2em; border-radius: 6px; }
+.licao-ideia { font-size: var(--texto-md); line-height: 1.6; }
+.figura--grande svg { width: 100%; max-height: 320px; }
+.licao-enunciado { font-weight: 700; font-size: var(--texto-md); }
+.passos li { padding: var(--esp-2) var(--esp-3); border-radius: var(--raio); background: var(--cor-primaria-suave); }
+.passos li + li { margin-top: var(--esp-2); }
+.passos .passo-resposta { font-weight: 700; background: var(--cor-sucesso-suave); }
+.passos--animado:not(.passos--todos) li { animation: passo-entra 0.4s ease-out both; animation-delay: calc(var(--i) * 1.6s); }
+@keyframes passo-entra { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.atencao__titulo { display: flex; align-items: center; gap: var(--esp-2); font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); color: var(--cor-erro); margin: 0; }
+.atencao__titulo > span, .atencao__caixa > span, .resumo-cuidado > span { flex: none; display: inline-flex; }
+.atencao__titulo .icone, .atencao__caixa .icone, .resumo-cuidado .icone { width: 28px; height: 28px; flex: none; }
+.atencao__caixa { display: flex; gap: var(--esp-3); align-items: flex-start; padding: var(--esp-3); border-radius: var(--raio); border: 2px solid; }
+.atencao__caixa p { margin: 0; }
+.atencao__caixa--erro { background: var(--cor-erro-suave); border-color: var(--cor-errado-vivo); }
+.atencao__caixa--certo { background: var(--cor-sucesso-suave); border-color: var(--cor-certo-vivo); }
+.tela-licao--atencao { display: grid; gap: var(--esp-3); }
+.dica-licao { padding: var(--esp-3); border-radius: var(--raio); background: var(--cor-primaria-suave); margin: 0; }
+.resumo-licao { margin: 0; padding-left: 1.2em; display: grid; gap: var(--esp-2); }
+.resumo-cuidado { display: flex; gap: var(--esp-2); align-items: flex-start; margin: 0; }
+.navegacao-licao { gap: var(--esp-3); position: sticky; bottom: 0; padding: var(--esp-3) 0; background: var(--cor-fundo); }
+.navegacao-licao .botao { width: auto; flex: 1; min-height: 56px; }
 .pontos .feito { background: var(--cor-primaria); }
 .lista-licoes, .lista-exemplos, .lista-simples { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); }
 .lista-exemplos li { padding: var(--esp-2) 0; border-top: 1px solid var(--cor-borda); }
