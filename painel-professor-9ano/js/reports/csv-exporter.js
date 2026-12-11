@@ -11,8 +11,8 @@ function celula(valor) {
   return /[";\n\r]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t;
 }
 
-export function gerarCsv(linhas) {
-  const todas = [COLUNAS, ...linhas];
+export function gerarCsv(linhas, colunas = COLUNAS) {
+  const todas = [colunas, ...linhas];
   return BOM + todas.map((l) => l.map(celula).join(';')).join('\r\n') + '\r\n';
 }
 

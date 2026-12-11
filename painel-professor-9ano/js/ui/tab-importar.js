@@ -6,6 +6,8 @@ import { desfazerUltimoLote, loteDesfazivel } from '../import/undo-manager.js';
 import { lerConfig } from '../db/schema.js';
 import { formatarDataHoraBr } from '../util/datas.js';
 import { esc, pilula } from './comum.js';
+import { carregarConteudo } from '../conteudo/carregar.js';
+import { mapaDoConteudo } from '../import/conversor-1-para-2.js';
 
 const STATUS = {
   importado: ['Importado', 'verde'],
@@ -76,7 +78,9 @@ export async function renderizar(el) {
   async function importar(arquivos) {
     if (!arquivos.length) return;
     $('relatorio').innerHTML = '<p class="carregando">Importando...</p>';
-    const relatorio = await processarLote(await lerArquivos(arquivos), await lerConfig());
+    const lidos = await lerArquivos(arquivos); // antes de qualquer outra espera: o campo é limpo logo depois
+    const mapa = mapaDoConteudo((await carregarConteudo()).questoes);
+    const relatorio = await processarLote(lidos, await lerConfig(), mapa);
     $('relatorio').innerHTML = htmlRelatorio(relatorio);
     await atualizarRodape();
   }

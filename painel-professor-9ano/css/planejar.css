@@ -1,0 +1,30 @@
+/* Abas Liberação, Simulados e Habilidades (Fase 5): código grande, escolha de habilidades, prova e impressão. */
+.codigo-grande {
+  margin: var(--esp-3) 0; font-size: 2.5rem; font-weight: 800; letter-spacing: 0.08em;
+  color: var(--cor-primaria-forte); font-variant-numeric: tabular-nums;
+}
+.passos { margin: var(--esp-3) 0; padding-left: var(--esp-5); display: grid; gap: var(--esp-1); }
+code { font-size: 0.95em; padding: 0 3px; border-radius: 3px; background: var(--cor-superficie-2); }
+.tabela input[type="date"] { padding: var(--esp-1) var(--esp-2); font: inherit; color: var(--cor-texto); background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
+
+.habilidades { margin: var(--esp-3) 0; padding: var(--esp-3); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
+.habilidades legend { padding: 0 var(--esp-1); font-size: var(--texto-xs); font-weight: 600; color: var(--cor-texto-suave); }
+#habs { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--esp-2); }
+.opcao { display: flex; gap: var(--esp-2); align-items: start; font-size: var(--texto-sm); }
+.opcao input { margin-top: 3px; }
+
+.lista-prova { padding-left: var(--esp-5); display: grid; gap: var(--esp-4); }
+.questao-prova p { margin: 0 0 var(--esp-2); }
+.alternativas { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.alternativas .certa { font-weight: 700; color: var(--cor-verde); }
+.enunciado-curto { max-width: 46ch; font-size: var(--texto-xs); color: var(--cor-texto-suave); }
+
+/* Frações do conteúdo: <span class="frac"><span>1</span><span>2</span></span> */
+.frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; font-size: 0.85em; line-height: 1.1; }
+.frac > span:first-child { border-bottom: 1px solid currentColor; padding: 0 2px; }
+
+@media print {
+  .topo, .nao-imprimir { display: none !important; }
+  main { padding: 0; }
+  .area-prova { border: 0; box-shadow: none; }
+}

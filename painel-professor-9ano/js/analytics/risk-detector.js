@@ -11,10 +11,7 @@ export function detectarRisco({ streak, acerto, diasSemExportar }, config) {
   return { motivos, nivel };
 }
 
-// Cor do mini-mapa de blocos a partir do percentual de domínio (null = sem dados).
-export function corDominio(percentual) {
-  if (percentual === null || percentual === undefined) return 'cinza';
-  if (percentual >= 80) return 'verde';
-  if (percentual >= 60) return 'amarelo';
-  return 'vermelho';
+// Cor de uma situação de domínio da habilidade (null = sem dados).
+export function corSituacao(situacao) {
+  return { reforco: 'vermelho', pratica: 'amarelo', dominada: 'verde' }[situacao] ?? 'cinza';
 }

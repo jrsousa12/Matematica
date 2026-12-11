@@ -1,5 +1,7 @@
 // Publica o conteúdo 2027 dentro do app: copia conteudo-2027/ (a única fonte, onde se edita) para
 // app-matematica-9ano/js/data/2027/, um arquivo por bimestre, que o celular baixa e guarda.
+// Desde a Fase 5, grava a mesma cópia em painel-professor-9ano/js/data/2027/ e copia os motores de código
+// (liberação, simulado e distratores) para painel-professor-9ano/js/compartilhado/ (ver conteudo/copia-painel.mjs).
 // Uso (na raiz): node ferramentas/publicar-conteudo.mjs   (rodar sempre que conteudo-2027/ mudar;
 // o conferir-versoes.mjs acusa FALHA se a cópia do app estiver velha). Nada em conteudo-2027/ é alterado.
 // Saída: indice.json (versão, habilidades e resumo dos bimestres) e bimestre-1.json a bimestre-4.json
@@ -7,8 +9,10 @@
 import { writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { lerConteudo, RAIZ } from './conteudo/leitor.mjs';
+import { gerarCopiaMotores, PASTA_COMPARTILHADA } from './conteudo/copia-painel.mjs';
 
 export const DESTINO = join(RAIZ, 'app-matematica-9ano', 'js', 'data', '2027');
+export const DESTINO_PAINEL = join(RAIZ, 'painel-professor-9ano', 'js', 'data', '2027');
 export const BIMESTRES = [1, 2, 3, 4];
 
 // Tira os campos que o leitor acrescenta (de qual arquivo veio), que não fazem parte do conteúdo.
@@ -44,8 +48,14 @@ export function gerarPublicacao(pasta) {
 if (process.argv[1]?.endsWith('publicar-conteudo.mjs')) {
   const { erros, arquivos } = gerarPublicacao();
   if (erros.length) { erros.forEach((e) => console.log(`FALHA  ${e}`)); process.exit(1); }
-  mkdirSync(DESTINO, { recursive: true });
-  for (const velho of readdirSync(DESTINO)) if (!arquivos[velho]) rmSync(join(DESTINO, velho));
-  for (const [nome, texto] of Object.entries(arquivos)) writeFileSync(join(DESTINO, nome), texto);
-  console.log(`OK     ${Object.keys(arquivos).length} arquivos em app-matematica-9ano/js/data/2027/`);
+  for (const pasta of [DESTINO, DESTINO_PAINEL]) {
+    mkdirSync(pasta, { recursive: true });
+    for (const velho of readdirSync(pasta)) if (!arquivos[velho]) rmSync(join(pasta, velho));
+    for (const [nome, texto] of Object.entries(arquivos)) writeFileSync(join(pasta, nome), texto);
+  }
+  for (const [nome, texto] of Object.entries(gerarCopiaMotores())) {
+    mkdirSync(join(PASTA_COMPARTILHADA, nome, '..'), { recursive: true });
+    writeFileSync(join(PASTA_COMPARTILHADA, nome), texto);
+  }
+  console.log(`OK     ${Object.keys(arquivos).length} arquivos em js/data/2027/ do app e do painel; motores copiados para o painel`);
 }

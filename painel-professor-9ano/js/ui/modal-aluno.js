@@ -1,7 +1,8 @@
 // Modal com o detalhe de um aluno. Só desenha; os dados vêm de js/analytics/detalhe-aluno.js.
 
 import { montarDetalhe } from '../analytics/detalhe-aluno.js';
-import { corDominio } from '../analytics/risk-detector.js';
+import { corSituacao } from '../analytics/risk-detector.js';
+import { SITUACOES } from '../analytics/habilidades.js';
 import { formatarDataHoraBr, formatarDiaBr } from '../util/datas.js';
 import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
 
@@ -9,21 +10,22 @@ const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], ris
 
 const fato = (rotulo, valor) => `<div class="fato"><dt>${rotulo}</dt><dd>${valor}</dd></div>`;
 
-function htmlBlocos(blocos) {
-  return `<ul class="lista-blocos">${blocos.map((b) => {
-    const cor = corDominio(b.percentual);
-    const largura = b.percentual ?? 0;
-    return `<li><span class="lista-blocos__nome">${b.id}. ${esc(b.titulo)}</span>
-      <span class="barra" role="img" aria-label="${b.percentual === null ? 'sem dados' : `${b.percentual}%`}"><i class="barra__preenchida mapa__bloco--${cor}" style="width:${largura}%"></i></span>
-      <span class="lista-blocos__valor">${b.percentual === null ? '-' : `${b.percentual}% (${b.acertos}/${b.total})`}</span></li>`;
+function htmlHabilidades(lista) {
+  if (!lista.length) return '<p class="suave">Ainda sem respostas por habilidade.</p>';
+  return `<ul class="lista-blocos">${lista.map((h) => {
+    const largura = h.percentual ?? 0;
+    const situacao = SITUACOES[h.situacao]?.[0] ?? '-';
+    return `<li><span class="lista-blocos__nome">${esc(h.codigo)} ${esc(h.titulo)}</span>
+      <span class="barra" role="img" aria-label="${h.percentual === null ? 'sem dados' : `${h.percentual}%`}"><i class="barra__preenchida mapa__bloco--${corSituacao(h.situacao)}" style="width:${largura}%"></i></span>
+      <span class="lista-blocos__valor">${h.percentual === null ? '-' : `${h.percentual}%`} ${esc(situacao)} (${h.acertos_total}/${h.total})</span></li>`;
   }).join('')}</ul>`;
 }
 
 function htmlSessoes(recentes) {
   if (!recentes.length) return '<p class="suave">Nenhuma sessão registrada.</p>';
-  return `<div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Data</th><th>Tipo</th><th class="num">Bloco</th><th class="num">Acertos</th><th class="num">XP</th></tr></thead>
-    <tbody>${recentes.map((s) => `<tr><td>${formatarDataHoraBr(s.data)}</td><td>${esc(s.tipo)}</td><td class="num">${s.bloco}</td>
-      <td class="num">${s.acertos}/${s.total}</td><td class="num">${s.xp}</td></tr>`).join('')}</tbody></table></div>`;
+  return `<div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Data</th><th>Tipo</th><th>Habilidades</th><th class="num">Acertos</th><th class="num">XP</th></tr></thead>
+    <tbody>${recentes.map((s) => `<tr><td>${formatarDataHoraBr(s.data)}</td><td>${esc(s.tipo)}${s.codigo ? `<br><span class="suave">${esc(s.codigo)}</span>` : ''}</td>
+      <td>${esc(s.habilidades)}</td><td class="num">${s.acertos}/${s.total}</td><td class="num">${s.xp ?? '-'}</td></tr>`).join('')}</tbody></table></div>`;
 }
 
 function htmlDetalhe(d) {
@@ -36,19 +38,20 @@ function htmlDetalhe(d) {
     ${d.risco.motivos.length ? `<ul class="motivos-lista">${d.risco.motivos.map((m) => `<li>${esc(m)}</li>`).join('')}</ul>` : ''}
     <dl class="fatos">
       ${fato('Nível', p.nivel ?? '-')}${fato('XP total', numeroBr(p.xp_total ?? 0))}${fato('Moedas', numeroBr(p.moedas ?? 0))}
-      ${fato('Streak atual', p.streak_atual ?? 0)}${fato('Recorde de streak', p.streak_recorde ?? 0)}${fato('Bloco atual', p.bloco_atual ?? 1)}
+      ${fato('Streak atual', p.streak_atual ?? 0)}${fato('Recorde de streak', p.streak_recorde ?? 0)}${fato('Habilidade atual', esc(p.habilidade_atual ?? '-'))}
       ${fato('Sessões', d.totalSessoes)}${fato('Sessões por semana', numeroBr(d.sessoesPorSemana, 1))}${fato('Acerto no período', d.acerto === null ? '-' : `${d.acerto}%`)}
       ${fato('Respostas', d.totalRespostas)}${fato('Tempo médio por questão', d.tempoMedio === null ? '-' : `${d.tempoMedio} s`)}
       ${fato('Última exportação', `${formatarDiaBr(d.ultimaExportacao)} (${d.diasSemExportar} dias)`)}
-      ${fato('Exportações feitas', d.exportacoes ?? '-')}
+      ${fato('Exportações feitas', d.exportacoes ?? '-')}${fato('Habilidades abertas no celular', d.liberadas)}
     </dl>
-    <h3>Domínio por bloco</h3>${htmlBlocos(d.blocos)}
+    ${d.convertido ? '<p class="suave">Arquivo do app antigo (1.0), convertido: as respostas foram encaixadas nas habilidades e não têm a letra escolhida.</p>' : ''}
+    <h3>Domínio por habilidade</h3>${htmlHabilidades(d.habilidades)}
     <h3>Últimas sessões</h3>${htmlSessoes(d.recentes)}
     <h3>Badges (${d.badges.filter((b) => b.conquistada).length} de ${d.badges.length})</h3>
     <p class="badges">${d.badges.map((b) => pilula(b.nome, b.conquistada ? 'verde' : 'cinza')).join(' ')}</p>`;
 }
 
-export function abrirModalAluno(item, calc) {
+export function abrirModalAluno(item, calc, habilidades) {
   let dialogo = document.getElementById('modal-aluno');
   if (!dialogo) {
     dialogo = document.createElement('dialog');
@@ -58,6 +61,6 @@ export function abrirModalAluno(item, calc) {
     dialogo.addEventListener('click', (e) => { if (e.target === dialogo || e.target.closest('[data-fechar]')) dialogo.close(); });
     document.body.append(dialogo);
   }
-  dialogo.innerHTML = htmlDetalhe(montarDetalhe(item, calc));
+  dialogo.innerHTML = htmlDetalhe(montarDetalhe(item, calc, habilidades));
   dialogo.showModal();
 }

@@ -1,11 +1,13 @@
 // Importação em lote tolerante a falhas: um arquivo ruim não derruba os outros.
 // Regras: valida cada arquivo; por RA fica só a exportação mais recente (inclusive contra o que já está no banco).
+// Arquivo 1.0 (app de 10 blocos) é convertido para o 2.0 antes de gravar (mapa = mapaDoConteudo das questões 2027).
 
 import { db } from '../db/schema.js';
 import { validarSnapshot, VERSOES_IMPORTAVEIS } from './validator.js';
 import { guardarFotoDoLote } from './undo-manager.js';
 import { lerAlunoCompleto, substituirSnapshot } from '../db/teacher-repo.js';
 import { isoLocal } from '../util/datas.js';
+import { converter1para2 } from './conversor-1-para-2.js';
 
 const quando = (iso) => Date.parse(iso);
 
@@ -21,7 +23,7 @@ function ignoradoNoLote(nome, r) {
 }
 
 // Valida todos os arquivos e, entre vários do mesmo RA no lote, mantém só o mais recente.
-function prepararCandidatos(arquivos, config) {
+function prepararCandidatos(arquivos, config, mapa) {
   const itens = [];
   const melhorPorRa = new Map();
   for (const arq of arquivos) {
@@ -30,6 +32,7 @@ function prepararCandidatos(arquivos, config) {
       itens.push(item(arq.nome, 'erro', { ra: r.ra, mensagem: `Nível ${r.nivel_falha}: ${r.erros[0]}` }));
       continue;
     }
+    if (r.snapshot.schema_version === '1.0') r.snapshot = converter1para2(r.snapshot, mapa);
     const atual = melhorPorRa.get(r.ra);
     if (!atual || quando(r.snapshot.exported_at) > quando(atual.r.snapshot.exported_at)) {
       if (atual) itens.push(ignoradoNoLote(atual.nome, atual.r));
@@ -53,11 +56,12 @@ async function importarCandidato({ nome, r }, antes, importadoEm) {
   return item(nome, existente ? 'atualizado' : 'importado', base);
 }
 
-// arquivos: [{ nome, texto }]. Retorna o relatório do lote (e o grava em import_log).
-export async function processarLote(arquivos, config) {
+// arquivos: [{ nome, texto }]. mapa: mapaDoConteudo(questões 2027), para converter o 1.0.
+// Retorna o relatório do lote (e o grava em import_log).
+export async function processarLote(arquivos, config, mapa) {
   const importadoEm = isoLocal();
   const loteId = `lote_${Date.now()}`;
-  const { itens, candidatos } = prepararCandidatos(arquivos, config);
+  const { itens, candidatos } = prepararCandidatos(arquivos, config, mapa);
   const antes = {};
   for (const cand of candidatos) {
     try {

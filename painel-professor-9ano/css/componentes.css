@@ -1,4 +1,4 @@
-/* Componentes do painel: dropzone, tabelas, etiquetas, botões e mini-mapa de blocos. */
+/* Componentes do painel: dropzone, tabelas, etiquetas, botões e mini-mapa das habilidades. */
 h2 { margin: var(--esp-5) 0 var(--esp-2); font-size: var(--texto-lg); }
 .cartao h2 { margin-top: 0; }
 
@@ -65,7 +65,7 @@ h2 { margin: var(--esp-5) 0 var(--esp-2); font-size: var(--texto-lg); }
 .fato dt { font-size: var(--texto-xs); color: var(--cor-texto-suave); }
 .fato dd { margin: 0; font-weight: 600; }
 .lista-blocos { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); }
-.lista-blocos li { display: grid; grid-template-columns: minmax(150px, 1.4fr) 2fr 7.5em; gap: var(--esp-3); align-items: center; font-size: var(--texto-sm); }
+.lista-blocos li { display: grid; grid-template-columns: minmax(150px, 1.4fr) 2fr 12em; gap: var(--esp-3); align-items: center; font-size: var(--texto-sm); }
 .lista-blocos__valor { text-align: right; font-variant-numeric: tabular-nums; }
 .barra { display: block; height: 10px; background: var(--cor-cinza-suave); border-radius: 5px; overflow: hidden; }
 .barra__preenchida { display: block; height: 100%; }

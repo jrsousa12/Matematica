@@ -3,8 +3,8 @@
 
 import { diferencaDias, somarDias } from '../util/datas.js';
 import { detectarRisco } from './risk-detector.js';
+import { dominioDoAluno } from './habilidades.js';
 
-export const TOTAL_BLOCOS = 10;
 const DIAS_ATIVO = 7;
 const DIAS_EXPORTACAO = 7; // "exportou na semana" = última exportação nos últimos 7 dias (contando hoje)
 export const META_EXPORTACAO = 90; // taxa de exportação semanal da especificação (seção 1), em %
@@ -47,14 +47,14 @@ function calcularAluno(item, periodo, semanas, hojeDia, config) {
   const limiteAtivo = somarDias(periodo.fim, -(DIAS_ATIVO - 1));
   const ativo = item.sessoes.some((s) => s.tipo === 'missao' && dia(s.data) >= limiteAtivo && dia(s.data) <= periodo.fim);
   const streak = item.progresso?.streak_atual ?? 0;
-  const dominio = {};
-  for (const d of item.dominio_bloco) dominio[d.bloco_id] = d.percentual;
+  const dominio = dominioDoAluno(item.dominio_habilidade);
   const exportar = diasSemExportar(item, hojeDia);
   return {
     ra: item.aluno.ra, nome: item.aluno.nome, sessoes: missoes.length, sessoesPorSemana,
     faixa: faixaDeUso(sessoesPorSemana), acerto, acertos, respostas: respostas.length, ativo, streak,
     ultimaExportacao: dia(item.export_log?.ultima_exportacao ?? item.aluno.exported_at), diasSemExportar: exportar,
-    blocoAtual: item.progresso?.bloco_atual ?? 1, dominio,
+    habilidadeAtual: item.progresso?.habilidade_atual ?? null, dominio,
+    dominadas: Object.values(dominio).filter((d) => d.situacao === 'dominada').length,
     risco: detectarRisco({ streak, acerto, diasSemExportar: exportar }, config)
   };
 }

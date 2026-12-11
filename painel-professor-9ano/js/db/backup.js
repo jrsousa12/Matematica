@@ -3,10 +3,11 @@
 
 import { db } from './schema.js';
 
-export const VERSAO_BACKUP = 1;
+export const VERSAO_BACKUP = 2; // 2 = painel por habilidade (Fase 5); o 1 era por blocos
 const TIPO = 'painel_matematica_9ano_backup';
-const DADOS_DE_ALUNOS = ['alunos', 'progresso', 'sessoes', 'respostas', 'dominio_bloco', 'badges', 'export_log_aluno', 'import_log', 'import_snapshot'];
-const TODAS = ['config', ...DADOS_DE_ALUNOS];
+const DADOS_DE_ALUNOS = ['alunos', 'progresso', 'sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'liberacao_aluno', 'badges', 'export_log_aluno', 'import_log', 'import_snapshot'];
+// Os simulados gerados pelo professor ficam no backup, mas não são apagados com os dados dos alunos.
+const TODAS = ['config', 'simulados', ...DADOS_DE_ALUNOS];
 
 export async function gerarBackup(agora = new Date().toISOString()) {
   const tabelas = {};
@@ -17,6 +18,7 @@ export async function gerarBackup(agora = new Date().toISOString()) {
 // Devolve uma lista de problemas; vazia quando o arquivo serve.
 export function validarBackup(b) {
   if (!b || typeof b !== 'object' || b.tipo !== TIPO) return ['Este arquivo não é um backup do painel.'];
+  if (b.backup_version === 1) return ['Este backup é do painel antigo (por blocos) e não serve mais. Importe de novo os arquivos dos alunos.'];
   if (b.backup_version !== VERSAO_BACKUP) return [`Versão de backup não suportada: ${b.backup_version}.`];
   const erros = [];
   for (const nome of TODAS) {

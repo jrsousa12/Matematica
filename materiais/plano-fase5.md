@@ -1,4 +1,7 @@
-# Plano da Fase 5: painel por habilidades (proposta de 11/12/2026, aguardando o professor)
+# Plano da Fase 5: painel por habilidades (11/12/2026, feito)
+
+**O professor pediu para fazer de 5a a 5f de uma vez (11/12/2026): as 7 recomendações da seção 3 foram seguidas.**
+**Feito no mesmo dia:** partes 5a a 5f, painel `painel-v1.3.0`; decisões de implementação em `REFERENCIA.md` ("Fase 5 concluída").
 
 Base: `planejamento-2027.md` (seções 2 e 4), `schema-2.0.md`, `plano-fase3.md` (liberação) e `plano-fase4.md` (código do simulado).
 

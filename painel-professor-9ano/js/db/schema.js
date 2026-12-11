@@ -18,6 +18,23 @@ db.version(1).stores({
   import_snapshot: 'lote_id'
 });
 
+// Versão 2 (Fase 5): o painel passa a guardar tudo por habilidade (schema 2.0; arquivo 1.0 entra convertido).
+// Os dados por bloco da versão 1 não servem mais: são apagados na troca (ainda não havia turma usando;
+// basta importar de novo os arquivos dos alunos). A configuração fica.
+export const TABELAS_APAGADAS_NA_V2 = ['alunos', 'progresso', 'sessoes', 'respostas', 'badges', 'export_log_aluno', 'import_log', 'import_snapshot'];
+
+db.version(2).stores({
+  sessoes: '[ra+id], ra, data, tipo, codigo',
+  respostas: '[ra+id], ra, habilidade, questao_id, respondida_em',
+  dominio_bloco: null,
+  dominio_habilidade: '[ra+habilidade], ra, habilidade',
+  resumo_respostas: '[ra+questao_id], ra, habilidade',
+  liberacao_aluno: 'ra',
+  simulados: 'codigo, criado_em'
+}).upgrade(async (tx) => {
+  for (const nome of TABELAS_APAGADAS_NA_V2) await tx.table(nome).clear();
+});
+
 export const CONFIG_PADRAO = {
   turma_codigo: '9A-2027',
   turma_nome: '9º Ano A',

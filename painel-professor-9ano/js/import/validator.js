@@ -17,9 +17,8 @@ const REGRAS = {
 
 // Versões que o validador conhece.
 export const VERSOES_CONHECIDAS = Object.keys(REGRAS);
-// Versões que o painel já sabe guardar no banco e mostrar. O 2.0 entra quando o painel passar a usar
-// as habilidades (até lá, o validador confere o 2.0, mas a importação recusa com mensagem clara).
-export const VERSOES_IMPORTAVEIS = ['1.0'];
+// Versões que o painel importa (Fase 5: o banco guarda por habilidade; o 1.0 entra convertido).
+export const VERSOES_IMPORTAVEIS = ['1.0', '2.0'];
 
 function nivel1(texto) {
   let dados;
@@ -34,9 +33,6 @@ function nivel1(texto) {
 
 function nivel2(s, versoes) {
   if (s.schema_version === undefined) return ['Não é um arquivo de exportação do app (falta "schema_version").'];
-  if (!versoes.includes(s.schema_version) && REGRAS[s.schema_version]) {
-    return [`O arquivo está no formato novo (${s.schema_version}, app de 2027), que o painel ainda não importa.`];
-  }
   if (!versoes.includes(s.schema_version)) {
     return [`Versão de schema não suportada: ${s.schema_version} (o painel lê ${versoes.join(' e ')}).`];
   }

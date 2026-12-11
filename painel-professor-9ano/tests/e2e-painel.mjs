@@ -80,12 +80,12 @@ try {
   confere('botão desfazer some depois de usado', (await page.$('#desfazer')) === null);
   confere('histórico lista os 3 lotes', (await page.$$('#historico tbody tr')).length === 3);
 
-  // Schema 2.0 (Fase 2): o painel reconhece o formato novo e recusa com mensagem clara, sem mexer no banco.
+  // Schema 2.0 (Fase 5): o painel importa o 2.0. Os arquivos de teste têm a mesma data dos 1.0 já importados,
+  // então vale a regra "fica a exportação mais recente": nada muda no banco.
   resumo = await importar(validos2.slice(0, 3));
-  confere('lote 2.0: 3 recusados', /3 arquivo\(s\) lido\(s\): 0 novo\(s\), 0 atualizado\(s\), 0 ignorado\(s\), 3 com erro/.test(resumo), resumo);
-  const msg2 = await page.textContent('#relatorio .tabela');
-  confere('mensagem clara para o 2.0', msg2.includes('formato novo (2.0, app de 2027)'));
-  confere('o lote 2.0 não mexeu no banco', JSON.stringify((await alunosNoBanco()).sort()) === JSON.stringify(antes.sort()));
+  confere('lote 2.0 lido sem erro (mesma data: ignorados)', /3 arquivo\(s\) lido\(s\): 0 novo\(s\), 0 atualizado\(s\), 3 ignorado\(s\), 0 com erro/.test(resumo), resumo);
+  confere('o lote 2.0 de mesma data não mexeu no banco', JSON.stringify((await alunosNoBanco()).sort()) === JSON.stringify(antes.sort()));
+  confere('histórico lista os 4 lotes', (await page.$$('#historico tbody tr')).length === 4);
 
   // Aba Painel: números esperados calculados à parte, direto dos arquivos (exportação mais recente de cada RA).
   const maisRecentes = new Map();
@@ -114,7 +114,8 @@ try {
   const faixas = await page.$$eval('#tabela tbody tr td:nth-child(4)', (tds) => tds.map((t) => t.textContent.trim()));
   confere('coluna Uso mostra a faixa de adesão de cada aluno', faixas.length === turma.length && faixas.every((f) => /^(Alta|Média|Baixa) adesão$/.test(f)));
   confere('as 3 faixas de uso aparecem nos dados de teste', new Set(faixas).size === 3);
-  confere('mini-mapa tem 10 blocos por aluno', (await page.$$('#tabela tbody tr:first-child .mapa__bloco')).length === 10);
+  confere('arquivo 1.0 convertido: mini-mapa mostra as habilidades do aluno', (await page.$$('#tabela tbody tr:first-child .mapa__bloco')).length >= 1);
+  confere('coluna Habilidades mostra a habilidade atual', /Atual: 9[NAGME]\d+\.\d+/.test(await page.textContent('#tabela tbody tr:first-child td:last-child')));
 
   await page.fill('input[name=busca]', '900005');
   confere('busca por RA', (await page.$$('#tabela tbody tr')).length === 1);
@@ -133,7 +134,8 @@ try {
   await page.click('#tabela tbody tr:first-child .link-aluno');
   await page.waitForSelector('#modal-aluno[open]');
   confere('modal abre com nome e RA do aluno', /Código 9000/.test(await page.textContent('#modal-aluno')));
-  confere('modal mostra 10 blocos e 12 badges', (await page.$$('#modal-aluno .lista-blocos li')).length === 10 && (await page.$$('#modal-aluno .badges .pilula')).length === 12);
+  confere('modal mostra domínio por habilidade e 12 badges', (await page.$$('#modal-aluno .lista-blocos li')).length >= 1 && (await page.$$('#modal-aluno .badges .pilula')).length === 12);
+  confere('modal avisa que o arquivo veio do app antigo', /convertido/.test(await page.textContent('#modal-aluno')));
   await page.keyboard.press('Escape');
   confere('Esc fecha o modal', (await page.$('#modal-aluno[open]')) === null);
   await page.click('#tabela tbody tr:first-child .link-aluno');
@@ -190,7 +192,7 @@ try {
   // ---- Aba Documentos
   await page.goto('http://localhost:8081/#/documentos');
   await page.waitForSelector('.lista-documentos');
-  confere('aba Documentos aparece na barra', (await page.$$('.abas a')).length === 5 && (await page.textContent('.abas a[data-aba=documentos]')) === 'Documentos');
+  confere('aba Documentos aparece na barra (8 abas)', (await page.$$('.abas a')).length === 8 && (await page.textContent('.abas a[data-aba=documentos]')) === 'Documentos');
   const links = await page.$$eval('.lista-documentos a[target=_blank]', (as) => as.map((a) => a.getAttribute('href')));
   confere('aba Documentos lista 4 PDFs (termo, prova A, prova B e gabarito)', links.length === 4 && links.every((l) => l.endsWith('.pdf')), links.join(','));
   for (const l of links) {

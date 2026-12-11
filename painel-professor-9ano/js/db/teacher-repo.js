@@ -1,10 +1,25 @@
 // Acesso ao banco do painel: substituição atômica do snapshot de um aluno (por RA) e consultas.
-// Nenhuma regra de validação aqui; só leitura e gravação.
+// Nenhuma regra de validação aqui; só leitura e gravação. O snapshot já chega no formato 2.0
+// (arquivo 1.0 é convertido antes, em batch-processor.js).
 
 import { db } from './schema.js';
 
-const TABELAS_DO_ALUNO = ['sessoes', 'respostas', 'dominio_bloco', 'badges'];
-const TODAS = ['alunos', 'progresso', 'export_log_aluno', ...TABELAS_DO_ALUNO];
+const TABELAS_DO_ALUNO = ['sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'badges'];
+const UNICAS = ['progresso', 'export_log_aluno', 'liberacao_aluno'];
+const TODAS = ['alunos', ...UNICAS, ...TABELAS_DO_ALUNO];
+
+// Resumos de bimestres encerrados: um por questão (se vier repetido, soma).
+function juntarResumos(lista) {
+  const por = new Map();
+  for (const r of lista) {
+    const j = por.get(r.questao_id);
+    if (!j) { por.set(r.questao_id, { ...r, escolhas: { ...r.escolhas } }); continue; }
+    j.vezes += r.vezes;
+    j.acertos += r.acertos;
+    for (const [k, v] of Object.entries(r.escolhas)) j.escolhas[k] = (j.escolhas[k] ?? 0) + v;
+  }
+  return [...por.values()];
+}
 
 const tabelas = () => TODAS.map((nome) => db[nome]);
 
@@ -20,13 +35,16 @@ export function snapshotParaLinhas(s, importadoEm) {
       exported_at: s.exported_at,
       app_version: s.app_version ?? null,
       content_version: s.content_version ?? null,
+      convertido_de: s.convertido_de ?? null,
       importado_em: importadoEm
     },
     progresso: { ...s.progresso, ra },
     export_log_aluno: s.export_log ? { ...s.export_log, ra } : null,
+    liberacao_aluno: { ...(s.liberacao ?? {}), preferencias: s.preferencias ?? null, ra },
     sessoes: comRa(s.sessoes),
     respostas: comRa(s.respostas),
-    dominio_bloco: comRa(s.dominio_bloco),
+    dominio_habilidade: comRa(s.dominio_habilidade),
+    resumo_respostas: comRa(juntarResumos(s.resumo_respostas ?? [])),
     badges: comRa(s.badges)
   };
 }
@@ -35,23 +53,21 @@ export function snapshotParaLinhas(s, importadoEm) {
 export async function lerAlunoCompleto(ra) {
   const aluno = await db.alunos.get(ra);
   if (!aluno) return null;
-  const dados = { alunos: aluno, progresso: (await db.progresso.get(ra)) ?? null };
-  dados.export_log_aluno = (await db.export_log_aluno.get(ra)) ?? null;
+  const dados = { alunos: aluno };
+  for (const nome of UNICAS) dados[nome] = (await db[nome].get(ra)) ?? null;
   for (const nome of TABELAS_DO_ALUNO) dados[nome] = await db[nome].where('ra').equals(ra).toArray();
   return dados;
 }
 
 async function apagarAluno(ra) {
   await db.alunos.delete(ra);
-  await db.progresso.delete(ra);
-  await db.export_log_aluno.delete(ra);
+  for (const nome of UNICAS) await db[nome].delete(ra);
   for (const nome of TABELAS_DO_ALUNO) await db[nome].where('ra').equals(ra).delete();
 }
 
 async function gravarLinhas(linhas) {
   await db.alunos.put(linhas.alunos);
-  if (linhas.progresso) await db.progresso.put(linhas.progresso);
-  if (linhas.export_log_aluno) await db.export_log_aluno.put(linhas.export_log_aluno);
+  for (const nome of UNICAS) if (linhas[nome]) await db[nome].put(linhas[nome]);
   for (const nome of TABELAS_DO_ALUNO) await db[nome].bulkPut(linhas[nome]);
 }
 
@@ -78,9 +94,9 @@ export function listarAlunos() {
 
 // Lê a base inteira, agrupada por RA, para o painel calcular métricas.
 export async function lerBase() {
-  const [alunos, progresso, exportLog, sessoes, respostas, dominio, badges] = await Promise.all([
-    db.alunos.toArray(), db.progresso.toArray(), db.export_log_aluno.toArray(),
-    db.sessoes.toArray(), db.respostas.toArray(), db.dominio_bloco.toArray(), db.badges.toArray()
+  const [alunos, progresso, exportLog, liberacao, ...listas] = await Promise.all([
+    db.alunos.toArray(), db.progresso.toArray(), db.export_log_aluno.toArray(), db.liberacao_aluno.toArray(),
+    ...TABELAS_DO_ALUNO.map((nome) => db[nome].toArray())
   ]);
   const porRa = (lista) => {
     const mapa = new Map();
@@ -90,16 +106,17 @@ export async function lerBase() {
     }
     return mapa;
   };
-  const prog = new Map(progresso.map((p) => [p.ra, p]));
-  const log = new Map(exportLog.map((l) => [l.ra, l]));
-  const [sessPorRa, respPorRa, domPorRa, badPorRa] = [sessoes, respostas, dominio, badges].map(porRa);
-  return alunos.map((aluno) => ({
-    aluno,
-    progresso: prog.get(aluno.ra) ?? null,
-    export_log: log.get(aluno.ra) ?? null,
-    sessoes: sessPorRa.get(aluno.ra) ?? [],
-    respostas: respPorRa.get(aluno.ra) ?? [],
-    dominio_bloco: domPorRa.get(aluno.ra) ?? [],
-    badges: badPorRa.get(aluno.ra) ?? []
-  }));
+  const unico = (lista) => new Map(lista.map((x) => [x.ra, x]));
+  const [prog, log, lib] = [progresso, exportLog, liberacao].map(unico);
+  const agrupadas = listas.map(porRa);
+  return alunos.map((aluno) => {
+    const item = {
+      aluno,
+      progresso: prog.get(aluno.ra) ?? null,
+      export_log: log.get(aluno.ra) ?? null,
+      liberacao: lib.get(aluno.ra) ?? null
+    };
+    TABELAS_DO_ALUNO.forEach((nome, i) => { item[nome] = agrupadas[i].get(aluno.ra) ?? []; });
+    return item;
+  });
 }

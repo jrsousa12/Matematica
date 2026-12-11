@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { calcularTurma, faixaDeUso, resolverPeriodo } from '../js/analytics/metrics.js';
-import { detectarRisco, corDominio } from '../js/analytics/risk-detector.js';
+import { detectarRisco, corSituacao } from '../js/analytics/risk-detector.js';
 
 const CONFIG = { meta_streak: 3, risco_acerto_minimo: 50, risco_dias_sem_exportar: 10 };
 const HOJE = '2026-03-20';
@@ -11,14 +11,14 @@ const HOJE = '2026-03-20';
 function aluno(ra, { dias = [], acertos = [], streak = 0, exportou = '2026-03-19', desafio = [] } = {}) {
   return {
     aluno: { ra, nome: `Aluno ${ra}`, exported_at: `${exportou}T10:00:00-03:00` },
-    progresso: { streak_atual: streak, bloco_atual: 2 },
+    progresso: { streak_atual: streak, habilidade_atual: '9N1.5' },
     export_log: { ultima_exportacao: `${exportou}T10:00:00-03:00` },
     sessoes: [
       ...dias.map((d, i) => ({ id: `s${i}`, tipo: 'missao', data: `${d}T18:00:00-03:00` })),
       ...desafio.map((d, i) => ({ id: `d${i}`, tipo: 'desafio', data: `${d}T18:00:00-03:00` }))
     ],
-    respostas: acertos.map((c, i) => ({ id: `r${i}`, correta: c, bloco_id: 1, respondida_em: `${dias[0] ?? HOJE}T18:00:00-03:00` })),
-    dominio_bloco: [{ bloco_id: 1, percentual: 70 }]
+    respostas: acertos.map((c, i) => ({ id: `r${i}`, correta: c, habilidade: '9N1.5', respondida_em: `${dias[0] ?? HOJE}T18:00:00-03:00` })),
+    dominio_habilidade: [{ habilidade: '9N1.5', ultimas: [{ correta: true }, { correta: false }], total: 2, acertos_total: 1, situacao: 'pratica' }]
   };
 }
 
@@ -39,8 +39,15 @@ test('risco: sem respostas no período não gera motivo de acerto', () => {
   assert.equal(detectarRisco({ streak: 4, acerto: null, diasSemExportar: 0 }, CONFIG).nivel, 'ok');
 });
 
-test('cores do mini-mapa', () => {
-  assert.deepEqual([null, 59, 60, 79, 80].map(corDominio), ['cinza', 'vermelho', 'amarelo', 'amarelo', 'verde']);
+test('cores do mini-mapa pela situação da habilidade', () => {
+  assert.deepEqual([null, 'reforco', 'pratica', 'dominada'].map(corSituacao), ['cinza', 'vermelho', 'amarelo', 'verde']);
+});
+
+test('aluno: habilidade atual, domínio das últimas 10 e dominadas', () => {
+  const t = calcularTurma([aluno('1', { dias: ['2026-03-19'] })], { tipo: 'inicio' }, HOJE, CONFIG);
+  assert.equal(t.alunos[0].habilidadeAtual, '9N1.5');
+  assert.equal(t.alunos[0].dominio['9N1.5'].percentual, 50);
+  assert.equal(t.alunos[0].dominadas, 0);
 });
 
 test('faixas de uso: alta, média e baixa', () => {

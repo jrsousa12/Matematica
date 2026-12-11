@@ -1,4 +1,5 @@
-// Gera o código de um simulado (Fase 4, parte 4b) para o professor escrever no quadro, até o painel ganhar essa tela (Fase 5).
+// Gera o código de um simulado (Fase 4, parte 4b) pelo terminal. Desde a Fase 5 o professor usa a aba Simulados do painel;
+// este script continua útil para conferir um código (--ler) ou gerar sem abrir o painel.
 // Uso (na raiz):
 //   node ferramentas/gerar-codigo-simulado.mjs --bimestre 1                      (bimestre inteiro, 20 questões)
 //   node ferramentas/gerar-codigo-simulado.mjs --bimestre 1 --habilidades 9N1.5,9N2.1 --quantidade 10

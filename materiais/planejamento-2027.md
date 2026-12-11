@@ -95,6 +95,7 @@ Fase 0 (04/12/2026): matriz em `habilidades.json`; encaixe (`encaixe-questoes.md
 Fase 1 (09/12/2026, plano em `plano-fase1.md`): **feita.** Pasta `conteudo-2027/` com 154 questões (150 migradas e 4 de exemplo)
 e 10 lições provisórias; conferidores de estrutura, cálculo e teoria e ficha por habilidade no formato novo; `verificar.mjs` verde.
 A parte 1e (figura em `b06_q01` e `b06_q05`) aguarda a revisão do professor. **Fase 2 feita (10/12/2026)** (plano `plano-fase2.md`): schema 2.0 com a letra escolhida, validador e conversor no painel, app gravando a letra, montador do 2.0 e distratores no `analisar-questoes.mjs`. Importar o 2.0 no painel de verdade fica na Fase 5.
+**Fase 5 feita (11/12/2026)** (plano `plano-fase5.md`): painel por habilidades, importação do 2.0, abas Habilidades, Liberação e Simulados, distratores e relatório por habilidade.
 
 As fases 3, 4 e 5 só começam depois de 0, 1 e 2 aprovadas: elas definem o formato de que todo o resto depende.
 

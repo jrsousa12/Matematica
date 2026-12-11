@@ -1,35 +1,36 @@
-// Dados do detalhe de um aluno (função pura, sem banco). Entrada: item de lerBase() e o resultado de calcularAluno.
+// Dados do detalhe de um aluno (função pura, sem banco). Entrada: item de lerBase(), o resultado de calcularAluno
+// e as habilidades do conteúdo 2027 (para os títulos e a ordem do ano).
 
-export const NOMES_BLOCOS = [
-  'Adição e subtração (naturais)', 'Multiplicação e divisão (naturais)', 'Inteiros: adição e subtração',
-  'Inteiros: multiplicação e divisão', 'Expressões numéricas', 'Frações: representação e comparação',
-  'Frações: adição e subtração', 'Frações: multiplicação e divisão', 'Decimais: operações', 'Porcentagem básica'
-];
+import { listaDoAluno } from './habilidades.js';
 
+// Badges do app 2027 (app-matematica-9ano/js/motor/gamification.js).
 export const NOMES_BADGES = {
-  primeiro_passo: 'Primeiro passo', streak_3: 'Streak de 3 dias', streak_7: 'Streak de 7 dias',
-  streak_14: 'Streak de 14 dias', streak_30: 'Streak de 30 dias', blocos_1_2: 'Blocos 1 e 2',
-  blocos_3_4: 'Blocos 3 e 4', blocos_5_6: 'Blocos 5 e 6', blocos_7_8: 'Blocos 7 e 8',
-  blocos_9_10: 'Blocos 9 e 10', pratica_perfeita: 'Prática perfeita', sequencia_10: 'Sequência de 10 acertos'
+  primeiro_passo: 'Primeiro passo', streak_3: 'Sequência de 3', streak_7: 'Sequência de 7',
+  streak_14: 'Sequência de 14', streak_30: 'Sequência de 30', medalha_bronze: 'Medalha de bronze',
+  medalha_prata: 'Medalha de prata', medalha_ouro: 'Medalha de ouro', dominadas_3: '3 habilidades',
+  dominadas_5: '5 habilidades', pratica_perfeita: 'Prática perfeita', sequencia_10: '10 em sequência'
 };
 
-const TIPOS = { missao: 'Missão', desafio: 'Desafio diário' };
+export const TIPOS_SESSAO = {
+  missao: 'Missão', desafio: 'Desafio', treino: 'Treino livre', mini_simulado: 'Mini-simulado',
+  simulado_codigo: 'Simulado com código', diagnostica: 'Diagnóstica', ferias: 'Férias'
+};
 const RECENTES = 10;
 
-export function montarDetalhe(item, calc) {
-  const dominio = new Map(item.dominio_bloco.map((d) => [d.bloco_id, d]));
-  const blocos = NOMES_BLOCOS.map((titulo, i) => {
-    const d = dominio.get(i + 1);
-    return { id: i + 1, titulo, percentual: d ? d.percentual : null, acertos: d?.acertos ?? 0, total: d?.total ?? 0 };
-  });
+export function montarDetalhe(item, calc, habilidades = []) {
   const recentes = [...item.sessoes].sort((a, b) => String(b.data).localeCompare(String(a.data))).slice(0, RECENTES)
-    .map((s) => ({ data: s.data, tipo: TIPOS[s.tipo] ?? s.tipo, bloco: s.bloco_id, acertos: s.acertos, total: s.total, xp: s.xp_ganho }));
+    .map((s) => ({
+      data: s.data, tipo: TIPOS_SESSAO[s.tipo] ?? s.tipo, codigo: s.codigo ?? null,
+      habilidades: (s.habilidades ?? []).join(', '), acertos: s.acertos, total: s.total, xp: s.xp_ganho
+    }));
   const conquistadas = new Set(item.badges.filter((b) => b.conquistada).map((b) => b.id));
   const badges = Object.entries(NOMES_BADGES).map(([id, nome]) => ({ id, nome, conquistada: conquistadas.has(id) }));
   const tempos = item.respostas.map((r) => r.tempo_seg).filter((t) => Number.isFinite(t));
   return {
     nome: item.aluno.nome, ra: item.aluno.ra, turma: item.aluno.turma_codigo,
-    progresso: item.progresso ?? {}, blocos, recentes, badges,
+    convertido: item.aluno.convertido_de === '1.0',
+    progresso: item.progresso ?? {}, habilidades: listaDoAluno(item, habilidades), recentes, badges,
+    liberadas: item.liberacao?.habilidades?.length ?? 0,
     totalSessoes: item.sessoes.length, totalRespostas: item.respostas.length,
     tempoMedio: tempos.length ? Math.round(tempos.reduce((a, b) => a + b, 0) / tempos.length) : null,
     exportacoes: item.export_log?.total_exportacoes ?? null,

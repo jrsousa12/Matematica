@@ -30,10 +30,10 @@ body {
 .topo__titulo { font-size: var(--texto-lg); font-weight: 700; }
 .topo__sub { font-size: var(--texto-xs); color: var(--cor-texto-suave); }
 
-.abas { display: flex; gap: var(--esp-1); }
+.abas { display: flex; flex-wrap: wrap; gap: var(--esp-1); }
 
 .abas a {
-  padding: var(--esp-2) var(--esp-4);
+  padding: var(--esp-2) var(--esp-3);
   border-radius: var(--raio-sm);
   color: var(--cor-texto-suave);
   font-size: var(--texto-sm);
@@ -85,5 +85,6 @@ h1 { margin: 0 0 var(--esp-2); font-size: var(--texto-xl); }
 @media (max-width: 560px) {
   main { padding: var(--esp-4); }
   .grade-resumo { grid-template-columns: 1fr; }
-  .abas { width: 100%; overflow-x: auto; }
+  .abas { width: 100%; flex-wrap: nowrap; overflow-x: auto; }
+  .abas a { white-space: nowrap; }
 }

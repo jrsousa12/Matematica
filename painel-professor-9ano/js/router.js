@@ -1,7 +1,11 @@
-// Navegação por hash entre as 5 abas: Painel, Importar, Exportar, Documentos e Configurações.
+// Navegação por hash entre as 8 abas: Painel, Habilidades, Liberação, Simulados, Importar, Exportar,
+// Documentos e Configurações.
 // Cada aba é um módulo com renderizar(elemento). Abas ainda sem módulo mostram um aviso.
 
 import * as painel from './ui/tab-painel.js';
+import * as habilidades from './ui/tab-habilidades.js';
+import * as liberacao from './ui/tab-liberacao.js';
+import * as simulados from './ui/tab-simulados.js';
 import * as importar from './ui/tab-importar.js';
 import * as exportar from './ui/tab-exportar.js';
 import * as config from './ui/tab-config.js';
@@ -10,6 +14,9 @@ import { esc } from './ui/comum.js';
 
 const ABAS = {
   painel: { titulo: 'Painel', modulo: painel },
+  habilidades: { titulo: 'Habilidades', modulo: habilidades },
+  liberacao: { titulo: 'Liberação', modulo: liberacao },
+  simulados: { titulo: 'Simulados', modulo: simulados },
   importar: { titulo: 'Importar', modulo: importar },
   exportar: { titulo: 'Exportar', modulo: exportar },
   documentos: { titulo: 'Documentos', modulo: documentos },

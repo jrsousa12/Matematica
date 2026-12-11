@@ -1,0 +1,155 @@
+// Teste de ponta a ponta das abas da Fase 5 (Playwright): Liberação, Simulados, Habilidades e relatório por habilidade.
+// Sobe o próprio servidor na porta 8082. Rodar: cd painel-professor-9ano && node tests/e2e-planejar.mjs
+// Confere contra os motores do APP (não os do painel): o código e a prova têm de sair iguais nos dois.
+import { createRequire } from 'node:module';
+import { spawn, execFileSync } from 'node:child_process';
+import { readdirSync, existsSync, readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+import { codigoLiberacao, habilidadesLiberadas } from '../../app-matematica-9ano/js/motor/liberacao.js';
+import { montarSimuladoCodigo } from '../../app-matematica-9ano/js/motor/codigo-simulado.js';
+
+const { chromium } = createRequire(import.meta.url)('playwright');
+const aqui = join(fileURLToPath(import.meta.url), '..', '..');
+const raiz = join(aqui, '..');
+const pasta2 = join(raiz, 'ferramentas', 'saida', 'snapshots-2.0');
+if (!existsSync(join(pasta2, 'problemas'))) {
+  execFileSync('node', [join(raiz, 'ferramentas', 'gerar-snapshots.mjs'), '--hoje', '2026-03-20', '--semente', '9', '--schema', '2.0'], { stdio: 'ignore' });
+}
+const validos2 = readdirSync(pasta2).filter((f) => f.endsWith('.json')).map((f) => join(pasta2, f));
+const dados = join(raiz, 'app-matematica-9ano', 'js', 'data', '2027');
+const indice = JSON.parse(readFileSync(join(dados, 'indice.json'), 'utf8'));
+const conteudo = { habilidades: indice.habilidades, questoes: indice.bimestres.flatMap((b) => JSON.parse(readFileSync(join(dados, b.arquivo), 'utf8')).questoes) };
+
+let falhas = 0;
+const confere = (nome, ok, extra = '') => {
+  console.log(`${ok ? 'OK    ' : 'FALHA '} ${nome}${ok ? '' : ` ${extra}`}`);
+  if (!ok) falhas++;
+};
+
+// Arquivo 2.0 de um aluno que fez o simulado: acerta as questões pares da prova.
+function comSimulado(arquivo, codigo, prova) {
+  const s = JSON.parse(readFileSync(arquivo, 'utf8'));
+  const porId = new Map(conteudo.questoes.map((q) => [q.id, q]));
+  const respostas = prova.itens.map((it, i) => {
+    const q = porId.get(it.questao_id);
+    const certa = i % 2 === 0;
+    const errada = q.tipo === 'multipla_escolha' ? ['A', 'B', 'C', 'D'].find((l) => l !== q.correta) : (q.tipo === 'verdadeiro_falso' ? (q.correta === 'V' ? 'F' : 'V') : '999');
+    return { id: `rsim${i}`, sessao_id: 'sim1', questao_id: q.id, habilidade: q.habilidade, tipo: q.tipo, origem: 'simulado', tempo_seg: 30,
+      resposta: certa ? q.correta : errada, correta: certa, respondida_em: '2026-03-21T10:00:00-03:00' };
+  });
+  const acertos = respostas.filter((r) => r.correta).length;
+  s.sessoes.push({ id: 'sim1', data: '2026-03-21T10:05:00-03:00', tipo: 'simulado_codigo', codigo, content_version: indice.content_version,
+    habilidades: prova.habilidades, questoes_ids: prova.itens.map((i) => i.questao_id), xp_ganho: 0, acertos, total: respostas.length });
+  s.respostas.push(...respostas);
+  s.exported_at = '2026-03-21T10:10:00-03:00';
+  const destino = join(mkdtempSync(join(tmpdir(), 'painel-sim-')), 'com-simulado.json');
+  writeFileSync(destino, JSON.stringify(s));
+  return { destino, acertos, total: respostas.length };
+}
+
+const servidor = spawn('python3', ['-m', 'http.server', '8082'], { cwd: aqui, stdio: 'ignore' });
+await new Promise((r) => setTimeout(r, 1000));
+const browser = await chromium.launch();
+try {
+  const page = await browser.newPage({ viewport: { width: 1280, height: 900 }, acceptDownloads: true });
+  const erros = [];
+  page.on('pageerror', (e) => erros.push(e.message));
+  page.on('console', (m) => m.type() === 'error' && erros.push(m.text()));
+  page.on('dialog', (d) => d.accept());
+  await page.clock.setFixedTime(new Date('2026-03-21T12:00:00-03:00'));
+  const importar = async (arquivos) => {
+    await page.goto('http://localhost:8082/#/importar');
+    await page.waitForSelector('#dropzone');
+    await page.setInputFiles('#arquivos', arquivos);
+    await page.waitForSelector('#relatorio .tabela');
+    return page.textContent('#relatorio p');
+  };
+  const resumo = await importar(validos2);
+  confere('importa os alunos fictícios 2.0', /24 novo\(s\), 0 atualizado\(s\), 1 ignorado\(s\), 0 com erro/.test(resumo), resumo);
+
+  // ---- Liberação: as 5 primeiras do ano, todas em 16/02/2026.
+  await page.goto('http://localhost:8082/#/liberacao');
+  await page.waitForSelector('#ate');
+  await page.selectOption('#ate', '5');
+  await page.waitForSelector('#tabela-abertas');
+  confere('liberação lista as 5 abertas', (await page.$$('#tabela-abertas tbody tr')).length === 5);
+  await page.fill('#data-todas', '2026-02-16');
+  await page.click('#aplicar-data');
+  await page.waitForFunction(() => [...document.querySelectorAll('#tabela-abertas input')].every((i) => i.value === '2026-02-16'));
+  confere('código L- igual ao do app', (await page.textContent('#codigo-liberacao')) === codigoLiberacao(5), await page.textContent('#codigo-liberacao'));
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#baixar-calendario')]);
+  const calendario = JSON.parse(readFileSync(await dl.path(), 'utf8'));
+  confere('calendario.json com o nome certo e 5 habilidades de 16/02', dl.suggestedFilename() === 'calendario.json' && calendario.habilidades.length === 5 && calendario.habilidades.every((h) => h.desde === '2026-02-16'));
+  const noApp = habilidadesLiberadas({ habilidades: conteudo.habilidades, calendario, dia: '2026-03-21' });
+  confere('o app lê o calendário do painel e abre as 5', noApp.length === 5);
+  await page.reload();
+  await page.waitForSelector('#tabela-abertas');
+  confere('a liberação fica salva no painel', (await page.inputValue('#ate')) === '5');
+  confere('seção de liberação atrasada aparece', (await page.textContent('#lista-atrasados')).length > 0);
+
+  // ---- Simulados: gerar o código e conferir a prova contra o motor do app.
+  await page.goto('http://localhost:8082/#/simulados');
+  await page.waitForSelector('#form-simulado');
+  await page.fill('#form-simulado [name=nome]', 'Simulado bimestral 1');
+  await page.selectOption('#form-simulado [name=quantidade]', '10');
+  await page.click('#form-simulado button[type=submit]');
+  await page.waitForSelector('#codigo-simulado');
+  const codigo = (await page.textContent('#codigo-simulado')).trim();
+  confere('código no formato S-XXXX-XXXX', /^S-[2-9A-HJ-NP-Z]{4}-[2-9A-HJ-NP-Z]{4}$/.test(codigo), codigo);
+  const prova = montarSimuladoCodigo(conteudo, codigo);
+  const idsPainel = await page.$$eval('#lista-prova .questao-prova .suave', (e) => e.map((x) => x.textContent.split(' · ')[0].trim()));
+  confere('a prova do painel é a mesma do app, na mesma ordem', JSON.stringify(idsPainel) === JSON.stringify(prova.itens.map((i) => i.questao_id)), idsPainel.join(','));
+  confere('simulado guardado na lista, ainda sem alunos', /Simulado bimestral 1/.test(await page.textContent('#tabela-simulados')) && (await page.$$('#tabela-simulados tbody tr')).length === 1);
+
+  // Um aluno faz o simulado e exporta: o resultado aparece no painel.
+  const aluno = validos2.find((f) => f.includes('900002'));
+  const sim = comSimulado(aluno, codigo, prova);
+  const r2 = await importar([sim.destino]);
+  confere('arquivo com o simulado é importado (atualiza o aluno)', /1 atualizado/.test(r2), r2);
+  await page.goto('http://localhost:8082/#/simulados');
+  await page.waitForSelector('#tabela-simulados');
+  confere('lista mostra 1 aluno que fez', (await page.textContent('#tabela-simulados tbody tr:first-child td:nth-child(5)')).trim() === '1');
+  await page.click('#tabela-simulados [data-resultado]');
+  await page.waitForSelector('#resultado-alunos');
+  confere('resultado por aluno com os acertos', (await page.textContent('#resultado-alunos tbody')).includes(`${sim.acertos}/${sim.total}`));
+  confere('resultado por habilidade aparece', (await page.$$('#resultado-habilidades tbody tr')).length === prova.habilidades.length);
+
+  // ---- Habilidades: turma x habilidade, alunos da habilidade e distratores.
+  await page.goto('http://localhost:8082/#/habilidades');
+  await page.waitForSelector('#tabela-habilidades');
+  const linhas = await page.$$('#tabela-habilidades tbody tr');
+  confere('tabela tem ao menos as 5 habilidades abertas', linhas.length >= 5, String(linhas.length));
+  const soma = await page.$$eval('#tabela-habilidades tbody tr:first-child td', (tds) => [2, 3, 4, 5].reduce((t, i) => t + Number(tds[i].textContent.trim()), 0));
+  confere('reforço + prática + dominada + sem dados = 24 alunos', soma === 24, String(soma));
+  await page.click('#tabela-habilidades [data-habilidade]');
+  await page.waitForSelector('#alunos-habilidade');
+  confere('detalhe da habilidade lista os 24 alunos', (await page.$$('#alunos-habilidade tbody tr')).length === 24);
+  await page.selectOption('#filtro-distratores', 'todas');
+  confere('distratores: questões com aviso listadas', (await page.$$('#tabela-distratores tbody tr')).length > 0);
+
+  // ---- Exportar: relatório por habilidade.
+  await page.goto('http://localhost:8082/#/exportar');
+  await page.waitForSelector('#csv-hab');
+  const [csv] = await Promise.all([page.waitForEvent('download'), page.click('#csv-hab')]);
+  const texto = readFileSync(await csv.path(), 'utf8');
+  confere('CSV por habilidade com cabeçalho e nome certo', texto.includes('Código;Habilidade;Bimestre;Reforço') && /^habilidades_9A-2027_.*\.csv$/.test(csv.suggestedFilename()));
+  const [pdf] = await Promise.all([page.waitForEvent('download'), page.click('#pdf-hab')]);
+  confere('PDF por habilidade gerado', readFileSync(await pdf.path()).subarray(0, 4).toString() === '%PDF');
+
+  if (process.env.CAPTURA) {
+    for (const aba of ['liberacao', 'simulados', 'habilidades']) {
+      await page.goto(`http://localhost:8082/#/${aba}`);
+      await page.waitForSelector('h1');
+      await page.waitForTimeout(300);
+      await page.screenshot({ path: `${process.env.CAPTURA}-${aba}.png`, fullPage: true });
+    }
+  }
+  confere('nenhum erro no console', erros.length === 0, erros.join(' | '));
+} finally {
+  await browser.close();
+  servidor.kill();
+}
+console.log(falhas ? `\n${falhas} verificação(ões) falharam.` : '\nTudo certo.');
+process.exit(falhas ? 1 : 0);

@@ -1,10 +1,12 @@
-// Aba Painel: 5 cards de resumo, busca, filtros e tabela de alunos com mini-mapa de blocos.
+// Aba Painel: 5 cards de resumo, busca, filtros e tabela de alunos com mini-mapa das habilidades.
 // Só desenha; os cálculos estão em js/analytics/.
 
 import { lerBase } from '../db/teacher-repo.js';
 import { lerConfig } from '../db/schema.js';
-import { calcularTurma, META_EXPORTACAO, TOTAL_BLOCOS } from '../analytics/metrics.js';
-import { corDominio } from '../analytics/risk-detector.js';
+import { calcularTurma, META_EXPORTACAO } from '../analytics/metrics.js';
+import { corSituacao } from '../analytics/risk-detector.js';
+import { SITUACOES } from '../analytics/habilidades.js';
+import { carregarConteudo } from '../conteudo/carregar.js';
 import { formatarDiaBr, hoje } from '../util/datas.js';
 import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
 import { abrirModalAluno } from './modal-aluno.js';
@@ -34,15 +36,19 @@ function htmlCards(r, config) {
   </div>`;
 }
 
-function miniMapa(dominio) {
-  const quadros = Array.from({ length: TOTAL_BLOCOS }, (_, i) => {
-    const p = dominio[i + 1] ?? null;
-    return `<i class="mapa__bloco mapa__bloco--${corDominio(p)}" title="Bloco ${i + 1}: ${p === null ? 'sem dados' : `${p}%`}"></i>`;
+// Um quadrado por habilidade praticada pelo aluno, na ordem do ano, com a cor da situação.
+function miniMapa(dominio, ordem) {
+  const codigos = Object.keys(dominio).sort((a, b) => (ordem.get(a) ?? 999) - (ordem.get(b) ?? 999));
+  if (!codigos.length) return '<span class="suave">Sem dados</span>';
+  const quadros = codigos.map((c) => {
+    const d = dominio[c];
+    const texto = `${c}: ${d.percentual === null ? 'sem dados' : `${d.percentual}%`} (${SITUACOES[d.situacao]?.[0] ?? '-'})`;
+    return `<i class="mapa__bloco mapa__bloco--${corSituacao(d.situacao)}" title="${esc(texto)}"></i>`;
   }).join('');
-  return `<span class="mapa" role="img" aria-label="Domínio por bloco, do 1 ao ${TOTAL_BLOCOS}">${quadros}</span>`;
+  return `<span class="mapa" role="img" aria-label="Domínio de ${codigos.length} habilidade(s)">${quadros}</span>`;
 }
 
-function linha(a) {
+function linha(a, ordem) {
   const [rotulo, cor] = NIVEIS[a.risco.nivel];
   return `<tr><td><button type="button" class="link-aluno" data-ra="${esc(a.ra)}">${esc(a.nome)}</button><br><span class="suave">Código ${esc(a.ra)}</span></td>
     <td>${pilula(rotulo, cor)}<div class="suave motivos">${esc(a.risco.motivos.join('; '))}</div></td>
@@ -51,20 +57,21 @@ function linha(a) {
     <td class="num">${a.acerto === null ? '-' : `${a.acerto}%`}</td>
     <td class="num">${a.streak}</td>
     <td>${formatarDiaBr(a.ultimaExportacao)}</td>
-    <td>${miniMapa(a.dominio)}<div class="suave motivos">Bloco atual: ${a.blocoAtual}</div></td></tr>`;
+    <td>${miniMapa(a.dominio, ordem)}<div class="suave motivos">Atual: ${esc(a.habilidadeAtual ?? '-')} · ${a.dominadas} dominada(s)</div></td></tr>`;
 }
 
-function htmlTabela(alunos) {
+function htmlTabela(alunos, ordem) {
   if (!alunos.length) return '<p class="suave">Nenhum aluno corresponde aos filtros.</p>';
   return `<div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Aluno</th><th>Situação</th>
-    <th class="num">Sessões/sem.</th><th>Uso</th><th class="num">Acerto</th><th class="num">Streak</th><th>Última exportação</th><th>Blocos</th></tr></thead>
-    <tbody>${alunos.map(linha).join('')}</tbody></table></div>`;
+    <th class="num">Sessões/sem.</th><th>Uso</th><th class="num">Acerto</th><th class="num">Streak</th><th>Última exportação</th><th>Habilidades</th></tr></thead>
+    <tbody>${alunos.map((a) => linha(a, ordem)).join('')}</tbody></table></div>`;
 }
 
 const filtros = { tipo: 'inicio', de: '', ate: '', busca: '', situacao: 'todos', ordem: 'risco' };
 
 export async function renderizar(el) {
-  const [base, config] = await Promise.all([lerBase(), lerConfig()]);
+  const [base, config, conteudo] = await Promise.all([lerBase(), lerConfig(), carregarConteudo()]);
+  const ordem = new Map(conteudo.habilidades.map((h) => [h.codigo, h.bimestre * 100 + h.ordem]));
   if (!base.length) {
     el.innerHTML = '<h1>Painel</h1><section class="cartao"><p>Ainda não há alunos. Importe os arquivos exportados na aba <a href="#/importar">Importar</a>.</p></section>';
     return;
@@ -94,7 +101,7 @@ export async function renderizar(el) {
     el.querySelector('#cards').innerHTML = htmlCards(turma.resumo, config);
     el.querySelector('#periodo').textContent =
       `Período: ${formatarDiaBr(turma.periodo.inicio)} a ${formatarDiaBr(turma.periodo.fim)}. Mostrando ${lista.length} de ${turma.alunos.length} alunos.`;
-    el.querySelector('#tabela').innerHTML = htmlTabela(lista);
+    el.querySelector('#tabela').innerHTML = htmlTabela(lista, ordem);
     el.classList.toggle('periodo-personalizado', filtros.tipo === 'personalizado');
   }
   let ultimaTurma = null;
@@ -102,7 +109,7 @@ export async function renderizar(el) {
     const botao = e.target.closest('[data-ra]');
     if (!botao || !ultimaTurma) return;
     const calc = ultimaTurma.alunos.find((a) => a.ra === botao.dataset.ra);
-    abrirModalAluno(base.find((i) => i.aluno.ra === botao.dataset.ra), calc);
+    abrirModalAluno(base.find((i) => i.aluno.ra === botao.dataset.ra), calc, conteudo.habilidades);
   });
   form.addEventListener('input', desenhar);
   form.addEventListener('submit', (e) => e.preventDefault());

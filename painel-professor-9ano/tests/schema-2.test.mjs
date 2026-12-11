@@ -23,10 +23,9 @@ test('o arquivo de exemplo 2.0 é válido', () => {
   assert.equal(r.ra, '900001');
 });
 
-test('a importação do painel ainda recusa o 2.0 com mensagem clara', () => {
-  const r = validar(exemplo(), { versoes: VERSOES_IMPORTAVEIS });
-  assert.equal(r.nivel_falha, 2);
-  assert.match(r.erros[0], /formato novo \(2\.0, app de 2027\), que o painel ainda não importa/);
+test('a importação do painel aceita o 1.0 e o 2.0 (Fase 5)', () => {
+  assert.deepEqual(VERSOES_IMPORTAVEIS, ['1.0', '2.0']);
+  assert.equal(validar(exemplo(), { versoes: VERSOES_IMPORTAVEIS }).ok, true);
 });
 
 const ESTRUTURA = [

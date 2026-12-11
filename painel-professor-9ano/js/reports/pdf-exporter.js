@@ -19,20 +19,21 @@ async function garantirBibliotecas() {
 
 const COR_SITUACAO = { 'Em dia': [220, 242, 225], 'Atenção': [255, 243, 205], 'Em risco': [248, 215, 218] };
 
-export async function gerarPdf({ titulo, geradoEm, linhas, nome }) {
+// colunaSituacao: índice da coluna pintada pela situação (Em dia, Atenção, Em risco), ou -1.
+export async function gerarPdf({ titulo, geradoEm, linhas, nome, colunas = COLUNAS, cabecalho = 'Relatório da turma - Matemática 9º ano', contagem = 'aluno(s)', colunaSituacao = 2 }) {
   const JsPDF = await garantirBibliotecas();
   const doc = new JsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });
   doc.setFontSize(14);
-  doc.text('Relatório da turma - Matemática 9º ano', 14, 14);
+  doc.text(cabecalho, 14, 14);
   doc.setFontSize(9);
   doc.text(titulo, 14, 20);
-  doc.text(`Gerado em ${geradoEm}. ${linhas.length} aluno(s).`, 14, 25);
+  doc.text(`Gerado em ${geradoEm}. ${linhas.length} ${contagem}.`, 14, 25);
   doc.autoTable({
-    head: [COLUNAS], body: linhas, startY: 29,
+    head: [colunas], body: linhas, startY: 29,
     styles: { fontSize: 7, cellPadding: 1.2 },
     headStyles: { fillColor: [60, 70, 90] },
     didParseCell: (d) => {
-      if (d.section === 'body' && d.column.index === 2) d.cell.styles.fillColor = COR_SITUACAO[d.cell.raw] ?? [255, 255, 255];
+      if (d.section === 'body' && d.column.index === colunaSituacao) d.cell.styles.fillColor = COR_SITUACAO[d.cell.raw] ?? [255, 255, 255];
     }
   });
   doc.save(nome);

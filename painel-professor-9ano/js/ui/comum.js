@@ -17,3 +17,13 @@ export function numeroBr(n, casas = 0) {
 
 // Faixas de uso da pesquisa (rotulo e cor), usadas na tabela e no detalhe do aluno.
 export const FAIXAS = { alta: ['Alta adesão', 'verde'], media: ['Média adesão', 'amarelo'], baixa: ['Baixa adesão', 'vermelho'] };
+
+// Baixa um texto como arquivo (JSON, CSV etc.).
+export function baixar(texto, nome, tipo = 'application/json') {
+  const url = URL.createObjectURL(new Blob([texto], { type: tipo }));
+  const a = Object.assign(document.createElement('a'), { href: url, download: nome });
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
