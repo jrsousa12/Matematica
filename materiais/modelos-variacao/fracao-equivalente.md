@@ -1,4 +1,5 @@
 # Modelo de variação: fracao-equivalente
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.8  |  **Tipo:** multipla_escolha  |  **Dificuldade:** facil
 - **Regra:** Qual fração é equivalente a a/b? A certa multiplica numerador e denominador pelo mesmo número.

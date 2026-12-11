@@ -1,4 +1,5 @@
 # Modelo de variação: divisor-de-um-numero
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.11  |  **Tipo:** multipla_escolha  |  **Dificuldade:** facil
 - **Regra:** Qual número é divisor de N? Os outros três deixam resto na divisão (o motivo mostra a conta).

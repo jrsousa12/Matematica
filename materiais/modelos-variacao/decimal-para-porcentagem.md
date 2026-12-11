@@ -1,4 +1,5 @@
 # Modelo de variação: decimal-para-porcentagem
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.9  |  **Tipo:** numerica  |  **Dificuldade:** facil
 - **Regra:** Escrever um decimal com duas casas (ex.: 0,35) como porcentagem; resposta só com o número.

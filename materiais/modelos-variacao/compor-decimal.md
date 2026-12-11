@@ -1,4 +1,5 @@
 # Modelo de variação: compor-decimal
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.2  |  **Tipo:** multipla_escolha  |  **Dificuldade:** facil
 - **Regra:** Qual número é a + 0,b + 0,0c? A certa é a,bc; os erros trocam a posição dos algarismos.

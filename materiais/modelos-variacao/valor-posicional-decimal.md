@@ -1,4 +1,5 @@
 # Modelo de variação: valor-posicional-decimal
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.2  |  **Tipo:** numerica  |  **Dificuldade:** media
 - **Regra:** Valor de um algarismo depois da vírgula (décimos, centésimos ou milésimos), em número com algarismos diferentes.

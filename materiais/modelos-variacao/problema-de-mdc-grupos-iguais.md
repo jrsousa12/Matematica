@@ -1,4 +1,5 @@
 # Modelo de variação: problema-de-mdc-grupos-iguais
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N2.4  |  **Tipo:** numerica  |  **Dificuldade:** media  |  contextualizada
 - **Regra:** Formar o maior número possível de grupos iguais sem sobrar ninguém (MDC).

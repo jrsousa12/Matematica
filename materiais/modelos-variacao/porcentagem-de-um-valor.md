@@ -1,4 +1,5 @@
 # Modelo de variação: porcentagem-de-um-valor
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N2.3  |  **Tipo:** numerica  |  **Dificuldade:** media
 - **Regra:** Quanto é p% de N? (p múltiplo de 5 e N múltiplo de 20, resultado inteiro).

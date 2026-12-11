@@ -1,4 +1,5 @@
 # Modelo de variação: soma-fracoes-denominadores-diferentes
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.5  |  **Tipo:** multipla_escolha  |  **Dificuldade:** media
 - **Regra:** Soma ou subtração de duas frações com denominadores diferentes; a resposta certa vem simplificada.

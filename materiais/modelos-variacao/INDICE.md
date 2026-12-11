@@ -1,5 +1,7 @@
 # Modelos de variação do 1º bimestre (para o professor aprovar)
 
+**Status: os 18 modelos foram aprovados pelo professor em 11/12/2026.**
+
 Cada ficha mostra a regra, os erros previstos e 5 exemplos sorteados. Aprove o **modelo**; os lotes dele não precisam ser lidos questão a questão.
 
 - 9N1.11: [divisor-de-um-numero](divisor-de-um-numero.md) (multipla_escolha, facil): Qual número é divisor de N? Os outros três deixam resto na divisão (o motivo mostra a conta).

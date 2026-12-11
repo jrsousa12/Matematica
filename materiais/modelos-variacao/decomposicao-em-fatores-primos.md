@@ -1,4 +1,5 @@
 # Modelo de variação: decomposicao-em-fatores-primos
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.11  |  **Tipo:** multipla_escolha  |  **Dificuldade:** media
 - **Regra:** Qual é a decomposição de N em fatores primos? Erros: expoente a mais, fator esquecido e fator composto.

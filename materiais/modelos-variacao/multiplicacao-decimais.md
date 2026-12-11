@@ -1,4 +1,5 @@
 # Modelo de variação: multiplicacao-decimais
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.5  |  **Tipo:** numerica  |  **Dificuldade:** media
 - **Regra:** Produto de dois decimais com uma casa cada (ex.: 4,2 × 0,6); a vírgula do resultado é o ponto do erro.

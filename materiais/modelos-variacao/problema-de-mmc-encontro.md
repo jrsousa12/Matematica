@@ -1,4 +1,5 @@
 # Modelo de variação: problema-de-mmc-encontro
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N2.4  |  **Tipo:** numerica  |  **Dificuldade:** media  |  contextualizada
 - **Regra:** Dois eventos que se repetem de a em a e de b em b: depois de quanto tempo coincidem de novo (MMC).

@@ -1,4 +1,5 @@
 # Modelo de variação: numero-primo-verdadeiro-ou-falso
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.11  |  **Tipo:** verdadeiro_falso  |  **Dificuldade:** facil
 - **Regra:** Afirma que N é primo; nas falsas, N é um ímpar composto que parece primo.

@@ -1,4 +1,5 @@
 # Modelo de variação: completar-equivalencia
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.8  |  **Tipo:** numerica  |  **Dificuldade:** media
 - **Regra:** Completar a igualdade a/b = ?/(b·k); o erro típico é somar em vez de multiplicar.

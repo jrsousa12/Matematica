@@ -1,4 +1,5 @@
 # Modelo de variação: fracao-para-decimal
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.9  |  **Tipo:** multipla_escolha  |  **Dificuldade:** media
 - **Regra:** Escrever uma fração (denominador 2, 4, 5, 8, 10, 20, 25 ou 50) como número decimal.

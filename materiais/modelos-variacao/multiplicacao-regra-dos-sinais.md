@@ -1,4 +1,5 @@
 # Modelo de variação: multiplicacao-regra-dos-sinais
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.5  |  **Tipo:** multipla_escolha  |  **Dificuldade:** facil
 - **Regra:** Produto de dois números inteiros com sinais; os erros são o sinal trocado, somar e subtrair.

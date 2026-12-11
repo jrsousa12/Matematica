@@ -1,4 +1,5 @@
 # Modelo de variação: preco-com-desconto
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N2.3  |  **Tipo:** multipla_escolha  |  **Dificuldade:** media  |  contextualizada
 - **Regra:** Preço final de um produto com desconto de p%; os erros são tirar p reais, dar só o desconto e acrescentar.

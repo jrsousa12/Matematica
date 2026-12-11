@@ -1,4 +1,5 @@
 # Modelo de variação: equivalentes-verdadeiro-ou-falso
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.8  |  **Tipo:** verdadeiro_falso  |  **Dificuldade:** media
 - **Regra:** Afirma que duas frações são equivalentes; nas falsas, o denominador foi multiplicado por outro número.

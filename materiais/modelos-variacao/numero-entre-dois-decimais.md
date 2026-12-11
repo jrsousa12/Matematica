@@ -1,4 +1,5 @@
 # Modelo de variação: numero-entre-dois-decimais
+> **Aprovado pelo professor em 11/12/2026.**
 
 - **Habilidade:** 9N1.4  |  **Tipo:** multipla_escolha  |  **Dificuldade:** media
 - **Regra:** Qual número está entre i,a e i,(a+1)? A certa é i,a seguido de um centésimo; os erros são os limites e números fora.
