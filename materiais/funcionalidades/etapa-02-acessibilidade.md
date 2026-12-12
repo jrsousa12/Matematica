@@ -32,7 +32,7 @@ Modelo geral: **Sonnet**; F2.3 pede **Opus** (mexe no banco e na exportação).
 - **Decidir:** depende do mascote; pode virar item da Loja.
 - **Tamanho:** médio.
 
-### F2.5 Trava dos adultos
+### F2.5 Trava dos adultos ❌ 12/12/2026 (não se aplica: alunos de 14 anos; o app não tem área de adultos; não propor de novo)
 - **O que é:** uma conta para abrir a área dos adultos (no LB, para a criança não mexer).
 - **Onde ver:** LB `js/telas/ajustes.js`.
 - **No 9º ano:** provavelmente **não se aplica** (alunos de 14 anos); registrar a decisão.
