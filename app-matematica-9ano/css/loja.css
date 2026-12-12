@@ -42,3 +42,11 @@
 .selo { display: grid; justify-items: center; gap: 2px; }
 .selo-conquista { width: 52px; height: 52px; }
 .selo--falta strong { color: var(--cor-texto-suave); }
+
+/* Símbolos do perfil (F2.4) */
+.grade-avatares { display: grid; gap: var(--esp-3); grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+.item-avatar { display: grid; justify-items: center; gap: var(--esp-2); text-align: center; }
+.avatar { width: 72px; height: 72px; }
+.avatar-perfil { display: inline-flex; flex: none; }
+.avatar-perfil .avatar { width: 56px; height: 56px; }
+.linha-nome { display: flex; align-items: center; gap: var(--esp-3); min-width: 0; }

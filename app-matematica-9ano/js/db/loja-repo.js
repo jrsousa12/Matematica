@@ -3,7 +3,7 @@
 
 import { db } from './schema.js';
 import * as repo from './progress-repo.js';
-import { comprar, escolherTema, normalizarLoja, gastar } from '../motor/loja.js';
+import { comprar, escolherTema, escolherAvatar, normalizarLoja, gastar } from '../motor/loja.js';
 import { nivelPorXp } from '../motor/gamification.js';
 import { hoje, isoLocal } from '../util/datas.js';
 
@@ -42,4 +42,10 @@ export async function usarTema(tema) {
 export async function usarDica(questaoId) {
   await repo.definirConfig('loja', gastar(await obterLoja(), 'dicas'));
   await repo.registrarEvento('dica_usada', { questao_id: questaoId });
+}
+
+export async function usarAvatar(id) {
+  const loja = escolherAvatar(await obterLoja(), id);
+  await repo.definirConfig('loja', loja);
+  return loja;
 }

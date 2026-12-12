@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ITENS, lojaVazia, podeComprar, comprar, escolherTema, dicaPermitida, alternativaRiscada, ofertaDoDia, precoHoje, gastar } from '../js/motor/loja.js';
+import { ITENS, lojaVazia, podeComprar, comprar, escolherTema, dicaPermitida, alternativaRiscada, ofertaDoDia, precoHoje, gastar, AVATARES, avatarTem, avatarAtual, escolherAvatar } from '../js/motor/loja.js';
 
 const item = (id) => ITENS.find((i) => i.id === id);
 const dia = '2027-02-15';
@@ -44,4 +44,20 @@ test('dica só em difícil de múltipla escolha, fora do simulado, com estoque',
   assert.notEqual(r, 'B');
   assert.equal(alternativaRiscada(q), r);
   assert.equal(gastar({ dicas: 1 }, 'dicas').dicas, 0);
+});
+
+test('símbolos do perfil: 3 de graça, os outros se compram; só usa o que tem', () => {
+  const av = (id) => AVATARES.find((a) => a.id === id);
+  assert.equal(AVATARES.length, 8);
+  assert.equal(AVATARES.filter((a) => a.preco === 0).length, 3);
+  assert.equal(avatarAtual(lojaVazia()), 'foguete');
+  assert.ok(avatarTem(lojaVazia(), 'lua') && !avatarTem(lojaVazia(), 'cometa'));
+  assert.equal(escolherAvatar(lojaVazia(), 'cometa').avatar, null);
+  assert.equal(escolherAvatar(lojaVazia(), 'lua').avatar, 'lua');
+  assert.throws(() => comprar(av('cometa'), { moedas: 10 }, lojaVazia(), { nivel: 1, dia, quando: 'x' }));
+  const r = comprar(av('cometa'), { moedas: 100 }, lojaVazia(), { nivel: 1, dia, quando: 'x' });
+  assert.equal(r.progresso.moedas, 40);
+  assert.equal(avatarAtual(r.loja), 'cometa');
+  assert.ok(!podeComprar(av('cometa'), { moedas: 100, nivel: 1, loja: r.loja, dia }).ok);
+  assert.ok(!ITENS.some((i) => i.tipo === 'avatar'));
 });

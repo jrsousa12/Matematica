@@ -10,6 +10,9 @@ import { formatarDiaBr } from '../util/datas.js';
 import { ICONES } from './icones.js';
 import { cartaoSobre } from './sobre.js';
 import { nomeDoNivel } from './visual.js';
+import { avatar } from './avatares.js';
+import { obterLoja } from '../db/loja-repo.js';
+import { avatarAtual } from '../motor/loja.js';
 
 function badgesHtml(badges) {
   return `<div class="badges">${badges.map((b) => `
@@ -79,14 +82,15 @@ async function abrirExportacao(aoConcluir) {
 }
 
 export async function render(container, params, ctx) {
-  const [r, mapa] = await Promise.all([resumoPerfil(), resumoMapa()]);
+  const [r, mapa, loja] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja()]);
   const nome = nomeDoNivel(r.nivel.nivel);
   const ultima = r.exportacao.ultima_exportacao;
   container.innerHTML = `
     <div class="pilha grade-2">
       <section class="card pilha-sm">
         <div class="linha-titulo">
-          <h1>${esc(r.perfil.nome)}</h1>
+          <div class="linha-nome"><a class="avatar-perfil" href="#/loja" aria-label="Trocar o símbolo, na Loja">${avatar(avatarAtual(loja))}</a>
+            <h1>${esc(r.perfil.nome)}</h1></div>
           <a class="botao botao--secundario botao--compacto botao--icone" href="#/configuracoes"
             aria-label="Configurações">${ICONES.engrenagem}</a>
         </div>

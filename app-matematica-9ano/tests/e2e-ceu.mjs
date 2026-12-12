@@ -86,6 +86,14 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
     await page.click('[data-comprar="nebulosa"]'); await page.click('[data-sim]'); await page.waitForTimeout(300);
     ok(await page.evaluate(() => document.documentElement.dataset.temaCeu) === 'nebulosa', 'loja: tema comprado vai para o céu');
     ok(await page.locator('[data-item="por-do-sol"] .selo-loja--fechado').count() === 1, 'loja: tema de nível alto fica fechado');
+    ok(await page.locator('.item-avatar').count() === 8, 'loja: 8 símbolos do perfil');
+    await page.click('[data-avatar="lua"]'); await page.waitForTimeout(300);
+    ok((await A.ler('config', 'loja')).value.avatar === 'lua', 'loja: símbolo de graça é escolhido sem pagar');
+    await page.click('[data-comprar="cometa"]'); await page.click('[data-sim]'); await page.waitForTimeout(300);
+    ok((await A.ler('config', 'loja')).value.avatar === 'cometa', 'loja: símbolo comprado vira o do perfil');
+    await A.abrir('#/perfil');
+    ok(await page.locator('.avatar-perfil .avatar[aria-label="Símbolo: Cometa"]').count() === 1, 'perfil: mostra o símbolo escolhido');
+    await A.abrir('#/loja');
   }
   if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-loja.png`, fullPage: true });
   if (esquema === 'light') {

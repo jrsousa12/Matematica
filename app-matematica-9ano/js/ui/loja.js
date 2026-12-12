@@ -2,13 +2,14 @@
 // itens de estudo (dica, proteção da sequência) e temas do céu. Moeda só se ganha estudando.
 // Regras em js/motor/loja.js; gravação em js/db/loja-repo.js.
 
-import { ITENS, podeComprar, precoHoje, ofertaDoDia } from '../motor/loja.js';
+import { ITENS, AVATARES, podeComprar, precoHoje, ofertaDoDia, avatarTem, avatarAtual } from '../motor/loja.js';
 import { nivelPorXp } from '../motor/gamification.js';
 import { obterProgresso } from '../db/progress-repo.js';
-import { obterLoja, comprarItem, usarTema } from '../db/loja-repo.js';
+import { obterLoja, comprarItem, usarTema, usarAvatar } from '../db/loja-repo.js';
 import { hoje } from '../util/datas.js';
 import { esc, toast, abrirModal, formatarNumero } from './comum.js';
 import { ICONES } from './icones.js';
+import { avatar } from './avatares.js';
 
 function quanto(item, loja) {
   if (item.id === 'dica') return `Você tem ${loja.dicas}`;
@@ -28,6 +29,17 @@ function botaoItem(item, ctx) {
   return `<button class="botao botao--secundario botao--compacto botao-preco" data-comprar="${item.id}" ${pode.ok ? '' : 'disabled'}
     aria-label="Comprar ${esc(item.nome)} por ${preco} moedas">${ICONES.moeda} ${preco}</button>
     ${pode.ok ? '' : `<span class="pequeno suave">${esc(pode.motivo)}</span>`}`;
+}
+
+function cartaoAvatar(a, ctx) {
+  const tem = avatarTem(ctx.loja, a.id);
+  const pode = podeComprar(a, ctx);
+  let acao;
+  if (tem) acao = avatarAtual(ctx.loja) === a.id ? '<span class="selo-loja">Em uso</span>'
+    : `<button class="botao botao--secundario botao--compacto" data-avatar="${a.id}">Usar</button>`;
+  else acao = `<button class="botao botao--secundario botao--compacto botao-preco" data-comprar="${a.id}" ${pode.ok ? '' : 'disabled'}
+    aria-label="Comprar ${esc(a.nome)} por ${a.preco} moedas">${ICONES.moeda} ${a.preco}</button>`;
+  return `<article class="card item-avatar" data-avatar-item="${a.id}">${avatar(a.id)}<strong>${esc(a.nome)}</strong>${acao}</article>`;
 }
 
 function cartaoItem(item, ctx, oferta = false) {
@@ -58,6 +70,8 @@ export async function render(container, params, ctxRota) {
       <h2 class="rotulo">Temas do céu</h2>
       <div class="grade-loja">${outros.filter((i) => i.tipo === 'tema').map((i) => cartaoItem(i, ctx)).join('')}
         ${loja.tema ? '<button class="botao botao--fantasma" data-usar="">Voltar ao céu de sempre</button>' : ''}</div>
+      <h2 class="rotulo">Símbolos do perfil</h2>
+      <div class="grade-avatares">${AVATARES.map((a) => cartaoAvatar(a, ctx)).join('')}</div>
     </div>`;
 
   const recarregar = () => render(container, params, ctxRota);
@@ -65,8 +79,12 @@ export async function render(container, params, ctxRota) {
     await usarTema(b.dataset.usar || null);
     recarregar();
   }));
+  container.querySelectorAll('[data-avatar]').forEach((b) => b.addEventListener('click', async () => {
+    await usarAvatar(b.dataset.avatar);
+    recarregar();
+  }));
   container.querySelectorAll('[data-comprar]').forEach((b) => b.addEventListener('click', () => {
-    const item = ITENS.find((i) => i.id === b.dataset.comprar);
+    const item = [...ITENS, ...AVATARES].find((i) => i.id === b.dataset.comprar);
     const { el, fechar } = abrirModal(`<h2>Comprar ${esc(item.nome)}?</h2>
       <p>Custa <strong>${precoHoje(item, dia)} moedas</strong>. Você fica com ${ctx.moedas - precoHoje(item, dia)}.</p>
       <button class="botao" data-sim>Comprar</button><button class="botao botao--fantasma" data-nao>Agora não</button>`);
@@ -74,7 +92,7 @@ export async function render(container, params, ctxRota) {
     el.querySelector('[data-sim]').addEventListener('click', async () => {
       try {
         await comprarItem(item);
-        toast(item.tipo === 'tema' ? `${item.nome} no seu céu!` : `${item.nome} guardada.`);
+        toast(item.tipo === 'tema' ? `${item.nome} no seu céu!` : item.tipo === 'avatar' ? `${item.nome} é o seu símbolo!` : `${item.nome} guardada.`);
       } catch (e) {
         toast(e.message || 'Não deu para comprar agora.');
       }

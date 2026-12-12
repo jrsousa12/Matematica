@@ -4,6 +4,7 @@
 //    no simulado nem na diagnóstica). A resposta conta normalmente; o uso fica registrado no log de eventos.
 //  - proteção da sequência: guarda a sequência num dia perdido quando a proteção da semana já foi usada.
 //  - temas do céu: trocam as cores do céu; alguns só abrem em níveis mais altos.
+//  - símbolos do perfil (F2.4): 3 de graça (preço 0) e 5 comprados; ficam fora de ITENS (não entram na oferta do dia).
 
 export const ITENS = [
   { id: 'dica', tipo: 'estoque', nome: 'Dica', preco: 30, maximo: 5, icone: 'dica',
@@ -15,21 +16,38 @@ export const ITENS = [
   { id: 'por-do-sol', tipo: 'tema', nome: 'Céu Pôr do sol', preco: 150, nivel: 5, icone: 'estrela', descricao: 'Laranja e vinho.' }
 ];
 
+// Preços provisórios, aguardando o professor aprovar (como os dos temas).
+export const AVATARES = [
+  { id: 'foguete', tipo: 'avatar', nome: 'Foguete', preco: 0 },
+  { id: 'lua', tipo: 'avatar', nome: 'Lua', preco: 0 },
+  { id: 'planeta', tipo: 'avatar', nome: 'Planeta', preco: 0 },
+  { id: 'cometa', tipo: 'avatar', nome: 'Cometa', preco: 60 },
+  { id: 'satelite', tipo: 'avatar', nome: 'Satélite', preco: 80 },
+  { id: 'telescopio', tipo: 'avatar', nome: 'Telescópio', preco: 80 },
+  { id: 'astronauta', tipo: 'avatar', nome: 'Astronauta', preco: 100 },
+  { id: 'buraco-negro', tipo: 'avatar', nome: 'Buraco negro', preco: 120 }
+];
+export const AVATAR_PADRAO = 'foguete';
+
 const CAMPO_ESTOQUE = { dica: 'dicas', protecao: 'protecoes' };
 
-export const lojaVazia = () => ({ dicas: 0, protecoes: 0, temas: [], tema: null, compras: [] });
-export const normalizarLoja = (l) => ({ ...lojaVazia(), ...(l || {}), temas: [...(l?.temas || [])], compras: [...(l?.compras || [])] });
+export const lojaVazia = () => ({ dicas: 0, protecoes: 0, temas: [], tema: null, avatares: [], avatar: null, compras: [] });
+export const normalizarLoja = (l) => ({ ...lojaVazia(), ...(l || {}), temas: [...(l?.temas || [])], avatares: [...(l?.avatares || [])], compras: [...(l?.compras || [])] });
 
 // Oferta do dia: um item com 20% de desconto, o mesmo para todos no mesmo dia (dia = 'AAAA-MM-DD').
 export function ofertaDoDia(dia) {
   const n = [...String(dia)].reduce((t, c) => (t * 31 + c.charCodeAt(0)) >>> 0, 7);
   return ITENS[n % ITENS.length].id;
 }
+// Símbolos que o aluno pode usar: os de graça e os comprados.
+export const avatarTem = (loja, id) => { const a = AVATARES.find((x) => x.id === id); return !!a && (a.preco === 0 || normalizarLoja(loja).avatares.includes(id)); };
+export const avatarAtual = (loja) => { const id = normalizarLoja(loja).avatar; return avatarTem(loja, id) ? id : AVATAR_PADRAO; };
 export const precoHoje = (item, dia) => (ofertaDoDia(dia) === item.id ? Math.round(item.preco * 0.8) : item.preco);
 
 // { ok, motivo } : nivel = nível do aluno; moedas = saldo.
 export function podeComprar(item, { moedas, nivel, loja, dia }) {
   const l = normalizarLoja(loja);
+  if (item.tipo === 'avatar' && avatarTem(l, item.id)) return { ok: false, motivo: 'Você já tem' };
   if (item.tipo === 'tema' && l.temas.includes(item.id)) return { ok: false, motivo: 'Você já tem' };
   if (item.tipo === 'tema' && nivel < item.nivel) return { ok: false, motivo: `Abre no nível ${item.nivel}` };
   if (item.tipo === 'estoque' && l[CAMPO_ESTOQUE[item.id]] >= item.maximo) return { ok: false, motivo: `Máximo de ${item.maximo}` };
@@ -44,6 +62,7 @@ export function comprar(item, progresso, loja, { nivel, dia, quando }) {
   const preco = precoHoje(item, dia);
   const l = normalizarLoja(loja);
   if (item.tipo === 'estoque') l[CAMPO_ESTOQUE[item.id]] += 1;
+  else if (item.tipo === 'avatar') { l.avatares.push(item.id); l.avatar = item.id; }
   else { l.temas.push(item.id); l.tema = item.id; }
   l.compras.push({ item: item.id, preco, em: quando });
   return { progresso: { ...progresso, moedas: (progresso.moedas || 0) - preco }, loja: l };
@@ -55,6 +74,9 @@ export function escolherTema(loja, tema) {
   if (tema !== null && !l.temas.includes(tema)) return l;
   return { ...l, tema };
 }
+
+// Escolhe o símbolo do perfil (só os que tem).
+export const escolherAvatar = (loja, id) => { const l = normalizarLoja(loja); return avatarTem(l, id) ? { ...l, avatar: id } : l; };
 
 // Dica: só em questão difícil de múltipla escolha, fora do simulado e da diagnóstica, com estoque.
 export const dicaPermitida = (q, origem, loja) => normalizarLoja(loja).dicas > 0 && q.tipo === 'multipla_escolha'
