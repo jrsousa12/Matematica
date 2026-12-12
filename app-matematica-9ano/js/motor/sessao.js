@@ -75,6 +75,16 @@ export async function iniciarDiagnostica(bimestre) {
   return criarSessao('diagnostica', plano, { bimestre });
 }
 
+// "Refazer só os erros" (F3.3): rodada curta com as questões erradas da sessão que acabou. Não dá XP nem moedas
+// (sessao.refazer) e, como no treino, a origem "treino" não mexe na revisão espaçada.
+export async function iniciarRefazerErros(erradas) {
+  const atual = await repo.obterSessaoAtual();
+  if (atual) return atual;
+  if (!erradas?.length) return null;
+  const itens = erradas.map((e) => ({ questao_id: e.questao_id, origem: 'treino', habilidade: e.habilidade, nivel: e.nivel }));
+  return criarSessao('treino', { itens, habilidade_atual: itens[0].habilidade }, { refazer: true });
+}
+
 export const sessaoEmAndamento = () => repo.obterSessaoAtual();
 export const questaoCorrente = (sessao) => (sessao?.corrente ? hab.obterQuestaoHab(sessao.corrente.questao_id) : null);
 export const sessaoTerminada = (sessao) => !sessao.corrente;
@@ -113,6 +123,7 @@ export async function responder(sessao, bruto) {
   if (sessao.tipo === 'desafio' && av.correta) xp += gami.XP.desafio;
   let moedas = diag ? 0 : gami.moedasPorResposta(av.correta);
   if (dominou) { xp += gami.XP.habilidade; moedas += gami.MOEDAS.habilidade; }
+  if (sessao.refazer) { xp = 0; moedas = 0; }
   progresso = gami.atualizarSequencia(gami.aplicarGanhos(progresso, xp, moedas), av.correta);
 
   const resposta = {

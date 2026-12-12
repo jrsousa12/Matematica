@@ -94,7 +94,7 @@ export async function render(container, params, { navegar }) {
   const questao = await sessoes.questaoCorrente(sessao);
   if (!questao) return finalizar(sessao, navegar);
   const titulos = new Map((await listarHabilidades()).map((h) => [h.codigo, h.titulo]));
-  document.getElementById('titulo-pagina').textContent = TITULO[sessao.tipo] || 'Prática';
+  document.getElementById('titulo-pagina').textContent = (sessao.refazer ? 'Refazer os erros' : TITULO[sessao.tipo]) || 'Prática';
   if (precisaAntes(sessao)) {
     container.innerHTML = telaAntes(sessao, titulos);
     ligarAntes(container, sessao, () => render(container, params, { navegar }));

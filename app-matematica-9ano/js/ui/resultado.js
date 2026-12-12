@@ -4,7 +4,8 @@
 import { ultimoResultado } from '../motor/sessao-fim.js';
 import { listarHabilidades } from '../db/hab-repo.js';
 import { infoBadge } from '../motor/gamification.js';
-import { esc, htmlMedalha } from './comum.js';
+import { iniciarRefazerErros, sessaoEmAndamento } from '../motor/sessao.js';
+import { esc, htmlMedalha, toast } from './comum.js';
 import { blocoSimulado } from './resultado-simulado.js';
 import { blocoTreinou, blocoRevisar, revelarRecompensas } from './resultado-ceu.js';
 
@@ -25,7 +26,7 @@ function blocoDiagnostica(r, titulos) {
       ${d.acertos} de ${d.total}, ${INICIO[d.inicio] || 'prática normal'}</li>`).join('')}</ul></section>`;
 }
 
-export async function render(container) {
+export async function render(container, params, { navegar } = {}) {
   const r = await ultimoResultado();
   if (!r) { location.hash = '#/home'; return; }
   const habs = await listarHabilidades();
@@ -38,12 +39,12 @@ export async function render(container) {
   container.innerHTML = `
     <div class="pilha tela-ceu">
       <div class="pilha-sm centro">
-        <span class="rotulo">${ROTULO[r.tipo] || 'Sessão concluída'}</span>
+        <span class="rotulo">${r.refazer ? 'Erros refeitos' : ROTULO[r.tipo] || 'Sessão concluída'}</span>
         <h1>${diag ? `${r.total} questões respondidas` : `${r.acertos} de ${r.total} acertos`}</h1>
         <p class="suave">${sub}</p>${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}
         <div class="pontos" aria-hidden="true">${pontos}</div>
       </div>
-      ${r.jaFeito ? '' : `<div class="indicadores recompensa" data-som="moedas">
+      ${r.jaFeito || r.refazer ? '' : `<div class="indicadores recompensa" data-som="moedas">
         <div class="indicador indicador--xp"><strong>+${r.xp}</strong><span class="pequeno">XP</span></div>
         <div class="indicador indicador--moeda"><strong>+${r.moedas}</strong><span class="pequeno">moedas</span></div>
         <div class="indicador indicador--streak"><strong>${r.streak}</strong><span class="pequeno">dias seguidos</span></div>
@@ -63,8 +64,17 @@ export async function render(container) {
         <div class="badges">${badges.map((b) => `<div class="badge badge--conquistada">
           <strong>${esc(b.titulo)}</strong>${esc(b.descricao)}</div>`).join('')}</div></section>` : ''}
       ${r.tipo === 'missao' && r.primeiraDoDia ? '<p class="pequeno suave centro">Missão de hoje registrada na sua sequência.</p>' : ''}
-      <a class="botao" href="#/home">Voltar ao início</a>
+      ${r.erradas?.length ? `<button class="botao" id="refazer-erros">Refazer só os erros (${r.erradas.length})</button>
+        <p class="pequeno suave centro">Rodada só de estudo: não dá XP nem moedas.</p>` : ''}
+      <a class="botao${r.erradas?.length ? ' botao--fantasma' : ''}" href="#/home">Voltar ao início</a>
       <a class="botao botao--fantasma" href="#/mapa">Ver o mapa do ano</a>
     </div>`;
   revelarRecompensas(container, r.tipo);
+  container.querySelector('#refazer-erros')?.addEventListener('click', async (e) => {
+    const b = e.currentTarget;
+    b.disabled = true;
+    if (await sessaoEmAndamento()) { toast('Termine a sessão em andamento antes de começar outra.'); b.disabled = false; return; }
+    if (!(await iniciarRefazerErros(r.erradas))) { toast('Não há erros para refazer agora.'); b.disabled = false; return; }
+    navegar('pratica');
+  });
 }

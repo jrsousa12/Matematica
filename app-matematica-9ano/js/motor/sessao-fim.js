@@ -106,6 +106,9 @@ export async function concluirSessao(sessao) {
     itens: sessao.itens.map((i) => ({ habilidade: i.habilidade, origem: i.origem, correta: i.correta })),
     diagnostica: diagnostica ? diagnostica.map(({ habilidade, acertos: a, total: t, dominio }) =>
       ({ habilidade, acertos: a, total: t, inicio: dominio.inicio })) : null,
+    refazer: !!sessao.refazer,
+    erradas: ['missao', 'treino', 'desafio'].includes(sessao.tipo)
+      ? sessao.itens.filter((i) => !i.correta).map((i) => ({ questao_id: i.questao_id, habilidade: i.habilidade, nivel: i.nivel })) : [],
     codigo: sessao.codigo ?? null,
     simulado: simulado ? resumoSimulado(sessao.itens) : null
   };
