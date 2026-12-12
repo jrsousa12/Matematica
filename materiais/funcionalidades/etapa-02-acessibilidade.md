@@ -38,7 +38,7 @@ Modelo geral: **Sonnet**; F2.3 pede **Opus** (mexe no banco e na exportação).
 - **No 9º ano:** provavelmente **não se aplica** (alunos de 14 anos); registrar a decisão.
 - **Tamanho:** pequeno.
 
-### F2.6 Modo professor no app (explicações à mostra, com PIN)
+### F2.6 Modo professor no app (explicações à mostra, com PIN) ❌ no app 12/12/2026 (decisão do professor: fica no painel, como aba nova com PIN, junto do F11.1; modo projetor F12.6 vira ideia futura)
 - **O que é:** o professor abre o app em sala e vê as explicações sem responder; protegido por PIN.
 - **Onde ver:** OND (Modo professor, `js/perfil.js`).
 - **No 9º ano:** combina com o modo projetor (F12.6); PIN em hash, como no painel (F11.1).
