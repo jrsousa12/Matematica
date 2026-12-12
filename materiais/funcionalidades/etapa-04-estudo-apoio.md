@@ -18,7 +18,7 @@ Modelo geral: **Sonnet**. Conteúdo novo (glossário, curiosidades) é do profes
 - **Decidir:** lista de termos (o Claude propõe, o professor aprova).
 - **Tamanho:** médio.
 
-### F4.3 Flashcards "Sabia / Ainda não"
+### F4.3 Flashcards "Sabia / Ainda não" (IDEIA FUTURA, 12/12/2026: fora da fila, só quando o professor pedir)
 - **O que é:** cartão frente e verso; o aluno diz se sabia; os "ainda não" voltam antes (revisão espaçada).
 - **Onde ver:** 5A `app-aluna/js/telas/cartoes.js` e `motor/cartoes.js`; FIS `app-cartoes.js`; OND (flashcards, `js/praticar.js`).
 - **No 9º ano:** cartões de fórmulas e definições por habilidade, tirados da ficha-resumo.
