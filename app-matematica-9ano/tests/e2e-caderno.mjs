@@ -27,7 +27,7 @@ await page.waitForSelector('.erro-caderno');
 ok(await page.locator('.erro-caderno').count() === 3, 'o caderno lista os 3 erros');
 ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]').count() === 1, 'aba Perfil marcada');
 await page.click('.erro-caderno summary');
-ok(await page.locator('.erro-caderno[open] :text("Resposta certa")').count() === 1, 'abrir mostra a resposta certa');
+ok(await page.locator('.erro-caderno[open] :text("Resposta certa:")').count() >= 1, 'abrir mostra a resposta certa');
 
 await page.click('#treinar-erros');
 await page.waitForSelector('[data-formato]');

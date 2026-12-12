@@ -12,6 +12,7 @@ import { lerSozinhoSeLigado } from './voz.js';
 import { dicaPermitida, alternativaRiscada } from '../motor/loja.js';
 import { obterLoja, usarDica } from '../db/loja-repo.js';
 import { ICONES } from './icones.js';
+import { podeRever, botaoAnterior, ligarAnterior } from './rever-anterior.js';
 
 const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
   mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado' };
@@ -55,6 +56,7 @@ function telaQuestao(sessao, questao, titulos) {
         <a class="questao-topo__sair" href="#/home" id="sair" aria-label="Sair e continuar depois" title="Sair e continuar depois">${X}</a>
         ${pontos(sessao)}
       </div>
+      ${podeRever(sessao) ? `<div class="linha">${botaoAnterior()}</div>` : ''}
       <div class="linha linha--entre pequeno suave">
         <span class="questao-hab">${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)} ${dif}</span>
         <span class="nowrap">Questão ${sessao.itens.length + 1} de ${sessao.plano.length}</span>
@@ -101,6 +103,7 @@ export async function render(container, params, { navegar }) {
   container.innerHTML = telaQuestao(sessao, questao, titulos);
   const area = container.querySelector('#area-feedback');
   await oferecerDica(container, sessao, questao);
+  ligarAnterior(container, sessao);
   if (!sessoes.semCorrecao(sessao)) lerSozinhoSeLigado(container); // F2.1: nunca lê sozinho no simulado nem na diagnóstica
 
   ligarQuestao(container, questao, async (bruto) => {
@@ -119,6 +122,7 @@ export async function render(container, params, { navegar }) {
     tocarSe(sessao, r.correta ? 'acerto' : 'erro', acertosSeguidos(r.sessao.itens));
     area.innerHTML = htmlFeedback(questao, r, bruto, terminou);
     container.querySelector('#sair').classList.add('oculto');
+    container.querySelector('#ver-anterior')?.parentElement.classList.add('oculto');
     const proxima = area.querySelector('#proxima');
     proxima.focus();
     proxima.scrollIntoView({ behavior: 'smooth', block: 'center' });
