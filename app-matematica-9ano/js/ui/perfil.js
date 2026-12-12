@@ -8,6 +8,7 @@ import * as snap from '../export/snapshot.js';
 import { esc, abrirModal, toast, formatarNumero } from './comum.js';
 import { formatarDiaBr } from '../util/datas.js';
 import { ICONES } from './icones.js';
+import { cartaoSobre } from './sobre.js';
 import { nomeDoNivel } from './visual.js';
 
 function badgesHtml(badges) {
@@ -132,6 +133,7 @@ export async function render(container, params, ctx) {
         ${badgesHtml(r.badges)}
       </section>
 
+      ${cartaoSobre()}
     </div>`;
 
   const recarregar = () => render(container, [], ctx);

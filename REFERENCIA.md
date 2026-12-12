@@ -36,6 +36,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 ## Decisões tomadas (não estão explícitas na especificação)
 
+- **Sobre o app (F1.5 e F1.6, app 1.8.0):** cartão no fim do Perfil com duas telas, `#/sobre/privacidade` e `#/sobre/fontes` (`js/ui/sobre.js`; textos e lista dentro do arquivo). Texto de privacidade segue `materiais/termo-lgpd.md`; fontes: matriz SAEB, BNCC, itens liberados do SAEB, questões autorais e letras OFL. São propostas: o professor revisa e ajusta (OBMEP e avaliações estaduais só entram quando houver questão delas).
+- **Espaçamento amplo (F2.2):** preferência `espacamento` (aparelho), marca `data-espacamento="amplo"`; tokens `--espaco-letra`, `--espaco-palavra`, `--altura-linha` em `css/tokens.css`, usados em `base.css`.
 - **Zerar progresso (F1.4, 12/12/2026, app 1.7.5):** cartão nas Configurações (`js/ui/zerar.js`), aviso "Exporte antes" com atalho para o Perfil, confirmação digitando ZERAR. `js/db/zerar.js` apaga perfil, progresso, sessões, respostas, domínio, revisão, medalhas, eventos e `export_log`, e a config exceto `calendario` e `migracao_habilidades`; mantém conteúdo e ajustes do aparelho (letra, tema, visual, som). Depois recarrega no cadastro. O painel não é avisado: o aluno some de lá só se não entregar arquivo novo; um aluno novo com o mesmo RA entra como exportação nova.
 - **Registros únicos** (`perfil`, `progresso`, `export_log`) usam `key: "aluno"`. `meta` e `config` usam `{ key, value }`.
 - **Campos extras em `progresso`:** `bloco_atual`, `bloco_inicio`, `blocos_concluidos[]`, `dias_congelados[]`, `sequencia_acertos`. O snapshot exporta `bloco_atual`, `blocos_concluidos` e `ultima_missao_data` além do schema 1.0 (o validador do painel deve aceitar campos extras).

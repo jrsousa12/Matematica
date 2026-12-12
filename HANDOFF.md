@@ -30,7 +30,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 Uma tarefa por conversa, na ordem. Plano curto validado antes do código (sempre nos itens "Decidir"). Detalhes de cada item em `materiais/funcionalidades/` (situação na tabela do `LEIA.md`). Data fixa: **Etapa 2 do visual (Caderno, Arquipélago e tela de escolha) na quarta 16/12/2026, depois das 19h** (Opus); ela passa à frente da fila nesse dia.
 
-1. **Funcionalidades, Etapa 1 (fim):** F1.4 zerar progresso ✅ 12/12/2026 (app 1.7.5), F1.5 pais e privacidade e F1.6 fontes (textos do professor: propor e esperar aprovação). Sonnet.
+1. **Funcionalidades, Etapa 1 (fim):** F1.4 zerar progresso ✅ 12/12/2026 (app 1.7.5), F1.5 (privacidade) e F1.6 (fontes) feitos em 12/12/2026 (app 1.8.0) com **textos propostos, aguardando revisão do professor** (`js/ui/sobre.js`), F1.5 pais e privacidade e F1.6 fontes (textos do professor: propor e esperar aprovação). Sonnet.
 2. **Etapa 2, Acessibilidade e perfis** (6 itens, `etapa-02-acessibilidade.md`). Sonnet; F2.3 com Opus (mexe no banco e na exportação).
 3. **Etapa 3, Prática: erros e revisão** (6 itens). Sonnet; F3.5 com Opus (choca com a Loja).
 4. **Etapa 4, Estudo: apoio à lição** (6 itens; glossário e curiosidades são conteúdo do professor). Sonnet.

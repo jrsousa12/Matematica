@@ -11,6 +11,7 @@ import * as resultado from './ui/resultado.js';
 import * as perfil from './ui/perfil.js';
 import * as configuracoes from './ui/configuracoes.js';
 import * as loja from './ui/loja.js';
+import * as sobre from './ui/sobre.js';
 import * as tour from './ui/tour.js';
 import { htmlCarregando, htmlErro } from './ui/estados.js';
 import { obterPerfil } from './db/progress-repo.js';
@@ -27,6 +28,7 @@ const ROTAS = {
   resultado: { modulo: resultado, titulo: 'Resultado', barra: false },
   loja: { modulo: loja, titulo: 'Loja', barra: true, aba: 'loja' },
   perfil: { modulo: perfil, titulo: 'Perfil', barra: true, aba: 'perfil' },
+  sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' }
 };
 

@@ -30,14 +30,14 @@ Coisas pequenas do aparelho que o aluno sente logo no primeiro uso. Modelo geral
 - **Decidir:** se o aluno pode zerar sozinho ou só com o professor (afeta o painel: RA some).
 - **Tamanho:** pequeno.
 
-### F1.5 Bloco "Para pais e responsáveis" e Privacidade
+### F1.5 Bloco "Para pais e responsáveis" e Privacidade ✅ 12/12/2026 (texto proposto, revisar)
 - **O que é:** tela curta dentro do app: o que fica guardado, o que vai ao professor, LGPD.
 - **Onde ver:** 8A (bloco na tela inicial); 5A `app-aluna/js/telas/perfil.js` ("Privacidade").
 - **No 9º ano:** item no Perfil, usando o texto do termo LGPD do painel (`painel-professor-9ano/documentos/`).
 - **Decidir:** texto final (conteúdo do professor).
 - **Tamanho:** pequeno.
 
-### F1.6 Tela "Fontes de referência"
+### F1.6 Tela "Fontes de referência" ✅ 12/12/2026 (lista proposta, revisar)
 - **O que é:** lista das fontes do conteúdo (matriz SAEB, BNCC, livros usados).
 - **Onde ver:** FIS `fontes.js` e `app-sessao.js`; OND `js/fontes.js`; 8A `extras.js`.
 - **No 9º ano:** item no Perfil; lista em JSON gerada de `materiais/`.

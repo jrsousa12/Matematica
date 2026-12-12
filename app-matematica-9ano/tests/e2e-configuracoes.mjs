@@ -79,6 +79,26 @@ await P.cadastrar('Aluno Novo');
 ok(await page.locator('.barra-inferior').count() === 1, 'zerar: dá para se cadastrar de novo e entrar no app');
 await P.abrir('#/configuracoes');
 
+// F2.2 espaçamento amplo e F1.5/F1.6 telas Sobre o app.
+await P.abrir('#/configuracoes');
+const espaco = () => page.evaluate(() => getComputedStyle(document.body).letterSpacing + '|' + getComputedStyle(document.body).lineHeight);
+const antes = await espaco();
+ok(await pressionado('espacamento', 'nao') === 'true', 'espaçamento amplo começa desligado');
+await page.click('[data-pref="espacamento"][data-valor="sim"]');
+ok(await marca('espacamento') === 'amplo' && await espaco() !== antes, 'espaçamento amplo muda o espaço das letras e das linhas');
+await page.click('[data-pref="espacamento"][data-valor="nao"]');
+ok(await marca('espacamento') === null && await espaco() === antes, 'espaçamento amplo desligado volta ao normal');
+await page.click('a:has-text("Voltar ao Perfil")');
+await page.click('a[href="#/sobre/privacidade"]');
+await page.waitForSelector('h1:has-text("Privacidade e responsáveis")');
+ok(await page.getByText('não coleta e-mail, telefone, fotos ou localização').count() === 1, 'privacidade: texto do termo aparece');
+await page.click('a:has-text("Voltar ao Perfil")');
+await page.click('a[href="#/sobre/fontes"]');
+await page.waitForSelector('h1:has-text("Fontes de referência")');
+ok(await page.getByText('Matriz de Referência do SAEB').count() === 1, 'fontes: lista aparece');
+ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'sobre: sem rolagem para o lado');
+await P.abrir('#/configuracoes');
+
 await page.click('[data-pref="contraste"][data-valor="nao"]');
 await page.click('[data-pref="animacoes"][data-valor="sim"]');
 ok(await marca('contraste') === null && await marca('animacoes') === null, 'ligar de novo tira as marcas');

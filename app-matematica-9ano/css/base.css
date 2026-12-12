@@ -17,7 +17,9 @@ body {
   margin: 0;
   font-family: var(--fonte);
   font-size: var(--texto-md);
-  line-height: 1.5;
+  line-height: var(--altura-linha);
+  letter-spacing: var(--espaco-letra);
+  word-spacing: var(--espaco-palavra);
   color: var(--cor-texto);
   background-color: var(--cor-fundo);
   /* papel quadriculado bem leve */
@@ -32,7 +34,7 @@ h1, h2, h3, p {
   margin: 0;
 }
 
-h1, h2 { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); letter-spacing: -0.01em; }
+h1, h2 { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); letter-spacing: calc(var(--espaco-letra) - 0.01em); }
 h1 { font-size: var(--texto-xl); line-height: 1.2; }
 h2 { font-size: var(--texto-lg); line-height: 1.25; }
 h3 { font-size: var(--texto-md); }

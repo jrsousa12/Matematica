@@ -46,6 +46,7 @@ export const PREFERENCIAS = {
   vibracao: { chave: 'mat9_vibracao', padrao: true },
   animacoes: { chave: 'mat9_animacoes', padrao: true },
   contraste: { chave: 'mat9_contraste', padrao: false },
+  espacamento: { chave: 'mat9_espacamento', padrao: false }, // F2.2: mais espaço entre letras, palavras e linhas
   notificacao: { chave: 'mat9_notificacao', padrao: false } // versão nova por notificação (js/ui/notificacao-versao.js)
 };
 

@@ -32,7 +32,7 @@ Ler só o arquivo indicado (com `grep` e intervalos de linhas), nunca copiar sem
 
 | Etapa | Arquivo | Itens | Situação |
 |---|---|---|---|
-| 1. Aplicativo essencial | `etapa-01-aplicativo.md` | 7 | em andamento: F1.1, F1.2 e F1.3 ✅ 12/12/2026 (app 1.7.4); F1.7 ❌ (polui o topo no celular; habilidade e lição já têm X e Voltar); F1.4 ✅ 12/12/2026 (app 1.7.5; o aluno zera sozinho, com aviso e digitando ZERAR); faltam F1.5 e F1.6 |
+| 1. Aplicativo essencial | `etapa-01-aplicativo.md` | 7 | em andamento: F1.1, F1.2 e F1.3 ✅ 12/12/2026 (app 1.7.4); F1.7 ❌ (polui o topo no celular; habilidade e lição já têm X e Voltar); F1.4 ✅ 12/12/2026 (app 1.7.5; o aluno zera sozinho, com aviso e digitando ZERAR); F1.5 e F1.6 ✅ 12/12/2026 (app 1.8.0, textos propostos para o professor revisar); F2.2 ✅ 12/12/2026 |
 | 2. Acessibilidade e perfis | `etapa-02-acessibilidade.md` | 6 | aguardando |
 | 3. Prática: erros e revisão | `etapa-03-pratica-erros.md` | 6 | aguardando |
 | 4. Estudo: apoio à lição | `etapa-04-estudo-apoio.md` | 6 | aguardando |

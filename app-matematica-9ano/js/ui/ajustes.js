@@ -9,13 +9,15 @@ export function aplicarLetra(valor = lerLetra()) {
   else raiz.dataset.letra = valor;
 }
 
-// Marcas em <html> lidas por css/configuracoes.css: data-animacoes="off" e data-contraste="alto".
+// Marcas em <html> lidas por css/configuracoes.css: data-animacoes="off", data-contraste="alto" e data-espacamento="amplo" (tokens.css).
 export function aplicarPreferencias() {
   const raiz = document.documentElement;
   if (lerPreferencia('animacoes')) delete raiz.dataset.animacoes;
   else raiz.dataset.animacoes = 'off';
   if (lerPreferencia('contraste')) raiz.dataset.contraste = 'alto';
   else delete raiz.dataset.contraste;
+  if (lerPreferencia('espacamento')) raiz.dataset.espacamento = 'amplo';
+  else delete raiz.dataset.espacamento;
 }
 
 // Tema (F1.2): os arquivos escuros (link[data-escuro] no index.html) seguem o celular, valem sempre ou nunca.

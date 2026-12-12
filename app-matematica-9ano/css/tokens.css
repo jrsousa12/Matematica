@@ -90,3 +90,6 @@
 /* Ajuste "Tamanho da letra" do Perfil (js/ui/ajustes.js) */
 :root[data-letra="grande"] { --escala-letra: 1.125; }
 :root[data-letra="maior"] { --escala-letra: 1.25; }
+/* Espaçamento amplo (F2.2): mais espaço entre letras, palavras e linhas */
+:root { --espaco-letra: 0em; --espaco-palavra: 0em; --altura-linha: 1.5; }
+:root[data-espacamento="amplo"] { --espaco-letra: 0.05em; --espaco-palavra: 0.16em; --altura-linha: 1.8; }

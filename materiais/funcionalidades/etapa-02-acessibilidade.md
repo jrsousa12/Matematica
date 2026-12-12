@@ -10,7 +10,7 @@ Modelo geral: **Sonnet**; F2.3 pede **Opus** (mexe no banco e na exportação).
 - **Decidir:** ler alternativas ou não; ligado ou desligado por padrão.
 - **Tamanho:** médio.
 
-### F2.2 Fonte para dislexia (mais espaçamento)
+### F2.2 Fonte para dislexia (mais espaçamento) ✅ 12/12/2026 (Configurações, "Espaçamento amplo")
 - **O que é:** opção que aumenta o espaço entre letras, palavras e linhas.
 - **Onde ver:** LB `js/telas/ajustes.js` ("Fonte para dislexia").
 - **No 9º ano:** já usamos Lexend; a opção só muda o espaçamento por token (`--espaco-letra`, `--altura-linha`).
