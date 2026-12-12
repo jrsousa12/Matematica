@@ -47,6 +47,7 @@ export const PREFERENCIAS = {
   animacoes: { chave: 'mat9_animacoes', padrao: true },
   contraste: { chave: 'mat9_contraste', padrao: false },
   espacamento: { chave: 'mat9_espacamento', padrao: false }, // F2.2: mais espaço entre letras, palavras e linhas
+  lerSozinho: { chave: 'mat9_ler_sozinho', padrao: false }, // F2.1: lê o enunciado ao abrir a questão (nunca no simulado)
   notificacao: { chave: 'mat9_notificacao', padrao: false } // versão nova por notificação (js/ui/notificacao-versao.js)
 };
 
@@ -82,4 +83,13 @@ export function gravarTema(valor) {
   const v = TEMAS.includes(valor) ? valor : 'auto';
   try { localStorage.setItem(CHAVE_TEMA, v); } catch (e) { /* vale só nesta visita */ }
   return v;
+}
+
+// F2.1: nome da voz escolhida para "Ouvir o texto" ('' = a mais natural que o aparelho tiver).
+export function lerNomeVoz() {
+  try { return localStorage.getItem('mat9_voz') || ''; } catch { return ''; }
+}
+
+export function gravarNomeVoz(nome) {
+  try { if (nome) localStorage.setItem('mat9_voz', nome); else localStorage.removeItem('mat9_voz'); } catch { /* sem armazenamento */ }
 }

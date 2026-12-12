@@ -1,10 +1,12 @@
 // Configurações (V6.2b e V6.8), aberta pela engrenagem do Perfil: letra, tema, som, vibração, animações, alto contraste,
-// espaçamento amplo, instalar o app, tela cheia (Etapa 1 das funcionalidades, js/ui/aparelho.js) e zerar o progresso (js/ui/zerar.js).
+// espaçamento amplo, ouvir o texto (voz e leitura sozinha, js/ui/voz-ajustes.js), instalar o app, tela cheia (Etapa 1 das funcionalidades, js/ui/aparelho.js) e zerar o progresso (js/ui/zerar.js).
 // Tudo vale só para este aparelho (js/db/preferencias.js). "Visual do app" entra na Etapa 2 (plano do visual V6).
 import { lerPreferencia, gravarPreferencia } from '../db/preferencias.js';
 import { cartaoAjustes, cartaoTema, ligarAjustes, aplicarPreferencias } from './ajustes.js';
 import { cartoesAparelho, ligarAparelho } from './aparelho.js';
 import { cartaoZerar, ligarZerar } from './zerar.js';
+import { vozDisponivel } from './voz.js';
+import { cartaoVoz, ligarCartaoVoz } from './voz-ajustes.js';
 import { perguntarVersao } from './aviso-versao.js';
 import { notificacaoPossivel, notificacaoLigada, escolherNotificacao } from './notificacao-versao.js';
 
@@ -15,6 +17,8 @@ const ITENS = [
   ['contraste', 'Alto contraste', 'Cores mais fortes e contornos mais grossos, para ler melhor.'],
   ['espacamento', 'Espaçamento amplo', 'Mais espaço entre letras, palavras e linhas. Ajuda quem tem dificuldade de leitura, como na dislexia.']
 ];
+const LER_SOZINHO = ['lerSozinho', 'Ler as perguntas sozinho',
+  'Lê o enunciado em voz alta assim que a questão abre. No simulado, só lê quando você toca no alto-falante.'];
 const NOTIFICACAO = ['notificacao', 'Avisar versão nova por notificação',
   'Quando sair versão nova, o celular mostra um aviso na barra de notificações. Ao ligar, o celular pede permissão.'];
 
@@ -41,6 +45,8 @@ export async function render(container) {
       ${cartaoAjustes()}
       ${cartaoTema()}
       ${ITENS.map((item) => cartaoItem(item)).join('')}
+      ${cartaoVoz()}
+      ${vozDisponivel() ? cartaoItem(LER_SOZINHO) : ''}
       ${notificacaoPossivel() ? cartaoItem(NOTIFICACAO, await notificacaoLigada()) : ''}
       ${cartoesAparelho()}
       ${cartaoZerar()}
@@ -50,6 +56,7 @@ export async function render(container) {
   ligarAjustes(container);
   ligarAparelho(container);
   ligarZerar(container);
+  ligarCartaoVoz(container);
   const marcar = (pref, ligado) => container.querySelectorAll(`[data-pref="${pref}"]`)
     .forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.valor === 'sim') === ligado)));
   container.querySelectorAll('[data-pref]').forEach((botao) => botao.addEventListener('click', async () => {

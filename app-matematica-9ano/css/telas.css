@@ -60,6 +60,7 @@
 .campo label { font-weight: 600; font-size: var(--texto-sm); }
 
 .campo input,
+.campo select,
 .campo textarea {
   width: 100%;
   min-height: 48px;
@@ -69,6 +70,7 @@
   background: var(--cor-superficie);
 }
 
+.campo select { font: inherit; color: inherit; }
 .campo textarea { min-height: 180px; font-family: var(--fonte-mono); font-size: var(--texto-xs); }
 .erro-campo { color: var(--cor-erro); font-size: var(--texto-sm); font-weight: 600; }
 .caixa-check { display: flex; gap: var(--esp-2); align-items: flex-start; font-size: var(--texto-sm); }

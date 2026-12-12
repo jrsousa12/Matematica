@@ -2,7 +2,7 @@
 
 Modelo geral: **Sonnet**; F2.3 pede **Opus** (mexe no banco e na exportação).
 
-### F2.1 Ouvir o texto (voz do aparelho)
+### F2.1 Ouvir o texto (voz do aparelho) ✅ 12/12/2026 (app 1.9.0; só o enunciado; botão visível e "ler sozinho" desligado; no simulado só pelo botão)
 - **O que é:** botão de alto-falante que lê o enunciado com a voz do celular, frase por frase; prefere a voz mais natural; lista para escolher a voz; opção "ler as perguntas sozinho".
 - **Onde ver:** LB `js/voz.js` e `js/telas/ajustes.js`; 5A `app-aluna/js/voz.js`; BIO `js/leitor.js` e `js/acesso.js`.
 - **No 9º ano:** ler só o enunciado (ler as alternativas na ordem entregaria a certa, decisão do 5A) e os textos da lição. Fórmulas precisam virar fala ("x ao quadrado"): criar um tradutor pequeno em `js/motor/`.

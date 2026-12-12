@@ -14,7 +14,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Ícones PNG do PWA | Gerados a partir de `icons/icone.svg`. |
 | `painel-professor-9ano/` | **Fase 5 concluída (11/12/2026, `painel-v1.3.0`; correção da prova do simulado em `v1.3.1`; aviso de versão nova em `v1.3.2`): painel por habilidades.** Importa 2.0 (o 1.0 entra convertido), 8 abas: Painel (mini-mapa das habilidades), **Habilidades** (turma × habilidade, alunos de cada uma, distratores), **Liberação** (gera `calendario.json` e código `L-XXXX`), **Simulados** (gera `S-XXXX-XXXX`, mostra e imprime a prova, resultados por aluno e por habilidade), Importar, Exportar (também relatório por habilidade), Documentos e Configurações (backup versão 2). E2E: `e2e-painel.mjs`, `e2e-planejar.mjs` e `e2e-instalavel.mjs`. |
 | Conteúdo 2027 (`conteudo-2027/`, `content_version` 2027.0.3) | **Fase 1 feita.** 154 questões (150 migradas + 4 de exemplo) em 8 habilidades e 10 lições provisórias. Conferidos por estrutura, cálculo e teoria no formato novo. Ficha por habilidade: `materiais/revisao-conteudo-2027.md`. O app ainda não lê esta pasta (Fase 3). |
-| Testes automatizados | E2E (Playwright): `tests/e2e-aluno.mjs`, `e2e-telas.mjs`, `e2e-offline.mjs`, `e2e-simulado.mjs`, `e2e-painel.mjs`, `e2e-instalavel.mjs`. Unitários (`node --test`): 140 no app, 60 no painel, 35 em `ferramentas/`. E2E do painel: também `e2e-planejar.mjs` (Fase 5). |
+| Testes automatizados | E2E (Playwright): `tests/e2e-aluno.mjs`, `e2e-telas.mjs`, `e2e-offline.mjs`, `e2e-simulado.mjs`, `e2e-painel.mjs`, `e2e-instalavel.mjs`, `e2e-voz.mjs` (F2.1). Unitários (`node --test`): 140 no app, 60 no painel, 35 em `ferramentas/`. E2E do painel: também `e2e-planejar.mjs` (Fase 5). |
 
 ## Motores (ferramentas/)
 
@@ -31,7 +31,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 Uma tarefa por conversa, na ordem. Plano curto validado antes do código (sempre nos itens "Decidir"). Detalhes de cada item em `materiais/funcionalidades/` (situação na tabela do `LEIA.md`). Data fixa: **Etapa 2 do visual (Caderno, Arquipélago e tela de escolha) na quarta 16/12/2026, depois das 19h** (Opus); ela passa à frente da fila nesse dia.
 
 1. **Funcionalidades, Etapa 1 (fim):** F1.4 zerar progresso ✅ 12/12/2026 (app 1.7.5), F1.5 (privacidade) e F1.6 (fontes) feitos em 12/12/2026 (app 1.8.0) com **textos propostos, aguardando revisão do professor** (`js/ui/sobre.js`), F1.5 pais e privacidade e F1.6 fontes (textos do professor: propor e esperar aprovação). Sonnet.
-2. **Etapa 2, Acessibilidade e perfis** (6 itens, `etapa-02-acessibilidade.md`). Sonnet; F2.3 com Opus (mexe no banco e na exportação).
+2. **Etapa 2, Acessibilidade e perfis** (6 itens, `etapa-02-acessibilidade.md`): F2.1 ouvir o texto ✅ 12/12/2026 (app 1.9.0; testar a voz num celular de verdade) e F2.2 ✅. Próximo: **F2.3 vários alunos no mesmo aparelho** (Decidir: se é necessário na turma; Opus, mexe no banco e na exportação); depois F2.4 a F2.6 (Sonnet).
 3. **Etapa 3, Prática: erros e revisão** (6 itens). Sonnet; F3.5 com Opus (choca com a Loja).
 4. **Etapa 4, Estudo: apoio à lição** (6 itens; glossário e curiosidades são conteúdo do professor). Sonnet.
 5. **Etapa 5, Prova e tempo** (6 itens). Sonnet; F5.6 (chefão) com Opus no plano.

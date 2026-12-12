@@ -116,3 +116,11 @@
 }
 
 .feedback p + p { margin-top: var(--esp-2); }
+
+/* Ouvir o texto (F2.1): alto-falante ao lado do enunciado e no canto da tela da lição. */
+.enunciado-linha { display: flex; align-items: flex-start; gap: var(--esp-2); }
+.enunciado-linha .enunciado { flex: 1; min-width: 0; }
+.botao-ouvir { flex: none; min-width: 44px; min-height: 44px; }
+.botao-ouvir .icone { width: 24px; height: 24px; }
+.botao-ouvir--falando { outline: 3px solid var(--cor-primaria); outline-offset: 2px; }
+.ouvir-licao { float: right; margin: 0 0 var(--esp-2) var(--esp-2); }

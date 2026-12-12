@@ -4,6 +4,7 @@
 import { desenhar } from '../figuras/figuras.js';
 import { ICONES } from './icones.js';
 import { ligarTecladoFisico } from './teclado-fisico.js';
+import { botaoOuvir } from './voz.js';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
 export const TECLAS = [
@@ -57,9 +58,10 @@ function digitada(q) {
 // Só a figura e o enunciado (revisão das erradas no fim do simulado).
 export const enunciadoQuestao = (q) => `${figura(q)}<div class="enunciado">${q.enunciado}</div>`;
 
+// O alto-falante (F2.1) lê só o enunciado ([data-falar]), nunca as alternativas.
 export function corpoQuestao(q) {
   const formato = q.tipo === 'numerica' ? digitada(q) : q.tipo === 'verdadeiro_falso' ? verdadeiroFalso() : multipla(q);
-  return `${figura(q)}<div class="enunciado">${q.enunciado}</div>${formato}`;
+  return `${figura(q)}<div class="enunciado-linha"><div class="enunciado" data-falar>${q.enunciado}</div>${botaoOuvir('Ouvir o enunciado')}</div>${formato}`;
 }
 
 // Liga os controles do formato. aoResponder(bruto) devolve uma Promise; a resposta fica travada enquanto ela corre.

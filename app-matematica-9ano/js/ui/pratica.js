@@ -8,6 +8,7 @@ import { NOME_DIFICULDADE, toast, esc } from './comum.js';
 import { tocarSe } from './som.js';
 import { precisaAntes, telaAntes, ligarAntes } from './antes-missao.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao, htmlFeedback } from './questao-ui.js';
+import { lerSozinhoSeLigado } from './voz.js';
 import { dicaPermitida, alternativaRiscada } from '../motor/loja.js';
 import { obterLoja, usarDica } from '../db/loja-repo.js';
 import { ICONES } from './icones.js';
@@ -100,6 +101,7 @@ export async function render(container, params, { navegar }) {
   container.innerHTML = telaQuestao(sessao, questao, titulos);
   const area = container.querySelector('#area-feedback');
   await oferecerDica(container, sessao, questao);
+  if (!sessoes.semCorrecao(sessao)) lerSozinhoSeLigado(container); // F2.1: nunca lê sozinho no simulado nem na diagnóstica
 
   ligarQuestao(container, questao, async (bruto) => {
     const r = await sessoes.responder(sessao, bruto);
