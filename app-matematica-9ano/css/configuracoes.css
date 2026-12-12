@@ -1,6 +1,14 @@
 /* Configurações (V6.2b): "Ligado/Desligado", animações desligadas e alto contraste.
    Carregado por último para valer sobre os tokens de cada visual (mesma especificidade). Só var() e cores de contraste. */
 .opcoes-2 { grid-template-columns: repeat(2, 1fr); }
+/* Constelação: o botão escolhido (Ligado/Desligado, tamanho da letra) fica na cor primária com a tinta invertida.
+   Sem isso, a regra do botão branco de visual-ceu.css cobre a de telas.css. Não usa o amarelo (um só por tela). */
+:root[data-visual="ceu"] .opcoes-letra .botao[aria-pressed="true"] {
+  background: var(--cor-primaria);
+  color: var(--botao-2-fundo);
+  box-shadow: inset 0 3px 0 rgba(0, 0, 0, 0.25);
+  transform: translateY(3px);
+}
 .linha-titulo { display: flex; align-items: center; justify-content: space-between; gap: var(--esp-3); }
 .botao--icone { flex: none; padding-inline: var(--esp-2); }
 .botao--icone .icone { width: 22px; height: 22px; }

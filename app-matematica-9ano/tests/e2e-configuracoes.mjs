@@ -18,6 +18,8 @@ ok(await page.locator('.opcoes-letra [data-letra]').count() === 0, 'o Perfil nã
 await page.click('a[aria-label="Configurações"]');
 await page.waitForSelector('[data-pref="som"]');
 ok(page.url().endsWith('#/configuracoes'), 'a engrenagem abre #/configuracoes');
+const fundo = (v) => page.$eval(`[data-pref="som"][data-valor="${v}"]`, (b) => getComputedStyle(b).backgroundColor);
+ok(await fundo('sim') !== await fundo('nao'), 'o botão escolhido fica destacado (fundo diferente do outro)');
 ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]').count() === 1, 'a aba Perfil continua marcada');
 ok(await pressionado('som', 'sim') === 'true', 'som começa ligado');
 ok(await pressionado('animacoes', 'sim') === 'true', 'animações começam ligadas');
