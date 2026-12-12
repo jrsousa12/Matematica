@@ -12,6 +12,8 @@ import { lerSozinhoSeLigado } from './voz.js';
 import { dicaPermitida, alternativaRiscada } from '../motor/loja.js';
 import { obterLoja, usarDica } from '../db/loja-repo.js';
 import { ICONES } from './icones.js';
+import { permiteNovaTentativa, htmlPista, travarSemRevelar, ligarPista, reabrirQuestao } from './nova-tentativa.js';
+import { avaliarResposta } from '../motor/avaliar.js';
 import { podeRever, botaoAnterior, ligarAnterior } from './rever-anterior.js';
 
 const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
@@ -118,18 +120,39 @@ export async function render(container, params, { navegar }) {
       return true;
     }
     container.querySelector('#usar-dica')?.remove();
-    marcarCorrecao(container, questao, bruto, r.correta, r.certa);
+    const mostrar = (bruto2, rr) => {
+      marcarCorrecao(container, questao, bruto2, rr.correta, r.certa);
+      area.innerHTML = htmlFeedback(questao, rr, bruto2, terminou);
+      container.querySelector('#sair').classList.add('oculto');
+      container.querySelector('#ver-anterior')?.parentElement.classList.add('oculto');
+      const proxima = area.querySelector('#proxima');
+      proxima.focus();
+      proxima.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      proxima.addEventListener('click', async () => {
+        proxima.disabled = true;
+        if (terminou) await finalizar(r.sessao, navegar); else render(container, params, { navegar });
+      });
+    };
     tocarSe(sessao, r.correta ? 'acerto' : 'erro', acertosSeguidos(r.sessao.itens));
-    area.innerHTML = htmlFeedback(questao, r, bruto, terminou);
-    container.querySelector('#sair').classList.add('oculto');
-    container.querySelector('#ver-anterior')?.parentElement.classList.add('oculto');
-    const proxima = area.querySelector('#proxima');
-    proxima.focus();
-    proxima.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    proxima.addEventListener('click', async () => {
-      proxima.disabled = true;
-      if (terminou) await finalizar(r.sessao, navegar); else render(container, params, { navegar });
-    });
+    if (!r.correta && permiteNovaTentativa(sessao, questao)) { // F3.4: pista e uma 2ª chance; o registro fica com a 1ª
+      travarSemRevelar(container, bruto);
+      area.innerHTML = htmlPista(r.motivo);
+      container.querySelector('#sair').classList.add('oculto');
+      container.querySelector('#ver-anterior')?.parentElement.classList.add('oculto');
+      ligarPista(area, () => {
+        reabrirQuestao(container, questao);
+        area.innerHTML = '';
+        ligarQuestao(container, questao, async (b2) => {
+          const a2 = avaliarResposta(questao, b2);
+          if (!a2.lida) { toast('Digite um número, por exemplo 3/4 ou 0,75.'); return false; }
+          tocarSe(sessao, a2.correta ? 'acerto' : 'erro', 0);
+          mostrar(b2, { ...r, correta: a2.correta, motivo: a2.motivo, segunda: a2.correta });
+          return true;
+        });
+      }, () => mostrar(bruto, r));
+      return true;
+    }
+    mostrar(bruto, r);
     return true;
   });
 }

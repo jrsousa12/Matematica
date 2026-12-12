@@ -106,14 +106,14 @@ function motivo(q, r, bruto) {
 }
 
 export function htmlFeedback(q, r, bruto, terminou) {
-  const titulo = r.correta ? 'Muito bem!' : `Quase. A resposta certa é ${r.certa}.`;
+  const titulo = r.segunda ? 'Acertou na 2ª tentativa!' : r.correta ? 'Muito bem!' : `Quase. A resposta certa é ${r.certa}.`;
   const extras = [];
   if (r.dominouAgora) extras.push(`<p class="feedback__extra"><span aria-hidden="true">${ICONES.medalha}</span> Habilidade dominada! Medalha de prata e +100 XP.</p>`);
   else if (r.medalhaNova) extras.push(`<p class="feedback__extra"><span aria-hidden="true">${ICONES.medalha}</span> Medalha de ${r.medalhaNova}!</p>`);
   return `<div class="pilha gaveta">
     <div class="feedback ${r.correta ? 'feedback--acerto' : 'feedback--erro'}">
       <p class="feedback__titulo"><span class="feedback__selo" aria-hidden="true">${r.correta ? ICONES.certo : ICONES.errado}</span>
-        <span class="feedback__texto">${titulo}</span> <span class="feedback__xp">+${r.xp} XP</span></p>
+        <span class="feedback__texto">${titulo}</span> ${r.segunda ? '' : `<span class="feedback__xp">+${r.xp} XP</span>`}</p>
       ${r.correta ? '' : motivo(q, r, bruto)}
       <p class="pequeno">${r.correta ? q.explicacao_acerto : q.explicacao_erro}</p>
       ${extras.join('')}

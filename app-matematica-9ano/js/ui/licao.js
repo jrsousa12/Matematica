@@ -9,6 +9,7 @@ import { listarQuestoesHab, listarHabilidades } from '../db/hab-repo.js';
 import { avaliarResposta, respostaCerta } from '../motor/avaliar.js';
 import { montarTelas } from '../motor/licao.js';
 import { ligarQuestao, marcarCorrecao } from './questao-ui.js';
+import { htmlPista, travarSemRevelar, ligarPista } from './nova-tentativa.js';
 import { htmlTela, htmlCorrecaoGuiada } from './licao-telas.js';
 import { esc } from './comum.js';
 
@@ -26,15 +27,24 @@ function ligarExemplo(area) {
   botao.addEventListener('click', terminar);
 }
 
-function ligarGuiado(area, q, aoCorrigir) {
+function ligarGuiado(area, q, aoCorrigir, reabrir) {
   area.querySelector('#ver-dica')?.addEventListener('click', (e) => { area.querySelector('#dica').hidden = false; e.currentTarget.classList.add('oculto'); });
   ligarQuestao(area, q, async (bruto) => {
     const r = avaliarResposta(q, bruto);
     const saida = area.querySelector('#resposta-guiada');
     if (!r.lida) { saida.textContent = 'Digite um número, por exemplo 3/4 ou 0,75.'; return false; }
-    marcarCorrecao(area, q, bruto, r.correta, respostaCerta(q));
-    saida.innerHTML = htmlCorrecaoGuiada(q, r, respostaCerta(q));
-    aoCorrigir();
+    const corrigir = () => {
+      marcarCorrecao(area, q, bruto, r.correta, respostaCerta(q));
+      saida.innerHTML = htmlCorrecaoGuiada(q, r, respostaCerta(q));
+      aoCorrigir();
+    };
+    if (!r.correta && q.tipo !== 'verdadeiro_falso') { // F3.4: pista e nova tentativa antes de ver a resposta
+      travarSemRevelar(area, bruto);
+      saida.innerHTML = htmlPista(r.motivo);
+      ligarPista(saida, reabrir, corrigir);
+      return true;
+    }
+    corrigir();
     return true;
   });
 }
@@ -78,7 +88,7 @@ export async function render(container, params) {
     const area = container.querySelector('.tela-licao');
     if (t.tipo === 'exemplo') ligarExemplo(area);
     // no guiado o amarelo é o Conferir; o Continuar só fica amarelo depois da correção (um amarelo por tela)
-    if (t.tipo === 'guiado') ligarGuiado(area, t.questao, () => container.querySelector('#avancar')?.classList.remove('botao--secundario'));
+    if (t.tipo === 'guiado') ligarGuiado(area, t.questao, () => container.querySelector('#avancar')?.classList.remove('botao--secundario'), () => mostrar());
     container.querySelector('#voltar').addEventListener('click', () => { n -= 1; mostrar(); window.scrollTo(0, 0); });
     container.querySelector('#avancar')?.addEventListener('click', () => { n += 1; mostrar(); window.scrollTo(0, 0); });
   };
