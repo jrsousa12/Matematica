@@ -23,7 +23,7 @@ Coisas pequenas do aparelho que o aluno sente logo no primeiro uso. Modelo geral
 - **No 9º ano:** item nas Configurações (só aparece se o navegador permitir).
 - **Tamanho:** pequeno.
 
-### F1.4 Zerar progresso (decidido: o aluno pode, com aviso "exporte antes" e digitando ZERAR)
+### F1.4 Zerar progresso ✅ 12/12/2026 (o aluno pode, com aviso "exporte antes" e digitando ZERAR)
 - **O que é:** apagar o progresso do aparelho, com dupla confirmação.
 - **Onde ver:** LB `js/telas/ajustes.js` ("Zerar progresso"); FIS (botão "Apagar histórico").
 - **No 9º ano:** nas Configurações, com aviso "exporte antes" e confirmação digitando uma palavra.

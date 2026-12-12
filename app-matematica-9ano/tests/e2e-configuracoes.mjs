@@ -58,6 +58,27 @@ ok(await pressionado('notificacao', 'sim') === 'true', 'depois de reabrir, a not
 ok(await page.evaluate(() => document.documentElement.dataset.letra) === 'grande', 'a letra grande continua');
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'sem rolagem para o lado');
 
+// F1.4 Zerar progresso: aviso, palavra ZERAR, apaga o progresso e mantém os ajustes do aparelho.
+await P.abrir('#/configuracoes');
+await page.click('[data-acao="zerar"]');
+await page.waitForSelector('#palavra-zerar');
+ok(await page.locator('.modal a[href="#/perfil/exportar"]').count() === 1, 'zerar: o aviso oferece "Exportar agora"');
+ok(await page.locator('[data-acao="confirmar"]').isDisabled(), 'zerar: "Apagar tudo" começa travado');
+await page.fill('#palavra-zerar', 'ZERA');
+ok(await page.locator('[data-acao="confirmar"]').isDisabled(), 'zerar: palavra errada mantém travado');
+await page.click('[data-acao="fechar"]');
+ok(await page.locator('#palavra-zerar').count() === 0 && await P.ler('perfil', 'aluno') !== undefined, 'zerar: cancelar não apaga nada');
+await page.click('[data-acao="zerar"]');
+await page.fill('#palavra-zerar', 'zerar');
+ok(await page.locator('[data-acao="confirmar"]').isEnabled(), 'zerar: digitando zerar libera o botão');
+await page.click('[data-acao="confirmar"]');
+await page.waitForSelector('#nome, #continuar');
+ok(await P.ler('perfil', 'aluno') === undefined && await P.ler('progresso', 'aluno') === undefined, 'zerar: perfil e progresso apagados');
+ok(await page.evaluate(() => document.documentElement.dataset.letra) === 'grande', 'zerar: a letra do aparelho continua');
+await P.cadastrar('Aluno Novo');
+ok(await page.locator('.barra-inferior').count() === 1, 'zerar: dá para se cadastrar de novo e entrar no app');
+await P.abrir('#/configuracoes');
+
 await page.click('[data-pref="contraste"][data-valor="nao"]');
 await page.click('[data-pref="animacoes"][data-valor="sim"]');
 ok(await marca('contraste') === null && await marca('animacoes') === null, 'ligar de novo tira as marcas');
