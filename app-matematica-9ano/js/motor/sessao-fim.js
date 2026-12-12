@@ -10,6 +10,7 @@ import { resumoSimulado } from './simulado.js';
 import { habilidadeAtual } from './liberacao.js';
 import * as gami from './gamification.js';
 import { normalizarLoja, gastar } from './loja.js';
+import { novoRecorde } from './relampago.js';
 
 // Proteções da sequência compradas na Loja (V6.7): gasta as usadas e registra o evento.
 async function gastarProtecoes(loja, usadas) {
@@ -84,6 +85,13 @@ export async function concluirSessao(sessao) {
   if (simulado) { xpExtra += gami.XP.simulado; moedasExtra += gami.MOEDAS.simulado; } // não vale o streak
   progresso = gami.aplicarGanhos(progresso, xpExtra, moedasExtra);
 
+  let relampago = null;
+  if (sessao.relampago) {
+    const recorde = await repo.obterConfig('recorde_relampago');
+    const novo = novoRecorde(acertos, recorde);
+    if (novo) config.recorde_relampago = { acertos, data: dia };
+    relampago = { acertos, recorde: novo ? acertos : (recorde?.acertos ?? 0), novoRecorde: novo };
+  }
   const novas = await badgesNovas({ progresso, missaoConcluida: missao, acertosSessao: acertos, totalSessao: total, dominio: dominios });
   const meta = await hab.obterMetaConteudo();
   const xpTotal = sessao.xp_ganho + xpExtra;
@@ -107,6 +115,7 @@ export async function concluirSessao(sessao) {
     diagnostica: diagnostica ? diagnostica.map(({ habilidade, acertos: a, total: t, dominio }) =>
       ({ habilidade, acertos: a, total: t, inicio: dominio.inicio })) : null,
     refazer: !!sessao.refazer,
+    relampago,
     erradas: ['missao', 'treino', 'desafio'].includes(sessao.tipo)
       ? sessao.itens.filter((i) => !i.correta).map((i) => ({ questao_id: i.questao_id, habilidade: i.habilidade, nivel: i.nivel })) : [],
     codigo: sessao.codigo ?? null,

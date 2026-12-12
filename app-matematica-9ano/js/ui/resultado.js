@@ -8,6 +8,7 @@ import { iniciarRefazerErros, sessaoEmAndamento } from '../motor/sessao.js';
 import { esc, htmlMedalha, toast } from './comum.js';
 import { blocoSimulado } from './resultado-simulado.js';
 import { blocoTreinou, blocoRevisar, revelarRecompensas } from './resultado-ceu.js';
+import { blocoRelampago } from './resultado-relampago.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
   mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído' };
@@ -39,12 +40,12 @@ export async function render(container, params, { navegar } = {}) {
   container.innerHTML = `
     <div class="pilha tela-ceu">
       <div class="pilha-sm centro">
-        <span class="rotulo">${r.refazer ? 'Erros refeitos' : ROTULO[r.tipo] || 'Sessão concluída'}</span>
+        <span class="rotulo">${r.refazer ? 'Erros refeitos' : r.relampago ? 'Treino relâmpago' : ROTULO[r.tipo] || 'Sessão concluída'}</span>
         <h1>${diag ? `${r.total} questões respondidas` : `${r.acertos} de ${r.total} acertos`}</h1>
         <p class="suave">${sub}</p>${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}
         <div class="pontos" aria-hidden="true">${pontos}</div>
       </div>
-      ${r.jaFeito || r.refazer ? '' : `<div class="indicadores recompensa" data-som="moedas">
+      ${r.jaFeito || r.refazer || r.relampago ? '' : `<div class="indicadores recompensa" data-som="moedas">
         <div class="indicador indicador--xp"><strong>+${r.xp}</strong><span class="pequeno">XP</span></div>
         <div class="indicador indicador--moeda"><strong>+${r.moedas}</strong><span class="pequeno">moedas</span></div>
         <div class="indicador indicador--streak"><strong>${r.streak}</strong><span class="pequeno">dias seguidos</span></div>
@@ -56,6 +57,7 @@ export async function render(container, params, { navegar } = {}) {
       ${r.medalhas.filter((m) => !r.dominadas.includes(m.habilidade) || m.medalha !== 'prata').map((m) => `
         <section class="card centro pilha-sm recompensa">${htmlMedalha(m.medalha)}<p><strong>Medalha de ${m.medalha}</strong>
         <br><span class="pequeno suave">${esc(titulos.get(m.habilidade) || m.habilidade)}</span></p></section>`).join('')}
+      ${blocoRelampago(r)}
       ${diag ? '' : blocoTreinou(r, titulos)}
       ${blocoRevisar(r)}
       ${diag && r.diagnostica ? blocoDiagnostica(r, titulos) : ''}

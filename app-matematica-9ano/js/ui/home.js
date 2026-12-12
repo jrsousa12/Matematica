@@ -8,6 +8,7 @@ import { nomeDoNivel } from './visual.js';
 import { cardMini, cardCodigo, ligarSimulados } from './home-simulado.js';
 import { cartaoInstalarHome, ligarAparelho } from './aparelho.js';
 import { cardCuriosidade } from './curiosidade.js';
+import { cardProva } from './prova-card.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
 
 const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio',
@@ -154,7 +155,7 @@ export async function render(container, params, { navegar }) {
   container.innerHTML = `
     <div class="pilha grade-home">
       <div class="pilha">${lousa(r)}</div>
-      <div class="pilha">${cartaoInstalarHome()}${cardExportacao(r)}${cardDiagnostica(r)}${cardDesafio(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${curiosidade}</div>
+      <div class="pilha">${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardDiagnostica(r)}${cardDesafio(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${curiosidade}</div>
     </div>`;
 
   ligarSimulados(container, navegar);

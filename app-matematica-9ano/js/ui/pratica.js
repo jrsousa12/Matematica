@@ -16,6 +16,7 @@ import { permiteNovaTentativa, htmlPista, travarSemRevelar, ligarPista, reabrirQ
 import { avaliarResposta } from '../motor/avaliar.js';
 import { podeRever, botaoAnterior, ligarAnterior } from './rever-anterior.js';
 import { ligarReveja } from './reveja.js';
+import { ehRelampago, precisaPronto, telaPronto, ligarPronto, htmlRelogio, ligarRelogio, pararRelogio } from './relogio.js';
 
 const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
   mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado' };
@@ -57,12 +58,13 @@ function telaQuestao(sessao, questao, titulos) {
     <div class="pilha${prova ? ' modo-prova' : ''}">
       <div class="questao-topo">
         <a class="questao-topo__sair" href="#/home" id="sair" aria-label="Sair e continuar depois" title="Sair e continuar depois">${X}</a>
-        ${pontos(sessao)}
+        ${ehRelampago(sessao) ? '' : pontos(sessao)}
       </div>
+      ${ehRelampago(sessao) ? htmlRelogio(sessao) : ''}
       ${podeRever(sessao) ? `<div class="linha">${botaoAnterior()}</div>` : ''}
       <div class="linha linha--entre pequeno suave">
         <span class="questao-hab">${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)} ${dif}</span>
-        <span class="nowrap">Questão ${sessao.itens.length + 1} de ${sessao.plano.length}</span>
+        <span class="nowrap">Questão ${sessao.itens.length + 1}${ehRelampago(sessao) ? '' : ` de ${sessao.plano.length}`}</span>
       </div>
       <section class="card card--questao pilha" data-formato="${questao.tipo}">${corpoQuestao(questao)}</section>
       <div id="area-feedback" aria-live="polite"></div>
@@ -90,6 +92,12 @@ async function finalizar(sessao, navegar) {
   navegar('resultado');
 }
 
+// Acabou o tempo do relâmpago: vale o que já foi respondido; a questão aberta fica de fora.
+async function fimDoTempo(navegar) {
+  const s = await sessoes.sessaoEmAndamento();
+  if (s) await finalizar({ ...s, corrente: null }, navegar);
+}
+
 export async function render(container, params, { navegar }) {
   const sessao = await sessoes.sessaoEmAndamento();
   if (!sessao) return navegar('home');
@@ -97,13 +105,19 @@ export async function render(container, params, { navegar }) {
   const questao = await sessoes.questaoCorrente(sessao);
   if (!questao) return finalizar(sessao, navegar);
   const titulos = new Map((await listarHabilidades()).map((h) => [h.codigo, h.titulo]));
-  document.getElementById('titulo-pagina').textContent = (sessao.refazer ? 'Refazer os erros' : TITULO[sessao.tipo]) || 'Prática';
+  document.getElementById('titulo-pagina').textContent = (sessao.refazer ? 'Refazer os erros' : sessao.relampago ? 'Treino relâmpago' : TITULO[sessao.tipo]) || 'Prática';
   if (precisaAntes(sessao)) {
     container.innerHTML = telaAntes(sessao, titulos);
     ligarAntes(container, sessao, () => render(container, params, { navegar }));
     return;
   }
+  if (precisaPronto(sessao)) {
+    container.innerHTML = telaPronto();
+    ligarPronto(container, sessao, () => render(container, params, { navegar }));
+    return;
+  }
   container.innerHTML = telaQuestao(sessao, questao, titulos);
+  if (ehRelampago(sessao)) ligarRelogio(container, sessao, () => fimDoTempo(navegar));
   const area = container.querySelector('#area-feedback');
   await oferecerDica(container, sessao, questao);
   ligarAnterior(container, sessao);
@@ -117,6 +131,7 @@ export async function render(container, params, { navegar }) {
     }
     const terminou = sessoes.sessaoTerminada(r.sessao);
     if (sessoes.semCorrecao(sessao)) { // sem correção na hora: só registra e segue
+      if (ehRelampago(sessao)) await pararRelogio();
       if (terminou) await finalizar(r.sessao, navegar); else render(container, params, { navegar });
       return true;
     }

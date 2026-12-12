@@ -68,7 +68,7 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
   if (esquema === 'light') {
     ok(await page.locator('.anel-dominio.estrela--ouro').count() === 1, 'habilidade: estrela grande com anel');
     ok(/Últimas 10: 10 certas/.test(await page.locator('.hab-cab').innerText()), 'habilidade: "Últimas 10: 10 certas"');
-    ok(await page.locator('.caminho').count() === 3, 'habilidade: três caminhos (Aprender, Lembrar, Treinar)');
+    ok(await page.locator('.caminho').count() === 4, 'habilidade: quatro caminhos (Aprender, Lembrar, Treinar, Relâmpago)');
     ok(await page.locator('#treinar:not([disabled])').count() === 1, 'habilidade: Treinar ativo');
   }
   if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-habilidade.png`, fullPage: true });

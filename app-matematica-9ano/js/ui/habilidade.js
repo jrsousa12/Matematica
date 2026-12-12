@@ -4,6 +4,9 @@
 import { resumoHabilidade } from '../motor/resumos.js';
 import { estadoEstrela } from '../motor/ceu.js';
 import { iniciarTreino, sessaoEmAndamento } from '../motor/sessao.js';
+import { iniciarRelampago } from '../motor/sessao-relampago.js';
+import { resumoMetaTreino } from '../motor/resumo-meta.js';
+import { htmlMeta, ligarMeta } from './meta-treino.js';
 import { esc, toast, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.js';
 import { ponta } from './ceu-mapa.js';
 import { ICONES } from './icones.js';
@@ -35,7 +38,7 @@ function caminho(rotulo, detalhe, icone, attrs, classe = 'botao--secundario') {
 }
 
 export async function render(container, params, { navegar }) {
-  const h = await resumoHabilidade(params[0]);
+  const [h, meta] = await Promise.all([resumoHabilidade(params[0]), resumoMetaTreino()]);
   if (!h) return navegar('mapa');
   const podeTreinar = h.aberta && h.questoes > 0;
   const dominio = h.percentual === null ? 'Ainda sem respostas' : `${h.percentual}% de domínio`;
@@ -63,7 +66,9 @@ export async function render(container, params, { navegar }) {
           ${primeira ? caminho('Lembrar', 'Ficha-resumo', ICONES.lapis, `href="#/ficha/${esc(h.codigo)}"`)
     : caminho('Lembrar', 'Ficha em breve', ICONES.lapis, 'disabled')}
           ${caminho('Treinar', podeTreinar ? `${h.questoes} questões` : 'Ainda fechado', ICONES.alvo, `id="treinar" ${podeTreinar ? '' : 'disabled'}`, '')}
+          ${caminho('Relâmpago', podeTreinar ? '60 segundos' : 'Ainda fechado', ICONES.raio, `id="relampago" ${podeTreinar ? '' : 'disabled'}`)}
         </div>
+        ${podeTreinar ? htmlMeta(meta) : ''}
         ${h.licoes.length > 1 ? `<h3 class="rotulo">Todas as lições</h3><ul class="lista-licoes" role="list">${h.licoes.map((l) => `
           <li><a class="botao botao--fantasma botao--compacto" href="#/licao/${esc(l.id)}">${esc(l.titulo)}</a></li>`).join('')}</ul>` : ''}
         ${podeTreinar ? '' : '<p class="pequeno suave">O treino abre quando a habilidade estiver liberada e tiver questões.</p>'}
@@ -76,6 +81,14 @@ export async function render(container, params, { navegar }) {
     if (await sessaoEmAndamento()) { toast('Termine a sessão em andamento antes de começar um treino.'); b.disabled = false; return; }
     const s = await iniciarTreino(h.codigo);
     if (!s) { toast('Não há questões disponíveis agora.'); b.disabled = false; return; }
+    navegar('pratica');
+  });
+  ligarMeta(container, () => render(container, params, { navegar }));
+  container.querySelector('#relampago:not([disabled])')?.addEventListener('click', async (e) => {
+    const b = e.currentTarget;
+    b.disabled = true;
+    if (await sessaoEmAndamento()) { toast('Termine a sessão em andamento antes de começar um treino.'); b.disabled = false; return; }
+    if (!(await iniciarRelampago(h.codigo))) { toast('Poucas questões rápidas nesta habilidade para o relâmpago.'); b.disabled = false; return; }
     navegar('pratica');
   });
 }

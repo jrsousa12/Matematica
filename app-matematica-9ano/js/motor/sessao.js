@@ -17,8 +17,8 @@ import * as gami from './gamification.js';
 const TIPOS = { missao: 'missao', treino: 'treino', desafio: 'desafio', diagnostica: 'diagnostica',
   mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo' };
 
-// Sem correção na hora (como numa prova): a diagnóstica e os simulados.
-export const semCorrecao = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo'].includes(sessao?.tipo);
+// Sem correção na hora (como numa prova): a diagnóstica, os simulados e o treino relâmpago.
+export const semCorrecao = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo'].includes(sessao?.tipo) || Boolean(sessao?.relampago);
 
 export async function criarSessao(tipo, planejada, extra = {}) {
   if (!planejada) return null;
@@ -123,7 +123,7 @@ export async function responder(sessao, bruto) {
   if (sessao.tipo === 'desafio' && av.correta) xp += gami.XP.desafio;
   let moedas = diag ? 0 : gami.moedasPorResposta(av.correta);
   if (dominou) { xp += gami.XP.habilidade; moedas += gami.MOEDAS.habilidade; }
-  if (sessao.refazer) { xp = 0; moedas = 0; }
+  if (sessao.refazer || sessao.relampago) { xp = 0; moedas = 0; }
   progresso = gami.atualizarSequencia(gami.aplicarGanhos(progresso, xp, moedas), av.correta);
 
   const resposta = {

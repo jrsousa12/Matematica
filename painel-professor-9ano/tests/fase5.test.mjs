@@ -119,3 +119,13 @@ test('distratores: só questões com aviso e com o mínimo de respostas; fortes 
   assert.equal(r[0].pctErrada, 50);
   assert.equal(r[0].habilidade, '9N1.5');
 });
+
+test('datas das provas (F5.1): só as preenchidas, em ordem, dentro do calendario.json', async () => {
+  const { provasDoEstado, montarCalendario } = await import('../js/planejar/calendario.js');
+  const estado = { ate: 0, datas: {}, provas: { b2: '2027-06-30', b1: '2027-04-20', saeb: '', b3: 'torta' } };
+  assert.deepEqual(provasDoEstado(estado).map((p) => [p.id, p.data]), [['b1', '2027-04-20'], ['b2', '2027-06-30']]);
+  const cal = montarCalendario([], estado, '2027-02-01');
+  assert.equal(cal.provas.length, 2);
+  assert.equal(cal.provas[0].nome, 'a prova do 1º bimestre');
+  assert.deepEqual(montarCalendario([], { ate: 0, datas: {} }, '2027-02-01').provas, []); // estado antigo, sem provas
+});

@@ -6,7 +6,7 @@ import { db, lerConfig } from '../db/schema.js';
 import { lerBase } from '../db/teacher-repo.js';
 import { carregarConteudo } from '../conteudo/carregar.js';
 import {
-  LIBERACAO_PADRAO, abertasNaOrdem, montarCalendario, textoCalendario, codigoDoEstado, avisosDatas, mesmaData, alunosAtrasados
+  LIBERACAO_PADRAO, PROVAS, abertasNaOrdem, montarCalendario, textoCalendario, codigoDoEstado, avisosDatas, mesmaData, alunosAtrasados
 } from '../planejar/calendario.js';
 import { ordenarHabilidades } from '../compartilhado/motor/liberacao.js';
 import { hoje } from '../util/datas.js';
@@ -47,6 +47,10 @@ export async function renderizar(el) {
         <label>Mesma data para todas<input type="date" id="data-todas" value="${dia}"></label>
         <button type="button" class="botao" id="aplicar-data">Aplicar a todas</button></div>
       <div id="abertas"></div><p class="suave" id="avisos-datas" role="status"></p></section>
+    <section class="cartao"><h2>Datas das provas</h2>
+      <p class="suave">O aluno vê "Faltam N dias para a prova" na tela inicial (até 21 dias antes) e, na véspera, o plano da véspera. Deixe em branco a prova sem data.</p>
+      <div class="filtros" id="provas">${PROVAS.map((p) => `<label>${esc(p.nome.replace(/^(a|o) /, '').replace(/^./, (c) => c.toUpperCase()))}
+        <input type="date" data-prova="${p.id}" value="${esc(estado.provas?.[p.id] ?? '')}"></label>`).join('')}</div></section>
     <section class="cartao"><h2>Código para o quadro</h2>
       <p class="codigo-grande" id="codigo-liberacao"></p>
       <p class="suave">O aluno digita este código no app (Mapa do ano) e abre na hora as habilidades marcadas, sem esperar as datas e sem internet.</p></section>
@@ -82,6 +86,12 @@ export async function renderizar(el) {
     estado = { ...estado, datas: { ...estado.datas, [campo.dataset.codigo]: campo.value } };
     await salvar();
     desenhar();
+  });
+  $('provas').addEventListener('change', async (e) => {
+    const campo = e.target.closest('[data-prova]');
+    if (!campo) return;
+    estado = { ...estado, provas: { ...estado.provas, [campo.dataset.prova]: campo.value } };
+    await salvar();
   });
   $('aplicar-data').addEventListener('click', async () => {
     if (!$('data-todas').value) return;

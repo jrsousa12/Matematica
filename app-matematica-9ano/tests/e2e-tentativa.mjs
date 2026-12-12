@@ -49,7 +49,7 @@ else await page.click(`.alternativa[data-valor="${q.correta}"]`);
 await page.waitForSelector('#proxima');
 ok((await page.textContent('.feedback__texto')).includes('2ª tentativa'), 'acertou na 2ª tentativa');
 ok((await P.ler('respostas')).length === antes + 1, 'a 2ª tentativa não grava resposta');
-const gravada = (await P.ler('respostas')).at(-1);
+const gravada = (await P.ler('respostas')).find((r) => r.sessao_id === sess.id); // por sessão (a ordem do banco é por ID aleatório)
 ok(gravada.correta === false, 'a resposta registrada continua sendo o erro da 1ª');
 
 await page.click('#proxima');

@@ -5,7 +5,20 @@
 
 import { codigoLiberacao, ordenarHabilidades, habilidadesLiberadas } from '../compartilhado/motor/liberacao.js';
 
-export const LIBERACAO_PADRAO = { ate: 0, datas: {} };
+export const LIBERACAO_PADRAO = { ate: 0, datas: {}, provas: {} };
+
+// Provas do ano (F5.1): o aluno vê "Faltam N dias para ..." na tela inicial. O nome já traz o artigo.
+export const PROVAS = [
+  { id: 'b1', nome: 'a prova do 1º bimestre', bimestre: 1 }, { id: 'b2', nome: 'a prova do 2º bimestre', bimestre: 2 },
+  { id: 'b3', nome: 'a prova do 3º bimestre', bimestre: 3 }, { id: 'b4', nome: 'a prova do 4º bimestre', bimestre: 4 },
+  { id: 'saeb', nome: 'o SAEB', bimestre: null }
+];
+
+// Só as provas com data preenchida (AAAA-MM-DD), na ordem do ano.
+export function provasDoEstado(estado) {
+  return PROVAS.filter((p) => /^\d{4}-\d{2}-\d{2}$/.test(estado.provas?.[p.id] ?? ''))
+    .map((p) => ({ ...p, data: estado.provas[p.id] })).sort((a, b) => a.data.localeCompare(b.data));
+}
 
 // As N primeiras habilidades do ano, cada uma com a data (a de hoje, se o professor não escolheu).
 export function abertasNaOrdem(habilidades, estado, hojeDia) {
@@ -18,7 +31,8 @@ export function montarCalendario(habilidades, estado, hojeDia) {
   return {
     versao: hojeDia,
     origem: 'gerado pelo painel do professor (aba Liberação); publicar em app-matematica-9ano/js/data/calendario.json',
-    habilidades: abertasNaOrdem(habilidades, estado, hojeDia).map(({ codigo, desde }) => ({ codigo, desde }))
+    habilidades: abertasNaOrdem(habilidades, estado, hojeDia).map(({ codigo, desde }) => ({ codigo, desde })),
+    provas: provasDoEstado(estado)
   };
 }
 

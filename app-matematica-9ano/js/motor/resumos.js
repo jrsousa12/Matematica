@@ -11,6 +11,7 @@ import { vencidas } from './revisao.js';
 import { habilidadeAtual } from './liberacao.js';
 import { montarMissao, bimestresComDiagnostica } from './missao.js';
 import { desafioDisponivel } from './sessao.js';
+import { proximaProva } from './prova.js';
 
 const porHabilidade = (dominio) => new Map(dominio.map((d) => [d.habilidade, d]));
 
@@ -44,6 +45,7 @@ export async function resumoHome() {
     freezeDisponivel: freezeAtivo && (progresso.freezes_usados_semana || 0) < 1,
     habilidade: atual,
     dominioAtual: atual ? resumoDominio(dom.get(atual.codigo)) : null,
+    prova: proximaProva(estado.calendario, dia),
     semLiberacao: liberadas.length === 0,
     podeMissao: Boolean(montarMissao(estado)),
     revisaoPendente: vencidas(fila, dia).length,
