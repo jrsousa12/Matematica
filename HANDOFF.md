@@ -26,6 +26,26 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 ## Próximos passos (só o que está aberto)
 
+### Fila de próximas tarefas (pedido do professor, 12/12/2026)
+
+Uma tarefa por conversa, na ordem. Plano curto validado antes do código (sempre nos itens "Decidir"). Detalhes de cada item em `materiais/funcionalidades/` (situação na tabela do `LEIA.md`). Data fixa: **Etapa 2 do visual (Caderno, Arquipélago e tela de escolha) na quarta 16/12/2026, depois das 19h** (Opus); ela passa à frente da fila nesse dia.
+
+1. **Funcionalidades, Etapa 1 (fim):** F1.4 zerar progresso (decidido: o aluno zera sozinho, com aviso "exporte antes" e digitando ZERAR), F1.5 pais e privacidade e F1.6 fontes (textos do professor: propor e esperar aprovação). Sonnet.
+2. **Etapa 2, Acessibilidade e perfis** (6 itens, `etapa-02-acessibilidade.md`). Sonnet; F2.3 com Opus (mexe no banco e na exportação).
+3. **Etapa 3, Prática: erros e revisão** (6 itens). Sonnet; F3.5 com Opus (choca com a Loja).
+4. **Etapa 4, Estudo: apoio à lição** (6 itens; glossário e curiosidades são conteúdo do professor). Sonnet.
+5. **Etapa 5, Prova e tempo** (6 itens). Sonnet; F5.6 (chefão) com Opus no plano.
+6. **Etapa 6, Tipos de questão novos** (7 itens, um tipo por vez; mexe no formato 2027, conferidores, exportação e painel). Opus no plano.
+7. **Etapa 7, Motivação** (9 itens). Sonnet.
+8. **Etapa 8, Jogos rápidos** (9 itens). Antes do primeiro jogo, plano da aba ou cartão "Jogos" (Opus); depois Sonnet.
+9. **Etapa 9, Jogos e laboratórios interativos** (13 itens, depois da Etapa 8). Opus no plano de cada um, Sonnet no código.
+10. **Etapa 10, Estudo: materiais extras** (9 itens). Sonnet; F10.2 (animações) com Opus no plano.
+11. **Etapa 11, Painel: acompanhar e mandar tarefas** (6 itens; app e painel). Opus no plano, Sonnet no código.
+12. **Etapa 12, Painel: ferramentas do professor** (9 itens). Sonnet; F12.1 e F12.5 com Opus.
+13. **Etapa 13, Outros (decisões maiores)** (6 itens; mudam a arquitetura). Opus, só com o professor confirmando cada item.
+
+Continuam abertos fora da fila (dependem do professor): testes no celular, revisão da lição `9N1.5_l01`, preços e nomes dos temas da Loja, material da primeira avaliação e Fase 7.
+
 0. **Planejamento 2027 (validado em 04/12/2026)** em `materiais/planejamento-2027.md`: ano letivo inteiro pela matriz SAEB/BNCC; vira a especificação v4.0. Situação por fase:
 
    | Fase | Situação |

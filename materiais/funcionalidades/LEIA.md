@@ -5,7 +5,7 @@ Cada etapa é um arquivo. Cada item tem um código (F1.1, F1.2…), onde ver no 
 
 ## Regras
 
-- **Uma etapa por vez, e só quando o professor pedir.** Dentro da etapa, um item por vez (ou os itens pequenos juntos, se o professor quiser).
+- **Uma etapa por vez, na ordem da fila do `HANDOFF.md`** (o professor pôs todas na fila em 12/12/2026). Dentro da etapa, um item por vez (ou os itens pequenos juntos, se o professor quiser).
 - **Antes do código:** plano curto do item, validado pelo professor (em especial os marcados "Decidir").
 - **Prioridade:** a Etapa 2 do visual (16/12/2026) e as tarefas já abertas no `HANDOFF.md` vêm antes.
 - **Regras do app valem para tudo:** sem emojis (ícones SVG em `js/ui/icones*.js`), cores só por token (`css/tokens*.css`), visual V6 (céu e folha), arquivos com até 300 linhas, arquivo novo na lista `ARQUIVOS` do `sw.js`, subir `content_version` e `VERSAO`, testes e `node ferramentas/verificar.mjs`.
