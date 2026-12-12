@@ -3,11 +3,18 @@
 
 import { db } from './schema.js';
 import * as repo from './progress-repo.js';
-import { comprar, escolherTema, escolherAvatar, normalizarLoja, gastar } from '../motor/loja.js';
+import { comprar, escolherTema, escolherAvatar, normalizarLoja, creditarGratis, gastarDica } from '../motor/loja.js';
 import { nivelPorXp } from '../motor/gamification.js';
 import { hoje, isoLocal } from '../util/datas.js';
 
 export const obterLoja = async () => normalizarLoja(await repo.obterConfig('loja'));
+// Loja com as dicas grátis do dia já creditadas (grava só quando muda).
+export async function lojaDoDia() {
+  const antes = await obterLoja();
+  const loja = creditarGratis(antes, hoje());
+  if (loja !== antes && loja.gratis_em !== antes.gratis_em) await repo.definirConfig('loja', loja);
+  return loja;
+}
 
 export function aplicarTema(tema) {
   if (tema) document.documentElement.dataset.temaCeu = tema;
@@ -38,10 +45,12 @@ export async function usarTema(tema) {
   return loja;
 }
 
-// Usa uma dica (questão difícil): tira 1 do estoque e registra.
+// Usa uma dica (questão difícil): tira 1 (grátis primeiro, depois comprada) e registra.
 export async function usarDica(questaoId) {
-  await repo.definirConfig('loja', gastar(await obterLoja(), 'dicas'));
-  await repo.registrarEvento('dica_usada', { questao_id: questaoId });
+  const antes = await lojaDoDia();
+  const gratis = antes.dicas_gratis > 0;
+  await repo.definirConfig('loja', gastarDica(antes));
+  await repo.registrarEvento('dica_usada', { questao_id: questaoId, gratis });
 }
 
 export async function usarAvatar(id) {

@@ -31,7 +31,7 @@ export const AVATAR_PADRAO = 'foguete';
 
 const CAMPO_ESTOQUE = { dica: 'dicas', protecao: 'protecoes' };
 
-export const lojaVazia = () => ({ dicas: 0, protecoes: 0, temas: [], tema: null, avatares: [], avatar: null, compras: [] });
+export const lojaVazia = () => ({ dicas: 0, dicas_gratis: 0, gratis_em: null, protecoes: 0, temas: [], tema: null, avatares: [], avatar: null, compras: [] });
 export const normalizarLoja = (l) => ({ ...lojaVazia(), ...(l || {}), temas: [...(l?.temas || [])], avatares: [...(l?.avatares || [])], compras: [...(l?.compras || [])] });
 
 // Oferta do dia: um item com 20% de desconto, o mesmo para todos no mesmo dia (dia = 'AAAA-MM-DD').
@@ -78,8 +78,21 @@ export function escolherTema(loja, tema) {
 // Escolhe o símbolo do perfil (só os que tem).
 export const escolherAvatar = (loja, id) => { const l = normalizarLoja(loja); return avatarTem(l, id) ? { ...l, avatar: id } : l; };
 
+// Dicas grátis (F3.5): 2 por dia, acumulam até um limite. LIMITE PROVISÓRIO (o definitivo fica em "ideias futuras").
+export const DICAS_GRATIS_POR_DIA = 2;
+export const LIMITE_DICAS_GRATIS = 6;
+export const totalDicas = (loja) => { const l = normalizarLoja(loja); return l.dicas + l.dicas_gratis; };
+// Primeira vez no dia: credita as grátis (só uma vez por dia, mesmo se ficar vários dias sem abrir).
+export function creditarGratis(loja, dia) {
+  const l = normalizarLoja(loja);
+  if (l.gratis_em === dia) return l;
+  return { ...l, gratis_em: dia, dicas_gratis: Math.min(LIMITE_DICAS_GRATIS, l.dicas_gratis + DICAS_GRATIS_POR_DIA) };
+}
+// Gasta uma dica: primeiro as grátis, depois as compradas.
+export const gastarDica = (loja) => { const l = normalizarLoja(loja); return l.dicas_gratis > 0 ? { ...l, dicas_gratis: l.dicas_gratis - 1 } : gastar(l, 'dicas'); };
+
 // Dica: só em questão difícil de múltipla escolha, fora do simulado e da diagnóstica, com estoque.
-export const dicaPermitida = (q, origem, loja) => normalizarLoja(loja).dicas > 0 && q.tipo === 'multipla_escolha'
+export const dicaPermitida = (q, origem, loja) => totalDicas(loja) > 0 && q.tipo === 'multipla_escolha'
   && q.dificuldade === 'dificil' && !['simulado', 'diagnostica'].includes(origem);
 
 // Qual alternativa errada riscar: uma das 3 erradas, sempre a mesma para a mesma questão.

@@ -2,17 +2,17 @@
 // itens de estudo (dica, proteção da sequência) e temas do céu. Moeda só se ganha estudando.
 // Regras em js/motor/loja.js; gravação em js/db/loja-repo.js.
 
-import { ITENS, AVATARES, podeComprar, precoHoje, ofertaDoDia, avatarTem, avatarAtual } from '../motor/loja.js';
+import { ITENS, AVATARES, totalDicas, podeComprar, precoHoje, ofertaDoDia, avatarTem, avatarAtual } from '../motor/loja.js';
 import { nivelPorXp } from '../motor/gamification.js';
 import { obterProgresso } from '../db/progress-repo.js';
-import { obterLoja, comprarItem, usarTema, usarAvatar } from '../db/loja-repo.js';
+import { lojaDoDia, comprarItem, usarTema, usarAvatar } from '../db/loja-repo.js';
 import { hoje } from '../util/datas.js';
 import { esc, toast, abrirModal, formatarNumero } from './comum.js';
 import { ICONES } from './icones.js';
 import { avatar } from './avatares.js';
 
 function quanto(item, loja) {
-  if (item.id === 'dica') return `Você tem ${loja.dicas}`;
+  if (item.id === 'dica') return `Você tem ${totalDicas(loja)}`;
   if (item.id === 'protecao') return `Você tem ${loja.protecoes}`;
   return '';
 }
@@ -54,7 +54,7 @@ function cartaoItem(item, ctx, oferta = false) {
 }
 
 export async function render(container, params, ctxRota) {
-  const [progresso, loja] = await Promise.all([obterProgresso(), obterLoja()]);
+  const [progresso, loja] = await Promise.all([obterProgresso(), lojaDoDia()]);
   const dia = hoje();
   const ctx = { moedas: progresso.moedas || 0, nivel: nivelPorXp(progresso.xp_total || 0), loja, dia };
   const oferta = ITENS.find((i) => i.id === ofertaDoDia(dia));

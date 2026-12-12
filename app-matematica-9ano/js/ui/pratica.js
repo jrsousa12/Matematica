@@ -9,8 +9,8 @@ import { tocarSe } from './som.js';
 import { precisaAntes, telaAntes, ligarAntes } from './antes-missao.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao, htmlFeedback } from './questao-ui.js';
 import { lerSozinhoSeLigado } from './voz.js';
-import { dicaPermitida, alternativaRiscada } from '../motor/loja.js';
-import { obterLoja, usarDica } from '../db/loja-repo.js';
+import { dicaPermitida, alternativaRiscada, totalDicas } from '../motor/loja.js';
+import { lojaDoDia, usarDica } from '../db/loja-repo.js';
 import { ICONES } from './icones.js';
 import { permiteNovaTentativa, htmlPista, travarSemRevelar, ligarPista, reabrirQuestao } from './nova-tentativa.js';
 import { avaliarResposta } from '../motor/avaliar.js';
@@ -68,13 +68,13 @@ function telaQuestao(sessao, questao, titulos) {
     </div>`;
 }
 
-// Dica comprada na Loja (V6.7): só em questão difícil de múltipla escolha, fora de prova; risca uma errada.
+// Dica grátis do dia ou comprada na Loja (V6.7, F3.5): só em questão difícil de múltipla escolha, fora de prova; risca uma errada.
 async function oferecerDica(container, sessao, questao) {
-  const loja = await obterLoja();
+  const loja = await lojaDoDia();
   if (sessoes.semCorrecao(sessao) || !dicaPermitida(questao, sessao.tipo, loja)) return;
   const cartao = container.querySelector('.card--questao');
   cartao.insertAdjacentHTML('beforeend', `<button class="botao botao--fantasma botao--compacto botao-dica" id="usar-dica">
-    <span aria-hidden="true">${ICONES.dica || ''}</span> Usar uma dica (você tem ${loja.dicas})</button>`);
+    <span aria-hidden="true">${ICONES.dica || ''}</span> Usar uma dica (você tem ${totalDicas(loja)})</button>`);
   const botao = cartao.querySelector('#usar-dica');
   botao.addEventListener('click', async () => {
     const alvo = cartao.querySelector(`.alternativa[data-valor="${alternativaRiscada(questao)}"]`);

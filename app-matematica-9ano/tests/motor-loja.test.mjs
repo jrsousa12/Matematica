@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ITENS, lojaVazia, podeComprar, comprar, escolherTema, dicaPermitida, alternativaRiscada, ofertaDoDia, precoHoje, gastar, AVATARES, avatarTem, avatarAtual, escolherAvatar } from '../js/motor/loja.js';
+import { ITENS, lojaVazia, podeComprar, comprar, escolherTema, dicaPermitida, alternativaRiscada, ofertaDoDia, precoHoje, gastar, AVATARES, avatarTem, avatarAtual, escolherAvatar, creditarGratis, gastarDica, totalDicas, LIMITE_DICAS_GRATIS } from '../js/motor/loja.js';
 
 const item = (id) => ITENS.find((i) => i.id === id);
 const dia = '2027-02-15';
@@ -60,4 +60,19 @@ test('símbolos do perfil: 3 de graça, os outros se compram; só usa o que tem'
   assert.equal(avatarAtual(r.loja), 'cometa');
   assert.ok(!podeComprar(av('cometa'), { moedas: 100, nivel: 1, loja: r.loja, dia }).ok);
   assert.ok(!ITENS.some((i) => i.tipo === 'avatar'));
+});
+
+test('dicas grátis: 2 por dia, uma vez por dia, acumulam até o limite, grátis gastam primeiro', () => {
+  let l = creditarGratis(lojaVazia(), '2027-02-15');
+  assert.equal(l.dicas_gratis, 2);
+  assert.equal(creditarGratis(l, '2027-02-15').dicas_gratis, 2);
+  l = creditarGratis(l, '2027-02-16');
+  assert.equal(l.dicas_gratis, 4);
+  for (let d = 17; d < 25; d++) l = creditarGratis(l, `2027-02-${d}`);
+  assert.equal(l.dicas_gratis, LIMITE_DICAS_GRATIS);
+  const g = gastarDica({ ...l, dicas: 3 });
+  assert.equal(g.dicas_gratis, LIMITE_DICAS_GRATIS - 1);
+  assert.equal(g.dicas, 3);
+  assert.equal(gastarDica({ dicas: 3, dicas_gratis: 0 }).dicas, 2);
+  assert.equal(totalDicas({ dicas: 3, dicas_gratis: 2 }), 5);
 });
