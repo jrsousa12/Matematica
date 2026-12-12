@@ -43,6 +43,7 @@ ok((await page.locator('figure.figura svg').count()) === 1, 'figura SVG aparece 
 // ---- Lição em telas, exercício guiado no meio e ficha-resumo
 await A.abrir('#/habilidade/9N1.5');
 ok((await page.locator('a[href^="#/licao/"]').count()) >= 1, 'página da habilidade lista as lições');
+ok((await page.locator('.banco__barra[role=progressbar]').count()) === 1 && /Banco de questões: \d+ de \d+/.test(await page.locator('.banco__texto').innerText()), 'habilidade mostra a barra do banco de questões (F3.6)');
 await A.abrir('#/licao/b01');
 ok(/tela 1 de/i.test(await page.locator('.rotulo').first().innerText()), 'lição abre na tela 1');
 let guiada = false;

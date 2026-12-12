@@ -18,6 +18,16 @@ function anel(h) {
     <polygon class="estrela__corpo" points="${ponta(60, 60, 30)}"/></svg>`;
 }
 
+// Barra do banco (F3.6): cobertura de questões acertadas de primeira, diferente do anel de domínio.
+function barraBanco(b) {
+  if (!b.total) return '';
+  const texto = b.completo ? 'Banco completo' : `Banco de questões: ${b.acertadas} de ${b.total} acertadas de primeira`;
+  return `<div class="banco" role="group" aria-label="${texto}">
+    <p class="pequeno banco__texto">${b.completo ? `<span aria-hidden="true">${ICONES.certo || ''}</span> ` : ''}${texto}</p>
+    <div class="banco__barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${b.percentual}">
+      <span class="banco__cheio${b.completo ? ' banco__cheio--completo' : ''}" style="width:${b.percentual}%"></span></div></div>`;
+}
+
 function caminho(rotulo, detalhe, icone, attrs, classe = 'botao--secundario') {
   return `<${attrs.startsWith('href') ? 'a' : 'button'} class="botao ${classe} caminho" ${attrs}>
     <span class="caminho__icone" aria-hidden="true">${icone || ''}</span><span>${rotulo}</span><small>${detalhe}</small>
@@ -41,6 +51,7 @@ export async function render(container, params, { navegar }) {
           </div>
         </div>
         <p class="hab-cab__dominio"><strong>${dominio}</strong> · ${NOME_SITUACAO[h.situacao]}</p>
+        ${barraBanco(h.banco)}
         ${ultimas ? `<p class="pequeno suave">${ultimas}${h.revisoes ? ` · ${h.revisoes} em revisão` : ''}</p>` : ''}
         ${h.situacao === 'reforco' ? '<p class="pequeno">Dica: reveja a lição antes de treinar.</p>' : ''}
       </section>

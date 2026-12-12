@@ -40,3 +40,10 @@
 .caminho { display: grid; justify-items: center; gap: 2px; width: auto; padding: var(--esp-3) var(--esp-1); min-height: 104px; text-align: center; }
 .caminho small { font-family: var(--fonte); font-size: 0.72rem; font-weight: 400; opacity: 0.85; }
 .caminho__icone .icone { width: 30px; height: 30px; }
+
+/* Banco de questões (F3.6): barra reta, para não parecer com o anel de domínio */
+.banco { display: grid; gap: var(--esp-1); }
+.banco__texto { margin: 0; display: flex; align-items: center; gap: var(--esp-1); }
+.banco__barra { height: 10px; border-radius: 999px; background: var(--cor-borda); overflow: hidden; }
+.banco__cheio { display: block; height: 100%; border-radius: 999px; background: var(--cor-primaria); }
+.banco__cheio--completo { background: var(--cor-sucesso, var(--cor-primaria)); }

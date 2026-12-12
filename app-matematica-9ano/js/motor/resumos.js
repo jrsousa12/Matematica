@@ -6,6 +6,7 @@ import { diferencaDias } from '../util/datas.js';
 import { progressoNivel, BADGES } from './gamification.js';
 import { situacaoStreak } from './streak.js';
 import { percentualRecente } from './dominio.js';
+import { progressoBanco } from './banco.js';
 import { vencidas } from './revisao.js';
 import { habilidadeAtual } from './liberacao.js';
 import { montarMissao, bimestresComDiagnostica } from './missao.js';
@@ -72,7 +73,8 @@ export async function resumoMapa() {
     const d = resumoDominio(dom.get(h.codigo));
     let situacao = 'fechada';
     if (aberta) situacao = n === 0 ? 'em_breve' : d.situacao;
-    return { ...h, situacao, aberta, questoes: n, temLicao: licoes.some((l) => l.habilidade === h.codigo),
+    const doBanco = estado.questoes.filter((q) => q.habilidade === h.codigo && q.uso !== 'diagnostica' && q.ativa !== false);
+    return { ...h, situacao, aberta, questoes: n, banco: progressoBanco(doBanco, estado.respostas.filter((r) => r.habilidade === h.codigo)), temLicao: licoes.some((l) => l.habilidade === h.codigo),
       percentual: d.percentual, medalha: d.medalha, respondidas: d.respondidas, ultimas: d.ultimas, certasUltimas: d.certasUltimas };
   });
   const numeros = [...new Set(itens.map((i) => i.bimestre))].sort((a, b) => a - b);
