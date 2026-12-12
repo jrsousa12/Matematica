@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.10.0';
+const VERSAO = 'mat9-v1.11.0';
 
 const ARQUIVOS = [
   './',
@@ -85,6 +85,8 @@ const ARQUIVOS = [
   'js/ui/visual.js',
   'js/ui/mapa.js',
   'js/ui/habilidade.js',
+  'js/ui/caderno.js',
+  'js/motor/caderno.js',
   'js/ui/ficha.js',
   'js/ui/questao-ui.js',
   'js/ui/restaurar.js',

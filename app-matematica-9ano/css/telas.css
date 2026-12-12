@@ -116,3 +116,7 @@
 /* Tamanho da letra (Perfil): três botões lado a lado; o escolhido fica azul */
 .opcoes-letra { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-2); }
 .opcoes-letra .botao[aria-pressed="true"] { background: var(--botao-fundo); color: var(--cor-sobre-primaria); border-color: transparent; }
+
+/* Caderno de erros (F3.1) */
+.erro-caderno summary { cursor: pointer; font-weight: 600; padding: var(--esp-2) 0; }
+.erro-caderno[open] summary { margin-bottom: var(--esp-2); }

@@ -10,6 +10,7 @@ import * as pratica from './ui/pratica.js';
 import * as resultado from './ui/resultado.js';
 import * as perfil from './ui/perfil.js';
 import * as configuracoes from './ui/configuracoes.js';
+import * as caderno from './ui/caderno.js';
 import * as loja from './ui/loja.js';
 import * as sobre from './ui/sobre.js';
 import * as tour from './ui/tour.js';
@@ -28,6 +29,7 @@ const ROTAS = {
   resultado: { modulo: resultado, titulo: 'Resultado', barra: false },
   loja: { modulo: loja, titulo: 'Loja', barra: true, aba: 'loja' },
   perfil: { modulo: perfil, titulo: 'Perfil', barra: true, aba: 'perfil' },
+  caderno: { modulo: caderno, titulo: 'Caderno de erros', barra: true, aba: 'perfil' },
   sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' }
 };

@@ -6,6 +6,7 @@ import * as repo from '../db/progress-repo.js';
 import * as hab from '../db/hab-repo.js';
 import { hoje, isoLocal } from '../util/datas.js';
 import { novoId } from '../util/ids.js';
+import { montarTreinoErros } from './caderno.js';
 import { montarMissao, montarTreino, escolherDesafio, montarDiagnostica } from './missao.js';
 import { registrarResposta } from './dominio.js';
 import { processarResposta, novaHabilidade } from './revisao.js';
@@ -43,6 +44,13 @@ export async function iniciarTreino(habilidade) {
   const atual = await repo.obterSessaoAtual();
   if (atual) return atual;
   return criarSessao('treino', montarTreino(await hab.carregarEstado(), habilidade));
+}
+
+// Caderno de erros (F3.1): sessão de treino só com as questões que estão na fila de revisão.
+export async function iniciarTreinoErros() {
+  const atual = await repo.obterSessaoAtual();
+  if (atual) return atual;
+  return criarSessao('treino', montarTreinoErros(await hab.carregarEstado()));
 }
 
 export async function desafioDisponivel() {

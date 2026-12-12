@@ -11,6 +11,7 @@ import { ICONES } from './icones.js';
 import { cartaoSobre } from './sobre.js';
 import { nomeDoNivel } from './visual.js';
 import { avatar } from './avatares.js';
+import { listarRevisao } from '../db/hab-repo.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
 
@@ -82,7 +83,8 @@ async function abrirExportacao(aoConcluir) {
 }
 
 export async function render(container, params, ctx) {
-  const [r, mapa, loja] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja()]);
+  const [r, mapa, loja, fila] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), listarRevisao()]);
+  const erros = fila.filter((f) => f.tipo_item === 'questao').length;
   const nome = nomeDoNivel(r.nivel.nivel);
   const ultima = r.exportacao.ultima_exportacao;
   container.innerHTML = `
@@ -109,6 +111,12 @@ export async function render(container, params, ctx) {
         <h2>Seu céu</h2>
         ${htmlCeuMini(mapa.bimestres)}
         <a class="botao botao--secundario botao--compacto" href="#/mapa">Ver o mapa</a>
+      </section>
+
+      <section class="card pilha-sm">
+        <h2>Caderno de erros</h2>
+        <p class="pequeno suave">${erros ? `${erros} ${erros === 1 ? 'questão para rever' : 'questões para rever'}, com a resposta e a explicação.` : 'Nenhum erro por enquanto.'}</p>
+        <a class="botao botao--secundario botao--compacto" href="#/caderno">Abrir o caderno</a>
       </section>
 
       <section class="card pilha-sm">
