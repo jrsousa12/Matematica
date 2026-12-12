@@ -12,6 +12,8 @@ import * as perfil from './ui/perfil.js';
 import * as configuracoes from './ui/configuracoes.js';
 import * as caderno from './ui/caderno.js';
 import * as loja from './ui/loja.js';
+import * as glossario from './ui/glossario.js';
+import * as colinhas from './ui/colinhas.js';
 import * as sobre from './ui/sobre.js';
 import * as tour from './ui/tour.js';
 import { htmlCarregando, htmlErro } from './ui/estados.js';
@@ -30,6 +32,8 @@ const ROTAS = {
   loja: { modulo: loja, titulo: 'Loja', barra: true, aba: 'loja' },
   perfil: { modulo: perfil, titulo: 'Perfil', barra: true, aba: 'perfil' },
   caderno: { modulo: caderno, titulo: 'Caderno de erros', barra: true, aba: 'perfil' },
+  glossario: { modulo: glossario, titulo: 'Glossário', barra: true, aba: 'perfil' },
+  colinhas: { modulo: colinhas, titulo: 'Minhas colinhas', barra: true, aba: 'perfil' },
   sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' }
 };

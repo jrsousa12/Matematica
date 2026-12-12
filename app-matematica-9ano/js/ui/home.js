@@ -7,6 +7,7 @@ import { ICONES } from './icones.js';
 import { nomeDoNivel } from './visual.js';
 import { cardMini, cardCodigo, ligarSimulados } from './home-simulado.js';
 import { cartaoInstalarHome, ligarAparelho } from './aparelho.js';
+import { cardCuriosidade } from './curiosidade.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
 
 const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio',
@@ -148,11 +149,12 @@ function lousa(r) {
 
 export async function render(container, params, { navegar }) {
   const [r, miniLivre] = await Promise.all([resumoHome(), miniDaSemanaDisponivel()]);
+  const curiosidade = await cardCuriosidade(r);
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
   container.innerHTML = `
     <div class="pilha grade-home">
       <div class="pilha">${lousa(r)}</div>
-      <div class="pilha">${cartaoInstalarHome()}${cardExportacao(r)}${cardDiagnostica(r)}${cardDesafio(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}</div>
+      <div class="pilha">${cartaoInstalarHome()}${cardExportacao(r)}${cardDiagnostica(r)}${cardDesafio(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${curiosidade}</div>
     </div>`;
 
   ligarSimulados(container, navegar);

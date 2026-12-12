@@ -1,0 +1,28 @@
+{
+"versao": "2027.0.1",
+"nota": "PROPOSTA do Claude, aguardando revisão do professor (F4.5). Cada curiosidade: id, texto, bimestre (opcional) e habilidade (opcional). Sem habilidade nem bimestre vale para qualquer dia.",
+"curiosidades": [
+{ "id": "c01", "texto": "O sinal de igual (=) foi inventado em 1557 por Robert Recorde, que achou que duas linhas paralelas eram o melhor símbolo para \"é a mesma coisa que\"." },
+{ "id": "c02", "texto": "O zero demorou séculos para ser aceito como número. Os matemáticos da Índia foram os primeiros a tratá-lo assim, por volta do século VII." },
+{ "id": "c03", "texto": "O número π tem infinitas casas decimais e nunca se repete em padrão. Já se calcularam trilhões delas, e ainda assim ele nunca termina." },
+{ "id": "c04", "texto": "Um número é divisível por 3 quando a soma de seus algarismos é divisível por 3. Por exemplo, 4.563: 4 + 5 + 6 + 3 = 18, que é múltiplo de 3." },
+{ "id": "c05", "texto": "Os números que usamos (0, 1, 2, ..., 9) vieram da Índia, passaram pelos árabes e chegaram à Europa. Por isso se chamam algarismos indo-arábicos." },
+{ "id": "c06", "texto": "Multiplicar por 9 tem um truque: a soma dos algarismos do resultado (até 10 × 9) sempre dá 9. Veja: 9 × 4 = 36, e 3 + 6 = 9.", "bimestre": 1 },
+{ "id": "c07", "texto": "Os números negativos foram usados na China há mais de 2 mil anos, para representar dívidas. Na Europa, só foram aceitos de verdade muito tempo depois.", "habilidade": "9N1.5" },
+{ "id": "c08", "texto": "Multiplicar dois números negativos dá um positivo. Pense assim: tirar uma dívida de alguém (negativo) é um ganho (positivo) para ele.", "habilidade": "9N1.5" },
+{ "id": "c09", "texto": "A palavra \"porcentagem\" vem de \"por cento\". Os romanos já calculavam impostos de \"centésimas partes\" muito antes de existir o símbolo %.", "habilidade": "9N2.3" },
+{ "id": "c10", "texto": "Aumentar 50% e depois diminuir 50% não volta ao valor inicial: 100 vira 150 e depois 75. As porcentagens sempre incidem sobre o valor do momento.", "habilidade": "9N2.3" },
+{ "id": "c11", "texto": "As frações já eram usadas no Egito antigo. Os egípcios escreviam quase tudo como soma de frações com numerador 1, como 1/2 + 1/4.", "habilidade": "9N1.8" },
+{ "id": "c12", "texto": "Uma pizza dividida em 8 fatias iguais: 2 fatias são 2/8, e isso é o mesmo que 1/4 da pizza. Frações equivalentes aparecem na cozinha todo dia.", "habilidade": "9N1.8" },
+{ "id": "c13", "texto": "O resultado de 0,1 + 0,2 nos computadores nem sempre é exatamente 0,3, porque eles guardam os números em base 2. Na sua folha de papel, é 0,3 mesmo.", "bimestre": 1 },
+{ "id": "c14", "texto": "O número 1 não é primo nem composto. O 2 é o único primo par. Já foram encontrados primos com milhões de algarismos.", "bimestre": 1 },
+{ "id": "c15", "texto": "A palavra \"álgebra\" vem de al-jabr, título de um livro do matemático Al-Khwarizmi, do século IX. Dele vem também a palavra \"algoritmo\".", "bimestre": 2 },
+{ "id": "c16", "texto": "A média de uma turma pode dar um número que nenhum aluno tirou. Por isso, para entender os dados, vale olhar também a mediana e a moda.", "bimestre": 2 },
+{ "id": "c17", "texto": "Os pontos do plano cartesiano levam o nome de René Descartes, filósofo e matemático francês do século XVII, que uniu álgebra e geometria.", "bimestre": 2 },
+{ "id": "c18", "texto": "O Teorema de Pitágoras já era conhecido pelos babilônios mais de mil anos antes de Pitágoras. Os egípcios usavam cordas com nós em 3, 4 e 5 para fazer ângulos retos.", "bimestre": 3 },
+{ "id": "c19", "texto": "Os favos de mel das abelhas são hexágonos regulares. Esse formato cobre o espaço sem deixar vão e gasta a menor quantidade de cera.", "bimestre": 3 },
+{ "id": "c20", "texto": "A soma dos ângulos internos de qualquer triângulo dá 180°, seja ele pequeno como um esquadro ou grande como um terreno.", "bimestre": 3 },
+{ "id": "c21", "texto": "Dobrar o lado de um quadrado quadruplica a sua área. Dobrar a aresta de um cubo multiplica o volume por 8.", "bimestre": 4 },
+{ "id": "c22", "texto": "Um litro equivale a um cubo de 10 cm de aresta: 1 dm³. É por isso que 1 L de água enche uma caixa de 10 cm × 10 cm × 10 cm.", "bimestre": 4 }
+]
+}

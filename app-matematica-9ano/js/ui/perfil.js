@@ -120,6 +120,13 @@ export async function render(container, params, ctx) {
       </section>
 
       <section class="card pilha-sm">
+        <h2>Para estudar</h2>
+        <p class="pequeno suave">As fichas das habilidades abertas e os termos do ano, com explicação curta.</p>
+        <a class="botao botao--secundario botao--compacto" href="#/colinhas">Minhas colinhas</a>
+        <a class="botao botao--secundario botao--compacto" href="#/glossario">Glossário</a>
+      </section>
+
+      <section class="card pilha-sm">
         <h2>Enviar progresso ao professor</h2>
         <p class="pequeno suave">${ultima
     ? `Última exportação: ${formatarDiaBr(ultima)} (${r.exportacao.total_exportacoes} no total).`

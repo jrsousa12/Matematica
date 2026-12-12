@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { lerConteudo } from './leitor.mjs';
 import { conferirQuestao } from './regras-questao.mjs';
+import { problemasDoLeiaMais, conferirLicao as conferirLicaoNova } from './regras-licao.mjs';
 import { conferirConjunto, conferirLicao, conferirLicoes } from './regras-conjunto.mjs';
 import { lerListaQuestoes, lerEncaixe, converterQuestao, converterLicao, juntar } from './migracao.mjs';
 
@@ -137,4 +138,16 @@ test('migração: encaixe, conversão de questão e lição, junção sem duplic
   const junto = juntar([nova], [{ id: 'b01_q01' }, { id: '9N1.5_q001' }]);
   assert.deepEqual(junto.map((q) => q.id), ['b01_q01', '9N1.5_q001']);
   assert.equal(junto[0], nova, 'a antiga é substituída pela conversão nova');
+});
+
+test('leia_mais (F4.6): lista de 1 a 8 parágrafos, até 350 palavras, destaque bem fechado', () => {
+  assert.deepEqual(problemasDoLeiaMais(['Um texto curto.', 'Outro [[trecho]] destacado.']), []);
+  assert.ok(problemasDoLeiaMais('texto solto').length);
+  assert.ok(problemasDoLeiaMais([]).length);
+  assert.ok(problemasDoLeiaMais(['ok', '']).length);
+  assert.ok(problemasDoLeiaMais(['um [[aberto']).length);
+  assert.ok(problemasDoLeiaMais([Array(351).fill('a').join(' ')])[0].includes('máximo 350'));
+  const lic = { id: 'b01', habilidade: '9N1.5', titulo: 'T', provisoria: true, telas: [{ tipo: 'ideia', texto: 'a' }], leia_mais: [] };
+  assert.ok(conferirLicaoNova(lic, ctx).some((p) => p.includes('leia_mais')));
+  assert.equal(conferirLicaoNova({ ...lic, leia_mais: ['ok'] }, ctx).some((p) => p.includes('leia_mais')), false);
 });

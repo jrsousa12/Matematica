@@ -7,6 +7,7 @@ import { corpoQuestao } from './questao-ui.js';
 import { ICONES } from './icones.js';
 import { esc } from './comum.js';
 import { botaoOuvir } from './voz.js';
+import { botaoLeiaMais } from './leia-mais.js';
 
 // Alto-falante (F2.1) no canto da tela: lê os trechos com [data-falar].
 const ouvir = () => `<div class="ouvir-licao">${botaoOuvir('Ouvir esta tela')}</div>`;
@@ -52,6 +53,7 @@ function fim(licao) {
   return `<section class="card folha-licao pilha-sm tela-licao tela-licao--fim">${f?.topicos?.length ? ouvir() : ''}
     <h2>${f?.topicos?.length ? 'Resumo' : 'Fim da lição'}</h2>
     ${resumo}
+    ${botaoLeiaMais(licao)}
     <a class="botao botao--secundario" href="#/ficha/${esc(licao.habilidade)}">${f?.topicos?.length ? 'Ver a ficha completa' : 'Ver a ficha-resumo'}</a>
   </section>`;
 }

@@ -15,6 +15,7 @@ import { ICONES } from './icones.js';
 import { permiteNovaTentativa, htmlPista, travarSemRevelar, ligarPista, reabrirQuestao } from './nova-tentativa.js';
 import { avaliarResposta } from '../motor/avaliar.js';
 import { podeRever, botaoAnterior, ligarAnterior } from './rever-anterior.js';
+import { ligarReveja } from './reveja.js';
 
 const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
   mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado' };
@@ -123,6 +124,7 @@ export async function render(container, params, { navegar }) {
     const mostrar = (bruto2, rr) => {
       marcarCorrecao(container, questao, bruto2, rr.correta, r.certa);
       area.innerHTML = htmlFeedback(questao, rr, bruto2, terminou);
+      if (!rr.correta) ligarReveja(area, questao); // F4.1
       container.querySelector('#sair').classList.add('oculto');
       container.querySelector('#ver-anterior')?.parentElement.classList.add('oculto');
       const proxima = area.querySelector('#proxima');

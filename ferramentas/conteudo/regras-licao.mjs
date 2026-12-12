@@ -7,6 +7,7 @@
 //   { tipo: "exemplo", titulo, enunciado, passos[] }      (o número que muda vai entre [[ ]]: "7 + 5 = [[12]]")
 //   { tipo: "atencao", erro, certo }                       (o erro comum e o jeito certo, até 40 palavras cada)
 //   { tipo: "guiado", questao, dica }                      (questão sem id, regras do tipo; não vale XP)
+// Campo opcional "leia_mais" (F4.6): lista de 1 a 8 parágrafos (até 350 palavras no total) para quem quer aprofundar; o app mostra no botão "Quero ler mais".
 // A tela "resumo" não se escreve: o app monta a partir da ficha.
 // Ficha: { topicos: [3 a 5], exemplo: { enunciado, resposta }, cuidado }.
 // Lição provisória (convertida das 10 atuais) pode ficar sem guiado e sem ficha até a Fase 7.
@@ -56,8 +57,17 @@ export function problemasDaFicha(f) {
   return p;
 }
 
+export function problemasDoLeiaMais(v) {
+  if (!Array.isArray(v) || !v.length || v.length > 8 || !v.every(texto)) return ['"leia_mais" precisa ser uma lista de 1 a 8 parágrafos'];
+  const total = v.reduce((n, t) => n + palavras(t), 0);
+  const p = total > 350 ? [`"leia_mais" com ${total} palavras (máximo 350)`] : [];
+  v.forEach((t) => problemasDeDestaque(t).forEach((e) => p.push(`leia_mais: ${e}`)));
+  return p;
+}
+
 export function conferirLicao(l, ctx) {
   const p = [];
+  if (l.leia_mais !== undefined) p.push(...problemasDoLeiaMais(l.leia_mais));
   if (!ctx.habilidades.has(l.habilidade)) p.push(`habilidade "${l.habilidade}" não está na matriz nem no indice.json`);
   if (l.habilidadeDoArquivo && l.habilidade !== l.habilidadeDoArquivo) p.push(`está no arquivo ${l.arquivo}, mas a habilidade é ${l.habilidade}`);
   if (!texto(l.id)) p.push('sem "id"');

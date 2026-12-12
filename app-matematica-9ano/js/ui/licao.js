@@ -12,6 +12,8 @@ import { ligarQuestao, marcarCorrecao } from './questao-ui.js';
 import { htmlPista, travarSemRevelar, ligarPista } from './nova-tentativa.js';
 import { htmlTela, htmlCorrecaoGuiada } from './licao-telas.js';
 import { esc } from './comum.js';
+import { sublinharTermos } from './termo.js';
+import { ligarLeiaMais } from './leia-mais.js';
 
 const X = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>';
 const parado = () => document.documentElement.dataset.animacoes === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -87,6 +89,8 @@ export async function render(container, params) {
       </article>`;
     const area = container.querySelector('.tela-licao');
     if (t.tipo === 'exemplo') ligarExemplo(area);
+    if (t.tipo !== 'guiado') sublinharTermos(area); // F4.2: termos do glossário tocáveis
+    if (t.tipo === 'fim') ligarLeiaMais(container, licao); // F4.6
     // no guiado o amarelo é o Conferir; o Continuar só fica amarelo depois da correção (um amarelo por tela)
     if (t.tipo === 'guiado') ligarGuiado(area, t.questao, () => container.querySelector('#avancar')?.classList.remove('botao--secundario'), () => mostrar());
     container.querySelector('#voltar').addEventListener('click', () => { n -= 1; mostrar(); window.scrollTo(0, 0); });

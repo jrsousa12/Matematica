@@ -4,21 +4,14 @@
 
 import { listarLicoesHab, listarHabilidades } from '../db/hab-repo.js';
 import { dadosFicha } from '../motor/ficha.js';
-import { destacar } from '../motor/licao.js';
 import { salvarFichaComoImagem } from './ficha-imagem.js';
-import { ICONES } from './icones.js';
+import { corpoFicha } from './ficha-corpo.js';
 import { esc, toast } from './comum.js';
 
 function cartao(l, d) {
-  const exemplos = d.exemplos.map((e) => `<div class="ficha-exemplo">
-      <span class="rotulo">Exemplo</span><p>${e.enunciado}</p>
-      ${e.resposta ? `<p class="ficha-exemplo__resposta">Resposta: ${e.resposta}</p>` : ''}</div>`).join('');
   return `<section class="card folha-licao pilha-sm ficha-estudo">
     <h2>${esc(d.titulo)}</h2>
-    <ul class="resumo-licao">${d.topicos.map((t) => `<li>${destacar(t)}</li>`).join('')}</ul>
-    ${exemplos}
-    ${d.cuidado ? `<div class="atencao__caixa atencao__caixa--erro"><span aria-hidden="true">${ICONES.cuidado}</span>
-      <p><strong>Cuidado com</strong><br>${destacar(d.cuidado)}</p></div>` : ''}
+    ${corpoFicha(d)}
     <a class="botao botao--fantasma botao--compacto" href="#/licao/${esc(l.id)}">Reabrir a lição</a></section>`;
 }
 

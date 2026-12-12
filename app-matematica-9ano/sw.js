@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.16.0';
+const VERSAO = 'mat9-v1.17.0';
 
 const ARQUIVOS = [
   './',
@@ -104,6 +104,18 @@ const ARQUIVOS = [
   'js/ui/tour.js',
   'js/ui/pratica.js',
   'js/ui/rever-anterior.js',
+  'js/ui/ficha-corpo.js',
+  'js/ui/reveja.js',
+  'js/motor/reveja.js',
+  'js/ui/termo.js',
+  'js/ui/glossario.js',
+  'js/motor/glossario.js',
+  'js/ui/colinhas.js',
+  'js/motor/colinhas.js',
+  'js/ui/curiosidade.js',
+  'js/motor/curiosidade.js',
+  'js/ui/leia-mais.js',
+  'js/util/extras.js',
   'js/ui/nova-tentativa.js',
   'js/ui/som.js',
   'js/ui/antes-missao.js',
@@ -138,6 +150,8 @@ const ARQUIVOS = [
   'js/data/licoes-lote3.json',
   'js/data/questoes-lote3.json',
   'js/data/calendario.json',
+  'js/data/glossario.json',
+  'js/data/curiosidades.json',
   'js/data/2027/indice.json',
   'js/data/2027/bimestre-1.json',
   'js/data/2027/bimestre-2.json',
