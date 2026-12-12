@@ -63,3 +63,22 @@ export function gravarPreferencia(nome, ligado) {
   try { localStorage.setItem(PREFERENCIAS[nome].chave, ligado ? 'sim' : 'nao'); } catch (e) { /* vale só nesta visita */ }
   return Boolean(ligado);
 }
+
+// Tema (F1.2): 'auto' segue o celular (padrão), 'claro' ou 'escuro'. Vale para os 3 visuais (decisão de 12/12/2026).
+const CHAVE_TEMA = 'mat9_tema';
+export const TEMAS = ['auto', 'claro', 'escuro'];
+
+export function lerTema() {
+  try {
+    const v = localStorage.getItem(CHAVE_TEMA);
+    return TEMAS.includes(v) ? v : 'auto';
+  } catch (e) {
+    return 'auto';
+  }
+}
+
+export function gravarTema(valor) {
+  const v = TEMAS.includes(valor) ? valor : 'auto';
+  try { localStorage.setItem(CHAVE_TEMA, v); } catch (e) { /* vale só nesta visita */ }
+  return v;
+}

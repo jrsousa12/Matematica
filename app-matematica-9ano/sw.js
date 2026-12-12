@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.7.3';
+const VERSAO = 'mat9-v1.7.4';
 
 const ARQUIVOS = [
   './',
@@ -15,7 +15,9 @@ const ARQUIVOS = [
   'vendor/dexie.min.js',
   'css/fontes.css',
   'css/tokens.css',
+  'css/tokens-escuro.css',
   'css/tokens-ceu.css',
+  'css/tokens-ceu-escuro.css',
   'fontes/lexend.woff2',
   'fontes/lilita-one.woff2',
   'fontes/OFL-lexend.txt',
@@ -33,6 +35,8 @@ const ARQUIVOS = [
   'css/telas-grandes.css',
   'css/visual-ceu.css',
   'css/configuracoes.css',
+  'css/contraste-escuro.css',
+  'js/ui/aparelho.js',
   'js/app.js',
   'js/router.js',
   'js/util/datas.js',

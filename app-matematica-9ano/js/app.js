@@ -6,7 +6,8 @@ import { carregarConteudo2027 } from './db/seed-2027.js';
 import { obterPerfil } from './db/progress-repo.js';
 import { rotinaDiaria } from './motor/sessao-fim.js';
 import { iniciarRouter, renderizar } from './router.js';
-import { aplicarLetra, aplicarPreferencias } from './ui/ajustes.js';
+import { aplicarLetra, aplicarPreferencias, aplicarTema } from './ui/ajustes.js';
+import { captarPedidoDeInstalacao } from './ui/aparelho.js';
 import { aplicarVisual } from './ui/visual.js';
 import { aplicarTemaGuardado } from './db/loja-repo.js';
 import { observarRedeEAtualizacao } from './ui/estados.js';
@@ -47,6 +48,8 @@ function observarViradaDeDia() {
 async function boot() {
   aplicarVisual();
   aplicarLetra();
+  aplicarTema();
+  captarPedidoDeInstalacao();
   aplicarPreferencias();
   registrarComAvisoDeVersao();
   observarRedeEAtualizacao();

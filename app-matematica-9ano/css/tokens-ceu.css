@@ -99,42 +99,7 @@
   --fig-suave: #e3f6fd;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root[data-visual="ceu"] {
-    --cor-fundo: #111637;
-    --cor-grade: rgba(140, 170, 255, 0.06);
-    --cor-superficie: #161c44;
-    --cor-superficie-2: #1f2757;
-    --cor-borda: #2b3470;
-    --folha-texto: #e8ecff;
-    --folha-texto-suave: #9aa6d9;
-    --folha-primaria: #8ee3ff;
-    --cor-texto: var(--folha-texto);
-    --cor-texto-suave: var(--folha-texto-suave);
-    --cor-primaria: var(--folha-primaria);
-    --cor-contorno: #05081e;
-    --cor-primaria-forte: #b8eeff;
-    --cor-primaria-suave: #1d2f5e;
-    --botao-2-fundo: #1f2757;
-    --botao-2-texto: #e8ecff;
-    --cor-sucesso: #7dffb5;
-    --cor-sucesso-suave: #163a2c;
-    --cor-erro: #ffa197;
-    --cor-erro-suave: #45201d;
-    --cor-alerta: #f2c45a;
-    --cor-alerta-suave: #3d3012;
-    --cor-xp: #c4b0ff;
-    --cor-streak: #ffb784;
-    --cor-moeda: #f0cf5a;
-    --bim-1-texto: #8ee3ff;
-    --bim-2-texto: #c4b0ff;
-    --bim-3-texto: #7be8c4;
-    --bim-4-texto: #ffb784;
-    --fig-destaque: #8ee3ff;
-    --fig-preenche: #2a6f8f;
-    --fig-suave: #1d2f5e;
-  }
-}
+/* Tema escuro: em tokens-ceu-escuro.css (ligado pelo aparelho ou pela escolha em Configurações; js/ui/ajustes.js). */
 
 /* Temas do céu comprados na Loja (V6.7): só trocam as 3 cores do céu (sempre escuras: o texto claro segue legível) */
 :root[data-visual="ceu"] {

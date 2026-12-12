@@ -1,7 +1,9 @@
-// Configurações (V6.2b e V6.8), aberta pela engrenagem do Perfil: letra, som, vibração, animações e alto contraste.
+// Configurações (V6.2b e V6.8), aberta pela engrenagem do Perfil: letra, tema, som, vibração, animações, alto contraste,
+// instalar o app e tela cheia (Etapa 1 das funcionalidades, js/ui/aparelho.js).
 // Tudo vale só para este aparelho (js/db/preferencias.js). "Visual do app" entra na Etapa 2 (plano do visual V6).
 import { lerPreferencia, gravarPreferencia } from '../db/preferencias.js';
-import { cartaoAjustes, ligarAjustes, aplicarPreferencias } from './ajustes.js';
+import { cartaoAjustes, cartaoTema, ligarAjustes, aplicarPreferencias } from './ajustes.js';
+import { cartoesAparelho, ligarAparelho } from './aparelho.js';
 import { perguntarVersao } from './aviso-versao.js';
 import { notificacaoPossivel, notificacaoLigada, escolherNotificacao } from './notificacao-versao.js';
 
@@ -35,12 +37,15 @@ export async function render(container) {
       <div class="grade-2__inteiro"><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar ao Perfil</a></div>
       <h1 class="grade-2__inteiro">Configurações</h1>
       ${cartaoAjustes()}
+      ${cartaoTema()}
       ${ITENS.map((item) => cartaoItem(item)).join('')}
       ${notificacaoPossivel() ? cartaoItem(NOTIFICACAO, await notificacaoLigada()) : ''}
+      ${cartoesAparelho()}
       <p class="pequeno suave grade-2__inteiro">Estes ajustes ficam guardados só neste aparelho.</p>
       ${versao ? `<p class="pequeno suave grade-2__inteiro" id="versao-app">Versão do app: ${versao}</p>` : ''}
     </div>`;
   ligarAjustes(container);
+  ligarAparelho(container);
   const marcar = (pref, ligado) => container.querySelectorAll(`[data-pref="${pref}"]`)
     .forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.valor === 'sim') === ligado)));
   container.querySelectorAll('[data-pref]').forEach((botao) => botao.addEventListener('click', async () => {

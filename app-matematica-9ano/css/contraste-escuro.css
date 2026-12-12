@@ -1,0 +1,28 @@
+/* Tema escuro de alto contraste (configuracoes.css). O index.html carrega este arquivo com media="(prefers-color-scheme: dark)" e data-escuro;
+   a escolha Claro/Escuro/Automático de Configurações troca o media (js/ui/ajustes.js, aplicarTema). Só tokens. */
+:root[data-contraste="alto"] {
+  --cor-texto: #ffffff;
+  --cor-texto-suave: #f2f2f2;
+  --folha-texto: #ffffff;
+  --folha-texto-suave: #f2f2f2;
+  --cor-fundo: #000000;
+  --cor-superficie: #000000;
+  --cor-superficie-2: #000000;
+  --cor-borda: #ffffff;
+  --cor-contorno: #ffffff;
+  --cor-primaria: #8ee3ff;
+  --folha-primaria: #8ee3ff;
+  --cor-primaria-forte: #ffffff;
+  --botao-2-fundo: #000000;
+  --botao-2-texto: #ffffff;
+  --cor-sucesso: #9dffc8;
+  --cor-erro: #ffc2bb;
+  --cor-alerta: #ffe08a;
+  --cor-xp: #e0d4ff;
+  --cor-streak: #ffd1ad;
+  --cor-moeda: #ffe48a;
+  --bim-1-texto: #8ee3ff;
+  --bim-2-texto: #e0d4ff;
+  --bim-3-texto: #9bf2d6;
+  --bim-4-texto: #ffd1ad;
+}

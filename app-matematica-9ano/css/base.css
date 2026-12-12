@@ -5,6 +5,9 @@
   box-sizing: border-box;
 }
 
+/* O atributo hidden sempre esconde, mesmo em peças com display próprio (ex.: .botao). */
+[hidden] { display: none !important; }
+
 html {
   -webkit-text-size-adjust: 100%;
   font-size: calc(var(--escala-tela) * var(--escala-letra));

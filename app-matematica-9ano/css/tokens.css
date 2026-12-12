@@ -76,48 +76,7 @@
   --ficha-coral: #b4382b; --ficha-coral-suave: #fdecea; --ficha-faixa: #2552e0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --cor-fundo: #0d1224;
-    --cor-grade: rgba(140, 170, 255, 0.05);
-    --cor-superficie: #172036;
-    --cor-superficie-2: #1f2a45;
-    --cor-borda: #2a3658;
-    --cor-texto: #e8ecf5;
-    --cor-texto-suave: #a9b3c8;
-    --cor-primaria: #8aa6ff;
-    --cor-primaria-forte: #b0c3ff;
-    --cor-primaria-suave: #222f5c;
-    --cor-sobre-primaria: #ffffff;
-    --botao-sombra: 0 3px 0 #142f8a, 0 10px 22px -10px rgba(0, 0, 0, 0.8);
-    --cor-lousa-1: #0f1a45;
-    --cor-lousa-2: #233f9e;
-    --cor-certo-vivo: #1f9e69;
-    --cor-errado-vivo: #d8475a;
-    --cor-sucesso: #5fd08f;
-    --cor-sucesso-suave: #173826;
-    --cor-erro: #ff8a80;
-    --cor-erro-suave: #45201d;
-    --cor-alerta: #f2c45a;
-    --cor-alerta-suave: #3d3012;
-    --cor-xp: #b9a0ff;
-    --cor-streak: #ff9a62;
-    --cor-moeda: #f0cf5a;
-    --sombra: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 10px 28px -12px rgba(0, 0, 0, 0.7);
-    --fig-destaque: #7f9cff;
-    --fig-preenche: #3d5aa8;
-    --fig-suave: #232a3a;
-    --fig-grade: #333c50;
-    --fig-fundo: #1a202d;
-    --fig-alerta: #ff9a62;
-    --fig-s1: #7f9cff;
-    --fig-s2: #ff9a62;
-    --fig-s3: #5fd08f;
-    --fig-s4: #b9a0ff;
-    --fig-s5: #f0cf5a;
-    --fig-s6: #5fc9e0;
-  }
-}
+/* Tema escuro: em tokens-escuro.css (ligado pelo aparelho ou pela escolha em Configurações; js/ui/ajustes.js). */
 
 /* Tablet e computador (plano em materiais/plano-visual-telas-grandes.md) */
 @media (min-width: 700px) {

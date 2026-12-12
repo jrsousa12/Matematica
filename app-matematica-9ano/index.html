@@ -15,7 +15,9 @@
   <link rel="preload" href="fontes/lexend.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/fontes.css">
   <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/tokens-escuro.css" media="(prefers-color-scheme: dark)" data-escuro>
   <link rel="stylesheet" href="css/tokens-ceu.css">
+  <link rel="stylesheet" href="css/tokens-ceu-escuro.css" media="(prefers-color-scheme: dark)" data-escuro>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/componentes.css">
   <link rel="stylesheet" href="css/telas.css">
@@ -29,6 +31,10 @@
   <link rel="stylesheet" href="css/telas-grandes.css">
   <link rel="stylesheet" href="css/visual-ceu.css">
   <link rel="stylesheet" href="css/configuracoes.css">
+  <link rel="stylesheet" href="css/contraste-escuro.css" media="(prefers-color-scheme: dark)" data-escuro>
+  <script>/* Tema escolhido em Configurações (mat9_tema), antes de desenhar, para não piscar. Igual a aplicarTema (js/ui/ajustes.js). */
+    try { var t = localStorage.getItem('mat9_tema'), m = t === 'escuro' ? 'all' : t === 'claro' ? 'not all' : null;
+      if (m) document.querySelectorAll('link[data-escuro]').forEach(function (l) { l.media = m; }); } catch (e) {}</script>
 </head>
 <body class="sem-barra">
   <header class="app-topo">

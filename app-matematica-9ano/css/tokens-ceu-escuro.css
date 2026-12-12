@@ -1,0 +1,36 @@
+/* Tema escuro de tokens-ceu.css (Constelação). O index.html carrega este arquivo com media="(prefers-color-scheme: dark)" e data-escuro;
+   a escolha Claro/Escuro/Automático de Configurações troca o media (js/ui/ajustes.js, aplicarTema). Só tokens. */
+:root[data-visual="ceu"] {
+  --cor-fundo: #111637;
+  --cor-grade: rgba(140, 170, 255, 0.06);
+  --cor-superficie: #161c44;
+  --cor-superficie-2: #1f2757;
+  --cor-borda: #2b3470;
+  --folha-texto: #e8ecff;
+  --folha-texto-suave: #9aa6d9;
+  --folha-primaria: #8ee3ff;
+  --cor-texto: var(--folha-texto);
+  --cor-texto-suave: var(--folha-texto-suave);
+  --cor-primaria: var(--folha-primaria);
+  --cor-contorno: #05081e;
+  --cor-primaria-forte: #b8eeff;
+  --cor-primaria-suave: #1d2f5e;
+  --botao-2-fundo: #1f2757;
+  --botao-2-texto: #e8ecff;
+  --cor-sucesso: #7dffb5;
+  --cor-sucesso-suave: #163a2c;
+  --cor-erro: #ffa197;
+  --cor-erro-suave: #45201d;
+  --cor-alerta: #f2c45a;
+  --cor-alerta-suave: #3d3012;
+  --cor-xp: #c4b0ff;
+  --cor-streak: #ffb784;
+  --cor-moeda: #f0cf5a;
+  --bim-1-texto: #8ee3ff;
+  --bim-2-texto: #c4b0ff;
+  --bim-3-texto: #7be8c4;
+  --bim-4-texto: #ffb784;
+  --fig-destaque: #8ee3ff;
+  --fig-preenche: #2a6f8f;
+  --fig-suave: #1d2f5e;
+}
