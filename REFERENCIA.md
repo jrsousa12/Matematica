@@ -201,6 +201,8 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 ## Decisões do painel
 
+- **Itens de uso exclusivo do professor ficam no painel, não no app do aluno (12/12/2026).** Aba **Questões** (`js/ui/tab-questoes.js`, `painel-v1.4.0`, F2.6): escolhe a habilidade e percorre as questões com resposta certa e explicações; só leitura, **sem PIN** (decisão do professor), figuras só como descrição. Trava dos adultos (F2.5) não se aplica. Modo projetor (F12.6) = ideia futura.
+
 - Banco `painel_matematica_9ano`. Tabelas de dados do aluno usam chave composta com o RA (`[ra+id]`, `[ra+bloco_id]`), para não colidir entre alunos.
 - Configuração padrão (`config`): turma `9A-2027`, meta 3 sessões/semana, meta de streak 3, risco com acerto < 50% e > 10 dias sem exportar.
 - **Validador (4 níveis):** 1 JSON válido; 2 schema 1.0; 3 tipos e valores; 4 turma igual à configurada. Falhou um nível, os seguintes não rodam; campos extras são aceitos. Avisos leves (não bloqueiam): data futura (tolerância 24 h), XP acima do possível, domínio diferente das respostas.

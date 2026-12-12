@@ -192,7 +192,7 @@ try {
   // ---- Aba Documentos
   await page.goto('http://localhost:8081/#/documentos');
   await page.waitForSelector('.lista-documentos');
-  confere('aba Documentos aparece na barra (8 abas)', (await page.$$('.abas a')).length === 8 && (await page.textContent('.abas a[data-aba=documentos]')) === 'Documentos');
+  confere('aba Documentos aparece na barra (9 abas)', (await page.$$('.abas a')).length === 9 && (await page.textContent('.abas a[data-aba=documentos]')) === 'Documentos');
   const links = await page.$$eval('.lista-documentos a[target=_blank]', (as) => as.map((a) => a.getAttribute('href')));
   confere('aba Documentos lista 4 PDFs (termo, prova A, prova B e gabarito)', links.length === 4 && links.every((l) => l.endsWith('.pdf')), links.join(','));
   for (const l of links) {
@@ -200,6 +200,17 @@ try {
     const corpo = r.ok() ? (await r.body()).subarray(0, 4).toString() : '';
     confere(`PDF ${l} abre e é um PDF de verdade`, corpo === '%PDF');
   }
+
+  // ---- Aba Questões (F2.6, modo professor)
+  await page.goto('http://localhost:8081/#/questoes');
+  await page.waitForSelector('.questao-professor');
+  confere('aba Questões mostra a resposta certa e a explicação', (await page.$$('.alternativas--grande li.certa, .resposta-grande')).length >= 1 && /Se acertar/.test(await page.textContent('.explicacao')));
+  confere('Anterior começa desligado', await page.isDisabled('#q-anterior'));
+  const textoAntes = await page.textContent('.questao-professor .suave');
+  await page.click('#q-proxima');
+  confere('Próxima muda a questão', (await page.textContent('.questao-professor .suave')) !== textoAntes && /Questão 2 de/.test(await page.textContent('.questao-professor .suave')));
+  await page.selectOption('#sel-habilidade', { index: 1 });
+  confere('trocar a habilidade volta à questão 1', /Questão 1 de/.test(await page.textContent('.questao-professor .suave')));
 
   if (process.env.CAPTURA) await page.screenshot({ path: process.env.CAPTURA });
 

@@ -1,0 +1,12 @@
+/* Aba Questões (modo professor): letra grande para a sala enxergar. */
+.navegacao-questoes { display: flex; gap: var(--esp-2); margin: var(--esp-3) 0; }
+.questao-professor { padding: var(--esp-3); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
+.enunciado-grande { font-size: 1.5rem; line-height: 1.4; margin: var(--esp-2) 0 var(--esp-3); }
+.alternativas--grande { font-size: 1.25rem; gap: var(--esp-2); }
+.alternativas--grande li { padding: var(--esp-2); border-radius: var(--raio-sm); }
+.alternativas--grande li.certa { background: var(--cor-verde-suave); }
+.selo-certa { font-size: var(--texto-xs); font-weight: 700; color: var(--cor-verde); }
+.motivo { font-size: var(--texto-sm); font-weight: 400; color: var(--cor-texto-suave); }
+.resposta-grande { font-size: 1.4rem; }
+.explicacao { margin-top: var(--esp-3); padding: var(--esp-3); border-radius: var(--raio-sm); background: var(--cor-superficie-2); font-size: 1.1rem; }
+.questao-figura { font-style: italic; }
