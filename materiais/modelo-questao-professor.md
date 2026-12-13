@@ -22,6 +22,8 @@ Para todos: `Tipo:` (múltipla escolha, numérica ou verdadeiro ou falso), `Difi
 - **Numérica:** `Resposta: -1/4` (como o aluno deve digitar), `Forma: fração irredutível` ou `decimal` (opcional) e `Erro 1/4: motivo` para até 3 respostas erradas comuns.
 - **Verdadeiro ou falso:** `Gabarito: verdadeiro` ou `falso`.
 
+Lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado: veja `modelo-questao-professor-tipos-novos.md`.
+
 ### Exemplos (cada um começa com `## Questão`)
 
 Habilidade: 9N1.11

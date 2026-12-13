@@ -19,6 +19,28 @@ test('paraHtml: fração, fração negativa, potência e números que não são 
   assert.equal(paraHtml('km/h'), 'km/h');
 });
 
+test('o modelo dos tipos novos converte (lacuna, análise do erro, ordenar, ligar pares, cálculo guiado) e passa nos conferidores', () => {
+  const novo = readFileSync(join(RAIZ, 'materiais', 'modelo-questao-professor-tipos-novos.md'), 'utf8');
+  const { itens, erros } = converterTexto(novo);
+  assert.deepEqual(erros, []);
+  assert.deepEqual(itens.map((q) => q.tipo), ['lacuna', 'analise_erro', 'ordenar', 'ligar_pares', 'calculo_guiado']);
+  const habilidades = new Set(lerConteudo().matriz.map((h) => h.codigo));
+  const r = processarLote(itens.map(({ _linha, habilidade, ...q }) => q), { habilidade: '9N1.11', lote: 't', data: '2026-12-13', idsExistentes: [], enunciadosExistentes: [], habilidades });
+  assert.deepEqual(r.recusadas.map((x) => x.problemas), []);
+  assert.equal(r.aceitas[1].correta, 2);
+  assert.deepEqual(r.aceitas[2].correta, ['-2', '0', '1/2', '3']);
+  assert.deepEqual(r.aceitas[3].correta[0], ['x + 1 = 3', 'x = 2']);
+  assert.deepEqual(r.aceitas[4].correta, ['6', '3']);
+});
+
+test('tipos novos: erros de digitação apontam a linha', () => {
+  const ruim = (corpo) => converterTexto(base(`Dificuldade: fácil\nContexto: não\nEnunciado: x\nAcertou: a\nErrou: b\n${corpo}`)).erros.join(' | ');
+  assert.match(ruim('Tipo: ordenar'), /falta "Ordem:"/);
+  assert.match(ruim('Tipo: ligar pares\nPar: a | b\nPar: c'), /dois lados/);
+  assert.match(ruim('Tipo: análise do erro\nLinha 1: a\nLinha 2: b\nGabarito: linha 2'), /3 a 6 linhas/);
+  assert.match(ruim('Tipo: cálculo guiado\nPasso 1: a | 2\nPasso 3: b | 3'), /2 a 4 linhas/);
+});
+
 test('o próprio modelo do professor converte (3 questões, uma de cada tipo) e passa nos conferidores', () => {
   const { itens, erros } = converterTexto(modelo);
   assert.deepEqual(erros, []);

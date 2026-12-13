@@ -71,3 +71,37 @@ test('processarLote recusa enunciado que já existe no banco', () => {
   const r = processarLote([ME()], ctx({ enunciadosExistentes: ['Quanto é 3 + 4?|null'] }));
   assert.equal(r.aceitas.length, 0);
 });
+
+// ---- Etapa 6: tipos novos no pedido e na recepção ----
+import { MODELO_NOVOS, TIPOS_NOVOS_PEDIDO } from './pedido-tipos-novos.mjs';
+
+test('pedido com --tipos-novos: ~30% dos tipos novos, regras e modelo no texto; sem a opção, nada muda', () => {
+  const d = distribuicao(20, true);
+  assert.equal(Object.values(d.tipos).reduce((a, b) => a + b, 0), 20);
+  assert.ok(TIPOS_NOVOS_PEDIDO.every((t) => d.tipos[t] >= 1));
+  assert.equal(Object.values(d.letras).reduce((a, b) => a + b, 0), d.tipos.multipla_escolha + d.tipos.lacuna + d.tipos.predicao);
+  assert.equal(distribuicao(20).tipos.lacuna, undefined);
+  const hab = { codigo: '9N1.5', texto: 'Calcular.' };
+  const com = montarPedido({ habilidade: hab, quantidade: 20, tiposNovos: true });
+  assert.match(com, /## Tipos novos/);
+  assert.match(com, /"tipo": "analise_erro"/);
+  assert.match(com, /análise do erro: 1/);
+  assert.doesNotMatch(montarPedido({ habilidade: hab, quantidade: 20 }), /Tipos novos/);
+});
+
+test('o modelo de tipos novos do pedido é um JSON que o receptor aceita (cada tipo passa nos conferidores)', () => {
+  const lista = JSON.parse(MODELO_NOVOS);
+  assert.deepEqual(lista.map((q) => q.tipo), TIPOS_NOVOS_PEDIDO);
+  const habilidades = new Set(['9N1.5']);
+  const r = processarLote(lista.map((q) => ({ ...q, contextualizada: false })), { habilidade: '9N1.5', lote: 't', data: '2026-12-13', idsExistentes: [], enunciadosExistentes: [], habilidades });
+  assert.deepEqual(r.recusadas.map((x) => x.problemas), []);
+  assert.equal(r.aceitas.length, 6);
+});
+
+test('recepção: a conta do cálculo guiado vale para o último passo; conta errada recusa', () => {
+  const habilidades = new Set(['9N1.5']);
+  const base = JSON.parse(MODELO_NOVOS).find((q) => q.tipo === 'calculo_guiado');
+  const r = processarLote([base, { ...base, enunciado: 'Outra.', conta: '(7 + 1) / 2' }], { habilidade: '9N1.5', lote: 't', data: '2026-12-13', idsExistentes: [], enunciadosExistentes: [], habilidades });
+  assert.equal(r.aceitas.length, 1);
+  assert.match(r.recusadas[0].problemas.join(' '), /não dá a resposta/);
+});

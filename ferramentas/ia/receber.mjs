@@ -33,13 +33,13 @@ export function proximoNumero(habilidade, ids) {
 
 // A conta que a IA mandou tem de dar a resposta certa. Devolve null (confere), ou um texto (problema ou aviso "sem conta").
 export function conferirConta(q, conta) {
-  if (q.tipo === 'verdadeiro_falso') return null;
+  if (['verdadeiro_falso', 'analise_erro', 'ordenar', 'ligar_pares'].includes(q.tipo)) return null;   // sem uma conta só
   if (!conta) return { aviso: 'sem "conta": cálculo não conferido por programa' };
   let v;
   try { v = avaliar(String(conta)); } catch { return { problema: `a "conta" (${conta}) não pôde ser calculada` }; }
   // Valores aceitos da resposta certa. Porcentagem ("75%"): a conta pode dar a fração (3/4) ou o número da porcentagem (75).
   let gabs;
-  if (q.tipo === 'numerica') { const l = lerNumero(q.resposta); gabs = [l && l.valor]; }
+  if (q.tipo === 'numerica' || q.tipo === 'calculo_guiado') { const l = lerNumero(q.tipo === 'numerica' ? q.resposta : q.correta?.at(-1)); gabs = [l && l.valor]; }   // guiado: último passo
   else {
     const alt = limparEnunciado(q.alternativas?.['ABCD'.indexOf(q.correta)] ?? '');
     gabs = [valorAlternativa(alt)];

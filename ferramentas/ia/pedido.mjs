@@ -1,6 +1,7 @@
 // Monta o "pedido" em texto que o professor cola no Gemini (ou DeepSeek) para gerar questões de UMA habilidade.
 // montarPedido({ habilidade, quantidade, existentes[], exemplos[] }) -> string. Funções puras (testadas em ia.test.mjs).
 import { PROPORCAO } from '../conteudo/regras-conjunto.mjs';
+import { TIPOS_NOVOS_PEDIDO, NOMES_NOVOS, FRACAO_DE_NOVOS, REGRAS_NOVOS } from './pedido-tipos-novos.mjs';
 
 // Reparte N em partes inteiras que somam N, seguindo as proporções (o que sobra vai para a maior parte).
 export function repartir(n, pesos) {
@@ -11,10 +12,14 @@ export function repartir(n, pesos) {
   return r;
 }
 
-export function distribuicao(n) {
-  const tipos = repartir(n, { multipla_escolha: 60, numerica: 25, verdadeiro_falso: 15 });
+// novos = true: cerca de 30% das questões são dos 6 tipos novos da Etapa 6 (repartidas entre eles).
+export function distribuicao(n, novos = false) {
+  const nNovos = novos ? Math.round(n * FRACAO_DE_NOVOS) : 0;
+  const tipos = { ...repartir(n - nNovos, { multipla_escolha: 60, numerica: 25, verdadeiro_falso: 15 }),
+    ...(novos ? repartir(nNovos, Object.fromEntries(TIPOS_NOVOS_PEDIDO.map((t) => [t, 1]))) : {}) };
   const dificuldades = repartir(n, PROPORCAO);
-  const letras = repartir(tipos.multipla_escolha, { A: 1, B: 1, C: 1, D: 1 });
+  const comLetra = tipos.multipla_escolha + (tipos.lacuna ?? 0) + (tipos.predicao ?? 0);
+  const letras = repartir(comLetra, { A: 1, B: 1, C: 1, D: 1 });
   const verdadeiras = Math.round(tipos.verdadeiro_falso / 2);
   return { tipos, dificuldades, letras, verdadeiras, falsas: tipos.verdadeiro_falso - verdadeiras };
 }
@@ -59,9 +64,9 @@ const MODELO = `[
 
 const lista = (o, nomes = {}) => Object.entries(o).map(([k, v]) => `${nomes[k] ?? k}: ${v}`).join('; ');
 
-export function montarPedido({ habilidade, quantidade, existentes = [], exemplos = [] }) {
-  const d = distribuicao(quantidade);
-  const nomesTipo = { multipla_escolha: 'múltipla escolha', numerica: 'numérica', verdadeiro_falso: 'verdadeiro ou falso' };
+export function montarPedido({ habilidade, quantidade, existentes = [], exemplos = [], tiposNovos = false }) {
+  const d = distribuicao(quantidade, tiposNovos);
+  const nomesTipo = { multipla_escolha: 'múltipla escolha', numerica: 'numérica', verdadeiro_falso: 'verdadeiro ou falso', ...NOMES_NOVOS };
   const nomesDif = { facil: 'fáceis', media: 'médias', dificil: 'difíceis' };
   const ex = exemplos.length
     ? `\n## Exemplos já aprovados desta habilidade (copie o estilo, não o conteúdo)\n\n\`\`\`json\n${JSON.stringify(exemplos, null, 2)}\n\`\`\`\n` : '';
@@ -79,7 +84,7 @@ ${habilidade.texto}
 ## O que entregar
 
 Responda **somente com um JSON**: uma lista com exatamente ${quantidade} questões, sem texto antes ou depois e sem comentários.
-Se puder, envie dentro de um bloco de código. Cada questão segue um destes três modelos:
+Se puder, envie dentro de um bloco de código. Cada questão segue um dos modelos abaixo${tiposNovos ? ' (mais os tipos novos, mostrados depois das regras)' : ''}:
 
 \`\`\`json
 ${MODELO}
@@ -89,7 +94,7 @@ ${MODELO}
 
 - Tipos: ${lista(d.tipos, nomesTipo)}.
 - Dificuldade: ${lista(d.dificuldades, nomesDif)}.
-- Letra da alternativa certa nas questões de múltipla escolha: ${lista(d.letras)} (a certa **não pode** ficar quase sempre em A).
+- Letra da alternativa certa nas questões de múltipla escolha${tiposNovos ? ', lacuna e predição' : ''}: ${lista(d.letras)} (a certa **não pode** ficar quase sempre em A).
 - Verdadeiro ou falso: ${d.verdadeiras} verdadeiras e ${d.falsas} falsas.
 - Cerca de um terço das questões contextualizadas (situação do dia a dia, com "contextualizada": true).
 
@@ -113,6 +118,7 @@ ${MODELO}
 8. Não escreva os campos "id", "habilidade", "uso", "ativa" nem "fonte": o programa preenche.
 9. Enunciados diferentes entre si: varie números, contextos e o que é pedido.
 ${ex}${jaTem}
+${tiposNovos ? REGRAS_NOVOS : ''}
 Antes de responder, refaça cada conta e confirme a letra certa.
 `;
 }

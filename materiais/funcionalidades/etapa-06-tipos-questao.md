@@ -62,6 +62,8 @@ Na exportação, a resposta das listas vai como texto curto ("a | b | c"; pares 
 
 **Feito na 6b (13/12/2026, app 1.25.0, painel 1.8.0):** `ferramentas/conteudo/regras-tipos-novos.mjs` (campos e regras de cada tipo, com testes em `tipos-novos.test.mjs`), conferidor de cálculo (cálculo guiado pela `conta` do último passo), fichas de revisão (lote e conteúdo 2027), Kahoot (lacuna e predição entram), distratores (análise do erro conta linhas), exportação **schema 2.1** (app grava; painel importa 1.0, 2.0 e 2.1; troca de celular lê 2.0 e 2.1) e painel (aba Questões, projetor e simulados mostram a resposta certa dos tipos novos).
 
-**O que falta (nesta ordem):**
-1. **Produção (Sonnet):** conversão do professor (`converter-professor.mjs` e `materiais/modelo-questao-professor.md`), pedido do Gemini (`gerar-pedido-ia.mjs`, `ia/receber.mjs`) e, se fizer sentido, modelos de variação para os tipos novos. Leitura em voz de ordenar e ligar pares.
-2. **Questões de exemplo** (2 de cada tipo) num lote de rascunho para o professor revisar; as de análise do erro pedem Opus (pedagogia). Só entram no banco com o "aprovado" do professor.
+**Feito na produção (13/12/2026, app 1.26.0):** o conversor do professor aceita os 6 tipos (`materiais/modelo-questao-professor-tipos-novos.md`, com exemplos que passam nos conferidores); `gerar-pedido-ia.mjs --tipos-novos` pede ~30% dos tipos novos ao Gemini, com o modelo de JSON de cada um; o receptor confere a conta do cálculo guiado pelo último passo; o alto-falante lê os itens de ordenar e ligar pares (frase escondida da vista, só para a voz). Não foi feito modelo de variação (gerador) para os tipos novos: nenhum tipo novo se presta a números sorteados sem plano do professor.
+
+**O que falta:**
+1. **Questões de exemplo** (2 de cada tipo) num lote de rascunho para o professor revisar; as de análise do erro pedem Opus (pedagogia). Só entram no banco com o "aprovado" do professor. O professor pode escrever as dele pelo modelo novo, ou pedir ao Gemini com `--tipos-novos`.
+2. **Peso no domínio** e distribuição das letras dos tipos novos: avaliar depois de ter questões reais (hoje peso 1 para todos).

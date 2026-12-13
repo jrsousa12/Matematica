@@ -4,10 +4,15 @@
 import { MENOS, frac } from '../geradores/util.mjs';
 
 const SEM_ACENTO = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').trim().toLowerCase();
-const TIPOS = { 'multipla escolha': 'multipla_escolha', multipla: 'multipla_escolha', numerica: 'numerica', 'verdadeiro ou falso': 'verdadeiro_falso', 'v/f': 'verdadeiro_falso', vf: 'verdadeiro_falso' };
+const TIPOS = {
+  'multipla escolha': 'multipla_escolha', multipla: 'multipla_escolha', numerica: 'numerica', 'verdadeiro ou falso': 'verdadeiro_falso', 'v/f': 'verdadeiro_falso', vf: 'verdadeiro_falso',
+  lacuna: 'lacuna', predicao: 'predicao', 'analise do erro': 'analise_erro', analise_erro: 'analise_erro', ordenar: 'ordenar',
+  'ligar pares': 'ligar_pares', ligar_pares: 'ligar_pares', 'calculo guiado': 'calculo_guiado', calculo_guiado: 'calculo_guiado',
+};
+const COMO_MULTIPLA = ['multipla_escolha', 'lacuna', 'predicao'];
 const DIFICULDADES = { facil: 'facil', media: 'media', dificil: 'dificil' };
 const FORMAS = { 'fracao irredutivel': 'fracao_irredutivel', fracao_irredutivel: 'fracao_irredutivel', fracao: 'fracao_irredutivel', decimal: 'decimal' };
-const ROTULOS = ['habilidade', 'fonte', 'tipo', 'dificuldade', 'contexto', 'contextualizada', 'enunciado', 'resposta', 'forma', 'gabarito', 'conta', 'acertou', 'errou'];
+const ROTULOS = ['habilidade', 'fonte', 'tipo', 'dificuldade', 'contexto', 'contextualizada', 'enunciado', 'resposta', 'forma', 'gabarito', 'conta', 'acertou', 'errou', 'ordem'];
 const SIM = ['sim', 's', 'true'], NAO = ['nao', 'n', 'false', ''];
 
 // Texto do professor -> HTML do app.
@@ -18,32 +23,35 @@ export function paraHtml(t) {
     .replace(/(\w)\^(\d+)/g, '$1<sup>$2</sup>');
 }
 
-function lerCampos(linhas) {          // linhas: [{ n, t }] -> { campos: Map, alts: [], erros: [], problemas: [] }
-  const campos = new Map(), alts = [], erros = [], problemas = [];
+function lerCampos(linhas) {          // linhas: [{ n, t }] -> { campos: Map, alts: [], erros: [], linhasErro: [], passos: [], pares: [], problemas: [] }
+  const campos = new Map(), alts = [], erros = [], linhasErro = [], passos = [], pares = [], problemas = [];
   let atual = null;
   for (const { n, t } of linhas) {
     if (!t.trim()) { atual = null; continue; }
     let m;
     if ((m = t.match(/^([A-D])\)\s*(.*?)(\s*\*)?\s*$/))) { alts.push({ letra: m[1], texto: m[2], certa: !!m[3], n }); atual = null; continue; }
+    if ((m = t.match(/^Linha\s+(\d+):\s*(.*)$/i))) { linhasErro.push({ num: Number(m[1]), texto: m[2], n }); atual = null; continue; }
+    if ((m = t.match(/^Passo\s+(\d+):\s*(.*)$/i))) { passos.push({ num: Number(m[1]), partes: m[2].split('|').map((x) => x.trim()), n }); atual = null; continue; }
+    if ((m = t.match(/^Par:\s*(.*)$/i))) { pares.push({ partes: m[1].split('|').map((x) => x.trim()), n }); atual = null; continue; }
     if ((m = t.match(/^Erro\s+(.+?):\s*(.*)$/i))) { atual = { alvo: erros, item: { chave: m[1].trim(), motivo: m[2], n } }; erros.push(atual.item); continue; }
     if ((m = t.match(/^([A-Za-zÀ-ú]+):\s*(.*)$/)) && ROTULOS.includes(SEM_ACENTO(m[1]))) {
       const nome = SEM_ACENTO(m[1]);
       campos.set(nome, { valor: m[2], n }); atual = campos.get(nome); continue;
     }
-    if ((m = t.match(/^([A-Za-zÀ-ú]+):/))) { problemas.push(`linha ${n}: rótulo "${m[1]}:" não existe (valem: Tipo, Dificuldade, Contexto, Enunciado, Resposta, Forma, Gabarito, Conta, Acertou, Errou, Habilidade, Fonte)`); atual = null; continue; }
+    if ((m = t.match(/^([A-Za-zÀ-ú]+):/))) { problemas.push(`linha ${n}: rótulo "${m[1]}:" não existe (valem: Tipo, Dificuldade, Contexto, Enunciado, Resposta, Forma, Gabarito, Conta, Acertou, Errou, Habilidade, Fonte, Ordem, Linha N, Passo N, Par)`); atual = null; continue; }
     if (atual) { if (atual.item) atual.item.motivo += ` ${t.trim()}`; else atual.valor += ` ${t.trim()}`; continue; }
     problemas.push(`linha ${n}: não entendi "${t.trim().slice(0, 40)}" (use um rótulo como Enunciado:, Tipo:, Resposta:, A), Erro A:)`);
   }
-  return { campos, alts, erros, problemas };
+  return { campos, alts, erros, linhasErro, passos, pares, problemas };
 }
 
 function montarQuestao(bloco, cabecalho) {
-  const { campos, alts, erros, problemas } = lerCampos(bloco.linhas);
+  const { campos, alts, erros, linhasErro, passos, pares, problemas } = lerCampos(bloco.linhas);
   const p = [...problemas], onde = (c) => `linha ${campos.get(c)?.n ?? bloco.n}`;
   const v = (c) => campos.get(c)?.valor.trim() ?? '';
   const falta = (c, nome) => { if (!v(c)) p.push(`linha ${bloco.n}: falta "${nome}:"`); };
   const tipo = TIPOS[SEM_ACENTO(v('tipo'))];
-  if (!tipo) p.push(`${onde('tipo')}: "Tipo:" precisa ser múltipla escolha, numérica ou verdadeiro ou falso (veio "${v('tipo')}")`);
+  if (!tipo) p.push(`${onde('tipo')}: "Tipo:" precisa ser múltipla escolha, numérica, verdadeiro ou falso, lacuna, predição, análise do erro, ordenar, ligar pares ou cálculo guiado (veio "${v('tipo')}")`);
   const dificuldade = DIFICULDADES[SEM_ACENTO(v('dificuldade'))];
   if (!dificuldade) p.push(`${onde('dificuldade')}: "Dificuldade:" precisa ser fácil, média ou difícil (veio "${v('dificuldade')}")`);
   const ctx = SEM_ACENTO(v('contexto') || v('contextualizada'));
@@ -55,7 +63,7 @@ function montarQuestao(bloco, cabecalho) {
   const fonte = SEM_ACENTO(fonteTxt) === 'autoral' ? { tipo: 'autoral' } : { tipo: 'publica', referencia: fonteTxt };
   const q = { habilidade, tipo, dificuldade, contextualizada: SIM.includes(ctx), enunciado: paraHtml(v('enunciado')), fonte };
   if (v('conta')) q.conta = v('conta');
-  if (tipo === 'multipla_escolha') {
+  if (COMO_MULTIPLA.includes(tipo)) {
     if (alts.length !== 4 || alts.map((a) => a.letra).join('') !== 'ABCD') p.push(`linha ${bloco.n}: são necessárias 4 alternativas A), B), C) e D) nessa ordem (achei ${alts.length})`);
     const certas = alts.filter((a) => a.certa);
     if (certas.length !== 1) p.push(`linha ${bloco.n}: marque a alternativa certa com * no fim da linha (achei ${certas.length} marcadas)`);
@@ -76,6 +84,26 @@ function montarQuestao(bloco, cabecalho) {
     const g = SEM_ACENTO(v('gabarito'));
     if (!['verdadeiro', 'falso', 'v', 'f'].includes(g)) p.push(`${onde('gabarito')}: "Gabarito:" precisa ser verdadeiro ou falso`);
     q.correta = ['verdadeiro', 'v'].includes(g);
+  } else if (tipo === 'analise_erro') {
+    if (linhasErro.map((l) => l.num).join() !== linhasErro.map((_, i) => i + 1).join() || linhasErro.length < 3) p.push(`linha ${bloco.n}: escreva de 3 a 6 linhas "Linha 1:", "Linha 2:"... em ordem`);
+    const g = SEM_ACENTO(v('gabarito')).replace(/^linha\s*/, '');
+    if (!/^\d+$/.test(g)) p.push(`${onde('gabarito')}: "Gabarito:" precisa ser o número da linha com o erro (ex.: Gabarito: linha 2)`);
+    q.linhas = linhasErro.map((l) => paraHtml(l.texto));
+    q.correta = Number(g);
+    q.explicacao_alternativas = Object.fromEntries(erros.filter((e) => /^\d+$/.test(e.chave)).map((e) => [e.chave, paraHtml(e.motivo)]));
+  } else if (tipo === 'ordenar') {
+    q.correta = v('ordem').split(';').map((x) => x.trim()).filter(Boolean);
+    if (!v('ordem')) p.push(`linha ${bloco.n}: falta "Ordem:" (os itens na ordem certa, separados por ;)`);
+  } else if (tipo === 'ligar_pares') {
+    if (pares.some((x) => x.partes.length !== 2 || !x.partes[0] || !x.partes[1])) p.push(`linha ${bloco.n}: cada "Par:" tem dois lados separados por | (ex.: Par: 2x = 8 | 4)`);
+    q.correta = pares.map((x) => [x.partes[0], x.partes[1] ?? '']);
+  } else if (tipo === 'calculo_guiado') {
+    if (passos.map((x) => x.num).join() !== passos.map((_, i) => i + 1).join() || passos.length < 2) p.push(`linha ${bloco.n}: escreva de 2 a 4 linhas "Passo 1: pergunta | resposta" em ordem`);
+    const formas = passos.map((x) => FORMAS[SEM_ACENTO(x.partes[2] ?? '')]);
+    passos.forEach((x) => { if (x.partes.length < 2 || !x.partes[1]) p.push(`linha ${x.n}: o passo precisa de "pergunta | resposta" (e, se quiser, "| forma")`); });
+    q.passos = passos.map((x) => paraHtml(x.partes[0]));
+    q.correta = passos.map((x) => x.partes[1] ?? '');
+    if (formas.some(Boolean)) q.formas = formas.map((f) => f ?? null);
   }
   const comeco = tipo === 'verdadeiro_falso' && q.correta === false ? 'Correto, é falso!' : 'Correto!';
   const acerto = paraHtml(v('acertou'));

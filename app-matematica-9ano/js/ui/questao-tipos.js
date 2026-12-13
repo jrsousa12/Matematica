@@ -17,10 +17,16 @@ function analiseErro(q) {
       </button></li>`).join('')}</ol>`;
 }
 
+// O alto-falante lê só o que está marcado com data-falar. Nestes dois tipos os itens fazem parte da pergunta (e
+// já vêm embaralhados), então uma frase escondida da vista, só para a voz, lê os itens; a lista na tela segue como está.
+const paraVoz = (texto) => `<p class="sr" aria-hidden="true" data-falar>${esc(texto)}</p>`;
+
 function ordenar(q) {
+  const itens = ordemInicial(q);
   return `<div class="pilha-sm" data-novo="ordenar">
+    ${paraVoz(`Itens para ordenar: ${itens.join('; ')}.`)}
     <p class="pequeno suave">Use as setas para colocar na ordem certa.</p>
-    <ol class="alternativas ordenar" role="list">${ordemInicial(q).map((it) => `
+    <ol class="alternativas ordenar" role="list">${itens.map((it) => `
       <li class="ordenar__item" data-val="${esc(it)}"><span class="ordenar__texto">${esc(it)}</span>
         <span class="ordenar__setas">
           <button type="button" class="botao botao--fantasma botao--compacto" data-dir="-1" aria-label="Subir: ${esc(it)}">${SETA(-1)}</button>
@@ -32,6 +38,7 @@ function ordenar(q) {
 function ligarPares(q) {
   const { esquerda, direita } = colunasPares(q);
   return `<div class="pilha-sm" data-novo="ligar_pares">
+    ${paraVoz(`Itens: ${esquerda.join('; ')}. Opções para ligar: ${direita.join('; ')}.`)}
     <p class="pequeno suave">Escolha, para cada item, o que combina com ele.</p>
     ${esquerda.map((esq, i) => `<div class="par">
       <label class="par__rotulo" for="par-${i}">${esc(esq)}</label>

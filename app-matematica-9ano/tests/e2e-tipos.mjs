@@ -28,6 +28,9 @@ const rodar = (q, acao) => page.evaluate(async ([questao, passos]) => {
 const ord = { id: 'e_ord', tipo: 'ordenar', enunciado: 'Ordene.', correta: ['1', '2', '3'] };
 let r = await rodar(ord);
 ok((r.html.match(/ordenar__item"/g) || []).length === 3, 'ordenar: 3 itens na tela');
+const lerVoz = () => page.evaluate(async () => (await import('./js/ui/voz.js')).textoDaArea(document.getElementById('t')));
+const voz1 = await lerVoz();
+ok(/Itens para ordenar/.test(voz1) && ['1', '2', '3'].every((n) => voz1.includes(n)), 'ordenar: a voz lê o enunciado e os itens');
 ok(!/Sobe|Desce/.test(r.texto) && r.html.includes('<svg'), 'ordenar: setas em SVG, sem texto Sobe/Desce');
 await page.click('#confirmar-tipo');
 r = await page.evaluate(() => window.__ler());
@@ -61,6 +64,8 @@ ok(!(await page.locator('#confirmar-tipo').isDisabled()), 'ligar pares: conferir
 await page.click('#confirmar-tipo');
 r = await page.evaluate(() => window.__ler());
 ok(JSON.stringify(r.recebido) === JSON.stringify([['x+1=3', '2'], ['2x=8', '4']]) && !r.html.includes('--errado'), 'ligar pares: acerto confere e pinta certo');
+
+ok(/Itens: .*Opções para ligar: /.test(await lerVoz()), 'ligar pares: a voz lê os itens e as opções');
 
 // lacuna (letras A a D, como a múltipla)
 await rodar({ id: 'e_lac', tipo: 'lacuna', enunciado: '2 + ___ = 6', alternativas: ['2', '4', '6', '8'], correta: 'B', explicacao_alternativas: { A: 'x', C: 'y', D: 'z' } });
