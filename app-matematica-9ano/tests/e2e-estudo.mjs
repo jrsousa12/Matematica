@@ -57,7 +57,9 @@ await page.click('#leia-mais');
 await page.waitForSelector('.modal');
 ok(await page.locator('.modal p[data-falar]').count() === 2, 'o texto completo aparece por cima');
 await page.click('#fechar-leia');
-await P.abrir('#/licao/b01');
+await P.gravar('licoes_hab', [{ id: 'T_l02', habilidade: '9N1.5', titulo: 'Lição sem texto longo', telas: [
+  { tipo: 'ideia', texto: 'Uma ideia curta.' }] }]);
+await P.abrir('#/licao/T_l02');
 await page.waitForSelector('.tela-licao');
 for (let i = 0; i < 12 && !(await page.locator('.tela-licao--fim').count()); i++) await page.click('#avancar');
 ok(await page.locator('#leia-mais').count() === 0, 'lição sem "leia_mais": não tem o botão');
