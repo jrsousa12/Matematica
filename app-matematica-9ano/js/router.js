@@ -20,6 +20,9 @@ import * as tabelas from './ui/tabelas.js';
 import * as tour from './ui/tour.js';
 import * as album from './ui/album.js';
 import * as labs from './ui/labs.js';
+import * as cartas from './ui/cartas.js';
+import * as flashcards from './ui/flashcards.js';
+import * as extras from './ui/extras.js';
 import { htmlCarregando, htmlErro } from './ui/estados.js';
 import { obterPerfil } from './db/progress-repo.js';
 
@@ -42,6 +45,10 @@ const ROTAS = {
   vespera: { modulo: vespera, titulo: 'Plano da véspera', barra: true, aba: 'home' },
   album: { modulo: album, titulo: 'Álbum de figurinhas', barra: true, aba: 'perfil' },
   labs: { modulo: labs, titulo: 'Laboratórios interativos', barra: true, aba: 'perfil' },
+  cartas: { modulo: { render: cartas.renderCartas }, titulo: 'Cartas colecionáveis', barra: true, aba: 'perfil' },
+  ranking: { modulo: { render: cartas.renderRanking }, titulo: 'Recordes no aparelho', barra: true, aba: 'perfil' },
+  flashcards: { modulo: flashcards, titulo: 'Flashcards', barra: true, aba: 'perfil' },
+  extras: { modulo: extras, titulo: 'Materiais extras', barra: true, aba: 'perfil' },
   sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' }
 };

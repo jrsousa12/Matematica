@@ -6,6 +6,7 @@ import { desenhar } from '../figuras/figuras.js';
 import { ICONES } from './icones.js';
 import { ligarTecladoFisico } from './teclado-fisico.js';
 import { botaoOuvir } from './voz.js';
+import { EH_NOVO_TIPO, corpoNovoTipo, ligarNovoTipo } from './questao-tipos.js';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
 export const TECLAS = [
@@ -61,7 +62,7 @@ export const enunciadoQuestao = (q) => `${figura(q)}<div class="enunciado">${q.e
 
 // O alto-falante (F2.1) lê só o enunciado ([data-falar]), nunca as alternativas.
 export function corpoQuestao(q) {
-  const formato = q.tipo === 'numerica' ? digitada(q) : q.tipo === 'verdadeiro_falso' ? verdadeiroFalso() : multipla(q);
+  const formato = EH_NOVO_TIPO(q.tipo) ? corpoNovoTipo(q) : q.tipo === 'numerica' ? digitada(q) : q.tipo === 'verdadeiro_falso' ? verdadeiroFalso() : multipla(q);
   return `${figura(q)}<div class="enunciado-linha"><div class="enunciado" data-falar>${q.enunciado}</div>${botaoOuvir('Ouvir o enunciado')}</div>${formato}`;
 }
 
@@ -74,6 +75,7 @@ export function ligarQuestao(container, q, aoResponder) {
     const ok = await aoResponder(bruto);
     if (ok === false) travada = false; // texto digitado inválido: pode tentar de novo
   };
+  if (EH_NOVO_TIPO(q.tipo)) { ligarNovoTipo(container, q, enviar); return; }
   ligarTecladoFisico(container, q);
   if (q.tipo === 'numerica') {
     const campo = container.querySelector('#digitado');

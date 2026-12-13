@@ -119,7 +119,9 @@ export async function render(container, params, ctx) {
       <section class="card pilha-sm">
         <h2>Álbum de figurinhas</h2>
         <p class="pequeno suave">${r.album.coladas} de ${r.album.total} figurinhas coladas (1 por habilidade dominada).</p>
-        <a class="botao botao--secundario botao--compacto" href="#/album">Abrir o álbum</a>
+        <div class="linha"><a class="botao botao--secundario botao--compacto" href="#/album">Álbum</a>
+          <a class="botao botao--secundario botao--compacto" href="#/cartas">Cartas</a>
+          <a class="botao botao--secundario botao--compacto" href="#/ranking">Recordes</a></div>
       </section>
 
       <section class="card pilha-sm">
@@ -135,6 +137,8 @@ export async function render(container, params, ctx) {
         <a class="botao botao--secundario botao--compacto" href="#/glossario">Glossário</a>
         <a class="botao botao--secundario botao--compacto" href="#/tabelas">Tabelas</a>
         <a class="botao botao--secundario botao--compacto" href="#/labs">Laboratórios interativos</a>
+        <a class="botao botao--secundario botao--compacto" href="#/flashcards">Flashcards</a>
+        <a class="botao botao--secundario botao--compacto" href="#/extras">Materiais extras</a>
       </section>
 
       <section class="card pilha-sm">

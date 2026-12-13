@@ -1,0 +1,34 @@
+/* Flashcards (F4.3), Cartas/Ranking (F7.4/F7.6), Etapa 10 Extras e Etapa 6 Novos tipos */
+
+.flashcard {
+  min-height: 180px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 0.65rem;
+  cursor: pointer;
+  border: 2px solid var(--primaria);
+}
+
+.flashcard--verso {
+  background: color-mix(in srgb, var(--primaria) 8%, var(--superficie));
+}
+
+.ord-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  border: 2px solid var(--borda);
+  border-radius: 12px;
+  background: var(--superficie);
+}
+
+.par-sel {
+  padding: 0.4rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid var(--borda);
+  background: var(--superficie);
+  color: var(--texto);
+}
