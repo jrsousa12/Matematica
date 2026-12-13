@@ -15,6 +15,8 @@ import { listarRevisao } from '../db/hab-repo.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
 import { svgTrofeu } from './chefao-svg.js';
+import { gerarLinkRelatorio } from '../motor/tarefas-link.js';
+import { hoje } from '../util/datas.js';
 
 function badgesHtml(badges) {
   return `<div class="badges">${badges.map((b) => `
@@ -132,6 +134,7 @@ export async function render(container, params, ctx) {
         <a class="botao botao--secundario botao--compacto" href="#/colinhas">Minhas colinhas</a>
         <a class="botao botao--secundario botao--compacto" href="#/glossario">Glossário</a>
         <a class="botao botao--secundario botao--compacto" href="#/tabelas">Tabelas</a>
+        <a class="botao botao--secundario botao--compacto" href="#/labs">Laboratórios interativos</a>
       </section>
 
       <section class="card pilha-sm">
@@ -139,7 +142,8 @@ export async function render(container, params, ctx) {
         <p class="pequeno suave">${ultima
     ? `Última exportação: ${formatarDiaBr(ultima)} (${r.exportacao.total_exportacoes} no total).`
     : 'Você ainda não exportou nenhuma vez.'}</p>
-        <button class="botao" id="exportar">Exportar progresso</button>
+        <div class="linha"><button class="botao" id="exportar">Exportar progresso</button>
+          <button class="botao botao--secundario" id="copiar-link-rel">Enviar link (WhatsApp)</button></div>
       </section>
 
       <section class="card pilha-sm">
@@ -175,6 +179,13 @@ export async function render(container, params, ctx) {
 
   const recarregar = () => render(container, [], ctx);
   container.querySelector('#exportar').addEventListener('click', () => abrirExportacao(recarregar));
+  container.querySelector('#copiar-link-rel')?.addEventListener('click', async () => {
+    const link = gerarLinkRelatorio({ nome: r.perfil.nome, turma: r.perfil.turma_codigo, xp: r.progresso.xp_total,
+      questoes: r.estatisticas.questoes, acertos: Math.round((r.estatisticas.percentual || 0) * r.estatisticas.questoes / 100),
+      streak: r.progresso.streak_atual, dia: hoje() });
+    try { await navigator.clipboard.writeText(link); toast('Link copiado para enviar ao professor.'); }
+    catch { toast(link); }
+  });
   if (params[0] === 'exportar') {
     history.replaceState(null, '', '#/perfil');
     abrirExportacao(recarregar);

@@ -47,6 +47,9 @@
           "Resposta: 80%."
         ]
       }
+    ],
+    "leia_mais": [
+      "Uma função afim f(x) = ax + b cresce quando a > 0 e decresce quando a < 0. O número b mostra exatamente onde a reta cruza o eixo y, enquanto a indica a inclinação (taxa de variação)."
     ]
   }
 ]

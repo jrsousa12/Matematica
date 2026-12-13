@@ -14,6 +14,7 @@ import { desafioDisponivel } from './sessao.js';
 import { proximaProva } from './prova.js';
 import { chefoesDisponiveis, listaTrofeus } from './chefao.js';
 import { figurinhasDoAlbum, resumoAlbum } from './album.js';
+import { extrairTarefaDaUrl, resumoSemana } from './tarefas-link.js';
 
 const porHabilidade = (dominio) => new Map(dominio.map((d) => [d.habilidade, d]));
 
@@ -26,9 +27,11 @@ function resumoDominio(d) {
 export async function resumoHome() {
   const estado = await hab.carregarEstado();
   const { progresso, habilidades, dominio, fila, liberadas, dia } = estado;
-  const [perfil, sessao, log, lembreteDias, temDesafio, freezeAtivo, sessoes, feitas, trofeus] = await Promise.all([
+  const tarefaUrl = extrairTarefaDaUrl();
+  if (tarefaUrl) await repo.definirConfig('tarefa_professor', tarefaUrl);
+  const [perfil, sessao, log, lembreteDias, temDesafio, freezeAtivo, sessoes, feitas, trofeus, tarefaProf] = await Promise.all([
     repo.obterPerfil(), repo.obterSessaoAtual(), repo.obterExportLog(), repo.obterConfig('lembrete_exportacao_dias'),
-    desafioDisponivel(), repo.obterConfig('freeze_automatico'), repo.listarSessoes(), repo.obterConfig('diagnostica_feita'), repo.obterConfig('trofeus_bimestre')
+    desafioDisponivel(), repo.obterConfig('freeze_automatico'), repo.listarSessoes(), repo.obterConfig('diagnostica_feita'), repo.obterConfig('trofeus_bimestre'), repo.obterConfig('tarefa_professor')
   ]);
   const dom = porHabilidade(dominio);
   const comQuestao = new Set(estado.questoes.filter((q) => q.uso !== 'diagnostica').map((q) => q.habilidade));
@@ -56,6 +59,8 @@ export async function resumoHome() {
     sessoesHoje: sessoes.filter((s) => s.tipo === 'missao' && String(s.data).slice(0, 10) === dia).length,
     diagnosticas: bimestresComDiagnostica(estado, feitas),
     chefoes: chefoesDisponiveis(estado, trofeus || {}),
+    tarefaProfessor: tarefaProf || null,
+    resumoSemana: resumoSemana(sessoes, estado.respostas, dia),
     medalhas,
     lembrarExportacao: diasSemExportar >= (lembreteDias || 7),
     diasSemExportar,

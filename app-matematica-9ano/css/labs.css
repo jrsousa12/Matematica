@@ -1,0 +1,26 @@
+/* Laboratórios interativos (Etapa 9) */
+
+.labs-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+  gap: 0.65rem;
+}
+
+.lab-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.25rem;
+  padding: 0.75rem;
+  border-radius: var(--raio-card, 16px);
+  border: 2px solid var(--borda);
+  background: var(--superficie);
+  color: var(--texto);
+  cursor: pointer;
+}
+
+.lab-card--ativo {
+  border-color: var(--primaria);
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--primaria) 25%, transparent);
+}

@@ -9,6 +9,7 @@ import { questoesComAviso, MIN_RESPOSTAS } from '../analytics/distratores.js';
 import { abertasNaOrdem, LIBERACAO_PADRAO } from '../planejar/calendario.js';
 import { hoje } from '../util/datas.js';
 import { esc, pilula } from './comum.js';
+import { gerarLinkTarefa } from '../util/tarefas-link.js';
 
 const pct = (v) => (v === null ? '-' : `${v}%`);
 
@@ -24,7 +25,9 @@ function htmlTabela(linhas) {
 }
 
 function htmlAlunos(h) {
-  return `<h2>${esc(h.codigo)} ${esc(h.titulo)}</h2><div class="tabela-rolagem"><table class="tabela" id="alunos-habilidade"><thead><tr><th>Aluno</th><th>Situação</th>
+  return `<div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;flex-wrap:wrap;"><h2>${esc(h.codigo)} ${esc(h.titulo)}</h2>
+    <button type="button" class="botao" data-mandar-tarefa="${esc(h.codigo)}">Mandar tarefa sobre isso</button></div>
+    <p id="link-tarefa-aviso" class="suave"></p><div class="tabela-rolagem"><table class="tabela" id="alunos-habilidade"><thead><tr><th>Aluno</th><th>Situação</th>
     <th class="num">Últimas 10</th><th class="num">Respondidas</th></tr></thead><tbody>${h.porAluno.map((a) => `<tr><td>${esc(a.nome)}<br><span class="suave">Código ${esc(a.ra)}</span></td>
       <td>${a.situacao ? pilula(...SITUACOES[a.situacao]) : pilula('Sem dados', 'cinza')}</td><td class="num">${pct(a.percentual)}</td><td class="num">${a.total}</td></tr>`).join('')}
     </tbody></table></div>`;
@@ -70,7 +73,13 @@ export async function renderizar(el) {
     if (!b) return;
     const area = el.querySelector('#detalhe-habilidade');
     area.hidden = false;
-    area.innerHTML = htmlAlunos(linhas.find((h) => h.codigo === b.dataset.habilidade));
+    const hab = linhas.find((h) => h.codigo === b.dataset.habilidade);
+    area.innerHTML = htmlAlunos(hab);
+    area.querySelector('[data-mandar-tarefa]')?.addEventListener('click', async () => {
+      const link = gerarLinkTarefa({ titulo: `Reforço em ${hab.codigo}`, habilidades: [hab.codigo], meta: 5, recado: `Pratique ${hab.titulo}` });
+      try { await navigator.clipboard.writeText(link); area.querySelector('#link-tarefa-aviso').textContent = 'Link da tarefa copiado! Cole no WhatsApp da turma.'; }
+      catch { area.querySelector('#link-tarefa-aviso').textContent = `Link da tarefa: ${link}`; }
+    });
     area.scrollIntoView({ block: 'start' });
   });
 }

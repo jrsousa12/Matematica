@@ -5,6 +5,7 @@ import { db, lerConfig } from '../db/schema.js';
 import { gerarBackup, validarBackup, restaurarBackup, resetarDados, baixarBackup, nomeBackup } from '../db/backup.js';
 import { hoje } from '../util/datas.js';
 import { esc } from './comum.js';
+import { temPin, definirPin, removerPin } from '../util/pin.js';
 
 const NUMEROS = [
   ['meta_sessoes_semana', 'Meta de sessões por semana', 1, 14],
@@ -88,6 +89,22 @@ export async function renderizar(el) {
       console.error(erro);
       avisoBackup.textContent = 'Não foi possível ler este arquivo como backup.';
     }
+  });
+
+  const pinCard = document.createElement('section');
+  pinCard.className = 'cartao';
+  pinCard.innerHTML = `<h2>PIN do painel (F11.1)</h2><p class="suave">Salvo só neste aparelho (hash SHA-256), nunca vai para o Git.</p>
+    <div class="filtros"><label>Novo PIN (4 a 8 dígitos)<input id="novo-pin" type="password" inputmode="numeric" maxlength="8"></label>
+    <button type="button" class="botao" id="salvar-pin">Salvar PIN</button>
+    ${temPin() ? '<button type="button" class="botao botao--secundario" id="remover-pin">Remover PIN</button>' : ''}</div>
+    <p id="aviso-pin" class="suave"></p>`;
+  el.appendChild(pinCard);
+  pinCard.querySelector('#salvar-pin').addEventListener('click', async () => {
+    try { await definirPin(pinCard.querySelector('#novo-pin').value); pinCard.querySelector('#aviso-pin').textContent = 'PIN salvo neste aparelho.'; }
+    catch (err) { pinCard.querySelector('#aviso-pin').textContent = err.message; }
+  });
+  pinCard.querySelector('#remover-pin')?.addEventListener('click', () => {
+    removerPin(); pinCard.querySelector('#aviso-pin').textContent = 'PIN removido.';
   });
 
   el.querySelector('#resetar').addEventListener('click', async () => {

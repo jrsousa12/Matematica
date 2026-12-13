@@ -10,6 +10,7 @@ import { carregarConteudo } from '../conteudo/carregar.js';
 import { formatarDiaBr, hoje } from '../util/datas.js';
 import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
 import { abrirModalAluno } from './modal-aluno.js';
+import { semanasDeRespostas, htmlGraficoSemanas } from './grafico-semanas.js';
 
 const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
 const ORDENS = {
@@ -101,7 +102,8 @@ export async function renderizar(el) {
     el.querySelector('#cards').innerHTML = htmlCards(turma.resumo, config);
     el.querySelector('#periodo').textContent =
       `Período: ${formatarDiaBr(turma.periodo.inicio)} a ${formatarDiaBr(turma.periodo.fim)}. Mostrando ${lista.length} de ${turma.alunos.length} alunos.`;
-    el.querySelector('#tabela').innerHTML = htmlTabela(lista, ordem);
+    const todasResp = base.flatMap((i) => i.respostas || []);
+    el.querySelector('#tabela').innerHTML = htmlTabela(lista, ordem) + htmlGraficoSemanas(semanasDeRespostas(todasResp));
     el.classList.toggle('periodo-personalizado', filtros.tipo === 'personalizado');
   }
   let ultimaTurma = null;

@@ -80,6 +80,25 @@ function cardDesafio(r) {
     <button class="botao botao--secundario" data-acao="desafio">Aceitar desafio</button>`);
 }
 
+function cardTarefa(r) {
+  const t = r.tarefaProfessor;
+  if (!t) return '';
+  const hab = t.habilidades?.[0] || '';
+  return `<section class="card card--destaque pilha-sm">
+    <span class="rotulo">Tarefa do professor</span>
+    <strong>${esc(t.titulo)}</strong>
+    ${t.recado ? `<p class="pequeno">${esc(t.recado)}</p>` : ''}
+    ${hab ? `<a class="botao botao--compacto" href="#/habilidade/${esc(hab)}">Praticar ${esc(hab)}</a>` : ''}
+  </section>`;
+}
+
+function cardSemana(r) {
+  const s = r.resumoSemana;
+  if (!s || !s.questoes) return '';
+  return `<section class="card pilha-sm"><span class="rotulo">Sua semana (últimos 7 dias)</span>
+    <p class="pequeno">${s.dias} ${s.dias === 1 ? 'dia' : 'dias'} de estudo · ${s.questoes} questões · ${s.pct}% de acerto.</p></section>`;
+}
+
 function cardChefao(r) {
   if (r.sessaoEmAndamento || !r.chefoes?.length) return '';
   return r.chefoes.map((b) => `<section class="card atalho" data-bimestre="${b}">
@@ -168,7 +187,7 @@ export async function render(container, params, { navegar }) {
   container.innerHTML = `
     <div class="pilha grade-home">
       <div class="pilha">${lousa(r)}</div>
-      <div class="pilha">${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardDiagnostica(r)}${cardChefao(r)}${cardDesafio(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${curiosidade}</div>
+      <div class="pilha">${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardTarefa(r)}${cardDiagnostica(r)}${cardChefao(r)}${cardDesafio(r)}${cardSemana(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${curiosidade}</div>
     </div>`;
 
   ligarSimulados(container, navegar);

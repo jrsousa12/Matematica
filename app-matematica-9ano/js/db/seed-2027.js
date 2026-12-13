@@ -8,7 +8,8 @@ import { mapaHabilidades, marcarRespostas, marcarSessoes } from '../motor/migrac
 import { dominioDeRespostas } from '../motor/dominio.js';
 import { novoErro } from '../motor/revisao.js';
 
-const BASE = 'js/data/2027/';
+const PREVIA = typeof location !== 'undefined' && new URLSearchParams(location.search).get('previa') === '1';
+const BASE = PREVIA ? '../conteudo-2027/rascunho/' : 'js/data/2027/';
 const CHAVE_VERSAO = 'content_version_2027';
 
 async function lerJson(arquivo) {
@@ -21,7 +22,7 @@ async function baixar() {
   const indice = await lerJson('indice.json');
   const salvo = await db.meta.get(CHAVE_VERSAO);
   const temHabilidades = (await db.habilidades.toArray()).length > 0;
-  if (temHabilidades && salvo?.value === indice.content_version) return false;
+  if (!PREVIA && temHabilidades && salvo?.value === indice.content_version) return false;
 
   const comConteudo = indice.bimestres.filter((b) => b.questoes + b.licoes > 0);
   const pacotes = await Promise.all(comConteudo.map((b) => lerJson(b.arquivo)));

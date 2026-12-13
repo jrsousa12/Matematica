@@ -3,9 +3,11 @@
 import { garantirConfigPadrao, lerConfig } from './db/schema.js';
 import { iniciarRouter } from './router.js';
 import { registrarComAvisoDeVersao } from './ui/aviso-versao.js';
+import { pedirPinSeNecessario } from './util/pin.js';
 
 async function iniciar() {
   try {
+    await pedirPinSeNecessario();
     await garantirConfigPadrao();
     const config = await lerConfig();
     document.getElementById('topo-turma').textContent = `${config.turma_nome} · ${config.turma_codigo}`;

@@ -6,6 +6,7 @@ import { desfazerUltimoLote, loteDesfazivel } from '../import/undo-manager.js';
 import { lerConfig } from '../db/schema.js';
 import { formatarDataHoraBr } from '../util/datas.js';
 import { esc, pilula } from './comum.js';
+import { decodificarRelatorio } from '../util/tarefas-link.js';
 import { carregarConteudo } from '../conteudo/carregar.js';
 import { mapaDoConteudo } from '../import/conversor-1-para-2.js';
 
@@ -71,7 +72,23 @@ export async function renderizar(el) {
       if (!confirm('Desfazer o último lote? Os alunos voltarão ao estado anterior à importação.')) return;
       const r = await desfazerUltimoLote();
       $('relatorio').innerHTML = `<p role="status" class="cartao">${esc(r.mensagem)}</p>`;
-      await atualizarRodape();
+      const cardLink = document.createElement('section');
+  cardLink.className = 'cartao';
+  cardLink.innerHTML = `<h2>Ler relatório por link (F11.2)</h2><p class="suave">Cole o link #r=... enviado pelo aluno pelo WhatsApp.</p>
+    <div class="filtros"><input id="link-rel" type="text" placeholder="Cole o link aqui" style="min-width:260px;">
+    <button type="button" class="botao" id="ler-link-rel">Ler link</button></div><div id="res-link-rel"></div>`;
+  el.appendChild(cardLink);
+  const mostrarLink = (txt) => {
+    try {
+      const d = decodificarRelatorio(txt);
+      if (!d) return;
+      const pct = d.questoes ? Math.round((d.acertos / d.questoes) * 100) : 0;
+      cardLink.querySelector('#res-link-rel').innerHTML = `<p><strong>${esc(d.nome)}</strong> (${esc(d.turma)}) · ${d.xp} XP · ${d.questoes} questões (${pct}% certas) · ${d.streak} dias seguidos · ${esc(d.data)}</p>`;
+    } catch (err) { cardLink.querySelector('#res-link-rel').textContent = err.message; }
+  };
+  cardLink.querySelector('#ler-link-rel').addEventListener('click', () => mostrarLink(cardLink.querySelector('#link-rel').value));
+  if (location.href.includes('r=')) mostrarLink(location.href);
+  await atualizarRodape();
     };
   }
 

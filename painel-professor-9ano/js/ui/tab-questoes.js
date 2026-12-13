@@ -30,6 +30,45 @@ function htmlAlternativas(q) {
     ${erros ? `<p class="suave">Erros previstos:</p><ul class="alternativas">${erros}</ul>` : ''}`;
 }
 
+
+function abrirProjetor(lista, inicio, codigoHab) {
+  let idx = inicio;
+  let revelar = false;
+  const ov = document.createElement('div');
+  ov.className = 'projetor-tela';
+  ov.setAttribute('role', 'dialog');
+  ov.setAttribute('aria-label', 'Modo projetor');
+  const pintar = () => {
+    const q = lista[idx];
+    const resp = q.tipo === 'multipla_escolha' ? `Resposta: ${q.correta}` : q.tipo === 'verdadeiro_falso' ? `Resposta: ${q.correta ? 'Verdadeiro' : 'Falso'}` : `Resposta: ${q.resposta}`;
+    ov.innerHTML = `<div class="projetor-topo">
+      <span>${esc(codigoHab)} · Questão ${idx + 1} de ${lista.length}</span>
+      <div class="projetor-acoes">
+        <button type="button" class="botao" data-p="ant">Anterior</button>
+        <button type="button" class="botao" data-p="prox">Próxima</button>
+        <button type="button" class="botao botao--secundario" data-p="rev">${revelar ? 'Ocultar resposta' : 'Mostrar resposta'}</button>
+        <button type="button" class="botao" data-p="fechar">Fechar</button>
+      </div>
+    </div>
+    <div class="projetor-corpo">
+      <p class="projetor-enunciado">${q.enunciado}</p>${htmlFigura(q)}
+      ${q.tipo === 'multipla_escolha' ? `<ul class="projetor-alts">${q.alternativas.map((a, i) => `<li class="${revelar && LETRAS[i] === q.correta ? 'certa' : ''}"><strong>${LETRAS[i]})</strong> ${a}</li>`).join('')}</ul>` : ''}
+      ${revelar ? `<p class="projetor-resp">${esc(resp)}</p>` : ''}
+    </div>`;
+  };
+  ov.addEventListener('click', (e) => {
+    const a = e.target.closest('[data-p]')?.dataset.p;
+    if (!a) return;
+    if (a === 'fechar') { ov.remove(); return; }
+    if (a === 'ant' && idx > 0) { idx--; revelar = false; }
+    if (a === 'prox' && idx < lista.length - 1) { idx++; revelar = false; }
+    if (a === 'rev') revelar = !revelar;
+    pintar();
+  });
+  document.body.appendChild(ov);
+  pintar();
+}
+
 function htmlQuestao(q, posicao, total) {
   return `<article class="questao-professor">
     <p class="suave">Questão ${posicao} de ${total} · ${esc(q.id)} · ${esc(DIFICULDADE[q.dificuldade] ?? q.dificuldade ?? '')}</p>
@@ -49,7 +88,8 @@ export async function renderizar(el) {
       <div class="filtros"><label>Habilidade<select id="sel-habilidade">${habilidades.map((h) =>
         `<option value="${esc(h.codigo)}">${esc(h.codigo)} · ${esc(h.titulo)} (${porHab.get(h.codigo).length})</option>`).join('')}</select></label></div>
       <div class="navegacao-questoes"><button type="button" class="botao" id="q-anterior">Anterior</button>
-        <button type="button" class="botao" id="q-proxima">Próxima</button></div>
+        <button type="button" class="botao" id="q-proxima">Próxima</button>
+        <button type="button" class="botao botao--secundario" id="q-projetor">Modo projetor</button></div>
       <div id="questao-atual" aria-live="polite"></div></section>`;
   if (!habilidades.length) { el.querySelector('#questao-atual').textContent = 'Nenhuma questão publicada.'; return; }
   const sel = el.querySelector('#sel-habilidade');
@@ -63,6 +103,7 @@ export async function renderizar(el) {
   };
   sel.addEventListener('change', () => { indice = 0; desenhar(); });
   el.querySelector('#q-anterior').addEventListener('click', () => { indice--; desenhar(); });
+  el.querySelector('#q-projetor').addEventListener('click', () => abrirProjetor(porHab.get(sel.value), indice, sel.value));
   el.querySelector('#q-proxima').addEventListener('click', () => { indice++; desenhar(); });
   desenhar();
 }
