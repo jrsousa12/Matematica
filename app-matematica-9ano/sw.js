@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.26.0';
+const VERSAO = 'mat9-v1.27.0';
 
 const ARQUIVOS = [
   './',
@@ -138,7 +138,7 @@ const ARQUIVOS = [
   'js/ui/nova-tentativa.js',
   'js/ui/som.js',
   'js/ui/antes-missao.js',
-  'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js', 'js/ui/labs.js', 'js/ui/labs-jogos.js', 'js/ui/labs-svg.js', 'js/ui/cartas.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/chefao-svg.js',
+  'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js', 'js/ui/labs.js', 'js/ui/labs-jogos.js', 'js/ui/labs-svg.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/chefao-svg.js',
   'js/ui/resultado.js',
   'js/ui/perfil.js',
   'js/ui/ajustes.js',
@@ -171,6 +171,7 @@ const ARQUIVOS = [
   'js/data/calendario.json',
   'js/data/glossario.json',
   'js/data/curiosidades.json',
+  'js/data/cartas.json',
   'js/data/2027/indice.json',
   'js/data/2027/bimestre-1.json',
   'js/data/2027/bimestre-2.json',

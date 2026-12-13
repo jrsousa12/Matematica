@@ -45,7 +45,7 @@ Modelo geral: **Sonnet**. Tudo no visual V6 (SVG, tokens, sem emojis).
 
 ### F7.6 Cartas colecionáveis
 
-**Situação:** ⏳ Espera textos e desenhos do professor.
+**Situação:** ✅ 13/12/2026 (app 1.27.0). Plano aprovado pelo professor: 15 cartas (12 revistas + Malba Tahan, Elza Gomide e Artur Avila), metas de 10 a 1.000 acertos, emblema SVG por pessoa sem rosto (campo opcional `imagem` deixa trocar depois), aviso "Carta nova!" com confete no resultado. Textos em `js/data/cartas.json`, ficha `materiais/lotes/cartas.md` aguardando revisão. "Recordes no aparelho" (parte da F7.4) mantido como está.
 - **O que é:** cartas ganhas ao acertar (no BIO, espécies; no 5A, animais).
 - **Onde ver:** BIO (Cartas de espécies); 5A `telas/album.js`.
 - **No 9º ano:** cartas de matemáticos e matemáticas, com curiosidade.

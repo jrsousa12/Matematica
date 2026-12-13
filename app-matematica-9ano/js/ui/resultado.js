@@ -11,6 +11,7 @@ import { blocoTreinou, blocoRevisar, revelarRecompensas } from './resultado-ceu.
 import { blocoRelampago } from './resultado-relampago.js';
 import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
 import { svgTrofeu } from './chefao-svg.js';
+import { blocoCartaNova, ligarCartaNova } from './cartas.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
   mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre' };
@@ -54,6 +55,7 @@ export async function render(container, params, { navegar } = {}) {
   const diag = r.tipo === 'diagnostica';
   const simulado = r.simulado ? await blocoSimulado(r, titulos, new Map(habs.map((h) => [h.codigo, h.bimestre]))) : '';
   const sub = r.jaFeito ? `Você fez este simulado em ${r.jaFeito.split('-').reverse().join('/')}.` : diag ? 'Obrigado por responder com calma.' : mensagem(r);
+  const carta = r.jaFeito ? { html: '', cartas: [] } : await blocoCartaNova(r);
   const pontos = r.itens.map((i) => `<span class="${diag ? 'feito' : i.correta ? 'certo' : 'errado'}"></span>`).join('');
   container.innerHTML = `
     <div class="pilha tela-ceu">
@@ -75,6 +77,7 @@ export async function render(container, params, { navegar } = {}) {
       ${r.medalhas.filter((m) => !r.dominadas.includes(m.habilidade) || m.medalha !== 'prata').map((m) => `
         <section class="card centro pilha-sm recompensa">${htmlMedalha(m.medalha)}<p><strong>Medalha de ${m.medalha}</strong>
         <br><span class="pequeno suave">${esc(titulos.get(m.habilidade) || m.habilidade)}</span></p></section>`).join('')}
+      ${carta.html}
       ${blocoChefao(r)}
       ${blocoRelampago(r)}
       ${diag ? '' : blocoTreinou(r, titulos)}
@@ -93,6 +96,7 @@ export async function render(container, params, { navegar } = {}) {
     </div>`;
   revelarRecompensas(container, r.tipo);
   ligarCompartilhar(container, r);
+  ligarCartaNova(container, carta.cartas);
   container.querySelector('#refazer-erros')?.addEventListener('click', async (e) => {
     const b = e.currentTarget;
     b.disabled = true;

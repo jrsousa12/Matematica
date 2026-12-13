@@ -1,22 +1,25 @@
 // Cartas colecionáveis de matemáticos e matemáticas (F7.6) + Ranking no aparelho (F7.4).
 
-export const CARTAS = [
-  { id: 'c01', nome: 'Pitágoras', epoca: 'c. 570 a.C.', meta: 5, tema: 'Geometria', fato: 'O teorema a² + b² = c² já era usado na Babilônia, mas sua escola o formalizou.' },
-  { id: 'c02', nome: 'Euclides', epoca: 'c. 300 a.C.', meta: 15, tema: 'Geometria', fato: 'Escreveu "Os Elementos", base da geometria ensinada por mais de dois milênios.' },
-  { id: 'c03', nome: 'Hipátia de Alexandria', epoca: 'c. 360–415', meta: 25, tema: 'Álgebra', fato: 'Primeira matemática documentada da história; comentou obras sobre equações e cônicas.' },
-  { id: 'c04', nome: 'Al-Khwarizmi', epoca: 'c. 780–850', meta: 35, tema: 'Álgebra', fato: 'Seu livro sobre equações deu origem à palavra "álgebra", e seu nome, a "algoritmo".' },
-  { id: 'c05', nome: 'Bhaskara II', epoca: '1114–1185', meta: 50, tema: 'Álgebra', fato: 'Sistematizou métodos para resolver equações do 2º grau na Índia medieval.' },
-  { id: 'c06', nome: 'Leonhard Euler', epoca: '1707–1783', meta: 65, tema: 'Funções', fato: 'Popularizou a notação f(x) para funções e o símbolo π para a razão da circunferência.' },
-  { id: 'c07', nome: 'Carl F. Gauss', epoca: '1777–1855', meta: 80, tema: 'Números', fato: 'Aos 10 anos somou de 1 a 100 em segundos percebendo pares que somavam 101.' },
-  { id: 'c08', nome: 'Ada Lovelace', epoca: '1815–1852', meta: 95, tema: 'Lógica', fato: 'Escreveu o primeiro algoritmo pensado para ser executado por uma máquina.' },
-  { id: 'c09', nome: 'Sofia Kovalevskaya', epoca: '1850–1891', meta: 110, tema: 'Análise', fato: 'Primeira mulher a obter doutorado em matemática moderna na Europa.' },
-  { id: 'c10', nome: 'Emmy Noether', epoca: '1882–1935', meta: 130, tema: 'Álgebra', fato: 'Revolucionou a álgebra abstrata e ligou simetrias matemáticas às leis da física.' },
-  { id: 'c11', nome: 'Katherine Johnson', epoca: '1918–2020', meta: 150, tema: 'Cálculos', fato: 'Calculou trajetórias orbitais da NASA essenciais para o pouso na Lua.' },
-  { id: 'c12', nome: 'Maryam Mirzakhani', epoca: '1977–2017', meta: 175, tema: 'Geometria', fato: 'Primeira mulher a conquistar a Medalha Fields, o maior prêmio da matemática.' }
-];
+// Os textos ficam em js/data/cartas.json (o professor edita). Funções puras: recebem a lista de cartas.
 
-export function cartasDesbloqueadas(totalAcertos = 0) {
-  return CARTAS.map((c) => ({ ...c, ganha: totalAcertos >= c.meta }));
+// Acertos que contam para as cartas: toda resposta certa, menos as da avaliação diagnóstica.
+export function contarAcertos(respostas = []) {
+  return respostas.filter((r) => r.correta && r.origem !== 'diagnostica').length;
+}
+
+export function cartasDesbloqueadas(cartas = [], totalAcertos = 0) {
+  return [...cartas].sort((a, b) => a.meta - b.meta).map((c) => ({ ...c, ganha: totalAcertos >= c.meta }));
+}
+
+// Cartas cuja meta foi alcançada entre `antes` (exclusive) e `depois` (inclusive): as ganhas nesta sessão.
+export function cartasNovas(cartas = [], antes = 0, depois = 0) {
+  return cartas.filter((c) => c.meta > antes && c.meta <= depois).sort((a, b) => a.meta - b.meta);
+}
+
+// Próxima carta a ganhar e quantos acertos faltam (null quando já tem todas).
+export function proximaCarta(cartas = [], total = 0) {
+  const c = [...cartas].sort((a, b) => a.meta - b.meta).find((x) => x.meta > total);
+  return c ? { carta: c, faltam: c.meta - total } : null;
 }
 
 // F7.4: melhores marcas do aluno neste aparelho.
