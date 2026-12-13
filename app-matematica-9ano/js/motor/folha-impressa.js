@@ -24,8 +24,16 @@ const LETRAS = ['A', 'B', 'C', 'D', 'E'];
 
 export function htmlQuestaoImpressa(q, numero) {
   let corpo = '';
-  if (q.tipo === 'multipla_escolha') {
+  if (['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo)) {
     corpo = `<ol class="folha__alternativas" type="A">${q.alternativas.map((a) => `<li>${a}</li>`).join('')}</ol>`;
+  } else if (q.tipo === 'analise_erro') {
+    corpo = `<ol class="folha__alternativas">${(q.linhas || []).map((l) => `<li>${l}</li>`).join('')}</ol><p class="folha__linha">Linha com o erro: ______</p>`;
+  } else if (q.tipo === 'ordenar') {
+    corpo = `<ul class="folha__alternativas">${(q.itens ?? q.correta).map((a) => `<li>${a}</li>`).join('')}</ul><p class="folha__linha">Ordem certa: ______________________</p>`;
+  } else if (q.tipo === 'ligar_pares') {
+    corpo = `<p>${(q.esquerda ?? q.correta.map((p) => p[0])).join(' &nbsp;|&nbsp; ')}</p><p>${(q.direita ?? q.correta.map((p) => p[1])).join(' &nbsp;|&nbsp; ')}</p><p class="folha__linha">Pares: ______________________</p>`;
+  } else if (q.tipo === 'calculo_guiado') {
+    corpo = `<ol class="folha__alternativas">${(q.passos || []).map((p) => `<li>${p} ____________</li>`).join('')}</ol>`;
   } else if (q.tipo === 'verdadeiro_falso') {
     corpo = '<p class="folha__vf">(&nbsp;&nbsp;) Verdadeiro &nbsp;&nbsp;&nbsp; (&nbsp;&nbsp;) Falso</p>';
   } else {
@@ -36,5 +44,5 @@ export function htmlQuestaoImpressa(q, numero) {
 
 // "1) C", "2) 3/4", "3) Falso": a resposta certa de cada questão, na ordem da folha.
 export function linhasGabarito(questoes) {
-  return questoes.map((q, i) => `${i + 1}) ${q.tipo === 'multipla_escolha' ? LETRAS[LETRAS.indexOf(respostaCerta(q))] : respostaCerta(q)}`);
+  return questoes.map((q, i) => `${i + 1}) ${['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo) ? LETRAS[LETRAS.indexOf(respostaCerta(q))] : respostaCerta(q)}`);
 }

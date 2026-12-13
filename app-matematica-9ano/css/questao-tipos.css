@@ -1,0 +1,36 @@
+/* Tipos novos de questão (Etapa 6): ordenar, ligar pares e cálculo guiado. Só tokens, sem cor fixa. */
+
+.ordenar__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-3);
+  padding: var(--esp-2) var(--esp-3);
+  border: 2px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  box-shadow: 0 3px 0 var(--cor-borda);
+  font-size: var(--texto-md);
+}
+.ordenar__texto { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.ordenar__setas { display: flex; gap: var(--esp-1); flex: none; }
+.ordenar__setas .botao { min-width: 44px; min-height: 44px; }
+
+.par { display: grid; gap: var(--esp-1); }
+.par__rotulo { font-weight: 700; font-size: var(--texto-md); }
+.par__escolha {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--esp-2) var(--esp-3);
+  font: inherit;
+  color: var(--cor-texto);
+  background: var(--cor-superficie);
+  border: 2px solid var(--cor-borda);
+  border-radius: var(--raio);
+}
+
+.passo-guiado { display: grid; gap: var(--esp-1); }
+.passo-guiado__rotulo { font-size: var(--texto-md); line-height: 1.5; }
+
+.ordenar__item--certo, .par__escolha--certo { border-color: var(--cor-sucesso); background: var(--cor-sucesso-suave); }
+.ordenar__item--errado, .par__escolha--errado { border-color: var(--cor-erro); background: var(--cor-erro-suave); }

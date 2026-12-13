@@ -41,25 +41,26 @@ Hoje existem: múltipla escolha, verdadeiro ou falso e numérica.
 - **Decidir:** obrigatório; recomendação: manter o gerador de antes.
 - **Tamanho:** grande.
 
-## Situação (13/12/2026)
+## Situação (13/12/2026, app 1.24.0)
 
-**Já existe (veio do zip do professor, app 1.23.0):** o app sabe corrigir (`js/motor/avaliar.js`) e desenhar (`js/ui/questao-tipos.js`) os 6 tipos F6.1 a F6.6. `js/motor/sorteio-treino.js` (F6.7) só sorteia multiplicações e não está ligado a nenhuma tela. **Nenhuma questão do banco usa os tipos novos.** Por isso, nada mudou para o aluno até agora.
+**Feito no app (partes 6a, 6c, 6d, 6e, 6f e 6g, só o lado do aplicativo):** o aluno já vê, responde e recebe a correção dos 6 tipos. Nenhuma questão do banco usa os tipos novos ainda, então o aluno não vê mudança até a parte 6b.
+- `js/motor/avaliar.js` corrige tudo (ordenar, ligar pares fora de ordem, cálculo guiado passo a passo pela conferência numérica, lacuna e predição com letras A a D e o motivo de cada errada, análise do erro por número da linha).
+- `js/motor/embaralhar.js`: ordenar nunca começa na ordem certa e a coluna da direita do ligar pares vem embaralhada (sempre igual para a mesma questão).
+- `js/ui/questao-tipos.js` + `css/questao-tipos.css`: setas em SVG, lista de escolha com "Escolha...", botão de conferir só liga com tudo preenchido, itens pintados de certo ou errado depois de corrigir.
+- Outras telas: Anterior, caderno de erros, resultado do simulado e folha impressa (com gabarito) sabem mostrar os tipos novos. O treino relâmpago já os ignora.
+- Testes: `tests/motor-avaliar-tipos.test.mjs` (5) e `tests/e2e-tipos.mjs`. `sorteio-treino.js` foi apagado (F6.7 fica com o gerador de antes).
 
-**O que falta:**
-1. **Correções no esqueleto.** Ordenar e ligar pares não embaralham: os itens aparecem na ordem gravada (se estiver na ordem certa, a resposta já vem pronta). Em ligar pares, toda caixa começa marcando a 1ª opção. O cálculo guiado compara o texto exato ("2,5" é diferente de "2.5"): deve usar a conferência numérica de cada passo. Em lacuna e predição, as opções têm números 1 a 4 em vez de A a D e não mostram o motivo de cada errada. Botões "Sobe/Desce" e a caixa de escolha ficam fora do visual Constelação (sem ícones SVG). Também não há testes do `avaliar.js` para os tipos novos.
-2. **Formato 2027 e conferidores.** Hoje `ferramentas/conteudo/regras-questao.mjs` só aceita 3 tipos. Faltam os campos de cada tipo, a conferência da estrutura, a do cálculo e a da teoria, além da ficha de revisão.
-3. **Exportação e painel.** O `schema-2.0.md` só aceita 3 tipos. Uma resposta de tipo novo faria o painel **recusar a exportação**. Precisa de `schema 2.1` com compatibilidade, importação no painel e `analisar-questoes.mjs`.
-4. **Telas que mostram questão:** caderno de erros, Anterior, refazer, ficha para imprimir, prova impressa do painel, leitura em voz e Kahoot (pular os tipos novos).
-5. **Produção:** pedido do Gemini, modelo do professor e questões de exemplo (o professor revisa antes de publicar).
+**Formato de cada tipo no banco (como o app espera):**
+| Tipo | Campos |
+|---|---|
+| `lacuna`, `predicao` | como a múltipla escolha: `alternativas` (4), `correta` (letra), `explicacao_alternativas` (letras erradas). A lacuna escreve `___` no enunciado. |
+| `analise_erro` | `linhas` (a resolução do colega, 3 a 6 linhas), `correta` (número da linha com o erro), `explicacao_alternativas` opcional por número da linha. |
+| `ordenar` | `correta` (lista na ordem certa; o app embaralha), `itens` opcional. |
+| `ligar_pares` | `correta` (lista de pares `[esquerda, direita]`), `esquerda`/`direita` opcionais. |
+| `calculo_guiado` | `passos` (texto de cada passo), `correta` (resposta de cada passo, como número), `formas` opcional por passo (`decimal` ou `fracao_irredutivel`). |
+Na exportação, a resposta das listas vai como texto curto ("a | b | c"; pares "esq = dir").
 
-**Plano proposto (uma parte por conversa):**
-- **6a. Corrigir o esqueleto e testar** (Sonnet): embaralhar, conferência numérica por passo, letras A a D com o motivo de cada errada, ícones SVG e testes unitários. Não aparece para o aluno.
-- **6b. Formato, conferidores e schema 2.1** (Opus): campos de cada tipo, conferidores, `schema 2.1`, painel e testes.
-- **6c. Lacuna e predição** (Sonnet): funcionam como múltipla escolha, então reaproveitam letra e distratores. Ligar nas telas do item 4 e propor 2 questões de exemplo.
-- **6d. Análise do erro** (Sonnet; Opus nos exemplos): cada distrator do banco vira uma resolução com erro.
-- **6e. Ordenar · 6f. Ligar pares · 6g. Cálculo guiado** (Sonnet), um por vez.
-
-**Decisões do professor:**
-- **Ordem dos tipos.** Recomendação: a ordem acima (do mais barato e mais ligado aos distratores para o mais caro).
-- **F6.7 (números sorteados).** Recomendação: manter o gerador de antes (`gerar-variacoes.mjs`, com aprovação do professor) e apagar o `sorteio-treino.js`, que não é usado.
-- **Exportação.** Recomendação: lacuna, predição e análise do erro gravam a letra A a D. Ordenar, ligar e cálculo guiado gravam um texto curto (ex.: "B,A,C").
+**O que falta (nesta ordem):**
+1. **6b (Opus):** `regras-questao.mjs` e os conferidores aceitarem os 6 tipos; `schema 2.1` (a exportação 2.0 só aceita 3 tipos: o painel recusaria a resposta de um tipo novo) com compatibilidade; painel e `analisar-questoes.mjs`; `publicar-conteudo`; `dominio.js` (peso de cada tipo, hoje 1).
+2. **Depois da 6b (Sonnet):** conversão do professor (`converter-professor.mjs`), pedido do Gemini e modelo de variação para os tipos novos; exportação para o Kahoot pula os tipos novos; leitura em voz de ordenar e ligar pares.
+3. **Questões de exemplo** (2 de lacuna, 2 de predição, 2 de análise do erro, 2 de ordenar, 2 de ligar pares, 2 de cálculo guiado) para o professor revisar. As de análise do erro pedem Opus (pedagogia). Só entram no banco com o "aprovado" do professor.

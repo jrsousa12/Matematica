@@ -1,75 +1,125 @@
-// Renderização e interação dos novos tipos de questão (Etapa 6: F6.1 a F6.6).
+// Telas dos tipos novos de questão (Etapa 6): ordenar, ligar pares, análise do erro e cálculo guiado.
+// Lacuna e predição usam a tela da múltipla escolha (letras A a D). Só monta o HTML e liga os controles;
+// quem corrige é motor/avaliar.js.
 
 import { esc } from './comum.js';
+import { ordemInicial, colunasPares } from '../motor/embaralhar.js';
 
-export const EH_NOVO_TIPO = (tipo) => ['ligar_pares', 'ordenar', 'lacuna', 'predicao', 'analise_erro', 'calculo_guiado'].includes(tipo);
+export const EH_NOVO_TIPO = (tipo) => ['ordenar', 'ligar_pares', 'analise_erro', 'calculo_guiado'].includes(tipo);
+
+const SETA = (dir) => `<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="${dir < 0 ? 'M6 15l6-6 6 6' : 'M6 9l6 6 6-6'}" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+function analiseErro(q) {
+  return `<p class="pequeno suave">Toque na linha em que está o erro:</p>
+    <ol class="alternativas" role="list">${(q.linhas || []).map((l, i) => `
+      <li><button type="button" class="alternativa" data-valor="${i + 1}">
+        <span class="alternativa__letra" aria-hidden="true">${i + 1}</span><span><span class="sr">Linha ${i + 1}: </span>${l}</span>
+      </button></li>`).join('')}</ol>`;
+}
+
+function ordenar(q) {
+  return `<div class="pilha-sm" data-novo="ordenar">
+    <p class="pequeno suave">Use as setas para colocar na ordem certa.</p>
+    <ol class="alternativas ordenar" role="list">${ordemInicial(q).map((it) => `
+      <li class="ordenar__item" data-val="${esc(it)}"><span class="ordenar__texto">${esc(it)}</span>
+        <span class="ordenar__setas">
+          <button type="button" class="botao botao--fantasma botao--compacto" data-dir="-1" aria-label="Subir: ${esc(it)}">${SETA(-1)}</button>
+          <button type="button" class="botao botao--fantasma botao--compacto" data-dir="1" aria-label="Descer: ${esc(it)}">${SETA(1)}</button>
+        </span></li>`).join('')}</ol>
+    <button type="button" class="botao" id="confirmar-tipo">Conferir ordem</button></div>`;
+}
+
+function ligarPares(q) {
+  const { esquerda, direita } = colunasPares(q);
+  return `<div class="pilha-sm" data-novo="ligar_pares">
+    <p class="pequeno suave">Escolha, para cada item, o que combina com ele.</p>
+    ${esquerda.map((esq, i) => `<div class="par">
+      <label class="par__rotulo" for="par-${i}">${esc(esq)}</label>
+      <select id="par-${i}" class="par__escolha" data-esq="${esc(esq)}"><option value="">Escolha...</option>
+        ${direita.map((d) => `<option value="${esc(d)}">${esc(d)}</option>`).join('')}</select></div>`).join('')}
+    <button type="button" class="botao" id="confirmar-tipo" disabled>Conferir pares</button></div>`;
+}
+
+function calculoGuiado(q) {
+  return `<div class="pilha-sm" data-novo="calculo_guiado">
+    ${(q.passos || []).map((p, i) => `<div class="passo-guiado"><label class="passo-guiado__rotulo" for="passo-${i}">${i + 1}. ${p}</label>
+      <input id="passo-${i}" class="visor passo-inp" autocomplete="off" autocapitalize="off" spellcheck="false"
+        placeholder="Resposta do passo ${i + 1}"></div>`).join('')}
+    <p class="pequeno suave">Frações: 3/4. Decimais: com vírgula.</p>
+    <button type="button" class="botao" id="confirmar-tipo" disabled>Conferir passos</button></div>`;
+}
 
 export function corpoNovoTipo(q) {
-  if (q.tipo === 'lacuna' || q.tipo === 'predicao') {
-    const opcoes = q.opcoes || q.alternativas || [];
-    return `<div class="alternativas">${opcoes.map((op, i) => `
-      <button type="button" class="alternativa" data-valor="${esc(op)}">
-        <span class="alternativa__letra" aria-hidden="true">${i + 1}</span><span>${op}</span>
-      </button>`).join('')}</div>`;
-  }
-  if (q.tipo === 'analise_erro') {
-    const linhas = q.linhas || q.alternativas || [];
-    return `<p class="pequeno suave">Toque na linha em que está o erro:</p>
-      <ol class="alternativas">${linhas.map((l, i) => `
-        <li><button type="button" class="alternativa" data-valor="${i + 1}">
-          <span class="alternativa__letra" aria-hidden="true">${i + 1}</span><span>${l}</span>
-        </button></li>`).join('')}</ol>`;
-  }
-  if (q.tipo === 'ordenar') {
-    return `<div class="pilha-sm" id="ord-box">
-      <p class="pequeno suave">Use as setas para colocar na ordem certa:</p>
-      <ul class="alternativas" id="ord-lista">${(q.itens || []).map((it, i) => `
-        <li class="ord-item" data-val="${esc(it)}"><span>${esc(it)}</span>
-          <span class="linha"><button type="button" class="botao botao--fantasma botao--compacto" data-dir="-1" data-i="${i}">Sobe</button>
-          <button type="button" class="botao botao--fantasma botao--compacto" data-dir="1" data-i="${i}">Desce</button></span></li>`).join('')}</ul>
-      <button type="button" class="botao" id="confirmar-tipo">Conferir ordem</button></div>`;
-  }
-  if (q.tipo === 'ligar_pares') {
-    return `<div class="pilha-sm" id="pares-box">
-      <p class="pequeno suave">Associe cada item da esquerda ao correspondente da direita:</p>
-      ${(q.esquerda || []).map((esq, i) => `<div class="linha linha--entre"><strong>${esc(esq)}</strong>
-        <select class="par-sel" data-esq="${esc(esq)}">${(q.direita || []).map((d) => `<option value="${esc(d)}">${esc(d)}</option>`).join('')}</select></div>`).join('')}
-      <button type="button" class="botao" id="confirmar-tipo">Conferir pares</button></div>`;
-  }
-  // calculo_guiado
-  return `<div class="pilha-sm" id="guiado-box">
-    ${(q.passos || []).map((p, i) => `<label class="pequeno">${i + 1}. ${esc(p)}
-      <input type="text" class="visor passo-inp" autocomplete="off" placeholder="Resposta do passo ${i + 1}"></label>`).join('')}
-    <button type="button" class="botao" id="confirmar-tipo">Conferir passos</button></div>`;
+  if (q.tipo === 'analise_erro') return analiseErro(q);
+  if (q.tipo === 'ordenar') return ordenar(q);
+  if (q.tipo === 'ligar_pares') return ligarPares(q);
+  return calculoGuiado(q);
+}
+
+// Liga os botões de ordenar: sobe e desce o item e deixa o foco nele; a 1ª "Subir" e a última "Descer" ficam desligadas.
+function ligarOrdenar(container, enviar) {
+  const ul = container.querySelector('.ordenar');
+  const atualizar = () => {
+    const itens = [...ul.children];
+    itens.forEach((li, i) => {
+      li.querySelector('[data-dir="-1"]').disabled = i === 0;
+      li.querySelector('[data-dir="1"]').disabled = i === itens.length - 1;
+    });
+  };
+  ul.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-dir]');
+    if (!btn || btn.disabled) return;
+    const li = btn.closest('.ordenar__item');
+    if (btn.dataset.dir === '-1') ul.insertBefore(li, li.previousElementSibling);
+    else ul.insertBefore(li.nextElementSibling, li);
+    atualizar();
+    li.querySelector(`[data-dir="${btn.dataset.dir}"]`)?.focus();
+    if (btn.disabled) li.querySelector('[data-dir]:not(:disabled)')?.focus();
+  });
+  atualizar();
+  container.querySelector('#confirmar-tipo').onclick = () => enviar([...ul.children].map((li) => li.dataset.val));
+}
+
+// Botão "Conferir" só liga quando todos os campos estão preenchidos.
+function ligarCampos(container, seletor, enviar, ler) {
+  const campos = [...container.querySelectorAll(seletor)];
+  const botao = container.querySelector('#confirmar-tipo');
+  const atualizar = () => { botao.disabled = campos.some((c) => !c.value.trim()); };
+  campos.forEach((c) => c.addEventListener('input', atualizar));
+  botao.onclick = () => enviar(ler(campos));
 }
 
 export function ligarNovoTipo(container, q, enviar) {
-  if (['lacuna', 'predicao', 'analise_erro'].includes(q.tipo)) {
-    container.querySelectorAll('.alternativa').forEach((b) => { b.onclick = () => enviar(b.dataset.valor); });
-    return;
+  if (q.tipo === 'analise_erro') {
+    container.querySelectorAll('.alternativa').forEach((b) => b.addEventListener('click', () => enviar(b.dataset.valor)));
+  } else if (q.tipo === 'ordenar') {
+    ligarOrdenar(container, enviar);
+  } else if (q.tipo === 'ligar_pares') {
+    ligarCampos(container, '.par__escolha', enviar, (cs) => cs.map((c) => [c.dataset.esq, c.value]));
+  } else {
+    ligarCampos(container, '.passo-inp', enviar, (cs) => cs.map((c) => c.value.trim()));
   }
+}
+
+// Depois de corrigir: pinta cada item (ordenar, ligar pares) ou a linha escolhida (análise do erro).
+// Devolve true quando tratou a questão (a marcação padrão não deve rodar).
+export function marcarNovoTipo(container, q, bruto) {
   if (q.tipo === 'ordenar') {
-    const ul = container.querySelector('#ord-lista');
-    ul.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-dir]');
-      if (!btn) return;
-      const li = btn.closest('.ord-item');
-      const dir = Number(btn.dataset.dir);
-      if (dir === -1 && li.previousElementSibling) ul.insertBefore(li, li.previousElementSibling);
-      if (dir === 1 && li.nextElementSibling) ul.insertBefore(li.nextElementSibling, li);
-    });
-    container.querySelector('#confirmar-tipo').onclick = () => {
-      enviar([...ul.querySelectorAll('.ord-item')].map((li) => li.dataset.val));
-    };
-    return;
+    [...container.querySelectorAll('.ordenar__item')].forEach((li, i) => li.classList.add(li.dataset.val === String(q.correta[i]) ? 'ordenar__item--certo' : 'ordenar__item--errado'));
+    return true;
   }
   if (q.tipo === 'ligar_pares') {
-    container.querySelector('#confirmar-tipo').onclick = () => {
-      enviar([...container.querySelectorAll('.par-sel')].map((s) => [s.dataset.esq, s.value]));
-    };
-    return;
+    container.querySelectorAll('.par__escolha').forEach((c) => {
+      const certo = q.correta.find((p) => p[0] === c.dataset.esq)?.[1] === c.value;
+      c.classList.add(certo ? 'par__escolha--certo' : 'par__escolha--errado');
+    });
+    return true;
   }
-  container.querySelector('#confirmar-tipo').onclick = () => {
-    enviar([...container.querySelectorAll('.passo-inp')].map((i) => i.value.trim()));
-  };
+  if (q.tipo === 'calculo_guiado') return true;
+  if (q.tipo === 'analise_erro') {
+    container.querySelector(`.alternativa[data-valor="${q.correta}"]`)?.classList.add('alternativa--correta');
+    if (String(bruto) !== String(q.correta)) container.querySelector(`.alternativa[data-valor="${bruto}"]`)?.classList.add('alternativa--errada');
+    return true;
+  }
+  return false;
 }

@@ -6,7 +6,9 @@ import { desenhar } from '../figuras/figuras.js';
 import { ICONES } from './icones.js';
 import { ligarTecladoFisico } from './teclado-fisico.js';
 import { botaoOuvir } from './voz.js';
-import { EH_NOVO_TIPO, corpoNovoTipo, ligarNovoTipo } from './questao-tipos.js';
+import { respostaDada } from '../motor/avaliar.js';
+import { esc } from './comum.js';
+import { EH_NOVO_TIPO, corpoNovoTipo, ligarNovoTipo, marcarNovoTipo } from './questao-tipos.js';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
 export const TECLAS = [
@@ -95,6 +97,8 @@ export function ligarQuestao(container, q, aoResponder) {
 // Depois de corrigir: trava os controles e pinta certo e errado.
 export function marcarCorrecao(container, q, bruto, correta, certa) {
   container.querySelectorAll('.alternativa, .tecla, #conferir').forEach((b) => { b.disabled = true; });
+  container.querySelectorAll('.ordenar button, .par__escolha, .passo-inp, #confirmar-tipo').forEach((c) => { c.disabled = true; });
+  if (marcarNovoTipo(container, q, bruto)) return;
   const campo = container.querySelector('#digitado');
   if (campo) { campo.readOnly = true; campo.classList.add(correta ? 'visor--certo' : 'visor--errado'); return; }
   const valorCerto = q.tipo === 'verdadeiro_falso' ? (q.correta ? 'V' : 'F') : q.correta;
@@ -103,7 +107,7 @@ export function marcarCorrecao(container, q, bruto, correta, certa) {
 }
 
 function motivo(q, r, bruto) {
-  if (q.tipo === 'multipla_escolha' && r.motivo) return `<p class="pequeno"><strong>Por que a ${bruto} está errada:</strong> ${r.motivo}</p>`;
+  if (['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo) && r.motivo) return `<p class="pequeno"><strong>Por que a ${bruto} está errada:</strong> ${r.motivo}</p>`;
   if (q.tipo === 'numerica' && r.motivo) return `<p class="pequeno">${r.motivo}</p>`;
   return '';
 }
@@ -124,7 +128,7 @@ export function htmlFeedback(q, r, bruto, terminou) {
       <p class="feedback__titulo"><span class="feedback__selo" aria-hidden="true">${r.correta ? ICONES.certo : ICONES.errado}</span>
         <span class="feedback__texto">${titulo}</span> ${r.segunda ? '' : `<span class="feedback__xp">+${r.xp} XP</span>`}</p>
       ${r.correta ? `<p class="pequeno">${q.explicacao_acerto}</p>` : `<ol class="passos-erro pequeno">
-        <li><strong>1. O que você respondeu:</strong> ${bruto}${r.motivo ? ` — ${r.motivo}` : ''}</li>
+        <li><strong>1. O que você respondeu:</strong> ${esc(respostaDada(q, bruto))}${r.motivo ? ` — ${r.motivo}` : ''}</li>
         <li><strong>2. O ponto-chave:</strong> ${q.explicacao_erro}</li>
         <li><strong>3. Resposta certa:</strong> ${r.certa}</li>
       </ol>`}

@@ -3,7 +3,7 @@
 
 import { obterQuestaoHab } from '../db/hab-repo.js';
 import { semCorrecao } from '../motor/sessao.js';
-import { respostaCerta } from '../motor/avaliar.js';
+import { respostaCerta, respostaDada } from '../motor/avaliar.js';
 import { enunciadoQuestao } from './questao-ui.js';
 import { esc } from './comum.js';
 
@@ -16,11 +16,12 @@ export const botaoAnterior = () => `<button class="botao botao--fantasma botao--
 // Texto do que o aluno marcou (letra, V/F ou número digitado).
 function textoMarcado(q, resposta) {
   if (q.tipo === 'verdadeiro_falso') return resposta === 'V' ? 'Verdadeiro' : 'Falso';
+  if (q.tipo === 'analise_erro') return respostaDada(q, resposta);
   return esc(String(resposta ?? ''));
 }
 
 function painel(q, item, posicao, feitas, total) {
-  const motivo = !item.correta && q.tipo === 'multipla_escolha' && q.explicacao_alternativas?.[item.resposta]
+  const motivo = !item.correta && ['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo) && q.explicacao_alternativas?.[item.resposta]
     ? `<p class="pequeno"><strong>Por que a ${esc(item.resposta)} está errada:</strong> ${q.explicacao_alternativas[item.resposta]}</p>` : '';
   return `<section class="card pilha rever" aria-label="Questão já respondida">
     <p class="pequeno suave">Questão ${posicao} de ${total} (só leitura)</p>

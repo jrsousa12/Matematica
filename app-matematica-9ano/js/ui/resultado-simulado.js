@@ -12,7 +12,7 @@ const LETRAS = ['A', 'B', 'C', 'D'];
 function textoResposta(q, valor) {
   if (valor === null || valor === undefined || valor === '') return 'sem resposta';
   if (q.tipo === 'verdadeiro_falso') return valor === 'V' || valor === 'Verdadeiro' ? 'Verdadeiro' : 'Falso';
-  if (q.tipo === 'multipla_escolha') {
+  if (['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo)) {
     const i = LETRAS.indexOf(valor);
     return i >= 0 ? `${valor}) ${q.alternativas[i]}` : esc(valor);
   }

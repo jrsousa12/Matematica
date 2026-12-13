@@ -15,7 +15,7 @@ const LETRAS = ['A', 'B', 'C', 'D'];
 // Texto da resposta certa: "B) 12", "7,5", "Verdadeiro".
 function textoCerto(q) {
   const certa = respostaCerta(q);
-  if (q.tipo !== 'multipla_escolha') return esc(String(certa));
+  if (!['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo)) return esc(String(certa));
   return `${esc(certa)}) ${q.alternativas[LETRAS.indexOf(certa)] ?? ''}`;
 }
 
