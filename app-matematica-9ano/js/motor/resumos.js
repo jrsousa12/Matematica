@@ -12,6 +12,8 @@ import { habilidadeAtual } from './liberacao.js';
 import { montarMissao, bimestresComDiagnostica } from './missao.js';
 import { desafioDisponivel } from './sessao.js';
 import { proximaProva } from './prova.js';
+import { chefoesDisponiveis, listaTrofeus } from './chefao.js';
+import { figurinhasDoAlbum, resumoAlbum } from './album.js';
 
 const porHabilidade = (dominio) => new Map(dominio.map((d) => [d.habilidade, d]));
 
@@ -24,9 +26,9 @@ function resumoDominio(d) {
 export async function resumoHome() {
   const estado = await hab.carregarEstado();
   const { progresso, habilidades, dominio, fila, liberadas, dia } = estado;
-  const [perfil, sessao, log, lembreteDias, temDesafio, freezeAtivo, sessoes, feitas] = await Promise.all([
+  const [perfil, sessao, log, lembreteDias, temDesafio, freezeAtivo, sessoes, feitas, trofeus] = await Promise.all([
     repo.obterPerfil(), repo.obterSessaoAtual(), repo.obterExportLog(), repo.obterConfig('lembrete_exportacao_dias'),
-    desafioDisponivel(), repo.obterConfig('freeze_automatico'), repo.listarSessoes(), repo.obterConfig('diagnostica_feita')
+    desafioDisponivel(), repo.obterConfig('freeze_automatico'), repo.listarSessoes(), repo.obterConfig('diagnostica_feita'), repo.obterConfig('trofeus_bimestre')
   ]);
   const dom = porHabilidade(dominio);
   const comQuestao = new Set(estado.questoes.filter((q) => q.uso !== 'diagnostica').map((q) => q.habilidade));
@@ -53,6 +55,7 @@ export async function resumoHome() {
     desafioDisponivel: temDesafio,
     sessoesHoje: sessoes.filter((s) => s.tipo === 'missao' && String(s.data).slice(0, 10) === dia).length,
     diagnosticas: bimestresComDiagnostica(estado, feitas),
+    chefoes: chefoesDisponiveis(estado, trofeus || {}),
     medalhas,
     lembrarExportacao: diasSemExportar >= (lembreteDias || 7),
     diasSemExportar,
@@ -99,9 +102,9 @@ export async function resumoHabilidade(codigo) {
 }
 
 export async function resumoPerfil() {
-  const [perfil, progresso, respostas, sessoes, badges, log, dominio] = await Promise.all([
+  const [perfil, progresso, respostas, sessoes, badges, log, dominio, habilidades, trofeus] = await Promise.all([
     repo.obterPerfil(), repo.obterProgresso(), repo.listarRespostas(), repo.listarSessoes(),
-    repo.listarBadges(), repo.obterExportLog(), hab.listarDominioHab()
+    repo.listarBadges(), repo.obterExportLog(), hab.listarDominioHab(), hab.listarHabilidades(), repo.obterConfig('trofeus_bimestre')
   ]);
   const conquistadas = new Map(badges.filter((b) => b.conquistada).map((b) => [b.id, b]));
   const valem = respostas.filter((r) => r.origem !== 'diagnostica');
@@ -119,6 +122,8 @@ export async function resumoPerfil() {
     },
     badges: BADGES.map((b) => ({ ...b, conquistada: conquistadas.has(b.id),
       conquistada_em: conquistadas.has(b.id) ? conquistadas.get(b.id).conquistada_em : null })),
+    album: resumoAlbum(figurinhasDoAlbum(habilidades, dominio)),
+    trofeus: listaTrofeus(trofeus || {}),
     exportacao: log
   };
 }

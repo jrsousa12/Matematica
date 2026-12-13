@@ -1,7 +1,8 @@
 // Tela inicial: sequência, XP, missão do dia, desafio, diagnóstica, simulados, habilidade atual e medalhas.
 
 import { resumoHome } from '../motor/resumos.js';
-import { iniciarMissao, iniciarDesafio, iniciarDiagnostica } from '../motor/sessao.js';
+import { iniciarMissao, iniciarDesafio, iniciarDiagnostica, iniciarChefao } from '../motor/sessao.js';
+import { svgChefao } from './chefao-svg.js';
 import { esc, toast, formatarNumero, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.js';
 import { ICONES } from './icones.js';
 import { nomeDoNivel } from './visual.js';
@@ -12,7 +13,7 @@ import { cardProva } from './prova-card.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
 
 const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio',
-  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado' };
+  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão' };
 
 function textoStreak(r) {
   if (r.streak === 'feito_hoje') return 'Missão de hoje concluída. Volte amanhã para manter a sequência.';
@@ -48,7 +49,8 @@ function missao(r) {
   }
   const feita = r.sessoesHoje > 0;
   const revisao = r.revisaoPendente ? ` ${Math.min(3, r.revisaoPendente)} delas são revisão.` : '';
-  return `<section class="lousa__missao">
+  const bim = r.habilidade ? ` data-bimestre="${r.habilidade.bimestre}"` : '';
+  return `<section class="lousa__missao"${bim}>
     <span class="rotulo">${icone} ${feita ? 'Missão de hoje feita' : 'Missão do dia'}</span>
     <h2>${r.habilidade ? esc(r.habilidade.titulo) : 'Prática do dia'}</h2>
     <p>${feita ? 'Quer praticar mais? Uma nova prática também vale XP.' : `8 questões, cerca de 10 minutos.${revisao}`}</p>
@@ -76,6 +78,17 @@ function cardDesafio(r) {
   }
   return atalho('raio', `${titulo}<p class="pequeno">Uma questão difícil, estilo SAEB e OBMEP. Acertou, ganha +15 XP extra.</p>
     <button class="botao botao--secundario" data-acao="desafio">Aceitar desafio</button>`);
+}
+
+function cardChefao(r) {
+  if (r.sessaoEmAndamento || !r.chefoes?.length) return '';
+  return r.chefoes.map((b) => `<section class="card atalho" data-bimestre="${b}">
+    <span class="atalho__icone" style="color:var(--bim)">${svgChefao(b)}</span>
+    <div class="atalho__corpo pilha-sm">
+      <span class="rotulo">Chefão do ${NOME_BIMESTRE[b]}</span>
+      <p class="pequeno">15 questões do bimestre. Acerte 12 (80%) para conquistar o troféu!</p>
+      <button class="botao botao--secundario" data-acao="chefao" data-bimestre="${b}">Enfrentar chefão</button>
+    </div></section>`).join('');
 }
 
 function cardDiagnostica(r) {
@@ -155,7 +168,7 @@ export async function render(container, params, { navegar }) {
   container.innerHTML = `
     <div class="pilha grade-home">
       <div class="pilha">${lousa(r)}</div>
-      <div class="pilha">${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardDiagnostica(r)}${cardDesafio(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${curiosidade}</div>
+      <div class="pilha">${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardDiagnostica(r)}${cardChefao(r)}${cardDesafio(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${curiosidade}</div>
     </div>`;
 
   ligarSimulados(container, navegar);
@@ -168,6 +181,7 @@ export async function render(container, params, { navegar }) {
       if (acao === 'continuar') sessao = true;
       else if (acao === 'missao') sessao = await iniciarMissao();
       else if (acao === 'desafio') sessao = await iniciarDesafio();
+      else if (acao === 'chefao') sessao = await iniciarChefao(Number(botao.dataset.bimestre));
       else sessao = await iniciarDiagnostica(Number(botao.dataset.bimestre));
       if (!sessao) {
         toast('Não há questões disponíveis agora.');

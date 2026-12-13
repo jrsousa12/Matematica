@@ -6,6 +6,7 @@ import { hoje, parseDia } from '../util/datas.js';
 import { esc, plural } from './comum.js';
 import { tocarSe } from './som.js';
 import { confete } from './festa.js';
+import { ICONES } from './icones.js';
 
 const SEMANA = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
 
@@ -30,20 +31,30 @@ export function blocoRevisar(r) {
 export function revelarRecompensas(container, tipoSessao) {
   const itens = [...container.querySelectorAll('.recompensa')];
   itens.forEach((el) => el.classList.add('recompensa--espera'));
-  const mostrar = (el) => {
+  const mostrar = (el, animar) => {
     el.classList.remove('recompensa--espera');
     if (el.dataset.som) tocarSe({ tipo: tipoSessao }, el.dataset.som);
     if (el.hasAttribute('data-festa')) confete(el); // F7.1: só nos momentos grandes
+    const xp = el.querySelector('.indicador--xp');
+    if (animar && xp && !xp.dataset.voou) {
+      xp.dataset.voou = '1';
+      const est = document.createElement('span');
+      est.className = 'estrela-xp';
+      est.setAttribute('aria-hidden', 'true');
+      est.innerHTML = ICONES.estrela;
+      xp.appendChild(est);
+      setTimeout(() => est.remove(), 900);
+    }
   };
   const raiz = document.documentElement.dataset;
   const parado = raiz.animacoes === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (parado) { itens.forEach(mostrar); return; }
+  if (parado) { itens.forEach((el) => mostrar(el, false)); return; }
   let fila = [...itens];
   const proximo = () => {
     if (!container.isConnected || !fila.length) return;
-    mostrar(fila.shift());
+    mostrar(fila.shift(), true);
     setTimeout(proximo, 500);
   };
-  container.addEventListener('click', () => { fila.forEach(mostrar); fila = []; }, { once: true });
+  container.addEventListener('click', () => { fila.forEach((el) => mostrar(el, false)); fila = []; }, { once: true });
   proximo();
 }

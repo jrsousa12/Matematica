@@ -27,7 +27,7 @@ Modelo geral: **Sonnet**. Tudo no visual V6 (SVG, tokens, sem emojis).
 
 ### F7.4 Ranking no aparelho
 
-**Situação:** ⏳ Espera o professor decidir se entra.
+**Situação:** 💡 Guardado como ideia futura (13/12/2026).
 - **O que é:** melhores pontuações neste aparelho.
 - **Onde ver:** 8A `progresso.js`; FIS `app-resultado.js`.
 - **No 9º ano:** num celular só, faz pouco sentido; um ranking da turma no painel exige cuidado (comparação entre alunos).
@@ -36,7 +36,7 @@ Modelo geral: **Sonnet**. Tudo no visual V6 (SVG, tokens, sem emojis).
 
 ### F7.5 Álbum de figurinhas
 
-**Situação:** ⏳ Espera decisão e desenhos do professor.
+**Situação:** ✅ 13/12/2026 (app 1.21.0). Tela `#/album` com emblemas geométricos SVG por habilidade dominada (`js/motor/album.js`, `js/ui/album.js`, `js/ui/album-svg.js`, `css/album.css`).
 - **O que é:** uma figurinha por habilidade, colada ao dominar.
 - **Onde ver:** 5A `app-aluna/js/telas/album.js` e `motor/figurinhas.js`; LB `js/album.js`.
 - **No 9º ano:** **parecido** com as estrelas do céu; só vale se tiver desenho próprio (ex.: matemáticos, objetos).
@@ -54,7 +54,7 @@ Modelo geral: **Sonnet**. Tudo no visual V6 (SVG, tokens, sem emojis).
 
 ### F7.7 Desenho para colorir como prêmio
 
-**Situação:** ⏳ Espera o professor decidir se entra.
+**Situação:** ❌ Descartado pelo professor (13/12/2026). Não propor de novo.
 - **O que é:** terminar um bimestre libera um desenho para pintar tocando nas partes.
 - **Onde ver:** 5A `app-aluna/js/telas/colorir.js`; LB `js/telas/colorir.js`.
 - **No 9º ano:** provavelmente infantil demais; alternativa: mandala geométrica.
@@ -63,7 +63,7 @@ Modelo geral: **Sonnet**. Tudo no visual V6 (SVG, tokens, sem emojis).
 
 ### F7.8 Troféus por bimestre
 
-**Situação:** ⏳ Depende do chefão (F5.6, ideia futura).
+**Situação:** ✅ 13/12/2026 (app 1.21.0). Grade de 4 troféus no Perfil (`js/ui/perfil.js`, `js/ui/chefao-svg.js`), ligados ao chefão F5.6.
 - **O que é:** um troféu por bimestre no Perfil (ganho no chefão ou ao dominar tudo).
 - **Onde ver:** 5A `app-aluna/js/trofeus-chefao.js`.
 - **No 9º ano:** vem com F5.6.
@@ -71,7 +71,7 @@ Modelo geral: **Sonnet**. Tudo no visual V6 (SVG, tokens, sem emojis).
 
 ### F7.9 Cuidar do mascote
 
-**Situação:** ⏳ Mascote adiado pelo professor.
+**Situação:** 💡 Guardado / adiado pelo professor (13/12/2026).
 - **O que é:** roupinhas e itens liberados por estrelas.
 - **Onde ver:** LB `js/cuidar.js` e `js/telas/cuidar.js`.
 - **No 9º ano:** **mascote adiado pelo professor**; só depois dessa decisão.

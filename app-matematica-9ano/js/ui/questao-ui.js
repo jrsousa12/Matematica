@@ -121,8 +121,11 @@ export function htmlFeedback(q, r, bruto, terminou) {
     <div class="feedback ${r.correta ? 'feedback--acerto' : 'feedback--erro'}">
       <p class="feedback__titulo"><span class="feedback__selo" aria-hidden="true">${r.correta ? ICONES.certo : ICONES.errado}</span>
         <span class="feedback__texto">${titulo}</span> ${r.segunda ? '' : `<span class="feedback__xp">+${r.xp} XP</span>`}</p>
-      ${r.correta ? '' : motivo(q, r, bruto)}
-      <p class="pequeno">${r.correta ? q.explicacao_acerto : q.explicacao_erro}</p>
+      ${r.correta ? `<p class="pequeno">${q.explicacao_acerto}</p>` : `<ol class="passos-erro pequeno">
+        <li><strong>1. O que você respondeu:</strong> ${bruto}${r.motivo ? ` — ${r.motivo}` : ''}</li>
+        <li><strong>2. O ponto-chave:</strong> ${q.explicacao_erro}</li>
+        <li><strong>3. Resposta certa:</strong> ${r.certa}</li>
+      </ol>`}
       ${htmlFonte(q)}
       ${extras.join('')}
     </div>

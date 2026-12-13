@@ -1,0 +1,83 @@
+/* Álbum de figurinhas (F7.5) e Troféus do chefão (F7.8) */
+
+.album-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  gap: 0.65rem;
+}
+
+.figurinha {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.65rem 0.45rem;
+  border-radius: var(--raio-card, 16px);
+  border: 2px solid var(--borda);
+  background: var(--superficie);
+  color: var(--bim, var(--primaria));
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+
+.figurinha:hover { transform: translateY(-2px); }
+
+.figurinha--colada {
+  border-color: var(--bim, var(--primaria));
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--bim, var(--primaria)) 25%, transparent);
+}
+
+.figurinha--falta {
+  border-style: dashed;
+  color: var(--texto-suave);
+  opacity: 0.55;
+}
+
+.figurinha__svg { width: 46px; height: 46px; }
+.figurinha__num { font-size: 0.72rem; font-weight: 700; color: var(--texto-suave); }
+.figurinha__cod { font-size: 0.72rem; font-weight: 700; color: var(--texto); }
+
+.figurinha-modal {
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  margin: 0 auto;
+  border-radius: 20px;
+  border: 2px solid var(--bim, var(--primaria));
+  color: var(--bim, var(--primaria));
+  background: var(--superficie);
+}
+.figurinha-modal .figurinha__svg { width: 68px; height: 68px; }
+
+.trofeus-grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.65rem;
+}
+
+.trofeu-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.3rem;
+  padding: 0.85rem 0.65rem;
+  border-radius: var(--raio-card, 16px);
+  border: 2px solid var(--borda);
+  background: var(--superficie);
+}
+
+.trofeu-card--ganho {
+  border-color: var(--bim, var(--primaria));
+  color: var(--bim, var(--primaria));
+}
+
+.trofeu-card--falta {
+  border-style: dashed;
+  color: var(--texto-suave);
+  opacity: 0.62;
+}
+
+.trofeu-card strong { color: var(--texto); font-size: 0.9rem; }
+.trofeu-card__svg { width: 52px; height: 52px; }

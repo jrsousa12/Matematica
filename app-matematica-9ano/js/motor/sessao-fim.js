@@ -11,6 +11,7 @@ import { habilidadeAtual } from './liberacao.js';
 import * as gami from './gamification.js';
 import { normalizarLoja, gastar } from './loja.js';
 import { novoRecorde } from './relampago.js';
+import { avaliarChefao } from './chefao.js';
 
 // Proteções da sequência compradas na Loja (V6.7): gasta as usadas e registra o evento.
 async function gastarProtecoes(loja, usadas) {
@@ -83,6 +84,16 @@ export async function concluirSessao(sessao) {
     moedasExtra += gami.MOEDAS.diagnostica;
   }
   if (simulado) { xpExtra += gami.XP.simulado; moedasExtra += gami.MOEDAS.simulado; } // não vale o streak
+  let chefao = null;
+  if (sessao.tipo === 'chefao' && total > 0) {
+    const av = avaliarChefao(acertos, total);
+    const trofeus = { ...(await repo.obterConfig('trofeus_bimestre') || {}) };
+    const jaTinha = Boolean(trofeus[sessao.bimestre]);
+    if (av.venceu && !jaTinha) { trofeus[sessao.bimestre] = dia; config.trofeus_bimestre = trofeus; }
+    xpExtra += av.venceu ? 150 : 25;
+    moedasExtra += av.venceu ? 50 : 10;
+    chefao = { bimestre: sessao.bimestre, ...av, novoTrofeu: av.venceu && !jaTinha };
+  }
   progresso = gami.aplicarGanhos(progresso, xpExtra, moedasExtra);
 
   let relampago = null;
@@ -119,7 +130,8 @@ export async function concluirSessao(sessao) {
     erradas: ['missao', 'treino', 'desafio'].includes(sessao.tipo)
       ? sessao.itens.filter((i) => !i.correta).map((i) => ({ questao_id: i.questao_id, habilidade: i.habilidade, nivel: i.nivel })) : [],
     codigo: sessao.codigo ?? null,
-    simulado: simulado ? resumoSimulado(sessao.itens) : null
+    simulado: simulado ? resumoSimulado(sessao.itens) : null,
+    chefao
   };
   await repo.definirConfig('ultimo_resultado', resumo);
   return resumo;

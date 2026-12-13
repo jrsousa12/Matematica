@@ -53,6 +53,7 @@ export const CONFIG_PADRAO = {
   desafio_data: null,
   codigos_liberacao: [],      // [{ codigo, em }] digitados pelo aluno
   diagnostica_feita: {},      // { bimestre: data }
+  trofeus_bimestre: {},       // { bimestre: data }
   preferencias: {}
 };
 

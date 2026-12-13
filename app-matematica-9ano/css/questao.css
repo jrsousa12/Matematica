@@ -124,3 +124,11 @@
 .botao-ouvir .icone { width: 24px; height: 24px; }
 .botao-ouvir--falando { outline: 3px solid var(--cor-primaria); outline-offset: 2px; }
 .ouvir-licao { float: right; margin: 0 0 var(--esp-2) var(--esp-2); }
+
+/* Correção do erro em 3 passos */
+.passos-erro {
+  margin: 0.4rem 0 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.35rem;
+}

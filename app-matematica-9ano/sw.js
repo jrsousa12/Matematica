@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.20.0';
+const VERSAO = 'mat9-v1.21.0';
 
 const ARQUIVOS = [
   './',
@@ -28,7 +28,7 @@ const ARQUIVOS = [
   'css/inicio.css',
   'css/questao.css',
   'css/licao.css',
-  'css/mapa-ceu.css',
+  'css/mapa-ceu.css', 'css/album.css',
   'css/loja.css',
   'css/estados.css',
   'css/questao-ceu.css',
@@ -72,7 +72,7 @@ const ARQUIVOS = [
   'js/motor/migracao-2027.js',
   'js/motor/gamification.js',
   'js/motor/streak.js',
-  'js/motor/treinou.js',
+  'js/motor/treinou.js', 'js/motor/album.js', 'js/motor/chefao.js',
   'js/motor/cadastro.js',
   'js/motor/resumos.js',
   'js/motor/resposta-numerica.js',
@@ -138,7 +138,7 @@ const ARQUIVOS = [
   'js/ui/nova-tentativa.js',
   'js/ui/som.js',
   'js/ui/antes-missao.js',
-  'js/ui/resultado-ceu.js',
+  'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js', 'js/ui/chefao-svg.js',
   'js/ui/resultado.js',
   'js/ui/perfil.js',
   'js/ui/ajustes.js',

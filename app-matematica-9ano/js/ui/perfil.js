@@ -14,6 +14,7 @@ import { avatar } from './avatares.js';
 import { listarRevisao } from '../db/hab-repo.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
+import { svgTrofeu } from './chefao-svg.js';
 
 function badgesHtml(badges) {
   return `<div class="badges">${badges.map((b) => `
@@ -114,6 +115,12 @@ export async function render(container, params, ctx) {
       </section>
 
       <section class="card pilha-sm">
+        <h2>Álbum de figurinhas</h2>
+        <p class="pequeno suave">${r.album.coladas} de ${r.album.total} figurinhas coladas (1 por habilidade dominada).</p>
+        <a class="botao botao--secundario botao--compacto" href="#/album">Abrir o álbum</a>
+      </section>
+
+      <section class="card pilha-sm">
         <h2>Caderno de erros</h2>
         <p class="pequeno suave">${erros ? `${erros} ${erros === 1 ? 'questão para rever' : 'questões para rever'}, com a resposta e a explicação.` : 'Nenhum erro por enquanto.'}</p>
         <a class="botao botao--secundario botao--compacto" href="#/caderno">Abrir o caderno</a>
@@ -146,6 +153,16 @@ export async function render(container, params, ctx) {
         </div>
         <p class="pequeno suave">Maior sequência: ${r.progresso.streak_recorde} dias ·
           Desafios feitos: ${r.estatisticas.desafios}</p>
+      </section>
+
+      <section class="pilha-sm grade-2__inteiro">
+        <h2>Troféus dos bimestres (${r.trofeus.filter((t) => t.conquistado).length} de ${r.trofeus.length})</h2>
+        <div class="trofeus-grade">${r.trofeus.map((t) => `
+          <div class="trofeu-card ${t.conquistado ? 'trofeu-card--ganho' : 'trofeu-card--falta'}" data-bimestre="${t.bimestre}">
+            ${svgTrofeu(t.conquistado)}<strong>${esc(t.nome)}</strong>
+            <span class="pequeno">${t.sub}</span>
+            <span class="pequeno suave">${t.conquistado ? `Conquistado em ${formatarDiaBr(t.data)}` : 'Vença o chefão do bimestre'}</span>
+          </div>`).join('')}</div>
       </section>
 
       <section class="pilha-sm grade-2__inteiro">

@@ -8,6 +8,7 @@ import { hoje, isoLocal } from '../util/datas.js';
 import { novoId } from '../util/ids.js';
 import { montarTreinoErros } from './caderno.js';
 import { montarMissao, montarTreino, escolherDesafio, montarDiagnostica } from './missao.js';
+import { montarChefao } from './chefao.js';
 import { registrarResposta } from './dominio.js';
 import { processarResposta, novaHabilidade } from './revisao.js';
 import { avaliarResposta, respostaCerta } from './avaliar.js';
@@ -15,10 +16,10 @@ import { habilidadeAtual } from './liberacao.js';
 import * as gami from './gamification.js';
 
 const TIPOS = { missao: 'missao', treino: 'treino', desafio: 'desafio', diagnostica: 'diagnostica',
-  mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo' };
+  mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo', chefao: 'chefao' };
 
 // Sem correção na hora (como numa prova): a diagnóstica, os simulados e o treino relâmpago.
-export const semCorrecao = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo'].includes(sessao?.tipo) || Boolean(sessao?.relampago);
+export const semCorrecao = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo', 'chefao'].includes(sessao?.tipo) || Boolean(sessao?.relampago);
 
 export async function criarSessao(tipo, planejada, extra = {}) {
   if (!planejada) return null;
@@ -66,6 +67,12 @@ export async function iniciarDesafio() {
   return sessao;
 }
 
+export async function iniciarChefao(bimestre) {
+  const atual = await repo.obterSessaoAtual();
+  if (atual) return atual;
+  return criarSessao('chefao', montarChefao(await hab.carregarEstado(), bimestre), { bimestre });
+}
+
 export async function iniciarDiagnostica(bimestre) {
   const atual = await repo.obterSessaoAtual();
   if (atual) return atual;
@@ -98,7 +105,7 @@ export async function responder(sessao, bruto) {
   const dia = hoje();
   const quando = isoLocal();
   const item = sessao.corrente;
-  const diag = sessao.tipo === 'diagnostica';
+  const diag = sessao.tipo === 'diagnostica' || sessao.tipo === 'chefao';
   const estado = await hab.carregarEstado();
   let progresso = estado.progresso;
   let dominio = null;

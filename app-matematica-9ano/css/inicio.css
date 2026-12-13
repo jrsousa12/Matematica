@@ -96,3 +96,8 @@
 .atalho__icone .icone { width: 22px; height: 22px; }
 .atalho__corpo { flex: 1; min-width: 0; }
 .atalho__corpo .botao { margin-top: var(--esp-3); }
+
+/* Faixa de cor do bimestre no cartão da missão */
+.lousa__missao[data-bimestre] {
+  border-top: 4px solid var(--bim, var(--primaria));
+}

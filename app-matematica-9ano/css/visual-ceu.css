@@ -120,3 +120,20 @@
 
 :root[data-visual="ceu"] .tecla,
 :root[data-visual="ceu"] .visor { border-width: var(--borda-peca); }
+
+/* Estrela que voa até o indicador de XP no resultado */
+.indicador--xp { position: relative; }
+.estrela-xp {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  color: var(--ouro, #f5a623);
+  pointer-events: none;
+  animation: estrela-xp 0.85s ease-out forwards;
+}
+.estrela-xp svg { width: 22px; height: 22px; }
+@keyframes estrela-xp {
+  0% { opacity: 0; transform: translate(-50%, 34px) scale(0.7); }
+  35% { opacity: 1; transform: translate(-50%, 8px) scale(1.15); }
+  100% { opacity: 0; transform: translate(-50%, -18px) scale(0.85); }
+}

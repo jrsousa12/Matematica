@@ -10,9 +10,10 @@ import { blocoSimulado } from './resultado-simulado.js';
 import { blocoTreinou, blocoRevisar, revelarRecompensas } from './resultado-ceu.js';
 import { blocoRelampago } from './resultado-relampago.js';
 import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
+import { svgTrofeu } from './chefao-svg.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
-  mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído' };
+  mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre' };
 const INICIO = { reforco: 'começa em reforço (questões mais fáceis)', pratica: 'começa em prática normal', adiantado: 'começa adiantada' };
 
 function mensagem(r) {
@@ -20,6 +21,22 @@ function mensagem(r) {
   if (pct === 1) return 'Prática perfeita!';
   if (pct >= 0.6) return 'Bom trabalho!';
   return 'Cada erro é uma pista. A revisão vai trazer essas questões de volta.';
+}
+
+function blocoChefao(r) {
+  const c = r.chefao;
+  if (!c) return '';
+  if (c.venceu) {
+    return `<section class="card card--destaque centro pilha-sm recompensa" data-bimestre="${c.bimestre}" data-som="nivel" data-festa>
+      <div style="color:var(--bim)">${svgTrofeu(true)}</div>
+      <h2>Chefão derrotado!</h2>
+      <p>${c.novoTrofeu ? 'Você conquistou o troféu deste bimestre! Veja no seu Perfil.' : 'Vitória confirmada contra o chefão do bimestre!'}</p>
+    </section>`;
+  }
+  return `<section class="card centro pilha-sm" data-bimestre="${c.bimestre}">
+    <h2>Quase lá!</h2>
+    <p class="pequeno">Você deu ${c.acertos} golpes de ${c.total}. Precisava de ${c.meta} para vencer o chefão. Tente de novo quando quiser!</p>
+  </section>`;
 }
 
 function blocoDiagnostica(r, titulos) {
@@ -58,6 +75,7 @@ export async function render(container, params, { navegar } = {}) {
       ${r.medalhas.filter((m) => !r.dominadas.includes(m.habilidade) || m.medalha !== 'prata').map((m) => `
         <section class="card centro pilha-sm recompensa">${htmlMedalha(m.medalha)}<p><strong>Medalha de ${m.medalha}</strong>
         <br><span class="pequeno suave">${esc(titulos.get(m.habilidade) || m.habilidade)}</span></p></section>`).join('')}
+      ${blocoChefao(r)}
       ${blocoRelampago(r)}
       ${diag ? '' : blocoTreinou(r, titulos)}
       ${blocoRevisar(r)}
