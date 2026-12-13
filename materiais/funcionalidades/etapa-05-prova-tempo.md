@@ -48,7 +48,7 @@ Modelo geral: **Sonnet**; F5.6 (chefão) pede **Opus** para o plano.
 
 ### F5.6 Chefão do bimestre
 
-**Situação:** ⏳ **Adiado para o Opus** (plano do chefão e do visual em SVG ainda não feito).
+**Situação:** 💡 **Ideia futura** (pedido do professor, 13/12/2026): fora da fila; só com plano do Opus e o professor pedindo. O troféu por bimestre (F7.8) depende dele.
 - **O que é:** 15 questões contra um "chefão"; cada acerto é um golpe; vence com 12; troféu do bimestre no Perfil.
 - **Onde ver:** 5A `app-aluna/js/motor/chefao.js`, `telas/chefao.js`, `telas/chefao-fim.js`, `trofeus-chefao.js`; CC `js/chefao.js`.
 - **No 9º ano:** chefão desenhado em SVG por constelação; no fim do bimestre; sem correção até o fim (como o simulado).

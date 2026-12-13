@@ -9,6 +9,7 @@ import { esc, htmlMedalha, toast } from './comum.js';
 import { blocoSimulado } from './resultado-simulado.js';
 import { blocoTreinou, blocoRevisar, revelarRecompensas } from './resultado-ceu.js';
 import { blocoRelampago } from './resultado-relampago.js';
+import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
   mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído' };
@@ -50,8 +51,8 @@ export async function render(container, params, { navegar } = {}) {
         <div class="indicador indicador--moeda"><strong>+${r.moedas}</strong><span class="pequeno">moedas</span></div>
         <div class="indicador indicador--streak"><strong>${r.streak}</strong><span class="pequeno">dias seguidos</span></div>
       </div>`}
-      ${r.subiuNivel ? `<section class="card card--destaque centro recompensa" data-som="nivel"><h2>Você chegou ao nível ${r.nivel}!</h2></section>` : ''}
-      ${r.dominadas.length ? `<section class="card card--destaque centro pilha-sm recompensa" data-som="dominio"><h2>Habilidade dominada!</h2>
+      ${r.subiuNivel ? `<section class="card card--destaque centro recompensa" data-som="nivel" data-festa><h2>Você chegou ao nível ${r.nivel}!</h2></section>` : ''}
+      ${r.dominadas.length ? `<section class="card card--destaque centro pilha-sm recompensa" data-som="dominio" data-festa><h2>Habilidade dominada!</h2>
         <p>${r.dominadas.map((c) => esc(titulos.get(c) || c)).join(', ')}</p>
         <p class="pequeno">Medalha de prata. Ela agora volta só na revisão.</p></section>` : ''}
       ${r.medalhas.filter((m) => !r.dominadas.includes(m.habilidade) || m.medalha !== 'prata').map((m) => `
@@ -68,10 +69,12 @@ export async function render(container, params, { navegar } = {}) {
       ${r.tipo === 'missao' && r.primeiraDoDia ? '<p class="pequeno suave centro">Missão de hoje registrada na sua sequência.</p>' : ''}
       ${r.erradas?.length ? `<button class="botao" id="refazer-erros">Refazer só os erros (${r.erradas.length})</button>
         <p class="pequeno suave centro">Rodada só de estudo: não dá XP nem moedas.</p>` : ''}
+      ${botaoCompartilhar(r)}
       <a class="botao${r.erradas?.length ? ' botao--fantasma' : ''}" href="#/home">Voltar ao início</a>
       <a class="botao botao--fantasma" href="#/mapa">Ver o mapa do ano</a>
     </div>`;
   revelarRecompensas(container, r.tipo);
+  ligarCompartilhar(container, r);
   container.querySelector('#refazer-erros')?.addEventListener('click', async (e) => {
     const b = e.currentTarget;
     b.disabled = true;

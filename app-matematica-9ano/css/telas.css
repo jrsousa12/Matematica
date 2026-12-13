@@ -125,3 +125,10 @@
 .relogio { display: flex; align-items: center; gap: var(--esp-3); }
 .relogio__tempo { font-family: var(--fonte-titulo); font-size: 1.4rem; min-width: 3.2rem; }
 .relogio .barra-progresso { flex: 1; }
+
+/* Festa (F7.1) e acertos seguidos (F7.2) */
+.confete { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 20; }
+.confete span { position: absolute; top: -12px; left: var(--x); width: 8px; height: 14px; border-radius: 2px;
+  animation: confete-cai 1.8s ease-in var(--atraso) forwards; }
+@keyframes confete-cai { to { transform: translateY(105vh) rotate(var(--giro)); opacity: 0.9; } }
+.seguidos { font-weight: 700; color: var(--cor-alerta); margin-right: var(--esp-2); }

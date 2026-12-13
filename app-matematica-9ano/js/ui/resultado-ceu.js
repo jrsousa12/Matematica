@@ -5,6 +5,7 @@ import { treinouHoje, paraRevisar } from '../motor/treinou.js';
 import { hoje, parseDia } from '../util/datas.js';
 import { esc, plural } from './comum.js';
 import { tocarSe } from './som.js';
+import { confete } from './festa.js';
 
 const SEMANA = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
 
@@ -32,6 +33,7 @@ export function revelarRecompensas(container, tipoSessao) {
   const mostrar = (el) => {
     el.classList.remove('recompensa--espera');
     if (el.dataset.som) tocarSe({ tipo: tipoSessao }, el.dataset.som);
+    if (el.hasAttribute('data-festa')) confete(el); // F7.1: só nos momentos grandes
   };
   const raiz = document.documentElement.dataset;
   const parado = raiz.animacoes === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches;

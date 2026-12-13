@@ -40,6 +40,10 @@ function iconeDificuldade(q) {
   return `<span class="dif" role="img" aria-label="${rotulo}" title="${rotulo}">${[1, 2, 3].map((i) => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span>`;
 }
 
+// F7.2: a partir de 3 acertos seguidos, um contador na rodada (nunca nas provas).
+const seguidosHtml = (sessao, prova) => (!prova && acertosSeguidos(sessao.itens) >= 3
+  ? `<span class="seguidos">${acertosSeguidos(sessao.itens)} seguidos!</span> ` : '');
+
 function pontos(sessao) {
   const html = sessao.plano.map((_, i) => {
     const item = sessao.itens[i];
@@ -64,7 +68,7 @@ function telaQuestao(sessao, questao, titulos) {
       ${podeRever(sessao) ? `<div class="linha">${botaoAnterior()}</div>` : ''}
       <div class="linha linha--entre pequeno suave">
         <span class="questao-hab">${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)} ${dif}</span>
-        <span class="nowrap">Questão ${sessao.itens.length + 1}${ehRelampago(sessao) ? '' : ` de ${sessao.plano.length}`}</span>
+        ${seguidosHtml(sessao, prova)}<span class="nowrap">Questão ${sessao.itens.length + 1}${ehRelampago(sessao) ? '' : ` de ${sessao.plano.length}`}</span>
       </div>
       <section class="card card--questao pilha" data-formato="${questao.tipo}">${corpoQuestao(questao)}</section>
       <div id="area-feedback" aria-live="polite"></div>
