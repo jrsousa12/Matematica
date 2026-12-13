@@ -1,0 +1,29 @@
+[
+  {
+    "id": "9N1.11_q091",
+    "habilidade": "9N1.11",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Bia decompôs o 60 em fatores primos. Em qual linha ela errou?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "linhas": [
+      "60 = 2 × 30",
+      "30 = 2 × 15",
+      "15 = 3 × 5",
+      "Então 60 = 2 × 3 × 5"
+    ],
+    "correta": 4,
+    "explicacao_alternativas": {
+      "1": "2 × 30 = 60. A divisão está certa.",
+      "2": "2 × 15 = 30. A divisão está certa.",
+      "3": "3 × 5 = 15, e os dois são primos."
+    },
+    "explicacao_acerto": "Correto! Bia esqueceu um dos fatores 2. O certo é 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5.",
+    "explicacao_erro": "Confira multiplicando: 2 × 3 × 5 = 30, não 60. Faltou um 2: 60 = 2 × 2 × 3 × 5.",
+    "uso": "pratica",
+    "ativa": true
+  }
+]

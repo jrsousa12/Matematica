@@ -1,0 +1,35 @@
+[
+  {
+    "id": "9N1.1_q071",
+    "habilidade": "9N1.1",
+    "tipo": "ligar_pares",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Ligue cada fração ao modo como ela é lida.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "correta": [
+      [
+        "3/4",
+        "três quartos"
+      ],
+      [
+        "2/5",
+        "dois quintos"
+      ],
+      [
+        "7/10",
+        "sete décimos"
+      ],
+      [
+        "5/8",
+        "cinco oitavos"
+      ]
+    ],
+    "explicacao_acerto": "Correto! O numerador diz quantas partes; o denominador dá o nome das partes (quartos, quintos, décimos, oitavos).",
+    "explicacao_erro": "Leia primeiro o numerador e depois o nome do denominador: 4 é quarto, 5 é quinto, 8 é oitavo e 10 é décimo.",
+    "uso": "pratica",
+    "ativa": true
+  }
+]

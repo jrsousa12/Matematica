@@ -1,0 +1,23 @@
+[
+  {
+    "id": "9N1.4_q071",
+    "habilidade": "9N1.4",
+    "tipo": "ordenar",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Coloque os números em ordem crescente (do menor para o maior).",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "correta": [
+      "0,65",
+      "0,7",
+      "3/4",
+      "4/5"
+    ],
+    "explicacao_acerto": "Correto! Em decimal: 0,65 < 0,70 < 0,75 < 0,80.",
+    "explicacao_erro": "Escreva todos em decimal com duas casas: 0,65; 0,70; <span class=\"frac\"><span>3</span><span>4</span></span> = 0,75 e <span class=\"frac\"><span>4</span><span>5</span></span> = 0,80. Depois compare.",
+    "uso": "pratica",
+    "ativa": true
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "9N1.8_q071",
+    "habilidade": "9N1.8",
+    "tipo": "lacuna",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para que as frações sejam equivalentes, complete: <span class=\"frac\"><span>2</span><span>3</span></span> = ___/12.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "alternativas": [
+      "6",
+      "8",
+      "9",
+      "11"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>6</span><span>12</span></span> é a metade, e <span class=\"frac\"><span>2</span><span>3</span></span> é mais que a metade.",
+      "C": "<span class=\"frac\"><span>9</span><span>12</span></span> é igual a <span class=\"frac\"><span>3</span><span>4</span></span>, não a <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "D": "Somou 9 ao numerador porque somou 9 ao denominador (3 + 9 = 12). Na fração equivalente, multiplica-se, não se soma."
+    },
+    "explicacao_acerto": "Correto! O denominador foi multiplicado por 4 (3 × 4 = 12), então o numerador também: 2 × 4 = 8.",
+    "explicacao_erro": "Descubra por quanto o 3 foi multiplicado para virar 12 (por 4) e multiplique o 2 pelo mesmo número: 2 × 4 = 8.",
+    "uso": "pratica",
+    "ativa": true
+  }
+]
