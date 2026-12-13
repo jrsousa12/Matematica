@@ -132,3 +132,22 @@
   animation: confete-cai 1.8s ease-in var(--atraso) forwards; }
 @keyframes confete-cai { to { transform: translateY(105vh) rotate(var(--giro)); opacity: 0.9; } }
 .seguidos { font-weight: 700; color: var(--cor-alerta); margin-right: var(--esp-2); }
+/* Fonte da questão (F10.9) */
+.fonte summary { cursor: pointer; }
+
+/* Ficha para imprimir (F10.1): na tela a folha fica escondida; ao imprimir, só ela aparece, em preto e branco */
+#folha-impressa { display: none; }
+@media print {
+  body > *:not(#folha-impressa) { display: none !important; }
+  #folha-impressa { display: block; color: #000; background: #fff; font: 12pt/1.45 serif; }
+  #folha-impressa .resumo-licao { color: #000; }
+  .folha__cab { border-bottom: 2px solid #000; margin-bottom: 12pt; }
+  .folha__questao { margin-bottom: 14pt; break-inside: avoid; }
+  .folha__alternativas { list-style-type: upper-alpha; }
+  .folha__gabarito { break-before: page; }
+}
+
+/* Tabelas interativas (F10.7) */
+.tabela-cores { width: 100%; border-collapse: collapse; }
+.tabela-cores th, .tabela-cores td { padding: var(--esp-2); border-bottom: 1px solid var(--cor-borda, currentColor); text-align: left; }
+.tabela-destaque { background: transparent; color: var(--cor-primaria); font-weight: 700; }

@@ -101,6 +101,9 @@ try {
   const codigo = (await page.textContent('#codigo-simulado')).trim();
   confere('código no formato S-XXXX-XXXX', /^S-[2-9A-HJ-NP-Z]{4}-[2-9A-HJ-NP-Z]{4}$/.test(codigo), codigo);
   const prova = montarSimuladoCodigo(conteudo, codigo);
+  confere('prova impressa: cabeçalho com nome e data e gabarito em folha à parte (F12.2)',
+    (await page.$$('#prova .cabecalho-prova')).length === 1 && /Nome: ____/.test(await page.$eval('#prova .cabecalho-prova', (e) => e.textContent))
+    && /1\) /.test(await page.$eval('#prova .gabarito-impresso', (e) => e.textContent)));
   const idsPainel = await page.$$eval('#lista-prova .questao-prova', (e) => e.map((x) => x.dataset.questao));
   confere('a prova do painel é a mesma do app, na mesma ordem', JSON.stringify(idsPainel) === JSON.stringify(prova.itens.map((i) => i.questao_id)), idsPainel.join(','));
   confere('simulado guardado na lista, ainda sem alunos', /Simulado bimestral 1/.test(await page.textContent('#tabela-simulados')) && (await page.$$('#tabela-simulados tbody tr')).length === 1);

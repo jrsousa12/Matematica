@@ -33,7 +33,7 @@ function htmlDetalhe(d) {
   const [rotuloFaixa, corFaixa] = FAIXAS[d.faixa];
   const p = d.progresso;
   return `<header class="modal__topo"><div><h2 id="modal-titulo">${esc(d.nome)}</h2><span class="suave">Código ${esc(d.ra)} - Turma ${esc(d.turma)}</span></div>
-    <button type="button" class="botao" data-fechar>Fechar</button></header>
+    <span><button type="button" class="botao botao--secundario" data-imprimir>Imprimir</button> <button type="button" class="botao" data-fechar>Fechar</button></span></header>
     <p>${pilula(rotuloRisco, corRisco)} ${pilula(rotuloFaixa, corFaixa)}</p>
     ${d.risco.motivos.length ? `<ul class="motivos-lista">${d.risco.motivos.map((m) => `<li>${esc(m)}</li>`).join('')}</ul>` : ''}
     <dl class="fatos">
@@ -58,7 +58,9 @@ export function abrirModalAluno(item, calc, habilidades) {
     dialogo.id = 'modal-aluno';
     dialogo.className = 'modal';
     dialogo.setAttribute('aria-labelledby', 'modal-titulo');
-    dialogo.addEventListener('click', (e) => { if (e.target === dialogo || e.target.closest('[data-fechar]')) dialogo.close(); });
+    dialogo.addEventListener('click', (e) => { if (e.target === dialogo || e.target.closest('[data-fechar]')) dialogo.close();
+      else if (e.target.closest('[data-imprimir]')) window.print(); // F12.9: o CSS de impressão deixa só o resumo do aluno
+    });
     document.body.append(dialogo);
   }
   dialogo.innerHTML = htmlDetalhe(montarDetalhe(item, calc, habilidades));

@@ -1,6 +1,7 @@
 // Telas de questão nos três formatos (Fase 3, parte 3e): múltipla escolha, verdadeiro ou falso e numérica
 // digitada (teclado na tela). Só monta HTML e liga os botões; quem corrige é motor/sessao.js.
 
+import { textoFonte } from '../motor/fonte.js';
 import { desenhar } from '../figuras/figuras.js';
 import { ICONES } from './icones.js';
 import { ligarTecladoFisico } from './teclado-fisico.js';
@@ -105,6 +106,12 @@ function motivo(q, r, bruto) {
   return '';
 }
 
+// F10.9: "Fonte" recolhida, para quem quer saber de onde veio a questão (só na correção, nunca em prova).
+const htmlFonte = (q) => {
+  const t = textoFonte(q);
+  return t ? `<details class="fonte pequeno suave"><summary>Fonte da questão</summary><p>${t}</p></details>` : '';
+};
+
 export function htmlFeedback(q, r, bruto, terminou) {
   const titulo = r.segunda ? 'Acertou na 2ª tentativa!' : r.correta ? 'Muito bem!' : `Quase. A resposta certa é ${r.certa}.`;
   const extras = [];
@@ -116,6 +123,7 @@ export function htmlFeedback(q, r, bruto, terminou) {
         <span class="feedback__texto">${titulo}</span> ${r.segunda ? '' : `<span class="feedback__xp">+${r.xp} XP</span>`}</p>
       ${r.correta ? '' : motivo(q, r, bruto)}
       <p class="pequeno">${r.correta ? q.explicacao_acerto : q.explicacao_erro}</p>
+      ${htmlFonte(q)}
       ${extras.join('')}
     </div>
     <button class="botao" id="proxima">${terminou ? 'Ver resultado' : r.correta ? 'Próxima questão' : 'Entendi'}</button>

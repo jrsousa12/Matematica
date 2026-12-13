@@ -129,3 +129,11 @@ test('datas das provas (F5.1): só as preenchidas, em ordem, dentro do calendari
   assert.equal(cal.provas[0].nome, 'a prova do 1º bimestre');
   assert.deepEqual(montarCalendario([], { ate: 0, datas: {} }, '2027-02-01').provas, []); // estado antigo, sem provas
 });
+
+test('gabarito da prova impressa (F12.2): letra, texto e Verdadeiro/Falso na ordem', async () => {
+  const { gabaritoDaProva } = await import('../js/planejar/simulados.js');
+  const prova = { questoes: [
+    { questao: { tipo: 'multipla_escolha', correta: 'C' } }, { questao: { tipo: 'numerica', resposta: '3/4' } },
+    { questao: { tipo: 'verdadeiro_falso', correta: false } }, { questao: null }] };
+  assert.deepEqual(gabaritoDaProva(prova), ['1) C', '2) 3/4', '3) Falso', '4) ?']);
+});

@@ -4,7 +4,7 @@
 import { db } from '../db/schema.js';
 import { lerBase } from '../db/teacher-repo.js';
 import { carregarConteudo } from '../conteudo/carregar.js';
-import { opcoesDoBimestre, sementeAleatoria, novoSimulado, provaDoCodigo, resultadosSimulados, QUANTIDADES } from '../planejar/simulados.js';
+import { opcoesDoBimestre, sementeAleatoria, novoSimulado, provaDoCodigo, resultadosSimulados, gabaritoDaProva, QUANTIDADES } from '../planejar/simulados.js';
 import { formatarDataHoraBr, isoLocal } from '../util/datas.js';
 import { esc, pilula } from './comum.js';
 
@@ -29,12 +29,15 @@ function htmlQuestao(q) {
 
 function htmlProva(sim, prova) {
   if (!prova) return '<p role="alert">Não há questões para as habilidades deste código no conteúdo do painel.</p>';
-  return `<h2>${esc(sim.nome)}</h2><p class="codigo-grande" id="codigo-simulado">${esc(sim.codigo)}</p>
+  return `<div class="so-impressao cabecalho-prova"><h1>${esc(sim.nome)}</h1>
+    <p>Nome: ________________________________ Turma: ________ Data: ___/___/_____</p></div>
+    <h2 class="nao-impressao-titulo">${esc(sim.nome)}</h2><p class="codigo-grande" id="codigo-simulado">${esc(sim.codigo)}</p>
     <p class="suave">${sim.bimestre}º bimestre, ${prova.questoes.length} questões. Escreva o código no quadro: cada aluno digita no app
     (tela inicial, "Simulado com código") e todos recebem esta mesma prova, na mesma ordem.</p>
     ${prova.semQuestao ? `<p class="suave">${prova.semQuestao} habilidade(s) ainda sem questões ficaram fora da prova.</p>` : ''}
     <p class="nao-imprimir"><button type="button" class="botao" id="imprimir">Imprimir prova com gabarito</button></p>
-    <ol class="lista-prova" id="lista-prova">${prova.questoes.map(htmlQuestao).join('')}</ol>`;
+    <ol class="lista-prova" id="lista-prova">${prova.questoes.map(htmlQuestao).join('')}</ol>
+    <section class="so-impressao gabarito-impresso"><h2>Gabarito</h2><p>${gabaritoDaProva(prova).join(' &nbsp; ')}</p></section>`;
 }
 
 function htmlLista(resultados) {

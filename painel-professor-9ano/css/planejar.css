@@ -27,4 +27,20 @@ code { font-size: 0.95em; padding: 0 3px; border-radius: 3px; background: var(--
   .topo, .nao-imprimir { display: none !important; }
   main { padding: 0; }
   .area-prova { border: 0; box-shadow: none; }
+  /* Prova do aluno (F12.2): sem marcar a certa e sem resposta; o gabarito vai em outra folha */
+  .so-impressao { display: block !important; }
+  .cabecalho-prova { border-bottom: 2px solid #000; margin-bottom: var(--esp-4); }
+  .nao-impressao-titulo, .codigo-grande { display: none; }
+  .alternativas .certa { font-weight: 400; color: inherit; }
+  .questao-prova > p.suave, .questao-prova p > span.suave { display: none; }
+  .questao-prova { break-inside: avoid; }
+  .gabarito-impresso { break-before: page; }
 }
+/* Resumo do aluno para imprimir (F12.9): com o detalhe aberto, só ele sai na folha */
+@media print {
+  body:has(#modal-aluno[open]) main, body:has(#modal-aluno[open]) .topo { display: none !important; }
+  #modal-aluno[open] { position: static; inset: auto; width: auto; max-width: none; max-height: none; overflow: visible; border: 0; box-shadow: none; }
+  #modal-aluno [data-fechar], #modal-aluno [data-imprimir] { display: none; }
+  #modal-aluno .tabela-rolagem { overflow: visible; }
+}
+.so-impressao { display: none; }

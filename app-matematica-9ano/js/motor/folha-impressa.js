@@ -1,0 +1,40 @@
+// Ficha para imprimir (F10.1): escolhe 4 questões da habilidade e monta o texto das questões e do gabarito.
+// Funções puras. A tela (js/ui/ficha-imprimir.js) só põe o resultado na página e chama a impressão.
+
+import { respostaCerta } from './avaliar.js';
+
+export const QUESTOES_NA_FICHA = 4;
+const ORDEM = ['facil', 'media', 'media', 'dificil'];
+
+// Uma fácil, duas médias e uma difícil (se faltar, completa com as outras), sem figura e sem questão de diagnóstica.
+// Sempre as mesmas para a mesma habilidade (ordem do ID), para a folha de um colega ser igual.
+export function escolherQuestoesFolha(questoes, habilidade, n = QUESTOES_NA_FICHA) {
+  const pool = questoes.filter((q) => q.habilidade === habilidade && q.ativa !== false && q.uso !== 'diagnostica' && !q.figura)
+    .sort((a, b) => a.id.localeCompare(b.id));
+  const escolhidas = [];
+  for (const dif of ORDEM.slice(0, n)) {
+    const q = pool.find((x) => x.dificuldade === dif && !escolhidas.includes(x));
+    if (q) escolhidas.push(q);
+  }
+  for (const q of pool) if (escolhidas.length < n && !escolhidas.includes(q)) escolhidas.push(q);
+  return escolhidas;
+}
+
+const LETRAS = ['A', 'B', 'C', 'D', 'E'];
+
+export function htmlQuestaoImpressa(q, numero) {
+  let corpo = '';
+  if (q.tipo === 'multipla_escolha') {
+    corpo = `<ol class="folha__alternativas" type="A">${q.alternativas.map((a) => `<li>${a}</li>`).join('')}</ol>`;
+  } else if (q.tipo === 'verdadeiro_falso') {
+    corpo = '<p class="folha__vf">(&nbsp;&nbsp;) Verdadeiro &nbsp;&nbsp;&nbsp; (&nbsp;&nbsp;) Falso</p>';
+  } else {
+    corpo = '<p class="folha__linha">Resposta: ______________________</p>';
+  }
+  return `<li class="folha__questao"><div>${q.enunciado}</div>${corpo}</li>`;
+}
+
+// "1) C", "2) 3/4", "3) Falso": a resposta certa de cada questão, na ordem da folha.
+export function linhasGabarito(questoes) {
+  return questoes.map((q, i) => `${i + 1}) ${q.tipo === 'multipla_escolha' ? LETRAS[LETRAS.indexOf(respostaCerta(q))] : respostaCerta(q)}`);
+}

@@ -124,6 +124,7 @@ export async function render(container, params, ctx) {
         <p class="pequeno suave">As fichas das habilidades abertas e os termos do ano, com explicação curta.</p>
         <a class="botao botao--secundario botao--compacto" href="#/colinhas">Minhas colinhas</a>
         <a class="botao botao--secundario botao--compacto" href="#/glossario">Glossário</a>
+        <a class="botao botao--secundario botao--compacto" href="#/tabelas">Tabelas</a>
       </section>
 
       <section class="card pilha-sm">

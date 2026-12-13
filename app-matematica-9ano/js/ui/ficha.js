@@ -6,6 +6,7 @@ import { listarLicoesHab, listarHabilidades } from '../db/hab-repo.js';
 import { dadosFicha } from '../motor/ficha.js';
 import { salvarFichaComoImagem } from './ficha-imagem.js';
 import { corpoFicha } from './ficha-corpo.js';
+import { imprimirFicha } from './ficha-imprimir.js';
 import { esc, toast } from './comum.js';
 
 function cartao(l, d) {
@@ -24,9 +25,11 @@ export async function render(container, params, { navegar }) {
   const bim = hab.bimestre || 1;
   container.innerHTML = `<div class="pilha" style="--licao-bim: var(--bim-${bim}); --licao-bim-texto: var(--bim-${bim}-texto)">
     <div class="pilha-sm"><span class="rotulo">Ficha-resumo · ${esc(codigo)}</span><h1>${esc(hab.titulo)}</h1></div>
-    <button class="botao" id="salvar-imagem">Salvar como imagem</button>
+    <div class="linha"><button class="botao" id="salvar-imagem">Salvar como imagem</button>
+      <button class="botao botao--secundario" id="imprimir-ficha">Imprimir a ficha</button></div>
     ${licoes.map((l, i) => cartao(l, dados[i])).join('')}
     <a class="botao botao--fantasma" href="#/habilidade/${esc(codigo)}">Voltar à habilidade</a></div>`;
+  container.querySelector('#imprimir-ficha').addEventListener('click', () => imprimirFicha({ codigo, habilidade: hab.titulo, dados }));
   const botao = container.querySelector('#salvar-imagem');
   botao.addEventListener('click', async () => {
     botao.disabled = true;

@@ -85,3 +85,14 @@ export function resultadosSimulados(itens, salvos) {
     };
   }).sort((a, b) => String(b.criado_em ?? '').localeCompare(String(a.criado_em ?? '')));
 }
+
+// Gabarito para a folha impressa (F12.2): "1) C", "2) 3/4", "3) Falso", na ordem da prova.
+export function gabaritoDaProva(prova) {
+  return prova.questoes.map((q, i) => {
+    const x = q.questao;
+    if (!x) return `${i + 1}) ?`;
+    const certa = x.tipo === 'multipla_escolha' ? x.correta
+      : x.tipo === 'verdadeiro_falso' ? (x.correta === true || x.correta === 'V' ? 'Verdadeiro' : 'Falso') : (x.resposta ?? x.correta ?? '?');
+    return `${i + 1}) ${certa}`;
+  });
+}

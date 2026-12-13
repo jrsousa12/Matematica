@@ -16,6 +16,7 @@ import * as glossario from './ui/glossario.js';
 import * as colinhas from './ui/colinhas.js';
 import * as sobre from './ui/sobre.js';
 import * as vespera from './ui/vespera.js';
+import * as tabelas from './ui/tabelas.js';
 import * as tour from './ui/tour.js';
 import { htmlCarregando, htmlErro } from './ui/estados.js';
 import { obterPerfil } from './db/progress-repo.js';
@@ -35,6 +36,7 @@ const ROTAS = {
   caderno: { modulo: caderno, titulo: 'Caderno de erros', barra: true, aba: 'perfil' },
   glossario: { modulo: glossario, titulo: 'Glossário', barra: true, aba: 'perfil' },
   colinhas: { modulo: colinhas, titulo: 'Minhas colinhas', barra: true, aba: 'perfil' },
+  tabelas: { modulo: tabelas, titulo: 'Tabelas', barra: true, aba: 'perfil' },
   vespera: { modulo: vespera, titulo: 'Plano da véspera', barra: true, aba: 'home' },
   sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' }
