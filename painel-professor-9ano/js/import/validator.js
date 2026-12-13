@@ -12,13 +12,14 @@ import { estrutura2, valores2 } from './regras-2.js';
 
 const REGRAS = {
   '1.0': { estrutura: estrutura1, valores: valores1 },
-  '2.0': { estrutura: estrutura2, valores: valores2 }
+  '2.0': { estrutura: estrutura2, valores: valores2 },
+  '2.1': { estrutura: estrutura2, valores: valores2 } // 2.0 + tipos novos de questão (Etapa 6)
 };
 
 // Versões que o validador conhece.
 export const VERSOES_CONHECIDAS = Object.keys(REGRAS);
 // Versões que o painel importa (Fase 5: o banco guarda por habilidade; o 1.0 entra convertido).
-export const VERSOES_IMPORTAVEIS = ['1.0', '2.0'];
+export const VERSOES_IMPORTAVEIS = ['1.0', '2.0', '2.1'];
 
 function nivel1(texto) {
   let dados;

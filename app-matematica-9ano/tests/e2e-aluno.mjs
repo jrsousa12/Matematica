@@ -44,7 +44,7 @@ await page.waitForTimeout(300);
 await page.click('[data-acao=mostrar]');
 const texto = await page.inputValue('#json-exportado');
 const snap = JSON.parse(texto);
-ok(snap.schema_version === '2.0' && snap.turma_codigo === '9A-2027', 'exportação no schema 2.0');
+ok(snap.schema_version === '2.1' && snap.turma_codigo === '9A-2027', 'exportação no schema 2.1');
 ok(snap.respostas.length === 9 && snap.dominio_habilidade.length >= 1 && snap.revisao.length === 1, 'exportação leva respostas, domínio e revisão');
 ok(snap.liberacao.habilidades.length >= 8 && snap.progresso.habilidade_atual, 'exportação leva a liberação e a habilidade atual');
 await page.click('[data-acao=copiar]'); await page.waitForTimeout(300);

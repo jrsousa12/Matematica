@@ -7,7 +7,8 @@ const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao'];
 
 export const HABILIDADE = /^9[NAGME]\d+\.\d+$/;
 export const TIPOS_SESSAO = ['missao', 'desafio', 'treino', 'mini_simulado', 'simulado_codigo', 'diagnostica', 'ferias'];
-export const TIPOS_QUESTAO = ['multipla_escolha', 'numerica', 'verdadeiro_falso'];
+export const TIPOS_QUESTAO = ['multipla_escolha', 'numerica', 'verdadeiro_falso',
+  'lacuna', 'predicao', 'analise_erro', 'ordenar', 'ligar_pares', 'calculo_guiado']; // os 6 últimos: schema 2.1
 export const ORIGENS = ['missao', 'revisao', 'reforco', 'desafio', 'treino', 'simulado', 'diagnostica'];
 const SITUACOES = ['reforco', 'pratica', 'dominada'];
 const MEDALHAS = [null, 'bronze', 'prata', 'ouro'];
@@ -26,10 +27,12 @@ export function estrutura2(s) {
   return erros;
 }
 
-// A resposta tem de combinar com o tipo da questão (null só vem de arquivo 1.0 convertido).
+// A resposta tem de combinar com o tipo da questão (null só vem de arquivo 1.0 convertido). Ordenar, ligar pares e
+// cálculo guiado gravam um texto curto ("a | b | c"), como a numérica.
 export function respostaCoerente(tipo, resposta) {
   if (resposta === null) return true;
-  if (tipo === 'multipla_escolha') return ['A', 'B', 'C', 'D'].includes(resposta);
+  if (['multipla_escolha', 'lacuna', 'predicao'].includes(tipo)) return ['A', 'B', 'C', 'D'].includes(resposta);
+  if (tipo === 'analise_erro') return /^[1-9]$/.test(resposta);
   if (tipo === 'verdadeiro_falso') return resposta === 'V' || resposta === 'F';
   return ehTexto(resposta);
 }

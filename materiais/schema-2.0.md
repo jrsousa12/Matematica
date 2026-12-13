@@ -56,7 +56,7 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
 | :--- | :--- |
 | `id`, `sessao_id`, `questao_id`, `tempo_seg`, `respondida_em` | Como no 1.0. |
 | `habilidade` | Código da matriz (`9N1.5`). Substitui `bloco_id`. |
-| `tipo` | `multipla_escolha`, `numerica` ou `verdadeiro_falso`. |
+| `tipo` | `multipla_escolha`, `numerica` ou `verdadeiro_falso`. No **2.1** também `lacuna`, `predicao`, `analise_erro`, `ordenar`, `ligar_pares` e `calculo_guiado` (seção 10). |
 | `origem` | `missao`, `revisao`, `reforco`, `desafio`, `treino`, `simulado` ou `diagnostica`. |
 | `resposta` | **O que o aluno respondeu:** letra (`"A"` a `"D"`), `"V"` ou `"F"`, ou o texto digitado exatamente como foi escrito (`"0,75"`, `"3/5"`, `"-2"`). `null` só em arquivo 1.0 convertido sem a letra ("não registrada"); desde a versão 1.3.4 o app de hoje já grava a letra no 1.0. |
 | `correta` | Verdadeiro ou falso. |
@@ -81,6 +81,19 @@ Assim o arquivo fica pequeno e a contagem de distratores continua inteira.
 ## 8. Badges e registro de exportações
 
 `badges` (**obrigatório**, pode ser vazia) e `export_log`: iguais ao 1.0.
+
+## 10. Schema 2.1 (Etapa 6, 13/12/2026)
+
+Igual ao 2.0, só que as respostas podem vir dos 6 tipos novos de questão. O app grava `"schema_version": "2.1"`; o painel
+importa 1.0, 2.0 e 2.1 (2.0 e 2.1 com as mesmas regras), e a troca de celular aceita 2.0 e 2.1.
+
+| Tipo | `resposta` gravada |
+| :--- | :--- |
+| `lacuna`, `predicao` | Letra `"A"` a `"D"` (como a múltipla escolha; os distratores contam igual). |
+| `analise_erro` | Número da linha escolhida, em texto (`"2"`). |
+| `ordenar` | Os itens na ordem em que o aluno deixou, separados por `" | "` (`"-2 | 0 | 1/2 | 3"`). |
+| `ligar_pares` | Cada par como `"esquerda = direita"`, separados por `" | "`, na ordem da coluna da esquerda. |
+| `calculo_guiado` | O que o aluno digitou em cada passo, separado por `" | "` (`"3/4 | 2"`). |
 
 ## 9. Como o painel lê um arquivo 1.0
 

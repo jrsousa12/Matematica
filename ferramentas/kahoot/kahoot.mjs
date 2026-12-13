@@ -16,13 +16,14 @@ export function converterQuestoes(questoes) {
   for (const q of questoes) {
     let respostas;
     let certa;
-    if (q.tipo === 'multipla_escolha') {
+    if (['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo)) {
       respostas = q.alternativas.map(textoPlano);
       certa = 'ABCD'.indexOf(q.correta) + 1;
     } else if (q.tipo === 'verdadeiro_falso') {
       respostas = ['Verdadeiro', 'Falso'];
       certa = q.correta === true || q.correta === 'V' ? 1 : 2;
-    } else { puladas.push({ id: q.id, motivo: 'resposta digitada (o Kahoot só tem escolha)' }); continue; }
+    } else if (q.tipo === 'numerica') { puladas.push({ id: q.id, motivo: 'resposta digitada (o Kahoot só tem escolha)' }); continue; }
+    else { puladas.push({ id: q.id, motivo: 'tipo sem equivalente no Kahoot (análise do erro, ordenar, ligar pares ou cálculo guiado)' }); continue; }
     const pergunta = textoPlano(q.enunciado);
     if (q.figura) { puladas.push({ id: q.id, motivo: 'tem figura (o Kahoot só aceita imagem enviada à parte)' }); continue; }
     if (pergunta.length > LIMITE_PERGUNTA) { puladas.push({ id: q.id, motivo: `pergunta com ${pergunta.length} caracteres (limite ${LIMITE_PERGUNTA})` }); continue; }

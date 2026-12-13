@@ -8,7 +8,7 @@ import { textoSimples as limpa } from './conteudo/regras-texto.mjs';
 
 export const FICHA_2027 = join(RAIZ, 'materiais', 'revisao-conteudo-2027.md');
 const DIF = { facil: 'fácil', media: 'média', dificil: 'difícil' };
-const TIPO = { multipla_escolha: 'múltipla escolha', numerica: 'numérica', verdadeiro_falso: 'verdadeiro ou falso' };
+import { NOME_TIPO as TIPO, COMO_MULTIPLA, linhasTipoNovo } from './conteudo/descrever-tipos.mjs';
 
 function licao(l, L) {
   L.push(`### Lição ${l.id}: ${limpa(l.titulo)}${l.provisoria ? ' (provisória)' : ''}`, '', '- [ ] Lição revisada', '');
@@ -26,7 +26,7 @@ function questao(q, L) {
     q.ativa === false && 'INATIVA', `fonte: ${q.fonte?.tipo}`].filter(Boolean).join(', ');
   L.push(`- [ ] **${q.id}** (${marcas}) ${limpa(q.enunciado)}`);
   if (q.figura) L.push(`    - Figura: ${q.figura.molde}${q.figura.descricao ? ` (${limpa(q.figura.descricao)})` : ''}`);
-  if (q.tipo === 'multipla_escolha') {
+  if (COMO_MULTIPLA.includes(q.tipo)) {
     q.alternativas.forEach((a, i) => {
       const l = 'ABCD'[i], m = q.explicacao_alternativas?.[l];
       L.push(`    - ${l}) ${limpa(a)}${l === q.correta ? '  **(correta)**' : m ? ` (por que está errada: ${limpa(m)})` : ''}`);
@@ -36,7 +36,7 @@ function questao(q, L) {
     (q.erros_previstos ?? []).forEach((e) => L.push(`    - Erro previsto ${e.resposta}: ${limpa(e.motivo)}`));
   } else if (q.tipo === 'verdadeiro_falso') {
     L.push(`    - Gabarito: **${q.correta ? 'verdadeiro' : 'falso'}**`);
-  }
+  } else linhasTipoNovo(q, limpa).forEach((x) => L.push(`    - ${x}`));
   L.push(`    - Acerto: ${limpa(q.explicacao_acerto)}`, `    - Erro: ${limpa(q.explicacao_erro)}`, '    - Obs.: ____________________', '');
 }
 

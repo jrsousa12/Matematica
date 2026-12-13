@@ -2,7 +2,9 @@
 // Funções puras, sem banco: quem chama lê os dados (o app, na Fase 3; os alunos fictícios, em ferramentas/).
 // Hoje o app ainda exporta no 1.0 (snapshot.js); este módulo já fica pronto e testado.
 
-export const SCHEMA_VERSION_2 = '2.0';
+// 2.1 (Etapa 6): igual ao 2.0, com os tipos novos de questão nas respostas. O painel lê 1.0, 2.0 e 2.1.
+export const SCHEMA_VERSION_2 = '2.1';
+export const VERSOES_2 = ['2.0', '2.1'];
 export const MAX_ESCOLHAS_NUMERICA = 5; // na numérica, guarda as 5 respostas mais dadas e junta o resto em "outras"
 
 const PREFERENCIAS = { letra_grande: false, alto_contraste: false, leitura_voz: false, trilha_adaptada: false };

@@ -60,7 +60,8 @@ Hoje existem: múltipla escolha, verdadeiro ou falso e numérica.
 | `calculo_guiado` | `passos` (texto de cada passo), `correta` (resposta de cada passo, como número), `formas` opcional por passo (`decimal` ou `fracao_irredutivel`). |
 Na exportação, a resposta das listas vai como texto curto ("a | b | c"; pares "esq = dir").
 
+**Feito na 6b (13/12/2026, app 1.25.0, painel 1.8.0):** `ferramentas/conteudo/regras-tipos-novos.mjs` (campos e regras de cada tipo, com testes em `tipos-novos.test.mjs`), conferidor de cálculo (cálculo guiado pela `conta` do último passo), fichas de revisão (lote e conteúdo 2027), Kahoot (lacuna e predição entram), distratores (análise do erro conta linhas), exportação **schema 2.1** (app grava; painel importa 1.0, 2.0 e 2.1; troca de celular lê 2.0 e 2.1) e painel (aba Questões, projetor e simulados mostram a resposta certa dos tipos novos).
+
 **O que falta (nesta ordem):**
-1. **6b (Opus):** `regras-questao.mjs` e os conferidores aceitarem os 6 tipos; `schema 2.1` (a exportação 2.0 só aceita 3 tipos: o painel recusaria a resposta de um tipo novo) com compatibilidade; painel e `analisar-questoes.mjs`; `publicar-conteudo`; `dominio.js` (peso de cada tipo, hoje 1).
-2. **Depois da 6b (Sonnet):** conversão do professor (`converter-professor.mjs`), pedido do Gemini e modelo de variação para os tipos novos; exportação para o Kahoot pula os tipos novos; leitura em voz de ordenar e ligar pares.
-3. **Questões de exemplo** (2 de lacuna, 2 de predição, 2 de análise do erro, 2 de ordenar, 2 de ligar pares, 2 de cálculo guiado) para o professor revisar. As de análise do erro pedem Opus (pedagogia). Só entram no banco com o "aprovado" do professor.
+1. **Produção (Sonnet):** conversão do professor (`converter-professor.mjs` e `materiais/modelo-questao-professor.md`), pedido do Gemini (`gerar-pedido-ia.mjs`, `ia/receber.mjs`) e, se fizer sentido, modelos de variação para os tipos novos. Leitura em voz de ordenar e ligar pares.
+2. **Questões de exemplo** (2 de cada tipo) num lote de rascunho para o professor revisar; as de análise do erro pedem Opus (pedagogia). Só entram no banco com o "aprovado" do professor.

@@ -3,6 +3,9 @@
 
 import { carregarConteudo } from '../conteudo/carregar.js';
 import { esc } from './comum.js';
+import { respostaCerta } from '../compartilhado/motor/avaliar.js';
+
+const COMO_MULTIPLA = ['multipla_escolha', 'lacuna', 'predicao'];
 
 const LETRAS = ['A', 'B', 'C', 'D'];
 const DIFICULDADE = { facil: 'Fácil', media: 'Média', dificil: 'Difícil' };
@@ -13,7 +16,7 @@ function htmlFigura(q) {
 }
 
 function htmlAlternativas(q) {
-  if (q.tipo === 'multipla_escolha') {
+  if (COMO_MULTIPLA.includes(q.tipo)) {
     return `<ul class="alternativas alternativas--grande">${q.alternativas.map((alt, i) => {
       const letra = LETRAS[i];
       const certa = letra === q.correta;
@@ -25,6 +28,10 @@ function htmlAlternativas(q) {
   if (q.tipo === 'verdadeiro_falso') {
     return `<p class="resposta-grande">Resposta certa: <strong>${q.correta ? 'Verdadeiro' : 'Falso'}</strong></p>`;
   }
+  if (q.tipo === 'analise_erro') {
+    return `<ol class="alternativas">${q.linhas.map((l, i) => `<li class="${i + 1 === q.correta ? 'certa' : ''}">${l}${i + 1 === q.correta ? ' <span class="selo-certa">o erro está aqui</span>' : ''}</li>`).join('')}</ol>`;
+  }
+  if (q.tipo !== 'numerica') return `<p class="resposta-grande">Resposta certa: <strong>${esc(respostaCerta(q))}</strong></p>`;
   const erros = (q.erros_previstos ?? []).map((e) => `<li><strong>${esc(e.resposta)}</strong>: ${esc(e.motivo)}</li>`).join('');
   return `<p class="resposta-grande">Resposta certa: <strong>${esc(q.resposta)}</strong></p>
     ${erros ? `<p class="suave">Erros previstos:</p><ul class="alternativas">${erros}</ul>` : ''}`;
@@ -40,7 +47,7 @@ function abrirProjetor(lista, inicio, codigoHab) {
   ov.setAttribute('aria-label', 'Modo projetor');
   const pintar = () => {
     const q = lista[idx];
-    const resp = q.tipo === 'multipla_escolha' ? `Resposta: ${q.correta}` : q.tipo === 'verdadeiro_falso' ? `Resposta: ${q.correta ? 'Verdadeiro' : 'Falso'}` : `Resposta: ${q.resposta}`;
+    const resp = `Resposta: ${esc(respostaCerta(q))}`;
     ov.innerHTML = `<div class="projetor-topo">
       <span>${esc(codigoHab)} · Questão ${idx + 1} de ${lista.length}</span>
       <div class="projetor-acoes">

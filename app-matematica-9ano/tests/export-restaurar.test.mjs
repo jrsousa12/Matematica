@@ -33,10 +33,10 @@ async function alunoComHistorico() {
   await fim.concluirSessao(s);
 }
 
-test('o arquivo exportado pelo app é um 2.0 válido para o painel', async () => {
+test('o arquivo exportado pelo app é um 2.1 válido para o painel', async () => {
   await alunoComHistorico();
   const s = await snap.gerarSnapshot();
-  assert.equal(s.schema_version, '2.0');
+  assert.equal(s.schema_version, '2.1');
   assert.equal(s.respostas.length, 8);
   assert.ok(s.respostas.every((r) => r.habilidade && r.tipo && r.origem && r.resposta != null));
   assert.equal(s.sessoes[0].tipo, 'missao');

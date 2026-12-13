@@ -23,9 +23,24 @@ test('o arquivo de exemplo 2.0 é válido', () => {
   assert.equal(r.ra, '900001');
 });
 
-test('a importação do painel aceita o 1.0 e o 2.0 (Fase 5)', () => {
-  assert.deepEqual(VERSOES_IMPORTAVEIS, ['1.0', '2.0']);
+test('a importação do painel aceita o 1.0, o 2.0 e o 2.1 (Fase 5 e Etapa 6)', () => {
+  assert.deepEqual(VERSOES_IMPORTAVEIS, ['1.0', '2.0', '2.1']);
   assert.equal(validar(exemplo(), { versoes: VERSOES_IMPORTAVEIS }).ok, true);
+});
+
+test('schema 2.1: respostas dos tipos novos são aceitas; tipo desconhecido não', () => {
+  const s = exemplo();
+  s.schema_version = '2.1';
+  const base = s.respostas[0];
+  s.respostas.push({ ...base, id: 'r_n1', tipo: 'lacuna', resposta: 'C' }, { ...base, id: 'r_n2', tipo: 'analise_erro', resposta: '3' },
+    { ...base, id: 'r_n3', tipo: 'ordenar', resposta: 'a | b | c' }, { ...base, id: 'r_n4', tipo: 'ligar_pares', resposta: 'x = 1 | y = 2' },
+    { ...base, id: 'r_n5', tipo: 'calculo_guiado', resposta: '3/4 | 2' }, { ...base, id: 'r_n6', tipo: 'predicao', resposta: 'A' });
+  const r = validar(s, { versoes: VERSOES_IMPORTAVEIS });
+  assert.equal(r.ok, true, r.erros.join(' | '));
+  s.respostas.push({ ...base, id: 'r_n7', tipo: 'desenho', resposta: 'x' });
+  assert.equal(validar(s, { versoes: VERSOES_IMPORTAVEIS }).ok, false);
+  assert.equal(respostaCoerente('lacuna', 'E'), false);
+  assert.equal(respostaCoerente('analise_erro', 'linha 2'), false);
 });
 
 const ESTRUTURA = [

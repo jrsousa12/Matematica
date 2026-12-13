@@ -1,9 +1,9 @@
 // Ficha de revisão de um lote (Markdown legível no celular). fichaDoLote(dados) -> string.
-const nomeTipo = { multipla_escolha: 'múltipla escolha', numerica: 'numérica', verdadeiro_falso: 'verdadeiro ou falso' };
+import { NOME_TIPO as nomeTipo, COMO_MULTIPLA, linhasTipoNovo } from '../conteudo/descrever-tipos.mjs';
 
 function bloco(q, avisos, limpar) {
   const l = [`### ${q.id} · ${nomeTipo[q.tipo]} · ${q.dificuldade}${q.contextualizada ? ' · contextualizada' : ''}`, '', limpar(q.enunciado), ''];
-  if (q.tipo === 'multipla_escolha') {
+  if (COMO_MULTIPLA.includes(q.tipo)) {
     q.alternativas.forEach((a, i) => {
       const letra = 'ABCD'[i];
       l.push(`- ${letra}${letra === q.correta ? ' (certa)' : ''}: ${limpar(a)}${letra === q.correta ? '' : `  \n  _erro:_ ${limpar(q.explicacao_alternativas[letra])}`}`);
@@ -11,7 +11,8 @@ function bloco(q, avisos, limpar) {
   } else if (q.tipo === 'numerica') {
     l.push(`- Resposta: ${q.resposta}${q.forma ? ` (${q.forma})` : ''}`);
     (q.erros_previstos ?? []).forEach((e) => l.push(`- Erro previsto ${e.resposta}: ${limpar(e.motivo)}`));
-  } else l.push(`- Gabarito: ${q.correta ? 'verdadeiro' : 'falso'}`);
+  } else if (q.tipo === 'verdadeiro_falso') l.push(`- Gabarito: ${q.correta ? 'verdadeiro' : 'falso'}`);
+  else linhasTipoNovo(q, limpar).forEach((x) => l.push(`- ${x}`));
   l.push('', `_Acerto:_ ${limpar(q.explicacao_acerto)}`, `_Erro:_ ${limpar(q.explicacao_erro)}`);
   (avisos ?? []).forEach((a) => l.push(`> AVISO: ${a}`));
   return l.join('\n');

@@ -62,6 +62,6 @@ function avisoDominioHabilidade(s) {
 }
 
 export function gerarAvisos(s, agora = new Date()) {
-  const dominio = s.schema_version === '2.0' ? avisoDominioHabilidade(s) : avisoDominioBloco(s);
+  const dominio = s.schema_version !== '1.0' ? avisoDominioHabilidade(s) : avisoDominioBloco(s);
   return [...avisoData(s, agora), ...avisoXp(s), ...dominio];
 }

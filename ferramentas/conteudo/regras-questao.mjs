@@ -1,10 +1,12 @@
-// Regras de uma questão do formato 2027 (tipos: multipla_escolha, numerica, verdadeiro_falso; figura opcional em qualquer um).
+// Regras de uma questão do formato 2027 (tipos: multipla_escolha, numerica, verdadeiro_falso e os novos da Etapa 6 em
+// regras-tipos-novos.mjs; figura opcional em qualquer um).
 // conferirQuestao(q, ctx) devolve a lista de problemas (vazia = questão em ordem). ctx = { habilidades: Set de códigos válidos }.
 // O esquema completo está em REFERENCIA.md, seção "Formato do conteúdo 2027".
 import { validar as validarFigura } from '../../app-matematica-9ano/js/figuras/figuras.js';
 import { lerNumero, conferirNumerica, FORMAS } from '../../app-matematica-9ano/js/motor/resposta-numerica.js';
+import { TIPOS_NOVOS, CAMPOS_NOVOS, problemasTipoNovo } from './regras-tipos-novos.mjs';
 
-export const TIPOS = ['multipla_escolha', 'numerica', 'verdadeiro_falso'];
+export const TIPOS = ['multipla_escolha', 'numerica', 'verdadeiro_falso', ...TIPOS_NOVOS];
 export const DIFICULDADES = ['facil', 'media', 'dificil'];
 export const FONTES = ['autoral', 'variacao', 'publica', 'ia'];
 export const LETRAS = ['A', 'B', 'C', 'D'];
@@ -17,6 +19,7 @@ const DO_TIPO = {
   multipla_escolha: ['alternativas', 'correta', 'explicacao_alternativas'],
   numerica: ['resposta', 'forma', 'erros_previstos'],
   verdadeiro_falso: ['correta'],
+  ...CAMPOS_NOVOS,
 };
 
 const texto = (v) => typeof v === 'string' && v.trim() !== '';
@@ -25,6 +28,7 @@ const conta = (t, re) => (t.match(re) || []).length;
 // Só a parte que depende do tipo (usada também pelo exercício guiado das lições).
 export function problemasDoTipo(q) {
   const p = [];
+  if (TIPOS_NOVOS.includes(q.tipo)) return problemasTipoNovo(q, (x) => problemasDoTipo({ ...x, tipo: 'multipla_escolha' }));
   if (q.tipo === 'multipla_escolha') {
     const alts = q.alternativas;
     if (!Array.isArray(alts) || alts.length !== 4 || !alts.every(texto)) return ['precisa de 4 alternativas com texto'];

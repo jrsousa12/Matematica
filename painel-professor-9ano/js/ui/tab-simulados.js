@@ -7,6 +7,7 @@ import { carregarConteudo } from '../conteudo/carregar.js';
 import { opcoesDoBimestre, sementeAleatoria, novoSimulado, provaDoCodigo, resultadosSimulados, gabaritoDaProva, QUANTIDADES } from '../planejar/simulados.js';
 import { formatarDataHoraBr, isoLocal } from '../util/datas.js';
 import { esc, pilula } from './comum.js';
+import { respostaCerta } from '../compartilhado/motor/avaliar.js';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
 const pct = (v) => (v === null || v === undefined ? '-' : `${v}%`);
@@ -21,9 +22,9 @@ function htmlHabilidades(opcoes) {
 function htmlQuestao(q) {
   const x = q.questao;
   if (!x) return `<li>${esc(q.questao_id)} (questão não encontrada no conteúdo do painel)</li>`;
-  const resposta = x.tipo === 'multipla_escolha'
+  const resposta = ['multipla_escolha', 'lacuna', 'predicao'].includes(x.tipo)
     ? `<ol class="alternativas">${(x.alternativas ?? []).map((a, i) => `<li class="${LETRAS[i] === x.correta ? 'certa' : ''}"><b>${LETRAS[i]})</b> ${a}</li>`).join('')}</ol>`
-    : `<p class="suave">Resposta: <strong>${esc(x.tipo === 'verdadeiro_falso' ? (x.correta === true || x.correta === 'V' ? 'Verdadeiro' : 'Falso') : (x.resposta ?? x.correta ?? ''))}</strong></p>`;
+    : `<p class="suave">Resposta: <strong>${esc(respostaCerta(x))}</strong></p>`;
   return `<li class="questao-prova" data-questao="${esc(x.id)}"><p><span class="suave">${esc(x.id)} · ${esc(q.habilidade)} · ${esc(x.dificuldade ?? '')}</span><br>${x.enunciado}</p>${resposta}</li>`;
 }
 

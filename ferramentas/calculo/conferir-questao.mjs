@@ -99,8 +99,12 @@ function conferirNumerica(q, { cont, falha, detalhe }) {
   else if (detalhe) console.log(`ok    ${q.id} [${origem}] ${r.expr} = ${r.valor}`);
 }
 
+// Tipos novos (Etapa 6): lacuna e predição como a múltipla escolha; cálculo guiado pela resposta do último passo;
+// análise do erro, ordenar e ligar pares não têm uma conta só (conferir pela explicação, como o V/F).
 export function conferirPorConta(q, ctx) {
   if (q.tipo === 'numerica') return conferirNumerica(q, ctx);
+  if (q.tipo === 'calculo_guiado') return conferirNumerica({ ...q, resposta: q.correta?.at(-1) }, ctx);
   if (q.tipo === 'verdadeiro_falso') return void ctx.cont.vf++;
+  if (['analise_erro', 'ordenar', 'ligar_pares'].includes(q.tipo)) return void (ctx.cont.semConta = (ctx.cont.semConta ?? 0) + 1);
   return conferirMultipla(q, ctx);
 }

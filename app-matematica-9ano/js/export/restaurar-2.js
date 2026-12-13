@@ -3,7 +3,7 @@
 // (só se perde o que foi feito depois dessa exportação).
 
 import { progressoInicial } from '../db/schema.js';
-import { SCHEMA_VERSION_2 } from './montador-2.js';
+import { VERSOES_2 } from './montador-2.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
 
@@ -18,7 +18,7 @@ export function lerExportacao(texto) {
   if (!s || typeof s !== 'object' || s.schema_version === undefined) {
     return { ok: false, erro: 'Este não é um arquivo de progresso do app.' };
   }
-  if (s.schema_version !== SCHEMA_VERSION_2) {
+  if (!VERSOES_2.includes(s.schema_version)) {
     return { ok: false, erro: `Este arquivo é de uma versão antiga do app (${s.schema_version}). Fale com o professor.` };
   }
   if (!s.perfil?.nome || !s.perfil?.ra || !s.turma_codigo || !s.progresso || LISTAS.some((l) => !Array.isArray(s[l]))) {

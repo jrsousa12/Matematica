@@ -2,6 +2,7 @@
 // O código sai das MESMAS funções do app (js/compartilhado/motor/codigo-simulado.js, cópia idêntica):
 // mesmo código + mesmo conteúdo = a mesma prova no painel e em todo celular.
 
+import { respostaCerta } from '../compartilhado/motor/avaliar.js';
 import {
   criarCodigoSimulado, lerCodigoSimulado, mascaraDe, habilidadesDoBimestre, habilidadesDoCodigo, montarSimuladoCodigo, MAX_SEMENTE
 } from '../compartilhado/motor/codigo-simulado.js';
@@ -91,8 +92,7 @@ export function gabaritoDaProva(prova) {
   return prova.questoes.map((q, i) => {
     const x = q.questao;
     if (!x) return `${i + 1}) ?`;
-    const certa = x.tipo === 'multipla_escolha' ? x.correta
-      : x.tipo === 'verdadeiro_falso' ? (x.correta === true || x.correta === 'V' ? 'Verdadeiro' : 'Falso') : (x.resposta ?? x.correta ?? '?');
+    const certa = respostaCerta(x);
     return `${i + 1}) ${certa}`;
   });
 }

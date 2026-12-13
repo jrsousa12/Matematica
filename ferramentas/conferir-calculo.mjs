@@ -22,6 +22,7 @@ questoes.filter((q) => letras[q.correta] !== undefined).forEach((q) => { letras[
 const n = questoes.length, onde = novo ? ' no formato 2027' : '';
 console.log(`${cont.falhas ? 'FALHA' : 'OK   '} ${cont.auto} conferidas pelo resolvedor automatico, ${cont.manual} por solucao escrita, ${cont.lida} por leitura (de ${n}${onde})`);
 if (cont.vf) console.log(`OK    ${cont.vf} de verdadeiro ou falso (sem conta: conferir pela explicacao)`);
+if (cont.semConta) console.log(`OK    ${cont.semConta} de analise do erro, ordenar ou ligar pares (sem conta: conferir pela explicacao)`);
 if (cont.pendente.length) console.log(`AVISO ${cont.pendente.length} sem conferencia por conta (conferir a mao): ${cont.pendente.join(' ')}`);
 console.log(`OK    gabarito por letra: A ${letras.A}, B ${letras.B}, C ${letras.C}, D ${letras.D}`);
 process.exit(cont.falhas ? 1 : 0);

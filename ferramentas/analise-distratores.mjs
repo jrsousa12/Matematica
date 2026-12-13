@@ -8,9 +8,14 @@ const LETRAS = ['A', 'B', 'C', 'D', 'E'];
 // Respostas possíveis de uma questão: letras na múltipla escolha, V/F, e nenhuma lista fixa na numérica.
 function opcoes(q) {
   if (q.tipo === 'verdadeiro_falso') return ['V', 'F'];
-  if (q.tipo === 'numerica') return null;
+  if (q.tipo === 'analise_erro') return (q.linhas || []).map((_, i) => String(i + 1));
+  if (!['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo)) return null; // numérica e listas: resposta livre
   return LETRAS.slice(0, (q.alternativas || []).length || 4);
 }
+
+// Resposta certa como o app grava: nas listas (ordenar, ligar pares, cálculo guiado), "a | b | c" e pares "esq = dir".
+const certaGravada = (q) => (Array.isArray(q.correta)
+  ? q.correta.map((x) => (Array.isArray(x) ? x.join(' = ') : String(x))).join(' | ') : String(q.correta));
 
 // Devolve uma linha por questão respondida (n = respostas com a letra; semLetra = sem a letra):
 // { id, tipo, certa, n, escolhas, maisEscolhido: {resposta, vezes} | null, nunca: [], forte, semLetra }
@@ -37,11 +42,11 @@ export function contarDistratores(respostas, resumos, questoes, min = 10) {
   const linhas = [];
   for (const [id, l] of por) {
     const q = info.get(id);
-    const certa = String(q.correta);
+    const certa = certaGravada(q);
     const lista = opcoes(q);
     const erradas = Object.entries(l.escolhas).filter(([r]) => r !== certa && r !== 'outras').sort((a, b) => b[1] - a[1]);
     const top = erradas[0] ? { resposta: erradas[0][0], vezes: erradas[0][1] } : null;
-    const nunca = lista && q.tipo === 'multipla_escolha' && l.n >= min
+    const nunca = lista && ['multipla_escolha', 'lacuna', 'predicao', 'analise_erro'].includes(q.tipo) && l.n >= min
       ? lista.filter((x) => x !== certa && !l.escolhas[x]) : [];
     const certas = l.escolhas[certa] ?? 0;
     linhas.push({ id, tipo: q.tipo, certa, n: l.n, escolhas: l.escolhas, certas, maisEscolhido: top, nunca, forte: !!top && l.n >= min && top.vezes >= certas, semLetra: l.semLetra });
