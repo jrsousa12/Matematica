@@ -59,6 +59,7 @@ function filaRevisao(respostas) {
 
 // perfil: { nome, ra, chanceDia, acerto, diasSemExportar }; questoes: as de conteudo-2027 (prática e ativas).
 export function simularAluno2({ perfil, inicio, fim, questoes, turma, versoes, rng }) {
+  questoes = questoes.filter((q) => ['multipla_escolha', 'numerica', 'verdadeiro_falso'].includes(q.tipo)); // tipos novos: o simulador ainda não responde
   const habilidades = ordemHabilidades(questoes);
   const porHab = Object.fromEntries(habilidades.map((h) => [h, questoes.filter((q) => q.habilidade === h)]));
   const diaExport = somarDias(fim, -(perfil.diasSemExportar || 0));

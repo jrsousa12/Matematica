@@ -21,3 +21,8 @@ Bia decompôs o 60 em fatores primos. Em qual linha ela errou?
 
 _Acerto:_ Correto! Bia esqueceu um dos fatores 2. O certo é 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5.
 _Erro:_ Confira multiplicando: 2 × 3 × 5 = 30, não 60. Faltou um 2: 60 = 2 × 2 × 3 × 5.
+
+
+---
+**Aprovado em 2026-12-13:** 1 questões entraram no banco.
+IDs definitivos: 9N1.11_q091 → 9N1.11_q091

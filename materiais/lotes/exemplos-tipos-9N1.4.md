@@ -18,3 +18,8 @@ Coloque os números em ordem crescente (do menor para o maior).
 
 _Acerto:_ Correto! Em decimal: 0,65 < 0,70 < 0,75 < 0,80.
 _Erro:_ Escreva todos em decimal com duas casas: 0,65; 0,70; (3/4) = 0,75 e (4/5) = 0,80. Depois compare.
+
+
+---
+**Aprovado em 2026-12-13:** 1 questões entraram no banco.
+IDs definitivos: 9N1.4_q071 → 9N1.4_q071

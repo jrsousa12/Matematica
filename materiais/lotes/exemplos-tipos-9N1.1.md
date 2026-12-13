@@ -21,3 +21,8 @@ Ligue cada fração ao modo como ela é lida.
 
 _Acerto:_ Correto! O numerador diz quantas partes; o denominador dá o nome das partes (quartos, quintos, décimos, oitavos).
 _Erro:_ Leia primeiro o numerador e depois o nome do denominador: 4 é quarto, 5 é quinto, 8 é oitavo e 10 é décimo.
+
+
+---
+**Aprovado em 2026-12-13:** 1 questões entraram no banco.
+IDs definitivos: 9N1.1_q071 → 9N1.1_q071

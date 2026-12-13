@@ -56,3 +56,8 @@ Calcule (2/3) + (1/4), passo a passo.
 
 _Acerto:_ Correto! (2/3) = (8/12) e (1/4) = (3/12). Somando: (8/12) + (3/12) = (11/12).
 _Erro:_ Para somar frações, primeiro deixe os denominadores iguais (12): (8/12) + (3/12) = (11/12). Não se somam os denominadores.
+
+
+---
+**Aprovado em 2026-12-13:** 4 questões entraram no banco.
+IDs definitivos: 9N1.5_q071 → 9N1.5_q071; 9N1.5_q072 → 9N1.5_q072; 9N1.5_q073 → 9N1.5_q073; 9N1.5_q074 → 9N1.5_q074

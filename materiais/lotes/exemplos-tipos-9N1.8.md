@@ -24,3 +24,8 @@ Para que as frações sejam equivalentes, complete: (2/3) = ___/12.
 
 _Acerto:_ Correto! O denominador foi multiplicado por 4 (3 × 4 = 12), então o numerador também: 2 × 4 = 8.
 _Erro:_ Descubra por quanto o 3 foi multiplicado para virar 12 (por 4) e multiplique o 2 pelo mesmo número: 2 × 4 = 8.
+
+
+---
+**Aprovado em 2026-12-13:** 1 questões entraram no banco.
+IDs definitivos: 9N1.8_q071 → 9N1.8_q071

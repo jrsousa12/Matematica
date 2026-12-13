@@ -7,7 +7,7 @@ Marque `[x]` quando revisar e anote correções na linha "Obs.". Só aparecem as
 
 ### 9N1.5: Calcular as quatro operações com reais
 
-78 questões (28 fáceis, 31 médias, 19 difíceis), 8 lição(ões).
+82 questões (29 fáceis, 33 médias, 20 difíceis), 8 lição(ões).
 
 ### Lição b01: Adição e subtração com números naturais (provisória)
 
@@ -994,6 +994,38 @@ Obs.: ____________________
     - Erro: É falso. Como 0,5 = 1/2, dividir por 0,5 equivale a multiplicar por 2, e não a dividir por 2.
     - Obs.: ____________________
 
+- [ ] **9N1.5_q071** (predição, média, fonte: autoral) Lucas vai multiplicar 80 por 0,5. Sem fazer a conta, o que vai acontecer com o resultado?
+    - A) Vai ser maior que 80. (por que está errada: Multiplicar só aumenta quando o fator é maior que 1. O 0,5 é menor que 1.)
+    - B) Vai ser menor que 80.  **(correta)**
+    - C) Vai ser igual a 80. (por que está errada: O resultado só fica igual quando se multiplica por 1.)
+    - D) Vai ser um número negativo. (por que está errada: Os dois números são positivos, então o produto é positivo.)
+    - Acerto: Correto! Multiplicar por 0,5 é o mesmo que tirar a metade: 80 × 0,5 = 40, menor que 80.
+    - Erro: Quando o fator está entre 0 e 1, o resultado fica menor. 0,5 é a metade, então o resultado é 40.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q072** (análise do erro, média, fonte: autoral) Rafael calculou (−3) × (−4) + (−5). Em qual linha ele errou?
+    - Linha 1: (−3) × (−4) + (−5) (por que está certa: Essa é a expressão do enunciado, copiada certa.)
+    - Linha 2: = −12 + (−5)  **(o erro está aqui)**
+    - Linha 3: = −17 (por que está certa: A conta −12 + (−5) = −17 está certa. O erro veio antes.)
+    - Acerto: Correto! Menos vezes menos dá mais: (−3) × (−4) = +12. O certo é 12 + (−5) = 7.
+    - Erro: Na multiplicação, sinais iguais dão resultado positivo: (−3) × (−4) = 12. Então 12 + (−5) = 7.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q073** (ordenar, fácil, fonte: autoral) Coloque na ordem certa os passos para calcular 2 + 3 × 4².
+    - Ordem certa: Calcular a potência: 4² = 16 → Fazer a multiplicação: 3 × 16 = 48 → Fazer a adição: 2 + 48 = 50
+    - Acerto: Correto! Primeiro a potência, depois a multiplicação e por último a adição. O resultado é 50.
+    - Erro: A ordem das operações é: potência, depois multiplicação e divisão, depois adição e subtração.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q074** (cálculo guiado, difícil, fonte: autoral) Calcule (2/3) + (1/4), passo a passo.
+    - Passo 1: Qual é o menor denominador comum de 3 e 4? → **12**
+    - Passo 2: (2/3) é igual a quantos doze avos? Escreva só o numerador. → **8**
+    - Passo 3: (1/4) é igual a quantos doze avos? Escreva só o numerador. → **3**
+    - Passo 4: Qual é o resultado da soma? → **11/12** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! (2/3) = (8/12) e (1/4) = (3/12). Somando: (8/12) + (3/12) = (11/12).
+    - Erro: Para somar frações, primeiro deixe os denominadores iguais (12): (8/12) + (3/12) = (11/12). Não se somam os denominadores.
+    - Obs.: ____________________
+
 ### 9N2.1: Problemas com as operações
 
 83 questões (24 fáceis, 36 médias, 23 difíceis), 0 lição(ões).
@@ -1735,7 +1767,7 @@ Obs.: ____________________
 
 ### 9N1.1: Escrever racionais em algarismos ou por extenso
 
-21 questões (7 fáceis, 9 médias, 5 difíceis), 0 lição(ões).
+22 questões (8 fáceis, 9 médias, 5 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -1912,6 +1944,15 @@ Obs.: ____________________
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Como 0,035 possui três casas decimais, sua leitura correta é 'trinta e cinco milésimos'.
     - Erro: É falso. Trinta e cinco centésimos seria 0,35 (duas casas decimais); com três casas, 0,035 lê-se trinta e cinco milésimos.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q071** (ligar pares, fácil, fonte: autoral) Ligue cada fração ao modo como ela é lida.
+    - Par: 3/4 ↔ três quartos
+    - Par: 2/5 ↔ dois quintos
+    - Par: 7/10 ↔ sete décimos
+    - Par: 5/8 ↔ cinco oitavos
+    - Acerto: Correto! O numerador diz quantas partes; o denominador dá o nome das partes (quartos, quintos, décimos, oitavos).
+    - Erro: Leia primeiro o numerador e depois o nome do denominador: 4 é quarto, 5 é quinto, 8 é oitavo e 10 é décimo.
     - Obs.: ____________________
 
 ### 9N1.2: Compor e decompor decimais
@@ -2290,7 +2331,7 @@ Obs.: ____________________
 
 ### 9N1.8: Frações equivalentes
 
-29 questões (9 fáceis, 13 médias, 7 difíceis), 1 lição(ões).
+30 questões (10 fáceis, 13 médias, 7 difíceis), 1 lição(ões).
 
 ### Lição b06: Frações: representação, equivalência e comparação (provisória)
 
@@ -2574,9 +2615,18 @@ Obs.: ____________________
     - Erro: É falso. Como 3/7 é irredutível, todos os denominadores equivalentes precisam ser múltiplos de 7, e 50 não é divisível por 7.
     - Obs.: ____________________
 
+- [ ] **9N1.8_q071** (lacuna, fácil, fonte: autoral) Para que as frações sejam equivalentes, complete: (2/3) = ___/12.
+    - A) 6 (por que está errada: (6/12) é a metade, e (2/3) é mais que a metade.)
+    - B) 8  **(correta)**
+    - C) 9 (por que está errada: (9/12) é igual a (3/4), não a (2/3).)
+    - D) 11 (por que está errada: Somou 9 ao numerador porque somou 9 ao denominador (3 + 9 = 12). Na fração equivalente, multiplica-se, não se soma.)
+    - Acerto: Correto! O denominador foi multiplicado por 4 (3 × 4 = 12), então o numerador também: 2 × 4 = 8.
+    - Erro: Descubra por quanto o 3 foi multiplicado para virar 12 (por 4) e multiplique o 2 pelo mesmo número: 2 × 4 = 8.
+    - Obs.: ____________________
+
 ### 9N1.9: Converter fração, decimal e porcentagem
 
-22 questões (7 fáceis, 10 médias, 5 difíceis), 0 lição(ões).
+23 questões (7 fáceis, 11 médias, 5 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -2764,9 +2814,18 @@ Obs.: ____________________
     - Erro: É falso. Frações irredutíveis só têm decimal exato quando o denominador possui apenas fatores primos 2 e/ou 5; como 15 = 3 × 5, gera dízima.
     - Obs.: ____________________
 
+- [ ] **9N1.9_q071** (ligar pares, média, fonte: autoral) Ligue cada porcentagem à fração irredutível de mesmo valor.
+    - Par: 50% ↔ 1/2
+    - Par: 25% ↔ 1/4
+    - Par: 20% ↔ 1/5
+    - Par: 75% ↔ 3/4
+    - Acerto: Correto! Porcentagem é uma fração de denominador 100: 20% = (20/100) = (1/5), por exemplo.
+    - Erro: Escreva a porcentagem sobre 100 e simplifique: (50/100) = (1/2), (25/100) = (1/4), (20/100) = (1/5) e (75/100) = (3/4).
+    - Obs.: ____________________
+
 ### 9N1.4: Comparar e ordenar, reta numérica
 
-23 questões (6 fáceis, 10 médias, 7 difíceis), 0 lição(ões).
+24 questões (6 fáceis, 11 médias, 7 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -2963,9 +3022,15 @@ Obs.: ____________________
     - Erro: É falso. Entre dois números racionais quaisquer existem infinitos outros números racionais (por exemplo, (5/14)).
     - Obs.: ____________________
 
+- [ ] **9N1.4_q071** (ordenar, média, fonte: autoral) Coloque os números em ordem crescente (do menor para o maior).
+    - Ordem certa: 0,65 → 0,7 → 3/4 → 4/5
+    - Acerto: Correto! Em decimal: 0,65 < 0,70 < 0,75 < 0,80.
+    - Erro: Escreva todos em decimal com duas casas: 0,65; 0,70; (3/4) = 0,75 e (4/5) = 0,80. Depois compare.
+    - Obs.: ____________________
+
 ### 9N2.3: Porcentagem
 
-35 questões (10 fáceis, 16 médias, 9 difíceis), 1 lição(ões).
+38 questões (10 fáceis, 18 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição b10: Porcentagem básica (provisória)
 
@@ -3306,9 +3371,34 @@ Obs.: ____________________
     - Erro: É falso. O valor final é 300% do inicial, mas o aumento (diferença) é 300% − 100% = 200%.
     - Obs.: ____________________
 
+- [ ] **9N2.3_q071** (lacuna, média, contextualizada, fonte: autoral) Um tênis custava R$ 200,00 e ganhou um desconto de 15%. Com o desconto, o tênis passou a custar R$ ___.
+    - A) 30,00 (por que está errada: R$ 30,00 é o valor do desconto, não o preço novo.)
+    - B) 170,00  **(correta)**
+    - C) 185,00 (por que está errada: Tirou R$ 15,00 em vez de 15%. 15% de 200 é 30.)
+    - D) 230,00 (por que está errada: Somou o desconto ao preço. Desconto diminui o preço.)
+    - Acerto: Correto! 15% de 200 é 30, e 200 − 30 = 170.
+    - Erro: Calcule 15% de 200 (0,15 × 200 = 30) e tire do preço: 200 − 30 = 170.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q072** (predição, difícil, contextualizada, fonte: autoral) Uma loja aumentou o preço de um celular em 10% e, no mês seguinte, deu um desconto de 10% sobre o novo preço. Comparado ao preço de antes do aumento, o que acontece com o preço final?
+    - A) Fica igual ao preço de antes. (por que está errada: Os 10% do desconto são calculados sobre um valor maior, então tiram mais do que os 10% do aumento colocaram.)
+    - B) Fica 10% maior. (por que está errada: O desconto não some: ele também muda o preço.)
+    - C) Fica menor que o preço de antes.  **(correta)**
+    - D) Fica 20% maior. (por que está errada: Aumento e desconto não se somam; um anula quase todo o outro.)
+    - Acerto: Correto! Com R$ 100: sobe para 110 e cai 10% de 110 (11), ficando 99. O preço final é 1% menor.
+    - Erro: Teste com R$ 100: 100 + 10% = 110; 110 − 10% de 110 = 110 − 11 = 99. Ficou menor que 100.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q073** (cálculo guiado, média, contextualizada, fonte: autoral) Uma camiseta custava R$ 80,00 e teve um aumento de 25%. Calcule o novo preço em dois passos.
+    - Passo 1: Quanto é 25% de 80 reais? → **20**
+    - Passo 2: Qual é o novo preço, em reais? → **100**
+    - Acerto: Correto! 25% é a quarta parte: 80 ÷ 4 = 20. Novo preço: 80 + 20 = 100 reais.
+    - Erro: Calcule 25% de 80 (0,25 × 80 = 20) e some ao preço: 80 + 20 = 100.
+    - Obs.: ____________________
+
 ### 9N1.11: Primos, múltiplos, divisores, fatoração
 
-40 questões (12 fáceis, 18 médias, 10 difíceis), 0 lição(ões).
+41 questões (12 fáceis, 19 médias, 10 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -3642,6 +3732,15 @@ Obs.: ____________________
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Por exemplo, √(9 + 16) = √25 = 5, enquanto √9 + √16 = 3 + 4 = 7.
     - Erro: É falso. A raiz quadrada não se distribui na adição: √(9 + 16) = 5, mas √9 + √16 = 3 + 4 = 7.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q091** (análise do erro, média, fonte: autoral) Bia decompôs o 60 em fatores primos. Em qual linha ela errou?
+    - Linha 1: 60 = 2 × 30 (por que está certa: 2 × 30 = 60. A divisão está certa.)
+    - Linha 2: 30 = 2 × 15 (por que está certa: 2 × 15 = 30. A divisão está certa.)
+    - Linha 3: 15 = 3 × 5 (por que está certa: 3 × 5 = 15, e os dois são primos.)
+    - Linha 4: Então 60 = 2 × 3 × 5  **(o erro está aqui)**
+    - Acerto: Correto! Bia esqueceu um dos fatores 2. O certo é 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5.
+    - Erro: Confira multiplicando: 2 × 3 × 5 = 30, não 60. Faltou um 2: 60 = 2 × 2 × 3 × 5.
     - Obs.: ____________________
 
 ### 9N2.4: Problemas de MMC e MDC

@@ -2165,5 +2165,111 @@
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
     }
+  },
+  {
+    "id": "9N1.5_q071",
+    "habilidade": "9N1.5",
+    "tipo": "predicao",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Lucas vai multiplicar 80 por 0,5. Sem fazer a conta, o que vai acontecer com o resultado?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "alternativas": [
+      "Vai ser maior que 80.",
+      "Vai ser menor que 80.",
+      "Vai ser igual a 80.",
+      "Vai ser um número negativo."
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Multiplicar só aumenta quando o fator é maior que 1. O 0,5 é menor que 1.",
+      "C": "O resultado só fica igual quando se multiplica por 1.",
+      "D": "Os dois números são positivos, então o produto é positivo."
+    },
+    "explicacao_acerto": "Correto! Multiplicar por 0,5 é o mesmo que tirar a metade: 80 × 0,5 = 40, menor que 80.",
+    "explicacao_erro": "Quando o fator está entre 0 e 1, o resultado fica menor. 0,5 é a metade, então o resultado é 40.",
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.5_q072",
+    "habilidade": "9N1.5",
+    "tipo": "analise_erro",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Rafael calculou (−3) × (−4) + (−5). Em qual linha ele errou?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "linhas": [
+      "(−3) × (−4) + (−5)",
+      "= −12 + (−5)",
+      "= −17"
+    ],
+    "correta": 2,
+    "explicacao_alternativas": {
+      "1": "Essa é a expressão do enunciado, copiada certa.",
+      "3": "A conta −12 + (−5) = −17 está certa. O erro veio antes."
+    },
+    "explicacao_acerto": "Correto! Menos vezes menos dá mais: (−3) × (−4) = +12. O certo é 12 + (−5) = 7.",
+    "explicacao_erro": "Na multiplicação, sinais iguais dão resultado positivo: (−3) × (−4) = 12. Então 12 + (−5) = 7.",
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.5_q073",
+    "habilidade": "9N1.5",
+    "tipo": "ordenar",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Coloque na ordem certa os passos para calcular 2 + 3 × 4².",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "correta": [
+      "Calcular a potência: 4² = 16",
+      "Fazer a multiplicação: 3 × 16 = 48",
+      "Fazer a adição: 2 + 48 = 50"
+    ],
+    "explicacao_acerto": "Correto! Primeiro a potência, depois a multiplicação e por último a adição. O resultado é 50.",
+    "explicacao_erro": "A ordem das operações é: potência, depois multiplicação e divisão, depois adição e subtração.",
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.5_q074",
+    "habilidade": "9N1.5",
+    "tipo": "calculo_guiado",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Calcule <span class=\"frac\"><span>2</span><span>3</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span>, passo a passo.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "2/3 + 1/4",
+    "passos": [
+      "Qual é o menor denominador comum de 3 e 4?",
+      "<span class=\"frac\"><span>2</span><span>3</span></span> é igual a quantos doze avos? Escreva só o numerador.",
+      "<span class=\"frac\"><span>1</span><span>4</span></span> é igual a quantos doze avos? Escreva só o numerador.",
+      "Qual é o resultado da soma?"
+    ],
+    "correta": [
+      "12",
+      "8",
+      "3",
+      "11/12"
+    ],
+    "formas": [
+      null,
+      null,
+      null,
+      "fracao_irredutivel"
+    ],
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>8</span><span>12</span></span> e <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>12</span></span>. Somando: <span class=\"frac\"><span>8</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>11</span><span>12</span></span>.",
+    "explicacao_erro": "Para somar frações, primeiro deixe os denominadores iguais (12): <span class=\"frac\"><span>8</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>11</span><span>12</span></span>. Não se somam os denominadores.",
+    "uso": "pratica",
+    "ativa": true
   }
 ]

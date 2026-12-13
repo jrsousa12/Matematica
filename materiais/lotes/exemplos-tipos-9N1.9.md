@@ -21,3 +21,8 @@ Ligue cada porcentagem à fração irredutível de mesmo valor.
 
 _Acerto:_ Correto! Porcentagem é uma fração de denominador 100: 20% = (20/100) = (1/5), por exemplo.
 _Erro:_ Escreva a porcentagem sobre 100 e simplifique: (50/100) = (1/2), (25/100) = (1/4), (20/100) = (1/5) e (75/100) = (3/4).
+
+
+---
+**Aprovado em 2026-12-13:** 1 questões entraram no banco.
+IDs definitivos: 9N1.9_q071 → 9N1.9_q071

@@ -49,3 +49,8 @@ Uma camiseta custava R$ 80,00 e teve um aumento de 25%. Calcule o novo preço em
 
 _Acerto:_ Correto! 25% é a quarta parte: 80 ÷ 4 = 20. Novo preço: 80 + 20 = 100 reais.
 _Erro:_ Calcule 25% de 80 (0,25 × 80 = 20) e some ao preço: 80 + 20 = 100.
+
+
+---
+**Aprovado em 2026-12-13:** 3 questões entraram no banco.
+IDs definitivos: 9N2.3_q071 → 9N2.3_q071; 9N2.3_q072 → 9N2.3_q072; 9N2.3_q073 → 9N2.3_q073
