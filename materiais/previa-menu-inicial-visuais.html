@@ -1,0 +1,532 @@
+<title>Menu inicial dos visuais</title>
+<meta name="claude:search" content="Prévia detalhada da tela inicial do app de Matemática do 9º ano em dois visuais: Caderno de campo (papel quadriculado, adesivos, letra de caneta) e Arquipélago (ilhas, mar, tesouro). Mostra todos os cartões do menu inicial, os estados da missão, claro e escuro, e as regras de cor, letra e movimento de cada visual.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Lexend:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: duas colunas (um visual em cada), celular em tamanho real à esquerda, regras do visual embaixo. */
+:root{--bg:#eef0f6;--fg:#1a1f36;--mut:#4a5170;--card:#fff;--line:#cfd4e4;--acc:#2552e0;--chip:#e3e7f5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10131f;--fg:#e8ebf8;--mut:#a9b1d0;--card:#1a1f33;--line:#2e3552;--acc:#8fa8ff;--chip:#252b45;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10131f;--fg:#e8ebf8;--mut:#a9b1d0;--card:#1a1f33;--line:#2e3552;--acc:#8fa8ff;--chip:#252b45;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:Lexend,system-ui,sans-serif;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.pag{max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1{font-family:'Lilita One',sans-serif;font-weight:400;font-size:clamp(28px,5vw,40px);margin:0;text-wrap:balance}
+.intro{margin:6px 0 0;color:var(--mut);font-size:15px;line-height:1.55;max-width:68ch}
+.ctrl{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.grupo{display:flex;gap:4px;padding:4px;background:var(--chip);border-radius:12px}
+.grupo button{font:600 13px Lexend,sans-serif;padding:8px 14px;border:0;border-radius:9px;background:transparent;color:var(--fg);cursor:pointer;min-height:36px}
+.grupo button[aria-pressed="true"]{background:var(--acc);color:#fff}
+.grupo button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.rot{font:600 12px Lexend;letter-spacing:1.2px;text-transform:uppercase;color:var(--mut)}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:40px 32px;align-items:start}
+.col{display:flex;flex-direction:column;gap:18px;min-width:0}
+.col>h2{font-family:'Lilita One',sans-serif;font-weight:400;font-size:26px;margin:0}
+.col>p{margin:0;color:var(--mut);font-size:14px;line-height:1.55}
+.spec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.spec h3{margin:0;font:600 12px Lexend;letter-spacing:1.2px;text-transform:uppercase;color:var(--mut)}
+.spec dl{margin:0;display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:8px 12px;font-size:13px;line-height:1.5}
+.spec dt{font-weight:600}.spec dd{margin:0;color:var(--mut)}
+.amostras{display:flex;flex-wrap:wrap;gap:8px}
+.am{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--mut)}
+.am i{width:22px;height:22px;border-radius:6px;border:1px solid var(--line);display:block}
+@media (max-width:460px){.spec dl{grid-template-columns:1fr}.spec dt{margin-top:4px}}
+
+/* ===== Celular (as duas telas) ===== */
+.tela{position:relative;width:100%;max-width:390px;margin:0 auto;border-radius:38px;overflow:hidden;box-shadow:0 0 0 9px #12141c,0 26px 50px -22px rgba(10,14,40,.55);font-family:Lexend,sans-serif;color:var(--ink);background:var(--fundo)}
+.tela .rol{position:relative}
+[data-vista="celular"] .tela{height:780px}
+[data-vista="celular"] .tela .rol{height:100%;overflow-y:auto;overscroll-behavior:contain}
+.tela nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;position:sticky;bottom:12px;margin:14px 12px 12px;z-index:5}
+[data-vista="inteira"] .tela nav{position:static}
+.tela nav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 0;text-decoration:none;font-size:11px;font-weight:600;color:inherit;min-height:44px}
+.tela svg.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+.tt{font-family:'Lilita One',sans-serif;font-weight:400;letter-spacing:.3px}
+.pq{font-size:12px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+svg.m{width:1.15em;height:1.15em;vertical-align:-.2em;flex:none}
+.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 2px}.fr>span+span{border-top:2px solid currentColor}
+.sep{height:0}
+@media (prefers-reduced-motion:no-preference){.bal{animation:bal 3.6s ease-in-out infinite}.pis{animation:pis 2.6s ease-in-out infinite}.onda{animation:onda 5s ease-in-out infinite}}
+@keyframes bal{50%{transform:translateY(-4px) rotate(2deg)}}
+@keyframes pis{50%{opacity:.35}}
+@keyframes onda{50%{transform:translateX(8px)}}
+
+/* ===== B · Caderno de campo ===== */
+.cad{--fundo:#fdf7e8;--grade:rgba(59,130,246,.14);--ink:#1b1b1b;--mut:#5a574d;--card:#fff;--card2:#f0ede4;--line:#1b1b1b;--sombra:#1b1b1b;--azul:#3b5bdb;--hl:#ffe14d;--rosa:#ffd6e7;--verde:#2f9e44;--roxo:#8b5cff;--laranja:#e8590c;--margem:#e5484d;--fita:rgba(255,225,77,.8);--btn:#ffe14d;--btn-ink:#1b1b1b;--nav-on:#3b82f6;--nav-on-ink:#fff;--azulclaro:#dbe7ff;--pontilhado:#8a8579}
+.cad[data-tema="escuro"]{--fundo:#1b2033;--grade:rgba(150,175,255,.11);--ink:#f3efe2;--mut:#bcc0d4;--card:#2a3150;--card2:#232a45;--line:#d9d3c0;--sombra:#06080f;--azul:#9db8ff;--hl:rgba(255,210,63,.38);--rosa:#5a2f48;--verde:#6fd48a;--roxo:#a98bff;--laranja:#ff9a5c;--margem:#ff6b70;--fita:rgba(255,210,63,.65);--btn:#ffd23f;--azulclaro:#2f3c6a;--pontilhado:#7f86a6}
+.cad{background-color:var(--fundo);background-image:linear-gradient(var(--grade) 1px,transparent 1px),linear-gradient(90deg,var(--grade) 1px,transparent 1px);background-size:20px 20px}
+.cad .rol{padding:20px 16px 0 46px;display:flex;flex-direction:column;gap:16px}
+.cad .esp{position:absolute;left:0;top:0;bottom:0;width:40px;pointer-events:none;background:radial-gradient(circle at 15px 14px,var(--ink) 0 5px,transparent 5.5px) 0 0/40px 34px repeat-y,linear-gradient(90deg,transparent 33px,var(--margem) 33px 35px,transparent 35px);opacity:.9}
+.cad .hand{font-family:Caveat,cursive;font-weight:700}
+.cad .cx{background:var(--card);border:3px solid var(--line);border-radius:14px;box-shadow:5px 5px 0 var(--sombra);padding:14px 14px 14px}
+.cad .cx h3{margin:0}
+.cad .nome{font-size:26px;line-height:1}
+.cad .adesivo{display:inline-flex;align-items:center;gap:5px;padding:4px 9px;background:var(--card);border:2.5px solid var(--line);border-radius:10px;box-shadow:2px 2px 0 var(--sombra);font-weight:700;font-size:14px}
+.cad .topo{display:flex;align-items:center;gap:10px}
+.cad .av{width:46px;height:46px;border-radius:50%;background:#ff6fa8;border:3px solid var(--line);box-shadow:3px 3px 0 var(--sombra);display:grid;place-items:center;color:#fff;font-size:23px;flex:none}
+.cad .niv{display:flex;align-items:center;gap:10px}
+.cad .tag{padding:3px 10px;background:var(--roxo);color:#fff;border:2.5px solid var(--line);transform:rotate(-2deg);font-size:15px;white-space:nowrap}
+.cad .barra{flex:1;height:14px;border:2.5px solid var(--line);border-radius:4px;background:var(--card);overflow:hidden}
+.cad .barra b{display:block;height:100%;background:repeating-linear-gradient(-45deg,var(--roxo) 0 6px,#a98bff 6px 12px)}
+.cad .nota{margin:0;font-size:19px;line-height:1.05;color:var(--azul)}
+.cad .rotulo{display:flex;align-items:center;gap:6px;font-family:Caveat,cursive;font-weight:700;font-size:21px;color:var(--laranja);line-height:1}
+.cad .rotulo svg{width:20px;height:20px}
+.cad .miss{position:relative;transform:rotate(-1deg);padding:22px 16px 16px;margin-top:6px;box-shadow:6px 6px 0 var(--sombra)}
+.cad .fita{position:absolute;top:-12px;left:96px;width:90px;height:24px;background:var(--fita);transform:rotate(-4deg)}
+.cad .titulo{font-size:28px;line-height:1.05;margin:2px 0 0}
+.cad .titulo span{background:linear-gradient(transparent 55%,var(--hl) 55%)}
+.cad .bt{margin-top:10px;width:100%;padding:13px;font-family:'Lilita One',sans-serif;font-size:24px;color:var(--btn-ink);background:var(--btn);border:3px solid var(--line);border-radius:12px;box-shadow:4px 4px 0 var(--sombra);cursor:pointer;letter-spacing:.4px}
+.cad .bt:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--sombra)}
+.cad .bt2{margin-top:8px;padding:9px 14px;font-family:'Lilita One',sans-serif;font-size:16px;color:var(--ink);background:var(--card2);border:3px solid var(--line);border-radius:10px;box-shadow:3px 3px 0 var(--sombra);cursor:pointer}
+.cad .rabisco{font-size:24px;color:var(--azul);transform:rotate(6deg);margin-right:4px}
+.cad .postit{position:relative;background:#fff3a0;color:#1b1b1b;border:0;border-radius:2px;box-shadow:4px 6px 0 rgba(0,0,0,.25);padding:18px 16px 14px;transform:rotate(1.2deg);clip-path:polygon(0 0,100% 0,100% 88%,92% 100%,0 100%)}
+.cad[data-tema="escuro"] .postit{background:#ffe97a}
+.cad .alfinete{position:absolute;top:-6px;left:50%;width:16px;height:16px;border-radius:50%;background:#e5484d;border:2.5px solid #1b1b1b;box-shadow:2px 2px 0 rgba(0,0,0,.35)}
+.cad .link{display:inline-block;margin-top:8px;font-weight:700;color:var(--azul);font-size:14px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.cad .grade2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cad .cal{display:flex;gap:12px;align-items:center}
+.cad .calpag{width:62px;flex:none;border:3px solid var(--line);border-radius:8px;background:var(--card);overflow:hidden;text-align:center;box-shadow:3px 3px 0 var(--sombra)}
+.cad .calpag small{display:block;background:var(--margem);color:#fff;font:700 10px Lexend;letter-spacing:1px;padding:2px 0;border-bottom:3px solid var(--line)}
+.cad .calpag b{display:block;font-family:'Lilita One';font-weight:400;font-size:30px;line-height:1.1}
+.cad .calpag span{display:block;font-size:10px;font-weight:700;padding-bottom:3px}
+.cad .carimbos{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.cad .carimbos span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600}
+.cad .carimbos i{width:26px;height:26px;border-radius:50%;border:2.5px solid var(--line);display:grid;place-items:center;background:var(--card)}
+.cad .carimbos i.ok{background:var(--verde);color:#fff;transform:rotate(-8deg)}
+.cad .carimbos i.hoje{border-style:dashed;background:transparent}
+.cad .quad{display:flex;gap:4px;margin-top:6px}.cad .quad i{flex:1;height:11px;background:var(--card);border:2px solid var(--line)}.cad .quad i.on{background:var(--verde)}
+.cad .med{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.cad .med span{display:flex;flex-direction:column;align-items:center;gap:0}
+.cad .med strong{font-family:'Lilita One';font-weight:400;font-size:22px;line-height:1}
+.cad .med small{font-size:11px;color:var(--mut)}
+.cad .med svg{width:40px;height:40px}
+.cad .vazio{opacity:.45}
+.cad .tracejado{border:3px dashed var(--pontilhado);border-radius:12px;background:var(--card2);color:var(--mut);padding:12px;transform:rotate(-1deg)}
+.cad .campo{display:flex;gap:8px;margin-top:8px}
+.cad .campo span{flex:1;border:2.5px dashed var(--pontilhado);border-radius:8px;padding:8px 10px;font:600 13px Lexend;color:var(--mut);background:transparent}
+.cad .nav{background:var(--card);border:3px solid var(--line);border-radius:16px;box-shadow:4px 4px 0 var(--sombra);padding:6px}
+.cad .nav a{border-radius:11px;border:2px solid transparent}
+.cad .nav a.on{background:var(--nav-on);color:var(--nav-on-ink);border-color:var(--line)}
+
+/* ===== C · Arquipélago ===== */
+.arq{--fundo:linear-gradient(180deg,#5fd3ff 0,#2f95ff 420px,#1566d8 900px,#0f4fb0 100%);--ink:#2b1305;--mut:#6b4a2b;--card:#fff4dc;--card2:rgba(255,244,220,.58);--line:#2b1305;--nevoa:rgba(255,255,255,.55);--areia:#ffe2a0;--grama:#4cd964;--agua:#0f55c0;--nuvem:#fff;--bandeira:#ff5a5f;--laranja:#ff7a00;--btn1:#ffc04a;--btn2:#ff7a00;--rosa:#ffe0e0;--verde:#2f9e44;--roxo:#8b5cff;--azulc:#dff3ff;--nav-on1:#ffc04a;--sol:#ffe45c;--txt-mar:#fff}
+.arq[data-tema="escuro"]{--fundo:linear-gradient(180deg,#14275e 0,#0b1b4a 420px,#071236 900px,#050c26 100%);--ink:#fff1d6;--mut:#d9c29b;--card:#2c2a4a;--card2:rgba(44,42,74,.6);--line:#04081a;--nevoa:rgba(120,140,220,.25);--areia:#c9a45f;--grama:#2e9a5a;--agua:#050d2b;--nuvem:#3a4a86;--bandeira:#ff6b70;--rosa:#4a2a40;--azulc:#1f3770;--sol:#e8ecff;--txt-mar:#e8f0ff}
+.arq{background:var(--fundo)}
+.arq .rol{padding:16px 14px 0;display:flex;flex-direction:column;gap:14px}
+.arq .tt.st{-webkit-text-stroke:1.5px var(--line);paint-order:stroke fill;text-shadow:0 3px 0 var(--line)}
+.arq .plac{background:var(--card);border:3px solid var(--line);border-radius:18px;box-shadow:0 4px 0 var(--line)}
+.arq .hud{display:flex;align-items:center;gap:8px;padding:8px 10px}
+.arq .niv-ic{width:42px;height:42px;border-radius:12px;background:linear-gradient(180deg,#ffd23f,#ff9f1c);border:3px solid var(--line);display:grid;place-items:center;font-size:21px;color:#2b1305;flex:none}
+.arq .hud .meio{flex:1;min-width:0}
+.arq .hud .nm{display:flex;justify-content:space-between;gap:6px;align-items:baseline;font-size:19px;line-height:1.1}
+.arq .hud .nm small{font:600 11px Lexend;color:var(--mut);white-space:nowrap}
+.arq .barra{height:10px;margin-top:3px;border-radius:99px;background:#e7d3aa;border:2px solid var(--line);overflow:hidden}
+.arq[data-tema="escuro"] .barra{background:#18163a}
+.arq .barra b{display:block;height:100%;background:var(--roxo)}
+.arq .stat{display:flex;align-items:center;gap:3px;font-size:16px}
+.arq .mapa{margin:-4px -14px -6px;position:relative}
+.arq .mapa svg.mp{display:block;width:100%;height:auto}
+.arq .mapa .leg{position:absolute;left:16px;right:16px;bottom:8px;display:flex;justify-content:space-between;font:700 11px Lexend;color:var(--txt-mar);text-shadow:0 1px 0 rgba(0,0,0,.45)}
+.arq .miss{position:relative;padding:24px 16px 16px;border-radius:22px;box-shadow:0 6px 0 var(--line)}
+.arq .fita{position:absolute;top:-16px;left:16px;padding:4px 14px;background:var(--bandeira);color:#fff;border:3px solid var(--line);border-radius:10px;font-size:15px;text-shadow:0 2px 0 var(--line);letter-spacing:.5px}
+.arq .titulo{font-size:27px;line-height:1.05;margin:0}
+.arq .sub{margin:6px 0 0;font-size:14px;color:var(--mut);line-height:1.4}
+.arq .bt{margin-top:12px;width:100%;padding:13px;font-family:'Lilita One',sans-serif;font-size:26px;color:#fff;background:linear-gradient(180deg,var(--btn1),var(--btn2));border:3px solid var(--line);border-radius:16px;box-shadow:inset 0 -5px 0 rgba(0,0,0,.16),inset 0 3px 0 rgba(255,255,255,.5),0 5px 0 var(--line);text-shadow:0 2px 0 var(--line);cursor:pointer;letter-spacing:.5px}
+.arq .bt:active{transform:translateY(4px);box-shadow:inset 0 -5px 0 rgba(0,0,0,.16),0 1px 0 var(--line)}
+.arq .bt2{margin-top:8px;padding:9px 14px;font-family:'Lilita One',sans-serif;font-size:16px;color:var(--ink);background:var(--azulc);border:3px solid var(--line);border-radius:12px;box-shadow:0 3px 0 var(--line);cursor:pointer}
+.arq .cart{padding:12px 14px;border-radius:18px}
+.arq .cart h3{margin:0;font-size:18px;line-height:1.1}
+.arq .cart p{margin:4px 0 0;font-size:13px;line-height:1.4;color:var(--mut)}
+.arq .lin{display:flex;gap:12px;align-items:center}
+.arq .lin>svg{width:54px;height:54px;flex:none}
+.arq .lin>div{min-width:0;flex:1}
+.arq .rotulo{font:700 11px Lexend;letter-spacing:1.3px;text-transform:uppercase;color:var(--mut);display:block;margin-bottom:2px}
+.arq .grade2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.arq .bloq{background:var(--card2);border:3px dashed var(--nevoa);border-color:rgba(43,19,5,.4);border-radius:18px;color:var(--mut);padding:12px 14px}
+.arq[data-tema="escuro"] .bloq{border-color:rgba(255,241,214,.35)}
+.arq .bloq h3{margin:0;font-size:16px}
+.arq .bloq p{margin:3px 0 0;font-size:12px}
+.arq .dias{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;margin-top:8px}
+.arq .dias span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600}
+.arq .dias i{width:26px;height:26px;border-radius:50%;border:2.5px solid var(--line);background:rgba(255,255,255,.35);display:grid;place-items:center}
+.arq .dias i.ok{background:var(--sol);color:#2b1305}
+.arq .dias i.hoje{border-style:dashed}
+.arq .moedas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center;margin-top:8px}
+.arq .moedas span{display:flex;flex-direction:column;align-items:center}
+.arq .moedas svg{width:42px;height:42px}
+.arq .moedas strong{font-family:'Lilita One';font-weight:400;font-size:22px;line-height:1}
+.arq .moedas small{font-size:11px;color:var(--mut)}
+.arq .vazio{opacity:.45}
+.arq .campo{display:flex;gap:8px;margin-top:8px}
+.arq .campo span{flex:1;border:2.5px dashed rgba(43,19,5,.45);border-radius:10px;padding:8px 10px;font:600 13px Lexend;color:var(--mut)}
+.arq[data-tema="escuro"] .campo span{border-color:rgba(255,241,214,.4)}
+.arq .quad{display:flex;gap:4px;margin-top:8px}
+.arq .link{display:inline-block;margin-top:8px;font-weight:700;font-size:14px;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.arq .nav{background:var(--card);border:3px solid var(--line);border-radius:20px;box-shadow:0 4px 0 var(--line);padding:6px}
+.arq .nav a{border-radius:14px;border:2px solid transparent}
+.arq .nav a.on{background:linear-gradient(180deg,var(--nav-on1),var(--laranja));border-color:var(--line);color:#fff}
+
+/* estados da missão (mini) */
+.estados{display:flex;flex-direction:column;gap:14px;padding:18px;border-radius:18px}
+.cad.estados{background:var(--fundo);background-image:linear-gradient(var(--grade) 1px,transparent 1px),linear-gradient(90deg,var(--grade) 1px,transparent 1px);background-size:20px 20px;border:1px solid var(--line)}
+.cad.estados{--line:#1b1b1b}
+.cad.estados[data-tema="escuro"]{--line:#d9d3c0}
+.arq.estados{background:linear-gradient(180deg,#2f95ff,#1566d8)}
+.arq.estados[data-tema="escuro"]{background:linear-gradient(180deg,#0b1b4a,#071236)}
+.estados .rot{color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.4)}
+.cad.estados .rot{color:var(--mut);text-shadow:none}
+.estados{color:var(--ink)}
+.estados .cx,.estados .cart{margin:0}
+</style>
+
+<!-- Ícones usados nas duas telas (desenhados em SVG, sem emojis) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-chama" viewBox="0 0 24 24"><path d="M12 2c1 4 5 5.500 5 11a5 5 0 0 1-10 0c0-3 1.500-4.500 2.500-6 .3 2 1.300 3 2.500 3 0-3-1-5 0-8z" fill="#ff7a2f" stroke="var(--line)" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="i-moeda" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#ffc21a" stroke="var(--line)" stroke-width="1.8"/><circle cx="12" cy="12" r="5.500" fill="none" stroke="#a86b00" stroke-width="1.600"/></symbol>
+<symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 2.500 20 5.500v6c0 5-3.500 8.500-8 10-4.500-1.500-8-5-8-10v-6z" fill="#5ec8ff" stroke="var(--line)" stroke-width="1.700" stroke-linejoin="round"/><path d="m8.500 12 2.500 2.500 4.500-5" fill="none" stroke="var(--line)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-raio" viewBox="0 0 24 24"><path d="M13.500 2 5 13.500h6L9.500 22 19 10h-6z" fill="#ffd23f" stroke="var(--line)" stroke-width="1.700" stroke-linejoin="round"/></symbol>
+<symbol id="i-alvo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.500" fill="#fff" stroke="var(--line)" stroke-width="1.800"/><circle cx="12" cy="12" r="5.500" fill="#ff5a5f" stroke="var(--line)" stroke-width="1.600"/><circle cx="12" cy="12" r="1.800" fill="var(--line)"/></symbol>
+<symbol id="i-lapis" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19z" fill="#ffd23f" stroke="var(--line)" stroke-width="1.700" stroke-linejoin="round"/><path d="M14 6l4 4M4 20l1-5 4 4z" fill="none" stroke="var(--line)" stroke-width="1.500" stroke-linejoin="round"/></symbol>
+<symbol id="i-livro" viewBox="0 0 24 24"><path d="M3 5.500C6 4 9.500 4 12 6c2.500-2 6-2 9-.5V19c-3-1.500-6.500-1.500-9 .5-2.500-2-6-2-9-.5z" fill="#8bd3ff" stroke="var(--line)" stroke-width="1.700" stroke-linejoin="round"/><path d="M12 6v13.500" stroke="var(--line)" stroke-width="1.600"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="15.500" rx="2.500" fill="#fff" stroke="var(--line)" stroke-width="1.800"/><path d="M3.500 10h17" stroke="var(--line)" stroke-width="1.800"/><path d="M8 3v4M16 3v4" stroke="var(--line)" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-ampulheta" viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M7 3c0 5 5 6 5 9s-5 4-5 9M17 3c0 5-5 6-5 9s5 4 5 9" fill="#ffe2a0" stroke="var(--line)" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-bau" viewBox="0 0 24 24"><path d="M3 11c0-4 4-6 9-6s9 2 9 6z" fill="#b8742f" stroke="var(--line)" stroke-width="1.700" stroke-linejoin="round"/><rect x="3" y="11" width="18" height="9" rx="1.500" fill="#d88f3f" stroke="var(--line)" stroke-width="1.700"/><rect x="10" y="10" width="4" height="5" rx="1" fill="#ffd23f" stroke="var(--line)" stroke-width="1.400"/></symbol>
+<symbol id="i-garrafa" viewBox="0 0 24 24"><path d="M10 2.500h4v3.500c3 1.500 4 3.500 4 6.500v6a2.500 2.500 0 0 1-2.500 2.500h-7A2.500 2.500 0 0 1 6 18.500v-6C6 9.500 7 7.500 10 6z" fill="#9be7d8" stroke="var(--line)" stroke-width="1.700" stroke-linejoin="round"/><rect x="9" y="11" width="6" height="7" rx="1" fill="#fff4dc" stroke="var(--line)" stroke-width="1.300"/></symbol>
+<symbol id="i-farol" viewBox="0 0 24 24"><path d="M9 21 10.500 8h3L15 21z" fill="#fff" stroke="var(--line)" stroke-width="1.700" stroke-linejoin="round"/><path d="M9.800 13h4.400M9.400 17h5.200" stroke="#ff5a5f" stroke-width="2.400"/><rect x="9.500" y="4.500" width="5" height="3.500" fill="#ffe45c" stroke="var(--line)" stroke-width="1.500"/><path d="M8.500 4.500 12 2l3.500 2.500z" fill="#ff5a5f" stroke="var(--line)" stroke-width="1.500" stroke-linejoin="round"/></symbol>
+<symbol id="i-lampada" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.500 10.900c.7.600 1 1.300 1 2.100h5c0-.8.300-1.500 1-2.100A6 6 0 0 0 12 3z" fill="#ffe45c" stroke="var(--line)" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-cad" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2" fill="#8bd3ff" stroke="var(--line)" stroke-width="1.700"/><path d="M3 7h4M3 12h4M3 17h4M10 8h6M10 12h6" stroke="var(--line)" stroke-width="1.600" stroke-linecap="round"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7" fill="none" stroke="currentColor" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-cad-lock" viewBox="0 0 24 24"><rect x="5" y="10.500" width="14" height="10" rx="2" fill="currentColor" opacity=".25" stroke="currentColor" stroke-width="2"/><path d="M8 10.500V8a4 4 0 0 1 8 0v2.500" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-medalha" viewBox="0 0 24 24"><path d="m7 2 3 7M17 2l-3 7" stroke="var(--line)" stroke-width="2.200" stroke-linecap="round"/><circle cx="12" cy="15" r="6.500" fill="currentColor" stroke="var(--line)" stroke-width="1.800"/><path d="m12 11.500 1.100 2.300 2.500.3-1.800 1.700.5 2.500-2.300-1.200-2.300 1.200.5-2.500-1.800-1.700 2.500-.3z" fill="#fff" opacity=".85"/></symbol>
+<symbol id="i-kraken" viewBox="0 0 48 48"><path d="M8 24c0-9 7-15 16-15s16 6 16 15v6c0 3-2 5-4 5l-1 6c-.5 3-5 3-5-1v-4h-3v5c0 3-5 3-5 0v-5h-3v4c0 4-4.500 4-5 1l-1-6c-2 0-4-2-4-5z" fill="#8b5cff" stroke="var(--line)" stroke-width="2.500" stroke-linejoin="round"/><circle cx="18" cy="23" r="4.500" fill="#fff" stroke="var(--line)" stroke-width="2"/><circle cx="30" cy="23" r="4.500" fill="#fff" stroke="var(--line)" stroke-width="2"/><circle cx="19" cy="24" r="1.800" fill="var(--line)"/><circle cx="29" cy="24" r="1.800" fill="var(--line)"/><path d="M13 16l8 3M35 16l-8 3" stroke="var(--line)" stroke-width="2.600" stroke-linecap="round"/></symbol>
+<symbol id="i-rabisco" viewBox="0 0 48 48"><path d="M7 26c0-10 7-17 17-17s17 7 17 17c0 3-1 5-3 6l2 8-6-3-3 6-4-5-4 5-3-6-6 3 2-8c-2-1-3-3-3-6z" fill="#ffb3c7" stroke="var(--line)" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round"/><circle cx="18" cy="24" r="4" fill="#fff" stroke="var(--line)" stroke-width="2"/><circle cx="30" cy="24" r="4" fill="#fff" stroke="var(--line)" stroke-width="2"/><circle cx="19" cy="25" r="1.600" fill="var(--line)"/><circle cx="29" cy="25" r="1.600" fill="var(--line)"/><path d="M12 17l8 3M36 17l-8 3M17 33c3-3 11-3 14 0" stroke="var(--line)" stroke-width="2.600" stroke-linecap="round" fill="none"/></symbol>
+<symbol id="n-casa" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></symbol>
+<symbol id="n-sumario" viewBox="0 0 24 24"><path d="M5 3h12a2 2 0 0 1 2 2v16l-4-2-4 2-4-2-2 1z M9 8h6 M9 12h6"/></symbol>
+<symbol id="n-mapa" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z M9 4v14 M15 6v14"/></symbol>
+<symbol id="n-loja" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+<symbol id="n-perfil" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+</defs>
+</svg>
+
+<div class="pag" id="pag">
+<header>
+<h1>Menu inicial dos visuais</h1>
+<p class="intro">A tela Início do app de Matemática do 9º ano em dois visuais: Caderno de campo e Arquipélago. Cada tela mostra todos os cartões que o menu pode ter, na mesma ordem do aplicativo de hoje. Esta é uma prévia: os dados são de exemplo.</p>
+</header>
+
+<div class="ctrl">
+<div><div class="rot" id="r1">Tema do aplicativo</div><div class="grupo" role="group" aria-labelledby="r1"><button type="button" data-tema="claro" aria-pressed="true">Claro</button><button type="button" data-tema="escuro" aria-pressed="false">Escuro</button></div></div>
+<div><div class="rot" id="r2">Tamanho</div><div class="grupo" role="group" aria-labelledby="r2"><button type="button" data-vista="inteira" aria-pressed="true">Tela inteira</button><button type="button" data-vista="celular" aria-pressed="false">Como no celular</button></div></div>
+</div>
+
+<div class="duo" id="duo" data-vista="inteira">
+
+<!-- =================== B · CADERNO DE CAMPO =================== -->
+<section class="col" aria-labelledby="tb">
+<h2 id="tb">B · Caderno de campo</h2>
+<p>O aluno abre o caderno de Matemática: folha quadriculada, espiral e margem vermelha. Os cartões são folhas e adesivos colados, um pouco tortos. A missão é a folha maior, com fita adesiva. O que ainda não abriu fica em tracejado.</p>
+
+<div class="tela cad" data-tema="claro" data-ap>
+<div class="esp" aria-hidden="true"></div>
+<div class="rol">
+
+<div class="topo">
+<div class="av tt" aria-hidden="true">A</div>
+<div style="flex:1"><div class="hand" style="font-size:19px;color:var(--azul);line-height:1">oi,</div><h2 class="tt nome" style="margin:0">Ana!</h2></div>
+<span class="adesivo" style="transform:rotate(-3deg)"><svg class="m"><use href="#i-chama"/></svg>7 <small class="sr">dias seguidos</small></span>
+<span class="adesivo" style="transform:rotate(2deg)"><svg class="m"><use href="#i-moeda"/></svg>85 <small class="sr">moedas</small></span>
+</div>
+
+<div>
+<div class="niv"><span class="tt tag">NÍVEL 4 · ESBOÇO</span><div class="barra" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do nível"><b style="width:82%"></b></div></div>
+<p class="hand nota" style="margin-top:6px">1.240 / 1.300 XP · faltam 60 XP</p>
+<p class="pq" style="margin:4px 0 0;color:var(--mut)">Faça a missão de hoje para manter a sequência.</p>
+<p class="pq" style="margin:2px 0 0;color:var(--mut);display:flex;align-items:center;gap:5px"><svg class="m"><use href="#i-escudo"/></svg>Proteção da semana disponível.</p>
+</div>
+
+<section class="cx miss" aria-label="Missão do dia">
+<div class="fita" aria-hidden="true"></div>
+<div class="rotulo" style="justify-content:space-between"><span style="display:flex;align-items:center;gap:6px"><svg><use href="#i-alvo"/></svg>missão de hoje ↓</span><span class="rabisco hand" aria-hidden="true"><span class="fr"><span>2</span><span>3</span></span>=<span class="fr"><span>6</span><span>9</span></span></span></div>
+<h3 class="tt titulo"><span>Frações equivalentes</span></h3>
+<p class="pq" style="margin:8px 0 0;font-size:14px;color:var(--mut)">8 questões, cerca de 10 minutos. 2 delas são revisão.</p>
+<button class="bt" type="button">COMEÇAR MISSÃO</button>
+</section>
+
+<section class="cx" aria-label="Instalar o app" style="display:flex;gap:12px;align-items:center;background:var(--azulclaro)">
+<svg class="m" style="width:34px;height:34px"><use href="#i-cad"/></svg>
+<div style="flex:1;min-width:0"><strong class="tt" style="font-size:17px">Guarde o caderno na tela inicial</strong><p class="pq" style="margin:2px 0 0">Abre sem internet, como um app.</p></div>
+<div style="display:flex;flex-direction:column;gap:6px;align-items:flex-end"><button class="bt2" style="margin:0;padding:6px 10px;font-size:14px" type="button">Instalar</button><a class="pq link" style="margin:0" href="#x">Agora não</a></div>
+</section>
+
+<section class="cx" aria-label="Contagem para a prova"><div class="cal">
+<div class="calpag" aria-hidden="true"><small>MARÇO</small><b>12</b><span>sex.</span></div>
+<div><span class="rotulo" style="font-size:19px">prova do 1º bimestre</span><div class="tt" style="font-size:24px;line-height:1.1">Faltam 9 dias</div><p class="pq" style="margin:3px 0 0;color:var(--mut)">Que tal ver o plano da véspera?</p></div>
+</div></section>
+
+<section class="cx" style="background:var(--rosa);border-color:var(--line)" aria-label="Alerta de exportação" role="status">
+<div style="display:flex;align-items:center;gap:8px"><svg class="m" style="width:26px;height:26px"><use href="#i-bau"/></svg><strong class="tt" style="font-size:19px">Hora de exportar</strong></div>
+<p class="pq" style="margin:6px 0 0;font-size:13px">Faz 8 dias que você não envia seu progresso. Exporte e entregue o arquivo ao professor.</p>
+<a class="link" href="#x" style="margin-top:6px">Exportar agora</a>
+</section>
+
+<section class="postit" aria-label="Tarefa do professor">
+<span class="alfinete" aria-hidden="true"></span>
+<span class="hand" style="font-size:21px;color:#c2410c;line-height:1">tarefa do professor</span>
+<div class="tt" style="font-size:20px;margin-top:2px">Lista de frações</div>
+<p class="hand" style="margin:2px 0 0;font-size:20px;line-height:1.05">Façam até sexta, capricho nas contas!</p>
+<a class="link" style="color:#1d3fb0;margin-top:6px" href="#x">Praticar 9N1.5</a>
+</section>
+
+<section class="cx" aria-label="Diagnóstica">
+<div style="display:flex;gap:12px;align-items:flex-start"><svg class="m" style="width:34px;height:34px;flex:none"><use href="#i-lapis"/></svg>
+<div><span class="rotulo" style="font-size:19px">diagnóstica do 1º bimestre</span><p class="pq" style="margin:4px 0 0;font-size:13px;color:var(--mut)">2 questões por habilidade, cerca de 15 minutos. Mostra por onde começar. Não vale XP de acerto.</p><button class="bt2" type="button">Fazer a diagnóstica</button></div></div>
+</section>
+
+<section class="cx" aria-label="Chefão do 1º bimestre" style="background:var(--rosa)">
+<div style="display:flex;gap:12px;align-items:center"><svg style="width:58px;height:58px;flex:none"><use href="#i-rabisco"/></svg>
+<div><span class="rotulo" style="font-size:19px">chefão do 1º bimestre</span><p class="pq" style="margin:3px 0 0;font-size:13px">15 questões do bimestre. Acerte 12 (80%) para ganhar o troféu!</p><button class="bt2" type="button">Enfrentar o chefão</button></div></div>
+</section>
+
+<div class="grade2">
+<section class="cx" style="background:var(--rosa);transform:rotate(1.5deg);padding:12px" aria-label="Desafio diário"><div style="display:flex;align-items:center;gap:6px"><svg class="m"><use href="#i-raio"/></svg><strong class="tt" style="font-size:17px">Desafio</strong></div><p class="pq" style="margin:4px 0 0">1 questão difícil · +15 XP</p><button class="bt2" style="padding:6px 10px;font-size:14px" type="button">Aceitar</button></section>
+<section class="tracejado" aria-label="Mini-simulado"><strong class="tt" style="font-size:17px">Mini-simulado</strong><p class="hand" style="margin:2px 0 0;font-size:18px;line-height:1">abre depois da missão!</p></section>
+</div>
+
+<section class="cx" aria-label="Simulado com código">
+<strong class="tt" style="font-size:18px">Simulado da turma</strong><p class="pq" style="margin:3px 0 0">Digite o código que o professor passou.</p>
+<div class="campo"><span>S-XXXX-XXXX</span><button class="bt2" style="margin:0" type="button">Abrir</button></div>
+</section>
+
+<section class="cx" aria-label="Sua habilidade agora">
+<div style="display:flex;gap:14px;align-items:center">
+<div style="text-align:center;flex:none"><div class="tt" style="font-size:28px;color:var(--verde);line-height:1">64%</div><div class="hand" style="font-size:17px;color:var(--mut);line-height:1">domínio</div></div>
+<div style="flex:1;min-width:0"><span class="rotulo" style="font-size:18px">sua habilidade agora <svg class="m" style="color:#b9770e;width:20px;height:20px;vertical-align:-.3em"><use href="#i-medalha"/></svg></span>
+<strong class="tt" style="font-size:19px;line-height:1.1">Regra de sinais</strong>
+<p class="pq" style="margin:2px 0 0;color:var(--mut)">Praticando · 64% de acerto nas últimas 10</p>
+<div class="quad" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></div></div>
+<a class="link" href="#x">Lição, ficha e treino</a>
+</section>
+
+<section class="cx" aria-label="Sua semana">
+<span class="rotulo" style="font-size:19px">sua semana</span>
+<div class="carimbos" style="margin-top:8px">
+<span><i class="ok"><svg class="ic" style="width:14px;height:14px;stroke-width:3.4"><use href="#i-check"/></svg></i>S</span>
+<span><i class="ok"><svg class="ic" style="width:14px;height:14px;stroke-width:3.4"><use href="#i-check"/></svg></i>T</span>
+<span><i></i>Q</span>
+<span><i class="ok"><svg class="ic" style="width:14px;height:14px;stroke-width:3.4"><use href="#i-check"/></svg></i>Q</span>
+<span><i class="ok"><svg class="ic" style="width:14px;height:14px;stroke-width:3.4"><use href="#i-check"/></svg></i>S</span>
+<span><i></i>S</span>
+<span><i class="hoje"></i>D</span>
+</div>
+<p class="pq" style="margin:8px 0 0">4 dias de estudo · 31 questões · 78% de acerto.</p>
+</section>
+
+<section class="cx" aria-label="Suas medalhas">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><span class="rotulo" style="font-size:19px">suas medalhas</span><a class="link pq" style="margin:0" href="#x">Ver o sumário do ano</a></div>
+<div class="med" style="margin-top:6px">
+<span><svg style="color:#c9773a"><use href="#i-medalha"/></svg><strong>5</strong><small>bronze</small></span>
+<span><svg style="color:#aeb6c4"><use href="#i-medalha"/></svg><strong>2</strong><small>prata</small></span>
+<span class="vazio"><svg style="color:#e3b53b"><use href="#i-medalha"/></svg><strong>0</strong><small>ouro</small></span>
+</div></section>
+
+<section class="cx" aria-label="Curiosidade do dia" style="background:var(--azulclaro);transform:rotate(-.6deg)">
+<div style="display:flex;gap:10px;align-items:flex-start"><svg class="m" style="width:30px;height:30px;flex:none"><use href="#i-lampada"/></svg>
+<div><span class="rotulo" style="font-size:19px">você sabia?</span><p class="pq" style="margin:3px 0 0;font-size:13px;line-height:1.45">O símbolo de igual (=) foi inventado em 1557 por dois traços paralelos, porque “nada é mais igual que duas retas iguais”.</p></div></div>
+</section>
+
+<nav class="nav" aria-label="Navegação">
+<a class="on" href="#x"><svg class="ic"><use href="#n-casa"/></svg>Início</a>
+<a href="#x"><svg class="ic"><use href="#n-sumario"/></svg>Sumário</a>
+<a href="#x"><svg class="ic"><use href="#n-loja"/></svg>Loja</a>
+<a href="#x"><svg class="ic"><use href="#n-perfil"/></svg>Perfil</a>
+</nav>
+</div></div>
+
+<div class="rot">A missão em outros estados</div>
+<div class="estados cad" data-tema="claro" data-ap>
+<section class="cx" style="padding:14px;border:3px solid var(--line);border-radius:14px;box-shadow:5px 5px 0 var(--sombra);background:var(--card)"><span class="rotulo" style="color:var(--laranja);font:700 20px Caveat;display:block">missão em andamento ↓</span><h3 class="tt" style="margin:2px 0;font-size:22px">Continue de onde parou</h3><p class="pq" style="margin:0">5 de 8 questões respondidas.</p><button class="bt" type="button" style="font-size:20px">Continuar</button></section>
+<section class="cx" style="padding:14px;border:3px solid var(--line);border-radius:14px;box-shadow:5px 5px 0 var(--sombra);background:var(--card)"><span class="rotulo" style="color:var(--verde);font:700 20px Caveat;display:block">missão de hoje feita ✓</span><h3 class="tt" style="margin:2px 0;font-size:22px">Frações equivalentes</h3><p class="pq" style="margin:0">Quer praticar mais? Uma nova prática também vale XP.</p><button class="bt2" type="button">Nova prática</button></section>
+<section class="tracejado"><h3 class="tt" style="margin:0;font-size:19px">Aguardando liberação</h3><p class="pq" style="margin:3px 0 0">O professor ainda não abriu nenhuma habilidade. Se ele passou um código, digite no Sumário.</p></section>
+</div>
+
+<div class="spec">
+<h3>Cores do Caderno (claro)</h3>
+<div class="amostras">
+<span class="am"><i style="background:#fdf7e8"></i>Papel</span><span class="am"><i style="background:#3b82f6"></i>Quadrículo</span><span class="am"><i style="background:#1b1b1b"></i>Tinta</span><span class="am"><i style="background:#3b5bdb"></i>Caneta azul</span><span class="am"><i style="background:#ffe14d"></i>Marca-texto</span><span class="am"><i style="background:#ffd6e7"></i>Rosa</span><span class="am"><i style="background:#e5484d"></i>Margem</span><span class="am"><i style="background:#2f9e44"></i>Acerto</span>
+</div>
+<h3>Regras</h3>
+<dl>
+<dt>Letras</dt><dd>Lilita One nos títulos e botões, Lexend no texto, Caveat para anotações à mão (rótulos, notas, “oi, Ana!”). Caveat só em frases curtas.</dd>
+<dt>Peças</dt><dd>Borda de 3 px, sombra dura de 5 px sem desfoque, cantos de 14 px. Cada cartão com uma leve inclinação (até 1,5°), nunca o texto da missão em tamanho menor que 14 px.</dd>
+<dt>Missão</dt><dd>Folha maior com fita adesiva e título com marca-texto. Um botão amarelo por tela.</dd>
+<dt>Aviso</dt><dd>Tarefa do professor vira post-it com alfinete; a prova vira página de calendário; o chefão é um monstrinho rabiscado.</dd>
+<dt>Bloqueado</dt><dd>Tracejado e papel apagado, com frase à mão (“abre depois da missão!”).</dd>
+<dt>Movimento</dt><dd>Botão afunda 3 px ao tocar; carimbo do dia “bate” com leve giro; sem animação contínua. Em “reduzir animações” tudo fica parado.</dd>
+<dt>Sons</dt><dd>Os mesmos da Constelação (acerto sobe meio tom; erro grave).</dd>
+<dt>Palavras</dt><dd>Níveis: Rabisco, Esboço, Desenho, Projeto, Obra-prima (2 níveis cada). Mapa vira “Sumário”. “Voltar” vira “Fechar o caderno”.</dd>
+<dt>Escuro</dt><dd>Folha azul-noite com linhas de giz claras. Nunca preto puro.</dd>
+</dl>
+</div>
+</section>
+
+<!-- =================== C · ARQUIPÉLAGO =================== -->
+<section class="col" aria-labelledby="tc">
+<h2 id="tc">C · Arquipélago</h2>
+<p>O aluno navega entre ilhas: cada bimestre é uma ilha, cada habilidade uma parada. O topo mostra a ilha atual com a bandeira no ponto da missão e as próximas ilhas na neblina. Os cartões são placas de madeira e pergaminho.</p>
+
+<div class="tela arq" data-tema="claro" data-ap>
+<div class="rol">
+
+<div class="plac hud" aria-label="Seus números">
+<div class="niv-ic tt" aria-hidden="true">4</div>
+<div class="meio"><div class="nm"><h2 class="tt" style="margin:0;font-size:20px">Ana</h2><small>Nível 4 · Explorador</small></div>
+<div class="barra" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do nível"><b style="width:82%"></b></div></div>
+<span class="tt stat"><svg class="m"><use href="#i-chama"/></svg>7<span class="sr"> dias seguidos</span></span>
+<span class="tt stat"><svg class="m"><use href="#i-moeda"/></svg>85<span class="sr"> moedas</span></span>
+</div>
+
+<div class="mapa" aria-label="Seu arquipélago">
+<svg class="mp" viewBox="0 0 390 326" role="img" aria-label="Ilha 1 com a bandeira da missão de hoje e duas ilhas na neblina">
+<defs><linearGradient id="cc" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g class="onda" style="transform-origin:center"><path d="M-20 262q22-10 44 0t44 0 44 0 44 0 44 0 44 0 44 0 44 0 44 0" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/></g>
+<path d="M-20 282q22-10 44 0t44 0 44 0 44 0 44 0 44 0 44 0 44 0 44 0" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+<circle cx="318" cy="46" r="22" style="fill:var(--sol)"/>
+<g class="bal" style="fill:var(--nuvem)"><path d="M54 66c9-9 24-9 31 0 9-4 20 2 20 11H46c-4-6 0-11 8-11z" opacity=".9"/></g>
+<!-- ilha 3, na neblina -->
+<g opacity=".6"><path d="M300 150c12-24 40-34 62-28 14 4 24 14 26 28 2 8-10 14-26 14h-48c-14 0-18-8-14-14z" style="fill:var(--nevoa);stroke:var(--line);stroke-width:2.500;stroke-dasharray:5 5"/></g>
+<text x="346" y="154" text-anchor="middle" font-family="Lilita One" font-size="15" style="fill:var(--ink)">3</text>
+<!-- ilha 2, na neblina -->
+<g opacity=".75"><path d="M10 122c10-20 34-28 52-24 14 3 22 12 24 24 1 7-9 12-23 12H28c-12 0-22-4-18-12z" style="fill:var(--nevoa);stroke:var(--line);stroke-width:2.500;stroke-dasharray:5 5"/></g>
+<text x="48" y="126" text-anchor="middle" font-family="Lilita One" font-size="15" style="fill:var(--ink)">2</text>
+<!-- trilha pontilhada -->
+<path d="M190 214C130 190 100 160 70 140M222 200C270 190 300 170 330 150" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round" stroke-dasharray="1 10"/>
+<!-- ilha 1 -->
+<ellipse cx="195" cy="268" rx="132" ry="14" style="fill:var(--agua)" opacity=".45"/>
+<path d="M62 254c18-56 82-88 134-84 52 3 98 32 114 80 4 13-10 20-28 22-66 8-142 8-198-2-16-3-26-8-22-16z" style="fill:var(--areia);stroke:var(--line);stroke-width:3"/>
+<path d="M86 238c22-44 74-66 112-62 42 4 76 28 88 62-56 9-142 9-200 0z" style="fill:var(--grama);stroke:var(--line);stroke-width:3"/>
+<path d="M120 220c4-10 10-18 16-20M148 214c4-12 10-20 18-22" stroke="var(--line)" stroke-width="2.500" fill="none" stroke-linecap="round" opacity=".5"/>
+<g><path d="M262 238c2-12 0-22-4-32" fill="none" stroke="var(--line)" stroke-width="3.500" stroke-linecap="round"/><g style="fill:#2fb64a;stroke:var(--line);stroke-width:2.500;stroke-linejoin:round"><ellipse cx="244" cy="204" rx="16" ry="6" transform="rotate(-25 244 204)"/><ellipse cx="274" cy="203" rx="16" ry="6" transform="rotate(25 274 203)"/><ellipse cx="258" cy="194" rx="6" ry="14"/></g></g>
+<!-- bandeira da missão -->
+<g class="bal" style="transform-origin:196px 200px"><path d="M196 214v-62" stroke="var(--line)" stroke-width="4" stroke-linecap="round"/><path d="M198 152h44l-11 13 11 13h-44z" style="fill:var(--bandeira);stroke:var(--line);stroke-width:3;stroke-linejoin:round"/><text x="217" y="171" font-family="Lilita One" font-size="15" fill="#fff" text-anchor="middle">1</text></g>
+<!-- barco -->
+<g transform="translate(60 248)"><path d="M0 0h42l-8 12H8z" fill="#c1782f" stroke="var(--line)" stroke-width="2.500" stroke-linejoin="round"/><path d="M21 0V-26" stroke="var(--line)" stroke-width="2.500"/><path d="M23-26 38-6H23z" fill="#fff" stroke="var(--line)" stroke-width="2.500" stroke-linejoin="round"/></g>
+<rect x="0" y="262" width="390" height="64" fill="url(#cc)"/>
+</svg>
+<div class="leg"><span>Ilha 1 · Números</span><span>2 e 3 na neblina</span></div>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:3px;padding:0 4px;color:var(--txt-mar);font-size:12px;text-shadow:0 1px 0 rgba(0,0,0,.4)">
+<span>1.240 / 1.300 XP · faltam 60 XP. Faça a missão de hoje para manter a sequência.</span>
+<span style="display:flex;align-items:center;gap:5px"><svg class="m"><use href="#i-escudo"/></svg>Proteção da semana disponível.</span>
+</div>
+
+<section class="plac miss" aria-label="Missão do dia">
+<span class="tt fita">MISSÃO DO DIA</span>
+<h3 class="tt titulo">Frações equivalentes</h3>
+<p class="sub">Ilha 1 · 8 questões, cerca de 10 minutos. 2 delas são revisão.</p>
+<button class="bt" type="button">COMEÇAR</button>
+</section>
+
+<section class="plac cart" aria-label="Instalar o app"><div class="lin"><svg><use href="#i-cad"/></svg><div><h3 class="tt">Leve o arquipélago com você</h3><p>Instale o app e abra sem internet.</p></div></div>
+<div style="display:flex;gap:10px;align-items:center"><button class="bt2" type="button">Instalar</button><a class="link" style="margin:8px 0 0" href="#x">Agora não</a></div></section>
+
+<section class="plac cart" aria-label="Contagem para a prova"><div class="lin"><svg><use href="#i-ampulheta"/></svg><div><span class="rotulo">Prova do 1º bimestre</span><h3 class="tt" style="font-size:24px">Faltam 9 dias</h3><p>Sexta, 12 de março. Veja o plano da véspera.</p></div></div></section>
+
+<section class="plac cart" style="background:var(--rosa)" aria-label="Alerta de exportação" role="status"><div class="lin"><svg><use href="#i-bau"/></svg><div><h3 class="tt">Mande o baú ao professor</h3><p>Faz 8 dias que você não envia seu progresso. Exporte e entregue o arquivo.</p><a class="link" href="#x">Exportar agora</a></div></div></section>
+
+<section class="plac cart" aria-label="Tarefa do professor"><div class="lin"><svg><use href="#i-garrafa"/></svg><div><span class="rotulo">Mensagem na garrafa · tarefa do professor</span><h3 class="tt">Lista de frações</h3><p>Façam até sexta, capricho nas contas!</p><a class="link" href="#x">Praticar 9N1.5</a></div></div></section>
+
+<section class="plac cart" aria-label="Diagnóstica"><div class="lin"><svg><use href="#i-lapis"/></svg><div><span class="rotulo">Diagnóstica do 1º bimestre</span><p>2 questões por habilidade, cerca de 15 minutos. Mostra por onde começar. Não vale XP de acerto.</p><button class="bt2" type="button">Fazer a diagnóstica</button></div></div></section>
+
+<section class="plac cart" style="background:var(--rosa)" aria-label="Chefão do 1º bimestre"><div class="lin"><svg style="width:62px;height:62px"><use href="#i-kraken"/></svg><div><span class="rotulo">Chefão do 1º bimestre</span><p>15 questões do bimestre. Acerte 12 (80%) para ganhar o troféu!</p><button class="bt2" type="button">Enfrentar o chefão</button></div></div></section>
+
+<div class="grade2">
+<section class="plac cart" style="background:var(--rosa)" aria-label="Desafio diário"><div style="display:flex;align-items:center;gap:6px"><svg class="m" style="width:22px;height:22px"><use href="#i-raio"/></svg><h3 class="tt">Desafio</h3></div><p>1 questão difícil · +15 XP</p><button class="bt2" style="padding:6px 10px;font-size:14px" type="button">Aceitar</button></section>
+<section class="bloq" aria-label="Mini-simulado"><div style="display:flex;align-items:center;gap:6px"><svg class="ic" style="width:18px;height:18px"><use href="#i-cad-lock"/></svg><h3 class="tt">Mini-simulado</h3></div><p>Ilha na neblina. Abre depois da missão.</p></section>
+</div>
+
+<section class="plac cart" aria-label="Simulado com código"><h3 class="tt">Simulado da turma</h3><p>Digite o código do professor.</p><div class="campo"><span>S-XXXX-XXXX</span><button class="bt2" style="margin:0" type="button">Abrir</button></div></section>
+
+<section class="plac cart" aria-label="Sua habilidade agora"><div class="lin">
+<svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15" fill="none" stroke="rgba(43,19,5,.18)" stroke-width="4.500"/><circle cx="18" cy="18" r="15" fill="none" stroke="#2f9e44" stroke-width="4.500" stroke-linecap="round" stroke-dasharray="60 94" transform="rotate(-90 18 18)"/><text x="18" y="21.500" text-anchor="middle" font-family="Lilita One" font-size="10" style="fill:var(--ink)">64%</text></svg>
+<div><span class="rotulo">Sua parada agora <svg class="m" style="color:#b9770e;width:16px;height:16px"><use href="#i-medalha"/></svg></span><h3 class="tt" style="font-size:20px">Regra de sinais</h3><p>Praticando · 64% de acerto nas últimas 10</p></div></div>
+<a class="link" href="#x">Lição, ficha e treino</a></section>
+
+<section class="plac cart" aria-label="Sua semana"><span class="rotulo">Sua semana · trilha de barcos</span>
+<div class="dias">
+<span><i class="ok"><svg class="ic" style="width:14px;height:14px;stroke-width:3.400"><use href="#i-check"/></svg></i>S</span>
+<span><i class="ok"><svg class="ic" style="width:14px;height:14px;stroke-width:3.400"><use href="#i-check"/></svg></i>T</span>
+<span><i></i>Q</span>
+<span><i class="ok"><svg class="ic" style="width:14px;height:14px;stroke-width:3.400"><use href="#i-check"/></svg></i>Q</span>
+<span><i class="ok"><svg class="ic" style="width:14px;height:14px;stroke-width:3.400"><use href="#i-check"/></svg></i>S</span>
+<span><i></i>S</span>
+<span><i class="hoje"></i>D</span>
+</div><p style="margin-top:8px">4 dias de estudo · 31 questões · 78% de acerto.</p></section>
+
+<section class="plac cart" aria-label="Suas medalhas"><div style="display:flex;justify-content:space-between;align-items:baseline"><span class="rotulo" style="margin:0">Seu tesouro</span><a class="link" style="margin:0;font-size:12px" href="#x">Ver o mapa do ano</a></div>
+<div class="moedas"><span><svg style="color:#c9773a"><use href="#i-medalha"/></svg><strong>5</strong><small>bronze</small></span><span><svg style="color:#aeb6c4"><use href="#i-medalha"/></svg><strong>2</strong><small>prata</small></span><span class="vazio"><svg style="color:#e3b53b"><use href="#i-medalha"/></svg><strong>0</strong><small>ouro</small></span></div></section>
+
+<section class="plac cart" aria-label="Curiosidade do dia"><div class="lin"><svg><use href="#i-farol"/></svg><div><span class="rotulo">A luz do farol</span><p style="color:var(--ink)">O símbolo de igual (=) foi inventado em 1557 por dois traços paralelos, porque “nada é mais igual que duas retas iguais”.</p></div></div></section>
+
+<nav class="nav" aria-label="Navegação">
+<a class="on" href="#x"><svg class="ic"><use href="#n-casa"/></svg>Início</a>
+<a href="#x"><svg class="ic"><use href="#n-mapa"/></svg>Mapa</a>
+<a href="#x"><svg class="ic"><use href="#n-loja"/></svg>Loja</a>
+<a href="#x"><svg class="ic"><use href="#n-perfil"/></svg>Perfil</a>
+</nav>
+</div></div>
+
+<div class="rot">A missão em outros estados</div>
+<div class="estados arq" data-tema="claro" data-ap>
+<section class="plac cart"><span class="rotulo">Missão em andamento</span><h3 class="tt" style="font-size:22px">Continue de onde parou</h3><p>5 de 8 questões respondidas.</p><button class="bt" type="button" style="font-size:20px;margin-top:8px">Continuar</button></section>
+<section class="plac cart"><span class="rotulo">Missão de hoje feita</span><h3 class="tt" style="font-size:22px">Frações equivalentes</h3><p>Quer praticar mais? Uma nova prática também vale XP.</p><button class="bt2" type="button">Nova prática</button></section>
+<section class="bloq"><h3 class="tt" style="font-size:19px">Aguardando liberação</h3><p>O professor ainda não abriu nenhuma ilha. Se ele passou um código, digite no Mapa.</p></section>
+</div>
+
+<div class="spec">
+<h3>Cores do Arquipélago (claro)</h3>
+<div class="amostras">
+<span class="am"><i style="background:#5fd3ff"></i>Céu</span><span class="am"><i style="background:#1566d8"></i>Mar</span><span class="am"><i style="background:#ffe2a0"></i>Areia</span><span class="am"><i style="background:#4cd964"></i>Grama</span><span class="am"><i style="background:#fff4dc"></i>Pergaminho</span><span class="am"><i style="background:#2b1305"></i>Contorno</span><span class="am"><i style="background:#ff5a5f"></i>Bandeira</span><span class="am"><i style="background:#ff7a00"></i>Botão</span>
+</div>
+<h3>Regras</h3>
+<dl>
+<dt>Letras</dt><dd>Lilita One nos títulos e botões (com contorno marrom nos grandes), Lexend no texto. Sem letra manuscrita.</dd>
+<dt>Peças</dt><dd>Pergaminho com contorno de 3 px e sombra sólida embaixo (4 a 6 px), cantos de 18 a 22 px. Nada inclinado: o mar é calmo e organizado.</dd>
+<dt>Topo</dt><dd>Plaquinha com nível, barra de XP, sequência e moedas, e logo abaixo a ilha da vez com a bandeira no ponto da missão. As próximas ilhas aparecem na neblina, tracejadas e numeradas.</dd>
+<dt>Missão</dt><dd>Placa de madeira com faixa vermelha “MISSÃO DO DIA”. Botão laranja grande, um por tela.</dd>
+<dt>Avisos</dt><dd>Tarefa do professor vira mensagem na garrafa; exportar vira “mandar o baú”; a prova, uma ampulheta; o chefão, um kraken; a curiosidade, a luz do farol.</dd>
+<dt>Bloqueado</dt><dd>Ilha na neblina: tracejado, cadeado e opacidade menor, sempre com o motivo escrito.</dd>
+<dt>Movimento</dt><dd>Bandeira e nuvem balançam bem devagar (3,6 s); ondas deslizam de lado. Em “reduzir animações” tudo para. Botão afunda 4 px ao tocar.</dd>
+<dt>Palavras</dt><dd>Níveis: Náufrago, Explorador, Navegador, Capitão, Almirante. Habilidade vira “parada”. “Voltar” vira “Voltar à ilha”.</dd>
+<dt>Escuro</dt><dd>Mar de noite, lua no lugar do sol, pergaminhos em madeira escura. Texto sempre claro sobre fundo escuro.</dd>
+</dl>
+</div>
+</section>
+
+</div>
+
+<p class="intro" style="font-size:13px">Falta decidir com o professor: os nomes dos níveis dos dois visuais, o nome “Sumário” no Caderno e quanto de movimento o Arquipélago deve ter. Nenhum arquivo do aplicativo foi alterado.</p>
+</div>
+
+<script>
+(function(){
+  var duo=document.getElementById('duo');
+  function marcar(grupo,attr,val){
+    document.querySelectorAll('[data-'+attr+']').forEach(function(b){
+      if(b.tagName==='BUTTON'&&b.closest('.grupo')===grupo)b.setAttribute('aria-pressed',String(b.dataset[attr]===val));
+    });
+  }
+  document.querySelectorAll('.grupo button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var g=b.closest('.grupo');
+      if(b.dataset.tema){
+        document.querySelectorAll('[data-ap]').forEach(function(t){t.dataset.tema=b.dataset.tema});
+        marcar(g,'tema',b.dataset.tema);
+      }else if(b.dataset.vista){
+        duo.dataset.vista=b.dataset.vista;
+        marcar(g,'vista',b.dataset.vista);
+      }
+    });
+  });
+})();
+</script>
