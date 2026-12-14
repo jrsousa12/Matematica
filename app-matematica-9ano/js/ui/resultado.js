@@ -12,6 +12,7 @@ import { blocoRelampago } from './resultado-relampago.js';
 import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
 import { svgTrofeu } from './chefao-svg.js';
 import { blocoCartaNova, ligarCartaNova } from './cartas.js';
+import { palavra } from './visual.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
   mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre' };
@@ -91,8 +92,8 @@ export async function render(container, params, { navegar } = {}) {
       ${r.erradas?.length ? `<button class="botao" id="refazer-erros">Refazer só os erros (${r.erradas.length})</button>
         <p class="pequeno suave centro">Rodada só de estudo: não dá XP nem moedas.</p>` : ''}
       ${botaoCompartilhar(r)}
-      <a class="botao${r.erradas?.length ? ' botao--fantasma' : ''}" href="#/home">Voltar ao início</a>
-      <a class="botao botao--fantasma" href="#/mapa">Ver o mapa do ano</a>
+      <a class="botao${r.erradas?.length ? ' botao--fantasma' : ''}" href="#/home">${palavra('voltar')}</a>
+      <a class="botao botao--fantasma" href="#/mapa">Ver o ${palavra('mapa').toLowerCase()}</a>
     </div>`;
   revelarRecompensas(container, r.tipo);
   ligarCompartilhar(container, r);

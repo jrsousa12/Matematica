@@ -3,6 +3,7 @@
 // Tudo vale só para este aparelho (js/db/preferencias.js). "Visual do app" entra na Etapa 2 (plano do visual V6).
 import { lerPreferencia, gravarPreferencia } from '../db/preferencias.js';
 import { cartaoAjustes, cartaoTema, ligarAjustes, aplicarPreferencias } from './ajustes.js';
+import { VISUAIS, visualAtual } from './visual.js';
 import { cartoesAparelho, ligarAparelho } from './aparelho.js';
 import { cartaoZerar, ligarZerar } from './zerar.js';
 import { vozDisponivel } from './voz.js';
@@ -43,6 +44,10 @@ export async function render(container) {
       <div class="grade-2__inteiro"><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar ao Perfil</a></div>
       <h1 class="grade-2__inteiro">Configurações</h1>
       ${cartaoAjustes()}
+      <section class="card pilha-sm"><h2>Visual do app</h2>
+        <p class="pequeno suave">Atual: <strong>${VISUAIS[visualAtual()].nome}</strong>. Troque entre Constelação, Caderno e Arquipélago.</p>
+        <a class="botao botao--secundario botao--compacto" href="#/visual">Escolher visual</a>
+      </section>
       ${cartaoTema()}
       ${ITENS.map((item) => cartaoItem(item)).join('')}
       ${cartaoVoz()}

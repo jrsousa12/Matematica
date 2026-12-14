@@ -1,0 +1,41 @@
+/* Visual C: "Arquipélago" — tokens claros (V6 Etapa 2). */
+:root[data-visual="arquipelago"] {
+  --fonte: "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --fonte-titulo: "Lilita One", "Lexend", system-ui, sans-serif;
+  --peso-titulo: 400;
+
+  --arq-ceu: #38bdf8;
+  --arq-mar-1: #0284c7;
+  --arq-mar-2: #0369a1;
+  --arq-areia: #fde68a;
+  --arq-grama: #22c55e;
+  --arq-pergaminho: #fef9eb;
+  --arq-contorno: #2b2118;
+  --arq-bandeira: #ef4444;
+  --arq-botao-1: #fb923c;
+  --arq-botao-2: #ea580c;
+
+  --cor-fundo: var(--arq-mar-1);
+  --cor-superficie: var(--arq-pergaminho);
+  --cor-superficie-2: #f8eed4;
+  --cor-borda: var(--arq-contorno);
+  --cor-texto: #1f1a17;
+  --cor-texto-suave: #5c5147;
+  --cor-contorno: var(--arq-contorno);
+
+  --cor-primaria: #0369a1;
+  --cor-primaria-forte: #075985;
+  --cor-primaria-suave: #e0f2fe;
+  --cor-letra: #fb923c;
+  --cor-sobre-letra: #1f1a17;
+  --cor-foco: #fde047;
+
+  --barra-fundo: #fef9eb;
+  --barra-texto: #6b5e53;
+  --barra-ativa: #ea580c;
+
+  --bim-1: #0ea5e9; --bim-1-texto: #0369a1;
+  --bim-2: #8b5cf6; --bim-2-texto: #5b21b6;
+  --bim-3: #10b981; --bim-3-texto: #047857;
+  --bim-4: #f97316; --bim-4-texto: #c2410c;
+}

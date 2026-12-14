@@ -1,0 +1,244 @@
+/* Visual B: "Caderno de campo" — folha quadriculada, espiral, margem vermelha e adesivos com sombra dura. */
+
+:root[data-visual="caderno"] body {
+  background-color: var(--cad-papel);
+  background-image:
+    radial-gradient(circle at 12px 13px, var(--cad-tinta) 4.5px, transparent 5px),
+    linear-gradient(90deg, transparent 29px, var(--cad-margem) 29px, var(--cad-margem) 31px, transparent 31px),
+    linear-gradient(var(--cad-grade) 1px, transparent 1px),
+    linear-gradient(90deg, var(--cad-grade) 1px, transparent 1px);
+  background-size: 28px 26px, 100% 100%, 20px 20px, 20px 20px;
+  background-repeat: repeat-y, no-repeat, repeat, repeat;
+  color: var(--cor-texto);
+}
+
+:root[data-visual="caderno"] main#conteudo { padding-left: max(1rem, 38px); }
+
+:root[data-visual="caderno"] .app-topo {
+  background: var(--cad-papel);
+  color: var(--cor-texto);
+  border-bottom: 3px solid var(--cor-borda);
+}
+:root[data-visual="caderno"] .app-topo__titulo { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
+
+/* Cartões: borda 3px, sombra dura 5px sem desfoque, cantos 14px e leve inclinação */
+:root[data-visual="caderno"] :is(.card, .indicador, .trilha__item, .badge, .modal, .alternativa, .feedback, .lousa__missao, .figurinha, .trofeu-card) {
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  border: 3px solid var(--cor-borda);
+  border-radius: 14px;
+  box-shadow: var(--cad-sombra);
+}
+
+:root[data-visual="caderno"]:not([data-animacoes="off"]) .pilha > .card:nth-child(odd) { transform: rotate(-0.45deg); }
+:root[data-visual="caderno"]:not([data-animacoes="off"]) .pilha > .card:nth-child(even) { transform: rotate(0.4deg); }
+
+/* Topo da lousa sobre a folha */
+:root[data-visual="caderno"] .lousa {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: var(--cor-texto);
+  padding: 0;
+  overflow: visible;
+}
+:root[data-visual="caderno"] .lousa h1,
+:root[data-visual="caderno"] .lousa h2 { color: var(--cor-texto); }
+
+:root[data-visual="caderno"] .lousa__avatar {
+  background: #f472b6;
+  color: #1e1b18;
+  border: 3px solid var(--cor-borda);
+  box-shadow: 2px 2px 0 var(--cor-contorno);
+}
+:root[data-visual="caderno"] .lousa__ola span {
+  font-family: var(--fonte-mao);
+  font-size: 1.05rem;
+  color: var(--cad-margem);
+  opacity: 1;
+}
+
+:root[data-visual="caderno"] .selos .selo {
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  border: 2.5px solid var(--cor-borda);
+  box-shadow: 3px 3px 0 var(--cor-contorno);
+}
+
+:root[data-visual="caderno"] .lousa__nivel .linha--entre { opacity: 1; align-items: center; }
+:root[data-visual="caderno"] .lousa__nivel strong {
+  background: #7c3aed;
+  color: #ffffff;
+  border: 2.5px solid var(--cor-borda);
+  border-radius: 8px;
+  padding: 2px 10px;
+  font-family: var(--fonte-titulo);
+  font-weight: var(--peso-titulo);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  box-shadow: 2px 2px 0 var(--cor-contorno);
+}
+:root[data-visual="caderno"] .lousa__nivel .linha--entre span {
+  font-family: var(--fonte-mao);
+  font-size: 1rem;
+  color: var(--cad-caneta);
+}
+:root[data-visual="caderno"] .lousa .barra-progresso {
+  height: 14px;
+  background: var(--cor-superficie);
+  border: 2.5px solid var(--cor-borda);
+}
+:root[data-visual="caderno"] .lousa .barra-progresso > span {
+  background: repeating-linear-gradient(-45deg, #7c3aed, #7c3aed 8px, #8b5cf6 8px, #8b5cf6 16px);
+}
+:root[data-visual="caderno"] .lousa__nota { color: var(--cor-texto-suave); opacity: 1; }
+
+/* Missão do dia: folha maior reta, fita adesiva no topo e marca-texto no título */
+:root[data-visual="caderno"] .lousa__missao {
+  position: relative;
+  margin-top: 0.9rem;
+  padding: 1.35rem 1.15rem;
+  transform: none !important;
+}
+:root[data-visual="caderno"] .lousa__missao::before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.5deg);
+  width: 74px;
+  height: 20px;
+  background: rgba(253, 224, 71, 0.78);
+  border: 1.5px solid rgba(30, 27, 24, 0.25);
+}
+:root[data-visual="caderno"] .lousa__missao h2 {
+  display: inline-block;
+  background: linear-gradient(transparent 54%, var(--cad-marca) 54%);
+  padding: 0 4px;
+}
+:root[data-visual="caderno"] .lousa__missao p { color: var(--cor-texto-suave); opacity: 1; }
+:root[data-visual="caderno"] .lousa__missao .rotulo { color: var(--cad-caneta); }
+:root[data-visual="caderno"] .lousa__missao:has(.botao--claro) {
+  border-style: dashed;
+  background: var(--cor-superficie-2);
+  box-shadow: none;
+}
+
+:root[data-visual="caderno"] .rotulo {
+  font-family: var(--fonte-mao);
+  font-size: 1rem;
+  color: var(--cad-caneta);
+  letter-spacing: 0.01em;
+}
+
+/* Post-it e adesivos coloridos */
+:root[data-visual="caderno"] .card--destaque { background: var(--cad-postit); position: relative; }
+:root[data-visual="caderno"] .card--destaque::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--cad-margem);
+  border: 2px solid var(--cor-borda);
+}
+:root[data-visual="caderno"] .card--alerta { background: var(--cad-rosa); }
+:root[data-visual="caderno"] .atalho__icone,
+:root[data-visual="caderno"] .medalhas__item {
+  border: 2.5px solid var(--cor-borda);
+  border-radius: 10px;
+  background: var(--cor-superficie-2);
+}
+
+/* Botões táteis: borda 3px, sombra dura e afunda 3px ao tocar */
+:root[data-visual="caderno"] .botao:not(.botao--fantasma) {
+  border: 3px solid var(--cor-borda);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--cor-contorno);
+  font-family: var(--fonte-titulo);
+  font-weight: var(--peso-titulo);
+}
+:root[data-visual="caderno"] .lousa__missao .botao:not(.botao--claro) {
+  background: #ffd23f;
+  color: #1e1b18;
+}
+:root[data-visual="caderno"] .botao:not(.botao--fantasma):active:not(:disabled) {
+  transform: translate(3px, 3px);
+  box-shadow: 0 0 0 var(--cor-contorno);
+}
+
+/* Questão, Lição, Sumário, Loja, Álbum e Inputs */
+:root[data-visual="caderno"] .pontos span {
+  width: 22px;
+  height: 12px;
+  border-radius: 4px;
+  border: 2px solid var(--cor-borda);
+  background: var(--cor-superficie);
+}
+:root[data-visual="caderno"] .pontos .atual { width: 32px; background: var(--cad-marca); }
+:root[data-visual="caderno"] .alternativa { box-shadow: 3px 3px 0 var(--cor-contorno); }
+:root[data-visual="caderno"] .alternativa:not(:disabled):active { transform: translate(3px, 3px); box-shadow: none; }
+:root[data-visual="caderno"] .alternativa__letra {
+  background: var(--cor-letra);
+  color: var(--cor-sobre-letra);
+  border: 2px solid var(--cor-borda);
+  border-radius: 8px;
+}
+:root[data-visual="caderno"] .alternativa--correta,
+:root[data-visual="caderno"] .feedback--acerto { background: var(--cor-sucesso-suave); border-color: var(--cor-certo-vivo); }
+:root[data-visual="caderno"] .alternativa--errada,
+:root[data-visual="caderno"] .feedback--erro { background: var(--cor-erro-suave); border-color: var(--cor-errado-vivo); }
+:root[data-visual="caderno"] .tecla,
+:root[data-visual="caderno"] .visor { border: 3px solid var(--cor-borda); border-radius: 12px; }
+:root[data-visual="caderno"] .tecla { box-shadow: 3px 3px 0 var(--cor-contorno); }
+:root[data-visual="caderno"] .tecla:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: none; }
+
+:root[data-visual="caderno"] .passos li,
+:root[data-visual="caderno"] .dica-licao,
+:root[data-visual="caderno"] .ficha-exemplo { border: 2px solid var(--cor-borda); border-radius: 10px; }
+:root[data-visual="caderno"] .navegacao-licao {
+  background: var(--cad-papel);
+  border-top: 3px solid var(--cor-borda);
+}
+
+:root[data-visual="caderno"] .trilha__num { border: 2.5px solid var(--cor-borda); }
+:root[data-visual="caderno"] .trilha__item--fechada,
+:root[data-visual="caderno"] .figurinha--falta,
+:root[data-visual="caderno"] .trofeu-card--falta,
+:root[data-visual="caderno"] .badge:not(.badge--conquistada) {
+  border-style: dashed;
+  box-shadow: none;
+  background: var(--cor-superficie-2);
+}
+:root[data-visual="caderno"] .campo :is(input, select, textarea) {
+  border: 2.5px solid var(--cor-borda);
+  border-radius: 10px;
+}
+:root[data-visual="caderno"] .modal { border-radius: 18px 18px 0 0; border-bottom: 0; }
+
+:root[data-visual="caderno"] .barra-inferior {
+  background: var(--barra-fundo);
+  border-top: 3px solid var(--cor-borda);
+}
+:root[data-visual="caderno"] .barra-inferior a { color: var(--barra-texto); border-radius: 10px; }
+:root[data-visual="caderno"] .barra-inferior a[aria-current="page"] {
+  color: var(--barra-ativa);
+  background: var(--cor-primaria-suave);
+  font-weight: 700;
+}
+
+:root[data-visual="caderno"] .caderno-rabisco {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  color: var(--cad-caneta);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-visual="caderno"] .pilha > .card { transform: none !important; }
+}

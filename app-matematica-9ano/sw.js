@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.28.0';
+const VERSAO = 'mat9-v1.29.0';
 
 const ARQUIVOS = [
   './',
@@ -33,7 +33,7 @@ const ARQUIVOS = [
   'css/estados.css',
   'css/questao-ceu.css',
   'css/telas-grandes.css',
-  'css/visual-ceu.css',
+  'css/visual-ceu.css', 'css/tokens-caderno.css', 'css/tokens-caderno-escuro.css', 'css/visual-caderno.css', 'css/tokens-arquipelago.css', 'css/tokens-arquipelago-escuro.css', 'css/visual-arquipelago.css',
   'css/configuracoes.css',
   'css/contraste-escuro.css',
   'js/ui/aparelho.js',
@@ -83,7 +83,7 @@ const ARQUIVOS = [
   'js/ui/resultado-simulado.js',
   'js/ui/icones.js',
   'js/ui/icones-ceu.js',
-  'js/ui/visual.js',
+  'js/ui/visual.js', 'js/ui/icones-visuais.js', 'js/ui/visuais-ilustra.js', 'js/ui/escolher-visual.js',
   'js/ui/mapa.js',
   'js/ui/habilidade.js',
   'js/ui/caderno.js',

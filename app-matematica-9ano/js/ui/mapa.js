@@ -7,6 +7,7 @@ import { aceitarCodigo } from '../db/hab-repo.js';
 import { esc, toast, NOME_BIMESTRE, NOME_SITUACAO, htmlMedalha } from './comum.js';
 import { ICONES } from './icones.js';
 import { htmlCeu, ligarCeu } from './ceu-mapa.js';
+import { palavra, visualAtual } from './visual.js';
 
 function itemHabilidade(h, atual) {
   const detalhe = h.percentual === null ? NOME_SITUACAO[h.situacao] : `${NOME_SITUACAO[h.situacao]} · ${h.percentual}% de acerto`;
@@ -31,8 +32,8 @@ export async function render(container, params, ctx) {
   container.innerHTML = `
     <div class="pilha">
       <div class="pilha-sm">
-        <h1>Mapa do ano</h1>
-        <p class="suave pequeno">Cada estrela é uma habilidade. Ela acende quando você domina a habilidade. Toque numa estrela.</p>
+        <h1>${palavra('mapa')}</h1>
+        <p class="suave pequeno">${visualAtual() === 'caderno' ? 'Cada folha é uma habilidade do caderno. Toque para abrir a lição ou praticar.' : (visualAtual() === 'arquipelago' ? 'Cada ilha é um bimestre e cada parada é uma habilidade.' : 'Cada estrela é uma habilidade. Ela acende quando você domina a habilidade. Toque numa estrela.')}</p>
       </div>
       ${htmlCeu(mapa.bimestres)}
       <h2 class="rotulo">Todas as habilidades</h2>

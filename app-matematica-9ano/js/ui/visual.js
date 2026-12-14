@@ -3,16 +3,18 @@
 // Hoje só a Constelação ('ceu'); Caderno e Arquipélago entram na Etapa 2 (materiais/plano-visual-v6-escolha.md).
 import { lerVisual } from '../db/preferencias.js';
 import { ICONES_CEU } from './icones-ceu.js';
+import { ICONES_CADERNO, ICONES_ARQUIPELAGO } from './icones-visuais.js';
 
 export const VISUAIS = {
-  ceu: { nome: 'Constelação', corBarra: '#0b1240', icones: ICONES_CEU }
+  ceu: { nome: 'Constelação', corBarra: '#0b1240', icones: ICONES_CEU },
+  caderno: { nome: 'Caderno de campo', corBarra: '#fdfaf0', icones: ICONES_CADERNO },
+  arquipelago: { nome: 'Arquipélago', corBarra: '#0284c7', icones: ICONES_ARQUIPELAGO }
 };
 
 const PALAVRAS = {
-  ceu: {
-    niveis: ['Faísca', 'Cometa', 'Estrela', 'Constelação', 'Galáxia'],
-    voltar: 'Voltar ao céu'
-  }
+  ceu: { niveis: ['Faísca', 'Cometa', 'Estrela', 'Constelação', 'Galáxia'], voltar: 'Voltar ao céu', mapa: 'Mapa do ano' },
+  caderno: { niveis: ['Rabisco', 'Esboço', 'Desenho', 'Projeto', 'Obra-prima'], voltar: 'Fechar o caderno', mapa: 'Sumário' },
+  arquipelago: { niveis: ['Náufrago', 'Explorador', 'Navegador', 'Capitão', 'Almirante'], voltar: 'Voltar à ilha', mapa: 'Mapa do ano' }
 };
 
 export const visualAtual = () => lerVisual(Object.keys(VISUAIS));

@@ -1,0 +1,31 @@
+/* Visual C: "Arquipélago" — modo escuro (mar de noite, lua e pergaminho em madeira escura). */
+:root[data-visual="arquipelago"] {
+  --arq-ceu: #0b192e;
+  --arq-mar-1: #0f294a;
+  --arq-mar-2: #08182e;
+  --arq-areia: #ca8a04;
+  --arq-grama: #15803d;
+  --arq-pergaminho: #1b2638;
+  --arq-contorno: #09101a;
+
+  --cor-fundo: var(--arq-mar-1);
+  --cor-superficie: #1b2638;
+  --cor-superficie-2: #24334b;
+  --cor-borda: #475569;
+  --cor-texto: #f8fafc;
+  --cor-texto-suave: #cbd5e1;
+  --cor-contorno: #09101a;
+
+  --cor-primaria: #38bdf8;
+  --cor-primaria-forte: #0ea5e9;
+  --cor-primaria-suave: #1e3a5f;
+
+  --barra-fundo: #0b1524;
+  --barra-texto: #94a3b8;
+  --barra-ativa: #fb923c;
+}
+
+:root[data-visual="arquipelago"] .ilha-sol { display: none; }
+:root[data-visual="arquipelago"] .ilha-lua { display: block; }
+:root[data-visual="arquipelago"] .card--alerta { background: #3b1f2b; }
+:root[data-visual="arquipelago"] .card--destaque { background: #1e334d; }

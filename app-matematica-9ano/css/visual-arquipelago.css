@@ -1,0 +1,217 @@
+/* Visual C: "Arquipélago" — mar ao fundo, placas de pergaminho, faixa vermelha e ilha da vez. */
+
+:root[data-visual="arquipelago"] body {
+  background: linear-gradient(180deg, var(--arq-ceu) 0%, var(--arq-mar-1) 38%, var(--arq-mar-2) 100%);
+  background-attachment: fixed;
+  color: #ffffff;
+}
+
+:root[data-visual="arquipelago"] .app-topo {
+  background: var(--arq-ceu);
+  color: #ffffff;
+  border-bottom: 0;
+}
+:root[data-visual="arquipelago"] .app-topo__titulo { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
+
+:root[data-visual="arquipelago"] #conteudo > .pilha > h1,
+:root[data-visual="arquipelago"] #conteudo > .pilha > .pilha-sm > h1,
+:root[data-visual="arquipelago"] #conteudo > .pilha > .pilha-sm > p,
+:root[data-visual="arquipelago"] #conteudo > .pilha > .rotulo,
+:root[data-visual="arquipelago"] .linha--entre > h1,
+:root[data-visual="arquipelago"] .mapa > section > .rotulo {
+  color: #ffffff;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.28);
+}
+
+/* Placas de pergaminho: contorno 3px e sombra sólida embaixo (4 a 6px), cantos 18-22px */
+:root[data-visual="arquipelago"] :is(.card, .indicador, .trilha__item, .badge, .modal, .alternativa, .feedback, .lousa__missao, .figurinha, .trofeu-card) {
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  border: 3px solid var(--arq-contorno);
+  border-radius: 20px;
+  box-shadow: 0 5px 0 var(--arq-contorno);
+}
+
+:root[data-visual="arquipelago"] .lousa {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  color: #ffffff;
+  overflow: visible;
+}
+:root[data-visual="arquipelago"] .lousa h1 { color: var(--cor-texto); }
+:root[data-visual="arquipelago"] .lousa__missao h2 { color: var(--cor-texto); }
+
+:root[data-visual="arquipelago"] .lousa__topo {
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  border: 3px solid var(--arq-contorno);
+  border-radius: 18px;
+  box-shadow: 0 4px 0 var(--arq-contorno);
+  padding: 0.65rem 0.85rem;
+}
+:root[data-visual="arquipelago"] .lousa__avatar {
+  border-radius: 12px;
+  background: linear-gradient(180deg, #fde047, #f59e0b);
+  color: #2b2118;
+  border: 2.5px solid var(--arq-contorno);
+  box-shadow: 0 3px 0 var(--arq-contorno);
+}
+:root[data-visual="arquipelago"] .lousa__ola span { color: var(--cor-texto-suave); opacity: 1; }
+
+:root[data-visual="arquipelago"] .selos .selo {
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  border: 2.5px solid var(--arq-contorno);
+  box-shadow: 0 3px 0 var(--arq-contorno);
+}
+
+:root[data-visual="arquipelago"] .lousa__nivel {
+  color: #ffffff;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.28);
+}
+:root[data-visual="arquipelago"] .lousa .barra-progresso {
+  height: 12px;
+  background: rgba(15, 23, 42, 0.35);
+  border: 2.5px solid var(--arq-contorno);
+}
+:root[data-visual="arquipelago"] .lousa__nota { opacity: 0.92; }
+
+/* Ilha do topo */
+:root[data-visual="arquipelago"] .ilha-topo {
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 3px solid var(--arq-contorno);
+  box-shadow: 0 5px 0 var(--arq-contorno);
+  margin: 0.65rem 0;
+  background: var(--arq-ceu);
+}
+:root[data-visual="arquipelago"] .ilha-topo svg { display: block; width: 100%; height: auto; }
+:root[data-visual="arquipelago"] .ilha-lua { display: none; }
+
+/* Missão do dia com faixa vermelha no topo e botão laranja */
+:root[data-visual="arquipelago"] .lousa__missao {
+  position: relative;
+  margin-top: 1.05rem;
+  padding-top: 1.55rem;
+}
+:root[data-visual="arquipelago"] .lousa__missao p { color: var(--cor-texto-suave); opacity: 1; }
+:root[data-visual="arquipelago"] .lousa__missao .rotulo {
+  position: absolute;
+  top: -14px;
+  left: 16px;
+  background: var(--arq-bandeira);
+  color: #ffffff;
+  padding: 0.2rem 0.75rem;
+  border-radius: 999px;
+  border: 2.5px solid var(--arq-contorno);
+  font-family: var(--fonte-titulo);
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+:root[data-visual="arquipelago"] .lousa__missao:has(.botao--claro) {
+  border-style: dashed;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  box-shadow: none;
+}
+:root[data-visual="arquipelago"] .lousa__missao:has(.botao--claro) h2,
+:root[data-visual="arquipelago"] .lousa__missao:has(.botao--claro) p { color: #ffffff; }
+
+:root[data-visual="arquipelago"] .botao:not(.botao--fantasma) {
+  border: 3px solid var(--arq-contorno);
+  border-radius: 16px;
+  box-shadow: 0 4px 0 var(--arq-contorno);
+  font-family: var(--fonte-titulo);
+  font-weight: var(--peso-titulo);
+}
+:root[data-visual="arquipelago"] .lousa__missao .botao:not(.botao--claro) {
+  background: linear-gradient(180deg, var(--arq-botao-1), var(--arq-botao-2));
+  color: #ffffff;
+  text-shadow: 0 1.5px 0 rgba(0, 0, 0, 0.35);
+}
+:root[data-visual="arquipelago"] .botao:not(.botao--fantasma):active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 var(--arq-contorno);
+}
+
+/* Cartões especiais, Questão, Lição, Mapa, Loja, Álbum e Modal */
+:root[data-visual="arquipelago"] .card--alerta { background: #fee2e2; }
+:root[data-visual="arquipelago"] .card--destaque { background: #e0f2fe; }
+:root[data-visual="arquipelago"] .atalho__icone,
+:root[data-visual="arquipelago"] .medalhas__item {
+  border: 2.5px solid var(--arq-contorno);
+  border-radius: 14px;
+  background: var(--cor-superficie-2);
+}
+
+:root[data-visual="arquipelago"] .pontos span {
+  height: 12px;
+  border: 2px solid var(--arq-contorno);
+  background: rgba(255, 255, 255, 0.35);
+}
+:root[data-visual="arquipelago"] .pontos .atual { background: #fb923c; }
+:root[data-visual="arquipelago"] .alternativa { box-shadow: 0 4px 0 var(--arq-contorno); }
+:root[data-visual="arquipelago"] .alternativa:not(:disabled):active { transform: translateY(4px); box-shadow: none; }
+:root[data-visual="arquipelago"] .alternativa__letra {
+  background: var(--cor-letra);
+  color: var(--cor-sobre-letra);
+  border: 2px solid var(--arq-contorno);
+  border-radius: 10px;
+}
+:root[data-visual="arquipelago"] .alternativa--correta,
+:root[data-visual="arquipelago"] .feedback--acerto { background: var(--cor-sucesso-suave); border-color: var(--cor-certo-vivo); }
+:root[data-visual="arquipelago"] .alternativa--errada,
+:root[data-visual="arquipelago"] .feedback--erro { background: var(--cor-erro-suave); border-color: var(--cor-errado-vivo); }
+:root[data-visual="arquipelago"] .tecla,
+:root[data-visual="arquipelago"] .visor { border: 3px solid var(--arq-contorno); border-radius: 16px; }
+:root[data-visual="arquipelago"] .tecla { box-shadow: 0 3px 0 var(--arq-contorno); }
+:root[data-visual="arquipelago"] .tecla:active:not(:disabled) { transform: translateY(3px); box-shadow: none; }
+
+:root[data-visual="arquipelago"] .navegacao-licao {
+  background: var(--arq-mar-2);
+  border-top: 3px solid var(--arq-contorno);
+}
+:root[data-visual="arquipelago"] .trilha__num { border: 2.5px solid var(--arq-contorno); }
+:root[data-visual="arquipelago"] .trilha__item--fechada,
+:root[data-visual="arquipelago"] .figurinha--falta,
+:root[data-visual="arquipelago"] .trofeu-card--falta,
+:root[data-visual="arquipelago"] .badge:not(.badge--conquistada) {
+  border-style: dashed;
+  box-shadow: none;
+  opacity: 0.72;
+}
+:root[data-visual="arquipelago"] .campo :is(input, select, textarea) {
+  border: 2.5px solid var(--arq-contorno);
+  border-radius: 14px;
+}
+:root[data-visual="arquipelago"] .modal { border-radius: 22px 22px 0 0; border-bottom: 0; }
+
+:root[data-visual="arquipelago"] .barra-inferior {
+  background: var(--barra-fundo);
+  border-top: 3px solid var(--arq-contorno);
+}
+:root[data-visual="arquipelago"] .barra-inferior a { color: var(--barra-texto); border-radius: 14px; }
+:root[data-visual="arquipelago"] .barra-inferior a[aria-current="page"] {
+  color: var(--barra-ativa);
+  background: rgba(251, 146, 60, 0.16);
+  font-weight: 700;
+}
+
+/* Animação suave da bandeira e ondas (para se animacoes="off") */
+@keyframes arq-balanco { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+@keyframes arq-ondas { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-18px); } }
+:root[data-visual="arquipelago"]:not([data-animacoes="off"]) .ilha-bandeira {
+  transform-box: fill-box;
+  transform-origin: left bottom;
+  animation: arq-balanco 3.6s ease-in-out infinite;
+}
+:root[data-visual="arquipelago"]:not([data-animacoes="off"]) .ilha-ondas {
+  animation: arq-ondas 4.8s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root[data-visual="arquipelago"] .ilha-bandeira,
+  :root[data-visual="arquipelago"] .ilha-ondas { animation: none; }
+}

@@ -18,6 +18,7 @@ import * as sobre from './ui/sobre.js';
 import * as vespera from './ui/vespera.js';
 import * as tabelas from './ui/tabelas.js';
 import * as tour from './ui/tour.js';
+import * as escolherVisual from './ui/escolher-visual.js';
 import * as album from './ui/album.js';
 import * as labs from './ui/labs.js';
 import * as cartas from './ui/cartas.js';
@@ -50,7 +51,8 @@ const ROTAS = {
   flashcards: { modulo: flashcards, titulo: 'Flashcards', barra: true, aba: 'perfil' },
   extras: { modulo: extras, titulo: 'Materiais extras', barra: true, aba: 'perfil' },
   sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
-  configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' }
+  configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' },
+  visual: { modulo: escolherVisual, titulo: 'Visual do app', barra: true, aba: 'perfil' }
 };
 
 let renderizando = 0;

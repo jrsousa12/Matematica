@@ -5,7 +5,8 @@ import { iniciarMissao, iniciarDesafio, iniciarDiagnostica, iniciarChefao } from
 import { svgChefao } from './chefao-svg.js';
 import { esc, toast, formatarNumero, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.js';
 import { ICONES } from './icones.js';
-import { nomeDoNivel } from './visual.js';
+import { nomeDoNivel, visualAtual, palavra } from './visual.js';
+import { ilhaTopoSvg, rabiscoCadernoSvg } from './visuais-ilustra.js';
 import { cardMini, cardCodigo, ligarSimulados } from './home-simulado.js';
 import { cartaoInstalarHome, ligarAparelho } from './aparelho.js';
 import { cardCuriosidade } from './curiosidade.js';
@@ -50,7 +51,8 @@ function missao(r) {
   const feita = r.sessoesHoje > 0;
   const revisao = r.revisaoPendente ? ` ${Math.min(3, r.revisaoPendente)} delas são revisão.` : '';
   const bim = r.habilidade ? ` data-bimestre="${r.habilidade.bimestre}"` : '';
-  return `<section class="lousa__missao"${bim}>
+  const rabisco = visualAtual() === 'caderno' ? rabiscoCadernoSvg() : '';
+  return `<section class="lousa__missao"${bim}>${rabisco}
     <span class="rotulo">${icone} ${feita ? 'Missão de hoje feita' : 'Missão do dia'}</span>
     <h2>${r.habilidade ? esc(r.habilidade.titulo) : 'Prática do dia'}</h2>
     <p>${feita ? 'Quer praticar mais? Uma nova prática também vale XP.' : `8 questões, cerca de 10 minutos.${revisao}`}</p>
@@ -125,7 +127,8 @@ function cardHabilidade(r) {
     ? '<p class="pequeno">Vamos reforçar: as questões ficam mais fáceis. Que tal rever a lição?</p>' : '';
   const barra = d.percentual === null ? '' : `<div class="barra-progresso barra-progresso--dominio" aria-hidden="true">
     <span style="width:${d.percentual}%"></span></div>`;
-  return atalho('livro', `<span class="rotulo">Sua habilidade agora ${htmlMedalha(d.medalha)}</span>
+  const rotHab = visualAtual() === 'arquipelago' ? 'Sua parada agora' : 'Sua habilidade agora';
+  return atalho('livro', `<span class="rotulo">${rotHab} ${htmlMedalha(d.medalha)}</span>
     <p><strong>${esc(r.habilidade.titulo)}</strong></p>
     <p class="pequeno suave">${NOME_SITUACAO[d.situacao]} · ${pct}</p>${barra}${reforco}
     <a class="botao botao--fantasma botao--compacto" href="#/habilidade/${r.habilidade.codigo}">Lição, ficha e treino</a>`);
@@ -135,7 +138,7 @@ function cardMedalhas(r) {
   if (r.semLiberacao) return '';
   const m = r.medalhas;
   return `<section class="card pilha-sm" aria-label="Suas medalhas">
-    <div class="linha linha--entre"><span class="rotulo">Suas medalhas</span><a class="pequeno link" href="#/mapa">Ver o mapa do ano</a></div>
+    <div class="linha linha--entre"><span class="rotulo">${visualAtual() === 'arquipelago' ? 'Seu tesouro' : 'Suas medalhas'}</span><a class="pequeno link" href="#/mapa">Ver o ${palavra('mapa').toLowerCase()}</a></div>
     <div class="medalhas">
       ${['bronze', 'prata', 'ouro'].map((t) => `<span class="medalhas__item ${m[t] ? '' : 'medalhas__item--vazio'}">
         <span class="medalha medalha--${t}" aria-hidden="true">${ICONES.medalha}</span><strong>${m[t]}</strong><small>${t}</small></span>`).join('')}
@@ -168,6 +171,7 @@ function lousa(r) {
       <span class="selo selo--estrela">${ICONES.estrela}${formatarNumero(p.xp_total)} <small>XP</small></span>
       <span class="selo selo--moeda">${ICONES.moeda}${formatarNumero(p.moedas)} <small>moedas</small></span>
     </div>
+    ${visualAtual() === 'arquipelago' ? ilhaTopoSvg(r.habilidade?.bimestre || 1, NOME_BIMESTRE[r.habilidade?.bimestre || 1]) : ''}
     <div class="lousa__nivel">
       <div class="linha linha--entre"><strong>Nível ${r.nivel.nivel} · ${nomeDoNivel(r.nivel.nivel)}</strong>
         <span>${r.nivel.faltam ? `faltam ${r.nivel.faltam} XP` : 'nível máximo'}</span></div>

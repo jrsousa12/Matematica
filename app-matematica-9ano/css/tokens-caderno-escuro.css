@@ -1,0 +1,30 @@
+/* Visual B: "Caderno de campo" — modo escuro (folha azul-noite com linhas de giz, nunca preto puro). */
+:root[data-visual="caderno"] {
+  --cad-papel: #151c2c;
+  --cad-grade: rgba(148, 163, 184, 0.14);
+  --cad-tinta: #e2e8f0;
+  --cad-caneta: #60a5fa;
+  --cad-marca: #854d0e;
+  --cad-rosa: #3b1d36;
+  --cad-postit: #3a3214;
+  --cad-margem: #f87171;
+  --cad-sombra: 5px 5px 0 #090d16;
+
+  --cor-fundo: var(--cad-papel);
+  --cor-superficie: #1d273b;
+  --cor-superficie-2: #24314a;
+  --cor-borda: #94a3b8;
+  --cor-texto: #f1f5f9;
+  --cor-texto-suave: #cbd5e1;
+  --cor-contorno: #090d16;
+
+  --cor-primaria: #60a5fa;
+  --cor-primaria-forte: #3b82f6;
+  --cor-primaria-suave: #1e3a5f;
+  --cor-letra: #facc15;
+  --cor-sobre-letra: #151c2c;
+
+  --barra-fundo: #111827;
+  --barra-texto: #94a3b8;
+  --barra-ativa: #facc15;
+}

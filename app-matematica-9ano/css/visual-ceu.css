@@ -1,4 +1,4 @@
-/* Visual "Constelação" (V6.2, fundação). Só vale com <html data-visual="ceu">; cores em tokens-ceu.css.
+/* Visual "Constelação" (V6.2+, refinado em todas as telas). Só vale com <html data-visual="ceu">; cores em tokens-ceu.css.
    O céu fica em volta (telas com a barra de baixo); a folha é o estudo (telas sem barra e todos os cartões). */
 
 :root[data-visual="ceu"] body {
@@ -16,6 +16,11 @@
     radial-gradient(1.5px 1.5px at 88% 61%, var(--ceu-estrela), transparent 60%),
     radial-gradient(1px 1px at 8% 79%, var(--ceu-estrela), transparent 60%),
     radial-gradient(1px 1px at 52% 88%, var(--ceu-estrela), transparent 60%),
+    radial-gradient(2px 2px at 42% 14%, var(--ceu-destaque), transparent 65%),
+    radial-gradient(1.5px 1.5px at 91% 24%, var(--ceu-estrela), transparent 60%),
+    radial-gradient(1.5px 1.5px at 22% 86%, var(--ceu-destaque), transparent 65%),
+    radial-gradient(ellipse at 85% 12%, rgba(94, 240, 255, 0.11), transparent 45%),
+    radial-gradient(ellipse at 12% 72%, rgba(139, 92, 255, 0.14), transparent 48%),
     linear-gradient(180deg, var(--ceu-1) 0%, var(--ceu-2) 55%, var(--ceu-3) 100%);
   background-size: 100% 100%;
   background-attachment: fixed;
@@ -30,7 +35,7 @@
 }
 
 /* ... e cada cartão é um pedaço de folha, com a tinta de volta */
-:root[data-visual="ceu"] :is(.card, .indicador, .trilha__item, .badge, .modal, .aviso-toast, .alternativa, .feedback, .campo input) {
+:root[data-visual="ceu"] :is(.card, .indicador, .trilha__item, .badge, .modal, .aviso-toast, .alternativa, .feedback, .figurinha, .trofeu-card, .campo :is(input, select, textarea)) {
   --cor-texto: var(--folha-texto);
   --cor-texto-suave: var(--folha-texto-suave);
   --cor-primaria: var(--folha-primaria);
@@ -38,7 +43,6 @@
 }
 
 /* ---------- Folha: questão, lição, ficha, resultado, cadastro ---------- */
-/* (o resultado da missão também volta ao céu: .tela-ceu) */
 :root[data-visual="ceu"] body.sem-barra:not(:has(.tela-ceu)) {
   background-color: var(--cor-fundo);
 }
@@ -50,20 +54,55 @@
   border-bottom: 0;
   --cor-texto-suave: var(--ceu-texto-suave);
 }
-
 :root[data-visual="ceu"] .app-topo__titulo { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
 
 :root[data-visual="ceu"] .barra-inferior {
   background: var(--barra-fundo);
-  border-top: 0;
+  border-top: 2px solid var(--ceu-vidro-borda);
+}
+:root[data-visual="ceu"] .barra-inferior a { color: var(--barra-texto); border-radius: 12px; }
+:root[data-visual="ceu"] .barra-inferior a[aria-current="page"] {
+  color: var(--barra-ativa);
+  background: rgba(255, 210, 63, 0.14);
+}
+:root[data-visual="ceu"] .barra-inferior a svg { width: 28px; height: 28px; }
+:root[data-visual="ceu"] .barra-inferior a:not([aria-current="page"]) svg { opacity: 0.78; }
+
+/* ---------- Lousa do Início ---------- */
+:root[data-visual="ceu"] .lousa__avatar {
+  border: var(--borda-peca) solid var(--cor-contorno);
+  box-shadow: 0 3px 0 var(--cor-contorno);
+}
+:root[data-visual="ceu"] .selos .selo {
+  background: var(--ceu-vidro);
+  border: 2px solid var(--ceu-vidro-borda);
+}
+:root[data-visual="ceu"] .lousa__nivel .linha--entre { align-items: center; }
+:root[data-visual="ceu"] .lousa__nivel .linha--entre strong {
+  background: rgba(94, 240, 255, 0.14);
+  border: 1.5px solid var(--ceu-vidro-borda);
+  border-radius: 999px;
+  padding: 2px 10px;
+  color: var(--ceu-destaque);
+  font-family: var(--fonte-titulo);
+  font-weight: var(--peso-titulo);
+  letter-spacing: 0.02em;
+}
+:root[data-visual="ceu"] .lousa .barra-progresso {
+  height: 12px;
+  border: 2px solid var(--cor-contorno);
+}
+:root[data-visual="ceu"] .lousa__missao {
+  border: 2px solid var(--ceu-vidro-borda);
+  box-shadow: 0 6px 0 rgba(5, 8, 30, 0.45);
+}
+:root[data-visual="ceu"] .lousa__missao:has(.botao--claro) {
+  border-style: dashed;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: none;
 }
 
-:root[data-visual="ceu"] .barra-inferior a { color: var(--barra-texto); }
-:root[data-visual="ceu"] .barra-inferior a[aria-current="page"] { color: var(--barra-ativa); }
-:root[data-visual="ceu"] .barra-inferior a svg { width: 28px; height: 28px; }
-:root[data-visual="ceu"] .barra-inferior a:not([aria-current="page"]) svg { opacity: 0.75; }
-
-/* ---------- Peças com "degrau" ---------- */
+/* ---------- Peças com "degrau" em todas as telas ---------- */
 :root[data-visual="ceu"] :focus-visible { outline-color: var(--cor-foco); outline-width: 4px; }
 
 :root[data-visual="ceu"] .botao {
@@ -74,52 +113,85 @@
   letter-spacing: 0.02em;
   box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.14), inset 0 3px 0 rgba(255, 255, 255, 0.45), var(--botao-sombra);
 }
-
 :root[data-visual="ceu"] .botao:active:not(:disabled) {
   transform: translateY(4px);
   box-shadow: 0 1px 0 var(--cor-contorno);
 }
-
 :root[data-visual="ceu"] .botao--secundario,
 :root[data-visual="ceu"] .botao--claro {
   background: var(--botao-2-fundo);
   color: var(--botao-2-texto);
 }
-
 :root[data-visual="ceu"] .botao--fantasma {
   border-color: transparent;
   box-shadow: none;
   color: var(--cor-primaria);
 }
 
-:root[data-visual="ceu"] .card,
-:root[data-visual="ceu"] .lousa {
+:root[data-visual="ceu"] :is(.card, .lousa, .indicador, .trilha__item, .badge, .modal, .feedback, .figurinha, .trofeu-card) {
   border: var(--borda-peca) solid var(--cor-contorno);
   box-shadow: var(--sombra);
 }
-
-:root[data-visual="ceu"] .trilha__item { border: var(--borda-peca) solid var(--cor-contorno); }
-
-/* Alternativas: letra num quadrado ciano com letra escura (branco no ciano não tem contraste) */
-:root[data-visual="ceu"] .alternativa {
-  border-width: var(--borda-peca);
-  border-radius: var(--raio-peca);
+:root[data-visual="ceu"] .card--destaque { border-color: var(--cor-primaria); }
+:root[data-visual="ceu"] .card--alerta { background: var(--cor-alerta-suave); }
+:root[data-visual="ceu"] .atalho__icone,
+:root[data-visual="ceu"] .medalhas__item,
+:root[data-visual="ceu"] .trilha__num {
+  border: 2px solid var(--cor-contorno);
+  border-radius: var(--raio-sm);
+}
+:root[data-visual="ceu"] .trilha__item--fechada,
+:root[data-visual="ceu"] .figurinha--falta,
+:root[data-visual="ceu"] .trofeu-card--falta,
+:root[data-visual="ceu"] .badge:not(.badge--conquistada) {
+  border-style: dashed;
+  box-shadow: none;
+  opacity: 0.72;
 }
 
-:root[data-visual="ceu"] .alternativa:not(:disabled):hover { border-color: var(--cor-contorno); }
-
+/* Alternativas, teclado, lição e formulários */
+:root[data-visual="ceu"] .alternativa {
+  border: var(--borda-peca) solid var(--cor-contorno);
+  border-radius: var(--raio-peca);
+  box-shadow: 0 4px 0 var(--cor-contorno);
+}
+:root[data-visual="ceu"] .alternativa:not(:disabled):hover { border-color: var(--cor-primaria); }
+:root[data-visual="ceu"] .alternativa:not(:disabled):active { transform: translateY(4px); box-shadow: none; }
 :root[data-visual="ceu"] .alternativa__letra {
   background: var(--cor-letra);
   color: var(--cor-sobre-letra);
   border: 2px solid var(--cor-contorno);
   border-radius: 10px;
 }
-
+:root[data-visual="ceu"] .alternativa--correta {
+  border-color: var(--cor-certo-vivo);
+  box-shadow: 0 4px 0 var(--cor-certo-vivo);
+}
 :root[data-visual="ceu"] .alternativa--correta .alternativa__letra { background: var(--cor-certo-vivo); }
+:root[data-visual="ceu"] .alternativa--errada {
+  border-color: var(--cor-errado-vivo);
+  box-shadow: 0 4px 0 var(--cor-errado-vivo);
+}
 :root[data-visual="ceu"] .alternativa--errada .alternativa__letra { background: var(--cor-errado-vivo); }
+:root[data-visual="ceu"] .feedback--acerto { border-color: var(--cor-certo-vivo); }
+:root[data-visual="ceu"] .feedback--erro { border-color: var(--cor-errado-vivo); }
 
 :root[data-visual="ceu"] .tecla,
-:root[data-visual="ceu"] .visor { border-width: var(--borda-peca); }
+:root[data-visual="ceu"] .visor,
+:root[data-visual="ceu"] .campo :is(input, select, textarea) {
+  border: var(--borda-peca) solid var(--cor-contorno);
+  border-radius: var(--raio-sm);
+}
+:root[data-visual="ceu"] .tecla { box-shadow: 0 3px 0 var(--cor-contorno); }
+:root[data-visual="ceu"] .tecla:active:not(:disabled) { transform: translateY(3px); box-shadow: none; }
+:root[data-visual="ceu"] .passos li,
+:root[data-visual="ceu"] .dica-licao,
+:root[data-visual="ceu"] .ficha-exemplo {
+  border: 2px solid var(--cor-borda);
+  border-radius: var(--raio-sm);
+}
+:root[data-visual="ceu"] .navegacao-licao { border-top: var(--borda-peca) solid var(--cor-contorno); }
+:root[data-visual="ceu"] .modal { border-radius: var(--raio) var(--raio) 0 0; border-bottom: 0; }
 
 /* Estrela que voa até o indicador de XP no resultado */
 .indicador--xp { position: relative; }
