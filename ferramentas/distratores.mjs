@@ -5,6 +5,7 @@
 import { criarRng } from './simulador.mjs';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
+const LETRA = ['multipla_escolha', 'lacuna', 'predicao']; // tipos que gravam uma letra
 // Pesos dos 3 distratores (somam 1); o zero é o distrator que ninguém escolhe.
 const PADROES = [[0.6, 0.3, 0.1], [0.45, 0.45, 0.1], [0.7, 0.3, 0], [0.5, 0.35, 0.15], [0.8, 0.2, 0]];
 const CHANCE_DIGITACAO_LIVRE = 0.2; // na numérica, erro fora dos erros previstos
@@ -37,7 +38,7 @@ function embaralhar(lista, rng) {
 export function pesosDosErros(q) {
   const rng = criarRng(hash(q.id));
   const padrao = PADROES[Math.floor(rng() * PADROES.length)];
-  if (q.tipo === 'multipla_escolha') {
+  if (LETRA.includes(q.tipo)) {
     const erradas = embaralhar(LETRAS.filter((l) => l !== q.correta), rng);
     return erradas.map((l, i) => [l, padrao[i]]);
   }
@@ -46,13 +47,39 @@ export function pesosDosErros(q) {
     const soma = previstos.reduce((t, _, i) => t + (padrao[i] ?? 0), 0) || 1;
     return previstos.map((p, i) => [p, (padrao[i] ?? 0) / soma]);
   }
-  return [[q.correta ? 'F' : 'V', 1]]; // verdadeiro ou falso: o erro é o oposto
+  if (q.tipo === 'verdadeiro_falso') return [[q.correta ? 'F' : 'V', 1]]; // o erro é o oposto
+  const erros = embaralhar(errosDosTiposNovos(q), rng);
+  const soma = erros.reduce((t, _, i) => t + (padrao[i] ?? 0), 0) || 1;
+  return erros.map((e, i) => [e, (padrao[i] ?? 0) / soma]);
+}
+
+// Erros possíveis dos tipos novos, já como o app grava a resposta (seção 10 do schema-2.0.md).
+function errosDosTiposNovos(q) {
+  if (q.tipo === 'analise_erro') return q.linhas.map((_, i) => String(i + 1)).filter((v) => v !== String(q.correta));
+  if (q.tipo === 'ordenar') { // troca de dois vizinhos
+    return q.correta.slice(0, -1).map((_, i) => { const l = q.correta.map(String); [l[i], l[i + 1]] = [l[i + 1], l[i]]; return l.join(' | '); });
+  }
+  if (q.tipo === 'ligar_pares') { // troca o lado direito de dois itens
+    return q.correta.slice(0, -1).map((_, i) => { const d = q.correta.map((p) => String(p[1])); [d[i], d[i + 1]] = [d[i + 1], d[i]];
+      return q.correta.map((p, k) => `${p[0]} = ${d[k]}`).join(' | '); });
+  }
+  // cálculo guiado: erra um passo, com o erro previsto dele ou um número qualquer
+  return q.correta.map((_, i) => { const l = q.correta.map(String);
+    l[i] = String(q.erros_previstos?.[i]?.[0]?.resposta ?? (String(l[i]) === '99' ? '98' : '99')); return l.join(' | '); });
+}
+
+// A resposta certa, como o app grava.
+function respostaCertaGravada(q) {
+  if (q.tipo === 'numerica') return q.resposta;
+  if (q.tipo === 'ordenar' || q.tipo === 'calculo_guiado') return q.correta.map(String).join(' | ');
+  if (q.tipo === 'ligar_pares') return q.correta.map((p) => `${p[0]} = ${p[1]}`).join(' | ');
+  return String(q.correta);
 }
 
 // O que o aluno marcou ou digitou, como o app grava em "resposta".
 export function escolherResposta(q, correta, rng) {
   if (q.tipo === 'verdadeiro_falso') return (q.correta === correta) ? 'V' : 'F';
-  if (correta) return q.tipo === 'numerica' ? q.resposta : q.correta;
+  if (correta) return respostaCertaGravada(q);
   const pesos = pesosDosErros(q);
   if (q.tipo === 'numerica' && (!pesos.length || rng() < CHANCE_DIGITACAO_LIVRE)) {
     const chute = 2 + Math.floor(rng() * 18); // um número qualquer, como um chute

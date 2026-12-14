@@ -68,3 +68,20 @@ test('bimestre encerrado vira resumo por questão, sem perder respostas', () => 
 test('habilidades na ordem dos blocos antigos', () => {
   assert.equal(ordemHabilidades(questoes)[0], '9N1.5');
 });
+
+test('tipos novos: o aluno fictício responde e a resposta bate com o acerto', () => {
+  const novos = ['lacuna', 'predicao', 'analise_erro', 'ordenar', 'ligar_pares', 'calculo_guiado'];
+  const doTipo = questoes.filter((q) => novos.includes(q.tipo));
+  assert.ok(doTipo.length > 0, 'sem questões dos tipos novos no conteúdo');
+  const rng = criarRng(3);
+  for (const q of doTipo) {
+    const certa = escolherResposta(q, true, rng);
+    for (let i = 0; i < 20; i++) {
+      const errada = escolherResposta(q, false, rng);
+      assert.notEqual(errada, certa, `${q.id}: a resposta errada não pode ser igual à certa`);
+    }
+  }
+  const s = simular('2026-04-20');
+  assert.equal(validar(s).ok, true);
+  assert.ok(s.respostas.some((r) => novos.includes(r.tipo)), 'nenhuma resposta de tipo novo no arquivo');
+});
