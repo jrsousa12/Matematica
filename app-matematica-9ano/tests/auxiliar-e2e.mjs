@@ -5,6 +5,15 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 export const URL_APP = process.env.APP_URL || 'http://localhost:8080/';
 export { chromium };
 
+// Ordenar: leva cada item ao lugar do alvo com as setas da tela e confere.
+async function responderOrdenar(page, alvo) {
+  for (let i = 0; i < alvo.length; i++) {
+    const pos = await page.$$eval('.ordenar__item', (l) => l.map((x) => x.dataset.val));
+    for (let k = pos.indexOf(alvo[i]); k > i; k--) await page.locator('.ordenar__item').nth(k).locator('[data-dir="-1"]').click();
+  }
+  await page.click('#confirmar-tipo');
+}
+
 export function conferidor() {
   const estado = { falhas: 0 };
   const ok = (cond, msg) => { console.log(`${cond ? 'OK  ' : 'FALHA'} ${msg}`); if (!cond) estado.falhas++; };
@@ -50,6 +59,22 @@ export async function novaPessoa(browser, diaInicial, opcoes = {}) {
       await page.fill('#digitado', certa ? q.resposta : '99999'); await page.click('#conferir');
     } else if (q.tipo === 'verdadeiro_falso') {
       await page.click(`.alternativa[data-valor="${(q.correta === certa) ? 'V' : 'F'}"]`);
+    } else if (q.tipo === 'ordenar') {
+      await responderOrdenar(page, certa ? q.correta.map(String) : [...q.correta].map(String).reverse());
+    } else if (q.tipo === 'ligar_pares') {
+      const pares = q.correta.map((p) => [String(p[0]), String(p[1])]);
+      for (let i = 0; i < pares.length; i++) {
+        const opcoes = await page.$$eval(`#par-${i} option`, (os) => os.map((o) => o.value).filter(Boolean));
+        const errada = opcoes.find((o) => o !== pares[i][1]);
+        await page.selectOption(`#par-${i}`, certa || i > 0 ? pares[i][1] : errada);
+      }
+      await page.click('#confirmar-tipo');
+    } else if (q.tipo === 'calculo_guiado') {
+      for (let i = 0; i < q.correta.length; i++) await page.fill(`#passo-${i}`, certa || i > 0 ? String(q.correta[i]) : '99999');
+      await page.click('#confirmar-tipo');
+    } else if (q.tipo === 'analise_erro') {
+      const outra = q.linhas.map((_, i) => String(i + 1)).find((v) => v !== String(q.correta));
+      await page.click(`.alternativa[data-valor="${certa ? q.correta : outra}"]`);
     } else {
       await page.click(`.alternativa[data-valor="${certa ? q.correta : 'ABCD'.replace(q.correta, '')[0]}"]`);
     }
