@@ -4,6 +4,8 @@
 
 import { constelacao, estadoEstrela, linhaLigada, contagemBimestre } from '../motor/ceu.js';
 import { esc, NOME_BIMESTRE, NOME_SITUACAO, htmlMedalha } from './comum.js';
+import { visualAtual } from './visual.js';
+import { formaDoPonto } from './mapa-visuais.js';
 
 export const ponta = (x, y, r) => Array.from({ length: 10 }, (_, i) => {
   const a = -Math.PI / 2 + (i * Math.PI) / 5;
@@ -12,6 +14,11 @@ export const ponta = (x, y, r) => Array.from({ length: 10 }, (_, i) => {
 }).join(' ');
 
 function estrela(h, p, estado) {
+  const visual = visualAtual();
+  if (visual !== 'ceu') { // Caderno (folha) e Arquipélago (ilha): só muda o desenho, o toque é o mesmo
+    return `<g class="estrela estrela--${estado} mv mv--${visual}" data-estrela="${esc(h.codigo)}">
+      <circle class="estrela__toque" cx="${p.x}" cy="${p.y}" r="5.5"/>${formaDoPonto(visual, p, estado)}</g>`;
+  }
   const halo = estado === 'acesa' || estado === 'ouro' ? `<circle class="estrela__halo" cx="${p.x}" cy="${p.y}" r="4.6"/>` : '';
   const anel = estado === 'ouro' ? `<circle class="estrela__anel" cx="${p.x}" cy="${p.y}" r="4.2"/>` : '';
   const r = estado === 'apagada' ? 1.8 : 2.8;

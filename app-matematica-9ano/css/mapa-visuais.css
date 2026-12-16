@@ -1,0 +1,40 @@
+/* Mapa do ano nos visuais Caderno (folhas) e Arquipélago (ilhas). Desenhos em js/ui/mapa-visuais.js; o toque e o cartão
+   são os mesmos da Constelação (mapa-ceu.css). Só var(). Cada bimestre fica num painel próprio para ter contraste. */
+
+/* ---------- Caderno: cada bimestre é uma página quadriculada ---------- */
+:root[data-visual="caderno"] .constelacao__svg {
+  padding: var(--esp-2); box-sizing: border-box; overflow: hidden;
+  background: var(--cor-superficie); border: 2px solid var(--cor-borda); border-radius: var(--raio-md, 12px);
+}
+:root[data-visual="caderno"] .ceu-linha { stroke: var(--cor-texto-suave); stroke-width: 0.4; stroke-dasharray: 1.2 1; opacity: 0.7; }
+:root[data-visual="caderno"] .ceu-linha--ligada { stroke: var(--cad-acerto); stroke-width: 0.7; stroke-dasharray: none; opacity: 1; }
+.mv-folha { fill: var(--cor-superficie); stroke: var(--cor-borda); stroke-width: 0.5; stroke-linejoin: round; }
+.mv-dobra { fill: none; stroke: var(--cor-borda); stroke-width: 0.4; stroke-linejoin: round; }
+.mv-risco { stroke: var(--cor-texto-suave); stroke-width: 0.4; stroke-linecap: round; }
+.mv-marca-texto { fill: var(--cad-marca); }
+.mv-visto { fill: none; stroke: var(--cad-acerto); stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; }
+.mv-selo { fill: var(--cor-ouro); stroke: var(--cor-borda); stroke-width: 0.4; }
+.mv-selo-risco { fill: none; stroke: var(--cor-borda); stroke-width: 0.45; stroke-linecap: round; }
+.mv--caderno.estrela--apagada .mv-folha { stroke-dasharray: 1 0.8; opacity: 0.55; }
+.mv--caderno.estrela--brilhando .mv-folha { stroke: var(--bim); stroke-width: 0.8; }
+.mv--caderno.estrela--acesa .mv-folha, .mv--caderno.estrela--ouro .mv-folha { stroke: var(--cad-acerto); stroke-width: 0.8; }
+.mv--caderno.estrela--escolhida .mv-folha { fill: var(--cad-postit); }
+
+/* ---------- Arquipélago: cada bimestre é um pedaço de mar ---------- */
+:root[data-visual="arquipelago"] .constelacao__svg {
+  padding: var(--esp-2); box-sizing: border-box; overflow: hidden;
+  background: var(--arq-mar-1); border: 3px solid var(--arq-contorno); border-radius: var(--raio-md, 12px);
+}
+:root[data-visual="arquipelago"] .ceu-linha { stroke: #ffffff; stroke-width: 0.45; stroke-dasharray: 1.4 1.2; opacity: 0.6; }
+:root[data-visual="arquipelago"] .ceu-linha--ligada { stroke: var(--arq-areia); stroke-width: 0.8; stroke-dasharray: none; opacity: 1; }
+.mv-areia { fill: var(--arq-areia); stroke: var(--arq-contorno); stroke-width: 0.5; }
+.mv-grama { fill: var(--arq-grama); stroke: var(--arq-contorno); stroke-width: 0.5; stroke-linejoin: round; }
+.mv-neblina { fill: #ffffff; fill-opacity: 0.3; stroke: #ffffff; stroke-width: 0.4; stroke-dasharray: 1 0.8; }
+.mv-palmeira { fill: none; stroke: var(--arq-contorno); stroke-width: 0.5; stroke-linecap: round; }
+.mv-mastro { stroke: var(--arq-contorno); stroke-width: 0.5; stroke-linecap: round; }
+.mv-bandeira { fill: var(--arq-bandeira); stroke: var(--arq-contorno); stroke-width: 0.35; stroke-linejoin: round; }
+.mv-bau { fill: var(--cor-ouro); stroke: var(--arq-contorno); stroke-width: 0.4; }
+.mv--arquipelago.estrela--brilhando .mv-grama { animation: mv-balanca 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom center; }
+.mv--arquipelago.estrela--escolhida .mv-areia { stroke: #ffffff; stroke-width: 0.9; }
+@keyframes mv-balanca { 50% { transform: scaleY(1.08); } }
+:root[data-visual="arquipelago"] .constelacao__cab .pequeno { color: var(--cor-texto); }

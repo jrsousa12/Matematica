@@ -30,6 +30,8 @@ for (const esquema of ['light', 'dark']) {
     }
     await P.abrir('#/mapa');
     ok((await page.textContent('h1')).includes(ESPERADO[v]), `${esquema}, ${v}: o mapa se chama "${ESPERADO[v]}"`);
+    const pontos = await page.evaluate(() => ({ mv: document.querySelectorAll('.constelacao .mv').length, estrelas: document.querySelectorAll('.constelacao .estrela__corpo').length }));
+    ok(v === 'ceu' ? pontos.estrelas > 0 && pontos.mv === 0 : pontos.mv > 0 && pontos.estrelas === 0, `${esquema}, ${v}: o mapa desenha ${v === 'ceu' ? 'estrelas' : v === 'caderno' ? 'folhas' : 'ilhas'}, não estrelas`);
     await P.abrir('#/home');
     ok((await page.textContent('.lousa')).includes(NIVEL[v]), `${esquema}, ${v}: nível com o nome "${NIVEL[v]}"`);
   }
