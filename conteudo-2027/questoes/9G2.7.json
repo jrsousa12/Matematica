@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9G2.7_q001",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o comprimento aproximado de uma circunferência de raio <strong>5 cm</strong>? (Use π = 3,14.)",
+    "alternativas": [
+      "15,7 cm",
+      "157 cm",
+      "78,5 cm",
+      "31,4 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! C = 2 · π · r = 2 × 3,14 × 5 = 31,4 cm.",
+    "explicacao_erro": "A resposta certa é 31,4 cm (2 × 3,14 × 5 = 31,4 cm).",
+    "explicacao_alternativas": {
+      "A": "15,7 cm é π · r, faltando multiplicar por 2.",
+      "B": "157 cm multiplica por 50 em vez de 10.",
+      "C": "78,5 cm é a área do círculo (π · 5²), não o comprimento."
+    }
+  },
+  {
+    "id": "9G2.7_q002",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a área de um círculo cujo raio mede <strong>4 cm</strong>, em função de π?",
+    "alternativas": [
+      "4π cm²",
+      "8π cm²",
+      "32π cm²",
+      "16π cm²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A = π · r² = π · 4² = 16π cm².",
+    "explicacao_erro": "A resposta certa é 16π cm² (π · 4² = 16π).",
+    "explicacao_alternativas": {
+      "A": "4π cm² não eleva o raio ao quadrado.",
+      "B": "8π cm² é o comprimento (2·π·4), não a área.",
+      "C": "32π cm² dobra o resultado de 16π."
+    }
+  },
+  {
+    "id": "9G2.7_q003",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um canteiro circular tem <strong>6 m de diâmetro</strong>. Qual é a área desse canteiro? (Use π = 3,14.)",
+    "alternativas": [
+      "28,26 m²",
+      "18,84 m²",
+      "37,68 m²",
+      "113,04 m²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O raio é metade do diâmetro: r = 6 ÷ 2 = 3 m. Logo A = 3,14 × 3² = 3,14 × 9 = 28,26 m².",
+    "explicacao_erro": "A resposta certa é 28,26 m² (r = 3 m => A = 3,14 × 9 = 28,26 m²).",
+    "explicacao_alternativas": {
+      "B": "18,84 m² é o comprimento da circunferência (3,14 × 6), não a área.",
+      "C": "37,68 m² seria 12 × 3,14.",
+      "D": "113,04 m² usa o diâmetro 6 diretamente no lugar do raio (3,14 × 6²)."
+    }
+  },
+  {
+    "id": "9G2.7_q004",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ciclista deu <strong>10 voltas completas</strong> em uma pista circular cujo comprimento é 120 m. Que distância total ele percorreu?",
+    "alternativas": [
+      "120 m",
+      "600 m",
+      "2 400 m",
+      "1 200 m"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 10 voltas × 120 m por volta = 1 200 m.",
+    "explicacao_erro": "A resposta certa é 1 200 m (10 × 120 m).",
+    "explicacao_alternativas": {
+      "A": "120 m corresponde a apenas 1 volta.",
+      "B": "600 m corresponde a 5 voltas.",
+      "C": "2 400 m corresponderia a 20 voltas."
+    }
+  },
+  {
+    "id": "9G2.7_q005",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma circunferência tem comprimento igual a <strong>20π cm</strong>. Quanto mede o seu <strong>diâmetro</strong>?",
+    "alternativas": [
+      "20 cm",
+      "10 cm",
+      "40 cm",
+      "10π cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Como C = π · d, temos π · d = 20π => d = 20 cm.",
+    "explicacao_erro": "A resposta certa é 20 cm (C = π · d = 20π => d = 20 cm).",
+    "explicacao_alternativas": {
+      "B": "10 cm é a medida do raio, não do diâmetro.",
+      "C": "40 cm é o dobro do diâmetro.",
+      "D": "10π cm mantém π indevidamente no diâmetro."
+    }
+  },
+  {
+    "id": "9G2.7_q006",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A roda de um carrinho tem <strong>30 cm de raio</strong>. Aproximadamente quantos metros o carrinho avança quando a roda dá <strong>5 voltas completas</strong>? (Use π = 3,14.)",
+    "alternativas": [
+      "1,88 m",
+      "4,71 m",
+      "9,42 m",
+      "18,84 m"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 1 volta = 2 × 3,14 × 0,30 m = 1,884 m. Em 5 voltas: 5 × 1,884 = 9,42 m.",
+    "explicacao_erro": "A resposta certa é 9,42 m (5 × 2 × 3,14 × 0,30 = 9,42 m).",
+    "explicacao_alternativas": {
+      "A": "1,88 m é a distância de apenas 1 volta.",
+      "B": "4,71 m usa o raio em vez do diâmetro (esquece de multiplicar por 2).",
+      "D": "18,84 m corresponderia a 10 voltas."
+    }
+  },
+  {
+    "id": "9G2.7_q007",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um círculo tem área igual a <strong>49π cm²</strong>. Qual é o comprimento da circunferência que o delimita?",
+    "alternativas": [
+      "7π cm",
+      "49π cm",
+      "24,5π cm",
+      "14π cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como π·r² = 49π, temos r² = 49 => r = 7 cm. Logo C = 2·π·7 = 14π cm.",
+    "explicacao_erro": "A resposta certa é 14π cm (r = 7 cm => C = 2·π·7 = 14π cm).",
+    "explicacao_alternativas": {
+      "A": "7π cm esquece de multiplicar por 2 na fórmula 2·π·r.",
+      "B": "49π cm confunde área com comprimento.",
+      "C": "24,5π cm divide 49 por 2 em vez de extrair a raiz quadrada."
+    }
+  },
+  {
+    "id": "9G2.7_q008",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um setor circular tem ângulo central de <strong>90°</strong> e raio de <strong>8 cm</strong>. Qual é a área desse setor em função de π?",
+    "alternativas": [
+      "4π cm²",
+      "8π cm²",
+      "16π cm²",
+      "64π cm²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 90° é 1/4 de 360°. A área total é π·8² = 64π cm², então 1/4 disso é 64π ÷ 4 = 16π cm².",
+    "explicacao_erro": "A resposta certa é 16π cm² ((90/360) × π × 8² = 16π cm²).",
+    "explicacao_alternativas": {
+      "A": "4π cm² é o comprimento do arco de 90° (1/4 de 16π), não a área.",
+      "B": "8π cm² divide por 8 em vez de 4.",
+      "D": "64π cm² é a área do círculo inteiro."
+    }
+  },
+  {
+    "id": "9G2.7_q009",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma janela tem o formato de um <strong>semicírculo</strong> com 2 m de diâmetro. Qual é a área do vidro dessa janela? (Use π = 3,14.)",
+    "alternativas": [
+      "1,57 m²",
+      "3,14 m²",
+      "6,28 m²",
+      "12,56 m²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O raio é r = 1 m. A área do círculo completo seria 3,14 × 1² = 3,14 m², logo o semicírculo tem metade: 3,14 ÷ 2 = 1,57 m².",
+    "explicacao_erro": "A resposta certa é 1,57 m² (metade de 3,14 × 1²).",
+    "explicacao_alternativas": {
+      "B": "3,14 m² é a área do círculo inteiro, sem dividir por 2.",
+      "C": "6,28 m² usa r = 2 m na metade do círculo.",
+      "D": "12,56 m² usa o diâmetro 2 m como raio no círculo inteiro."
+    }
+  },
+  {
+    "id": "9G2.7_q010",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pista circular tem raio interno de 3 m e raio externo de 5 m (formando uma coroa circular). Qual é a área da pista em função de π?",
+    "alternativas": [
+      "4π m²",
+      "8π m²",
+      "16π m²",
+      "34π m²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A área da coroa circular é π(R² − r²) = π(5² − 3²) = π(25 − 9) = 16π m².",
+    "explicacao_erro": "A resposta certa é 16π m² (π(25 − 9) = 16π m²).",
+    "explicacao_alternativas": {
+      "A": "4π m² faz π(5 − 3)² = 4π, o que está errado (a diferença dos quadrados não é o quadrado da diferença).",
+      "B": "8π m² calcula π(5 + 3) sem elevar ao quadrado.",
+      "D": "34π m² soma 25 + 9 em vez de subtrair."
+    }
+  },
+  {
+    "id": "9G2.7_q011",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "De uma chapa quadrada de lado 10 cm, recortou-se o maior círculo possível. Qual é a área da chapa que <strong>sobrou</strong> após o recorte? (Use π = 3,14.)",
+    "alternativas": [
+      "21,5 cm²",
+      "31,4 cm²",
+      "68,6 cm²",
+      "78,5 cm²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Área do quadrado = 10² = 100 cm². O maior círculo tem diâmetro 10 cm (r = 5 cm), com área 3,14 × 5² = 78,5 cm². Sobra = 100 − 78,5 = 21,5 cm².",
+    "explicacao_erro": "A resposta certa é 21,5 cm² (100 − 78,5 = 21,5 cm²).",
+    "explicacao_alternativas": {
+      "B": "31,4 cm² é o comprimento da circunferência recortada.",
+      "C": "68,6 cm² subtrai 31,4 de 100.",
+      "D": "78,5 cm² é a área do círculo recortado, não a sobra."
+    }
+  },
+  {
+    "id": "9G2.7_q012",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o comprimento de um arco de circunferência correspondente a um ângulo central de <strong>60°</strong> em uma circunferência de raio <strong>12 cm</strong>? (Em função de π.)",
+    "alternativas": [
+      "2π cm",
+      "4π cm",
+      "6π cm",
+      "24π cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 60° é 1/6 de 360°. O comprimento total é 2·π·12 = 24π cm. Logo o arco mede 24π ÷ 6 = 4π cm.",
+    "explicacao_erro": "A resposta certa é 4π cm ((60/360) × 2·π·12 = 4π cm).",
+    "explicacao_alternativas": {
+      "A": "2π cm seria se o raio fosse 6 cm.",
+      "C": "6π cm corresponde a um arco de 90° (1/4 de 24π).",
+      "D": "24π cm é a circunferência inteira."
+    }
+  },
+  {
+    "id": "9G2.7_q013",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um jardineiro precisa cercar uma região em formato de <strong>semicírculo</strong> (incluindo o lado reto do diâmetro) com raio de 10 m. Quantos metros de tela serão usados no contorno total? (Use π = 3,14.)",
+    "alternativas": [
+      "31,4 m",
+      "41,4 m",
+      "51,4 m",
+      "62,8 m"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O arco semicircular mede π·r = 3,14 × 10 = 31,4 m. Somando o diâmetro (2 × 10 = 20 m): 31,4 + 20 = 51,4 m.",
+    "explicacao_erro": "A resposta certa é 51,4 m (arco 31,4 m + diâmetro 20 m = 51,4 m).",
+    "explicacao_alternativas": {
+      "A": "31,4 m esquece de fechar o contorno com o diâmetro de 20 m.",
+      "B": "41,4 m soma apenas o raio (10 m) em vez do diâmetro (20 m).",
+      "D": "62,8 m é o comprimento do círculo completo."
+    }
+  },
+  {
+    "id": "9G2.7_q014",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma bicicleta percorre 314 m em linha reta. Se cada roda tem <strong>50 cm de diâmetro</strong>, quantas voltas completas aproximadamente cada roda deu nesse trajeto? (Use π = 3,14.)",
+    "alternativas": [
+      "100 voltas",
+      "200 voltas",
+      "314 voltas",
+      "400 voltas"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Diâmetro d = 50 cm = 0,5 m. Uma volta mede C = π·d = 3,14 × 0,5 = 1,57 m. Número de voltas = 314 ÷ 1,57 = 200 voltas.",
+    "explicacao_erro": "A resposta certa é 200 voltas (C = 1,57 m; 314 ÷ 1,57 = 200).",
+    "explicacao_alternativas": {
+      "A": "100 voltas usa o diâmetro 0,5 m como se fosse o raio (C = 3,14 m).",
+      "C": "314 voltas seria se cada volta medisse 1 m.",
+      "D": "400 voltas ocorreria se o raio fosse 0,125 m."
+    }
+  },
+  {
+    "id": "9G2.7_q015",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um círculo está <strong>inscrito</strong> em um quadrado de área 36 cm². Qual é a área desse círculo em função de π?",
+    "alternativas": [
+      "6π cm²",
+      "9π cm²",
+      "18π cm²",
+      "36π cm²"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! O lado do quadrado é √36 = 6 cm, que é igual ao diâmetro do círculo inscrito. Logo r = 3 cm e a área do círculo é π·3² = 9π cm².",
+    "explicacao_erro": "A resposta certa é 9π cm² (lado = 6 cm => r = 3 cm => A = 9π cm²).",
+    "explicacao_alternativas": {
+      "A": "6π cm² é o comprimento da circunferência (2·π·3), não a área.",
+      "C": "18π cm² corresponde à área do círculo circunscrito ao quadrado (r = 3√2).",
+      "D": "36π cm² usa o lado 6 cm como se fosse o raio."
+    }
+  }
+]

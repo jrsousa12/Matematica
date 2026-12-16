@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9E1.5_l01",
+    "habilidade": "9E1.5",
+    "titulo": "Calcular média, moda e mediana",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Média, moda e mediana resumem um conjunto de dados: a média reparte o total igualmente, a moda é o valor mais frequente e a mediana é o valor central após ordenar."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Conjunto com quantidade ímpar de dados",
+        "enunciado": "Calcule a média, a moda e a mediana das notas: 6, 8, 5, 8, 8.",
+        "passos": [
+          "Média: somamos tudo e dividimos por 5 → (6 + 8 + 5 + 8 + 8) ÷ 5 = 35 ÷ 5 = [[7]].",
+          "Moda: é o valor que mais se repete → [[8]] (aparece 3 vezes).",
+          "Mediana: ordenamos os dados (5, 6, [[8]], 8, 8) e pegamos o termo do meio → [[8]].",
+          "Resposta: Média = 7, Moda = 8 e Mediana = 8."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Mediana com quantidade par de dados",
+        "enunciado": "Determine a mediana das idades: 14, 11, 15, 12, 18, 13.",
+        "passos": [
+          "Primeiro ordenamos do menor para o maior: 11, 12, [[13]], [[14]], 15, 18.",
+          "Como há 6 valores (par), há dois centrais: 13 e 14.",
+          "Fazemos a média dos dois centrais: (13 + 14) ÷ 2 = [[13,5]].",
+          "Resposta: Mediana = 13,5."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Calcular a mediana pegando o número do meio da lista sem ordená-la antes.",
+        "certo": "Sempre ordene os dados em ordem crescente (ou decrescente) antes de procurar a mediana."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "As temperaturas mínimas registradas em 4 dias foram <strong>18 °C, 22 °C, 16 °C e 20 °C</strong>. Qual é a <strong>mediana</strong> dessas temperaturas?",
+          "alternativas": [
+            "19 °C",
+            "20 °C",
+            "18 °C",
+            "17 °C"
+          ],
+          "correta": "A",
+          "explicacao_acerto": "Correto! Ordenando: 16, 18, 20, 22. A mediana é a média dos dois centrais: (18 + 20) ÷ 2 = 19 °C.",
+          "explicacao_erro": "A resposta certa é 19 °C: ordenando (16, 18, 20, 22), tiramos a média de 18 e 20.",
+          "explicacao_alternativas": {
+            "B": "20 é apenas um dos dois valores centrais.",
+            "C": "18 é apenas o segundo valor após ordenar.",
+            "D": "17 é a média entre 16 e 18, não os dois centrais."
+          }
+        },
+        "dica": "Ordene os 4 números primeiro e calcule a média entre o 2º e o 3º."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Média aritmética: soma de todos os valores dividida pela quantidade de valores.",
+        "Média ponderada: soma de (valor × peso) dividida pela soma dos pesos.",
+        "Moda: valor com maior frequência (pode não existir ou haver mais de uma).",
+        "Mediana: ordene os dados; se n for ímpar, é o termo central; se par, média dos dois centrais."
+      ],
+      "exemplo": {
+        "enunciado": "Calcule a média de 4, 7 e 10.",
+        "resposta": "(4 + 7 + 10) ÷ 3 = 21 ÷ 3 = 7."
+      },
+      "cuidado": "Na média ponderada, divida pela soma dos PESOS, nunca pela quantidade de categorias."
+    },
+    "leia_mais": [
+      "Nem todo conjunto de dados tem moda: em {2, 5, 7, 9}, nenhum número se repete, então o conjunto é amodal. Já em {3, 3, 5, 8, 8}, há duas modas (3 e 8), sendo chamado bimodal.",
+      "Quando os dados vêm em uma tabela de frequência (por exemplo: nota 7 aparece 4 vezes, nota 9 aparece 6 vezes), o jeito mais rápido de achar a média é usar média ponderada: (7×4 + 9×6) ÷ (4 + 6)."
+    ]
+  }
+]

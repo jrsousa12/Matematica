@@ -1,62 +1,47 @@
-# Lição 9E2.4: Espaço amostral e probabilidade
+# Lição 9E2.4: Probabilidade
 
-Arquivo: `conteudo-2027/rascunho/licao-9E2.4_l01.json`. Números entre ** ** aparecem destacados na cor do bimestre.
+Arquivo: `conteudo-2027/licoes/9E2.4.json`. Números entre ** ** aparecem destacados na cor do bimestre.
 
 ## Tela 1: Ideia
 
-Experimento aleatório é aquele cujo resultado não dá para prever, como lançar um dado. O conjunto de todos os resultados possíveis é o espaço amostral.
+Probabilidade mede a chance de um evento acontecer em um experimento aleatório: dividimos o número de casos favoráveis pelo total de casos igualmente possíveis.
 
-## Tela 2: Ideia
+## Tela 2: Exemplo resolvido
 
-Se todos os resultados têm a mesma chance, a probabilidade de um evento é o número de resultados favoráveis dividido pelo número de resultados possíveis.
+**Exemplo 1 — Lançamento de dado.** Ao lançar um dado comum de 6 faces, qual é a probabilidade de sair um número primo?
+
+1. O espaço amostral (todos os resultados possíveis) tem **6** elementos: {1, 2, 3, 4, 5, 6}.
+2. Os números primos entre eles são {2, 3, 5}, ou seja, **3** casos favoráveis.
+3. Dividimos favoráveis por possíveis: **3/6** = 1/2 = 0,5 = **50%**.
+4. Resposta: 1/2 (ou 50%).
 
 ## Tela 3: Exemplo resolvido
 
-**Exemplo 1: número par no dado.** Ao lançar um dado comum, qual a probabilidade de sair um número par?
+**Exemplo 2 — Urna com bolas coloridas.** Uma urna tem 5 bolas azuis, 3 vermelhas e 2 verdes. Sorteando uma bola ao acaso, qual é a probabilidade de ela NÃO ser azul?
 
-1. Espaço amostral: {1, 2, 3, 4, 5, 6}, ou seja, **6** resultados possíveis.
-2. Favoráveis: 2, 4 e 6, ou seja, **3** resultados.
-3. p = 3/6 = 1/2 = 0,5 = **50**%.
-4. Resposta: 1/2.
+1. Total de bolas na urna: 5 + 3 + 2 = **10** bolas.
+2. As bolas que não são azuis são as vermelhas e verdes: 3 + 2 = **5** bolas.
+3. Calculamos a razão: 5/10 = **1/2** = 50%.
+4. Resposta: 1/2 (ou 50%).
 
 ## Tela 4: Atenção
 
-- **Erro comum:** Uma caixa tem 3 bolas vermelhas e 5 azuis. Muita gente divide vermelhas por azuis e acha 3/5.
-- **Jeito certo:** O denominador é o total de bolas: 3 + 5 = 8. A probabilidade de sair vermelha é 3/8.
+- **Erro comum:** Achar que o número 1 é primo ou colocar o total de casos no numerador e os favoráveis no denominador (obtendo probabilidade maior que 1).
+- **Jeito certo:** A probabilidade de qualquer evento está sempre entre 0 (impossível) e 1 (certo), ou entre 0% e 100%.
 
-## Tela 5: Exemplo resolvido
+## Tela 5: Agora é você
 
-**Exemplo 2: roleta.** Uma roleta tem 10 partes iguais, e 3 são amarelas. Qual a probabilidade, em porcentagem, de parar no amarelo?
+Em uma rifa com 40 bilhetes numerados de 1 a 40, Júlia comprou 8 bilhetes. Qual é a probabilidade percentual de ela ganhar o prêmio?
 
-1. Resultados possíveis: **10**.
-2. Favoráveis: **3**.
-3. p = 3/10 = 0,3 = **30**%.
-4. Resposta: 30%.
-
-## Tela 6: Agora é você
-
-Uma caixa tem 2 bolas vermelhas e 6 azuis. Qual a probabilidade, em porcentagem, de sortear uma bola vermelha?
-
-- Resposta: 25
-- Dica: Some as bolas para achar o total, depois divida as vermelhas pelo total.
-- Se responder 2: 2 é o número de bolas vermelhas. Falta dividir pelo total, 8, e passar para porcentagem.
-- Se responder 75: 75% é a chance de sair azul. A pergunta é a vermelha.
-
-## Tela 7: Exemplo resolvido
-
-**Exemplo 3: evento certo e impossível.** Num dado comum, qual a probabilidade de sair 7? E de sair um número menor que 7?
-
-1. Sair 7: nenhum resultado favorável, então p = **0**. É um evento impossível.
-2. Menor que 7: os **6** resultados servem, então p = 6/6 = 1 (100%). É um evento certo.
-3. A probabilidade vai sempre de 0 a 1, ou de 0% a 100%.
+- Resposta: B
+- Dica: Divida os bilhetes de Júlia pelo total de bilhetes e multiplique por 100 para achar a porcentagem.
 
 ## Ficha-resumo (também é a última tela)
 
-- Espaço amostral: todos os resultados possíveis.
-- Probabilidade: favoráveis dividido por possíveis.
-- Pode ser escrita como fração, decimal ou porcentagem.
-- Vai sempre de 0 (impossível) a 1 (certo).
+- P(A) = (nº de casos favoráveis) ÷ (nº total de casos possíveis).
+- A probabilidade pode ser escrita em fração irredutível, decimal (0 a 1) ou porcentagem (0% a 100%).
+- Evento complementar: P(não A) = 1 − P(A).
 
-**Exemplo:** Número par em um dado comum = 3/6 = 1/2 = 50%
+**Exemplo:** Qual é a chance de tirar cara ao lançar uma moeda? = 1/2 = 0,5 = 50%.
 
-**Cuidado com:** O denominador é o total de resultados possíveis, não o número de resultados que não são o evento.
+**Cuidado com:** Nunca confunda casos favoráveis com casos totais; o resultado nunca pode passar de 1 (ou 100%).

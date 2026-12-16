@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9G1.5_q001",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois ângulos internos de um triângulo medem <strong>50° e 60°</strong>. Qual é a medida do terceiro ângulo?",
+    "alternativas": [
+      "110°",
+      "80°",
+      "60°",
+      "70°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 50° + 60° = 110°. Como a soma é 180°, o terceiro mede 180° − 110° = 70°.",
+    "explicacao_erro": "A resposta certa é 70° (180° − 50° − 60° = 70°).",
+    "explicacao_alternativas": {
+      "A": "110° é a soma dos dois primeiros ângulos.",
+      "B": "50 + 60 + 80 = 190° ≠ 180°.",
+      "C": "50 + 60 + 60 = 170° ≠ 180°."
+    }
+  },
+  {
+    "id": "9G1.5_q002",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual dos trios de medidas abaixo <strong>NÃO</strong> pode formar um triângulo?",
+    "alternativas": [
+      "5 cm, 6 cm e 8 cm",
+      "7 cm, 7 cm e 7 cm",
+      "3 cm, 4 cm e 9 cm",
+      "4 cm, 5 cm e 6 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Em 3, 4 e 9, temos 3 + 4 = 7, que é menor que o terceiro lado (9).",
+    "explicacao_erro": "A resposta certa é 3 cm, 4 cm e 9 cm, pois 3 + 4 < 9.",
+    "explicacao_alternativas": {
+      "A": "5 + 6 = 11 > 8 (forma triângulo).",
+      "B": "7 + 7 = 14 > 7 (forma triângulo equilátero).",
+      "D": "4 + 5 = 9 > 6 (forma triângulo)."
+    }
+  },
+  {
+    "id": "9G1.5_q003",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um esquadro em formato de triângulo retângulo tem um ângulo de <strong>90°</strong> e outro de <strong>35°</strong>. Quanto mede o terceiro ângulo desse esquadro?",
+    "alternativas": [
+      "65°",
+      "45°",
+      "55°",
+      "125°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 180° − 90° − 35° = 55°.",
+    "explicacao_erro": "A resposta certa é 55° (90° − 35° = 55°).",
+    "explicacao_alternativas": {
+      "A": "35 + 65 + 90 = 190° ≠ 180°.",
+      "B": "35 + 45 + 90 = 170° ≠ 180°.",
+      "D": "125° é a soma de 90° + 35°."
+    }
+  },
+  {
+    "id": "9G1.5_q004",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os ângulos internos de um triângulo medem <strong>x</strong>, <strong>2x</strong> e <strong>3x</strong>. Qual é a medida do <strong>maior</strong> ângulo desse triângulo?",
+    "alternativas": [
+      "30°",
+      "60°",
+      "120°",
+      "90°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! x + 2x + 3x = 180° → 6x = 180° → x = 30°. O maior ângulo é 3x = 3·30° = 90°.",
+    "explicacao_erro": "A resposta certa é 90° (os ângulos são 30°, 60° e 90°).",
+    "explicacao_alternativas": {
+      "A": "30° é o menor ângulo (valor de x).",
+      "B": "60° é o ângulo intermediário (2x).",
+      "C": "120° ultrapassaria a soma de 180° com os outros dois."
+    }
+  },
+  {
+    "id": "9G1.5_q005",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um carpinteiro tem duas ripas de madeira com comprimentos de <strong>6 m e 10 m</strong> para montar uma estrutura triangular. Qual das medidas abaixo serve como <strong>terceiro lado</strong>?",
+    "alternativas": [
+      "3 m",
+      "4 m",
+      "16 m",
+      "12 m"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O terceiro lado precisa ser maior que 10 − 6 = 4 m e menor que 10 + 6 = 16 m. Apenas 12 m está entre 4 e 16.",
+    "explicacao_erro": "A resposta certa é 12 m (único valor estritamente entre 4 m e 16 m).",
+    "explicacao_alternativas": {
+      "A": "6 + 3 = 9 < 10.",
+      "B": "6 + 4 = 10, não é estritamente maior que 10.",
+      "C": "6 + 10 = 16, não é estritamente maior que 16."
+    }
+  },
+  {
+    "id": "9G1.5_q006",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo isósceles, o ângulo do vértice (diferente dos da base) mede <strong>40°</strong>. Quanto mede cada um dos dois <strong>ângulos da base</strong>?",
+    "alternativas": [
+      "40°",
+      "70°",
+      "140°",
+      "60°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Restam 180° − 40° = 140° para os dois ângulos iguais da base: 140° ÷ 2 = 70°.",
+    "explicacao_erro": "A resposta certa é 70° ((180° − 40°) ÷ 2 = 70°).",
+    "explicacao_alternativas": {
+      "A": "40° + 40° + 40° = 120° ≠ 180°.",
+      "C": "140° é a soma dos dois ângulos da base juntos.",
+      "D": "60° + 60° + 40° = 160° ≠ 180°."
+    }
+  },
+  {
+    "id": "9G1.5_q007",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Pelo Teorema do Ângulo Externo, um ângulo externo de um triângulo é igual à soma dos dois internos não adjacentes. Se dois ângulos internos medem <strong>42° e 63°</strong>, quanto mede o ângulo externo no terceiro vértice?",
+    "alternativas": [
+      "75°",
+      "21°",
+      "105°",
+      "117°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 42° + 63° = 105° (também porque o interno adjacente é 75°, e 180° − 75° = 105°).",
+    "explicacao_erro": "A resposta certa é 105° (42° + 63° = 105°).",
+    "explicacao_alternativas": {
+      "A": "75° é o ângulo interno do terceiro vértice, não o externo.",
+      "B": "63° − 42° = 21°; devemos somar os dois internos.",
+      "D": "117° seria 180° − 63°."
+    }
+  },
+  {
+    "id": "9G1.5_q008",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem lados medindo <strong>7 cm</strong>, <strong>11 cm</strong> e <strong>x cm</strong>, onde <em>x</em> é um número inteiro. Qual é o <strong>maior valor inteiro</strong> possível para <em>x</em>?",
+    "alternativas": [
+      "17 cm",
+      "18 cm",
+      "19 cm",
+      "16 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Pela desigualdade triangular, x < 7 + 11 → x < 18. O maior inteiro menor que 18 é 17 cm.",
+    "explicacao_erro": "A resposta certa é 17 cm, pois x precisa ser estritamente menor que 7 + 11 = 18.",
+    "explicacao_alternativas": {
+      "B": "18 é igual à soma 7 + 11, o que não fecha triângulo.",
+      "C": "19 é maior que 7 + 11.",
+      "D": "16 cm forma triângulo, mas 17 cm ainda é possível e maior."
+    }
+  },
+  {
+    "id": "9G1.5_q009",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo <em>ABC</em>, o ângulo externo no vértice <em>C</em> mede <strong>125°</strong> e o ângulo interno em <em>A</em> mede <strong>58°</strong>. Qual é a medida do ângulo interno em <em>B</em>?",
+    "alternativas": [
+      "55°",
+      "67°",
+      "122°",
+      "77°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! O ângulo externo em C é igual a A + B: 125° = 58° + B → B = 125° − 58° = 67°.",
+    "explicacao_erro": "A resposta certa é 67° (125° − 58° = 67°).",
+    "explicacao_alternativas": {
+      "A": "55° é o ângulo interno em C (180° − 125°).",
+      "C": "58° + 122° = 180°, mas 125° é o externo em C.",
+      "D": "125 − 58 = 67, não 77."
+    }
+  },
+  {
+    "id": "9G1.5_q010",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo <em>ABC</em>, temos Â = 72°, B̂ = 44° e Ĉ = 64°. Qual é a ordem <strong>crescente</strong> dos comprimentos dos seus lados?",
+    "alternativas": [
+      "AC < AB < BC",
+      "AB < BC < AC",
+      "BC < AC < AB",
+      "AC < BC < AB"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Ao menor ângulo opõe-se o menor lado: B̂ (44°) opõe-se a AC; Ĉ (64°) opõe-se a AB; Â (72°) opõe-se a BC. Logo, AC < AB < BC.",
+    "explicacao_erro": "A resposta certa é AC < AB < BC, pois 44° < 64° < 72°.",
+    "explicacao_alternativas": {
+      "B": "AB é oposto a Ĉ (64°) e AC é oposto a B̂ (44°), logo AC é menor que AB.",
+      "C": "BC é oposto ao maior ângulo (Â = 72°), portanto é o maior lado.",
+      "D": "BC é o maior lado, não o intermediário."
+    }
+  },
+  {
+    "id": "9G1.5_q011",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem dois ângulos internos iguais a <strong>45°</strong> e <strong>85°</strong>. Quantos graus mede o terceiro ângulo?",
+    "resposta": "50",
+    "erros_previstos": [
+      {
+        "resposta": "130",
+        "motivo": "130° é a soma dos dois primeiros ângulos; subtraia de 180°."
+      },
+      {
+        "resposta": "40",
+        "motivo": "45 + 85 = 130, e 180 − 130 = 50°."
+      }
+    ],
+    "explicacao_acerto": "Correto! 180° − (45° + 85°) = 180° − 130° = 50°.",
+    "explicacao_erro": "180 − 45 − 85 = 50°."
+  },
+  {
+    "id": "9G1.5_q012",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os ângulos internos de um triângulo medem <strong>(x + 10)°</strong>, <strong>(2x − 20)°</strong> e <strong>(x + 30)°</strong>. Qual é o valor de <strong>x</strong>?",
+    "resposta": "40",
+    "erros_previstos": [
+      {
+        "resposta": "50",
+        "motivo": "Somando tudo: 4x + 20 = 180 → 4x = 160 → x = 40."
+      },
+      {
+        "resposta": "45",
+        "motivo": "10 − 20 + 30 = +20; subtraindo 20 de 180 temos 160 ÷ 4 = 40."
+      }
+    ],
+    "explicacao_acerto": "Correto! (x + 10) + (2x − 20) + (x + 30) = 180 → 4x + 20 = 180 → 4x = 160 → x = 40.",
+    "explicacao_erro": "4x + 20 = 180 → 4x = 160 → x = 40."
+  },
+  {
+    "id": "9G1.5_q013",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem dois lados medindo <strong>8 cm e 13 cm</strong>. Qual é o <strong>menor valor inteiro</strong> possível (em cm) para o terceiro lado?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "Se o terceiro lado for 5, temos 5 + 8 = 13 (igual ao maior lado), o que não forma triângulo."
+      },
+      {
+        "resposta": "20",
+        "motivo": "20 cm é o maior valor inteiro possível (menor que 8 + 13 = 21); a pergunta pede o menor."
+      }
+    ],
+    "explicacao_acerto": "Correto! O terceiro lado deve ser maior que 13 − 8 = 5 cm. O menor inteiro maior que 5 é 6 cm.",
+    "explicacao_erro": "x > 13 − 8 → x > 5, logo o menor inteiro é 6."
+  },
+  {
+    "id": "9G1.5_q014",
+    "habilidade": "9G1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A soma dos três ângulos internos de qualquer triângulo é sempre 180°.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Na geometria plana, a soma dos ângulos internos de todo triângulo é sempre 180°.",
+    "explicacao_erro": "A afirmação é verdadeira: α + β + γ = 180°."
+  },
+  {
+    "id": "9G1.5_q015",
+    "habilidade": "9G1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"É possível construir um triângulo com dois ângulos internos obtusos (maiores que 90°).\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: dois ângulos maiores que 90° já somam mais de 180°, o que é impossível em um triângulo.",
+    "explicacao_erro": "A afirmação é falsa: um triângulo pode ter no máximo um ângulo obtuso."
+  }
+]

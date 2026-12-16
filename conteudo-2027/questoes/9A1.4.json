@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9A1.4_q001",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão é equivalente a <strong>7x + 2x − 4x</strong>?",
+    "alternativas": [
+      "5x³",
+      "13x",
+      "5x",
+      "5"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (7 + 2 − 4)x = 5x.",
+    "explicacao_erro": "A resposta certa é 5x, somando e subtraindo apenas os coeficientes.",
+    "explicacao_alternativas": {
+      "A": "Na adição/subtração de termos semelhantes, mantemos o expoente de x.",
+      "B": "O último termo é subtraído (−4x), não somado.",
+      "D": "A variável x continua acompanhando o coeficiente 5."
+    }
+  },
+  {
+    "id": "9A1.4_q002",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Aplicando a propriedade distributiva em <strong>3(x + 5)</strong>, obtemos:",
+    "alternativas": [
+      "3x + 5",
+      "18x",
+      "x + 15",
+      "3x + 15"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3·x + 3·5 = 3x + 15.",
+    "explicacao_erro": "A resposta certa é 3x + 15, multiplicando o 3 por ambos os termos.",
+    "explicacao_alternativas": {
+      "A": "Faltou multiplicar o 5 pelo 3.",
+      "B": "3x e 15 não são termos semelhantes para serem somados.",
+      "C": "Faltou multiplicar o x pelo 3."
+    }
+  },
+  {
+    "id": "9A1.4_q003",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadrado tem lado medindo <strong>a + 2</strong>. Qual expressão representa o <strong>perímetro</strong> desse quadrado?",
+    "alternativas": [
+      "4a + 2",
+      "a + 8",
+      "4a + 8",
+      "2a + 4"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Perímetro = 4·(a + 2) = 4a + 8.",
+    "explicacao_erro": "A resposta certa é 4a + 8, pois somamos os 4 lados iguais: 4(a + 2) = 4a + 8.",
+    "explicacao_alternativas": {
+      "A": "Faltou multiplicar o 2 por 4.",
+      "B": "Faltou multiplicar o a por 4.",
+      "D": "2a + 4 seria a soma de apenas dois lados."
+    }
+  },
+  {
+    "id": "9A1.4_q004",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Reduzindo os termos semelhantes de <strong>6a − 3b + 2a + 5b</strong>, encontramos:",
+    "alternativas": [
+      "8a − 2b",
+      "8a + 8b",
+      "4a + 2b",
+      "8a + 2b"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (6a + 2a) + (−3b + 5b) = 8a + 2b.",
+    "explicacao_erro": "A resposta certa é 8a + 2b: 6a + 2a = 8a e −3b + 5b = +2b.",
+    "explicacao_alternativas": {
+      "A": "−3b + 5b resulta em +2b, e não −2b.",
+      "B": "O primeiro termo em b é negativo (−3b + 5b = 2b).",
+      "C": "6a e +2a somam 8a, não 4a."
+    }
+  },
+  {
+    "id": "9A1.4_q005",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão é equivalente a <strong>5x − (2x − 7)</strong>?",
+    "alternativas": [
+      "3x + 7",
+      "3x − 7",
+      "7x − 7",
+      "7x + 7"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O sinal negativo antes dos parênteses troca os sinais internos: 5x − 2x + 7 = 3x + 7.",
+    "explicacao_erro": "A resposta certa é 3x + 7, pois −(2x − 7) = −2x + 7.",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de trocar o sinal do −7 ao retirar os parênteses.",
+      "C": "5x − 2x = 3x, e −(−7) = +7.",
+      "D": "5x − 2x = 3x, não 7x."
+    }
+  },
+  {
+    "id": "9A1.4_q006",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem base medindo <strong>2x + 3</strong> e altura medindo <strong>x − 1</strong>. Qual expressão representa o seu <strong>perímetro</strong>?",
+    "alternativas": [
+      "3x + 2",
+      "6x + 4",
+      "6x + 8",
+      "4x + 4"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Perímetro = 2(2x + 3) + 2(x − 1) = 4x + 6 + 2x − 2 = 6x + 4.",
+    "explicacao_erro": "A resposta certa é 6x + 4: somando os 4 lados, 2(2x + 3) + 2(x − 1) = 6x + 4.",
+    "explicacao_alternativas": {
+      "A": "3x + 2 é apenas o semiperímetro (base + altura).",
+      "C": "2·(−1) = −2, então 6 − 2 = 4 (não 6 + 2 = 8).",
+      "D": "2(2x) + 2(x) = 6x, não 4x."
+    }
+  },
+  {
+    "id": "9A1.4_q007",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Colocando o fator comum em evidência na expressão <strong>6x² + 9x</strong>, obtemos:",
+    "alternativas": [
+      "6x(x + 3)",
+      "3(2x² + 9x)",
+      "3x(2x + 3)",
+      "9x(x + 1)"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O MDC entre 6 e 9 é 3, e ambos têm x: 3x(2x + 3) = 6x² + 9x.",
+    "explicacao_erro": "A resposta certa é 3x(2x + 3), pois 3x·2x = 6x² e 3x·3 = 9x.",
+    "explicacao_alternativas": {
+      "A": "6x(x + 3) = 6x² + 18x.",
+      "B": "3(2x² + 9x) = 6x² + 27x.",
+      "D": "9x(x + 1) = 9x² + 9x."
+    }
+  },
+  {
+    "id": "9A1.4_q008",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Simplificando a expressão <strong>2(3x − 1) − 3(x − 4)</strong>, encontramos:",
+    "alternativas": [
+      "3x + 10",
+      "3x − 14",
+      "9x + 10",
+      "3x + 14"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 6x − 2 − 3x + 12 = 3x + 10.",
+    "explicacao_erro": "A resposta certa é 3x + 10: 2(3x − 1) = 6x − 2 e −3(x − 4) = −3x + 12; somando: 3x + 10.",
+    "explicacao_alternativas": {
+      "B": "−3·(−4) = +12, não −12.",
+      "C": "6x − 3x = 3x, não 9x.",
+      "D": "−2 + 12 = +10, não +14."
+    }
+  },
+  {
+    "id": "9A1.4_q009",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão é equivalente ao produto <strong>(x + 4)(x − 2)</strong>?",
+    "alternativas": [
+      "x² − 8",
+      "x² + 6x − 8",
+      "x² − 2x − 8",
+      "x² + 2x − 8"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! x·x − 2x + 4x − 8 = x² + 2x − 8.",
+    "explicacao_erro": "A resposta certa é x² + 2x − 8: pela distributiva completa, obtemos x² − 2x + 4x − 8.",
+    "explicacao_alternativas": {
+      "A": "Faltaram os termos cruzados (−2x + 4x = +2x).",
+      "B": "+4x − 2x = +2x, não +6x.",
+      "C": "4x − 2x = +2x (positivo)."
+    }
+  },
+  {
+    "id": "9A1.4_q010",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma loja, um produto custa <em>x</em> reais. Primeiro seu preço aumenta 20% e, sobre o novo valor, é dado um desconto de 10%. Qual expressão representa o preço final em função de <em>x</em>?",
+    "alternativas": [
+      "1,10x",
+      "1,08x",
+      "0,90x",
+      "1,30x"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Aumentar 20% é multiplicar por 1,20; descontar 10% é multiplicar por 0,90. Assim, 1,20·0,90·x = 1,08x.",
+    "explicacao_erro": "A resposta certa é 1,08x, pois 1,20 × 0,90 = 1,08.",
+    "explicacao_alternativas": {
+      "A": "Não somamos/subtraímos porcentagens diretamente (20% − 10%), pois o desconto incide sobre o preço já aumentado.",
+      "C": "0,90x seria apenas um desconto de 10% sem o aumento inicial.",
+      "D": "1,30x seria um aumento de 30%."
+    }
+  },
+  {
+    "id": "9A1.4_q011",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se a expressão <strong>4x + 5x − 2x</strong> for escrita na forma simplificada <strong>kx</strong>, qual é o valor de <strong>k</strong>?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "11",
+        "motivo": "O termo 2x está sendo subtraído: 4 + 5 − 2 = 7."
+      },
+      {
+        "resposta": "9",
+        "motivo": "Faltou subtrair o 2x após somar 4x + 5x."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4x + 5x − 2x = 7x, portanto k = 7.",
+    "explicacao_erro": "4 + 5 − 2 = 7, logo k = 7."
+  },
+  {
+    "id": "9A1.4_q012",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Sabendo que <strong>3(2x + 5) − 4x</strong> é equivalente a <strong>ax + b</strong>, qual é o valor de <strong>a + b</strong>?",
+    "resposta": "17",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Na distributiva, 3·5 = 15 (e não 5). Logo, 2x + 15 → 2 + 15 = 17."
+      },
+      {
+        "resposta": "25",
+        "motivo": "6x − 4x = 2x (a = 2), e não 10x."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3(2x + 5) − 4x = 6x + 15 − 4x = 2x + 15. Então a = 2, b = 15 e a + b = 17.",
+    "explicacao_erro": "Simplificando: 6x + 15 − 4x = 2x + 15. Logo a + b = 2 + 15 = 17."
+  },
+  {
+    "id": "9A1.4_q013",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual deve ser o valor de <strong>m</strong> para que a expressão <strong>4(x + m) + 2x</strong> seja equivalente a <strong>6x + 28</strong>?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "28",
+        "motivo": "Como 4 multiplica m, temos 4m = 28, logo m = 7."
+      },
+      {
+        "resposta": "24",
+        "motivo": "4 está multiplicando (x + m), não somando."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4x + 4m + 2x = 6x + 4m. Igualando a 6x + 28, temos 4m = 28 → m = 7.",
+    "explicacao_erro": "Expandindo: 6x + 4m = 6x + 28 → 4m = 28 → m = 7."
+  },
+  {
+    "id": "9A1.4_q014",
+    "habilidade": "9A1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"As expressões 2(x + 3) e 2x + 6 são equivalentes.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Pela propriedade distributiva, 2·x + 2·3 = 2x + 6.",
+    "explicacao_erro": "A afirmação é verdadeira: 2(x + 3) = 2x + 6 para qualquer valor de x."
+  },
+  {
+    "id": "9A1.4_q015",
+    "habilidade": "9A1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"As expressões (x + 3)² e x² + 9 são equivalentes.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa, pois (x + 3)² = (x + 3)(x + 3) = x² + 6x + 9.",
+    "explicacao_erro": "A afirmação é falsa: testando x = 1, (1 + 3)² = 16, enquanto 1² + 9 = 10."
+  }
+]

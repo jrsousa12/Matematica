@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9E1.2_l01",
+    "habilidade": "9E1.2",
+    "titulo": "Representar dados em tabelas e gráficos",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Escolher o gráfico certo transforma números soltos em informação visual rápida: barras comparam categorias, linhas mostram evolução no tempo e setores mostram partes de um todo."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Calculando ângulo no gráfico de setores",
+        "enunciado": "Em uma pesquisa com 40 alunos, 10 preferem futebol. Qual deve ser o ângulo do setor de futebol no gráfico de pizza?",
+        "passos": [
+          "Calculamos a fração do total: 10/40 = [[1/4]] (ou [[25%]]).",
+          "Um círculo completo tem [[360°]].",
+          "Multiplicamos a fração pelo total do círculo: (1/4) × 360° = [[90°]].",
+          "Resposta: 90°."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Tabela de frequência relativa",
+        "enunciado": "Em uma turma de 50 estudantes, 15 vão à escola a pé. Qual é a frequência relativa percentual dessa categoria?",
+        "passos": [
+          "Frequência absoluta (f) = [[15]]; total = [[50]].",
+          "Frequência relativa = 15 ÷ 50 = [[0,30]].",
+          "Em porcentagem: 0,30 × 100 = [[30%]].",
+          "Resposta: 30%."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Usar gráfico de setores quando a soma das categorias não forma 100% de um todo, ou usar gráfico de linhas para categorias sem ordem temporal.",
+        "certo": "Gráfico de linhas serve para tendências ao longo do tempo; gráfico de setores exige que as fatias somem exatamente 100% (360°)."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Um diretor quer mostrar a evolução mensal da conta de energia da escola de janeiro a dezembro. Qual é o tipo de gráfico <strong>mais adequado</strong>?",
+          "alternativas": [
+            "Gráfico de setores (pizza)",
+            "Gráfico de linhas",
+            "Pictograma sem escala",
+            "Tabela sem título"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! O gráfico de linhas destaca claramente subidas, quedas e tendências ao longo do tempo.",
+          "explicacao_erro": "A resposta certa é gráfico de linhas, ideal para séries temporais mês a mês.",
+          "explicacao_alternativas": {
+            "A": "Gráfico de setores é indicado para proporções de um todo, não para acompanhar 12 meses em sequência.",
+            "C": "Todo gráfico precisa de escala clara para leitura fiel.",
+            "D": "Tabela não é gráfico, e toda tabela precisa de título."
+          }
+        },
+        "dica": "Pense em qual gráfico mostra melhor mudanças de valor mês após mês."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Gráfico de colunas/barras: ideal para comparar quantidades entre categorias distintas.",
+        "Gráfico de linhas: ideal para mostrar evolução ao longo do tempo.",
+        "Gráfico de setores (pizza): mostra partes de um todo (total = 100% = 360°).",
+        "Frequência relativa (%) = (frequência absoluta ÷ total) × 100%."
+      ],
+      "exemplo": {
+        "enunciado": "Qual ângulo representa 20% em um gráfico de setores?",
+        "resposta": "0,20 × 360° = 72°."
+      },
+      "cuidado": "Em gráficos de colunas, o eixo vertical deve começar no zero para não distorcer visualmente as diferenças."
+    },
+    "leia_mais": [
+      "Toda boa tabela precisa de título claro, cabeçalho com as unidades de medida (reais, kg, %) e fonte dos dados. Nos gráficos, os eixos devem estar identificados e a escala deve ser uniforme.",
+      "Na mídia, gráficos com eixo vertical cortado (começando em 95 em vez de 0, por exemplo) ou figuras em 3D inclinadas costumam exagerar pequenas diferenças. Saber montar e ler gráficos ajuda a não cair em representações enganosas."
+    ]
+  }
+]

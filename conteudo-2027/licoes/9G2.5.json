@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9G2.5_l01",
+    "habilidade": "9G2.5",
+    "titulo": "Problemas com semelhança",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Em figuras semelhantes, montamos uma proporção igualando a razão entre lados correspondentes. Se a razão dos lados é k, a razão dos perímetros também é k, mas a razão das áreas é k²."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Altura pela sombra",
+        "enunciado": "Um poste projeta uma sombra de 6 m no mesmo instante em que uma estaca de 1,5 m projeta sombra de 2 m. Qual é a altura do poste?",
+        "passos": [
+          "Os raios solares formam triângulos retângulos semelhantes.",
+          "Montamos a proporção altura / sombra: h / 6 = 1,5 / [[2]].",
+          "Multiplicamos cruzado: 2·h = 6 × 1,5 = [[9]].",
+          "Dividimos: h = 9 ÷ 2 = [[4,5]] m.",
+          "Resposta: A altura do poste é 4,5 m."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Razão entre áreas",
+        "enunciado": "Dois triângulos são semelhantes e os lados do maior são o triplo (k = 3) dos lados do menor. Se a área do menor é 10 cm², qual é a área do maior?",
+        "passos": [
+          "A razão de semelhança entre os lados é k = [[3]].",
+          "A razão entre as áreas é k² = 3² = [[9]].",
+          "Multiplicamos a área menor por 9: A_maior = 10 × 9 = [[90]] cm².",
+          "Resposta: 90 cm²."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Multiplicar a área apenas por k quando as medidas lineares são multiplicadas por k.",
+        "certo": "O perímetro multiplica por k, mas a área tem duas dimensões (comprimento e largura), por isso multiplica por k²."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Uma maquete foi construída na escala 1 : 50. Se uma parede real tem 10 m de comprimento, quanto ela mede na maquete em centímetros?",
+          "alternativas": [
+            "5 cm",
+            "20 cm",
+            "50 cm",
+            "200 cm"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! 10 m = 1000 cm. Dividindo por 50, obtemos 1000 ÷ 50 = 20 cm.",
+          "explicacao_erro": "A resposta certa é 20 cm, pois 10 m equivalem a 1000 cm e 1000 ÷ 50 = 20 cm.",
+          "explicacao_alternativas": {
+            "A": "5 cm corresponderia a 2,5 m na escala 1 : 50.",
+            "C": "50 cm é o denominador da escala, não a medida convertida.",
+            "D": "200 cm seria 2 m, resultado de dividir por 5 em vez de 50."
+          }
+        },
+        "dica": "Converta 10 m para centímetros (10 × 100) antes de dividir por 50."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Lados correspondentes em figuras semelhantes: a / a' = b / b' = k.",
+        "Razão entre perímetros = k (mesma razão dos lados).",
+        "Razão entre áreas = k² (quadrado da razão dos lados).",
+        "Em problemas de sombra no mesmo horário, os triângulos formados são semelhantes pelo critério AA."
+      ],
+      "exemplo": {
+        "enunciado": "Os lados de um quadrado dobram (k = 2). O que acontece com sua área?",
+        "resposta": "A área fica multiplicada por 2² = 4 vezes."
+      },
+      "cuidado": "Sempre confira se as grandezas estão na mesma unidade (metros com metros, cm com cm) antes de resolver a proporção."
+    },
+    "leia_mais": [
+      "Tales de Mileto, na Grécia Antiga, ficou famoso por calcular a altura da Grande Pirâmide de Quéops usando apenas uma vara e a medida das sombras no chão, aplicando semelhança de triângulos.",
+      "Na biologia e na engenharia, a relação entre área (k²) e volume (k³) explica por que estruturas gigantescas precisam de apoios proporcionalmente mais largos para suportar o próprio peso."
+    ]
+  }
+]

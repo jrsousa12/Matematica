@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9G1.4_l01",
+    "habilidade": "9G1.4",
+    "titulo": "Polígonos regulares e não regulares",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Um polígono é regular quando tem TODOS os lados com a mesma medida (equilátero) E TODOS os ângulos internos iguais (equiângulo). Se falhar em uma dessas condições, é não regular."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Identificando polígonos regulares",
+        "enunciado": "Entre o retângulo (lados 4 cm e 6 cm), o losango (ângulos 60° e 120°) e o quadrado, qual é regular?",
+        "passos": [
+          "O retângulo tem ângulos iguais (90°), mas lados diferentes: [[não regular]].",
+          "O losango tem lados iguais, mas ângulos diferentes: [[não regular]].",
+          "O [[quadrado]] tem os 4 lados iguais e os 4 ângulos iguais (90°): é [[regular]].",
+          "Resposta: Apenas o quadrado é um polígono regular."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Diagonais de um polígono",
+        "enunciado": "Quantas diagonais possui um hexágono (n = 6 lados)?",
+        "passos": [
+          "Usamos a fórmula d = n(n − 3) ÷ 2.",
+          "Substituímos n = 6: d = 6·(6 − 3) ÷ 2 = 6·[[3]] ÷ 2.",
+          "Calculamos: 18 ÷ 2 = [[9]] diagonais.",
+          "Resposta: 9 diagonais."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que qualquer polígono com todos os lados iguais (como o losango) ou todos os ângulos iguais (como o retângulo) é regular.",
+        "certo": "Para ser regular, o polígono precisa cumprir as DUAS condições ao mesmo tempo: lados iguais E ângulos iguais."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual dos polígonos abaixo é sempre um <strong>polígono regular</strong>?",
+          "alternativas": [
+            "Triângulo isósceles",
+            "Losango qualquer",
+            "Retângulo qualquer",
+            "Triângulo equilátero"
+          ],
+          "correta": "D",
+          "explicacao_acerto": "Correto! Todo triângulo equilátero tem os 3 lados iguais e os 3 ângulos internos iguais a 60°.",
+          "explicacao_erro": "A resposta certa é Triângulo equilátero, pois tem lados iguais e ângulos iguais (60°).",
+          "explicacao_alternativas": {
+            "A": "O triângulo isósceles tem apenas dois lados iguais.",
+            "B": "Um losango pode ter ângulos diferentes (ex.: 60° e 120°).",
+            "C": "Um retângulo pode ter lados de medidas diferentes."
+          }
+        },
+        "dica": "Procure a figura que garante ao mesmo tempo todos os lados iguais e todos os ângulos iguais."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Polígono regular = equilátero (lados iguais) + equiângulo (ângulos iguais).",
+        "Nomes por lados: 3 triângulo, 4 quadrilátero, 5 pentágono, 6 hexágono, 8 octógono, 10 decágono.",
+        "Número de diagonais de um polígono convexo de n lados: d = n(n − 3) ÷ 2."
+      ],
+      "exemplo": {
+        "enunciado": "Quantas diagonais tem um pentágono (n = 5)?",
+        "resposta": "d = 5·(5 − 3) ÷ 2 = 10 ÷ 2 = 5 diagonais."
+      },
+      "cuidado": "Círculo e figuras com lados curvos não são polígonos."
+    },
+    "leia_mais": [
+      "Na natureza, as abelhas constroem favos em formato de hexágonos regulares. Esse formato preenche todo o plano sem deixar vãos (tesselação) e gasta menos cera do que quadrados ou triângulos para guardar a mesma quantidade de mel.",
+      "Em qualquer polígono convexo regular com n lados, podemos traçar segmentos do centro até os n vértices, dividindo o polígono em n triângulos isósceles congruentes (no hexágono regular, esses 6 triângulos são até equiláteros!)."
+    ]
+  }
+]

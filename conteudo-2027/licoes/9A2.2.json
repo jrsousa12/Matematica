@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9A2.2_l01",
+    "habilidade": "9A2.2",
+    "titulo": "Valor numérico de expressões algébricas",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Calcular o valor numérico de uma expressão algébrica é trocar cada letra pelo número informado e resolver as operações na ordem correta."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Substituição simples com inteiros",
+        "enunciado": "Calcule o valor de 3x² − 2x + 5 para x = 4.",
+        "passos": [
+          "Substituímos x por 4 usando parênteses: 3·([[4]])² − 2·([[4]]) + 5.",
+          "Resolvemos a potência primeiro: 3·[[16]] − 2·4 + 5.",
+          "Fazemos as multiplicações: [[48]] − [[8]] + 5.",
+          "Resposta: [[45]]."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Substituição com número negativo",
+        "enunciado": "Calcule o valor de x² − 5y quando x = −3 e y = −2.",
+        "passos": [
+          "Colocamos os negativos entre parênteses: ([[−3]])² − 5·([[−2]]).",
+          "Calculamos a potência e a multiplicação: [[9]] − ([[−10]]).",
+          "Fazemos o jogo de sinais: 9 + 10 = [[19]].",
+          "Resposta: 19."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Substituir x = −3 em x² sem parênteses e escrever −3² = −9.",
+        "certo": "Sempre use parênteses ao substituir negativos: (−3)² = (−3)·(−3) = +9."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual é o valor numérico da expressão <strong>2a + b²</strong> para <strong>a = 5</strong> e <strong>b = −3</strong>?",
+          "alternativas": [
+            "1",
+            "19",
+            "4",
+            "16"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! 2·5 + (−3)² = 10 + 9 = 19.",
+          "explicacao_erro": "A resposta certa é 19, pois 2·5 = 10 e (−3)² = +9.",
+          "explicacao_alternativas": {
+            "A": "Atenção ao sinal: (−3)² = +9, não −9.",
+            "C": "−3² = −9 só aconteceria sem parênteses; na substituição da letra, (−3)² = +9 (e 10 − 6 também não seria o caso).",
+            "D": "(−3)² vale 9, não 6."
+          }
+        },
+        "dica": "Proteja o −3 com parênteses antes de elevar ao quadrado e faça a potência antes da soma."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Substitua cada variável pelo valor dado, sempre usando parênteses nos negativos e frações.",
+        "Siga a ordem das operações: potências/raízes, depois multiplicações/divisões, por fim somas/subtrações.",
+        "Quando não houver sinal entre número e letra (como 4x), há uma multiplicação."
+      ],
+      "exemplo": {
+        "enunciado": "Calcule 4x − 1 para x = −2.",
+        "resposta": "4·(−2) − 1 = −8 − 1 = −9."
+      },
+      "cuidado": "Nunca some antes de multiplicar ou resolver potências."
+    },
+    "leia_mais": [
+      "Fórmulas de física, economia e geometria são expressões algébricas usadas no dia a dia. Por exemplo, a área do retângulo (A = b · h) ou a fórmula de conversão de temperatura exigem exatamente calcular o valor numérico substituindo as variáveis pelas medidas reais.",
+      "Outro cuidado importante é quando o denominador contém letras, como em 10/(x − 2). Nesse caso, x não pode valer 2, pois não existe divisão por zero na Matemática."
+    ]
+  }
+]

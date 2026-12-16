@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9G2.2_q001",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual conjunto de medidas abaixo <strong>permite</strong> construir um triângulo?",
+    "alternativas": [
+      "2 cm, 4 cm e 7 cm",
+      "2 cm, 2 cm e 5 cm",
+      "1 cm, 5 cm e 6 cm",
+      "3 cm, 4 cm e 5 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O maior lado (5 cm) é menor que a soma dos outros dois (3 + 4 = 7 > 5).",
+    "explicacao_erro": "A resposta certa é 3 cm, 4 cm e 5 cm.",
+    "explicacao_alternativas": {
+      "A": "2 + 4 = 6 < 7 (não fecha).",
+      "B": "2 + 2 = 4 < 5 (não fecha).",
+      "C": "1 + 5 = 6 (igual ao maior lado; não forma triângulo)."
+    }
+  },
+  {
+    "id": "9G2.2_q002",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para traçar a <strong>bissetriz</strong> de um ângulo de 80° com transferidor, devemos dividir o ângulo em duas partes de:",
+    "alternativas": [
+      "20°",
+      "45°",
+      "40°",
+      "90°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A bissetriz divide o ângulo exatamente ao meio: 80° ÷ 2 = 40°.",
+    "explicacao_erro": "A resposta certa é 40°.",
+    "explicacao_alternativas": {
+      "A": "20° seria a quarta parte de 80°.",
+      "B": "45° é a metade de 90°, não de 80°.",
+      "D": "90° é um ângulo reto."
+    }
+  },
+  {
+    "id": "9G2.2_q003",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A reta perpendicular que passa exatamente pelo <strong>ponto médio</strong> de um segmento AB é chamada de:",
+    "alternativas": [
+      "bissetriz.",
+      "tangente.",
+      "diagonal.",
+      "mediatriz."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A mediatriz divide o segmento ao meio formando ângulo de 90°.",
+    "explicacao_erro": "A resposta certa é mediatriz.",
+    "explicacao_alternativas": {
+      "A": "Bissetriz divide um ângulo ao meio.",
+      "B": "Tangente toca uma circunferência em um único ponto.",
+      "C": "Diagonal liga vértices não consecutivos de um polígono."
+    }
+  },
+  {
+    "id": "9G2.2_q004",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para construir um <strong>pentágono regular</strong> inscrito em uma circunferência marcando seus 5 vértices igualmente espaçados, qual deve ser o ângulo central entre dois vértices vizinhos?",
+    "alternativas": [
+      "60°",
+      "90°",
+      "72°",
+      "108°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 360° ÷ 5 = 72°.",
+    "explicacao_erro": "A resposta certa é 72° (360° ÷ 5 = 72°).",
+    "explicacao_alternativas": {
+      "A": "60° corresponde ao hexágono (360° ÷ 6).",
+      "B": "90° corresponde ao quadrado (360° ÷ 4).",
+      "D": "108° é o ângulo interno do pentágono regular, não o ângulo central."
+    }
+  },
+  {
+    "id": "9G2.2_q005",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual instrumento é usado especificamente para traçar circunferências e transportar medidas de segmentos com precisão em construções geométricas?",
+    "alternativas": [
+      "Transferidor",
+      "Calculadora",
+      "Esquadro",
+      "Compasso"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O compasso desenha arcos e circunferências de raio fixo e transporta comprimentos.",
+    "explicacao_erro": "A resposta certa é Compasso.",
+    "explicacao_alternativas": {
+      "A": "Transferidor mede e marca ângulos.",
+      "B": "Calculadora faz contas numéricas, não traça figuras.",
+      "C": "Esquadro serve para traçar retas perpendiculares e paralelas."
+    }
+  },
+  {
+    "id": "9G2.2_q006",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois lados de um triângulo medem 6 cm e 10 cm. Qual é o <strong>maior valor inteiro</strong> que o terceiro lado pode ter?",
+    "alternativas": [
+      "15 cm",
+      "16 cm",
+      "17 cm",
+      "4 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O terceiro lado x deve ser menor que 6 + 10 = 16 cm (e maior que 10 − 6 = 4 cm). Logo, o maior inteiro possível é 15 cm.",
+    "explicacao_erro": "A resposta certa é 15 cm (x < 6 + 10 => x < 16 => 15 cm).",
+    "explicacao_alternativas": {
+      "B": "16 cm é igual à soma 6 + 10, o que fecha uma linha reta e não um triângulo.",
+      "C": "17 cm é maior que 6 + 10.",
+      "D": "4 cm é a diferença 10 − 6 (menor que ou igual ao limite inferior)."
+    }
+  },
+  {
+    "id": "9G2.2_q007",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um aluno precisa construir um retângulo cujo <strong>perímetro seja 24 cm</strong> e a base seja o <strong>dobro da altura</strong>. Quais dimensões ele deve usar?",
+    "alternativas": [
+      "4 cm por 8 cm",
+      "6 cm por 12 cm",
+      "3 cm por 6 cm",
+      "5 cm por 10 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Base = 8 cm e altura = 4 cm: 8 é o dobro de 4, e o perímetro é 2(8 + 4) = 24 cm.",
+    "explicacao_erro": "A resposta certa é 4 cm por 8 cm.",
+    "explicacao_alternativas": {
+      "B": "2(6 + 12) = 36 cm ≠ 24 cm.",
+      "C": "2(3 + 6) = 18 cm ≠ 24 cm.",
+      "D": "2(5 + 10) = 30 cm ≠ 24 cm."
+    }
+  },
+  {
+    "id": "9G2.2_q008",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao construir a <strong>mediatriz</strong> de um segmento AB com compasso (centrando em A e depois em B com a mesma abertura maior que metade de AB), ligamos os dois pontos de cruzamento dos arcos. Qual propriedade todo ponto dessa mediatriz possui?",
+    "alternativas": [
+      "Está à mesma distância das extremidades A e B.",
+      "Está mais perto de A do que de B.",
+      "Forma um ângulo de 45° com o segmento AB.",
+      "Tem distância igual a zero até o ponto A."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A mediatriz é o lugar geométrico dos pontos equidistantes de A e B.",
+    "explicacao_erro": "A resposta certa é: Está à mesma distância das extremidades A e B.",
+    "explicacao_alternativas": {
+      "B": "Qualquer ponto da mediatriz tem PA = PB.",
+      "C": "A mediatriz forma ângulo de 90° com AB, não 45°.",
+      "D": "Apenas o próprio ponto A tem distância zero até A."
+    }
+  },
+  {
+    "id": "9G2.2_q009",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "É possível construir um triângulo cujos ângulos internos medem <strong>45°, 65° e 80°</strong>?",
+    "alternativas": [
+      "Sim, e existe apenas um único triângulo possível.",
+      "Sim, existem infinitos triângulos semelhantes com esses ângulos.",
+      "Não, porque a soma dos ângulos é 190° (maior que 180°).",
+      "Não, porque não foram dadas as medidas dos lados."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 45° + 65° + 80° = 190°, mas em qualquer triângulo plano a soma dos ângulos internos deve ser exatamente 180°.",
+    "explicacao_erro": "A resposta certa é: Não, porque a soma dos ângulos é 190° (maior que 180°).",
+    "explicacao_alternativas": {
+      "A": "A soma não fecha 180°.",
+      "B": "Só existiriam infinitos triângulos semelhantes se a soma fosse 180°.",
+      "D": "O impedimento aqui é a soma angular ser 190°."
+    }
+  },
+  {
+    "id": "9G2.2_q010",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para construir um <strong>quadrado</strong> cujo lado mede 5 cm usando régua e esquadro (ou compasso), qual condição garante que o quadrilátero desenhado seja realmente um quadrado e não apenas um losango?",
+    "alternativas": [
+      "Os 4 lados medirem 5 cm e os lados opostos serem paralelos.",
+      "Ter dois lados de 5 cm e dois de 10 cm.",
+      "Os 4 lados medirem 5 cm e pelo menos um ângulo interno ser de 90°.",
+      "Ter apenas ângulos de 60° e 120°."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Um quadrilátero com os 4 lados iguais é um losango; se tiver um ângulo de 90°, todos os outros também serão de 90°, garantindo o quadrado.",
+    "explicacao_erro": "A resposta certa é: Os 4 lados medirem 5 cm e pelo menos um ângulo interno ser de 90°.",
+    "explicacao_alternativas": {
+      "A": "Todo losango já tem lados opostos paralelos e 4 lados iguais, mas pode ter ângulos de 60° e 120°.",
+      "B": "Lados 5 e 10 formariam um retângulo, não um quadrado.",
+      "D": "Ângulos de 60° e 120° formam um losango não quadrado."
+    }
+  },
+  {
+    "id": "9G2.2_q011",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo isósceles tem dois lados medindo <strong>4 cm e 9 cm</strong>. Qual deve ser obrigatoriamente a medida do terceiro lado?",
+    "alternativas": [
+      "4 cm",
+      "13 cm",
+      "5 cm",
+      "9 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como é isósceles, o terceiro lado deve ser 4 cm ou 9 cm. Se fosse 4 cm, teríamos 4 + 4 = 8 < 9 (impossível). Logo só pode ser 9 cm (4 + 9 = 13 > 9).",
+    "explicacao_erro": "A resposta certa é 9 cm (lados 4, 9 e 9; 4, 4 e 9 não fecha triângulo).",
+    "explicacao_alternativas": {
+      "A": "Com 4, 4 e 9, 4 + 4 = 8 < 9, violando a desigualdade triangular.",
+      "B": "13 cm não tornaria o triângulo isósceles e violaria 4 + 9 = 13.",
+      "C": "Com 4, 5 e 9, o triângulo não seria isósceles e 4 + 5 = 9 também não fecha."
+    }
+  },
+  {
+    "id": "9G2.2_q012",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma construção com compasso, traçamos um segmento AB = 6 cm. Centramos o compasso em A com abertura 6 cm e traçamos um arco; depois centramos em B com abertura 6 cm e cruzamos o primeiro arco no ponto C. Que figura é o triângulo ABC?",
+    "alternativas": [
+      "Triângulo retângulo isósceles",
+      "Triângulo equilátero de lado 6 cm",
+      "Triângulo obtusângulo",
+      "Triângulo escaleno"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Como C está a 6 cm de A e a 6 cm de B, os três lados AB, AC e BC medem 6 cm: é a construção clássica do triângulo equilátero (ângulos de 60°).",
+    "explicacao_erro": "A resposta certa é Triângulo equilátero de lado 6 cm.",
+    "explicacao_alternativas": {
+      "A": "Todos os ângulos são 60°, nenhum é 90°.",
+      "C": "Não há ângulo obtuso (> 90°).",
+      "D": "Escaleno tem os 3 lados diferentes."
+    }
+  },
+  {
+    "id": "9G2.2_q013",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Deseja-se construir um <strong>octógono regular</strong> inscrito em uma circunferência. Após traçar dois diâmetros perpendiculares (formando 4 ângulos de 90°), qual construção com régua e compasso gera os 4 vértices restantes?",
+    "alternativas": [
+      "Traçar as bissetrizes dos 4 ângulos de 90°, obtendo ângulos centrais de 45°.",
+      "Dividir cada ângulo de 90° em 3 partes de 30°.",
+      "Ligar os extremos dos diâmetros para formar um quadrado.",
+      "Aumentar o raio da circunferência pela metade."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O octógono regular tem ângulo central de 360° ÷ 8 = 45°, que é exatamente a metade de 90° (bissetriz).",
+    "explicacao_erro": "A resposta certa é: Traçar as bissetrizes dos 4 ângulos de 90°, obtendo ângulos centrais de 45°.",
+    "explicacao_alternativas": {
+      "B": "Ângulos de 30° gerariam um dodecágono (12 lados).",
+      "C": "Ligar apenas os 4 extremos forma um quadrado (4 lados).",
+      "D": "Mudar o raio não cria novos vértices."
+    }
+  },
+  {
+    "id": "9G2.2_q014",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual conjunto de condições determina <strong>um único triângulo</strong> (a menos de posição e rotação)?",
+    "alternativas": [
+      "Conhecer apenas os três ângulos internos (ex.: 50°, 60°, 70°).",
+      "Conhecer dois lados e o ângulo formado entre eles (LAL).",
+      "Conhecer apenas a área do triângulo (ex.: 20 cm²).",
+      "Conhecer apenas o perímetro (ex.: 15 cm)."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Lado-Ângulo-Lado (LAL) fixa dois lados e a abertura entre eles, determinando exatamente o terceiro lado e um único triângulo (congruência).",
+    "explicacao_erro": "A resposta certa é: Conhecer dois lados e o ângulo formado entre eles (LAL).",
+    "explicacao_alternativas": {
+      "A": "Três ângulos permitem infinitos triângulos semelhantes de tamanhos diferentes.",
+      "C": "Existem infinitos triângulos diferentes com área 20 cm².",
+      "D": "Existem infinitos triângulos diferentes com perímetro 15 cm."
+    }
+  },
+  {
+    "id": "9G2.2_q015",
+    "habilidade": "9G2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um arquiteto quer posicionar um poste P que fique exatamente à mesma distância de três casas A, B e C (não alinhadas). Que construção geométrica ele deve fazer para achar o ponto P?",
+    "alternativas": [
+      "O encontro das três bissetrizes internas do triângulo ABC (incentro).",
+      "O encontro das mediatrizes dos lados do triângulo ABC (circuncentro).",
+      "O ponto médio do maior lado apenas.",
+      "A altura relativa ao menor lado."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Cada mediatriz reúne os pontos equidistantes de dois vértices. O encontro das mediatrizes (circuncentro) é o centro da circunferência que passa por A, B e C, logo PA = PB = PC.",
+    "explicacao_erro": "A resposta certa é: O encontro das mediatrizes dos lados do triângulo ABC (circuncentro).",
+    "explicacao_alternativas": {
+      "A": "O incentro é equidistante dos LADOS do triângulo, não dos vértices.",
+      "C": "O ponto médio de um lado só fica equidistante das duas extremidades desse lado (a menos que o triângulo seja retângulo nele).",
+      "D": "A altura não garante equidistância aos três vértices."
+    }
+  }
+]

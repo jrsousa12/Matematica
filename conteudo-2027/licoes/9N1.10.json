@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9N1.10_l01",
+    "habilidade": "9N1.10",
+    "titulo": "Fração geratriz de dízima periódica",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Fração geratriz é a fração que dá origem a uma dízima periódica quando dividimos o numerador pelo denominador."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Dízima periódica simples",
+        "enunciado": "Encontre a fração geratriz de 0,444...",
+        "passos": [
+          "Chamamos a dízima de x: x = [[0,444...]]",
+          "Como o período tem 1 algarismo (4), multiplicamos por 10: 10x = [[4,444...]]",
+          "Subtraímos as duas equações: 10x − x = 4,444... − 0,444... → 9x = [[4]]",
+          "Resposta: [[4/9]]."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Dízima periódica composta",
+        "enunciado": "Encontre a fração geratriz de 0,1666...",
+        "passos": [
+          "O algarismo 1 antes do período é o antiperíodo (1 casa) e o 6 é o período (1 casa).",
+          "No numerador, fazemos (parte até o primeiro período) menos (antiperíodo): 16 − 1 = [[15]].",
+          "No denominador, colocamos um 9 para o período e um 0 para o antiperíodo: [[90]].",
+          "Resposta: 15/90, que simplificada por 15 é [[1/6]]."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Escrever 0,333... = 3/10 ou colocar apenas 9 no denominador de dízimas compostas como 0,1666...",
+        "certo": "Cada algarismo do período gera um 9 no denominador, e cada algarismo do antiperíodo (após a vírgula) gera um 0."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual é a fração geratriz irredutível de 0,666...?",
+          "alternativas": [
+            "6/10",
+            "2/3",
+            "3/5",
+            "6/99"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! 0,666... = 6/9, que simplificado por 3 resulta em 2/3.",
+          "explicacao_erro": "A resposta certa é 2/3. Como o período tem 1 algarismo, 0,666... = 6/9 = 2/3.",
+          "explicacao_alternativas": {
+            "A": "6/10 = 0,6 (decimal exato, não dízima).",
+            "C": "3/5 = 0,6 (decimal exato).",
+            "D": "99 no denominador só aparece quando o período tem 2 algarismos."
+          }
+        },
+        "dica": "Coloque o algarismo que se repete sobre 9 e simplifique a fração."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Dízima simples: denominador tem tantos noves quantos forem os algarismos do período.",
+        "Dízima composta: numerador é a parte até o 1º período menos a parte que não se repete.",
+        "No denominador da composta: um 9 por algarismo do período seguido de um 0 por antiperíodo.",
+        "Sempre simplifique a fração geratriz até a forma irredutível."
+      ],
+      "exemplo": {
+        "enunciado": "Qual é a fração geratriz de 1,222...?",
+        "resposta": "1 + 2/9 = 11/9 (ou (12 − 1)/9 = 11/9)."
+      },
+      "cuidado": "Se a dízima tiver parte inteira diferente de zero, inclua-a na subtração ou some-a no final."
+    },
+    "leia_mais": [
+      "Uma consequência curiosa das frações geratrizes acontece com a dízima 0,999... Aplicando o método algébrico: se x = 0,999..., então 10x = 9,999... Subtraindo, temos 9x = 9, o que dá x = 1. Ou seja, 0,999... e 1 representam exatamente o mesmo número real!",
+      "Você também pode conferir sua resposta fazendo a divisão na mão ou na calculadora: ao dividir o numerador pelo denominador da fração geratriz encontrada, os algarismos após a vírgula devem reproduzir exatamente a dízima original."
+    ]
+  }
+]

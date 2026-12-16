@@ -1,0 +1,76 @@
+[
+  {
+    "id": "9A1.4_l01",
+    "habilidade": "9A1.4",
+    "titulo": "Expressões algébricas equivalentes",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Duas expressões algébricas são equivalentes quando produzem sempre o mesmo resultado para qualquer valor atribuído às variáveis, mesmo escritas de formas diferentes."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Reduzindo termos semelhantes",
+        "enunciado": "Simplifique a expressão 5x + 3y − 2x + y.",
+        "passos": [
+          "Agrupamos os termos com a mesma parte literal: (5x − 2x) + (3y + 1y).",
+          "Operamos apenas os coeficientes: (5 − 2)x + (3 + 1)y = [[3]]x + [[4]]y.",
+          "Resposta: 3x + 4y."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Propriedade distributiva",
+        "enunciado": "Encontre uma expressão equivalente a 3(2x − 4) + 5x.",
+        "passos": [
+          "Aplicamos a distributiva multiplicando 3 por cada termo: 3·2x − 3·4 + 5x = [[6]]x − [[12]] + 5x.",
+          "Somamos os termos semelhantes em x: (6 + 5)x − 12 = [[11]]x − 12.",
+          "Resposta: 11x − 12."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Somar termos que não são semelhantes, como escrever 3x + 4y = 7xy, ou esquecer de multiplicar o segundo termo na distributiva.",
+        "certo": "Só somamos coeficientes de termos com exatamente as mesmas letras e expoentes; na distributiva, multiplique todos os termos dentro dos parênteses."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual expressão é equivalente a <strong>4(x + 3) − 2x</strong>?",
+          "alternativas": [
+            "2x + 3",
+            "2x + 12",
+            "6x + 12",
+            "4x + 10"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! Aplicando a distributiva: 4x + 12 − 2x = 2x + 12.",
+          "explicacao_erro": "A resposta certa é 2x + 12, pois 4(x + 3) = 4x + 12 e 4x − 2x = 2x.",
+          "explicacao_alternativas": {
+            "A": "Faltou multiplicar o 3 pelo 4 na distributiva.",
+            "C": "O sinal antes do 2x é de subtração (4x − 2x = 2x), não soma.",
+            "D": "Não podemos juntar 12 com −2x, pois 12 não tem x."
+          }
+        },
+        "dica": "Multiplique o 4 por x e por 3 primeiro, depois junte os termos que têm x."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Termos semelhantes têm exatamente a mesma parte literal (mesmas letras e expoentes).",
+        "Distributiva: a(b + c) = ab + ac e a(b − c) = ab − ac.",
+        "Fator comum em evidência faz o caminho inverso: ab + ac = a(b + c)."
+      ],
+      "exemplo": {
+        "enunciado": "Simplifique 2(a + 5) + 3a.",
+        "resposta": "2a + 10 + 3a = 5a + 10."
+      },
+      "cuidado": "Sinal negativo antes dos parênteses troca o sinal de todos os termos internos: −(x − 4) = −x + 4."
+    },
+    "leia_mais": [
+      "Saber transformar uma expressão em outra equivalente é a base para resolver equações, simplificar fórmulas e até programar computadores de forma mais rápida. Duas expressões equivalentes sempre dão o mesmo resultado se você testar qualquer número no lugar das letras.",
+      "Na geometria, calcular o perímetro de um retângulo de lados x e (x + 3) pode ser escrito como x + (x + 3) + x + (x + 3), como 2x + 2(x + 3) ou, de forma simplificada, como 4x + 6. Todas essas formas são equivalentes."
+    ]
+  }
+]

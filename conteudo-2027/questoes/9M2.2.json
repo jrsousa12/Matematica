@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9M2.2_q001",
+    "habilidade": "9M2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma praça quadrada tem <strong>35 m de lado</strong>. Qual é o seu perímetro?",
+    "alternativas": [
+      "105 m",
+      "70 m",
+      "140 m",
+      "1.225 m"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O quadrado tem 4 lados iguais: 4 × 35 = 140 m.",
+    "explicacao_erro": "A resposta certa é 140 m (4 × 35 m = 140 m).",
+    "explicacao_alternativas": {
+      "A": "105 m é a soma de apenas três lados.",
+      "B": "70 m é a soma de apenas dois lados.",
+      "D": "1.225 m² é a área (35 × 35), não o perímetro."
+    }
+  },
+  {
+    "id": "9M2.2_q002",
+    "habilidade": "9M2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadro retangular mede <strong>60 cm de largura</strong> por <strong>40 cm de altura</strong>. Quantos centímetros de moldura são necessários para contorná-lo?",
+    "alternativas": [
+      "100 cm",
+      "2.400 cm",
+      "240 cm",
+      "200 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! P = 2·(60 + 40) = 2 × 100 = 200 cm.",
+    "explicacao_erro": "A resposta certa é 200 cm (60 + 40 + 60 + 40 = 200 cm).",
+    "explicacao_alternativas": {
+      "A": "100 cm soma apenas uma largura e uma altura.",
+      "B": "2.400 cm² corresponde à área (60 × 40).",
+      "C": "2·(60 + 40) = 200, não 240."
+    }
+  },
+  {
+    "id": "9M2.2_q003",
+    "habilidade": "9M2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem lados medindo <strong>9 cm, 12 cm e 15 cm</strong>. Qual é o seu perímetro?",
+    "alternativas": [
+      "27 cm",
+      "54 cm",
+      "36 cm",
+      "108 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 9 + 12 + 15 = 36 cm.",
+    "explicacao_erro": "A resposta certa é 36 cm (9 + 12 + 15).",
+    "explicacao_alternativas": {
+      "A": "9 + 12 + 15 = 36, não 27.",
+      "B": "54 cm² é a área do triângulo (9×12 ÷ 2).",
+      "D": "108 é 9 × 12."
+    }
+  },
+  {
+    "id": "9M2.2_q004",
+    "habilidade": "9M2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma chácara retangular de <strong>50 m por 30 m</strong> será cercada com <strong>4 fios de arame farpado</strong> em toda a volta. Quantos metros de arame serão gastos?",
+    "alternativas": [
+      "160 m",
+      "320 m",
+      "480 m",
+      "640 m"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 1 volta = 2·(50 + 30) = 160 m. Com 4 fios: 4 × 160 = 640 m.",
+    "explicacao_erro": "A resposta certa é 640 m (160 m × 4 = 640 m).",
+    "explicacao_alternativas": {
+      "A": "160 m é o gasto para apenas 1 fio (1 volta).",
+      "B": "320 m seria para 2 fios.",
+      "C": "480 m seria para 3 fios."
+    }
+  },
+  {
+    "id": "9M2.2_q005",
+    "habilidade": "9M2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma sala retangular tem <strong>6,4 m de comprimento</strong> e <strong>420 cm de largura</strong>. Qual é o perímetro dessa sala, em <strong>metros</strong>?",
+    "alternativas": [
+      "21,2 m",
+      "10,6 m",
+      "852,8 m",
+      "20,2 m"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 420 cm = 4,2 m. Perímetro = 2·(6,4 + 4,2) = 2 × 10,6 = 21,2 m.",
+    "explicacao_erro": "A resposta certa é 21,2 m (420 cm = 4,2 m; 2·(6,4 + 4,2) = 21,2 m).",
+    "explicacao_alternativas": {
+      "B": "10,6 m é apenas metade do perímetro (6,4 + 4,2).",
+      "C": "Não podemos somar metros com centímetros sem converter antes.",
+      "D": "2 × 10,6 = 21,2, não 20,2."
+    }
+  },
+  {
+    "id": "9M2.2_q006",
+    "habilidade": "9M2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem perímetro de <strong>54 cm</strong> e seu comprimento é o <strong>dobro</strong> da largura. Quanto mede a <strong>largura</strong> desse retângulo?",
+    "alternativas": [
+      "18 cm",
+      "9 cm",
+      "13,5 cm",
+      "27 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Chamando a largura de x, o comprimento é 2x. Perímetro: 2(x + 2x) = 54 → 6x = 54 → x = 9 cm.",
+    "explicacao_erro": "A resposta certa é 9 cm (largura 9 cm e comprimento 18 cm: 2·(9 + 18) = 54 cm).",
+    "explicacao_alternativas": {
+      "A": "18 cm é a medida do comprimento (2x), não da largura.",
+      "C": "13,5 cm seria se os 4 lados fossem iguais (um quadrado).",
+      "D": "27 cm é metade do perímetro (largura + comprimento)."
+    }
+  },
+  {
+    "id": "9M2.2_q007",
+    "habilidade": "9M2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um trapézio isósceles tem base maior de <strong>18 cm</strong>, base menor de <strong>10 cm</strong> e perímetro total de <strong>42 cm</strong>. Quanto mede cada um dos dois lados inclinados (não paralelos)?",
+    "alternativas": [
+      "14 cm",
+      "28 cm",
+      "7 cm",
+      "8 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 18 + 10 = 28 cm. Sobram 42 − 28 = 14 cm para os dois lados iguais: 14 ÷ 2 = 7 cm cada.",
+    "explicacao_erro": "A resposta certa é 7 cm ((42 − 28) ÷ 2 = 7 cm).",
+    "explicacao_alternativas": {
+      "A": "14 cm é a soma dos dois lados inclinados juntos.",
+      "B": "28 cm é a soma das duas bases.",
+      "D": "18 + 10 + 8 + 8 = 44 cm ≠ 42 cm."
+    }
+  },
+  {
+    "id": "9M2.2_q008",
+    "habilidade": "9M2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno em formato de 'L' pode ser visto como um retângulo de <strong>20 m por 14 m</strong> do qual foi recortado um canto retangular de 6 m por 5 m. Qual é o <strong>perímetro</strong> desse terreno em L?",
+    "alternativas": [
+      "68 m",
+      "46 m",
+      "90 m",
+      "57 m"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Recortar um canto retangular não altera o perímetro: os novos lados internos compensam exatamente os pedaços retirados. Logo, P = 2·(20 + 14) = 68 m.",
+    "explicacao_erro": "A resposta certa é 68 m (o contorno em L tem o mesmo perímetro do retângulo completo 20 m × 14 m).",
+    "explicacao_alternativas": {
+      "B": "Não subtraímos o perímetro do recorte (22 m), pois a borda interna passa a fazer parte do contorno.",
+      "C": "90 m somaria o recorte de 22 m ao perímetro de 68 m.",
+      "D": "68 m é a soma exata dos 6 lados da figura em L: 20 + 14 + 14 + 5 + 6 + 9 = 68 m."
+    }
+  },
+  {
+    "id": "9M2.2_q009",
+    "habilidade": "9M2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Com um arame de <strong>72 cm</strong>, um artesão dobra e fecha um <strong>quadrado</strong>. Depois, ele desfaz o quadrado e usa exatamente o mesmo arame para formar um <strong>triângulo equilátero</strong>. Qual é a diferença entre a medida do lado do triângulo e a medida do lado do quadrado?",
+    "alternativas": [
+      "4 cm",
+      "8 cm",
+      "12 cm",
+      "6 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Lado do quadrado: 72 ÷ 4 = 18 cm. Lado do triângulo: 72 ÷ 3 = 24 cm. Diferença: 24 − 18 = 6 cm.",
+    "explicacao_erro": "A resposta certa é 6 cm (24 cm − 18 cm = 6 cm).",
+    "explicacao_alternativas": {
+      "A": "24 − 18 = 6, não 4.",
+      "B": "24 − 18 = 6, não 8.",
+      "C": "12 cm é o dobro da diferença."
+    }
+  },
+  {
+    "id": "9M2.2_q010",
+    "habilidade": "9M2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois quadrados idênticos de <strong>lado 7 cm</strong> são colocados lado a lado, colados por um lado inteiro, formando um retângulo. Qual é o <strong>perímetro</strong> desse retângulo formado?",
+    "alternativas": [
+      "56 cm",
+      "42 cm",
+      "49 cm",
+      "28 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! O retângulo formado tem comprimento 14 cm e largura 7 cm. Perímetro = 2·(14 + 7) = 42 cm (ou 6 lados externos de 7 cm).",
+    "explicacao_erro": "A resposta certa é 42 cm (os 2 lados colados ficam por dentro e não contam no contorno).",
+    "explicacao_alternativas": {
+      "A": "56 cm soma os dois perímetros separados (28 + 28), contando os 2 lados colados internos.",
+      "C": "49 cm² é a área de um dos quadrados.",
+      "D": "28 cm é o perímetro de apenas um quadrado."
+    }
+  },
+  {
+    "id": "9M2.2_q011",
+    "habilidade": "9M2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um jardim tem formato de pentágono regular com lado medindo <strong>8 m</strong>. Qual é o seu perímetro em metros?",
+    "resposta": "40",
+    "erros_previstos": [
+      {
+        "resposta": "32",
+        "motivo": "O pentágono tem 5 lados (não 4): 5 × 8 = 40 m."
+      },
+      {
+        "resposta": "48",
+        "motivo": "O pentágono tem 5 lados (6 lados é hexágono): 5 × 8 = 40 m."
+      }
+    ],
+    "explicacao_acerto": "Correto! 5 × 8 = 40 m.",
+    "explicacao_erro": "5 × 8 m = 40 m."
+  },
+  {
+    "id": "9M2.2_q012",
+    "habilidade": "9M2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um atleta dá <strong>5 voltas</strong> completas ao redor de uma quadra retangular de <strong>40 m por 20 m</strong>. Quantos metros ele corre ao todo?",
+    "resposta": "600",
+    "erros_previstos": [
+      {
+        "resposta": "120",
+        "motivo": "120 m é a distância de apenas 1 volta; multiplique por 5 voltas."
+      },
+      {
+        "resposta": "300",
+        "motivo": "2·(40 + 20) = 120 m por volta (não 60 m); 5 × 120 = 600 m."
+      }
+    ],
+    "explicacao_acerto": "Correto! 1 volta = 2·(40 + 20) = 120 m. Em 5 voltas: 5 × 120 = 600 m.",
+    "explicacao_erro": "5 × 120 m = 600 m."
+  },
+  {
+    "id": "9M2.2_q013",
+    "habilidade": "9M2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadrado tem <strong>área de 81 cm²</strong>. Qual é o seu <strong>perímetro</strong> em centímetros?",
+    "resposta": "36",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "9 cm é a medida de apenas 1 lado (√81); multiplique por 4 para achar o perímetro."
+      },
+      {
+        "resposta": "324",
+        "motivo": "Primeiro tire a raiz quadrada da área (√81 = 9 cm) para achar o lado, depois 4 × 9 = 36 cm."
+      }
+    ],
+    "explicacao_acerto": "Correto! Lado = √81 = 9 cm. Perímetro = 4 × 9 = 36 cm.",
+    "explicacao_erro": "Lado = 9 cm; perímetro = 4 × 9 = 36 cm."
+  },
+  {
+    "id": "9M2.2_q014",
+    "habilidade": "9M2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Se dobrarmos a medida do lado de um quadrado, seu perímetro também dobra.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Se o lado passa de L para 2L, o perímetro passa de 4L para 4·(2L) = 8L (o dobro).",
+    "explicacao_erro": "A afirmação é verdadeira: perímetro e lado de um quadrado são diretamente proporcionais."
+  },
+  {
+    "id": "9M2.2_q015",
+    "habilidade": "9M2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Dois retângulos que têm o mesmo perímetro têm sempre a mesma área.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: um retângulo 1×9 e um 5×5 têm ambos perímetro 20, mas áreas diferentes (9 e 25).",
+    "explicacao_erro": "A afirmação é falsa: perímetro igual não garante área igual."
+  }
+]

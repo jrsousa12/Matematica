@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9A1.8_q001",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de uma <strong>função afim</strong> f(x) = ax + b (com a ≠ 0) no plano cartesiano é sempre:",
+    "alternativas": [
+      "uma parábola.",
+      "um conjunto de pontos isolados sem alinhamento.",
+      "uma circunferência.",
+      "uma linha reta não paralela aos eixos."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Toda função do 1º grau (afim) com a ≠ 0 tem gráfico em linha reta inclinada (crescente se a > 0, decrescente se a < 0).",
+    "explicacao_erro": "A resposta certa é: uma linha reta não paralela aos eixos.",
+    "explicacao_alternativas": {
+      "A": "A parábola é o gráfico da função quadrática (2º grau).",
+      "B": "Se a função está definida nos reais, todos os pontos formam uma reta contínua.",
+      "C": "A circunferência envolve x² + y²."
+    }
+  },
+  {
+    "id": "9A1.8_q002",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das funções abaixo é uma <strong>função quadrática</strong> (do 2º grau)?",
+    "alternativas": [
+      "f(x) = 4x + 1",
+      "f(x) = −3x",
+      "f(x) = x² − 5x + 6",
+      "f(x) = 7"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A função quadrática tem a forma ax² + bx + c com a ≠ 0 (aqui a = 1).",
+    "explicacao_erro": "A resposta certa é f(x) = x² − 5x + 6.",
+    "explicacao_alternativas": {
+      "A": "f(x) = 4x + 1 é função afim (1º grau).",
+      "B": "f(x) = −3x é função linear (caso particular da função afim).",
+      "D": "f(x) = 7 é função constante."
+    }
+  },
+  {
+    "id": "9A1.8_q003",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para a função f(x) = 3x − 4, qual é o ponto em que a reta corta o <strong>eixo y</strong>?",
+    "alternativas": [
+      "(0, 3)",
+      "(3, −4)",
+      "(−4, 0)",
+      "(0, −4)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! No eixo y temos x = 0: f(0) = 3(0) − 4 = −4. O ponto é (0, −4).",
+    "explicacao_erro": "A resposta certa é (0, −4).",
+    "explicacao_alternativas": {
+      "A": "3 é o coeficiente angular (a), não o corte no eixo y.",
+      "B": "Para x = 3, f(3) = 5 ≠ −4.",
+      "C": "(−4, 0) inverte as coordenadas (x, y)."
+    }
+  },
+  {
+    "id": "9A1.8_q004",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A função f(x) = −5x + 12 é <strong>crescente</strong> ou <strong>decrescente</strong>? Por quê?",
+    "alternativas": [
+      "Crescente, porque b = 12 > 0.",
+      "Constante, porque não tem x².",
+      "Crescente, porque a = −5.",
+      "Decrescente, porque a = −5 < 0."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Na função afim f(x) = ax + b, o sinal de 'a' define o crescimento: como a = −5 < 0, a função é decrescente.",
+    "explicacao_erro": "A resposta certa é: Decrescente, porque a = −5 < 0.",
+    "explicacao_alternativas": {
+      "A": "O valor b = 12 indica apenas onde a reta corta o eixo y, não se ela sobe ou desce.",
+      "B": "Função constante teria a = 0.",
+      "C": "a = −5 negativo faz y diminuir quando x aumenta."
+    }
+  },
+  {
+    "id": "9A1.8_q005",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A parábola da função quadrática <strong>f(x) = −3x² + 6x + 2</strong> tem:",
+    "alternativas": [
+      "concavidade para cima e corta o eixo y em (0, 2).",
+      "concavidade para baixo e corta o eixo y em (0, 6).",
+      "concavidade para baixo e corta o eixo y em (0, 2).",
+      "concavidade para cima e corta o eixo y em (0, −3)."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Como a = −3 < 0, a concavidade é para baixo. Como c = 2, f(0) = 2, cortando o eixo y em (0, 2).",
+    "explicacao_erro": "A resposta certa é: concavidade para baixo e corta o eixo y em (0, 2).",
+    "explicacao_alternativas": {
+      "A": "a = −3 é negativo, logo abre para baixo.",
+      "B": "6 é o coeficiente b, não o termo independente c.",
+      "D": "−3 é o coeficiente a, e não o corte em y."
+    }
+  },
+  {
+    "id": "9A1.8_q006",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe os pares ordenados de uma função afim: (0, 2), (1, 5), (2, 8) e (3, 11). Qual é a lei de formação dessa função?",
+    "alternativas": [
+      "f(x) = 2x + 3",
+      "f(x) = 5x + 2",
+      "f(x) = 3x − 2",
+      "f(x) = 3x + 2"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Para x = 0 temos y = 2 (logo b = 2). A cada +1 em x, y aumenta +3 (logo a = 3). Portanto f(x) = 3x + 2.",
+    "explicacao_erro": "A resposta certa é f(x) = 3x + 2.",
+    "explicacao_alternativas": {
+      "A": "Troca os coeficientes a e b.",
+      "B": "Para x = 1 daria 7 em vez de 5.",
+      "C": "Para x = 0 daria −2 em vez de 2."
+    }
+  },
+  {
+    "id": "9A1.8_q007",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o <strong>zero (ou raiz)</strong> da função afim <strong>f(x) = 2x − 10</strong>?",
+    "alternativas": [
+      "−10",
+      "−5",
+      "5",
+      "10"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O zero da função é o valor de x que zera f(x): 2x − 10 = 0 => 2x = 10 => x = 5.",
+    "explicacao_erro": "A resposta certa é 5 (2(5) − 10 = 0).",
+    "explicacao_alternativas": {
+      "A": "−10 é o valor de f(0) (corte no eixo y), não o zero da função.",
+      "B": "−5 daria 2(−5) − 10 = −20 ≠ 0.",
+      "D": "10 daria 2(10) − 10 = 10 ≠ 0."
+    }
+  },
+  {
+    "id": "9A1.8_q008",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dada a função quadrática <strong>f(x) = x² − 4x + 3</strong>, para quais valores de x temos <strong>f(x) = 0</strong> (zeros da função)?",
+    "alternativas": [
+      "1 e 3",
+      "−1 e −3",
+      "0 e 3",
+      "1 e 4"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! x² − 4x + 3 = 0 tem Δ = 16 − 12 = 4, logo x = (4 ± 2)/2 => x₁ = 3 e x₂ = 1.",
+    "explicacao_erro": "A resposta certa é 1 e 3.",
+    "explicacao_alternativas": {
+      "B": "f(−1) = 1 + 4 + 3 = 8 ≠ 0.",
+      "C": "f(0) = 3 ≠ 0.",
+      "D": "f(4) = 16 − 16 + 3 = 3 ≠ 0."
+    }
+  },
+  {
+    "id": "9A1.8_q009",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma tabela apresenta os seguintes valores de uma função: x = −2 → y = 4; x = −1 → y = 1; x = 0 → y = 0; x = 1 → y = 1; x = 2 → y = 4. Qual função representa essa tabela?",
+    "alternativas": [
+      "f(x) = 2x",
+      "f(x) = x²",
+      "f(x) = x + 2",
+      "f(x) = −x²"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Cada valor de y é exatamente o quadrado de x: (−2)² = 4, (−1)² = 1, 0² = 0, 1² = 1, 2² = 4.",
+    "explicacao_erro": "A resposta certa é f(x) = x².",
+    "explicacao_alternativas": {
+      "A": "Para x = −1, 2(−1) = −2 ≠ 1.",
+      "C": "Para x = 0, 0 + 2 = 2 ≠ 0.",
+      "D": "Para x = 2, −(2²) = −4 ≠ 4."
+    }
+  },
+  {
+    "id": "9A1.8_q010",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma reta passa pelos pontos (0, 6) e (3, 0). Qual é a lei da função afim correspondente?",
+    "alternativas": [
+      "f(x) = 2x + 6",
+      "f(x) = −2x + 6",
+      "f(x) = −3x + 6",
+      "f(x) = 6x − 2"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Como passa por (0, 6), b = 6. Usando (3, 0): 3a + 6 = 0 => a = −2. Logo f(x) = −2x + 6.",
+    "explicacao_erro": "A resposta certa é f(x) = −2x + 6.",
+    "explicacao_alternativas": {
+      "A": "Para x = 3, 2(3) + 6 = 12 ≠ 0.",
+      "C": "Para x = 3, −3(3) + 6 = −3 ≠ 0.",
+      "D": "Para x = 0, daria −2 ≠ 6."
+    }
+  },
+  {
+    "id": "9A1.8_q011",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quais são as coordenadas do <strong>vértice</strong> da parábola <strong>f(x) = x² − 6x + 5</strong>?",
+    "alternativas": [
+      "(3, −4)",
+      "(−3, 32)",
+      "(3, 4)",
+      "(6, 5)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O x do vértice é x_v = −b / (2a) = 6 / 2 = 3. O y do vértice é f(3) = 3² − 6(3) + 5 = 9 − 18 + 5 = −4. Vértice: (3, −4).",
+    "explicacao_erro": "A resposta certa é (3, −4).",
+    "explicacao_alternativas": {
+      "B": "Erra o sinal de x_v = −b/(2a) (que é +3, não −3).",
+      "C": "9 − 18 + 5 = −4, não +4.",
+      "D": "(6, 5) não é o ponto de mínimo da parábola."
+    }
+  },
+  {
+    "id": "9A1.8_q012",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma função afim f(x) = ax + b satisfaz <strong>f(1) = 4</strong> e <strong>f(3) = 10</strong>. Quanto vale <strong>f(5)</strong>?",
+    "alternativas": [
+      "14",
+      "16",
+      "18",
+      "20"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! De x = 1 para x = 3 (+2 unidades), y subiu de 4 para 10 (+6 unidades). Então a = 6 ÷ 2 = 3. De x = 3 para x = 5 (+2 unidades), y sobe mais 6: 10 + 6 = 16 (lei: f(x) = 3x + 1).",
+    "explicacao_erro": "A resposta certa é 16 (f(x) = 3x + 1 => f(5) = 16).",
+    "explicacao_alternativas": {
+      "A": "14 usa taxa a = 2.",
+      "C": "18 usa taxa a = 4.",
+      "D": "20 dobra f(3) sem verificar a linearidade."
+    }
+  },
+  {
+    "id": "9A1.8_q013",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma função quadrática f(x) = ax² + bx + c, sabe-se que a parábola corta o eixo x em <strong>x = 2</strong> e <strong>x = 6</strong>, e tem vértice em <strong>(4, −4)</strong>. Qual é a sua lei de formação?",
+    "alternativas": [
+      "f(x) = x² − 8x + 12",
+      "f(x) = −x² + 8x − 12",
+      "f(x) = x² + 8x + 12",
+      "f(x) = 2x² − 16x + 24"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Como o vértice (4, −4) está abaixo do eixo x, a parábola abre para cima (a > 0). Na forma fatorada: f(x) = a(x − 2)(x − 6). Para x = 4: −4 = a(2)(−2) = −4a => a = 1. Logo f(x) = (x − 2)(x − 6) = x² − 8x + 12.",
+    "explicacao_erro": "A resposta certa é f(x) = x² − 8x + 12.",
+    "explicacao_alternativas": {
+      "B": "Para x = 4 daria +4 em vez de −4.",
+      "C": "As raízes de x² + 8x + 12 são −2 e −6, não 2 e 6.",
+      "D": "Para x = 4 daria −8 em vez de −4."
+    }
+  },
+  {
+    "id": "9A1.8_q014",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em qual ponto do plano cartesiano as retas das funções <strong>f(x) = 2x + 1</strong> e <strong>g(x) = −x + 7</strong> se interceptam?",
+    "alternativas": [
+      "(2, 5)",
+      "(3, 7)",
+      "(1, 3)",
+      "(2, 9)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Igualamos 2x + 1 = −x + 7 => 3x = 6 => x = 2. Substituindo: f(2) = 2(2) + 1 = 5 (e g(2) = −2 + 7 = 5). Ponto (2, 5).",
+    "explicacao_erro": "A resposta certa é (2, 5).",
+    "explicacao_alternativas": {
+      "B": "f(3) = 7, mas g(3) = 4 ≠ 7.",
+      "C": "f(1) = 3, mas g(1) = 6 ≠ 3.",
+      "D": "Para x = 2, nenhuma das duas dá 9."
+    }
+  },
+  {
+    "id": "9A1.8_q015",
+    "habilidade": "9A1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para que a parábola <strong>f(x) = x² − 6x + k</strong> toque o eixo x em <strong>apenas um único ponto</strong> (tangente ao eixo x), qual deve ser o valor de k?",
+    "alternativas": [
+      "3",
+      "6",
+      "9",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Tocar o eixo x em 1 único ponto significa Δ = 0: (−6)² − 4(1)(k) = 0 => 36 − 4k = 0 => k = 9.",
+    "explicacao_erro": "A resposta certa é 9 (Δ = 36 − 4k = 0 => k = 9).",
+    "explicacao_alternativas": {
+      "A": "k = 3 dá Δ = 36 − 12 = 24 > 0 (2 pontos de corte).",
+      "B": "k = 6 dá Δ = 36 − 24 = 12 > 0 (2 pontos de corte).",
+      "D": "k = 12 dá Δ = 36 − 48 = −12 < 0 (não toca o eixo x)."
+    }
+  }
+]

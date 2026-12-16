@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9G2.6_q001",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Três retas paralelas r, s e t são cortadas por duas transversais. Na primeira transversal os segmentos medem 3 cm e 6 cm; na segunda medem 5 cm e x. Qual é o valor de x?",
+    "alternativas": [
+      "8 cm",
+      "15 cm",
+      "12 cm",
+      "10 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Pelo Teorema de Tales, 3 / 6 = 5 / x => 3x = 30 => x = 10 cm.",
+    "explicacao_erro": "A resposta certa é 10 cm (3 / 6 = 5 / x => x = 10 cm).",
+    "explicacao_alternativas": {
+      "A": "8 cm soma 3 ao 5 (5 + 3), ignorando que a razão é multiplicativa (×2).",
+      "B": "15 cm seria o triplo de 5, mas 6 é o dobro de 3.",
+      "C": "12 cm é o dobro de 6, sem relacionar com o 5."
+    }
+  },
+  {
+    "id": "9G2.6_q002",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O Teorema de Tales afirma que um feixe de retas paralelas cortado por duas retas transversais determina:",
+    "alternativas": [
+      "segmentos proporcionais.",
+      "segmentos sempre iguais em todas as transversais.",
+      "ângulos sempre iguais a 90°.",
+      "triângulos equiláteros."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! As razões entre os comprimentos dos segmentos correspondentes nas duas transversais são iguais.",
+    "explicacao_erro": "A resposta certa é: segmentos proporcionais.",
+    "explicacao_alternativas": {
+      "B": "Se uma transversal for mais inclinada que a outra, seus segmentos são maiores, porém proporcionais.",
+      "C": "As transversais podem formar quaisquer ângulos com as paralelas.",
+      "D": "Paralelas e transversais formam trapézios e segmentos, não necessariamente triângulos equiláteros."
+    }
+  },
+  {
+    "id": "9G2.6_q003",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma prateleira possui três tábuas horizontais paralelas sustentadas por dois suportes laterais inclinados. No suporte esquerdo, os vãos entre as tábuas medem 20 cm e 30 cm. No suporte direito, o vão superior mede 24 cm. Quanto mede o vão inferior direito?",
+    "alternativas": [
+      "34 cm",
+      "45 cm",
+      "40 cm",
+      "36 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Pela proporção 20 / 30 = 24 / x => 20x = 720 => x = 36 cm.",
+    "explicacao_erro": "A resposta certa é 36 cm (20 / 30 = 24 / x => x = 36 cm).",
+    "explicacao_alternativas": {
+      "A": "34 cm soma apenas 10 cm ao 24, confundindo proporção com diferença.",
+      "B": "45 cm manteria razão 24 : 45, diferente de 20 : 30.",
+      "C": "40 cm não mantém a razão 2 : 3."
+    }
+  },
+  {
+    "id": "9G2.6_q004",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo ABC, uma reta paralela ao lado BC corta AB em D e AC em E. Sabendo que AD = 4, DB = 8 e AE = 3, quanto mede EC?",
+    "alternativas": [
+      "6",
+      "4",
+      "7",
+      "9"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Pelo Teorema de Tales no triângulo, AD / DB = AE / EC => 4 / 8 = 3 / EC => EC = 6.",
+    "explicacao_erro": "A resposta certa é 6 (4 / 8 = 3 / EC => EC = 6).",
+    "explicacao_alternativas": {
+      "B": "4 repete a medida de AD sem aplicar a proporção.",
+      "C": "7 resulta de somar 4 (8 − 4) ao 3.",
+      "D": "9 seria o triplo de 3, mas DB é apenas o dobro de AD."
+    }
+  },
+  {
+    "id": "9G2.6_q005",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um feixe de retas paralelas é cortado por duas transversais. Na primeira transversal temos segmentos de 5 cm e 15 cm. Se na segunda transversal o menor segmento mede 4 cm, quanto mede o maior?",
+    "alternativas": [
+      "8 cm",
+      "10 cm",
+      "14 cm",
+      "12 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 15 é o triplo de 5, portanto o maior segmento da segunda transversal também é o triplo de 4: 4 × 3 = 12 cm.",
+    "explicacao_erro": "A resposta certa é 12 cm (5 / 15 = 4 / x => x = 12 cm).",
+    "explicacao_alternativas": {
+      "A": "8 cm é apenas o dobro de 4 cm.",
+      "B": "10 cm resulta de somar 6 em vez de multiplicar por 3.",
+      "C": "14 cm resulta de subtrair 1 do 15 (diferença entre 5 e 4)."
+    }
+  },
+  {
+    "id": "9G2.6_q006",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Três retas paralelas determinam em uma transversal segmentos de medidas 6 cm e 9 cm. Na outra transversal, o segmento total (soma dos dois trechos correspondentes) mede 20 cm. Quanto mede o menor trecho dessa segunda transversal?",
+    "alternativas": [
+      "8 cm",
+      "6 cm",
+      "10 cm",
+      "12 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Na primeira transversal, o total é 6 + 9 = 15 cm. Usando parte / todo: 6 / 15 = x / 20 => 15x = 120 => x = 8 cm.",
+    "explicacao_erro": "A resposta certa é 8 cm (6 / 15 = x / 20 => x = 8 cm).",
+    "explicacao_alternativas": {
+      "B": "6 cm é o segmento da primeira transversal.",
+      "C": "10 cm dividiria 20 ao meio, mas os trechos não são iguais.",
+      "D": "12 cm é a medida do trecho maior (20 − 8 = 12 cm)."
+    }
+  },
+  {
+    "id": "9G2.6_q007",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Três lotes vizinhos têm frentes voltadas para a Rua A e fundos voltados para a Rua B, com divisas laterais paralelas entre si. Na Rua A, as frentes medem 10 m, 15 m e 25 m. Se a frente total dos três lotes na Rua B mede 60 m, quanto mede a frente do maior lote na Rua B?",
+    "alternativas": [
+      "25 m",
+      "28 m",
+      "35 m",
+      "30 m"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O total na Rua A é 10 + 15 + 25 = 50 m. Pela proporção, 25 / 50 = x / 60 => 1/2 = x / 60 => x = 30 m.",
+    "explicacao_erro": "A resposta certa é 30 m (25 / 50 = x / 60 => x = 30 m).",
+    "explicacao_alternativas": {
+      "A": "25 m é a medida na Rua A, não na Rua B.",
+      "B": "28 m não mantém a razão 60/50 = 1,2.",
+      "C": "35 m somaria 10 m ao 25 m, mas a soma das frentes na Rua B é 60 m (12 + 18 + 30 = 60)."
+    }
+  },
+  {
+    "id": "9G2.6_q008",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um feixe de paralelas cortado por duas transversais, os segmentos na primeira medem (x + 1) e 4, e os correspondentes na segunda medem 9 e 6. Qual é o valor de x?",
+    "alternativas": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Temos (x + 1) / 4 = 9 / 6 => 6(x + 1) = 36 => x + 1 = 6 => x = 5.",
+    "explicacao_erro": "A resposta certa é 5, pois (x + 1) / 4 = 9 / 6 dá x + 1 = 6, logo x = 5.",
+    "explicacao_alternativas": {
+      "A": "3 daria segmento 4, resultando em 4/4 = 1 ≠ 9/6.",
+      "C": "6 é o valor de (x + 1), e não de x.",
+      "D": "7 daria segmento 8, e 8/4 = 2 ≠ 1,5."
+    }
+  },
+  {
+    "id": "9G2.6_q009",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Duas retas transversais se cruzam entre duas retas paralelas (formando uma figura em 'ampulheta' ou 'X'). No triângulo superior os trechos das transversais medem 4 cm e 6 cm; no triângulo inferior o trecho correspondente ao de 4 cm mede 10 cm. Quanto mede o outro trecho inferior?",
+    "alternativas": [
+      "12 cm",
+      "15 cm",
+      "16 cm",
+      "24 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Pela proporcionalidade nas transversais, 4 / 10 = 6 / x => 4x = 60 => x = 15 cm.",
+    "explicacao_erro": "A resposta certa é 15 cm (4 / 10 = 6 / x => x = 15 cm).",
+    "explicacao_alternativas": {
+      "A": "12 cm é apenas o dobro de 6 cm (mas 10 não é o dobro de 4).",
+      "C": "16 cm soma 10 + 6 sem aplicar a proporção.",
+      "D": "24 cm multiplica 6 × 4 diretamente."
+    }
+  },
+  {
+    "id": "9G2.6_q010",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo PQR, os pontos S e T pertencem aos lados PQ e PR, respectivamente. Sabe-se que PS = 6, SQ = 9, PT = 8 e TR = 12. Podemos concluir que ST é paralelo a QR?",
+    "alternativas": [
+      "Sim, porque 6 / 9 = 8 / 12 = 2 / 3.",
+      "Não, porque 6 + 9 ≠ 8 + 12.",
+      "Sim, porque 9 − 6 = 12 − 8.",
+      "Não, porque os segmentos não têm a mesma medida."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Pela recíproca do Teorema de Tales, como PS / SQ = PT / TR (ambos valem 2/3), a reta ST é paralela a QR.",
+    "explicacao_erro": "A resposta certa é: Sim, porque 6 / 9 = 8 / 12 = 2 / 3.",
+    "explicacao_alternativas": {
+      "B": "Os lados do triângulo não precisam ter a mesma soma para haver paralelismo.",
+      "C": "9 − 6 = 3 e 12 − 8 = 4 (não são iguais), e paralelismo depende de razão, não de diferença.",
+      "D": "Não precisam ser iguais; precisam apenas ser proporcionais."
+    }
+  },
+  {
+    "id": "9G2.6_q011",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Três retas paralelas são cortadas por duas transversais. Na primeira, os segmentos medem x e (x + 4). Na segunda, os segmentos correspondentes medem 4 e 6. Qual é o valor de x?",
+    "alternativas": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Montamos x / (x + 4) = 4 / 6 = 2 / 3. Multiplicando cruzado: 3x = 2(x + 4) => 3x = 2x + 8 => x = 8.",
+    "explicacao_erro": "A resposta certa é 8, pois x / (x + 4) = 4 / 6 resulta em 3x = 2x + 8, logo x = 8.",
+    "explicacao_alternativas": {
+      "A": "4 daria 4 / 8 = 1/2, diferente de 4 / 6 = 2/3.",
+      "B": "6 daria 6 / 10 = 3/5, diferente de 2/3.",
+      "D": "12 é o valor de (x + 4), e não de x."
+    }
+  },
+  {
+    "id": "9G2.6_q012",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma escada de pintor aberta forma um triângulo com o chão, e possui uma trava horizontal paralela ao piso ligando os dois lados a 1/4 da altura a partir do topo. Se cada perna da escada mede 2,4 m no total, a que distância do topo da escada (ao longo da perna) está presa a trava?",
+    "alternativas": [
+      "0,4 m",
+      "0,6 m",
+      "1,2 m",
+      "1,8 m"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Pelo Teorema de Tales, uma paralela a 1/4 da altura divide as pernas na mesma razão: (1/4) × 2,4 = 0,6 m a partir do topo.",
+    "explicacao_erro": "A resposta certa é 0,6 m (1/4 de 2,4 m = 0,6 m).",
+    "explicacao_alternativas": {
+      "A": "0,4 m seria 1/6 de 2,4 m.",
+      "C": "1,2 m corresponderia à metade da altura (1/2).",
+      "D": "1,8 m é a distância restante da trava até o chão (2,4 − 0,6 = 1,8 m)."
+    }
+  },
+  {
+    "id": "9G2.6_q013",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quatro retas paralelas determinam na transversal t1 três segmentos de medidas 2 cm, 3 cm e 5 cm. Na transversal t2, o maior dos três segmentos correspondentes mede 15 cm. Qual é o comprimento total determinado pelas quatro paralelas em t2?",
+    "alternativas": [
+      "20 cm",
+      "25 cm",
+      "30 cm",
+      "45 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A razão entre t2 e t1 é 15 ÷ 5 = 3. Como o total em t1 é 2 + 3 + 5 = 10 cm, o total em t2 é 10 × 3 = 30 cm.",
+    "explicacao_erro": "A resposta certa é 30 cm (razão k = 15 ÷ 5 = 3; total = (2 + 3 + 5) × 3 = 30 cm).",
+    "explicacao_alternativas": {
+      "A": "20 cm usa razão 2 em vez de 3.",
+      "B": "25 cm soma apenas 15 + 10 sem multiplicar os outros trechos por 3.",
+      "D": "45 cm multiplica 15 por 3."
+    }
+  },
+  {
+    "id": "9G2.6_q014",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um feixe de três paralelas, os segmentos em uma transversal medem (2x − 1) e 5. Na outra transversal, os segmentos correspondentes medem 9 e 3. Qual é o valor de x?",
+    "alternativas": [
+      "6",
+      "7",
+      "8",
+      "15"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Pela proporção (2x − 1) / 5 = 9 / 3 = 3, temos 2x − 1 = 15 => 2x = 16 => x = 8.",
+    "explicacao_erro": "A resposta certa é 8, pois (2x − 1) / 5 = 3 => 2x − 1 = 15 => x = 8.",
+    "explicacao_alternativas": {
+      "A": "6 daria 2(6) − 1 = 11, e 11/5 ≠ 3.",
+      "B": "7 resulta de fazer 2x = 14 (esquecendo de somar 1 ao passar −1 para o outro lado).",
+      "D": "15 é o valor de (2x − 1), e não de x."
+    }
+  },
+  {
+    "id": "9G2.6_q015",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um trapézio ABCD tem bases paralelas AB e CD. As diagonais AC e BD cruzam-se no ponto P. Se AP = 6 cm, PC = 9 cm e BP = 8 cm, qual é a medida da diagonal BD?",
+    "alternativas": [
+      "12 cm",
+      "16 cm",
+      "20 cm",
+      "24 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Os triângulos APB e CPD são semelhantes (e seguem Tales nas paralelas AB e CD): AP / PC = BP / PD => 6 / 9 = 8 / PD => PD = 12 cm. Logo BD = BP + PD = 8 + 12 = 20 cm.",
+    "explicacao_erro": "A resposta certa é 20 cm (PD = 12 cm, então BD = 8 + 12 = 20 cm).",
+    "explicacao_alternativas": {
+      "A": "12 cm é apenas a medida de PD, faltando somar BP = 8 cm.",
+      "B": "16 cm seria se P dividisse BD ao meio.",
+      "D": "24 cm usa razão errada para PD (16 + 8)."
+    }
+  }
+]

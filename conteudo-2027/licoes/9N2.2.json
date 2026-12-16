@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9N2.2_l01",
+    "habilidade": "9N2.2",
+    "titulo": "Contagem e princípio multiplicativo",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Pelo Princípio Fundamental da Contagem (princípio multiplicativo), quando uma escolha é feita em etapas independentes, multiplicamos a quantidade de opções de cada etapa."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Combinando roupas",
+        "enunciado": "Clara tem 4 camisetas, 3 calças e 2 pares de tênis. De quantas maneiras diferentes ela pode se vestir usando 1 camiseta, 1 calça e 1 par de tênis?",
+        "passos": [
+          "Etapa 1 (camiseta): [[4]] opções.",
+          "Etapa 2 (calça): [[3]] opções.",
+          "Etapa 3 (tênis): [[2]] opções.",
+          "Multiplicamos tudo: 4 × 3 × 2 = [[24]].",
+          "Resposta: 24 maneiras diferentes."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Senhas com algarismos distintos",
+        "enunciado": "Quantos números de 3 algarismos distintos podemos formar com os dígitos 1, 2, 3, 4 e 5?",
+        "passos": [
+          "Para a 1ª posição (centena), há [[5]] opções.",
+          "Como não pode repetir, para a 2ª posição restam [[4]] opções.",
+          "Para a 3ª posição restam [[3]] opções.",
+          "Multiplicamos: 5 × 4 × 3 = [[60]].",
+          "Resposta: 60 números."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Somar as opções das etapas (4 + 3 + 2 = 9) em vez de multiplicar (4 × 3 × 2 = 24).",
+        "certo": "Quando precisamos escolher 'uma coisa E outra coisa', multiplicamos. Só somamos quando os casos são alternativos ('ou')."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Uma lanchonete oferece <strong>3 tipos de pão</strong>, <strong>4 tipos de recheio</strong> e <strong>2 tipos de molho</strong>. Quantos sanduíches diferentes podem ser montados com 1 pão, 1 recheio e 1 molho?",
+          "alternativas": [
+            "9",
+            "12",
+            "24",
+            "14"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! 3 × 4 × 2 = 24 combinações possíveis.",
+          "explicacao_erro": "A resposta certa é 24, obtida multiplicando 3 × 4 × 2.",
+          "explicacao_alternativas": {
+            "A": "9 é a soma (3 + 4 + 2), mas pelo princípio multiplicativo devemos multiplicar.",
+            "B": "12 considera apenas pão e recheio, faltou multiplicar pelos 2 molhos.",
+            "D": "3 × 4 × 2 = 24, não 14."
+          }
+        },
+        "dica": "Multiplique o número de opções de pão, recheio e molho."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Princípio multiplicativo: multiplique as escolhas de cada etapa sucessiva.",
+        "Com repetição permitida: o número de opções se mantém igual nas etapas.",
+        "Sem repetição (distintos): diminua 1 opção a cada etapa já preenchida."
+      ],
+      "exemplo": {
+        "enunciado": "Quantas placas com 2 letras (26 opções) e 1 dígito (10 opções) existem?",
+        "resposta": "26 × 26 × 10 = 6.760 placas."
+      },
+      "cuidado": "Se houver restrição (como 'algarismos distintos' ou 'terminar em par'), preencha primeiro a posição com restrição."
+    },
+    "leia_mais": [
+      "O princípio multiplicativo explica por que senhas mais longas ou com mistura de letras e números são muito mais seguras contra invasões: adicionar apenas um caractere multiplica por dezenas de vezes o total de combinações.",
+      "No Brasil, a placa Mercosul (4 letras e 3 algarismos, no padrão LLLNLNN) permite 26⁴ × 10³ = 456.976.000 combinações possíveis — quase meio bilhão de veículos sem repetir!"
+    ]
+  }
+]

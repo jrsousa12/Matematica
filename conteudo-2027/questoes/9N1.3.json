@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9N1.3_q001",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual dos números abaixo é um número irracional?",
+    "alternativas": [
+      "0,5",
+      "√3",
+      "−4",
+      "√25"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Como 3 não é quadrado perfeito, √3 é um decimal infinito e não periódico.",
+    "explicacao_erro": "A resposta certa é √3, pois sua representação decimal é infinita e não periódica.",
+    "explicacao_alternativas": {
+      "A": "0,5 = 1/2, que é racional.",
+      "C": "Todo número inteiro é racional (−4 = −4/1).",
+      "D": "√25 = 5, que é um número inteiro e racional."
+    }
+  },
+  {
+    "id": "9N1.3_q002",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual alternativa apresenta apenas números racionais?",
+    "alternativas": [
+      "π, 0,25 e 7",
+      "−3, <span class=\"frac\"><span>2</span><span>5</span></span> e 0,333...",
+      "√2, 4 e 1,5",
+      "√5, −1 e π"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Inteiros, frações e dízimas periódicas pertencem ao conjunto dos números racionais.",
+    "explicacao_erro": "A resposta certa é −3, 2/5 e 0,333..., pois todos podem ser escritos como fração de inteiros.",
+    "explicacao_alternativas": {
+      "A": "O número π é irracional.",
+      "C": "√2 é irracional.",
+      "D": "Tanto √5 quanto π são irracionais."
+    }
+  },
+  {
+    "id": "9N1.3_q003",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na aula de matemática, a professora escreveu no quadro os números <strong>0,75</strong>, <strong>√49</strong>, <strong>π</strong> e <strong>−8</strong>. Quantos desses números são racionais?",
+    "alternativas": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 0,75 (3/4), √49 (7) e −8 (−8/1) são racionais; apenas π é irracional.",
+    "explicacao_erro": "A resposta certa é 3: são racionais 0,75, √49 (= 7) e −8.",
+    "explicacao_alternativas": {
+      "A": "√49 = 7 e −8 também são racionais, além de 0,75.",
+      "B": "Lembre que √49 é exata (= 7), então também é racional.",
+      "C": "O número π é irracional, portanto não entra na contagem."
+    }
+  },
+  {
+    "id": "9N1.3_q004",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Considere o número <strong>0,101001000100001...</strong>, em que a quantidade de zeros entre os algarismos 1 aumenta sempre em uma unidade. Esse número é:",
+    "alternativas": [
+      "racional, pois termina com reticências.",
+      "racional, pois só usa os algarismos 0 e 1.",
+      "racional, pois é uma dízima periódica simples.",
+      "irracional, pois é infinito e não tem bloco que se repete."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Apesar de ter uma regra de formação clara, nenhum bloco de algarismos se repete periodicamente.",
+    "explicacao_erro": "A resposta certa é irracional, pois suas casas decimais são infinitas e não formam período.",
+    "explicacao_alternativas": {
+      "A": "Reticências indicam infinidade, que pode ser periódica (racional) ou não periódica (irracional).",
+      "B": "A quantidade de algarismos usados não define se o número é racional.",
+      "C": "Em uma dízima periódica, o mesmo bloco se repete exatamente igual, o que não ocorre aqui."
+    }
+  },
+  {
+    "id": "9N1.3_q005",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno quadrado tem área de <strong>20 m²</strong>. A medida do lado desse terreno, em metros, é representada por um número:",
+    "alternativas": [
+      "irracional, entre 4 e 5.",
+      "racional inteiro, igual a 10.",
+      "racional decimal exato, igual a 4,5.",
+      "irracional, entre 5 e 6."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O lado mede √20 m. Como 16 < 20 < 25, temos 4 < √20 < 5, e 20 não é quadrado perfeito.",
+    "explicacao_erro": "A resposta certa é irracional, entre 4 e 5, pois o lado mede √20 m e 4² = 16 < 20 < 25 = 5².",
+    "explicacao_alternativas": {
+      "B": "10 × 10 = 100 m², não 20 m².",
+      "C": "4,5² = 20,25, que é maior que 20.",
+      "D": "5² = 25 já ultrapassa 20."
+    }
+  },
+  {
+    "id": "9N1.3_q006",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das raízes abaixo representa um número racional?",
+    "alternativas": [
+      "√12",
+      "³√27",
+      "√18",
+      "³√10"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Como 3³ = 27, temos ³√27 = 3, que é um número inteiro e racional.",
+    "explicacao_erro": "A resposta certa é ³√27, pois vale 3 (um número racional).",
+    "explicacao_alternativas": {
+      "A": "12 não é quadrado perfeito, logo √12 é irracional.",
+      "C": "18 não é quadrado perfeito, logo √18 é irracional.",
+      "D": "10 não é cubo perfeito, logo ³√10 é irracional."
+    }
+  },
+  {
+    "id": "9N1.3_q007",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para calcular o comprimento de uma roda circular de raio 5 cm, Lucas usou a fórmula <em>C</em> = 2π<em>r</em> e encontrou <strong>10π cm</strong>. Esse resultado exato é um número:",
+    "alternativas": [
+      "racional exato.",
+      "inteiro positivo.",
+      "irracional.",
+      "dízima periódica."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Multiplicar um racional não nulo (10) por um irracional (π) resulta sempre em um número irracional.",
+    "explicacao_erro": "A resposta certa é irracional, pois 10π mantém a parte decimal infinita e não periódica de π.",
+    "explicacao_alternativas": {
+      "A": "Apenas aproximações como 31,4 cm são racionais; o valor exato 10π é irracional.",
+      "B": "10π ≈ 31,4159..., não é inteiro.",
+      "D": "π não possui período repetitivo."
+    }
+  },
+  {
+    "id": "9N1.3_q008",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das expressões abaixo resulta em um número racional?",
+    "alternativas": [
+      "√2 × √8",
+      "√2 + √8",
+      "3 + √5",
+      "√3 × √5"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! √2 × √8 = √16 = 4, que é um número inteiro e racional.",
+    "explicacao_erro": "A resposta certa é √2 × √8, pois √(2 × 8) = √16 = 4.",
+    "explicacao_alternativas": {
+      "B": "√2 + √8 = √2 + 2√2 = 3√2, que continua irracional.",
+      "C": "Soma de racional com irracional resulta sempre em irracional.",
+      "D": "√3 × √5 = √15, que é irracional."
+    }
+  },
+  {
+    "id": "9N1.3_q009",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Considere os números reais <em>x</em> = √50 − √2 e <em>y</em> = (2 + √3) + (2 − √3). Podemos afirmar que:",
+    "alternativas": [
+      "<em>x</em> e <em>y</em> são ambos racionais.",
+      "<em>x</em> é racional e <em>y</em> é irracional.",
+      "<em>x</em> e <em>y</em> são ambos irracionais.",
+      "<em>x</em> é irracional e <em>y</em> é racional."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! x = 5√2 − √2 = 4√2 (irracional), enquanto em y as raízes se cancelam: 2 + 2 = 4 (racional).",
+    "explicacao_erro": "A resposta certa é: x é irracional (4√2) e y é racional (4).",
+    "explicacao_alternativas": {
+      "A": "x = 5√2 − √2 = 4√2, que não é racional.",
+      "B": "É o contrário: y = 4 é racional e x = 4√2 é irracional.",
+      "C": "Em y, +√3 e −√3 se anulam, sobrando o racional 4."
+    }
+  },
+  {
+    "id": "9N1.3_q010",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma construção, a diagonal de um piso quadrado de <strong>3 m</strong> de lado mede <strong>3√2 m</strong>. Sobre o conjunto numérico a que essa medida pertence, é correto afirmar que ela é:",
+    "alternativas": [
+      "um número racional, pois é um múltiplo de 3.",
+      "um número racional, pois equivale a 4,24 m exatos.",
+      "um número irracional, pois 3√2 não pode ser escrito como fração de inteiros.",
+      "um número real que não pertence nem aos racionais nem aos irracionais."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Multiplicar o racional 3 pelo irracional √2 produz um número irracional.",
+    "explicacao_erro": "A resposta certa é que 3√2 é irracional, pois √2 é irracional e seu produto por 3 também é.",
+    "explicacao_alternativas": {
+      "A": "Múltiplo de 3 por um irracional continua irracional.",
+      "B": "4,24 é apenas uma aproximação com duas casas decimais.",
+      "D": "Todo número real é obrigatoriamente racional ou irracional."
+    }
+  },
+  {
+    "id": "9N1.3_q011",
+    "habilidade": "9N1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe a lista de números: <strong>√9, 0,666..., √7, −5, π, 2,5</strong>. Quantos deles são números <strong>racionais</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Você pode ter deixado de fora √9 (= 3) ou a dízima periódica 0,666... (= 2/3), ambos racionais."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Além de −5 e 2,5, lembre que √9 = 3 e 0,666... = 2/3 também são racionais."
+      }
+    ],
+    "explicacao_acerto": "Correto! Os 4 racionais são √9 (= 3), 0,666... (= 2/3), −5 e 2,5. Apenas √7 e π são irracionais.",
+    "explicacao_erro": "São 4 números racionais: √9 (igual a 3), 0,666... (igual a 2/3), −5 e 2,5."
+  },
+  {
+    "id": "9N1.3_q012",
+    "habilidade": "9N1.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Entre os números <strong>√11, √16, √20, ³√8, √2 e π</strong>, quantos são <strong>irracionais</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Você pode ter esquecido de contar π ou uma das raízes não exatas (√11, √20 e √2)."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Atenção: √16 = 4 e ³√8 = 2 são exatas, logo são racionais."
+      }
+    ],
+    "explicacao_acerto": "Correto! Os 4 irracionais são √11, √20, √2 e π. Já √16 = 4 e ³√8 = 2 são racionais.",
+    "explicacao_erro": "Há 4 números irracionais: √11, √20, √2 e π."
+  },
+  {
+    "id": "9N1.3_q013",
+    "habilidade": "9N1.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o menor número inteiro positivo <em>n</em> maior que 10 para o qual <strong>√n</strong> é um número <strong>racional</strong>?",
+    "resposta": "16",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "12 é par, mas √12 ≈ 3,464... é irracional; precisamos de um quadrado perfeito."
+      },
+      {
+        "resposta": "25",
+        "motivo": "25 é quadrado perfeito, mas há um quadrado perfeito menor antes dele depois do 10: 4² = 16."
+      }
+    ],
+    "explicacao_acerto": "Correto! Depois de 3² = 9, o próximo quadrado perfeito é 4² = 16, cuja raiz é 4 (racional).",
+    "explicacao_erro": "O menor quadrado perfeito maior que 10 é 16, pois √16 = 4 é racional."
+  },
+  {
+    "id": "9N1.3_q014",
+    "habilidade": "9N1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Todo número inteiro também é um número racional.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Qualquer inteiro n pode ser escrito como a fração n/1, logo pertence aos racionais.",
+    "explicacao_erro": "A afirmação é verdadeira: todo inteiro n equivale à fração n/1."
+  },
+  {
+    "id": "9N1.3_q015",
+    "habilidade": "9N1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A soma de dois números irracionais é sempre um número irracional.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: por exemplo, √2 + (−√2) = 0, que é racional.",
+    "explicacao_erro": "A afirmação é falsa. Contraexemplo: (3 + √2) + (3 − √2) = 6, que é racional."
+  }
+]

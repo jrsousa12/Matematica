@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9N1.6_q001",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o resultado de <strong>2⁵ ÷ 2²</strong>?",
+    "alternativas": [
+      "128",
+      "6",
+      "8",
+      "4"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Na divisão de potências de mesma base, subtraímos os expoentes: 2⁵⁻² = 2³ = 8.",
+    "explicacao_erro": "A resposta certa é 8, pois 2⁵ ÷ 2² = 2³ = 8.",
+    "explicacao_alternativas": {
+      "A": "128 = 2⁷ (seria o resultado da multiplicação 2⁵ × 2²).",
+      "B": "2³ = 2 × 2 × 2 = 8, não 2 × 3.",
+      "D": "Não dividimos os expoentes; subtraímos: 5 − 2 = 3."
+    }
+  },
+  {
+    "id": "9N1.6_q002",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>(−4)² − 4²</strong>?",
+    "alternativas": [
+      "16",
+      "−32",
+      "32",
+      "0"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (−4)² = 16 e 4² = 16, portanto 16 − 16 = 0.",
+    "explicacao_erro": "A resposta certa é 0, pois (−4)² = 16 e 16 − 16 = 0.",
+    "explicacao_alternativas": {
+      "A": "Faltou subtrair 4² = 16.",
+      "B": "(−4)² é positivo (+16), pois o sinal está dentro dos parênteses.",
+      "C": "Entre os termos há uma subtração (16 − 16), não uma soma."
+    }
+  },
+  {
+    "id": "9N1.6_q003",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Simplificando a expressão <strong>3√5 + 4√5 − 2√5</strong>, obtemos:",
+    "alternativas": [
+      "5√15",
+      "9√5",
+      "5√5",
+      "5"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Conservamos o radical √5 e operamos os coeficientes: 3 + 4 − 2 = 5, resultando em 5√5.",
+    "explicacao_erro": "A resposta certa é 5√5, pois (3 + 4 − 2)√5 = 5√5.",
+    "explicacao_alternativas": {
+      "A": "Não somamos os radicandos ao somar radicais semelhantes.",
+      "B": "Faltou subtrair 2√5.",
+      "D": "O radical √5 não desaparece na adição/subtração."
+    }
+  },
+  {
+    "id": "9N1.6_q004",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>(<span class=\"frac\"><span>2</span><span>3</span></span>)⁻²</strong>?",
+    "alternativas": [
+      "−<span class=\"frac\"><span>4</span><span>9</span></span>",
+      "<span class=\"frac\"><span>4</span><span>9</span></span>",
+      "<span class=\"frac\"><span>9</span><span>4</span></span>",
+      "−<span class=\"frac\"><span>9</span><span>4</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O expoente negativo inverte a fração: (3/2)² = 9/4.",
+    "explicacao_erro": "A resposta certa é 9/4. Invertemos a base (3/2) e elevamos ao quadrado.",
+    "explicacao_alternativas": {
+      "A": "Expoente negativo inverte a base, não troca o sinal para negativo.",
+      "B": "4/9 seria o resultado com expoente +2.",
+      "D": "Como a base 2/3 é positiva, a potência continua positiva."
+    }
+  },
+  {
+    "id": "9N1.6_q005",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma cultura de bactérias dobra de quantidade a cada hora. Se no início havia <strong>2⁴</strong> bactérias, quantas haverá após <strong>5 horas</strong>?",
+    "alternativas": [
+      "2⁹",
+      "2²⁰",
+      "4⁹",
+      "2¹⁰"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Dobrar 5 vezes é multiplicar por 2⁵: 2⁴ × 2⁵ = 2⁴⁺⁵ = 2⁹.",
+    "explicacao_erro": "A resposta certa é 2⁹, pois 2⁴ × 2⁵ = 2⁹.",
+    "explicacao_alternativas": {
+      "B": "Multiplicação de mesma base soma os expoentes (4 + 5 = 9), não multiplica.",
+      "C": "A base 2 é conservada na multiplicação de potências de mesma base.",
+      "D": "2⁴ × 2⁵ = 2⁹, não 2¹⁰."
+    }
+  },
+  {
+    "id": "9N1.6_q006",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A forma simplificada de <strong>√72</strong> é:",
+    "alternativas": [
+      "3√8",
+      "8√9",
+      "2√18",
+      "6√2"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 72 = 36 × 2, logo √72 = √36 × √2 = 6√2.",
+    "explicacao_erro": "A resposta certa é 6√2, pois 72 = 36 × 2 e √36 = 6.",
+    "explicacao_alternativas": {
+      "A": "3√8 ainda pode ser simplificado, pois 8 = 4 × 2.",
+      "B": "8√9 = 8 × 3 = 24, e 24² = 576 ≠ 72.",
+      "C": "2√18 ainda pode ser simplificado, pois 18 = 9 × 2."
+    }
+  },
+  {
+    "id": "9N1.6_q007",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>16^(1/2) + 8^(1/3)</strong>?",
+    "alternativas": [
+      "10",
+      "6",
+      "12",
+      "8"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 16^(1/2) = √16 = 4 e 8^(1/3) = ³√8 = 2. Somando: 4 + 2 = 6.",
+    "explicacao_erro": "A resposta certa é 6, pois √16 = 4 e ³√8 = 2.",
+    "explicacao_alternativas": {
+      "A": "16^(1/2) significa raiz quadrada de 16 (= 4), não metade de 16 (= 8).",
+      "C": "Expoente fracionário representa raiz, não divisão por 2 ou 3.",
+      "D": "√16 + ³√8 = 4 + 2 = 6."
+    }
+  },
+  {
+    "id": "9N1.6_q008",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Simplificando a expressão <strong><span class=\"frac\"><span>(3²)³ × 3⁻⁴</span><span>3⁰ × 3</span></span></strong>, encontramos:",
+    "alternativas": [
+      "3",
+      "9",
+      "27",
+      "1"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Numerador: 3⁶ × 3⁻⁴ = 3². Denominador: 1 × 3¹ = 3¹. Divisão: 3² ÷ 3¹ = 3.",
+    "explicacao_erro": "A resposta certa é 3. No numerador temos 3⁶ × 3⁻⁴ = 3² = 9, e no denominador 1 × 3 = 3; 9 ÷ 3 = 3.",
+    "explicacao_alternativas": {
+      "B": "Faltou dividir pelo 3 do denominador.",
+      "C": "(3²)³ = 3⁶, e não 3⁵.",
+      "D": "3² ÷ 3¹ = 3¹, não 3⁰."
+    }
+  },
+  {
+    "id": "9N1.6_q009",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o resultado de <strong>√12 + √27 − √3</strong>?",
+    "alternativas": [
+      "√36",
+      "3√3",
+      "5√3",
+      "4√3"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! √12 = 2√3 e √27 = 3√3. Logo, 2√3 + 3√3 − 1√3 = 4√3.",
+    "explicacao_erro": "A resposta certa é 4√3, obtida simplificando √12 = 2√3 e √27 = 3√3.",
+    "explicacao_alternativas": {
+      "A": "Não se somam os radicandos diretamente (12 + 27 − 3).",
+      "B": "2√3 + 3√3 − √3 = 4√3.",
+      "C": "Faltou subtrair √3."
+    }
+  },
+  {
+    "id": "9N1.6_q010",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A distância média da Terra ao Sol é de aproximadamente <strong>1,5 × 10⁸ km</strong>. Se uma sonda viaja a <strong>3 × 10⁴ km/h</strong>, quantas horas ela levaria para percorrer essa distância em linha reta?",
+    "alternativas": [
+      "5 × 10⁴ horas",
+      "5 × 10³ horas",
+      "0,5 × 10³ horas",
+      "2 × 10⁴ horas"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! (1,5 ÷ 3) × 10⁸⁻⁴ = 0,5 × 10⁴ = 5 × 10³ horas (5.000 horas).",
+    "explicacao_erro": "A resposta certa é 5 × 10³ horas: 1,5/3 = 0,5 e 10⁸/10⁴ = 10⁴, dando 0,5 × 10⁴ = 5 × 10³.",
+    "explicacao_alternativas": {
+      "A": "5 × 10⁴ = 50.000 horas; lembre que 1,5 ÷ 3 = 0,5, o que reduz uma potência de 10 ao ajustar para 5.",
+      "C": "0,5 × 10⁴ = 5 × 10³, não 0,5 × 10³.",
+      "D": "Dividimos 1,5 por 3 (= 0,5), não 3 por 1,5."
+    }
+  },
+  {
+    "id": "9N1.6_q011",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule o valor numérico da expressão <strong>7⁰ + 3² − (−2)³</strong>.",
+    "resposta": "18",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Atenção aos sinais: (−2)³ = −8, e −(−8) vira +8."
+      },
+      {
+        "resposta": "17",
+        "motivo": "Lembre que 7⁰ = 1, e não 0."
+      }
+    ],
+    "explicacao_acerto": "Correto! 7⁰ = 1, 3² = 9 e (−2)³ = −8. Assim, 1 + 9 − (−8) = 10 + 8 = 18.",
+    "explicacao_erro": "Temos 1 + 9 − (−8) = 1 + 9 + 8 = 18."
+  },
+  {
+    "id": "9N1.6_q012",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>(√18 × √2) + √25</strong>?",
+    "resposta": "11",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "√18 × √2 = √36 = 6, e 6 + 5 = 11."
+      },
+      {
+        "resposta": "30",
+        "motivo": "√25 = 5, não 25."
+      }
+    ],
+    "explicacao_acerto": "Correto! √18 × √2 = √36 = 6, e √25 = 5. Somando: 6 + 5 = 11.",
+    "explicacao_erro": "√18 × √2 = √36 = 6 e √25 = 5; logo, 6 + 5 = 11."
+  },
+  {
+    "id": "9N1.6_q013",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem lados medindo <strong>3√5 cm</strong> e <strong>2√5 cm</strong>. Qual é a área desse retângulo em cm²?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Você multiplicou 3 × 2, mas esqueceu que √5 × √5 = 5."
+      },
+      {
+        "resposta": "15",
+        "motivo": "3 × 2 = 6, e 6 × 5 = 30."
+      }
+    ],
+    "explicacao_acerto": "Correto! Área = (3√5) × (2√5) = 6 × √25 = 6 × 5 = 30 cm².",
+    "explicacao_erro": "Multiplicamos (3 × 2) × (√5 × √5) = 6 × 5 = 30 cm²."
+  },
+  {
+    "id": "9N1.6_q014",
+    "habilidade": "9N1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Para qualquer número real a ≠ 0, temos a⁰ = 1.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Por definição das propriedades de potenciação, todo número não nulo elevado a zero vale 1.",
+    "explicacao_erro": "A afirmação é verdadeira: a⁰ = 1 para todo a ≠ 0."
+  },
+  {
+    "id": "9N1.6_q015",
+    "habilidade": "9N1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"O valor de √(36 + 64) é igual a √36 + √64 = 14.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: devemos somar primeiro dentro da raiz, obtendo √100 = 10.",
+    "explicacao_erro": "A afirmação é falsa. Não podemos distribuir a raiz na adição: √(36 + 64) = √100 = 10."
+  }
+]

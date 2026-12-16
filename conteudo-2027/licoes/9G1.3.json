@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9G1.3_l01",
+    "habilidade": "9G1.3",
+    "titulo": "Planificações e vistas",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Planificação é abrir um sólido geométrico em 2D sem sobrepor faces. Já as vistas ortogonais mostram o sólido de frente (frontal), de cima (superior) ou de lado (lateral)."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Identificando a planificação",
+        "enunciado": "Uma planificação é formada por 1 quadrado central e 4 triângulos isósceles presos aos seus quatro lados. Qual sólido ela forma ao ser montada?",
+        "passos": [
+          "Há apenas [[1]] base quadrada.",
+          "As 4 faces laterais são [[triângulos]] que se encontram em um único vértice (ápice).",
+          "Logo, trata-se de uma pirâmide de base quadrada.",
+          "Resposta: Pirâmide quadrangular."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Planificação de corpos redondos",
+        "enunciado": "Quais figuras planas compõem a planificação de um cilindro reto?",
+        "passos": [
+          "As duas bases do cilindro são [[círculos]] iguais.",
+          "Ao desenrolar a superfície lateral curva, obtemos um [[retângulo]] (cujo comprimento é 2·π·r).",
+          "Resposta: 2 círculos e 1 retângulo."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que o cone planificado tem um triângulo como superfície lateral.",
+        "certo": "A superfície lateral do cone aberta é um setor circular (como uma fatia de pizza), junto com 1 círculo da base."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Olhando exatamente de cima (vista superior) para um <strong>cone reto</strong> apoiado com sua base circular no chão, qual figura plana observamos?",
+          "alternativas": [
+            "Um triângulo",
+            "Um retângulo",
+            "Um círculo (com o vértice marcado no centro)",
+            "Um quadrado"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! De cima, vemos o contorno circular da base e o ápice exatamente no centro.",
+          "explicacao_erro": "A resposta certa é Um círculo (com o vértice marcado no centro).",
+          "explicacao_alternativas": {
+            "A": "O triângulo aparece na vista frontal ou lateral do cone, não na vista superior.",
+            "B": "O retângulo aparece na vista frontal de um cilindro, não de um cone.",
+            "D": "O quadrado aparece na vista superior de um cubo ou pirâmide quadrangular."
+          }
+        },
+        "dica": "Imagine um chapéu de aniversário apoiado na mesa e você olhando bem de cima."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Cubo: 6 quadrados iguais (há 11 planificações válidas diferentes).",
+        "Prisma de base n: 2 polígonos de n lados + n retângulos.",
+        "Pirâmide de base n: 1 polígono de n lados + n triângulos.",
+        "Cilindro: 2 círculos + 1 retângulo. Cone: 1 círculo + 1 setor circular."
+      ],
+      "exemplo": {
+        "enunciado": "Qual a vista frontal e a vista superior de um cilindro em pé?",
+        "resposta": "Vista frontal: retângulo. Vista superior: círculo."
+      },
+      "cuidado": "Na planificação de um cubo, se 4 quadrados estão em linha, os outros 2 devem ficar em lados opostos dessa faixa para não se sobreporem."
+    },
+    "leia_mais": [
+      "Desenhistas industriais e arquitetos usam projeções ortogonais (vistas frontal, lateral e superior) para representar peças e edifícios em 2D sem distorção de perspectiva.",
+      "Na indústria de embalagens, otimizar a planificação de caixas reduz o desperdício de papelão na linha de corte."
+    ]
+  }
+]

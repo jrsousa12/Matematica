@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9A2.3_l01",
+    "habilidade": "9A2.3",
+    "titulo": "Problemas com sistema do 1º grau",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Um sistema do 1º grau com duas incógnitas reúne duas equações que devem ser verdadeiras ao mesmo tempo. Podemos resolvê-lo por substituição ou adição."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Método da adição",
+        "enunciado": "A soma de dois números é 30 e a diferença entre eles é 8. Quais são esses números?",
+        "passos": [
+          "Montamos o sistema: x + y = 30 e x − y = 8.",
+          "Somamos as duas equações para eliminar y: (x + x) + (y − y) = 30 + 8 → 2x = [[38]] → x = [[19]].",
+          "Substituímos x = 19 na 1ª equação: 19 + y = 30 → y = [[11]].",
+          "Resposta: Os números são 19 e 11."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Método da substituição (problema)",
+        "enunciado": "Um caderno e uma caneta custam juntos R$ 22,00. O caderno custa R$ 14,00 a mais que a caneta. Qual é o preço de cada um?",
+        "passos": [
+          "Equações: c + k = 22 e c = k + 14.",
+          "Substituímos c na 1ª equação: ([[k + 14]]) + k = 22 → 2k + 14 = 22.",
+          "Resolvemos para k: 2k = 8 → k = [[4]]. Logo, c = 4 + 14 = [[18]].",
+          "Resposta: O caderno custa R$ 18,00 e a caneta custa R$ 4,00."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Encontrar o valor de x e esquecer de calcular y, ou responder na ordem invertida da pergunta.",
+        "certo": "Após achar uma incógnita, substitua em uma das equações para achar a outra e confira se os dois valores satisfazem ambas as equações."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Em um estacionamento há <strong>15 veículos</strong> entre carros (4 rodas) e motos (2 rodas), totalizando <strong>44 rodas</strong>. Quantos <strong>carros</strong> há nesse estacionamento?",
+          "alternativas": [
+            "8 carros",
+            "7 carros",
+            "9 carros",
+            "6 carros"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! c + m = 15 e 4c + 2m = 44. Simplificando a 2ª por 2: 2c + m = 22. Subtraindo: c = 7 carros (e 8 motos).",
+          "explicacao_erro": "A resposta certa é 7 carros: 7×4 + 8×2 = 28 + 16 = 44 rodas e 7 + 8 = 15 veículos.",
+          "explicacao_alternativas": {
+            "A": "8 é a quantidade de motos (8×4 + 7×2 = 46 rodas).",
+            "C": "9 carros e 6 motos dariam 36 + 12 = 48 rodas.",
+            "D": "6 carros e 9 motos dariam 24 + 18 = 42 rodas."
+          }
+        },
+        "dica": "Monte c + m = 15 e 4c + 2m = 44; divida a segunda equação por 2 para facilitar."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Método da adição: multiplique se precisar e some as equações para cancelar uma incógnita.",
+        "Método da substituição: isole uma letra em uma equação e substitua na outra.",
+        "Sempre faça a prova real testando o par (x, y) nas duas equações."
+      ],
+      "exemplo": {
+        "enunciado": "Resolva { x + y = 12 ; 2x − y = 6 }.",
+        "resposta": "Somando: 3x = 18 → x = 6 e y = 6."
+      },
+      "cuidado": "Ao multiplicar uma equação por um número no método da adição, multiplique todos os termos, inclusive o resultado após o '='."
+    },
+    "leia_mais": [
+      "Problemas clássicos de sistemas aparecem em provas como o SAEB envolvendo ingressos (inteira e meia), moedas de dois valores, pontuação em provas (acertos e erros) e veículos com quantidades diferentes de rodas.",
+      "Geometricamente, cada equação do 1º grau com duas variáveis representa uma reta no plano cartesiano. A solução do sistema é exatamente o ponto (x, y) onde essas duas retas se cruzam."
+    ]
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9A1.2_q001",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um número <em>x</em> somado com sua terça parte resulta em 24. Qual equação traduz essa afirmação?",
+    "alternativas": [
+      "<span class=\"frac\"><span>x</span><span>3</span></span> = 24",
+      "x + 3x = 24",
+      "x + <span class=\"frac\"><span>x</span><span>3</span></span> = 24",
+      "3x = 24"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A terça parte de x é x/3, logo x + x/3 = 24.",
+    "explicacao_erro": "A resposta certa é x + x/3 = 24.",
+    "explicacao_alternativas": {
+      "A": "Faltou somar o próprio número x.",
+      "B": "3x é o triplo do número, e não a terça parte.",
+      "D": "3x = 24 significa o triplo de x é 24."
+    }
+  },
+  {
+    "id": "9A1.2_q002",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para entrar em um brinquedo do parque, a altura <em>h</em> da criança (em metros) deve ser de <strong>pelo menos 1,30 m</strong>. Qual inequação representa essa regra?",
+    "alternativas": [
+      "h < 1,30",
+      "h ≤ 1,30",
+      "h > 1,30",
+      "h ≥ 1,30"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 'Pelo menos 1,30 m' significa 1,30 m ou mais, ou seja, h ≥ 1,30.",
+    "explicacao_erro": "A resposta certa é h ≥ 1,30, pois 1,30 m já é permitido.",
+    "explicacao_alternativas": {
+      "A": "h < 1,30 significa menor que 1,30 m.",
+      "B": "h ≤ 1,30 significa no máximo 1,30 m.",
+      "C": "h > 1,30 excluiria quem mede exatamente 1,30 m."
+    }
+  },
+  {
+    "id": "9A1.2_q003",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Pedro comprou 3 cadernos de mesmo preço <em>c</em> e uma mochila de R$ 85,00, gastando ao todo R$ 130,00. Qual equação modela essa compra?",
+    "alternativas": [
+      "c + 85 = 130",
+      "3(c + 85) = 130",
+      "3c + 85 = 130",
+      "85c + 3 = 130"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 3 cadernos custam 3c; somados aos R$ 85,00 da mochila, totalizam R$ 130,00.",
+    "explicacao_erro": "A resposta certa é 3c + 85 = 130.",
+    "explicacao_alternativas": {
+      "A": "Considerou apenas 1 caderno em vez de 3.",
+      "B": "3 não multiplica o preço da mochila, apenas dos cadernos.",
+      "D": "O coeficiente de c é 3 (quantidade de cadernos), não 85."
+    }
+  },
+  {
+    "id": "9A1.2_q004",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma loja de bicicletas e triciclos tem no estoque <strong>18 veículos</strong> ao todo, somando <strong>42 rodas</strong>. Chamando de <em>b</em> a quantidade de bicicletas (2 rodas) e <em>t</em> a de triciclos (3 rodas), qual sistema representa essa situação?",
+    "alternativas": [
+      "b + t = 42 e 2b + 3t = 18",
+      "b + t = 18 e 3b + 2t = 42",
+      "2b + 3t = 18 e b − t = 42",
+      "b + t = 18 e 2b + 3t = 42"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A soma dos veículos é b + t = 18 e a soma das rodas é 2b + 3t = 42.",
+    "explicacao_erro": "A resposta certa é b + t = 18 e 2b + 3t = 42.",
+    "explicacao_alternativas": {
+      "A": "Os totais 18 e 42 foram trocados entre as equações.",
+      "B": "As bicicletas têm 2 rodas (2b) e os triciclos têm 3 (3t).",
+      "C": "2b + 3t representa as rodas (42), e não os veículos (18)."
+    }
+  },
+  {
+    "id": "9A1.2_q005",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma operadora de celular oferece um plano de <strong>R$ 40,00 mensais</strong> mais <strong>R$ 1,50 por gigabyte</strong> extra usado. Se Marina pode gastar <strong>no máximo R$ 70,00</strong> no mês, qual inequação determina quantos gigabytes extras <em>g</em> ela pode usar?",
+    "alternativas": [
+      "40 + 1,5g ≤ 70",
+      "40 + 1,5g ≥ 70",
+      "40g + 1,5 ≤ 70",
+      "40 + 1,5g < 70"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O gasto é 40 + 1,5g e 'no máximo 70' corresponde a ≤ 70.",
+    "explicacao_erro": "A resposta certa é 40 + 1,5g ≤ 70.",
+    "explicacao_alternativas": {
+      "B": "≥ 70 indicaria gastar pelo menos 70 reais.",
+      "C": "A taxa fixa é 40 e a variável por GB é 1,5g.",
+      "D": "'No máximo 70' inclui a possibilidade de gastar exatamente 70 (≤)."
+    }
+  },
+  {
+    "id": "9A1.2_q006",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma de três números inteiros consecutivos é igual a 78. Chamando o menor deles de <em>n</em>, qual equação representa esse problema?",
+    "alternativas": [
+      "n + n + n = 78",
+      "n + (n + 1) + (n + 2) = 78",
+      "n + 2n + 3n = 78",
+      "3n + 1 = 78"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Se o menor é n, os próximos consecutivos são (n + 1) e (n + 2).",
+    "explicacao_erro": "A resposta certa é n + (n + 1) + (n + 2) = 78.",
+    "explicacao_alternativas": {
+      "A": "n + n + n seria a soma de três números iguais.",
+      "C": "2n e 3n são múltiplos de n, não consecutivos.",
+      "D": "n + (n + 1) + (n + 2) resulta em 3n + 3, não 3n + 1."
+    }
+  },
+  {
+    "id": "9A1.2_q007",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma partida de basquete, um time fez <strong>38 cestas</strong>, apenas de 2 pontos (<em>x</em>) e de 3 pontos (<em>y</em>), marcando <strong>89 pontos</strong>. Qual sistema modela a pontuação do time?",
+    "alternativas": [
+      "2x + 3y = 38 e x + y = 89",
+      "x + y = 38 e 2x − 3y = 89",
+      "x + y = 38 e 2x + 3y = 89",
+      "x + y = 89 e 3x + 2y = 38"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Total de cestas: x + y = 38; total de pontos: 2x + 3y = 89.",
+    "explicacao_erro": "A resposta certa é x + y = 38 e 2x + 3y = 89.",
+    "explicacao_alternativas": {
+      "A": "Os totais 38 (cestas) e 89 (pontos) foram invertidos.",
+      "B": "Os pontos das cestas de 2 e 3 pontos são somados, não subtraídos.",
+      "D": "x + y representa a quantidade de cestas (38), não os pontos."
+    }
+  },
+  {
+    "id": "9A1.2_q008",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem comprimento igual ao <strong>triplo da largura</strong>, diminuído de 2 cm. Se a largura mede <em>L</em> cm e o perímetro é 44 cm, qual equação modela o perímetro?",
+    "alternativas": [
+      "2L + 2(3L − 2) = 44",
+      "L + (3L − 2) = 44",
+      "2L + 3L − 2 = 44",
+      "L·(3L − 2) = 44"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O comprimento é 3L − 2 e a largura é L; o perímetro soma 2 larguras e 2 comprimentos: 2L + 2(3L − 2) = 44.",
+    "explicacao_erro": "A resposta certa é 2L + 2(3L − 2) = 44.",
+    "explicacao_alternativas": {
+      "B": "Faltou dobrar os lados; isso seria apenas metade do perímetro.",
+      "C": "O comprimento 3L − 2 aparece duas vezes no perímetro.",
+      "D": "L·(3L − 2) calcula a área, não o perímetro."
+    }
+  },
+  {
+    "id": "9A1.2_q009",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um concurso com 50 questões, cada acerto (<em>a</em>) vale 4 pontos e cada erro (<em>e</em>) desconta 1 ponto. Um candidato respondeu todas as 50 questões e obteve <strong>pelo menos 140 pontos</strong>. Qual sistema de sentenças descreve a situação?",
+    "alternativas": [
+      "a + e = 50 e 4a + e ≥ 140",
+      "a − e = 50 e 4a − e ≥ 140",
+      "a + e = 50 e 4a − e ≤ 140",
+      "a + e = 50 e 4a − e ≥ 140"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Ele respondeu todas (a + e = 50) e descontar 1 ponto por erro significa 4a − e ≥ 140.",
+    "explicacao_erro": "A resposta certa é a + e = 50 e 4a − e ≥ 140.",
+    "explicacao_alternativas": {
+      "A": "O erro desconta 1 ponto (−e), não soma (+e).",
+      "B": "A soma de acertos e erros é 50 (a + e = 50).",
+      "C": "'Pelo menos 140' significa maior ou igual (≥ 140), não ≤."
+    }
+  },
+  {
+    "id": "9A1.2_q010",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Hoje, a idade de Carla é o dobro da idade de seu filho <em>f</em>. Daqui a 10 anos, a soma das idades dos dois será 74 anos. Qual equação em função de <em>f</em> modela a soma daqui a 10 anos?",
+    "alternativas": [
+      "2f + f + 10 = 74",
+      "(2f + 10) + (f + 10) = 74",
+      "2(f + 10) + f = 74",
+      "2f + 10 = 74"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Daqui a 10 anos, ambos envelhecem 10 anos: Carla terá (2f + 10) e o filho terá (f + 10).",
+    "explicacao_erro": "A resposta certa é (2f + 10) + (f + 10) = 74, pois os 10 anos passam para os dois.",
+    "explicacao_alternativas": {
+      "A": "Passam 10 anos para cada pessoa, logo somamos +10 duas vezes (+20).",
+      "C": "O filho também envelhece 10 anos (f + 10), e o dobro da idade só vale hoje.",
+      "D": "Faltou incluir a idade do filho daqui a 10 anos."
+    }
+  },
+  {
+    "id": "9A1.2_q011",
+    "habilidade": "9A1.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A equação que modela um problema de salário fixo mais comissão é <strong>1.200 + 50x = 1.650</strong>, onde <em>x</em> é o número de vendas. Quantas vendas <em>x</em> foram feitas?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "450",
+        "motivo": "450 é o valor da comissão (1.650 − 1.200); falta dividir por 50."
+      },
+      {
+        "resposta": "33",
+        "motivo": "Subtraia o fixo de 1.200 antes de dividir por 50."
+      }
+    ],
+    "explicacao_acerto": "Correto! 50x = 1.650 − 1.200 = 450 → x = 450 ÷ 50 = 9 vendas.",
+    "explicacao_erro": "50x = 450, portanto x = 9."
+  },
+  {
+    "id": "9A1.2_q012",
+    "habilidade": "9A1.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma de dois números inteiros consecutivos é <strong>57</strong>. Qual é o valor do <strong>maior</strong> desses dois números?",
+    "resposta": "29",
+    "erros_previstos": [
+      {
+        "resposta": "28",
+        "motivo": "28 é o menor dos dois números; a pergunta pede o maior (28 + 1 = 29)."
+      },
+      {
+        "resposta": "56",
+        "motivo": "Resolvendo x + (x + 1) = 57, temos 2x = 56 → x = 28 e o maior é 29."
+      }
+    ],
+    "explicacao_acerto": "Correto! x + (x + 1) = 57 → 2x = 56 → x = 28. O maior é 28 + 1 = 29.",
+    "explicacao_erro": "Os números são 28 e 29; o maior é 29."
+  },
+  {
+    "id": "9A1.2_q013",
+    "habilidade": "9A1.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um frete cobra R$ 30,00 fixos mais R$ 4,00 por quilômetro rodado. Se o cliente tem orçamento de no máximo R$ 110,00 (modelado por <strong>30 + 4x ≤ 110</strong>), qual é a distância máxima <em>x</em>, em km, que pode ser percorrida?",
+    "resposta": "20",
+    "erros_previstos": [
+      {
+        "resposta": "80",
+        "motivo": "80 é o valor disponível após pagar os R$ 30,00 fixos; divida por 4 para achar os km."
+      },
+      {
+        "resposta": "27,5",
+        "motivo": "Desconte primeiro a taxa fixa de R$ 30,00 antes de dividir por 4."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4x ≤ 110 − 30 → 4x ≤ 80 → x ≤ 20 km.",
+    "explicacao_erro": "30 + 4x ≤ 110 → 4x ≤ 80 → x ≤ 20 km."
+  },
+  {
+    "id": "9A1.2_q014",
+    "habilidade": "9A1.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A frase 'o triplo de x menos 5 é igual a 16' é traduzida pela equação 3x − 5 = 16.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! 'Triplo de x' é 3x, 'menos 5' é − 5 e 'é igual a 16' é = 16.",
+    "explicacao_erro": "A afirmação é verdadeira: 3x − 5 = 16."
+  },
+  {
+    "id": "9A1.2_q015",
+    "habilidade": "9A1.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A frase 'x é menor ou igual a 10' escreve-se como x < 10.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: 'menor ou igual' usa o símbolo ≤ (x ≤ 10).",
+    "explicacao_erro": "A afirmação é falsa: o símbolo < significa estritamente menor; 'menor ou igual' é ≤."
+  }
+]

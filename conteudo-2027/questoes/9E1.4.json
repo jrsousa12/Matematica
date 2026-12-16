@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9E1.4_q001",
+    "habilidade": "9E1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As temperaturas máximas de uma semana foram: <strong>24 °C, 27 °C, 22 °C, 30 °C, 25 °C, 26 °C e 28 °C</strong>. Qual foi a <strong>amplitude térmica</strong> dessa semana?",
+    "alternativas": [
+      "26 °C",
+      "4 °C",
+      "8 °C",
+      "52 °C"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Amplitude = maior valor − menor valor = 30 − 22 = 8 °C.",
+    "explicacao_erro": "A resposta certa é 8 °C (30 °C − 22 °C = 8 °C).",
+    "explicacao_alternativas": {
+      "A": "26 °C é a média/mediana das temperaturas.",
+      "B": "4 °C é a diferença entre o último e o primeiro dia (28 − 24), não entre o máximo e o mínimo.",
+      "D": "Na amplitude subtraímos o menor do maior, não somamos."
+    }
+  },
+  {
+    "id": "9E1.4_q002",
+    "habilidade": "9E1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma loja de roupas quer saber qual tamanho de camiseta (P, M, G ou GG) deve comprar em maior quantidade para o próximo estoque. Qual medida estatística ajuda nessa decisão?",
+    "alternativas": [
+      "Média aritmética",
+      "Mediana",
+      "Amplitude",
+      "Moda"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A moda identifica o tamanho mais vendido (maior frequência), e funciona até para categorias não numéricas.",
+    "explicacao_erro": "A resposta certa é Moda, pois aponta a categoria mais frequente.",
+    "explicacao_alternativas": {
+      "A": "Não é possível calcular média aritmética das letras P, M, G, GG.",
+      "B": "A mediana não indica qual tamanho vendeu mais unidades.",
+      "C": "Amplitude mede dispersão numérica, não preferência de tamanho."
+    }
+  },
+  {
+    "id": "9E1.4_q003",
+    "habilidade": "9E1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma corrida de 100 metros, os tempos (em segundos) de cinco amigos foram: <strong>12, 13, 12, 14 e 19</strong>. Qual medida indica o intervalo de variação (amplitude) dos tempos?",
+    "alternativas": [
+      "12 s",
+      "14 s",
+      "7 s",
+      "13 s"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Maior tempo (19 s) menos menor tempo (12 s) = 7 s.",
+    "explicacao_erro": "A resposta certa é 7 s (19 − 12 = 7).",
+    "explicacao_alternativas": {
+      "A": "12 s é o menor tempo (e também a moda).",
+      "B": "14 s é a média dos tempos.",
+      "D": "13 s é a mediana dos tempos."
+    }
+  },
+  {
+    "id": "9E1.4_q004",
+    "habilidade": "9E1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os preços de um mesmo modelo de celular em 5 lojas são: <strong>R$ 1.200, R$ 1.250, R$ 1.300, R$ 1.350 e R$ 3.900</strong>. Qual medida representa <strong>melhor</strong> o preço típico praticado na maioria das lojas?",
+    "alternativas": [
+      "Amplitude (R$ 2.700)",
+      "Média (R$ 1.800)",
+      "Moda (não existe)",
+      "Mediana (R$ 1.300)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A média (R$ 1.800) foi distorcida pelo preço isolado de R$ 3.900; a mediana (R$ 1.300) reflete melhor os preços da maioria.",
+    "explicacao_erro": "A resposta certa é Mediana (R$ 1.300), pois não é distorcida pelo valor extremo de R$ 3.900.",
+    "explicacao_alternativas": {
+      "A": "Amplitude mede a diferença entre extremos, não o valor típico.",
+      "B": "4 das 5 lojas cobram no máximo R$ 1.350, então R$ 1.800 está bem acima do preço típico.",
+      "C": "Como não há repetição, o conjunto é amodal."
+    }
+  },
+  {
+    "id": "9E1.4_q005",
+    "habilidade": "9E1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma máquina A empacota arroz com média 500 g e amplitude 6 g. Uma máquina B empacota com média 500 g e amplitude 34 g. Podemos concluir que:",
+    "alternativas": [
+      "a máquina A é mais regular (homogênea) que a máquina B.",
+      "a máquina B é mais precisa que a máquina A.",
+      "as duas máquinas têm exatamente a mesma regularidade.",
+      "a máquina B produz pacotes mais pesados em média."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Menor amplitude (6 g contra 34 g) significa menor variação em torno da média, logo maior regularidade.",
+    "explicacao_erro": "A resposta certa é que a máquina A é mais regular, pois sua amplitude é muito menor.",
+    "explicacao_alternativas": {
+      "B": "Amplitude maior indica maior variação, portanto menor precisão.",
+      "C": "Mesma média não significa mesma regularidade.",
+      "D": "Ambas têm exatamente a mesma média (500 g)."
+    }
+  },
+  {
+    "id": "9E1.4_q006",
+    "habilidade": "9E1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um aluno tirou 8, 8, 8 e 8 em quatro avaliações. Se na quinta avaliação ele tirar <strong>2</strong>, o que acontecerá com a <strong>média</strong> e com a <strong>mediana</strong>?",
+    "alternativas": [
+      "Ambas permanecem iguais a 8.",
+      "A média cai para 6,8, mas a mediana continua igual a 8.",
+      "A mediana cai para 6,8, mas a média continua igual a 8.",
+      "Ambas caem para 6,8."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Nova média: (8+8+8+8+2)/5 = 34/5 = 6,8. Ordenando (2, 8, 8, 8, 8), o termo central (mediana) continua sendo 8.",
+    "explicacao_erro": "A resposta certa é: a média cai para 6,8, enquanto a mediana permanece 8.",
+    "explicacao_alternativas": {
+      "A": "A nota 2 reduz a média para 6,8.",
+      "C": "Quem cai para 6,8 é a média, não a mediana.",
+      "D": "A mediana dos valores ordenados (2, 8, 8, 8, 8) ainda é 8."
+    }
+  },
+  {
+    "id": "9E1.4_q007",
+    "habilidade": "9E1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um campeonato de basquete, a altura média dos 5 titulares de um time é <strong>1,92 m</strong>. Se o jogador mais baixo (1,80 m) sair e entrar um de <strong>1,95 m</strong>, o que acontece com a média de altura do time?",
+    "alternativas": [
+      "Diminui 0,03 m.",
+      "Permanece a mesma.",
+      "Aumenta 0,03 m (passa para 1,95 m).",
+      "Aumenta 0,15 m."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A soma das alturas aumentou 1,95 − 1,80 = 0,15 m. Dividindo pelos 5 jogadores: 0,15 ÷ 5 = 0,03 m de aumento na média.",
+    "explicacao_erro": "A resposta certa é: aumenta 0,03 m (0,15 m de ganho total ÷ 5 jogadores).",
+    "explicacao_alternativas": {
+      "A": "O jogador que entrou é mais alto, então a média aumenta.",
+      "B": "Como a soma mudou, a média também muda.",
+      "D": "0,15 m é o aumento na soma total, que deve ser dividido por 5."
+    }
+  },
+  {
+    "id": "9E1.4_q008",
+    "habilidade": "9E1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Considere o conjunto de dados ordenados: <strong>5, 8, 10, 12, 15</strong>. Se somarmos <strong>4 unidades</strong> a cada um dos cinco números, o que acontece com a <strong>média</strong> e com a <strong>amplitude</strong>?",
+    "alternativas": [
+      "A média aumenta em 4 e a amplitude não muda.",
+      "Ambas aumentam em 4.",
+      "A média não muda e a amplitude aumenta em 4.",
+      "A média aumenta em 20 e a amplitude aumenta em 4."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Novo conjunto: 9, 12, 14, 16, 19. A média passa de 10 para 14 (+4), mas a amplitude continua 19 − 9 = 10 (igual a 15 − 5).",
+    "explicacao_erro": "A resposta certa é: a média aumenta em 4, mas a amplitude permanece igual (10).",
+    "explicacao_alternativas": {
+      "B": "Como tanto o maior quanto o menor sobem 4, a diferença entre eles não muda.",
+      "C": "É exatamente o oposto: a média sobe 4 e a amplitude fica igual.",
+      "D": "20 é o aumento da soma total, não da média."
+    }
+  },
+  {
+    "id": "9E1.4_q009",
+    "habilidade": "9E1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um professor observou que metade dos seus 30 alunos tirou nota <strong>maior ou igual a 7,5</strong> e a outra metade tirou nota <strong>menor ou igual a 7,5</strong>. Essa informação garante que 7,5 é aproximadamente a:",
+    "alternativas": [
+      "moda da turma.",
+      "amplitude das notas.",
+      "média da turma.",
+      "mediana da turma."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A mediana é justamente o valor que divide o conjunto ordenado em duas metades (50% abaixo e 50% acima).",
+    "explicacao_erro": "A resposta certa é mediana da turma, pois ela separa os 50% menores dos 50% maiores.",
+    "explicacao_alternativas": {
+      "A": "A moda é a nota mais repetida, que pode estar em qualquer faixa.",
+      "B": "Amplitude é a diferença entre a maior e a menor nota.",
+      "C": "A média depende dos valores exatos de todas as notas e pode ser bem diferente de 7,5."
+    }
+  },
+  {
+    "id": "9E1.4_q010",
+    "habilidade": "9E1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um conjunto de 5 números positivos com <strong>amplitude igual a 0</strong>, podemos afirmar com certeza que:",
+    "alternativas": [
+      "a média é igual a 0.",
+      "todos os 5 números são iguais entre si.",
+      "a mediana é maior que a média.",
+      "o conjunto não tem moda."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Se maior − menor = 0, então o maior e o menor valor são iguais, logo todos os números do conjunto são iguais.",
+    "explicacao_erro": "A resposta certa é que todos os 5 números são iguais entre si.",
+    "explicacao_alternativas": {
+      "A": "Se os números são positivos, a média é positiva (igual ao valor repetido).",
+      "C": "Como todos são iguais, média = mediana = moda.",
+      "D": "O único valor presente aparece 5 vezes, sendo a moda."
+    }
+  },
+  {
+    "id": "9E1.4_q011",
+    "habilidade": "9E1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma semana, o número de atendimentos em um posto foi: <strong>32, 45, 29, 51 e 38</strong>. Qual foi a <strong>amplitude</strong> do número de atendimentos?",
+    "resposta": "22",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 é a diferença entre o último e o primeiro dia (38 − 32); use o maior (51) e o menor (29)."
+      },
+      {
+        "resposta": "39",
+        "motivo": "39 é a média dos atendimentos; a amplitude é 51 − 29 = 22."
+      }
+    ],
+    "explicacao_acerto": "Correto! Maior = 51 e menor = 29. Amplitude = 51 − 29 = 22.",
+    "explicacao_erro": "51 − 29 = 22."
+  },
+  {
+    "id": "9E1.4_q012",
+    "habilidade": "9E1.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A amplitude de um conjunto de idades é <strong>14 anos</strong>. Se a pessoa mais nova do grupo tem <strong>11 anos</strong>, qual é a idade da pessoa <strong>mais velha</strong>?",
+    "resposta": "25",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Como amplitude = maior − menor, temos 14 = maior − 11 → maior = 14 + 11 = 25."
+      },
+      {
+        "resposta": "14",
+        "motivo": "14 é a diferença entre a mais velha e a mais nova, não a idade da mais velha."
+      }
+    ],
+    "explicacao_acerto": "Correto! Maior − 11 = 14 → Maior = 14 + 11 = 25 anos.",
+    "explicacao_erro": "Maior idade = menor idade + amplitude = 11 + 14 = 25."
+  },
+  {
+    "id": "9E1.4_q013",
+    "habilidade": "9E1.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As notas de 4 provas foram <strong>6, 7, 8 e 7</strong>. Se o professor multiplicar todas as notas por <strong>1,5</strong>, qual será a <strong>nova média</strong> dessas notas?",
+    "resposta": "10,5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "7 é a média original; multiplicando todas as notas por 1,5, a média também fica multiplicada por 1,5: 7 × 1,5 = 10,5."
+      },
+      {
+        "resposta": "8,5",
+        "motivo": "O professor multiplicou por 1,5 (não somou 1,5): 7 × 1,5 = 10,5."
+      }
+    ],
+    "explicacao_acerto": "Correto! A média original é (6+7+8+7)/4 = 7. Multiplicando todos os valores por 1,5, a média vira 7 × 1,5 = 10,5.",
+    "explicacao_erro": "Média original = 7; nova média = 7 × 1,5 = 10,5."
+  },
+  {
+    "id": "9E1.4_q014",
+    "habilidade": "9E1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A amplitude de um conjunto numérico nunca pode ser negativa.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Como o maior valor é sempre maior ou igual ao menor valor, (maior − menor) ≥ 0.",
+    "explicacao_erro": "A afirmação é verdadeira: maior − menor é sempre maior ou igual a zero."
+  },
+  {
+    "id": "9E1.4_q015",
+    "habilidade": "9E1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Se duas turmas têm exatamente a mesma média aritmética em uma prova, então ambas tiveram necessariamente a mesma amplitude de notas.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: uma turma pode ter notas entre 6 e 8 (média 7, amplitude 2) e outra entre 4 e 10 (média 7, amplitude 6).",
+    "explicacao_erro": "A afirmação é falsa: turmas com a mesma média podem ter dispersões (amplitudes) bem diferentes."
+  }
+]

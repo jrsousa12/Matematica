@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9G2.3_q001",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma dos ângulos internos de um <strong>pentágono</strong> convexo (5 lados)?",
+    "alternativas": [
+      "720°",
+      "360°",
+      "540°",
+      "180°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Sᵢ = (5 − 2) × 180° = 3 × 180° = 540°.",
+    "explicacao_erro": "A resposta certa é 540° ((5 − 2) × 180° = 540°).",
+    "explicacao_alternativas": {
+      "A": "720° é a soma dos ângulos internos de um hexágono.",
+      "B": "360° é a soma dos ângulos internos de um quadrilátero.",
+      "D": "180° é a soma dos ângulos internos de um triângulo."
+    }
+  },
+  {
+    "id": "9G2.3_q002",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No triângulo <em>ABC</em>, a ceviana <em>AM</em> liga o vértice <em>A</em> ao ponto médio do lado <em>BC</em>. Qual é o nome dessa ceviana?",
+    "alternativas": [
+      "Altura",
+      "Mediatriz",
+      "Bissetriz",
+      "Mediana"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A mediana liga um vértice ao ponto médio do lado oposto.",
+    "explicacao_erro": "A resposta certa é Mediana.",
+    "explicacao_alternativas": {
+      "A": "Altura é o segmento perpendicular ao lado oposto (forma 90°).",
+      "B": "Mediatriz é uma reta perpendicular ao lado pelo seu ponto médio, não necessariamente passando pelo vértice.",
+      "C": "Bissetriz divide o ângulo do vértice em duas partes iguais."
+    }
+  },
+  {
+    "id": "9G2.3_q003",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a medida de cada <strong>ângulo interno</strong> de um <strong>hexágono regular</strong> (6 lados)?",
+    "alternativas": [
+      "108°",
+      "90°",
+      "120°",
+      "135°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Sᵢ = (6 − 2) × 180° = 720°. Dividindo pelos 6 ângulos iguais: 720° ÷ 6 = 120°.",
+    "explicacao_erro": "A resposta certa é 120° (720° ÷ 6 = 120°).",
+    "explicacao_alternativas": {
+      "A": "108° é o ângulo interno do pentágono regular.",
+      "B": "90° é o ângulo interno do quadrado.",
+      "D": "135° é o ângulo interno do octógono regular."
+    }
+  },
+  {
+    "id": "9G2.3_q004",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadrilátero convexo possui três ângulos internos medindo <strong>85°, 110° e 75°</strong>. Quanto mede o quarto ângulo?",
+    "alternativas": [
+      "100°",
+      "80°",
+      "70°",
+      "90°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A soma dos 4 ângulos é 360°: 85 + 110 + 75 = 270°. Logo, 360° − 270° = 90°.",
+    "explicacao_erro": "A resposta certa é 90° (360° − 270° = 90°).",
+    "explicacao_alternativas": {
+      "A": "85 + 110 + 75 + 100 = 370° ≠ 360°.",
+      "B": "85 + 110 + 75 + 80 = 350° ≠ 360°.",
+      "C": "85 + 110 + 75 + 70 = 340° ≠ 360°."
+    }
+  },
+  {
+    "id": "9G2.3_q005",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No triângulo <em>ABC</em>, temos <strong>B̂ = 50°</strong> e <strong>Ĉ = 70°</strong>. Se <em>AD</em> é a <strong>bissetriz</strong> do ângulo <em>Â</em>, qual é a medida do ângulo <strong>BÂD</strong>?",
+    "alternativas": [
+      "30°",
+      "60°",
+      "40°",
+      "25°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Â = 180° − (50° + 70°) = 60°. Como AD é bissetriz, divide Â ao meio: 60° ÷ 2 = 30°.",
+    "explicacao_erro": "A resposta certa é 30° (Â = 60°, logo metade vale 30°).",
+    "explicacao_alternativas": {
+      "B": "60° é o ângulo Â inteiro, antes de dividir pela bissetriz.",
+      "C": "50° + 70° = 120°, sobrando 60° para Â (metade é 30°).",
+      "D": "25° é metade de B̂ (50°), não de Â."
+    }
+  },
+  {
+    "id": "9G2.3_q006",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um robô dá uma volta completa seguindo o contorno de um polígono regular, girando o mesmo ângulo externo em cada esquina. Se ele girou <strong>45°</strong> em cada esquina, quantos lados tem esse polígono?",
+    "alternativas": [
+      "6 lados",
+      "8 lados",
+      "9 lados",
+      "10 lados"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! A soma dos ângulos externos é sempre 360°: 360° ÷ 45° = 8 lados (octógono).",
+    "explicacao_erro": "A resposta certa é 8 lados (360° ÷ 45° = 8).",
+    "explicacao_alternativas": {
+      "A": "No hexágono (6 lados), o giro externo é 360° ÷ 6 = 60°.",
+      "C": "No eneágono (9 lados), o giro externo é 360° ÷ 9 = 40°.",
+      "D": "No decágono (10 lados), o giro externo é 360° ÷ 10 = 36°."
+    }
+  },
+  {
+    "id": "9G2.3_q007",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No triângulo <em>ABC</em>, o segmento <em>AH</em> é a <strong>altura</strong> relativa ao lado <em>BC</em> (formando 90° em <em>H</em>). Se o ângulo <strong>B̂ = 54°</strong>, quanto mede o ângulo <strong>BÂH</strong>?",
+    "alternativas": [
+      "54°",
+      "46°",
+      "36°",
+      "26°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O triângulo ABH é retângulo em H (90°): BÂH = 180° − 90° − 54° = 36°.",
+    "explicacao_erro": "A resposta certa é 36° (90° − 54° = 36°).",
+    "explicacao_alternativas": {
+      "A": "54° é a medida de B̂.",
+      "B": "90 − 54 = 36, não 46.",
+      "D": "90 − 54 = 36, não 26."
+    }
+  },
+  {
+    "id": "9G2.3_q008",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma dos ângulos internos de um polígono convexo é igual a <strong>1.440°</strong>. Quantos lados tem esse polígono?",
+    "alternativas": [
+      "10 lados",
+      "8 lados",
+      "12 lados",
+      "9 lados"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! (n − 2) × 180° = 1.440° → n − 2 = 1.440 ÷ 180 = 8 → n = 8 + 2 = 10 lados.",
+    "explicacao_erro": "A resposta certa é 10 lados (n − 2 = 8 → n = 10).",
+    "explicacao_alternativas": {
+      "B": "Para 8 lados, Sᵢ = 6 × 180° = 1.080°.",
+      "C": "Para 12 lados, Sᵢ = 10 × 180° = 1.800°.",
+      "D": "Para 9 lados, Sᵢ = 7 × 180° = 1.260°."
+    }
+  },
+  {
+    "id": "9G2.3_q009",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um polígono regular, cada ângulo interno mede <strong>144°</strong>. Quantos <strong>lados</strong> possui esse polígono?",
+    "alternativas": [
+      "8 lados",
+      "9 lados",
+      "12 lados",
+      "10 lados"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O ângulo externo é 180° − 144° = 36°. Como a soma dos externos é 360°, temos n = 360° ÷ 36° = 10 lados.",
+    "explicacao_erro": "A resposta certa é 10 lados (ângulo externo = 36°, e 360° ÷ 36° = 10).",
+    "explicacao_alternativas": {
+      "A": "No octógono regular (8 lados), o ângulo interno é 135°.",
+      "B": "No eneágono regular (9 lados), o ângulo interno é 140°.",
+      "C": "No dodecágono regular (12 lados), o ângulo interno é 150°."
+    }
+  },
+  {
+    "id": "9G2.3_q010",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo <em>ABC</em>, temos <strong>B̂ = 68°</strong> e <strong>Ĉ = 32°</strong>. Traçamos a <strong>bissetriz</strong> <em>BD</em> do ângulo <em>B̂</em> (encontrando o lado <em>AC</em> em <em>D</em>). Quanto mede o ângulo <strong>BDĈ</strong>?",
+    "alternativas": [
+      "102°",
+      "114°",
+      "80°",
+      "66°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! A bissetriz divide B̂ = 68° ao meio: DBĈ = 34°. No triângulo BDC, temos 34° + 32° + BDĈ = 180° → BDĈ = 180° − 66° = 114°.",
+    "explicacao_erro": "A resposta certa é 114°: no triângulo BDC, os outros ângulos são 34° (metade de 68°) e 32°; 180° − 66° = 114°.",
+    "explicacao_alternativas": {
+      "A": "102° seria 34° + 68°.",
+      "C": "80° é a medida do ângulo Â do triângulo ABC.",
+      "D": "66° é a soma de 34° + 32°, faltou subtrair de 180°."
+    }
+  },
+  {
+    "id": "9G2.3_q011",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a medida (em graus) de cada ângulo interno de um <strong>pentágono regular</strong> (5 lados)?",
+    "resposta": "108",
+    "erros_previstos": [
+      {
+        "resposta": "540",
+        "motivo": "540° é a soma dos 5 ângulos; divida por 5 para obter cada ângulo."
+      },
+      {
+        "resposta": "72",
+        "motivo": "72° é o ângulo externo (360° ÷ 5); o interno é 180° − 72° = 108°."
+      }
+    ],
+    "explicacao_acerto": "Correto! (5 − 2)×180° ÷ 5 = 540° ÷ 5 = 108°.",
+    "explicacao_erro": "540° ÷ 5 = 108°."
+  },
+  {
+    "id": "9G2.3_q012",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo <em>ABC</em>, a mediana <em>AM</em> divide o lado <em>BC</em> em dois segmentos de medidas <strong>2x + 3</strong> e <strong>x + 9</strong>. Qual é o comprimento total do lado <strong>BC</strong>?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 é o valor de x (2x + 3 = x + 9 → x = 6). Cada metade mede 6 + 9 = 15, logo BC = 30."
+      },
+      {
+        "resposta": "15",
+        "motivo": "15 é apenas metade do lado BC; o lado todo mede 15 + 15 = 30."
+      }
+    ],
+    "explicacao_acerto": "Correto! A mediana corta BC ao meio: 2x + 3 = x + 9 → x = 6. Cada metade vale 15, então BC = 30.",
+    "explicacao_erro": "x = 6 → cada metade vale 15 → BC = 30."
+  },
+  {
+    "id": "9G2.3_q013",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a diferença (em graus) entre o <strong>ângulo interno</strong> e o <strong>ângulo externo</strong> de um <strong>dodecágono regular</strong> (12 lados)?",
+    "resposta": "120",
+    "erros_previstos": [
+      {
+        "resposta": "150",
+        "motivo": "150° é a medida do ângulo interno; subtraia o externo (30°) para achar 120°."
+      },
+      {
+        "resposta": "30",
+        "motivo": "30° é a medida do ângulo externo (360° ÷ 12)."
+      }
+    ],
+    "explicacao_acerto": "Correto! Externo = 360° ÷ 12 = 30°. Interno = 180° − 30° = 150°. Diferença: 150° − 30° = 120°.",
+    "explicacao_erro": "Interno (150°) − Externo (30°) = 120°."
+  },
+  {
+    "id": "9G2.3_q014",
+    "habilidade": "9G2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A soma dos ângulos externos de um decágono convexo é igual a 360°, assim como em um triângulo.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! A soma dos ângulos externos de qualquer polígono convexo é sempre 360°, independentemente do número de lados.",
+    "explicacao_erro": "A afirmação é verdadeira: Sₑ = 360° para qualquer polígono convexo."
+  },
+  {
+    "id": "9G2.3_q015",
+    "habilidade": "9G2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Em qualquer triângulo escaleno, a altura e a mediana traçadas de um mesmo vértice são sempre o mesmo segmento.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: isso ocorre no triângulo equilátero (e em relação à base do isósceles), não no escaleno.",
+    "explicacao_erro": "A afirmação é falsa: no triângulo escaleno, altura, mediana e bissetriz de um vértice são segmentos distintos."
+  }
+]

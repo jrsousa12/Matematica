@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9G1.5_l01",
+    "habilidade": "9G1.5",
+    "titulo": "Propriedades do triângulo",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Em todo triângulo, a soma dos três ângulos internos é sempre 180°, e cada lado deve ser menor que a soma dos outros dois lados (condição de existência)."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Soma dos ângulos internos",
+        "enunciado": "Um triângulo tem dois ângulos internos medindo 48° e 72°. Quanto mede o terceiro ângulo?",
+        "passos": [
+          "Somamos os dois ângulos conhecidos: 48° + 72° = [[120°]].",
+          "Subtraímos de 180°: 180° − 120° = [[60°]].",
+          "Resposta: 60°."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Condição de existência",
+        "enunciado": "É possível construir um triângulo com lados medindo 4 cm, 5 cm e 10 cm?",
+        "passos": [
+          "Testamos se o maior lado é menor que a soma dos outros dois.",
+          "Soma dos menores: 4 + 5 = [[9]] cm.",
+          "Como 10 cm é [[maior]] que 9 cm, os lados menores não alcançam para fechar o triângulo.",
+          "Resposta: Não é possível formar um triângulo."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que lados como 3 cm, 4 cm e 7 cm formam triângulo (porque 3 + 4 = 7).",
+        "certo": "A soma de dois lados precisa ser ESTRITAMENTE MAIOR que o terceiro lado (3 + 4 = 7 fica apenas uma linha reta, não fecha triângulo)."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual dos conjuntos de medidas abaixo <strong>pode</strong> formar um triângulo?",
+          "alternativas": [
+            "2 cm, 3 cm e 6 cm",
+            "5 cm, 5 cm e 10 cm",
+            "6 cm, 8 cm e 11 cm",
+            "4 cm, 9 cm e 15 cm"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! 6 + 8 = 14 cm, que é maior que o maior lado (11 cm).",
+          "explicacao_erro": "A resposta certa é 6 cm, 8 cm e 11 cm, pois 6 + 8 > 11.",
+          "explicacao_alternativas": {
+            "A": "2 + 3 = 5, que é menor que 6.",
+            "B": "5 + 5 = 10, não é estritamente maior que 10.",
+            "D": "4 + 9 = 13, que é menor que 15."
+          }
+        },
+        "dica": "Some os dois menores lados e veja se o resultado é estritamente maior que o maior lado."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Soma dos ângulos internos de qualquer triângulo = 180°.",
+        "Teorema do ângulo externo: um ângulo externo equivale à soma dos dois internos não adjacentes.",
+        "Desigualdade triangular: qualquer lado é menor que a soma dos outros dois (a < b + c).",
+        "Ao maior lado opõe-se o maior ângulo (e vice-versa)."
+      ],
+      "exemplo": {
+        "enunciado": "Os ângulos de um triângulo são x, 2x e 3x. Qual é o valor de x?",
+        "resposta": "x + 2x + 3x = 180° → 6x = 180° → x = 30°."
+      },
+      "cuidado": "Se a soma de dois lados der exatamente igual ao terceiro, não há triângulo."
+    },
+    "leia_mais": [
+      "O triângulo é o único polígono rígido: uma vez escolhidos os comprimentos dos três lados, sua forma não pode ser deformada sem quebrar ou dobrar um dos lados. É por isso que pontes metálicas, torres de energia e telhados são cheios de treliças triangulares.",
+      "A soma dos ângulos externos de qualquer triângulo (um em cada vértice) é sempre 360°, assim como em qualquer outro polígono convexo."
+    ]
+  }
+]

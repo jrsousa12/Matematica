@@ -1,0 +1,77 @@
+[
+  {
+    "id": "9E1.3_l01",
+    "habilidade": "9E1.3",
+    "titulo": "Finalidade de uma pesquisa",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Toda pesquisa estatística começa com uma pergunta ou finalidade clara: entender um fenômeno, comparar grupos, prever demandas ou apoiar decisões. Quando estudamos toda a população, é um censo; quando estudamos apenas uma parte, é uma pesquisa amostral."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Censo ou pesquisa amostral?",
+        "enunciado": "Uma fábrica de lâmpadas quer testar a duração média de um lote de 10 000 unidades (o teste queima a lâmpada até parar). Ela deve fazer um censo ou uma pesquisa amostral?",
+        "passos": [
+          "Se testasse todas as 10 000 lâmpadas (censo), não sobraria nenhuma para vender.",
+          "Como o teste é destrutivo e a população é grande, ela seleciona uma [[amostra]] representativa (ex.: 100 lâmpadas).",
+          "Resposta: Pesquisa amostral."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Identificando a finalidade",
+        "enunciado": "A cantina da escola perguntou aos alunos quais frutas eles preferem para o lanche. Qual é a finalidade dessa pesquisa?",
+        "passos": [
+          "O público-alvo são os [[alunos]] que consomem na cantina.",
+          "A informação coletada serve para planejar o cardápio e ajustar o estoque conforme a preferência real.",
+          "Resposta: Orientar a escolha e a compra de frutas da cantina de acordo com a preferência dos alunos."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Confundir o instrumento de coleta (questionário) com a finalidade (objetivo) da pesquisa.",
+        "certo": "A finalidade responde 'PARA QUÊ' a pesquisa está sendo feita; o questionário é apenas o 'COMO' coletar os dados."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Em qual situação a realização de um <strong>censo</strong> (pesquisa com 100% da população) é a opção mais viável e recomendada?",
+          "alternativas": [
+            "Avaliar o sabor de todos os biscoitos produzidos em uma fábrica.",
+            "Descobrir a intenção de voto dos 150 milhões de eleitores de um país na semana anterior à eleição.",
+            "Verificar a preferência de passeio entre os 28 alunos de uma única turma do 9º ano.",
+            "Testar a resistência até a quebra de todos os parafusos de um lote."
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! A turma tem apenas 28 alunos (população pequena e acessível) e a pergunta não destrói o elemento pesquisado.",
+          "explicacao_erro": "A resposta certa é: Verificar a preferência de passeio entre os 28 alunos de uma única turma do 9º ano.",
+          "explicacao_alternativas": {
+            "A": "Comer todos os biscoitos impediria a venda (teste destrutivo).",
+            "B": "Entrevistar 150 milhões de pessoas em uma semana é inviável; usa-se amostra.",
+            "D": "Testar até quebrar destruiria todo o lote."
+          }
+        },
+        "dica": "O censo faz sentido quando a população é pequena ou há tempo/recursos para ouvir todos sem destruir o produto."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Finalidade da pesquisa: problema que se deseja resolver ou decisão a tomar.",
+        "Pesquisa censitária (censo): investiga 100% da população (ex.: Censo do IBGE).",
+        "Pesquisa amostral: investiga parte representativa (quando a população é grande ou o teste é destrutivo).",
+        "Viés amostral: ocorre quando a amostra não representa bem o grupo todo."
+      ],
+      "exemplo": {
+        "enunciado": "Por que pesquisas eleitorais entrevistam cerca de 2 000 pessoas em vez de todos os eleitores?",
+        "resposta": "Porque uma amostra bem selecionada traz resultados rápidos e com margem de erro controlada a custo muito menor."
+      },
+      "cuidado": "Entrevistar apenas quem frequenta um único local pode gerar viés e distorcer a conclusão sobre a cidade inteira."
+    },
+    "leia_mais": [
+      "No Brasil, o IBGE realiza o Censo Demográfico (pesquisa censitária) a cada década para conhecer o perfil completo da população e orientar políticas públicas de saúde, educação e transporte.",
+      "Em pesquisas de opinião e controle de qualidade industrial, a amostragem probabilística garante que todo indivíduo tenha chance conhecida de ser sorteado, reduzindo o viés."
+    ]
+  }
+]

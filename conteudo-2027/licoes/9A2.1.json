@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9A2.1_l01",
+    "habilidade": "9A2.1",
+    "titulo": "Proporcionalidade direta, inversa e escalas",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Duas grandezas são diretamente proporcionais quando aumentam ou diminuem na mesma razão; são inversamente proporcionais quando dobrar uma reduz a outra à metade."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Proporcionalidade direta e inversa",
+        "enunciado": "Se 4 pintores levam 6 dias para pintar um muro, quantos dias levarão 8 pintores no mesmo ritmo?",
+        "passos": [
+          "Mais pintores trabalhando fazem o serviço em [[menos]] dias: grandezas inversamente proporcionais.",
+          "O produto (pintores × dias) é constante: 4 × 6 = [[24]].",
+          "Para 8 pintores: 8 × d = 24 → d = 24 ÷ 8 = [[3]].",
+          "Resposta: 3 dias."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Escala em mapas",
+        "enunciado": "Em um mapa de escala 1 : 500.000, duas cidades estão a 4 cm de distância. Qual é a distância real em km?",
+        "passos": [
+          "Escala 1 : 500.000 significa que 1 cm no mapa vale [[500.000]] cm no real.",
+          "Multiplicamos por 4: 4 × 500.000 = [[2.000.000]] cm.",
+          "Convertendo cm para km (dividimos por 100.000): 2.000.000 ÷ 100.000 = [[20]] km.",
+          "Resposta: 20 km."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Aplicar multiplicação cruzada direto em problemas inversamente proporcionais (como velocidade e tempo ou trabalhadores e dias).",
+        "certo": "Antes de montar a regra de três, pergunte sempre: 'Se uma grandeza dobrar, a outra dobra (direta) ou cai pela metade (inversa)?'."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "A uma velocidade média de <strong>80 km/h</strong>, um ônibus faz um trajeto em <strong>3 horas</strong>. Se fizer o mesmo trajeto a <strong>60 km/h</strong>, quanto tempo levará?",
+          "alternativas": [
+            "2,25 horas",
+            "4 horas",
+            "3,5 horas",
+            "5 horas"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! Velocidade e tempo são inversamente proporcionais: 80 × 3 = 60 × t → 240 = 60t → t = 4 horas.",
+          "explicacao_erro": "A resposta certa é 4 horas, pois a distância total é 80 × 3 = 240 km, e 240 ÷ 60 = 4 h.",
+          "explicacao_alternativas": {
+            "A": "2,25 h ocorreria se velocidade e tempo fossem diretamente proporcionais (mais devagar leva mais tempo).",
+            "C": "240 ÷ 60 = 4, não 3,5.",
+            "D": "5 horas seria a 48 km/h."
+          }
+        },
+        "dica": "Calcule primeiro a distância percorrida (velocidade × tempo) e depois divida pela nova velocidade."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Diretamente proporcionais: razão constante (y/x = k); multiplique cruzado.",
+        "Inversamente proporcionais: produto constante (x·y = k); multiplique em linha.",
+        "Escala = (medida no desenho) ÷ (medida real), ambas na mesma unidade.",
+        "Lembre: 1 km = 100.000 cm (útil para converter escalas de mapas)."
+      ],
+      "exemplo": {
+        "enunciado": "3 cadernos custam R$ 36,00. Quanto custam 5 cadernos?",
+        "resposta": "Direta: 36/3 = 12 por caderno → 5 × 12 = R$ 60,00."
+      },
+      "cuidado": "Em escalas, nunca misture centímetros do mapa com metros ou quilômetros reais sem converter antes."
+    },
+    "leia_mais": [
+      "A proporcionalidade é uma das ideias mais úteis da Matemática: aparece em receitas culinárias, plantas arquitetônicas, conversão de moedas, consumo de combustível e divisão de lucros em sociedade.",
+      "Nas escalas de mapas, quanto maior o denominador (como 1 : 10.000.000), menor é o nível de detalhe e maior a área abrangida; já em plantas de casas (como 1 : 50 ou 1 : 100), os detalhes aparecem bem maiores."
+    ]
+  }
+]

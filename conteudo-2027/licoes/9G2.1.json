@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9G2.1_l01",
+    "habilidade": "9G2.1",
+    "titulo": "Deslocamento em mapas e plantas",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Para descrever trajetos em mapas, plantas e malhas quadriculadas, combinamos referências de direção (norte/sul/leste/oeste ou esquerda/direita/frente) com a escala do desenho."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Trajeto com giros de 90°",
+        "enunciado": "Partindo da origem (0, 0) voltado para o Leste (+x), um robô anda 4 casas, gira 90° à esquerda e anda 3 casas. Onde ele para?",
+        "passos": [
+          "Andando 4 casas para o Leste (+x), ele chega a (4, [[0]]).",
+          "Girar 90° à esquerda de quem olha para o Leste aponta para o Norte ([[+y]]).",
+          "Andando 3 casas para o Norte, soma 3 em y: (4, [[3]]).",
+          "Resposta: O robô para no ponto (4, 3)."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Deslocamento real pela escala",
+        "enunciado": "Em uma planta na escala 1 : 500, um corredor mede 3 cm de comprimento. Quantos metros ele mede na realidade?",
+        "passos": [
+          "Na escala 1 : 500, cada 1 cm no desenho vale [[500]] cm na realidade.",
+          "Multiplicamos: 3 × 500 = [[1 500]] cm.",
+          "Convertendo para metros (dividindo por 100): 1 500 ÷ 100 = [[15]] m.",
+          "Resposta: O corredor mede 15 m na realidade."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Confundir esquerda/direita do observador no mapa com a esquerda/direita da folha quando o personagem está virado para o Sul ou Oeste.",
+        "certo": "Sempre imagine o sentido em que a pessoa ou veículo está caminhando antes de decidir o que é virar à esquerda ou à direita."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Uma pessoa caminha 6 quarteirões para o Leste e depois 8 quarteirões para o Norte. Se cada quarteirão mede 100 m, qual é a <strong>distância em linha reta</strong> do ponto inicial até o ponto final?",
+          "alternativas": [
+            "1 000 m",
+            "1 400 m",
+            "200 m",
+            "800 m"
+          ],
+          "correta": "A",
+          "explicacao_acerto": "Correto! Os deslocamentos formam 90° (600 m e 800 m). Por Pitágoras: √(600² + 800²) = 1 000 m.",
+          "explicacao_erro": "A resposta certa é 1 000 m (triângulo 6-8-10 multiplicado por 100 m).",
+          "explicacao_alternativas": {
+            "B": "1 400 m é a distância caminhada pelas ruas (600 + 800), não em linha reta.",
+            "C": "200 m é a diferença 800 − 600.",
+            "D": "800 m é apenas o trecho para o Norte."
+          }
+        },
+        "dica": "Leste e Norte são perpendiculares (90°); use Pitágoras nos catetos 600 m e 800 m."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Rosa dos ventos: Norte (cima, +y), Sul (baixo, −y), Leste (direita, +x), Oeste (esquerda, −x).",
+        "Giro de 90° à esquerda no sentido anti-horário: Norte → Oeste → Sul → Leste → Norte.",
+        "Escala 1 : E significa que 1 unidade no mapa equivale a E unidades reais.",
+        "Deslocamentos perpendiculares têm distância direta dada por Pitágoras."
+      ],
+      "exemplo": {
+        "enunciado": "Quem olha para o Sul e vira 90° à direita passa a olhar para qual direção?",
+        "resposta": "Para o Oeste (sentido horário a partir do Sul)."
+      },
+      "cuidado": "Distância percorrida no trajeto (soma dos trechos) é diferente do deslocamento em linha reta."
+    },
+    "leia_mais": [
+      "Em mapas rodoviários e plantas baixas, a legenda com escala numérica (1 : 10 000) ou escala gráfica garante que qualquer pessoa consiga estimar tempos de caminhada e dimensões reais.",
+      "Na programação de robótica e jogos, comandos relativos ('avance 3, gire 90° à direita') precisam ser traduzidos para coordenadas absolutas (x, y) a cada movimento."
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9G2.6_l01",
+    "habilidade": "9G2.6",
+    "titulo": "Teorema de Tales (paralelas e transversais)",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Um feixe de retas paralelas cortado por duas retas transversais determina segmentos proporcionais. A razão entre dois segmentos de uma transversal é igual à razão dos segmentos correspondentes na outra."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Aplicando a proporção direta",
+        "enunciado": "Três retas paralelas são cortadas por duas transversais. Na primeira transversal os segmentos medem 4 cm e 6 cm; na segunda medem x e 9 cm. Calcule x.",
+        "passos": [
+          "Montamos a proporção com os segmentos correspondentes: 4 / 6 = x / [[9]].",
+          "Multiplicamos cruzado: 6·x = 4 × 9 = [[36]].",
+          "Dividimos por 6: x = 36 ÷ 6 = [[6]] cm.",
+          "Resposta: x = 6 cm."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Tales no triângulo",
+        "enunciado": "Em um triângulo ABC, uma reta paralela ao lado BC corta AB em M e AC em N. Se AM = 5, MB = 10 e AN = 4, quanto mede NC?",
+        "passos": [
+          "Como MN é paralelo a BC, vale o Teorema de Tales: AM / MB = AN / [[NC]].",
+          "Substituímos os valores: 5 / 10 = 4 / NC.",
+          "Multiplicamos cruzado: 5·NC = 10 × 4 = [[40]].",
+          "Calculamos: NC = 40 ÷ 5 = [[8]].",
+          "Resposta: NC = 8."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Trocar a ordem dos segmentos na proporção (por exemplo, igualar parte de cima / baixo de um lado com baixo / cima do outro).",
+        "certo": "Mantenha sempre a mesma correspondência: cima / baixo na primeira transversal = cima / baixo na segunda transversal."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Três ruas paralelas são cortadas por duas avenidas transversais. Na avenida 1, dois quarteirões seguidos medem 30 m e 50 m. Na avenida 2, o quarteirão correspondente ao de 30 m mede 45 m. Quanto mede o outro quarteirão da avenida 2?",
+          "alternativas": [
+            "65 m",
+            "75 m",
+            "80 m",
+            "90 m"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! Pela proporção 30 / 50 = 45 / x, temos 30x = 2250, logo x = 75 m.",
+          "explicacao_erro": "A resposta certa é 75 m, pois 30 / 50 = 45 / x resulta em x = 75.",
+          "explicacao_alternativas": {
+            "A": "65 m seria somar 15 m, mas a relação é multiplicativa, não aditiva.",
+            "C": "80 m equivale à soma 30 + 50, sem aplicar a proporção.",
+            "D": "90 m seria o dobro de 45 m, válido apenas se o segundo quarteirão fosse o dobro do primeiro."
+          }
+        },
+        "dica": "Monte a fração 30/50 = 45/x e multiplique em cruz."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Teorema de Tales: se r // s // t, então AB / BC = DE / EF.",
+        "Também vale a razão entre parte e todo: AB / AC = DE / DF.",
+        "Toda reta paralela a um lado de um triângulo divide os outros dois lados em segmentos proporcionais."
+      ],
+      "exemplo": {
+        "enunciado": "Se 2 / 5 = x / 15 em duas transversais, qual o valor de x?",
+        "resposta": "5x = 30, então x = 6."
+      },
+      "cuidado": "O Teorema de Tales só vale quando as retas do feixe são paralelas entre si."
+    },
+    "leia_mais": [
+      "Em loteamentos urbanos com ruas paralelas e avenidas inclinadas, o Teorema de Tales permite calcular frentes de terrenos sem precisar medir cada trecho diretamente com trena.",
+      "Quando uma reta paralela corta dois lados de um triângulo, ela também forma um triângulo menor semelhante ao triângulo original."
+    ]
+  }
+]

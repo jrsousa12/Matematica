@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9E2.2_q001",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma tabela de vendas de uma livraria mostrou: Janeiro = 120 livros, Fevereiro = 150 livros, Março = 180 livros, Abril = 90 livros. Em qual mês houve a <strong>maior queda</strong> em relação ao mês anterior?",
+    "alternativas": [
+      "Fevereiro",
+      "Março",
+      "Janeiro",
+      "Abril"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Em Fevereiro e Março houve aumento (+30 cada). Em Abril caiu de 180 para 90 (queda de 90 livros, ou 50%).",
+    "explicacao_erro": "A resposta certa é Abril.",
+    "explicacao_alternativas": {
+      "A": "Fevereiro teve aumento (+30).",
+      "B": "Março teve aumento (+30).",
+      "C": "Janeiro é o primeiro mês listado, sem mês anterior na tabela."
+    }
+  },
+  {
+    "id": "9E2.2_q002",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um gráfico de setores (pizza) representando as notas de 40 alunos, a fatia 'Aprovados' ocupa exatamente <strong>3/4 do círculo</strong> (270°). Quantos alunos foram aprovados?",
+    "alternativas": [
+      "10 alunos",
+      "20 alunos",
+      "30 alunos",
+      "35 alunos"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 3/4 de 40 = (3 × 40) ÷ 4 = 30 alunos (75%).",
+    "explicacao_erro": "A resposta certa é 30 alunos (3/4 de 40 = 30).",
+    "explicacao_alternativas": {
+      "A": "10 alunos corresponde a 1/4 (os não aprovados).",
+      "B": "20 alunos corresponde à metade (1/2).",
+      "D": "35 alunos corresponde a 87,5%."
+    }
+  },
+  {
+    "id": "9E2.2_q003",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma tabela mostra o gasto mensal de energia de uma casa: Iluminação = 20%, Chuveiro = 45%, Geladeira = 25%, Outros = 10%. Com base nesses dados, qual argumento é verdadeiro?",
+    "alternativas": [
+      "A geladeira gasta mais que o chuveiro.",
+      "O gasto total ultrapassa 100%.",
+      "Iluminação e Outros juntos somam 50%.",
+      "O chuveiro sozinho consome quase metade da energia da casa (45%)."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 45% está muito próximo de 50% (metade), sendo o maior item isolado da tabela.",
+    "explicacao_erro": "A resposta certa é: O chuveiro sozinho consome quase metade da energia da casa (45%).",
+    "explicacao_alternativas": {
+      "A": "25% (geladeira) é menor que 45% (chuveiro).",
+      "B": "20 + 45 + 25 + 10 = 100% exatamente.",
+      "C": "20% + 10% = 30%, não 50%."
+    }
+  },
+  {
+    "id": "9E2.2_q004",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um gráfico de barras mostra o número de medalhas de 4 escolas: Escola A = 12, Escola B = 18, Escola C = 9, Escola D = 15. Quantas medalhas a Escola B conquistou <strong>a mais</strong> que a Escola C?",
+    "alternativas": [
+      "9 medalhas",
+      "6 medalhas",
+      "12 medalhas",
+      "27 medalhas"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 18 − 9 = 9 medalhas (o dobro da Escola C).",
+    "explicacao_erro": "A resposta certa é 9 medalhas (18 − 9 = 9).",
+    "explicacao_alternativas": {
+      "B": "6 é a diferença entre B e A (18 − 12).",
+      "C": "12 é o total da Escola A.",
+      "D": "27 é a soma 18 + 9, não a diferença."
+    }
+  },
+  {
+    "id": "9E2.2_q005",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quando um gráfico de barras verticais apresenta o eixo vertical <strong>começando em 50 em vez de 0</strong>, qual é o principal efeito visual gerado?",
+    "alternativas": [
+      "As diferenças entre as barras parecem muito maiores do que realmente são.",
+      "As barras ficam todas com a mesma altura.",
+      "O gráfico se transforma em um gráfico de setores.",
+      "Os valores numéricos mudam automaticamente."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Cortar a base do eixo vertical (eixo truncado) exagera visualmente pequenas diferenças percentuais entre as barras.",
+    "explicacao_erro": "A resposta certa é: As diferenças entre as barras parecem muito maiores do que realmente são.",
+    "explicacao_alternativas": {
+      "B": "As alturas continuam diferentes, porém desproporcionais.",
+      "C": "Continua sendo gráfico de barras.",
+      "D": "Os números no eixo não mudam, apenas a escala visual engana."
+    }
+  },
+  {
+    "id": "9E2.2_q006",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma tabela mostra a produção de lixo reciclável (em kg) de uma escola em 4 meses: Agosto = 40 kg, Setembro = 50 kg, Outubro = 60 kg, Novembro = 90 kg. Qual foi o <strong>aumento percentual</strong> de Agosto para Novembro?",
+    "alternativas": [
+      "50%",
+      "100%",
+      "125%",
+      "225%"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Aumentou 90 − 40 = 50 kg sobre o valor inicial de 40 kg. Logo 50 ÷ 40 = 1,25 = 125% de aumento.",
+    "explicacao_erro": "A resposta certa é 125% ((90 − 40) ÷ 40 = 1,25 = 125%).",
+    "explicacao_alternativas": {
+      "A": "50 é a diferença em quilogramas, não em porcentagem.",
+      "B": "100% seria dobrar de 40 para 80 kg.",
+      "D": "225% é a razão total (90 ÷ 40), e não o aumento (que desconta os 100% iniciais)."
+    }
+  },
+  {
+    "id": "9E2.2_q007",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No 1º bimestre, uma loja vendeu 200 celulares e 40 tiveram devolução. No 2º bimestre, vendeu 500 celulares e 50 tiveram devolução. O gerente disse que a qualidade piorou porque as devoluções subiram de 40 para 50. Esse argumento está correto?",
+    "alternativas": [
+      "Sim, pois 50 é maior que 40.",
+      "Não, porque 40 e 50 são números pares.",
+      "Sim, pois o total de vendas não importa.",
+      "Não, pois a taxa de devolução caiu de 20% (40/200) para 10% (50/500), indicando melhora."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Comparar números absolutos sem considerar o total de vendas engana: a taxa de defeito caiu pela metade (de 20% para 10%).",
+    "explicacao_erro": "A resposta certa é: Não, pois a taxa de devolução caiu de 20% (40/200) para 10% (50/500), indicando melhora.",
+    "explicacao_alternativas": {
+      "A": "Ignora o crescimento das vendas de 200 para 500.",
+      "B": "Justificativa sem sentido estatístico.",
+      "C": "O volume total de vendas é essencial para calcular a proporção."
+    }
+  },
+  {
+    "id": "9E2.2_q008",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um gráfico de linhas mostra a velocidade média de dois corredores A e B durante 40 minutos. Nos primeiros 20 minutos, a linha de A está acima da de B; aos 20 minutos elas se cruzam; dos 20 aos 40 minutos, a linha de B fica acima da de A. O que significa o ponto de cruzamento aos 20 minutos?",
+    "alternativas": [
+      "Os dois corredores pararam no mesmo lugar.",
+      "Nesse instante (20 min), os dois corredores tinham exatamente a mesma velocidade.",
+      "O corredor A desistiu da prova.",
+      "O corredor B terminou a corrida."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Quando duas curvas de um gráfico se interceptam, as duas grandezas possuem exatamente o mesmo valor naquele ponto (mesma velocidade aos 20 min).",
+    "explicacao_erro": "A resposta certa é: Nesse instante (20 min), os dois corredores tinham exatamente a mesma velocidade.",
+    "explicacao_alternativas": {
+      "A": "O gráfico mede velocidade, não posição de parada.",
+      "C": "A linha de A continua até os 40 minutos.",
+      "D": "A linha de B continua até os 40 minutos."
+    }
+  },
+  {
+    "id": "9E2.2_q009",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma tabela de salários de uma microempresa com 5 funcionários, 4 funcionários ganham R$ 2 000,00 cada e o diretor ganha R$ 12 000,00. O diretor afirmou: 'A média salarial aqui é R$ 4 000,00'. Por que esse argumento pode passar uma impressão enganosa?",
+    "alternativas": [
+      "Porque o valor extremo do diretor (R$ 12 000) puxou a média para cima, enquanto 80% da equipe ganha R$ 2 000 (mediana e moda = R$ 2 000).",
+      "Porque a conta da média está errada.",
+      "Porque R$ 4 000 é menor que R$ 2 000.",
+      "Porque não se pode calcular média com 5 pessoas."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A conta (8 000 + 12 000) ÷ 5 = 4 000 está matematicamente certa, mas a média é muito sensível a valores extremos; a mediana (R$ 2 000) representa melhor a maioria.",
+    "explicacao_erro": "A resposta certa é: Porque o valor extremo do diretor puxou a média para cima, enquanto 80% da equipe ganha R$ 2 000.",
+    "explicacao_alternativas": {
+      "B": "A conta está certa: 20 000 ÷ 5 = 4 000.",
+      "C": "4 000 é maior que 2 000.",
+      "D": "Pode-se calcular média de qualquer quantidade numérica."
+    }
+  },
+  {
+    "id": "9E2.2_q010",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um gráfico de setores sobre os 200 livros lidos no ano por uma escola, o setor 'Ficção' tem ângulo central de <strong>144°</strong>. Quantos livros são de Ficção?",
+    "alternativas": [
+      "40 livros",
+      "60 livros",
+      "80 livros",
+      "144 livros"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A fração do círculo é 144° ÷ 360° = 0,4 (40%). Logo 40% de 200 = 0,4 × 200 = 80 livros.",
+    "explicacao_erro": "A resposta certa é 80 livros (144/360 = 40%; 40% de 200 = 80).",
+    "explicacao_alternativas": {
+      "A": "40 é a porcentagem (40%), não a quantidade de livros.",
+      "B": "60 livros corresponderia a 30% (108°).",
+      "D": "144 é o ângulo em graus, não o número de livros."
+    }
+  },
+  {
+    "id": "9E2.2_q011",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um jornal publicou um pictograma comparando duas produções de café: 1 milhão de sacas (saco pequeno de altura 2 cm e largura 1 cm) e 2 milhões de sacas (saco grande com altura 4 cm e largura 2 cm). Por que esse pictograma é visualmente enganoso?",
+    "alternativas": [
+      "Porque 2 milhões é o triplo de 1 milhão.",
+      "Porque o desenho deveria ser um gráfico de linhas.",
+      "Porque café não pode ser representado em gráficos.",
+      "Porque ao dobrar altura E largura, a área do desenho ficou 4 vezes maior (2² = 4), embora a produção tenha apenas dobrado."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Dobrar as duas dimensões de uma figura 2D quadruplica sua área, fazendo o público perceber um aumento de 4× em vez de 2×.",
+    "explicacao_erro": "A resposta certa é: Porque ao dobrar altura E largura, a área do desenho ficou 4 vezes maior (2² = 4), embora a produção tenha apenas dobrado.",
+    "explicacao_alternativas": {
+      "A": "2 milhões é o dobro de 1 milhão.",
+      "B": "Pictogramas são válidos quando mantêm a largura fixa ou repetem ícones iguais.",
+      "C": "Qualquer produto pode ser representado em gráficos."
+    }
+  },
+  {
+    "id": "9E2.2_q012",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma tabela mostra que, entre 2015 e 2025, tanto a venda de sorvetes quanto os casos de insolação cresceram juntos nos meses de verão. Um comentarista concluiu: 'Comer sorvete causa insolação'. Qual é a falha lógica desse argumento?",
+    "alternativas": [
+      "Correlação não implica causalidade: ambos aumentam por causa de uma terceira variável (o calor do verão).",
+      "Sorvete só é vendido no inverno.",
+      "Insolação não pode ser medida em tabelas.",
+      "Os números da tabela deveriam estar em dólares."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Duas variáveis podem crescer juntas (correlação) sem que uma seja a causa da outra; aqui, a temperatura elevada explica o aumento de ambas.",
+    "explicacao_erro": "A resposta certa é: Correlação não implica causalidade: ambos aumentam por causa de uma terceira variável (o calor do verão).",
+    "explicacao_alternativas": {
+      "B": "Vendas de sorvete sobem no calor.",
+      "C": "Casos de insolação são registráveis normalmente.",
+      "D": "Unidade monetária não interfere na relação causal."
+    }
+  },
+  {
+    "id": "9E2.2_q013",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma tabela de notas de uma turma tem: Nota 5 (4 alunos), Nota 7 (10 alunos), Nota 9 (6 alunos). Qual é a <strong>média aritmética ponderada</strong> da turma?",
+    "alternativas": [
+      "7,0",
+      "7,2",
+      "7,5",
+      "8,0"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Soma ponderada = 5(4) + 7(10) + 9(6) = 20 + 70 + 54 = 144. Total de alunos = 4 + 10 + 6 = 20. Média = 144 ÷ 20 = 7,2.",
+    "explicacao_erro": "A resposta certa é 7,2 (144 ÷ 20 = 7,2).",
+    "explicacao_alternativas": {
+      "A": "7,0 faz a média simples de 5, 7 e 9 sem considerar quantos alunos tiraram cada nota.",
+      "C": "7,5 não corresponde a 144 ÷ 20.",
+      "D": "8,0 seria se houvesse muito mais notas 9."
+    }
+  },
+  {
+    "id": "9E2.2_q014",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma empresa apresentou dois gráficos: o Gráfico 1 mostra a receita anual em milhões de reais (10, 11, 12); o Gráfico 2 mostra que o número de funcionários também subiu de 100 para 120. Comparando receita por funcionário, o que aconteceu entre o 1º ano (10M / 100 func.) e o 3º ano (12M / 120 func.)?",
+    "alternativas": [
+      "A produtividade por funcionário aumentou 20%.",
+      "A produtividade por funcionário permaneceu exatamente igual (R$ 100 mil por funcionário).",
+      "A produtividade caiu pela metade.",
+      "O número de funcionários dobrou."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! No 1º ano: 10 000 000 ÷ 100 = R$ 100 000/func. No 3º ano: 12 000 000 ÷ 120 = R$ 100 000/func. Ambos cresceram 20%, mantendo a razão constante.",
+    "explicacao_erro": "A resposta certa é: A produtividade por funcionário permaneceu exatamente igual (R$ 100 mil por funcionário).",
+    "explicacao_alternativas": {
+      "A": "A receita total cresceu 20%, mas a equipe também cresceu 20%.",
+      "C": "A razão 12/120 é igual a 10/100.",
+      "D": "100 para 120 é aumento de 20%, não 100%."
+    }
+  },
+  {
+    "id": "9E2.2_q015",
+    "habilidade": "9E2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma tabela de vendas por trimestre, os valores foram: T1 = R$ 80 mil, T2 = R$ 100 mil, T3 = R$ 120 mil, T4 = R$ 100 mil. Um analista afirmou que a média trimestral foi de R$ 100 mil, e outro disse que a mediana também foi de R$ 100 mil. Essas afirmações estão corretas?",
+    "alternativas": [
+      "Apenas a média está correta.",
+      "Apenas a mediana está correta.",
+      "Ambas estão corretas (média = 100 mil e mediana = 100 mil).",
+      "Nenhuma está correta."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Média = (80 + 100 + 120 + 100) ÷ 4 = 400 ÷ 4 = 100 mil. Ordenando: 80, 100, 100, 120 => mediana = (100 + 100) ÷ 2 = 100 mil.",
+    "explicacao_erro": "A resposta certa é: Ambas estão corretas (média = 100 mil e mediana = 100 mil).",
+    "explicacao_alternativas": {
+      "A": "A mediana também vale 100 mil.",
+      "B": "A média também vale 100 mil.",
+      "D": "Ambas são verdadeiras."
+    }
+  }
+]

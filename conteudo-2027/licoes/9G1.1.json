@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9G1.1_l01",
+    "habilidade": "9G1.1",
+    "titulo": "Transformações no plano (reflexão, translação, rotação)",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Reflexão, translação e rotação são isometrias: mudam a posição ou orientação da figura no plano, mas conservam exatamente o tamanho e a forma (lados e ângulos iguais)."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Reflexão nos eixos cartesianos",
+        "enunciado": "O ponto P(3, 5) sofre uma reflexão em relação ao eixo x. Quais são as coordenadas da sua imagem P'?",
+        "passos": [
+          "Na reflexão em relação ao eixo x (espelho horizontal), a coordenada x se mantém e a coordenada y troca de sinal.",
+          "Mantemos x = [[3]].",
+          "Trocamos o sinal de y = 5, obtendo y' = [[−5]].",
+          "Resposta: A imagem é P'(3, −5)."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Translação no plano",
+        "enunciado": "O ponto A(−2, 4) é transladado 5 unidades para a direita e 3 unidades para baixo. Onde ele vai parar?",
+        "passos": [
+          "Mover para a direita soma em x: x' = −2 + 5 = [[3]].",
+          "Mover para baixo subtrai em y: y' = 4 − 3 = [[1]].",
+          "Resposta: O ponto vai para A'(3, 1)."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Trocar o sinal de x na reflexão em torno do eixo x, ou confundir reflexão com translação.",
+        "certo": "Espelho no eixo x troca o sinal de y: (x, y) → (x, −y). Espelho no eixo y troca o sinal de x: (x, y) → (−x, y)."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Ao aplicar uma <strong>rotação de 180°</strong> em torno da origem (0, 0) no ponto P(4, −7), quais são as novas coordenadas?",
+          "alternativas": [
+            "(4, 7)",
+            "(−4, −7)",
+            "(−4, 7)",
+            "(−7, 4)"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! A rotação de 180° em torno da origem inverte os dois sinais: (x, y) → (−x, −y), logo (4, −7) → (−4, 7).",
+          "explicacao_erro": "A resposta certa é (−4, 7), pois 180° na origem troca o sinal de x e de y.",
+          "explicacao_alternativas": {
+            "A": "(4, 7) é a reflexão no eixo x.",
+            "B": "(−4, −7) é a reflexão no eixo y.",
+            "D": "(−7, 4) corresponde a trocar e inverter apenas uma coordenada."
+          }
+        },
+        "dica": "Uma meia-volta (180°) em torno da origem leva (x, y) para (−x, −y)."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Translação: soma (Δx, Δy) a todos os pontos, sem girar nem espelhar.",
+        "Reflexão no eixo x: (x, y) → (x, −y). Reflexão no eixo y: (x, y) → (−x, y).",
+        "Rotação de 180° na origem: (x, y) → (−x, −y).",
+        "Isometrias preservam distâncias, ângulos e áreas; homotetia altera o tamanho."
+      ],
+      "exemplo": {
+        "enunciado": "Qual a imagem de (−3, 2) refletida no eixo y?",
+        "resposta": "Troca o sinal de x: (−(−3), 2) = (3, 2)."
+      },
+      "cuidado": "Rotação de 90° no sentido anti-horário em torno da origem leva (x, y) para (−y, x)."
+    },
+    "leia_mais": [
+      "Na computação gráfica e em animações, movimentar um personagem pela tela usa translações; virá-lo para o outro lado usa reflexões; incliná-lo em uma curva usa rotações.",
+      "O termo isometria vem do grego (iso = igual, metron = medida), indicando que a figura transformada é sempre congruente à figura original."
+    ]
+  }
+]

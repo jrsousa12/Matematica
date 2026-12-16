@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9E1.5_q001",
+    "habilidade": "9E1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As notas de um aluno em quatro provas foram <strong>6,0; 8,0; 7,0 e 9,0</strong>. Qual foi a sua <strong>média aritmética</strong>?",
+    "alternativas": [
+      "8,0",
+      "7,0",
+      "7,5",
+      "30,0"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (6 + 8 + 7 + 9) ÷ 4 = 30 ÷ 4 = 7,5.",
+    "explicacao_erro": "A resposta certa é 7,5: soma 30 dividida por 4 provas.",
+    "explicacao_alternativas": {
+      "A": "8,0 seria se a soma fosse 32.",
+      "B": "30 ÷ 4 = 7,5, não 7,0.",
+      "D": "30,0 é a soma das notas; faltou dividir por 4."
+    }
+  },
+  {
+    "id": "9E1.5_q002",
+    "habilidade": "9E1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os números de calçado vendidos em uma manhã foram: <strong>38, 40, 39, 38, 41, 38 e 42</strong>. Qual é a <strong>moda</strong> desse conjunto?",
+    "alternativas": [
+      "39",
+      "41",
+      "40",
+      "38"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O número 38 aparece 3 vezes, sendo o mais frequente.",
+    "explicacao_erro": "A resposta certa é 38, pois é o valor que mais se repete.",
+    "explicacao_alternativas": {
+      "A": "39 aparece apenas 1 vez.",
+      "B": "41 aparece apenas 1 vez.",
+      "C": "40 aparece apenas 1 vez."
+    }
+  },
+  {
+    "id": "9E1.5_q003",
+    "habilidade": "9E1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a <strong>mediana</strong> do conjunto de dados: <strong>12, 5, 9, 18, 7</strong>?",
+    "alternativas": [
+      "12",
+      "18",
+      "9",
+      "10,2"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Ordenando os dados: 5, 7, 9, 12, 18. O valor central é 9.",
+    "explicacao_erro": "A resposta certa é 9 (o 3º termo após ordenar: 5, 7, 9, 12, 18).",
+    "explicacao_alternativas": {
+      "A": "12 seria o 4º termo ordenado.",
+      "B": "18 é o maior valor.",
+      "D": "10,2 é a média aritmética, não a mediana."
+    }
+  },
+  {
+    "id": "9E1.5_q004",
+    "habilidade": "9E1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Determine a <strong>mediana</strong> dos valores: <strong>20, 14, 28, 10, 16, 22</strong>.",
+    "alternativas": [
+      "16",
+      "20",
+      "19",
+      "18"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Ordenando: 10, 14, 16, 20, 22, 28. Os dois centrais são 16 e 20: (16 + 20) ÷ 2 = 18.",
+    "explicacao_erro": "A resposta certa é 18, média entre os dois valores centrais (16 e 20).",
+    "explicacao_alternativas": {
+      "A": "16 é apenas o 3º valor ordenado.",
+      "B": "20 é apenas o 4º valor ordenado.",
+      "C": "(16 + 20) ÷ 2 = 18, não 19."
+    }
+  },
+  {
+    "id": "9E1.5_q005",
+    "habilidade": "9E1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma escola, a média final usa peso 2 para Trabalhos e peso 3 para Provas. Se Pedro tirou <strong>6,0 em Trabalhos</strong> e <strong>8,5 em Provas</strong>, qual foi sua média ponderada?",
+    "alternativas": [
+      "7,5",
+      "7,25",
+      "7,7",
+      "7,0"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! (2×6,0 + 3×8,5) ÷ (2 + 3) = (12 + 25,5) ÷ 5 = 37,5 ÷ 5 = 7,5.",
+    "explicacao_erro": "A resposta certa é 7,5: (12 + 25,5) ÷ 5 = 7,5.",
+    "explicacao_alternativas": {
+      "B": "7,25 é a média simples (6 + 8,5)/2, sem considerar os pesos.",
+      "C": "37,5 ÷ 5 = 7,5, não 7,7.",
+      "D": "Dividimos pela soma dos pesos (2 + 3 = 5)."
+    }
+  },
+  {
+    "id": "9E1.5_q006",
+    "habilidade": "9E1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela de idades de uma equipe de vôlei registra: 14 anos (2 atletas), 15 anos (5 atletas) e 16 anos (3 atletas). Qual é a <strong>média de idade</strong> dessa equipe?",
+    "alternativas": [
+      "15,0 anos",
+      "15,1 anos",
+      "15,5 anos",
+      "14,9 anos"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Soma das idades: 2×14 + 5×15 + 3×16 = 28 + 75 + 48 = 151. Total de atletas: 2 + 5 + 3 = 10. Média: 151 ÷ 10 = 15,1 anos.",
+    "explicacao_erro": "A resposta certa é 15,1 anos (151 ÷ 10 = 15,1).",
+    "explicacao_alternativas": {
+      "A": "15,0 seria a média simples de 14, 15 e 16 sem considerar quantos atletas têm cada idade.",
+      "C": "151 ÷ 10 = 15,1, não 15,5.",
+      "D": "Há mais atletas de 16 anos (3) do que de 14 anos (2), então a média passa de 15."
+    }
+  },
+  {
+    "id": "9E1.5_q007",
+    "habilidade": "9E1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A média aritmética de três números é <strong>12</strong>. Se dois desses números são <strong>9</strong> e <strong>11</strong>, qual é o terceiro número?",
+    "alternativas": [
+      "14",
+      "12",
+      "16",
+      "15"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A soma dos três números deve ser 3 × 12 = 36. Como 9 + 11 = 20, o terceiro vale 36 − 20 = 16.",
+    "explicacao_erro": "A resposta certa é 16: 9 + 11 + x = 36 → x = 16.",
+    "explicacao_alternativas": {
+      "A": "(9 + 11 + 14) ÷ 3 = 34/3 ≠ 12.",
+      "B": "(9 + 11 + 12) ÷ 3 = 32/3 ≠ 12.",
+      "D": "(9 + 11 + 15) ÷ 3 = 35/3 ≠ 12."
+    }
+  },
+  {
+    "id": "9E1.5_q008",
+    "habilidade": "9E1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A média das idades de <strong>4 amigos</strong> é <strong>15 anos</strong>. Quando um 5º amigo entra no grupo, a nova média passa a ser <strong>16 anos</strong>. Qual é a idade desse 5º amigo?",
+    "alternativas": [
+      "20 anos",
+      "17 anos",
+      "18 anos",
+      "16 anos"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Soma inicial (4 amigos): 4 × 15 = 60. Soma final (5 amigos): 5 × 16 = 80. Diferença: 80 − 60 = 20 anos.",
+    "explicacao_erro": "A resposta certa é 20 anos (5×16 − 4×15 = 80 − 60 = 20).",
+    "explicacao_alternativas": {
+      "B": "(60 + 17) ÷ 5 = 15,4 ≠ 16.",
+      "C": "(60 + 18) ÷ 5 = 15,6 ≠ 16.",
+      "D": "Se entrasse com 16 anos, a média ficaria 76 ÷ 5 = 15,2."
+    }
+  },
+  {
+    "id": "9E1.5_q009",
+    "habilidade": "9E1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma lista de 7 notas distintas e ordenadas: <strong>4; 5; 6; x; 8; 9; 10</strong>, sabe-se que a média é igual à mediana. Qual é o valor de <strong>x</strong>?",
+    "alternativas": [
+      "7,5",
+      "6,5",
+      "6",
+      "7"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como são 7 termos ordenados, a mediana é x. Igualando à média: (4+5+6+x+8+9+10)/7 = x → 42 + x = 7x → 6x = 42 → x = 7.",
+    "explicacao_erro": "A resposta certa é 7: (42 + x)/7 = x → 6x = 42 → x = 7.",
+    "explicacao_alternativas": {
+      "A": "(42 + 7,5)/7 ≈ 7,07 ≠ 7,5.",
+      "B": "(42 + 6,5)/7 ≈ 6,93 ≠ 6,5.",
+      "C": "(42 + 6)/7 ≈ 6,86 ≠ 6."
+    }
+  },
+  {
+    "id": "9E1.5_q010",
+    "habilidade": "9E1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma empresa tem 10 funcionários na Produção com salário médio de R$ 2.000 e 5 funcionários na Administração com salário médio de R$ 3.500. Qual é o <strong>salário médio geral</strong> dos 15 funcionários?",
+    "alternativas": [
+      "R$ 2.750,00",
+      "R$ 2.500,00",
+      "R$ 2.600,00",
+      "R$ 2.400,00"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Folha total: 10×2.000 + 5×3.500 = 20.000 + 17.500 = 37.500. Dividindo por 15 funcionários: 37.500 ÷ 15 = R$ 2.500,00.",
+    "explicacao_erro": "A resposta certa é R$ 2.500,00: (20.000 + 17.500) ÷ 15 = 2.500.",
+    "explicacao_alternativas": {
+      "A": "R$ 2.750,00 seria a média simples de 2.000 e 3.500, ignorando que há o dobro de pessoas na Produção.",
+      "C": "37.500 ÷ 15 = 2.500, não 2.600.",
+      "D": "37.500 ÷ 15 = 2.500, não 2.400."
+    }
+  },
+  {
+    "id": "9E1.5_q011",
+    "habilidade": "9E1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule a <strong>média aritmética</strong> dos números <strong>10, 14, 18 e 22</strong>.",
+    "resposta": "16",
+    "erros_previstos": [
+      {
+        "resposta": "64",
+        "motivo": "64 é a soma dos 4 números; divida por 4 para obter a média."
+      },
+      {
+        "resposta": "15",
+        "motivo": "(10 + 14 + 18 + 22) ÷ 4 = 64 ÷ 4 = 16."
+      }
+    ],
+    "explicacao_acerto": "Correto! (10 + 14 + 18 + 22) ÷ 4 = 64 ÷ 4 = 16.",
+    "explicacao_erro": "64 ÷ 4 = 16."
+  },
+  {
+    "id": "9E1.5_q012",
+    "habilidade": "9E1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As massas (em kg) de 6 pacotes são: <strong>4, 7, 3, 9, 5 e 8</strong>. Qual é a <strong>mediana</strong> dessas massas?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "6,5",
+        "motivo": "6,5 seria se os dois centrais fossem 6 e 7. Ordenando: 3, 4, 5, 7, 8, 9 → os centrais são 5 e 7."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Como há 6 valores, fazemos a média dos dois centrais (5 e 7): (5 + 7) ÷ 2 = 6."
+      }
+    ],
+    "explicacao_acerto": "Correto! Ordenando: 3, 4, 5, 7, 8, 9. Média dos centrais: (5 + 7) ÷ 2 = 6 kg.",
+    "explicacao_erro": "Ordenando (3, 4, 5, 7, 8, 9), a mediana é (5 + 7) ÷ 2 = 6."
+  },
+  {
+    "id": "9E1.5_q013",
+    "habilidade": "9E1.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para ser aprovado em Matemática, um aluno precisa de média aritmética <strong>7,0</strong> em 4 bimestres. Nos 3 primeiros bimestres ele tirou <strong>6,0; 7,5 e 5,5</strong>. Qual nota ele precisa tirar no 4º bimestre para atingir exatamente média 7,0?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "6 + 7,5 + 5,5 + 8 = 27, que dá média 6,75. A soma precisa ser 4 × 7 = 28."
+      },
+      {
+        "resposta": "19",
+        "motivo": "19 é a soma das 3 primeiras notas; faltam 28 − 19 = 9 pontos."
+      }
+    ],
+    "explicacao_acerto": "Correto! Soma necessária: 4 × 7,0 = 28. Soma atual: 6,0 + 7,5 + 5,5 = 19,0. Falta: 28 − 19 = 9.",
+    "explicacao_erro": "4 × 7,0 − (6,0 + 7,5 + 5,5) = 28 − 19 = 9."
+  },
+  {
+    "id": "9E1.5_q014",
+    "habilidade": "9E1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Um conjunto de dados pode não ter moda (ser amodal) se nenhum valor se repetir.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Quando todos os valores têm a mesma frequência (ex.: 1 vez cada), não existe moda.",
+    "explicacao_erro": "A afirmação é verdadeira: conjuntos sem repetições são chamados de amodais."
+  },
+  {
+    "id": "9E1.5_q015",
+    "habilidade": "9E1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A mediana da lista 10, 2, 8, 4, 6 é 8, porque o 8 está no meio da lista.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: é obrigatório ordenar antes (2, 4, 6, 8, 10), logo a mediana é 6.",
+    "explicacao_erro": "A afirmação é falsa: após ordenar (2, 4, 6, 8, 10), o valor central é 6."
+  }
+]

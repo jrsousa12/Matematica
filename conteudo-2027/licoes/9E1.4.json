@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9E1.4_l01",
+    "habilidade": "9E1.4",
+    "titulo": "Interpretar média, moda, mediana e amplitude",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Enquanto média, moda e mediana indicam onde os dados se concentram, a amplitude (maior valor menos menor valor) mostra o quanto os dados estão espalhados."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Efeito de valores extremos",
+        "enunciado": "Em uma pequena empresa, 4 funcionários ganham R$ 2.000 e o dono ganha R$ 22.000. Qual medida representa melhor o salário típico?",
+        "passos": [
+          "A média é (4×2.000 + 22.000) ÷ 5 = [[R$ 6.000]], puxada para cima pelo salário do dono.",
+          "A mediana (3º valor ordenado em 2.000, 2.000, 2.000, 2.000, 22.000) é [[R$ 2.000]].",
+          "A amplitude é 22.000 − 2.000 = [[R$ 20.000]], mostrando grande desigualdade.",
+          "Resposta: A mediana (e a moda), de R$ 2.000, representa melhor o salário típico."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Comparando regularidade pela amplitude",
+        "enunciado": "Duas turmas têm média 7,0. Na Turma A as notas vão de 6,0 a 8,0; na Turma B vão de 2,0 a 10,0. Qual turma é mais regular?",
+        "passos": [
+          "Amplitude da Turma A: 8,0 − 6,0 = [[2,0]].",
+          "Amplitude da Turma B: 10,0 − 2,0 = [[8,0]].",
+          "Quanto menor a amplitude, menos dispersos estão os dados.",
+          "Resposta: A Turma A é mais regular (homogênea)."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que dois grupos com a mesma média têm o mesmo comportamento ou que a amplitude é uma medida de tendência central.",
+        "certo": "A amplitude mede dispersão (diferença entre máximo e mínimo). Dois grupos com a mesma média podem ter dispersões bem diferentes."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Um treinador analisa dois atletas de tiro ao alvo, ambos com média de 8 pontos. O Atleta X teve pontuações entre 7 e 9; o Atleta Y teve pontuações entre 3 e 10. Qual afirmação está correta?",
+          "alternativas": [
+            "O Atleta Y é mais regular, pois atingiu nota 10.",
+            "Ambos têm a mesma regularidade, pois têm a mesma média.",
+            "O Atleta X é mais regular, pois sua amplitude (2) é menor que a de Y (7).",
+            "A amplitude de X é maior que a de Y."
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! Menor amplitude (9 − 7 = 2 contra 10 − 3 = 7) indica menor variação e maior regularidade.",
+          "explicacao_erro": "A resposta certa é que o Atleta X é mais regular por ter menor amplitude.",
+          "explicacao_alternativas": {
+            "A": "Atingir 10 aumenta o máximo, mas variar de 3 a 10 mostra pouca regularidade.",
+            "B": "A mesma média não garante a mesma regularidade.",
+            "D": "Amplitude de X = 9 − 7 = 2; amplitude de Y = 10 − 3 = 7."
+          }
+        },
+        "dica": "Calcule a amplitude (máximo − mínimo) de cada atleta: menor amplitude significa maior regularidade."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Média é sensível a valores muito altos ou muito baixos (outliers).",
+        "Mediana resiste melhor a valores extremos e é ideal para salários e preços de imóveis.",
+        "Moda é a única medida que funciona para dados não numéricos (ex.: cor favorita).",
+        "Amplitude = Maior valor − Menor valor (mede dispersão/regularidade)."
+      ],
+      "exemplo": {
+        "enunciado": "Qual é a amplitude de {12, 15, 19, 25}?",
+        "resposta": "25 − 12 = 13."
+      },
+      "cuidado": "Amplitude nunca é negativa: faça sempre (maior valor) menos (menor valor)."
+    },
+    "leia_mais": [
+      "Em pesquisas econômicas e notícias sobre renda de um país, costuma-se divulgar a mediana junto com a média justamente porque poucas pessoas com salários altíssimos puxam a média para cima, dando a falsa impressão de que a maioria ganha mais do que realmente ganha.",
+      "Já em controle de qualidade industrial (como o peso de pacotes de arroz ou o tempo de entrega), manter uma amplitude pequena é fundamental para garantir que o cliente receba sempre o produto dentro do padrão esperado."
+    ]
+  }
+]

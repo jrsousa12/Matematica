@@ -1,0 +1,71 @@
+[
+  {
+    "id": "9N1.3_l01",
+    "habilidade": "9N1.3",
+    "titulo": "Números racionais e irracionais",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Todo número que pode ser escrito como fração de inteiros (com denominador diferente de zero) é racional. Quando isso é impossível, o número é irracional."
+      },
+      {
+        "tipo": "ideia",
+        "texto": "Nos decimais, racionais são exatos ou dízimas periódicas. Irracionais têm infinitas casas decimais que nunca formam um padrão repetido."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Classificando raízes e decimais",
+        "enunciado": "Classifique os números 0,444..., √25 e √7 em racional ou irracional.",
+        "passos": [
+          "0,444... é uma dízima periódica (equivale a [[4/9]]), portanto é racional.",
+          "√25 = [[5]], que é inteiro (5/1), portanto é racional.",
+          "√7 ≈ [[2,645751...]] não tem raiz exata nem período, portanto é irracional.",
+          "Resposta: 0,444... e √25 são racionais; √7 é irracional."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que toda raiz quadrada ou todo número com reticências (...) é irracional.",
+        "certo": "Raízes exatas (como √36 = 6) e dízimas periódicas (como 1,222...) podem virar fração e são racionais."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual dos números abaixo é irracional?",
+          "alternativas": [
+            "0,75",
+            "√16",
+            "√10",
+            "−2,333..."
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! 10 não é quadrado perfeito, então √10 é um decimal infinito não periódico.",
+          "explicacao_erro": "A resposta certa é √10, pois não existe fração de inteiros igual a √10.",
+          "explicacao_alternativas": {
+            "A": "0,75 é decimal exato (75/100 = 3/4), logo é racional.",
+            "B": "√16 = 4, que é inteiro e racional.",
+            "D": "−2,333... é dízima periódica (−7/3), logo é racional."
+          }
+        },
+        "dica": "Verifique qual opção é uma raiz não exata que não pode virar fração."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Racionais (ℚ): inteiros, frações, decimais exatos, dízimas periódicas e raízes exatas.",
+        "Irracionais (𝕀): decimais infinitos não periódicos, como π e raízes não exatas.",
+        "A união dos racionais com os irracionais forma os números reais (ℝ)."
+      ],
+      "exemplo": {
+        "enunciado": "Classifique √49 e √2.",
+        "resposta": "√49 = 7 (racional) e √2 ≈ 1,4142... (irracional)."
+      },
+      "cuidado": "O número π não é igual a 3,14; 3,14 é apenas uma aproximação racional para facilitar contas."
+    },
+    "leia_mais": [
+      "Os gregos antigos acreditavam que toda medida poderia ser expressa por uma razão entre dois números inteiros. Ao tentar calcular a diagonal de um quadrado de lado 1 pelo Teorema de Pitágoras, encontraram √2 e perceberam que ele não pode ser escrito como fração.",
+      "Sempre que somamos ou multiplicamos um número irracional por um racional diferente de zero, o resultado continua irracional (como 2 + √3 ou 3π). Porém, a soma ou multiplicação de dois irracionais pode dar um racional: por exemplo, √2 × √2 = 2 e (5 + √3) + (5 − √3) = 10."
+    ]
+  }
+]

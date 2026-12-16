@@ -1,0 +1,385 @@
+[
+  {
+    "id": "9N1.10_q001",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a fração geratriz da dízima periódica <strong>0,555...</strong>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>9</span></span>",
+      "<span class=\"frac\"><span>5</span><span>10</span></span>",
+      "<span class=\"frac\"><span>1</span><span>5</span></span>",
+      "<span class=\"frac\"><span>5</span><span>99</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Como o período tem apenas 1 algarismo (5), colocamos 5 sobre 9.",
+    "explicacao_erro": "A resposta certa é 5/9. Dízimas simples com 1 algarismo no período têm denominador 9.",
+    "explicacao_alternativas": {
+      "B": "5/10 = 0,5 (decimal exato).",
+      "C": "1/5 = 0,2 (decimal exato).",
+      "D": "5/99 gera a dízima 0,050505..."
+    }
+  },
+  {
+    "id": "9N1.10_q002",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual fração irredutível representa a dízima periódica <strong>0,333...</strong>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>10</span></span>",
+      "<span class=\"frac\"><span>3</span><span>99</span></span>",
+      "<span class=\"frac\"><span>1</span><span>9</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 0,333... = 3/9, que simplificado por 3 equivale a 1/3.",
+    "explicacao_erro": "A resposta certa é 1/3, obtida ao simplificar 3/9 por 3.",
+    "explicacao_alternativas": {
+      "A": "3/10 = 0,3 exato.",
+      "B": "3/99 = 0,030303...",
+      "C": "1/9 = 0,111..."
+    }
+  },
+  {
+    "id": "9N1.10_q003",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a fração geratriz da dízima periódica <strong>0,171717...</strong>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>17</span><span>9</span></span>",
+      "<span class=\"frac\"><span>17</span><span>100</span></span>",
+      "<span class=\"frac\"><span>17</span><span>90</span></span>",
+      "<span class=\"frac\"><span>17</span><span>99</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O período (17) tem 2 algarismos, logo o denominador é 99.",
+    "explicacao_erro": "A resposta certa é 17/99, pois o período tem dois algarismos.",
+    "explicacao_alternativas": {
+      "A": "17/9 é maior que 1 (vale 1,888...).",
+      "B": "17/100 = 0,17 exato.",
+      "C": "90 no denominador indica 1 algarismo de antiperíodo."
+    }
+  },
+  {
+    "id": "9N1.10_q004",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao dividir uma barra de chocolate igualmente entre 9 colegas, Ana obteve na calculadora <strong>0,222...</strong> para cada parte. Qual fração representa a quantidade de barra que dois colegas juntos receberam?",
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>9</span></span>",
+      "<span class=\"frac\"><span>4</span><span>9</span></span>",
+      "<span class=\"frac\"><span>2</span><span>10</span></span>",
+      "<span class=\"frac\"><span>4</span><span>99</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 0,222... = 2/9 para um colega; para dois colegas, 2 × 2/9 = 4/9 (0,444...).",
+    "explicacao_erro": "A resposta certa é 4/9. Cada colega recebeu 2/9 (0,222...), logo dois receberam 4/9.",
+    "explicacao_alternativas": {
+      "A": "2/9 corresponde à parte de apenas um colega.",
+      "C": "2/10 = 0,2 é um decimal exato.",
+      "D": "4/99 equivale a 0,040404..."
+    }
+  },
+  {
+    "id": "9N1.10_q005",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A fração geratriz irredutível da dízima periódica <strong>1,333...</strong> é:",
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>3</span></span>",
+      "<span class=\"frac\"><span>13</span><span>9</span></span>",
+      "<span class=\"frac\"><span>13</span><span>10</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 1,333... = 1 + 3/9 = 1 + 1/3 = 4/3 (ou (13 − 1)/9 = 12/9 = 4/3).",
+    "explicacao_erro": "A resposta certa é 4/3. Fazendo (13 − 1)/9 = 12/9 e simplificando por 3, obtemos 4/3.",
+    "explicacao_alternativas": {
+      "B": "13/9 = 1,444... (esqueceu de subtrair a parte inteira 1).",
+      "C": "13/10 = 1,3 exato.",
+      "D": "3/4 = 0,75."
+    }
+  },
+  {
+    "id": "9N1.10_q006",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a fração geratriz irredutível da dízima composta <strong>0,1666...</strong>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>16</span><span>99</span></span>",
+      "<span class=\"frac\"><span>1</span><span>6</span></span>",
+      "<span class=\"frac\"><span>15</span><span>99</span></span>",
+      "<span class=\"frac\"><span>16</span><span>90</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! (16 − 1)/90 = 15/90, que simplificado por 15 resulta em 1/6.",
+    "explicacao_erro": "A resposta certa é 1/6. Calculamos (16 − 1)/90 = 15/90 = 1/6.",
+    "explicacao_alternativas": {
+      "A": "16/99 = 0,161616...",
+      "C": "O denominador precisa de um 9 (período 6) e um 0 (antiperíodo 1), formando 90.",
+      "D": "Faltou subtrair o antiperíodo 1 no numerador."
+    }
+  },
+  {
+    "id": "9N1.10_q007",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma receita, um cozinheiro precisou medir <strong>0,454545...</strong> de litro de leite. Escrevendo essa medida como fração irredutível, ele usou:",
+    "alternativas": [
+      "<span class=\"frac\"><span>9</span><span>20</span></span> de litro",
+      "<span class=\"frac\"><span>45</span><span>90</span></span> de litro",
+      "<span class=\"frac\"><span>5</span><span>11</span></span> de litro",
+      "<span class=\"frac\"><span>4</span><span>9</span></span> de litro"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 0,454545... = 45/99. Dividindo numerador e denominador por 9, obtemos 5/11.",
+    "explicacao_erro": "A resposta certa é 5/11 de litro, pois 45/99 simplificado por 9 dá 5/11.",
+    "explicacao_alternativas": {
+      "A": "9/20 = 0,45 exato.",
+      "B": "45/90 = 0,5.",
+      "D": "4/9 = 0,444..."
+    }
+  },
+  {
+    "id": "9N1.10_q008",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor da expressão <strong>0,333... + 0,1666...</strong> na forma de fração irredutível?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>49</span><span>90</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>",
+      "<span class=\"frac\"><span>5</span><span>9</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 0,333... = 1/3 e 0,1666... = 1/6. Somando: 1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2.",
+    "explicacao_erro": "A resposta certa é 1/2. Convertendo para frações: 1/3 + 1/6 = 3/6 = 1/2.",
+    "explicacao_alternativas": {
+      "B": "0,333... + 0,1666... = 0,4999... = 0,5 = 1/2, não 49/90.",
+      "C": "1/3 é apenas a primeira parcela.",
+      "D": "5/9 = 0,555..., maior que 0,5."
+    }
+  },
+  {
+    "id": "9N1.10_q009",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a fração geratriz irredutível de <strong>0,2353535...</strong>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>235</span><span>990</span></span>",
+      "<span class=\"frac\"><span>233</span><span>999</span></span>",
+      "<span class=\"frac\"><span>235</span><span>999</span></span>",
+      "<span class=\"frac\"><span>233</span><span>990</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Numerador: 235 − 2 = 233. Denominador: dois 9 (período 35) e um 0 (antiperíodo 2), dando 990.",
+    "explicacao_erro": "A resposta certa é 233/990, obtida por (235 − 2) / 990.",
+    "explicacao_alternativas": {
+      "A": "Faltou subtrair o antiperíodo 2 no numerador.",
+      "B": "Como há 1 algarismo de antiperíodo (2), o denominador termina em 0 (990).",
+      "C": "235/999 gera 0,235235235..."
+    }
+  },
+  {
+    "id": "9N1.10_q010",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um aluno calculou <strong>2,1333...</strong> como resultado de uma medição e precisa multiplicá-lo por 15 para obter a medida exata em centímetros. O resultado exato é:",
+    "alternativas": [
+      "30 cm",
+      "31 cm",
+      "32 cm",
+      "33 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2,1333... = (213 − 21)/90 = 192/90 = 32/15. Multiplicando por 15, obtemos 32 cm.",
+    "explicacao_erro": "A resposta certa é 32 cm, pois 2,1333... = 32/15 e (32/15) × 15 = 32.",
+    "explicacao_alternativas": {
+      "A": "30/15 = 2,0.",
+      "B": "31/15 = 2,0666...",
+      "D": "33/15 = 2,2."
+    }
+  },
+  {
+    "id": "9N1.10_q011",
+    "habilidade": "9N1.10",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Escreva a fração geratriz irredutível da dízima periódica <strong>0,777...</strong> (use barra, por exemplo: 1/2).",
+    "resposta": "7/9",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "7/10",
+        "motivo": "7/10 é o decimal exato 0,7. Para a dízima 0,777..., o denominador é 9."
+      },
+      {
+        "resposta": "7/99",
+        "motivo": "Como o período tem apenas 1 algarismo (7), usamos apenas um 9 no denominador."
+      }
+    ],
+    "explicacao_acerto": "Correto! 0,777... tem período 7 (1 algarismo), portanto sua fração geratriz é 7/9.",
+    "explicacao_erro": "A fração geratriz de 0,777... é 7/9."
+  },
+  {
+    "id": "9N1.10_q012",
+    "habilidade": "9N1.10",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Escreva a fração geratriz irredutível da dízima periódica <strong>0,242424...</strong>.",
+    "resposta": "8/33",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "6/25",
+        "motivo": "6/25 equivale a 0,24 exato, não à dízima 0,242424..."
+      },
+      {
+        "resposta": "24/100",
+        "motivo": "Usou o denominador 100 em vez de 99 (o período tem 2 algarismos)."
+      }
+    ],
+    "explicacao_acerto": "Correto! 0,242424... = 24/99, e simplificando por 3 chegamos a 8/33.",
+    "explicacao_erro": "0,242424... = 24/99. Simplificando por 3, obtemos 8/33."
+  },
+  {
+    "id": "9N1.10_q013",
+    "habilidade": "9N1.10",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a fração geratriz irredutível de <strong>0,1222...</strong>?",
+    "resposta": "11/90",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "12/90",
+        "motivo": "Faltou subtrair o antiperíodo (1) no numerador: 12 − 1 = 11."
+      },
+      {
+        "resposta": "11/99",
+        "motivo": "Como há 1 algarismo de antiperíodo (1) e 1 de período (2), o denominador é 90."
+      }
+    ],
+    "explicacao_acerto": "Correto! (12 − 1)/90 = 11/90, que já está na forma irredutível.",
+    "explicacao_erro": "Calculamos (12 − 1)/90 = 11/90."
+  },
+  {
+    "id": "9N1.10_q014",
+    "habilidade": "9N1.10",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A dízima periódica 0,888... é equivalente à fração <span class=\"frac\"><span>8</span><span>9</span></span>.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Ao dividir 8 por 9, obtemos exatamente 0,888...",
+    "explicacao_erro": "A afirmação é verdadeira: 8 ÷ 9 = 0,888..."
+  },
+  {
+    "id": "9N1.10_q015",
+    "habilidade": "9N1.10",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A fração geratriz de 0,999... é menor que 1.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa, pois 0,999... = 9/9 = 1.",
+    "explicacao_erro": "A afirmação é falsa: aplicando a regra da geratriz, 0,999... = 9/9 = 1."
+  }
+]

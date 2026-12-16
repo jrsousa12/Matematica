@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9G2.1_q001",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um entregador está olhando para o <strong>Norte</strong> e faz um giro de <strong>90° à direita</strong>. Para qual ponto cardeal ele passou a olhar?",
+    "alternativas": [
+      "Sul",
+      "Noroeste",
+      "Oeste",
+      "Leste"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Na rosa dos ventos, à direita do Norte fica o Leste.",
+    "explicacao_erro": "A resposta certa é Leste.",
+    "explicacao_alternativas": {
+      "A": "Sul é a direção oposta (giro de 180°).",
+      "B": "Noroeste fica a 45° à esquerda do Norte.",
+      "C": "Oeste fica a 90° à esquerda do Norte."
+    }
+  },
+  {
+    "id": "9G2.1_q002",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma planta baixa na escala <strong>1 : 100</strong>, a largura de uma sala mede <strong>4 cm</strong> no desenho. Qual é a largura real da sala em metros?",
+    "alternativas": [
+      "0,4 m",
+      "40 m",
+      "4 m",
+      "400 m"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 1 cm no desenho equivale a 100 cm = 1 m na realidade. Logo 4 cm equivalem a 4 m.",
+    "explicacao_erro": "A resposta certa é 4 m (4 × 100 cm = 400 cm = 4 m).",
+    "explicacao_alternativas": {
+      "A": "0,4 m equivale a 40 cm.",
+      "B": "40 m corresponderia à escala 1 : 1 000.",
+      "D": "400 é o valor em centímetros, não em metros."
+    }
+  },
+  {
+    "id": "9G2.1_q003",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma malha quadriculada, um personagem parte do ponto (0, 0), anda 5 casas para a direita (Leste) e 2 casas para cima (Norte). Em que ponto ele chega?",
+    "alternativas": [
+      "(2, 5)",
+      "(5, −2)",
+      "(−5, 2)",
+      "(5, 2)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Direita soma em x (+5) e cima soma em y (+2): (5, 2).",
+    "explicacao_erro": "A resposta certa é (5, 2).",
+    "explicacao_alternativas": {
+      "A": "(2, 5) inverte a ordem das coordenadas (x, y).",
+      "B": "(5, −2) iria para baixo (Sul).",
+      "C": "(−5, 2) iria para a esquerda (Oeste)."
+    }
+  },
+  {
+    "id": "9G2.1_q004",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma turista caminha 300 m para o Leste, depois 400 m para o Norte e finalmente 300 m para o Oeste. Quantos metros ela caminhou no <strong>trajeto total</strong>?",
+    "alternativas": [
+      "400 m",
+      "600 m",
+      "700 m",
+      "1 000 m"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O trajeto total percorrido é a soma de todos os trechos: 300 + 400 + 300 = 1 000 m.",
+    "explicacao_erro": "A resposta certa é 1 000 m (300 + 400 + 300 = 1 000 m).",
+    "explicacao_alternativas": {
+      "A": "400 m é a distância final em linha reta até o ponto de partida, não o trajeto caminhado.",
+      "B": "600 m soma apenas os trechos Leste e Oeste.",
+      "C": "700 m soma apenas os dois primeiros trechos."
+    }
+  },
+  {
+    "id": "9G2.1_q005",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um motorista está indo em direção ao <strong>Sul</strong> e faz uma conversão de <strong>90° à esquerda</strong> no cruzamento, para qual direção ele passa a seguir?",
+    "alternativas": [
+      "Norte",
+      "Oeste",
+      "Leste",
+      "Sudeste"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Imagine-se descendo no mapa (olhando para o Sul): a sua mão esquerda aponta para o lado direito do mapa, que é o Leste.",
+    "explicacao_erro": "A resposta certa é Leste.",
+    "explicacao_alternativas": {
+      "A": "Norte é dar meia-volta (180°).",
+      "B": "Oeste fica à direita de quem caminha para o Sul.",
+      "D": "Sudeste corresponde a apenas 45° à esquerda."
+    }
+  },
+  {
+    "id": "9G2.1_q006",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um robô começa em (2, 3) olhando para o <strong>Norte</strong>. Ele avança 4 casas, gira 90° à direita, avança 5 casas e gira 90° à direita novamente, avançando 1 casa. Em qual ponto ele para?",
+    "alternativas": [
+      "(7, 6)",
+      "(7, 8)",
+      "(−3, 6)",
+      "(6, 7)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 1) Norte +4: (2, 3+4) = (2, 7). 2) Direita (Leste) +5: (2+5, 7) = (7, 7). 3) Direita (Sul) +1: (7, 7−1) = (7, 6).",
+    "explicacao_erro": "A resposta certa é (7, 6).",
+    "explicacao_alternativas": {
+      "B": "(7, 8) soma +1 em y no último passo, em vez de subtrair (indo para o Sul).",
+      "C": "(−3, 6) vai para o Oeste em vez do Leste.",
+      "D": "(6, 7) inverte as coordenadas."
+    }
+  },
+  {
+    "id": "9G2.1_q007",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um mapa rodoviário de escala <strong>1 : 500 000</strong>, a distância entre duas vilas é de <strong>6 cm</strong>. Qual é a distância real entre elas em quilômetros?",
+    "alternativas": [
+      "3 km",
+      "3 000 km",
+      "300 km",
+      "30 km"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 6 × 500 000 cm = 3 000 000 cm = 30 000 m = 30 km.",
+    "explicacao_erro": "A resposta certa é 30 km (3 000 000 cm ÷ 100 000 = 30 km).",
+    "explicacao_alternativas": {
+      "A": "3 km erra uma casa decimal na conversão de cm para km.",
+      "B": "3 000 km erra duas casas decimais.",
+      "C": "300 km erra uma casa decimal para mais."
+    }
+  },
+  {
+    "id": "9G2.1_q008",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma quadra escolar tem dimensões reais de <strong>30 m × 18 m</strong> e será desenhada em uma planta na escala <strong>1 : 300</strong>. Quais serão as dimensões do desenho no papel, em centímetros?",
+    "alternativas": [
+      "10 cm × 6 cm",
+      "15 cm × 9 cm",
+      "30 cm × 18 cm",
+      "100 cm × 60 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 30 m = 3 000 cm; 3 000 ÷ 300 = 10 cm. E 18 m = 1 800 cm; 1 800 ÷ 300 = 6 cm.",
+    "explicacao_erro": "A resposta certa é 10 cm × 6 cm.",
+    "explicacao_alternativas": {
+      "B": "15 cm × 9 cm corresponde à escala 1 : 200.",
+      "C": "30 cm × 18 cm corresponde à escala 1 : 100.",
+      "D": "100 cm × 60 cm corresponde à escala 1 : 30."
+    }
+  },
+  {
+    "id": "9G2.1_q009",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ciclista partiu de um ponto A, pedalou 9 km para o Oeste e depois 12 km para o Sul, chegando ao ponto B. Qual é a distância em linha reta entre A e B?",
+    "alternativas": [
+      "15 km",
+      "18 km",
+      "21 km",
+      "25 km"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Oeste e Sul são perpendiculares (90°). Por Pitágoras: √(9² + 12²) = √(81 + 144) = √225 = 15 km.",
+    "explicacao_erro": "A resposta certa é 15 km (terno 9-12-15).",
+    "explicacao_alternativas": {
+      "B": "18 km não satisfaz 9² + 12² = 225.",
+      "C": "21 km é a soma dos trechos (9 + 12), não a linha reta.",
+      "D": "25 km é a hipotenusa de 15 e 20."
+    }
+  },
+  {
+    "id": "9G2.1_q010",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para ir do ponto P(1, 2) ao ponto Q(5, −1) andando apenas sobre as linhas de uma malha quadriculada, qual comando descreve um trajeto válido?",
+    "alternativas": [
+      "4 unidades para o Leste e 3 unidades para o Sul.",
+      "4 unidades para o Oeste e 3 unidades para o Norte.",
+      "3 unidades para o Leste e 4 unidades para o Sul.",
+      "6 unidades para o Leste e 1 unidade para o Norte."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Em x: 5 − 1 = +4 (Leste). Em y: −1 − 2 = −3 (Sul).",
+    "explicacao_erro": "A resposta certa é: 4 unidades para o Leste e 3 unidades para o Sul.",
+    "explicacao_alternativas": {
+      "B": "Levaria a (1 − 4, 2 + 3) = (−3, 5).",
+      "C": "Levaria a (1 + 3, 2 − 4) = (4, −2).",
+      "D": "Levaria a (7, 3)."
+    }
+  },
+  {
+    "id": "9G2.1_q011",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um drone parte da base B(0, 0), voa 500 m para o Leste, 700 m para o Norte, 200 m para o Oeste e 300 m para o Sul. A que distância em linha reta ele está da base B?",
+    "alternativas": [
+      "400 m",
+      "500 m",
+      "700 m",
+      "1 700 m"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Saldo horizontal: 500 (L) − 200 (O) = 300 m (L). Saldo vertical: 700 (N) − 300 (S) = 400 m (N). Distância direta: √(300² + 400²) = 500 m.",
+    "explicacao_erro": "A resposta certa é 500 m (posição final (300, 400) => √(300² + 400²) = 500 m).",
+    "explicacao_alternativas": {
+      "A": "400 m é apenas o saldo vertical.",
+      "C": "700 m é a soma dos saldos 300 + 400.",
+      "D": "1 700 m é a distância total voada, não a distância até a base."
+    }
+  },
+  {
+    "id": "9G2.1_q012",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma planta, uma distância real de <strong>120 m</strong> está representada por um segmento de <strong>6 cm</strong>. Qual é a escala numérica dessa planta?",
+    "alternativas": [
+      "1 : 20",
+      "1 : 200",
+      "1 : 2 000",
+      "1 : 20 000"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Convertendo 120 m para centímetros: 120 × 100 = 12 000 cm. A razão é 6 : 12 000, que simplificando por 6 resulta em 1 : 2 000.",
+    "explicacao_erro": "A resposta certa é 1 : 2 000 (12 000 ÷ 6 = 2 000).",
+    "explicacao_alternativas": {
+      "A": "1 : 20 esquece de converter metros em centímetros.",
+      "B": "1 : 200 erra por um fator de 10 na conversão.",
+      "D": "1 : 20 000 erra por um fator de 10 para mais."
+    }
+  },
+  {
+    "id": "9G2.1_q013",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um navio navega para o <strong>Nordeste</strong> (45° entre Norte e Leste) e faz um giro de <strong>90° no sentido horário</strong>. Para qual direção colateral ele passa a navegar?",
+    "alternativas": [
+      "Noroeste",
+      "Sudeste",
+      "Sudoeste",
+      "Leste"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Nordeste está a 45° do Norte para o Leste. Somando 90° no sentido horário, chega a 135° do Norte, que fica exatamente entre Leste (90°) e Sul (180°): Sudeste.",
+    "explicacao_erro": "A resposta certa é Sudeste.",
+    "explicacao_alternativas": {
+      "A": "Noroeste ocorre com giro de 90° no sentido anti-horário.",
+      "C": "Sudoeste é o sentido oposto ao Nordeste (giro de 180°).",
+      "D": "Leste fica a apenas 45° no sentido horário do Nordeste."
+    }
+  },
+  {
+    "id": "9G2.1_q014",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um mapa de escala 1 : 25 000, uma pessoa anda do ponto A(2 cm, 3 cm) até B(10 cm, 9 cm) em linha reta sobre o mapa. Qual é a distância real percorrida, em quilômetros?",
+    "alternativas": [
+      "1,5 km",
+      "2,5 km",
+      "3,5 km",
+      "25 km"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! No mapa: Δx = 10 − 2 = 8 cm e Δy = 9 − 3 = 6 cm => distância no mapa = √(8² + 6²) = 10 cm. Na realidade: 10 × 25 000 cm = 250 000 cm = 2 500 m = 2,5 km.",
+    "explicacao_erro": "A resposta certa é 2,5 km (10 cm × 25 000 = 250 000 cm = 2,5 km).",
+    "explicacao_alternativas": {
+      "A": "1,5 km corresponderia a 6 cm no mapa.",
+      "C": "3,5 km soma 8 + 6 = 14 cm em vez de usar Pitágoras.",
+      "D": "25 km erra uma casa decimal na conversão para quilômetros."
+    }
+  },
+  {
+    "id": "9G2.1_q015",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um robô executa uma rotina repetitiva: 'avance 3 m, gire 90° à direita'. Quantas vezes ele precisa executar essa dupla de comandos para voltar exatamente ao ponto de partida olhando na mesma direção inicial?",
+    "alternativas": [
+      "2 vezes",
+      "3 vezes",
+      "4 vezes",
+      "6 vezes"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Cada execução gira 90° e traça um lado de 3 m. Em 4 execuções, ele completa um quadrado (4 × 90° = 360°) e retorna ao início na mesma orientação.",
+    "explicacao_erro": "A resposta certa é 4 vezes (forma um quadrado de lado 3 m).",
+    "explicacao_alternativas": {
+      "A": "2 vezes gira apenas 180°, deixando-o a 3 m de distância (forma um L).",
+      "B": "3 vezes gira 270°, deixando-o a 3 m do início.",
+      "D": "6 vezes daria uma volta e meia (540°), parando fora do ponto inicial."
+    }
+  }
+]

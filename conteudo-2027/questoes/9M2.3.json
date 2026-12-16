@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9M2.3_q001",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno retangular tem <strong>18 m de frente</strong> e <strong>25 m de fundo</strong>. Qual é a sua área?",
+    "alternativas": [
+      "225 m²",
+      "86 m²",
+      "450 m²",
+      "430 m²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Área do retângulo = 18 × 25 = 450 m².",
+    "explicacao_erro": "A resposta certa é 450 m² (18 × 25 = 450).",
+    "explicacao_alternativas": {
+      "A": "225 m² seria a metade da área (triângulo).",
+      "B": "86 m é o perímetro, não a área.",
+      "D": "18 × 25 = 450, não 430."
+    }
+  },
+  {
+    "id": "9M2.3_q002",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem base de <strong>12 cm</strong> e altura de <strong>7 cm</strong>. Qual é a sua área?",
+    "alternativas": [
+      "84 cm²",
+      "38 cm²",
+      "19 cm²",
+      "42 cm²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A = (12 × 7) ÷ 2 = 84 ÷ 2 = 42 cm².",
+    "explicacao_erro": "A resposta certa é 42 cm² ((12 × 7) ÷ 2 = 42).",
+    "explicacao_alternativas": {
+      "A": "84 cm² é base × altura; faltou dividir por 2.",
+      "B": "38 é o perímetro de um retângulo 12 × 7.",
+      "C": "19 é a soma de 12 + 7."
+    }
+  },
+  {
+    "id": "9M2.3_q003",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma sala quadrada tem lado de <strong>6 m</strong>. Qual é a área dessa sala?",
+    "alternativas": [
+      "24 m²",
+      "12 m²",
+      "36 m²",
+      "18 m²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Área do quadrado = 6² = 6 × 6 = 36 m².",
+    "explicacao_erro": "A resposta certa é 36 m² (6 × 6 = 36).",
+    "explicacao_alternativas": {
+      "A": "24 m é o perímetro (4 × 6), não a área.",
+      "B": "12 é 6 × 2, não 6².",
+      "D": "18 é a metade de 36."
+    }
+  },
+  {
+    "id": "9M2.3_q004",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a área de um <strong>trapézio</strong> cujas bases medem <strong>15 cm e 9 cm</strong> e a altura mede <strong>8 cm</strong>?",
+    "alternativas": [
+      "192 cm²",
+      "120 cm²",
+      "60 cm²",
+      "96 cm²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A = ((15 + 9) × 8) ÷ 2 = (24 × 8) ÷ 2 = 192 ÷ 2 = 96 cm².",
+    "explicacao_erro": "A resposta certa é 96 cm² (((15 + 9) × 8) ÷ 2 = 96).",
+    "explicacao_alternativas": {
+      "A": "192 cm² é (B + b) × h; faltou dividir por 2.",
+      "B": "15 × 8 = 120 usa apenas a base maior.",
+      "C": "((15 + 9) × 8) ÷ 2 = 96, não 60."
+    }
+  },
+  {
+    "id": "9M2.3_q005",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma cozinha retangular mede <strong>4 m por 3 m</strong>. Quantas lajotas quadradas de <strong>50 cm de lado</strong> são necessárias para cobrir todo o piso dessa cozinha?",
+    "alternativas": [
+      "48 lajotas",
+      "24 lajotas",
+      "60 lajotas",
+      "12 lajotas"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Área da cozinha = 4 × 3 = 12 m². Cada lajota tem 0,5 m × 0,5 m = 0,25 m². Logo, 12 ÷ 0,25 = 48 lajotas.",
+    "explicacao_erro": "A resposta certa é 48 lajotas (12 m² ÷ 0,25 m² = 48).",
+    "explicacao_alternativas": {
+      "B": "24 lajotas cobririam apenas 6 m².",
+      "C": "12 ÷ 0,25 = 48, não 60.",
+      "D": "12 é a área em m², mas cabem 4 lajotas em cada 1 m²."
+    }
+  },
+  {
+    "id": "9M2.3_q006",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um paralelogramo tem base medindo <strong>14 cm</strong> e altura medindo <strong>6 cm</strong>. Qual é a sua área?",
+    "alternativas": [
+      "42 cm²",
+      "84 cm²",
+      "40 cm²",
+      "20 cm²"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Área do paralelogramo = base × altura = 14 × 6 = 84 cm².",
+    "explicacao_erro": "A resposta certa é 84 cm² (14 × 6 = 84).",
+    "explicacao_alternativas": {
+      "A": "42 cm² seria a área de um triângulo; no paralelogramo não dividimos por 2.",
+      "C": "40 é 2·(14 + 6).",
+      "D": "20 é 14 + 6."
+    }
+  },
+  {
+    "id": "9M2.3_q007",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um jardim circular tem <strong>raio igual a 5 m</strong>. Usando <strong>π ≈ 3,14</strong>, qual é a área aproximada desse jardim?",
+    "alternativas": [
+      "31,4 m²",
+      "15,7 m²",
+      "78,5 m²",
+      "314 m²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A = π·r² = 3,14 × 5² = 3,14 × 25 = 78,5 m².",
+    "explicacao_erro": "A resposta certa é 78,5 m² (3,14 × 25 = 78,5).",
+    "explicacao_alternativas": {
+      "A": "31,4 m é o comprimento da circunferência (2·π·r), não a área.",
+      "B": "15,7 é π × 5; faltou elevar o raio ao quadrado.",
+      "D": "314 m² seria para raio 10 m (diâmetro 20 m)."
+    }
+  },
+  {
+    "id": "9M2.3_q008",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma parede retangular de <strong>8 m de comprimento por 3 m de altura</strong> possui uma janela quadrada de <strong>1,5 m de lado</strong> que não será pintada. Qual é a <strong>área a ser pintada</strong>?",
+    "alternativas": [
+      "21,75 m²",
+      "24,00 m²",
+      "22,50 m²",
+      "18,00 m²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Parede: 8 × 3 = 24 m². Janela: 1,5 × 1,5 = 2,25 m². Área pintada: 24 − 2,25 = 21,75 m².",
+    "explicacao_erro": "A resposta certa é 21,75 m² (24 − 2,25 = 21,75).",
+    "explicacao_alternativas": {
+      "B": "24 m² é a área total da parede sem descontar a janela.",
+      "C": "1,5² = 2,25 (e não 1,5), logo 24 − 2,25 = 21,75.",
+      "D": "24 − 2,25 = 21,75, não 18."
+    }
+  },
+  {
+    "id": "9M2.3_q009",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um losango tem área igual a <strong>60 cm²</strong> e uma de suas diagonais mede <strong>15 cm</strong>. Qual é a medida da <strong>outra diagonal</strong>?",
+    "alternativas": [
+      "4 cm",
+      "12 cm",
+      "10 cm",
+      "8 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A = (D · d)/2 → 60 = (15 · d)/2 → 15 · d = 120 → d = 120 ÷ 15 = 8 cm.",
+    "explicacao_erro": "A resposta certa é 8 cm ((15 × 8) ÷ 2 = 60).",
+    "explicacao_alternativas": {
+      "A": "4 cm é 60 ÷ 15; esqueceu que a fórmula divide por 2.",
+      "B": "(15 × 12) ÷ 2 = 90 ≠ 60.",
+      "C": "(15 × 10) ÷ 2 = 75 ≠ 60."
+    }
+  },
+  {
+    "id": "9M2.3_q010",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem <strong>base de 10 m</strong> e <strong>altura de 6 m</strong>. Se aumentarmos a base em <strong>20%</strong> e diminuirmos a altura em <strong>20%</strong>, o que acontecerá com a nova área em relação à área original?",
+    "alternativas": [
+      "Permanecerá exatamente igual (60 m²).",
+      "Diminuirá 4% (passará para 57,6 m²).",
+      "Aumentará 4% (passará para 62,4 m²).",
+      "Diminuirá 20% (passará para 48 m²)."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Nova base = 10 × 1,2 = 12 m. Nova altura = 6 × 0,8 = 4,8 m. Nova área = 12 × 4,8 = 57,6 m² (redução de 2,4 em 60 = 4%).",
+    "explicacao_erro": "A resposta certa é: diminuirá 4% (passará de 60 m² para 57,6 m²).",
+    "explicacao_alternativas": {
+      "A": "1,20 × 0,80 = 0,96 (redução de 4%), nunca 1,00.",
+      "C": "O produto 1,2 × 0,8 = 0,96 é menor que 1.",
+      "D": "12 × 4,8 = 57,6 m², não 48 m²."
+    }
+  },
+  {
+    "id": "9M2.3_q011",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um losango tem diagonais medindo <strong>12 m</strong> e <strong>8 m</strong>. Qual é a sua área em m²?",
+    "resposta": "48",
+    "erros_previstos": [
+      {
+        "resposta": "96",
+        "motivo": "96 é 12 × 8; na área do losango dividimos por 2."
+      },
+      {
+        "resposta": "20",
+        "motivo": "20 é a soma das diagonais; multiplique e divida por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! (12 × 8) ÷ 2 = 96 ÷ 2 = 48 m².",
+    "explicacao_erro": "(12 × 8) ÷ 2 = 48 m²."
+  },
+  {
+    "id": "9M2.3_q012",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem área de <strong>45 cm²</strong> e base medindo <strong>10 cm</strong>. Quanto mede a sua <strong>altura</strong> (em cm)?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "4,5",
+        "motivo": "Como A = (b · h)/2, multiplicamos 45 × 2 = 90 antes de dividir por 10."
+      },
+      {
+        "resposta": "90",
+        "motivo": "90 é b · h; falta dividir pela base (10 cm)."
+      }
+    ],
+    "explicacao_acerto": "Correto! 45 = (10 · h)/2 → 90 = 10h → h = 9 cm.",
+    "explicacao_erro": "h = (2 × 45) ÷ 10 = 9 cm."
+  },
+  {
+    "id": "9M2.3_q013",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno em formato de L é composto por dois retângulos encostados: um de <strong>10 m × 4 m</strong> e outro de <strong>6 m × 5 m</strong> (sem sobreposição). Qual é a área total desse terreno (em m²)?",
+    "resposta": "70",
+    "erros_previstos": [
+      {
+        "resposta": "40",
+        "motivo": "40 m² é apenas a área do primeiro retângulo; some os 30 m² do segundo."
+      },
+      {
+        "resposta": "50",
+        "motivo": "10×4 = 40 e 6×5 = 30; 40 + 30 = 70 m²."
+      }
+    ],
+    "explicacao_acerto": "Correto! Área 1 = 10 × 4 = 40 m²; Área 2 = 6 × 5 = 30 m². Total = 40 + 30 = 70 m².",
+    "explicacao_erro": "40 + 30 = 70 m²."
+  },
+  {
+    "id": "9M2.3_q014",
+    "habilidade": "9M2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A área de um triângulo é sempre a metade da área de um retângulo com a mesma base e a mesma altura.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Área do retângulo = b·h e área do triângulo = (b·h)/2.",
+    "explicacao_erro": "A afirmação é verdadeira: (b · h) / 2 é exatamente a metade de b · h."
+  },
+  {
+    "id": "9M2.3_q015",
+    "habilidade": "9M2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Se dobrarmos o lado de um quadrado, a sua área também apenas dobra.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: se o lado dobra (2L), a área passa a ser (2L)² = 4L², ou seja, quadruplica!",
+    "explicacao_erro": "A afirmação é falsa: dobrar o lado multiplica a área por 4 (2² = 4)."
+  }
+]

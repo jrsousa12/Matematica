@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9M2.4_q001",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um paralelepípedo reto mede <strong>5 cm</strong> de comprimento, <strong>3 cm</strong> de largura e <strong>4 cm</strong> de altura. Qual é o seu volume?",
+    "alternativas": [
+      "12 cm³",
+      "30 cm³",
+      "94 cm³",
+      "60 cm³"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! V = 5 × 3 × 4 = 60 cm³.",
+    "explicacao_erro": "A resposta certa é 60 cm³ (5 × 3 × 4 = 60).",
+    "explicacao_alternativas": {
+      "A": "12 cm³ é a soma das arestas (5 + 3 + 4), não o volume.",
+      "B": "30 cm³ é a metade de 60 cm³.",
+      "C": "94 cm³ é a área total da superfície (2·(15 + 20 + 12)), não o volume."
+    }
+  },
+  {
+    "id": "9M2.4_q002",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o volume de um <strong>cubo</strong> cuja aresta mede <strong>5 cm</strong>?",
+    "alternativas": [
+      "15 cm³",
+      "25 cm³",
+      "150 cm³",
+      "125 cm³"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! V = a³ = 5 × 5 × 5 = 125 cm³.",
+    "explicacao_erro": "A resposta certa é 125 cm³ (5³ = 125).",
+    "explicacao_alternativas": {
+      "A": "15 cm³ faz 5 × 3 em vez de 5³.",
+      "B": "25 cm³ é a área de uma única face (5²).",
+      "C": "150 cm³ é a área total das 6 faces (6 × 25)."
+    }
+  },
+  {
+    "id": "9M2.4_q003",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um reservatório cúbico tem capacidade de <strong>2 m³</strong>. Quantos <strong>litros</strong> de água cabem nele?",
+    "alternativas": [
+      "2 000 litros",
+      "200 litros",
+      "20 litros",
+      "20 000 litros"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Como 1 m³ = 1 000 litros, temos 2 × 1 000 = 2 000 litros.",
+    "explicacao_erro": "A resposta certa é 2 000 litros (1 m³ = 1 000 L).",
+    "explicacao_alternativas": {
+      "B": "200 litros multiplica por 100 em vez de 1 000.",
+      "C": "20 litros multiplica por 10 em vez de 1 000.",
+      "D": "20 000 litros equivaleria a 20 m³."
+    }
+  },
+  {
+    "id": "9M2.4_q004",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um prisma tem base de área igual a <strong>18 cm²</strong> e altura igual a <strong>7 cm</strong>. Qual é o seu volume?",
+    "alternativas": [
+      "25 cm³",
+      "63 cm³",
+      "252 cm³",
+      "126 cm³"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Para qualquer prisma, V = A_base · h = 18 × 7 = 126 cm³.",
+    "explicacao_erro": "A resposta certa é 126 cm³ (18 × 7 = 126).",
+    "explicacao_alternativas": {
+      "A": "25 cm³ apenas soma 18 + 7.",
+      "B": "63 cm³ divide 126 por 2.",
+      "C": "252 cm³ dobra o volume correto."
+    }
+  },
+  {
+    "id": "9M2.4_q005",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um cilindro circular reto tem raio da base <strong>r = 3 cm</strong> e altura <strong>h = 10 cm</strong>. Qual é o seu volume em função de π?",
+    "alternativas": [
+      "90π cm³",
+      "60π cm³",
+      "30π cm³",
+      "300π cm³"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! V = π · r² · h = π · 3² · 10 = 90π cm³.",
+    "explicacao_erro": "A resposta certa é 90π cm³ (π · 3² · 10 = 90π).",
+    "explicacao_alternativas": {
+      "B": "60π cm³ é a área lateral do cilindro (2·π·3·10).",
+      "C": "30π cm³ esquece de elevar o raio ao quadrado (3 × 10).",
+      "D": "300π cm³ usa 10² × 3 em vez de 3² × 10."
+    }
+  },
+  {
+    "id": "9M2.4_q006",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma piscina retangular mede <strong>8 m de comprimento</strong> por <strong>4 m de largura</strong> e está com água até <strong>1,5 m de profundidade</strong>. Quantos litros de água há na piscina?",
+    "alternativas": [
+      "4 800 litros",
+      "32 000 litros",
+      "64 000 litros",
+      "48 000 litros"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! V = 8 × 4 × 1,5 = 48 m³. Em litros: 48 × 1 000 = 48 000 litros.",
+    "explicacao_erro": "A resposta certa é 48 000 litros (48 m³ × 1 000).",
+    "explicacao_alternativas": {
+      "A": "4 800 litros multiplica por 100 em vez de 1 000.",
+      "B": "32 000 litros seria para 1 m de profundidade (8 × 4 × 1).",
+      "C": "64 000 litros seria para 2 m de profundidade."
+    }
+  },
+  {
+    "id": "9M2.4_q007",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma lata cilíndrica de suco tem <strong>8 cm de diâmetro</strong> e <strong>10 cm de altura</strong>. Qual é o seu volume aproximado em mililitros? (Use π = 3,14 e lembre que 1 cm³ = 1 mL.)",
+    "alternativas": [
+      "251,2 mL",
+      "502,4 mL",
+      "1 004,8 mL",
+      "2 009,6 mL"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! O raio é r = 8 ÷ 2 = 4 cm. V = 3,14 × 4² × 10 = 3,14 × 16 × 10 = 502,4 cm³ = 502,4 mL.",
+    "explicacao_erro": "A resposta certa é 502,4 mL (r = 4 cm => 3,14 × 16 × 10 = 502,4 mL).",
+    "explicacao_alternativas": {
+      "A": "251,2 mL é a área lateral (2 × 3,14 × 4 × 10), não o volume.",
+      "C": "1 004,8 mL dobra o volume correto.",
+      "D": "2 009,6 mL usa o diâmetro 8 cm diretamente no lugar do raio (3,14 × 8² × 10)."
+    }
+  },
+  {
+    "id": "9M2.4_q008",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um prisma triangular reto tem altura 12 cm, e sua base é um triângulo retângulo de catetos 6 cm e 8 cm. Qual é o volume desse prisma?",
+    "alternativas": [
+      "288 cm³",
+      "360 cm³",
+      "576 cm³",
+      "720 cm³"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A área da base triangular é (6 × 8) ÷ 2 = 24 cm². Logo o volume é V = 24 × 12 = 288 cm³.",
+    "explicacao_erro": "A resposta certa é 288 cm³ (A_base = 24 cm²; V = 24 × 12 = 288 cm³).",
+    "explicacao_alternativas": {
+      "B": "360 cm³ usa 6 × 10 ÷ 2 = 30.",
+      "C": "576 cm³ esquece de dividir por 2 na área do triângulo (calcula o bloco retangular 6×8×12).",
+      "D": "720 cm³ seria 60 × 12."
+    }
+  },
+  {
+    "id": "9M2.4_q009",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um bloco retangular tem volume igual a <strong>240 cm³</strong>, comprimento <strong>10 cm</strong> e largura <strong>6 cm</strong>. Qual é a sua altura?",
+    "alternativas": [
+      "4 cm",
+      "6 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 10 × 6 × h = 240 => 60·h = 240 => h = 240 ÷ 60 = 4 cm.",
+    "explicacao_erro": "A resposta certa é 4 cm (240 ÷ 60 = 4 cm).",
+    "explicacao_alternativas": {
+      "B": "6 cm daria volume 10 × 6 × 6 = 360 cm³.",
+      "C": "8 cm daria volume 480 cm³.",
+      "D": "12 cm daria volume 720 cm³."
+    }
+  },
+  {
+    "id": "9M2.4_q010",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O que acontece com o volume de um cilindro se <strong>dobrarmos o raio da base</strong> e mantivermos a mesma altura?",
+    "alternativas": [
+      "O volume dobra.",
+      "O volume triplica.",
+      "O volume quadruplica (fica 4 vezes maior).",
+      "O volume fica 8 vezes maior."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Como o raio entra ao quadrado em V = π·r²·h, dobrar r multiplica o volume por 2² = 4.",
+    "explicacao_erro": "A resposta certa é: O volume quadruplica (fica 4 vezes maior).",
+    "explicacao_alternativas": {
+      "A": "O volume dobraria se dobrássemos a altura, não o raio.",
+      "B": "Não há fator 3 envolvido.",
+      "D": "Ficaria 8 vezes maior se dobrássemos o raio E a altura ao mesmo tempo (2² × 2 = 8)."
+    }
+  },
+  {
+    "id": "9M2.4_q011",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma caixa-d'água cilíndrica tem <strong>1 m de raio</strong> e <strong>2 m de altura</strong>. Se já está com 75% de sua capacidade ocupada, quantos litros de água há nela? (Use π = 3,14.)",
+    "alternativas": [
+      "3 140 litros",
+      "4 710 litros",
+      "6 280 litros",
+      "1 570 litros"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Volume total = 3,14 × 1² × 2 = 6,28 m³ = 6 280 litros. 75% de 6 280 = 0,75 × 6 280 = 4 710 litros.",
+    "explicacao_erro": "A resposta certa é 4 710 litros (0,75 × 6 280 L = 4 710 L).",
+    "explicacao_alternativas": {
+      "A": "3 140 litros corresponde a 50% da capacidade.",
+      "C": "6 280 litros é a capacidade total (100%).",
+      "D": "1 570 litros corresponde a 25% da capacidade."
+    }
+  },
+  {
+    "id": "9M2.4_q012",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um cilindro circular reto tem volume igual a <strong>180π cm³</strong> e altura <strong>5 cm</strong>. Quanto mede o <strong>diâmetro</strong> da sua base?",
+    "alternativas": [
+      "6 cm",
+      "12 cm",
+      "18 cm",
+      "36 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! π·r²·5 = 180π => r² = 180 ÷ 5 = 36 => r = 6 cm. Logo o diâmetro é 2 × 6 = 12 cm.",
+    "explicacao_erro": "A resposta certa é 12 cm (r = 6 cm => d = 12 cm).",
+    "explicacao_alternativas": {
+      "A": "6 cm é a medida do raio, não do diâmetro pedido.",
+      "C": "18 cm divide 36 por 2 em vez de extrair a raiz quadrada.",
+      "D": "36 cm é o valor de r², não do diâmetro."
+    }
+  },
+  {
+    "id": "9M2.4_q013",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um aquário retangular de base <strong>40 cm × 25 cm</strong> tem água até certa altura. Ao mergulhar totalmente uma pedra maciça, o nível da água sobe <strong>3 cm</strong> sem transbordar. Qual é o volume da pedra?",
+    "alternativas": [
+      "1 000 cm³",
+      "2 000 cm³",
+      "3 000 cm³",
+      "3 300 cm³"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O volume da pedra é igual ao volume da camada de água deslocada: V = 40 × 25 × 3 = 1 000 × 3 = 3 000 cm³ (3 litros).",
+    "explicacao_erro": "A resposta certa é 3 000 cm³ (40 × 25 × 3 = 3 000 cm³).",
+    "explicacao_alternativas": {
+      "A": "1 000 cm³ é apenas a área da base em cm², esquecendo de multiplicar por 3 cm.",
+      "B": "2 000 cm³ corresponde a uma elevação de 2 cm.",
+      "D": "3 300 cm³ não corresponde ao produto 40 × 25 × 3."
+    }
+  },
+  {
+    "id": "9M2.4_q014",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um cubo tem área total de suas 6 faces igual a <strong>54 cm²</strong>. Qual é o volume desse cubo?",
+    "alternativas": [
+      "9 cm³",
+      "27 cm³",
+      "54 cm³",
+      "81 cm³"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Área de cada face = 54 ÷ 6 = 9 cm². Logo a aresta mede √9 = 3 cm, e o volume é 3³ = 27 cm³.",
+    "explicacao_erro": "A resposta certa é 27 cm³ (aresta = 3 cm => V = 3³ = 27 cm³).",
+    "explicacao_alternativas": {
+      "A": "9 cm³ é a área de uma face, não o volume.",
+      "C": "54 cm³ confunde área total com volume.",
+      "D": "81 cm³ faz 9² em vez de 3³."
+    }
+  },
+  {
+    "id": "9M2.4_q015",
+    "habilidade": "9M2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um tubo cilíndrico oco (coroa circular) tem comprimento 10 cm, raio externo R = 5 cm e raio interno r = 3 cm. Qual é o volume do material que forma a parede do tubo, em função de π?",
+    "alternativas": [
+      "40π cm³",
+      "80π cm³",
+      "160π cm³",
+      "250π cm³"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A área da base é a coroa circular: π(5² − 3²) = π(25 − 9) = 16π cm². Multiplicando pelo comprimento h = 10 cm: V = 16π × 10 = 160π cm³.",
+    "explicacao_erro": "A resposta certa é 160π cm³ (π(5² − 3²) × 10 = 160π cm³).",
+    "explicacao_alternativas": {
+      "A": "40π cm³ usa π(5 − 3)² × 10 = 40π, o que é incorreto.",
+      "B": "80π cm³ divide o resultado por 2.",
+      "D": "250π cm³ é o volume do cilindro maciço externo sem descontar o furo interno (90π cm³)."
+    }
+  }
+]

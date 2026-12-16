@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9A1.8_l01",
+    "habilidade": "9A1.8",
+    "titulo": "Representações de função afim e quadrática",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Função afim, f(x) = ax + b: o gráfico é uma reta; 'a' é a taxa de variação e 'b' é o corte no eixo y. Função quadrática, f(x) = ax² + bx + c: o gráfico é uma parábola."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Lendo coeficientes da função afim",
+        "enunciado": "Uma função afim tem gráfico em linha reta que corta o eixo y no ponto (0, 5) e passa por (2, 11). Qual é a sua lei de formação f(x) = ax + b?",
+        "passos": [
+          "O corte no eixo y dá o valor de b: b = [[5]].",
+          "Usamos o ponto (2, 11) em f(x) = ax + 5: a·2 + 5 = 11.",
+          "Resolvemos: 2a = 6 => a = [[3]].",
+          "Resposta: f(x) = 3x + 5."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Concavidade da parábola",
+        "enunciado": "A função quadrática f(x) = −2x² + 4x + 1 tem concavidade voltada para cima ou para baixo? Onde corta o eixo y?",
+        "passos": [
+          "O coeficiente a = [[−2]] é negativo (a < 0), então a parábola abre para baixo (tem ponto de máximo).",
+          "Fazendo x = 0, obtemos f(0) = c = [[1]], logo corta o eixo y em (0, 1).",
+          "Resposta: Concavidade para baixo e corte no eixo y em (0, 1)."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que toda função que passa pela origem (0, 0) é quadrática ou confundir 'a' com o corte no eixo y.",
+        "certo": "O corte no eixo y é sempre o termo independente (b na afim, c na quadrática). O coeficiente 'a' controla a inclinação da reta ou a concavidade da parábola."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual das funções abaixo tem como gráfico uma <strong>parábola com concavidade voltada para cima</strong>?",
+          "alternativas": [
+            "f(x) = 3x − 2",
+            "f(x) = −x² + 5x",
+            "f(x) = 2x² − 4x + 1",
+            "f(x) = −5x + 10"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! É quadrática (tem x²) e o coeficiente a = 2 é positivo (a > 0), abrindo para cima.",
+          "explicacao_erro": "A resposta certa é f(x) = 2x² − 4x + 1.",
+          "explicacao_alternativas": {
+            "A": "f(x) = 3x − 2 é função afim (gráfico é uma reta).",
+            "B": "f(x) = −x² + 5x tem a = −1 < 0, então abre para baixo.",
+            "D": "f(x) = −5x + 10 é função afim decrescente (reta)."
+          }
+        },
+        "dica": "Procure uma função com x² cujo coeficiente de x² seja positivo."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Função afim: f(x) = ax + b (gráfico = reta; a > 0 crescente, a < 0 decrescente).",
+        "Função quadrática: f(x) = ax² + bx + c (gráfico = parábola; a > 0 abre para cima, a < 0 abre para baixo).",
+        "Termo independente (b ou c) indica o ponto (0, b) ou (0, c) no eixo y.",
+        "Na tabela da função afim, variações iguais de x geram variações iguais de y."
+      ],
+      "exemplo": {
+        "enunciado": "Na tabela x = 0, 1, 2 e y = 4, 7, 10, qual é a função?",
+        "resposta": "y cresce de 3 em 3 (a = 3) e parte de 4 (b = 4): f(x) = 3x + 4."
+      },
+      "cuidado": "Se a = 0 em ax + b, a função é constante (reta horizontal). Se a = 0 em ax² + bx + c, ela deixa de ser quadrática."
+    },
+    "leia_mais": [
+      "Na física, o movimento uniforme (velocidade constante) é representado por uma função afim da posição pelo tempo, enquanto o lançamento de um objeto sob ação da gravidade descreve uma parábola (função quadrática).",
+      "Podemos passar facilmente de uma tabela para a lei de formação: na função afim a diferença entre valores consecutivos de y é constante; na quadrática, a diferença das diferenças é constante."
+    ]
+  }
+]

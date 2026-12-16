@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9E1.1_l01",
+    "habilidade": "9E1.1",
+    "titulo": "População, variáveis e tipos de variável",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "População é o conjunto completo que queremos estudar; amostra é um subconjunto representativo dela. Variável é a característica observada: pode ser qualitativa (palavras/categorias) ou quantitativa (números)."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Classificando variáveis",
+        "enunciado": "Em uma pesquisa escolar, perguntaram: (A) 'Qual é a sua cor favorita?', (B) 'Quantos irmãos você tem?' e (C) 'Qual é a sua altura em metros?'. Classifique cada variável.",
+        "passos": [
+          "(A) Cor favorita é uma palavra/categoria sem ordem natural: [[qualitativa nominal]].",
+          "(B) Número de irmãos resulta de contagem inteira (0, 1, 2...): [[quantitativa discreta]].",
+          "(C) Altura resulta de medição contínua (1,62 m, 1,65 m...): [[quantitativa contínua]].",
+          "Resposta: A = qualitativa nominal; B = quantitativa discreta; C = quantitativa contínua."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Qualitativa ordinal vs. nominal",
+        "enunciado": "Qual é a diferença entre 'nível de escolaridade' (Fundamental, Médio, Superior) e 'bairro onde mora'?",
+        "passos": [
+          "Ambos são expressos por palavras (variáveis [[qualitativas]]).",
+          "O nível de escolaridade tem uma ordem natural crescente: é [[qualitativa ordinal]].",
+          "O bairro não tem ordem hierárquica: é [[qualitativa nominal]].",
+          "Resposta: Escolaridade é ordinal; bairro é nominal."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Classificar códigos numéricos (como CEP, número de telefone ou número da camisa) como variáveis quantitativas.",
+        "certo": "Se o número serve apenas para identificar ou rotular (sem sentido somar ou calcular média), a variável é qualitativa nominal."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual das variáveis abaixo é um exemplo de variável <strong>quantitativa contínua</strong>?",
+          "alternativas": [
+            "Quantidade de gols em uma partida",
+            "Tempo gasto (em minutos e segundos) para correr 1 km",
+            "Bairro de residência dos alunos",
+            "Conceito escolar (Insuficiente, Regular, Bom, Ótimo)"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! O tempo é uma grandeza medida em escala contínua, podendo assumir qualquer valor real (ex.: 4,35 min).",
+          "explicacao_erro": "A resposta certa é: Tempo gasto (em minutos e segundos) para correr 1 km.",
+          "explicacao_alternativas": {
+            "A": "Quantidade de gols vem de contagem inteira (quantitativa discreta).",
+            "C": "Bairro é qualitativa nominal.",
+            "D": "Conceito escolar tem ordem, mas é palavra (qualitativa ordinal)."
+          }
+        },
+        "dica": "Procure uma variável numérica obtida por medição (e não por contagem de unidades inteiras)."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "População: todos os elementos de interesse. Amostra: parte selecionada da população.",
+        "Qualitativa nominal: categorias sem ordem (cor, cidade, time).",
+        "Qualitativa ordinal: categorias com ordem natural (grau de satisfação, escolaridade).",
+        "Quantitativa discreta: contagem (0, 1, 2...). Quantitativa contínua: medição (massa, tempo, altura)."
+      ],
+      "exemplo": {
+        "enunciado": "Como se classifica a variável 'número de livros lidos no ano'?",
+        "resposta": "Quantitativa discreta (resulta de contagem inteira)."
+      },
+      "cuidado": "Nem todo número é variável quantitativa: número de matrícula, CPF e código DDD são rótulos (qualitativa nominal)."
+    },
+    "leia_mais": [
+      "Escolher bem o tipo de variável define qual gráfico faz sentido usar: variáveis qualitativas combinam com gráficos de barras ou setores, enquanto variáveis quantitativas contínuas permitem histogramas e gráficos de linha.",
+      "Na estatística, uma boa amostra precisa ser aleatória e livre de viés para que suas conclusões representem fielmente toda a população."
+    ]
+  }
+]

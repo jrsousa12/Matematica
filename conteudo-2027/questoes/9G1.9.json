@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9G1.9_q001",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os trilhos de uma linha férrea reta mantêm sempre a mesma distância entre si e nunca se cruzam. Geometricamente, eles representam retas:",
+    "alternativas": [
+      "concorrentes",
+      "perpendiculares",
+      "paralelas",
+      "coincidentes"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Retas no mesmo plano que mantêm distância constante e não têm ponto em comum são paralelas.",
+    "explicacao_erro": "A resposta certa é paralelas, pois não se cruzam em nenhum ponto.",
+    "explicacao_alternativas": {
+      "A": "Concorrentes se encontram em um ponto.",
+      "B": "Perpendiculares se cruzam formando 90°.",
+      "D": "Coincidentes são a mesma reta sobreposta."
+    }
+  },
+  {
+    "id": "9G1.9_q002",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual símbolo matemático indica que a reta <em>r</em> é <strong>perpendicular</strong> à reta <em>s</em>?",
+    "alternativas": [
+      "r // s",
+      "r ≠ s",
+      "r ≡ s",
+      "r ⊥ s"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O símbolo ⊥ representa perpendicularidade (ângulo de 90°).",
+    "explicacao_erro": "A resposta certa é r ⊥ s.",
+    "explicacao_alternativas": {
+      "A": "r // s indica retas paralelas.",
+      "B": "r ≠ s apenas indica que as retas são distintas.",
+      "C": "r ≡ s indica retas coincidentes."
+    }
+  },
+  {
+    "id": "9G1.9_q003",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um relógio analógico marca exatamente <strong>3 horas</strong>. Os ponteiros das horas e dos minutos formam um ângulo de 90°. As retas que contêm esses dois ponteiros são:",
+    "alternativas": [
+      "paralelas",
+      "coincidentes",
+      "perpendiculares",
+      "reversas"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Como formam 90° no mesmo plano do mostrador, são perpendiculares.",
+    "explicacao_erro": "A resposta certa é perpendiculares, pois se cruzam no centro formando 90°.",
+    "explicacao_alternativas": {
+      "A": "Os ponteiros se encontram no centro do relógio, então não são paralelos.",
+      "B": "Às 3 horas eles apontam para direções diferentes (12 e 3).",
+      "D": "Estão no mesmo plano do mostrador."
+    }
+  },
+  {
+    "id": "9G1.9_q004",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um plano, duas retas concorrentes se cruzam formando um ângulo de <strong>42°</strong>. Quanto mede cada um dos dois ângulos <strong>obtusos</strong> formados nesse cruzamento?",
+    "alternativas": [
+      "42°",
+      "48°",
+      "90°",
+      "138°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Ângulos adjacentes sobre uma reta somam 180°: 180° − 42° = 138°.",
+    "explicacao_erro": "A resposta certa é 138° (180° − 42° = 138°).",
+    "explicacao_alternativas": {
+      "A": "42° é a medida dos dois ângulos agudos (opostos pelo vértice).",
+      "B": "48° seria o complemento (90° − 42°), mas sobre uma reta a soma é 180°.",
+      "C": "90° só ocorre quando as retas são perpendiculares."
+    }
+  },
+  {
+    "id": "9G1.9_q005",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se no mesmo plano temos <strong>r // s</strong> (r paralela a s) e <strong>t ⊥ r</strong> (t perpendicular a r), então podemos afirmar que a reta <em>t</em> e a reta <em>s</em> são:",
+    "alternativas": [
+      "perpendiculares",
+      "paralelas",
+      "coincidentes",
+      "obliquamente inclinadas a 45°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Uma reta perpendicular a uma de duas paralelas também é perpendicular à outra (t ⊥ s).",
+    "explicacao_erro": "A resposta certa é perpendiculares: como r e s têm a mesma direção, t também forma 90° com s.",
+    "explicacao_alternativas": {
+      "B": "Se t corta r a 90°, ela também corta s a 90°, não é paralela a s.",
+      "C": "t e s se cruzam em um único ponto.",
+      "D": "O ângulo formado é de 90°, não 45°."
+    }
+  },
+  {
+    "id": "9G1.9_q006",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um mapa de ruas de um bairro: a Rua A é paralela à Rua B, e a Avenida Central é perpendicular à Rua A. Um motorista que está na Rua B e vira na Avenida Central faz uma curva de:",
+    "alternativas": [
+      "180°",
+      "90°",
+      "45°",
+      "60°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Como Rua A // Rua B e Av. Central ⊥ Rua A, a Av. Central também é perpendicular à Rua B (90°).",
+    "explicacao_erro": "A resposta certa é 90°.",
+    "explicacao_alternativas": {
+      "A": "180° seria seguir reto ou fazer retorno na mesma rua.",
+      "C": "45° não corresponde a retas perpendiculares.",
+      "D": "60° não corresponde a retas perpendiculares."
+    }
+  },
+  {
+    "id": "9G1.9_q007",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos pontos em comum possuem duas retas <strong>concorrentes</strong> e distintas?",
+    "alternativas": [
+      "Nenhum ponto",
+      "Dois pontos",
+      "Exatamente um ponto",
+      "Infinitos pontos"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Duas retas concorrentes se interceptam em exatamente 1 único ponto.",
+    "explicacao_erro": "A resposta certa é exatamente um ponto.",
+    "explicacao_alternativas": {
+      "A": "Nenhum ponto ocorre em retas paralelas distintas.",
+      "B": "Se duas retas tivessem dois pontos em comum, elas seriam a mesma reta (coincidentes).",
+      "D": "Infinitos pontos ocorre em retas coincidentes."
+    }
+  },
+  {
+    "id": "9G1.9_q008",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Duas retas concorrentes formam dois ângulos opostos pelo vértice que medem <strong>(3x − 15)°</strong> e <strong>(x + 25)°</strong>. Qual é a medida de cada um desses ângulos?",
+    "alternativas": [
+      "45°",
+      "20°",
+      "135°",
+      "65°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Ângulos OPV são iguais: 3x − 15 = x + 25 → 2x = 40 → x = 20. Substituindo: 20 + 25 = 45°.",
+    "explicacao_erro": "A resposta certa é 45°: igualando 3x − 15 = x + 25, temos x = 20 e o ângulo vale 45°.",
+    "explicacao_alternativas": {
+      "B": "20 é o valor de x, não a medida do ângulo.",
+      "C": "135° é a medida do ângulo suplementar (180° − 45°).",
+      "D": "3·20 − 15 = 45°, não 65°."
+    }
+  },
+  {
+    "id": "9G1.9_q009",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No plano, sejam <em>r</em> e <em>s</em> duas retas perpendiculares a uma mesma reta <em>t</em>. Sobre as retas <em>r</em> e <em>s</em> (sendo distintas), podemos garantir que:",
+    "alternativas": [
+      "são perpendiculares entre si.",
+      "são concorrentes formando 45°.",
+      "são coincidentes.",
+      "são paralelas entre si."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! No plano, duas retas distintas perpendiculares à mesma reta t têm a mesma inclinação (90° com t), portanto são paralelas.",
+    "explicacao_erro": "A resposta certa é que são paralelas entre si (r ⊥ t e s ⊥ t implica r // s no plano).",
+    "explicacao_alternativas": {
+      "A": "Ambas formam 90° com t, mantendo direção paralela uma à outra.",
+      "B": "Elas nunca se cruzam no plano.",
+      "C": "O enunciado informa que são distintas."
+    }
+  },
+  {
+    "id": "9G1.9_q010",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma caixa em forma de paralelepípedo (como uma sala de aula), observe a aresta horizontal da frente no teto e a aresta vertical no fundo à direita. Como essas duas retas não se cruzam e <strong>não</strong> estão no mesmo plano, elas são chamadas de:",
+    "alternativas": [
+      "paralelas distintas",
+      "reversas",
+      "perpendiculares",
+      "coincidentes"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! No espaço 3D, retas não coplanares (que não pertencem ao mesmo plano) e sem ponto em comum são retas reversas.",
+    "explicacao_erro": "A resposta certa é reversas, pois não existe um único plano que contenha as duas.",
+    "explicacao_alternativas": {
+      "A": "Retas paralelas precisam obrigatoriamente estar no mesmo plano.",
+      "C": "Retas perpendiculares se cruzam em um ponto.",
+      "D": "Coincidentes são a mesma reta."
+    }
+  },
+  {
+    "id": "9G1.9_q011",
+    "habilidade": "9G1.9",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Duas retas concorrentes formam um ângulo de <strong>115°</strong>. Qual é a medida (em graus) do ângulo agudo vizinho a ele?",
+    "resposta": "65",
+    "erros_previstos": [
+      {
+        "resposta": "115",
+        "motivo": "115° é o ângulo oposto pelo vértice; o vizinho é suplementar (180° − 115° = 65°)."
+      },
+      {
+        "resposta": "75",
+        "motivo": "180 − 115 = 65, não 75."
+      }
+    ],
+    "explicacao_acerto": "Correto! 180° − 115° = 65°.",
+    "explicacao_erro": "Ângulos adjacentes suplementares somam 180°: 180 − 115 = 65°."
+  },
+  {
+    "id": "9G1.9_q012",
+    "habilidade": "9G1.9",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Duas retas são perpendiculares quando formam 90°. Se uma reta <em>r</em> forma um ângulo de <strong>(2x + 10)°</strong> com a reta <em>s</em> e sabemos que <strong>r ⊥ s</strong>, qual é o valor de <strong>x</strong>?",
+    "resposta": "40",
+    "erros_previstos": [
+      {
+        "resposta": "50",
+        "motivo": "2x + 10 = 90 → 2x = 80 → x = 40 (subtraia 10 antes de dividir por 2)."
+      },
+      {
+        "resposta": "90",
+        "motivo": "90° é a medida do ângulo todo, não o valor de x."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2x + 10 = 90 → 2x = 80 → x = 40.",
+    "explicacao_erro": "2x + 10 = 90 → 2x = 80 → x = 40."
+  },
+  {
+    "id": "9G1.9_q013",
+    "habilidade": "9G1.9",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No cruzamento de duas retas concorrentes, dois ângulos vizinhos (suplementares) medem <strong>(4x − 10)°</strong> e <strong>(2x + 10)°</strong>. Qual é a medida (em graus) do <strong>menor</strong> desses dois ângulos?",
+    "resposta": "70",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "30 é o valor de x; substituindo no menor ângulo: 2(30) + 10 = 70°."
+      },
+      {
+        "resposta": "110",
+        "motivo": "110° é o maior ângulo (4·30 − 10); a pergunta pede o menor (70°)."
+      }
+    ],
+    "explicacao_acerto": "Correto! (4x − 10) + (2x + 10) = 180 → 6x = 180 → x = 30. Os ângulos são 110° e 70°; o menor é 70°.",
+    "explicacao_erro": "6x = 180 → x = 30. O menor ângulo é 2·30 + 10 = 70°."
+  },
+  {
+    "id": "9G1.9_q014",
+    "habilidade": "9G1.9",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Toda reta perpendicular é também uma reta concorrente, pois se cruza com a outra em um ponto.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Retas perpendiculares são um caso particular de retas concorrentes em que o ângulo do cruzamento é 90°.",
+    "explicacao_erro": "A afirmação é verdadeira: perpendiculares se cruzam em 1 ponto (a 90°), portanto são concorrentes."
+  },
+  {
+    "id": "9G1.9_q015",
+    "habilidade": "9G1.9",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"No plano, duas retas que se cruzam formando um ângulo de 60° são chamadas de perpendiculares.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: retas que formam 60° são concorrentes oblíquas; perpendiculares exigem 90°.",
+    "explicacao_erro": "A afirmação é falsa: retas perpendiculares formam exclusivamente ângulos de 90°."
+  }
+]

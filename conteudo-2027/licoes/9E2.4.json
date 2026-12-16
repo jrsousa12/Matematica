@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9E2.4_l01",
+    "habilidade": "9E2.4",
+    "titulo": "Probabilidade",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Probabilidade mede a chance de um evento acontecer em um experimento aleatório: dividimos o número de casos favoráveis pelo total de casos igualmente possíveis."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Lançamento de dado",
+        "enunciado": "Ao lançar um dado comum de 6 faces, qual é a probabilidade de sair um número primo?",
+        "passos": [
+          "O espaço amostral (todos os resultados possíveis) tem [[6]] elementos: {1, 2, 3, 4, 5, 6}.",
+          "Os números primos entre eles são {2, 3, 5}, ou seja, [[3]] casos favoráveis.",
+          "Dividimos favoráveis por possíveis: [[3/6]] = 1/2 = 0,5 = [[50%]].",
+          "Resposta: 1/2 (ou 50%)."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Urna com bolas coloridas",
+        "enunciado": "Uma urna tem 5 bolas azuis, 3 vermelhas e 2 verdes. Sorteando uma bola ao acaso, qual é a probabilidade de ela NÃO ser azul?",
+        "passos": [
+          "Total de bolas na urna: 5 + 3 + 2 = [[10]] bolas.",
+          "As bolas que não são azuis são as vermelhas e verdes: 3 + 2 = [[5]] bolas.",
+          "Calculamos a razão: 5/10 = [[1/2]] = 50%.",
+          "Resposta: 1/2 (ou 50%)."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que o número 1 é primo ou colocar o total de casos no numerador e os favoráveis no denominador (obtendo probabilidade maior que 1).",
+        "certo": "A probabilidade de qualquer evento está sempre entre 0 (impossível) e 1 (certo), ou entre 0% e 100%."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Em uma rifa com <strong>40 bilhetes</strong> numerados de 1 a 40, Júlia comprou <strong>8 bilhetes</strong>. Qual é a probabilidade percentual de ela ganhar o prêmio?",
+          "alternativas": [
+            "8%",
+            "20%",
+            "25%",
+            "32%"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! 8/40 = 1/5 = 0,20 = 20%.",
+          "explicacao_erro": "A resposta certa é 20%, pois 8 ÷ 40 = 0,20 = 20%.",
+          "explicacao_alternativas": {
+            "A": "8 é a quantidade de bilhetes, mas o total é 40 (não 100).",
+            "C": "25% equivaleria a 10 bilhetes em 40.",
+            "D": "32% equivaleria a 80% de 40."
+          }
+        },
+        "dica": "Divida os bilhetes de Júlia pelo total de bilhetes e multiplique por 100 para achar a porcentagem."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "P(A) = (nº de casos favoráveis) ÷ (nº total de casos possíveis).",
+        "A probabilidade pode ser escrita em fração irredutível, decimal (0 a 1) ou porcentagem (0% a 100%).",
+        "Evento complementar: P(não A) = 1 − P(A)."
+      ],
+      "exemplo": {
+        "enunciado": "Qual é a chance de tirar cara ao lançar uma moeda?",
+        "resposta": "1/2 = 0,5 = 50%."
+      },
+      "cuidado": "Nunca confunda casos favoráveis com casos totais; o resultado nunca pode passar de 1 (ou 100%)."
+    },
+    "leia_mais": [
+      "A Teoria das Probabilidades nasceu no século XVII a partir de cartas trocadas entre os matemáticos franceses Blaise Pascal e Pierre de Fermat sobre jogos de dados. Hoje ela é essencial em previsões do tempo, seguros, genética e inteligência artificial.",
+      "Quando lançamos dois dados, o espaço amostral tem 6 × 6 = 36 pares ordenados. Se quisermos a chance de a soma dar 7, contamos os pares (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1): são 6 em 36, ou 1/6."
+    ]
+  }
+]

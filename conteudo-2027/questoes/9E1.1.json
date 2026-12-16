@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9E1.1_q001",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em estatística, o conjunto formado por <strong>todos</strong> os elementos que possuem a característica de interesse de um estudo é chamado de:",
+    "alternativas": [
+      "amostra.",
+      "variável discreta.",
+      "frequência relativa.",
+      "população (ou universo)."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A população abrange todos os indivíduos ou objetos do estudo; a amostra é apenas uma parte dela.",
+    "explicacao_erro": "A resposta certa é população (ou universo).",
+    "explicacao_alternativas": {
+      "A": "Amostra é um subconjunto da população.",
+      "B": "Variável discreta é um tipo de característica numérica contável.",
+      "C": "Frequência relativa é a proporção ou porcentagem de ocorrência."
+    }
+  },
+  {
+    "id": "9E1.1_q002",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das variáveis abaixo é uma variável <strong>qualitativa</strong>?",
+    "alternativas": [
+      "Time de futebol preferido",
+      "Número de irmãos",
+      "Idade dos alunos em anos",
+      "Altura dos atletas em metros"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Time de futebol é uma qualidade/categoria expressa por palavras, não por quantidade numérica.",
+    "explicacao_erro": "A resposta certa é Time de futebol preferido.",
+    "explicacao_alternativas": {
+      "B": "Número de irmãos é quantitativa discreta.",
+      "C": "Idade é quantitativa.",
+      "D": "Altura é quantitativa contínua."
+    }
+  },
+  {
+    "id": "9E1.1_q003",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A variável <strong>'número de filhos por família'</strong> é classificada como:",
+    "alternativas": [
+      "qualitativa nominal.",
+      "qualitativa ordinal.",
+      "quantitativa discreta.",
+      "quantitativa contínua."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Resulta de contagem com números inteiros (0, 1, 2, 3...), sem valores fracionários intermediários.",
+    "explicacao_erro": "A resposta certa é quantitativa discreta.",
+    "explicacao_alternativas": {
+      "A": "É numérica (quantidade), não qualitativa.",
+      "B": "Não é uma categoria em palavras.",
+      "D": "Não assume valores decimais como 1,4 filho."
+    }
+  },
+  {
+    "id": "9E1.1_q004",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para saber a opinião dos 1 200 alunos de uma escola sobre o novo horário do recreio, a direção entrevistou 120 alunos sorteados de todas as turmas. Nesse estudo, os <strong>120 alunos</strong> representam:",
+    "alternativas": [
+      "a população.",
+      "o censo.",
+      "a variável.",
+      "a amostra."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Os 1 200 alunos formam a população, e os 120 selecionados formam a amostra.",
+    "explicacao_erro": "A resposta certa é a amostra.",
+    "explicacao_alternativas": {
+      "A": "A população são todos os 1 200 alunos.",
+      "B": "Censo seria entrevistar todos os 1 200 alunos.",
+      "C": "A variável é a opinião sobre o horário."
+    }
+  },
+  {
+    "id": "9E1.1_q005",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das variáveis abaixo é <strong>quantitativa contínua</strong>?",
+    "alternativas": [
+      "Massa (peso) de um pacote de arroz em quilogramas",
+      "Quantidade de cadeiras em uma sala",
+      "Cor dos olhos",
+      "Mês de nascimento"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A massa é obtida por medição e pode assumir valores contínuos (ex.: 4,98 kg, 5,02 kg).",
+    "explicacao_erro": "A resposta certa é Massa (peso) de um pacote de arroz em quilogramas.",
+    "explicacao_alternativas": {
+      "B": "Quantidade de cadeiras é quantitativa discreta.",
+      "C": "Cor dos olhos é qualitativa nominal.",
+      "D": "Mês de nascimento é qualitativa."
+    }
+  },
+  {
+    "id": "9E1.1_q006",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma avaliação de atendimento com as opções 'Ruim', 'Regular', 'Bom' e 'Ótimo', a variável coletada é:",
+    "alternativas": [
+      "qualitativa nominal.",
+      "quantitativa contínua.",
+      "quantitativa discreta.",
+      "qualitativa ordinal."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! São categorias não numéricas (qualitativa) que possuem uma ordem natural de intensidade (ordinal).",
+    "explicacao_erro": "A resposta certa é qualitativa ordinal.",
+    "explicacao_alternativas": {
+      "A": "Nominal não tem ordem; aqui 'Ótimo' > 'Bom' > 'Regular' > 'Ruim'.",
+      "B": "Não são medidas numéricas contínuas.",
+      "C": "Não são números contáveis."
+    }
+  },
+  {
+    "id": "9E1.1_q007",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um formulário de cadastro escolar, pede-se o <strong>CEP</strong> da residência do aluno. Embora seja formado por algarismos, o CEP é uma variável:",
+    "alternativas": [
+      "quantitativa contínua, pois tem 8 dígitos.",
+      "quantitativa discreta, pois é um número inteiro.",
+      "qualitativa nominal, pois funciona apenas como rótulo/identificação.",
+      "qualitativa ordinal, pois define renda."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Não faz sentido somar CEPs nem calcular 'CEP médio'. Ele apenas identifica uma região, sendo qualitativa nominal.",
+    "explicacao_erro": "A resposta certa é: qualitativa nominal, pois funciona apenas como rótulo/identificação.",
+    "explicacao_alternativas": {
+      "A": "Ter algarismos não torna a variável quantitativa.",
+      "B": "Não representa contagem de quantidade.",
+      "D": "CEP é código postal geográfico, não escala ordinal."
+    }
+  },
+  {
+    "id": "9E1.1_q008",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Analise as variáveis: I. Temperatura corporal em °C; II. Número de sapatos vendidos; III. Escolaridade (Fundamental, Médio, Superior). A classificação correta de I, II e III é:",
+    "alternativas": [
+      "contínua, discreta e ordinal.",
+      "discreta, contínua e nominal.",
+      "contínua, contínua e ordinal.",
+      "discreta, discreta e nominal."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Temperatura é medida (quantitativa contínua); sapatos vendidos é contagem (quantitativa discreta); escolaridade tem ordem em categorias (qualitativa ordinal).",
+    "explicacao_erro": "A resposta certa é contínua, discreta e ordinal.",
+    "explicacao_alternativas": {
+      "B": "Inverte I e II e erra III.",
+      "C": "Número de sapatos vendidos é contagem inteira (discreta), não contínua.",
+      "D": "Temperatura é contínua e escolaridade tem ordem (ordinal)."
+    }
+  },
+  {
+    "id": "9E1.1_q009",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um instituto quer estimar o tempo médio de deslocamento casa-trabalho dos moradores de uma cidade. Para obter uma amostra confiável, ele deve:",
+    "alternativas": [
+      "sortear moradores de diferentes bairros, idades e meios de transporte.",
+      "entrevistar apenas pessoas que usam metrô às 8h da manhã.",
+      "entrevistar apenas funcionários de uma única empresa no centro.",
+      "escolher apenas quem mora a menos de 1 km do trabalho."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Uma amostra representativa deve refletir a diversidade da população (bairros e transportes variados) para evitar viés.",
+    "explicacao_erro": "A resposta certa é: sortear moradores de diferentes bairros, idades e meios de transporte.",
+    "explicacao_alternativas": {
+      "B": "Exclui quem usa ônibus, carro, bicicleta ou vai a pé.",
+      "C": "Restringe a um único local de trabalho.",
+      "D": "Subestimaria drasticamente o tempo médio da cidade."
+    }
+  },
+  {
+    "id": "9E1.1_q010",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma competição esportiva, a variável <strong>'classificação final'</strong> (1º lugar, 2º lugar, 3º lugar) é classificada como:",
+    "alternativas": [
+      "qualitativa nominal.",
+      "variável aleatória sem ordem.",
+      "quantitativa contínua.",
+      "qualitativa ordinal."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Indica uma posição hierárquica/ordem (1º, 2º, 3º), sendo um exemplo clássico de variável qualitativa ordinal.",
+    "explicacao_erro": "A resposta certa é qualitativa ordinal.",
+    "explicacao_alternativas": {
+      "A": "Nominal não possui ordenação.",
+      "B": "A classificação tem ordem clara.",
+      "C": "Contínua envolve medições em escala real."
+    }
+  },
+  {
+    "id": "9E1.1_q011",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma prefeitura quer saber a nota média (de 0 a 10) de satisfação com os parques da cidade e entrevistou 300 frequentadores dentro de um parque recém-reformado. Qual é o principal problema metodológico dessa amostra?",
+    "alternativas": [
+      "A variável nota é qualitativa nominal.",
+      "300 pessoas é sempre impossível de tabular.",
+      "A amostra é enviesada (não representativa), pois ouviu apenas quem estava em um parque recém-reformado.",
+      "A pesquisa deveria ser feita apenas com crianças."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Ouvir apenas frequentadores de um parque recém-reformado tende a superestimar a satisfação, deixando de fora moradores de outros bairros ou insatisfeitos.",
+    "explicacao_erro": "A resposta certa é: A amostra é enviesada (não representativa), pois ouviu apenas quem estava em um parque recém-reformado.",
+    "explicacao_alternativas": {
+      "A": "Nota de 0 a 10 é variável quantitativa (ou escala numérica).",
+      "B": "300 respostas são fáceis de tabular.",
+      "D": "Restringir a crianças aumentaria ainda mais o viés."
+    }
+  },
+  {
+    "id": "9E1.1_q012",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Por que, em geral, não é correto calcular a <strong>média aritmética</strong> de uma variável qualitativa nominal (como 'profissão' ou 'estado civil')?",
+    "alternativas": [
+      "Porque não existem categorias suficientes.",
+      "Porque categorias nominais não possuem valor numérico nem ordenação para serem somadas e divididas.",
+      "Porque a média só funciona para gráficos de setores.",
+      "Porque só se pode usar a mediana para qualquer variável."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Não é possível somar 'médico + professor' e dividir por 2. Para variáveis qualitativas nominais, a medida resumo adequada é a moda (categoria mais frequente).",
+    "explicacao_erro": "A resposta certa é: Porque categorias nominais não possuem valor numérico nem ordenação para serem somadas e divididas.",
+    "explicacao_alternativas": {
+      "A": "Mesmo com muitas categorias, não são números.",
+      "C": "Média aritmética se aplica a variáveis quantitativas.",
+      "D": "Mediana exige pelo menos ordenação (ordinal ou quantitativa)."
+    }
+  },
+  {
+    "id": "9E1.1_q013",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma escola tem 600 alunos no turno da manhã e 400 alunos no turno da tarde. Para montar uma <strong>amostra estratificada proporcional</strong> de 50 alunos, quantos devem ser sorteados da manhã e da tarde, respectivamente?",
+    "alternativas": [
+      "25 da manhã e 25 da tarde",
+      "30 da manhã e 20 da tarde",
+      "35 da manhã e 15 da tarde",
+      "40 da manhã e 10 da tarde"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Total = 1 000 alunos (60% manhã, 40% tarde). Na amostra de 50: 60% de 50 = 30 da manhã e 40% de 50 = 20 da tarde.",
+    "explicacao_erro": "A resposta certa é 30 da manhã e 20 da tarde.",
+    "explicacao_alternativas": {
+      "A": "25 e 25 daria peso igual (50%/50%), ignorando que a manhã tem mais alunos.",
+      "C": "35 e 15 equivale a 70%/30%.",
+      "D": "40 e 10 equivale a 80%/20%."
+    }
+  },
+  {
+    "id": "9E1.1_q014",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao transformar a variável quantitativa contínua 'salário mensal (em reais)' em faixas como 'Até 2 salários', 'De 2 a 5 salários' e 'Mais de 5 salários', a nova variável agrupada passa a se comportar como:",
+    "alternativas": [
+      "qualitativa nominal.",
+      "qualitativa ordinal (ou classe ordenada).",
+      "código identificador.",
+      "constante matemática."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! As faixas criam categorias com uma ordem clara crescente (da menor para a maior faixa), funcionando como variável ordinal.",
+    "explicacao_erro": "A resposta certa é qualitativa ordinal (ou classe ordenada).",
+    "explicacao_alternativas": {
+      "A": "Existe uma ordem natural entre as faixas.",
+      "C": "Não é um rótulo sem significado de ordem.",
+      "D": "Os valores variam entre os entrevistados."
+    }
+  },
+  {
+    "id": "9E1.1_q015",
+    "habilidade": "9E1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual medida de tendência central pode ser determinada em <strong>qualquer</strong> tipo de variável (inclusive qualitativa nominal)?",
+    "alternativas": [
+      "Média aritmética",
+      "Mediana",
+      "Moda",
+      "Amplitude"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A moda é simplesmente o valor ou categoria que aparece com maior frequência, funcionando até para palavras (ex.: cor mais escolhida).",
+    "explicacao_erro": "A resposta certa é Moda.",
+    "explicacao_alternativas": {
+      "A": "Média exige soma e divisão (só quantitativas).",
+      "B": "Mediana exige ordenação (não se aplica a nominais).",
+      "D": "Amplitude (máximo − mínimo) exige valores numéricos."
+    }
+  }
+]

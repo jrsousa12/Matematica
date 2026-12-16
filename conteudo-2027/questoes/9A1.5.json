@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9A1.5_q001",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual dos pares ordenados abaixo é <strong>solução</strong> da equação <strong>x + y = 10</strong>?",
+    "alternativas": [
+      "(3, 6)",
+      "(2, 7)",
+      "(5, 6)",
+      "(4, 6)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Substituindo x = 4 e y = 6: 4 + 6 = 10.",
+    "explicacao_erro": "A resposta certa é (4, 6).",
+    "explicacao_alternativas": {
+      "A": "3 + 6 = 9 ≠ 10.",
+      "B": "2 + 7 = 9 ≠ 10.",
+      "C": "5 + 6 = 11 ≠ 10."
+    }
+  },
+  {
+    "id": "9A1.5_q002",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de uma equação do 1º grau com duas variáveis, como <strong>2x + y = 6</strong>, é representado no plano cartesiano por:",
+    "alternativas": [
+      "um único ponto.",
+      "uma circunferência.",
+      "uma linha reta.",
+      "uma parábola."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Toda equação linear ax + by = c (com a ou b ≠ 0) tem infinitas soluções que formam uma reta no plano.",
+    "explicacao_erro": "A resposta certa é uma linha reta.",
+    "explicacao_alternativas": {
+      "A": "Um único ponto ocorre em um sistema determinado, não em uma única equação com duas variáveis.",
+      "B": "Circunferência envolve x² + y².",
+      "D": "Parábola é o gráfico de uma função do 2º grau."
+    }
+  },
+  {
+    "id": "9A1.5_q003",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na equação <strong>2x − y = 5</strong>, se <strong>x = 4</strong>, qual é o valor de <strong>y</strong>?",
+    "alternativas": [
+      "1",
+      "13",
+      "5",
+      "3"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 2(4) − y = 5 => 8 − y = 5 => y = 8 − 5 = 3.",
+    "explicacao_erro": "A resposta certa é 3 (8 − 3 = 5).",
+    "explicacao_alternativas": {
+      "A": "1 daria 8 − 1 = 7 ≠ 5.",
+      "B": "13 soma 8 + 5 em vez de subtrair.",
+      "C": "5 daria 8 − 5 = 3 ≠ 5."
+    }
+  },
+  {
+    "id": "9A1.5_q004",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em qual ponto a reta da equação <strong>x + y = 7</strong> corta o <strong>eixo y</strong> (onde x = 0)?",
+    "alternativas": [
+      "(0, 7)",
+      "(7, 0)",
+      "(1, 6)",
+      "(0, −7)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Fazendo x = 0: 0 + y = 7 => y = 7. O ponto é (0, 7).",
+    "explicacao_erro": "A resposta certa é (0, 7).",
+    "explicacao_alternativas": {
+      "B": "(7, 0) é onde a reta corta o eixo x (y = 0).",
+      "C": "(1, 6) pertence à reta, mas não está sobre o eixo y.",
+      "D": "(0, −7) não satisfaz 0 + (−7) = 7."
+    }
+  },
+  {
+    "id": "9A1.5_q005",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um estacionamento cobra R$ 5,00 por moto (x) e R$ 10,00 por carro (y). Em um período, arrecadou R$ 50,00. Qual equação representa essa situação?",
+    "alternativas": [
+      "5x + 10y = 50",
+      "10x + 5y = 50",
+      "x + y = 50",
+      "5x − 10y = 50"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! R$ 5 por moto (5x) mais R$ 10 por carro (10y) totaliza R$ 50: 5x + 10y = 50.",
+    "explicacao_erro": "A resposta certa é 5x + 10y = 50.",
+    "explicacao_alternativas": {
+      "B": "Inverte os preços de moto (x) e carro (y).",
+      "C": "x + y = 50 somaria a quantidade de veículos igualando a reais.",
+      "D": "Subtrai os valores em vez de somar."
+    }
+  },
+  {
+    "id": "9A1.5_q006",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para que o par ordenado <strong>(2, k)</strong> seja solução da equação <strong>3x + 4y = 22</strong>, qual deve ser o valor de k?",
+    "alternativas": [
+      "2",
+      "5",
+      "4",
+      "16"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 3(2) + 4k = 22 => 6 + 4k = 22 => 4k = 16 => k = 4.",
+    "explicacao_erro": "A resposta certa é 4 (6 + 4k = 22 => k = 4).",
+    "explicacao_alternativas": {
+      "A": "2 daria 6 + 8 = 14 ≠ 22.",
+      "B": "5 daria 6 + 20 = 26 ≠ 22.",
+      "D": "16 é o valor de 4k, antes de dividir por 4."
+    }
+  },
+  {
+    "id": "9A1.5_q007",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em qual ponto a reta <strong>3x − 2y = 12</strong> intercepta o <strong>eixo x</strong>?",
+    "alternativas": [
+      "(0, −6)",
+      "(6, 0)",
+      "(−4, 0)",
+      "(4, 0)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! No eixo x temos y = 0: 3x − 2(0) = 12 => 3x = 12 => x = 4. O ponto é (4, 0).",
+    "explicacao_erro": "A resposta certa é (4, 0).",
+    "explicacao_alternativas": {
+      "A": "(0, −6) é a interseção com o eixo y (x = 0).",
+      "B": "(6, 0) daria 3(6) = 18 ≠ 12.",
+      "C": "(−4, 0) daria 3(−4) = −12 ≠ 12."
+    }
+  },
+  {
+    "id": "9A1.5_q008",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual dos pontos abaixo <strong>NÃO</strong> pertence à reta da equação <strong>y = 2x − 1</strong>?",
+    "alternativas": [
+      "(0, −1)",
+      "(1, 1)",
+      "(3, 5)",
+      "(2, 4)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Para x = 2, temos y = 2(2) − 1 = 3 ≠ 4. Logo (2, 4) não pertence à reta.",
+    "explicacao_erro": "A resposta certa é (2, 4), pois 2(2) − 1 = 3 ≠ 4.",
+    "explicacao_alternativas": {
+      "A": "Para x = 0, y = 2(0) − 1 = −1 (pertence).",
+      "B": "Para x = 1, y = 2(1) − 1 = 1 (pertence).",
+      "C": "Para x = 3, y = 2(3) − 1 = 5 (pertence)."
+    }
+  },
+  {
+    "id": "9A1.5_q009",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a equação da reta que passa exatamente pelos pontos <strong>(0, 3)</strong> e <strong>(3, 0)</strong>?",
+    "alternativas": [
+      "x − y = 3",
+      "x + y = 3",
+      "x + y = 0",
+      "3x + y = 3"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Testando os dois pontos em x + y = 3: 0 + 3 = 3 e 3 + 0 = 3.",
+    "explicacao_erro": "A resposta certa é x + y = 3.",
+    "explicacao_alternativas": {
+      "A": "Em x − y = 3, o ponto (0, 3) dá 0 − 3 = −3 ≠ 3.",
+      "C": "Em x + y = 0, a soma deveria dar 0, não 3.",
+      "D": "Em 3x + y = 3, o ponto (3, 0) dá 9 ≠ 3."
+    }
+  },
+  {
+    "id": "9A1.5_q010",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O que representa no plano cartesiano a equação <strong>y = 4</strong> (ou 0x + y = 4)?",
+    "alternativas": [
+      "Uma reta horizontal que passa por (0, 4).",
+      "Uma reta vertical que passa por (4, 0).",
+      "Apenas o ponto (0, 4).",
+      "Uma reta inclinada passando pela origem."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Para qualquer valor de x, y vale sempre 4, formando uma reta horizontal paralela ao eixo x na altura y = 4.",
+    "explicacao_erro": "A resposta certa é: Uma reta horizontal que passa por (0, 4).",
+    "explicacao_alternativas": {
+      "B": "Reta vertical seria x = 4.",
+      "C": "Como x é livre no plano, existem infinitos pontos com y = 4.",
+      "D": "A origem (0, 0) tem y = 0 ≠ 4."
+    }
+  },
+  {
+    "id": "9A1.5_q011",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A reta da equação <strong>4x + 3y = 24</strong> forma um triângulo retângulo com os dois eixos coordenados (eixo x e eixo y). Qual é a <strong>área</strong> desse triângulo?",
+    "alternativas": [
+      "12",
+      "24",
+      "36",
+      "48"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Corte no eixo x (y = 0): 4x = 24 => x = 6. Corte no eixo y (x = 0): 3y = 24 => y = 8. Os catetos medem 6 e 8, logo Área = (6 × 8) ÷ 2 = 24.",
+    "explicacao_erro": "A resposta certa é 24 (interceptos 6 e 8 => Área = 6 × 8 ÷ 2 = 24).",
+    "explicacao_alternativas": {
+      "A": "12 divide por 4 em vez de 2.",
+      "C": "36 não corresponde a (6 × 8) ÷ 2.",
+      "D": "48 esquece de dividir por 2 na área do triângulo."
+    }
+  },
+  {
+    "id": "9A1.5_q012",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a equação da reta que passa pelos pontos <strong>(1, 5)</strong> e <strong>(3, 9)</strong>?",
+    "alternativas": [
+      "y = 2x + 3",
+      "y = 3x + 2",
+      "y = 2x + 5",
+      "y = x + 4"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Testando em y = 2x + 3: para x = 1, y = 2(1) + 3 = 5; para x = 3, y = 2(3) + 3 = 9.",
+    "explicacao_erro": "A resposta certa é y = 2x + 3.",
+    "explicacao_alternativas": {
+      "B": "Para x = 3, y = 3(3) + 2 = 11 ≠ 9.",
+      "C": "Para x = 1, y = 2(1) + 5 = 7 ≠ 5.",
+      "D": "Para x = 3, y = 3 + 4 = 7 ≠ 9."
+    }
+  },
+  {
+    "id": "9A1.5_q013",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para uma excursão, serão alugadas vans de 12 lugares (x) e micro-ônibus de 20 lugares (y), totalizando exatamente <strong>100 passageiros</strong> sem sobrar assentos. Quantas soluções inteiras não negativas (x ≥ 0, y ≥ 0) existem para 12x + 20y = 100?",
+    "alternativas": [
+      "1 solução",
+      "2 soluções",
+      "3 soluções",
+      "4 soluções"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Simplificando por 4: 3x + 5y = 25. Testando y ≥ 0: y = 0 => 3x = 25 (não inteiro); y = 2 => 3x = 15 => x = 5 (solução (5, 2)); y = 5 => 3x = 0 => x = 0 (solução (0, 5)). Apenas 2 soluções!",
+    "explicacao_erro": "A resposta certa é 2 soluções: (5, 2) e (0, 5).",
+    "explicacao_alternativas": {
+      "A": "Esquece uma das duas soluções possíveis: (5, 2) ou (0, 5).",
+      "C": "Os outros valores de y (1, 3, 4) não dão x inteiro.",
+      "D": "y > 5 tornaria x negativo."
+    }
+  },
+  {
+    "id": "9A1.5_q014",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o par ordenado <strong>(m, m)</strong> (com coordenadas iguais) é solução da equação <strong>5x − 2y = 18</strong>, qual é o valor de m?",
+    "alternativas": [
+      "3",
+      "4",
+      "6",
+      "9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Substituindo x = m e y = m: 5m − 2m = 18 => 3m = 18 => m = 6.",
+    "explicacao_erro": "A resposta certa é 6 (3m = 18 => m = 6).",
+    "explicacao_alternativas": {
+      "A": "3 daria 5(3) − 2(3) = 9 ≠ 18.",
+      "B": "4 daria 5(4) − 2(4) = 12 ≠ 18.",
+      "D": "9 daria 5(9) − 2(9) = 27 ≠ 18."
+    }
+  },
+  {
+    "id": "9A1.5_q015",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A reta da equação <strong>2x + ay = 10</strong> passa pelo ponto <strong>(−1, 3)</strong>. Qual é o valor de <strong>a</strong>?",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Substituindo x = −1 e y = 3: 2(−1) + a(3) = 10 => −2 + 3a = 10 => 3a = 12 => a = 4.",
+    "explicacao_erro": "A resposta certa é 4 (−2 + 3a = 10 => 3a = 12 => a = 4).",
+    "explicacao_alternativas": {
+      "A": "2 daria −2 + 6 = 4 ≠ 10.",
+      "B": "3 daria −2 + 9 = 7 ≠ 10.",
+      "D": "6 daria −2 + 18 = 16 ≠ 10."
+    }
+  }
+]

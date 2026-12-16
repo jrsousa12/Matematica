@@ -1,0 +1,77 @@
+[
+  {
+    "id": "9M2.1_l01",
+    "habilidade": "9M2.1",
+    "titulo": "Medidas e conversão de unidades",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Converter unidades é trocar a escala sem mudar a quantidade real: multiplicamos ao ir para uma unidade menor e dividimos ao ir para uma unidade maior."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Comprimento, massa e capacidade",
+        "enunciado": "Converta 2,4 km para metros e 350 mL para litros.",
+        "passos": [
+          "Como 1 km = 1.000 m, multiplicamos por 1.000: 2,4 × 1.000 = [[2.400]] m.",
+          "Como 1 L = 1.000 mL, dividimos por 1.000: 350 ÷ 1.000 = [[0,35]] L.",
+          "Resposta: 2.400 m e 0,35 L."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Área, volume e tempo",
+        "enunciado": "Converta 3 m² para cm² e 1,5 h para minutos.",
+        "passos": [
+          "Em área, cada degrau vale 100: de m² para cm² são 2 degraus (×10.000): 3 × 10.000 = [[30.000]] cm².",
+          "Em tempo, 1 hora tem 60 minutos: 1,5 × 60 = [[90]] min (1 h e 30 min).",
+          "Resposta: 30.000 cm² e 90 min."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que 1,5 h equivale a 1 h e 50 min, ou que 1 m² equivale a 100 cm².",
+        "certo": "A hora usa base 60 (0,5 h = 30 min). E na área o fator é ao quadrado: 1 m² = 100 cm × 100 cm = 10.000 cm²."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Uma caixa-d'água tem capacidade de 2 m³. Quantos litros de água cabem nela?",
+          "alternativas": [
+            "20 litros",
+            "200 litros",
+            "2.000 litros",
+            "20.000 litros"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! Como 1 m³ equivale a 1.000 litros, 2 m³ equivalem a 2.000 litros.",
+          "explicacao_erro": "A resposta certa é 2.000 litros, pois 1 m³ = 1.000 L.",
+          "explicacao_alternativas": {
+            "A": "1 m³ não vale 10 L, vale 1.000 L.",
+            "B": "1 m³ não vale 100 L, vale 1.000 L.",
+            "D": "20.000 L equivaleriam a 20 m³."
+          }
+        },
+        "dica": "Lembre que 1 metro cúbico (m³) comporta exatamente 1.000 litros."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Comprimento: 1 km = 1.000 m; 1 m = 100 cm = 1.000 mm.",
+        "Massa e capacidade: 1 t = 1.000 kg; 1 kg = 1.000 g; 1 L = 1.000 mL.",
+        "Volume: 1 m³ = 1.000 L e 1 dm³ = 1 L.",
+        "Área e tempo: 1 m² = 10.000 cm²; 1 ha = 10.000 m²; 1 h = 60 min."
+      ],
+      "exemplo": {
+        "enunciado": "Quantos gramas há em 2,5 kg?",
+        "resposta": "2,5 × 1.000 = 2.500 g."
+      },
+      "cuidado": "Em tempo, 0,25 h é um quarto de hora (15 min), nunca 25 minutos."
+    },
+    "leia_mais": [
+      "O Sistema Internacional de Unidades (SI) foi adotado pela maioria dos países para evitar erros em receitas, obras, viagens e comércio. Na ciência e na engenharia, uma conversão errada pode causar prejuízos enormes.",
+      "Uma relação muito cobrada em provas como o SAEB é a ligação entre volume e capacidade: um cubo de 10 cm de aresta tem volume 1.000 cm³ = 1 dm³, e dentro dele cabe exatamente 1 litro. Por isso, 1 m³ (um cubo de 1 m de lado) comporta 1.000 litros."
+    ]
+  }
+]

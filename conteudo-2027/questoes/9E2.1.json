@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9E2.1_q001",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma tabela mostra as vendas de livros de uma livraria em quatro meses: Jan (120), Fev (150), Mar (90) e Abr (140). Quantos livros foram vendidos no <strong>total</strong> nesse quadrimestre?",
+    "alternativas": [
+      "510 livros",
+      "400 livros",
+      "500 livros",
+      "490 livros"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 120 + 150 + 90 + 140 = 500 livros.",
+    "explicacao_erro": "A resposta certa é 500 livros (120 + 150 + 90 + 140 = 500).",
+    "explicacao_alternativas": {
+      "A": "A soma correta é 500, não 510.",
+      "B": "120 + 150 + 90 + 140 = 500, não 400.",
+      "D": "A soma correta é 500, não 490."
+    }
+  },
+  {
+    "id": "9E2.1_q002",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um gráfico de barras sobre a venda de sucos (em litros), o sabor Laranja atingiu <strong>85 L</strong> e o sabor Uva atingiu <strong>52 L</strong>. Quantos litros de Laranja foram vendidos a mais que os de Uva?",
+    "alternativas": [
+      "137 L",
+      "23 L",
+      "37 L",
+      "33 L"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 85 − 52 = 33 litros a mais.",
+    "explicacao_erro": "A resposta certa é 33 L (85 − 52 = 33).",
+    "explicacao_alternativas": {
+      "A": "137 L é a soma dos dois sabores, não a diferença.",
+      "B": "85 − 52 = 33, não 23.",
+      "C": "85 − 52 = 33, não 37."
+    }
+  },
+  {
+    "id": "9E2.1_q003",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um gráfico de linhas mostra a temperatura ao longo da manhã: 7h (19 °C), 8h (21 °C), 9h (25 °C) e 10h (28 °C). Em qual intervalo de 1 hora ocorreu o <strong>maior aumento</strong> de temperatura?",
+    "alternativas": [
+      "Entre 7h e 8h",
+      "Entre 9h e 10h",
+      "Entre 8h e 9h",
+      "Foi igual em todos os intervalos"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! De 7h a 8h subiu 2 °C; de 8h a 9h subiu 4 °C (25 − 21); de 9h a 10h subiu 3 °C.",
+    "explicacao_erro": "A resposta certa é entre 8h e 9h, quando a temperatura subiu 4 °C.",
+    "explicacao_alternativas": {
+      "A": "Entre 7h e 8h subiu apenas 2 °C.",
+      "B": "Entre 9h e 10h subiu 3 °C.",
+      "D": "Os aumentos foram 2 °C, 4 °C e 3 °C."
+    }
+  },
+  {
+    "id": "9E2.1_q004",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma tabela de dupla entrada da cantina, os salgados vendidos na segunda-feira foram: Coxinha (45) e Pastel (35); na terça-feira foram: Coxinha (55) e Pastel (45). Qual foi o aumento percentual do total de salgados vendidos da segunda para a terça-feira?",
+    "alternativas": [
+      "20%",
+      "10%",
+      "30%",
+      "25%"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Segunda: 45 + 35 = 80. Terça: 55 + 45 = 100. Aumento de 20 sobre 80: 20/80 = 1/4 = 25%.",
+    "explicacao_erro": "A resposta certa é 25%: passou de 80 para 100 (+20 unidades; 20/80 = 25%).",
+    "explicacao_alternativas": {
+      "A": "20 é o aumento absoluto em unidades (e 20% seria se dividíssemos por 100 em vez de 80).",
+      "B": "Cada tipo aumentou 10 unidades, totalizando 20 unidades sobre 80 (25%).",
+      "C": "20/80 = 25%, não 30%."
+    }
+  },
+  {
+    "id": "9E2.1_q005",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um gráfico tem o título <strong>'Exportação de Soja (em milhões de toneladas)'</strong>. Em 2024 a barra marca <strong>8,4</strong> e em 2025 marca <strong>10,2</strong>. Qual foi a diferença entre 2025 e 2024, em toneladas?",
+    "alternativas": [
+      "1.800.000 toneladas",
+      "180.000 toneladas",
+      "18.000.000 toneladas",
+      "1,8 tonelada"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 10,2 − 8,4 = 1,8 milhão = 1.800.000 toneladas.",
+    "explicacao_erro": "A resposta certa é 1.800.000 toneladas (1,8 × 1.000.000).",
+    "explicacao_alternativas": {
+      "B": "180.000 corresponde a 0,18 milhão.",
+      "C": "18.000.000 corresponde a 18 milhões.",
+      "D": "Esqueceu a escala 'em milhões de toneladas' do título."
+    }
+  },
+  {
+    "id": "9E2.1_q006",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma tabela mostra os preços de um mesmo tênis em duas lojas: Loja A (R$ 240,00 à vista, ou 3 parcelas de R$ 90,00) e Loja B (R$ 250,00 à vista, ou 2 parcelas de R$ 130,00). Qual é a diferença entre o <strong>total a prazo</strong> da Loja A e o da Loja B?",
+    "alternativas": [
+      "R$ 20,00",
+      "R$ 10,00",
+      "R$ 30,00",
+      "R$ 0,00"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Loja A a prazo: 3 × 90 = R$ 270,00. Loja B a prazo: 2 × 130 = R$ 260,00. Diferença: 270 − 260 = R$ 10,00.",
+    "explicacao_erro": "A resposta certa é R$ 10,00 (R$ 270,00 − R$ 260,00).",
+    "explicacao_alternativas": {
+      "A": "R$ 20,00 é o acréscimo em relação ao preço à vista da Loja A menos o da B.",
+      "C": "3 × 90 − 2 × 130 = 270 − 260 = 10.",
+      "D": "Os totais a prazo são diferentes (270 e 260)."
+    }
+  },
+  {
+    "id": "9E2.1_q007",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um gráfico de setores sobre a coleta seletiva de um bairro (total de <strong>500 kg</strong>), Papel representa <strong>40%</strong>, Plástico <strong>30%</strong>, Vidro <strong>20%</strong> e Metal o restante. Quantos quilogramas de <strong>Metal</strong> foram coletados?",
+    "alternativas": [
+      "100 kg",
+      "150 kg",
+      "50 kg",
+      "10 kg"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Metal = 100% − (40% + 30% + 20%) = 10%. E 10% de 500 kg = 50 kg.",
+    "explicacao_erro": "A resposta certa é 50 kg (10% de 500 kg).",
+    "explicacao_alternativas": {
+      "A": "100 kg corresponde ao Vidro (20%).",
+      "B": "150 kg corresponde ao Plástico (30%).",
+      "D": "10 é a porcentagem do Metal, não a massa em kg."
+    }
+  },
+  {
+    "id": "9E2.1_q008",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma tabela mostra a meta de leitura e o realizado por 3 alunos: Ana (meta 10, leu 8), Bruno (meta 8, leu 7) e Carla (meta 12, leu 9). Qual aluno atingiu a <strong>maior porcentagem</strong> da própria meta?",
+    "alternativas": [
+      "Bruno",
+      "Ana",
+      "Carla",
+      "Ana e Bruno empataram"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Ana: 8/10 = 80%; Bruno: 7/8 = 87,5%; Carla: 9/12 = 75%. Logo, Bruno atingiu 87,5%.",
+    "explicacao_erro": "A resposta certa é Bruno: 7/8 = 87,5%, acima de Ana (80%) e Carla (75%).",
+    "explicacao_alternativas": {
+      "B": "Ana atingiu 8/10 = 80%.",
+      "C": "Carla leu mais livros (9), mas sua meta era maior (9/12 = 75%).",
+      "D": "87,5% é maior que 80%."
+    }
+  },
+  {
+    "id": "9E2.1_q009",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um gráfico de colunas mostra o faturamento e a despesa de uma empresa em 2025: 1º sem. (Faturamento: R$ 80 mil, Despesa: R$ 65 mil) e 2º sem. (Faturamento: R$ 95 mil, Despesa: R$ 72 mil). Sabendo que <strong>Lucro = Faturamento − Despesa</strong>, qual foi o <strong>lucro total</strong> da empresa em 2025?",
+    "alternativas": [
+      "R$ 23 mil",
+      "R$ 15 mil",
+      "R$ 30 mil",
+      "R$ 38 mil"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 1º sem.: 80 − 65 = 15 mil. 2º sem.: 95 − 72 = 23 mil. Lucro total: 15 + 23 = R$ 38 mil.",
+    "explicacao_erro": "A resposta certa é R$ 38 mil (R$ 15 mil no 1º semestre + R$ 23 mil no 2º semestre).",
+    "explicacao_alternativas": {
+      "A": "R$ 23 mil foi apenas o lucro do 2º semestre.",
+      "B": "R$ 15 mil foi apenas o lucro do 1º semestre.",
+      "C": "15 + 23 = 38, não 30."
+    }
+  },
+  {
+    "id": "9E2.1_q010",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma tabela mostra a quantidade de atendimentos de uma clínica: Manhã (40% do dia) e Tarde (o restante). Se à Tarde foram atendidas <strong>72 pessoas</strong>, quantas pessoas foram atendidas ao todo nesse dia?",
+    "alternativas": [
+      "180 pessoas",
+      "120 pessoas",
+      "108 pessoas",
+      "144 pessoas"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! A Tarde corresponde a 100% − 40% = 60% do dia. Se 60% = 72, então 10% = 12 e 100% = 120 pessoas.",
+    "explicacao_erro": "A resposta certa é 120 pessoas (72 ÷ 0,60 = 120).",
+    "explicacao_alternativas": {
+      "A": "180 seria se 72 correspondesse aos 40% da manhã.",
+      "C": "108 considera 72 como 2/3, mas 60% = 3/5.",
+      "D": "144 seria o dobro de 72 (se a tarde fosse 50%)."
+    }
+  },
+  {
+    "id": "9E2.1_q011",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma tabela de pontos de um campeonato, o Time Azul tem 18 pontos na Fase 1 e 24 pontos na Fase 2; o Time Verde tem 21 pontos na Fase 1 e 17 pontos na Fase 2. Qual é a diferença entre o total de pontos do Time Azul e do Time Verde?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "42",
+        "motivo": "42 é o total de pontos do Time Azul; subtraia o total do Time Verde (38)."
+      },
+      {
+        "resposta": "38",
+        "motivo": "38 é o total de pontos do Time Verde; a diferença é 42 − 38 = 4."
+      }
+    ],
+    "explicacao_acerto": "Correto! Time Azul: 18 + 24 = 42. Time Verde: 21 + 17 = 38. Diferença: 42 − 38 = 4.",
+    "explicacao_erro": "(18 + 24) − (21 + 17) = 42 − 38 = 4."
+  },
+  {
+    "id": "9E2.1_q012",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um gráfico mostra o consumo de água de uma casa: Jan (12 m³), Fev (14 m³), Mar (16 m³) e Abr (18 m³). Sabendo que cada <strong>1 m³ custa R$ 5,00</strong>, qual foi o gasto total (em reais) nos quatro meses?",
+    "resposta": "300",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "60 é o consumo total em m³; multiplique por R$ 5,00 para achar o gasto em reais."
+      },
+      {
+        "resposta": "90",
+        "motivo": "90 reais é apenas o gasto de abril (18 × 5)."
+      }
+    ],
+    "explicacao_acerto": "Correto! Consumo total: 12 + 14 + 16 + 18 = 60 m³. Gasto: 60 × 5 = R$ 300,00.",
+    "explicacao_erro": "60 m³ × R$ 5,00 = R$ 300,00."
+  },
+  {
+    "id": "9E2.1_q013",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma tabela de preços, o ingresso adulto custa R$ 32,00 e o infantil R$ 18,00. Um grupo comprou <strong>4 ingressos adultos</strong> e <strong>5 infantis</strong>, pagando com uma nota de <strong>R$ 250,00</strong> (ou 2 notas de 100 e 1 de 50). Quanto recebeu de troco (em reais)?",
+    "resposta": "32",
+    "erros_previstos": [
+      {
+        "resposta": "218",
+        "motivo": "218 reais é o valor total da compra; falta subtrair de 250 para achar o troco."
+      },
+      {
+        "resposta": "200",
+        "motivo": "Calcule 250 − (4×32 + 5×18) = 250 − 218 = 32."
+      }
+    ],
+    "explicacao_acerto": "Correto! Compra: 4×32 + 5×18 = 128 + 90 = 218. Troco: 250 − 218 = R$ 32,00.",
+    "explicacao_erro": "250 − (128 + 90) = 250 − 218 = 32."
+  },
+  {
+    "id": "9E2.1_q014",
+    "habilidade": "9E2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Se um gráfico de barras indica na legenda que os valores estão 'em milhares', uma barra na altura 7 representa 7.000 unidades.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! 7 milhares = 7 × 1.000 = 7.000 unidades.",
+    "explicacao_erro": "A afirmação é verdadeira: multiplicamos a leitura da barra pela unidade indicada."
+  },
+  {
+    "id": "9E2.1_q015",
+    "habilidade": "9E2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Se um produto subiu de R$ 50,00 para R$ 75,00, o aumento percentual foi de 25%.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: subiu R$ 25,00 sobre os R$ 50,00 iniciais, e 25/50 = 50%.",
+    "explicacao_erro": "A afirmação é falsa: R$ 25,00 é o aumento em reais, mas 25/50 = 50% de aumento."
+  }
+]

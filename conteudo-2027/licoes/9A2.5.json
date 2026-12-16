@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9A2.5_l01",
+    "habilidade": "9A2.5",
+    "titulo": "Problemas com função afim",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Problemas com função afim f(x) = ax + b modelam situações com uma parte fixa (b, valor inicial) e uma parte variável (a·x, taxa constante por unidade)."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Corrida de táxi ou aplicativo",
+        "enunciado": "Um serviço de entrega cobra R$ 6,00 de taxa fixa mais R$ 2,50 por quilômetro rodado. Qual é o custo para uma entrega de 8 km?",
+        "passos": [
+          "Montamos a função do custo C(x) = 2,50x + [[6]].",
+          "Substituímos x = 8 km: C(8) = 2,50 × 8 + 6.",
+          "Calculamos: 20 + 6 = [[26]].",
+          "Resposta: A entrega custa R$ 26,00."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Esvaziamento de um reservatório",
+        "enunciado": "Um tanque tem 500 litros de água e perde 25 litros por minuto. Em quantos minutos ele ficará completamente vazio?",
+        "passos": [
+          "O volume após t minutos é V(t) = 500 − [[25]]t.",
+          "Quando o tanque esvazia, V(t) = 0: 500 − 25t = 0.",
+          "Resolvemos: 25t = 500 => t = 500 ÷ 25 = [[20]] minutos.",
+          "Resposta: Ficará vazio em 20 minutos."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Trocar a taxa fixa (b) pela taxa por unidade (a) ou multiplicar a taxa fixa por x.",
+        "certo": "O valor que aparece uma única vez (bandeirada, mensalidade, valor inicial) é b; o que se repete 'por km', 'por hora' ou 'por peça' multiplica x."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Um vendedor recebe salário fixo mensal de R$ 1 500,00 mais R$ 30,00 de comissão por produto vendido. Se ele recebeu R$ 2 100,00 no mês, quantos produtos vendeu?",
+          "alternativas": [
+            "15 produtos",
+            "20 produtos",
+            "30 produtos",
+            "70 produtos"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! 1 500 + 30x = 2 100 => 30x = 600 => x = 20 produtos.",
+          "explicacao_erro": "A resposta certa é 20 produtos (600 ÷ 30 = 20).",
+          "explicacao_alternativas": {
+            "A": "15 produtos daria R$ 1 500 + R$ 450 = R$ 1 950.",
+            "C": "30 produtos daria R$ 1 500 + R$ 900 = R$ 2 400.",
+            "D": "70 produtos divide 2 100 por 30 sem descontar o salário fixo."
+          }
+        },
+        "dica": "Subtraia o salário fixo (1 500) do total (2 100) e divida pela comissão (30)."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Modelo linear: f(x) = a·x + b (b = valor inicial/fixo; a = taxa de variação).",
+        "Achar y dado x: substitua x e calcule ax + b.",
+        "Achar x dado y: resolva a equação ax + b = y.",
+        "Comparar dois planos: iguale f(x) = g(x) para achar o ponto de equilíbrio."
+      ],
+      "exemplo": {
+        "enunciado": "Plano A: R$ 40 fixo. Plano B: R$ 10 + R$ 2 por uso. A partir de quantos usos B fica mais caro que A?",
+        "resposta": "10 + 2x = 40 => 2x = 30 => x = 15 (empate). Acima de 15 usos, B fica mais caro."
+      },
+      "cuidado": "Quando a grandeza diminui (desconto, esvaziamento, depreciação), o coeficiente 'a' é negativo."
+    },
+    "leia_mais": [
+      "Comparar tarifas de planos de celular, fretes ou aluguel de carros usando funções afins permite descobrir exatamente o ponto de virada em que uma opção passa a ser mais vantajosa que outra.",
+      "Em finanças pessoais, a diferença entre custo fixo (b) e custo variável (ax) é a base para calcular o ponto de equilíbrio (break-even) de um pequeno negócio."
+    ]
+  }
+]

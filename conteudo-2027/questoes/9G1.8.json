@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9G1.8_q001",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a relação entre o <strong>diâmetro (d)</strong> e o <strong>raio (r)</strong> de uma circunferência?",
+    "alternativas": [
+      "d = 2 · r",
+      "r = 2 · d",
+      "d = r²",
+      "d = π · r"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O diâmetro passa pelo centro e liga dois pontos da circunferência, valendo o dobro do raio.",
+    "explicacao_erro": "A resposta certa é d = 2 · r.",
+    "explicacao_alternativas": {
+      "B": "O raio é a metade do diâmetro, não o dobro.",
+      "C": "r² aparece na área do círculo, não na relação linear com o diâmetro.",
+      "D": "π · d (ou 2 · π · r) é o comprimento da circunferência."
+    }
+  },
+  {
+    "id": "9G1.8_q002",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pizza redonda foi cortada ao meio, passando exatamente pelo centro, e o corte mede 34 cm. Qual é o <strong>raio</strong> dessa pizza?",
+    "alternativas": [
+      "15 cm",
+      "68 cm",
+      "34 cm",
+      "17 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O corte pelo centro é o diâmetro (34 cm), então o raio mede 34 ÷ 2 = 17 cm.",
+    "explicacao_erro": "A resposta certa é 17 cm (34 ÷ 2 = 17 cm).",
+    "explicacao_alternativas": {
+      "A": "15 cm corresponderia a um diâmetro de 30 cm.",
+      "B": "68 cm multiplica 34 por 2 em vez de dividir por 2.",
+      "C": "34 cm é a medida do diâmetro, não do raio."
+    }
+  },
+  {
+    "id": "9G1.8_q003",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Como se chama qualquer segmento de reta que une <strong>dois pontos distintos</strong> de uma circunferência?",
+    "alternativas": [
+      "Corda",
+      "Raio",
+      "Tangente",
+      "Setor"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Toda ligação entre dois pontos da circunferência é uma corda (e quando passa pelo centro, é o diâmetro).",
+    "explicacao_erro": "A resposta certa é Corda.",
+    "explicacao_alternativas": {
+      "B": "O raio liga o centro a um ponto da circunferência.",
+      "C": "A tangente é uma reta que toca a circunferência em apenas um ponto.",
+      "D": "Setor circular é uma região interna do círculo limitada por dois raios e um arco."
+    }
+  },
+  {
+    "id": "9G1.8_q004",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A diferença fundamental entre <strong>circunferência</strong> e <strong>círculo</strong> é que:",
+    "alternativas": [
+      "a circunferência tem raio maior que o círculo.",
+      "a circunferência é apenas a linha de contorno, enquanto o círculo inclui a região interna.",
+      "o círculo é apenas a linha de contorno, enquanto a circunferência inclui o interior.",
+      "não há diferença; são sinônimos exatos."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! A circunferência é a linha (comprimento C), e o círculo é a superfície plana delimitada por ela (área A).",
+    "explicacao_erro": "A resposta certa é: a circunferência é apenas a linha de contorno, enquanto o círculo inclui a região interna.",
+    "explicacao_alternativas": {
+      "A": "Ambos podem ter exatamente o mesmo raio.",
+      "C": "Os conceitos estão invertidos nessa alternativa.",
+      "D": "Na geometria, circunferência é unidimensional (linha) e círculo é bidimensional (região)."
+    }
+  },
+  {
+    "id": "9G1.8_q005",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma circunferência, um ângulo central mede 110°. Quanto mede o <strong>ângulo inscrito</strong> que subtende o mesmo arco?",
+    "alternativas": [
+      "55°",
+      "70°",
+      "110°",
+      "220°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O ângulo inscrito vale sempre a metade do ângulo central correspondente: 110° ÷ 2 = 55°.",
+    "explicacao_erro": "A resposta certa é 55° (110° ÷ 2 = 55°).",
+    "explicacao_alternativas": {
+      "B": "70° é o suplemento de 110° (180° − 110°), não a metade.",
+      "C": "110° é o valor do próprio ângulo central.",
+      "D": "220° é o dobro de 110°."
+    }
+  },
+  {
+    "id": "9G1.8_q006",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um ângulo inscrito em uma circunferência mede 38°, quanto mede o arco correspondente (e o ângulo central)?",
+    "alternativas": [
+      "19°",
+      "38°",
+      "142°",
+      "76°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O ângulo central (e a medida angular do arco) vale o dobro do ângulo inscrito: 2 × 38° = 76°.",
+    "explicacao_erro": "A resposta certa é 76° (2 × 38° = 76°).",
+    "explicacao_alternativas": {
+      "A": "19° é a metade de 38°, invertendo a relação.",
+      "B": "38° é o próprio ângulo inscrito.",
+      "C": "142° é o suplemento de 38°."
+    }
+  },
+  {
+    "id": "9G1.8_q007",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma circunferência de centro O tem raio r = 7 cm. Uma reta t está a uma distância d = 9 cm do centro O. Qual é a posição relativa entre a reta t e a circunferência?",
+    "alternativas": [
+      "Externa",
+      "Tangente",
+      "Secante",
+      "Concêntrica"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Como a distância do centro à reta (9 cm) é maior que o raio (7 cm), a reta não toca a circunferência: é externa.",
+    "explicacao_erro": "A resposta certa é Externa (d > r).",
+    "explicacao_alternativas": {
+      "B": "Seria tangente se d = r (tocando em 1 ponto).",
+      "C": "Seria secante se d < r (cortando em 2 pontos).",
+      "D": "Concêntrica se aplica a duas circunferências com o mesmo centro, não a uma reta."
+    }
+  },
+  {
+    "id": "9G1.8_q008",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Duas circunferências têm raios R = 8 cm e r = 5 cm. Se a distância entre seus centros é d = 13 cm, qual é a posição relativa entre elas?",
+    "alternativas": [
+      "Secantes",
+      "Tangentes externas",
+      "Tangentes internas",
+      "Externas sem ponto comum"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Como d = R + r (13 = 8 + 5), as circunferências se tocam em um único ponto pelo lado de fora: são tangentes externas.",
+    "explicacao_erro": "A resposta certa é Tangentes externas (d = R + r).",
+    "explicacao_alternativas": {
+      "A": "Seriam secantes se R − r < d < R + r (entre 3 e 13 cm).",
+      "C": "Seriam tangentes internas se d = R − r = 3 cm.",
+      "D": "Seriam externas sem ponto comum se d > 13 cm."
+    }
+  },
+  {
+    "id": "9G1.8_q009",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um relógio analógico marcando exatamente <strong>4 horas</strong> em ponto, qual é o menor ângulo central formado entre o ponteiro das horas e o dos minutos?",
+    "alternativas": [
+      "90°",
+      "100°",
+      "150°",
+      "120°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Cada hora no relógio corresponde a 360° ÷ 12 = 30°. Às 4 horas há 4 intervalos: 4 × 30° = 120°.",
+    "explicacao_erro": "A resposta certa é 120° (4 × 30° = 120°).",
+    "explicacao_alternativas": {
+      "A": "90° ocorre às 3 horas (3 × 30°).",
+      "B": "100° não é múltiplo de 30°.",
+      "C": "150° ocorre às 5 horas (5 × 30°)."
+    }
+  },
+  {
+    "id": "9G1.8_q010",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo ABC está inscrito em uma circunferência de modo que o lado BC coincide com um <strong>diâmetro</strong>. Qual é a medida do ângulo interno Â?",
+    "alternativas": [
+      "45°",
+      "60°",
+      "90°",
+      "180°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O diâmetro determina um arco de 180° (semicircunferência). O ângulo inscrito Â vale metade disso: 180° ÷ 2 = 90°.",
+    "explicacao_erro": "A resposta certa é 90° (todo triângulo inscrito com um lado no diâmetro é retângulo).",
+    "explicacao_alternativas": {
+      "A": "45° seria se o ângulo central fosse 90°, e não 180°.",
+      "B": "60° ocorre em triângulos equiláteros, não quando um lado é diâmetro.",
+      "D": "180° é a medida do arco/ângulo central, não do ângulo inscrito."
+    }
+  },
+  {
+    "id": "9G1.8_q011",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma circunferência de centro O e raio r = 10 cm possui uma corda AB de comprimento 16 cm. Qual é a distância do centro O até essa corda AB?",
+    "alternativas": [
+      "4 cm",
+      "6 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! A distância do centro à corda é perpendicular e a divide ao meio (8 cm). Pelo Teorema de Pitágoras com hipotenusa r = 10 cm: d² + 8² = 10² => d² = 100 − 64 = 36 => d = 6 cm.",
+    "explicacao_erro": "A resposta certa é 6 cm (d = √(10² − 8²) = 6 cm).",
+    "explicacao_alternativas": {
+      "A": "4 cm não satisfaz d² + 8² = 10².",
+      "C": "8 cm é a metade da corda AB, não a distância até o centro.",
+      "D": "12 cm é maior que o próprio raio."
+    }
+  },
+  {
+    "id": "9G1.8_q012",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "De um ponto P externo a uma circunferência de centro O e raio 5 cm, traça-se um segmento tangente PT até o ponto de tangência T. Se a distância PO mede 13 cm, quanto mede o segmento PT?",
+    "alternativas": [
+      "8 cm",
+      "10 cm",
+      "12 cm",
+      "18 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O raio OT é perpendicular à tangente PT em T (90°). Logo POT é retângulo com hipotenusa PO = 13 cm e cateto OT = 5 cm: PT = √(13² − 5²) = √144 = 12 cm.",
+    "explicacao_erro": "A resposta certa é 12 cm (triângulo retângulo 5, 12, 13).",
+    "explicacao_alternativas": {
+      "A": "8 cm resulta de subtrair 13 − 5 diretamente.",
+      "B": "10 cm seria o diâmetro da circunferência.",
+      "D": "18 cm é a soma 13 + 5."
+    }
+  },
+  {
+    "id": "9G1.8_q013",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadrilátero ABCD está inscrito em uma circunferência. Se o ângulo interno Â mede 75°, quanto mede o ângulo oposto Ĉ?",
+    "alternativas": [
+      "75°",
+      "90°",
+      "105°",
+      "150°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Em qualquer quadrilátero inscrito em uma circunferência, os ângulos opostos são suplementares (somam 180°). Logo Ĉ = 180° − 75° = 105°.",
+    "explicacao_erro": "A resposta certa é 105° (180° − 75° = 105°).",
+    "explicacao_alternativas": {
+      "A": "75° seria se ângulos opostos fossem iguais, o que só vale para paralelogramos (e o único inscritível é o retângulo).",
+      "B": "90° só ocorre quando os quatro ângulos são retos.",
+      "D": "150° é o dobro de 75° (medida do arco que Ĉ enxerga, não o ângulo Ĉ)."
+    }
+  },
+  {
+    "id": "9G1.8_q014",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Duas cordas AB e CD de uma circunferência se cruzam internamente no ponto P. Se AP = 4 cm, PB = 9 cm e CP = 6 cm, quanto mede PD?",
+    "alternativas": [
+      "4 cm",
+      "6 cm",
+      "7 cm",
+      "8 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Pela relação das cordas (potência de ponto), AP · PB = CP · PD => 4 × 9 = 6 · PD => 36 = 6 · PD => PD = 6 cm.",
+    "explicacao_erro": "A resposta certa é 6 cm (4 × 9 = 6 × PD => PD = 6 cm).",
+    "explicacao_alternativas": {
+      "A": "4 cm repetiria AP sem manter o produto 36.",
+      "C": "7 cm somaria 4 + 9 − 6, usando soma em vez de produto.",
+      "D": "8 cm daria 6 × 8 = 48 ≠ 36."
+    }
+  },
+  {
+    "id": "9G1.8_q015",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma circunferência de centro O, os pontos A e B formam um ângulo central AÔB = 3x + 10°, e um ponto C sobre o arco maior forma um ângulo inscrito AĈB = x + 20° (subtendendo o mesmo arco AB). Qual é o valor de x?",
+    "alternativas": [
+      "10°",
+      "15°",
+      "20°",
+      "30°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O ângulo central é o dobro do inscrito: 3x + 10° = 2(x + 20°) => 3x + 10° = 2x + 40° => x = 30°.",
+    "explicacao_erro": "A resposta certa é 30° (3x + 10 = 2(x + 20) => x = 30°).",
+    "explicacao_alternativas": {
+      "A": "10° daria AÔB = 40° e AĈB = 30° (40 ≠ 60).",
+      "B": "15° daria AÔB = 55° e AĈB = 35° (55 ≠ 70).",
+      "C": "20° daria AÔB = 70° e AĈB = 40° (70 ≠ 80)."
+    }
+  }
+]

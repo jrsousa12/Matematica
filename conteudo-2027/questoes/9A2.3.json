@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9A2.3_q001",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução do sistema <strong>x + y = 14</strong> e <strong>x − y = 4</strong>?",
+    "alternativas": [
+      "x = 10 e y = 4",
+      "x = 9 e y = 5",
+      "x = 8 e y = 6",
+      "x = 5 e y = 9"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Somando as equações: 2x = 18 → x = 9; logo y = 14 − 9 = 5.",
+    "explicacao_erro": "A resposta certa é x = 9 e y = 5 (9 + 5 = 14 e 9 − 5 = 4).",
+    "explicacao_alternativas": {
+      "A": "10 − 4 = 6, não 4.",
+      "C": "8 − 6 = 2, não 4.",
+      "D": "5 − 9 = −4, não +4."
+    }
+  },
+  {
+    "id": "9A2.3_q002",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Júlia e Marcos têm juntos <strong>R$ 80,00</strong>. Sabendo que Júlia tem <strong>R$ 20,00 a mais</strong> que Marcos, quanto Marcos possui?",
+    "alternativas": [
+      "R$ 50,00",
+      "R$ 30,00",
+      "R$ 40,00",
+      "R$ 20,00"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! j + m = 80 e j − m = 20. Subtraindo: 2m = 60 → m = R$ 30,00 (e Júlia tem R$ 50,00).",
+    "explicacao_erro": "A resposta certa é R$ 30,00 (Júlia tem 50 e Marcos tem 30: 50 + 30 = 80 e 50 − 30 = 20).",
+    "explicacao_alternativas": {
+      "A": "R$ 50,00 é a quantia de Júlia, não a de Marcos.",
+      "C": "Se ambos tivessem R$ 40,00, a diferença seria zero.",
+      "D": "20 + 40 = 60, não 80."
+    }
+  },
+  {
+    "id": "9A2.3_q003",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um lanche e um suco custam juntos <strong>R$ 19,00</strong>. Dois lanches e um suco custam <strong>R$ 31,00</strong>. Qual é o preço de um lanche?",
+    "alternativas": [
+      "R$ 7,00",
+      "R$ 15,00",
+      "R$ 12,00",
+      "R$ 10,00"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A diferença entre (2L + S = 31) e (L + S = 19) é exatamente 1 lanche: L = 31 − 19 = R$ 12,00.",
+    "explicacao_erro": "A resposta certa é R$ 12,00 (31 − 19 = 12, e o suco custa 7).",
+    "explicacao_alternativas": {
+      "A": "R$ 7,00 é o preço do suco.",
+      "B": "15 + 4 = 19, mas 2·15 + 4 = 34 ≠ 31.",
+      "D": "10 + 9 = 19, mas 2·10 + 9 = 29 ≠ 31."
+    }
+  },
+  {
+    "id": "9A2.3_q004",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolvendo o sistema <strong>2x + y = 13</strong> e <strong>x + 2y = 11</strong>, o valor do produto <strong>x · y</strong> é:",
+    "alternativas": [
+      "12",
+      "20",
+      "18",
+      "15"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Somando: 3x + 3y = 24 → x + y = 8. Como 2x + y = 13, temos x = 5 e y = 3. Logo, x·y = 5·3 = 15.",
+    "explicacao_erro": "A resposta certa é 15, pois x = 5 e y = 3.",
+    "explicacao_alternativas": {
+      "A": "4·3 = 12, mas 2(4) + 3 = 11 ≠ 13.",
+      "B": "5·4 = 20, mas 5 + 2(4) = 13 ≠ 11.",
+      "C": "6·3 = 18, mas 2(6) + 3 = 15 ≠ 13."
+    }
+  },
+  {
+    "id": "9A2.3_q005",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um cinema foram vendidos <strong>120 ingressos</strong>, entre inteiras (R$ 30,00) e meias-entradas (R$ 15,00), arrecadando <strong>R$ 2.700,00</strong>. Quantas <strong>meias-entradas</strong> foram vendidas?",
+    "alternativas": [
+      "80",
+      "40",
+      "60",
+      "50"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! i + m = 120 e 30i + 15m = 2.700 (dividindo por 15: 2i + m = 180). Subtraindo: i = 60 e m = 60.",
+    "explicacao_erro": "A resposta certa é 60 meias-entradas (60×30 + 60×15 = 1.800 + 900 = 2.700).",
+    "explicacao_alternativas": {
+      "A": "40 inteiras e 80 meias dariam 1.200 + 1.200 = R$ 2.400,00.",
+      "B": "80 inteiras e 40 meias dariam 2.400 + 600 = R$ 3.000,00.",
+      "D": "70 inteiras e 50 meias dariam 2.100 + 750 = R$ 2.850,00."
+    }
+  },
+  {
+    "id": "9A2.3_q006",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um sítio cria galinhas (2 pés) e porcos (4 pés). Contando os animais, são <strong>22 cabeças</strong> e <strong>64 pés</strong>. Quantos <strong>porcos</strong> há no sítio?",
+    "alternativas": [
+      "12 porcos",
+      "10 porcos",
+      "11 porcos",
+      "8 porcos"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! g + p = 22 e 2g + 4p = 64 → g + 2p = 32. Subtraindo: p = 32 − 22 = 10 porcos.",
+    "explicacao_erro": "A resposta certa é 10 porcos (10×4 + 12×2 = 40 + 24 = 64 pés).",
+    "explicacao_alternativas": {
+      "A": "12 é a quantidade de galinhas.",
+      "C": "11 porcos e 11 galinhas dariam 44 + 22 = 66 pés.",
+      "D": "8 porcos e 14 galinhas dariam 32 + 28 = 60 pés."
+    }
+  },
+  {
+    "id": "9A2.3_q007",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No sistema <strong>3x − 2y = 12</strong> e <strong>x = 2y</strong>, qual é o valor de <strong>x</strong>?",
+    "alternativas": [
+      "3",
+      "4",
+      "6",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Substituindo 2y por x na 1ª equação: 3x − x = 12 → 2x = 12 → x = 6.",
+    "explicacao_erro": "A resposta certa é 6: substituindo x = 2y, obtemos 3(2y) − 2y = 12 → 4y = 12 → y = 3 e x = 6.",
+    "explicacao_alternativas": {
+      "A": "3 é o valor de y; como x = 2y, temos x = 6.",
+      "B": "Se x = 4, então y = 2, e 3(4) − 2(2) = 8 ≠ 12.",
+      "D": "12 é o valor de 2x."
+    }
+  },
+  {
+    "id": "9A2.3_q008",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma prova tinha <strong>30 questões</strong>. Cada resposta certa valia 5 pontos e cada resposta errada descontava 2 pontos. Se Rafael respondeu tudo e fez <strong>94 pontos</strong>, quantas questões ele <strong>acertou</strong>?",
+    "alternativas": [
+      "22 questões",
+      "20 questões",
+      "24 questões",
+      "18 questões"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! c + e = 30 e 5c − 2e = 94. Multiplicando a 1ª por 2: 2c + 2e = 60. Somando: 7c = 154 → c = 22.",
+    "explicacao_erro": "A resposta certa é 22 questões (22×5 − 8×2 = 110 − 16 = 94 pontos).",
+    "explicacao_alternativas": {
+      "B": "20 acertos e 10 erros dão 100 − 20 = 80 pontos.",
+      "C": "24 acertos e 6 erros dão 120 − 12 = 108 pontos.",
+      "D": "18 acertos e 12 erros dão 90 − 24 = 66 pontos."
+    }
+  },
+  {
+    "id": "9A2.3_q009",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma loja, <strong>3 camisetas e 2 bonés</strong> custam <strong>R$ 170,00</strong>. Já <strong>2 camisetas e 3 bonés</strong> custam <strong>R$ 155,00</strong>. Quanto custa <strong>1 camiseta</strong>?",
+    "alternativas": [
+      "R$ 25,00",
+      "R$ 35,00",
+      "R$ 45,00",
+      "R$ 40,00"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Somando as duas equações: 5c + 5b = 325 → c + b = 65. Subtraindo da 1ª (3c + 2b = 170 e 2c + 2b = 130): c = R$ 40,00.",
+    "explicacao_erro": "A resposta certa é R$ 40,00 (camiseta R$ 40,00 e boné R$ 25,00).",
+    "explicacao_alternativas": {
+      "A": "R$ 25,00 é o preço de 1 boné.",
+      "B": "3(35) + 2(30) = 165 ≠ 170.",
+      "C": "Se a camiseta fosse 45, o boné seria 17,50, e 2(45) + 3(17,50) = 142,50 ≠ 155."
+    }
+  },
+  {
+    "id": "9A2.3_q010",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem <strong>perímetro de 38 cm</strong>, e a medida do comprimento excede a da largura em <strong>5 cm</strong>. Qual é a <strong>área</strong> desse retângulo em cm²?",
+    "alternativas": [
+      "84 cm²",
+      "70 cm²",
+      "90 cm²",
+      "66 cm²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2c + 2L = 38 → c + L = 19, e c − L = 5. Somando: 2c = 24 → c = 12 e L = 7. Área = 12 × 7 = 84 cm².",
+    "explicacao_erro": "A resposta certa é 84 cm²: os lados medem 12 cm e 7 cm (12 + 7 = 19, metade de 38).",
+    "explicacao_alternativas": {
+      "B": "Se um lado fosse 10 e outro 7, o perímetro seria 34 cm.",
+      "C": "15 × 6 = 90 tem diferença 9 cm, não 5 cm.",
+      "D": "11 × 6 = 66 tem perímetro 34 cm."
+    }
+  },
+  {
+    "id": "9A2.3_q011",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma de dois números é <strong>25</strong> e a diferença entre eles é <strong>7</strong>. Qual é o valor do <strong>maior</strong> número?",
+    "resposta": "16",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "9 é o menor número; a pergunta pede o maior (16 + 9 = 25)."
+      },
+      {
+        "resposta": "32",
+        "motivo": "32 é o valor de 2x (25 + 7); faltou dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! Somando x + y = 25 e x − y = 7, temos 2x = 32 → x = 16.",
+    "explicacao_erro": "2x = 25 + 7 = 32, logo o maior número é x = 16."
+  },
+  {
+    "id": "9A2.3_q012",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma caixa há <strong>25 moedas</strong>, sendo algumas de R$ 0,50 e outras de R$ 1,00, totalizando <strong>R$ 18,50</strong>. Quantas moedas de <strong>R$ 1,00</strong> há na caixa?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "13",
+        "motivo": "13 é a quantidade de moedas de R$ 0,50 (13×0,50 + 12×1,00 = 6,50 + 12 = 18,50)."
+      },
+      {
+        "resposta": "6",
+        "motivo": "Subtraindo 0,5x + y = 18,5 de x + y = 25, temos 0,5x = 6,5 → x = 13 (R$ 0,50) e y = 12 (R$ 1,00)."
+      }
+    ],
+    "explicacao_acerto": "Correto! x + y = 25 e 0,5x + y = 18,5. Subtraindo: 0,5x = 6,5 → x = 13 (de R$ 0,50) e y = 12 (de R$ 1,00).",
+    "explicacao_erro": "São 12 moedas de R$ 1,00 e 13 moedas de R$ 0,50."
+  },
+  {
+    "id": "9A2.3_q013",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dado o sistema <strong>3x + 2y = 26</strong> e <strong>2x − y = 8</strong>, calcule o valor de <strong>x + y</strong>.",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 é apenas o valor de x; faltou somar y = 4 (6 + 4 = 10)."
+      },
+      {
+        "resposta": "4",
+        "motivo": "4 é apenas o valor de y; faltou somar x = 6."
+      }
+    ],
+    "explicacao_acerto": "Correto! Multiplicando a 2ª por 2: 4x − 2y = 16. Somando com a 1ª: 7x = 42 → x = 6 e y = 4. Logo, x + y = 10.",
+    "explicacao_erro": "Resolvendo o sistema, encontramos x = 6 e y = 4, então x + y = 10."
+  },
+  {
+    "id": "9A2.3_q014",
+    "habilidade": "9A2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"O par ordenado (x = 4, y = 2) é solução do sistema x + y = 6 e 2x − y = 6.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! 4 + 2 = 6 e 2(4) − 2 = 8 − 2 = 6; ambas as equações são satisfeitas.",
+    "explicacao_erro": "A afirmação é verdadeira: (4, 2) satisfaz as duas equações."
+  },
+  {
+    "id": "9A2.3_q015",
+    "habilidade": "9A2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"O par ordenado (x = 5, y = 3) é solução do sistema x + y = 8 e 2x + y = 11.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: 5 + 3 = 8, mas na segunda equação 2(5) + 3 = 13 ≠ 11.",
+    "explicacao_erro": "A afirmação é falsa: na segunda equação, 2·5 + 3 = 13 (e não 11)."
+  }
+]

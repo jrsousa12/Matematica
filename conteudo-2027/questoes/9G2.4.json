@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9G2.4_q001",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo retângulo tem catetos medindo 9 cm e 12 cm. Qual é a medida da hipotenusa?",
+    "alternativas": [
+      "15 cm",
+      "18 cm",
+      "21 cm",
+      "25 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Pelo Teorema de Pitágoras: a² = 9² + 12² = 81 + 144 = 225 => a = √225 = 15 cm.",
+    "explicacao_erro": "A resposta certa é 15 cm (9² + 12² = 225 => √225 = 15 cm).",
+    "explicacao_alternativas": {
+      "B": "18 cm não satisfaz 18² = 324 ≠ 225.",
+      "C": "21 cm é apenas a soma dos catetos (9 + 12).",
+      "D": "25 cm seria a hipotenusa de catetos 15 e 20."
+    }
+  },
+  {
+    "id": "9G2.4_q002",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo, a hipotenusa mede 13 cm e um dos catetos mede 5 cm. Quanto mede o outro cateto?",
+    "alternativas": [
+      "8 cm",
+      "10 cm",
+      "14 cm",
+      "12 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 13² = 5² + c² => 169 = 25 + c² => c² = 144 => c = 12 cm.",
+    "explicacao_erro": "A resposta certa é 12 cm (169 − 25 = 144 => √144 = 12 cm).",
+    "explicacao_alternativas": {
+      "A": "8 cm resulta de subtrair 13 − 5 diretamente.",
+      "B": "10 cm daria 5² + 10² = 125 ≠ 169.",
+      "C": "14 cm é maior que a própria hipotenusa."
+    }
+  },
+  {
+    "id": "9G2.4_q003",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno retangular mede 30 m de largura por 40 m de comprimento. Qual é o comprimento de uma cerca construída exatamente na diagonal desse terreno?",
+    "alternativas": [
+      "50 m",
+      "60 m",
+      "70 m",
+      "100 m"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A diagonal divide o retângulo em dois triângulos retângulos: d² = 30² + 40² = 900 + 1600 = 2500 => d = 50 m.",
+    "explicacao_erro": "A resposta certa é 50 m (terno pitagórico 30, 40, 50).",
+    "explicacao_alternativas": {
+      "B": "60 m daria 3600 ≠ 2500.",
+      "C": "70 m é a soma dos lados (30 + 40).",
+      "D": "100 m é o dobro da diagonal correta."
+    }
+  },
+  {
+    "id": "9G2.4_q004",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual dos trios de medidas abaixo pode formar um <strong>triângulo retângulo</strong>?",
+    "alternativas": [
+      "4 cm, 5 cm e 6 cm",
+      "2 cm, 3 cm e 4 cm",
+      "5 cm, 7 cm e 9 cm",
+      "6 cm, 8 cm e 10 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 6² + 8² = 36 + 64 = 100 = 10². Logo satisfaz o Teorema de Pitágoras.",
+    "explicacao_erro": "A resposta certa é 6 cm, 8 cm e 10 cm (36 + 64 = 100).",
+    "explicacao_alternativas": {
+      "A": "4² + 5² = 16 + 25 = 41 ≠ 36.",
+      "B": "2² + 3² = 4 + 9 = 13 ≠ 16.",
+      "C": "5² + 7² = 25 + 49 = 74 ≠ 81."
+    }
+  },
+  {
+    "id": "9G2.4_q005",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo, as projeções dos catetos sobre a hipotenusa medem m = 2 cm e n = 8 cm. Qual é a medida da altura h relativa à hipotenusa?",
+    "alternativas": [
+      "4 cm",
+      "3 cm",
+      "5 cm",
+      "10 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Pela relação métrica h² = m · n, temos h² = 2 × 8 = 16 => h = 4 cm.",
+    "explicacao_erro": "A resposta certa é 4 cm (h² = 2 × 8 = 16 => h = 4 cm).",
+    "explicacao_alternativas": {
+      "B": "3 cm daria h² = 9 ≠ 16.",
+      "C": "5 cm é a média aritmética (2 + 8) ÷ 2, não a média geométrica √(2·8).",
+      "D": "10 cm é a soma m + n, que corresponde à medida da hipotenusa."
+    }
+  },
+  {
+    "id": "9G2.4_q006",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo retângulo tem catetos medindo 6 cm e 8 cm e hipotenusa 10 cm. Qual é a altura h relativa à hipotenusa?",
+    "alternativas": [
+      "4,0 cm",
+      "7,0 cm",
+      "5,0 cm",
+      "4,8 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Pela relação métrica a · h = b · c, temos 10·h = 6 × 8 = 48 => h = 4,8 cm.",
+    "explicacao_erro": "A resposta certa é 4,8 cm (10h = 6 × 8 => h = 4,8 cm).",
+    "explicacao_alternativas": {
+      "A": "4,0 cm daria 10 × 4 = 40 ≠ 48.",
+      "B": "7,0 cm é a média dos catetos (6 + 8) ÷ 2.",
+      "C": "5,0 cm é a metade da hipotenusa (mediana, não altura)."
+    }
+  },
+  {
+    "id": "9G2.4_q007",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo, a hipotenusa mede 25 cm e a projeção de um cateto sobre ela mede 9 cm. Quanto mede esse cateto?",
+    "alternativas": [
+      "15 cm",
+      "12 cm",
+      "16 cm",
+      "20 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Pela relação métrica b² = a · m, temos b² = 25 × 9 = 225 => b = 15 cm.",
+    "explicacao_erro": "A resposta certa é 15 cm (b² = 25 × 9 = 225 => b = 15 cm).",
+    "explicacao_alternativas": {
+      "B": "12 cm é a medida da altura h (h² = 9 × 16 = 144).",
+      "C": "16 cm é a outra projeção (25 − 9 = 16 cm).",
+      "D": "20 cm é a medida do outro cateto (c² = 25 × 16 = 400)."
+    }
+  },
+  {
+    "id": "9G2.4_q008",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um drone decolou e voou 80 m para o norte e, em seguida, 150 m para o leste, mantendo a mesma altitude. A que distância em linha reta ele está do ponto de decolagem?",
+    "alternativas": [
+      "130 m",
+      "230 m",
+      "190 m",
+      "170 m"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Norte e leste formam 90°. Logo d² = 80² + 150² = 6400 + 22500 = 28900 => d = 170 m.",
+    "explicacao_erro": "A resposta certa é 170 m (terno 8-15-17 multiplicado por 10).",
+    "explicacao_alternativas": {
+      "A": "130 m é a hipotenusa de 50 e 120.",
+      "B": "230 m é a soma dos deslocamentos (80 + 150), não a linha reta.",
+      "C": "190 m não satisfaz 190² = 36100 ≠ 28900."
+    }
+  },
+  {
+    "id": "9G2.4_q009",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a altura de um triângulo equilátero cujo lado mede 10 cm?",
+    "alternativas": [
+      "5 cm",
+      "5√2 cm",
+      "5√3 cm",
+      "10√3 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A altura divide a base ao meio (5 cm). Por Pitágoras: 10² = 5² + h² => h² = 75 => h = √75 = 5√3 cm.",
+    "explicacao_erro": "A resposta certa é 5√3 cm (h = L√3 / 2 = 10√3 / 2 = 5√3 cm).",
+    "explicacao_alternativas": {
+      "A": "5 cm é apenas a metade da base.",
+      "B": "5√2 cm aparece na diagonal de um quadrado de lado 5, não na altura do triângulo equilátero.",
+      "D": "10√3 cm esquece de dividir por 2."
+    }
+  },
+  {
+    "id": "9G2.4_q010",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um cabo de aço esticado vai do topo de uma torre de 12 m até um ponto no chão a 5 m da base da torre. Quantos metros de cabo foram usados nesse trecho?",
+    "alternativas": [
+      "11 m",
+      "13 m",
+      "15 m",
+      "17 m"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! c² = 12² + 5² = 144 + 25 = 169 => c = √169 = 13 m.",
+    "explicacao_erro": "A resposta certa é 13 m (terno pitagórico 5, 12, 13).",
+    "explicacao_alternativas": {
+      "A": "11 m é menor que a própria torre (12 m), o que é impossível para a hipotenusa.",
+      "C": "15 m é a hipotenusa de catetos 9 e 12.",
+      "D": "17 m é a soma 12 + 5."
+    }
+  },
+  {
+    "id": "9G2.4_q011",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo, a altura relativa à hipotenusa mede 6 cm e uma das projeções sobre a hipotenusa mede 3 cm. Qual é o comprimento total da hipotenusa?",
+    "alternativas": [
+      "9 cm",
+      "12 cm",
+      "15 cm",
+      "18 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Como h² = m · n, temos 6² = 3 · n => 36 = 3n => n = 12 cm. A hipotenusa é a = m + n = 3 + 12 = 15 cm.",
+    "explicacao_erro": "A resposta certa é 15 cm (n = 36 ÷ 3 = 12 cm; a = 3 + 12 = 15 cm).",
+    "explicacao_alternativas": {
+      "A": "9 cm soma apenas 6 + 3.",
+      "B": "12 cm é apenas a segunda projeção n, faltando somar m = 3 cm.",
+      "D": "18 cm seria se m = 6 cm."
+    }
+  },
+  {
+    "id": "9G2.4_q012",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As diagonais de um losango medem 12 cm e 16 cm. Qual é o <strong>perímetro</strong> desse losango?",
+    "alternativas": [
+      "28 cm",
+      "40 cm",
+      "56 cm",
+      "80 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! As diagonais cruzam-se ao meio formando 90°, com semidiagonais 6 cm e 8 cm. Cada lado mede √(6² + 8²) = 10 cm. O perímetro é 4 × 10 = 40 cm.",
+    "explicacao_erro": "A resposta certa é 40 cm (lado = √(6² + 8²) = 10 cm; perímetro = 4 × 10 = 40 cm).",
+    "explicacao_alternativas": {
+      "A": "28 cm apenas soma as duas diagonais (12 + 16).",
+      "C": "56 cm dobra a soma das diagonais.",
+      "D": "80 cm usa as diagonais inteiras 12 e 16 como catetos (lado 20 cm), sem dividir por 2."
+    }
+  },
+  {
+    "id": "9G2.4_q013",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um poste vertical quebrou a 3 m do chão, e a parte superior tombou tocando o solo a 4 m da base do poste (sem se soltar na dobra). Qual era a altura total do poste antes de quebrar?",
+    "alternativas": [
+      "5 m",
+      "7 m",
+      "8 m",
+      "12 m"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A parte tombada é a hipotenusa: √(3² + 4²) = 5 m. Somando com os 3 m que ficaram em pé: 3 + 5 = 8 m.",
+    "explicacao_erro": "A resposta certa é 8 m (hipotenusa = 5 m; altura total = 3 + 5 = 8 m).",
+    "explicacao_alternativas": {
+      "A": "5 m é apenas o comprimento da parte quebrada, faltando somar os 3 m em pé.",
+      "B": "7 m soma 3 + 4 diretamente.",
+      "D": "12 m soma 3 + 4 + 5 (o perímetro do triângulo)."
+    }
+  },
+  {
+    "id": "9G2.4_q014",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo retângulo tem lados medindo x, (x + 1) e (x + 2), sendo (x + 2) a hipotenusa. Qual é o valor de x?",
+    "alternativas": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Aplicando Pitágoras: (x + 2)² = x² + (x + 1)² => x² + 4x + 4 = x² + x² + 2x + 1 => x² − 2x − 3 = 0. Como x > 0, x = 3 (triângulo 3, 4, 5).",
+    "explicacao_erro": "A resposta certa é 3 (único triângulo retângulo de lados inteiros consecutivos: 3, 4, 5).",
+    "explicacao_alternativas": {
+      "A": "1 daria lados 1, 2, 3, que nem formam triângulo (1 + 2 = 3).",
+      "B": "2 daria 2² + 3² = 13 ≠ 4².",
+      "D": "4 daria 4² + 5² = 41 ≠ 6²."
+    }
+  },
+  {
+    "id": "9G2.4_q015",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um trapézio retângulo tem base maior 14 cm, base menor 8 cm e altura 8 cm. Qual é o comprimento do lado oblíquo (inclinado) desse trapézio?",
+    "alternativas": [
+      "6 cm",
+      "10 cm",
+      "12 cm",
+      "14 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Traçando a altura na extremidade da base menor, formamos um triângulo retângulo de catetos 8 cm (altura) e 14 − 8 = 6 cm. O lado inclinado é √(6² + 8²) = 10 cm.",
+    "explicacao_erro": "A resposta certa é 10 cm (catetos 6 cm e 8 cm => hipotenusa = 10 cm).",
+    "explicacao_alternativas": {
+      "A": "6 cm é apenas a diferença entre as bases (14 − 8).",
+      "C": "12 cm não satisfaz 6² + 8² = 100.",
+      "D": "14 cm repete a medida da base maior."
+    }
+  }
+]

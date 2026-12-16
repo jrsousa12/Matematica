@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9E1.3_q001",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quando uma pesquisa investiga <strong>100% dos elementos</strong> da população, ela é chamada de:",
+    "alternativas": [
+      "pesquisa amostral.",
+      "estimativa aleatória.",
+      "pesquisa por sorteio.",
+      "censo (ou pesquisa censitária)."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O censo coleta dados de todos os integrantes da população sem exceção.",
+    "explicacao_erro": "A resposta certa é censo (ou pesquisa censitária).",
+    "explicacao_alternativas": {
+      "A": "A pesquisa amostral ouve apenas uma parte da população.",
+      "B": "Estimativa amostral usa apenas uma parte dos dados.",
+      "C": "Sorteio é uma técnica de amostragem."
+    }
+  },
+  {
+    "id": "9E1.3_q002",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma fábrica de fósforos quer testar se os palitos de um lote de 50 000 caixas acendem corretamente. Por que ela deve fazer uma <strong>pesquisa amostral</strong> em vez de um censo?",
+    "alternativas": [
+      "Porque testar todos os palitos destruiria toda a produção.",
+      "Porque palitos de fósforo não podem ser contados.",
+      "Porque o censo é proibido em indústrias.",
+      "Porque a amostra não precisa de cálculo nenhum."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Quando o teste é destrutivo (queimar o palito inutiliza o produto), só é possível testar uma pequena amostra.",
+    "explicacao_erro": "A resposta certa é: Porque testar todos os palitos destruiria toda a produção.",
+    "explicacao_alternativas": {
+      "B": "Os palitos podem ser contados, mas não queimados para venda.",
+      "C": "Não há proibição; a inviabilidade é prática/destrutiva.",
+      "D": "Pesquisas amostrais usam cálculo estatístico rigoroso."
+    }
+  },
+  {
+    "id": "9E1.3_q003",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma escola aplicou um questionário perguntando aos pais qual o melhor horário para as reuniões bimestrais. Qual é a <strong>finalidade</strong> dessa pesquisa?",
+    "alternativas": [
+      "Definir as notas dos alunos.",
+      "Substituir as provas finais.",
+      "Calcular a idade média dos professores.",
+      "Escolher um horário de reunião que atenda melhor à maioria das famílias."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A finalidade da pesquisa é tomar uma decisão prática alinhada à disponibilidade dos pais.",
+    "explicacao_erro": "A resposta certa é: Escolher um horário de reunião que atenda melhor à maioria das famílias.",
+    "explicacao_alternativas": {
+      "A": "O horário da reunião não define notas.",
+      "B": "Não tem relação com provas finais.",
+      "C": "Não foi perguntada a idade dos professores."
+    }
+  },
+  {
+    "id": "9E1.3_q004",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual exemplo representa melhor uma <strong>pesquisa censitária</strong> no Brasil?",
+    "alternativas": [
+      "Pesquisa de intenção de voto com 2 500 eleitores.",
+      "Teste de qualidade em 20 garrafas de um lote de 10 000.",
+      "Censo Demográfico do IBGE, que visita todos os domicílios do país.",
+      "Enquete em um programa de TV."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O Censo Demográfico do IBGE busca recensear todos os habitantes e domicílios do Brasil.",
+    "explicacao_erro": "A resposta certa é: Censo Demográfico do IBGE, que visita todos os domicílios do país.",
+    "explicacao_alternativas": {
+      "A": "2 500 eleitores é uma amostra.",
+      "B": "20 garrafas de 10 000 é uma amostra.",
+      "D": "Enquete de TV alcança apenas uma parcela voluntária do público."
+    }
+  },
+  {
+    "id": "9E1.3_q005",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma prefeitura quer saber quais linhas de ônibus precisam de mais veículos no horário de pico. Qual é o público-alvo mais adequado para essa pesquisa?",
+    "alternativas": [
+      "Apenas motoristas de carros particulares",
+      "Apenas turistas que visitam a cidade no fim de semana",
+      "Passageiros que utilizam o transporte coletivo nos horários de pico",
+      "Apenas estudantes que moram em frente à escola"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Para melhorar as linhas no horário de pico, é preciso ouvir quem realmente usa os ônibus nesse período.",
+    "explicacao_erro": "A resposta certa é: Passageiros que utilizam o transporte coletivo nos horários de pico.",
+    "explicacao_alternativas": {
+      "A": "Quem não usa ônibus não conhece a lotação das linhas.",
+      "B": "Turistas de fim de semana não refletem a demanda diária de pico.",
+      "D": "Quem vai a pé não utiliza a linha de ônibus."
+    }
+  },
+  {
+    "id": "9E1.3_q006",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um supermercado analisa os dados dos cupons fiscais de todas as compras do mês para descobrir quais produtos são comprados juntos com mais frequência. Qual é a finalidade principal dessa análise?",
+    "alternativas": [
+      "Aumentar o imposto sobre os alimentos.",
+      "Reduzir o número de caixas funcionando.",
+      "Descobrir o endereço residencial de cada cliente.",
+      "Organizar promoções e a disposição dos produtos nas prateleiras para vender melhor."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Análise de cesta de compras serve para planejar estoque, promoções combinadas e layout da loja.",
+    "explicacao_erro": "A resposta certa é: Organizar promoções e a disposição dos produtos nas prateleiras para vender melhor.",
+    "explicacao_alternativas": {
+      "A": "Supermercados não definem impostos.",
+      "B": "O objetivo não é piorar o atendimento nos caixas.",
+      "C": "Cupons de produtos não servem para mapear endereços pessoais."
+    }
+  },
+  {
+    "id": "9E1.3_q007",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é uma vantagem clara da <strong>pesquisa amostral</strong> bem planejada em comparação ao censo, quando a população tem milhões de pessoas?",
+    "alternativas": [
+      "Dispensa qualquer planejamento da coleta.",
+      "Eliminação total de qualquer margem de erro.",
+      "Custo muito menor e rapidez na obtenção dos resultados.",
+      "Garantia de que 100% da população foi ouvida."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A amostragem é mais rápida e barata, mantendo precisão controlada quando a amostra é bem escolhida.",
+    "explicacao_erro": "A resposta certa é: Custo muito menor e rapidez na obtenção dos resultados.",
+    "explicacao_alternativas": {
+      "A": "Pesquisa amostral exige planejamento rigoroso para evitar viés.",
+      "B": "Toda pesquisa amostral possui uma margem de erro estatística.",
+      "D": "Ouvir 100% é a definição de censo, não de amostra."
+    }
+  },
+  {
+    "id": "9E1.3_q008",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma rede social lançou uma enquete aberta na internet: 'Você usa redes sociais todos os dias?'. 98% responderam 'Sim', e o autor concluiu que '98% da população mundial usa redes sociais diariamente'. Por que essa conclusão é falha?",
+    "alternativas": [
+      "Porque 98% é um número par.",
+      "Porque a enquete ouviu apenas quem já estava conectado na rede social (viés de seleção), não representando quem não tem acesso.",
+      "Porque perguntas de Sim/Não são proibidas em estatística.",
+      "Porque faltou usar gráfico de linhas."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Só respondeu à enquete quem já usava a rede social, gerando um viés óbvio que impede generalizar para toda a população.",
+    "explicacao_erro": "A resposta certa é: Porque a enquete ouviu apenas quem já estava conectado na rede social (viés de seleção).",
+    "explicacao_alternativas": {
+      "A": "Paridade não tem relação com validade estatística.",
+      "C": "Perguntas dicotômicas (Sim/Não) são perfeitamente válidas.",
+      "D": "O tipo de gráfico não corrige uma coleta enviesada."
+    }
+  },
+  {
+    "id": "9E1.3_q009",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um hospital registra diariamente os atendimentos de emergência por faixa etária e tipo de ocorrência. Qual finalidade justifica manter essa pesquisa contínua?",
+    "alternativas": [
+      "Substituir os exames laboratoriais por estatísticas.",
+      "Publicar os nomes dos pacientes na imprensa.",
+      "Impedir a entrada de novos pacientes.",
+      "Identificar picos sazonais de doenças e dimensionar equipes médicas e medicamentos."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Dados epidemiológicos e de demanda orientam a gestão de leitos, vacinas, insumos e plantões médicos.",
+    "explicacao_erro": "A resposta certa é: Identificar picos sazonais de doenças e dimensionar equipes médicas e medicamentos.",
+    "explicacao_alternativas": {
+      "A": "Estatística apoia a gestão, não substitui diagnóstico clínico.",
+      "B": "Dados pessoais de saúde são sigilosos.",
+      "C": "O objetivo é melhorar o atendimento, não barrá-lo."
+    }
+  },
+  {
+    "id": "9E1.3_q010",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em qual caso o <strong>censo</strong> é obrigatório ou indispensável em vez de uma amostra?",
+    "alternativas": [
+      "Na apuração oficial dos votos de uma eleição para prefeito.",
+      "Na pesquisa de intenção de voto um mês antes da eleição.",
+      "No controle de qualidade de pilhas alcalinas até descarregarem.",
+      "Na audiência de um canal de televisão."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Na eleição oficial, todo voto válido precisa ser contabilizado (100% da população votante), não bastando uma amostra.",
+    "explicacao_erro": "A resposta certa é: Na apuração oficial dos votos de uma eleição para prefeito.",
+    "explicacao_alternativas": {
+      "B": "Pesquisa prévia usa amostra.",
+      "C": "Descarregar todas as pilhas inutilizaria o estoque.",
+      "D": "Audiência de TV é medida por amostra de domicílios."
+    }
+  },
+  {
+    "id": "9E1.3_q011",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pesquisa eleitoral divulgou: 'Candidato X tem 42% das intenções de voto, com margem de erro de 3 pontos percentuais para mais ou para menos'. Isso significa que, dentro da margem de erro, o percentual real estimado está no intervalo:",
+    "alternativas": [
+      "de 41% a 43%.",
+      "de 39% a 45%.",
+      "de 36% a 48%.",
+      "exatamente em 42%, sem variação."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 42% − 3% = 39% e 42% + 3% = 45%. O intervalo de confiança vai de 39% a 45%.",
+    "explicacao_erro": "A resposta certa é de 39% a 45% (42 ± 3).",
+    "explicacao_alternativas": {
+      "A": "Usa margem de 1 ponto em vez de 3.",
+      "C": "Usa margem de 6 pontos em vez de 3.",
+      "D": "Ignora a margem de erro informada."
+    }
+  },
+  {
+    "id": "9E1.3_q012",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois candidatos têm 44% (Candidato A) e 41% (Candidato B) em uma pesquisa com margem de erro de 3 pontos percentuais. Por que dizemos que eles estão em <strong>empate técnico</strong>?",
+    "alternativas": [
+      "Porque 44% + 41% não dá 100%.",
+      "Porque o intervalo de A (41% a 47%) se sobrepõe ao intervalo de B (38% a 44%).",
+      "Porque a pesquisa foi feita com menos de 10 pessoas.",
+      "Porque ambos têm exatamente o mesmo número de votos."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Como os intervalos [41%, 47%] e [38%, 44%] se cruzam, dentro da margem de erro estatística qualquer um dos dois pode estar na frente.",
+    "explicacao_erro": "A resposta certa é: Porque o intervalo de A (41% a 47%) se sobrepõe ao intervalo de B (38% a 44%).",
+    "explicacao_alternativas": {
+      "A": "Faltam votos brancos, nulos e indecisos para completar 100%.",
+      "C": "Margem de 3 pontos costuma usar mais de 1 000 entrevistas.",
+      "D": "Os percentuais pontuais são diferentes (44% e 41%), o empate é apenas na faixa de erro."
+    }
+  },
+  {
+    "id": "9E1.3_q013",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma empresa de streaming coleta dados de quantos minutos os usuários assistem antes de abandonar uma série. Qual decisão de negócio essa pesquisa permite tomar diretamente?",
+    "alternativas": [
+      "Identificar em qual episódio o público perde o interesse para melhorar o ritmo do roteiro.",
+      "Calcular o preço da energia elétrica do usuário.",
+      "Descobrir a cor da parede da sala do assinante.",
+      "Aumentar o tamanho da tela da TV do cliente."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Medir a retenção por minuto/episódio mostra onde ocorre abandono e orienta melhorias no conteúdo ou na recomendação.",
+    "explicacao_erro": "A resposta certa é: Identificar em qual episódio o público perde o interesse para melhorar o ritmo do roteiro.",
+    "explicacao_alternativas": {
+      "B": "Não há relação com a conta de luz.",
+      "C": "Os dados de reprodução não medem características físicas da casa.",
+      "D": "A plataforma não altera hardware do cliente."
+    }
+  },
+  {
+    "id": "9E1.3_q014",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a diferença entre uma <strong>pesquisa exploratória/descritiva</strong> e um <strong>experimento controlado</strong> (como testar um novo remédio)?",
+    "alternativas": [
+      "Na pesquisa descritiva apenas observamos e registramos dados sem intervir; no experimento aplicamos um tratamento a um grupo e comparamos com um grupo de controle.",
+      "Na pesquisa descritiva não se usam números.",
+      "No experimento controlado é proibido formar grupos.",
+      "Não existe diferença; ambos são sinônimos de censo."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Estudos observacionais descrevem a realidade sem interferir, enquanto experimentos testam causa e efeito comparando grupo de tratamento e grupo de controle.",
+    "explicacao_erro": "A resposta certa é: Na pesquisa descritiva apenas observamos e registramos dados sem intervir; no experimento aplicamos um tratamento a um grupo e comparamos com um grupo de controle.",
+    "explicacao_alternativas": {
+      "B": "Pesquisas descritivas usam muitos dados numéricos.",
+      "C": "Experimentos dependem justamente da comparação entre grupos.",
+      "D": "São metodologias distintas."
+    }
+  },
+  {
+    "id": "9E1.3_q015",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma escola de 500 alunos, sorteou-se uma amostra de 100 alunos e verificou-se que 35 deles usam óculos. Com base nessa amostra, qual é a <strong>estimativa</strong> do total de alunos que usam óculos na escola inteira?",
+    "alternativas": [
+      "35 alunos",
+      "140 alunos",
+      "175 alunos",
+      "210 alunos"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Na amostra, 35 / 100 = 35% usam óculos. Aplicando a mesma proporção aos 500 alunos: 0,35 × 500 = 175 alunos.",
+    "explicacao_erro": "A resposta certa é 175 alunos (35% de 500 = 175).",
+    "explicacao_alternativas": {
+      "A": "35 é apenas a quantidade observada na amostra de 100, não na escola de 500.",
+      "B": "140 corresponde a 28% de 500.",
+      "D": "210 corresponde a 42% de 500."
+    }
+  }
+]

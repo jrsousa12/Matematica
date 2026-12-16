@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9N2.2_q001",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma sorveteria há <strong>5 sabores</strong> de sorvete e <strong>3 tipos</strong> de cobertura. De quantas maneiras diferentes é possível escolher 1 sabor e 1 cobertura?",
+    "alternativas": [
+      "25",
+      "8",
+      "15",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Pelo princípio multiplicativo: 5 × 3 = 15 maneiras.",
+    "explicacao_erro": "A resposta certa é 15, pois 5 × 3 = 15.",
+    "explicacao_alternativas": {
+      "A": "5 × 3 = 15, não 25.",
+      "B": "8 é a soma (5 + 3); devemos multiplicar as opções.",
+      "D": "5 × 3 = 15, não 12."
+    }
+  },
+  {
+    "id": "9N2.2_q002",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para ir da cidade A até a cidade B existem <strong>3 rodovias</strong>, e da cidade B até a cidade C existem <strong>4 rodovias</strong>. De quantas formas diferentes é possível viajar de A até C passando por B?",
+    "alternativas": [
+      "7",
+      "9",
+      "16",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3 × 4 = 12 caminhos diferentes.",
+    "explicacao_erro": "A resposta certa é 12 (3 × 4 = 12).",
+    "explicacao_alternativas": {
+      "A": "Não somamos (3 + 4); multiplicamos as escolhas das duas etapas.",
+      "B": "3 × 3 = 9, mas de B até C são 4 rodovias.",
+      "C": "4 × 4 = 16, mas de A até B são apenas 3 rodovias."
+    }
+  },
+  {
+    "id": "9N2.2_q003",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma moeda é lançada <strong>3 vezes seguidas</strong>, anotando-se cara (C) ou coroa (K) em cada lançamento. Quantas sequências diferentes podem ser obtidas?",
+    "alternativas": [
+      "6",
+      "3",
+      "8",
+      "9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Cada lançamento tem 2 opções: 2 × 2 × 2 = 8 sequências.",
+    "explicacao_erro": "A resposta certa é 8 (2 × 2 × 2 = 8).",
+    "explicacao_alternativas": {
+      "A": "Não é 2 × 3 = 6, e sim 2 × 2 × 2 = 8.",
+      "B": "3 é apenas a quantidade de lançamentos.",
+      "D": "Cada lançamento tem 2 resultados possíveis, não 3."
+    }
+  },
+  {
+    "id": "9N2.2_q004",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos números de <strong>2 algarismos distintos</strong> podemos formar usando apenas os dígitos <strong>1, 3, 5, 7 e 9</strong>?",
+    "alternativas": [
+      "25",
+      "10",
+      "15",
+      "20"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 5 opções para a dezena e, como não pode repetir, 4 opções para a unidade: 5 × 4 = 20 números.",
+    "explicacao_erro": "A resposta certa é 20 (5 × 4 = 20).",
+    "explicacao_alternativas": {
+      "A": "25 permitiria algarismos repetidos (5 × 5).",
+      "B": "10 seria 5 + 5 ou combinação sem ordem, mas 13 e 31 são números diferentes.",
+      "C": "5 × 4 = 20, não 15."
+    }
+  },
+  {
+    "id": "9N2.2_q005",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um cadeado possui <strong>4 discos giratórios</strong>, cada um com os algarismos de <strong>0 a 9</strong>. Quantas senhas diferentes podem ser configuradas nesse cadeado?",
+    "alternativas": [
+      "10.000",
+      "40",
+      "5.040",
+      "1.000"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Cada disco tem 10 algarismos (0 a 9): 10 × 10 × 10 × 10 = 10.000 senhas.",
+    "explicacao_erro": "A resposta certa é 10.000 (10⁴ = 10.000).",
+    "explicacao_alternativas": {
+      "B": "40 seria 10 × 4, mas pelo princípio multiplicativo é 10 × 10 × 10 × 10.",
+      "C": "5.040 (10×9×8×7) seria sem repetição, mas um cadeado permite repetir dígitos.",
+      "D": "1.000 seria para apenas 3 discos."
+    }
+  },
+  {
+    "id": "9N2.2_q006",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um restaurante oferece no almoço executivo <strong>2 tipos de entrada</strong>, <strong>4 pratos principais</strong> e <strong>3 sobremesas</strong>. Quantos cardápios completos distintos (1 entrada, 1 prato principal e 1 sobremesa) o cliente pode montar?",
+    "alternativas": [
+      "9",
+      "24",
+      "18",
+      "12"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 2 × 4 × 3 = 24 cardápios distintos.",
+    "explicacao_erro": "A resposta certa é 24 (2 × 4 × 3 = 24).",
+    "explicacao_alternativas": {
+      "A": "9 é a soma (2 + 4 + 3).",
+      "C": "2 × 4 × 3 = 24, não 18.",
+      "D": "12 não inclui as 2 opções de entrada (ou as 3 de sobremesa)."
+    }
+  },
+  {
+    "id": "9N2.2_q007",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma prova de múltipla escolha tem <strong>5 questões</strong>, e cada questão apresenta <strong>4 alternativas</strong> (A, B, C ou D). De quantas maneiras um aluno pode preencher o gabarito respondendo todas as questões?",
+    "alternativas": [
+      "20",
+      "625",
+      "1.024",
+      "256"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Cada uma das 5 questões tem 4 opções: 4 × 4 × 4 × 4 × 4 = 4⁵ = 1.024 gabaritos.",
+    "explicacao_erro": "A resposta certa é 1.024 (4⁵ = 1.024).",
+    "explicacao_alternativas": {
+      "A": "20 é 5 × 4, mas multiplicamos 4 por si mesmo 5 vezes.",
+      "B": "625 é 5⁴ (inverteu base e expoente).",
+      "D": "256 é 4⁴ (seriam apenas 4 questões)."
+    }
+  },
+  {
+    "id": "9N2.2_q008",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos números <strong>pares</strong> de <strong>3 algarismos distintos</strong> podemos formar com os dígitos <strong>1, 2, 3, 4 e 5</strong>?",
+    "alternativas": [
+      "24",
+      "60",
+      "12",
+      "36"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Para ser par, o último algarismo deve ser 2 ou 4 (2 opções). Restam 4 dígitos para a centena e 3 para a dezena: 4 × 3 × 2 = 24.",
+    "explicacao_erro": "A resposta certa é 24: começando pela unidade (2 opções: 2 ou 4), sobram 4 × 3 opções para as outras casas → 4 × 3 × 2 = 24.",
+    "explicacao_alternativas": {
+      "B": "60 é o total de números (pares e ímpares) sem restrição.",
+      "C": "12 considerou apenas um algarismo par na unidade.",
+      "D": "36 seriam os números ímpares (3 opções para a unidade: 1, 3 ou 5)."
+    }
+  },
+  {
+    "id": "9N2.2_q009",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quatro amigos (Ana, Beto, Caio e Dani) vão tirar uma foto lado a lado em um banco, mas <strong>Ana quer ficar obrigatoriamente em uma das pontas</strong>. De quantas maneiras eles podem se sentar?",
+    "alternativas": [
+      "24",
+      "6",
+      "16",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Ana tem 2 opções de ponta (esquerda ou direita). Os outros 3 amigos ocupam os 3 lugares restantes de 3 × 2 × 1 = 6 maneiras. Total: 2 × 6 = 12.",
+    "explicacao_erro": "A resposta certa é 12 (2 escolhas de ponta para Ana × 6 permutações dos outros 3 amigos).",
+    "explicacao_alternativas": {
+      "A": "24 (4×3×2×1) seria sem nenhuma restrição de lugar para Ana.",
+      "B": "6 seria se Ana ficasse fixa em apenas uma ponta específica.",
+      "C": "2 × 3 × 2 × 1 = 12, não 16."
+    }
+  },
+  {
+    "id": "9N2.2_q010",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um código de identificação é formado por <strong>1 vogal</strong> (A, E, I, O, U) seguida de <strong>2 algarismos distintos</strong> escolhidos entre <strong>1, 2, 3 e 4</strong>. Quantos códigos diferentes existem?",
+    "alternativas": [
+      "80",
+      "60",
+      "120",
+      "45"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 5 opções para a vogal × 4 opções para o 1º dígito × 3 opções para o 2º dígito = 5 × 4 × 3 = 60 códigos.",
+    "explicacao_erro": "A resposta certa é 60 (5 × 4 × 3 = 60).",
+    "explicacao_alternativas": {
+      "A": "80 (5 × 4 × 4) permitiria repetir os algarismos, mas o enunciado exige distintos.",
+      "C": "5 × 4 × 3 = 60, não 120.",
+      "D": "São 5 vogais, não 3 ou 4."
+    }
+  },
+  {
+    "id": "9N2.2_q011",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Lucas tem <strong>6 camisas</strong> e <strong>3 bermudas</strong>. De quantas maneiras diferentes ele pode se vestir usando 1 camisa e 1 bermuda?",
+    "resposta": "18",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Não somamos 6 + 3; pelo princípio multiplicativo, fazemos 6 × 3 = 18."
+      },
+      {
+        "resposta": "12",
+        "motivo": "6 × 3 = 18, não 12."
+      }
+    ],
+    "explicacao_acerto": "Correto! 6 × 3 = 18 combinações diferentes.",
+    "explicacao_erro": "Multiplicando as opções: 6 × 3 = 18."
+  },
+  {
+    "id": "9N2.2_q012",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos anagramas (permutações das letras) possui a palavra <strong>GATO</strong>, que tem <strong>4 letras distintas</strong>?",
+    "resposta": "24",
+    "erros_previstos": [
+      {
+        "resposta": "16",
+        "motivo": "Como não repetimos letras na palavra GATO, as opções diminuem: 4 × 3 × 2 × 1 = 24."
+      },
+      {
+        "resposta": "12",
+        "motivo": "4 × 3 × 2 × 1 = 24."
+      }
+    ],
+    "explicacao_acerto": "Correto! Para a 1ª letra há 4 opções, para a 2ª há 3, para a 3ª há 2 e para a 4ª há 1: 4 × 3 × 2 × 1 = 24.",
+    "explicacao_erro": "4 × 3 × 2 × 1 = 24 anagramas."
+  },
+  {
+    "id": "9N2.2_q013",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos números de <strong>3 algarismos</strong> (podendo repetir) podemos formar usando os dígitos <strong>0, 1, 2, 3 e 4</strong>? (Lembre que um número de 3 algarismos não pode começar por 0.)",
+    "resposta": "100",
+    "erros_previstos": [
+      {
+        "resposta": "125",
+        "motivo": "125 (5×5×5) inclui números começados por 0 (como 023). A primeira casa só tem 4 opções (1, 2, 3 ou 4)."
+      },
+      {
+        "resposta": "48",
+        "motivo": "O enunciado permite repetir algarismos: 4 × 5 × 5 = 100."
+      }
+    ],
+    "explicacao_acerto": "Correto! A centena não pode ser 0 (4 opções: 1, 2, 3 ou 4), e dezena e unidade têm 5 opções cada: 4 × 5 × 5 = 100 números.",
+    "explicacao_erro": "4 opções para a 1ª casa × 5 para a 2ª × 5 para a 3ª = 100 números."
+  },
+  {
+    "id": "9N2.2_q014",
+    "habilidade": "9N2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Ao lançar dois dados comuns de 6 faces cada, existem 36 resultados possíveis (pares ordenados).\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! 6 opções para o primeiro dado × 6 opções para o segundo = 36 resultados.",
+    "explicacao_erro": "A afirmação é verdadeira: 6 × 6 = 36."
+  },
+  {
+    "id": "9N2.2_q015",
+    "habilidade": "9N2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Com 3 camisetas e 4 calças, existem apenas 7 combinações diferentes de roupa.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: pelo princípio multiplicativo, são 3 × 4 = 12 combinações.",
+    "explicacao_erro": "A afirmação é falsa: devemos multiplicar 3 × 4 = 12 combinações."
+  }
+]

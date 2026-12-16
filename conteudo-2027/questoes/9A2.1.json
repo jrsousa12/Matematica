@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9A2.1_q001",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma máquina produz <strong>150 peças em 3 horas</strong>. Mantendo o mesmo ritmo, quantas peças ela produzirá em <strong>5 horas</strong>?",
+    "alternativas": [
+      "200 peças",
+      "90 peças",
+      "250 peças",
+      "300 peças"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! São grandezas diretamente proporcionais: 150 ÷ 3 = 50 peças por hora; em 5 horas: 5 × 50 = 250 peças.",
+    "explicacao_erro": "A resposta certa é 250 peças (50 peças/h × 5 h).",
+    "explicacao_alternativas": {
+      "A": "5 × 50 = 250, não 200.",
+      "B": "Tempo e produção são diretamente proporcionais; mais horas produzem mais peças.",
+      "D": "300 peças seriam produzidas em 6 horas."
+    }
+  },
+  {
+    "id": "9A2.1_q002",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para encher um tanque, <strong>2 torneiras</strong> iguais levam <strong>6 horas</strong>. Se forem abertas <strong>4 torneiras</strong> iguais às primeiras, em quanto tempo o tanque ficará cheio?",
+    "alternativas": [
+      "12 horas",
+      "2 horas",
+      "4 horas",
+      "3 horas"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Dobrando o número de torneiras, o tempo cai pela metade: 6 ÷ 2 = 3 horas (inversamente proporcionais).",
+    "explicacao_erro": "A resposta certa é 3 horas: 2 × 6 = 4 × t → t = 12 ÷ 4 = 3 h.",
+    "explicacao_alternativas": {
+      "A": "12 horas ocorreria se fossem grandezas diretas, mas mais torneiras enchem em menos tempo.",
+      "B": "2 horas exigiriam 6 torneiras.",
+      "C": "2 × 6 ÷ 4 = 3, não 4."
+    }
+  },
+  {
+    "id": "9A2.1_q003",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma planta baixa de escala <strong>1 : 100</strong>, uma sala retangular tem <strong>5 cm</strong> de comprimento. Qual é o comprimento real dessa sala, em metros?",
+    "alternativas": [
+      "50 m",
+      "0,5 m",
+      "5 m",
+      "500 m"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 5 × 100 = 500 cm, e 500 cm = 5 metros.",
+    "explicacao_erro": "A resposta certa é 5 m (5 cm × 100 = 500 cm = 5 m).",
+    "explicacao_alternativas": {
+      "A": "500 cm equivalem a 5 m, não 50 m.",
+      "B": "0,5 m equivalem a 50 cm.",
+      "D": "500 é a medida em centímetros, não em metros."
+    }
+  },
+  {
+    "id": "9A2.1_q004",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um carro percorre <strong>240 km</strong> consumindo <strong>20 litros</strong> de combustível. Quantos litros consumirá para percorrer <strong>420 km</strong> nas mesmas condições?",
+    "alternativas": [
+      "30 litros",
+      "32 litros",
+      "40 litros",
+      "35 litros"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O consumo é 240 ÷ 20 = 12 km/L. Para 420 km: 420 ÷ 12 = 35 litros.",
+    "explicacao_erro": "A resposta certa é 35 litros: 240/20 = 420/x → 240x = 8.400 → x = 35 L.",
+    "explicacao_alternativas": {
+      "A": "30 litros permitem rodar 30 × 12 = 360 km.",
+      "B": "32 litros permitem rodar 384 km.",
+      "C": "40 litros permitem rodar 480 km."
+    }
+  },
+  {
+    "id": "9A2.1_q005",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma equipe de <strong>6 pedreiros</strong> constrói um muro em <strong>10 dias</strong>. Para construir o mesmo muro em apenas <strong>4 dias</strong>, quantos pedreiros com o mesmo rendimento serão necessários?",
+    "alternativas": [
+      "15 pedreiros",
+      "12 pedreiros",
+      "24 pedreiros",
+      "10 pedreiros"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Grandezas inversamente proporcionais: 6 × 10 = n × 4 → 60 = 4n → n = 15 pedreiros.",
+    "explicacao_erro": "A resposta certa é 15 pedreiros (6 × 10 ÷ 4 = 15).",
+    "explicacao_alternativas": {
+      "B": "12 pedreiros levariam 60 ÷ 12 = 5 dias.",
+      "C": "24 pedreiros levariam 2,5 dias.",
+      "D": "10 pedreiros levariam 6 dias."
+    }
+  },
+  {
+    "id": "9A2.1_q006",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A distância real entre duas cidades é de <strong>120 km</strong>. Em um mapa de escala <strong>1 : 2.000.000</strong>, qual é a distância entre essas cidades no mapa?",
+    "alternativas": [
+      "60 cm",
+      "6 cm",
+      "12 cm",
+      "0,6 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 120 km = 12.000.000 cm. Dividindo por 2.000.000: 12.000.000 ÷ 2.000.000 = 6 cm.",
+    "explicacao_erro": "A resposta certa é 6 cm, pois 120 km = 12.000.000 cm e 12.000.000 ÷ 2.000.000 = 6 cm.",
+    "explicacao_alternativas": {
+      "A": "1 km tem 100.000 cm (5 zeros), não 1.000.000 cm.",
+      "C": "12 cm equivaleriam a 240 km nessa escala.",
+      "D": "0,6 cm equivaleria a 12 km."
+    }
+  },
+  {
+    "id": "9A2.1_q007",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As grandezas <em>x</em> e <em>y</em> são <strong>inversamente proporcionais</strong>. Quando x = 6, tem-se y = 12. Qual é o valor de <em>y</em> quando x = 9?",
+    "alternativas": [
+      "18",
+      "6",
+      "8",
+      "15"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O produto x·y é constante: 6 × 12 = 72. Logo, 9 × y = 72 → y = 8.",
+    "explicacao_erro": "A resposta certa é 8, pois 6·12 = 9·y → y = 72/9 = 8.",
+    "explicacao_alternativas": {
+      "A": "18 seria se fossem diretamente proporcionais.",
+      "B": "9 × 6 = 54 ≠ 72.",
+      "D": "Não somamos 3 a y."
+    }
+  },
+  {
+    "id": "9A2.1_q008",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um fazendeiro tem ração suficiente para alimentar <strong>30 bois durante 24 dias</strong>. Se ele vender <strong>6 bois</strong>, a mesma quantidade de ração dará para quantos dias?",
+    "alternativas": [
+      "30 dias",
+      "19,2 dias",
+      "28 dias",
+      "36 dias"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Restam 30 − 6 = 24 bois. Como bois e dias são inversamente proporcionais: 30 × 24 = 24 × d → d = 30 dias.",
+    "explicacao_erro": "A resposta certa é 30 dias: restam 24 bois, e 30 × 24 ÷ 24 = 30 dias.",
+    "explicacao_alternativas": {
+      "B": "Com menos bois, a ração dura mais dias, não menos.",
+      "C": "30 × 24 ÷ 24 = 30, não 28.",
+      "D": "36 dias seria para 20 bois."
+    }
+  },
+  {
+    "id": "9A2.1_q009",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma maquete de um prédio foi feita na escala <strong>1 : 50</strong>. Se a piscina da maquete tem área de <strong>12 cm²</strong>, qual é a área real da piscina em <strong>m²</strong>?",
+    "alternativas": [
+      "6 m²",
+      "60 m²",
+      "30 m²",
+      "3 m²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como a área multiplica duas dimensões, o fator é 50² = 2.500: 12 × 2.500 = 30.000 cm² = 3 m².",
+    "explicacao_erro": "A resposta certa é 3 m²: 12 cm² × 50² = 12 × 2.500 = 30.000 cm² = 3 m².",
+    "explicacao_alternativas": {
+      "A": "Faltou elevar o fator da escala ao quadrado para área.",
+      "B": "30.000 cm² ÷ 10.000 = 3 m², não 60 m².",
+      "C": "30.000 cm² equivalem a 3 m² (1 m² = 10.000 cm²)."
+    }
+  },
+  {
+    "id": "9A2.1_q010",
+    "habilidade": "9A2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois sócios investiram juntos em uma loja: Ana investiu <strong>R$ 20.000,00</strong> e Bruno investiu <strong>R$ 30.000,00</strong>. O lucro de <strong>R$ 15.000,00</strong> foi dividido em partes diretamente proporcionais ao investimento. Quanto Bruno recebeu?",
+    "alternativas": [
+      "R$ 6.000,00",
+      "R$ 9.000,00",
+      "R$ 7.500,00",
+      "R$ 10.000,00"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! O total investido é R$ 50.000,00; Bruno entrou com 30/50 = 3/5 do capital. Logo, 3/5 de 15.000 = R$ 9.000,00.",
+    "explicacao_erro": "A resposta certa é R$ 9.000,00 (3/5 do lucro de R$ 15.000,00).",
+    "explicacao_alternativas": {
+      "A": "R$ 6.000,00 é a parte de Ana (2/5 do lucro).",
+      "C": "R$ 7.500,00 seria divisão igualitária, sem considerar os investimentos diferentes.",
+      "D": "Bruno investiu 60% do total (e 60% de 15.000 = 9.000)."
+    }
+  },
+  {
+    "id": "9A2.1_q011",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>4 cadernos</strong> custam <strong>R$ 48,00</strong>, quanto custarão <strong>7 cadernos</strong> iguais a esses (em reais)?",
+    "resposta": "84",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "12 reais é o preço de 1 caderno; multiplique por 7."
+      },
+      {
+        "resposta": "72",
+        "motivo": "Cada caderno custa 48 ÷ 4 = 12 reais; 7 × 12 = 84."
+      }
+    ],
+    "explicacao_acerto": "Correto! Cada caderno custa 48 ÷ 4 = R$ 12,00, logo 7 × 12 = R$ 84,00.",
+    "explicacao_erro": "7 × (48 ÷ 4) = 7 × 12 = 84."
+  },
+  {
+    "id": "9A2.1_q012",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um trem viajando a <strong>90 km/h</strong> percorre um trajeto em <strong>4 horas</strong>. Qual deve ser sua velocidade média (em km/h) para percorrer o mesmo trajeto em <strong>3 horas</strong>?",
+    "resposta": "120",
+    "erros_previstos": [
+      {
+        "resposta": "67,5",
+        "motivo": "Para chegar em menos tempo, a velocidade precisa aumentar (grandezas inversas): 90 × 4 ÷ 3 = 120."
+      },
+      {
+        "resposta": "360",
+        "motivo": "360 km é a distância total; divida por 3 horas para obter a velocidade."
+      }
+    ],
+    "explicacao_acerto": "Correto! Distância = 90 × 4 = 360 km. Para fazer em 3 h: 360 ÷ 3 = 120 km/h.",
+    "explicacao_erro": "90 × 4 = 3 · v → v = 360 ÷ 3 = 120 km/h."
+  },
+  {
+    "id": "9A2.1_q013",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um mapa, uma avenida de <strong>3 km</strong> de extensão aparece representada por um segmento de <strong>6 cm</strong>. A escala desse mapa é <strong>1 : N</strong>. Qual é o valor de <strong>N</strong>?",
+    "resposta": "50000",
+    "erros_previstos": [
+      {
+        "resposta": "500",
+        "motivo": "Você converteu km para m em vez de cm: 3 km = 300.000 cm, e 300.000 ÷ 6 = 50.000."
+      },
+      {
+        "resposta": "5000",
+        "motivo": "3 km = 3.000 m = 300.000 cm; dividindo por 6 cm obtemos 50.000."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 km = 300.000 cm. Escala = 6 / 300.000 = 1 / 50.000, logo N = 50.000.",
+    "explicacao_erro": "Convertendo 3 km em 300.000 cm, temos 300.000 ÷ 6 = 50.000."
+  },
+  {
+    "id": "9A2.1_q014",
+    "habilidade": "9A2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A velocidade de um automóvel e o tempo gasto para percorrer uma mesma distância são grandezas inversamente proporcionais.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Quanto maior a velocidade, menor o tempo necessário para percorrer a mesma distância.",
+    "explicacao_erro": "A afirmação é verdadeira: dobrando a velocidade, o tempo cai pela metade."
+  },
+  {
+    "id": "9A2.1_q015",
+    "habilidade": "9A2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Se a idade de uma pessoa dobra, sua altura também dobra, pois idade e altura são grandezas diretamente proporcionais.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: o crescimento humano não é proporcional à idade (ninguém dobra de altura dos 20 aos 40 anos).",
+    "explicacao_erro": "A afirmação é falsa: idade e altura não mantêm razão constante ao longo da vida."
+  }
+]

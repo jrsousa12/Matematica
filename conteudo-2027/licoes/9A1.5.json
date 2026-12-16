@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9A1.5_l01",
+    "habilidade": "9A1.5",
+    "titulo": "Equação com duas variáveis e reta",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Uma equação do 1º grau com duas variáveis (ax + by = c) tem infinitas soluções na forma de pares ordenados (x, y). No plano cartesiano, todos esses pares formam uma linha reta."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Testando se um par ordenado é solução",
+        "enunciado": "O par ordenado (3, 2) é solução da equação 2x + y = 8?",
+        "passos": [
+          "Substituímos x = [[3]] e y = [[2]] no primeiro membro da equação.",
+          "Calculamos: 2·(3) + 2 = 6 + 2 = [[8]].",
+          "Como 8 = 8 (igualdade verdadeira), o par (3, 2) pertence à reta.",
+          "Resposta: Sim, o par (3, 2) é solução da equação."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Encontrando onde a reta corta os eixos",
+        "enunciado": "Em quais pontos a reta da equação x + 2y = 6 corta o eixo x e o eixo y?",
+        "passos": [
+          "Para cortar o eixo x, fazemos y = 0: x + 2(0) = 6 => x = [[6]]. Ponto (6, 0).",
+          "Para cortar o eixo y, fazemos x = 0: 0 + 2y = 6 => y = [[3]]. Ponto (0, 3).",
+          "Resposta: Corta o eixo x em (6, 0) e o eixo y em (0, 3)."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Trocar a ordem de x e y ao testar um par ordenado (a, b), colocando o primeiro número em y.",
+        "certo": "No par ordenado (x, y), o primeiro número é SEMPRE x (abscissa) e o segundo é SEMPRE y (ordenada)."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Se o par ordenado <strong>(k, 4)</strong> é solução da equação <strong>3x − y = 11</strong>, qual é o valor de k?",
+          "alternativas": [
+            "3",
+            "5",
+            "7",
+            "15"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! Substituindo x = k e y = 4: 3k − 4 = 11 => 3k = 15 => k = 5.",
+          "explicacao_erro": "A resposta certa é 5 (3k − 4 = 11 => 3k = 15 => k = 5).",
+          "explicacao_alternativas": {
+            "A": "3 daria 3(3) − 4 = 5 ≠ 11.",
+            "C": "7 daria 3(7) − 4 = 17 ≠ 11.",
+            "D": "15 é o valor de 3k, antes de dividir por 3."
+          }
+        },
+        "dica": "Substitua x por k e y por 4 na equação 3x − y = 11."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Equação linear com duas variáveis: ax + by = c representa uma reta.",
+        "Para achar soluções: escolha um valor para x (ou y) e calcule a outra variável.",
+        "Interseção com eixo x: faça y = 0. Interseção com eixo y: faça x = 0.",
+        "Para traçar a reta no plano cartesiano, basta encontrar 2 pontos distintos."
+      ],
+      "exemplo": {
+        "enunciado": "Encontre duas soluções inteiras para x + y = 5.",
+        "resposta": "Por exemplo, (1, 4) e (2, 3), pois 1 + 4 = 5 e 2 + 3 = 5."
+      },
+      "cuidado": "Uma equação do 1º grau com duas variáveis sozinha tem infinitas soluções; só passa a ter solução única quando forma um sistema com outra equação."
+    },
+    "leia_mais": [
+      "René Descartes uniu a álgebra e a geometria ao mostrar que toda equação do 1º grau em x e y pode ser desenhada como uma reta no plano cartesiano.",
+      "Na economia e no cotidiano, equações como 5x + 10y = 100 modelam combinações possíveis, como quantas notas de R$ 5 e de R$ 10 somam R$ 100."
+    ]
+  }
+]

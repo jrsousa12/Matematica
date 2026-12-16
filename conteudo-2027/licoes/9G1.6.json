@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9G1.6_l01",
+    "habilidade": "9G1.6",
+    "titulo": "Classificar triângulos e quadriláteros",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Classificamos triângulos pelos lados (equilátero, isósceles, escaleno) ou pelos ângulos (acutângulo, retângulo, obtusângulo), e quadriláteros pelo paralelismo, lados e ângulos."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Triângulos por lados e ângulos",
+        "enunciado": "Um triângulo tem dois lados de 5 cm e seus ângulos são 45°, 45° e 90°. Como ele se classifica?",
+        "passos": [
+          "Quanto aos lados, tem dois lados iguais (5 cm e 5 cm): é [[isósceles]].",
+          "Quanto aos ângulos, possui um ângulo reto ([[90°]]): é [[retângulo]].",
+          "Resposta: É um triângulo isósceles e retângulo."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Diferenciando quadriláteros",
+        "enunciado": "Qual é a diferença entre losango, retângulo e quadrado?",
+        "passos": [
+          "O [[losango]] tem os 4 lados iguais (mas seus ângulos não precisam ser 90°).",
+          "O [[retângulo]] tem os 4 ângulos retos de 90° (mas seus lados vizinhos podem ser diferentes).",
+          "O [[quadrado]] reúne as duas coisas: 4 lados iguais E 4 ângulos de 90°.",
+          "Resposta: Todo quadrado é retângulo e losango ao mesmo tempo."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que quadrado e retângulo são coisas totalmente separadas, ou que trapézio tem dois pares de lados paralelos.",
+        "certo": "O trapézio tem APENAS UM par de lados paralelos (bases). Já o paralelogramo tem DOIS pares de lados paralelos (e inclui retângulo, losango e quadrado)."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Um triângulo tem ângulos internos medindo <strong>35°, 45° e 100°</strong> e todos os três lados com medidas diferentes. Como ele é classificado?",
+          "alternativas": [
+            "Equilátero e acutângulo",
+            "Isósceles e retângulo",
+            "Escaleno e obtusângulo",
+            "Escaleno e acutângulo"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! Três lados diferentes = escaleno; possui um ângulo maior que 90° (100°) = obtusângulo.",
+          "explicacao_erro": "A resposta certa é Escaleno e obtusângulo.",
+          "explicacao_alternativas": {
+            "A": "Equilátero tem 3 lados iguais (e 3 ângulos de 60°).",
+            "B": "Isósceles tem 2 lados iguais e retângulo tem ângulo de 90°.",
+            "D": "Acutângulo exige que TODOS os três ângulos sejam menores que 90°."
+          }
+        },
+        "dica": "Olhe para o maior ângulo (100° > 90°) e para o fato de os três lados serem diferentes."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Triângulos (lados): equilátero (3 iguais), isósceles (2 iguais), escaleno (3 diferentes).",
+        "Triângulos (ângulos): acutângulo (todos < 90°), retângulo (um = 90°), obtusângulo (um > 90°).",
+        "Paralelogramos (2 pares paralelos): paralelogramo, retângulo (4 de 90°), losango (4 lados iguais), quadrado (ambos).",
+        "Trapézio: exatamente 1 par de lados paralelos (pode ser retângulo, isósceles ou escaleno)."
+      ],
+      "exemplo": {
+        "enunciado": "Quanto mede cada ângulo de um triângulo equilátero?",
+        "resposta": "180° ÷ 3 = 60° cada."
+      },
+      "cuidado": "A soma dos ângulos internos de qualquer quadrilátero é sempre 360°."
+    },
+    "leia_mais": [
+      "Nos triângulos isósceles, os ângulos da base (opostos aos lados iguais) também têm a mesma medida. No triângulo equilátero, todos os 3 lados e todos os 3 ângulos (60°) são iguais.",
+      "As diagonais também ajudam a identificar quadriláteros: no retângulo as diagonais têm o mesmo comprimento; no losango elas são perpendiculares (formam 90°); no quadrado elas têm o mesmo comprimento E são perpendiculares."
+    ]
+  }
+]

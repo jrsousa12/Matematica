@@ -1,0 +1,77 @@
+[
+  {
+    "id": "9G2.3_l01",
+    "habilidade": "9G2.3",
+    "titulo": "Ângulos de polígonos e cevianas",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "A soma dos ângulos internos de um polígono de n lados é Sᵢ = (n − 2)·180°, e a dos externos é sempre 360°. Cevianas são segmentos especiais dentro do triângulo: altura, mediana e bissetriz."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Ângulo interno de polígono regular",
+        "enunciado": "Qual é a medida de cada ângulo interno de um pentágono regular (n = 5)?",
+        "passos": [
+          "Calculamos a soma dos ângulos internos: Sᵢ = (5 − 2) × 180° = 3 × 180° = [[540°]].",
+          "Como o pentágono é regular, os 5 ângulos são iguais: 540° ÷ 5 = [[108°]].",
+          "Resposta: Cada ângulo interno mede 108°."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Usando bissetriz e altura no triângulo",
+        "enunciado": "Em um triângulo ABC, o ângulo Â mede 70° e traçamos a bissetriz AD. Quanto mede cada metade do ângulo Â?",
+        "passos": [
+          "A [[bissetriz]] divide o ângulo do vértice exatamente ao meio.",
+          "Calculamos: 70° ÷ 2 = [[35°]].",
+          "Resposta: Cada metade mede 35°."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Confundir mediana (vai ao ponto médio do lado oposto), altura (forma 90° com o lado oposto) e bissetriz (divide o ângulo ao meio).",
+        "certo": "Mediana = meio do lado; Altura = ângulo de 90°; Bissetriz = divide o ângulo em duas partes iguais."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual é a soma dos ângulos internos de um <strong>hexágono</strong> (6 lados)?",
+          "alternativas": [
+            "360°",
+            "540°",
+            "720°",
+            "900°"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! Sᵢ = (6 − 2) × 180° = 4 × 180° = 720°.",
+          "explicacao_erro": "A resposta certa é 720°, obtida por (6 − 2) × 180°.",
+          "explicacao_alternativas": {
+            "A": "360° é a soma dos ângulos internos de um quadrilátero (n = 4) ou dos ângulos externos.",
+            "B": "540° é a soma dos ângulos internos de um pentágono (n = 5).",
+            "D": "900° é a soma dos ângulos internos de um heptágono (n = 7)."
+          }
+        },
+        "dica": "Aplique a fórmula Sᵢ = (n − 2) × 180° usando n = 6."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Soma dos ângulos internos: Sᵢ = (n − 2) · 180°; em polígono regular, aᵢ = Sᵢ ÷ n.",
+        "Soma dos ângulos externos de qualquer polígono convexo = 360° (aₑ = 360° ÷ n no regular).",
+        "Altura: segmento perpendicular (90°) do vértice ao lado oposto.",
+        "Mediana: liga o vértice ao ponto médio do lado oposto; Bissetriz: divide o ângulo ao meio."
+      ],
+      "exemplo": {
+        "enunciado": "Quanto mede cada ângulo externo de um octógono regular (n = 8)?",
+        "resposta": "360° ÷ 8 = 45° (e o interno vale 180° − 45° = 135°)."
+      },
+      "cuidado": "Ângulo interno + ângulo externo no mesmo vértice somam sempre 180°."
+    },
+    "leia_mais": [
+      "Uma maneira bem prática de descobrir o ângulo interno de um polígono regular com muitos lados é calcular primeiro o ângulo externo (aₑ = 360° ÷ n) e depois subtrair de 180°. Por exemplo, para n = 12, aₑ = 360° ÷ 12 = 30°, logo aᵢ = 180° − 30° = 150°.",
+      "Em um triângulo equilátero, a altura, a mediana e a bissetriz traçadas a partir de qualquer vértice coincidem no mesmo segmento!"
+    ]
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9G1.4_q001",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para que um polígono seja considerado <strong>regular</strong>, ele precisa ter:",
+    "alternativas": [
+      "todos os lados de mesma medida e todos os ângulos internos congruentes.",
+      "apenas todos os lados de mesma medida.",
+      "apenas todos os ângulos internos iguais a 90°.",
+      "pelo menos um par de lados paralelos."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Polígono regular é simultaneamente equilátero (lados iguais) e equiângulo (ângulos iguais).",
+    "explicacao_erro": "A resposta certa é: todos os lados de mesma medida e todos os ângulos internos congruentes.",
+    "explicacao_alternativas": {
+      "B": "Um losango tem todos os lados iguais, mas pode ter ângulos diferentes (não sendo regular).",
+      "C": "Um retângulo tem todos os ângulos iguais a 90°, mas pode ter lados diferentes; além disso, pentágonos e hexágonos regulares não têm ângulos de 90°.",
+      "D": "O trapézio tem um par de lados paralelos e não é regular."
+    }
+  },
+  {
+    "id": "9G1.4_q002",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o nome do polígono que possui exatamente <strong>8 lados</strong>?",
+    "alternativas": [
+      "Hexágono",
+      "Heptágono",
+      "Octógono",
+      "Eneágono"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Octógono significa polígono de 8 lados (e 8 ângulos).",
+    "explicacao_erro": "A resposta certa é Octógono.",
+    "explicacao_alternativas": {
+      "A": "Hexágono possui 6 lados.",
+      "B": "Heptágono possui 7 lados.",
+      "D": "Eneágono possui 9 lados."
+    }
+  },
+  {
+    "id": "9G1.4_q003",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma placa de trânsito de 'PARE' tem o formato de um <strong>octógono regular</strong> com lados medindo 30 cm cada. Qual é a soma das medidas dos seus lados (perímetro)?",
+    "alternativas": [
+      "180 cm",
+      "210 cm",
+      "240 cm",
+      "300 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O octógono regular tem 8 lados iguais: 8 × 30 = 240 cm.",
+    "explicacao_erro": "A resposta certa é 240 cm (8 × 30 cm = 240 cm).",
+    "explicacao_alternativas": {
+      "A": "180 cm seria um hexágono (6 × 30).",
+      "B": "210 cm seria um heptágono (7 × 30).",
+      "D": "300 cm seria um decágono (10 × 30)."
+    }
+  },
+  {
+    "id": "9G1.4_q004",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas <strong>diagonais</strong> possui um <strong>pentágono</strong> convexo (5 lados)?",
+    "alternativas": [
+      "2",
+      "3",
+      "10",
+      "5"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Pela fórmula d = n(n − 3) ÷ 2 = 5·(5 − 3) ÷ 2 = 10 ÷ 2 = 5 diagonais.",
+    "explicacao_erro": "A resposta certa é 5 diagonais (d = 5·2 ÷ 2 = 5).",
+    "explicacao_alternativas": {
+      "A": "2 diagonais tem o quadrilátero (n = 4).",
+      "B": "3 é a quantidade de lados que se ligam a cada vértice, não o total de diagonais.",
+      "C": "10 é n(n − 3); faltou dividir por 2 para não contar cada diagonal duas vezes."
+    }
+  },
+  {
+    "id": "9G1.4_q005",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um azulejo decorativo tem formato de <strong>hexágono regular</strong>. Sabendo que podemos dividi-lo a partir do centro em 6 triângulos congruentes, cada um desses triângulos é:",
+    "alternativas": [
+      "escaleno (três lados diferentes).",
+      "retângulo (um ângulo de 90°).",
+      "obtusângulo (um ângulo de 120°).",
+      "equilátero (ângulos de 60°)."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O ângulo central de cada fatia é 360° ÷ 6 = 60°, e como os dois raios são iguais, os outros dois ângulos também medem 60°: são 6 triângulos equiláteros.",
+    "explicacao_erro": "A resposta certa é equilátero (ângulos de 60°).",
+    "explicacao_alternativas": {
+      "A": "Os dois lados que partem do centro têm a mesma medida (raio).",
+      "B": "360° ÷ 6 = 60°, e não 90°.",
+      "C": "120° é o ângulo interno do hexágono, que fica dividido ao meio (60° + 60°) pelos raios."
+    }
+  },
+  {
+    "id": "9G1.4_q006",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual dos quadriláteros abaixo é um polígono <strong>não regular</strong> porque seus lados vizinhos podem ter medidas diferentes, embora todos os ângulos sejam iguais a 90°?",
+    "alternativas": [
+      "Quadrado",
+      "Retângulo de 5 cm × 8 cm",
+      "Hexágono regular",
+      "Triângulo equilátero"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! O retângulo 5 cm × 8 cm é equiângulo (4 de 90°), mas não é equilátero, logo é não regular.",
+    "explicacao_erro": "A resposta certa é Retângulo de 5 cm × 8 cm.",
+    "explicacao_alternativas": {
+      "A": "O quadrado é regular (4 lados iguais e 4 ângulos de 90°).",
+      "C": "O hexágono regular tem 6 lados e ângulos iguais a 120°.",
+      "D": "O triângulo equilátero é regular (3 lados e 3 ângulos de 60°)."
+    }
+  },
+  {
+    "id": "9G1.4_q007",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas <strong>diagonais</strong> partem de <strong>um único vértice</strong> de um decágono (10 lados)?",
+    "alternativas": [
+      "10",
+      "35",
+      "7",
+      "8"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! De um vértice partem (n − 3) diagonais (não ligamos ao próprio vértice nem aos 2 vizinhos): 10 − 3 = 7 diagonais.",
+    "explicacao_erro": "A resposta certa é 7 (n − 3 = 10 − 3 = 7).",
+    "explicacao_alternativas": {
+      "A": "10 é o número total de vértices.",
+      "B": "35 é o total de diagonais do polígono inteiro (10·7 ÷ 2).",
+      "D": "Descontamos o próprio vértice e os dois vizinhos (3 vértices), não 2."
+    }
+  },
+  {
+    "id": "9G1.4_q008",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um polígono convexo possui exatamente <strong>20 diagonais</strong>. Quantos lados tem esse polígono?",
+    "alternativas": [
+      "8 lados (octógono)",
+      "7 lados (heptágono)",
+      "9 lados (eneágono)",
+      "10 lados (decágono)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Testando n = 8 na fórmula d = n(n − 3)/2: 8·(8 − 3)/2 = 8·5/2 = 20 diagonais.",
+    "explicacao_erro": "A resposta certa é 8 lados (octógono): 8·5 ÷ 2 = 20.",
+    "explicacao_alternativas": {
+      "B": "Heptágono (n = 7) tem 7·4 ÷ 2 = 14 diagonais.",
+      "C": "Eneágono (n = 9) tem 9·6 ÷ 2 = 27 diagonais.",
+      "D": "Decágono (n = 10) tem 10·7 ÷ 2 = 35 diagonais."
+    }
+  },
+  {
+    "id": "9G1.4_q009",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um piso será revestido usando apenas ladrilhos de um único tipo de <strong>polígono regular</strong>, encaixados vértice com vértice sem deixar vãos nem sobreposições (360° ao redor de cada vértice). Qual dos polígonos abaixo <strong>NÃO</strong> consegue revestir o plano sozinho?",
+    "alternativas": [
+      "Triângulo equilátero (ângulo interno 60°)",
+      "Quadrado (ângulo interno 90°)",
+      "Hexágono regular (ângulo interno 120°)",
+      "Pentágono regular (ângulo interno 108°)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 360° não é múltiplo de 108° (3×108° = 324°, sobra um vão de 36°; 4×108° = 432°, passa de 360°).",
+    "explicacao_erro": "A resposta certa é Pentágono regular, pois 108° não divide 360° exatamente.",
+    "explicacao_alternativas": {
+      "A": "6 triângulos juntos dão 6 × 60° = 360°.",
+      "B": "4 quadrados juntos dão 4 × 90° = 360°.",
+      "C": "3 hexágonos juntos dão 3 × 120° = 360°."
+    }
+  },
+  {
+    "id": "9G1.4_q010",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual polígono convexo possui o número de <strong>diagonais igual ao dobro</strong> do número de lados?",
+    "alternativas": [
+      "Hexágono (6 lados)",
+      "Heptágono (7 lados)",
+      "Octógono (8 lados)",
+      "Pentágono (5 lados)"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Para n = 7, d = 7·(7 − 3) ÷ 2 = 7·4 ÷ 2 = 14, que é exatamente 2 × 7.",
+    "explicacao_erro": "A resposta certa é Heptágono (7 lados e 14 diagonais).",
+    "explicacao_alternativas": {
+      "A": "O hexágono tem 6 lados e 9 diagonais.",
+      "C": "O octógono tem 8 lados e 20 diagonais.",
+      "D": "O pentágono tem 5 lados e 5 diagonais (igual, não o dobro)."
+    }
+  },
+  {
+    "id": "9G1.4_q011",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um <strong>eneágono regular</strong> tem 9 lados iguais. Se o seu perímetro é <strong>108 cm</strong>, quanto mede cada lado (em cm)?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "18",
+        "motivo": "O eneágono tem 9 lados, não 6: 108 ÷ 9 = 12 cm."
+      },
+      {
+        "resposta": "9",
+        "motivo": "9 é o número de lados; divida 108 por 9 para achar a medida do lado."
+      }
+    ],
+    "explicacao_acerto": "Correto! 108 ÷ 9 = 12 cm.",
+    "explicacao_erro": "108 ÷ 9 = 12 cm."
+  },
+  {
+    "id": "9G1.4_q012",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas <strong>diagonais</strong> possui um <strong>hexágono</strong> convexo (6 lados)?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "18",
+        "motivo": "18 é n(n − 3); faltou dividir por 2 na fórmula d = n(n − 3)/2."
+      },
+      {
+        "resposta": "3",
+        "motivo": "3 é o número de diagonais que partem de um único vértice (6 − 3); o total é 6·3 ÷ 2 = 9."
+      }
+    ],
+    "explicacao_acerto": "Correto! d = 6·(6 − 3) ÷ 2 = 18 ÷ 2 = 9 diagonais.",
+    "explicacao_erro": "d = 6·3 ÷ 2 = 9."
+  },
+  {
+    "id": "9G1.4_q013",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "De cada vértice de um polígono convexo partem exatamente <strong>9 diagonais</strong>. Quantos <strong>lados</strong> tem esse polígono?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "9 é o número de diagonais por vértice (n − 3), não o número de lados n."
+      },
+      {
+        "resposta": "6",
+        "motivo": "Usamos n − 3 = 9, portanto somamos 3: n = 9 + 3 = 12 lados."
+      }
+    ],
+    "explicacao_acerto": "Correto! Como n − 3 = 9, temos n = 9 + 3 = 12 lados (dodecágono).",
+    "explicacao_erro": "n − 3 = 9 → n = 12 lados."
+  },
+  {
+    "id": "9G1.4_q014",
+    "habilidade": "9G1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"O triângulo é o único polígono que não possui diagonais.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Pela fórmula d = 3·(3 − 3) ÷ 2 = 0, todos os vértices do triângulo já são ligados por lados.",
+    "explicacao_erro": "A afirmação é verdadeira: d = 3·0 ÷ 2 = 0 diagonais."
+  },
+  {
+    "id": "9G1.4_q015",
+    "habilidade": "9G1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Todo losango é um polígono regular, porque tem os quatro lados iguais.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: além dos lados iguais, um polígono regular precisa ter todos os ângulos iguais (o que só ocorre no quadrado).",
+    "explicacao_erro": "A afirmação é falsa: um losango não quadrado tem ângulos diferentes entre si."
+  }
+]

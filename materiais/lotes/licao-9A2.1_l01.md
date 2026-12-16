@@ -1,64 +1,48 @@
-# Lição 9A2.1: Regra de três: direta e inversa
+# Lição 9A2.1: Proporcionalidade direta, inversa e escalas
 
-Arquivo: `conteudo-2027/rascunho/licao-9A2.1_l01.json`. Números entre ** ** aparecem destacados na cor do bimestre.
+Arquivo: `conteudo-2027/licoes/9A2.1.json`. Números entre ** ** aparecem destacados na cor do bimestre.
 
 ## Tela 1: Ideia
 
-Duas grandezas são diretamente proporcionais quando, ao dobrar uma, a outra também dobra. São inversamente proporcionais quando, ao dobrar uma, a outra cai pela metade.
+Duas grandezas são diretamente proporcionais quando aumentam ou diminuem na mesma razão; são inversamente proporcionais quando dobrar uma reduz a outra à metade.
 
-## Tela 2: Ideia
+## Tela 2: Exemplo resolvido
 
-Na proporção a/b = c/d, o produto cruzado é igual: a · d = b · c. A regra de três usa isso: com três valores conhecidos, achamos o quarto, o x.
+**Exemplo 1 — Proporcionalidade direta e inversa.** Se 4 pintores levam 6 dias para pintar um muro, quantos dias levarão 8 pintores no mesmo ritmo?
+
+1. Mais pintores trabalhando fazem o serviço em **menos** dias: grandezas inversamente proporcionais.
+2. O produto (pintores × dias) é constante: 4 × 6 = **24**.
+3. Para 8 pintores: 8 × d = 24 → d = 24 ÷ 8 = **3**.
+4. Resposta: 3 dias.
 
 ## Tela 3: Exemplo resolvido
 
-**Exemplo 1: grandezas diretas.** Um carro percorre 12 km com 1 litro de gasolina. Quantos km percorre com 3 litros?
+**Exemplo 2 — Escala em mapas.** Em um mapa de escala 1 : 500.000, duas cidades estão a 4 cm de distância. Qual é a distância real em km?
 
-1. Mais gasolina, mais distância: as grandezas são diretas.
-2. Monte 1/3 = 12/x e multiplique cruzado: 1 · x = 12 · 3.
-3. Então x = **36**.
-4. Resposta: 36 km.
+1. Escala 1 : 500.000 significa que 1 cm no mapa vale **500.000** cm no real.
+2. Multiplicamos por 4: 4 × 500.000 = **2.000.000** cm.
+3. Convertendo cm para km (dividimos por 100.000): 2.000.000 ÷ 100.000 = **20** km.
+4. Resposta: 20 km.
 
 ## Tela 4: Atenção
 
-- **Erro comum:** 5 cadernos custam R$ 40,00. Para 8 cadernos, muita gente soma os 3 cadernos a mais e acha R$ 43,00.
-- **Jeito certo:** Cada caderno custa R$ 8,00, e 8 · 8 = 64. Nas grandezas diretas, o valor se multiplica, não se soma.
+- **Erro comum:** Aplicar multiplicação cruzada direto em problemas inversamente proporcionais (como velocidade e tempo ou trabalhadores e dias).
+- **Jeito certo:** Antes de montar a regra de três, pergunte sempre: 'Se uma grandeza dobrar, a outra dobra (direta) ou cai pela metade (inversa)?'.
 
-## Tela 5: Exemplo resolvido
+## Tela 5: Agora é você
 
-**Exemplo 2: grandezas inversas.** A 60 km/h, uma pessoa faz um trajeto em 35 minutos. Quanto tempo leva a 30 km/h?
+A uma velocidade média de 80 km/h, um ônibus faz um trajeto em 3 horas. Se fizer o mesmo trajeto a 60 km/h, quanto tempo levará?
 
-1. Menos velocidade, mais tempo: as grandezas são inversas.
-2. Inverta uma razão: 60/30 = x/35.
-3. Multiplique cruzado: 30 · x = 60 · 35 = **2100**.
-4. Então x = **70**.
-5. Resposta: 70 minutos.
-
-## Tela 6: Agora é você
-
-4 pedreiros constroem um muro em 6 dias. Em quantos dias 8 pedreiros, no mesmo ritmo, constroem o mesmo muro?
-
-- Resposta: 3
-- Dica: Mais pedreiros, menos dias. Inverta uma razão: 8/4 = 6/x.
-- Se responder 12: Foi resolvida como direta. Com mais pedreiros, o muro fica pronto em menos dias.
-- Se responder 24: 24 é o produto 4 · 6. Falta dividir por 8.
-
-## Tela 7: Exemplo resolvido
-
-**Exemplo 3: problema.** 2 kg de arroz servem 10 pessoas. Quantos kg são necessários para 25 pessoas?
-
-1. Mais pessoas, mais arroz: as grandezas são diretas.
-2. Monte 2/x = 10/25 e multiplique cruzado: 10 · x = 2 · 25 = **50**.
-3. Então x = **5**.
-4. Resposta: 5 kg.
+- Resposta: B
+- Dica: Calcule primeiro a distância percorrida (velocidade × tempo) e depois divida pela nova velocidade.
 
 ## Ficha-resumo (também é a última tela)
 
-- Diretas: uma dobra e a outra dobra.
-- Inversas: uma dobra e a outra cai pela metade.
-- Multiplique cruzado para achar o x.
-- Nas inversas, inverta uma das razões antes.
+- Diretamente proporcionais: razão constante (y/x = k); multiplique cruzado.
+- Inversamente proporcionais: produto constante (x·y = k); multiplique em linha.
+- Escala = (medida no desenho) ÷ (medida real), ambas na mesma unidade.
+- Lembre: 1 km = 100.000 cm (útil para converter escalas de mapas).
 
-**Exemplo:** 5 cadernos custam R$ 40,00. Quanto custam 8? = R$ 64,00
+**Exemplo:** 3 cadernos custam R$ 36,00. Quanto custam 5 cadernos? = Direta: 36/3 = 12 por caderno → 5 × 12 = R$ 60,00.
 
-**Cuidado com:** Pergunte antes: se uma aumenta, a outra aumenta ou diminui? Isso decide se a regra é direta ou inversa.
+**Cuidado com:** Em escalas, nunca misture centímetros do mapa com metros ou quilômetros reais sem converter antes.

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9E2.3_l01",
+    "habilidade": "9E2.3",
+    "titulo": "Passos de uma pesquisa",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Uma pesquisa estatística organizada segue etapas lógicas: 1) definir objetivo e população/amostra, 2) elaborar o instrumento de coleta, 3) coletar os dados, 4) organizar em tabelas e gráficos, 5) analisar e comunicar as conclusões."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Ordenando as etapas da pesquisa",
+        "enunciado": "Um grêmio estudantil quer pesquisar sobre a criação de clubes esportivos na escola. Coloque em ordem: (I) Aplicar o formulário; (II) Definir objetivo e amostra; (III) Apresentar gráficos à direção; (IV) Organizar as respostas em tabela.",
+        "passos": [
+          "Primeiro planejamos o tema, o público e as perguntas: [[II]].",
+          "Depois aplicamos o formulário para coletar os dados: [[I]].",
+          "Em seguida tabulamos os resultados: [[IV]].",
+          "Por fim analisamos e apresentamos os gráficos e conclusões: [[III]].",
+          "Resposta: II → I → IV → III."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Evitando pergunta tendenciosa",
+        "enunciado": "Qual pergunta é mais adequada e neutra para um questionário sobre transporte escolar?",
+        "passos": [
+          "Pergunta 1: 'Você não acha que o ônibus escolar deveria ter ar-condicionado?' (induz o 'sim').",
+          "Pergunta 2: 'Qual melhoria você considera prioritária para o transporte escolar?' (permite resposta livre/imparcial).",
+          "Resposta: A Pergunta 2 é neutra e evita distorcer os dados."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Sair coletando dados antes de definir claramente a pergunta da pesquisa e quem será entrevistado.",
+        "certo": "Sem planejamento prévio (objetivo, população/amostra e formulário testado), a coleta pode gerar dados inúteis ou enviesados."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Após coletar as respostas de um questionário aplicado a 200 alunos, qual é a <strong>próxima etapa</strong> mais adequada em uma pesquisa estatística?",
+          "alternativas": [
+            "Definir o tema da pesquisa",
+            "Organizar e tabular os dados (frequências, tabelas e gráficos)",
+            "Sortear novamente a amostra",
+            "Descartar as respostas que não agradaram"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! Depois da coleta, os dados brutos são apurados, organizados em tabelas de frequência e representados em gráficos para análise.",
+          "explicacao_erro": "A resposta certa é: Organizar e tabular os dados (frequências, tabelas e gráficos).",
+          "explicacao_alternativas": {
+            "A": "O tema é definido na primeira etapa, antes da coleta.",
+            "C": "A amostra é definida antes da coleta.",
+            "D": "Descartar respostas por preferência pessoal invalida a pesquisa (viés ético e técnico)."
+          }
+        },
+        "dica": "Pense no fluxo: planejar → coletar → organizar → analisar e divulgar."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Etapa 1: Planejamento (tema, objetivo, população/amostra, variáveis).",
+        "Etapa 2: Elaboração de instrumento neutro (questionário sem perguntas tendenciosas).",
+        "Etapa 3: Coleta de dados em campo ou digital.",
+        "Etapa 4 e 5: Tabulação (tabelas/gráficos), cálculo de medidas e divulgação dos resultados."
+      ],
+      "exemplo": {
+        "enunciado": "Por que devemos evitar perguntas como 'Você concorda que o uniforme atual é desconfortável?'?",
+        "resposta": "Porque ela induz o entrevistado a responder 'sim', criando viés nos resultados."
+      },
+      "cuidado": "Nunca altere ou omita dados coletados para forçar uma conclusão desejada."
+    },
+    "leia_mais": [
+      "Em pesquisas científicas e de mercado, costuma-se fazer um 'pré-teste' do questionário com um grupo pequeno para verificar se todas as perguntas estão claras antes da coleta oficial.",
+      "Ao divulgar os resultados finais, é boa prática informar também o tamanho da amostra, a data da coleta e a margem de erro."
+    ]
+  }
+]

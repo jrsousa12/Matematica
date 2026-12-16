@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9M2.4_l01",
+    "habilidade": "9M2.4",
+    "titulo": "Volume de prismas e cilindros",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "O volume de qualquer prisma ou cilindro reto é dado pelo produto da área da base pela altura: V = A_base · h. Lembre também que 1 dm³ = 1 litro e 1 m³ = 1 000 litros."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Volume de um paralelepípedo",
+        "enunciado": "Uma caixa-d'água em formato de bloco retangular mede 2 m de comprimento, 1,5 m de largura e 1 m de altura. Quantos litros cabem nela?",
+        "passos": [
+          "Calculamos o volume em m³: V = 2 × 1,5 × 1 = [[3]] m³.",
+          "Como 1 m³ equivale a 1 000 litros, multiplicamos por 1 000.",
+          "3 × 1 000 = [[3 000]] litros.",
+          "Resposta: Cabem 3 000 litros."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Volume de um cilindro",
+        "enunciado": "Calcule o volume de uma lata cilíndrica com raio da base de 5 cm e altura de 10 cm. (Use π = 3,14.)",
+        "passos": [
+          "Calculamos a área da base circular: A_base = π · r² = 3,14 × 5² = 3,14 × 25 = [[78,5]] cm².",
+          "Multiplicamos pela altura h = 10 cm: V = 78,5 × 10 = [[785]] cm³.",
+          "Resposta: O volume é 785 cm³ (ou 785 mL)."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Usar o diâmetro no lugar do raio na fórmula do volume do cilindro (V = π·d²·h).",
+        "certo": "Divida o diâmetro por 2 para achar o raio r e só então calcule V = π·r²·h."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Um cubo tem aresta medindo 4 cm. Qual é o seu volume?",
+          "alternativas": [
+            "16 cm³",
+            "24 cm³",
+            "64 cm³",
+            "96 cm³"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! O volume do cubo é a³ = 4 × 4 × 4 = 64 cm³.",
+          "explicacao_erro": "A resposta certa é 64 cm³ (4³ = 64).",
+          "explicacao_alternativas": {
+            "A": "16 cm³ é a área de uma face (4²).",
+            "B": "24 cm³ seria 4 × 6.",
+            "D": "96 cm³ é a área total das 6 faces (6 × 16 = 96 cm²)."
+          }
+        },
+        "dica": "Multiplique comprimento × largura × altura: 4 × 4 × 4."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Regra geral para prismas e cilindros: V = A_base · h.",
+        "Bloco retangular (paralelepípedo): V = a · b · c. Cubo: V = a³.",
+        "Cilindro circular reto: V = π · r² · h.",
+        "Conversões de capacidade: 1 cm³ = 1 mL; 1 dm³ = 1 L; 1 m³ = 1 000 L."
+      ],
+      "exemplo": {
+        "enunciado": "Um prisma triangular tem base de área 12 cm² e altura 8 cm. Qual o volume?",
+        "resposta": "V = 12 × 8 = 96 cm³."
+      },
+      "cuidado": "Nunca misture unidades: se a base está em cm e a altura em m, converta tudo para a mesma unidade antes de multiplicar."
+    },
+    "leia_mais": [
+      "O Princípio de Cavalieri explica por que tanto um prisma reto quanto um prisma inclinado (oblíquo) com a mesma área da base e a mesma altura têm exatamente o mesmo volume.",
+      "Em reservatórios domésticos e piscinas, saber que 1 m³ = 1 000 litros permite estimar rapidamente o consumo de água e a dosagem de produtos de limpeza."
+    ]
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9E2.4_q001",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao lançar um dado comum de 6 faces (numeradas de 1 a 6), qual é a probabilidade de obter um número <strong>maior que 4</strong>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>",
+      "<span class=\"frac\"><span>1</span><span>6</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Os números maiores que 4 são {5, 6}, ou seja, 2 casos em 6: 2/6 = 1/3.",
+    "explicacao_erro": "A resposta certa é 1/3, pois apenas 5 e 6 são maiores que 4 (2/6 = 1/3).",
+    "explicacao_alternativas": {
+      "A": "2/3 (4/6) seria para menor ou igual a 4.",
+      "B": "1/2 (3/6) seria para maior ou igual a 4 ({4, 5, 6}).",
+      "D": "1/6 é a chance de tirar apenas um número específico."
+    }
+  },
+  {
+    "id": "9E2.4_q002",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma caixa contém <strong>6 canetas azuis</strong> e <strong>4 canetas vermelhas</strong>. Retirando uma caneta ao acaso, qual é a probabilidade de ela ser <strong>vermelha</strong>?",
+    "alternativas": [
+      "60%",
+      "25%",
+      "4%",
+      "40%"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! São 4 canetas vermelhas em um total de 10: 4/10 = 0,40 = 40%.",
+    "explicacao_erro": "A resposta certa é 40%, pois 4 ÷ (6 + 4) = 4/10 = 40%.",
+    "explicacao_alternativas": {
+      "A": "60% é a probabilidade de sair caneta azul.",
+      "B": "25% equivale a 1/4, mas 4/10 = 2/5 = 40%.",
+      "C": "O total de canetas é 10, não 100."
+    }
+  },
+  {
+    "id": "9E2.4_q003",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma urna há 12 bolas numeradas de 1 a 12. Sorteando-se uma bola ao acaso, qual é a probabilidade de sair um <strong>múltiplo de 3</strong>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>1</span><span>6</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>",
+      "<span class=\"frac\"><span>5</span><span>12</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Os múltiplos de 3 até 12 são {3, 6, 9, 12}, ou seja, 4 casos em 12: 4/12 = 1/3.",
+    "explicacao_erro": "A resposta certa é 1/3, pois são 4 múltiplos de 3 em 12 bolas (4/12 = 1/3).",
+    "explicacao_alternativas": {
+      "A": "1/4 equivale a 3 casos em 12, mas há 4 múltiplos de 3 (3, 6, 9 e 12).",
+      "B": "1/6 equivale a apenas 2 casos em 12.",
+      "D": "São 4 múltiplos de 3, não 5."
+    }
+  },
+  {
+    "id": "9E2.4_q004",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Sorteando-se ao acaso uma letra da palavra <strong>MATEMATICA</strong> (10 letras), qual é a probabilidade de sair a letra <strong>A</strong>?",
+    "alternativas": [
+      "10%",
+      "20%",
+      "40%",
+      "30%"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A letra A aparece 3 vezes nas 10 letras de MATEMATICA: 3/10 = 30%.",
+    "explicacao_erro": "A resposta certa é 30%, pois há 3 letras A em 10 letras.",
+    "explicacao_alternativas": {
+      "A": "10% considera apenas 1 letra A.",
+      "B": "20% considera apenas 2 letras A.",
+      "C": "40% exigiria 4 letras A."
+    }
+  },
+  {
+    "id": "9E2.4_q005",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A previsão do tempo indica que a probabilidade de chover hoje é de <strong>35%</strong>. Qual é a probabilidade de <strong>não chover</strong> hoje?",
+    "alternativas": [
+      "65%",
+      "75%",
+      "55%",
+      "35%"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Evento complementar: 100% − 35% = 65%.",
+    "explicacao_erro": "A resposta certa é 65%, pois a soma das chances de chover e não chover é 100%.",
+    "explicacao_alternativas": {
+      "B": "100 − 35 = 65, não 75.",
+      "C": "100 − 35 = 65, não 55.",
+      "D": "35% é a chance de chover."
+    }
+  },
+  {
+    "id": "9E2.4_q006",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma turma de 25 alunos, <strong>15 gostam de futebol</strong> e 10 não gostam. Escolhendo um aluno dessa turma ao acaso, qual é a probabilidade de ele <strong>gostar</strong> de futebol?",
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>5</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>3</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>15</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 15/25 simplificado por 5 resulta em 3/5 (60%).",
+    "explicacao_erro": "A resposta certa é 3/5 (15/25 = 3/5).",
+    "explicacao_alternativas": {
+      "A": "2/5 (10/25) é a probabilidade de escolher quem não gosta de futebol.",
+      "C": "A probabilidade nunca pode ser maior que 1 (3/2 = 1,5).",
+      "D": "Dividimos 15 por 25, e não 1 por 15."
+    }
+  },
+  {
+    "id": "9E2.4_q007",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao lançar <strong>duas moedas</strong> comuns simultaneamente, qual é a probabilidade de saírem <strong>duas caras</strong>?",
+    "alternativas": [
+      "50%",
+      "33%",
+      "25%",
+      "75%"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Os 4 casos possíveis são {(C,C), (C,K), (K,C), (K,K)}. Apenas (C,C) tem duas caras: 1/4 = 25%.",
+    "explicacao_erro": "A resposta certa é 25%, pois há 1 caso favorável em 4 resultados possíveis (1/4 = 25%).",
+    "explicacao_alternativas": {
+      "A": "50% (2/4) é a chance de sair exatamente uma cara e uma coroa.",
+      "B": "São 4 resultados possíveis igualmente prováveis, não 3.",
+      "D": "75% (3/4) é a chance de sair pelo menos uma cara."
+    }
+  },
+  {
+    "id": "9E2.4_q008",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao lançar <strong>dois dados comuns</strong> de 6 faces, qual é a probabilidade de a <strong>soma</strong> dos pontos obtidos ser igual a <strong>7</strong>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>6</span></span>",
+      "<span class=\"frac\"><span>1</span><span>12</span></span>",
+      "<span class=\"frac\"><span>1</span><span>9</span></span>",
+      "<span class=\"frac\"><span>7</span><span>36</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Dos 36 pares possíveis, 6 somam 7: (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1). Logo, 6/36 = 1/6.",
+    "explicacao_erro": "A resposta certa é 1/6, pois 6 dos 36 pares ordenados têm soma 7 (6/36 = 1/6).",
+    "explicacao_alternativas": {
+      "B": "1/12 seria 3/36, mas esqueceria as ordens invertidas como (6,1), (5,2) e (4,3).",
+      "C": "1/9 = 4/36, mas são 6 pares.",
+      "D": "7 é o valor da soma, não o número de pares favoráveis."
+    }
+  },
+  {
+    "id": "9E2.4_q009",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma sacola há <strong>4 bolas brancas</strong>, <strong>5 pretas</strong> e <strong>x bolas verdes</strong>. Sabendo que a probabilidade de sortear uma bola verde é de <strong>25%</strong>, quantas bolas verdes há na sacola?",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Se verdes são 25% (1/4), as outras 9 bolas (4 + 5) representam 75% (3/4). Logo, 1/4 equivale a 9 ÷ 3 = 3 bolas verdes (3/12 = 25%).",
+    "explicacao_erro": "A resposta certa é 3 bolas verdes: 3 / (4 + 5 + 3) = 3/12 = 25%.",
+    "explicacao_alternativas": {
+      "A": "4/13 ≈ 30,8% ≠ 25%.",
+      "B": "5/14 ≈ 35,7% ≠ 25%.",
+      "C": "6/15 = 40% ≠ 25%."
+    }
+  },
+  {
+    "id": "9E2.4_q010",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um baralho comum tem <strong>52 cartas</strong> (4 naipes de 13 cartas cada). Retirando uma carta ao acaso, qual é a probabilidade de ela ser um <strong>Rei</strong> ou uma carta do naipe de <strong>Copas</strong>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>17</span><span>52</span></span>",
+      "<span class=\"frac\"><span>4</span><span>13</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>9</span><span>26</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! São 13 cartas de Copas + 4 Reis − 1 Rei de Copas (para não contar duas vezes) = 16 cartas. Simplificando: 16/52 = 4/13.",
+    "explicacao_erro": "A resposta certa é 4/13: são 13 de Copas + 3 outros Reis = 16 cartas favoráveis; 16/52 = 4/13.",
+    "explicacao_alternativas": {
+      "A": "17/52 contou o Rei de Copas duas vezes.",
+      "C": "1/4 (13/52) considera apenas as cartas de Copas, sem os outros 3 Reis.",
+      "D": "9/26 = 18/52."
+    }
+  },
+  {
+    "id": "9E2.4_q011",
+    "habilidade": "9E2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma roleta está dividida em <strong>8 setores iguais</strong> numerados de 1 a 8. Qual é a probabilidade percentual (apenas o número, sem %) de a seta parar em um número <strong>par</strong>?",
+    "resposta": "50",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "4 é a quantidade de números pares; em porcentagem sobre 8 setores, 4/8 = 50%."
+      },
+      {
+        "resposta": "0,5",
+        "motivo": "0,5 é a forma decimal; a pergunta pede a probabilidade percentual (50)."
+      }
+    ],
+    "explicacao_acerto": "Correto! São 4 pares {2, 4, 6, 8} em 8 setores: 4/8 = 50%.",
+    "explicacao_erro": "4/8 = 0,5 = 50%."
+  },
+  {
+    "id": "9E2.4_q012",
+    "habilidade": "9E2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma caixa há <strong>20 fichas</strong> numeradas de 1 a 20. Qual é a probabilidade percentual (apenas o número) de sortear uma ficha com número <strong>menor ou igual a 5</strong>?",
+    "resposta": "25",
+    "erros_previstos": [
+      {
+        "resposta": "20",
+        "motivo": "Menor ou igual a 5 inclui o 5 (5 fichas: 1, 2, 3, 4 e 5). 5/20 = 25%."
+      },
+      {
+        "resposta": "5",
+        "motivo": "5 é a quantidade de fichas; em porcentagem, 5/20 = 25%."
+      }
+    ],
+    "explicacao_acerto": "Correto! As fichas favoráveis são {1, 2, 3, 4, 5}, ou seja, 5 em 20: 5/20 = 1/4 = 25%.",
+    "explicacao_erro": "5/20 = 0,25 = 25%."
+  },
+  {
+    "id": "9E2.4_q013",
+    "habilidade": "9E2.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pesquisa com <strong>80 estudantes</strong> mostrou que 32 praticam vôlei, 24 praticam basquete e os demais não praticam nenhum desses dois esportes (ninguém pratica ambos). Escolhendo um estudante ao acaso, qual é a probabilidade percentual de ele <strong>não praticar</strong> nenhum dos dois?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "24",
+        "motivo": "24 é a quantidade de estudantes (80 − 32 − 24 = 24); em porcentagem, 24/80 = 30%."
+      },
+      {
+        "resposta": "70",
+        "motivo": "70% é a chance de praticar um dos dois esportes."
+      }
+    ],
+    "explicacao_acerto": "Correto! 80 − (32 + 24) = 24 estudantes. Dividindo pelo total: 24/80 = 3/10 = 30%.",
+    "explicacao_erro": "Restam 24 estudantes; 24 ÷ 80 = 0,30 = 30%."
+  },
+  {
+    "id": "9E2.4_q014",
+    "habilidade": "9E2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Ao lançar um dado comum de 6 faces, a probabilidade de sair o número 7 é igual a 0 (evento impossível).\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Um dado comum só possui as faces de 1 a 6, logo 0/6 = 0.",
+    "explicacao_erro": "A afirmação é verdadeira: não existe face 7, portanto a probabilidade é zero."
+  },
+  {
+    "id": "9E2.4_q015",
+    "habilidade": "9E2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Uma probabilidade pode ser igual a 1,25 ou 125%.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa: toda probabilidade varia no máximo de 0 a 1 (ou de 0% a 100%).",
+    "explicacao_erro": "A afirmação é falsa: o número de casos favoráveis nunca pode superar o total de casos possíveis."
+  }
+]

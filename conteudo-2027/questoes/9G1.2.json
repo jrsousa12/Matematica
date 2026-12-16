@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9G1.2_q001",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos vértices (V), faces (F) e arestas (A) possui um <strong>cubo</strong>?",
+    "alternativas": [
+      "V = 6, F = 8, A = 12",
+      "V = 12, F = 6, A = 8",
+      "V = 8, F = 6, A = 10",
+      "V = 8, F = 6, A = 12"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O cubo (prisma quadrangular) tem 8 cantos (vértices), 6 quadrados (faces) e 12 segmentos (arestas). Euler: 8 + 6 = 12 + 2.",
+    "explicacao_erro": "A resposta certa é V = 8, F = 6, A = 12.",
+    "explicacao_alternativas": {
+      "A": "Troca o número de vértices (8) pelo de faces (6).",
+      "B": "Troca vértices com arestas.",
+      "C": "10 arestas não fecha o cubo nem satisfaz V + F = A + 2."
+    }
+  },
+  {
+    "id": "9G1.2_q002",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a expressão correta da <strong>Relação de Euler</strong> para poliedros convexos?",
+    "alternativas": [
+      "V + A = F + 2",
+      "V + F = A + 2",
+      "F + A = V + 2",
+      "V + F + A = 2"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Vértices + Faces = Arestas + 2 (V + F = A + 2).",
+    "explicacao_erro": "A resposta certa é V + F = A + 2.",
+    "explicacao_alternativas": {
+      "A": "No cubo, 8 + 12 = 20 ≠ 6 + 2.",
+      "C": "No cubo, 6 + 12 = 18 ≠ 8 + 2.",
+      "D": "A soma dos três é muito maior que 2."
+    }
+  },
+  {
+    "id": "9G1.2_q003",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas <strong>arestas</strong> possui uma <strong>pirâmide de base quadrada</strong>?",
+    "alternativas": [
+      "5",
+      "6",
+      "12",
+      "8"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! São 4 arestas na base quadrada e 4 arestas laterais subindo ao ápice: A = 2 × 4 = 8.",
+    "explicacao_erro": "A resposta certa é 8 (4 na base + 4 laterais).",
+    "explicacao_alternativas": {
+      "A": "5 é o número de vértices e de faces dessa pirâmide.",
+      "B": "6 é o número de arestas de uma pirâmide triangular (tetraedro).",
+      "C": "12 é o número de arestas de um prisma quadrangular, não de uma pirâmide."
+    }
+  },
+  {
+    "id": "9G1.2_q004",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um <strong>prisma de base triangular</strong> (n = 3) possui quantas <strong>faces</strong> no total?",
+    "alternativas": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! São 2 bases triangulares + 3 faces laterais retangulares: F = 3 + 2 = 5 faces.",
+    "explicacao_erro": "A resposta certa é 5 faces (2 bases + 3 laterais).",
+    "explicacao_alternativas": {
+      "B": "4 faces tem uma pirâmide triangular (tetraedro), não um prisma.",
+      "C": "3 são apenas as faces laterais, faltando as 2 bases.",
+      "D": "6 é o número de vértices do prisma triangular."
+    }
+  },
+  {
+    "id": "9G1.2_q005",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma embalagem de chocolate tem o formato de um <strong>prisma hexagonal</strong> (base de 6 lados). Quantos <strong>vértices</strong> ela possui?",
+    "alternativas": [
+      "6",
+      "7",
+      "8",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O prisma tem duas bases hexagonais: 6 vértices embaixo e 6 em cima, logo V = 2 × 6 = 12.",
+    "explicacao_erro": "A resposta certa é 12 vértices (2 × 6 = 12).",
+    "explicacao_alternativas": {
+      "A": "6 é a quantidade de vértices em apenas uma das bases.",
+      "B": "7 é o número de vértices de uma pirâmide hexagonal.",
+      "C": "8 é o número de faces do prisma hexagonal (6 + 2)."
+    }
+  },
+  {
+    "id": "9G1.2_q006",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um poliedro convexo tem <strong>10 vértices</strong> e <strong>7 faces</strong>. Quantas arestas ele possui?",
+    "alternativas": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Pela Relação de Euler: V + F = A + 2 => 10 + 7 = A + 2 => 17 = A + 2 => A = 15 (é um prisma pentagonal).",
+    "explicacao_erro": "A resposta certa é 15 (10 + 7 − 2 = 15).",
+    "explicacao_alternativas": {
+      "B": "17 esquece de subtrair 2 (faz A = V + F).",
+      "C": "19 soma 2 em vez de subtrair (17 + 2).",
+      "D": "21 não satisfaz a Relação de Euler."
+    }
+  },
+  {
+    "id": "9G1.2_q007",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pirâmide possui exatamente <strong>14 arestas</strong>. Qual é o polígono da sua base?",
+    "alternativas": [
+      "Hexágono (6 lados)",
+      "Heptágono (7 lados)",
+      "Octógono (8 lados)",
+      "Dodecágono (12 lados)"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Na pirâmide, A = 2n. Logo 2n = 14 => n = 7 lados (heptágono).",
+    "explicacao_erro": "A resposta certa é Heptágono (7 lados), pois A = 2n => 14 = 2n => n = 7.",
+    "explicacao_alternativas": {
+      "A": "Um hexágono daria 2 × 6 = 12 arestas.",
+      "C": "Um octógono daria 2 × 8 = 16 arestas.",
+      "D": "Um dodecágono daria 2 × 12 = 24 arestas."
+    }
+  },
+  {
+    "id": "9G1.2_q008",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um prisma possui <strong>24 arestas</strong>. Quantas faces e quantos vértices ele tem?",
+    "alternativas": [
+      "8 faces e 12 vértices",
+      "10 faces e 16 vértices",
+      "12 faces e 14 vértices",
+      "14 faces e 12 vértices"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! No prisma, A = 3n => 3n = 24 => n = 8 (base octogonal). Logo F = n + 2 = 10 faces e V = 2n = 16 vértices.",
+    "explicacao_erro": "A resposta certa é 10 faces e 16 vértices (n = 24 ÷ 3 = 8; F = 10, V = 16).",
+    "explicacao_alternativas": {
+      "A": "8 + 12 = 20 ≠ 24 + 2 (não fecha Euler).",
+      "C": "12 faces corresponderia a n = 10 (30 arestas).",
+      "D": "Em um prisma, sempre há mais vértices que faces."
+    }
+  },
+  {
+    "id": "9G1.2_q009",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um estudante quer montar o esqueleto de uma <strong>pirâmide pentagonal</strong> usando palitos para as arestas e bolinhas de massinha para os vértices. De quantos palitos e quantas bolinhas ele vai precisar?",
+    "alternativas": [
+      "10 palitos e 6 bolinhas",
+      "15 palitos e 10 bolinhas",
+      "10 palitos e 5 bolinhas",
+      "12 palitos e 7 bolinhas"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Na pirâmide de base n = 5: arestas (palitos) = 2n = 10; vértices (bolinhas) = n + 1 = 6.",
+    "explicacao_erro": "A resposta certa é 10 palitos e 6 bolinhas (A = 2×5 = 10; V = 5 + 1 = 6).",
+    "explicacao_alternativas": {
+      "B": "15 palitos e 10 bolinhas correspondem a um prisma pentagonal, não a uma pirâmide.",
+      "C": "5 bolinhas esquece o vértice do topo (ápice).",
+      "D": "12 e 7 não correspondem à base pentagonal."
+    }
+  },
+  {
+    "id": "9G1.2_q010",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual dos sólidos abaixo <strong>NÃO é um poliedro</strong>?",
+    "alternativas": [
+      "Tetraedro (pirâmide triangular)",
+      "Prisma hexagonal",
+      "Paralelepípedo",
+      "Cilindro"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O cilindro tem superfície lateral curva e bases circulares, sendo um corpo redondo (não poliedro).",
+    "explicacao_erro": "A resposta certa é Cilindro.",
+    "explicacao_alternativas": {
+      "A": "O tetraedro tem 4 faces planas triangulares (é poliedro).",
+      "B": "O prisma hexagonal tem 8 faces planas (é poliedro).",
+      "C": "O paralelepípedo tem 6 faces planas retangulares (é poliedro)."
+    }
+  },
+  {
+    "id": "9G1.2_q011",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pirâmide, a soma do número de vértices com o número de faces é igual a <strong>18</strong>. Quantas arestas tem essa pirâmide?",
+    "alternativas": [
+      "9",
+      "12",
+      "16",
+      "20"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Pela Relação de Euler, V + F = A + 2. Como V + F = 18, temos 18 = A + 2 => A = 16 arestas (pirâmide octogonal).",
+    "explicacao_erro": "A resposta certa é 16 (V + F = A + 2 => 18 = A + 2 => A = 16).",
+    "explicacao_alternativas": {
+      "A": "9 seria metade de 18, sem relação com Euler.",
+      "B": "12 arestas daria V + F = 14.",
+      "D": "20 soma 2 em vez de subtrair (18 + 2)."
+    }
+  },
+  {
+    "id": "9G1.2_q012",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um poliedro convexo é formado exclusivamente por <strong>4 faces triangulares e 4 faces hexagonais</strong> (como um tetraedro truncado). Quantas arestas e quantos vértices ele possui?",
+    "alternativas": [
+      "A = 18 e V = 12",
+      "A = 36 e V = 30",
+      "A = 18 e V = 10",
+      "A = 20 e V = 14"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Total de faces F = 4 + 4 = 8. Cada aresta pertence a 2 faces, então 2A = 4(3) + 4(6) = 12 + 24 = 36 => A = 18. Por Euler: V + 8 = 18 + 2 => V = 12.",
+    "explicacao_erro": "A resposta certa é A = 18 e V = 12.",
+    "explicacao_alternativas": {
+      "B": "36 é o dobro do número de arestas (esqueceu de dividir por 2, pois cada aresta liga duas faces).",
+      "C": "10 + 8 = 18 ≠ 18 + 2.",
+      "D": "A soma de lados das faces dá 36, logo A = 18 e não 20."
+    }
+  },
+  {
+    "id": "9G1.2_q013",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se cortarmos fora um único canto (vértice) de um cubo por um corte plano que passa pelas três arestas vizinhas (sem atingir outros vértices), quantas faces e quantos vértices terá o novo poliedro?",
+    "alternativas": [
+      "7 faces e 9 vértices",
+      "7 faces e 10 vértices",
+      "8 faces e 10 vértices",
+      "7 faces e 11 vértices"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! O corte cria 1 nova face triangular (F = 6 + 1 = 7). Remove 1 vértice do cubo, mas cria 3 novos vértices nos pontos de corte (V = 8 − 1 + 3 = 10). Conferindo Euler: 7 + 10 = 15 + 2.",
+    "explicacao_erro": "A resposta certa é 7 faces e 10 vértices.",
+    "explicacao_alternativas": {
+      "A": "9 vértices contaria apenas +1 em vez de −1 + 3.",
+      "C": "Um único corte plano adiciona apenas 1 face, totalizando 7.",
+      "D": "11 vértices não remove o vértice original que foi cortado."
+    }
+  },
+  {
+    "id": "9G1.2_q014",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um prisma e uma pirâmide têm exatamente o <strong>mesmo número de arestas</strong>. Sabendo que o prisma tem base quadrada (n = 4), qual é a base da pirâmide?",
+    "alternativas": [
+      "Quadrado (4 lados)",
+      "Pentágono (5 lados)",
+      "Hexágono (6 lados)",
+      "Octógono (8 lados)"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O prisma quadrangular tem A = 3 × 4 = 12 arestas. Para a pirâmide ter 12 arestas: 2n = 12 => n = 6 (hexágono).",
+    "explicacao_erro": "A resposta certa é Hexágono (6 lados), pois 3×4 = 12 e 12 ÷ 2 = 6.",
+    "explicacao_alternativas": {
+      "A": "Pirâmide quadrangular tem apenas 8 arestas.",
+      "B": "Pirâmide pentagonal tem 10 arestas.",
+      "D": "Pirâmide octogonal tem 16 arestas."
+    }
+  },
+  {
+    "id": "9G1.2_q015",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual sólido geométrico regular (Poliedro de Platão) possui <strong>8 faces triangulares</strong> e <strong>6 vértices</strong>?",
+    "alternativas": [
+      "Tetraedro regular",
+      "Hexaedro regular (cubo)",
+      "Octaedro regular",
+      "Dodecaedro regular"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O octaedro regular tem 8 faces triangulares, 6 vértices e 12 arestas (6 + 8 = 12 + 2).",
+    "explicacao_erro": "A resposta certa é Octaedro regular.",
+    "explicacao_alternativas": {
+      "A": "O tetraedro tem 4 faces e 4 vértices.",
+      "B": "O cubo tem 6 faces quadradas e 8 vértices.",
+      "D": "O dodecaedro tem 12 faces pentagonais e 20 vértices."
+    }
+  }
+]

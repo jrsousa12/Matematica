@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9A1.1_l01",
+    "habilidade": "9A1.1",
+    "titulo": "Resolver equação do 1º grau",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Resolver uma equação do 1º grau é encontrar o valor da incógnita que mantém a balança em equilíbrio, isolando a letra com operações inversas nos dois lados."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Equação com incógnita nos dois lados",
+        "enunciado": "Resolva a equação 5x − 7 = 2x + 8.",
+        "passos": [
+          "Subtraímos 2x dos dois lados para agrupar os termos com x: 5x − 2x − 7 = 8 → [[3x]] − 7 = 8.",
+          "Somamos 7 aos dois lados: 3x = 8 + 7 → 3x = [[15]].",
+          "Dividimos ambos os lados por 3: x = 15 ÷ 3 = [[5]].",
+          "Resposta: x = 5."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Equação com parênteses",
+        "enunciado": "Resolva 2(x + 4) = 3x − 1.",
+        "passos": [
+          "Aplicamos a distributiva: [[2x + 8]] = 3x − 1.",
+          "Subtraímos 2x dos dois lados: 8 = [[x]] − 1.",
+          "Somamos 1 aos dois lados: x = [[9]].",
+          "Resposta: x = 9."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Trocar um termo de lado sem inverter a operação ou trocar o sinal ao dividir (achar que −3x = 12 dá x = 4).",
+        "certo": "Quem soma passa subtraindo (e vice-versa); quem multiplica passa dividindo mantendo o seu sinal: x = 12 ÷ (−3) = −4."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual é a raiz da equação <strong>4x − 10 = 2x + 6</strong>?",
+          "alternativas": [
+            "2",
+            "8",
+            "−2",
+            "4"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! 4x − 2x = 6 + 10 → 2x = 16 → x = 8.",
+          "explicacao_erro": "A resposta certa é 8. Agrupando x de um lado e números do outro: 2x = 16, logo x = 8.",
+          "explicacao_alternativas": {
+            "A": "Ao passar o −10 para o outro lado, ele passa somando (+10), não subtraindo.",
+            "C": "Ao passar 2x para a esquerda, temos 4x − 2x = 2x (positivo).",
+            "D": "16 ÷ 2 = 8, não 4."
+          }
+        },
+        "dica": "Deixe os termos com x à esquerda e os números à direita, invertendo os sinais ao mudar de lado."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Elimine parênteses (distributiva) e denominadores (MMC) antes de isolar a incógnita.",
+        "Agrupe os termos com a letra em um membro e os números no outro usando operações inversas.",
+        "Confira o resultado substituindo o valor encontrado na equação original (prova real)."
+      ],
+      "exemplo": {
+        "enunciado": "Resolva 3x + 5 = 20.",
+        "resposta": "3x = 15 → x = 5."
+      },
+      "cuidado": "Quando o coeficiente de x for negativo (ex.: −2x = 10), divida pelo número com o sinal: x = 10/(−2) = −5."
+    },
+    "leia_mais": [
+      "A palavra 'álgebra' vem do título de um livro do matemático árabe Al-Khwarizmi, escrito no século IX: 'Al-jabr' significa 'restauração' ou 'equilíbrio', justamente a ideia de somar ou subtrair a mesma quantidade nos dois lados de uma equação para mantê-la equilibrada.",
+      "Em equações com frações, multiplicar toda a equação pelo MMC dos denominadores elimina as frações de uma só vez e reduz muito a chance de erro nas contas."
+    ]
+  }
+]

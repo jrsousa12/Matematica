@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9G1.9_l01",
+    "habilidade": "9G1.9",
+    "titulo": "Retas paralelas, concorrentes e perpendiculares",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "No plano, duas retas podem ser paralelas (nunca se cruzam) ou concorrentes (cruzam-se em um único ponto). Quando se cruzam formando 90°, são perpendiculares."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Identificando posições no cotidiano",
+        "enunciado": "Observe uma janela retangular: como são as retas dos dois lados opostos e as dos dois lados vizinhos?",
+        "passos": [
+          "Os lados opostos (topo e base) mantêm sempre a mesma distância e nunca se encontram: são [[paralelos]].",
+          "Os lados vizinhos (topo e lateral) se encontram no canto formando um ângulo reto ([[90°]]).",
+          "Retas que formam 90° são chamadas de [[perpendiculares]].",
+          "Resposta: Lados opostos são paralelos; lados vizinhos são perpendiculares."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Ângulos em retas concorrentes",
+        "enunciado": "Duas retas concorrentes formam um ângulo agudo de 50°. Qual é a medida dos outros três ângulos?",
+        "passos": [
+          "O ângulo oposto pelo vértice (OPV) tem a mesma medida: [[50°]].",
+          "Os ângulos vizinhos (suplementares) somam 180°: 180° − 50° = [[130°]].",
+          "Resposta: Os outros três ângulos medem 50°, 130° e 130°."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que retas perpendiculares não são concorrentes, ou que retas inclinadas que não se tocam no desenho são paralelas.",
+        "certo": "Toda reta perpendicular é um caso especial de reta concorrente (com ângulo de 90°). E retas são infinitas: se suas direções se encontram no prolongamento, são concorrentes."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Duas retas <em>r</em> e <em>s</em> pertencem ao mesmo plano e formam entre si um ângulo de <strong>90°</strong>. Como elas são classificadas?",
+          "alternativas": [
+            "Paralelas distintas",
+            "Coincidentes",
+            "Perpendiculares",
+            "Reversas"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! Retas no mesmo plano que se cruzam formando ângulo reto (90°) são perpendiculares (símbolo r ⊥ s).",
+          "explicacao_erro": "A resposta certa é Perpendiculares, pois se cruzam formando 90°.",
+          "explicacao_alternativas": {
+            "A": "Retas paralelas nunca se cruzam.",
+            "B": "Retas coincidentes ocupam exatamente a mesma posição (infinitos pontos em comum).",
+            "D": "Retas reversas não pertencem ao mesmo plano."
+          }
+        },
+        "dica": "Lembre qual nome especial recebem as retas concorrentes que formam ângulo reto."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Paralelas (r // s): no mesmo plano e sem ponto em comum (mesma direção).",
+        "Concorrentes: cruzam-se em exatamente 1 ponto.",
+        "Perpendiculares (r ⊥ s): concorrentes que formam 4 ângulos retos (90°).",
+        "Coincidentes: duas retas sobrepostas com todos os pontos em comum."
+      ],
+      "exemplo": {
+        "enunciado": "Se r // s e s // t, qual é a relação entre r e t?",
+        "resposta": "r // t (retas paralelas à mesma reta também são paralelas entre si)."
+      },
+      "cuidado": "No espaço 3D, retas que não se cruzam e não estão no mesmo plano são reversas, não paralelas."
+    },
+    "leia_mais": [
+      "As notações geométricas simplificam a escrita: escrevemos r // s para indicar 'r é paralela a s' e r ⊥ s para 'r é perpendicular a s'. Na arquitetura e no desenho técnico, o esquadro serve justamente para traçar retas perpendiculares e paralelas com precisão.",
+      "Em um cruzamento de duas retas concorrentes, ângulos opostos pelo vértice (OPV) são sempre congruentes (têm a mesma medida), e ângulos adjacentes sobre a mesma reta somam sempre 180° (suplementares)."
+    ]
+  }
+]

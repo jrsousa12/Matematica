@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9A2.5_q001",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma academia cobra matrícula única de R$ 50,00 mais mensalidade de R$ 80,00. Qual expressão dá o valor total P(m) pago após <strong>m meses</strong>?",
+    "alternativas": [
+      "P(m) = 80m + 50",
+      "P(m) = 50m + 80",
+      "P(m) = 130m",
+      "P(m) = 80m − 50"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! R$ 80,00 se repete a cada mês (80m) e R$ 50,00 é taxa fixa única (+50): P(m) = 80m + 50.",
+    "explicacao_erro": "A resposta certa é P(m) = 80m + 50.",
+    "explicacao_alternativas": {
+      "B": "Troca a mensalidade pela matrícula.",
+      "C": "130m multiplicaria a matrícula por todos os meses.",
+      "D": "Subtrai a matrícula em vez de somar."
+    }
+  },
+  {
+    "id": "9A2.5_q002",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um táxi cobra R$ 5,50 de bandeirada mais R$ 3,00 por quilômetro rodado. Quanto custará uma corrida de <strong>10 km</strong>?",
+    "alternativas": [
+      "R$ 30,00",
+      "R$ 85,00",
+      "R$ 58,00",
+      "R$ 35,50"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! C(10) = 5,50 + 3,00 × 10 = 5,50 + 30,00 = R$ 35,50.",
+    "explicacao_erro": "A resposta certa é R$ 35,50.",
+    "explicacao_alternativas": {
+      "A": "R$ 30,00 esquece a bandeirada de R$ 5,50.",
+      "B": "R$ 85,00 soma 5,50 + 3,00 e multiplica por 10.",
+      "C": "R$ 58,00 multiplica 5,50 por 10 e soma 3."
+    }
+  },
+  {
+    "id": "9A2.5_q003",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma caixa-d'água possui 200 litros e está sendo enchida por uma torneira que despeja 15 litros por minuto. Quantos litros haverá na caixa após <strong>12 minutos</strong>?",
+    "alternativas": [
+      "380 litros",
+      "350 litros",
+      "180 litros",
+      "400 litros"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! V(12) = 200 + 15 × 12 = 200 + 180 = 380 litros.",
+    "explicacao_erro": "A resposta certa é 380 litros (200 + 180 = 380).",
+    "explicacao_alternativas": {
+      "B": "350 litros corresponde a 10 minutos.",
+      "C": "180 litros é apenas o volume que entrou em 12 minutos, sem somar os 200 litros iniciais.",
+      "D": "400 litros corresponderia a cerca de 13,3 minutos."
+    }
+  },
+  {
+    "id": "9A2.5_q004",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um técnico de informática cobra R$ 40,00 pela visita mais R$ 50,00 por hora de serviço. Se um cliente pagou <strong>R$ 190,00</strong> no total, quantas horas durou o serviço?",
+    "alternativas": [
+      "2 horas",
+      "5 horas",
+      "4 horas",
+      "3 horas"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 40 + 50h = 190 => 50h = 150 => h = 3 horas.",
+    "explicacao_erro": "A resposta certa é 3 horas (150 ÷ 50 = 3).",
+    "explicacao_alternativas": {
+      "A": "2 horas custaria R$ 40 + R$ 100 = R$ 140.",
+      "B": "5 horas custaria R$ 290.",
+      "C": "4 horas custaria R$ 40 + R$ 200 = R$ 240."
+    }
+  },
+  {
+    "id": "9A2.5_q005",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma vela de 24 cm de altura queima à razão constante de 3 cm por hora. Qual função descreve a altura H(t) da vela após <strong>t horas</strong>?",
+    "alternativas": [
+      "H(t) = 24 − 3t",
+      "H(t) = 24 + 3t",
+      "H(t) = 3t − 24",
+      "H(t) = 21t"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A altura inicial é 24 cm e diminui 3 cm a cada hora: H(t) = 24 − 3t.",
+    "explicacao_erro": "A resposta certa é H(t) = 24 − 3t.",
+    "explicacao_alternativas": {
+      "B": "24 + 3t indicaria que a vela cresce ao queimar.",
+      "C": "3t − 24 daria altura negativa no início (t = 0).",
+      "D": "21t não representa uma taxa fixa inicial mais redução constante."
+    }
+  },
+  {
+    "id": "9A2.5_q006",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma loja aluga bicicletas com duas opções: Plano A cobra R$ 20,00 fixos mais R$ 5,00 por hora; Plano B cobra R$ 10,00 por hora sem taxa fixa. Para quantas horas de aluguel os dois planos custam o <strong>mesmo valor</strong>?",
+    "alternativas": [
+      "2 horas",
+      "3 horas",
+      "5 horas",
+      "4 horas"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Igualamos os custos: 20 + 5h = 10h => 20 = 5h => h = 4 horas (ambos custam R$ 40,00).",
+    "explicacao_erro": "A resposta certa é 4 horas (20 + 5h = 10h => h = 4).",
+    "explicacao_alternativas": {
+      "A": "Em 2 horas, A custa R$ 30 e B custa R$ 20.",
+      "B": "Em 3 horas, A custa R$ 35 e B custa R$ 30.",
+      "C": "Em 5 horas, A custa R$ 45 e B custa R$ 50."
+    }
+  },
+  {
+    "id": "9A2.5_q007",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma gráfica cobra R$ 30,00 para preparar a arte de um panfleto mais R$ 0,25 por unidade impressa. Quantos panfletos foram impressos se a conta total foi de <strong>R$ 155,00</strong>?",
+    "alternativas": [
+      "500",
+      "400",
+      "620",
+      "740"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 30 + 0,25x = 155 => 0,25x = 125 => x = 125 ÷ 0,25 = 125 × 4 = 500 panfletos.",
+    "explicacao_erro": "A resposta certa é 500 (125 ÷ 0,25 = 500).",
+    "explicacao_alternativas": {
+      "B": "400 panfletos custariam R$ 30 + R$ 100 = R$ 130.",
+      "C": "620 panfletos resulta de dividir 155 por 0,25 sem descontar os R$ 30 fixos.",
+      "D": "740 panfletos somaria 155 + 30 antes de dividir."
+    }
+  },
+  {
+    "id": "9A2.5_q008",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um computador comprado por R$ 4 000,00 sofre desvalorização linear de R$ 600,00 por ano. Após quantos anos seu valor contábil será de <strong>R$ 1 600,00</strong>?",
+    "alternativas": [
+      "2 anos",
+      "3 anos",
+      "4 anos",
+      "5 anos"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 4 000 − 600t = 1 600 => 600t = 2 400 => t = 4 anos.",
+    "explicacao_erro": "A resposta certa é 4 anos (2 400 ÷ 600 = 4).",
+    "explicacao_alternativas": {
+      "A": "Após 2 anos vale R$ 2 800.",
+      "B": "Após 3 anos vale R$ 2 200.",
+      "D": "Após 5 anos vale R$ 1 000."
+    }
+  },
+  {
+    "id": "9A2.5_q009",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A bateria de um celular estava com 85% de carga e, durante um jogo, caiu linearmente para 61% em 12 minutos. Quantos minutos ao todo (desde os 85%) levaria para a bateria chegar a <strong>25%</strong> mantendo o mesmo ritmo?",
+    "alternativas": [
+      "20 minutos",
+      "24 minutos",
+      "30 minutos",
+      "36 minutos"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Em 12 min caiu 85 − 61 = 24%, ou seja, 2% por minuto. Para cair de 85% até 25% precisa perder 60%. Tempo = 60 ÷ 2 = 30 minutos.",
+    "explicacao_erro": "A resposta certa é 30 minutos (taxa de 2% por minuto; perda de 60% => 30 min).",
+    "explicacao_alternativas": {
+      "A": "20 minutos perderia apenas 40% (chegaria a 45%).",
+      "B": "24 minutos é a queda em %, não o tempo.",
+      "D": "36 minutos perderia 72% (chegaria a 13%)."
+    }
+  },
+  {
+    "id": "9A2.5_q010",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma fábrica tem custo fixo mensal de R$ 2 400,00 e custo de produção de R$ 12,00 por camiseta. Se cada camiseta é vendida por R$ 20,00, quantas camisetas ela precisa vender no mês para <strong>não ter prejuízo nem lucro</strong> (ponto de equilíbrio)?",
+    "alternativas": [
+      "120",
+      "200",
+      "300",
+      "400"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Receita = Custo: 20x = 2 400 + 12x => 8x = 2 400 => x = 300 camisetas.",
+    "explicacao_erro": "A resposta certa é 300 camisetas (20x = 2 400 + 12x => 8x = 2 400 => x = 300).",
+    "explicacao_alternativas": {
+      "A": "120 divide 2 400 por 20, ignorando o custo variável de R$ 12.",
+      "B": "200 divide 2 400 por 12, ignorando a receita de R$ 20.",
+      "D": "400 daria lucro de R$ 800."
+    }
+  },
+  {
+    "id": "9A2.5_q011",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um estacionamento cobra R$ 12,00 pela primeira hora (ou fração) e R$ 4,00 por cada hora adicional completa além da primeira. Se um motorista ficou <strong>5 horas</strong> estacionado, quanto ele pagou?",
+    "alternativas": [
+      "R$ 20,00",
+      "R$ 60,00",
+      "R$ 32,00",
+      "R$ 28,00"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A primeira hora custa R$ 12,00. Restam 5 − 1 = 4 horas adicionais: 12 + 4 × 4 = 12 + 16 = R$ 28,00.",
+    "explicacao_erro": "A resposta certa é R$ 28,00 (12 + 4×4 = 28).",
+    "explicacao_alternativas": {
+      "A": "R$ 20,00 cobra apenas R$ 4 × 5 sem a primeira hora de R$ 12.",
+      "B": "R$ 60,00 cobra R$ 12 em todas as 5 horas.",
+      "C": "R$ 32,00 cobra 5 horas adicionais (12 + 4×5), contando a primeira hora duas vezes."
+    }
+  },
+  {
+    "id": "9A2.5_q012",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma cidade, a tarifa de água cobra R$ 35,00 fixos para consumo de até 10 m³ e, para o que exceder 10 m³, cobra R$ 6,00 por m³ adicional. Se a conta de uma família veio <strong>R$ 83,00</strong>, qual foi o consumo total em m³?",
+    "alternativas": [
+      "8 m³",
+      "13 m³",
+      "18 m³",
+      "22 m³"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Excedente pago: 83 − 35 = R$ 48,00. Volume excedente: 48 ÷ 6 = 8 m³. Consumo total: 10 + 8 = 18 m³.",
+    "explicacao_erro": "A resposta certa é 18 m³ (10 m³ da franquia + 8 m³ excedentes).",
+    "explicacao_alternativas": {
+      "A": "8 m³ é apenas o volume excedente, faltando somar os 10 m³ iniciais.",
+      "B": "13 m³ custaria 35 + 3×6 = R$ 53.",
+      "D": "22 m³ custaria 35 + 12×6 = R$ 107."
+    }
+  },
+  {
+    "id": "9A2.5_q013",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A relação entre temperatura em graus Celsius (C) e Fahrenheit (F) é uma função afim dada por F = 1,8·C + 32. Qual temperatura tem o <strong>mesmo valor numérico</strong> nas duas escalas (F = C)?",
+    "alternativas": [
+      "−32°",
+      "−40°",
+      "0°",
+      "40°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Fazendo F = C = x: x = 1,8x + 32 => −0,8x = 32 => x = −32 ÷ 0,8 = −40°.",
+    "explicacao_erro": "A resposta certa é −40° (−40 °C = −40 °F).",
+    "explicacao_alternativas": {
+      "A": "Para C = −32, F = 1,8(−32) + 32 = −25,6 ≠ −32.",
+      "C": "Para C = 0, F = 32 ≠ 0.",
+      "D": "Para C = 40, F = 72 + 32 = 104 ≠ 40."
+    }
+  },
+  {
+    "id": "9A2.5_q014",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um reservatório A tem 400 L e perde 10 L/min. Outro reservatório B tem 100 L e recebe 20 L/min. Após quantos minutos os dois estarão com o <strong>mesmo volume</strong> de água?",
+    "alternativas": [
+      "5 minutos",
+      "10 minutos",
+      "15 minutos",
+      "20 minutos"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 400 − 10t = 100 + 20t => 300 = 30t => t = 10 minutos (ambos terão 300 L).",
+    "explicacao_erro": "A resposta certa é 10 minutos (400 − 10t = 100 + 20t => t = 10).",
+    "explicacao_alternativas": {
+      "A": "Em 5 min: A = 350 L e B = 200 L.",
+      "C": "Em 15 min: A = 250 L e B = 400 L.",
+      "D": "Em 20 min: A = 200 L e B = 500 L."
+    }
+  },
+  {
+    "id": "9A2.5_q015",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma empresa de frete cobra uma taxa fixa mais um valor por quilômetro rodado (função afim). Um frete de 10 km custou R$ 65,00 e um frete de 25 km custou R$ 110,00. Quanto custará um frete de <strong>40 km</strong>?",
+    "alternativas": [
+      "R$ 145,00",
+      "R$ 155,00",
+      "R$ 175,00",
+      "R$ 185,00"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! De 10 km para 25 km (+15 km), o preço subiu R$ 110 − R$ 65 = R$ 45. Logo cada km custa 45 ÷ 15 = R$ 3,00 (taxa fixa = 65 − 30 = R$ 35). Para 40 km: 35 + 3×40 = R$ 155,00 (ou 110 + 15×3 = 155).",
+    "explicacao_erro": "A resposta certa é R$ 155,00 (R$ 35 fixo + R$ 3/km).",
+    "explicacao_alternativas": {
+      "A": "R$ 145,00 não mantém a variação de R$ 45 a cada 15 km.",
+      "C": "R$ 175,00 soma R$ 65 + R$ 110 diretamente.",
+      "D": "R$ 185,00 usa taxa de R$ 5/km."
+    }
+  }
+]

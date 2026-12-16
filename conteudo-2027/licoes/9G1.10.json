@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9G1.10_l01",
+    "habilidade": "9G1.10",
+    "titulo": "Ângulos entre retas paralelas e transversal",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Quando uma reta transversal corta duas retas paralelas, formam-se 8 ângulos divididos em apenas duas medidas: ou dois ângulos são iguais (congruentes), ou somam 180° (suplementares)."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Ângulos correspondentes e colaterais",
+        "enunciado": "Duas paralelas são cortadas por uma transversal. Um dos ângulos agudos mede 65°. Qual é a medida de um ângulo obtuso formado?",
+        "passos": [
+          "Todos os 4 ângulos agudos têm a mesma medida: [[65°]] (correspondentes, alternos ou OPV).",
+          "Qualquer ângulo obtuso é suplementar ao agudo, ou seja, soma [[180°]] com ele.",
+          "Calculamos: 180° − 65° = [[115°]].",
+          "Resposta: 115°."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Equação com alternos internos",
+        "enunciado": "Dois ângulos alternos internos entre paralelas medem (3x + 10)° e (5x − 30)°. Calcule x.",
+        "passos": [
+          "Ângulos alternos internos (formato de 'Z') são [[iguais]].",
+          "Igualamos as expressões: 5x − 30 = 3x + 10 → 2x = [[40]].",
+          "Dividimos por 2: x = [[20]]°.",
+          "Resposta: x = 20 (cada ângulo mede 70°)."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Igualar ângulos colaterais (que estão do mesmo lado da transversal, um agudo e um obtuso) em vez de somar para 180°.",
+        "certo": "Correspondentes e alternos (internos ou externos) são IGUAIS. Colaterais (internos ou externos) são SUPLEMENTARES (somam 180°)."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Duas retas paralelas cortadas por uma transversal formam dois ângulos <strong>colaterais internos</strong> medindo <strong>x</strong> e <strong>112°</strong>. Qual é o valor de <em>x</em>?",
+          "alternativas": [
+            "112°",
+            "68°",
+            "78°",
+            "22°"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! Ângulos colaterais internos são suplementares: x + 112° = 180° → x = 68°.",
+          "explicacao_erro": "A resposta certa é 68°, pois colaterais internos somam 180°.",
+          "explicacao_alternativas": {
+            "A": "112° seria se fossem alternos ou correspondentes; colaterais internos somam 180°.",
+            "C": "180 − 112 = 68, não 78.",
+            "D": "112° − 90° = 22°, mas a soma é 180° (raso), não 90° (reto)."
+          }
+        },
+        "dica": "Ângulos colaterais internos ficam do mesmo lado da transversal e dentro das paralelas: eles somam 180°."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Correspondentes (mesma posição em cada cruzamento): são congruentes (iguais).",
+        "Alternos internos ou externos (lados opostos da transversal): são congruentes.",
+        "Colaterais internos ou externos (mesmo lado da transversal): são suplementares (soma = 180°).",
+        "Regra visual rápida: entre paralelas, todos os agudos são iguais e todos os obtusos são iguais."
+      ],
+      "exemplo": {
+        "enunciado": "Se dois alternos externos medem 2x e 80°, quanto vale x?",
+        "resposta": "Alternos são iguais: 2x = 80° → x = 40°."
+      },
+      "cuidado": "Essas relações só valem quando as duas retas cortadas pela transversal são realmente PARALELAS."
+    },
+    "leia_mais": [
+      "O estudo das retas paralelas cortadas por transversais foi fundamental para que o matemático grego Eratóstenes calculasse, há mais de 2.200 anos, o tamanho aproximado da circunferência da Terra usando apenas a sombra de uma haste em Alexandria e o Sol a pino em Siena.",
+      "Em problemas com 'bico' (uma linha quebrada entre duas paralelas), um truque clássico é traçar uma terceira reta paralela passando exatamente pelo vértice do bico, dividindo o ângulo em duas partes ligadas por alternos internos."
+    ]
+  }
+]

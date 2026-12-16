@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9A1.7_q001",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quais são as soluções reais da equação <strong>x² − 36 = 0</strong>?",
+    "alternativas": [
+      "6 apenas",
+      "−18 e 18",
+      "−6 e 6",
+      "0 e 6"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! x² = 36 => x = ±√36 => x = −6 ou x = 6.",
+    "explicacao_erro": "A resposta certa é −6 e 6.",
+    "explicacao_alternativas": {
+      "A": "Esqueceu a raiz negativa (−6)² = 36.",
+      "B": "Dividiu 36 por 2 em vez de extrair a raiz quadrada.",
+      "D": "0² − 36 = −36 ≠ 0."
+    }
+  },
+  {
+    "id": "9A1.7_q002",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quais são as raízes da equação incompleta <strong>x² − 9x = 0</strong>?",
+    "alternativas": [
+      "−3 e 3",
+      "9 apenas",
+      "0 e −9",
+      "0 e 9"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Fatorando x(x − 9) = 0, obtemos x = 0 ou x − 9 = 0 => x = 9.",
+    "explicacao_erro": "A resposta certa é 0 e 9.",
+    "explicacao_alternativas": {
+      "A": "Seriam as raízes de x² − 9 = 0, não de x² − 9x = 0.",
+      "B": "Falta a raiz x = 0.",
+      "C": "Para x = −9, (−9)² − 9(−9) = 162 ≠ 0."
+    }
+  },
+  {
+    "id": "9A1.7_q003",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor do discriminante <strong>Δ</strong> da equação <strong>x² − 6x + 5 = 0</strong>?",
+    "alternativas": [
+      "36",
+      "26",
+      "16",
+      "56"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Δ = b² − 4ac = (−6)² − 4(1)(5) = 36 − 20 = 16.",
+    "explicacao_erro": "A resposta certa é 16 (36 − 20 = 16).",
+    "explicacao_alternativas": {
+      "A": "36 é apenas b², faltando subtrair 4ac.",
+      "B": "26 não corresponde a 36 − 20.",
+      "D": "56 soma 36 + 20 em vez de subtrair."
+    }
+  },
+  {
+    "id": "9A1.7_q004",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva a equação <strong>x² − 5x + 4 = 0</strong>:",
+    "alternativas": [
+      "S = {−1, 4}",
+      "S = {−1, −4}",
+      "S = {2, 2}",
+      "S = {1, 4}"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Δ = 25 − 16 = 9 => x = (5 ± 3)/2 => x₁ = 4 e x₂ = 1.",
+    "explicacao_erro": "A resposta certa é S = {1, 4}.",
+    "explicacao_alternativas": {
+      "A": "O produto (−1)×4 = −4 ≠ +4.",
+      "B": "Para x = −1, 1 + 5 + 4 = 10 ≠ 0.",
+      "C": "Para x = 2, 4 − 10 + 4 = −2 ≠ 0."
+    }
+  },
+  {
+    "id": "9A1.7_q005",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas raízes reais distintas possui a equação <strong>x² + 2x + 5 = 0</strong>?",
+    "alternativas": [
+      "Nenhuma raiz real",
+      "1 raiz real",
+      "2 raízes reais",
+      "Infinitas raízes"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Δ = 2² − 4(1)(5) = 4 − 20 = −16 < 0. Como Δ é negativo, não existe raiz real.",
+    "explicacao_erro": "A resposta certa é Nenhuma raiz real (Δ = −16 < 0).",
+    "explicacao_alternativas": {
+      "B": "1 raiz real ocorre quando Δ = 0.",
+      "C": "2 raízes reais ocorrem quando Δ > 0.",
+      "D": "Equação do 2º grau tem no máximo 2 raízes."
+    }
+  },
+  {
+    "id": "9A1.7_q006",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quais são as raízes da equação <strong>2x² − 18 = 0</strong>?",
+    "alternativas": [
+      "−9 e 9",
+      "−3 e 3",
+      "0 e 3",
+      "−6 e 6"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 2x² = 18 => x² = 9 => x = ±3.",
+    "explicacao_erro": "A resposta certa é −3 e 3.",
+    "explicacao_alternativas": {
+      "A": "9 é o valor de x², faltando extrair a raiz quadrada.",
+      "C": "Para x = 0, −18 ≠ 0.",
+      "D": "Para x = 6, 2(36) − 18 = 54 ≠ 0."
+    }
+  },
+  {
+    "id": "9A1.7_q007",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva a equação <strong>x² + 2x − 15 = 0</strong>:",
+    "alternativas": [
+      "S = {3, 5}",
+      "S = {−3, 5}",
+      "S = {−5, 3}",
+      "S = {−5, −3}"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Δ = 4 − 4(1)(−15) = 64 => x = (−2 ± 8)/2 => x₁ = 3 e x₂ = −5.",
+    "explicacao_erro": "A resposta certa é S = {−5, 3}.",
+    "explicacao_alternativas": {
+      "A": "O produto 3×5 = +15 ≠ −15.",
+      "B": "A soma de −3 e 5 é +2, mas −b = −2.",
+      "D": "O produto (−5)×(−3) = +15 ≠ −15."
+    }
+  },
+  {
+    "id": "9A1.7_q008",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o conjunto solução da equação <strong>2x² − 5x + 2 = 0</strong>?",
+    "alternativas": [
+      "S = {1/2, 4}",
+      "S = {−1/2, −2}",
+      "S = {1, 2}",
+      "S = {1/2, 2}"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Δ = 25 − 4(2)(2) = 9 => x = (5 ± 3)/4 => x₁ = 8/4 = 2 e x₂ = 2/4 = 1/2.",
+    "explicacao_erro": "A resposta certa é S = {1/2, 2}.",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de dividir por 2a = 4 na raiz maior.",
+      "B": "Sinais trocados.",
+      "C": "Para x = 1, 2 − 5 + 2 = −1 ≠ 0."
+    }
+  },
+  {
+    "id": "9A1.7_q009",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A equação <strong>x² − 8x + 16 = 0</strong> possui:",
+    "alternativas": [
+      "duas raízes reais iguais a 4.",
+      "duas raízes reais distintas: −4 e 4.",
+      "nenhuma raiz real.",
+      "raízes 2 e 8."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Δ = (−8)² − 4(1)(16) = 64 − 64 = 0. Logo x = 8 ÷ 2 = 4 (raiz dupla, pois (x − 4)² = 0).",
+    "explicacao_erro": "A resposta certa é: duas raízes reais iguais a 4.",
+    "explicacao_alternativas": {
+      "B": "Para x = −4, 16 + 32 + 16 = 64 ≠ 0.",
+      "C": "Δ = 0 garante raiz real, não negativa.",
+      "D": "2 + 8 = 10 ≠ 8."
+    }
+  },
+  {
+    "id": "9A1.7_q010",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quais são as raízes da equação <strong>3x² + 12x = 0</strong>?",
+    "alternativas": [
+      "0 e 4",
+      "0 e −4",
+      "−4 e 4",
+      "0 e −12"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Colocando 3x em evidência: 3x(x + 4) = 0 => x = 0 ou x = −4.",
+    "explicacao_erro": "A resposta certa é 0 e −4.",
+    "explicacao_alternativas": {
+      "A": "Para x = 4, 3(16) + 48 = 96 ≠ 0.",
+      "C": "−4 e 4 seriam raízes de x² − 16 = 0.",
+      "D": "Esqueceu de dividir 12 por 3."
+    }
+  },
+  {
+    "id": "9A1.7_q011",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva a equação <strong>(x − 3)² = 16</strong>:",
+    "alternativas": [
+      "S = {7}",
+      "S = {−1, 7}",
+      "S = {−7, 1}",
+      "S = {1, 7}"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Extraindo a raiz dos dois lados: x − 3 = ±4. Se x − 3 = 4 => x = 7. Se x − 3 = −4 => x = −1.",
+    "explicacao_erro": "A resposta certa é S = {−1, 7}.",
+    "explicacao_alternativas": {
+      "A": "Esqueceu o caso negativo x − 3 = −4.",
+      "C": "Trocou os sinais das raízes.",
+      "D": "Para x = 1, (1 − 3)² = 4 ≠ 16."
+    }
+  },
+  {
+    "id": "9A1.7_q012",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a <strong>soma das raízes</strong> da equação <strong>3x² − 15x + 12 = 0</strong>?",
+    "alternativas": [
+      "4",
+      "5",
+      "12",
+      "15"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Pela relação de Girard (Soma = −b / a): S = −(−15) / 3 = 5. (Conferindo: as raízes são 1 e 4, e 1 + 4 = 5.)",
+    "explicacao_erro": "A resposta certa é 5 (S = −b/a = 15/3 = 5).",
+    "explicacao_alternativas": {
+      "A": "4 é o produto das raízes (c/a = 12/3 = 4), não a soma.",
+      "C": "12 é o coeficiente c.",
+      "D": "15 esqueceu de dividir por a = 3."
+    }
+  },
+  {
+    "id": "9A1.7_q013",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>x = 3</strong> é uma das raízes da equação <strong>x² − kx + 12 = 0</strong>, qual é o valor de k e qual é a outra raiz?",
+    "alternativas": [
+      "k = 7 e outra raiz = −4",
+      "k = −7 e outra raiz = 4",
+      "k = 7 e outra raiz = 4",
+      "k = 12 e outra raiz = 9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Substituindo x = 3: 9 − 3k + 12 = 0 => 3k = 21 => k = 7. Como o produto é 12 e uma raiz é 3, a outra raiz é 12 ÷ 3 = 4.",
+    "explicacao_erro": "A resposta certa é k = 7 e outra raiz = 4.",
+    "explicacao_alternativas": {
+      "A": "3 × (−4) = −12 ≠ +12.",
+      "B": "Para k = −7, x = 3 dá 9 + 21 + 12 = 42 ≠ 0.",
+      "D": "Para k = 12, x = 3 dá 9 − 36 + 12 = −15 ≠ 0."
+    }
+  },
+  {
+    "id": "9A1.7_q014",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva a equação <strong>x(x + 1) = 2(x + 6)</strong>:",
+    "alternativas": [
+      "S = {−2, 6}",
+      "S = {−4, 3}",
+      "S = {2, 6}",
+      "S = {−3, 4}"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! x² + x = 2x + 12 => x² − x − 12 = 0. Δ = 1 + 48 = 49 => x = (1 ± 7)/2 => x₁ = 4 e x₂ = −3.",
+    "explicacao_erro": "A resposta certa é S = {−3, 4}.",
+    "explicacao_alternativas": {
+      "A": "Para x = 6, 6(7) = 42 ≠ 2(12) = 24.",
+      "B": "Sinais trocados: para x = 3, 3(4) = 12 ≠ 2(9) = 18.",
+      "C": "Para x = 2, 2(3) = 6 ≠ 2(8) = 16."
+    }
+  },
+  {
+    "id": "9A1.7_q015",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para que a equação <strong>x² − 4x + m = 0</strong> tenha duas raízes reais e distintas, qual condição o valor de m deve satisfazer?",
+    "alternativas": [
+      "m < 4",
+      "m > 4",
+      "m = 4",
+      "m < 16"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Precisamos de Δ > 0: (−4)² − 4(1)(m) > 0 => 16 − 4m > 0 => 16 > 4m => m < 4.",
+    "explicacao_erro": "A resposta certa é m < 4 (16 − 4m > 0 => m < 4).",
+    "explicacao_alternativas": {
+      "B": "m > 4 torna Δ < 0 (sem raízes reais).",
+      "C": "m = 4 torna Δ = 0 (apenas uma raiz real dupla).",
+      "D": "Para m = 5 (< 16), Δ = 16 − 20 = −4 < 0."
+    }
+  }
+]

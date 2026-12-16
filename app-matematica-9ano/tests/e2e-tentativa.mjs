@@ -22,7 +22,7 @@ for (let i = 0; i < 30 && await page.locator('[data-formato]').count(); i++) {
   await P.responder(!errar);
   if (errar) ok(await page.locator('#tentar-de-novo').count() === 0, 'missão: sem nova tentativa');
   await page.click('#proxima');
-  await page.waitForTimeout(150);
+  await page.waitForTimeout(500);
 }
 await page.waitForTimeout(500);
 

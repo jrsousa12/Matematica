@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9A2.2_q001",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor numérico da expressão <strong>4x + 7</strong> quando <strong>x = 3</strong>?",
+    "alternativas": [
+      "50",
+      "14",
+      "19",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 4·3 + 7 = 12 + 7 = 19.",
+    "explicacao_erro": "A resposta certa é 19, pois 4·3 = 12 e 12 + 7 = 19.",
+    "explicacao_alternativas": {
+      "A": "x não se junta como algarismo formando 43.",
+      "B": "4x significa 4 vezes x (4·3 = 12), não 4 + 3.",
+      "D": "Faltou somar 7 após multiplicar 4 por 3."
+    }
+  },
+  {
+    "id": "9A2.2_q002",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para <strong>a = 5</strong> e <strong>b = 2</strong>, quanto vale a expressão <strong>3a − 2b</strong>?",
+    "alternativas": [
+      "19",
+      "13",
+      "1",
+      "11"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3·5 − 2·2 = 15 − 4 = 11.",
+    "explicacao_erro": "A resposta certa é 11: 3·5 = 15 e 2·2 = 4; 15 − 4 = 11.",
+    "explicacao_alternativas": {
+      "A": "A operação entre os termos é subtração, não soma.",
+      "B": "2·2 = 4, não 2.",
+      "C": "3·5 − 2·2 = 15 − 4 = 11."
+    }
+  },
+  {
+    "id": "9A2.2_q003",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um aplicativo de transporte cobra uma corrida pela fórmula <strong>P = 5 + 2,5·d</strong>, em que <em>P</em> é o preço em reais e <em>d</em> é a distância em quilômetros. Quanto custa uma corrida de <strong>8 km</strong>?",
+    "alternativas": [
+      "R$ 20,00",
+      "R$ 60,00",
+      "R$ 25,00",
+      "R$ 15,50"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! P = 5 + 2,5·8 = 5 + 20 = R$ 25,00.",
+    "explicacao_erro": "A resposta certa é R$ 25,00, pois 2,5·8 = 20 e 5 + 20 = 25.",
+    "explicacao_alternativas": {
+      "A": "Faltou somar a taxa fixa de R$ 5,00.",
+      "B": "Multiplicamos 2,5 por 8 antes de somar 5 (não fazemos (5 + 2,5)·8).",
+      "D": "2,5 × 8 = 20, não 10,5."
+    }
+  },
+  {
+    "id": "9A2.2_q004",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>x² − 4x + 1</strong> quando <strong>x = −2</strong>?",
+    "alternativas": [
+      "−11",
+      "−3",
+      "5",
+      "13"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (−2)² − 4·(−2) + 1 = 4 + 8 + 1 = 13.",
+    "explicacao_erro": "A resposta certa é 13: (−2)² = 4 e −4·(−2) = +8, logo 4 + 8 + 1 = 13.",
+    "explicacao_alternativas": {
+      "A": "Atenção aos sinais: (−2)² = +4 e −4·(−2) = +8.",
+      "B": "−4·(−2) resulta em +8, não −8.",
+      "C": "(−2)² = +4, então 4 + 8 + 1 = 13."
+    }
+  },
+  {
+    "id": "9A2.2_q005",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O lucro mensal <em>L</em> (em reais) de uma barraca de lanches é dado por <strong>L = 12·q − 350</strong>, onde <em>q</em> é a quantidade de lanches vendidos. Se em um mês foram vendidos <strong>45 lanches</strong>, qual foi o lucro?",
+    "alternativas": [
+      "R$ 190,00",
+      "R$ 540,00",
+      "R$ 890,00",
+      "R$ 180,00"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! L = 12·45 − 350 = 540 − 350 = R$ 190,00.",
+    "explicacao_erro": "A resposta certa é R$ 190,00, pois 12·45 = 540 e 540 − 350 = 190.",
+    "explicacao_alternativas": {
+      "B": "540 é a receita bruta; faltou descontar o custo fixo de 350.",
+      "C": "O 350 é subtraído (custo), não somado.",
+      "D": "540 − 350 = 190, não 180."
+    }
+  },
+  {
+    "id": "9A2.2_q006",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule o valor numérico de <strong><span class=\"frac\"><span>m² + n</span><span>2</span></span></strong> para <strong>m = 4</strong> e <strong>n = −6</strong>.",
+    "alternativas": [
+      "11",
+      "5",
+      "1",
+      "−5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! (4² + (−6))/2 = (16 − 6)/2 = 10/2 = 5.",
+    "explicacao_erro": "A resposta certa é 5: 4² = 16, 16 − 6 = 10 e 10 ÷ 2 = 5.",
+    "explicacao_alternativas": {
+      "A": "Como n = −6, somamos −6 (subtraímos 6), e não +6.",
+      "C": "4² = 16, não 8.",
+      "D": "16 − 6 = +10 (positivo), logo 10/2 = 5."
+    }
+  },
+  {
+    "id": "9A2.2_q007",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A energia cinética de um corpo é dada por <strong>E = <span class=\"frac\"><span>m·v²</span><span>2</span></span></strong>. Qual é o valor de <em>E</em> quando <strong>m = 4</strong> e <strong>v = 5</strong>?",
+    "alternativas": [
+      "20",
+      "100",
+      "50",
+      "200"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! E = (4·5²)/2 = (4·25)/2 = 100/2 = 50.",
+    "explicacao_erro": "A resposta certa é 50: primeiro elevamos v ao quadrado (5² = 25), depois (4·25)/2 = 50.",
+    "explicacao_alternativas": {
+      "A": "Faltou elevar v = 5 ao quadrado.",
+      "B": "Faltou dividir o resultado por 2.",
+      "D": "Não multiplicamos 4·5 antes de elevar ao quadrado; apenas v está ao quadrado."
+    }
+  },
+  {
+    "id": "9A2.2_q008",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para <strong>x = <span class=\"frac\"><span>1</span><span>2</span></span></strong> e <strong>y = −<span class=\"frac\"><span>1</span><span>3</span></span></strong>, qual é o valor de <strong>6x − 9y</strong>?",
+    "alternativas": [
+      "6",
+      "0",
+      "−6",
+      "3"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 6·(1/2) − 9·(−1/3) = 3 − (−3) = 3 + 3 = 6.",
+    "explicacao_erro": "A resposta certa é 6, pois 6·(1/2) = 3 e −9·(−1/3) = +3.",
+    "explicacao_alternativas": {
+      "B": "Atenção ao sinal duplo: −9·(−1/3) = +3, então 3 + 3 = 6.",
+      "C": "Ambos os termos resultam em +3.",
+      "D": "3 é apenas o valor da primeira parcela (6x)."
+    }
+  },
+  {
+    "id": "9A2.2_q009",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Considere a expressão <strong><span class=\"frac\"><span>x² − y²</span><span>x − y</span></span></strong>. Calculando seu valor para <strong>x = 5</strong> e <strong>y = −3</strong>, obtemos:",
+    "alternativas": [
+      "8",
+      "4",
+      "16",
+      "2"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Numerador: 5² − (−3)² = 25 − 9 = 16. Denominador: 5 − (−3) = 8. Divisão: 16/8 = 2 (que também é x + y = 5 − 3 = 2).",
+    "explicacao_erro": "A resposta certa é 2: (25 − 9) / (5 + 3) = 16 / 8 = 2.",
+    "explicacao_alternativas": {
+      "A": "8 é apenas o denominador 5 − (−3).",
+      "B": "(−3)² = +9, portanto o numerador é 25 − 9 = 16.",
+      "C": "16 é apenas o numerador; faltou dividir por 8."
+    }
+  },
+  {
+    "id": "9A2.2_q010",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A nota final <em>N</em> de um concurso é calculada por <strong>N = <span class=\"frac\"><span>3·P + 2·R</span><span>5</span></span></strong>, onde <em>P</em> é a nota da prova objetiva e <em>R</em> é a nota da redação. Se um candidato tirou <strong>P = 7,5</strong> e <strong>R = 8,5</strong>, sua nota final foi:",
+    "alternativas": [
+      "8,0",
+      "7,9",
+      "8,1",
+      "7,8"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! N = (3·7,5 + 2·8,5)/5 = (22,5 + 17)/5 = 39,5/5 = 7,9.",
+    "explicacao_erro": "A resposta certa é 7,9: (22,5 + 17) ÷ 5 = 39,5 ÷ 5 = 7,9.",
+    "explicacao_alternativas": {
+      "A": "8,0 seria a média simples (7,5 + 8,5)/2, mas a prova objetiva tem peso 3 e a redação peso 2.",
+      "C": "39,5 ÷ 5 = 7,9, não 8,1.",
+      "D": "3·7,5 = 22,5 e 2·8,5 = 17,0; a soma é 39,5."
+    }
+  },
+  {
+    "id": "9A2.2_q011",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule o valor numérico da expressão <strong>5x − 3</strong> para <strong>x = 6</strong>.",
+    "resposta": "27",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Você calculou 5·6 = 30, mas esqueceu de subtrair 3."
+      },
+      {
+        "resposta": "15",
+        "motivo": "Multiplicamos 5 por 6 primeiro (30), e só depois subtraímos 3."
+      }
+    ],
+    "explicacao_acerto": "Correto! 5·6 − 3 = 30 − 3 = 27.",
+    "explicacao_erro": "Substituindo x = 6: 5·6 − 3 = 30 − 3 = 27."
+  },
+  {
+    "id": "9A2.2_q012",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule o valor numérico de <strong>a² + 3b</strong> quando <strong>a = −4</strong> e <strong>b = 2</strong>.",
+    "resposta": "22",
+    "erros_previstos": [
+      {
+        "resposta": "-10",
+        "motivo": "Como a = −4, usamos parênteses: (−4)² = +16, e não −16."
+      },
+      {
+        "resposta": "14",
+        "motivo": "(−4)² = 16 e 3·2 = 6; somando, temos 16 + 6 = 22."
+      }
+    ],
+    "explicacao_acerto": "Correto! (−4)² + 3·2 = 16 + 6 = 22.",
+    "explicacao_erro": "(−4)² = 16 e 3·2 = 6, logo 16 + 6 = 22."
+  },
+  {
+    "id": "9A2.2_q013",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A área de um trapézio é calculada por <strong>A = <span class=\"frac\"><span>(B + b)·h</span><span>2</span></span></strong>. Se <strong>B = 10,5</strong>, <strong>b = 5,5</strong> e <strong>h = 4</strong>, qual é o valor de <em>A</em>?",
+    "resposta": "32",
+    "erros_previstos": [
+      {
+        "resposta": "64",
+        "motivo": "64 é (B + b)·h; faltou dividir por 2."
+      },
+      {
+        "resposta": "21",
+        "motivo": "Some B + b entre parênteses primeiro: 10,5 + 5,5 = 16; depois (16·4)/2 = 32."
+      }
+    ],
+    "explicacao_acerto": "Correto! A = (10,5 + 5,5)·4 / 2 = 16·4 / 2 = 64 / 2 = 32.",
+    "explicacao_erro": "(10,5 + 5,5) = 16; multiplicando por 4 dá 64 e dividindo por 2 dá 32."
+  },
+  {
+    "id": "9A2.2_q014",
+    "habilidade": "9A2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"O valor numérico da expressão 2x + 1 para x = 0 é igual a 1.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! 2·0 + 1 = 0 + 1 = 1.",
+    "explicacao_erro": "A afirmação é verdadeira: substituindo x = 0, temos 2·0 + 1 = 1."
+  },
+  {
+    "id": "9A2.2_q015",
+    "habilidade": "9A2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Para x = −1, o valor numérico de x² + x é igual a 2.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa, pois (−1)² + (−1) = 1 − 1 = 0.",
+    "explicacao_erro": "A afirmação é falsa: (−1)² = 1 e 1 + (−1) = 0."
+  }
+]

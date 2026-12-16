@@ -21,7 +21,7 @@ const texto = () => page.locator('body').innerText();
 async function responderProva(P, acertar) {
   let acertos = 0;
   for (let i = 0; i < 45; i++) {
-    await P.page.waitForTimeout(200);
+    await P.page.waitForTimeout(700); // folga: com o banco maior a tela demora mais a trocar de questão
     if (!(await P.page.locator('[data-formato]').count())) break;
     ok((await P.page.locator('.feedback').count()) === 0, `simulado não corrige na hora (questão ${i + 1})`);
     if (i === 0) ok((await P.page.locator('.modo-prova').count()) === 1, 'simulado em modo prova (sóbrio)');

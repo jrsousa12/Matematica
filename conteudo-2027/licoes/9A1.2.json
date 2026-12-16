@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9A1.2_l01",
+    "habilidade": "9A1.2",
+    "titulo": "Modelar problemas com equação, inequação ou sistema",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Modelar um problema é traduzir frases do português para a linguagem algébrica, escolhendo letras para o que é desconhecido e usando =, <, >, ≤ ou ≥."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Traduzindo para equação ou inequação",
+        "enunciado": "Um estacionamento cobra R$ 8,00 fixos mais R$ 3,00 por hora. Lucas quer gastar no máximo R$ 26,00. Qual sentença modela o problema?",
+        "passos": [
+          "Chamamos de x o número de horas estacionadas.",
+          "O valor total pago é [[8 + 3x]].",
+          "'No máximo R$ 26,00' significa menor ou igual a 26 ([[≤]] 26).",
+          "Resposta: 8 + 3x ≤ 26."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Montando um sistema de equações",
+        "enunciado": "Em um pacote há 20 moedas, entre moedas de R$ 0,50 (x) e R$ 1,00 (y), totalizando R$ 14,00. Monte o sistema.",
+        "passos": [
+          "A quantidade total de moedas gera a 1ª equação: [[x + y = 20]].",
+          "O valor total em reais gera a 2ª equação: [[0,50x + 1,00y = 14]].",
+          "Resposta: { x + y = 20 ; 0,5x + y = 14 }."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Trocar 'no máximo' por < (estritamente menor) ou 'pelo menos' por > (estritamente maior), ou somar quantidades diferentes na mesma equação.",
+        "certo": "'No máximo' inclui o valor (≤) e 'pelo menos' também (≥). Em sistemas, separe uma equação para quantidade e outra para valor ou peso."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "O dobro de um número <em>x</em> somado com 7 é igual ao próprio número aumentado de 19. Qual equação representa essa situação?",
+          "alternativas": [
+            "2(x + 7) = x + 19",
+            "2x + 7 = x + 19",
+            "x² + 7 = x + 19",
+            "2x + 7 = 19"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! 'O dobro de x' é 2x; 'somado com 7' dá 2x + 7; 'igual ao próprio número aumentado de 19' dá x + 19.",
+          "explicacao_erro": "A resposta certa é 2x + 7 = x + 19.",
+          "explicacao_alternativas": {
+            "A": "2(x + 7) seria o dobro da soma de x com 7.",
+            "C": "x² é o quadrado do número, não o dobro.",
+            "D": "Faltou incluir 'o próprio número' (x) no lado direito."
+          }
+        },
+        "dica": "Leia por partes: 'dobro de x' = 2x, 'aumentado de 19' = x + 19."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Dobro = 2x; triplo = 3x; metade = x/2; consecutivo = x + 1.",
+        "Igualdade (=) aparece em 'equivale', 'totaliza', 'resulta em'.",
+        "Desigualdades: 'no máximo' (≤), 'pelo menos' (≥), 'mais que' (>), 'menos que' (<).",
+        "Em sistemas com 2 incógnitas, cada informação independente gera uma equação."
+      ],
+      "exemplo": {
+        "enunciado": "A soma de dois números consecutivos é 35.",
+        "resposta": "x + (x + 1) = 35."
+      },
+      "cuidado": "Diferencie 'o dobro da soma' 2(x + y) de 'a soma do dobro' 2x + y."
+    },
+    "leia_mais": [
+      "Na prática profissional, antes de fazer qualquer conta no computador, engenheiros, economistas e programadores precisam construir o modelo matemático do problema — ou seja, escrever as equações ou inequações que representam as regras e limites da situação real.",
+      "Um ótimo hábito ao montar um sistema é conferir as unidades de medida de cada equação: se a equação 1 soma 'pessoas + pessoas = total de pessoas', a equação 2 deve somar 'reais + reais = total em reais', nunca misturando pessoas com reais."
+    ]
+  }
+]

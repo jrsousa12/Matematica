@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9G1.7_l01",
+    "habilidade": "9G1.7",
+    "titulo": "Reconhecer polígonos semelhantes",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Dois polígonos são semelhantes quando têm a mesma forma, mesmo em tamanhos diferentes. Para isso, os ângulos correspondentes são iguais e os lados correspondentes são proporcionais."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Verificando semelhança entre retângulos",
+        "enunciado": "Um retângulo A mede 4 cm por 6 cm e um retângulo B mede 8 cm por 12 cm. Eles são semelhantes?",
+        "passos": [
+          "Os dois retângulos têm todos os ângulos internos iguais a [[90°]].",
+          "Calculamos a razão entre os lados correspondentes: 8 ÷ 4 = [[2]] e 12 ÷ 6 = [[2]].",
+          "Como a razão k = 2 é constante e os ângulos são iguais, os polígonos são semelhantes.",
+          "Resposta: Sim, são semelhantes com razão de semelhança k = 2."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Caso especial dos triângulos (AA)",
+        "enunciado": "Um triângulo tem ângulos de 40° e 70°. Outro triângulo tem ângulos de 40° e 70°. Eles são semelhantes?",
+        "passos": [
+          "Em qualquer triângulo, a soma dos ângulos internos é 180°, então o terceiro ângulo mede 180° − 40° − 70° = [[70°]].",
+          "Pelo critério Ângulo-Ângulo ([[AA]]), basta ter dois ângulos correspondentes iguais para os triângulos serem semelhantes.",
+          "Logo, os lados correspondentes serão automaticamente proporcionais.",
+          "Resposta: Sim, os dois triângulos são semelhantes pelo critério AA."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que dois retângulos quaisquer ou dois losangos quaisquer são sempre semelhantes.",
+        "certo": "Retângulos têm ângulos iguais, mas precisam de lados proporcionais. Polígonos regulares com o mesmo número de lados são sempre semelhantes."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual par de figuras é <strong>sempre</strong> semelhante entre si, independentemente do tamanho?",
+          "alternativas": [
+            "Dois retângulos quaisquer",
+            "Dois triângulos isósceles quaisquer",
+            "Dois quadrados quaisquer",
+            "Dois losangos quaisquer"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! Todos os quadrados têm ângulos de 90° e seus 4 lados iguais mantêm a mesma razão entre si.",
+          "explicacao_erro": "A resposta certa é Dois quadrados quaisquer, pois são polígonos regulares de 4 lados.",
+          "explicacao_alternativas": {
+            "A": "Um retângulo 2×4 e outro 2×10 não têm lados proporcionais.",
+            "B": "Um triângulo isósceles pode ser bem agudo ou bem aberto, mudando os ângulos.",
+            "D": "Dois losangos podem ter ângulos internos diferentes (ex.: 60° e 40°)."
+          }
+        },
+        "dica": "Procure a figura em que todos os ângulos são fixos e todos os lados têm a mesma medida."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Polígonos semelhantes: ângulos correspondentes congruentes e lados correspondentes proporcionais.",
+        "A razão constante k entre lados correspondentes chama-se razão de semelhança.",
+        "Critérios de semelhança de triângulos: AA (dois ângulos), LAL e LLL.",
+        "Polígonos regulares com o mesmo número de lados (ex.: quadrados, triângulos equiláteros) são sempre semelhantes."
+      ],
+      "exemplo": {
+        "enunciado": "Um quadrado de lado 3 cm e outro de lado 9 cm são semelhantes?",
+        "resposta": "Sim, pois todos os ângulos são 90° e a razão é 9 ÷ 3 = 3."
+      },
+      "cuidado": "Na ampliação ou redução (homotetia), os ângulos NÃO aumentam nem diminuem; eles permanecem iguais."
+    },
+    "leia_mais": [
+      "Quando ampliamos ou reduzimos uma fotografia sem distorcê-la, estamos aplicando uma semelhança geométrica (ou homotetia). As proporções entre largura e altura se mantêm exatas.",
+      "Em mapas e plantas arquitetônicas, a escala (por exemplo, 1 : 100) é justamente a razão de semelhança entre o desenho e a construção real."
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9A1.7_l01",
+    "habilidade": "9A1.7",
+    "titulo": "Resolver equação do 2º grau",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Para resolver ax² + bx + c = 0, usamos Bhaskara: Δ = b² − 4ac e x = (−b ± √Δ) / (2a). Se b = 0 ou c = 0, isolar ou fatorar é mais rápido."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Equação incompleta (b = 0 e c = 0)",
+        "enunciado": "Resolva as equações: (a) x² − 25 = 0 e (b) x² − 6x = 0.",
+        "passos": [
+          "Em (a): isolamos x² = 25 => x = ±√25 = [[±5]] (raízes −5 e 5).",
+          "Em (b): colocamos x em evidência: x(x − 6) = 0.",
+          "Igualamos cada fator a zero: x = [[0]] ou x − 6 = 0 => x = [[6]].",
+          "Resposta: (a) S = {−5, 5}; (b) S = {0, 6}."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Equação completa com Bhaskara",
+        "enunciado": "Resolva a equação x² − 5x + 6 = 0.",
+        "passos": [
+          "Identificamos a = 1, b = −5 e c = 6.",
+          "Calculamos o discriminante: Δ = (−5)² − 4(1)(6) = 25 − 24 = [[1]].",
+          "Aplicamos Bhaskara: x = (5 ± √1) / 2 = (5 ± 1) / 2.",
+          "As raízes são x₁ = (5 + 1)/2 = [[3]] e x₂ = (5 − 1)/2 = [[2]].",
+          "Resposta: S = {2, 3}."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Esquecer o sinal negativo de b ao calcular (−b), ou esquecer que x² = k (com k > 0) tem DUAS soluções (+√k e −√k).",
+        "certo": "Se b é negativo, −b fica positivo! E conforme o discriminante Δ: Δ > 0 dá 2 raízes reais; Δ = 0 dá 1 raiz real (dupla); Δ < 0 não tem raiz real."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Quais são as raízes reais da equação <strong>x² − 7x + 10 = 0</strong>?",
+          "alternativas": [
+            "−2 e −5",
+            "2 e 5",
+            "1 e 10",
+            "−2 e 5"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! Δ = (−7)² − 4(1)(10) = 49 − 40 = 9. Logo x = (7 ± 3)/2 => x₁ = 5 e x₂ = 2. (Confira: soma = 7, produto = 10.)",
+          "explicacao_erro": "A resposta certa é 2 e 5.",
+          "explicacao_alternativas": {
+            "A": "−2 + (−5) = −7, mas a soma das raízes aqui é +7.",
+            "C": "1 + 10 = 11 ≠ 7.",
+            "D": "Produto (−2)×5 = −10 ≠ +10."
+          }
+        },
+        "dica": "Calcule Δ = (−7)² − 4·1·10 = 9 e depois x = (7 ± 3) ÷ 2."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Discriminante: Δ = b² − 4ac. Se Δ > 0 (2 raízes); Δ = 0 (1 raiz); Δ < 0 (sem raízes reais).",
+        "Bhaskara: x = (−b ± √Δ) ÷ (2a).",
+        "Soma e Produto (quando a = 1): S = x₁ + x₂ = −b e P = x₁ · x₂ = c.",
+        "Incompleta ax² + c = 0: isole x². Incompleta ax² + bx = 0: fatore x(ax + b) = 0."
+      ],
+      "exemplo": {
+        "enunciado": "Quantas raízes reais tem x² + 4x + 5 = 0?",
+        "resposta": "Δ = 4² − 4(1)(5) = 16 − 20 = −4 < 0 => Nenhuma raiz real."
+      },
+      "cuidado": "Quando b é negativo, (−b)² é sempre positivo! Ex.: (−3)² = +9."
+    },
+    "leia_mais": [
+      "Na Índia do século XII, Bhaskara Akaria sistematizou a solução geral de equações quadráticas, embora métodos equivalentes já fossem usados séculos antes por Al-Khwarizmi e Brahmagupta.",
+      "Usar Soma e Produto (x₁ + x₂ = −b/a e x₁·x₂ = c/a) permite conferir rapidamente se as raízes encontradas estão certas sem refazer toda a conta."
+    ]
+  }
+]

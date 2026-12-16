@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9G2.2_l01",
+    "habilidade": "9G2.2",
+    "titulo": "Construir figuras com condições dadas",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Construir figuras geométricas com régua, compasso e transferidor exige respeitar condições de medida de lados, ângulos e propriedades (como paralelismo, perpendicularismo e desigualdade triangular)."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Condição de existência de um triângulo",
+        "enunciado": "É possível construir um triângulo com lados medindo 4 cm, 5 cm e 10 cm?",
+        "passos": [
+          "Pela desigualdade triangular, qualquer lado deve ser menor que a soma dos outros dois (basta testar o maior lado).",
+          "Somamos os dois menores lados: 4 + 5 = [[9]] cm.",
+          "Comparamos com o maior lado (10 cm): 9 < [[10]], logo os dois lados menores não se encontram.",
+          "Resposta: Não é possível construir esse triângulo."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Construção de polígono regular com ângulo central",
+        "enunciado": "Para desenhar um hexágono regular inscrito em uma circunferência usando transferidor e régua, qual ângulo central separa cada vértice consecutivo?",
+        "passos": [
+          "Dividimos a volta completa (360°) pelo número de lados n = [[6]].",
+          "Calculamos: 360° ÷ 6 = [[60°]].",
+          "Marcamos pontos de 60° em 60° na circunferência e ligamos os vizinhos com a régua.",
+          "Resposta: Ângulo central de 60°."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que quaisquer três segmentos positivos formam um triângulo ou que três ângulos dados determinam um único triângulo.",
+        "certo": "Para existir triângulo, o maior lado deve ser MENOR que a soma dos outros dois. Três ângulos determinam a forma, mas permitem infinitos tamanhos."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual conjunto de medidas abaixo permite construir exatamente um triângulo?",
+          "alternativas": [
+            "2 cm, 3 cm e 6 cm",
+            "3 cm, 5 cm e 8 cm",
+            "5 cm, 6 cm e 9 cm",
+            "4 cm, 4 cm e 9 cm"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! O maior lado (9 cm) é menor que a soma dos outros dois: 5 + 6 = 11 > 9.",
+          "explicacao_erro": "A resposta certa é 5 cm, 6 cm e 9 cm (5 + 6 = 11 > 9).",
+          "explicacao_alternativas": {
+            "A": "2 + 3 = 5 < 6 (não fecha o triângulo).",
+            "B": "3 + 5 = 8 (os segmentos ficam colineares, formando uma linha reta e não um triângulo).",
+            "D": "4 + 4 = 8 < 9 (não fecha o triângulo)."
+          }
+        },
+        "dica": "Some os dois menores lados e veja se o resultado é estritamente maior que o terceiro lado."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Desigualdade triangular: maior lado < soma dos outros dois.",
+        "Mediatriz: reta perpendicular que passa pelo ponto médio de um segmento (usando compasso).",
+        "Bissetriz: semirreta que divide um ângulo em duas partes iguais.",
+        "Polígono regular inscrito de n lados: ângulo central = 360° ÷ n."
+      ],
+      "exemplo": {
+        "enunciado": "Dois lados de um triângulo medem 5 cm e 8 cm. Qual o maior valor inteiro possível para o terceiro lado?",
+        "resposta": "Precisa ser menor que 5 + 8 = 13 cm, logo o maior inteiro é 12 cm."
+      },
+      "cuidado": "Se a soma dos dois lados menores for IGUAL ao maior lado, não forma triângulo (forma apenas um segmento)."
+    },
+    "leia_mais": [
+      "As construções com régua não graduada e compasso são uma tradição da geometria grega clássica (Euclides), pois permitem traçar mediatrizes, bissetrizes, paralelas e polígonos regulares usando apenas círculos e retas.",
+      "Em softwares de geometria dinâmica (como o GeoGebra), construir uma figura respeitando suas propriedades garante que ela não se deforme ao arrastar os vértices."
+    ]
+  }
+]

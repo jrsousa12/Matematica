@@ -1,0 +1,78 @@
+[
+  {
+    "id": "9E2.2_l01",
+    "habilidade": "9E2.2",
+    "titulo": "Argumentar com base em tabelas e gráficos",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Argumentar com dados significa justificar uma conclusão usando números reais de tabelas e gráficos (totais, porcentagens, variações e médias), além de checar se escalas ou rótulos não estão induzindo ao erro."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Lendo tabela e calculando porcentagem",
+        "enunciado": "Uma pesquisa sobre meio de transporte de 80 alunos mostrou: Ônibus = 32, Bicicleta = 20, A pé = 20, Carro = 8. Qual porcentagem vai de ônibus?",
+        "passos": [
+          "Somamos o total de alunos: 32 + 20 + 20 + 8 = [[80]].",
+          "Dividimos a parte pelo todo: 32 ÷ 80 = [[0,40]].",
+          "Multiplicamos por 100%: 0,40 × 100% = [[40%]].",
+          "Resposta: 40% dos alunos vão de ônibus."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Identificando gráfico enganoso",
+        "enunciado": "Um gráfico de barras mostra o lucro de 2024 (R$ 102 mil) com uma barra 3 vezes mais alta que a de 2023 (R$ 100 mil) porque o eixo vertical começa em R$ 99 mil. Essa comparação visual é justa?",
+        "passos": [
+          "O aumento real foi de apenas R$ 2 mil sobre R$ 100 mil, ou seja, [[2%]].",
+          "Como o eixo vertical foi cortado (não começa no zero), a diferença de 2% parece visualmente um salto de 200%.",
+          "Resposta: Não, o eixo truncado exagera uma variação pequena e induz ao erro."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Olhar apenas para o tamanho visual das barras ou comparar números absolutos sem considerar o total de cada grupo.",
+        "certo": "Sempre leia o título, as unidades e o início do eixo vertical. Para comparar grupos de tamanhos diferentes, use porcentagens (frequência relativa)."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Na Turma A (20 alunos), 10 gostam de xadrez. Na Turma B (50 alunos), 20 gostam de xadrez. Qual afirmação é <strong>verdadeira</strong>?",
+          "alternativas": [
+            "A Turma B tem maior porcentagem de alunos que gostam de xadrez.",
+            "As duas turmas têm a mesma porcentagem de alunos que gostam de xadrez.",
+            "A Turma A tem menor quantidade absoluta, mas maior porcentagem (50% contra 40%).",
+            "Não é possível comparar turmas de tamanhos diferentes."
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! Turma A: 10/20 = 50%. Turma B: 20/50 = 40%. A Turma B tem mais alunos em número absoluto (20 > 10), mas a Turma A tem maior proporção (50% > 40%).",
+          "explicacao_erro": "A resposta certa é: A Turma A tem menor quantidade absoluta, mas maior porcentagem (50% contra 40%).",
+          "explicacao_alternativas": {
+            "A": "20/50 = 40%, que é menor que 50%.",
+            "B": "50% ≠ 40%.",
+            "D": "Podemos comparar perfeitamente usando frequências relativas (porcentagens)."
+          }
+        },
+        "dica": "Calcule a porcentagem de cada turma dividindo a parte pelo total da respectiva turma."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Sempre verifique título, fonte, unidades e escala dos eixos antes de concluir.",
+        "Frequência relativa (%) = (parte ÷ total) × 100%.",
+        "Eixo vertical que não começa em 0 distorce visualmente a proporção entre barras.",
+        "Gráfico de setores (pizza) exige que as fatias somem 100% (ou o todo completo)."
+      ],
+      "exemplo": {
+        "enunciado": "Em um gráfico de setores, um setor de 90° representa qual porcentagem do total?",
+        "resposta": "90° ÷ 360° = 1/4 = 25%."
+      },
+      "cuidado": "Correlação visual em um gráfico (duas linhas subindo juntas) não prova automaticamente que uma causa a outra."
+    },
+    "leia_mais": [
+      "Na mídia e nas redes sociais, gráficos com eixos cortados, fatias 3D inclinadas ou áreas proporcionais ao raio em vez do quadrado são truques comuns que distorcem a percepção do leitor.",
+      "Saber argumentar com base em tabelas e gráficos permite defender propostas escolares, projetos comunitários e decisões financeiras com evidências objetivas."
+    ]
+  }
+]

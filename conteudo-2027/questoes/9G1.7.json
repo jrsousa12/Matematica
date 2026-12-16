@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9G1.7_q001",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para que dois polígonos com o mesmo número de lados sejam <strong>semelhantes</strong>, é necessário que:",
+    "alternativas": [
+      "os ângulos correspondentes sejam congruentes e os lados correspondentes sejam proporcionais.",
+      "apenas os lados correspondentes tenham a mesma medida.",
+      "apenas os ângulos correspondentes tenham a mesma medida.",
+      "os dois polígonos tenham exatamente a mesma área."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Semelhança exige ângulos correspondentes iguais e lados correspondentes proporcionais.",
+    "explicacao_erro": "A resposta certa é: os ângulos correspondentes sejam congruentes e os lados correspondentes sejam proporcionais.",
+    "explicacao_alternativas": {
+      "B": "Lados com a mesma medida dão congruência, mas sem ângulos iguais não há nem semelhança.",
+      "C": "Retângulos têm todos os ângulos de 90°, mas podem não ter lados proporcionais.",
+      "D": "Figuras semelhantes podem ter áreas bem diferentes; mesma área não garante mesma forma."
+    }
+  },
+  {
+    "id": "9G1.7_q002",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual par de polígonos é <strong>sempre</strong> semelhante entre si?",
+    "alternativas": [
+      "Dois trapézios quaisquer",
+      "Dois triângulos equiláteros quaisquer",
+      "Dois retângulos quaisquer",
+      "Dois paralelogramos quaisquer"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Todos os triângulos equiláteros têm ângulos de 60° e lados sempre na mesma proporção.",
+    "explicacao_erro": "A resposta certa é Dois triângulos equiláteros quaisquer.",
+    "explicacao_alternativas": {
+      "A": "Trapézios podem ter ângulos e proporções de bases completamente diferentes.",
+      "C": "Um retângulo 2×4 não é semelhante a um retângulo 2×8.",
+      "D": "Paralelogramos podem ter ângulos internos diferentes."
+    }
+  },
+  {
+    "id": "9G1.7_q003",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma foto retangular de 10 cm × 15 cm foi ampliada sem distorção, ficando com 20 cm de largura. Qual deve ser o novo comprimento para manter a <strong>semelhança</strong>?",
+    "alternativas": [
+      "25 cm",
+      "28 cm",
+      "45 cm",
+      "30 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A largura dobrou (10 → 20 cm, k = 2), então o comprimento também dobra: 15 × 2 = 30 cm.",
+    "explicacao_erro": "A resposta certa é 30 cm, pois a razão de ampliação é k = 20 ÷ 10 = 2 e 15 × 2 = 30 cm.",
+    "explicacao_alternativas": {
+      "A": "25 cm soma 10 cm ao comprimento em vez de multiplicar por 2.",
+      "B": "28 cm não mantém a razão 15 : 10 = 1,5.",
+      "C": "45 cm corresponderia a triplicar (k = 3), e não dobrar."
+    }
+  },
+  {
+    "id": "9G1.7_q004",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem lados 3 cm, 4 cm e 5 cm. Outro triângulo semelhante a ele tem o menor lado medindo 9 cm. Qual é a razão de semelhança do maior para o menor?",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! O menor lado passou de 3 cm para 9 cm, logo k = 9 ÷ 3 = 3.",
+    "explicacao_erro": "A resposta certa é 3 (9 ÷ 3 = 3).",
+    "explicacao_alternativas": {
+      "A": "2 daria menor lado 6 cm, não 9 cm.",
+      "C": "4 daria menor lado 12 cm.",
+      "D": "6 é a diferença 9 − 3, não a razão 9 ÷ 3."
+    }
+  },
+  {
+    "id": "9G1.7_q005",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao ampliar um triângulo na razão k = 2, o que acontece com a medida de seus <strong>ângulos internos</strong>?",
+    "alternativas": [
+      "Todos os ângulos dobram de valor.",
+      "Todos os ângulos aumentam 2°.",
+      "Todos os ângulos ficam reduzidos à metade.",
+      "Todos os ângulos permanecem exatamente iguais."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Figuras semelhantes conservam todos os ângulos correspondentes congruentes.",
+    "explicacao_erro": "A resposta certa é: Todos os ângulos permanecem exatamente iguais.",
+    "explicacao_alternativas": {
+      "A": "Se os ângulos dobrassem, a soma interna passaria de 180° para 360°, o que é impossível em um triângulo.",
+      "B": "A soma dos ângulos de um triângulo continua sendo 180°, então não podem aumentar 2° cada.",
+      "C": "Reduzir à metade faria a soma dos ângulos cair para 90°."
+    }
+  },
+  {
+    "id": "9G1.7_q006",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Considere quatro triângulos: T1 tem lados 6, 8, 10; T2 tem lados 9, 12, 15; T3 tem lados 6, 8, 12; T4 tem lados 12, 16, 18. Quais dois triângulos são <strong>semelhantes</strong>?",
+    "alternativas": [
+      "T1 e T2",
+      "T1 e T3",
+      "T1 e T4",
+      "T2 e T4"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Em T1 e T2, as razões dos lados correspondentes são todas iguais: 9/6 = 1,5; 12/8 = 1,5; 15/10 = 1,5 (critério LLL).",
+    "explicacao_erro": "A resposta certa é T1 e T2, pois todos os lados de T2 são 1,5 vez os lados de T1.",
+    "explicacao_alternativas": {
+      "B": "Em T3, os dois primeiros lados são iguais aos de T1 (razão 1), mas 12/10 = 1,2.",
+      "C": "Em T4, 12/6 = 2 e 16/8 = 2, mas 18/10 = 1,8 ≠ 2.",
+      "D": "As razões entre T4 e T2 são 12/9 = 1,33... e 18/15 = 1,2, portanto diferentes."
+    }
+  },
+  {
+    "id": "9G1.7_q007",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma quadra retangular tem 20 m de largura por 40 m de comprimento. Um aluno desenhou no caderno um retângulo de 5 cm por 12 cm. Esse desenho é semelhante à quadra?",
+    "alternativas": [
+      "Sim, porque ambos são retângulos.",
+      "Sim, porque a largura foi dividida por 4.",
+      "Não, porque a unidade mudou de metro para centímetro.",
+      "Não, porque os lados correspondentes não estão na mesma razão."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Na quadra, comprimento/largura = 40/20 = 2. No desenho, 12/5 = 2,4 ≠ 2, logo não são proporcionais.",
+    "explicacao_erro": "A resposta certa é: Não, porque os lados correspondentes não estão na mesma razão (40/20 = 2, enquanto 12/5 = 2,4).",
+    "explicacao_alternativas": {
+      "A": "Ter ângulos de 90° não basta para retângulos; os lados também precisam ser proporcionais.",
+      "B": "Se o fator fosse 4 (para cm: 2000 ÷ 400 = 5 cm), o comprimento deveria ser 4000 ÷ 400 = 10 cm, e não 12 cm.",
+      "C": "Mudar de unidade não impede semelhança; escalas fazem exatamente isso."
+    }
+  },
+  {
+    "id": "9G1.7_q008",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo ABC possui ângulos internos de 50° e 65°. Um triângulo DEF possui ângulos internos de 65° e 65°. Podemos afirmar que ABC e DEF são semelhantes?",
+    "alternativas": [
+      "Não, pois 50° é diferente de 65°.",
+      "Sim, pelo critério AA, pois os três ângulos dos dois triângulos são 50°, 65° e 65°.",
+      "Não, pois falta conhecer as medidas dos lados.",
+      "Sim, somente se tiverem a mesma área."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Em ABC, o terceiro ângulo é 180° − 50° − 65° = 65°. Em DEF, é 180° − 65° − 65° = 50°. Logo têm os mesmos ângulos.",
+    "explicacao_erro": "A resposta certa é Sim, pelo critério AA, pois ambos têm ângulos 50°, 65° e 65°.",
+    "explicacao_alternativas": {
+      "A": "Calculando o terceiro ângulo de cada um, os três pares de ângulos coincidem.",
+      "C": "Para triângulos, dois pares de ângulos iguais (AA) já garantem a semelhança sem precisar dos lados.",
+      "D": "Semelhança não exige mesma área."
+    }
+  },
+  {
+    "id": "9G1.7_q009",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois polígonos semelhantes têm razão de semelhança k = 1. O que podemos afirmar sobre eles?",
+    "alternativas": [
+      "São congruentes (têm a mesma forma e o mesmo tamanho).",
+      "Um tem o dobro da área do outro.",
+      "Seus ângulos medem 1°.",
+      "Eles não podem existir."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Quando k = 1, cada lado correspondente tem razão 1 (medidas iguais) e os ângulos são iguais: são congruentes.",
+    "explicacao_erro": "A resposta certa é: São congruentes (têm a mesma forma e o mesmo tamanho).",
+    "explicacao_alternativas": {
+      "B": "A razão das áreas é k² = 1² = 1, ou seja, têm a mesma área.",
+      "C": "A razão k refere-se aos lados, não ao valor dos ângulos.",
+      "D": "Figuras congruentes são um caso particular de semelhança com k = 1."
+    }
+  },
+  {
+    "id": "9G1.7_q010",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual critério garante que dois triângulos sejam semelhantes quando conhecemos apenas <strong>dois lados proporcionais e o ângulo entre eles congruente</strong>?",
+    "alternativas": [
+      "Critério AA",
+      "Critério LLL",
+      "Critério LAL",
+      "Critério LLA"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Lado-Ângulo-Lado (LAL) garante semelhança quando dois pares de lados são proporcionais e o ângulo compreendido entre eles é igual.",
+    "explicacao_erro": "A resposta certa é Critério LAL (Lado-Ângulo-Lado).",
+    "explicacao_alternativas": {
+      "A": "AA usa dois ângulos congruentes.",
+      "B": "LLL usa os três pares de lados proporcionais.",
+      "D": "LLA não é um critério geral válido de semelhança."
+    }
+  },
+  {
+    "id": "9G1.7_q011",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um losango L1 tem lados de 6 cm e ângulos internos de 60° e 120°. Um losango L2 tem lados de 12 cm e ângulos internos de 50° e 130°. L1 e L2 são semelhantes?",
+    "alternativas": [
+      "Sim, pois todos os lados dobraram (razão k = 2).",
+      "Sim, pois todo losango é um polígono regular.",
+      "Não, pois os ângulos correspondentes são diferentes.",
+      "Não, pois a razão entre os lados é 1/2 e não 2."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Apesar dos lados proporcionais (12/6 = 2), os ângulos correspondentes (60° ≠ 50°) não são congruentes.",
+    "explicacao_erro": "A resposta certa é: Não, pois os ângulos correspondentes são diferentes.",
+    "explicacao_alternativas": {
+      "A": "Lados proporcionais sem ângulos congruentes não garantem semelhança para quadriláteros.",
+      "B": "O losango tem lados iguais, mas não precisa ter ângulos iguais (só o quadrado é regular).",
+      "D": "A razão ser 2 ou 1/2 depende apenas da ordem da comparação; o impedimento real são os ângulos."
+    }
+  },
+  {
+    "id": "9G1.7_q012",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo possui uma moldura de largura uniforme de 2 cm em toda a sua volta. Se o retângulo interno mede 10 cm × 20 cm, o retângulo externo (com a moldura) mede 14 cm × 24 cm. Os dois retângulos são semelhantes?",
+    "alternativas": [
+      "Sim, pois ambos têm ângulos de 90° e somaram 4 cm em cada dimensão.",
+      "Sim, com razão de semelhança k = 1,4.",
+      "Não, pois 14/10 = 1,4 enquanto 24/20 = 1,2.",
+      "Não, pois apenas quadrados podem ser semelhantes."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Somar um valor fixo (+4 cm) altera as razões: 14/10 = 1,4 e 24/20 = 1,2, que são diferentes.",
+    "explicacao_erro": "A resposta certa é: Não, pois 14/10 = 1,4 enquanto 24/20 = 1,2.",
+    "explicacao_alternativas": {
+      "A": "Somar uma constante aos lados não preserva a proporção (que é multiplicativa).",
+      "B": "1,4 vale para a largura (14/10), mas falha no comprimento (24/20 = 1,2).",
+      "D": "Retângulos podem ser semelhantes, desde que a razão comprimento/largura seja a mesma."
+    }
+  },
+  {
+    "id": "9G1.7_q013",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um pentágono regular P1 tem perímetro 25 cm e um pentágono regular P2 tem perímetro 40 cm. Qual é a razão de semelhança de P2 para P1?",
+    "alternativas": [
+      "1,5",
+      "1,6",
+      "2,56",
+      "15"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Como são polígonos regulares de 5 lados, são semelhantes. Os lados medem 5 cm e 8 cm, e k = 40 ÷ 25 = 8 ÷ 5 = 1,6.",
+    "explicacao_erro": "A resposta certa é 1,6 (40 ÷ 25 = 1,6).",
+    "explicacao_alternativas": {
+      "A": "1,5 daria perímetro 37,5 cm (25 × 1,5).",
+      "C": "2,56 = 1,6² é a razão entre as áreas, não entre os lados/perímetros.",
+      "D": "15 é a diferença 40 − 25, não a razão."
+    }
+  },
+  {
+    "id": "9G1.7_q014",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo ABC, traça-se um segmento MN paralelo ao lado BC, com M em AB e N em AC. Sobre os triângulos AMN e ABC, é correto afirmar que:",
+    "alternativas": [
+      "são sempre congruentes.",
+      "têm a mesma área.",
+      "não têm relação angular entre si.",
+      "são sempre semelhantes pelo critério AA."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como MN // BC, o ângulo Â é comum e os ângulos correspondentes M̂ = B̂ (e N̂ = Ĉ) são iguais, garantindo semelhança por AA.",
+    "explicacao_erro": "A resposta certa é: são sempre semelhantes pelo critério AA.",
+    "explicacao_alternativas": {
+      "A": "AMN é menor que ABC (exceto se MN coincidir com BC).",
+      "B": "Como MN é interno ao triângulo, a área de AMN é menor que a de ABC.",
+      "C": "Retas paralelas formam ângulos correspondentes congruentes."
+    }
+  },
+  {
+    "id": "9G1.7_q015",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Considere as afirmações sobre semelhança de polígonos: I. Todos os hexágonos regulares são semelhantes entre si. II. Dois triângulos retângulos isósceles quaisquer são sempre semelhantes entre si. III. Dois polígonos com o mesmo perímetro são sempre semelhantes. Está correto apenas o que se afirma em:",
+    "alternativas": [
+      "I e II.",
+      "I e III.",
+      "II e III.",
+      "I, II e III."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! I é verdadeira (polígonos regulares de mesmo n são semelhantes) e II é verdadeira (ângulos 90°, 45°, 45° pelo critério AA). III é falsa (ex.: quadrado 3×3 e retângulo 2×4 têm perímetro 12, mas formas diferentes).",
+    "explicacao_erro": "A resposta certa é I e II.",
+    "explicacao_alternativas": {
+      "B": "III é falsa: mesmo perímetro não garante mesma forma.",
+      "C": "III é falsa e I é verdadeira.",
+      "D": "III é falsa, pois um quadrado de lado 3 e um retângulo 1×5 têm perímetro 12 e não são semelhantes."
+    }
+  }
+]

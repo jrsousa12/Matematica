@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9G1.8_l01",
+    "habilidade": "9G1.8",
+    "titulo": "Circunferência e círculo: elementos",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Circunferência é apenas a linha de contorno (pontos à mesma distância r do centro). Círculo é a região inteira: a circunferência mais o seu interior. O diâmetro (d) vale o dobro do raio (r)."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Raio e diâmetro",
+        "enunciado": "Uma roda de bicicleta tem diâmetro de 66 cm. Qual é a medida do seu raio?",
+        "passos": [
+          "O diâmetro é a maior corda da circunferência e passa pelo centro: d = 2·r.",
+          "Substituímos d = 66 cm: 66 = 2·[[r]].",
+          "Dividimos por 2: r = 66 ÷ 2 = [[33]] cm.",
+          "Resposta: O raio mede 33 cm."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Ângulo central e ângulo inscrito",
+        "enunciado": "Em uma circunferência, um ângulo central mede 80°. Quanto mede o ângulo inscrito que enxerga o mesmo arco?",
+        "passos": [
+          "O ângulo central tem vértice no centro e mede o mesmo que o arco: [[80°]].",
+          "O ângulo inscrito tem vértice na circunferência e vale a metade do ângulo central correspondente.",
+          "Calculamos: 80° ÷ 2 = [[40°]].",
+          "Resposta: O ângulo inscrito mede 40°."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Confundir corda com diâmetro ou achar que todo arco tem a medida do ângulo inscrito.",
+        "certo": "Toda corda liga dois pontos da circunferência, mas só a corda que passa pelo centro é o diâmetro. O ângulo inscrito é metade do central."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual segmento liga o centro de uma circunferência a qualquer um de seus pontos?",
+          "alternativas": [
+            "Corda",
+            "Diâmetro",
+            "Raio",
+            "Secante"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Correto! O raio liga o centro a qualquer ponto da circunferência.",
+          "explicacao_erro": "A resposta certa é Raio.",
+          "explicacao_alternativas": {
+            "A": "Corda liga dois pontos da circunferência entre si.",
+            "B": "Diâmetro liga dois pontos da circunferência passando pelo centro (vale 2 raios).",
+            "D": "Secante é uma reta que corta a circunferência em dois pontos."
+          }
+        },
+        "dica": "Pense na distância constante do centro até a borda."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Circunferência = contorno; Círculo = contorno + região interna.",
+        "Raio (r): centro à borda. Diâmetro (d): corda pelo centro, d = 2r.",
+        "Corda: liga dois pontos da circunferência. Arco: trecho da circunferência.",
+        "Ângulo inscrito vale metade do ângulo central que subtende o mesmo arco."
+      ],
+      "exemplo": {
+        "enunciado": "Um ângulo inscrito mede 35°. Quanto mede o ângulo central correspondente?",
+        "resposta": "O ângulo central é o dobro: 2 × 35° = 70°."
+      },
+      "cuidado": "Uma reta tangente toca a circunferência em 1 ponto e forma 90° com o raio nesse ponto."
+    },
+    "leia_mais": [
+      "Todo ângulo inscrito que enxerga um diâmetro (arco de 180°) mede exatamente 90°. Essa propriedade, conhecida como Teorema de Tales no círculo, garante que qualquer triângulo inscrito com um lado no diâmetro seja retângulo.",
+      "Em relógios analógicos, os ponteiros formam ângulos centrais a partir do centro do mostrador: cada intervalo entre dois números consecutivos corresponde a 360° ÷ 12 = 30°."
+    ]
+  }
+]

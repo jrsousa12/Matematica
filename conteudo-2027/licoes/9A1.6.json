@@ -1,0 +1,79 @@
+[
+  {
+    "id": "9A1.6_l01",
+    "habilidade": "9A1.6",
+    "titulo": "Montar equação do 2º grau",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Uma equação do 2º grau na forma reduzida tem a estrutura ax² + bx + c = 0, com a ≠ 0. Montá-la significa traduzir uma situação geométrica ou numérica para essa forma algébrica."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Traduzindo área de retângulo",
+        "enunciado": "Um retângulo tem comprimento (x + 3) m e largura x m. Sabendo que sua área é 40 m², monte a equação do 2º grau na forma reduzida.",
+        "passos": [
+          "A área é comprimento × largura: (x + 3) · x = 40.",
+          "Aplicamos a distributiva: x² + [[3x]] = 40.",
+          "Passamos 40 para o primeiro membro: x² + 3x − [[40]] = 0.",
+          "Resposta: x² + 3x − 40 = 0."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Identificando coeficientes",
+        "enunciado": "Reduza a equação 2x(x − 1) = 5x − 3 à forma ax² + bx + c = 0 e identifique a, b e c.",
+        "passos": [
+          "Distributiva à esquerda: 2x² − 2x = 5x − 3.",
+          "Passamos tudo para o lado esquerdo: 2x² − 2x − 5x + 3 = 0.",
+          "Agrupamos os termos semelhantes: 2x² − [[7x]] + 3 = 0.",
+          "Resposta: 2x² − 7x + 3 = 0 (a = 2, b = −7, c = 3)."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Esquecer de trocar o sinal ao passar termos para o outro lado ou não zerar o segundo membro antes de ler a, b e c.",
+        "certo": "Sempre deixe um dos lados igual a zero (ax² + bx + c = 0) antes de identificar os coeficientes a, b e c."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "O quadrado de um número x somado ao seu quádruplo é igual a 21. Qual equação do 2º grau na forma reduzida representa essa frase?",
+          "alternativas": [
+            "x² + 4x + 21 = 0",
+            "x² + 4x − 21 = 0",
+            "2x + 4x − 21 = 0",
+            "x² − 4x − 21 = 0"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! 'Quadrado de x' é x², 'seu quádruplo' é 4x: x² + 4x = 21 => x² + 4x − 21 = 0.",
+          "explicacao_erro": "A resposta certa é x² + 4x − 21 = 0.",
+          "explicacao_alternativas": {
+            "A": "Ao passar 21 para a esquerda, ele muda de sinal para −21.",
+            "C": "2x é o dobro de x, não o quadrado (x²).",
+            "D": "O enunciado diz 'somado ao seu quádruplo' (+4x), não subtraído."
+          }
+        },
+        "dica": "Escreva x² + 4x = 21 e passe o 21 para o lado esquerdo com sinal negativo."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Forma reduzida: ax² + bx + c = 0 (com a ≠ 0).",
+        "Equação completa: b ≠ 0 e c ≠ 0. Incompleta: b = 0 ou c = 0.",
+        "Produtos notáveis úteis na montagem: (x + k)² = x² + 2kx + k².",
+        "Números consecutivos: x e (x + 1)."
+      ],
+      "exemplo": {
+        "enunciado": "Produto de dois inteiros positivos consecutivos é 72. Qual a equação?",
+        "resposta": "x(x + 1) = 72 => x² + x − 72 = 0."
+      },
+      "cuidado": "'O quadrado de um número' é x², enquanto 'o dobro de um número' é 2x."
+    },
+    "leia_mais": [
+      "Na antiguidade, os babilônios já montavam problemas equivalentes a equações do 2º grau envolvendo áreas e perímetros de terrenos retangulares.",
+      "Montar a equação corretamente é metade do caminho: uma vez na forma ax² + bx + c = 0, podemos escolher o método mais rápido (fatoração, isolamento ou fórmula de Bhaskara)."
+    ]
+  }
+]

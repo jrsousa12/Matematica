@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9G2.5_q001",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois triângulos são semelhantes. Os lados do menor medem 4 cm, 6 cm e 8 cm. Se o menor lado do triângulo maior mede 12 cm, quanto mede o seu maior lado?",
+    "alternativas": [
+      "16 cm",
+      "18 cm",
+      "32 cm",
+      "24 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A razão de semelhança é k = 12 ÷ 4 = 3. Logo o maior lado mede 8 × 3 = 24 cm.",
+    "explicacao_erro": "A resposta certa é 24 cm (k = 12 ÷ 4 = 3; 8 × 3 = 24 cm).",
+    "explicacao_alternativas": {
+      "A": "16 cm seria apenas somar 8 ao maior lado (8 + 8), sem usar a razão k = 3.",
+      "B": "18 cm é a medida do lado intermediário (6 × 3 = 18 cm).",
+      "C": "32 cm usaria k = 4 em vez de k = 3."
+    }
+  },
+  {
+    "id": "9G2.5_q002",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No mesmo instante, uma árvore projeta uma sombra de 8 m e uma pessoa de 1,6 m projeta uma sombra de 2 m. Qual é a altura da árvore?",
+    "alternativas": [
+      "4,0 m",
+      "6,4 m",
+      "7,6 m",
+      "10,0 m"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Pela proporção h / 8 = 1,6 / 2, temos 2h = 12,8, logo h = 6,4 m.",
+    "explicacao_erro": "A resposta certa é 6,4 m, pois a sombra da árvore é 4 vezes maior (8 ÷ 2 = 4) e 1,6 × 4 = 6,4 m.",
+    "explicacao_alternativas": {
+      "A": "4,0 m é a razão entre as sombras (8 ÷ 2 = 4), não a altura da árvore.",
+      "C": "7,6 m resulta de somar 6 m (8 − 2) à altura da pessoa, o que é incorreto.",
+      "D": "10,0 m seria se a pessoa tivesse 2,5 m."
+    }
+  },
+  {
+    "id": "9G2.5_q003",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem perímetro igual a 18 cm. Se ampliarmos todas as suas dimensões na razão k = 3, qual será o perímetro do novo retângulo?",
+    "alternativas": [
+      "54 cm",
+      "36 cm",
+      "21 cm",
+      "162 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A razão entre perímetros é igual à razão de semelhança k: 18 × 3 = 54 cm.",
+    "explicacao_erro": "A resposta certa é 54 cm (18 × 3 = 54 cm).",
+    "explicacao_alternativas": {
+      "B": "36 cm corresponde a dobrar (k = 2), não triplicar.",
+      "C": "21 cm apenas soma 3 ao perímetro.",
+      "D": "162 cm multiplica por k² = 9, regra válida para área e não para perímetro."
+    }
+  },
+  {
+    "id": "9G2.5_q004",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um mapa de escala 1 : 200 000, a distância em linha reta entre duas cidades é de 4 cm. Qual é a distância real entre elas, em quilômetros?",
+    "alternativas": [
+      "8 km",
+      "20 km",
+      "80 km",
+      "800 km"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 4 × 200 000 cm = 800 000 cm = 8 000 m = 8 km.",
+    "explicacao_erro": "A resposta certa é 8 km (4 × 200 000 cm = 800 000 cm = 8 km).",
+    "explicacao_alternativas": {
+      "B": "20 km corresponderia a 10 cm no mapa.",
+      "C": "80 km resulta de erro de uma casa decimal ao converter cm para km (1 km = 100 000 cm).",
+      "D": "800 km é o valor em metros dividido por 10, com erro de duas casas decimais."
+    }
+  },
+  {
+    "id": "9G2.5_q005",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois quadrados têm lados medindo 3 cm e 6 cm. A área do quadrado maior é quantas vezes a área do quadrado menor?",
+    "alternativas": [
+      "2 vezes",
+      "3 vezes",
+      "9 vezes",
+      "4 vezes"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A razão dos lados é k = 6 ÷ 3 = 2, então a razão das áreas é k² = 2² = 4 vezes (36 ÷ 9 = 4).",
+    "explicacao_erro": "A resposta certa é 4 vezes (k² = 2² = 4).",
+    "explicacao_alternativas": {
+      "A": "2 vezes é a razão entre os lados e os perímetros, não entre as áreas.",
+      "B": "3 vezes confunde a medida do lado menor com a razão.",
+      "C": "9 vezes ocorreria se o lado tivesse triplicado (k = 3)."
+    }
+  },
+  {
+    "id": "9G2.5_q006",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois polígonos semelhantes têm áreas iguais a 16 cm² e 100 cm². Se um lado do polígono menor mede 6 cm, quanto mede o lado correspondente no polígono maior?",
+    "alternativas": [
+      "12 cm",
+      "15 cm",
+      "24 cm",
+      "37,5 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! A razão entre as áreas é k² = 100 / 16. Logo k = √(100/16) = 10/4 = 2,5. O lado correspondente mede 6 × 2,5 = 15 cm.",
+    "explicacao_erro": "A resposta certa é 15 cm (k² = 100/16 => k = 2,5 => 6 × 2,5 = 15 cm).",
+    "explicacao_alternativas": {
+      "A": "12 cm usaria k = 2, o que daria área 16 × 4 = 64 cm².",
+      "C": "24 cm usaria k = 4, o que daria área 16 × 16 = 256 cm².",
+      "D": "37,5 cm multiplica 6 por 100/16 diretamente sem extrair a raiz quadrada."
+    }
+  },
+  {
+    "id": "9G2.5_q007",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para medir a largura x de um rio, um topógrafo formou dois triângulos retângulos semelhantes. No triângulo menor, os catetos medem 4 m e 12 m; no triângulo maior, o cateto correspondente ao de 4 m mede 9 m, e o cateto correspondente ao de 12 m é a largura x do rio. Qual é a largura x?",
+    "alternativas": [
+      "27 m",
+      "17 m",
+      "3 m",
+      "36 m"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Pela semelhança, x / 9 = 12 / 4 = 3, portanto x = 9 × 3 = 27 m.",
+    "explicacao_erro": "A resposta certa é 27 m, pois x / 9 = 12 / 4 => x = 27 m.",
+    "explicacao_alternativas": {
+      "B": "17 m soma 12 − 4 + 9, sem aplicar proporção.",
+      "C": "3 m é apenas a razão 12 ÷ 4.",
+      "D": "36 m seria 9 × 4 em vez de 9 × 3."
+    }
+  },
+  {
+    "id": "9G2.5_q008",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo ABC, um segmento DE é paralelo ao lado BC, com D sobre AB e E sobre AC. Sabendo que AD = 6 cm, DB = 3 cm e BC = 12 cm, qual é a medida de DE?",
+    "alternativas": [
+      "4 cm",
+      "6 cm",
+      "9 cm",
+      "8 cm"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Os triângulos ADE e ABC são semelhantes. O lado AB mede AD + DB = 6 + 3 = 9 cm. Assim, DE / 12 = 6 / 9 => DE = 72 ÷ 9 = 8 cm.",
+    "explicacao_erro": "A resposta certa é 8 cm, pois AB = 6 + 3 = 9 cm e DE / 12 = 6 / 9.",
+    "explicacao_alternativas": {
+      "A": "4 cm é a medida que faltaria para 12 cm, ou resultado de razão errada 3/9.",
+      "B": "6 cm seria se você usasse AD / DB = 6 / 3 = 2 e dividisse 12 por 2, mas o lado total é AB = 9 cm.",
+      "C": "9 cm é a medida do lado AB, não de DE."
+    }
+  },
+  {
+    "id": "9G2.5_q009",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um projetor posicionado a 2 m de uma parede projeta uma imagem retangular de 1,2 m de altura. Afastando o projetor para 5 m da parede, qual será a altura da imagem projetada?",
+    "alternativas": [
+      "2,4 m",
+      "3,0 m",
+      "4,2 m",
+      "6,0 m"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Os triângulos formados pelo feixe de luz são semelhantes: h / 1,2 = 5 / 2 => h = 1,2 × 2,5 = 3,0 m.",
+    "explicacao_erro": "A resposta certa é 3,0 m (5 ÷ 2 = 2,5 e 1,2 × 2,5 = 3,0 m).",
+    "explicacao_alternativas": {
+      "A": "2,4 m seria para a distância de 4 m (o dobro de 2 m).",
+      "C": "4,2 m apenas soma a diferença de distância (3 m) à altura (1,2 m).",
+      "D": "6,0 m multiplica 1,2 por 5 sem dividir por 2."
+    }
+  },
+  {
+    "id": "9G2.5_q010",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os perímetros de dois pentágonos semelhantes medem 20 cm e 50 cm. Se a área do pentágono menor é 24 cm², qual é a área do pentágono maior?",
+    "alternativas": [
+      "60 cm²",
+      "120 cm²",
+      "150 cm²",
+      "600 cm²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A razão linear é k = 50 ÷ 20 = 2,5. A razão das áreas é k² = 2,5² = 6,25. Logo A = 24 × 6,25 = 150 cm².",
+    "explicacao_erro": "A resposta certa é 150 cm² (k = 2,5; k² = 6,25; 24 × 6,25 = 150 cm²).",
+    "explicacao_alternativas": {
+      "A": "60 cm² multiplica 24 por k = 2,5 em vez de k² = 6,25.",
+      "B": "120 cm² multiplica 24 por 5.",
+      "D": "600 cm² resulta de multiplicar 24 por 25."
+    }
+  },
+  {
+    "id": "9G2.5_q011",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma rampa retilínea sobe uniformemente até atingir 1,5 m de altura ao longo de 6 m de distância horizontal. A que altura do chão estará uma pessoa que já percorreu 4 m na horizontal a partir do início da rampa?",
+    "alternativas": [
+      "0,75 m",
+      "1,00 m",
+      "1,20 m",
+      "1,25 m"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Por semelhança de triângulos retângulos, h / 4 = 1,5 / 6 => 6h = 6 => h = 1,00 m.",
+    "explicacao_erro": "A resposta certa é 1,00 m, pois 4 m é 2/3 de 6 m e (2/3) × 1,5 m = 1,00 m.",
+    "explicacao_alternativas": {
+      "A": "0,75 m corresponde à metade da distância horizontal (3 m).",
+      "C": "1,20 m corresponderia a 4,8 m na horizontal.",
+      "D": "1,25 m corresponderia a 5 m na horizontal."
+    }
+  },
+  {
+    "id": "9G2.5_q012",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo ABC, traça-se DE paralelo a BC (D em AB e E em AC) de modo que AD / AB = 1 / 3. Se a área do triângulo ABC é 72 cm², qual é a área do trapézio BCED?",
+    "alternativas": [
+      "8 cm²",
+      "24 cm²",
+      "48 cm²",
+      "64 cm²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como k = 1/3, a área de ADE é (1/3)² × 72 = 72 ÷ 9 = 8 cm². A área do trapézio BCED é 72 − 8 = 64 cm².",
+    "explicacao_erro": "A resposta certa é 64 cm² (área de ADE = 72 ÷ 9 = 8 cm²; trapézio = 72 − 8 = 64 cm²).",
+    "explicacao_alternativas": {
+      "A": "8 cm² é a área do triângulo menor ADE, não do trapézio BCED.",
+      "B": "24 cm² usa k = 1/3 diretamente na área (72 ÷ 3) sem elevar ao quadrado.",
+      "C": "48 cm² calcula 72 − 24, repetindo o erro de não elevar k ao quadrado."
+    }
+  },
+  {
+    "id": "9G2.5_q013",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pizzaria vende uma pizza média de 20 cm de diâmetro por R$ 30,00. Se o preço fosse proporcional à área (e considerando a mesma espessura), quanto deveria custar uma pizza grande semelhante com 30 cm de diâmetro?",
+    "alternativas": [
+      "R$ 45,00",
+      "R$ 60,00",
+      "R$ 67,50",
+      "R$ 90,00"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A razão dos diâmetros é k = 30/20 = 1,5. A razão das áreas é k² = 1,5² = 2,25. Logo o preço proporcional é 30 × 2,25 = R$ 67,50.",
+    "explicacao_erro": "A resposta certa é R$ 67,50 (k = 1,5; k² = 2,25; 30 × 2,25 = 67,50).",
+    "explicacao_alternativas": {
+      "A": "R$ 45,00 multiplica por k = 1,5, considerando apenas o diâmetro e não a área.",
+      "B": "R$ 60,00 seria o dobro, válido para diâmetro 20·√2 ≈ 28,3 cm.",
+      "D": "R$ 90,00 multiplica por 3, o que seria proporcional a k² apenas para diâmetro ~34,6 cm."
+    }
+  },
+  {
+    "id": "9G2.5_q014",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois triângulos semelhantes têm lados correspondentes medindo (x + 2) e 10 no primeiro, e 6 e 15 no segundo. Qual é o valor de x?",
+    "alternativas": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Montamos (x + 2) / 6 = 10 / 15 = 2 / 3. Assim 3(x + 2) = 12 => x + 2 = 4 => x = 2.",
+    "explicacao_erro": "A resposta certa é 2, pois (x + 2) / 6 = 10 / 15 dá x + 2 = 4, logo x = 2.",
+    "explicacao_alternativas": {
+      "B": "4 é o valor de (x + 2), e não o valor de x.",
+      "C": "6 deixaria o lado igual a 8, e 8/6 ≠ 10/15.",
+      "D": "8 daria lado 10, gerando 10/6 ≠ 10/15."
+    }
+  },
+  {
+    "id": "9G2.5_q015",
+    "habilidade": "9G2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma maquete de um estádio foi feita na escala 1 : 200. Se o gramado real tem área de 7 200 m², qual é a área do gramado na maquete, em cm²?",
+    "alternativas": [
+      "18 cm²",
+      "360 cm²",
+      "1 800 cm²",
+      "3 600 cm²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 1 m² = 10 000 cm², logo 7 200 m² = 72 000 000 cm². Dividindo por k² = 200² = 40 000: 72 000 000 ÷ 40 000 = 1 800 cm².",
+    "explicacao_erro": "A resposta certa é 1 800 cm² (7 200 × 10 000 ÷ 200² = 1 800 cm²).",
+    "explicacao_alternativas": {
+      "A": "18 cm² resulta de usar 1 m² = 100 cm² em vez de 10 000 cm².",
+      "B": "360 cm² divide por 200 em vez de 200², e ainda erra a conversão de unidade.",
+      "D": "3 600 cm² é o dobro do valor correto."
+    }
+  }
+]

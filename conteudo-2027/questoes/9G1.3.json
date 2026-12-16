@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9G1.3_q001",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quais figuras planas formam a <strong>planificação de um cubo</strong>?",
+    "alternativas": [
+      "6 retângulos diferentes",
+      "4 triângulos e 2 quadrados",
+      "4 quadrados e 2 triângulos",
+      "6 quadrados congruentes"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Todas as 6 faces do cubo são quadrados exatamente iguais.",
+    "explicacao_erro": "A resposta certa é 6 quadrados congruentes.",
+    "explicacao_alternativas": {
+      "A": "6 retângulos formam um paralelepípedo reto, não um cubo.",
+      "B": "O cubo não possui faces triangulares.",
+      "C": "Triângulos não fazem parte do cubo."
+    }
+  },
+  {
+    "id": "9G1.3_q002",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A planificação de um <strong>cilindro reto</strong> é composta por:",
+    "alternativas": [
+      "2 círculos e 1 retângulo",
+      "1 círculo e 1 setor circular",
+      "2 quadrados e 1 círculo",
+      "1 círculo e 1 triângulo"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! As duas bases são círculos e a superfície lateral desenrolada forma um retângulo.",
+    "explicacao_erro": "A resposta certa é 2 círculos e 1 retângulo.",
+    "explicacao_alternativas": {
+      "B": "1 círculo e 1 setor circular formam um cone, não um cilindro.",
+      "C": "O cilindro não possui faces quadradas.",
+      "D": "O triângulo não forma a lateral curva de um cilindro."
+    }
+  },
+  {
+    "id": "9G1.3_q003",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao desmontar uma caixa de sapato comum (paralelepípedo reto), quantos retângulos você encontra na planificação?",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Uma caixa fechada em formato de bloco retangular tem 6 faces retangulares (frente, trás, esquerda, direita, topo e fundo).",
+    "explicacao_erro": "A resposta certa é 6 retângulos.",
+    "explicacao_alternativas": {
+      "A": "4 são apenas as faces laterais, sem tampa nem fundo.",
+      "B": "5 seria uma caixa aberta sem tampa.",
+      "D": "8 é o número de vértices da caixa, não de faces."
+    }
+  },
+  {
+    "id": "9G1.3_q004",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual sólido geométrico tem como planificação <strong>1 círculo e 1 setor circular</strong>?",
+    "alternativas": [
+      "Cilindro",
+      "Esfera",
+      "Cone",
+      "Pirâmide"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A base do cone é 1 círculo e sua superfície lateral aberta forma 1 setor circular.",
+    "explicacao_erro": "A resposta certa é Cone.",
+    "explicacao_alternativas": {
+      "A": "O cilindro tem 2 círculos e 1 retângulo.",
+      "B": "A esfera não possui planificação exata em figuras planas simples.",
+      "D": "A pirâmide tem faces poligonais (base + triângulos), sem curvas."
+    }
+  },
+  {
+    "id": "9G1.3_q005",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma planificação apresenta <strong>2 triângulos congruentes e 3 retângulos</strong>. Qual sólido ela representa?",
+    "alternativas": [
+      "Prisma triangular",
+      "Pirâmide triangular",
+      "Pirâmide quadrangular",
+      "Prisma pentagonal"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! As 2 bases são triângulos e as 3 faces laterais são retângulos: trata-se de um prisma triangular.",
+    "explicacao_erro": "A resposta certa é Prisma triangular.",
+    "explicacao_alternativas": {
+      "B": "Uma pirâmide triangular tem 4 triângulos e nenhum retângulo.",
+      "C": "Uma pirâmide quadrangular tem 1 quadrado e 4 triângulos.",
+      "D": "Um prisma pentagonal tem 2 pentágonos e 5 retângulos."
+    }
+  },
+  {
+    "id": "9G1.3_q006",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma lata de leite cilíndrica está em pé sobre uma mesa. Qual é a forma observada na sua <strong>vista frontal</strong> e na sua <strong>vista superior</strong>, respectivamente?",
+    "alternativas": [
+      "Círculo e retângulo",
+      "Círculo e círculo",
+      "Triângulo e círculo",
+      "Retângulo e círculo"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Olhando de frente para o cilindro em pé, vemos um retângulo; olhando exatamente de cima, vemos um círculo.",
+    "explicacao_erro": "A resposta certa é Retângulo e círculo.",
+    "explicacao_alternativas": {
+      "A": "A ordem está invertida (círculo é de cima, retângulo é de frente).",
+      "B": "Círculo em todas as vistas ocorre apenas na esfera.",
+      "C": "Triângulo e círculo correspondem a um cone em pé, não a um cilindro."
+    }
+  },
+  {
+    "id": "9G1.3_q007",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um dado comum (cubo) tem suas faces numeradas de 1 a 6, de modo que <strong>faces opostas sempre somam 7</strong>. Na planificação em cruz, as faces 1, 2, 6 e 5 formam a faixa vertical de 4 quadrados nessa ordem, e as faces 3 e 4 ficam uma de cada lado do 2. Qual face fica oposta à face 1?",
+    "alternativas": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Ao dobrar uma faixa de 4 quadrados (1-2-6-5), o primeiro (1) fica oposto ao terceiro (6), e 1 + 6 = 7.",
+    "explicacao_erro": "A resposta certa é 6 (faces opostas somam 7, e na faixa 1-2-6-5 o 1 e o 6 pulam uma face entre si).",
+    "explicacao_alternativas": {
+      "A": "O 2 é vizinho (adjacente) ao 1, não oposto.",
+      "B": "O 4 fica oposto ao 3 (3 + 4 = 7).",
+      "C": "O 5 é oposto ao 2 (2 + 5 = 7)."
+    }
+  },
+  {
+    "id": "9G1.3_q008",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pirâmide reta de base quadrada está apoiada sobre a mesa. Como é a sua <strong>vista superior</strong> (olhando exatamente de cima)?",
+    "alternativas": [
+      "Apenas um triângulo isósceles",
+      "Um quadrado com suas duas diagonais ligando os vértices ao centro",
+      "Um círculo com um ponto no centro",
+      "Um retângulo dividido ao meio"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! De cima, vê-se o contorno quadrado da base e as quatro arestas laterais projetadas como as duas diagonais que se cruzam no ápice central.",
+    "explicacao_erro": "A resposta certa é: Um quadrado com suas duas diagonais ligando os vértices ao centro.",
+    "explicacao_alternativas": {
+      "A": "O triângulo é a vista frontal ou lateral dessa pirâmide.",
+      "C": "Círculo com ponto no centro é a vista superior de um cone.",
+      "D": "Um retângulo dividido ao meio não representa a simetria da pirâmide quadrada."
+    }
+  },
+  {
+    "id": "9G1.3_q009",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual sólido geométrico tem as <strong>três vistas ortogonais principais</strong> (frontal, lateral e superior) exatamente iguais a <strong>círculos</strong>?",
+    "alternativas": [
+      "Cilindro",
+      "Cone",
+      "Esfera",
+      "Cubo"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! De qualquer ângulo que se olhe uma esfera, sua projeção ortogonal é um círculo.",
+    "explicacao_erro": "A resposta certa é Esfera.",
+    "explicacao_alternativas": {
+      "A": "O cilindro tem retângulo nas vistas frontal e lateral.",
+      "B": "O cone tem triângulo nas vistas frontal e lateral.",
+      "D": "O cubo tem quadrados nas três vistas."
+    }
+  },
+  {
+    "id": "9G1.3_q010",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao planificar um <strong>cilindro reto</strong> de raio da base r = 5 cm e altura h = 12 cm, quais são as dimensões do retângulo lateral? (Use π = 3,14.)",
+    "alternativas": [
+      "12 cm por 31,4 cm",
+      "12 cm por 15,7 cm",
+      "10 cm por 12 cm",
+      "5 cm por 12 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Um lado do retângulo é a altura h = 12 cm, e o outro lado dá a volta na base circular: C = 2·π·r = 2 × 3,14 × 5 = 31,4 cm.",
+    "explicacao_erro": "A resposta certa é 12 cm por 31,4 cm (C = 2 × 3,14 × 5 = 31,4 cm).",
+    "explicacao_alternativas": {
+      "B": "15,7 cm é apenas π·r, metade do contorno da base.",
+      "C": "10 cm é o diâmetro, não o comprimento da circunferência.",
+      "D": "5 cm é o raio, não o contorno."
+    }
+  },
+  {
+    "id": "9G1.3_q011",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um arranjo de 6 quadrados iguais tem 4 quadrados em fila horizontal e 2 quadrados presos acima do primeiro e do segundo quadrado da fila. Essa figura forma um cubo ao dobrar?",
+    "alternativas": [
+      "Sim, pois tem exatamente 6 quadrados.",
+      "Não, pois os dois quadrados extras estão do mesmo lado da faixa e vão se sobrepor.",
+      "Sim, desde que os quadrados tenham área 1.",
+      "Não, pois um cubo precisa de 8 quadrados."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Os 4 quadrados da fila formam as 4 faces laterais. Os outros 2 quadrados devem fechar as duas tampas opostas (um acima e outro abaixo da fila); se ambos estiverem acima, sobrepõem-se na mesma tampa e o fundo fica aberto.",
+    "explicacao_erro": "A resposta certa é: Não, pois os dois quadrados extras estão do mesmo lado da faixa e vão se sobrepor.",
+    "explicacao_alternativas": {
+      "A": "Ter 6 quadrados é necessário, mas não suficiente; a posição importa.",
+      "C": "O tamanho do quadrado não corrige a sobreposição.",
+      "D": "O cubo tem 6 faces quadradas, não 8."
+    }
+  },
+  {
+    "id": "9G1.3_q012",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pilha de cubinhos iguais foi montada sobre uma mesa formando um 'L': na base há 3 cubos em fila da esquerda para a direita, e sobre o cubo da extrema esquerda há mais 2 cubos empilhados (total de 5 cubos). Quantos quadrados aparecem na <strong>vista frontal</strong> e na <strong>vista superior</strong>, respectivamente?",
+    "alternativas": [
+      "5 na frontal e 3 na superior",
+      "3 na frontal e 5 na superior",
+      "4 na frontal e 3 na superior",
+      "5 na frontal e 5 na superior"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! De frente vemos toda a altura da coluna esquerda (3 quadrados) mais os 2 cubos à direita = 5 quadrados. De cima vemos apenas os 3 cubos da base (os empilhados ficam sobre o primeiro).",
+    "explicacao_erro": "A resposta certa é 5 na frontal e 3 na superior.",
+    "explicacao_alternativas": {
+      "B": "Inverte as duas vistas.",
+      "C": "Na vista frontal todos os 5 cubos estão visíveis sem sobreposição.",
+      "D": "Na vista superior, os cubos empilhados na mesma coluna se sobrepõem, mostrando apenas 3 quadrados."
+    }
+  },
+  {
+    "id": "9G1.3_q013",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma planificação possui <strong>2 hexágonos regulares e 6 retângulos</strong>. Ao montar o sólido e olhá-lo de cima (vista superior, apoiado sobre uma das bases hexagonais), o que se observa?",
+    "alternativas": [
+      "Um triângulo equilátero",
+      "Um octógono",
+      "Três retângulos lado a lado",
+      "Um hexágono regular"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A planificação forma um prisma hexagonal reto. Como as duas bases hexagonais são paralelas e iguais, a vista superior mostra exatamente um hexágono regular.",
+    "explicacao_erro": "A resposta certa é Um hexágono regular.",
+    "explicacao_alternativas": {
+      "A": "Não há triângulos nesse sólido.",
+      "B": "As bases têm 6 lados (hexágono), não 8.",
+      "C": "Três retângulos lado a lado aparecem na vista frontal/lateral do prisma hexagonal, não na vista superior."
+    }
+  },
+  {
+    "id": "9G1.3_q014",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual sólido geométrico tem <strong>vista frontal = retângulo</strong>, <strong>vista lateral = triângulo</strong> e <strong>vista superior = retângulo com uma linha central</strong> (como um telhado de duas águas)?",
+    "alternativas": [
+      "Pirâmide quadrangular",
+      "Prisma triangular deitado sobre uma face retangular",
+      "Cilindro deitado",
+      "Cubo"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Um prisma triangular apoiado sobre uma face retangular mostra um triângulo de perfil (vista lateral), um retângulo de frente e um retângulo dividido pela aresta do topo quando visto de cima.",
+    "explicacao_erro": "A resposta certa é Prisma triangular deitado sobre uma face retangular.",
+    "explicacao_alternativas": {
+      "A": "A pirâmide quadrangular tem vista frontal e lateral triangulares.",
+      "C": "O cilindro deitado tem vista lateral circular, não triangular.",
+      "D": "O cubo tem quadrados em todas as vistas."
+    }
+  },
+  {
+    "id": "9G1.3_q015",
+    "habilidade": "9G1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um cone reto foi planificado em um círculo de raio r = 3 cm e um setor circular de raio g = 6 cm (geratriz). Qual é o ângulo central do setor circular na planificação?",
+    "alternativas": [
+      "90°",
+      "120°",
+      "180°",
+      "270°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O arco do setor circular deve ter o mesmo comprimento da base: 2·π·r = 6π cm. Como a circunferência completa de raio g = 6 cm mede 2·π·6 = 12π cm, o arco é metade dela: 360° ÷ 2 = 180°.",
+    "explicacao_erro": "A resposta certa é 180° (α = 360° · r / g = 360° × 3 / 6 = 180°).",
+    "explicacao_alternativas": {
+      "A": "90° ocorreria se r / g = 1 / 4.",
+      "B": "120° ocorreria se r / g = 1 / 3.",
+      "D": "270° ocorreria se r / g = 3 / 4."
+    }
+  }
+]

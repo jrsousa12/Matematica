@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9E2.3_q001",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a <strong>primeira etapa</strong> ao planejar uma pesquisa estatística?",
+    "alternativas": [
+      "Desenhar o gráfico final",
+      "Divulgar as conclusões no mural",
+      "Calcular a média aritmética",
+      "Definir o tema, o objetivo da pesquisa e quem será pesquisado (população/amostra)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Toda pesquisa começa pelo planejamento: o que queremos descobrir, para quê e com quem.",
+    "explicacao_erro": "A resposta certa é: Definir o tema, o objetivo da pesquisa e quem será pesquisado (população/amostra).",
+    "explicacao_alternativas": {
+      "A": "Gráficos são feitos após a coleta e tabulação.",
+      "B": "A divulgação é a etapa final.",
+      "C": "Média só é calculada depois que os dados são coletados."
+    }
+  },
+  {
+    "id": "9E2.3_q002",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pesquisa estatística, o ato de organizar os dados brutos coletados em <strong>tabelas de frequência</strong> é chamado de:",
+    "alternativas": [
+      "amostragem.",
+      "sorteio.",
+      "entrevista.",
+      "tabulação (ou apuração)."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Tabular significa contar as ocorrências e organizá-las em tabelas.",
+    "explicacao_erro": "A resposta certa é tabulação (ou apuração).",
+    "explicacao_alternativas": {
+      "A": "Amostragem é a seleção da amostra.",
+      "B": "Sorteio é um método de escolha aleatória.",
+      "C": "Entrevista é uma forma de coleta."
+    }
+  },
+  {
+    "id": "9E2.3_q003",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual sequência representa a ordem lógica correta dos passos de uma pesquisa?",
+    "alternativas": [
+      "Planejamento → Coleta → Tabulação e Gráficos → Análise e Conclusão",
+      "Coleta → Planejamento → Análise → Tabulação",
+      "Tabulação → Coleta → Planejamento → Conclusão",
+      "Conclusão → Planejamento → Coleta → Tabulação"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Primeiro planeja-se, depois coleta-se, em seguida organiza-se em tabelas/gráficos e por fim analisa-se para concluir.",
+    "explicacao_erro": "A resposta certa é: Planejamento → Coleta → Tabulação e Gráficos → Análise e Conclusão.",
+    "explicacao_alternativas": {
+      "B": "Não se coleta antes de planejar nem se analisa antes de tabular.",
+      "C": "Não há dados para tabular antes da coleta.",
+      "D": "A conclusão vem no final, não no começo."
+    }
+  },
+  {
+    "id": "9E2.3_q004",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma turma quer descobrir o gênero de filme preferido dos colegas. Qual ferramenta é mais prática para realizar a <strong>coleta de dados</strong>?",
+    "alternativas": [
+      "Um transferidor",
+      "Um compasso",
+      "Uma balança",
+      "Um questionário (impresso ou digital)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Questionários ou formulários estruturados são instrumentos ideais para coletar preferências.",
+    "explicacao_erro": "A resposta certa é Um questionário (impresso ou digital).",
+    "explicacao_alternativas": {
+      "A": "Transferidor mede ângulos.",
+      "B": "Compasso traça arcos.",
+      "C": "Balança mede massa."
+    }
+  },
+  {
+    "id": "9E2.3_q005",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Por que é importante elaborar perguntas <strong>claras e neutras</strong> em um questionário?",
+    "alternativas": [
+      "Para garantir que todas as pessoas respondam exatamente a mesma coisa.",
+      "Para evitar dúvidas de interpretação e não induzir o entrevistado a uma resposta específica.",
+      "Para que o questionário fique mais longo.",
+      "Para dispensar a necessidade de tabular os dados."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Perguntas confusas ou tendenciosas geram respostas distorcidas e prejudicam a confiabilidade da pesquisa.",
+    "explicacao_erro": "A resposta certa é: Para evitar dúvidas de interpretação e não induzir o entrevistado a uma resposta específica.",
+    "explicacao_alternativas": {
+      "A": "Pessoas diferentes têm opiniões diferentes; neutralidade não força igualdade.",
+      "C": "Questionários bons costumam ser objetivos, não longos sem necessidade.",
+      "D": "Os dados sempre precisam ser tabulados."
+    }
+  },
+  {
+    "id": "9E2.3_q006",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das perguntas abaixo é <strong>tendenciosa</strong> (induz o entrevistado) e deveria ser reescrita antes da coleta?",
+    "alternativas": [
+      "'Qual é o seu meio de transporte principal para ir à escola?'",
+      "'Quantos dias por semana você pratica esportes?'",
+      "'Você concorda que a merenda escolar excelente de hoje deve continuar igual?'",
+      "'Em qual faixa de horário você prefere estudar?'"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O adjetivo 'excelente' e o início 'Você concorda que...' pressionam o entrevistado a responder positivamente.",
+    "explicacao_erro": "A resposta certa é: 'Você concorda que a merenda escolar excelente de hoje deve continuar igual?'",
+    "explicacao_alternativas": {
+      "A": "Pergunta neutra e objetiva.",
+      "B": "Pergunta neutra de contagem.",
+      "D": "Pergunta neutra de preferência."
+    }
+  },
+  {
+    "id": "9E2.3_q007",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pesquisa sobre hábitos de leitura, 40 alunos responderam quantos livros leram no semestre. Os dados foram organizados em uma tabela com as frequências: 0 livros (8 alunos), 1 livro (12 alunos), 2 livros (14 alunos) e 3 livros (6 alunos). Qual é a <strong>frequência relativa</strong> de quem leu 2 livros?",
+    "alternativas": [
+      "14%",
+      "28%",
+      "35%",
+      "40%"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Total = 8 + 12 + 14 + 6 = 40 alunos. Frequência relativa = 14 ÷ 40 = 0,35 = 35%.",
+    "explicacao_erro": "A resposta certa é 35% (14 ÷ 40 = 0,35 = 35%).",
+    "explicacao_alternativas": {
+      "A": "14 é a frequência absoluta, não a porcentagem sobre 40.",
+      "B": "28% corresponde a 14 ÷ 50.",
+      "D": "40 é o total de alunos."
+    }
+  },
+  {
+    "id": "9E2.3_q008",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Antes de aplicar um questionário para 1 000 pessoas, os pesquisadores costumam testá-lo com 15 ou 20 voluntários. Para que serve esse <strong>pré-teste (piloto)</strong>?",
+    "alternativas": [
+      "Para identificar perguntas ambíguas, opções faltantes ou erros no formulário antes da coleta oficial.",
+      "Para já encerrar a pesquisa e não precisar das 1 000 pessoas.",
+      "Para escolher as respostas que dão o resultado desejado.",
+      "Para substituir a etapa de análise dos dados."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O pré-teste valida a clareza e o funcionamento do questionário em pequena escala antes do gasto maior da coleta completa.",
+    "explicacao_erro": "A resposta certa é: Para identificar perguntas ambíguas, opções faltantes ou erros no formulário antes da coleta oficial.",
+    "explicacao_alternativas": {
+      "B": "15 pessoas não substituem uma amostra planejada de 1 000.",
+      "C": "Pesquisa séria não manipula resultados.",
+      "D": "A análise continua sendo necessária após a coleta."
+    }
+  },
+  {
+    "id": "9E2.3_q009",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao construir uma tabela para apresentar os resultados de uma pesquisa, quais elementos são essenciais para que qualquer leitor entenda os dados sem confusão?",
+    "alternativas": [
+      "Apenas números soltos sem texto.",
+      "Título claro, cabeçalhos das colunas com unidades (ex.: %, pessoas) e fonte dos dados.",
+      "Cores brilhantes em todas as células.",
+      "O nome completo de todos os entrevistados."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Título, cabeçalhos com unidades e fonte garantem transparência e leitura imediata da tabela.",
+    "explicacao_erro": "A resposta certa é: Título claro, cabeçalhos das colunas com unidades (ex.: %, pessoas) e fonte dos dados.",
+    "explicacao_alternativas": {
+      "A": "Números sem contexto não informam o que está sendo medido.",
+      "C": "Excesso de cores atrapalha a leitura.",
+      "D": "Entrevistados têm privacidade preservada na divulgação agregada."
+    }
+  },
+  {
+    "id": "9E2.3_q010",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um aluno aplicou um formulário com a pergunta: 'Quantas horas você usa o celular por dia?', oferecendo apenas as opções: '1 hora', '2 horas' e '3 horas'. Qual falha de elaboração existe nessa pergunta?",
+    "alternativas": [
+      "As opções não cobrem todas as possibilidades reais (ex.: 0 horas ou mais de 3 horas).",
+      "A pergunta tem menos de 20 palavras.",
+      "Não se pode perguntar sobre horas de uso.",
+      "Faltou perguntar a cor do celular."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Opções de resposta fechada devem ser exaustivas (cobrir todos os casos, como 'Menos de 1h' e 'Mais de 3h') e mutuamente exclusivas.",
+    "explicacao_erro": "A resposta certa é: As opções não cobrem todas as possibilidades reais (ex.: 0 horas ou mais de 3 horas).",
+    "explicacao_alternativas": {
+      "B": "Perguntas curtas e diretas são desejáveis.",
+      "C": "Tempo de uso é uma variável quantitativa válida.",
+      "D": "Cor do aparelho é irrelevante para o objetivo."
+    }
+  },
+  {
+    "id": "9E2.3_q011",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um formulário de satisfação com faixas etárias, as opções estavam assim: '10 a 15 anos', '15 a 20 anos', '20 a 30 anos'. Qual é o erro técnico nessa divisão?",
+    "alternativas": [
+      "Falta a opção para quem tem 25 anos.",
+      "As faixas se sobrepõem nos limites (quem tem exatamente 15 ou 20 anos não sabe qual marcar).",
+      "Idade não pode ser dividida em faixas.",
+      "Os intervalos deveriam todos ter tamanho 2."
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! As categorias devem ser mutuamente exclusivas. O correto seria '10 a 14 anos', '15 a 19 anos', '20 a 29 anos' (ou usando colchetes/limites claros).",
+    "explicacao_erro": "A resposta certa é: As faixas se sobrepõem nos limites (quem tem exatamente 15 ou 20 anos não sabe qual marcar).",
+    "explicacao_alternativas": {
+      "A": "25 anos está dentro de '20 a 30 anos'.",
+      "C": "É muito comum agrupar idades em faixas etárias.",
+      "D": "Intervalos não precisam obrigatoriamente ter tamanho 2."
+    }
+  },
+  {
+    "id": "9E2.3_q012",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para mostrar a <strong>evolução da temperatura média mensal</strong> de uma cidade ao longo dos 12 meses do ano, qual tipo de gráfico é o mais adequado?",
+    "alternativas": [
+      "Gráfico de setores (pizza)",
+      "Pictograma sem escala",
+      "Gráfico de linhas",
+      "Diagrama de árvore"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O gráfico de linhas evidencia tendências, subidas e descidas ao longo do tempo (série temporal).",
+    "explicacao_erro": "A resposta certa é Gráfico de linhas.",
+    "explicacao_alternativas": {
+      "A": "Gráfico de setores serve para partes de um todo que somam 100%, não para evolução temporal de temperatura.",
+      "B": "Gráfico sem escala distorce os valores.",
+      "D": "Diagrama de árvore é usado em contagem/probabilidade."
+    }
+  },
+  {
+    "id": "9E2.3_q013",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Durante a apuração de uma pesquisa com 250 formulários, percebeu-se que 10 formulários estavam em branco na pergunta 3. Qual é o procedimento estatístico correto ao apresentar os resultados da pergunta 3?",
+    "alternativas": [
+      "Preencher os 10 formulários com a resposta mais comum.",
+      "Somar 10 pontos percentuais em cada alternativa.",
+      "Jogar fora toda a pesquisa dos 250 participantes.",
+      "Registrar os 10 casos como 'Não respondeu / Em branco' (ou informar a base real de 240 respostas válidas)."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Transparência estatística exige não inventar dados: relata-se a categoria 'Não respondeu' ou calcula-se a porcentagem sobre as respostas válidas deixando isso explícito.",
+    "explicacao_erro": "A resposta certa é: Registrar os 10 casos como 'Não respondeu / Em branco' (ou informar a base real de 240 respostas válidas).",
+    "explicacao_alternativas": {
+      "A": "Inventar respostas falsifica os dados.",
+      "B": "Somar 10% arbitrariamente distorce os resultados.",
+      "C": "As demais perguntas respondidas continuam válidas."
+    }
+  },
+  {
+    "id": "9E2.3_q014",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pesquisa em que cada entrevistado podia marcar <strong>mais de uma opção</strong> (ex.: 'Quais redes sociais você usa?'), qual gráfico NÃO deve ser usado para mostrar os percentuais de uso de cada rede?",
+    "alternativas": [
+      "Gráfico de barras horizontais",
+      "Gráfico de colunas",
+      "Gráfico de setores (pizza)",
+      "Tabela de frequências"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Em perguntas de múltipla escolha com várias respostas por pessoa, a soma das porcentagens passa de 100%, tornando o gráfico de setores (que representa um todo de 100%) inadequado.",
+    "explicacao_erro": "A resposta certa é Gráfico de setores (pizza).",
+    "explicacao_alternativas": {
+      "A": "Barras horizontais mostram perfeitamente taxas individuais que somam mais de 100%.",
+      "B": "Colunas também servem bem para comparar percentuais independentes.",
+      "D": "Tabelas podem listar livremente a frequência de cada item."
+    }
+  },
+  {
+    "id": "9E2.3_q015",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um relatório de pesquisa concluiu: '80% dos entrevistados praticam esportes'. Para o leitor avaliar se esse dado é confiável, qual informação metodológica precisa acompanhar a conclusão?",
+    "alternativas": [
+      "O tamanho e o perfil da amostra, a data e o local da coleta.",
+      "A marca da caneta usada na entrevista.",
+      "A cor do papel do questionário.",
+      "O horário exato em que o gráfico foi desenhado."
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Saber quantas pessoas foram ouvidas, quem eram (ex.: frequentadores de clube vs. população geral) e quando foram ouvidas é essencial para julgar a validade da conclusão.",
+    "explicacao_erro": "A resposta certa é: O tamanho e o perfil da amostra, a data e o local da coleta.",
+    "explicacao_alternativas": {
+      "B": "Irrelevante para a qualidade dos dados.",
+      "C": "Irrelevante para a metodologia.",
+      "D": "A hora do desenho não afeta a amostra."
+    }
+  }
+]

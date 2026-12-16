@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9G2.4_l01",
+    "habilidade": "9G2.4",
+    "titulo": "Pitágoras e relações métricas",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "No triângulo retângulo, o lado maior oposto ao ângulo de 90° é a hipotenusa (a) e os outros dois são os catetos (b e c). Pelo Teorema de Pitágoras: a² = b² + c²."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Calculando a hipotenusa",
+        "enunciado": "Um triângulo retângulo tem catetos medindo 6 cm e 8 cm. Quanto mede a hipotenusa?",
+        "passos": [
+          "Aplicamos o Teorema de Pitágoras: a² = b² + c².",
+          "Substituímos os catetos: a² = 6² + 8² = 36 + [[64]].",
+          "Somamos: a² = [[100]].",
+          "Extraímos a raiz quadrada: a = √100 = [[10]] cm.",
+          "Resposta: A hipotenusa mede 10 cm."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Altura relativa à hipotenusa",
+        "enunciado": "Em um triângulo retângulo, as projeções dos catetos sobre a hipotenusa medem m = 4 cm e n = 9 cm. Qual é a altura h relativa à hipotenusa?",
+        "passos": [
+          "Pela relação métrica da altura, h² = m · n.",
+          "Substituímos os valores: h² = 4 × 9 = [[36]].",
+          "Extraímos a raiz: h = √36 = [[6]] cm.",
+          "Resposta: A altura h mede 6 cm."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Somar os quadrados quando já conhecemos a hipotenusa e queremos achar um cateto.",
+        "certo": "A hipotenusa fica sempre isolada antes do sinal de igual (a² = b² + c²). Para achar um cateto, subtraímos: b² = a² − c²."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Uma escada de 5 m está apoiada em um muro vertical, com a base a 3 m do muro. A que altura do chão a escada toca o muro?",
+          "alternativas": [
+            "2 m",
+            "4 m",
+            "5,8 m",
+            "8 m"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! A escada é a hipotenusa (5 m). Temos 5² = 3² + h², logo 25 = 9 + h², h² = 16 e h = 4 m.",
+          "explicacao_erro": "A resposta certa é 4 m, usando Pitágoras: 5² = 3² + h² => h = 4 m.",
+          "explicacao_alternativas": {
+            "A": "2 m resulta de subtrair 5 − 3 diretamente, sem elevar ao quadrado.",
+            "C": "5,8 m viria de somar 5² + 3² = 34 em vez de subtrair.",
+            "D": "8 m é apenas a soma 5 + 3."
+          }
+        },
+        "dica": "A escada inclinada é a hipotenusa (5 m); o chão (3 m) e o muro (h) são os catetos."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Teorema de Pitágoras: a² = b² + c² (a = hipotenusa, b e c = catetos).",
+        "Relações métricas com altura h e projeções m e n: h² = m · n e a · h = b · c.",
+        "Catetos e projeções: b² = a · m e c² = a · n (onde a = m + n).",
+        "Ternos pitagóricos úteis: (3, 4, 5), (6, 8, 10), (5, 12, 13)."
+      ],
+      "exemplo": {
+        "enunciado": "Cateto 5 cm e hipotenusa 13 cm. Quanto mede o outro cateto?",
+        "resposta": "13² = 5² + c² => 169 − 25 = 144 => c = 12 cm."
+      },
+      "cuidado": "As relações métricas e o Teorema de Pitágoras só se aplicam a triângulos retângulos (com um ângulo de 90°)."
+    },
+    "leia_mais": [
+      "As relações métricas do triângulo retângulo não são fórmulas soltas: todas nascem da semelhança entre o triângulo retângulo grande e os dois triângulos menores formados ao traçar a altura h.",
+      "Na construção civil, pedreiros usam o terno pitagórico 3-4-5 (por exemplo, 60 cm, 80 cm e 100 cm) para garantir que paredes fiquem perfeitamente no esquadro de 90°."
+    ]
+  }
+]

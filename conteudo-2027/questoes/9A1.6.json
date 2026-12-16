@@ -1,0 +1,407 @@
+[
+  {
+    "id": "9A1.6_q001",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das equações abaixo é uma <strong>equação do 2º grau</strong> na incógnita x?",
+    "alternativas": [
+      "3x + 5 = 0",
+      "x³ − x = 0",
+      "2x² − 7x + 1 = 0",
+      "0x² + 4x − 8 = 0"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Tem a forma ax² + bx + c = 0 com o maior expoente de x igual a 2 e coeficiente a = 2 ≠ 0.",
+    "explicacao_erro": "A resposta certa é 2x² − 7x + 1 = 0.",
+    "explicacao_alternativas": {
+      "A": "3x + 5 = 0 é do 1º grau.",
+      "B": "x³ − x = 0 é do 3º grau.",
+      "D": "Como a = 0, o termo x² desaparece e sobra 4x − 8 = 0 (1º grau)."
+    }
+  },
+  {
+    "id": "9A1.6_q002",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na equação <strong>3x² − 5x − 2 = 0</strong>, quais são respectivamente os coeficientes a, b e c?",
+    "alternativas": [
+      "a = 3, b = 5, c = 2",
+      "a = 3, b = −5, c = 2",
+      "a = −5, b = 3, c = −2",
+      "a = 3, b = −5, c = −2"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Os sinais acompanham os coeficientes: a = 3 (de x²), b = −5 (de x) e c = −2 (termo independente).",
+    "explicacao_erro": "A resposta certa é a = 3, b = −5, c = −2.",
+    "explicacao_alternativas": {
+      "A": "Ignora os sinais negativos de b e c.",
+      "B": "Erra o sinal de c.",
+      "C": "Troca a ordem de a e b."
+    }
+  },
+  {
+    "id": "9A1.6_q003",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual equação traduz corretamente a frase: 'O quadrado de um número x diminuído de 16 é igual a zero'?",
+    "alternativas": [
+      "2x − 16 = 0",
+      "x² + 16 = 0",
+      "x² − 16 = 0",
+      "(x − 16)² = 0"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 'Quadrado de x' é x², e 'diminuído de 16' é − 16: x² − 16 = 0.",
+    "explicacao_erro": "A resposta certa é x² − 16 = 0.",
+    "explicacao_alternativas": {
+      "A": "2x é o dobro de x, não o quadrado.",
+      "B": "x² + 16 indica soma (aumentado de 16).",
+      "D": "(x − 16)² = 0 é o quadrado da diferença entre x e 16."
+    }
+  },
+  {
+    "id": "9A1.6_q004",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem largura x e comprimento (x + 5). Sabendo que sua área é 36 m², qual equação na forma reduzida representa essa situação?",
+    "alternativas": [
+      "x² + 5x + 36 = 0",
+      "x² − 5x − 36 = 0",
+      "2x + 5 − 36 = 0",
+      "x² + 5x − 36 = 0"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! x(x + 5) = 36 => x² + 5x = 36 => x² + 5x − 36 = 0.",
+    "explicacao_erro": "A resposta certa é x² + 5x − 36 = 0.",
+    "explicacao_alternativas": {
+      "A": "Ao passar 36 para a esquerda, ele fica negativo (−36).",
+      "B": "Troca o sinal de +5x para −5x.",
+      "C": "Soma x + (x + 5) em vez de multiplicar as dimensões."
+    }
+  },
+  {
+    "id": "9A1.6_q005",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Escrevendo a equação <strong>x² = 7x − 10</strong> na forma reduzida ax² + bx + c = 0 (com a = 1), obtemos:",
+    "alternativas": [
+      "x² + 7x − 10 = 0",
+      "x² − 7x − 10 = 0",
+      "x² − 7x + 10 = 0",
+      "x² + 7x + 10 = 0"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Passando 7x e −10 para o lado esquerdo com sinais trocados: x² − 7x + 10 = 0.",
+    "explicacao_erro": "A resposta certa é x² − 7x + 10 = 0.",
+    "explicacao_alternativas": {
+      "A": "Não trocou os sinais ao mudar de lado.",
+      "B": "Esqueceu de trocar o sinal de −10 para +10.",
+      "D": "Esqueceu de trocar o sinal de +7x para −7x."
+    }
+  },
+  {
+    "id": "9A1.6_q006",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O produto de dois números inteiros consecutivos é igual a 56. Chamando o menor número de x, qual equação do 2º grau modela o problema?",
+    "alternativas": [
+      "2x + 1 − 56 = 0",
+      "x² + 2x − 56 = 0",
+      "x² − x − 56 = 0",
+      "x² + x − 56 = 0"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Os números são x e (x + 1). O produto é x(x + 1) = 56 => x² + x − 56 = 0.",
+    "explicacao_erro": "A resposta certa é x² + x − 56 = 0.",
+    "explicacao_alternativas": {
+      "A": "2x + 1 é a soma dos números, não o produto.",
+      "B": "x(x + 2) seria para dois números pares ou ímpares consecutivos.",
+      "C": "x² − x ocorre se o menor for (x − 1) e o maior for x."
+    }
+  },
+  {
+    "id": "9A1.6_q007",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Reduzindo a equação <strong>(x + 2)² = 9</strong> à forma ax² + bx + c = 0 (com a = 1), obtemos:",
+    "alternativas": [
+      "x² + 2x − 5 = 0",
+      "x² + 4 − 9 = 0",
+      "x² + 4x − 5 = 0",
+      "x² + 4x + 13 = 0"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (x + 2)² = x² + 4x + 4. Assim: x² + 4x + 4 − 9 = 0 => x² + 4x − 5 = 0.",
+    "explicacao_erro": "A resposta certa é x² + 4x − 5 = 0.",
+    "explicacao_alternativas": {
+      "A": "Usou 2x em vez de 4x no termo do meio.",
+      "B": "Esqueceu o termo do meio (2·x·2 = 4x) ao expandir (x + 2)².",
+      "D": "Somou 4 + 9 em vez de fazer 4 − 9."
+    }
+  },
+  {
+    "id": "9A1.6_q008",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem base (x + 4) e altura x. Se a sua área é 30 cm², qual equação do 2º grau reduzida representa essa situação?",
+    "alternativas": [
+      "x² + 4x − 30 = 0",
+      "x² + 2x − 30 = 0",
+      "x² + 4x − 15 = 0",
+      "x² + 4x − 60 = 0"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Área do triângulo = (base × altura) ÷ 2 = 30 => x(x + 4) ÷ 2 = 30 => x(x + 4) = 60 => x² + 4x − 60 = 0.",
+    "explicacao_erro": "A resposta certa é x² + 4x − 60 = 0.",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de dividir por 2 na fórmula da área do triângulo.",
+      "B": "Dividiu apenas o 4x por 2 e não o x².",
+      "C": "Dividiu 30 por 2 em vez de multiplicar 30 por 2."
+    }
+  },
+  {
+    "id": "9A1.6_q009",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual equação na forma reduzida é equivalente a <strong>3x(x − 2) = x² + 5</strong>?",
+    "alternativas": [
+      "2x² − 6x − 5 = 0",
+      "2x² − 2x − 5 = 0",
+      "4x² − 6x + 5 = 0",
+      "2x² + 6x − 5 = 0"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 3x² − 6x = x² + 5 => 3x² − x² − 6x − 5 = 0 => 2x² − 6x − 5 = 0.",
+    "explicacao_erro": "A resposta certa é 2x² − 6x − 5 = 0.",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de multiplicar 3x por (−2) na distributiva.",
+      "C": "Somou 3x² + x² em vez de subtrair.",
+      "D": "Trocou o sinal de −6x para +6x."
+    }
+  },
+  {
+    "id": "9A1.6_q010",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma dos quadrados de dois números naturais consecutivos é 61. Chamando o menor de x, qual equação modela o problema?",
+    "alternativas": [
+      "2x² + 2x − 60 = 0",
+      "2x² − 60 = 0",
+      "x² + 2x − 60 = 0",
+      "2x² + x − 60 = 0"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! x² + (x + 1)² = 61 => x² + x² + 2x + 1 = 61 => 2x² + 2x − 60 = 0.",
+    "explicacao_erro": "A resposta certa é 2x² + 2x − 60 = 0.",
+    "explicacao_alternativas": {
+      "B": "Esqueceu o termo 2x ao expandir (x + 1)².",
+      "C": "Esqueceu de somar x² + x² = 2x².",
+      "D": "Usou x em vez de 2x no produto notável."
+    }
+  },
+  {
+    "id": "9A1.6_q011",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um polígono convexo de n lados, o número de diagonais é dado por d = n(n − 3) / 2. Sabendo que um polígono possui <strong>35 diagonais</strong>, qual equação do 2º grau determina n?",
+    "alternativas": [
+      "n² − 3n − 35 = 0",
+      "n² − 3n − 70 = 0",
+      "n² + 3n − 70 = 0",
+      "2n² − 3n − 35 = 0"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! n(n − 3)/2 = 35 => n(n − 3) = 70 => n² − 3n − 70 = 0.",
+    "explicacao_erro": "A resposta certa é n² − 3n − 70 = 0.",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de multiplicar 35 por 2.",
+      "C": "Trocou o sinal de −3n para +3n.",
+      "D": "Multiplicou apenas n² por 2 em vez de multiplicar o 35 por 2."
+    }
+  },
+  {
+    "id": "9A1.6_q012",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma foto retangular de 10 cm × 15 cm terá uma moldura de largura uniforme x em toda a sua volta (aumentando cada dimensão em 2x). Se a área total com a moldura for 266 cm², qual equação reduzida modela x?",
+    "alternativas": [
+      "4x² + 50x − 116 = 0",
+      "x² + 25x − 116 = 0",
+      "4x² + 25x − 116 = 0",
+      "4x² + 50x + 150 = 0"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! As dimensões externas são (10 + 2x) e (15 + 2x). Produto: (10 + 2x)(15 + 2x) = 150 + 20x + 30x + 4x² = 4x² + 50x + 150 = 266 => 4x² + 50x − 116 = 0.",
+    "explicacao_erro": "A resposta certa é 4x² + 50x − 116 = 0.",
+    "explicacao_alternativas": {
+      "B": "Usou (10 + x)(15 + x) em vez de (10 + 2x)(15 + 2x).",
+      "C": "Somou apenas 25x no termo do meio em vez de 50x.",
+      "D": "Esqueceu de subtrair 266."
+    }
+  },
+  {
+    "id": "9A1.6_q013",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo retângulo tem catetos medindo x e (x + 7), e hipotenusa medindo (x + 8). Aplicando Pitágoras e reduzindo à forma padrão, obtemos:",
+    "alternativas": [
+      "x² − 2x − 15 = 0",
+      "x² + 2x − 15 = 0",
+      "x² − 2x + 15 = 0",
+      "2x² − 2x − 15 = 0"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! x² + (x + 7)² = (x + 8)² => x² + x² + 14x + 49 = x² + 16x + 64 => x² − 2x − 15 = 0.",
+    "explicacao_erro": "A resposta certa é x² − 2x − 15 = 0.",
+    "explicacao_alternativas": {
+      "B": "Errou o sinal de 14x − 16x = −2x.",
+      "C": "Errou o sinal de 49 − 64 = −15.",
+      "D": "Não cancelou um x² de ambos os lados."
+    }
+  },
+  {
+    "id": "9A1.6_q014",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Reduza a equação fracionária <strong>x + (6 / x) = 5</strong> (com x ≠ 0) à forma de equação do 2º grau:",
+    "alternativas": [
+      "x² + 5x + 6 = 0",
+      "x² − 5x + 6 = 0",
+      "x² − 5x − 6 = 0",
+      "x² + 6x − 5 = 0"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Multiplicamos toda a equação por x: x² + 6 = 5x => x² − 5x + 6 = 0.",
+    "explicacao_erro": "A resposta certa é x² − 5x + 6 = 0.",
+    "explicacao_alternativas": {
+      "A": "Não trocou o sinal de 5x ao passar para a esquerda.",
+      "C": "Trocou indevidamente o sinal do +6.",
+      "D": "Multiplicou os termos errados por x."
+    }
+  },
+  {
+    "id": "9A1.6_q015",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual equação do 2º grau possui exatamente as raízes <strong>x₁ = 3</strong> e <strong>x₂ = −4</strong>?",
+    "alternativas": [
+      "x² − x − 12 = 0",
+      "x² + x − 12 = 0",
+      "x² + x + 12 = 0",
+      "x² − 7x − 12 = 0"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! (x − 3)(x + 4) = x² + 4x − 3x − 12 = x² + x − 12 = 0 (Soma S = 3 + (−4) = −1 => b = −S = +1; Produto P = −12).",
+    "explicacao_erro": "A resposta certa é x² + x − 12 = 0.",
+    "explicacao_alternativas": {
+      "A": "x² − x − 12 = 0 tem raízes 4 e −3.",
+      "C": "x² + x + 12 = 0 tem Δ < 0 (sem raízes reais).",
+      "D": "Soma e produto incorretos."
+    }
+  }
+]

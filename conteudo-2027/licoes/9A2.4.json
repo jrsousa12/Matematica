@@ -1,0 +1,80 @@
+[
+  {
+    "id": "9A2.4_l01",
+    "habilidade": "9A2.4",
+    "titulo": "Problemas com equação do 2º grau",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Para resolver problemas com equação do 2º grau: 1) defina x, 2) monte e reduza a ax² + bx + c = 0, 3) resolva, 4) confira se cada raiz faz sentido (medidas não são negativas)."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Dimensões de um jardim",
+        "enunciado": "Um jardim retangular tem comprimento 4 m maior que a largura e área total de 45 m². Quais são suas dimensões?",
+        "passos": [
+          "Chamamos a largura de x (com x > 0) e o comprimento de (x + 4).",
+          "Montamos a área: x(x + 4) = 45 => x² + 4x − 45 = 0.",
+          "Resolvemos por Bhaskara: Δ = 16 − 4(1)(−45) = 16 + 180 = [[196]] (√196 = 14).",
+          "x = (−4 ± 14) / 2 => x₁ = [[5]] e x₂ = −9 (descartamos −9 porque largura é positiva).",
+          "Resposta: Largura 5 m e comprimento 9 m."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Problema numérico",
+        "enunciado": "O produto de dois números naturais consecutivos é 132. Quais são esses números?",
+        "passos": [
+          "Os números são n e (n + 1). Temos n(n + 1) = 132 => n² + n − 132 = 0.",
+          "Δ = 1 − 4(1)(−132) = 529 => √529 = [[23]].",
+          "n = (−1 ± 23) / 2 => n₁ = [[11]] (e descartamos −12 pois n é natural).",
+          "Resposta: Os números são 11 e 12."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Aceitar raízes negativas ou nulas para comprimentos, idades ou quantidades de objetos sem conferir o enunciado.",
+        "certo": "Sempre releia o que a questão pede: às vezes ela quer x, outras vezes quer (x + 4), o perímetro ou apenas a raiz positiva."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "A soma de um número positivo com o seu quadrado é igual a 30. Qual é esse número?",
+          "alternativas": [
+            "4",
+            "5",
+            "6",
+            "15"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Correto! x + x² = 30 => x² + x − 30 = 0. As raízes são 5 e −6; como o número é positivo, vale 5 (5 + 25 = 30).",
+          "explicacao_erro": "A resposta certa é 5 (5 + 5² = 5 + 25 = 30).",
+          "explicacao_alternativas": {
+            "A": "4 + 4² = 4 + 16 = 20 ≠ 30.",
+            "C": "6 + 6² = 6 + 36 = 42 ≠ 30.",
+            "D": "15 + 15² = 240 ≠ 30."
+          }
+        },
+        "dica": "Monte x² + x − 30 = 0 e escolha a raiz positiva."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Passos: nomear x → montar equação → reduzir a ax² + bx + c = 0 → resolver → interpretar raízes.",
+        "Descarte raízes incompatíveis com o contexto (medidas negativas, contagem fracionária).",
+        "Em geometria, use fórmulas de área (retângulo b·h, triângulo b·h/2) e Pitágoras.",
+        "Confira sempre substituindo o valor achado de volta no texto do problema."
+      ],
+      "exemplo": {
+        "enunciado": "Um quadrado tem área numericamente igual ao triplo do seu lado. Qual o lado?",
+        "resposta": "L² = 3L => L(L − 3) = 0 => L = 3 (descarta-se L = 0)."
+      },
+      "cuidado": "Se o problema pede a soma ou o perímetro após achar x, não pare na raiz x!"
+    },
+    "leia_mais": [
+      "Problemas de cercados, molduras de quadros, trajetória de projéteis e otimização de áreas são clássicos em provas como SAEB, ENEM e vestibulares porque conectam álgebra e geometria.",
+      "Ao modelar aumentos sucessivos ou descontos aplicados sobre áreas, a equação do 2º grau aparece naturalmente porque multiplicamos duas dimensões variáveis."
+    ]
+  }
+]

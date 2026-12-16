@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9A1.1_q001",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <em>x</em> na equação <strong>3x + 4 = 19</strong>?",
+    "alternativas": [
+      "15",
+      "7",
+      "5",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 3x = 19 − 4 → 3x = 15 → x = 5.",
+    "explicacao_erro": "A resposta certa é 5: subtraímos 4 (3x = 15) e dividimos por 3 (x = 5).",
+    "explicacao_alternativas": {
+      "A": "15 é o valor de 3x; faltou dividir por 3.",
+      "B": "Ao passar 4 para o outro lado, subtraímos (19 − 4 = 15), não somamos.",
+      "D": "15 ÷ 3 = 5, não 12."
+    }
+  },
+  {
+    "id": "9A1.1_q002",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva a equação <strong>5x − 8 = 12</strong>:",
+    "alternativas": [
+      "0,8",
+      "−4",
+      "20",
+      "4"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 5x = 12 + 8 → 5x = 20 → x = 4.",
+    "explicacao_erro": "A resposta certa é 4, pois 5x = 20 e 20 ÷ 5 = 4.",
+    "explicacao_alternativas": {
+      "A": "O −8 passa somando (+8), formando 12 + 8 = 20.",
+      "B": "20 ÷ 5 = +4 (positivo).",
+      "C": "20 é o valor de 5x; faltou dividir por 5."
+    }
+  },
+  {
+    "id": "9A1.1_q003",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual número é solução da equação <strong>7x = 2x + 35</strong>?",
+    "alternativas": [
+      "5",
+      "9",
+      "7",
+      "3,9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 7x − 2x = 35 → 5x = 35 → x = 7.",
+    "explicacao_erro": "A resposta certa é 7, pois 5x = 35 e 35 ÷ 5 = 7.",
+    "explicacao_alternativas": {
+      "A": "35 ÷ 5 = 7, não 5.",
+      "B": "Ao passar 2x para a esquerda, ele subtrai (7x − 2x = 5x), não soma.",
+      "D": "Não somamos 7x + 2x; subtraímos."
+    }
+  },
+  {
+    "id": "9A1.1_q004",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a raiz da equação <strong>6x − 9 = 4x + 5</strong>?",
+    "alternativas": [
+      "2",
+      "−2",
+      "14",
+      "7"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 6x − 4x = 5 + 9 → 2x = 14 → x = 7.",
+    "explicacao_erro": "A resposta certa é 7: 2x = 14, logo x = 7.",
+    "explicacao_alternativas": {
+      "A": "Ao passar −9 para a direita, ele vira +9 (5 + 9 = 14).",
+      "B": "−4 ÷ 2 seria −2, mas 5 + 9 = +14.",
+      "C": "14 é o valor de 2x; faltou dividir por 2."
+    }
+  },
+  {
+    "id": "9A1.1_q005",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolvendo a equação <strong>3(x − 2) = x + 10</strong>, encontramos:",
+    "alternativas": [
+      "x = 8",
+      "x = 6",
+      "x = 4",
+      "x = 16"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 3x − 6 = x + 10 → 3x − x = 10 + 6 → 2x = 16 → x = 8.",
+    "explicacao_erro": "A resposta certa é x = 8: 3x − 6 = x + 10 → 2x = 16 → x = 8.",
+    "explicacao_alternativas": {
+      "B": "Faltou multiplicar −2 por 3 na distributiva.",
+      "C": "10 + 6 = 16, e 16 ÷ 2 = 8.",
+      "D": "16 é o valor de 2x, faltou dividir por 2."
+    }
+  },
+  {
+    "id": "9A1.1_q006",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma balança de dois pratos em equilíbrio, um prato tem <strong>4 pesos iguais de massa x</strong> e mais <strong>2 kg</strong>; o outro prato tem <strong>1 peso de massa x</strong> e mais <strong>14 kg</strong>. Qual é a massa <em>x</em> de cada peso?",
+    "alternativas": [
+      "3 kg",
+      "4 kg",
+      "5 kg",
+      "12 kg"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 4x + 2 = x + 14 → 3x = 12 → x = 4 kg.",
+    "explicacao_erro": "A resposta certa é 4 kg: 4x + 2 = x + 14 → 3x = 12 → x = 4.",
+    "explicacao_alternativas": {
+      "A": "3·3 + 2 ≠ 3 + 14.",
+      "C": "4·5 + 2 = 22, enquanto 5 + 14 = 19.",
+      "D": "12 é o valor de 3x, faltou dividir por 3."
+    }
+  },
+  {
+    "id": "9A1.1_q007",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução da equação <strong>8 − 2x = 18</strong>?",
+    "alternativas": [
+      "5",
+      "13",
+      "−5",
+      "−13"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! −2x = 18 − 8 → −2x = 10 → x = 10 ÷ (−2) = −5.",
+    "explicacao_erro": "A resposta certa é −5: −2x = 10, logo x = −5.",
+    "explicacao_alternativas": {
+      "A": "O coeficiente de x é negativo (−2), portanto x = 10/(−2) = −5.",
+      "B": "O 8 passa subtraindo: 18 − 8 = 10.",
+      "D": "18 − 8 = 10, e 10 ÷ (−2) = −5."
+    }
+  },
+  {
+    "id": "9A1.1_q008",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <em>x</em> na equação <strong><span class=\"frac\"><span>x</span><span>3</span></span> + <span class=\"frac\"><span>x</span><span>2</span></span> = 10</strong>?",
+    "alternativas": [
+      "12",
+      "20",
+      "6",
+      "15"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Multiplicando tudo pelo MMC(2, 3) = 6: 2x + 3x = 60 → 5x = 60 → x = 12.",
+    "explicacao_erro": "A resposta certa é 12: 2x/6 + 3x/6 = 10 → 5x/6 = 10 → 5x = 60 → x = 12.",
+    "explicacao_alternativas": {
+      "B": "20/3 + 20/2 ≠ 10.",
+      "C": "6 é o MMC dos denominadores, não o valor de x.",
+      "D": "15/3 + 15/2 = 5 + 7,5 = 12,5 ≠ 10."
+    }
+  },
+  {
+    "id": "9A1.1_q009",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva a equação <strong>4(x + 1) − 2(x − 3) = 18</strong>:",
+    "alternativas": [
+      "x = 10",
+      "x = 7",
+      "x = 6",
+      "x = 4"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 4x + 4 − 2x + 6 = 18 → 2x + 10 = 18 → 2x = 8 → x = 4.",
+    "explicacao_erro": "A resposta certa é x = 4: 2x + 10 = 18 → 2x = 8 → x = 4.",
+    "explicacao_alternativas": {
+      "A": "−2·(−3) = +6 (e não −6); com +6 temos 4 + 6 = 10.",
+      "B": "4(7 + 1) − 2(7 − 3) = 32 − 8 = 24 ≠ 18.",
+      "C": "4(6 + 1) − 2(6 − 3) = 28 − 6 = 22 ≠ 18."
+    }
+  },
+  {
+    "id": "9A1.1_q010",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a raiz da equação <strong><span class=\"frac\"><span>2x − 1</span><span>4</span></span> = <span class=\"frac\"><span>x + 5</span><span>3</span></span></strong>?",
+    "alternativas": [
+      "7",
+      "11,5",
+      "9",
+      "13"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Multiplicando cruzado: 3(2x − 1) = 4(x + 5) → 6x − 3 = 4x + 20 → 2x = 23 → x = 11,5.",
+    "explicacao_erro": "A resposta certa é 11,5: 6x − 3 = 4x + 20 → 2x = 23 → x = 11,5.",
+    "explicacao_alternativas": {
+      "A": "(2·7 − 1)/4 = 13/4 ≠ 12/3.",
+      "C": "Ao multiplicar cruzado, lembre de multiplicar os dois termos de cada numerador.",
+      "D": "6x − 4x = 2x e 20 + 3 = 23; 23 ÷ 2 = 11,5."
+    }
+  },
+  {
+    "id": "9A1.1_q011",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Determine o valor de <em>x</em> na equação <strong>2x + 9 = 21</strong>.",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "12 é o valor de 2x; falta dividir por 2."
+      },
+      {
+        "resposta": "15",
+        "motivo": "O +9 passa subtraindo para o outro lado (21 − 9 = 12), não somando."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2x = 21 − 9 → 2x = 12 → x = 6.",
+    "explicacao_erro": "2x = 12, logo x = 6."
+  },
+  {
+    "id": "9A1.1_q012",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva a equação <strong>5(x − 1) = 3x + 7</strong> e informe o valor de <em>x</em>.",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Na distributiva, 5·(−1) = −5 (e não −1). Assim, 5x − 5 = 3x + 7 → 2x = 12 → x = 6."
+      },
+      {
+        "resposta": "12",
+        "motivo": "12 é o valor de 2x; faltou dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! 5x − 5 = 3x + 7 → 2x = 12 → x = 6.",
+    "explicacao_erro": "5x − 5 = 3x + 7 → 5x − 3x = 7 + 5 → 2x = 12 → x = 6."
+  },
+  {
+    "id": "9A1.1_q013",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem lados medindo <strong>3x − 2</strong> e <strong>x + 6</strong>. Sabendo que o seu <strong>perímetro é 40</strong>, qual é o valor de <em>x</em>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Você igualou apenas metade do perímetro (4x + 4 = 40), mas o perímetro tem 4 lados: 2(4x + 4) = 40."
+      },
+      {
+        "resposta": "8",
+        "motivo": "2(3x − 2 + x + 6) = 8x + 8 = 40 → 8x = 32 → x = 4."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2(3x − 2) + 2(x + 6) = 40 → 8x + 8 = 40 → 8x = 32 → x = 4.",
+    "explicacao_erro": "Somando os 4 lados: 2(4x + 4) = 40 → 4x + 4 = 20 → 4x = 16 → x = 4."
+  },
+  {
+    "id": "9A1.1_q014",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"O número 5 é raiz da equação 4x − 3 = 17.\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Substituindo x = 5: 4·5 − 3 = 20 − 3 = 17.",
+    "explicacao_erro": "A afirmação é verdadeira: 4·5 − 3 = 17."
+  },
+  {
+    "id": "9A1.1_q015",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"A equação −2x = 10 tem como solução x = 5.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa, pois x = 10 ÷ (−2) = −5.",
+    "explicacao_erro": "A afirmação é falsa: −2·5 = −10 ≠ 10. A solução correta é x = −5."
+  }
+]

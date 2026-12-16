@@ -1,0 +1,382 @@
+[
+  {
+    "id": "9M2.1_q001",
+    "habilidade": "9M2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pista de caminhada tem <strong>2,5 km</strong> de extensão. Quantos <strong>metros</strong> ela possui?",
+    "alternativas": [
+      "2.500 m",
+      "250 m",
+      "25.000 m",
+      "25 m"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Como 1 km = 1.000 m, multiplicamos 2,5 × 1.000 = 2.500 m.",
+    "explicacao_erro": "A resposta certa é 2.500 m, pois 1 km equivale a 1.000 metros.",
+    "explicacao_alternativas": {
+      "B": "Multiplicar por 100 converte para decâmetros; de km para m multiplicamos por 1.000.",
+      "C": "25.000 m equivalem a 25 km.",
+      "D": "25 m equivalem a 0,025 km."
+    }
+  },
+  {
+    "id": "9M2.1_q002",
+    "habilidade": "9M2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um frasco de xarope contém <strong>150 mL</strong>. Esse volume em <strong>litros</strong> corresponde a:",
+    "alternativas": [
+      "1,5 L",
+      "15 L",
+      "0,015 L",
+      "0,15 L"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como 1 L = 1.000 mL, dividimos 150 ÷ 1.000 = 0,15 L.",
+    "explicacao_erro": "A resposta certa é 0,15 L, obtida ao dividir 150 por 1.000.",
+    "explicacao_alternativas": {
+      "A": "1,5 L equivale a 1.500 mL.",
+      "B": "15 L equivale a 15.000 mL.",
+      "C": "0,015 L equivale a 15 mL."
+    }
+  },
+  {
+    "id": "9M2.1_q003",
+    "habilidade": "9M2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um caminhão transporta <strong>3,2 toneladas</strong> de arroz. Essa massa equivale a quantos <strong>quilogramas</strong>?",
+    "alternativas": [
+      "3.200 kg",
+      "32 kg",
+      "320 kg",
+      "32.000 kg"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Como 1 tonelada = 1.000 kg, temos 3,2 × 1.000 = 3.200 kg.",
+    "explicacao_erro": "A resposta certa é 3.200 kg, pois 1 t = 1.000 kg.",
+    "explicacao_alternativas": {
+      "B": "32 kg equivalem a 0,032 t.",
+      "C": "320 kg equivalem a 0,32 t.",
+      "D": "32.000 kg equivalem a 32 t."
+    }
+  },
+  {
+    "id": "9M2.1_q004",
+    "habilidade": "9M2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um filme tem duração de <strong>1 hora e 45 minutos</strong>. Essa duração total em <strong>minutos</strong> é:",
+    "alternativas": [
+      "145 minutos",
+      "95 minutos",
+      "115 minutos",
+      "105 minutos"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 1 hora = 60 minutos, logo 60 + 45 = 105 minutos.",
+    "explicacao_erro": "A resposta certa é 105 minutos (60 min + 45 min).",
+    "explicacao_alternativas": {
+      "A": "1 hora tem 60 minutos, e não 100 minutos.",
+      "B": "60 + 45 = 105, não 95.",
+      "C": "60 + 45 = 105, não 115."
+    }
+  },
+  {
+    "id": "9M2.1_q005",
+    "habilidade": "9M2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos copos de <strong>250 mL</strong> podem ser completamente enchidos com uma garrafa de <strong>2 litros</strong> de suco?",
+    "alternativas": [
+      "4 copos",
+      "6 copos",
+      "8 copos",
+      "10 copos"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2 litros = 2.000 mL. Dividindo 2.000 ÷ 250 = 8 copos.",
+    "explicacao_erro": "A resposta certa é 8 copos, pois 2 L = 2.000 mL e 2.000 ÷ 250 = 8.",
+    "explicacao_alternativas": {
+      "A": "4 copos de 250 mL totalizam apenas 1 litro.",
+      "B": "6 copos totalizam 1,5 litro.",
+      "D": "10 copos exigiriam 2,5 litros."
+    }
+  },
+  {
+    "id": "9M2.1_q006",
+    "habilidade": "9M2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A área de uma folha retangular é de <strong>600 cm²</strong>. Convertendo essa área para <strong>m²</strong>, obtemos:",
+    "alternativas": [
+      "6 m²",
+      "0,6 m²",
+      "0,006 m²",
+      "0,06 m²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como 1 m² = 10.000 cm², dividimos 600 ÷ 10.000 = 0,06 m².",
+    "explicacao_erro": "A resposta certa é 0,06 m², pois 1 m² = 10.000 cm².",
+    "explicacao_alternativas": {
+      "A": "Dividiu por 100, mas na área o fator de m² para cm² é 10.000.",
+      "B": "Dividiu por 1.000 em vez de 10.000.",
+      "C": "0,006 m² equivale a 60 cm²."
+    }
+  },
+  {
+    "id": "9M2.1_q007",
+    "habilidade": "9M2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma fazenda possui <strong>4,5 hectares (ha)</strong> de área plantada. Sabendo que <strong>1 ha = 10.000 m²</strong>, quantos metros quadrados tem essa área?",
+    "alternativas": [
+      "45.000 m²",
+      "4.500 m²",
+      "450.000 m²",
+      "450 m²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 4,5 × 10.000 = 45.000 m².",
+    "explicacao_erro": "A resposta certa é 45.000 m², obtida multiplicando 4,5 por 10.000.",
+    "explicacao_alternativas": {
+      "B": "4.500 m² equivale a 0,45 ha.",
+      "C": "450.000 m² equivale a 45 ha.",
+      "D": "450 m² equivale a 0,045 ha."
+    }
+  },
+  {
+    "id": "9M2.1_q008",
+    "habilidade": "9M2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um reservatório tem volume interno de <strong>3,5 m³</strong> e já contém <strong>1.200 litros</strong> de água. Quantos litros ainda faltam para enchê-lo completamente?",
+    "alternativas": [
+      "3.500 litros",
+      "2.300 litros",
+      "1.196,5 litros",
+      "230 litros"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 3,5 m³ = 3.500 L. Subtraindo os 1.200 L já existentes: 3.500 − 1.200 = 2.300 L.",
+    "explicacao_erro": "A resposta certa é 2.300 litros, pois 3,5 m³ = 3.500 L e 3.500 − 1.200 = 2.300 L.",
+    "explicacao_alternativas": {
+      "A": "3.500 L é a capacidade total, não o que falta para encher.",
+      "C": "3,5 m³ equivale a 3.500 L, não 3,5 L.",
+      "D": "230 L corresponde a 0,23 m³."
+    }
+  },
+  {
+    "id": "9M2.1_q009",
+    "habilidade": "9M2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ciclista percorreu uma trilha em <strong>2,25 horas</strong>. Expressando esse tempo em horas e minutos, ele levou:",
+    "alternativas": [
+      "2 h e 25 min",
+      "2 h e 15 min",
+      "2 h e 40 min",
+      "2 h e 30 min"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 0,25 hora = 0,25 × 60 = 15 minutos. Portanto, 2 h e 15 min.",
+    "explicacao_erro": "A resposta certa é 2 h e 15 min, pois 0,25 × 60 min = 15 min.",
+    "explicacao_alternativas": {
+      "A": "0,25 h é um quarto de hora (15 min), nunca 25 minutos.",
+      "C": "40 min equivale a 2/3 de hora (≈ 0,67 h).",
+      "D": "30 min equivale a 0,5 h."
+    }
+  },
+  {
+    "id": "9M2.1_q010",
+    "habilidade": "9M2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para cercar um terreno, um pedreiro usou <strong>3 rolos</strong> de arame com <strong>120 m</strong> cada e mais <strong>4.000 cm</strong> de sobra que já tinha. Quantos <strong>quilômetros</strong> de arame ele usou ao todo?",
+    "alternativas": [
+      "4 km",
+      "3,64 km",
+      "0,4 km",
+      "40 km"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 3 × 120 m = 360 m, e 4.000 cm = 40 m. Total = 400 m = 0,4 km.",
+    "explicacao_erro": "A resposta certa é 0,4 km: 360 m + 40 m = 400 m, e 400 ÷ 1.000 = 0,4 km.",
+    "explicacao_alternativas": {
+      "A": "4 km equivaleriam a 4.000 m.",
+      "B": "4.000 cm equivalem a 40 m, e 400 m ÷ 1.000 = 0,4 km.",
+      "D": "40 km equivaleriam a 40.000 m."
+    }
+  },
+  {
+    "id": "9M2.1_q011",
+    "habilidade": "9M2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma régua mede <strong>30 cm</strong>. Qual é esse comprimento em <strong>milímetros</strong>?",
+    "resposta": "300",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Você dividiu por 10 (convertendo para dm). De cm para mm, multiplicamos por 10."
+      },
+      {
+        "resposta": "3000",
+        "motivo": "1 cm equivale a 10 mm, não 100 mm."
+      }
+    ],
+    "explicacao_acerto": "Correto! Como 1 cm = 10 mm, temos 30 × 10 = 300 mm.",
+    "explicacao_erro": "Multiplicando 30 cm por 10, obtemos 300 mm."
+  },
+  {
+    "id": "9M2.1_q012",
+    "habilidade": "9M2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um pacote de café tem <strong>500 g</strong>. Quantos pacotes iguais a esse são necessários para totalizar <strong>6 kg</strong> de café?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 pacotes de 500 g dão apenas 3 kg."
+      },
+      {
+        "resposta": "120",
+        "motivo": "6 kg = 6.000 g; 6.000 ÷ 500 = 12 pacotes."
+      }
+    ],
+    "explicacao_acerto": "Correto! 6 kg = 6.000 g, e 6.000 ÷ 500 = 12 pacotes.",
+    "explicacao_erro": "Convertendo 6 kg para 6.000 g, dividimos 6.000 ÷ 500 = 12 pacotes."
+  },
+  {
+    "id": "9M2.1_q013",
+    "habilidade": "9M2.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma torneira despeja <strong>0,5 litro por segundo</strong>. Quantos <strong>metros cúbicos (m³)</strong> de água ela despeja em <strong>1 minuto</strong>?",
+    "resposta": "0,03",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "30 é o volume em litros (0,5 × 60). Falta dividir por 1.000 para converter para m³."
+      },
+      {
+        "resposta": "0,3",
+        "motivo": "Para passar de litros para m³, dividimos por 1.000 (30 ÷ 1.000 = 0,03)."
+      }
+    ],
+    "explicacao_acerto": "Correto! Em 60 segundos são 0,5 × 60 = 30 litros. Dividindo por 1.000, temos 0,03 m³.",
+    "explicacao_erro": "Em 1 minuto (60 s), despeja 30 L = 30 ÷ 1.000 = 0,03 m³."
+  },
+  {
+    "id": "9M2.1_q014",
+    "habilidade": "9M2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Um volume de 1 litro equivale exatamente a 1 decímetro cúbico (1 dm³).\"</em>",
+    "correta": true,
+    "explicacao_acerto": "Correto! Por definição do sistema métrico, 1 L = 1 dm³ = 1.000 cm³.",
+    "explicacao_erro": "A afirmação é verdadeira: 1 litro equivale exatamente a 1 dm³."
+  },
+  {
+    "id": "9M2.1_q015",
+    "habilidade": "9M2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Julgue a afirmação: <em>\"Uma hora e meia (1,5 h) equivale a 150 minutos.\"</em>",
+    "correta": false,
+    "explicacao_acerto": "Correto! A afirmação é falsa, pois 1,5 × 60 = 90 minutos.",
+    "explicacao_erro": "A afirmação é falsa. Como 1 h = 60 min, 1,5 h = 60 + 30 = 90 minutos."
+  }
+]
