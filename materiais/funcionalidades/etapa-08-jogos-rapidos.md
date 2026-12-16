@@ -2,6 +2,8 @@
 
 O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jogos"** (onde fica na barra de baixo, moedas e XP dos jogos, molde de rodada comum, como no 5A `app-aluna/js/rodada-jogo.js` e no LB `js/rodada.js`). **Opus** no plano; depois **Sonnet** por jogo.
 
+**Plano validado pelo professor (16/12/2026):** tela "Jogos e laboratórios" (`#/jogos`) por cartão na Início e no Perfil, barra com 4 botões; 5 moedas por partida terminada, até 3 pagas por dia, sem XP, recorde por jogo; jogos fora do domínio, da revisão e do caderno de erros; só habilidades liberadas. **F8.2 e F8.4 ❌** (já existem no app). Ordem: F8.0, F8.3, F8.1, F8.5, F8.7, F8.6, F8.8. Detalhes em `REFERENCIA.md` ("Etapa 8, jogos rápidos").
+
 ### F8.0 Molde de jogo e lugar dos jogos no app
 - **O que é:** molde comum (abrir rodada, acertou/errou, próximo, fim) e a tela que lista os jogos.
 - **Onde ver:** 5A `app-aluna/js/rodada-jogo.js`, `telas/jogos-geral.js`; LB `js/rodada.js` e `build/nova-brincadeira.js`.
@@ -12,7 +14,7 @@ O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jo
 - **No 9º ano:** pares expressão ↔ valor, equação ↔ raiz, figura ↔ fórmula da área.
 - **Onde ver:** 5A `telas/memoria.js`, `motor/memoria.js`; CC `games/memoria.js`, `games/memoria-pares.js`; LB `js/telas/memoria.js`.
 
-### F8.2 Relâmpago 60 s
+### F8.2 Relâmpago 60 s — ❌ 16/12/2026 (já existe o treino relâmpago, F5.4)
 - **No 9º ano:** potências, raízes, notação científica, porcentagem, com números sorteados (contas simples).
 - **Onde ver:** CC `games/relampago.js`; 5A `telas/jogo.js`, `motor/contas-sorteadas.js`; BIO `js/telas/relampago.js`.
 
@@ -20,7 +22,7 @@ O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jo
 - **No 9º ano:** "Racional ou irracional?", "É função?", "Semelhantes ou não?".
 - **Onde ver:** CC `games/ordem.js` (Importa a ordem?); 5A `motor/jogos.js`, `fichas-jogos.js`.
 
-### F8.4 Ligar pares
+### F8.4 Ligar pares — ❌ 16/12/2026 (já existe o tipo de questão `ligar_pares`, Etapa 6)
 - **No 9º ano:** gráfico ↔ lei da função, número ↔ ponto da reta.
 - **Onde ver:** 5A `telas/ligar.js`, `motor/ligar-pares.js`; BIO `js/quiz-pares.js`.
 
