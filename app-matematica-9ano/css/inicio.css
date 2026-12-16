@@ -99,5 +99,5 @@
 
 /* Faixa de cor do bimestre no cartão da missão */
 .lousa__missao[data-bimestre] {
-  border-top: 4px solid var(--bim, var(--primaria));
+  border-top: 4px solid var(--bim, var(--cor-primaria));
 }

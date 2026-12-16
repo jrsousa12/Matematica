@@ -13,9 +13,9 @@
   gap: 0.35rem;
   padding: 0.65rem 0.45rem;
   border-radius: var(--raio-card, 16px);
-  border: 2px solid var(--borda);
-  background: var(--superficie);
-  color: var(--bim, var(--primaria));
+  border: 2px solid var(--cor-borda);
+  background: var(--cor-superficie);
+  color: var(--bim, var(--cor-primaria));
   cursor: pointer;
   transition: transform 0.12s ease, border-color 0.12s ease;
 }
@@ -23,8 +23,8 @@
 .figurinha:hover { transform: translateY(-2px); }
 
 .figurinha--colada {
-  border-color: var(--bim, var(--primaria));
-  box-shadow: 0 3px 0 color-mix(in srgb, var(--bim, var(--primaria)) 25%, transparent);
+  border-color: var(--bim, var(--cor-primaria));
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--bim, var(--cor-primaria)) 25%, transparent);
 }
 
 .figurinha--falta {
@@ -44,9 +44,9 @@
   height: 96px;
   margin: 0 auto;
   border-radius: 20px;
-  border: 2px solid var(--bim, var(--primaria));
-  color: var(--bim, var(--primaria));
-  background: var(--superficie);
+  border: 2px solid var(--bim, var(--cor-primaria));
+  color: var(--bim, var(--cor-primaria));
+  background: var(--cor-superficie);
 }
 .figurinha-modal .figurinha__svg { width: 68px; height: 68px; }
 
@@ -64,13 +64,13 @@
   gap: 0.3rem;
   padding: 0.85rem 0.65rem;
   border-radius: var(--raio-card, 16px);
-  border: 2px solid var(--borda);
-  background: var(--superficie);
+  border: 2px solid var(--cor-borda);
+  background: var(--cor-superficie);
 }
 
 .trofeu-card--ganho {
-  border-color: var(--bim, var(--primaria));
-  color: var(--bim, var(--primaria));
+  border-color: var(--bim, var(--cor-primaria));
+  color: var(--bim, var(--cor-primaria));
 }
 
 .trofeu-card--falta {
@@ -83,7 +83,7 @@
 .trofeu-card__svg { width: 52px; height: 52px; }
 
 /* Cartas colecionáveis (F7.6): desenho grande ao abrir e aviso de carta nova no resultado */
-.carta__desenho { display: flex; justify-content: center; color: var(--primaria); }
+.carta__desenho { display: flex; justify-content: center; color: var(--cor-primaria); }
 .carta__imagem { border-radius: var(--raio-sm); object-fit: cover; }
 .carta-nova { width: 100%; font: inherit; color: inherit; cursor: pointer; }
-.carta-nova__desenhos { display: flex; justify-content: center; gap: var(--esp-3); color: var(--primaria); }
+.carta-nova__desenhos { display: flex; justify-content: center; gap: var(--esp-3); color: var(--cor-primaria); }

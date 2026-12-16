@@ -7,11 +7,11 @@
   text-align: center;
   gap: 0.65rem;
   cursor: pointer;
-  border: 2px solid var(--primaria);
+  border: 2px solid var(--cor-primaria);
 }
 
 .flashcard--verso {
-  background: color-mix(in srgb, var(--primaria) 8%, var(--superficie));
+  background: color-mix(in srgb, var(--cor-primaria) 8%, var(--cor-superficie));
 }
 
 .ord-item {
@@ -20,15 +20,15 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.65rem 0.85rem;
-  border: 2px solid var(--borda);
+  border: 2px solid var(--cor-borda);
   border-radius: 12px;
-  background: var(--superficie);
+  background: var(--cor-superficie);
 }
 
 .par-sel {
   padding: 0.4rem 0.6rem;
   border-radius: 8px;
-  border: 1px solid var(--borda);
-  background: var(--superficie);
+  border: 1px solid var(--cor-borda);
+  background: var(--cor-superficie);
   color: var(--texto);
 }
