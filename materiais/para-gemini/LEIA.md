@@ -1,5 +1,7 @@
 # Para o Gemini: o que vale a pena produzir fora e trazer pronto
 
+> **Antes de produzir questões ou lições, leia `materiais/para-gemini/LEIA-AQUI-ANTES-DE-PRODUZIR-QUESTOES.md`** (erros do primeiro lote, o que ainda falta e lista de conferência).
+
 Contexto: app de Matemática do 9º ano (PWA, JavaScript puro, sem build), do professor-autor. Repositório: github.com/jrsousa12/Matematica.
 O Gemini pode ler o repositório, mas **leia só o que cada tarefa pede** (indicado abaixo). Não tente ler tudo.
 Regras gerais: português do Brasil, linguagem simples para alunos de 14 anos, **sem emojis**, matriz SAEB/BNCC do 9º ano (`materiais/habilidades.json`).
