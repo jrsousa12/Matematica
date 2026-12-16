@@ -38,7 +38,8 @@ O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jo
 - **No 9º ano:** até 3 pistas para adivinhar a figura, o número ou a função.
 - **Onde ver:** 5A `telas/pistas.js`, `motor/pistas.js`; BIO `js/qual-bioma.js`.
 
-### F8.7 Classifique (arrastar para a caixa)
+### F8.7 Classifique — ✅ 16/12/2026 (app 1.35.0, conteúdo aguardando revisão do professor)
+- **Feito:** `js/motor/jogo-classifique.js`, `js/ui/jogo-classifique.js`, `js/data/jogos-classifique.json` (5 conjuntos: tipos de número 9N1.3, triângulos pelos lados e pelos ângulos 9G1.6, função crescente ou decrescente 9A1.8, polígono regular 9G1.4). Tabuleiro de 6 itens, acerto com até 2 erros, partida de 3. **Em vez de arrastar, toca-se no item e depois na caixa** (funciona no celular e no teclado). Ficha: `materiais/lotes/jogo-classifique.md`.
 - **No 9º ano:** números em N, Z, Q, irracionais; triângulos; funções crescentes/decrescentes.
 - **Onde ver:** 5A `telas/classifique.js`, `motor/classifique.js`, `arrastar.js`; 8A `jogos.js`.
 

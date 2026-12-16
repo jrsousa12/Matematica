@@ -16,7 +16,7 @@ await page.click('[data-cartao=jogos]');
 await page.waitForSelector('#t-jogos');
 ok(await page.textContent('#titulo-pagina') === 'Jogos e laboratórios', 'título da tela');
 ok(await page.locator('[data-jogo]').count() === 6, 'os 6 jogos da fila aparecem');
-ok(await page.locator('.selo-breve').count() === 3, 'Decida rápido, Jogo da memória e Mito ou verdade prontos; os outros 3 marcados "Em breve"');
+ok(await page.locator('.selo-breve').count() === 2, 'Decida rápido, Jogo da memória, Mito ou verdade e Classifique prontos; os outros 2 marcados "Em breve"');
 ok(await page.locator('a[data-jogo=decida]').count() === 1, 'Decida rápido abre pelo cartão');
 ok(/Hoje ainda valem 3 partidas/.test(await page.textContent('[data-aviso-moedas]')), 'aviso das 3 partidas pagas do dia');
 const labs = await page.locator('a[data-lab]').count();
@@ -200,6 +200,50 @@ for (let i = 0; i < 10; i++) {
 await page.waitForSelector('#jogo-de-novo');
 ok(/de 10/.test(await page.textContent('.jogo-fim')), 'partida do Mito ou verdade tem 10 afirmações');
 ok((await P.ler('config', 'jogos')).value.partidas.mitos === 1, 'partida do Mito ou verdade contada');
+
+// Classifique (F8.7): sem habilidade liberada avisa; liberando, 3 tabuleiros de 6 itens em caixas
+await page.evaluate(() => { location.hash = '#/jogos'; });
+await page.waitForSelector('#t-jogos');
+await page.evaluate(async () => {
+  const { salvarCalendario } = await import('./js/db/hab-repo.js');
+  await salvarCalendario({ versao: 'teste', habilidades: [] });
+});
+await page.click('a[data-jogo=classifique]');
+await page.waitForSelector('text=ainda não há nada liberado');
+ok(true, 'Classifique sem habilidade liberada avisa em vez de abrir vazio');
+await page.evaluate(async () => {
+  const { salvarCalendario } = await import('./js/db/hab-repo.js');
+  await salvarCalendario({ versao: 'teste', habilidades: ['9N1.3', '9G1.6', '9A1.8', '9G1.4'].map((codigo) => ({ codigo, desde: '2027-01-01' })) });
+});
+await page.evaluate(() => { location.hash = '#/jogos'; });
+await page.waitForSelector('#t-jogos');
+const classif = await page.evaluate(async () => (await (await fetch('js/data/jogos-classifique.json')).json()).conjuntos);
+await page.click('a[data-jogo=classifique]');
+for (let t = 0; t < 3; t++) {
+  await page.waitForSelector('[data-ficha]');
+  ok(await page.locator('[data-ficha]').count() === 6, `tabuleiro ${t + 1}: 6 itens`);
+  const titulo = await page.textContent('[data-classif-titulo]');
+  const conj = classif.find((c) => c.titulo === titulo);
+  const mapa = Object.fromEntries(conj.itens.map((i) => [i.texto, i.caixa]));
+  if (t === 0) { // um erro de propósito: caixa errada
+    const f = page.locator('[data-ficha]').first();
+    const certa = mapa[(await f.textContent()).trim()];
+    const errada = conj.caixas.find((c) => c.id !== certa).id;
+    await f.click(); await page.click(`[data-caixa="${errada}"]`);
+    ok(/erros: 1/.test(await page.textContent('[data-classif-placar]')), 'caixa errada conta um erro e o item continua no banco');
+  }
+  while (await page.locator('[data-classif-banco] [data-ficha]').count()) {
+    const f = page.locator('[data-classif-banco] [data-ficha]').first();
+    const caixa = mapa[(await f.textContent()).trim()];
+    await f.click(); await page.click(`[data-caixa="${caixa}"]`);
+  }
+  await page.waitForSelector('#jogo-proximo');
+  ok(/Acertou/.test(await page.textContent('#jogo-correcao')), `tabuleiro ${t + 1}: concluído com poucos erros conta acerto`);
+  await page.click('#jogo-proximo');
+}
+await page.waitForSelector('#jogo-de-novo');
+ok(/de 3/.test(await page.textContent('.jogo-fim')), 'partida do Classifique tem 3 tabuleiros');
+ok((await P.ler('config', 'jogos')).value.partidas.classifique === 1, 'partida do Classifique contada');
 
 ok(P.erros.length === 0, `sem erros no console ${P.erros.join(' | ')}`);
 await browser.close();

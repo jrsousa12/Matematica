@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.34.0';
+const VERSAO = 'mat9-v1.35.0';
 
 const ARQUIVOS = [
   './',
@@ -72,6 +72,7 @@ const ARQUIVOS = [
   'js/motor/jogo-rodada.js',
   'js/motor/jogo-decida.js',
   'js/motor/jogo-memoria.js',
+  'js/motor/jogo-classifique.js',
   'js/motor/avaliar.js',
   'js/motor/migracao-2027.js',
   'js/motor/gamification.js',
@@ -142,7 +143,7 @@ const ARQUIVOS = [
   'js/ui/nova-tentativa.js',
   'js/ui/som.js',
   'js/ui/antes-missao.js',
-  'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js', 'js/ui/labs.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/jogo-decida.js', 'js/ui/jogo-memoria.js', 'js/ui/labs-jogos.js', 'js/ui/labs-svg.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/chefao-svg.js',
+  'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js', 'js/ui/labs.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/jogo-decida.js', 'js/ui/jogo-memoria.js', 'js/ui/jogo-classifique.js', 'js/ui/labs-jogos.js', 'js/ui/labs-svg.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/chefao-svg.js',
   'js/ui/resultado.js',
   'js/ui/perfil.js',
   'js/ui/ajustes.js',
@@ -179,6 +180,7 @@ const ARQUIVOS = [
   'js/data/jogos-decida.json',
   'js/data/jogos-mitos.json',
   'js/data/jogos-memoria.json',
+  'js/data/jogos-classifique.json',
   'js/data/2027/indice.json',
   'js/data/2027/bimestre-1.json',
   'js/data/2027/bimestre-2.json',

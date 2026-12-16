@@ -117,3 +117,22 @@ html[data-visual] .decida-opcoes .botao.decida-opcao--errada { background: var(-
 .memoria-carta--par { color: var(--cor-texto); background: var(--cor-superficie); }
 .memoria-carta--par { background: var(--cor-sucesso-suave); border-color: var(--cor-sucesso); color: var(--cor-sucesso); }
 .memoria-carta:disabled { opacity: 1; cursor: default; }
+
+/* Classifique (F8.7) */
+.classif-caixas { display: grid; grid-template-columns: repeat(var(--n-caixas, 2), 1fr); gap: var(--esp-3); margin: var(--esp-3) 0; }
+.classif-caixa {
+  display: flex; flex-direction: column; gap: var(--esp-2); align-items: stretch; min-height: 96px;
+  padding: var(--esp-2); font: inherit; text-align: center; color: var(--cor-texto);
+  background: var(--cor-superficie); border: 2px dashed var(--cor-borda); border-radius: var(--raio-sm); cursor: pointer;
+}
+.classif-caixa:disabled { opacity: 1; cursor: default; }
+.classif-dentro { display: flex; flex-wrap: wrap; gap: var(--esp-1); justify-content: center; }
+.classif-banco { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin-top: var(--esp-3); }
+.classif-ficha {
+  min-height: 44px; padding: var(--esp-2) var(--esp-3); font: inherit; font-weight: 700; overflow-wrap: anywhere;
+  color: var(--cor-texto); background: var(--cor-superficie); border: 2px solid var(--cor-borda); border-radius: var(--raio-sm); cursor: pointer;
+}
+.classif-ficha[aria-pressed="true"] { border-color: var(--cor-primaria); outline: 3px solid var(--cor-primaria); }
+.classif-ficha--certa { background: var(--cor-sucesso-suave); border-color: var(--cor-sucesso); color: var(--cor-sucesso); opacity: 1; min-height: 36px; padding: var(--esp-1) var(--esp-2); }
+.classif-ficha--errada { background: var(--cor-erro-suave); border-color: var(--cor-erro); color: var(--cor-erro); }
+@media (max-width: 420px) { .classif-caixas { grid-template-columns: 1fr; } }

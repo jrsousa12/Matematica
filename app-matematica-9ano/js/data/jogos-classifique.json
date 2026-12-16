@@ -1,0 +1,292 @@
+{
+ "versao": "2027.0.1",
+ "nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.7). Cada conjunto tem uma habilidade (só aparece depois que ela é liberada), as caixas e os itens, cada um com a caixa certa.",
+ "conjuntos": [
+  {
+   "id": "numeros",
+   "habilidade": "9N1.3",
+   "titulo": "Em que grupo cada número fica?",
+   "dica": "Toque no número e depois na caixa certa.",
+   "caixas": [
+    {
+     "id": "i",
+     "rotulo": "Inteiro"
+    },
+    {
+     "id": "r",
+     "rotulo": "Racional não inteiro"
+    },
+    {
+     "id": "x",
+     "rotulo": "Irracional"
+    }
+   ],
+   "itens": [
+    {
+     "texto": "7",
+     "caixa": "i"
+    },
+    {
+     "texto": "−3",
+     "caixa": "i"
+    },
+    {
+     "texto": "0",
+     "caixa": "i"
+    },
+    {
+     "texto": "√16",
+     "caixa": "i"
+    },
+    {
+     "texto": "1/2",
+     "caixa": "r"
+    },
+    {
+     "texto": "0,75",
+     "caixa": "r"
+    },
+    {
+     "texto": "−2,5",
+     "caixa": "r"
+    },
+    {
+     "texto": "0,333...",
+     "caixa": "r"
+    },
+    {
+     "texto": "√2",
+     "caixa": "x"
+    },
+    {
+     "texto": "π",
+     "caixa": "x"
+    },
+    {
+     "texto": "√7",
+     "caixa": "x"
+    },
+    {
+     "texto": "√10",
+     "caixa": "x"
+    }
+   ]
+  },
+  {
+   "id": "tri-lados",
+   "habilidade": "9G1.6",
+   "titulo": "Classifique pelos lados",
+   "dica": "Cada triângulo é dado pelas medidas dos três lados.",
+   "caixas": [
+    {
+     "id": "e",
+     "rotulo": "Equilátero"
+    },
+    {
+     "id": "i",
+     "rotulo": "Isósceles (só dois lados iguais)"
+    },
+    {
+     "id": "s",
+     "rotulo": "Escaleno"
+    }
+   ],
+   "itens": [
+    {
+     "texto": "5, 5 e 5",
+     "caixa": "e"
+    },
+    {
+     "texto": "7, 7 e 7",
+     "caixa": "e"
+    },
+    {
+     "texto": "10, 10 e 10",
+     "caixa": "e"
+    },
+    {
+     "texto": "3, 3 e 5",
+     "caixa": "i"
+    },
+    {
+     "texto": "6, 6 e 9",
+     "caixa": "i"
+    },
+    {
+     "texto": "2, 2 e 3",
+     "caixa": "i"
+    },
+    {
+     "texto": "4, 5 e 6",
+     "caixa": "s"
+    },
+    {
+     "texto": "3, 4 e 5",
+     "caixa": "s"
+    },
+    {
+     "texto": "8, 9 e 10",
+     "caixa": "s"
+    }
+   ]
+  },
+  {
+   "id": "tri-angulos",
+   "habilidade": "9G1.6",
+   "titulo": "Classifique pelos ângulos",
+   "dica": "Cada triângulo é dado pelos três ângulos internos.",
+   "caixas": [
+    {
+     "id": "a",
+     "rotulo": "Acutângulo"
+    },
+    {
+     "id": "r",
+     "rotulo": "Retângulo"
+    },
+    {
+     "id": "o",
+     "rotulo": "Obtusângulo"
+    }
+   ],
+   "itens": [
+    {
+     "texto": "90°, 45° e 45°",
+     "caixa": "r"
+    },
+    {
+     "texto": "30°, 60° e 90°",
+     "caixa": "r"
+    },
+    {
+     "texto": "90°, 20° e 70°",
+     "caixa": "r"
+    },
+    {
+     "texto": "60°, 60° e 60°",
+     "caixa": "a"
+    },
+    {
+     "texto": "70°, 60° e 50°",
+     "caixa": "a"
+    },
+    {
+     "texto": "75°, 75° e 30°",
+     "caixa": "a"
+    },
+    {
+     "texto": "100°, 40° e 40°",
+     "caixa": "o"
+    },
+    {
+     "texto": "120°, 30° e 30°",
+     "caixa": "o"
+    },
+    {
+     "texto": "110°, 35° e 35°",
+     "caixa": "o"
+    }
+   ]
+  },
+  {
+   "id": "funcoes",
+   "habilidade": "9A1.8",
+   "titulo": "Cresce ou decresce?",
+   "dica": "Olhe o número que multiplica x.",
+   "caixas": [
+    {
+     "id": "c",
+     "rotulo": "Crescente"
+    },
+    {
+     "id": "d",
+     "rotulo": "Decrescente"
+    }
+   ],
+   "itens": [
+    {
+     "texto": "y = 2x + 1",
+     "caixa": "c"
+    },
+    {
+     "texto": "y = x − 5",
+     "caixa": "c"
+    },
+    {
+     "texto": "y = 0,5x",
+     "caixa": "c"
+    },
+    {
+     "texto": "y = 4x − 7",
+     "caixa": "c"
+    },
+    {
+     "texto": "y = −3x + 4",
+     "caixa": "d"
+    },
+    {
+     "texto": "y = 5 − x",
+     "caixa": "d"
+    },
+    {
+     "texto": "y = −x/2",
+     "caixa": "d"
+    },
+    {
+     "texto": "y = 10 − 2x",
+     "caixa": "d"
+    }
+   ]
+  },
+  {
+   "id": "poligonos",
+   "habilidade": "9G1.4",
+   "titulo": "Regular ou não regular?",
+   "dica": "Polígono regular tem todos os lados e todos os ângulos iguais.",
+   "caixas": [
+    {
+     "id": "r",
+     "rotulo": "Regular"
+    },
+    {
+     "id": "n",
+     "rotulo": "Não regular"
+    }
+   ],
+   "itens": [
+    {
+     "texto": "Quadrado",
+     "caixa": "r"
+    },
+    {
+     "texto": "Triângulo equilátero",
+     "caixa": "r"
+    },
+    {
+     "texto": "Pentágono regular",
+     "caixa": "r"
+    },
+    {
+     "texto": "Hexágono com lados e ângulos todos iguais",
+     "caixa": "r"
+    },
+    {
+     "texto": "Retângulo de lados 3 e 5",
+     "caixa": "n"
+    },
+    {
+     "texto": "Losango de ângulos 60° e 120°",
+     "caixa": "n"
+    },
+    {
+     "texto": "Triângulo de lados 3, 4 e 5",
+     "caixa": "n"
+    },
+    {
+     "texto": "Trapézio",
+     "caixa": "n"
+    }
+   ]
+  }
+ ]
+}
