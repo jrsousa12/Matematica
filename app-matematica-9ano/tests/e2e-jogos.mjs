@@ -16,7 +16,7 @@ await page.click('[data-cartao=jogos]');
 await page.waitForSelector('#t-jogos');
 ok(await page.textContent('#titulo-pagina') === 'Jogos e laboratórios', 'título da tela');
 ok(await page.locator('[data-jogo]').count() === 6, 'os 6 jogos da fila aparecem');
-ok(await page.locator('.selo-breve').count() === 1, 'Decida rápido, Jogo da memória, Mito ou verdade, Classifique e Qual é? prontos; o outro 1 marcado "Em breve"');
+ok(await page.locator('.selo-breve').count() === 0, 'Decida rápido, Jogo da memória, Mito ou verdade, Classifique e Qual é? e Ordenar na reta prontos; nenhum "Em breve"');
 ok(await page.locator('a[data-jogo=decida]').count() === 1, 'Decida rápido abre pelo cartão');
 ok(/Hoje ainda valem 3 partidas/.test(await page.textContent('[data-aviso-moedas]')), 'aviso das 3 partidas pagas do dia');
 const labs = await page.locator('a[data-lab]').count();

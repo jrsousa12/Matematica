@@ -44,7 +44,8 @@ O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jo
 - **No 9º ano:** números em N, Z, Q, irracionais; triângulos; funções crescentes/decrescentes.
 - **Onde ver:** 5A `telas/classifique.js`, `motor/classifique.js`, `arrastar.js`; 8A `jogos.js`.
 
-### F8.8 Ordenar na reta
+### F8.8 Ordenar na reta — ✅ 16/12/2026 (app 1.37.0, conteúdo aguardando revisão do professor)
+- **Feito:** `js/motor/jogo-reta.js`, `js/ui/jogo-reta.js`, `js/data/jogos-reta.json` (11 itens de 5 números: reais 9N1.4, potências e raízes 9N1.6, decimais e porcentagens 9N1.9). Toque nos números na ordem pedida; item vale acerto com até 2 erros; partida de 5 itens. Ficha: `materiais/lotes/jogo-reta.md`. Testes: `tests/motor-jogo-reta.test.mjs` e `tests/e2e-jogos-reta.mjs`. **Etapa 8 concluída.**
 - **No 9º ano:** pôr números reais em ordem (frações, raízes, decimais).
 - **Onde ver:** 5A `motor/trem-fracoes.js`, `telas/ordem.js`; LB `js/telas/trem.js`.
 

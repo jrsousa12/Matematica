@@ -1,0 +1,28 @@
+{
+ "versao": "2027.0.1",
+ "nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.8). Cada item tem uma habilidade (só aparece depois que ela é liberada), 5 números com o valor decimal conferido (v) e a ordem pedida. O app embaralha e confere pelo valor v.",
+ "itens": [
+  { "id": "r01", "habilidade": "9N1.4", "ordem": "crescente", "dica": "Do menor para o maior. Lembre: √2 é cerca de 1,41 e √3 é cerca de 1,73.",
+    "valores": [{ "t": "√2", "v": 1.4142 }, { "t": "1,5", "v": 1.5 }, { "t": "7/5", "v": 1.4 }, { "t": "√3", "v": 1.7321 }, { "t": "−2", "v": -2 }] },
+  { "id": "r02", "habilidade": "9N1.4", "ordem": "crescente", "dica": "Do menor para o maior. Compare as raízes com quadrados perfeitos.",
+    "valores": [{ "t": "√5", "v": 2.2361 }, { "t": "2,3", "v": 2.3 }, { "t": "9/4", "v": 2.25 }, { "t": "√4", "v": 2 }, { "t": "2,5", "v": 2.5 }] },
+  { "id": "r03", "habilidade": "9N1.4", "ordem": "decrescente", "dica": "Do maior para o menor. Os três do meio são bem pertinho do π (3,1416).",
+    "valores": [{ "t": "π", "v": 3.1416 }, { "t": "22/7", "v": 3.1429 }, { "t": "3,14", "v": 3.14 }, { "t": "√10", "v": 3.1623 }, { "t": "3,2", "v": 3.2 }] },
+  { "id": "r04", "habilidade": "9N1.4", "ordem": "crescente", "dica": "Do menor para o maior. Entre negativos, o que está mais longe do zero é o menor.",
+    "valores": [{ "t": "−√2", "v": -1.4142 }, { "t": "−1,5", "v": -1.5 }, { "t": "−1", "v": -1 }, { "t": "−7/5", "v": -1.4 }, { "t": "0", "v": 0 }] },
+  { "id": "r05", "habilidade": "9N1.4", "ordem": "crescente", "dica": "Do menor para o maior. Passe tudo para decimal.",
+    "valores": [{ "t": "1/2", "v": 0.5 }, { "t": "0,55", "v": 0.55 }, { "t": "3/5", "v": 0.6 }, { "t": "5/9", "v": 0.5556 }, { "t": "0,45", "v": 0.45 }] },
+  { "id": "r06", "habilidade": "9N1.4", "ordem": "crescente", "dica": "Do menor para o maior. 2/3 é 0,666…",
+    "valores": [{ "t": "2/3", "v": 0.6667 }, { "t": "0,67", "v": 0.67 }, { "t": "0,6", "v": 0.6 }, { "t": "3/4", "v": 0.75 }, { "t": "5/8", "v": 0.625 }] },
+  { "id": "r07", "habilidade": "9N1.6", "ordem": "crescente", "dica": "Do menor para o maior. Calcule cada potência e cada raiz antes de comparar.",
+    "valores": [{ "t": "√900", "v": 30 }, { "t": "2⁵", "v": 32 }, { "t": "6²", "v": 36 }, { "t": "3⁴", "v": 81 }, { "t": "10²", "v": 100 }] },
+  { "id": "r08", "habilidade": "9N1.6", "ordem": "decrescente", "dica": "Do maior para o menor. Expoente negativo inverte a base: 2⁻¹ = 1/2.",
+    "valores": [{ "t": "3⁰", "v": 1 }, { "t": "2⁻¹", "v": 0.5 }, { "t": "2⁻²", "v": 0.25 }, { "t": "√(1/9)", "v": 0.3333 }, { "t": "5⁻¹", "v": 0.2 }] },
+  { "id": "r09", "habilidade": "9N1.9", "ordem": "crescente", "dica": "Do menor para o maior. Passe tudo para decimal: 25% é 0,25.",
+    "valores": [{ "t": "25%", "v": 0.25 }, { "t": "0,3", "v": 0.3 }, { "t": "1/5", "v": 0.2 }, { "t": "2/7", "v": 0.2857 }, { "t": "0,28", "v": 0.28 }] },
+  { "id": "r10", "habilidade": "9N1.4", "ordem": "decrescente", "dica": "Do maior para o menor. Entre negativos, o mais perto do zero é o maior.",
+    "valores": [{ "t": "−0,5", "v": -0.5 }, { "t": "−1/3", "v": -0.3333 }, { "t": "−0,25", "v": -0.25 }, { "t": "−3/4", "v": -0.75 }, { "t": "0", "v": 0 }] },
+  { "id": "r11", "habilidade": "9N1.4", "ordem": "crescente", "dica": "Do menor para o maior. √19 e √20 ficam entre 4 e 5: compare com 4,4 e 4,5.",
+    "valores": [{ "t": "√20", "v": 4.4721 }, { "t": "4,4", "v": 4.4 }, { "t": "9/2", "v": 4.5 }, { "t": "4,47", "v": 4.47 }, { "t": "√19", "v": 4.3589 }] }
+ ]
+}

@@ -142,3 +142,12 @@ html[data-visual] .decida-opcoes .botao.decida-opcao--errada { background: var(-
 .pistas-pista { padding: var(--esp-2) var(--esp-3); background: var(--cor-superficie); border: 2px solid var(--cor-borda); border-radius: var(--raio-sm); overflow-wrap: anywhere; }
 .pistas-num { display: block; font-size: var(--texto-pequeno, 0.85rem); font-weight: 700; color: var(--cor-texto-suave, var(--cor-texto)); }
 .pistas-opcoes { margin-bottom: var(--esp-3); }
+/* Ordenar na reta (F8.8) */
+.reta-eixo { display: flex; align-items: center; gap: var(--esp-2); margin-top: var(--esp-3); font-size: var(--texto-pequeno, 0.85rem); color: var(--cor-texto-suave, var(--cor-texto)); }
+.reta-seta { flex: 1; height: 3px; background: var(--cor-borda); border-radius: 2px; }
+.reta-linha { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--esp-1); margin: var(--esp-2) 0; padding: 0; list-style: none; }
+.reta-casa { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--esp-1); min-height: 64px; padding: var(--esp-1); border: 2px dashed var(--cor-borda); border-radius: var(--raio-sm); min-width: 0; }
+.reta-casa--cheia { border-style: solid; border-color: var(--cor-sucesso); }
+.reta-pos { font-size: var(--texto-pequeno, 0.85rem); color: var(--cor-texto-suave, var(--cor-texto)); }
+.reta-casa .classif-ficha--certa { overflow-wrap: anywhere; text-align: center; }
+@media (max-width: 420px) { .reta-casa { min-height: 56px; } }

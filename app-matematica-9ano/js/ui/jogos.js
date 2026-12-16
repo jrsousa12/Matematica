@@ -16,7 +16,7 @@ export const JOGOS = [
   { id: 'mitos', cod: 'F8.5', titulo: 'Mito ou verdade', desc: 'Erros comuns de álgebra: é verdade ou é mito?', arquivo: 'jogos-mitos.json', carregar: () => import('./jogo-decida.js') },
   { id: 'classifique', cod: 'F8.7', titulo: 'Classifique', desc: 'Ponha cada número ou figura na caixa certa.', carregar: () => import('./jogo-classifique.js') },
   { id: 'pistas', cod: 'F8.6', titulo: 'Qual é?', desc: 'Até 3 pistas para adivinhar o número ou a figura.', carregar: () => import('./jogo-pistas.js') },
-  { id: 'reta', cod: 'F8.8', titulo: 'Ordenar na reta', desc: 'Frações, raízes e decimais na ordem certa.' }
+  { id: 'reta', cod: 'F8.8', titulo: 'Ordenar na reta', desc: 'Frações, raízes e decimais na ordem certa.', carregar: () => import('./jogo-reta.js') }
 ];
 
 function cartaoJogo(j, recorde) {
