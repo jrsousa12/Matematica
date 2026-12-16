@@ -1,0 +1,62 @@
+{
+"versao": "2027.0.1",
+"nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.3). Cada modo tem uma pergunta, uma habilidade (o item só aparece depois que ela é liberada) e a lista de itens: texto, opção certa (certa) e o porquê.",
+"modos": [
+  { "id": "racional", "pergunta": "Racional ou irracional?", "habilidade": "9N1.3",
+    "opcoes": [{ "id": "r", "rotulo": "Racional" }, { "id": "i", "rotulo": "Irracional" }],
+    "itens": [
+      { "texto": "√2", "certa": "i", "porque": "2 não é quadrado perfeito, então √2 tem infinitas casas sem padrão." },
+      { "texto": "0,75", "certa": "r", "porque": "0,75 = 3/4, uma fração de inteiros." },
+      { "texto": "√81", "certa": "r", "porque": "√81 = 9, um número inteiro." },
+      { "texto": "π", "certa": "i", "porque": "π tem infinitas casas decimais sem nenhum bloco que se repita." },
+      { "texto": "0,333...", "certa": "r", "porque": "É uma dízima periódica: 0,333... = 1/3." },
+      { "texto": "−5", "certa": "r", "porque": "Todo inteiro é racional: −5 = −5/1." },
+      { "texto": "√7", "certa": "i", "porque": "7 não é quadrado perfeito, então √7 é irracional." },
+      { "texto": "³√27", "certa": "r", "porque": "3 × 3 × 3 = 27, então ³√27 = 3." },
+      { "texto": "0,101001000100001... (cada vez mais zeros entre os algarismos 1)", "certa": "i", "porque": "É infinito e não tem bloco que se repita, por isso não vira fração." },
+      { "texto": "2,5", "certa": "r", "porque": "Decimal exato: 2,5 = 5/2." },
+      { "texto": "√(16/9)", "certa": "r", "porque": "√16 = 4 e √9 = 3, então o resultado é 4/3." },
+      { "texto": "√20", "certa": "i", "porque": "20 não é quadrado perfeito (fica entre 4² e 5²)." },
+      { "texto": "0,121212...", "certa": "r", "porque": "Dízima periódica de período 12: é igual a 12/99." },
+      { "texto": "3 + √5", "certa": "i", "porque": "Racional mais irracional dá sempre um irracional." },
+      { "texto": "√2 × √8", "certa": "r", "porque": "√2 × √8 = √16 = 4." },
+      { "texto": "7/3", "certa": "r", "porque": "É uma fração de inteiros (vale 2,333...)." }
+    ] },
+  { "id": "funcao", "pergunta": "É função?", "habilidade": "9A1.8",
+    "opcoes": [{ "id": "s", "rotulo": "É função" }, { "id": "n", "rotulo": "Não é função" }],
+    "itens": [
+      { "texto": "y = 2x + 3", "certa": "s", "porque": "Para cada valor de x existe um único valor de y." },
+      { "texto": "Cada aluno da turma e o seu número de chamada.", "certa": "s", "porque": "Cada aluno tem um único número de chamada." },
+      { "texto": "Cada número positivo e as suas raízes quadradas: 4 → 2 e −2.", "certa": "n", "porque": "O 4 fica ligado a dois valores (2 e −2). Cada entrada precisa de uma única saída." },
+      { "texto": "Tabela: x = 1, 2, 3 e y = 5, 5, 5.", "certa": "s", "porque": "Cada x tem um único y. Repetir o y não é problema." },
+      { "texto": "Tabela: x = 1, 1, 2 e y = 3, 4, 5.", "certa": "n", "porque": "O x = 1 aparece com dois valores de y (3 e 4)." },
+      { "texto": "y = x²", "certa": "s", "porque": "Para cada x existe um único y, o quadrado de x." },
+      { "texto": "A circunferência x² + y² = 9, com y em função de x.", "certa": "n", "porque": "Para x = 0, y pode ser 3 ou −3: dois valores para o mesmo x." },
+      { "texto": "Cada pessoa e a sua data de nascimento.", "certa": "s", "porque": "Cada pessoa tem uma única data de nascimento." },
+      { "texto": "Cada número natural e os seus divisores (por exemplo, 6 → 1, 2, 3 e 6).", "certa": "n", "porque": "O 6 fica ligado a vários valores." },
+      { "texto": "O preço a pagar por pães de R$ 0,50 cada, conforme a quantidade comprada.", "certa": "s", "porque": "Cada quantidade tem um único preço: y = 0,5x." },
+      { "texto": "Gráfico: uma reta vertical em x = 3.", "certa": "n", "porque": "Uma reta vertical liga o mesmo x = 3 a infinitos valores de y." },
+      { "texto": "Gráfico: uma reta inclinada que passa pela origem.", "certa": "s", "porque": "Cada x encontra a reta em um único ponto." },
+      { "texto": "y = 5, para qualquer x.", "certa": "s", "porque": "É uma função constante: todo x tem o mesmo y." },
+      { "texto": "Para cada x, y é qualquer número maior que x.", "certa": "n", "porque": "Para x = 1, por exemplo, y pode ser 2, 3, 10... Não há um único y." }
+    ] },
+  { "id": "semelhantes", "pergunta": "Semelhantes ou não?", "habilidade": "9G1.7",
+    "opcoes": [{ "id": "s", "rotulo": "Semelhantes" }, { "id": "n", "rotulo": "Não são" }],
+    "itens": [
+      { "texto": "Um retângulo de 3 cm por 6 cm e outro de 6 cm por 12 cm.", "certa": "s", "porque": "Todos os lados dobram (razão 2) e os ângulos são retos." },
+      { "texto": "Um retângulo de 3 cm por 6 cm e outro de 6 cm por 9 cm.", "certa": "n", "porque": "6/3 = 2, mas 9/6 = 1,5. Os lados não são proporcionais." },
+      { "texto": "Dois quadrados, um de lado 4 cm e outro de lado 10 cm.", "certa": "s", "porque": "Dois quadrados quaisquer têm ângulos iguais e lados proporcionais." },
+      { "texto": "Dois losangos de lado 5 cm, um com ângulos de 60° e 120° e outro com ângulos de 90°.", "certa": "n", "porque": "Os lados são proporcionais, mas os ângulos correspondentes são diferentes." },
+      { "texto": "Um triângulo com ângulos de 40°, 60° e 80° e outro com ângulos de 80°, 40° e 60°.", "certa": "s", "porque": "Ângulos iguais (critério AA): os triângulos são semelhantes." },
+      { "texto": "Um triângulo de lados 3, 4 e 5 e outro de lados 6, 8 e 10.", "certa": "s", "porque": "Todos os lados dobram: razão 2." },
+      { "texto": "Um triângulo de lados 3, 4 e 5 e outro de lados 6, 8 e 11.", "certa": "n", "porque": "6/3 = 2 e 8/4 = 2, mas 11/5 não é 2." },
+      { "texto": "Dois triângulos equiláteros, um de lado 2 cm e outro de lado 9 cm.", "certa": "s", "porque": "Todos os ângulos medem 60° nos dois, e os lados são proporcionais." },
+      { "texto": "Dois hexágonos regulares de tamanhos diferentes.", "certa": "s", "porque": "Polígonos regulares com o mesmo número de lados são sempre semelhantes." },
+      { "texto": "Um retângulo de 2 cm por 4 cm e um quadrado de 4 cm de lado.", "certa": "n", "porque": "2/4 não é igual a 4/4: os lados não são proporcionais." },
+      { "texto": "Dois círculos, um de raio 3 cm e outro de raio 7 cm.", "certa": "s", "porque": "Todo círculo tem a mesma forma; só muda o tamanho." },
+      { "texto": "Dois triângulos isósceles, um com ângulo do vértice de 40° e outro de 100°.", "certa": "n", "porque": "Os ângulos da base são 70° em um e 40° no outro, então as formas são diferentes." },
+      { "texto": "Uma foto de 10 cm por 15 cm e a ampliação de 20 cm por 30 cm.", "certa": "s", "porque": "Os dois lados dobram (razão 2): a foto não fica deformada." },
+      { "texto": "Uma foto de 10 cm por 15 cm e uma ampliação de 20 cm por 25 cm.", "certa": "n", "porque": "20/10 = 2, mas 25/15 não é 2: a foto ficaria esticada." }
+    ] }
+]
+}

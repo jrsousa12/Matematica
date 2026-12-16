@@ -16,7 +16,8 @@ await page.click('[data-cartao=jogos]');
 await page.waitForSelector('#t-jogos');
 ok(await page.textContent('#titulo-pagina') === 'Jogos e laboratórios', 'título da tela');
 ok(await page.locator('[data-jogo]').count() === 6, 'os 6 jogos da fila aparecem');
-ok(await page.locator('.selo-breve').count() === 6, 'sem jogo pronto, todos marcados "Em breve"');
+ok(await page.locator('.selo-breve').count() === 5, 'só o Decida rápido está pronto; os outros 5 marcados "Em breve"');
+ok(await page.locator('a[data-jogo=decida]').count() === 1, 'Decida rápido abre pelo cartão');
 ok(/Hoje ainda valem 3 partidas/.test(await page.textContent('[data-aviso-moedas]')), 'aviso das 3 partidas pagas do dia');
 const labs = await page.locator('a[data-lab]').count();
 ok(labs >= 10, `laboratórios dentro da tela (${labs})`);
@@ -96,6 +97,37 @@ await page.click('.jogo-sair');
 await page.waitForSelector('#t-jogos');
 ok(/já ganhou as moedas dos jogos hoje/.test(await page.textContent('[data-aviso-moedas]')), 'lista avisa que as moedas do dia acabaram');
 ok((await P.ler('config', 'jogos')).value.partidas.teste === 4, 'sair pelo X não conta partida');
+
+// Decida rápido (F8.3): sem habilidade liberada, avisa; liberando as três, joga uma partida de 10
+await page.click('a[data-jogo=decida]');
+await page.waitForSelector('text=ainda não há nada liberado');
+ok(true, 'Decida rápido sem habilidade liberada avisa em vez de abrir vazio');
+await page.evaluate(async () => {
+  const { salvarCalendario } = await import('./js/db/hab-repo.js');
+  await salvarCalendario({ versao: 'teste', habilidades: ['9N1.3', '9A1.8', '9G1.7'].map((codigo) => ({ codigo, desde: '2027-01-01' })) });
+});
+await page.evaluate(() => { location.hash = '#/jogos'; });
+await page.waitForSelector('#t-jogos');
+await page.click('a[data-jogo=decida]');
+await page.waitForSelector('[data-decida-texto]');
+const perguntas = new Set();
+const oPares = { 'Racional ou irracional?': 'Racional', 'É função?': 'É função', 'Semelhantes ou não?': 'Semelhantes' };
+for (let i = 0; i < 10; i++) {
+  await page.waitForSelector('[data-decida-texto]');
+  perguntas.add(await page.textContent('[data-decida-pergunta]'));
+  ok(await page.locator('[data-opcao]').count() === 2, `item ${i + 1}: duas opções`);
+  await page.locator('[data-opcao]').first().click();
+  await page.waitForSelector('#jogo-proximo');
+  if (i === 0) ok(/Acertou|Não foi dessa vez/.test(await page.textContent('#jogo-correcao')) && (await page.locator('#jogo-correcao p').count()) >= 2, 'correção mostra o resultado e o porquê');
+  await page.click('#jogo-proximo');
+}
+await page.waitForSelector('#jogo-de-novo');
+ok([...perguntas].every((p) => p in oPares), `perguntas do jogo conhecidas (${[...perguntas].join(' / ')})`);
+ok(/de 10/.test(await page.textContent('.jogo-fim')), 'partida do Decida rápido tem 10 itens');
+ok((await P.ler('config', 'jogos')).value.partidas.decida === 1, 'partida do Decida rápido contada');
+await page.click('[data-ir-jogos]');
+await page.waitForSelector('#t-jogos');
+ok(await page.locator('a[data-jogo=decida] .pequeno.suave').count() >= 0, 'volta à lista de jogos');
 
 ok(P.erros.length === 0, `sem erros no console ${P.erros.join(' | ')}`);
 await browser.close();

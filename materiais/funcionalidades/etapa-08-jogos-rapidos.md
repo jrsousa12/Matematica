@@ -19,7 +19,8 @@ O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jo
 - **No 9º ano:** potências, raízes, notação científica, porcentagem, com números sorteados (contas simples).
 - **Onde ver:** CC `games/relampago.js`; 5A `telas/jogo.js`, `motor/contas-sorteadas.js`; BIO `js/telas/relampago.js`.
 
-### F8.3 Decida rápido
+### F8.3 Decida rápido — ✅ 16/12/2026 (app 1.32.0, conteúdo aguardando revisão do professor)
+- **Feito:** `js/motor/jogo-decida.js` (puro), `js/ui/jogo-decida.js`, dados em `js/data/jogos-decida.json` (3 modos: racional ou irracional 9N1.3 com 16 itens, é função 9A1.8 com 14, semelhantes 9G1.7 com 14). Partida de 10 itens misturando os modos das habilidades já liberadas; sem habilidade liberada o jogo avisa. Ficha para revisar: `materiais/lotes/jogo-decida.md`. Testes: `tests/motor-jogo-decida.test.mjs` e `tests/e2e-jogos.mjs`.
 - **No 9º ano:** "Racional ou irracional?", "É função?", "Semelhantes ou não?".
 - **Onde ver:** CC `games/ordem.js` (Importa a ordem?); 5A `motor/jogos.js`, `fichas-jogos.js`.
 

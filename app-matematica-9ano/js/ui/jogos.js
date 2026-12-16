@@ -11,7 +11,7 @@ import { esc } from './comum.js';
 
 // Ordem combinada com o professor (16/12/2026). `carregar` entra quando o jogo ficar pronto.
 export const JOGOS = [
-  { id: 'decida', cod: 'F8.3', titulo: 'Decida rápido', desc: 'Racional ou irracional? É função? Responda num toque.' },
+  { id: 'decida', cod: 'F8.3', titulo: 'Decida rápido', desc: 'Racional ou irracional? É função? Responda num toque.', carregar: () => import('./jogo-decida.js') },
   { id: 'memoria', cod: 'F8.1', titulo: 'Jogo da memória', desc: 'Ache os pares: expressão e valor, equação e raiz.' },
   { id: 'mitos', cod: 'F8.5', titulo: 'Mito ou verdade', desc: 'Erros comuns de álgebra: é verdade ou é mito?' },
   { id: 'classifique', cod: 'F8.7', titulo: 'Classifique', desc: 'Ponha cada número ou figura na caixa certa.' },

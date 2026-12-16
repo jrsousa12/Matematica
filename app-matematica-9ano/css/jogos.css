@@ -70,3 +70,21 @@ a.lab-card { text-decoration: none; }
 }
 
 .jogo-aviso .icone { flex: none; margin-top: 2px; }
+
+/* Decida rápido (F8.3) */
+.decida-texto {
+  font-size: var(--texto-lg);
+  font-family: var(--fonte-titulo);
+  font-weight: var(--peso-titulo);
+  margin: var(--esp-3) 0;
+  overflow-wrap: anywhere;
+}
+
+.decida-opcoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--esp-3);
+}
+
+html[data-visual] .decida-opcoes .botao.decida-opcao--certa { background: var(--cor-sucesso-suave); border-color: var(--cor-sucesso); color: var(--cor-sucesso); opacity: 1; }
+html[data-visual] .decida-opcoes .botao.decida-opcao--errada { background: var(--cor-erro-suave); border-color: var(--cor-erro); color: var(--cor-erro); opacity: 1; }
