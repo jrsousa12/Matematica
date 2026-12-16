@@ -1,0 +1,324 @@
+{
+ "versao": "2027.0.1",
+ "nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.5). Cada modo tem uma habilidade (o item só aparece depois que ela é liberada) e a lista de afirmações: texto, certa (v = verdade, m = mito) e o porquê.",
+ "modos": [
+  {
+   "id": "produtos",
+   "habilidade": "9A1.4",
+   "itens": [
+    {
+     "texto": "(a + b)² = a² + b²",
+     "certa": "m",
+     "porque": "Falta o termo do meio: (a + b)² = a² + 2ab + b²."
+    },
+    {
+     "texto": "(a − b)² = a² − 2ab + b²",
+     "certa": "v",
+     "porque": "É o quadrado da diferença: o termo do meio sai com sinal de menos."
+    },
+    {
+     "texto": "(a + b)(a − b) = a² − b²",
+     "certa": "v",
+     "porque": "Os termos do meio se cancelam: −ab + ab = 0."
+    },
+    {
+     "texto": "2(x + 3) = 2x + 3",
+     "certa": "m",
+     "porque": "O 2 multiplica os dois termos: 2(x + 3) = 2x + 6."
+    },
+    {
+     "texto": "3x + 4x = 7x²",
+     "certa": "m",
+     "porque": "Somam-se só os números que acompanham x: 3x + 4x = 7x."
+    },
+    {
+     "texto": "x · x = x²",
+     "certa": "v",
+     "porque": "Multiplicar x por x é o mesmo que elevar x ao quadrado."
+    },
+    {
+     "texto": "−(x − 5) = −x − 5",
+     "certa": "m",
+     "porque": "O sinal de menos troca o sinal dos dois termos: −(x − 5) = −x + 5."
+    },
+    {
+     "texto": "(2x)² = 4x²",
+     "certa": "v",
+     "porque": "O quadrado vale para o 2 e para o x: 2² · x² = 4x²."
+    },
+    {
+     "texto": "(2x)² = 2x²",
+     "certa": "m",
+     "porque": "O 2 também é elevado ao quadrado: (2x)² = 4x²."
+    },
+    {
+     "texto": "x + x = 2x",
+     "certa": "v",
+     "porque": "Dois x juntos valem 2x."
+    },
+    {
+     "texto": "a² − b² = (a − b)²",
+     "certa": "m",
+     "porque": "(a − b)² = a² − 2ab + b². O certo é a² − b² = (a + b)(a − b)."
+    },
+    {
+     "texto": "5x − 2x = 3x",
+     "certa": "v",
+     "porque": "5 − 2 = 3, e o x continua."
+    }
+   ],
+   "pergunta": "Mito ou verdade?",
+   "opcoes": [
+    {
+     "id": "v",
+     "rotulo": "Verdade"
+    },
+    {
+     "id": "m",
+     "rotulo": "Mito"
+    }
+   ]
+  },
+  {
+   "id": "equacao1",
+   "habilidade": "9A1.1",
+   "itens": [
+    {
+     "texto": "Em x + 7 = 12, ao passar o 7 para o outro lado fica x = 12 + 7",
+     "certa": "m",
+     "porque": "Ao mudar de lado, a operação inverte: x = 12 − 7 = 5."
+    },
+    {
+     "texto": "Em 3x = 12, dividimos os dois lados por 3 e achamos x = 4",
+     "certa": "v",
+     "porque": "3x ÷ 3 = x e 12 ÷ 3 = 4."
+    },
+    {
+     "texto": "Para resolver 3x = 12, subtraímos 3 dos dois lados",
+     "certa": "m",
+     "porque": "O 3 multiplica x, então desfazemos dividindo por 3."
+    },
+    {
+     "texto": "Em x/4 = 5, temos x = 20",
+     "certa": "v",
+     "porque": "Multiplicando os dois lados por 4: x = 5 · 4 = 20."
+    },
+    {
+     "texto": "Se −x = 6, então x = −6",
+     "certa": "v",
+     "porque": "Trocando o sinal dos dois lados, x = −6."
+    },
+    {
+     "texto": "A equação 2x + 1 = 2x + 5 tem solução x = 4",
+     "certa": "m",
+     "porque": "Tirando 2x dos dois lados sobra 1 = 5, que é impossível: não há solução."
+    },
+    {
+     "texto": "A equação x + 1 = 1 + x é verdadeira para qualquer valor de x",
+     "certa": "v",
+     "porque": "Os dois lados são sempre iguais, então qualquer número serve."
+    },
+    {
+     "texto": "Em 2x − 6 = 0, temos x = −3",
+     "certa": "m",
+     "porque": "2x = 6, então x = 3."
+    },
+    {
+     "texto": "Para conferir uma solução, basta substituir o valor na equação",
+     "certa": "v",
+     "porque": "Se os dois lados derem o mesmo número, a solução está certa."
+    },
+    {
+     "texto": "A equação 5x = 0 tem solução x = 5",
+     "certa": "m",
+     "porque": "5 · 5 = 25, não 0. A solução é x = 0."
+    },
+    {
+     "texto": "Em 4x + 2 = 10, temos x = 2",
+     "certa": "v",
+     "porque": "4x = 10 − 2 = 8, então x = 8 ÷ 4 = 2."
+    },
+    {
+     "texto": "Somar o mesmo número aos dois lados de uma equação não muda a solução",
+     "certa": "v",
+     "porque": "Os dois lados continuam iguais, por isso a solução é a mesma."
+    }
+   ],
+   "pergunta": "Mito ou verdade?",
+   "opcoes": [
+    {
+     "id": "v",
+     "rotulo": "Verdade"
+    },
+    {
+     "id": "m",
+     "rotulo": "Mito"
+    }
+   ]
+  },
+  {
+   "id": "potencias",
+   "habilidade": "9N1.6",
+   "itens": [
+    {
+     "texto": "2³ = 6",
+     "certa": "m",
+     "porque": "2³ = 2 · 2 · 2 = 8. O expoente diz quantas vezes o 2 se multiplica."
+    },
+    {
+     "texto": "√16 = 4",
+     "certa": "v",
+     "porque": "4 · 4 = 16."
+    },
+    {
+     "texto": "√(9 + 16) = 3 + 4",
+     "certa": "m",
+     "porque": "√25 = 5. A raiz não se distribui sobre a soma."
+    },
+    {
+     "texto": "(−3)² = 9",
+     "certa": "v",
+     "porque": "(−3)(−3) = 9: negativo vezes negativo é positivo."
+    },
+    {
+     "texto": "−3² = 9",
+     "certa": "m",
+     "porque": "−3² = −(3²) = −9. Só (−3)² dá 9."
+    },
+    {
+     "texto": "5⁰ = 1",
+     "certa": "v",
+     "porque": "Todo número diferente de zero elevado a 0 vale 1."
+    },
+    {
+     "texto": "2⁻¹ = −2",
+     "certa": "m",
+     "porque": "Expoente negativo inverte o número: 2⁻¹ = 1/2."
+    },
+    {
+     "texto": "10³ = 1000",
+     "certa": "v",
+     "porque": "10 · 10 · 10 = 1000."
+    },
+    {
+     "texto": "√(−4) é um número real",
+     "certa": "m",
+     "porque": "Nenhum número real ao quadrado dá resultado negativo."
+    },
+    {
+     "texto": "√100 = 50",
+     "certa": "m",
+     "porque": "√100 = 10, porque 10 · 10 = 100."
+    },
+    {
+     "texto": "2² · 2³ = 2⁵",
+     "certa": "v",
+     "porque": "Na multiplicação de potências de mesma base, somam-se os expoentes."
+    },
+    {
+     "texto": "(2³)² = 2⁶",
+     "certa": "v",
+     "porque": "Potência de potência: multiplicam-se os expoentes, 3 · 2 = 6."
+    },
+    {
+     "texto": "³√8 = 2",
+     "certa": "v",
+     "porque": "2 · 2 · 2 = 8."
+    },
+    {
+     "texto": "3² + 4² = 5²",
+     "certa": "v",
+     "porque": "9 + 16 = 25."
+    }
+   ],
+   "pergunta": "Mito ou verdade?",
+   "opcoes": [
+    {
+     "id": "v",
+     "rotulo": "Verdade"
+    },
+    {
+     "id": "m",
+     "rotulo": "Mito"
+    }
+   ]
+  },
+  {
+   "id": "operacoes",
+   "habilidade": "9N1.5",
+   "itens": [
+    {
+     "texto": "(−2) × (−3) = 6",
+     "certa": "v",
+     "porque": "Dois sinais iguais na multiplicação dão resultado positivo."
+    },
+    {
+     "texto": "(−2) × (−3) = −6",
+     "certa": "m",
+     "porque": "Negativo vezes negativo dá positivo: o resultado é 6."
+    },
+    {
+     "texto": "1/2 + 1/3 = 2/5",
+     "certa": "m",
+     "porque": "Não se somam numeradores e denominadores. Com denominador 6: 3/6 + 2/6 = 5/6."
+    },
+    {
+     "texto": "0,1 + 0,2 = 0,3",
+     "certa": "v",
+     "porque": "1 décimo mais 2 décimos são 3 décimos."
+    },
+    {
+     "texto": "3 − (−2) = 1",
+     "certa": "m",
+     "porque": "Subtrair um negativo é somar: 3 + 2 = 5."
+    },
+    {
+     "texto": "A metade de 1/2 é 1/4",
+     "certa": "v",
+     "porque": "1/2 · 1/2 = 1/4."
+    },
+    {
+     "texto": "6 ÷ 0 = 0",
+     "certa": "m",
+     "porque": "Não existe divisão por zero."
+    },
+    {
+     "texto": "−5 + 8 = 3",
+     "certa": "v",
+     "porque": "Partindo de −5 e andando 8 para a direita, chega-se a 3."
+    },
+    {
+     "texto": "2 + 3 × 4 = 20",
+     "certa": "m",
+     "porque": "A multiplicação vem antes: 3 × 4 = 12 e 2 + 12 = 14."
+    },
+    {
+     "texto": "0,5 × 0,5 = 0,25",
+     "certa": "v",
+     "porque": "5 · 5 = 25, com duas casas decimais: 0,25."
+    },
+    {
+     "texto": "3/4 ÷ 1/2 = 3/8",
+     "certa": "m",
+     "porque": "Dividir é multiplicar pelo inverso: 3/4 · 2 = 3/2."
+    },
+    {
+     "texto": "(−8) ÷ (−2) = 4",
+     "certa": "v",
+     "porque": "Dois sinais iguais na divisão dão resultado positivo."
+    }
+   ],
+   "pergunta": "Mito ou verdade?",
+   "opcoes": [
+    {
+     "id": "v",
+     "rotulo": "Verdade"
+    },
+    {
+     "id": "m",
+     "rotulo": "Mito"
+    }
+   ]
+  }
+ ]
+}

@@ -29,7 +29,8 @@ O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jo
 - **No 9º ano:** gráfico ↔ lei da função, número ↔ ponto da reta.
 - **Onde ver:** 5A `telas/ligar.js`, `motor/ligar-pares.js`; BIO `js/quiz-pares.js`.
 
-### F8.5 Mitos ou verdades
+### F8.5 Mito ou verdade — ✅ 16/12/2026 (app 1.34.0, conteúdo aguardando revisão do professor)
+- **Feito:** mesmo desenho do Decida rápido (`js/ui/jogo-decida.js` lê `jogo.arquivo`), dados em `js/data/jogos-mitos.json` (4 modos: produtos notáveis 9A1.4, equações de 1º grau 9A1.1, potências e raízes 9N1.6, operações com reais 9N1.5; 50 afirmações). Ficha: `materiais/lotes/jogo-mitos.md`.
 - **No 9º ano:** erros comuns de álgebra ("(a+b)² = a²+b²?"), com explicação; usa os motivos dos distratores.
 - **Onde ver:** BIO (Mitos ou Verdades); 5A `#jogo/mitos-<matéria>` em `motor/jogos.js`.
 

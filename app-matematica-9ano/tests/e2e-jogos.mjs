@@ -16,7 +16,7 @@ await page.click('[data-cartao=jogos]');
 await page.waitForSelector('#t-jogos');
 ok(await page.textContent('#titulo-pagina') === 'Jogos e laboratórios', 'título da tela');
 ok(await page.locator('[data-jogo]').count() === 6, 'os 6 jogos da fila aparecem');
-ok(await page.locator('.selo-breve').count() === 4, 'Decida rápido e Jogo da memória prontos; os outros 4 marcados "Em breve"');
+ok(await page.locator('.selo-breve').count() === 3, 'Decida rápido, Jogo da memória e Mito ou verdade prontos; os outros 3 marcados "Em breve"');
 ok(await page.locator('a[data-jogo=decida]').count() === 1, 'Decida rápido abre pelo cartão');
 ok(/Hoje ainda valem 3 partidas/.test(await page.textContent('[data-aviso-moedas]')), 'aviso das 3 partidas pagas do dia');
 const labs = await page.locator('a[data-lab]').count();
@@ -169,6 +169,37 @@ for (let t = 0; t < 3; t++) {
 await page.waitForSelector('#jogo-de-novo');
 ok(/de 3/.test(await page.textContent('.jogo-fim')), 'partida da memória tem 3 tabuleiros');
 ok((await P.ler('config', 'jogos')).value.partidas.memoria === 1, 'partida da memória contada');
+
+// Mito ou verdade (F8.5): mesmo desenho do Decida rápido, com outro arquivo; sem habilidade liberada avisa
+await page.click('[data-ir-jogos]').catch(() => {});
+await page.evaluate(() => { location.hash = '#/jogos'; });
+await page.waitForSelector('#t-jogos');
+await page.evaluate(async () => {
+  const { salvarCalendario } = await import('./js/db/hab-repo.js');
+  await salvarCalendario({ versao: 'teste', habilidades: [] });
+});
+await page.click('a[data-jogo=mitos]');
+await page.waitForSelector('text=ainda não há nada liberado');
+ok(true, 'Mito ou verdade sem habilidade liberada avisa em vez de abrir vazio');
+await page.evaluate(async () => {
+  const { salvarCalendario } = await import('./js/db/hab-repo.js');
+  await salvarCalendario({ versao: 'teste', habilidades: ['9A1.4', '9A1.1', '9N1.6', '9N1.5'].map((codigo) => ({ codigo, desde: '2027-01-01' })) });
+});
+await page.evaluate(() => { location.hash = '#/jogos'; });
+await page.waitForSelector('#t-jogos');
+await page.click('a[data-jogo=mitos]');
+for (let i = 0; i < 10; i++) {
+  await page.waitForSelector('[data-decida-texto]');
+  ok((await page.textContent('[data-decida-pergunta]')) === 'Mito ou verdade?', `afirmação ${i + 1}: pergunta Mito ou verdade?`);
+  const rotulos = await page.$$eval('[data-opcao]', (bs) => bs.map((b) => b.textContent.trim()));
+  if (i === 0) ok(rotulos.join('|') === 'Verdade|Mito', 'opções Verdade e Mito');
+  await page.locator('[data-opcao]').first().click();
+  await page.waitForSelector('#jogo-proximo');
+  await page.click('#jogo-proximo');
+}
+await page.waitForSelector('#jogo-de-novo');
+ok(/de 10/.test(await page.textContent('.jogo-fim')), 'partida do Mito ou verdade tem 10 afirmações');
+ok((await P.ler('config', 'jogos')).value.partidas.mitos === 1, 'partida do Mito ou verdade contada');
 
 ok(P.erros.length === 0, `sem erros no console ${P.erros.join(' | ')}`);
 await browser.close();

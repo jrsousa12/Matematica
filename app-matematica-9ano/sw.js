@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.33.0';
+const VERSAO = 'mat9-v1.34.0';
 
 const ARQUIVOS = [
   './',
@@ -177,6 +177,7 @@ const ARQUIVOS = [
   'js/data/curiosidades.json',
   'js/data/cartas.json',
   'js/data/jogos-decida.json',
+  'js/data/jogos-mitos.json',
   'js/data/jogos-memoria.json',
   'js/data/2027/indice.json',
   'js/data/2027/bimestre-1.json',

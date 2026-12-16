@@ -1,4 +1,5 @@
 // Jogo "Decida rápido" (Etapa 8, F8.3): um toque entre duas opções, em partidas de 10 itens.
+// O "Mito ou verdade" (F8.5) usa o mesmo desenho com outro arquivo de dados (`jogo.arquivo`).
 // Usa a moldura comum (jogo-rodada.js); aqui só ficam os dados, o sorteio e o desenho do item.
 
 import { jogarRodada } from './jogo-rodada.js';
@@ -20,7 +21,7 @@ function desenharItem(palco, item, responder) {
 }
 
 export async function abrir(container, jogo) {
-  const [dados, hab] = await Promise.all([carregarExtra('jogos-decida.json'), listarHabilidades().then(liberadasHoje)]);
+  const [dados, hab] = await Promise.all([carregarExtra(jogo.arquivo || 'jogos-decida.json'), listarHabilidades().then(liberadasHoje)]);
   const sortear = () => montarPartida(dados?.modos, hab.liberadas);
   if (!dados || !sortear().length) {
     container.innerHTML = `<div class="pilha"><section class="card pilha-sm"><h1>${esc(jogo.titulo)}</h1>
