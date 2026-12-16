@@ -1,0 +1,14 @@
+{
+"versao": "2027.0.1",
+"nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.1). Cada conjunto tem um título, uma dica, uma habilidade (o conjunto só aparece depois que ela é liberada) e pares [face 1, face 2]. As faces de um conjunto devem ser todas diferentes; cada tabuleiro sorteia 4 pares.",
+"conjuntos": [
+  { "id": "potencias", "titulo": "Potência ou raiz e valor", "dica": "Ligue cada potência ou raiz ao seu valor.", "habilidade": "9N1.6",
+    "pares": [["2³", "8"], ["5²", "25"], ["√49", "7"], ["10³", "1000"], ["3⁴", "81"], ["√144", "12"], ["(−2)²", "4"], ["³√27", "3"]] },
+  { "id": "equacoes", "titulo": "Equação e solução", "dica": "Ligue cada equação à sua solução.", "habilidade": "9A1.1",
+    "pares": [["x + 5 = 12", "x = 7"], ["2x = 18", "x = 9"], ["x − 4 = 10", "x = 14"], ["x/3 = 5", "x = 15"], ["5x + 1 = 11", "x = 2"], ["3x − 2 = 10", "x = 4"], ["2x + 3 = 3", "x = 0"], ["4x = 2", "x = 1/2"]] },
+  { "id": "areas", "titulo": "Figura e área", "dica": "Ligue cada figura à sua área.", "habilidade": "9M2.3",
+    "pares": [["Retângulo de 6 cm por 4 cm", "24 cm²"], ["Quadrado de lado 5 cm", "25 cm²"], ["Triângulo de base 8 cm e altura 5 cm", "20 cm²"], ["Paralelogramo de base 7 cm e altura 3 cm", "21 cm²"], ["Trapézio de bases 6 cm e 4 cm e altura 3 cm", "15 cm²"], ["Losango de diagonais 12 cm e 5 cm", "30 cm²"], ["Círculo de raio 2 cm", "4π cm²"], ["Quadrado de lado 9 cm", "81 cm²"]] },
+  { "id": "fracoes", "titulo": "Fração e porcentagem", "dica": "Ligue cada fração à sua porcentagem.", "habilidade": "9N1.9",
+    "pares": [["1/2", "50%"], ["1/4", "25%"], ["3/4", "75%"], ["1/5", "20%"], ["1/10", "10%"], ["2/5", "40%"], ["3/5", "60%"], ["1/8", "12,5%"]] }
+]
+}

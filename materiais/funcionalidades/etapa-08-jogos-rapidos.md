@@ -11,7 +11,8 @@ O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jo
 - **Decidir:** lugar na barra (hoje 4 botões) e se jogo dá moedas.
 - **Tamanho:** médio · **Opus**.
 
-### F8.1 Jogo da Memória
+### F8.1 Jogo da Memória — ✅ 16/12/2026 (app 1.33.0, conteúdo aguardando revisão do professor)
+- **Feito:** `js/motor/jogo-memoria.js`, `js/ui/jogo-memoria.js`, `js/data/jogos-memoria.json` (4 conjuntos); partida de 3 tabuleiros de 4 pares, acerto com até 4 erros. Ficha: `materiais/lotes/jogo-memoria.md`. Testes: `tests/motor-jogo-memoria.test.mjs`, `tests/e2e-jogos.mjs`.
 - **No 9º ano:** pares expressão ↔ valor, equação ↔ raiz, figura ↔ fórmula da área.
 - **Onde ver:** 5A `telas/memoria.js`, `motor/memoria.js`; CC `games/memoria.js`, `games/memoria-pares.js`; LB `js/telas/memoria.js`.
 

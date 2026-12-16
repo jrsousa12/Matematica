@@ -16,7 +16,7 @@ await page.click('[data-cartao=jogos]');
 await page.waitForSelector('#t-jogos');
 ok(await page.textContent('#titulo-pagina') === 'Jogos e laboratórios', 'título da tela');
 ok(await page.locator('[data-jogo]').count() === 6, 'os 6 jogos da fila aparecem');
-ok(await page.locator('.selo-breve').count() === 5, 'só o Decida rápido está pronto; os outros 5 marcados "Em breve"');
+ok(await page.locator('.selo-breve').count() === 4, 'Decida rápido e Jogo da memória prontos; os outros 4 marcados "Em breve"');
 ok(await page.locator('a[data-jogo=decida]').count() === 1, 'Decida rápido abre pelo cartão');
 ok(/Hoje ainda valem 3 partidas/.test(await page.textContent('[data-aviso-moedas]')), 'aviso das 3 partidas pagas do dia');
 const labs = await page.locator('a[data-lab]').count();
@@ -128,6 +128,47 @@ ok((await P.ler('config', 'jogos')).value.partidas.decida === 1, 'partida do Dec
 await page.click('[data-ir-jogos]');
 await page.waitForSelector('#t-jogos');
 ok(await page.locator('a[data-jogo=decida] .pequeno.suave').count() >= 0, 'volta à lista de jogos');
+
+// Jogo da memória (F8.1): sem habilidade liberada avisa; liberando, 3 tabuleiros de 8 cartas
+await page.evaluate(async () => {
+  const { salvarCalendario } = await import('./js/db/hab-repo.js');
+  await salvarCalendario({ versao: 'teste', habilidades: [] });
+});
+await page.click('a[data-jogo=memoria]');
+await page.waitForSelector('text=ainda não há nada liberado');
+ok(true, 'Jogo da memória sem habilidade liberada avisa em vez de abrir vazio');
+await page.evaluate(async () => {
+  const { salvarCalendario } = await import('./js/db/hab-repo.js');
+  await salvarCalendario({ versao: 'teste', habilidades: ['9N1.6', '9A1.1', '9M2.3', '9N1.9'].map((codigo) => ({ codigo, desde: '2027-01-01' })) });
+});
+await page.evaluate(() => { location.hash = '#/jogos'; });
+await page.waitForSelector('#t-jogos');
+await page.click('a[data-jogo=memoria]');
+await page.waitForSelector('[data-carta]');
+for (let t = 0; t < 3; t++) {
+  await page.waitForSelector('[data-carta]');
+  ok(await page.locator('[data-carta]').count() === 8, `tabuleiro ${t + 1}: 8 cartas`);
+  if (t === 0) { // um erro de propósito: duas cartas de pares diferentes
+    const ids = await page.$$eval('[data-carta]', (bs) => bs.map((b) => b.dataset.carta));
+    const outra = ids.find((i) => i[0] !== ids[0][0]);
+    await page.click(`[data-carta="${ids[0]}"]`); await page.click(`[data-carta="${outra}"]`);
+    ok(/erros: 1/.test(await page.textContent('[data-memoria-placar]')), 'par errado conta um erro e as cartas desviram');
+    await page.waitForFunction(() => document.querySelectorAll('.memoria-carta--aberta').length === 0);
+  }
+  for (const par of [0, 1, 2, 3]) {
+    const ids = await page.$$eval('[data-carta]', (bs) => bs.map((b) => b.dataset.carta));
+    const grupos = {}; ids.forEach((i) => { (grupos[i.slice(0, -1)] ??= []).push(i); });
+    const abertos = await page.$$eval('.memoria-carta--par', (bs) => bs.map((b) => b.dataset.carta));
+    const alvo = Object.values(grupos).find((g) => !abertos.includes(g[0]));
+    for (const id of alvo) await page.click(`[data-carta="${id}"]`);
+  }
+  await page.waitForSelector('#jogo-proximo');
+  ok(/Acertou/.test(await page.textContent('#jogo-correcao')), `tabuleiro ${t + 1}: concluído com poucos erros conta acerto`);
+  await page.click('#jogo-proximo');
+}
+await page.waitForSelector('#jogo-de-novo');
+ok(/de 3/.test(await page.textContent('.jogo-fim')), 'partida da memória tem 3 tabuleiros');
+ok((await P.ler('config', 'jogos')).value.partidas.memoria === 1, 'partida da memória contada');
 
 ok(P.erros.length === 0, `sem erros no console ${P.erros.join(' | ')}`);
 await browser.close();

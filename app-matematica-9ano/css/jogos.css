@@ -88,3 +88,32 @@ a.lab-card { text-decoration: none; }
 
 html[data-visual] .decida-opcoes .botao.decida-opcao--certa { background: var(--cor-sucesso-suave); border-color: var(--cor-sucesso); color: var(--cor-sucesso); opacity: 1; }
 html[data-visual] .decida-opcoes .botao.decida-opcao--errada { background: var(--cor-erro-suave); border-color: var(--cor-erro); color: var(--cor-erro); opacity: 1; }
+
+/* Jogo da memória (F8.1) */
+.memoria-grade {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--esp-3);
+  margin: var(--esp-3) 0;
+}
+
+@media (min-width: 560px) { .memoria-grade { grid-template-columns: repeat(4, 1fr); } }
+
+.memoria-carta {
+  min-height: 72px;
+  padding: var(--esp-2);
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  color: transparent;
+  background: var(--cor-primaria);
+  border: 2px solid var(--cor-borda);
+  border-radius: var(--raio-sm);
+  cursor: pointer;
+}
+
+.memoria-carta--aberta,
+.memoria-carta--par { color: var(--cor-texto); background: var(--cor-superficie); }
+.memoria-carta--par { background: var(--cor-sucesso-suave); border-color: var(--cor-sucesso); color: var(--cor-sucesso); }
+.memoria-carta:disabled { opacity: 1; cursor: default; }
