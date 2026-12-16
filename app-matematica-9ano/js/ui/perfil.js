@@ -136,7 +136,7 @@ export async function render(container, params, ctx) {
         <a class="botao botao--secundario botao--compacto" href="#/colinhas">Minhas colinhas</a>
         <a class="botao botao--secundario botao--compacto" href="#/glossario">Glossário</a>
         <a class="botao botao--secundario botao--compacto" href="#/tabelas">Tabelas</a>
-        <a class="botao botao--secundario botao--compacto" href="#/labs">Laboratórios interativos</a>
+        <a class="botao botao--secundario botao--compacto" href="#/jogos">Jogos e laboratórios</a>
         <a class="botao botao--secundario botao--compacto" href="#/flashcards">Flashcards</a>
         <a class="botao botao--secundario botao--compacto" href="#/extras">Materiais extras</a>
       </section>

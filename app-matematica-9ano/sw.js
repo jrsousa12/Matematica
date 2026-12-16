@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.29.0';
+const VERSAO = 'mat9-v1.30.0';
 
 const ARQUIVOS = [
   './',
@@ -28,7 +28,7 @@ const ARQUIVOS = [
   'css/inicio.css',
   'css/questao.css',
   'css/licao.css',
-  'css/mapa-ceu.css', 'css/album.css', 'css/labs.css', 'css/extras.css', 'css/questao-tipos.css',
+  'css/mapa-ceu.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css',
   'css/loja.css',
   'css/estados.css',
   'css/questao-ceu.css',
@@ -49,6 +49,7 @@ const ARQUIVOS = [
   'js/db/seed.js',
   'js/db/seed-2027.js',
   'js/db/loja-repo.js',
+  'js/db/jogos-repo.js',
   'js/db/zerar.js',
   'js/db/progress-repo.js',
   'js/db/preferencias.js',
@@ -68,6 +69,7 @@ const ARQUIVOS = [
   'js/motor/ficha.js',
   'js/motor/ceu.js',
   'js/motor/loja.js',
+  'js/motor/jogo-rodada.js',
   'js/motor/avaliar.js',
   'js/motor/migracao-2027.js',
   'js/motor/gamification.js',
@@ -138,7 +140,7 @@ const ARQUIVOS = [
   'js/ui/nova-tentativa.js',
   'js/ui/som.js',
   'js/ui/antes-missao.js',
-  'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js', 'js/ui/labs.js', 'js/ui/labs-jogos.js', 'js/ui/labs-svg.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/chefao-svg.js',
+  'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js', 'js/ui/labs.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/labs-jogos.js', 'js/ui/labs-svg.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/chefao-svg.js',
   'js/ui/resultado.js',
   'js/ui/perfil.js',
   'js/ui/ajustes.js',

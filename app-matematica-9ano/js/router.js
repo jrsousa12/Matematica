@@ -21,6 +21,7 @@ import * as tour from './ui/tour.js';
 import * as escolherVisual from './ui/escolher-visual.js';
 import * as album from './ui/album.js';
 import * as labs from './ui/labs.js';
+import * as jogos from './ui/jogos.js';
 import * as cartas from './ui/cartas.js';
 import * as flashcards from './ui/flashcards.js';
 import * as extras from './ui/extras.js';
@@ -45,6 +46,7 @@ const ROTAS = {
   tabelas: { modulo: tabelas, titulo: 'Tabelas', barra: true, aba: 'perfil' },
   vespera: { modulo: vespera, titulo: 'Plano da véspera', barra: true, aba: 'home' },
   album: { modulo: album, titulo: 'Álbum de figurinhas', barra: true, aba: 'perfil' },
+  jogos: { modulo: jogos, titulo: 'Jogos e laboratórios', barra: true, aba: 'perfil' },
   labs: { modulo: labs, titulo: 'Laboratórios interativos', barra: true, aba: 'perfil' },
   cartas: { modulo: { render: cartas.renderCartas }, titulo: 'Cartas colecionáveis', barra: true, aba: 'perfil' },
   ranking: { modulo: { render: cartas.renderRanking }, titulo: 'Recordes no aparelho', barra: true, aba: 'perfil' },

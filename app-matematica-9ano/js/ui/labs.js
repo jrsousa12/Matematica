@@ -12,7 +12,7 @@ export async function render(container, params) {
       <div class="pilha">
         <div class="linha linha--entre">
           <h1>Laboratórios interativos</h1>
-          <a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar</a>
+          <a class="botao botao--fantasma botao--compacto" href="#/jogos">Voltar</a>
         </div>
         <section class="card pilha-sm">
           <span class="rotulo">${esc(atual.cod)} · ${esc(atual.sub)}</span>

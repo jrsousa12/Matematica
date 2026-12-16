@@ -82,6 +82,11 @@ function cardDesafio(r) {
     <button class="botao botao--secundario" data-acao="desafio">Aceitar desafio</button>`);
 }
 
+// Etapa 8: cartão de "Jogos e laboratórios" (a barra de baixo continua com 4 botões).
+const cardJogos = () => atalho('jogo', `<span class="rotulo">Jogos e laboratórios</span>
+    <p class="pequeno">Partidas rápidas valem moedas, até 3 por dia. E os laboratórios para mexer nos números.</p>
+    <a class="botao botao--secundario" href="#/jogos" data-cartao="jogos">Abrir os jogos</a>`);
+
 function cardTarefa(r) {
   const t = r.tarefaProfessor;
   if (!t) return '';
@@ -191,7 +196,7 @@ export async function render(container, params, { navegar }) {
   container.innerHTML = `
     <div class="pilha grade-home">
       <div class="pilha">${lousa(r)}</div>
-      <div class="pilha">${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardTarefa(r)}${cardDiagnostica(r)}${cardChefao(r)}${cardDesafio(r)}${cardSemana(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${curiosidade}</div>
+      <div class="pilha">${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardTarefa(r)}${cardDiagnostica(r)}${cardChefao(r)}${cardDesafio(r)}${cardSemana(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${cardJogos()}${curiosidade}</div>
     </div>`;
 
   ligarSimulados(container, navegar);

@@ -1,0 +1,72 @@
+/* Jogos rápidos (Etapa 8, F8.0): lista em "Jogos e laboratórios" e a moldura comum da partida. Só tokens. */
+
+a.lab-card { text-decoration: none; }
+
+.lab-card--breve {
+  cursor: default;
+  border-style: dashed;
+  box-shadow: none;
+}
+
+.selo-breve {
+  margin-top: var(--esp-1);
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1.5px solid var(--cor-borda);
+  color: var(--cor-texto);
+  font-weight: 700;
+}
+
+.jogo-topo {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-3);
+}
+
+.jogo-topo__meio {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.jogo-sair .icone { width: 18px; height: 18px; }
+
+.jogo-placar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--cor-sucesso-suave);
+  color: var(--cor-sucesso);
+  font-weight: 700;
+}
+
+.jogo-palco { min-height: 8rem; }
+
+.jogo-palco--respondido { pointer-events: none; }
+
+.jogo-fim__pontos { font-size: var(--texto-md); }
+
+.jogo-fim__pontos strong {
+  font-family: var(--fonte-titulo);
+  font-weight: var(--peso-titulo);
+  font-size: 2.4em;
+  line-height: 1;
+}
+
+.jogo-moedas {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+}
+
+.jogo-aviso {
+  display: flex;
+  gap: var(--esp-2);
+  align-items: flex-start;
+}
+
+.jogo-aviso .icone { flex: none; margin-top: 2px; }

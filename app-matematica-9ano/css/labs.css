@@ -13,14 +13,14 @@
   text-align: left;
   gap: 0.25rem;
   padding: 0.75rem;
-  border-radius: var(--raio-card, 16px);
-  border: 2px solid var(--borda);
-  background: var(--superficie);
-  color: var(--texto);
+  border-radius: var(--raio);
+  border: 2px solid var(--cor-borda);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
   cursor: pointer;
 }
 
 .lab-card--ativo {
-  border-color: var(--primaria);
-  box-shadow: 0 3px 0 color-mix(in srgb, var(--primaria) 25%, transparent);
+  border-color: var(--cor-primaria);
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--cor-primaria) 25%, transparent);
 }

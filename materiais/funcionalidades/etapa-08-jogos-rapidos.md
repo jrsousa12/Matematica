@@ -4,7 +4,8 @@ O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jo
 
 **Plano validado pelo professor (16/12/2026):** tela "Jogos e laboratórios" (`#/jogos`) por cartão na Início e no Perfil, barra com 4 botões; 5 moedas por partida terminada, até 3 pagas por dia, sem XP, recorde por jogo; jogos fora do domínio, da revisão e do caderno de erros; só habilidades liberadas. **F8.2 e F8.4 ❌** (já existem no app). Ordem: F8.0, F8.3, F8.1, F8.5, F8.7, F8.6, F8.8. Detalhes em `REFERENCIA.md` ("Etapa 8, jogos rápidos").
 
-### F8.0 Molde de jogo e lugar dos jogos no app
+### F8.0 Molde de jogo e lugar dos jogos no app — ✅ 16/12/2026 (app 1.30.0)
+- **Feito:** `js/motor/jogo-rodada.js` (regras puras), `js/db/jogos-repo.js` (grava moedas e recorde juntos), `js/ui/jogo-rodada.js` (moldura) e `js/ui/jogos.js` (tela `#/jogos`, com os 6 jogos "Em breve" e os 12 laboratórios). **Como ligar um jogo novo:** criar `js/ui/jogo-<id>.js` com `abrir(container, jogo)` que chama `jogarRodada(container, { jogo: id, titulo, sortear, desenharItem })`, e pôr `carregar: () => import('./jogo-<id>.js')` no item do `JOGOS` em `js/ui/jogos.js` (o cartão deixa de ser "Em breve"). Teste: `tests/e2e-jogos.mjs`.
 - **O que é:** molde comum (abrir rodada, acertou/errou, próximo, fim) e a tela que lista os jogos.
 - **Onde ver:** 5A `app-aluna/js/rodada-jogo.js`, `telas/jogos-geral.js`; LB `js/rodada.js` e `build/nova-brincadeira.js`.
 - **Decidir:** lugar na barra (hoje 4 botões) e se jogo dá moedas.
