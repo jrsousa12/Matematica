@@ -16,7 +16,7 @@ await page.click('[data-cartao=jogos]');
 await page.waitForSelector('#t-jogos');
 ok(await page.textContent('#titulo-pagina') === 'Jogos e laboratórios', 'título da tela');
 ok(await page.locator('[data-jogo]').count() === 6, 'os 6 jogos da fila aparecem');
-ok(await page.locator('.selo-breve').count() === 2, 'Decida rápido, Jogo da memória, Mito ou verdade e Classifique prontos; os outros 2 marcados "Em breve"');
+ok(await page.locator('.selo-breve').count() === 1, 'Decida rápido, Jogo da memória, Mito ou verdade, Classifique e Qual é? prontos; o outro 1 marcado "Em breve"');
 ok(await page.locator('a[data-jogo=decida]').count() === 1, 'Decida rápido abre pelo cartão');
 ok(/Hoje ainda valem 3 partidas/.test(await page.textContent('[data-aviso-moedas]')), 'aviso das 3 partidas pagas do dia');
 const labs = await page.locator('a[data-lab]').count();
@@ -244,6 +244,35 @@ for (let t = 0; t < 3; t++) {
 await page.waitForSelector('#jogo-de-novo');
 ok(/de 3/.test(await page.textContent('.jogo-fim')), 'partida do Classifique tem 3 tabuleiros');
 ok((await P.ler('config', 'jogos')).value.partidas.classifique === 1, 'partida do Classifique contada');
+
+// Qual é? (F8.6): pistas, opção errada revela a pista seguinte, certa acerta
+const pistas = await page.evaluate(async () => (await (await fetch('js/data/jogos-pistas.json')).json()).itens);
+await page.evaluate(() => { location.hash = '#/jogos'; });
+await page.waitForSelector('#t-jogos');
+await page.click('a[data-jogo=pistas]');
+for (let t = 0; t < 8; t++) {
+  await page.waitForSelector('[data-pista]');
+  ok(await page.locator('[data-pista]').count() === 1, `item ${t + 1}: começa com 1 pista`);
+  const rotulos = (await page.locator('[data-opcao]').allTextContents()).map((x) => x.trim()).sort().join('|');
+  const item = pistas.find((i) => [...i.opcoes].sort().join('|') === rotulos); // as opções identificam o item (pista 1 se repete)
+  const certa = item.opcoes[0];
+  if (t === 0) { // uma errada de propósito: aparece a 2ª pista e a opção é descartada
+    const errada = page.locator('[data-opcao]', { hasNotText: certa }).first();
+    await errada.click();
+    ok(await page.locator('[data-pista]').count() === 2, 'opção errada mostra a pista seguinte');
+    ok(await errada.isDisabled(), 'opção errada fica descartada');
+  } else if (t === 1) {
+    await page.click('[data-mais-pista]');
+    ok(await page.locator('[data-pista]').count() === 2, '"Mais uma pista" mostra a segunda');
+  }
+  await page.evaluate((c) => [...document.querySelectorAll('[data-opcao]')].find((b) => b.textContent === c).click(), certa);
+  await page.waitForSelector('#jogo-proximo');
+  ok(/Acertou/.test(await page.textContent('#jogo-correcao')) && /Achou com/.test(await page.textContent('#jogo-correcao')), `item ${t + 1}: acerto mostra quantas pistas usou`);
+  await page.click('#jogo-proximo');
+}
+await page.waitForSelector('#jogo-de-novo');
+ok(/de 8/.test(await page.textContent('.jogo-fim')), 'partida do Qual é? tem 8 itens');
+ok((await P.ler('config', 'jogos')).value.partidas.pistas === 1, 'partida do Qual é? contada');
 
 ok(P.erros.length === 0, `sem erros no console ${P.erros.join(' | ')}`);
 await browser.close();

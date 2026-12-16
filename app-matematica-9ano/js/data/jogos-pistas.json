@@ -1,0 +1,90 @@
+{
+ "versao": "2027.0.1",
+ "nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha).",
+ "itens": [
+  {
+   "id": "raiz2", "habilidade": "9N1.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um número real.", "Multiplicado por mim mesmo, dá 2.", "Minha forma decimal nunca termina e nunca se repete."],
+   "opcoes": ["√2", "1,4", "√4", "π"],
+   "porque": "√2 · √2 = 2 e suas casas decimais (1,41421…) não têm período: é irracional. Já 1,4 ao quadrado dá 1,96, e √4 vale 2."
+  },
+  {
+   "id": "pi", "habilidade": "9N1.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou irracional.", "Apareço quando divido o comprimento da circunferência pelo diâmetro.", "Valho cerca de 3,14159…"],
+   "opcoes": ["π", "22/7", "3,14", "√10"],
+   "porque": "π é irracional. 22/7 e 3,14 são só aproximações racionais, e √10 vale cerca de 3,16."
+  },
+  {
+   "id": "raiz49", "habilidade": "9N1.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um número inteiro.", "Sou a raiz quadrada exata de um quadrado perfeito.", "Multiplicado por mim mesmo, dá 49, e sou positivo."],
+   "opcoes": ["7", "−7", "24,5", "√7"],
+   "porque": "√49 = 7, pois 7 · 7 = 49. O símbolo da raiz quadrada indica o valor positivo, e √7 é irracional."
+  },
+  {
+   "id": "um-terco", "habilidade": "9N1.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um número racional.", "Minha forma decimal é infinita e periódica.", "Sou o resultado de 1 ÷ 3."],
+   "opcoes": ["1/3", "0,3", "1/4", "√3"],
+   "porque": "1 ÷ 3 = 0,333… (dízima periódica). 0,3 e 1/4 = 0,25 têm decimal finita, e √3 é irracional."
+  },
+  {
+   "id": "equilatero", "habilidade": "9G1.6", "pergunta": "Que triângulo sou eu?",
+   "pistas": ["Tenho três lados.", "Meus três lados têm a mesma medida.", "Cada um dos meus ângulos mede 60°."],
+   "opcoes": ["Equilátero", "Isósceles", "Escaleno", "Retângulo"],
+   "porque": "Três lados iguais formam o triângulo equilátero, e então os três ângulos medem 180° ÷ 3 = 60°."
+  },
+  {
+   "id": "retangulo", "habilidade": "9G1.6", "pergunta": "Que triângulo sou eu?",
+   "pistas": ["Tenho três lados.", "Um dos meus ângulos mede 90°.", "Comigo vale o teorema de Pitágoras: a² + b² = c²."],
+   "opcoes": ["Retângulo", "Acutângulo", "Obtusângulo", "Equilátero"],
+   "porque": "Um ângulo de 90° define o triângulo retângulo, e é só nele que o quadrado da hipotenusa é a soma dos quadrados dos catetos."
+  },
+  {
+   "id": "losango", "habilidade": "9G1.6", "pergunta": "Que quadrilátero sou eu?",
+   "pistas": ["Tenho quatro lados.", "Meus quatro lados têm a mesma medida.", "Meus ângulos não são todos retos."],
+   "opcoes": ["Losango", "Quadrado", "Retângulo", "Trapézio"],
+   "porque": "Quatro lados iguais dão um losango. Se os ângulos fossem todos retos, seria um quadrado."
+  },
+  {
+   "id": "hexagono", "habilidade": "9G1.4", "pergunta": "Que polígono sou eu?",
+   "pistas": ["Tenho menos de 8 lados.", "A soma dos meus ângulos internos é 720°.", "Tenho 9 diagonais."],
+   "opcoes": ["Hexágono", "Pentágono", "Heptágono", "Octógono"],
+   "porque": "Com n = 6 lados, as diagonais são n(n − 3)/2 = 9 e a soma dos ângulos internos é (n − 2) · 180° = 720°."
+  },
+  {
+   "id": "pentagono", "habilidade": "9G1.4", "pergunta": "Que polígono sou eu?",
+   "pistas": ["Tenho menos de 8 lados.", "Tenho 5 diagonais.", "A soma dos meus ângulos internos é 540°."],
+   "opcoes": ["Pentágono", "Quadrilátero", "Hexágono", "Heptágono"],
+   "porque": "Com n = 5 lados, as diagonais são 5 · 2/2 = 5 e a soma dos ângulos internos é 3 · 180° = 540°."
+  },
+  {
+   "id": "afim-2x1", "habilidade": "9A1.8", "pergunta": "Que função sou eu?",
+   "pistas": ["Sou uma função afim.", "Meu gráfico é uma reta que passa pelo ponto (0, 1).", "Quando x = 3, eu valho 7."],
+   "opcoes": ["f(x) = 2x + 1", "f(x) = x + 2", "f(x) = 3x + 1", "f(x) = 2x − 1"],
+   "porque": "O termo independente é 1 (a reta corta o eixo y em 1) e f(3) = 2 · 3 + 1 = 7. Com 3x + 1, f(3) daria 10."
+  },
+  {
+   "id": "constante", "habilidade": "9A1.8", "pergunta": "Que função sou eu?",
+   "pistas": ["Sou uma função afim.", "Meu gráfico é uma reta horizontal.", "Dou sempre o mesmo valor, qualquer que seja x."],
+   "opcoes": ["Função constante", "Função crescente", "Função decrescente", "Função quadrática"],
+   "porque": "Reta horizontal significa coeficiente angular zero: f(x) = b para todo x."
+  },
+  {
+   "id": "trinomio", "habilidade": "9A1.4", "pergunta": "Que expressão sou eu?",
+   "pistas": ["Sou um trinômio.", "Sou o quadrado de uma soma.", "Sou o desenvolvimento de (x + 3)²."],
+   "opcoes": ["x² + 6x + 9", "x² + 9", "x² + 3x + 9", "x² − 6x + 9"],
+   "porque": "(x + 3)² = x² + 2 · x · 3 + 3² = x² + 6x + 9. O erro comum é esquecer o termo do meio e escrever x² + 9."
+  },
+  {
+   "id": "diferenca", "habilidade": "9A1.4", "pergunta": "Que expressão sou eu?",
+   "pistas": ["Sou um binômio.", "Sou uma diferença de dois quadrados.", "Posso ser fatorada como (x + 3)(x − 3)."],
+   "opcoes": ["x² − 9", "x² + 9", "x² − 6x + 9", "x² + 6x + 9"],
+   "porque": "(x + 3)(x − 3) = x² − 3² = x² − 9: o termo do meio some, pois +3x e −3x se cancelam."
+  },
+  {
+   "id": "x-igual-4", "habilidade": "9A1.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a raiz de uma equação do 1º grau.", "Sou maior que 3 e menor que 5.", "Se me multiplicarem por 3 e somarem 2, o resultado é 14."],
+   "opcoes": ["4", "3", "5", "12"],
+   "porque": "3x + 2 = 14 dá 3x = 12 e x = 4. Conferindo: 3 · 4 + 2 = 14."
+  }
+ ]
+}

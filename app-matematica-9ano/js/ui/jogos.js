@@ -15,7 +15,7 @@ export const JOGOS = [
   { id: 'memoria', cod: 'F8.1', titulo: 'Jogo da memória', desc: 'Ache os pares: expressão e valor, equação e raiz.', carregar: () => import('./jogo-memoria.js') },
   { id: 'mitos', cod: 'F8.5', titulo: 'Mito ou verdade', desc: 'Erros comuns de álgebra: é verdade ou é mito?', arquivo: 'jogos-mitos.json', carregar: () => import('./jogo-decida.js') },
   { id: 'classifique', cod: 'F8.7', titulo: 'Classifique', desc: 'Ponha cada número ou figura na caixa certa.', carregar: () => import('./jogo-classifique.js') },
-  { id: 'pistas', cod: 'F8.6', titulo: 'Qual é?', desc: 'Até 3 pistas para adivinhar o número ou a figura.' },
+  { id: 'pistas', cod: 'F8.6', titulo: 'Qual é?', desc: 'Até 3 pistas para adivinhar o número ou a figura.', carregar: () => import('./jogo-pistas.js') },
   { id: 'reta', cod: 'F8.8', titulo: 'Ordenar na reta', desc: 'Frações, raízes e decimais na ordem certa.' }
 ];
 

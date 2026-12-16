@@ -136,3 +136,9 @@ html[data-visual] .decida-opcoes .botao.decida-opcao--errada { background: var(-
 .classif-ficha--certa { background: var(--cor-sucesso-suave); border-color: var(--cor-sucesso); color: var(--cor-sucesso); opacity: 1; min-height: 36px; padding: var(--esp-1) var(--esp-2); }
 .classif-ficha--errada { background: var(--cor-erro-suave); border-color: var(--cor-erro); color: var(--cor-erro); }
 @media (max-width: 420px) { .classif-caixas { grid-template-columns: 1fr; } }
+
+/* Qual é? (F8.6) */
+.pistas-lista { display: flex; flex-direction: column; gap: var(--esp-2); margin: var(--esp-3) 0; padding: 0; list-style: none; }
+.pistas-pista { padding: var(--esp-2) var(--esp-3); background: var(--cor-superficie); border: 2px solid var(--cor-borda); border-radius: var(--raio-sm); overflow-wrap: anywhere; }
+.pistas-num { display: block; font-size: var(--texto-pequeno, 0.85rem); font-weight: 700; color: var(--cor-texto-suave, var(--cor-texto)); }
+.pistas-opcoes { margin-bottom: var(--esp-3); }

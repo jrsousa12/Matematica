@@ -34,7 +34,8 @@ O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jo
 - **No 9º ano:** erros comuns de álgebra ("(a+b)² = a²+b²?"), com explicação; usa os motivos dos distratores.
 - **Onde ver:** BIO (Mitos ou Verdades); 5A `#jogo/mitos-<matéria>` em `motor/jogos.js`.
 
-### F8.6 Qual é? (pistas)
+### F8.6 Qual é? (pistas) — ✅ 16/12/2026 (app 1.36.0, conteúdo aguardando revisão do professor)
+- **Feito:** `js/motor/jogo-pistas.js`, `js/ui/jogo-pistas.js`, `js/data/jogos-pistas.json` (14 itens em 6 habilidades: números 9N1.3, triângulos e quadriláteros 9G1.6, polígonos 9G1.4, funções 9A1.8, produtos notáveis 9A1.4, equação 9A1.1). Partida de 8 itens; começa com 1 pista, "Mais uma pista" ou opção errada mostram a seguinte (opção errada fica descartada); acerta quem achar antes de acabarem as 3 pistas. Ficha: `materiais/lotes/jogo-pistas.md`.
 - **No 9º ano:** até 3 pistas para adivinhar a figura, o número ou a função.
 - **Onde ver:** 5A `telas/pistas.js`, `motor/pistas.js`; BIO `js/qual-bioma.js`.
 
