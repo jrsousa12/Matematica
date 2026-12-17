@@ -110,6 +110,8 @@ try {
   const exportaram = turma.filter((s) => s.export_log.ultima_exportacao.slice(0, 10) >= '2026-03-15').length;
   const taxa = `${Math.round((exportaram / turma.length) * 100)}%`;
   confere('card Exportação da semana bate', cards[4] === taxa, `${cards[4]} esperado ${taxa}`);
+  confere('card Visual da turma: arquivos antigos ficam como não informado', cards[5] === '-' && /não informado \d+/.test(await page.textContent('#cards')), cards[5]);
+  confere('card Pista de chute aparece com número e explicação', /Pista de chute\s*\d+/.test(await page.textContent('#cards')));
   confere('tabela tem 1 linha por aluno', (await page.$$('#tabela tbody tr')).length === turma.length);
   const faixas = await page.$$eval('#tabela tbody tr td:nth-child(4)', (tds) => tds.map((t) => t.textContent.trim()));
   confere('coluna Uso mostra a faixa de adesão de cada aluno', faixas.length === turma.length && faixas.every((f) => /^(Alta|Média|Baixa) adesão$/.test(f)));
@@ -136,6 +138,8 @@ try {
   confere('modal abre com nome e RA do aluno', /Código 9000/.test(await page.textContent('#modal-aluno')));
   confere('modal mostra domínio por habilidade e 12 badges', (await page.$$('#modal-aluno .lista-blocos li')).length >= 1 && (await page.$$('#modal-aluno .badges .pilula')).length === 12);
   confere('modal avisa que o arquivo veio do app antigo', /convertido/.test(await page.textContent('#modal-aluno')));
+  confere('modal mostra o visual do app (não informado no arquivo antigo)', /Visual do app\s*Não informado/.test(await page.textContent('#modal-aluno')));
+  confere('modal mostra as respostas muito rápidas', /Respostas muito rápidas \(até 4 s\)\s*\d+, das quais \d+ erradas/.test(await page.textContent('#modal-aluno')));
   await page.keyboard.press('Escape');
   confere('Esc fecha o modal', (await page.$('#modal-aluno[open]')) === null);
   await page.click('#tabela tbody tr:first-child .link-aluno');

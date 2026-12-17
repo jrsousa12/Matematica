@@ -2,6 +2,8 @@
 import test, { mock } from 'node:test';
 import assert from 'node:assert/strict';
 import { instalarBancoFalso, carregarConteudo2027 } from './auxiliar-banco-falso.mjs';
+import { respostaDeTeste } from './auxiliar-respostas.mjs';
+import { avaliarResposta } from '../js/motor/avaliar.js';
 
 process.env.TZ = 'America/Sao_Paulo';
 instalarBancoFalso();
@@ -21,12 +23,8 @@ async function novoAluno() {
   await repo.salvarProgresso(await repo.obterProgresso());
 }
 
-// Resposta certa (ou errada de propósito) no formato da questão.
-function resposta(q, certa) {
-  if (q.tipo === 'verdadeiro_falso') return (q.correta === certa) ? 'V' : 'F';
-  if (q.tipo === 'numerica') return certa ? q.resposta : '99999';
-  return certa ? q.correta : 'ABCD'.replace(q.correta, '')[0];
-}
+// Resposta certa (ou errada de propósito) no formato da questão, em todos os tipos.
+const resposta = respostaDeTeste;
 async function responderTudo(s, acertar = () => true) {
   for (let i = 0; i < 12 && s.corrente; i++) {
     const q = await sessao.questaoCorrente(s);
@@ -63,7 +61,7 @@ test('respostas gravam habilidade, tipo, origem e a resposta dada', async () => 
   const errada = resposta(q, false);
   s = (await sessao.responder(s, errada)).sessao;
   const [r] = await repo.listarRespostas();
-  assert.equal(r.resposta, errada);
+  assert.equal(r.resposta, avaliarResposta(q, errada).resposta); // listas e linha viram texto curto
   assert.equal(r.correta, false);
   assert.equal(r.habilidade, q.habilidade);
   assert.equal(r.tipo, q.tipo);

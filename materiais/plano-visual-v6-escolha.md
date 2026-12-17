@@ -103,7 +103,7 @@ de cada visual**, como já aparece nas pranchas: Céu Aurora (Constelação), Fo
 
 **Regras da divisão:**
 - B e C só "vestem" telas que já estão prontas na A. Se a Etapa 1 não terminar até quarta, termina-se a A primeiro.
-- Quem já usa o app fica na Constelação; quando B e C chegarem, aparece uma vez o aviso "Novos visuais: quer conhecer?".
+- Quem já usa o app fica na Constelação; quando B e C chegarem, aparece uma vez o aviso "Novos visuais: quer conhecer?". (✅ 17/12/2026, app 1.42.0)
 - Respostas provisórias às decisões da seção 7 (o professor pode mudar): engrenagem no Perfil; prévia com Início,
-  Questão, Acertou e Mapa; painel mostra o visual de cada aluno (fica para a Etapa 2, junto da exportação);
+  Questão, Acertou e Mapa; painel mostra o visual de cada aluno (✅ 17/12/2026, app 1.43.0, painel 1.10.0);
   temas da Loja como variações dentro de cada visual; essencial nos três visuais.

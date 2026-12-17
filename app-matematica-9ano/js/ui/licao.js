@@ -12,6 +12,8 @@ import { ligarQuestao, marcarCorrecao } from './questao-ui.js';
 import { htmlPista, travarSemRevelar, ligarPista } from './nova-tentativa.js';
 import { htmlTela, htmlCorrecaoGuiada } from './licao-telas.js';
 import { esc } from './comum.js';
+import { visualAtual } from './visual.js';
+import { marcaDoPonto } from './questao-visuais.js';
 import { sublinharTermos } from './termo.js';
 import { ligarLeiaMais } from './leia-mais.js';
 
@@ -70,10 +72,11 @@ export async function render(container, params) {
   const mostrar = () => {
     const t = telas[n];
     const ultima = n === telas.length - 1;
+    const visual = visualAtual();
     container.innerHTML = `
       <article class="pilha licao" style="--licao-bim: var(--bim-${bim}); --licao-bim-texto: var(--bim-${bim}-texto)">
         <div class="questao-topo">
-          <div class="pontos" aria-hidden="true">${telas.map((_, i) => `<span class="${i < n ? 'feito' : i === n ? 'atual' : ''}"></span>`).join('')}</div>
+          <div class="pontos" aria-hidden="true">${telas.map((_, i) => `<span class="${i < n ? 'feito' : i === n ? 'atual' : ''}">${marcaDoPonto(visual, i < n ? 'feito' : i === n ? 'atual' : '')}</span>`).join('')}</div>
           <a class="questao-topo__sair" href="${voltarA}" aria-label="Sair da lição" title="Sair da lição">${X}</a>
         </div>
         <div class="pilha-sm">

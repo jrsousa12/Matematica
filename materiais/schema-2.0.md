@@ -32,6 +32,9 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
   O painel usa isso para avisar quem está com a liberação atrasada.
 - `preferencias`: `letra_grande`, `alto_contraste`, `leitura_voz` e `trilha_adaptada` (verdadeiro ou falso).
   A trilha adaptada é marcada pelo professor; o app só guarda.
+  Desde o app 1.43.0 (17/12/2026, parte D do visual V6) também `visual`: `ceu`, `caderno` ou `arquipelago`, o visual em
+  uso ao exportar. Campo opcional, sem mudar o `schema_version` (2.1): arquivo sem ele é "não informado" no painel.
+  A troca de celular devolve o visual.
 - `loja` (opcional, desde a versão 1.6.8 do app): `dicas`, `protecoes`, `temas` (comprados), `tema` (o do céu) e
   `compras` (`item`, `preco`, `em`). Serve só para a troca de celular; o painel ignora.
 

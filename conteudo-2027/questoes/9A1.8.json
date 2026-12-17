@@ -22,7 +22,7 @@
     "explicacao_erro": "A resposta certa é: uma linha reta não paralela aos eixos.",
     "explicacao_alternativas": {
       "A": "A parábola é o gráfico da função quadrática (2º grau).",
-      "B": "Se a função está definida nos reais, todos os pontos formam uma reta contínua.",
+      "B": "Se a função está definida no conjunto dos números reais, todos os pontos formam uma reta contínua.",
       "C": "A circunferência envolve x² + y²."
     }
   },

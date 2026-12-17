@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.39.1';
+const VERSAO = 'mat9-v1.44.1';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -32,7 +32,7 @@ const ARQUIVOS = [
   'css/inicio.css',
   'css/questao.css',
   'css/licao.css',
-  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css',
+  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css',
   'css/loja.css',
   'css/estados.css',
   'css/questao-ceu.css',
@@ -92,7 +92,7 @@ const ARQUIVOS = [
   'js/ui/resultado-simulado.js',
   'js/ui/icones.js',
   'js/ui/icones-ceu.js',
-  'js/ui/visual.js', 'js/ui/icones-visuais.js', 'js/ui/visuais-ilustra.js', 'js/ui/escolher-visual.js',
+  'js/ui/visual.js', 'js/ui/icones-visuais.js', 'js/ui/visuais-ilustra.js', 'js/ui/escolher-visual.js', 'js/ui/aviso-visuais.js',
   'js/ui/mapa.js',
   'js/ui/habilidade.js',
   'js/ui/caderno.js',
@@ -103,7 +103,7 @@ const ARQUIVOS = [
   'js/ui/licao.js',
   'js/ui/licao-telas.js',
   'js/ui/ficha-imagem.js',
-  'js/ui/ceu-mapa.js', 'js/ui/mapa-visuais.js', 'js/ui/questao-visuais.js',
+  'js/ui/ceu-mapa.js', 'js/ui/mapa-visuais.js', 'js/ui/questao-visuais.js', 'js/ui/resultado-visuais.js',
   'js/ui/avatares.js',
   'js/ui/loja.js',
   'js/ui/brasoes.js',

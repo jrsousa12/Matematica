@@ -19,6 +19,19 @@ for (const esquema of ['light', 'dark']) {
   const { page } = P;
   await P.abrir(); await P.cadastrar('Aluno Visual');
   ok(await page.evaluate(() => document.documentElement.dataset.visual) === 'ceu', `${esquema}: começa na Constelação`);
+  await P.abrir('#/home'); await page.waitForTimeout(250);
+  ok(await page.locator('[data-aviso-visuais] figure').count() === 3, `${esquema}: aviso "Novos visuais" na Início com as 3 prévias`);
+  ok(await semRolagem(page), `${esquema}: aviso sem rolagem para o lado`);
+  if (FOTOS) await page.screenshot({ path: `${PASTA}aviso-novos-visuais-${esquema}.png` });
+  if (esquema === 'light') {
+    await page.click('[data-aviso-visuais-dispensa]');
+    ok(await page.locator('[data-aviso-visuais]').count() === 0, 'light: "Agora não" tira o aviso');
+  } else {
+    await page.click('[data-aviso-visuais-conhecer]'); await page.waitForTimeout(250);
+    ok(page.url().endsWith('#/visual'), 'dark: "Conhecer" abre a escolha do visual');
+  }
+  await page.reload(); await P.abrir('#/home'); await page.waitForTimeout(250);
+  ok(await page.locator('[data-aviso-visuais]').count() === 0, `${esquema}: o aviso aparece uma vez só`);
   for (const v of ['caderno', 'arquipelago', 'ceu']) {
     await P.abrir('#/visual');
     await page.click(`[data-vis="${v}"]`);
@@ -38,6 +51,19 @@ for (const esquema of ['light', 'dark']) {
   await P.abrir('#/visual'); await page.click('[data-vis="arquipelago"]');
   await page.reload(); await page.waitForTimeout(600);
   ok(await page.evaluate(() => document.documentElement.dataset.visual) === 'arquipelago', `${esquema}: a escolha continua ao reabrir o app`);
+  if (esquema === 'light') { // parte D: a exportação leva o visual e a troca de celular o devolve
+    await P.abrir('#/perfil'); await page.click('#exportar'); await page.waitForTimeout(300);
+    await page.click('[data-acao=mostrar]');
+    const json = await page.inputValue('#json-exportado');
+    ok(JSON.parse(json).preferencias?.visual === 'arquipelago', 'a exportação leva o visual escolhido');
+    const N = await novaPessoa(browser, '2027-02-16', { viewport: { width: 360, height: 740 } });
+    await N.abrir(); await N.page.click('#restaurar');
+    await N.page.fill('#texto-progresso', json); await N.page.click('[data-acao=restaurar]'); await N.page.waitForTimeout(800);
+    ok(await N.page.evaluate(() => document.documentElement.dataset.visual) === 'arquipelago', 'troca de celular: o celular novo abre com o mesmo visual');
+    await N.page.reload(); await N.page.waitForTimeout(600);
+    ok(await N.page.evaluate(() => document.documentElement.dataset.visual) === 'arquipelago', 'troca de celular: o visual continua ao reabrir');
+    await N.ctx.close();
+  }
   ok(P.erros.length === 0, `${esquema}: sem erros no console${P.erros.length ? ': ' + P.erros[0] : ''}`);
   await P.ctx.close();
 }

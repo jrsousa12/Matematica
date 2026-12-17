@@ -3,6 +3,7 @@
 import test, { mock } from 'node:test';
 import assert from 'node:assert/strict';
 import { instalarBancoFalso, carregarConteudo2027 } from './auxiliar-banco-falso.mjs';
+import { respostaDeTeste } from './auxiliar-respostas.mjs';
 import { validarSnapshot } from '../../painel-professor-9ano/js/import/validator.js';
 
 process.env.TZ = 'America/Sao_Paulo';
@@ -19,8 +20,7 @@ const em = (iso) => new Date(`${iso}T10:00:00-03:00`).getTime();
 test.beforeEach(() => mock.timers.enable({ apis: ['Date'], now: em('2027-02-15') }));
 test.afterEach(() => mock.timers.reset());
 
-const resposta = (q, certa) => (q.tipo === 'verdadeiro_falso' ? (q.correta === certa ? 'V' : 'F')
-  : q.tipo === 'numerica' ? (certa ? q.resposta : '99999') : (certa ? q.correta : 'ABCD'.replace(q.correta, '')[0]));
+const resposta = respostaDeTeste; // responde todos os tipos, inclusive os da Etapa 6
 
 async function alunoComHistorico() {
   for (const t of Object.values(db.tabelas)) await t.clear();

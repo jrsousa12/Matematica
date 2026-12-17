@@ -12,7 +12,9 @@ import { blocoRelampago } from './resultado-relampago.js';
 import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
 import { svgTrofeu } from './chefao-svg.js';
 import { blocoCartaNova, ligarCartaNova } from './cartas.js';
-import { palavra } from './visual.js';
+import { palavra, visualAtual } from './visual.js';
+import { marcaDoPonto } from './questao-visuais.js';
+import { cabecalhoResultado } from './resultado-visuais.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
   mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre' };
@@ -57,10 +59,12 @@ export async function render(container, params, { navegar } = {}) {
   const simulado = r.simulado ? await blocoSimulado(r, titulos, new Map(habs.map((h) => [h.codigo, h.bimestre]))) : '';
   const sub = r.jaFeito ? `Você fez este simulado em ${r.jaFeito.split('-').reverse().join('/')}.` : diag ? 'Obrigado por responder com calma.' : mensagem(r);
   const carta = r.jaFeito ? { html: '', cartas: [] } : await blocoCartaNova(r);
-  const pontos = r.itens.map((i) => `<span class="${diag ? 'feito' : i.correta ? 'certo' : 'errado'}"></span>`).join('');
+  const visual = visualAtual();
+  const pontos = r.itens.map((i) => diag ? 'feito' : i.correta ? 'certo' : 'errado').map((c) => `<span class="${c}">${marcaDoPonto(visual, c)}</span>`).join('');
   container.innerHTML = `
     <div class="pilha tela-ceu">
       <div class="pilha-sm centro">
+        ${diag || r.jaFeito ? '' : cabecalhoResultado(visual, r)}
         <span class="rotulo">${r.refazer ? 'Erros refeitos' : r.relampago ? 'Treino relâmpago' : ROTULO[r.tipo] || 'Sessão concluída'}</span>
         <h1>${diag ? `${r.total} questões respondidas` : `${r.acertos} de ${r.total} acertos`}</h1>
         <p class="suave">${sub}</p>${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}

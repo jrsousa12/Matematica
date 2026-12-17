@@ -24,6 +24,11 @@ Nada do que o Gemini entregar vai direto ao app: o professor revisa, e o Claude 
 - Ler antes: `etapa-08-jogos-rapidos.md` (ou a 09), o item do jogo e `js/motor/avaliar.js` como exemplo de função pura.
 - O Claude Code liga ao banco de questões, ao visual e ao salvamento.
 
+## 3b. Revisão dos textos dos jogos rápidos (pedido do professor, 17/12/2026)
+- O professor vai passar pelo Gemini a revisão dos textos propostos pelo Claude nos 6 jogos da Etapa 8. Fichas para ler: `materiais/lotes/jogo-decida.md`, `jogo-memoria.md`, `jogo-mitos.md`, `jogo-classifique.md`, `jogo-pistas.md` e `jogo-reta.md`.
+- O que o Gemini confere: se cada afirmação, par, pista e resposta está **matematicamente correta**, se a linguagem serve a alunos do 9º ano, se há pista que entrega a resposta cedo demais e se os nomes dos conjuntos numéricos estão por extenso ("números reais", "conjunto dos naturais"; nunca só "reais").
+- **Devolução:** lista por jogo com "item, problema, sugestão". O Claude Code aplica em `js/data/jogos-*.json`, sobe a versão e o professor dá o aprovado final. Nada muda no app sem ele.
+
 ## 4. O que NÃO vale a pena trazer
 - Telas, CSS e tudo que toca Dexie, `sw.js`, rotas ou o visual: dependem do código atual e custam mais para adaptar do que para escrever aqui.
 - Mudança no formato da exportação, painel e liberação por data.

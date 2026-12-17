@@ -23,6 +23,7 @@ export function gravarLetra(valor) {
 // Visual do app (V6): 'ceu' (Constelação). 'caderno' e 'ilhas' entram na Etapa 2 (materiais/plano-visual-v6-escolha.md).
 const CHAVE_VISUAL = chave('mat9_visual');
 export const VISUAL_PADRAO = 'ceu';
+export const IDS_VISUAIS = ['ceu', 'caderno', 'arquipelago']; // os mesmos de VISUAIS em js/ui/visual.js
 
 export function lerVisual(disponiveis = [VISUAL_PADRAO]) {
   try {
@@ -37,6 +38,22 @@ export function gravarVisual(valor, disponiveis = [VISUAL_PADRAO]) {
   const v = disponiveis.includes(valor) ? valor : VISUAL_PADRAO;
   try { localStorage.setItem(CHAVE_VISUAL, v); } catch (e) { /* vale só nesta visita */ }
   return v;
+}
+
+// Aviso único "Novos visuais: quer conhecer?" (Etapa 2 do V6, parte C): aparece na Início até o aluno
+// tocar em "Conhecer" ou "Agora não". Não aparece para quem já escolheu um visual em Configurações.
+const CHAVE_AVISO_VISUAIS = chave('mat9_aviso_visuais');
+
+export function mostrarAvisoVisuais() {
+  try {
+    return localStorage.getItem(CHAVE_AVISO_VISUAIS) !== 'visto' && localStorage.getItem(CHAVE_VISUAL) === null;
+  } catch (e) {
+    return false;
+  }
+}
+
+export function marcarAvisoVisuais() {
+  try { localStorage.setItem(CHAVE_AVISO_VISUAIS, 'visto'); } catch (e) { /* vale só nesta visita */ }
 }
 
 // Ajustes de Configurações (V6.2b e V6.8): som, vibração, animações (ligados por padrão), alto contraste e

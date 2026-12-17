@@ -1,0 +1,43 @@
+/* Resultado e Lição nos visuais Caderno e Arquipélago (Etapa 2 do V6, parte B2). Desenho do topo do Resultado em
+   js/ui/resultado-visuais.js; marcas do progresso em js/ui/questao-visuais.js. Só var(). */
+
+.rv { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+
+/* ---------- Caderno: nota a caneta vermelha ---------- */
+.rv-circulo { fill: none; stroke: var(--cor-errado-vivo); stroke-width: 3; stroke-dasharray: 260 30; stroke-linecap: round; }
+.rv-nota { font-family: var(--fonte-mao); font-size: 40px; font-weight: 700; fill: var(--cor-errado-vivo); }
+.rv-rabisco { fill: none; stroke: var(--cor-errado-vivo); stroke-width: 2; stroke-linecap: round; }
+.rv-estrela { fill: var(--cad-marca); stroke: var(--cor-borda); stroke-width: 1.4; stroke-linejoin: round; }
+
+/* ---------- Arquipélago: ilha com uma bandeirinha por acerto ---------- */
+.rv-mar { fill: var(--arq-mar-2); }
+.rv-onda { fill: none; stroke: var(--ic-branco); stroke-width: 1.6; opacity: 0.6; }
+.rv-areia { fill: var(--arq-areia); stroke: var(--arq-contorno); stroke-width: 2; }
+.rv-grama { fill: var(--arq-grama); stroke: var(--arq-contorno); stroke-width: 2; stroke-linejoin: round; }
+.rv-mastro { stroke: var(--arq-contorno); stroke-width: 1.6; stroke-linecap: round; }
+.rv-bandeira { fill: var(--arq-bandeira); stroke: var(--arq-contorno); stroke-width: 1; stroke-linejoin: round; }
+.rv-bau { fill: var(--ic-moeda); stroke: var(--arq-contorno); stroke-width: 1.6; }
+.rv-bau-tampa { fill: var(--ic-moeda-2); stroke: var(--arq-contorno); stroke-width: 1.6; }
+.rv-casco { fill: var(--ic-laranja); stroke: var(--arq-contorno); stroke-width: 1.6; stroke-linejoin: round; }
+.rv-vela { fill: var(--ic-branco); stroke: var(--arq-contorno); stroke-width: 1.6; stroke-linejoin: round; }
+:root:not([data-animacoes="off"]) .rv-barco { animation: rv-chega 1.2s ease-out both; }
+@keyframes rv-chega { from { transform: translateX(-30px); opacity: 0; } }
+
+/* ---------- Lição no Caderno: folha pautada com margem vermelha ---------- */
+:root[data-visual="caderno"] .card.folha-licao {
+  background-image: linear-gradient(90deg, transparent 22px, var(--cad-margem) 22px, var(--cad-margem) 24px, transparent 24px),
+    repeating-linear-gradient(transparent 0 31px, var(--cad-grade) 31px 33px);
+  padding-left: calc(var(--esp-4) + 18px);
+}
+/* Resumo da lição como post-it colado */
+:root[data-visual="caderno"] .card.tela-licao--fim { background: var(--cad-postit); background-image: none; transform: rotate(-0.6deg); }
+
+/* ---------- Lição no Arquipélago: pergaminho com as pontas enroladas ---------- */
+:root[data-visual="arquipelago"] .card.folha-licao { position: relative; overflow: visible; }
+:root[data-visual="arquipelago"] .card.folha-licao::after {
+  content: ""; position: absolute; left: -6px; right: -6px; bottom: -9px; height: 14px;
+  background: var(--arq-areia); border: 3px solid var(--arq-contorno); border-radius: 999px;
+}
+:root[data-visual="arquipelago"] .card.folha-licao { margin-bottom: 10px; }
+/* Rótulos fora de cartão (Resultado e Lição) ficam sobre o mar: brancos, como os títulos */
+:root[data-visual="arquipelago"] #conteudo .pilha-sm:not(.card) > .rotulo { color: var(--ic-branco); }

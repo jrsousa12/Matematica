@@ -2,6 +2,8 @@
 // e as habilidades do conteúdo 2027 (para os títulos e a ordem do ano).
 
 import { listaDoAluno } from './habilidades.js';
+import { visualDoAluno, nomeDoVisual } from './visuais.js';
+import { pistaRapidas } from './pistas.js';
 
 // Badges do app 2027 (app-matematica-9ano/js/motor/gamification.js).
 export const NOMES_BADGES = {
@@ -30,9 +32,10 @@ export function montarDetalhe(item, calc, habilidades = []) {
     nome: item.aluno.nome, ra: item.aluno.ra, turma: item.aluno.turma_codigo,
     convertido: item.aluno.convertido_de === '1.0',
     progresso: item.progresso ?? {}, habilidades: listaDoAluno(item, habilidades), recentes, badges,
-    liberadas: item.liberacao?.habilidades?.length ?? 0,
+    liberadas: item.liberacao?.habilidades?.length ?? 0, visual: nomeDoVisual(visualDoAluno(item)),
     totalSessoes: item.sessoes.length, totalRespostas: item.respostas.length,
     tempoMedio: tempos.length ? Math.round(tempos.reduce((a, b) => a + b, 0) / tempos.length) : null,
+    pistaRapidas: pistaRapidas(item.respostas),
     exportacoes: item.export_log?.total_exportacoes ?? null,
     risco: calc.risco, faixa: calc.faixa, sessoesPorSemana: calc.sessoesPorSemana, acerto: calc.acerto,
     ultimaExportacao: calc.ultimaExportacao, diasSemExportar: calc.diasSemExportar

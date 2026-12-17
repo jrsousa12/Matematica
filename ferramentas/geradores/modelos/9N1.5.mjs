@@ -1,4 +1,4 @@
-// Modelos da habilidade 9N1.5 (calcular as quatro operações com reais). Erros típicos de cada modelo ficam junto da regra.
+// Modelos da habilidade 9N1.5 (calcular as quatro operações com números reais). Erros típicos de cada modelo ficam junto da regra.
 import { frac, fracao, mmc, dec, MENOS } from '../util.mjs';
 
 const n = (v) => (v < 0 ? `${MENOS}${-v}` : String(v));
