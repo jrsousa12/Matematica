@@ -1,4 +1,4 @@
-# Guia visual da Constelação (V6.1, 11/12/2026, aguardando aprovação do professor)
+# Guia visual da Constelação (V6.1, 11/12/2026, aprovado pelo professor)
 
 Pranchas "Guia A" 1 a 3 em https://claude.ai/artifact/Et4JzcjCzr2EVAAEMYu6xp (coluna da direita).
 Este arquivo guarda os valores para a V6.2 (fundação). Ideia: "o céu é a jornada, a folha é o estudo".
