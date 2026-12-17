@@ -43,7 +43,7 @@ async function coletar(page) {
       .map(({ url, functions }) => ({ url, functions }));
     if (!nossas.length) return;
     mkdirSync(PASTA, { recursive: true });
-    writeFileSync(join(PASTA, `e2e-${process.pid}-${++contador}.json`), JSON.stringify(nossas));
+    writeFileSync(join(PASTA, `${process.env.COBERTURA_NOME || 'e2e'}--${process.pid}-${++contador}.json`), JSON.stringify(nossas));
   } catch { /* página já fechada pelo próprio app: segue sem esse trecho */ }
 }
 

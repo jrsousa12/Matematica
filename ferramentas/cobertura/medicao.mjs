@@ -1,0 +1,105 @@
+// Núcleo da medição de cobertura: quais arquivos contam, rodar os testes medindo e ler as medições.
+// Usado por medir.mjs (linha de comando) e pelo verificar.mjs (portão).
+import { spawn, spawnSync } from 'node:child_process';
+import { readdirSync, readFileSync, writeFileSync, rmSync, existsSync, mkdirSync, statSync } from 'node:fs';
+import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { linhasDeCodigo, linhasExecutadas, resumo } from './linhas.mjs';
+
+export const RAIZ = join(fileURLToPath(import.meta.url), '..', '..', '..');
+export const SAIDA = join(RAIZ, 'ferramentas', 'saida', 'cobertura');
+const APP = 'app-matematica-9ano';
+const PAINEL = 'painel-professor-9ano';
+
+export function listar(pasta, filtro, fora = []) {
+  if (!existsSync(pasta)) return [];
+  return readdirSync(pasta).flatMap((nome) => {
+    const caminho = join(pasta, nome);
+    if (fora.some((f) => caminho.includes(f))) return [];
+    return statSync(caminho).isDirectory() ? listar(caminho, filtro, fora) : (filtro(nome) ? [caminho] : []);
+  });
+}
+
+// Código que conta: o do app, o do painel (menos as cópias do app) e as ferramentas (menos os testes).
+export const fontes = () => [
+  ...listar(join(RAIZ, APP, 'js'), (n) => n.endsWith('.js')),
+  ...listar(join(RAIZ, PAINEL, 'js'), (n) => n.endsWith('.js'), ['/js/compartilhado', '/js/data']),
+  ...listar(join(RAIZ, 'ferramentas'), (n) => n.endsWith('.mjs') && !n.endsWith('.test.mjs'), ['/saida']),
+];
+
+export const AREAS = [['app', APP], ['painel', PAINEL], ['ferramentas', 'ferramentas']];
+export const destinoUnit = (area) => join(SAIDA, 'unit', area);
+
+export function rodarUnitarios() {
+  for (const [area, pasta] of AREAS) {
+    const destino = destinoUnit(area);
+    rmSync(destino, { recursive: true, force: true });
+    const r = spawnSync('node', ['--test'], { cwd: join(RAIZ, pasta), env: { ...process.env, NODE_V8_COVERAGE: destino }, encoding: 'utf8' });
+    const conta = (rot) => (r.stdout.match(new RegExp(`^# ${rot} (\\d+)`, 'm')) || [])[1] ?? '?';
+    console.log(`unitários ${area}: ${conta('pass')} passaram, ${conta('fail')} falharam`);
+  }
+}
+
+export async function rodarPontaAPonta(escolhidos = []) {
+  const destino = join(SAIDA, 'e2e');
+  if (!escolhidos.length) rmSync(destino, { recursive: true, force: true });
+  mkdirSync(destino, { recursive: true });
+  const servidor = spawn('python3', ['-m', 'http.server', '8080'], { cwd: join(RAIZ, APP), stdio: 'ignore' });
+  await new Promise((r) => setTimeout(r, 1500));
+  const todos = [APP, PAINEL].flatMap((p) => listar(join(RAIZ, p, 'tests'), (n) => /^e2e-.*\.mjs$/.test(n)));
+  const lista = escolhidos.length ? todos.filter((a) => escolhidos.some((e) => a.endsWith(e))) : todos;
+  const falhas = [];
+  for (const arquivo of lista) {
+    const pasta = join(arquivo, '..', '..');
+    const nome = arquivo.split('/').pop().replace('.mjs', '');
+    for (const velho of listar(destino, (n) => n.startsWith(`${nome}--`))) rmSync(velho);
+    const r = spawnSync('node', [arquivo], { cwd: pasta, env: { ...process.env, COBERTURA_E2E: destino, COBERTURA_NOME: nome }, encoding: 'utf8', timeout: 400000 });
+    const ok = r.status === 0;
+    if (!ok) falhas.push(relative(RAIZ, arquivo));
+    console.log(`${ok ? 'passou' : 'FALHOU'}  ${relative(RAIZ, arquivo)}`);
+  }
+  servidor.kill();
+  writeFileSync(join(destino, 'falhas.txt'), falhas.join('\n'));
+  return falhas;
+}
+
+function arquivoDaUrl(url) {
+  const u = new URL(url);
+  const caminho = decodeURIComponent(u.pathname);
+  for (const pasta of [APP, PAINEL]) {
+    const i = caminho.indexOf(`/${pasta}/`);
+    if (i >= 0) return join(RAIZ, pasta, caminho.slice(i + pasta.length + 2));
+  }
+  const rel = caminho.replace(/^\/+/, '');
+  const primeiro = u.port === '8081' ? PAINEL : APP;
+  const outro = primeiro === APP ? PAINEL : APP;
+  return existsSync(join(RAIZ, primeiro, rel)) ? join(RAIZ, primeiro, rel) : join(RAIZ, outro, rel);
+}
+
+// Lê as medições guardadas: { caminho -> [lista de funções do V8] } para unitários e ponta a ponta.
+export function lerMedicoes() {
+  const unit = new Map();
+  const e2e = new Map();
+  const juntar = (mapa, caminho, funcoes) => { if (!mapa.has(caminho)) mapa.set(caminho, []); mapa.get(caminho).push(funcoes); };
+  for (const arq of listar(join(SAIDA, 'unit'), (n) => n.endsWith('.json'))) {
+    for (const s of JSON.parse(readFileSync(arq, 'utf8')).result || []) {
+      if (s.url.startsWith('file:')) juntar(unit, fileURLToPath(s.url), s.functions);
+    }
+  }
+  for (const arq of listar(join(SAIDA, 'e2e'), (n) => n.endsWith('.json'))) {
+    for (const s of JSON.parse(readFileSync(arq, 'utf8'))) juntar(e2e, arquivoDaUrl(s.url.split('?')[0]), s.functions);
+  }
+  return { unit, e2e };
+}
+
+export function medirArquivos({ unit, e2e }) {
+  return fontes().map((caminho) => {
+    const fonte = readFileSync(caminho, 'utf8');
+    const codigo = linhasDeCodigo(fonte);
+    const uniao = (lista = []) => lista.reduce((acc, f) => { for (const n of linhasExecutadas(fonte, f)) acc.add(n); return acc; }, new Set());
+    const u = uniao(unit.get(caminho));
+    const e = uniao(e2e.get(caminho));
+    return { arquivo: relative(RAIZ, caminho), total: resumo(codigo, new Set([...u, ...e])), unit: resumo(codigo, u), e2e: resumo(codigo, e) };
+  });
+}
+
