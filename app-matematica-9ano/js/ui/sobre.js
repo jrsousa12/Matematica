@@ -5,7 +5,7 @@ const PRIVACIDADE = `
   <section class="card pilha-sm">
     <h2>O que fica guardado</h2>
     <p class="pequeno">O nome do estudante, um código de identificação criado pelo próprio app, as respostas, os pontos,
-      as moedas e as medalhas ficam salvos <strong>só no celular</strong> do estudante.</p>
+      as moedas e as medalhas ficam salvos <strong>no celular</strong> do estudante e só saem de lá quando ele exporta o arquivo.</p>
   </section>
   <section class="card pilha-sm">
     <h2>O que o app não coleta</h2>
@@ -28,7 +28,7 @@ const FONTES = [
   ['Matriz de Referência do SAEB, 9º ano do Ensino Fundamental (Inep)', 'As habilidades e a ordem do ano letivo seguem esta matriz.'],
   ['Base Nacional Comum Curricular (BNCC), Matemática, 9º ano (MEC)', 'Os códigos das habilidades são os da matriz alinhada à BNCC.'],
   ['Itens liberados do SAEB e da Prova Brasil (Inep)', 'Inspiram o formato e o nível das questões.'],
-  ['Questões autorais do professor', 'As questões e as lições foram escritas ou revisadas pelo professor da turma.'],
+  ['Questões autorais do professor', 'As questões e as lições foram escritas, adaptadas ou revisadas pelo professor da turma.'],
   ['Letras Lexend e Lilita One', 'Licença SIL Open Font License, guardadas dentro do app.']
 ];
 
