@@ -14,8 +14,8 @@
 :root[data-visual="arquipelago"] .app-topo__titulo { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
 
 :root[data-visual="arquipelago"] #conteudo > .pilha > h1,
-:root[data-visual="arquipelago"] #conteudo > .pilha > .pilha-sm > h1,
-:root[data-visual="arquipelago"] #conteudo > .pilha > .pilha-sm > p,
+:root[data-visual="arquipelago"] #conteudo > .pilha > .pilha-sm:not(.card) > h1,
+:root[data-visual="arquipelago"] #conteudo > .pilha > .pilha-sm:not(.card) > p,
 :root[data-visual="arquipelago"] #conteudo > .pilha > .rotulo,
 :root[data-visual="arquipelago"] .linha--entre > h1,
 :root[data-visual="arquipelago"] .mapa > section > .rotulo {
