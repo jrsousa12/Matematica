@@ -45,3 +45,15 @@ export function montarBase(arquivos, data) {
   for (const g of somarGrupos(arquivos)) base.grupos[g.grupo] = { u: pct(g.unit, g.linhas), t: pct(g.total, g.linhas) };
   return base;
 }
+
+// Regra dos 100% (pedido do professor, 17/12/2026): antes do main, toda linha de código precisa rodar em algum teste.
+// Devolve os arquivos que ainda têm linha sem teste, do maior buraco para o menor, e o total.
+export function faltasParaCem(arquivos) {
+  const faltando = arquivos
+    .filter((a) => a.total.cobertas < a.total.linhas)
+    .map((a) => ({ arquivo: a.arquivo, linhas: a.total.linhas - a.total.cobertas, faltam: a.total.faltam }))
+    .sort((x, y) => y.linhas - x.linhas || x.arquivo.localeCompare(y.arquivo));
+  const linhas = arquivos.reduce((s, a) => s + a.total.linhas, 0);
+  const cobertas = arquivos.reduce((s, a) => s + a.total.cobertas, 0);
+  return { faltando, linhas, cobertas, semTeste: linhas - cobertas };
+}

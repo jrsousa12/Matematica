@@ -41,3 +41,13 @@ test('arquivo que perdeu todo o teste e pasta que caiu dão AVISO', () => {
   assert.ok(achados.some((a) => /a\.js tinha teste/.test(a.msg)));
   assert.ok(achados.some((a) => /app\/motor caiu de 100% para 0%/.test(a.msg)));
 });
+
+test('regra dos 100%: lista os arquivos com linha sem teste, do maior buraco ao menor', async () => {
+  const { faltasParaCem } = await import('./portao.mjs');
+  const arq = (arquivo, linhas, cobertas, faltam = '') => ({ arquivo, total: { linhas, cobertas, faltam } });
+  const r = faltasParaCem([arq('a.js', 10, 10), arq('b.js', 10, 8, '3-4'), arq('c.js', 5, 0, '1-5')]);
+  assert.deepEqual(r.faltando.map((f) => [f.arquivo, f.linhas]), [['c.js', 5], ['b.js', 2]]);
+  assert.equal(r.semTeste, 7);
+  assert.equal(r.linhas, 25);
+  assert.deepEqual(faltasParaCem([arq('a.js', 3, 3)]).faltando, []);
+});

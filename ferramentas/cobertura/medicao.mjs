@@ -30,37 +30,58 @@ export const fontes = () => [
 export const AREAS = [['app', APP], ['painel', PAINEL], ['ferramentas', 'ferramentas']];
 export const destinoUnit = (area) => join(SAIDA, 'unit', area);
 
+// Roda os unitários das 3 áreas medindo. Devolve as áreas que falharam.
 export function rodarUnitarios() {
+  const falhas = [];
   for (const [area, pasta] of AREAS) {
     const destino = destinoUnit(area);
     rmSync(destino, { recursive: true, force: true });
-    const r = spawnSync('node', ['--test'], { cwd: join(RAIZ, pasta), env: { ...process.env, NODE_V8_COVERAGE: destino }, encoding: 'utf8' });
+    const r = spawnSync('node', ['--test'], { cwd: join(RAIZ, pasta), env: { ...process.env, NODE_V8_COVERAGE: destino }, encoding: 'utf8', timeout: 900000 });
     const conta = (rot) => (r.stdout.match(new RegExp(`^# ${rot} (\\d+)`, 'm')) || [])[1] ?? '?';
     console.log(`unitários ${area}: ${conta('pass')} passaram, ${conta('fail')} falharam`);
+    if (r.status !== 0) falhas.push(pasta);
   }
+  return falhas;
 }
 
-export async function rodarPontaAPonta(escolhidos = []) {
+// Roda os testes de ponta a ponta medindo as telas (Chrome) e o lado do Node (NODE_V8_COVERAGE).
+// repeticoes > 0: o teste que falha roda de novo até N vezes; se passar numa delas é instável.
+// pararNaFalha: para no primeiro teste que falhar (o veredito antes do main).
+export const destinoE2eNode = () => join(SAIDA, 'e2e-node');
+
+export async function rodarPontaAPonta(escolhidos = [], { repeticoes = 0, pararNaFalha = false } = {}) {
   const destino = join(SAIDA, 'e2e');
-  if (!escolhidos.length) rmSync(destino, { recursive: true, force: true });
+  if (!escolhidos.length) for (const d of [destino, destinoE2eNode()]) rmSync(d, { recursive: true, force: true });
   mkdirSync(destino, { recursive: true });
   const servidor = spawn('python3', ['-m', 'http.server', '8080'], { cwd: join(RAIZ, APP), stdio: 'ignore' });
   await new Promise((r) => setTimeout(r, 1500));
-  const todos = [APP, PAINEL].flatMap((p) => listar(join(RAIZ, p, 'tests'), (n) => /^e2e-.*\.mjs$/.test(n)));
+  const todos = [APP, PAINEL].flatMap((p) => listar(join(RAIZ, p, 'tests'), (n) => /^e2e-.*\.mjs$/.test(n))).sort();
   const lista = escolhidos.length ? todos.filter((a) => escolhidos.some((e) => a.endsWith(e))) : todos;
   const falhas = [];
-  for (const arquivo of lista) {
-    const pasta = join(arquivo, '..', '..');
-    const nome = arquivo.split('/').pop().replace('.mjs', '');
-    for (const velho of listar(destino, (n) => n.startsWith(`${nome}--`))) rmSync(velho);
-    const r = spawnSync('node', [arquivo], { cwd: pasta, env: { ...process.env, COBERTURA_E2E: destino, COBERTURA_NOME: nome }, encoding: 'utf8', timeout: 400000 });
-    const ok = r.status === 0;
-    if (!ok) falhas.push(relative(RAIZ, arquivo));
-    console.log(`${ok ? 'passou' : 'FALHOU'}  ${relative(RAIZ, arquivo)}`);
+  let instavel = false;
+  try {
+    for (const arquivo of lista) {
+      const nome = arquivo.split('/').pop().replace('.mjs', '');
+      for (const velho of listar(destino, (n) => n.startsWith(`${nome}--`))) rmSync(velho);
+      const env = { ...process.env, COBERTURA_E2E: destino, COBERTURA_NOME: nome, NODE_V8_COVERAGE: destinoE2eNode() };
+      const correr = () => spawnSync('node', [arquivo], { cwd: join(arquivo, '..', '..'), env, encoding: 'utf8', timeout: 400000 }).status === 0;
+      const ok = correr();
+      console.log(`${ok ? 'passou' : 'FALHOU'}  ${relative(RAIZ, arquivo)}`);
+      if (ok) continue;
+      let passou = false;
+      for (let i = 0; i < repeticoes && !passou; i++) {
+        passou = correr();
+        console.log(`  repetição ${i + 1}: ${passou ? 'passou' : 'falhou'}`);
+      }
+      instavel = instavel || passou;
+      falhas.push(relative(RAIZ, arquivo));
+      if (pararNaFalha) break;
+    }
+  } finally {
+    servidor.kill();
   }
-  servidor.kill();
   writeFileSync(join(destino, 'falhas.txt'), falhas.join('\n'));
-  return falhas;
+  return { falhas, instavel };
 }
 
 // Portas em que os testes do painel sobem o servidor (e2e-painel, e2e-planejar, e2e-instalavel); as outras são do app.
@@ -88,11 +109,15 @@ export function lerMedicoes() {
   const unit = new Map();
   const e2e = new Map();
   const juntar = (mapa, caminho, funcoes) => { if (!mapa.has(caminho)) mapa.set(caminho, []); mapa.get(caminho).push(funcoes); };
-  for (const arq of listar(join(SAIDA, 'unit'), (n) => n.endsWith('.json'))) {
-    for (const s of JSON.parse(readFileSync(arq, 'utf8')).result || []) {
-      if (s.url.startsWith('file:')) juntar(unit, deCaixa(fileURLToPath(s.url)), s.functions);
+  const lerNode = (pasta, mapa) => {
+    for (const arq of listar(pasta, (n) => n.endsWith('.json'))) {
+      for (const s of JSON.parse(readFileSync(arq, 'utf8')).result || []) {
+        if (s.url.startsWith('file:')) juntar(mapa, deCaixa(fileURLToPath(s.url)), s.functions);
+      }
     }
-  }
+  };
+  lerNode(join(SAIDA, 'unit'), unit);
+  lerNode(destinoE2eNode(), e2e); // o lado do Node dos testes de ponta a ponta conta como ponta a ponta
   for (const arq of listar(join(SAIDA, 'e2e'), (n) => n.endsWith('.json'))) {
     for (const s of JSON.parse(readFileSync(arq, 'utf8'))) juntar(e2e, arquivoDaUrl(s.url.split('?')[0]), s.functions);
   }

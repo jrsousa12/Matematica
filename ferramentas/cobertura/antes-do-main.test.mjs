@@ -35,3 +35,15 @@ test('lista os testes de ponta a ponta do app e do painel, em ordem', () => {
   assert.ok(lista.some((a) => a.endsWith('e2e-painel.mjs')));
   assert.deepEqual(lista, [...lista].sort());
 });
+
+test('cobertura abaixo de 100%: não pode, com o total de linhas e onde ver a lista', () => {
+  const v = veredito({ etapa: 'cobertura', falhas: ['a.js', 'b.js'], instavel: false, semTeste: 12 });
+  assert.equal(v.pode, false);
+  assert.match(v.linha, /12 linha\(s\).*2 arquivo\(s\).*100%.*lacunas\.md/);
+});
+
+test('cobertura em 100% e testes passando: pode, e diz que conferiu os 100%', () => {
+  const v = veredito({ etapa: 'cobertura', falhas: [], instavel: false, semTeste: 0 });
+  assert.equal(v.pode, true);
+  assert.match(v.linha, /100% do código/);
+});

@@ -74,3 +74,18 @@ A ordem segue a lógica: primeiro o que **avisa** (portão e comando único), de
 
 Depois da etapa 8, a base do portão (etapa 1) é atualizada com os números novos, e a regra do `CLAUDE.md` mantém tudo dali em diante.
 Os outros conferidores e geradores de ficha ficam fora: já rodam a cada `verificar.mjs` ou só geram material de leitura.
+
+## 6. Rumo aos 100% (pedido do professor, 17/12/2026)
+
+Regra: **toda linha de código executada por algum teste que confere o resultado**, e o `antes-do-main.mjs` só diz PODE com 100%.
+Ponto de partida (medição de 17/12/2026, depois da etapa 8): **87%, 1.954 linhas sem teste em 101 arquivos**, 31 de 31 ponta a ponta e 476 unitários passando.
+Uma etapa por vez, na ordem do maior buraco; cada uma vai para o `teste` com o `verificar.mjs` sem FALHA. A lista exata do que falta sai do `lacunas.md`.
+
+| Ordem | Etapa | O que entrega | Linhas sem teste no início | Modelo |
+| :---: | :--- | :--- | ---: | :--- |
+| 9 ✅ 17/12 | **T7 Motor dos 100%** | `antes-do-main.mjs` mede a cobertura junto com a suíte e exige 100%; `lacunas.mjs` lista cada linha que falta, com o texto; a medição passa a contar o lado do Node dos testes de ponta a ponta; base do portão regravada. | — | Opus |
+| 10 | **T8 Ferramentas de linha de comando** | Motor de teste que roda cada comando de "Comandos úteis" numa cópia do repositório e confere a saída, inclusive com um defeito de propósito (o conferidor precisa acusar): `verificar`, os `conferir-*`, `buscar`, geradores, `simulador`, figuras, documentos, cobertura. | ~1.530 | Sonnet |
+| 11 | **T9 App: figuras e regras** | Unitários dos moldes (`moldes-solidos`, `moldes-planificacao`, `moldes-geometria`...) e dos ramos que faltam em `js/motor/` e `js/db/`. | ~130 | Sonnet |
+| 12 | **T10 App: telas** | Ponta a ponta dos ramos que faltam (Perfil: falha ao baixar e compartilhar; aparelho, início, resultado, jogos, Loja, zerar...). | ~120 | Sonnet |
+| 13 | **T11 Painel** | Ponta a ponta e unitários dos ramos que faltam (aviso de versão, Configurações, exportar, liberação, banco, importação 1.0). | ~80 | Sonnet |
+| 14 | **T12 Fechamento** | `antes-do-main.mjs` dizendo PODE com 100%; base do portão regravada. Linha que não tem como rodar em teste só sai da conta com o "de acordo" do professor e o motivo registrado aqui. | o resto | Opus |

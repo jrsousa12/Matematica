@@ -1,28 +1,39 @@
 // Veredito antes de passar do teste ao main (CLAUDE.md, "Testes automatizados").
 // Uso (na raiz do repositório):  node ferramentas/cobertura/antes-do-main.mjs
-// Roda, nesta ordem: verificar.mjs, testes unitários (app, painel, ferramentas) e testes de ponta a ponta.
+// Roda, nesta ordem, medindo a cobertura: verificar.mjs, testes unitários (app, painel, ferramentas),
+// testes de ponta a ponta e a regra dos 100% (toda linha de código executada por algum teste).
 // Para na primeira falha. Um teste de ponta a ponta que falha é repetido 2 vezes: se alguma repetição passar,
-// é instável (defeito a corrigir, não a ignorar). No fim imprime uma linha: PODE ou NÃO PODE ir para o main.
-import { spawnSync, spawn } from 'node:child_process';
-import { join, relative } from 'node:path';
+// é instável (defeito a corrigir, não a ignorar). Sem 100%, lista as linhas que faltam
+// (ferramentas/saida/cobertura/lacunas.md) e o próximo passo é criar o teste que as executa.
+// No fim imprime uma linha: PODE ou NÃO PODE ir para o main.
+import { spawnSync } from 'node:child_process';
+import { writeFileSync, mkdirSync } from 'node:fs';
+import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { listar, RAIZ } from './medicao.mjs';
+import { listar, RAIZ, SAIDA, rodarUnitarios, rodarPontaAPonta, lerMedicoes, medirArquivos } from './medicao.mjs';
+import { montarRelatorio } from './relatorio.mjs';
+import { faltasParaCem } from './portao.mjs';
+import { montarLacunas } from './lacunas.mjs';
 
 const APP = 'app-matematica-9ano';
 const PAINEL = 'painel-professor-9ano';
 const REPETICOES = 2;
 
 // Regra pura: recebe o que aconteceu em cada etapa e devolve o veredito.
-// resultado: { etapa: 'verificar' | 'unitarios' | 'e2e', falhas: [nomes], instavel: bool, detalhe?: string }
+// resultado: { etapa: 'verificar' | 'unitarios' | 'e2e' | 'cobertura', falhas: [nomes], instavel: bool, semTeste?: n }
 export function veredito(resultado) {
   if (resultado.falhas.length) {
     const quem = resultado.falhas.join(', ');
     if (resultado.etapa === 'e2e' && resultado.instavel) {
       return { pode: false, linha: `NÃO PODE ir para o main: ${quem} falhou e passou numa repetição (teste instável). Corrigir antes.` };
     }
+    if (resultado.etapa === 'cobertura') {
+      const n = resultado.falhas.length;
+      return { pode: false, linha: `NÃO PODE ir para o main: ${resultado.semTeste} linha(s) de código em ${n} arquivo(s) sem teste (falta chegar a 100%). Lista: ferramentas/saida/cobertura/lacunas.md` };
+    }
     return { pode: false, linha: `NÃO PODE ir para o main: falhou ${quem} (${resultado.etapa}).` };
   }
-  return { pode: true, linha: 'PODE ir para o main: verificar, testes unitários e de ponta a ponta passaram.' };
+  return { pode: true, linha: 'PODE ir para o main: verificar, testes unitários e de ponta a ponta passaram, e 100% do código é executado pelos testes.' };
 }
 
 // Quais arquivos de ponta a ponta existem (app e painel), na ordem de execução.
@@ -30,43 +41,25 @@ export function listarE2e(raiz = RAIZ) {
   return [APP, PAINEL].flatMap((p) => listar(join(raiz, p, 'tests'), (n) => /^e2e-.*\.mjs$/.test(n))).sort();
 }
 
-const correr = (arquivo, cwd, timeout = 400000) => spawnSync('node', [arquivo], { cwd, encoding: 'utf8', timeout });
-
 function rodarVerificar() {
   const r = spawnSync('node', [join(RAIZ, 'ferramentas', 'verificar.mjs')], { cwd: RAIZ, encoding: 'utf8' });
-  const falhas = r.stdout.split('\n').filter((l) => l.startsWith('FALHA')).map((l) => l.replace(/^FALHA\s+/, ''));
-  return falhas;
+  return r.stdout.split('\n').filter((l) => l.startsWith('FALHA')).map((l) => l.replace(/^FALHA\s+/, ''));
 }
 
-function rodarUnitarios() {
-  const falhas = [];
-  for (const pasta of [APP, PAINEL, 'ferramentas']) {
-    const r = spawnSync('node', ['--test'], { cwd: join(RAIZ, pasta), encoding: 'utf8', timeout: 400000 });
-    if (r.status !== 0) falhas.push(pasta);
-  }
-  return falhas;
-}
-
-async function rodarE2e() {
-  const servidor = spawn('python3', ['-m', 'http.server', '8080'], { cwd: join(RAIZ, APP), stdio: 'ignore' });
-  await new Promise((r) => setTimeout(r, 1500));
-  try {
-    for (const arquivo of listarE2e()) {
-      const nome = relative(RAIZ, arquivo);
-      const ok = correr(arquivo, join(arquivo, '..', '..')).status === 0;
-      console.log(`${ok ? 'passou' : 'FALHOU'}  ${nome}`);
-      if (ok) continue;
-      let passou = false;
-      for (let i = 0; i < REPETICOES && !passou; i++) {
-        passou = correr(arquivo, join(arquivo, '..', '..')).status === 0;
-        console.log(`  repetição ${i + 1}: ${passou ? 'passou' : 'falhou'}`);
-      }
-      return { falhas: [nome], instavel: passou };
-    }
-    return { falhas: [], instavel: false };
-  } finally {
-    servidor.kill();
-  }
+// Mede o que os testes executaram, grava o relatório e a lista de lacunas, e confere os 100%.
+export function conferirCobertura() {
+  const arquivos = medirArquivos(lerMedicoes());
+  const data = new Date().toLocaleString('pt-BR');
+  const { texto } = montarRelatorio(arquivos, { temE2e: true, data });
+  const contas = faltasParaCem(arquivos);
+  mkdirSync(SAIDA, { recursive: true });
+  writeFileSync(join(SAIDA, 'relatorio.md'), texto);
+  writeFileSync(join(SAIDA, 'relatorio.json'), JSON.stringify(arquivos, null, 1));
+  writeFileSync(join(SAIDA, 'lacunas.md'), montarLacunas(arquivos, { raiz: RAIZ, data }));
+  console.log(`cobertura: ${contas.cobertas} de ${contas.linhas} linhas executadas; ${contas.semTeste} sem teste em ${contas.faltando.length} arquivo(s)`);
+  for (const f of contas.faltando.slice(0, 15)) console.log(`  ${String(f.linhas).padStart(4)}  ${f.arquivo}`);
+  if (contas.faltando.length > 15) console.log(`  ... e mais ${contas.faltando.length - 15} arquivo(s) (ver lacunas.md)`);
+  return { falhas: contas.faltando.map((f) => f.arquivo), semTeste: contas.semTeste };
 }
 
 export async function principal() {
@@ -74,8 +67,9 @@ export async function principal() {
   if (verif.length) return fechar({ etapa: 'verificar', falhas: verif, instavel: false });
   const uni = rodarUnitarios();
   if (uni.length) return fechar({ etapa: 'unitarios', falhas: uni, instavel: false });
-  const e2e = await rodarE2e();
-  return fechar({ etapa: 'e2e', ...e2e });
+  const e2e = await rodarPontaAPonta([], { repeticoes: REPETICOES, pararNaFalha: true });
+  if (e2e.falhas.length) return fechar({ etapa: 'e2e', ...e2e });
+  return fechar({ etapa: 'cobertura', instavel: false, ...conferirCobertura() });
 }
 
 function fechar(resultado) {
