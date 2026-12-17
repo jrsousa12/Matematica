@@ -52,7 +52,8 @@ export async function novaPessoa(browser, diaInicial, opcoes = {}) {
     if (await page.locator('#pular-tour').count()) { await page.click('#pular-tour'); await page.waitForTimeout(400); }
   };
   // Responde a questão que está na tela. certa = true acerta; false erra de propósito. Devolve a questão.
-  const responder = async (certa = true) => {
+  // Marca a resposta de qualquer tipo, sem esperar correção (serve também para prova sem feedback).
+  const marcar = async (certa = true) => {
     const sess = (await ler('config', 'sessao_atual')).value;
     const q = await ler('questoes_hab', sess.corrente.questao_id);
     if (q.tipo === 'numerica') {
@@ -78,6 +79,10 @@ export async function novaPessoa(browser, diaInicial, opcoes = {}) {
     } else {
       await page.click(`.alternativa[data-valor="${certa ? q.correta : 'ABCD'.replace(q.correta, '')[0]}"]`);
     }
+    return q;
+  };
+  const responder = async (certa = true) => {
+    const q = await marcar(certa);
     await page.waitForSelector('#proxima');
     return q;
   };
@@ -91,5 +96,5 @@ export async function novaPessoa(browser, diaInicial, opcoes = {}) {
     }
     await page.waitForTimeout(500);
   };
-  return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, responder, responderSessao };
+  return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, marcar, responder, responderSessao };
 }

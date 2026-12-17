@@ -25,13 +25,9 @@ async function responderProva(P, acertar) {
     if (!(await P.page.locator('[data-formato]').count())) break;
     ok((await P.page.locator('.feedback').count()) === 0, `simulado não corrige na hora (questão ${i + 1})`);
     if (i === 0) ok((await P.page.locator('.modo-prova').count()) === 1, 'simulado em modo prova (sóbrio)');
-    const sess = (await P.ler('config', 'sessao_atual')).value;
-    const q = await P.ler('questoes_hab', sess.corrente.questao_id);
     const certa = acertar(i);
     if (certa) acertos++;
-    if (q.tipo === 'numerica') { await P.page.fill('#digitado', certa ? q.resposta : '99999'); await P.page.click('#conferir'); }
-    else if (q.tipo === 'verdadeiro_falso') await P.page.click(`.alternativa[data-valor="${(q.correta === certa) ? 'V' : 'F'}"]`);
-    else await P.page.click(`.alternativa[data-valor="${certa ? q.correta : 'ABCD'.replace(q.correta, '')[0]}"]`);
+    await P.marcar(certa);
   }
   await P.page.waitForTimeout(600);
   return acertos;
