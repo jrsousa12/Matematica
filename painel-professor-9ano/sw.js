@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.11.1';
+const VERSAO = 'painel-v1.11.2';
 // Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;

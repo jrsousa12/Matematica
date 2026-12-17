@@ -13,9 +13,14 @@ function opcoes(q) {
   return LETRAS.slice(0, (q.alternativas || []).length || 4);
 }
 
-// Resposta certa como o app grava: nas listas (ordenar, ligar pares, cálculo guiado), "a | b | c" e pares "esq = dir".
-const certaGravada = (q) => (Array.isArray(q.correta)
-  ? q.correta.map((x) => (Array.isArray(x) ? x.join(' = ') : String(x))).join(' | ') : String(q.correta));
+// Resposta certa como o app grava: nas listas (ordenar, ligar pares, cálculo guiado), "a | b | c" e pares "esq = dir";
+// no V/F, "V" ou "F"; na numérica, o campo "resposta" (a questão não tem "correta").
+function certaGravada(q) {
+  if (q.tipo === 'verdadeiro_falso') return q.correta ? 'V' : 'F';
+  if (q.tipo === 'numerica') return String(q.resposta);
+  return Array.isArray(q.correta)
+    ? q.correta.map((x) => (Array.isArray(x) ? x.join(' = ') : String(x))).join(' | ') : String(q.correta);
+}
 
 // Devolve uma linha por questão respondida (n = respostas com a letra; semLetra = sem a letra):
 // { id, tipo, certa, n, escolhas, maisEscolhido: {resposta, vezes} | null, nunca: [], forte, semLetra }
@@ -30,10 +35,11 @@ export function contarDistratores(respostas, resumos, questoes, min = 10) {
     l.escolhas[resposta] = (l.escolhas[resposta] ?? 0) + vezes;
     l.n += vezes;
   };
+  // Resposta que o app já corrigiu como certa conta como a certa (ex.: "0,75" numa numérica de resposta "3/4").
   for (const r of respostas) {
     if (!info.has(r.questao_id)) continue;
     if (r.resposta === undefined || r.resposta === null || r.resposta === '') linha(r.questao_id).semLetra++;
-    else somar(r.questao_id, String(r.resposta), 1);
+    else somar(r.questao_id, r.correta === true ? certaGravada(info.get(r.questao_id)) : String(r.resposta), 1);
   }
   for (const s of resumos) {
     if (!info.has(s.questao_id)) continue;

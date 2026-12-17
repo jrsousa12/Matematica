@@ -64,3 +64,15 @@ test('resumos do 2.0 entram nas escolhas e na taxa de acerto', () => {
   const { resumos } = juntarRespostas([{ exported_at: '2027-05-01', perfil: { ra: '1' }, respostas: [], resumo_respostas: resumo }]);
   assert.equal(resumos.length, 1);
 });
+
+test('numérica e V/F: a certa vem de "resposta" e de V/F, e a resposta que o app marcou certa conta como certa', () => {
+  const qs = [{ id: 'n1', tipo: 'numerica', resposta: '3/4' }, { id: 'v1', tipo: 'verdadeiro_falso', correta: false },
+    { id: 'v2', tipo: 'verdadeiro_falso', correta: true }];
+  const rs = [{ questao_id: 'n1', resposta: '3/4', correta: true }, { questao_id: 'n1', resposta: '0,75', correta: true },
+    { questao_id: 'n1', resposta: '4/3', correta: false }, { questao_id: 'v1', resposta: 'F', correta: true },
+    { questao_id: 'v1', resposta: 'V', correta: false }, { questao_id: 'v2', resposta: 'V', correta: true }];
+  const [n, v1, v2] = contarDistratores(rs, [], qs, 1);
+  assert.deepEqual([n.certa, n.certas, n.maisEscolhido], ['3/4', 2, { resposta: '4/3', vezes: 1 }]);
+  assert.deepEqual([v1.certa, v1.certas, v1.forte], ['F', 1, true]);
+  assert.deepEqual([v2.certa, v2.certas, v2.maisEscolhido], ['V', 1, null]);
+});
