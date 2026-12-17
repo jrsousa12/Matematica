@@ -280,3 +280,5 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 - **Código da turma:** desligado por decisão do professor. O cadastro pede só nome e aceite; a turma vem do conteúdo (`meta.turma_codigo`, 9A-2027). Para religar: `EXIGIR_CODIGO_TURMA = true` em `js/motor/cadastro.js` e devolver o campo `codigo` em `js/ui/onboarding.js`. O validador do painel (nível 4) continua exigindo a turma igual à configurada.
 
 - **Fluxo com outra IA (adiado por decisão do professor, para economizar plano):** o Claude escreve um pedido de código completo (o que fazer, arquivos, regras, exemplos, critério de pronto = `verificar.mjs` passando); outra IA escreve; o professor cola e volta ao Claude só para revisar. Plano: `materiais/modelo-pedido-codigo.md` e o primeiro pedido. Não iniciar sem o professor pedir.
+
+- **Questões e textos da primeira avaliação (ideia futura, 17/12/2026):** o professor ainda vai criar o material. Não iniciar; quando chegar, definir com ele qual avaliação é, o formato (texto, Word, PDF) e se entra como prática ou como simulado com código. Passa pelo caminho da Fase 6 (rascunho, ficha, `aprovar-lote`).
