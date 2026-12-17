@@ -19,6 +19,19 @@ for (const esquema of ['light', 'dark']) {
   const { page } = P;
   await P.abrir(); await P.cadastrar('Aluno Visual');
   ok(await page.evaluate(() => document.documentElement.dataset.visual) === 'ceu', `${esquema}: começa na Constelação`);
+  await P.abrir('#/home'); await page.waitForTimeout(250);
+  ok(await page.locator('[data-aviso-visuais] figure').count() === 3, `${esquema}: aviso "Novos visuais" na Início com as 3 prévias`);
+  ok(await semRolagem(page), `${esquema}: aviso sem rolagem para o lado`);
+  if (FOTOS) await page.screenshot({ path: `${PASTA}aviso-novos-visuais-${esquema}.png` });
+  if (esquema === 'light') {
+    await page.click('[data-aviso-visuais-dispensa]');
+    ok(await page.locator('[data-aviso-visuais]').count() === 0, 'light: "Agora não" tira o aviso');
+  } else {
+    await page.click('[data-aviso-visuais-conhecer]'); await page.waitForTimeout(250);
+    ok(page.url().endsWith('#/visual'), 'dark: "Conhecer" abre a escolha do visual');
+  }
+  await page.reload(); await P.abrir('#/home'); await page.waitForTimeout(250);
+  ok(await page.locator('[data-aviso-visuais]').count() === 0, `${esquema}: o aviso aparece uma vez só`);
   for (const v of ['caderno', 'arquipelago', 'ceu']) {
     await P.abrir('#/visual');
     await page.click(`[data-vis="${v}"]`);

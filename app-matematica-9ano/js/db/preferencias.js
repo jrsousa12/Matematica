@@ -39,6 +39,22 @@ export function gravarVisual(valor, disponiveis = [VISUAL_PADRAO]) {
   return v;
 }
 
+// Aviso único "Novos visuais: quer conhecer?" (Etapa 2 do V6, parte C): aparece na Início até o aluno
+// tocar em "Conhecer" ou "Agora não". Não aparece para quem já escolheu um visual em Configurações.
+const CHAVE_AVISO_VISUAIS = chave('mat9_aviso_visuais');
+
+export function mostrarAvisoVisuais() {
+  try {
+    return localStorage.getItem(CHAVE_AVISO_VISUAIS) !== 'visto' && localStorage.getItem(CHAVE_VISUAL) === null;
+  } catch (e) {
+    return false;
+  }
+}
+
+export function marcarAvisoVisuais() {
+  try { localStorage.setItem(CHAVE_AVISO_VISUAIS, 'visto'); } catch (e) { /* vale só nesta visita */ }
+}
+
 // Ajustes de Configurações (V6.2b e V6.8): som, vibração, animações (ligados por padrão), alto contraste e
 // notificação de versão nova (desligados).
 // Guardados como 'sim' ou 'nao' no aparelho; não entram na exportação.

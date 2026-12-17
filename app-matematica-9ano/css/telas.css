@@ -151,3 +151,8 @@
 .tabela-cores { width: 100%; border-collapse: collapse; }
 .tabela-cores th, .tabela-cores td { padding: var(--esp-2); border-bottom: 1px solid var(--cor-borda, currentColor); text-align: left; }
 .tabela-destaque { background: transparent; color: var(--cor-primaria); font-weight: 700; }
+
+/* Aviso único "Novos visuais: quer conhecer?" (Etapa 2 do V6, parte C) */
+.aviso-visuais__previas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--esp-2); }
+.aviso-visuais__previas figure { margin: 0; text-align: center; }
+.aviso-visuais__previas figcaption { font-size: 0.8em; margin-top: var(--esp-1); }
