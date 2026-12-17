@@ -1,6 +1,6 @@
 // Navegação por hash entre as 9 abas: Painel, Habilidades, Questões, Liberação, Simulados, Importar, Exportar,
 // Documentos e Configurações.
-// Cada aba é um módulo com renderizar(elemento). Abas ainda sem módulo mostram um aviso.
+// Cada aba é um módulo com renderizar(elemento).
 
 import * as painel from './ui/tab-painel.js';
 import * as habilidades from './ui/tab-habilidades.js';
@@ -11,7 +11,6 @@ import * as importar from './ui/tab-importar.js';
 import * as exportar from './ui/tab-exportar.js';
 import * as config from './ui/tab-config.js';
 import * as documentos from './ui/tab-documentos.js';
-import { esc } from './ui/comum.js';
 import { EM_TESTE } from './util/ambiente.js';
 
 const ABAS = {
@@ -30,7 +29,9 @@ const ABA_INICIAL = 'painel';
 let versao = 0;
 
 function abaAtual() {
-  const nome = location.hash.replace(/^#\/?/, '').split('/')[0];
+  const resto = location.hash.replace(/^#\/?/, '');
+  const nome = resto.split(/[/?]/)[0];
+  if (!nome && resto.startsWith('?r=')) return 'importar'; // link do relatório do aluno (F11.2): abre onde é lido
   return ABAS[nome] ? nome : ABA_INICIAL;
 }
 
@@ -44,10 +45,6 @@ async function renderizar() {
     else a.removeAttribute('aria-current');
   });
   document.title = `${EM_TESTE ? 'TESTE · ' : ''}${aba.titulo} · Painel do Professor`;
-  if (!aba.modulo) {
-    el.innerHTML = `<h1>${esc(aba.titulo)}</h1><section class="cartao"><p class="suave">${esc(aba.aviso)}</p></section>`;
-    return;
-  }
   const area = document.createElement('div');
   try {
     await aba.modulo.renderizar(area);

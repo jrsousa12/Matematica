@@ -32,6 +32,19 @@ const sessoes = new WeakMap(); // página -> sessão do protocolo
 const preparando = new WeakMap();
 const fila = new WeakMap(); // uma leitura por vez em cada página
 
+// Roda dentro da página (por isso vai como texto: a medição do Node não enxerga código que roda no navegador).
+// Quando o app sai sozinho, avisa o Node e segura a página até a leitura terminar (no máximo 2 s).
+const VIGIA_SAIDA = `{
+  const agora = performance.now.bind(performance);
+  addEventListener('beforeunload', () => {
+    if (!window.__coberturaSaindo || window.__coberturaPular) return;
+    window.__coberturaLida = false;
+    window.__coberturaSaindo('');
+    const ate = agora() + 2000;
+    while (!window.__coberturaLida && agora() < ate) { /* espera a pausa e a leitura */ }
+  });
+}`;
+
 // newPage e o evento 'page' do contexto chamam juntos: os dois esperam a mesma preparação.
 function iniciar(page) {
   if (!preparando.has(page)) preparando.set(page, preparar(page));
@@ -69,16 +82,7 @@ async function preparar(page) {
   await cdp.send('Debugger.enable').catch(() => {});
   await cdp.send('Runtime.addBinding', { name: '__coberturaSaindo' }).catch(() => {});
   // O relógio falso dos testes (page.clock) troca Date e performance depois: guarda o relógio de verdade antes.
-  await page.addInitScript(() => {
-    const agora = performance.now.bind(performance);
-    addEventListener('beforeunload', () => {
-      if (!window.__coberturaSaindo || window.__coberturaPular) return;
-      window.__coberturaLida = false;
-      window.__coberturaSaindo('');
-      const ate = agora() + 2000;
-      while (!window.__coberturaLida && agora() < ate) { /* espera a pausa e a leitura */ }
-    });
-  }).catch(() => {});
+  await page.addInitScript(VIGIA_SAIDA).catch(() => {});
 }
 
 function ler(page) {
