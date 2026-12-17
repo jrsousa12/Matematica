@@ -38,4 +38,17 @@
   --bim-2: #8b5cf6; --bim-2-texto: #5b21b6;
   --bim-3: #10b981; --bim-3-texto: #047857;
   --bim-4: #f97316; --bim-4-texto: #c2410c;
+
+  /* Cores dos ícones desenhados em cores (js/ui/icones-ceu.js usa var(--ic-*)); sem elas o ícone sai preto */
+  --ic-contorno: #2b2118;
+  --ic-amarelo: #fde047;
+  --ic-ciano: #7dd3fc;
+  --ic-roxo: #a78bfa;
+  --ic-laranja: #fb923c;
+  --ic-moeda: #fbbf24;
+  --ic-moeda-2: #d97706;
+  --ic-cinza: #e2e8f0;
+  --ic-verde: #22c55e;
+  --ic-coral: #f87171;
+  --ic-branco: #ffffff;
 }

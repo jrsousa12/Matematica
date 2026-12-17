@@ -12,6 +12,8 @@ import { lerSozinhoSeLigado } from './voz.js';
 import { dicaPermitida, alternativaRiscada, totalDicas } from '../motor/loja.js';
 import { lojaDoDia, usarDica } from '../db/loja-repo.js';
 import { ICONES } from './icones.js';
+import { marcaDoPonto } from './questao-visuais.js';
+import { visualAtual } from './visual.js';
 import { permiteNovaTentativa, htmlPista, travarSemRevelar, ligarPista, reabrirQuestao } from './nova-tentativa.js';
 import { avaliarResposta } from '../motor/avaliar.js';
 import { podeRever, botaoAnterior, ligarAnterior } from './rever-anterior.js';
@@ -45,11 +47,12 @@ const seguidosHtml = (sessao, prova) => (!prova && acertosSeguidos(sessao.itens)
   ? `<span class="seguidos">${acertosSeguidos(sessao.itens)} seguidos!</span> ` : '');
 
 function pontos(sessao) {
+  const visual = visualAtual();
   const html = sessao.plano.map((_, i) => {
     const item = sessao.itens[i];
     const classe = item ? (sessoes.semCorrecao(sessao) ? 'feito' : item.correta ? 'certo' : 'errado')
       : i === sessao.itens.length ? 'atual' : '';
-    return `<span class="${classe}"></span>`;
+    return `<span class="${classe}">${marcaDoPonto(visual, classe)}</span>`;
   }).join('');
   return `<div class="pontos" aria-hidden="true">${html}</div>`;
 }

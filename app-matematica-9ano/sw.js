@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.38.0';
+const VERSAO = 'mat9-v1.39.0';
 
 const ARQUIVOS = [
   './',
@@ -28,7 +28,7 @@ const ARQUIVOS = [
   'css/inicio.css',
   'css/questao.css',
   'css/licao.css',
-  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css',
+  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css',
   'css/loja.css',
   'css/estados.css',
   'css/questao-ceu.css',
@@ -99,7 +99,7 @@ const ARQUIVOS = [
   'js/ui/licao.js',
   'js/ui/licao-telas.js',
   'js/ui/ficha-imagem.js',
-  'js/ui/ceu-mapa.js', 'js/ui/mapa-visuais.js',
+  'js/ui/ceu-mapa.js', 'js/ui/mapa-visuais.js', 'js/ui/questao-visuais.js',
   'js/ui/avatares.js',
   'js/ui/loja.js',
   'js/ui/brasoes.js',

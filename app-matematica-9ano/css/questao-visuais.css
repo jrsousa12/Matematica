@@ -1,0 +1,53 @@
+/* Questão e correção nos visuais Caderno de campo e Arquipélago (Etapa 2 do V6, parte B1). Marcas do progresso em
+   js/ui/questao-visuais.js; o resto é só estilo. Só var(); carregado depois de visual-caderno.css e visual-arquipelago.css. */
+
+.questao-topo .pontos { gap: var(--esp-1); }
+
+/* ---------- Caderno: lista de tarefas a lápis ---------- */
+:root[data-visual="caderno"] .pontos span {
+  width: 22px; height: 22px; padding: 1px; box-sizing: border-box; border: 2px solid var(--cor-borda);
+  border-radius: 5px; background: var(--cor-superficie); color: var(--cor-borda);
+}
+:root[data-visual="caderno"] .pontos .certo { color: var(--cad-acerto); border-color: var(--cad-acerto); background: var(--cor-sucesso-suave); }
+:root[data-visual="caderno"] .pontos .errado { color: var(--cor-errado-vivo); border-color: var(--cor-errado-vivo); background: var(--cor-erro-suave); }
+:root[data-visual="caderno"] .pontos .atual { width: 26px; height: 26px; background: var(--cad-marca); }
+.qv-visto, .qv-xis { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.qv-lapis { fill: var(--ic-amarelo); stroke: var(--cor-borda); stroke-width: 1.2; stroke-linejoin: round; }
+.qv-lapis-ponta { fill: var(--cor-borda); }
+
+/* Questão: fita adesiva no topo da folha */
+:root[data-visual="caderno"] .card--questao { position: relative; }
+:root[data-visual="caderno"] .card--questao::before {
+  content: ""; position: absolute; top: -11px; left: 50%; width: 72px; height: 20px; margin-left: -36px;
+  background: var(--cad-marca); opacity: 0.85; transform: rotate(-2deg); border-radius: 2px;
+}
+/* Correção: acerto com marca-texto atrás do título; erro com sublinhado ondulado de caneta vermelha */
+:root[data-visual="caderno"] .feedback--acerto .feedback__texto { background: linear-gradient(transparent 58%, var(--cad-marca) 58%); }
+:root[data-visual="caderno"] .feedback--erro .feedback__texto { text-decoration: underline wavy var(--cor-errado-vivo); text-underline-offset: 4px; }
+
+/* ---------- Arquipélago: ilhas pelo caminho ---------- */
+:root[data-visual="arquipelago"] .pontos span {
+  width: 26px; height: 22px; padding: 0; border: 2px dashed var(--ic-branco); border-radius: 50%;
+  background: transparent; opacity: 0.7; align-self: flex-end; box-sizing: border-box;
+}
+:root[data-visual="arquipelago"] .pontos :is(.certo, .errado, .atual) { border: 0; opacity: 1; background: transparent; align-self: center; }
+:root[data-visual="arquipelago"] .pontos .atual { width: 30px; height: 26px; }
+.qv-areia { fill: var(--arq-areia); stroke: var(--arq-contorno); stroke-width: 1.2; }
+.qv-grama { fill: var(--arq-grama); stroke: var(--arq-contorno); stroke-width: 1.2; stroke-linejoin: round; }
+.qv-mastro { stroke: var(--arq-contorno); stroke-width: 1.5; stroke-linecap: round; fill: none; }
+.qv-bandeira { fill: var(--arq-bandeira); stroke: var(--arq-contorno); stroke-width: 1; stroke-linejoin: round; }
+.qv-rocha { fill: var(--ic-cinza); stroke: var(--arq-contorno); stroke-width: 1.2; stroke-linejoin: round; }
+.qv-casco { fill: var(--ic-laranja); stroke: var(--arq-contorno); stroke-width: 1.2; stroke-linejoin: round; }
+.qv-vela { fill: var(--ic-branco); stroke: var(--arq-contorno); stroke-width: 1.2; stroke-linejoin: round; }
+:root[data-visual="arquipelago"]:not([data-animacoes="off"]) .pontos .atual { animation: qv-balanca 2.2s ease-in-out infinite; }
+@keyframes qv-balanca { 50% { transform: translateY(-2px) rotate(3deg); } }
+
+/* Questão: borda de espuma (ondinhas do mar) no topo do pergaminho */
+:root[data-visual="arquipelago"] .card--questao { position: relative; overflow: hidden; padding-top: calc(var(--esp-4) + 8px); }
+:root[data-visual="arquipelago"] .card--questao::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 10px;
+  background: radial-gradient(circle at 10px 0, var(--arq-mar-1) 6px, transparent 6.5px) 0 0 / 20px 10px repeat-x;
+}
+/* Correção: acerto com bandeirinha ao lado do título; erro com selo de aviso em coral */
+:root[data-visual="arquipelago"] .feedback--acerto { border-left-width: 8px; }
+:root[data-visual="arquipelago"] .feedback--erro { border-left-width: 8px; }
