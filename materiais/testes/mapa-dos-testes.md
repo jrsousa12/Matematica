@@ -6,24 +6,24 @@ Medir de novo: `node ferramentas/cobertura/medir.mjs --e2e` (≈15 min) e ler `f
 
 ## 1. Onde estamos hoje
 
-**76% das linhas de código são executadas por algum teste** (14.806 linhas; unitários 43%, ponta a ponta 55%).
-Todos os 436 testes unitários e os 29 de ponta a ponta passaram na medição.
+**Medição de 17/12/2026, depois dos passos 1, 4, 5, 7 e 8 da sequência: 87% das linhas de código são executadas por algum teste**
+(14.940 linhas; unitários 47%, ponta a ponta 65%). Todos os 469 testes unitários e os 31 de ponta a ponta passaram.
+(Os 76% do primeiro levantamento estavam abaixo do real: a medição perdia o que uma tela fazia antes de a página recarregar
+e contava código do painel como se fosse do app. As duas falhas do medidor foram corrigidas no mesmo dia.)
 
 | Parte | Cobertura | Arquivos sem nenhum teste |
 | :--- | ---: | ---: |
-| App: regras (`js/motor/`, 49 arquivos) | 96% | 0 |
+| App: regras (`js/motor/`, 49 arquivos) | 98% | 0 |
 | App: figuras (`js/figuras/`) | 93% | 0 |
-| App: dados do aluno (`js/db/`) | 89% | 0 |
-| App: utilidades (`js/util/`) | 89% | 0 |
-| App: exportação (`js/export/`) | 79% | 0 |
-| App: telas (`js/ui/`, 82 arquivos) | 75% | 0 |
-| Painel: análises, conteúdo, liberação (`analytics`, `conteudo`, `planejar`, `reports`) | 98–100% | 0 |
-| Painel: importação (`js/import/`) | 92% | 0 |
-| Painel: telas (`js/ui/`) | 78% | 0 |
-| Painel: banco (`js/db/`) | 75% | 0 |
-| Painel: utilidades (`js/util/`: PIN, link de tarefa) | 41% | 0 |
-| Ferramentas com teste (conteúdo, geradores, IA, cálculo, zip, Kahoot, professor) | 88–100% | 1 |
-| Ferramentas de linha de comando (conferidores, geradores de ficha, `aprovar-lote`…) | 0–22% | 30 |
+| App: dados do aluno (`js/db/`) | 98% | 0 |
+| App: utilidades e exportação (`js/util/`, `js/export/`) | 100% | 0 |
+| App: telas (`js/ui/`, 82 arquivos; nenhuma abaixo de 75%) | 97% | 0 |
+| Painel: análises, conteúdo, liberação, relatórios, utilidades | 100% | 0 |
+| Painel: importação (`js/import/`) | 98% | 0 |
+| Painel: telas (`js/ui/`, nenhuma abaixo de 75%) | 95% | 0 |
+| Painel: banco (`js/db/`) | 95% | 0 |
+| Ferramentas com teste (conteúdo, geradores, IA, lote, cálculo, zip, Kahoot, professor) | 93–100% | 1 |
+| Ferramentas de linha de comando (conferidores, geradores de ficha, documentos, figuras) | 0–33% | 25 |
 
 Os conferidores (`conferir-*.mjs`) aparecem com 0% porque não têm teste próprio, mas rodam inteiros a cada `verificar.mjs`.
 
@@ -69,7 +69,7 @@ A ordem segue a lógica: primeiro o que **avisa** (portão e comando único), de
 | 4 ✅ 17/12 | **T3b Dados do aluno** | Testes da exportação (`snapshot.js`), moedas (`loja-repo.js`), zerar progresso e `ids.js`; teste de **atualização do banco** (celular com o banco de uma versão antiga abre a nova sem perder nada). | Esses arquivos acima de 80% e o teste de atualização passando. | Sonnet |
 | 5 ✅ 17/12 | **T3c Dados do professor** | Testes do backup do painel, PIN e link de tarefa (app e painel). | Esses arquivos acima de 80%. | Sonnet |
 | 6 | **T4 Regras com pouco teste** | Testes da véspera (`resumo-vespera.js`) e das cartas (`cartas.js`). | Acima de 80%. | Haiku |
-| 7 | **T5 Telas fracas** | Um teste de ponta a ponta por tela, nesta ordem: Loja, zerar progresso, resultado do simulado, ficha do aluno no painel; depois Álbum, glossário, flashcards, cartas, extras, véspera, laboratórios, Configurações e aba Questões do painel. | Cada tela acima de 70%; telas do app e do painel acima de 85% no total. | Sonnet |
+| 7 | ✅ 17/12 **T5 Telas fracas** | Um teste de ponta a ponta por tela, nesta ordem: Loja, zerar progresso, resultado do simulado, ficha do aluno no painel; depois Álbum, glossário, flashcards, cartas, extras, véspera, laboratórios, Configurações e aba Questões do painel. | Cada tela acima de 70%; telas do app e do painel acima de 85% no total. | Sonnet |
 | 8 | ✅ 17/12 **T6 Ferramentas que gravam conteúdo** | Testes de `aprovar-lote`, `lote/gravar`, `receber-lote` e `migrar-2027`. | Acima de 80%. | Sonnet |
 
 Depois da etapa 8, a base do portão (etapa 1) é atualizada com os números novos, e a regra do `CLAUDE.md` mantém tudo dali em diante.

@@ -23,33 +23,76 @@ function embrulhar(tipo) {
   });
 }
 
-const medindo = new WeakSet();
+// Mede direto no Chrome (protocolo de depuração): a contagem fica ligada a vida toda da página e cada
+// leitura devolve o que rodou desde a anterior. Lê antes de cada goto/reload do teste e também quando o
+// próprio app sai da página (location.reload): o evento beforeunload chama o Node e segura a página
+// 300 ms (o Chrome atende a leitura mesmo com a página ocupada), senão o código da página que sai some
+// antes de ser lido. Quando quem sai é o teste (goto/reload), a leitura já foi feita e não há espera.
+const sessoes = new WeakMap(); // página -> sessão do protocolo
+const preparando = new WeakMap();
+const fila = new WeakMap(); // uma leitura por vez em cada página
 
-const OPCOES = { resetOnNavigation: false };
+// newPage e o evento 'page' do contexto chamam juntos: os dois esperam a mesma preparação.
+function iniciar(page) {
+  if (!preparando.has(page)) preparando.set(page, preparar(page));
+  return preparando.get(page);
+}
 
-async function iniciar(page) {
-  if (medindo.has(page)) return;
-  medindo.add(page);
-  await page.coverage.startJSCoverage(OPCOES);
+async function preparar(page) {
+  const cdp = await page.context().newCDPSession(page);
+  await cdp.send('Profiler.enable');
+  await cdp.send('Profiler.startPreciseCoverage', { callCount: true, detailed: true });
+  sessoes.set(page, cdp);
   const fechar = page.close.bind(page);
   page.close = async (...args) => { await coletar(page); return fechar(...args); };
-  // Recarregar a página descarta o que a anterior executou: guarda antes de cada goto/reload.
   for (const nome of ['goto', 'reload']) {
     const original = page[nome].bind(page);
     page[nome] = async (...args) => {
-      if (medindo.has(page) && !page.isClosed()) {
-        await despejar(page);
-        await page.coverage.startJSCoverage(OPCOES).catch(() => {});
-      }
+      await ler(page);
+      await page.evaluate(() => { window.__coberturaPular = true; }).catch(() => {});
       return original(...args);
     };
   }
+  // Quando o app sai sozinho (location.reload), o beforeunload avisa o Node pelo canal direto do Chrome
+  // (Runtime.addBinding) e fica ocupado esperando. O Chrome só atende a leitura com a página livre, mas
+  // atende uma pausa do depurador na hora: o Node pausa a página, lê, marca "lida" e solta.
+  cdp.on('Runtime.bindingCalled', async (e) => {
+    if (e.name !== '__coberturaSaindo') return;
+    await cdp.send('Debugger.pause').catch(() => {});
+  });
+  cdp.on('Debugger.paused', async () => {
+    await ler(page);
+    await cdp.send('Runtime.evaluate', { expression: 'window.__coberturaLida = true' }).catch(() => {});
+    await cdp.send('Debugger.resume').catch(() => {});
+  });
+  await cdp.send('Runtime.enable').catch(() => {});
+  await cdp.send('Debugger.enable').catch(() => {});
+  await cdp.send('Runtime.addBinding', { name: '__coberturaSaindo' }).catch(() => {});
+  // O relógio falso dos testes (page.clock) troca Date e performance depois: guarda o relógio de verdade antes.
+  await page.addInitScript(() => {
+    const agora = performance.now.bind(performance);
+    addEventListener('beforeunload', () => {
+      if (!window.__coberturaSaindo || window.__coberturaPular) return;
+      window.__coberturaLida = false;
+      window.__coberturaSaindo('');
+      const ate = agora() + 2000;
+      while (!window.__coberturaLida && agora() < ate) { /* espera a pausa e a leitura */ }
+    });
+  }).catch(() => {});
+}
+
+function ler(page) {
+  const vez = (fila.get(page) || Promise.resolve()).then(() => despejar(page));
+  fila.set(page, vez.catch(() => {}));
+  return vez;
 }
 
 async function despejar(page) {
+  const cdp = sessoes.get(page);
+  if (!cdp || page.isClosed()) return;
   try {
-    const entradas = await page.coverage.stopJSCoverage();
-    const nossas = entradas
+    const { result } = await cdp.send('Profiler.takePreciseCoverage');
+    const nossas = result
       .filter((e) => /^https?:\/\/localhost:\d+\/.*\.js(\?|$)/.test(e.url) && !e.url.includes('/vendor/'))
       .map(({ url, functions }) => ({ url, functions }));
     if (!nossas.length) return;
@@ -59,9 +102,9 @@ async function despejar(page) {
 }
 
 async function coletar(page) {
-  if (!medindo.has(page) || page.isClosed()) return;
-  medindo.delete(page);
-  await despejar(page);
+  if (!sessoes.has(page) || page.isClosed()) return;
+  await ler(page);
+  sessoes.delete(page);
 }
 
 function vigiarContexto(ctx) {

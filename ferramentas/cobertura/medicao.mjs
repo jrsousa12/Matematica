@@ -63,6 +63,10 @@ export async function rodarPontaAPonta(escolhidos = []) {
   return falhas;
 }
 
+// Portas em que os testes do painel sobem o servidor (e2e-painel, e2e-planejar, e2e-instalavel); as outras são do app.
+// App e painel têm arquivos com o mesmo nome (ui/comum.js...): a porta decide de quem é.
+const PORTAS_PAINEL = ['8081', '8082', '8085'];
+
 function arquivoDaUrl(url) {
   const u = new URL(url);
   const caminho = decodeURIComponent(u.pathname);
@@ -71,7 +75,7 @@ function arquivoDaUrl(url) {
     if (i >= 0) return join(RAIZ, pasta, caminho.slice(i + pasta.length + 2));
   }
   const rel = caminho.replace(/^\/+/, '');
-  const primeiro = u.port === '8081' ? PAINEL : APP;
+  const primeiro = PORTAS_PAINEL.includes(u.port) ? PAINEL : APP;
   const outro = primeiro === APP ? PAINEL : APP;
   return existsSync(join(RAIZ, primeiro, rel)) ? join(RAIZ, primeiro, rel) : join(RAIZ, outro, rel);
 }

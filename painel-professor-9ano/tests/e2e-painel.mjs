@@ -214,6 +214,34 @@ try {
   confere('Próxima muda a questão', (await page.textContent('.questao-professor .suave')) !== textoAntes && /Questão 2 de/.test(await page.textContent('.questao-professor .suave')));
   await page.selectOption('#sel-habilidade', { index: 1 });
   confere('trocar a habilidade volta à questão 1', /Questão 1 de/.test(await page.textContent('.questao-professor .suave')));
+  // Todas as questões, de todos os tipos (escolha, V ou F, análise do erro, numérica, ordenar...), mostram a resposta certa.
+  let vistas = 0; let semResposta = 0;
+  for (const h of await page.$$eval('#sel-habilidade option', (os) => os.map((o) => o.value))) {
+    await page.selectOption('#sel-habilidade', h);
+    for (;;) {
+      vistas++;
+      if (!(await page.$('.questao-professor li.certa, .questao-professor .resposta-grande'))) semResposta++;
+      if (await page.isDisabled('#q-proxima')) break;
+      await page.click('#q-proxima');
+    }
+  }
+  confere(`as ${vistas} questões de todas as habilidades mostram a resposta certa`, vistas > 100 && semResposta === 0, `${semResposta} sem resposta`);
+  // Modo projetor: abre na questão da tela, resposta escondida até pedir, Anterior/Próxima e Fechar.
+  await page.selectOption('#sel-habilidade', { index: 0 });
+  await page.click('#q-projetor');
+  await page.waitForSelector('.projetor-tela');
+  const topo = () => page.textContent('.projetor-topo span');
+  confere('projetor abre na questão 1 sem a resposta', /Questão 1 de/.test(await topo()) && !(await page.$('.projetor-resp')));
+  await page.click('[data-p="ant"]');
+  confere('projetor: Anterior na primeira fica na primeira', /Questão 1 de/.test(await topo()));
+  await page.click('[data-p="rev"]');
+  confere('projetor: Mostrar resposta revela a resposta', /Resposta: /.test(await page.textContent('.projetor-resp')));
+  await page.click('[data-p="prox"]');
+  confere('projetor: Próxima avança e esconde a resposta de novo', /Questão 2 de/.test(await topo()) && !(await page.$('.projetor-resp')));
+  await page.click('[data-p="ant"]');
+  confere('projetor: Anterior volta', /Questão 1 de/.test(await topo()));
+  await page.click('[data-p="fechar"]');
+  confere('projetor: Fechar volta à aba', (await page.$$('.projetor-tela')).length === 0);
 
   if (process.env.CAPTURA) await page.screenshot({ path: process.env.CAPTURA });
 
