@@ -50,7 +50,8 @@
       }
     ],
     "leia_mais": [
-      "Porcentagem significa \"por cem\". Toda taxa percentual pode ser escrita como fração de denominador 100 ou como número decimal (ex.: 25% = 25/100 = 0,25), o que facilita calcular descontos, acréscimos e juros rapidamente."
+      "Quando você soma de cabeça, vale quebrar os números em partes fáceis: 47 + 38 = 47 + 3 + 35 = 50 + 35 = 85. Isso funciona porque a adição pode ser feita em qualquer ordem e agrupada como quisermos.",
+      "A subtração não tem essa liberdade: 10 − 3 não é o mesmo que 3 − 10. Um jeito seguro de conferir uma subtração é fazer a [[operação inversa]]: se 85 − 38 = 47, então 47 + 38 precisa dar 85."
     ]
   },
   {
@@ -106,7 +107,8 @@
       }
     ],
     "leia_mais": [
-      "Porcentagem significa \"por cem\". Toda taxa percentual pode ser escrita como fração de denominador 100 ou como número decimal (ex.: 25% = 25/100 = 0,25), o que facilita calcular descontos, acréscimos e juros rapidamente."
+      "A multiplicação também pode ser quebrada em partes: 12 × 15 = 12 × 10 + 12 × 5 = 120 + 60 = 180. Essa ideia se chama [[propriedade distributiva]] e é a mesma que você vai usar mais tarde na álgebra.",
+      "Na divisão, confira sempre com a multiplicação: dividendo = divisor × quociente + resto. Em 47 ÷ 5 dá 9 e sobra 2, porque 5 × 9 + 2 = 47. O resto precisa ser sempre menor que o divisor."
     ]
   },
   {
@@ -159,7 +161,8 @@
       }
     ],
     "leia_mais": [
-      "Porcentagem significa \"por cem\". Toda taxa percentual pode ser escrita como fração de denominador 100 ou como número decimal (ex.: 25% = 25/100 = 0,25), o que facilita calcular descontos, acréscimos e juros rapidamente."
+      "Os números negativos aparecem no termômetro, no saldo bancário e na altitude abaixo do nível do mar. Na reta numérica, somar um positivo é andar para a direita e somar um negativo é andar para a esquerda.",
+      "Subtrair um número é o mesmo que somar o seu [[oposto]]: 5 − (−3) = 5 + 3 = 8. Pense na temperatura: de −3 °C para 5 °C, ela subiu 8 graus."
     ]
   },
   {
@@ -212,7 +215,8 @@
       }
     ],
     "leia_mais": [
-      "Porcentagem significa \"por cem\". Toda taxa percentual pode ser escrita como fração de denominador 100 ou como número decimal (ex.: 25% = 25/100 = 0,25), o que facilita calcular descontos, acréscimos e juros rapidamente."
+      "A regra dos sinais na multiplicação vem de uma ideia simples: multiplicar por −1 troca o número de lado na reta. Trocar de lado duas vezes devolve ao lado de partida, por isso (−1) × (−1) = 1.",
+      "Atenção à potência: (−2)² = (−2) × (−2) = 4, mas −2² = −(2 × 2) = −4. O parêntese decide se o sinal também é elevado. Com expoente ímpar, a base negativa continua negativa: (−2)³ = −8."
     ]
   },
   {
@@ -268,7 +272,8 @@
       }
     ],
     "leia_mais": [
-      "Porcentagem significa \"por cem\". Toda taxa percentual pode ser escrita como fração de denominador 100 ou como número decimal (ex.: 25% = 25/100 = 0,25), o que facilita calcular descontos, acréscimos e juros rapidamente."
+      "A ordem das operações é um combinado mundial para que todos cheguem ao mesmo resultado: primeiro parênteses, depois potências e raízes, depois multiplicações e divisões (da esquerda para a direita) e, por fim, adições e subtrações.",
+      "Calculadoras simples fazem as contas na ordem em que você digita, então 2 + 3 × 4 pode aparecer como 20. A conta certa é 2 + 12 = [[14]]. Na dúvida, use parênteses para deixar a ordem clara."
     ]
   },
   {
@@ -322,7 +327,8 @@
       }
     ],
     "leia_mais": [
-      "Porcentagem significa \"por cem\". Toda taxa percentual pode ser escrita como fração de denominador 100 ou como número decimal (ex.: 25% = 25/100 = 0,25), o que facilita calcular descontos, acréscimos e juros rapidamente."
+      "Somar frações é como somar objetos: só dá para juntar o que é do mesmo tipo. Por isso, terços e quartos precisam virar a mesma unidade, os doze avos: <span class=\"frac\"><span>1</span><span>3</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>4</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>7</span><span>12</span></span>.",
+      "O erro mais comum é somar os numeradores e também os denominadores: <span class=\"frac\"><span>1</span><span>2</span></span> + <span class=\"frac\"><span>1</span><span>2</span></span> daria <span class=\"frac\"><span>2</span><span>4</span></span>, que é só metade, e não o inteiro. Desconfie de todo resultado menor do que uma das parcelas."
     ]
   },
   {
@@ -375,7 +381,8 @@
       }
     ],
     "leia_mais": [
-      "Porcentagem significa \"por cem\". Toda taxa percentual pode ser escrita como fração de denominador 100 ou como número decimal (ex.: 25% = 25/100 = 0,25), o que facilita calcular descontos, acréscimos e juros rapidamente."
+      "Multiplicar por uma fração é calcular uma parte: <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span> é a metade de três quartos, ou seja, <span class=\"frac\"><span>3</span><span>8</span></span>. Por isso, multiplicar por uma fração menor que 1 deixa o número menor.",
+      "Dividir por uma fração é perguntar quantas vezes ela cabe: 3 ÷ <span class=\"frac\"><span>1</span><span>2</span></span> = 6, porque meio cabe seis vezes em 3. Daí vem a regra de multiplicar pelo [[inverso]]: 3 × <span class=\"frac\"><span>2</span><span>1</span></span> = 6."
     ]
   },
   {
@@ -428,7 +435,8 @@
       }
     ],
     "leia_mais": [
-      "Porcentagem significa \"por cem\". Toda taxa percentual pode ser escrita como fração de denominador 100 ou como número decimal (ex.: 25% = 25/100 = 0,25), o que facilita calcular descontos, acréscimos e juros rapidamente."
+      "Os decimais são frações de denominador 10, 100, 1000...: 0,25 = <span class=\"frac\"><span>25</span><span>100</span></span>. Por isso, no dinheiro, R$ 0,25 são 25 centavos de um real.",
+      "Antes de calcular, faça uma estimativa: 3,9 × 2,1 dá perto de 4 × 2 = 8. Se a conta der 81,9 ou 0,819, a vírgula está no lugar errado. Na multiplicação, o resultado tem tantas casas decimais quanto as dos dois fatores juntos."
     ]
   }
 ]

@@ -110,3 +110,11 @@ test('defeitos plantados no conteúdo 2027: gabarito trocado e questão com 3 al
   cx.escrever(arq, lista);
   falhou(cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']), new RegExp(`FALHA.*${q.id}`));
 });
+
+test('defeito plantado: o mesmo leia_mais em 3 lições faz o conferidor de teoria 2027 acusar', () => {
+  const arq = 'conteudo-2027/licoes/9N1.5.json';
+  const lista = cx.lerJson(arq);
+  for (const l of lista.slice(0, 3)) l.leia_mais = ['Texto colado no lugar errado.'];
+  cx.escrever(arq, lista);
+  falhou(cx.rodar(['ferramentas/conferir-teoria-2027.mjs']), /FALHA o mesmo "leia_mais" aparece em 3 lições/);
+});

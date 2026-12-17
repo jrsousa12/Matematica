@@ -91,3 +91,16 @@ export function conferirLicoes(licoes) {
   }
   return p;
 }
+
+// "leia_mais" igual em várias lições = texto colado no lugar errado (defeito de 13/12/2026, b01 a b10).
+// Devolve um aviso por texto repetido em `minimo` lições ou mais.
+export function leiaMaisRepetidos(licoes, minimo = 3) {
+  const grupos = new Map();
+  for (const l of licoes) {
+    if (!Array.isArray(l.leia_mais)) continue;
+    const chave = l.leia_mais.join('\n');
+    grupos.set(chave, [...(grupos.get(chave) ?? []), l.id]);
+  }
+  return [...grupos.values()].filter((ids) => ids.length >= minimo)
+    .map((ids) => `o mesmo "leia_mais" aparece em ${ids.length} lições (${ids.join(', ')}): cada lição precisa do seu`);
+}

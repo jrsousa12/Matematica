@@ -49,7 +49,8 @@
       }
     ],
     "leia_mais": [
-      "Uma função afim f(x) = ax + b cresce quando a > 0 e decresce quando a < 0. O número b mostra exatamente onde a reta cruza o eixo y, enquanto a indica a inclinação (taxa de variação)."
+      "Porcentagem significa \"por cem\". Toda taxa percentual pode ser escrita como fração de denominador 100 ou como número decimal (ex.: 25% = <span class=\"frac\"><span>25</span><span>100</span></span> = 0,25), o que facilita calcular descontos, acréscimos e juros rapidamente.",
+      "Cuidado com porcentagens seguidas: um aumento de 10% seguido de um desconto de 10% não volta ao preço inicial. R$ 100 sobe para R$ 110 e, com 10% de desconto, cai para R$ 99."
     ]
   }
 ]
