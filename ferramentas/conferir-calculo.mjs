@@ -25,4 +25,4 @@ if (cont.vf) console.log(`OK    ${cont.vf} de verdadeiro ou falso (sem conta: co
 if (cont.semConta) console.log(`OK    ${cont.semConta} de analise do erro, ordenar ou ligar pares (sem conta: conferir pela explicacao)`);
 if (cont.pendente.length) console.log(`AVISO ${cont.pendente.length} sem conferencia por conta (conferir a mao): ${cont.pendente.join(' ')}`);
 console.log(`OK    gabarito por letra: A ${letras.A}, B ${letras.B}, C ${letras.C}, D ${letras.D}`);
-process.exit(cont.falhas ? 1 : 0);
+process.exitCode = cont.falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê

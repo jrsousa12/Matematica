@@ -151,3 +151,10 @@ test('leia_mais (F4.6): lista de 1 a 8 parágrafos, até 350 palavras, destaque 
   assert.ok(conferirLicaoNova(lic, ctx).some((p) => p.includes('leia_mais')));
   assert.equal(conferirLicaoNova({ ...lic, leia_mais: ['ok'] }, ctx).some((p) => p.includes('leia_mais')), false);
 });
+
+test('juntar: migrar de novo guarda campo que entrou depois (ex.: leia_mais) e mantém as novas', () => {
+  const migradas = [{ id: 'b01', titulo: 'Novo título' }];
+  const existentes = [{ id: 'b01', titulo: 'Velho', leia_mais: ['texto'] }, { id: '9N1.5_l01', titulo: 'Nova' }];
+  const r = juntar(migradas, existentes, /^b\d{2}$/);
+  assert.deepEqual(r, [{ id: 'b01', titulo: 'Novo título', leia_mais: ['texto'] }, { id: '9N1.5_l01', titulo: 'Nova' }]);
+});

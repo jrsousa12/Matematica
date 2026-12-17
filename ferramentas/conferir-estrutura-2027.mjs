@@ -46,4 +46,4 @@ c.questoes.forEach((q) => { porTipo[q.tipo] = (porTipo[q.tipo] ?? 0) + 1; });
 const resumo = Object.entries(porTipo).map(([t, n]) => `${t} ${n}`).join(', ') || 'nenhuma';
 if (!falhas && !avisos) console.log(`OK     estrutura 2027: ${c.questoes.length} questões (${resumo}), ${c.licoes.length} lições, ${vistos.size} habilidades no índice`);
 console.log(falhas ? `\n${falhas} falha(s), ${avisos} aviso(s).` : avisos ? `\n${avisos} aviso(s).` : '\nTudo certo.');
-process.exit(falhas ? 1 : 0);
+process.exitCode = falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê

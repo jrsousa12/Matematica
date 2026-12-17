@@ -71,4 +71,4 @@ if (motoresVelhos.length) falha(`painel-professor-9ano/js/compartilhado/ diferen
 else ok('motores do painel (js/compartilhado/) iguais aos do app');
 
 console.log(falhas ? `\n${falhas} falha(s).` : '\nTudo certo.');
-process.exit(falhas ? 1 : 0);
+process.exitCode = falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê

@@ -40,10 +40,6 @@ export async function salvarSessaoAtual(sessao) {
   await definirConfig('sessao_atual', sessao);
 }
 
-export async function limparSessaoAtual() {
-  await definirConfig('sessao_atual', null);
-}
-
 // ---------- Historico ----------
 export async function listarRespostas() {
   return db.respostas.orderBy('respondida_em').toArray();

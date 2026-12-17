@@ -26,3 +26,12 @@ test('gabarito e formatos de questão', () => {
   assert.match(htmlQuestaoImpressa(vf, 1), /Verdadeiro/);
   assert.match(htmlQuestaoImpressa(num, 1), /Resposta: ____/);
 });
+
+test('folha impressa dos tipos novos: linhas, itens, pares e passos com espaço para responder', () => {
+  const html = (q) => htmlQuestaoImpressa({ id: 'x', enunciado: 'E', ...q }, 1);
+  assert.match(html({ tipo: 'analise_erro', linhas: ['2x = 6', 'x = 4'] }), /<li>2x = 6<\/li><li>x = 4<\/li>/);
+  assert.match(html({ tipo: 'ordenar', itens: ['b', 'a'], correta: ['a', 'b'] }), /<li>b<\/li><li>a<\/li>/);
+  assert.match(html({ tipo: 'ordenar', correta: ['a', 'b'] }), /<li>a<\/li><li>b<\/li>/);
+  assert.match(html({ tipo: 'ligar_pares', correta: [['2x', '4'], ['3x', '6']] }), /2x &nbsp;\|&nbsp; 3x/);
+  assert.match(html({ tipo: 'calculo_guiado', passos: ['Some', 'Divida'], correta: [1, 2] }), /<li>Some ____________<\/li>/);
+});

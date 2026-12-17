@@ -48,4 +48,4 @@ for (const l of licoes) {
   writeFileSync(join(RAIZ, saida), fichaMd(l));
   console.log(`${p.length ? 'FALHA' : 'OK   '} lição ${l.id} (${l.telas.length} telas); ficha para revisar em ${saida}`);
 }
-process.exit(falhas ? 1 : 0);
+process.exitCode = falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê

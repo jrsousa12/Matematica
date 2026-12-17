@@ -106,12 +106,6 @@ export function marcarCorrecao(container, q, bruto, correta, certa) {
   if (!correta) container.querySelector(`.alternativa[data-valor="${bruto}"]`)?.classList.add('alternativa--errada');
 }
 
-function motivo(q, r, bruto) {
-  if (['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo) && r.motivo) return `<p class="pequeno"><strong>Por que a ${bruto} está errada:</strong> ${r.motivo}</p>`;
-  if (q.tipo === 'numerica' && r.motivo) return `<p class="pequeno">${r.motivo}</p>`;
-  return '';
-}
-
 // F10.9: "Fonte" recolhida, para quem quer saber de onde veio a questão (só na correção, nunca em prova).
 const htmlFonte = (q) => {
   const t = textoFonte(q);

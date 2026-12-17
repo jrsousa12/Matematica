@@ -88,10 +88,6 @@ export function restaurarAluno(ra, dados) {
   });
 }
 
-export function listarAlunos() {
-  return db.alunos.orderBy('nome').toArray();
-}
-
 // Lê a base inteira, agrupada por RA, para o painel calcular métricas.
 export async function lerBase() {
   const [alunos, progresso, exportLog, liberacao, ...listas] = await Promise.all([

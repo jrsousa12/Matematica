@@ -68,4 +68,4 @@ if (!existsSync(ARQ_CATALOGO) || readFileSync(ARQ_CATALOGO, 'utf8') !== gerarCat
 } else ok('catálogo FIGURAS.md em dia');
 
 console.log(falhas ? `\n${falhas} falha(s), ${avisos} aviso(s).` : `\nTudo certo (${avisos} aviso(s)).`);
-process.exit(falhas ? 1 : 0);
+process.exitCode = falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê

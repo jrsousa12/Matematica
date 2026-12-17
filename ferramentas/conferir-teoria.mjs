@@ -76,4 +76,4 @@ for (const b of blocos) {
 const idsLicao = new Set(licoes.map((l) => l.bloco_id));
 licoes.forEach((l) => { if (!blocos.some((b) => b.id === l.bloco_id)) falha(`lição de bloco inexistente (${l.bloco_id})`); });
 console.log(`${falhas ? 'FALHA' : 'OK   '} padrão da especificação: ${blocos.length} blocos, ${idsLicao.size} lições, ${questoes.length} questões (${falhas} fora do padrão, ${avisos} avisos)`);
-process.exit(falhas ? 1 : 0);
+process.exitCode = falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê

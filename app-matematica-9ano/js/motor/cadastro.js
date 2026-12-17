@@ -21,9 +21,10 @@ export function normalizarCodigo(codigo) {
   return String(codigo || '').trim().toUpperCase().replace(/\s+/g, '');
 }
 
-export function validarCadastro({ codigo, nome, ra, aceite }, codigoTurma) {
+// exigir: os dois interruptores acima (o padrão); os testes conferem também com eles ligados.
+export function validarCadastro({ codigo, nome, ra, aceite }, codigoTurma, exigir = { ra: EXIGIR_RA, codigo: EXIGIR_CODIGO_TURMA }) {
   const erros = {};
-  if (EXIGIR_CODIGO_TURMA) {
+  if (exigir.codigo) {
     if (!normalizarCodigo(codigo)) erros.codigo = 'Informe o código da turma.';
     else if (normalizarCodigo(codigo) !== normalizarCodigo(codigoTurma)) {
       erros.codigo = 'Código de turma não encontrado. Confira com o professor.';
@@ -32,7 +33,7 @@ export function validarCadastro({ codigo, nome, ra, aceite }, codigoTurma) {
   const nomeLimpo = String(nome || '').trim().replace(/\s+/g, ' ');
   if (nomeLimpo.length < 3) erros.nome = 'Digite seu nome (pelo menos 3 letras).';
   let raLimpo = String(ra || '').trim().replace(/\s+/g, '');
-  if (EXIGIR_RA) {
+  if (exigir.ra) {
     if (!/^[0-9A-Za-z-]{4,20}$/.test(raLimpo)) erros.ra = 'O RA deve ter de 4 a 20 letras ou números.';
   } else raLimpo = gerarCodigoAluno();
   if (!aceite) erros.aceite = 'É preciso confirmar a leitura do aviso.';

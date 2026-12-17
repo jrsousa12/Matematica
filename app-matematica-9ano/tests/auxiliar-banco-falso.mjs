@@ -12,6 +12,12 @@ class Tabela {
   async clear() { this.linhas.clear(); }
   async count() { return this.linhas.size; }
   async toArray() { return [...this.linhas.values()].map((r) => structuredClone(r)); }
+  where(campo) {
+    const tabela = this;
+    return { noneOf: (lista) => ({ async delete() {
+      for (const [k, r] of tabela.linhas) if (!lista.includes(r[campo])) tabela.linhas.delete(k);
+    } }) };
+  }
   orderBy(campo) {
     const tabela = this;
     return { async toArray() { return (await tabela.toArray()).sort((a, b) => (a[campo] > b[campo] ? 1 : a[campo] < b[campo] ? -1 : 0)); } };
@@ -23,10 +29,12 @@ class DexieFalso {
   version() {
     return { stores: (spec) => {
       for (const [nome, indices] of Object.entries(spec)) {
+        if (indices === null) { delete this.tabelas[nome]; delete this[nome]; continue; } // Dexie: null apaga a tabela
         const primeiro = indices.split(',')[0].trim();
         const tabela = new Tabela(primeiro.replace('++', ''), primeiro.startsWith('++'));
         this.tabelas[nome] = tabela; this[nome] = tabela;
       }
+      return { upgrade: () => ({}) }; // a conversão entre versões fica para os testes no navegador
     } };
   }
   async transaction(_modo, _tabelas, fn) { return fn(); }

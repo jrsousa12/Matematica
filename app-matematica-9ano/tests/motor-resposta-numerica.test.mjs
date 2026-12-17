@@ -44,3 +44,7 @@ test('mostra o motivo do erro previsto e avisa quando não leu', () => {
   assert.deepEqual(conferirNumerica('5', q), { lida: true, certa: false, motivo: '' });
   assert.equal(conferirNumerica('um quarto', q).lida, false);
 });
+
+test('forma pedida desconhecida nunca vale como certa', () => {
+  assert.equal(conferirNumerica('3', { resposta: '3', forma: 'outra' }).certa, false);
+});

@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { contarAcertos, cartasDesbloqueadas, cartasNovas, proximaCarta } from '../js/motor/cartas.js';
+import { contarAcertos, cartasDesbloqueadas, cartasNovas, proximaCarta, rankingAparelho } from '../js/motor/cartas.js';
 import { EMBLEMAS_DISPONIVEIS } from '../js/ui/cartas-svg.js';
 
 const { cartas } = JSON.parse(readFileSync(new URL('../js/data/cartas.json', import.meta.url), 'utf8'));
@@ -37,4 +37,28 @@ test('cartasNovas: só as metas cruzadas nesta sessão', () => {
 test('proximaCarta diz quantos faltam e some com todas', () => {
   assert.deepEqual({ id: proximaCarta(cartas, 7).carta.id, faltam: proximaCarta(cartas, 7).faltam }, { id: 'c01', faltam: 3 });
   assert.equal(proximaCarta(cartas, 1000), null);
+});
+
+test('rankingAparelho: 5 melhores por XP, 3 melhores aproveitamentos (só sessões de 5+ questões)', () => {
+  const sessoes = [
+    { id: 1, xp_ganho: 10, acertos: 5, total: 5, data: 'a' },
+    { id: 2, xp_ganho: 40, acertos: 2, total: 4, data: 'b' },
+    { id: 3, xp_ganho: 30, acertos: 9, total: 10, data: 'c' },
+    { id: 4, xp_ganho: 20, acertos: 10, total: 10, data: 'd' },
+    { id: 5, xp_ganho: 5, acertos: 4, total: 5, data: 'e' },
+    { id: 6, xp_ganho: 1, acertos: 3, total: 4, data: 'f' },
+    { id: 7, xp_ganho: 0, acertos: 5, total: 5, data: 'g' }
+  ];
+  const r = rankingAparelho(sessoes, { xp_total: 300, streak_recorde: 7 }, { acertos: 12 });
+  assert.deepEqual(r.topXp.map((s) => s.id), [2, 3, 4, 1, 5]);
+  assert.deepEqual(r.melhorPct.map((s) => s.id), [4, 1, 7]);
+  assert.equal(r.melhorPct[0].pct, 100);
+  assert.equal(r.xpTotal, 300);
+  assert.equal(r.maiorSequencia, 7);
+  assert.equal(r.recordeRelampago, 12);
+});
+
+test('rankingAparelho: sem dados mostra zeros e listas vazias', () => {
+  const r = rankingAparelho();
+  assert.deepEqual(r, { xpTotal: 0, maiorSequencia: 0, recordeRelampago: 0, topXp: [], melhorPct: [] });
 });

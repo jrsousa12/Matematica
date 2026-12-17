@@ -47,3 +47,9 @@ test('detecta corrupção e arquivo que não é zip', () => {
   assert.throws(() => lerItem(z, listarZip(z)[0]), /corrompido/);
   assert.throws(() => listarZip(Buffer.from('isto não é um zip de verdade')), /Não é um arquivo .zip/);
 });
+
+test('método de compressão desconhecido é recusado com o nome do arquivo', () => {
+  const buf = zipSemCompressao([['a.txt', 'oi']]);
+  const [item] = listarZip(buf);
+  assert.throws(() => lerItem(buf, { ...item, metodo: 12 }), /Método de compressão 12 de "a\.txt" não suportado/);
+});

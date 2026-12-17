@@ -17,3 +17,8 @@ test('visual desconhecido usa a Constelação', () => {
   assert.equal(lerVisual(), VISUAL_PADRAO);
   assert.equal(gravarVisual('ilhas'), 'ceu');
 });
+
+test('aviso dos visuais novos: sem localStorage (bloqueado ou ausente) não aparece', async () => {
+  const { mostrarAvisoVisuais } = await import('../js/db/preferencias.js');
+  assert.equal(mostrarAvisoVisuais(), false);
+});

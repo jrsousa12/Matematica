@@ -72,23 +72,7 @@ export async function renderizar(el) {
       if (!confirm('Desfazer o último lote? Os alunos voltarão ao estado anterior à importação.')) return;
       const r = await desfazerUltimoLote();
       $('relatorio').innerHTML = `<p role="status" class="cartao">${esc(r.mensagem)}</p>`;
-      const cardLink = document.createElement('section');
-  cardLink.className = 'cartao';
-  cardLink.innerHTML = `<h2>Ler relatório por link (F11.2)</h2><p class="suave">Cole o link #r=... enviado pelo aluno pelo WhatsApp.</p>
-    <div class="filtros"><input id="link-rel" type="text" placeholder="Cole o link aqui" style="min-width:260px;">
-    <button type="button" class="botao" id="ler-link-rel">Ler link</button></div><div id="res-link-rel"></div>`;
-  el.appendChild(cardLink);
-  const mostrarLink = (txt) => {
-    try {
-      const d = decodificarRelatorio(txt);
-      if (!d) return;
-      const pct = d.questoes ? Math.round((d.acertos / d.questoes) * 100) : 0;
-      cardLink.querySelector('#res-link-rel').innerHTML = `<p><strong>${esc(d.nome)}</strong> (${esc(d.turma)}) · ${d.xp} XP · ${d.questoes} questões (${pct}% certas) · ${d.streak} dias seguidos · ${esc(d.data)}</p>`;
-    } catch (err) { cardLink.querySelector('#res-link-rel').textContent = err.message; }
-  };
-  cardLink.querySelector('#ler-link-rel').addEventListener('click', () => mostrarLink(cardLink.querySelector('#link-rel').value));
-  if (location.href.includes('r=')) mostrarLink(location.href);
-  await atualizarRodape();
+      await atualizarRodape();
     };
   }
 
@@ -108,5 +92,23 @@ export async function renderizar(el) {
   zona.ondragleave = () => zona.classList.remove('dropzone--ativa');
   zona.ondrop = (e) => { e.preventDefault(); zona.classList.remove('dropzone--ativa'); importar(e.dataTransfer.files); };
   zona.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); $('arquivos').click(); } };
+
+  // F11.2: relatório que o aluno mandou por link (#r=...), colado aqui ou aberto direto pelo endereço.
+  const cardLink = document.createElement('section');
+  cardLink.className = 'cartao';
+  cardLink.innerHTML = `<h2>Ler relatório por link (F11.2)</h2><p class="suave">Cole o link #r=... enviado pelo aluno pelo WhatsApp.</p>
+    <div class="filtros"><input id="link-rel" type="text" placeholder="Cole o link aqui" style="min-width:260px;">
+    <button type="button" class="botao" id="ler-link-rel">Ler link</button></div><div id="res-link-rel"></div>`;
+  el.appendChild(cardLink);
+  const mostrarLink = (txt) => {
+    try {
+      const d = decodificarRelatorio(txt);
+      if (!d) return;
+      const pct = d.questoes ? Math.round((d.acertos / d.questoes) * 100) : 0;
+      cardLink.querySelector('#res-link-rel').innerHTML = `<p><strong>${esc(d.nome)}</strong> (${esc(d.turma)}) · ${d.xp} XP · ${d.questoes} questões (${pct}% certas) · ${d.streak} dias seguidos · ${esc(d.data)}</p>`;
+    } catch (err) { cardLink.querySelector('#res-link-rel').textContent = err.message; }
+  };
+  cardLink.querySelector('#ler-link-rel').addEventListener('click', () => mostrarLink(cardLink.querySelector('#link-rel').value));
+  if (location.href.includes('r=')) mostrarLink(location.href);
   await atualizarRodape();
 }

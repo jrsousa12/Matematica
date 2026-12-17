@@ -43,6 +43,13 @@ await P.responderSessao(() => false);
 await page.waitForSelector('.tela-ceu');
 ok((await page.locator('[data-carta-nova]').count()) === 0, 'missão sem acertos: nenhum aviso de carta');
 
+// Recordes no aparelho (F7.4): mostra a sessão gravada e o recorde de 60 s.
+await P.gravar('sessoes', [{ id: 'rk1', data: '2027-03-01T10:00:00-03:00', tipo: 'missao', bloco_id: 1, xp_ganho: 45, acertos: 9, total: 10 }]);
+await P.gravar('config', [{ key: 'recorde_relampago', value: { acertos: 14 } }]);
+await P.abrir('#/ranking');
+ok(/\+45 XP · 9\/10 acertos/.test(await page.textContent('.pilha')) && /90%/.test(await page.textContent('.pilha')), 'recordes: mostra a sessão com XP e aproveitamento');
+ok(/14/.test(await page.textContent('.indicadores')), 'recordes: mostra o recorde de 60 segundos');
+
 ok(P.erros.length === 0, `sem erros no console${P.erros.length ? ': ' + P.erros[0] : ''}`);
 await browser.close();
 process.exit(estado.falhas ? 1 : 0);

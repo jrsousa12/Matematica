@@ -46,4 +46,4 @@ for (const [hab, qs] of grupos) {
 
 const provisorias = c.licoes.filter((l) => l.provisoria).length;
 console.log(`${falhas ? 'FALHA' : 'OK   '} padrão da especificação 2027: ${grupos.size} habilidades com questões, ${c.questoes.length} questões, ${c.licoes.length} lições (${provisorias} provisórias); ${falhas} fora do padrão, ${avisos} avisos`);
-process.exit(falhas ? 1 : 0);
+process.exitCode = falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê
