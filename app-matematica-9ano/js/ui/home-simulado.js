@@ -37,9 +37,10 @@ export function cardCodigo(r) {
 
 export function ligarSimulados(container, navegar) {
   container.querySelector('[data-simulado="mini"]')?.addEventListener('click', async (e) => {
-    e.currentTarget.disabled = true;
+    const botao = e.currentTarget; // depois do await, currentTarget vira null
+    botao.disabled = true;
     if (await iniciarMiniSimulado()) navegar('pratica');
-    else { toast('Não há questões disponíveis agora.'); e.currentTarget.disabled = false; }
+    else { toast('Não há questões disponíveis agora.'); botao.disabled = false; }
   });
   container.querySelector('#form-simulado')?.addEventListener('submit', async (e) => {
     e.preventDefault();

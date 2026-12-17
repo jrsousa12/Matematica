@@ -42,7 +42,8 @@ ok(await page.locator('.ordenar button:not(:disabled)').count() === 0, 'ordenar:
 await rodar({ ...ord, id: 'e_ord2', correta: ['a', 'b', 'c'] });
 const antes = await page.$$eval('.ordenar__item', (l) => l.map((x) => x.dataset.val));
 ok(antes.join() !== 'a,b,c', 'ordenar: não começa na ordem certa');
-for (let i = 0; i < 6; i += 1) {
+await page.locator('.ordenar__item').first().locator('[data-dir="1"]').click(); // descer também funciona
+for (let i = 0; i < 8; i += 1) {
   const pos = await page.$$eval('.ordenar__item', (l) => l.map((x) => x.dataset.val));
   if (pos.join() === 'a,b,c') break;
   const j = pos.findIndex((v, k) => v !== 'abc'[k]);

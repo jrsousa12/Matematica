@@ -89,6 +89,13 @@ ok((await page.textContent('#pausar')) === 'Continuar', 'o botão vira "Continua
 await page.click('#pausar');
 await page.waitForTimeout(300);
 ok(await page.locator('.card--questao.oculto').count() === 0, 'continuar mostra a questão de novo');
+await page.evaluate(() => { Object.defineProperty(document, 'hidden', { configurable: true, get: () => true });
+  document.dispatchEvent(new Event('visibilitychange')); });
+await page.waitForTimeout(300);
+ok((await page.textContent('#pausar')) === 'Continuar', 'sair do app (tela escondida) pausa sozinho');
+await page.evaluate(() => { delete document.hidden; });
+await page.click('#pausar');
+await page.waitForTimeout(300);
 await page.clock.setFixedTime(new Date('2027-03-05T10:02:00-03:00')); // passa o tempo
 await page.waitForSelector('text=Novo recorde', { timeout: 5000 });
 ok(true, 'acabou o tempo: abre o resultado com o recorde novo');
