@@ -85,3 +85,9 @@ test('tipos novos: o aluno fictício responde e a resposta bate com o acerto', (
   assert.equal(validar(s).ok, true);
   assert.ok(s.respostas.some((r) => novos.includes(r.tipo)), 'nenhuma resposta de tipo novo no arquivo');
 });
+
+test('sorteio dos distratores: sorteio no limite (1) cai na última resposta com peso', () => {
+  const q = lerConteudo().questoes.find((x) => x.tipo === 'multipla_escolha');
+  const comPeso = pesosDosErros(q).filter(([, p]) => p > 0);
+  assert.equal(escolherResposta(q, false, () => 1), comPeso[comPeso.length - 1][0]);
+});

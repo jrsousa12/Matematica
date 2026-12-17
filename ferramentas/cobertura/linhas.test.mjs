@@ -44,3 +44,7 @@ test('faixasDe agrupa números seguidos', () => {
   assert.equal(faixasDe([1, 2, 3, 7, 9, 10]), '1-3 7 9-10');
   assert.equal(faixasDe([]), '');
 });
+
+test('comentário de bloco fechado na mesma linha, com código depois, conta como código', () => {
+  assert.deepEqual([...linhasDeCodigo('/* só comentário */\n/* nota */ const a = 1;\n')], [2]);
+});

@@ -16,8 +16,6 @@ const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const APP = join(RAIZ, 'app-matematica-9ano');
 const LIMITE_IDEAL = 250;
 const LIMITE = 300;
-// Arquivos acima do limite com decisão pendente do dono (viram AVISO, não FALHA).
-const EXCECOES = {};
 const IGNORAR = new Set(['vendor', 'node_modules', '.git', 'saida', 'data']);
 
 let falhas = 0;
@@ -40,10 +38,9 @@ function verificarTamanho() {
   arquivos.forEach((f) => {
     const rel = relative(RAIZ, f);
     const linhas = readFileSync(f, 'utf8').split('\n').length - 1;
-    if (linhas > LIMITE) {
+    if (linhas > LIMITE) {   // sem exceções (CLAUDE.md, protocolo-token): acima do limite é sempre FALHA
       grandes += 1;
-      if (EXCECOES[rel]) aviso(`${rel}: ${linhas} linhas (${EXCECOES[rel]})`);
-      else falha(`${rel}: ${linhas} linhas (limite ${LIMITE})`);
+      falha(`${rel}: ${linhas} linhas (limite ${LIMITE})`);
     } else if (linhas > LIMITE_IDEAL) {
       aviso(`${rel}: ${linhas} linhas (perto do limite)`);
     }

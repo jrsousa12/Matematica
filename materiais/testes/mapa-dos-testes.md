@@ -84,7 +84,7 @@ Uma etapa por vez, na ordem do maior buraco; cada uma vai para o `teste` com o `
 | Ordem | Etapa | O que entrega | Linhas sem teste no início | Modelo |
 | :---: | :--- | :--- | ---: | :--- |
 | 9 ✅ 17/12 | **T7 Motor dos 100%** | `antes-do-main.mjs` mede a cobertura junto com a suíte e exige 100%; `lacunas.mjs` lista cada linha que falta, com o texto; a medição passa a contar o lado do Node dos testes de ponta a ponta; base do portão regravada. | — | Opus |
-| 10 | **T8 Ferramentas de linha de comando** | Motor de teste que roda cada comando de "Comandos úteis" numa cópia do repositório e confere a saída, inclusive com um defeito de propósito (o conferidor precisa acusar): `verificar`, os `conferir-*`, `buscar`, geradores, `simulador`, figuras, documentos, cobertura. | ~1.530 | Sonnet |
+| 10 ✅ 17/12 | **T8 Ferramentas de linha de comando** | Motor de teste que roda cada comando de "Comandos úteis" numa cópia do repositório e confere a saída, inclusive com um defeito de propósito (o conferidor precisa acusar): `verificar`, os `conferir-*`, `buscar`, geradores, `simulador`, figuras, documentos, cobertura. | ~1.530 | Sonnet |
 | 11 | **T9 App: figuras e regras** | Unitários dos moldes (`moldes-solidos`, `moldes-planificacao`, `moldes-geometria`...) e dos ramos que faltam em `js/motor/` e `js/db/`. | ~130 | Sonnet |
 | 12 | **T10 App: telas** | Ponta a ponta dos ramos que faltam (Perfil: falha ao baixar e compartilhar; aparelho, início, resultado, jogos, Loja, zerar...). | ~120 | Sonnet |
 | 13 | **T11 Painel** | Ponta a ponta e unitários dos ramos que faltam (aviso de versão, Configurações, exportar, liberação, banco, importação 1.0). | ~80 | Sonnet |

@@ -103,6 +103,14 @@ function arquivoDaUrl(url) {
 
 // Lê as medições guardadas: { caminho -> [lista de funções do V8] } para unitários e ponta a ponta.
 // Testes que rodam numa cópia do repositório (pasta temporária mat9-caixa-*) contam para o arquivo de verdade.
+// A medição do Node traz sempre o arquivo inteiro (o trecho de fora tem o tamanho do texto). Se o tamanho não bate com o
+// arquivo de verdade, ela veio de uma versão trocada numa caixa de teste (comando falso) ou de um arquivo que mudou: descarta.
+const tamanhos = new Map();
+export function mesmoArquivo(funcoes, caminho) {
+  if (!tamanhos.has(caminho)) tamanhos.set(caminho, existsSync(caminho) ? readFileSync(caminho, 'utf8').length : -1);
+  const fim = Math.max(0, ...funcoes.flatMap((f) => (f.ranges || []).map((r) => r.endOffset)));
+  return fim === tamanhos.get(caminho);
+}
 const deCaixa = (caminho) => caminho.replace(/^.*\/mat9-caixa-[^/]+\//, `${RAIZ}/`);
 
 export function lerMedicoes() {
@@ -112,7 +120,9 @@ export function lerMedicoes() {
   const lerNode = (pasta, mapa) => {
     for (const arq of listar(pasta, (n) => n.endsWith('.json'))) {
       for (const s of JSON.parse(readFileSync(arq, 'utf8')).result || []) {
-        if (s.url.startsWith('file:')) juntar(mapa, deCaixa(fileURLToPath(s.url)), s.functions);
+        if (!s.url.startsWith('file:')) continue;
+        const caminho = deCaixa(fileURLToPath(s.url));
+        if (mesmoArquivo(s.functions, caminho)) juntar(mapa, caminho, s.functions);
       }
     }
   };

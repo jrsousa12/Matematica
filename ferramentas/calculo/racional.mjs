@@ -17,7 +17,6 @@ export class Q {
   neg() { return new Q(-this.n, this.d); }
   igual(o) { return this.n === o.n && this.d === o.d; }
   toString() { return this.d === 1n ? String(this.n) : `${this.n}/${this.d}`; }
-  paraNumero() { return Number(this.n) / Number(this.d); }
 }
 
 // "46,25" -> 4625/100 ; "1.250" -> 1250 (ponto so como separador de milhar).

@@ -78,3 +78,15 @@ test('distratores: análise do erro conta linhas; ordenar compara com a lista gr
   assert.equal(ana.maisEscolhido.resposta, '1');
   assert.equal(ord.certas, 7);
 });
+
+test('tipo que não é dos novos não ganha linhas extras na ficha', () => {
+  assert.deepEqual(linhasTipoNovo({ tipo: 'multipla_escolha' }, (t) => t), []);
+});
+
+test('"conta" guardada na questão que não é uma conta vira erro dizendo o motivo', () => {
+  const cont = { auto: 0, manual: 0, lida: 0, vf: 0, pendente: [], repetidas: [], falhas: 0 };
+  const falhas = [];
+  conferirPorConta({ ...BONS.calculo_guiado, id: 'y', conta: '2 +* 3' }, { cont, falha: (q, m) => falhas.push(`${q.id}: ${m}`), detalhe: false });
+  assert.equal(falhas.length, 1);
+  assert.match(falhas[0], /^y: "conta" da questão inválida/);
+});

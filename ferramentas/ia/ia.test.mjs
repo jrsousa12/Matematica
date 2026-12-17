@@ -105,3 +105,18 @@ test('recepção: a conta do cálculo guiado vale para o último passo; conta er
   assert.equal(r.aceitas.length, 1);
   assert.match(r.recusadas[0].problemas.join(' '), /não dá a resposta/);
 });
+
+test('ficha do lote mostra numérica (resposta, forma e erros previstos), V/F e tipo novo', async () => {
+  const { fichaDoLote } = await import('./ficha.mjs');
+  const base = { dificuldade: 'facil', explicacao_acerto: 'Certo.', explicacao_erro: 'Reveja.' };
+  const aceitas = [
+    { ...base, id: 'n1', tipo: 'numerica', enunciado: 'Quanto é 1/2 + 1/4?', resposta: '3/4', forma: 'fracao_irredutivel', erros_previstos: [{ resposta: '2/6', motivo: 'Somou em cima e embaixo.' }] },
+    { ...base, id: 'v1', tipo: 'verdadeiro_falso', enunciado: '7 é primo.', correta: true },
+    { ...base, id: 'o1', tipo: 'ordenar', enunciado: 'Ordene.', itens: ['1', '2'], correta: ['1', '2'] },
+  ];
+  const texto = fichaDoLote({ lote: 'x', habilidade: '9N1.5', data: 'hoje', total: 3, avisosExtracao: [], aceitas, recusadas: [], avisos: [], avisosLote: [], limpar: (t) => t });
+  assert.match(texto, /Resposta: 3\/4 \(fracao_irredutivel\)/);
+  assert.match(texto, /Erro previsto 2\/6: Somou em cima e embaixo\./);
+  assert.match(texto, /Gabarito: verdadeiro/);
+  assert.match(texto, /Ordem certa: 1 → 2/);
+});
