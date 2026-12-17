@@ -3,9 +3,13 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.8.0';
+const VERSAO = 'painel-v1.9.0';
+// Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
+const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
+const CACHE = PREFIXO + VERSAO;
 
 const ARQUIVOS = [
+  'js/util/ambiente.js',
   './',
   'css/componentes.css',
   'css/layout.css',
@@ -81,7 +85,7 @@ const ARQUIVOS = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(VERSAO)
+    caches.open(CACHE)
       .then((cache) => cache.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'reload' }))))
       .then(() => self.skipWaiting())
   );
@@ -95,7 +99,7 @@ self.addEventListener('message', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((chaves) => Promise.all(chaves.filter((c) => c !== VERSAO).map((c) => caches.delete(c))))
+      .then((chaves) => Promise.all(chaves.filter((c) => c.startsWith(PREFIXO + 'painel-v') && c !== CACHE).map((c) => caches.delete(c))))
       .then(() => self.clients.claim())
   );
 });
@@ -108,7 +112,7 @@ function comLimite(promessa, ms) {
 }
 
 async function redePrimeiro(request) {
-  const cache = await caches.open(VERSAO);
+  const cache = await caches.open(CACHE);
   try {
     const resposta = await comLimite(fetch(request), 3000);
     if (resposta && resposta.ok) cache.put(request, resposta.clone());
@@ -122,10 +126,10 @@ async function redePrimeiro(request) {
 }
 
 async function cachePrimeiro(request) {
-  const salvo = await caches.match(request, { ignoreSearch: true });
+  const salvo = await (await caches.open(CACHE)).match(request, { ignoreSearch: true });
   if (salvo) return salvo;
   const resposta = await fetch(request);
-  if (resposta && resposta.ok) (await caches.open(VERSAO)).put(request, resposta.clone());
+  if (resposta && resposta.ok) (await caches.open(CACHE)).put(request, resposta.clone());
   return resposta;
 }
 

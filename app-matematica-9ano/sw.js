@@ -2,9 +2,13 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.39.0';
+const VERSAO = 'mat9-v1.39.1';
+// App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
+const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
+const CACHE = PREFIXO + VERSAO;
 
 const ARQUIVOS = [
+  'js/util/ambiente.js',
   './',
   'index.html',
   'manifest.webmanifest',
@@ -176,7 +180,7 @@ const ARQUIVOS = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(VERSAO)
+    caches.open(CACHE)
       .then((cache) => cache.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'reload' }))))
       .then(() => self.skipWaiting())
   );
@@ -188,7 +192,7 @@ self.addEventListener('message', (event) => {
 });
 
 // Notificação de versão nova (js/ui/notificacao-versao.js): só se o aluno ligou em Configurações.
-const CACHE_AVISOS = 'mat9-avisos';
+const CACHE_AVISOS = PREFIXO + 'mat9-avisos';
 
 async function querNotificacao() {
   try {
@@ -209,8 +213,9 @@ async function avisarVersaoNova() {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(caches.keys().then(async (chaves) => {
-    const eraAtualizacao = chaves.some((c) => c.startsWith('mat9-v') && c !== VERSAO);
-    await Promise.all(chaves.filter((c) => c !== VERSAO && c !== CACHE_AVISOS).map((c) => caches.delete(c)));
+    const minhas = chaves.filter((c) => c.startsWith(PREFIXO + 'mat9-v') && c !== CACHE); // versões antigas deste app
+    const eraAtualizacao = minhas.length > 0;
+    await Promise.all(minhas.map((c) => caches.delete(c)));
     await self.clients.claim();
     // Sem await: a notificação só sai com a versão nova já ativa; esperar aqui travaria a troca de versão.
     if (eraAtualizacao) avisarVersaoNova();
@@ -236,7 +241,7 @@ function comLimite(promessa, ms) {
 }
 
 async function redePrimeiro(request) {
-  const cache = await caches.open(VERSAO);
+  const cache = await caches.open(CACHE);
   try {
     const resposta = await comLimite(fetch(request), 3000);
     if (resposta && resposta.ok) cache.put(request, resposta.clone());
@@ -250,11 +255,11 @@ async function redePrimeiro(request) {
 }
 
 async function cachePrimeiro(request) {
-  const salvo = await caches.match(request, { ignoreSearch: true });
+  const salvo = await (await caches.open(CACHE)).match(request, { ignoreSearch: true });
   if (salvo) return salvo;
   const resposta = await fetch(request);
   if (resposta && resposta.ok && new URL(request.url).origin === self.location.origin) {
-    const cache = await caches.open(VERSAO);
+    const cache = await caches.open(CACHE);
     cache.put(request, resposta.clone());
   }
   return resposta;

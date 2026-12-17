@@ -2,8 +2,9 @@
 // Quando a versão nova assume, aparece uma faixa fixa com "Atualizar"; depois de atualizar (pelo botão ou ao
 // abrir o painel de novo), aparece uma vez "Painel atualizado para a versão X", com "Ok" para fechar.
 // Procura versão nova ao abrir, ao voltar para a aba e quando a internet volta.
+import { chave } from '../util/ambiente.js';
 
-const CHAVE = 'painel_versao_vista';
+const CHAVE = chave('painel_versao_vista');
 const curta = (v) => (v ? String(v).replace(/^.*-v/, '') : null); // 'painel-v1.3.2' vira '1.3.2'
 
 function perguntarVersao() {

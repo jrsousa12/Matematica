@@ -2,7 +2,7 @@
 // Instalar: no Android/computador usa o pedido do navegador (beforeinstallprompt); no iPhone/iPad mostra o passo a passo.
 // Some quando o app já está instalado. Na tela inicial, "Agora não" esconde o cartão por 7 dias; nas Configurações fica sempre.
 
-const CHAVE_DISPENSA = 'mat9_instalar_dispensa';
+const CHAVE_DISPENSA = chave('mat9_instalar_dispensa');
 const DIAS_SEM_INSISTIR = 7;
 let pedido = null; // evento guardado do navegador
 
@@ -11,6 +11,7 @@ const noIphone = () => /iphone|ipad|ipod/i.test(navigator.userAgent)
   || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 // Chamada no boot (js/app.js): guarda o pedido e tira os cartões quando o app é instalado.
+import { chave } from '../util/ambiente.js';
 export function captarPedidoDeInstalacao() {
   addEventListener('beforeinstallprompt', (ev) => {
     ev.preventDefault();
