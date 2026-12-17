@@ -36,6 +36,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 ## Decisões tomadas (não estão explícitas na especificação)
 
+- **Testes automatizados como regra (17/12/2026, professor):** toda funcionalidade nova que os testes não cobrem ganha teste antes de ir para o `teste`; a suíte inteira passa antes do `main`. Cobertura medida por `ferramentas/cobertura/` sem biblioteca nova: V8 do Node (`NODE_V8_COVERAGE`) nos unitários e `page.coverage` do Playwright nos de ponta a ponta; contam linhas de código (sem vazias e comentários) de `app/js`, `painel/js` (menos `compartilhado` e `data`) e `ferramentas`. Os testes de ponta a ponta importam o Chromium de `ferramentas/cobertura/navegador.mjs`.
+
 - **Nome dos conjuntos numéricos (17/12/2026):** nos textos, escrever sempre "números reais", "conjunto dos números reais", "conjunto dos naturais" etc.; nunca só "reais" (confunde com a moeda). "Reais" só quando for dinheiro (R$). Ex.: a habilidade 9N1.5 virou "Calcular as quatro operações com números reais".
 
 - **Lote do Gemini (16/12/2026, app 1.31.0):** 720 questões e 48 lições entram direto em `conteudo-2027/` (`fonte.tipo: ia`, sem `conta`), depois de conferir as contas à mão e corrigir texto, `dificuldade` e letras (swap da certa com a letra-alvo, só em questões sem alternativas dependentes de posição como "Ambas…" ou "Nenhuma…"; `explicacao_alternativas` remapeada). O professor pediu a adição sem passar pelo `aprovar-lote`; a revisão pedagógica fica pendente. Do zip só entraram `conteudo-2027/questoes/` e `licoes/`; o código do zip é mais velho que o do repositório e foi descartado.
