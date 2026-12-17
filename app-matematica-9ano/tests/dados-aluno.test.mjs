@@ -155,3 +155,17 @@ test('confirmar a exportação grava o registro e o evento', async () => {
   assert.equal(log.total_exportacoes, 1);
   assert.ok((await db.eventos.toArray()).some((e) => e.tipo === 'exportacao' && e.payload.meio === 'arquivo'));
 });
+
+test('sem internet ao abrir: segue com o conteúdo do banco; sem nada no banco, avisa o erro', async () => {
+  const { carregarConteudo } = await import('../js/db/seed.js');
+  const fetchOriginal = globalThis.fetch;
+  globalThis.fetch = async () => { throw new Error('sem rede'); };
+  try {
+    await db.questoes.put({ id: 'b01_q01', bloco_id: 'b01' }); // conteúdo antigo (blocos) já guardado no celular
+    assert.deepEqual(await carregarConteudo('1.0.0'), { atualizado: false });
+    await db.questoes.clear();
+    await assert.rejects(carregarConteudo('1.0.0'), /sem rede/);
+  } finally {
+    globalThis.fetch = fetchOriginal;
+  }
+});
