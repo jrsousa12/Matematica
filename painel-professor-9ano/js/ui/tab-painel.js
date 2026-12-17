@@ -10,6 +10,7 @@ import { carregarConteudo } from '../conteudo/carregar.js';
 import { formatarDiaBr, hoje } from '../util/datas.js';
 import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
 import { abrirModalAluno } from './modal-aluno.js';
+import { contarVisuais, NOMES_VISUAIS } from '../analytics/visuais.js';
 import { semanasDeRespostas, htmlGraficoSemanas } from './grafico-semanas.js';
 
 const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
@@ -25,7 +26,14 @@ function cartao(titulo, valor, detalhe, cor = '') {
     <strong class="resumo__valor">${valor}</strong><span class="suave resumo__detalhe">${detalhe}</span></div>`;
 }
 
-function htmlCards(r, config) {
+// Parte D do visual V6: quantos alunos usam cada visual (só os da turma filtrada).
+function cartaoVisuais(v) {
+  const partes = Object.entries(NOMES_VISUAIS).map(([id, nome]) => `${nome} ${v[id]}`);
+  if (v.sem) partes.push(`não informado ${v.sem}`);
+  return cartao('Visual da turma', v.maisUsado ? NOMES_VISUAIS[v.maisUsado] : '-', partes.join(', '), v.maisUsado ? '' : 'cinza');
+}
+
+function htmlCards(r, config, visuais) {
   const uso = r.sessoesPorSemana === null ? '-' : numeroBr(r.sessoesPorSemana, 1);
   const corUso = r.sessoesPorSemana === null ? 'cinza' : r.sessoesPorSemana >= config.meta_sessoes_semana ? 'verde' : 'amarelo';
   return `<div class="grade-resumo">
@@ -34,6 +42,7 @@ function htmlCards(r, config) {
     ${cartao('Acerto médio', r.acertoMedio === null ? '-' : `${r.acertoMedio}%`, 'respostas do período', r.acertoMedio === null ? 'cinza' : r.acertoMedio >= 60 ? 'verde' : 'amarelo')}
     ${cartao('Alunos em risco', r.emRisco, 'pelo menos 1 sinal de alerta', r.emRisco ? 'vermelho' : 'verde')}
     ${cartao('Exportação da semana', r.taxaExportacao === null ? '-' : `${r.taxaExportacao}%`, `${r.exportaram} de ${r.total} nos últimos 7 dias (meta ${META_EXPORTACAO}%)`, r.taxaExportacao === null ? 'cinza' : r.taxaExportacao >= META_EXPORTACAO ? 'verde' : 'amarelo')}
+    ${cartaoVisuais(visuais)}
   </div>`;
 }
 
@@ -99,7 +108,8 @@ export async function renderizar(el) {
       .filter((a) => !termo || a.nome.toLowerCase().includes(termo) || a.ra.includes(termo))
       .filter((a) => filtros.situacao === 'todos' || (filtros.situacao === 'ok') === (a.risco.nivel === 'ok'))
       .sort(ORDENS[filtros.ordem]);
-    el.querySelector('#cards').innerHTML = htmlCards(turma.resumo, config);
+    const ras = new Set(turma.alunos.map((a) => a.ra));
+    el.querySelector('#cards').innerHTML = htmlCards(turma.resumo, config, contarVisuais(base.filter((i) => ras.has(i.aluno.ra))));
     el.querySelector('#periodo').textContent =
       `Período: ${formatarDiaBr(turma.periodo.inicio)} a ${formatarDiaBr(turma.periodo.fim)}. Mostrando ${lista.length} de ${turma.alunos.length} alunos.`;
     const todasResp = base.flatMap((i) => i.respostas || []);

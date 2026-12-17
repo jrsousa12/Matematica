@@ -51,6 +51,19 @@ for (const esquema of ['light', 'dark']) {
   await P.abrir('#/visual'); await page.click('[data-vis="arquipelago"]');
   await page.reload(); await page.waitForTimeout(600);
   ok(await page.evaluate(() => document.documentElement.dataset.visual) === 'arquipelago', `${esquema}: a escolha continua ao reabrir o app`);
+  if (esquema === 'light') { // parte D: a exportação leva o visual e a troca de celular o devolve
+    await P.abrir('#/perfil'); await page.click('#exportar'); await page.waitForTimeout(300);
+    await page.click('[data-acao=mostrar]');
+    const json = await page.inputValue('#json-exportado');
+    ok(JSON.parse(json).preferencias?.visual === 'arquipelago', 'a exportação leva o visual escolhido');
+    const N = await novaPessoa(browser, '2027-02-16', { viewport: { width: 360, height: 740 } });
+    await N.abrir(); await N.page.click('#restaurar');
+    await N.page.fill('#texto-progresso', json); await N.page.click('[data-acao=restaurar]'); await N.page.waitForTimeout(800);
+    ok(await N.page.evaluate(() => document.documentElement.dataset.visual) === 'arquipelago', 'troca de celular: o celular novo abre com o mesmo visual');
+    await N.page.reload(); await N.page.waitForTimeout(600);
+    ok(await N.page.evaluate(() => document.documentElement.dataset.visual) === 'arquipelago', 'troca de celular: o visual continua ao reabrir');
+    await N.ctx.close();
+  }
   ok(P.erros.length === 0, `${esquema}: sem erros no console${P.erros.length ? ': ' + P.erros[0] : ''}`);
   await P.ctx.close();
 }

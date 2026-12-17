@@ -7,6 +7,7 @@ import { obterMeta } from '../db/seed.js';
 import { isoLocal, hoje } from '../util/datas.js';
 import { montarSnapshot2, SCHEMA_VERSION_2 } from './montador-2.js';
 import { montarLiberacao } from '../motor/liberacao.js';
+import { lerVisual, IDS_VISUAIS } from '../db/preferencias.js';
 
 export const SCHEMA_VERSION = SCHEMA_VERSION_2;
 
@@ -21,7 +22,7 @@ export async function gerarSnapshot() {
     perfil,
     progresso: estado.progresso,
     liberacao: montarLiberacao({ liberadas: estado.liberadas, calendario: estado.calendario, codigos: estado.codigos }),
-    preferencias,
+    preferencias: { ...(preferencias || {}), visual: lerVisual(IDS_VISUAIS) }, // visual: parte D do V6
     sessoes,
     respostas: estado.respostas,
     dominio: estado.dominio,

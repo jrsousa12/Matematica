@@ -9,6 +9,8 @@ import { somarDias, diferencaDias, parseDia, isoLocal } from '../app-matematica-
 import { dominioPorHabilidade } from '../painel-professor-9ano/js/import/conversor-1-para-2.js';
 import { criarRng } from './simulador.mjs';
 import { escolherResposta } from './distratores.mjs';
+// Visual do app (parte D do V6): pelo RA, sem gastar sorteio, para não mudar o resto dos alunos fictícios.
+const VISUAIS_FICTICIOS = ['ceu', 'ceu', 'caderno', 'arquipelago'];
 
 const sortear = (rng, lista) => lista[Math.floor(rng() * lista.length)];
 const AJUSTE = { facil: 0.12, media: 0, dificil: -0.18 };
@@ -134,7 +136,7 @@ export function simularAluno2({ perfil, inicio, fim, questoes, turma, versoes, r
       origem: 'calendario', calendario_versao: inicio, codigos: [],
       habilidades: liberadas.map((h, i) => ({ habilidade: h, desde: somarDias(inicio, 7 * i) }))
     },
-    preferencias: { leitura_voz: rngLetra() < 0.15, letra_grande: rngLetra() < 0.1 },
+    preferencias: { leitura_voz: rngLetra() < 0.15, letra_grande: rngLetra() < 0.1, visual: VISUAIS_FICTICIOS[(Number(perfil.ra) || 0) % 4] },
     sessoes, respostas, resumo, dominio, revisao, badges,
     log: { total_exportacoes: semanas - 1 }
   });

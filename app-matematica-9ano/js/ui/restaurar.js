@@ -3,6 +3,8 @@
 import { lerExportacao, paraBanco } from '../export/restaurar-2.js';
 import { listarHabilidades, restaurarProgresso } from '../db/hab-repo.js';
 import { abrirModal, esc } from './comum.js';
+import { gravarVisual, IDS_VISUAIS } from '../db/preferencias.js';
+import { aplicarVisual } from './visual.js';
 
 export function abrirRestauracao(navegar) {
   const { el, fechar } = abrirModal(`
@@ -39,6 +41,8 @@ export function abrirRestauracao(navegar) {
       e.target.disabled = false;
       return erro('Não foi possível restaurar. Tente de novo.');
     }
+    const visual = lido.snapshot.preferencias?.visual; // troca de celular: o celular novo abre com o visual de antes
+    if (IDS_VISUAIS.includes(visual)) aplicarVisual(gravarVisual(visual, IDS_VISUAIS));
     fechar();
     navegar('home');
   });

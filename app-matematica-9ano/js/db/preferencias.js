@@ -23,6 +23,7 @@ export function gravarLetra(valor) {
 // Visual do app (V6): 'ceu' (Constelação). 'caderno' e 'ilhas' entram na Etapa 2 (materiais/plano-visual-v6-escolha.md).
 const CHAVE_VISUAL = chave('mat9_visual');
 export const VISUAL_PADRAO = 'ceu';
+export const IDS_VISUAIS = ['ceu', 'caderno', 'arquipelago']; // os mesmos de VISUAIS em js/ui/visual.js
 
 export function lerVisual(disponiveis = [VISUAL_PADRAO]) {
   try {
