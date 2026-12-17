@@ -12,6 +12,12 @@ class Tabela {
   async clear() { this.linhas.clear(); }
   async count() { return this.linhas.size; }
   async toArray() { return [...this.linhas.values()].map((r) => structuredClone(r)); }
+  where(campo) {
+    const tabela = this;
+    return { noneOf: (lista) => ({ async delete() {
+      for (const [k, r] of tabela.linhas) if (!lista.includes(r[campo])) tabela.linhas.delete(k);
+    } }) };
+  }
   orderBy(campo) {
     const tabela = this;
     return { async toArray() { return (await tabela.toArray()).sort((a, b) => (a[campo] > b[campo] ? 1 : a[campo] < b[campo] ? -1 : 0)); } };
