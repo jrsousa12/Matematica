@@ -735,7 +735,7 @@
     "explicacao_alternativas": {
       "A": "8 é a raiz quadrada de +64.",
       "B": "(+4)³ = +64, e não −64.",
-      "D": "Raiz quadrada de negativo não existe nos reais, mas raiz cúbica de número negativo existe e é negativa."
+      "D": "Raiz quadrada de negativo não existe no conjunto dos números reais, mas raiz cúbica de número negativo existe e é negativa."
     },
     "uso": "pratica",
     "ativa": true,

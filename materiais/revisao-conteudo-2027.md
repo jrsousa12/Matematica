@@ -5,7 +5,7 @@ Marque `[x]` quando revisar e anote correções na linha "Obs.". Só aparecem as
 
 ## 1º bimestre
 
-### 9N1.5: Calcular as quatro operações com reais
+### 9N1.5: Calcular as quatro operações com números reais
 
 82 questões (29 fáceis, 33 médias, 20 difíceis), 8 lição(ões).
 
@@ -3633,7 +3633,7 @@ Obs.: ____________________
     - A) 8 (por que está errada: 8 é a raiz quadrada de +64.)
     - B) 4 (por que está errada: (+4)³ = +64, e não −64.)
     - C) −4  **(correta)**
-    - D) Não existe nos números reais (por que está errada: Raiz quadrada de negativo não existe nos reais, mas raiz cúbica de número negativo existe e é negativa.)
+    - D) Não existe nos números reais (por que está errada: Raiz quadrada de negativo não existe no conjunto dos números reais, mas raiz cúbica de número negativo existe e é negativa.)
     - Acerto: Correto! Como (−4) × (−4) × (−4) = −64, temos ∛(−64) = −4.
     - Erro: A resposta certa é −4. Na raiz cúbica (índice ímpar), o sinal negativo é mantido: (−4)³ = −64.
     - Obs.: ____________________
@@ -10055,7 +10055,7 @@ Obs.: ____________________
 
 - [ ] **9A1.8_q001** (múltipla escolha, fácil, fonte: ia) O gráfico de uma função afim f(x) = ax + b (com a ≠ 0) no plano cartesiano é sempre:
     - A) uma parábola. (por que está errada: A parábola é o gráfico da função quadrática (2º grau).)
-    - B) um conjunto de pontos isolados sem alinhamento. (por que está errada: Se a função está definida nos reais, todos os pontos formam uma reta contínua.)
+    - B) um conjunto de pontos isolados sem alinhamento. (por que está errada: Se a função está definida no conjunto dos números reais, todos os pontos formam uma reta contínua.)
     - C) uma circunferência. (por que está errada: A circunferência envolve x² + y².)
     - D) uma linha reta não paralela aos eixos.  **(correta)**
     - Acerto: Correto! Toda função do 1º grau (afim) com a ≠ 0 tem gráfico em linha reta inclinada (crescente se a > 0, decrescente se a < 0).

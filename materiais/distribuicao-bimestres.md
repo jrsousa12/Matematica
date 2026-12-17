@@ -20,7 +20,7 @@ Calendário **provisório** (o oficial de 2027 ainda não chegou): 4 bimestres d
 
 | Ordem | Habilidade | Questões que já existem |
 | :---: | :--- | :---: |
-| 1 | 9N1.5 Calcular as quatro operações com reais | 57 |
+| 1 | 9N1.5 Calcular as quatro operações com números reais | 57 |
 | 2 | 9N2.1 Problemas com as operações | 63 |
 | 3 | 9N1.1 Escrever racionais em algarismos ou por extenso | 1 |
 | 4 | 9N1.2 Compor e decompor decimais | 0 |
