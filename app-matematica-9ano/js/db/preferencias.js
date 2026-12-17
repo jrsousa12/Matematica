@@ -1,7 +1,8 @@
 // Preferências do aparelho (não do aluno): ficam no localStorage, não entram na exportação nem no backup.
 // Tamanho da letra ('normal', 'grande' ou 'maior'), escolhido no Perfil (js/ui/ajustes.js).
+import { chave } from '../util/ambiente.js';
 
-const CHAVE_LETRA = 'mat9_letra';
+const CHAVE_LETRA = chave('mat9_letra');
 export const TAMANHOS_LETRA = ['normal', 'grande', 'maior'];
 
 export function lerLetra() {
@@ -20,7 +21,7 @@ export function gravarLetra(valor) {
 }
 
 // Visual do app (V6): 'ceu' (Constelação). 'caderno' e 'ilhas' entram na Etapa 2 (materiais/plano-visual-v6-escolha.md).
-const CHAVE_VISUAL = 'mat9_visual';
+const CHAVE_VISUAL = chave('mat9_visual');
 export const VISUAL_PADRAO = 'ceu';
 
 export function lerVisual(disponiveis = [VISUAL_PADRAO]) {
@@ -42,13 +43,13 @@ export function gravarVisual(valor, disponiveis = [VISUAL_PADRAO]) {
 // notificação de versão nova (desligados).
 // Guardados como 'sim' ou 'nao' no aparelho; não entram na exportação.
 export const PREFERENCIAS = {
-  som: { chave: 'mat9_som', padrao: true },
-  vibracao: { chave: 'mat9_vibracao', padrao: true },
-  animacoes: { chave: 'mat9_animacoes', padrao: true },
-  contraste: { chave: 'mat9_contraste', padrao: false },
-  espacamento: { chave: 'mat9_espacamento', padrao: false }, // F2.2: mais espaço entre letras, palavras e linhas
-  lerSozinho: { chave: 'mat9_ler_sozinho', padrao: false }, // F2.1: lê o enunciado ao abrir a questão (nunca no simulado)
-  notificacao: { chave: 'mat9_notificacao', padrao: false } // versão nova por notificação (js/ui/notificacao-versao.js)
+  som: { chave: chave('mat9_som'), padrao: true },
+  vibracao: { chave: chave('mat9_vibracao'), padrao: true },
+  animacoes: { chave: chave('mat9_animacoes'), padrao: true },
+  contraste: { chave: chave('mat9_contraste'), padrao: false },
+  espacamento: { chave: chave('mat9_espacamento'), padrao: false }, // F2.2: mais espaço entre letras, palavras e linhas
+  lerSozinho: { chave: chave('mat9_ler_sozinho'), padrao: false }, // F2.1: lê o enunciado ao abrir a questão (nunca no simulado)
+  notificacao: { chave: chave('mat9_notificacao'), padrao: false } // versão nova por notificação (js/ui/notificacao-versao.js)
 };
 
 export function lerPreferencia(nome) {
@@ -67,7 +68,7 @@ export function gravarPreferencia(nome, ligado) {
 }
 
 // Tema (F1.2): 'auto' segue o celular (padrão), 'claro' ou 'escuro'. Vale para os 3 visuais (decisão de 12/12/2026).
-const CHAVE_TEMA = 'mat9_tema';
+const CHAVE_TEMA = chave('mat9_tema');
 export const TEMAS = ['auto', 'claro', 'escuro'];
 
 export function lerTema() {
@@ -87,9 +88,9 @@ export function gravarTema(valor) {
 
 // F2.1: nome da voz escolhida para "Ouvir o texto" ('' = a mais natural que o aparelho tiver).
 export function lerNomeVoz() {
-  try { return localStorage.getItem('mat9_voz') || ''; } catch { return ''; }
+  try { return localStorage.getItem(chave('mat9_voz')) || ''; } catch { return ''; }
 }
 
 export function gravarNomeVoz(nome) {
-  try { if (nome) localStorage.setItem('mat9_voz', nome); else localStorage.removeItem('mat9_voz'); } catch { /* sem armazenamento */ }
+  try { if (nome) localStorage.setItem(chave('mat9_voz'), nome); else localStorage.removeItem(chave('mat9_voz')); } catch { /* sem armazenamento */ }
 }

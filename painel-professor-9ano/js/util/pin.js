@@ -1,6 +1,7 @@
 // PIN opcional do painel (F11.1): guarda só o hash SHA-256 no aparelho (localStorage), nunca no Git.
+import { chave } from '../util/ambiente.js';
 
-const CHAVE = 'painel_pin_hash';
+const CHAVE = chave('painel_pin_hash');
 
 async function hashPin(pin) {
   const bytes = new TextEncoder().encode(String(pin).trim());

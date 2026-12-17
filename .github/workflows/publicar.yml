@@ -1,0 +1,58 @@
+# Publica os dois apps no GitHub Pages a cada envio para "main" ou "teste":
+#   main  -> endereço normal (app principal, dos alunos)
+#   teste -> mesmo endereço + /teste/ (app tester, só para o professor conferir antes de aprovar)
+# O tester tem banco, preferências e caches próprios (js/util/ambiente.js); aqui só muda o nome do ícone instalado.
+# Pré-requisito (uma vez, pelo professor): Settings > Pages > Source = "GitHub Actions". Ver materiais/app-tester.md.
+name: Publicar (principal e tester)
+
+on:
+  push:
+    branches: [main, teste]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Baixar o app principal (main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: principal
+      - name: Baixar o app tester (teste)
+        id: tester
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: teste
+          path: tester
+      - name: Montar o site
+        run: |
+          mkdir _site
+          rsync -a --exclude .git --exclude .github principal/ _site/
+          if [ -d tester/app-matematica-9ano ]; then
+            rsync -a --exclude .git --exclude .github tester/ _site/teste/
+            for m in _site/teste/app-matematica-9ano/manifest.webmanifest _site/teste/painel-professor-9ano/manifest.webmanifest; do
+              sed -i -E 's/"name": "([^"]*)"/"name": "\1 · TESTE"/; s/"short_name": "([^"]*)"/"short_name": "TESTE \1"/' "$m"
+            done
+          else
+            echo "Ramo teste ainda não existe: só o principal foi publicado."
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

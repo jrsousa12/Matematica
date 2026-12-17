@@ -3,8 +3,9 @@
 // (pelo botão ou ao abrir o app de novo), avisa uma vez: "App atualizado para a versão X".
 // Procura versão nova ao abrir o app, ao voltar para ele e quando a internet volta.
 import { toast } from './comum.js';
+import { chave } from '../util/ambiente.js';
 
-const CHAVE = 'mat9_versao_vista';
+const CHAVE = chave('mat9_versao_vista');
 const curta = (v) => (v ? String(v).replace(/^.*-v/, '') : null); // 'mat9-v1.7.1' vira '1.7.1'
 
 // Pergunta ao service worker que está no controle qual é a versão dele (VERSAO do sw.js).

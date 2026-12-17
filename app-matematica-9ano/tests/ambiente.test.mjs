@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { emTeste, chave } from '../js/util/ambiente.js';
+import * as painel from '../../painel-professor-9ano/js/util/ambiente.js';
+
+test('tester é reconhecido pelo /teste/ no endereço', () => {
+  assert.ok(emTeste('/Matematica/teste/app-matematica-9ano/index.html'));
+  assert.ok(!emTeste('/Matematica/app-matematica-9ano/index.html'));
+  assert.ok(!emTeste('/Matematica/testes/app/')); // só a pasta exata
+  assert.ok(painel.emTeste('/x/teste/painel-professor-9ano/'));
+});
+test('chaves do aparelho ganham prefixo só no tester', () => {
+  assert.equal(chave('mat9_visual', false), 'mat9_visual');
+  assert.equal(chave('mat9_visual', true), 'teste_mat9_visual');
+  assert.equal(painel.chave('painel_pin_hash', true), 'teste_painel_pin_hash');
+});

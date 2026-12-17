@@ -1,5 +1,7 @@
 /* Variáveis de design do painel. Cores semânticas: verde, amarelo, vermelho e cinza. */
 :root {
+  --teste-fundo: #b91c1c; /* faixa do app tester (/teste/); texto branco, contraste 6,5:1 */
+  --teste-texto: #ffffff;
   --cor-fundo: #f4f6fb;
   --cor-superficie: #ffffff;
   --cor-superficie-2: #eef1f8;

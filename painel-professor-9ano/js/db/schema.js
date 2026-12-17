@@ -1,9 +1,10 @@
 // Stores IndexedDB do painel (Dexie carregado globalmente via vendor/dexie.min.js).
 // Cada aluno é identificado pelo RA. Tabelas de dados do aluno têm chave composta [ra+...].
+import { EM_TESTE } from '../util/ambiente.js';
 
 /* global Dexie */
 
-export const db = new Dexie('painel_matematica_9ano');
+export const db = new Dexie(EM_TESTE ? 'painel_matematica_9ano_teste' : 'painel_matematica_9ano'); // tester: banco próprio
 
 db.version(1).stores({
   config: 'key',

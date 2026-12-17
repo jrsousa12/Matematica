@@ -5,8 +5,9 @@
 // mesmo com o app fechado (o Chrome decide quando; no iPhone não existe).
 // O service worker não lê o localStorage: a escolha também fica num cache pequeno ('mat9-avisos') que ele lê.
 import { lerPreferencia, gravarPreferencia } from '../db/preferencias.js';
+import { EM_TESTE } from '../util/ambiente.js';
 
-export const CACHE_AVISOS = 'mat9-avisos';
+export const CACHE_AVISOS = (EM_TESTE ? 'teste-' : '') + 'mat9-avisos'; // igual ao sw.js
 const ETIQUETA = 'procurar-versao';
 const UM_DIA = 24 * 60 * 60 * 1000;
 

@@ -13,6 +13,9 @@ import { aplicarTemaGuardado } from './db/loja-repo.js';
 import { observarRedeEAtualizacao } from './ui/estados.js';
 import { registrarComAvisoDeVersao } from './ui/aviso-versao.js';
 import { hoje } from './util/datas.js';
+import { marcarAmbiente } from './util/ambiente.js';
+
+marcarAmbiente(); // app tester (/teste/): faixa no topo e dados separados
 
 export const APP_VERSION = '1.5.0';
 

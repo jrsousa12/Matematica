@@ -12,6 +12,7 @@ import * as exportar from './ui/tab-exportar.js';
 import * as config from './ui/tab-config.js';
 import * as documentos from './ui/tab-documentos.js';
 import { esc } from './ui/comum.js';
+import { EM_TESTE } from './util/ambiente.js';
 
 const ABAS = {
   painel: { titulo: 'Painel', modulo: painel },
@@ -42,7 +43,7 @@ async function renderizar() {
     if (a.dataset.aba === nome) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   });
-  document.title = `${aba.titulo} · Painel do Professor`;
+  document.title = `${EM_TESTE ? 'TESTE · ' : ''}${aba.titulo} · Painel do Professor`;
   if (!aba.modulo) {
     el.innerHTML = `<h1>${esc(aba.titulo)}</h1><section class="cartao"><p class="suave">${esc(aba.aviso)}</p></section>`;
     return;

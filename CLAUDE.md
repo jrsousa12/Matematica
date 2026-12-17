@@ -14,6 +14,7 @@ Mapa do código, decisões já tomadas, formato do conteúdo e histórico estão
 - **Ao terminar uma parte:** atualize a tabela "Estado atual" e a lista "Próximos passos" do `HANDOFF.md`; registre qualquer decisão nova que não esteja na especificação em `REFERENCIA.md` (seção "Decisões").
 - **Conteúdo pedagógico** (lições e questões) é do professor-autor: proponha, mas não publique conteúdo sem revisão.
 - **Respostas em português.**
+- **App principal e app tester (desde 17/12/2026, `materiais/app-tester.md`):** o ramo `main` é o app principal (alunos) e o ramo `teste` é o app tester (endereço `/teste/`, faixa vermelha, banco, preferências e caches próprios via `js/util/ambiente.js`). Toda tarefa vai **primeiro para o `teste`**; só depois do "aprovado" do professor passa para o `main`. Nunca usar `localStorage`, banco ou cache com nome fixo: chaves com `chave()` de `js/util/ambiente.js`, caches com o `PREFIXO` do `sw.js`. Teste: `node tests/e2e-ambiente.mjs`.
 
 ## Para o ano que vem (não fazer agora)
 

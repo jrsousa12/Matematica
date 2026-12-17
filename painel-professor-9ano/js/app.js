@@ -4,6 +4,9 @@ import { garantirConfigPadrao, lerConfig } from './db/schema.js';
 import { iniciarRouter } from './router.js';
 import { registrarComAvisoDeVersao } from './ui/aviso-versao.js';
 import { pedirPinSeNecessario } from './util/pin.js';
+import { marcarAmbiente } from './util/ambiente.js';
+
+marcarAmbiente(); // painel tester (/teste/): faixa no topo e dados separados
 
 async function iniciar() {
   try {
