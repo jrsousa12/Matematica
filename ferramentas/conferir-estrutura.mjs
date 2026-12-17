@@ -68,4 +68,4 @@ posicoes.forEach((n, i) => {
 
 if (!falhas && !avisos) console.log(`OK     estrutura: ${questoes.length} questões, letras ${LETRAS.map((l) => `${l} ${letras[l]}`).join(', ')}`);
 console.log(falhas ? `\n${falhas} falha(s), ${avisos} aviso(s).` : avisos ? `\n${avisos} aviso(s).` : '\nTudo certo.');
-process.exit(falhas ? 1 : 0);
+process.exitCode = falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê

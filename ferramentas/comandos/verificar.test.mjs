@@ -70,5 +70,6 @@ test('cada defeito plantado aparece, e o verificar sai com erro', () => {
     /^FALHA +versões: +defeito/m, /^FALHA +estrutura: +defeito/m, /^FALHA +estrutura 2027: +defeito/m, /^FALHA +figuras: +defeito/m,
     /\d+ falha\(s\)\./,
   ];
-  for (const e of esperado) assert.match(r.saida, e);
+  const resumo = r.saida.split('\n').filter((l) => !/tinha teste/.test(l)).join('\n');
+  for (const e of esperado) assert.match(r.saida, e, `faltou ${e}\n${resumo}`);
 });

@@ -37,4 +37,4 @@ for (const [v, sec] of [['A', t.slice(i1, i2)], ['B', t.slice(i2, i3)]]) {
   if (Math.max(...Object.values(letras)) !== 5 || Math.min(...Object.values(letras)) !== 5) { avisos++; console.log(`AVISO versão ${v}: gabarito A ${letras.A}, B ${letras.B}, C ${letras.C}, D ${letras.D} (esperado 5 de cada)`); }
 }
 console.log(`${falhas ? 'FALHA' : 'OK   '} avaliação diagnóstica: ${conta} conferidas por conta, ${leitura} por leitura (de 40), ${falhas} falhas, ${avisos} avisos`);
-process.exit(falhas ? 1 : 0);
+process.exitCode = falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê

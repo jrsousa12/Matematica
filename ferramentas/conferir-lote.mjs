@@ -31,4 +31,4 @@ for (const q of qs) {
 }
 conferirConjunto(qs).forEach((a) => console.log(`AVISO ${a}`));
 console.log(falhas ? `\n${falhas} falha(s).` : `OK     ${qs.length} questões do lote ${lote} em ordem`);
-process.exit(falhas ? 1 : 0);
+process.exitCode = falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê
