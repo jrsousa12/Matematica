@@ -56,15 +56,21 @@ Ponta a ponta, por assunto: missão, desafio, exportação e revisão (`e2e-alun
 - O `sw.js` (modo offline e atualização) roda num processo à parte e não entra na conta; o comportamento dele é conferido por `e2e-offline`, `e2e-versao` e `e2e-instalavel`.
 - Arquivos de dados (`js/data/*.json`) não contam; quem confere são os conferidores do `verificar.mjs`.
 
-## 5. Por onde começar (ordem proposta)
+## 5. Sequência de execução
 
-Cada passo é uma tarefa pequena, com o "aprovado" do professor, e vai primeiro para o `teste`.
+Uma etapa por vez, nesta ordem; cada uma vai primeiro para o `teste` e só avança com o "aprovado" do professor.
+A ordem segue a lógica: primeiro o que **avisa** (portão e comando único), depois o que **mais dói se quebrar** (dados), depois o resto.
 
-1. **T1 Portão automático no `verificar.mjs`.** Guardar a cobertura de hoje como base (`ferramentas/cobertura/base.json`). A cada verificação: arquivo de código novo que nenhum teste executa = **FALHA**; pasta que caiu mais de 3 pontos = AVISO; medição de ponta a ponta mais velha que o último código de tela mexido = AVISO ("rode `medir.mjs --e2e`"). É o que faz os próprios testes avisarem o que ficou de fora. (Sonnet)
-2. **T2 Dados do aluno e do professor.** Testes unitários para a exportação (`snapshot.js`), moedas (`loja-repo.js`), zerar, backup do painel, PIN e link de tarefa; e um teste de **atualização do banco**: um celular com o banco de uma versão antiga abre a versão nova sem perder nada. É a rede mais importante antes de mexer na arquitetura. (Opus para o plano, Sonnet para escrever)
-3. **T3 Regras com pouco teste:** véspera, cartas, `ids.js`. (Haiku ou Sonnet)
-4. **T4 Telas fracas:** um teste de ponta a ponta por tela da lista acima, começando por Loja, zerar, resultado do simulado e ficha do aluno no painel. (Sonnet)
-5. **T5 Ferramentas que gravam conteúdo:** `aprovar-lote`, `lote/gravar`, `receber-lote`, `migrar-2027` (gravam no banco de questões; um erro ali passa para o app). (Sonnet)
-6. **T6 Um comando só antes do `main`:** `medir.mjs --e2e` já roda tudo; ajustar para parar na primeira falha e repetir 2 vezes o teste que falhar, para separar defeito de teste instável. (Haiku)
+| Ordem | Etapa | O que entrega | Pronto quando | Modelo |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | **T1 Portão automático** | O `verificar.mjs` mede os unitários e compara com a base de hoje (`ferramentas/cobertura/base.json`): arquivo novo sem teste = FALHA; pasta que caiu mais de 3 pontos = AVISO; medição de ponta a ponta mais velha que o último código de tela mexido = AVISO. | Um arquivo novo sem teste faz o `verificar.mjs` acusar FALHA (testado de propósito). | Sonnet |
+| 2 | **T2 Comando único antes do `main`** | `medir.mjs --e2e` para na primeira falha, repete 2 vezes o teste que falhar (separa defeito de teste instável) e diz no fim "pode ir para o `main`" ou "não pode". | O comando roda a suíte inteira e dá o veredito em uma linha. | Haiku |
+| 3 | **T3a Plano dos dados** | Lista curta do que testar nos dados do aluno e do professor, validada pelo professor. | Plano aprovado. | Opus |
+| 4 | **T3b Dados do aluno** | Testes da exportação (`snapshot.js`), moedas (`loja-repo.js`), zerar progresso e `ids.js`; teste de **atualização do banco** (celular com o banco de uma versão antiga abre a nova sem perder nada). | Esses arquivos acima de 80% e o teste de atualização passando. | Sonnet |
+| 5 | **T3c Dados do professor** | Testes do backup do painel, PIN e link de tarefa (app e painel). | Esses arquivos acima de 80%. | Sonnet |
+| 6 | **T4 Regras com pouco teste** | Testes da véspera (`resumo-vespera.js`) e das cartas (`cartas.js`). | Acima de 80%. | Haiku |
+| 7 | **T5 Telas fracas** | Um teste de ponta a ponta por tela, nesta ordem: Loja, zerar progresso, resultado do simulado, ficha do aluno no painel; depois Álbum, glossário, flashcards, cartas, extras, véspera, laboratórios, Configurações e aba Questões do painel. | Cada tela acima de 70%; telas do app e do painel acima de 85% no total. | Sonnet |
+| 8 | **T6 Ferramentas que gravam conteúdo** | Testes de `aprovar-lote`, `lote/gravar`, `receber-lote` e `migrar-2027`. | Acima de 80%. | Sonnet |
 
-Os outros conferidores e geradores de ficha ficam por último: já rodam a cada `verificar.mjs` ou só geram material de leitura.
+Depois da etapa 8, a base do portão (etapa 1) é atualizada com os números novos, e a regra do `CLAUDE.md` mantém tudo dali em diante.
+Os outros conferidores e geradores de ficha ficam fora: já rodam a cada `verificar.mjs` ou só geram material de leitura.
