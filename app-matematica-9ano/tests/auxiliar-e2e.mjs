@@ -1,6 +1,5 @@
 // Ajudantes dos testes de ponta a ponta do app do aluno (Playwright + servidor estático na porta 8080).
-import { createRequire } from 'node:module';
-const { chromium } = createRequire(import.meta.url)('playwright');
+import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 
 export const URL_APP = process.env.APP_URL || 'http://localhost:8080/';
 export { chromium };

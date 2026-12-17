@@ -1,12 +1,11 @@
 // Teste de ponta a ponta do painel (Playwright). Sobe o próprio servidor na porta 8081.
 // Rodar: cd painel-professor-9ano && node tests/e2e-painel.mjs
-import { createRequire } from 'node:module';
 import { spawn, execFileSync } from 'node:child_process';
 import { readdirSync, existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
+import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 const aqui = join(fileURLToPath(import.meta.url), '..', '..');
 const raiz = join(aqui, '..');
 const pasta = join(raiz, 'ferramentas', 'saida', 'snapshots');

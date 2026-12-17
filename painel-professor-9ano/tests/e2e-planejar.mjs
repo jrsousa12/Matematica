@@ -1,7 +1,6 @@
 // Teste de ponta a ponta das abas da Fase 5 (Playwright): Liberação, Simulados, Habilidades e relatório por habilidade.
 // Sobe o próprio servidor na porta 8082. Rodar: cd painel-professor-9ano && node tests/e2e-planejar.mjs
 // Confere contra os motores do APP (não os do painel): o código e a prova têm de sair iguais nos dois.
-import { createRequire } from 'node:module';
 import { spawn, execFileSync } from 'node:child_process';
 import { readdirSync, existsSync, readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -10,7 +9,7 @@ import { join } from 'node:path';
 import { codigoLiberacao, habilidadesLiberadas } from '../../app-matematica-9ano/js/motor/liberacao.js';
 import { montarSimuladoCodigo } from '../../app-matematica-9ano/js/motor/codigo-simulado.js';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
+import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 const aqui = join(fileURLToPath(import.meta.url), '..', '..');
 const raiz = join(aqui, '..');
 const pasta2 = join(raiz, 'ferramentas', 'saida', 'snapshots-2.0');

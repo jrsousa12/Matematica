@@ -1,7 +1,6 @@
 // Simula o QA de modo aviao num Android de entrada (tela pequena, CPU lenta).
 // Uso: com o servidor ativo (porta 8080), node tests/e2e-offline.mjs
-import { createRequire } from 'node:module';
-const { chromium, devices } = createRequire(import.meta.url)('playwright');
+import { chromium, devices } from '../../ferramentas/cobertura/navegador.mjs';
 import { criarCodigoSimulado } from '../js/motor/codigo-simulado.js';
 const URL = process.env.APP_URL || 'http://localhost:8080/';
 let falhas = 0;

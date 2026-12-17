@@ -1,11 +1,10 @@
 // Confere que o painel é instalável (manifesto, ícones, service worker) e abre sem internet.
 // Rodar: cd painel-professor-9ano && node tests/e2e-instalavel.mjs   (sobe o próprio servidor na porta 8085)
-import { createRequire } from 'node:module';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
+import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 const raiz = join(fileURLToPath(import.meta.url), '..', '..', '..');
 let falhas = 0;
 const confere = (nome, ok, extra = '') => { console.log(`${ok ? 'OK    ' : 'FALHA '} ${nome}${ok ? '' : ` ${extra}`}`); if (!ok) falhas++; };

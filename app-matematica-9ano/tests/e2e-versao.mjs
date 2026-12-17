@@ -2,14 +2,13 @@
 // das duas pastas, troca a VERSAO do sw.js da cópia no meio do teste e confere: faixa "Versão nova pronta"
 // com "Atualizar", o botão recarrega e aparece "atualizado para a versão X".
 // Uso (na pasta app-matematica-9ano): node tests/e2e-versao.mjs
-import { createRequire } from 'node:module';
 import { spawn } from 'node:child_process';
 import { cpSync, mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
+import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 const raiz = join(fileURLToPath(import.meta.url), '..', '..', '..');
 let falhas = 0;
 const ok = (c, m) => { console.log(`${c ? 'OK  ' : 'FALHA'} ${m}`); if (!c) falhas++; };

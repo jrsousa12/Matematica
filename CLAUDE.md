@@ -16,6 +16,14 @@ Mapa do código, decisões já tomadas, formato do conteúdo e histórico estão
 - **Respostas em português.**
 - **App principal e app tester (desde 17/12/2026, `materiais/app-tester.md`):** o ramo `main` é o app principal (alunos) e o ramo `teste` é o app tester (endereço `/teste/`, faixa vermelha, banco, preferências e caches próprios via `js/util/ambiente.js`). Toda tarefa vai **primeiro para o `teste`**, sempre e sem perguntar (acordo de 17/12/2026: não perguntar "teste ou main?"); só o que o professor aprovar passa para o `main`. Como o GitHub só publica pelo `main`, depois de enviar ao `teste` rodar a publicação (`gh api -X POST repos/jrsousa12/Matematica/actions/workflows/publicar.yml/dispatches -f ref=main`). Nunca usar `localStorage`, banco ou cache com nome fixo: chaves com `chave()` de `js/util/ambiente.js`, caches com o `PREFIXO` do `sw.js`. Teste: `node tests/e2e-ambiente.mjs`.
 
+## Testes automatizados (regra permanente, pedido do professor em 17/12/2026)
+
+O app vai crescer e pode mudar de arquitetura: os testes são a rede de proteção para nada quebrar no caminho.
+- **Toda funcionalidade ou etapa nova que os testes de hoje não cobrem ganha teste automatizado novo antes de ir para o `teste`.** Regra, cálculo e dados (`js/motor/`, `js/db/`, `js/export/`, `js/import/`, `js/analytics/`, ferramentas): teste unitário (`node --test`). Tela e fluxo do aluno ou do professor: teste de ponta a ponta (Playwright, `tests/e2e-*.mjs`). Procurar um teste existente para ampliar antes de criar outro.
+- **Os testes avisam o que ficou de fora:** `node ferramentas/cobertura/medir.mjs` (unitários, segundos) ou `--e2e` (tudo, ~15 min) mede a cobertura por pasta e lista os arquivos que nenhum teste executa (`ferramentas/saida/cobertura/relatorio.md`). Arquivo novo nessa lista, ou cobertura de uma pasta caindo, quer dizer: desenhar o teste que falta antes de publicar. Mapa, situação de hoje e ordem de trabalho: `materiais/testes/mapa-dos-testes.md`.
+- **Antes de enviar ao `teste`:** `verificar.mjs` sem FALHA e os testes da parte mexida passando. **Antes de passar ao `main`:** a suíte inteira (`medir.mjs --e2e`) passando.
+- Teste que falha de vez em quando é defeito a corrigir (no app ou no teste), nunca a ignorar.
+
 ## Para o ano que vem (não fazer agora)
 
 - **Enviar modelos de documentos.** Pedido do professor, só para o ano que vem. Não iniciar sem ele pedir. (Hoje a aba Documentos do painel tem apenas o termo LGPD e a avaliação diagnóstica.)
@@ -54,6 +62,7 @@ Origem: `.claude/skills/protocolo-token/` (comando `/protocolo-token`). Resumo d
 Rodar sempre na raiz do repositório, salvo indicação. Cada motor explica o uso no cabeçalho do próprio arquivo.
 
 - **Verificação rápida (rodar antes de cada commit):** `node ferramentas/verificar.mjs` (tamanho dos arquivos, `ARQUIVOS` dos `sw.js`, testes unitários, os 5 conferidores de conteúdo e o de figuras; imprime OK/AVISO/FALHA).
+- **Cobertura dos testes:** `node ferramentas/cobertura/medir.mjs [--e2e | --so-relatorio]` (unitários do app, painel e ferramentas; com `--e2e` sobe o servidor e roda todos os testes de ponta a ponta medindo o que cada tela executa; relatório em `ferramentas/saida/cobertura/relatorio.md`). Os testes de ponta a ponta pegam o navegador de `ferramentas/cobertura/navegador.mjs` (sem `COBERTURA_E2E` é o Chromium normal).
 - **Buscador de linhas:** `node ferramentas/buscar.mjs <arquivo|dados> <padrão> [--contexto N] [--max N]`; também `--linhas A-B`, `--id b01_q01`, `--resumo`. `dados` = JSON de `app-matematica-9ano/js/data/`. Usar no lugar de ler arquivos grandes.
 - **Servir o app do aluno:** `cd app-matematica-9ano && python3 -m http.server 8080`. **Painel:** `cd painel-professor-9ano && python3 -m http.server 8081`.
 - **Testes unitários:** `cd app-matematica-9ano && node --test 2>&1 | grep -E "^# (pass|fail)"` (idem em `painel-professor-9ano` e `ferramentas`).
