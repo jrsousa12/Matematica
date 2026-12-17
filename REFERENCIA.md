@@ -284,7 +284,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 - **Flashcards "Sabia / Ainda não" (F4.3, pedido do professor, 12/12/2026):** adiado, fora da fila. Detalhes em `materiais/funcionalidades/etapa-04-estudo-apoio.md`. Mexe em tela nova, regra em `js/motor/` e store nova no Dexie; falta decidir se entra na exportação para o painel (schema). Não iniciar sem o professor pedir.
 
-- **Limite definitivo das dicas (pedido do professor, 12/12/2026):** hoje há um limite provisório de 6 dicas grátis acumuladas (`LIMITE_DICAS_GRATIS` em `js/motor/loja.js`) e máximo de 5 compradas (`ITENS`). Definir o limite final (um só total para as duas, ou separados) e se a grátis acumula nos dias sem abrir o app.
+- **Limite definitivo das dicas: decidido em 17/12/2026 (Fase 4 do plano de revisão).** 1 dica grátis por dia, acumulando até 3 (`DICAS_GRATIS_POR_DIA` e `LIMITE_DICAS_GRATIS` em `js/motor/loja.js`, app 1.44.7); antes eram 2 por dia até 6, o que deixava a dica de 30 moedas da Loja sem uso. Quem tinha mais de 3 fica com 3 no dia seguinte. Preços dos temas (120 a 150) e dos símbolos (60 a 120) e a regra dos jogos (5 moedas, até 3 partidas pagas por dia) continuam como estão.
 
 - **RA (Registro do Aluno):** desligado por decisão do professor. O app gera sozinho um código de 6 caracteres (ex.: `K7Q2M9`) em `perfil.ra`, que aparece como "Código" no painel; o schema 1.0 não mudou. Para religar: `EXIGIR_RA = true` em `js/motor/cadastro.js`, devolver o campo em `js/ui/onboarding.js`, voltar o texto "nome, RA e acertos" do aviso e a linha do perfil, e trocar "Código" por "RA" no painel. O termo LGPD (`materiais/termo-lgpd.md`) já está ajustado para o app sem RA.
 

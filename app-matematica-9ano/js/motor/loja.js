@@ -78,9 +78,10 @@ export function escolherTema(loja, tema) {
 // Escolhe o símbolo do perfil (só os que tem).
 export const escolherAvatar = (loja, id) => { const l = normalizarLoja(loja); return avatarTem(l, id) ? { ...l, avatar: id } : l; };
 
-// Dicas grátis (F3.5): 2 por dia, acumulam até um limite. LIMITE PROVISÓRIO (o definitivo fica em "ideias futuras").
-export const DICAS_GRATIS_POR_DIA = 2;
-export const LIMITE_DICAS_GRATIS = 6;
+// Dicas grátis (F3.5): 1 por dia, acumulam até 3 (decisão do professor, 17/12/2026: com mais, ninguém compra a dica de 30 moedas).
+// Quem já tinha mais de 3 guardadas fica com 3 no dia seguinte.
+export const DICAS_GRATIS_POR_DIA = 1;
+export const LIMITE_DICAS_GRATIS = 3;
 export const totalDicas = (loja) => { const l = normalizarLoja(loja); return l.dicas + l.dicas_gratis; };
 // Primeira vez no dia: credita as grátis (só uma vez por dia, mesmo se ficar vários dias sem abrir).
 export function creditarGratis(loja, dia) {

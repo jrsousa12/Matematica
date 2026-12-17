@@ -106,7 +106,7 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
     ok(await page.locator('.alternativa--riscada').count() === 1, 'dica: risca uma alternativa errada');
     ok(!(await page.locator('.alternativa--riscada').getAttribute('data-valor')).includes(dificil.correta), 'dica: nunca risca a certa');
     const lojaDepois = (await A.ler('config', 'loja')).value;
-    ok(lojaDepois.dicas === 1 && lojaDepois.dicas_gratis === 1, 'dica: gasta primeiro a grátis do dia (2 por dia)');
+    ok(lojaDepois.dicas === 1 && lojaDepois.dicas_gratis === 0, 'dica: gasta primeiro a grátis do dia (1 por dia)');
   }
 
   // ---- Perfil (V6.7): brasão, seu céu e selos
