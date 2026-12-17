@@ -39,6 +39,9 @@ test('valor de alternativa: só aceita valores puros', () => {
   assert.equal(valorAlternativa('(5/7)').toString(), '5/7');
   assert.equal(valorAlternativa('35%').toString(), '7/20');
   assert.equal(valorAlternativa('120 copos').toString(), '120');
+  assert.equal(valorAlternativa('80 km/h').toString(), '80');
+  assert.equal(valorAlternativa('2,5 m/s').toString(), '5/2');
+  assert.equal(valorAlternativa('80 km/h + 5'), null);
   assert.equal(valorAlternativa('50 − 3 × 12 = R$ 14'), null);
   assert.equal(valorAlternativa('(3/0)'), null);
 });

@@ -24,7 +24,7 @@ Fração em barras retangulares divididas em partes iguais; mais de uma barra pa
 
 Exemplo: `{"molde":"fracao_barra","dados":{"partes":5,"pintadas":7}}`
 
-### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 0x; impressão adf51ba2)
+### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 1x; impressão adf51ba2)
 
 Reta numérica com marcas igualmente espaçadas, subdivisões e pontos destacados com letra.
 

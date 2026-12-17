@@ -483,3 +483,8 @@ Cada linha é um serviço feito no mesmo ritmo (grandezas inversas). Ligue cada 
 
 _Acerto:_ Correto! Inversas: multiplique os dois valores conhecidos e divida pelo novo. 2 · x = 64, x = 32; 4 · x = 16, x = 4; 3 · x = 54, x = 18; 9 · x = 54, x = 6.
 _Erro:_ Inversas: multiplique os dois valores conhecidos e divida pelo novo. 2 · x = 64, x = 32; 4 · x = 16, x = 4; 3 · x = 54, x = 18; 9 · x = 54, x = 6.
+
+
+---
+**Aprovado em 2026-12-17:** 41 questões entraram no banco.
+IDs definitivos: 9A2.1_q062 → 9A2.1_q062; 9A2.1_q063 → 9A2.1_q063; 9A2.1_q064 → 9A2.1_q064; 9A2.1_q065 → 9A2.1_q065; 9A2.1_q066 → 9A2.1_q066; 9A2.1_q067 → 9A2.1_q067; 9A2.1_q068 → 9A2.1_q068; 9A2.1_q069 → 9A2.1_q069; 9A2.1_q070 → 9A2.1_q070; 9A2.1_q071 → 9A2.1_q071; 9A2.1_q072 → 9A2.1_q072; 9A2.1_q073 → 9A2.1_q073; 9A2.1_q074 → 9A2.1_q074; 9A2.1_q075 → 9A2.1_q075; 9A2.1_q076 → 9A2.1_q076; 9A2.1_q077 → 9A2.1_q077; 9A2.1_q078 → 9A2.1_q078; 9A2.1_q079 → 9A2.1_q079; 9A2.1_q080 → 9A2.1_q080; 9A2.1_q081 → 9A2.1_q081; 9A2.1_q082 → 9A2.1_q082; 9A2.1_q083 → 9A2.1_q083; 9A2.1_q084 → 9A2.1_q084; 9A2.1_q085 → 9A2.1_q085; 9A2.1_q086 → 9A2.1_q086; 9A2.1_q087 → 9A2.1_q087; 9A2.1_q088 → 9A2.1_q088; 9A2.1_q089 → 9A2.1_q089; 9A2.1_q090 → 9A2.1_q090; 9A2.1_q091 → 9A2.1_q091; 9A2.1_q092 → 9A2.1_q092; 9A2.1_q093 → 9A2.1_q093; 9A2.1_q094 → 9A2.1_q094; 9A2.1_q095 → 9A2.1_q095; 9A2.1_q096 → 9A2.1_q096; 9A2.1_q097 → 9A2.1_q097; 9A2.1_q098 → 9A2.1_q098; 9A2.1_q099 → 9A2.1_q099; 9A2.1_q100 → 9A2.1_q100; 9A2.1_q101 → 9A2.1_q101; 9A2.1_q102 → 9A2.1_q102

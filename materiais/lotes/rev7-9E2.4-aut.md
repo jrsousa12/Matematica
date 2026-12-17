@@ -134,3 +134,8 @@ Uma caixa tem 2 bolas vermelhas e 6 azuis. A probabilidade de sortear uma vermel
 
 _Acerto:_ Correto, é falso! São 2 + 6 = 8 bolas, e 2 são vermelhas: p = (2/8) = (1/4). O (1/3) aparece quando se divide vermelhas por azuis.
 _Erro:_ São 2 + 6 = 8 bolas, e 2 são vermelhas: p = (2/8) = (1/4). O (1/3) aparece quando se divide vermelhas por azuis.
+
+
+---
+**Aprovado em 2026-12-17:** 11 questões entraram no banco.
+IDs definitivos: 9E2.4_q051 → 9E2.4_q051; 9E2.4_q052 → 9E2.4_q052; 9E2.4_q053 → 9E2.4_q053; 9E2.4_q054 → 9E2.4_q054; 9E2.4_q055 → 9E2.4_q055; 9E2.4_q056 → 9E2.4_q056; 9E2.4_q057 → 9E2.4_q057; 9E2.4_q058 → 9E2.4_q058; 9E2.4_q059 → 9E2.4_q059; 9E2.4_q060 → 9E2.4_q060; 9E2.4_q061 → 9E2.4_q061

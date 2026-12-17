@@ -5,7 +5,7 @@
 import { readFileSync } from 'node:fs';
 import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
 
-const [licao] = JSON.parse(readFileSync(new URL('../../conteudo-2027/rascunho/licao-9N1.5.json', import.meta.url)));
+const licao = JSON.parse(readFileSync(new URL('../../conteudo-2027/licoes/9N1.5.json', import.meta.url))).find((l) => l.id === '9N1.5_l01');
 
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();

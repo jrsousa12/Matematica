@@ -505,3 +505,8 @@ Uma roleta tem 25 partes iguais: 5 vermelhas, 3 amarelas, 7 pretas, 1 verde e 9 
 
 _Acerto:_ Correto! Divida a quantidade de cada cor pelo total (25) e passe para porcentagem: vermelha (5/25) = 20%; amarela (3/25) = 12%; preta (7/25) = 28%; verde (1/25) = 4%.
 _Erro:_ Divida a quantidade de cada cor pelo total (25) e passe para porcentagem: vermelha (5/25) = 20%; amarela (3/25) = 12%; preta (7/25) = 28%; verde (1/25) = 4%.
+
+
+---
+**Aprovado em 2026-12-17:** 43 questões entraram no banco.
+IDs definitivos: 9E2.4_q062 → 9E2.4_q062; 9E2.4_q063 → 9E2.4_q063; 9E2.4_q064 → 9E2.4_q064; 9E2.4_q065 → 9E2.4_q065; 9E2.4_q066 → 9E2.4_q066; 9E2.4_q067 → 9E2.4_q067; 9E2.4_q068 → 9E2.4_q068; 9E2.4_q069 → 9E2.4_q069; 9E2.4_q070 → 9E2.4_q070; 9E2.4_q071 → 9E2.4_q071; 9E2.4_q072 → 9E2.4_q072; 9E2.4_q073 → 9E2.4_q073; 9E2.4_q074 → 9E2.4_q074; 9E2.4_q075 → 9E2.4_q075; 9E2.4_q076 → 9E2.4_q076; 9E2.4_q077 → 9E2.4_q077; 9E2.4_q078 → 9E2.4_q078; 9E2.4_q079 → 9E2.4_q079; 9E2.4_q080 → 9E2.4_q080; 9E2.4_q081 → 9E2.4_q081; 9E2.4_q082 → 9E2.4_q082; 9E2.4_q083 → 9E2.4_q083; 9E2.4_q084 → 9E2.4_q084; 9E2.4_q085 → 9E2.4_q085; 9E2.4_q086 → 9E2.4_q086; 9E2.4_q087 → 9E2.4_q087; 9E2.4_q088 → 9E2.4_q088; 9E2.4_q089 → 9E2.4_q089; 9E2.4_q090 → 9E2.4_q090; 9E2.4_q091 → 9E2.4_q091; 9E2.4_q092 → 9E2.4_q092; 9E2.4_q093 → 9E2.4_q093; 9E2.4_q094 → 9E2.4_q094; 9E2.4_q095 → 9E2.4_q095; 9E2.4_q096 → 9E2.4_q096; 9E2.4_q097 → 9E2.4_q097; 9E2.4_q098 → 9E2.4_q098; 9E2.4_q099 → 9E2.4_q099; 9E2.4_q100 → 9E2.4_q100; 9E2.4_q101 → 9E2.4_q101; 9E2.4_q102 → 9E2.4_q102; 9E2.4_q103 → 9E2.4_q103; 9E2.4_q104 → 9E2.4_q104

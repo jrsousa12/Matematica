@@ -9,7 +9,7 @@ import { criarCodigoSimulado, mascaraDe, habilidadesDoBimestre } from '../js/mot
 const { ok, estado } = conferidor();
 const indice = JSON.parse(readFileSync(new URL('../js/data/2027/indice.json', import.meta.url), 'utf8'));
 const CODIGO = criarCodigoSimulado({ bimestre: 1, mascara: mascaraDe(indice.habilidades, 1, habilidadesDoBimestre(indice.habilidades, 1)), quantidade: 5, semente: 7 });
-const [licao] = JSON.parse(readFileSync(new URL('../../conteudo-2027/rascunho/licao-9N1.5.json', import.meta.url)));
+const licao = JSON.parse(readFileSync(new URL('../../conteudo-2027/licoes/9N1.5.json', import.meta.url))).find((l) => l.id === '9N1.5_l01');
 
 // Voz falsa: anota as frases em window.__falado; cada frase "termina" logo depois.
 const VOZ_FALSA = () => {

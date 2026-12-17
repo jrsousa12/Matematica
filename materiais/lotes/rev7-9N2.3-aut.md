@@ -135,3 +135,8 @@ Em quantos meses R$ 400,00, a juros simples de 5% ao mês, rendem R$ 60,00 de ju
 
 _Acerto:_ Correto! Por mês: 400 · (5/100) = 20. Para chegar a 60: 60 ÷ 20 = 3 meses.
 _Erro:_ Por mês: 400 · (5/100) = 20. Para chegar a 60: 60 ÷ 20 = 3 meses.
+
+
+---
+**Aprovado em 2026-12-17:** 11 questões entraram no banco.
+IDs definitivos: 9N2.3_q074 → 9N2.3_q074; 9N2.3_q075 → 9N2.3_q075; 9N2.3_q076 → 9N2.3_q076; 9N2.3_q077 → 9N2.3_q077; 9N2.3_q078 → 9N2.3_q078; 9N2.3_q079 → 9N2.3_q079; 9N2.3_q080 → 9N2.3_q080; 9N2.3_q081 → 9N2.3_q081; 9N2.3_q082 → 9N2.3_q082; 9N2.3_q083 → 9N2.3_q083; 9N2.3_q084 → 9N2.3_q084

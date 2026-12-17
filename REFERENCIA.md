@@ -141,6 +141,9 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 - **`leia_mais` único por lição (17/12/2026):** o mesmo texto em 3 ou mais lições é FALHA no `conferir-teoria-2027.mjs` (`leiaMaisRepetidos` em `ferramentas/conteudo/regras-licao.mjs`); nasceu do defeito de 13/12, em que os textos foram colados na habilidade errada. Frações do `leia_mais` escritas como `<span class="frac">`, igual às telas.
 
+- **Unidade com barra nas alternativas (17/12/2026):** `valorAlternativa` (`ferramentas/calculo/racional.mjs`) tira "km/h" e "m/s" do fim antes de ler o número; antes, "80 km/h" era lido como conta e a questão falhava no `conferir-calculo`.
+- **Lições em rascunho fora da leitura de questões (17/12/2026):** `lerRascunhos` (`ferramentas/lote/gravar.mjs`) pula `licao-*.json`. Teste que precisa de rascunho cria o seu na caixa; não depender de rascunho real (some quando o professor aprova).
+
 ## Formato do conteúdo (o que `seed.js` espera)
 
 `js/data/blocos.json`

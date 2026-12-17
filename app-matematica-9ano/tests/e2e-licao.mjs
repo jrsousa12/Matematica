@@ -1,5 +1,5 @@
 // Ponta a ponta da lição no formato V6.5 (ideia, exemplo com [[ ]], atenção, guiado com dica e resumo da ficha).
-// Usa a lição de exemplo de 9N1.5 do rascunho, gravada direto no banco (ainda não publicada).
+// Usa a lição 9N1.5_l01 (publicada em 17/12/2026), gravada direto no banco.
 // Uso: servidor na porta 8080 e  node tests/e2e-licao.mjs [--fotos]  (fotos claro/escuro em ferramentas/saida/fotos-licao/)
 import { readFileSync, mkdirSync } from 'node:fs';
 import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
@@ -7,7 +7,7 @@ import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
 const { ok, estado } = conferidor();
 const FOTOS = process.argv.includes('--fotos');
 const PASTA = new URL('../../ferramentas/saida/fotos-licao/', import.meta.url).pathname;
-const [licao] = JSON.parse(readFileSync(new URL('../../conteudo-2027/rascunho/licao-9N1.5.json', import.meta.url)));
+const licao = JSON.parse(readFileSync(new URL('../../conteudo-2027/licoes/9N1.5.json', import.meta.url))).find((l) => l.id === '9N1.5_l01');
 const browser = await chromium.launch();
 
 async function percorrer(esquema) {

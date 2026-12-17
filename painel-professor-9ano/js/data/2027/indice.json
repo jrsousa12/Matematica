@@ -2,8 +2,8 @@
 "content_version": "2027.0.4",
 "origem": "gerado por ferramentas/publicar-conteudo.mjs a partir de conteudo-2027/ (não editar à mão)",
 "bimestres": [
-{"numero":1,"arquivo":"bimestre-1.json","questoes":406,"licoes":10},
-{"numero":2,"arquivo":"bimestre-2.json","questoes":255,"licoes":17},
+{"numero":1,"arquivo":"bimestre-1.json","questoes":459,"licoes":12},
+{"numero":2,"arquivo":"bimestre-2.json","questoes":361,"licoes":19},
 {"numero":3,"arquivo":"bimestre-3.json","questoes":255,"licoes":17},
 {"numero":4,"arquivo":"bimestre-4.json","questoes":210,"licoes":14}
 ],
