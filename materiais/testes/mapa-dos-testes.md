@@ -64,7 +64,7 @@ A ordem segue a lógica: primeiro o que **avisa** (portão e comando único), de
 | Ordem | Etapa | O que entrega | Pronto quando | Modelo |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 ✅ 17/12 | **T1 Portão automático** | O `verificar.mjs` mede os unitários e compara com a base de hoje (`ferramentas/cobertura/base.json`): arquivo novo sem teste = FALHA; pasta que caiu mais de 3 pontos = AVISO; medição de ponta a ponta mais velha que o último código de tela mexido = AVISO. | Um arquivo novo sem teste faz o `verificar.mjs` acusar FALHA (testado de propósito). | Sonnet |
-| 2 | **T2 Comando único antes do `main`** | `medir.mjs --e2e` para na primeira falha, repete 2 vezes o teste que falhar (separa defeito de teste instável) e diz no fim "pode ir para o `main`" ou "não pode". | O comando roda a suíte inteira e dá o veredito em uma linha. | Haiku |
+| 2 | ✅ 17/12 **T2 Comando único antes do `main`** | `medir.mjs --e2e` para na primeira falha, repete 2 vezes o teste que falhar (separa defeito de teste instável) e diz no fim "pode ir para o `main`" ou "não pode". | O comando roda a suíte inteira e dá o veredito em uma linha. | Haiku |
 | 3 | **T3a Plano dos dados** | Lista curta do que testar nos dados do aluno e do professor, validada pelo professor. | Plano aprovado. | Opus |
 | 4 ✅ 17/12 | **T3b Dados do aluno** | Testes da exportação (`snapshot.js`), moedas (`loja-repo.js`), zerar progresso e `ids.js`; teste de **atualização do banco** (celular com o banco de uma versão antiga abre a nova sem perder nada). | Esses arquivos acima de 80% e o teste de atualização passando. | Sonnet |
 | 5 ✅ 17/12 | **T3c Dados do professor** | Testes do backup do painel, PIN e link de tarefa (app e painel). | Esses arquivos acima de 80%. | Sonnet |
