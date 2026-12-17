@@ -29,7 +29,7 @@ Modelo geral: **Sonnet**; F12.1 e F12.5 pedem **Opus**.
 
 ### F12.4 Pistas de comportamento
 
-**Situação:** ⏳ O professor decide se é justo registrar (LGPD).
+**Situação:** ✅ 17/12/2026 (painel 1.11.0). O professor decidiu: só respostas rápidas, com o tempo que o app já manda (nada novo, termo LGPD igual). Troca de aba ❌ (dado novo, precisaria avisar as famílias, e notificação no celular também conta como sair); não propor de novo.
 - **O que é:** registrar troca de aba durante a questão e respostas rápidas demais; o painel mostra como pista (não como prova).
 - **Onde ver:** OND `js/registro.js`, `js/relatorio.js`, `js/professor.js`.
 - **No 9º ano:** hoje o painel só avisa adulteração do arquivo; o tempo por resposta já vai (`tempo_seg`). Mexe no schema (troca de aba).

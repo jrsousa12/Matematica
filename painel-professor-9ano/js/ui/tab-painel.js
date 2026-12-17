@@ -11,6 +11,7 @@ import { formatarDiaBr, hoje } from '../util/datas.js';
 import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
 import { abrirModalAluno } from './modal-aluno.js';
 import { contarVisuais, NOMES_VISUAIS } from '../analytics/visuais.js';
+import { alunosComPista } from '../analytics/pistas.js';
 import { semanasDeRespostas, htmlGraficoSemanas } from './grafico-semanas.js';
 
 const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
@@ -33,7 +34,13 @@ function cartaoVisuais(v) {
   return cartao('Visual da turma', v.maisUsado ? NOMES_VISUAIS[v.maisUsado] : '-', partes.join(', '), v.maisUsado ? '' : 'cinza');
 }
 
-function htmlCards(r, config, visuais) {
+// F12.4: alunos com muitas respostas erradas em até 4 s (pista de chute, não prova).
+function cartaoPistas(lista) {
+  const nomes = lista.slice(0, 3).map((a) => esc(a.nome)).join(', ') + (lista.length > 3 ? ` e mais ${lista.length - 3}` : '');
+  return cartao('Pista de chute', lista.length, lista.length ? `${nomes}. Só pista: conversar com o aluno` : 'ninguém com muitas respostas erradas em até 4 s', lista.length ? 'amarelo' : 'verde');
+}
+
+function htmlCards(r, config, visuais, pistas) {
   const uso = r.sessoesPorSemana === null ? '-' : numeroBr(r.sessoesPorSemana, 1);
   const corUso = r.sessoesPorSemana === null ? 'cinza' : r.sessoesPorSemana >= config.meta_sessoes_semana ? 'verde' : 'amarelo';
   return `<div class="grade-resumo">
@@ -43,6 +50,7 @@ function htmlCards(r, config, visuais) {
     ${cartao('Alunos em risco', r.emRisco, 'pelo menos 1 sinal de alerta', r.emRisco ? 'vermelho' : 'verde')}
     ${cartao('Exportação da semana', r.taxaExportacao === null ? '-' : `${r.taxaExportacao}%`, `${r.exportaram} de ${r.total} nos últimos 7 dias (meta ${META_EXPORTACAO}%)`, r.taxaExportacao === null ? 'cinza' : r.taxaExportacao >= META_EXPORTACAO ? 'verde' : 'amarelo')}
     ${cartaoVisuais(visuais)}
+    ${cartaoPistas(pistas)}
   </div>`;
 }
 
@@ -109,7 +117,8 @@ export async function renderizar(el) {
       .filter((a) => filtros.situacao === 'todos' || (filtros.situacao === 'ok') === (a.risco.nivel === 'ok'))
       .sort(ORDENS[filtros.ordem]);
     const ras = new Set(turma.alunos.map((a) => a.ra));
-    el.querySelector('#cards').innerHTML = htmlCards(turma.resumo, config, contarVisuais(base.filter((i) => ras.has(i.aluno.ra))));
+    const daTurma = base.filter((i) => ras.has(i.aluno.ra));
+    el.querySelector('#cards').innerHTML = htmlCards(turma.resumo, config, contarVisuais(daTurma), alunosComPista(daTurma));
     el.querySelector('#periodo').textContent =
       `Período: ${formatarDiaBr(turma.periodo.inicio)} a ${formatarDiaBr(turma.periodo.fim)}. Mostrando ${lista.length} de ${turma.alunos.length} alunos.`;
     const todasResp = base.flatMap((i) => i.respostas || []);

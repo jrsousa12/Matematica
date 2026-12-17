@@ -228,6 +228,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 ## Decisões do painel
 
+- **Pistas de comportamento (F12.4, 17/12/2026, painel 1.11.0):** só respostas rápidas, a partir do `tempo_seg` já exportado; troca de aba recusada (dado novo, LGPD, sinal fraco no celular). Limites em `js/analytics/pistas.js`: até 4 s; pista com 10+ respostas, 5+ rápidas e erradas e 20%+ delas. Só o professor vê; nunca no app do aluno nem em ranking; texto sempre 'pista, não prova'.
 - **Itens de uso exclusivo do professor ficam no painel, não no app do aluno (12/12/2026).** Aba **Questões** (`js/ui/tab-questoes.js`, `painel-v1.4.0`, F2.6): escolhe a habilidade e percorre as questões com resposta certa e explicações; só leitura, **sem PIN** (decisão do professor), figuras só como descrição. Trava dos adultos (F2.5) não se aplica. Modo projetor (F12.6) = ideia futura.
 
 - Banco `painel_matematica_9ano`. Tabelas de dados do aluno usam chave composta com o RA (`[ra+id]`, `[ra+bloco_id]`), para não colidir entre alunos.

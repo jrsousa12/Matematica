@@ -43,7 +43,9 @@ function htmlDetalhe(d) {
       ${fato('Respostas', d.totalRespostas)}${fato('Tempo médio por questão', d.tempoMedio === null ? '-' : `${d.tempoMedio} s`)}
       ${fato('Última exportação', `${formatarDiaBr(d.ultimaExportacao)} (${d.diasSemExportar} dias)`)}
       ${fato('Exportações feitas', d.exportacoes ?? '-')}${fato('Habilidades abertas no celular', d.liberadas)}${fato('Visual do app', esc(d.visual))}
+      ${fato('Respostas muito rápidas (até 4 s)', `${d.pistaRapidas.rapidas}, das quais ${d.pistaRapidas.chutes} erradas`)}
     </dl>
+    ${d.pistaRapidas.pista ? '<p>' + pilula('Pista de chute', 'amarelo') + ' Muitas respostas erradas em até 4 segundos. É só uma pista, não prova: vale conversar com o aluno.</p>' : ''}
     ${d.convertido ? '<p class="suave">Arquivo do app antigo (1.0), convertido: as respostas foram encaixadas nas habilidades e não têm a letra escolhida.</p>' : ''}
     <h3>Domínio por habilidade</h3>${htmlHabilidades(d.habilidades)}
     <h3>Últimas sessões</h3>${htmlSessoes(d.recentes)}
