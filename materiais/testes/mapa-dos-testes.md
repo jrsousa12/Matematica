@@ -67,7 +67,7 @@ A ordem segue a lógica: primeiro o que **avisa** (portão e comando único), de
 | 2 | **T2 Comando único antes do `main`** | `medir.mjs --e2e` para na primeira falha, repete 2 vezes o teste que falhar (separa defeito de teste instável) e diz no fim "pode ir para o `main`" ou "não pode". | O comando roda a suíte inteira e dá o veredito em uma linha. | Haiku |
 | 3 | **T3a Plano dos dados** | Lista curta do que testar nos dados do aluno e do professor, validada pelo professor. | Plano aprovado. | Opus |
 | 4 ✅ 17/12 | **T3b Dados do aluno** | Testes da exportação (`snapshot.js`), moedas (`loja-repo.js`), zerar progresso e `ids.js`; teste de **atualização do banco** (celular com o banco de uma versão antiga abre a nova sem perder nada). | Esses arquivos acima de 80% e o teste de atualização passando. | Sonnet |
-| 5 | **T3c Dados do professor** | Testes do backup do painel, PIN e link de tarefa (app e painel). | Esses arquivos acima de 80%. | Sonnet |
+| 5 ✅ 17/12 | **T3c Dados do professor** | Testes do backup do painel, PIN e link de tarefa (app e painel). | Esses arquivos acima de 80%. | Sonnet |
 | 6 | **T4 Regras com pouco teste** | Testes da véspera (`resumo-vespera.js`) e das cartas (`cartas.js`). | Acima de 80%. | Haiku |
 | 7 | **T5 Telas fracas** | Um teste de ponta a ponta por tela, nesta ordem: Loja, zerar progresso, resultado do simulado, ficha do aluno no painel; depois Álbum, glossário, flashcards, cartas, extras, véspera, laboratórios, Configurações e aba Questões do painel. | Cada tela acima de 70%; telas do app e do painel acima de 85% no total. | Sonnet |
 | 8 | **T6 Ferramentas que gravam conteúdo** | Testes de `aprovar-lote`, `lote/gravar`, `receber-lote` e `migrar-2027`. | Acima de 80%. | Sonnet |

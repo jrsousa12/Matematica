@@ -29,10 +29,12 @@ class DexieFalso {
   version() {
     return { stores: (spec) => {
       for (const [nome, indices] of Object.entries(spec)) {
+        if (indices === null) { delete this.tabelas[nome]; delete this[nome]; continue; } // Dexie: null apaga a tabela
         const primeiro = indices.split(',')[0].trim();
         const tabela = new Tabela(primeiro.replace('++', ''), primeiro.startsWith('++'));
         this.tabelas[nome] = tabela; this[nome] = tabela;
       }
+      return { upgrade: () => ({}) }; // a conversão entre versões fica para os testes no navegador
     } };
   }
   async transaction(_modo, _tabelas, fn) { return fn(); }
