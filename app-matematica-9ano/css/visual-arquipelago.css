@@ -11,6 +11,7 @@
   color: #ffffff;
   border-bottom: 0;
 }
+:root[data-visual="arquipelago"] .app-topo .suave { color: #ffffff; }
 :root[data-visual="arquipelago"] .app-topo__titulo { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
 
 :root[data-visual="arquipelago"] #conteudo > .pilha > h1,
@@ -18,7 +19,10 @@
 :root[data-visual="arquipelago"] #conteudo > .pilha > .pilha-sm:not(.card) > p,
 :root[data-visual="arquipelago"] #conteudo > .pilha > .rotulo,
 :root[data-visual="arquipelago"] .linha--entre > h1,
-:root[data-visual="arquipelago"] .mapa > section > .rotulo {
+:root[data-visual="arquipelago"] .mapa > section > .rotulo,
+:root[data-visual="arquipelago"] #conteudo > .pilha > p.suave,
+:root[data-visual="arquipelago"] #conteudo > .pilha > .linha--entre > .botao--fantasma,
+:root[data-visual="arquipelago"] #conteudo > .pilha > :not(.card) > .botao--fantasma {
   color: #ffffff;
   text-shadow: 0 2px 0 rgba(0, 0, 0, 0.28);
 }

@@ -74,8 +74,8 @@ export function previaVisualSvg(id) {
   }
   if (id === 'arquipelago') {
     return `<svg viewBox="0 0 180 96" width="100%" aria-hidden="true">
-      <rect width="180" height="96" rx="10" fill="#0284c7" stroke="#2b2118" stroke-width="2.5"/>
-      <rect width="180" height="44" rx="10" fill="#38bdf8"/>
+      <rect width="180" height="96" rx="10" fill="#0270b0" stroke="#2b2118" stroke-width="2.5"/>
+      <rect width="180" height="44" rx="10" fill="#0377b8"/>
       <circle cx="150" cy="18" r="8" fill="#fde047"/>
       <path d="M46 48 Q90 22 134 48 Z" fill="#22c55e" stroke="#2b2118" stroke-width="2"/>
       <line x1="90" y1="36" x2="90" y2="18" stroke="#2b2118" stroke-width="2"/>
