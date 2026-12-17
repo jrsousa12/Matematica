@@ -25,17 +25,28 @@ function embrulhar(tipo) {
 
 const medindo = new WeakSet();
 
+const OPCOES = { resetOnNavigation: false };
+
 async function iniciar(page) {
   if (medindo.has(page)) return;
   medindo.add(page);
-  await page.coverage.startJSCoverage({ resetOnNavigation: false });
+  await page.coverage.startJSCoverage(OPCOES);
   const fechar = page.close.bind(page);
   page.close = async (...args) => { await coletar(page); return fechar(...args); };
+  // Recarregar a página descarta o que a anterior executou: guarda antes de cada goto/reload.
+  for (const nome of ['goto', 'reload']) {
+    const original = page[nome].bind(page);
+    page[nome] = async (...args) => {
+      if (medindo.has(page) && !page.isClosed()) {
+        await despejar(page);
+        await page.coverage.startJSCoverage(OPCOES).catch(() => {});
+      }
+      return original(...args);
+    };
+  }
 }
 
-async function coletar(page) {
-  if (!medindo.has(page) || page.isClosed()) return;
-  medindo.delete(page);
+async function despejar(page) {
   try {
     const entradas = await page.coverage.stopJSCoverage();
     const nossas = entradas
@@ -45,6 +56,12 @@ async function coletar(page) {
     mkdirSync(PASTA, { recursive: true });
     writeFileSync(join(PASTA, `${process.env.COBERTURA_NOME || 'e2e'}--${process.pid}-${++contador}.json`), JSON.stringify(nossas));
   } catch { /* página já fechada pelo próprio app: segue sem esse trecho */ }
+}
+
+async function coletar(page) {
+  if (!medindo.has(page) || page.isClosed()) return;
+  medindo.delete(page);
+  await despejar(page);
 }
 
 function vigiarContexto(ctx) {

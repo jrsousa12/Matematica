@@ -77,13 +77,16 @@ function arquivoDaUrl(url) {
 }
 
 // Lê as medições guardadas: { caminho -> [lista de funções do V8] } para unitários e ponta a ponta.
+// Testes que rodam numa cópia do repositório (pasta temporária mat9-caixa-*) contam para o arquivo de verdade.
+const deCaixa = (caminho) => caminho.replace(/^.*\/mat9-caixa-[^/]+\//, `${RAIZ}/`);
+
 export function lerMedicoes() {
   const unit = new Map();
   const e2e = new Map();
   const juntar = (mapa, caminho, funcoes) => { if (!mapa.has(caminho)) mapa.set(caminho, []); mapa.get(caminho).push(funcoes); };
   for (const arq of listar(join(SAIDA, 'unit'), (n) => n.endsWith('.json'))) {
     for (const s of JSON.parse(readFileSync(arq, 'utf8')).result || []) {
-      if (s.url.startsWith('file:')) juntar(unit, fileURLToPath(s.url), s.functions);
+      if (s.url.startsWith('file:')) juntar(unit, deCaixa(fileURLToPath(s.url)), s.functions);
     }
   }
   for (const arq of listar(join(SAIDA, 'e2e'), (n) => n.endsWith('.json'))) {

@@ -37,6 +37,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 ## Decisões tomadas (não estão explícitas na especificação)
 
 - **Testes automatizados como regra (17/12/2026, professor):** toda funcionalidade nova que os testes não cobrem ganha teste antes de ir para o `teste`; a suíte inteira passa antes do `main`. Cobertura medida por `ferramentas/cobertura/` sem biblioteca nova: V8 do Node (`NODE_V8_COVERAGE`) nos unitários e `page.coverage` do Playwright nos de ponta a ponta; contam linhas de código (sem vazias e comentários) de `app/js`, `painel/js` (menos `compartilhado` e `data`) e `ferramentas`. Os testes de ponta a ponta importam o Chromium de `ferramentas/cobertura/navegador.mjs`.
+- **Migrar de novo não apaga o que foi acrescentado (17/12/2026):** `juntar` (`ferramentas/conteudo/migracao.mjs`) mantém os campos que existem só no `conteudo-2027/` (ex.: `leia_mais` das lições) quando o `migrar-2027` roda outra vez. Ferramentas que gravam conteúdo são testadas numa cópia do repositório (`ferramentas/lote/fluxo.test.mjs`), nunca no repositório de verdade.
 
 - **Nome dos conjuntos numéricos (17/12/2026):** nos textos, escrever sempre "números reais", "conjunto dos números reais", "conjunto dos naturais" etc.; nunca só "reais" (confunde com a moeda). "Reais" só quando for dinheiro (R$). Ex.: a habilidade 9N1.5 virou "Calcular as quatro operações com números reais".
 

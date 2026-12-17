@@ -70,7 +70,7 @@ A ordem segue a lógica: primeiro o que **avisa** (portão e comando único), de
 | 5 ✅ 17/12 | **T3c Dados do professor** | Testes do backup do painel, PIN e link de tarefa (app e painel). | Esses arquivos acima de 80%. | Sonnet |
 | 6 | **T4 Regras com pouco teste** | Testes da véspera (`resumo-vespera.js`) e das cartas (`cartas.js`). | Acima de 80%. | Haiku |
 | 7 | **T5 Telas fracas** | Um teste de ponta a ponta por tela, nesta ordem: Loja, zerar progresso, resultado do simulado, ficha do aluno no painel; depois Álbum, glossário, flashcards, cartas, extras, véspera, laboratórios, Configurações e aba Questões do painel. | Cada tela acima de 70%; telas do app e do painel acima de 85% no total. | Sonnet |
-| 8 | **T6 Ferramentas que gravam conteúdo** | Testes de `aprovar-lote`, `lote/gravar`, `receber-lote` e `migrar-2027`. | Acima de 80%. | Sonnet |
+| 8 | ✅ 17/12 **T6 Ferramentas que gravam conteúdo** | Testes de `aprovar-lote`, `lote/gravar`, `receber-lote` e `migrar-2027`. | Acima de 80%. | Sonnet |
 
 Depois da etapa 8, a base do portão (etapa 1) é atualizada com os números novos, e a regra do `CLAUDE.md` mantém tudo dali em diante.
 Os outros conferidores e geradores de ficha ficam fora: já rodam a cada `verificar.mjs` ou só geram material de leitura.

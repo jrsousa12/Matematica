@@ -34,9 +34,14 @@ function comSimulado(arquivo, codigo, prova) {
   const respostas = prova.itens.map((it, i) => {
     const q = porId.get(it.questao_id);
     const certa = i % 2 === 0;
-    // Gabarito: letra na múltipla escolha, true/false no V ou F (o app grava 'V'/'F'), texto em `resposta` na numérica.
-    const [boa, ruim] = q.tipo === 'multipla_escolha' ? [q.correta, ['A', 'B', 'C', 'D'].find((l) => l !== q.correta)]
-      : q.tipo === 'verdadeiro_falso' ? (q.correta ? ['V', 'F'] : ['F', 'V']) : [q.resposta, '999'];
+    // Gabarito no formato que o app grava: letra (múltipla escolha, lacuna, predição), número da linha (análise do erro),
+    // 'V'/'F' (V ou F) e texto curto "a | b" (numérica, ordenar, ligar pares, cálculo guiado).
+    const letras = ['A', 'B', 'C', 'D'];
+    const texto = (v) => (Array.isArray(v) ? v.flat().join(' | ') : String(v));
+    const [boa, ruim] = ['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo) ? [q.correta, letras.find((l) => l !== q.correta)]
+      : q.tipo === 'analise_erro' ? [String(q.correta), String(q.correta) === '1' ? '2' : '1']
+      : q.tipo === 'verdadeiro_falso' ? (q.correta ? ['V', 'F'] : ['F', 'V'])
+      : q.tipo === 'numerica' ? [q.resposta, '999'] : [texto(q.correta), 'errado'];
     return { id: `rsim${i}`, sessao_id: 'sim1', questao_id: q.id, habilidade: q.habilidade, tipo: q.tipo, origem: 'simulado', tempo_seg: 30,
       resposta: certa ? boa : ruim, correta: certa, respondida_em: '2026-03-21T10:00:00-03:00' };
   });

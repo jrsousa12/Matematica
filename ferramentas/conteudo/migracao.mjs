@@ -93,5 +93,12 @@ export function converterLicao(l) {
 // Vale para lições também (antiga = /^b\d{2}$/).
 export function juntar(migradas, existentes = [], antiga = /^b\d{2}_q\d{2}$/) {
   const ordem = (a, b) => (a.id < b.id ? -1 : 1);
-  return [...migradas].sort(ordem).concat(existentes.filter((q) => !antiga.test(q.id)));
+  // Campo que entrou depois no item migrado (ex.: "leia_mais" das lições) não pode sumir ao migrar de novo.
+  const porId = new Map(existentes.map((e) => [e.id, e]));
+  const comExtras = migradas.map((m) => {
+    const velho = porId.get(m.id);
+    const extras = Object.entries(velho || {}).filter(([k]) => !(k in m));
+    return extras.length ? { ...m, ...Object.fromEntries(extras) } : m;
+  });
+  return comExtras.sort(ordem).concat(existentes.filter((q) => !antiga.test(q.id)));
 }
