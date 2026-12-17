@@ -1,6 +1,6 @@
 {
  "versao": "2027.0.1",
- "nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha).",
+ "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha).",
  "itens": [
   {
    "id": "raiz2", "habilidade": "9N1.3", "pergunta": "Que número sou eu?",
@@ -34,7 +34,7 @@
   },
   {
    "id": "retangulo", "habilidade": "9G1.6", "pergunta": "Que triângulo sou eu?",
-   "pistas": ["Tenho três lados.", "Um dos meus ângulos mede 90°.", "Comigo vale o teorema de Pitágoras: a² + b² = c²."],
+   "pistas": ["Tenho três lados.", "Um dos meus ângulos mede 90°.", "Comigo vale o teorema de Pitágoras: a² = b² + c², com a na hipotenusa."],
    "opcoes": ["Retângulo", "Acutângulo", "Obtusângulo", "Equilátero"],
    "porque": "Um ângulo de 90° define o triângulo retângulo, e é só nele que o quadrado da hipotenusa é a soma dos quadrados dos catetos."
   },

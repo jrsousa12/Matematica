@@ -2,7 +2,7 @@
   "_leia": "Cartas colecionáveis (F7.6). Texto do professor: pode mudar nome, época, tema, fato e meta (acertos para ganhar). 'emblema' escolhe o desenho (js/ui/cartas-svg.js). 'imagem' (opcional, ex.: 'img/cartas/c01.png') troca o desenho por uma imagem; a imagem precisa entrar no sw.js. Mudou: subir content_version e VERSAO.",
   "cartas": [
     { "id": "c01", "nome": "Pitágoras", "epoca": "c. 570–495 a.C.", "meta": 10, "tema": "Geometria", "emblema": "pitagoras",
-      "fato": "A escola de Pitágoras estudou a relação a² + b² = c² nos triângulos retângulos. Os babilônios já usavam essa relação em casos particulares, mais de mil anos antes." },
+      "fato": "A escola de Pitágoras estudou a relação a² = b² + c² (a é a hipotenusa) nos triângulos retângulos. Os babilônios já usavam essa relação em casos particulares, mais de mil anos antes." },
     { "id": "c02", "nome": "Euclides", "epoca": "c. 300 a.C.", "meta": 25, "tema": "Números", "emblema": "euclides",
       "fato": "Escreveu \"Os Elementos\", livro usado para ensinar geometria por mais de 2.000 anos. Nele está a prova de que os números primos nunca acabam." },
     { "id": "c03", "nome": "Hipátia de Alexandria", "epoca": "c. 360–415", "meta": 50, "tema": "Álgebra", "emblema": "hipatia",

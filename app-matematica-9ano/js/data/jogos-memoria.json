@@ -1,6 +1,6 @@
 {
 "versao": "2027.0.1",
-"nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.1). Cada conjunto tem um título, uma dica, uma habilidade (o conjunto só aparece depois que ela é liberada) e pares [face 1, face 2]. As faces de um conjunto devem ser todas diferentes; cada tabuleiro sorteia 4 pares.",
+"nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.1). Cada conjunto tem um título, uma dica, uma habilidade (o conjunto só aparece depois que ela é liberada) e pares [face 1, face 2]. As faces de um conjunto devem ser todas diferentes; cada tabuleiro sorteia 4 pares.",
 "conjuntos": [
   { "id": "potencias", "titulo": "Potência ou raiz e valor", "dica": "Ligue cada potência ou raiz ao seu valor.", "habilidade": "9N1.6",
     "pares": [["2³", "8"], ["5²", "25"], ["√49", "7"], ["10³", "1000"], ["3⁴", "81"], ["√144", "12"], ["(−2)²", "4"], ["³√27", "3"]] },
