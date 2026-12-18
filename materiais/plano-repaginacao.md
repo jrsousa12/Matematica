@@ -65,3 +65,37 @@ Levantamento em 24 perguntas (6 rodadas). Ainda **sem código**: o próximo pass
 
 Aprovados: pedido dos mascotes ao Gemini (poses: feliz, comemorando, consolando, pensando, dormindo, rolando), banco de falas do mascote, lista de sons e animações, Mapa completo com as 4 constelações, cadastro e tour refeitos, passagem segura de quem usa Caderno/Arquipélago.
 **Data-limite: turma começa em 17/02/2027.** Em aberto: código do bichinho, abas Praticar e Estudar, missões/baú/medalhas.
+
+## Desafio do bimestre (no lugar do código do bichinho, 18/12/2026)
+
+- Atividade extra do professor, **gerada no painel como o código do simulado** (habilidades escolhidas → código para a turma).
+- **80% ou mais libera automaticamente** o astronauta com o tatu-bola juntos, **até o fim daquele bimestre**; vale por aluno.
+- **Até 3 tentativas**, com questões diferentes em cada uma.
+
+## Abas
+
+- **Praticar:** no topo "Revise seus erros (N)"; abaixo blocos grandes: Treino relâmpago, Jogos, Flashcards, Simulado, Laboratórios.
+- **Estudar:** caixa "O que você quer rever?" que procura em tudo; abaixo blocos: Lições, Colinhas, Glossário, Tabelas, Extras.
+
+## Missões, baú e medalhas
+
+- **3 missões por dia**, sorteadas entre: fazer 1 missão da trilha, acertar X seguidas, revisar 3 erros, ler colinha/lição ou treino relâmpago.
+- **Baú pequeno** ao fim de cada missão da trilha e **baú grande** ao completar as 3 do dia. Sai: moedas, carta ou figurinha, acessório do mascote, escudo da sequência.
+- **Medalhas:** constância (7, 30, 60 dias), domínio (habilidade, bimestre, ano), superação (acertar o que errou 2 vezes, zerar o caderno de erros) e desafio do bimestre.
+- Medalhas no ranking: **o aluno decide** (chave no Perfil); o professor sempre vê no painel.
+
+## Calendário proposto (turma começa em 17/02/2027)
+
+Cada parte: prancha → aprovação → código no app de teste → testes. Datas são de entrega no app de teste.
+
+| Parte | O quê | Até |
+| :--- | :--- | :--- |
+| P1 | Fundação: letras B dentro do app, degrau só nos botões, dois céus + escolha, corte automático de animação; Caderno/Arquipélago só no teste e passagem segura | 08/01 |
+| P2 | Barra de 5 botões, abas Praticar e Estudar (com a busca) | 15/01 |
+| P3 | Início nova: saudação, mini-constelação, cartões em fileira (mascote provisório) | 22/01 |
+| P4 | Mascotes do Gemini, falas e movimentos; escolha no cadastro e tour | 29/01 |
+| P5 | Missões diárias, baú e medalhas; sons e vibração | 05/02 |
+| P6 | Desafio do bimestre (painel + app) e o par astronauta + tatu-bola | 10/02 |
+| P7 | Mapa completo (4 constelações), acabamento, `antes-do-main` e passagem ao `main` | 15/02 |
+
+Risco: a tela da Questão e da Correção não cabe com folga; entra depois da P3 se sobrar tempo, senão logo após o início das aulas (só acabamento).
