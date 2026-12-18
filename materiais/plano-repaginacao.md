@@ -46,3 +46,11 @@ Levantamento em 24 perguntas (6 rodadas). Ainda **sem código**: o próximo pass
 - **Mascote com jeito de adolescente:** falas curtas e bem-humoradas; Claude propõe, o professor revisa.
 - **Teste de velocidade:** antes de cada parte ir ao app de teste, medir a abertura num celular simples simulado.
 - **Prancha da Início** (comparação de letras, céu e contorno, claro e escuro): https://claude.ai/artifact/1wxkecCsiBxA2L7QSoCH4Y. Aguardando a escolha do professor.
+
+## Escolhas da prancha (18/12/2026)
+
+- **Letras B:** Baloo 2 (títulos) + Lexend (texto).
+- **Contorno A:** degrau só nos botões e nas fases; cartões sem contorno, sombra macia.
+- **Céu: duas opções para o aluno**, "céu escuro" e "dia e noite" (claro de dia, estrelado à noite). Sai a "faixa só no topo".
+- **Corujinha recusada** (lembra demais o Duolingo): pensar em outro animal.
+- **Trilha parecida demais com a do Duolingo:** repensar; talvez tirar da Início ou mesclar.
