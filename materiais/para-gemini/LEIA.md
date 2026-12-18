@@ -1,5 +1,7 @@
 # Para o Gemini: o que vale a pena produzir fora e trazer pronto
 
+> **Dificuldade (regra do banco inteiro, 18/12/2026): a cada 15 questões, 8 fáceis, 4 médias e 3 difíceis.**
+>
 > **Antes de produzir questões ou lições, leia `materiais/para-gemini/LEIA-AQUI-ANTES-DE-PRODUZIR-QUESTOES.md`** (erros do primeiro lote, o que ainda falta e lista de conferência).
 
 Contexto: app de Matemática do 9º ano (PWA, JavaScript puro, sem build), do professor-autor. Repositório: github.com/jrsousa12/Matematica.

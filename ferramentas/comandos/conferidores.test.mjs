@@ -10,7 +10,7 @@ after(() => cx.fechar());
 
 const CONFERIDORES = [
   ['conferir-calculo.mjs'], ['conferir-calculo.mjs', '--2027', '--detalhe'], ['conferir-teoria.mjs'], ['conferir-teoria-2027.mjs'],
-  ['conferir-estrutura.mjs'], ['conferir-estrutura-2027.mjs'], ['conferir-diagnostica.mjs'], ['conferir-versoes.mjs'],
+  ['conferir-estrutura.mjs'], ['conferir-estrutura-2027.mjs'], ['conferir-estrutura-2027.mjs', '--detalhe'], ['conferir-diagnostica.mjs'], ['conferir-versoes.mjs'],
   ['conferir-figuras.mjs', '--detalhe'],
 ];
 

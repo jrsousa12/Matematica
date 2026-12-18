@@ -1,5 +1,6 @@
 // Motor de estrutura do conteúdo 2027 (pasta conteudo-2027/, formato novo). O conteúdo antigo segue no conferir-estrutura.mjs.
-// Uso (na raiz): node ferramentas/conferir-estrutura-2027.mjs   (FALHA = defeito; AVISO = desequilíbrio para o professor decidir)
+// Uso (na raiz): node ferramentas/conferir-estrutura-2027.mjs [--detalhe]   (FALHA = defeito; AVISO = desequilíbrio para o professor decidir)
+// A dificuldade fora de 8/4/3 sai numa linha só (meta nova de 18/12/2026, o banco ainda está se ajustando); --detalhe lista cada habilidade.
 // Confere: leitura dos arquivos, indice.json igual à matriz (59 habilidades, bimestre e ordem), regras de cada tipo de questão,
 // IDs e enunciados únicos, figuras válidas, lições em telas e, no conjunto, proporção de dificuldade, letras e V/F por habilidade.
 import { lerConteudo } from './conteudo/leitor.mjs';
@@ -39,7 +40,15 @@ for (const q of c.questoes) {
 }
 for (const l of c.licoes) conferirLicao(l, ctx).forEach((p) => falha(`lição ${l.id ?? '?'} (${l.arquivo}): ${p}`));
 conferirLicoes(c.licoes).forEach(falha);
-conferirConjunto(c.questoes).forEach(aviso);
+const DIFICULDADE = /questões (fáceis|médias|difíceis) \(alvo/;
+const doConjunto = conferirConjunto(c.questoes);
+doConjunto.filter((a) => !DIFICULDADE.test(a)).forEach(aviso);
+const dificuldade = doConjunto.filter((a) => DIFICULDADE.test(a));
+if (dificuldade.length) {
+  const habs = new Set(dificuldade.map((a) => a.split(':')[0])).size;
+  console.log(`AVISO dificuldade: ${habs} habilidade(s) fora de 8 fáceis, 4 médias e 3 difíceis a cada 15 (rode com --detalhe para a lista)`);
+  if (process.argv.includes('--detalhe')) dificuldade.forEach((a) => console.log(`       ${a}`));
+}
 
 const porTipo = {};
 c.questoes.forEach((q) => { porTipo[q.tipo] = (porTipo[q.tipo] ?? 0) + 1; });

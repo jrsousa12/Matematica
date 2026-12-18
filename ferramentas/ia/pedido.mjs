@@ -1,6 +1,6 @@
 // Monta o "pedido" em texto que o professor cola no Gemini (ou DeepSeek) para gerar questões de UMA habilidade.
 // montarPedido({ habilidade, quantidade, existentes[], exemplos[] }) -> string. Funções puras (testadas em ia.test.mjs).
-import { PROPORCAO_PEDIDO } from '../conteudo/regras-conjunto.mjs';
+import { PROPORCAO } from '../conteudo/regras-conjunto.mjs';
 import { TIPOS_NOVOS_PEDIDO, NOMES_NOVOS, FRACAO_DE_NOVOS, REGRAS_NOVOS } from './pedido-tipos-novos.mjs';
 
 // Reparte N em partes inteiras que somam N, seguindo as proporções (o que sobra vai para a maior parte).
@@ -17,7 +17,7 @@ export function distribuicao(n, novos = false) {
   const nNovos = novos ? Math.round(n * FRACAO_DE_NOVOS) : 0;
   const tipos = { ...repartir(n - nNovos, { multipla_escolha: 60, numerica: 25, verdadeiro_falso: 15 }),
     ...(novos ? repartir(nNovos, Object.fromEntries(TIPOS_NOVOS_PEDIDO.map((t) => [t, 1]))) : {}) };
-  const dificuldades = repartir(n, PROPORCAO_PEDIDO);
+  const dificuldades = repartir(n, PROPORCAO);
   const comLetra = tipos.multipla_escolha + (tipos.lacuna ?? 0) + (tipos.predicao ?? 0);
   const letras = repartir(comLetra, { A: 1, B: 1, C: 1, D: 1 });
   const verdadeiras = Math.round(tipos.verdadeiro_falso / 2);

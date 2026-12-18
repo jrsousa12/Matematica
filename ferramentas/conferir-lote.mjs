@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { lerConteudo } from './conteudo/leitor.mjs';
 import { conferirQuestao } from './conteudo/regras-questao.mjs';
-import { conferirConjunto, PROPORCAO_PEDIDO } from './conteudo/regras-conjunto.mjs';
+import { conferirConjunto } from './conteudo/regras-conjunto.mjs';
 import { conferirConta } from './ia/receber.mjs';
 import { PASTA_RASCUNHO, lerRascunhos } from './lote/gravar.mjs';
 
@@ -29,6 +29,6 @@ for (const q of qs) {
   ids.add(q.id); vistos.set(k, q.id);
   p.forEach((m) => { falhas += 1; console.log(`FALHA ${q.id}: ${m}`); });
 }
-conferirConjunto(qs, { proporcao: PROPORCAO_PEDIDO }).forEach((a) => console.log(`AVISO ${a}`));
+conferirConjunto(qs).forEach((a) => console.log(`AVISO ${a}`));
 console.log(falhas ? `\n${falhas} falha(s).` : `OK     ${qs.length} questões do lote ${lote} em ordem`);
 process.exitCode = falhas ? 1 : 0; // sem process.exit: ele pode cortar o fim da saída quando outro programa a lê

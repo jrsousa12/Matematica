@@ -25,7 +25,7 @@ O Claude Code roda conferidores automáticos em tudo o que você entregar. No pr
 Os valores válidos são **exatamente** `facil`, `media` e `dificil`. 115 questões vieram com `medio` e reprovaram. **Nunca escreva `medio` ou `média`.**
 
 ### 3.2 Dificuldade fora do pedido
-Siga a dificuldade do pedido: **a cada 15 questões, 8 fáceis, 4 médias e 3 difíceis** (decisão do professor, 18/12/2026). Fácil de verdade é um passo só e números pequenos; não marque como fácil uma questão de dois passos.
+**Regra permanente do banco inteiro** (vale para toda habilidade e todo lote, com o pedido ou sem ele). Siga a dificuldade do pedido: **a cada 15 questões, 8 fáceis, 4 médias e 3 difíceis** (decisão do professor, 18/12/2026). Fácil de verdade é um passo só e números pequenos; não marque como fácil uma questão de dois passos.
 
 ### 3.3 Letras certas desequilibradas
 Em muitas habilidades a letra certa era B em 9 ou 10 de 15, e C e D quase nunca. **Distribua a resposta certa por A, B, C e D de forma equilibrada em cada habilidade.** Dica: depois de escrever, conte as letras e troque as alternativas de lugar até ficar parecido. Cuidado: ao mover uma alternativa, mova junto o motivo dela em `explicacao_alternativas`.
@@ -81,6 +81,7 @@ Já existem 48 lições do primeiro lote. Para **lições adicionais** da mesma 
 ## 7. Antes de entregar, faça esta lista
 
 - [ ] Nenhuma `dificuldade` fora de `facil`, `media`, `dificil`.
+- [ ] Dificuldade na proporção do banco: **a cada 15 questões, 8 fáceis, 4 médias e 3 difíceis** (em 30 questões: 16, 8 e 6).
 - [ ] Cerca de 6 médias por 15 questões.
 - [ ] Letra certa equilibrada entre A, B, C e D por habilidade.
 - [ ] Nenhum enunciado com resíduo ("Não,", "pense bem", "?" no meio).
