@@ -1,0 +1,41 @@
+# Repaginação do visual (decisões do professor, 18/12/2026)
+
+Levantamento em 24 perguntas (6 rodadas). Ainda **sem código**: o próximo passo é a prancha de comparação.
+
+## Rumo
+
+- **Um visual só para os alunos: a Constelação, repaginada.** Caderno de campo e Arquipélago ficam guardados no código e continuam disponíveis **só no app de teste**.
+- Referência: **Duolingo**, com acabamento **premium**.
+- Incomoda hoje: parece antigo/amador, não se acham as coisas, telas paradas, falta sensação premium.
+- **Primeira tela a ficar pronta: Início.** A tela da Questão só depois da Início aprovada.
+
+## Organização (menus)
+
+- **Barra de baixo com 5 botões:** Início, Mapa, Praticar (jogos, caderno de erros, flashcards), Estudar (glossário, colinhas, tabelas, extras) e Perfil (álbum, cartas, Loja, ranking, configurações).
+- **Início:** mascote com saudação e o **caminho do mapa** na própria tela (trilha rolando para baixo).
+- Cartões da Início (prova, meta de treino, curiosidade, mini-simulado, avisos) viram **fileira que se arrasta para o lado**.
+
+## Mascote (sai do "adiado")
+
+- **Dois mascotes, o aluno escolhe um** (no cadastro; troca no Perfil): **corujinha** e **astronauta**.
+- Desenho feito pelo professor no **Gemini**, em **SVG com as partes separadas** (corpo, olhos, boca, asas/braços) para o app animar. Claude prepara o pedido com as regras.
+- Faz: saudação, comemorar acertos, consolar no erro (sem bronca), dar dicas, mudar com o nível (acessórios, roupinhas na Loja), reagir à sequência (3, 5, 10 seguidas), gracinha ao ser tocado, "parado vivo" (respira, pisca, olha), horário e datas (bom-dia, festa junina, véspera da prova).
+
+## Movimento, gamificação e premium
+
+- Movimento **bastante, estilo jogo**: telas deslizam, botões afundam, XP e moedas contam subindo, barra enche com brilho, confete.
+- **Celular fraco: automático** (percebe aparelho lento ou "reduzir movimento" e corta o pesado).
+- Novos: **baú de recompensa**, **conquistas (medalhas)**, **missões diárias** (3 por dia).
+- Premium = brilho e profundidade, acabamento fino, sons e vibração, ilustrações próprias.
+
+## Para ver na prancha antes de decidir
+
+1. Letras: 3 combinações (hoje Lexend + Lilita One).
+2. Céu: escuro mais vivo / só faixa no topo / claro de dia e céu à noite.
+3. Contornos com "degrau": só nos botões / em tudo / nenhum.
+
+## Regras e limites
+
+- Prazo: **tudo no app principal antes das aulas de 2027**.
+- Aprovação: **prancha clicável antes do código**, parte por parte; código vai primeiro para o app de teste.
+- Proibido: distrair do estudo, perder dados do aluno, ficar infantil (9º ano, 14–15 anos), ficar pesado ou lento.
