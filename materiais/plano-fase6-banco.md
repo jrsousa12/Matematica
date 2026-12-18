@@ -14,7 +14,7 @@ Papéis: **o Gemini cria as questões e as imagens; o Claude Code mantém os mot
 | 5 | **Ordem: motores, piloto, produção pelo 1º bimestre.** No 1º bimestre, 9N1.5, 9N2.1 e 9N2.3 já passam de 50; faltam cerca de 197 questões em 8 habilidades (9N1.1: 28, 9N1.2: 30, 9N1.7: 27, 9N1.8: 20, 9N1.9: 27, 9N1.4: 26, 9N1.11: 9, 9N2.4: 30). | 18/12/2026 |
 | 6 | **O professor traz as questões já revisadas** (produz e revisa com o Gemini). O Claude não pede nova revisão do conteúdo: roda os conferidores (gabarito pela `conta`, estrutura, letras, dificuldade, tipos), confere cada imagem contra o enunciado e devolve **só a lista de problemas** encontrados; sem problemas, aprova e publica no `teste`. A ficha do lote continua sendo gerada, para consulta. | 18/12/2026 |
 | 7 | **Piloto na 9N1.7 (Frações e figuras):** quase toda questão pede imagem (pizza, barra, figura dividida); faltam 27 para chegar a 50. | 18/12/2026 |
-| 8 | **Lotes:** 15 questões no piloto (as outras 12 da 9N1.7 num segundo lote, já com as instruções ajustadas); na produção, um lote por habilidade com tudo o que falta para chegar a 50, até 30. | 18/12/2026 |
+| 8 | **Lotes (atualizado em 18/12/2026: o professor subiu o lote para 50 questões):** 15 questões no piloto (as outras 12 da 9N1.7 num segundo lote, já com as instruções ajustadas); na produção, um lote por habilidade com tudo o que falta para chegar a 50, até 30. | 18/12/2026 |
 
 ## 2. Como a imagem entra no app
 

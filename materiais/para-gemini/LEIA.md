@@ -8,7 +8,7 @@ Versão: 18/12/2026. O histórico do que já foi feito está na seção 9.
 
 ## 1. Seu trabalho
 
-- Escrever questões de prática de **uma habilidade por vez**, no lote pedido (15 por padrão).
+- Escrever questões de prática de **uma habilidade por vez**, no lote pedido (**50 por padrão**).
 - Antes de escrever, leia só: o pedido da habilidade e 3 questões parecidas em `conteudo-2027/questoes/<habilidade>.json`.
 - Você **não** envia `id`, `habilidade`, `ativa` nem `fonte`: o Claude Code preenche.
 - O professor aprova. Nada entra no app sem a aprovação dele.
@@ -39,7 +39,7 @@ Todas as questões levam: `codigo` (o da tabela do pedido), `tipo`, `dificuldade
 
 ## 4. Regras de conteúdo (os erros que mais reprovaram)
 
-1. **Dificuldade** só `facil`, `media` ou `dificil` (nunca `medio`). A cada 15 questões: **8 fáceis, 4 médias e 3 difíceis** (em 30: 16, 8 e 6). Fácil é um passo só, com números pequenos.
+1. **Dificuldade** só `facil`, `media` ou `dificil` (nunca `medio`). A cada 15 questões: **8 fáceis, 4 médias e 3 difíceis** (em 30: 16, 8 e 6; em 50: 27, 13 e 10). Fácil é um passo só, com números pequenos.
 2. **Letra certa** equilibrada entre A, B, C e D. Não deixe a B em 9 de 15. Evite "Ambas", "Nenhuma das anteriores" e similares; se usar, deixe sempre em D.
 3. **Enunciado limpo:** uma pergunta só. Sem rascunho ("Não, pense bem"), sem resposta, sem dica. A dica vai em `explicacao_erro`.
 4. **Erro previsto com valor diferente da certa:** `8/33` e `24/99` são o mesmo valor, então reprovam.
@@ -76,7 +76,7 @@ O arquivo é só desenho:
 
 **Estado do banco (18/12/2026, com o piloto da 9N1.7 aprovado):** 1.300 questões em 59 habilidades. **Meta: 50 questões por habilidade.** Faltam 1.792: 1º bimestre 182, 2º bimestre 525, 3º bimestre 595, 4º bimestre 490. Só 5 habilidades chegam à meta.
 
-1. **Quantidade, 1º bimestre primeiro** (ordem do calendário, decisão do plano da Fase 6). Um lote de 15 por habilidade por pedido, repetido até a meta. Os pedidos prontos estão em `materiais/pedidos-gemini/`.
+1. **Quantidade, 1º bimestre primeiro** (ordem do calendário, decisão do plano da Fase 6). Um lote de **50** por habilidade por pedido (decisão do professor, 18/12/2026; antes eram 15), repetido até a meta. Habilidade que já passa de 35 questões ultrapassa a meta com um lote inteiro: se não quiser passar, gere o pedido com `--quantidade` menor. Os pedidos prontos estão em `materiais/pedidos-gemini/`.
 2. **Tipos novos, cerca de 30% de cada lote:** lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado. Hoje são 21 de 1.300 (1,6%). Pedido com `--tipos-novos`; formato em `materiais/modelo-questao-professor-tipos-novos.md`.
 3. **Questões de diagnóstica** (`uso: "diagnostica"`): 2 por habilidade, sem repetir as de prática. Hoje são 0. **Ainda não há seção no pedido para isto:** fazer antes de pedir.
 4. **Imagens** em Geometria e Medidas (metade) e nas habilidades que o pedido marcar, com as regras da seção 5.
@@ -100,4 +100,5 @@ Se uma questão for recusada, o Claude Code informa o motivo ao professor, que d
 - **18/12/2026:** imagens só em SVG, porque o Gemini entrega SVG. Motores prontos (6.1a a 6.1g): zip, código por questão, conferência do Claude, publicação, telas no app e no painel, e modo avião.
 - **18/12/2026:** piloto 9N1.7 (Frações e figuras), lote 1: 15 questões, 8 com imagem. Recebido sem recusas; imagens conferidas uma a uma; as contas que o programa não confere foram refeitas à mão. **Aprovado pelo professor e publicado em 18/12/2026** (app 1.46.0): a 9N1.7 passou de 23 para 38 questões. As 5 questões com alternativas em frase perderam a `conta` (não aparecia entre as alternativas); a regra está na seção 3. As observações do piloto (sem título, legenda ou pista; variedade) estão na seção 5.
 - **18/12/2026:** os pedidos de todas as habilidades foram gerados de novo com este mesmo texto (15 por lote; 9N1.7 com `--com-imagem`).
+- **18/12/2026:** o professor subiu o lote para **50 questões** (o limite do comando passou de 40 para 50). Pedidos gerados de novo com 50; o da 9N1.7 virou o lote 2 (`9N1.7-L2-NN`), porque o lote 1 foi o piloto. Num lote de 50, Geometria e Medidas levam 25 imagens.
 - **18/12/2026:** este arquivo substituiu `LEIA-AQUI-ANTES-DE-PRODUZIR-QUESTOES.md` e `FASE6-QUESTOES.md`, que tinham regras repetidas e em parte contraditórias.

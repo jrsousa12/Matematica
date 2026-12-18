@@ -1,6 +1,6 @@
 // Gera o texto do pedido para o Gemini (ou outra IA) criar questões.
-// Uso (na raiz): node ferramentas/gerar-pedido-ia.mjs --habilidade 9N1.11 [--quantidade 15]
-//                node ferramentas/gerar-pedido-ia.mjs --bimestre 1 [--quantidade 15]   (um pedido por habilidade do bimestre)
+// Uso (na raiz): node ferramentas/gerar-pedido-ia.mjs --habilidade 9N1.11 [--quantidade 50]
+//                node ferramentas/gerar-pedido-ia.mjs --bimestre 1 [--quantidade 50]   (um pedido por habilidade do bimestre)
 //                --numero N: número do lote nos códigos das questões (9N1.7-L<N>-01...; padrão 1)
 //                --com-imagem: metade das questões leva imagem mesmo em habilidade de Números (padrão: só Geometria e Medidas)
 //                acrescente --tipos-novos para pedir também lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado (~30%)
@@ -14,14 +14,14 @@ import { montarCodigos } from './ia/codigos.mjs';
 import { limparEnunciado } from './calculo/auto.mjs';
 
 const arg = (nome, padrao) => { const i = process.argv.indexOf(`--${nome}`); return i > 0 ? process.argv[i + 1] : padrao; };
-const quantidade = Number(arg('quantidade', 15));
+const quantidade = Number(arg('quantidade', 50));
 const numero = Number(arg('numero', 1));
 const c = lerConteudo();
 const codigos = arg('bimestre')
   ? c.indice.habilidades.filter((h) => h.bimestre === Number(arg('bimestre'))).sort((a, b) => a.ordem - b.ordem).map((h) => h.codigo)
   : [arg('habilidade')];
-if (!codigos[0] || !Number.isInteger(quantidade) || quantidade < 3 || quantidade > 40 || !Number.isInteger(numero) || numero < 1) {
-  console.log('Uso: node ferramentas/gerar-pedido-ia.mjs --habilidade 9N1.11 [--quantidade 15] [--numero 1]   (de 3 a 40 questões)\n  ou: --bimestre 1');
+if (!codigos[0] || !Number.isInteger(quantidade) || quantidade < 3 || quantidade > 50 || !Number.isInteger(numero) || numero < 1) {
+  console.log('Uso: node ferramentas/gerar-pedido-ia.mjs --habilidade 9N1.11 [--quantidade 50] [--numero 1]   (de 3 a 50 questões; padrão 50)\n  ou: --bimestre 1');
   process.exit(1);
 }
 const limpar = ({ id, habilidade: h, uso, ativa, fonte, arquivo, habilidadeDoArquivo, ...resto }) => resto;
