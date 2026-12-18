@@ -60,3 +60,8 @@ Levantamento em 24 perguntas (6 rodadas). Ainda **sem código**: o próximo pass
 - **Mascotes: tatu-bola e astronauta (adolescente).** O aluno escolhe um. Quem vai bem recebe do professor um **código** que libera os dois juntos: o astronauta com o tatu-bola de bichinho.
 - **Trilha: mini-constelação na Início.** Só o bimestre atual; as habilidades são estrelas ligadas por linhas que acendem ao terminar; botão "Continuar"; tocar na constelação abre o Mapa completo.
 - **Escolha do céu:** perguntada no cadastro, com as duas prévias; troca depois em Configurações.
+
+## Itens aprovados para o plano (18/12/2026)
+
+Aprovados: pedido dos mascotes ao Gemini (poses: feliz, comemorando, consolando, pensando, dormindo, rolando), banco de falas do mascote, lista de sons e animações, Mapa completo com as 4 constelações, cadastro e tour refeitos, passagem segura de quem usa Caderno/Arquipélago.
+**Data-limite: turma começa em 17/02/2027.** Em aberto: código do bichinho, abas Praticar e Estudar, missões/baú/medalhas.
