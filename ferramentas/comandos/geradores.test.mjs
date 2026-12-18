@@ -90,3 +90,10 @@ test('exportar-svg: SVG avulso com cores fixas (claro e escuro) e as recusas', (
   assert.equal(ruim.status, 1);
   assert.match(ruim.saida, /Erros de validacao/);
 });
+
+test('figura.mjs prancha: foto WebP de referência para o Gemini', () => {
+  const r = cx.rodar(['ferramentas/figuras/figura.mjs', 'prancha']);
+  assert.equal(r.status, 0, r.saida);
+  assert.match(r.saida, /prancha-de-referencia\.webp \(1000 px/);
+  assert.equal(cx.lerBytes('materiais/para-gemini/prancha-de-referencia.webp').toString('latin1', 8, 12), 'WEBP');
+});

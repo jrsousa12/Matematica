@@ -1,6 +1,6 @@
 # Plano detalhado dos motores da Fase 6: questões com imagem (18/12/2026)
 
-**Situação: validado pelo professor em 18/12/2026 (respostas A a E na seção 4).** Feitos: 6.1a, 6.1b e 6.1f. Próximo: 6.1b2.
+**Situação: validado pelo professor em 18/12/2026 (respostas A a E na seção 4).** Feitos: 6.1a, 6.1b, 6.1f e 6.1b2. Próximo: 6.1c.
 Origem: `plano-fase6-banco.md` (8 decisões de 18/12/2026), seção 4, passos 6.1a a 6.1g.
 Cada passo é uma entrega pequena, com os seus testes (regra dos 100%), e vai primeiro para o `teste`.
 
@@ -72,7 +72,9 @@ falarem da mesma questão; não vai para o app.
 - **Testes:** `ferramentas/imagens/imagens.test.mjs` (unitário: ligar, renomear, recusar) e, em `ferramentas/comandos/`,
   o `receber-lote` com um zip de verdade (caminho normal e um defeito plantado: imagem corrompida).
 
-### 6.1b2 Prancha de referência (Sonnet; meia conversa)
+### 6.1b2 Prancha de referência (Sonnet; meia conversa) — FEITO em 18/12/2026
+
+**Como ficou:** `ferramentas/figuras/prancha.mjs` (2 colunas, 1000 px de largura, 8 famílias). Teste: `prancha.test.mjs` e `comandos/geradores.test.mjs`.
 
 - **Arquivo:** `ferramentas/figuras/prancha.mjs` (novo) e o comando `figura.mjs prancha`.
 - **O que faz:** desenha com o motor de figuras uma folha com um exemplo de cada família de molde (triângulo, ângulos,

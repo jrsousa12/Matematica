@@ -6,10 +6,12 @@
 //        Grava ferramentas/saida/figuras/<molde>.html e mostra descrição, contas (para o gabarito) e erros.
 //   node ferramentas/figuras/figura.mjs folha [--animado]           folha de revisão visual de todos os moldes (claro e escuro)
 //   node ferramentas/figuras/figura.mjs conteudo                    figuras usadas nas lições e questões, com erros
+//   node ferramentas/figuras/figura.mjs prancha                     foto WebP com um exemplo de cada família (materiais/para-gemini/prancha-de-referencia.webp)
 //   node ferramentas/figuras/figura.mjs catalogo                    refaz ferramentas/figuras/FIGURAS.md
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { MOLDES, desenhar, calcular } from '../../app-matematica-9ano/js/figuras/figuras.js';
+import { fotografarPrancha } from './prancha.mjs';
 import { RAIZ, ARQ_CATALOGO, gerarCatalogo, figurasDoConteudo } from './catalogo.mjs';
 
 const SAIDA = join(RAIZ, 'ferramentas/saida/figuras');
@@ -69,8 +71,12 @@ const comandos = {
     });
     gravar('conteudo.html', pagina('Figuras do conteúdo', achadas.map(({ onde, fig }) => bloco(onde, fig))));
   },
+  async prancha() {
+    const r = await fotografarPrancha(join(RAIZ, 'materiais/para-gemini/prancha-de-referencia.webp'));
+    console.log(`Gravado: materiais/para-gemini/prancha-de-referencia.webp (${r.largura} px, ${Math.round(r.bytes / 1024)} KB)`);
+  },
   catalogo() { writeFileSync(ARQ_CATALOGO, gerarCatalogo()); console.log(`Catálogo refeito: ferramentas/figuras/FIGURAS.md (${Object.keys(MOLDES).length} moldes).`); },
 };
 
-if (comandos[cmd]) comandos[cmd]();
+if (comandos[cmd]) await comandos[cmd]();
 else console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').filter((l) => l.startsWith('//')).map((l) => l.slice(3)).join('\n'));
