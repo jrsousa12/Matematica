@@ -11,6 +11,7 @@ Nada do que o Gemini entregar vai direto ao app: o professor revisa, e o Claude 
 
 ## 1. Questões (já tem caminho pronto — o mais vantajoso)
 - **Pedido pronto:** `materiais/pedidos-gemini/<habilidade>.md` (um por habilidade). Entregar **só o JSON**, 20 questões, no formato do pedido.
+- **Questões com imagem (Fase 6):** instruções completas, com o padrão das imagens SVG e a entrega em `.zip`, em `materiais/para-gemini/FASE6-QUESTOES.md` (anexar a prancha de referência).
 - **Volta:** salvar a resposta em arquivo e o Claude Code roda `node ferramentas/receber-lote.mjs resposta.json --habilidade <código>`. Os conferidores acusam conta errada e formato errado.
 - Ler antes: o pedido da habilidade e 3 questões parecidas em `conteudo-2027/questoes/` (para copiar o tom e o nível).
 

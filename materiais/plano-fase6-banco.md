@@ -52,7 +52,7 @@ Papéis: **o Gemini cria as questões e as imagens; o Claude Code mantém os mot
 
 Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 
-## 5. Instruções ao Gemini (rascunho; vira `materiais/para-gemini/FASE6-QUESTOES.md` quando os motores estiverem prontos)
+## 5. Instruções ao Gemini (rascunho antigo, em WebP; **a versão valendo, em SVG, está em `materiais/para-gemini/FASE6-QUESTOES.md` desde 18/12/2026**)
 
 > **Você é o autor das questões e das imagens do app de Matemática do 9º ano.** O professor aprova; o Claude Code confere e encaixa.
 >
@@ -97,5 +97,5 @@ Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 ## 7. Próximo passo
 
 Planejamento concluído (8 decisões, 18/12/2026). **Plano detalhado dos motores escrito em `plano-fase6-motores.md`** (arquivos, testes e
-ordem), validado pelo professor em 18/12/2026 (decisões A a E). Depois de prontos os motores, este rascunho de instruções vira
-`materiais/para-gemini/FASE6-QUESTOES.md`, com a prancha de referência anexa.
+ordem), validado pelo professor em 18/12/2026 (decisões A a E). Motores prontos (6.1a a 6.1g, 18/12/2026); o rascunho de instruções virou
+`materiais/para-gemini/FASE6-QUESTOES.md`, com a prancha de referência anexa. **Próximo: 6.4, piloto na 9N1.7.**
