@@ -8,6 +8,7 @@ import { ligarTecladoFisico } from './teclado-fisico.js';
 import { botaoOuvir } from './voz.js';
 import { respostaDada } from '../motor/avaliar.js';
 import { esc } from './comum.js';
+import { htmlImagem } from './imagem-ampliar.js';
 import { EH_NOVO_TIPO, corpoNovoTipo, ligarNovoTipo, marcarNovoTipo } from './questao-tipos.js';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
@@ -19,6 +20,7 @@ export const TECLAS = [
 ];
 
 function figura(q) {
+  if (q.imagem) return htmlImagem(q); // imagem do Gemini (SVG publicado), Fase 6
   if (!q.figura) return '';
   const f = desenhar(q.figura);
   if (f.svg) return `<figure class="figura">${f.svg}</figure>`;

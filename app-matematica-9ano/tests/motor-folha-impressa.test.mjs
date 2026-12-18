@@ -35,3 +35,11 @@ test('folha impressa dos tipos novos: linhas, itens, pares e passos com espaço 
   assert.match(html({ tipo: 'ligar_pares', correta: [['2x', '4'], ['3x', '6']] }), /2x &nbsp;\|&nbsp; 3x/);
   assert.match(html({ tipo: 'calculo_guiado', passos: ['Some', 'Divida'], correta: [1, 2] }), /<li>Some ____________<\/li>/);
 });
+
+test('questão com imagem entra na folha (decisão C da Fase 6) e leva a imagem com a descrição', () => {
+  const im = q('i1', 'facil', { habilidade: 'A', imagem: { arquivo: 'i1.svg', descricao: 'Um "triângulo" com lados 3, 4 e 5.', fonte: 'gemini' } });
+  assert.deepEqual(escolherQuestoesFolha([im, q('a2', 'media')], 'A').map((x) => x.id), ['i1', 'a2']);
+  const html = htmlQuestaoImpressa(im, 1);
+  assert.match(html, /<img class="folha__imagem" src="imagens\/2027\/A\/i1\.svg" alt="Um &quot;triângulo&quot; com lados 3, 4 e 5\.">/);
+  assert.doesNotMatch(htmlQuestaoImpressa(q('a', 'facil'), 1), /<img/);
+});

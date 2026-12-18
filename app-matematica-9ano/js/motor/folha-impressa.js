@@ -2,11 +2,12 @@
 // Funções puras. A tela (js/ui/ficha-imprimir.js) só põe o resultado na página e chama a impressão.
 
 import { respostaCerta } from './avaliar.js';
+import { urlImagem } from './imagem.js';
 
 export const QUESTOES_NA_FICHA = 4;
 const ORDEM = ['facil', 'media', 'media', 'dificil'];
 
-// Uma fácil, duas médias e uma difícil (se faltar, completa com as outras), sem figura e sem questão de diagnóstica.
+// Uma fácil, duas médias e uma difícil (se faltar, completa com as outras), sem figura de molde (a questão com imagem entra, decisão C da Fase 6) e sem questão de diagnóstica.
 // Sempre as mesmas para a mesma habilidade (ordem do ID), para a folha de um colega ser igual.
 export function escolherQuestoesFolha(questoes, habilidade, n = QUESTOES_NA_FICHA) {
   const pool = questoes.filter((q) => q.habilidade === habilidade && q.ativa !== false && q.uso !== 'diagnostica' && !q.figura)
@@ -39,7 +40,9 @@ export function htmlQuestaoImpressa(q, numero) {
   } else {
     corpo = '<p class="folha__linha">Resposta: ______________________</p>';
   }
-  return `<li class="folha__questao"><div>${q.enunciado}</div>${corpo}</li>`;
+  const url = urlImagem(q);
+  const imagem = url ? `<img class="folha__imagem" src="${url}" alt="${String(q.imagem.descricao).replace(/"/g, '&quot;')}">` : '';
+  return `<li class="folha__questao">${imagem}<div>${q.enunciado}</div>${corpo}</li>`;
 }
 
 // "1) C", "2) 3/4", "3) Falso": a resposta certa de cada questão, na ordem da folha.

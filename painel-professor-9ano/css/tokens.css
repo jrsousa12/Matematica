@@ -4,6 +4,7 @@
   --teste-texto: #ffffff;
   --cor-fundo: #f4f6fb;
   --cor-superficie: #ffffff;
+  --imagem-fundo: #ffffff; /* o desenho do Gemini é feito para fundo branco, em qualquer tema */
   --cor-superficie-2: #eef1f8;
   --cor-borda: #d5dbe8;
   --cor-texto: #1b2333;

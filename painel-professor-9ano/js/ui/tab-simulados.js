@@ -8,6 +8,7 @@ import { opcoesDoBimestre, sementeAleatoria, novoSimulado, provaDoCodigo, result
 import { formatarDataHoraBr, isoLocal } from '../util/datas.js';
 import { esc, pilula } from './comum.js';
 import { respostaCerta } from '../compartilhado/motor/avaliar.js';
+import { htmlImagem } from './imagem-questao.js';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
 const pct = (v) => (v === null || v === undefined ? '-' : `${v}%`);
@@ -25,7 +26,7 @@ function htmlQuestao(q) {
   const resposta = ['multipla_escolha', 'lacuna', 'predicao'].includes(x.tipo)
     ? `<ol class="alternativas">${(x.alternativas ?? []).map((a, i) => `<li class="${LETRAS[i] === x.correta ? 'certa' : ''}"><b>${LETRAS[i]})</b> ${a}</li>`).join('')}</ol>`
     : `<p class="suave">Resposta: <strong>${esc(respostaCerta(x))}</strong></p>`;
-  return `<li class="questao-prova" data-questao="${esc(x.id)}"><p><span class="suave">${esc(x.id)} · ${esc(q.habilidade)} · ${esc(x.dificuldade ?? '')}</span><br>${x.enunciado}</p>${resposta}</li>`;
+  return `<li class="questao-prova" data-questao="${esc(x.id)}"><p><span class="suave">${esc(x.id)} · ${esc(q.habilidade)} · ${esc(x.dificuldade ?? '')}</span><br>${x.enunciado}</p>${htmlImagem(x)}${resposta}</li>`;
 }
 
 function htmlProva(sim, prova) {

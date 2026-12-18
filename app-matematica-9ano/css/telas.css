@@ -143,6 +143,7 @@
   #folha-impressa .resumo-licao { color: #000; }
   .folha__cab { border-bottom: 2px solid #000; margin-bottom: 12pt; }
   .folha__questao { margin-bottom: 14pt; break-inside: avoid; }
+  .folha__imagem { display: block; max-width: 9cm; max-height: 6cm; margin-bottom: 6pt; }
   .folha__alternativas { list-style-type: upper-alpha; }
   .folha__gabarito { break-before: page; }
 }

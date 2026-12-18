@@ -14,6 +14,7 @@ import { observarRedeEAtualizacao } from './ui/estados.js';
 import { registrarComAvisoDeVersao } from './ui/aviso-versao.js';
 import { hoje } from './util/datas.js';
 import { marcarAmbiente } from './util/ambiente.js';
+import { ligarImagens } from './ui/imagem-ampliar.js';
 
 marcarAmbiente(); // app tester (/teste/): faixa no topo e dados separados
 
@@ -70,6 +71,7 @@ async function boot() {
   } catch (erro) { /* as telas de hoje seguem com os blocos */ }
   await executarRotina();
   observarViradaDeDia();
+  ligarImagens();
   iniciarRouter();
 }
 
