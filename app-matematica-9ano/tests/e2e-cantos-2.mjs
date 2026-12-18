@@ -29,8 +29,10 @@ await X.page.click('a[data-jogo=pistas]');
 await X.page.waitForSelector('[data-pista]');
 const rotulos = (await X.page.locator('[data-opcao]').allTextContents()).map((x) => x.trim()).sort().join('|');
 const item = pistas.find((i) => [...i.opcoes].sort().join('|') === rotulos);
+// A certa é a opção 0. Texto EXATO: com "contém" o item 9N1.3 (7, −7, 24,5, √7) não deixava nenhum botão errado (falhava 1 em ~14).
+const certaExata = new RegExp(`^\\s*${item.opcoes[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`);
 for (let t = 0; t < 3 && !(await X.page.locator('#jogo-proximo').count()); t++) {
-  await X.page.locator('[data-opcao]:not([disabled])', { hasNotText: item.opcoes[0] }).first().click();
+  await X.page.locator('[data-opcao]:not([disabled])', { hasNotText: certaExata }).first().click();
 }
 await X.page.waitForSelector('#jogo-proximo');
 ok(/Com as 3 pistas, a resposta era/.test(await X.page.textContent('#jogo-correcao')), '"Qual é?": errou as 3 pistas, mostra a resposta');
