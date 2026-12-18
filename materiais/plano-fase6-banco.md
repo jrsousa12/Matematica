@@ -8,13 +8,15 @@ Papéis: **o Gemini cria as questões e as imagens; o Claude Code mantém os mot
 | Nº | Decisão | Data |
 | :-: | :--- | :--- |
 | 1 | **Imagens feitas pelo gerador de imagens do Gemini** (arquivos de imagem prontos). Os SVG desenhados pelos moldes a partir de dados ficam guardados como ideia futura (`REFERENCIA.md`, "Ideias futuras"); o motor de figuras continua servindo às 3 questões e às lições que já o usam. | 18/12/2026 |
+| 2 | **O celular baixa só as imagens dos bimestres já liberados** (app leve; ao liberar um bimestre, as imagens dele descem na próxima vez com internet e passam a funcionar em modo avião; sem imagem, a questão mostra a frase descritiva). | 18/12/2026 |
+| 3 | **O Gemini entrega as imagens já em WebP e no padrão visual dos moldes** do nosso motor de figuras (mesmas cores, traço e jeito de rotular), para as imagens novas parecerem da mesma família das figuras que o app já tem. | 18/12/2026 |
 
 ## 2. Como a imagem entra no app
 
 - **Campo novo na questão:** `"imagem": {"arquivo": "9G2.4_q016.webp", "descricao": "Triângulo retângulo com catetos de 6 cm e 8 cm e a hipotenusa marcada com x.", "fonte": "gemini"}`.
   A `descricao` é obrigatória: é lida pelo alto-falante e aparece para quem não consegue ver a imagem.
 - **Onde ficam:** originais em `conteudo-2027/imagens/<habilidade>/`; o `publicar-conteudo` copia para o app e o painel.
-- **Formato:** WebP, até 800 px de largura e por volta de 50 KB cada (o Gemini entrega PNG ou JPG; o nosso motor converte).
+- **Formato:** WebP, até 800 px de largura e por volta de 50 KB cada. O Gemini já entrega em WebP; o nosso motor só confere e, se passar do tamanho, reduz.
 - **Na tela:** a imagem fica sempre numa moldura branca (legível no tema escuro e nos 3 visuais), com toque para ampliar.
 - **Também aparece em:** Anterior, caderno de erros, resultado do simulado, folha impressa e, no painel, aba Questões e prova impressa.
   O Kahoot pula a questão com imagem, como já faz com figura.
@@ -25,19 +27,20 @@ Papéis: **o Gemini cria as questões e as imagens; o Claude Code mantém os mot
 | :--- | :--- |
 | **Número ou letra errado ou borrado** dentro da imagem (o defeito mais comum desses geradores) | Poucos rótulos e grandes; **o Claude abre cada imagem e confere** se cada número e letra batem com o enunciado e o gabarito; o professor aprova vendo a imagem na ficha |
 | Desenho fora de proporção que engana (ex.: 30° desenhado como 80°) | Medidas proporcionais; se não der, o enunciado avisa "(figura sem escala)" |
-| Peso no celular e modo avião | Compressão para WebP; decisão sobre quando baixar (decisão 2 abaixo) |
+| Peso no celular e modo avião | WebP leve; só baixam as imagens dos bimestres liberados (decisão 2) |
 | Folha impressa em preto e branco | Imagem legível em tons de cinza (contorno escuro, sem informação só na cor) |
 | Direitos e pessoas | Imagem gerada para o app, `fonte: "gemini"` registrada; sem marcas, logotipos nem rostos de pessoas reais |
-| Estilo diferente a cada lote | Um "modelo de estilo" fixo no pedido (seção 5) |
+| Estilo diferente a cada lote | Padrão dos moldes descrito nas instruções e uma **prancha de referência** com figuras do nosso motor (seção 5) |
 
 ## 4. O que muda nos motores (antes de pedir ao Gemini)
 
 | Passo | Motor | O que faz |
 | :-: | :--- | :--- |
 | 6.1a | Formato e conferidor | Campo `imagem` aceito no formato 2027: o arquivo existe, é WebP, está no tamanho e tem `descricao`. "Na figura" sem imagem vira FALHA. |
-| 6.1b | Receber imagens (novo) | Pega a pasta de imagens do Gemini, liga cada uma à sua questão pelo nome, reduz, converte para WebP e recusa arquivo corrompido, pequeno demais ou sem questão. |
+| 6.1b | Receber imagens (novo) | Pega a pasta de imagens do Gemini, liga cada uma à sua questão pelo nome, confere que é WebP, reduz se passar do tamanho e recusa arquivo corrompido, pequeno demais ou sem questão. |
+| 6.1b2 | Prancha de referência (novo) | Gera, com o motor de figuras, uma folha com exemplos de cada molde (triângulo, ângulos, reta numérica, gráficos, sólidos...) em imagem, para anexar ao pedido do Gemini como modelo de estilo. |
 | 6.1c | Publicar | Copia as imagens para o app e o painel; o conferidor de versões acusa cópia velha. |
-| 6.1d | Modo avião | Cache próprio das imagens, num arquivo separado (o `sw.js` está com 275 linhas). |
+| 6.1d | Modo avião | Cache próprio das imagens, num arquivo separado (o `sw.js` está com 275 linhas): guarda as imagens de cada bimestre quando ele é liberado; sem aviso ao aluno, só baixa. |
 | 6.1e | Telas | A questão mostra a imagem com toque para ampliar; as outras telas e o painel também (seção 2). |
 | 6.1f | Ficha do lote | A ficha para o professor mostra cada imagem ao lado da questão, com a conferência do Claude anotada ("rótulos conferidos"). |
 | 6.1g | Testes | Unitários do formato e do motor de imagens; ponta a ponta da questão com imagem, offline incluído. |
@@ -59,11 +62,16 @@ Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 >
 > **Imagens**
 > 7. **Geometria e medidas: pelo menos metade das questões com imagem**; estatística com gráfico: o gráfico vem na imagem.
-> 8. **Uma imagem por questão**, com o nome igual ao `id` da questão (ex.: `9G2.4_q016.png`), e no JSON o campo
->    `"imagem": {"arquivo": "9G2.4_q016.png", "descricao": "uma frase que diz o que a imagem mostra"}`.
-> 9. **Estilo único em todas:** fundo branco liso; traço escuro e limpo, como desenho de livro didático; no máximo
->    2 cores de destaque; legível em preto e branco; formato quadrado ou paisagem, 1024 px; sem sombra, sem textura,
->    sem marca d'água, sem texto além dos rótulos.
+> 8. **Uma imagem por questão**, com o nome igual ao `id` da questão (ex.: `9G2.4_q016.webp`), e no JSON o campo
+>    `"imagem": {"arquivo": "9G2.4_q016.webp", "descricao": "uma frase que diz o que a imagem mostra"}`.
+> 9. **Siga o padrão dos moldes do app** (veja a prancha de referência anexa): fundo branco liso (#ffffff); traço
+>    principal em tinta quase preta (#1a1f36), com 2 a 3 px, linhas retas e limpas, sem efeito de mão livre; destaque
+>    em azul (#2a52be), preenchimento em azul claro (#9db4f0) ou bem claro (#e3e9fb), linha de grade em cinza azulado
+>    (#c9d1e3) e alerta em laranja-escuro (#c2410c); em gráfico com várias séries, nesta ordem: #2a52be, #c2410c,
+>    #1e7a46, #6b3fc4, #8a6a00, #0e7490. Rótulos em letra simples sem serifa, tamanho bem legível, na cor do traço;
+>    ângulo reto com o quadradinho; pontos marcados com bolinha cheia. Sem sombra, sem 3D (exceto sólidos), sem textura,
+>    sem marca d'água, sem texto além dos rótulos. Legível em preto e branco.
+> 9b. **Arquivo:** WebP, até 800 px de largura, até 80 KB, quadrado ou paisagem.
 > 10. **Rótulos:** só os necessários (letras dos vértices, medidas, x), grandes e nítidos. **Confira cada número e letra
 >     da imagem antes de entregar**: precisa ser igual ao enunciado. Medidas proporcionais ou o enunciado diz "(figura sem escala)".
 > 11. A imagem **não entrega a resposta** (não escreva o valor de x nela) e o enunciado não repete o que a imagem já mostra.
@@ -81,9 +89,7 @@ Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 
 ## 7. Próximas decisões (uma por vez)
 
-2. **Quando o celular baixa as imagens:** todas ao instalar (funciona tudo em modo avião, mas pesa: 400 imagens de 50 KB são
-   cerca de 20 MB, hoje o app inteiro tem 3,4 MB) **ou** só as dos bimestres já liberados (mais leve; recomendado).
-3. **Meta de questões por habilidade:** sugestão 30 (hoje 48 habilidades têm 15; cerca de 720 questões novas para revisar), e não 50.
-4. **Ordem:** primeiro os motores (6.1), depois o piloto (6.4)?
-5. **Habilidade do piloto:** 9G2.4 (Pitágoras)?
-6. **Tamanho do lote:** 15 ou 20 questões?
+4. **Meta de questões por habilidade:** sugestão 30 (hoje 48 habilidades têm 15; cerca de 720 questões novas para revisar), e não 50.
+5. **Ordem:** primeiro os motores (6.1), depois o piloto (6.4)?
+6. **Habilidade do piloto:** 9G2.4 (Pitágoras)?
+7. **Tamanho do lote:** 15 ou 20 questões?
