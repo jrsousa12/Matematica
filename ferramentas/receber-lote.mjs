@@ -1,6 +1,6 @@
 // Recebe a resposta do Gemini (ou outra IA): confere cada questão e grava o rascunho e a ficha para o professor revisar.
 // Uso (na raiz): node ferramentas/receber-lote.mjs resposta.json|resposta.zip|pasta --habilidade 9N1.11 [--lote nome] [--codigos tabela.json]
-// O .zip (ou a pasta) traz o JSON e as imagens, cada imagem com o código da questão (9N1.7-L1-07.webp); o .json solto não tem imagens.
+// O .zip (ou a pasta) traz o JSON e as imagens, cada imagem com o código da questão (9N1.7-L1-07.svg); o .json solto não tem imagens.
 // Grava: conteudo-2027/rascunho/<lote>.json (questões aceitas; o app e o painel NÃO leem esta pasta), as imagens em
 // conteudo-2027/rascunho/imagens/<lote>/ e materiais/lotes/<lote>.md (ficha). Nada entra no app até o professor aprovar (aprovar-lote.mjs).
 // A tabela de códigos do pedido (gerar-pedido-ia.mjs) é lida de materiais/pedidos-gemini/<habilidade>.codigos.json, se existir.
@@ -10,7 +10,7 @@ import { lerConteudo, RAIZ } from './conteudo/leitor.mjs';
 import { extrairLista } from './ia/receber.mjs';
 import { conferirCodigos } from './ia/codigos.mjs';
 import { lerEntrada } from './imagens/entrada.mjs';
-import { ligarImagens, finalizarImagens } from './imagens/receber-imagens.mjs';
+import { ligarImagens, medirImagens } from './imagens/receber-imagens.mjs';
 import { registrarLote, dataLocal } from './lote/gravar.mjs';
 
 const arq = process.argv[2];
@@ -31,13 +31,13 @@ const tabela = arg('codigos') ?? join(RAIZ, 'materiais', 'pedidos-gemini', `${ha
 if (arg('codigos') && !existsSync(tabela)) { console.log(`Tabela de códigos não encontrada: ${tabela}`); process.exit(1); }
 const codigos = existsSync(tabela) ? conferirCodigos(JSON.parse(readFileSync(tabela, 'utf8')), extraido.lista) : { avisosLote: [], avisosPorPos: {} };
 const ligadas = ligarImagens(extraido.lista, entrada.arquivos);
-const finais = await finalizarImagens(ligadas.imagens);
+const medidas = medirImagens(ligadas.imagens);
 const juntar = (...partes) => partes.reduce((o, p) => { for (const [k, v] of Object.entries(p)) (o[k] ??= []).push(...v); return o; }, {});
 
 const lote = (arg('lote') ?? `${habilidade}-${dataLocal()}`).replace(/[^\w.-]/g, '-');
 const r = registrarLote({
   itens: ligadas.itens, habilidade, lote, avisosExtracao: [...extraido.avisos, ...entrada.avisos],
-  externo: { problemasPorPos: ligadas.problemas, avisosPorPos: juntar(codigos.avisosPorPos, ligadas.avisos, finais.avisos),
-    avisosLote: [...codigos.avisosLote, ...ligadas.avisosLote], imagens: finais.imagens, info: finais.info },
+  externo: { problemasPorPos: ligadas.problemas, avisosPorPos: juntar(codigos.avisosPorPos, ligadas.avisos, medidas.avisos),
+    avisosLote: [...codigos.avisosLote, ...ligadas.avisosLote], imagens: ligadas.imagens, info: medidas.info },
 });
 process.exit(r.recusadas.length ? 2 : 0);

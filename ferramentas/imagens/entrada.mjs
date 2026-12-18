@@ -5,7 +5,7 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, basename, extname } from 'node:path';
 import { listarZip, lerItem, LIMITE_TOTAL } from '../zip/leitor-zip.mjs';
 
-const EXTENSOES_IMAGEM = ['.webp', '.png', '.jpg', '.jpeg', '.gif', '.bmp'];
+const EXTENSOES_IMAGEM = ['.svg', '.webp', '.png', '.jpg', '.jpeg', '.gif', '.bmp'];
 const ignorado = (nome) => /(^|[\\/])(__MACOSX|\.[^\\/]*)([\\/]|$)/.test(nome);
 
 // Escolhe o JSON e as imagens de uma lista [{ nome, ler() }].

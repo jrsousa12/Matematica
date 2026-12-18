@@ -29,7 +29,7 @@ test('aprovar recusa tudo se algo estiver fora do formato ou repetir o banco', (
 });
 
 // ---- Fase 6, passo 6.1b: imagens na aprovação (decisão D: sem a conferência do Claude, não aprova) ----
-const comImagem = (id, extra = {}) => q(id, `Veja o triângulo ${id}`, { imagem: { arquivo: `${id}.webp`, descricao: 'Triângulo com lados 3, 4 e 5 cm.', fonte: 'gemini' }, ...extra });
+const comImagem = (id, extra = {}) => q(id, `Veja o triângulo ${id}`, { imagem: { arquivo: `${id}.svg`, descricao: 'Triângulo com lados 3, 4 e 5 cm.', fonte: 'gemini' }, ...extra });
 const estado = (ids, conferencia) => ({ ids: new Set(ids), conferencia });
 
 test('aprovar renomeia a imagem para o id definitivo e deixa passar quando o Claude conferiu', () => {
@@ -37,7 +37,7 @@ test('aprovar renomeia a imagem para o id definitivo e deixa passar quando o Cla
     imagens: estado(['9N1.5_q051'], { '9N1.5_q051': { estado: 'ok' } }) });
   assert.deepEqual(r.problemas, []);
   assert.equal(r.entram[0].id, '9N1.5_q061');
-  assert.equal(r.entram[0].imagem.arquivo, '9N1.5_q061.webp');
+  assert.equal(r.entram[0].imagem.arquivo, '9N1.5_q061.svg');
   assert.equal(r.entram[1].imagem, undefined);
 });
 

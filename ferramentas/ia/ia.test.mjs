@@ -160,9 +160,9 @@ test('tabelaCodigos mostra o que cada código pede e o pedido leva a tabela e as
   assert.match(t, /\| X-L1-03 \| .* \| difícil \| falsa \|/);
   assert.match(t, /\| X-L1-04 \| numérica \| fácil \| sem letra \|/);
   const pedido = montarPedido({ habilidade: { codigo: '9G1.1', texto: 'Medir.' }, quantidade: 4, codigos: specs });
-  for (const parte of ['Códigos das questões', 'X-L1-01', 'WebP', '`X-L1-01.webp`', '300 a 800 px', 'único que você acrescenta']) assert.ok(pedido.includes(parte), parte);
+  for (const parte of ['Códigos das questões', 'X-L1-01', 'SVG', '`X-L1-01.svg`', 'viewBox', 'Proibido', 'único que você acrescenta']) assert.ok(pedido.includes(parte), parte);
   assert.ok(!montarPedido({ habilidade: { codigo: '9G1.1', texto: 'Medir.' }, quantidade: 4 }).includes('Códigos das questões'), 'sem códigos, o pedido é o de antes');
-  assert.ok(montarPedido({ habilidade: { codigo: '9G1.1', texto: 'Medir.' }, quantidade: 4, codigos: [{ ...specs[1] }] }).includes('`X-L1-02.webp`'), 'sem código com imagem, usa o primeiro');
+  assert.ok(montarPedido({ habilidade: { codigo: '9G1.1', texto: 'Medir.' }, quantidade: 4, codigos: [{ ...specs[1] }] }).includes('`X-L1-02.svg`'), 'sem código com imagem, usa o primeiro');
 });
 
 test('conferirCodigos: diferença do pedido, código repetido, fora do pedido e faltando viram AVISO', () => {

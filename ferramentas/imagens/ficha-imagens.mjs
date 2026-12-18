@@ -23,11 +23,11 @@ export function resumoImagens(questoes, conferencia = {}) {
 
 export const linhaResumo = (r) => `${MARCA_RESUMO}${r.conferidas} conferidas, ${r.problemas} com problema, ${r.faltam.length} sem conferência`;
 
-const tamanho = (i) => (i ? `${i.largura} × ${i.altura} px, ${i.kb} KB${i.reduzida ? ' (reduzida)' : ''}` : 'tamanho não registrado');
+const tamanho = (i) => (i ? `SVG ${i.largura} × ${i.altura}, ${i.kb} KB` : 'tamanho não registrado');
 
 // Linhas da questão com imagem. caminho = pasta das imagens do lote vista da ficha (link relativo, abre no GitHub e no app do Claude).
 export function linhasImagem(q, info, conferencia, caminho) {
-  return [`![${q.imagem.descricao}](${caminho}/${q.id}.webp)`, `_Imagem:_ ${q.imagem.descricao} ${tamanho(info)}`, `${MARCA_CONFERENCIA} ${textoConferencia(conferencia)}`];
+  return [`![${q.imagem.descricao}](${caminho}/${q.id}.svg)`, `_Imagem:_ ${q.imagem.descricao} ${tamanho(info)}`, `${MARCA_CONFERENCIA} ${textoConferencia(conferencia)}`];
 }
 
 // Troca, na ficha pronta, a linha de conferência de cada questão e o resumo do topo.

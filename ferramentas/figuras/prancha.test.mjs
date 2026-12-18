@@ -5,7 +5,6 @@ import { mkdtempSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { MOLDES } from '../../app-matematica-9ano/js/figuras/figuras.js';
-import { lerWebp } from '../conteudo/regras-imagem.mjs';
 import { montarPrancha, fotografarPrancha, textosQueFaltam, LARGURA } from './prancha.mjs';
 
 test('a prancha tem uma seção por família e só moldes que existem', () => {
@@ -20,11 +19,11 @@ test('a prancha tem uma seção por família e só moldes que existem', () => {
 test('a foto sai em WebP de verdade, com a largura da prancha e mais alta que larga', async () => {
   const destino = join(mkdtempSync(join(tmpdir(), 'mat9-prancha-')), 'sub', 'prancha.webp');
   const r = await fotografarPrancha(destino);
-  const w = lerWebp(readFileSync(destino));
-  assert.equal(w.erro, undefined);
-  assert.equal(w.largura, LARGURA);
+  const b = readFileSync(destino);
+  assert.equal(b.toString('latin1', 8, 12), 'WEBP');
+  assert.equal(b.readUIntLE(24, 3) + 1, LARGURA);
   assert.equal(r.largura, LARGURA);
-  assert.ok(w.altura > w.largura, 'a folha é comprida');
+  assert.ok(b.readUIntLE(27, 3) + 1 > LARGURA, 'a folha é comprida');
   assert.ok(r.bytes > 20 * 1024);
 });
 

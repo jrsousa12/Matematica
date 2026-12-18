@@ -33,7 +33,7 @@ export function prepararAprovacao({ rascunho, idsBanco, enunciadosBanco, menos =
   for (const q of rascunho.filter((x) => !sai.has(x.id))) {
     const { lote: _l, ...limpa } = q;
     const novo = { ...limpa, id: `${q.habilidade}_q${String(proximoNumero(q.habilidade, ids)).padStart(3, '0')}` };
-    if (q.imagem) novo.imagem = { ...q.imagem, arquivo: `${novo.id}.webp` };
+    if (q.imagem) novo.imagem = { ...q.imagem, arquivo: `${novo.id}.svg` };
     ids.push(novo.id);
     problemasDaImagem(q, imagens).forEach((p) => problemas.push(p));
     conferirQuestao(novo, { habilidades }).forEach((p) => problemas.push(`${q.id}: ${p}`));

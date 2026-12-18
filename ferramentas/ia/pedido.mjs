@@ -79,8 +79,11 @@ ${tabelaCodigos(codigos)}
 ### Imagens (só nas linhas "com imagem")
 
 - Na questão, acrescente \`"imagem": { "descricao": "frase que diz o que a imagem mostra" }\` (pelo menos 15 letras). Nas questões sem imagem, não escreva esse campo.
-- Entregue **um arquivo .zip** com o JSON das questões e, ao lado, uma imagem **WebP** por questão com imagem, com o nome do código (ex.: \`${exemplo}.webp\`).
-- Largura de 300 a 800 px (o ideal é 800) e até 80 KB; fundo branco; legível em preto e branco; números e letras grandes e nítidos.
+- Entregue **um arquivo .zip** com o JSON das questões e, ao lado, uma imagem **SVG** por questão com imagem, com o nome do código (ex.: \`${exemplo}.svg\`).
+- O SVG começa em \`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="...">\` (o \`viewBox\` é obrigatório; a imagem se ajusta à tela do celular) e termina em \`</svg>\`.
+- Fundo branco (um \`<rect width="100%" height="100%" fill="#fff"/>\`), traço escuro (#1e293b), no máximo 3 cores além do preto; legível em preto e branco (diferencie por rótulo ou padrão, não só por cor).
+- Texto com \`font-family="sans-serif"\` e \`font-size\` de pelo menos 14 num viewBox de uns 400 de largura; números e letras grandes e nítidos. Arquivo de até 80 KB.
+- **Proibido** (o arquivo é recusado): \`<script>\`, \`<foreignObject>\`, \`<image>\`, atributos \`onclick\` e parecidos, \`javascript:\`, \`@import\` e qualquer link ou \`url()\` que aponte para fora do arquivo.
 - Todo número e rótulo da imagem precisa bater com o enunciado e com a resposta certa. A imagem não pode mostrar a resposta pronta.
 - O enunciado pode falar "na figura" (só vale nas questões com imagem); sem imagem, não mande olhar figura nenhuma.
 `;
