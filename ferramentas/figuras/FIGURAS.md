@@ -1,6 +1,6 @@
 # Catálogo de figuras (gerado por `node ferramentas/figuras/figura.mjs catalogo`: não editar)
 
-25 moldes. Achar um molde: `node ferramentas/figuras/figura.mjs buscar <palavra>`. Ver o desenho: `figura.mjs ver <molde>`. Como usar e como criar um molde novo: `ferramentas/figuras/LEIA.md`.
+27 moldes. Achar um molde: `node ferramentas/figuras/figura.mjs buscar <palavra>`. Ver o desenho: `figura.mjs ver <molde>`. Como usar e como criar um molde novo: `ferramentas/figuras/LEIA.md`.
 
 ## Números
 
@@ -184,17 +184,30 @@ Exemplo: `{"molde":"circunferencia","dados":{"elementos":["raio","arco","angulo_
 
 ## Geometria: Pitágoras e semelhança
 
-### `pitagoras` (9G2.4, 9N1.6; usado 0x; impressão d4c741ca)
+### `pitagoras` (9G2.4, 9N1.6; usado 0x; impressão 2a24317e)
 
-Triângulo retângulo com um quadrado sobre cada lado e as áreas (a² + b² = c²); animado, os quadrados surgem um a um.
+Triângulo retângulo com um quadrado sobre cada lado (ou modo limpo sem quadrados) e altura relativa opcional.
 
 - `a`: cateto horizontal (número)
 - `b`: cateto vertical (número)
 - `hipotenusa`: opcional: se for dada, o conferidor checa a conta
 - `mostrar`: opcional: "areas" (padrão: 9, 16, 25), "letras" (a², b², c²) ou "nada"
 - `rotulosLados`: opcional: [cateto a, cateto b, hipotenusa], ex.: ["3", "4", "x"]
+- `semQuadrados`: opcional: true desenha só o triângulo retângulo limpo (sem os quadrados nos lados)
+- `altura`: opcional: true desenha a altura tracejada relativa à hipotenusa
+- `rotuloAltura`: opcional: texto da altura quando altura=true, ex.: "h" ou "4,8"
 
 Exemplo: `{"molde":"pitagoras","dados":{"a":3,"b":4,"mostrar":"areas"}}`
+
+### `relacoes_metricas` (9G2.4; usado 0x; impressão 6e0af46a)
+
+Triângulo retângulo com hipotenusa na base, altura tracejada h e projeções m e n (h² = m·n, b² = a·m, c² = a·n).
+
+- `m`: projeção esquerda sobre a hipotenusa (número positivo)
+- `n`: projeção direita sobre a hipotenusa (número positivo)
+- `rotulos`: opcional: [m, n, h, b, c, a] para exibir nos segmentos (ex.: ["9", "16", "h", "", "", "25"])
+
+Exemplo: `{"molde":"relacoes_metricas","dados":{"m":9,"n":16,"rotulos":["9","16","h","b","c","25"]}}`
 
 ### `semelhantes` (9G1.7, 9G2.5, 9A2.1; usado 0x; impressão 559e57c2)
 
@@ -308,3 +321,15 @@ Resolução de conta ou equação, linha por linha, alinhada pelo sinal de igual
 - `figura`: opcional: figura em cima
 
 Exemplo: `{"molde":"resolucao","dados":{"titulo":"Resolvendo a equação","linhas":["2x + 3 = 11","2x = 11 − 3","2x = 8","x = 8 ÷ 2","x = 4"],"notas":[null,"o 3 passa subtraindo",null,"o 2 passa dividindo",null]}}`
+
+### `lado_a_lado` (todas; usado 0x; impressão c00fcab1)
+
+Molde composto que exibe duas figuras lado a lado (ex.: tabela e gráfico, ou sólido e planificação).
+
+- `esquerda`: figura esquerda: { "molde": "...", "dados": { ... } }
+- `direita`: figura direita: { "molde": "...", "dados": { ... } }
+- `titulo`: opcional: título acima do conjunto
+- `rotuloEsquerda`: opcional: legenda curta abaixo da figura esquerda
+- `rotuloDireita`: opcional: legenda curta abaixo da figura direita
+
+Exemplo: `{"molde":"lado_a_lado","dados":{"titulo":"Mesma fração em duas representações","esquerda":{"molde":"fracao_pizza","dados":{"partes":4,"pintadas":3}},"direita":{"molde":"fracao_barra","dados":{"partes":4,"pintadas":3}},"rotuloEsquerda":"Pizza (3/4)","rotuloDireita":"Barra (3/4)"}}`

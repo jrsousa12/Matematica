@@ -69,3 +69,24 @@ test('gerar-documentos: os PDFs do painel', () => {
   const r = cx.rodar(['ferramentas/gerar-documentos.mjs']);
   assert.equal(r.status, 0, r.saida.slice(-800));
 });
+
+test('exportar-svg: SVG avulso com cores fixas (claro e escuro) e as recusas', () => {
+  const dados = '{"a":6,"b":8,"mostrar":"areas"}';
+  let r = cx.rodar(['ferramentas/figuras/exportar-svg.mjs', 'pitagoras', dados]);
+  assert.equal(r.status, 0, r.saida);
+  const claro = cx.ler('ferramentas/saida/figuras/pitagoras.svg');
+  assert.match(claro, /^<svg [^>]*xmlns="http:\/\/www\.w3\.org\/2000\/svg"/);
+  assert.doesNotMatch(claro, /var\(--/, 'nenhuma variável de cor sobra');
+  r = cx.rodar(['ferramentas/figuras/exportar-svg.mjs', 'pitagoras', dados, 'ferramentas/saida/escuro.svg', '--escuro']);
+  assert.match(r.saida, /tema escuro/);
+  const escuro = cx.ler('ferramentas/saida/escuro.svg');
+  assert.doesNotMatch(escuro, /var\(--|currentColor/);
+  assert.match(escuro, /<rect width="100%" height="100%" fill="#1a202d"\/>/);
+  assert.match(claro, /#2a52be/, 'azul do tema claro');
+  assert.match(escuro, /#7f9cff/, 'azul do tema escuro');
+  assert.equal(cx.rodar(['ferramentas/figuras/exportar-svg.mjs']).status, 1);
+  assert.match(cx.rodar(['ferramentas/figuras/exportar-svg.mjs', 'pitagoras', '{quebrado']).saida, /JSON de dados invalido/);
+  const ruim = cx.rodar(['ferramentas/figuras/exportar-svg.mjs', 'pitagoras', '{"a":-1}']);
+  assert.equal(ruim.status, 1);
+  assert.match(ruim.saida, /Erros de validacao/);
+});

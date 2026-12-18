@@ -102,3 +102,51 @@ test('peças: escala de eixo redonda, quebra de linha e encaixe proporcional', (
   const { pts } = encaixar([[0, 0], [2, 1]], 100, 100, 0);
   assert.deepEqual(pts, [[0, 75], [100, 25]]);
 });
+
+// ---- Moldes evoluídos (18/12/2026): pitagoras limpo e com altura, relacoes_metricas e lado_a_lado ----
+const pita = (dados, animado = false) => desenhar({ molde: 'pitagoras', dados: { a: 6, b: 8, ...dados } }, { animado });
+
+test('pitagoras: semQuadrados tira os quadrados e altura desenha a tracejada com o rótulo', () => {
+  const cheio = pita({ mostrar: 'areas' }), limpo = pita({ semQuadrados: true });
+  assert.deepEqual(limpo.erros, []);
+  assert.ok(conta(limpo.svg, /<polygon/g) < conta(cheio.svg, /<polygon/g), 'menos polígonos sem os quadrados');
+  assert.match(limpo.descricao, /\.$/);
+  const alt = pita({ semQuadrados: true, altura: true, rotuloAltura: 'h' });
+  assert.match(alt.descricao, /altura tracejada/);
+  assert.match(alt.svg, /stroke-dasharray/);
+  assert.ok(alt.svg.includes('>h<'), 'rótulo h');
+  const comTudo = pita({ altura: true, mostrar: 'areas' }, true);
+  assert.deepEqual(comTudo.erros, []);
+  assert.ok(conta(comTudo.svg, /class="fg-passo"/g) >= 3, 'triângulo, altura e quadrados em camadas');
+  assert.ok(calcular({ molde: 'pitagoras', dados: { a: 6, b: 8 } }).some((x) => x.nome === 'altura' && x.valor === '4,8'));
+});
+
+test('relacoes_metricas: m=9 e n=16 dão a=25, h=12, b=15, c=20; rótulos em camadas; dados ruins são recusados', () => {
+  const c = Object.fromEntries(calcular({ molde: 'relacoes_metricas', dados: { m: 9, n: 16 } }).map((x) => [x.nome, x.valor]));
+  assert.deepEqual(c, { 'hipotenusa (a)': '25', 'altura (h)': '12', 'cateto esquerdo (b)': '15', 'cateto direito (c)': '20', area: '150' });
+  const r = desenhar({ molde: 'relacoes_metricas', dados: { m: 9, n: 16, rotulos: ['9', '16', 'h', 'b', 'c', '25'] } }, { animado: true });
+  assert.deepEqual(r.erros, []);
+  assert.match(r.descricao, /hipotenusa de base 25.*9 e 16/);
+  assert.ok(r.svg.includes('a = 25'));
+  assert.ok(conta(r.svg, /class="fg-passo"/g) >= 4);
+  assert.ok(desenhar({ molde: 'relacoes_metricas', dados: { m: 4, n: 1 } }).erros.length === 0, 'sem rótulos também desenha');
+  assert.ok(validar({ molde: 'relacoes_metricas', dados: { m: -1, n: 2 } }).length > 0);
+  assert.ok(validar({ molde: 'relacoes_metricas', dados: { m: 1, n: 2, rotulos: ['x'] } }).length > 0);
+});
+
+test('lado_a_lado: duas figuras, legendas, camadas e erros apontando o lado com problema', () => {
+  const dados = { titulo: 'Duas formas', esquerda: { molde: 'fracao_pizza', dados: { partes: 4, pintadas: 3 } }, direita: { molde: 'fracao_barra', dados: { partes: 4, pintadas: 3 } },
+    rotuloEsquerda: 'Pizza', rotuloDireita: 'Barra' };
+  const r = desenhar({ molde: 'lado_a_lado', dados }, { animado: true });
+  assert.deepEqual(r.erros, []);
+  assert.match(r.descricao, /Duas formas\. Comparação lado a lado: Pizza e Barra\./);
+  assert.ok(r.svg.includes('>Pizza<') && r.svg.includes('>Barra<') && r.svg.includes('Duas formas'));
+  assert.ok(conta(r.svg, /class="fg-passo"/g) >= 2);
+  const simples = desenhar({ molde: 'lado_a_lado', dados: { esquerda: dados.esquerda, direita: dados.direita } });
+  assert.deepEqual(simples.erros, []);
+  assert.match(simples.descricao, /^Comparação lado a lado\.$/);
+  const faltam = validar({ molde: 'lado_a_lado', dados: {} });
+  assert.ok(faltam.some((e) => /falta a figura "esquerda"/.test(e)) && faltam.some((e) => /falta a figura "direita"/.test(e)));
+  const ruim = validar({ molde: 'lado_a_lado', dados: { esquerda: { molde: 'nao_existe', dados: {} }, direita: { molde: 'fracao_pizza', dados: { partes: 0, pintadas: 1 } } } });
+  assert.ok(ruim.some((e) => e.startsWith('esquerda:')) && ruim.some((e) => e.startsWith('direita:')));
+});

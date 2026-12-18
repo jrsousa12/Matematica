@@ -80,4 +80,46 @@ const resolucao = {
   },
 };
 
-export const MOLDES = { passos, resolucao };
+
+const lado_a_lado = {
+  resumo: 'Molde composto que exibe duas figuras lado a lado (ex.: tabela e gráfico, ou sólido e planificação).',
+  habilidades: ['todas'],
+  campos: {
+    esquerda: 'figura esquerda: { "molde": "...", "dados": { ... } }',
+    direita: 'figura direita: { "molde": "...", "dados": { ... } }',
+    titulo: 'opcional: título acima do conjunto',
+    rotuloEsquerda: 'opcional: legenda curta abaixo da figura esquerda',
+    rotuloDireita: 'opcional: legenda curta abaixo da figura direita',
+  },
+  exemplo: {
+    titulo: 'Mesma fração em duas representações',
+    esquerda: { molde: 'fracao_pizza', dados: { partes: 4, pintadas: 3 } },
+    direita: { molde: 'fracao_barra', dados: { partes: 4, pintadas: 3 } },
+    rotuloEsquerda: 'Pizza (3/4)',
+    rotuloDireita: 'Barra (3/4)',
+  },
+  conferir(d, ctx) {
+    const e = juntar(txt(d, 'titulo', 50), txt(d, 'rotuloEsquerda', 30), txt(d, 'rotuloDireita', 30));
+    if (!d.esquerda) e.push('falta a figura "esquerda"');
+    else e.push(...ctx.validar(d.esquerda).map((m) => `esquerda: ${m}`));
+    if (!d.direita) e.push('falta a figura "direita"');
+    else e.push(...ctx.validar(d.direita).map((m) => `direita: ${m}`));
+    return e;
+  },
+  descrever: (d) => `${d.titulo ? d.titulo + '. ' : ''}Comparação lado a lado${d.rotuloEsquerda ? `: ${d.rotuloEsquerda}` : ''}${d.rotuloDireita ? ` e ${d.rotuloDireita}` : ''}.`,
+  desenhar(d, ctx) {
+    const W = 420, slotW = 192, slotH = 190, gap = 16, topY = d.titulo ? 28 : 8;
+    const f1 = ctx.corpoDe(d.esquerda), f2 = ctx.corpoDe(d.direita);
+    const encaixarSlot = (f, x0) => {
+      const esc = Math.min(slotW / f.larg, slotH / f.alt), w = f.larg * esc, h = f.alt * esc;
+      return `<svg x="${r2(x0 + (slotW - w) / 2)}" y="${r2(topY + (slotH - h) / 2)}" width="${r2(w)}" height="${r2(h)}" viewBox="0 0 ${r2(f.larg)} ${r2(f.alt)}">${f.corpo}</svg>`;
+    };
+    const comLeg = Boolean(d.rotuloEsquerda || d.rotuloDireita), H = topY + slotH + (comLeg ? 26 : 10);
+    let corpo = d.titulo ? texto(W / 2, 18, d.titulo, { negrito: true, tam: 14 }) : '';
+    corpo += passo(0, encaixarSlot(f1, 10) + (d.rotuloEsquerda ? texto(10 + slotW / 2, topY + slotH + 14, d.rotuloEsquerda, { tam: 12, negrito: true }) : ''));
+    corpo += passo(1, encaixarSlot(f2, 10 + slotW + gap) + (d.rotuloDireita ? texto(10 + slotW + gap + slotW / 2, topY + slotH + 14, d.rotuloDireita, { tam: 12, negrito: true }) : ''));
+    return { larg: W, alt: H, corpo };
+  },
+};
+
+export const MOLDES = { passos, resolucao, lado_a_lado };
