@@ -94,6 +94,6 @@ Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 
 ## 7. Próximo passo
 
-Planejamento concluído (8 decisões, 18/12/2026). Próximo: **plano detalhado dos motores (6.1a a 6.1g)**, com arquivos, testes e
-ordem, validado pelo professor antes do código. Depois de prontos os motores, este rascunho de instruções vira
+Planejamento concluído (8 decisões, 18/12/2026). **Plano detalhado dos motores escrito em `plano-fase6-motores.md`** (arquivos, testes e
+ordem), aguardando a validação do professor antes do código. Depois de prontos os motores, este rascunho de instruções vira
 `materiais/para-gemini/FASE6-QUESTOES.md`, com a prancha de referência anexa.
