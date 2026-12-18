@@ -10,6 +10,7 @@ import { lerEntrada } from './entrada.mjs';
 import { ligarImagens, finalizarImagens, gravarImagens } from './receber-imagens.mjs';
 import { reduzirWebps } from './reduzir.mjs';
 import { lerEstadoImagens, moverImagens } from './aprovar-imagens.mjs';
+import { textoConferencia, resumoImagens, linhaResumo, linhasImagem, atualizarFicha } from './ficha-imagens.mjs';
 import { webpFalso, webpsReais } from './apoio-teste.mjs';
 
 const pasta = () => mkdtempSync(join(tmpdir(), 'mat9-img-'));
@@ -148,4 +149,24 @@ test('aprovar-imagens: lê o estado do rascunho e move as imagens para o id defi
   moverImagens(rasc, [{ id: 'A_q060', habilidade: 'A', imagem: {} }, { id: 'A_q061', habilidade: 'A' }], [{ de: 'A_q051', para: 'A_q060' }, { de: 'A_q053', para: 'A_q061' }], destino);
   assert.deepEqual(readdirSync(join(destino, 'A')), ['A_q060.webp']);
   assert.ok(!existsSync(rasc), 'a pasta do rascunho (com a imagem tirada pelo professor) some');
+});
+
+test('ficha das imagens: textos, resumo, linhas por questão e atualização da ficha pronta', () => {
+  const qs = [{ id: 'A_q051', imagem: { descricao: 'Triângulo 3-4-5.' } }, { id: 'A_q052' }, { id: 'A_q053', imagem: { descricao: 'Outra.' } }, { id: 'A_q054', imagem: { descricao: 'Mais uma.' } }];
+  const conf = { A_q051: { estado: 'ok' }, A_q053: { estado: 'problema', motivo: 'o 8 devia ser 6' } };
+  assert.deepEqual([textoConferencia(undefined), textoConferencia(conf.A_q051), textoConferencia(conf.A_q053)], ['sem conferência', 'rótulos conferidos', 'PROBLEMA: o 8 devia ser 6']);
+  const r = resumoImagens(qs, conf);
+  assert.deepEqual(r, { total: 3, conferidas: 1, problemas: 1, faltam: ['A_q054'] });
+  assert.equal(resumoImagens([{ id: 'x' }]).total, 0);
+  assert.equal(linhaResumo(r), '- Imagens: 1 conferidas, 1 com problema, 1 sem conferência');
+  assert.deepEqual(linhasImagem(qs[0], { largura: 800, altura: 500, kb: 12, reduzida: true }, undefined, '../x'),
+    ['![Triângulo 3-4-5.](../x/A_q051.webp)', '_Imagem:_ Triângulo 3-4-5. 800 × 500 px, 12 KB (reduzida)', '_Conferência da imagem:_ sem conferência']);
+  assert.match(linhasImagem(qs[0], { largura: 8, altura: 5, kb: 1, reduzida: false }, conf.A_q051, '.')[1], /8 × 5 px, 1 KB$/);
+  assert.match(linhasImagem(qs[0], undefined, undefined, '.')[1], /tamanho não registrado/);
+  const md = ['- Imagens: 0 conferidas, 0 com problema, 3 sem conferência', '### A_q051 (código X) · numérica', '_Conferência da imagem:_ sem conferência', '### A_q052 · V/F', 'texto', '### A_q053 · V/F', '_Conferência da imagem:_ sem conferência'].join('\n');
+  const novo = atualizarFicha(md, qs, conf).split('\n');
+  assert.equal(novo[0], '- Imagens: 1 conferidas, 1 com problema, 1 sem conferência');
+  assert.equal(novo[2], '_Conferência da imagem:_ rótulos conferidos');
+  assert.equal(novo[4], 'texto');
+  assert.equal(novo[6], '_Conferência da imagem:_ PROBLEMA: o 8 devia ser 6');
 });

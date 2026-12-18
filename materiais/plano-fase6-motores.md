@@ -1,6 +1,6 @@
 # Plano detalhado dos motores da Fase 6: questões com imagem (18/12/2026)
 
-**Situação: validado pelo professor em 18/12/2026 (respostas A a E na seção 4).** Feitos: 6.1a e 6.1b. Próximo: 6.1f.
+**Situação: validado pelo professor em 18/12/2026 (respostas A a E na seção 4).** Feitos: 6.1a, 6.1b e 6.1f. Próximo: 6.1b2.
 Origem: `plano-fase6-banco.md` (8 decisões de 18/12/2026), seção 4, passos 6.1a a 6.1g.
 Cada passo é uma entrega pequena, com os seus testes (regra dos 100%), e vai primeiro para o `teste`.
 
@@ -124,7 +124,9 @@ falarem da mesma questão; não vai para o app.
   imagem; imagem do bimestre 2 (não liberado) não foi baixada; versão nova do app mantém as imagens; tester e principal
   com caches separados (`e2e-ambiente.mjs`). Unitário da escolha "o que baixar e o que apagar" (função pura).
 
-### 6.1f Ficha do lote e conferência do Claude (Sonnet; 1 conversa)
+### 6.1f Ficha do lote e conferência do Claude (Sonnet; 1 conversa) — FEITO em 18/12/2026
+
+**Como ficou:** `ferramentas/imagens/conferencia.mjs` (comando) e `ficha-imagens.mjs` (textos e atualização da ficha pronta, sem refazê-la). A ficha mostra a imagem por link relativo. Testes em `imagens/imagens.test.mjs` e `comandos/imagens.test.mjs`.
 
 - **Arquivos:** `ferramentas/ia/ficha.mjs` (37 linhas) e `ferramentas/imagens/conferencia.mjs` (novo).
 - **Conferência:** depois do `receber-lote`, o Claude abre cada imagem e confere cada número e letra contra o enunciado e o

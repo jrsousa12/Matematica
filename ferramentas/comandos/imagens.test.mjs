@@ -60,6 +60,42 @@ test('receber-lote com .zip: liga as imagens, reduz a grande, avisa o que difere
   assert.match(ficha, /o pedido era (múltipla escolha|numérica)/, 'a diferença do pedido vira aviso (as questões do teste são todas V ou F)');
 });
 
+test('conferencia.mjs anota ok e problema, atualiza a ficha e o conferir-lote mostra o que falta', () => {
+  const rascunho = cx.lerJson('conteudo-2027/rascunho/caixa-img.json');
+  const [um, dois, tres] = rascunho.filter((q) => q.imagem).map((q) => q.id);
+  const ficha = () => cx.ler('materiais/lotes/caixa-img.md');
+  assert.match(ficha(), /- Imagens: 0 conferidas, 0 com problema, 3 sem conferência/);
+  assert.match(ficha(), new RegExp(`!\\[Triângulo [^\\]]*\\]\\(\\.\\./\\.\\./conteudo-2027/rascunho/imagens/caixa-img/${um}\\.webp\\)`));
+  assert.match(ficha(), /_Imagem:_ Triângulo .* 800 × 500 px, \d+ KB \(reduzida\)/);
+  const antes = cx.rodar(['ferramentas/conferir-lote.mjs', 'caixa-img']);
+  assert.equal(antes.status, 0, antes.saida);
+  assert.match(antes.saida, new RegExp(`AVISO ${um}: imagem sem a conferência do Claude`));
+  const lista = cx.rodar(['ferramentas/imagens/conferencia.mjs', 'caixa-img']);
+  assert.match(lista.saida, /3 imagens|Imagens do lote caixa-img: 3; 0 conferidas, 0 com problema, 3 sem conferência/);
+  let r = cx.rodar(['ferramentas/imagens/conferencia.mjs', 'caixa-img', um.slice(-4), 'ok']);
+  assert.equal(r.status, 0, r.saida);
+  assert.match(r.saida, /rótulos conferidos/);
+  r = cx.rodar(['ferramentas/imagens/conferencia.mjs', 'caixa-img', dois, 'problema', 'o', '8', 'devia', 'ser', '6']);
+  assert.match(r.saida, /PROBLEMA: o 8 devia ser 6/);
+  assert.deepEqual(cx.lerJson('conteudo-2027/rascunho/imagens/caixa-img/conferencia.json'), { [um]: { estado: 'ok' }, [dois]: { estado: 'problema', motivo: 'o 8 devia ser 6' } });
+  assert.match(ficha(), /- Imagens: 1 conferidas, 1 com problema, 1 sem conferência/);
+  assert.match(ficha(), /_Conferência da imagem:_ PROBLEMA: o 8 devia ser 6/);
+  const depois = cx.rodar(['ferramentas/conferir-lote.mjs', 'caixa-img']);
+  assert.equal(depois.status, 1);
+  assert.match(depois.saida, new RegExp(`FALHA ${dois}: imagem com problema na conferência \\(o 8 devia ser 6\\)`));
+  assert.match(depois.saida, new RegExp(`AVISO ${tres}: imagem sem a conferência`));
+  for (const [args, msg] of [[[], /Uso:/], [['caixa-img', 'q999', 'ok'], /Nenhuma questão do lote/], [['caixa-img', rascunho.find((q) => !q.imagem).id, 'ok'], /não tem imagem/],
+    [['caixa-img', um, 'talvez'], /Diga "ok" ou "problema"/], [['caixa-img', um, 'problema'], /escreva o motivo/], [['nao-existe'], /Uso:/]]) {
+    const e = cx.rodar(['ferramentas/imagens/conferencia.mjs', ...args]);
+    assert.equal(e.status, 1, args.join(' '));
+    assert.match(e.saida, msg);
+  }
+  cx.apagar('conteudo-2027/rascunho/imagens/caixa-img/conferencia.json');
+  cx.apagar('materiais/lotes/caixa-img.md');
+  assert.equal(cx.rodar(['ferramentas/imagens/conferencia.mjs', 'caixa-img', um, 'ok']).status, 0, 'sem ficha, só grava a conferência');
+  cx.apagar('conteudo-2027/rascunho/imagens/caixa-img/conferencia.json');
+});
+
 test('aprovar-lote: sem a conferência do Claude não aprova; com ela a imagem vai para conteudo-2027/imagens com o id definitivo', () => {
   const antes = cx.lerJson('conteudo-2027/questoes/9G1.1.json').length;
   const r = cx.rodar(['ferramentas/aprovar-lote.mjs', 'caixa-img']);

@@ -43,7 +43,7 @@ export function registrarLote({ itens, habilidade, lote, origem, fontePadrao, av
     problemasPorPos: externo.problemasPorPos, avisosPorPos: externo.avisosPorPos,
   });
   r.avisosLote.push(...(externo.avisosLote ?? []));
-  if (externo.imagens) gravarImagens(join(PASTA_RASCUNHO, 'imagens', lote), r.aceitas, r.posAceitas, externo.imagens, externo.info);
+  const info = externo.imagens ? gravarImagens(join(PASTA_RASCUNHO, 'imagens', lote), r.aceitas, r.posAceitas, externo.imagens, externo.info) : {};
   const daHab = todas.filter((q) => q.habilidade === habilidade);
   const variacoes = [...daHab, ...r.aceitas].filter((q) => q.fonte?.tipo === 'variacao').length;
   const total = daHab.length + r.aceitas.length;
@@ -53,7 +53,8 @@ export function registrarLote({ itens, habilidade, lote, origem, fontePadrao, av
   mkdirSync(PASTA_RASCUNHO, { recursive: true });
   mkdirSync(PASTA_FICHAS, { recursive: true });
   writeFileSync(join(PASTA_RASCUNHO, `${lote}.json`), JSON.stringify(r.aceitas, null, 2) + '\n');
-  writeFileSync(join(PASTA_FICHAS, `${lote}.md`), fichaDoLote({ lote, habilidade, data, origem, total: itens.length, avisosExtracao, limpar: limparEnunciado, ...r }));
+  writeFileSync(join(PASTA_FICHAS, `${lote}.md`), fichaDoLote({ lote, habilidade, data, origem, total: itens.length, avisosExtracao, limpar: limparEnunciado, ...r,
+    imagens: { info, conferencia: {}, caminho: `../../conteudo-2027/rascunho/imagens/${lote}` } }));
   console.log(`Lote ${lote}: ${r.aceitas.length} aceitas, ${r.recusadas.length} recusadas, de ${itens.length}.`);
   avisosExtracao.forEach((a) => console.log(`AVISO ${a}`));
   r.recusadas.forEach((x) => console.log(`RECUSADA #${x.pos}${x.codigo ? ` (${x.codigo})` : ''}: ${x.problemas.join('; ')}`));
