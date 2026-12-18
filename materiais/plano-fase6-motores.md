@@ -28,7 +28,9 @@ falarem da mesma questão; não vai para o app.
 
 ## 2. Os passos
 
-### 6.1a Formato e conferidor (Sonnet; 1 conversa)
+### 6.1a Formato e conferidor (Sonnet; 1 conversa) — FEITO em 18/12/2026
+
+**Como ficou:** `ferramentas/conteudo/regras-imagem.mjs` (campo, cabeçalho do WebP, arquivo, sobras, `chaveQuestao`), ligado ao `conferirQuestao` e ao `conferir-estrutura-2027`; `chaveQuestao` (texto + figura + descrição da imagem) substituiu a chave de enunciado repetido em 6 lugares; o Kahoot pula questão com imagem. Largura mínima 300 px = FALHA; acima de 800 px ou 80 KB = AVISO (decisão B); sem limite de peso para recusar. Testes: `conteudo/imagem.test.mjs`, `kahoot.test.mjs` e o caso em caixa de `comandos/erros.test.mjs`.
 
 - **Arquivos:** `ferramentas/conteudo/regras-imagem.mjs` (novo, ~80 linhas) e uma linha em `regras-questao.mjs`
   (campo `imagem` aceito; hoje 81 linhas).

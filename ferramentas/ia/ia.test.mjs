@@ -70,7 +70,7 @@ test('processarLote completa os campos, numera e recusa o que está errado', () 
 });
 
 test('processarLote recusa enunciado que já existe no banco', () => {
-  const r = processarLote([ME()], ctx({ enunciadosExistentes: ['Quanto é 3 + 4?|null'] }));
+  const r = processarLote([ME()], ctx({ enunciadosExistentes: ['Quanto é 3 + 4?|null|'] }));
   assert.equal(r.aceitas.length, 0);
 });
 

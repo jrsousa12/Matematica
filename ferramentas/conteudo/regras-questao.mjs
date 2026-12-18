@@ -1,10 +1,11 @@
 // Regras de uma questão do formato 2027 (tipos: multipla_escolha, numerica, verdadeiro_falso e os novos da Etapa 6 em
-// regras-tipos-novos.mjs; figura opcional em qualquer um).
+// regras-tipos-novos.mjs; figura ou imagem opcional em qualquer um).
 // conferirQuestao(q, ctx) devolve a lista de problemas (vazia = questão em ordem). ctx = { habilidades: Set de códigos válidos }.
 // O esquema completo está em REFERENCIA.md, seção "Formato do conteúdo 2027".
 import { validar as validarFigura } from '../../app-matematica-9ano/js/figuras/figuras.js';
 import { lerNumero, conferirNumerica, FORMAS } from '../../app-matematica-9ano/js/motor/resposta-numerica.js';
 import { TIPOS_NOVOS, CAMPOS_NOVOS, problemasTipoNovo } from './regras-tipos-novos.mjs';
+import { problemasImagem } from './regras-imagem.mjs';
 
 export const TIPOS = ['multipla_escolha', 'numerica', 'verdadeiro_falso', ...TIPOS_NOVOS];
 export const DIFICULDADES = ['facil', 'media', 'dificil'];
@@ -13,7 +14,7 @@ export const LETRAS = ['A', 'B', 'C', 'D'];
 const USOS = ['pratica', 'diagnostica'];
 const TAGS = ['span', 'strong', 'b', 'em', 'i', 'sup', 'sub'];
 const RE_ID = /^(b\d{2}_q\d{2}|9[NAGME][12]\.\d+_q\d{3})$/;
-const COMUNS = ['id', 'habilidade', 'tipo', 'dificuldade', 'contextualizada', 'fonte', 'uso', 'ativa', 'enunciado', 'figura',
+const COMUNS = ['id', 'habilidade', 'tipo', 'dificuldade', 'contextualizada', 'fonte', 'uso', 'ativa', 'enunciado', 'figura', 'imagem',
   'explicacao_acerto', 'explicacao_erro', 'conta', 'arquivo', 'habilidadeDoArquivo'];
 const DO_TIPO = {
   multipla_escolha: ['alternativas', 'correta', 'explicacao_alternativas'],
@@ -70,6 +71,7 @@ export function conferirQuestao(q, ctx) {
   else if (['variacao', 'publica'].includes(q.fonte.tipo) && !texto(q.fonte.referencia)) p.push(`fonte "${q.fonte.tipo}" precisa de "referencia" (modelo ou prova de origem)`);
   ['enunciado', 'explicacao_acerto', 'explicacao_erro'].forEach((c) => { if (!texto(q[c])) p.push(`sem "${c}"`); });
   if (q.figura !== undefined) validarFigura(q.figura).forEach((e) => p.push(`figura: ${e}`));
+  p.push(...problemasImagem(q));
   p.push(...problemasDoTipo(q));
   if (q.conta !== undefined && !texto(q.conta)) p.push('"conta" precisa ser um texto com a conta (ex.: "3/4 + 1/2")');
   const aceitos = [...COMUNS, ...(DO_TIPO[q.tipo] ?? [])];

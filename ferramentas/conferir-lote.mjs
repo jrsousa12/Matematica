@@ -3,6 +3,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { lerConteudo } from './conteudo/leitor.mjs';
+import { chaveQuestao } from './conteudo/regras-imagem.mjs';
 import { conferirQuestao } from './conteudo/regras-questao.mjs';
 import { conferirConjunto } from './conteudo/regras-conjunto.mjs';
 import { conferirConta } from './ia/receber.mjs';
@@ -16,7 +17,7 @@ const qs = JSON.parse(readFileSync(arq, 'utf8'));
 const outros = [...c.questoes, ...lerRascunhos(lote)];
 const habilidades = new Set(c.matriz.map((h) => h.codigo));
 let falhas = 0;
-const vistos = new Map(outros.map((q) => [`${q.enunciado}|${JSON.stringify(q.figura ?? null)}`, q.id]));
+const vistos = new Map(outros.map((q) => [chaveQuestao(q), q.id]));
 const ids = new Set(outros.map((q) => q.id));
 for (const q of qs) {
   const p = conferirQuestao(q, { habilidades });
@@ -24,7 +25,7 @@ for (const q of qs) {
   if (conta?.problema) p.push(conta.problema);
   if (conta?.aviso) console.log(`AVISO ${q.id}: ${conta.aviso}`);
   if (ids.has(q.id)) p.push('ID já usado no banco ou em outro rascunho');
-  const k = `${q.enunciado}|${JSON.stringify(q.figura ?? null)}`;
+  const k = chaveQuestao(q);
   if (vistos.has(k)) p.push(`enunciado igual ao de ${vistos.get(k)}`);
   ids.add(q.id); vistos.set(k, q.id);
   p.forEach((m) => { falhas += 1; console.log(`FALHA ${q.id}: ${m}`); });

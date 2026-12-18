@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { lerConteudo, PASTA, RAIZ } from '../conteudo/leitor.mjs';
+import { chaveQuestao } from '../conteudo/regras-imagem.mjs';
 import { processarLote } from '../ia/receber.mjs';
 import { fichaDoLote } from '../ia/ficha.mjs';
 import { limparEnunciado } from '../calculo/auto.mjs';
@@ -23,7 +24,7 @@ export function lerRascunhos(exceto) {
     .flatMap((f) => JSON.parse(readFileSync(join(PASTA_RASCUNHO, f), 'utf8')).map((q) => ({ ...q, lote: f.slice(0, -5) })));
 }
 
-const chave = (q) => `${q.enunciado}|${JSON.stringify(q.figura ?? null)}`;
+const chave = chaveQuestao;
 const limiteVariacao = 0.5;   // regra 3 do plano: no máximo metade da habilidade vinda de variação (AVISO, o professor decide)
 
 // itens: lista crua. Opções: habilidade, lote, origem (texto da ficha), fontePadrao, avisosExtracao.

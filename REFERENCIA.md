@@ -195,6 +195,8 @@ Um passo que começa com "Resposta:" aparece em negrito. Também é aceito o for
 
 ## Formato do conteúdo 2027 (`conteudo-2027/`, Fase 1)
 
+- **Campo `imagem` (Fase 6, 6.1a, 18/12/2026):** `"imagem": {"arquivo": "<id>.webp", "descricao": "...", "fonte": "gemini"}` em qualquer tipo, sem `figura` junto; arquivo em `conteudo-2027/imagens/<habilidade>/<id>.webp`. Regras em `ferramentas/conteudo/regras-imagem.mjs`: descrição de 15 letras ou mais; WebP de verdade (cabeçalho lido sem programa de fora); largura mínima 300 px (FALHA); acima de 800 px ou 80 KB só AVISO; "na figura", "figura abaixo", "gráfico abaixo" etc. sem figura nem imagem = FALHA; imagem sem questão = AVISO.
+
 O app ainda não lê esta pasta (passa a ler na Fase 3). Leitor único: `ferramentas/conteudo/leitor.mjs`; regras em
 `ferramentas/conteudo/regras-questao.mjs` (tipos novos da Etapa 6 em `regras-tipos-novos.mjs`; texto das fichas em `descrever-tipos.mjs`), `regras-conjunto.mjs` e `regras-texto.mjs`; conferidores `conferir-estrutura-2027.mjs`, `conferir-calculo.mjs --2027` e `conferir-teoria-2027.mjs` (todos no `verificar.mjs`); ficha `materiais/revisao-conteudo-2027.md`.
 

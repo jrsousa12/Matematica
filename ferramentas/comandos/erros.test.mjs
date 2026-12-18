@@ -3,6 +3,7 @@
 import test, { before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { novaCaixa } from './caixa.mjs';
 
@@ -95,6 +96,36 @@ test('lote com mais da metade da habilidade vinda de variação ganha aviso', ()
 test('conta escrita à mão inválida é acusada pelo conferidor de cálculo', () => {
   cx.trocar('ferramentas/calculo/solucoes.mjs', 'export const SOLUCOES = {', "export const SOLUCOES = {\n  b01_q01: '2 +* 3',");
   assert.match(cx.rodar(['ferramentas/conferir-calculo.mjs']).saida, /solucao escrita invalida/);
+});
+
+test('imagem de questão no conferir-estrutura-2027: aviso não barra, largura pequena e arquivo ausente barram', () => {
+  const arq = 'conteudo-2027/questoes/9N1.5.json';
+  const lista = cx.lerJson(arq);
+  const i = lista.findIndex((q) => q.tipo === 'verdadeiro_falso');
+  const q = lista[i];
+  const webp = (largura, extra = 0) => {   // WebP sem perdas só com o cabeçalho que o conferidor lê
+    const b = Buffer.alloc(30 + extra);
+    b.write('RIFF', 0, 'latin1'); b.writeUInt32LE(b.length - 8, 4); b.write('WEBPVP8L', 8, 'latin1'); b.writeUInt32LE(5, 16);
+    b[20] = 0x2f; b.writeUInt32LE((largura - 1) | (599 << 14), 21);
+    return b;
+  };
+  const grava = (buf, nome = `${q.id}.webp`) => {
+    mkdirSync(join(cx.pasta, 'conteudo-2027/imagens/9N1.5'), { recursive: true });
+    writeFileSync(join(cx.pasta, 'conteudo-2027/imagens/9N1.5', nome), buf);
+  };
+  lista[i] = { ...q, imagem: { arquivo: `${q.id}.webp`, descricao: 'Reta numérica de 0 a 10 com o ponto 3 marcado.', fonte: 'gemini' } };
+  cx.escrever(arq, lista);
+  falhou(cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']), new RegExp(`FALHA.*${q.id}.*não encontrado`));
+  grava(webp(200));
+  falhou(cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']), new RegExp(`FALHA.*${q.id}.*200 px`));
+  grava(webp(1200, 100 * 1024));
+  grava(webp(800), '9N1.5_q999.webp');
+  const r = cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']);
+  assert.equal(r.status, 0, r.saida.slice(-1500));
+  assert.match(r.saida, new RegExp(`AVISO ${q.id}: imagem: 1200 px`));
+  assert.match(r.saida, /AVISO imagens\/9N1\.5\/9N1\.5_q999\.webp: nenhuma questão usa/);
+  cx.escrever(arq, [...lista.slice(0, i), q, ...lista.slice(i + 1)]);   // devolve a caixa ao normal para os próximos testes
+  cx.apagar('conteudo-2027/imagens');
 });
 
 test('defeitos plantados no conteúdo 2027: gabarito trocado e questão com 3 alternativas', () => {

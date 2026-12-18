@@ -24,6 +24,6 @@ test('aprovar renumera a partir do maior ID do banco e tira as recusadas', () =>
 test('aprovar recusa tudo se algo estiver fora do formato ou repetir o banco', () => {
   const ruim = prepararAprovacao({ rascunho: [q('9N1.5_q051', 'a', { tipo: 'coisa' })], idsBanco: [], enunciadosBanco: [], habilidades });
   assert.ok(ruim.problemas.length);
-  const repetida = prepararAprovacao({ rascunho: [q('9N1.5_q051', 'a')], idsBanco: [], enunciadosBanco: ['a|null'], habilidades });
+  const repetida = prepararAprovacao({ rascunho: [q('9N1.5_q051', 'a')], idsBanco: [], enunciadosBanco: ['a|null|'], habilidades });
   assert.match(repetida.problemas[0], /já existe no banco/);
 });

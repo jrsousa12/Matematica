@@ -5,13 +5,13 @@ import { converterQuestoes, matrizKahoot, montarXlsx, crc32 } from './kahoot.mjs
 
 const mc = (id, extra = {}) => ({ id, tipo: 'multipla_escolha', enunciado: 'Quanto é 2 + 2?', alternativas: ['3', '4', '5', '6'], correta: 'B', ...extra });
 
-test('converte escolha e V/F; pula numérica, figura e texto longo', () => {
+test('converte escolha e V/F; pula numérica, figura, imagem e texto longo', () => {
   const r = converterQuestoes([mc('a'), mc('vf', { tipo: 'verdadeiro_falso', correta: false, alternativas: undefined }),
-    { id: 'n', tipo: 'numerica', enunciado: 'x', resposta: '1' }, mc('f', { figura: {} }), mc('l', { enunciado: 'x'.repeat(96) }),
+    { id: 'n', tipo: 'numerica', enunciado: 'x', resposta: '1' }, mc('f', { figura: {} }), mc('i', { imagem: {} }), mc('l', { enunciado: 'x'.repeat(96) }),
     mc('r', { alternativas: ['a', 'b', 'c', 'x'.repeat(61)] })]);
   assert.deepEqual(r.linhas.map((l) => [l.id, l.certa]), [['a', 2], ['vf', 2]]);
   assert.deepEqual(r.linhas[1].respostas, ['Verdadeiro', 'Falso']);
-  assert.deepEqual(r.puladas.map((p) => p.id), ['n', 'f', 'l', 'r']);
+  assert.deepEqual(r.puladas.map((p) => p.id), ['n', 'f', 'i', 'l', 'r']);
 });
 
 test('frações viram a/b no texto', () => {

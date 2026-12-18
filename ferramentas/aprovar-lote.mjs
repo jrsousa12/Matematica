@@ -6,6 +6,7 @@ import { readFileSync, writeFileSync, existsSync, rmSync, appendFileSync } from 
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { lerConteudo, PASTA, RAIZ } from './conteudo/leitor.mjs';
+import { chaveQuestao } from './conteudo/regras-imagem.mjs';
 import { acharIds, prepararAprovacao } from './lote/aprovar.mjs';
 import { PASTA_RASCUNHO, PASTA_FICHAS, dataLocal } from './lote/gravar.mjs';
 
@@ -23,7 +24,7 @@ const c = lerConteudo();
 const r = prepararAprovacao({
   rascunho, menos: achados, habilidades: new Set(c.matriz.map((h) => h.codigo)),
   idsBanco: c.questoes.map((q) => q.id),
-  enunciadosBanco: c.questoes.map((q) => `${q.enunciado}|${JSON.stringify(q.figura ?? null)}`),
+  enunciadosBanco: c.questoes.map(chaveQuestao),
 });
 if (r.problemas.length) { r.problemas.forEach((p) => console.log(`FALHA ${p}`)); console.log('Nada foi aprovado.'); process.exit(1); }
 if (!r.entram.length) { console.log('Nenhuma questão sobrou para aprovar.'); process.exit(1); }

@@ -1,6 +1,7 @@
 // Recebe a resposta de uma IA: extrai o JSON, completa os campos, confere e separa aceitas de recusadas.
 // Funções puras, sem gravar arquivo (a gravação está em receber-lote.mjs). Testes em ia.test.mjs.
 import { conferirQuestao } from '../conteudo/regras-questao.mjs';
+import { chaveQuestao } from '../conteudo/regras-imagem.mjs';
 import { conferirConjunto } from '../conteudo/regras-conjunto.mjs';
 import { avaliar, valorAlternativa } from '../calculo/racional.mjs';
 import { limparEnunciado } from '../calculo/auto.mjs';
@@ -63,7 +64,7 @@ export function processarLote(itens, { habilidade, lote, data, idsExistentes, en
     const problemas = conferirQuestao(q, { habilidades });
     const c = conferirConta(q, conta);
     if (c?.problema) problemas.push(c.problema);
-    const chave = `${q.enunciado}|${JSON.stringify(q.figura ?? null)}`;
+    const chave = chaveQuestao(q);
     if (vistos.has(chave)) problemas.push('enunciado igual ao de outra questão (do banco ou deste lote)');
     if (problemas.length) return recusadas.push({ pos: i + 1, q, problemas });
     vistos.add(chave); n += 1;

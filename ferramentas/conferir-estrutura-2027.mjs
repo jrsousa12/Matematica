@@ -3,8 +3,10 @@
 // A dificuldade fora de 8/4/3 sai numa linha só (meta nova de 18/12/2026, o banco ainda está se ajustando); --detalhe lista cada habilidade.
 // Confere: leitura dos arquivos, indice.json igual à matriz (59 habilidades, bimestre e ordem), regras de cada tipo de questão,
 // IDs e enunciados únicos, figuras válidas, lições em telas e, no conjunto, proporção de dificuldade, letras e V/F por habilidade.
-import { lerConteudo } from './conteudo/leitor.mjs';
+import { lerConteudo, PASTA } from './conteudo/leitor.mjs';
 import { conferirQuestao } from './conteudo/regras-questao.mjs';
+import { chaveQuestao, conferirArquivoImagem, imagensSobrando } from './conteudo/regras-imagem.mjs';
+import { join } from 'node:path';
 import { conferirConjunto, conferirLicao, conferirLicoes } from './conteudo/regras-conjunto.mjs';
 import { validar as validarFigura } from '../app-matematica-9ano/js/figuras/figuras.js';
 
@@ -28,16 +30,21 @@ for (const h of c.indice.habilidades) {
 [...codigosMatriz].filter((k) => !vistos.has(k)).forEach((k) => falha(`indice.json: falta a habilidade ${k}`));
 
 const ctx = { habilidades: new Set([...vistos].filter((k) => codigosMatriz.has(k))), validarFigura };
+const PASTA_IMAGENS = join(PASTA, 'imagens');
 const ids = new Map(), enunciados = new Map();
 for (const q of c.questoes) {
   const nome = q.id ?? `(sem id em ${q.arquivo})`;
   conferirQuestao(q, ctx).forEach((p) => falha(`${nome}: ${p}`));
+  const arq = conferirArquivoImagem(q, PASTA_IMAGENS);
+  arq.problemas.forEach((p) => falha(`${nome}: ${p}`));
+  arq.avisos.forEach((a) => aviso(`${nome}: ${a}`));
   if (ids.has(q.id)) falha(`${nome}: ID repetido (também em ${ids.get(q.id)})`);
   ids.set(q.id, q.arquivo);
-  const chave = `${q.enunciado}|${JSON.stringify(q.figura ?? null)}`;
+  const chave = chaveQuestao(q);
   if (enunciados.has(chave)) falha(`${nome}: enunciado igual ao de ${enunciados.get(chave)}`);
   enunciados.set(chave, nome);
 }
+imagensSobrando(c.questoes, PASTA_IMAGENS).forEach(aviso);
 for (const l of c.licoes) conferirLicao(l, ctx).forEach((p) => falha(`lição ${l.id ?? '?'} (${l.arquivo}): ${p}`));
 conferirLicoes(c.licoes).forEach(falha);
 const DIFICULDADE = /questões (fáceis|médias|difíceis) \(alvo/;

@@ -25,7 +25,7 @@ export function converterQuestoes(questoes) {
     } else if (q.tipo === 'numerica') { puladas.push({ id: q.id, motivo: 'resposta digitada (o Kahoot só tem escolha)' }); continue; }
     else { puladas.push({ id: q.id, motivo: 'tipo sem equivalente no Kahoot (análise do erro, ordenar, ligar pares ou cálculo guiado)' }); continue; }
     const pergunta = textoPlano(q.enunciado);
-    if (q.figura) { puladas.push({ id: q.id, motivo: 'tem figura (o Kahoot só aceita imagem enviada à parte)' }); continue; }
+    if (q.figura || q.imagem) { puladas.push({ id: q.id, motivo: 'tem figura ou imagem (o Kahoot só aceita imagem enviada à parte)' }); continue; }
     if (pergunta.length > LIMITE_PERGUNTA) { puladas.push({ id: q.id, motivo: `pergunta com ${pergunta.length} caracteres (limite ${LIMITE_PERGUNTA})` }); continue; }
     if (respostas.some((r) => !r || r.length > LIMITE_RESPOSTA)) { puladas.push({ id: q.id, motivo: `alternativa vazia ou acima de ${LIMITE_RESPOSTA} caracteres` }); continue; }
     linhas.push({ id: q.id, pergunta, respostas, certa });
