@@ -2,12 +2,17 @@
 // gerar-pedido-ia (tabela de códigos) -> receber-lote com .zip (liga, mede, recusa; só SVG) -> aprovar-lote (conferência do Claude, move a imagem).
 import test, { before, after } from 'node:test';
 import assert from 'node:assert/strict';
-import { novaCaixa } from './caixa.mjs';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { novaCaixa, RAIZ } from './caixa.mjs';
 import { zipSemCompressao } from '../kahoot/kahoot.mjs';
 import { lerSvg } from '../conteudo/regras-imagem.mjs';
 import { svgTeste } from '../imagens/apoio-teste.mjs';
 
 let cx;
+// Imagens que o repositório de verdade já publica (o piloto da 9N1.7, por exemplo): o teste soma as suas.
+const reais = JSON.parse(readFileSync(join(RAIZ, 'app-matematica-9ano/js/data/2027/indice.json'), 'utf8')).bimestres;
+const qtdReais = reais.reduce((s, b) => s + (b.imagens?.length ?? 0), 0);
 const pesada = svgTeste({ largura: 800, altura: 500, extra: 90 * 1024 }), boa = svgTeste({ largura: 700, altura: 400 });
 before(() => { cx = novaCaixa(); });
 after(() => cx.fechar());
@@ -127,14 +132,14 @@ test('6.1c: o aprovar-lote publica as imagens no app e no painel, o índice list
   const indice = cx.lerJson('app-matematica-9ano/js/data/2027/indice.json');
   const bim = indice.habilidades.find((h) => h.codigo === '9G1.1').bimestre;
   assert.deepEqual(indice.bimestres.find((b) => b.numero === bim).imagens, novas.map((id) => `9G1.1/${id}.svg`).sort());
-  assert.ok(indice.bimestres.filter((b) => b.numero !== bim).every((b) => b.imagens === undefined), 'bimestre sem imagem não ganha a lista');
+  for (const b of indice.bimestres.filter((x) => x.numero !== bim)) assert.deepEqual(b.imagens, reais.find((r) => r.numero === b.numero).imagens, 'os outros bimestres ficam como estavam (sem imagem, não ganham a lista)');
   for (const base of ['app-matematica-9ano', 'painel-professor-9ano']) {
     assert.deepEqual(cx.listar(`${base}/imagens/2027/9G1.1`).sort(), novas.map((id) => `${id}.svg`).sort());
     assert.ok(cx.lerBytes(`${base}/imagens/2027/9G1.1/${novas[0]}.svg`).equals(cx.lerBytes(`conteudo-2027/imagens/9G1.1/${novas[0]}.svg`)));
   }
   assert.ok(!/const ARQUIVOS = \[[\s\S]*?\];/.exec(cx.ler('app-matematica-9ano/sw.js'))[0].includes('imagens/2027'), 'as imagens ficam fora da lista ARQUIVOS do sw.js');
   const versoes = () => cx.rodar(['ferramentas/conferir-versoes.mjs']);
-  assert.match(versoes().saida, /OK +imagens em app-matematica-9ano em dia com o conteudo-2027 \(2 imagens\)/);
+  assert.match(versoes().saida, new RegExp(`OK +imagens em app-matematica-9ano em dia com o conteudo-2027 \\(${2 + qtdReais} imagens\\)`));
   assert.equal(versoes().status, 0, versoes().saida);
   cx.escreverBytes(`app-matematica-9ano/imagens/2027/9G1.1/${novas[0]}.svg`, Buffer.from('<svg viewBox="0 0 1 1"></svg>'));
   cx.apagar(`painel-professor-9ano/imagens/2027/9G1.1/${novas[1]}.svg`);
@@ -144,7 +149,7 @@ test('6.1c: o aprovar-lote publica as imagens no app e no painel, o índice list
   assert.match(ruim.saida, new RegExp(`FALHA +app-matematica-9ano/imagens/2027/ desatualizada \\(9G1\\.1/${novas[0]}\\.svg\\)`));
   assert.match(ruim.saida, new RegExp(`FALHA +painel-professor-9ano/imagens/2027/ desatualizada \\(9G1\\.1/${novas[1]}\\.svg, 9G1\\.1/q999\\.svg\\)`));
   const pub = cx.rodar(['ferramentas/publicar-conteudo.mjs']);
-  assert.match(pub.saida, /2 imagens em imagens\/2027\//);
+  assert.match(pub.saida, new RegExp(`${2 + qtdReais} imagens em imagens/2027/`));
   assert.equal(versoes().status, 0, 'publicar de novo conserta tudo e apaga a imagem que sobrava');
   assert.ok(!cx.existe('painel-professor-9ano/imagens/2027/9G1.1/q999.svg'));
   cx.apagar(`conteudo-2027/imagens/9G1.1/${novas[1]}.svg`);

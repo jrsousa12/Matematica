@@ -248,3 +248,8 @@ _Conferência da imagem:_ rótulos conferidos
 
 _Acerto:_ Correto, é falso! A fração (1/4) só vale quando o inteiro é dividido em 4 partes do mesmo tamanho, e as faixas da figura têm larguras diferentes.
 _Erro:_ É falso. Para representar (1/4), todas as 4 partes precisam ser iguais; na figura, a faixa pintada é menor que as demais.
+
+
+---
+**Aprovado em 2026-12-18:** 15 questões entraram no banco.
+IDs definitivos: 9N1.7_q071 → 9N1.7_q071; 9N1.7_q072 → 9N1.7_q072; 9N1.7_q073 → 9N1.7_q073; 9N1.7_q074 → 9N1.7_q074; 9N1.7_q075 → 9N1.7_q075; 9N1.7_q076 → 9N1.7_q076; 9N1.7_q077 → 9N1.7_q077; 9N1.7_q078 → 9N1.7_q078; 9N1.7_q079 → 9N1.7_q079; 9N1.7_q080 → 9N1.7_q080; 9N1.7_q081 → 9N1.7_q081; 9N1.7_q082 → 9N1.7_q082; 9N1.7_q083 → 9N1.7_q083; 9N1.7_q084 → 9N1.7_q084; 9N1.7_q085 → 9N1.7_q085

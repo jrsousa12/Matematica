@@ -2164,7 +2164,7 @@ Obs.: ____________________
 
 ### 9N1.7: Frações e figuras
 
-23 questões (9 fáceis, 9 médias, 5 difíceis), 0 lição(ões).
+38 questões (17 fáceis, 13 médias, 8 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -2362,6 +2362,132 @@ Obs.: ____________________
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Para representar uma fração como 1/4, a figura precisa ser dividida em partes exatamente iguais.
     - Erro: É falso. O conceito de fração exige que o inteiro seja dividido em partes de mesmo tamanho (áreas iguais).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q071** (múltipla escolha, fácil, fonte: ia) Observe o círculo na figura. Qual fração representa a parte pintada?
+    - A) (5/8)  **(correta)**
+    - B) (3/8) (por que está errada: Essa fração representa a parte que ficou sem pintar (3 de 8).)
+    - C) (8/5) (por que está errada: Numerador e denominador foram invertidos.)
+    - D) (5/3) (por que está errada: O denominador precisa ser o total de partes iguais (8), e não as partes em branco (3).)
+    - Acerto: Correto! São 5 setores pintados de um total de 8 setores iguais: (5/8).
+    - Erro: Conte as partes pintadas em cima (5) e o total de partes iguais embaixo (8): (5/8).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q072** (numérica, fácil, contextualizada, fonte: ia) Um jardim foi dividido em 12 canteiros iguais e 7 deles já receberam flores. Escreva a fração irredutível que representa os canteiros que já receberam flores.
+    - Resposta: **7/12** (forma pedida: fracao_irredutivel)
+    - Erro previsto 5/12: Escreveu a fração dos canteiros ainda vazios em vez dos que receberam flores.
+    - Erro previsto 12/7: Inverteu numerador e denominador.
+    - Acerto: Correto! 7 canteiros de um total de 12 formam (7/12), que já está na forma irredutível.
+    - Erro: Coloque as partes com flores no numerador (7) e o total de canteiros no denominador (12): (7/12).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q073** (múltipla escolha, fácil, fonte: ia) Na figura, a barra está dividida em partes iguais. Que fração corresponde à parte pintada?
+    - A) (7/10) (por que está errada: Essa fração indica a parte não pintada (7 de 10).)
+    - B) (3/10)  **(correta)**
+    - C) (10/3) (por que está errada: Numerador e denominador foram trocados de posição.)
+    - D) (3/7) (por que está errada: O denominador deve ser o total de divisões da barra (10), não as vazias (7).)
+    - Acerto: Correto! A barra tem 10 partes iguais e 3 estão pintadas: (3/10).
+    - Erro: A parte pintada (3) fica no numerador e o total de partes iguais (10) no denominador: (3/10).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q074** (múltipla escolha, fácil, contextualizada, fonte: ia) Para representar a fração (5/12) em um tabuleiro dividido em 12 casas iguais, quantas casas devem ser pintadas?
+    - A) 5  **(correta)**
+    - B) 7 (por que está errada: 7 é o número de casas que ficariam sem pintar (12 − 5).)
+    - C) 12 (por que está errada: 12 é o total de casas do tabuleiro (o denominador).)
+    - D) 17 (por que está errada: Somou numerador e denominador (5 + 12) em vez de ler apenas o numerador.)
+    - Acerto: Correto! O numerador de (5/12) é 5, então pintam-se 5 das 12 casas iguais.
+    - Erro: Em (5/12), o denominador (12) mostra em quantas partes dividir e o numerador (5) mostra quantas partes pintar.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q075** (verdadeiro ou falso, fácil, fonte: ia) Considerando cada barra da figura como 1 inteiro, a região pintada representa a fração (7/5).
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Uma barra inteira tem 5 partes de (1/5) e a segunda tem mais 2 partes: 5 + 2 = 7 partes de (1/5), ou (7/5).
+    - Erro: A afirmação é verdadeira: como cada inteiro está dividido em 5 partes iguais, o denominador é 5 e o total pintado é 5 + 2 = 7, dando (7/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q076** (múltipla escolha, média, contextualizada, fonte: ia) Uma receita pede (3/2) de xícara de farinha. Usando xícaras idênticas divididas ao meio, como essa medida aparece desenhada?
+    - A) 1 xícara cheia e mais 2 metades cheias. (por que está errada: 1 xícara cheia mais 2 metades equivalem a 2 xícaras inteiras (4/2).)
+    - B) 1 xícara cheia e mais 1 metade cheia.  **(correta)**
+    - C) 2 xícaras cheias e mais 1 metade cheia. (por que está errada: 2 xícaras e meia equivalem a 5/2, não a 3/2.)
+    - D) 3 xícaras cheias e nenhuma metade. (por que está errada: 3 xícaras cheias equivalem a 6/2, ignorando o denominador 2.)
+    - Acerto: Correto! (3/2) = (2/2) + (1/2), ou seja, 1 xícara inteira e 1 metade.
+    - Erro: Divida 3 por 2: cabem 1 inteiro (2 metades) e sobra 1 metade, formando 1 xícara cheia e meia.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q077** (múltipla escolha, média, fonte: ia) Observe a malha quadriculada na figura. Qual fração irredutível representa a parte pintada?
+    - A) (2/5) (por que está errada: Essa fração representa a parte não pintada (6/15 = 2/5).)
+    - B) (9/6) (por que está errada: Comparou os quadradinhos pintados (9) com os vazios (6) em vez do total (15).)
+    - C) (5/3) (por que está errada: Inverteu numerador e denominador após simplificar.)
+    - D) (3/5)  **(correta)**
+    - Acerto: Correto! A malha tem 5 × 3 = 15 quadradinhos e 9 pintados; simplificando (9/15) por 3 obtemos (3/5).
+    - Erro: O total de quadradinhos é 15 e há 9 pintados: (9/15). Dividindo numerador e denominador por 3, chega-se a (3/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q078** (múltipla escolha, difícil, contextualizada, fonte: ia) Um confeiteiro usa formas retangulares iguais, cada uma dividida em 6 pedaços. Para entregar um pedido de (17/6) de forma, quantas formas inteiras ele deve comprar no mínimo e quantos pedaços ficarão sobrando?
+    - A) 3 formas e sobra 1 pedaço.  **(correta)**
+    - B) 3 formas e sobram 5 pedaços. (por que está errada: 5 pedaços é a parte usada na 3ª forma, não a sobra (6 − 5 = 1).)
+    - C) 2 formas e sobram 5 pedaços. (por que está errada: 2 formas têm só 12 pedaços, o que não basta para entregar 17.)
+    - D) 17 formas e não sobra pedaço. (por que está errada: Confundiu 17 pedaços de 1/6 com 17 formas inteiras.)
+    - Acerto: Correto! 2 formas dão 12 pedaços e 3 formas dão 18 pedaços; usando 17, sobra 18 − 17 = 1 pedaço.
+    - Erro: Com 6 pedaços por forma, 17 pedaços precisam de 3 formas (3 × 6 = 18 pedaços), sobrando 1 pedaço.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q079** (numérica, fácil, fonte: ia) Escreva a fração irredutível que representa a parte pintada da fita na figura.
+    - Resposta: **4/7** (forma pedida: fracao_irredutivel)
+    - Erro previsto 3/7: Escreveu a fração da parte sem pintar em vez da parte pintada.
+    - Erro previsto 7/4: Inverteu numerador e denominador.
+    - Acerto: Correto! São 4 partes pintadas em um total de 7 partes iguais: (4/7).
+    - Erro: O numerador é 4 (pintadas) e o denominador é 7 (total): (4/7).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q080** (múltipla escolha, fácil, fonte: ia) Qual representação por barras corresponde à fração (4/3)?
+    - A) Uma barra de 4 partes iguais com 3 pintadas. (por que está errada: Isso representa 3/4 (menor que 1 inteiro), e não 4/3.)
+    - B) Uma barra de 3 partes iguais com 2 pintadas. (por que está errada: Isso representa 2/3, pois o numerador seria 2.)
+    - C) Duas barras de 3 partes iguais: uma toda pintada e outra com 1 parte pintada.  **(correta)**
+    - D) Duas barras de 4 partes iguais com 3 partes pintadas no total. (por que está errada: O denominador 3 indica divisão em 3 partes iguais, não em 4.)
+    - Acerto: Correto! (4/3) é maior que 1 inteiro: equivale a 3 partes de uma barra e mais 1 parte de outra barra igual (3 + 1 = 4 terços).
+    - Erro: Como o denominador é 3, divida cada barra em 3 partes iguais; para pintar 4 partes, você precisa de 1 barra inteira (3) e mais 1 parte da segunda.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q081** (múltipla escolha, fácil, fonte: ia) Na figura, cada círculo representa 1 inteiro. Qual fração corresponde ao total de setores pintados?
+    - A) (7/12) (por que está errada: Somou os denominadores dos dois círculos (6 + 6 = 12) em vez de manter 6 como referência de 1 inteiro.)
+    - B) (5/6) (por que está errada: Contou apenas os 5 setores em branco do segundo círculo.)
+    - C) (7/6)  **(correta)**
+    - D) (6/7) (por que está errada: Inverteu numerador e denominador.)
+    - Acerto: Correto! Cada inteiro tem 6 setores, e há 6 + 1 = 7 setores pintados: (7/6).
+    - Erro: Mantenha o denominador 6 (divisões de um único círculo) e conte todos os setores pintados: 6 + 1 = 7, dando (7/6).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q082** (numérica, média, fonte: ia) Em um álbum ilustrado, um quadro inteiro é formado por 8 figurinhas iguais. Se um aluno colou 1 quadro inteiro e mais 6 figurinhas de um segundo quadro igual, qual fração irredutível representa a quantidade colada?
+    - Resposta: **7/4** (forma pedida: fracao_irredutivel)
+    - Erro previsto 14/16: Somou os dois quadros no denominador (8 + 8 = 16) em vez de manter 8.
+    - Erro previsto 6/8: Considerou apenas as figurinhas do segundo quadro.
+    - Acerto: Correto! 8 + 6 = 14 figurinhas de (1/8), ou (14/8). Simplificando por 2, resulta em (7/4).
+    - Erro: Mantenha o denominador 8: 8 + 6 = 14 figurinhas, dando (14/8). Dividindo por 2, a forma irredutível é (7/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Cada barra na figura representa 1 litro de tinta dividido em 4 partes iguais. Que fração de litro está pintada e quanto falta para completar exatamente 3 litros?
+    - A) (11/12) pintados e falta (1/12). (por que está errada: Tomou os 3 litros juntos como denominador (12) em vez de manter 1 litro (4 partes).)
+    - B) (11/4) pintados e falta (1/4).  **(correta)**
+    - C) (3/4) pintados e falta (1/4). (por que está errada: Olhou apenas para a terceira barra e ignorou as duas primeiras cheias.)
+    - D) (11/4) pintados e falta (3/4). (por que está errada: Trocou o que falta (1 parte) pelo que já foi pintado na última barra (3 partes).)
+    - Acerto: Correto! Há 4 + 4 + 3 = 11 partes de (1/4) ((11/4) de litro), faltando apenas 1 parte ((1/4)) para 3 litros ((12/4)).
+    - Erro: Cada litro tem 4 partes: 11 partes pintadas são (11/4). Para chegar a 3 litros (12 partes), falta (1/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q084** (múltipla escolha, média, fonte: ia) Um retângulo está dividido em 4 colunas iguais. Se cada coluna for cortada em 3 quadradinhos iguais e pintarmos 2 colunas inteiras, qual fração simplificada e qual contagem de quadradinhos correspondem à parte pintada?
+    - A) (2/12) e 2 quadradinhos. (por que está errada: Contou apenas 2 quadradinhos em vez de 2 colunas com 3 quadradinhos cada.)
+    - B) (1/3) e 4 quadradinhos. (por que está errada: Corresponde a apenas 1 coluna pintada (4/12 = 1/3).)
+    - C) (3/4) e 9 quadradinhos. (por que está errada: Corresponde a 3 colunas pintadas (9/12 = 3/4).)
+    - D) (1/2) e 6 quadradinhos.  **(correta)**
+    - Acerto: Correto! O total vira 4 × 3 = 12 quadradinhos e 2 colunas dão 2 × 3 = 6 pintados: (6/12) = (1/2).
+    - Erro: Com 3 quadradinhos por coluna, há 12 no total e 6 pintados nas 2 colunas. Simplificando (6/12) por 6, obtemos (1/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q085** (verdadeiro ou falso, difícil, fonte: ia) Como a barra da figura tem 4 faixas e 1 faixa está pintada, a parte pintada representa exatamente (1/4) da barra inteira.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! A fração (1/4) só vale quando o inteiro é dividido em 4 partes do mesmo tamanho, e as faixas da figura têm larguras diferentes.
+    - Erro: É falso. Para representar (1/4), todas as 4 partes precisam ser iguais; na figura, a faixa pintada é menor que as demais.
     - Obs.: ____________________
 
 ### 9N1.8: Frações equivalentes

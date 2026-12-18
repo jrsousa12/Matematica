@@ -133,7 +133,7 @@ ${MODELO}
 3. Verdadeiro ou falso: "correta" é true ou false (sem aspas). O enunciado é uma afirmação, não uma pergunta.
 4. "conta": para toda questão de cálculo (múltipla escolha e numérica), escreva a conta que resolve o problema usando só números e
    + - × ÷ ( ) e frações com /, por exemplo "3/4 + 1/2". Ela será conferida por programa: se não bater com a resposta certa, a questão é recusada.
-   Em questão de V/F ou sem cálculo, omita "conta".
+   Em questão de V/F, sem cálculo ou com alternativas em frases (não só um número), omita "conta".
 5. Frações no texto (enunciado, alternativas, explicações): use exatamente \`<span class="frac"><span>3</span><span>4</span></span>\`.
    Potência: \`10<sup>2</sup>\`. Sinal de menos: "−" (U+2212). Multiplicação: "×". Divisão: "÷". Dinheiro: "R$ 12,50".
    Não use LaTeX, Markdown nem outras tags HTML.

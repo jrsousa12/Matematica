@@ -29,7 +29,7 @@ Todas as questões levam: `codigo` (o da tabela do pedido), `tipo`, `dificuldade
 | `numerica` | `resposta` (texto, ex.: `-3/4`, `0,5`), `forma` (`fracao_irredutivel` ou `decimal`), `erros_previstos` (de 1 a 3; cada um com `resposta` diferente da certa e `motivo`) |
 | `verdadeiro_falso` | `correta` (`true` ou `false`, sem aspas). O enunciado é uma afirmação, não uma pergunta |
 
-- **`conta`:** em toda questão de cálculo (múltipla escolha e numérica), a expressão que dá a resposta certa, só com números, `+ − × ÷ ( )` e frações com `/` (ex.: `3/4 + 1/2`). Em V/F ou sem cálculo, omita. O programa confere: conta que não bate reprova a questão.
+- **`conta`:** em toda questão de cálculo (múltipla escolha e numérica), a expressão que dá a resposta certa, só com números, `+ − × ÷ ( )` e frações com `/` (ex.: `3/4 + 1/2`). Em V/F, sem cálculo ou quando as alternativas são frases (e não só um número), omita. O programa confere: conta que não aparece entre as alternativas reprova a questão (foi o que aconteceu em 5 questões do piloto).
 - **`imagem`:** `{"descricao": "..."}` com 15 letras ou mais, só nas questões com imagem (seção 5).
 - **`uso`:** `"diagnostica"` só nas questões de diagnóstica (seção 7). Nas de prática, omita.
 
@@ -74,16 +74,13 @@ O arquivo é só desenho:
 
 ## 7. O que falta produzir (fila, em ordem)
 
-**Estado do banco (18/12/2026):** 1.285 questões em 59 habilidades. **Meta: 50 questões por habilidade.** Faltam 1.807: 1º bimestre 197, 2º bimestre 525, 3º bimestre 595, 4º bimestre 490. Só 5 habilidades chegam à meta.
+**Estado do banco (18/12/2026, com o piloto da 9N1.7 aprovado):** 1.300 questões em 59 habilidades. **Meta: 50 questões por habilidade.** Faltam 1.792: 1º bimestre 182, 2º bimestre 525, 3º bimestre 595, 4º bimestre 490. Só 5 habilidades chegam à meta.
 
 1. **Quantidade, 1º bimestre primeiro** (ordem do calendário, decisão do plano da Fase 6). Um lote de 15 por habilidade por pedido, repetido até a meta. Os pedidos prontos estão em `materiais/pedidos-gemini/`.
-2. **Tipos novos, cerca de 30% de cada lote:** lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado. Hoje são 21 de 1.285 (1,6%). Pedido com `--tipos-novos`; formato em `materiais/modelo-questao-professor-tipos-novos.md`.
+2. **Tipos novos, cerca de 30% de cada lote:** lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado. Hoje são 21 de 1.300 (1,6%). Pedido com `--tipos-novos`; formato em `materiais/modelo-questao-professor-tipos-novos.md`.
 3. **Questões de diagnóstica** (`uso: "diagnostica"`): 2 por habilidade, sem repetir as de prática. Hoje são 0. **Ainda não há seção no pedido para isto:** fazer antes de pedir.
 4. **Imagens** em Geometria e Medidas (metade) e nas habilidades que o pedido marcar, com as regras da seção 5.
-
-**A confirmar com o professor** (não são pedidos automáticos ainda):
-- Curiosidades: 22 hoje; o pedido original era 60.
-- Mitos ou verdades: 4 no jogo hoje; o pedido original era 40.
+5. **Curiosidades: chegar a 60** (quantidade confirmada pelo professor em 18/12/2026; hoje são 22, faltam 38). Fatos curtos, de até 2 frases, verdadeiros e conferíveis, sem repetir os de `app-matematica-9ano/js/data/curiosidades.json`. Entregue JSON com `texto` e, se houver, `habilidade` ou `bimestre`; **a fonte de cada fato vai à parte**, numa lista para o professor conferir. Sem emojis.
 
 ## 8. O que acontece depois (Claude Code faz; você não precisa)
 
@@ -97,10 +94,10 @@ Se uma questão for recusada, o Claude Code informa o motivo ao professor, que d
 
 - **Até 11/12/2026:** banco antigo (150 questões e 10 lições) migrado para o formato 2027 (`conteudo-2027/`).
 - **16/12/2026:** primeiro lote do Gemini: 720 questões e 48 lições. A conferência reprovou 116 por erros repetidos: dificuldade `medio`, letra certa B em excesso, resíduo no enunciado, conta ausente, erro previsto igual à certa, texto de ideia longo e dados impossíveis. As regras das seções 3 e 4 saíram desse lote.
-- **17/12/2026:** glossário (39 termos), curiosidades (22) e os 6 jogos rápidos revisados e aprovados pelo professor; textos aplicados no app 1.44.5. A lógica dos jogos já está no app (Etapas 8 e 9), então não é mais pedido ao Gemini.
+- **17/12/2026:** glossário (39 termos), curiosidades (22) e os 6 jogos rápidos revisados e aprovados pelo professor; textos aplicados no app 1.44.5. O jogo de mitos ou verdades já tem 50 afirmações em 4 modos (a meta era 40), então saiu da fila. A lógica dos jogos já está no app (Etapas 8 e 9), então não é mais pedido ao Gemini.
 - **17/12/2026:** revisão do 7º ano publicada: 159 questões (9A2.1, 9E2.4, 9N2.3) e 4 lições (app 1.44.6).
 - **18/12/2026:** proporção 8/4/3 passa a valer para todo o banco (decisão do professor). Todas as 59 habilidades já têm questões difíceis.
 - **18/12/2026:** imagens só em SVG, porque o Gemini entrega SVG. Motores prontos (6.1a a 6.1g): zip, código por questão, conferência do Claude, publicação, telas no app e no painel, e modo avião.
-- **18/12/2026:** piloto 9N1.7 (Frações e figuras), lote 1: 15 questões, 8 com imagem. Recebido sem recusas; imagens conferidas uma a uma; as contas que o programa não confere foram refeitas à mão. Aguarda a aprovação do professor. As observações dele (sem título, legenda ou pista; variedade) estão na seção 5.
+- **18/12/2026:** piloto 9N1.7 (Frações e figuras), lote 1: 15 questões, 8 com imagem. Recebido sem recusas; imagens conferidas uma a uma; as contas que o programa não confere foram refeitas à mão. **Aprovado pelo professor e publicado em 18/12/2026** (app 1.46.0): a 9N1.7 passou de 23 para 38 questões. As 5 questões com alternativas em frase perderam a `conta` (não aparecia entre as alternativas); a regra está na seção 3. As observações do piloto (sem título, legenda ou pista; variedade) estão na seção 5.
 - **18/12/2026:** os pedidos de todas as habilidades foram gerados de novo com este mesmo texto (15 por lote; 9N1.7 com `--com-imagem`).
 - **18/12/2026:** este arquivo substituiu `LEIA-AQUI-ANTES-DE-PRODUZIR-QUESTOES.md` e `FASE6-QUESTOES.md`, que tinham regras repetidas e em parte contraditórias.
