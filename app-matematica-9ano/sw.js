@@ -2,10 +2,11 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.44.9';
+const VERSAO = 'mat9-v1.45.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
+importScripts('sw-imagens.js'); // imagemPrimeiro(): cache próprio das imagens, sem a versão no nome
 
 const ARQUIVOS = [
   'js/util/ambiente.js',
@@ -32,7 +33,7 @@ const ARQUIVOS = [
   'css/inicio.css',
   'css/questao.css',
   'css/licao.css',
-  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css', 'css/imagem.css',
+  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',
   'css/loja.css',
   'css/estados.css',
   'css/questao-ceu.css',
@@ -270,6 +271,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.includes('/imagens/2027/')) { event.respondWith(imagemPrimeiro(request)); return; }
   const ehConteudo = url.pathname.includes('/js/data/') || request.mode === 'navigate';
   event.respondWith(ehConteudo ? redePrimeiro(request) : cachePrimeiro(request));
 });

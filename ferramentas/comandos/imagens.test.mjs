@@ -132,7 +132,7 @@ test('6.1c: o aprovar-lote publica as imagens no app e no painel, o índice list
     assert.deepEqual(cx.listar(`${base}/imagens/2027/9G1.1`).sort(), novas.map((id) => `${id}.svg`).sort());
     assert.ok(cx.lerBytes(`${base}/imagens/2027/9G1.1/${novas[0]}.svg`).equals(cx.lerBytes(`conteudo-2027/imagens/9G1.1/${novas[0]}.svg`)));
   }
-  assert.ok(!cx.ler('app-matematica-9ano/sw.js').includes('imagens/2027'), 'as imagens ficam fora da lista ARQUIVOS do sw.js');
+  assert.ok(!/const ARQUIVOS = \[[\s\S]*?\];/.exec(cx.ler('app-matematica-9ano/sw.js'))[0].includes('imagens/2027'), 'as imagens ficam fora da lista ARQUIVOS do sw.js');
   const versoes = () => cx.rodar(['ferramentas/conferir-versoes.mjs']);
   assert.match(versoes().saida, /OK +imagens em app-matematica-9ano em dia com o conteudo-2027 \(2 imagens\)/);
   assert.equal(versoes().status, 0, versoes().saida);
