@@ -67,8 +67,10 @@ Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 >
 > **Imagens**
 > 7. **Geometria e medidas: pelo menos metade das questões com imagem**; estatística com gráfico: o gráfico vem na imagem.
-> 8. **Uma imagem por questão**, com o nome igual ao `id` da questão (ex.: `9G2.4_q016.webp`), e no JSON o campo
->    `"imagem": {"arquivo": "9G2.4_q016.webp", "descricao": "uma frase que diz o que a imagem mostra"}`.
+> 8. **Cada questão tem o código dado no pedido** (ex.: `9G2.4-L1-07`) e segue o que a tabela do pedido diz para
+>    esse código (tipo, dificuldade, letra certa, com ou sem imagem). No JSON, o campo `"codigo"`; a imagem tem o nome
+>    do código (`9G2.4-L1-07.webp`) e o campo `"imagem": {"arquivo": "9G2.4-L1-07.webp", "descricao": "uma frase que diz
+>    o que a imagem mostra"}`. (Decisão A de `plano-fase6-motores.md`.)
 > 9. **Siga o padrão dos moldes do app** (veja a prancha de referência anexa): fundo branco liso (#ffffff); traço
 >    principal em tinta quase preta (#1a1f36), com 2 a 3 px, linhas retas e limpas, sem efeito de mão livre; destaque
 >    em azul (#2a52be), preenchimento em azul claro (#9db4f0) ou bem claro (#e3e9fb), linha de grade em cinza azulado
@@ -76,7 +78,7 @@ Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 >    #1e7a46, #6b3fc4, #8a6a00, #0e7490. Rótulos em letra simples sem serifa, tamanho bem legível, na cor do traço;
 >    ângulo reto com o quadradinho; pontos marcados com bolinha cheia. Sem sombra, sem 3D (exceto sólidos), sem textura,
 >    sem marca d'água, sem texto além dos rótulos. Legível em preto e branco.
-> 9b. **Arquivo:** WebP, até 800 px de largura, até 80 KB, quadrado ou paisagem.
+> 9b. **Arquivo:** WebP, de 300 a 800 px de largura, por volta de 80 KB, quadrado ou paisagem.
 > 10. **Rótulos:** só os necessários (letras dos vértices, medidas, x), grandes e nítidos. **Confira cada número e letra
 >     da imagem antes de entregar**: precisa ser igual ao enunciado. Medidas proporcionais ou o enunciado diz "(figura sem escala)".
 > 11. A imagem **não entrega a resposta** (não escreva o valor de x nela) e o enunciado não repete o que a imagem já mostra.
@@ -95,5 +97,5 @@ Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 ## 7. Próximo passo
 
 Planejamento concluído (8 decisões, 18/12/2026). **Plano detalhado dos motores escrito em `plano-fase6-motores.md`** (arquivos, testes e
-ordem), aguardando a validação do professor antes do código. Depois de prontos os motores, este rascunho de instruções vira
+ordem), validado pelo professor em 18/12/2026 (decisões A a E). Depois de prontos os motores, este rascunho de instruções vira
 `materiais/para-gemini/FASE6-QUESTOES.md`, com a prancha de referência anexa.

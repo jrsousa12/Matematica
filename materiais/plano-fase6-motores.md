@@ -1,6 +1,6 @@
 # Plano detalhado dos motores da Fase 6: questões com imagem (18/12/2026)
 
-**Situação: aguardando o "de acordo" do professor.** Nada é programado antes disso.
+**Situação: validado pelo professor em 18/12/2026 (respostas A a E na seção 4).** Próximo: 6.1a.
 Origem: `plano-fase6-banco.md` (8 decisões de 18/12/2026), seção 4, passos 6.1a a 6.1g.
 Cada passo é uma entrega pequena, com os seus testes (regra dos 100%), e vai primeiro para o `teste`.
 
@@ -18,10 +18,13 @@ Gemini → arquivo .zip (JSON + imagens)
   → telas (6.1e): questão, Anterior, caderno, simulado, folha impressa; no painel, aba Questões e prova impressa
 ```
 
-**Por que o nome da imagem muda duas vezes:** o Gemini não sabe o número definitivo da questão (o `receber-lote` dá um
-número no rascunho e o `aprovar-lote` dá o definitivo, conforme o banco). Por isso o Gemini dá à imagem o nome que quiser
-(ex.: `01.webp`) e o JSON aponta para ela; os motores renomeiam sozinhos. **Isso muda a instrução 8 do rascunho para o
-Gemini** (seção 5 de `plano-fase6-banco.md`): em vez de "nome igual ao id", "nome igual à posição da questão no lote".
+**Código de cada questão do lote (decisão A):** o Gemini não sabe o número definitivo da questão (o `receber-lote` dá um
+número no rascunho e o `aprovar-lote` dá o definitivo, conforme o banco). Por isso **o pedido já traz um código para cada
+questão**, no formato `<habilidade>-L<lote>-<NN>` (ex.: `9N1.7-L1-07`), **e diz, por código, como ela deve ser**: tipo,
+dificuldade, letra certa (na múltipla escolha) e se leva imagem. O Gemini devolve cada questão com o campo `"codigo"` e a
+imagem com o nome do código (`9N1.7-L1-07.webp`). O motor liga imagem e questão pelo código, confere se a questão saiu
+como o código pedia e renomeia a imagem sozinho. O código aparece na ficha ao lado do id, para o professor e o Gemini
+falarem da mesma questão; não vai para o app.
 
 ## 2. Os passos
 
@@ -33,10 +36,11 @@ Gemini** (seção 5 de `plano-fase6-banco.md`): em vez de "nome igual ao id", "n
   e `imagem` juntas.
 - **Regras (FALHA):** `descricao` com pelo menos 15 letras; `fonte` = `gemini`; arquivo com o nome `<id>.webp`, existe em
   `conteudo-2027/imagens/<habilidade>/`, é WebP de verdade (lido pelo cabeçalho do arquivo, sem programa de fora),
-  até 800 px de largura e até 120 KB. **Questão que fala "na figura", "observe a figura", "figura abaixo", "gráfico
+  com pelo menos 300 px de largura (decisão E). **Questão que fala "na figura", "observe a figura", "figura abaixo", "gráfico
   abaixo" ou "imagem abaixo" sem `figura` nem `imagem` = FALHA.** (Conferido hoje: nenhuma das 1.285 questões cai
   nessa regra; as 3 que usam a palavra "imagem" falam de reflexão e projeção e não são pegas.)
-- **AVISO:** imagem na pasta sem questão que a use (sobra); acima de 80 KB.
+- **AVISO (nunca FALHA, decisão B):** imagem na pasta sem questão que a use (sobra); acima de 800 px ou de 80 KB
+  (a imagem entra assim mesmo; o aviso só mostra que ficou um pouco acima).
 - **Também:** a chave de "enunciado repetido" passa a contar a `descricao` da imagem (duas questões com o mesmo texto e
   imagens diferentes não são repetidas); o Kahoot pula a questão com imagem, como já pula a com figura.
 - **Testes:** `ferramentas/conteudo/imagem.test.mjs` (WebP bom, PNG renomeado para .webp, arquivo cortado, largo demais,
@@ -49,10 +53,15 @@ Gemini** (seção 5 de `plano-fase6-banco.md`): em vez de "nome igual ao id", "n
   `ferramentas/imagens/reduzir.mjs` (novo: reduz com o Chromium que os testes já usam; conferido hoje que ele lê e grava
   WebP sem instalar nada). O `receber-lote.mjs` passa a aceitar `.zip` (usa o nosso leitor de zip, que já recusa zip
   perigoso) ou uma pasta, além do `.json`.
-- **O que faz:** acha o JSON e as imagens no zip; liga cada imagem à questão pelo `imagem.arquivo`; recusa a questão
-  (com o motivo na ficha) quando a imagem falta, está corrompida, não é WebP ou é pequena demais (menos de 300 px de
-  largura: rótulos ilegíveis); imagem no zip sem questão = AVISO. Se passar de 800 px ou de 80 KB, reduz
-  (800 px, qualidade 80%) e anota na ficha. Grava em `conteudo-2027/rascunho/imagens/<lote>/<id do rascunho>.webp`.
+- **Pedido com códigos (decisão A):** o `gerar-pedido-ia.mjs` passa a listar os códigos do lote numa tabela (código,
+  tipo, dificuldade, letra certa, com ou sem imagem), já equilibrada: 5/6/4 a cada 15, letras variando, metade com
+  imagem em geometria e medidas. Arquivo novo `ferramentas/ia/codigos.mjs` (monta a tabela; função pura).
+- **O que faz:** acha o JSON e as imagens no zip; liga cada imagem à questão pelo `codigo`; confere se cada questão
+  saiu como o seu código pedia (tipo, dificuldade, letra, imagem; diferença = AVISO na ficha); código repetido, que não
+  estava no pedido ou que faltou = AVISO. Recusa a questão (com o motivo na ficha) quando a imagem pedida falta, está
+  corrompida, não é WebP ou tem menos de 300 px de largura (decisão E: rótulos ilegíveis); imagem no zip sem questão =
+  AVISO. Se passar de 800 px ou de 80 KB, tenta reduzir (800 px, qualidade 80%); **se continuar acima, entra assim
+  mesmo** (decisão B), com o tamanho anotado na ficha. Grava em `conteudo-2027/rascunho/imagens/<lote>/<id do rascunho>.webp`.
 - **O `aprovar-lote`** renomeia cada imagem para o id definitivo, move para `conteudo-2027/imagens/<habilidade>/`,
   apaga as imagens das questões que o professor tirou e **não aprova se faltar a conferência do Claude** (6.1f).
 - **Testes:** `ferramentas/imagens/imagens.test.mjs` (unitário: ligar, renomear, recusar) e, em `ferramentas/comandos/`,
@@ -85,8 +94,8 @@ Gemini** (seção 5 de `plano-fase6-banco.md`): em vez de "nome igual ao id", "n
   `js/ui/imagem-ampliar.js` (novo: tela cheia, fechar com toque, Esc ou voltar). Sem a imagem (offline e bimestre
   ainda não baixado), aparece a frase da descrição numa caixa.
 - **Voz:** o alto-falante lê "Imagem: <descrição>" antes do enunciado.
-- **Folha impressa:** hoje pula questão com figura; **proposta: a questão com imagem entra** (a imagem é legível em
-  preto e branco, regra das instruções ao Gemini).
+- **Folha impressa:** hoje pula questão com figura; **a questão com imagem passa a entrar** (decisão C; a imagem é
+  legível em preto e branco, regra das instruções ao Gemini).
 - **Cores:** moldura e fundo pelos tokens dos 3 visuais (claro e escuro), sem cor fixa.
 - **Painel:** `tab-questoes.js` mostra a imagem pequena (hoje mostra só a descrição da figura); a prova impressa
   (`tab-simulados.js`) imprime a imagem.
@@ -150,12 +159,12 @@ Gemini** (seção 5 de `plano-fase6-banco.md`): em vez de "nome igual ao id", "n
 Cerca de 7 conversas. Ao fim de cada uma: `verificar.mjs` sem FALHA, testes da parte passando, envio ao `teste`,
 `HANDOFF.md` atualizado. Depois do passo 8 vem o piloto (6.4, 9N1.7, 15 questões).
 
-## 4. O que o professor precisa decidir (com a recomendação)
+## 4. Decisões do professor (18/12/2026)
 
-| Nº | Pergunta | Recomendação |
+| Nº | Pergunta | Decisão |
 | :-: | :--- | :--- |
-| A | Nome da imagem que o Gemini entrega | **Posição no lote** (`01.webp`, `02.webp`...), e os motores renomeiam (o Gemini não sabe o número definitivo) |
-| B | Tamanho aceito | Gemini mira **até 80 KB**; acima disso o motor reduz; depois de reduzir, **acima de 120 KB é FALHA** |
-| C | Folha impressa com questão de imagem | **Entra** (hoje a folha pula questão com figura) |
+| A | Como ligar a imagem à questão | **Código por questão** (`9N1.7-L1-07`), dado no pedido junto com o que cada questão deve ser (tipo, dificuldade, letra certa, imagem); o motor liga, confere e renomeia pelo código |
+| B | Tamanho da imagem | **Sempre entra**, mesmo um pouco acima: o motor tenta reduzir (800 px, 80 KB) e, se ficar acima, só avisa; nunca recusa por tamanho |
+| C | Folha impressa com questão de imagem | **Entra** |
 | D | Aprovar lote com imagem não conferida pelo Claude | **Não deixa** (o `aprovar-lote` recusa) |
-| E | Imagem menor que 300 px de largura | **Recusada** (rótulos ilegíveis no celular) |
+| E | Imagem com menos de 300 px de largura | **Recusada** (rótulos ilegíveis no celular) |
