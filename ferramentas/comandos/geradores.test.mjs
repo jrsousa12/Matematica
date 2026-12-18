@@ -42,6 +42,9 @@ test('gerar-pedido-ia: pedido por habilidade e por bimestre', () => {
   assert.equal(r.status, 0, r.saida);
   r = cx.rodar(['ferramentas/gerar-pedido-ia.mjs', '--bimestre', '1', '--tipos-novos']);
   assert.equal(r.status, 0, r.saida);
+  r = cx.rodar(['ferramentas/gerar-pedido-ia.mjs', '--habilidade', '9N1.7', '--com-imagem']);
+  assert.equal(r.status, 0, r.saida);
+  assert.equal(cx.lerJson('materiais/pedidos-gemini/9N1.7.codigos.json').filter((s) => s.imagem).length, 8, '--com-imagem põe imagem em habilidade de Números');
 });
 
 test('exportar-kahoot: planilha da habilidade', () => {

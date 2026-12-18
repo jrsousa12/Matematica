@@ -142,6 +142,7 @@ test('montarCodigos: 15 questões = 8 fáceis, 4 médias, 3 difíceis, letras va
   g.filter((s) => s.tipo === 'numerica').forEach((s) => assert.equal(s.correta, null));
   assert.deepEqual(montarCodigos({ habilidade: '9G1.1', unidade: 'G', quantidade: 15 }), g, 'mesma entrada, mesma tabela');
   assert.equal(montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 15, numero: 3 }).filter((s) => s.imagem).length, 0);
+  assert.equal(montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 15, comImagem: true }).filter((s) => s.imagem).length, 8, 'comImagem força a regra de G e M');
   assert.equal(montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 15, numero: 3 })[4].codigo, '9N1.7-L3-05');
   assert.equal(montarCodigos({ habilidade: '9M1.1', unidade: 'M', quantidade: 4 }).filter((s) => s.imagem).length, 2);
   const novos = montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 20, tiposNovos: true });

@@ -17,7 +17,8 @@ const repetir = (contagens) => Object.entries(contagens).flatMap(([k, v]) => Arr
 
 // Lista de { codigo, tipo, dificuldade, correta, imagem }. correta: letra (A a D), true/false (V ou F) ou null (sem letra).
 // A mesma entrada dá sempre a mesma tabela (a ordem é sorteada com semente fixa).
-export function montarCodigos({ habilidade, unidade, quantidade, numero = 1, tiposNovos = false }) {
+// comImagem: força metade com imagem mesmo fora de G e M (ex.: piloto da 9N1.7, frações em barras e na reta).
+export function montarCodigos({ habilidade, unidade, quantidade, numero = 1, tiposNovos = false, comImagem = false }) {
   const d = distribuicao(quantidade, tiposNovos);
   const rng = criarRng(semente(`${habilidade}-${numero}`));
   const tipos = rng.embaralhar(repetir(d.tipos));
@@ -27,7 +28,7 @@ export function montarCodigos({ habilidade, unidade, quantidade, numero = 1, tip
   return tipos.map((tipo, i) => ({
     codigo: codigoQuestao(habilidade, numero, i + 1), tipo, dificuldade: dificuldades[i],
     correta: COM_LETRA.includes(tipo) ? letras.shift() : tipo === 'verdadeiro_falso' ? vf.shift() : null,
-    imagem: COM_IMAGEM.includes(unidade) && i % 2 === 0,
+    imagem: (comImagem || COM_IMAGEM.includes(unidade)) && i % 2 === 0,
   }));
 }
 
