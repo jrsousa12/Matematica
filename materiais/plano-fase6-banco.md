@@ -10,6 +10,7 @@ Papéis: **o Gemini cria as questões e as imagens; o Claude Code mantém os mot
 | 1 | **Imagens feitas pelo gerador de imagens do Gemini** (arquivos de imagem prontos). Os SVG desenhados pelos moldes a partir de dados ficam guardados como ideia futura (`REFERENCIA.md`, "Ideias futuras"); o motor de figuras continua servindo às 3 questões e às lições que já o usam. | 18/12/2026 |
 | 2 | **O celular baixa só as imagens dos bimestres já liberados** (app leve; ao liberar um bimestre, as imagens dele descem na próxima vez com internet e passam a funcionar em modo avião; sem imagem, a questão mostra a frase descritiva). | 18/12/2026 |
 | 3 | **O Gemini entrega as imagens já em WebP e no padrão visual dos moldes** do nosso motor de figuras (mesmas cores, traço e jeito de rotular), para as imagens novas parecerem da mesma família das figuras que o app já tem. | 18/12/2026 |
+| 4 | **Meta de 50 questões por habilidade** (bastante variação). Hoje: 59 habilidades e 1.285 questões; faltam cerca de 1.800 questões novas, umas 120 lotes de 15. | 18/12/2026 |
 
 ## 2. Como a imagem entra no app
 
@@ -89,7 +90,6 @@ Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 
 ## 7. Próximas decisões (uma por vez)
 
-4. **Meta de questões por habilidade:** sugestão 30 (hoje 48 habilidades têm 15; cerca de 720 questões novas para revisar), e não 50.
-5. **Ordem:** primeiro os motores (6.1), depois o piloto (6.4)?
+5. **Ordem e prioridade:** primeiro os motores (6.1), depois o piloto (6.4); na produção, chegar a 50 primeiro nas habilidades do 1º bimestre (as primeiras que a turma usa)?
 6. **Habilidade do piloto:** 9G2.4 (Pitágoras)?
 7. **Tamanho do lote:** 15 ou 20 questões?
