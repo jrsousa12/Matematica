@@ -61,7 +61,7 @@ Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 >    `materiais/para-gemini/LEIA-AQUI-ANTES-DE-PRODUZIR-QUESTOES.md` e 3 questões parecidas em `conteudo-2027/questoes/`.
 > 2. **Entregue o JSON** no formato do pedido, com o número de questões pedido.
 > 3. **Tipos:** cerca de 70% múltipla escolha, numérica e V/F, e 30% dos tipos novos (análise do erro e cálculo guiado primeiro).
-> 4. **Dificuldade:** 5 fáceis, 6 médias e 4 difíceis a cada 15. **Letra certa** variando entre A, B, C e D.
+> 4. **Dificuldade:** 8 fáceis, 4 médias e 3 difíceis a cada 15. **Letra certa** variando entre A, B, C e D.
 > 5. **Cada alternativa errada tem o seu motivo** e a questão tem `conta` sempre que a resposta for um número.
 > 6. **Português simples, para 14 anos, sem emojis**, situações do dia a dia brasileiro, sem marcas.
 >

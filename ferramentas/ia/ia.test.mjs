@@ -18,6 +18,8 @@ test('repartir soma sempre N e distribuicao fecha as contas', () => {
     assert.equal(Object.values(d.letras).reduce((a, b) => a + b), d.tipos.multipla_escolha);
     assert.equal(d.verdadeiras + d.falsas, d.tipos.verdadeiro_falso);
   }
+  assert.deepEqual(distribuicao(15).dificuldades, { facil: 8, media: 4, dificil: 3 }, 'lote de 15: 8 fáceis, 4 médias, 3 difíceis');
+  assert.deepEqual(distribuicao(30).dificuldades, { facil: 16, media: 8, dificil: 6 });
   assert.deepEqual(repartir(4, { a: 1, b: 1, c: 1, d: 1 }), { a: 1, b: 1, c: 1, d: 1 });
 });
 

@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { lerConteudo } from './leitor.mjs';
 import { conferirQuestao } from './regras-questao.mjs';
 import { problemasDoLeiaMais, leiaMaisRepetidos, conferirLicao as conferirLicaoNova } from './regras-licao.mjs';
-import { conferirConjunto, conferirLicao, conferirLicoes } from './regras-conjunto.mjs';
+import { conferirConjunto, PROPORCAO_PEDIDO, conferirLicao, conferirLicoes } from './regras-conjunto.mjs';
 import { lerListaQuestoes, lerEncaixe, converterQuestao, converterLicao, juntar } from './migracao.mjs';
 
 const ctx = { habilidades: new Set(['9N1.5', '9N1.7']) };
@@ -66,6 +66,10 @@ test('conjunto: proporção de dificuldade, letras e V/F por habilidade', () => 
   assert.deepEqual(conferirConjunto(lista.slice(0, 3)), [], 'poucas questões não geram aviso');
   const vfs = Array.from({ length: 6 }, (_, i) => ({ ...vf, id: `9N1.5_q${200 + i}` }));
   assert.ok(conferirConjunto(vfs).some((a) => a.includes('verdadeiras')));
+  const dif = (i) => (i < 8 ? 'facil' : i < 12 ? 'media' : 'dificil');
+  const lote = Array.from({ length: 15 }, (_, i) => ({ ...me, id: `9N1.5_q${300 + i}`, correta: 'ABCD'[i % 4], dificuldade: dif(i) }));
+  assert.deepEqual(conferirConjunto(lote, { proporcao: PROPORCAO_PEDIDO }), [], 'lote 8/4/3 sem aviso pela proporção do pedido');
+  assert.ok(conferirConjunto(lote).some((a) => a.includes('fáceis')), 'o mesmo lote foge da proporção do banco');
 });
 
 const FICHA = { topicos: ['Somar é juntar.', 'Subtrair é tirar.', 'Confira com a operação inversa.'],

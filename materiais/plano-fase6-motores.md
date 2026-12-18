@@ -54,7 +54,7 @@ falarem da mesma questão; não vai para o app.
   WebP sem instalar nada). O `receber-lote.mjs` passa a aceitar `.zip` (usa o nosso leitor de zip, que já recusa zip
   perigoso) ou uma pasta, além do `.json`.
 - **Pedido com códigos (decisão A):** o `gerar-pedido-ia.mjs` passa a listar os códigos do lote numa tabela (código,
-  tipo, dificuldade, letra certa, com ou sem imagem), já equilibrada: 5/6/4 a cada 15, letras variando, metade com
+  tipo, dificuldade, letra certa, com ou sem imagem), já equilibrada: 8 fáceis, 4 médias e 3 difíceis a cada 15, letras variando, metade com
   imagem em geometria e medidas. Arquivo novo `ferramentas/ia/codigos.mjs` (monta a tabela; função pura).
 - **O que faz:** acha o JSON e as imagens no zip; liga cada imagem à questão pelo `codigo`; confere se cada questão
   saiu como o seu código pedia (tipo, dificuldade, letra, imagem; diferença = AVISO na ficha); código repetido, que não

@@ -24,8 +24,8 @@ O Claude Code roda conferidores automáticos em tudo o que você entregar. No pr
 ### 3.1 Dificuldade com o nome errado
 Os valores válidos são **exatamente** `facil`, `media` e `dificil`. 115 questões vieram com `medio` e reprovaram. **Nunca escreva `medio` ou `média`.**
 
-### 3.2 Poucas questões médias
-Cada habilidade precisa de cerca de **6 médias** em 15 (exemplo: 5 fáceis, 6 médias, 4 difíceis). Não concentre tudo em fácil e difícil.
+### 3.2 Dificuldade fora do pedido
+Siga a dificuldade do pedido: **a cada 15 questões, 8 fáceis, 4 médias e 3 difíceis** (decisão do professor, 18/12/2026). Fácil de verdade é um passo só e números pequenos; não marque como fácil uma questão de dois passos.
 
 ### 3.3 Letras certas desequilibradas
 Em muitas habilidades a letra certa era B em 9 ou 10 de 15, e C e D quase nunca. **Distribua a resposta certa por A, B, C e D de forma equilibrada em cada habilidade.** Dica: depois de escrever, conte as letras e troque as alternativas de lugar até ficar parecido. Cuidado: ao mover uma alternativa, mova junto o motivo dela em `explicacao_alternativas`.

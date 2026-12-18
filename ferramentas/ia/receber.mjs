@@ -1,7 +1,7 @@
 // Recebe a resposta de uma IA: extrai o JSON, completa os campos, confere e separa aceitas de recusadas.
 // Funções puras, sem gravar arquivo (a gravação está em receber-lote.mjs). Testes em ia.test.mjs.
 import { conferirQuestao } from '../conteudo/regras-questao.mjs';
-import { conferirConjunto } from '../conteudo/regras-conjunto.mjs';
+import { conferirConjunto, PROPORCAO_PEDIDO } from '../conteudo/regras-conjunto.mjs';
 import { avaliar, valorAlternativa } from '../calculo/racional.mjs';
 import { limparEnunciado } from '../calculo/auto.mjs';
 import { lerNumero } from '../../app-matematica-9ano/js/motor/resposta-numerica.js';
@@ -70,5 +70,5 @@ export function processarLote(itens, { habilidade, lote, data, idsExistentes, en
     if (c?.aviso && q.fonte.tipo === 'ia') avisos[q.id] = [c.aviso];   // gerador e professor não precisam de conta (o conferir-calculo avisa depois)
     aceitas.push(q);
   });
-  return { aceitas, recusadas, avisos, avisosLote: conferirConjunto(aceitas) };
+  return { aceitas, recusadas, avisos, avisosLote: conferirConjunto(aceitas, { proporcao: PROPORCAO_PEDIDO }) };
 }
