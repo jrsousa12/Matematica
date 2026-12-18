@@ -1,6 +1,6 @@
 # Plano detalhado dos motores da Fase 6: questões com imagem (18/12/2026)
 
-**Situação: validado pelo professor em 18/12/2026 (respostas A a E na seção 4).** Feitos: 6.1a, 6.1b, 6.1f e 6.1b2. Próximo: 6.1c.
+**Situação: validado pelo professor em 18/12/2026 (respostas A a E na seção 4).** Feitos: 6.1a, 6.1b, 6.1f, 6.1b2 e 6.1c (18/12/2026). Próximo: 6.1e.
 **Atualização 18/12/2026: imagens só em SVG** (o Gemini só entrega SVG). Onde este plano fala de WebP, redução pelo Chromium ou largura mínima de 300 px, vale o SVG: o `lerSvg` confere que é só desenho, sem redução e sem largura mínima (decisões B e E trocadas); 6.1a, 6.1b e 6.1f já estão em SVG, e 6.1c, 6.1e e 6.1d publicam, mostram e guardam `.svg`. A prancha de referência continua WebP (foto para anexar ao pedido).
 Origem: `plano-fase6-banco.md` (8 decisões de 18/12/2026), seção 4, passos 6.1a a 6.1g.
 Cada passo é uma entrega pequena, com os seus testes (regra dos 100%), e vai primeiro para o `teste`.

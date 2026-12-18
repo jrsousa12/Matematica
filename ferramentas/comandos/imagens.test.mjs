@@ -122,6 +122,38 @@ test('aprovar-lote: sem a conferência do Claude não aprova; com ela a imagem v
   assert.equal(cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']).status, 0, 'o conferidor aceita o banco com as imagens novas');
 });
 
+test('6.1c: o aprovar-lote publica as imagens no app e no painel, o índice lista por bimestre e o conferir-versoes acusa imagem velha, sobrando ou faltando', () => {
+  const novas = cx.lerJson('conteudo-2027/questoes/9G1.1.json').filter((q) => q.imagem).map((q) => q.id);
+  const indice = cx.lerJson('app-matematica-9ano/js/data/2027/indice.json');
+  const bim = indice.habilidades.find((h) => h.codigo === '9G1.1').bimestre;
+  assert.deepEqual(indice.bimestres.find((b) => b.numero === bim).imagens, novas.map((id) => `9G1.1/${id}.svg`).sort());
+  assert.ok(indice.bimestres.filter((b) => b.numero !== bim).every((b) => b.imagens === undefined), 'bimestre sem imagem não ganha a lista');
+  for (const base of ['app-matematica-9ano', 'painel-professor-9ano']) {
+    assert.deepEqual(cx.listar(`${base}/imagens/2027/9G1.1`).sort(), novas.map((id) => `${id}.svg`).sort());
+    assert.ok(cx.lerBytes(`${base}/imagens/2027/9G1.1/${novas[0]}.svg`).equals(cx.lerBytes(`conteudo-2027/imagens/9G1.1/${novas[0]}.svg`)));
+  }
+  assert.ok(!cx.ler('app-matematica-9ano/sw.js').includes('imagens/2027'), 'as imagens ficam fora da lista ARQUIVOS do sw.js');
+  const versoes = () => cx.rodar(['ferramentas/conferir-versoes.mjs']);
+  assert.match(versoes().saida, /OK +imagens em app-matematica-9ano em dia com o conteudo-2027 \(2 imagens\)/);
+  assert.equal(versoes().status, 0, versoes().saida);
+  cx.escreverBytes(`app-matematica-9ano/imagens/2027/9G1.1/${novas[0]}.svg`, Buffer.from('<svg viewBox="0 0 1 1"></svg>'));
+  cx.apagar(`painel-professor-9ano/imagens/2027/9G1.1/${novas[1]}.svg`);
+  cx.escreverBytes('painel-professor-9ano/imagens/2027/9G1.1/q999.svg', svgTeste());
+  const ruim = versoes();
+  assert.equal(ruim.status, 1);
+  assert.match(ruim.saida, new RegExp(`FALHA +app-matematica-9ano/imagens/2027/ desatualizada \\(9G1\\.1/${novas[0]}\\.svg\\)`));
+  assert.match(ruim.saida, new RegExp(`FALHA +painel-professor-9ano/imagens/2027/ desatualizada \\(9G1\\.1/${novas[1]}\\.svg, 9G1\\.1/q999\\.svg\\)`));
+  const pub = cx.rodar(['ferramentas/publicar-conteudo.mjs']);
+  assert.match(pub.saida, /2 imagens em imagens\/2027\//);
+  assert.equal(versoes().status, 0, 'publicar de novo conserta tudo e apaga a imagem que sobrava');
+  assert.ok(!cx.existe('painel-professor-9ano/imagens/2027/9G1.1/q999.svg'));
+  cx.apagar(`conteudo-2027/imagens/9G1.1/${novas[1]}.svg`);
+  const falta = cx.rodar(['ferramentas/publicar-conteudo.mjs']);
+  assert.equal(falta.status, 1, 'imagem que a questão cita e não existe impede a publicação');
+  assert.match(falta.saida, new RegExp(`FALHA +${novas[1]}: imagem não encontrada`));
+  cx.escreverBytes(`conteudo-2027/imagens/9G1.1/${novas[1]}.svg`, cx.lerBytes(`app-matematica-9ano/imagens/2027/9G1.1/${novas[1]}.svg`));
+});
+
 test('receber-lote recusa só a questão cuja imagem falta, está cortada ou tem script; zip ruim e tabela inexistente param', () => {
   const specs = cx.lerJson('materiais/pedidos-gemini/9G1.1.codigos.json').map((s) => ({ ...s, codigo: s.codigo.replace('-L2-', '-L3-') }));
   cx.escrever('tabela-l3.json', specs);
