@@ -54,3 +54,9 @@ Levantamento em 24 perguntas (6 rodadas). Ainda **sem código**: o próximo pass
 - **Céu: duas opções para o aluno**, "céu escuro" e "dia e noite" (claro de dia, estrelado à noite). Sai a "faixa só no topo".
 - **Corujinha recusada** (lembra demais o Duolingo): pensar em outro animal.
 - **Trilha parecida demais com a do Duolingo:** repensar; talvez tirar da Início ou mesclar.
+
+## Mascote e trilha (18/12/2026)
+
+- **Mascotes: tatu-bola e astronauta (adolescente).** O aluno escolhe um. Quem vai bem recebe do professor um **código** que libera os dois juntos: o astronauta com o tatu-bola de bichinho.
+- **Trilha: mini-constelação na Início.** Só o bimestre atual; as habilidades são estrelas ligadas por linhas que acendem ao terminar; botão "Continuar"; tocar na constelação abre o Mapa completo.
+- **Escolha do céu:** perguntada no cadastro, com as duas prévias; troca depois em Configurações.
