@@ -39,3 +39,10 @@ Levantamento em 24 perguntas (6 rodadas). Ainda **sem código**: o próximo pass
 - Prazo: **tudo no app principal antes das aulas de 2027**.
 - Aprovação: **prancha clicável antes do código**, parte por parte; código vai primeiro para o app de teste.
 - Proibido: distrair do estudo, perder dados do aluno, ficar infantil (9º ano, 14–15 anos), ficar pesado ou lento.
+
+## Combinado depois do levantamento (18/12/2026)
+
+- **Moedas só pelo estudo:** baú, missões e medalhas premiam estudo, nunca jogo ou compra.
+- **Mascote com jeito de adolescente:** falas curtas e bem-humoradas; Claude propõe, o professor revisa.
+- **Teste de velocidade:** antes de cada parte ir ao app de teste, medir a abertura num celular simples simulado.
+- **Prancha da Início** (comparação de letras, céu e contorno, claro e escuro): https://claude.ai/artifact/1wxkecCsiBxA2L7QSoCH4Y. Aguardando a escolha do professor.
