@@ -150,7 +150,7 @@ falarem da mesma questão; não vai para o app.
   `ferramentas/comandos/fluxo-imagens.test.mjs`.
 - `antes-do-main.mjs` dizendo PODE (100% de cobertura), atualizar `REFERENCIA.md` (formato do campo `imagem`, pastas e
   comandos), `CLAUDE.md` ("Comandos úteis") e transformar o rascunho da seção 5 de `plano-fase6-banco.md` em
-  `materiais/para-gemini/FASE6-QUESTOES.md`, com a prancha anexa.
+  `materiais/para-gemini/LEIA.md`, com a prancha anexa.
 
 ## 3. Ordem e tamanho
 

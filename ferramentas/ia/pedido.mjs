@@ -81,7 +81,7 @@ ${tabelaCodigos(codigos)}
 - Na questão, acrescente \`"imagem": { "descricao": "frase que diz o que a imagem mostra" }\` (pelo menos 15 letras). Nas questões sem imagem, não escreva esse campo.
 - Entregue **um arquivo .zip** com o JSON das questões e, ao lado, uma imagem **SVG** por questão com imagem, com o nome do código (ex.: \`${exemplo}.svg\`).
 - O SVG começa em \`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="...">\` (o \`viewBox\` é obrigatório; a imagem se ajusta à tela do celular) e termina em \`</svg>\`.
-- Fundo branco (um \`<rect width="100%" height="100%" fill="#fff"/>\`), traço escuro (#1e293b), no máximo 3 cores além do preto; legível em preto e branco (diferencie por rótulo ou padrão, não só por cor).
+- Fundo branco (#ffffff). Traço principal #1a1f36, de 2 a 3 px, linhas retas e limpas. Destaque #2a52be; preenchimento #9db4f0 ou #e3e9fb; grade #c9d1e3; alerta #c2410c. Em gráfico com várias séries, nesta ordem: #2a52be, #c2410c, #1e7a46, #6b3fc4, #8a6a00, #0e7490. Legível em preto e branco: diferencie as partes por rótulo ou hachura, não só por cor.\n- Só o desenho e os rótulos que o enunciado precisa: **sem título, sem legenda e sem frase que dê pista ou a resposta** (ex.: "observe os tamanhos" ou "5 colunas × 3 linhas").
 - Texto com \`font-family="sans-serif"\` e \`font-size\` de pelo menos 14 num viewBox de uns 400 de largura; números e letras grandes e nítidos. Arquivo de até 80 KB.
 - **Proibido** (o arquivo é recusado): \`<script>\`, \`<foreignObject>\`, \`<image>\`, atributos \`onclick\` e parecidos, \`javascript:\`, \`@import\` e qualquer link ou \`url()\` que aponte para fora do arquivo.
 - Todo número e rótulo da imagem precisa bater com o enunciado e com a resposta certa. A imagem não pode mostrar a resposta pronta.
@@ -108,7 +108,7 @@ ${habilidade.texto}
 
 ## O que entregar
 
-Responda **somente com um JSON**: uma lista com exatamente ${quantidade} questões, sem texto antes ou depois e sem comentários.
+Responda **somente com um JSON** (se houver questões com imagem, envie um .zip com o JSON e as imagens: veja Imagens): uma lista com exatamente ${quantidade} questões, sem texto antes ou depois e sem comentários.
 Se puder, envie dentro de um bloco de código. Cada questão segue um dos modelos abaixo${tiposNovos ? ' (mais os tipos novos, mostrados depois das regras)' : ''}:
 
 \`\`\`json

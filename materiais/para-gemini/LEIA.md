@@ -1,41 +1,106 @@
-# Para o Gemini: o que vale a pena produzir fora e trazer pronto
+# Para o Gemini: como produzir questões do app de Matemática do 9º ano
 
-> **Dificuldade (regra do banco inteiro, 18/12/2026): a cada 15 questões, 8 fáceis, 4 médias e 3 difíceis.**
->
-> **Antes de produzir questões ou lições, leia `materiais/para-gemini/LEIA-AQUI-ANTES-DE-PRODUZIR-QUESTOES.md`** (erros do primeiro lote, o que ainda falta e lista de conferência).
+Este é o **único** arquivo de instruções. O pedido de cada habilidade (`materiais/pedidos-gemini/<habilidade>.md`) repete estas regras. Se algum dia divergirem, vale este arquivo, e o pedido é gerado de novo.
 
-Contexto: app de Matemática do 9º ano (PWA, JavaScript puro, sem build), do professor-autor. Repositório: github.com/jrsousa12/Matematica.
-O Gemini pode ler o repositório, mas **leia só o que cada tarefa pede** (indicado abaixo). Não tente ler tudo.
-Regras gerais: português do Brasil, linguagem simples para alunos de 14 anos, **sem emojis**, matriz SAEB/BNCC do 9º ano (`materiais/habilidades.json`).
-Nada do que o Gemini entregar vai direto ao app: o professor revisa, e o Claude Code encaixa e roda os conferidores.
+Versão: 18/12/2026. O histórico do que já foi feito está na seção 9.
 
-## 1. Questões (já tem caminho pronto — o mais vantajoso)
-- **Pedido pronto:** `materiais/pedidos-gemini/<habilidade>.md` (um por habilidade). Entregar **só o JSON**, 20 questões, no formato do pedido.
-- **Questões com imagem (Fase 6):** instruções completas, com o padrão das imagens SVG e a entrega em `.zip`, em `materiais/para-gemini/FASE6-QUESTOES.md` (anexar a prancha de referência).
-- **Volta:** salvar a resposta em arquivo e o Claude Code roda `node ferramentas/receber-lote.mjs resposta.json --habilidade <código>`. Os conferidores acusam conta errada e formato errado.
-- Ler antes: o pedido da habilidade e 3 questões parecidas em `conteudo-2027/questoes/` (para copiar o tom e o nível).
+---
 
-## 2. Textos de estudo (conteúdo do professor; o Gemini só rascunha)
-- **Glossário (F4.2):** lista de termos do 9º ano (radical, coeficiente, hipotenusa, etc.), cada um com definição de 1 a 2 frases, 1 exemplo numérico e a habilidade ligada. Primeiro entregar **só a lista de termos** para o professor aprovar; depois os textos.
-- **Curiosidades (F4.5):** 60 fatos curtos (até 2 frases), verdadeiros e conferíveis, cada um ligado a uma habilidade ou bimestre. Citar a fonte de cada um.
-- **Mitos ou verdades (F8.5):** 40 afirmações com resposta e explicação de uma frase (erros comuns de alunos, ex.: "a raiz de 16 é 8").
-- **Lições novas:** formato V6.5 em `conteudo-2027/licoes/` (ler `9N1.5.json` como modelo e `materiais/plano-v6.5.md`). Uma lição por vez, depois `node ferramentas/conferir-licao.mjs`.
-- **Formato de entrega:** JSON ou tabela em Markdown, com `habilidade` em cada item.
+## 1. Seu trabalho
 
-## 3. Lógica de jogos isolados (Etapas 8 e 9)
-- Só a regra do jogo, em JavaScript puro, **sem DOM**: funções que recebem questões e devolvem estado (pontuação, próxima pergunta, fim). Máximo 150 linhas por arquivo, ES module, sem bibliotecas.
-- Ler antes: `etapa-08-jogos-rapidos.md` (ou a 09), o item do jogo e `js/motor/avaliar.js` como exemplo de função pura.
-- O Claude Code liga ao banco de questões, ao visual e ao salvamento.
+- Escrever questões de prática de **uma habilidade por vez**, no lote pedido (15 por padrão).
+- Antes de escrever, leia só: o pedido da habilidade e 3 questões parecidas em `conteudo-2027/questoes/<habilidade>.json`.
+- Você **não** envia `id`, `habilidade`, `ativa` nem `fonte`: o Claude Code preenche.
+- O professor aprova. Nada entra no app sem a aprovação dele.
 
-## 3b. Revisão dos textos dos jogos rápidos (pedido do professor, 17/12/2026)
-- O professor vai passar pelo Gemini a revisão dos textos propostos pelo Claude nos 6 jogos da Etapa 8. Fichas para ler: `materiais/lotes/jogo-decida.md`, `jogo-memoria.md`, `jogo-mitos.md`, `jogo-classifique.md`, `jogo-pistas.md` e `jogo-reta.md`.
-- O que o Gemini confere: se cada afirmação, par, pista e resposta está **matematicamente correta**, se a linguagem serve a alunos do 9º ano, se há pista que entrega a resposta cedo demais e se os nomes dos conjuntos numéricos estão por extenso ("números reais", "conjunto dos naturais"; nunca só "reais").
-- **Devolução:** lista por jogo com "item, problema, sugestão". O Claude Code aplica em `js/data/jogos-*.json`, sobe a versão e o professor dá o aprovado final. Nada muda no app sem ele.
+## 2. Entrega
 
-## 4. O que NÃO vale a pena trazer
-- Telas, CSS e tudo que toca Dexie, `sw.js`, rotas ou o visual: dependem do código atual e custam mais para adaptar do que para escrever aqui.
-- Mudança no formato da exportação, painel e liberação por data.
-- Qualquer decisão pedagógica: o professor decide.
+- **Sem imagem:** só o JSON, dentro de um bloco de código, sem texto antes ou depois.
+- **Com imagem:** um arquivo `.zip` com o JSON e uma imagem `<código>.svg` por questão com imagem. Nada além disso (nada de `sw.js`, `js/`, `css/`).
+- Nome do zip: `<habilidade>-lote-N.zip` (ex.: `9N1.7-lote-1.zip`).
 
-## Como devolver
-Salvar em arquivo e dizer ao Claude Code: "Item X da `materiais/para-gemini/LEIA.md`, arquivo tal". Ele confere, adapta e entrega revisado ao professor.
+## 3. Campos de cada questão
+
+Todas as questões levam: `codigo` (o da tabela do pedido), `tipo`, `dificuldade`, `contextualizada` (true ou false), `enunciado`, `explicacao_acerto`, `explicacao_erro`.
+
+| Tipo | Campos específicos |
+| :-- | :-- |
+| `multipla_escolha` | `alternativas` (4 textos diferentes), `correta` (A, B, C ou D), `explicacao_alternativas` (motivo de cada errada, uma chave por letra errada; nenhum motivo para a certa) |
+| `numerica` | `resposta` (texto, ex.: `-3/4`, `0,5`), `forma` (`fracao_irredutivel` ou `decimal`), `erros_previstos` (de 1 a 3; cada um com `resposta` diferente da certa e `motivo`) |
+| `verdadeiro_falso` | `correta` (`true` ou `false`, sem aspas). O enunciado é uma afirmação, não uma pergunta |
+
+- **`conta`:** em toda questão de cálculo (múltipla escolha e numérica), a expressão que dá a resposta certa, só com números, `+ − × ÷ ( )` e frações com `/` (ex.: `3/4 + 1/2`). Em V/F ou sem cálculo, omita. O programa confere: conta que não bate reprova a questão.
+- **`imagem`:** `{"descricao": "..."}` com 15 letras ou mais, só nas questões com imagem (seção 5).
+- **`uso`:** `"diagnostica"` só nas questões de diagnóstica (seção 7). Nas de prática, omita.
+
+**Texto:** português do Brasil, linguagem simples para alunos de 14 anos, situações do dia a dia brasileiro, sem emojis e sem marcas.
+
+**Formatação:** frações `<span class="frac"><span>3</span><span>4</span></span>`; potência `10<sup>2</sup>`; sinal de menos `−` (U+2212); `×` e `÷`; dinheiro `R$ 12,50`. Sem LaTeX, sem Markdown e sem outras tags HTML.
+
+## 4. Regras de conteúdo (os erros que mais reprovaram)
+
+1. **Dificuldade** só `facil`, `media` ou `dificil` (nunca `medio`). A cada 15 questões: **8 fáceis, 4 médias e 3 difíceis** (em 30: 16, 8 e 6). Fácil é um passo só, com números pequenos.
+2. **Letra certa** equilibrada entre A, B, C e D. Não deixe a B em 9 de 15. Evite "Ambas", "Nenhuma das anteriores" e similares; se usar, deixe sempre em D.
+3. **Enunciado limpo:** uma pergunta só. Sem rascunho ("Não, pense bem"), sem resposta, sem dica. A dica vai em `explicacao_erro`.
+4. **Erro previsto com valor diferente da certa:** `8/33` e `24/99` são o mesmo valor, então reprovam.
+5. **Dados possíveis:** triângulo que existe, figura que fecha, medidas proporcionais. Confira antes de entregar.
+6. **"Na figura"** só com imagem. Sem imagem, descreva tudo no texto.
+7. **Nada repetido:** não repita enunciado, contexto nem números das questões que já existem (o pedido lista).
+8. **Confira a conta duas vezes** e veja se a letra marcada tem o valor certo.
+9. **Contexto:** cerca de um terço das questões contextualizadas (compras, mapas, esportes, receitas).
+
+## 5. Imagens (somente SVG)
+
+O arquivo é só desenho:
+
+- Começa com `<svg` e termina com `</svg>`. Tem `xmlns` e `viewBox` (ex.: `0 0 400 300`).
+- Fundo branco `#ffffff`. Traço principal `#1a1f36`, de 2 a 3 px, linhas retas e limpas.
+- Destaque `#2a52be`; preenchimento `#9db4f0` ou `#e3e9fb`; grade `#c9d1e3`; alerta `#c2410c`.
+- Gráfico com várias séries, nesta ordem: `#2a52be`, `#c2410c`, `#1e7a46`, `#6b3fc4`, `#8a6a00`, `#0e7490`.
+- Partes pintadas com hachura ou rótulo, para ficar legível em preto e branco.
+- Texto com `font-family="sans-serif"` e `font-size` de pelo menos 14 num viewBox de cerca de 400 de largura.
+- **Só o desenho e os rótulos que o enunciado precisa.** Sem título, sem legenda e sem frase que dê pista ou a resposta (ex.: "observe os tamanhos", "5 colunas × 3 linhas").
+- Números e letras batem exatamente com o enunciado. A imagem não mostra a resposta.
+- **Proibido** (o arquivo é recusado): `<script>`, `<foreignObject>`, `<image>`, `onclick` e similares, `javascript:`, `@import`, `href` ou `url()` que apontem para fora do arquivo, vídeo e áudio.
+- Até 80 KB por arquivo.
+- **Quais levam imagem:** o pedido marca nas linhas "com imagem". Geometria e Medidas: metade das questões. Em Números, só quando o pedido marcar (ex.: piloto da 9N1.7). Varie os tipos de figura: barra, círculo, malha, reta numérica.
+
+## 6. Lições (formato V6.5), quando o professor pedir
+
+- ID `<habilidade>_lNN` com o próximo número livre (`_l02` se já existe `_l01`).
+- Telas: `ideia` (até 40 palavras no texto), `exemplo`, `atencao`, `guiado` e a ficha-resumo.
+- Modelo: `conteudo-2027/licoes/9N1.5.json` e `materiais/plano-v6.5.md`. Uma lição por vez.
+- Confira antes de entregar: dados possíveis e texto de ideia com até 40 palavras.
+
+## 7. O que falta produzir (fila, em ordem)
+
+**Estado do banco (18/12/2026):** 1.285 questões em 59 habilidades. **Meta: 50 questões por habilidade.** Faltam 1.807: 1º bimestre 197, 2º bimestre 525, 3º bimestre 595, 4º bimestre 490. Só 5 habilidades chegam à meta.
+
+1. **Quantidade, 1º bimestre primeiro** (ordem do calendário, decisão do plano da Fase 6). Um lote de 15 por habilidade por pedido, repetido até a meta. Os pedidos prontos estão em `materiais/pedidos-gemini/`.
+2. **Tipos novos, cerca de 30% de cada lote:** lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado. Hoje são 21 de 1.285 (1,6%). Pedido com `--tipos-novos`; formato em `materiais/modelo-questao-professor-tipos-novos.md`.
+3. **Questões de diagnóstica** (`uso: "diagnostica"`): 2 por habilidade, sem repetir as de prática. Hoje são 0. **Ainda não há seção no pedido para isto:** fazer antes de pedir.
+4. **Imagens** em Geometria e Medidas (metade) e nas habilidades que o pedido marcar, com as regras da seção 5.
+
+**A confirmar com o professor** (não são pedidos automáticos ainda):
+- Curiosidades: 22 hoje; o pedido original era 60.
+- Mitos ou verdades: 4 no jogo hoje; o pedido original era 40.
+
+## 8. O que acontece depois (Claude Code faz; você não precisa)
+
+1. Recebe o lote com `receber-lote` (campos, contas, enunciados repetidos e imagens SVG).
+2. Monta a ficha do lote para o professor, com cada imagem ao lado da questão, e confere cada número e letra das imagens.
+3. Com o "aprovado" do professor, grava no banco e publica.
+
+Se uma questão for recusada, o Claude Code informa o motivo ao professor, que decide se repassa a correção.
+
+## 9. Histórico (já feito)
+
+- **Até 11/12/2026:** banco antigo (150 questões e 10 lições) migrado para o formato 2027 (`conteudo-2027/`).
+- **16/12/2026:** primeiro lote do Gemini: 720 questões e 48 lições. A conferência reprovou 116 por erros repetidos: dificuldade `medio`, letra certa B em excesso, resíduo no enunciado, conta ausente, erro previsto igual à certa, texto de ideia longo e dados impossíveis. As regras das seções 3 e 4 saíram desse lote.
+- **17/12/2026:** glossário (39 termos), curiosidades (22) e os 6 jogos rápidos revisados e aprovados pelo professor; textos aplicados no app 1.44.5. A lógica dos jogos já está no app (Etapas 8 e 9), então não é mais pedido ao Gemini.
+- **17/12/2026:** revisão do 7º ano publicada: 159 questões (9A2.1, 9E2.4, 9N2.3) e 4 lições (app 1.44.6).
+- **18/12/2026:** proporção 8/4/3 passa a valer para todo o banco (decisão do professor). Todas as 59 habilidades já têm questões difíceis.
+- **18/12/2026:** imagens só em SVG, porque o Gemini entrega SVG. Motores prontos (6.1a a 6.1g): zip, código por questão, conferência do Claude, publicação, telas no app e no painel, e modo avião.
+- **18/12/2026:** piloto 9N1.7 (Frações e figuras), lote 1: 15 questões, 8 com imagem. Recebido sem recusas; imagens conferidas uma a uma; as contas que o programa não confere foram refeitas à mão. Aguarda a aprovação do professor. As observações dele (sem título, legenda ou pista; variedade) estão na seção 5.
+- **18/12/2026:** os pedidos de todas as habilidades foram gerados de novo com este mesmo texto (15 por lote; 9N1.7 com `--com-imagem`).
+- **18/12/2026:** este arquivo substituiu `LEIA-AQUI-ANTES-DE-PRODUZIR-QUESTOES.md` e `FASE6-QUESTOES.md`, que tinham regras repetidas e em parte contraditórias.
