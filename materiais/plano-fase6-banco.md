@@ -11,6 +11,8 @@ Papéis: **o Gemini cria as questões e as imagens; o Claude Code mantém os mot
 | 2 | **O celular baixa só as imagens dos bimestres já liberados** (app leve; ao liberar um bimestre, as imagens dele descem na próxima vez com internet e passam a funcionar em modo avião; sem imagem, a questão mostra a frase descritiva). | 18/12/2026 |
 | 3 | **O Gemini entrega as imagens já em WebP e no padrão visual dos moldes** do nosso motor de figuras (mesmas cores, traço e jeito de rotular), para as imagens novas parecerem da mesma família das figuras que o app já tem. | 18/12/2026 |
 | 4 | **Meta de 50 questões por habilidade** (bastante variação). Hoje: 59 habilidades e 1.285 questões; faltam cerca de 1.800 questões novas, umas 120 lotes de 15. | 18/12/2026 |
+| 5 | **Ordem: motores, piloto, produção pelo 1º bimestre.** No 1º bimestre, 9N1.5, 9N2.1 e 9N2.3 já passam de 50; faltam cerca de 197 questões em 8 habilidades (9N1.1: 28, 9N1.2: 30, 9N1.7: 27, 9N1.8: 20, 9N1.9: 27, 9N1.4: 26, 9N1.11: 9, 9N2.4: 30). | 18/12/2026 |
+| 6 | **O professor traz as questões já revisadas** (produz e revisa com o Gemini). O Claude não pede nova revisão do conteúdo: roda os conferidores (gabarito pela `conta`, estrutura, letras, dificuldade, tipos), confere cada imagem contra o enunciado e devolve **só a lista de problemas** encontrados; sem problemas, aprova e publica no `teste`. A ficha do lote continua sendo gerada, para consulta. | 18/12/2026 |
 
 ## 2. Como a imagem entra no app
 
@@ -83,13 +85,12 @@ Cada passo tem teste (regra dos 100%) e vai primeiro para o `teste`.
 
 | Passo | O que | Quem |
 | :-: | :--- | :--- |
-| 6.4 | **Piloto:** uma habilidade de geometria, 15 questões, com a ficha mostrando as imagens | Gemini cria, Claude confere, professor aprova |
+| 6.4 | **Piloto:** uma habilidade do 1º bimestre que use imagem, um lote, com a ficha mostrando as imagens | Professor e Gemini criam e revisam, Claude confere e encaixa |
 | 6.5 | Ajustar as instruções com o que o piloto mostrou | Claude + professor |
-| 6.6 | Produção por bimestre, na ordem do calendário, um lote por habilidade | Gemini → Claude → professor |
+| 6.6 | Produção por bimestre, na ordem do calendário (1º bimestre primeiro), um lote por habilidade | Professor e Gemini → Claude confere → `teste` |
 | 6.7 | Imagens nas questões que já existem (prioridades da Fase 5: gráficos de 9E1.2, 9E2.1 e 9E2.2; Tales e semelhança; planificações) | Gemini → Claude → professor |
 
 ## 7. Próximas decisões (uma por vez)
 
-5. **Ordem e prioridade:** primeiro os motores (6.1), depois o piloto (6.4); na produção, chegar a 50 primeiro nas habilidades do 1º bimestre (as primeiras que a turma usa)?
-6. **Habilidade do piloto:** 9G2.4 (Pitágoras)?
-7. **Tamanho do lote:** 15 ou 20 questões?
+7. **Habilidade do piloto:** sugestão 9N1.7 (Frações e figuras: pede imagem em quase toda questão e faltam 27).
+8. **Tamanho do lote:** 15 ou 20 questões?
