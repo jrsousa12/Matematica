@@ -1,7 +1,7 @@
 // Caixa de areia dos testes dos comandos: uma CÓPIA do repositório numa pasta temporária (mat9-caixa-*),
 // onde os comandos de ferramentas/ rodam e gravam à vontade sem tocar no repositório de verdade.
 // A medição de cobertura conta o que roda na caixa para o arquivo de verdade (medicao.mjs, deCaixa).
-import { cpSync, mkdtempSync, rmSync, readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { cpSync, mkdtempSync, rmSync, readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -24,10 +24,17 @@ export function novaCaixa() {
     },
     ler: (rel) => readFileSync(join(pasta, rel), 'utf8'),
     lerJson: (rel) => JSON.parse(readFileSync(join(pasta, rel), 'utf8')),
+    lerBytes: (rel) => readFileSync(join(pasta, rel)),
+    listar: (rel) => readdirSync(join(pasta, rel)),
     existe: (rel) => existsSync(join(pasta, rel)),
     escrever(rel, texto) {
       mkdirSync(dirname(join(pasta, rel)), { recursive: true });
       writeFileSync(join(pasta, rel), typeof texto === 'string' ? texto : JSON.stringify(texto, null, 1));
+    },
+    // Grava bytes crus (zip, imagem) na caixa.
+    escreverBytes(rel, buf) {
+      mkdirSync(dirname(join(pasta, rel)), { recursive: true });
+      writeFileSync(join(pasta, rel), buf);
     },
     // Troca um trecho de um arquivo da caixa (o trecho precisa existir).
     trocar(rel, de, para) {

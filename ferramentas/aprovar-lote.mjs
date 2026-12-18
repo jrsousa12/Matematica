@@ -9,6 +9,7 @@ import { lerConteudo, PASTA, RAIZ } from './conteudo/leitor.mjs';
 import { chaveQuestao } from './conteudo/regras-imagem.mjs';
 import { acharIds, prepararAprovacao } from './lote/aprovar.mjs';
 import { PASTA_RASCUNHO, PASTA_FICHAS, dataLocal } from './lote/gravar.mjs';
+import { lerEstadoImagens, moverImagens } from './imagens/aprovar-imagens.mjs';
 
 const lote = process.argv[2];
 const i = process.argv.indexOf('--menos');
@@ -21,8 +22,9 @@ const rascunho = JSON.parse(readFileSync(arquivo, 'utf8'));
 const { achados, faltam } = acharIds(menosTexto, rascunho);
 if (faltam.length) { console.log(`FALHA nenhuma questão do lote tem o ID: ${faltam.join(', ')}. Nada foi aprovado.`); process.exit(1); }
 const c = lerConteudo();
+const pastaImagens = join(PASTA_RASCUNHO, 'imagens', lote);
 const r = prepararAprovacao({
-  rascunho, menos: achados, habilidades: new Set(c.matriz.map((h) => h.codigo)),
+  rascunho, menos: achados, imagens: lerEstadoImagens(pastaImagens), habilidades: new Set(c.matriz.map((h) => h.codigo)),
   idsBanco: c.questoes.map((q) => q.id),
   enunciadosBanco: c.questoes.map(chaveQuestao),
 });
@@ -34,6 +36,7 @@ for (const hab of [...new Set(r.entram.map((q) => q.habilidade))]) {
   const atuais = existsSync(destino) ? JSON.parse(readFileSync(destino, 'utf8')) : [];
   writeFileSync(destino, JSON.stringify([...atuais, ...r.entram.filter((q) => q.habilidade === hab)], null, 2) + '\n');
 }
+moverImagens(pastaImagens, r.entram, r.mapa, join(PASTA, 'imagens'));
 rmSync(arquivo);
 const ficha = join(PASTA_FICHAS, `${lote}.md`);
 const resumo = r.mapa.map((m) => `${m.de} → ${m.para}`).join('; ');

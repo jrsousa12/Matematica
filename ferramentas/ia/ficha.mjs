@@ -1,8 +1,8 @@
 // Ficha de revisão de um lote (Markdown legível no celular). fichaDoLote(dados) -> string.
 import { NOME_TIPO as nomeTipo, COMO_MULTIPLA, linhasTipoNovo } from '../conteudo/descrever-tipos.mjs';
 
-function bloco(q, avisos, limpar) {
-  const l = [`### ${q.id} · ${nomeTipo[q.tipo]} · ${q.dificuldade}${q.contextualizada ? ' · contextualizada' : ''}`, '', limpar(q.enunciado), ''];
+function bloco(q, avisos, limpar, codigo) {
+  const l = [`### ${q.id}${codigo ? ` (código ${codigo})` : ''} · ${nomeTipo[q.tipo]} · ${q.dificuldade}${q.contextualizada ? ' · contextualizada' : ''}`, '', limpar(q.enunciado), ''];
   if (COMO_MULTIPLA.includes(q.tipo)) {
     q.alternativas.forEach((a, i) => {
       const letra = 'ABCD'[i];
@@ -18,7 +18,7 @@ function bloco(q, avisos, limpar) {
   return l.join('\n');
 }
 
-export function fichaDoLote({ lote, habilidade, data, origem = 'Gerado por IA (Gemini)', total, avisosExtracao, aceitas, recusadas, avisos, avisosLote, limpar }) {
+export function fichaDoLote({ lote, habilidade, data, origem = 'Gerado por IA (Gemini)', total, avisosExtracao, aceitas, recusadas, avisos, avisosLote, limpar, codigos = {} }) {
   const cont = (campo) => Object.entries(aceitas.reduce((o, q) => ({ ...o, [q[campo]]: (o[q[campo]] ?? 0) + 1 }), {})).map(([k, v]) => `${k} ${v}`).join(', ') || 'nenhuma';
   const letras = Object.entries(aceitas.filter((q) => q.tipo === 'multipla_escolha').reduce((o, q) => ({ ...o, [q.correta]: (o[q.correta] ?? 0) + 1 }), {})).sort().map(([k, v]) => `${k} ${v}`).join(', ') || 'nenhuma';
   const l = [
@@ -29,9 +29,9 @@ export function fichaDoLote({ lote, habilidade, data, origem = 'Gerado por IA (G
   [...(avisosExtracao ?? []), ...avisosLote].forEach((a) => l.push(`> AVISO: ${a}`));
   if (recusadas.length) {
     l.push('', '## Recusadas pelos conferidores (não estão no rascunho)', '');
-    recusadas.forEach((r) => l.push(`- #${r.pos} (${r.q.tipo ?? '?'}): ${r.problemas.join('; ')}`));
+    recusadas.forEach((r) => l.push(`- #${r.pos}${r.codigo ? ` (código ${r.codigo})` : ''} (${r.q.tipo ?? '?'}): ${r.problemas.join('; ')}`));
   }
   l.push('', '## Questões aceitas', '');
-  aceitas.forEach((q) => { l.push(bloco(q, avisos[q.id], limpar), ''); });
+  aceitas.forEach((q) => { l.push(bloco(q, avisos[q.id], limpar, codigos[q.id]), ''); });
   return l.join('\n');
 }

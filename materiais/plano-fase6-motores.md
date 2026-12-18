@@ -1,6 +1,6 @@
 # Plano detalhado dos motores da Fase 6: questões com imagem (18/12/2026)
 
-**Situação: validado pelo professor em 18/12/2026 (respostas A a E na seção 4).** Próximo: 6.1a.
+**Situação: validado pelo professor em 18/12/2026 (respostas A a E na seção 4).** Feitos: 6.1a e 6.1b. Próximo: 6.1f.
 Origem: `plano-fase6-banco.md` (8 decisões de 18/12/2026), seção 4, passos 6.1a a 6.1g.
 Cada passo é uma entrega pequena, com os seus testes (regra dos 100%), e vai primeiro para o `teste`.
 
@@ -49,7 +49,10 @@ falarem da mesma questão; não vai para o app.
   pesado demais, sem descrição, "na figura" sem imagem, figura e imagem juntas). Imagens de teste criadas no próprio
   teste, sem arquivos guardados no repositório.
 
-### 6.1b Receber imagens (Sonnet; 1 conversa)
+### 6.1b Receber imagens (Sonnet; 1 conversa) — FEITO em 18/12/2026
+
+**Como ficou:** `ferramentas/imagens/` (`entrada.mjs` lê .json, .zip ou pasta; `receber-imagens.mjs` liga, reduz e grava; `reduzir.mjs` usa o Chromium; `aprovar-imagens.mjs` move na aprovação; `apoio-teste.mjs` só para os testes) e `ferramentas/ia/codigos.mjs` (tabela de códigos e conferência do que voltou). Mudanças em `receber.mjs` (o `codigo` sai da questão; `posAceitas`, `problemasPorPos`, `avisosPorPos`), `gravar.mjs`, `ficha.mjs` (mostra o código), `pedido.mjs` (seção de códigos e imagens), `gerar-pedido-ia.mjs` (`--numero`, `<hab>.codigos.json`), `receber-lote.mjs` e `aprovar-lote.mjs`. O Gemini manda `"imagem": {"descricao": "..."}` e o motor completa `arquivo` e `fonte`. Metade com imagem só nas habilidades de Geometria (G) e Grandezas e Medidas (M). Formato da conferência que o 6.1f vai gravar: `rascunho/imagens/<lote>/conferencia.json` = `{"<id do rascunho>": {"estado": "ok" | "problema", "motivo": "..."}}`; o resumo de tamanhos que a ficha vai usar está em `imagens.json` na mesma pasta.
+
 
 - **Arquivos:** `ferramentas/imagens/receber-imagens.mjs` (novo: ligar imagem à questão, renomear, conferir) e
   `ferramentas/imagens/reduzir.mjs` (novo: reduz com o Chromium que os testes já usam; conferido hoje que ele lê e grava

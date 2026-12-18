@@ -3,6 +3,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { distribuicao, repartir, montarPedido } from './pedido.mjs';
 import { extrairLista, proximoNumero, conferirConta, processarLote } from './receber.mjs';
+import { montarCodigos, tabelaCodigos, conferirCodigos, codigoQuestao } from './codigos.mjs';
+import { fichaDoLote } from './ficha.mjs';
 
 const ME = (o = {}) => ({ tipo: 'multipla_escolha', dificuldade: 'facil', contextualizada: false, enunciado: 'Quanto é 3 + 4?',
   alternativas: ['6', '7', '8', '12'], correta: 'B', explicacao_alternativas: { A: 'a', C: 'c', D: 'd' },
@@ -121,4 +123,90 @@ test('ficha do lote mostra numérica (resposta, forma e erros previstos), V/F e 
   assert.match(texto, /Erro previsto 2\/6: Somou em cima e embaixo\./);
   assert.match(texto, /Gabarito: verdadeiro/);
   assert.match(texto, /Ordem certa: 1 → 2/);
+});
+
+// ---- Fase 6, passo 6.1b: códigos por questão (decisão A) ----
+
+test('montarCodigos: 15 questões = 8 fáceis, 4 médias, 3 difíceis, letras variando, metade com imagem só em geometria e medidas', () => {
+  const g = montarCodigos({ habilidade: '9G1.1', unidade: 'G', quantidade: 15 });
+  assert.equal(g.length, 15);
+  assert.deepEqual(g.map((s) => s.codigo).slice(0, 2), ['9G1.1-L1-01', '9G1.1-L1-02']);
+  assert.equal(new Set(g.map((s) => s.codigo)).size, 15);
+  const conta = (campo) => g.reduce((o, s) => ({ ...o, [s[campo]]: (o[s[campo]] ?? 0) + 1 }), {});
+  assert.deepEqual(conta('dificuldade'), { facil: 8, media: 4, dificil: 3 });
+  assert.equal(g.filter((s) => s.imagem).length, 8);
+  const letras = g.filter((s) => typeof s.correta === 'string').map((s) => s.correta);
+  assert.equal(letras.length, conta('tipo').multipla_escolha);
+  assert.ok(new Set(letras).size >= 3, 'a letra certa varia');
+  g.filter((s) => s.tipo === 'verdadeiro_falso').forEach((s) => assert.equal(typeof s.correta, 'boolean'));
+  g.filter((s) => s.tipo === 'numerica').forEach((s) => assert.equal(s.correta, null));
+  assert.deepEqual(montarCodigos({ habilidade: '9G1.1', unidade: 'G', quantidade: 15 }), g, 'mesma entrada, mesma tabela');
+  assert.equal(montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 15, numero: 3 }).filter((s) => s.imagem).length, 0);
+  assert.equal(montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 15, numero: 3 })[4].codigo, '9N1.7-L3-05');
+  assert.equal(montarCodigos({ habilidade: '9M1.1', unidade: 'M', quantidade: 4 }).filter((s) => s.imagem).length, 2);
+  const novos = montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 20, tiposNovos: true });
+  assert.ok(novos.some((s) => s.tipo === 'lacuna' || s.tipo === 'predicao' || s.tipo === 'ordenar'), 'tipos novos entram');
+  assert.equal(codigoQuestao('9N1.7', 2, 7), '9N1.7-L2-07');
+});
+
+test('tabelaCodigos mostra o que cada código pede e o pedido leva a tabela e as regras da imagem', () => {
+  const specs = [{ codigo: 'X-L1-01', tipo: 'multipla_escolha', dificuldade: 'media', correta: 'C', imagem: true },
+    { codigo: 'X-L1-02', tipo: 'verdadeiro_falso', dificuldade: 'facil', correta: true, imagem: false },
+    { codigo: 'X-L1-03', tipo: 'verdadeiro_falso', dificuldade: 'dificil', correta: false, imagem: false },
+    { codigo: 'X-L1-04', tipo: 'numerica', dificuldade: 'facil', correta: null, imagem: false }];
+  const t = tabelaCodigos(specs);
+  assert.match(t, /\| X-L1-01 \| múltipla escolha \| média \| C \| com imagem \|/);
+  assert.match(t, /\| X-L1-02 \| verdadeiro ou falso \| fácil \| verdadeira \| sem imagem \|/);
+  assert.match(t, /\| X-L1-03 \| .* \| difícil \| falsa \|/);
+  assert.match(t, /\| X-L1-04 \| numérica \| fácil \| sem letra \|/);
+  const pedido = montarPedido({ habilidade: { codigo: '9G1.1', texto: 'Medir.' }, quantidade: 4, codigos: specs });
+  for (const parte of ['Códigos das questões', 'X-L1-01', 'WebP', '`X-L1-01.webp`', '300 a 800 px', 'único que você acrescenta']) assert.ok(pedido.includes(parte), parte);
+  assert.ok(!montarPedido({ habilidade: { codigo: '9G1.1', texto: 'Medir.' }, quantidade: 4 }).includes('Códigos das questões'), 'sem códigos, o pedido é o de antes');
+  assert.ok(montarPedido({ habilidade: { codigo: '9G1.1', texto: 'Medir.' }, quantidade: 4, codigos: [{ ...specs[1] }] }).includes('`X-L1-02.webp`'), 'sem código com imagem, usa o primeiro');
+});
+
+test('conferirCodigos: diferença do pedido, código repetido, fora do pedido e faltando viram AVISO', () => {
+  const specs = [{ codigo: 'X-L1-01', tipo: 'multipla_escolha', dificuldade: 'media', correta: 'C', imagem: true },
+    { codigo: 'X-L1-02', tipo: 'verdadeiro_falso', dificuldade: 'facil', correta: true, imagem: false },
+    { codigo: 'X-L1-03', tipo: 'numerica', dificuldade: 'facil', correta: null, imagem: false },
+    { codigo: 'X-L1-04', tipo: 'numerica', dificuldade: 'dificil', correta: null, imagem: false }];
+  const certa = { codigo: 'X-L1-01', tipo: 'multipla_escolha', dificuldade: 'media', correta: 'C', imagem: {} };
+  assert.deepEqual(conferirCodigos(specs.slice(0, 1), [certa]), { avisosLote: [], avisosPorPos: {} });
+  const r = conferirCodigos(specs, [
+    { ...certa, tipo: 'numerica', dificuldade: 'facil', correta: 'B', imagem: undefined },   // 1: tudo diferente
+    { codigo: 'X-L1-02', tipo: 'verdadeiro_falso', dificuldade: 'facil', correta: false, imagem: { descricao: 'x' } },   // 2: V/F e imagem a mais
+    { tipo: 'numerica' },                                                                       // 3: sem código
+    { codigo: 'X-L9-99' },                                                                      // 4: fora do pedido
+    { codigo: 'X-L1-03', tipo: 'coisa', dificuldade: 'coisa' },                                 // 5: tipo e dificuldade desconhecidos
+    { codigo: 'X-L1-03', tipo: 'numerica', dificuldade: 'facil' },                              // 6: repetido
+    null,
+  ]);
+  assert.deepEqual(r.avisosPorPos[1], ['o pedido era múltipla escolha; veio numérica', 'o pedido era dificuldade média; veio fácil', 'o pedido era resposta certa C; veio B', 'o pedido era com imagem; veio sem']);
+  assert.deepEqual(r.avisosPorPos[2], ['o pedido era resposta certa verdadeira; veio falsa', 'o pedido era sem imagem; veio com']);
+  assert.match(r.avisosPorPos[3][0], /sem "codigo"/);
+  assert.match(r.avisosPorPos[4][0], /X-L9-99 não estava no pedido/);
+  assert.match(r.avisosPorPos[5][0], /veio coisa/);
+  assert.deepEqual(r.avisosLote, ['código X-L1-03 repetido (questões #5 e #6)', 'faltou o código X-L1-04 (numérica, difícil)']);
+  assert.match(conferirCodigos(specs, [{ codigo: 'X-L1-02', tipo: 'verdadeiro_falso', dificuldade: 'facil' }]).avisosPorPos[1][0], /veio sem letra/);
+});
+
+test('processarLote: "codigo" sai da questão, a posição liga imagem e questão, avisos e problemas de fora entram', () => {
+  const itens = [ME({ codigo: 'X-L1-01' }), ME({ codigo: 'X-L1-02', enunciado: 'Quanto é 5 + 4?', alternativas: ['7', '8', '9', '10'], correta: 'C', explicacao_alternativas: { A: 'a', B: 'b', D: 'd' }, conta: '5 + 4' }),
+    ME({ codigo: 'X-L1-03', enunciado: 'Quanto é 6 + 4?', alternativas: ['7', '8', '9', '10'], correta: 'D', explicacao_alternativas: { A: 'a', B: 'b', C: 'c' }, conta: '6 + 4' })];
+  const r = processarLote(itens, ctx({ problemasPorPos: { 2: ['imagem pedida, mas falta'] }, avisosPorPos: { 3: ['aviso de fora'] } }));
+  assert.deepEqual(r.aceitas.map((q) => q.id), ['9N1.5_q051', '9N1.5_q052']);
+  assert.deepEqual(r.posAceitas, [1, 3]);
+  assert.deepEqual(r.codigos, { '9N1.5_q051': 'X-L1-01', '9N1.5_q052': 'X-L1-03' });
+  assert.ok(r.aceitas.every((q) => q.codigo === undefined && q.conta), 'o código sai; a conta fica');
+  assert.deepEqual(r.recusadas.map((x) => [x.pos, x.codigo, x.problemas]), [[2, 'X-L1-02', ['imagem pedida, mas falta']]]);
+  assert.deepEqual(r.avisos, { '9N1.5_q052': ['aviso de fora'] });
+});
+
+test('a ficha mostra o código ao lado do id e da recusada', () => {
+  const q = { id: '9N1.5_q051', tipo: 'verdadeiro_falso', dificuldade: 'facil', correta: true, enunciado: 'Afirmação.', explicacao_acerto: 'a', explicacao_erro: 'b' };
+  const ficha = fichaDoLote({ lote: 'l', habilidade: '9N1.5', data: 'hoje', total: 2, avisosExtracao: [], aceitas: [q], avisos: {}, avisosLote: [],
+    recusadas: [{ pos: 2, codigo: 'X-L1-02', q: { tipo: 'numerica' }, problemas: ['p'] }, { pos: 3, q: {}, problemas: ['p'] }], limpar: (t) => t, codigos: { [q.id]: 'X-L1-01' } });
+  assert.match(ficha, /### 9N1\.5_q051 \(código X-L1-01\) · /);
+  assert.match(ficha, /- #2 \(código X-L1-02\) \(numerica\): p/);
+  assert.match(ficha, /- #3 \(\?\): p/);
 });

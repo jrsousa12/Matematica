@@ -8,6 +8,7 @@ import { chaveQuestao } from '../conteudo/regras-imagem.mjs';
 import { processarLote } from '../ia/receber.mjs';
 import { fichaDoLote } from '../ia/ficha.mjs';
 import { limparEnunciado } from '../calculo/auto.mjs';
+import { gravarImagens } from '../imagens/receber-imagens.mjs';
 
 export const PASTA_RASCUNHO = join(PASTA, 'rascunho');
 export const PASTA_FICHAS = join(RAIZ, 'materiais', 'lotes');
@@ -28,8 +29,9 @@ const chave = chaveQuestao;
 const limiteVariacao = 0.5;   // regra 3 do plano: no máximo metade da habilidade vinda de variação (AVISO, o professor decide)
 
 // itens: lista crua. Opções: habilidade, lote, origem (texto da ficha), fontePadrao, avisosExtracao.
-// Devolve o resultado do processarLote (aceitas, recusadas, avisos, avisosLote).
-export function registrarLote({ itens, habilidade, lote, origem, fontePadrao, avisosExtracao = [] }) {
+// Questões com imagem (Fase 6): "externo" = { problemasPorPos, avisosPorPos, avisosLote, imagens (Map posição -> Buffer), info } do receber-lote.
+// Devolve o resultado do processarLote (aceitas, recusadas, avisos, avisosLote, codigos).
+export function registrarLote({ itens, habilidade, lote, origem, fontePadrao, avisosExtracao = [], externo = {} }) {
   const c = lerConteudo();
   const data = dataLocal();
   const todas = [...c.questoes, ...lerRascunhos(lote)];
@@ -38,7 +40,10 @@ export function registrarLote({ itens, habilidade, lote, origem, fontePadrao, av
     idsExistentes: todas.map((q) => q.id),
     enunciadosExistentes: todas.map(chave),
     habilidades: new Set(c.matriz.map((h) => h.codigo)),
+    problemasPorPos: externo.problemasPorPos, avisosPorPos: externo.avisosPorPos,
   });
+  r.avisosLote.push(...(externo.avisosLote ?? []));
+  if (externo.imagens) gravarImagens(join(PASTA_RASCUNHO, 'imagens', lote), r.aceitas, r.posAceitas, externo.imagens, externo.info);
   const daHab = todas.filter((q) => q.habilidade === habilidade);
   const variacoes = [...daHab, ...r.aceitas].filter((q) => q.fonte?.tipo === 'variacao').length;
   const total = daHab.length + r.aceitas.length;
@@ -51,7 +56,7 @@ export function registrarLote({ itens, habilidade, lote, origem, fontePadrao, av
   writeFileSync(join(PASTA_FICHAS, `${lote}.md`), fichaDoLote({ lote, habilidade, data, origem, total: itens.length, avisosExtracao, limpar: limparEnunciado, ...r }));
   console.log(`Lote ${lote}: ${r.aceitas.length} aceitas, ${r.recusadas.length} recusadas, de ${itens.length}.`);
   avisosExtracao.forEach((a) => console.log(`AVISO ${a}`));
-  r.recusadas.forEach((x) => console.log(`RECUSADA #${x.pos}: ${x.problemas.join('; ')}`));
+  r.recusadas.forEach((x) => console.log(`RECUSADA #${x.pos}${x.codigo ? ` (${x.codigo})` : ''}: ${x.problemas.join('; ')}`));
   r.avisosLote.forEach((a) => console.log(`AVISO ${a}`));
   console.log(`Rascunho: conteudo-2027/rascunho/${lote}.json  |  Ficha para revisar: materiais/lotes/${lote}.md`);
   return r;

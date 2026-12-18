@@ -1,6 +1,7 @@
 // Monta o "pedido" em texto que o professor cola no Gemini (ou DeepSeek) para gerar questões de UMA habilidade.
 // montarPedido({ habilidade, quantidade, existentes[], exemplos[] }) -> string. Funções puras (testadas em ia.test.mjs).
 import { PROPORCAO } from '../conteudo/regras-conjunto.mjs';
+import { tabelaCodigos } from './codigos.mjs';
 import { TIPOS_NOVOS_PEDIDO, NOMES_NOVOS, FRACAO_DE_NOVOS, REGRAS_NOVOS } from './pedido-tipos-novos.mjs';
 
 // Reparte N em partes inteiras que somam N, seguindo as proporções (o que sobra vai para a maior parte).
@@ -64,7 +65,28 @@ const MODELO = `[
 
 const lista = (o, nomes = {}) => Object.entries(o).map(([k, v]) => `${nomes[k] ?? k}: ${v}`).join('; ');
 
-export function montarPedido({ habilidade, quantidade, existentes = [], exemplos = [], tiposNovos = false }) {
+// Parte do pedido com os códigos (decisão A, Fase 6): a tabela diz como cada questão deve ser e como entregar as imagens.
+export function secaoCodigos(codigos) {
+  const exemplo = codigos.find((c) => c.imagem)?.codigo ?? codigos[0].codigo;
+  return `
+## Códigos das questões (obrigatório)
+
+Cada questão do JSON leva o campo \`"codigo"\` com o código da tabela, e **cada código deve ser como a linha dele diz** (tipo, dificuldade,
+resposta certa e se leva imagem). Entregue exatamente estes ${codigos.length} códigos, sem trocar nem repetir nenhum.
+
+${tabelaCodigos(codigos)}
+
+### Imagens (só nas linhas "com imagem")
+
+- Na questão, acrescente \`"imagem": { "descricao": "frase que diz o que a imagem mostra" }\` (pelo menos 15 letras). Nas questões sem imagem, não escreva esse campo.
+- Entregue **um arquivo .zip** com o JSON das questões e, ao lado, uma imagem **WebP** por questão com imagem, com o nome do código (ex.: \`${exemplo}.webp\`).
+- Largura de 300 a 800 px (o ideal é 800) e até 80 KB; fundo branco; legível em preto e branco; números e letras grandes e nítidos.
+- Todo número e rótulo da imagem precisa bater com o enunciado e com a resposta certa. A imagem não pode mostrar a resposta pronta.
+- O enunciado pode falar "na figura" (só vale nas questões com imagem); sem imagem, não mande olhar figura nenhuma.
+`;
+}
+
+export function montarPedido({ habilidade, quantidade, existentes = [], exemplos = [], tiposNovos = false, codigos = [] }) {
   const d = distribuicao(quantidade, tiposNovos);
   const nomesTipo = { multipla_escolha: 'múltipla escolha', numerica: 'numérica', verdadeiro_falso: 'verdadeiro ou falso', ...NOMES_NOVOS };
   const nomesDif = { facil: 'fáceis', media: 'médias', dificil: 'difíceis' };
@@ -115,9 +137,9 @@ ${MODELO}
 6. Cada questão tem uma só resposta certa e dá para resolver sem calculadora. Números pequenos e conferidos duas vezes.
 7. "explicacao_acerto" começa com "Correto!" (em V/F falsa: "Correto, é falso!") e mostra a conta em 1 ou 2 frases.
    "explicacao_erro" mostra o caminho certo, sem repetir o enunciado.
-8. Não escreva os campos "id", "habilidade", "uso", "ativa" nem "fonte": o programa preenche.
+8. Não escreva os campos "id", "habilidade", "uso", "ativa" nem "fonte": o programa preenche.${codigos.length ? ' O campo "codigo" é o único que você acrescenta.' : ''}
 9. Enunciados diferentes entre si: varie números, contextos e o que é pedido.
-${ex}${jaTem}
+${ex}${jaTem}${codigos.length ? secaoCodigos(codigos) : ''}
 ${tiposNovos ? REGRAS_NOVOS : ''}
 Antes de responder, refaça cada conta e confirme a letra certa.
 `;
