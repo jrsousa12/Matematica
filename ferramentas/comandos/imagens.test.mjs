@@ -1,17 +1,15 @@
 // Fase 6, passo 6.1b: o caminho inteiro das imagens pelos comandos, numa cópia do repositório (caixa de areia):
-// gerar-pedido-ia (tabela de códigos) -> receber-lote com .zip (liga, reduz, recusa) -> aprovar-lote (conferência do Claude, move a imagem).
+// gerar-pedido-ia (tabela de códigos) -> receber-lote com .zip (liga, mede, recusa; só SVG) -> aprovar-lote (conferência do Claude, move a imagem).
 import test, { before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { novaCaixa } from './caixa.mjs';
 import { zipSemCompressao } from '../kahoot/kahoot.mjs';
-import { lerWebp } from '../conteudo/regras-imagem.mjs';
-import { webpsReais } from '../imagens/apoio-teste.mjs';
+import { lerSvg } from '../conteudo/regras-imagem.mjs';
+import { svgTeste } from '../imagens/apoio-teste.mjs';
 
-let cx, grande, boa;
-before(async () => {
-  cx = novaCaixa();
-  [grande, boa] = await webpsReais([{ largura: 1600, altura: 1000, ruido: 4000 }, { largura: 700, altura: 400 }]);
-});
+let cx;
+const pesada = svgTeste({ largura: 800, altura: 500, extra: 90 * 1024 }), boa = svgTeste({ largura: 700, altura: 400 });
+before(() => { cx = novaCaixa(); });
 after(() => cx.fechar());
 
 const questao = (spec, i, rotulo) => ({
@@ -22,7 +20,7 @@ const questao = (spec, i, rotulo) => ({
 });
 const zip = (specs, imagens, rotulo = 'A') => zipSemCompressao([
   ['lote/questoes.json', JSON.stringify(specs.map((s, i) => questao(s, i + 1, rotulo)))],
-  ...Object.entries(imagens).map(([cod, buf]) => [`lote/${cod}.webp`, buf]),
+  ...Object.entries(imagens).map(([cod, buf]) => [`lote/${cod}.svg`, buf]),
 ]);
 
 test('gerar-pedido-ia grava a tabela de códigos e o pedido a mostra', () => {
@@ -36,10 +34,10 @@ test('gerar-pedido-ia grava a tabela de códigos e o pedido a mostra', () => {
   assert.equal(cx.rodar(['ferramentas/gerar-pedido-ia.mjs', '--habilidade', '9G1.1', '--numero', '0']).status, 1);
 });
 
-test('receber-lote com .zip: liga as imagens, reduz a grande, avisa o que difere do pedido e grava ficha e rascunho', () => {
+test('receber-lote com .zip: liga as imagens, mede, avisa a pesada, avisa o que difere do pedido e grava ficha e rascunho', () => {
   const specs = cx.lerJson('materiais/pedidos-gemini/9G1.1.codigos.json');
   const [c1, c2, c3] = specs.filter((s) => s.imagem).map((s) => s.codigo);
-  cx.escreverBytes('lote1.zip', zip(specs, { [c1]: grande, [c2]: boa, [c3]: boa }));
+  cx.escreverBytes('lote1.zip', zip(specs, { [c1]: pesada, [c2]: boa, [c3]: boa }));
   const r = cx.rodar(['ferramentas/receber-lote.mjs', 'lote1.zip', '--habilidade', '9G1.1', '--lote', 'caixa-img']);
   assert.equal(r.status, 0, r.saida);
   assert.match(r.saida, /Lote caixa-img: 6 aceitas, 0 recusadas/);
@@ -50,13 +48,13 @@ test('receber-lote com .zip: liga as imagens, reduz a grande, avisa o que difere
   const pasta = 'conteudo-2027/rascunho/imagens/caixa-img';
   const resumo = cx.lerJson(`${pasta}/imagens.json`);
   for (const q of comImagem) {
-    assert.equal(q.imagem.arquivo, `${q.id}.webp`);
-    assert.ok(cx.existe(`${pasta}/${q.id}.webp`), q.id);
+    assert.equal(q.imagem.arquivo, `${q.id}.svg`);
+    assert.ok(cx.existe(`${pasta}/${q.id}.svg`), q.id);
   }
-  assert.deepEqual(Object.values(resumo).map((i) => [i.largura, i.reduzida]), [[800, true], [700, false], [700, false]]);
+  assert.deepEqual(Object.values(resumo).map((i) => [i.largura, i.altura]), [[800, 500], [700, 400], [700, 400]]);
   const ficha = cx.ler('materiais/lotes/caixa-img.md');
   assert.match(ficha, /\(código 9G1\.1-L2-01\)/);
-  assert.match(ficha, /imagem reduzida de 1600 px/);
+  assert.match(ficha, /imagem com \d+ KB, acima do ideal \(80 KB\); entra assim mesmo/);
   assert.match(ficha, /o pedido era (múltipla escolha|numérica)/, 'a diferença do pedido vira aviso (as questões do teste são todas V ou F)');
 });
 
@@ -65,8 +63,8 @@ test('conferencia.mjs anota ok e problema, atualiza a ficha e o conferir-lote mo
   const [um, dois, tres] = rascunho.filter((q) => q.imagem).map((q) => q.id);
   const ficha = () => cx.ler('materiais/lotes/caixa-img.md');
   assert.match(ficha(), /- Imagens: 0 conferidas, 0 com problema, 3 sem conferência/);
-  assert.match(ficha(), new RegExp(`!\\[Triângulo [^\\]]*\\]\\(\\.\\./\\.\\./conteudo-2027/rascunho/imagens/caixa-img/${um}\\.webp\\)`));
-  assert.match(ficha(), /_Imagem:_ Triângulo .* 800 × 500 px, \d+ KB \(reduzida\)/);
+  assert.match(ficha(), new RegExp(`!\\[Triângulo [^\\]]*\\]\\(\\.\\./\\.\\./conteudo-2027/rascunho/imagens/caixa-img/${um}\\.svg\\)`));
+  assert.match(ficha(), /_Imagem:_ Triângulo .* SVG 800 × 500, \d+ KB/);
   const antes = cx.rodar(['ferramentas/conferir-lote.mjs', 'caixa-img']);
   assert.equal(antes.status, 0, antes.saida);
   assert.match(antes.saida, new RegExp(`AVISO ${um}: imagem sem a conferência do Claude`));
@@ -116,27 +114,27 @@ test('aprovar-lote: sem a conferência do Claude não aprova; com ela a imagem v
   const novas = banco.filter((q) => q.imagem);
   assert.equal(novas.length, 2, 'a questão tirada pelo professor ficou de fora');
   for (const q of novas) {
-    assert.equal(q.imagem.arquivo, `${q.id}.webp`);
-    assert.ok(lerWebp(cx.lerBytes(`conteudo-2027/imagens/9G1.1/${q.id}.webp`)).largura >= 300);
+    assert.equal(q.imagem.arquivo, `${q.id}.svg`);
+    assert.ok(lerSvg(cx.lerBytes(`conteudo-2027/imagens/9G1.1/${q.id}.svg`)).largura > 0);
   }
   assert.deepEqual(cx.listar('conteudo-2027/imagens/9G1.1').length, 2);
   assert.ok(!cx.existe('conteudo-2027/rascunho/imagens/caixa-img'), 'a pasta do rascunho some, com a imagem da questão tirada');
   assert.equal(cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']).status, 0, 'o conferidor aceita o banco com as imagens novas');
 });
 
-test('receber-lote recusa só a questão cuja imagem falta, está cortada ou é pequena; zip ruim e tabela inexistente param', () => {
+test('receber-lote recusa só a questão cuja imagem falta, está cortada ou tem script; zip ruim e tabela inexistente param', () => {
   const specs = cx.lerJson('materiais/pedidos-gemini/9G1.1.codigos.json').map((s) => ({ ...s, codigo: s.codigo.replace('-L2-', '-L3-') }));
   cx.escrever('tabela-l3.json', specs);
   const [c1, c2, c3] = specs.filter((s) => s.imagem).map((s) => s.codigo);
-  const cortada = boa.subarray(0, 60), pequena = Buffer.from(boa); pequena.writeUIntLE(100 - 1, 24, 3);   // largura 100 px
-  cx.escreverBytes('lote3.zip', zip(specs, { [c1]: cortada, [c2]: pequena, ZZ: boa }, 'B'));
+  const cortada = Buffer.from(boa.toString().replace('</svg>', '')), comScript = svgTeste({ dentro: '<script>x()</script>' });
+  cx.escreverBytes('lote3.zip', zip(specs, { [c1]: cortada, [c2]: comScript, ZZ: boa }, 'B'));
   const r = cx.rodar(['ferramentas/receber-lote.mjs', 'lote3.zip', '--habilidade', '9G1.1', '--lote', 'caixa-ruim', '--codigos', 'tabela-l3.json']);
   assert.equal(r.status, 2, r.saida);
   assert.match(r.saida, /3 aceitas, 3 recusadas/);
   assert.match(r.saida, new RegExp(`RECUSADA #\\d+ \\(${c1}\\).*cortado`));
-  assert.match(r.saida, new RegExp(`\\(${c2}\\).*100 px de largura`));
-  assert.match(r.saida, new RegExp(`\\(${c3}\\).*${c3}\\.webp não veio`));
-  assert.match(r.saida, /ZZ\.webp: nenhuma questão usa este arquivo/);
+  assert.match(r.saida, new RegExp(`\\(${c2}\\).*SVG com <script>`));
+  assert.match(r.saida, new RegExp(`\\(${c3}\\).*${c3}\\.svg não veio`));
+  assert.match(r.saida, /ZZ\.svg: nenhuma questão usa este arquivo/);
   assert.equal(cx.lerJson('conteudo-2027/rascunho/caixa-ruim.json').length, 3);
   cx.escrever('ruim.zip', 'isto não é um zip');
   const z = cx.rodar(['ferramentas/receber-lote.mjs', 'ruim.zip', '--habilidade', '9G1.1']);
