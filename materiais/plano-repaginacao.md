@@ -145,3 +145,16 @@ Base visual: a **prancha 2 da Início**, já aprovada (https://claude.ai/artifac
 3. **O que sai da Início:** Jogos (já estão em Praticar), Medalhas (já aparecem no Mapa e no Perfil), "Sua habilidade agora" (vira o botão Continuar mais o toque na estrela) e o cartão do código de simulado (fica só em Praticar, como combinado na P2). Mini-simulado: A) cartão na fileira só quando o da semana estiver liberado. B) Sai também, só em Praticar.
 4. **Avisos fixos acima da fileira** (não se arrastam, para não passarem despercebidos): "Hora de exportar", "Tarefa do professor", "Instalar o app" e o cartão do visual novo. A) Fixos. B) Primeiros cartões da fileira.
 5. **Tablet e computador:** A) a fileira vira grade de 2 ou 3 colunas, sem arrastar. B) A fileira igual ao celular.
+
+## P4 em passos (proposta de 19/12/2026, aguardando o professor)
+
+Base: decisão de 19/12/2026, o **astronauta é o mascote principal, sem escolha de mascote** (o tatu-bola fica para o pet, no futuro). Prévia com os SVGs v20 reais (respira e pisca; pele e cabelo trocáveis): https://claude.ai/artifact/UiLqug2dCLEhZ9RAYiQK3C. Aprovada, a prévia vai para `materiais/pranchas-p4/`.
+
+| Passo | O quê | Situação |
+| :--- | :--- | :--- |
+| P4a | Motor das falas (`js/motor/falas.js`): pose e frase de cada momento (abertura, saudação, acerto, erro, resultado, missão feita, prova perto, sem liberação); ficha das frases para o professor revisar. Sem mudança visível. | aguardando |
+| P4b | Astronauta desenhado dentro da página (`js/ui/mascote.js`, ids únicos por cópia, cores de pele e cabelo), respira e pisca (para no modo leve e com "reduzir movimento"); balão da Início com a saudação. As 7 poses oficiais em `icons/mascotes/` e no `sw.js`. | aguardando |
+| P4c | Cadastro em 3 passos (passo 3: pele, cabelo e céu) e tour contado pelo astronauta; aparência também em Configurações. | aguardando |
+| P4d | Correção (pequeno, fala curta; nunca no simulado) e Resultado (comemorando 6+, pensando 3 a 5, consolando abaixo de 3). Fotos claro e escuro. | aguardando |
+
+**Decidir (recomendo A em todas):** (1) aparência: A pele (5) e cabelo (4) escolhidos pelo aluno, B igual para todos; (2) céu no cadastro: A passo 3, B só em Configurações; (3) correção: A astronauta com fala curta, B só no Resultado; (4) balão da Início: A some em 5 s e volta ao tocar no astronauta, B fixo; (5) falas: A 3 a 5 por momento, uma por dia, B uma fixa; (6) poses: A só as 7 oficiais (~105 KB, guardadas para usar sem internet), B somar poses da biblioteca de 25 no tour.
