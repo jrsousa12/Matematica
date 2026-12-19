@@ -1,6 +1,6 @@
 // Preferências do aparelho (não do aluno): ficam no localStorage, não entram na exportação nem no backup.
 // Tamanho da letra ('normal', 'grande' ou 'maior'), escolhido no Perfil (js/ui/ajustes.js).
-import { chave } from '../util/ambiente.js';
+import { chave, EM_TESTE } from '../util/ambiente.js';
 
 const CHAVE_LETRA = chave('mat9_letra');
 export const TAMANHOS_LETRA = ['normal', 'grande', 'maior'];
@@ -20,10 +20,13 @@ export function gravarLetra(valor) {
   return v;
 }
 
-// Visual do app (V6): 'ceu' (Constelação). 'caderno' e 'ilhas' entram na Etapa 2 (materiais/plano-visual-v6-escolha.md).
+// Visual do app (V6): 'ceu' (Constelação), 'caderno' e 'arquipelago' (Etapa 2; só no app de teste desde a P1e).
 const CHAVE_VISUAL = chave('mat9_visual');
 export const VISUAL_PADRAO = 'ceu';
 export const IDS_VISUAIS = ['ceu', 'caderno', 'arquipelago']; // os mesmos de VISUAIS em js/ui/visual.js
+// Repaginação P1e: Caderno e Arquipélago só no app de teste; no principal, só a Constelação. A escolha antiga
+// fica guardada (não é apagada): o principal só não a usa.
+export const visuaisLiberados = (teste = EM_TESTE) => (teste ? IDS_VISUAIS : [VISUAL_PADRAO]);
 
 export function lerVisual(disponiveis = [VISUAL_PADRAO]) {
   try {
@@ -44,7 +47,8 @@ export function gravarVisual(valor, disponiveis = [VISUAL_PADRAO]) {
 // tocar em "Conhecer" ou "Agora não". Não aparece para quem já escolheu um visual em Configurações.
 const CHAVE_AVISO_VISUAIS = chave('mat9_aviso_visuais');
 
-export function mostrarAvisoVisuais() {
+export function mostrarAvisoVisuais(teste = EM_TESTE) {
+  if (!teste) return false; // P1e: no principal só há a Constelação
   try {
     return localStorage.getItem(CHAVE_AVISO_VISUAIS) !== 'visto' && localStorage.getItem(CHAVE_VISUAL) === null;
   } catch (e) {
@@ -54,6 +58,23 @@ export function mostrarAvisoVisuais() {
 
 export function marcarAvisoVisuais() {
   try { localStorage.setItem(CHAVE_AVISO_VISUAIS, 'visto'); } catch (e) { /* vale só nesta visita */ }
+}
+
+// Passagem (P1e): no principal, quem tinha escolhido Caderno ou Arquipélago vê uma vez "o app ganhou um visual novo".
+const CHAVE_AVISO_PASSAGEM = chave('mat9_aviso_passagem');
+
+export function mostrarAvisoPassagem(teste = EM_TESTE) {
+  if (teste) return false;
+  try {
+    const antigo = localStorage.getItem(CHAVE_VISUAL);
+    return IDS_VISUAIS.includes(antigo) && antigo !== VISUAL_PADRAO && localStorage.getItem(CHAVE_AVISO_PASSAGEM) !== 'visto';
+  } catch {
+    return false;
+  }
+}
+
+export function marcarAvisoPassagem() {
+  try { localStorage.setItem(CHAVE_AVISO_PASSAGEM, 'visto'); } catch { /* vale só nesta visita */ }
 }
 
 // Ajustes de Configurações (V6.2b e V6.8): som, vibração, animações (ligados por padrão), alto contraste e

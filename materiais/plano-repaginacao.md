@@ -113,4 +113,4 @@ Risco: a tela da Questão e da Correção não cabe com folga; entra depois da P
 | P1b | Degrau só nos botões e nas fases; cartões sem contorno, com sombra macia | ✅ 19/12/2026 (app 1.46.2) |
 | P1c | Dois céus ("céu escuro" e "dia e noite") e a escolha em Configurações (no cadastro entra com a P4) | ✅ 19/12/2026 (app 1.47.0; dia das 6h às 18h, sugestão aceita) |
 | P1d | Corte automático de animação (celular lento ou "reduzir movimento") | ✅ 19/12/2026 (app 1.48.0; aparelho + medição, aviso só em Configurações) |
-| P1e | Caderno e Arquipélago só no app de teste; passagem segura de quem usa | a fazer |
+| P1e | Caderno e Arquipélago só no app de teste; passagem segura de quem usa | ✅ 19/12/2026 (app 1.49.0; cartão único na Início, escolha antiga guardada sem uso) |

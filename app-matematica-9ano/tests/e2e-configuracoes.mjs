@@ -24,7 +24,7 @@ ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]
 ok(await pressionado('som', 'sim') === 'true', 'som começa ligado');
 ok(await pressionado('animacoes', 'sim') === 'true', 'animações começam ligadas');
 ok(await pressionado('contraste', 'nao') === 'true', 'alto contraste começa desligado');
-ok(await page.getByText("Visual do app").count() > 0, "a tela tem o item \"Visual do app\" (Etapa 2)");
+ok(await page.getByText("Visual do app").count() === 0, 'no app principal não há "Visual do app" (só a Constelação, P1e)');
 
 await page.click('[data-pref="animacoes"][data-valor="nao"]');
 ok(await marca('animacoes') === 'off', 'animações desligadas: marca na página');

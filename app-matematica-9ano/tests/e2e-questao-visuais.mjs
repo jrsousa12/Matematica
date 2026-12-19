@@ -1,9 +1,12 @@
 // Ponta a ponta de Questão, Correção, Resultado e Lição nos visuais Caderno e Arquipélago (Etapa 2 do V6, partes B1 e B2):
 // progresso com marcas desenhadas numa linha só, selo da correção colorido (não preto), desenho do topo do Resultado,
 // texto dos cartões sem a cor branca do mar e progresso da lição desenhado; sem rolagem lateral.
-// Uso: servidor na porta 8080 e  node tests/e2e-questao-visuais.mjs
+// Uso (sobe o próprio servidor do app de teste):  node tests/e2e-questao-visuais.mjs
 import { readFileSync } from 'node:fs';
-import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+import { chromium, conferidor, novaPessoa, servirTester } from './auxiliar-e2e.mjs';
+
+// Caderno e Arquipélago só existem no app de teste (repaginação P1e).
+const T = await servirTester(8096);
 
 const licao = JSON.parse(readFileSync(new URL('../../conteudo-2027/licoes/9N1.5.json', import.meta.url))).find((l) => l.id === '9N1.5_l01');
 
@@ -11,7 +14,7 @@ const { ok, estado } = conferidor();
 const browser = await chromium.launch();
 for (const esquema of ['light', 'dark']) {
   for (const v of ['caderno', 'arquipelago']) {
-    const P = await novaPessoa(browser, '2027-02-15', { viewport: { width: 360, height: 740 }, colorScheme: esquema });
+    const P = await novaPessoa(browser, '2027-02-15', { url: T.url, viewport: { width: 360, height: 740 }, colorScheme: esquema });
     const { page } = P;
     await P.abrir(); await P.cadastrar('Aluno Questão');
     await P.abrir('#/visual'); await page.click(`[data-vis="${v}"]`);
@@ -48,6 +51,6 @@ for (const esquema of ['light', 'dark']) {
     await P.ctx.close();
   }
 }
-await browser.close();
+await browser.close(); T.parar();
 console.log(estado.falhas ? `${estado.falhas} FALHA(S)` : 'Tudo certo.');
 process.exit(estado.falhas ? 1 : 0);

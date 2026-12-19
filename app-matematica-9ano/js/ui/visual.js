@@ -1,7 +1,7 @@
 // Visual do app (V6): marca <html data-visual="..."> (tokens-*.css e visual-*.css leem a marca),
 // cor da barra do navegador, ícones da barra de baixo e palavras próprias de cada visual.
-// Hoje só a Constelação ('ceu'); Caderno e Arquipélago entram na Etapa 2 (materiais/plano-visual-v6-escolha.md).
-import { lerVisual } from '../db/preferencias.js';
+// Constelação ('ceu') para todos; Caderno e Arquipélago só no app de teste (repaginação P1e).
+import { lerVisual, visuaisLiberados } from '../db/preferencias.js';
 import { ICONES_CEU } from './icones-ceu.js';
 import { ICONES_CADERNO, ICONES_ARQUIPELAGO } from './icones-visuais.js';
 
@@ -17,7 +17,7 @@ const PALAVRAS = {
   arquipelago: { niveis: ['Náufrago', 'Explorador', 'Navegador', 'Capitão', 'Almirante'], voltar: 'Voltar à ilha', mapa: 'Mapa do ano' }
 };
 
-export const visualAtual = () => lerVisual(Object.keys(VISUAIS));
+export const visualAtual = () => lerVisual(visuaisLiberados());
 
 // Palavra do visual atual (ou do visual pedido). Ex.: palavra('voltar').
 export function palavra(chave, visual = visualAtual()) {

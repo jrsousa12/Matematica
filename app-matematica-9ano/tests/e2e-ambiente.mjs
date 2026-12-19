@@ -25,10 +25,27 @@ try {
   const P = await novaPessoa(browser, '2027-02-15', { viewport: { width: 360, height: 740 } });
   const { page } = P;
   const ir = async (url) => { await page.goto(url); await page.waitForTimeout(1200); };
-  // Principal: cadastra e escolhe o Caderno
+  const visual = () => page.evaluate(() => document.documentElement.dataset.visual);
+  const guardado = (k) => page.evaluate((c) => localStorage.getItem(c), k);
+  // Principal: cadastra. Repaginação P1e: só a Constelação; quem tinha o Caderno passa para ela com um aviso único.
   await P.abrir(); await P.cadastrar('Aluno Principal');
-  await P.abrir('#/visual'); await page.click('[data-vis="caderno"]');
   ok(await page.locator('.faixa-teste').count() === 0, 'principal: sem faixa de teste');
+  ok(await page.locator('[data-aviso-visuais], [data-aviso-passagem]').count() === 0, 'principal: aluno novo não vê aviso de visual');
+  await page.evaluate(() => localStorage.setItem('mat9_visual', 'caderno')); // escolha feita antes da P1e
+  await P.abrir('#/home');
+  ok(await visual() === 'ceu', 'principal: quem tinha o Caderno abre na Constelação');
+  ok(await page.locator('[data-aviso-passagem]').count() === 1 && await page.locator('[data-aviso-visuais]').count() === 0,
+    'principal: aviso "O app ganhou um visual novo" (e nada de "Novos visuais")');
+  ok(/progresso, suas moedas e suas medalhas continuam iguais/.test(await page.textContent('[data-aviso-passagem]')), 'principal: o aviso diz que nada se perde');
+  await page.click('[data-aviso-passagem-ok]');
+  ok(await page.locator('[data-aviso-passagem]').count() === 0, 'principal: "Entendi" tira o aviso');
+  await P.abrir('#/home');
+  ok(await page.locator('[data-aviso-passagem]').count() === 0, 'principal: o aviso aparece uma vez só');
+  ok(await guardado('mat9_visual') === 'caderno', 'principal: a escolha antiga fica guardada, sem uso');
+  await P.abrir('#/configuracoes');
+  ok(await page.getByText('Visual do app').count() === 0, 'principal: Configurações sem "Visual do app"');
+  await P.abrir('#/visual');
+  ok(page.url().endsWith('#/configuracoes') && await visual() === 'ceu', 'principal: #/visual leva a Configurações');
   // Tester: começa vazio, com faixa e título marcados, e no visual padrão
   await ir(`${BASE}teste/app-matematica-9ano/index.html`);
   ok(await page.locator('.faixa-teste').isVisible(), 'tester: faixa "Versão de TESTE" visível');
@@ -36,12 +53,19 @@ try {
   ok(await page.locator('#nome, #continuar').count() > 0, 'tester: abre no cadastro (não vê o aluno do principal)');
   ok(await page.evaluate(() => document.documentElement.dataset.visual) === 'ceu', 'tester: não herda o visual escolhido no principal');
   await P.cadastrar('Aluno Tester');
-  ok(await page.evaluate(() => localStorage.getItem('teste_mat9_visual')) === null && await page.evaluate(() => localStorage.getItem('mat9_visual')) === 'caderno',
+  ok(await page.locator('[data-aviso-passagem]').count() === 0 && await page.locator('[data-aviso-visuais]').count() === 1,
+    'tester: aviso "Novos visuais" (e não o da passagem)');
+  await ir(`${BASE}teste/app-matematica-9ano/index.html#/configuracoes`);
+  ok(await page.getByText('Visual do app').count() === 1, 'tester: Configurações com "Visual do app"');
+  await page.click('a[href="#/visual"]'); await page.waitForSelector('[data-vis="arquipelago"]');
+  await page.click('[data-vis="arquipelago"]');
+  ok(await visual() === 'arquipelago', 'tester: Arquipélago escolhido e aplicado');
+  ok(await guardado('teste_mat9_visual') === 'arquipelago' && await guardado('mat9_visual') === 'caderno',
     'preferências separadas (mat9_ e teste_mat9_)');
   // De volta ao principal: aluno e visual intactos
   await P.abrir('#/perfil');
   ok((await page.textContent('#conteudo')).includes('Aluno Principal'), 'principal: continua com o próprio aluno');
-  ok(await page.evaluate(() => document.documentElement.dataset.visual) === 'caderno', 'principal: continua no Caderno');
+  ok(await visual() === 'ceu', 'principal: continua na Constelação (o Arquipélago do tester não vaza)');
   const bancos = (await page.evaluate(() => indexedDB.databases())).map((d) => d.name);
   ok(bancos.includes('app_matematica_9ano') && bancos.includes('app_matematica_9ano_teste'), `bancos separados (${bancos.join(', ')})`);
   // Caches: cada um com o seu; abrir o painel não apaga o do app
