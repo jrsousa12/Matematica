@@ -16,6 +16,10 @@ Mapa do código, decisões já tomadas, formato do conteúdo e histórico estão
 - **Respostas em português.**
 - **App principal e app tester (desde 17/12/2026, `materiais/app-tester.md`):** o ramo `main` é o app principal (alunos) e o ramo `teste` é o app tester (endereço `/teste/`, faixa vermelha, banco, preferências e caches próprios via `js/util/ambiente.js`). Toda tarefa vai **primeiro para o `teste`**, sempre e sem perguntar (acordo de 17/12/2026: não perguntar "teste ou main?"); só o que o professor aprovar passa para o `main`. Como o GitHub só publica pelo `main`, depois de enviar ao `teste` rodar a publicação (`gh api -X POST repos/jrsousa12/Matematica/actions/workflows/publicar.yml/dispatches -f ref=main`). Nunca usar `localStorage`, banco ou cache com nome fixo: chaves com `chave()` de `js/util/ambiente.js`, caches com o `PREFIXO` do `sw.js`. Teste: `node tests/e2e-ambiente.mjs`.
 
+## Prévias de tela (regra permanente, pedido do professor em 19/12/2026)
+
+- **Toda mudança de tela ou de visual ganha uma prévia antes de o código ser escrito**: um **artefato** (Artifact do Claude, link enviado ao professor) que mostra **como ficará** (tela nova) ou **como já está** (tela existente), com o que o professor precisa julgar (estados, cores, toque quando der). Só depois da aprovação vai para o app. Imagem solta não basta; arquivos em `materiais/pranchas-*` guardam a versão aprovada.
+
 ## Testes automatizados (regra permanente, pedido do professor em 17/12/2026)
 
 O app vai crescer e pode mudar de arquitetura: os testes são a rede de proteção para nada quebrar no caminho.
