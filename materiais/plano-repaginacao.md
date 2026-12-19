@@ -103,4 +103,4 @@ Risco: a tela da Questão e da Correção não cabe com folga; entra depois da P
 ## Calendário aprovado (19/12/2026)
 
 - **Prancha 2 da Início** (mini-constelação, dois céus lado a lado, tatu-bola e astronauta provisórios, par do desafio): https://claude.ai/artifact/MyZdZniTpt7EXhtoeGtpFd. Aguardando o professor.
-- **Prancha 2 aprovada (19/12/2026).** Pedido dos mascotes ao Gemini pronto: `materiais/pedidos-gemini/mascotes.md` + `mascotes-rascunho.png` (23 SVG: 7 poses de cada, 8 acessórios e o par). Astronauta com pele e cabelo trocáveis pelo app (`class="pele"`/`"cabelo"`): o aluno poderá escolher a aparência.
+- **Prancha 2 aprovada (19/12/2026).** Pedido dos mascotes ao Gemini pronto: `materiais/pedidos-gemini/mascotes.md` + `mascotes-rascunho.png` (23 SVG: 7 poses de cada, 8 acessórios e o par; sem limite de peso, decisão de 19/12/2026). Astronauta com pele e cabelo trocáveis pelo app (`class="pele"`/`"cabelo"`): o aluno poderá escolher a aparência.

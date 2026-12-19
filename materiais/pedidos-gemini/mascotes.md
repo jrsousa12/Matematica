@@ -54,7 +54,7 @@ App de Matemática para alunos do **9º ano (14 e 15 anos)**, escola pública br
 4. Cada braço/pata gira em torno do ombro/quadril: desenhe de modo que o **ombro fique no ponto mais alto do grupo** do braço.
 5. No astronauta, **pele e cabelo com `class`**: `class="pele"` e `class="cabelo"` nas formas, com a cor padrão no `fill` (pele `#a8683f`, cabelo `#1a0f05`). O app troca essas cores para o aluno escolher a aparência do astronauta.
 6. `acessorio` fica **vazio** nas poses; os acessórios vêm em arquivos separados (item 5.3), desenhados no **mesmo viewBox**, já na posição certa sobre a cabeça da pose **neutro**.
-7. Cada arquivo com **até 15 KB**. Números com no máximo 1 casa decimal.
+7. **Sem limite de peso (KB) nem de tamanho do arquivo:** capriche no desenho; o app cuida do resto.
 
 ## 5. O que entregar
 
@@ -102,10 +102,9 @@ Um arquivo **`mascotes.zip`** com as pastas `tatu/`, `astronauta/`, `acessorios/
 - [ ] Todos os `id` da tabela do item 4 presentes em cada pose (mesmo que algum grupo fique quase vazio).
 - [ ] Nenhum `<text>`, `filter`, `mask`, imagem embutida ou fonte.
 - [ ] Pele e cabelo do astronauta com `class="pele"` e `class="cabelo"`.
-- [ ] Nenhum arquivo acima de 15 KB.
 - [ ] Os dois leem bem a 100 px de altura, no fundo escuro e no fundo azul-claro.
 - [ ] Nada parecido com a coruja do Duolingo; nada infantil.
 
 ## 7. O que acontece depois (Claude Code faz)
 
-Confere cada arquivo (tamanho, `viewBox`, `id`, proibidos), monta uma prancha com todas as poses animadas para o professor aprovar e só então coloca os mascotes no app (parte P4 do calendário, até 29/01/2027).
+Confere cada arquivo (`viewBox`, `id`, proibidos), monta uma prancha com todas as poses animadas para o professor aprovar e só então coloca os mascotes no app (parte P4 do calendário, até 29/01/2027).
