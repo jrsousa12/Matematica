@@ -329,3 +329,10 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 ### Mascote principal: astronauta (decisão de 19/12/2026)
 - O **astronauta** é o mascote principal do app. O **pet** (tatu-bola, bichinho de estimação) vem no futuro; o tatu-bola provisório da trilha sai quando o astronauta entrar. Substitui a escolha "tatu-bola ou astronauta" da P4 e o código/desafio que liberava o par. Poses em `materiais/mascotes-v20/poses-25-astronauta/`.
+
+### Stories na tela (P3g, 19/12/2026)
+- `js/ui/stories.js` (fileira `htmlFileiraStories` e visor `criarVisor`), `css/stories.css`, `js/ui/stories-icones.js`, `js/ui/home-acoes.js` (`executarAcao`: missao, desafio, chefao, diagnostica, continuar, mini, instalar). Montagem em `js/ui/home.js`.
+- Visor: classe `.sv` (**não** `.visor`, que é o campo de resposta numérica da lição). Barrinhas, 10 s por slide (`DURACAO_SLIDE`), toque nas metades, segurar mais de 350 ms pausa e não avança ao soltar, deslizar 90 px para baixo fecha, Esc e setas, foco preso (Tab) e devolvido à bolinha. "Reduzir movimento": barra já cheia e nada avança sozinho. Fecha sozinho com a mudança de rota (`hashchange`).
+- Vistos gravados ao **fechar** o story; `visual` e `passagem` também gravam o aviso antigo ao fechar. "Agora não" do instalar usa a dispensa de 7 dias de `aparelho.js` (`instalarEmAberto`, `dispensarInstalar`, `instalarApp`).
+- Fundos dos stories em `css/tokens.css` (`--story-<cor>-1..3`, contraste mínimo 4,5 com texto branco); anel colorido, vermelho (pede ação) e cinza (visto).
+- Astronauta (pose flutuando) ao lado da bolinha de agora: `icons/mascotes/astronauta-flutuando.svg`, classe `.trilha-mascote`; o tatu-bola saiu do app (fica em `materiais/mascotes-v20/` para o pet do futuro).

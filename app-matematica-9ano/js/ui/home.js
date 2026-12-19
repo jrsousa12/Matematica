@@ -1,112 +1,17 @@
-// Tela inicial: topo com mascote, mini-constelação e "Continuar"; avisos fixos e a fileira "Para hoje" (P3c).
+// Tela inicial (P3g): números do aluno, stories do dia, "momento" e a trilha de habilidades em S.
 
 import { resumoHome, resumoMapa } from '../motor/resumos.js';
-import { iniciarMissao, iniciarDesafio, iniciarDiagnostica, iniciarChefao } from '../motor/sessao.js';
-import { svgChefao } from './chefao-svg.js';
-import { esc, toast, NOME_BIMESTRE } from './comum.js';
-import { ICONES } from './icones.js';
-import { cardMiniHoje, ligarSimulados } from './home-simulado.js';
-import { cartaoInstalarHome, ligarAparelho } from './aparelho.js';
-import { cardCuriosidade } from './curiosidade.js';
-import { cartaoNovosVisuais, ligarAvisoVisuais } from './aviso-visuais.js';
-import { htmlAvisos, htmlFileira } from './home-fileira.js';
+import { montarTrilha } from '../motor/trilha.js';
+import { montarStories, marcarVisto } from '../motor/stories.js';
+import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
+import { hoje } from '../util/datas.js';
+import { lerStoriesVistos, gravarStoriesVistos, mostrarAvisoVisuais, marcarAvisoVisuais, mostrarAvisoPassagem, marcarAvisoPassagem } from '../db/preferencias.js';
 import { htmlTopoTrilha, htmlMomento, htmlTrilha, htmlEstrelasFundo, botaoAgora, idDoNo } from './trilha.js';
 import { abrirFolha } from './trilha-folha.js';
-import { montarTrilha } from '../motor/trilha.js';
-import { cardProva } from './prova-card.js';
-import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
-
-function atalho(icone, corpo) {
-  return `<section class="card atalho"><span class="atalho__icone">${ICONES[icone]}</span>
-    <div class="atalho__corpo pilha-sm">${corpo}</div></section>`;
-}
-
-function cardDesafio(r) {
-  const titulo = '<span class="rotulo">Desafio diário</span>';
-  if (r.semLiberacao || !r.podeMissao) return '';
-  if (r.sessaoEmAndamento && r.sessaoEmAndamento.tipo !== 'desafio') {
-    return atalho('raio', `${titulo}<p class="pequeno suave">Termine a sessão em andamento para liberar o desafio.</p>`);
-  }
-  if (r.sessaoEmAndamento) {
-    return atalho('raio', `${titulo}<p class="pequeno">Você tem um desafio aberto.</p>
-      <button class="botao botao--secundario" data-acao="continuar">Continuar desafio</button>`);
-  }
-  if (!r.desafioDisponivel) {
-    return atalho('raio', `${titulo}<p class="pequeno suave">Desafio de hoje já feito. Amanhã tem outro.</p>`);
-  }
-  return atalho('raio', `${titulo}<p class="pequeno">Uma questão difícil, estilo SAEB e OBMEP. Acertou, ganha +15 XP extra.</p>
-    <button class="botao botao--secundario" data-acao="desafio">Aceitar desafio</button>`);
-}
-
-function cardTarefa(r) {
-  const t = r.tarefaProfessor;
-  if (!t) return '';
-  const hab = t.habilidades?.[0] || '';
-  return `<section class="card card--destaque pilha-sm">
-    <span class="rotulo">Tarefa do professor</span>
-    <strong>${esc(t.titulo)}</strong>
-    ${t.recado ? `<p class="pequeno">${esc(t.recado)}</p>` : ''}
-    ${hab ? `<a class="botao botao--compacto" href="#/habilidade/${esc(hab)}">Praticar ${esc(hab)}</a>` : ''}
-  </section>`;
-}
-
-function cardSemana(r) {
-  const s = r.resumoSemana;
-  if (!s || !s.questoes) return '';
-  return `<section class="card pilha-sm"><span class="rotulo">Sua semana (últimos 7 dias)</span>
-    <p class="pequeno">${s.dias} ${s.dias === 1 ? 'dia' : 'dias'} de estudo · ${s.questoes} questões · ${s.pct}% de acerto.</p></section>`;
-}
-
-function cardChefao(r) {
-  if (r.sessaoEmAndamento || !r.chefoes?.length) return '';
-  return r.chefoes.map((b) => `<section class="card atalho" data-bimestre="${b}">
-    <span class="atalho__icone" style="color:var(--bim)">${svgChefao(b)}</span>
-    <div class="atalho__corpo pilha-sm">
-      <span class="rotulo">Chefão do ${NOME_BIMESTRE[b]}</span>
-      <p class="pequeno">15 questões do bimestre. Acerte 12 (80%) para conquistar o troféu!</p>
-      <button class="botao botao--secundario" data-acao="chefao" data-bimestre="${b}">Enfrentar chefão</button>
-    </div></section>`).join('');
-}
-
-function cardDiagnostica(r) {
-  if (r.sessaoEmAndamento || !r.diagnosticas.length) return '';
-  return r.diagnosticas.map((b) => atalho('lapis', `<span class="rotulo">Diagnóstica do ${NOME_BIMESTRE[b]}</span>
-    <p class="pequeno">2 questões por habilidade, cerca de 15 minutos. Ela mostra por onde começar. Não vale XP de acerto.</p>
-    <button class="botao botao--secundario" data-acao="diagnostica" data-bimestre="${b}">Fazer a diagnóstica</button>`)).join('');
-}
-
-function cardExportacao(r) {
-  if (!r.lembrarExportacao) return '';
-  const texto = r.nuncaExportou
-    ? 'Você ainda não enviou seu progresso ao professor.'
-    : `Faz ${r.diasSemExportar} dias que você não envia seu progresso.`;
-  return `<section class="card card--alerta pilha-sm" role="status">
-    <strong>Hora de exportar</strong>
-    <p class="pequeno">${texto} Exporte e entregue o arquivo ao professor.</p>
-    <a class="botao botao--compacto" href="#/perfil/exportar">Exportar agora</a>
-  </section>`;
-}
-
-// Cartões que ainda moram abaixo da trilha (viram stories na P3g).
-const cartoesDeHoje = (r, miniLivre, curiosidade) => htmlFileira([
-  cardDiagnostica(r), cardChefao(r), cardDesafio(r), cardProva(r), cardMiniHoje(r, miniLivre), cardSemana(r), curiosidade]);
-
-async function acionar(botao, navegar) {
-  botao.disabled = true;
-  const acao = botao.dataset.acao;
-  let sessao;
-  if (acao === 'continuar') sessao = true;
-  else if (acao === 'missao') sessao = await iniciarMissao();
-  else if (acao === 'desafio') sessao = await iniciarDesafio();
-  else if (acao === 'chefao') sessao = await iniciarChefao(Number(botao.dataset.bimestre));
-  else sessao = await iniciarDiagnostica(Number(botao.dataset.bimestre));
-  if (!sessao) {
-    toast('Não há questões disponíveis agora.');
-    botao.disabled = false;
-    return;
-  }
-  navegar('pratica');
-}
+import { htmlFileiraStories, htmlBotoesStories, criarVisor } from './stories.js';
+import { executarAcao } from './home-acoes.js';
+import { instalarEmAberto, emIphone, dispensarInstalar } from './aparelho.js';
+import { textoCuriosidade } from './curiosidade.js';
 
 // Toques na trilha: abrir/fechar bimestre recolhido e a folha de cada bolinha.
 function ligarTrilha(raiz, trilha, balao) {
@@ -124,29 +29,56 @@ function ligarTrilha(raiz, trilha, balao) {
   });
 }
 
+// Fileira de stories e visor. Ao fechar um story ele vira "visto hoje" e vai para o fim da fileira.
+function ligarStories(raiz, r, ctx, navegar) {
+  let vistos = ctx.vistos;
+  let lista = montarStories(r, ctx);
+  const visor = criarVisor({
+    buscar: (id) => lista.find((s) => s.id === id),
+    aoAcionar: (cta) => executarAcao(cta.acao, cta.bimestre, navegar),
+    aoDispensar: () => { dispensarInstalar(); },
+    aoFechar: (story, origem) => {
+      vistos = marcarVisto(vistos, story.id, ctx.dia);
+      gravarStoriesVistos(vistos);
+      if (story.id === 'visual') marcarAvisoVisuais();
+      if (story.id === 'passagem') marcarAvisoPassagem();
+      ctx.instalar = instalarEmAberto();
+      lista = montarStories(r, { ...ctx, vistos });
+      const fila = raiz.querySelector('.stories');
+      const rolagem = fila.scrollLeft;
+      fila.innerHTML = htmlBotoesStories(lista);
+      fila.scrollLeft = rolagem;
+      if (origem) raiz.querySelector(`[data-story="${origem}"]`)?.focus();
+    }
+  });
+  raiz.addEventListener('click', (e) => {
+    const botao = e.target.closest('[data-story]');
+    if (botao) visor.abrir(botao.dataset.story, botao.dataset.story);
+  });
+  return htmlFileiraStories(lista);
+}
+
 export async function render(container, params, { navegar }) {
   const [r, miniLivre, mapa] = await Promise.all([resumoHome(), miniDaSemanaDisponivel(), resumoMapa()]);
-  const curiosidade = await cardCuriosidade(r);
+  const dia = hoje();
+  const ctx = {
+    dia, miniLivre, vistos: lerStoriesVistos(dia), instalar: instalarEmAberto(), ios: emIphone(),
+    novosVisuais: mostrarAvisoVisuais(), passagem: mostrarAvisoPassagem(), curiosidade: await textoCuriosidade(r)
+  };
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
   const trilha = montarTrilha(mapa.bimestres, r.habilidade, { chefoes: r.chefoes || [], trofeus: r.trofeus || [] });
   const balao = trilha.agora ? botaoAgora(r) : null;
-  container.innerHTML = `${htmlEstrelasFundo()}
-    <div class="pilha inicio-trilha">
-      ${htmlTopoTrilha(r)}
-      ${htmlAvisos([cartaoNovosVisuais(), cartaoInstalarHome(), cardExportacao(r), cardTarefa(r)])}
-      ${htmlMomento(r, balao)}
-      ${htmlTrilha(trilha, balao)}
-      ${cartoesDeHoje(r, miniLivre, curiosidade)}
-    </div>`;
+  container.innerHTML = `${htmlEstrelasFundo()}<div class="pilha inicio-trilha"><div data-stories></div></div>`;
   const raiz = container.querySelector('.inicio-trilha');
+  const stories = ligarStories(raiz, r, ctx, navegar);
+  raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao)}`;
 
-  ligarSimulados(container, navegar);
-  ligarAparelho(container);
-  ligarAvisoVisuais(container);
   ligarTrilha(raiz, trilha, balao);
-  raiz.addEventListener('click', (e) => {
+  raiz.addEventListener('click', async (e) => {
     const botao = e.target.closest('[data-acao]');
-    if (botao) acionar(botao, navegar);
+    if (!botao) return;
+    botao.disabled = true;
+    if (!await executarAcao(botao.dataset.acao, botao.dataset.bimestre, navegar)) botao.disabled = false;
   });
   container.querySelector('.no--agora')?.scrollIntoView({ block: 'center' });
 }

@@ -1,6 +1,6 @@
 // Ponta a ponta das telas novas: questões numérica e verdadeiro/falso, lição em telas, mapa e código de liberação,
 // diagnóstica e troca de celular (restaurar). Uso: servidor na porta 8080 e  node tests/e2e-telas.mjs
-import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+import { chromium, conferidor, novaPessoa, acionarStory } from './auxiliar-e2e.mjs';
 import { codigoLiberacao } from '../js/motor/liberacao.js';
 
 const { ok, estado } = conferidor();
@@ -90,8 +90,8 @@ const base = { tipo: 'multipla_escolha', dificuldade: 'facil', uso: 'diagnostica
 await C.gravar('questoes_hab', ['d1', 'd2'].map((id, i) => ({ ...base, id: `diag_${id}`, habilidade: '9N1.5' }))
   .concat(['d3', 'd4'].map((id) => ({ ...base, id: `diag_${id}`, habilidade: '9N2.1' }))));
 await C.abrir('#/home');
-ok((await C.page.locator('[data-acao=diagnostica]').count()) === 1, 'cartão da diagnóstica aparece');
-await C.page.click('[data-acao=diagnostica]'); await C.page.waitForTimeout(300);
+ok((await C.page.locator('[data-story^=diagnostica]').count()) === 1, 'story da diagnóstica aparece');
+await acionarStory(C.page, await C.page.locator('[data-story^=diagnostica]').getAttribute('data-story')); await C.page.waitForTimeout(300);
 for (let i = 0; i < 4; i++) {
   await C.page.waitForTimeout(250);
   ok((await C.page.locator('.feedback').count()) === 0, `diagnóstica não corrige na hora (questão ${i + 1})`);
@@ -104,7 +104,7 @@ ok(dom.find((d) => d.habilidade === '9N1.5').inicio === 'reforco' && dom.find((d
   '0 de 2 começa em reforço e 2 de 2 começa adiantada');
 ok((await C.ler('progresso', 'aluno')).xp_total === 30, 'diagnóstica dá só o bônus de concluir (30 XP)');
 await C.abrir('#/home');
-ok((await C.page.locator('[data-acao=diagnostica]').count()) === 0, 'a diagnóstica não reaparece depois de feita');
+ok((await C.page.locator('[data-story^=diagnostica]').count()) === 0, 'a diagnóstica não reaparece depois de feita');
 
 // ---- Troca de celular: o JSON exportado restaura tudo num celular novo
 await C.page.click('[data-acao=missao]'); await C.page.waitForSelector('#comecar'); await C.page.click('#comecar'); await C.page.waitForTimeout(300);
@@ -124,7 +124,7 @@ const prog = await D.ler('progresso', 'aluno');
 ok(prog.xp_total === antes.progresso.xp_total && (await D.ler('respostas')).length === antes.respostas.length, 'restaurar devolve XP e respostas');
 ok((await D.ler('perfil', 'aluno')).nome === 'Aluno Diagnostica', 'restaurar devolve o perfil');
 ok(await D.page.locator('.trilha-topo').count() === 1, 'abre direto na tela inicial (a trilha)');
-ok((await D.page.locator('[data-acao=diagnostica]').count()) === 0, 'diagnóstica feita continua feita');
+ok((await D.page.locator('[data-story^=diagnostica]').count()) === 0, 'diagnóstica feita continua feita');
 
 const todosErros = [...A.erros, ...B.erros, ...C.erros, ...D.erros];
 ok(todosErros.length === 0, `sem erros no console (${todosErros.slice(0, 3).join(' | ')})`);

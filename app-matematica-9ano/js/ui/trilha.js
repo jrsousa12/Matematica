@@ -68,7 +68,7 @@ function htmlNo(n, balao) {
     ${agora && balao ? htmlBalao(balao) : ''}
     <button type="button" class="no no--${n.estado}" data-no="${esc(idDoNo(n))}" aria-label="${esc(`${rotuloDoNo(n)}, ${TEXTO_ESTADO[n.estado]}`)}">${GLIFO[n.estado]}</button>
     <span class="no__nome no__nome--${n.lado}${agora ? ' no__nome--agora' : ''}">${esc(rotuloDoNo(n))}</span>
-    ${agora ? `<img class="trilha-tatu trilha-tatu--${oposto}" src="icons/mascotes/tatu-feliz.svg" alt="" width="64" height="64">` : ''}
+    ${agora ? `<img class="trilha-mascote trilha-mascote--${oposto}" src="icons/mascotes/astronauta-flutuando.svg" alt="" width="96" height="96">` : ''}
   </div></div>`;
 }
 

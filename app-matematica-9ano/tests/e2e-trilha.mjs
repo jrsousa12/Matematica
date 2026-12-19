@@ -22,11 +22,11 @@ for (let i = 0; i < 9; i++) desvios.push(Math.round((await centro(nos.nth(i))) -
 ok(esperado.every((x, i) => Math.abs(x - desvios[i]) <= 2), `a trilha segue um S (desvios ${desvios})`);
 ok(await page.locator('.no__nome--esquerda').count() > 0 && await page.locator('.no__nome--direita').count() > 0, 'o nome fica do lado de dentro da curva');
 
-// ---- Estados, balão e tatu
+// ---- Estados, balão e astronauta
 ok(await page.locator('.no--agora').count() === 1, 'uma bolinha de agora');
 ok(await page.locator('.no--fechada').count() > 0 && await page.locator('.no--aberta, .no--pratica, .no--agora').count() > 0, 'há bolinhas abertas e fechadas');
 ok(await page.locator('.no__balao').innerText() === 'COMEÇAR', 'balão COMEÇAR na bolinha de agora');
-ok(await page.locator('.trilha-tatu').evaluate((i) => i.complete && i.naturalWidth > 0), 'o tatu aparece ao lado da bolinha de agora');
+ok(await page.locator('.trilha-mascote').evaluate((i) => i.complete && i.naturalWidth > 0), 'o astronauta aparece ao lado da bolinha de agora');
 const caixa = await page.locator('.no--agora').boundingBox();
 ok(caixa.y > 40 && caixa.y + caixa.height < 800, 'ao abrir, a trilha rola até a bolinha de agora');
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'sem rolagem lateral');

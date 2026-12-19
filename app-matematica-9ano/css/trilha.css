@@ -71,7 +71,7 @@
 .no__nome--esquerda { right: calc(100% + 14px); text-align: right; }
 .no__nome--agora { font-size: var(--texto-sm); }
 
-/* Balão "COMEÇAR" pulando em cima da bolinha de agora, e o tatu do outro lado */
+/* Balão "COMEÇAR" pulando em cima da bolinha de agora, e o astronauta do outro lado */
 .no__balao {
   position: absolute; left: 50%; bottom: calc(100% + 16px); transform: translateX(-50%); white-space: nowrap; z-index: 2;
   padding: 0; border: 0; background: none; font: inherit; text-decoration: none; cursor: pointer;
@@ -83,9 +83,12 @@
 }
 .no__balao-miolo::after { content: ""; position: absolute; left: 50%; bottom: -6px; margin-left: -6px; border: 6px solid transparent; border-top-color: #fff; border-bottom: 0; }
 @keyframes trilha-pula { 50% { transform: translateY(-5px); } }
-.trilha-tatu { position: absolute; top: -4px; width: 64px; height: 64px; pointer-events: none; }
-.trilha-tatu--esquerda { right: calc(100% + 8px); }
-.trilha-tatu--direita { left: calc(100% + 8px); }
+.trilha-mascote { position: absolute; top: -22px; width: 96px; height: 96px; pointer-events: none; animation: trilha-flutua 3.5s ease-in-out infinite alternate; }
+@keyframes trilha-flutua { to { transform: translateY(-6px); } }
+:root[data-leve="on"] .trilha-mascote { animation: none; }
+@media (prefers-reduced-motion: reduce) { .trilha-mascote { animation: none; } }
+.trilha-mascote--esquerda { right: calc(100% + 8px); }
+.trilha-mascote--direita { left: calc(100% + 8px); }
 .no-linha:has(.no--agora) { padding-top: 34px; }
 
 @media (max-width: 360px) { .trilha-s { --escala-s: 0.72; } .no__nome { max-width: min(6.5rem, calc(50vw - 72px)); } }

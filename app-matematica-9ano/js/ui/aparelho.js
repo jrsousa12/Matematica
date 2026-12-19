@@ -1,6 +1,6 @@
 // Coisas do aparelho (Etapa 1 das funcionalidades): F1.1 "Instalar o app" e F1.3 tela cheia.
 // Instalar: no Android/computador usa o pedido do navegador (beforeinstallprompt); no iPhone/iPad mostra o passo a passo.
-// Some quando o app já está instalado. Na tela inicial, "Agora não" esconde o cartão por 7 dias; nas Configurações fica sempre.
+// Some quando o app já está instalado. Na tela inicial é um story ("Agora não" esconde por 7 dias); nas Configurações o cartão fica sempre.
 
 const CHAVE_DISPENSA = chave('mat9_instalar_dispensa');
 const DIAS_SEM_INSISTIR = 7;
@@ -48,14 +48,21 @@ function corpoInstalar() {
       ${pedido ? '' : 'hidden'}>Instalar o app</button>`;
 }
 
-// Cartão da tela inicial: só se não estiver instalado e o aluno não tiver tocado em "Agora não" nos últimos 7 dias.
-export function cartaoInstalarHome() {
-  if (jaInstalado() || dispensado()) return '';
-  return `<section class="card pilha-sm" data-instalar aria-label="Instalar o app">
-    <strong>Instale o app no celular</strong>
-    ${corpoInstalar()}
-    <button type="button" class="botao botao--fantasma botao--compacto" data-instalar-dispensa>Agora não</button>
-  </section>`;
+// Stories da Início: "Instale o app" aparece enquanto não estiver instalado e sem "Agora não" nos últimos 7 dias.
+export const instalarEmAberto = () => !jaInstalado() && !dispensado();
+export const emIphone = noIphone;
+
+export function dispensarInstalar() {
+  try { localStorage.setItem(CHAVE_DISPENSA, String(Date.now())); } catch (e) { /* sem armazenamento */ }
+}
+
+// Botão "Instalar" do story: usa o pedido do navegador; sem ele, diz onde fica no menu. Devolve true se o pedido foi aceito.
+export async function instalarApp() {
+  if (!pedido) return null;
+  pedido.prompt();
+  const { outcome } = await pedido.userChoice;
+  pedido = null;
+  return outcome === 'accepted';
 }
 
 // Cartões das Configurações: instalar (se ainda não instalado) e tela cheia (se o navegador deixar).
@@ -80,10 +87,6 @@ export function ligarAparelho(container) {
     if (outcome === 'accepted') container.querySelectorAll('[data-instalar]').forEach((c) => c.remove());
     pedido = null;
   }));
-  container.querySelector('[data-instalar-dispensa]')?.addEventListener('click', () => {
-    try { localStorage.setItem(CHAVE_DISPENSA, String(Date.now())); } catch (e) { /* sem armazenamento */ }
-    container.querySelector('[data-instalar]')?.remove();
-  });
   container.querySelector('[data-tela-cheia]')?.addEventListener('click', async () => {
     try {
       if (document.fullscreenElement) await document.exitFullscreen();

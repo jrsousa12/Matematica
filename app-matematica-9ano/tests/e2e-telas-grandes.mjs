@@ -77,16 +77,11 @@ for (const t of TAMANHOS.slice(1)) {
   const { page } = P;
   await P.abrir(); await P.cadastrar('Aluno Colunas');
   await P.abrir('#/home');
-  const cartoes = '.fileira > .fileira__item';
   if (t.nome === 'computador') {
     const coluna = await topo(page, '.inicio-trilha');
     ok(coluna.width <= 521 && Math.abs(coluna.x + coluna.width / 2 - 683) < 40, 'computador, Início: a trilha numa coluna central de até 520 px');
-    ok(await page.locator('.fileira').evaluate((e) => e.scrollWidth <= e.clientWidth + 1), 'computador, Início: a fileira vira grade, sem arrastar');
-  } else {
-    const [c1, c2] = [await topo(page, cartoes, 0), await topo(page, cartoes, 1)];
-    ok(Math.abs(c1.y - c2.y) < 2 && c1.x < c2.x, 'tablet, Início: "Para hoje" em 2 colunas');
-    ok(await page.locator('.fileira').evaluate((e) => e.scrollWidth <= e.clientWidth + 1), 'tablet, Início: a fileira vira grade, sem arrastar');
   }
+  ok(await page.locator('.stories [data-story]').count() >= 2 && await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${t.nome}, Início: stories do dia sem rolagem da página`);
   await P.abrir('#/mapa');
   const [h1, h2] = [await topo(page, '.trilha > li', 0), await topo(page, '.trilha > li', 1)];
   ok(Math.abs(h1.y - h2.y) < 2, `${t.nome}, Mapa: habilidades lado a lado`);

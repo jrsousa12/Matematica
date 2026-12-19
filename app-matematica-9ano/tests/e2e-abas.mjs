@@ -29,17 +29,14 @@ for (const esquema of ['light', 'dark']) {
   ok(await page.locator('.lousa, .home-ceu, .lousa__avatar').count() === 0, `${esquema}: a lousa e a mini-constelação saíram`);
   ok(await page.locator('.no--agora').count() === 1 && /^(COMEÇAR|NOVA PRÁTICA)$/.test(await page.locator('.no__balao').innerText()), `${esquema}: bolinha de agora com o balão`);
 
-  // Início da P3c: fileira "Para hoje" que anda para o lado; Jogos, Medalhas e o código do simulado saíram
-  ok((await page.locator('.para-hoje > .rotulo').textContent()) === 'Para hoje', `${esquema}: a fileira se chama "Para hoje"`);
-  ok(await page.locator('.fileira .fileira__item').count() >= 2 && await page.locator('.fileira [data-acao="desafio"]').count() === 1, `${esquema}: desafio diário e curiosidade na fileira`);
+  // Início da P3g: stories no topo (a fileira "Para hoje" saiu); Jogos, Medalhas e o código do simulado também não estão na Início
+  ok(await page.locator('.stories [data-story]').count() >= 2 && await page.locator('.stories [data-story="desafio"]').count() === 1, `${esquema}: stories do dia, com o desafio diário`);
+  ok(await page.locator('.para-hoje, .fileira, .avisos-home').count() === 0, `${esquema}: a fileira "Para hoje" e os avisos fixos saíram`);
   ok(await page.locator('[data-cartao=jogos], #form-simulado, [aria-label="Suas medalhas"]').count() === 0, `${esquema}: Jogos, Medalhas e o código do simulado saíram da Início`);
-  ok(await page.locator('.fileira [data-simulado="mini"]').count() === 0, `${esquema}: o mini-simulado só entra depois da missão`);
-  ok(await page.locator('.fileira .avisos-home, .fileira [data-instalar]').count() === 0, `${esquema}: avisos ficam fora da fileira`);
-  const fil = await page.locator('.fileira').evaluate((e) => ({ largura: e.scrollWidth > e.clientWidth + 20, snap: getComputedStyle(e).scrollSnapType, foco: e.tabIndex }));
-  ok(fil.largura && fil.snap.startsWith('x') && fil.foco === 0, `${esquema}: no celular a fileira anda para o lado, com encaixe e foco`);
-  await page.locator('.fileira').focus(); await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500);
-  ok(await page.locator('.fileira').evaluate((e) => e.scrollLeft) > 0, `${esquema}: as setas do teclado rolam a fileira`);
-  ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${esquema}: a fileira não cria rolagem da página`);
+  ok(await page.locator('[data-story="mini"]').count() === 0, `${esquema}: o mini-simulado só entra depois da missão`);
+  const fil = await page.locator('.stories').evaluate((e) => ({ snap: getComputedStyle(e).scrollSnapType, rolavel: getComputedStyle(e).overflowX }));
+  ok(fil.snap.startsWith('x') && fil.rolavel === 'auto', `${esquema}: a fileira de stories anda para o lado, com encaixe`);
+  ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${esquema}: os stories não criam rolagem da página`);
 
   // Praticar na ordem combinada (P2b): erros, relâmpago, jogos, flashcards, simulado, laboratórios
   await P.abrir('#/praticar');

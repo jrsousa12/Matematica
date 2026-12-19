@@ -9,13 +9,15 @@ const P = await novaPessoa(browser, '2027-02-15', { viewport: { width: 360, heig
 const { page } = P;
 await P.abrir(); await P.cadastrar('Aluno Estudo');
 
-// F4.5: curiosidade na tela inicial, a mesma no mesmo dia
-await P.abrir('#/home');
-await page.waitForSelector('.curiosidade');
-const fato = await page.textContent('.curiosidade p');
+// F4.5: curiosidade na tela inicial (story), a mesma no mesmo dia
+const lerFato = async () => {
+  await P.abrir('#/home'); await page.waitForSelector('[data-story="curiosidade"]');
+  await page.click('[data-story="curiosidade"]');
+  const t = await page.textContent('.sv__corpo p'); await page.keyboard.press('Escape'); return t;
+};
+const fato = await lerFato();
 ok(fato.length > 20, 'a tela inicial mostra a curiosidade do dia');
-await P.abrir('#/home'); await page.waitForSelector('.curiosidade');
-ok(await page.textContent('.curiosidade p') === fato, 'a curiosidade é a mesma no mesmo dia');
+ok(await lerFato() === fato, 'a curiosidade é a mesma no mesmo dia');
 
 // F4.1: errar na missão e abrir o Reveja
 await page.click('[data-acao=missao]');

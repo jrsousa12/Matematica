@@ -69,11 +69,13 @@ await page.evaluate(() => { window.__falhaBanco = false; });
 await page.click('.modal [data-acao=fechar]');
 await B.cadastrar('Aluno iPhone');
 
-// início: sem ler a dispensa, o cartão de instalar aparece, com a ajuda do iPhone
+// início: sem ler a dispensa, o story de instalar aparece, com a ajuda do iPhone
 await B.abrir('#/home');
 await page.waitForSelector('.inicio-trilha');
-ok(await page.locator('.inicio-trilha [data-instalar]').count() === 1, 'dispensa ilegível: o cartão de instalar aparece');
-ok((await page.textContent('[data-instalar]')).includes('Adicionar à Tela de Início'), 'iPhone: mostra o caminho pelo Safari');
+ok(await page.locator('.stories [data-story="instalar"]').count() === 1, 'dispensa ilegível: o story de instalar aparece');
+await page.click('[data-story="instalar"]'); await page.keyboard.press('ArrowRight');
+ok((await page.textContent('.sv__corpo')).includes('Adicionar à Tela de Início'), 'iPhone: mostra o caminho pelo Safari');
+await page.keyboard.press('Escape');
 
 // Configurações: navegador sem voz; notificação ligada, mas sem consulta de permissão
 await page.evaluate(() => localStorage.setItem('mat9_notificacao', 'sim'));

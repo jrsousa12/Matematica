@@ -23,18 +23,20 @@ for (const esquema of ['light', 'dark']) {
   await P.abrir(); await P.cadastrar('Aluno Visual');
   ok(await page.evaluate(() => document.documentElement.dataset.visual) === 'ceu', `${esquema}: começa na Constelação`);
   await P.abrir('#/home'); await page.waitForTimeout(250);
-  ok(await page.locator('[data-aviso-visuais] figure').count() === 3, `${esquema}: aviso "Novos visuais" na Início com as 3 prévias`);
-  ok(await semRolagem(page), `${esquema}: aviso sem rolagem para o lado`);
+  ok(await page.locator('.stories [data-story="visual"]').count() === 1, `${esquema}: story "Visual novo" na Início`);
+  ok(await semRolagem(page), `${esquema}: stories sem rolagem para o lado`);
+  await page.click('[data-story="visual"]');
+  ok((await page.textContent('.sv__corpo h2')).length > 5, `${esquema}: o story fala do visual novo`);
   if (FOTOS) await page.screenshot({ path: `${PASTA}aviso-novos-visuais-${esquema}.png` });
   if (esquema === 'light') {
-    await page.click('[data-aviso-visuais-dispensa]');
-    ok(await page.locator('[data-aviso-visuais]').count() === 0, 'light: "Agora não" tira o aviso');
+    await page.keyboard.press('Escape');
+    ok(await page.locator('.sv').count() === 0, 'light: fechar o story');
   } else {
-    await page.click('[data-aviso-visuais-conhecer]'); await page.waitForTimeout(250);
+    await page.click('a.sv__cta:visible'); await page.waitForTimeout(250);
     ok(page.url().endsWith('#/visual'), 'dark: "Conhecer" abre a escolha do visual');
   }
   await page.reload(); await P.abrir('#/home'); await page.waitForTimeout(250);
-  ok(await page.locator('[data-aviso-visuais]').count() === 0, `${esquema}: o aviso aparece uma vez só`);
+  ok(await page.locator('[data-story="visual"]').count() === 0, `${esquema}: o aviso aparece uma vez só`);
   for (const v of ['caderno', 'arquipelago', 'ceu']) {
     await P.abrir('#/visual');
     await page.click(`[data-vis="${v}"]`);

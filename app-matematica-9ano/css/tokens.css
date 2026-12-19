@@ -25,6 +25,16 @@
   --cor-errado-vivo: #d93a4e;
   --cor-sobre-certo: #ffffff;
   --peso-titulo: 800;
+  /* Fundos dos stories da Início, com contraste 4,5 com texto branco (iguais no claro e no escuro: o visor é sempre uma tela cheia colorida) */
+  --story-vermelho-1: #c81e53; --story-vermelho-2: #7a1030; --story-vermelho-3: #2a0a20;
+  --story-laranja-1: #c2410c; --story-laranja-2: #b3123f; --story-laranja-3: #6a1b9a;
+  --story-azul-1: #1769c9; --story-azul-2: #2f4bc4; --story-azul-3: #2a1f78;
+  --story-verde-1: #27801a; --story-verde-2: #1f6b2a; --story-verde-3: #0f4a3a;
+  --story-roxo-1: #8a2be2; --story-roxo-2: #5b2bd6; --story-roxo-3: #2a1f78;
+  --story-anel: conic-gradient(#ffc800, #ff7a00, #ff3d9a, #a64dff, #ffc800);
+  --story-anel-acao: conic-gradient(#ff4b4b, #ff8a4b, #ff4b4b);
+  --story-anel-visto: #5a5a8a;
+  --story-sobre: #ffffff;
 
   --cor-sucesso: #1e7a46;
   --cor-sucesso-suave: #dff3e7;

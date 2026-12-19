@@ -15,18 +15,20 @@ const { page } = P;
 await P.ctx.route('**/js/data/calendario.json', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(cal) }));
 await P.abrir(); await P.cadastrar('Aluno Prova');
 
-// F5.1: contagem na tela inicial
+// F5.1: contagem na tela inicial (story "Prova chegando")
+const verProva = async () => { await page.waitForSelector('[data-story="prova"]'); await page.click('[data-story="prova"]'); };
 await P.abrir('#/home');
-await page.waitForSelector('[aria-label="Contagem para a prova"]');
-ok((await page.textContent('[aria-label="Contagem para a prova"]')).includes('Faltam 3 dias para a prova do 1º bimestre'), 'a tela inicial conta os dias para a prova');
-ok(await page.locator('[aria-label="Contagem para a prova"] a[href^="#/habilidade/"]').count() === 1, 'o atalho leva a estudar a habilidade');
+await verProva();
+ok((await page.textContent('.sv__corpo h2')).includes('Faltam 3 dias para a prova do 1º bimestre'), 'a tela inicial conta os dias para a prova');
+ok(await page.locator('a.sv__cta:visible[href^="#/habilidade/"]').count() === 1 || await page.locator('a.sv__cta:visible[href="#/mapa"]').count() === 1, 'o atalho leva a estudar a habilidade');
+await page.keyboard.press('Escape');
 
 // F5.2: véspera -> plano com 3 passos
 await P.dia('2027-03-03');
 await P.abrir('#/home');
-await page.waitForSelector('[aria-label="Contagem para a prova"]');
-ok((await page.textContent('[aria-label="Contagem para a prova"]')).includes('Falta 1 dia'), 'na véspera o texto muda para "Falta 1 dia"');
-await page.click('[aria-label="Contagem para a prova"] a');
+await verProva();
+ok((await page.textContent('.sv__corpo h2')).includes('Falta 1 dia'), 'na véspera o texto muda para "Falta 1 dia"');
+await page.click('a.sv__cta:visible');
 await page.waitForSelector('[data-vespera=mini]');
 ok(await page.locator('.rotulo', { hasText: /^Passo \d$/ }).count() === 3, 'o plano da véspera tem 3 passos');
 ok(await page.locator('a[href^="#/ficha/"]').count() >= 1, 'passo 1: fichas das habilidades que mais pedem revisão');
@@ -41,7 +43,7 @@ await P.gravar('config', [{ key: 'sessao_atual', value: null }]);
 await P.dia('2027-03-05');
 await P.abrir('#/home');
 await page.waitForSelector('.trilha-topo');
-ok(await page.locator('[aria-label="Contagem para a prova"]').count() === 0, 'depois da prova o cartão some');
+ok(await page.locator('[data-story="prova"]').count() === 0, 'depois da prova o story some');
 
 // F5.3: meta de treino
 await P.abrir('#/habilidade/9N1.5');

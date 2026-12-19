@@ -5,7 +5,7 @@ import { numeroDoDia } from '../util/datas.js';
 import { mostrarContagem, faseDaProva, textoFaltam } from './prova.js';
 
 // Ordem de base dos stories (fora o "instalar", que é sempre o primeiro). A cada dia a fila gira um passo.
-export const ORDEM_BASE = ['exportar', 'tarefa', 'chefao', 'diagnostica', 'desafio', 'mini', 'semana', 'curiosidade', 'prova', 'visual'];
+export const ORDEM_BASE = ['exportar', 'tarefa', 'chefao', 'diagnostica', 'desafio', 'mini', 'semana', 'curiosidade', 'prova', 'passagem', 'visual'];
 
 const bim = (n) => `${n}º bimestre`;
 const story = (id, rotulo, nome, icone, cor, slides, cta = null, acao = false) => ({ id, rotulo, nome, icone, cor, slides, cta, acao });
@@ -71,6 +71,9 @@ const CONSTRUTORES = {
       { texto: perto ? 'Abrir o plano da véspera' : (r.habilidade ? 'Estudar agora' : 'Abrir o mapa do ano'), href: alvo })];
   },
 
+  passagem: (r, c) => !c.passagem ? [] : [story('passagem', 'Visual novo', 'O app ganhou um visual novo', 'estrela', 'roxo',
+    [{ titulo: 'Agora é a Constelação', texto: 'Seu progresso, suas moedas e suas medalhas continuam iguais.' }])],
+
   visual: (r, c) => !c.novosVisuais ? [] : [story('visual', 'Visual novo', 'Visual novo', 'estrela', 'roxo',
     [{ titulo: 'O app ganhou um visual novo', texto: 'Seu progresso, suas moedas e suas medalhas continuam iguais.' }],
     { texto: 'Conhecer', href: '#/visual' })]
@@ -78,8 +81,12 @@ const CONSTRUTORES = {
 
 const INSTALAR = story('instalar', 'Instalar', 'Instale o app', 'celular', 'azul',
   [{ titulo: 'Fica na tela do celular', texto: 'Abre mais rápido e funciona sem internet.' }], { texto: 'Instalar', acao: 'instalar' });
+// No iPhone e no iPad não há botão: o caminho é pelo Safari.
+const INSTALAR_IOS = story('instalar', 'Instalar', 'Instale o app', 'celular', 'azul', [
+  { titulo: 'Fica na tela do celular', texto: 'Abre mais rápido e funciona sem internet.' },
+  { titulo: 'Como instalar', texto: 'No Safari, toque em Compartilhar (o quadrado com a seta para cima) e depois em Adicionar à Tela de Início.' }]);
 
-// r = resumoHome(); ctx = { dia: 'AAAA-MM-DD', instalar, novosVisuais, curiosidade (texto ou null), miniLivre, vistos: { id: dia } }.
+// r = resumoHome(); ctx = { dia: 'AAAA-MM-DD', instalar, ios, passagem, novosVisuais, curiosidade (texto ou null), miniLivre, vistos: { id: dia } }.
 // Ordem: "instalar" sempre primeiro; os demais giram a cada dia (um deles abre a fila); os já vistos hoje vão para o fim.
 export function montarStories(r, ctx = {}) {
   const vistos = ctx.vistos || {};
@@ -87,7 +94,7 @@ export function montarStories(r, ctx = {}) {
   const passo = pool.length ? numeroDoDia(ctx.dia) % pool.length : 0;
   const girada = [...pool.slice(passo), ...pool.slice(0, passo)].map((s) => ({ ...s, visto: vistos[s.id] === ctx.dia }));
   const lista = [...girada.filter((s) => !s.visto), ...girada.filter((s) => s.visto)];
-  return ctx.instalar ? [{ ...INSTALAR, visto: vistos.instalar === ctx.dia }, ...lista] : lista;
+  return ctx.instalar ? [{ ...(ctx.ios ? INSTALAR_IOS : INSTALAR), visto: vistos.instalar === ctx.dia }, ...lista] : lista;
 }
 
 // Marca um story como visto hoje e descarta o que sobrou de outros dias. Não altera o objeto recebido.

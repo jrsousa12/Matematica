@@ -1,0 +1,66 @@
+/* Stories da Início (P3g): fileira de bolinhas e o visor de tela cheia. Só var(); fundos nos tokens (--story-*). */
+
+.stories { display: flex; gap: var(--esp-3); overflow-x: auto; padding: var(--esp-2) 2px; scrollbar-width: none; scroll-snap-type: x proximity; }
+.stories::-webkit-scrollbar { display: none; }
+.stories:empty { display: none; }
+.story {
+  flex: none; width: 84px; display: grid; justify-items: center; gap: 5px; padding: 0; border: 0; background: none;
+  font: inherit; color: var(--ceu-texto); cursor: pointer; scroll-snap-align: start;
+}
+.story__rotulo { font-size: 0.8125rem; font-weight: 700; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }
+.story__anel { display: block; width: 64px; height: 64px; padding: 3px; border-radius: 50%; background: var(--story-anel); }
+.story--acao .story__anel, .story__anel--acao { background: var(--story-anel-acao); }
+.story--visto .story__anel { background: var(--story-anel-visto); }
+.story--visto { opacity: 0.8; }
+.story__miolo {
+  display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%;
+  background: var(--cor-lousa-2); border: 3px solid var(--cor-lousa-1); color: var(--story-sobre);
+}
+.story__icone { width: 26px; height: 26px; }
+.story:focus-visible, .sv__fechar:focus-visible, .sv__cta:focus-visible, .sv__depois:focus-visible, .sv__lado:focus-visible {
+  outline: 3px solid var(--story-sobre); outline-offset: 2px;
+}
+
+/* Visor */
+body.sv-aberto { overflow: hidden; }
+.sv {
+  position: fixed; inset: 0; z-index: 200; display: flex; flex-direction: column; align-items: center; color: var(--story-sobre);
+  padding: max(12px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+  touch-action: pan-y; user-select: none;
+}
+.sv--vermelho { background: linear-gradient(var(--story-vermelho-1), var(--story-vermelho-2) 75%, var(--story-vermelho-3)); }
+.sv--laranja { background: linear-gradient(var(--story-laranja-1), var(--story-laranja-2) 62%, var(--story-laranja-3)); }
+.sv--azul { background: linear-gradient(var(--story-azul-1), var(--story-azul-2) 62%, var(--story-azul-3)); }
+.sv--verde { background: linear-gradient(var(--story-verde-1), var(--story-verde-2) 65%, var(--story-verde-3)); }
+.sv--roxo { background: linear-gradient(var(--story-roxo-1), var(--story-roxo-2) 65%, var(--story-roxo-3)); }
+.sv > * { width: 100%; max-width: 440px; }
+.sv__barras { display: flex; gap: 4px; }
+.sv__barras i { flex: 1; height: 4px; border-radius: 2px; background: rgba(255, 255, 255, 0.35); overflow: hidden; }
+.sv__barras b { display: block; width: 0; height: 100%; background: var(--story-sobre); transition: width 0.1s linear; }
+.sv__cab { display: flex; align-items: center; gap: var(--esp-3); margin-top: var(--esp-3); position: relative; z-index: 7; }
+.sv__cab .story__anel { width: 40px; height: 40px; padding: 2px; }
+.sv__cab .story__icone { width: 18px; height: 18px; }
+.sv__cab b { display: block; font-size: var(--texto-md); }
+.sv__sub { display: block; font-size: var(--texto-xs); opacity: 0.85; }
+.sv__fechar { margin-left: auto; background: none; border: 0; color: inherit; font-size: 2rem; line-height: 1; padding: 0 var(--esp-2); cursor: pointer; min-width: 44px; min-height: 44px; }
+.sv__corpo { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: var(--esp-4); padding: 0 var(--esp-2); }
+.sv__glifo { width: 84px; height: 84px; stroke-width: 1.8; }
+.sv__corpo h2 { font-size: 1.75rem; line-height: 1.15; text-wrap: balance; }
+.sv__corpo p { font-size: 1.125rem; line-height: 1.4; text-wrap: pretty; }
+.sv__dados { display: flex; gap: var(--esp-2); width: 100%; }
+.sv__dados div { flex: 1; background: rgba(255, 255, 255, 0.15); border-radius: 16px; padding: var(--esp-3) 6px; }
+.sv__dados b { display: block; font-size: 1.6rem; }
+.sv__dados small { font-size: var(--texto-xs); }
+.sv__cta {
+  position: relative; z-index: 7; display: block; box-sizing: border-box; padding: var(--esp-4); border: 0; border-radius: 16px; text-align: center; text-decoration: none;
+  background: var(--story-sobre); color: var(--cor-lousa-1); font: inherit; font-weight: 800; font-size: 1.05rem;
+  text-transform: uppercase; letter-spacing: 0.03em; box-shadow: 0 5px 0 rgba(0, 0, 0, 0.3); cursor: pointer;
+}
+.sv__cta[hidden], .sv__depois[hidden] { display: none; }
+.sv__depois { position: relative; z-index: 7; margin-top: var(--esp-2); background: none; border: 0; color: inherit; font: inherit; font-weight: 700; padding: var(--esp-3); cursor: pointer; }
+.sv__dica { margin-top: var(--esp-2); text-align: center; font-size: var(--texto-xs); opacity: 0.85; }
+/* Áreas de toque: metade esquerda volta, metade direita avança (ficam por baixo do botão fechar e do botão de ação) */
+.sv__lado { position: absolute; top: 90px; bottom: 130px; width: 50%; max-width: none; z-index: 6; background: none; border: 0; padding: 0; cursor: pointer; }
+.sv__lado--esq { left: 0; }
+.sv__lado--dir { right: 0; }
+@media (prefers-reduced-motion: reduce) { .sv__barras b { transition: none; } }

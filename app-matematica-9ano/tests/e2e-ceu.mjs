@@ -44,6 +44,8 @@ async function pessoa(esquema) {
   ok(await page.locator('#pular-tour').count() === 0 && (await page.locator('#tour-proximo').innerText()).includes('Começar'), 'tour: 3ª tela termina com "Começar"');
   await page.click('#tour-proximo'); await page.waitForTimeout(500);
   ok(await page.locator('[data-acao=missao]').count() === 1, 'tour leva ao Início');
+  await page.evaluate(() => { location.hash = '#/perfil'; });
+  await page.waitForSelector('.card');
   const pecas = await page.evaluate(() => {
     const ver = (sel) => { const e = document.querySelector(sel); if (!e) return null; const c = getComputedStyle(e);
       return { borda: parseFloat(c.borderTopWidth), sombra: c.boxShadow }; };

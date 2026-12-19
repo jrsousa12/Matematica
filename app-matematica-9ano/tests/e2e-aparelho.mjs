@@ -14,15 +14,15 @@ const { page } = P;
 const foto = async (nome) => { if (FOTOS) await page.screenshot({ path: FOTOS + nome + '.png', fullPage: true }); };
 await P.abrir(); await P.cadastrar('Aluno Aparelho');
 
-// F1.1 na tela inicial
+// F1.1 na tela inicial: story "Instale o app" (primeiro da fileira)
 await P.abrir('#/inicio');
 await page.waitForSelector('.trilha-topo');
-ok(await page.locator('.inicio-trilha [data-instalar]').count() === 1, 'a tela inicial mostra o cartão "Instale o app"');
+ok(await page.locator('.stories [data-story]').first().getAttribute('data-story') === 'instalar', 'a tela inicial mostra o story "Instale o app" em primeiro');
 await foto('inicio-instalar');
-await page.click('[data-instalar-dispensa]');
-ok(await page.locator('.inicio-trilha [data-instalar]').count() === 0, '"Agora não" tira o cartão');
+await page.click('[data-story="instalar"]'); await page.click('.sv__depois');
+ok(await page.locator('[data-story="instalar"]').count() === 0, '"Agora não" tira o story');
 await P.abrir('#/inicio'); await page.waitForSelector('.trilha-topo');
-ok(await page.locator('.inicio-trilha [data-instalar]').count() === 0, 'o cartão não volta ao reabrir (7 dias)');
+ok(await page.locator('[data-story="instalar"]').count() === 0, 'o story não volta ao reabrir (7 dias)');
 
 // Configurações
 await P.abrir('#/configuracoes');

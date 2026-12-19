@@ -98,6 +98,15 @@ test('curiosidade e visual novo vêm do contexto do aparelho', () => {
   assert.equal(um(base, 'visual', {}), undefined);
 });
 
+test('instalar no iPhone traz o passo a passo e nenhum botão; passagem de visual não tem botão', () => {
+  const ios = um(base, 'instalar', { instalar: true, ios: true });
+  assert.deepEqual([ios.slides.length, ios.cta], [2, null]);
+  assert.match(ios.slides[1].texto, /Adicionar à Tela de Início/);
+  const pass = um(base, 'passagem', { passagem: true });
+  assert.deepEqual([pass.cta, pass.acao], [null, false]);
+  assert.equal(um(base, 'passagem', {}), undefined);
+});
+
 test('prova: contagem leva a estudar; véspera leva ao plano', () => {
   const hab = { codigo: '9N1.5' };
   const longe = um({ ...base, prova: { nome: 'a prova do 1º bimestre', faltam: 6 }, habilidade: hab }, 'prova');
@@ -110,9 +119,9 @@ test('prova: contagem leva a estudar; véspera leva ao plano', () => {
 test('todo story tem rótulo, nome, ícone, cor e ao menos um slide; a ordem base cobre todos os tipos', () => {
   const r = { ...base, lembrarExportacao: true, tarefaProfessor: { titulo: 'T' }, chefoes: [1], diagnosticas: [1], desafioDisponivel: true, sessoesHoje: 1,
     resumoSemana: { dias: 1, questoes: 1, pct: 1 }, prova: { faltam: 3 } };
-  const lista = montarStories(r, { dia: '2027-03-05', instalar: true, miniLivre: true, curiosidade: 'x', novosVisuais: true });
-  assert.equal(lista.length, 11);
-  assert.equal(ORDEM_BASE.length, 10);
+  const lista = montarStories(r, { dia: '2027-03-05', instalar: true, miniLivre: true, curiosidade: 'x', novosVisuais: true, passagem: true });
+  assert.equal(lista.length, 12);
+  assert.equal(ORDEM_BASE.length, 11);
   for (const s of lista) assert.ok(s.rotulo && s.nome && s.icone && s.cor && s.slides.length >= 1 && s.slides.every((x) => x.titulo), s.id);
 });
 

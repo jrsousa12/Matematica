@@ -118,3 +118,11 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
   };
   return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, marcar, responder, responderSessao };
 }
+
+// Stories da Início (P3g): abre o story pelo id, avança até o último slide e toca no botão de ação dele.
+export async function acionarStory(page, id) {
+  await page.click(`[data-story="${id}"]`);
+  const cta = page.locator('.sv__cta:visible');
+  for (let i = 0; i < 4 && !(await cta.count()); i++) await page.keyboard.press('ArrowRight');
+  await cta.click();
+}

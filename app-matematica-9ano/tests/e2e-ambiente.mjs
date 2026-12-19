@@ -30,17 +30,17 @@ try {
   // Principal: cadastra. Repaginação P1e: só a Constelação; quem tinha o Caderno passa para ela com um aviso único.
   await P.abrir(); await P.cadastrar('Aluno Principal');
   ok(await page.locator('.faixa-teste').count() === 0, 'principal: sem faixa de teste');
-  ok(await page.locator('[data-aviso-visuais], [data-aviso-passagem]').count() === 0, 'principal: aluno novo não vê aviso de visual');
+  ok(await page.locator('[data-story="visual"], [data-story="passagem"]').count() === 0, 'principal: aluno novo não vê aviso de visual');
   await page.evaluate(() => localStorage.setItem('mat9_visual', 'caderno')); // escolha feita antes da P1e
   await P.abrir('#/home');
   ok(await visual() === 'ceu', 'principal: quem tinha o Caderno abre na Constelação');
-  ok(await page.locator('[data-aviso-passagem]').count() === 1 && await page.locator('[data-aviso-visuais]').count() === 0,
-    'principal: aviso "O app ganhou um visual novo" (e nada de "Novos visuais")');
-  ok(/progresso, suas moedas e suas medalhas continuam iguais/.test(await page.textContent('[data-aviso-passagem]')), 'principal: o aviso diz que nada se perde');
-  await page.click('[data-aviso-passagem-ok]');
-  ok(await page.locator('[data-aviso-passagem]').count() === 0, 'principal: "Entendi" tira o aviso');
+  ok(await page.locator('[data-story="passagem"]').count() === 1 && await page.locator('[data-story="visual"]').count() === 0,
+    'principal: story "O app ganhou um visual novo" (e nada de "Novos visuais")');
+  await page.click('[data-story="passagem"]');
+  ok(/progresso, suas moedas e suas medalhas continuam iguais/.test(await page.textContent('.sv__corpo')), 'principal: o story diz que nada se perde');
+  await page.keyboard.press('Escape');
   await P.abrir('#/home');
-  ok(await page.locator('[data-aviso-passagem]').count() === 0, 'principal: o aviso aparece uma vez só');
+  ok(await page.locator('[data-story="passagem"]').count() === 0, 'principal: o aviso aparece uma vez só');
   ok(await guardado('mat9_visual') === 'caderno', 'principal: a escolha antiga fica guardada, sem uso');
   await P.abrir('#/configuracoes');
   ok(await page.getByText('Visual do app').count() === 0, 'principal: Configurações sem "Visual do app"');
@@ -53,8 +53,8 @@ try {
   ok(await page.locator('#nome, #continuar').count() > 0, 'tester: abre no cadastro (não vê o aluno do principal)');
   ok(await page.evaluate(() => document.documentElement.dataset.visual) === 'ceu', 'tester: não herda o visual escolhido no principal');
   await P.cadastrar('Aluno Tester');
-  ok(await page.locator('[data-aviso-passagem]').count() === 0 && await page.locator('[data-aviso-visuais]').count() === 1,
-    'tester: aviso "Novos visuais" (e não o da passagem)');
+  ok(await page.locator('[data-story="passagem"]').count() === 0 && await page.locator('[data-story="visual"]').count() === 1,
+    'tester: story "Novos visuais" (e não o da passagem)');
   await ir(`${BASE}teste/app-matematica-9ano/index.html#/configuracoes`);
   ok(await page.getByText('Visual do app').count() === 1, 'tester: Configurações com "Visual do app"');
   await page.click('a[href="#/visual"]'); await page.waitForSelector('[data-vis="arquipelago"]');
