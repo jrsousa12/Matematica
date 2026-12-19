@@ -1,0 +1,25 @@
+PACOTE COMPLETO DOS MASCOTES — VERSÃO FINAL (v20 · Lotes A + B)
+================================================================
+
+Estrutura:
+- mascotes/
+  Os 23 arquivos SVG oficiais conforme mascotes.md (astronauta/, tatu/, acessorios/ e par.svg).
+  Prontos para envio ao Claude Code e integração no app.
+
+- poses-25-astronauta/
+  Biblioteca com 25 poses articuladas do astronauta adolescente (v19) + poses-25.json.
+
+- poses-25-tatu/
+  Biblioteca com 25 poses articuladas do tatu-bola (v20) + tatu-poses-25.json.
+
+- modelos-referencia/
+  Prancha oficial de 4 vistas em alta resolução + as 4 vistas individuais (frente, costas, perfil esquerdo e perfil direito).
+
+- comparativos/
+  Comparativos finais lado a lado contra o modelo oficial (Lote A v19 e Lote B v20).
+
+Resumo técnico:
+- SVG puro, sem <text>, <filter>, blur, <mask>, <image> ou fontes externas.
+- Todos os grupos <g id="..."> obrigatórios e classes pele/cabelo preservados.
+- Braços e pernas articulados sem linhas circulares internas em cotovelos e joelhos.
+- Validação XML: 0 erros.

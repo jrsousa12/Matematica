@@ -93,7 +93,7 @@ Cada parte: prancha → aprovação → código no app de teste → testes. Data
 | P1 | Fundação: letras B dentro do app, degrau só nos botões, dois céus + escolha, corte automático de animação; Caderno/Arquipélago só no teste e passagem segura | 08/01 |
 | P2 | Barra de 5 botões, abas Praticar e Estudar (com a busca) | 15/01 |
 | P3 | Início nova: saudação, mini-constelação, cartões em fileira (mascote provisório) | 22/01 |
-| P4 | Mascotes do Gemini, falas e movimentos; escolha no cadastro e tour | 29/01 |
+| P4 | Mascotes do Gemini, falas e movimentos; escolha no cadastro e tour (**SVGs v20 recebidos em 19/12/2026**: `materiais/mascotes-v20/`, 23 oficiais + 25 poses de cada; histórico em `materiais/historico-mascotes-e-lotes-2026-12-19.md`) | 29/01 |
 | P5 | Missões diárias, baú e medalhas; sons e vibração | 05/02 |
 | P6 | Desafio do bimestre (painel + app) e o par astronauta + tatu-bola | 10/02 |
 | P7 | Mapa completo (4 constelações), acabamento, `antes-do-main` e passagem ao `main` | 15/02 |
