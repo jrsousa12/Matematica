@@ -58,6 +58,30 @@ ok(await pressionado('notificacao', 'sim') === 'true', 'depois de reabrir, a not
 ok(await page.evaluate(() => document.documentElement.dataset.letra) === 'grande', 'a letra grande continua');
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'sem rolagem para o lado');
 
+// Repaginação P1c: dois céus. "Céu escuro" é o padrão; "Dia e noite" clareia das 6h às 18h (o teste roda às 10h).
+const ceu = () => page.evaluate(() => ({ marca: document.documentElement.dataset.ceu || null,
+  fundo: getComputedStyle(document.body).backgroundColor, barra: document.querySelector('meta[name="theme-color"]').content }));
+ok(await page.getAttribute('button[data-ceu="escuro"]', 'aria-pressed') === 'true' && (await ceu()).marca === null, 'céu: começa no céu escuro');
+await page.click('button[data-ceu="dia-noite"]');
+const dia = await ceu();
+ok(dia.marca === 'dia' && dia.fundo === 'rgb(143, 211, 255)' && dia.barra === '#8fd3ff', `céu: "Dia e noite" às 10h fica claro (${dia.fundo})`);
+ok(await pref('ceu') === 'dia-noite' && /6h às 18h/.test(await page.textContent('#ceu-explica')), 'céu: escolha guardada e explicada');
+await P.abrir('#/perfil');
+ok((await ceu()).marca === 'dia' && await page.evaluate(() => getComputedStyle(document.querySelector('#conteudo')).color) === 'rgb(10, 14, 51)', 'céu: depois de reabrir, céu claro e texto escuro no Perfil');
+if (process.argv.includes('--fotos')) {
+  for (const rota of ['', '#/mapa', '#/perfil']) {
+    await P.abrir(rota || '#/'); await page.waitForTimeout(300);
+    await page.screenshot({ path: `../ferramentas/saida/fotos-ceu/dia-${rota.slice(2) || 'inicio'}.png`, fullPage: true });
+  }
+}
+await page.clock.setFixedTime(new Date('2027-02-15T19:00:00-03:00'));
+await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+ok((await ceu()).marca === null && (await ceu()).barra === '#0b1240', 'céu: às 19h, ao voltar ao app, o céu fica estrelado');
+await page.clock.setFixedTime(new Date('2027-02-15T10:00:00-03:00'));
+await P.abrir('#/configuracoes');
+await page.click('button[data-ceu="escuro"]');
+ok((await ceu()).marca === null && await pref('ceu') === 'escuro', 'céu: voltar ao céu escuro');
+
 // F1.4 Zerar progresso: aviso, palavra ZERAR, apaga o progresso e mantém os ajustes do aparelho.
 await P.abrir('#/configuracoes');
 await page.click('[data-acao="zerar"]');

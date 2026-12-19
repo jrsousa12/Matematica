@@ -3,6 +3,7 @@
 // Tudo vale só para este aparelho (js/db/preferencias.js). "Visual do app" entra na Etapa 2 (plano do visual V6).
 import { lerPreferencia, gravarPreferencia } from '../db/preferencias.js';
 import { cartaoAjustes, cartaoTema, ligarAjustes, aplicarPreferencias } from './ajustes.js';
+import { cartaoCeu, ligarCartaoCeu } from './ceu-dia.js';
 import { VISUAIS, visualAtual } from './visual.js';
 import { cartoesAparelho, ligarAparelho } from './aparelho.js';
 import { cartaoZerar, ligarZerar } from './zerar.js';
@@ -49,6 +50,7 @@ export async function render(container) {
         <a class="botao botao--secundario botao--compacto" href="#/visual">Escolher visual</a>
       </section>
       ${cartaoTema()}
+      ${cartaoCeu(visualAtual())}
       ${ITENS.map((item) => cartaoItem(item)).join('')}
       ${cartaoVoz()}
       ${vozDisponivel() ? cartaoItem(LER_SOZINHO) : ''}
@@ -59,6 +61,7 @@ export async function render(container) {
       ${versao ? `<p class="pequeno suave grade-2__inteiro" id="versao-app">Versão do app: ${versao}</p>` : ''}
     </div>`;
   ligarAjustes(container);
+  ligarCartaoCeu(container);
   ligarAparelho(container);
   ligarZerar(container);
   ligarCartaoVoz(container);

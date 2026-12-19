@@ -1,0 +1,31 @@
+/* Céu de dia da Constelação (repaginação P1c, 19/12/2026): vale com <html data-visual="ceu" data-ceu="dia">,
+   marca posta por js/ui/ceu-dia.js quando o aluno escolheu "dia e noite" e são entre 6h e 18h.
+   Fica depois de tokens-ceu.css: de dia o céu claro vence os temas da Loja (que voltam à noite).
+   Texto sobre o céu passa a ser escuro (contraste 7 ou mais; destaque 5,5). */
+:root[data-visual="ceu"][data-ceu="dia"] {
+  --ceu-1: #8fd3ff;
+  --ceu-2: #c4ecff;
+  --ceu-3: #fff1d6;
+  --ceu-estrela: rgba(20, 40, 90, 0.35);
+  --ceu-texto: #0a0e33;
+  --ceu-texto-suave: #2c3768;
+  --ceu-destaque: #07506b;
+  --ceu-vidro: rgba(255, 255, 255, 0.55);
+  --ceu-vidro-borda: rgba(10, 14, 51, 0.18);
+  --sombra-ceu: 0 12px 28px rgba(20, 60, 110, 0.22);
+  --barra-fundo: rgba(255, 255, 255, 0.94);
+  --barra-texto: #4a5585;
+  --barra-ativa: #5b2fd0;
+}
+
+/* Sem estrelas: sol no canto e nuvens macias */
+:root[data-visual="ceu"][data-ceu="dia"] :is(body:not(.sem-barra), body:has(.tela-ceu)) {
+  background-image:
+    radial-gradient(circle at 86% 5%, rgba(255, 226, 130, 0.75), rgba(255, 226, 130, 0) 18%),
+    radial-gradient(ellipse 38% 7% at 18% 20%, rgba(255, 255, 255, 0.85), transparent 70%),
+    radial-gradient(ellipse 30% 6% at 74% 42%, rgba(255, 255, 255, 0.7), transparent 70%),
+    radial-gradient(ellipse 42% 8% at 30% 70%, rgba(255, 255, 255, 0.6), transparent 70%),
+    linear-gradient(180deg, var(--ceu-1) 0%, var(--ceu-2) 55%, var(--ceu-3) 100%);
+}
+:root[data-visual="ceu"][data-ceu="dia"] .barra-inferior a[aria-current="page"] { background: rgba(91, 47, 208, 0.12); }
+:root[data-visual="ceu"][data-ceu="dia"] .barra-inferior { border-top-color: rgba(10, 14, 51, 0.12); }

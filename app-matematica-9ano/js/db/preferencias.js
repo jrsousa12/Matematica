@@ -103,6 +103,25 @@ export function gravarTema(valor) {
   return v;
 }
 
+// Céu da Constelação (P1c): 'escuro' (padrão, sempre estrelado) ou 'dia-noite' (claro das 6h às 18h).
+const CHAVE_CEU = chave('mat9_ceu');
+const MODOS_CEU = ['escuro', 'dia-noite']; // os mesmos de js/motor/ceu-hora.js
+
+export function lerCeu() {
+  try {
+    const v = localStorage.getItem(CHAVE_CEU);
+    return MODOS_CEU.includes(v) ? v : 'escuro';
+  } catch (e) {
+    return 'escuro';
+  }
+}
+
+export function gravarCeu(valor) {
+  const v = MODOS_CEU.includes(valor) ? valor : 'escuro';
+  try { localStorage.setItem(CHAVE_CEU, v); } catch (e) { /* vale só nesta visita */ }
+  return v;
+}
+
 // F2.1: nome da voz escolhida para "Ouvir o texto" ('' = a mais natural que o aparelho tiver).
 export function lerNomeVoz() {
   try { return localStorage.getItem(chave('mat9_voz')) || ''; } catch { return ''; }

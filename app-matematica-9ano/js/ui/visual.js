@@ -35,7 +35,8 @@ export function aplicarVisual(visual = visualAtual()) {
   const dados = VISUAIS[visual] || VISUAIS.ceu;
   document.documentElement.dataset.visual = visual;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', dados.corBarra);
+  const dia = visual === 'ceu' && document.documentElement.dataset.ceu === 'dia';
+  if (meta) meta.setAttribute('content', dia ? '#8fd3ff' : dados.corBarra);
   document.querySelectorAll('.barra-inferior a[data-aba]').forEach((a) => {
     const nome = { home: 'inicio', mapa: 'mapa', loja: 'loja', perfil: 'perfil' }[a.dataset.aba];
     const velho = a.querySelector('svg');

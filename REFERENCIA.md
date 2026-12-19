@@ -151,6 +151,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 - **Repaginação P1b, contorno A (19/12/2026, app 1.46.2):** na Constelação, "degrau" (contorno de 3 px + sombra sólida) só em botões, alternativas, teclas e fases (`.trilha__item`). Cartões (`.card`, `.lousa`, `.indicador`, `.badge`, `.modal`, `.figurinha`, `.trofeu-card`) sem contorno escuro e com `--sombra` macia (desfocada); no escuro ganham borda fina `--card-borda`. Correção (`.feedback`) mantém a borda colorida de 3 px (verde/coral), sem degrau. Campos e visor: borda de 2 px `--campo-borda` (contraste 3,5, mínimo para peça de formulário). Cartão da missão no céu: `--sombra-ceu`. Teste: `e2e-ceu.mjs` ("contorno A").
 
+- **Repaginação P1c, dois céus (19/12/2026, app 1.47.0):** preferência `mat9_ceu` (`lerCeu`/`gravarCeu` em `js/db/preferencias.js`): `escuro` (padrão, sempre estrelado) ou `dia-noite`. `ceuDoMomento` (`js/motor/ceu-hora.js`) diz `dia` das 6h às 17h59 (hora do aparelho). `js/ui/ceu-dia.js` põe `<html data-ceu="dia">`, troca a cor da barra do navegador (`#8fd3ff`), confere a hora a cada minuto e ao voltar ao app, e tem o cartão "Céu" de Configurações (só no visual Constelação). Cores do dia em `css/ceu-dia.css` (carregado depois dos tokens: de dia vence os temas da Loja, que voltam à noite); texto sobre o céu fica escuro (contraste 7+). O modo escuro da folha (tema) continua independente. A pergunta no cadastro entra com a P4. Testes: `tests/motor-ceu-hora.test.mjs` e `e2e-configuracoes.mjs` ("céu"; com `--fotos` grava `fotos-ceu/dia-*.png`).
+
 ## Formato do conteúdo (o que `seed.js` espera)
 
 `js/data/blocos.json`
