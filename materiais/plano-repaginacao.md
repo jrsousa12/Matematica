@@ -99,3 +99,7 @@ Cada parte: prancha → aprovação → código no app de teste → testes. Data
 | P7 | Mapa completo (4 constelações), acabamento, `antes-do-main` e passagem ao `main` | 15/02 |
 
 Risco: a tela da Questão e da Correção não cabe com folga; entra depois da P3 se sobrar tempo, senão logo após o início das aulas (só acabamento).
+
+## Calendário aprovado (19/12/2026)
+
+- **Prancha 2 da Início** (mini-constelação, dois céus lado a lado, tatu-bola e astronauta provisórios, par do desafio): https://claude.ai/artifact/MyZdZniTpt7EXhtoeGtpFd. Aguardando o professor.
