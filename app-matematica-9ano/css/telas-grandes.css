@@ -58,18 +58,6 @@
 
 /* ---- V5b: telas de cartões (Início, Mapa, Habilidade, Perfil) ---- */
 @media (min-width: 700px) {
-  /* Início: a lousa em cima e a fileira "Para hoje" vira grade de 2 colunas, sem arrastar */
-  .fileira {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--esp-4);
-    align-items: start;
-    overflow: visible;
-    scroll-snap-type: none;
-  }
-  .fileira__item { flex: none; }
-  .fileira__dica { display: none; }
-
   /* Habilidade e Perfil: cartões em 2 colunas; grade-2__inteiro ocupa a linha toda */
   .grade-2 {
     display: grid;

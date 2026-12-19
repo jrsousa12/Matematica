@@ -69,38 +69,6 @@
 :root[data-visual="ceu"] .barra-inferior a:not([aria-current="page"]) svg { opacity: 0.78; }
 
 /* ---------- Lousa do Início ---------- */
-:root[data-visual="ceu"] .lousa__avatar {
-  border: var(--borda-peca) solid var(--cor-contorno);
-  box-shadow: 0 3px 0 var(--cor-contorno);
-}
-:root[data-visual="ceu"] .selos .selo {
-  background: var(--ceu-vidro);
-  border: 2px solid var(--ceu-vidro-borda);
-}
-:root[data-visual="ceu"] .lousa__nivel .linha--entre { align-items: center; }
-:root[data-visual="ceu"] .lousa__nivel .linha--entre strong {
-  background: rgba(94, 240, 255, 0.14);
-  border: 1.5px solid var(--ceu-vidro-borda);
-  border-radius: 999px;
-  padding: 2px 10px;
-  color: var(--ceu-destaque);
-  font-family: var(--fonte-titulo);
-  font-weight: var(--peso-titulo);
-  letter-spacing: 0.02em;
-}
-:root[data-visual="ceu"] .lousa .barra-progresso {
-  height: 12px;
-  border: 2px solid var(--cor-contorno);
-}
-:root[data-visual="ceu"] .lousa__missao {
-  border: 2px solid var(--ceu-vidro-borda);
-  box-shadow: var(--sombra-ceu);
-}
-:root[data-visual="ceu"] .lousa__missao:has(.botao--claro) {
-  border-style: dashed;
-  background: rgba(255, 255, 255, 0.06);
-  box-shadow: none;
-}
 
 /* ---------- "Degrau" só nos botões e nas fases; cartões com sombra macia ---------- */
 :root[data-visual="ceu"] :focus-visible { outline-color: var(--cor-foco); outline-width: 4px; }
@@ -117,18 +85,13 @@
   transform: translateY(4px);
   box-shadow: 0 1px 0 var(--cor-contorno);
 }
-:root[data-visual="ceu"] .botao--secundario,
-:root[data-visual="ceu"] .botao--claro {
-  background: var(--botao-2-fundo);
-  color: var(--botao-2-texto);
-}
 :root[data-visual="ceu"] .botao--fantasma {
   border-color: transparent;
   box-shadow: none;
   color: var(--cor-primaria);
 }
 
-:root[data-visual="ceu"] :is(.card, .lousa, .indicador, .badge, .modal, .figurinha, .trofeu-card) {
+:root[data-visual="ceu"] :is(.card, .indicador, .badge, .modal, .figurinha, .trofeu-card) {
   border: 1px solid var(--card-borda);
   box-shadow: var(--sombra);
 }

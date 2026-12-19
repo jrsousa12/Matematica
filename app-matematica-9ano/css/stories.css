@@ -4,10 +4,10 @@
 .stories::-webkit-scrollbar { display: none; }
 .stories:empty { display: none; }
 .story {
-  flex: none; width: 84px; display: grid; justify-items: center; gap: 5px; padding: 0; border: 0; background: none;
+  flex: none; width: 96px; display: grid; justify-items: center; gap: 5px; padding: 0; border: 0; background: none;
   font: inherit; color: var(--ceu-texto); cursor: pointer; scroll-snap-align: start;
 }
-.story__rotulo { font-size: 0.8125rem; font-weight: 700; line-height: 1.15; text-align: center; overflow-wrap: anywhere; }
+.story__rotulo { font-size: 0.8125rem; font-weight: 700; line-height: 1.15; text-align: center; overflow-wrap: break-word; }
 .story__anel { display: block; width: 64px; height: 64px; padding: 3px; border-radius: 50%; background: var(--story-anel); }
 .story--acao .story__anel, .story__anel--acao { background: var(--story-anel-acao); }
 .story--visto .story__anel { background: var(--story-anel-visto); }

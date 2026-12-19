@@ -61,7 +61,7 @@ await A.abrir('#/configuracoes');
 if (FOTOS) {
   await A.page.evaluate(() => scrollTo(0, 0));
   await A.page.screenshot({ path: `${PASTA}celular-perfil-letra-muito-grande-topo.png` });
-  await A.page.locator('.opcoes-letra').scrollIntoViewIfNeeded();
+  await A.page.locator('.opcoes-letra').first().scrollIntoViewIfNeeded();
   await A.page.screenshot({ path: `${PASTA}celular-perfil-letra-muito-grande-ajuste.png` });
 }
 await A.page.click('.opcoes-letra [data-letra="normal"]');
