@@ -4,6 +4,7 @@
 import { lerPreferencia, gravarPreferencia, visuaisLiberados } from '../db/preferencias.js';
 import { cartaoAjustes, cartaoTema, ligarAjustes, aplicarPreferencias } from './ajustes.js';
 import { cartaoCeu, ligarCartaoCeu } from './ceu-dia.js';
+import { cartaoAparencia, ligarCartaoAparencia } from './aparencia.js';
 import { cartaoModoLeve, ligarModoLeve } from './modo-leve.js';
 import { VISUAIS, visualAtual } from './visual.js';
 import { cartoesAparelho, ligarAparelho } from './aparelho.js';
@@ -52,6 +53,7 @@ export async function render(container) {
       </section>` : ''}
       ${cartaoTema()}
       ${cartaoCeu(visualAtual())}
+      ${cartaoAparencia()}
       ${ITENS.map((item) => cartaoItem(item)).join('')}
       ${cartaoModoLeve()}
       ${cartaoVoz()}
@@ -64,6 +66,7 @@ export async function render(container) {
     </div>`;
   ligarAjustes(container);
   ligarCartaoCeu(container);
+  ligarCartaoAparencia(container);
   ligarModoLeve(container);
   ligarAparelho(container);
   ligarZerar(container);

@@ -154,7 +154,7 @@ Base: decisão de 19/12/2026, o **astronauta é o mascote principal, sem escolha
 | :--- | :--- | :--- |
 | P4a | Motor das falas (`js/motor/falas.js`): pose e frase de cada momento (abertura, saudação, acerto, erro, resultado, missão feita, prova perto, sem liberação); ficha das frases para o professor revisar. Sem mudança visível. | ✅ 19/12/2026 (app 2.1.0; frases aguardando revisão em `materiais/lotes/falas-astronauta.md`) |
 | P4b | Astronauta desenhado dentro da página (`js/ui/mascote.js`, ids únicos por cópia; as cores de pele e cabelo entram na P4c), respira e pisca (para no modo leve e com "reduzir movimento"); balão da Início com a saudação. As 7 poses oficiais em `icons/mascotes/` e no `sw.js`. | ✅ 19/12/2026 (app 2.2.0) |
-| P4c | Cadastro em 3 passos (passo 3: pele, cabelo e céu) e tour contado pelo astronauta; aparência também em Configurações. | aguardando |
+| P4c | Cadastro em 3 passos (passo 3: pele, cabelo e céu) e tour contado pelo astronauta; aparência também em Configurações. | ✅ 19/12/2026 (app 2.3.0; prévia aprovada https://claude.ai/artifact/NJPuUvoLGYeVmZybGo9Wda) |
 | P4d | Correção (pequeno, fala curta; nunca no simulado) e Resultado (comemorando 6+, pensando 3 a 5, consolando abaixo de 3). Fotos claro e escuro. | aguardando |
 
 **Decidido (19/12/2026, tudo A):** (1) aparência: A pele (5) e cabelo (4) escolhidos pelo aluno, B igual para todos; (2) céu no cadastro: A passo 3, B só em Configurações; (3) correção: A astronauta com fala curta, B só no Resultado; (4) balão da Início: A some em 5 s e volta ao tocar no astronauta, B fixo; (5) falas: A 3 a 5 por momento, uma por dia, B uma fixa; (6) poses: A só as 7 oficiais (~105 KB, guardadas para usar sem internet), B somar poses da biblioteca de 25 no tour.

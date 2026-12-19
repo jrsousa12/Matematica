@@ -25,7 +25,7 @@ await page.reload(); await page.waitForTimeout(1500);
 ok((await page.locator('#nome').count()) === 1, 'abre sem internet (tela de cadastro)');
 await page.click('#continuar');
 await page.fill('#nome', 'Aluno Offline');
-await page.check('input[name=aceite]'); await page.click('button[type=submit]');
+await page.check('input[name=aceite]'); await page.click('button[type=submit]'); await page.click('#comecar');
 await page.waitForTimeout(1000);
 ok((await page.locator('#tour-proximo').count()) === 1, 'cadastro offline abre o tour');
 for (let i = 0; i < 3; i++) await page.click('#tour-proximo');

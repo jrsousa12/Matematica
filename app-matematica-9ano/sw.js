@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.2.0';
+const VERSAO = 'mat9-v2.3.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -32,7 +32,7 @@ const ARQUIVOS = [
   'css/base.css',
   'css/componentes.css',
   'css/telas.css',
-  'css/inicio.css', 'icons/mascotes/astronauta-flutuando.svg', 'icons/mascotes/astronauta-acenando.svg', 'icons/mascotes/astronauta-comemorando.svg', 'icons/mascotes/astronauta-consolando.svg', 'icons/mascotes/astronauta-feliz.svg', 'icons/mascotes/astronauta-neutro.svg', 'icons/mascotes/astronauta-pensando.svg', 'css/mascote.css', 'js/motor/mascote.js', 'js/ui/mascote.js', 'js/ui/home-mascote.js', 'js/ui/trilha.js', 'js/ui/trilha-folha.js', 'css/trilha.css', 'css/stories.css', 'js/ui/stories.js', 'js/ui/stories-icones.js', 'js/ui/home-acoes.js', 'js/motor/continuar.js', 'js/motor/trilha.js', 'js/motor/stories.js', 'js/motor/falas.js', 'js/data/falas.json',
+  'css/inicio.css', 'icons/mascotes/astronauta-flutuando.svg', 'icons/mascotes/astronauta-acenando.svg', 'icons/mascotes/astronauta-comemorando.svg', 'icons/mascotes/astronauta-consolando.svg', 'icons/mascotes/astronauta-feliz.svg', 'icons/mascotes/astronauta-neutro.svg', 'icons/mascotes/astronauta-pensando.svg', 'css/mascote.css', 'css/aparencia.css', 'js/motor/aparencia.js', 'js/motor/tour.js', 'js/db/aparencia.js', 'js/ui/aparencia.js', 'js/motor/mascote.js', 'js/ui/mascote.js', 'js/ui/home-mascote.js', 'js/ui/trilha.js', 'js/ui/trilha-folha.js', 'css/trilha.css', 'css/stories.css', 'js/ui/stories.js', 'js/ui/stories-icones.js', 'js/ui/home-acoes.js', 'js/motor/continuar.js', 'js/motor/trilha.js', 'js/motor/stories.js', 'js/motor/falas.js', 'js/data/falas.json',
   'css/questao.css',
   'css/licao.css',
   'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',

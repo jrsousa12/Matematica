@@ -2,6 +2,8 @@
 // cola no HTML com ids próprios e deixa o CSS (css/mascote.css) fazê-lo respirar e piscar.
 
 import { NOME_POSE, prepararSvg } from '../motor/mascote.js';
+import { estiloDaAparencia } from '../motor/aparencia.js';
+import { lerAparencia } from '../db/aparencia.js';
 
 const lidos = new Map();
 let contador = 0;
@@ -15,9 +17,10 @@ export function carregarPose(pose) {
   return lidos.get(pose);
 }
 
-// Texto do SVG já lido -> HTML do astronauta. Sem SVG (falha de rede), devolve '' e a tela fica sem ele.
-export function htmlMascote(texto, classe = '') {
+// Texto do SVG já lido -> HTML do astronauta, com a pele e o cabelo escolhidos (P4c; aparencia = a do aluno, se não vier outra).
+// Sem SVG (falha de rede), devolve '' e a tela fica sem ele.
+export function htmlMascote(texto, classe = '', aparencia = lerAparencia()) {
   if (!texto) return '';
   contador += 1;
-  return `<span class="mascote ${classe}">${prepararSvg(texto, `m${contador}`)}</span>`;
+  return `<span class="mascote ${classe}" style="${estiloDaAparencia(aparencia)}">${prepararSvg(texto, `m${contador}`)}</span>`;
 }

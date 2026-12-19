@@ -68,6 +68,7 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
     if (await page.locator('#continuar:visible').count()) await page.click('#continuar');
     await page.fill('#nome', nome);
     await page.check('input[name=aceite]'); await page.click('button[type=submit]');
+    await page.click('#comecar'); // passo 3 (aparência e céu): o que já vem marcado serve
     await page.waitForTimeout(500);
     if (await page.locator('#pular-tour').count()) { await page.click('#pular-tour'); await page.waitForTimeout(400); }
   };

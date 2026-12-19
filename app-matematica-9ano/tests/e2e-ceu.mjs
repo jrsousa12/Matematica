@@ -23,7 +23,7 @@ async function pessoa(esquema) {
   return { A, habs };
 }
 
-// ---- Abertura, cadastro em 2 passos e tour (V6.9)
+// ---- Abertura, cadastro em 3 passos e tour contado pelo astronauta (V6.9, P4c)
 {
   const N = await novaPessoa(browser, '2027-02-15');
   const { page } = N;
@@ -32,15 +32,43 @@ async function pessoa(esquema) {
   ok(await page.locator('#nome:visible').count() === 0, 'cadastro: passo 1 mostra o aviso, sem o nome');
   if (FOTOS) await page.screenshot({ path: `${PASTA}light-abertura.png`, fullPage: true });
   await page.click('#continuar');
-  ok(await page.locator('#nome:visible').count() === 1 && /Passo 2 de 2/.test(await page.locator('#passo').innerText()), 'cadastro: passo 2 pede o nome');
+  ok(await page.locator('#nome:visible').count() === 1 && /Passo 2 de 3/.test(await page.locator('#passo').innerText()), 'cadastro: passo 2 pede o nome');
+  await page.click('button[type=submit]');
+  ok(await page.locator('#passo-3:visible').count() === 0, 'cadastro: sem nome e sem aceite não passa ao passo 3');
   await page.fill('#nome', 'Aluna Nova'); await page.check('input[name=aceite]'); await page.click('button[type=submit]');
+  await page.waitForSelector('#passo-3:visible');
+  ok(/Passo 3 de 3/.test(await page.locator('#passo').innerText()), 'cadastro: passo 3 é o último');
+  ok((await N.ler('perfil')).length === 0, 'cadastro: o perfil só nasce no "Começar" do passo 3');
+  await page.waitForSelector('#passo-3 .mascote');
+  const corDe = (cls) => page.$eval(`#passo-3 .mascote .${cls}`, (e) => getComputedStyle(e).fill);
+  ok(await corDe('pele') === 'rgb(168, 104, 63)' && await corDe('cabelo') === 'rgb(26, 15, 5)', 'passo 3: astronauta nasce moreno de cabelo preto (o desenho original)');
+  ok(await page.locator('#passo-3 [data-apar=pele]').count() === 5 && await page.locator('#passo-3 [data-apar=cabelo]').count() === 4, 'passo 3: 5 tons de pele e 4 cores de cabelo');
+  await page.click('#passo-3 [aria-label="Pele escura"]'); await page.click('#passo-3 [aria-label="Cabelo ruivo"]');
+  ok(await corDe('pele') === 'rgb(74, 44, 26)' && await corDe('cabelo') === 'rgb(181, 72, 42)', 'passo 3: tocar na cor repinta o astronauta na hora');
+  ok(await page.locator('#passo-3 [aria-label="Pele escura"][aria-pressed=true]').count() === 1, 'passo 3: a cor escolhida fica marcada');
+  await page.click('#passo-3 [data-ceu-cad="dia-noite"]');
+  ok(await page.evaluate(() => localStorage.getItem([...Object.keys(localStorage)].find((k) => k.endsWith('mat9_ceu')))) === 'dia-noite', 'passo 3: o céu escolhido fica guardado');
+  await page.click('#voltar-passo-2');
+  ok(await page.locator('#nome').inputValue() === 'Aluna Nova', 'passo 3: Voltar mantém o nome digitado');
+  await page.click('button[type=submit]'); await page.waitForSelector('#passo-3:visible');
+  await page.click('#passo-3 [data-ceu-cad="escuro"]');
+  if (FOTOS) await page.screenshot({ path: `${PASTA}light-cadastro-aparencia.png`, fullPage: true });
+  await page.evaluate(() => { document.querySelector('#nome').value = ''; }); // nome some depois de validado: volta ao passo 2, sem perfil
+  await page.click('#comecar'); await page.waitForSelector('#nome:visible');
+  ok(await page.locator('#nome:visible').count() === 1 && /Passo 2 de 3/.test(await page.locator('#passo').innerText()) && (await N.ler('perfil')).length === 0,
+    'cadastro: se o nome falhar no "Começar", volta ao passo 2 sem criar o perfil');
+  await page.fill('#nome', 'Aluna Nova'); await page.click('button[type=submit]'); await page.waitForSelector('#passo-3:visible');
+  await page.click('#comecar');
   await page.waitForSelector('#tour-proximo');
-  ok(await page.locator('.tour h1').innerText() === 'O céu é o seu ano', 'tour: 1ª tela é o céu');
+  ok(/Oi, Aluna!/.test(await page.locator('.tour h1').innerText()) && await page.locator('.tour .mascote').count() === 1, 'tour: 1ª tela é o astronauta chamando a aluna pelo nome');
+  ok(await page.$eval('.tour .mascote .pele', (e) => getComputedStyle(e).fill) === 'rgb(74, 44, 26)', 'tour: o astronauta usa a aparência escolhida');
   const letra = await page.evaluate(async () => { await document.fonts.ready; const h = getComputedStyle(document.querySelector('.tour h1'));
     return { familia: h.fontFamily, peso: h.fontWeight, carregada: [...document.fonts].some((f) => f.family.replace(/"/g, '') === 'Baloo 2' && f.status === 'loaded') }; });
   ok(/^"?Baloo 2"?,/.test(letra.familia) && letra.peso === '800' && letra.carregada, `letras B: título em Baloo 2 800, de dentro do app (${letra.familia} ${letra.peso})`);
   if (FOTOS) await page.screenshot({ path: `${PASTA}light-tour.png`, fullPage: true });
-  await page.click('#tour-proximo'); await page.click('#tour-proximo');
+  await page.click('#tour-proximo');
+  ok(await page.locator('.tour h1').innerText() === 'Uma missão por dia', 'tour: 2ª tela é a missão');
+  await page.click('#tour-proximo');
   ok(await page.locator('#pular-tour').count() === 0 && (await page.locator('#tour-proximo').innerText()).includes('Começar'), 'tour: 3ª tela termina com "Começar"');
   await page.click('#tour-proximo'); await page.waitForTimeout(500);
   ok(await page.locator('[data-acao=missao]').count() === 1, 'tour leva ao Início');

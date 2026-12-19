@@ -126,6 +126,18 @@ await P.abrir('#/configuracoes');
 await page.click('[data-pref="contraste"][data-valor="nao"]');
 await page.click('[data-pref="animacoes"][data-valor="sim"]');
 ok(await marca('contraste') === null && await marca('animacoes') === null, 'ligar de novo tira as marcas');
+// P4c: aparência do astronauta (pele e cabelo) em Configurações, guardada no aparelho.
+await P.abrir('#/configuracoes'); await page.waitForSelector('#titulo-aparencia');
+await page.waitForSelector('[data-apar-previa] .mascote');
+const corAstro = (cls) => page.$eval(`[data-apar-previa] .mascote .${cls}`, (e) => getComputedStyle(e).fill);
+ok(await corAstro('pele') === 'rgb(168, 104, 63)', 'aparência: o cartão mostra o astronauta com a pele de hoje');
+await page.click('[data-apar=pele][aria-label="Pele muito clara"]'); await page.click('[data-apar=cabelo][aria-label="Cabelo loiro"]');
+ok(await corAstro('pele') === 'rgb(243, 210, 179)' && await corAstro('cabelo') === 'rgb(217, 164, 65)', 'aparência: tocar na cor repinta o astronauta');
+await P.abrir('#/configuracoes'); await page.waitForSelector('[data-apar-previa] .mascote');
+ok(await page.getAttribute('[data-apar=pele][aria-label="Pele muito clara"]', 'aria-pressed') === 'true' && await corAstro('cabelo') === 'rgb(217, 164, 65)', 'aparência: a escolha continua depois de reabrir');
+await P.abrir('#/home'); await page.waitForSelector('.trilha-mascote .mascote');
+ok(await page.$eval('.trilha-mascote .mascote .pele', (e) => getComputedStyle(e).fill) === 'rgb(243, 210, 179)', 'aparência: o astronauta da Início usa a escolha');
+await P.abrir('#/configuracoes'); await page.waitForSelector('#titulo-aparencia');
 await page.click('a:has-text("Voltar ao Perfil")');
 await page.waitForSelector('#exportar');
 ok(page.url().endsWith('#/perfil'), '"Voltar ao Perfil" funciona');
