@@ -326,3 +326,6 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ### Stories da Início (P3f, 19/12/2026)
 - `js/motor/stories.js`: `montarStories(r, ctx)` devolve a fileira do dia. Instalar sempre primeiro; os demais giram por dia (`numeroDoDia(dia) % total`); os vistos hoje vão para o fim; anel vermelho (`acao: true`) só marca. Slide dura 10 s (tela, P3g).
 - Vistos do dia: `mat9_stories_vistos` em localStorage (`lerStoriesVistos`/`gravarStoriesVistos` em `js/db/preferencias.js`), só do dia, fora do backup e da exportação.
+
+### Mascote principal: astronauta (decisão de 19/12/2026)
+- O **astronauta** é o mascote principal do app. O **pet** (tatu-bola, bichinho de estimação) vem no futuro; o tatu-bola provisório da trilha sai quando o astronauta entrar. Substitui a escolha "tatu-bola ou astronauta" da P4 e o código/desafio que liberava o par. Poses em `materiais/mascotes-v20/poses-25-astronauta/`.
