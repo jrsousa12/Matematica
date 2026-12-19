@@ -88,6 +88,10 @@ test('defeitos plantados: cada conferidor acusa o seu', () => {
 });
 
 test('lote com mais da metade da habilidade vinda de variação ganha aviso', () => {
+  // o aviso conta o banco e os rascunhos da habilidade: na cópia, a 9N1.2 fica com 5 questões e sem rascunho (o teste não depende do tamanho do banco)
+  cx.apagar('conteudo-2027/rascunho/pacote-1912-9N1.2.json');
+  const banco = JSON.parse(cx.ler('conteudo-2027/questoes/9N1.2.json'));
+  cx.escrever('conteudo-2027/questoes/9N1.2.json', JSON.stringify(Array.isArray(banco) ? banco.slice(0, 5) : { ...banco, questoes: banco.questoes.slice(0, 5) }, null, 2));
   assert.equal(cx.rodar(['ferramentas/gerar-variacoes.mjs', '--modelo', 'compor-decimal', '--quantidade', '12', '--semente', '3', '--lote', 'caixa-v1']).status, 0);
   const r = cx.rodar(['ferramentas/gerar-variacoes.mjs', '--modelo', 'valor-posicional-decimal', '--quantidade', '12', '--semente', '3', '--lote', 'caixa-v2']);
   assert.match(r.saida + cx.ler('materiais/lotes/caixa-v2.md'), /viriam de variação \(mais da metade\)/);
