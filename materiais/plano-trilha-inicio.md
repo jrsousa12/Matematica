@@ -51,7 +51,7 @@ O story do **mascote** (frase do momento, dica) entra na P4, junto com a escolha
 
 | Passo | O quê | Testes | Modelo |
 | :--- | :--- | :--- | :--- |
-| P3d | **Motor da trilha** (`js/motor/trilha.js`): lista de nós com estado, posição em S, cabeçalhos e recolhimento de bimestres, bolinha de agora. Só regra, sem tela. | `motor-trilha.test.mjs` (estados, S, bimestre sem liberação, tudo dominado, fechados) | Sonnet |
+| P3d ✅ 19/12/2026 (app 1.57.0) | **Motor da trilha** (`js/motor/trilha.js`): lista de nós com estado, posição em S, cabeçalhos e recolhimento de bimestres, bolinha de agora. Só regra, sem tela. | `motor-trilha.test.mjs` (estados, S, bimestre sem liberação, tudo dominado, fechados) | Sonnet |
 | P3e | **Trilha na tela** (`js/ui/trilha.js`, `css/trilha.css`): bolinhas, balão, tatu, folha de toque, rolagem até a de agora, estrelas do fundo; Início passa a ser barra + faixa + trilha (stories ainda não); a lousa, a mini-constelação e a fileira saem. Tablet e computador: trilha numa coluna central de até 520 px, com a folha ao lado em vez de embaixo. | `e2e-trilha.mjs` (estados, S medido pelas posições, toque, folha, fechada, rolagem, tablet), `e2e-inicio-velocidade.mjs` com 17 bolinhas, ajuste de `e2e-abas`, `e2e-telas`, `e2e-telas-grandes`, `e2e-simulado` | Sonnet |
 | P3f | **Stories, motor** (`js/motor/stories.js`): quais stories existem hoje, ordem (ação primeiro), slides, vistos do dia. | `motor-stories.test.mjs` (cada story com e sem dado, ordem, visto por dia, dia novo) | Sonnet |
 | P3g | **Stories, tela** (`js/ui/stories.js`, `css/stories.css`): fileira e visor (barrinhas, avanço, toque, segurar, fechar, teclado, foco, movimento reduzido). | `e2e-stories.mjs` (abrir, avançar e voltar, tempo com relógio falso, pausa, fechar, visto e dia novo, anel vermelho, ação do fim leva certo, "reduzir movimento"), ajuste de `e2e-aparelho` e `e2e-visuais` (instalar e visual novo agora são stories) | Sonnet |
@@ -59,7 +59,7 @@ O story do **mascote** (frase do momento, dica) entra na P4, junto com a escolha
 
 Versões previstas: 1.57.0 (P3d, só motor, sem mudança visível), 1.58.0, 1.59.0, 1.60.0, 1.61.0. Cada passo sobe `content_version` e `VERSAO` e vai ao `teste` com a publicação disparada.
 
-## Decidir (recomendo A em todas)
+## Decidir (professor respondeu "tudo A" em 19/12/2026)
 
 1. **Quantos bimestres aparecem:** A) só o atual aberto, os outros recolhidos em faixas. B) Todos empilhados (trilha de ~50 bolinhas, pesada).
 2. **Toque na bolinha:** A) abre a folha com o resumo e o botão. B) Vai direto para a habilidade (a de agora inicia a missão).
