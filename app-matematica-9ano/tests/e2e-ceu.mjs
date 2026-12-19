@@ -36,6 +36,9 @@ async function pessoa(esquema) {
   await page.fill('#nome', 'Aluna Nova'); await page.check('input[name=aceite]'); await page.click('button[type=submit]');
   await page.waitForSelector('#tour-proximo');
   ok(await page.locator('.tour h1').innerText() === 'O céu é o seu ano', 'tour: 1ª tela é o céu');
+  const letra = await page.evaluate(async () => { await document.fonts.ready; const h = getComputedStyle(document.querySelector('.tour h1'));
+    return { familia: h.fontFamily, peso: h.fontWeight, carregada: [...document.fonts].some((f) => f.family.replace(/"/g, '') === 'Baloo 2' && f.status === 'loaded') }; });
+  ok(/^"?Baloo 2"?,/.test(letra.familia) && letra.peso === '800' && letra.carregada, `letras B: título em Baloo 2 800, de dentro do app (${letra.familia} ${letra.peso})`);
   if (FOTOS) await page.screenshot({ path: `${PASTA}light-tour.png`, fullPage: true });
   await page.click('#tour-proximo'); await page.click('#tour-proximo');
   ok(await page.locator('#pular-tour').count() === 0 && (await page.locator('#tour-proximo').innerText()).includes('Começar'), 'tour: 3ª tela termina com "Começar"');

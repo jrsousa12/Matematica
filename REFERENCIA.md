@@ -147,6 +147,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 - **Unidade com barra nas alternativas (17/12/2026):** `valorAlternativa` (`ferramentas/calculo/racional.mjs`) tira "km/h" e "m/s" do fim antes de ler o número; antes, "80 km/h" era lido como conta e a questão falhava no `conferir-calculo`.
 - **Lições em rascunho fora da leitura de questões (17/12/2026):** `lerRascunhos` (`ferramentas/lote/gravar.mjs`) pula `licao-*.json`. Teste que precisa de rascunho cria o seu na caixa; não depender de rascunho real (some quando o professor aprova).
 
+- **Repaginação P1a, letras B (19/12/2026, app 1.46.1):** só a Constelação troca a letra dos títulos para **Baloo 2** peso 800 (`fontes/baloo-2.woff2`, variável 400 a 800, só o subconjunto latino do Google Fonts, com × ÷ −; licença `fontes/OFL-baloo-2.txt`). Lilita One fica no app porque o Caderno e o Arquipélago (só no tester) ainda a usam. Toda regra com `var(--fonte-titulo)` precisa de `font-weight: var(--peso-titulo)` (a Lilita só tinha 400, a Baloo 2 a 400 fica fina). Teste: `e2e-ceu.mjs` ("letras B").
+
 ## Formato do conteúdo (o que `seed.js` espera)
 
 `js/data/blocos.json`

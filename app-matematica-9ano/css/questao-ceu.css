@@ -40,7 +40,7 @@
 :root[data-visual="ceu"] .alternativa--errada { animation: treme 0.3s ease-in-out; }
 @keyframes treme { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
 
-/* XP em prêmio: Lilita One grande e roxo */
+/* XP em prêmio: letra de título grande e roxo */
 :root[data-visual="ceu"] .feedback__xp { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); color: var(--cor-xp); animation: xp-sobe 0.5s ease-out; }
 @keyframes xp-sobe { from { transform: translateY(8px) scale(0.8); opacity: 0; } to { transform: none; opacity: 1; } }
 

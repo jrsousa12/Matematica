@@ -38,7 +38,7 @@ O céu escuro fica em volta (Início, Mapa, Perfil, Loja); enunciados, contas e 
 
 ## Letras (arquivos dentro do app, licença livre OFL, baixar de fonts.gstatic.com na V6.2)
 
-- **Lilita One:** títulos, botões e números de prêmio (+10 XP).
+- **Baloo 2 (peso 800, desde 19/12/2026, letras B da repaginação; antes Lilita One):** títulos, botões e números de prêmio (+10 XP).
 - **Lexend** 400/500/600/700: enunciados, explicações e contas (feita para leitura fluente).
 - Tamanhos (antes da escala de tela e do ajuste de letra): prêmio 44, título 28, botão 22, enunciado 17,
   texto 15, legenda 13 (nunca menor). Frações sempre empilhadas.

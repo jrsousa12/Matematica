@@ -123,7 +123,7 @@
 
 /* Treino relâmpago (F5.4/F5.5): tempo, barra e botão Pausar acima da questão */
 .relogio { display: flex; align-items: center; gap: var(--esp-3); }
-.relogio__tempo { font-family: var(--fonte-titulo); font-size: 1.4rem; min-width: 3.2rem; }
+.relogio__tempo { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 1.4rem; min-width: 3.2rem; }
 .relogio .barra-progresso { flex: 1; }
 
 /* Festa (F7.1) e acertos seguidos (F7.2) */

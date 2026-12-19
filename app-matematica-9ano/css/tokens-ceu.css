@@ -5,8 +5,8 @@
    e tokens-ilhas.css, com os mesmos nomes. */
 :root[data-visual="ceu"] {
   --fonte: "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --fonte-titulo: "Lilita One", "Lexend", system-ui, sans-serif;
-  --peso-titulo: 400;
+  --fonte-titulo: "Baloo 2", "Lexend", system-ui, sans-serif;
+  --peso-titulo: 800;
 
   /* céu (não muda no modo escuro) */
   --ceu-1: #0b1240;

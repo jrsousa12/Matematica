@@ -104,3 +104,13 @@ Risco: a tela da Questão e da Correção não cabe com folga; entra depois da P
 
 - **Prancha 2 da Início** (mini-constelação, dois céus lado a lado, tatu-bola e astronauta provisórios, par do desafio): https://claude.ai/artifact/MyZdZniTpt7EXhtoeGtpFd. Aguardando o professor.
 - **Prancha 2 aprovada (19/12/2026).** Pedido dos mascotes ao Gemini pronto: `materiais/pedidos-gemini/mascotes.md` + `mascotes-rascunho.png` (23 SVG: 7 poses de cada, 8 acessórios e o par; sem limite de peso, decisão de 19/12/2026). Astronauta com pele e cabelo trocáveis pelo app (`class="pele"`/`"cabelo"`): o aluno poderá escolher a aparência.
+
+## P1 em passos (19/12/2026)
+
+| Passo | O quê | Situação |
+| :--- | :--- | :--- |
+| P1a | Letras B: Baloo 2 nos títulos da Constelação, dentro do app | ✅ 19/12/2026 (app 1.46.1) |
+| P1b | Degrau só nos botões e nas fases; cartões sem contorno, com sombra macia | a fazer |
+| P1c | Dois céus ("céu escuro" e "dia e noite") e a escolha em Configurações (no cadastro entra com a P4) | a fazer, decidir horário do "dia" |
+| P1d | Corte automático de animação (celular lento ou "reduzir movimento") | a fazer |
+| P1e | Caderno e Arquipélago só no app de teste; passagem segura de quem usa | a fazer |

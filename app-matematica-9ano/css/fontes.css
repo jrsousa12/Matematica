@@ -15,3 +15,12 @@
   font-display: swap;
   src: url("../fontes/lilita-one.woff2") format("woff2");
 }
+
+/* Baloo 2: títulos da Constelação repaginada (letras B, decisão de 18/12/2026). Variável, pesos 400 a 800. */
+@font-face {
+  font-family: "Baloo 2";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("../fontes/baloo-2.woff2") format("woff2");
+}

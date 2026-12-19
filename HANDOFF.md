@@ -26,6 +26,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 ## Próximos passos (só o que está aberto)
 
+**Repaginação P1a feita (19/12/2026), app 1.46.1: letras B.** Títulos, botões e números de prêmio da Constelação em **Baloo 2** peso 800, guardada no app (`fontes/baloo-2.woff2`). Caderno e Arquipélago seguem com Lilita One. Teste novo em `e2e-ceu.mjs`. Enviado ao `teste`. **Próximo: P1b** (degrau só nos botões; cartões com sombra macia). Passos da P1 em `materiais/plano-repaginacao.md`, "P1 em passos".
+
 **Feito (18/12/2026), versão 1.44.8:** moldes de figura evoluídos (zip do Gemini): `pitagoras` com `semQuadrados`, `altura` e `rotuloAltura`; molde novo `relacoes_metricas` (9G2.4, m e n); molde composto `lado_a_lado` (duas figuras); camadas animadas. Novo `ferramentas/figuras/exportar-svg.mjs <molde> '<json>' [saida.svg] [--escuro]` (SVG avulso com cores fixas para Word, Slides e Kahoot; corrigi o erro de aspas do original e a tabela de cores, que não eram as do app). Testes em `figuras.test.mjs` e `comandos/geradores.test.mjs`. Não usei o `questoes-exemplo-com-figura.json` do zip (a letra da resposta vem como número e a fonte como "ia", fora do formato); as questões de exemplo devem passar pelo `receber-lote`. Só no branch de trabalho; falta enviar ao `teste`.
 
 ### Fase 6, questões com imagem (plano `materiais/plano-fase6-motores.md`)
