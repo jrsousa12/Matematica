@@ -80,6 +80,7 @@ O arquivo é só desenho:
 2. **Tipos novos, cerca de 30% de cada lote:** lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado. Hoje são 21 de 1.300 (1,6%). Pedido com `--tipos-novos`; formato em `materiais/modelo-questao-professor-tipos-novos.md`.
 3. **Questões de diagnóstica** (`uso: "diagnostica"`): 2 por habilidade, sem repetir as de prática. Hoje são 0. **Ainda não há seção no pedido para isto:** fazer antes de pedir.
 4. **Imagens** em Geometria e Medidas (metade) e nas habilidades que o pedido marcar, com as regras da seção 5.
+0. **Mascotes (pedido à parte, 19/12/2026):** tatu-bola e astronauta em SVG por partes. Tudo está em `materiais/pedidos-gemini/mascotes.md` (com a imagem `mascotes-rascunho.png`); as regras de questões não se aplicam a ele.
 5. **Curiosidades: chegar a 60** (quantidade confirmada pelo professor em 18/12/2026; hoje são 22, faltam 38). Fatos curtos, de até 2 frases, verdadeiros e conferíveis, sem repetir os de `app-matematica-9ano/js/data/curiosidades.json`. Entregue JSON com `texto` e, se houver, `habilidade` ou `bimestre`; **a fonte de cada fato vai à parte**, numa lista para o professor conferir. Sem emojis.
 
 ## 8. O que acontece depois (Claude Code faz; você não precisa)
