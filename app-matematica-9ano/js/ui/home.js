@@ -12,6 +12,10 @@ import { htmlFileiraStories, htmlBotoesStories, criarVisor } from './stories.js'
 import { executarAcao } from './home-acoes.js';
 import { instalarEmAberto, emIphone, dispensarInstalar } from './aparelho.js';
 import { textoCuriosidade } from './curiosidade.js';
+import { carregarPose, htmlMascote } from './mascote.js';
+import { htmlFala, ligarMascote } from './home-mascote.js';
+import { carregarFalas } from '../util/extras.js';
+import { falaDaInicio } from '../motor/falas.js';
 
 // Toques na trilha: abrir/fechar bimestre recolhido e a folha de cada bolinha.
 function ligarTrilha(raiz, trilha, balao) {
@@ -58,6 +62,15 @@ function ligarStories(raiz, r, ctx, navegar) {
   return htmlFileiraStories(lista);
 }
 
+// Astronauta da bolinha de agora: a pose e a frase vêm do momento (js/motor/falas.js). Sem arquivo, a trilha fica sem ele.
+async function montarMascote(r, dia) {
+  const textos = await carregarFalas();
+  if (!textos) return null;
+  const fala = falaDaInicio(textos, r, { dia, hora: new Date().getHours(), nome: r.nome });
+  const svg = htmlMascote(await carregarPose(fala.pose), 'mascote--respira');
+  return svg ? { svg, fala: htmlFala(fala) } : null;
+}
+
 export async function render(container, params, { navegar }) {
   const [r, miniLivre, mapa] = await Promise.all([resumoHome(), miniDaSemanaDisponivel(), resumoMapa()]);
   const dia = hoje();
@@ -68,12 +81,14 @@ export async function render(container, params, { navegar }) {
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
   const trilha = montarTrilha(mapa.bimestres, r.habilidade, { chefoes: r.chefoes || [], trofeus: r.trofeus || [] });
   const balao = trilha.agora ? botaoAgora(r) : null;
+  const mascote = trilha.agora ? await montarMascote(r, dia) : null;
   container.innerHTML = `${htmlEstrelasFundo()}<div class="pilha inicio-trilha"><div data-stories></div></div>`;
   const raiz = container.querySelector('.inicio-trilha');
   const stories = ligarStories(raiz, r, ctx, navegar);
-  raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao)}`;
+  raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao, mascote)}`;
 
   ligarTrilha(raiz, trilha, balao);
+  ligarMascote(raiz);
   raiz.addEventListener('click', async (e) => {
     const botao = e.target.closest('[data-acao]');
     if (!botao) return;

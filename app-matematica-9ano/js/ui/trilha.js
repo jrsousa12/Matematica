@@ -61,21 +61,21 @@ function htmlBalao(b) {
     : `<button type="button" class="no__balao" data-acao="${b.acao}">${miolo}</button>`;
 }
 
-function htmlNo(n, balao) {
+function htmlNo(n, balao, mascote) {
   const agora = n.estado === 'agora';
   const oposto = n.lado === 'direita' ? 'esquerda' : 'direita';
   return `<div class="no-linha"><div class="no-caixa" style="--x:${n.x}">
     ${agora && balao ? htmlBalao(balao) : ''}
     <button type="button" class="no no--${n.estado}" data-no="${esc(idDoNo(n))}" aria-label="${esc(`${rotuloDoNo(n)}, ${TEXTO_ESTADO[n.estado]}`)}">${GLIFO[n.estado]}</button>
     <span class="no__nome no__nome--${n.lado}${agora ? ' no__nome--agora' : ''}">${esc(rotuloDoNo(n))}</span>
-    ${agora ? `<img class="trilha-mascote trilha-mascote--${oposto}" src="icons/mascotes/astronauta-flutuando.svg" alt="" width="96" height="96">` : ''}
+    ${agora && mascote ? `<button type="button" class="trilha-mascote trilha-mascote--${oposto}" aria-label="Astronauta: ouvir de novo">${mascote.svg}${mascote.fala}</button>` : ''}
   </div></div>`;
 }
 
-function htmlSecao(s, balao) {
+function htmlSecao(s, balao, mascote) {
   const nome = NOME_BIMESTRE[s.numero] || `Bimestre ${s.numero}`;
   const resumo = s.fechada ? (s.abreEm ? `abre em ${s.abreEm}` : 'ainda fechado') : `${s.feitas} de ${s.total} feitas`;
-  const nos = s.nos.map((n) => htmlNo(n, balao)).join('');
+  const nos = s.nos.map((n) => htmlNo(n, balao, mascote)).join('');
   const cab = `<span><small>${esc(nome)}</small><b>${resumo}</b></span>`;
   if (!s.recolhida) return `<section class="trilha-bim" data-bimestre="${s.numero}"><header class="trilha-faixa">${cab}</header><div class="trilha-nos">${nos}</div></section>`;
   return `<section class="trilha-bim trilha-bim--recolhida${s.fechada ? ' trilha-bim--fechada' : ''}" data-bimestre="${s.numero}">
@@ -88,4 +88,4 @@ const POSICOES = Array.from({ length: 36 }, (_, i) => [(i * 37 + 11) % 100, (i *
 export const htmlEstrelasFundo = () => `<div class="trilha-estrelas" aria-hidden="true">${POSICOES.map(([x, y], i) =>
   `<i style="left:${x}%;top:${y}%;animation-delay:${((i * 7) % 30) / 10}s;animation-duration:${2.4 + (i % 5) * 0.6}s"></i>`).join('')}</div>`;
 
-export const htmlTrilha = (t, balao) => `<div class="trilha-s" aria-label="Trilha de habilidades">${t.secoes.map((s) => htmlSecao(s, balao)).join('')}</div>`;
+export const htmlTrilha = (t, balao, mascote) => `<div class="trilha-s" aria-label="Trilha de habilidades">${t.secoes.map((s) => htmlSecao(s, balao, mascote)).join('')}</div>`;

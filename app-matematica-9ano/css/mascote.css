@@ -1,0 +1,24 @@
+/* Astronauta dentro da página (P4b): respira e pisca. Só transform e opacidade; o modo leve e "reduzir movimento" cortam tudo. */
+.mascote { display: block; width: 100%; height: 100%; }
+.mascote svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.mascote--respira svg { animation: mascote-respira 3.2s ease-in-out infinite; transform-origin: 50% 100%; }
+.mascote--respira svg [id$="-olho-esq"] > *, .mascote--respira svg [id$="-olho-dir"] > * { transform-box: fill-box; transform-origin: center; animation: mascote-pisca 4.5s infinite; }
+@keyframes mascote-respira { 50% { transform: scaleY(1.025); } }
+@keyframes mascote-pisca { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+:root[data-leve="on"] .mascote--respira svg, :root[data-leve="on"] .mascote--respira svg * { animation: none; }
+@media (prefers-reduced-motion: reduce) { .mascote--respira svg, .mascote--respira svg * { animation: none; } }
+
+/* Balão de fala: fica por cima da trilha por 5 s (não empurra nada, não pega o toque), aparece e some só pela opacidade.
+   Do lado do astronauta que olha para o centro da tela, para nunca sair dela. */
+.fala {
+  position: absolute; bottom: calc(100% + 22px); width: 188px; padding: 8px 12px; border-radius: 16px; background: #fff; color: var(--folha-texto);
+  font-size: var(--texto-xs); line-height: 1.3; text-align: left; box-shadow: var(--sombra); opacity: 0; transition: opacity 0.25s; pointer-events: none; z-index: 3;
+}
+.fala b { display: block; font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-sm); }
+.fala--aberta { opacity: 1; }
+.trilha-mascote--esquerda .fala { left: -4px; }
+.trilha-mascote--direita .fala { right: -4px; }
+.fala::after { content: ""; position: absolute; top: 100%; border: 9px solid transparent; border-top: 18px solid #fff; border-bottom: 0; }
+.trilha-mascote--esquerda .fala::after { left: 30px; }
+.trilha-mascote--direita .fala::after { right: 30px; }
+@media (prefers-reduced-motion: reduce) { .fala { transition: none; } }

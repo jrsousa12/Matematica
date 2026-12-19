@@ -26,7 +26,7 @@ ok(await page.locator('.no__nome--esquerda').count() > 0 && await page.locator('
 ok(await page.locator('.no--agora').count() === 1, 'uma bolinha de agora');
 ok(await page.locator('.no--fechada').count() > 0 && await page.locator('.no--aberta, .no--pratica, .no--agora').count() > 0, 'há bolinhas abertas e fechadas');
 ok(await page.locator('.no__balao').innerText() === 'COMEÇAR', 'balão COMEÇAR na bolinha de agora');
-ok(await page.locator('.trilha-mascote').evaluate((i) => i.complete && i.naturalWidth > 0), 'o astronauta aparece ao lado da bolinha de agora');
+ok(await page.locator('.trilha-mascote svg').count() === 1, 'o astronauta aparece ao lado da bolinha de agora');
 const caixa = await page.locator('.no--agora').boundingBox();
 ok(caixa.y > 40 && caixa.y + caixa.height < 800, 'ao abrir, a trilha rola até a bolinha de agora');
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'sem rolagem lateral');

@@ -83,7 +83,8 @@
 }
 .no__balao-miolo::after { content: ""; position: absolute; left: 50%; bottom: -6px; margin-left: -6px; border: 6px solid transparent; border-top-color: #fff; border-bottom: 0; }
 @keyframes trilha-pula { 50% { transform: translateY(-5px); } }
-.trilha-mascote { position: absolute; top: -22px; width: 96px; height: 96px; pointer-events: none; animation: trilha-flutua 3.5s ease-in-out infinite alternate; }
+.trilha-mascote { position: absolute; top: -22px; width: 96px; height: 96px; padding: 0; border: 0; background: none; cursor: pointer; animation: trilha-flutua 3.5s ease-in-out infinite alternate; }
+.trilha-mascote:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; border-radius: 16px; }
 @keyframes trilha-flutua { to { transform: translateY(-6px); } }
 :root[data-leve="on"] .trilha-mascote { animation: none; }
 @media (prefers-reduced-motion: reduce) { .trilha-mascote { animation: none; } }
