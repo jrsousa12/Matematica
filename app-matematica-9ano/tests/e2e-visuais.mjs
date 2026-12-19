@@ -49,7 +49,7 @@ for (const esquema of ['light', 'dark']) {
     const pontos = await page.evaluate(() => ({ mv: document.querySelectorAll('.constelacao .mv').length, estrelas: document.querySelectorAll('.constelacao .estrela__corpo').length }));
     ok(v === 'ceu' ? pontos.estrelas > 0 && pontos.mv === 0 : pontos.mv > 0 && pontos.estrelas === 0, `${esquema}, ${v}: o mapa desenha ${v === 'ceu' ? 'estrelas' : v === 'caderno' ? 'folhas' : 'ilhas'}, não estrelas`);
     await P.abrir('#/home');
-    ok((await page.textContent('.lousa')).includes(NIVEL[v]), `${esquema}, ${v}: nível com o nome "${NIVEL[v]}"`);
+    ok((await page.textContent('.trilha-topo')).includes(NIVEL[v]), `${esquema}, ${v}: nível com o nome "${NIVEL[v]}"`);
   }
   await P.abrir('#/visual'); await page.click('[data-vis="arquipelago"]');
   await page.reload(); await page.waitForTimeout(600);

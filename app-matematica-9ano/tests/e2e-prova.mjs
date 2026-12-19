@@ -40,7 +40,7 @@ await P.gravar('config', [{ key: 'sessao_atual', value: null }]);
 // depois da prova o cartão some
 await P.dia('2027-03-05');
 await P.abrir('#/home');
-await page.waitForSelector('.lousa');
+await page.waitForSelector('.trilha-topo');
 ok(await page.locator('[aria-label="Contagem para a prova"]').count() === 0, 'depois da prova o cartão some');
 
 // F5.3: meta de treino

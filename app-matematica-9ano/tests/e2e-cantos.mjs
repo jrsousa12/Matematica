@@ -172,8 +172,8 @@ if (await page.locator('[data-simulado="mini"]').count()) {
   ok(!(await page.locator('[data-simulado="mini"]').isDisabled()), 'mini-simulado sem questões: o botão volta a funcionar');
 } else ok(false, 'o mini-simulado da semana deveria aparecer');
 await P.abrir('#/home');
-await page.waitForSelector('.lousa__missao');
-ok((await page.textContent('.lousa__missao')).includes('Questões em breve'), 'sem questões: "Questões em breve"');
+await page.waitForSelector('.trilha-momento');
+ok((await page.textContent('.trilha-momento')).includes('Questões em breve'), 'sem questões: "Questões em breve"');
 
 // banco que não deixa ler o progresso: a tela não abre e aparece "Algo deu errado"
 const errosAntes = P.erros.length;

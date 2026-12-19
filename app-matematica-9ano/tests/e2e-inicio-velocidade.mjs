@@ -12,14 +12,14 @@ await P.abrir(); await P.cadastrar('Aluno Velocidade');
 const cdp = await page.context().newCDPSession(page);
 await cdp.send('Emulation.setCPUThrottlingRate', { rate: 6 });
 
-// Tempo para a Início ficar pronta (lousa, constelação e fileira) com o processador lento.
+// Tempo para a Início ficar pronta (trilha e fileira) com o processador lento.
 await P.abrir('#/mapa');
 const t0 = Date.now();
 await page.evaluate(() => { location.hash = '#/home'; });
-await page.waitForSelector('.fileira .fileira__item');
+await page.waitForSelector('.no--agora');
 const levou = Date.now() - t0;
 ok(levou < 4000, `Início pronta em ${levou} ms com o processador 6x mais lento (limite 4000)`);
-ok(await page.locator('.home-ceu').count() === 1 && await page.locator('.lousa__missao button, .lousa__missao a').count() >= 1, 'Início completa: mini-constelação e botão Continuar');
+ok(await page.locator('.trilha-bim .no').count() >= 8 && await page.locator('.no__balao').count() === 1, 'Início completa: trilha com a bolinha de agora e o balão');
 
 // Rolar a fileira de ponta a ponta medindo o maior quadro.
 const maior = await page.evaluate(() => new Promise((resolve) => {

@@ -72,6 +72,13 @@ test('trilha: bimestres de fora ficam recolhidos; o fechado leva a data de abert
   assert.equal(so2.secoes[0].recolhida, true);
 });
 
+test('trilha: chefão com troféu vira conquistado e não conta como habilidade feita', () => {
+  const t = montarTrilha(bims(), { codigo: 'c' }, { chefoes: [], trofeus: [1] });
+  assert.equal(t.secoes[0].nos.at(-1).estado, 'chefao_feito');
+  assert.equal(t.secoes[0].feitas, 2);
+  assert.equal(montarTrilha(bims(), { codigo: 'c' }, { chefoes: [1], trofeus: [1] }).secoes[0].nos.at(-1).estado, 'chefao_feito');
+});
+
 test('trilha: chefão liberado vira vermelho; nó leva medalha e percentual', () => {
   const t = montarTrilha(bims(), { codigo: 'c' }, { chefoes: [1] });
   const chefao = t.secoes[0].nos.at(-1);

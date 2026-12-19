@@ -79,8 +79,8 @@ for (const t of TAMANHOS.slice(1)) {
   await P.abrir('#/home');
   const cartoes = '.fileira > .fileira__item';
   if (t.nome === 'computador') {
-    const [lousa, lista] = [await topo(page, '.grade-home > .pilha', 0), await topo(page, '.grade-home > .pilha', 1)];
-    ok(lousa.x + lousa.width < lista.x && Math.abs(lousa.y - lista.y) < 2, 'computador, Início: lousa à esquerda e cartões à direita');
+    const coluna = await topo(page, '.inicio-trilha');
+    ok(coluna.width <= 521 && Math.abs(coluna.x + coluna.width / 2 - 683) < 40, 'computador, Início: a trilha numa coluna central de até 520 px');
     ok(await page.locator('.fileira').evaluate((e) => e.scrollWidth <= e.clientWidth + 1), 'computador, Início: a fileira vira grade, sem arrastar');
   } else {
     const [c1, c2] = [await topo(page, cartoes, 0), await topo(page, cartoes, 1)];

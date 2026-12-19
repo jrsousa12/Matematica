@@ -71,8 +71,8 @@ await B.cadastrar('Aluno iPhone');
 
 // início: sem ler a dispensa, o cartão de instalar aparece, com a ajuda do iPhone
 await B.abrir('#/home');
-await page.waitForSelector('.grade-home');
-ok(await page.locator('.grade-home [data-instalar]').count() === 1, 'dispensa ilegível: o cartão de instalar aparece');
+await page.waitForSelector('.inicio-trilha');
+ok(await page.locator('.inicio-trilha [data-instalar]').count() === 1, 'dispensa ilegível: o cartão de instalar aparece');
 ok((await page.textContent('[data-instalar]')).includes('Adicionar à Tela de Início'), 'iPhone: mostra o caminho pelo Safari');
 
 // Configurações: navegador sem voz; notificação ligada, mas sem consulta de permissão

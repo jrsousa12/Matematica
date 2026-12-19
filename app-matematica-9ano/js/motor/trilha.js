@@ -33,9 +33,9 @@ function bimestreEmFoco(bimestres, agoraCodigo) {
   return (dele || bimestres[0])?.numero ?? null;
 }
 
-// bimestres: resumoMapa().bimestres; atual: resumoHome().habilidade (ou null); opcoes.chefoes: bimestres com chefão liberado;
+// bimestres: resumoMapa().bimestres; atual: resumoHome().habilidade (ou null); opcoes.chefoes: bimestres com chefão liberado; opcoes.trofeus: bimestres com o troféu já conquistado;
 // opcoes.abreEm: { [bimestre]: 'dd/mm' } com a data de abertura dos bimestres fechados.
-export function montarTrilha(bimestres, atual, { chefoes = [], abreEm = {} } = {}) {
+export function montarTrilha(bimestres, atual, { chefoes = [], trofeus = [], abreEm = {} } = {}) {
   const agora = escolherAgora(bimestres, atual);
   const foco = bimestreEmFoco(bimestres, agora);
   const secoes = bimestres.map((b) => {
@@ -45,8 +45,8 @@ export function montarTrilha(bimestres, atual, { chefoes = [], abreEm = {} } = {
         medalha: h.medalha || null, percentual: h.percentual ?? 0 };
     });
     const x = deslocamento(nos.length);
-    nos.push({ tipo: 'chefao', bimestre: b.numero, estado: chefoes.includes(b.numero) ? 'chefao' : 'chefao_fechado', x, lado: ladoDoNome(x) });
-    const feitas = nos.filter((n) => n.estado === 'feito' || n.estado === 'ouro').length;
+    nos.push({ tipo: 'chefao', bimestre: b.numero, estado: trofeus.includes(b.numero) ? 'chefao_feito' : chefoes.includes(b.numero) ? 'chefao' : 'chefao_fechado', x, lado: ladoDoNome(x) });
+    const feitas = nos.filter((n) => ['feito', 'ouro'].includes(n.estado)).length;
     const abertas = b.habilidades.filter((h) => h.aberta).length;
     return { numero: b.numero, posicao: b.numero === foco ? 'atual' : b.numero < foco ? 'anterior' : 'proximo',
       recolhida: b.numero !== foco, feitas, total: b.habilidades.length, abertas,

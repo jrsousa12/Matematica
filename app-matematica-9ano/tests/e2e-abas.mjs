@@ -23,20 +23,12 @@ for (const esquema of ['light', 'dark']) {
   ok(await page.locator('.barra-inferior a[data-aba="loja"]').count() === 0, `${esquema}: a Loja saiu da barra`);
   ok(await page.locator('.barra-inferior a[data-aba="praticar"] svg').count() === 1, `${esquema}: Praticar com ícone`);
 
-  // Início da P3a: saudação pela hora e mascote provisório no lugar do avatar
+  // Início em trilha (P3e): números no topo, trilha com a bolinha de agora e o balão; o resto está em e2e-trilha.mjs
   await P.abrir('#/inicio');
-  const sau = await page.locator('.lousa__balao h1').innerText();
-  ok(/^(Bom dia|Boa tarde|Boa noite), Aluno!$/.test(sau), `${esquema}: saudação com o nome (${sau})`);
-  ok(await page.locator('.lousa__avatar').count() === 0, `${esquema}: o avatar com a inicial saiu`);
-  ok(await page.locator('.lousa__bicho').evaluate((i) => i.complete && i.naturalWidth > 0), `${esquema}: mascote desenhado`);
-  ok((await page.locator('.lousa__balao p').innerText()).length > 10, `${esquema}: frase do momento no balão`);
+  ok(await page.locator('.trilha-topo').count() === 1 && (await page.textContent('.trilha-topo')).includes('Nível 1'), `${esquema}: números e nível no topo`);
+  ok(await page.locator('.lousa, .home-ceu, .lousa__avatar').count() === 0, `${esquema}: a lousa e a mini-constelação saíram`);
+  ok(await page.locator('.no--agora').count() === 1 && /^(COMEÇAR|NOVA PRÁTICA)$/.test(await page.locator('.no__balao').innerText()), `${esquema}: bolinha de agora com o balão`);
 
-  // Início da P3b: mini-constelação do bimestre atual e o botão Continuar (o único botão amarelo da lousa)
-  ok(await page.locator('.home-ceu').count() === 1, `${esquema}: mini-constelação do bimestre na Início`);
-  ok(/1º bimestre: 0 de \d+ estrelas acesas\. Agora: /.test(await page.locator('.home-ceu').getAttribute('aria-label')), `${esquema}: "N de M" e a habilidade de agora`);
-  ok(await page.locator('.home-ceu .estrela').count() > 5 && await page.locator('.estrela__agora').count() === 1, `${esquema}: estrelas desenhadas e a de agora marcada`);
-  ok(/^Continuar: /.test(await page.locator('.lousa__missao button[data-acao="missao"]').innerText()), `${esquema}: botão "Continuar: habilidade"`);
-  ok(await page.locator('.lousa__missao h2').count() === 0, `${esquema}: o bloco da missão não repete o título`);
   // Início da P3c: fileira "Para hoje" que anda para o lado; Jogos, Medalhas e o código do simulado saíram
   ok((await page.locator('.para-hoje > .rotulo').textContent()) === 'Para hoje', `${esquema}: a fileira se chama "Para hoje"`);
   ok(await page.locator('.fileira .fileira__item').count() >= 2 && await page.locator('.fileira [data-acao="desafio"]').count() === 1, `${esquema}: desafio diário e curiosidade na fileira`);
@@ -48,10 +40,6 @@ for (const esquema of ['light', 'dark']) {
   await page.locator('.fileira').focus(); await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500);
   ok(await page.locator('.fileira').evaluate((e) => e.scrollLeft) > 0, `${esquema}: as setas do teclado rolam a fileira`);
   ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${esquema}: a fileira não cria rolagem da página`);
-  await page.locator('.home-ceu').click();
-  await page.waitForURL(/#\/mapa/);
-  ok(true, `${esquema}: tocar na mini-constelação abre o Mapa`);
-  await P.abrir('#/inicio');
 
   // Praticar na ordem combinada (P2b): erros, relâmpago, jogos, flashcards, simulado, laboratórios
   await P.abrir('#/praticar');

@@ -73,7 +73,7 @@ ok((await page.locator('.trilha__item[aria-disabled]').count()) > 0, 'habilidade
 const B = await novaPessoa(browser, '2027-02-15');
 await B.ctx.route('**/js/data/calendario.json', (r) => r.fulfill({ contentType: 'application/json', body: '{"versao":"vazio","habilidades":[]}' }));
 await B.abrir(); await B.cadastrar('Aluno Codigo');
-ok((await B.page.locator('.lousa__missao h2').innerText()) === 'Aguardando liberação', 'sem liberação a tela inicial espera o professor');
+ok((await B.page.locator('.trilha-momento h2').innerText()) === 'Aguardando liberação', 'sem liberação a tela inicial espera o professor');
 await B.abrir('#/mapa');
 await B.page.fill('#codigo', 'L-2222'); await B.page.click('#form-codigo button'); await B.page.waitForTimeout(300);
 ok((await B.page.locator('#erro-codigo').innerText()).includes('não confere'), 'código errado é recusado');
@@ -123,7 +123,7 @@ await D.page.fill('#texto-progresso', json); await D.page.click('[data-acao=rest
 const prog = await D.ler('progresso', 'aluno');
 ok(prog.xp_total === antes.progresso.xp_total && (await D.ler('respostas')).length === antes.respostas.length, 'restaurar devolve XP e respostas');
 ok((await D.ler('perfil', 'aluno')).nome === 'Aluno Diagnostica', 'restaurar devolve o perfil');
-ok((await D.page.locator('.lousa h1').innerText()) .includes('Aluno'), 'abre direto na tela inicial, já com o nome na saudação');
+ok(await D.page.locator('.trilha-topo').count() === 1, 'abre direto na tela inicial (a trilha)');
 ok((await D.page.locator('[data-acao=diagnostica]').count()) === 0, 'diagnóstica feita continua feita');
 
 const todosErros = [...A.erros, ...B.erros, ...C.erros, ...D.erros];

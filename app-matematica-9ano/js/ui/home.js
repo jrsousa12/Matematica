@@ -3,25 +3,18 @@
 import { resumoHome, resumoMapa } from '../motor/resumos.js';
 import { iniciarMissao, iniciarDesafio, iniciarDiagnostica, iniciarChefao } from '../motor/sessao.js';
 import { svgChefao } from './chefao-svg.js';
-import { esc, toast, formatarNumero, NOME_BIMESTRE } from './comum.js';
+import { esc, toast, NOME_BIMESTRE } from './comum.js';
 import { ICONES } from './icones.js';
-import { nomeDoNivel, visualAtual } from './visual.js';
-import { ilhaTopoSvg } from './visuais-ilustra.js';
 import { cardMiniHoje, ligarSimulados } from './home-simulado.js';
 import { cartaoInstalarHome, ligarAparelho } from './aparelho.js';
 import { cardCuriosidade } from './curiosidade.js';
 import { cartaoNovosVisuais, ligarAvisoVisuais } from './aviso-visuais.js';
-import { htmlMascoteSaudacao } from './home-topo.js';
 import { htmlAvisos, htmlFileira } from './home-fileira.js';
-import { htmlMiniCeu, htmlContinuar } from './home-continuar.js';
+import { htmlTopoTrilha, htmlMomento, htmlTrilha, htmlEstrelasFundo, botaoAgora, idDoNo } from './trilha.js';
+import { abrirFolha } from './trilha-folha.js';
+import { montarTrilha } from '../motor/trilha.js';
 import { cardProva } from './prova-card.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
-
-function textoStreak(r) {
-  if (r.streak === 'feito_hoje') return 'Missão de hoje concluída. Volte amanhã para manter a sequência.';
-  if (r.streak === 'pendente_hoje') return 'Faça a missão de hoje para manter a sequência.';
-  return 'Conclua uma missão para começar a sua sequência.';
-}
 
 function atalho(icone, corpo) {
   return `<section class="card atalho"><span class="atalho__icone">${ICONES[icone]}</span>
@@ -94,59 +87,66 @@ function cardExportacao(r) {
   </section>`;
 }
 
-function lousa(r, mapa) {
-  const p = r.progresso;
-  return `<section class="lousa" aria-label="Seu progresso">
-    <div class="selos" aria-label="Seus números">
-      <span class="selo selo--chama" title="dias seguidos">${ICONES.chama}${p.streak_atual} <small>${p.streak_atual === 1 ? 'dia' : 'dias'}<span class="sr"> seguidos</span></small></span>
-      <span class="selo selo--estrela">${ICONES.estrela}${formatarNumero(p.xp_total)} <small>XP</small></span>
-      <span class="selo selo--moeda">${ICONES.moeda}${formatarNumero(p.moedas)} <small>moedas</small></span>
-    </div>
-    ${visualAtual() === 'arquipelago' ? ilhaTopoSvg(r.habilidade?.bimestre || 1, NOME_BIMESTRE[r.habilidade?.bimestre || 1]) : ''}
-    <div class="lousa__nivel">
-      <div class="linha linha--entre"><strong>Nível ${r.nivel.nivel} · ${nomeDoNivel(r.nivel.nivel)}</strong>
-        <span>${r.nivel.faltam ? `faltam ${r.nivel.faltam} XP` : 'nível máximo'}</span></div>
-      <div class="barra-progresso" role="progressbar" aria-valuemin="0" aria-valuemax="100"
-        aria-valuenow="${r.nivel.percentual}"><span style="width:${r.nivel.percentual}%"></span></div>
-      <p class="lousa__nota">${textoStreak(r)} ${r.freezeDisponivel
-    ? 'Proteção da semana disponível.' : 'Proteção da semana já usada.'}</p>
-    </div>
-    ${htmlMascoteSaudacao(r)}
-    ${htmlMiniCeu(mapa.bimestres, r.habilidade)}
-    ${htmlContinuar(r)}
-  </section>`;
+// Cartões que ainda moram abaixo da trilha (viram stories na P3g).
+const cartoesDeHoje = (r, miniLivre, curiosidade) => htmlFileira([
+  cardDiagnostica(r), cardChefao(r), cardDesafio(r), cardProva(r), cardMiniHoje(r, miniLivre), cardSemana(r), curiosidade]);
+
+async function acionar(botao, navegar) {
+  botao.disabled = true;
+  const acao = botao.dataset.acao;
+  let sessao;
+  if (acao === 'continuar') sessao = true;
+  else if (acao === 'missao') sessao = await iniciarMissao();
+  else if (acao === 'desafio') sessao = await iniciarDesafio();
+  else if (acao === 'chefao') sessao = await iniciarChefao(Number(botao.dataset.bimestre));
+  else sessao = await iniciarDiagnostica(Number(botao.dataset.bimestre));
+  if (!sessao) {
+    toast('Não há questões disponíveis agora.');
+    botao.disabled = false;
+    return;
+  }
+  navegar('pratica');
+}
+
+// Toques na trilha: abrir/fechar bimestre recolhido e a folha de cada bolinha.
+function ligarTrilha(raiz, trilha, balao) {
+  const nos = new Map(trilha.secoes.flatMap((s) => s.nos.map((n) => [idDoNo(n), n])));
+  raiz.addEventListener('click', (e) => {
+    const faixa = e.target.closest('.trilha-faixa--botao');
+    if (faixa) {
+      const aberto = faixa.getAttribute('aria-expanded') === 'true';
+      faixa.setAttribute('aria-expanded', String(!aberto));
+      faixa.nextElementSibling.hidden = aberto;
+      return;
+    }
+    const no = e.target.closest('[data-no]');
+    if (no) abrirFolha(raiz, nos.get(no.dataset.no), balao, no);
+  });
 }
 
 export async function render(container, params, { navegar }) {
   const [r, miniLivre, mapa] = await Promise.all([resumoHome(), miniDaSemanaDisponivel(), resumoMapa()]);
   const curiosidade = await cardCuriosidade(r);
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
-  container.innerHTML = `
-    <div class="pilha grade-home">
-      <div class="pilha">${lousa(r, mapa)}</div>
-      <div class="pilha">${htmlAvisos([cartaoNovosVisuais(), cartaoInstalarHome(), cardExportacao(r), cardTarefa(r)])}${htmlFileira([
-    cardDiagnostica(r), cardChefao(r), cardDesafio(r), cardProva(r), cardMiniHoje(r, miniLivre), cardSemana(r), curiosidade])}</div>
+  const trilha = montarTrilha(mapa.bimestres, r.habilidade, { chefoes: r.chefoes || [], trofeus: r.trofeus || [] });
+  const balao = trilha.agora ? botaoAgora(r) : null;
+  container.innerHTML = `${htmlEstrelasFundo()}
+    <div class="pilha inicio-trilha">
+      ${htmlTopoTrilha(r)}
+      ${htmlAvisos([cartaoNovosVisuais(), cartaoInstalarHome(), cardExportacao(r), cardTarefa(r)])}
+      ${htmlMomento(r, balao)}
+      ${htmlTrilha(trilha, balao)}
+      ${cartoesDeHoje(r, miniLivre, curiosidade)}
     </div>`;
+  const raiz = container.querySelector('.inicio-trilha');
 
   ligarSimulados(container, navegar);
   ligarAparelho(container);
   ligarAvisoVisuais(container);
-  container.querySelectorAll('[data-acao]').forEach((botao) => {
-    botao.addEventListener('click', async () => {
-      botao.disabled = true;
-      const acao = botao.dataset.acao;
-      let sessao;
-      if (acao === 'continuar') sessao = true;
-      else if (acao === 'missao') sessao = await iniciarMissao();
-      else if (acao === 'desafio') sessao = await iniciarDesafio();
-      else if (acao === 'chefao') sessao = await iniciarChefao(Number(botao.dataset.bimestre));
-      else sessao = await iniciarDiagnostica(Number(botao.dataset.bimestre));
-      if (!sessao) {
-        toast('Não há questões disponíveis agora.');
-        botao.disabled = false;
-        return;
-      }
-      navegar('pratica');
-    });
+  ligarTrilha(raiz, trilha, balao);
+  raiz.addEventListener('click', (e) => {
+    const botao = e.target.closest('[data-acao]');
+    if (botao) acionar(botao, navegar);
   });
+  container.querySelector('.no--agora')?.scrollIntoView({ block: 'center' });
 }

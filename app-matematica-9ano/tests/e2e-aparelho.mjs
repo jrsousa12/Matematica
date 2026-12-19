@@ -16,13 +16,13 @@ await P.abrir(); await P.cadastrar('Aluno Aparelho');
 
 // F1.1 na tela inicial
 await P.abrir('#/inicio');
-await page.waitForSelector('.lousa');
-ok(await page.locator('.grade-home [data-instalar]').count() === 1, 'a tela inicial mostra o cartão "Instale o app"');
+await page.waitForSelector('.trilha-topo');
+ok(await page.locator('.inicio-trilha [data-instalar]').count() === 1, 'a tela inicial mostra o cartão "Instale o app"');
 await foto('inicio-instalar');
 await page.click('[data-instalar-dispensa]');
-ok(await page.locator('.grade-home [data-instalar]').count() === 0, '"Agora não" tira o cartão');
-await P.abrir('#/inicio'); await page.waitForSelector('.lousa');
-ok(await page.locator('.grade-home [data-instalar]').count() === 0, 'o cartão não volta ao reabrir (7 dias)');
+ok(await page.locator('.inicio-trilha [data-instalar]').count() === 0, '"Agora não" tira o cartão');
+await P.abrir('#/inicio'); await page.waitForSelector('.trilha-topo');
+ok(await page.locator('.inicio-trilha [data-instalar]').count() === 0, 'o cartão não volta ao reabrir (7 dias)');
 
 // Configurações
 await P.abrir('#/configuracoes');

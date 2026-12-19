@@ -96,21 +96,6 @@
 }
 
 @media (min-width: 1100px) {
-  /* Início: lousa à esquerda (parada ao rolar) e cartões à direita */
-  .grade-home {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    gap: var(--esp-5);
-    align-items: start;
-  }
-
-  .grade-home > * { margin-top: 0; }
-  /* gruda logo abaixo da barra de cima: altura da barra (2 espaçamentos + 1 linha de título + borda) + margem */
-  .grade-home > .pilha:first-child {
-    position: sticky;
-    top: calc(var(--esp-3) * 2 + var(--texto-md) * 1.5 + 1px + var(--esp-4));
-  }
-
   .trilha { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 

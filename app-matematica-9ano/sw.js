@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.57.0';
+const VERSAO = 'mat9-v1.58.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -32,7 +32,7 @@ const ARQUIVOS = [
   'css/base.css',
   'css/componentes.css',
   'css/telas.css',
-  'css/inicio.css', 'icons/mascotes/tatu-feliz.svg', 'js/ui/home-topo.js', 'js/motor/saudacao.js', 'js/ui/home-continuar.js', 'js/ui/home-fileira.js', 'js/motor/continuar.js', 'js/motor/trilha.js',
+  'css/inicio.css', 'icons/mascotes/tatu-feliz.svg', 'js/ui/trilha.js', 'js/ui/trilha-folha.js', 'css/trilha.css', 'js/ui/home-fileira.js', 'js/motor/continuar.js', 'js/motor/trilha.js',
   'css/questao.css',
   'css/licao.css',
   'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',

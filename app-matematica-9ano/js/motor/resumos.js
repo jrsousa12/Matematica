@@ -59,6 +59,7 @@ export async function resumoHome() {
     sessoesHoje: sessoes.filter((s) => s.tipo === 'missao' && String(s.data).slice(0, 10) === dia).length,
     diagnosticas: bimestresComDiagnostica(estado, feitas),
     chefoes: chefoesDisponiveis(estado, trofeus || {}),
+    trofeus: Object.keys(trofeus || {}).map(Number),
     tarefaProfessor: tarefaProf || null,
     resumoSemana: resumoSemana(sessoes, estado.respostas, dia),
     medalhas,
