@@ -116,3 +116,22 @@
 }
 .lousa .lousa__balao h1 { color: inherit; font-size: var(--texto-md); overflow-wrap: anywhere; }
 .lousa__balao p { margin-top: 2px; font-size: var(--texto-sm); }
+
+/* P3c: a fileira "Para hoje" anda para o lado no celular (encaixa um cartão por vez); tablet e computador: grade em telas-grandes.css */
+.para-hoje > .rotulo { margin: 0; }
+.fileira {
+  display: flex;
+  gap: var(--esp-3);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  padding: 2px 2px var(--esp-2);
+  margin: 0 calc(var(--esp-2) * -1);
+  scrollbar-width: none;
+}
+.fileira::-webkit-scrollbar { display: none; }
+.fileira:focus-visible { outline: 3px solid var(--cor-primaria); outline-offset: 2px; border-radius: var(--raio-sm); }
+.fileira__item { flex: 0 0 min(86%, 22rem); scroll-snap-align: start; min-width: 0; display: flex; }
+.fileira__item > .card { flex: 1; margin: 0; }
+.fileira__dica { text-align: center; margin: 0; }
+

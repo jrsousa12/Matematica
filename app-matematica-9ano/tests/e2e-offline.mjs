@@ -59,7 +59,7 @@ ok((await page.locator('body').innerText()).length > 50, 'perfil abre offline');
 await page.evaluate(() => new Promise((res) => { const q = indexedDB.open('app_matematica_9ano');
   q.onsuccess = () => { const t = q.result.transaction('config', 'readwrite');
     t.objectStore('config').put({ key: 'sessao_atual', value: null }); t.oncomplete = res; }; }));
-await page.goto(URL + 'index.html#/home'); await page.waitForTimeout(1000);
+await page.goto(URL + 'index.html#/praticar/simulado'); await page.waitForTimeout(1000);
 await page.fill('#codigo-simulado', criarCodigoSimulado({ bimestre: 1, mascara: 3, quantidade: 5, semente: 9 }));
 await page.click('#form-simulado button'); await page.waitForTimeout(800);
 ok((await page.locator('#titulo-pagina').innerText()) === 'Simulado', 'simulado com código abre offline');

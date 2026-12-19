@@ -37,6 +37,17 @@ for (const esquema of ['light', 'dark']) {
   ok(await page.locator('.home-ceu .estrela').count() > 5 && await page.locator('.estrela__agora').count() === 1, `${esquema}: estrelas desenhadas e a de agora marcada`);
   ok(/^Continuar: /.test(await page.locator('.lousa__missao button[data-acao="missao"]').innerText()), `${esquema}: botão "Continuar: habilidade"`);
   ok(await page.locator('.lousa__missao h2').count() === 0, `${esquema}: o bloco da missão não repete o título`);
+  // Início da P3c: fileira "Para hoje" que anda para o lado; Jogos, Medalhas e o código do simulado saíram
+  ok((await page.locator('.para-hoje > .rotulo').textContent()) === 'Para hoje', `${esquema}: a fileira se chama "Para hoje"`);
+  ok(await page.locator('.fileira .fileira__item').count() >= 2 && await page.locator('.fileira [data-acao="desafio"]').count() === 1, `${esquema}: desafio diário e curiosidade na fileira`);
+  ok(await page.locator('[data-cartao=jogos], #form-simulado, [aria-label="Suas medalhas"]').count() === 0, `${esquema}: Jogos, Medalhas e o código do simulado saíram da Início`);
+  ok(await page.locator('.fileira [data-simulado="mini"]').count() === 0, `${esquema}: o mini-simulado só entra depois da missão`);
+  ok(await page.locator('.fileira .avisos-home, .fileira [data-instalar]').count() === 0, `${esquema}: avisos ficam fora da fileira`);
+  const fil = await page.locator('.fileira').evaluate((e) => ({ largura: e.scrollWidth > e.clientWidth + 20, snap: getComputedStyle(e).scrollSnapType, foco: e.tabIndex }));
+  ok(fil.largura && fil.snap.startsWith('x') && fil.foco === 0, `${esquema}: no celular a fileira anda para o lado, com encaixe e foco`);
+  await page.locator('.fileira').focus(); await page.keyboard.press('ArrowRight'); await page.waitForTimeout(500);
+  ok(await page.locator('.fileira').evaluate((e) => e.scrollLeft) > 0, `${esquema}: as setas do teclado rolam a fileira`);
+  ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${esquema}: a fileira não cria rolagem da página`);
   await page.locator('.home-ceu').click();
   await page.waitForURL(/#\/mapa/);
   ok(true, `${esquema}: tocar na mini-constelação abre o Mapa`);

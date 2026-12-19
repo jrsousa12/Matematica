@@ -9,10 +9,10 @@ const P = await novaPessoa(browser, '2027-03-01');
 const { page } = P;
 await P.abrir(); await P.cadastrar('Aluno Jogos');
 
-// Início: cartão abre a tela; a barra tem 5 botões (repaginação P2a)
-await page.waitForSelector('[data-cartao=jogos]');
+// Praticar abre a tela dos jogos (o cartão da Início saiu na P3c); a barra tem 5 botões (repaginação P2a)
+await P.abrir('#/praticar');
 ok(await page.locator('.barra-inferior a').count() === 5, 'a barra de baixo tem 5 botões');
-await page.click('[data-cartao=jogos]');
+await page.click('#t-praticar a[href="#/jogos"]');
 await page.waitForSelector('#t-jogos');
 ok(await page.textContent('#titulo-pagina') === 'Jogos e laboratórios', 'título da tela');
 ok(await page.locator('[data-jogo]').count() === 6, 'os 6 jogos da fila aparecem');

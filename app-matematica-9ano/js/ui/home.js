@@ -1,17 +1,18 @@
-// Tela inicial: sequência, XP, missão do dia, desafio, diagnóstica, simulados, habilidade atual e medalhas.
+// Tela inicial: topo com mascote, mini-constelação e "Continuar"; avisos fixos e a fileira "Para hoje" (P3c).
 
 import { resumoHome, resumoMapa } from '../motor/resumos.js';
 import { iniciarMissao, iniciarDesafio, iniciarDiagnostica, iniciarChefao } from '../motor/sessao.js';
 import { svgChefao } from './chefao-svg.js';
 import { esc, toast, formatarNumero, NOME_BIMESTRE } from './comum.js';
 import { ICONES } from './icones.js';
-import { nomeDoNivel, visualAtual, palavra } from './visual.js';
+import { nomeDoNivel, visualAtual } from './visual.js';
 import { ilhaTopoSvg } from './visuais-ilustra.js';
-import { cardMini, cardCodigo, ligarSimulados } from './home-simulado.js';
+import { cardMiniHoje, ligarSimulados } from './home-simulado.js';
 import { cartaoInstalarHome, ligarAparelho } from './aparelho.js';
 import { cardCuriosidade } from './curiosidade.js';
 import { cartaoNovosVisuais, ligarAvisoVisuais } from './aviso-visuais.js';
 import { htmlMascoteSaudacao } from './home-topo.js';
+import { htmlAvisos, htmlFileira } from './home-fileira.js';
 import { htmlMiniCeu, htmlContinuar } from './home-continuar.js';
 import { cardProva } from './prova-card.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
@@ -43,11 +44,6 @@ function cardDesafio(r) {
   return atalho('raio', `${titulo}<p class="pequeno">Uma questão difícil, estilo SAEB e OBMEP. Acertou, ganha +15 XP extra.</p>
     <button class="botao botao--secundario" data-acao="desafio">Aceitar desafio</button>`);
 }
-
-// Etapa 8: cartão de "Jogos e laboratórios" (a barra de baixo continua com 4 botões).
-const cardJogos = () => atalho('jogo', `<span class="rotulo">Jogos e laboratórios</span>
-    <p class="pequeno">Partidas rápidas valem moedas, até 3 por dia. E os laboratórios para mexer nos números.</p>
-    <a class="botao botao--secundario" href="#/jogos" data-cartao="jogos">Abrir os jogos</a>`);
 
 function cardTarefa(r) {
   const t = r.tarefaProfessor;
@@ -84,18 +80,6 @@ function cardDiagnostica(r) {
   return r.diagnosticas.map((b) => atalho('lapis', `<span class="rotulo">Diagnóstica do ${NOME_BIMESTRE[b]}</span>
     <p class="pequeno">2 questões por habilidade, cerca de 15 minutos. Ela mostra por onde começar. Não vale XP de acerto.</p>
     <button class="botao botao--secundario" data-acao="diagnostica" data-bimestre="${b}">Fazer a diagnóstica</button>`)).join('');
-}
-
-function cardMedalhas(r) {
-  if (r.semLiberacao) return '';
-  const m = r.medalhas;
-  return `<section class="card pilha-sm" aria-label="Suas medalhas">
-    <div class="linha linha--entre"><span class="rotulo">${visualAtual() === 'arquipelago' ? 'Seu tesouro' : 'Suas medalhas'}</span><a class="pequeno link" href="#/mapa">Ver o ${palavra('mapa').toLowerCase()}</a></div>
-    <div class="medalhas">
-      ${['bronze', 'prata', 'ouro'].map((t) => `<span class="medalhas__item ${m[t] ? '' : 'medalhas__item--vazio'}">
-        <span class="medalha medalha--${t}" aria-hidden="true">${ICONES.medalha}</span><strong>${m[t]}</strong><small>${t}</small></span>`).join('')}
-    </div>
-  </section>`;
 }
 
 function cardExportacao(r) {
@@ -140,7 +124,8 @@ export async function render(container, params, { navegar }) {
   container.innerHTML = `
     <div class="pilha grade-home">
       <div class="pilha">${lousa(r, mapa)}</div>
-      <div class="pilha">${cartaoNovosVisuais()}${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardTarefa(r)}${cardDiagnostica(r)}${cardChefao(r)}${cardDesafio(r)}${cardSemana(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardMedalhas(r)}${cardJogos()}${curiosidade}</div>
+      <div class="pilha">${htmlAvisos([cartaoNovosVisuais(), cartaoInstalarHome(), cardExportacao(r), cardTarefa(r)])}${htmlFileira([
+    cardDiagnostica(r), cardChefao(r), cardDesafio(r), cardProva(r), cardMiniHoje(r, miniLivre), cardSemana(r), curiosidade])}</div>
     </div>`;
 
   ligarSimulados(container, navegar);

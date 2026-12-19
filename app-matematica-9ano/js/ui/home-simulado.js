@@ -21,6 +21,11 @@ export function cardMini(r, miniLivre) {
     <button class="botao botao--secundario" data-simulado="mini">Fazer o mini-simulado</button>`);
 }
 
+// Início (P3c): o mini só aparece na fileira quando dá para fazê-lo agora; o resto fica em Praticar > Simulado.
+export function cardMiniHoje(r, miniLivre) {
+  return miniLivre && r.sessoesHoje ? cardMini(r, miniLivre) : '';
+}
+
 export function cardCodigo(r) {
   if (r.sessaoEmAndamento) return '';
   return atalho('lapis', `<span class="rotulo">Simulado com código</span>

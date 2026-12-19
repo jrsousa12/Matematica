@@ -70,7 +70,7 @@ ok((await falado()).length > 0 && (await falado())[0].voz === 'Luciana', 'com "l
 
 // ---- Simulado: só pelo botão (o código aparece depois da missão do dia)
 await A.responderSessao();
-await A.abrir('#/home'); await limpar();
+await A.abrir('#/praticar/simulado'); await limpar();
 await page.fill('#codigo-simulado', CODIGO); await page.click('#form-simulado button');
 await page.waitForSelector('[data-formato]'); await page.waitForTimeout(600);
 ok((await falado()).length === 0, 'no simulado não lê sozinho');

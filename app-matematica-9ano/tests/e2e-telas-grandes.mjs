@@ -77,13 +77,15 @@ for (const t of TAMANHOS.slice(1)) {
   const { page } = P;
   await P.abrir(); await P.cadastrar('Aluno Colunas');
   await P.abrir('#/home');
-  const cartoes = '.grade-home > .pilha:last-child > *';
+  const cartoes = '.fileira > .fileira__item';
   if (t.nome === 'computador') {
     const [lousa, lista] = [await topo(page, '.grade-home > .pilha', 0), await topo(page, '.grade-home > .pilha', 1)];
     ok(lousa.x + lousa.width < lista.x && Math.abs(lousa.y - lista.y) < 2, 'computador, Início: lousa à esquerda e cartões à direita');
+    ok(await page.locator('.fileira').evaluate((e) => e.scrollWidth <= e.clientWidth + 1), 'computador, Início: a fileira vira grade, sem arrastar');
   } else {
     const [c1, c2] = [await topo(page, cartoes, 0), await topo(page, cartoes, 1)];
-    ok(Math.abs(c1.y - c2.y) < 2 && c1.x < c2.x, 'tablet, Início: cartões em 2 colunas');
+    ok(Math.abs(c1.y - c2.y) < 2 && c1.x < c2.x, 'tablet, Início: "Para hoje" em 2 colunas');
+    ok(await page.locator('.fileira').evaluate((e) => e.scrollWidth <= e.clientWidth + 1), 'tablet, Início: a fileira vira grade, sem arrastar');
   }
   await P.abrir('#/mapa');
   const [h1, h2] = [await topo(page, '.trilha > li', 0), await topo(page, '.trilha > li', 1)];

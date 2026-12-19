@@ -58,13 +58,17 @@
 
 /* ---- V5b: telas de cartões (Início, Mapa, Habilidade, Perfil) ---- */
 @media (min-width: 700px) {
-  /* Início: a lousa em cima e os cartões em 2 colunas */
-  .grade-home > .pilha:last-child {
+  /* Início: a lousa em cima e a fileira "Para hoje" vira grade de 2 colunas, sem arrastar */
+  .fileira {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--esp-4);
     align-items: start;
+    overflow: visible;
+    scroll-snap-type: none;
   }
+  .fileira__item { flex: none; }
+  .fileira__dica { display: none; }
 
   /* Habilidade e Perfil: cartões em 2 colunas; grade-2__inteiro ocupa a linha toda */
   .grade-2 {
@@ -78,7 +82,6 @@
   .grade-2 > .grade-2__inteiro { grid-column: 1 / -1; }
 
   /* nas grades, o espaço entre os cartões vem do gap, não da margem da pilha */
-  .grade-home > .pilha:last-child > *,
   .grade-2 > * { margin-top: 0; }
 
   /* Mapa: habilidades de cada bimestre em 2 colunas, cartões da mesma altura */
@@ -107,7 +110,6 @@
     position: sticky;
     top: calc(var(--esp-3) * 2 + var(--texto-md) * 1.5 + 1px + var(--esp-4));
   }
-  .grade-home > .pilha:last-child { grid-template-columns: minmax(0, 1fr); }
 
   .trilha { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
