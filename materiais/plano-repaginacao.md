@@ -126,3 +126,21 @@ Risco: a tela da Questão e da Correção não cabe com folga; entra depois da P
 | P2c | Aba Estudar: busca "O que você quer rever?" (lições, colinhas, glossário, tabelas, extras; sem internet; ignora acento) e blocos Lições, Colinhas, Glossário, Tabelas, Extras (na P2a já entraram Colinhas, Glossário, Tabelas e Extras) | ✅ 19/12/2026 (app 1.52.0; busca em `js/motor/busca-estudo.js`, tela `#/estudar/licoes`) |
 
 **Escolhas (o professor aprovou todas A):** (1) relâmpago na aba Praticar: A lista das habilidades liberadas com a última praticada em primeiro, B mistura direta; (2) simulado: A bloco em Praticar e cartão da Início até a P3, B sai da Início já; (3) busca: A só o liberado, B tudo com cadeado; (4) A Jogos e Laboratórios em blocos separados, B um bloco só; (5) Flashcards: A em Praticar, B em Estudar.
+
+## P3 em passos (proposta de 19/12/2026, aguardando o professor)
+
+Base visual: a **prancha 2 da Início**, já aprovada (https://claude.ai/artifact/MyZdZniTpt7EXhtoeGtpFd). Hoje a Início empilha até 15 cartões (lousa com avatar e selos, missão, prova, exportação, tarefa, diagnóstica, chefão, desafio, semana, mini-simulado, código, habilidade, medalhas, jogos, curiosidade). Missões do dia e baú ficam para a P5, desafio do bimestre para a P6 e o mascote de verdade (escolha, falas, movimentos) para a P4.
+
+| Passo | O quê | Situação |
+| :--- | :--- | :--- |
+| P3a | **Topo e saudação.** Sai a "lousa" (avatar com a inicial e os 3 selos). Entra a barra fina da prancha: sequência (chama), moedas e nível com barra de XP; tocar na chama mostra a sequência e a proteção da semana. Embaixo, o balão "Bom dia / Boa tarde / Boa noite, Nome!" com uma frase curta do momento (missão pendente, missão feita, prova perto, sem liberação) e o mascote provisório. | aguardando |
+| P3b | **Mini-constelação e "Continuar".** A constelação do bimestre da habilidade atual (mesmo desenho do Mapa, `ceu-mapa.js`), com "N de M" no topo, a estrela de agora pulsando e o toque abrindo o Mapa completo. Logo abaixo, o único botão amarelo da tela: "Continuar: <habilidade>" (missão do dia, 8 questões), que vira "Continuar de onde parou" com sessão aberta, "Nova prática" com a missão feita e "Abrir o mapa" sem liberação. | aguardando |
+| P3c | **Cartões "Para hoje" em fileira.** Uma fileira que se arrasta para o lado (com setas no computador e no teclado): diagnóstica e chefão quando houver, desafio diário, prova, mini-simulado, sua semana, curiosidade. Avisos que pedem ação ficam fixos acima da fileira (ver a decisão 4). Teste de velocidade num celular simples antes de ir ao `teste`. | aguardando |
+
+**Decidir (recomendo A em todas):**
+
+1. **Mascote na P3:** A) o tatu-bola dos SVGs v20 (pose feliz, `materiais/mascotes-v20/`), só respirando e piscando; a escolha entre tatu-bola e astronauta entra na P4. B) Só o balão, sem mascote, até a P4.
+2. **Nomes na mini-constelação** (cada bimestre tem de 11 a 17 habilidades): A) só a estrela de agora com nome e o "N de M" no topo. B) Todos os nomes (fica apertado no celular).
+3. **O que sai da Início:** Jogos (já estão em Praticar), Medalhas (já aparecem no Mapa e no Perfil), "Sua habilidade agora" (vira o botão Continuar mais o toque na estrela) e o cartão do código de simulado (fica só em Praticar, como combinado na P2). Mini-simulado: A) cartão na fileira só quando o da semana estiver liberado. B) Sai também, só em Praticar.
+4. **Avisos fixos acima da fileira** (não se arrastam, para não passarem despercebidos): "Hora de exportar", "Tarefa do professor", "Instalar o app" e o cartão do visual novo. A) Fixos. B) Primeiros cartões da fileira.
+5. **Tablet e computador:** A) a fileira vira grade de 2 ou 3 colunas, sem arrastar. B) A fileira igual ao celular.
