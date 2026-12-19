@@ -84,6 +84,19 @@ test('malha e plano: área, perímetro, distância e ponto médio', () => {
   assert.equal(textoFuncao({ a: -1, b: 3 }), 'y = −x + 3');
 });
 
+test('malha com eixos: escala, unidade, guias e passo inválido', () => {
+  const dados = { colunas: 4, linhas: 3, pontos: [{ x: 2, y: 1, rotulo: 'A' }, { x: 0, y: 2 }], passo: 0.5, unidade: 'km' };
+  const fig = desenhar({ molde: 'malha_quadriculada', dados });
+  assert.match(fig.descricao, /escala 0,5 km por quadradinho/);
+  assert.match(fig.svg, />x \(km\)</); assert.match(fig.svg, />1,5</); assert.match(fig.svg, /stroke-dasharray/);
+  const sem = desenhar({ molde: 'malha_quadriculada', dados: { ...dados, eixos: false } }).svg;
+  assert.doesNotMatch(sem, /x \(km\)/); assert.doesNotMatch(sem, /stroke-dasharray/);
+  assert.match(desenhar({ molde: 'malha_quadriculada', dados: { colunas: 10, linhas: 10, eixos: true } }).svg, />10</, 'passo 2 nos eixos grandes');
+  assert.doesNotMatch(desenhar({ molde: 'malha_quadriculada', dados: { colunas: 3, linhas: 2, eixos: true } }).descricao, /escala/);
+  assert.match(validar({ molde: 'malha_quadriculada', dados: { colunas: 3, linhas: 2, passo: 0 } })[0], /passo precisa ser um número positivo/);
+  assert.match(validar({ molde: 'malha_quadriculada', dados: { colunas: 3, linhas: 2, passo: 'x' } })[0], /passo/);
+});
+
 test('registro: molde inexistente, campo desconhecido e figura animada', () => {
   assert.match(validar({ molde: 'nada', dados: {} })[0], /não existe/);
   assert.match(validar({ molde: 'angulo', dados: { graus: 30, cor: 'azul' } })[0], /desconhecido/);

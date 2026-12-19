@@ -240,15 +240,18 @@ Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (trans
 
 Exemplo: `{"molde":"plano_cartesiano","dados":{"x":[-4,5],"y":[-3,5],"pontos":[{"x":1,"y":3,"rotulo":"A"},{"x":4,"y":-1,"rotulo":"B"}],"segmentos":[["A","B"]],"funcoes":[{"a":0.5,"b":1}]}}`
 
-### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 0x; impressão fe74244d)
+### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 0x; impressão b6687066)
 
-Malha quadriculada com figuras (área, perímetro, ampliação, simetria) e caminhos com seta (deslocamento em mapa).
+Malha quadriculada com figuras (área, perímetro, ampliação, simetria), eixos numerados com escala e caminhos com seta (deslocamento em mapa).
 
 - `colunas`: quadradinhos na horizontal (2 a 24)
 - `linhas`: quadradinhos na vertical (2 a 20)
 - `figuras`: opcional: [{ "pontos": [[0,0],[4,0],[4,3]], "rotulo": "A" }] (vértices nos cruzamentos; (0,0) = canto de baixo à esquerda)
 - `caminhos`: opcional: [{ "pontos": [[0,0],[3,0],[3,2]] }] (seta no fim)
 - `pontos`: opcional: [{ "x": 1, "y": 2, "rotulo": "Escola" }]
+- `eixos`: opcional: true desenha eixos x e y com valores dos intervalos
+- `passo`: opcional: valor de cada quadradinho nos eixos (padrão 1)
+- `unidade`: opcional: unidade exibida nos eixos (ex.: "km", "m")
 
 Exemplo: `{"molde":"malha_quadriculada","dados":{"colunas":10,"linhas":6,"figuras":[{"pontos":[[1,1],[5,1],[5,3],[3,3],[3,5],[1,5]],"rotulo":"F"}],"caminhos":[{"pontos":[[6,1],[9,1],[9,4]]}],"pontos":[{"x":9,"y":4,"rotulo":"Escola"}]}}`
 
