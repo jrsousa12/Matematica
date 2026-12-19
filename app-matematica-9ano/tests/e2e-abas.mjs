@@ -1,4 +1,4 @@
-// Ponta a ponta da repaginação P2a: barra de 5 botões (Início, Mapa, Praticar, Estudar, Perfil), abas Praticar e
+// Ponta a ponta da repaginação P2a e P2b: barra de 5 botões (Início, Mapa, Praticar, Estudar, Perfil), abas Praticar e
 // Estudar com os blocos, Loja no Perfil e nas moedas do topo, e as estrelas que piscam no céu.
 // Uso: servidor na porta 8080 e  node tests/e2e-abas.mjs [--fotos]  (fotos claro/escuro em ferramentas/saida/fotos-abas/)
 import { mkdirSync } from 'node:fs';
@@ -22,6 +22,11 @@ for (const esquema of ['light', 'dark']) {
   ok(abas.join() === 'home,mapa,praticar,estudar,perfil', `${esquema}: barra com Início, Mapa, Praticar, Estudar e Perfil (${abas})`);
   ok(await page.locator('.barra-inferior a[data-aba="loja"]').count() === 0, `${esquema}: a Loja saiu da barra`);
   ok(await page.locator('.barra-inferior a[data-aba="praticar"] svg').count() === 1, `${esquema}: Praticar com ícone`);
+
+  // Praticar na ordem combinada (P2b): erros, relâmpago, jogos, flashcards, simulado, laboratórios
+  await P.abrir('#/praticar');
+  const ordem = await page.$$eval('#t-praticar a', (as) => as.map((a) => a.getAttribute('href')));
+  ok(ordem.join() === '#/caderno,#/praticar/relampago,#/jogos,#/flashcards,#/praticar/simulado,#/labs', `${esquema}: Praticar na ordem combinada`);
 
   // Estrelas que piscam no céu (só a opacidade anima)
   ok(await animacao(page, '::before') === 'estrelas-piscam' && await animacao(page, '::after') === 'estrelas-piscam',
@@ -79,6 +84,47 @@ for (const esquema of ['light', 'dark']) {
   ok(P.erros.length === 0, `${esquema}: sem erros no console: ` + P.erros.join(' | '));
   await P.ctx.close();
 }
+
+// P2b: Treino relâmpago (lista das abertas, a última praticada primeiro) e Simulado (mini e código)
+const R = await novaPessoa(browser, '2027-03-01', { colorScheme: 'dark' });
+const rp = R.page;
+await R.abrir(); await R.cadastrar('Aluno Relampago');
+await rp.click('.barra-inferior a[data-aba="praticar"]'); await rp.waitForTimeout(300);
+await rp.click('#bloco-relampago'); await rp.waitForSelector('#t-relampago');
+ok(await rp.textContent('#titulo-pagina') === 'Treino relâmpago' && await marcada(rp) === 'praticar', 'relâmpago: tela própria, com Praticar marcada');
+const codigos = await rp.$$eval('[data-hab]', (bs) => bs.map((b) => b.dataset.hab));
+ok(codigos.length >= 2, `relâmpago: lista as habilidades abertas com questões rápidas (${codigos.length})`);
+ok(await rp.locator('.relampago-hab__marca').count() === 0, 'relâmpago: sem prática, nenhuma marcada como "Última praticada"');
+await R.gravar('respostas', [{ id: 'r-teste', sessao_id: 's0', questao_id: 'x', bloco_id: 'b', habilidade: codigos[1], respondida_em: '2027-02-28T10:00:00', correta: true }]);
+await R.abrir('#/praticar/relampago'); await rp.waitForSelector('#t-relampago');
+ok(await rp.getAttribute('[data-hab]', 'data-hab') === codigos[1] && (await rp.textContent('.relampago-hab')).includes('Última praticada'),
+  `relâmpago: a última praticada (${codigos[1]}) vem primeiro, com a marca`);
+if (FOTOS) await rp.screenshot({ path: `${PASTA}dark-relampago.png`, fullPage: true });
+
+await R.abrir('#/praticar/simulado'); await rp.waitForSelector('#t-simulado');
+ok(await rp.textContent('#titulo-pagina') === 'Simulado' && await rp.locator('#form-simulado').count() === 1, 'simulado: tela própria com o simulado com código');
+await rp.fill('#codigo-simulado', 'S-ERRO-0000'); await rp.click('#form-simulado button'); await rp.waitForTimeout(400);
+ok((await rp.textContent('#erro-simulado')).includes('não reconhecido'), 'simulado: código errado mostra o aviso');
+if (FOTOS) await rp.screenshot({ path: `${PASTA}dark-simulado.png`, fullPage: true });
+
+await R.abrir('#/praticar/relampago'); await rp.waitForSelector('#t-relampago');
+await rp.click(`[data-hab="${codigos[0]}"]`); await rp.waitForTimeout(800);
+const sessao = (await R.ler('config', 'sessao_atual')).value;
+ok(rp.url().endsWith('#/pratica') && sessao.relampago && sessao.itens.every((i) => i.habilidade === codigos[0]), `relâmpago: começa o treino de 60 s só da ${codigos[0]}`);
+await R.abrir('#/praticar/relampago'); await rp.waitForSelector('#t-relampago');
+await rp.click(`[data-hab="${codigos[1]}"]`); await rp.waitForTimeout(500);
+ok(rp.url().endsWith('#/praticar/relampago') && await rp.locator('.aviso-toast').count() >= 1, 'relâmpago: com sessão em andamento, avisa e não começa outro');
+await R.abrir('#/praticar/simulado'); await rp.waitForSelector('#t-simulado');
+ok(await rp.locator('#t-simulado a[href="#/pratica"]').count() === 1, 'simulado: com sessão em andamento, oferece continuar a sessão');
+ok(R.erros.length === 0, 'relâmpago e simulado: sem erros no console: ' + R.erros.join(' | '));
+await R.ctx.close();
+
+// Antes da primeira liberação nada está aberto: a lista do relâmpago avisa
+const V = await novaPessoa(browser, '2026-11-20'); // antes da liberação do calendario.json
+await V.abrir(); await V.cadastrar('Aluno Ferias'); await V.abrir('#/praticar/relampago'); await V.page.waitForSelector('#t-relampago');
+ok(await V.page.locator('[data-hab]').count() === 0 && (await V.page.textContent('#t-relampago')).includes('Ainda não há habilidade aberta'),
+  'relâmpago: sem habilidade aberta, mostra o aviso');
+await V.ctx.close();
 
 // Modo leve (marca do P1d): as estrelas ficam paradas; céu de dia: sem estrelas
 const L = await novaPessoa(browser, '2027-03-01');
