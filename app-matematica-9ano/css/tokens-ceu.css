@@ -43,7 +43,8 @@
   --cor-sobre-letra: #0a0e33;
   --cor-foco: #5ef0ff;
 
-  /* peças com "degrau": contorno de 3 px e sombra sólida embaixo */
+  /* "degrau" (contorno de 3 px e sombra sólida) só nos botões e nas fases (contorno A, 18/12/2026);
+     cartões sem contorno, com sombra macia (--sombra) */
   --borda-peca: 3px;
   --degrau: 5px;
   --raio: 20px;
@@ -54,7 +55,10 @@
   --cor-sobre-primaria: #2a1a00;
   --botao-2-fundo: #ffffff;
   --botao-2-texto: #0a0e33;
-  --sombra: 0 var(--degrau) 0 var(--cor-contorno);
+  --sombra: 0 2px 4px rgba(10, 14, 51, 0.06), 0 10px 24px rgba(10, 14, 51, 0.12);
+  --sombra-ceu: 0 12px 28px rgba(5, 8, 30, 0.4);
+  --card-borda: transparent;
+  --campo-borda: #7d86b0; /* contraste 3,5 com a folha (peça de formulário pede 3) */
 
   --cor-lousa-1: #2a1f8f;
   --cor-lousa-2: #4b2fb8;

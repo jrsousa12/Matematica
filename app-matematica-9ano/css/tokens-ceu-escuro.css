@@ -6,6 +6,9 @@
   --cor-superficie: #161c44;
   --cor-superficie-2: #1f2757;
   --cor-borda: #2b3470;
+  --sombra: 0 2px 4px rgba(0, 0, 0, 0.3), 0 12px 28px rgba(0, 0, 0, 0.45);
+  --card-borda: rgba(255, 255, 255, 0.07);
+  --campo-borda: #6b76ae;
   --folha-texto: #e8ecff;
   --folha-texto-suave: #9aa6d9;
   --folha-primaria: #8ee3ff;

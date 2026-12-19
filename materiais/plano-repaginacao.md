@@ -110,7 +110,7 @@ Risco: a tela da Questão e da Correção não cabe com folga; entra depois da P
 | Passo | O quê | Situação |
 | :--- | :--- | :--- |
 | P1a | Letras B: Baloo 2 nos títulos da Constelação, dentro do app | ✅ 19/12/2026 (app 1.46.1) |
-| P1b | Degrau só nos botões e nas fases; cartões sem contorno, com sombra macia | a fazer |
+| P1b | Degrau só nos botões e nas fases; cartões sem contorno, com sombra macia | ✅ 19/12/2026 (app 1.46.2) |
 | P1c | Dois céus ("céu escuro" e "dia e noite") e a escolha em Configurações (no cadastro entra com a P4) | a fazer, decidir horário do "dia" |
 | P1d | Corte automático de animação (celular lento ou "reduzir movimento") | a fazer |
 | P1e | Caderno e Arquipélago só no app de teste; passagem segura de quem usa | a fazer |

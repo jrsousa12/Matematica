@@ -44,6 +44,14 @@ async function pessoa(esquema) {
   ok(await page.locator('#pular-tour').count() === 0 && (await page.locator('#tour-proximo').innerText()).includes('Começar'), 'tour: 3ª tela termina com "Começar"');
   await page.click('#tour-proximo'); await page.waitForTimeout(500);
   ok(await page.locator('[data-acao=missao]').count() === 1, 'tour leva ao Início');
+  const pecas = await page.evaluate(() => {
+    const ver = (sel) => { const e = document.querySelector(sel); if (!e) return null; const c = getComputedStyle(e);
+      return { borda: parseFloat(c.borderTopWidth), sombra: c.boxShadow }; };
+    return { card: ver('.card'), botao: ver('.botao:not(.botao--fantasma)') };
+  });
+  // Contorno A: cartão sem contorno escuro e com sombra desfocada; botão com contorno de 3 px e degrau sólido (desfoque 0)
+  ok(pecas.card && pecas.card.borda <= 1 && /\d+px \d+px [1-9]\d*px/.test(pecas.card.sombra), `contorno A: cartão sem contorno, sombra macia (${pecas.card && pecas.card.sombra})`);
+  ok(pecas.botao && pecas.botao.borda === 3 && /rgb\([^)]*\) 0px 5px 0px/.test(pecas.botao.sombra), `contorno A: botão com degrau (${pecas.botao && pecas.botao.sombra})`);
   await page.evaluate(() => { location.hash = '#/rota-que-quebra'; });
   ok(N.erros.length === 0, `abertura sem erros no console (${N.erros.slice(0, 2).join(' | ')})`);
   await N.ctx.close();

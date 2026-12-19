@@ -149,6 +149,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 - **Repaginação P1a, letras B (19/12/2026, app 1.46.1):** só a Constelação troca a letra dos títulos para **Baloo 2** peso 800 (`fontes/baloo-2.woff2`, variável 400 a 800, só o subconjunto latino do Google Fonts, com × ÷ −; licença `fontes/OFL-baloo-2.txt`). Lilita One fica no app porque o Caderno e o Arquipélago (só no tester) ainda a usam. Toda regra com `var(--fonte-titulo)` precisa de `font-weight: var(--peso-titulo)` (a Lilita só tinha 400, a Baloo 2 a 400 fica fina). Teste: `e2e-ceu.mjs` ("letras B").
 
+- **Repaginação P1b, contorno A (19/12/2026, app 1.46.2):** na Constelação, "degrau" (contorno de 3 px + sombra sólida) só em botões, alternativas, teclas e fases (`.trilha__item`). Cartões (`.card`, `.lousa`, `.indicador`, `.badge`, `.modal`, `.figurinha`, `.trofeu-card`) sem contorno escuro e com `--sombra` macia (desfocada); no escuro ganham borda fina `--card-borda`. Correção (`.feedback`) mantém a borda colorida de 3 px (verde/coral), sem degrau. Campos e visor: borda de 2 px `--campo-borda` (contraste 3,5, mínimo para peça de formulário). Cartão da missão no céu: `--sombra-ceu`. Teste: `e2e-ceu.mjs` ("contorno A").
+
 ## Formato do conteúdo (o que `seed.js` espera)
 
 `js/data/blocos.json`
