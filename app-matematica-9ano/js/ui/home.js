@@ -11,6 +11,7 @@ import { cardMini, cardCodigo, ligarSimulados } from './home-simulado.js';
 import { cartaoInstalarHome, ligarAparelho } from './aparelho.js';
 import { cardCuriosidade } from './curiosidade.js';
 import { cartaoNovosVisuais, ligarAvisoVisuais } from './aviso-visuais.js';
+import { htmlMascoteSaudacao } from './home-topo.js';
 import { cardProva } from './prova-card.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
 
@@ -166,12 +167,7 @@ function cardExportacao(r) {
 
 function lousa(r) {
   const p = r.progresso;
-  const inicial = esc((r.nome || '?').trim().charAt(0).toUpperCase());
   return `<section class="lousa" aria-label="Seu progresso">
-    <div class="lousa__topo">
-      <span class="lousa__avatar" aria-hidden="true">${inicial}</span>
-      <div class="lousa__ola"><span>Olá,</span><h1>${esc(r.nome)}</h1></div>
-    </div>
     <div class="selos" aria-label="Seus números">
       <span class="selo selo--chama" title="dias seguidos">${ICONES.chama}${p.streak_atual} <small>${p.streak_atual === 1 ? 'dia' : 'dias'}<span class="sr"> seguidos</span></small></span>
       <span class="selo selo--estrela">${ICONES.estrela}${formatarNumero(p.xp_total)} <small>XP</small></span>
@@ -186,6 +182,7 @@ function lousa(r) {
       <p class="lousa__nota">${textoStreak(r)} ${r.freezeDisponivel
     ? 'Proteção da semana disponível.' : 'Proteção da semana já usada.'}</p>
     </div>
+    ${htmlMascoteSaudacao(r)}
     ${missao(r)}
   </section>`;
 }

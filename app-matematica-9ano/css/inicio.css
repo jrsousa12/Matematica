@@ -101,3 +101,18 @@
 .lousa__missao[data-bimestre] {
   border-top: 4px solid var(--bim, var(--cor-primaria));
 }
+
+/* P3a: mascote provisório e balão de saudação (substitui o avatar com a inicial) */
+.lousa__mascote { display: flex; align-items: flex-end; gap: var(--esp-2); margin-top: var(--esp-4); }
+.lousa__bicho { flex: none; width: 104px; height: 104px; }
+.lousa__balao {
+  position: relative; flex: 1; min-width: 0; margin-bottom: var(--esp-4); padding: var(--esp-3);
+  border-radius: 18px; background: var(--cor-superficie); color: var(--cor-texto);
+  box-shadow: 0 8px 20px rgba(5, 8, 40, 0.22);
+}
+.lousa__balao::after {
+  content: ""; position: absolute; left: -8px; bottom: 18px;
+  border: 8px solid transparent; border-right-color: var(--cor-superficie); border-left: 0;
+}
+.lousa .lousa__balao h1 { color: inherit; font-size: var(--texto-md); overflow-wrap: anywhere; }
+.lousa__balao p { margin-top: 2px; font-size: var(--texto-sm); }

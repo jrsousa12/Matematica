@@ -123,7 +123,7 @@ await D.page.fill('#texto-progresso', json); await D.page.click('[data-acao=rest
 const prog = await D.ler('progresso', 'aluno');
 ok(prog.xp_total === antes.progresso.xp_total && (await D.ler('respostas')).length === antes.respostas.length, 'restaurar devolve XP e respostas');
 ok((await D.ler('perfil', 'aluno')).nome === 'Aluno Diagnostica', 'restaurar devolve o perfil');
-ok((await D.page.locator('.lousa h1').innerText()) === 'Aluno', 'abre direto na tela inicial, já com o nome');
+ok((await D.page.locator('.lousa h1').innerText()) .includes('Aluno'), 'abre direto na tela inicial, já com o nome na saudação');
 ok((await D.page.locator('[data-acao=diagnostica]').count()) === 0, 'diagnóstica feita continua feita');
 
 const todosErros = [...A.erros, ...B.erros, ...C.erros, ...D.erros];

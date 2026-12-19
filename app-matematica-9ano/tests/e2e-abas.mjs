@@ -23,6 +23,14 @@ for (const esquema of ['light', 'dark']) {
   ok(await page.locator('.barra-inferior a[data-aba="loja"]').count() === 0, `${esquema}: a Loja saiu da barra`);
   ok(await page.locator('.barra-inferior a[data-aba="praticar"] svg').count() === 1, `${esquema}: Praticar com ícone`);
 
+  // Início da P3a: saudação pela hora e mascote provisório no lugar do avatar
+  await P.abrir('#/inicio');
+  const sau = await page.locator('.lousa__balao h1').innerText();
+  ok(/^(Bom dia|Boa tarde|Boa noite), Aluno!$/.test(sau), `${esquema}: saudação com o nome (${sau})`);
+  ok(await page.locator('.lousa__avatar').count() === 0, `${esquema}: o avatar com a inicial saiu`);
+  ok(await page.locator('.lousa__bicho').evaluate((i) => i.complete && i.naturalWidth > 0), `${esquema}: mascote desenhado`);
+  ok((await page.locator('.lousa__balao p').innerText()).length > 10, `${esquema}: frase do momento no balão`);
+
   // Praticar na ordem combinada (P2b): erros, relâmpago, jogos, flashcards, simulado, laboratórios
   await P.abrir('#/praticar');
   const ordem = await page.$$eval('#t-praticar a', (as) => as.map((a) => a.getAttribute('href')));
