@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { distribuicao, repartir, montarPedido } from './pedido.mjs';
 import { extrairLista, proximoNumero, conferirConta, processarLote } from './receber.mjs';
-import { montarCodigos, tabelaCodigos, conferirCodigos, codigoQuestao } from './codigos.mjs';
+import { montarCodigos, tabelaCodigos, conferirCodigos, codigoQuestao, cotaImagem } from './codigos.mjs';
 import { fichaDoLote } from './ficha.mjs';
 
 const ME = (o = {}) => ({ tipo: 'multipla_escolha', dificuldade: 'facil', contextualizada: false, enunciado: 'Quanto é 3 + 4?',
@@ -20,8 +20,8 @@ test('repartir soma sempre N e distribuicao fecha as contas', () => {
     assert.equal(Object.values(d.letras).reduce((a, b) => a + b), d.tipos.multipla_escolha);
     assert.equal(d.verdadeiras + d.falsas, d.tipos.verdadeiro_falso);
   }
-  assert.deepEqual(distribuicao(15).dificuldades, { facil: 8, media: 4, dificil: 3 }, 'lote de 15: 8 fáceis, 4 médias, 3 difíceis');
-  assert.deepEqual(distribuicao(30).dificuldades, { facil: 16, media: 8, dificil: 6 });
+  assert.deepEqual(distribuicao(50).dificuldades, { facil: 25, media: 15, dificil: 10 }, 'lote de 50: 25 fáceis, 15 médias, 10 difíceis');
+  assert.deepEqual(distribuicao(20).dificuldades, { facil: 10, media: 6, dificil: 4 });
   assert.deepEqual(repartir(4, { a: 1, b: 1, c: 1, d: 1 }), { a: 1, b: 1, c: 1, d: 1 });
 });
 
@@ -127,25 +127,25 @@ test('ficha do lote mostra numérica (resposta, forma e erros previstos), V/F e 
 
 // ---- Fase 6, passo 6.1b: códigos por questão (decisão A) ----
 
-test('montarCodigos: 15 questões = 8 fáceis, 4 médias, 3 difíceis, letras variando, metade com imagem só em geometria e medidas', () => {
-  const g = montarCodigos({ habilidade: '9G1.1', unidade: 'G', quantidade: 15 });
-  assert.equal(g.length, 15);
-  assert.deepEqual(g.map((s) => s.codigo).slice(0, 2), ['9G1.1-L1-01', '9G1.1-L1-02']);
-  assert.equal(new Set(g.map((s) => s.codigo)).size, 15);
-  const conta = (campo) => g.reduce((o, s) => ({ ...o, [s[campo]]: (o[s[campo]] ?? 0) + 1 }), {});
-  assert.deepEqual(conta('dificuldade'), { facil: 8, media: 4, dificil: 3 });
-  assert.equal(g.filter((s) => s.imagem).length, 8);
+test('montarCodigos: 50 questões = 25 fáceis, 15 médias, 10 difíceis; metade com imagem, mais nas difíceis e médias', () => {
+  const g = montarCodigos({ habilidade: '9N1.7', quantidade: 50 });
+  assert.equal(g.length, 50);
+  assert.deepEqual(g.map((s) => s.codigo).slice(0, 2), ['9N1.7-L1-01', '9N1.7-L1-02']);
+  assert.equal(new Set(g.map((s) => s.codigo)).size, 50);
+  const conta = (campo, lista = g) => lista.reduce((o, s) => ({ ...o, [s[campo]]: (o[s[campo]] ?? 0) + 1 }), {});
+  assert.deepEqual(conta('dificuldade'), { facil: 25, media: 15, dificil: 10 });
+  assert.deepEqual(conta('dificuldade', g.filter((s) => s.imagem)), { facil: 5, media: 11, dificil: 9 }, '25 com imagem: 9 difíceis, 11 médias, 5 fáceis');
+  assert.deepEqual(cotaImagem({ facil: 3, media: 1, dificil: 0 }), { facil: 1, media: 1, dificil: 0 });
+  assert.deepEqual(cotaImagem({ facil: 0, media: 0, dificil: 10 }), { facil: 0, media: 0, dificil: 9 }, 'sem fáceis, nada sobra para elas');
   const letras = g.filter((s) => typeof s.correta === 'string').map((s) => s.correta);
   assert.equal(letras.length, conta('tipo').multipla_escolha);
   assert.ok(new Set(letras).size >= 3, 'a letra certa varia');
   g.filter((s) => s.tipo === 'verdadeiro_falso').forEach((s) => assert.equal(typeof s.correta, 'boolean'));
   g.filter((s) => s.tipo === 'numerica').forEach((s) => assert.equal(s.correta, null));
-  assert.deepEqual(montarCodigos({ habilidade: '9G1.1', unidade: 'G', quantidade: 15 }), g, 'mesma entrada, mesma tabela');
-  assert.equal(montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 15, numero: 3 }).filter((s) => s.imagem).length, 0);
-  assert.equal(montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 15, comImagem: true }).filter((s) => s.imagem).length, 8, 'comImagem força a regra de G e M');
-  assert.equal(montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 15, numero: 3 })[4].codigo, '9N1.7-L3-05');
-  assert.equal(montarCodigos({ habilidade: '9M1.1', unidade: 'M', quantidade: 4 }).filter((s) => s.imagem).length, 2);
-  const novos = montarCodigos({ habilidade: '9N1.7', unidade: 'N', quantidade: 20, tiposNovos: true });
+  assert.deepEqual(montarCodigos({ habilidade: '9N1.7', quantidade: 50 }), g, 'mesma entrada, mesma tabela');
+  assert.equal(montarCodigos({ habilidade: '9N1.7', quantidade: 15, numero: 3 })[4].codigo, '9N1.7-L3-05');
+  assert.equal(montarCodigos({ habilidade: '9M1.1', quantidade: 4 }).filter((s) => s.imagem).length, 2);
+  const novos = montarCodigos({ habilidade: '9N1.7', quantidade: 20, tiposNovos: true });
   assert.ok(novos.some((s) => s.tipo === 'lacuna' || s.tipo === 'predicao' || s.tipo === 'ordenar'), 'tipos novos entram');
   assert.equal(codigoQuestao('9N1.7', 2, 7), '9N1.7-L2-07');
 });

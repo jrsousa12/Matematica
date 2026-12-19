@@ -2,7 +2,7 @@
 // Uso (na raiz): node ferramentas/gerar-pedido-ia.mjs --habilidade 9N1.11 [--quantidade 50]
 //                node ferramentas/gerar-pedido-ia.mjs --bimestre 1 [--quantidade 50]   (um pedido por habilidade do bimestre)
 //                --numero N: número do lote nos códigos das questões (9N1.7-L<N>-01...; padrão 1)
-//                --com-imagem: metade das questões leva imagem mesmo em habilidade de Números (padrão: só Geometria e Medidas)
+//                Pelo menos metade das questões leva imagem em toda habilidade (diretriz de 19/12/2026; mais nas difíceis e médias).
 //                acrescente --tipos-novos para pedir também lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado (~30%)
 // Saída: materiais/pedidos-gemini/<habilidade>.md (cole o conteúdo no Gemini; salve a resposta num arquivo e use receber-lote.mjs)
 // e <habilidade>.codigos.json (a tabela de códigos, que o receber-lote usa para conferir o que voltou).
@@ -35,7 +35,7 @@ for (const codigo of codigos) {
   const exemplos = ['multipla_escolha', 'numerica', 'verdadeiro_falso'].map((t) => dela.find((q) => q.tipo === t && !q.figura)).filter(Boolean).slice(0, 2).map(limpar);
   const existentes = dela.map((q) => limparEnunciado(q.enunciado).slice(0, 110));
   const tiposNovos = process.argv.includes('--tipos-novos');
-  const tabela = montarCodigos({ habilidade: codigo, unidade: habilidade.unidade, quantidade, numero, tiposNovos, comImagem: process.argv.includes('--com-imagem') });
+  const tabela = montarCodigos({ habilidade: codigo, quantidade, numero, tiposNovos });
   writeFileSync(join(pasta, `${codigo}.md`), montarPedido({ habilidade, quantidade, existentes, exemplos, tiposNovos, codigos: tabela }));
   writeFileSync(join(pasta, `${codigo}.codigos.json`), JSON.stringify(tabela, null, 2) + '\n');
   console.log(`${codigo}: pedido de ${quantidade} questões em materiais/pedidos-gemini/${codigo}.md (${existentes.length} enunciados existentes listados${process.argv.includes('--tipos-novos') ? '; com os tipos novos' : ''})`);

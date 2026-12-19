@@ -26,6 +26,12 @@ O app vai crescer e pode mudar de arquitetura: os testes são a rede de proteç�
 - **Antes de enviar ao `teste`:** `verificar.mjs` sem FALHA e os testes da parte mexida passando. **Antes de passar ao `main`:** `node ferramentas/cobertura/antes-do-main.mjs` dizendo PODE (suíte inteira passando e 100% de cobertura).
 - Teste que falha de vez em quando é defeito a corrigir (no app ou no teste), nunca a ignorar.
 
+## Meta de questões (diretriz do professor, 19/12/2026)
+
+- **50 questões por habilidade**, na proporção **50% fáceis, 30% médias e 20% difíceis** (25/15/10); `PROPORCAO` em `ferramentas/conteudo/regras-conjunto.mjs` vale para o pedido e para o conferidor.
+- **Pelo menos metade com apoio visual** (figura de molde, imagem, tabela, mapa, gráfico), mais nas difíceis e médias; nas fáceis só quando a questão depende do visual. O pedido marca as linhas "com imagem" (`cotaImagem` em `ferramentas/ia/codigos.mjs`). Reaproveitar os moldes; criar molde novo quando nenhum servir.
+- **Variar os contextos**, com atenção a mapas, rotas, pontos de referência e coordenadas. Texto completo: `materiais/diretriz-50-questoes.md`.
+
 ## Para o ano que vem (não fazer agora)
 
 - **Enviar modelos de documentos.** Pedido do professor, só para o ano que vem. Não iniciar sem ele pedir. (Hoje a aba Documentos do painel tem apenas o termo LGPD e a avaliação diagnóstica.)

@@ -84,6 +84,8 @@ ${tabelaCodigos(codigos)}
 - Fundo branco (#ffffff). Traço principal #1a1f36, de 2 a 3 px, linhas retas e limpas. Destaque #2a52be; preenchimento #9db4f0 ou #e3e9fb; grade #c9d1e3; alerta #c2410c. Em gráfico com várias séries, nesta ordem: #2a52be, #c2410c, #1e7a46, #6b3fc4, #8a6a00, #0e7490. Legível em preto e branco: diferencie as partes por rótulo ou hachura, não só por cor.\n- Só o desenho e os rótulos que o enunciado precisa: **sem título, sem legenda e sem frase que dê pista ou a resposta** (ex.: "observe os tamanhos" ou "5 colunas × 3 linhas").
 - Texto com \`font-family="sans-serif"\` e \`font-size\` de pelo menos 14 num viewBox de uns 400 de largura; números e letras grandes e nítidos. Arquivo de até 80 KB.
 - **Proibido** (o arquivo é recusado): \`<script>\`, \`<foreignObject>\`, \`<image>\`, atributos \`onclick\` e parecidos, \`javascript:\`, \`@import\` e qualquer link ou \`url()\` que aponte para fora do arquivo.
+- A imagem pode ser figura geométrica, reta numérica, malha ou plano cartesiano (com os eixos numerados e a escala), mapa ou croqui,
+  tabela, quadro comparativo, gráfico simples ou esquema: escolha o que deixa a questão mais clara e varie de uma questão para outra.
 - Todo número e rótulo da imagem precisa bater com o enunciado e com a resposta certa. A imagem não pode mostrar a resposta pronta.
 - O enunciado pode falar "na figura" (só vale nas questões com imagem); sem imagem, não mande olhar figura nenhuma.
 `;
@@ -121,7 +123,8 @@ ${MODELO}
 - Dificuldade: ${lista(d.dificuldades, nomesDif)}.
 - Letra da alternativa certa nas questões de múltipla escolha${tiposNovos ? ', lacuna e predição' : ''}: ${lista(d.letras)} (a certa **não pode** ficar quase sempre em A).
 - Verdadeiro ou falso: ${d.verdadeiras} verdadeiras e ${d.falsas} falsas.
-- Cerca de um terço das questões contextualizadas (situação do dia a dia, com "contextualizada": true).
+- Cerca de um terço das questões contextualizadas (situação do dia a dia, com "contextualizada": true).${codigos.length ? `
+- Apoio visual: ${codigos.filter((c) => c.imagem).length} das ${quantidade} questões com imagem (as linhas "com imagem" da tabela de códigos), mais nas difíceis e médias; nas fáceis, só quando a questão depende da imagem (localizar, identificar uma figura, ler um mapa, uma tabela ou uma reta).` : ''}
 
 ## Regras
 
@@ -141,7 +144,9 @@ ${MODELO}
 7. "explicacao_acerto" começa com "Correto!" (em V/F falsa: "Correto, é falso!") e mostra a conta em 1 ou 2 frases.
    "explicacao_erro" mostra o caminho certo, sem repetir o enunciado.
 8. Não escreva os campos "id", "habilidade", "uso", "ativa" nem "fonte": o programa preenche.${codigos.length ? ' O campo "codigo" é o único que você acrescenta.' : ''}
-9. Enunciados diferentes entre si: varie números, contextos e o que é pedido.
+9. Enunciados diferentes entre si: varie números, contextos e o que é pedido. Nada de repetir o mesmo modelo trocando só os números.
+10. Varie bem as situações de **localização**: mapas e croquis de bairro, escola ou parque, rotas, pontos de referência, plantas baixas
+   simples, malhas quadriculadas e planos cartesianos com escalas diferentes nos eixos, leitura e interpretação de pares ordenados.
 ${ex}${jaTem}${codigos.length ? secaoCodigos(codigos) : ''}
 ${tiposNovos ? REGRAS_NOVOS : ''}
 Antes de responder, refaça cada conta e confirme a letra certa.

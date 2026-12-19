@@ -66,11 +66,11 @@ test('conjunto: proporção de dificuldade, letras e V/F por habilidade', () => 
   assert.deepEqual(conferirConjunto(lista.slice(0, 3)), [], 'poucas questões não geram aviso');
   const vfs = Array.from({ length: 6 }, (_, i) => ({ ...vf, id: `9N1.5_q${200 + i}` }));
   assert.ok(conferirConjunto(vfs).some((a) => a.includes('verdadeiras')));
-  const dif = (i) => (i < 8 ? 'facil' : i < 12 ? 'media' : 'dificil');
-  const lote = Array.from({ length: 15 }, (_, i) => ({ ...me, id: `9N1.5_q${300 + i}`, correta: 'ABCD'[i % 4], dificuldade: dif(i) }));
-  assert.deepEqual(conferirConjunto(lote), [], '8/4/3 não gera aviso');
-  const antigo = lote.map((q, i) => ({ ...q, dificuldade: i < 5 ? 'facil' : i < 11 ? 'media' : 'dificil' }));
-  assert.ok(conferirConjunto(antigo).some((a) => a.includes('médias')), 'a proporção antiga 5/6/4 passa a gerar aviso');
+  const dif = (i) => (i < 10 ? 'facil' : i < 16 ? 'media' : 'dificil');
+  const lote = Array.from({ length: 20 }, (_, i) => ({ ...me, id: `9N1.5_q${300 + i}`, correta: 'ABCD'[i % 4], dificuldade: dif(i) }));
+  assert.deepEqual(conferirConjunto(lote), [], '10/6/4 (50/30/20) não gera aviso');
+  const antigo = lote.map((q, i) => ({ ...q, dificuldade: i < 6 ? 'facil' : i < 15 ? 'media' : 'dificil' }));
+  assert.ok(conferirConjunto(antigo).some((a) => a.includes('médias') && a.includes('alvo ~6')), 'a proporção antiga 6/9/5 passa a gerar aviso');
 });
 
 const FICHA = { topicos: ['Somar é juntar.', 'Subtrair é tirar.', 'Confira com a operação inversa.'],

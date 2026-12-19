@@ -53,7 +53,7 @@ doConjunto.filter((a) => !DIFICULDADE.test(a)).forEach(aviso);
 const dificuldade = doConjunto.filter((a) => DIFICULDADE.test(a));
 if (dificuldade.length) {
   const habs = new Set(dificuldade.map((a) => a.split(':')[0])).size;
-  console.log(`AVISO dificuldade: ${habs} habilidade(s) fora de 8 fáceis, 4 médias e 3 difíceis a cada 15 (rode com --detalhe para a lista)`);
+  console.log(`AVISO dificuldade: ${habs} habilidade(s) fora de 50% fáceis, 30% médias e 20% difíceis (25/15/10 em 50) (rode com --detalhe para a lista)`);
   if (process.argv.includes('--detalhe')) dificuldade.forEach((a) => console.log(`       ${a}`));
 }
 

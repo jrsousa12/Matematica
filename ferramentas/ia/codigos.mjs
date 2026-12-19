@@ -7,7 +7,9 @@ import { criarRng } from '../geradores/util.mjs';
 import { NOME_TIPO } from '../conteudo/descrever-tipos.mjs';
 
 const COM_LETRA = ['multipla_escolha', 'lacuna', 'predicao'];
-const COM_IMAGEM = ['G', 'M'];   // geometria e grandezas e medidas: metade das questões leva imagem
+// Diretriz de 19/12/2026: pelo menos metade das questões de toda habilidade com apoio visual, primeiro nas difíceis
+// (cerca de 90%), depois nas médias (~70%); as fáceis completam o que falta (só quando o visual é parte da questão).
+const FRACAO_IMAGEM = { dificil: 0.9, media: 0.7 };
 const NOME_DIF = { facil: 'fácil', media: 'média', dificil: 'difícil' };
 
 export const codigoQuestao = (habilidade, lote, n) => `${habilidade}-L${lote}-${String(n).padStart(2, '0')}`;
@@ -17,18 +19,27 @@ const repetir = (contagens) => Object.entries(contagens).flatMap(([k, v]) => Arr
 
 // Lista de { codigo, tipo, dificuldade, correta, imagem }. correta: letra (A a D), true/false (V ou F) ou null (sem letra).
 // A mesma entrada dá sempre a mesma tabela (a ordem é sorteada com semente fixa).
-// comImagem: força metade com imagem mesmo fora de G e M (ex.: piloto da 9N1.7, frações em barras e na reta).
-export function montarCodigos({ habilidade, unidade, quantidade, numero = 1, tiposNovos = false, comImagem = false }) {
+// Quantas questões de cada dificuldade levam imagem: { facil, media, dificil }, somando pelo menos a metade do lote.
+export function cotaImagem(dificuldades) {
+  const n = Object.values(dificuldades).reduce((a, b) => a + b, 0);
+  const media = Math.round((dificuldades.media ?? 0) * FRACAO_IMAGEM.media);
+  const dificil = Math.round((dificuldades.dificil ?? 0) * FRACAO_IMAGEM.dificil);
+  const facil = Math.min(dificuldades.facil ?? 0, Math.max(0, Math.ceil(n / 2) - media - dificil));
+  return { facil, media, dificil };
+}
+
+export function montarCodigos({ habilidade, quantidade, numero = 1, tiposNovos = false }) {
   const d = distribuicao(quantidade, tiposNovos);
   const rng = criarRng(semente(`${habilidade}-${numero}`));
   const tipos = rng.embaralhar(repetir(d.tipos));
   const dificuldades = rng.embaralhar(repetir(d.dificuldades));
   const letras = rng.embaralhar(repetir(d.letras));
   const vf = rng.embaralhar([...Array(d.verdadeiras).fill(true), ...Array(d.falsas).fill(false)]);
+  const cota = cotaImagem(d.dificuldades);
   return tipos.map((tipo, i) => ({
     codigo: codigoQuestao(habilidade, numero, i + 1), tipo, dificuldade: dificuldades[i],
     correta: COM_LETRA.includes(tipo) ? letras.shift() : tipo === 'verdadeiro_falso' ? vf.shift() : null,
-    imagem: (comImagem || COM_IMAGEM.includes(unidade)) && i % 2 === 0,
+    imagem: cota[dificuldades[i]]-- > 0,
   }));
 }
 

@@ -46,9 +46,9 @@ test('gerar-pedido-ia: pedido por habilidade e por bimestre', () => {
   assert.match(r.saida, /pedido de 50 questões/, 'o padrão do lote é 50');
   assert.equal(cx.lerJson('materiais/pedidos-gemini/9N1.11.codigos.json').length, 50);
   assert.equal(cx.rodar(['ferramentas/gerar-pedido-ia.mjs', '--habilidade', '9N1.11', '--quantidade', '51']).status, 1, 'acima de 50 não vale');
-  r = cx.rodar(['ferramentas/gerar-pedido-ia.mjs', '--habilidade', '9N1.7', '--com-imagem']);
+  r = cx.rodar(['ferramentas/gerar-pedido-ia.mjs', '--habilidade', '9N1.7']);
   assert.equal(r.status, 0, r.saida);
-  assert.equal(cx.lerJson('materiais/pedidos-gemini/9N1.7.codigos.json').filter((s) => s.imagem).length, 25, '--com-imagem põe imagem em habilidade de Números');
+  assert.equal(cx.lerJson('materiais/pedidos-gemini/9N1.7.codigos.json').filter((s) => s.imagem).length, 25, 'metade com imagem também em habilidade de Números');
 });
 
 test('exportar-kahoot: planilha da habilidade', () => {
