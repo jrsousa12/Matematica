@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v1.54.0';
+const VERSAO = 'mat9-v1.55.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -32,7 +32,7 @@ const ARQUIVOS = [
   'css/base.css',
   'css/componentes.css',
   'css/telas.css',
-  'css/inicio.css', 'icons/mascotes/tatu-feliz.svg', 'js/ui/home-topo.js', 'js/motor/saudacao.js',
+  'css/inicio.css', 'icons/mascotes/tatu-feliz.svg', 'js/ui/home-topo.js', 'js/motor/saudacao.js', 'js/ui/home-continuar.js', 'js/motor/continuar.js',
   'css/questao.css',
   'css/licao.css',
   'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',
@@ -43,6 +43,7 @@ const ARQUIVOS = [
   'css/visual-ceu.css', 'css/tokens-caderno.css', 'css/tokens-caderno-escuro.css', 'css/visual-caderno.css', 'css/tokens-arquipelago.css', 'css/tokens-arquipelago-escuro.css', 'css/visual-arquipelago.css',
   'css/configuracoes.css',
   'css/abas.css',
+  'css/home-ceu.css',
   'css/ceu-dia.css', 'js/motor/ceu-hora.js', 'js/ui/ceu-dia.js',
   'js/motor/modo-leve.js', 'js/ui/modo-leve.js',
   'js/ui/praticar.js', 'js/ui/estudar.js', 'js/ui/blocos-aba.js', 'js/ui/praticar-relampago.js', 'js/ui/praticar-simulado.js', 'js/ui/estudar-licoes.js',

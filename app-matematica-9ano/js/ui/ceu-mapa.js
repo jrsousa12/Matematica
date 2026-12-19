@@ -13,7 +13,7 @@ export const ponta = (x, y, r) => Array.from({ length: 10 }, (_, i) => {
   return `${(x + raio * Math.cos(a)).toFixed(2)},${(y + raio * Math.sin(a)).toFixed(2)}`;
 }).join(' ');
 
-function estrela(h, p, estado) {
+export function estrela(h, p, estado) {
   const visual = visualAtual();
   if (visual !== 'ceu') { // Caderno (folha) e Arquipélago (ilha): só muda o desenho, o toque é o mesmo
     return `<g class="estrela estrela--${estado} mv mv--${visual}" data-estrela="${esc(h.codigo)}">

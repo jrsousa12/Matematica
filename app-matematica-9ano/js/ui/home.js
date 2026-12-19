@@ -1,65 +1,25 @@
 // Tela inicial: sequência, XP, missão do dia, desafio, diagnóstica, simulados, habilidade atual e medalhas.
 
-import { resumoHome } from '../motor/resumos.js';
+import { resumoHome, resumoMapa } from '../motor/resumos.js';
 import { iniciarMissao, iniciarDesafio, iniciarDiagnostica, iniciarChefao } from '../motor/sessao.js';
 import { svgChefao } from './chefao-svg.js';
-import { esc, toast, formatarNumero, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.js';
+import { esc, toast, formatarNumero, NOME_BIMESTRE } from './comum.js';
 import { ICONES } from './icones.js';
 import { nomeDoNivel, visualAtual, palavra } from './visual.js';
-import { ilhaTopoSvg, rabiscoCadernoSvg } from './visuais-ilustra.js';
+import { ilhaTopoSvg } from './visuais-ilustra.js';
 import { cardMini, cardCodigo, ligarSimulados } from './home-simulado.js';
 import { cartaoInstalarHome, ligarAparelho } from './aparelho.js';
 import { cardCuriosidade } from './curiosidade.js';
 import { cartaoNovosVisuais, ligarAvisoVisuais } from './aviso-visuais.js';
 import { htmlMascoteSaudacao } from './home-topo.js';
+import { htmlMiniCeu, htmlContinuar } from './home-continuar.js';
 import { cardProva } from './prova-card.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
-
-const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio',
-  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão' };
 
 function textoStreak(r) {
   if (r.streak === 'feito_hoje') return 'Missão de hoje concluída. Volte amanhã para manter a sequência.';
   if (r.streak === 'pendente_hoje') return 'Faça a missão de hoje para manter a sequência.';
   return 'Conclua uma missão para começar a sua sequência.';
-}
-
-function missao(r) {
-  const icone = ICONES.alvo;
-  const s = r.sessaoEmAndamento;
-  if (s && s.tipo !== 'desafio') {
-    return `<section class="lousa__missao">
-      <span class="rotulo">${icone} ${ROTULO_SESSAO[s.tipo]} em andamento</span>
-      <h2>Continue de onde parou</h2>
-      <p>${s.itens.length} de ${s.plano.length} questões respondidas.</p>
-      <button class="botao" data-acao="continuar">Continuar</button>
-    </section>`;
-  }
-  if (r.semLiberacao) {
-    return `<section class="lousa__missao">
-      <span class="rotulo">${icone} Missão do dia</span>
-      <h2>Aguardando liberação</h2>
-      <p>O professor ainda não abriu nenhuma habilidade. Se ele passou um código, digite no Mapa.</p>
-      <a class="botao botao--claro" href="#/mapa">Abrir o mapa</a>
-    </section>`;
-  }
-  if (!r.podeMissao) {
-    return `<section class="lousa__missao">
-      <span class="rotulo">${icone} Missão do dia</span>
-      <h2>Questões em breve</h2>
-      <p>As habilidades abertas ainda não têm questões. Volte em alguns dias.</p>
-    </section>`;
-  }
-  const feita = r.sessoesHoje > 0;
-  const revisao = r.revisaoPendente ? ` ${Math.min(3, r.revisaoPendente)} delas são revisão.` : '';
-  const bim = r.habilidade ? ` data-bimestre="${r.habilidade.bimestre}"` : '';
-  const rabisco = visualAtual() === 'caderno' ? rabiscoCadernoSvg() : '';
-  return `<section class="lousa__missao"${bim}>${rabisco}
-    <span class="rotulo">${icone} ${feita ? 'Missão de hoje feita' : 'Missão do dia'}</span>
-    <h2>${r.habilidade ? esc(r.habilidade.titulo) : 'Prática do dia'}</h2>
-    <p>${feita ? 'Quer praticar mais? Uma nova prática também vale XP.' : `8 questões, cerca de 10 minutos.${revisao}`}</p>
-    <button class="botao" data-acao="missao">${feita ? 'Nova prática' : 'Começar missão'}</button>
-  </section>`;
 }
 
 function atalho(icone, corpo) {
@@ -126,21 +86,6 @@ function cardDiagnostica(r) {
     <button class="botao botao--secundario" data-acao="diagnostica" data-bimestre="${b}">Fazer a diagnóstica</button>`)).join('');
 }
 
-function cardHabilidade(r) {
-  if (!r.habilidade) return '';
-  const d = r.dominioAtual;
-  const pct = d.percentual === null ? 'Ainda sem respostas' : `${d.percentual}% de acerto nas últimas 10`;
-  const reforco = d.situacao === 'reforco'
-    ? '<p class="pequeno">Vamos reforçar: as questões ficam mais fáceis. Que tal rever a lição?</p>' : '';
-  const barra = d.percentual === null ? '' : `<div class="barra-progresso barra-progresso--dominio" aria-hidden="true">
-    <span style="width:${d.percentual}%"></span></div>`;
-  const rotHab = visualAtual() === 'arquipelago' ? 'Sua parada agora' : 'Sua habilidade agora';
-  return atalho('livro', `<span class="rotulo">${rotHab} ${htmlMedalha(d.medalha)}</span>
-    <p><strong>${esc(r.habilidade.titulo)}</strong></p>
-    <p class="pequeno suave">${NOME_SITUACAO[d.situacao]} · ${pct}</p>${barra}${reforco}
-    <a class="botao botao--fantasma botao--compacto" href="#/habilidade/${r.habilidade.codigo}">Lição, ficha e treino</a>`);
-}
-
 function cardMedalhas(r) {
   if (r.semLiberacao) return '';
   const m = r.medalhas;
@@ -165,7 +110,7 @@ function cardExportacao(r) {
   </section>`;
 }
 
-function lousa(r) {
+function lousa(r, mapa) {
   const p = r.progresso;
   return `<section class="lousa" aria-label="Seu progresso">
     <div class="selos" aria-label="Seus números">
@@ -183,18 +128,19 @@ function lousa(r) {
     ? 'Proteção da semana disponível.' : 'Proteção da semana já usada.'}</p>
     </div>
     ${htmlMascoteSaudacao(r)}
-    ${missao(r)}
+    ${htmlMiniCeu(mapa.bimestres, r.habilidade)}
+    ${htmlContinuar(r)}
   </section>`;
 }
 
 export async function render(container, params, { navegar }) {
-  const [r, miniLivre] = await Promise.all([resumoHome(), miniDaSemanaDisponivel()]);
+  const [r, miniLivre, mapa] = await Promise.all([resumoHome(), miniDaSemanaDisponivel(), resumoMapa()]);
   const curiosidade = await cardCuriosidade(r);
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
   container.innerHTML = `
     <div class="pilha grade-home">
-      <div class="pilha">${lousa(r)}</div>
-      <div class="pilha">${cartaoNovosVisuais()}${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardTarefa(r)}${cardDiagnostica(r)}${cardChefao(r)}${cardDesafio(r)}${cardSemana(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${cardJogos()}${curiosidade}</div>
+      <div class="pilha">${lousa(r, mapa)}</div>
+      <div class="pilha">${cartaoNovosVisuais()}${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardTarefa(r)}${cardDiagnostica(r)}${cardChefao(r)}${cardDesafio(r)}${cardSemana(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardMedalhas(r)}${cardJogos()}${curiosidade}</div>
     </div>`;
 
   ligarSimulados(container, navegar);

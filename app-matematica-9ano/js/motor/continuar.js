@@ -1,0 +1,30 @@
+// Bloco "Continuar" da Início (P3b): qual texto e qual botão aparecem, conforme o momento do aluno. Regra pura.
+
+const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio',
+  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão' };
+
+// r = resumoHome(). Devolve { rotulo, titulo?, texto, botao: { texto, acao | href } | null }.
+export function planoContinuar(r) {
+  const s = r.sessaoEmAndamento;
+  if (s && s.tipo !== 'desafio') {
+    return { rotulo: `${ROTULO_SESSAO[s.tipo] || 'Sessão'} em andamento`, titulo: 'Continue de onde parou',
+      texto: `${s.itens.length} de ${s.plano.length} questões respondidas.`,
+      botao: { texto: 'Continuar de onde parou', acao: 'continuar' } };
+  }
+  if (r.semLiberacao) {
+    return { rotulo: 'Missão do dia', titulo: 'Aguardando liberação',
+      texto: 'O professor ainda não abriu nenhuma habilidade. Se ele passou um código, digite no Mapa.',
+      botao: { texto: 'Abrir o mapa', href: '#/mapa' } };
+  }
+  if (!r.podeMissao) {
+    return { rotulo: 'Missão do dia', titulo: 'Questões em breve',
+      texto: 'As habilidades abertas ainda não têm questões. Volte em alguns dias.', botao: null };
+  }
+  if (r.sessoesHoje > 0) {
+    return { rotulo: 'Missão de hoje feita', texto: 'Quer praticar mais? Uma nova prática também vale XP.',
+      botao: { texto: 'Nova prática', acao: 'missao' } };
+  }
+  const revisao = r.revisaoPendente ? ` ${Math.min(3, r.revisaoPendente)} delas são revisão.` : '';
+  return { rotulo: 'Missão do dia', texto: `8 questões, cerca de 10 minutos.${revisao}`,
+    botao: { texto: r.habilidade ? `Continuar: ${r.habilidade.titulo}` : 'Começar a missão', acao: 'missao' } };
+}
