@@ -329,6 +329,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 ### Mascote principal: astronauta (decisão de 19/12/2026)
 - O **astronauta** é o mascote principal do app. O **pet** (tatu-bola, bichinho de estimação) vem no futuro; o tatu-bola provisório da trilha sai quando o astronauta entrar. Substitui a escolha "tatu-bola ou astronauta" da P4 e o código/desafio que liberava o par. Poses em `materiais/mascotes-v20/poses-25-astronauta/`.
+- **P4 (19/12/2026, tudo A):** aluno escolhe pele (5) e cabelo (4) e o céu no passo 3 do cadastro (muda em Configurações); astronauta com fala curta na correção (nunca no simulado); balão da Início some em 5 s e volta ao tocar; 3 a 5 frases por momento, uma por dia (`js/data/falas.json`, regra em `js/motor/falas.js`); só as 7 poses oficiais.
 
 ### Stories na tela (P3g, 19/12/2026)
 - `js/ui/stories.js` (fileira `htmlFileiraStories` e visor `criarVisor`), `css/stories.css`, `js/ui/stories-icones.js`, `js/ui/home-acoes.js` (`executarAcao`: missao, desafio, chefao, diagnostica, continuar, mini, instalar). Montagem em `js/ui/home.js`.

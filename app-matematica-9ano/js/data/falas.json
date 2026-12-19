@@ -1,0 +1,73 @@
+{
+  "situacao": "proposta do Claude, aguardando revisão do professor (P4a, 19/12/2026)",
+  "momentos": {
+    "inicio_sessao_aberta": { "pose": "pensando", "frases": [
+      "Você deixou uma sessão aberta. Bora terminar?",
+      "Ficou uma sessão pela metade. Vamos fechar ela?",
+      "Sua sessão está esperando você. Continua de onde parou?"
+    ] },
+    "inicio_sem_liberacao": { "pose": "neutro", "frases": [
+      "O professor ainda vai liberar as habilidades. Já já começa!",
+      "Ainda não tem habilidade aberta. Enquanto isso, explore o app.",
+      "Logo o céu acende. Fica de olho!"
+    ] },
+    "inicio_sem_questoes": { "pose": "pensando", "frases": [
+      "As questões chegam em breve. Dá uma olhada no Estudar.",
+      "Ainda sem questões para hoje. Que tal rever uma lição?",
+      "Enquanto as questões não chegam, o Estudar está aberto."
+    ] },
+    "inicio_missao_feita": { "pose": "feliz", "frases": [
+      "Missão de hoje feita. Quer praticar mais um pouco?",
+      "Mandou bem hoje! Amanhã tem missão nova.",
+      "Missão cumprida! Um jogo rápido para fechar o dia?",
+      "Hoje já foi. Sua estrela agradece!"
+    ] },
+    "inicio_sequencia": { "pose": "acenando", "frases": [
+      "Sua sequência de {dias} dias depende da missão de hoje.",
+      "São {dias} dias seguidos. Bora manter a chama acesa?",
+      "{dias} dias sem parar! Falta só a missão de hoje."
+    ] },
+    "inicio_prova_perto": { "pose": "pensando", "frases": [
+      "A prova está chegando. Que tal o plano da véspera?",
+      "Prova à vista! Uma revisão rápida ajuda muito.",
+      "Revise os seus erros hoje: é o melhor treino para a prova."
+    ] },
+    "inicio_missao_pendente": { "pose": "acenando", "frases": [
+      "Bora? A missão de hoje já está pronta.",
+      "Falta só a missão de hoje. São uns 10 minutos.",
+      "Sua missão de hoje está esperando. Vamos juntos?",
+      "8 questões e a estrela brilha mais. Bora?"
+    ] },
+    "acerto": { "pose": "feliz", "frases": [
+      "Mandou bem, continua assim.",
+      "Isso aí! Raciocínio certeiro.",
+      "Certinho! Você está pegando o jeito.",
+      "Boa! Mais uma para a conta.",
+      "Acertou em cheio!"
+    ] },
+    "erro": { "pose": "consolando", "frases": [
+      "Errar faz parte. Veja o porquê.",
+      "Quase! Leia a explicação com calma.",
+      "Esse erro é comum. Entender ele já é aprender.",
+      "Tudo bem. Na próxima você pega."
+    ] },
+    "resultado_otimo": { "pose": "comemorando", "frases": [
+      "Que sessão! Sua estrela está cada vez mais acesa.",
+      "Excelente! Amanhã tem mais.",
+      "Você está voando! Continua assim."
+    ] },
+    "resultado_medio": { "pose": "pensando", "frases": [
+      "Bom caminho! Revise os erros para subir ainda mais.",
+      "Metade do caminho andado. Os erros mostram o que treinar.",
+      "Deu para aprender bastante. Bora rever os erros?"
+    ] },
+    "resultado_baixo": { "pose": "consolando", "frases": [
+      "Hoje foi difícil, e tudo bem. Que tal rever a lição?",
+      "Todo mundo tem dia assim. A lição ajuda a destravar.",
+      "Não desanima! Cada erro mostra o que estudar."
+    ] },
+    "cadastro": { "pose": "acenando", "frases": [
+      "Esse sou eu! Me deixa com a sua cara?"
+    ] }
+  }
+}
