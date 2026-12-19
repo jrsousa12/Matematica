@@ -1802,7 +1802,7 @@ Obs.: ____________________
 
 ### 9N1.1: Escrever racionais em algarismos ou por extenso
 
-22 questões (8 fáceis, 9 médias, 5 difíceis), 0 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -1990,9 +1990,262 @@ Obs.: ____________________
     - Erro: Leia primeiro o numerador e depois o nome do denominador: 4 é quarto, 5 é quinto, 8 é oitavo e 10 é décimo.
     - Obs.: ____________________
 
+- [ ] **9N1.1_q072** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura representa uma pizza dividida em fatias iguais. As fatias pintadas indicam o que foi consumido. Como se lê essa fração por extenso?
+    - Figura: fracao_pizza
+    - A) Três oitavos.  **(correta)**
+    - B) Três quintos. (por que está errada: 5 é a quantidade de fatias que sobraram, não o total de fatias da pizza.)
+    - C) Oito terços. (por que está errada: Inverteu o numerador e o denominador ao fazer a leitura.)
+    - D) Cinco oitavos. (por que está errada: Cinco oitavos corresponde à parte que não foi pintada.)
+    - Acerto: Correto! Há 3 fatias pintadas de um total de 8 partes iguais: (3/8), que se lê 'três oitavos'.
+    - Erro: Conte as fatias pintadas (3) para o numerador e o total de fatias da pizza (8) para o denominador: (3/8), lido como 'três oitavos'.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q073** (múltipla escolha, fácil, fonte: ia) Qual fração representa a parte pintada da barra mostrada na figura?
+    - Figura: fracao_barra
+    - A) (1/6) (por que está errada: (1/6) representa a parte que ficou em branco, não a pintada.)
+    - B) (5/6)  **(correta)**
+    - C) (6/5) (por que está errada: Colocou o total de partes no numerador e as pintadas no denominador.)
+    - D) (5/1) (por que está errada: Usou apenas as partes não pintadas como denominador.)
+    - Acerto: Correto! São 5 partes pintadas em 6 partes iguais, formando a fração (5/6) (cinco sextos).
+    - Erro: A barra tem 6 partes iguais e 5 estão pintadas, então a fração é (5/6).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q074** (múltipla escolha, fácil, fonte: ia) Observe o ponto A na reta numérica. Como se lê por extenso o número representado por ele?
+    - Figura: reta_numerica
+    - A) Um inteiro e cinco décimos. (por que está errada: Um inteiro e cinco décimos (1,5) fica entre 1 e 2, não entre 0 e 1.)
+    - B) Cinco centésimos. (por que está errada: Cinco centésimos é 0,05, bem mais próximo de 0 do que a metade.)
+    - C) Cinco décimos.  **(correta)**
+    - D) Dois inteiros e cinco décimos. (por que está errada: Dois inteiros e cinco décimos (2,5) fica à direita do 2.)
+    - Acerto: Correto! O ponto A está exatamente na metade entre 0 e 1, indicando 0,5 (cinco décimos).
+    - Erro: Como há 1 tracinho dividindo o intervalo de 0 a 1 ao meio, o ponto A vale 0,5, que se lê 'cinco décimos'.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q075** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma oficina de arte, uma placa circular foi dividida em partes iguais. A fração pintada corresponde a qual leitura em língua materna?
+    - Figura: fracao_pizza
+    - A) Dois terços. (por que está errada: Contou apenas as 3 partes em branco como se fossem o total.)
+    - B) Três quintos. (por que está errada: Três quintos descreve a parte não pintada da placa.)
+    - C) Cinco meios. (por que está errada: Inverteu a ordem entre numerador e denominador.)
+    - D) Dois quintos.  **(correta)**
+    - Acerto: Correto! São 2 partes pintadas de um total de 5 partes iguais: (2/5), ou 'dois quintos'.
+    - Erro: Com 2 partes pintadas e 5 no total, temos (2/5), que se lê 'dois quintos'.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q076** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra as medidas de espessura de quatro folhas de EVA. Como se lê a medida da folha destacada na tabela?
+    - Figura: tabela
+    - A) Seis décimos de centímetro.  **(correta)**
+    - B) Seis centésimos de centímetro. (por que está errada: Seis centésimos seria escrito como 0,06, com duas casas decimais.)
+    - C) Seis inteiros de centímetro. (por que está errada: Seis inteiros é 6, e não 0,6.)
+    - D) Nove décimos de centímetro. (por que está errada: 0,9 é a medida da folha Amarela, não da linha destacada (Verde).)
+    - Acerto: Correto! A linha destacada é a Verde, com 0,6 cm — que se lê 'seis décimos de centímetro'.
+    - Erro: Na linha destacada (Verde), o valor é 0,6. O primeiro dígito após a vírgula indica décimos: 'seis décimos de centímetro'.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q077** (múltipla escolha, fácil, fonte: ia) A barra da figura está dividida em 10 partes iguais. Qual número decimal corresponde à parte pintada?
+    - Figura: fracao_barra
+    - A) 0,03 (por que está errada: 0,03 representa três centésimos, não três décimos.)
+    - B) 0,3  **(correta)**
+    - C) 3,10 (por que está errada: Apenas juntou o numerador e o denominador com vírgula.)
+    - D) 0,7 (por que está errada: 0,7 corresponde às 7 partes que não foram pintadas.)
+    - Acerto: Correto! São 3 partes de 10 ((3/10)), que na forma decimal se escreve 0,3.
+    - Erro: 3 partes pintadas em 10 formam (3/10), equivalente a 0,3 (três décimos).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q078** (múltipla escolha, fácil, contextualizada, fonte: ia) No croqui de um bairro representado na malha, cada lado de quadradinho vale 0,1 km. O caminho desenhado sai da origem e chega à Praça. Quantos décimos de quilômetro tem esse caminho?
+    - Figura: malha_quadriculada
+    - A) Quatro décimos de quilômetro. (por que está errada: Contou apenas o trecho horizontal (4 quadradinhos).)
+    - B) Dois décimos de quilômetro. (por que está errada: Contou apenas o trecho vertical (2 quadradinhos).)
+    - C) Seis décimos de quilômetro.  **(correta)**
+    - D) Oito décimos de quilômetro. (por que está errada: Somou quadradinhos além do caminho desenhado.)
+    - Acerto: Correto! O caminho percorre 4 + 2 = 6 lados de quadradinho, isto é, 0,6 km (seis décimos de quilômetro).
+    - Erro: Some os trechos do caminho: 4 na horizontal mais 2 na vertical = 6 segmentos de 0,1 km, totalizando 0,6 km (seis décimos de quilômetro).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q079** (múltipla escolha, fácil, fonte: ia) Observe os círculos divididos em partes iguais na figura. Qual leitura por extenso representa o total pintado?
+    - Figura: fracao_pizza
+    - A) Quatro quintos. (por que está errada: Inverteu o numerador e o denominador.)
+    - B) Cinco oitavos. (por que está errada: Somou as partes dos dois círculos no denominador (4 + 4 = 8).)
+    - C) Um inteiro e quatro quintos. (por que está errada: A fração correta é 1 inteiro e 1 quarto, não 1 inteiro e 4 quintos.)
+    - D) Cinco quartos.  **(correta)**
+    - Acerto: Correto! Cada círculo tem 4 partes e há 5 partes pintadas no total: (5/4), que se lê 'cinco quartos'.
+    - Erro: O denominador indica em quantas partes cada inteiro foi dividido (4), e o numerador o total pintado (5): (5/4), ou 'cinco quartos'.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q080** (numérica, fácil, fonte: ia) Observe a barra da figura. Escreva a fração que representa a parte pintada como fração irredutível.
+    - Figura: fracao_barra
+    - Resposta: **1/4** (forma pedida: fracao_irredutivel)
+    - Erro previsto 3/4: Representou a parte não pintada em vez da pintada.
+    - Acerto: Correto! A parte pintada é (2/8), que simplificada por 2 resulta em (1/4).
+    - Erro: Há 2 partes pintadas de 8 ((2/8)). Dividindo numerador e denominador por 2, obtém-se (1/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q081** (numérica, fácil, fonte: ia) Na reta numérica, qual número corresponde ao ponto B? Escreva a resposta na forma decimal.
+    - Figura: reta_numerica
+    - Resposta: **2,5** (forma pedida: decimal)
+    - Erro previsto 2,1: Tratou o único tracinho intermediário como um décimo em vez de metade.
+    - Erro previsto 1,5: Leu o intervalo entre 1 e 2 em vez de entre 2 e 3.
+    - Acerto: Correto! O ponto B está exatamente na metade entre 2 e 3, correspondendo a 2,5 (dois inteiros e cinco décimos).
+    - Erro: Como há uma divisão no meio entre 2 e 3, o ponto B indica 2,5.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q082** (numérica, fácil, contextualizada, fonte: ia) A tabela lista ingredientes em uma receita. Escreva em algarismos, como fração irredutível, a quantidade de óleo indicada na linha destacada.
+    - Figura: tabela
+    - Resposta: **3/4** (forma pedida: fracao_irredutivel)
+    - Erro previsto 4/3: Inverteu numerador e denominador.
+    - Erro previsto 1/2: Leu a linha do açúcar em vez da linha destacada (óleo).
+    - Acerto: Correto! 'Três quartos' é representado em algarismos por (3/4).
+    - Erro: Na linha destacada (Óleo), lê-se 'três quartos', que em algarismos é (3/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q083** (verdadeiro ou falso, fácil, fonte: ia) A parte pintada da barra mostrada na figura representa a fração 'sete décimos'.
+    - Figura: fracao_barra
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Há 7 partes pintadas de um total de 10, ou seja, (7/10), que se lê 'sete décimos'.
+    - Erro: É verdadeiro. A barra tem 10 partes iguais e 7 estão pintadas: (7/10) ('sete décimos').
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q084** (verdadeiro ou falso, fácil, fonte: ia) A parte pintada do círculo na figura é lida como 'um quarto'.
+    - Figura: fracao_pizza
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! O círculo está dividido em 6 partes iguais, então a fração é (1/6) ('um sexto').
+    - Erro: É falso. Contando todas as fatias do círculo, são 6 partes iguais; com 1 pintada, lê-se 'um sexto' ((1/6)).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q085** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) De acordo com a tabela, o tempo registrado para o corredor Carlos é lido como 'doze inteiros e três décimos de segundo'.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 12,3 s lê-se exatamente 'doze inteiros e três décimos de segundo'.
+    - Erro: É verdadeiro. Na linha destacada (Carlos), temos 12,3 s: 12 inteiros e 3 décimos de segundo.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q086** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma lata de suco está escrito que o conteúdo é 'nove décimos de litro'. Qual número decimal em algarismos corresponde a esse volume?
+    - A) 0,9  **(correta)**
+    - B) 0,09 (por que está errada: 0,09 corresponde a nove centésimos, não nove décimos.)
+    - C) 9,0 (por que está errada: 9,0 representa nove litros inteiros.)
+    - D) 1,9 (por que está errada: 1,9 representa um inteiro e nove décimos.)
+    - Acerto: Correto! 'Nove décimos' ocupa a primeira casa após a vírgula: 0,9.
+    - Erro: Décimos correspondem à primeira casa decimal. Assim, 'nove décimos' é 0,9.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q087** (numérica, fácil, fonte: ia) Escreva em algarismos o número 'seis inteiros e quatro décimos'. Escreva a resposta na forma decimal.
+    - Resposta: **6,4** (forma pedida: decimal)
+    - Erro previsto 6,04: Escreveu quatro centésimos em vez de quatro décimos.
+    - Erro previsto 64: Omitiu a vírgula decimal.
+    - Acerto: Correto! 6 inteiros e 4 décimos escrevem-se 6,4.
+    - Erro: Coloque o 6 antes da vírgula e o 4 na casa dos décimos (primeira casa após a vírgula): 6,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q088** (verdadeiro ou falso, fácil, fonte: ia) A fração (5/9) é lida em língua materna como 'cinco oitavos'.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! Com denominador 9, (5/9) lê-se 'cinco nonos'.
+    - Erro: É falso. O denominador 9 corresponde a 'nonos', portanto (5/9) lê-se 'cinco nonos'.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q089** (múltipla escolha, média, contextualizada, fonte: ia) Um técnico anotou na tabela a leitura em língua materna de peças de precisão. Qual alternativa traz o valor correto em algarismos para o item destacado?
+    - Figura: tabela
+    - A) 0,7 (por que está errada: 0,7 corresponde a sete décimos, não sete centésimos.)
+    - B) 0,07  **(correta)**
+    - C) 0,007 (por que está errada: 0,007 corresponde a sete milésimos.)
+    - D) 7,0 (por que está errada: 7,0 representa sete inteiros.)
+    - Acerto: Correto! 'Sete centésimos' ocupa a segunda casa após a vírgula: 0,07.
+    - Erro: Na linha destacada (P2), lê-se 'sete centésimos'. Como centésimos têm duas casas decimais, escreve-se 0,07.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q090** (múltipla escolha, média, fonte: ia) Na reta numérica, o intervalo entre 0 e 1 está dividido em 5 partes iguais. Como se escreve por extenso o valor do ponto C?
+    - Figura: reta_numerica
+    - A) Três quartos. (por que está errada: Três quartos é 0,75, mais próximo de 1 do que o ponto C.)
+    - B) Seis centésimos. (por que está errada: Seis centésimos é 0,06, muito próximo de 0.)
+    - C) Seis décimos.  **(correta)**
+    - D) Dois terços. (por que está errada: Dois terços equivale a aproximadamente 0,666..., não 0,6 exato.)
+    - Acerto: Correto! O ponto C está na 3ª marca de 5 ((3/5) = 0,6), que se lê 'seis décimos'.
+    - Erro: Cada subdivisão vale (1/5) = 0,2. O ponto C está na terceira marca: 3 × 0,2 = 0,6 ('seis décimos').
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q091** (múltipla escolha, média, contextualizada, fonte: ia) Duas barras de chocolate idênticas foram divididas em 8 partes iguais cada uma. A parte pintada mostra o total consumido por uma turma. Qual registro em língua materna descreve essa fração?
+    - Figura: fracao_barra
+    - A) Onze dezesseis avos. (por que está errada: Somou os denominadores das duas barras (8 + 8 = 16).)
+    - B) Oito onze avos. (por que está errada: Inverteu o numerador com o denominador.)
+    - C) Um inteiro e onze oitavos. (por que está errada: A forma mista correta é 'um inteiro e três oitavos', não onze oitavos.)
+    - D) Onze oitavos.  **(correta)**
+    - Acerto: Correto! São 11 partes pintadas, e cada inteiro tem 8 partes: (11/8) ('onze oitavos').
+    - Erro: Conte o total pintado (11) sobre o número de partes de uma barra inteira (8): (11/8), ou 'onze oitavos'.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q092** (múltipla escolha, média, contextualizada, fonte: ia) No mapa da vila, o ponto Biblioteca está localizado em (x, y), onde cada unidade representa 0,25 km a partir da origem (0, 0). Como se lê por extenso a distância horizontal x da Biblioteca?
+    - Figura: malha_quadriculada
+    - A) Setenta e cinco centésimos de quilômetro.  **(correta)**
+    - B) Setenta e cinco décimos de quilômetro. (por que está errada: Setenta e cinco décimos seria 7,5 km, dez vezes maior.)
+    - C) Três inteiros de quilômetro. (por que está errada: Esqueceu de multiplicar as 3 unidades por 0,25 km.)
+    - D) Cinco décimos de quilômetro. (por que está errada: 0,5 km corresponde à distância vertical (2 × 0,25), não horizontal.)
+    - Acerto: Correto! 3 × 0,25 = 0,75 km, que se lê 'setenta e cinco centésimos de quilômetro'.
+    - Erro: Na horizontal há 3 quadradinhos de 0,25 km: 3 × 0,25 = 0,75 km ('setenta e cinco centésimos de quilômetro').
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q093** (numérica, média, contextualizada, fonte: ia) O gráfico mostra a quantidade de alunos que votaram em quatro modalidades esportivas. Qual fração irredutível representa a parte dos alunos que escolheram Vôlei em relação ao total de votos?
+    - Figura: grafico_colunas
+    - Resposta: **3/10** (forma pedida: fracao_irredutivel)
+    - Erro previsto 12/28: Usou apenas a soma das outras modalidades no denominador.
+    - Acerto: Correto! Total = 16 + 12 + 8 + 4 = 40 votos; Vôlei = (12/40) = (3/10).
+    - Erro: Some todas as colunas: 16 + 12 + 8 + 4 = 40. A fração de Vôlei é (12/40), que simplificada por 4 dá (3/10).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q094** (verdadeiro ou falso, média, fonte: ia) A parte pintada da figura pode ser lida tanto como 'três sextos' quanto como 'cinco décimos', pois representa exatamente a metade de um inteiro.
+    - Figura: fracao_pizza
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! (3/6) = (1/2) = (5/10) = 0,5; todas representam a metade.
+    - Erro: É verdadeiro. A figura mostra 3 de 6 partes ((3/6)), que equivale à metade — o mesmo valor de 'cinco décimos' ((5/10)).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q095** (múltipla escolha, difícil, contextualizada, fonte: ia) No plano cartesiano do mapa de uma praça, cada unidade nos eixos vale 1 metro. Observe a localização do ponto P (chafariz) em relação aos bancos A e B. Qual alternativa traz o par de coordenadas de P e sua leitura correta por extenso?
+    - Figura: plano_cartesiano
+    - A) (−0,5; 3) — cinco décimos negativos e três inteiros. (por que está errada: Trocou os sinais de ambas as coordenadas.)
+    - B) (0,5; −3) — cinco décimos e três inteiros negativos.  **(correta)**
+    - C) (0,05; −3) — cinco centésimos e três inteiros negativos. (por que está errada: Escreveu 'cinco décimos' como 0,05 (cinco centésimos).)
+    - D) (3; −0,5) — três inteiros e cinco décimos negativos. (por que está errada: Inverteu a ordem (y, x) em vez de (x, y).)
+    - Acerto: Correto! P está em x = 0,5 (cinco décimos) e y = −3 (três inteiros negativos).
+    - Erro: Leia primeiro o eixo horizontal (x = 0,5) e depois o vertical (y = −3): (0,5; −3).
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q096** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela compara leituras em língua materna e registros em algarismos feitos por alunos. Em qual linha há uma associação INCORRETA?
+    - Figura: tabela
+    - A) Linha 1. (por que está errada: Está correta: 2 inteiros e 4 centésimos é 2,04.)
+    - B) Linha 2. (por que está errada: Está correta: 13 milésimos ocupa até a 3ª casa decimal (0,013).)
+    - C) Linha 3.  **(correta)**
+    - D) Linha 4. (por que está errada: Está correta: 8 décimos é 0,8.)
+    - Acerto: Correto! '5 inteiros e 20 milésimos' escreve-se 5,020 (ou 5,02), não 5,002 (que são dois milésimos).
+    - Erro: Verifique a linha 3: 5,002 significa '5 inteiros e 2 milésimos'. Vinte milésimos seria 5,020.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q097** (múltipla escolha, difícil, fonte: ia) Na reta numérica, o intervalo entre −1 e 0 está dividido em 4 partes iguais. Qual é a leitura correta por extenso do número indicado pelo ponto D?
+    - Figura: reta_numerica
+    - A) Menos vinte e cinco centésimos. (por que está errada: −0,25 fica uma marca à esquerda do 0, não três.)
+    - B) Três quartos positivos. (por que está errada: Ignorou que o ponto D está à esquerda do zero (número negativo).)
+    - C) Menos setenta e cinco décimos. (por que está errada: −75 décimos seria −7,5, fora desse trecho da reta.)
+    - D) Menos setenta e cinco centésimos.  **(correta)**
+    - Acerto: Correto! Três subdivisões à esquerda do zero valem −0,75 ('menos setenta e cinco centésimos').
+    - Erro: Cada marca vale 0,25. Três marcas à esquerda do 0 dão −0,75, lido como 'menos setenta e cinco centésimos'.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q098** (numérica, difícil, contextualizada, fonte: ia) No mapa de uma trilha representado na malha, cada lado de quadradinho vale 0,1 km. Qual é o comprimento total do caminho desenhado até o Mirante? Escreva a resposta na forma decimal.
+    - Figura: malha_quadriculada
+    - Resposta: **0,9** (forma pedida: decimal)
+    - Erro previsto 0,5: Contou apenas o trecho horizontal (5 quadradinhos).
+    - Erro previsto 9: Esqueceu de multiplicar por 0,1 km.
+    - Acerto: Correto! O caminho percorre 5 quadradinhos na horizontal e 4 na vertical: (5 + 4) × 0,1 = 0,9 km.
+    - Erro: De (1,1) a (6,1) são 5 unidades; de (6,1) a (6,5) são 4 unidades. Total: 9 × 0,1 = 0,9 km.
+    - Obs.: ____________________
+
+- [ ] **9N1.1_q099** (numérica, difícil, contextualizada, fonte: ia) Uma balança digital precisa de precisão até milésimos de grama. A tabela mostra a massa de duas amostras. Escreva na forma decimal a soma das duas massas.
+    - Figura: tabela
+    - Resposta: **3,092** (forma pedida: decimal)
+    - Erro previsto 3,2: Somou 0,012 e 0,08 como se ambos fossem décimos (0,12 + 0,08).
+    - Erro previsto 3,02: Escreveu doze milésimos como 0,012 e confundiu com 0,002.
+    - Acerto: Correto! 1,012 + 2,080 = 3,092 g (três inteiros e noventa e dois milésimos).
+    - Erro: Escreva em algarismos alinhando as vírgulas: 1,012 + 2,080 = 3,092 g.
+    - Obs.: ____________________
+
 ### 9N1.2: Compor e decompor decimais
 
-20 questões (6 fáceis, 9 médias, 5 difíceis), 0 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -2160,6 +2413,275 @@ Obs.: ____________________
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Como 14 × 0,1 = 1,4, a soma 5 + 1,4 resulta em 6,4, e não em 5,14.
     - Erro: É falso. 14 décimos equivalem a 1 inteiro e 4 décimos (1,4), então 5 + 1,4 = 6,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q071** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra as ordens de um número decimal registrado em uma balança. Qual número está representado?
+    - Figura: tabela
+    - A) 3,52  **(correta)**
+    - B) 35,2 (por que está errada: Deslocou a vírgula uma casa para a direita (35 inteiros e 2 décimos).)
+    - C) 0,352 (por que está errada: Deslocou a vírgula uma casa para a esquerda, zerando as unidades.)
+    - D) 3,25 (por que está errada: Trocou a ordem dos décimos (5) pela dos centésimos (2).)
+    - Acerto: Correto! 3 unidades + 5 décimos + 2 centésimos = 3 + 0,5 + 0,02 = 3,52.
+    - Erro: Componha cada ordem: 3 × 1 + 5 × 0,1 + 2 × 0,01 = 3,52.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q072** (múltipla escolha, fácil, fonte: ia) Cada barra inteira vale 1 unidade e está dividida em 10 décimos. Qual composição aditiva representa o total pintado na figura?
+    - Figura: fracao_barra
+    - A) 1 + 0,04 (por que está errada: 0,04 representa 4 centésimos, mas cada parte vale 1 décimo (0,1).)
+    - B) 1 + 0,4  **(correta)**
+    - C) 10 + 0,4 (por que está errada: Contou a barra inteira como 10 unidades em vez de 1 unidade.)
+    - D) 1 + 4 (por que está errada: Somou as 4 partes como inteiros (4) em vez de décimos (0,4).)
+    - Acerto: Correto! Há 1 barra completa (1) mais 4 décimos (0,4): 1 + 0,4 = 1,4.
+    - Erro: Uma barra inteira vale 1 e 4 partes de 10 valem 0,4. Logo, a composição é 1 + 0,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q073** (múltipla escolha, fácil, fonte: ia) Na reta numérica, o intervalo entre 1 e 2 está dividido em 5 partes iguais. Qual composição representa o ponto A?
+    - Figura: reta_numerica
+    - A) 1 + 0,2 (por que está errada: 1 + 0,2 fica na primeira marca após o 1, não na segunda.)
+    - B) 1 + 0,04 (por que está errada: Confundiu 4 décimos (0,4) com 4 centésimos (0,04).)
+    - C) 1 + 0,4  **(correta)**
+    - D) 1 + 0,6 (por que está errada: 1 + 0,6 fica na terceira marca após o 1.)
+    - Acerto: Correto! Cada parte vale 0,2; na 2ª marca após o 1 temos 1 + 2 × 0,2 = 1 + 0,4 = 1,4.
+    - Erro: Dividindo 1 unidade em 5 partes iguais, cada marca vale 0,2. O ponto A está em 1 + 0,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q074** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela lista a decomposição em moedas usada por quatro alunos. Qual é o valor total da linha destacada?
+    - Figura: tabela
+    - A) R$ 4,03 (por que está errada: Tratou as 3 moedas de R$ 0,10 como 3 centésimos (R$ 0,03).)
+    - B) R$ 3,40 (por que está errada: Inverteu a quantidade de moedas de R$ 1 com as de R$ 0,10.)
+    - C) R$ 43,00 (por que está errada: Somou como dezenas e unidades (40 + 3) sem a vírgula.)
+    - D) R$ 4,30  **(correta)**
+    - Acerto: Correto! Beto tem 4 × 1 + 3 × 0,10 = 4 + 0,30 = R$ 4,30.
+    - Erro: Na linha destacada (Beto): 4 moedas de R$ 1 e 3 moedas de R$ 0,10 formam R$ 4,30.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q075** (múltipla escolha, fácil, contextualizada, fonte: ia) No mapa da malha, o caminho sai da origem (0, 0) e vai até a Padaria. Qual soma representa o deslocamento horizontal mais o vertical?
+    - Figura: malha_quadriculada
+    - A) 0,3 + 0,2  **(correta)**
+    - B) 0,03 + 0,02 (por que está errada: Usou centésimos (0,01) em vez de décimos (0,1).)
+    - C) 3 + 2 (por que está errada: Ignorou o valor de cada intervalo no eixo (0,1 km).)
+    - D) 0,2 + 0,4 (por que está errada: Leu valores incorretos nos eixos.)
+    - Acerto: Correto! São 0,3 km na horizontal mais 0,2 km na vertical: 0,3 + 0,2 = 0,5 km.
+    - Erro: Leia os eixos: o caminho avança até 0,3 no eixo x e sobe até 0,2 no eixo y (0,3 + 0,2).
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q076** (múltipla escolha, fácil, fonte: ia) Observe o quadro de ordens da figura. Qual é o número decimal formado?
+    - Figura: tabela
+    - A) 1,48 (por que está errada: Descartou o zero na ordem das unidades.)
+    - B) 10,48  **(correta)**
+    - C) 104,8 (por que está errada: Colocou a vírgula depois dos décimos.)
+    - D) 10,048 (por que está errada: Inseriu um zero extra entre a vírgula e o 4.)
+    - Acerto: Correto! 10 + 0 + 0,4 + 0,08 = 10,48.
+    - Erro: Mantenha cada algarismo em sua ordem: 1 dezena (10), 0 unidades, 4 décimos (0,4) e 8 centésimos (0,08) = 10,48.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q077** (múltipla escolha, fácil, fonte: ia) Cada disco da figura representa 1 inteiro dividido em 4 partes iguais. Qual soma representa a parte pintada?
+    - Figura: fracao_pizza
+    - A) 1 + 0,25 (por que está errada: 0,25 corresponde à parte não pintada (1 quarto).)
+    - B) 1 + 0,5 (por que está errada: 0,5 corresponde a apenas 2 quartos pintados no segundo disco.)
+    - C) 1 + 0,75  **(correta)**
+    - D) 2 + 0,25 (por que está errada: O segundo disco não está completo; faltam 1 quarto para 2 inteiros.)
+    - Acerto: Correto! Há 1 inteiro completo (1) e 3 quartos (0,75): 1 + 0,75 = 1,75.
+    - Erro: Cada parte vale 1 ÷ 4 = 0,25. Há 1 disco inteiro mais 3 partes: 1 + 3 × 0,25 = 1 + 0,75.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q078** (múltipla escolha, fácil, fonte: ia) Na reta numérica, o ponto B está exatamente no meio entre 2 e 3. Qual decomposição representa o ponto B?
+    - Figura: reta_numerica
+    - A) 2 + 0,05 (por que está errada: 0,05 é cinco centésimos, não cinco décimos.)
+    - B) 3 + 0,5 (por que está errada: 3 + 0,5 fica entre 3 e 4, não entre 2 e 3.)
+    - C) 2 + 0,2 (por que está errada: 2 + 0,2 fica mais próximo de 2 do que a metade.)
+    - D) 2 + 0,5  **(correta)**
+    - Acerto: Correto! A metade entre 2 e 3 é 2,5 = 2 + 0,5.
+    - Erro: Entre 2 e 3, o ponto médio vale 2 inteiros mais 5 décimos: 2 + 0,5.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q079** (numérica, fácil, fonte: ia) Componha o número mostrado na tabela de ordens. Escreva a resposta na forma decimal.
+    - Figura: tabela
+    - Resposta: **5,036** (forma pedida: decimal)
+    - Erro previsto 5,36: Omitiu o zero da casa dos décimos.
+    - Erro previsto 50,36: Colocou a vírgula após os décimos.
+    - Acerto: Correto! 5 + 0 × 0,1 + 3 × 0,01 + 6 × 0,001 = 5,036.
+    - Erro: Mantenha o 0 nos décimos: 5 + 0,03 + 0,006 = 5,036.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q080** (numérica, fácil, fonte: ia) Cada barra vale 1 unidade (10 décimos). Escreva na forma decimal o número formado pelas barras pintadas na figura.
+    - Figura: fracao_barra
+    - Resposta: **2,3** (forma pedida: decimal)
+    - Erro previsto 2,03: Escreveu 3 centésimos em vez de 3 décimos.
+    - Erro previsto 23: Contou os décimos como inteiros.
+    - Acerto: Correto! 2 barras inteiras + 3 décimos = 2 + 0,3 = 2,3.
+    - Erro: São 2 barras completas (2) e 3 partes de 10 (0,3): 2 + 0,3 = 2,3.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q081** (numérica, fácil, contextualizada, fonte: ia) Na malha do parque, o trajeto vai de (0, 0) até o Lago seguindo as setas. Somando os deslocamentos horizontal e vertical, qual distância total é percorrida? Escreva na forma decimal.
+    - Figura: malha_quadriculada
+    - Resposta: **2,5** (forma pedida: decimal)
+    - Erro previsto 5: Somou o número de quadradinhos sem usar o passo 0,5 km.
+    - Erro previsto 1: Contou apenas o trecho horizontal.
+    - Acerto: Correto! Horizontal = 1 km e vertical = 1,5 km; 1 + 1,5 = 2,5 km.
+    - Erro: Leia os eixos: 1,0 km em x e 1,5 km em y. Somando: 1 + 1,5 = 2,5 km.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q082** (verdadeiro ou falso, fácil, fonte: ia) O número representado na tabela pode ser escrito como 2 × 1 + 4 × 0,1 + 9 × 0,01.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 2 × 1 + 4 × 0,1 + 9 × 0,01 = 2,49.
+    - Erro: É verdadeiro. Cada algarismo multiplica o valor de sua ordem: 2 + 0,4 + 0,09 = 2,49.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q083** (verdadeiro ou falso, fácil, fonte: ia) Na reta numérica, o ponto P corresponde à composição 3 + 0,2.
+    - Figura: reta_numerica
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! Cada marca vale 0,2; o ponto P está na 4ª marca (3 + 0,8 = 3,8).
+    - Erro: É falso. P está próximo de 4, na quarta marca após o 3: 3 + 4 × 0,2 = 3,8.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q084** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) O gráfico mostra quantas moedas de cada valor há em um pote. O valor total é igual a 3 × 1 + 2 × 0,5 + 4 × 0,25.
+    - Figura: grafico_colunas
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! São 3 de R$ 1, 2 de R$ 0,50 e 4 de R$ 0,25, somando R$ 5,00.
+    - Erro: É verdadeiro. Cada barra mostra a quantidade multiplicada pelo valor da moeda: 3 + 1 + 1 = 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q085** (múltipla escolha, fácil, fonte: ia) Qual número é obtido pela soma 9 + 0,04?
+    - A) 9,04  **(correta)**
+    - B) 9,4 (por que está errada: 9,4 é 9 + 0,4 (quatro décimos).)
+    - C) 9,004 (por que está errada: 9,004 é 9 + 0,004 (quatro milésimos).)
+    - D) 90,4 (por que está errada: 90,4 é 90 + 0,4.)
+    - Acerto: Correto! 9 unidades + 4 centésimos = 9,04.
+    - Erro: O 4 está na casa dos centésimos (2ª casa após a vírgula): 9,04.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q086** (numérica, fácil, fonte: ia) Calcule a composição 10 + 7 + 0,5 + 0,03. Escreva a resposta na forma decimal.
+    - Resposta: **17,53** (forma pedida: decimal)
+    - Erro previsto 17,8: Somou 5 décimos com 3 centésimos na mesma casa.
+    - Erro previsto 17,053: Colocou zero indevido nos décimos.
+    - Acerto: Correto! 10 + 7 + 0,5 + 0,03 = 17,53.
+    - Erro: Some cada ordem separadamente: parte inteira 17, décimos 5, centésimos 3 → 17,53.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q087** (numérica, fácil, contextualizada, fonte: ia) Um cabo tem 3 metros, 4 décimos de metro e 2 centésimos de metro. Escreva o comprimento total em metros na forma decimal.
+    - Resposta: **3,42** (forma pedida: decimal)
+    - Erro previsto 3,6: Somou 4 décimos e 2 centésimos como 6 décimos.
+    - Erro previsto 34,2: Deslocou a vírgula uma casa para a direita.
+    - Acerto: Correto! 3 + 0,4 + 0,02 = 3,42 m.
+    - Erro: Alinhe as casas decimais: 3 + 0,4 + 0,02 = 3,42 m.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q088** (verdadeiro ou falso, fácil, fonte: ia) No número 8,37, o algarismo 3 ocupa a ordem dos centésimos.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! Em 8,37, o 3 está logo após a vírgula — ordem dos décimos.
+    - Erro: É falso. Quem ocupa os centésimos é o 7; o 3 ocupa os décimos.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q089** (verdadeiro ou falso, fácil, fonte: ia) A decomposição aditiva de 0,68 é 6 + 8.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! Em 0,68, o 6 vale 0,6 e o 8 vale 0,08: 0,6 + 0,08.
+    - Erro: É falso. 6 + 8 = 14; a decomposição correta de 0,68 é 0,6 + 0,08.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q090** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra quantas moedas foram separadas em quatro caixas. Qual caixa totaliza exatamente R$ 7,65?
+    - Figura: tabela
+    - A) Caixa A (por que está errada: Caixa A: 7 + 0,50 + 0,10 = R$ 7,60.)
+    - B) Caixa B  **(correta)**
+    - C) Caixa C (por que está errada: Caixa C: 6 + 1,50 + 0,10 = R$ 7,60.)
+    - D) Caixa D (por que está errada: Caixa D: 7 + 0,60 + 0,15 = R$ 7,75.)
+    - Acerto: Correto! Caixa B: 7 × 1 + 6 × 0,10 + 1 × 0,05 = 7 + 0,60 + 0,05 = R$ 7,65.
+    - Erro: Multiplique e some cada linha. Apenas a Caixa B dá 7,65 (7 + 0,60 + 0,05).
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q091** (múltipla escolha, média, fonte: ia) O gráfico indica quantas unidades, décimos e centésimos foram usados para compor um número decimal. Qual número é esse?
+    - Figura: grafico_colunas
+    - A) 4,125 (por que está errada: Escreveu 12 décimos como se fossem 125 milésimos.)
+    - B) 4,17 (por que está errada: Somou 12 + 5 sem respeitar as ordens decimais.)
+    - C) 5,25  **(correta)**
+    - D) 16,5 (por que está errada: Tratou os 12 décimos como 12 unidades (4 + 12 = 16).)
+    - Acerto: Correto! 4 + 12 × 0,1 + 5 × 0,01 = 4 + 1,2 + 0,05 = 5,25.
+    - Erro: 12 décimos equivalem a 1,2. Somando tudo: 4 + 1,2 + 0,05 = 5,25.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q092** (múltipla escolha, média, contextualizada, fonte: ia) Na malha, cada intervalo dos eixos vale 0,25 km. Qual é a composição da distância horizontal e vertical do ponto Q?
+    - Figura: malha_quadriculada
+    - A) 5 + 3 (por que está errada: Ignorou a escala de 0,25 km nos eixos.)
+    - B) 1,25 + 0,5 (por que está errada: Subestimou a coordenada vertical (0,5 km = 2 intervalos, não 3).)
+    - C) 1,5 + 0,75 (por que está errada: Aumentou a coordenada horizontal em 1 intervalo extra.)
+    - D) 1,25 + 0,75  **(correta)**
+    - Acerto: Correto! Em x: 5 × 0,25 = 1,25; em y: 3 × 0,25 = 0,75 → 1,25 + 0,75 = 2 km.
+    - Erro: Siga as guias tracejadas até os eixos: Q fica em x = 1,25 km e y = 0,75 km.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q093** (múltipla escolha, média, fonte: ia) Na reta numérica, o intervalo entre 0 e 1 está dividido em 4 partes iguais. Qual expressão corresponde ao ponto M?
+    - Figura: reta_numerica
+    - A) 1 + 7 × 0,1 + 5 × 0,01  **(correta)**
+    - B) 1 + 5 × 0,1 + 7 × 0,01 (por que está errada: Inverteu décimos (7) e centésimos (5), obtendo 1,57.)
+    - C) 1 + 2 × 0,25 (por que está errada: 1 + 2 × 0,25 = 1,5, que é a marca do meio.)
+    - D) 7 × 0,025 (por que está errada: 7 × 0,025 = 0,175, dez vezes menor que 1,75.)
+    - Acerto: Correto! M está em 1,75 = 1 + 0,7 + 0,05 = 1 + 7 × 0,1 + 5 × 0,01.
+    - Erro: M fica 3 marcas após o 1 (cada marca = 0,25), logo 1,75 = 1 + 7 × 0,1 + 5 × 0,01.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q094** (numérica, média, fonte: ia) Componha o número indicado na tabela multiplicando cada quantidade pelo valor da ordem. Escreva na forma decimal.
+    - Figura: tabela
+    - Resposta: **21,54** (forma pedida: decimal)
+    - Erro previsto 20,154: Tratou 15 décimos como 15 centésimos/milésimos.
+    - Erro previsto 21,9: Somou 5 + 4 na mesma ordem decimal.
+    - Acerto: Correto! 2 × 10 + 15 × 0,1 + 4 × 0,01 = 20 + 1,5 + 0,04 = 21,54.
+    - Erro: Calcule cada linha: 20 + 1,5 + 0,04 = 21,54.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q095** (verdadeiro ou falso, média, fonte: ia) A quantidade pintada na figura equivale à decomposição 1 + 2 × (1/8) + 0,25.
+    - Figura: fracao_pizza
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 12/8 = 1,5 e 1 + 2/8 + 0,25 = 1 + 0,25 + 0,25 = 1,5.
+    - Erro: É verdadeiro. 1 disco inteiro (1) mais 4 oitavos (0,5) = 1,5, igual a 1 + 0,25 + 0,25.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q096** (múltipla escolha, difícil, fonte: ia) A tabela compara quatro decomposições. Qual alternativa identifica a ÚNICA que NÃO resulta no número 12,45?
+    - Figura: tabela
+    - A) Item A (por que está errada: 12 + 0,4 + 0,05 = 12,45 (correta).)
+    - B) Item B  **(correta)**
+    - C) Item C (por que está errada: 11 + 1,4 + 0,05 = 12,45 (correta).)
+    - D) Item D (por que está errada: 12 + 0,40 + 0,05 = 12,45 (correta).)
+    - Acerto: Correto! No Item B, 10 + 2,4 + 0,5 = 12,90 (e não 12,45), pois 0,5 são 5 décimos em vez de 5 centésimos.
+    - Erro: O único item diferente de 12,45 é o B: 10 + 2,4 + 0,5 = 12,90.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q097** (múltipla escolha, difícil, contextualizada, fonte: ia) No plano cartesiano do mapa de uma escola, cada unidade vale 1 metro. Observe o ponto E (entrada). Qual par de decomposições representa corretamente suas coordenadas (x, y)?
+    - Figura: plano_cartesiano
+    - A) (1 + 0,5; 2 + 0,5) (por que está errada: Inverteu as coordenadas x e y.)
+    - B) (2 + 0,05; 1 + 0,05) (por que está errada: Escreveu 5 centésimos (0,05) em vez de 5 décimos (0,5).)
+    - C) (2 + 5 × 0,1; 1 + 5 × 0,1)  **(correta)**
+    - D) (2 + 1 × 0,1; 1 + 5 × 0,1) (por que está errada: Na coordenada x usou 1 décimo em vez de 5 décimos.)
+    - Acerto: Correto! E está em (2,5; 1,5), ou seja, (2 + 5 × 0,1; 1 + 5 × 0,1).
+    - Erro: Leia primeiro o eixo x (2,5 = 2 + 5 × 0,1) e depois o eixo y (1,5 = 1 + 5 × 0,1).
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q098** (múltipla escolha, difícil, contextualizada, fonte: ia) O gráfico mostra a quantidade de fichas usadas por um aluno para montar um número decimal. Cada ficha vale 10, 0,1 ou 0,001. Qual número ele montou?
+    - Figura: grafico_colunas
+    - A) 30,264 (por que está errada: Trocou os 25 décimos por 0,25.)
+    - B) 32,64 (por que está errada: Somou 14 milésimos como 14 centésimos (0,14).)
+    - C) 302,64 (por que está errada: Multiplicou os valores por 10.)
+    - D) 32,514  **(correta)**
+    - Acerto: Correto! 3 × 10 + 25 × 0,1 + 14 × 0,001 = 30 + 2,5 + 0,014 = 32,514.
+    - Erro: Calcule: 30 + 2,5 + 0,014 = 32,514.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q099** (numérica, difícil, contextualizada, fonte: ia) Na malha de uma reserva ambiental, cada intervalo vale 0,2 km. O caminho sai da origem (0, 0) e chega ao Posto. Escreva na forma decimal a composição total do percurso.
+    - Figura: malha_quadriculada
+    - Resposta: **2** (forma pedida: decimal)
+    - Erro previsto 10: Somou 6 + 4 quadradinhos sem multiplicar pelo passo 0,2 km.
+    - Erro previsto 1,2: Considerou apenas o deslocamento horizontal.
+    - Acerto: Correto! Horizontal: 6 × 0,2 = 1,2 km; vertical: 4 × 0,2 = 0,8 km; total: 1,2 + 0,8 = 2 km.
+    - Erro: Leia os eixos: 1,2 km em x + 0,8 km em y = 2 km.
+    - Obs.: ____________________
+
+- [ ] **9N1.2_q100** (numérica, difícil, fonte: ia) A tabela mostra uma decomposição em ordens. Calcule o número decimal resultante e escreva a resposta na forma decimal.
+    - Figura: tabela
+    - Resposta: **20,478** (forma pedida: decimal)
+    - Erro previsto 18,23178: Apenas juntou os números após a vírgula.
+    - Erro previsto 20,408: Esqueceu de somar o 7 da ordem dos centésimos.
+    - Acerto: Correto! 18 + 2,3 + 0,17 + 0,008 = 20,478.
+    - Erro: Multiplique cada linha e alinhe as vírgulas: 18,000 + 2,300 + 0,170 + 0,008 = 20,478.
     - Obs.: ____________________
 
 ### 9N1.7: Frações e figuras
@@ -2986,7 +3508,7 @@ Obs.: ____________________
 
 ### 9N1.4: Comparar e ordenar, reta numérica
 
-24 questões (6 fáceis, 11 médias, 7 difíceis), 0 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -3187,6 +3709,247 @@ Obs.: ____________________
     - Ordem certa: 0,65 → 0,7 → 3/4 → 4/5
     - Acerto: Correto! Em decimal: 0,65 < 0,70 < 0,75 < 0,80.
     - Erro: Escreva todos em decimal com duas casas: 0,65; 0,70; (3/4) = 0,75 e (4/5) = 0,80. Depois compare.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q072** (múltipla escolha, fácil, fonte: ia) Observe os pontos A e B na reta numérica. Qual afirmação está correta?
+    - Figura: reta_numerica
+    - A) A < B  **(correta)**
+    - B) A > B (por que está errada: Inverteu o sentido da reta: à esquerda ficam os menores.)
+    - C) A = B (por que está errada: Os pontos estão em posições distintas (−2 e 1).)
+    - D) B < 0 (por que está errada: B vale 1, que é positivo (maior que 0).)
+    - Acerto: Correto! A = −2 está à esquerda de B = 1, portanto A < B.
+    - Erro: Na reta numérica, todo número à esquerda é menor que os que estão à direita: −2 < 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q073** (múltipla escolha, fácil, fonte: ia) Na reta numérica, qual ponto representa o MAIOR número?
+    - Figura: reta_numerica
+    - A) P (por que está errada: P = −4 é o menor número (mais à esquerda).)
+    - B) S  **(correta)**
+    - C) Q (por que está errada: Q = −2 é negativo, menor que R e S.)
+    - D) R (por que está errada: R = 0 fica à esquerda de S = 1.)
+    - Acerto: Correto! S = 1 é o ponto mais à direita na reta, portanto é o maior.
+    - Erro: O maior número é sempre o que está mais à direita na reta numérica: ponto S (1).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q074** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra as temperaturas mínimas registradas em quatro cidades. Qual cidade teve a temperatura MAIS BAIXA?
+    - Figura: tabela
+    - A) Norte (por que está errada: 2 °C é positiva, maior que as negativas.)
+    - B) Leste (por que está errada: −1 °C é maior que −4 °C.)
+    - C) Sul  **(correta)**
+    - D) Oeste (por que está errada: 5 °C é a temperatura mais alta da tabela.)
+    - Acerto: Correto! Entre −4, −1, 2 e 5, o menor valor é −4 °C (Sul).
+    - Erro: Nos números negativos, o mais afastado do zero é o menor: −4 °C (Sul).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q075** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico mostra a pontuação de quatro equipes na gincana. Qual é a ordem crescente (da menor para a maior) das equipes?
+    - Figura: grafico_colunas
+    - A) Verde, Vermelha, Azul, Amarela (por que está errada: Está em ordem decrescente (da maior para a menor).)
+    - B) Azul, Amarela, Vermelha, Verde (por que está errada: Colocou Azul (18) antes de Amarela (12).)
+    - C) Amarela, Vermelha, Azul, Verde (por que está errada: Colocou Vermelha (20) antes de Azul (18).)
+    - D) Amarela, Azul, Vermelha, Verde  **(correta)**
+    - Acerto: Correto! 12 < 18 < 20 < 25, isto é: Amarela, Azul, Vermelha, Verde.
+    - Erro: Ordene os valores das colunas do menor para o maior: 12 (Amarela), 18 (Azul), 20 (Vermelha), 25 (Verde).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q076** (múltipla escolha, fácil, fonte: ia) A barra mostra (5/8) pintados. Comparando com a metade da barra ((1/2)), o que se pode afirmar?
+    - Figura: fracao_barra
+    - A) (5/8) é maior que (1/2).  **(correta)**
+    - B) (5/8) é menor que (1/2). (por que está errada: Metade de 8 é 4, e 5 > 4.)
+    - C) (5/8) é igual a (1/2). (por que está errada: Para ser igual à metade, seriam 4 partes pintadas.)
+    - D) (5/8) é maior que 1. (por que está errada: Ainda faltam 3 partes para completar 1 inteiro.)
+    - Acerto: Correto! (1/2) = (4/8), e 5 partes são mais que 4 partes.
+    - Erro: Metade de 8 partes são 4 ((4/8)). Como há 5 pintadas, (5/8) > (1/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q077** (múltipla escolha, fácil, fonte: ia) Observe o ponto K na reta numérica. Qual número inteiro é o mais próximo de K?
+    - Figura: reta_numerica
+    - A) 1 (por que está errada: K = 1,8 está bem mais perto de 2 (distância 0,2) do que de 1 (distância 0,8).)
+    - B) 2  **(correta)**
+    - C) 0 (por que está errada: 0 está muito distante de K.)
+    - D) 3 (por que está errada: 3 está à direita de 2.)
+    - Acerto: Correto! K = 1,8 fica a apenas 0,2 unidade de 2.
+    - Erro: Conte as marcas: K está na 4ª marca entre 1 e 2 (1,8), muito mais perto de 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q078** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra a altura de quatro atletas. Quem é o MAIS ALTO?
+    - Figura: tabela
+    - A) Léo (por que está errada: 1,68 m é a menor altura.)
+    - B) Caio (por que está errada: 1,7 = 1,70 m, menor que 1,75 m.)
+    - C) Rui  **(correta)**
+    - D) Téo (por que está errada: 1,69 m é menor que 1,70 m e 1,75 m.)
+    - Acerto: Correto! Comparando: 1,68 < 1,69 < 1,70 < 1,75. Rui é o mais alto.
+    - Erro: Iguale as casas decimais (1,70) e compare: 1,75 m (Rui) é a maior medida.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q079** (múltipla escolha, fácil, fonte: ia) O círculo mostra a fração (2/6). Em relação a 1 inteiro, essa fração está mais próxima de:
+    - Figura: fracao_pizza
+    - A) 1 inteiro (por que está errada: Faltam 4 partes para 1 inteiro, enquanto só há 2 pintadas.)
+    - B) 2 inteiros (por que está errada: A fração é menor que 1 inteiro.)
+    - C) 3 inteiros (por que está errada: A fração é menor que 1 inteiro.)
+    - D) 0 (zero)  **(correta)**
+    - Acerto: Correto! (2/6) é menor que a metade ((3/6)), logo está mais próxima de 0.
+    - Erro: Como 2 é menor que a metade de 6 (que é 3), (2/6) está mais perto de 0 do que de 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q080** (numérica, fácil, fonte: ia) Observe os pontos marcados na reta numérica. Qual é o MENOR número marcado? Escreva na forma decimal.
+    - Figura: reta_numerica
+    - Resposta: **-2,5** (forma pedida: decimal)
+    - Erro previsto -1: Escolheu o maior número negativo em vez do menor.
+    - Erro previsto 0,5: Escolheu o maior número marcado.
+    - Acerto: Correto! A = −2,5 está mais à esquerda na reta numérica.
+    - Erro: O menor número é sempre o ponto mais à esquerda: A = −2,5.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q081** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o preço de um mesmo caderno em quatro lojas. Qual é o MENOR preço? Escreva apenas o número na forma decimal.
+    - Figura: tabela
+    - Resposta: **14,09** (forma pedida: decimal)
+    - Erro previsto 14,90: Confundiu maior com menor.
+    - Erro previsto 14,50: Ignorou a casa dos décimos em 14,09.
+    - Acerto: Correto! 14,09 < 14,50 < 14,90 < 15,00.
+    - Erro: Compare a primeira casa após a vírgula: 0 < 5 < 9, então 14,09 é o menor preço.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q082** (numérica, fácil, contextualizada, fonte: ia) Na malha do bairro, cada intervalo dos eixos vale 0,1 km. Qual ponto está mais longe do eixo y (maior coordenada x)? Escreva essa coordenada x na forma decimal.
+    - Figura: malha_quadriculada
+    - Resposta: **0,5** (forma pedida: decimal)
+    - Erro previsto 0,2: Leu a coordenada x do ponto A em vez de B.
+    - Erro previsto 5: Ignorou o passo 0,1 km dos eixos.
+    - Acerto: Correto! O ponto B tem x = 0,5 km (maior que x = 0,2 km de A).
+    - Erro: Siga as guias tracejadas verticais até o eixo x: A está em 0,2 e B está em 0,5.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q083** (numérica, fácil, contextualizada, fonte: ia) Arredonde o maior valor mostrado no gráfico para a dezena exata mais próxima. Escreva apenas o número.
+    - Figura: grafico_colunas
+    - Resposta: **50** (forma pedida: decimal)
+    - Erro previsto 40: Arredondou 48 para baixo em vez de para a dezena mais próxima.
+    - Erro previsto 48: Não arredondou para a dezena exata.
+    - Acerto: Correto! O maior valor é 48, que está mais próximo de 50 do que de 40.
+    - Erro: Sábado teve o maior público (48). A dezena exata mais próxima de 48 é 50.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q084** (verdadeiro ou falso, fácil, fonte: ia) Na reta numérica, o número −1 é maior que o número −3.
+    - Figura: reta_numerica
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! O ponto B (−1) está à direita de A (−3), portanto −1 > −3.
+    - Erro: É verdadeiro. Na reta numérica, −1 fica à direita de −3.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q085** (verdadeiro ou falso, fácil, fonte: ia) Na reta numérica, o ponto A está mais próximo de 1 do que de 0.
+    - Figura: reta_numerica
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! A = 0,2 está a 0,2 do 0 e a 0,8 do 1.
+    - Erro: É falso. O ponto A (0,2) fica bem mais perto do 0 do que do 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q086** (múltipla escolha, fácil, fonte: ia) A barra representa 1 inteiro dividido em 10 partes. Qual número decimal é MENOR que a parte pintada na figura?
+    - Figura: fracao_barra
+    - A) 0,35  **(correta)**
+    - B) 0,4 (por que está errada: 0,4 é igual à parte pintada, não menor.)
+    - C) 0,45 (por que está errada: 0,45 é maior que 0,4.)
+    - D) 0,5 (por que está errada: 0,5 é maior que 0,4.)
+    - Acerto: Correto! A figura mostra 0,4 (0,40), e 0,35 < 0,40.
+    - Erro: A barra pintada equivale a 0,4. Entre as opções, apenas 0,35 é menor que 0,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q087** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o saldo (em reais) de quatro contas bancárias. Qual conta tem o PIOR saldo (menor número)?
+    - Figura: tabela
+    - A) Conta 1 (por que está errada: −12,00 é maior que −25,50.)
+    - B) Conta 2  **(correta)**
+    - C) Conta 3 (por que está errada: Zero é maior que qualquer número negativo.)
+    - D) Conta 4 (por que está errada: 10,00 é positivo (maior saldo).)
+    - Acerto: Correto! −25,50 é o menor número da tabela (maior dívida).
+    - Erro: Quanto mais negativo for o saldo, menor ele é: −25,50 < −12,00 < 0 < 10.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q088** (múltipla escolha, fácil, contextualizada, fonte: ia) No plano cartesiano do mapa de uma cidade, cada unidade vale 1 km. Qual ponto está mais ao NORTE (maior coordenada y)?
+    - Figura: plano_cartesiano
+    - A) A (por que está errada: A está em y = 2, mais ao sul que C (y = 3).)
+    - B) B (por que está errada: B está em y = −1, o mais ao sul.)
+    - C) C  **(correta)**
+    - D) A e C estão igualmente ao norte (por que está errada: A tem y = 2 e C tem y = 3.)
+    - Acerto: Correto! C tem coordenada y = 3, a maior entre A (2), B (−1) e C (3).
+    - Erro: Compare apenas o eixo vertical (y): o ponto mais alto é C (y = 3).
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q089** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) De acordo com o gráfico, a equipe C fez mais pontos que a equipe A e menos pontos que a equipe B.
+    - Figura: grafico_colunas
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 15 < 21 < 28, logo C está entre A e B.
+    - Erro: É verdadeiro. Comparando as colunas: A = 15, C = 21 e B = 28.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q090** (múltipla escolha, fácil, fonte: ia) Qual potência de 10 (10, 100, 1000 ou 10000) está mais próxima do número 820?
+    - A) 10 (por que está errada: 10 está muito abaixo de 820.)
+    - B) 100 (por que está errada: A distância até 100 é 720, bem maior que até 1000.)
+    - C) 10000 (por que está errada: 10000 está muito acima de 820.)
+    - D) 1000  **(correta)**
+    - Acerto: Correto! |1000 − 820| = 180, muito menor que |820 − 100| = 720.
+    - Erro: Compare as distâncias: 820 está a 180 de 1000 e a 720 de 100. Mais perto de 1000.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q091** (múltipla escolha, média, fonte: ia) Na reta numérica, o ponto X está exatamente entre 1 e 2, na 3ª marca de 4 partes iguais. Qual número é MENOR que X?
+    - Figura: reta_numerica
+    - A) 1,68  **(correta)**
+    - B) 1,75 (por que está errada: 1,75 é igual a X.)
+    - C) 1,8 (por que está errada: 1,8 é maior que 1,75.)
+    - D) 2,0 (por que está errada: 2,0 é maior que 1,75.)
+    - Acerto: Correto! X = 1,75 e 1,68 < 1,75.
+    - Erro: X fica em 1,75. Comparando com as opções, apenas 1,68 é menor que 1,75.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q092** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra a variação de temperatura em quatro cidades. Qual é a ordem decrescente (da maior para a menor) das temperaturas?
+    - Figura: tabela
+    - A) B, D, A, C (por que está errada: Colocou −1,2 antes de −1,05, mas −1,05 > −1,2.)
+    - B) B, D, C, A  **(correta)**
+    - C) D, B, C, A (por que está errada: Colocou 0,05 antes de 0,5.)
+    - D) B, C, D, A (por que está errada: Colocou um número negativo antes de 0,05.)
+    - Acerto: Correto! 0,5 > 0,05 > −1,05 > −1,2 (B, D, C, A).
+    - Erro: Separe positivos (0,5 > 0,05) e negativos (−1,05 > −1,2): ordem B, D, C, A.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q093** (numérica, média, contextualizada, fonte: ia) Na malha, cada intervalo dos eixos vale 0,25 km. Observe os pontos M e N e escreva a DIFERENÇA entre as coordenadas x deles (maior menos menor) na forma decimal.
+    - Figura: malha_quadriculada
+    - Resposta: **1** (forma pedida: decimal)
+    - Erro previsto 4: Subtraiu os quadradinhos sem usar o passo 0,25 km.
+    - Erro previsto 1,25: Respondeu apenas a coordenada x de N.
+    - Acerto: Correto! x de N = 1,25 km e x de M = 0,25 km; 1,25 − 0,25 = 1 km.
+    - Erro: Leia os eixos: 1,25 − 0,25 = 1,0 km.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q094** (verdadeiro ou falso, média, fonte: ia) Na reta numérica, o número irracional √2 (≈ 1,41) estaria localizado à direita do ponto B (1,5).
+    - Figura: reta_numerica
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! √2 ≈ 1,41 é menor que 1,5, portanto fica à esquerda de B.
+    - Erro: É falso. Como 1,41 < 1,5, √2 fica à esquerda do ponto B.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q095** (múltipla escolha, difícil, fonte: ia) Na reta numérica, √10 está localizado entre dois inteiros consecutivos. Sabendo que 3² = 9 e 4² = 16, em qual posição da reta √10 fica mais próximo?
+    - Figura: reta_numerica
+    - A) Entre 2 e 3. (por que está errada: 3² = 9 < 10, então √10 é maior que 3.)
+    - B) Exatamente em 3,5. (por que está errada: 3,5² = 12,25, maior que 10.)
+    - C) Entre 3 e 3,5 (mais perto de 3).  **(correta)**
+    - D) Entre 3,5 e 4 (mais perto de 4). (por que está errada: Como 10 < 12,25, √10 é menor que 3,5.)
+    - Acerto: Correto! Como 9 < 10 < 12,25 (3² < 10 < 3,5²), √10 ≈ 3,16 está entre 3 e 3,5.
+    - Erro: Compare os quadrados: 3² = 9 e 3,5² = 12,25. Como 10 é mais perto de 9, √10 fica entre 3 e 3,5.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q096** (múltipla escolha, difícil, contextualizada, fonte: ia) No plano cartesiano do mapa de uma região, os pontos representam quatro sensores de temperatura. Ordenando suas coordenadas x da MENOR para a MAIOR, qual é a sequência correta?
+    - Figura: plano_cartesiano
+    - A) S, R, Q, P (por que está errada: Está em ordem decrescente (da maior para a menor).)
+    - B) Q, P, R, S (por que está errada: Inverteu P (−2,5) com Q (−0,5).)
+    - C) P, R, Q, S (por que está errada: Colocou R (1,5) antes de Q (−0,5).)
+    - D) P, Q, R, S  **(correta)**
+    - Acerto: Correto! −2,5 < −0,5 < 1,5 < 2,5 → ordem P, Q, R, S.
+    - Erro: No plano cartesiano, basta ler os pontos da esquerda para a direita: P, Q, R, S.
+    - Obs.: ____________________
+
+- [ ] **9N1.4_q097** (numérica, difícil, contextualizada, fonte: ia) A tabela lista distâncias estimadas (em km) de quatro trilhas. Qual é a diferença entre a MAIOR e a MENOR distância? Escreva na forma decimal.
+    - Figura: tabela
+    - Resposta: **0,42** (forma pedida: decimal)
+    - Erro previsto 0,32: Usou 2,4 como maior em vez de 5/2 = 2,5.
+    - Erro previsto 0,25: Usou 9/4 = 2,25 como menor em vez de 2,08.
+    - Acerto: Correto! 5/2 = 2,5 (maior) e 2,08 (menor); 2,5 − 2,08 = 0,42 km.
+    - Erro: Converta para decimal: 2,4; 2,5; 2,08; 2,25. Maior − menor = 2,5 − 2,08 = 0,42 km.
     - Obs.: ____________________
 
 ### 9N2.3: Porcentagem

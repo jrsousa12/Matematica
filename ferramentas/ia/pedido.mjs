@@ -132,11 +132,14 @@ ${MODELO}
    alternativa errada** (as três letras que não são a certa) e **nenhum** para a certa. As erradas devem vir de erros reais de aluno
    (esquecer o sinal, somar denominadores, trocar operação...), nunca números aleatórios.
 2. Numérica: "resposta" em texto, como "-3/4", "0,5" ou "12"; "forma" é "fracao_irredutivel" ou "decimal" e o enunciado diz qual forma
-   escrever; "erros_previstos" traz de 1 a 3 respostas erradas comuns, cada uma com "motivo".
+   escrever; "erros_previstos" traz de 1 a 3 respostas erradas comuns, cada uma com "motivo", e nenhuma com o mesmo valor da certa
+   (se a certa é 1/4, nada de "2/8": o app já pede para simplificar sozinho).
 3. Verdadeiro ou falso: "correta" é true ou false (sem aspas). O enunciado é uma afirmação, não uma pergunta.
 4. "conta": para toda questão de cálculo (múltipla escolha e numérica), escreva a conta que resolve o problema usando só números e
    + - × ÷ ( ) e frações com /, por exemplo "3/4 + 1/2". Ela será conferida por programa: se não bater com a resposta certa, a questão é recusada.
-   Em questão de V/F, sem cálculo ou com alternativas em frases (não só um número), omita "conta".
+   Decimal com vírgula, nunca com ponto: "(4 + 2) × 0,1" (o programa lê "1.012" como mil e doze).
+   Omita "conta" em V/F, sem cálculo e sempre que a alternativa certa não for só um número (frase, "Caixa B", "Linha 3", lista de nomes,
+   par de coordenadas, expressão como "1 + 0,4").
 5. Frações no texto (enunciado, alternativas, explicações): use exatamente \`<span class="frac"><span>3</span><span>4</span></span>\`.
    Potência: \`10<sup>2</sup>\`. Sinal de menos: "−" (U+2212). Multiplicação: "×". Divisão: "÷". Dinheiro: "R$ 12,50".
    Não use LaTeX, Markdown nem outras tags HTML.
@@ -145,6 +148,8 @@ ${MODELO}
    "explicacao_erro" mostra o caminho certo, sem repetir o enunciado.
 8. Não escreva os campos "id", "habilidade", "uso", "ativa" nem "fonte": o programa preenche.${codigos.length ? ' O campo "codigo" é o único que você acrescenta.' : ''}
 9. Enunciados diferentes entre si: varie números, contextos e o que é pedido. Nada de repetir o mesmo modelo trocando só os números.
+   Enunciado, figura e alternativas contam a mesma coisa (4 caixas na tabela = "quatro caixas" no texto; opções listadas no enunciado
+   = as mesmas das alternativas). Num mapa plano, y é norte e sul, não altura.
 10. Varie bem as situações de **localização**: mapas e croquis de bairro, escola ou parque, rotas, pontos de referência, plantas baixas
    simples, malhas quadriculadas e planos cartesianos com escalas diferentes nos eixos, leitura e interpretação de pares ordenados.
 ${ex}${jaTem}${codigos.length ? secaoCodigos(codigos) : ''}

@@ -97,6 +97,15 @@ test('malha com eixos: escala, unidade, guias e passo inválido', () => {
   assert.match(validar({ molde: 'malha_quadriculada', dados: { colunas: 3, linhas: 2, passo: 'x' } })[0], /passo/);
 });
 
+test('tabela estreita de título longo cresce até caber o título e a fonte', () => {
+  const estreita = { cabecalho: ['U', 'd'], linhas: [['3', '5']] };
+  const larg = (dados) => Number(desenhar({ molde: 'tabela', dados }).svg.match(/viewBox="0 0 ([\d.]+)/)[1]);
+  const base = larg(estreita);
+  assert.ok(larg({ ...estreita, titulo: 'Temperaturas mínimas (°C)' }) > base + 100, 'o título alarga a tabela');
+  assert.ok(larg({ ...estreita, fonteDados: 'Fonte: dados fictícios da escola.' }) > base + 50, 'a fonte também');
+  assert.equal(larg({ ...estreita, titulo: 'A' }), base, 'título curto não muda nada');
+});
+
 test('registro: molde inexistente, campo desconhecido e figura animada', () => {
   assert.match(validar({ molde: 'nada', dados: {} })[0], /não existe/);
   assert.match(validar({ molde: 'angulo', dados: { graus: 30, cor: 'azul' } })[0], /desconhecido/);

@@ -27,7 +27,7 @@ test('repartir soma sempre N e distribuicao fecha as contas', () => {
 
 test('o pedido traz habilidade, distribuição e enunciados existentes', () => {
   const t = montarPedido({ habilidade: { codigo: '9N1.5', texto: 'Calcular.' }, quantidade: 20, existentes: ['Quanto é 2 + 2?'] });
-  for (const parte of ['9N1.5', 'exatamente 20 questões', 'múltipla escolha: 12', '- Quanto é 2 + 2?', '"conta"']) assert.ok(t.includes(parte), parte);
+  for (const parte of ['9N1.5', 'exatamente 20 questões', 'múltipla escolha: 12', '- Quanto é 2 + 2?', '"conta"', 'fáceis: 10', 'Decimal com vírgula', 'nada de "2/8"', 'y é norte e sul']) assert.ok(t.includes(parte), parte);
 });
 
 test('extrairLista aceita texto em volta, cerca de código, vírgula sobrando e aspas curvas', () => {

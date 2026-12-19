@@ -386,3 +386,8 @@ Uma balança digital precisa de precisão até milésimos de grama. A tabela mos
 
 _Acerto:_ Correto! 1,012 + 2,080 = 3,092 g (três inteiros e noventa e dois milésimos).
 _Erro:_ Escreva em algarismos alinhando as vírgulas: 1,012 + 2,080 = 3,092 g.
+
+
+---
+**Aprovado em 2026-12-19:** 28 questões entraram no banco.
+IDs definitivos: 9N1.1_q072 → 9N1.1_q072; 9N1.1_q073 → 9N1.1_q073; 9N1.1_q074 → 9N1.1_q074; 9N1.1_q075 → 9N1.1_q075; 9N1.1_q076 → 9N1.1_q076; 9N1.1_q077 → 9N1.1_q077; 9N1.1_q078 → 9N1.1_q078; 9N1.1_q079 → 9N1.1_q079; 9N1.1_q080 → 9N1.1_q080; 9N1.1_q081 → 9N1.1_q081; 9N1.1_q082 → 9N1.1_q082; 9N1.1_q083 → 9N1.1_q083; 9N1.1_q084 → 9N1.1_q084; 9N1.1_q085 → 9N1.1_q085; 9N1.1_q086 → 9N1.1_q086; 9N1.1_q087 → 9N1.1_q087; 9N1.1_q088 → 9N1.1_q088; 9N1.1_q089 → 9N1.1_q089; 9N1.1_q090 → 9N1.1_q090; 9N1.1_q091 → 9N1.1_q091; 9N1.1_q092 → 9N1.1_q092; 9N1.1_q093 → 9N1.1_q093; 9N1.1_q094 → 9N1.1_q094; 9N1.1_q095 → 9N1.1_q095; 9N1.1_q096 → 9N1.1_q096; 9N1.1_q097 → 9N1.1_q097; 9N1.1_q098 → 9N1.1_q098; 9N1.1_q099 → 9N1.1_q099

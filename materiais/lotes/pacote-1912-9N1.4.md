@@ -375,3 +375,8 @@ A tabela lista distâncias estimadas (em km) de quatro trilhas. Qual é a difere
 
 _Acerto:_ Correto! 5/2 = 2,5 (maior) e 2,08 (menor); 2,5 − 2,08 = 0,42 km.
 _Erro:_ Converta para decimal: 2,4; 2,5; 2,08; 2,25. Maior − menor = 2,5 − 2,08 = 0,42 km.
+
+
+---
+**Aprovado em 2026-12-19:** 26 questões entraram no banco.
+IDs definitivos: 9N1.4_q072 → 9N1.4_q072; 9N1.4_q073 → 9N1.4_q073; 9N1.4_q074 → 9N1.4_q074; 9N1.4_q075 → 9N1.4_q075; 9N1.4_q076 → 9N1.4_q076; 9N1.4_q077 → 9N1.4_q077; 9N1.4_q078 → 9N1.4_q078; 9N1.4_q079 → 9N1.4_q079; 9N1.4_q080 → 9N1.4_q080; 9N1.4_q081 → 9N1.4_q081; 9N1.4_q082 → 9N1.4_q082; 9N1.4_q083 → 9N1.4_q083; 9N1.4_q084 → 9N1.4_q084; 9N1.4_q085 → 9N1.4_q085; 9N1.4_q086 → 9N1.4_q086; 9N1.4_q087 → 9N1.4_q087; 9N1.4_q088 → 9N1.4_q088; 9N1.4_q089 → 9N1.4_q089; 9N1.4_q090 → 9N1.4_q090; 9N1.4_q091 → 9N1.4_q091; 9N1.4_q092 → 9N1.4_q092; 9N1.4_q093 → 9N1.4_q093; 9N1.4_q094 → 9N1.4_q094; 9N1.4_q095 → 9N1.4_q095; 9N1.4_q096 → 9N1.4_q096; 9N1.4_q097 → 9N1.4_q097

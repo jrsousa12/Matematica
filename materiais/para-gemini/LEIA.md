@@ -29,7 +29,9 @@ Todas as questões levam: `codigo` (o da tabela do pedido), `tipo`, `dificuldade
 | `numerica` | `resposta` (texto, ex.: `-3/4`, `0,5`), `forma` (`fracao_irredutivel` ou `decimal`), `erros_previstos` (de 1 a 3; cada um com `resposta` diferente da certa e `motivo`) |
 | `verdadeiro_falso` | `correta` (`true` ou `false`, sem aspas). O enunciado é uma afirmação, não uma pergunta |
 
-- **`conta`:** em toda questão de cálculo (múltipla escolha e numérica), a expressão que dá a resposta certa, só com números, `+ − × ÷ ( )` e frações com `/` (ex.: `3/4 + 1/2`). Em V/F, sem cálculo ou quando as alternativas são frases (e não só um número), omita. O programa confere: conta que não aparece entre as alternativas reprova a questão (foi o que aconteceu em 5 questões do piloto).
+- **`conta`:** em toda questão de cálculo (múltipla escolha e numérica), a expressão que dá a resposta certa, só com números, `+ − × ÷ ( )` e frações com `/` (ex.: `3/4 + 1/2`). O programa confere: conta que não aparece entre as alternativas reprova a questão (foi o que aconteceu em 5 questões do piloto e em 5 do pacote de 19/12).
+  - **Decimal com vírgula, nunca com ponto:** `(4 + 2) × 0,1`, e não `(4 + 2) * 0.1`. O programa lê o ponto como separador de milhar: `1.012` vira mil e doze, não um inteiro e doze milésimos (no pacote de 19/12, 33 contas vieram com ponto).
+  - **Omita a `conta`** em V/F, em questão sem cálculo e sempre que a alternativa certa **não for só um número**: frase (`Seis décimos de quilômetro`), rótulo (`Caixa B`, `Linha 3`, `Item B`), lista de nomes em ordem, par de coordenadas, expressão (`1 + 0,4`). A conta só serve quando o número que ela dá está escrito, igual, na alternativa certa.
 - **`imagem`:** `{"descricao": "..."}` com 15 letras ou mais, só nas questões com imagem (seção 5).
 - **`uso`:** `"diagnostica"` só nas questões de diagnóstica (seção 7). Nas de prática, omita.
 
@@ -39,15 +41,18 @@ Todas as questões levam: `codigo` (o da tabela do pedido), `tipo`, `dificuldade
 
 ## 4. Regras de conteúdo (os erros que mais reprovaram)
 
-1. **Dificuldade** só `facil`, `media` ou `dificil` (nunca `medio`). A cada 15 questões: **8 fáceis, 4 médias e 3 difíceis** (em 30: 16, 8 e 6; em 50: 27, 13 e 10). Fácil é um passo só, com números pequenos.
+1. **Dificuldade** só `facil`, `media` ou `dificil` (nunca `medio`). **50% fáceis, 30% médias e 20% difíceis** (diretriz de 19/12/2026): em 50, 25, 15 e 10; em 20, 10, 6 e 4. O pedido de cada habilidade traz a conta exata. Fácil é um passo só, com números pequenos.
 2. **Letra certa** equilibrada entre A, B, C e D. Não deixe a B em 9 de 15. Evite "Ambas", "Nenhuma das anteriores" e similares; se usar, deixe sempre em D.
 3. **Enunciado limpo:** uma pergunta só. Sem rascunho ("Não, pense bem"), sem resposta, sem dica. A dica vai em `explicacao_erro`.
-4. **Erro previsto com valor diferente da certa:** `8/33` e `24/99` são o mesmo valor, então reprovam.
+4. **Erro previsto com valor diferente da certa:** `8/33` e `24/99` são o mesmo valor, então reprovam. Isso vale também para "não simplificou": se a resposta é `1/4`, **não** ponha `2/8` como erro previsto. O app já reconhece sozinho o valor certo escrito sem simplificar e pede para simplificar.
 5. **Dados possíveis:** triângulo que existe, figura que fecha, medidas proporcionais. Confira antes de entregar.
 6. **"Na figura"** só com imagem. Sem imagem, descreva tudo no texto.
 7. **Nada repetido:** não repita enunciado, contexto nem números das questões que já existem (o pedido lista).
 8. **Confira a conta duas vezes** e veja se a letra marcada tem o valor certo.
 9. **Contexto:** cerca de um terço das questões contextualizadas (compras, mapas, esportes, receitas).
+10. **Enunciado, figura e alternativas contam a mesma coisa:** se a tabela tem 4 caixas, o enunciado não pode falar em "três caixas"; se o enunciado lista as opções ("10, 100 ou 1000"), todas as alternativas precisam estar na lista (nada de 10000 fora dela). Releia o enunciado depois de montar a figura e as alternativas.
+11. **Palavra certa para cada ideia:** num mapa plano, a coordenada y indica norte e sul ("mais ao norte"), não altura nem altitude; a coordenada x indica leste e oeste.
+12. **Título de tabela curto** (até uns 25 caracteres): ele vai em cima da tabela, e título longo em tabela estreita fica apertado.
 
 ## 5. Imagens (somente SVG)
 
@@ -76,7 +81,7 @@ O arquivo é só desenho:
 
 **Estado do banco (18/12/2026, com o piloto da 9N1.7 aprovado):** 1.300 questões em 59 habilidades. **Meta: 50 questões por habilidade.** Faltam 1.792: 1º bimestre 182, 2º bimestre 525, 3º bimestre 595, 4º bimestre 490. Só 5 habilidades chegam à meta.
 
-1. **Quantidade, 1º bimestre primeiro** (19/12/2026: 9N1.1, 9N1.2 e 9N1.4 chegaram a 50 com os lotes do pacote de 19/12, aguardando o "aprovado"; pedidos prontos só com o que falta: 9N1.7 +12, 9N1.8 +20, 9N1.9 +27, 9N1.11 +9, 9N2.4 +30) (ordem do calendário, decisão do plano da Fase 6). Um lote de **50** por habilidade por pedido (decisão do professor, 18/12/2026; antes eram 15), repetido até a meta. Habilidade que já passa de 35 questões ultrapassa a meta com um lote inteiro: se não quiser passar, gere o pedido com `--quantidade` menor. Os pedidos prontos estão em `materiais/pedidos-gemini/`.
+1. **Quantidade, 1º bimestre primeiro** (19/12/2026: 9N1.1, 9N1.2 e 9N1.4 chegaram a 50 com os lotes do pacote de 19/12, aprovados e publicados no app 1.53.0; pedidos prontos só com o que falta: 9N1.7 +12, 9N1.8 +20, 9N1.9 +27, 9N1.11 +9, 9N2.4 +30) (ordem do calendário, decisão do plano da Fase 6). Um lote de **50** por habilidade por pedido (decisão do professor, 18/12/2026; antes eram 15), repetido até a meta. Habilidade que já passa de 35 questões ultrapassa a meta com um lote inteiro: se não quiser passar, gere o pedido com `--quantidade` menor. Os pedidos prontos estão em `materiais/pedidos-gemini/`.
 2. **Tipos novos, cerca de 30% de cada lote:** lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado. Hoje são 21 de 1.300 (1,6%). Pedido com `--tipos-novos`; formato em `materiais/modelo-questao-professor-tipos-novos.md`.
 3. **Questões de diagnóstica** (`uso: "diagnostica"`): 2 por habilidade, sem repetir as de prática. Hoje são 0. **Ainda não há seção no pedido para isto:** fazer antes de pedir.
 4. **Imagens: pelo menos metade de cada habilidade, em todas as unidades** (diretriz do professor, 19/12/2026, `materiais/diretriz-50-questoes.md`): cerca de 90% das difíceis, 70% das médias e as fáceis só quando dependem da imagem (localizar, identificar figura, ler mapa, tabela ou reta). Vale figura, malha ou plano com eixos e escala, mapa ou croqui, tabela, quadro, gráfico ou esquema, com as regras da seção 5; variar bem os contextos de localização e coordenadas. **Dificuldade: 50% fáceis, 30% médias e 20% difíceis** (25/15/10 em 50).
@@ -103,3 +108,4 @@ Se uma questão for recusada, o Claude Code informa o motivo ao professor, que d
 - **18/12/2026:** os pedidos de todas as habilidades foram gerados de novo com este mesmo texto (15 por lote; 9N1.7 com `--com-imagem`).
 - **18/12/2026:** o professor subiu o lote para **50 questões** (o limite do comando passou de 40 para 50). Pedidos gerados de novo com 50; o da 9N1.7 virou o lote 2 (`9N1.7-L2-NN`), porque o lote 1 foi o piloto. Num lote de 50, Geometria e Medidas levam 25 imagens.
 - **18/12/2026:** este arquivo substituiu `LEIA-AQUI-ANTES-DE-PRODUZIR-QUESTOES.md` e `FASE6-QUESTOES.md`, que tinham regras repetidas e em parte contraditórias.
+- **19/12/2026:** pacote de lotes de 50 (9N1.1 +28, 9N1.2 +30, 9N1.4 +26), feito com IA e o molde da malha com eixos. Aprovado e publicado (app 1.53.0). A conferência achou: 33 contas com ponto decimal, 5 contas em questões de resposta em frase ou rótulo, 2 erros previstos iguais à certa sem simplificar, 3 enunciados que não batiam com a figura ou as alternativas e 11 títulos de tabela longos. As regras viraram a seção 3 (`conta`) e as regras 4, 10, 11 e 12 da seção 4.

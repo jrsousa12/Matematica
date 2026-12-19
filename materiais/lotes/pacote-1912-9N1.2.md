@@ -403,3 +403,8 @@ A tabela mostra uma decomposição em ordens. Calcule o número decimal resultan
 
 _Acerto:_ Correto! 18 + 2,3 + 0,17 + 0,008 = 20,478.
 _Erro:_ Multiplique cada linha e alinhe as vírgulas: 18,000 + 2,300 + 0,170 + 0,008 = 20,478.
+
+
+---
+**Aprovado em 2026-12-19:** 30 questões entraram no banco.
+IDs definitivos: 9N1.2_q071 → 9N1.2_q071; 9N1.2_q072 → 9N1.2_q072; 9N1.2_q073 → 9N1.2_q073; 9N1.2_q074 → 9N1.2_q074; 9N1.2_q075 → 9N1.2_q075; 9N1.2_q076 → 9N1.2_q076; 9N1.2_q077 → 9N1.2_q077; 9N1.2_q078 → 9N1.2_q078; 9N1.2_q079 → 9N1.2_q079; 9N1.2_q080 → 9N1.2_q080; 9N1.2_q081 → 9N1.2_q081; 9N1.2_q082 → 9N1.2_q082; 9N1.2_q083 → 9N1.2_q083; 9N1.2_q084 → 9N1.2_q084; 9N1.2_q085 → 9N1.2_q085; 9N1.2_q086 → 9N1.2_q086; 9N1.2_q087 → 9N1.2_q087; 9N1.2_q088 → 9N1.2_q088; 9N1.2_q089 → 9N1.2_q089; 9N1.2_q090 → 9N1.2_q090; 9N1.2_q091 → 9N1.2_q091; 9N1.2_q092 → 9N1.2_q092; 9N1.2_q093 → 9N1.2_q093; 9N1.2_q094 → 9N1.2_q094; 9N1.2_q095 → 9N1.2_q095; 9N1.2_q096 → 9N1.2_q096; 9N1.2_q097 → 9N1.2_q097; 9N1.2_q098 → 9N1.2_q098; 9N1.2_q099 → 9N1.2_q099; 9N1.2_q100 → 9N1.2_q100
