@@ -24,8 +24,14 @@ const CONTAS = [
   { titulo: 'Regra de três simples (4 cadernos = R$ 36; 7 cadernos = ?)', passos: ['4 / 7 = 36 / x', '4x = 7 × 36 = 252', 'x = 252 / 4 = R$ 63'] }
 ];
 
-export async function render(container) {
-  let aba = 'casa';
+const SECOES = [['casa', 'Em casa'], ['comparar', 'Comparar'], ['contas', 'Passo a passo'], ['diario', 'Diário']];
+
+// Itens para a busca da aba Estudar (P2c): { titulo, secao, aba }.
+export const itensExtras = () => [[ATIVIDADES, 'casa'], [COMPARAR, 'comparar'], [CONTAS, 'contas']]
+  .flatMap(([lista, aba]) => lista.map((x) => ({ titulo: x.titulo, aba, secao: `Materiais extras · ${SECOES.find((s) => s[0] === aba)[1]}` })));
+
+export async function render(container, params = []) {
+  let aba = SECOES.some((s) => s[0] === params[0]) ? params[0] : 'casa';
   const desenhar = async () => {
     const feitas = (await repo.obterConfig('atividades_casa')) || {};
     const diario = (await repo.obterConfig('diario_aluno')) || [];
@@ -47,9 +53,9 @@ export async function render(container) {
         <ol class="pequeno">${c.passos.map((p) => `<li>${esc(p)}</li>`).join('')}</ol></section>`).join('');
     }
     container.innerHTML = `<div class="pilha">
-      <div class="linha linha--entre"><h1>Materiais extras</h1><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar</a></div>
+      <div class="linha linha--entre"><h1>Materiais extras</h1><a class="botao botao--fantasma botao--compacto" href="#/estudar">Voltar</a></div>
       <div class="linha">
-        ${[['casa', 'Em casa'], ['comparar', 'Comparar'], ['contas', 'Passo a passo'], ['diario', 'Diário']].map(([k, rot]) =>
+        ${SECOES.map(([k, rot]) =>
           `<button type="button" class="botao botao--compacto ${aba === k ? '' : 'botao--fantasma'}" data-aba="${k}">${rot}</button>`).join('')}
       </div>${corpo}</div>`;
     container.querySelectorAll('[data-aba]').forEach((b) => { b.onclick = () => { aba = b.dataset.aba; desenhar(); }; });

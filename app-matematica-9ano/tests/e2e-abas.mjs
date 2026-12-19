@@ -1,4 +1,4 @@
-// Ponta a ponta da repaginação P2a e P2b: barra de 5 botões (Início, Mapa, Praticar, Estudar, Perfil), abas Praticar e
+// Ponta a ponta da repaginação P2a, P2b e P2c (busca e lições da aba Estudar): barra de 5 botões (Início, Mapa, Praticar, Estudar, Perfil), abas Praticar e
 // Estudar com os blocos, Loja no Perfil e nas moedas do topo, e as estrelas que piscam no céu.
 // Uso: servidor na porta 8080 e  node tests/e2e-abas.mjs [--fotos]  (fotos claro/escuro em ferramentas/saida/fotos-abas/)
 import { mkdirSync } from 'node:fs';
@@ -57,11 +57,11 @@ for (const esquema of ['light', 'dark']) {
   await P.abrir('#/praticar');
   ok((await page.textContent('#bloco-erros')).includes('Revise seus erros (2)'), `${esquema}: conta só as questões erradas (2)`);
 
-  // Estudar: Colinhas, Glossário, Tabelas e Extras
+  // Estudar: Lições, Colinhas, Glossário, Tabelas e Extras
   await page.click('.barra-inferior a[data-aba="estudar"]'); await page.waitForTimeout(400);
   ok(await page.textContent('#titulo-pagina') === 'Estudar' && await marcada(page) === 'estudar', `${esquema}: aba Estudar abre e fica marcada`);
   const destinos = await page.$$eval('#t-estudar a', (as) => as.map((a) => a.getAttribute('href')));
-  ok(destinos.join() === '#/colinhas,#/glossario,#/tabelas,#/extras', `${esquema}: Estudar tem Colinhas, Glossário, Tabelas e Extras`);
+  ok(destinos.join() === '#/estudar/licoes,#/colinhas,#/glossario,#/tabelas,#/extras', `${esquema}: Estudar tem Lições, Colinhas, Glossário, Tabelas e Extras`);
   if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-estudar.png`, fullPage: true });
   await page.click('#t-estudar a[href="#/glossario"]'); await page.waitForTimeout(400);
   ok(await marcada(page) === 'estudar', `${esquema}: Glossário abre com Estudar marcada`);
@@ -119,11 +119,61 @@ ok(await rp.locator('#t-simulado a[href="#/pratica"]').count() === 1, 'simulado:
 ok(R.erros.length === 0, 'relâmpago e simulado: sem erros no console: ' + R.erros.join(' | '));
 await R.ctx.close();
 
+// P2c: busca "O que você quer rever?" e a tela das lições abertas
+const B = await novaPessoa(browser, '2027-03-01');
+const bp = B.page;
+await B.abrir(); await B.cadastrar('Aluno Busca'); await B.abrir('#/estudar'); await bp.waitForSelector('#busca-estudar');
+const buscar = async (q) => { await bp.fill('#busca-estudar', q); await bp.waitForTimeout(150); };
+await buscar('p');
+ok(await bp.locator('#achados-estudar').isHidden() && await bp.locator('#blocos-estudar').isVisible(), 'busca: 1 letra não busca e os blocos ficam');
+await buscar('POTENCIA');
+const achados = await bp.$$eval('#achados-estudar a', (as) => as.map((a) => a.getAttribute('href')));
+ok(achados.length > 0 && await bp.locator('#blocos-estudar').isHidden(), `busca: acha sem acento e esconde os blocos (${achados.length})`);
+if (FOTOS) await bp.screenshot({ path: `${PASTA}light-estudar-busca.png`, fullPage: true });
+ok(achados.includes('#/tabelas/potencias10') && achados.includes('#/glossario/potencia'), 'busca: acha a tabela e o termo');
+ok((await bp.textContent('#conta-estudar')).includes('resultado'), 'busca: diz quantos achou');
+await buscar('juros compostos');
+ok((await bp.getAttribute('#achados-estudar a', 'href')) === '#/extras/comparar', 'busca: acha o extra, com link para a seção');
+await bp.click('#achados-estudar a'); await bp.waitForTimeout(400);
+ok(await bp.locator('[data-aba="comparar"]:not(.botao--fantasma)').count() === 1, 'extras: abre direto na seção Comparar');
+await B.abrir('#/estudar'); await bp.waitForSelector('#busca-estudar');
+await buscar('xyzxyz');
+ok(await bp.locator('#achados-estudar a').count() === 0 && (await bp.textContent('#conta-estudar')).includes('Nada encontrado'), 'busca: sem resultado, avisa');
+await buscar('');
+ok(await bp.locator('#blocos-estudar').isVisible(), 'busca: apagar a palavra volta aos blocos');
+const termo = await B.page.evaluate(async () => (await (await fetch('js/data/glossario.json')).json()).termos.find((t) => t.bimestre === 1));
+await buscar(termo.termo);
+const linkTermo = `#/glossario/${termo.id}`;
+ok(await bp.locator(`#achados-estudar a[href="${linkTermo}"]`).count() === 1, `busca: acha o termo do glossário (${termo.termo})`);
+await bp.click(`#achados-estudar a[href="${linkTermo}"]`); await bp.waitForSelector('#busca-glossario');
+ok(await bp.inputValue('#busca-glossario') === termo.termo && await bp.locator(`#termo-${termo.id}`).count() === 1, 'glossário: abre já com o termo');
+await B.abrir('#/estudar'); await bp.click('#bloco-licoes'); await bp.waitForSelector('#t-estudar-licoes');
+if (FOTOS) await bp.screenshot({ path: `${PASTA}light-estudar-licoes.png`, fullPage: true });
+ok(await bp.textContent('#titulo-pagina') === 'Lições' && await marcada(bp) === 'estudar', 'lições: tela própria, com Estudar marcada');
+const primeira = await bp.getAttribute('.estudar-licao', 'href');
+ok(await bp.locator('.estudar-licao').count() > 0 && primeira.startsWith('#/licao/'), 'lições: lista as lições abertas');
+const tituloLicao = (await bp.textContent('.estudar-licao')).trim();
+await B.abrir('#/estudar'); await bp.waitForSelector('#busca-estudar');
+await buscar(tituloLicao.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase());
+ok(await bp.getAttribute('#achados-estudar a', 'href') === primeira, `busca: acha a lição aberta pelo título, sem acento (${tituloLicao})`);
+await bp.click('#achados-estudar a'); await bp.waitForTimeout(500);
+ok(bp.url().endsWith(primeira), 'busca: tocar no resultado abre a lição');
+await B.abrir('#/estudar/licoes'); await bp.waitForSelector('#t-estudar-licoes');
+await bp.click('.estudar-licao'); await bp.waitForTimeout(500);
+ok(bp.url().endsWith(primeira), 'lições: tocar abre a lição');
+ok(B.erros.length === 0, 'busca e lições: sem erros no console: ' + B.erros.join(' | '));
+await B.ctx.close();
+
 // Antes da primeira liberação nada está aberto: a lista do relâmpago avisa
 const V = await novaPessoa(browser, '2026-11-20'); // antes da liberação do calendario.json
 await V.abrir(); await V.cadastrar('Aluno Ferias'); await V.abrir('#/praticar/relampago'); await V.page.waitForSelector('#t-relampago');
 ok(await V.page.locator('[data-hab]').count() === 0 && (await V.page.textContent('#t-relampago')).includes('Ainda não há habilidade aberta'),
   'relâmpago: sem habilidade aberta, mostra o aviso');
+await V.abrir('#/estudar/licoes'); await V.page.waitForSelector('#t-estudar-licoes');
+ok((await V.page.textContent('#t-estudar-licoes')).includes('Ainda não há lição aberta'), 'lições: sem habilidade aberta, mostra o aviso');
+await V.abrir('#/estudar'); await V.page.fill('#busca-estudar', 'potencia'); await V.page.waitForTimeout(150);
+ok(await V.page.locator('#achados-estudar a[href^="#/licao/"]').count() === 0 && await V.page.locator('#achados-estudar a[href^="#/tabelas/"]').count() === 1,
+  'busca: sem liberação, nada de lição, só tabela');
 await V.ctx.close();
 
 // Modo leve (marca do P1d): as estrelas ficam paradas; céu de dia: sem estrelas

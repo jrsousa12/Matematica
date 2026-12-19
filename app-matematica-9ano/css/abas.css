@@ -127,3 +127,11 @@
   background: var(--cor-primaria-suave);
   color: var(--cor-primaria);
 }
+
+/* ---------- Aba Estudar: busca "O que você quer rever?" e lições (P2c) ---------- */
+.estudar-busca__rotulo { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-lg); }
+.estudar-achado { display: flex; flex-direction: column; gap: 2px; min-width: 0; text-decoration: none; color: var(--cor-texto); }
+.estudar-achado:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 3px; }
+.estudar-achado__titulo { font-weight: 700; }
+.estudar-achado__sub { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.estudar-licao { width: 100%; justify-content: flex-start; text-align: left; }

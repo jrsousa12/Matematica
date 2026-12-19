@@ -21,5 +21,5 @@ export async function render(container) {
     : `<section class="card pilha-sm"><p class="suave">Ainda não há fichas. Elas aparecem aqui quando o professor abrir uma habilidade que tenha lição.</p></section>`;
   container.innerHTML = `<div class="pilha"><section class="card pilha-sm"><h1>Minhas colinhas</h1>
     <p class="pequeno suave">As fichas-resumo das habilidades já abertas, para estudar antes da prova.</p></section>
-    ${corpo}<a class="botao botao--fantasma" href="#/perfil">Voltar ao perfil</a></div>`;
+    ${corpo}<a class="botao botao--fantasma" href="#/estudar">Voltar a Estudar</a></div>`;
 }
