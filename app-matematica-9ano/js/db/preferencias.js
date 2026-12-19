@@ -60,6 +60,22 @@ export function marcarAvisoVisuais() {
   try { localStorage.setItem(CHAVE_AVISO_VISUAIS, 'visto'); } catch (e) { /* vale só nesta visita */ }
 }
 
+// Stories da Início (P3f): quais já foram vistos HOJE, no aparelho ({ id: 'AAAA-MM-DD' }). Valem só no dia e não entram no backup.
+const CHAVE_STORIES = chave('mat9_stories_vistos');
+
+export function lerStoriesVistos(dia) {
+  try {
+    const todos = JSON.parse(localStorage.getItem(CHAVE_STORIES) || '{}');
+    return Object.fromEntries(Object.entries(todos).filter(([, d]) => d === dia));
+  } catch {
+    return {};
+  }
+}
+
+export function gravarStoriesVistos(vistos) {
+  try { localStorage.setItem(CHAVE_STORIES, JSON.stringify(vistos)); } catch { /* vale só nesta visita */ }
+}
+
 // Passagem (P1e): no principal, quem tinha escolhido Caderno ou Arquipélago vê uma vez "o app ganhou um visual novo".
 const CHAVE_AVISO_PASSAGEM = chave('mat9_aviso_passagem');
 

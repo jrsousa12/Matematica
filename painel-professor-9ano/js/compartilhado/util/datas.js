@@ -24,6 +24,12 @@ export function somarDias(dia, n) {
   return diaLocal(d);
 }
 
+// Número do dia desde 1970 (para rodízios por dia, sem fuso).
+export function numeroDoDia(dia) {
+  const [a, m, d] = String(dia).split('-').map(Number);
+  return Math.floor(Date.UTC(a, m - 1, d) / 86400000);
+}
+
 export function diferencaDias(diaA, diaB) {
   // diaB - diaA em dias inteiros
   const ms = parseDia(diaB) - parseDia(diaA);
