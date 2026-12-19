@@ -89,7 +89,7 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
   await A.gravar('progresso', [{ ...prog, moedas: 400, xp_total: 600 }]);
   await A.abrir('#/loja');
   if (esquema === 'light') {
-    ok(await page.locator('.barra-inferior a[data-aba="loja"]').count() === 1, 'loja: 4º botão da barra');
+    ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]').count() === 1, 'loja: fica no Perfil (aba Perfil marcada)');
     ok(await page.locator('.item-loja').count() === 5 && await page.locator('.item-loja--oferta').count() === 1, 'loja: 5 itens com uma oferta do dia');
     await page.click('[data-comprar="dica"]'); await page.click('[data-sim]'); await page.waitForTimeout(300);
     ok((await A.ler('config', 'loja')).value.dicas === 1, 'loja: comprar dica guarda no estoque');

@@ -46,6 +46,7 @@
   <link rel="stylesheet" href="css/questao-visuais.css">
   <link rel="stylesheet" href="css/resultado-visuais.css">
   <link rel="stylesheet" href="css/configuracoes.css">
+  <link rel="stylesheet" href="css/abas.css">
   <link rel="stylesheet" href="css/ceu-dia.css">
   <link rel="stylesheet" href="css/contraste-escuro.css" media="(prefers-color-scheme: dark)" data-escuro>
   <script>/* Tema escolhido em Configurações (mat9_tema), antes de desenhar, para não piscar. Igual a aplicarTema (js/ui/ajustes.js). */
@@ -56,6 +57,7 @@
   <header class="app-topo">
     <span class="app-topo__titulo" id="titulo-pagina">Matemática 9º Ano</span>
     <span class="pequeno suave" id="topo-extra"></span>
+    <a class="topo-moedas" id="topo-moedas" href="#/loja" hidden></a>
   </header>
 
   <main id="conteudo" tabindex="-1">
@@ -76,11 +78,17 @@
       </svg>
       Mapa
     </a>
-    <a href="#/loja" data-aba="loja">
+    <a href="#/praticar" data-aba="praticar">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-        <path d="M4 9h16l-1.5 11h-13z"/><path d="M8 9V7a4 4 0 0 1 8 0v2"/>
+        <path d="M13 2 4 14h7l-1 8 9-12h-7z"/>
       </svg>
-      Loja
+      Praticar
+    </a>
+    <a href="#/estudar" data-aba="estudar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>
+      </svg>
+      Estudar
     </a>
     <a href="#/perfil" data-aba="perfil">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">

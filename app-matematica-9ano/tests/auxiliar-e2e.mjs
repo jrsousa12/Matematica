@@ -64,6 +64,7 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
       rs.forEach((r) => t.objectStore(l).put(r)); t.oncomplete = res; }; }), [loja, registros, banco]);
   // Cadastro em 2 passos (V6.9) e tour pulado.
   const cadastrar = async (nome) => {
+    await page.waitForSelector('#continuar:visible, #nome:visible'); // a abertura pode demorar a aparecer
     if (await page.locator('#continuar:visible').count()) await page.click('#continuar');
     await page.fill('#nome', nome);
     await page.check('input[name=aceite]'); await page.click('button[type=submit]');

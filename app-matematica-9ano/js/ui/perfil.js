@@ -1,5 +1,6 @@
 // Perfil (V6.7): brasão do nível, "Seu céu" (miniatura do mapa), estatísticas, conquistas em selos (as que faltam
 // em silhueta, com a dica de como ganhar) e exportação (download, compartilhar ou copiar JSON).
+// P2a (repaginação): caderno e estudo saíram para as abas Praticar e Estudar; a Loja virou cartão aqui.
 
 import { resumoPerfil, resumoMapa } from '../motor/resumos.js';
 import { brasao, selo } from './brasoes.js';
@@ -11,7 +12,7 @@ import { ICONES } from './icones.js';
 import { cartaoSobre } from './sobre.js';
 import { nomeDoNivel } from './visual.js';
 import { avatar } from './avatares.js';
-import { listarRevisao } from '../db/hab-repo.js';
+import { bloco } from './blocos-aba.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
 import { svgTrofeu } from './chefao-svg.js';
@@ -86,8 +87,7 @@ async function abrirExportacao(aoConcluir) {
 }
 
 export async function render(container, params, ctx) {
-  const [r, mapa, loja, fila] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), listarRevisao()]);
-  const erros = fila.filter((f) => f.tipo_item === 'questao').length;
+  const [r, mapa, loja] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja()]);
   const nome = nomeDoNivel(r.nivel.nivel);
   const ultima = r.exportacao.ultima_exportacao;
   container.innerHTML = `
@@ -116,29 +116,15 @@ export async function render(container, params, ctx) {
         <a class="botao botao--secundario botao--compacto" href="#/mapa">Ver o mapa</a>
       </section>
 
+      ${bloco({ href: '#/loja', icone: 'loja', cor: 'amarelo', titulo: 'Loja', id: 'bloco-loja',
+    texto: `${formatarNumero(r.progresso.moedas)} moedas para símbolos, temas e dicas` })}
+
       <section class="card pilha-sm">
         <h2>Álbum de figurinhas</h2>
         <p class="pequeno suave">${r.album.coladas} de ${r.album.total} figurinhas coladas (1 por habilidade dominada).</p>
         <div class="linha"><a class="botao botao--secundario botao--compacto" href="#/album">Álbum</a>
           <a class="botao botao--secundario botao--compacto" href="#/cartas">Cartas</a>
           <a class="botao botao--secundario botao--compacto" href="#/ranking">Recordes</a></div>
-      </section>
-
-      <section class="card pilha-sm">
-        <h2>Caderno de erros</h2>
-        <p class="pequeno suave">${erros ? `${erros} ${erros === 1 ? 'questão para rever' : 'questões para rever'}, com a resposta e a explicação.` : 'Nenhum erro por enquanto.'}</p>
-        <a class="botao botao--secundario botao--compacto" href="#/caderno">Abrir o caderno</a>
-      </section>
-
-      <section class="card pilha-sm">
-        <h2>Para estudar</h2>
-        <p class="pequeno suave">As fichas das habilidades abertas e os termos do ano, com explicação curta.</p>
-        <a class="botao botao--secundario botao--compacto" href="#/colinhas">Minhas colinhas</a>
-        <a class="botao botao--secundario botao--compacto" href="#/glossario">Glossário</a>
-        <a class="botao botao--secundario botao--compacto" href="#/tabelas">Tabelas</a>
-        <a class="botao botao--secundario botao--compacto" href="#/jogos">Jogos e laboratórios</a>
-        <a class="botao botao--secundario botao--compacto" href="#/flashcards">Flashcards</a>
-        <a class="botao botao--secundario botao--compacto" href="#/extras">Materiais extras</a>
       </section>
 
       <section class="card pilha-sm">

@@ -25,8 +25,12 @@ import * as jogos from './ui/jogos.js';
 import * as cartas from './ui/cartas.js';
 import * as flashcards from './ui/flashcards.js';
 import * as extras from './ui/extras.js';
+import * as praticar from './ui/praticar.js';
+import * as estudar from './ui/estudar.js';
 import { htmlCarregando, htmlErro } from './ui/estados.js';
-import { obterPerfil } from './db/progress-repo.js';
+import { obterPerfil, obterProgresso } from './db/progress-repo.js';
+import { ICONES } from './ui/icones.js';
+import { formatarNumero } from './ui/comum.js';
 
 const ROTAS = {
   onboarding: { modulo: onboarding, titulo: 'Bem-vindo', barra: false },
@@ -38,20 +42,22 @@ const ROTAS = {
   licao: { modulo: licao, titulo: 'Lição', barra: false },
   pratica: { modulo: pratica, titulo: 'Prática', barra: false },
   resultado: { modulo: resultado, titulo: 'Resultado', barra: false },
-  loja: { modulo: loja, titulo: 'Loja', barra: true, aba: 'loja' },
+  praticar: { modulo: praticar, titulo: 'Praticar', barra: true, aba: 'praticar' },
+  estudar: { modulo: estudar, titulo: 'Estudar', barra: true, aba: 'estudar' },
+  loja: { modulo: loja, titulo: 'Loja', barra: true, aba: 'perfil' },
   perfil: { modulo: perfil, titulo: 'Perfil', barra: true, aba: 'perfil' },
-  caderno: { modulo: caderno, titulo: 'Caderno de erros', barra: true, aba: 'perfil' },
-  glossario: { modulo: glossario, titulo: 'Glossário', barra: true, aba: 'perfil' },
-  colinhas: { modulo: colinhas, titulo: 'Minhas colinhas', barra: true, aba: 'perfil' },
-  tabelas: { modulo: tabelas, titulo: 'Tabelas', barra: true, aba: 'perfil' },
+  caderno: { modulo: caderno, titulo: 'Caderno de erros', barra: true, aba: 'praticar' },
+  glossario: { modulo: glossario, titulo: 'Glossário', barra: true, aba: 'estudar' },
+  colinhas: { modulo: colinhas, titulo: 'Minhas colinhas', barra: true, aba: 'estudar' },
+  tabelas: { modulo: tabelas, titulo: 'Tabelas', barra: true, aba: 'estudar' },
   vespera: { modulo: vespera, titulo: 'Plano da véspera', barra: true, aba: 'home' },
   album: { modulo: album, titulo: 'Álbum de figurinhas', barra: true, aba: 'perfil' },
-  jogos: { modulo: jogos, titulo: 'Jogos e laboratórios', barra: true, aba: 'perfil' },
-  labs: { modulo: labs, titulo: 'Laboratórios interativos', barra: true, aba: 'perfil' },
+  jogos: { modulo: jogos, titulo: 'Jogos e laboratórios', barra: true, aba: 'praticar' },
+  labs: { modulo: labs, titulo: 'Laboratórios interativos', barra: true, aba: 'praticar' },
   cartas: { modulo: { render: cartas.renderCartas }, titulo: 'Cartas colecionáveis', barra: true, aba: 'perfil' },
   ranking: { modulo: { render: cartas.renderRanking }, titulo: 'Recordes no aparelho', barra: true, aba: 'perfil' },
-  flashcards: { modulo: flashcards, titulo: 'Flashcards', barra: true, aba: 'perfil' },
-  extras: { modulo: extras, titulo: 'Materiais extras', barra: true, aba: 'perfil' },
+  flashcards: { modulo: flashcards, titulo: 'Flashcards', barra: true, aba: 'praticar' },
+  extras: { modulo: extras, titulo: 'Materiais extras', barra: true, aba: 'estudar' },
   sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' },
   visual: { modulo: escolherVisual, titulo: 'Visual do app', barra: true, aba: 'perfil' }
@@ -77,6 +83,17 @@ function marcarAba(aba) {
   });
 }
 
+// Moedas no topo das telas com a barra (repaginação P2a): tocar abre a Loja, que agora fica no Perfil.
+async function mostrarMoedas(mostrar, execucao) {
+  const el = document.getElementById('topo-moedas');
+  if (!mostrar) { el.hidden = true; return; }
+  const { moedas } = await obterProgresso();
+  if (execucao !== renderizando) return; // outra tela já abriu por cima
+  el.innerHTML = `${ICONES.moeda}<span>${formatarNumero(moedas)}</span>`;
+  el.setAttribute('aria-label', `${formatarNumero(moedas)} moedas: abrir a Loja`);
+  el.hidden = false;
+}
+
 export async function renderizar() {
   const execucao = ++renderizando;
   let { nome, params } = lerHash();
@@ -90,6 +107,7 @@ export async function renderizar() {
   document.getElementById('titulo-pagina').textContent = rota.titulo;
   document.getElementById('topo-extra').textContent = '';
   marcarAba(rota.aba);
+  mostrarMoedas(rota.barra && nome !== 'loja', execucao);
   container.innerHTML = htmlCarregando();
   try {
     if (execucao !== renderizando) return;

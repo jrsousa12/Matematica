@@ -65,8 +65,8 @@ for (let i = 0; i < 12 && !(await page.locator('.tela-licao--fim').count()); i++
 ok(await page.locator('#leia-mais').count() === 0, 'lição sem "leia_mais": não tem o botão');
 
 // F4.2: tela do glossário e busca
-await P.abrir('#/perfil');
-ok(await page.locator('a[href="#/glossario"]').count() === 1 && await page.locator('a[href="#/colinhas"]').count() === 1, 'o Perfil tem os dois atalhos');
+await P.abrir('#/estudar');
+ok(await page.locator('a[href="#/glossario"]').count() === 1 && await page.locator('a[href="#/colinhas"]').count() === 1, 'a aba Estudar tem os dois atalhos');
 await page.click('a[href="#/glossario"]');
 await page.waitForSelector('.glossario__termo');
 ok(await page.locator('.glossario__termo').count() >= 30, 'o glossário lista os termos');
@@ -83,7 +83,7 @@ ok(await page.locator('.erro-caderno').count() >= 1, 'as colinhas listam as habi
 await page.click('.erro-caderno summary');
 ok(await page.locator('.erro-caderno[open] .resumo-licao li').count() >= 3, 'abrir mostra a ficha');
 ok(await page.locator('.erro-caderno[open] a[href^="#/ficha/"]').count() === 1, 'a colinha leva à ficha completa');
-ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]').count() === 1, 'aba Perfil marcada');
+ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="estudar"]').count() === 1, 'aba Estudar marcada');
 
 ok(P.erros.length === 0, 'sem erros no console: ' + P.erros.join(' | '));
 await P.ctx.close(); await browser.close();

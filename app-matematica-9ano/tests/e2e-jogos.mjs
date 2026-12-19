@@ -9,9 +9,9 @@ const P = await novaPessoa(browser, '2027-03-01');
 const { page } = P;
 await P.abrir(); await P.cadastrar('Aluno Jogos');
 
-// Início: cartão abre a tela; a barra continua com 4 botões
+// Início: cartão abre a tela; a barra tem 5 botões (repaginação P2a)
 await page.waitForSelector('[data-cartao=jogos]');
-ok(await page.locator('.barra-inferior a').count() === 4, 'a barra de baixo continua com 4 botões');
+ok(await page.locator('.barra-inferior a').count() === 5, 'a barra de baixo tem 5 botões');
 await page.click('[data-cartao=jogos]');
 await page.waitForSelector('#t-jogos');
 ok(await page.textContent('#titulo-pagina') === 'Jogos e laboratórios', 'título da tela');
@@ -29,8 +29,8 @@ await page.click('a[href="#/jogos"]');
 await page.waitForSelector('#t-jogos');
 ok(true, 'laboratório volta para "Jogos e laboratórios"');
 
-// Perfil leva à mesma tela
-await page.evaluate(() => { location.hash = '#/perfil'; });
+// A aba Praticar leva à mesma tela (repaginação P2a)
+await page.evaluate(() => { location.hash = '#/praticar'; });
 await page.waitForSelector('a[href="#/jogos"]');
 await page.click('a[href="#/jogos"]');
 await page.waitForSelector('#t-jogos');

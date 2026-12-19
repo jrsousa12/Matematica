@@ -20,12 +20,12 @@ await P.responderSessao((i) => i >= 3);                 // erra as 3 primeiras
 const fila = (await P.ler('revisao_hab')).filter((f) => f.tipo_item === 'questao');
 ok(fila.length === 3, `3 erros na fila de revisão (${fila.length})`);
 
-await P.abrir('#/perfil');
-ok((await page.textContent('a[href="#/caderno"]')) !== null, 'o Perfil tem o cartão do caderno');
-await page.click('a[href="#/caderno"]');
+await P.abrir('#/praticar');
+ok((await page.textContent('#bloco-erros')).includes('Revise seus erros (3)'), 'a aba Praticar mostra os 3 erros');
+await page.click('#bloco-erros');
 await page.waitForSelector('.erro-caderno');
 ok(await page.locator('.erro-caderno').count() === 3, 'o caderno lista os 3 erros');
-ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]').count() === 1, 'aba Perfil marcada');
+ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="praticar"]').count() === 1, 'aba Praticar marcada');
 await page.click('.erro-caderno summary');
 ok(await page.locator('.erro-caderno[open] :text("Resposta certa:")').count() >= 1, 'abrir mostra a resposta certa');
 

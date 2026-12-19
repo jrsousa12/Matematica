@@ -31,7 +31,7 @@ await page.waitForTimeout(500);
 ok(page.url().includes('#/habilidade/') && await page.locator('.modal').count() === 0, 'álbum: "Ir para habilidade" abre a habilidade');
 
 // Flashcards: virar, próxima, "Já sei" e filtro por bimestre.
-await P.abrir('#/perfil');
+await P.abrir('#/praticar');
 await page.click('a[href="#/flashcards"]');
 await page.waitForSelector('#fc-carta');
 ok(/Carta 1 de 12/.test(await texto('#fc-carta')), 'flashcards: começa na carta 1 de 12');
@@ -54,7 +54,7 @@ for (let i = 0; i < 1; i++) await page.click('#fc-prox');
 ok(/Carta 2 de 12 · Já sei/.test(await texto('#fc-carta')), 'flashcards: a carta marcada mostra "Já sei"');
 
 // Materiais extras: as 4 abas, "Fiz!" e o diário guardados no aparelho.
-await P.abrir('#/perfil');
+await P.abrir('#/estudar');
 await page.click('a[href="#/extras"]');
 await page.waitForSelector('[data-fiz]');
 ok(await page.locator('[data-fiz]').count() === 4, 'extras: "Em casa" lista 4 atividades');

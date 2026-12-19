@@ -1,0 +1,102 @@
+/* Abas Praticar e Estudar, moedas no topo e estrelas que piscam no céu (repaginação P2a, 19/12/2026). Só var(). */
+
+/* ---------- Blocos grandes das abas (js/ui/blocos-aba.js) ---------- */
+.bloco-aba {
+  display: flex;
+  gap: var(--esp-3);
+  align-items: center;
+  text-decoration: none;
+  color: var(--cor-texto);
+  min-height: 72px;
+  transition: transform 0.12s ease;
+}
+.bloco-aba:active { transform: translateY(2px); }
+.bloco-aba:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 3px; }
+.bloco-aba__icone {
+  flex: 0 0 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--raio-sm);
+  background: var(--bloco-cor, var(--cor-primaria-suave));
+  color: var(--ic-contorno, var(--cor-texto));
+}
+.bloco-aba__texto { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.bloco-aba__titulo {
+  font-family: var(--fonte-titulo);
+  font-weight: var(--peso-titulo);
+  font-size: var(--texto-lg);
+  line-height: 1.15;
+}
+.blocos-dupla { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--esp-3); }
+.blocos-dupla .bloco-aba { flex-direction: column; align-items: flex-start; }
+.aba-blocos > .blocos-dupla + *, .aba-blocos > * + .blocos-dupla { margin-top: var(--esp-3); }
+.aba-blocos.pilha > * + * { margin-top: var(--esp-3); }
+
+/* O bloco dos erros é o botão amarelo da tela, com degrau */
+.bloco-aba--destaque {
+  background: var(--botao-fundo, var(--cor-primaria));
+  color: var(--cor-sobre-primaria);
+  border: var(--borda-peca, 2px) solid var(--cor-contorno);
+  box-shadow: var(--botao-sombra, none);
+}
+/* a cor vai nos filhos: a regra do céu para .card (mais forte) pintaria o título de claro no tema escuro */
+.bloco-aba--destaque .bloco-aba__titulo { color: var(--cor-sobre-primaria); }
+.bloco-aba--destaque .suave { color: var(--cor-sobre-primaria); opacity: 0.85; }
+
+/* ---------- Moedas no topo: abrem a Loja ---------- */
+.topo-moedas {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-1);
+  min-height: 36px;
+  padding: 2px var(--esp-3);
+  border-radius: 999px;
+  border: 1px solid var(--cor-borda);
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.topo-moedas .icone, .topo-moedas svg { width: 20px; height: 20px; }
+:root[data-visual="ceu"] .topo-moedas { background: var(--ceu-vidro); border-color: var(--ceu-vidro-borda); }
+
+/* ---------- Estrelas que piscam no céu da Constelação (à noite) ----------
+   Duas camadas fixas atrás do conteúdo, cada uma acendendo e apagando no seu tempo.
+   Só a opacidade anima (leve para o celular); modo leve e "reduzir movimento" deixam as estrelas paradas. */
+:root[data-visual="ceu"]:not([data-ceu="dia"]) :is(body:not(.sem-barra), body:has(.tela-ceu))::before,
+:root[data-visual="ceu"]:not([data-ceu="dia"]) :is(body:not(.sem-barra), body:has(.tela-ceu))::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  will-change: opacity;
+  animation: estrelas-piscam 3.6s ease-in-out infinite alternate;
+}
+:root[data-visual="ceu"]:not([data-ceu="dia"]) :is(body:not(.sem-barra), body:has(.tela-ceu))::before {
+  background-image:
+    radial-gradient(2px 2px at 18% 27%, var(--ceu-texto), transparent 70%),
+    radial-gradient(1.5px 1.5px at 71% 15%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2.5px 2.5px at 83% 44%, var(--ceu-destaque), transparent 70%),
+    radial-gradient(1.5px 1.5px at 36% 66%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2px 2px at 9% 52%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2px 2px at 58% 79%, var(--ceu-texto), transparent 70%),
+    radial-gradient(1.5px 1.5px at 93% 86%, var(--ceu-texto), transparent 70%);
+}
+:root[data-visual="ceu"]:not([data-ceu="dia"]) :is(body:not(.sem-barra), body:has(.tela-ceu))::after {
+  animation-duration: 4.8s;
+  animation-delay: -2.1s;
+  background-image:
+    radial-gradient(1.5px 1.5px at 27% 9%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2px 2px at 49% 38%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2.5px 2.5px at 14% 74%, var(--ceu-destaque), transparent 70%),
+    radial-gradient(1.5px 1.5px at 66% 57%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2px 2px at 88% 31%, var(--ceu-texto), transparent 70%),
+    radial-gradient(1.5px 1.5px at 41% 92%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2px 2px at 77% 70%, var(--ceu-texto), transparent 70%);
+}
+@keyframes estrelas-piscam {
+  from { opacity: 0.15; }
+  to { opacity: 0.95; }
+}

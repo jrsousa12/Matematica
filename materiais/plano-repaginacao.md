@@ -115,14 +115,14 @@ Risco: a tela da Questão e da Correção não cabe com folga; entra depois da P
 | P1d | Corte automático de animação (celular lento ou "reduzir movimento") | ✅ 19/12/2026 (app 1.48.0; aparelho + medição, aviso só em Configurações) |
 | P1e | Caderno e Arquipélago só no app de teste; passagem segura de quem usa | ✅ 19/12/2026 (app 1.49.0; cartão único na Início, escolha antiga guardada sem uso) |
 
-## P2 em passos (proposta de 19/12/2026, aguardando o professor)
+## P2 em passos (aprovado pelo professor em 19/12/2026: todas as opções A)
 
 **Prancha clicável da P2:** https://claude.ai/artifact/4pw3fqWFXEyb1LGALuR4gW (barra de 5 botões, Praticar, Estudar com a busca, Perfil arrumado).
 
 | Passo | O quê | Situação |
 | :--- | :--- | :--- |
-| P2a | Barra de 5 botões (Início, Mapa, Praticar, Estudar, Perfil); a Loja sai da barra e vira cartão no Perfil (as moedas no topo abrem a Loja); o Perfil fica com nível, álbum/cartas/recordes, Loja, enviar ao professor e Configurações | aguardando aprovação |
-| P2b | Aba Praticar: "Revise seus erros (N)" no topo; blocos Treino relâmpago, Jogos, Flashcards, Simulado, Laboratórios | aguardando aprovação |
-| P2c | Aba Estudar: busca "O que você quer rever?" (lições, colinhas, glossário, tabelas, extras; sem internet; ignora acento) e blocos Lições, Colinhas, Glossário, Tabelas, Extras | aguardando aprovação |
+| P2a | Barra de 5 botões (Início, Mapa, Praticar, Estudar, Perfil); a Loja sai da barra e vira cartão no Perfil (as moedas no topo abrem a Loja); o Perfil fica com nível, álbum/cartas/recordes, Loja, enviar ao professor e Configurações; e estrelas que piscam no céu (pedido do professor) | ✅ 19/12/2026 (app 1.50.0) |
+| P2b | Aba Praticar: "Revise seus erros (N)" no topo; blocos Treino relâmpago, Jogos, Flashcards, Simulado, Laboratórios (na P2a já entraram o bloco dos erros, Jogos, Flashcards e Laboratórios) | próximo |
+| P2c | Aba Estudar: busca "O que você quer rever?" (lições, colinhas, glossário, tabelas, extras; sem internet; ignora acento) e blocos Lições, Colinhas, Glossário, Tabelas, Extras (na P2a já entraram Colinhas, Glossário, Tabelas e Extras) | a fazer |
 
-**Decidir (recomendação: todas A):** (1) relâmpago na aba Praticar: A lista das habilidades liberadas com a última praticada em primeiro, B mistura direta; (2) simulado: A bloco em Praticar e cartão da Início até a P3, B sai da Início já; (3) busca: A só o liberado, B tudo com cadeado; (4) A Jogos e Laboratórios em blocos separados, B um bloco só; (5) Flashcards: A em Praticar, B em Estudar.
+**Escolhas (o professor aprovou todas A):** (1) relâmpago na aba Praticar: A lista das habilidades liberadas com a última praticada em primeiro, B mistura direta; (2) simulado: A bloco em Praticar e cartão da Início até a P3, B sai da Início já; (3) busca: A só o liberado, B tudo com cadeado; (4) A Jogos e Laboratórios em blocos separados, B um bloco só; (5) Flashcards: A em Praticar, B em Estudar.
