@@ -18,7 +18,7 @@ import { sublinharTermos } from './termo.js';
 import { ligarLeiaMais } from './leia-mais.js';
 
 const X = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>';
-const parado = () => document.documentElement.dataset.animacoes === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches;
+const parado = () => document.documentElement.dataset.animacoes === 'off' || document.documentElement.dataset.leve === 'on' || matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function ligarExemplo(area) {
   const lista = area.querySelector('#passos');

@@ -21,6 +21,10 @@
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 
+/* Modo leve (P1d, celular lento; js/ui/modo-leve.js): corta as animações com quadros-chave (confete, brilhos,
+   estrelas que pulsam, balanços). As transições curtas ficam (o botão ainda afunda). */
+:root[data-leve="on"] *, :root[data-leve="on"] *::before, :root[data-leve="on"] *::after { animation: none !important; }
+
 /* Alto contraste: texto sempre na tinta mais forte, contornos grossos e sem tons suaves de fundo */
 :root[data-contraste="alto"] {
   --cor-texto: #000000;

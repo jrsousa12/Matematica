@@ -130,3 +130,26 @@ export function lerNomeVoz() {
 export function gravarNomeVoz(nome) {
   try { if (nome) localStorage.setItem(chave('mat9_voz'), nome); else localStorage.removeItem(chave('mat9_voz')); } catch { /* sem armazenamento */ }
 }
+
+// Modo leve (P1d): escolha do aluno ('auto', padrão, ou 'completo': animações completas mesmo em celular lento)
+// e o resultado da última medição de fluidez (js/ui/modo-leve.js), para o modo leve valer logo ao abrir.
+const CHAVE_MODO_LEVE = chave('mat9_modo_leve');
+const CHAVE_LENTO = chave('mat9_lento_medido');
+
+export function lerModoLeve() {
+  try { return localStorage.getItem(CHAVE_MODO_LEVE) === 'completo' ? 'completo' : 'auto'; } catch { return 'auto'; }
+}
+
+export function gravarModoLeve(valor) {
+  const v = valor === 'completo' ? 'completo' : 'auto';
+  try { localStorage.setItem(CHAVE_MODO_LEVE, v); } catch { /* vale só nesta visita */ }
+  return v;
+}
+
+export function lerLentoMedido() {
+  try { return localStorage.getItem(CHAVE_LENTO) === 'sim'; } catch { return false; }
+}
+
+export function gravarLentoMedido(lento) {
+  try { localStorage.setItem(CHAVE_LENTO, lento ? 'sim' : 'nao'); } catch { /* vale só nesta visita */ }
+}

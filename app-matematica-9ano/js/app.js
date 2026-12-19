@@ -9,6 +9,7 @@ import { iniciarRouter, renderizar } from './router.js';
 import { aplicarLetra, aplicarPreferencias, aplicarTema } from './ui/ajustes.js';
 import { captarPedidoDeInstalacao } from './ui/aparelho.js';
 import { aplicarVisual } from './ui/visual.js';
+import { aplicarModoLeve, medirFluidez } from './ui/modo-leve.js';
 import { aplicarCeu, ligarRelogioCeu } from './ui/ceu-dia.js';
 import { aplicarTemaGuardado } from './db/loja-repo.js';
 import { observarRedeEAtualizacao } from './ui/estados.js';
@@ -59,6 +60,7 @@ async function boot() {
   aplicarTema();
   captarPedidoDeInstalacao();
   aplicarPreferencias();
+  aplicarModoLeve();
   registrarComAvisoDeVersao();
   observarRedeEAtualizacao();
   await pedirPersistencia();
@@ -77,6 +79,7 @@ async function boot() {
   observarViradaDeDia();
   ligarImagens();
   iniciarRouter();
+  medirFluidez(); // P1d: celular lento liga o modo leve (vale já e nas próximas aberturas)
   sincronizarImagens().catch(() => { /* sem internet ou sem imagens: segue sem avisar */ });
 }
 
