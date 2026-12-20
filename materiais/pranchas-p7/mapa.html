@@ -1,0 +1,184 @@
+<title>Prévia do Mapa completo</title>
+<meta name="claude:search" content="Prévia de telas de um aplicativo escolar de matemática: o Mapa do ano com as quatro constelações, uma por bimestre. Compara como o mapa está hoje com a proposta nova, em céu de noite e de dia, com toque nas estrelas, troca de bimestre, bimestre fechado e lista. Traz as decisões para o professor.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: três celulares lado a lado (hoje, novo de noite, novo de dia) e as decisões A/B embaixo. Página escura de propósito, como as outras pranchas. */
+:root{color-scheme:dark;--ceu1:#0b1240;--ceu2:#1b1160;--ceu3:#341470;--txt:#fff;--suave:#c9d2ff;--destaque:#5ef0ff;--vidro:rgba(255,255,255,.08);--vidro-b:rgba(160,185,255,.4);--sup:#fff;--tinta:#1a1f36;--tinta-s:#5a6390;--cont:#0a0e33;--ouro:#ffd23f;--verde:#2fbf71;--bot:linear-gradient(180deg,#ffe45c,#ffb800);--b1:#1fb8e8;--b2:#8b5cff;--b3:#14b88a;--b4:#ff8a3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(var(--ceu1),var(--ceu2) 60%,var(--ceu3));color:var(--txt);font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.tt{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.08;margin:0}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1300px;margin:auto}
+header h1{font-size:clamp(30px,5vw,46px);text-wrap:balance}
+header p{color:var(--suave);max-width:70ch;margin:.6em 0 0}
+.telas{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;margin-top:28px}
+.cel{width:330px;max-width:100%;display:flex;flex-direction:column;gap:8px}
+.cel>b{font-family:"Baloo 2";font-size:20px}
+.cel>span{color:var(--suave);font-size:14px;min-height:62px}
+.tela{position:relative;height:660px;border-radius:34px;border:3px solid var(--cont);overflow:hidden;box-shadow:0 14px 32px #0008;display:flex;flex-direction:column;--c1:#0b1240;--c2:#1b1160;--c3:#341470;--ct:#fff;--cs:#c9d2ff;--cd:#5ef0ff;--cv:rgba(255,255,255,.08);--cvb:rgba(160,185,255,.4);--est:rgba(255,255,255,.75);--lin:rgba(255,255,255,.28);--apag:rgba(255,255,255,.5);background:linear-gradient(var(--c1),var(--c2) 70%,var(--c3));color:var(--ct)}
+.tela.dia{--c1:#8fd3ff;--c2:#c4ecff;--c3:#fff1d6;--ct:#0a0e33;--cs:#2c3768;--cd:#07506b;--cv:rgba(255,255,255,.55);--cvb:rgba(10,14,51,.18);--est:rgba(20,40,90,.35);--lin:rgba(10,14,51,.3);--apag:rgba(20,40,90,.45);background:linear-gradient(var(--c1),var(--c2) 70%,var(--c3))}
+.estr{position:absolute;inset:0;pointer-events:none}
+.estr i{position:absolute;width:2px;height:2px;border-radius:50%;background:var(--est);animation:pisca 3s ease-in-out infinite}
+.dia .estr{display:none}
+@keyframes pisca{50%{opacity:.2}}
+@keyframes pulso{0%{r:3.6;opacity:.9}100%{r:7.5;opacity:0}}
+@media (prefers-reduced-motion:reduce){.estr i{animation:none!important}.pulso{animation:none!important}}
+.topo{display:flex;align-items:center;gap:8px;padding:14px 14px 4px;position:relative;font-size:13px;font-weight:700}
+.topo span{background:var(--cv);border:1px solid var(--cvb);border-radius:99px;padding:3px 10px}
+.topo .xp{flex:1;height:10px;padding:0;overflow:hidden}
+.topo .xp i{display:block;height:100%;width:62%;background:linear-gradient(90deg,var(--cd),#6a3fe0)}
+.corpo{position:relative;flex:1;padding:6px 14px 0;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.corpo.rola{overflow-y:auto;scrollbar-width:none}
+.corpo.rola::-webkit-scrollbar{display:none}
+.tit{font-size:30px}
+.sub{font-size:13px;color:var(--cs);margin:0}
+.total{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600}
+.total .bar{flex:1;height:10px;border-radius:99px;background:var(--cv);border:1px solid var(--cvb);overflow:hidden}
+.total .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ouro),#ff9f1c)}
+.chips{display:flex;gap:6px}
+.chip{flex:1;border:2px solid var(--cvb);background:var(--cv);color:inherit;border-radius:14px;padding:6px 4px 5px;font:inherit;font-size:11.5px;font-weight:700;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:1px;cursor:pointer}
+.chip b{font-family:"Baloo 2";font-size:16px;line-height:1}
+.chip[aria-pressed=true]{border-color:var(--bc);background:color-mix(in srgb,var(--bc) 28%,transparent);box-shadow:0 0 0 2px color-mix(in srgb,var(--bc) 45%,transparent)}
+.chip svg{width:13px;height:13px}
+.cons{border-radius:20px;background:var(--cv);border:1px solid var(--cvb);padding:8px 8px 4px;position:relative}
+.cons h3{font-size:19px;padding:0 4px}
+.cons .ps{font-size:12px;color:var(--cs);padding:0 4px}
+.cons svg{display:block;width:100%;height:auto;overflow:visible}
+.ln{stroke:var(--lin);stroke-width:.5;stroke-linecap:round;stroke-dasharray:1.2 1.4}
+.ln.on{stroke:var(--bc);stroke-width:.9;stroke-dasharray:none;filter:drop-shadow(0 0 1px var(--bc))}
+.es{cursor:pointer}
+.es .corpo-e{fill:var(--apag)}
+.es.acesa .corpo-e{fill:var(--bc);filter:drop-shadow(0 0 1.4px var(--bc))}
+.es.ouro .corpo-e{fill:var(--ouro);filter:drop-shadow(0 0 1.6px var(--ouro))}
+.es.atual .corpo-e{fill:#fff;stroke:var(--bc);stroke-width:.7}
+.dia .es.atual .corpo-e{fill:#fff}
+.es.fechada .corpo-e{fill:var(--apag);opacity:.6}
+.es .halo{fill:var(--bc);opacity:.18}
+.es .anel{fill:none;stroke:var(--ouro);stroke-width:.5}
+.pulso{fill:none;stroke:var(--bc);stroke-width:.7;animation:pulso 1.8s ease-out infinite}
+.es.sel .sel-a{stroke:var(--ct);stroke-width:.6;fill:none}
+.aqui{font:700 3.2px Lexend,sans-serif;fill:var(--ct)}
+.cart{background:var(--sup);color:var(--tinta);border-radius:16px;padding:10px 12px;display:flex;flex-direction:column;gap:3px;font-size:13px;box-shadow:0 8px 18px #0a0e3340}
+.cart .cod{font-size:11px;font-weight:700;color:var(--tinta-s)}
+.cart strong{font-size:14.5px;line-height:1.25}
+.cart .ln2{display:flex;gap:8px;align-items:center;margin-top:4px}
+.bt{border:0;border-radius:12px;background:var(--bot);color:#3a2a00;font:800 14px "Baloo 2",sans-serif;padding:6px 16px;box-shadow:0 3px 0 #b07a00}
+.bt.sec{background:#e6e9fb;color:#2a2f5c;box-shadow:0 3px 0 #b4b9dd}
+.med{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--ouro);vertical-align:-1px}
+.lista summary,.codigo summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;font-size:13.5px;padding:8px 12px;border-radius:14px;background:var(--cv);border:1px solid var(--cvb)}
+.lista summary::-webkit-details-marker,.codigo summary::-webkit-details-marker{display:none}
+.lista summary::after,.codigo summary::after{content:"+";font-size:18px;line-height:1}
+.lista[open] summary::after,.codigo[open] summary::after{content:"–"}
+.lista ol{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:5px}
+.lista li{display:flex;gap:8px;align-items:center;background:var(--cv);border:1px solid var(--cvb);border-radius:12px;padding:6px 10px;font-size:12.5px;line-height:1.25}
+.lista li .n{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:800 12px "Baloo 2";background:var(--apag);color:#fff}
+.lista li.acesa .n{background:var(--bc)}.lista li.ouro .n{background:var(--ouro);color:#3a2a00}
+.lista li small{display:block;color:var(--cs);font-size:11px}
+.fechado{font-size:12.5px;color:var(--cs);padding:2px 6px 8px}
+.barra{display:flex;justify-content:space-around;align-items:center;padding:8px 6px 10px;background:rgba(10,14,51,.82);font-size:10px;font-weight:700;color:#c9d2ff}
+.dia .barra{background:rgba(255,255,255,.94);color:#4a5585}
+.barra div{display:flex;flex-direction:column;align-items:center;gap:2px}
+.barra svg{width:20px;height:20px}
+.barra .on{color:var(--cd)}.dia .barra .on{color:#5b2fd0}
+.hoje .cons h3{font-size:17px}
+.hoje .cons svg{width:72%;margin:0 auto}
+.hoje .cut{position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(transparent,var(--c3));display:flex;align-items:flex-end;justify-content:center;padding-bottom:10px;font-size:12px;font-weight:700;color:var(--cs);pointer-events:none}
+.decisoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:36px}
+.dec{background:var(--vidro);border:1px solid var(--vidro-b);border-radius:20px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.dec h3{font-size:21px}
+.dec p{margin:0;font-size:14px;color:var(--suave)}
+.dec ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.dec li b{color:var(--ouro)}
+.dica{margin-top:24px;font-size:14px;color:var(--suave);max-width:75ch}
+</style>
+
+<div class="band">
+<header>
+<h1>Mapa completo: as 4 constelações</h1>
+<p>Parte P7a. Hoje o Mapa é uma tela comprida: quatro constelações pequenas, uma embaixo da outra, e depois toda a lista de habilidades repetida. A proposta mostra um bimestre por vez, bem maior, com uma fileira para trocar de bimestre. Os dois celulares da direita funcionam: toque nos bimestres, nas estrelas e em "Ver como lista".</p>
+</header>
+
+<div class="telas">
+  <div class="cel"><b>Como está hoje</b><span>As 4 constelações empilhadas e a lista inteira logo abaixo. A tela tem cerca de 4 alturas de celular. A estrela de agora não se destaca.</span><div class="tela hoje" id="t-hoje"></div></div>
+  <div class="cel"><b>Novo, céu de noite</b><span>Bimestre atual aberto, estrela de agora pulsando. Toque numa estrela para ver o cartão. Troque de bimestre na fileira.</span><div class="tela" id="t-noite"></div></div>
+  <div class="cel"><b>Novo, céu de dia (bimestre fechado)</b><span>Os mesmos elementos no céu claro. Bimestre que o professor ainda não liberou fica apagado, com cadeado.</span><div class="tela dia" id="t-dia"></div></div>
+</div>
+
+<div class="decisoes">
+  <div class="dec"><h3>1. Como trocar de bimestre</h3><p>Um bimestre por vez cabe bem no celular e deixa as estrelas grandes para o toque.</p><ul><li><b>A (recomendada):</b> fileira de 4 botões no alto, um bimestre por vez (como nos celulares da prévia).</li><li><b>B:</b> rolar a tela para baixo, com as 4 constelações grandes, uma depois da outra, e a fileira só como atalho.</li></ul></div>
+  <div class="dec"><h3>2. A lista de habilidades</h3><p>Ela ajuda quem prefere ler e quem usa leitor de tela.</p><ul><li><b>A (recomendada):</b> some atrás de "Ver como lista", só do bimestre escolhido.</li><li><b>B:</b> fica sempre aberta embaixo da constelação, como hoje.</li></ul></div>
+  <div class="dec"><h3>3. Código de liberação</h3><p>Só quem usa código precisa dele; quem segue o calendário do professor nunca abre.</p><ul><li><b>A (recomendada):</b> linha recolhida no fim da tela, "Tem um código de liberação?".</li><li><b>B:</b> botão pequeno no alto, ao lado do título.</li></ul></div>
+  <div class="dec"><h3>4. Estrela de agora</h3><p>É a habilidade em que o aluno está, a mesma do botão Continuar da Início.</p><ul><li><b>A (recomendada):</b> estrela branca com anel pulsando e o texto "Você está aqui". O anel para sozinho em celular lento ou com "reduzir movimento".</li><li><b>B:</b> só o anel pulsando, sem texto.</li></ul></div>
+</div>
+<p class="dica">Para o app: a constelação, os números de posição e o toque nas estrelas já existem (<code>ceu-mapa.js</code>); a mudança é a fileira de bimestres, o tamanho da figura, o "Você está aqui" e a lista recolhida. Só vai para o app depois do seu "aprovado" e entra primeiro no app de teste.</p>
+</div>
+
+<script>
+const DADOS={"1":[{"c":"9N1.5","t":"Calcular as quatro operações com números reais","x":6,"y":13.5},{"c":"9N2.1","t":"Problemas com as operações","x":4.4,"y":27.3},{"c":"9N1.1","t":"Escrever racionais em algarismos ou por extenso","x":4.8,"y":46.5},{"c":"9N1.2","t":"Compor e decompor decimais","x":36.8,"y":46.9},{"c":"9N1.7","t":"Frações e figuras","x":39.9,"y":29},{"c":"9N1.8","t":"Frações equivalentes","x":30.8,"y":3.3},{"c":"9N1.9","t":"Converter fração, decimal e porcentagem","x":61.1,"y":14.9},{"c":"9N1.4","t":"Comparar e ordenar, reta numérica","x":61.7,"y":28.4},{"c":"9N2.3","t":"Porcentagem","x":62.6,"y":44.8},{"c":"9N1.11","t":"Primos, múltiplos, divisores, fatoração","x":90.5,"y":47.5},{"c":"9N2.4","t":"Problemas de MMC e MDC","x":87.1,"y":30.9}],"2":[{"c":"9N1.3","t":"Identificar racionais e irracionais","x":9.5,"y":9.2},{"c":"9N1.10","t":"Fração geratriz de dízima periódica","x":3.8,"y":34},{"c":"9N1.6","t":"Potenciação e radiciação","x":9.9,"y":52.9},{"c":"9M2.1","t":"Medidas e conversão de unidades","x":20.5,"y":55.5},{"c":"9A2.2","t":"Valor numérico de expressões","x":30.1,"y":26.4},{"c":"9A1.4","t":"Expressões algébricas equivalentes","x":21.4,"y":9.1},{"c":"9A1.3","t":"Padrão de sequências","x":47,"y":4.4},{"c":"9A1.1","t":"Resolver equação do 1º grau","x":37.9,"y":34.9},{"c":"9A1.2","t":"Montar equação, inequação ou sistema que modela um problema","x":44.2,"y":46.1},{"c":"9A2.3","t":"Problemas com sistema do 1º grau","x":60.8,"y":45.6},{"c":"9A2.1","t":"Proporcionalidade direta e inversa, escalas","x":63.3,"y":24},{"c":"9N2.2","t":"Contagem (princípio multiplicativo)","x":54,"y":13.3},{"c":"9E2.4","t":"Probabilidade","x":80.3,"y":14.3},{"c":"9E1.2","t":"Representar dados em tabelas e gráficos","x":74.7,"y":27.9},{"c":"9E2.1","t":"Problemas com tabelas e gráficos","x":70,"y":46.9},{"c":"9E1.5","t":"Calcular média, moda e mediana","x":95.1,"y":46.5},{"c":"9E1.4","t":"Interpretar média, moda, mediana e amplitude","x":91.2,"y":26.6}],"3":[{"c":"9G1.9","t":"Retas paralelas, concorrentes e perpendiculares","x":13.1,"y":14.3},{"c":"9G1.10","t":"Ângulos entre paralelas e transversal","x":6.7,"y":23.4},{"c":"9G1.5","t":"Propriedades do triângulo (soma dos ângulos, existência)","x":4.9,"y":44.5},{"c":"9G1.6","t":"Classificar triângulos e quadriláteros","x":30,"y":49.7},{"c":"9G1.4","t":"Polígonos regulares e não regulares","x":24.4,"y":31.7},{"c":"9G2.3","t":"Problemas com ângulos de polígonos e cevianas","x":28.5,"y":5.3},{"c":"9M2.2","t":"Perímetro","x":44.9,"y":12.3},{"c":"9M2.3","t":"Área","x":44.7,"y":32.4},{"c":"9G1.7","t":"Reconhecer polígonos semelhantes","x":42.6,"y":53.1},{"c":"9G2.5","t":"Problemas com semelhança","x":56.1,"y":49.4},{"c":"9G2.6","t":"Teorema de Tales (paralelas e transversais)","x":54.5,"y":28},{"c":"9G2.4","t":"Pitágoras e relações métricas","x":58.7,"y":11.6},{"c":"9G1.8","t":"Circunferência e círculo: elementos","x":76.4,"y":5.3},{"c":"9G2.7","t":"Problemas com circunferência","x":75.5,"y":30.9},{"c":"9G1.2","t":"Vértices, faces e arestas de prismas e pirâmides","x":80.4,"y":46.8},{"c":"9G1.3","t":"Planificações e vistas","x":92.8,"y":48.6},{"c":"9M2.4","t":"Volume de prismas e cilindros","x":94.1,"y":26.7}],"4":[{"c":"9G2.8","t":"Ponto médio e distância no plano cartesiano","x":5.5,"y":15.4},{"c":"9G1.1","t":"Transformações no plano (reflexão, translação, rotação)","x":5.2,"y":35.5},{"c":"9G2.1","t":"Deslocamento em mapas e plantas","x":12.8,"y":48},{"c":"9A1.5","t":"Equação com duas variáveis e reta","x":33,"y":44.6},{"c":"9A1.8","t":"Representações de função afim e quadrática","x":31.5,"y":26.9},{"c":"9A2.5","t":"Problemas com função afim","x":31.2,"y":12.7},{"c":"9A1.6","t":"Montar equação do 2º grau","x":55.2,"y":15.1},{"c":"9A1.7","t":"Resolver equação do 2º grau","x":46.8,"y":33.2},{"c":"9A2.4","t":"Problemas com equação do 2º grau","x":54.6,"y":49.8},{"c":"9G2.2","t":"Construir figuras com condições dadas","x":67.8,"y":49.7},{"c":"9E1.1","t":"População, variáveis e tipos de variável","x":75.5,"y":28.6},{"c":"9E1.3","t":"Finalidade de uma pesquisa","x":74.3,"y":7.5},{"c":"9E2.3","t":"Passos de uma pesquisa","x":91.1,"y":16.3},{"c":"9E2.2","t":"Argumentar com base em tabelas e gráficos","x":86.7,"y":36.6}]};
+const COR={1:'var(--b1)',2:'var(--b2)',3:'var(--b3)',4:'var(--b4)'};
+const NOME={1:'1º bimestre',2:'2º bimestre',3:'3º bimestre',4:'4º bimestre'};
+// estado de exemplo: 1º bimestre aberto; os outros fechados (o professor ainda não liberou)
+const EST1=['ouro','ouro','acesa','acesa','acesa','atual','aberta','aberta','aberta','aberta','aberta'];
+const PCT1=[96,92,84,78,81,52,null,null,null,null,null];
+const estado=(b,i)=>b===1?EST1[i]:'fechada';
+const NOMEEST={ouro:'Dominada com medalha',acesa:'Em dia',atual:'Em andamento',aberta:'Ainda não começou',fechada:'Fechada'};
+const poly=(x,y,r)=>Array.from({length:10},(_,i)=>{const a=-Math.PI/2+i*Math.PI/5,q=i%2?r*.45:r;return (x+q*Math.cos(a)).toFixed(2)+','+(y+q*Math.sin(a)).toFixed(2)}).join(' ');
+const ICO={cad:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 10V8a5 5 0 0110 0v2h1a1 1 0 011 1v9a1 1 0 01-1 1H6a1 1 0 01-1-1v-9a1 1 0 011-1h1zm2 0h6V8a3 3 0 00-6 0v2z"/></svg>'};
+function acesas(b){return DADOS[b].filter((_,i)=>['acesa','ouro'].includes(estado(b,i))).length}
+function svgCons(b,sel,grande){
+  const H=DADOS[b];let l='',e='';
+  H.forEach((h,i)=>{ if(i){const p=H[i-1],on=['acesa','ouro'].includes(estado(b,i-1))&&['acesa','ouro','atual'].includes(estado(b,i));l+=`<line class="ln${on?' on':''}" x1="${p.x}" y1="${p.y}" x2="${h.x}" y2="${h.y}"/>`}});
+  H.forEach((h,i)=>{const s=estado(b,i),r=s==='aberta'||s==='fechada'?2.3:3.1;
+    const halo=s==='acesa'||s==='ouro'?`<circle class="halo" cx="${h.x}" cy="${h.y}" r="5"/>`:'';
+    const anel=s==='ouro'?`<circle class="anel" cx="${h.x}" cy="${h.y}" r="4.4"/>`:'';
+    const pul=s==='atual'?`<circle class="pulso" cx="${h.x}" cy="${h.y}"/>`:'';
+    const aqui=s==='atual'?`<text class="aqui" x="${h.x}" y="${h.y+8.6}" text-anchor="middle">Você está aqui</text>`:'';
+    e+=`<g class="es ${s}${sel===i?' sel':''}" data-i="${i}"><circle cx="${h.x}" cy="${h.y}" r="6" fill="transparent"/>${halo}${pul}${anel}<polygon class="corpo-e" points="${poly(h.x,h.y,r)}"/>${sel===i?`<circle class="sel-a" cx="${h.x}" cy="${h.y}" r="5.2"/>`:''}${aqui}</g>`});
+  return `<svg viewBox="0 -2 100 64" role="img" aria-label="Constelação do ${NOME[b]}">${l}${e}</svg>`;
+}
+function cartao(b,i){
+  const h=DADOS[b][i],s=estado(b,i),ab=s!=='fechada';
+  const dom=ab?(PCT1[i]==null?NOMEEST[s]:NOMEEST[s]+' · '+PCT1[i]+'% de acerto'):'';
+  return `<div class="cart"><span class="cod">${h.c} ${s==='ouro'?'<span class="med"></span>':''}</span><strong>${h.t}</strong>${ab?`<span class="cod">${dom}</span><div class="ln2"><button class="bt">Abrir</button><button class="bt sec">Ficha</button></div>`:'<span class="cod">Abre quando o professor liberar.</span>'}</div>`;
+}
+function novo(el){
+  const st={b:1,sel:null,lista:false};
+  const fundo='<div class="estr">'+Array.from({length:26},(_,k)=>`<i style="left:${(k*37+11)%97}%;top:${(k*53+7)%92}%;animation-delay:${(k%7)*.4}s"></i>`).join('')+'</div>';
+  function desenha(){
+    const b=st.b,H=DADOS[b],ac=acesas(b),fech=b!==1;
+    const tot=[1,2,3,4].reduce((s,x)=>s+acesas(x),0),all=[1,2,3,4].reduce((s,x)=>s+DADOS[x].length,0);
+    const chips=[1,2,3,4].map(x=>`<button class="chip" style="--bc:${COR[x]}" data-b="${x}" aria-pressed="${x===b}"><b>${x}º</b><span>${x===1?acesas(1)+'/'+DADOS[1].length:ICO.cad}</span></button>`).join('');
+    const lista=H.map((h,i)=>{const s=estado(b,i);return `<li class="${s}"><span class="n">${fech?ICO.cad:i+1}</span><div><strong>${h.t}</strong><small>${h.c}${PCT1[i]!=null&&b===1?' · '+PCT1[i]+'% de acerto':''}</small></div></li>`}).join('');
+    el.innerHTML=fundo+`<div class="topo"><span>Nv 7</span><span class="xp"><i></i></span><span>240 moedas</span></div>
+    <div class="corpo rola" style="--bc:${COR[b]}">
+      <h1 class="tit">Mapa do ano</h1>
+      <div class="total"><span>${tot} de ${all} estrelas</span><span class="bar"><i style="width:${Math.round(tot/all*100)}%"></i></span></div>
+      <div class="chips" role="group" aria-label="Bimestre">${chips}</div>
+      <div class="cons"><h3>${NOME[b]}</h3><div class="ps">${fech?'Ainda fechado':ac+' de '+H.length+' acesas'}</div>${svgCons(b,st.sel,true)}</div>
+      ${st.sel!=null?cartao(b,st.sel):'<p class="sub">Toque numa estrela para ver a habilidade.</p>'}
+      <details class="lista" ${st.lista?'open':''}><summary>Ver como lista</summary><ol>${lista}</ol></details>
+      <details class="codigo"><summary>Tem um código de liberação?</summary></details>
+      <div style="height:8px"></div>
+    </div>
+    <div class="barra"><div>${ic('casa')}Início</div><div class="on">${ic('mapa')}Mapa</div><div>${ic('praticar')}Praticar</div><div>${ic('livro')}Estudar</div><div>${ic('perfil')}Perfil</div></div>`;
+    el.querySelectorAll('[data-b]').forEach(c=>c.onclick=()=>{st.b=+c.dataset.b;st.sel=null;desenha()});
+    el.querySelectorAll('.es').forEach(g=>g.onclick=()=>{st.sel=st.sel===+g.dataset.i?null:+g.dataset.i;desenha()});
+    const d=el.querySelector('.lista');d.ontoggle=()=>{st.lista=d.open};
+  }
+  desenha();
+}
+const P={casa:'<path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/>',mapa:'<path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17l-6.1 3.6 1.4-6.8L2.2 9.1l6.9-.8z"/>',praticar:'<path d="M13 2L4 14h6l-1 8 9-12h-6z"/>',livro:'<path d="M4 4h7a3 3 0 013 3v13a2 2 0 00-2-2H4zM20 4h-6a3 3 0 00-3 3v13a2 2 0 012-2h7z"/>',perfil:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0z"/>'};
+const ic=n=>`<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${P[n]}</svg>`;
+// Como está hoje: as 4 constelações empilhadas e a lista, cortadas para mostrar o comprimento
+(function(){
+  const el=document.getElementById('t-hoje');
+  const fundo='<div class="estr">'+Array.from({length:26},(_,k)=>`<i style="left:${(k*37+11)%97}%;top:${(k*53+7)%92}%;animation-delay:${(k%7)*.4}s"></i>`).join('')+'</div>';
+  const cons=[1,2,3,4].map(b=>`<div class="cons" style="--bc:${COR[b]}"><h3>${NOME[b]}</h3><div class="ps">${b===1?acesas(1)+' de '+DADOS[1].length+' acesas':'Ainda fechado'}</div>${svgCons(b,null,false).replace(/<text class="aqui".*?<\/text>/,'').replace(/<circle class="pulso"[^>]*>/,'')}</div>`).join('');
+  el.innerHTML=fundo+`<div class="topo"><span>Nv 7</span><span class="xp"><i></i></span><span>240 moedas</span></div>
+  <div class="corpo" style="overflow:hidden"><h1 class="tit">Mapa</h1><p class="sub">Cada estrela é uma habilidade. Ela acende quando você domina a habilidade. Toque numa estrela.</p>${cons}<div class="cut">A lista de habilidades vem depois, com mais 59 linhas</div></div>
+  <div class="barra"><div>${ic('casa')}Início</div><div class="on">${ic('mapa')}Mapa</div><div>${ic('praticar')}Praticar</div><div>${ic('livro')}Estudar</div><div>${ic('perfil')}Perfil</div></div>`;
+})();
+novo(document.getElementById('t-noite'));
+(function(){const el=document.getElementById('t-dia');novo(el);el.querySelector('[data-b="2"]').click()})();
+</script>
