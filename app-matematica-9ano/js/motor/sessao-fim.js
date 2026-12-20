@@ -104,7 +104,12 @@ export async function concluirSessao(sessao) {
     if (novo) config.recorde_relampago = { acertos, data: dia };
     relampago = { acertos, recorde: novo ? acertos : (recorde?.acertos ?? 0), novoRecorde: novo };
   }
-  const novas = await badgesNovas({ progresso, missaoConcluida: missao, acertosSessao: acertos, totalSessao: total, dominio: dominios });
+  const superacao = (diag || simulado) ? null : {
+    viradas: gami.viradasDaSessao(estado.respostas, sessao.id),
+    cadernoVazio: !estado.fila.some((f) => f.tipo_item === 'questao'),
+    errosJaFeitos: gami.questoesJaErradas(estado.respostas)
+  };
+  const novas = await badgesNovas({ progresso, missaoConcluida: missao, acertosSessao: acertos, totalSessao: total, dominio: dominios, superacao });
   const meta = await hab.obterMetaConteudo();
   const xpTotal = sessao.xp_ganho + xpExtra;
   const registro = {

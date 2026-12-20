@@ -135,7 +135,7 @@ try {
   await page.click('#tabela tbody tr:first-child .link-aluno');
   await page.waitForSelector('#modal-aluno[open]');
   confere('modal abre com nome e RA do aluno', /Código 9000/.test(await page.textContent('#modal-aluno')));
-  confere('modal mostra domínio por habilidade e 12 badges', (await page.$$('#modal-aluno .lista-blocos li')).length >= 1 && (await page.$$('#modal-aluno .badges .pilula')).length === 12);
+  confere('modal mostra domínio por habilidade e 15 badges', (await page.$$('#modal-aluno .lista-blocos li')).length >= 1 && (await page.$$('#modal-aluno .badges .pilula')).length === 15);
   confere('modal avisa que o arquivo veio do app antigo', /convertido/.test(await page.textContent('#modal-aluno')));
   confere('modal mostra o visual do app (não informado no arquivo antigo)', /Visual do app\s*Não informado/.test(await page.textContent('#modal-aluno')));
   confere('modal mostra as respostas muito rápidas', /Respostas muito rápidas \(até 4 s\)\s*\d+, das quais \d+ erradas/.test(await page.textContent('#modal-aluno')));

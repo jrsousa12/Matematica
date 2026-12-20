@@ -156,6 +156,9 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
     ok(await page.locator('.brasao').count() === 1, 'perfil: brasão do nível');
     ok(await page.locator('.ceu-mini [data-estrela]').count() === (await A.ler('habilidades')).length, 'perfil: "Seu céu" com todas as estrelas');
     ok(await page.locator('.selo--falta').count() > 0 && /Como ganhar/.test(await page.locator('.selo--falta').first().innerText()), 'perfil: conquista que falta mostra como ganhar');
+    ok(await page.locator('.grupo-badges').count() === 3 && await page.locator('.grupo-badges[data-grupo="constancia"] [data-badge]').count() === 5
+      && await page.locator('[data-badge="streak_60"], [data-badge="virou_o_jogo"], [data-badge="caderno_limpo"]').count() === 3,
+      'perfil: conquistas em 3 grupos (constância com 5, superação) e as 3 medalhas novas aparecem');
   }
   if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-perfil.png`, fullPage: true });
   ok(A.erros.length === 0, `sem erros no console (${A.erros.slice(0, 3).join(' | ')})`);

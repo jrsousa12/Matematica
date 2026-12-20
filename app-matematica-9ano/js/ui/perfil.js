@@ -12,6 +12,7 @@ import { ICONES } from './icones.js';
 import { cartaoSobre } from './sobre.js';
 import { nomeDoNivel } from './visual.js';
 import { avatar } from './avatares.js';
+import { GRUPOS_BADGES } from '../motor/gamification.js';
 import { bloco } from './blocos-aba.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
@@ -19,13 +20,27 @@ import { svgTrofeu } from './chefao-svg.js';
 import { gerarLinkRelatorio } from '../motor/tarefas-link.js';
 import { hoje } from '../util/datas.js';
 
-function badgesHtml(badges) {
-  return `<div class="badges">${badges.map((b) => `
-    <div class="badge selo ${b.conquistada ? 'badge--conquistada' : 'selo--falta'}">
+function seloHtml(b, streak) {
+  const dias = Number(String(b.id).startsWith('streak_') ? String(b.id).slice(7) : 0);
+  const falta = !b.conquistada && dias && streak > 0 ? `<span class="suave">Faltam ${dias - streak} dia${dias - streak === 1 ? '' : 's'}</span>` : '';
+  return `
+    <div class="badge selo ${b.conquistada ? 'badge--conquistada' : 'selo--falta'}" data-badge="${b.id}">
       ${selo(b.conquistada)}<strong>${esc(b.titulo)}</strong>
       <span>${b.conquistada ? esc(b.descricao) : `Como ganhar: ${esc(b.descricao)}`}</span>
-      ${b.conquistada ? `<span class="suave">${formatarDiaBr(b.conquistada_em)}</span>` : ''}
-    </div>`).join('')}</div>`;
+      ${falta}${b.conquistada ? `<span class="suave">${formatarDiaBr(b.conquistada_em)}</span>` : ''}
+    </div>`;
+}
+
+// Conquistas em grupos (P5e): constância, superação e habilidades/prática.
+function badgesHtml(badges, streak) {
+  const porId = new Map(badges.map((b) => [b.id, b]));
+  return GRUPOS_BADGES.map((g) => {
+    const lista = g.ids.map((id) => porId.get(id)).filter(Boolean);
+    return `<section class="grupo-badges" data-grupo="${g.id}">
+      <h3>${esc(g.titulo)} <span class="pequeno suave">${esc(g.legenda)}</span></h3>
+      <div class="badges">${lista.map((b) => seloHtml(b, streak)).join('')}</div>
+    </section>`;
+  }).join('');
 }
 
 async function abrirExportacao(aoConcluir) {
@@ -161,7 +176,7 @@ export async function render(container, params, ctx) {
 
       <section class="pilha-sm grade-2__inteiro">
         <h2>Conquistas (${r.badges.filter((b) => b.conquistada).length} de ${r.badges.length})</h2>
-        ${badgesHtml(r.badges)}
+        ${badgesHtml(r.badges, r.progresso.streak_atual || 0)}
       </section>
 
       ${cartaoSobre()}

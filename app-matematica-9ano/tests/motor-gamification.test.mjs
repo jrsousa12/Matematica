@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   bonusStreak, nivelPorXp, progressoNivel, xpPorResposta, moedasPorResposta,
-  aplicarGanhos, atualizarSequencia, avaliarBadges, registrosBadges, BADGES
+  aplicarGanhos, atualizarSequencia, avaliarBadges, registrosBadges, BADGES,
+  GRUPOS_BADGES, questoesJaErradas, viradasDaSessao
 } from '../js/motor/gamification.js';
 
 test('bônus de streak: 5 por dia, teto 50', () => {
@@ -49,8 +50,8 @@ test('sequência de acertos zera no erro', () => {
   assert.equal(p.sequencia_acertos, 0);
 });
 
-test('existem exatamente 12 badges', () => {
-  assert.equal(BADGES.length, 12);
+test('existem exatamente 15 badges', () => {
+  assert.equal(BADGES.length, 15);
 });
 
 test('badges de streak e primeiro passo', () => {
@@ -88,4 +89,44 @@ test('sequencia_10 dispara com 10 acertos seguidos', () => {
 
 test('registrosBadges monta os registros', () => {
   assert.deepEqual(registrosBadges(['streak_3'], 'X'), [{ id: 'streak_3', conquistada: true, conquistada_em: 'X' }]);
+});
+
+test('P5e: sequência de 60 dias', () => {
+  assert.ok(!avaliarBadges({ progresso: { streak_atual: 59 } }, []).includes('streak_60'));
+  assert.ok(avaliarBadges({ progresso: { streak_atual: 60 } }, []).includes('streak_60'));
+});
+
+test('P5e: "Virou o jogo" exige uma virada na sessão', () => {
+  const ctx = (v) => ({ progresso: {}, superacao: { viradas: v, cadernoVazio: false, errosJaFeitos: 0 } });
+  assert.ok(!avaliarBadges(ctx(0), []).includes('virou_o_jogo'));
+  assert.ok(avaliarBadges(ctx(1), []).includes('virou_o_jogo'));
+  assert.ok(!avaliarBadges({ progresso: {} }, []).includes('virou_o_jogo'));
+});
+
+test('P5e: "Caderno limpo" só com caderno vazio e 3 erros já feitos', () => {
+  const ctx = (vazio, n) => ({ progresso: {}, superacao: { viradas: 0, cadernoVazio: vazio, errosJaFeitos: n } });
+  assert.ok(avaliarBadges(ctx(true, 3), []).includes('caderno_limpo'));
+  assert.ok(!avaliarBadges(ctx(true, 2), []).includes('caderno_limpo'));
+  assert.ok(!avaliarBadges(ctx(false, 5), []).includes('caderno_limpo'));
+  assert.ok(!avaliarBadges(ctx(true, 5), ['caderno_limpo']).includes('caderno_limpo'));
+});
+
+test('P5e: questoesJaErradas conta questões distintas e ignora diagnóstica e chefão', () => {
+  const r = (q, correta, origem = 'nova') => ({ questao_id: q, correta, origem });
+  assert.equal(questoesJaErradas([r('a', false), r('a', false), r('b', false), r('c', true),
+    r('d', false, 'diagnostica'), r('e', false, 'chefao')]), 2);
+});
+
+test('P5e: viradasDaSessao conta acertos em questões com 2 erros antes da sessão', () => {
+  const r = (q, correta, sessao_id) => ({ questao_id: q, correta, sessao_id });
+  const base = [r('a', false, 's0'), r('a', false, 's1'), r('b', false, 's0')];
+  assert.equal(viradasDaSessao([...base, r('a', true, 's2'), r('b', true, 's2')], 's2'), 1);
+  assert.equal(viradasDaSessao([...base, r('a', false, 's2')], 's2'), 0);
+  // o erro da própria sessão não conta como "antes"
+  assert.equal(viradasDaSessao([r('a', false, 's0'), r('a', false, 's2'), r('a', true, 's2')], 's2'), 0);
+});
+
+test('P5e: os grupos do Perfil cobrem todos os badges, sem repetir', () => {
+  const ids = GRUPOS_BADGES.flatMap((g) => g.ids);
+  assert.deepEqual([...ids].sort(), BADGES.map((b) => b.id).sort());
 });

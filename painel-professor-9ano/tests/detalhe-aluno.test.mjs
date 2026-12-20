@@ -42,9 +42,9 @@ test('detalhe: 10 sessões mais recentes primeiro, tipos em português', () => {
   assert.equal(simulado.habilidades, '9N1.5');
 });
 
-test('detalhe: 12 badges, só os conquistados marcados; tempo médio ignora vazios', () => {
+test('detalhe: 15 badges, só os conquistados marcados; tempo médio ignora vazios', () => {
   const d = montarDetalhe(item, calc);
-  assert.equal(d.badges.length, 12);
+  assert.equal(d.badges.length, 15);
   assert.deepEqual(d.badges.filter((b) => b.conquistada).map((b) => b.id), ['primeiro_passo']);
   assert.equal(d.tempoMedio, 16);
   assert.equal(montarDetalhe({ ...item, respostas: [] }, calc).tempoMedio, null);
