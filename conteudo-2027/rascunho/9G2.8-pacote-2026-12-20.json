@@ -1,0 +1,1671 @@
+[
+  {
+    "id": "9G2.8_q016",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O <strong>ponto médio</strong> M do segmento com extremos A(x₁, y₁) e B(x₂, y₂) é dado por:",
+    "alternativas": [
+      "((x₁ + x₂)/2, (y₁ + y₂)/2)",
+      "(x₂ − x₁, y₂ − y₁)",
+      "(x₁ + x₂, y₁ + y₂)",
+      "((x₂ − x₁)/2, (y₂ − y₁)/2)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O ponto médio é a média aritmética das coordenadas.",
+    "explicacao_erro": "Tire a média de x e a média de y.",
+    "explicacao_alternativas": {
+      "B": "Isso é o deslocamento de A até B.",
+      "C": "Faltou dividir por 2.",
+      "D": "Deve somar, não subtrair."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 5,
+            "y": 4,
+            "rotulo": "B"
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "rotulo": "M"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q017",
+    "habilidade": "9G2.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A distância entre dois pontos distintos no plano cartesiano é sempre um número <strong>positivo</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Distância geométrica nunca é negativa.",
+    "explicacao_erro": "Raiz quadrada principal de soma de quadrados > 0."
+  },
+  {
+    "id": "9G2.8_q018",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância entre os pontos <strong>A(2, 3)</strong> e <strong>B(8, 3)</strong>?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Somou 2 + 8. Releia o enunciado: a resposta correta é 6."
+      }
+    ],
+    "explicacao_acerto": "Exato! Mesmo y → |8 − 2| = 6.",
+    "explicacao_erro": "A resposta correta é 6 (Mesmo y → |8 − 2| = 6).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          10
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 3,
+            "rotulo": "A"
+          },
+          {
+            "x": 8,
+            "y": 3,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q019",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o ponto médio entre <strong>A(0, 0)</strong> e <strong>B(6, 4)</strong>?",
+    "alternativas": [
+      "(2, 3)",
+      "(3, 2)",
+      "(6, 4)",
+      "(3, 4)"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Certo! M = ((0+6)/2, (0+4)/2) = (3, 2).",
+    "explicacao_erro": "A resposta correta é (3, 2). M = ((0+6)/2, (0+4)/2) = (3, 2).",
+    "explicacao_alternativas": {
+      "A": "(2, 3) não confere: inverteu x e y.",
+      "C": "(6, 4) não confere: não dividiu por 2.",
+      "D": "Não dividiu y por 2."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          8
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "rotulo": "B"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "rotulo": "M"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q020",
+    "habilidade": "9G2.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A distância entre <strong>A(4, 1)</strong> e <strong>B(4, 9)</strong> é igual a <strong>8</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Mesmo x → |9 − 1| = 8.",
+    "explicacao_erro": "A afirmação é verdadeiro. Mesmo x → |9 − 1| = 8."
+  },
+  {
+    "id": "9G2.8_q021",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância da origem <strong>O(0, 0)</strong> até o ponto <strong>P(3, 4)</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou 3 + 4. Releia o enunciado: a resposta correta é 5."
+      }
+    ],
+    "explicacao_acerto": "Isso! √(3² + 4²) = √25 = 5.",
+    "explicacao_erro": "Use o terno pitagórico (3, 4, 5).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "O"
+          },
+          {
+            "x": 3,
+            "y": 4,
+            "rotulo": "P"
+          }
+        ],
+        "segmentos": [
+          [
+            "O",
+            "P"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q022",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A abscissa (coordenada x) do ponto médio entre <strong>A(2, 5)</strong> e <strong>B(10, 1)</strong> é:",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (2 + 10) ÷ 2 = 6.",
+    "explicacao_erro": "A resposta correta é 6. (2 + 10) ÷ 2 = 6.",
+    "explicacao_alternativas": {
+      "A": "4 não confere: calculou (10−2)/2.",
+      "B": "5 não confere: 5 é média de 5 e 5.",
+      "D": "8 não confere: 8 é 10 − 2."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          12
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 5,
+            "rotulo": "A"
+          },
+          {
+            "x": 10,
+            "y": 1,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q023",
+    "habilidade": "9G2.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto médio de um segmento sempre está <strong>a igual distância</strong> dos dois extremos.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! AM = MB.",
+    "explicacao_erro": "A afirmação é verdadeiro. AM = MB."
+  },
+  {
+    "id": "9G2.8_q024",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a coordenada <strong>y</strong> do ponto médio entre <strong>(1, 2)</strong> e <strong>(5, 8)</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "3 é a coordenada x. Releia o enunciado: a resposta correta é 5."
+      }
+    ],
+    "explicacao_acerto": "Exato! (2 + 8) ÷ 2 = 5.",
+    "explicacao_erro": "A resposta correta é 5. (2 + 8) ÷ 2 = 5.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 5,
+            "y": 8,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q025",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A fórmula da distância entre A(x₁, y₁) e B(x₂, y₂) é baseada diretamente no:",
+    "alternativas": [
+      "Cálculo de volume",
+      "Teorema de Tales",
+      "Critério AA",
+      "Teorema de Pitágoras"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Muito bem! Os catetos são Δx e Δy e a hipotenusa é a distância.",
+    "explicacao_erro": "Pense no triângulo retângulo no plano.",
+    "explicacao_alternativas": {
+      "B": "Tales trata de paralelas.",
+      "C": "AA trata de semelhança.",
+      "A": "Cálculo de volume não confere: volume é 3D."
+    }
+  },
+  {
+    "id": "9G2.8_q026",
+    "habilidade": "9G2.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A distância entre A e B é sempre igual à distância entre B e A.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Como elevamos Δx e Δy ao quadrado, a ordem não altera.",
+    "explicacao_erro": "A afirmação é verdadeiro. Como elevamos Δx e Δy ao quadrado, a ordem não altera."
+  },
+  {
+    "id": "9G2.8_q027",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule a distância entre <strong>(0, 0)</strong> e <strong>(6, 8)</strong>.",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "Somou 6 + 8. Releia o enunciado: a resposta correta é 10."
+      }
+    ],
+    "explicacao_acerto": "Certo! √(36 + 64) = √100 = 10.",
+    "explicacao_erro": "A resposta correta é 10. √(36 + 64) = √100 = 10.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          8
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "O"
+          },
+          {
+            "x": 6,
+            "y": 8,
+            "rotulo": "P"
+          }
+        ],
+        "segmentos": [
+          [
+            "O",
+            "P"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q028",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o ponto médio de <strong>A(−2, 4)</strong> e <strong>B(2, 4)</strong>?",
+    "alternativas": [
+      "(0, 4)",
+      "(2, 4)",
+      "(0, 0)",
+      "(−2, 0)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! ((−2+2)/2, (4+4)/2) = (0, 4).",
+    "explicacao_erro": "Média de x = 0; média de y = 4.",
+    "explicacao_alternativas": {
+      "B": "(2, 4) não confere: não somou −2 + 2.",
+      "C": "Dividiu y incorretamente.",
+      "D": "Coordenadas erradas."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -4,
+          4
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": -2,
+            "y": 4,
+            "rotulo": "A"
+          },
+          {
+            "x": 2,
+            "y": 4,
+            "rotulo": "B"
+          },
+          {
+            "x": 0,
+            "y": 4,
+            "rotulo": "M"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q029",
+    "habilidade": "9G2.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se dois pontos coincidem (mesmas coordenadas), a distância entre eles é <strong>0</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Δx = 0 e Δy = 0 → d = 0.",
+    "explicacao_erro": "A afirmação é verdadeiro. Δx = 0 e Δy = 0 → d = 0."
+  },
+  {
+    "id": "9G2.8_q030",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância entre <strong>(−3, 0)</strong> e <strong>(4, 0)</strong>?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Somou −3 + 4 em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Correto! |4 − (−3)| = 7.",
+    "explicacao_erro": "Some as distâncias até a origem: 3 + 4 = 7.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -4,
+          6
+        ],
+        "y": [
+          -2,
+          2
+        ],
+        "pontos": [
+          {
+            "x": -3,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q031",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto médio entre <strong>(4, 2)</strong> e <strong>(8, 6)</strong> é:",
+    "alternativas": [
+      "(5, 3)",
+      "(6, 4)",
+      "(6, 5)",
+      "(12, 8)"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! ((4+8)/2, (2+6)/2) = (6, 4).",
+    "explicacao_erro": "A resposta correta é (6, 4). ((4+8)/2, (2+6)/2) = (6, 4).",
+    "explicacao_alternativas": {
+      "A": "(5, 3) não confere: errou a média.",
+      "C": "(6, 5) não confere: errou a média de y.",
+      "D": "Esqueceu de dividir por 2."
+    }
+  },
+  {
+    "id": "9G2.8_q032",
+    "habilidade": "9G2.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um segmento paralelo ao eixo x tem <strong>Δy = 0</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Todos os pontos dele têm o mesmo valor de y.",
+    "explicacao_erro": "A afirmação é verdadeiro. Todos os pontos dele têm o mesmo valor de y."
+  },
+  {
+    "id": "9G2.8_q033",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância entre <strong>(1, 5)</strong> e <strong>(1, 1)</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Somou 5 + 1. Releia o enunciado: a resposta correta é 4."
+      }
+    ],
+    "explicacao_acerto": "Certo! |5 − 1| = 4.",
+    "explicacao_erro": "Mesmo x → subtraia os valores de y."
+  },
+  {
+    "id": "9G2.8_q034",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em qual quadrante está o ponto médio entre <strong>(2, 2)</strong> e <strong>(6, 6)</strong>?",
+    "alternativas": [
+      "3º quadrante",
+      "2º quadrante",
+      "1º quadrante",
+      "4º quadrante"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! M = (4, 4), com x > 0 e y > 0 (1º quadrante).",
+    "explicacao_erro": "A resposta correta é 1º quadrante (M = (4, 4), com x > 0 e y > 0 (1º quadrante)).",
+    "explicacao_alternativas": {
+      "B": "2º quadrante não confere: x seria negativo.",
+      "A": "x e y seriam negativos.",
+      "D": "4º quadrante não confere: y seria negativo."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          8
+        ],
+        "y": [
+          0,
+          8
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 6,
+            "y": 6,
+            "rotulo": "B"
+          },
+          {
+            "x": 4,
+            "y": 4,
+            "rotulo": "M"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q035",
+    "habilidade": "9G2.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se M(3, 3) é o ponto médio entre A(0, 0) e B, então B = (6, 6).",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! ((0+6)/2, (0+6)/2) = (3, 3).",
+    "explicacao_erro": "A afirmação é verdadeiro. ((0+6)/2, (0+6)/2) = (3, 3)."
+  },
+  {
+    "id": "9G2.8_q036",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância entre os pontos <strong>A(1, 1)</strong> e <strong>B(4, 5)</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou Δx + Δy. Releia o enunciado: a resposta correta é 5."
+      }
+    ],
+    "explicacao_acerto": "Correto! Δx = 3, Δy = 4 → d = √(9 + 16) = 5.",
+    "explicacao_erro": "A resposta correta é 5 (Δx = 3, Δy = 4 → d = √(9 + 16) = 5).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 1,
+            "rotulo": "A"
+          },
+          {
+            "x": 4,
+            "y": 5,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q037",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto médio de AB é <strong>M(5, 4)</strong>. Se <strong>A = (2, 1)</strong>, quais são as coordenadas de <strong>B</strong>?",
+    "alternativas": [
+      "(3, 3)",
+      "(7, 5)",
+      "(10, 8)",
+      "(8, 7)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Isso! xB = 2(5) − 2 = 8; yB = 2(4) − 1 = 7 → B(8, 7).",
+    "explicacao_erro": "A resposta correta é (8, 7). xB = 2(5) − 2 = 8; yB = 2(4) − 1 = 7 → B(8, 7).",
+    "explicacao_alternativas": {
+      "A": "Subtraiu em vez de usar B = 2M − A.",
+      "B": "(7, 5) não confere: somou M + A.",
+      "C": "Multiplicou M por 2 sem subtrair A."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          10
+        ],
+        "y": [
+          0,
+          8
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 1,
+            "rotulo": "A"
+          },
+          {
+            "x": 5,
+            "y": 4,
+            "rotulo": "M"
+          },
+          {
+            "x": 8,
+            "y": 7,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q038",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância entre <strong>A(−1, 2)</strong> e <strong>B(5, 10)</strong>?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "Somou 6 + 8. Releia o enunciado: a resposta correta é 10."
+      }
+    ],
+    "explicacao_acerto": "Exato! Δx = 6, Δy = 8 → d = √(36 + 64) = 10.",
+    "explicacao_erro": "Cuidado com o sinal: 5 − (−1) = 6.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          6
+        ],
+        "y": [
+          0,
+          12
+        ],
+        "pontos": [
+          {
+            "x": -1,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 5,
+            "y": 10,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q039",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o ponto médio entre <strong>A(−4, 6)</strong> e <strong>B(2, −2)</strong>?",
+    "alternativas": [
+      "(−1, 2)",
+      "(−3, 4)",
+      "(1, 2)",
+      "(−2, 4)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Certo! ((−4+2)/2, (6−2)/2) = (−1, 2).",
+    "explicacao_erro": "A resposta correta é (−1, 2). ((−4+2)/2, (6−2)/2) = (−1, 2).",
+    "explicacao_alternativas": {
+      "B": "Subtraiu os valores.",
+      "C": "(1, 2) não confere: sinal trocado no x.",
+      "D": "Esqueceu de dividir por 2."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -6,
+          4
+        ],
+        "y": [
+          -4,
+          8
+        ],
+        "pontos": [
+          {
+            "x": -4,
+            "y": 6,
+            "rotulo": "A"
+          },
+          {
+            "x": 2,
+            "y": -2,
+            "rotulo": "B"
+          },
+          {
+            "x": -1,
+            "y": 2,
+            "rotulo": "M"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q040",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No mapa da cidade (em km), a escola fica em <strong>(2, 3)</strong> e a biblioteca em <strong>(14, 8)</strong>. Qual é a distância em linha reta entre elas (em km)?",
+    "resposta": "13",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "Somou 12 + 5. Releia o enunciado: a resposta correta é 13."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! Δx = 12, Δy = 5 → d = √(144 + 25) = √169 = 13 km.",
+    "explicacao_erro": "A resposta correta é 13 (Δx = 12, Δy = 5 → d = √(144 + 25) = √169 = 13 km).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          16
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 3,
+            "rotulo": "E"
+          },
+          {
+            "x": 14,
+            "y": 8,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "E",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q041",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o perímetro do triângulo com vértices <strong>A(0, 0)</strong>, <strong>B(4, 0)</strong> e <strong>C(0, 3)</strong>?",
+    "alternativas": [
+      "7",
+      "12",
+      "9",
+      "15"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Exato! Lados: AB = 4, AC = 3, BC = 5 → P = 12.",
+    "explicacao_erro": "A resposta correta é 12 (Lados: AB = 4, AC = 3, BC = 5 → P = 12).",
+    "explicacao_alternativas": {
+      "A": "Esqueceu a hipotenusa.",
+      "C": "9 não confere: soma incorreta.",
+      "D": "Perímetro é 4 + 3 + 5 = 12."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "rotulo": "B"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "rotulo": "C"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "A",
+            "C"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q042",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um círculo tem diâmetro com extremos em <strong>A(2, 4)</strong> e <strong>B(8, 4)</strong>. Qual é a coordenada <strong>x</strong> do centro desse círculo?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 é o diâmetro. Releia o enunciado: a resposta correta é 5."
+      }
+    ],
+    "explicacao_acerto": "Correto! O centro é o ponto médio: (2 + 8) ÷ 2 = 5.",
+    "explicacao_erro": "A resposta correta é 5 (O centro é o ponto médio: (2 + 8) ÷ 2 = 5).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          10
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 4,
+            "rotulo": "A"
+          },
+          {
+            "x": 8,
+            "y": 4,
+            "rotulo": "B"
+          },
+          {
+            "x": 5,
+            "y": 4,
+            "rotulo": "C"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q043",
+    "habilidade": "9G2.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os pontos <strong>A(0, 0)</strong>, <strong>B(5, 0)</strong> e <strong>C(3, 4)</strong> têm <strong>d(A, C) = 5</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! √(3² + 4²) = 5.",
+    "explicacao_erro": "Logo o triângulo é isósceles (AB = AC = 5).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "rotulo": "B"
+          },
+          {
+            "x": 3,
+            "y": 4,
+            "rotulo": "C"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "C"
+          ],
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q044",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância entre <strong>P(3, −1)</strong> e <strong>Q(−5, 5)</strong>?",
+    "alternativas": [
+      "8",
+      "12",
+      "10",
+      "14"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! Δx = −8, Δy = 6 → d = √(64 + 36) = 10.",
+    "explicacao_erro": "A resposta correta é 10 (Δx = −8, Δy = 6 → d = √(64 + 36) = 10).",
+    "explicacao_alternativas": {
+      "A": "8 não confere: apenas Δx = 8.",
+      "B": "12 não confere: 12 ≠ √100.",
+      "D": "14 não confere: 14 = 8 + 6."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -6,
+          4
+        ],
+        "y": [
+          -2,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 3,
+            "y": -1,
+            "rotulo": "P"
+          },
+          {
+            "x": -5,
+            "y": 5,
+            "rotulo": "Q"
+          }
+        ],
+        "segmentos": [
+          [
+            "P",
+            "Q"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q045",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um segmento de extremos <strong>(−2, 3)</strong> e <strong>(6, 7)</strong>, qual é a soma <strong>xM + yM</strong> das coordenadas do ponto médio?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "14 é a soma antes de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Certo! M = (2, 5) → 2 + 5 = 7.",
+    "explicacao_erro": "A resposta correta é 7 (M = (2, 5) → 2 + 5 = 7).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -4,
+          8
+        ],
+        "y": [
+          0,
+          8
+        ],
+        "pontos": [
+          {
+            "x": -2,
+            "y": 3,
+            "rotulo": "A"
+          },
+          {
+            "x": 6,
+            "y": 7,
+            "rotulo": "B"
+          },
+          {
+            "x": 2,
+            "y": 5,
+            "rotulo": "M"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q046",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Sabendo que a distância entre <strong>A(x, 1)</strong> e <strong>B(4, 5)</strong> é <strong>5</strong> (com x > 4), qual é o valor de <strong>x</strong>?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "x = 1 também dá distância 5, mas o enunciado pede x > 4."
+      }
+    ],
+    "explicacao_acerto": "Excelente! (x − 4)² + 4² = 25 → (x − 4)² = 9 → x − 4 = 3 → x = 7.",
+    "explicacao_erro": "A resposta correta é 7. (x − 4)² + 4² = 25 → (x − 4)² = 9 → x − 4 = 3 → x = 7.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          8
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 4,
+            "y": 5,
+            "rotulo": "B"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "rotulo": "A"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q047",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o raio de uma circunferência com centro em <strong>C(1, 2)</strong> que passa pelo ponto <strong>P(9, 8)</strong>?",
+    "alternativas": [
+      "8",
+      "14",
+      "12",
+      "10"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Brilhante! r = d(C, P) = √((9−1)² + (8−2)²) = √(64 + 36) = 10.",
+    "explicacao_erro": "O raio é a distância do centro ao ponto P.",
+    "explicacao_alternativas": {
+      "A": "8 não confere: δx = 8 apenas.",
+      "C": "12 não confere: não é √100.",
+      "B": "14 não confere: 14 = 8 + 6."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          10
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "C"
+          },
+          {
+            "x": 9,
+            "y": 8,
+            "rotulo": "P"
+          }
+        ],
+        "segmentos": [
+          [
+            "C",
+            "P"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q048",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um paralelogramo ABCD, as diagonais AC e BD têm o mesmo ponto médio. Se <strong>A(0, 0)</strong>, <strong>B(4, 0)</strong> e <strong>C(6, 4)</strong>, qual é a coordenada <strong>x</strong> do vértice <strong>D</strong>?",
+    "resposta": "2",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Ponto médio de AC é (3, 2); use xB + xD = 6."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! M(AC) = (3, 2). Logo (4 + xD)/2 = 3 → xD = 2.",
+    "explicacao_erro": "A resposta correta é 2 (M(AC) = (3, 2). Logo (4 + xD)/2 = 3 → xD = 2).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          8
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "rotulo": "B"
+          },
+          {
+            "x": 6,
+            "y": 4,
+            "rotulo": "C"
+          },
+          {
+            "x": 2,
+            "y": 4,
+            "rotulo": "D"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "C",
+            "D"
+          ],
+          [
+            "D",
+            "A"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q049",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual ponto abaixo pertence ao eixo x e é <strong>equidistante</strong> de <strong>A(1, 3)</strong> e <strong>B(5, 3)</strong>?",
+    "alternativas": [
+      "(3, 0)",
+      "(2, 0)",
+      "(4, 0)",
+      "(0, 3)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! O ponto médio de AB tem x = 3, logo (3, 0) está à mesma distância de A e B.",
+    "explicacao_erro": "A abscissa deve ser a média entre 1 e 5.",
+    "explicacao_alternativas": {
+      "B": "(2, 0) não confere: mais próximo de A.",
+      "C": "(4, 0) não confere: mais próximo de B.",
+      "D": "(0, 3) não confere: não está no eixo x."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 3,
+            "rotulo": "A"
+          },
+          {
+            "x": 5,
+            "y": 3,
+            "rotulo": "B"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "rotulo": "P"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "P"
+          ],
+          [
+            "B",
+            "P"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.8_q050",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância do ponto <strong>A(2, 0)</strong> até o ponto médio <strong>M</strong> do segmento que liga <strong>B(4, 5)</strong> e <strong>C(6, 3)</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou Δx + Δy. Releia o enunciado: a resposta correta é 5."
+      }
+    ],
+    "explicacao_acerto": "Excelente! M = ((4+6)/2, (5+3)/2) = (5, 4). Distância A→M = √((5−2)² + (4−0)²) = √(9 + 16) = 5.",
+    "explicacao_erro": "Ache o ponto médio M(5, 4) primeiro e depois calcule d(A, M).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          8
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 4,
+            "y": 5,
+            "rotulo": "B"
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "rotulo": "C"
+          },
+          {
+            "x": 5,
+            "y": 4,
+            "rotulo": "M"
+          }
+        ],
+        "segmentos": [
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "M"
+          ]
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,1359 @@
+[
+  {
+    "id": "9G2.1_q016",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pessoa está voltada para o <strong>Norte</strong> e faz um giro de <strong>90° para a direita</strong> (sentido horário). Para qual direção ela passa a olhar?",
+    "alternativas": [
+      "Leste",
+      "Oeste",
+      "Sul",
+      "Norte"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 90° à direita do Norte é o Leste.",
+    "explicacao_erro": "A resposta correta é Leste. 90° à direita do Norte é o Leste.",
+    "explicacao_alternativas": {
+      "B": "Oeste é 90° à esquerda.",
+      "C": "Sul não confere: sul é 180°.",
+      "D": "Norte não confere: norte é 0° ou 360°."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          2
+        ],
+        "y": [
+          -2,
+          2
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 2,
+            "rotulo": "N"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "rotulo": "L"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q017",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um giro de <strong>180°</strong> leva uma pessoa do <strong>Leste</strong> para o <strong>Oeste</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 180° é meia volta, indo para a direção oposta.",
+    "explicacao_erro": "A afirmação é verdadeiro. 180° é meia volta, indo para a direção oposta."
+  },
+  {
+    "id": "9G2.1_q018",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos graus tem um giro de <strong>uma volta completa</strong>?",
+    "resposta": "360",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "180° é meia volta. Releia o enunciado: a resposta correta é 360."
+      }
+    ],
+    "explicacao_acerto": "Exato! Uma volta completa mede 360°.",
+    "explicacao_erro": "Lembre da circunferência completa."
+  },
+  {
+    "id": "9G2.1_q019",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No plano cartesiano, saindo de <strong>(0, 0)</strong> e andando 3 unidades para a direita e 2 para cima, chegamos em:",
+    "alternativas": [
+      "(2, 3)",
+      "(3, 2)",
+      "(−3, 2)",
+      "(3, −2)"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Certo! (3, 2).",
+    "explicacao_erro": "Primeiro x (direita/esquerda), depois y (cima/baixo).",
+    "explicacao_alternativas": {
+      "A": "(2, 3) não confere: inverteu x e y.",
+      "C": "(−3, 2) não confere: direita é +x.",
+      "D": "(3, −2) não confere: para cima é +y."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          4
+        ],
+        "y": [
+          0,
+          4
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "O"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "rotulo": "P"
+          }
+        ],
+        "coordenadas": true
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q020",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois giros consecutivos de <strong>90° para a direita</strong> equivalem a um único giro de <strong>180°</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 90° + 90° = 180°.",
+    "explicacao_erro": "A afirmação é verdadeiro. 90° + 90° = 180°."
+  },
+  {
+    "id": "9G2.1_q021",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Saindo de <strong>(1, 2)</strong> e andando <strong>4 unidades para a direita</strong>, qual é a nova coordenada <strong>x</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Somou 4 a y. Releia o enunciado: a resposta correta é 5."
+      }
+    ],
+    "explicacao_acerto": "Isso! 1 + 4 = 5.",
+    "explicacao_erro": "Andar para a direita soma em x.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          4
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "rotulo": "B"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q022",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Voltado para o <strong>Sul</strong>, ao girar <strong>90° no sentido horário</strong> você olha para:",
+    "alternativas": [
+      "Leste",
+      "Norte",
+      "Oeste",
+      "Sul"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! Sentido horário: N → L → S → O.",
+    "explicacao_erro": "Acompanhe os ponteiros do relógio.",
+    "explicacao_alternativas": {
+      "A": "Leste é 90° no sentido anti-horário.",
+      "B": "Norte não confere: norte é 180°.",
+      "D": "Sul não confere: sul é 0°."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          2
+        ],
+        "y": [
+          -2,
+          2
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": -2,
+            "rotulo": "S"
+          },
+          {
+            "x": -2,
+            "y": 0,
+            "rotulo": "O"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q023",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Girar <strong>90° para a esquerda</strong> três vezes seguidas é igual a girar <strong>90° para a direita</strong> uma única vez.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 270° anti-horário = 90° horário.",
+    "explicacao_erro": "A afirmação é verdadeiro. 270° anti-horário = 90° horário."
+  },
+  {
+    "id": "9G2.1_q024",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Partindo de <strong>(3, 5)</strong> e descendo <strong>2 unidades</strong>, qual é a nova coordenada <strong>y</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Subiu em vez de descer."
+      }
+    ],
+    "explicacao_acerto": "Exato! 5 − 2 = 3.",
+    "explicacao_erro": "A resposta correta é 3. 5 − 2 = 3.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          4
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 3,
+            "y": 5,
+            "rotulo": "A"
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "rotulo": "B"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q025",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No mapa, um ponto está no <strong>1º quadrante</strong> quando:",
+    "alternativas": [
+      "x > 0 e y < 0",
+      "x < 0 e y > 0",
+      "x < 0 e y < 0",
+      "x > 0 e y > 0"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Acima do eixo x e à direita do eixo y.",
+    "explicacao_erro": "1º quadrante: ambas positivas.",
+    "explicacao_alternativas": {
+      "B": "Isso é 2º quadrante.",
+      "C": "Isso é 3º quadrante.",
+      "A": "Isso é 4º quadrante."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          3
+        ],
+        "y": [
+          -2,
+          3
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 2,
+            "rotulo": "P"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q026",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A direção oposta ao <strong>Norte</strong> é o <strong>Sul</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Separados por 180°.",
+    "explicacao_erro": "A afirmação é verdadeiro. Separados por 180°."
+  },
+  {
+    "id": "9G2.1_q027",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um robô anda <strong>3 m para o Norte</strong> e depois <strong>4 m para o Leste</strong>. Quantos metros ele andou ao todo?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "5 m é a distância em linha reta (deslocamento), não o total percorrido."
+      }
+    ],
+    "explicacao_acerto": "Certo! 3 + 4 = 7 metros percorridos.",
+    "explicacao_erro": "A resposta correta é 7. 3 + 4 = 7 metros percorridos.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          5
+        ],
+        "y": [
+          0,
+          4
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "rotulo": "B"
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "rotulo": "C"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q028",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um giro de <strong>45°</strong> corresponde a que fração de uma volta completa?",
+    "alternativas": [
+      "1/8",
+      "1/6",
+      "1/4",
+      "1/12"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! 360° ÷ 45° = 8 → 1/8 de volta.",
+    "explicacao_erro": "A resposta correta é 1/8. 360° ÷ 45° = 8 → 1/8 de volta.",
+    "explicacao_alternativas": {
+      "C": "1/4 não confere: 1/4 = 90°.",
+      "B": "1/6 não confere: 1/6 = 60°.",
+      "D": "1/12 não confere: 1/12 = 30°."
+    },
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 45,
+        "nomes": [
+          "A",
+          "O",
+          "B"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q029",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um giro de <strong>360°</strong> deixa a pessoa olhando para a mesma direção inicial.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! É uma volta inteira.",
+    "explicacao_erro": "A afirmação é verdadeiro. É uma volta inteira."
+  },
+  {
+    "id": "9G2.1_q030",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância horizontal (em unidades) entre os pontos <strong>A(2, 1)</strong> e <strong>B(7, 1)</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Somou em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 7 − 2 = 5.",
+    "explicacao_erro": "A resposta correta é 5. 7 − 2 = 5.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          8
+        ],
+        "y": [
+          0,
+          3
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 1,
+            "rotulo": "A"
+          },
+          {
+            "x": 7,
+            "y": 1,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q031",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um relógio analógico, de 12h até 3h o ponteiro dos minutos gira? Não — o ponteiro das <strong>horas</strong> gira:",
+    "alternativas": [
+      "30°",
+      "90°",
+      "60°",
+      "180°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Exato! 1/4 de volta = 90°.",
+    "explicacao_erro": "A resposta correta é 90°. 1/4 de volta = 90°.",
+    "explicacao_alternativas": {
+      "A": "30° é apenas 1 hora.",
+      "C": "60° não confere: 60° são 2 horas.",
+      "D": "180° não confere: 180° são 6 horas."
+    }
+  },
+  {
+    "id": "9G2.1_q032",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto <strong>(−2, 3)</strong> fica no <strong>2º quadrante</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! x negativo e y positivo.",
+    "explicacao_erro": "À esquerda e acima da origem.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -3,
+          2
+        ],
+        "y": [
+          -1,
+          4
+        ],
+        "pontos": [
+          {
+            "x": -2,
+            "y": 3,
+            "rotulo": "P"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q033",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Saindo de <strong>(4, 4)</strong> e voltando para a esquerda <strong>4 unidades</strong>, qual é a nova coordenada <strong>x</strong>?",
+    "resposta": "0",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Andou para a direita."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4 − 4 = 0.",
+    "explicacao_erro": "A resposta correta é 0. 4 − 4 = 0."
+  },
+  {
+    "id": "9G2.1_q034",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Andar 2 quarteirões para o Leste e depois 2 para o Oeste deixa você:",
+    "alternativas": [
+      "4 quarteirões a Oeste",
+      "4 quarteirões a Leste",
+      "no ponto de partida",
+      "2 ao Norte"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Certo! +2 − 2 = 0.",
+    "explicacao_erro": "Deslocamentos opostos iguais se anulam.",
+    "explicacao_alternativas": {
+      "B": "Os deslocamentos se cancelam.",
+      "A": "Os deslocamentos se cancelam.",
+      "D": "Não houve deslocamento vertical."
+    }
+  },
+  {
+    "id": "9G2.1_q035",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos graus o ponteiro das horas de um relógio avança em <strong>1 hora</strong>?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6° é por minuto para o ponteiro dos minutos."
+      }
+    ],
+    "explicacao_acerto": "Isso! 360° ÷ 12 = 30°.",
+    "explicacao_erro": "A resposta correta é 30. 360° ÷ 12 = 30°."
+  },
+  {
+    "id": "9G2.1_q036",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um drone parte de <strong>(0, 0)</strong>, voa <strong>3 km para o Leste</strong> e <strong>4 km para o Norte</strong>. Qual é a distância em linha reta até o ponto inicial?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "7 km é o total voado, não a linha reta."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! √(3² + 4²) = 5 km.",
+    "explicacao_erro": "A resposta correta é 5. √(3² + 4²) = 5 km.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          4
+        ],
+        "y": [
+          0,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "O"
+          },
+          {
+            "x": 3,
+            "y": 4,
+            "rotulo": "D"
+          }
+        ],
+        "segmentos": [
+          [
+            "O",
+            "D"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q037",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "De <strong>Norte</strong>, uma pessoa faz: +90° horário, +180° e −90° anti-horário. Para onde ela olha no final?",
+    "alternativas": [
+      "Norte",
+      "Leste",
+      "Oeste",
+      "Sul"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 90° + 180° − 90° = 180° → Sul.",
+    "explicacao_erro": "A resposta correta é Sul. 90° + 180° − 90° = 180° → Sul.",
+    "explicacao_alternativas": {
+      "A": "Soma líquida é 180°.",
+      "B": "Leste não confere: incorreto.",
+      "C": "Oeste não confere: incorreto."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          2
+        ],
+        "y": [
+          -2,
+          2
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 2,
+            "rotulo": "N"
+          },
+          {
+            "x": 0,
+            "y": -2,
+            "rotulo": "S"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q038",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pessoa parte de <strong>(2, 1)</strong>, anda <strong>+6 em x</strong> e <strong>−1 em y</strong>, depois <strong>−3 em x</strong>. Qual é a coordenada <strong>x</strong> final?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Esqueceu de voltar 3 em x."
+      }
+    ],
+    "explicacao_acerto": "Exato! 2 + 6 − 3 = 5.",
+    "explicacao_erro": "A resposta correta é 5. 2 + 6 − 3 = 5.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          9
+        ],
+        "y": [
+          -1,
+          3
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 1,
+            "rotulo": "I"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "rotulo": "F"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q039",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um giro de <strong>270° no sentido horário</strong> a partir do <strong>Norte</strong> leva para:",
+    "alternativas": [
+      "Oeste",
+      "Sul",
+      "Leste",
+      "Norte"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! N → L → S → O (270°).",
+    "explicacao_erro": "270° horário equivale a 90° anti-horário.",
+    "explicacao_alternativas": {
+      "C": "Leste é 90° horário.",
+      "B": "Sul não confere: sul é 180°.",
+      "D": "Norte não confere: norte é 360°."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          2
+        ],
+        "y": [
+          -2,
+          2
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 2,
+            "rotulo": "N"
+          },
+          {
+            "x": -2,
+            "y": 0,
+            "rotulo": "O"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q040",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Entre <strong>Norte</strong> e <strong>Nordeste</strong> o ângulo formado é de <strong>45°</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! O Nordeste fica exatamente na metade entre Norte e Leste (90° ÷ 2).",
+    "explicacao_erro": "Pontos colaterais dividem os 90° ao meio.",
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 45,
+        "nomes": [
+          "L",
+          "O",
+          "NE"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q041",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância em linha reta entre <strong>A(0, 0)</strong> e <strong>B(6, 8)</strong>?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "Somou 6 + 8. Releia o enunciado: a resposta correta é 10."
+      }
+    ],
+    "explicacao_acerto": "Certo! √(36 + 64) = 10.",
+    "explicacao_erro": "A resposta correta é 10. √(36 + 64) = 10.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          7
+        ],
+        "y": [
+          0,
+          9
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 6,
+            "y": 8,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q042",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos graus o ponteiro das horas percorre entre <strong>12h e 4h</strong>?",
+    "alternativas": [
+      "90°",
+      "120°",
+      "150°",
+      "180°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! 4 × 30° = 120°.",
+    "explicacao_erro": "A resposta correta é 120°. 4 × 30° = 120°.",
+    "explicacao_alternativas": {
+      "A": "90° não confere: 3 horas.",
+      "C": "150° não confere: 5 horas.",
+      "D": "180° não confere: 6 horas."
+    },
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 120,
+        "nomes": [
+          "12",
+          "O",
+          "4"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q043",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um navio vai de <strong>(−2, 3)</strong> até <strong>(4, 3)</strong>. Qual é a distância percorrida?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "4 − (−2) = 4 + 2 = 6."
+      }
+    ],
+    "explicacao_acerto": "Exato! 4 − (−2) = 6 unidades.",
+    "explicacao_erro": "Cuidado com o sinal negativo de −2.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -3,
+          5
+        ],
+        "y": [
+          0,
+          5
+        ],
+        "pontos": [
+          {
+            "x": -2,
+            "y": 3,
+            "rotulo": "A"
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q044",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No mapa em malha quadriculada, qual é o deslocamento de <strong>A(1, 1)</strong> até <strong>B(4, 5)</strong>?",
+    "alternativas": [
+      "−3 em x, −4 em y",
+      "+4 em x, +3 em y",
+      "+3 em x, +4 em y",
+      "+3 em x, −4 em y"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (4 − 1, 5 − 1) = (+3, +4).",
+    "explicacao_erro": "A resposta correta é +3 em x, +4 em y. (4 − 1, 5 − 1) = (+3, +4).",
+    "explicacao_alternativas": {
+      "B": "+4 em x, +3 em y não confere: inverteu x e y.",
+      "A": "−3 em x, −4 em y não confere: sinais trocados.",
+      "D": "+3 em x, −4 em y não confere: subiu em y."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          5
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 1,
+            "rotulo": "A"
+          },
+          {
+            "x": 4,
+            "y": 5,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q045",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Girar <strong>135° no sentido horário</strong> a partir do Norte aponta para o <strong>Sudeste</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 90° (Leste) + 45° = 135° (Sudeste).",
+    "explicacao_erro": "Entre Leste e Sul fica o Sudeste.",
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 135,
+        "nomes": [
+          "N",
+          "O",
+          "SE"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q046",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um entregador sai de <strong>(0, 0)</strong>, vai <strong>8 km para o Leste</strong>, <strong>3 km para o Norte</strong>, <strong>4 km para o Oeste</strong>. Qual é a distância em linha reta até a origem?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "15",
+        "motivo": "15 km é a soma total percorrida."
+      }
+    ],
+    "explicacao_acerto": "Excelente! Posição final: (8 − 4, 3) = (4, 3) → d = √(4² + 3²) = 5 km.",
+    "explicacao_erro": "Ache a posição final e aplique Pitágoras.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          9
+        ],
+        "y": [
+          0,
+          4
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "O"
+          },
+          {
+            "x": 4,
+            "y": 3,
+            "rotulo": "F"
+          }
+        ],
+        "segmentos": [
+          [
+            "O",
+            "F"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q047",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o menor ângulo formado entre os ponteiros de um relógio às <strong>3h30</strong>?",
+    "alternativas": [
+      "60°",
+      "105°",
+      "90°",
+      "75°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Brilhante! Minutos no 6 (180°); horas no meio entre 3 e 4 (105°); diferença = 75°.",
+    "explicacao_erro": "A resposta correta é 75° (Minutos no 6 (180°); horas no meio entre 3 e 4 (105°); diferença = 75°).",
+    "explicacao_alternativas": {
+      "A": "O ponteiro das horas já avançou 15° além do 3.",
+      "C": "90° seria se o ponteiro das horas ficasse parado no 3.",
+      "B": "Errou o sentido do avanço."
+    },
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 75,
+        "nomes": [
+          "H",
+          "O",
+          "M"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q048",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um caminhante sai de <strong>(−3, −1)</strong> e vai até <strong>(2, 11)</strong> em linha reta. Qual é a distância percorrida?",
+    "resposta": "13",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "Somou Δx + Δy (5 + 12)."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! Δx = 5 e Δy = 12 → d = √(25 + 144) = √169 = 13.",
+    "explicacao_erro": "Use Pitágoras com Δx = 5 e Δy = 12.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 5,
+        "b": 12,
+        "rotulosLados": [
+          "5",
+          "12",
+          "d"
+        ],
+        "semQuadrados": true
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q049",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um robô gira <strong>72°</strong> para a direita a cada comando. Quantos comandos seguidos ele precisa para dar uma volta completa?",
+    "alternativas": [
+      "5",
+      "4",
+      "6",
+      "8"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Excelente! 360° ÷ 72° = 5 comandos.",
+    "explicacao_erro": "A resposta correta é 5. 360° ÷ 72° = 5 comandos.",
+    "explicacao_alternativas": {
+      "B": "4 não confere: 4 × 72° = 288°.",
+      "C": "6 não confere: 6 × 72° = 432°.",
+      "D": "8 não confere: 8 × 72° = 576°."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q050",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Partindo de <strong>(1, 2)</strong>, uma peça faz <strong>+2 em x</strong> e <strong>+1 em y</strong>, repetido <strong>4 vezes</strong>. Qual é a coordenada <strong>x</strong> final?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Esqueceu de somar o x inicial (1)."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 1 + 4 × 2 = 9.",
+    "explicacao_erro": "A resposta correta é 9. 1 + 4 × 2 = 9.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Passos",
+        "cabecalho": [
+          "Passo",
+          "x",
+          "y"
+        ],
+        "linhas": [
+          [
+            "0",
+            "1",
+            "2"
+          ],
+          [
+            "2",
+            "5",
+            "4"
+          ],
+          [
+            "4",
+            "?",
+            "6"
+          ]
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "9G2.7_q016",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a fórmula do <strong>comprimento</strong> (C) de uma circunferência de raio <strong>r</strong>?",
+    "alternativas": [
+      "C = 2 · π · r",
+      "C = π · r²",
+      "C = π · r",
+      "C = 4 · π · r"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Como d = 2r, C = π·d = 2·π·r.",
+    "explicacao_erro": "Lembre da relação entre diâmetro e comprimento.",
+    "explicacao_alternativas": {
+      "B": "π·r² é a área do círculo.",
+      "C": "É apenas metade da circunferência.",
+      "D": "O dobro do comprimento."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q017",
+    "habilidade": "9G2.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A fórmula da <strong>área do círculo</strong> de raio r é <strong>A = π · r²</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! O raio aparece ao quadrado na fórmula da área.",
+    "explicacao_erro": "Área tem unidade quadrada (cm², m²).",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q018",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O raio de um círculo mede <strong>7 cm</strong>. Quanto mede o seu <strong>diâmetro</strong> (em cm)?",
+    "resposta": "14",
+    "erros_previstos": [
+      {
+        "resposta": "3,5",
+        "motivo": "Dividiu por 2 em vez de multiplicar."
+      }
+    ],
+    "explicacao_acerto": "Exato! d = 2 × r = 2 × 7 = 14 cm.",
+    "explicacao_erro": "O diâmetro é o dobro do raio.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio",
+          "diametro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q019",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Usando <strong>π ≈ 3,14</strong>, qual é o comprimento de uma circunferência de <strong>diâmetro 10 cm</strong>?",
+    "alternativas": [
+      "15,7 cm",
+      "31,4 cm",
+      "62,8 cm",
+      "78,5 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Certo! C = π · d = 3,14 × 10 = 31,4 cm.",
+    "explicacao_erro": "A resposta correta é 31,4 cm (C = π · d = 3,14 × 10 = 31,4 cm).",
+    "explicacao_alternativas": {
+      "A": "15,7 cm não confere: usou raio 2,5.",
+      "C": "Multiplicou o diâmetro por 2 novamente.",
+      "D": "78,5 cm não confere: 78,5 cm² é a área."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "diametro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q020",
+    "habilidade": "9G2.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A razão entre o comprimento de qualquer circunferência e o seu diâmetro (C ÷ d) é sempre igual ao número <strong>π</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Essa é a definição de π ≈ 3,14159...",
+    "explicacao_erro": "A afirmação é verdadeiro. Essa é a definição de π ≈ 3,14159..."
+  },
+  {
+    "id": "9G2.7_q021",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Usando <strong>π = 3</strong>, qual é o comprimento (em cm) de uma circunferência de raio <strong>4 cm</strong>?",
+    "resposta": "24",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Calculou π·r em vez de 2·π·r."
+      }
+    ],
+    "explicacao_acerto": "Isso! C = 2 × 3 × 4 = 24 cm.",
+    "explicacao_erro": "A resposta correta é 24 (C = 2 × 3 × 4 = 24 cm).",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q022",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Usando <strong>π = 3</strong>, qual é a área de um círculo de raio <strong>5 cm</strong>?",
+    "alternativas": [
+      "30 cm²",
+      "45 cm²",
+      "75 cm²",
+      "150 cm²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A = π · r² = 3 × 25 = 75 cm².",
+    "explicacao_erro": "Eleve o raio ao quadrado primeiro.",
+    "explicacao_alternativas": {
+      "A": "Calculou 2·π·r (comprimento).",
+      "B": "45 cm² não confere: calculou 3 × 15.",
+      "D": "150 cm² não confere: dobrou a área."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q023",
+    "habilidade": "9G2.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O raio de uma circunferência é igual à <strong>metade</strong> do diâmetro.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! r = d ÷ 2.",
+    "explicacao_erro": "Compare o segmento que vai do centro à borda com o que atravessa o centro."
+  },
+  {
+    "id": "9G2.7_q024",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma circunferência tem comprimento <strong>C = 12π cm</strong>. Quanto mede o seu <strong>raio</strong> (em cm)?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "12 cm é o diâmetro. Releia o enunciado: a resposta correta é 6."
+      }
+    ],
+    "explicacao_acerto": "Exato! 2πr = 12π → r = 6 cm.",
+    "explicacao_erro": "A resposta correta é 6. 2πr = 12π → r = 6 cm.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "diametro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q025",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a área exata (em função de π) de um círculo de raio <strong>3 m</strong>?",
+    "alternativas": [
+      "3π m²",
+      "6π m²",
+      "12π m²",
+      "9π m²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Muito bem! A = π · 3² = 9π m².",
+    "explicacao_erro": "A resposta correta é 9π m² (A = π · 3² = 9π m²).",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de elevar o raio ao quadrado.",
+      "B": "6π m é o comprimento.",
+      "C": "12π m² não confere: 3² = 9, não 12."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q026",
+    "habilidade": "9G2.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o raio de um círculo <strong>dobra</strong>, o comprimento da circunferência também <strong>dobra</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! C é proporcional a r (expoente 1).",
+    "explicacao_erro": "A afirmação é verdadeiro. C é proporcional a r (expoente 1)."
+  },
+  {
+    "id": "9G2.7_q027",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Usando <strong>π = 3,14</strong>, qual é a área (em cm²) de um círculo de raio <strong>10 cm</strong>?",
+    "resposta": "314",
+    "erros_previstos": [
+      {
+        "resposta": "62,8",
+        "motivo": "62,8 cm é o comprimento."
+      }
+    ],
+    "explicacao_acerto": "Certo! A = 3,14 × 10² = 3,14 × 100 = 314 cm².",
+    "explicacao_erro": "A resposta correta é 314 (A = 3,14 × 10² = 3,14 × 100 = 314 cm²).",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q028",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um círculo tem área igual a <strong>25π cm²</strong>. Qual é o seu raio?",
+    "alternativas": [
+      "5 cm",
+      "12,5 cm",
+      "25 cm",
+      "50 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! r² = 25 → r = √25 = 5 cm.",
+    "explicacao_erro": "Extraia a raiz quadrada de 25.",
+    "explicacao_alternativas": {
+      "B": "12,5 cm não confere: dividiu 25 por 2.",
+      "C": "Não extraiu a raiz quadrada.",
+      "D": "Multiplicou 25 por 2."
+    }
+  },
+  {
+    "id": "9G2.7_q029",
+    "habilidade": "9G2.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o raio de um círculo <strong>dobra</strong>, sua área também apenas <strong>dobra</strong>.",
+    "correta": false,
+    "explicacao_acerto": "Falso! A área quadruplica (2² = 4 vezes).",
+    "explicacao_erro": "A afirmação é falso. A área quadruplica (2² = 4 vezes)."
+  },
+  {
+    "id": "9G2.7_q030",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Usando <strong>π = 3</strong>, qual é o comprimento (em m) de uma pista circular de raio <strong>10 m</strong>?",
+    "resposta": "60",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Calculou π·r. Releia o enunciado: a resposta correta é 60."
+      }
+    ],
+    "explicacao_acerto": "Correto! C = 2 × 3 × 10 = 60 m.",
+    "explicacao_erro": "A resposta correta é 60 (C = 2 × 3 × 10 = 60 m)."
+  },
+  {
+    "id": "9G2.7_q031",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A diferença básica entre <strong>circunferência</strong> e <strong>círculo</strong> é que:",
+    "alternativas": [
+      "são sinônimos para a mesma figura plana",
+      "a circunferência é o contorno; o círculo inclui o interior",
+      "o círculo é o contorno; a circunferência inclui o interior",
+      "a circunferência possui área, e o círculo tem só comprimento"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! Circunferência = contorno; círculo = contorno + interior.",
+    "explicacao_erro": "A resposta correta é: a circunferência é o contorno; o círculo inclui o interior.",
+    "explicacao_alternativas": {
+      "A": "São conceitos distintos: um é linha (1D) e o outro é região plana (2D).",
+      "C": "Os conceitos estão invertidos nessa alternativa.",
+      "D": "É o oposto: a circunferência tem comprimento e o círculo tem área."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "corda"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q032",
+    "habilidade": "9G2.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O comprimento de um <strong>semicírculo</strong> (apenas a parte curva) é <strong>π · r</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Metade de 2·π·r é π·r.",
+    "explicacao_erro": "A afirmação é verdadeiro. Metade de 2·π·r é π·r."
+  },
+  {
+    "id": "9G2.7_q033",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o diâmetro de um círculo mede <strong>12 cm</strong>, quanto mede o seu raio (em cm)?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "24",
+        "motivo": "Dobrou em vez de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Certo! r = 12 ÷ 2 = 6 cm.",
+    "explicacao_erro": "A resposta correta é 6 (r = 12 ÷ 2 = 6 cm)."
+  },
+  {
+    "id": "9G2.7_q034",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O valor aproximado de <strong>π</strong> com duas casas decimais é:",
+    "alternativas": [
+      "3,12",
+      "3,16",
+      "3,14",
+      "3,41"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! π ≈ 3,14.",
+    "explicacao_erro": "A resposta correta é 3,14. π ≈ 3,14.",
+    "explicacao_alternativas": {
+      "A": "3,12 não confere: valor incorreto.",
+      "B": "3,16 não confere: valor incorreto.",
+      "D": "Inverteu os algarismos decimais."
+    }
+  },
+  {
+    "id": "9G2.7_q035",
+    "habilidade": "9G2.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma <strong>corda</strong> que passa pelo centro da circunferência é chamada de diâmetro.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! O diâmetro é a maior corda possível.",
+    "explicacao_erro": "Observe uma corda pelo centro."
+  },
+  {
+    "id": "9G2.7_q036",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma roda de bicicleta tem raio de <strong>30 cm</strong>. Usando <strong>π = 3,14</strong>, quantos centímetros ela percorre em <strong>1 volta completa</strong>?",
+    "resposta": "188,4",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "94,2",
+        "motivo": "Calculou π·r em vez de 2·π·r."
+      }
+    ],
+    "explicacao_acerto": "Correto! C = 2 × 3,14 × 30 = 188,4 cm.",
+    "explicacao_erro": "Uma volta equivale ao comprimento C = 2πr.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q037",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma praça circular tem diâmetro de <strong>20 m</strong>. Usando <strong>π = 3,14</strong>, qual é a sua área total?",
+    "alternativas": [
+      "62,8 m²",
+      "157 m²",
+      "1256 m²",
+      "314 m²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Isso! r = 20 ÷ 2 = 10 m → A = 3,14 × 10² = 314 m².",
+    "explicacao_erro": "Ache o raio antes de elevar ao quadrado.",
+    "explicacao_alternativas": {
+      "A": "62,8 m é o comprimento.",
+      "B": "157 m² não confere: metade da área.",
+      "C": "Usou d = 20 no lugar do raio r = 10."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "diametro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q038",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Usando <strong>π = 3</strong>, qual é o comprimento (em cm) de um arco de <strong>90°</strong> em uma circunferência de raio <strong>8 cm</strong>?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "48",
+        "motivo": "48 cm é a circunferência inteira."
+      }
+    ],
+    "explicacao_acerto": "Exato! C = 2 × 3 × 8 = 48 cm. Como 90° é 1/4 de 360°, arco = 48 ÷ 4 = 12 cm.",
+    "explicacao_erro": "A resposta correta é 12 (C = 2 × 3 × 8 = 48 cm. Como 90° é 1/4 de 360°, arco = 48 ÷ 4 = 12 cm).",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "arco"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q039",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a área de um <strong>semicírculo</strong> de raio <strong>6 cm</strong> (usando π = 3)?",
+    "alternativas": [
+      "54 cm²",
+      "36 cm²",
+      "18 cm²",
+      "108 cm²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Certo! Círculo inteiro = 3 × 36 = 108 cm² → metade = 54 cm².",
+    "explicacao_erro": "A resposta correta é 54 cm² (Círculo inteiro = 3 × 36 = 108 cm² → metade = 54 cm²).",
+    "explicacao_alternativas": {
+      "C": "18 cm é o comprimento do arco.",
+      "B": "36 cm² não confere: 36 é 6².",
+      "D": "108 cm² é o círculo inteiro."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio",
+          "diametro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q040",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pista circular tem comprimento de <strong>180 m</strong>. Usando <strong>π = 3</strong>, quanto mede o seu <strong>raio</strong> (em m)?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "60 m é o diâmetro. Releia o enunciado: a resposta correta é 30."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 2 × 3 × r = 180 → 6r = 180 → r = 30 m.",
+    "explicacao_erro": "A resposta correta é 30. 2 × 3 × r = 180 → 6r = 180 → r = 30 m.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q041",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um setor circular de ângulo central <strong>60°</strong> em um círculo de raio <strong>6 cm</strong> (usando π = 3) tem área igual a:",
+    "alternativas": [
+      "9 cm²",
+      "18 cm²",
+      "36 cm²",
+      "54 cm²"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Exato! Área total = 3 × 36 = 108 cm². Setor = 108 ÷ 6 = 18 cm².",
+    "explicacao_erro": "A resposta correta é 18 cm². Área total = 3 × 36 = 108 cm². Setor = 108 ÷ 6 = 18 cm².",
+    "explicacao_alternativas": {
+      "A": "60° é 1/6 de 360°, não 1/12.",
+      "C": "36 cm² não confere: 1/3 da área.",
+      "D": "54 cm² não confere: 1/2 da área."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "arco"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q042",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pizza grande tem raio de <strong>20 cm</strong> e uma média tem raio de <strong>10 cm</strong>. A área da pizza grande é quantas vezes a área da média?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "O raio dobra, então a área quadruplica (2² = 4)."
+      }
+    ],
+    "explicacao_acerto": "Correto! (20/10)² = 2² = 4 vezes maior.",
+    "explicacao_erro": "A resposta correta é 4. (20/10)² = 2² = 4 vezes maior.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Pizzas",
+        "cabecalho": [
+          "Tamanho",
+          "Raio",
+          "Área (π)"
+        ],
+        "linhas": [
+          [
+            "Média",
+            "10 cm",
+            "100π"
+          ],
+          [
+            "Grande",
+            "20 cm",
+            "400π"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q043",
+    "habilidade": "9G2.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Duas voltas completas em uma circunferência de raio <strong>5 cm</strong> (com π = 3) totalizam <strong>60 cm</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 1 volta = 2 × 3 × 5 = 30 cm → 2 voltas = 60 cm.",
+    "explicacao_erro": "A afirmação é verdadeiro. 1 volta = 2 × 3 × 5 = 30 cm → 2 voltas = 60 cm.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q044",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um círculo tem área <strong>144π cm²</strong>. Qual é o <strong>comprimento</strong> da circunferência que o limita?",
+    "alternativas": [
+      "12π cm",
+      "36π cm",
+      "24π cm",
+      "48π cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! r² = 144 → r = 12 cm → C = 2π(12) = 24π cm.",
+    "explicacao_erro": "Ache r primeiro e depois calcule 2πr.",
+    "explicacao_alternativas": {
+      "A": "12π cm não confere: 12 cm é o raio.",
+      "B": "36π cm não confere: 36π ≠ 2π·12.",
+      "D": "48π cm não confere: 48π é 4π·12."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q045",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Usando <strong>π = 3,14</strong>, uma tampa circular de raio <strong>5 cm</strong> tem área de quantos cm²?",
+    "resposta": "78,5",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "31,4",
+        "motivo": "31,4 cm é o comprimento."
+      }
+    ],
+    "explicacao_acerto": "Certo! A = 3,14 × 25 = 78,5 cm².",
+    "explicacao_erro": "A resposta correta é 78,5 (A = 3,14 × 25 = 78,5 cm²).",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q046",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma <strong>coroa circular</strong> tem raio externo <strong>R = 5 cm</strong> e raio interno <strong>r = 3 cm</strong>. Usando <strong>π = 3</strong>, qual é a área da coroa (em cm²)?",
+    "resposta": "48",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Calculou π(R−r)² em vez de π(R²−r²)."
+      }
+    ],
+    "explicacao_acerto": "Excelente! A = π(R² − r²) = 3(25 − 9) = 3 × 16 = 48 cm².",
+    "explicacao_erro": "A resposta correta é 48 (A = π(R² − r²) = 3(25 − 9) = 3 × 16 = 48 cm²).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Coroa circular",
+        "cabecalho": [
+          "Raio",
+          "Área (π=3)"
+        ],
+        "linhas": [
+          [
+            "R = 5",
+            "75"
+          ],
+          [
+            "r = 3",
+            "27"
+          ],
+          [
+            "Diferença",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q047",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um círculo está <strong>inscrito</strong> em um quadrado de lado <strong>10 cm</strong>. Usando <strong>π = 3,14</strong>, qual é a área da região do quadrado <strong>fora</strong> do círculo?",
+    "alternativas": [
+      "10,5 cm²",
+      "78,5 cm²",
+      "31,4 cm²",
+      "21,5 cm²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Brilhante! Quadrado = 100 cm². Círculo (r = 5) = 78,5 cm². Diferença = 21,5 cm².",
+    "explicacao_erro": "A resposta correta é 21,5 cm² (Quadrado = 100 cm². Círculo (r = 5) = 78,5 cm². Diferença = 21,5 cm²).",
+    "explicacao_alternativas": {
+      "A": "Metade da diferença.",
+      "C": "31,4 cm é a circunferência.",
+      "B": "78,5 cm² é a área do círculo."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 10,
+        "altura": 10,
+        "rotuloBase": "10 cm",
+        "rotuloAltura": "10 cm"
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q048",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um carro tem rodas de raio <strong>0,5 m</strong> (use <strong>π = 3</strong>). Quantas voltas completas cada roda dá para percorrer <strong>300 m</strong>?",
+    "resposta": "100",
+    "erros_previstos": [
+      {
+        "resposta": "50",
+        "motivo": "Usou d = 2r incorretamente."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! C = 2 × 3 × 0,5 = 3 m/volta → 300 ÷ 3 = 100 voltas.",
+    "explicacao_erro": "A resposta correta é 100 (C = 2 × 3 × 0,5 = 3 m/volta → 300 ÷ 3 = 100 voltas).",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q049",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o <strong>perímetro total</strong> (arco + diâmetro) de um semicírculo de raio <strong>4 cm</strong>, usando <strong>π = 3,14</strong>?",
+    "alternativas": [
+      "20,56 cm",
+      "16,56 cm",
+      "12,56 cm",
+      "25,12 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! Arco = π·r = 12,56 cm. Diâmetro = 8 cm. Total = 12,56 + 8 = 20,56 cm.",
+    "explicacao_erro": "A resposta correta é 20,56 cm (Arco = π·r = 12,56 cm. Diâmetro = 8 cm. Total = 12,56 + 8 = 20,56 cm).",
+    "explicacao_alternativas": {
+      "C": "Apenas o arco, sem o diâmetro.",
+      "B": "Somou só um raio em vez do diâmetro.",
+      "D": "É a circunferência inteira."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "diametro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.7_q050",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o comprimento de uma circunferência aumenta em <strong>6π cm</strong>, de quanto aumenta o seu <strong>raio</strong> (em cm)?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 cm é o aumento do diâmetro."
+      }
+    ],
+    "explicacao_acerto": "Excelente! ΔC = 2π·Δr → 6π = 2π·Δr → Δr = 3 cm.",
+    "explicacao_erro": "A resposta correta é 3 (ΔC = 2π·Δr → 6π = 2π·Δr → Δr = 3 cm).",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  }
+]

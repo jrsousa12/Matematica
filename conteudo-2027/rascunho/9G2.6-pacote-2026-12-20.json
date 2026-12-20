@@ -1,0 +1,1217 @@
+[
+  {
+    "id": "9G2.6_q016",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um feixe de três retas paralelas corta duas transversais formando os segmentos <strong>a</strong> e <strong>b</strong> na primeira e os correspondentes <strong>c</strong> e <strong>d</strong> na segunda. Qual proporção expressa corretamente o Teorema de Tales?",
+    "alternativas": [
+      "a / b = c / d",
+      "a / c = d / b",
+      "a + b = c + d",
+      "a · b = c · d"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! As razões entre os segmentos correspondentes nas duas transversais são iguais: a/b = c/d.",
+    "explicacao_erro": "A resposta correta é a / b = c / d (segmentos correspondentes são proporcionais).",
+    "explicacao_alternativas": {
+      "B": "Inverte a segunda razão; o correto seria a/c = b/d.",
+      "C": "Somas iguais só acontecem se as transversais tiverem a mesma inclinação.",
+      "D": "Produtos de segmentos da mesma transversal não precisam ser iguais."
+    },
+    "figura": {
+      "molde": "paralelas_transversal",
+      "dados": {
+        "angulo": 65
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q017",
+    "habilidade": "9G2.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para aplicar o Teorema de Tales, as retas do feixe precisam ser <strong>paralelas</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Sem paralelismo não há proporcionalidade garantida.",
+    "explicacao_erro": "Verifique a hipótese do teorema.",
+    "figura": {
+      "molde": "paralelas_transversal",
+      "dados": {
+        "angulo": 70
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q018",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Pelo Teorema de Tales, se <strong>2/4 = 3/x</strong>, qual é o valor de <strong>x</strong>?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "Somou 2 + 3. Releia o enunciado: a resposta correta é 6."
+      }
+    ],
+    "explicacao_acerto": "Exato! 2x = 12 → x = 6.",
+    "explicacao_erro": "A resposta correta é 6. 2x = 12 → x = 6.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Transversais",
+        "cabecalho": [
+          "Transv. 1",
+          "Transv. 2"
+        ],
+        "linhas": [
+          [
+            "2",
+            "3"
+          ],
+          [
+            "4",
+            "x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q019",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na proporção <strong>a/b = c/d</strong> vinda do Teorema de Tales, vale sempre que:",
+    "alternativas": [
+      "a + d = b + c",
+      "a · d = b · c",
+      "a · b = c · d",
+      "a − b = c − d"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Certo! Propriedade fundamental das proporções: produto dos meios = produto dos extremos.",
+    "explicacao_erro": "A resposta correta é a · d = b · c (Propriedade fundamental das proporções: produto dos meios = produto dos extremos).",
+    "explicacao_alternativas": {
+      "A": "Soma não preserva proporção.",
+      "C": "Produto direto não é cruzado.",
+      "D": "Diferença não é constante."
+    }
+  },
+  {
+    "id": "9G2.6_q020",
+    "habilidade": "9G2.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se três retas paralelas cortam uma transversal em dois segmentos <strong>iguais</strong>, qualquer outra transversal também será cortada em dois segmentos iguais.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! A razão é 1 : 1 em qualquer transversal.",
+    "explicacao_erro": "A afirmação é verdadeiro. A razão é 1 : 1 em qualquer transversal.",
+    "figura": {
+      "molde": "paralelas_transversal",
+      "dados": {
+        "angulo": 60
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q021",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na tabela de segmentos correspondentes de Tales, se <strong>3/6 = 5/x</strong>, quanto vale <strong>x</strong>?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Somou 3 + 5. Releia o enunciado: a resposta correta é 10."
+      }
+    ],
+    "explicacao_acerto": "Isso! Como 6 é o dobro de 3, x é o dobro de 5: 10.",
+    "explicacao_erro": "A resposta correta é 10 (Como 6 é o dobro de 3, x é o dobro de 5: 10).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Tales",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "3",
+            "5"
+          ],
+          [
+            "6",
+            "x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q022",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se uma transversal tem segmentos <strong>4 e 8</strong> e outra tem segmentos <strong>3 e x</strong>, o valor de x é:",
+    "alternativas": [
+      "5",
+      "7",
+      "6",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 8 é o dobro de 4 → x é o dobro de 3 → x = 6.",
+    "explicacao_erro": "A resposta correta é 6. 8 é o dobro de 4 → x é o dobro de 3 → x = 6.",
+    "explicacao_alternativas": {
+      "A": "5 não confere: 4/8 ≠ 3/5.",
+      "B": "7 não confere: 4/8 ≠ 3/7.",
+      "D": "12 não confere: 12 é 4 × 3."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Feixe paralelo",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "4",
+            "3"
+          ],
+          [
+            "8",
+            "x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q023",
+    "habilidade": "9G2.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No Teorema de Tales, as duas retas <strong>transversais</strong> precisam ser paralelas entre si.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Elas podem ter qualquer inclinação (desde que cortem o feixe paralelo).",
+    "explicacao_erro": "Apenas o feixe precisa ser paralelo."
+  },
+  {
+    "id": "9G2.6_q024",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva a proporção de Tales: <strong>5/10 = x/14</strong>. Quanto vale <strong>x</strong>?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "14 − 5 = 9 não é proporção."
+      }
+    ],
+    "explicacao_acerto": "Exato! 5/10 = 1/2 → x = 14 ÷ 2 = 7.",
+    "explicacao_erro": "A resposta correta é 7. 5/10 = 1/2 → x = 14 ÷ 2 = 7.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Tales",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "5",
+            "x"
+          ],
+          [
+            "10",
+            "14"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q025",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um feixe paralelo corta T1 em segmentos <strong>6 e 9</strong> e T2 em <strong>4 e x</strong>. Qual é o valor de x?",
+    "alternativas": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Muito bem! 6x = 36 → x = 6.",
+    "explicacao_erro": "Multiplique em cruz: 6·x = 9·4.",
+    "explicacao_alternativas": {
+      "A": "5 não confere: 6/9 = 2/3 ≠ 4/5.",
+      "C": "7 não confere: 4/7 ≠ 2/3.",
+      "B": "8 não confere: 4/8 = 1/2."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Proporção",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "6",
+            "4"
+          ],
+          [
+            "9",
+            "x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q026",
+    "habilidade": "9G2.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Três ruas paralelas cortadas por duas avenidas formam quarteirões com frentes proporcionais.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! É uma aplicação clássica do Teorema de Tales.",
+    "explicacao_erro": "Ruas paralelas = feixe de paralelas.",
+    "figura": {
+      "molde": "paralelas_transversal",
+      "dados": {
+        "angulo": 55
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q027",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>x/6 = 4/3</strong>, qual é o valor de <strong>x</strong>?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "6 + 1 = 7. Releia o enunciado: a resposta correta é 8."
+      }
+    ],
+    "explicacao_acerto": "Certo! 3x = 24 → x = 8.",
+    "explicacao_erro": "A resposta correta é 8. 3x = 24 → x = 8."
+  },
+  {
+    "id": "9G2.6_q028",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>2/5 = 6/x</strong>, então <strong>x</strong> vale:",
+    "alternativas": [
+      "15",
+      "12",
+      "10",
+      "18"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! 6 é 2 × 3 → x = 5 × 3 = 15.",
+    "explicacao_erro": "A resposta correta é 15. 6 é 2 × 3 → x = 5 × 3 = 15.",
+    "explicacao_alternativas": {
+      "C": "10 não confere: 2 × 5 = 10.",
+      "B": "12 não confere: 2 × 6 = 12.",
+      "D": "18 não confere: 3 × 6 = 18."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Proporção",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "2",
+            "6"
+          ],
+          [
+            "5",
+            "x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q029",
+    "habilidade": "9G2.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A proporção <strong>a/c = b/d</strong> é equivalente a <strong>a/b = c/d</strong> (com b, c, d ≠ 0).",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Ambas dão a · d = b · c.",
+    "explicacao_erro": "Trocar os meios mantém a igualdade."
+  },
+  {
+    "id": "9G2.6_q030",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Determine <strong>x</strong> sabendo que <strong>4/x = 2/9</strong>.",
+    "resposta": "18",
+    "erros_previstos": [
+      {
+        "resposta": "11",
+        "motivo": "Somou 2 + 9. Releia o enunciado: a resposta correta é 18."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2x = 36 → x = 18.",
+    "explicacao_erro": "A resposta correta é 18. 2x = 36 → x = 18."
+  },
+  {
+    "id": "9G2.6_q031",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O número mínimo de retas paralelas para formar um feixe do Teorema de Tales com dois segmentos por transversal é:",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! Três retas paralelas determinam dois segmentos consecutivos em cada transversal.",
+    "explicacao_erro": "Conte os intervalos entre as retas.",
+    "explicacao_alternativas": {
+      "A": "2 paralelas formam apenas 1 segmento por transversal.",
+      "C": "4 formam 3 segmentos.",
+      "D": "5 formam 4 segmentos."
+    }
+  },
+  {
+    "id": "9G2.6_q032",
+    "habilidade": "9G2.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>3/4 = 6/8</strong>, então os segmentos formam uma proporção verdadeira.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 3 × 8 = 24 e 4 × 6 = 24.",
+    "explicacao_erro": "A afirmação é verdadeiro. 3 × 8 = 24 e 4 × 6 = 24."
+  },
+  {
+    "id": "9G2.6_q033",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual valor de <strong>x</strong> torna verdadeira a proporção <strong>x/12 = 1/3</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "12 − 3 = 9. Releia o enunciado: a resposta correta é 4."
+      }
+    ],
+    "explicacao_acerto": "Exato! 3x = 12 → x = 4.",
+    "explicacao_erro": "A resposta correta é 4. 3x = 12 → x = 4."
+  },
+  {
+    "id": "9G2.6_q034",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo, uma reta paralela à base divide um lado em segmentos de <strong>5 e 10</strong>. Se o outro lado tem segmento superior <strong>3</strong>, o inferior mede:",
+    "alternativas": [
+      "5",
+      "8",
+      "6",
+      "9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Certo! 5/10 = 3/x → x = 6.",
+    "explicacao_erro": "Pelo corolário de Tales no triângulo.",
+    "explicacao_alternativas": {
+      "A": "5 não confere: 5/10 ≠ 3/5.",
+      "B": "8 não confere: 5/10 ≠ 3/8.",
+      "D": "9 não confere: 5/10 ≠ 3/9."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "escaleno",
+        "nomes": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q035",
+    "habilidade": "9G2.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O Teorema de Tales também vale para o caso em que as transversais se cruzam <strong>entre</strong> duas retas paralelas.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Os ângulos alternos internos garantem semelhança.",
+    "explicacao_erro": "Pense no formato de ampulheta."
+  },
+  {
+    "id": "9G2.6_q036",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois lotes vizinhos têm fundos paralelos para a mesma avenida. Na rua de trás, as larguras são <strong>10 m e 15 m</strong>. Na avenida da frente, o primeiro lote mede <strong>12 m</strong>. Qual é a largura do segundo lote na avenida (em m)?",
+    "resposta": "18",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "Somou 5 em vez de manter a razão."
+      }
+    ],
+    "explicacao_acerto": "Correto! 10/15 = 12/x → 10x = 180 → x = 18 m.",
+    "explicacao_erro": "A resposta correta é 18. 10/15 = 12/x → 10x = 180 → x = 18 m.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Lotes",
+        "cabecalho": [
+          "Rua de trás",
+          "Avenida"
+        ],
+        "linhas": [
+          [
+            "10 m",
+            "12 m"
+          ],
+          [
+            "15 m",
+            "x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q037",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Pelo Teorema de Tales, se <strong>x / 4 = (x + 3) / 6</strong>, qual é o valor de <strong>x</strong>?",
+    "alternativas": [
+      "4",
+      "5",
+      "8",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Isso! 6x = 4x + 12 → 2x = 12 → x = 6.",
+    "explicacao_erro": "A resposta correta é 6. 6x = 4x + 12 → 2x = 12 → x = 6.",
+    "explicacao_alternativas": {
+      "A": "4 não confere: 4/4 = 1 ≠ 7/6.",
+      "B": "5 não confere: 5/4 ≠ 8/6.",
+      "C": "8 não confere: 8/4 = 2 ≠ 11/6."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Tales algébrico",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "x",
+            "x + 3"
+          ],
+          [
+            "4",
+            "6"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q038",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma transversal tem segmentos <strong>x</strong> e <strong>x + 2</strong>; a outra tem segmentos <strong>6</strong> e <strong>9</strong>. Quanto vale <strong>x</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 é o valor de x + 2."
+      }
+    ],
+    "explicacao_acerto": "Exato! 9x = 6(x + 2) → 9x = 6x + 12 → 3x = 12 → x = 4.",
+    "explicacao_erro": "A resposta correta é 4. 9x = 6(x + 2) → 9x = 6x + 12 → 3x = 12 → x = 4.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Tales",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "x",
+            "6"
+          ],
+          [
+            "x + 2",
+            "9"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q039",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Duas transversais são cortadas por três paralelas. Na primeira, os segmentos medem <strong>4 e 6</strong> (total 10). Na segunda, o comprimento <strong>total</strong> é <strong>15</strong>. Qual é a medida do menor segmento na segunda?",
+    "alternativas": [
+      "6",
+      "5",
+      "7,5",
+      "9"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Certo! 4/10 = x/15 → x = 60/10 = 6.",
+    "explicacao_erro": "A resposta correta é 6. 4/10 = x/15 → x = 60/10 = 6.",
+    "explicacao_alternativas": {
+      "B": "5 não confere: 4/10 ≠ 5/15.",
+      "C": "7,5 não confere: 7,5 é metade de 15.",
+      "D": "9 é o maior segmento."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Parte e todo",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "4",
+            "x"
+          ],
+          [
+            "Total: 10",
+            "Total: 15"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q040",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um segmento de comprimento <strong>20 cm</strong> é dividido em duas partes proporcionais a <strong>2 e 3</strong>. Quanto mede a parte <strong>maior</strong> (em cm)?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "8 cm é a parte menor."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 2 + 3 = 5 partes → 20 ÷ 5 = 4 cm/parte → maior = 3 × 4 = 12 cm.",
+    "explicacao_erro": "A resposta correta é 12. 2 + 3 = 5 partes → 20 ÷ 5 = 4 cm/parte → maior = 3 × 4 = 12 cm.",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 5,
+        "pintadas": 3,
+        "inteiros": 1
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q041",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No Teorema de Tales, se <strong>(2x) / 8 = 3 / 4</strong>, qual é o valor de <strong>x</strong>?",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Exato! 8x = 24 → x = 3.",
+    "explicacao_erro": "Multiplique em cruz: 4·(2x) = 8·3.",
+    "explicacao_alternativas": {
+      "A": "2 não confere: 4/8 = 1/2.",
+      "C": "4 não confere: 8/8 = 1.",
+      "D": "6 não confere: 6 é o valor de 2x."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Tales",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "2x",
+            "3"
+          ],
+          [
+            "8",
+            "4"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q042",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Três retas paralelas determinam em T1 segmentos de <strong>12 cm e 18 cm</strong>. Se em T2 o maior segmento mede <strong>27 cm</strong>, quanto mede o menor (em cm)?",
+    "resposta": "18",
+    "erros_previstos": [
+      {
+        "resposta": "21",
+        "motivo": "Subtraiu 6 em vez de aplicar a razão."
+      }
+    ],
+    "explicacao_acerto": "Correto! 12/18 = x/27 → 2/3 = x/27 → x = 18 cm.",
+    "explicacao_erro": "A resposta correta é 18. 12/18 = x/27 → 2/3 = x/27 → x = 18 cm.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Transversais",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "12",
+            "x"
+          ],
+          [
+            "18",
+            "27"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q043",
+    "habilidade": "9G2.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>AB/BC = 2/3</strong> em uma transversal, então na outra transversal <strong>A'B'/B'C'</strong> também é igual a <strong>2/3</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Essa é exatamente a razão de Tales.",
+    "explicacao_erro": "Segmentos correspondentes mantêm a razão.",
+    "figura": {
+      "molde": "paralelas_transversal",
+      "dados": {
+        "angulo": 62
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q044",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na proporção <strong>(x − 1) / 3 = (x + 1) / 5</strong>, quanto vale <strong>x</strong>?",
+    "alternativas": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! 5(x − 1) = 3(x + 1) → 5x − 5 = 3x + 3 → 2x = 8 → x = 4.",
+    "explicacao_erro": "A resposta correta é 4. 5(x − 1) = 3(x + 1) → 5x − 5 = 3x + 3 → 2x = 8 → x = 4.",
+    "explicacao_alternativas": {
+      "A": "3 não confere: 2/3 ≠ 4/5.",
+      "B": "5 não confere: 4/3 ≠ 6/5.",
+      "D": "6 não confere: 5/3 ≠ 7/5."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Tales algébrico",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "x − 1",
+            "x + 1"
+          ],
+          [
+            "3",
+            "5"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q045",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um mapa urbano, três ruas paralelas são cortadas por duas avenidas. Na avenida A, os quarteirões medem <strong>40 m e 60 m</strong>. Na avenida B, o quarteirão menor mede <strong>48 m</strong>. Qual é o comprimento total dos dois quarteirões na avenida B (em m)?",
+    "resposta": "120",
+    "erros_previstos": [
+      {
+        "resposta": "72",
+        "motivo": "72 m é apenas o segundo quarteirão."
+      }
+    ],
+    "explicacao_acerto": "Certo! Maior = 72 m. Total = 48 + 72 = 120 m.",
+    "explicacao_erro": "A resposta correta é 120 (Maior = 72 m. Total = 48 + 72 = 120 m).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quarteirões",
+        "cabecalho": [
+          "Av. A",
+          "Av. B"
+        ],
+        "linhas": [
+          [
+            "40 m",
+            "48 m"
+          ],
+          [
+            "60 m",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q046",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Pelo Teorema de Tales, se os segmentos de uma transversal medem <strong>x</strong> e <strong>4</strong> e os correspondentes na outra medem <strong>9</strong> e <strong>x</strong> (com x > 0), qual é o valor de <strong>x</strong>?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "6,5",
+        "motivo": "Use média geométrica: x² = 4·9."
+      }
+    ],
+    "explicacao_acerto": "Excelente! x/4 = 9/x → x² = 36 → x = 6.",
+    "explicacao_erro": "A resposta correta é 6 (x/4 = 9/x → x² = 36 → x = 6).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Média geométrica",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "x",
+            "9"
+          ],
+          [
+            "4",
+            "x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q047",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo ABC, a bissetriz interna do ângulo A corta BC no ponto D. Se <strong>AB = 6</strong>, <strong>AC = 9</strong> e <strong>BC = 10</strong>, quanto mede <strong>BD</strong>?",
+    "alternativas": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Brilhante! Pelo teorema da bissetriz interna: BD/6 = DC/9 → BD + DC = 10 → BD = 4 e DC = 6.",
+    "explicacao_erro": "A resposta correta é 4 (Pelo teorema da bissetriz interna: BD/6 = DC/9 → BD + DC = 10 → BD = 4 e DC = 6).",
+    "explicacao_alternativas": {
+      "A": "3 não confere: 3/7 ≠ 6/9.",
+      "C": "5 não confere: 5/5 = 1 ≠ 2/3.",
+      "B": "6 não confere: 6 é o valor de DC."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "escaleno",
+        "nomes": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q048",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quatro retas paralelas determinam em T1 segmentos de <strong>2, 3 e 5</strong>. Se em T2 o comprimento total entre a primeira e a última paralela é <strong>30</strong>, quanto mede o <strong>maior</strong> segmento em T2?",
+    "resposta": "15",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "30 ÷ 3 = 10 não respeita a proporção 2:3:5."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! Total em T1 = 2 + 3 + 5 = 10. Razão = 30/10 = 3 → maior = 5 × 3 = 15.",
+    "explicacao_erro": "Ache a razão entre os totais (30/10).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "4 paralelas",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "2",
+            "?"
+          ],
+          [
+            "3",
+            "?"
+          ],
+          [
+            "5",
+            "x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q049",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na proporção de Tales <strong>(x + 1) / 4 = (x + 5) / 6</strong>, qual é o valor de <strong>x</strong>?",
+    "alternativas": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! 6(x + 1) = 4(x + 5) → 6x + 6 = 4x + 20 → 2x = 14 → x = 7.",
+    "explicacao_erro": "A resposta correta é 7. 6(x + 1) = 4(x + 5) → 6x + 6 = 4x + 20 → 2x = 14 → x = 7.",
+    "explicacao_alternativas": {
+      "C": "5 não confere: 6/4 = 1,5 ≠ 10/6.",
+      "B": "6 não confere: 7/4 = 1,75 ≠ 11/6.",
+      "D": "8 não confere: 9/4 = 2,25 ≠ 13/6."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Tales algébrico",
+        "cabecalho": [
+          "T1",
+          "T2"
+        ],
+        "linhas": [
+          [
+            "x + 1",
+            "x + 5"
+          ],
+          [
+            "4",
+            "6"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.6_q050",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Três terrenos entre duas ruas paralelas têm frentes de <strong>10 m, 15 m e 25 m</strong> para a Rua A. Se a soma das frentes para a Rua B é <strong>100 m</strong>, quanto mede a frente do terreno do <strong>meio</strong> na Rua B (em m)?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "20",
+        "motivo": "20 m é o menor terreno."
+      }
+    ],
+    "explicacao_acerto": "Excelente! Total na Rua A = 50 m. Razão = 100/50 = 2 → meio = 15 × 2 = 30 m.",
+    "explicacao_erro": "A resposta correta é 30 (Total na Rua A = 50 m. Razão = 100/50 = 2 → meio = 15 × 2 = 30 m).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "3 terrenos",
+        "cabecalho": [
+          "Rua A",
+          "Rua B"
+        ],
+        "linhas": [
+          [
+            "10 m",
+            "20 m"
+          ],
+          [
+            "15 m",
+            "x"
+          ],
+          [
+            "25 m",
+            "50 m"
+          ]
+        ]
+      }
+    }
+  }
+]

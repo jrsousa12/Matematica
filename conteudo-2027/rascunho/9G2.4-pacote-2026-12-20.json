@@ -1,0 +1,1129 @@
+[
+  {
+    "id": "9G2.4_q016",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo de catetos <strong>3 cm e 4 cm</strong>, quanto mede a hipotenusa (em cm)?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou os catetos sem elevar ao quadrado."
+      }
+    ],
+    "explicacao_acerto": "Exato! 3² + 4² = 9 + 16 = 25 → √25 = 5 cm.",
+    "explicacao_erro": "A resposta correta é 5. 3² + 4² = 9 + 16 = 25 → √25 = 5 cm.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 3,
+        "b": 4,
+        "mostrar": "areas",
+        "rotulosLados": [
+          "3",
+          "4",
+          "x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q017",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No Teorema de Pitágoras, o quadrado da hipotenusa (c) é igual à:",
+    "alternativas": [
+      "soma dos quadrados dos catetos",
+      "diferença dos quadrados dos catetos",
+      "soma dos catetos",
+      "metade do produto dos catetos"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! c² = a² + b².",
+    "explicacao_erro": "Lembre da relação clássica do triângulo retângulo.",
+    "explicacao_alternativas": {
+      "B": "A diferença dá o quadrado de um cateto.",
+      "C": "Falta elevar ao quadrado.",
+      "D": "Isso é a área do triângulo retângulo."
+    }
+  },
+  {
+    "id": "9G2.4_q018",
+    "habilidade": "9G2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A <strong>hipotenusa</strong> é sempre o maior lado de um triângulo retângulo.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Ela fica oposta ao ângulo reto de 90°.",
+    "explicacao_erro": "Compare com os dois catetos.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 6,
+        "b": 8,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "6",
+          "8",
+          "10"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q019",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo retângulo tem catetos <strong>6 cm e 8 cm</strong>. Quanto mede a hipotenusa (em cm)?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "Somou 6 + 8. Releia o enunciado: a resposta correta é 10."
+      }
+    ],
+    "explicacao_acerto": "Isso! 6² + 8² = 36 + 64 = 100 → √100 = 10 cm.",
+    "explicacao_erro": "A resposta correta é 10. 6² + 8² = 36 + 64 = 100 → √100 = 10 cm.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 6,
+        "b": 8,
+        "mostrar": "areas",
+        "rotulosLados": [
+          "6",
+          "8",
+          "x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q020",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual trio abaixo é um <strong>terno pitagórico</strong>?",
+    "alternativas": [
+      "2, 3 e 4",
+      "5, 12 e 13",
+      "4, 5 e 6",
+      "6, 7 e 8"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Certo! 5² + 12² = 25 + 144 = 169 = 13².",
+    "explicacao_erro": "Verifique qual satisfaz a² + b² = c².",
+    "explicacao_alternativas": {
+      "A": "2, 3 e 4 não confere: 4 + 9 = 13 ≠ 16.",
+      "C": "4, 5 e 6 não confere: 16 + 25 = 41 ≠ 36.",
+      "D": "6, 7 e 8 não confere: 36 + 49 = 85 ≠ 64."
+    },
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 5,
+        "b": 12,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "5",
+          "12",
+          "13"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q021",
+    "habilidade": "9G2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo de lados <strong>3, 4 e 5</strong> é um triângulo retângulo.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 3² + 4² = 5² (9 + 16 = 25).",
+    "explicacao_erro": "Teste a recíproca de Pitágoras."
+  },
+  {
+    "id": "9G2.4_q022",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo, a hipotenusa mede <strong>5 cm</strong> e um cateto mede <strong>3 cm</strong>. Quanto mede o outro cateto (em cm)?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Subtraiu 5 − 3 sem elevar ao quadrado."
+      }
+    ],
+    "explicacao_acerto": "Exato! b² = 25 − 9 = 16 → b = 4 cm.",
+    "explicacao_erro": "A resposta correta é 4 (b² = 25 − 9 = 16 → b = 4 cm).",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 3,
+        "b": 4,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "3",
+          "x",
+          "5"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q023",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se os quadrados construídos sobre os catetos têm áreas <strong>9 cm² e 16 cm²</strong>, qual é a área do quadrado sobre a hipotenusa?",
+    "alternativas": [
+      "7 cm²",
+      "144 cm²",
+      "25 cm²",
+      "5 cm²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 9 + 16 = 25 cm².",
+    "explicacao_erro": "A resposta correta é 25 cm². 9 + 16 = 25 cm².",
+    "explicacao_alternativas": {
+      "A": "7 cm² não confere: subtraiu as áreas.",
+      "B": "Multiplicou as áreas.",
+      "D": "5 cm é o lado da hipotenusa, não a área."
+    },
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 3,
+        "b": 4,
+        "mostrar": "areas"
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q024",
+    "habilidade": "9G2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O Teorema de Pitágoras pode ser aplicado em <strong>qualquer</strong> triângulo, mesmo sem ângulo de 90°.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Ele vale apenas para triângulos retângulos.",
+    "explicacao_erro": "Só há hipotenusa quando existe ângulo reto."
+  },
+  {
+    "id": "9G2.4_q025",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule o valor de <strong>x</strong> (hipotenusa) se os catetos medem <strong>8 e 15</strong>.",
+    "resposta": "17",
+    "erros_previstos": [
+      {
+        "resposta": "23",
+        "motivo": "Somou 8 + 15. Releia o enunciado: a resposta correta é 17."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 64 + 225 = 289 → √289 = 17.",
+    "explicacao_erro": "A resposta correta é 17. 64 + 225 = 289 → √289 = 17.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 8,
+        "b": 15,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "8",
+          "15",
+          "x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q026",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma escada apoiada em uma parede vertical forma um triângulo retângulo com o chão. O pé da escada está a <strong>6 m</strong> da parede e a parede tem <strong>8 m</strong> de altura até o topo da escada. Qual é o comprimento da escada?",
+    "alternativas": [
+      "9 m",
+      "14 m",
+      "12 m",
+      "10 m"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! √(6² + 8²) = √100 = 10 m.",
+    "explicacao_erro": "A resposta correta é 10 m. √(6² + 8²) = √100 = 10 m.",
+    "explicacao_alternativas": {
+      "A": "9 m não confere: 9² = 81 ≠ 100.",
+      "C": "12 m não confere: 12² = 144 ≠ 100.",
+      "B": "14 m não confere: 14 é 6 + 8."
+    },
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 6,
+        "b": 8,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "6 m",
+          "8 m",
+          "x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q027",
+    "habilidade": "9G2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dobrar os três lados de um terno pitagórico gera outro terno pitagórico.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Ex.: (3, 4, 5) × 2 = (6, 8, 10).",
+    "explicacao_erro": "Os triângulos continuam semelhantes."
+  },
+  {
+    "id": "9G2.4_q028",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A hipotenusa mede <strong>10 cm</strong> e um cateto mede <strong>6 cm</strong>. Quanto mede o outro cateto?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "10 − 6 = 4 ignora os quadrados."
+      }
+    ],
+    "explicacao_acerto": "Exato! √(100 − 36) = √64 = 8 cm.",
+    "explicacao_erro": "A resposta correta é 8. √(100 − 36) = √64 = 8 cm.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 6,
+        "b": 8,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "6",
+          "x",
+          "10"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q029",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo com catetos <strong>a = 12</strong> e <strong>b = 16</strong>, a hipotenusa vale:",
+    "alternativas": [
+      "20",
+      "18",
+      "24",
+      "28"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! 144 + 256 = 400 → √400 = 20.",
+    "explicacao_erro": "Note que é o terno (3, 4, 5) multiplicado por 4.",
+    "explicacao_alternativas": {
+      "B": "18 não confere: 18² = 324 ≠ 400.",
+      "C": "24 não confere: 24² = 576.",
+      "D": "28 não confere: 28 = 12 + 16."
+    }
+  },
+  {
+    "id": "9G2.4_q030",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o quadrado da hipotenusa quando os catetos medem <strong>5 e 12</strong>?",
+    "resposta": "169",
+    "erros_previstos": [
+      {
+        "resposta": "13",
+        "motivo": "13 é a hipotenusa, não o quadrado dela."
+      }
+    ],
+    "explicacao_acerto": "Correto! 5² + 12² = 25 + 144 = 169.",
+    "explicacao_erro": "A resposta correta é 169. 5² + 12² = 25 + 144 = 169."
+  },
+  {
+    "id": "9G2.4_q031",
+    "habilidade": "9G2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo de lados <strong>5, 6 e 7</strong> é retângulo.",
+    "correta": false,
+    "explicacao_acerto": "Falso! 5² + 6² = 61 ≠ 49 = 7².",
+    "explicacao_erro": "A afirmação é falso. 5² + 6² = 61 ≠ 49 = 7².",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          7,
+          6,
+          5
+        ],
+        "rotulosLados": [
+          "7",
+          "6",
+          "5"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q032",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A diagonal de um <strong>retângulo</strong> de lados 3 cm e 4 cm mede:",
+    "alternativas": [
+      "6 cm",
+      "5 cm",
+      "7 cm",
+      "12 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! A diagonal é a hipotenusa: √(3² + 4²) = 5 cm.",
+    "explicacao_erro": "Trace a diagonal do retângulo.",
+    "explicacao_alternativas": {
+      "A": "6 cm não confere: 6² = 36 ≠ 25.",
+      "C": "7 cm não confere: 7 = 3 + 4.",
+      "D": "12 cm não confere: 12 é a área."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 4,
+        "altura": 3,
+        "rotuloBase": "4 cm",
+        "rotuloAltura": "3 cm"
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q033",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo de hipotenusa <strong>13</strong> e cateto <strong>5</strong>, quanto mede o outro cateto?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "13 − 5 = 8 não usa os quadrados."
+      }
+    ],
+    "explicacao_acerto": "Certo! 169 − 25 = 144 → √144 = 12.",
+    "explicacao_erro": "A resposta correta é 12. 169 − 25 = 144 → √144 = 12."
+  },
+  {
+    "id": "9G2.4_q034",
+    "habilidade": "9G2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os lados <strong>9, 12 e 15</strong> formam um triângulo retângulo.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 81 + 144 = 225 = 15².",
+    "explicacao_erro": "A afirmação é verdadeiro. 81 + 144 = 225 = 15²."
+  },
+  {
+    "id": "9G2.4_q035",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um triângulo retângulo tem catetos iguais a <strong>1</strong> e <strong>1</strong>, a hipotenusa mede:",
+    "alternativas": [
+      "2",
+      "1",
+      "√2",
+      "√3"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! c² = 1² + 1² = 2 → c = √2.",
+    "explicacao_erro": "Extraia a raiz quadrada de 2.",
+    "explicacao_alternativas": {
+      "A": "2 não confere: 2 é c², não c.",
+      "B": "A hipotenusa é maior que o cateto.",
+      "D": "√3 não confere: 1² + 1² = 2."
+    }
+  },
+  {
+    "id": "9G2.4_q036",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno retangular mede <strong>9 m por 12 m</strong>. Qual é o comprimento (em metros) da cerca construída na diagonal?",
+    "resposta": "15",
+    "erros_previstos": [
+      {
+        "resposta": "21",
+        "motivo": "Somou os lados. Releia o enunciado: a resposta correta é 15."
+      }
+    ],
+    "explicacao_acerto": "Correto! d = √(9² + 12²) = √(81 + 144) = √225 = 15 m.",
+    "explicacao_erro": "A diagonal divide o retângulo em dois triângulos retângulos.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 12,
+        "altura": 9,
+        "rotuloBase": "12 m",
+        "rotuloAltura": "9 m"
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q037",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pipa está presa por um fio esticado de <strong>25 m</strong> e voa a <strong>20 m</strong> de altura (vertical). A que distância horizontal do menino está a projeção da pipa no chão?",
+    "alternativas": [
+      "5 m",
+      "12 m",
+      "18 m",
+      "15 m"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Isso! x² = 25² − 20² = 625 − 400 = 225 → x = 15 m.",
+    "explicacao_erro": "A resposta correta é 15 m (x² = 25² − 20² = 625 − 400 = 225 → x = 15 m).",
+    "explicacao_alternativas": {
+      "A": "25 − 20 = 5 ignora os quadrados.",
+      "B": "12² + 20² = 544 ≠ 625.",
+      "C": "18² + 20² = 724 ≠ 625."
+    },
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 15,
+        "b": 20,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "x",
+          "20 m",
+          "25 m"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q038",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A altura de um triângulo retângulo de catetos <strong>6 e 8</strong> em relação à hipotenusa (10) mede <strong>h</strong>. Quanto vale <strong>h</strong> (use vírgula)?",
+    "resposta": "4,8",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "5 é a metade da hipotenusa."
+      }
+    ],
+    "explicacao_acerto": "Exato! Pelo produto dos catetos: 10·h = 6·8 = 48 → h = 4,8.",
+    "explicacao_erro": "A resposta correta é 4,8 (Pelo produto dos catetos: 10·h = 6·8 = 48 → h = 4,8).",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 6,
+        "b": 8,
+        "semQuadrados": true,
+        "altura": true,
+        "rotuloAltura": "h"
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q039",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo isósceles de base <strong>12 cm</strong> e lados congruentes medindo <strong>10 cm</strong>, qual é a altura relativa à base?",
+    "alternativas": [
+      "8 cm",
+      "6 cm",
+      "9 cm",
+      "10 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Certo! A altura divide a base ao meio (6 cm): h = √(10² − 6²) = 8 cm.",
+    "explicacao_erro": "A resposta correta é 8 cm (A altura divide a base ao meio (6 cm): h = √(10² − 6²) = 8 cm).",
+    "explicacao_alternativas": {
+      "B": "6 cm é metade da base.",
+      "C": "9² + 6² = 117 ≠ 100.",
+      "D": "A altura é menor que o lado."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          12,
+          10,
+          10
+        ],
+        "rotulosLados": [
+          "12",
+          "10",
+          "10"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q040",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo retângulo tem hipotenusa <strong>25</strong> e um cateto <strong>7</strong>. Quanto mede o outro cateto?",
+    "resposta": "24",
+    "erros_previstos": [
+      {
+        "resposta": "18",
+        "motivo": "25 − 7 = 18. Releia o enunciado: a resposta correta é 24."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! √(625 − 49) = √576 = 24.",
+    "explicacao_erro": "A resposta correta é 24. √(625 − 49) = √576 = 24.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 7,
+        "b": 24,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "7",
+          "x",
+          "25"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q041",
+    "habilidade": "9G2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A diagonal de um quadrado de lado <strong>5 cm</strong> mede <strong>5√2 cm</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! d = √(5² + 5²) = √50 = 5√2 cm.",
+    "explicacao_erro": "Aplique Pitágoras com catetos iguais a 5.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 5,
+        "altura": 5,
+        "rotuloBase": "5 cm",
+        "rotuloAltura": "5 cm"
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q042",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ciclista anda <strong>12 km</strong> para o leste e depois <strong>5 km</strong> para o norte. Qual é a distância em linha reta até o ponto de partida?",
+    "alternativas": [
+      "15 km",
+      "13 km",
+      "17 km",
+      "7 km"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Exato! d = √(12² + 5²) = √169 = 13 km.",
+    "explicacao_erro": "Os deslocamentos formam um ângulo reto.",
+    "explicacao_alternativas": {
+      "A": "15 km não confere: 15² = 225 ≠ 169.",
+      "C": "17 km não confere: 17 é a soma 12 + 5.",
+      "D": "7 é a diferença 12 − 5."
+    },
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 12,
+        "b": 5,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "12 km",
+          "5 km",
+          "d"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q043",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a área (em cm²) de um triângulo retângulo cujo cateto mede <strong>9 cm</strong> e a hipotenusa mede <strong>15 cm</strong>?",
+    "resposta": "54",
+    "erros_previstos": [
+      {
+        "resposta": "108",
+        "motivo": "Esqueceu de dividir por 2 na área."
+      }
+    ],
+    "explicacao_acerto": "Correto! Outro cateto = √(225 − 81) = 12 cm. Área = (9 × 12) ÷ 2 = 54 cm².",
+    "explicacao_erro": "Ache o segundo cateto e calcule (b·h)/2.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 9,
+        "b": 12,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "9",
+          "?",
+          "15"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q044",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um losango cujas diagonais medem <strong>12 cm e 16 cm</strong>, quanto mede cada lado?",
+    "alternativas": [
+      "8 cm",
+      "14 cm",
+      "10 cm",
+      "20 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! Metades das diagonais: 6 e 8 cm → lado = √(6² + 8²) = 10 cm.",
+    "explicacao_erro": "As diagonais do losango se cruzam em 90° no ponto médio.",
+    "explicacao_alternativas": {
+      "A": "8 cm é metade de uma diagonal.",
+      "B": "14 cm não confere: 14 cm = 6 + 8.",
+      "D": "20 cm usa diagonais inteiras."
+    },
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 6,
+        "b": 8,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "6",
+          "8",
+          "L"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q045",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um poste vertical é sustentado por um cabo esticado de <strong>13 m</strong> preso no chão a <strong>5 m</strong> da base do poste. Qual é a altura do poste (em m)?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "13 − 5 = 8 não usa Pitágoras."
+      }
+    ],
+    "explicacao_acerto": "Certo! h = √(13² − 5²) = √144 = 12 m.",
+    "explicacao_erro": "A resposta correta é 12 (h = √(13² − 5²) = √144 = 12 m).",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 5,
+        "b": 12,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "5 m",
+          "h",
+          "13 m"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q046",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As projeções dos catetos sobre a hipotenusa de um triângulo retângulo medem <strong>4 e 9</strong>. Qual é a altura relativa à hipotenusa?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "6,5",
+        "motivo": "6,5 é a média aritmética; use média geométrica."
+      }
+    ],
+    "explicacao_acerto": "Excelente! h² = m·n = 4 × 9 = 36 → h = 6.",
+    "explicacao_erro": "A resposta correta é 6 (h² = m·n = 4 × 9 = 36 → h = 6).",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 7.21,
+        "b": 10.82,
+        "semQuadrados": true,
+        "altura": true,
+        "rotuloAltura": "h"
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q047",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os lados de um triângulo retângulo são expressos por <strong>x, x + 1 e x + 2</strong> (com x > 0). Qual é o perímetro desse triângulo?",
+    "alternativas": [
+      "9",
+      "18",
+      "15",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Brilhante! x² + (x+1)² = (x+2)² → x² − 2x − 3 = 0 → x = 3. Lados: 3, 4, 5 → P = 12.",
+    "explicacao_erro": "A resposta correta é 12 (x² + (x+1)² = (x+2)² → x² − 2x − 3 = 0 → x = 3. Lados: 3, 4, 5 → P = 12).",
+    "explicacao_alternativas": {
+      "A": "9 não confere: soma 3 + 3 + 3.",
+      "C": "Terno 3, 4, 5 soma 12.",
+      "B": "Terno 6, 8, 10 não é consecutivo."
+    },
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 3,
+        "b": 4,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "x",
+          "x+1",
+          "x+2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q048",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um retângulo, o perímetro é <strong>28 cm</strong> e um lado mede <strong>6 cm</strong>. Quanto mede a diagonal desse retângulo (em cm)?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "8 cm é o outro lado, não a diagonal."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! Outro lado = (28 − 12) ÷ 2 = 8 cm. Diagonal = √(6² + 8²) = 10 cm.",
+    "explicacao_erro": "Ache o outro lado pelo perímetro antes de usar Pitágoras.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 8,
+        "altura": 6,
+        "rotuloBase": "?",
+        "rotuloAltura": "6 cm"
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q049",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um trapézio retângulo tem bases <strong>8 cm e 14 cm</strong> e altura <strong>8 cm</strong>. Quanto mede o lado oblíquo?",
+    "alternativas": [
+      "10 cm",
+      "9 cm",
+      "11 cm",
+      "12 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! Diferença das bases = 14 − 8 = 6 cm. Lado = √(6² + 8²) = 10 cm.",
+    "explicacao_erro": "Trace a altura formando um triângulo retângulo de catetos 6 e 8.",
+    "explicacao_alternativas": {
+      "B": "9 cm não confere: 9² = 81 ≠ 100.",
+      "C": "11 cm não confere: 11² = 121.",
+      "D": "12 cm não confere: 12² = 144."
+    },
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 6,
+        "b": 8,
+        "semQuadrados": true,
+        "rotulosLados": [
+          "6 cm",
+          "8 cm",
+          "x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.4_q050",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância entre os pontos <strong>A(1, 2)</strong> e <strong>B(4, 6)</strong> usando o Teorema de Pitágoras?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou Δx + Δy. Releia o enunciado: a resposta correta é 5."
+      }
+    ],
+    "explicacao_acerto": "Excelente! Δx = 3, Δy = 4 → d = √(3² + 4²) = 5.",
+    "explicacao_erro": "A resposta correta é 5 (Δx = 3, Δy = 4 → d = √(3² + 4²) = 5).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          8
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  }
+]

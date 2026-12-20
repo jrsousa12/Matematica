@@ -1,0 +1,1078 @@
+[
+  {
+    "id": "9G1.5_q016",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo, dois ângulos internos medem <strong>40°</strong> e <strong>80°</strong>. Qual é a medida do terceiro ângulo?",
+    "resposta": "60",
+    "erros_previstos": [
+      {
+        "resposta": "120",
+        "motivo": "120° é apenas a soma dos dois ângulos."
+      }
+    ],
+    "explicacao_acerto": "Correto! 180° − (40° + 80°) = 60°.",
+    "explicacao_erro": "A soma dos ângulos internos do triângulo é 180°.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "escaleno",
+        "rotulosAngulos": [
+          "40°",
+          "80°",
+          "x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q017",
+    "habilidade": "9G1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo pode ter <strong>dois ângulos obtusos</strong> (maiores que 90°).",
+    "correta": false,
+    "explicacao_acerto": "Falso! Dois ângulos obtusos já somam mais de 180°, ultrapassando a soma total de um triângulo.",
+    "explicacao_erro": "A afirmação é falsa (dois ângulos maiores que 90° já passam de 180°)."
+  },
+  {
+    "id": "9G1.5_q018",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo, um dos ângulos agudos mede <strong>35°</strong>. Quanto mede o outro ângulo agudo?",
+    "alternativas": [
+      "55°",
+      "45°",
+      "65°",
+      "90°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! Os ângulos agudos são complementares: 90° − 35° = 55°.",
+    "explicacao_erro": "A resposta correta é 55° (Os ângulos agudos são complementares: 90° − 35° = 55°).",
+    "explicacao_alternativas": {
+      "B": "35° + 45° = 80° ≠ 90°.",
+      "C": "35° + 65° = 100° ≠ 90°.",
+      "D": "90° é o ângulo reto."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          10,
+          5.74,
+          8.19
+        ],
+        "reto": "C",
+        "rotulosAngulos": [
+          "35°",
+          "x",
+          "90°"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q019",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto mede cada ângulo interno de um <strong>triângulo equilátero</strong>?",
+    "resposta": "60",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "180° é a soma dos três."
+      }
+    ],
+    "explicacao_acerto": "Certo! 180° ÷ 3 = 60°.",
+    "explicacao_erro": "A resposta correta é 60. 180° ÷ 3 = 60°."
+  },
+  {
+    "id": "9G1.5_q020",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma dos ângulos internos de um <strong>quadrilátero</strong>?",
+    "alternativas": [
+      "180°",
+      "360°",
+      "270°",
+      "540°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! Um quadrilátero se divide em 2 triângulos: 2 × 180° = 360°.",
+    "explicacao_erro": "Use (n − 2) × 180° com n = 4.",
+    "explicacao_alternativas": {
+      "A": "180° é do triângulo.",
+      "C": "270° não confere: incorreto.",
+      "D": "540° é do pentágono."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q021",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois ângulos internos de um triângulo medem <strong>55° e 55°</strong>. Quanto mede o terceiro?",
+    "resposta": "70",
+    "erros_previstos": [
+      {
+        "resposta": "110",
+        "motivo": "110° é a soma dos dois iguais."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 180° − 110° = 70°.",
+    "explicacao_erro": "A resposta correta é 70. 180° − 110° = 70°.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "isosceles",
+        "rotulosAngulos": [
+          "55°",
+          "55°",
+          "x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q022",
+    "habilidade": "9G1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo pode ter dois ângulos <strong>retos</strong> (90° cada).",
+    "correta": false,
+    "explicacao_acerto": "Falso! Dois ângulos de 90° já somam 180°, não sobrando medida para o terceiro.",
+    "explicacao_erro": "A afirmação é falso. Dois ângulos de 90° já somam 180°, não sobrando medida para o terceiro."
+  },
+  {
+    "id": "9G1.5_q023",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a medida do ângulo mostrado na figura?",
+    "alternativas": [
+      "obtuso",
+      "reto",
+      "agudo",
+      "raso"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! 50° é menor que 90°, logo é um ângulo agudo.",
+    "explicacao_erro": "A resposta correta é agudo. 50° é menor que 90°, logo é um ângulo agudo.",
+    "explicacao_alternativas": {
+      "B": "reto não confere: reto mede 90°.",
+      "A": "Obtuso é maior que 90°.",
+      "D": "raso não confere: raso mede 180°."
+    },
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 50,
+        "nomes": [
+          "A",
+          "O",
+          "B"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q024",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o complemento do ângulo de <strong>30°</strong> (quanto falta para 90°)?",
+    "resposta": "60",
+    "erros_previstos": [
+      {
+        "resposta": "150",
+        "motivo": "150° é o suplemento."
+      }
+    ],
+    "explicacao_acerto": "Correto! 90° − 30° = 60°.",
+    "explicacao_erro": "A resposta correta é 60. 90° − 30° = 60°."
+  },
+  {
+    "id": "9G1.5_q025",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um quadrilátero, três ângulos medem <strong>90°, 90° e 80°</strong>. Quanto mede o quarto ângulo?",
+    "alternativas": [
+      "80°",
+      "90°",
+      "110°",
+      "100°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! 360° − 260° = 100°.",
+    "explicacao_erro": "A resposta correta é 100°. 360° − 260° = 100°.",
+    "explicacao_alternativas": {
+      "A": "80° não confere: soma daria 340°.",
+      "B": "90° não confere: soma daria 350°.",
+      "C": "110° não confere: soma daria 370°."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": false
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q026",
+    "habilidade": "9G1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O suplemento de um ângulo de <strong>110°</strong> mede <strong>70°</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 110° + 70° = 180°.",
+    "explicacao_erro": "A afirmação é verdadeiro. 110° + 70° = 180°."
+  },
+  {
+    "id": "9G1.5_q027",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto mede o ângulo <strong>suplementar</strong> de <strong>135°</strong>?",
+    "resposta": "45",
+    "erros_previstos": [
+      {
+        "resposta": "55",
+        "motivo": "135 + 55 = 190. Releia o enunciado: a resposta correta é 45."
+      }
+    ],
+    "explicacao_acerto": "Isso! 180° − 135° = 45°.",
+    "explicacao_erro": "A resposta correta é 45. 180° − 135° = 45°.",
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 135,
+        "nomes": [
+          "A",
+          "O",
+          "B"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q028",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ângulo de <strong>120°</strong> é classificado como:",
+    "alternativas": [
+      "obtuso",
+      "reto",
+      "agudo",
+      "nulo"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Muito bem! Entre 90° e 180° é obtuso.",
+    "explicacao_erro": "Compare 120° com 90° e 180°.",
+    "explicacao_alternativas": {
+      "C": "Agudo é menor que 90°.",
+      "B": "reto não confere: reto é 90°.",
+      "D": "nulo não confere: nulo é 0°."
+    },
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 120,
+        "nomes": [
+          "A",
+          "O",
+          "B"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q029",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo isósceles, o ângulo do topo mede <strong>80°</strong>. Quanto mede cada ângulo da base?",
+    "resposta": "50",
+    "erros_previstos": [
+      {
+        "resposta": "100",
+        "motivo": "100° é a soma dos dois ângulos da base."
+      }
+    ],
+    "explicacao_acerto": "Exato! (180° − 80°) ÷ 2 = 50°.",
+    "explicacao_erro": "Os dois ângulos da base são iguais."
+  },
+  {
+    "id": "9G1.5_q030",
+    "habilidade": "9G1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em todo triângulo, um ângulo externo é igual à soma dos dois internos <strong>não adjacentes</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Teorema do ângulo externo.",
+    "explicacao_erro": "Ex.: ângulos 40° e 60° dão externo 100°."
+  },
+  {
+    "id": "9G1.5_q031",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois ângulos internos de um triângulo medem <strong>30°</strong> e <strong>50°</strong>. Quanto mede o ângulo externo ao terceiro vértice?",
+    "alternativas": [
+      "100°",
+      "80°",
+      "120°",
+      "150°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 30° + 50° = 80°.",
+    "explicacao_erro": "A resposta correta é 80°. 30° + 50° = 80°.",
+    "explicacao_alternativas": {
+      "A": "100° é o terceiro ângulo interno.",
+      "C": "120° não confere: incorreto.",
+      "D": "150° não confere: incorreto."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "obtusangulo",
+        "rotulosAngulos": [
+          "30°",
+          "50°",
+          "100°"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q032",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo, um ângulo interno mede <strong>45°</strong> e o outro <strong>90°</strong>. Quanto mede o terceiro?",
+    "resposta": "45",
+    "erros_previstos": [
+      {
+        "resposta": "55",
+        "motivo": "90 − 45 = 45. Releia o enunciado: a resposta correta é 45."
+      }
+    ],
+    "explicacao_acerto": "Certo! 180° − 135° = 45°.",
+    "explicacao_erro": "É um triângulo retângulo isósceles."
+  },
+  {
+    "id": "9G1.5_q033",
+    "habilidade": "9G1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ângulo reto mede exatamente <strong>90°</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 1/4 de volta.",
+    "explicacao_erro": "A afirmação é verdadeiro. 1/4 de volta.",
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 90,
+        "nomes": [
+          "A",
+          "O",
+          "B"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q034",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto mede a soma dos ângulos internos de um <strong>triângulo obtusângulo</strong>?",
+    "alternativas": [
+      "90°",
+      "270°",
+      "180°",
+      "360°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! A soma é sempre 180° para qualquer triângulo.",
+    "explicacao_erro": "Não depende da classificação.",
+    "explicacao_alternativas": {
+      "A": "90° é apenas um ângulo reto.",
+      "B": "270° não confere: incorreto.",
+      "D": "360° é quadrilátero."
+    }
+  },
+  {
+    "id": "9G1.5_q035",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o ângulo que falta em um quadrilátero cujos outros três medem <strong>100°, 80° e 90°</strong>?",
+    "resposta": "90",
+    "erros_previstos": [
+      {
+        "resposta": "110",
+        "motivo": "360 − 270 = 90. Releia o enunciado: a resposta correta é 90."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 360° − 270° = 90°.",
+    "explicacao_erro": "A resposta correta é 90. 360° − 270° = 90°.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": false
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q036",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os ângulos internos de um triângulo medem <strong>x</strong>, <strong>x + 20°</strong> e <strong>2x</strong>. Qual é o valor de <strong>x</strong> (em graus)?",
+    "resposta": "40",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "60° é o valor de x + 20°. O enunciado pede apenas o valor de x."
+      },
+      {
+        "resposta": "80",
+        "motivo": "80° é o valor de 2x (o maior ângulo). O enunciado pede x."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! x + (x + 20°) + 2x = 180° → 4x = 160° → x = 40°.",
+    "explicacao_erro": "A resposta correta é 40 (4x + 20° = 180° → 4x = 160° → x = 40°).",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          6,
+          5,
+          4
+        ],
+        "rotulosAngulos": [
+          "x",
+          "x + 20°",
+          "2x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q037",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo isósceles, um dos ângulos da base mede <strong>65°</strong>. Quanto mede o ângulo do vértice?",
+    "alternativas": [
+      "130°",
+      "65°",
+      "115°",
+      "50°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 180° − 2·65° = 180° − 130° = 50°.",
+    "explicacao_erro": "Os dois ângulos da base medem 65°.",
+    "explicacao_alternativas": {
+      "B": "65° são os dois ângulos da base.",
+      "C": "115° é o suplemento de 65°.",
+      "A": "130° é a soma dos dois ângulos da base."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "isosceles",
+        "rotulosAngulos": [
+          "65°",
+          "65°",
+          "x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q038",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ângulo interno de um triângulo mede <strong>2x + 10°</strong> e os outros dois medem <strong>50° e 60°</strong>. Quanto vale <strong>x</strong>?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "70",
+        "motivo": "70° é o ângulo inteiro (2x + 10°)."
+      }
+    ],
+    "explicacao_acerto": "Exato! 2x + 10° = 70° → 2x = 60° → x = 30°.",
+    "explicacao_erro": "A resposta correta é 30. 2x + 10° = 70° → 2x = 60° → x = 30°.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "escaleno",
+        "rotulosAngulos": [
+          "50°",
+          "60°",
+          "2x+10°"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q039",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma dos ângulos internos de um <strong>pentágono</strong> é:",
+    "alternativas": [
+      "540°",
+      "360°",
+      "720°",
+      "900°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! (5 − 2) × 180° = 540°.",
+    "explicacao_erro": "A resposta correta é 540°. (5 − 2) × 180° = 540°.",
+    "explicacao_alternativas": {
+      "B": "360° é do quadrilátero.",
+      "C": "720° não confere: 720° é do hexágono.",
+      "D": "900° é do heptágono."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q040",
+    "habilidade": "9G1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um paralelogramo, dois ângulos <strong>consecutivos</strong> são suplementares (somam 180°).",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Como os lados opostos são paralelos, eles são colaterais internos.",
+    "explicacao_erro": "A afirmação é verdadeiro. Como os lados opostos são paralelos, eles são colaterais internos.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": false
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q041",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um paralelogramo, um ângulo mede <strong>72°</strong>. Quanto mede o ângulo <strong>consecutivo</strong> a ele?",
+    "resposta": "108",
+    "erros_previstos": [
+      {
+        "resposta": "72",
+        "motivo": "72° é o ângulo oposto."
+      }
+    ],
+    "explicacao_acerto": "Certo! 180° − 72° = 108°.",
+    "explicacao_erro": "Ângulos consecutivos somam 180°.",
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 72,
+        "nomes": [
+          "A",
+          "O",
+          "B"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q042",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem um ângulo externo de <strong>125°</strong> e um dos ângulos internos não adjacentes mede <strong>55°</strong>. Quanto mede o outro interno não adjacente?",
+    "alternativas": [
+      "55°",
+      "70°",
+      "60°",
+      "80°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! 125° − 55° = 70°.",
+    "explicacao_erro": "A resposta correta é 70°. 125° − 55° = 70°.",
+    "explicacao_alternativas": {
+      "A": "55° + 55° = 110° ≠ 125°.",
+      "C": "55° + 60° = 115° ≠ 125°.",
+      "D": "55° + 80° = 135° ≠ 125°."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "escaleno",
+        "rotulosAngulos": [
+          "55°",
+          "x",
+          "55°"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q043",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma dos ângulos internos de um <strong>hexágono</strong> (em graus)?",
+    "resposta": "720",
+    "erros_previstos": [
+      {
+        "resposta": "540",
+        "motivo": "540° é do pentágono."
+      }
+    ],
+    "explicacao_acerto": "Exato! (6 − 2) × 180° = 4 × 180° = 720°.",
+    "explicacao_erro": "A resposta correta é 720. (6 − 2) × 180° = 4 × 180° = 720°.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q044",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A bissetriz de um ângulo de <strong>84°</strong> divide-o em dois ângulos de:",
+    "alternativas": [
+      "21°",
+      "48°",
+      "42°",
+      "84°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 84° ÷ 2 = 42°.",
+    "explicacao_erro": "A bissetriz divide o ângulo ao meio.",
+    "explicacao_alternativas": {
+      "A": "21° não confere: dividiu por 4.",
+      "B": "48° não confere: errou a divisão.",
+      "D": "84° não confere: não dividiu."
+    },
+    "figura": {
+      "molde": "angulo",
+      "dados": {
+        "graus": 84,
+        "nomes": [
+          "A",
+          "O",
+          "B"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q045",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo, a bissetriz do ângulo de <strong>80°</strong> forma com o lado oposto dois ângulos. Se um dos outros ângulos do triângulo mede <strong>60°</strong>, quanto mede o ângulo agudo formado pela bissetriz com o lado oposto?",
+    "resposta": "80",
+    "erros_previstos": [
+      {
+        "resposta": "100",
+        "motivo": "100° é o ângulo obtuso formado pela bissetriz."
+      }
+    ],
+    "explicacao_acerto": "Excelente! Metade de 80° é 40°; 180° − (40° + 60°) = 80°.",
+    "explicacao_erro": "Considere o triângulo menor formado pela bissetriz.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "escaleno",
+        "cevianas": [
+          {
+            "tipo": "bissetriz",
+            "vertice": "A"
+          }
+        ],
+        "rotulosAngulos": [
+          "80°",
+          "60°",
+          "40°"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q046",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os ângulos internos de um quadrilátero são <strong>x, x + 20°, x + 40° e x + 60°</strong>. Quanto mede o <strong>maior</strong> ângulo?",
+    "alternativas": [
+      "60°",
+      "90°",
+      "140°",
+      "120°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Brilhante! 4x + 120° = 360° → x = 60°; maior = 60° + 60° = 120°.",
+    "explicacao_erro": "Iguale a soma a 360° e calcule x + 60°.",
+    "explicacao_alternativas": {
+      "A": "60° não confere: 60° é o valor de x.",
+      "B": "90° não confere: 90° é x + 30°.",
+      "C": "140° não confere: errou a soma."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": false
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q047",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um polígono convexo tem soma dos ângulos internos igual a <strong>1080°</strong>, quantos lados ele possui?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Esqueceu de somar 2 a n − 2 = 6."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! (n − 2)·180° = 1080° → n − 2 = 6 → n = 8 (octógono).",
+    "explicacao_erro": "Divida 1080° por 180° e some 2.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q048",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo ABC, o ângulo A mede <strong>50°</strong> e os outros dois são iguais. Quanto mede o <strong>ângulo externo</strong> no vértice B?",
+    "alternativas": [
+      "115°",
+      "65°",
+      "130°",
+      "145°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Excelente! B = (180° − 50°)/2 = 65° → ext(B) = 180° − 65° = 115°.",
+    "explicacao_erro": "Ache B e depois calcule 180° − B.",
+    "explicacao_alternativas": {
+      "B": "65° é o ângulo interno B.",
+      "C": "130° é o externo em A.",
+      "D": "145° não confere: incorreto."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "isosceles",
+        "rotulosAngulos": [
+          "50°",
+          "65°",
+          "65°"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q049",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma dos ângulos internos de um polígono é o <strong>triplo</strong> da soma dos seus ângulos externos. Quantos lados ele tem?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 lados dá soma interna 720° (dobro de 360°)."
+      }
+    ],
+    "explicacao_acerto": "Exato! (n − 2)·180° = 3·360° = 1080° → n = 8.",
+    "explicacao_erro": "Lembre que a soma dos externos é sempre 360°.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.5_q050",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a medida do ângulo formado por duas bissetrizes internas dos ângulos da base de um triângulo isósceles cujo ângulo do vértice mede <strong>40°</strong>?",
+    "alternativas": [
+      "70°",
+      "110°",
+      "120°",
+      "140°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! Cada ângulo da base = 70°; metade = 35°; ângulo entre bissetrizes = 180° − (35° + 35°) = 110°.",
+    "explicacao_erro": "A resposta correta é 110° (Cada ângulo da base = 70°; metade = 35°; ângulo entre bissetrizes = 180° − (35° + 35°) = 110°).",
+    "explicacao_alternativas": {
+      "A": "70° é cada ângulo da base.",
+      "C": "120° não confere: incorreto.",
+      "D": "140° é o suplemento de 40°."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "isosceles",
+        "rotulosAngulos": [
+          "40°",
+          "70°",
+          "70°"
+        ]
+      }
+    }
+  }
+]
