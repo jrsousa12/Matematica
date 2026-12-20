@@ -1305,5 +1305,161 @@
         ]
       }
     }
+  },
+  {
+    "id": "9G2.1_q051",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pessoa está voltada para o <strong>Norte</strong> e faz um giro de <strong>90° para a direita</strong> (sentido horário). Para qual direção ela passa a olhar?",
+    "alternativas": [
+      "Oeste",
+      "Leste",
+      "Sul",
+      "Norte"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 90° à direita do Norte é o Leste.",
+    "explicacao_erro": "A resposta correta é Leste. 90° à direita do Norte é o Leste.",
+    "explicacao_alternativas": {
+      "A": "Oeste é 90° à esquerda.",
+      "C": "Sul não confere: sul é 180°.",
+      "D": "Norte não confere: norte é 0° ou 360°."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          2
+        ],
+        "y": [
+          -2,
+          2
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 1.5,
+            "rotulo": "N"
+          },
+          {
+            "x": 1.5,
+            "y": 0,
+            "rotulo": "L"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q065",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "De <strong>Norte</strong>, uma pessoa faz: +90° horário, +180° e −90° anti-horário. Para onde ela olha no final?",
+    "alternativas": [
+      "Norte",
+      "Leste",
+      "Oeste",
+      "Sul"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 90° + 180° − 90° = 180° → Sul.",
+    "explicacao_erro": "A resposta correta é Sul. 90° + 180° − 90° = 180° → Sul.",
+    "explicacao_alternativas": {
+      "A": "Soma líquida é 180°.",
+      "B": "Leste não confere: incorreto.",
+      "C": "Oeste não confere: incorreto."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          2
+        ],
+        "y": [
+          -2,
+          2
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 1.5,
+            "rotulo": "N"
+          },
+          {
+            "x": 0,
+            "y": -1.5,
+            "rotulo": "S"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.1_q067",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um giro de <strong>270° no sentido horário</strong> a partir do <strong>Norte</strong> leva para:",
+    "alternativas": [
+      "Oeste",
+      "Sul",
+      "Leste",
+      "Norte"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! N → L → S → O (270°).",
+    "explicacao_erro": "270° horário equivale a 90° anti-horário.",
+    "explicacao_alternativas": {
+      "C": "Leste é 90° horário.",
+      "B": "Sul não confere: sul é 180°.",
+      "D": "Norte não confere: norte é 360°."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          2
+        ],
+        "y": [
+          -2,
+          2
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 1.5,
+            "rotulo": "N"
+          },
+          {
+            "x": -1.5,
+            "y": 0,
+            "rotulo": "O"
+          }
+        ]
+      }
+    }
   }
 ]

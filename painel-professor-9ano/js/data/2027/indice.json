@@ -5,7 +5,7 @@
 {"numero":1,"arquivo":"bimestre-1.json","questoes":648,"licoes":12,"imagens":["9N1.7/9N1.7_q071.svg","9N1.7/9N1.7_q073.svg","9N1.7/9N1.7_q075.svg","9N1.7/9N1.7_q077.svg","9N1.7/9N1.7_q079.svg","9N1.7/9N1.7_q081.svg","9N1.7/9N1.7_q083.svg","9N1.7/9N1.7_q085.svg"]},
 {"numero":2,"arquivo":"bimestre-2.json","questoes":881,"licoes":19},
 {"numero":3,"arquivo":"bimestre-3.json","questoes":809,"licoes":17},
-{"numero":4,"arquivo":"bimestre-4.json","questoes":655,"licoes":14}
+{"numero":4,"arquivo":"bimestre-4.json","questoes":658,"licoes":14}
 ],
 "habilidades": [
 {"codigo":"9N1.5","titulo":"Calcular as quatro operações com números reais","bimestre":1,"ordem":1},

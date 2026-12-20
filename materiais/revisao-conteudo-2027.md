@@ -22478,7 +22478,7 @@ Obs.: ____________________
 
 ### 9G2.1: Deslocamento em mapas e plantas
 
-36 questões (17 fáceis, 10 médias, 9 difíceis), 1 lição(ões).
+39 questões (18 fáceis, 12 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição 9G2.1_l01: Deslocamento em mapas e plantas
 
@@ -22818,6 +22818,36 @@ Obs.: ____________________
     - Erro previsto 8: Esqueceu de somar o x inicial (1).
     - Acerto: Muito bem! 1 + 4 × 2 = 9.
     - Erro: A resposta correta é 9. 1 + 4 × 2 = 9.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma pessoa está voltada para o Norte e faz um giro de 90° para a direita (sentido horário). Para qual direção ela passa a olhar?
+    - Figura: plano_cartesiano
+    - A) Oeste (por que está errada: Oeste é 90° à esquerda.)
+    - B) Leste  **(correta)**
+    - C) Sul (por que está errada: Sul não confere: sul é 180°.)
+    - D) Norte (por que está errada: Norte não confere: norte é 0° ou 360°.)
+    - Acerto: Correto! 90° à direita do Norte é o Leste.
+    - Erro: A resposta correta é Leste. 90° à direita do Norte é o Leste.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q065** (múltipla escolha, média, contextualizada, fonte: ia) De Norte, uma pessoa faz: +90° horário, +180° e −90° anti-horário. Para onde ela olha no final?
+    - Figura: plano_cartesiano
+    - A) Norte (por que está errada: Soma líquida é 180°.)
+    - B) Leste (por que está errada: Leste não confere: incorreto.)
+    - C) Oeste (por que está errada: Oeste não confere: incorreto.)
+    - D) Sul  **(correta)**
+    - Acerto: Correto! 90° + 180° − 90° = 180° → Sul.
+    - Erro: A resposta correta é Sul. 90° + 180° − 90° = 180° → Sul.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q067** (múltipla escolha, média, contextualizada, fonte: ia) Um giro de 270° no sentido horário a partir do Norte leva para:
+    - Figura: plano_cartesiano
+    - A) Oeste  **(correta)**
+    - B) Sul (por que está errada: Sul não confere: sul é 180°.)
+    - C) Leste (por que está errada: Leste é 90° horário.)
+    - D) Norte (por que está errada: Norte não confere: norte é 360°.)
+    - Acerto: Isso! N → L → S → O (270°).
+    - Erro: 270° horário equivale a 90° anti-horário.
     - Obs.: ____________________
 
 ### 9A1.5: Equação com duas variáveis e reta
