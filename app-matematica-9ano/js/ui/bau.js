@@ -70,6 +70,7 @@ export async function telaBau(p) {
         tela.querySelector('.bau-premio .botao').focus();
       }, 450);
     };
+    tocarSe(null, 'missao'); // missão cumprida: o baú acabou de chegar
     botao.addEventListener('click', abrir);
     tela.addEventListener('click', (e) => { if (e.target.closest('[data-fechar-bau]')) fechar(); });
     document.addEventListener('keydown', tecla);

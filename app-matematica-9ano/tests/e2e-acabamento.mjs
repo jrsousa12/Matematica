@@ -35,6 +35,15 @@ for (const esquema of ['light', 'dark']) {
   ok(vis, `${esquema}: botão de seguir à vista com a explicação longa na tela`);
   b = await bal();
   if (b) ok(contraste(b[0], b[1]) >= 4.5, `${esquema}: balão do erro com contraste ${contraste(b[0], b[1]).toFixed(1)}`);
+  // P7b-3: no Resultado, XP e moedas sobem contando e o cartão de XP ganha o brilho
+  await page.click('#proxima');
+  await P.responderSessao(() => true);
+  await page.waitForSelector('.indicador--xp', { timeout: 8000 });
+  ok(await page.locator('.indicador--brilha').count() === 1, `${esquema}: cartão de XP com brilho no Resultado`);
+  await page.waitForTimeout(1500);
+  const xpFim = await page.$eval('.indicador--xp strong', (e) => e.textContent);
+  const moFim = await page.$eval('.indicador--moeda strong', (e) => e.textContent);
+  ok(/^\+[1-9]\d*$/.test(xpFim) && /^\+\d+$/.test(moFim), `${esquema}: contagem termina no valor final (${xpFim} XP, ${moFim} moedas)`);
   ok(P.erros.length === 0, `${esquema}: sem erros no console ${P.erros.join(' | ')}`);
   await P.ctx.close();
 }

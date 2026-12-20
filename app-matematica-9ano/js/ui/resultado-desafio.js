@@ -36,7 +36,7 @@ export async function renderDesafio(container, r, titulos, bimestres) {
   const erradas = r.simulado?.erradas?.length ?? 0;
   const proxima = !d.venceu && d.restantes > 0 && d.prazo;
   container.innerHTML = `<div class="pilha tela-ceu centro desafio-tela" data-resultado="${d.venceu ? 'venceu' : proxima ? 'faltou' : 'fim'}">
-    <div class="desafio-par${d.venceu ? ' recompensa' : ''}"${d.venceu ? ' data-som="nivel" data-festa' : ''}>${desenho}</div>
+    <div class="desafio-par${d.venceu ? ' recompensa' : ''}"${d.venceu ? ' data-som="vitoria" data-festa' : ''}>${desenho}</div>
     <span class="rotulo">Desafio · tentativa ${d.tentativa} de 3</span>
     <h1>${t.titulo}</h1>
     <p class="desafio-nota"><strong>${r.acertos}</strong> de ${r.total}</p>

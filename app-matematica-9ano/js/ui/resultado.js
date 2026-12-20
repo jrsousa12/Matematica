@@ -35,7 +35,7 @@ function blocoChefao(r) {
   const c = r.chefao;
   if (!c) return '';
   if (c.venceu) {
-    return `<section class="card card--destaque centro pilha-sm recompensa" data-bimestre="${c.bimestre}" data-som="nivel" data-festa>
+    return `<section class="card card--destaque centro pilha-sm recompensa" data-bimestre="${c.bimestre}" data-som="vitoria" data-festa>
       <div style="color:var(--bim)">${svgTrofeu(true)}</div>
       <h2>Chefão derrotado!</h2>
       <p>${c.novoTrofeu ? 'Você conquistou o troféu deste bimestre! Veja no seu Perfil.' : 'Vitória confirmada contra o chefão do bimestre!'}</p>

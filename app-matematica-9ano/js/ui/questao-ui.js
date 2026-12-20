@@ -71,7 +71,7 @@ export function corpoQuestao(q) {
 }
 
 // Liga os controles do formato. aoResponder(bruto) devolve uma Promise; a resposta fica travada enquanto ela corre.
-export function ligarQuestao(container, q, aoResponder) {
+export function ligarQuestao(container, q, aoResponder, aoToque = () => {}) {
   let travada = false;
   const enviar = async (bruto) => {
     if (travada) return;
@@ -85,6 +85,7 @@ export function ligarQuestao(container, q, aoResponder) {
     const campo = container.querySelector('#digitado');
     container.querySelectorAll('[data-tecla]').forEach((b) => b.addEventListener('click', () => {
       if (travada) return;
+      aoToque();
       const t = b.dataset.tecla;
       campo.value = t === 'apagar' ? campo.value.slice(0, -1) : campo.value + t;
       campo.focus({ preventScroll: true });
@@ -93,7 +94,7 @@ export function ligarQuestao(container, q, aoResponder) {
     container.querySelector('#conferir').addEventListener('click', () => enviar(campo.value));
     return;
   }
-  container.querySelectorAll('.alternativa').forEach((b) => b.addEventListener('click', () => enviar(b.dataset.valor)));
+  container.querySelectorAll('.alternativa').forEach((b) => b.addEventListener('click', () => { aoToque(); enviar(b.dataset.valor); }));
 }
 
 // Depois de corrigir: trava os controles e pinta certo e errado.

@@ -175,11 +175,11 @@ export async function render(container, params, { navegar }) {
           tocarSe(sessao, a2.correta ? 'acerto' : 'erro', 0);
           mostrar(b2, { ...r, correta: a2.correta, motivo: a2.motivo, segunda: a2.correta });
           return true;
-        });
+        }, () => tocarSe(sessao, 'toque'));
       }, () => mostrar(bruto, r));
       return true;
     }
     mostrar(bruto, r);
     return true;
-  });
+  }, () => tocarSe(sessao, 'toque'));
 }
