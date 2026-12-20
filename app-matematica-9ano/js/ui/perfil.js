@@ -17,6 +17,14 @@ import { bloco } from './blocos-aba.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
 import { svgTrofeu } from './chefao-svg.js';
+import { chave } from '../util/ambiente.js';
+
+// Seções longas do Perfil abertas só na primeira visita (P7b-2); depois, fechadas até o aluno abrir.
+const CHAVE_SECOES = chave('mat9_perfil_secoes');
+function primeiraVisita() {
+  try { if (localStorage.getItem(CHAVE_SECOES)) return false; localStorage.setItem(CHAVE_SECOES, '1'); } catch { /* sem armazenamento */ }
+  return true;
+}
 import { gerarLinkRelatorio } from '../motor/tarefas-link.js';
 import { hoje } from '../util/datas.js';
 import { htmlPar } from './perfil-par.js';
@@ -24,11 +32,18 @@ import { htmlPar } from './perfil-par.js';
 function seloHtml(b, streak) {
   const dias = Number(String(b.id).startsWith('streak_') ? String(b.id).slice(7) : 0);
   const falta = !b.conquistada && dias && streak > 0 ? `<span class="suave">Faltam ${dias - streak} dia${dias - streak === 1 ? '' : 's'}</span>` : '';
+  if (!b.conquistada) {
+    // As que faltam: só o nome à vista; "Como ganhar" abre ao tocar.
+    return `<details class="badge selo selo--falta" data-badge="${b.id}">
+      <summary>${selo(false)}<strong>${esc(b.titulo)}</strong></summary>
+      <span>Como ganhar: ${esc(b.descricao)}</span>${falta}
+    </details>`;
+  }
   return `
-    <div class="badge selo ${b.conquistada ? 'badge--conquistada' : 'selo--falta'}" data-badge="${b.id}">
-      ${selo(b.conquistada)}<strong>${esc(b.titulo)}</strong>
-      <span>${b.conquistada ? esc(b.descricao) : `Como ganhar: ${esc(b.descricao)}`}</span>
-      ${falta}${b.conquistada ? `<span class="suave">${formatarDiaBr(b.conquistada_em)}</span>` : ''}
+    <div class="badge selo badge--conquistada" data-badge="${b.id}">
+      ${selo(true)}<strong>${esc(b.titulo)}</strong>
+      <span>${esc(b.descricao)}</span>
+      <span class="suave">${formatarDiaBr(b.conquistada_em)}</span>
     </div>`;
 }
 
@@ -106,6 +121,7 @@ export async function render(container, params, ctx) {
   const [r, mapa, loja, par] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), htmlPar()]);
   const nome = nomeDoNivel(r.nivel.nivel);
   const ultima = r.exportacao.ultima_exportacao;
+  const abertas = primeiraVisita() ? 'open' : '';
   container.innerHTML = `
     <div class="pilha grade-2">
       <section class="card pilha-sm">
@@ -167,22 +183,22 @@ export async function render(container, params, ctx) {
           Desafios feitos: ${r.estatisticas.desafios}</p>
       </section>
 
-      <section class="pilha-sm grade-2__inteiro">
-        <h2>Troféus dos bimestres (${r.trofeus.filter((t) => t.conquistado).length} de ${r.trofeus.length})</h2>
+      <details class="pilha-sm grade-2__inteiro secao-aberta" id="sec-trofeus" ${abertas}>
+        <summary><h2>Troféus dos bimestres (${r.trofeus.filter((t) => t.conquistado).length} de ${r.trofeus.length})</h2></summary>
         <div class="trofeus-grade">${r.trofeus.map((t) => `
           <div class="trofeu-card ${t.conquistado ? 'trofeu-card--ganho' : 'trofeu-card--falta'}" data-bimestre="${t.bimestre}">
             ${svgTrofeu(t.conquistado)}<strong>${esc(t.nome)}</strong>
             <span class="pequeno">${t.sub}</span>
             <span class="pequeno suave">${t.conquistado ? `Conquistado em ${formatarDiaBr(t.data)}` : 'Vença o chefão do bimestre'}</span>
           </div>`).join('')}</div>
-      </section>
+      </details>
 
       ${par.concluidos}
 
-      <section class="pilha-sm grade-2__inteiro">
-        <h2>Conquistas (${r.badges.filter((b) => b.conquistada).length} de ${r.badges.length})</h2>
+      <details class="pilha-sm grade-2__inteiro secao-aberta" id="sec-conquistas" ${abertas}>
+        <summary><h2>Conquistas (${r.badges.filter((b) => b.conquistada).length} de ${r.badges.length})</h2></summary>
         ${badgesHtml(r.badges, r.progresso.streak_atual || 0)}
-      </section>
+      </details>
 
       ${cartaoSobre()}
     </div>`;

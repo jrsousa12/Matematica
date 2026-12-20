@@ -13,7 +13,7 @@ export async function render(container, params = [], { navegar }) {
   const erros = (await listarRevisao()).filter((f) => f.tipo_item === 'questao').length;
   const textoErros = erros ? 'Refaça as que você errou, com a explicação.' : 'Nenhum erro por enquanto. Os que aparecerem ficam aqui.';
   container.innerHTML = `<div class="pilha aba-blocos" id="t-praticar">
-    ${bloco({ href: '#/caderno', icone: 'erros', cor: 'branco', titulo: `Revise seus erros (${erros})`, texto: textoErros, classe: 'bloco-aba--destaque', id: 'bloco-erros' })}
+    ${bloco({ href: '#/caderno', icone: 'erros', cor: 'branco', titulo: `Revise seus erros (${erros})`, texto: textoErros, classe: erros ? 'bloco-aba--destaque' : '', id: 'bloco-erros' })}
     ${bloco({ href: '#/praticar/relampago', icone: 'raio', cor: 'amarelo', titulo: 'Treino relâmpago', texto: '60 segundos, valendo recorde', id: 'bloco-relampago' })}
     ${dupla(bloco({ href: '#/jogos', icone: 'jogo', cor: 'roxo', titulo: 'Jogos', texto: 'Partidas rápidas que valem moedas' }),
     bloco({ href: '#/flashcards', icone: 'cartoes', cor: 'ciano', titulo: 'Flashcards', texto: 'Cartões de virar' }))}

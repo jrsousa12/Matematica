@@ -58,8 +58,7 @@ for (const esquema of ['light', 'dark']) {
   ok((await page.textContent('#bloco-erros')).includes('Revise seus erros (0)'), `${esquema}: "Revise seus erros (0)" sem erros`);
   ok(await page.locator('#t-praticar a[href="#/jogos"]').count() === 1 && await page.locator('#t-praticar a[href="#/flashcards"]').count() === 1
     && await page.locator('#t-praticar a[href="#/labs"]').count() === 1, `${esquema}: Praticar tem Jogos, Flashcards e Laboratórios`);
-  const corTitulo = await page.$eval('#bloco-erros .bloco-aba__titulo', (e) => getComputedStyle(e).color);
-  ok(corTitulo === 'rgb(42, 26, 0)', `${esquema}: título do bloco amarelo em tinta escura (${corTitulo})`);
+  ok(await page.locator('#bloco-erros.bloco-aba--destaque').count() === 0, `${esquema}: sem erros, o bloco não é amarelo`);
   if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-praticar.png`, fullPage: true });
   await page.click('#bloco-erros'); await page.waitForTimeout(400);
   ok(page.url().endsWith('#/caderno') && await marcada(page) === 'praticar', `${esquema}: o bloco abre o caderno, com Praticar marcada`);
@@ -70,6 +69,9 @@ for (const esquema of ['light', 'dark']) {
   // Erros de verdade aparecem no número
   await P.gravar('revisao_hab', [{ item: 'q-a', habilidade: '9N1.1', proxima: '2027-03-02', tipo_item: 'questao' }, { item: 'q-b', habilidade: '9N1.1', proxima: '2027-03-02', tipo_item: 'questao' }, { item: 'h-x', habilidade: '9N1.1', proxima: '2027-03-02', tipo_item: 'habilidade' }]);
   await P.abrir('#/praticar');
+  ok(await page.locator('#bloco-erros.bloco-aba--destaque').count() === 1, `${esquema}: com erros, o bloco fica amarelo`);
+  const corTitulo = await page.$eval('#bloco-erros .bloco-aba__titulo', (e) => getComputedStyle(e).color);
+  ok(corTitulo === 'rgb(42, 26, 0)', `${esquema}: título do bloco amarelo em tinta escura (${corTitulo})`);
   ok((await page.textContent('#bloco-erros')).includes('Revise seus erros (2)'), `${esquema}: conta só as questões erradas (2)`);
 
   // Estudar: Lições, Colinhas, Glossário, Tabelas e Extras

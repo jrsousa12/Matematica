@@ -135,3 +135,16 @@
 .estudar-achado__titulo { font-weight: 700; }
 .estudar-achado__sub { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .estudar-licao { width: 100%; justify-content: flex-start; text-align: left; }
+
+/* ---------- Perfil: seções que abrem e fecham, conquistas que faltam (P7b-2) ---------- */
+.secao-aberta > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: var(--esp-2); min-height: 44px; }
+.secao-aberta > summary::-webkit-details-marker { display: none; }
+.secao-aberta > summary h2 { margin: 0; }
+.secao-aberta > summary::after { content: "+"; font-size: var(--texto-lg); line-height: 1; }
+.secao-aberta[open] > summary::after { content: "–"; }
+.secao-aberta[open] > summary { margin-bottom: var(--esp-2); }
+.selo--falta > summary { cursor: pointer; list-style: none; min-height: 44px; }
+.selo--falta > summary::-webkit-details-marker { display: none; }
+.selo--falta > span { display: block; margin-top: var(--esp-2); }
+:root[data-visual] .badge.selo--falta { opacity: 1; color: var(--cor-texto); }
+.bloco-aba:not(.bloco-aba--destaque)#bloco-erros { opacity: 0.85; }

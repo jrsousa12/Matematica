@@ -164,7 +164,15 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
   if (esquema === 'light') {
     ok(await page.locator('.brasao').count() === 1, 'perfil: brasão do nível');
     ok(await page.locator('.ceu-mini [data-estrela]').count() === (await A.ler('habilidades')).length, 'perfil: "Seu céu" com todas as estrelas');
-    ok(await page.locator('.selo--falta').count() > 0 && /Como ganhar/.test(await page.locator('.selo--falta').first().innerText()), 'perfil: conquista que falta mostra como ganhar');
+    await page.evaluate(() => localStorage.removeItem('mat9_perfil_secoes'));
+    await A.abrir('#/inicio'); await A.abrir('#/perfil');
+    ok(await page.locator('#sec-conquistas[open]').count() === 1, 'perfil: na primeira visita, conquistas e troféus abertos');
+    await A.abrir('#/inicio'); await A.abrir('#/perfil');
+    ok(await page.locator('#sec-conquistas[open]').count() === 0 && await page.locator('#sec-trofeus[open]').count() === 0, 'perfil: depois da primeira visita, as seções vêm fechadas');
+    await page.locator('#sec-conquistas > summary').click();
+    ok(await page.locator('.selo--falta').count() > 0 && !/Como ganhar/.test(await page.locator('.selo--falta').first().innerText()), 'perfil: conquista que falta esconde o como ganhar');
+    await page.locator('.selo--falta summary').first().click();
+    ok(/Como ganhar/.test(await page.locator('.selo--falta').first().innerText()), 'perfil: tocar na conquista mostra como ganhar');
     ok(await page.locator('.grupo-badges').count() === 3 && await page.locator('.grupo-badges[data-grupo="constancia"] [data-badge]').count() === 5
       && await page.locator('[data-badge="streak_60"], [data-badge="virou_o_jogo"], [data-badge="caderno_limpo"]').count() === 3,
       'perfil: conquistas em 3 grupos (constância com 5, superação) e as 3 medalhas novas aparecem');
