@@ -1,0 +1,238 @@
+<title>Prévia P6d desafio</title>
+<meta name="claude:search" content="Prévia de tela de um aplicativo escolar de matemática: o aluno digita o código de um desafio do bimestre, vê as três tentativas, responde as questões e recebe o resultado, com um astronauta e um tatu-bola comemorando quando passa de 80%. Telas de celular em céu noturno estrelado, botões amarelos e decisões para o professor marcar.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ceu1:#0b1240;--ceu2:#1b1160;--ceu3:#341470;--txt:#fff;--suave:#c9d2ff;--destaque:#5ef0ff;--vidro:rgba(255,255,255,.08);--vidro-b:rgba(160,185,255,.4);
+--folha:#f7f9ff;--sup:#fff;--sup2:#eef3ff;--tinta:#1a1f36;--tinta-s:#5a6390;--cont:#0a0e33;--ouro:#ffd23f;--ouro-e:#c98a00;--verde:#2fbf71;--verde-f:#1a7f42;--coral:#ff7a6b;--coral-f:#b23a2e;--xp:#6a3fe0;
+--bot:linear-gradient(180deg,#ffe45c,#ffb800)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(var(--ceu1),var(--ceu2) 60%,var(--ceu3));color:var(--txt);font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.tt{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.08;margin:0}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1300px;margin:auto}
+header h1{font-size:clamp(30px,5vw,46px)}
+header p{color:var(--suave);max-width:70ch;margin:.6em 0 0}
+.passos{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font-size:13px}
+.passos span{padding:4px 10px;border-radius:99px;background:var(--vidro);border:1px solid var(--vidro-b)}
+.telas{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;margin-top:28px}
+.cel{width:330px;max-width:100%;display:flex;flex-direction:column;gap:8px}
+.cel>b{font-family:"Baloo 2";font-size:20px}
+.cel>span{color:var(--suave);font-size:14px;min-height:44px}
+.tela{position:relative;height:640px;border-radius:34px;border:3px solid var(--cont);overflow:hidden;background:linear-gradient(var(--ceu1),var(--ceu2) 70%,var(--ceu3));box-shadow:0 14px 32px #0008;display:flex;flex-direction:column}
+.estr{position:absolute;inset:0;pointer-events:none}
+.estr i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.7;animation:pisca 3s ease-in-out infinite}
+@keyframes pisca{50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){.estr i,.pula{animation:none!important}}
+.topo{display:flex;align-items:center;gap:10px;padding:16px 16px 8px;position:relative}
+.topo .volta{width:34px;height:34px;border-radius:12px;background:var(--vidro);display:grid;place-items:center;flex:none}
+.topo h3{font-size:22px}
+.corpo{position:relative;flex:1;padding:4px 14px 14px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.card{background:var(--sup);color:var(--tinta);border-radius:18px;padding:14px;box-shadow:0 2px 4px #0a0e330f,0 8px 18px #0a0e331a}
+.card .rot{font-size:12px;font-weight:700;color:var(--tinta-s);display:flex;align-items:center;gap:6px}
+.card p{margin:6px 0 0;font-size:13.5px}
+.campo{margin-top:10px}
+.campo label{font-size:12px;font-weight:700;display:block;margin-bottom:4px}
+.inp{border:2px solid #7d86b3;border-radius:12px;padding:9px 12px;font:600 16px Lexend;letter-spacing:.04em;background:#fff;color:var(--tinta)}
+.inp.foco{border-color:var(--xp);box-shadow:0 0 0 3px #6a3fe033}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;background:var(--bot);color:#2a1a00;font-family:"Baloo 2";font-size:18px;padding:10px 16px;border-radius:16px;border:3px solid var(--cont);box-shadow:0 5px 0 var(--cont);text-align:center;margin-top:10px}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--cont)}
+.btn:focus-visible{outline:3px solid var(--destaque);outline-offset:3px}
+.btn2{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;text-align:center;font-weight:700;font-size:15px;padding:10px;border-radius:14px;border:2px solid var(--vidro-b);color:var(--txt);margin-top:8px}
+.card .btn2{color:var(--tinta);border-color:#b7bfe0}
+.desafio{border:3px solid var(--ouro);background:linear-gradient(#fffaf0,#fff)}
+.tent{display:flex;gap:6px;margin-top:8px;align-items:center;font-size:12px;color:var(--tinta-s);font-weight:600}
+.tent i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:13px;border:2px dashed #9aa3cc;color:#6a72a0}
+.tent i.feita{border:2px solid var(--coral-f);background:#ffe6e2;color:var(--coral-f)}
+.tent i.ok{border:2px solid var(--verde-f);background:#dff7e9;color:var(--verde-f)}
+.tent i.agora{border:3px solid var(--xp);color:var(--xp)}
+.barra{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-around;padding:10px 0 14px;background:rgba(8,10,40,.94);font-size:11px;color:#9aa6d9}
+.barra .on{color:#ffd23f;font-weight:700}
+/* abertura */
+.capa{align-items:center;text-align:center}
+.capa img{width:230px;height:153px;margin-top:4px}
+.capa h2{font-size:30px}
+.capa .sub{color:var(--suave);font-size:14px;margin:0}
+.regras{list-style:none;padding:0;margin:0;display:grid;gap:8px;width:100%;text-align:left}
+.regras li{display:flex;gap:10px;align-items:center;background:var(--vidro);border:1px solid var(--vidro-b);border-radius:14px;padding:8px 10px;font-size:13.5px}
+.regras svg{width:22px;height:22px;flex:none;stroke:var(--ouro);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* questão */
+.qtopo{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 4px;font-size:13px;font-weight:700;position:relative}
+.selo{background:var(--ouro);color:#2a1a00;padding:3px 10px;border-radius:99px;font-size:12px}
+.prog{height:10px;border-radius:5px;background:#ffffff22;margin:6px 16px 10px;overflow:hidden;position:relative}.prog i{display:block;height:100%;width:30%;background:var(--ouro);border-radius:5px}
+.folha{background:var(--folha);color:var(--tinta);border-radius:22px;padding:16px;flex:1;display:flex;flex-direction:column;gap:10px;position:relative;margin:0 10px 12px}
+.folha .enun{font-size:15px;font-weight:600}
+.alt{display:flex;gap:10px;align-items:center;border:3px solid var(--cont);border-radius:14px;padding:9px 12px;background:#fff;box-shadow:0 4px 0 var(--cont);font-size:15px}
+.alt b{width:26px;height:26px;border-radius:8px;background:var(--sup2);display:grid;place-items:center;font-size:13px;flex:none}
+.alt.sel{background:#efe9ff;border-color:var(--xp);box-shadow:0 4px 0 var(--xp)}
+.alt.sel b{background:var(--xp);color:#fff}
+.dica{font-size:12px;color:var(--tinta-s);display:flex;gap:6px;align-items:center}
+/* resultado */
+.res{align-items:center;text-align:center;justify-content:center}
+.res img.par{width:250px;height:167px}
+.res img.astro{width:150px;height:150px}
+.res h2{font-size:30px}
+.nota{font-family:"Baloo 2";font-size:48px;line-height:1;color:var(--ouro)}
+.nota small{font-size:20px;color:var(--suave)}
+.balao{background:var(--sup);color:var(--tinta);border-radius:16px;padding:10px 14px;font-size:14px;position:relative;max-width:280px}
+.balao::before{content:"";position:absolute;top:-8px;left:50%;margin-left:-8px;border:8px solid transparent;border-top:0;border-bottom-color:var(--sup)}
+.medida{width:100%;max-width:280px}
+.medida .trilho{height:14px;border-radius:7px;background:#ffffff26;position:relative}
+.medida .trilho i{display:block;height:100%;border-radius:7px;background:var(--coral)}
+.medida .trilho u{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--ouro);left:80%;border-radius:2px}
+.medida small{display:flex;justify-content:space-between;color:var(--suave);font-size:12px;margin-top:4px}
+.pula{animation:pula 1.2s ease-in-out infinite}
+@keyframes pula{50%{transform:translateY(-8px)}}
+/* decisões */
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin-top:20px}
+.d{background:var(--vidro);border:1.5px solid var(--vidro-b);border-radius:18px;padding:16px}
+.d h3{font-size:20px;margin-bottom:6px}
+.d p{margin:0 0 10px;color:var(--suave);font-size:14px}
+.op{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:12px;cursor:pointer;font-size:14px;border:1.5px solid transparent}
+.op:hover{background:#ffffff10}
+.op input{width:20px;height:20px;accent-color:var(--ouro);margin-top:2px;flex:none}
+.op:has(input:checked){border-color:var(--ouro);background:#ffd23f14}
+.rec{font-size:11px;font-weight:700;color:#2a1a00;background:var(--ouro);border-radius:99px;padding:1px 7px;margin-left:4px;white-space:nowrap}
+.resumo{margin-top:20px;background:var(--sup);color:var(--tinta);border-radius:18px;padding:16px}
+.resumo code{font:600 15px Lexend;display:block;margin:6px 0 0;overflow-wrap:anywhere}
+.fixo{color:var(--suave);font-size:14px;max-width:80ch}
+.fixo li{margin-bottom:4px}
+</style>
+
+<div class="band">
+<header>
+  <h1>P6d: o desafio no app do aluno</h1>
+  <p>O professor gera o código <b>D-XXXX-XXXX</b> no painel (feito na P6c). Aqui é o lado do aluno: digitar o código, ver as 3 tentativas, responder e receber o resultado. Acertou 80% ou mais, ganha o tatu-bola ao lado do astronauta até a prova do bimestre. Números de exemplo: desafio de 10 questões do 1º bimestre, vale até 24/04.</p>
+  <div class="passos"><span>1 Praticar &gt; Simulado</span><span>2 Abertura</span><span>3 Questão</span><span>4 Passou</span><span>5 Faltou pouco</span><span>6 Acabaram as tentativas</span></div>
+</header>
+
+<div class="telas">
+
+<div class="cel"><b>1. Praticar &gt; Simulado</b><span>O mesmo campo aceita S- e D- (decisão 1 já tomada). Com um desafio aberto, aparece o cartão dourado no topo.</span>
+<div class="tela">%ESTRELAS%
+  <div class="topo"><span class="volta">%SETA%</span><h3>Simulado</h3></div>
+  <div class="corpo">
+    <div class="card desafio">
+      <div class="rot">%TROFEU% Desafio do 1º bimestre</div>
+      <p>Melhor nota até agora: <b>70%</b>. Precisa de 80%. Vale até 24/04.</p>
+      <div class="tent"><i class="feita">1</i><i class="agora">2</i><i>3</i> <span>1 de 3 feita</span></div>
+      <button class="btn">Fazer a tentativa 2</button>
+    </div>
+    <div class="card">
+      <div class="rot">%LAPIS% Simulado ou desafio com código</div>
+      <p>O professor passou um código? Digite aqui para começar.</p>
+      <div class="campo"><label>Código</label><div class="inp foco">D-7QK2-M9PA</div></div>
+      <button class="btn2">Começar</button>
+    </div>
+    <div class="card"><div class="rot">%ALVO% Mini-simulado da semana</div><p>10 questões das habilidades abertas.</p></div>
+  </div>
+  <div class="barra"><span>Início</span><span>Mapa</span><span class="on">Praticar</span><span>Estudar</span><span>Perfil</span></div>
+</div></div>
+
+<div class="cel"><b>2. Abertura do desafio</b><span>Aparece antes de cada tentativa. Mostra o prêmio (o par) e as regras em 4 linhas.</span>
+<div class="tela">%ESTRELAS%
+  <div class="topo"><span class="volta">%SETA%</span><h3>Desafio</h3></div>
+  <div class="corpo capa">
+    <img src="%PAR%" alt="Astronauta e tatu-bola juntos">
+    <h2>Desafio do 1º bimestre</h2>
+    <p class="sub">Tentativa 1 de 3</p>
+    <ul class="regras">
+      <li>%LISTA%<span><b>10 questões</b>, o resultado sai no fim</span></li>
+      <li>%ALVOO%<span>Acerte <b>8 ou mais</b> (80%) para vencer</span></li>
+      <li>%REPETE%<span>Até <b>3 tentativas</b>, com questões novas em cada</span></li>
+      <li>%CAL%<span>Vale até <b>24/04</b>, dia da prova</span></li>
+    </ul>
+    <button class="btn">Começar a tentativa 1</button>
+  </div>
+</div></div>
+
+<div class="cel"><b>3. Questão</b><span>Como o simulado: sem correção na hora, sem dica e sem moedas. Selo dourado no topo diz qual tentativa é.</span>
+<div class="tela">%ESTRELAS%
+  <div class="qtopo"><span>%X% </span><span class="selo">Desafio · tentativa 1 de 3</span><span>3/10</span></div>
+  <div class="prog"><i></i></div>
+  <div class="folha">
+    <div class="enun">Qual é o valor de 2<sup>5</sup> ÷ 2<sup>3</sup>?</div>
+    <div class="alt"><b>A</b>2</div>
+    <div class="alt sel"><b>B</b>4</div>
+    <div class="alt"><b>C</b>8</div>
+    <div class="alt"><b>D</b>16</div>
+    <div class="dica">%INFO% No desafio, você vê os acertos só no fim.</div>
+    <button class="btn" style="margin-top:auto">Confirmar</button>
+  </div>
+</div></div>
+
+<div class="cel"><b>4. Resultado: venceu</b><span>9 de 10. O par aparece pulando, com som e vibração (como o baú). O tatu-bola fica na Início até 24/04 (P6e).</span>
+<div class="tela">%ESTRELAS%
+  <div class="corpo res">
+    <img class="par pula" src="%PAR%" alt="Astronauta e tatu-bola comemorando">
+    <h2>Desafio vencido!</h2>
+    <div class="nota">9<small> de 10</small></div>
+    <div class="balao">Agora somos dois! Eu fico com você até a prova, dia 24/04.</div>
+    <button class="btn">Ver o que errei</button>
+    <button class="btn2">Voltar para a Início</button>
+  </div>
+</div></div>
+
+<div class="cel"><b>5. Resultado: faltou pouco</b><span>7 de 10. A régua mostra onde está a meta. Ainda há tentativas: botão amarelo para a próxima.</span>
+<div class="tela">%ESTRELAS%
+  <div class="corpo res">
+    <img class="astro" src="%CONSOLANDO%" alt="Astronauta consolando">
+    <h2>Faltou pouco!</h2>
+    <div class="nota">7<small> de 10</small></div>
+    <div class="medida"><div class="trilho"><i style="width:70%"></i><u></u></div><small><span>você: 70%</span><span>meta: 80%</span></small></div>
+    <div class="balao">Mais 1 acerto e o tatu-bola vinha. Revise os erros e tente de novo!</div>
+    <div class="tent" style="color:var(--suave)"><i class="feita">1</i><i>2</i><i>3</i><span>restam 2 tentativas</span></div>
+    <button class="btn">Ver o que errei</button>
+    <button class="btn2">Fazer a tentativa 2</button>
+  </div>
+</div></div>
+
+<div class="cel"><b>6. Acabaram as tentativas</b><span>Depois da 3ª sem chegar a 80%. Fica a melhor nota, que vai para o professor na exportação.</span>
+<div class="tela">%ESTRELAS%
+  <div class="corpo res">
+    <img class="astro" src="%PENSANDO%" alt="Astronauta pensando">
+    <h2>Fim das tentativas</h2>
+    <div class="nota">7<small> de 10</small></div>
+    <p class="sub" style="color:var(--suave);margin:0">Sua melhor nota: <b style="color:#fff">70%</b></p>
+    <div class="tent" style="color:var(--suave)"><i class="feita">1</i><i class="feita">2</i><i class="feita">3</i></div>
+    <div class="balao">Você treinou 30 questões! Isso ajuda muito na prova. O professor vê a sua melhor nota.</div>
+    <button class="btn">Ver o que errei</button>
+    <button class="btn2">Voltar</button>
+  </div>
+</div></div>
+
+</div>
+</div>
+
+<div class="band">
+  <h2 class="tt" style="font-size:32px">Já combinado (não precisa decidir)</h2>
+  <ul class="fixo">
+    <li>Código no mesmo campo do simulado; vale a melhor nota; 3 tentativas com questões diferentes; o par some depois da prova (decisões da P6, todas A).</li>
+    <li>Código errado, de outro bimestre já encerrado ou depois do prazo: aviso embaixo do campo ("Este desafio terminou em 24/04").</li>
+    <li>Quem já venceu e digita o código de novo vê o resultado da tentativa vencedora.</li>
+    <li>Nada de moedas, XP ou dica no desafio, como no simulado. O prêmio é o par.</li>
+  </ul>
+</div>
+
+<div class="band">
+  <h2 class="tt" style="font-size:32px">Para o professor decidir</h2>
+  <p class="fixo">Marque uma opção em cada. A recomendada já vem marcada.</p>
+  <div class="dec" id="dec"></div>
+  <div class="resumo"><b>Resposta para colar na conversa:</b><code id="resp"></code></div>
+</div>
+
+<script>
+{
+const D=[
+ ['Depois da tentativa','O aluno vê as questões que errou?',['A) Sim, com a resposta certa e o motivo do erro, como no simulado (as próximas tentativas têm questões novas)','B) Só a nota, sem mostrar as questões']],
+ ['Tentar de novo','Quando pode fazer a próxima tentativa?',['A) Na hora, se quiser','B) Só no dia seguinte, para dar tempo de revisar']],
+ ['Sair no meio','Se o aluno fechar o app durante uma tentativa:',['A) A tentativa fica guardada e continua de onde parou','B) Conta como tentativa usada, com o que respondeu']],
+ ['Aviso na Início','Com um desafio aberto e tentativas sobrando:',['A) Um story "Desafio" na fileira da Início, com anel vermelho na semana da prova','B) Só o cartão em Praticar > Simulado']],
+ ['Desenho do par','O resultado "venceu" (tela 4) usa:',['A) O desenho do par do Gemini (já entra na P6d, só nessa tela; o resto do tatu-bola vem na P6e)','B) Só o astronauta comemorando; o tatu-bola aparece a partir da P6e']]
+];
+const box=document.getElementById('dec'),resp=document.getElementById('resp');
+box.innerHTML=D.map((d,i)=>`<div class="d"><h3>${i+1}. ${d[0]}</h3><p>${d[1]}</p>${d[2].map((o,j)=>`<label class="op"><input type="radio" name="d${i}" value="${'AB'[j]}" ${j?'':'checked'}><span>${o}${j?'':'<span class="rec">recomendada</span>'}</span></label>`).join('')}</div>`).join('');
+const upd=()=>{resp.textContent='P6d: '+D.map((_,i)=>`${i+1}${box.querySelector(`[name=d${i}]:checked`).value}`).join(' ')};
+box.addEventListener('change',upd);upd();
+}
+</script>
