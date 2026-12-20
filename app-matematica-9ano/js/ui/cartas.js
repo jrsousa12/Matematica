@@ -1,6 +1,7 @@
 // Telas de Cartas colecionáveis (F7.6) e Ranking no aparelho (F7.4).
 
 import * as repo from '../db/progress-repo.js';
+import { cartasDoBau } from '../db/bau-repo.js';
 import { contarAcertos, cartasDesbloqueadas, cartasNovas, proximaCarta, rankingAparelho } from '../motor/cartas.js';
 import { carregarCartas } from '../util/extras.js';
 import { desenhoCarta } from './cartas-svg.js';
@@ -17,11 +18,11 @@ function abrirCarta(c) {
 }
 
 export async function renderCartas(container) {
-  const [respostas, cartas] = await Promise.all([repo.listarRespostas(), carregarCartas()]);
+  const [respostas, cartas, doBau] = await Promise.all([repo.listarRespostas(), carregarCartas(), cartasDoBau()]);
   const acertos = contarAcertos(respostas);
-  const lista = cartasDesbloqueadas(cartas, acertos);
+  const lista = cartasDesbloqueadas(cartas, acertos, doBau);
   const ganhas = lista.filter((c) => c.ganha).length;
-  const prox = proximaCarta(cartas, acertos);
+  const prox = proximaCarta(cartas, acertos, doBau);
 
   container.innerHTML = `<div class="pilha">
     <div class="linha linha--entre"><h1>Cartas colecionáveis</h1><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar</a></div>
@@ -44,9 +45,9 @@ export async function renderCartas(container) {
 // Resultado da sessão: cartão "Carta nova!" quando os acertos desta sessão alcançaram a meta de uma carta.
 export async function blocoCartaNova(r) {
   if (!r || r.tipo === 'diagnostica' || !r.acertos) return { html: '', cartas: [] };
-  const [respostas, cartas] = await Promise.all([repo.listarRespostas(), carregarCartas()]);
+  const [respostas, cartas, doBau] = await Promise.all([repo.listarRespostas(), carregarCartas(), cartasDoBau()]);
   const depois = contarAcertos(respostas);
-  const novas = cartasNovas(cartas, depois - r.acertos, depois);
+  const novas = cartasNovas(cartas, depois - r.acertos, depois, doBau);
   if (!novas.length) return { html: '', cartas: [] };
   const html = `<button type="button" class="card card--destaque centro pilha-sm recompensa carta-nova" data-som="nivel" data-festa data-carta-nova>
     <h2>${novas.length > 1 ? `${novas.length} cartas novas!` : 'Carta nova!'}</h2>

@@ -1,7 +1,8 @@
 // Baú (P5c): prêmio ao fim de cada missão da trilha (baú pequeno) e ao fechar as 3 missões do dia (baú grande).
 // Regras puras, sem tela nem banco. O sorteio usa a data, o aluno e qual baú é: abrir de novo dá o mesmo prêmio.
-// Decisões do plano (todas A): sem acessório do mascote (fica para a P6); carta e figurinha só saem se ainda não
-// tiradas e, quando acabam, viram moedas (o mesmo vale para o escudo quando o estoque está cheio).
+// Decisões do plano (todas A): sem acessório do mascote (fica para a P6); carta só sai se ainda não tirada e, quando
+// acabam, vira moedas (o mesmo vale para o escudo quando o estoque está cheio). P5d (decisão 1 A do professor): a
+// figurinha saiu do baú (continua prêmio de habilidade dominada); o peso dela virou moedas.
 
 import { embaralhar } from './embaralhar.js';
 import { ITENS, normalizarLoja } from './loja.js';
@@ -10,10 +11,11 @@ export const PEQUENOS_POR_DIA = 3;
 export const TROCA = 25; // moedas no lugar de um item que acabou
 const MAX_ESCUDOS = ITENS.find((i) => i.id === 'protecao').maximo;
 
-// Pesos do item de cada baú (em 20 partes). O pequeno quase sempre dá só moedas; o grande sempre traz um item.
+// Pesos do item de cada baú (em 20 partes). O pequeno quase sempre dá só moedas; no grande, "moedas" é o lugar
+// da antiga figurinha: em vez de um item, +TROCA moedas.
 export const TABELA = {
-  pequeno: { moedas: [5, 15], itens: { nada: 15, escudo: 2, carta: 2, figurinha: 1 } },
-  grande: { moedas: [20, 40], itens: { carta: 8, figurinha: 6, escudo: 6 } }
+  pequeno: { moedas: [5, 15], itens: { nada: 16, escudo: 2, carta: 2 } },
+  grande: { moedas: [20, 40], itens: { carta: 8, moedas: 6, escudo: 6 } }
 };
 
 // Sorteador do baú: números entre 0 e 1, sempre os mesmos para a mesma semente.
@@ -31,8 +33,8 @@ function escolher(pesos, n) {
 }
 
 // tipo: 'pequeno' | 'grande'; chave: qual baú do dia ('pequeno-1', 'pequeno-2'..., 'grande').
-// faltam: { cartas: [ids ainda não tiradas], figurinhas: [ids], escudos: quantos o aluno tem }.
-// Devolve { tipo, moedas, item: null | { tipo: 'escudo' } | { tipo: 'carta' | 'figurinha', id }, trocado }.
+// faltam: { cartas: [ids ainda não tiradas], escudos: quantos o aluno tem }.
+// Devolve { tipo, moedas, item: null | { tipo: 'escudo' } | { tipo: 'carta', id }, trocado }.
 export function sortearBau(tipo, { dia, semente = '', chave = tipo, faltam = {} } = {}) {
   const regra = TABELA[tipo];
   if (!regra) throw new Error(`Baú desconhecido: ${tipo}`);
@@ -44,11 +46,11 @@ export function sortearBau(tipo, { dia, semente = '', chave = tipo, faltam = {} 
   let trocado = false;
   if (sorteado === 'escudo') {
     if ((faltam.escudos || 0) < MAX_ESCUDOS) item = { tipo: 'escudo' }; else trocado = true;
-  } else if (sorteado === 'carta' || sorteado === 'figurinha') {
-    const lista = faltam[`${sorteado}s`] || [];
-    if (lista.length) item = { tipo: sorteado, id: lista[Math.floor(prox() * lista.length)] }; else trocado = true;
+  } else if (sorteado === 'carta') {
+    const lista = faltam.cartas || [];
+    if (lista.length) item = { tipo: 'carta', id: lista[Math.floor(prox() * lista.length)] }; else trocado = true;
   }
-  if (trocado) moedas += TROCA;
+  if (trocado || sorteado === 'moedas') moedas += TROCA;
   return { tipo, moedas, item, trocado };
 }
 
@@ -66,11 +68,18 @@ export function podeAbrir(baus, tipo, { todasCumpridas = false } = {}) {
   return { ok, chave: ok ? 'grande' : null };
 }
 
+// Baús esperando para abrir (P5d), na ordem: um pequeno por missão da trilha feita hoje (até PEQUENOS_POR_DIA) e o
+// grande quando as missões do dia estão cumpridas. trilhas = missões da trilha feitas hoje; todas = progresso().todas.
+export function pendentes(baus, { trilhas = 0, todas = false } = {}) {
+  const pequenos = Math.max(0, Math.min(trilhas, PEQUENOS_POR_DIA) - baus.pequenos);
+  return [...Array(pequenos).fill('pequeno'), ...(todas && !baus.grande ? ['grande'] : [])];
+}
+
 // Marca o baú como aberto (não altera o objeto recebido).
 export const marcarAberto = (baus, tipo) =>
   (tipo === 'grande' ? { ...baus, grande: true } : { ...baus, pequenos: baus.pequenos + 1 });
 
-// Soma o prêmio às moedas e ao estoque de escudos. Carta e figurinha voltam em "ganhou" para quem guarda a coleção.
+// Soma o prêmio às moedas e ao estoque de escudos. A carta volta em "ganhou" para quem guarda a coleção.
 export function aplicarPremio(premio, progresso = {}, loja = {}) {
   const l = normalizarLoja(loja);
   if (premio.item?.tipo === 'escudo') l.protecoes = Math.min(MAX_ESCUDOS, l.protecoes + 1);

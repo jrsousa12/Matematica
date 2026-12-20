@@ -7,18 +7,24 @@ export function contarAcertos(respostas = []) {
   return respostas.filter((r) => r.correta && r.origem !== 'diagnostica').length;
 }
 
-export function cartasDesbloqueadas(cartas = [], totalAcertos = 0) {
-  return [...cartas].sort((a, b) => a.meta - b.meta).map((c) => ({ ...c, ganha: totalAcertos >= c.meta }));
+// doBau = ids das cartas que vieram do baú (P5d, config "cartas_bau"): ganhas antes de chegar aos acertos.
+export function cartasDesbloqueadas(cartas = [], totalAcertos = 0, doBau = []) {
+  return [...cartas].sort((a, b) => a.meta - b.meta).map((c) => ({ ...c, ganha: totalAcertos >= c.meta || doBau.includes(c.id) }));
 }
 
 // Cartas cuja meta foi alcançada entre `antes` (exclusive) e `depois` (inclusive): as ganhas nesta sessão.
-export function cartasNovas(cartas = [], antes = 0, depois = 0) {
-  return cartas.filter((c) => c.meta > antes && c.meta <= depois).sort((a, b) => a.meta - b.meta);
+// A que já veio do baú não aparece de novo como "Carta nova!".
+export function cartasNovas(cartas = [], antes = 0, depois = 0, doBau = []) {
+  return cartas.filter((c) => c.meta > antes && c.meta <= depois && !doBau.includes(c.id)).sort((a, b) => a.meta - b.meta);
 }
 
-// Próxima carta a ganhar e quantos acertos faltam (null quando já tem todas).
-export function proximaCarta(cartas = [], total = 0) {
-  const c = [...cartas].sort((a, b) => a.meta - b.meta).find((x) => x.meta > total);
+// Ids das cartas que o aluno ainda não tem (o baú só sorteia entre elas).
+export const cartasQueFaltam = (cartas = [], total = 0, doBau = []) =>
+  cartasDesbloqueadas(cartas, total, doBau).filter((c) => !c.ganha).map((c) => c.id);
+
+// Próxima carta a ganhar pelos acertos e quantos faltam (null quando já tem todas). Pula as que vieram do baú.
+export function proximaCarta(cartas = [], total = 0, doBau = []) {
+  const c = [...cartas].sort((a, b) => a.meta - b.meta).find((x) => x.meta > total && !doBau.includes(x.id));
   return c ? { carta: c, faltam: c.meta - total } : null;
 }
 

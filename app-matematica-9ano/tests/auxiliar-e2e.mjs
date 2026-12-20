@@ -108,7 +108,9 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
     return q;
   };
   // Responde a sessão inteira; acertar(i) diz se a questão i deve estar certa.
-  const responderSessao = async (acertar = () => true) => {
+  // P5d: no fim da missão da trilha o baú abre por cima do Resultado; por padrão ele é fechado (Esc) para o teste
+  // seguir no Resultado. O e2e-missoes.mjs passa { fecharBau: false } para conferir o baú.
+  const responderSessao = async (acertar = () => true, { fecharBau = true } = {}) => {
     for (let i = 0; i < 30; i++) {
       await page.waitForTimeout(150);
       if (!(await page.locator('[data-formato]').count())) break;
@@ -116,8 +118,14 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
       await page.click('#proxima');
     }
     await page.waitForTimeout(500);
+    if (fecharBau && await page.locator('.tela-ceu').count()) await fecharBaus();
   };
-  return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, marcar, responder, responderSessao };
+  // Fecha os baús que estiverem na frente (P5d: o grande abre onde o aluno estiver quando a 3ª missão do dia fecha).
+  async function fecharBaus() {
+    await page.waitForTimeout(300);
+    for (let i = 0; i < 5 && await page.locator('.bau-tela').count(); i++) { await page.keyboard.press('Escape'); await page.waitForTimeout(250); }
+  }
+  return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, marcar, responder, responderSessao, fecharBaus };
 }
 
 // Stories da Início (P3g): abre o story pelo id, avança até o último slide e toca no botão de ação dele.

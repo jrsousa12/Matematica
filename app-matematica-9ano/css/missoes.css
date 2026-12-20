@@ -1,0 +1,85 @@
+/* Missões de hoje e baú (P5d, prévia em materiais/pranchas-p5/). Só var(): cores em tokens.css (--bau-*) e nos tokens
+   de cada visual. A folha das missões usa a mesma folha das bolinhas da trilha (trilha.css, .folha-no). */
+
+/* Cartão fino abaixo da faixa do bimestre (no céu) */
+.missoes-cartao {
+  display: flex; align-items: center; gap: var(--esp-3); width: 100%; margin-top: var(--esp-3); padding: var(--esp-2) var(--esp-3);
+  border-radius: 14px; border: 1.5px solid var(--ceu-vidro-borda, var(--cor-borda)); background: var(--ceu-vidro, var(--cor-superficie));
+  color: var(--ceu-texto, var(--cor-texto)); font: inherit; text-align: left; cursor: pointer; min-height: 48px;
+}
+.missoes-cartao:has(+ .trilha-nos > .no-linha:first-child .trilha-mascote) { margin-bottom: 96px; } /* o balão do astronauta não cobre o cartão */
+.missoes-cartao:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+.missoes-cartao__txt { flex: 1; font-weight: 700; font-size: var(--texto-sm); }
+.missoes-cartao__txt small { display: block; font-weight: 400; font-size: var(--texto-xs); color: var(--ceu-texto-suave, var(--cor-texto-suave)); }
+.missoes-pontos { display: flex; gap: 4px; }
+.missoes-pontos i { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--ceu-texto-suave, var(--cor-texto-suave)); }
+.missoes-pontos i.ok { background: var(--cor-ouro); border-color: var(--cor-ouro); }
+
+/* Desenho do baú */
+.bau-svg { overflow: visible; }
+.bau-svg__corpo { fill: var(--bau-madeira); stroke: var(--bau-contorno); stroke-width: 3; }
+.bau-svg__sombra { fill: var(--bau-madeira-escura); opacity: 0.45; }
+.bau-svg__tampa-madeira { fill: var(--bau-madeira-clara); stroke: var(--bau-contorno); stroke-width: 3; }
+.bau-svg__metal { fill: var(--bau-metal); stroke: var(--bau-contorno); stroke-width: 3; }
+.bau-svg__fecho { fill: var(--bau-contorno); }
+.bau-svg__brilho { fill: none; stroke: var(--bau-texto); stroke-width: 3; stroke-linecap: round; opacity: 0.5; }
+.bau-svg__luz { fill: var(--bau-luz); opacity: 0; transition: opacity 0.4s; }
+.bau-svg__tampa { transform-box: view-box; transform-origin: 10px 52px; transition: transform 0.45s cubic-bezier(0.3, 1.6, 0.5, 1); }
+.bau-mini { width: 34px; height: 30px; flex: none; }
+.bau-folha { width: 56px; height: 50px; flex: none; }
+.missoes-cartao--todas .bau-svg__tampa, .missoes-grande--ok .bau-svg__tampa { transform: rotate(-30deg); }
+
+/* Folha das missões (na folha: tinta escura) */
+.missoes-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); }
+.missao-linha { display: flex; align-items: center; gap: var(--esp-3); padding: var(--esp-2) var(--esp-3); border-radius: 14px; background: var(--cor-superficie-2); }
+.missao-linha__ico { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; flex: none; background: var(--cor-superficie); color: var(--cor-primaria); }
+.missao-linha__ico svg { width: 22px; height: 22px; }
+.missao-linha__c { flex: 1; min-width: 0; }
+.missao-linha__c b { display: block; font-size: var(--texto-sm); }
+.missao-barra { display: block; height: 9px; margin-top: 6px; border-radius: 5px; background: var(--cor-superficie); overflow: hidden; }
+.missao-barra span { display: block; height: 100%; border-radius: 5px; background: var(--cor-xp, var(--cor-primaria)); }
+.missao-linha__n { font-size: var(--texto-xs); font-weight: 700; color: var(--cor-texto-suave); white-space: nowrap; }
+.missao-linha--ok .missao-barra span { background: var(--cor-certo-vivo); }
+.missao-linha--ok .missao-linha__ico { color: var(--cor-sucesso, var(--cor-certo-vivo)); }
+.missao-linha--ok .missao-linha__n { color: var(--cor-sucesso, var(--cor-certo-vivo)); }
+.missoes-grande { display: flex; align-items: center; gap: var(--esp-3); padding: var(--esp-3); border-radius: 16px; border: 2px dashed var(--cor-borda); }
+.missoes-grande p { margin: 0; font-size: var(--texto-xs); color: var(--cor-texto-suave); }
+.missoes-grande b { display: block; font-size: var(--texto-sm); color: var(--cor-texto); }
+
+/* Tela do baú: sempre um céu à noite, em qualquer visual */
+.bau-tela {
+  position: fixed; inset: 0; z-index: 150; display: grid; place-items: center; overflow: auto;
+  padding: calc(var(--esp-5) + env(safe-area-inset-top)) var(--esp-4) calc(var(--esp-5) + env(safe-area-inset-bottom));
+  background: linear-gradient(var(--bau-ceu-1), var(--bau-ceu-2)); color: var(--bau-texto);
+}
+.bau-cena { display: flex; flex-direction: column; align-items: center; gap: var(--esp-3); text-align: center; width: min(100%, 420px); }
+.bau-cena h2 { font-family: var(--fonte-titulo, inherit); font-weight: var(--peso-titulo); font-size: 1.8rem; line-height: 1.1; margin: 0; color: var(--bau-texto); }
+.bau-cena p { margin: 0; color: var(--bau-texto-suave); }
+.bau-botao { border: 0; background: none; padding: 0; cursor: pointer; border-radius: 16px; }
+.bau-botao:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 6px; }
+.bau-grande { width: 190px; height: 170px; filter: drop-shadow(0 10px 0 rgba(0, 0, 0, 0.35)); transition: width 0.4s, height 0.4s; }
+.bau-botao--treme { animation: bau-treme 0.45s ease-in-out; }
+@keyframes bau-treme { 20% { transform: rotate(-5deg); } 40% { transform: rotate(5deg); } 60% { transform: rotate(-3deg); } 80% { transform: rotate(3deg); } }
+.bau-premio { display: none; flex-direction: column; align-items: center; gap: var(--esp-3); width: 100%; }
+.bau--aberto .bau-fechado { display: none; }
+.bau--aberto .bau-premio { display: flex; animation: bau-sobe 0.5s ease-out; }
+.bau--aberto .bau-grande { width: 130px; height: 116px; }
+.bau--aberto .bau-svg__tampa { transform: rotate(-38deg); }
+.bau--aberto .bau-svg__luz { opacity: 0.55; }
+@keyframes bau-sobe { from { transform: translateY(20px); opacity: 0; } }
+.mascote--bau svg { width: 120px; height: 120px; }
+.bau-itens { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--esp-3); }
+.bau-item {
+  display: flex; flex-direction: column; align-items: center; min-width: 110px; padding: var(--esp-2) var(--esp-3); border-radius: 16px;
+  background: var(--cor-superficie); color: var(--cor-texto); border: 3px solid var(--bau-contorno); box-shadow: 0 5px 0 var(--bau-contorno);
+}
+.bau-item svg { width: 34px; height: 34px; }
+.bau-item b { font-family: var(--fonte-titulo, inherit); font-weight: var(--peso-titulo); font-size: 1.2rem; }
+.bau-item small { font-size: var(--texto-xs); color: var(--cor-texto-suave); }
+.bau-premio .botao { min-width: 200px; }
+.bau-link { color: var(--ceu-destaque, var(--bau-luz)); font-size: var(--texto-sm); padding: var(--esp-2); }
+@media (prefers-reduced-motion: reduce) {
+  .bau-botao--treme, .bau--aberto .bau-premio { animation: none; }
+  .bau-svg__tampa, .bau-grande, .bau-svg__luz { transition: none; }
+}
+:root[data-leve="on"] .bau-botao--treme, :root[data-animacoes="off"] .bau-botao--treme { animation: none; }

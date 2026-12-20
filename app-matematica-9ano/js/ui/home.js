@@ -16,6 +16,9 @@ import { carregarPose, htmlMascote } from './mascote.js';
 import { htmlFala, ligarMascote } from './home-mascote.js';
 import { carregarFalas } from '../util/extras.js';
 import { falaDaInicio } from '../motor/falas.js';
+import { obterMissoesHoje } from '../db/missoes-repo.js';
+import { montarMissoes } from './missoes.js';
+import { mostrarBausPendentes } from './bau.js';
 
 // Toques na trilha: abrir/fechar bimestre recolhido e a folha de cada bolinha.
 function ligarTrilha(raiz, trilha, balao) {
@@ -87,6 +90,7 @@ export async function render(container, params, { navegar }) {
   const stories = ligarStories(raiz, r, ctx, navegar);
   raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao, mascote)}`;
 
+  montarMissoes(raiz, await obterMissoesHoje().catch(() => null)); // P5d
   ligarTrilha(raiz, trilha, balao);
   ligarMascote(raiz);
   raiz.addEventListener('click', async (e) => {
@@ -96,4 +100,5 @@ export async function render(container, params, { navegar }) {
     if (!await executarAcao(botao.dataset.acao, botao.dataset.bimestre, navegar)) botao.disabled = false;
   });
   container.querySelector('.no--agora')?.scrollIntoView({ block: 'center' });
+  mostrarBausPendentes(); // P5d: baú que ficou para abrir (ex.: app fechado no meio)
 }

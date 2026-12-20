@@ -64,6 +64,7 @@ export function registrar(estado, evento, dia) {
 }
 
 // Lista pronta para a tela: título, meta, quanto já fez (no máximo a meta), porcentagem e se cumpriu.
+// trilhas = missões da trilha feitas hoje (mesmo que "trilha" não esteja entre as 3): cada uma dá um baú pequeno (P5d).
 export function progresso(estado) {
   const c = { ...ZERO, ...estado?.contagem };
   const lista = (estado?.ids || []).map((id) => {
@@ -72,5 +73,5 @@ export function progresso(estado) {
     return { id, titulo: TIPOS[id].titulo(meta), meta, feito, pct: Math.round((feito / meta) * 100), cumprida: feito >= meta };
   });
   const cumpridas = lista.filter((m) => m.cumprida).length;
-  return { lista, cumpridas, todas: lista.length > 0 && cumpridas === lista.length };
+  return { lista, cumpridas, todas: lista.length > 0 && cumpridas === lista.length, trilhas: c.trilha };
 }

@@ -74,7 +74,7 @@ test('acertos seguidos: o erro zera a corrida, mas o melhor do dia fica', () => 
 
 test('progresso: quanto fez, porcentagem, cumpridas e as três do dia', () => {
   const vazio = progresso(null);
-  assert.deepEqual(vazio, { lista: [], cumpridas: 0, todas: false });
+  assert.deepEqual(vazio, { lista: [], cumpridas: 0, todas: false, trilhas: 0 });
   let e = { dia, ids: ['seguidas', 'erros', 'estudo'], metas: { seguidas: 5, erros: 3, estudo: 1 }, contagem: {} };
   let p = progresso(e);
   assert.deepEqual(p.lista.map((m) => [m.id, m.feito, m.pct, m.cumprida]), [['seguidas', 0, 0, false], ['erros', 0, 0, false], ['estudo', 0, 0, false]]);
@@ -90,4 +90,5 @@ test('progresso: quanto fez, porcentagem, cumpridas e as três do dia', () => {
   assert.equal(p.cumpridas, 3);
   assert.equal(p.todas, true);
   assert.equal(progresso({ dia, ids: [], metas: {} }).todas, false);
+  assert.equal(progresso(registrar(e, { tipo: 'missao' }, dia)).trilhas, 1, 'conta a missão da trilha mesmo fora das 3 (baú pequeno)');
 });

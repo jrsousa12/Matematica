@@ -7,6 +7,7 @@ import { agruparColinhas } from '../motor/colinhas.js';
 import { corpoFicha } from './ficha-corpo.js';
 import { esc, NOME_BIMESTRE } from './comum.js';
 import { contarMissao } from '../db/missoes-repo.js';
+import { mostrarBausPendentes } from './bau.js';
 
 const habilidadeHtml = (h) => `<li><details class="erro-caderno">
   <summary>${esc(h.codigo)} · ${esc(h.titulo)}</summary>
@@ -25,6 +26,6 @@ export async function render(container) {
     ${corpo}<a class="botao botao--fantasma" href="#/estudar">Voltar a Estudar</a></div>`;
   // Missões do dia (P5b): abrir uma colinha conta como "ler uma colinha".
   container.querySelectorAll('details').forEach((d) => d.addEventListener('toggle', () => {
-    if (d.open) contarMissao({ tipo: 'estudo' }).catch(() => {});
+    if (d.open) contarMissao({ tipo: 'estudo' }).then(mostrarBausPendentes).catch(() => {});
   }));
 }

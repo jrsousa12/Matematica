@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { contarAcertos, cartasDesbloqueadas, cartasNovas, proximaCarta, rankingAparelho } from '../js/motor/cartas.js';
+import { contarAcertos, cartasDesbloqueadas, cartasNovas, cartasQueFaltam, proximaCarta, rankingAparelho } from '../js/motor/cartas.js';
 import { EMBLEMAS_DISPONIVEIS } from '../js/ui/cartas-svg.js';
 
 const { cartas } = JSON.parse(readFileSync(new URL('../js/data/cartas.json', import.meta.url), 'utf8'));
@@ -61,4 +61,18 @@ test('rankingAparelho: 5 melhores por XP, 3 melhores aproveitamentos (só sessõ
 test('rankingAparelho: sem dados mostra zeros e listas vazias', () => {
   const r = rankingAparelho();
   assert.deepEqual(r, { xpTotal: 0, maiorSequencia: 0, recordeRelampago: 0, topXp: [], melhorPct: [] });
+});
+
+test('P5d: carta que veio do baú conta como ganha, não volta como "Carta nova!" e sai da lista do baú', () => {
+  const ordem = [...cartas].sort((a, b) => a.meta - b.meta);
+  const [c1, c2, c3] = ordem;
+  const doBau = [c3.id];
+  assert.equal(cartasDesbloqueadas(cartas, 0, doBau).find((c) => c.id === c3.id).ganha, true);
+  assert.equal(cartasDesbloqueadas(cartas, 0).find((c) => c.id === c3.id).ganha, false);
+  assert.ok(!cartasNovas(cartas, 0, c3.meta, doBau).some((c) => c.id === c3.id));
+  assert.ok(cartasNovas(cartas, 0, c3.meta).some((c) => c.id === c3.id));
+  const faltam = cartasQueFaltam(cartas, c1.meta, doBau);
+  assert.ok(!faltam.includes(c1.id) && !faltam.includes(c3.id) && faltam.includes(c2.id));
+  assert.equal(faltam.length, cartas.length - 2);
+  assert.equal(proximaCarta(cartas, c2.meta, doBau).carta.id, ordem[3].id, 'a próxima pula a que veio do baú');
 });

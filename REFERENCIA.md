@@ -361,3 +361,13 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 - Sem repetir (decisão 5 A): carta e figurinha só das que faltam; escudo só se o estoque não está cheio (máximo 3, o da Loja). Sem o item, o baú dá **25 moedas a mais** (`TROCA`).
 - O sorteio usa `bau|dia|aluno|chave` (`pequeno-1`, `pequeno-2`, `pequeno-3`, `grande`): abrir de novo dá o mesmo prêmio. Estado do dia `{ dia, pequenos, grande }` (`bausDoDia`, `podeAbrir`, `marcarAberto`); `aplicarPremio` soma moedas e escudo e devolve carta ou figurinha para quem guarda a coleção (P5d).
 - **A confirmar com o professor na P5d:** hoje carta vem de acertos (10 a 1.000) e figurinha de habilidade dominada. O baú adiantar uma carta ainda não ganha parece bom; adiantar a figurinha de uma habilidade que o aluno não dominou muda o sentido do álbum. Alternativa: figurinha sai do sorteio e o peso dela vai para moedas.
+- **Confirmado pelo professor (20/12/2026, P5d, tudo A):** a figurinha saiu do baú (pequeno: nada 16, escudo 2, carta 2; grande: carta 8, escudo 6 e "moedas" 6, que dá +25 no lugar do item); valores mantidos.
+
+### Missões de hoje e baú na tela (P5d, 20/12/2026, app 2.8.0)
+
+- Prévia aprovada: https://claude.ai/artifact/GNLeXpAe6x2y5zmq8jantb (`materiais/pranchas-p5/missoes-bau.html`), decisões todas A.
+- Cartão `js/ui/missoes.js` logo abaixo da faixa do bimestre em foco (folha igual à das bolinhas, `.folha-no`); quando a bolinha de agora é a primeira do bimestre, o cartão ganha 96 px embaixo para o balão do astronauta não cobri-lo.
+- Baús pendentes calculados, não guardados: `pendentes(baus, { trilhas, todas })` (um pequeno por missão da trilha feita hoje, até 3, e o grande com as missões cumpridas). `progresso()` das missões devolve `trilhas` (conta a missão da trilha mesmo fora das 3).
+- `js/db/bau-repo.js`: estado em `config.baus_dia`, cartas do baú em `config.cartas_bau` (as telas de cartas somam essas às ganhas por acerto; a carta do baú não volta como "Carta nova!" e a "próxima carta" a pula). O prêmio é gravado ao montar a tela do baú, antes do toque: fechar não perde nada. Evento `bau_aberto`.
+- `js/ui/bau.js`: `mostrarBausPendentes()` na Início, no Resultado e depois de lição, ficha e colinha (onde a 3ª missão pode fechar). **Escolha do Claude:** durante as questões o baú não abre (não corta a sessão); aparece por cima do Resultado. Som `bau` e vibração `[30, 40, 60]` em `som.js`; confete; sem tremer com "reduzir movimento" ou modo leve. Cores em `tokens.css` (`--bau-*`).
+- Corrigido junto: na Constelação a folha das bolinhas da trilha (P3e) mostrava texto branco no fundo branco; `.folha-no__janela` entrou na lista de "pedaços de folha" de `visual-ceu.css`.

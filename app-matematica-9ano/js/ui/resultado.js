@@ -16,6 +16,7 @@ import { palavra, visualAtual } from './visual.js';
 import { marcaDoPonto } from './questao-visuais.js';
 import { htmlFalaResultado } from './mascote-fala.js';
 import { cabecalhoResultado } from './resultado-visuais.js';
+import { mostrarBausPendentes } from './bau.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
   mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre' };
@@ -101,6 +102,7 @@ export async function render(container, params, { navegar } = {}) {
       <a class="botao${r.erradas?.length ? ' botao--fantasma' : ''}" href="#/home">${palavra('voltar')}</a>
       <a class="botao botao--fantasma" href="#/mapa">Ver o ${palavra('mapa').toLowerCase()}</a>
     </div>`;
+  mostrarBausPendentes(); // P5d: baú pequeno da missão da trilha e grande das 3 missões, por cima do Resultado
   revelarRecompensas(container, r.tipo);
   ligarCompartilhar(container, r);
   ligarCartaNova(container, carta.cartas);

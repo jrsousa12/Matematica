@@ -44,6 +44,7 @@ for (const esquema of ['light', 'dark']) {
     // Lição: progresso desenhado (atual e feitas)
     await P.gravar('licoes_hab', [licao]);
     await P.abrir(`#/licao/${licao.id}`); await page.waitForSelector('.tela-licao');
+    await P.fecharBaus(); // abrir a lição pode fechar a 3ª missão do dia (baú grande)
     ok(await page.locator('.licao .pontos .atual svg').count() === 1, `${nome}: Lição mostra a tela atual desenhada`);
     await page.click('#avancar'); await page.waitForTimeout(200);
     ok(await page.locator('.licao .pontos .feito svg').count() === 1, `${nome}: Lição marca a tela já vista`);

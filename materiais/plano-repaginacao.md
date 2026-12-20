@@ -161,7 +161,7 @@ Base: decisão de 19/12/2026, o **astronauta é o mascote principal, sem escolha
 
 ## P5 em passos (proposta de 20/12/2026; decisões: usadas as recomendadas, todas A, porque o professor pediu "próxima etapa" sem responder; ele ainda pode mudar)
 
-**Feito:** P5a ✅ 20/12/2026 (app 2.5.0, `js/motor/missoes-dia.js`, `tests/motor-missoes-dia.test.mjs`); P5b ✅ 20/12/2026 (app 2.6.0, `js/db/missoes-repo.js` em `config.missoes_dia`, sem tabela nova; `tests/dados-missoes.test.mjs`); P5c ✅ 20/12/2026 (app 2.7.0, `js/motor/bau.js`, `tests/motor-bau.test.mjs`).
+**Feito:** P5a ✅ 20/12/2026 (app 2.5.0, `js/motor/missoes-dia.js`, `tests/motor-missoes-dia.test.mjs`); P5b ✅ 20/12/2026 (app 2.6.0, `js/db/missoes-repo.js` em `config.missoes_dia`, sem tabela nova; `tests/dados-missoes.test.mjs`); P5c ✅ 20/12/2026 (app 2.7.0, `js/motor/bau.js`, `tests/motor-bau.test.mjs`); P5d ✅ 20/12/2026 (app 2.8.0, prévia https://claude.ai/artifact/GNLeXpAe6x2y5zmq8jantb aprovada, tudo A; `js/ui/missoes.js`, `js/ui/bau.js`, `js/db/bau-repo.js`, `css/missoes.css`; testes `dados-bau.test.mjs` e `e2e-missoes.mjs`).
 
 Hoje já existem: sons e vibração (`js/ui/som.js`), moedas, escudo da sequência (Loja), cartas, figurinhas, medalhas de domínio (bronze, prata, ouro) e o desafio diário. **Falta de verdade:** as 3 missões do dia, o baú e as medalhas de constância e de superação. Por isso a P5 não mexe nos sons (só ganha o som do baú).
 

@@ -32,3 +32,11 @@ test('V6.8: som do domínio sobe e vibração só no que é bom', async () => {
   assert.deepEqual(planoVibracao('erro'), []);
   assert.ok(planoVibracao('dominio').length > 1);
 });
+
+test('P5d: som do baú sobe em 5 notas e vibra em três toques', async () => {
+  const { planoDoSom: p, planoVibracao } = await import('../js/ui/som.js');
+  const n = p('bau');
+  assert.equal(n.length, 5);
+  assert.ok(n.every((x, i) => i === 0 || x.f > n[i - 1].f));
+  assert.deepEqual(planoVibracao('bau'), [30, 40, 60]);
+});

@@ -19,6 +19,7 @@ export function planoDoSom(evento, seguidas = 1) {
   if (evento === 'erro') return [{ f: 196, t: 0, d: 0.32, tipo: 'triangle' }, { f: 165, t: 0.12, d: 0.36, tipo: 'triangle' }];
   if (evento === 'moedas') return [0, 1, 2].map((i) => ({ f: 1318.5 + i * 160, t: i * 0.07, d: 0.12, tipo: 'sine' }));
   if (evento === 'nivel') return [523.25, 659.25, 783.99, 1046.5].map((f, i) => ({ f, t: i * 0.12, d: i === 3 ? 0.5 : 0.18, tipo: 'triangle' }));
+  if (evento === 'bau') return [523.25, 659.25, 783.99, 1046.5, 1318.5].map((f, i) => ({ f, t: i * 0.08, d: i === 4 ? 0.45 : 0.14, tipo: 'triangle' }));
   if (evento === 'dominio') {
     return [[523.25, 0], [783.99, 0.1], [1046.5, 0.2], [1318.5, 0.3], [1568, 0.42]].map(([f, t], i) => ({ f, t, d: i === 4 ? 0.6 : 0.16, tipo: 'sine' }));
   }
@@ -27,7 +28,7 @@ export function planoDoSom(evento, seguidas = 1) {
 
 // Vibração (milissegundos ligado, desligado, ligado...): curtinha no acerto; nada no erro (sem punir).
 export function planoVibracao(evento) {
-  return { acerto: [25], nivel: [40, 60, 40], dominio: [50, 50, 50, 50, 120] }[evento] || [];
+  return { acerto: [25], nivel: [40, 60, 40], bau: [30, 40, 60], dominio: [50, 50, 50, 50, 120] }[evento] || [];
 }
 
 // Só toca se o aluno deixou o som ligado e a sessão não é uma prova.
