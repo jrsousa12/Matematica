@@ -4,7 +4,7 @@
 
 ## Números
 
-### `fracao_pizza` (9N1.7, 9N1.8; usado 8x; impressão a1df60f2)
+### `fracao_pizza` (9N1.7, 9N1.8; usado 25x; impressão a1df60f2)
 
 Fração em círculos divididos em partes iguais (pizza); mais de um círculo para frações maiores que 1.
 
@@ -14,7 +14,7 @@ Fração em círculos divididos em partes iguais (pizza); mais de um círculo pa
 
 Exemplo: `{"molde":"fracao_pizza","dados":{"partes":8,"pintadas":3}}`
 
-### `fracao_barra` (9N1.7, 9N1.8; usado 12x; impressão d292450f)
+### `fracao_barra` (9N1.7, 9N1.8; usado 36x; impressão d292450f)
 
 Fração em barras retangulares divididas em partes iguais; mais de uma barra para frações maiores que 1.
 
@@ -24,7 +24,7 @@ Fração em barras retangulares divididas em partes iguais; mais de uma barra pa
 
 Exemplo: `{"molde":"fracao_barra","dados":{"partes":5,"pintadas":7}}`
 
-### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 18x; impressão adf51ba2)
+### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 86x; impressão adf51ba2)
 
 Reta numérica com marcas igualmente espaçadas, subdivisões e pontos destacados com letra.
 
@@ -39,7 +39,7 @@ Exemplo: `{"molde":"reta_numerica","dados":{"inicio":-2,"fim":3,"passo":1,"subdi
 
 ## Estatística: gráficos
 
-### `grafico_colunas` (9E1.2, 9E2.1, 9E2.2; usado 7x; impressão 164a6c22)
+### `grafico_colunas` (9E1.2, 9E2.1, 9E2.2; usado 87x; impressão 164a6c22)
 
 Gráfico de colunas (ou de barras deitadas), simples ou agrupado, com valores e legenda.
 
@@ -53,7 +53,7 @@ Gráfico de colunas (ou de barras deitadas), simples ou agrupado, com valores e 
 
 Exemplo: `{"molde":"grafico_colunas","dados":{"titulo":"Livros lidos por mês","categorias":["Mar","Abr","Mai","Jun"],"series":[{"nome":"8º ano","valores":[12,18,9,15]},{"nome":"9º ano","valores":[10,22,14,11]}]}}`
 
-### `grafico_linhas` (9E1.2, 9E2.1, 9E2.2, 9A2.5; usado 0x; impressão a49a1a56)
+### `grafico_linhas` (9E1.2, 9E2.1, 9E2.2, 9A2.5; usado 3x; impressão a49a1a56)
 
 Gráfico de linhas (uma a quatro séries), com pontos marcados e valores.
 
@@ -66,7 +66,7 @@ Gráfico de linhas (uma a quatro séries), com pontos marcados e valores.
 
 Exemplo: `{"molde":"grafico_linhas","dados":{"titulo":"Temperatura máxima (°C)","rotulos":["Seg","Ter","Qua","Qui","Sex"],"series":[{"valores":[24,27,25,30,28]}]}}`
 
-### `grafico_setores` (9E1.2, 9E2.1, 9N2.3; usado 0x; impressão 18b92cd4)
+### `grafico_setores` (9E1.2, 9E2.1, 9N2.3; usado 35x; impressão 18b92cd4)
 
 Gráfico de setores (pizza) com legenda e porcentagens calculadas a partir dos valores.
 
@@ -78,7 +78,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 21x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 474x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 
@@ -102,7 +102,7 @@ Exemplo: `{"molde":"pictograma","dados":{"titulo":"Garrafas recolhidas","valorIc
 
 ## Geometria: figuras planas
 
-### `triangulo` (9G1.5, 9G1.6, 9G2.3, 9G2.4; usado 0x; impressão b5ed3158)
+### `triangulo` (9G1.5, 9G1.6, 9G2.3, 9G2.4; usado 54x; impressão b5ed3158)
 
 Triângulo com nomes dos vértices, medidas dos lados e dos ângulos, ângulo reto e cevianas (altura, mediana, bissetriz).
 
@@ -116,7 +116,7 @@ Triângulo com nomes dos vértices, medidas dos lados e dos ângulos, ângulo re
 
 Exemplo: `{"molde":"triangulo","dados":{"lados":[5,4,3],"reto":"C","rotulosLados":["5 cm","4 cm","3 cm"]}}`
 
-### `poligono` (9G1.4, 9G2.3, 9M2.2; usado 0x; impressão 3de0d998)
+### `poligono` (9G1.4, 9G2.3, 9M2.2; usado 70x; impressão 3de0d998)
 
 Polígono regular ou não regular (3 a 12 lados), com vértices, rótulos e diagonais a partir de um vértice.
 
@@ -129,7 +129,7 @@ Polígono regular ou não regular (3 a 12 lados), com vértices, rótulos e diag
 
 Exemplo: `{"molde":"poligono","dados":{"lados":6,"nomes":true,"diagonais":true}}`
 
-### `angulo` (9G1.5, 9G1.10, 9G2.3; usado 0x; impressão 0d430cbe)
+### `angulo` (9G1.5, 9G1.10, 9G2.3; usado 6x; impressão 0d430cbe)
 
 Ângulo com vértice, dois lados (semirretas), arco e medida; ângulo reto ganha o quadradinho.
 
@@ -139,7 +139,7 @@ Exemplo: `{"molde":"poligono","dados":{"lados":6,"nomes":true,"diagonais":true}}
 
 Exemplo: `{"molde":"angulo","dados":{"graus":50,"nomes":["A","O","B"]}}`
 
-### `retangulo` (9M2.2, 9M2.3; usado 0x; impressão 87d7a18b)
+### `retangulo` (9M2.2, 9M2.3; usado 32x; impressão 87d7a18b)
 
 Retângulo ou quadrado em escala, com medidas e malha opcional (contar quadradinhos de área).
 
@@ -153,7 +153,7 @@ Exemplo: `{"molde":"retangulo","dados":{"base":6,"altura":4,"rotuloBase":"6 m","
 
 ## Geometria: retas e circunferência
 
-### `paralelas_transversal` (9G1.9, 9G1.10, 9G2.3; usado 0x; impressão a60d58df)
+### `paralelas_transversal` (9G1.9, 9G1.10, 9G2.3; usado 31x; impressão a60d58df)
 
 Duas paralelas (r e s) cortadas por uma transversal (t), com os 8 ângulos numerados de 1 a 8.
 
@@ -173,7 +173,7 @@ Três paralelas cortadas por duas transversais (teorema de Tales), com as medida
 
 Exemplo: `{"molde":"tales","dados":{"esquerda":["4 cm","6 cm"],"direita":["6 cm","x"]}}`
 
-### `circunferencia` (9G1.8, 9G2.7; usado 0x; impressão b7c97389)
+### `circunferencia` (9G1.8, 9G2.7; usado 46x; impressão b7c97389)
 
 Circunferência com centro O e os elementos escolhidos: raio, diâmetro, corda, arco, ângulo central, ângulo inscrito e tangente.
 
@@ -184,7 +184,7 @@ Exemplo: `{"molde":"circunferencia","dados":{"elementos":["raio","arco","angulo_
 
 ## Geometria: Pitágoras e semelhança
 
-### `pitagoras` (9G2.4, 9N1.6; usado 0x; impressão 2a24317e)
+### `pitagoras` (9G2.4, 9N1.6; usado 24x; impressão 2a24317e)
 
 Triângulo retângulo com um quadrado sobre cada lado (ou modo limpo sem quadrados) e altura relativa opcional.
 
@@ -209,7 +209,7 @@ Triângulo retângulo com hipotenusa na base, altura tracejada h e projeções m
 
 Exemplo: `{"molde":"relacoes_metricas","dados":{"m":9,"n":16,"rotulos":["9","16","h","b","c","25"]}}`
 
-### `semelhantes` (9G1.7, 9G2.5, 9A2.1; usado 0x; impressão 559e57c2)
+### `semelhantes` (9G1.7, 9G2.5, 9A2.1; usado 31x; impressão 559e57c2)
 
 Dois triângulos semelhantes lado a lado (o segundo ampliado ou reduzido pela razão), com medidas correspondentes.
 
@@ -225,7 +225,7 @@ Exemplo: `{"molde":"semelhantes","dados":{"lados":[4,3,2.5],"razao":1.5,"rotulos
 
 ## Plano cartesiano e malha
 
-### `plano_cartesiano` (9G2.8, 9G1.1, 9A1.5, 9A1.8, 9A2.5; usado 4x; impressão 0d64134a)
+### `plano_cartesiano` (9G2.8, 9G1.1, 9A1.5, 9A1.8, 9A2.5; usado 121x; impressão 0d64134a)
 
 Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (transformações) e gráficos de retas e parábolas.
 
@@ -240,7 +240,7 @@ Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (trans
 
 Exemplo: `{"molde":"plano_cartesiano","dados":{"x":[-4,5],"y":[-3,5],"pontos":[{"x":1,"y":3,"rotulo":"A"},{"x":4,"y":-1,"rotulo":"B"}],"segmentos":[["A","B"]],"funcoes":[{"a":0.5,"b":1}]}}`
 
-### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 9x; impressão b6687066)
+### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 64x; impressão b6687066)
 
 Malha quadriculada com figuras (área, perímetro, ampliação, simetria), eixos numerados com escala e caminhos com seta (deslocamento em mapa).
 
@@ -257,7 +257,7 @@ Exemplo: `{"molde":"malha_quadriculada","dados":{"colunas":10,"linhas":6,"figura
 
 ## Sólidos
 
-### `solido` (9G1.2, 9G1.3, 9M2.4; usado 0x; impressão 08d99afc)
+### `solido` (9G1.2, 9G1.3, 9M2.4; usado 25x; impressão 08d99afc)
 
 Sólido em perspectiva (prisma, pirâmide, cubo, paralelepípedo, cilindro, cone, esfera), arestas escondidas tracejadas e medidas.
 
@@ -269,7 +269,7 @@ Exemplo: `{"molde":"solido","dados":{"tipo":"prisma","lados":5,"rotulos":{"altur
 
 ## Planificações
 
-### `planificacao` (9G1.3, 9M2.3; usado 0x; impressão 038a3a53)
+### `planificacao` (9G1.3, 9M2.3; usado 21x; impressão 038a3a53)
 
 Planificação de sólidos: cubo (qualquer arranjo de 6 quadrados), prisma triangular, pirâmide quadrangular, cilindro e cone.
 

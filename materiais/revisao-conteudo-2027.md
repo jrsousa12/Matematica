@@ -2686,7 +2686,7 @@ Obs.: ____________________
 
 ### 9N1.7: Frações e figuras
 
-38 questões (17 fáceis, 13 médias, 8 difíceis), 0 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -3012,9 +3012,120 @@ Obs.: ____________________
     - Erro: É falso. Para representar (1/4), todas as 4 partes precisam ser iguais; na figura, a faixa pintada é menor que as demais.
     - Obs.: ____________________
 
+- [ ] **9N1.7_q086** (múltipla escolha, fácil, fonte: ia) Qual fração representa a parte pintada do círculo na figura?
+    - Figura: fracao_pizza
+    - A) (5/6)  **(correta)**
+    - B) (1/6) (por que está errada: (1/6) representa a parte em branco.)
+    - C) (6/5) (por que está errada: Inverteu o numerador e o denominador.)
+    - D) (5/1) (por que está errada: Usou apenas a parte em branco como denominador.)
+    - Acerto: Correto! Há 5 fatias pintadas de 6 partes iguais: (5/6).
+    - Erro: Conte as fatias pintadas (5) sobre o total (6): (5/6).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q087** (múltipla escolha, fácil, contextualizada, fonte: ia) A barra mostra a carga restante da bateria de um tablet. Qual fração representa a parte ainda carregada (pintada)?
+    - Figura: fracao_barra
+    - A) (3/5) (por que está errada: (3/5) é a parte descarregada (em branco).)
+    - B) (2/5)  **(correta)**
+    - C) (5/2) (por que está errada: Inverteu numerador e denominador.)
+    - D) (2/3) (por que está errada: Comparou partes pintadas com partes em branco.)
+    - Acerto: Correto! São 2 partes pintadas de 5: (2/5).
+    - Erro: A barra tem 5 divisões iguais e 2 estão pintadas: (2/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q088** (múltipla escolha, fácil, fonte: ia) Observe os dois discos iguais divididos em 3 partes. Qual fração representa o total pintado?
+    - Figura: fracao_pizza
+    - A) (4/6) (por que está errada: Somou os denominadores dos dois discos (3 + 3 = 6).)
+    - B) (3/4) (por que está errada: Inverteu o numerador e o denominador.)
+    - C) (4/3)  **(correta)**
+    - D) (2/3) (por que está errada: Representou apenas a parte em branco (2 de 3).)
+    - Acerto: Correto! Cada inteiro tem 3 partes e há 4 pintadas no total: (4/3).
+    - Erro: Mantenha o denominador de um inteiro (3) e conte o total pintado (4): (4/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q089** (múltipla escolha, fácil, fonte: ia) Na reta numérica, o intervalo entre 0 e 1 está dividido em 4 partes iguais. Que fração corresponde ao ponto A?
+    - Figura: reta_numerica
+    - A) (3/4)  **(correta)**
+    - B) (1/4) (por que está errada: (1/4) é a primeira marca após o zero.)
+    - C) (3/5) (por que está errada: Contou os tracinhos internos (3) somados às extremidades (5).)
+    - D) (4/3) (por que está errada: Inverteu numerador e denominador.)
+    - Acerto: Correto! O ponto A está na 3ª de 4 partes iguais: (3/4).
+    - Erro: De 0 a 1 há 4 espaços iguais; A está no 3º espaço: (3/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q090** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha que representa um jardim retangular de 4 por 3 quadradinhos, a região destacada é de flores. Que fração do jardim tem flores?
+    - Figura: malha_quadriculada
+    - A) (1/3) (por que está errada: A região ocupa 6 dos 12 quadradinhos, não 4.)
+    - B) (1/2)  **(correta)**
+    - C) (2/3) (por que está errada: Contou apenas a largura sem considerar a altura igual.)
+    - D) (1/4) (por que está errada: A região cobre metade do jardim, não um quarto.)
+    - Acerto: Correto! 6 quadradinhos de 12 formam (6/12) = (1/2).
+    - Erro: Área total: 4 × 3 = 12; área F: 2 × 3 = 6 → (6/12) = (1/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q091** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico mostra a preferência de uma turma de 20 alunos por três cores. Que fração irredutível representa os alunos que escolheram Azul?
+    - Figura: grafico_setores
+    - A) (1/2) (por que está errada: (1/2) corresponde à fatia Verde (10 de 20).)
+    - B) (1/3) (por que está errada: Os setores não têm tamanhos iguais.)
+    - C) (1/5) (por que está errada: Dividiu por 5 alunos em vez de 5 sobre 20.)
+    - D) (1/4)  **(correta)**
+    - Acerto: Correto! Azul tem 5 de 20 alunos: (5/20) = (1/4).
+    - Erro: Total: 5 + 10 + 5 = 20. Azul: (5/20), simplificado por 5 dá (1/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q092** (numérica, fácil, fonte: ia) Escreva a fração irredutível que representa a parte pintada na figura.
+    - Figura: fracao_pizza
+    - Resposta: **3/4** (forma pedida: fracao_irredutivel)
+    - Erro previsto 1/4: Representou a parte não pintada.
+    - Acerto: Correto! (6/8) simplificada por 2 é (3/4).
+    - Erro: São 6 fatias de 8 ((6/8)). Divida numerador e denominador por 2: (3/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q093** (verdadeiro ou falso, fácil, fonte: ia) A parte pintada da figura representa exatamente a fração (1/3).
+    - Figura: fracao_pizza
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! (2/6) simplificada por 2 é (1/3).
+    - Erro: É verdadeiro. 2 fatias pintadas de 6 equivalem a (1/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q094** (múltipla escolha, média, fonte: ia) Na reta numérica, o intervalo entre 1 e 2 está dividido em 5 partes iguais. Qual fração imprópria representa o ponto B?
+    - Figura: reta_numerica
+    - A) (3/5) (por que está errada: (3/5) fica entre 0 e 1, não entre 1 e 2.)
+    - B) (7/5) (por que está errada: (7/5) é 1,4 (segunda marca após o 1).)
+    - C) (5/8) (por que está errada: Inverteu numerador e denominador.)
+    - D) (8/5)  **(correta)**
+    - Acerto: Correto! 1 inteiro ((5/5)) + (3/5) = (8/5).
+    - Erro: O ponto B está 3 marcas após o 1: (5/5) + (3/5) = (8/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q095** (numérica, média, fonte: ia) As barras iguais da figura estão divididas em 8 partes. Escreva como fração irredutível a parte que FALTA para completar 3 barras inteiras.
+    - Figura: fracao_barra
+    - Resposta: **3/4** (forma pedida: fracao_irredutivel)
+    - Erro previsto 9/4: Escreveu a parte pintada em vez da que falta.
+    - Acerto: Correto! Faltam 24 − 18 = 6 partes de 8: (6/8) = (3/4).
+    - Erro: Cada barra tem 8 partes; faltam 6 partes em branco ((6/8)) = (3/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q096** (múltipla escolha, difícil, contextualizada, fonte: ia) Na malha (6 × 5), duas regiões em destaque (A e B) serão pintadas. Que fração irredutível da malha INTEIRA corresponde à soma das áreas A e B?
+    - Figura: malha_quadriculada
+    - A) (1/2) (por que está errada: A + B somam 12 de 30, não 15.)
+    - B) (2/5)  **(correta)**
+    - C) (3/5) (por que está errada: (3/5) é a área que ficou SEM pintar (18 de 30).)
+    - D) (1/3) (por que está errada: Apenas 10 de 30 daria um terço.)
+    - Acerto: Correto! A = 6, B = 6, total pintado = 12; malha = 30 → (12/30) = (2/5).
+    - Erro: Área A (2×3=6) + B (3×2=6) = 12 de 30 quadradinhos → (12/30) = (2/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q097** (numérica, difícil, contextualizada, fonte: ia) A tabela mostra quantas barras de chocolate (de 8 pedaços cada) foram abertas e quantos pedaços foram comidos. Escreva a fração irredutível que representa o total comido em relação a UMA barra inteira.
+    - Figura: tabela
+    - Resposta: **11/4** (forma pedida: fracao_irredutivel)
+    - Erro previsto 11/8: Dividiu o total por 16 em vez de 8.
+    - Acerto: Correto! 10 + 12 = 22 pedaços de 8 por barra: (22/8) = (11/4).
+    - Erro: Total comido = 22 pedaços; 1 barra = 8 pedaços → (22/8) = (11/4).
+    - Obs.: ____________________
+
 ### 9N1.8: Frações equivalentes
 
-30 questões (10 fáceis, 13 médias, 7 difíceis), 1 lição(ões).
+48 questões (25 fáceis, 14 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição b06: Frações: representação, equivalência e comparação (provisória)
 
@@ -3307,9 +3418,172 @@ Obs.: ____________________
     - Erro: Descubra por quanto o 3 foi multiplicado para virar 12 (por 4) e multiplique o 2 pelo mesmo número: 2 × 4 = 8.
     - Obs.: ____________________
 
+- [ ] **9N1.8_q072** (múltipla escolha, fácil, fonte: ia) Qual fração abaixo é equivalente à parte pintada da barra mostrada na figura?
+    - Figura: fracao_barra
+    - A) (5/10)  **(correta)**
+    - B) (3/5) (por que está errada: (3/5) é maior que a metade.)
+    - C) (2/6) (por que está errada: (2/6) = (1/3), menor que a metade.)
+    - D) (4/6) (por que está errada: (4/6) = (2/3), maior que a metade.)
+    - Acerto: Correto! A barra mostra (2/4) = (1/2), equivalente a (5/10).
+    - Erro: A figura representa metade ((2/4) = (1/2)). Entre as opções, apenas (5/10) vale metade.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q073** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma pizza foi dividida em 8 fatias iguais e a parte pintada foi servida. Qual fração equivalente representa essa quantidade?
+    - Figura: fracao_pizza
+    - A) (1/2) (por que está errada: (1/2) equivaleria a 4 fatias de 8.)
+    - B) (1/4)  **(correta)**
+    - C) (2/6) (por que está errada: Usou as 6 fatias restantes como denominador.)
+    - D) (1/3) (por que está errada: (1/3) não tem o mesmo valor de (2/8).)
+    - Acerto: Correto! (2/8) simplificada por 2 é (1/4).
+    - Erro: São 2 fatias de 8 ((2/8)). Dividindo cima e baixo por 2: (1/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q074** (múltipla escolha, fácil, fonte: ia) Observe a fração pintada na barra. Qual das opções apresenta uma fração equivalente a ela?
+    - Figura: fracao_barra
+    - A) (4/8) (por que está errada: (4/8) = (1/2), menor que (4/6).)
+    - B) (3/4) (por que está errada: (3/4) = 0,75, maior que (4/6).)
+    - C) (2/3)  **(correta)**
+    - D) (5/6) (por que está errada: (5/6) é maior que (4/6).)
+    - Acerto: Correto! (4/6) simplificada por 2 dá (2/3).
+    - Erro: A barra mostra (4/6). Divida numerador e denominador por 2 para obter (2/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q075** (múltipla escolha, fácil, fonte: ia) Se cada fatia pintada do círculo fosse dividida em 2 partes iguais, qual fração equivalente à figura seria obtida?
+    - Figura: fracao_pizza
+    - A) (3/10) (por que está errada: Dobrou apenas o denominador.)
+    - B) (6/5) (por que está errada: Dobrou apenas o numerador.)
+    - C) (5/10) (por que está errada: Somou 2 ao numerador em vez de multiplicar por 2.)
+    - D) (6/10)  **(correta)**
+    - Acerto: Correto! Multiplicando numerador e denominador por 2: (3/5) = (6/10).
+    - Erro: Ao dividir cada parte em 2, tanto o total (5 → 10) quanto as pintadas (3 → 6) dobram: (6/10).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q076** (múltipla escolha, fácil, fonte: ia) Na reta numérica, o ponto A marca a metade entre 0 e 1. Qual fração equivalente também ocupa exatamente o ponto A?
+    - Figura: reta_numerica
+    - A) (4/8)  **(correta)**
+    - B) (3/8) (por que está errada: (3/8) fica à esquerda da metade.)
+    - C) (5/8) (por que está errada: (5/8) fica à direita da metade.)
+    - D) (2/6) (por que está errada: (2/6) = (1/3), menor que metade.)
+    - Acerto: Correto! O ponto A vale (1/2) = (2/4) = (4/8).
+    - Erro: A está exatamente no meio ((1/2)). Em oitavos, metade de 8 é 4: (4/8).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q077** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha (4 × 3), a parte A representa a área de um canteiro. Qual fração equivalente representa essa região em relação à malha toda?
+    - Figura: malha_quadriculada
+    - A) (1/4) (por que está errada: A malha tem 3 linhas, não 4.)
+    - B) (1/3)  **(correta)**
+    - C) (2/3) (por que está errada: (2/3) é a parte não pintada.)
+    - D) (3/4) (por que está errada: Não corresponde à área 4 de 12.)
+    - Acerto: Correto! São 4 quadradinhos de 12: (4/12) = (1/3).
+    - Erro: Total: 12 quadradinhos; canteiro A: 4 → (4/12), simplificada por 4 dá (1/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q078** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra a fração de um muro pintada por quatro equipes. Quais duas equipes pintaram exatamente a mesma parte do muro?
+    - Figura: tabela
+    - A) Azul e Verde (por que está errada: (2/6) = (1/3), diferente de (3/5).)
+    - B) Verde e Prata (por que está errada: (3/5) é maior que (2/5).)
+    - C) Azul e Ouro  **(correta)**
+    - D) Ouro e Prata (por que está errada: (1/3) não é equivalente a (2/5).)
+    - Acerto: Correto! (2/6) simplificada por 2 resulta em (1/3) (Azul e Ouro).
+    - Erro: Simplifique (2/6) por 2: obtém-se (1/3), igual à equipe Ouro.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q079** (múltipla escolha, fácil, fonte: ia) Qual fração com denominador 12 é equivalente à parte pintada da barra na figura?
+    - Figura: fracao_barra
+    - A) (6/12) (por que está errada: (6/12) = (1/2), menor que (3/4).)
+    - B) (8/12) (por que está errada: (8/12) = (2/3).)
+    - C) (3/12) (por que está errada: Manteve o numerador 3 em vez de multiplicar por 3.)
+    - D) (9/12)  **(correta)**
+    - Acerto: Correto! Multiplicando (3/4) por 3 em cima e embaixo: (9/12).
+    - Erro: De 4 para 12 multiplicou por 3; faça o mesmo com 3: 3 × 3 = 9 → (9/12).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q080** (numérica, fácil, fonte: ia) Escreva a fração irredutível equivalente à parte pintada da figura.
+    - Figura: fracao_pizza
+    - Resposta: **3/5** (forma pedida: fracao_irredutivel)
+    - Erro previsto 2/5: Representou a parte não pintada.
+    - Acerto: Correto! (6/10) simplificada por 2 resulta em (3/5).
+    - Erro: Conte 6 de 10 ((6/10)) e simplifique por 2: (3/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q081** (numérica, fácil, fonte: ia) Escreva a fração irredutível equivalente à parte pintada da barra.
+    - Figura: fracao_barra
+    - Resposta: **2/3** (forma pedida: fracao_irredutivel)
+    - Erro previsto 1/3: Representou a parte em branco.
+    - Acerto: Correto! (8/12) simplificada por 4 é (2/3).
+    - Erro: Divida 8 e 12 pelo máximo divisor comum (4): (2/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q082** (numérica, fácil, contextualizada, fonte: ia) No gráfico de setores de uma turma de 18 alunos, escreva como fração irredutível a parte que escolheu Música.
+    - Figura: grafico_setores
+    - Resposta: **1/3** (forma pedida: fracao_irredutivel)
+    - Erro previsto 1/2: Escreveu a fração de Teatro.
+    - Acerto: Correto! 6 de 18 = (6/18) = (1/3).
+    - Erro: Total = 18; Música = 6 → (6/18), simplificada por 6 dá (1/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q083** (numérica, fácil, fonte: ia) A tabela mostra pares de frações equivalentes. Qual número substitui o '?' na última linha? Escreva apenas o número.
+    - Figura: tabela
+    - Resposta: **5** (forma pedida: decimal)
+    - Erro previsto 13: Somou 12 ao denominador e ao numerador.
+    - Erro previsto 3: Manteve o numerador de outra linha.
+    - Acerto: Correto! 3 × 5 = 15, então 1 × 5 = 5.
+    - Erro: Como o denominador 3 foi multiplicado por 5 para virar 15, multiplique o numerador por 5: 1 × 5 = 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q084** (verdadeiro ou falso, fácil, fonte: ia) A fração pintada na figura é equivalente a (1/2).
+    - Figura: fracao_pizza
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! (4/8) simplificada por 4 equivale exatamente a (1/2).
+    - Erro: É verdadeiro. 4 de 8 fatias correspondem exatamente à metade ((1/2)).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q085** (verdadeiro ou falso, fácil, fonte: ia) A fração pintada na barra é equivalente a (2/3).
+    - Figura: fracao_barra
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! A figura mostra (5/9), enquanto (2/3) = (6/9).
+    - Erro: É falso. Para equivaler a (2/3), a barra de 9 partes precisaria ter 6 pintadas ((6/9)).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q086** (verdadeiro ou falso, fácil, fonte: ia) Na reta numérica, o ponto B corresponde tanto a (3/4) quanto a (6/8).
+    - Figura: reta_numerica
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! (3/4) e (6/8) são frações equivalentes (ambas valem 0,75).
+    - Erro: É verdadeiro. Multiplicando (3/4) por 2 em cima e embaixo, obtemos (6/8).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q087** (múltipla escolha, média, contextualizada, fonte: ia) Na malha (6 × 4), o retângulo P está destacado. Se redesenharmos um jardim mantendo a mesma fração de área ocupada em uma malha de 100 quadradinhos, quantos quadradinhos ficarão ocupados?
+    - Figura: malha_quadriculada
+    - A) 25  **(correta)**
+    - B) 24 (por que está errada: Confundiu o total da malha (24) com a área ocupada.)
+    - C) 30 (por que está errada: Estimou sem calcular a fração equivalente.)
+    - D) 50 (por que está errada: 50 equivaleria à metade da malha, mas P é um quarto.)
+    - Acerto: Correto! P ocupa 6 de 24 = (1/4), que em 100 equivale a (25/100) (25 quadradinhos).
+    - Erro: Área P = 3×2 = 6; malha = 24 → (6/24) = (1/4) = (25/100).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q088** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela mostra frações de concentração de tinta. Apenas UMA linha NÃO é equivalente às outras três. Qual é?
+    - Figura: tabela
+    - A) M1 (por que está errada: (6/9) = (2/3).)
+    - B) M2 (por que está errada: (10/15) = (2/3).)
+    - C) M3  **(correta)**
+    - D) M4 (por que está errada: (16/24) = (2/3).)
+    - Acerto: Correto! M3 = (14/20) = (7/10), diferente de (2/3).
+    - Erro: Simplifique cada fração: M1, M2 e M4 dão (2/3); apenas M3 dá (7/10).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q089** (numérica, difícil, fonte: ia) Na reta numérica, o intervalo entre 0 e 1 está dividido em 5 partes iguais. Uma fração equivalente ao ponto C tem denominador 35. Qual é o numerador dessa fração?
+    - Figura: reta_numerica
+    - Resposta: **21** (forma pedida: decimal)
+    - Erro previsto 14: Usou o ponto 2/5 em vez de 3/5.
+    - Erro previsto 28: Usou o ponto 4/5 em vez de 3/5.
+    - Acerto: Correto! C vale (3/5). Como 5 × 7 = 35, 3 × 7 = 21.
+    - Erro: C está na 3ª marca de 5 ((3/5)). Multiplique por 7: (21/35) → numerador 21.
+    - Obs.: ____________________
+
 ### 9N1.9: Converter fração, decimal e porcentagem
 
-23 questões (7 fáceis, 11 médias, 5 difíceis), 0 lição(ões).
+46 questões (23 fáceis, 15 médias, 8 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -3504,6 +3778,217 @@ Obs.: ____________________
     - Par: 75% ↔ 3/4
     - Acerto: Correto! Porcentagem é uma fração de denominador 100: 20% = (20/100) = (1/5), por exemplo.
     - Erro: Escreva a porcentagem sobre 100 e simplifique: (50/100) = (1/2), (25/100) = (1/4), (20/100) = (1/5) e (75/100) = (3/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q072** (múltipla escolha, fácil, fonte: ia) Qual número decimal corresponde à parte pintada da barra mostrada na figura?
+    - Figura: fracao_barra
+    - A) 0,7  **(correta)**
+    - B) 0,07 (por que está errada: 0,07 corresponde a sete centésimos.)
+    - C) 7,10 (por que está errada: Juntou numerador e denominador com vírgula.)
+    - D) 0,3 (por que está errada: 0,3 corresponde à parte em branco.)
+    - Acerto: Correto! (7/10) = 0,7.
+    - Erro: São 7 partes de 10 ((7/10)), que na forma decimal é 0,7.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q073** (múltipla escolha, fácil, fonte: ia) Qual porcentagem corresponde à parte pintada do círculo na figura?
+    - Figura: fracao_pizza
+    - A) 20% (por que está errada: 20% corresponde a um quinto, não um quarto.)
+    - B) 25%  **(correta)**
+    - C) 40% (por que está errada: 40% corresponde a dois quintos.)
+    - D) 75% (por que está errada: 75% corresponde à parte não pintada (3 de 4).)
+    - Acerto: Correto! (1/4) = 0,25 = 25%.
+    - Erro: Divida 100% em 4 partes iguais: cada parte vale 25%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q074** (múltipla escolha, fácil, contextualizada, fonte: ia) A barra indica o progresso de um download. Qual porcentagem já foi concluída (parte pintada)?
+    - Figura: fracao_barra
+    - A) 20% (por que está errada: 20% equivale a apenas 1 parte de 5.)
+    - B) 25% (por que está errada: 25% equivale a 1 parte de 4.)
+    - C) 40%  **(correta)**
+    - D) 60% (por que está errada: 60% é a parte que ainda falta (3 de 5).)
+    - Acerto: Correto! (2/5) = 0,4 = 40%.
+    - Erro: Cada parte de 5 vale 20%; 2 partes = 40%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q075** (múltipla escolha, fácil, fonte: ia) Na reta numérica, o intervalo entre 0 e 1 está dividido em 5 partes iguais. Qual número decimal corresponde ao ponto A?
+    - Figura: reta_numerica
+    - A) 0,2 (por que está errada: 0,2 fica na 1ª marca após o zero.)
+    - B) 0,5 (por que está errada: 0,5 fica exatamente no meio da barra.)
+    - C) 0,6 (por que está errada: 0,6 fica na 3ª marca após o zero.)
+    - D) 0,4  **(correta)**
+    - Acerto: Correto! O ponto A está em (2/5) = 0,4.
+    - Erro: Cada subdivisão vale 1 ÷ 5 = 0,2. Na 2ª marca: 2 × 0,2 = 0,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q076** (múltipla escolha, fácil, contextualizada, fonte: ia) No gráfico de setores de uma pesquisa, qual fração irredutível corresponde à porcentagem do setor Ônibus?
+    - Figura: grafico_setores
+    - A) (1/2)  **(correta)**
+    - B) (3/10) (por que está errada: (3/10) corresponde a 'A pé' (30%).)
+    - C) (1/5) (por que está errada: (1/5) corresponde a 'Carro' (20%).)
+    - D) (1/4) (por que está errada: (1/4) corresponde a 25%.)
+    - Acerto: Correto! 50% = (50/100) = (1/2).
+    - Erro: O setor Ônibus vale 50%, que equivale a (1/2).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q077** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra descontos de lojas. Qual número decimal representa o desconto da loja destacada?
+    - Figura: tabela
+    - A) 0,03 (por que está errada: 0,03 equivale a 3%, não 30%.)
+    - B) 0,3  **(correta)**
+    - C) 3,0 (por que está errada: 3,0 equivale a 300%.)
+    - D) 0,15 (por que está errada: 0,15 é o desconto da loja Gama.)
+    - Acerto: Correto! 30% = (30/100) = 0,3.
+    - Erro: Na linha destacada (Beta), 30% ÷ 100 = 0,3.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q078** (múltipla escolha, fácil, fonte: ia) Qual número decimal representa a parte pintada da figura?
+    - Figura: fracao_pizza
+    - A) 0,5 (por que está errada: 0,5 corresponde a apenas meio círculo.)
+    - B) 1,2 (por que está errada: Confundiu meio (0,5) com 0,2.)
+    - C) 1,5  **(correta)**
+    - D) 2,5 (por que está errada: Seriam 5 metades, não 3.)
+    - Acerto: Correto! (3/2) = 1,5.
+    - Erro: Há 1 círculo inteiro (1) mais meio círculo (0,5): 1,5.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q079** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha (5 × 4), a região destacada representa a parte pavimentada de um pátio. Qual porcentagem do pátio está pavimentada?
+    - Figura: malha_quadriculada
+    - A) 20% (por que está errada: 5 de 20 é 1/4 (25%), não 20%.)
+    - B) 30% (por que está errada: 30% seriam 6 quadradinhos.)
+    - C) 40% (por que está errada: 40% seriam 8 quadradinhos.)
+    - D) 25%  **(correta)**
+    - Acerto: Correto! 5 de 20 = (1/4) = 0,25 = 25%.
+    - Erro: Área P = 5; total = 20 → (5/20) = 25%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q080** (numérica, fácil, fonte: ia) Converta a parte pintada da barra para a forma decimal.
+    - Figura: fracao_barra
+    - Resposta: **0,75** (forma pedida: decimal)
+    - Erro previsto 0,25: Escreveu o decimal da parte em branco.
+    - Erro previsto 3,4: Apenas colocou vírgula entre numerador e denominador.
+    - Acerto: Correto! (3/4) = 3 ÷ 4 = 0,75.
+    - Erro: A resposta correta é 0,75 ((3/4) = 3 ÷ 4 = 0,75).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q081** (numérica, fácil, contextualizada, fonte: ia) No gráfico de setores, escreva a porcentagem do setor Cinema na forma decimal.
+    - Figura: grafico_setores
+    - Resposta: **0,35** (forma pedida: decimal)
+    - Erro previsto 3,5: Dividiu por 10 em vez de 100.
+    - Erro previsto 0,45: Leu o setor Parque em vez de Cinema.
+    - Acerto: Correto! 35% = 35 ÷ 100 = 0,35.
+    - Erro: Divida a porcentagem por 100: 35 ÷ 100 = 0,35.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q082** (verdadeiro ou falso, fácil, fonte: ia) A parte pintada da figura corresponde exatamente a 50% do círculo.
+    - Figura: fracao_pizza
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! (3/6) = (1/2) = 0,5 = 50%.
+    - Erro: É verdadeiro. 3 fatias de 6 são exatamente a metade (50%).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q083** (verdadeiro ou falso, fácil, fonte: ia) A parte pintada da barra representa o número decimal 0,25.
+    - Figura: fracao_barra
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! (1/5) = 0,2 (e não 0,25, que seria (1/4)).
+    - Erro: É falso. 1 ÷ 5 = 0,2; 0,25 corresponde a (1/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q084** (verdadeiro ou falso, fácil, fonte: ia) Na reta numérica, o ponto C representa tanto 1,5 quanto 150%.
+    - Figura: reta_numerica
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 1,5 × 100% = 150%.
+    - Erro: É verdadeiro. Multiplicando 1,5 por 100, obtemos 150%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q085** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico mostra a nota (de 0 a 10) de quatro alunos. Que fração irredutível do total possível (10) representa a nota de Leo?
+    - Figura: grafico_colunas
+    - A) (3/5)  **(correta)**
+    - B) (4/5) (por que está errada: (4/5) é a nota de Ana (8/10).)
+    - C) (1/2) (por que está errada: (1/2) é a nota de Rui (5/10).)
+    - D) (9/10) (por que está errada: (9/10) é a nota de Mia (9/10).)
+    - Acerto: Correto! Leo tirou 6 de 10: (6/10) = (3/5).
+    - Erro: Simplifique (6/10) por 2 para obter (3/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q086** (numérica, fácil, fonte: ia) Converta a fração (1/5) para a forma decimal.
+    - Resposta: **0,2** (forma pedida: decimal)
+    - Erro previsto 0,5: Confundiu 1/5 com 1/2.
+    - Erro previsto 1,5: Apenas colocou vírgula entre 1 e 5.
+    - Acerto: Correto! 1 ÷ 5 = 0,2.
+    - Erro: Divida 1 por 5 (ou multiplique cima e baixo por 2: 2/10 = 0,2).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q087** (verdadeiro ou falso, fácil, fonte: ia) O número decimal 0,4 equivale à porcentagem 4%.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! 0,4 = 0,40 = 40% (4% seria 0,04).
+    - Erro: É falso. Para virar porcentagem, multiplique por 100: 0,4 × 100 = 40%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q088** (múltipla escolha, média, contextualizada, fonte: ia) Na malha (5 × 4), o espaço destacado R representa uma quadra. Escreva a área ocupada pela quadra como número decimal em relação à malha toda.
+    - Figura: malha_quadriculada
+    - A) 0,25 (por que está errada: 0,25 seria 5 de 20, não 6 de 20.)
+    - B) 0,3  **(correta)**
+    - C) 0,6 (por que está errada: 0,6 seria 12 de 20.)
+    - D) 0,7 (por que está errada: 0,7 é a área livre (14 de 20).)
+    - Acerto: Correto! R = 3 × 2 = 6; malha = 20 → (6/20) = (3/10) = 0,3.
+    - Erro: Área R = 6 de 20 quadradinhos. Divida 6 por 20: 0,3.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q089** (múltipla escolha, média, fonte: ia) Qual porcentagem representa o total pintado nas duas barras idênticas da figura?
+    - Figura: fracao_barra
+    - A) 62,5% (por que está errada: Dividiu 5 por 8 (somou os denominadores das duas barras).)
+    - B) 105% (por que está errada: Somou 100% + 5% em vez de 100% + 25%.)
+    - C) 125%  **(correta)**
+    - D) 150% (por que está errada: 150% equivaleria a 6 quartos.)
+    - Acerto: Correto! (5/4) = 1,25 = 125%.
+    - Erro: 1 barra inteira = 100% e 1 quarto = 25%: 100% + 25% = 125%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q090** (múltipla escolha, média, fonte: ia) Na reta numérica, o intervalo entre 0 e 1 está dividido em 5 partes iguais. Qual porcentagem corresponde ao ponto D?
+    - Figura: reta_numerica
+    - A) 40% (por que está errada: 40% é a 2ª marca (0,4).)
+    - B) 60% (por que está errada: 60% é a 3ª marca (0,6).)
+    - C) 75% (por que está errada: 75% é 3/4, não 4/5.)
+    - D) 80%  **(correta)**
+    - Acerto: Correto! D está em (4/5) = 0,8 = 80%.
+    - Erro: 4 partes de 5 = 4 × 20% = 80%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q091** (numérica, média, contextualizada, fonte: ia) A tabela mostra frações de desconto. Escreva o desconto da linha destacada na forma decimal.
+    - Figura: tabela
+    - Resposta: **0,125** (forma pedida: decimal)
+    - Erro previsto 0,15: Calculou 3/20 (linha Caderno) em vez de 1/8.
+    - Erro previsto 0,25: Calculou 1/4 (linha Livro) em vez de 1/8.
+    - Acerto: Correto! (1/8) = 1 ÷ 8 = 0,125.
+    - Erro: Na linha destacada (Mochila), divida 1 por 8: 0,125.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q092** (múltipla escolha, difícil, fonte: ia) A tabela compara conversões entre fração, decimal e porcentagem. Em qual linha há um ERRO?
+    - Figura: tabela
+    - A) Nenhuma linha está errada  **(correta)**
+    - B) Linha 1 (por que está errada: 3 ÷ 8 = 0,375 = 37,5% (correta).)
+    - C) Linha 2 (por que está errada: 5 ÷ 4 = 1,25 = 125% (correta).)
+    - D) Linha 3 (por que está errada: 3 ÷ 25 = 0,12 = 12% (correta).)
+    - Acerto: Correto! Todas as quatro linhas (3/8, 5/4, 3/25 e 7/20) estão convertidas corretamente.
+    - Erro: Confira cada divisão: 3÷8=0,375; 5÷4=1,25; 3÷25=0,12; 7÷20=0,35. Todas corretas!
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q093** (múltipla escolha, difícil, contextualizada, fonte: ia) Na malha (10 × 4), o triângulo T está destacado. Qual porcentagem da área total da malha é ocupada por T?
+    - Figura: malha_quadriculada
+    - A) 60% (por que está errada: Calculou base × altura (24) sem dividir por 2.)
+    - B) 30%  **(correta)**
+    - C) 40% (por que está errada: Usou área 16 em vez de 12.)
+    - D) 25% (por que está errada: Usou área 10 em vez de 12.)
+    - Acerto: Correto! Área de T = (8 × 3) ÷ 2 = 12; malha = 40 → (12/40) = 0,3 = 30%.
+    - Erro: Base = 8, altura = 3 → área T = 12. 12 ÷ 40 = 0,3 = 30%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q094** (numérica, difícil, contextualizada, fonte: ia) O gráfico mostra o número de medalhas conquistadas por cada escola. Escreva na forma decimal a parte das medalhas da Escola B em relação ao total.
+    - Figura: grafico_colunas
+    - Resposta: **0,35** (forma pedida: decimal)
+    - Erro previsto 0,25: Calculou a fração da Escola A (10/40).
+    - Erro previsto 0,54: Dividiu 14 pelas outras escolas (26).
+    - Acerto: Correto! Total = 40; Escola B = 14 → (14/40) = 0,35.
+    - Erro: Some as 4 colunas (40) e divida 14 por 40: 0,35.
     - Obs.: ____________________
 
 ### 9N1.4: Comparar e ordenar, reta numérica
@@ -4758,7 +5243,7 @@ Obs.: ____________________
 
 ### 9N1.11: Primos, múltiplos, divisores, fatoração
 
-41 questões (12 fáceis, 19 médias, 10 difíceis), 0 lição(ões).
+50 questões (21 fáceis, 19 médias, 10 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -5103,9 +5588,91 @@ Obs.: ____________________
     - Erro: Confira multiplicando: 2 × 3 × 5 = 30, não 60. Faltou um 2: 60 = 2 × 2 × 3 × 5.
     - Obs.: ____________________
 
+- [ ] **9N1.11_q092** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra quantos alunos participaram de quatro oficinas. Qual oficina teve um número PRIMO de participantes?
+    - Figura: tabela
+    - A) Arte (por que está errada: 15 = 3 × 5 (composto).)
+    - B) Música  **(correta)**
+    - C) Teatro (por que está errada: 21 = 3 × 7 (composto).)
+    - D) Dança (por que está errada: 25 = 5 × 5 (composto).)
+    - Acerto: Correto! 17 só é divisível por 1 e por 17 (número primo).
+    - Erro: Teste divisores: 15, 21 e 25 têm outros divisores; apenas 17 (Música) é primo.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q093** (múltipla escolha, fácil, fonte: ia) Observe os números destacados na tabela. Qual deles é múltiplo de 6?
+    - Figura: tabela
+    - A) A (14) (por que está errada: 14 não é divisível por 3.)
+    - B) B (20) (por que está errada: 20 não é divisível por 3.)
+    - C) C (24)  **(correta)**
+    - D) D (32) (por que está errada: 32 não é divisível por 3.)
+    - Acerto: Correto! 24 = 6 × 4, portanto 24 é múltiplo de 6.
+    - Erro: Para ser múltiplo de 6, o número deve ser par e divisível por 3: 24.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q094** (múltipla escolha, fácil, fonte: ia) O gráfico mostra a quantidade de livros em quatro caixas. Qual caixa contém um número de livros que é divisor de 36?
+    - Figura: grafico_colunas
+    - A) C1 (7) (por que está errada: 36 ÷ 7 não é exata.)
+    - B) C2 (8) (por que está errada: 36 ÷ 8 não é exata.)
+    - C) C3 (10) (por que está errada: 36 ÷ 10 não é exata.)
+    - D) C4 (12)  **(correta)**
+    - Acerto: Correto! 36 ÷ 12 = 3 (divisão exata), logo 12 é divisor de 36.
+    - Erro: Procure o número que divide 36 sem deixar resto: 36 ÷ 12 = 3 (C4).
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q095** (múltipla escolha, fácil, fonte: ia) A tabela apresenta decomposições em fatores primos. Qual linha corresponde ao número 18?
+    - Figura: tabela
+    - A) Linha 1  **(correta)**
+    - B) Linha 2 (por que está errada: Linha 2 não confere: 2² × 3 = 12.)
+    - C) Linha 3 (por que está errada: Linha 3 não confere: 2 × 5 = 10.)
+    - D) Linha 4 (por que está errada: Linha 4 não confere: 3 × 5 = 15.)
+    - Acerto: Correto! 2 × 3² = 2 × 9 = 18.
+    - Erro: Calcule o produto: 2 × 9 = 18 (Linha 1).
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q096** (múltipla escolha, fácil, contextualizada, fonte: ia) Na reta numérica, estão marcados quatro dias de coleta de lixo. Qual ponto representa um número primo?
+    - Figura: reta_numerica
+    - A) A (9) (por que está errada: A (9) não confere: 9 = 3 × 3.)
+    - B) B (11)  **(correta)**
+    - C) C (12) (por que está errada: 12 é par (composto).)
+    - D) D (14) (por que está errada: 14 é par (composto).)
+    - Acerto: Correto! O ponto B (11) tem apenas os divisores 1 e 11.
+    - Erro: Entre 9, 11, 12 e 14, apenas 11 (ponto B) é primo.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q097** (numérica, fácil, fonte: ia) Na malha (4 × 3), conte o total de quadradinhos. Quantos divisores positivos esse número tem ao todo? Escreva apenas o número.
+    - Figura: malha_quadriculada
+    - Resposta: **6** (forma pedida: decimal)
+    - Erro previsto 4: Esqueceu de contar 1 e o próprio 12.
+    - Erro previsto 12: Respondeu o total de quadradinhos em vez da quantidade de divisores.
+    - Acerto: Correto! Os divisores de 12 são 1, 2, 3, 4, 6 e 12 — total de 6 divisores.
+    - Erro: Total = 4 × 3 = 12. Liste seus divisores: {1, 2, 3, 4, 6, 12} → 6 divisores.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q098** (numérica, fácil, fonte: ia) Qual número natural corresponde à fatoração mostrada na linha destacada da tabela? Escreva apenas o número.
+    - Figura: tabela
+    - Resposta: **30** (forma pedida: decimal)
+    - Erro previsto 10: Somou os fatores (2 + 3 + 5) em vez de multiplicar.
+    - Erro previsto 28: Calculou a linha Y em vez da linha destacada (X).
+    - Acerto: Correto! 2 × 3 × 5 = 30.
+    - Erro: Multiplique os fatores da linha destacada (X): 2 × 3 = 6; 6 × 5 = 30.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q099** (verdadeiro ou falso, fácil, fonte: ia) O total de quadradinhos da malha (5 × 5) é um número primo.
+    - Figura: malha_quadriculada
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! 5 × 5 = 25, que é divisível por 1, 5 e 25 (composto).
+    - Erro: É falso. 25 é múltiplo de 5 (5 × 5), portanto é um número composto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q100** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) De acordo com o gráfico, a quantidade de pontos da equipe B é um múltiplo de 5.
+    - Figura: grafico_colunas
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! A equipe B fez 25 pontos, e 25 = 5 × 5 (múltiplo de 5).
+    - Erro: É verdadeiro. 25 termina em 5 e divide exatamente por 5.
+    - Obs.: ____________________
+
 ### 9N2.4: Problemas de MMC e MDC
 
-20 questões (6 fáceis, 9 médias, 5 difíceis), 0 lição(ões).
+48 questões (24 fáceis, 14 médias, 10 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -5275,11 +5842,269 @@ Obs.: ____________________
     - Erro: É falso. Ao simplificar 2x + 6 = 2x + 5, chegamos a 6 = 5, o que mostra que a equação é impossível (não tem solução).
     - Obs.: ____________________
 
+- [ ] **9N2.4_q071** (múltipla escolha, fácil, contextualizada, fonte: ia) Na tabela, estão registrados os horários de saída de dois ônibus a partir das 8h. Qual é o intervalo de tempo (MMC) até eles saírem juntos novamente?
+    - Figura: tabela
+    - A) 12 min  **(correta)**
+    - B) 10 min (por que está errada: Somou 4 + 6 em vez de calcular o MMC.)
+    - C) 24 min (por que está errada: Calculou 4 × 6, que é múltiplo comum mas não o mínimo.)
+    - D) 2 min (por que está errada: Calculou o MDC (2) em vez do MMC (12).)
+    - Acerto: Correto! Múltiplos de 4: 4, 8, 12...; de 6: 6, 12... → MMC(4, 6) = 12 min.
+    - Erro: Encontre o menor múltiplo comum entre 4 e 6: 12 min.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q072** (múltipla escolha, fácil, fonte: ia) Observe os múltiplos marcados na reta numérica. Qual número é múltiplo comum de 2 e 3?
+    - Figura: reta_numerica
+    - A) A (4) (por que está errada: 4 não é múltiplo de 3.)
+    - B) B (6)  **(correta)**
+    - C) C (9) (por que está errada: 9 não é múltiplo de 2.)
+    - D) Nenhum (por que está errada: 6 é múltiplo de ambos.)
+    - Acerto: Correto! 6 é divisível por 2 (6÷2=3) e por 3 (6÷3=2).
+    - Erro: Procure o ponto divisível por 2 e por 3 ao mesmo tempo: B (6).
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q073** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra quantas frutas serão divididas em cestas iguais, sem sobra. Qual é o MAIOR número de cestas possíveis (MDC)?
+    - Figura: tabela
+    - A) 2 (por que está errada: 2 divide 8 e 12, mas não é o maior.)
+    - B) 3 (por que está errada: 3 não confere: 3 não divide 8.)
+    - C) 4  **(correta)**
+    - D) 24 (por que está errada: 24 é o MMC, não o MDC.)
+    - Acerto: Correto! Os divisores comuns de 8 e 12 são 1, 2 e 4 → MDC(8, 12) = 4 cestas.
+    - Erro: Liste divisores: D(8)={1,2,4,8}, D(12)={1,2,3,4,6,12}. O maior comum é 4.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q074** (múltipla escolha, fácil, fonte: ia) O gráfico mostra a quantidade de alunos em duas turmas. Queremos formar grupos iguais em cada turma, sem sobras, com o maior número possível de alunos por grupo. Quantos alunos terá cada grupo?
+    - Figura: grafico_colunas
+    - A) 2 (por que está errada: 2 não confere: 2 não divide 15.)
+    - B) 3 (por que está errada: 3 não confere: 3 não divide 10.)
+    - C) 30 (por que está errada: 30 é o MMC, não o MDC.)
+    - D) 5  **(correta)**
+    - Acerto: Correto! MDC(10, 15) = 5 alunos por grupo.
+    - Erro: Encontre o maior divisor comum de 10 e 15: 5.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q075** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha (6 × 4), cada quadradinho representa uma lajota. Se um corredor tem comprimento igual a um divisor de 24, qual das medidas abaixo é possível?
+    - Figura: malha_quadriculada
+    - A) 8  **(correta)**
+    - B) 5 (por que está errada: 24 ÷ 5 não é exata.)
+    - C) 7 (por que está errada: 24 ÷ 7 não é exata.)
+    - D) 9 (por que está errada: 24 ÷ 9 não é exata.)
+    - Acerto: Correto! 24 ÷ 8 = 3, logo 8 é divisor de 24.
+    - Erro: Total de lajotas = 6 × 4 = 24. O único divisor nas opções é 8.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q076** (múltipla escolha, fácil, contextualizada, fonte: ia) Na tabela, um alarme toca a cada 3 minutos e outro a cada 5 minutos. Depois de quantos minutos eles tocarão juntos?
+    - Figura: tabela
+    - A) 8 min (por que está errada: 8 min não confere: somou 3 + 5.)
+    - B) 15 min  **(correta)**
+    - C) 10 min (por que está errada: 10 não é múltiplo de 3.)
+    - D) 1 min (por que está errada: 1 é o MDC, não o MMC.)
+    - Acerto: Correto! Como 3 e 5 são primos entre si, MMC(3, 5) = 3 × 5 = 15 min.
+    - Erro: Calcule o MMC de 3 e 5: 3 × 5 = 15 min.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q077** (múltipla escolha, fácil, fonte: ia) A barra representa 12 blocos iguais. Qual número abaixo NÃO é um divisor de 12?
+    - Figura: fracao_barra
+    - A) 3 (por que está errada: 3 não confere: 12 ÷ 3 = 4.)
+    - B) 4 (por que está errada: 4 não confere: 12 ÷ 4 = 3.)
+    - C) 5  **(correta)**
+    - D) 6 (por que está errada: 6 não confere: 12 ÷ 6 = 2.)
+    - Acerto: Correto! 12 ÷ 5 deixa resto 2, portanto 5 não é divisor de 12.
+    - Erro: Divisores de 12: 1, 2, 3, 4, 6 e 12. O único que não divide é 5.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q078** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico mostra a quantidade de doces em dois potes. Qual é o maior número de pacotinhos iguais que podemos montar com os dois potes, sem sobrar nenhum doce?
+    - Figura: grafico_colunas
+    - A) 2 (por que está errada: 2 é divisor comum, mas não o maior.)
+    - B) 3 (por que está errada: 3 é divisor comum, mas não o maior.)
+    - C) 4 (por que está errada: 4 não confere: 4 não divide 18.)
+    - D) 6  **(correta)**
+    - Acerto: Correto! MDC(12, 18) = 6 pacotinhos.
+    - Erro: Divisores comuns de 12 e 18: 1, 2, 3, 6. O maior é 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q079** (numérica, fácil, fonte: ia) Observe os dois valores na tabela. Qual é o MMC(4, 10)? Escreva apenas o número.
+    - Figura: tabela
+    - Resposta: **20** (forma pedida: decimal)
+    - Erro previsto 40: Multiplicou 4 × 10 sem dividir pelo MDC (2).
+    - Erro previsto 2: Calculou o MDC em vez do MMC.
+    - Acerto: Correto! Múltiplos de 10: 10, 20... e 20 é múltiplo de 4 → MMC(4, 10) = 20.
+    - Erro: O menor múltiplo comum de 4 e 10 é 20.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q080** (numérica, fácil, fonte: ia) Qual é o MDC entre as quantidades mostradas no gráfico? Escreva apenas o número.
+    - Figura: grafico_colunas
+    - Resposta: **3** (forma pedida: decimal)
+    - Erro previsto 45: Calculou o MMC em vez do MDC.
+    - Erro previsto 1: Não encontrou o divisor comum 3.
+    - Acerto: Correto! Os divisores comuns de 9 e 15 são 1 e 3 → MDC = 3.
+    - Erro: D(9)={1,3,9} e D(15)={1,3,5,15}. O maior comum é 3.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q081** (numérica, fácil, contextualizada, fonte: ia) Na reta numérica, estão marcados o intervalo de rega de duas plantas (2 e 7 dias). Em quantos dias as duas serão regadas juntas novamente? Escreva apenas o número.
+    - Figura: reta_numerica
+    - Resposta: **14** (forma pedida: decimal)
+    - Erro previsto 9: Somou 2 + 7.
+    - Erro previsto 1: Calculou o MDC.
+    - Acerto: Correto! MMC(2, 7) = 2 × 7 = 14 dias.
+    - Erro: 2 e 7 são primos entre si: 2 × 7 = 14 dias.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q082** (verdadeiro ou falso, fácil, fonte: ia) Na tabela, o MMC dos dois números indicados é 12.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! MMC(3, 4) = 12.
+    - Erro: É verdadeiro. Como 3 e 4 não têm divisor comum além de 1, MMC = 3 × 4 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q083** (verdadeiro ou falso, fácil, fonte: ia) O total de quadradinhos da malha (5 × 3) é divisível por 2.
+    - Figura: malha_quadriculada
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! 5 × 3 = 15 é ímpar, portanto não é divisível por 2.
+    - Erro: É falso. 15 não é par; seus divisores são 1, 3, 5 e 15.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q084** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Com as 8 fatias mostradas na figura, é possível dividir igualmente entre 4 amigos sem sobrar fatias.
+    - Figura: fracao_pizza
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 4 é divisor de 8 (cada amigo recebe 2 fatias).
+    - Erro: É verdadeiro. 8 ÷ 4 = 2 sem resto.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q085** (múltipla escolha, fácil, fonte: ia) Qual é o menor múltiplo comum de 5 e 10?
+    - A) 10  **(correta)**
+    - B) 5 (por que está errada: 5 não confere: 5 é o MDC.)
+    - C) 15 (por que está errada: 15 não é múltiplo de 10.)
+    - D) 50 (por que está errada: 50 é múltiplo comum, mas não o menor.)
+    - Acerto: Correto! Como 10 já é múltiplo de 5, MMC(5, 10) = 10.
+    - Erro: Múltiplos de 5: 5, 10...; de 10: 10... → menor comum é 10.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q086** (múltipla escolha, fácil, contextualizada, fonte: ia) Um professor quer dividir 18 cadernos igualmente entre seus alunos, sem sobra. Qual número de alunos NÃO é possível?
+    - A) 3 (por que está errada: 3 não confere: 18 ÷ 3 = 6.)
+    - B) 4  **(correta)**
+    - C) 6 (por que está errada: 6 não confere: 18 ÷ 6 = 3.)
+    - D) 9 (por que está errada: 9 não confere: 18 ÷ 9 = 2.)
+    - Acerto: Correto! 18 ÷ 4 não é exata (sobram 2 cadernos).
+    - Erro: Procure o número que não divide 18: 4.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q087** (numérica, fácil, fonte: ia) Qual é o MDC de 14 e 21? Escreva apenas o número.
+    - Resposta: **7** (forma pedida: decimal)
+    - Erro previsto 42: Calculou o MMC em vez do MDC.
+    - Erro previsto 1: Não identificou o fator 7.
+    - Acerto: Correto! 14 = 2 × 7 e 21 = 3 × 7 → MDC = 7.
+    - Erro: O maior número que divide 14 e 21 é 7.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q088** (numérica, fácil, fonte: ia) Escreva o menor múltiplo positivo de 9 que seja maior que 20.
+    - Resposta: **27** (forma pedida: decimal)
+    - Erro previsto 18: 18 é menor que 20.
+    - Erro previsto 36: 36 não é o menor múltiplo acima de 20.
+    - Acerto: Correto! Múltiplos de 9: 9, 18, 27... → o primeiro maior que 20 é 27.
+    - Erro: 9 × 2 = 18 (menor que 20); 9 × 3 = 27 (maior que 20).
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q089** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra a frequência de manutenção de três máquinas. Se todas passaram por manutenção hoje, daqui a quantos dias passarão juntas novamente?
+    - Figura: tabela
+    - A) 6 dias (por que está errada: 6 não é múltiplo de 4 nem de 12.)
+    - B) 24 dias (por que está errada: 24 é múltiplo comum, mas não o mínimo.)
+    - C) 12 dias  **(correta)**
+    - D) 22 dias (por que está errada: Somou os intervalos.)
+    - Acerto: Correto! Como 12 já é múltiplo de 4 e de 6, MMC(4, 6, 12) = 12 dias.
+    - Erro: Verifique se o maior (12) é divisível pelos outros: sim! MMC = 12 dias.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q090** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico indica a quantidade de lápis, canetas e borrachas para kits escolares idênticos (sem sobras). Qual é o MAIOR número de kits que podem ser feitos?
+    - Figura: grafico_colunas
+    - A) 2 (por que está errada: 2 não é o maior divisor.)
+    - B) 3 (por que está errada: 3 não é o maior divisor.)
+    - C) 12 (por que está errada: 12 não divide 18 nem 30.)
+    - D) 6  **(correta)**
+    - Acerto: Correto! MDC(24, 18, 30) = 6 kits.
+    - Erro: Todos são divisíveis por 6 (24=6×4, 18=6×3, 30=6×5) → 6 kits.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q091** (múltipla escolha, média, contextualizada, fonte: ia) Na malha, cada lado de quadradinho vale 1 m. Queremos revestir uma sala de 6 m × 4 m com placas quadradas do MAIOR tamanho inteiro possível (sem cortes). Qual deve ser o lado da placa?
+    - Figura: malha_quadriculada
+    - A) 2 m  **(correta)**
+    - B) 1 m (por que está errada: 1 m serve, mas não é o maior.)
+    - C) 3 m (por que está errada: 3 m não confere: 3 não divide 4.)
+    - D) 4 m (por que está errada: 4 m não confere: 4 não divide 6.)
+    - Acerto: Correto! MDC(6, 4) = 2 m.
+    - Erro: Calcule o MDC das dimensões da sala (6 e 4): 2 m.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q092** (numérica, média, contextualizada, fonte: ia) A tabela mostra dois comprimentos de fita (em cm). Eles serão cortados em pedaços iguais de maior tamanho possível, sem sobras. Qual será o comprimento de cada pedaço (em cm)?
+    - Figura: tabela
+    - Resposta: **4** (forma pedida: decimal)
+    - Erro previsto 2: Não encontrou o maior divisor comum (4).
+    - Erro previsto 160: Calculou o MMC em vez do MDC.
+    - Acerto: Correto! MDC(20, 32) = 4 cm.
+    - Erro: 20 = 4 × 5 e 32 = 4 × 8 → maior divisor comum é 4 cm.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q093** (numérica, média, fonte: ia) Na reta numérica, estão marcados os valores 6 e 8. Calcule o MMC(6, 8) e escreva apenas o número.
+    - Figura: reta_numerica
+    - Resposta: **24** (forma pedida: decimal)
+    - Erro previsto 48: Multiplicou 6 × 8 sem dividir pelo MDC (2).
+    - Erro previsto 2: Calculou o MDC em vez do MMC.
+    - Acerto: Correto! Múltiplos de 8: 8, 16, 24... (24 também é múltiplo de 6) → MMC = 24.
+    - Erro: MMC(6, 8) = (6 × 8) ÷ MDC(6, 8) = 48 ÷ 2 = 24.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q094** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela mostra os tempos (em s) de três sinais luminosos. Se piscaram juntos às 10h00min00s, em qual horário piscarão juntos pela próxima vez?
+    - Figura: tabela
+    - A) 10h00min30s (por que está errada: 30 não é múltiplo de 12.)
+    - B) 10h01min00s  **(correta)**
+    - C) 10h01min30s (por que está errada: 90 não é múltiplo de 12.)
+    - D) 10h02min00s (por que está errada: 120 é múltiplo comum, mas não o mínimo.)
+    - Acerto: Correto! MMC(10, 12, 15) = 60 s = 1 minuto → 10h01min00s.
+    - Erro: Fatorando: 10=2×5, 12=2²×3, 15=3×5 → MMC = 2²×3×5 = 60 s (1 min).
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q095** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela indica o número de peças em três caixas. Todas serão guardadas em pacotes iguais com o maior número possível de peças por pacote (MDC). Quantos PACOTES serão formados ao todo?
+    - Figura: tabela
+    - A) 12 (por que está errada: 12 é o tamanho de cada pacote (MDC), não o total de pacotes.)
+    - B) 8 (por que está errada: Esqueceu parte das peças ao dividir.)
+    - C) 10  **(correta)**
+    - D) 15 (por que está errada: Errou a soma dos quocientes.)
+    - Acerto: Correto! MDC(24,36,60) = 12 peças/pacote; pacotes = 2 + 3 + 5 = 10.
+    - Erro: Divida cada caixa pelo MDC (12): 24÷12=2, 36÷12=3, 60÷12=5 → total 10 pacotes.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q096** (múltipla escolha, difícil, contextualizada, fonte: ia) No plano cartesiano do pátio, uma lajota cobre cada quadradinho de 1 × 1. O retângulo destacado mede 6 × 4. Usando lajotas quadradas inteiras de lado 2, quantas lajotas cobrirão o retângulo?
+    - Figura: malha_quadriculada
+    - A) 4 (por que está errada: Subestimou a cobertura.)
+    - B) 12 (por que está errada: Dividiu área por 2 em vez de por 4.)
+    - C) 24 (por que está errada: Usou lajotas 1×1 em vez de 2×2.)
+    - D) 6  **(correta)**
+    - Acerto: Correto! Área do pátio = 24 m²; cada lajota 2×2 = 4 m² → 24 ÷ 4 = 6 lajotas.
+    - Erro: Divida cada lado por 2: (6÷2) × (4÷2) = 3 × 2 = 6 lajotas.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q097** (numérica, difícil, fonte: ia) Calcule a soma MMC(6, 9) + MDC(6, 9) usando os dois valores mostrados no gráfico. Escreva apenas o número.
+    - Figura: grafico_colunas
+    - Resposta: **21** (forma pedida: decimal)
+    - Erro previsto 18: Esqueceu de somar o MDC (3).
+    - Erro previsto 15: Somou apenas 6 + 9.
+    - Acerto: Correto! MMC(6, 9) = 18 e MDC(6, 9) = 3; 18 + 3 = 21.
+    - Erro: Calcule MMC = 18 e MDC = 3. Somando: 18 + 3 = 21.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q098** (numérica, difícil, contextualizada, fonte: ia) A tabela mostra as quantidades de água e suco em galões. Para encher garrafas iguais com a MAIOR capacidade inteira possível (MDC), quantos litros terá cada garrafa?
+    - Figura: tabela
+    - Resposta: **15** (forma pedida: decimal)
+    - Erro previsto 5: Usou um divisor comum menor (5) em vez do maior (15).
+    - Erro previsto 180: Calculou o MMC em vez do MDC.
+    - Acerto: Correto! 45 = 3 × 15 e 60 = 4 × 15 → MDC(45, 60) = 15 litros.
+    - Erro: Fatore: 45 = 3²×5 e 60 = 2²×3×5 → MDC = 3×5 = 15.
+    - Obs.: ____________________
+
 ## 2º bimestre
 
 ### 9N1.3: Identificar racionais e irracionais
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9N1.3_l01: Números racionais e irracionais
 
@@ -5426,9 +6251,317 @@ Obs.: ____________________
     - Erro: A afirmação é falsa. Contraexemplo: (3 + √2) + (3 − √2) = 6, que é racional.
     - Obs.: ____________________
 
+- [ ] **9N1.3_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Observe a tabela com medições feitas por alunos. Qual medição corresponde a um número irracional?
+    - Figura: tabela
+    - A) A (por que está errada: 0,75 é decimal exato, logo racional.)
+    - B) B (por que está errada: 2/5 é fração de inteiros, logo racional.)
+    - C) C  **(correta)**
+    - D) D (por que está errada: √9 = 3, que é inteiro e racional.)
+    - Acerto: Correto! √2 não tem raiz exata e é irracional.
+    - Erro: Apenas √2 (medição C) é decimal infinito não periódico, portanto irracional.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q052** (múltipla escolha, fácil, fonte: ia) Na reta numérica, o ponto P representa um número irracional entre 1 e 2. Qual número pode ser P?
+    - Figura: reta_numerica
+    - A) 1,5 (por que está errada: 1,5 = 3/2 é racional.)
+    - B) √2  **(correta)**
+    - C) √4 (por que está errada: √4 = 2, que é inteiro.)
+    - D) 1,25 (por que está errada: 1,25 = 5/4 é racional.)
+    - Acerto: Correto! √2 ≈ 1,414... é irracional e está entre 1 e 2.
+    - Erro: Entre as opções, somente √2 é irracional e fica entre 1 e 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) A malha mostra um quadrado de lado 1. Qual é a natureza da medida da diagonal desse quadrado (√2)?
+    - Figura: malha_quadriculada
+    - A) Natural (por que está errada: √2 não é um número inteiro positivo.)
+    - B) Inteira (por que está errada: √2 ≈ 1,414... não é inteiro.)
+    - C) Irracional  **(correta)**
+    - D) Racional (por que está errada: √2 não pode ser escrita como fração de inteiros.)
+    - Acerto: Correto! A diagonal do quadrado de lado 1 mede √2, um número irracional.
+    - Erro: Como 2 não é quadrado perfeito, √2 é irracional.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Observe o gráfico de setores com tipos de números listados em um cartaz. Qual porcentagem corresponde aos irracionais?
+    - Figura: grafico_setores
+    - A) 70% (por que está errada: 70% soma dois grupos racionais.)
+    - B) 30% (por que está errada: 30% refere-se aos inteiros.)
+    - C) 50% (por que está errada: 50% refere-se aos fracionários.)
+    - D) 20%  **(correta)**
+    - Acerto: Correto! O setor de irracionais corresponde a 20% do total.
+    - Erro: Lendo diretamente no gráfico, o grupo Irracionais ocupa 20%.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q055** (múltipla escolha, fácil, fonte: ia) Na reta numérica, o ponto A está próximo de 3,14 e representa uma constante irracional famosa. Que número é esse?
+    - Figura: reta_numerica
+    - A) π  **(correta)**
+    - B) 3,14 (por que está errada: 3,14 é apenas uma aproximação racional.)
+    - C) 22/7 (por que está errada: 22/7 é uma fração racional.)
+    - D) √9 (por que está errada: √9 não confere: √9 = 3.)
+    - Acerto: Correto! O número π ≈ 3,14159... é irracional.
+    - Erro: A constante irracional próxima de 3,14 é π (pi).
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q056** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra 4 raízes quadradas. Quantas delas representam números racionais?
+    - Figura: tabela
+    - A) 1 (por que está errada: √4, √16 e √25 são todas racionais.)
+    - B) 3  **(correta)**
+    - C) 2 (por que está errada: São três raízes exatas.)
+    - D) 4 (por que está errada: √10 não tem raiz exata.)
+    - Acerto: Correto! √4 = 2, √16 = 4 e √25 = 5 são racionais (3 no total).
+    - Erro: Apenas √10 é irracional; as outras 3 são exatas.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q057** (numérica, fácil, fonte: ia) Qual é o único número inteiro positivo entre 1 e 4 cujo valor da raiz quadrada aparece pintado na barra (metade de 2 inteiros)?
+    - Figura: fracao_barra
+    - Resposta: **1**
+    - Erro previsto 2: Leu 2 em vez de calcular a fração 1/2.
+    - Acerto: Correto! A parte pintada é 1 parte de 2.
+    - Erro: A barra mostra 1 parte pintada (metade), e √1 = 1 é racional.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q058** (verdadeiro ou falso, fácil, fonte: ia) A fração representada na figura (3 partes de 4) é um número racional.
+    - Figura: fracao_pizza
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Toda fração de inteiros com denominador diferente de zero é racional.
+    - Erro: 3/4 = 0,75 é um número racional.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q059** (verdadeiro ou falso, fácil, fonte: ia) O número destacado em vermelho na tabela (√7) é um número racional.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! Como 7 não é quadrado perfeito, √7 é irracional.
+    - Erro: √7 tem representação decimal infinita e não periódica, logo é irracional.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra quantos números racionais cada equipe encontrou. Qual equipe encontrou mais racionais?
+    - Figura: grafico_colunas
+    - A) Equipe A (por que está errada: Equipe A encontrou 6.)
+    - B) Equipe B (por que está errada: Equipe B encontrou 4.)
+    - C) Equipe D  **(correta)**
+    - D) Equipe C (por que está errada: Equipe C encontrou 7.)
+    - Acerto: Correto! A Equipe D encontrou 9 números racionais.
+    - Erro: A maior coluna pertence à Equipe D (9).
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q061** (múltipla escolha, fácil, fonte: ia) Qual dos números abaixo é racional?
+    - A) √3 (por que está errada: √3 não confere: √3 é irracional.)
+    - B) √5 (por que está errada: √5 não confere: √5 é irracional.)
+    - C) π (por que está errada: π não confere: π é irracional.)
+    - D) 0,333...  **(correta)**
+    - Acerto: Correto! Toda dízima periódica (0,333... = 1/3) é racional.
+    - Erro: 0,333... pode ser escrita como fração (1/3), logo é racional.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q062** (múltipla escolha, fácil, fonte: ia) Qual alternativa contém um número irracional?
+    - A) √11  **(correta)**
+    - B) √36 (por que está errada: √36 = 6 (racional).)
+    - C) 1,75 (por que está errada: 1,75 = 7/4 (racional).)
+    - D) −8 (por que está errada: −8 é inteiro (racional).)
+    - Acerto: Correto! 11 não é quadrado perfeito, logo √11 é irracional.
+    - Erro: Somente √11 não é racional.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q063** (múltipla escolha, fácil, fonte: ia) Todo número natural é também um número:
+    - A) irracional (por que está errada: Naturais não são irracionais.)
+    - B) racional  **(correta)**
+    - C) não real (por que está errada: Naturais pertencem aos reais.)
+    - D) dízima infinita não periódica (por que está errada: Naturais são exatos.)
+    - Acerto: Correto! Todo natural pode ser escrito como fração de denominador 1.
+    - Erro: O conjunto dos naturais está contido nos inteiros e nos racionais.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q064** (múltipla escolha, fácil, fonte: ia) Qual das raízes abaixo resulta em um número racional?
+    - A) √2 (por que está errada: √2 não confere: √2 é irracional.)
+    - B) √6 (por que está errada: √6 não confere: √6 é irracional.)
+    - C) √49  **(correta)**
+    - D) √8 (por que está errada: √8 não confere: √8 é irracional.)
+    - Acerto: Correto! √49 = 7, que é inteiro e racional.
+    - Erro: 49 é quadrado perfeito (7 × 7 = 49).
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Um ciclista percorreu (5/2) km. Esse valor pertence ao conjunto dos números:
+    - A) apenas naturais (por que está errada: 5/2 = 2,5 não é natural.)
+    - B) apenas inteiros negativos (por que está errada: É positivo e não inteiro.)
+    - C) irracionais (por que está errada: 5/2 é fração exata.)
+    - D) racionais  **(correta)**
+    - Acerto: Correto! 5/2 = 2,5 é um número racional.
+    - Erro: Qualquer razão entre inteiros (com denominador ≠ 0) é racional.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q066** (numérica, fácil, fonte: ia) Qual é o valor de √64?
+    - Resposta: **8**
+    - Erro previsto 32: Dividiu 64 por 2 em vez de extrair a raiz.
+    - Acerto: Correto! 8 × 8 = 64.
+    - Erro: √64 = 8, um número natural e racional.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q067** (numérica, fácil, fonte: ia) Qual é a forma decimal de (3/4)? Use vírgula.
+    - Resposta: **0,75** (forma pedida: decimal)
+    - Erro previsto 0,34: Juntou os algarismos sem dividir.
+    - Acerto: Correto! 3 ÷ 4 = 0,75.
+    - Erro: Dividindo 3 por 4 obtemos 0,75 (decimal exato, racional).
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q068** (verdadeiro ou falso, fácil, fonte: ia) O número 0,123456789... (sem período que se repete) é um número racional.
+    - Gabarito: **falso**
+    - Acerto: Correto! Sem repetição periódica e infinito, é irracional.
+    - Erro: Dízimas infinitas não periódicas são irracionais.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q069** (verdadeiro ou falso, fácil, fonte: ia) A dízima periódica 0,777... é um número racional.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 0,777... = 7/9, logo é racional.
+    - Erro: Toda dízima periódica pode ser escrita como fração (7/9).
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q070** (múltipla escolha, fácil, fonte: ia) Qual é o menor número quadrado perfeito maior que 20?
+    - A) 25  **(correta)**
+    - B) 24 (por que está errada: 24 não confere: √24 não é exata.)
+    - C) 21 (por que está errada: 21 não confere: √21 não é exata.)
+    - D) 36 (por que está errada: 36 é maior que 25.)
+    - Acerto: Correto! 5² = 25, e √25 = 5 é racional.
+    - Erro: O próximo quadrado perfeito após 16 (4²) é 25 (5²).
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q071** (múltipla escolha, média, contextualizada, fonte: ia) Na reta numérica, o ponto B indica √5. Entre quais dois inteiros consecutivos √5 está localizado?
+    - Figura: reta_numerica
+    - A) 1 e 2 (por que está errada: 2² = 4  2.)
+    - B) 2 e 3  **(correta)**
+    - C) 3 e 4 (por que está errada: 3² = 9 > 5, então √5 < 3.)
+    - D) 4 e 5 (por que está errada: 4 e 5 não confere: 4² = 16 > 5.)
+    - Acerto: Correto! Como 4 < 5 < 9, temos 2 < √5 < 3.
+    - Erro: √4 = 2 e √9 = 3, logo √5 ≈ 2,236 está entre 2 e 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q072** (múltipla escolha, média, contextualizada, fonte: ia) Observe a tabela com quatro números. Qual par é formado apenas por números irracionais?
+    - Figura: tabela
+    - A) A e B (por que está errada: B = √16 = 4 é racional.)
+    - B) B e D (por que está errada: B e D são ambos racionais.)
+    - C) A e C  **(correta)**
+    - D) C e D (por que está errada: D = 0,666... é racional.)
+    - Acerto: Correto! A (√3) e C (π) são ambos irracionais.
+    - Erro: Apenas √3 e π não podem ser escritos como fração de inteiros.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q073** (múltipla escolha, média, contextualizada, fonte: ia) Na malha, o retângulo R tem lados 2 e 3. A medida da sua diagonal é √13. Esse valor está mais próximo de qual número inteiro?
+    - Figura: malha_quadriculada
+    - A) 3 (por que está errada: 3² = 9 (distância 4 de 13).)
+    - B) 6 (por que está errada: 6 não confere: 6² = 36.)
+    - C) 5 (por que está errada: 5² = 25 (muito longe).)
+    - D) 4  **(correta)**
+    - Acerto: Correto! 4² = 16 está a 3 de 13, enquanto 3² = 9 está a 4. Logo √13 ≈ 3,61 é mais próximo de 4.
+    - Erro: Como √13 ≈ 3,61, o inteiro mais próximo é 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q074** (numérica, média, fonte: ia) Qual é a parte inteira (inteiro imediatamente menor) do número irracional √18 marcado na reta?
+    - Figura: reta_numerica
+    - Resposta: **4**
+    - Erro previsto 5: Usou o inteiro maior (√25 = 5).
+    - Acerto: Correto! 4² = 16 < 18 < 25 = 5², então √18 ≈ 4,24.
+    - Erro: Como 16 < 18 < 25, a parte inteira de √18 é 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q075** (múltipla escolha, média, contextualizada, fonte: ia) Um professor montou o gráfico de colunas com o número de acertos ao classificar racionais e irracionais. Qual foi a diferença entre a maior e a menor pontuação?
+    - Figura: grafico_colunas
+    - A) 4  **(correta)**
+    - B) 3 (por que está errada: 9 − 6 = 3, mas a menor é 5.)
+    - C) 5 (por que está errada: 10 − 5 = 5, mas a maior é 9.)
+    - D) 6 (por que está errada: Erro de subtração.)
+    - Acerto: Correto! Maior = 9 (Turma B) e menor = 5 (Turma C); 9 − 5 = 4.
+    - Erro: Subtraímos a menor barra (5) da maior barra (9): 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q076** (verdadeiro ou falso, média, fonte: ia) A soma √4 + √1, representada no ponto da reta em 3, é um número irracional.
+    - Figura: reta_numerica
+    - Gabarito: **falso**
+    - Acerto: Correto! √4 + √1 = 2 + 1 = 3, que é natural e racional.
+    - Erro: Ambas as raízes são exatas, logo a soma (3) é racional.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra 4 operações com raízes. Qual delas resulta em um número racional?
+    - Figura: tabela
+    - A) √2 + √2 (por que está errada: √2 + √2 não confere: 2√2 é irracional.)
+    - B) √2 × √8  **(correta)**
+    - C) √3 × √2 (por que está errada: √3 × √2 não confere: √6 é irracional.)
+    - D) √5 + √5 (por que está errada: √5 + √5 não confere: 2√5 é irracional.)
+    - Acerto: Correto! √2 × √8 = √16 = 4, que é racional.
+    - Erro: Multiplicando os radicandos: 2 × 8 = 16 e √16 = 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q078** (numérica, média, contextualizada, fonte: ia) Em um teste com 20 itens (tabela), quantos itens do total correspondem a números irracionais se eles são 25%?
+    - Figura: grafico_setores
+    - Resposta: **5**
+    - Erro previsto 4: Dividiu 20 por 5 em vez de 4.
+    - Acerto: Correto! 25% de 20 = 20 ÷ 4 = 5 itens.
+    - Erro: 25% equivale a 1/4; 1/4 de 20 é 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q079** (múltipla escolha, média, fonte: ia) Na reta, o ponto M representa −√10. Qual das afirmações é verdadeira?
+    - Figura: reta_numerica
+    - A) M está em −5 (por que está errada: M está em −5 não confere: 5² = 25 ≠ 10.)
+    - B) M está entre −3 e −2 (por que está errada: 3² = 9 < 10, então −√10 < −3.)
+    - C) M está entre −4 e −3  **(correta)**
+    - D) M é racional (por que está errada: 10 não é quadrado perfeito.)
+    - Acerto: Correto! Como 3 < √10 < 4, multiplicando por −1 temos −4 < −√10 < −3.
+    - Erro: √10 ≈ 3,16, logo −√10 ≈ −3,16 está entre −4 e −3.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) Na malha de lado unitário, o quadrado A tem área 5. Qual afirmação sobre o lado L = √5 desse quadrado é correta?
+    - Figura: malha_quadriculada
+    - A) L é exatamente 2,5 (por que está errada: L é exatamente 2,5 não confere: 2,5² = 6,25 ≠ 5.)
+    - B) L é racional entre 2 e 3 (por que está errada: 5 não é quadrado perfeito.)
+    - C) L é irracional entre 2,4 e 2,5 (por que está errada: L é irracional entre 2,4 e 2,5 não confere: 2,4² = 5,76 > 5.)
+    - D) L é irracional entre 2,2 e 2,3  **(correta)**
+    - Acerto: Correto! 2,2² = 4,84 e 2,3² = 5,29, então 2,2 < √5 < 2,3.
+    - Erro: Como 4,84 < 5 < 5,29, √5 é irracional e fica entre 2,2 e 2,3.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Observe a tabela de aproximações sucessivas de √10. Qual aproximação com 1 casa decimal está mais próxima de √10?
+    - Figura: tabela
+    - A) 3,2  **(correta)**
+    - B) 3,1 (por que está errada: 3,1² = 9,61 (erro 0,39).)
+    - C) 3,0 (por que está errada: 3,0² = 9,00 (erro 1,00).)
+    - D) 3,3 (por que está errada: 3,3² = 10,89 (erro 0,89).)
+    - Acerto: Correto! 3,2² = 10,24 tem erro de apenas 0,24, menor que 0,39 de 3,1².
+    - Erro: Comparando os erros: |10 − 9,61| = 0,39 e |10 − 10,24| = 0,24; logo 3,2 é mais próxima.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q082** (numérica, difícil, fonte: ia) Qual é o menor número natural n maior que 1 que torna o produto √3 × √n (comparado na reta) um número racional inteiro?
+    - Figura: reta_numerica
+    - Resposta: **3**
+    - Erro previsto 9: Escolheu um quadrado perfeito em vez do menor n que completa o par.
+    - Acerto: Correto! √3 × √3 = √9 = 3.
+    - Erro: O menor n > 1 para formar quadrado perfeito com 3 é 3 (pois 3 × 3 = 9).
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela mostra 4 números reais. Ordenando do menor para o maior, qual é o segundo número da sequência?
+    - Figura: tabela
+    - A) −√5 (por que está errada: −√5 ≈ −2,24 é o menor (1º).)
+    - B) −2  **(correta)**
+    - C) √2 (por que está errada: √2 não confere: √2 ≈ 1,41 é o 3º.)
+    - D) 1,5 (por que está errada: 1,5 é o maior (4º).)
+    - Acerto: Correto! Ordem crescente: −√5 (≈ −2,24) < −2 < √2 (≈ 1,41) < 1,5.
+    - Erro: Como √5 > 2, temos −√5 < −2; assim o 2º número é −2.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q084** (numérica, difícil, contextualizada, fonte: ia) Uma pista circular tem raio 1 m e comprimento C = 2π. Usando a aproximação π ≈ 3,14 mostrada no gráfico de referência, qual é o comprimento em metros?
+    - Figura: reta_numerica
+    - Resposta: **6,28** (forma pedida: decimal)
+    - Erro previsto 3,14: Esqueceu de multiplicar por 2.
+    - Acerto: Correto! C = 2 × 3,14 = 6,28 m.
+    - Erro: Como C = 2π e r = 1, temos C ≈ 2 × 3,14 = 6,28 m.
+    - Obs.: ____________________
+
+- [ ] **9N1.3_q085** (verdadeiro ou falso, difícil, fonte: ia) O produto de dois números irracionais distintos sempre resulta em um número irracional (como ilustrado por √2 e √8 na tabela).
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! Contraexemplo: √2 × √8 = √16 = 4, que é racional.
+    - Erro: Existem pares de irracionais cujo produto é racional, como √2 × √8 = 4.
+    - Obs.: ____________________
+
 ### 9N1.10: Fração geratriz de dízima periódica
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+48 questões (25 fáceis, 14 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição 9N1.10_l01: Fração geratriz de dízima periódica
 
@@ -5584,9 +6717,297 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: aplicando a regra da geratriz, 0,999... = 9/9 = 1.
     - Obs.: ____________________
 
+- [ ] **9N1.10_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Observe a tabela com dízimas periódicas simples. Qual fração geratriz completa o valor de 0,222...?
+    - Figura: tabela
+    - A) (2/9)  **(correta)**
+    - B) (2/10) (por que está errada: 2/10 = 0,2 (decimal exato).)
+    - C) (1/2) (por que está errada: (1/2) não confere: 1/2 = 0,5.)
+    - D) (2/99) (por que está errada: (2/99) não confere: 2/99 = 0,0202.)
+    - Acerto: Correto! Como o período tem 1 algarismo (2), o denominador é 9: 2/9.
+    - Erro: Para dízima simples 0,aaa..., a fração geratriz é a/9; logo 2/9.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q052** (múltipla escolha, fácil, fonte: ia) Na reta numérica, o ponto A corresponde a 0,666... Qual fração irredutível representa A?
+    - Figura: reta_numerica
+    - A) (1/3) (por que está errada: (1/3) não confere: 1/3 = 0,333.)
+    - B) (2/3)  **(correta)**
+    - C) (3/5) (por que está errada: (3/5) não confere: 3/5 = 0,6 exato.)
+    - D) (6/10) (por que está errada: (6/10) não confere: 6/10 = 0,6 exato.)
+    - Acerto: Correto! 0,666... = 6/9 = 2/3.
+    - Erro: Simplificando 6/9 por 3 obtemos 2/3.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q053** (múltipla escolha, fácil, fonte: ia) A fração pintada no disco (1 parte de 3) corresponde a qual dízima periódica?
+    - Figura: fracao_pizza
+    - A) 0,3 (por que está errada: 0,3 não confere: 0,3 = 3/10.)
+    - B) 0,1313... (por que está errada: 0,1313... não confere: 13/99 = 0,1313.)
+    - C) 0,333...  **(correta)**
+    - D) 0,3030... (por que está errada: 0,3030... não confere: 30/99 = 10/33.)
+    - Acerto: Correto! Dividindo 1 por 3 obtemos 0,333...
+    - Erro: 1 ÷ 3 = 0,333..., uma dízima periódica simples de período 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q054** (múltipla escolha, fácil, fonte: ia) A barra representa a fração (1/9). Qual é a forma decimal dessa fração?
+    - Figura: fracao_barra
+    - A) 0,1 (por que está errada: 0,1 não confere: 0,1 = 1/10.)
+    - B) 0,0909... (por que está errada: 0,0909... não confere: 0,0909... = 1/11.)
+    - C) 0,9 (por que está errada: 0,9 não confere: 0,9 = 9/10.)
+    - D) 0,111...  **(correta)**
+    - Acerto: Correto! 1 ÷ 9 = 0,111...
+    - Erro: A fração 1/9 gera a dízima periódica simples 0,111...
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra 4 dízimas. Qual é o período da dízima destacada?
+    - Figura: tabela
+    - A) 47  **(correta)**
+    - B) 7 (por que está errada: 7 é apenas o segundo algarismo.)
+    - C) 4 (por que está errada: 4 é apenas o primeiro algarismo do período.)
+    - D) 0 (por que está errada: 0 é a parte inteira.)
+    - Acerto: Correto! O bloco que se repete infinitamente é 47.
+    - Erro: Em 0,474747..., o período é 47.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q056** (numérica, fácil, fonte: ia) Qual é o numerador da fração geratriz de 0,777... (com denominador 9)?
+    - Figura: reta_numerica
+    - Resposta: **7**
+    - Erro previsto 77: Repetiu o algarismo do período.
+    - Acerto: Correto! 0,777... = 7/9.
+    - Erro: O período é 7, então o numerador é 7.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q057** (numérica, fácil, fonte: ia) Qual é a fração geratriz irredutível de 0,888... apresentada na barra? Escreva como a/b.
+    - Figura: fracao_barra
+    - Resposta: **8/9** (forma pedida: fracao_irredutivel)
+    - Erro previsto 8/10: Usou denominador 10 em vez de 9.
+    - Acerto: Correto! 0,888... = 8/9.
+    - Erro: Como o período é 8 (1 algarismo), a geratriz é 8/9.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q058** (verdadeiro ou falso, fácil, fonte: ia) A fração (1/3) mostrada no gráfico de setores (33,3%) é a geratriz de 0,333...
+    - Figura: fracao_pizza
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 1/3 = 0,333...
+    - Erro: Dividindo 1 por 3 obtemos a dízima periódica 0,333...
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q059** (verdadeiro ou falso, fácil, fonte: ia) A dízima 0,999... equivale exatamente a 1 (ponto marcado na reta).
+    - Figura: reta_numerica
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 0,999... = 9/9 = 1.
+    - Erro: Pela regra da fração geratriz, 0,999... = 9/9 = 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas indica o valor do denominador usado na geratriz de 1, 2 ou 3 algarismos no período. Qual denominador corresponde a 0,121212...?
+    - Figura: grafico_colunas
+    - A) 9 (por que está errada: 9 é para período de 1 algarismo.)
+    - B) 99  **(correta)**
+    - C) 90 (por que está errada: 90 é para dízima composta.)
+    - D) 999 (por que está errada: 999 é para período de 3 algarismos.)
+    - Acerto: Correto! O período 12 tem 2 algarismos, logo o denominador é 99.
+    - Erro: Dois algarismos no período correspondem a dois noves: 99.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q061** (múltipla escolha, fácil, fonte: ia) Qual é a fração geratriz de 0,444...?
+    - A) (4/10) (por que está errada: (4/10) não confere: 0,4 exato.)
+    - B) (4/99) (por que está errada: (4/99) não confere: 0,0404.)
+    - C) (4/9)  **(correta)**
+    - D) (1/4) (por que está errada: (1/4) não confere: 0,25.)
+    - Acerto: Correto! 0,444... = 4/9.
+    - Erro: Dízima simples com período 4: 4/9.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q062** (múltipla escolha, fácil, fonte: ia) Qual é a fração geratriz de 0,121212... em forma simplificada?
+    - A) (12/99) (por que está errada: Correta, mas não simplificada.)
+    - B) (3/25) (por que está errada: (3/25) não confere: 0,12 exato.)
+    - C) (12/100) (por que está errada: (12/100) não confere: 0,12 exato.)
+    - D) (4/33)  **(correta)**
+    - Acerto: Correto! 12/99 simplificada por 3 dá 4/33.
+    - Erro: Dividindo numerador e denominador de 12/99 por 3 obtemos 4/33.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q063** (múltipla escolha, fácil, fonte: ia) Qual é o período de 2,353535...?
+    - A) 35  **(correta)**
+    - B) 3 (por que está errada: 3 é parte do período.)
+    - C) 2 (por que está errada: 2 é a parte inteira.)
+    - D) 53 (por que está errada: 53 não confere: ordem trocada.)
+    - Acerto: Correto! O bloco que se repete é 35.
+    - Erro: Após a vírgula repete-se 35 infinitamente.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q064** (múltipla escolha, fácil, fonte: ia) A fração (7/9) corresponde a qual decimal?
+    - A) 0,7 (por que está errada: 0,7 não confere: 7/10 = 0,7.)
+    - B) 0,777...  **(correta)**
+    - C) 0,077... (por que está errada: 0,077... não confere: 7/90 = 0,077.)
+    - D) 7,9 (por que está errada: Confundiu fração com decimal.)
+    - Acerto: Correto! 7 ÷ 9 = 0,777...
+    - Erro: Dividindo 7 por 9 obtemos 0,777...
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q065** (múltipla escolha, fácil, fonte: ia) Qual das dízimas abaixo é periódica composta?
+    - A) 0,555... (por que está errada: Simples (período 5).)
+    - B) 0,232323... (por que está errada: Simples (período 23).)
+    - C) 0,1333...  **(correta)**
+    - D) 1,444... (por que está errada: Simples (período 4).)
+    - Acerto: Correto! Em 0,1333..., o algarismo 1 é o anteperíodo (não se repete).
+    - Erro: Dízima composta possui algarismos antes do período após a vírgula.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q066** (numérica, fácil, fonte: ia) Qual é a fração geratriz de 0,666... na forma irredutível? Escreva como a/b.
+    - Resposta: **2/3** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! 6/9 = 2/3.
+    - Erro: Simplificando 6/9 por 3 obtemos 2/3.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q067** (numérica, fácil, fonte: ia) Quantos algarismos tem o período de 0,246246246...?
+    - Resposta: **3**
+    - Erro previsto 9: Contou todos os algarismos exibidos.
+    - Acerto: Correto! O bloco repetido é 246 (3 algarismos).
+    - Erro: O período é 246, que possui 3 algarismos.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q068** (verdadeiro ou falso, fácil, fonte: ia) A fração (5/9) é igual a 0,5.
+    - Gabarito: **falso**
+    - Acerto: Correto! 5/9 = 0,555..., não 0,5 (que é 5/10).
+    - Erro: 0,5 = 1/2, enquanto 5/9 é a dízima 0,555...
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q069** (verdadeiro ou falso, fácil, fonte: ia) A fração (10/9) representa a dízima 1,111...
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 10/9 = 1 + 1/9 = 1,111...
+    - Erro: Dividindo 10 por 9 obtemos 1,111...
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q070** (múltipla escolha, fácil, fonte: ia) Qual é a fração geratriz de 1,333...?
+    - A) (13/9) (por que está errada: (13/9) não confere: 1,444.)
+    - B) (3/4) (por que está errada: (3/4) não confere: 0,75.)
+    - C) (13/10) (por que está errada: (13/10) não confere: 1,3 exato.)
+    - D) (4/3)  **(correta)**
+    - Acerto: Correto! 1 + 1/3 = 4/3.
+    - Erro: 1,333... = (13 − 1)/9 = 12/9 = 4/3.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q071** (múltipla escolha, média, contextualizada, fonte: ia) Observe a tabela com dízimas maiores que 1. Qual fração geratriz corresponde a 2,333...?
+    - Figura: tabela
+    - A) (7/3)  **(correta)**
+    - B) (23/9) (por que está errada: Esqueceu de subtrair a parte inteira (2).)
+    - C) (23/10) (por que está errada: (23/10) não confere: decimal exato.)
+    - D) (2/3) (por que está errada: Esqueceu a parte inteira.)
+    - Acerto: Correto! (23 − 2)/9 = 21/9 = 7/3.
+    - Erro: Subtraímos a parte inteira: (23 − 2)/9 = 21/9 = 7/3.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q072** (múltipla escolha, média, fonte: ia) Na reta numérica, o ponto M representa 0,252525... + 0,111... Que dízima é M?
+    - Figura: reta_numerica
+    - A) 0,353535... (por que está errada: Erro na soma dos períodos.)
+    - B) 0,363636...  **(correta)**
+    - C) 0,362525... (por que está errada: Não alinhou as casas decimais.)
+    - D) 0,4 (por que está errada: Arredondou incorretamente.)
+    - Acerto: Correto! 25/99 + 11/99 = 36/99 = 0,363636...
+    - Erro: Convertendo 0,111... = 11/99 e somando 25/99 obtemos 36/99.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q073** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra a regra para dízima periódica composta. Qual é a fração geratriz de 0,1666...?
+    - Figura: tabela
+    - A) (16/90) (por que está errada: Não subtraiu o anteperíodo 1.)
+    - B) (15/99) (por que está errada: Usou 99 em vez de 90.)
+    - C) (1/6)  **(correta)**
+    - D) (16/99) (por que está errada: Tratou como dízima simples.)
+    - Acerto: Correto! (16 − 1)/90 = 15/90 = 1/6.
+    - Erro: Anteperíodo 1 (um zero) e período 6 (um nove): (16 − 1)/90 = 15/90 = 1/6.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q074** (numérica, média, fonte: ia) Escreva a fração irredutível correspondente a 0,272727... (ponto A da reta). Use a/b.
+    - Figura: reta_numerica
+    - Resposta: **3/11** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! 27/99 = 3/11 (dividindo por 9).
+    - Erro: Simplificando 27/99 por 9 obtemos 3/11.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q075** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico de colunas compara os valores decimais de três frações. Qual fração tem exatamente 0,151515... como decimal?
+    - Figura: grafico_colunas
+    - A) (15/90) (por que está errada: (15/90) não confere: 0,1666.)
+    - B) (15/100) (por que está errada: (15/100) não confere: 0,15 exato.)
+    - C) (1/5) (por que está errada: (1/5) não confere: 0,2.)
+    - D) (5/33)  **(correta)**
+    - Acerto: Correto! 15/99 simplificada por 3 dá 5/33.
+    - Erro: 0,151515... = 15/99 = 5/33.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q076** (múltipla escolha, média, fonte: ia) Qual é o resultado da fração (1/6) em decimal?
+    - Figura: fracao_pizza
+    - A) 0,1666...  **(correta)**
+    - B) 0,16 (por que está errada: 0,16 não confere: arredondou.)
+    - C) 0,6161... (por que está errada: Inverteu os algarismos.)
+    - D) 0,1616... (por que está errada: Confundiu com 16/99.)
+    - Acerto: Correto! 1 ÷ 6 = 0,1666... (composta, anteperíodo 1, período 6).
+    - Erro: Na divisão de 1 por 6, o 6 se repete indefinidamente: 0,1666...
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q077** (numérica, média, fonte: ia) Qual é a fração geratriz irredutível de 0,454545... exibida na tabela? Escreva como a/b.
+    - Figura: tabela
+    - Resposta: **5/11** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! 45/99 = 5/11.
+    - Erro: Dividindo numerador e denominador por 9 obtemos 5/11.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q078** (múltipla escolha, média, contextualizada, fonte: ia) Na malha, o retângulo representa um terreno cuja largura é 0,333... hm e o comprimento é 3 hm. Qual é a área em hm²?
+    - Figura: malha_quadriculada
+    - A) 0,9 (por que está errada: Usou 0,3 em vez de 1/3.)
+    - B) 1  **(correta)**
+    - C) 3 (por que está errada: Esqueceu de multiplicar por 1/3.)
+    - D) 9 (por que está errada: Multiplicou 3 × 3.)
+    - Acerto: Correto! (1/3) × 3 = 1 hm².
+    - Erro: Substituindo 0,333... pela geratriz 1/3: (1/3) × 3 = 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q079** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela traz uma dízima composta. Qual é a fração geratriz irredutível de 0,2333...?
+    - Figura: tabela
+    - A) (21/99) (por que está errada: Usou denominador 99.)
+    - B) (23/90) (por que está errada: Não subtraiu o anteperíodo 2.)
+    - C) (7/30)  **(correta)**
+    - D) (2/9) (por que está errada: Ignorou o período 3.)
+    - Acerto: Correto! (23 − 2)/90 = 21/90 = 7/30.
+    - Erro: Subtraindo o anteperíodo: 21/90, simplificando por 3 dá 7/30.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q080** (múltipla escolha, difícil, fonte: ia) Qual é o resultado exato de 0,666... × 1,5?
+    - Figura: reta_numerica
+    - A) 0,9 (por que está errada: Usou 0,6 em vez de 2/3.)
+    - B) 1,5 (por que está errada: Multiplicou por 1.)
+    - C) 1,1 (por que está errada: Arredondou para cima.)
+    - D) 1  **(correta)**
+    - Acerto: Correto! (2/3) × (3/2) = 1.
+    - Erro: Usando as frações geratrizes: (2/3) × (3/2) = 6/6 = 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q081** (numérica, difícil, fonte: ia) Qual é o valor de 0,333... + 0,1666... na forma de fração irredutível? Escreva como a/b.
+    - Figura: fracao_barra
+    - Resposta: **1/2** (forma pedida: fracao_irredutivel)
+    - Acerto: Correto! 1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2.
+    - Erro: Somando as geratrizes: 2/6 + 1/6 = 3/6 = 1/2.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) Observe a tabela com dízimas. Qual é a fração geratriz irredutível de 1,222...?
+    - Figura: tabela
+    - A) (11/9)  **(correta)**
+    - B) (12/9) (por que está errada: Esqueceu de subtrair 1.)
+    - C) (4/3) (por que está errada: (4/3) não confere: 4/3 = 1,333.)
+    - D) (11/10) (por que está errada: (11/10) não confere: 1,1 exato.)
+    - Acerto: Correto! (12 − 1)/9 = 11/9.
+    - Erro: 1 + 2/9 = 9/9 + 2/9 = 11/9.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q083** (numérica, difícil, fonte: ia) Se p/q é a fração geratriz irredutível de 0,090909... (destacada), qual é o valor de p + q?
+    - Figura: tabela
+    - Resposta: **12**
+    - Erro previsto 108: Usou 9/99 sem simplificar.
+    - Acerto: Correto! 0,090909... = 9/99 = 1/11; logo p + q = 1 + 11 = 12.
+    - Erro: Simplificando 9/99 por 9 temos 1/11, e 1 + 11 = 12.
+    - Obs.: ____________________
+
 ### 9N1.6: Potenciação e radiciação
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9N1.6_l01: Potenciação e radiciação
 
@@ -5742,9 +7163,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa. Não podemos distribuir a raiz na adição: √(36 + 64) = √100 = 10.
     - Obs.: ____________________
 
+- [ ] **9N1.6_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Observe a tabela com potências de base 2. Qual é o valor de 2⁴?
+    - Figura: tabela
+    - A) 16  **(correta)**
+    - B) 12 (por que está errada: 12 = 2 × 6 (não é potência de 2).)
+    - C) 8 (por que está errada: 8 não confere: 8 = 2³.)
+    - D) 32 (por que está errada: 32 não confere: 32 = 2⁵.)
+    - Acerto: Correto! 2⁴ = 2 × 2 × 2 × 2 = 16.
+    - Erro: Multiplicando o 2 por ele mesmo 4 vezes obtemos 16.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q052** (múltipla escolha, fácil, fonte: ia) Na reta numérica, o ponto P representa o valor de √9. Que número está em P?
+    - Figura: reta_numerica
+    - A) 2 (por que está errada: 2 não confere: 2² = 4.)
+    - B) 3  **(correta)**
+    - C) 4 (por que está errada: 4 não confere: 4² = 16.)
+    - D) 4,5 (por que está errada: 4,5 não confere: dividiu 9 por 2.)
+    - Acerto: Correto! √9 = 3.
+    - Erro: O ponto P está exatamente sobre o número 3, pois 3² = 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) A malha mostra um quadrado de área 9 unidades quadradas. Qual é a medida do seu lado (√9)?
+    - Figura: malha_quadriculada
+    - A) 2 (por que está errada: 2 não confere: 2 × 2 = 4.)
+    - B) 4 (por que está errada: 4 não confere: 4 × 4 = 16.)
+    - C) 3  **(correta)**
+    - D) 9 (por que está errada: 9 é a área, não o lado.)
+    - Acerto: Correto! O lado mede √9 = 3 unidades.
+    - Erro: Contando os quadradinhos ao longo do lado do quadrado Q, temos 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra potências de 3. Qual é o valor de 3³?
+    - Figura: grafico_colunas
+    - A) 6 (por que está errada: 6 não confere: 6 = 3 × 2.)
+    - B) 9 (por que está errada: 9 não confere: 9 = 3².)
+    - C) 18 (por que está errada: 18 não confere: 18 = 2 × 9.)
+    - D) 27  **(correta)**
+    - Acerto: Correto! 3³ = 3 × 3 × 3 = 27.
+    - Erro: A terceira coluna (3³) atinge o valor 27.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q055** (múltipla escolha, fácil, fonte: ia) A fração pintada na barra é (1/4). Qual é o valor da raiz quadrada de (1/4)?
+    - Figura: fracao_barra
+    - A) (1/2)  **(correta)**
+    - B) (1/8) (por que está errada: Dividiu o denominador por 2 ao contrário (multiplicou).)
+    - C) (1/16) (por que está errada: Elevou ao quadrado em vez de extrair a raiz.)
+    - D) 2 (por que está errada: Inverteu a fração.)
+    - Acerto: Correto! √(1/4) = √1 / √4 = 1/2.
+    - Erro: Extraímos a raiz do numerador e do denominador: 1/2.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q056** (numérica, fácil, fonte: ia) Qual é o valor de 5² mostrado na tabela de quadrados perfeitos?
+    - Figura: tabela
+    - Resposta: **25**
+    - Erro previsto 10: Multiplicou 5 × 2.
+    - Acerto: Correto! 5² = 5 × 5 = 25.
+    - Erro: Elevar ao quadrado é multiplicar o número por ele mesmo: 25.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q057** (numérica, fácil, fonte: ia) Qual é o valor de √16 indicado na reta numérica?
+    - Figura: reta_numerica
+    - Resposta: **4**
+    - Erro previsto 8: Dividiu 16 por 2.
+    - Acerto: Correto! √16 = 4, pois 4² = 16.
+    - Erro: A resposta correta é 4 (√16 = 4, pois 4² = 16).
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q058** (verdadeiro ou falso, fácil, fonte: ia) Na tabela, o valor correto para 7⁰ é 1.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Todo número não nulo elevado a zero é igual a 1.
+    - Erro: Por convenção das potências, 7⁰ = 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q059** (verdadeiro ou falso, fácil, fonte: ia) O lado do quadrado de área 4 na malha mede 4 unidades.
+    - Figura: malha_quadriculada
+    - Gabarito: **falso**
+    - Acerto: Correto! O lado é √4 = 2 unidades.
+    - Erro: Área 4 corresponde a lado √4 = 2, não 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de setores divide 100 pontos. Qual porcentagem corresponde a 2⁴ pontos?
+    - Figura: grafico_setores
+    - A) 8% (por que está errada: 8% não confere: 8% = 2³.)
+    - B) 16%  **(correta)**
+    - C) 12% (por que está errada: 12% não é potência de 2.)
+    - D) 32% (por que está errada: 32% não confere: 32% = 2⁵.)
+    - Acerto: Correto! 2⁴ = 16, que corresponde ao setor de 16%.
+    - Erro: Calculando 2⁴ = 16%, encontramos o menor setor do gráfico.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q061** (múltipla escolha, fácil, fonte: ia) Qual é o resultado de 3⁴ ÷ 3²?
+    - A) 3 (por que está errada: 3 não confere: 3¹ = 3.)
+    - B) 6 (por que está errada: Multiplicou 3 × 2.)
+    - C) 9  **(correta)**
+    - D) 27 (por que está errada: 27 não confere: 3³ = 27.)
+    - Acerto: Correto! 3⁴ ÷ 3² = 3⁴⁻² = 3² = 9.
+    - Erro: Na divisão de potências de mesma base, subtraímos os expoentes: 3² = 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q062** (múltipla escolha, fácil, fonte: ia) Qual é o valor de (−2)³?
+    - A) 8 (por que está errada: Expoente ímpar mantém o sinal negativo.)
+    - B) −6 (por que está errada: Multiplicou −2 × 3.)
+    - C) 6 (por que está errada: Errou o sinal e a operação.)
+    - D) −8  **(correta)**
+    - Acerto: Correto! (−2) × (−2) × (−2) = −8.
+    - Erro: Base negativa com expoente ímpar resulta em número negativo: −8.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q063** (múltipla escolha, fácil, fonte: ia) Qual é o resultado de 2² × 2³?
+    - A) 2⁵  **(correta)**
+    - B) 2⁶ (por que está errada: Multiplicou os expoentes em vez de somar.)
+    - C) 4⁵ (por que está errada: Multiplicou as bases.)
+    - D) 4⁶ (por que está errada: Multiplicou bases e expoentes.)
+    - Acerto: Correto! Mantemos a base 2 e somamos os expoentes: 2 + 3 = 5.
+    - Erro: Na multiplicação de mesma base, repetimos a base e somamos os expoentes: 2⁵.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q064** (múltipla escolha, fácil, fonte: ia) Quanto vale √81?
+    - A) 7 (por que está errada: 7 não confere: 7² = 49.)
+    - B) 9  **(correta)**
+    - C) 8 (por que está errada: 8 não confere: 8² = 64.)
+    - D) 40,5 (por que está errada: 40,5 não confere: dividiu por 2.)
+    - Acerto: Correto! 9 × 9 = 81.
+    - Erro: A raiz quadrada de 81 é 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q065** (múltipla escolha, fácil, fonte: ia) Qual é o valor de 10³?
+    - A) 30 (por que está errada: 30 não confere: 10 × 3 = 30.)
+    - B) 100 (por que está errada: 100 não confere: 10² = 100.)
+    - C) 1000  **(correta)**
+    - D) 10000 (por que está errada: 10000 não confere: 10⁴ = 10000.)
+    - Acerto: Correto! 10³ = 10 × 10 × 10 = 1000.
+    - Erro: O expoente 3 indica três zeros após o 1: 1000.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q066** (numérica, fácil, fonte: ia) Qual é o valor de ∛27 (raiz cúbica de 27)?
+    - Resposta: **3**
+    - Erro previsto 9: Dividiu 27 por 3.
+    - Acerto: Correto! 3 × 3 × 3 = 27.
+    - Erro: Procuramos o número cujo cubo é 27: 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q067** (numérica, fácil, fonte: ia) Qual é o valor de (2²)²?
+    - Resposta: **16**
+    - Erro previsto 8: Somou em vez de multiplicar corretamente.
+    - Acerto: Correto! (2²)² = 2⁴ = 16.
+    - Erro: A resposta correta é 16 ((2²)² = 2⁴ = 16).
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q068** (verdadeiro ou falso, fácil, fonte: ia) A igualdade (−3)² = 9 é verdadeira.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! (−3) × (−3) = +9.
+    - Erro: Base negativa entre parênteses com expoente par dá positivo: 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q069** (verdadeiro ou falso, fácil, fonte: ia) A igualdade 2³ = 6 é verdadeira.
+    - Gabarito: **falso**
+    - Acerto: Correto! 2³ = 2 × 2 × 2 = 8, não 6.
+    - Erro: Potência não é multiplicação da base pelo expoente: 2³ = 8.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q070** (múltipla escolha, fácil, fonte: ia) Qual é o valor de √100 + √25?
+    - A) 50 (por que está errada: 50 não confere: 10 × 5 = 50.)
+    - B) 25 (por que está errada: 10 + 15 = 25 (errou √25).)
+    - C) 35 (por que está errada: 35 não confere: erro de soma.)
+    - D) 15  **(correta)**
+    - Acerto: Correto! √100 = 10 e √25 = 5; 10 + 5 = 15.
+    - Erro: Extraímos cada raiz antes de somar: 10 + 5 = 15.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q071** (múltipla escolha, média, contextualizada, fonte: ia) Observe a tabela com expoentes negativos. Qual é o valor de 2⁻²?
+    - Figura: tabela
+    - A) 1/4  **(correta)**
+    - B) −1/4 (por que está errada: Inverteu mas manteve o sinal negativo.)
+    - C) −4 (por que está errada: Confundiu sinal do expoente com sinal da base.)
+    - D) 1/2 (por que está errada: 1/2 não confere: 1/2 = 2⁻¹.)
+    - Acerto: Correto! 2⁻² = 1 / 2² = 1/4.
+    - Erro: Expoente negativo inverte a base e torna o expoente positivo: 1/4.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q072** (múltipla escolha, média, fonte: ia) Na reta numérica, o ponto A corresponde ao valor de √121 − √49. Que número é A?
+    - Figura: reta_numerica
+    - A) 2 (por que está errada: 2 não confere: errado.)
+    - B) 4  **(correta)**
+    - C) 3 (por que está errada: 3 não confere: errado.)
+    - D) 5 (por que está errada: 5 não confere: errado.)
+    - Acerto: Correto! √121 = 11 e √49 = 7; 11 − 7 = 4.
+    - Erro: Calculando as raízes: 11 − 7 = 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q073** (múltipla escolha, média, contextualizada, fonte: ia) A malha mostra um quadrado de área 16. Se dobrarmos o lado desse quadrado, qual será a nova área?
+    - Figura: malha_quadriculada
+    - A) 32 (por que está errada: Dobrou a área em vez do lado.)
+    - B) 48 (por que está errada: Erro de multiplicação.)
+    - C) 64  **(correta)**
+    - D) 80 (por que está errada: 80 não confere: excedeu 8².)
+    - Acerto: Correto! Lado = √16 = 4; dobrando, lado = 8; área = 8² = 64.
+    - Erro: Ao dobrar o lado, a área é multiplicada por 2² = 4: 16 × 4 = 64.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q074** (numérica, média, fonte: ia) Qual é o valor da expressão 2³ + 3² representada no topo da coluna final?
+    - Figura: grafico_colunas
+    - Resposta: **17**
+    - Erro previsto 12: Somou 6 + 6.
+    - Acerto: Correto! 2³ = 8 e 3² = 9; 8 + 9 = 17.
+    - Erro: Calculando cada potência separadamente: 8 + 9 = 17.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q075** (múltipla escolha, média, fonte: ia) Qual é o valor de √25 + ∛8?
+    - Figura: reta_numerica
+    - A) 6 (por que está errada: 6 não confere: 5 + 1 = 6.)
+    - B) 9 (por que está errada: 9 não confere: 5 + 4 = 9.)
+    - C) 8 (por que está errada: 8 não confere: 5 + 3 = 8.)
+    - D) 7  **(correta)**
+    - Acerto: Correto! √25 = 5 e ∛8 = 2; 5 + 2 = 7.
+    - Erro: Como 5² = 25 e 2³ = 8, a soma é 5 + 2 = 7.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q076** (verdadeiro ou falso, média, fonte: ia) De acordo com a propriedade da tabela, (2³)² é igual a 2⁵.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! Na potência de potência multiplicamos os expoentes: (2³)² = 2⁶ = 64.
+    - Erro: 2³ × 2² = 2⁵, mas (2³)² = 2³ˣ² = 2⁶.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q077** (múltipla escolha, média, fonte: ia) Qual é a forma simplificada de √50?
+    - Figura: tabela
+    - A) 5√2  **(correta)**
+    - B) 2√5 (por que está errada: 2√5 não confere: 2² × 5 = 20.)
+    - C) 10√5 (por que está errada: 10√5 não confere: 10² × 5 = 500.)
+    - D) 25√2 (por que está errada: 25√2 não confere: 25² × 2 = 1250.)
+    - Acerto: Correto! √50 = √(25 × 2) = 5√2.
+    - Erro: Fatorando 50 = 25 × 2, tiramos √25 = 5 para fora da raiz: 5√2.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q078** (numérica, média, contextualizada, fonte: ia) Um vírus dobra de quantidade a cada hora, conforme o gráfico (início = 1). Quantos vírus haverá após 5 horas (2⁵)?
+    - Figura: grafico_colunas
+    - Resposta: **32**
+    - Erro previsto 10: Multiplicou 2 × 5.
+    - Acerto: Correto! 2⁵ = 32 vírus.
+    - Erro: Seguindo a progressão 1, 2, 4, 8, 16, 32.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q079** (múltipla escolha, média, fonte: ia) A fração (9/16) tem raiz quadrada igual a:
+    - Figura: fracao_barra
+    - A) (3/8) (por que está errada: Dividiu 16 por 2 em vez de tirar a raiz.)
+    - B) (3/4)  **(correta)**
+    - C) (9/4) (por que está errada: Tirou a raiz apenas do denominador.)
+    - D) (1/2) (por que está errada: (1/2) não confere: errado.)
+    - Acerto: Correto! √(9/16) = √9 / √16 = 3/4.
+    - Erro: √9 = 3 e √16 = 4, logo 3/4.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela traz números em notação científica. Qual é o resultado de (2 × 10³) × (4 × 10²)?
+    - Figura: tabela
+    - A) 6 × 10⁵ (por que está errada: Somou 2 + 4 em vez de multiplicar.)
+    - B) 8 × 10⁶ (por que está errada: Multiplicou os expoentes.)
+    - C) 8 × 10⁵  **(correta)**
+    - D) 6 × 10⁶ (por que está errada: Somou coeficientes e multiplicou expoentes.)
+    - Acerto: Correto! (2 × 4) × 10³⁺² = 8 × 10⁵.
+    - Erro: Multiplicamos os coeficientes (8) e somamos os expoentes de 10 (3 + 2 = 5).
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q081** (múltipla escolha, difícil, fonte: ia) Qual é o resultado da simplificação de √12 + √27?
+    - Figura: tabela
+    - A) √39 (por que está errada: Não se pode somar radicandos diretamente.)
+    - B) 3√5 (por que está errada: Inverteu o coeficiente e o radicando.)
+    - C) 6√3 (por que está errada: 6√3 não confere: 2 + 3 = 5, não 6.)
+    - D) 5√3  **(correta)**
+    - Acerto: Correto! √12 = 2√3 e √27 = 3√3; 2√3 + 3√3 = 5√3.
+    - Erro: Simplificando cada radical para a base √3: 2√3 + 3√3 = 5√3.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q082** (numérica, difícil, fonte: ia) Qual é o valor de 81^(1/2) ÷ 27^(1/3) mostrado nas potências de expoente fracionário da tabela?
+    - Figura: tabela
+    - Resposta: **3**
+    - Erro previsto 9: Esqueceu de dividir por ∛27.
+    - Acerto: Correto! 81^(1/2) = √81 = 9 e 27^(1/3) = ∛27 = 3; 9 ÷ 3 = 3.
+    - Erro: A resposta correta é 3 (81^(1/2) = √81 = 9 e 27^(1/3) = ∛27 = 3; 9 ÷ 3 = 3).
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q083** (múltipla escolha, difícil, fonte: ia) Na reta numérica, qual valor corresponde a 2⁻³ + 2⁻²?
+    - Figura: reta_numerica
+    - A) 3/8  **(correta)**
+    - B) 2/8 (por que está errada: 2/8 não confere: apenas 2⁻².)
+    - C) 1/8 (por que está errada: 1/8 não confere: apenas 2⁻³.)
+    - D) 5/8 (por que está errada: Erro na soma de frações.)
+    - Acerto: Correto! 1/8 + 1/4 = 1/8 + 2/8 = 3/8 = 0,375.
+    - Erro: Convertendo 1/4 para 2/8 e somando 1/8 obtemos 3/8.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q084** (numérica, difícil, contextualizada, fonte: ia) O volume de um cubo é 64 cm³ (com cada face na malha). Qual é a área total de suas 6 faces em cm²?
+    - Figura: malha_quadriculada
+    - Resposta: **96**
+    - Erro previsto 16: Calculou apenas a área de uma face.
+    - Acerto: Correto! Aresta = ∛64 = 4 cm; cada face tem 4² = 16 cm²; total = 6 × 16 = 96 cm².
+    - Erro: Com aresta 4 cm, a área total é 6 × 4² = 96 cm².
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q085** (verdadeiro ou falso, difícil, fonte: ia) A expressão (3⁻² × 3⁵) / 3³ é igual a 1.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Numerador = 3⁻²⁺⁵ = 3³; 3³ / 3³ = 3⁰ = 1.
+    - Erro: Aplicando as propriedades das potências, o resultado é 3⁰ = 1.
+    - Obs.: ____________________
+
 ### 9M2.1: Medidas e conversão de unidades
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9M2.1_l01: Medidas e conversão de unidades
 
@@ -5898,9 +7625,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa. Como 1 h = 60 min, 1,5 h = 60 + 30 = 90 minutos.
     - Obs.: ____________________
 
+- [ ] **9M2.1_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela registra comprimentos em metros. Qual distância equivale a 1,5 km?
+    - Figura: tabela
+    - A) 1 500 m  **(correta)**
+    - B) 150 m (por que está errada: Multiplicou por 100 em vez de 1 000.)
+    - C) 15 000 m (por que está errada: Multiplicou por 10 000.)
+    - D) 15 m (por que está errada: Multiplicou por 10.)
+    - Acerto: Correto! 1,5 km × 1 000 = 1 500 m.
+    - Erro: Cada quilômetro equivale a 1 000 metros: 1,5 × 1 000 = 1 500 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra o volume de água (em mL) em três garrafas. Qual é o total em litros?
+    - Figura: grafico_colunas
+    - A) 1,5 L (por que está errada: 1,5 L não confere: faltou 500 mL.)
+    - B) 2 L  **(correta)**
+    - C) 2,5 L (por que está errada: 2,5 L não confere: passou 500 mL.)
+    - D) 3 L (por que está errada: 3 L não confere: soma incorreta.)
+    - Acerto: Correto! 500 + 700 + 800 = 2 000 mL = 2 L.
+    - Erro: Somamos 2 000 mL e dividimos por 1 000: 2 L.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) Na reta numérica (em metros), o ponto P está em 0,8 m. Quantos centímetros isso representa?
+    - Figura: reta_numerica
+    - A) 8 cm (por que está errada: Multiplicou por 10.)
+    - B) 800 cm (por que está errada: Multiplicou por 1 000.)
+    - C) 80 cm  **(correta)**
+    - D) 0,08 cm (por que está errada: 0,08 cm não confere: dividiu por 10.)
+    - Acerto: Correto! 0,8 m × 100 = 80 cm.
+    - Erro: Como 1 m = 100 cm, 0,8 m = 80 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra massas em quilogramas. Quantos gramas tem o pacote de arroz de 2,5 kg?
+    - Figura: tabela
+    - A) 250 g (por que está errada: Multiplicou por 100.)
+    - B) 25 g (por que está errada: Multiplicou por 10.)
+    - C) 25 000 g (por que está errada: Multiplicou por 10 000.)
+    - D) 2 500 g  **(correta)**
+    - Acerto: Correto! 2,5 kg × 1 000 = 2 500 g.
+    - Erro: 1 kg = 1 000 g, logo 2,5 kg = 2 500 g.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de setores mostra como 1 hora (60 min) foi dividida. Quantos minutos correspondem ao setor de 25%?
+    - Figura: grafico_setores
+    - A) 15 min  **(correta)**
+    - B) 10 min (por que está errada: 10 min não confere: erro de fração.)
+    - C) 20 min (por que está errada: 20 min é 1/3 de hora.)
+    - D) 25 min (por que está errada: Confundiu % com minutos.)
+    - Acerto: Correto! 25% de 60 min = 60 ÷ 4 = 15 min.
+    - Erro: 1/4 de hora equivale a 15 minutos.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q056** (numérica, fácil, contextualizada, fonte: ia) Quantos milímetros equivalem a 4,5 cm, usando a referência da tabela (1 cm = 10 mm)?
+    - Figura: tabela
+    - Resposta: **45**
+    - Erro previsto 450: Multiplicou por 100 em vez de 10.
+    - Acerto: Correto! 4,5 × 10 = 45 mm.
+    - Erro: Multiplicando por 10 obtemos 45 mm.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q057** (numérica, fácil, contextualizada, fonte: ia) Uma jarra tem 1 litro (4/4). Se restam 3/4 de litro conforme a barra, quantos mililitros (mL) há na jarra?
+    - Figura: fracao_barra
+    - Resposta: **750**
+    - Erro previsto 250: Calculou a parte vazia.
+    - Acerto: Correto! 3/4 de 1 000 mL = 750 mL.
+    - Erro: Cada parte vale 250 mL; 3 × 250 = 750 mL.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) De acordo com a tabela, 3 horas correspondem exatamente a 180 minutos.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 3 × 60 = 180 minutos.
+    - Erro: Cada hora tem 60 minutos: 3 × 60 = 180 min.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A fração de 1 kg pintada no disco (1/2) equivale a 50 g.
+    - Figura: fracao_pizza
+    - Gabarito: **falso**
+    - Acerto: Correto! 1/2 kg = 500 g, não 50 g.
+    - Erro: Como 1 kg = 1 000 g, metade é 500 g.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) A malha tem cada quadradinho medindo 10 cm de lado. Qual é a largura total (em metros) de 5 quadradinhos?
+    - Figura: malha_quadriculada
+    - A) 5 m (por que está errada: Não converteu cm para m.)
+    - B) 0,5 m  **(correta)**
+    - C) 50 m (por que está errada: Multiplicou errado.)
+    - D) 0,05 m (por que está errada: Dividiu por 1 000.)
+    - Acerto: Correto! 5 × 10 cm = 50 cm = 0,5 m.
+    - Erro: 50 cm divididos por 100 resultam em 0,5 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Quantos segundos há em 4 minutos?
+    - A) 120 s (por que está errada: 120 s não confere: 2 min.)
+    - B) 180 s (por que está errada: 180 s não confere: 3 min.)
+    - C) 240 s  **(correta)**
+    - D) 300 s (por que está errada: 300 s não confere: 5 min.)
+    - Acerto: Correto! 4 × 60 = 240 s.
+    - Erro: Multiplicando 4 minutos por 60 segundos obtemos 240 s.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Um pacote pesa 750 g. Quantos quilogramas isso representa?
+    - A) 0,075 kg (por que está errada: Dividiu por 10 000.)
+    - B) 75 kg (por que está errada: 75 kg não confere: dividiu por 10.)
+    - C) 7,5 kg (por que está errada: 7,5 kg não confere: dividiu por 100.)
+    - D) 0,75 kg  **(correta)**
+    - Acerto: Correto! 750 ÷ 1 000 = 0,75 kg.
+    - Erro: Para passar de g para kg dividimos por 1 000: 0,75 kg.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma fita mede 3,2 m. Qual é o seu comprimento em centímetros?
+    - A) 320 cm  **(correta)**
+    - B) 32 cm (por que está errada: 32 cm não confere: × 10.)
+    - C) 3 200 cm (por que está errada: 3 200 cm não confere: × 1 000.)
+    - D) 0,32 cm (por que está errada: 0,32 cm não confere: ÷ 10.)
+    - Acerto: Correto! 3,2 × 100 = 320 cm.
+    - Erro: 1 m = 100 cm, logo 3,2 m = 320 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Um caminhão transporta 2,5 toneladas de soja. Quantos quilogramas são?
+    - A) 250 kg (por que está errada: 250 kg não confere: × 100.)
+    - B) 2 500 kg  **(correta)**
+    - C) 25 000 kg (por que está errada: 25 000 kg não confere: × 10 000.)
+    - D) 25 kg (por que está errada: 25 kg não confere: × 10.)
+    - Acerto: Correto! 1 t = 1 000 kg; 2,5 × 1 000 = 2 500 kg.
+    - Erro: Multiplicando por 1 000 obtemos 2 500 kg.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Quantas horas há em 180 minutos?
+    - A) 2 h (por que está errada: 2 h não confere: 120 min.)
+    - B) 4 h (por que está errada: 4 h não confere: 240 min.)
+    - C) 3 h  **(correta)**
+    - D) 5 h (por que está errada: 5 h não confere: 300 min.)
+    - Acerto: Correto! 180 ÷ 60 = 3 h.
+    - Erro: Dividindo os minutos por 60 obtemos 3 horas.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q066** (numérica, fácil, contextualizada, fonte: ia) Quantos metros equivalem a 0,4 km?
+    - Resposta: **400**
+    - Erro previsto 40: Multiplicou por 100.
+    - Acerto: Correto! 0,4 × 1 000 = 400 m.
+    - Erro: A resposta correta é 400 (0,4 × 1 000 = 400 m).
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q067** (numérica, fácil, contextualizada, fonte: ia) Uma garrafa tem 1,5 L. Quantos mililitros (mL) cabem nela?
+    - Resposta: **1500**
+    - Erro previsto 150: Multiplicou por 100.
+    - Acerto: Correto! 1,5 × 1 000 = 1 500 mL.
+    - Erro: Multiplicando por 1 000 obtemos 1 500 mL.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) 2 dias completos possuem exatamente 48 horas.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 2 × 24 = 48 h.
+    - Erro: Cada dia tem 24 horas: 2 × 24 = 48 h.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) 1 metro e 20 centímetros equivale a 1,02 m.
+    - Gabarito: **falso**
+    - Acerto: Correto! 1 m + 20 cm = 1 m + 0,20 m = 1,2 m (não 1,02 m).
+    - Erro: 20 cm = 0,2 m, logo o total é 1,2 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Um livro tem 20 mm de espessura. Em centímetros, quanto mede?
+    - A) 0,2 cm (por que está errada: 0,2 cm não confere: dividiu por 100.)
+    - B) 20 cm (por que está errada: 20 cm não confere: não converteu.)
+    - C) 200 cm (por que está errada: Multiplicou por 10.)
+    - D) 2 cm  **(correta)**
+    - Acerto: Correto! 20 ÷ 10 = 2 cm.
+    - Erro: Como 1 cm = 10 mm, dividimos 20 por 10: 2 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela traz medidas de uma caixa-d’água. Qual é a capacidade de 2,5 m³ em litros?
+    - Figura: tabela
+    - A) 2 500 L  **(correta)**
+    - B) 250 L (por que está errada: 250 L não confere: × 100.)
+    - C) 25 L (por que está errada: 25 L não confere: × 10.)
+    - D) 25 000 L (por que está errada: 25 000 L não confere: × 10 000.)
+    - Acerto: Correto! 1 m³ = 1 000 L; 2,5 × 1 000 = 2 500 L.
+    - Erro: Multiplicando metros cúbicos por 1 000 obtemos 2 500 L.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q072** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico de colunas mostra o percurso diário de um corredor em metros. Qual é a soma dos 3 dias em quilômetros?
+    - Figura: grafico_colunas
+    - A) 3 km (por que está errada: 3 km não confere: soma incorreta.)
+    - B) 4 km  **(correta)**
+    - C) 3,5 km (por que está errada: 3,5 km não confere: soma incorreta.)
+    - D) 4,5 km (por que está errada: 4,5 km não confere: soma incorreta.)
+    - Acerto: Correto! 1 200 + 1 500 + 1 300 = 4 000 m = 4 km.
+    - Erro: Somando 4 000 m e dividindo por 1 000 obtemos 4 km.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q073** (múltipla escolha, média, contextualizada, fonte: ia) Na reta numérica (em km), um ponto marca 2,75 km. Quantos metros faltam para completar 3 km?
+    - Figura: reta_numerica
+    - A) 25 m (por que está errada: 25 m não confere: esqueceu um zero.)
+    - B) 750 m (por que está errada: Calculou 3 − 2,25.)
+    - C) 250 m  **(correta)**
+    - D) 2 750 m (por que está errada: Respondeu o valor atual.)
+    - Acerto: Correto! 3 − 2,75 = 0,25 km = 250 m.
+    - Erro: A resposta correta é 250 m (3 − 2,75 = 0,25 km = 250 m).
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q074** (numérica, média, contextualizada, fonte: ia) Um carro manteve 72 km/h (tabela). Qual é essa velocidade em m/s (dividindo por 3,6)?
+    - Figura: tabela
+    - Resposta: **20**
+    - Erro previsto 259,2: Multiplicou por 3,6 em vez de dividir.
+    - Acerto: Correto! 72 ÷ 3,6 = 20 m/s.
+    - Erro: Para converter km/h em m/s dividimos por 3,6: 20 m/s.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q075** (múltipla escolha, média, contextualizada, fonte: ia) A malha mostra uma sala de 3 m por 2 m. Qual é a área dessa sala em centímetros quadrados? (Lembre: 1 m² = 10 000 cm²)
+    - Figura: malha_quadriculada
+    - A) 600 cm² (por que está errada: Multiplicou apenas por 100.)
+    - B) 6 000 cm² (por que está errada: Multiplicou por 1 000.)
+    - C) 600 000 cm² (por que está errada: Multiplicou por 100 000.)
+    - D) 60 000 cm²  **(correta)**
+    - Acerto: Correto! Área = 6 m²; 6 × 10 000 = 60 000 cm².
+    - Erro: 300 cm × 200 cm = 60 000 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) Um filme de 1 h 45 min (tabela) tem exatamente 105 minutos de duração.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 60 + 45 = 105 min.
+    - Erro: 1 hora = 60 min; somando 45 min obtemos 105 min.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q077** (múltipla escolha, média, contextualizada, fonte: ia) Quantos copos de 250 mL são necessários para encher uma jarra de 2 L (gráfico)?
+    - Figura: grafico_colunas
+    - A) 8  **(correta)**
+    - B) 6 (por que está errada: 6 não confere: para 1,5 L.)
+    - C) 4 (por que está errada: 4 não confere: para 1 L.)
+    - D) 10 (por que está errada: 10 não confere: para 2,5 L.)
+    - Acerto: Correto! 2 000 ÷ 250 = 8 copos.
+    - Erro: Convertendo 2 L em 2 000 mL e dividindo por 250 mL: 8 copos.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q078** (numérica, média, contextualizada, fonte: ia) Quantos segundos há em 2 min 30 s, segundo a tabela?
+    - Figura: tabela
+    - Resposta: **150**
+    - Erro previsto 230: Juntou os números sem converter minutos.
+    - Acerto: Correto! 2 × 60 + 30 = 120 + 30 = 150 s.
+    - Erro: A resposta correta é 150 (2 × 60 + 30 = 120 + 30 = 150 s).
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q079** (múltipla escolha, média, contextualizada, fonte: ia) Um terreno tem 0,05 km² de área. Como 1 km² = 1 000 000 m², qual é a área em m²?
+    - Figura: tabela
+    - A) 500 m² (por que está errada: Errou o fator de conversão.)
+    - B) 50 000 m²  **(correta)**
+    - C) 5 000 m² (por que está errada: Multiplicou por 100 000.)
+    - D) 500 000 m² (por que está errada: 500 000 m² não confere: um zero a mais.)
+    - Acerto: Correto! 0,05 × 1 000 000 = 50 000 m².
+    - Erro: Deslocamos a vírgula 6 casas à direita: 50 000 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma torneira vaza 2 mL por segundo (tabela). Quantos litros de água são desperdiçados em 1 hora?
+    - Figura: tabela
+    - A) 0,72 L (por que está errada: 0,72 L não confere: dividiu errado.)
+    - B) 3,6 L (por que está errada: Calculou para meia hora.)
+    - C) 7,2 L  **(correta)**
+    - D) 72 L (por que está errada: 72 L não confere: um zero a mais.)
+    - Acerto: Correto! 1 h = 3 600 s; 3 600 × 2 mL = 7 200 mL = 7,2 L.
+    - Erro: 7 200 mL divididos por 1 000 resultam em 7,2 L.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Um ciclista pedala a 10 m/s (reta). Qual é essa velocidade em km/h (multiplicando por 3,6)?
+    - Figura: reta_numerica
+    - A) 28 km/h (por que está errada: Erro de multiplicação.)
+    - B) 32 km/h (por que está errada: Erro de multiplicação.)
+    - C) 40 km/h (por que está errada: Arredondou para cima.)
+    - D) 36 km/h  **(correta)**
+    - Acerto: Correto! 10 × 3,6 = 36 km/h.
+    - Erro: De m/s para km/h multiplicamos por 3,6: 36 km/h.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q082** (numérica, difícil, contextualizada, fonte: ia) Um reservatório cheio tem 1,2 m³ (tabela). Se foram consumidos 450 L, quantos litros restam?
+    - Figura: tabela
+    - Resposta: **750**
+    - Erro previsto 448,8: Subtraindo sem converter m³ para L.
+    - Acerto: Correto! 1,2 m³ = 1 200 L; 1 200 − 450 = 750 L.
+    - Erro: Convertendo 1,2 m³ para 1 200 L e subtraindo 450 L: 750 L.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Na planta em malha, cada lado de quadradinho representa 2 m na realidade. Qual é a área real (em cm²) de 1 único quadradinho?
+    - Figura: malha_quadriculada
+    - A) 40 000 cm²  **(correta)**
+    - B) 4 000 cm² (por que está errada: 4 000 cm² não confere: faltou um zero.)
+    - C) 400 cm² (por que está errada: 400 cm² não confere: 200 cm × 2 cm.)
+    - D) 400 000 cm² (por que está errada: 400 000 cm² não confere: sobrou um zero.)
+    - Acerto: Correto! Lado = 2 m = 200 cm; área = 200 × 200 = 40 000 cm².
+    - Erro: 4 m² × 10 000 cm²/m² = 40 000 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q084** (numérica, difícil, contextualizada, fonte: ia) Um caminhão carrega 3,4 t de areia e descarrega 1 650 kg (tabela). Quantos quilogramas restam no caminhão?
+    - Figura: tabela
+    - Resposta: **1750**
+    - Erro previsto 1650: Repetiu o valor descarregado.
+    - Acerto: Correto! 3,4 t = 3 400 kg; 3 400 − 1 650 = 1 750 kg.
+    - Erro: Subtraindo 1 650 kg de 3 400 kg obtemos 1 750 kg.
+    - Obs.: ____________________
+
+- [ ] **9M2.1_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Uma sala de 500 cm × 400 cm (gráfico) possui área exata de 20 m².
+    - Figura: grafico_colunas
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 5 m × 4 m = 20 m².
+    - Erro: Convertendo 500 cm = 5 m e 400 cm = 4 m, temos 5 × 4 = 20 m².
+    - Obs.: ____________________
+
 ### 9A2.2: Valor numérico de expressões
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+48 questões (24 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A2.2_l01: Valor numérico de expressões algébricas
 
@@ -6056,9 +8089,295 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: (−1)² = 1 e 1 + (−1) = 0.
     - Obs.: ____________________
 
+- [ ] **9A2.2_q051** (múltipla escolha, fácil, fonte: ia) Qual é o valor numérico de 3x + 5 quando x = 4?
+    - Figura: tabela
+    - A) 17  **(correta)**
+    - B) 12 (por que está errada: Esqueceu de somar 5.)
+    - C) 15 (por que está errada: Calculou 3 + 4 + 8.)
+    - D) 20 (por que está errada: Multiplicou 5 por 4.)
+    - Acerto: Correto! 3·4 + 5 = 12 + 5 = 17.
+    - Erro: Substitua x por 4, multiplique por 3 e some 5.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q052** (numérica, fácil, fonte: ia) Calcule o valor de 2a + b para a = 5 e b = 3.
+    - Resposta: **13**
+    - Erro previsto 11: Somou 2 + 5 + 3 + 1.
+    - Erro previsto 16: Calculou 2(a + b).
+    - Acerto: Exato! 2·5 + 3 = 13.
+    - Erro: Multiplique a por 2 e depois some b.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q053** (verdadeiro ou falso, fácil, fonte: ia) Para x = 0, a expressão 5x + 9 vale 9.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 5·0 + 9 = 9.
+    - Erro: A afirmação é verdadeiro (5·0 + 9 = 9).
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q054** (múltipla escolha, fácil, fonte: ia) Qual é o valor de x² − 1 quando x = 5?
+    - Figura: tabela
+    - A) 9 (por que está errada: 9 não confere: calculou 2·5 − 1.)
+    - B) 24  **(correta)**
+    - C) 25 (por que está errada: Esqueceu de subtrair 1.)
+    - D) 26 (por que está errada: Somou 1 em vez de subtrair.)
+    - Acerto: Isso! 5² − 1 = 25 − 1 = 24.
+    - Erro: Eleve 5 ao quadrado e subtraia 1.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q055** (numérica, fácil, fonte: ia) Calcule 7x − 10 para x = 3.
+    - Resposta: **11**
+    - Erro previsto 21: Esqueceu de subtrair 10.
+    - Acerto: Muito bem! 7·3 − 10 = 11.
+    - Erro: Faça 7 × 3 e depois subtraia 10.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q056** (múltipla escolha, fácil, contextualizada, fonte: ia) A área de um quadrado de lado L é A = L². Se L = 6 m, qual é a área?
+    - Figura: retangulo
+    - A) 12 m² (por que está errada: 12 m² não confere: calculou 2·6.)
+    - B) 24 m² (por que está errada: 24 m é o perímetro.)
+    - C) 36 m²  **(correta)**
+    - D) 48 m² (por que está errada: 48 m² não confere: calculou 8·6.)
+    - Acerto: Exato! 6² = 36 m².
+    - Erro: A resposta correta é 36 m² (6² = 36 m²).
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q057** (verdadeiro ou falso, fácil, fonte: ia) Para x = −2, o valor de x² é −4.
+    - Gabarito: **falso**
+    - Acerto: Falso! (−2)² = (−2)·(−2) = +4.
+    - Erro: Todo número negativo elevado ao quadrado fica positivo.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q058** (numérica, fácil, fonte: ia) Qual é o valor de m − n para m = 12 e n = 7?
+    - Resposta: **5**
+    - Erro previsto 19: Somou em vez de subtrair.
+    - Acerto: Correto! 12 − 7 = 5.
+    - Erro: Substitua m e n e subtraia.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q059** (múltipla escolha, fácil, fonte: ia) Se x = 2 e y = 4, quanto vale x + 2y?
+    - Figura: tabela
+    - A) 6 (por que está errada: 6 não confere: calculou x + y.)
+    - B) 8 (por que está errada: 8 não confere: calculou 2x + y.)
+    - C) 12 (por que está errada: Calculou 2(x + y).)
+    - D) 10  **(correta)**
+    - Acerto: Certo! 2 + 2·4 = 2 + 8 = 10.
+    - Erro: Multiplique y por 2 antes de somar x.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q060** (verdadeiro ou falso, fácil, fonte: ia) Para k = 1, a expressão 4k + 6 vale 10.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 4·1 + 6 = 10.
+    - Erro: A afirmação é verdadeiro (4·1 + 6 = 10).
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q061** (numérica, fácil, contextualizada, fonte: ia) O custo de imprimir n cópias é C = 2n + 5. Quanto custam 6 cópias?
+    - Figura: tabela
+    - Resposta: **17**
+    - Erro previsto 12: Esqueceu de somar 5.
+    - Acerto: Isso! 2·6 + 5 = 17 reais.
+    - Erro: Substitua n = 6 em 2n + 5.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q062** (múltipla escolha, fácil, fonte: ia) Qual é o valor de 10 − 2x para x = 3?
+    - A) 4  **(correta)**
+    - B) 2 (por que está errada: 2 não confere: calculou 10 − 8.)
+    - C) 16 (por que está errada: Somou em vez de subtrair.)
+    - D) 24 (por que está errada: 24 não confere: fez (10 − 2)·3.)
+    - Acerto: Muito bem! 10 − 2·3 = 10 − 6 = 4.
+    - Erro: Faça primeiro a multiplicação 2·3.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q063** (numérica, fácil, fonte: ia) Calcule 3(x + 2) quando x = 5.
+    - Figura: reta_numerica
+    - Resposta: **21**
+    - Erro previsto 17: Calculou 3·5 + 2 sem usar os parênteses.
+    - Acerto: Exato! 3·(5 + 2) = 3·7 = 21.
+    - Erro: Resolva primeiro o que está dentro dos parênteses.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q064** (verdadeiro ou falso, fácil, fonte: ia) Para x = 3, as expressões 2x + 4 e x + 7 têm o mesmo valor numérico.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 2·3 + 4 = 10 e 3 + 7 = 10.
+    - Erro: Calcule cada uma substituindo x = 3.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q065** (múltipla escolha, fácil, fonte: ia) Qual é o valor de x/2 + 3 quando x = 8?
+    - Figura: tabela
+    - A) 5 (por que está errada: 5 não confere: calculou 8/4 + 3.)
+    - B) 7  **(correta)**
+    - C) 11 (por que está errada: Não dividiu 8 por 2.)
+    - D) 19 (por que está errada: 19 não confere: calculou 8·2 + 3.)
+    - Acerto: Correto! 8/2 + 3 = 4 + 3 = 7.
+    - Erro: Divida 8 por 2 e depois some 3.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q066** (numérica, fácil, fonte: ia) Se a = 2 e b = 3, calcule a · b + 4.
+    - Resposta: **10**
+    - Erro previsto 9: Somou 2 + 3 + 4 em vez de multiplicar 2·3.
+    - Acerto: Certo! 2·3 + 4 = 10.
+    - Erro: Multiplique primeiro a por b.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q067** (múltipla escolha, fácil, contextualizada, fonte: ia) A área de um triângulo é A = (b·h)/2. Para b = 10 e h = 4, qual é a área?
+    - Figura: triangulo
+    - A) 14 (por que está errada: 14 não confere: somou b + h.)
+    - B) 40 (por que está errada: Esqueceu de dividir por 2.)
+    - C) 20  **(correta)**
+    - D) 7 (por que está errada: Dividiu a soma por 2.)
+    - Acerto: Isso! (10·4)/2 = 20.
+    - Erro: Multiplique base por altura e divida por 2.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q068** (numérica, fácil, fonte: ia) Para x = 1, quanto vale x² + x + 1?
+    - Resposta: **3**
+    - Erro previsto 4: Somou 1 a mais; confira a operação pedida no enunciado.
+    - Acerto: Muito bem! 1 + 1 + 1 = 3.
+    - Erro: Substitua x por 1 em cada termo.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q069** (múltipla escolha, fácil, fonte: ia) Qual é o valor de 2x − 5 quando x = 2?
+    - Figura: reta_numerica
+    - A) 9 (por que está errada: 9 não confere: fez 2·2 + 5.)
+    - B) 1 (por que está errada: 1 não confere: calculou 5 − 4.)
+    - C) 3 (por que está errada: Somou em vez de subtrair.)
+    - D) −1  **(correta)**
+    - Acerto: Exato! 2·2 − 5 = 4 − 5 = −1.
+    - Erro: Cuidado com o sinal: 4 − 5 = −1.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q070** (numérica, média, fonte: ia) Calcule o valor de x² − 3x + 2 para x = −2.
+    - Figura: tabela
+    - Resposta: **12**
+    - Erro previsto 0: Calculou (−2)² como −4.
+    - Erro previsto 8: Errou o sinal de −3·(−2) = +6.
+    - Acerto: Perfeito! 4 + 6 + 2 = 12.
+    - Erro: Atenção aos sinais: (−2)² = +4 e −3·(−2) = +6.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q071** (múltipla escolha, média, fonte: ia) Se a = −1 e b = 3, qual é o valor de a² − 2ab + b²?
+    - Figura: tabela
+    - A) 16  **(correta)**
+    - B) 8 (por que está errada: Errou o sinal de −2ab.)
+    - C) 4 (por que está errada: Calculou (a + b)² = 2².)
+    - D) 2 (por que está errada: Esqueceu de elevar ao quadrado.)
+    - Acerto: Correto! (−1)² − 2(−1)(3) + 3² = 1 + 6 + 9 = 16 (ou (a − b)² = (−4)² = 16).
+    - Erro: Use (a − b)² ou substitua com parênteses.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q072** (numérica, média, contextualizada, fonte: ia) O volume de um bloco retangular é V = a·b·c. Se a = 5, b = 3 e c = 4, qual é o volume?
+    - Figura: tabela
+    - Resposta: **60**
+    - Erro previsto 12: Somou em vez de multiplicar.
+    - Erro previsto 30: Dividiu por 2 sem necessidade.
+    - Acerto: Exato! 5·3·4 = 60.
+    - Erro: Multiplique as três dimensões.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q073** (múltipla escolha, média, fonte: ia) Para x = 1/2, qual é o valor de 4x² + 2x?
+    - Figura: fracao_barra
+    - A) 3 (por que está errada: 4·(1/4) = 1 e 2·(1/2) = 1; soma é 2.)
+    - B) 2  **(correta)**
+    - C) 4 (por que está errada: Esqueceu de elevar 1/2 ao quadrado.)
+    - D) 1 (por que está errada: Esqueceu um dos termos.)
+    - Acerto: Isso! 4·(1/4) + 2·(1/2) = 1 + 1 = 2.
+    - Erro: Primeiro eleve (1/2)² = 1/4.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q074** (numérica, média, contextualizada, fonte: ia) Em uma conversão de temperatura aproximada, F = 1,8C + 32. Para C = 20, qual é o valor de F?
+    - Figura: tabela
+    - Resposta: **68**
+    - Erro previsto 52: Multiplicou C por 1 em vez de 1,8.
+    - Acerto: Certo! 1,8·20 + 32 = 36 + 32 = 68.
+    - Erro: Calcule 1,8 × 20 e depois some 32.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q075** (múltipla escolha, média, fonte: ia) Qual é o valor de (x + y)/(x − y) para x = 6 e y = 2?
+    - Figura: tabela
+    - A) 1 (por que está errada: Calculou (6 − 2)/(6 − 2).)
+    - B) 3 (por que está errada: Errou a divisão 8 ÷ 4.)
+    - C) 2  **(correta)**
+    - D) 4 (por que está errada: Calculou apenas o denominador.)
+    - Acerto: Muito bem! (6 + 2)/(6 − 2) = 8/4 = 2.
+    - Erro: Calcule o numerador e o denominador separadamente.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q076** (numérica, média, fonte: ia) Se x = 3, qual é o valor de 2x³ − x²?
+    - Figura: tabela
+    - Resposta: **45**
+    - Erro previsto 27: Esqueceu de multiplicar 3³ por 2.
+    - Erro previsto 54: Esqueceu de subtrair x² = 9.
+    - Acerto: Exato! 2·27 − 9 = 54 − 9 = 45.
+    - Erro: Calcule 3³ = 27 e 3² = 9 primeiro.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q077** (múltipla escolha, média, fonte: ia) Qual expressão resulta em 0 quando x = −2?
+    - Figura: plano_cartesiano
+    - A) x² + 4 (por que está errada: x² + 4 não confere: (−2)² + 4 = 8.)
+    - B) 2x + 2 (por que está errada: 2x + 2 não confere: 2(−2) + 2 = −2.)
+    - C) x − 2 (por que está errada: x − 2 não confere: −2 − 2 = −4.)
+    - D) x² − 4  **(correta)**
+    - Acerto: Correto! (−2)² − 4 = 4 − 4 = 0.
+    - Erro: Substitua x = −2 em cada opção.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q078** (numérica, difícil, fonte: ia) Se x = −1 e y = −2, calcule x²y − xy².
+    - Figura: tabela
+    - Resposta: **2**
+    - Erro previsto -6: Atenção aos sinais: x²y = −2 e xy² = −4.
+    - Erro previsto -2: Inverteu o sinal de (−2) − (−4).
+    - Acerto: Excelente! x²y = 1·(−2) = −2; xy² = (−1)·4 = −4; logo −2 − (−4) = 2.
+    - Erro: Calcule cada parcela com parênteses antes de subtrair.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q079** (múltipla escolha, difícil, fonte: ia) Qual é o valor de (a² − b²)/(a + b) para a = 17 e b = 13?
+    - Figura: tabela
+    - A) 4  **(correta)**
+    - B) 30 (por que está errada: 30 é a + b, não a − b.)
+    - C) 17 (por que está errada: 17 não confere: não é apenas a.)
+    - D) 13 (por que está errada: 13 não confere: não é apenas b.)
+    - Acerto: Brilhante! (a² − b²)/(a + b) = a − b = 17 − 13 = 4.
+    - Erro: Fatore a² − b² = (a + b)(a − b) para simplificar.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q080** (numérica, difícil, contextualizada, fonte: ia) A distância entre dois pontos no plano é dada por √((x₂ − x₁)² + (y₂ − y₁)²). Para A(1, 2) e B(4, 6), qual é a distância?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 7: Somou 3 + 4 sem usar Pitágoras.
+    - Erro previsto 25: Esqueceu de tirar a raiz quadrada.
+    - Acerto: Perfeito! √(3² + 4²) = √25 = 5.
+    - Erro: Calcule as diferenças Δx = 3 e Δy = 4 e aplique Pitágoras.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q081** (múltipla escolha, difícil, fonte: ia) Se x + 1/x = 4, qual é o valor de x² + 1/x²?
+    - Figura: tabela
+    - A) 12 (por que está errada: Subtraiu 4 em vez de 2.)
+    - B) 14  **(correta)**
+    - C) 16 (por que está errada: Esqueceu o termo do meio 2·x·(1/x) = 2.)
+    - D) 18 (por que está errada: Somou 2 em vez de subtrair.)
+    - Acerto: Excelente! (x + 1/x)² = x² + 2 + 1/x² = 16 → x² + 1/x² = 14.
+    - Erro: Eleve os dois lados ao quadrado.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q082** (numérica, difícil, fonte: ia) Calcule o valor de √(b² − 4ac) quando a = 2, b = −5, c = 2.
+    - Figura: tabela
+    - Resposta: **3**
+    - Erro previsto 9: 9 é Δ, falta extrair a raiz quadrada.
+    - Acerto: Exato! b² − 4ac = 25 − 16 = 9 → √9 = 3.
+    - Erro: Calcule o discriminante Δ e tire a raiz quadrada.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q083** (múltipla escolha, difícil, fonte: ia) Qual é o valor numérico de (x³ − y³)/(x − y) quando x = 3 e y = 1?
+    - Figura: tabela
+    - A) 7 (por que está errada: Esqueceu o termo xy.)
+    - B) 9 (por que está errada: 9 não confere: calculou 3².)
+    - C) 13  **(correta)**
+    - D) 26 (por que está errada: 26 é apenas x³ − y³, faltou dividir por 2.)
+    - Acerto: Muito bem! (27 − 1)/(3 − 1) = 26/2 = 13.
+    - Erro: Calcule numerador e denominador e divida.
+    - Obs.: ____________________
+
 ### 9A1.4: Expressões algébricas equivalentes
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A1.4_l01: Expressões algébricas equivalentes
 
@@ -6212,9 +8531,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: testando x = 1, (1 + 3)² = 16, enquanto 1² + 9 = 10.
     - Obs.: ____________________
 
+- [ ] **9A1.4_q051** (múltipla escolha, fácil, fonte: ia) A tabela mostra termos semelhantes. Qual é a forma reduzida de 3x + 5x?
+    - Figura: tabela
+    - A) 8x  **(correta)**
+    - B) 8x² (por que está errada: Não se soma expoente na adição.)
+    - C) 15x (por que está errada: 15x não confere: multiplicou.)
+    - D) 15x² (por que está errada: 15x² não confere: multiplicou tudo.)
+    - Acerto: Correto! Somamos os coeficientes: 3x + 5x = 8x.
+    - Erro: A resposta correta é 8x (Somamos os coeficientes: 3x + 5x = 8x).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q052** (múltipla escolha, fácil, fonte: ia) Qual expressão é equivalente a 2(x + 4) (tabela)?
+    - Figura: tabela
+    - A) 2x + 4 (por que está errada: Não multiplicou o 4.)
+    - B) 2x + 8  **(correta)**
+    - C) 2x + 6 (por que está errada: 2x + 6 não confere: somou 2 + 4.)
+    - D) x + 8 (por que está errada: Não multiplicou o x.)
+    - Acerto: Correto! Distributiva: 2·x + 2·4 = 2x + 8.
+    - Erro: Aplicando a propriedade distributiva: 2x + 8.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha, o retângulo tem base (x + 2) e altura 3. Qual expressão representa sua área?
+    - Figura: malha_quadriculada
+    - A) 3x + 2 (por que está errada: Esqueceu de multiplicar o 2.)
+    - B) x + 6 (por que está errada: Esqueceu de multiplicar o x.)
+    - C) 3x + 6  **(correta)**
+    - D) 3x + 5 (por que está errada: 3x + 5 não confere: somou 3 + 2.)
+    - Acerto: Correto! Área = 3(x + 2) = 3x + 6.
+    - Erro: Multiplicando cada termo por 3: 3x + 6.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q054** (múltipla escolha, fácil, fonte: ia) Qual expressão é equivalente a 9a − 4a (tabela)?
+    - Figura: tabela
+    - A) 5 (por que está errada: Perdeu a variável a.)
+    - B) 5a² (por que está errada: 5a² não confere: expoente errado.)
+    - C) 13a (por que está errada: Somou em vez de subtrair.)
+    - D) 5a  **(correta)**
+    - Acerto: Correto! (9 − 4)a = 5a.
+    - Erro: Mantemos a letra e subtraímos: 5a.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q055** (múltipla escolha, fácil, fonte: ia) Simplificando 2x + 3y + x (tabela), obtemos:
+    - Figura: tabela
+    - A) 3x + 3y  **(correta)**
+    - B) 5xy (por que está errada: Não se somam x e y.)
+    - C) 6xy (por que está errada: Não se somam x e y.)
+    - D) 2x + 4y (por que está errada: 2x + 4y não confere: somou errado.)
+    - Acerto: Correto! 2x + x = 3x, mantendo 3y.
+    - Erro: Juntamos apenas termos semelhantes: 3x + 3y.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q056** (numérica, fácil, fonte: ia) Qual é o coeficiente de x ao simplificar 4x + 6x − 3x (tabela)?
+    - Figura: tabela
+    - Resposta: **7**
+    - Erro previsto 13: Somou 3 em vez de subtrair.
+    - Acerto: Correto! 4 + 6 − 3 = 7.
+    - Erro: Resultado: 7x (coeficiente 7).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q057** (numérica, fácil, fonte: ia) No gráfico de áreas (x + x + x + x), qual número multiplica x na expressão equivalente?
+    - Figura: grafico_colunas
+    - Resposta: **4**
+    - Erro previsto 2: Contou metade.
+    - Acerto: Correto! x + x + x + x = 4x.
+    - Erro: A resposta correta é 4 (x + x + x + x = 4x).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q058** (verdadeiro ou falso, fácil, fonte: ia) As expressões x + x + x e 3x (tabela) são equivalentes para qualquer valor de x.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Ambas representam o triplo de x.
+    - Erro: Somar x três vezes é igual a multiplicar por 3.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q059** (verdadeiro ou falso, fácil, fonte: ia) As expressões 2x + 3 e 5x são equivalentes.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! Não se podem somar termos com x e termos sem x.
+    - Erro: 2x + 3 já está na forma mais simples.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q060** (múltipla escolha, fácil, fonte: ia) Qual é o resultado de x · x (tabela)?
+    - Figura: tabela
+    - A) 2x (por que está errada: 2x não confere: x + x = 2x.)
+    - B) x²  **(correta)**
+    - C) x + 2 (por que está errada: x + 2 não confere: não é soma.)
+    - D) 2x² (por que está errada: Multiplicou por 2 sem necessidade.)
+    - Acerto: Correto! Multiplicar x por x dá x².
+    - Erro: A resposta correta é x² (Multiplicar x por x dá x²).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q061** (múltipla escolha, fácil, fonte: ia) Qual expressão equivale a 5(y − 2)?
+    - A) 5y − 2 (por que está errada: 5y − 2 não confere: não distribuiu.)
+    - B) 5y + 10 (por que está errada: 5y + 10 não confere: sinal errado.)
+    - C) 5y − 10  **(correta)**
+    - D) y − 10 (por que está errada: y − 10 não confere: esqueceu 5y.)
+    - Acerto: Correto! 5y − 10.
+    - Erro: Distributiva: 5·y − 5·2 = 5y − 10.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q062** (múltipla escolha, fácil, fonte: ia) Simplifique: 7m − m.
+    - A) 6 (por que está errada: 6 não confere: perdeu m.)
+    - B) 8m (por que está errada: 8m não confere: somou.)
+    - C) 7 (por que está errada: Subtraiu m errado.)
+    - D) 6m  **(correta)**
+    - Acerto: Correto! 7m − 1m = 6m.
+    - Erro: O coeficiente de −m é −1.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q063** (múltipla escolha, fácil, fonte: ia) Qual é o resultado de 2x · 3x?
+    - A) 6x²  **(correta)**
+    - B) 5x² (por que está errada: Somou coeficientes.)
+    - C) 6x (por que está errada: Esqueceu o expoente.)
+    - D) 5x (por que está errada: 5x não confere: somou.)
+    - Acerto: Correto! (2×3)(x·x) = 6x².
+    - Erro: Multiplicamos coeficientes e somamos expoentes.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q064** (múltipla escolha, fácil, fonte: ia) Qual expressão é igual a 10 + 2x − 4?
+    - A) 14 + 2x (por que está errada: 14 + 2x não confere: somou 10+4.)
+    - B) 6 + 2x  **(correta)**
+    - C) 8x (por que está errada: 8x não confere: juntou com x.)
+    - D) 12x (por que está errada: 12x não confere: juntou com x.)
+    - Acerto: Correto! 10 − 4 = 6 ⇒ 6 + 2x.
+    - Erro: Reduzimos os termos constantes: 6 + 2x.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q065** (múltipla escolha, fácil, fonte: ia) Fatorando 4x + 8, obtemos:
+    - A) 2(x + 4) (por que está errada: 2(x + 4) não confere: daria 2x + 8.)
+    - B) 4(x + 8) (por que está errada: 4(x + 8) não confere: daria 4x + 32.)
+    - C) 4(x + 2)  **(correta)**
+    - D) 8(x + 1) (por que está errada: 8(x + 1) não confere: daria 8x + 8.)
+    - Acerto: Correto! 4(x + 2) = 4x + 8.
+    - Erro: Colocando o fator comum 4 em evidência: 4(x + 2).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q066** (numérica, fácil, fonte: ia) Ao expandir 3(x + 5) = 3x + k, qual é o valor de k?
+    - Resposta: **15**
+    - Erro previsto 8: Somou 3 + 5.
+    - Acerto: Correto! 3 × 5 = 15.
+    - Erro: A resposta correta é 15 (3 × 5 = 15).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q067** (numérica, fácil, fonte: ia) Qual é o coeficiente de x² em 5x² + 2x − x²?
+    - Resposta: **4**
+    - Erro previsto 6: Somou 5 + 1.
+    - Acerto: Correto! 5 − 1 = 4.
+    - Erro: A resposta correta é 4 (5 − 1 = 4).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q068** (verdadeiro ou falso, fácil, fonte: ia) As expressões a + b e b + a são equivalentes.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Propriedade comutativa da adição.
+    - Erro: A ordem das parcelas não altera a soma.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q069** (verdadeiro ou falso, fácil, fonte: ia) As expressões a − b e b − a são sempre equivalentes.
+    - Gabarito: **falso**
+    - Acerto: Correto! A subtração não é comutativa (ex.: 5 − 2 ≠ 2 − 5).
+    - Erro: Elas são opostas uma da outra.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q070** (múltipla escolha, fácil, fonte: ia) Qual é o perímetro de um retângulo de lados a e b?
+    - A) ab (por que está errada: ab não confere: área.)
+    - B) a + b (por que está errada: a + b não confere: meio perímetro.)
+    - C) a² + b² (por que está errada: Soma de quadrados.)
+    - D) 2a + 2b  **(correta)**
+    - Acerto: Correto! 2(a + b) = 2a + 2b.
+    - Erro: P = a + b + a + b = 2a + 2b.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q071** (múltipla escolha, média, fonte: ia) Qual expressão é equivalente ao produto notável (x + 3)² (tabela)?
+    - Figura: tabela
+    - A) x² + 6x + 9  **(correta)**
+    - B) x² + 3x + 9 (por que está errada: Faltou o fator 2 no meio.)
+    - C) x² + 9 (por que está errada: Esqueceu o termo do meio.)
+    - D) 2x + 6 (por que está errada: Dobrou em vez de elevar ao quadrado.)
+    - Acerto: Correto! x² + 2·x·3 + 3² = x² + 6x + 9.
+    - Erro: Quadrado da soma: a² + 2ab + b².
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q072** (múltipla escolha, média, fonte: ia) Expandindo (x + 2)(x − 2) (tabela), obtemos:
+    - Figura: tabela
+    - A) x² + 4 (por que está errada: x² + 4 não confere: sinal errado.)
+    - B) x² − 4  **(correta)**
+    - C) x² − 4x − 4 (por que está errada: Não cancelou +2x e −2x.)
+    - D) 2x (por que está errada: 2x não confere: erro.)
+    - Acerto: Correto! Diferença de quadrados: x² − 2² = x² − 4.
+    - Erro: (a + b)(a − b) = a² − b².
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q073** (múltipla escolha, média, contextualizada, fonte: ia) A área do retângulo composto na malha é a soma das partes x² e 5x. Qual forma fatorada equivale a x² + 5x?
+    - Figura: malha_quadriculada
+    - A) x²(5) (por que está errada: x²(5) não confere: daria 5x².)
+    - B) 5(x + 1) (por que está errada: 5(x + 1) não confere: daria 5x + 5.)
+    - C) x(x + 5)  **(correta)**
+    - D) (x + 5)² (por que está errada: Daria x² + 10x + 25.)
+    - Acerto: Correto! x(x + 5) = x² + 5x.
+    - Erro: Colocando x em evidência: x(x + 5).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q074** (numérica, média, fonte: ia) Ao expandir (x − 4)² = x² − bx + 16 (tabela), qual é o valor de b?
+    - Figura: tabela
+    - Resposta: **8**
+    - Erro previsto 4: Esqueceu de multiplicar por 2.
+    - Acerto: Correto! 2 × 4 = 8.
+    - Erro: A resposta correta é 8 (2 × 4 = 8).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q075** (múltipla escolha, média, fonte: ia) Simplificando 3(x + 2) − (x + 1) (tabela), qual expressão obtemos?
+    - Figura: tabela
+    - A) 2x + 1 (por que está errada: Erro no constante.)
+    - B) 2x + 7 (por que está errada: Não distribuiu o sinal negativo.)
+    - C) 4x + 5 (por que está errada: 4x + 5 não confere: somou x.)
+    - D) 2x + 5  **(correta)**
+    - Acerto: Correto! 3x + 6 − x − 1 = 2x + 5.
+    - Erro: Atenção ao sinal de −(x + 1) = −x − 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q076** (verdadeiro ou falso, média, fonte: ia) Fatorando x² − 9 (tabela), obtemos exatamente (x + 3)(x − 3).
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Diferença de quadrados: x² − 3² = (x + 3)(x − 3).
+    - Erro: A afirmação é verdadeiro (Diferença de quadrados: x² − 3² = (x + 3)(x − 3)).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q077** (múltipla escolha, média, fonte: ia) Qual expressão é equivalente a (x + 1)(x + 4) (tabela)?
+    - Figura: tabela
+    - A) x² + 5x + 4  **(correta)**
+    - B) x² + 4x + 4 (por que está errada: x² + 4x + 4 não confere: 1+4=5.)
+    - C) x² + 5x + 5 (por que está errada: x² + 5x + 5 não confere: 1×4=4.)
+    - D) 2x + 5 (por que está errada: Somou em vez de multiplicar.)
+    - Acerto: Correto! x² + 4x + x + 4 = x² + 5x + 4.
+    - Erro: Distributiva dupla: x² + 5x + 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q078** (numérica, média, fonte: ia) Se x² + 6x + 9 = (x + k)² (tabela), qual é o valor positivo de k?
+    - Figura: tabela
+    - Resposta: **3**
+    - Erro previsto 9: Esqueceu de extrair a raiz de 9.
+    - Acerto: Correto! √9 = 3 e 2 × 3 = 6.
+    - Erro: A resposta correta é 3 (√9 = 3 e 2 × 3 = 6).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q079** (múltipla escolha, média, fonte: ia) Fatorando 6a² + 9a (tabela) pelo fator comum máximo, obtemos:
+    - Figura: tabela
+    - A) 3(2a² + 3a) (por que está errada: Faltou colocar a em evidência.)
+    - B) 3a(2a + 3)  **(correta)**
+    - C) a(6a + 9) (por que está errada: Faltou colocar 3 em evidência.)
+    - D) 6a(a + 3) (por que está errada: 6a(a + 3) não confere: daria 6a² + 18a.)
+    - Acerto: Correto! MDC(6a², 9a) = 3a ⇒ 3a(2a + 3).
+    - Erro: 3a × 2a = 6a² e 3a × 3 = 9a.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q080** (múltipla escolha, difícil, fonte: ia) Simplificando a fração algébrica (x² − 4) / (x − 2) para x ≠ 2 (tabela), obtemos:
+    - Figura: tabela
+    - A) x² − 2 (por que está errada: x² − 2 não confere: erro.)
+    - B) x − 2 (por que está errada: Cancelou o fator errado.)
+    - C) x + 2  **(correta)**
+    - D) 2 (por que está errada: 2 não confere: erro.)
+    - Acerto: Correto! (x + 2)(x − 2) / (x − 2) = x + 2.
+    - Erro: Fatorando o numerador e simplificando (x − 2): x + 2.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q081** (múltipla escolha, difícil, fonte: ia) Qual é a forma expandida de (2x − 3)² (tabela)?
+    - Figura: tabela
+    - A) 2x² − 12x + 9 (por que está errada: 2x² − 12x + 9 não confere: não elevou o 2.)
+    - B) 4x² − 6x + 9 (por que está errada: Faltou multiplicar o meio por 2.)
+    - C) 4x² − 9 (por que está errada: Esqueceu o termo central.)
+    - D) 4x² − 12x + 9  **(correta)**
+    - Acerto: Correto! (2x)² − 2(2x)(3) + 3² = 4x² − 12x + 9.
+    - Erro: A resposta correta é 4x² − 12x + 9 ((2x)² − 2(2x)(3) + 3² = 4x² − 12x + 9).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q082** (numérica, difícil, fonte: ia) Calcule o valor numérico de (x + y)² − (x − y)² (tabela) quando x = 3 e y = 2.
+    - Figura: tabela
+    - Resposta: **24**
+    - Erro previsto 0: Cancelou os dois termos.
+    - Acerto: Correto! (x + y)² − (x − y)² = 4xy = 4 × 3 × 2 = 24.
+    - Erro: A resposta correta é 24 ((x + y)² − (x − y)² = 4xy = 4 × 3 × 2 = 24).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q083** (múltipla escolha, difícil, fonte: ia) Fatorando x² + 5x + 6 (tabela), qual par de fatores encontramos?
+    - Figura: tabela
+    - A) (x + 2)(x + 3)  **(correta)**
+    - B) (x + 1)(x + 6) (por que está errada: (x + 1)(x + 6) não confere: soma = 7.)
+    - C) (x − 2)(x − 3) (por que está errada: (x − 2)(x − 3) não confere: soma = −5.)
+    - D) (x + 5)(x + 1) (por que está errada: (x + 5)(x + 1) não confere: produto = 5.)
+    - Acerto: Correto! 2 + 3 = 5 e 2 × 3 = 6.
+    - Erro: (x + 2)(x + 3) = x² + 5x + 6.
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q084** (numérica, difícil, fonte: ia) Usando diferença de quadrados (a² − b² = (a+b)(a−b)), calcule 51² − 49² (tabela).
+    - Figura: tabela
+    - Resposta: **200**
+    - Erro previsto 4: Calculou (51 − 49)².
+    - Acerto: Correto! (51 + 49)(51 − 49) = 100 × 2 = 200.
+    - Erro: A resposta correta é 200 ((51 + 49)(51 − 49) = 100 × 2 = 200).
+    - Obs.: ____________________
+
+- [ ] **9A1.4_q085** (verdadeiro ou falso, difícil, fonte: ia) A expressão (x + 1)² é sempre igual a x² + 1 para todo número real x.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! Contraexemplo x = 1: (1+1)² = 4 ≠ 1²+1 = 2. Falta o termo 2x.
+    - Erro: O correto é (x + 1)² = x² + 2x + 1.
+    - Obs.: ____________________
+
 ### 9A1.3: Padrão de sequências
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A1.3_l01: Padrão de sequências numéricas e figurais
 
@@ -6369,9 +8994,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: 4 − 1 = 3, 9 − 4 = 5, 16 − 9 = 7 (as diferenças não são constantes).
     - Obs.: ____________________
 
+- [ ] **9A1.3_q051** (múltipla escolha, fácil, fonte: ia) Observe a sequência na tabela. Qual é o próximo número (5º termo)?
+    - Figura: tabela
+    - A) 13  **(correta)**
+    - B) 12 (por que está errada: 12 não confere: somou 1.)
+    - C) 11 (por que está errada: 11 não confere: 4º termo.)
+    - D) 14 (por que está errada: 14 não confere: somou 3.)
+    - Acerto: Correto! A sequência soma 2 a cada passo: 5, 7, 9, 11, 13.
+    - Erro: Padrão: +2 em cada termo.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q052** (múltipla escolha, fácil, fonte: ia) O gráfico de colunas mostra uma sequência de múltiplos de 5. Qual é o 5º termo?
+    - Figura: grafico_colunas
+    - A) 20 (por que está errada: 20 não confere: 4º termo.)
+    - B) 25  **(correta)**
+    - C) 30 (por que está errada: 30 não confere: 6º termo.)
+    - D) 35 (por que está errada: 35 não confere: 7º termo.)
+    - Acerto: Correto! 5, 10, 15, 20, 25.
+    - Erro: A resposta correta é 25 (5, 10, 15, 20, 25).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q053** (múltipla escolha, fácil, fonte: ia) A sequência na tabela dobra a cada passo. Qual é o 4º termo?
+    - Figura: tabela
+    - A) 12 (por que está errada: 12 não confere: somou 6.)
+    - B) 16 (por que está errada: 16 não confere: erro.)
+    - C) 24  **(correta)**
+    - D) 20 (por que está errada: 20 não confere: erro.)
+    - Acerto: Correto! 3, 6, 12, 24.
+    - Erro: Multiplicando por 2: 12 × 2 = 24.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q054** (múltipla escolha, fácil, fonte: ia) Na reta numérica, os pontos saltam de 3 em 3. Qual é o próximo ponto após 11?
+    - Figura: reta_numerica
+    - A) 13 (por que está errada: 13 não confere: 11+2.)
+    - B) 16 (por que está errada: 16 não confere: 11+5.)
+    - C) 15 (por que está errada: 15 não confere: 11+4.)
+    - D) 14  **(correta)**
+    - Acerto: Correto! 2, 5, 8, 11, 14.
+    - Erro: A resposta correta é 14 (2, 5, 8, 11, 14).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q055** (múltipla escolha, fácil, fonte: ia) Qual expressão algébrica gera os termos da tabela (n = posição)?
+    - Figura: tabela
+    - A) 2n  **(correta)**
+    - B) n + 1 (por que está errada: n + 1 não confere: para n=2 daria 3.)
+    - C) 2n + 1 (por que está errada: 2n + 1 não confere: para n=1 daria 3.)
+    - D) 3n (por que está errada: 3n não confere: para n=1 daria 3.)
+    - Acerto: Correto! 2(1)=2, 2(2)=4, 2(3)=6, 2(4)=8.
+    - Erro: Cada termo é o dobro da posição: 2n.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q056** (numérica, fácil, fonte: ia) Qual é o próximo número da sequência decrescente da tabela (20, 17, 14, 11, ?)?
+    - Figura: tabela
+    - Resposta: **8**
+    - Erro previsto 9: Subtraiu 2 em vez de 3.
+    - Acerto: Correto! 11 − 3 = 8.
+    - Erro: O padrão subtrai 3 a cada termo.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q057** (numérica, fácil, fonte: ia) Quantos quadradinhos terá a próxima figura (4ª) seguindo a sequência 1, 4, 9, ? (quadrados perfeitos)?
+    - Figura: malha_quadriculada
+    - Resposta: **16**
+    - Erro previsto 12: Somou 3.
+    - Acerto: Correto! 4² = 16 quadradinhos.
+    - Erro: O padrão é n²: 1², 2², 3², 4² = 16.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q058** (verdadeiro ou falso, fácil, fonte: ia) Na tabela, a regra que gera os valores é 3n (triplo da posição).
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 3×1=3, 3×2=6, 3×3=9.
+    - Erro: Todos os termos seguem 3n.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q059** (verdadeiro ou falso, fácil, fonte: ia) O próximo termo da sequência 1, 3, 6, 10 (gráfico) é 14.
+    - Figura: grafico_colunas
+    - Gabarito: **falso**
+    - Acerto: Correto! As diferenças são +2, +3, +4, logo a próxima é +5: 10 + 5 = 15.
+    - Erro: 10 + 5 = 15 (números triangulares).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q060** (múltipla escolha, fácil, fonte: ia) Qual é o 5º termo da sequência de potências de 2 na tabela (2, 4, 8, 16, ?)?
+    - Figura: tabela
+    - A) 24 (por que está errada: 24 não confere: somou 8.)
+    - B) 32  **(correta)**
+    - C) 30 (por que está errada: 30 não confere: erro.)
+    - D) 28 (por que está errada: 28 não confere: erro.)
+    - Acerto: Correto! 16 × 2 = 32 (2⁵).
+    - Erro: Dobramos o termo anterior: 32.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q061** (múltipla escolha, fácil, fonte: ia) Qual é o próximo número de 4, 8, 12, 16, ...?
+    - A) 18 (por que está errada: 18 não confere: +2.)
+    - B) 22 (por que está errada: 22 não confere: +6.)
+    - C) 20  **(correta)**
+    - D) 24 (por que está errada: 24 não confere: +8.)
+    - Acerto: Correto! Soma 4: 16 + 4 = 20.
+    - Erro: A resposta correta é 20 (Soma 4: 16 + 4 = 20).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q062** (múltipla escolha, fácil, fonte: ia) Qual é o termo que falta em 10, 20, ?, 40, 50?
+    - A) 25 (por que está errada: 25 não confere: erro.)
+    - B) 32 (por que está errada: 32 não confere: erro.)
+    - C) 35 (por que está errada: 35 não confere: erro.)
+    - D) 30  **(correta)**
+    - Acerto: Correto! Padrão +10: 30.
+    - Erro: A resposta correta é 30 (Padrão +10: 30).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q063** (múltipla escolha, fácil, fonte: ia) Na sequência de números ímpares 1, 3, 5, 7, ..., qual é o 6º termo?
+    - A) 11  **(correta)**
+    - B) 9 (por que está errada: 9 não confere: 5º termo.)
+    - C) 13 (por que está errada: 13 não confere: 7º termo.)
+    - D) 15 (por que está errada: 15 não confere: 8º termo.)
+    - Acerto: Correto! 2(6) − 1 = 11.
+    - Erro: A resposta correta é 11 (2(6) − 1 = 11).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q064** (múltipla escolha, fácil, fonte: ia) Qual é o próximo termo de 100, 90, 80, 70, ...?
+    - A) 65 (por que está errada: 65 não confere: −5.)
+    - B) 60  **(correta)**
+    - C) 55 (por que está errada: 55 não confere: −15.)
+    - D) 50 (por que está errada: 50 não confere: −20.)
+    - Acerto: Correto! Subtrai 10: 60.
+    - Erro: A resposta correta é 60 (Subtrai 10: 60).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q065** (múltipla escolha, fácil, fonte: ia) Qual expressão dá o n-ésimo número ímpar (1, 3, 5, ...)?
+    - A) n + 2 (por que está errada: n + 2 não confere: dá 3, 4, 5.)
+    - B) 2n (por que está errada: 2n não confere: pares.)
+    - C) 2n − 1  **(correta)**
+    - D) n² (por que está errada: n² não confere: quadrados.)
+    - Acerto: Correto! 2(1)−1=1, 2(2)−1=3, 2(3)−1=5.
+    - Erro: Regra dos ímpares: 2n − 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q066** (numérica, fácil, fonte: ia) Qual é o 10º termo da sequência 3n (3, 6, 9, ...)?
+    - Resposta: **30**
+    - Erro previsto 13: Somou 10 + 3.
+    - Acerto: Correto! 3 × 10 = 30.
+    - Erro: A resposta correta é 30 (3 × 10 = 30).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q067** (numérica, fácil, fonte: ia) Qual é o próximo número de 1, 2, 4, 8, ...?
+    - Resposta: **16**
+    - Erro previsto 10: Somou 2.
+    - Acerto: Correto! 8 × 2 = 16.
+    - Erro: A resposta correta é 16 (8 × 2 = 16).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q068** (verdadeiro ou falso, fácil, fonte: ia) A sequência 5, 10, 15, 20 cresce com razão constante +5.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! A diferença entre termos consecutivos é sempre 5.
+    - Erro: Trata-se de uma progressão aritmética de razão 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q069** (verdadeiro ou falso, fácil, fonte: ia) Na sequência de Fibonacci (1, 1, 2, 3, 5, ...), o próximo termo é 7.
+    - Gabarito: **falso**
+    - Acerto: Correto! Cada termo é a soma dos dois anteriores: 3 + 5 = 8.
+    - Erro: A afirmação é falso (Cada termo é a soma dos dois anteriores: 3 + 5 = 8).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q070** (múltipla escolha, fácil, fonte: ia) Qual é a regra recursiva da sequência 6, 12, 18, 24, ...?
+    - A) Subtrair 6 (por que está errada: Subtrair 6 não confere: diminuiria.)
+    - B) Multiplicar o anterior por 2 (por que está errada: Multiplicar o anterior por 2 não confere: daria 6, 12, 24.)
+    - C) Somar 12 ao anterior (por que está errada: Somar 12 ao anterior não confere: daria 6, 18.)
+    - D) Somar 6 ao anterior  **(correta)**
+    - Acerto: Correto! Sempre somamos 6.
+    - Erro: A resposta correta é Somar 6 ao anterior (Sempre somamos 6).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q071** (múltipla escolha, média, fonte: ia) Qual expressão algébrica gera exatamente a tabela (n = posição)?
+    - Figura: tabela
+    - A) 3n − 1  **(correta)**
+    - B) 2n + 1 (por que está errada: 2n + 1 não confere: para n=2 dá 5.)
+    - C) n + 3 (por que está errada: n + 3 não confere: para n=1 dá 4.)
+    - D) 2n + 2 (por que está errada: 2n + 2 não confere: para n=1 dá 4.)
+    - Acerto: Correto! 3(1)−1=2, 3(2)−1=5, 3(3)−1=8, 3(4)−1=11.
+    - Erro: A razão é 3 (coeficiente de n); ajustando para n=1 dar 2: 3n − 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q072** (múltipla escolha, média, fonte: ia) A sequência de quadrados na tabela (1º=1, 2º=4, 3º=9...) tem qual 7º termo?
+    - Figura: tabela
+    - A) 36 (por que está errada: 36 não confere: 6².)
+    - B) 49  **(correta)**
+    - C) 42 (por que está errada: 42 não confere: erro.)
+    - D) 64 (por que está errada: 64 não confere: 8².)
+    - Acerto: Correto! 7² = 49.
+    - Erro: Termo geral n² ⇒ 7² = 49.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q073** (múltipla escolha, média, fonte: ia) Uma sequência figural de palitos usa 4 na 1ª figura, 7 na 2ª e 10 na 3ª (gráfico). Quantos palitos terá a 10ª figura?
+    - Figura: grafico_colunas
+    - A) 28 (por que está errada: 28 não confere: 3×9+1.)
+    - B) 30 (por que está errada: 30 não confere: 3×10.)
+    - C) 31  **(correta)**
+    - D) 34 (por que está errada: 34 não confere: 3×11+1.)
+    - Acerto: Correto! Fórmula 3n + 1 ⇒ 3(10) + 1 = 31 palitos.
+    - Erro: Cada nova figura acrescenta 3 palitos: 3n + 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q074** (numérica, média, fonte: ia) Qual é o 20º termo da sequência definida por T(n) = 4n + 2 na tabela?
+    - Figura: tabela
+    - Resposta: **82**
+    - Erro previsto 80: Esqueceu de somar 2.
+    - Acerto: Correto! 4 × 20 + 2 = 82.
+    - Erro: A resposta correta é 82 (4 × 20 + 2 = 82).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q075** (múltipla escolha, média, fonte: ia) Na reta, uma sequência segue o padrão +2,5. Qual é o próximo termo após 7,5?
+    - Figura: reta_numerica
+    - A) 9,5 (por que está errada: 9,5 não confere: +2.)
+    - B) 11 (por que está errada: 11 não confere: +3,5.)
+    - C) 10,5 (por que está errada: 10,5 não confere: +3.)
+    - D) 10  **(correta)**
+    - Acerto: Correto! 7,5 + 2,5 = 10.
+    - Erro: A resposta correta é 10 (7,5 + 2,5 = 10).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q076** (verdadeiro ou falso, média, fonte: ia) A sequência 2, 6, 18, 54 (tabela) é formada multiplicando cada termo por 3.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 2×3=6, 6×3=18, 18×3=54.
+    - Erro: Progressão geométrica de razão 3.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q077** (múltipla escolha, média, fonte: ia) Qual é o valor de n (posição) em que o termo da sequência T(n) = 5n − 2 (tabela) vale 48?
+    - Figura: tabela
+    - A) 10  **(correta)**
+    - B) 9 (por que está errada: 9 não confere: 43.)
+    - C) 8 (por que está errada: 8 não confere: 38.)
+    - D) 11 (por que está errada: 11 não confere: 53.)
+    - Acerto: Correto! 5n − 2 = 48 ⇒ 5n = 50 ⇒ n = 10.
+    - Erro: A resposta correta é 10 (5n − 2 = 48 ⇒ 5n = 50 ⇒ n = 10).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q078** (numérica, média, fonte: ia) Uma sequência começa em 3 e multiplica por 2 a cada termo (tabela). Qual é o 5º termo?
+    - Figura: tabela
+    - Resposta: **48**
+    - Erro previsto 24: Parou no 4º termo.
+    - Acerto: Correto! 3, 6, 12, 24, 48.
+    - Erro: A resposta correta é 48 (3, 6, 12, 24, 48).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q079** (múltipla escolha, média, fonte: ia) A tabela mostra 3 termos de uma sequência. Qual é o termo geral?
+    - Figura: tabela
+    - A) 2n + 1 (por que está errada: 2n + 1 não confere: para n=3 daria 7.)
+    - B) n² + 1  **(correta)**
+    - C) n + 2 (por que está errada: n + 2 não confere: para n=3 daria 5.)
+    - D) 3n (por que está errada: 3n não confere: para n=1 daria 3.)
+    - Acerto: Correto! 1²+1=2, 2²+1=5, 3²+1=10.
+    - Erro: Cada termo é o quadrado da posição mais 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q080** (múltipla escolha, difícil, fonte: ia) Quantos quadradinhos terá a borda de um quadrado n × n (exemplo 4 × 4 na malha) para n = 10?
+    - Figura: malha_quadriculada
+    - A) 32 (por que está errada: 32 não confere: erro.)
+    - B) 40 (por que está errada: Contou os 4 cantos duas vezes.)
+    - C) 36  **(correta)**
+    - D) 44 (por que está errada: 44 não confere: erro.)
+    - Acerto: Correto! Fórmula da borda: 4n − 4. Para n = 10: 40 − 4 = 36.
+    - Erro: Subtraímos os 4 cantos contados em dobro: 4(10) − 4 = 36.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q081** (múltipla escolha, difícil, fonte: ia) Qual é a soma dos 5 primeiros termos da sequência 2, 5, 8, ... (tabela)?
+    - Figura: tabela
+    - A) 35 (por que está errada: 35 não confere: erro de soma.)
+    - B) 50 (por que está errada: 50 não confere: erro de soma.)
+    - C) 45 (por que está errada: 45 não confere: erro de soma.)
+    - D) 40  **(correta)**
+    - Acerto: Correto! Termos: 2, 5, 8, 11, 14. Soma = 2+5+8+11+14 = 40.
+    - Erro: PA: (2 + 14) × 5 ÷ 2 = 40.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q082** (numérica, difícil, fonte: ia) Qual é o 10º número triangular usando T(n) = n(n + 1)/2 (tabela)?
+    - Figura: tabela
+    - Resposta: **55**
+    - Erro previsto 50: Dividiu n² por 2.
+    - Acerto: Correto! 10 × 11 ÷ 2 = 55.
+    - Erro: A resposta correta é 55 (10 × 11 ÷ 2 = 55).
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q083** (múltipla escolha, difícil, fonte: ia) Uma sequência alterna sinais: 1, −2, 4, −8, ... (tabela). Qual é o 6º termo?
+    - Figura: tabela
+    - A) −32  **(correta)**
+    - B) −16 (por que está errada: 5º termo invertido.)
+    - C) 16 (por que está errada: 16 não confere: 5º termo.)
+    - D) 32 (por que está errada: 32 não confere: errou o sinal.)
+    - Acerto: Correto! Razão −2: 1, −2, 4, −8, 16, −32.
+    - Erro: 6º termo = 16 × (−2) = −32.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q084** (numérica, difícil, fonte: ia) Em uma sequência linear com a₁ = 7 e a₅ = 23 (tabela), qual é a razão constante r?
+    - Figura: tabela
+    - Resposta: **4**
+    - Erro previsto 16: Não dividiu por 4 passos.
+    - Acerto: Correto! (23 − 7) ÷ (5 − 1) = 16 ÷ 4 = 4.
+    - Erro: De a₁ até a₅ há 4 passos de tamanho 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.3_q085** (verdadeiro ou falso, difícil, fonte: ia) Na tabela, as expressões n² e 2n + (n−1)² − 1 geram exatamente os mesmos valores para n = 1, 2 e 3.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Expandindo: 2n + (n² − 2n + 1) − 1 = n² para todo n.
+    - Erro: As duas expressões são algebricamente idênticas a n².
+    - Obs.: ____________________
+
 ### 9A1.1: Resolver equação do 1º grau
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A1.1_l01: Resolver equação do 1º grau
 
@@ -6527,9 +9458,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: −2·5 = −10 ≠ 10. A solução correta é x = −5.
     - Obs.: ____________________
 
+- [ ] **9A1.1_q051** (múltipla escolha, fácil, fonte: ia) Observe a equação na tabela. Qual é o valor de x?
+    - Figura: tabela
+    - A) 5  **(correta)**
+    - B) 4 (por que está errada: 4 não confere: 4 + 7 = 11.)
+    - C) 3 (por que está errada: 3 não confere: 3 + 7 = 10.)
+    - D) 6 (por que está errada: 6 não confere: 6 + 7 = 13.)
+    - Acerto: Correto! x = 12 − 7 = 5.
+    - Erro: Subtraindo 7 dos dois lados: x = 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q052** (múltipla escolha, fácil, fonte: ia) Qual é a solução de 3x = 18 (valores na tabela)?
+    - Figura: tabela
+    - A) 4 (por que está errada: 4 não confere: 3 × 4 = 12.)
+    - B) 6  **(correta)**
+    - C) 5 (por que está errada: 5 não confere: 3 × 5 = 15.)
+    - D) 9 (por que está errada: 9 não confere: 3 × 9 = 27.)
+    - Acerto: Correto! x = 18 ÷ 3 = 6.
+    - Erro: Dividindo ambos os lados por 3: x = 6.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q053** (múltipla escolha, fácil, fonte: ia) Na reta numérica, o ponto P é a raiz da equação x − 4 = 1. Que número é P?
+    - Figura: reta_numerica
+    - A) 3 (por que está errada: 3 não confere: 3 − 4 = −1.)
+    - B) 4 (por que está errada: 4 não confere: 4 − 4 = 0.)
+    - C) 5  **(correta)**
+    - D) 6 (por que está errada: 6 não confere: 6 − 4 = 2.)
+    - Acerto: Correto! x = 1 + 4 = 5.
+    - Erro: Somando 4 aos dois lados: x = 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q054** (múltipla escolha, fácil, fonte: ia) O gráfico mostra o valor de x e o de 2x + 1. Se 2x + 1 = 9, quanto vale x?
+    - Figura: grafico_colunas
+    - A) 3 (por que está errada: 3 não confere: 2×3+1 = 7.)
+    - B) 8 (por que está errada: Não dividiu por 2.)
+    - C) 5 (por que está errada: 5 não confere: 2×5+1 = 11.)
+    - D) 4  **(correta)**
+    - Acerto: Correto! 2x = 8 ⇒ x = 4.
+    - Erro: Subtraímos 1 (8) e dividimos por 2: x = 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q055** (múltipla escolha, fácil, fonte: ia) Resolva a equação x/2 = 6 indicada na tabela.
+    - Figura: tabela
+    - A) 12  **(correta)**
+    - B) 8 (por que está errada: 8 não confere: somou.)
+    - C) 10 (por que está errada: 10 não confere: erro de tabuada.)
+    - D) 3 (por que está errada: Dividiu em vez de multiplicar.)
+    - Acerto: Correto! x = 6 × 2 = 12.
+    - Erro: Multiplicando ambos os lados por 2: x = 12.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q056** (numérica, fácil, fonte: ia) Qual é o valor de x na equação 2x = 14 apresentada na tabela?
+    - Figura: tabela
+    - Resposta: **7**
+    - Erro previsto 12: Subtraindo 2 em vez de dividir.
+    - Acerto: Correto! x = 14 ÷ 2 = 7.
+    - Erro: A resposta correta é 7 (x = 14 ÷ 2 = 7).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q057** (numérica, fácil, fonte: ia) Qual é a raiz de x + 9 = 15 marcada na reta?
+    - Figura: reta_numerica
+    - Resposta: **6**
+    - Erro previsto 24: Somou 15 + 9.
+    - Acerto: Correto! x = 15 − 9 = 6.
+    - Erro: A resposta correta é 6 (x = 15 − 9 = 6).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q058** (verdadeiro ou falso, fácil, fonte: ia) O número x = 3 é solução da equação 4x − 2 = 10 (tabela).
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 4(3) − 2 = 12 − 2 = 10.
+    - Erro: Substituindo x = 3, a igualdade é verdadeira.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q059** (verdadeiro ou falso, fácil, fonte: ia) O número x = 5 é solução da equação 2x + 3 = 11 (tabela).
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! 2(5) + 3 = 13 ≠ 11 (a solução correta é x = 4).
+    - Erro: Substituindo x = 5 obtemos 13, não 11.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q060** (múltipla escolha, fácil, fonte: ia) Na tabela, 5x − 5 = 20. Qual é o valor de x?
+    - Figura: tabela
+    - A) 3 (por que está errada: 3 não confere: 5×3−5 = 10.)
+    - B) 5  **(correta)**
+    - C) 4 (por que está errada: 4 não confere: 5×4−5 = 15.)
+    - D) 6 (por que está errada: 6 não confere: 5×6−5 = 25.)
+    - Acerto: Correto! 5x = 25 ⇒ x = 5.
+    - Erro: Somando 5 (25) e dividindo por 5: x = 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q061** (múltipla escolha, fácil, fonte: ia) Qual é o valor de x em x + 8 = 20?
+    - A) 10 (por que está errada: 10 não confere: erro de conta.)
+    - B) 14 (por que está errada: 14 não confere: erro de conta.)
+    - C) 12  **(correta)**
+    - D) 28 (por que está errada: Somou em vez de subtrair.)
+    - Acerto: Correto! x = 20 − 8 = 12.
+    - Erro: A resposta correta é 12 (x = 20 − 8 = 12).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q062** (múltipla escolha, fácil, fonte: ia) Resolva: 4x = 36.
+    - A) 6 (por que está errada: 6 não confere: 4×6=24.)
+    - B) 8 (por que está errada: 8 não confere: 4×8=32.)
+    - C) 32 (por que está errada: 32 não confere: subtraindo 4.)
+    - D) 9  **(correta)**
+    - Acerto: Correto! x = 36 ÷ 4 = 9.
+    - Erro: A resposta correta é 9 (x = 36 ÷ 4 = 9).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q063** (múltipla escolha, fácil, fonte: ia) Qual é a solução de x − 7 = 10?
+    - A) 17  **(correta)**
+    - B) 13 (por que está errada: 13 não confere: erro de conta.)
+    - C) 3 (por que está errada: 3 não confere: subtraiu.)
+    - D) 70 (por que está errada: 70 não confere: multiplicou.)
+    - Acerto: Correto! x = 10 + 7 = 17.
+    - Erro: A resposta correta é 17 (x = 10 + 7 = 17).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q064** (múltipla escolha, fácil, fonte: ia) Resolva: 2x + 6 = 16.
+    - A) 4 (por que está errada: 4 não confere: 14.)
+    - B) 5  **(correta)**
+    - C) 6 (por que está errada: 6 não confere: 18.)
+    - D) 11 (por que está errada: 11 não confere: somou 6 ao 16.)
+    - Acerto: Correto! 2x = 10 ⇒ x = 5.
+    - Erro: A resposta correta é 5 (2x = 10 ⇒ x = 5).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q065** (múltipla escolha, fácil, fonte: ia) Qual é o valor de x em 3x − 1 = 8?
+    - A) 2 (por que está errada: 2 não confere: 5.)
+    - B) 4 (por que está errada: 4 não confere: 11.)
+    - C) 3  **(correta)**
+    - D) 9 (por que está errada: Não dividiu por 3.)
+    - Acerto: Correto! 3x = 9 ⇒ x = 3.
+    - Erro: A resposta correta é 3 (3x = 9 ⇒ x = 3).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q066** (numérica, fácil, fonte: ia) Qual é a solução de 6x = 42?
+    - Resposta: **7**
+    - Erro previsto 36: Subtraindo 6.
+    - Acerto: Correto! 42 ÷ 6 = 7.
+    - Erro: A resposta correta é 7 (42 ÷ 6 = 7).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q067** (numérica, fácil, fonte: ia) Qual é o valor de x em x + 15 = 30?
+    - Resposta: **15**
+    - Erro previsto 45: Somou em vez de subtrair.
+    - Acerto: Correto! 30 − 15 = 15.
+    - Erro: A resposta correta é 15 (30 − 15 = 15).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q068** (verdadeiro ou falso, fácil, fonte: ia) Em 2x = 0, a única solução é x = 0.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 0 ÷ 2 = 0.
+    - Erro: A afirmação é verdadeiro (0 ÷ 2 = 0).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q069** (verdadeiro ou falso, fácil, fonte: ia) A solução de x − 3 = −5 é x = 2.
+    - Gabarito: **falso**
+    - Acerto: Correto! x = −5 + 3 = −2 (não 2).
+    - Erro: A afirmação é falso (x = −5 + 3 = −2 (não 2)).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q070** (múltipla escolha, fácil, fonte: ia) Qual é a raiz de −2x = 10?
+    - A) 8 (por que está errada: 8 não confere: erro.)
+    - B) −8 (por que está errada: −8 não confere: erro.)
+    - C) 5 (por que está errada: 5 não confere: esqueceu o sinal.)
+    - D) −5  **(correta)**
+    - Acerto: Correto! x = 10 ÷ (−2) = −5.
+    - Erro: Divisão de sinais opostos dá negativo: −5.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q071** (múltipla escolha, média, fonte: ia) A tabela traz uma equação com x nos dois lados: 5x − 4 = 2x + 8. Qual é o valor de x?
+    - Figura: tabela
+    - A) 4  **(correta)**
+    - B) 3 (por que está errada: 3 não confere: 11 ≠ 14.)
+    - C) 2 (por que está errada: 2 não confere: 6 ≠ 12.)
+    - D) 5 (por que está errada: 5 não confere: 21 ≠ 18.)
+    - Acerto: Correto! 5x − 2x = 8 + 4 ⇒ 3x = 12 ⇒ x = 4.
+    - Erro: Isolando x: 3x = 12 ⇒ x = 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q072** (múltipla escolha, média, fonte: ia) Qual é a solução de 3(x − 2) = 15 mostrada na tabela?
+    - Figura: tabela
+    - A) 5 (por que está errada: 5 não confere: 3(3)=9.)
+    - B) 7  **(correta)**
+    - C) 6 (por que está errada: 6 não confere: 3(4)=12.)
+    - D) 8 (por que está errada: 8 não confere: 3(6)=18.)
+    - Acerto: Correto! x − 2 = 5 ⇒ x = 7.
+    - Erro: Dividindo por 3 e somando 2: x = 7.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q073** (múltipla escolha, média, fonte: ia) Na reta, o ponto R representa a raiz de 4x + 6 = 2x − 2. Que número é R?
+    - Figura: reta_numerica
+    - A) 2 (por que está errada: 2 não confere: erro de sinal.)
+    - B) −2 (por que está errada: −2 não confere: erro de sinal.)
+    - C) −4  **(correta)**
+    - D) 4 (por que está errada: 4 não confere: erro de sinal.)
+    - Acerto: Correto! 2x = −8 ⇒ x = −4.
+    - Erro: 4x − 2x = −2 − 6 ⇒ 2x = −8 ⇒ x = −4.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q074** (numérica, média, fonte: ia) Resolva 2(x + 3) = x + 10 (tabela). Qual é o valor de x?
+    - Figura: tabela
+    - Resposta: **4**
+    - Erro previsto 7: Esqueceu de multiplicar o 3 por 2.
+    - Acerto: Correto! 2x + 6 = x + 10 ⇒ x = 4.
+    - Erro: A resposta correta é 4 (2x + 6 = x + 10 ⇒ x = 4).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q075** (múltipla escolha, média, fonte: ia) Qual é a solução de x/3 + 2 = 5 (tabela)?
+    - Figura: tabela
+    - A) 3 (por que está errada: 3 não confere: 1+2=3.)
+    - B) 6 (por que está errada: 6 não confere: 2+2=4.)
+    - C) 15 (por que está errada: 15 não confere: 5+2=7.)
+    - D) 9  **(correta)**
+    - Acerto: Correto! x/3 = 3 ⇒ x = 9.
+    - Erro: Subtraímos 2 (3) e multiplicamos por 3: x = 9.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q076** (verdadeiro ou falso, média, fonte: ia) A equação 2(x + 1) = 2x + 2 (tabela) possui uma única solução x = 1.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! 2x + 2 = 2x + 2 é uma identidade: qualquer número real é solução (infinitas soluções).
+    - Erro: Ambos os lados são idênticos para todo x.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela traz o custo fixo e por hora de um serviço. Se o total pago foi R$ 110, quantas horas (x) durou o serviço?
+    - Figura: tabela
+    - A) 3  **(correta)**
+    - B) 2 (por que está errada: 2 não confere: 80.)
+    - C) 4 (por que está errada: 4 não confere: 140.)
+    - D) 5 (por que está errada: 5 não confere: 170.)
+    - Acerto: Correto! 20 + 30x = 110 ⇒ 30x = 90 ⇒ x = 3 horas.
+    - Erro: A resposta correta é 3 (20 + 30x = 110 ⇒ 30x = 90 ⇒ x = 3 horas).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q078** (numérica, média, fonte: ia) Qual é a solução de 7x − 10 = 4x + 5 (tabela)?
+    - Figura: tabela
+    - Resposta: **5**
+    - Erro previsto 3: Errou o sinal ao passar −10.
+    - Acerto: Correto! 3x = 15 ⇒ x = 5.
+    - Erro: 7x − 4x = 5 + 10 ⇒ 3x = 15 ⇒ x = 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q079** (múltipla escolha, média, fonte: ia) A fração da barra equivale a 3/4. Se x/8 = 3/4, quanto vale x?
+    - Figura: fracao_barra
+    - A) 4 (por que está errada: 4 não confere: 1/2.)
+    - B) 6  **(correta)**
+    - C) 5 (por que está errada: 5 não confere: erro.)
+    - D) 7 (por que está errada: 7 não confere: erro.)
+    - Acerto: Correto! x = (3 × 8) ÷ 4 = 6.
+    - Erro: A resposta correta é 6 (x = (3 × 8) ÷ 4 = 6).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q080** (múltipla escolha, difícil, fonte: ia) Resolva a equação com frações da tabela: x/2 + x/3 = 10.
+    - Figura: tabela
+    - A) 10 (por que está errada: 10 não confere: 8,3.)
+    - B) 15 (por que está errada: 15 não confere: 12,5.)
+    - C) 12  **(correta)**
+    - D) 20 (por que está errada: 20 não confere: 16,7.)
+    - Acerto: Correto! MMC(2,3) = 6 ⇒ (3x + 2x)/6 = 10 ⇒ 5x = 60 ⇒ x = 12.
+    - Erro: A resposta correta é 12 (MMC(2,3) = 6 ⇒ (3x + 2x)/6 = 10 ⇒ 5x = 60 ⇒ x = 12).
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q081** (múltipla escolha, difícil, fonte: ia) Qual é o valor de x em 3(x − 1) − 2(x − 4) = 9 (tabela)?
+    - Figura: tabela
+    - A) 2 (por que está errada: 2 não confere: 7.)
+    - B) 8 (por que está errada: 8 não confere: 13.)
+    - C) 6 (por que está errada: 6 não confere: 11.)
+    - D) 4  **(correta)**
+    - Acerto: Correto! 3x − 3 − 2x + 8 = 9 ⇒ x + 5 = 9 ⇒ x = 4.
+    - Erro: Atenção ao sinal de −2 × (−4) = +8: x = 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q082** (numérica, difícil, fonte: ia) Qual é o valor de x na equação (2x + 1)/3 = (x + 5)/2 (tabela)?
+    - Figura: tabela
+    - Resposta: **13**
+    - Erro previsto 7: Errou a distributiva.
+    - Acerto: Correto! 2(2x + 1) = 3(x + 5) ⇒ 4x + 2 = 3x + 15 ⇒ x = 13.
+    - Erro: Multiplicando em cruz: 4x + 2 = 3x + 15 ⇒ x = 13.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q083** (múltipla escolha, difícil, fonte: ia) A equação 0,5x + 1,5 = 0,2x + 3 (tabela) tem solução:
+    - Figura: tabela
+    - A) x = 5  **(correta)**
+    - B) x = 4 (por que está errada: x = 4 não confere: 3,5 ≠ 3,8.)
+    - C) x = 3 (por que está errada: x = 3 não confere: 3 ≠ 3,6.)
+    - D) x = 6 (por que está errada: x = 6 não confere: 4,5 ≠ 4,2.)
+    - Acerto: Correto! 0,3x = 1,5 ⇒ x = 5.
+    - Erro: Multiplicando tudo por 10: 5x + 15 = 2x + 30 ⇒ 3x = 15 ⇒ x = 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q084** (numérica, difícil, contextualizada, fonte: ia) Um retângulo tem perímetro 32 cm, base (2x + 1) e altura x (malha). Qual é o valor de x?
+    - Figura: malha_quadriculada
+    - Resposta: **5**
+    - Erro previsto 11: Esqueceu de dobrar no perímetro.
+    - Acerto: Correto! 2 × (2x + 1 + x) = 32 ⇒ 6x + 2 = 32 ⇒ 6x = 30 ⇒ x = 5.
+    - Erro: 6x + 2 = 32 ⇒ 6x = 30 ⇒ x = 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.1_q085** (verdadeiro ou falso, difícil, fonte: ia) A equação 3x + 4 = 3x + 9 (tabela) não possui nenhuma solução real (é impossível).
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Subtraindo 3x de ambos os lados obtemos 4 = 9 (absurdo).
+    - Erro: Não existe valor de x que torne 4 = 9.
+    - Obs.: ____________________
+
 ### 9A1.2: Montar equação, inequação ou sistema que modela um problema
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A1.2_l01: Modelar problemas com equação, inequação ou sistema
 
@@ -6684,9 +9921,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: o símbolo < significa estritamente menor; 'menor ou igual' é ≤.
     - Obs.: ____________________
 
+- [ ] **9A1.2_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela descreve um número desconhecido x. Qual equação representa "o dobro de um número mais 5 é igual a 17"?
+    - Figura: tabela
+    - A) 2x + 5 = 17  **(correta)**
+    - B) x + 2 = 17 (por que está errada: x + 2 = 17 não confere: faltou o dobro.)
+    - C) 2(x + 5) = 17 (por que está errada: Seria o dobro da soma.)
+    - D) 5x + 2 = 17 (por que está errada: 5x + 2 = 17 não confere: inverteu 2 e 5.)
+    - Acerto: Correto! Dobro de x é 2x; somando 5 temos 2x + 5 = 17.
+    - Erro: Traduzindo passo a passo: 2x + 5 = 17.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual inequação representa a frase da tabela: "a idade x de um candidato deve ser no mínimo 18 anos"?
+    - Figura: reta_numerica
+    - A) x < 18 (por que está errada: x < 18 não confere: menor que 18.)
+    - B) x ≥ 18  **(correta)**
+    - C) x > 18 (por que está errada: x > 18 não confere: exclui o 18.)
+    - D) x ≤ 18 (por que está errada: x ≤ 18 não confere: no máximo 18.)
+    - Acerto: Correto! "No mínimo 18" significa maior ou igual a 18 (x ≥ 18).
+    - Erro: Inclui o valor 18 e todos acima: x ≥ 18.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra a compra de 3 cadernos de mesmo preço x por R$ 36. Qual equação modela a compra?
+    - Figura: tabela
+    - A) x + 3 = 36 (por que está errada: Somou em vez de multiplicar.)
+    - B) x/3 = 36 (por que está errada: x/3 = 36 não confere: dividiu.)
+    - C) 3x = 36  **(correta)**
+    - D) 36x = 3 (por que está errada: 36x = 3 não confere: inverteu.)
+    - Acerto: Correto! 3 × x = 36.
+    - Erro: 3 cadernos a x reais custam 3x.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) A soma de dois números x e y é 20 e a diferença é 4 (tabela). Qual sistema representa o problema?
+    - Figura: tabela
+    - A) 2x + y = 20 e x = 4 (por que está errada: Equações incorretas.)
+    - B) x + y = 4 e x − y = 20 (por que está errada: Inverteu os valores.)
+    - C) xy = 20 e x + y = 4 (por que está errada: Produto em vez de soma.)
+    - D) x + y = 20 e x − y = 4  **(correta)**
+    - Acerto: Correto! Soma = x + y = 20; diferença = x − y = 4.
+    - Erro: Traduzindo cada frase em uma equação: x + y = 20 e x − y = 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Um elevador suporta no máximo 500 kg (tabela). Qual inequação representa a carga total c permitida?
+    - Figura: tabela
+    - A) c ≤ 500  **(correta)**
+    - B) c > 500 (por que está errada: c > 500 não confere: acima de 500.)
+    - C) c ≥ 500 (por que está errada: c ≥ 500 não confere: mínimo 500.)
+    - D) c = 500 (por que está errada: Apenas exatamente 500.)
+    - Acerto: Correto! "No máximo 500" equivale a c ≤ 500.
+    - Erro: Pode ser menor ou igual a 500 kg.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q056** (numérica, fácil, contextualizada, fonte: ia) Se x + 12 = 30 modela o saldo da tabela, qual é o valor inicial x?
+    - Figura: tabela
+    - Resposta: **18**
+    - Erro previsto 42: Somou em vez de subtrair.
+    - Acerto: Correto! x = 30 − 12 = 18.
+    - Erro: A resposta correta é 18 (x = 30 − 12 = 18).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q057** (numérica, fácil, contextualizada, fonte: ia) No gráfico, o total de meninos (x) e meninas (y) é 30. Se y = 16, quanto vale x?
+    - Figura: grafico_colunas
+    - Resposta: **14**
+    - Erro previsto 46: Somou.
+    - Acerto: Correto! x = 30 − 16 = 14.
+    - Erro: A resposta correta é 14 (x = 30 − 16 = 14).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A frase "um número diminuído de 8 é igual a 12" é corretamente escrita como x − 8 = 12.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Diminuído de 8 significa subtrair 8: x − 8 = 12.
+    - Erro: A equação está escrita corretamente.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A expressão "o triplo de x é menor que 30" é escrita como 3x > 30.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! O símbolo "menor que" é <, logo 3x < 30.
+    - Erro: O sinal > significa "maior que".
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra uma corrida de táxi com taxa fixa R$ 6 e R$ 2 por km (x). Qual expressão calcula o preço total P?
+    - Figura: tabela
+    - A) P = 2 + 6x (por que está errada: Inverteu fixa e variável.)
+    - B) P = 6 + 2x  **(correta)**
+    - C) P = 8x (por que está errada: Somou taxas diferentes.)
+    - D) P = 6x − 2 (por que está errada: P = 6x − 2 não confere: subtraiu.)
+    - Acerto: Correto! P = 6 + 2x.
+    - Erro: Fixo (6) mais variável (2x).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q061** (múltipla escolha, fácil, fonte: ia) Qual equação traduz "a metade de um número é 9"?
+    - A) x − 2 = 9 (por que está errada: x − 2 = 9 não confere: subtraiu 2.)
+    - B) 2x = 9 (por que está errada: 2x = 9 não confere: dobro.)
+    - C) x/2 = 9  **(correta)**
+    - D) x + 2 = 9 (por que está errada: x + 2 = 9 não confere: somou 2.)
+    - Acerto: Correto! Metade é dividir por 2: x/2 = 9.
+    - Erro: A resposta correta é x/2 = 9 (Metade é dividir por 2: x/2 = 9).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q062** (múltipla escolha, fácil, fonte: ia) Como se escreve "um número mais o seu consecutivo é 25"?
+    - A) 2x = 25 (por que está errada: 2x = 25 não confere: faltou o +1.)
+    - B) x + 2x = 25 (por que está errada: x + 2x = 25 não confere: dobro.)
+    - C) x − (x + 1) = 25 (por que está errada: x − (x + 1) = 25 não confere: diferença.)
+    - D) x + (x + 1) = 25  **(correta)**
+    - Acerto: Correto! Consecutivo de x é x + 1.
+    - Erro: A resposta correta é x + (x + 1) = 25 (Consecutivo de x é x + 1).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Ana tem x anos e Bia tem 3 anos a mais. Juntas somam 27 anos. Qual equação representa isso?
+    - A) x + (x + 3) = 27  **(correta)**
+    - B) x + 3 = 27 (por que está errada: Faltou a idade de Ana.)
+    - C) 3x = 27 (por que está errada: 3x = 27 não confere: triplo.)
+    - D) x − 3 = 27 (por que está errada: x − 3 = 27 não confere: subtraiu.)
+    - Acerto: Correto! x + x + 3 = 27.
+    - Erro: Somando as duas idades: 2x + 3 = 27.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma loja vende camisetas a R$ 30 cada (q). Para faturar mais de R$ 300, qual inequação vale?
+    - A) 30q < 300 (por que está errada: 30q < 300 não confere: menos de 300.)
+    - B) 30q > 300  **(correta)**
+    - C) q + 30 > 300 (por que está errada: q + 30 > 300 não confere: somou.)
+    - D) 30q = 300 (por que está errada: 30q = 300 não confere: exatamente 300.)
+    - Acerto: Correto! 30q > 300.
+    - Erro: Mais de R$ 300 significa estritamente maior (>).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q065** (múltipla escolha, fácil, fonte: ia) A diferença entre um número x e 10 é igual a 4. A equação é:
+    - A) 10x = 4 (por que está errada: 10x = 4 não confere: produto.)
+    - B) x + 10 = 4 (por que está errada: x + 10 = 4 não confere: soma.)
+    - C) x − 10 = 4  **(correta)**
+    - D) x/10 = 4 (por que está errada: x/10 = 4 não confere: divisão.)
+    - Acerto: Correto! x − 10 = 4.
+    - Erro: A resposta correta é x − 10 = 4 (x − 10 = 4).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q066** (numérica, fácil, contextualizada, fonte: ia) Se P = 10 + 5x modela o preço de x horas, qual é o preço para x = 4?
+    - Resposta: **30**
+    - Erro previsto 60: Somou 10 + 5 antes de multiplicar.
+    - Acerto: Correto! 10 + 5 × 4 = 30.
+    - Erro: A resposta correta é 30 (10 + 5 × 4 = 30).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q067** (numérica, fácil, contextualizada, fonte: ia) Qual é o menor número inteiro que satisfaz a inequação x > 7?
+    - Resposta: **8**
+    - Erro previsto 7: Incluiu 7 no intervalo estrito.
+    - Acerto: Correto! Como x é estritamente maior que 7, o menor inteiro é 8.
+    - Erro: A resposta correta é 8 (Como x é estritamente maior que 7, o menor inteiro é 8).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q068** (verdadeiro ou falso, fácil, fonte: ia) A expressão "pelo menos 5" corresponde ao símbolo ≥ 5.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! "Pelo menos" inclui o 5 e valores maiores.
+    - Erro: ≥ 5 significa no mínimo 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q069** (verdadeiro ou falso, fácil, fonte: ia) A equação x + y = 10 tem apenas uma única solução real.
+    - Gabarito: **falso**
+    - Acerto: Correto! Uma equação linear com duas variáveis tem infinitas soluções (ex.: 5+5, 6+4, 3+7...).
+    - Erro: Para solução única precisamos de um sistema.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q070** (múltipla escolha, fácil, fonte: ia) O perímetro de um quadrado de lado L é igual a 20. Qual equação representa isso?
+    - A) L + 4 = 20 (por que está errada: L + 4 = 20 não confere: somou.)
+    - B) L² = 20 (por que está errada: L² = 20 não confere: área.)
+    - C) 2L = 20 (por que está errada: 2L = 20 não confere: dois lados.)
+    - D) 4L = 20  **(correta)**
+    - Acerto: Correto! Perímetro = 4L = 20.
+    - Erro: A resposta correta é 4L = 20 (Perímetro = 4L = 20).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra duas compras. Sendo c o preço do caderno e l o do lápis, qual sistema modela a situação?
+    - Figura: tabela
+    - A) 2c + l = 22 e c + 2l = 14  **(correta)**
+    - B) c + l = 22 e c − l = 14 (por que está errada: Não bate com a tabela.)
+    - C) 2c + 2l = 22 e c + l = 14 (por que está errada: 2c + 2l = 22 e c + l = 14 não confere: não bate.)
+    - D) c + l = 36 e c = l (por que está errada: c + l = 36 e c = l não confere: não bate.)
+    - Acerto: Correto! Compra 1: 2c + l = 22; Compra 2: c + 2l = 14.
+    - Erro: Cada linha da tabela gera uma equação.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q072** (múltipla escolha, média, contextualizada, fonte: ia) Qual inequação modela um orçamento mensal onde o gasto fixo é R$ 400 e cada aula custa R$ 50 (x), sem ultrapassar R$ 900?
+    - Figura: tabela
+    - A) 400 + 50x ≥ 900 (por que está errada: 400 + 50x ≥ 900 não confere: pelo menos 900.)
+    - B) 400 + 50x ≤ 900  **(correta)**
+    - C) 400x + 50 ≤ 900 (por que está errada: Inverteu fixo e variável.)
+    - D) 450x ≤ 900 (por que está errada: Somou indevidamente.)
+    - Acerto: Correto! 400 + 50x ≤ 900.
+    - Erro: "Sem ultrapassar" significa menor ou igual (≤).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q073** (múltipla escolha, média, contextualizada, fonte: ia) Na malha, o retângulo tem comprimento (x + 3) e largura x. Se o perímetro é 26, qual equação modela o problema?
+    - Figura: malha_quadriculada
+    - A) 2x + 3 = 26 (por que está errada: Apenas meio perímetro.)
+    - B) x(x + 3) = 26 (por que está errada: x(x + 3) = 26 não confere: modela a área.)
+    - C) 2(2x + 3) = 26  **(correta)**
+    - D) x + 3 = 26 (por que está errada: x + 3 = 26 não confere: apenas um lado.)
+    - Acerto: Correto! P = 2 × (x + 3 + x) = 2(2x + 3) = 26.
+    - Erro: Perímetro = dobro da soma dos lados.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q074** (numérica, média, contextualizada, fonte: ia) Qual é o maior número inteiro de aulas x permitido em 400 + 50x ≤ 900 (tabela)?
+    - Figura: tabela
+    - Resposta: **10**
+    - Erro previsto 9: Excluiu a igualdade.
+    - Acerto: Correto! 50x ≤ 500 ⇒ x ≤ 10.
+    - Erro: O limite máximo inteiro é 10 aulas.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q075** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra 2 planos de academia. Para qual valor de x (meses) ambos custam igual?
+    - Figura: tabela
+    - A) 80 − 60 = 50 (por que está errada: 80 − 60 = 50 não confere: incompleta.)
+    - B) 50x + 80 = 110x + 60 (por que está errada: 50x + 80 = 110x + 60 não confere: inverteu taxas.)
+    - C) 130x = 170x (por que está errada: Somou fixo e mensal.)
+    - D) 50 + 80x = 110 + 60x  **(correta)**
+    - Acerto: Correto! Igualando os custos: 50 + 80x = 110 + 60x.
+    - Erro: Fixo + mensalidade × meses em cada plano.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) No estacionamento (R$ 8 fixo + R$ 4 por hora adicional), pagar R$ 20 corresponde à equação 8 + 4h = 20.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Resolvendo: 4h = 12 ⇒ h = 3 horas.
+    - Erro: A equação modela corretamente a cobrança.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q077** (múltipla escolha, média, contextualizada, fonte: ia) Em um estacionamento há carros (4 rodas) e motos (2 rodas), totalizando 15 veículos e 44 rodas (tabela). Qual sistema representa isso?
+    - Figura: tabela
+    - A) c + m = 15 e 4c + 2m = 44  **(correta)**
+    - B) c + m = 44 e 4c + 2m = 15 (por que está errada: c + m = 44 e 4c + 2m = 15 não confere: trocou os totais.)
+    - C) 2c + 4m = 44 e c + m = 15 (por que está errada: Trocou o nº de rodas.)
+    - D) c − m = 15 e 4c − 2m = 44 (por que está errada: Sinais incorretos.)
+    - Acerto: Correto! Veículos: c + m = 15; Rodas: 4c + 2m = 44.
+    - Erro: Cada carro tem 4 rodas e cada moto tem 2.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q078** (numérica, média, contextualizada, fonte: ia) Na tabela de idades, x + 2x = 36 modela a soma de pai e filho. Qual é a idade do filho (x)?
+    - Figura: tabela
+    - Resposta: **12**
+    - Erro previsto 24: Respondeu a idade do pai (2x).
+    - Acerto: Correto! 3x = 36 ⇒ x = 12.
+    - Erro: A resposta correta é 12 (3x = 36 ⇒ x = 12).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q079** (múltipla escolha, média, contextualizada, fonte: ia) Um número somado à sua terça parte é igual a 20 (tabela). Qual equação traduz essa afirmação?
+    - Figura: tabela
+    - A) 3x + x = 20 (por que está errada: 3x + x = 20 não confere: triplo.)
+    - B) x + x/3 = 20  **(correta)**
+    - C) x − x/3 = 20 (por que está errada: x − x/3 = 20 não confere: subtraído.)
+    - D) x/3 = 20 (por que está errada: x/3 = 20 não confere: faltou somar x.)
+    - Acerto: Correto! x + x/3 = 20.
+    - Erro: A resposta correta é x + x/3 = 20 (x + x/3 = 20).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) Para um show foram vendidos ingressos inteiros (R$ 40) e meia (R$ 20), totalizando 100 ingressos e R$ 3 200 (tabela). Qual sistema modela o problema?
+    - Figura: tabela
+    - A) 20i + 40m = 3200 e i + m = 100 (por que está errada: 20i + 40m = 3200 e i + m = 100 não confere: trocou preços.)
+    - B) i + m = 3200 e 40i + 20m = 100 (por que está errada: i + m = 3200 e 40i + 20m = 100 não confere: trocou totais.)
+    - C) i + m = 100 e 40i + 20m = 3200  **(correta)**
+    - D) i − m = 100 e 40i + 20m = 3200 (por que está errada: i − m = 100 e 40i + 20m = 3200 não confere: subtração errada.)
+    - Acerto: Correto! Quantidade: i + m = 100; Receita: 40i + 20m = 3200.
+    - Erro: Cada tipo multiplica seu respectivo preço.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela mostra que um tanque de 1 000 L esvazia 20 L/min. Após t minutos, para restar menos de 400 L, qual inequação vale?
+    - Figura: tabela
+    - A) 20t < 400 (por que está errada: Ignorou o volume inicial.)
+    - B) 1000 + 20t < 400 (por que está errada: Enchendo em vez de esvaziando.)
+    - C) 1000 − 20t > 400 (por que está errada: 1000 − 20t > 400 não confere: mais de 400 L.)
+    - D) 1000 − 20t < 400  **(correta)**
+    - Acerto: Correto! 1000 − 20t  30 min.
+    - Erro: Volume restante = inicial − vazão × tempo.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q082** (numérica, difícil, contextualizada, fonte: ia) Em 50 + 80x = 110 + 60x (tabela de planos), em quantos meses (x) os dois planos terão exatamente o mesmo custo?
+    - Figura: tabela
+    - Resposta: **3**
+    - Erro previsto 6: Esqueceu de subtrair 60x de 80x.
+    - Acerto: Correto! 20x = 60 ⇒ x = 3 meses.
+    - Erro: Em 3 meses ambos custam R$ 290.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Um número de dois algarismos tem dezenas d e unidades u, com soma 9 (tabela). Qual expressão representa o valor desse número?
+    - Figura: tabela
+    - A) 10d + u  **(correta)**
+    - B) d + u (por que está errada: Apenas a soma dos algarismos.)
+    - C) 10u + d (por que está errada: Inverteu dezena e unidade.)
+    - D) du (por que está errada: du não confere: produto.)
+    - Acerto: Correto! O algarismo das dezenas vale 10d, logo 10d + u.
+    - Erro: Notação posicional decimal: 10d + u.
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q084** (numérica, difícil, contextualizada, fonte: ia) Um vendedor recebe R$ 1 200 fixos + R$ 50 por venda (tabela). Quantas vendas mínimas (x) ele precisa fazer para ganhar exatamente R$ 2 000?
+    - Figura: tabela
+    - Resposta: **16**
+    - Erro previsto 40: Esqueceu de subtrair o fixo.
+    - Acerto: Correto! 1200 + 50x = 2000 ⇒ 50x = 800 ⇒ x = 16 vendas.
+    - Erro: A resposta correta é 16 (1200 + 50x = 2000 ⇒ 50x = 800 ⇒ x = 16 vendas).
+    - Obs.: ____________________
+
+- [ ] **9A1.2_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Se o preço de uma mercadoria aumenta em 20%, a nova expressão em função do preço inicial x é 1,2x.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! x + 0,20x = 1,20x.
+    - Erro: Aumento de 20% equivale a multiplicar por 1,2.
+    - Obs.: ____________________
+
 ### 9A2.3: Problemas com sistema do 1º grau
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+49 questões (25 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A2.3_l01: Problemas com sistema do 1º grau
 
@@ -6840,6 +10383,294 @@ Obs.: ____________________
     - Gabarito: **falso**
     - Acerto: Correto! A afirmação é falsa: 5 + 3 = 8, mas na segunda equação 2(5) + 3 = 13 ≠ 11.
     - Erro: A afirmação é falsa: na segunda equação, 2·5 + 3 = 13 (e não 11).
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q051** (múltipla escolha, fácil, fonte: ia) Qual é a solução do sistema x + y = 10 e x − y = 2?
+    - Figura: plano_cartesiano
+    - A) (6, 4)  **(correta)**
+    - B) (4, 6) (por que está errada: 4 − 6 = −2, não +2.)
+    - C) (7, 3) (por que está errada: (7, 3) não confere: 7 − 3 = 4 ≠ 2.)
+    - D) (5, 5) (por que está errada: (5, 5) não confere: 5 − 5 = 0 ≠ 2.)
+    - Acerto: Correto! Somando as equações: 2x = 12 → x = 6 e y = 4.
+    - Erro: Some as duas equações para eliminar y.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q052** (numérica, fácil, contextualizada, fonte: ia) Dois livros custam juntos R$ 50 e um custa R$ 10 a mais que o outro. Qual é o preço do livro mais caro?
+    - Resposta: **30**
+    - Erro previsto 20: 20 é o preço do livro mais barato.
+    - Acerto: Exato! x + y = 50 e x − y = 10 → 2x = 60 → x = 30.
+    - Erro: Monte x + y = 50 e x − y = 10 e some.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q053** (verdadeiro ou falso, fácil, fonte: ia) O par (3, 2) é solução do sistema x + y = 5 e 2x − y = 4.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 3 + 2 = 5 e 2·3 − 2 = 4.
+    - Erro: Teste o par nas duas equações.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q054** (numérica, fácil, fonte: ia) No sistema x + y = 9 e y = 2x, qual é o valor de x?
+    - Figura: tabela
+    - Resposta: **3**
+    - Erro previsto 6: 6 é o valor de y; confira a operação pedida no enunciado.
+    - Acerto: Certo! x + 2x = 9 → 3x = 9 → x = 3.
+    - Erro: Substitua y por 2x na primeira equação.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Num estacionamento há 12 veículos entre carros e motos, totalizando 34 rodas. Qual sistema modela o problema (c = carros, m = motos)?
+    - Figura: tabela
+    - A) c + m = 34 e 4c + 2m = 12 (por que está errada: Inverteu o total de veículos com o de rodas.)
+    - B) c + m = 12 e 4c + 2m = 34  **(correta)**
+    - C) c + m = 12 e 2c + 4m = 34 (por que está errada: Carro tem 4 rodas e moto tem 2.)
+    - D) c − m = 12 e 4c + 2m = 34 (por que está errada: A soma dos veículos é 12, não a diferença.)
+    - Acerto: Isso! Total de veículos: c + m = 12; rodas: 4c + 2m = 34.
+    - Erro: Carros têm 4 rodas e motos têm 2 rodas.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q056** (numérica, fácil, fonte: ia) Resolva x + y = 8 e x − y = 0. Qual é o valor de x?
+    - Resposta: **4**
+    - Erro previsto 8: Esqueceu de dividir 8 por 2.
+    - Acerto: Muito bem! Como x = y, 2x = 8 → x = 4.
+    - Erro: A resposta correta é 4 (Como x = y, 2x = 8 → x = 4).
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q057** (verdadeiro ou falso, fácil, fonte: ia) No plano cartesiano, a solução de um sistema possível e determinado corresponde ao ponto de interseção das duas retas.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! O encontro das retas satisfaz ambas as equações.
+    - Erro: Cada equação representa uma reta.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q058** (múltipla escolha, fácil, fonte: ia) Qual ponto é a solução do sistema representado no gráfico?
+    - Figura: plano_cartesiano
+    - A) (1, 4) (por que está errada: Não é o ponto de encontro.)
+    - B) (3, 2) (por que está errada: (3, 2) não confere: inverteu x e y.)
+    - C) (2, 3)  **(correta)**
+    - D) (0, 5) (por que está errada: É o corte no eixo y.)
+    - Acerto: Exato! As retas se cruzam no ponto (2, 3).
+    - Erro: Localize o ponto onde as duas retas se cruzam.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q059** (numérica, fácil, contextualizada, fonte: ia) A soma das idades de dois irmãos é 20 e a diferença é 4. Qual é a idade do mais velho?
+    - Resposta: **12**
+    - Erro previsto 8: 8 é a idade do mais novo.
+    - Acerto: Correto! 2x = 24 → x = 12.
+    - Erro: Some 20 + 4 e divida por 2.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q060** (múltipla escolha, fácil, fonte: ia) No sistema x + y = 11 e x = 7, quanto vale y?
+    - Figura: tabela
+    - A) 3 (por que está errada: 3 não confere: 7 + 3 = 10.)
+    - B) 18 (por que está errada: Somou em vez de subtrair.)
+    - C) 5 (por que está errada: 5 não confere: 7 + 5 = 12.)
+    - D) 4  **(correta)**
+    - Acerto: Certo! 7 + y = 11 → y = 4.
+    - Erro: Substitua x por 7 na primeira equação.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q061** (verdadeiro ou falso, fácil, fonte: ia) O sistema x + y = 4 e x + y = 7 tem infinitas soluções.
+    - Gabarito: **falso**
+    - Acerto: Falso! É impossível a soma dos mesmos dois números ser 4 e 7 ao mesmo tempo.
+    - Erro: As retas são paralelas e nunca se cruzam.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q062** (numérica, fácil, fonte: ia) Em 2x + y = 10 e y = 2, qual é o valor de x?
+    - Figura: tabela
+    - Resposta: **4**
+    - Erro previsto 8: Esqueceu de dividir por 2.
+    - Acerto: Isso! 2x = 8 → x = 4.
+    - Erro: Substitua y = 2 e isole x.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Um bilhete adulto custa R$ 10 e infantil R$ 5. Se foram vendidos 3 adultos e 4 infantis, qual foi a arrecadação total?
+    - A) R$ 50  **(correta)**
+    - B) R$ 40 (por que está errada: Esqueceu parte dos bilhetes.)
+    - C) R$ 55 (por que está errada: Errou a multiplicação.)
+    - D) R$ 60 (por que está errada: R$ 60 não confere: calculou 6·10.)
+    - Acerto: Muito bem! 3·10 + 4·5 = 30 + 20 = 50 reais.
+    - Erro: Multiplique quantidade pelo preço e some.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q064** (numérica, fácil, fonte: ia) No sistema x − y = 3 e x = 9, qual é o valor de y?
+    - Figura: reta_numerica
+    - Resposta: **6**
+    - Erro previsto 12: Somou em vez de subtrair.
+    - Acerto: Exato! 9 − y = 3 → y = 6.
+    - Erro: A resposta correta é 6 (9 − y = 3 → y = 6).
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q065** (verdadeiro ou falso, fácil, fonte: ia) A soma de dois números é 15 e eles são iguais; logo cada um vale 7,5.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 2x = 15 → x = 7,5.
+    - Erro: A afirmação é verdadeiro (2x = 15 → x = 7,5).
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q066** (múltipla escolha, fácil, fonte: ia) Qual par é solução de x + y = 6 e x = y?
+    - Figura: plano_cartesiano
+    - A) (2, 4) (por que está errada: (2, 4) não confere: 2 ≠ 4.)
+    - B) (3, 3)  **(correta)**
+    - C) (4, 2) (por que está errada: (4, 2) não confere: 4 ≠ 2.)
+    - D) (0, 6) (por que está errada: (0, 6) não confere: 0 ≠ 6.)
+    - Acerto: Correto! 3 + 3 = 6 e 3 = 3.
+    - Erro: Os dois valores devem ser iguais e somar 6.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q067** (numérica, fácil, fonte: ia) Qual é o valor de x + y se x = 4 e y = 11?
+    - Resposta: **15**
+    - Erro previsto 7: Subtraiu em vez de somar.
+    - Acerto: Certo! 4 + 11 = 15.
+    - Erro: A resposta correta é 15 (4 + 11 = 15).
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q068** (múltipla escolha, fácil, fonte: ia) No sistema x + y = 12 e x − y = 6, quanto vale y?
+    - Figura: tabela
+    - A) 2 (por que está errada: 2 não confere: 9 − 2 = 7.)
+    - B) 6 (por que está errada: 6 é a diferença x − y.)
+    - C) 3  **(correta)**
+    - D) 9 (por que está errada: 9 não confere: 9 é o valor de x.)
+    - Acerto: Isso! x = 9 e y = 3.
+    - Erro: Some para achar x = 9, depois substitua em x + y = 12.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q069** (numérica, fácil, contextualizada, fonte: ia) Em uma cesta há 16 frutas entre laranjas e maçãs. Se há 10 laranjas, quantas maçãs há?
+    - Resposta: **6**
+    - Erro previsto 26: Somou em vez de subtrair.
+    - Acerto: Muito bem! 16 − 10 = 6 maçãs.
+    - Erro: A resposta correta é 6 (16 − 10 = 6 maçãs).
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q070** (múltipla escolha, fácil, fonte: ia) Qual método elimina diretamente a variável y em x + y = 9 e x − y = 1?
+    - Figura: tabela
+    - A) Dividir uma pela outra (por que está errada: Dividir não elimina y.)
+    - B) Multiplicar ambas por 0 (por que está errada: Multiplicar por 0 apaga a equação.)
+    - C) Elevar ao quadrado (por que está errada: Elevar ao quadrado complica.)
+    - D) Soma das equações  **(correta)**
+    - Acerto: Exato! Somando, +y e −y se cancelam.
+    - Erro: Observe os coeficientes opostos de y.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q071** (numérica, média, contextualizada, fonte: ia) No estacionamento há 12 veículos (carros e motos) e 34 rodas. Quantos são os carros?
+    - Figura: tabela
+    - Resposta: **5**
+    - Erro previsto 7: 7 é o número de motos.
+    - Acerto: Perfeito! c + m = 12 e 4c + 2m = 34 → 2c = 10 → c = 5 carros.
+    - Erro: Resolva c + m = 12 e 4c + 2m = 34.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q072** (múltipla escolha, média, contextualizada, fonte: ia) Numa prova de 20 questões, cada acerto vale 3 pontos e cada erro perde 1 ponto. Um aluno fez 40 pontos. Quantas questões acertou?
+    - Figura: tabela
+    - A) 15  **(correta)**
+    - B) 12 (por que está errada: 12 não confere: 12·3 − 8 = 28.)
+    - C) 16 (por que está errada: 16 não confere: 16·3 − 4 = 44.)
+    - D) 18 (por que está errada: 18 não confere: 18·3 − 2 = 52.)
+    - Acerto: Correto! a + e = 20 e 3a − e = 40 → 4a = 60 → a = 15.
+    - Erro: Some as duas equações para eliminar e.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q073** (numérica, média, fonte: ia) Qual é o valor de x no sistema 2x + y = 11 e x − y = 1?
+    - Figura: plano_cartesiano
+    - Resposta: **4**
+    - Erro previsto 3: 3 é o valor de y; confira a operação pedida no enunciado.
+    - Acerto: Exato! Somando: 3x = 12 → x = 4.
+    - Erro: Some as duas equações para cancelar y.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q074** (múltipla escolha, média, contextualizada, fonte: ia) Três cadernos e duas canetas custam R$ 34; um caderno e duas canetas custam R$ 14. Qual é o preço de 1 caderno?
+    - Figura: tabela
+    - A) R$ 8 (por que está errada: Se caderno = 8, 2c = 6; 3·8 + 6 = 30 ≠ 34.)
+    - B) R$ 10  **(correta)**
+    - C) R$ 12 (por que está errada: Se caderno = 12, 2c = 2; 3·12 + 2 = 38 ≠ 34.)
+    - D) R$ 14 (por que está errada: 14 é o preço de caderno + 2 canetas.)
+    - Acerto: Isso! Subtraindo as equações: 2 cadernos = 20 → 1 caderno = R$ 10.
+    - Erro: Subtraia a segunda equação da primeira.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q075** (numérica, média, contextualizada, fonte: ia) Um retângulo tem perímetro 24 cm e a base tem 2 cm a mais que a altura. Quanto mede a base?
+    - Figura: retangulo
+    - Resposta: **7**
+    - Erro previsto 5: 5 é a altura; confira a operação pedida no enunciado.
+    - Acerto: Certo! b + h = 12 e b − h = 2 → 2b = 14 → b = 7 cm.
+    - Erro: Use metade do perímetro: b + h = 12.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q076** (múltipla escolha, média, fonte: ia) No sistema 3x − y = 7 e x + y = 5, qual é o par solução?
+    - Figura: plano_cartesiano
+    - A) (4, 1) (por que está errada: (4, 1) não confere: 3·4 − 1 = 11 ≠ 7.)
+    - B) (2, 3) (por que está errada: (2, 3) não confere: 3·2 − 3 = 3 ≠ 7.)
+    - C) (3, 2)  **(correta)**
+    - D) (5, 0) (por que está errada: (5, 0) não confere: 3·5 − 0 = 15 ≠ 7.)
+    - Acerto: Muito bem! Somando: 4x = 12 → x = 3 e y = 2.
+    - Erro: Some as equações para eliminar y.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q077** (numérica, média, contextualizada, fonte: ia) Em uma fazenda há galinhas e coelhos: 15 cabeças e 42 pés. Quantos coelhos há?
+    - Figura: tabela
+    - Resposta: **6**
+    - Erro previsto 9: 9 é o número de galinhas.
+    - Acerto: Exato! g + c = 15 e 2g + 4c = 42 → 2c = 12 → c = 6.
+    - Erro: Multiplique a primeira equação por 2 e subtraia da segunda.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q078** (múltipla escolha, média, fonte: ia) Resolvendo x = 2y e 3x + y = 14, qual é o valor de x + y?
+    - Figura: tabela
+    - A) 4 (por que está errada: 4 não confere: 4 é apenas x.)
+    - B) 10 (por que está errada: 10 não confere: soma incorreta.)
+    - C) 8 (por que está errada: Confira: x = 4, y = 2.)
+    - D) 6  **(correta)**
+    - Acerto: Correto! 3(2y) + y = 14 → 7y = 14 → y = 2, x = 4; logo x + y = 6.
+    - Erro: Substitua x por 2y na segunda equação.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q079** (numérica, difícil, contextualizada, fonte: ia) Dois cafés e três pães custam R$ 19; três cafés e dois pães custam R$ 21. Quanto custa 1 café?
+    - Figura: tabela
+    - Resposta: **5**
+    - Erro previsto 3: 3 é o preço do pão.
+    - Acerto: Excelente! Somando: 5c + 5p = 40 → c + p = 8; subtraindo: c − p = 2 → c = 5.
+    - Erro: Some e subtraia as duas equações para obter c + p e c − p.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q080** (múltipla escolha, difícil, fonte: ia) Qual é o valor de x · y na solução de 2x + 3y = 13 e x − y = −1?
+    - Figura: plano_cartesiano
+    - A) 6  **(correta)**
+    - B) 4 (por que está errada: Verifique x = 2 e y = 3.)
+    - C) 8 (por que está errada: 8 não confere: 2·3 = 6, não 8.)
+    - D) 12 (por que está errada: 12 não confere: dobrou o produto.)
+    - Acerto: Brilhante! De x = y − 1: 2(y − 1) + 3y = 13 → 5y = 15 → y = 3 e x = 2; logo x·y = 6.
+    - Erro: Use substituição com x = y − 1.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q081** (numérica, difícil, contextualizada, fonte: ia) A soma de dois números é 30. O dobro do primeiro menos o triplo do segundo é 10. Qual é o primeiro número?
+    - Figura: tabela
+    - Resposta: **20**
+    - Erro previsto 10: 10 é o segundo número.
+    - Acerto: Perfeito! x + y = 30 e 2x − 3y = 10 → 5x = 100 → x = 20.
+    - Erro: Multiplique a primeira por 3 e some com a segunda.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q082** (múltipla escolha, difícil, fonte: ia) Para qual valor de k o sistema x + 2y = 5 e 2x + ky = 10 tem infinitas soluções?
+    - Figura: tabela
+    - A) 2 (por que está errada: Com k = 2 as retas se cruzam em um só ponto.)
+    - B) 4  **(correta)**
+    - C) 5 (por que está errada: Não é múltiplo proporcional.)
+    - D) 10 (por que está errada: Não é proporcional.)
+    - Acerto: Excelente! Para ser múltiplo da 1ª equação, k deve ser 2·2 = 4.
+    - Erro: A segunda equação precisa ser o dobro da primeira.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q083** (numérica, difícil, contextualizada, fonte: ia) Em um caixa há notas de R$ 5 e R$ 10, totalizando 14 notas e R$ 100. Quantas notas de R$ 10 há?
+    - Figura: tabela
+    - Resposta: **6**
+    - Erro previsto 8: 8 é o número de notas de R$ 5.
+    - Acerto: Exato! c + d = 14 e 5c + 10d = 100 → 5d = 30 → d = 6.
+    - Erro: Divida a segunda equação por 5: c + 2d = 20 e subtraia c + d = 14.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q084** (múltipla escolha, difícil, contextualizada, fonte: ia) Duas retas se cruzam em (x, y) com x + y = 7 e 2x − y = 5. Qual é a área do triângulo formado por esse ponto e os pontos (0, 0) e (4, 0)?
+    - Figura: plano_cartesiano
+    - A) 10 (por que está errada: 10 não confere: altura é y = 3.)
+    - B) 8 (por que está errada: Esqueceu de dividir por 2 ou usou altura errada.)
+    - C) 6  **(correta)**
+    - D) 12 (por que está errada: 12 é base × altura sem dividir por 2.)
+    - Acerto: Muito bem! 3x = 12 → x = 4 e y = 3. Área = (4 × 3)/2 = 6.
+    - Erro: Resolva o sistema para achar y (altura) e use base 4.
     - Obs.: ____________________
 
 ### 9A2.1: Proporcionalidade direta e inversa, escalas
@@ -7429,7 +11260,7 @@ Obs.: ____________________
 
 ### 9N2.2: Contagem (princípio multiplicativo)
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9N2.2_l01: Contagem e princípio multiplicativo
 
@@ -7585,6 +11416,312 @@ Obs.: ____________________
     - Gabarito: **falso**
     - Acerto: Correto! A afirmação é falsa: pelo princípio multiplicativo, são 3 × 4 = 12 combinações.
     - Erro: A afirmação é falsa: devemos multiplicar 3 × 4 = 12 combinações.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra as opções de lanche (1 sanduíche e 1 suco). De quantas maneiras diferentes é possível montar o lanche?
+    - Figura: tabela
+    - A) 12  **(correta)**
+    - B) 8 (por que está errada: Erro de multiplicação.)
+    - C) 9 (por que está errada: 9 não confere: calculou 3 × 3.)
+    - D) 6 (por que está errada: 6 não confere: somou 3 + 3.)
+    - Acerto: Correto! Pelo princípio multiplicativo: 4 × 3 = 12 combinações.
+    - Erro: Multiplicamos as opções: 4 sanduíches × 3 sucos = 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra quantas peças de roupa Ana tem de cada tipo. Escolhendo 1 camiseta e 1 calça, quantos conjuntos ela forma?
+    - Figura: grafico_colunas
+    - A) 7 (por que está errada: 7 não confere: somou 4 + 3.)
+    - B) 12  **(correta)**
+    - C) 10 (por que está errada: Erro de multiplicação.)
+    - D) 15 (por que está errada: 15 não confere: calculou 5 × 3.)
+    - Acerto: Correto! 4 camisetas × 3 calças = 12 conjuntos.
+    - Erro: Usando o princípio multiplicativo: 4 × 3 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela indica o número de estradas entre três cidades (A → B → C). De quantos modos diferentes é possível ir de A até C passando por B?
+    - Figura: tabela
+    - A) 5 (por que está errada: 5 não confere: somou 2 + 3.)
+    - B) 8 (por que está errada: 8 não confere: erro de cálculo.)
+    - C) 6  **(correta)**
+    - D) 9 (por que está errada: 9 não confere: 3 × 3.)
+    - Acerto: Correto! 2 × 3 = 6 caminhos diferentes.
+    - Erro: Multiplicamos as escolhas de cada etapa: 2 × 3 = 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha, há 3 colunas e 2 linhas de quadradinhos. Quantos quadradinhos ao todo formam a região R?
+    - Figura: malha_quadriculada
+    - A) 5 (por que está errada: 5 não confere: somou 3 + 2.)
+    - B) 10 (por que está errada: 10 não confere: erro de contagem.)
+    - C) 8 (por que está errada: 8 não confere: erro de contagem.)
+    - D) 6  **(correta)**
+    - Acerto: Correto! 3 × 2 = 6 quadradinhos.
+    - Erro: Multiplicando largura pela altura: 3 × 2 = 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela lista opções de pizza: 3 massas e 5 recheios. Quantas pizzas diferentes de 1 massa e 1 recheio podem ser feitas?
+    - Figura: tabela
+    - A) 15  **(correta)**
+    - B) 12 (por que está errada: 12 não confere: erro de tabuada.)
+    - C) 8 (por que está errada: 8 não confere: somou 3 + 5.)
+    - D) 18 (por que está errada: 18 não confere: erro de tabuada.)
+    - Acerto: Correto! 3 × 5 = 15 pizzas.
+    - Erro: Pelo princípio multiplicativo: 3 × 5 = 15.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q056** (numérica, fácil, contextualizada, fonte: ia) Com base no gráfico de colunas (2 tipos de pão e 4 recheios), quantos sanduíches simples diferentes podem ser montados?
+    - Figura: grafico_colunas
+    - Resposta: **8**
+    - Erro previsto 6: Somou 2 + 4 em vez de multiplicar.
+    - Acerto: Correto! 2 × 4 = 8 sanduíches.
+    - Erro: Multiplicando as duas etapas: 2 × 4 = 8.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q057** (numérica, fácil, contextualizada, fonte: ia) Um código tem 2 letras escolhidas entre as 3 opções da tabela (A, B, C), podendo repetir. Quantos códigos existem?
+    - Figura: tabela
+    - Resposta: **9**
+    - Erro previsto 6: Não permitiu repetição (3 × 2).
+    - Acerto: Correto! 3 × 3 = 9 códigos.
+    - Erro: Como pode repetir: 3 opções para a 1ª letra × 3 para a 2ª = 9.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Com 3 tipos de sorvete e 2 coberturas (tabela), é possível montar 6 combinações diferentes.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 3 × 2 = 6 combinações.
+    - Erro: Pelo princípio multiplicativo: 3 × 2 = 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q059** (verdadeiro ou falso, fácil, fonte: ia) Ao lançar duas moedas distintas ao mesmo tempo, há exatamente 3 resultados possíveis.
+    - Figura: grafico_colunas
+    - Gabarito: **falso**
+    - Acerto: Correto! Há 2 × 2 = 4 resultados: (C,C), (C,K), (K,C) e (K,K).
+    - Erro: Cada moeda tem 2 lados: 2 × 2 = 4 resultados possíveis.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de setores mostra as cores de um uniforme. Para montar 1 camiseta e 1 short (cada um com 2 cores possíveis), quantas combinações há?
+    - Figura: grafico_setores
+    - A) 2 (por que está errada: 2 não confere: apenas 2 opções.)
+    - B) 4  **(correta)**
+    - C) 6 (por que está errada: Somou em vez de multiplicar.)
+    - D) 8 (por que está errada: Multiplicou por 2 a mais.)
+    - Acerto: Correto! 2 × 2 = 4 uniformes diferentes.
+    - Erro: Aplicando o princípio multiplicativo: 2 × 2 = 4.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma sala tem 4 portas. De quantas maneiras uma pessoa pode entrar por uma porta e sair por outra porta diferente?
+    - A) 8 (por que está errada: 8 não confere: somou 4 + 4.)
+    - B) 16 (por que está errada: Permitiu sair pela mesma porta (4 × 4).)
+    - C) 12  **(correta)**
+    - D) 20 (por que está errada: 20 não confere: calculou 4 × 5.)
+    - Acerto: Correto! 4 escolhas para entrar × 3 portas restantes para sair = 12.
+    - Erro: Para não repetir a porta: 4 × 3 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q062** (múltipla escolha, fácil, fonte: ia) Quantos números de 2 algarismos distintos podem ser formados usando apenas 1, 2 e 3?
+    - A) 3 (por que está errada: 3 não confere: apenas 3.)
+    - B) 12 (por que está errada: Excedeu as possibilidades.)
+    - C) 9 (por que está errada: Permitiu repetição (3 × 3).)
+    - D) 6  **(correta)**
+    - Acerto: Correto! 3 × 2 = 6 números.
+    - Erro: Para o 1º algarismo há 3 opções e para o 2º restam 2: 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Lucas tem 5 bonés e 2 óculos. De quantas formas pode escolher 1 boné e 1 óculos?
+    - A) 10  **(correta)**
+    - B) 7 (por que está errada: 7 não confere: somou 5 + 2.)
+    - C) 12 (por que está errada: Erro de multiplicação.)
+    - D) 25 (por que está errada: 25 não confere: 5 × 5.)
+    - Acerto: Correto! 5 × 2 = 10 formas.
+    - Erro: Multiplicando as escolhas: 5 × 2 = 10.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q064** (múltipla escolha, fácil, fonte: ia) Ao lançar 1 dado de 6 faces e 1 moeda, quantos resultados possíveis existem?
+    - A) 8 (por que está errada: 8 não confere: somou 6 + 2.)
+    - B) 12  **(correta)**
+    - C) 10 (por que está errada: 10 não confere: erro de cálculo.)
+    - D) 18 (por que está errada: 18 não confere: 6 × 3.)
+    - Acerto: Correto! 6 × 2 = 12 resultados.
+    - Erro: Dado (6) × moeda (2) = 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma prova de V ou F com 3 questões, quantos gabaritos diferentes existem?
+    - A) 3 (por que está errada: Apenas o número de questões.)
+    - B) 6 (por que está errada: Multiplicou 3 × 2.)
+    - C) 8  **(correta)**
+    - D) 9 (por que está errada: 9 não confere: 3².)
+    - Acerto: Correto! 2 × 2 × 2 = 2³ = 8 gabaritos.
+    - Erro: Cada questão tem 2 opções: 2 × 2 × 2 = 8.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q066** (numérica, fácil, contextualizada, fonte: ia) Uma mochila existe em 3 cores e 3 tamanhos. Quantos modelos diferentes existem?
+    - Resposta: **9**
+    - Erro previsto 6: Somou 3 + 3.
+    - Acerto: Correto! 3 × 3 = 9 modelos.
+    - Erro: Multiplicando cores e tamanhos: 3 × 3 = 9.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q067** (numérica, fácil, fonte: ia) Quantas permutações (ordens diferentes) podem ser feitas com 3 pessoas em uma fila?
+    - Resposta: **6**
+    - Erro previsto 3: Respondeu o número de pessoas.
+    - Acerto: Correto! 3! = 3 × 2 × 1 = 6 ordens.
+    - Erro: Para o 1º lugar há 3 opções, para o 2º há 2 e para o 3º há 1: 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Se uma cafeteria oferece 4 cafés e 3 bolos, há 7 combinações de 1 café e 1 bolo.
+    - Gabarito: **falso**
+    - Acerto: Correto! Há 4 × 3 = 12 combinações (não 4 + 3 = 7).
+    - Erro: No princípio multiplicativo multiplicamos: 4 × 3 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q069** (verdadeiro ou falso, fácil, fonte: ia) Um cadeado de 2 dígitos (de 0 a 9, podendo repetir) tem 100 combinações possíveis.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 10 × 10 = 100 combinações (de 00 a 99).
+    - Erro: Cada dígito tem 10 opções: 10 × 10 = 100.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Para montar um prato feito há 2 carnes, 2 acompanhamentos e 2 saladas. Quantos pratos distintos podem ser montados?
+    - A) 4 (por que está errada: Multiplicou apenas dois fatores.)
+    - B) 6 (por que está errada: 6 não confere: somou 2 + 2 + 2.)
+    - C) 12 (por que está errada: 12 não confere: erro de cálculo.)
+    - D) 8  **(correta)**
+    - Acerto: Correto! 2 × 2 × 2 = 8 pratos.
+    - Erro: Multiplicando as três etapas: 2 × 2 × 2 = 8.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra as opções de montagem de um computador. Quantas configurações completas diferentes existem?
+    - Figura: tabela
+    - A) 24  **(correta)**
+    - B) 18 (por que está errada: Erro de multiplicação.)
+    - C) 9 (por que está errada: 9 não confere: somou 3 + 2 + 4.)
+    - D) 27 (por que está errada: 27 não confere: 3³.)
+    - Acerto: Correto! 3 × 2 × 4 = 24 configurações.
+    - Erro: Multiplicamos todas as etapas: 3 × 2 × 4 = 24.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q072** (múltipla escolha, média, fonte: ia) Com os algarismos da tabela (2, 3, 5, 7), quantos números ímpares de 2 algarismos distintos podem ser formados?
+    - Figura: tabela
+    - A) 6 (por que está errada: Descartou um algarismo ímpar.)
+    - B) 9  **(correta)**
+    - C) 12 (por que está errada: Contou também os pares terminados em 2.)
+    - D) 16 (por que está errada: Permitiu repetição e pares.)
+    - Acerto: Correto! Para terminar ímpar: 3 opções (3, 5, 7). Para a dezena restam 3 opções: 3 × 3 = 9.
+    - Erro: Unidade tem 3 opções (3, 5, 7) e dezena tem 3 restantes: 3 × 3 = 9.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q073** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico de colunas mostra o número de livros de cada gênero. Se um aluno escolher 1 livro de cada gênero, quantos trios diferentes pode formar?
+    - Figura: grafico_colunas
+    - A) 10 (por que está errada: 10 não confere: somou 2 + 3 + 5.)
+    - B) 24 (por que está errada: 24 não confere: erro de cálculo.)
+    - C) 30  **(correta)**
+    - D) 36 (por que está errada: Calculou 3 × 3 × 4.)
+    - Acerto: Correto! 2 × 3 × 5 = 30 trios diferentes.
+    - Erro: Pelo princípio multiplicativo: 2 × 3 × 5 = 30.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q074** (numérica, média, contextualizada, fonte: ia) Quantas senhas de 3 dígitos podem ser criadas usando apenas os algarismos pares 2, 4 e 6 (tabela), sem repetição?
+    - Figura: tabela
+    - Resposta: **6**
+    - Erro previsto 27: Permitiu repetição (3³).
+    - Acerto: Correto! 3 × 2 × 1 = 6 senhas.
+    - Erro: Sem repetição: 3 para o 1º × 2 para o 2º × 1 para o 3º = 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q075** (múltipla escolha, média, contextualizada, fonte: ia) De uma cidade A até B há 3 rotas, de B até C há 2 e de C até D há 4 (tabela). Quantas viagens de A até D existem?
+    - Figura: tabela
+    - A) 9 (por que está errada: 9 não confere: somou 3 + 2 + 4.)
+    - B) 12 (por que está errada: 12 não confere: 3 × 4.)
+    - C) 18 (por que está errada: Erro de multiplicação.)
+    - D) 24  **(correta)**
+    - Acerto: Correto! 3 × 2 × 4 = 24 rotas.
+    - Erro: Multiplicamos as escolhas dos três trechos: 3 × 2 × 4 = 24.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q076** (verdadeiro ou falso, média, fonte: ia) Com 4 jogadores (gráfico), o número de maneiras de escolher o capitão e o vice-capitão (pessoas distintas) é 12.
+    - Figura: grafico_colunas
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 4 opções para capitão × 3 para vice = 12.
+    - Erro: Como as funções são distintas: 4 × 3 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q077** (múltipla escolha, média, contextualizada, fonte: ia) Na malha (4 × 3), um caminho parte de (0,0) até (1,2) dando apenas passos à direita ou para cima. Quantos caminhos mais curtos existem?
+    - Figura: malha_quadriculada
+    - A) 3  **(correta)**
+    - B) 2 (por que está errada: Faltou um caminho.)
+    - C) 4 (por que está errada: Contou caminho que não é mais curto.)
+    - D) 6 (por que está errada: 6 não confere: calculou 3!.)
+    - Acerto: Correto! Precisamos de 1 passo à direita (D) e 2 para cima (C): DCC, CDC, CCD (3 caminhos).
+    - Erro: Listando as ordens de (D, C, C), existem 3 caminhos.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q078** (numérica, média, fonte: ia) Quantos anagramas (mesmo sem sentido) tem a palavra SOL (3 letras distintas da tabela)?
+    - Figura: tabela
+    - Resposta: **6**
+    - Erro previsto 9: Usou 3 × 3.
+    - Acerto: Correto! 3! = 3 × 2 × 1 = 6 anagramas.
+    - Erro: Sem repetir letras: 3 × 2 × 1 = 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q079** (múltipla escolha, média, contextualizada, fonte: ia) Uma prova tem 4 questões de múltipla escolha com 4 alternativas (A, B, C, D) cada. Qual potência representa o total de gabaritos?
+    - Figura: grafico_setores
+    - A) 4² (por que está errada: Apenas 2 questões.)
+    - B) 4⁴  **(correta)**
+    - C) 4³ (por que está errada: Apenas 3 questões.)
+    - D) 2⁴ (por que está errada: Apenas 2 alternativas por questão.)
+    - Acerto: Correto! 4 × 4 × 4 × 4 = 4⁴ = 256 gabaritos.
+    - Erro: São 4 escolhas independentes com 4 opções cada: 4⁴.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma placa simplificada tem 2 letras (dentre 5 vogais) seguidas de 2 algarismos (de 0 a 9), com repetição permitida (tabela). Quantas placas diferentes existem?
+    - Figura: tabela
+    - A) 250 (por que está errada: 250 não confere: 25 × 10.)
+    - B) 500 (por que está errada: 500 não confere: 5 × 100.)
+    - C) 2500  **(correta)**
+    - D) 5000 (por que está errada: 5000 não confere: dobrou o total.)
+    - Acerto: Correto! 5 × 5 × 10 × 10 = 2500 placas.
+    - Erro: 25 pares de letras × 100 pares de dígitos = 2500.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q081** (múltipla escolha, difícil, fonte: ia) Com os algarismos da tabela (0, 1, 2, 3, 4), quantos números de 3 algarismos distintos podem ser formados (o 0 não pode ficar na centena)?
+    - Figura: tabela
+    - A) 100 (por que está errada: 100 não confere: 4 × 5 × 5.)
+    - B) 60 (por que está errada: Permitiu o zero na centena (5 × 4 × 3).)
+    - C) 64 (por que está errada: Permitiu repetição na dezena e unidade.)
+    - D) 48  **(correta)**
+    - Acerto: Correto! Centena: 4 opções (1..4); dezena: 4 (inclui o 0); unidade: 3. Total: 4 × 4 × 3 = 48.
+    - Erro: Excluindo o 0 apenas da centena: 4 × 4 × 3 = 48.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q082** (numérica, difícil, contextualizada, fonte: ia) Em uma corrida com 5 atletas (gráfico), de quantas maneiras distintas pode ser formado o pódio (1º, 2º e 3º lugar)?
+    - Figura: grafico_colunas
+    - Resposta: **60**
+    - Erro previsto 125: Permitiu repetição (5³).
+    - Acerto: Correto! 5 × 4 × 3 = 60 pódios diferentes.
+    - Erro: Sem repetição de atleta: 5 × 4 × 3 = 60.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Na malha, quantos caminhos mais curtos vão de (0,0) até (2,2) dando apenas passos à direita (D) ou para cima (C)?
+    - Figura: malha_quadriculada
+    - A) 6  **(correta)**
+    - B) 4 (por que está errada: Faltaram 2 caminhos.)
+    - C) 8 (por que está errada: 8 não confere: contou repetidos.)
+    - D) 12 (por que está errada: Não considerou ordens iguais.)
+    - Acerto: Correto! São 4 passos (2 D e 2 C): DDCC, DCDC, DCCD, CDDC, CDCD, CCDD = 6 caminhos.
+    - Erro: Existem 6 sequências diferentes com 2 passos D e 2 passos C.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q084** (numérica, difícil, contextualizada, fonte: ia) Um aluno precisa escolher 1 blusa (4 opções), 1 calça (3 opções) e 1 tênis (2 opções), conforme a tabela. Se 1 blusa está para lavar, quantos looks restam?
+    - Figura: tabela
+    - Resposta: **18**
+    - Erro previsto 24: Esqueceu de descontar a blusa indisponível.
+    - Acerto: Correto! Restam 3 blusas × 3 calças × 2 tênis = 18 looks.
+    - Erro: Com 3 blusas disponíveis: 3 × 3 × 2 = 18.
+    - Obs.: ____________________
+
+- [ ] **9N2.2_q085** (verdadeiro ou falso, difícil, fonte: ia) O número de anagramas da palavra CASA (4 letras, com dois "A" iguais) é igual a 24.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! 4! / 2! = 24 / 2 = 12 anagramas distintos.
+    - Erro: Como a letra A se repete 2 vezes, dividimos por 2!: 12 anagramas.
     - Obs.: ____________________
 
 ### 9E2.4: Probabilidade
@@ -8191,7 +12328,7 @@ Obs.: ____________________
 
 ### 9E1.2: Representar dados em tabelas e gráficos
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9E1.2_l01: Representar dados em tabelas e gráficos
 
@@ -8347,9 +12484,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: a frequência relativa de uma parte não pode ultrapassar 1 (ou 100%).
     - Obs.: ____________________
 
+- [ ] **9E1.2_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual tipo de gráfico é mostrado na figura para comparar a preferência por frutas?
+    - Figura: grafico_colunas
+    - A) Colunas  **(correta)**
+    - B) Setores (por que está errada: Setores é circular.)
+    - C) Linhas (por que está errada: Linhas liga pontos.)
+    - D) Dispersão (por que está errada: Dispersão usa pares ordenados.)
+    - Acerto: Correto! Trata-se de um gráfico de colunas verticais.
+    - Erro: As barras verticais caracterizam o gráfico de colunas.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Observe o gráfico de setores. Qual porcentagem falta para completar 100% se dois setores somam 70%?
+    - Figura: grafico_setores
+    - A) 20% (por que está errada: 20% não confere: 100 − 70 = 30.)
+    - B) 30%  **(correta)**
+    - C) 25% (por que está errada: Erro de subtração.)
+    - D) 35% (por que está errada: 35% não confere: passa de 100%.)
+    - Acerto: Correto! 100% − (45% + 25%) = 30%.
+    - Erro: A soma de todos os setores em um gráfico de pizza é 100%.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra os votos de uma eleição de turma. Qual é a frequência absoluta total?
+    - Figura: tabela
+    - A) 25 (por que está errada: 25 não confere: soma menor.)
+    - B) 35 (por que está errada: 35 não confere: soma maior.)
+    - C) 30  **(correta)**
+    - D) 40 (por que está errada: 40 não confere: soma maior.)
+    - Acerto: Correto! 12 + 10 + 8 = 30 votos.
+    - Erro: Somando as frequências absolutas: 12 + 10 + 8 = 30.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Em um gráfico de colunas, o eixo vertical (dos valores) deve sempre começar em:
+    - Figura: grafico_colunas
+    - A) em um número negativo (por que está errada: Não faz sentido para contagens.)
+    - B) 10 (por que está errada: Pode distorcer a comparação.)
+    - C) no maior valor (por que está errada: Inverte a leitura.)
+    - D) 0  **(correta)**
+    - Acerto: Correto! Iniciar o eixo vertical no 0 evita distorções visuais.
+    - Erro: Para representar proporções reais entre barras, a base do eixo deve ser 0.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela apresenta a frequência absoluta de 20 alunos. Qual é a frequência relativa (em %) de "Ônibus"?
+    - Figura: tabela
+    - A) 50%  **(correta)**
+    - B) 30% (por que está errada: 30% não confere: 6 alunos.)
+    - C) 40% (por que está errada: 40% não confere: 8 alunos.)
+    - D) 20% (por que está errada: 20% não confere: 4 alunos.)
+    - Acerto: Correto! 10 ÷ 20 = 0,5 = 50%.
+    - Erro: Metade dos 20 alunos usa ônibus: 50%.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q056** (numérica, fácil, contextualizada, fonte: ia) De acordo com a tabela, quantos alunos preferem Futebol?
+    - Figura: tabela
+    - Resposta: **14**
+    - Erro previsto 10: Leu outra linha.
+    - Acerto: Correto! A tabela indica 14 alunos para Futebol.
+    - Erro: Consultando diretamente a linha Futebol: 14.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q057** (numérica, fácil, contextualizada, fonte: ia) No gráfico de colunas, qual é o valor da maior barra (Março)?
+    - Figura: grafico_colunas
+    - Resposta: **50**
+    - Erro previsto 35: Leu a barra de Fevereiro.
+    - Acerto: Correto! A barra de Março atinge 50.
+    - Erro: O topo da coluna Março corresponde a 50.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) O gráfico de setores é ideal para mostrar partes percentuais que formam um todo (100%).
+    - Figura: grafico_setores
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Ele destaca claramente a proporção de cada categoria no total.
+    - Erro: Gráficos de setores representam a composição percentual de um todo.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Na tabela de 40 alunos, a frequência relativa de 10 alunos é igual a 10%.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! 10 ÷ 40 = 0,25 = 25% (não 10%).
+    - Erro: Frequência relativa = parte ÷ total = 10/40 = 25%.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é o ângulo central de um setor que representa 50% em um gráfico de setores (círculo de 360°)?
+    - Figura: grafico_setores
+    - A) 90° (por que está errada: 90° não confere: 90° = 25%.)
+    - B) 180°  **(correta)**
+    - C) 120° (por que está errada: 120° não confere: 120° = 1/3.)
+    - D) 270° (por que está errada: 270° não confere: 270° = 75%.)
+    - Acerto: Correto! 50% de 360° = 180° (meio círculo).
+    - Erro: Metade do círculo corresponde a 180°.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual gráfico é mais indicado para mostrar a evolução da temperatura ao longo das horas do dia?
+    - A) Pictograma (por que está errada: Usado para contagens lúdicas.)
+    - B) Gráfico de setores (por que está errada: Setores não destaca evolução no tempo.)
+    - C) Gráfico de linhas  **(correta)**
+    - D) Tabela simples (por que está errada: Tabela simples não confere: não é gráfico.)
+    - Acerto: Correto! Gráficos de linhas são ideais para tendências temporais.
+    - Erro: Acompanhamento ao longo do tempo é melhor visto em gráfico de linhas.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Um gráfico sempre precisa conter, no mínimo:
+    - A) título e rótulos claros nos eixos  **(correta)**
+    - B) cores muito fortes e efeito 3D (por que está errada: Efeitos 3D distorcem a percepção visual das alturas.)
+    - C) textos longos sobre todas as barras (por que está errada: Excesso de texto polui a leitura rápida do gráfico.)
+    - D) apenas o desenho sem números (por que está errada: Sem valores ou escalas, não é possível interpretar os dados.)
+    - Acerto: Correto! Título, eixos/rótulos e fonte garantem compreensão correta.
+    - Erro: Clareza na identificação dos dados é essencial em qualquer gráfico.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual ângulo central corresponde a 25% em um gráfico de setores?
+    - A) 90°  **(correta)**
+    - B) 45° (por que está errada: 45° não confere: 12,5%.)
+    - C) 120° (por que está errada: 120° não confere: 33,3%.)
+    - D) 180° (por que está errada: 180° não confere: 50%.)
+    - Acerto: Correto! 25% de 360° = 360° ÷ 4 = 90°.
+    - Erro: A resposta correta é 90° (25% de 360° = 360° ÷ 4 = 90°).
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma tabela, a soma de todas as frequências relativas percentuais deve ser igual a:
+    - A) 10% (por que está errada: 10% não confere: incompleto.)
+    - B) 100%  **(correta)**
+    - C) 50% (por que está errada: 50% não confere: apenas metade.)
+    - D) 360% (por que está errada: 360° é a soma dos ângulos.)
+    - Acerto: Correto! O total percentual é sempre 100%.
+    - Erro: Todas as categorias juntas completam 100%.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma turma de 25 alunos, 5 usam óculos. Qual é a frequência relativa em porcentagem?
+    - A) 5% (por que está errada: Repetiu o número absoluto.)
+    - B) 15% (por que está errada: 15% não confere: erro de conta.)
+    - C) 20%  **(correta)**
+    - D) 25% (por que está errada: 25% não confere: seria 5 de 20.)
+    - Acerto: Correto! 5 ÷ 25 = 0,2 = 20%.
+    - Erro: Multiplicando 5/25 por 100%: 20%.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q066** (numérica, fácil, contextualizada, fonte: ia) Qual é o ângulo central (em graus) de um setor de 10% em um gráfico de setores?
+    - Resposta: **36**
+    - Erro previsto 10: Confundiu % com graus.
+    - Acerto: Correto! 10% de 360° = 36°.
+    - Erro: A resposta correta é 36 (10% de 360° = 36°).
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q067** (numérica, fácil, contextualizada, fonte: ia) Em uma pesquisa com 50 pessoas, 30 gostam de rock. Qual é a porcentagem de pessoas que gostam de rock?
+    - Resposta: **60**
+    - Erro previsto 30: Respondeu o valor absoluto.
+    - Acerto: Correto! 30 ÷ 50 = 0,6 = 60%.
+    - Erro: A resposta correta é 60 (30 ÷ 50 = 0,6 = 60%).
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Usar gráficos de pizza em 3D pode dificultar a comparação correta do tamanho das fatias.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! A perspectiva 3D distorce visualmente a área das fatias.
+    - Erro: Prefira gráficos 2D planos para leitura fiel das proporções.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Um gráfico de colunas e um gráfico de barras servem para propósitos completamente incompatíveis.
+    - Gabarito: **falso**
+    - Acerto: Correto! Ambos comparam categorias; apenas a orientação (vertical ou horizontal) muda.
+    - Erro: São equivalentes e ótimos para comparar frequências de categorias.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) O que é a "frequência absoluta" de uma categoria em uma tabela?
+    - A) A porcentagem do total (por que está errada: Essa é a frequência relativa.)
+    - B) A média dos dados (por que está errada: Medida de tendência central.)
+    - C) O ângulo no gráfico (por que está errada: O ângulo no gráfico não confere: ângulo central.)
+    - D) O número de vezes que ela aparece  **(correta)**
+    - Acerto: Correto! Frequência absoluta é a contagem direta de ocorrências.
+    - Erro: Contar quantas vezes cada valor aparece fornece a frequência absoluta.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra os dados de uma turma de 40 alunos. Para construir um gráfico de setores, qual deve ser o ângulo central da categoria "Natação"?
+    - Figura: tabela
+    - A) 72°  **(correta)**
+    - B) 36° (por que está errada: 36° não confere: 10%.)
+    - C) 90° (por que está errada: 90° não confere: 25%.)
+    - D) 144° (por que está errada: 144° não confere: 40%.)
+    - Acerto: Correto! 8 ÷ 40 = 0,2 (20%); 20% de 360° = 72°.
+    - Erro: Fração 8/40 = 1/5; 360° ÷ 5 = 72°.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q072** (múltipla escolha, média, contextualizada, fonte: ia) Qual porcentagem do total de livros do gráfico de colunas corresponde à categoria "Ciências"?
+    - Figura: grafico_colunas
+    - A) 20% (por que está errada: 20% não confere: 10/50.)
+    - B) 25%  **(correta)**
+    - C) 30% (por que está errada: 30% não confere: 15/50.)
+    - D) 40% (por que está errada: 40% não confere: 20/50.)
+    - Acerto: Correto! Total = 15 + 10 + 15 = 40; Ciências = 10/40 = 25%.
+    - Erro: 10 livros de 40 correspondem a 25%.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q073** (múltipla escolha, média, contextualizada, fonte: ia) Se uma tabela tem frequência relativa de 15% para uma categoria em um total de 200 pessoas, qual é a frequência absoluta?
+    - Figura: tabela
+    - A) 15 (por que está errada: 15 não confere: repetiu o %.)
+    - B) 25 (por que está errada: 25 não confere: erro de conta.)
+    - C) 30  **(correta)**
+    - D) 45 (por que está errada: 45 não confere: erro de conta.)
+    - Acerto: Correto! 15% de 200 = 30 pessoas.
+    - Erro: A resposta correta é 30 (15% de 200 = 30 pessoas).
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q074** (numérica, média, contextualizada, fonte: ia) Em um gráfico de setores (360°), o setor B mede 35%. Qual é o ângulo central em graus?
+    - Figura: grafico_setores
+    - Resposta: **126**
+    - Erro previsto 35: Repetiu a porcentagem.
+    - Acerto: Correto! 0,35 × 360° = 126°.
+    - Erro: A resposta correta é 126 (0,35 × 360° = 126°).
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q075** (múltipla escolha, média, contextualizada, fonte: ia) Na tabela de dupla entrada, quantos alunos do 9º B praticam Vôlei?
+    - Figura: tabela
+    - A) 8 (por que está errada: 8 não confere: outro cruzamento.)
+    - B) 10 (por que está errada: 10 não confere: outro cruzamento.)
+    - C) 14 (por que está errada: 14 não confere: outro cruzamento.)
+    - D) 12  **(correta)**
+    - Acerto: Correto! Cruzando a linha 9º B com a coluna Vôlei encontramos 12.
+    - Erro: Na linha do 9º B e coluna Vôlei o valor é 12.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) No gráfico de colunas apresentado, a diferença entre a maior e a menor barra é igual a 20 unidades.
+    - Figura: grafico_colunas
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Maior (35) − menor (15) = 20.
+    - Erro: A afirmação é verdadeiro (Maior (35) − menor (15) = 20).
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q077** (múltipla escolha, média, contextualizada, fonte: ia) Qual porcentagem representa a soma das categorias A e B na tabela (N = 50)?
+    - Figura: tabela
+    - A) 70%  **(correta)**
+    - B) 60% (por que está errada: 60% não confere: 30/50.)
+    - C) 50% (por que está errada: 50% não confere: 25/50.)
+    - D) 80% (por que está errada: 80% não confere: 40/50.)
+    - Acerto: Correto! 20 + 15 = 35; 35 ÷ 50 = 70%.
+    - Erro: A resposta correta é 70% (20 + 15 = 35; 35 ÷ 50 = 70%).
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q078** (numérica, média, contextualizada, fonte: ia) Qual é a frequência acumulada até a segunda linha da tabela (soma de A e B)?
+    - Figura: tabela
+    - Resposta: **28**
+    - Erro previsto 16: Apenas a segunda linha.
+    - Acerto: Correto! 12 + 16 = 28.
+    - Erro: Somando as frequências das duas primeiras linhas: 28.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q079** (múltipla escolha, média, contextualizada, fonte: ia) Qual problema ocorre quando o eixo vertical de um gráfico de colunas começa em 80 em vez de 0 para mostrar valores 82 e 84?
+    - Figura: grafico_colunas
+    - A) Esconde o título (por que está errada: Não afeta o título.)
+    - B) Faz uma pequena diferença parecer enorme  **(correta)**
+    - C) Transforma em pizza (por que está errada: Transforma em pizza não confere: não muda o tipo.)
+    - D) Torna os números negativos (por que está errada: Torna os números negativos não confere: não muda o sinal.)
+    - Acerto: Correto! Cortar o eixo exagera visualmente a diferença entre as barras.
+    - Erro: A barra de 84 pareceria ter o dobro da altura da de 82.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma pesquisa com 120 pessoas gerou o gráfico de setores. Quantas pessoas escolheram a opção C (25%)?
+    - Figura: grafico_setores
+    - A) 20 (por que está errada: 20 não confere: erro de fração.)
+    - B) 25 (por que está errada: 25 não confere: repetiu o %.)
+    - C) 30  **(correta)**
+    - D) 45 (por que está errada: 45 não confere: 37,5%.)
+    - Acerto: Correto! 25% de 120 = 120 ÷ 4 = 30 pessoas.
+    - Erro: A resposta correta é 30 (25% de 120 = 120 ÷ 4 = 30 pessoas).
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Na tabela de dupla entrada, qual porcentagem do TOTAL GERAL (80 alunos) corresponde às meninas que preferem Ciências?
+    - Figura: tabela
+    - A) 15% (por que está errada: 15% não confere: 12/80.)
+    - B) 30% (por que está errada: 30% não confere: 24/80.)
+    - C) 25% (por que está errada: 25% não confere: 20/80.)
+    - D) 20%  **(correta)**
+    - Acerto: Correto! Meninas em Ciências = 16; total = 80; 16 ÷ 80 = 0,20 = 20%.
+    - Erro: 16 de 80 alunos equivalem a 20%.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q082** (numérica, difícil, contextualizada, fonte: ia) Em um gráfico de setores, um setor possui ângulo central de 54°. Qual é a sua frequência relativa em porcentagem?
+    - Figura: tabela
+    - Resposta: **15**
+    - Erro previsto 54: Repetiu o ângulo em graus.
+    - Acerto: Correto! 54 ÷ 360 = 0,15 = 15%.
+    - Erro: Dividindo 54° por 360° e multiplicando por 100%: 15%.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela mostra 4 classes. Qual é a frequência relativa acumulada até a 3ª classe?
+    - Figura: tabela
+    - A) 75%  **(correta)**
+    - B) 65% (por que está errada: 65% não confere: erro de soma.)
+    - C) 50% (por que está errada: 50% não confere: até a 2ª classe.)
+    - D) 80% (por que está errada: 80% não confere: erro de soma.)
+    - Acerto: Correto! 20% + 30% + 25% = 75%.
+    - Erro: Somando as três primeiras porcentagens: 75%.
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q084** (numérica, difícil, contextualizada, fonte: ia) Se um setor tem 40% e o total da pesquisa é 250 pessoas (tabela), qual é a diferença absoluta entre o número de pessoas desse setor e o de um setor de 20%?
+    - Figura: tabela
+    - Resposta: **50**
+    - Erro previsto 20: Respondeu a diferença percentual.
+    - Acerto: Correto! 40% − 20% = 20%; 20% de 250 = 50 pessoas.
+    - Erro: A resposta correta é 50 (40% − 20% = 20%; 20% de 250 = 50 pessoas).
+    - Obs.: ____________________
+
+- [ ] **9E1.2_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Em um gráfico de setores com 5 categorias iguais, cada fatia deve ter ângulo central de exatamente 72°.
+    - Figura: grafico_setores
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 360° ÷ 5 = 72°.
+    - Erro: Cinco fatias iguais dividem 360° em 5 partes de 72°.
+    - Obs.: ____________________
+
 ### 9E2.1: Problemas com tabelas e gráficos
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9E2.1_l01: Problemas com tabelas e gráficos
 
@@ -8505,9 +12948,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: R$ 25,00 é o aumento em reais, mas 25/50 = 50% de aumento.
     - Obs.: ____________________
 
+- [ ] **9E2.1_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Pelo gráfico de colunas, qual foi o mês com maior número de atendimentos?
+    - Figura: grafico_colunas
+    - A) Mar  **(correta)**
+    - B) Fev (por que está errada: Fev não confere: 55.)
+    - C) Jan (por que está errada: Jan não confere: 40.)
+    - D) Abr (por que está errada: Abr não confere: 50.)
+    - Acerto: Correto! Março teve 70 atendimentos (a coluna mais alta).
+    - Erro: A maior barra do gráfico corresponde a Março.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Na tabela de preços, quanto custa comprar 2 cadernos e 1 caneta?
+    - Figura: tabela
+    - A) R$ 22 (por que está errada: R$ 22 não confere: erro de soma.)
+    - B) R$ 24  **(correta)**
+    - C) R$ 26 (por que está errada: R$ 26 não confere: erro de soma.)
+    - D) R$ 28 (por que está errada: Erro de multiplicação.)
+    - Acerto: Correto! 2 × R$ 10 + R$ 4 = R$ 24.
+    - Erro: A resposta correta é R$ 24 (2 × R$ 10 + R$ 4 = R$ 24).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) No gráfico de setores (100 alunos), quantos alunos escolheram Natação?
+    - Figura: grafico_setores
+    - A) 15 (por que está errada: 15 não confere: erro de leitura.)
+    - B) 25 (por que está errada: 25 não confere: erro de leitura.)
+    - C) 20  **(correta)**
+    - D) 30 (por que está errada: 30 não confere: erro de leitura.)
+    - Acerto: Correto! 20% de 100 = 20 alunos.
+    - Erro: O setor Natação representa 20% (20 alunos).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é o total de alunos na tabela de dupla entrada?
+    - Figura: tabela
+    - A) 40 (por que está errada: 40 não confere: faltou uma turma.)
+    - B) 50 (por que está errada: 50 não confere: erro de soma.)
+    - C) 70 (por que está errada: 70 não confere: erro de soma.)
+    - D) 60  **(correta)**
+    - Acerto: Correto! (15 + 15) + (12 + 18) = 30 + 30 = 60 alunos.
+    - Erro: Somando todas as células numéricas: 60.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual foi a diferença de vendas entre Fevereiro e Janeiro no gráfico?
+    - Figura: grafico_colunas
+    - A) 15  **(correta)**
+    - B) 10 (por que está errada: Erro de subtração.)
+    - C) 20 (por que está errada: Erro de subtração.)
+    - D) 25 (por que está errada: Erro de subtração.)
+    - Acerto: Correto! 45 − 30 = 15 unidades.
+    - Erro: Subtraindo Jan (30) de Fev (45): 15.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q056** (numérica, fácil, contextualizada, fonte: ia) Quantos quilos de alimentos foram arrecadados no total, segundo a tabela?
+    - Figura: tabela
+    - Resposta: **85**
+    - Erro previsto 60: Esqueceu uma turma.
+    - Acerto: Correto! 25 + 35 + 25 = 85 kg.
+    - Erro: Somando os três valores: 85 kg.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q057** (numérica, fácil, contextualizada, fonte: ia) Quantas pessoas participaram da pesquisa no gráfico de colunas?
+    - Figura: grafico_colunas
+    - Resposta: **90**
+    - Erro previsto 60: Somou só duas colunas.
+    - Acerto: Correto! 30 + 40 + 20 = 90.
+    - Erro: Somando as três colunas: 90 pessoas.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Na tabela de horários de ônibus, o intervalo entre partidas consecutivas é sempre de 30 minutos.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 08:00 → 08:30 → 09:00 → 09:30.
+    - Erro: Todos os intervalos consecutivos são de 30 min.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Segundo o gráfico de setores, mais da metade das pessoas prefere o turno da Tarde.
+    - Figura: grafico_setores
+    - Gabarito: **falso**
+    - Acerto: Correto! Tarde tem apenas 35% (menos que 50%).
+    - Erro: Manhã (55%) é quem passa da metade.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela registra gastos de uma família. Qual despesa é exatamente o dobro da conta de Água?
+    - Figura: tabela
+    - A) Internet (por que está errada: Internet não confere: 100 ≠ 160.)
+    - B) Luz  **(correta)**
+    - C) Gás (por que está errada: Gás não confere: 120 ≠ 160.)
+    - D) Nenhuma (por que está errada: Luz é 160 = 2 × 80.)
+    - Acerto: Correto! Água = R$ 80 e Luz = R$ 160 (exatamente o dobro).
+    - Erro: A resposta correta é Luz (Água = R$ 80 e Luz = R$ 160 (exatamente o dobro)).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma tabela de vendas, a loja A vendeu 120 itens e a loja B vendeu 95. Quantos itens A vendeu a mais que B?
+    - A) 15 (por que está errada: Erro de subtração.)
+    - B) 35 (por que está errada: Erro de subtração.)
+    - C) 25  **(correta)**
+    - D) 215 (por que está errada: Somou em vez de subtrair.)
+    - Acerto: Correto! 120 − 95 = 25 itens.
+    - Erro: Diferença = 120 − 95 = 25.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Em um gráfico de pizza de 200 votos, o candidato X recebeu 50%. Quantos votos X recebeu?
+    - A) 50 (por que está errada: 50 não confere: repetiu o %.)
+    - B) 200 (por que está errada: 200 não confere: 100%.)
+    - C) 150 (por que está errada: 150 não confere: 75%.)
+    - D) 100  **(correta)**
+    - Acerto: Correto! 50% de 200 = 100 votos.
+    - Erro: Metade de 200 é 100 votos.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma tabela semanal, uma padaria vendeu 40 pães por dia durante 5 dias úteis. Quantos pães foram vendidos?
+    - A) 200  **(correta)**
+    - B) 160 (por que está errada: 160 não confere: 4 dias.)
+    - C) 45 (por que está errada: 45 não confere: somou.)
+    - D) 240 (por que está errada: 240 não confere: 6 dias.)
+    - Acerto: Correto! 5 × 40 = 200 pães.
+    - Erro: Multiplicando 40 por 5 dias: 200.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Se um gráfico mostra 10 livros em janeiro, 15 em fevereiro e 20 em março, qual é a tendência?
+    - A) Queda constante (por que está errada: Queda constante não confere: está aumentando.)
+    - B) Crescimento constante de 5 por mês  **(correta)**
+    - C) Sem variação (por que está errada: Sem variação não confere: está aumentando.)
+    - D) Queda de 10 por mês (por que está errada: Queda de 10 por mês não confere: falso.)
+    - Acerto: Correto! Aumento de +5 livros a cada mês.
+    - Erro: 10 → 15 → 20 cresce 5 por mês.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma tabela de ingressos (Inteira R$ 40, Meia R$ 20), quanto pagam 1 adulto (inteira) e 2 estudantes (meia)?
+    - A) R$ 60 (por que está errada: 1 inteira + 1 meia.)
+    - B) R$ 100 (por que está errada: R$ 100 não confere: erro de soma.)
+    - C) R$ 80  **(correta)**
+    - D) R$ 120 (por que está errada: R$ 120 não confere: 3 inteiras.)
+    - Acerto: Correto! 40 + 2 × 20 = R$ 80.
+    - Erro: A resposta correta é R$ 80 (40 + 2 × 20 = R$ 80).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q066** (numérica, fácil, contextualizada, fonte: ia) Se um orçamento familiar de R$ 2 000 dedica 25% à alimentação, quantos reais são gastos com alimentação?
+    - Resposta: **500**
+    - Erro previsto 250: Dividiu por 8.
+    - Acerto: Correto! 2 000 ÷ 4 = R$ 500.
+    - Erro: A resposta correta é 500 (2 000 ÷ 4 = R$ 500).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q067** (numérica, fácil, contextualizada, fonte: ia) Um gráfico mostra 300 visitantes em julho e 210 em agosto. Qual foi a redução no número de visitantes?
+    - Resposta: **90**
+    - Erro previsto 510: Somou em vez de subtrair.
+    - Acerto: Correto! 300 − 210 = 90 visitantes.
+    - Erro: Redução = 300 − 210 = 90.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Em um gráfico de barras, duas barras de mesma altura representam exatamente o mesmo valor.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Desde que compartilhem a mesma escala no eixo.
+    - Erro: Barras iguais indicam frequências iguais.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Um gráfico de pizza com três fatias de 40%, 35% e 35% está matematicamente correto.
+    - Gabarito: **falso**
+    - Acerto: Correto! 40 + 35 + 35 = 110% (ultrapassa 100%).
+    - Erro: A soma dos setores deve ser exatamente 100%.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual porcentagem corresponde a 18 acertos em uma prova de 30 questões?
+    - A) 50% (por que está errada: 50% não confere: 15/30.)
+    - B) 55% (por que está errada: 55% não confere: erro de conta.)
+    - C) 65% (por que está errada: 65% não confere: erro de conta.)
+    - D) 60%  **(correta)**
+    - Acerto: Correto! 18 ÷ 30 = 0,6 = 60%.
+    - Erro: A resposta correta é 60% (18 ÷ 30 = 0,6 = 60%).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela traz o preço de um produto em três lojas. Qual é a economia ao comprar 4 unidades na loja mais barata em vez da mais cara?
+    - Figura: tabela
+    - A) R$ 32  **(correta)**
+    - B) R$ 24 (por que está errada: Diferença de R$ 6/un.)
+    - C) R$ 40 (por que está errada: Diferença de R$ 10/un.)
+    - D) R$ 48 (por que está errada: Diferença de R$ 12/un.)
+    - Acerto: Correto! Mais cara: R$ 58; mais barata: R$ 50; economia = 4 × (58 − 50) = R$ 32.
+    - Erro: A resposta correta é R$ 32 (Mais cara: R$ 58; mais barata: R$ 50; economia = 4 × (58 − 50) = R$ 32).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q072** (múltipla escolha, média, contextualizada, fonte: ia) No gráfico comparativo, qual foi o aumento percentual nas vendas da Loja A entre 2024 e 2025?
+    - Figura: grafico_colunas
+    - A) 20% (por que está errada: 20% não confere: 10/50.)
+    - B) 25%  **(correta)**
+    - C) 30% (por que está errada: 30% não confere: erro de fração.)
+    - D) 50% (por que está errada: 50% não confere: erro de cálculo.)
+    - Acerto: Correto! Aumento = 50 − 40 = 10; 10 ÷ 40 = 0,25 = 25%.
+    - Erro: Calculamos sobre o valor inicial (40): 10/40 = 25%.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q073** (múltipla escolha, média, contextualizada, fonte: ia) Com base na tabela de dupla entrada, quantos alunos do sexo masculino NÃO praticam esporte?
+    - Figura: tabela
+    - A) 5 (por que está errada: 5 não confere: erro de linha.)
+    - B) 10 (por que está errada: 10 não confere: meninas.)
+    - C) 7  **(correta)**
+    - D) 12 (por que está errada: 12 não confere: erro de coluna.)
+    - Acerto: Correto! Total de meninos = 25; praticam = 18; não praticam = 25 − 18 = 7.
+    - Erro: Na linha Meninos: 25 − 18 = 7.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q074** (numérica, média, contextualizada, fonte: ia) Em uma pesquisa com 400 pessoas (gráfico de setores), quantas escolheram as opções B e C juntas?
+    - Figura: grafico_setores
+    - Resposta: **220**
+    - Erro previsto 55: Somou apenas os percentuais.
+    - Acerto: Correto! 35% + 20% = 55%; 55% de 400 = 220 pessoas.
+    - Erro: A resposta correta é 220 (35% + 20% = 55%; 55% de 400 = 220 pessoas).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q075** (múltipla escolha, média, contextualizada, fonte: ia) Na tabela de vendas trimestrais, qual foi o faturamento total dos dois produtos somados?
+    - Figura: tabela
+    - A) R$ 1 200 (por que está errada: Esqueceu uma parcela.)
+    - B) R$ 1 400 (por que está errada: R$ 1 400 não confere: erro de soma.)
+    - C) R$ 1 800 (por que está errada: R$ 1 800 não confere: erro de soma.)
+    - D) R$ 1 600  **(correta)**
+    - Acerto: Correto! Produto A: 10 × R$ 100 = R$ 1 000; Produto B: 12 × R$ 50 = R$ 600; total = R$ 1 600.
+    - Erro: A resposta correta é R$ 1 600 (Produto A: 10 × R$ 100 = R$ 1 000; Produto B: 12 × R$ 50 = R$ 600; total = R$ 1 600).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) No gráfico de colunas duplas, o 9º B superou o 9º A em ambas as matérias.
+    - Figura: grafico_colunas
+    - Gabarito: **falso**
+    - Acerto: Correto! Em Matemática o 9º A (8) superou o 9º B (7).
+    - Erro: O 9º B venceu apenas em Português (9 vs 7).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela registra o consumo diário de energia (em kWh). Se o kWh custa R$ 0,80, qual foi o custo total nos 3 dias?
+    - Figura: tabela
+    - A) R$ 24  **(correta)**
+    - B) R$ 20 (por que está errada: Erro de multiplicação.)
+    - C) R$ 16 (por que está errada: R$ 16 não confere: erro de soma.)
+    - D) R$ 30 (por que está errada: Considerou R$ 1/kWh.)
+    - Acerto: Correto! Total = 10 + 12 + 8 = 30 kWh; 30 × R$ 0,80 = R$ 24.
+    - Erro: A resposta correta é R$ 24 (Total = 10 + 12 + 8 = 30 kWh; 30 × R$ 0,80 = R$ 24).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q078** (numérica, média, contextualizada, fonte: ia) Qual é a diferença entre o total de vendas de B e o total de vendas de A nos dois meses mostrados no gráfico?
+    - Figura: grafico_colunas
+    - Resposta: **15**
+    - Erro previsto 5: Comparou apenas um mês.
+    - Acerto: Correto! A = 20 + 25 = 45; B = 30 + 30 = 60; diferença = 60 − 45 = 15.
+    - Erro: A resposta correta é 15 (A = 20 + 25 = 45; B = 30 + 30 = 60; diferença = 60 − 45 = 15).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q079** (múltipla escolha, média, contextualizada, fonte: ia) Em uma tabela de tarifas de táxi (bandeirada R$ 5 + R$ 3 por km), quanto custa uma corrida de 8 km?
+    - Figura: tabela
+    - A) R$ 24 (por que está errada: Esqueceu a bandeirada.)
+    - B) R$ 29  **(correta)**
+    - C) R$ 27 (por que está errada: R$ 27 não confere: erro de soma.)
+    - D) R$ 32 (por que está errada: R$ 32 não confere: erro de conta.)
+    - Acerto: Correto! 5 + 3 × 8 = 5 + 24 = R$ 29.
+    - Erro: Taxa fixa + variável: 5 + 24 = R$ 29.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma empresa teve receita de R$ 80 000 em 2024 e caiu 20% em 2025 (tabela). Quanto precisa crescer em 2026 para voltar exatamente a R$ 80 000?
+    - Figura: tabela
+    - A) 20% (por que está errada: 20% de 64 mil é apenas 12,8 mil.)
+    - B) 22% (por que está errada: 22% não confere: insuficiente.)
+    - C) 25%  **(correta)**
+    - D) 30% (por que está errada: Passaria de 80 mil.)
+    - Acerto: Correto! 2025 = 64 000; para subir 16 000 sobre 64 000: 16 ÷ 64 = 25%.
+    - Erro: Queda de 20% exige alta de 25% para retornar ao valor inicial.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Na tabela de notas por disciplina, qual porcentagem do total de alunos (80) ficou acima da média tanto em Mat quanto em Port (se 32 passaram em ambas)?
+    - Figura: tabela
+    - A) 30% (por que está errada: 30% não confere: 24/80.)
+    - B) 35% (por que está errada: 35% não confere: 28/80.)
+    - C) 45% (por que está errada: 45% não confere: 36/80.)
+    - D) 40%  **(correta)**
+    - Acerto: Correto! 32 ÷ 80 = 0,40 = 40%.
+    - Erro: 32 de 80 alunos equivalem a 40%.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q082** (numérica, difícil, contextualizada, fonte: ia) Um gráfico de setores mostra 25% de desconto sobre um produto de R$ 240. Qual é o preço final pago em reais?
+    - Figura: grafico_setores
+    - Resposta: **180**
+    - Erro previsto 60: Respondeu apenas o valor do desconto.
+    - Acerto: Correto! Desconto = 240 ÷ 4 = 60; final = 240 − 60 = R$ 180.
+    - Erro: A resposta correta é 180 (Desconto = 240 ÷ 4 = 60; final = 240 − 60 = R$ 180).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela traz o custo fixo e variável de duas gráficas para imprimir folhetos. A partir de quantos folhetos a Gráfica B fica mais barata que a A?
+    - Figura: tabela
+    - A) 100  **(correta)**
+    - B) 75 (por que está errada: Em 75: A=175, B=180.)
+    - C) 50 (por que está errada: Em 50: A=150, B=160.)
+    - D) 125 (por que está errada: 125 não confere: já empata antes.)
+    - Acerto: Correto! Em 100 folhetos: A = 100 + 100 = 200; B = 120 + 80 = 200 (empate). Acima de 100, B vence.
+    - Erro: 100 + 1,00x = 120 + 0,80x ⇒ 0,20x = 20 ⇒ x = 100.
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q084** (numérica, difícil, contextualizada, fonte: ia) Em uma pesquisa (N = 500), 40% preferem o produto X e, dentro desse grupo, 15% têm menos de 18 anos (tabela). Quantos jovens são?
+    - Figura: tabela
+    - Resposta: **30**
+    - Erro previsto 75: Calculou 15% do total geral.
+    - Acerto: Correto! 40% de 500 = 200; 15% de 200 = 30 pessoas.
+    - Erro: A resposta correta é 30 (40% de 500 = 200; 15% de 200 = 30 pessoas).
+    - Obs.: ____________________
+
+- [ ] **9E2.1_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Se o estoque cai 10% em um mês e sobe 10% no mês seguinte (tabela), ele volta exatamente ao valor inicial (100).
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! 100 → 90 → 99 (fica 1% abaixo do inicial).
+    - Erro: Os percentuais incidem sobre bases diferentes: 100 × 0,9 × 1,1 = 99.
+    - Obs.: ____________________
+
 ### 9E1.5: Calcular média, moda e mediana
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9E1.5_l01: Calcular média, moda e mediana
 
@@ -8663,9 +13412,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: após ordenar (2, 4, 6, 8, 10), o valor central é 6.
     - Obs.: ____________________
 
+- [ ] **9E1.5_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela traz as notas de um aluno em 3 provas. Qual é a média aritmética?
+    - Figura: tabela
+    - A) 7  **(correta)**
+    - B) 6 (por que está errada: 6 não confere: erro de divisão.)
+    - C) 8 (por que está errada: 8 não confere: erro de soma.)
+    - D) 9 (por que está errada: 9 não confere: maior nota.)
+    - Acerto: Correto! (6 + 7 + 8) ÷ 3 = 21 ÷ 3 = 7.
+    - Erro: Somando as 3 notas (21) e dividindo por 3: média 7.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra o número de pontos em 4 partidas. Qual é a média por partida?
+    - Figura: grafico_colunas
+    - A) 8 (por que está errada: 8 não confere: erro de soma.)
+    - B) 10  **(correta)**
+    - C) 9 (por que está errada: 9 não confere: erro de soma.)
+    - D) 11 (por que está errada: 11 não confere: erro de divisão.)
+    - Acerto: Correto! (8 + 12 + 6 + 14) ÷ 4 = 40 ÷ 4 = 10.
+    - Erro: A soma é 40; dividindo por 4 partidas: 10.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a moda dos valores de venda registrados na tabela?
+    - Figura: tabela
+    - A) 10 (por que está errada: 10 não confere: aparece 1 vez.)
+    - B) 15 (por que está errada: 15 não confere: aparece 1 vez.)
+    - C) 12  **(correta)**
+    - D) 20 (por que está errada: 20 não confere: aparece 1 vez.)
+    - Acerto: Correto! O valor 12 aparece duas vezes.
+    - Erro: Moda é o valor com maior frequência: 12.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Os tempos (em min) na tabela já estão em ordem crescente. Qual é a mediana?
+    - Figura: tabela
+    - A) 10 (por que está errada: 10 não confere: valor mínimo.)
+    - B) 20 (por que está errada: 20 não confere: valor máximo.)
+    - C) 16 (por que está errada: 16 não confere: valor próximo.)
+    - D) 14  **(correta)**
+    - Acerto: Correto! Em 5 termos ordenados, o 3º é a mediana: 14.
+    - Erro: O termo central da tabela é 14 min.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a média das duas temperaturas marcadas na reta numérica (18 °C e 24 °C)?
+    - Figura: reta_numerica
+    - A) 21 °C  **(correta)**
+    - B) 20 °C (por que está errada: 20 °C não confere: erro de soma.)
+    - C) 22 °C (por que está errada: 22 °C não confere: erro de divisão.)
+    - D) 23 °C (por que está errada: Muito próximo de 24.)
+    - Acerto: Correto! (18 + 24) ÷ 2 = 42 ÷ 2 = 21 °C.
+    - Erro: A média entre dois valores é o ponto médio: 21 °C.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q056** (numérica, fácil, contextualizada, fonte: ia) Calcule a média aritmética dos preços exibidos na tabela (em reais).
+    - Figura: tabela
+    - Resposta: **15**
+    - Erro previsto 45: Somou mas não dividiu por 3.
+    - Acerto: Correto! (10 + 15 + 20) ÷ 3 = 45 ÷ 3 = 15.
+    - Erro: A resposta correta é 15 ((10 + 15 + 20) ÷ 3 = 45 ÷ 3 = 15).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q057** (numérica, fácil, contextualizada, fonte: ia) Qual é a mediana dos 4 valores ordenados na tabela?
+    - Figura: tabela
+    - Resposta: **9**
+    - Erro previsto 8: Escolheu apenas o 2º termo.
+    - Acerto: Correto! (8 + 10) ÷ 2 = 9.
+    - Erro: Com quantidade par, a mediana é a média dos dois centrais: (8 + 10) ÷ 2 = 9.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A média das notas exibidas no gráfico (6, 8 e 10) é igual a 8.
+    - Figura: grafico_colunas
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! (6 + 8 + 10) ÷ 3 = 24 ÷ 3 = 8.
+    - Erro: A soma é 24 e 24 ÷ 3 = 8.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A moda dos valores da tabela {3, 5, 5, 7, 9} é igual a 7.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! O valor mais frequente é 5, não 7.
+    - Erro: Moda = 5 (aparece duas vezes).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) No gráfico de colunas, qual é a soma necessária para encontrar a média de 3 meses (10, 20 e 30)?
+    - Figura: grafico_colunas
+    - A) 30 (por que está errada: 30 não confere: falta dividir.)
+    - B) 60  **(correta)**
+    - C) 50 (por que está errada: 50 não confere: erro de soma.)
+    - D) 90 (por que está errada: 90 não confere: erro de soma.)
+    - Acerto: Correto! 10 + 20 + 30 = 60 (e a média é 60 ÷ 3 = 20).
+    - Erro: Primeiro somamos todos os valores: 60.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a média aritmética de 4, 6 e 8?
+    - A) 5 (por que está errada: 5 não confere: erro de soma.)
+    - B) 7 (por que está errada: 7 não confere: erro de divisão.)
+    - C) 6  **(correta)**
+    - D) 8 (por que está errada: 8 não confere: valor máximo.)
+    - Acerto: Correto! (4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6.
+    - Erro: A resposta correta é 6 ((4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q062** (múltipla escolha, fácil, fonte: ia) Qual é a moda do conjunto {2, 4, 4, 6, 8, 4, 2}?
+    - A) 2 (por que está errada: 2 não confere: aparece 2 vezes.)
+    - B) 8 (por que está errada: 8 não confere: 1 vez.)
+    - C) 6 (por que está errada: 6 não confere: 1 vez.)
+    - D) 4  **(correta)**
+    - Acerto: Correto! O número 4 aparece 3 vezes.
+    - Erro: A resposta correta é 4 (O número 4 aparece 3 vezes).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q063** (múltipla escolha, fácil, fonte: ia) Qual é a mediana de {9, 3, 7, 1, 5}?
+    - A) 5  **(correta)**
+    - B) 3 (por que está errada: 2º termo após ordenar.)
+    - C) 7 (por que está errada: 7 não confere: 4º termo.)
+    - D) 9 (por que está errada: 9 não confere: último.)
+    - Acerto: Correto! Ordenando: {1, 3, 5, 7, 9}; termo central = 5.
+    - Erro: Após ordenar, o valor do meio é 5.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Um estudante tirou notas 5 e 9 em duas avaliações. Qual é a sua média?
+    - A) 6 (por que está errada: 6 não confere: erro de soma.)
+    - B) 7  **(correta)**
+    - C) 6,5 (por que está errada: 6,5 não confere: erro de divisão.)
+    - D) 7,5 (por que está errada: 7,5 não confere: erro de divisão.)
+    - Acerto: Correto! (5 + 9) ÷ 2 = 14 ÷ 2 = 7.
+    - Erro: A resposta correta é 7 ((5 + 9) ÷ 2 = 14 ÷ 2 = 7).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q065** (múltipla escolha, fácil, fonte: ia) Qual é a média dos números 10, 20, 30 e 40?
+    - A) 20 (por que está errada: 20 não confere: erro de soma.)
+    - B) 30 (por que está errada: 30 não confere: erro de soma.)
+    - C) 25  **(correta)**
+    - D) 35 (por que está errada: 35 não confere: erro de divisão.)
+    - Acerto: Correto! 100 ÷ 4 = 25.
+    - Erro: A soma é 100 e 100 ÷ 4 = 25.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q066** (numérica, fácil, contextualizada, fonte: ia) Qual é a média das idades 13, 14, 15 e 14?
+    - Resposta: **14**
+    - Erro previsto 56: Não dividiu por 4.
+    - Acerto: Correto! 56 ÷ 4 = 14 anos.
+    - Erro: A resposta correta é 14 (56 ÷ 4 = 14 anos).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q067** (numérica, fácil, fonte: ia) Qual é a mediana de {2, 6, 8, 10}?
+    - Resposta: **7**
+    - Erro previsto 6: Não tirou a média dos centrais.
+    - Acerto: Correto! (6 + 8) ÷ 2 = 7.
+    - Erro: A média dos dois termos centrais (6 e 8) é 7.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q068** (verdadeiro ou falso, fácil, fonte: ia) A média de {5, 5, 5, 5} é igual a 5.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 20 ÷ 4 = 5.
+    - Erro: Quando todos os valores são iguais, a média é o próprio valor.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q069** (verdadeiro ou falso, fácil, fonte: ia) A moda de {1, 2, 3, 4} é igual a 2,5.
+    - Gabarito: **falso**
+    - Acerto: Correto! 2,5 é a média/mediana; o conjunto é amodal (não tem moda).
+    - Erro: Nenhum número se repete mais que os outros.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Em 5 dias, uma loja vendeu 2, 4, 4, 4 e 6 bicicletas. Qual é a moda?
+    - A) 2 (por que está errada: 2 não confere: 1 vez.)
+    - B) 6 (por que está errada: 6 não confere: 1 vez.)
+    - C) 5 (por que está errada: 5 não confere: não aparece.)
+    - D) 4  **(correta)**
+    - Acerto: Correto! 4 aparece 3 vezes.
+    - Erro: O número mais frequente é 4.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q071** (múltipla escolha, média, contextualizada, fonte: ia) Calcule a média ponderada das notas da tabela (P1 peso 2, P2 peso 3).
+    - Figura: tabela
+    - A) 7,2  **(correta)**
+    - B) 6,8 (por que está errada: 6,8 não confere: erro de conta.)
+    - C) 7,5 (por que está errada: Fez média simples.)
+    - D) 8,0 (por que está errada: 8,0 não confere: apenas P2.)
+    - Acerto: Correto! (6×2 + 8×3) ÷ (2 + 3) = (12 + 24) ÷ 5 = 36 ÷ 5 = 7,2.
+    - Erro: 36 dividido pela soma dos pesos (5) = 7,2.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q072** (múltipla escolha, média, contextualizada, fonte: ia) A tabela traz a frequência de notas de uma turma (20 alunos). Qual é a moda?
+    - Figura: tabela
+    - A) 6 (por que está errada: 6 não confere: 4 alunos.)
+    - B) 7  **(correta)**
+    - C) 8 (por que está errada: 8 não confere: 5 alunos.)
+    - D) 9 (por que está errada: 9 não confere: 2 alunos.)
+    - Acerto: Correto! A nota 7 teve a maior frequência (9 alunos).
+    - Erro: Procuramos a nota associada à maior contagem: 7.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q073** (múltipla escolha, média, contextualizada, fonte: ia) Qual é a mediana dos 5 dados representados no gráfico de colunas (após ordenar)?
+    - Figura: grafico_colunas
+    - A) 10 (por que está errada: 10 não confere: 2º valor.)
+    - B) 16 (por que está errada: 16 não confere: 4º valor.)
+    - C) 14  **(correta)**
+    - D) 20 (por que está errada: 20 não confere: máximo.)
+    - Acerto: Correto! Ordenando: {8, 10, 14, 16, 20}; termo do meio = 14.
+    - Erro: O 3º valor ordenado é 14.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q074** (numérica, média, contextualizada, fonte: ia) Qual deve ser a nota da 3ª prova na tabela para que a média final seja exatamente 7?
+    - Figura: tabela
+    - Resposta: **8**
+    - Erro previsto 7: Igualou à média.
+    - Acerto: Correto! Soma necessária = 3 × 7 = 21; 21 − (6 + 7) = 8.
+    - Erro: A resposta correta é 8 (Soma necessária = 3 × 7 = 21; 21 − (6 + 7) = 8).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q075** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra o salário de 5 funcionários. Qual é a média salarial?
+    - Figura: tabela
+    - A) R$ 2 000 (por que está errada: R$ 2 000 não confere: moda.)
+    - B) R$ 3 000 (por que está errada: R$ 3 000 não confere: erro de divisão.)
+    - C) R$ 2 800 (por que está errada: R$ 2 800 não confere: erro de soma.)
+    - D) R$ 2 400  **(correta)**
+    - Acerto: Correto! (2000 + 2000 + 2000 + 2000 + 4000) ÷ 5 = 12 000 ÷ 5 = R$ 2 400.
+    - Erro: A resposta correta é R$ 2 400 ((2000 + 2000 + 2000 + 2000 + 4000) ÷ 5 = 12 000 ÷ 5 = R$ 2 400).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) No gráfico de colunas {5, 10, 15, 20}, a mediana é igual a 12,5.
+    - Figura: grafico_colunas
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! (10 + 15) ÷ 2 = 12,5.
+    - Erro: Média dos dois valores centrais: 12,5.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela registra o número de irmãos de 10 alunos. Qual é a média de irmãos por aluno?
+    - Figura: tabela
+    - A) 1,5  **(correta)**
+    - B) 1,2 (por que está errada: 1,2 não confere: erro de soma.)
+    - C) 1,8 (por que está errada: 1,8 não confere: erro de soma.)
+    - D) 2,0 (por que está errada: 2,0 não confere: erro de divisão.)
+    - Acerto: Correto! Soma = 0×2 + 1×3 + 2×3 + 3×2 = 0 + 3 + 6 + 6 = 15; média = 15 ÷ 10 = 1,5.
+    - Erro: Total de irmãos (15) dividido por 10 alunos = 1,5.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q078** (numérica, média, contextualizada, fonte: ia) Qual é a média dos 4 números decimais mostrados na reta (1,5; 2,0; 2,5 e 4,0)? Use vírgula.
+    - Figura: reta_numerica
+    - Resposta: **2,5** (forma pedida: decimal)
+    - Erro previsto 10: Esqueceu de dividir por 4.
+    - Acerto: Correto! (1,5 + 2,0 + 2,5 + 4,0) ÷ 4 = 10 ÷ 4 = 2,5.
+    - Erro: A resposta correta é 2,5 ((1,5 + 2,0 + 2,5 + 4,0) ÷ 4 = 10 ÷ 4 = 2,5).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q079** (múltipla escolha, média, contextualizada, fonte: ia) Um atleta fez 3 saltos (tabela) com média de 5,0 m. Se os dois primeiros foram 4,5 m e 5,2 m, quanto foi o 3º salto?
+    - Figura: tabela
+    - A) 5,1 m (por que está errada: 5,1 m não confere: soma menor.)
+    - B) 5,3 m  **(correta)**
+    - C) 5,2 m (por que está errada: 5,2 m não confere: soma menor.)
+    - D) 5,5 m (por que está errada: 5,5 m não confere: soma maior.)
+    - Acerto: Correto! Soma necessária = 3 × 5,0 = 15,0; 15,0 − (4,5 + 5,2) = 5,3 m.
+    - Erro: A resposta correta é 5,3 m (Soma necessária = 3 × 5,0 = 15,0; 15,0 − (4,5 + 5,2) = 5,3 m).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela traz notas e pesos de uma disciplina. Qual é a média ponderada?
+    - Figura: tabela
+    - A) 6,5 (por que está errada: 6,5 não confere: erro de peso.)
+    - B) 6,8 (por que está errada: 6,8 não confere: erro de conta.)
+    - C) 7,0  **(correta)**
+    - D) 7,4 (por que está errada: 7,4 não confere: erro de conta.)
+    - Acerto: Correto! (5×1 + 7×2 + 8×2) ÷ (1+2+2) = (5 + 14 + 16) ÷ 5 = 35 ÷ 5 = 7,0.
+    - Erro: Soma ponderada = 35; soma dos pesos = 5; média = 7,0.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Na tabela de frequência (N = 9), qual é a mediana?
+    - Figura: tabela
+    - A) 10 (por que está errada: 2 primeiros valores.)
+    - B) 40 (por que está errada: Não está na lista.)
+    - C) 30 (por que está errada: 30 não confere: últimos valores.)
+    - D) 20  **(correta)**
+    - Acerto: Correto! A posição central é a 5ª; até 10 há 2 dados, até 20 há 2+4=6 dados. Logo o 5º dado é 20.
+    - Erro: Frequência acumulada atinge 5 na linha do valor 20.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q082** (numérica, difícil, contextualizada, fonte: ia) Uma turma tem 20 alunos com média 6,0 e outra tem 30 alunos com média 8,0 (tabela). Qual é a média geral dos 50 alunos? Use vírgula.
+    - Figura: tabela
+    - Resposta: **7,2** (forma pedida: decimal)
+    - Erro previsto 7: Fez média simples de 6 e 8 sem considerar os tamanhos das turmas.
+    - Acerto: Correto! Soma total = (20×6 + 30×8) = 120 + 240 = 360; média = 360 ÷ 50 = 7,2.
+    - Erro: A resposta correta é 7,2 (Soma total = (20×6 + 30×8) = 120 + 240 = 360; média = 360 ÷ 50 = 7,2).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Um conjunto de 5 números ordenados tem mediana 12 e moda única 15 (tabela). Se a média é 12, qual é a soma dos dois menores números (a + b)?
+    - Figura: tabela
+    - A) 18  **(correta)**
+    - B) 16 (por que está errada: Soma total errada.)
+    - C) 20 (por que está errada: Soma total errada.)
+    - D) 22 (por que está errada: Soma total errada.)
+    - Acerto: Correto! Soma = 5 × 12 = 60. Os três maiores são 12, 15, 15 (soma 42). Logo a + b = 60 − 42 = 18.
+    - Erro: 60 − (12 + 15 + 15) = 18.
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q084** (numérica, difícil, contextualizada, fonte: ia) As vendas mensais no gráfico têm média 30. Qual foi o valor de x no mês 4?
+    - Figura: grafico_colunas
+    - Resposta: **45**
+    - Erro previsto 30: Igualou à média.
+    - Acerto: Correto! Soma = 4 × 30 = 120; 20 + 25 + 30 + x = 120 ⇒ x = 45.
+    - Erro: A resposta correta é 45 (Soma = 4 × 30 = 120; 20 + 25 + 30 + x = 120 ⇒ x = 45).
+    - Obs.: ____________________
+
+- [ ] **9E1.5_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Se retirarmos a moda de {1, 2, 2, 2, 3}, a média e a mediana permanecem iguais a 2.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Antes: média = 10/5 = 2, mediana = 2. Sem os três "2": {1, 3}, média = 4/2 = 2, mediana = 2.
+    - Erro: Ambos os conjuntos são simétricos em torno de 2.
+    - Obs.: ____________________
+
 ### 9E1.4: Interpretar média, moda, mediana e amplitude
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9E1.4_l01: Interpretar média, moda, mediana e amplitude
 
@@ -8821,11 +13876,317 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: turmas com a mesma média podem ter dispersões (amplitudes) bem diferentes.
     - Obs.: ____________________
 
+- [ ] **9E1.4_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra as notas de um aluno. Qual medida indica a nota que MAIS se repete?
+    - Figura: tabela
+    - A) Moda  **(correta)**
+    - B) Média (por que está errada: Média é o equilíbrio aritmético.)
+    - C) Mediana (por que está errada: Mediana é o valor central.)
+    - D) Amplitude (por que está errada: Amplitude mede a dispersão.)
+    - Acerto: Correto! A moda é o valor mais frequente (7).
+    - Erro: Definição: moda = dado com maior frequência.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico mostra as temperaturas máximas em 3 dias. Qual é a amplitude térmica (maior − menor)?
+    - Figura: grafico_colunas
+    - A) 4 °C (por que está errada: Erro de subtração.)
+    - B) 6 °C  **(correta)**
+    - C) 8 °C (por que está errada: Erro de subtração.)
+    - D) 10 °C (por que está errada: Erro de subtração.)
+    - Acerto: Correto! Maior (30) − menor (24) = 6 °C.
+    - Erro: Amplitude = máximo − mínimo = 30 − 24 = 6 °C.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual medida de tendência central divide os dados ordenados exatamente ao meio (50% abaixo e 50% acima)?
+    - Figura: reta_numerica
+    - A) Moda (por que está errada: Moda não confere: mais frequente.)
+    - B) Amplitude (por que está errada: Diferença entre extremos.)
+    - C) Mediana  **(correta)**
+    - D) Frequência (por que está errada: Frequência não confere: contagem.)
+    - Acerto: Correto! A mediana é o termo central de uma lista ordenada.
+    - Erro: Na reta, a mediana separa a metade inferior da metade superior.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela registra o número de gols de um time em 5 partidas. Qual é a moda?
+    - Figura: tabela
+    - A) 0 (por que está errada: 0 não confere: aparece 1 vez.)
+    - B) 1 (por que está errada: 1 não confere: aparece 1 vez.)
+    - C) 3 (por que está errada: 3 não confere: aparece 1 vez.)
+    - D) 2  **(correta)**
+    - Acerto: Correto! O valor 2 aparece duas vezes (maior frequência).
+    - Erro: Observando a lista {0, 1, 2, 2, 3}, a moda é 2.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é o significado de uma amplitude igual a 0 em um conjunto de notas (gráfico)?
+    - Figura: grafico_colunas
+    - A) Todas as notas são iguais  **(correta)**
+    - B) A média é 0 (por que está errada: A média é igual ao valor constante.)
+    - C) A turma reprovou (por que está errada: Todas podem ser 10.)
+    - D) A moda não existe (por que está errada: A moda é o próprio valor.)
+    - Acerto: Correto! Amplitude = máx − mín = 0 implica que não há variação.
+    - Erro: Quando todos os valores são iguais (8, 8, 8), a amplitude é 0.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q056** (numérica, fácil, contextualizada, fonte: ia) Qual é a amplitude das idades apresentadas na tabela?
+    - Figura: tabela
+    - Resposta: **6**
+    - Erro previsto 14: Leu o valor central.
+    - Acerto: Correto! 18 − 12 = 6 anos.
+    - Erro: Amplitude = maior (18) − menor (12) = 6.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q057** (numérica, fácil, contextualizada, fonte: ia) Qual é a mediana dos valores mostrados na tabela (já ordenados)?
+    - Figura: tabela
+    - Resposta: **7**
+    - Erro previsto 5: Leu o menor valor.
+    - Acerto: Correto! O termo do meio em {5, 7, 9} é 7.
+    - Erro: Com 3 termos ordenados, a mediana é o 2º termo: 7.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Se uma equipe tem média de 10 pontos por jogo em 4 jogos, o total de pontos marcados foi 40.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Média × quantidade = 10 × 4 = 40.
+    - Erro: A soma dos valores é sempre média × n.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A amplitude de um conjunto de notas pode ser um número negativo.
+    - Figura: reta_numerica
+    - Gabarito: **falso**
+    - Acerto: Correto! Como é (maior − menor), a amplitude é sempre ≥ 0.
+    - Erro: Máximo ≥ mínimo garante amplitude não negativa.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma turma teve média 6,0 em matemática (gráfico). Isso significa que:
+    - Figura: grafico_colunas
+    - A) todos os alunos tiraram 6,0 (por que está errada: As notas podem variar.)
+    - B) o ponto de equilíbrio das notas é 6,0  **(correta)**
+    - C) ninguém tirou menos de 6,0 (por que está errada: Há notas abaixo e acima da média.)
+    - D) a maior nota foi 6,0 (por que está errada: Pode haver notas maiores que 6,0.)
+    - Acerto: Correto! A média resume o conjunto sem exigir que todos tenham o mesmo valor.
+    - Erro: Notas como 4 e 8 também resultam em média 6,0.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma loja de sapatos quer saber qual numeração venderá mais no próximo mês. Qual medida é mais útil?
+    - A) Amplitude (por que está errada: Não informa o mais vendido.)
+    - B) Média (por que está errada: Ninguém calça número 38,4.)
+    - C) Moda  **(correta)**
+    - D) Menor valor (por que está errada: Menor valor não confere: ignora a demanda.)
+    - Acerto: Correto! A moda aponta o tamanho mais procurado.
+    - Erro: Para estoque por tamanho, interessa a maior frequência (moda).
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual medida é MAIS afetada por um único valor muito alto (outlier)?
+    - A) Nenhuma (por que está errada: A média muda bastante.)
+    - B) Moda (por que está errada: A moda não muda com extremos.)
+    - C) Mediana (por que está errada: A mediana depende apenas da posição central.)
+    - D) Média  **(correta)**
+    - Acerto: Correto! Como a média soma todos os dados, um extremo puxa o resultado.
+    - Erro: Em salários, um salário muito alto eleva bastante a média.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Para descrever o salário "típico" em uma empresa com 1 diretor ganhando muito e 10 funcionários com salários baixos, é melhor usar:
+    - A) Mediana  **(correta)**
+    - B) Média (por que está errada: É puxada para cima pelo salário do diretor.)
+    - C) Amplitude (por que está errada: Mede dispersão, não típico.)
+    - D) Soma total (por que está errada: Não representa um salário típico.)
+    - Acerto: Correto! A mediana é resistente a valores extremos.
+    - Erro: Quando há outliers, a mediana representa melhor o centro dos dados.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) O que significa dizer que um conjunto de dados é "amodal"?
+    - A) nenhum valor se repete mais que os demais  **(correta)**
+    - B) todos os valores têm a mesma média zero (por que está errada: A média pode ser qualquer número real em dados amodais.)
+    - C) a mediana sempre desaparece do conjunto (por que está errada: Todo conjunto ordenado possui mediana, com ou sem moda.)
+    - D) a amplitude é obrigatoriamente igual a 1 (por que está errada: A amplitude depende dos extremos, não da existência de moda.)
+    - Acerto: Correto! Se todos os valores têm a mesma frequência, não há moda.
+    - Erro: Exemplo: {2, 4, 6, 8} é amodal.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) O que significa dizer que a amplitude das notas da Turma A foi menor que a da Turma B?
+    - A) A Turma A tem menos alunos (por que está errada: Não indica quantidade.)
+    - B) A Turma A teve média maior (por que está errada: Amplitude não indica média.)
+    - C) A Turma A teve notas mais homogêneas (próximas)  **(correta)**
+    - D) Ninguém passou na Turma A (por que está errada: Não indica aprovação.)
+    - Acerto: Correto! Menor amplitude significa menor espalhamento entre menor e maior nota.
+    - Erro: Amplitude mede dispersão: menor amplitude = mais regularidade.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q066** (numérica, fácil, contextualizada, fonte: ia) Qual é a amplitude do conjunto {3, 8, 5, 10, 4}?
+    - Resposta: **7**
+    - Erro previsto 5: Subtraiu primeiro e último sem ordenar.
+    - Acerto: Correto! 10 − 3 = 7.
+    - Erro: Maior (10) − menor (3) = 7.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q067** (numérica, fácil, contextualizada, fonte: ia) Em uma lista ordenada de 5 números, a mediana está em qual posição (1ª, 2ª, 3ª...)?
+    - Resposta: **3**
+    - Erro previsto 2,5: Dividiu 5 por 2 sem arredondar para a posição.
+    - Acerto: Correto! O 3º valor deixa 2 abaixo e 2 acima.
+    - Erro: Para n = 5 (ímpar), a posição central é (5 + 1) ÷ 2 = 3.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Um conjunto de dados pode ter duas modas (bimodal).
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Se dois valores empatam na maior frequência, ambos são modas.
+    - Erro: Exemplo: {1, 2, 2, 3, 4, 4} é bimodal (2 e 4).
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Para calcular a mediana, NÃO é necessário colocar os dados em ordem crescente ou decrescente.
+    - Gabarito: **falso**
+    - Acerto: Correto! A ordenação é obrigatória para encontrar o valor central.
+    - Erro: Sem ordenar os dados, o termo do meio não é a mediana.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) A média entre dois números é sempre um valor:
+    - A) sempre inteiro (por que está errada: sempre inteiro não confere: pode ser decimal.)
+    - B) maior que o maior deles (por que está errada: maior que o maior deles não confere: impossível.)
+    - C) menor que o menor deles (por que está errada: menor que o menor deles não confere: impossível.)
+    - D) compreendido entre o menor e o maior  **(correta)**
+    - Acerto: Correto! A média nunca é menor que o mínimo nem maior que o máximo.
+    - Erro: Exemplo: média de 4 e 7 é 5,5, entre 4 e 7.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela compara duas turmas com mesma média (7,0). Qual turma apresenta desempenho mais regular?
+    - Figura: tabela
+    - A) Turma A  **(correta)**
+    - B) Turma B (por que está errada: Amplitude 7 indica grande variação.)
+    - C) Ambas iguais (por que está errada: As amplitudes são muito diferentes.)
+    - D) Não é possível saber (por que está errada: A amplitude permite comparar.)
+    - Acerto: Correto! A Turma A tem amplitude 2 (notas próximas), logo é mais regular.
+    - Erro: Mesma média com menor amplitude = mais regularidade.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q072** (múltipla escolha, média, contextualizada, fonte: ia) Se o aluno que tirou 100 na tabela for excluído da amostra, o que acontece com a média?
+    - Figura: tabela
+    - A) Aumenta bastante (por que está errada: Retirar um valor alto reduz a média.)
+    - B) Diminui bastante  **(correta)**
+    - C) Permanece igual (por que está errada: A média muda ao retirar um extremo.)
+    - D) Torna-se zero (por que está errada: Sobram valores positivos.)
+    - Acerto: Correto! 100 é um valor extremo que puxava a média para cima.
+    - Erro: Com 100: média 40. Sem 100: média 20.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q073** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico mostra o número de pontos por partida. Qual é a interpretação correta se a mediana é 12?
+    - Figura: grafico_colunas
+    - A) A soma foi 12 (por que está errada: Soma é muito maior.)
+    - B) Todas tiveram 12 pontos (por que está errada: Os valores variam.)
+    - C) Metade das partidas teve até 12 pontos  **(correta)**
+    - D) O máximo foi 12 (por que está errada: Há valores acima de 12.)
+    - Acerto: Correto! A mediana separa os 50% menores dos 50% maiores valores.
+    - Erro: Por definição, 50% dos dados estão abaixo ou iguais à mediana.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q074** (numérica, média, contextualizada, fonte: ia) Se adicionarmos 2 pontos a cada nota da tabela, em quantos pontos aumenta a média?
+    - Figura: tabela
+    - Resposta: **2**
+    - Erro previsto 6: Multiplicou 2 pelo número de notas.
+    - Acerto: Correto! Somar uma constante k a todos os dados soma k à média (+2).
+    - Erro: A amplitude não muda, mas a média aumenta exatamente 2.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q075** (múltipla escolha, média, contextualizada, fonte: ia) Na tabela de salários, qual medida representa melhor o ganho típico da maioria dos funcionários?
+    - Figura: tabela
+    - A) Soma (R$ 26 000) (por que está errada: Não é salário individual.)
+    - B) Média (R$ 5 200) (por que está errada: Distorcida pelo salário de R$ 18 000.)
+    - C) Amplitude (R$ 16 000) (por que está errada: Indica espalhamento.)
+    - D) Moda ou mediana (R$ 2 000)  **(correta)**
+    - Acerto: Correto! 4 dos 5 funcionários ganham R$ 2 000; média é puxada pelo maior salário.
+    - Erro: Em distribuições assimétricas, moda/mediana refletem melhor a maioria.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) Se todos os dados da tabela forem multiplicados por 2, a amplitude também será multiplicada por 2.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Antes: 10 − 4 = 6. Depois: 20 − 8 = 12 (dobro).
+    - Erro: Escalar os dados por k multiplica a amplitude por k.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q077** (múltipla escolha, média, contextualizada, fonte: ia) Em uma pesquisa de opinião (setores), qual é a ÚNICA medida de tendência central aplicável?
+    - Figura: grafico_setores
+    - A) Moda  **(correta)**
+    - B) Média aritmética (por que está errada: Não se faz média de palavras.)
+    - C) Amplitude (por que está errada: Não se subtrai categorias.)
+    - D) Desvio (por que está errada: Desvio não confere: só para números.)
+    - Acerto: Correto! Para variável qualitativa nominal, apenas a moda faz sentido.
+    - Erro: A moda identifica a resposta mais votada (Opção A).
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q078** (numérica, média, contextualizada, fonte: ia) Qual é a amplitude das notas mostradas na reta numérica (de 4,5 a 9,5)?
+    - Figura: reta_numerica
+    - Resposta: **5**
+    - Erro previsto 4: Erro de subtração.
+    - Acerto: Correto! 9,5 − 4,5 = 5.
+    - Erro: Diferença entre o maior e o menor ponto: 5.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q079** (múltipla escolha, média, contextualizada, fonte: ia) Um atleta teve tempos 10 s, 10 s, 11 s e 15 s (tabela). Por que a mediana (10,5 s) é menor que a média (11,5 s)?
+    - Figura: tabela
+    - A) Porque a mediana foi calculada errada (por que está errada: (10 + 11) ÷ 2 = 10,5 s está correta.)
+    - B) Porque o tempo alto (15 s) puxa a média para cima  **(correta)**
+    - C) Porque 10 é maior que 15 (por que está errada: Porque 10 é maior que 15 não confere: falso.)
+    - D) Porque faltou ordenar (por que está errada: Porque faltou ordenar não confere: já está ordenado.)
+    - Acerto: Correto! Um único valor alto desloca a média para cima em relação à mediana.
+    - Erro: Média = 46 ÷ 4 = 11,5 s; mediana = 10,5 s.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) Se somarmos 5 a todos os valores de uma tabela de notas, o que acontece com a média e com a amplitude?
+    - Figura: tabela
+    - A) Média não muda; amplitude aumenta 5 (por que está errada: Inverteu o efeito.)
+    - B) Ambas aumentam 5 (por que está errada: A distância entre máx e mín não muda.)
+    - C) Média aumenta 5; amplitude não muda  **(correta)**
+    - D) Ambas dobram (por que está errada: Não é multiplicação.)
+    - Acerto: Correto! Translação dos dados desloca a média em +5 e preserva a amplitude.
+    - Erro: (máx + 5) − (mín + 5) = máx − mín.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Na tabela, 4 alunos tiveram média 7,0. Um 5º aluno entrou com nota 2,0. A nova média da turma será:
+    - Figura: tabela
+    - A) 4,5 (por que está errada: 4,5 não confere: erro de soma.)
+    - B) 6,5 (por que está errada: 6,5 não confere: erro de divisão.)
+    - C) 5,0 (por que está errada: 5,0 não confere: erro de soma.)
+    - D) 6,0  **(correta)**
+    - Acerto: Correto! Soma anterior = 4 × 7 = 28; nova soma = 28 + 2 = 30; nova média = 30 ÷ 5 = 6,0.
+    - Erro: Dividindo a nova soma (30) por 5 alunos: 6,0.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q082** (numérica, difícil, contextualizada, fonte: ia) Em uma lista ordenada de 4 valores na tabela, a mediana é 8. Qual é o valor de x?
+    - Figura: tabela
+    - Resposta: **9**
+    - Erro previsto 8: Igualou x à mediana.
+    - Acerto: Correto! (7 + x) ÷ 2 = 8 ⇒ 7 + x = 16 ⇒ x = 9.
+    - Erro: A média dos dois termos centrais deve ser 8: x = 9.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Analisando o gráfico de vendas de duas lojas, qual afirmação é verdadeira?
+    - Figura: grafico_colunas
+    - A) A Loja A é mais estável (menor variação)  **(correta)**
+    - B) A Loja B é mais estável (por que está errada: B oscila de 20 a 80.)
+    - C) Ambas têm a mesma amplitude (por que está errada: A: amplitude 10; B: amplitude 60.)
+    - D) A Loja A vendeu menos em média (por que está errada: Ambas têm média 50.)
+    - Acerto: Correto! A (45, 50, 55) tem amplitude 10, enquanto B (20, 50, 80) tem amplitude 60.
+    - Erro: A menor amplitude indica estabilidade nas vendas.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q084** (numérica, difícil, contextualizada, fonte: ia) A média de 5 números (tabela) é 10. Se substituirmos o número 6 por 16, qual será a nova média?
+    - Figura: tabela
+    - Resposta: **12**
+    - Erro previsto 20: Somou 10 diretamente à média.
+    - Acerto: Correto! A soma aumenta em 16 − 6 = 10; dividindo por 5, a média sobe 2: 10 + 2 = 12.
+    - Erro: Nova soma = 50 + 10 = 60; nova média = 60 ÷ 5 = 12.
+    - Obs.: ____________________
+
+- [ ] **9E1.4_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Em uma distribuição perfeitamente simétrica (como 2, 4, 6, 8, 10 na tabela), a média e a mediana coincidem.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Média = 30 ÷ 5 = 6 e mediana = 6.
+    - Erro: Distribuições simétricas têm média igual à mediana.
+    - Obs.: ____________________
+
 ## 3º bimestre
 
 ### 9G1.9: Retas paralelas, concorrentes e perpendiculares
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+42 questões (22 fáceis, 11 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição 9G1.9_l01: Retas paralelas, concorrentes e perpendiculares
 
@@ -8980,9 +14341,241 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: retas perpendiculares formam exclusivamente ângulos de 90°.
     - Obs.: ____________________
 
+- [ ] **9G1.9_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) As linhas de um caderno pautado, que mantêm sempre a mesma distância entre si e não se cruzam, são:
+    - Figura: paralelas_transversal
+    - A) paralelas  **(correta)**
+    - B) perpendiculares (por que está errada: Perpendiculares se cruzam em 90°.)
+    - C) concorrentes (por que está errada: Concorrentes se cruzam em um ponto.)
+    - D) coincidentes (por que está errada: Coincidentes ocupam a mesma reta.)
+    - Acerto: Correto! Retas coplanares que não se cruzam são paralelas.
+    - Erro: Observe que elas nunca se encontram.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q052** (verdadeiro ou falso, fácil, fonte: ia) Duas retas perpendiculares formam entre si um ângulo de 90°.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Essa é a definição de perpendicularidade.
+    - Erro: Observe o cruzamento em canto reto.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q053** (numérica, fácil, fonte: ia) Em quantos pontos se cruzam duas retas concorrentes distintas?
+    - Resposta: **1**
+    - Erro previsto 0: 0 é o caso das paralelas.
+    - Acerto: Certo! Duas retas concorrentes se interceptam em exatamente 1 ponto.
+    - Erro: Duas retas distintas não coincidem em mais de 1 ponto.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q054** (verdadeiro ou falso, fácil, fonte: ia) Os lados opostos de um retângulo são segmentos paralelos.
+    - Figura: retangulo
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! E os lados adjacentes são perpendiculares.
+    - Erro: A afirmação é verdadeiro. E os lados adjacentes são perpendiculares.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q055** (múltipla escolha, fácil, fonte: ia) No plano cartesiano, as retas x = 1 e x = 4 são:
+    - A) coincidentes (por que está errada: Têm posições diferentes.)
+    - B) perpendiculares (por que está errada: Ambas são verticais, logo não se cruzam.)
+    - C) paralelas  **(correta)**
+    - D) oblíquas (por que está errada: oblíquas não confere: não se cruzam.)
+    - Acerto: Isso! Ambas são retas verticais, portanto paralelas.
+    - Erro: Retas verticais distintas são paralelas.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q056** (numérica, fácil, fonte: ia) Qual é o ângulo formado entre duas retas perpendiculares (em graus)?
+    - Figura: paralelas_transversal
+    - Resposta: **90**
+    - Erro previsto 180: 180° é um ângulo raso.
+    - Acerto: Muito bem! Sempre 90°.
+    - Erro: Perpendicular = ângulo reto = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q057** (múltipla escolha, fácil, fonte: ia) No plano, se duas retas não têm ponto em comum, elas são:
+    - A) concorrentes (por que está errada: Concorrentes têm 1 ponto em comum.)
+    - B) perpendiculares (por que está errada: Perpendiculares têm 1 ponto em comum.)
+    - C) opostas (por que está errada: Não é termo de posição entre retas.)
+    - D) paralelas  **(correta)**
+    - Acerto: Exato! Retas coplanares sem ponto em comum são paralelas.
+    - Erro: No mesmo plano, ou se cruzam ou são paralelas.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q058** (verdadeiro ou falso, fácil, fonte: ia) Duas retas coincidentes possuem infinitos pontos em comum.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Elas ocupam exatamente a mesma posição.
+    - Erro: Todos os pontos pertencem a ambas.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q059** (numérica, fácil, fonte: ia) Quantos pares de lados perpendiculares se encontram nos 4 cantos de um quadrado?
+    - Figura: poligono
+    - Resposta: **4**
+    - Erro previsto 2: Há 4 vértices com ângulos de 90°.
+    - Acerto: Correto! Em cada um dos 4 vértices há um ângulo reto.
+    - Erro: Conte os cantos retos do quadrado.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q060** (múltipla escolha, fácil, fonte: ia) A reta y = 2 e a reta x = 3 no plano cartesiano são:
+    - Figura: plano_cartesiano
+    - A) perpendiculares  **(correta)**
+    - B) paralelas (por que está errada: Uma é horizontal e a outra vertical.)
+    - C) coincidentes (por que está errada: coincidentes não confere: são diferentes.)
+    - D) sem interseção (por que está errada: Cruzam-se em (3, 2).)
+    - Acerto: Certo! Uma reta horizontal e uma vertical formam 90°.
+    - Erro: A resposta correta é perpendiculares (Uma reta horizontal e uma vertical formam 90°).
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q061** (numérica, fácil, fonte: ia) Se duas retas paralelas são cortadas por uma reta transversal, quantos ângulos são formados ao todo?
+    - Figura: paralelas_transversal
+    - Resposta: **8**
+    - Erro previsto 4: 4 ângulos em cada cruzamento: 4 + 4 = 8.
+    - Acerto: Isso! 4 em cada interseção = 8 ângulos.
+    - Erro: A resposta correta é 8. 4 em cada interseção = 8 ângulos.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Os degraus horizontais de uma escada de mão são segmentos:
+    - A) concorrentes (por que está errada: Os degraus não se cruzam.)
+    - B) paralelos entre si  **(correta)**
+    - C) perpendiculares entre si (por que está errada: São perpendiculares às hastes, não entre si.)
+    - D) coincidentes (por que está errada: Estão em alturas distintas.)
+    - Acerto: Muito bem! Todos os degraus ficam paralelos.
+    - Erro: Observe a distância constante entre degraus.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q063** (verdadeiro ou falso, fácil, fonte: ia) Um triângulo pode ter dois lados paralelos entre si.
+    - Figura: triangulo
+    - Gabarito: **falso**
+    - Acerto: Falso! Todo par de lados de um triângulo se encontra em um vértice.
+    - Erro: Lados de triângulos são sempre concorrentes.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q064** (numérica, fácil, fonte: ia) Qual é a medida do menor ângulo formado por duas retas concorrentes se o maior mede 120°?
+    - Figura: angulo
+    - Resposta: **60**
+    - Erro previsto 120: 120° é o maior ângulo.
+    - Acerto: Exato! 180° − 120° = 60°.
+    - Erro: Os dois ângulos adjacentes são suplementares.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q065** (múltipla escolha, fácil, fonte: ia) Duas retas r e s, no mesmo plano, nunca se encontram. Dizemos que:
+    - A) r ≡ s (por que está errada: ≡ significa coincidente.)
+    - B) r ⊥ s (por que está errada: ⊥ significa perpendicular.)
+    - C) r ∥ s  **(correta)**
+    - D) r = s (por que está errada: São retas distintas.)
+    - Acerto: Correto! O símbolo ∥ indica paralelismo.
+    - Erro: Associe ∥ às duas barras paralelas.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q066** (numérica, fácil, fonte: ia) Quantos pares de lados paralelos tem um hexágono regular?
+    - Figura: poligono
+    - Resposta: **3**
+    - Erro previsto 6: 6 lados formam 3 pares opostos.
+    - Acerto: Certo! 6 ÷ 2 = 3 pares de lados paralelos.
+    - Erro: A resposta correta é 3. 6 ÷ 2 = 3 pares de lados paralelos.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q067** (múltipla escolha, fácil, fonte: ia) As retas que formam os eixos x e y do plano cartesiano são:
+    - A) paralelas (por que está errada: Elas se cruzam em (0, 0).)
+    - B) oblíquas (por que está errada: Formam exatamente 90°.)
+    - C) coincidentes (por que está errada: São retas diferentes.)
+    - D) perpendiculares  **(correta)**
+    - Acerto: Isso! Os eixos coordenados são perpendiculares na origem.
+    - Erro: Veja o ângulo na origem (0, 0).
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q068** (múltipla escolha, média, fonte: ia) No plano cartesiano, as retas y = 3x + 2 e y = 3x − 4 são:
+    - Figura: plano_cartesiano
+    - A) paralelas distintas  **(correta)**
+    - B) perpendiculares (por que está errada: Produto dos coeficientes não é −1.)
+    - C) concorrentes não perpendiculares (por que está errada: Têm o mesmo coeficiente angular (3).)
+    - D) coincidentes (por que está errada: Os termos lineares são diferentes (2 ≠ −4).)
+    - Acerto: Perfeito! Mesmo a = 3 e b diferente → paralelas distintas.
+    - Erro: Compare a e b nas duas equações.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q069** (numérica, média, fonte: ia) Se duas retas paralelas r e s estão a 5 cm de distância e s e t estão a 3 cm (com s entre r e t), qual é a distância entre r e t?
+    - Figura: reta_numerica
+    - Resposta: **8**
+    - Erro previsto 2: 2 cm seria se t estivesse entre r e s.
+    - Acerto: Exato! 5 + 3 = 8 cm.
+    - Erro: A resposta correta é 8. 5 + 3 = 8 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q070** (múltipla escolha, média, fonte: ia) Se uma reta r é paralela a s, e s é perpendicular a t, então r e t são:
+    - Figura: paralelas_transversal
+    - A) paralelas (por que está errada: Se r ∥ s e s ⊥ t, r também corta t em 90°.)
+    - B) perpendiculares  **(correta)**
+    - C) coincidentes (por que está errada: Não são a mesma reta.)
+    - D) reversas no espaço (por que está errada: As retas estão no mesmo plano e se cruzam em ângulo reto.)
+    - Acerto: Correto! r ⊥ t.
+    - Erro: Pense em uma transversal perpendicular a duas paralelas.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q071** (múltipla escolha, média, fonte: ia) Duas retas concorrentes formam ângulos opostos pelo vértice 2x e x + 30°. Qual é o valor de x?
+    - Figura: angulo
+    - A) 20° (por que está errada: 20° não confere: 2·20 = 40 ≠ 50.)
+    - B) 45° (por que está errada: 45° não confere: 2·45 = 90 ≠ 75.)
+    - C) 30°  **(correta)**
+    - D) 60° (por que está errada: 60° não confere: 2·60 = 120 ≠ 90.)
+    - Acerto: Muito bem! Ângulos opostos pelo vértice são iguais: 2x = x + 30° → x = 30°.
+    - Erro: A resposta correta é 30°. Ângulos opostos pelo vértice são iguais: 2x = x + 30° → x = 30°.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q072** (múltipla escolha, média, fonte: ia) Em um cubo, quantas arestas são paralelas a uma determinada aresta (não contando ela própria)?
+    - Figura: solido
+    - A) 2 (por que está errada: Faltou uma aresta paralela.)
+    - B) 6 (por que está errada: 6 não confere: incorreto.)
+    - C) 4 (por que está errada: Contou a própria aresta.)
+    - D) 3  **(correta)**
+    - Acerto: Exato! Das 4 arestas de mesma direção, 3 são paralelas à aresta escolhida.
+    - Erro: A resposta correta é 3 (Das 4 arestas de mesma direção, 3 são paralelas à aresta escolhida).
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q073** (numérica, difícil, fonte: ia) Para qual valor de m as retas y = (m − 1)x + 3 e y = 4x − 2 são paralelas?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 4: Precisa ser m − 1 = 4 → m = 5.
+    - Acerto: Excelente! m − 1 = 4 → m = 5.
+    - Erro: Iguale os coeficientes angulares.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q074** (múltipla escolha, difícil, fonte: ia) Para que y = mx + 1 seja perpendicular a y = 2x − 3, qual deve ser o valor de m?
+    - Figura: plano_cartesiano
+    - A) −0,5  **(correta)**
+    - B) −2 (por que está errada: −2 não confere: (−2)·2 = −4 ≠ −1.)
+    - C) 0,5 (por que está errada: 0,5 não confere: 0,5·2 = +1 ≠ −1.)
+    - D) 2 (por que está errada: 2 não confere: seria paralela.)
+    - Acerto: Brilhante! m · 2 = −1 → m = −1/2 (−0,5).
+    - Erro: A resposta correta é −0,5 (m · 2 = −1 → m = −1/2 (−0,5)).
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q075** (numérica, difícil, fonte: ia) No plano cartesiano, qual é o número de pares de retas perpendiculares entre as 4 retas: x = 0, x = 2, y = 0, y = 3?
+    - Figura: plano_cartesiano
+    - Resposta: **4**
+    - Erro previsto 2: Cada uma das 2 verticais cruza cada uma das 2 horizontais: 2×2 = 4.
+    - Acerto: Perfeito! 2 verticais × 2 horizontais = 4 pares perpendiculares.
+    - Erro: Conte as interseções formando 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q076** (múltipla escolha, difícil, fonte: ia) Um ponto P está fora de uma reta r. Quantas retas passam por P e são paralelas a r?
+    - Figura: paralelas_transversal
+    - A) Nenhuma (por que está errada: Existe uma reta paralela.)
+    - B) Exatamente uma  **(correta)**
+    - C) Duas (por que está errada: Duas não confere: apenas uma.)
+    - D) Infinitas (por que está errada: Infinitas passam por P, mas só uma é paralela.)
+    - Acerto: Excelente! Esse é o postulado de Euclides (das paralelas).
+    - Erro: Pense na geometria euclidiana plana.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q077** (múltipla escolha, difícil, fonte: ia) Qual é a condição para que duas retas ax + by = c e dx + ey = f (não verticais) sejam paralelas?
+    - Figura: tabela
+    - A) a + d = 0 (por que está errada: Não garante mesma inclinação.)
+    - B) a·d = b·e (por que está errada: a·d = b·e não confere: incorreto.)
+    - C) a/d = b/e  **(correta)**
+    - D) c = f (por que está errada: c e f apenas deslocam a reta.)
+    - Acerto: Muito bem! Razões iguais entre os coeficientes de x e y garantem mesma inclinação.
+    - Erro: Reescreva na forma y = mx + n.
+    - Obs.: ____________________
+
 ### 9G1.10: Ângulos entre paralelas e transversal
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+47 questões (23 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.10_l01: Ângulos entre retas paralelas e transversal
 
@@ -9138,9 +14731,281 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: colaterais internos somam 180° (um é agudo e o outro é obtuso quando a transversal é inclinada).
     - Obs.: ____________________
 
+- [ ] **9G1.10_q051** (numérica, fácil, fonte: ia) Na figura, r ∥ s e o ângulo 1 mede 60°. Quanto mede o ângulo correspondente 5?
+    - Figura: paralelas_transversal
+    - Resposta: **60**
+    - Erro previsto 120: Ângulos correspondentes são iguais, não suplementares.
+    - Acerto: Correto! Correspondentes têm a mesma medida: 60°.
+    - Erro: Correspondentes = mesma posição relativa.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q052** (verdadeiro ou falso, fácil, fonte: ia) Ângulos alternos internos entre duas paralelas cortadas por transversal têm a mesma medida.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Eles são congruentes.
+    - Erro: A afirmação é verdadeiro. Eles são congruentes.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q053** (múltipla escolha, fácil, fonte: ia) Se o ângulo 1 mede 70°, quanto mede o ângulo 2 (adjacente suplementar)?
+    - Figura: paralelas_transversal
+    - A) 110°  **(correta)**
+    - B) 90° (por que está errada: 90° não confere: incorreto.)
+    - C) 70° (por que está errada: 70° não confere: 70° é igual ao 1.)
+    - D) 140° (por que está errada: 140° não confere: incorreto.)
+    - Acerto: Exato! 180° − 70° = 110°.
+    - Erro: Ângulos 1 e 2 formam um ângulo raso.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q054** (numérica, fácil, fonte: ia) Na figura, r ∥ s. Se o ângulo 3 mede 55°, quanto mede o ângulo alterno interno 5?
+    - Figura: paralelas_transversal
+    - Resposta: **55**
+    - Erro previsto 125: Alternos internos são iguais.
+    - Acerto: Certo! Alternos internos são congruentes: 55°.
+    - Erro: A resposta correta é 55 (Alternos internos são congruentes: 55°).
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q055** (verdadeiro ou falso, fácil, fonte: ia) Ângulos opostos pelo vértice (ex.: 1 e 3) são sempre congruentes.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Sempre têm a mesma medida.
+    - Erro: Vale para qualquer par de retas concorrentes.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q056** (múltipla escolha, fácil, fonte: ia) Se um ângulo colateral interno mede 65°, quanto mede o outro colateral interno?
+    - Figura: paralelas_transversal
+    - A) 65° (por que está errada: Colaterais internos somam 180°.)
+    - B) 115°  **(correta)**
+    - C) 90° (por que está errada: 90° não confere: incorreto.)
+    - D) 130° (por que está errada: 130° não confere: 65 + 130 = 195.)
+    - Acerto: Isso! 180° − 65° = 115°.
+    - Erro: Colaterais internos são suplementares.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q057** (numérica, fácil, fonte: ia) Na figura, r ∥ s e o ângulo 1 mede 80°. Quanto mede o ângulo oposto pelo vértice 3?
+    - Figura: paralelas_transversal
+    - Resposta: **80**
+    - Erro previsto 100: 100° é o suplemento.
+    - Acerto: Muito bem! Opostos pelo vértice = 80°.
+    - Erro: 1 e 3 são opostos pelo vértice.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q058** (verdadeiro ou falso, fácil, fonte: ia) Ângulos colaterais internos são sempre iguais quando r ∥ s.
+    - Gabarito: **falso**
+    - Acerto: Falso! Eles são suplementares (somam 180°). Só são iguais se forem 90°.
+    - Erro: Compare com alternos internos.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q059** (múltipla escolha, fácil, fonte: ia) Se a transversal é perpendicular às paralelas, cada um dos 8 ângulos mede:
+    - Figura: paralelas_transversal
+    - A) 45° (por que está errada: 45° não confere: incorreto.)
+    - B) 60° (por que está errada: 60° não confere: incorreto.)
+    - C) 90°  **(correta)**
+    - D) 180° (por que está errada: 180° não confere: incorreto.)
+    - Acerto: Exato! Todos os 8 ângulos são retos (90°).
+    - Erro: A resposta correta é 90° (Todos os 8 ângulos são retos (90°)).
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q060** (numérica, fácil, fonte: ia) Se o ângulo 1 mede 45°, quanto mede o ângulo alterno externo 7?
+    - Figura: paralelas_transversal
+    - Resposta: **45**
+    - Erro previsto 135: Alternos externos são congruentes.
+    - Acerto: Correto! 1 e 7 são alternos externos, logo iguais: 45°.
+    - Erro: Alternos externos = mesma medida.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q061** (verdadeiro ou falso, fácil, fonte: ia) Dois ângulos alternos externos entre paralelas são congruentes.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Têm exatamente a mesma medida.
+    - Erro: A afirmação é verdadeiro. Têm exatamente a mesma medida.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q062** (numérica, fácil, fonte: ia) Se o ângulo 2 mede 130°, quanto mede o ângulo 6 (correspondente)?
+    - Figura: paralelas_transversal
+    - Resposta: **130**
+    - Erro previsto 50: Correspondentes são iguais.
+    - Acerto: Certo! 2 e 6 são correspondentes → 130°.
+    - Erro: Correspondentes são congruentes.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q063** (múltipla escolha, fácil, fonte: ia) A soma de um ângulo agudo e um obtuso formados por duas paralelas e uma transversal é sempre:
+    - A) 90° (por que está errada: 90° não confere: incorreto.)
+    - B) 360° (por que está errada: 360° não confere: incorreto.)
+    - C) 270° (por que está errada: 270° não confere: incorreto.)
+    - D) 180°  **(correta)**
+    - Acerto: Isso! Todos os 4 agudos são iguais e todos os 4 obtusos são seu suplemento.
+    - Erro: A resposta correta é 180° (Todos os 4 agudos são iguais e todos os 4 obtusos são seu suplemento).
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q064** (numérica, fácil, fonte: ia) Na figura, r ∥ s e o ângulo 5 mede 50°. Quanto mede o ângulo 4?
+    - Figura: paralelas_transversal
+    - Resposta: **130**
+    - Erro previsto 50: 4 e 5 são colaterais internos (somam 180°).
+    - Acerto: Muito bem! 180° − 50° = 130°.
+    - Erro: Colaterais internos somam 180°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q065** (numérica, fácil, fonte: ia) Se o ângulo 1 mede 75°, quanto mede o ângulo 4?
+    - Figura: paralelas_transversal
+    - Resposta: **105**
+    - Erro previsto 75: 1 e 4 são suplementares.
+    - Acerto: Exato! 180° − 75° = 105°.
+    - Erro: A resposta correta é 105. 180° − 75° = 105°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q066** (múltipla escolha, fácil, fonte: ia) Os ângulos 1 e 5 na posição padrão de paralelas e transversal são chamados de:
+    - A) correspondentes  **(correta)**
+    - B) alternos internos (por que está errada: Alternos internos seriam 3 e 5.)
+    - C) colaterais internos (por que está errada: Colaterais internos seriam 4 e 5.)
+    - D) opostos pelo vértice (por que está errada: opostos pelo vértice não confere: oPV seriam 1 e 3.)
+    - Acerto: Correto! Ambos ficam acima e à direita.
+    - Erro: Compare as posições nos dois cruzamentos.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q067** (numérica, fácil, fonte: ia) Se o ângulo 6 mede 140°, quanto mede o ângulo 8 (oposto pelo vértice)?
+    - Resposta: **140**
+    - Erro previsto 40: OPV são iguais. Releia o enunciado: a resposta correta é 140.
+    - Acerto: Certo! 140°.
+    - Erro: A resposta correta é 140. 140°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q068** (múltipla escolha, fácil, fonte: ia) Os ângulos 3 e 5 na figura são:
+    - Figura: paralelas_transversal
+    - A) alternos externos (por que está errada: Estão entre as paralelas (internos).)
+    - B) alternos internos  **(correta)**
+    - C) colaterais externos (por que está errada: Estão em lados alternados.)
+    - D) adjacentes (por que está errada: Estão em vértices diferentes.)
+    - Acerto: Isso! Estão entre r e s e em lados opostos da transversal.
+    - Erro: Internos + lados alternados.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q069** (numérica, média, fonte: ia) Na figura, r ∥ s. Os ângulos correspondentes medem 2x e x + 40°. Qual é o valor de x?
+    - Figura: paralelas_transversal
+    - Resposta: **40**
+    - Erro previsto 80: 80° é a medida do ângulo inteiro.
+    - Acerto: Perfeito! 2x = x + 40° → x = 40°.
+    - Erro: Iguale os dois ângulos correspondentes.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q070** (múltipla escolha, média, fonte: ia) Dois ângulos alternos internos medem 3x − 10° e x + 50°. Quanto vale x?
+    - Figura: paralelas_transversal
+    - A) 20° (por que está errada: 3·20 − 10 = 50 ≠ 70.)
+    - B) 40° (por que está errada: 3·40 − 10 = 110 ≠ 90.)
+    - C) 30°  **(correta)**
+    - D) 50° (por que está errada: 3·50 − 10 = 140 ≠ 100.)
+    - Acerto: Correto! 3x − 10° = x + 50° → 2x = 60° → x = 30°.
+    - Erro: Iguale os alternos internos.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q071** (numérica, média, fonte: ia) Dois ângulos colaterais internos medem x e 2x. Qual é o valor de x?
+    - Figura: paralelas_transversal
+    - Resposta: **60**
+    - Erro previsto 120: 120° é o ângulo 2x. Releia o enunciado: a resposta correta é 60.
+    - Acerto: Exato! 3x = 180° → x = 60°.
+    - Erro: Colaterais internos somam 180°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q072** (múltipla escolha, média, fonte: ia) Se um ângulo interno mede 2x + 10° e seu colateral interno mede x + 20°, qual é o valor de x?
+    - Figura: paralelas_transversal
+    - A) 30° (por que está errada: 30° não confere: soma daria 120°.)
+    - B) 40° (por que está errada: 40° não confere: soma daria 150°.)
+    - C) 60° (por que está errada: 60° não confere: soma daria 210°.)
+    - D) 50°  **(correta)**
+    - Acerto: Isso! 3x + 30° = 180° → 3x = 150° → x = 50°.
+    - Erro: A resposta correta é 50°. 3x + 30° = 180° → 3x = 150° → x = 50°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q073** (numérica, média, fonte: ia) Em um paralelogramo, dois ângulos opostos medem x + 15° e 2x − 25°. Quanto vale x?
+    - Figura: poligono
+    - Resposta: **40**
+    - Erro previsto 55: 55° é a medida do ângulo.
+    - Acerto: Certo! x + 15° = 2x − 25° → x = 40°.
+    - Erro: Ângulos opostos no paralelogramo são iguais.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q074** (múltipla escolha, média, fonte: ia) Um ângulo colateral externo mede 3x e o outro mede x + 20°. Quanto mede o menor ângulo?
+    - Figura: paralelas_transversal
+    - A) 60°  **(correta)**
+    - B) 40° (por que está errada: 40° não confere: 40° é o valor de x.)
+    - C) 120° (por que está errada: 120° é o maior ângulo (3x).)
+    - D) 140° (por que está errada: 140° não confere: incorreto.)
+    - Acerto: Muito bem! 4x + 20° = 180° → x = 40° → menor = 40° + 20° = 60°.
+    - Erro: A resposta correta é 60°. 4x + 20° = 180° → x = 40° → menor = 40° + 20° = 60°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q075** (numérica, média, fonte: ia) Na figura, r ∥ s e o ângulo 1 mede 3x e o ângulo 2 mede x. Quanto mede o ângulo 1?
+    - Figura: paralelas_transversal
+    - Resposta: **135**
+    - Erro previsto 45: 45° é o ângulo 2 (valor de x).
+    - Acerto: Exato! 4x = 180° → x = 45° → 3x = 135°.
+    - Erro: A resposta correta é 135. 4x = 180° → x = 45° → 3x = 135°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q076** (múltipla escolha, média, fonte: ia) A soma de todos os 4 ângulos internos entre duas paralelas e uma transversal é igual a:
+    - Figura: paralelas_transversal
+    - A) 180° (por que está errada: 180° é a soma de um par.)
+    - B) 360°  **(correta)**
+    - C) 540° (por que está errada: 540° não confere: incorreto.)
+    - D) 720° (por que está errada: 720° é a soma dos 8 ângulos.)
+    - Acerto: Correto! Dois pares de colaterais internos: 180° + 180° = 360°.
+    - Erro: A resposta correta é 360° (Dois pares de colaterais internos: 180° + 180° = 360°).
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q077** (numérica, difícil, fonte: ia) Na figura, r ∥ s. Se 1 = 3x + 10° e 5 = 2x + 35°, qual é a medida do ângulo 2 (suplemento de 1)?
+    - Figura: paralelas_transversal
+    - Resposta: **95**
+    - Erro previsto 85: 85° é o ângulo 1. Releia o enunciado: a resposta correta é 95.
+    - Erro previsto 25: 25° é o valor de x. Releia o enunciado: a resposta correta é 95.
+    - Acerto: Excelente! 3x + 10 = 2x + 35 → x = 25° → 1 = 85° → 2 = 180° − 85° = 95°.
+    - Erro: Ache x, calcule o ângulo 1 e depois subtraia de 180°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q078** (múltipla escolha, difícil, fonte: ia) Dois ângulos colaterais internos estão na razão 2 : 3. Qual é a diferença entre o maior e o menor?
+    - Figura: paralelas_transversal
+    - A) 18° (por que está errada: 18° não confere: incorreto.)
+    - B) 72° (por que está errada: 72° é o menor ângulo.)
+    - C) 36°  **(correta)**
+    - D) 108° (por que está errada: 108° é o maior ângulo.)
+    - Acerto: Brilhante! 2k + 3k = 180° → k = 36° → diferença = 3k − 2k = 36°.
+    - Erro: A resposta correta é 36°. 2k + 3k = 180° → k = 36° → diferença = 3k − 2k = 36°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q079** (numérica, difícil, fonte: ia) Uma transversal corta r e s (paralelas) formando dois ângulos correspondentes 4x − 20° e 2x + 40°. Qual é a medida de cada um desses ângulos?
+    - Figura: paralelas_transversal
+    - Resposta: **100**
+    - Erro previsto 30: 30° é o valor de x. Releia o enunciado: a resposta correta é 100.
+    - Acerto: Perfeito! 2x = 60° → x = 30° → 4·30 − 20 = 100°.
+    - Erro: Ache x e substitua em 4x − 20°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q080** (múltipla escolha, difícil, fonte: ia) As bissetrizes de dois ângulos colaterais internos entre paralelas formam sempre um ângulo de:
+    - Figura: paralelas_transversal
+    - A) 45° (por que está errada: 45° não confere: incorreto.)
+    - B) 60° (por que está errada: 60° não confere: incorreto.)
+    - C) 120° (por que está errada: 120° não confere: incorreto.)
+    - D) 90°  **(correta)**
+    - Acerto: Excelente! Metade de 180° é 90°, logo o triângulo formado fecha com 180° − 90° = 90°.
+    - Erro: Use (α + β)/2 = 180°/2 = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q081** (numérica, difícil, fonte: ia) Qual é a soma dos 8 ângulos formados por duas retas paralelas cortadas por uma transversal?
+    - Figura: paralelas_transversal
+    - Resposta: **720**
+    - Erro previsto 360: 360° é em apenas um dos vértices.
+    - Acerto: Exato! 360° + 360° = 720°.
+    - Erro: A resposta correta é 720. 360° + 360° = 720°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q082** (múltipla escolha, difícil, fonte: ia) Em um trapézio de bases paralelas, um ângulo da base maior mede 58° e o outro da base maior mede 72°. Quais são os dois ângulos da base menor?
+    - Figura: poligono
+    - A) 122° e 108°  **(correta)**
+    - B) 122° e 118° (por que está errada: 122° e 118° não confere: 180 − 72 = 108°.)
+    - C) 132° e 108° (por que está errada: 132° e 108° não confere: 180 − 58 = 122°.)
+    - D) 58° e 72° (por que está errada: São suplementares, não iguais.)
+    - Acerto: Muito bem! 180° − 58° = 122° e 180° − 72° = 108°.
+    - Erro: Cada par lateral é colateral interno.
+    - Obs.: ____________________
+
 ### 9G1.5: Propriedades do triângulo (soma dos ângulos, existência)
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+47 questões (24 fáceis, 13 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.5_l01: Propriedades do triângulo
 
@@ -9295,9 +15160,278 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: um triângulo pode ter no máximo um ângulo obtuso.
     - Obs.: ____________________
 
+- [ ] **9G1.5_q051** (numérica, fácil, fonte: ia) Em um triângulo, dois ângulos internos medem 40° e 80°. Qual é a medida do terceiro ângulo?
+    - Figura: triangulo
+    - Resposta: **60**
+    - Erro previsto 120: 120° é apenas a soma dos dois ângulos.
+    - Acerto: Correto! 180° − (40° + 80°) = 60°.
+    - Erro: A soma dos ângulos internos do triângulo é 180°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q052** (verdadeiro ou falso, fácil, fonte: ia) Um triângulo pode ter dois ângulos obtusos (maiores que 90°).
+    - Gabarito: **falso**
+    - Acerto: Falso! Dois ângulos obtusos já somam mais de 180°, ultrapassando a soma total de um triângulo.
+    - Erro: A afirmação é falsa (dois ângulos maiores que 90° já passam de 180°).
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q053** (múltipla escolha, fácil, fonte: ia) Em um triângulo retângulo, um dos ângulos agudos mede 35°. Quanto mede o outro ângulo agudo?
+    - Figura: triangulo
+    - A) 55°  **(correta)**
+    - B) 45° (por que está errada: 35° + 45° = 80° ≠ 90°.)
+    - C) 65° (por que está errada: 35° + 65° = 100° ≠ 90°.)
+    - D) 90° (por que está errada: 90° é o ângulo reto.)
+    - Acerto: Exato! Os ângulos agudos são complementares: 90° − 35° = 55°.
+    - Erro: A resposta correta é 55° (Os ângulos agudos são complementares: 90° − 35° = 55°).
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q054** (numérica, fácil, fonte: ia) Quanto mede cada ângulo interno de um triângulo equilátero?
+    - Resposta: **60**
+    - Erro previsto 180: 180° é a soma dos três.
+    - Acerto: Certo! 180° ÷ 3 = 60°.
+    - Erro: A resposta correta é 60. 180° ÷ 3 = 60°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q055** (múltipla escolha, fácil, fonte: ia) Qual é a soma dos ângulos internos de um quadrilátero?
+    - Figura: poligono
+    - A) 180° (por que está errada: 180° é do triângulo.)
+    - B) 360°  **(correta)**
+    - C) 270° (por que está errada: 270° não confere: incorreto.)
+    - D) 540° (por que está errada: 540° é do pentágono.)
+    - Acerto: Isso! Um quadrilátero se divide em 2 triângulos: 2 × 180° = 360°.
+    - Erro: Use (n − 2) × 180° com n = 4.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q056** (numérica, fácil, fonte: ia) Dois ângulos internos de um triângulo medem 55° e 55°. Quanto mede o terceiro?
+    - Figura: triangulo
+    - Resposta: **70**
+    - Erro previsto 110: 110° é a soma dos dois iguais.
+    - Acerto: Muito bem! 180° − 110° = 70°.
+    - Erro: A resposta correta é 70. 180° − 110° = 70°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q057** (verdadeiro ou falso, fácil, fonte: ia) Um triângulo pode ter dois ângulos retos (90° cada).
+    - Gabarito: **falso**
+    - Acerto: Falso! Dois ângulos de 90° já somam 180°, não sobrando medida para o terceiro.
+    - Erro: A afirmação é falso. Dois ângulos de 90° já somam 180°, não sobrando medida para o terceiro.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q058** (múltipla escolha, fácil, fonte: ia) Qual é a medida do ângulo mostrado na figura?
+    - Figura: angulo
+    - A) obtuso (por que está errada: Obtuso é maior que 90°.)
+    - B) reto (por que está errada: reto não confere: reto mede 90°.)
+    - C) agudo  **(correta)**
+    - D) raso (por que está errada: raso não confere: raso mede 180°.)
+    - Acerto: Exato! 50° é menor que 90°, logo é um ângulo agudo.
+    - Erro: A resposta correta é agudo. 50° é menor que 90°, logo é um ângulo agudo.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q059** (numérica, fácil, fonte: ia) Qual é o complemento do ângulo de 30° (quanto falta para 90°)?
+    - Resposta: **60**
+    - Erro previsto 150: 150° é o suplemento.
+    - Acerto: Correto! 90° − 30° = 60°.
+    - Erro: A resposta correta é 60. 90° − 30° = 60°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q060** (múltipla escolha, fácil, fonte: ia) Em um quadrilátero, três ângulos medem 90°, 90° e 80°. Quanto mede o quarto ângulo?
+    - Figura: poligono
+    - A) 80° (por que está errada: 80° não confere: soma daria 340°.)
+    - B) 90° (por que está errada: 90° não confere: soma daria 350°.)
+    - C) 110° (por que está errada: 110° não confere: soma daria 370°.)
+    - D) 100°  **(correta)**
+    - Acerto: Certo! 360° − 260° = 100°.
+    - Erro: A resposta correta é 100°. 360° − 260° = 100°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q061** (verdadeiro ou falso, fácil, fonte: ia) O suplemento de um ângulo de 110° mede 70°.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 110° + 70° = 180°.
+    - Erro: A afirmação é verdadeiro. 110° + 70° = 180°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q062** (numérica, fácil, fonte: ia) Quanto mede o ângulo suplementar de 135°?
+    - Figura: angulo
+    - Resposta: **45**
+    - Erro previsto 55: 135 + 55 = 190. Releia o enunciado: a resposta correta é 45.
+    - Acerto: Isso! 180° − 135° = 45°.
+    - Erro: A resposta correta é 45. 180° − 135° = 45°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q063** (múltipla escolha, fácil, fonte: ia) Um ângulo de 120° é classificado como:
+    - Figura: angulo
+    - A) obtuso  **(correta)**
+    - B) reto (por que está errada: reto não confere: reto é 90°.)
+    - C) agudo (por que está errada: Agudo é menor que 90°.)
+    - D) nulo (por que está errada: nulo não confere: nulo é 0°.)
+    - Acerto: Muito bem! Entre 90° e 180° é obtuso.
+    - Erro: Compare 120° com 90° e 180°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q064** (numérica, fácil, fonte: ia) Em um triângulo isósceles, o ângulo do topo mede 80°. Quanto mede cada ângulo da base?
+    - Resposta: **50**
+    - Erro previsto 100: 100° é a soma dos dois ângulos da base.
+    - Acerto: Exato! (180° − 80°) ÷ 2 = 50°.
+    - Erro: Os dois ângulos da base são iguais.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q065** (verdadeiro ou falso, fácil, fonte: ia) Em todo triângulo, um ângulo externo é igual à soma dos dois internos não adjacentes.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Teorema do ângulo externo.
+    - Erro: Ex.: ângulos 40° e 60° dão externo 100°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q066** (múltipla escolha, fácil, fonte: ia) Dois ângulos internos de um triângulo medem 30° e 50°. Quanto mede o ângulo externo ao terceiro vértice?
+    - Figura: triangulo
+    - A) 100° (por que está errada: 100° é o terceiro ângulo interno.)
+    - B) 80°  **(correta)**
+    - C) 120° (por que está errada: 120° não confere: incorreto.)
+    - D) 150° (por que está errada: 150° não confere: incorreto.)
+    - Acerto: Correto! 30° + 50° = 80°.
+    - Erro: A resposta correta é 80°. 30° + 50° = 80°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q067** (numérica, fácil, fonte: ia) Em um triângulo, um ângulo interno mede 45° e o outro 90°. Quanto mede o terceiro?
+    - Resposta: **45**
+    - Erro previsto 55: 90 − 45 = 45. Releia o enunciado: a resposta correta é 45.
+    - Acerto: Certo! 180° − 135° = 45°.
+    - Erro: É um triângulo retângulo isósceles.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q068** (múltipla escolha, fácil, fonte: ia) Quanto mede a soma dos ângulos internos de um triângulo obtusângulo?
+    - A) 90° (por que está errada: 90° é apenas um ângulo reto.)
+    - B) 270° (por que está errada: 270° não confere: incorreto.)
+    - C) 180°  **(correta)**
+    - D) 360° (por que está errada: 360° é quadrilátero.)
+    - Acerto: Isso! A soma é sempre 180° para qualquer triângulo.
+    - Erro: Não depende da classificação.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q069** (numérica, fácil, fonte: ia) Qual é o ângulo que falta em um quadrilátero cujos outros três medem 100°, 80° e 90°?
+    - Figura: poligono
+    - Resposta: **90**
+    - Erro previsto 110: 360 − 270 = 90. Releia o enunciado: a resposta correta é 90.
+    - Acerto: Muito bem! 360° − 270° = 90°.
+    - Erro: A resposta correta é 90. 360° − 270° = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q070** (numérica, média, fonte: ia) Os ângulos internos de um triângulo medem x, x + 20° e 2x. Qual é o valor de x (em graus)?
+    - Figura: triangulo
+    - Resposta: **40**
+    - Erro previsto 60: 60° é o valor de x + 20°. O enunciado pede apenas o valor de x.
+    - Erro previsto 80: 80° é o valor de 2x (o maior ângulo). O enunciado pede x.
+    - Acerto: Perfeito! x + (x + 20°) + 2x = 180° → 4x = 160° → x = 40°.
+    - Erro: A resposta correta é 40 (4x + 20° = 180° → 4x = 160° → x = 40°).
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q071** (múltipla escolha, média, fonte: ia) Em um triângulo isósceles, um dos ângulos da base mede 65°. Quanto mede o ângulo do vértice?
+    - Figura: triangulo
+    - A) 130° (por que está errada: 130° é a soma dos dois ângulos da base.)
+    - B) 65° (por que está errada: 65° são os dois ângulos da base.)
+    - C) 115° (por que está errada: 115° é o suplemento de 65°.)
+    - D) 50°  **(correta)**
+    - Acerto: Correto! 180° − 2·65° = 180° − 130° = 50°.
+    - Erro: Os dois ângulos da base medem 65°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q072** (numérica, média, fonte: ia) Um ângulo interno de um triângulo mede 2x + 10° e os outros dois medem 50° e 60°. Quanto vale x?
+    - Figura: triangulo
+    - Resposta: **30**
+    - Erro previsto 70: 70° é o ângulo inteiro (2x + 10°).
+    - Acerto: Exato! 2x + 10° = 70° → 2x = 60° → x = 30°.
+    - Erro: A resposta correta é 30. 2x + 10° = 70° → 2x = 60° → x = 30°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q073** (múltipla escolha, média, fonte: ia) A soma dos ângulos internos de um pentágono é:
+    - Figura: poligono
+    - A) 540°  **(correta)**
+    - B) 360° (por que está errada: 360° é do quadrilátero.)
+    - C) 720° (por que está errada: 720° não confere: 720° é do hexágono.)
+    - D) 900° (por que está errada: 900° é do heptágono.)
+    - Acerto: Isso! (5 − 2) × 180° = 540°.
+    - Erro: A resposta correta é 540°. (5 − 2) × 180° = 540°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q074** (verdadeiro ou falso, média, fonte: ia) Em um paralelogramo, dois ângulos consecutivos são suplementares (somam 180°).
+    - Figura: poligono
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Como os lados opostos são paralelos, eles são colaterais internos.
+    - Erro: A afirmação é verdadeiro. Como os lados opostos são paralelos, eles são colaterais internos.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q075** (múltipla escolha, média, fonte: ia) Um triângulo tem um ângulo externo de 125° e um dos ângulos internos não adjacentes mede 55°. Quanto mede o outro interno não adjacente?
+    - Figura: triangulo
+    - A) 55° (por que está errada: 55° + 55° = 110° ≠ 125°.)
+    - B) 70°  **(correta)**
+    - C) 60° (por que está errada: 55° + 60° = 115° ≠ 125°.)
+    - D) 80° (por que está errada: 55° + 80° = 135° ≠ 125°.)
+    - Acerto: Muito bem! 125° − 55° = 70°.
+    - Erro: A resposta correta é 70°. 125° − 55° = 70°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q076** (numérica, média, fonte: ia) Qual é a soma dos ângulos internos de um hexágono (em graus)?
+    - Figura: poligono
+    - Resposta: **720**
+    - Erro previsto 540: 540° é do pentágono.
+    - Acerto: Exato! (6 − 2) × 180° = 4 × 180° = 720°.
+    - Erro: A resposta correta é 720. (6 − 2) × 180° = 4 × 180° = 720°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q077** (numérica, difícil, fonte: ia) Em um triângulo, a bissetriz do ângulo de 80° forma com o lado oposto dois ângulos. Se um dos outros ângulos do triângulo mede 60°, quanto mede o ângulo agudo formado pela bissetriz com o lado oposto?
+    - Figura: triangulo
+    - Resposta: **80**
+    - Erro previsto 100: 100° é o ângulo obtuso formado pela bissetriz.
+    - Acerto: Excelente! Metade de 80° é 40°; 180° − (40° + 60°) = 80°.
+    - Erro: Considere o triângulo menor formado pela bissetriz.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q078** (múltipla escolha, difícil, fonte: ia) Os ângulos internos de um quadrilátero são x, x + 20°, x + 40° e x + 60°. Quanto mede o maior ângulo?
+    - Figura: poligono
+    - A) 60° (por que está errada: 60° não confere: 60° é o valor de x.)
+    - B) 90° (por que está errada: 90° não confere: 90° é x + 30°.)
+    - C) 140° (por que está errada: 140° não confere: errou a soma.)
+    - D) 120°  **(correta)**
+    - Acerto: Brilhante! 4x + 120° = 360° → x = 60°; maior = 60° + 60° = 120°.
+    - Erro: Iguale a soma a 360° e calcule x + 60°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q079** (numérica, difícil, fonte: ia) Se um polígono convexo tem soma dos ângulos internos igual a 1080°, quantos lados ele possui?
+    - Figura: poligono
+    - Resposta: **8**
+    - Erro previsto 6: Esqueceu de somar 2 a n − 2 = 6.
+    - Acerto: Perfeito! (n − 2)·180° = 1080° → n − 2 = 6 → n = 8 (octógono).
+    - Erro: Divida 1080° por 180° e some 2.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q080** (múltipla escolha, difícil, fonte: ia) Em um triângulo ABC, o ângulo A mede 50° e os outros dois são iguais. Quanto mede o ângulo externo no vértice B?
+    - Figura: triangulo
+    - A) 115°  **(correta)**
+    - B) 65° (por que está errada: 65° é o ângulo interno B.)
+    - C) 130° (por que está errada: 130° é o externo em A.)
+    - D) 145° (por que está errada: 145° não confere: incorreto.)
+    - Acerto: Excelente! B = (180° − 50°)/2 = 65° → ext(B) = 180° − 65° = 115°.
+    - Erro: Ache B e depois calcule 180° − B.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q081** (numérica, difícil, fonte: ia) A soma dos ângulos internos de um polígono é o triplo da soma dos seus ângulos externos. Quantos lados ele tem?
+    - Figura: poligono
+    - Resposta: **8**
+    - Erro previsto 6: 6 lados dá soma interna 720° (dobro de 360°).
+    - Acerto: Exato! (n − 2)·180° = 3·360° = 1080° → n = 8.
+    - Erro: Lembre que a soma dos externos é sempre 360°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q082** (múltipla escolha, difícil, fonte: ia) Qual é a medida do ângulo formado por duas bissetrizes internas dos ângulos da base de um triângulo isósceles cujo ângulo do vértice mede 40°?
+    - Figura: triangulo
+    - A) 70° (por que está errada: 70° é cada ângulo da base.)
+    - B) 110°  **(correta)**
+    - C) 120° (por que está errada: 120° não confere: incorreto.)
+    - D) 140° (por que está errada: 140° é o suplemento de 40°.)
+    - Acerto: Muito bem! Cada ângulo da base = 70°; metade = 35°; ângulo entre bissetrizes = 180° − (35° + 35°) = 110°.
+    - Erro: A resposta correta é 110° (Cada ângulo da base = 70°; metade = 35°; ângulo entre bissetrizes = 180° − (35° + 35°) = 110°).
+    - Obs.: ____________________
+
 ### 9G1.6: Classificar triângulos e quadriláteros
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+45 questões (23 fáceis, 12 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.6_l01: Classificar triângulos e quadriláteros
 
@@ -9452,9 +15586,267 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: 90° + (ângulo > 90°) já passaria de 180°.
     - Obs.: ____________________
 
+- [ ] **9G1.6_q051** (múltipla escolha, fácil, fonte: ia) Um triângulo com os três lados de medidas diferentes é chamado de:
+    - Figura: triangulo
+    - A) escaleno  **(correta)**
+    - B) isósceles (por que está errada: Isósceles tem 2 lados iguais.)
+    - C) equilátero (por que está errada: Equilátero tem 3 lados iguais.)
+    - D) retângulo (por que está errada: Retângulo refere-se aos ângulos.)
+    - Acerto: Correto! Três lados distintos = escaleno.
+    - Erro: Classificação quanto aos lados: equilátero, isósceles ou escaleno.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q052** (verdadeiro ou falso, fácil, fonte: ia) Todo triângulo equilátero possui os três ângulos internos iguais a 60°.
+    - Figura: triangulo
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Lados iguais opõem-se a ângulos iguais.
+    - Erro: A afirmação é verdadeiro. Lados iguais opõem-se a ângulos iguais.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q053** (múltipla escolha, fácil, fonte: ia) Um triângulo que possui um ângulo interno de 90° é classificado como:
+    - Figura: triangulo
+    - A) acutângulo (por que está errada: Acutângulo tem os 3 ângulos agudos.)
+    - B) retângulo  **(correta)**
+    - C) obtusângulo (por que está errada: Obtusângulo tem um ângulo > 90°.)
+    - D) equilátero (por que está errada: Equilátero tem ângulos de 60°.)
+    - Acerto: Exato! Um ângulo reto caracteriza o triângulo retângulo.
+    - Erro: Observe o símbolo de ângulo reto.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q054** (numérica, fácil, fonte: ia) Quantos lados iguais tem um triângulo equilátero?
+    - Resposta: **3**
+    - Erro previsto 2: 2 é no isósceles. Releia o enunciado: a resposta correta é 3.
+    - Acerto: Certo! Todos os 3 lados são congruentes.
+    - Erro: A resposta correta é 3 (Todos os 3 lados são congruentes).
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q055** (múltipla escolha, fácil, fonte: ia) Um quadrilátero que tem todos os ângulos retos e os quatro lados iguais é um:
+    - Figura: poligono
+    - A) retângulo (por que está errada: Retângulo não precisa ter lados iguais.)
+    - B) losango (por que está errada: Losango não precisa ter ângulos retos.)
+    - C) quadrado  **(correta)**
+    - D) trapézio (por que está errada: Trapézio tem apenas um par de lados paralelos.)
+    - Acerto: Isso! O quadrado reúne as propriedades de retângulo e losango.
+    - Erro: A resposta correta é quadrado (O quadrado reúne as propriedades de retângulo e losango).
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q056** (verdadeiro ou falso, fácil, fonte: ia) Todo quadrado é também um retângulo.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! O quadrado possui os 4 ângulos retos, que é a definição de retângulo.
+    - Erro: A afirmação é verdadeiro. O quadrado possui os 4 ângulos retos, que é a definição de retângulo.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q057** (numérica, fácil, fonte: ia) Quantos pares de lados paralelos possui um trapézio (propriamente dito)?
+    - Resposta: **1**
+    - Erro previsto 2: 2 pares é no paralelogramo.
+    - Acerto: Muito bem! Um par de bases paralelas.
+    - Erro: Observe as bases do trapézio.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q058** (múltipla escolha, fácil, fonte: ia) O triângulo mostrado possui um ângulo maior que 90°. Ele é:
+    - Figura: triangulo
+    - A) acutângulo (por que está errada: Acutângulo só tem ângulos < 90°.)
+    - B) retângulo (por que está errada: Retângulo tem ângulo = 90°.)
+    - C) equilátero (por que está errada: Equilátero tem ângulos de 60°.)
+    - D) obtusângulo  **(correta)**
+    - Acerto: Exato! Um ângulo obtuso (> 90°) define o triângulo obtusângulo.
+    - Erro: Observe o ângulo aberto na base.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q059** (verdadeiro ou falso, fácil, fonte: ia) Um paralelogramo tem os dois pares de lados opostos paralelos.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Essa é a definição de paralelogramo.
+    - Erro: Ex.: retângulo, losango e quadrado.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q060** (numérica, fácil, fonte: ia) Quantos lados iguais um triângulo isósceles tem pelo menos?
+    - Figura: triangulo
+    - Resposta: **2**
+    - Erro previsto 3: 3 é o caso específico do equilátero.
+    - Acerto: Correto! Pelo menos dois lados congruentes.
+    - Erro: Observe os lados laterais iguais.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q061** (múltipla escolha, fácil, fonte: ia) Um triângulo com ângulos 50°, 60° e 70° é:
+    - Figura: triangulo
+    - A) acutângulo  **(correta)**
+    - B) retângulo (por que está errada: retângulo não confere: não tem 90°.)
+    - C) obtusângulo (por que está errada: Não tem ângulo > 90°.)
+    - D) equilátero (por que está errada: Os ângulos não são iguais.)
+    - Acerto: Certo! Todos os três ângulos são menores que 90°.
+    - Erro: Compare cada ângulo com 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q062** (numérica, fácil, fonte: ia) Em um triângulo equilátero de perímetro 18 cm, quanto mede cada lado?
+    - Figura: triangulo
+    - Resposta: **6**
+    - Erro previsto 9: Dividiu por 2 em vez de 3.
+    - Acerto: Isso! 18 ÷ 3 = 6 cm.
+    - Erro: A resposta correta é 6. 18 ÷ 3 = 6 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q063** (múltipla escolha, fácil, fonte: ia) Qual quadrilátero possui 4 ângulos retos e lados opostos congruentes?
+    - Figura: retangulo
+    - A) trapézio (por que está errada: Trapézio não tem necessariamente 4 ângulos retos.)
+    - B) retângulo  **(correta)**
+    - C) losango qualquer (por que está errada: Losango qualquer não tem ângulos retos.)
+    - D) pentágono (por que está errada: Pentágono tem 5 lados.)
+    - Acerto: Muito bem! É a definição de retângulo.
+    - Erro: A resposta correta é retângulo. É a definição de retângulo.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q064** (verdadeiro ou falso, fácil, fonte: ia) Um triângulo pode ter lados 3 cm, 3 cm e 4 cm e ser chamado de escaleno.
+    - Gabarito: **falso**
+    - Acerto: Falso! Como dois lados são iguais (3 cm), ele é isósceles.
+    - Erro: Escaleno exige os três lados diferentes.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q065** (numérica, fácil, fonte: ia) Quantos lados possui um quadrilátero?
+    - Resposta: **4**
+    - Erro previsto 3: 3 é triângulo. Releia o enunciado: a resposta correta é 4.
+    - Acerto: Exato! Quadri- = 4.
+    - Erro: A resposta correta é 4 (Quadri- = 4).
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q066** (múltipla escolha, fácil, fonte: ia) Um triângulo com lados 5 cm, 5 cm e 8 cm é:
+    - Figura: triangulo
+    - A) equilátero (por que está errada: Um lado mede 8 cm (diferente de 5).)
+    - B) escaleno (por que está errada: Dois lados são iguais.)
+    - C) isósceles  **(correta)**
+    - D) quadrilátero (por que está errada: quadrilátero não confere: tem apenas 3 lados.)
+    - Acerto: Correto! Dois lados congruentes → isósceles.
+    - Erro: Conte quantos lados têm a mesma medida.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q067** (múltipla escolha, fácil, fonte: ia) Em um trapézio isósceles, os lados não paralelos são:
+    - A) perpendiculares (por que está errada: Perpendiculares ocorrem no trapézio retângulo.)
+    - B) nulos (por que está errada: nulos não confere: impossível.)
+    - C) paralelos (por que está errada: Eles não são paralelos.)
+    - D) congruentes  **(correta)**
+    - Acerto: Certo! Os dois lados oblíquos têm o mesmo comprimento.
+    - Erro: Isósceles significa lados iguais.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q068** (numérica, fácil, fonte: ia) Quantos ângulos retos possui um trapézio retângulo?
+    - Resposta: **2**
+    - Erro previsto 1: Como as bases são paralelas, há dois ângulos de 90°.
+    - Acerto: Isso! Um lado é perpendicular às duas bases paralelas.
+    - Erro: A resposta correta é 2 (Um lado é perpendicular às duas bases paralelas).
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q069** (múltipla escolha, média, fonte: ia) Um triângulo tem ângulos internos 40°, 40° e 100°. Como ele é classificado quanto aos lados e aos ângulos?
+    - Figura: triangulo
+    - A) Isósceles e obtusângulo  **(correta)**
+    - B) Escaleno e obtusângulo (por que está errada: Dois ângulos iguais implicam dois lados iguais (isósceles).)
+    - C) Isósceles e acutângulo (por que está errada: 100° > 90°, logo é obtusângulo.)
+    - D) Equilátero e retângulo (por que está errada: Não tem 60° nem 90°.)
+    - Acerto: Perfeito! Dois ângulos iguais (isósceles) e um maior que 90° (obtusângulo).
+    - Erro: Classifique separadamente por lados e por ângulos.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q070** (numérica, média, fonte: ia) Em um triângulo isósceles de perímetro 22 cm, a base mede 6 cm. Quanto mede cada um dos lados congruentes?
+    - Figura: triangulo
+    - Resposta: **8**
+    - Erro previsto 16: Esqueceu de dividir por 2.
+    - Acerto: Exato! (22 − 6) ÷ 2 = 8 cm.
+    - Erro: A resposta correta é 8. (22 − 6) ÷ 2 = 8 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q071** (múltipla escolha, média, fonte: ia) Um triângulo tem lados 6 cm, 8 cm e 10 cm. Quanto aos ângulos, ele é:
+    - Figura: triangulo
+    - A) acutângulo (por que está errada: 6² + 8² = 10² (vale Pitágoras).)
+    - B) retângulo  **(correta)**
+    - C) obtusângulo (por que está errada: Não há ângulo > 90°.)
+    - D) equilátero (por que está errada: Os lados são diferentes.)
+    - Acerto: Correto! 36 + 64 = 100 → triângulo retângulo.
+    - Erro: A resposta correta é retângulo. 36 + 64 = 100 → triângulo retângulo.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q072** (múltipla escolha, média, fonte: ia) Qual afirmação é falsa?
+    - Figura: poligono
+    - A) Todo quadrado é um losango. (por que está errada: Verdadeira: quadrado tem 4 lados iguais.)
+    - B) Todo quadrado é um retângulo. (por que está errada: Verdadeira: quadrado tem 4 ângulos retos.)
+    - C) Todo losango é um quadrado.  **(correta)**
+    - D) Todo retângulo é um paralelogramo. (por que está errada: Verdadeira: retângulo tem lados opostos paralelos.)
+    - Acerto: Isso! Nem todo losango tem ângulos retos de 90°.
+    - Erro: Lembre de um losango inclinado.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q073** (numérica, média, fonte: ia) Os lados de um triângulo equilátero medem 2x − 1 e x + 4. Qual é o valor de x?
+    - Figura: triangulo
+    - Resposta: **5**
+    - Erro previsto 9: 9 é a medida do lado.
+    - Acerto: Certo! 2x − 1 = x + 4 → x = 5.
+    - Erro: A resposta correta é 5. 2x − 1 = x + 4 → x = 5.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q074** (múltipla escolha, média, fonte: ia) Em um triângulo retângulo com dois lados iguais (catetos congruentes), os ângulos agudos medem:
+    - Figura: triangulo
+    - A) 30° e 60° (por que está errada: Nesse os catetos são diferentes.)
+    - B) 60° e 60° (por que está errada: Não fecha 180° com 90°.)
+    - C) 40° e 50° (por que está errada: 40° e 50° não confere: não são iguais.)
+    - D) 45° e 45°  **(correta)**
+    - Acerto: Muito bem! (180° − 90°) ÷ 2 = 45°.
+    - Erro: Triângulo retângulo isósceles.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q075** (múltipla escolha, difícil, fonte: ia) Um triângulo tem lados 4 cm, 5 cm e 7 cm. Comparando 4² + 5² com 7², ele é:
+    - Figura: triangulo
+    - A) obtusângulo  **(correta)**
+    - B) retângulo (por que está errada: retângulo não confere: não dá igualdade.)
+    - C) acutângulo (por que está errada: acutângulo não confere: 16 + 25 = 41 < 49.)
+    - D) equilátero (por que está errada: equilátero não confere: lados diferentes.)
+    - Acerto: Excelente! Como 4² + 5² = 41  90°).
+    - Erro: Use a regra: a² + b² < c² → obtusângulo.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q076** (numérica, difícil, fonte: ia) Um losango tem diagonais medindo 6 cm e 8 cm. Quanto mede cada lado do losango?
+    - Figura: poligono
+    - Resposta: **5**
+    - Erro previsto 10: Esqueceu de dividir as diagonais por 2.
+    - Acerto: Brilhante! As metades são 3 e 4; por Pitágoras, L = √(3² + 4²) = 5 cm.
+    - Erro: A resposta correta é 5 (As metades são 3 e 4; por Pitágoras, L = √(3² + 4²) = 5 cm).
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q077** (múltipla escolha, difícil, fonte: ia) Se as diagonais de um quadrilátero são congruentes e perpendiculares e se cortam ao meio, ele é necessariamente um:
+    - Figura: poligono
+    - A) trapézio (por que está errada: Trapézio não tem essa propriedade.)
+    - B) quadrado  **(correta)**
+    - C) losango não quadrado (por que está errada: No losango não quadrado não são congruentes.)
+    - D) retângulo não quadrado (por que está errada: No retângulo não quadrado não são perpendiculares.)
+    - Acerto: Perfeito! Apenas o quadrado reúne todas essas propriedades nas diagonais.
+    - Erro: Combine as propriedades de retângulo e losango.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q078** (numérica, difícil, fonte: ia) Um triângulo isósceles tem base 10 cm e perímetro 36 cm. Qual é a altura relativa à base?
+    - Figura: triangulo
+    - Resposta: **12**
+    - Erro previsto 13: 13 é a medida de cada lado lateral.
+    - Acerto: Excelente! Cada lado mede (36 − 10)/2 = 13 cm; com metade da base = 5 cm, h = √(13² − 5²) = 12 cm.
+    - Erro: Ache o lado x e aplique Pitágoras com a metade da base.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q079** (múltipla escolha, difícil, fonte: ia) Em um triângulo 5, 6 e 7, comparando 5² + 6² com 7², concluímos que ele é:
+    - Figura: triangulo
+    - A) obtusângulo (por que está errada: obtusângulo não confere: 61 > 49, não menor.)
+    - B) retângulo (por que está errada: retângulo não confere: 25 + 36 = 61 ≠ 49.)
+    - C) acutângulo  **(correta)**
+    - D) isósceles (por que está errada: Todos os lados são diferentes.)
+    - Acerto: Muito bem! 5² + 6² = 61 > 49 = 7² → acutângulo.
+    - Erro: Se a² + b² > c², o triângulo é acutângulo.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q080** (numérica, difícil, fonte: ia) Qual é a área de um losango cujas diagonais medem 10 cm e 6 cm?
+    - Figura: poligono
+    - Resposta: **30**
+    - Erro previsto 60: Esqueceu de dividir D × d por 2.
+    - Acerto: Exato! A = (D × d) ÷ 2 = (10 × 6) ÷ 2 = 30 cm².
+    - Erro: A resposta correta é 30 (A = (D × d) ÷ 2 = (10 × 6) ÷ 2 = 30 cm²).
+    - Obs.: ____________________
+
 ### 9G1.4: Polígonos regulares e não regulares
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.4_l01: Polígonos regulares e não regulares
 
@@ -9610,9 +16002,300 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: um losango não quadrado tem ângulos diferentes entre si.
     - Obs.: ____________________
 
+- [ ] **9G1.4_q051** (múltipla escolha, fácil, fonte: ia) Qual polígono regular é mostrado na figura?
+    - Figura: poligono
+    - A) hexágono  **(correta)**
+    - B) pentágono (por que está errada: Pentágono tem 5 lados.)
+    - C) heptágono (por que está errada: Heptágono tem 7 lados.)
+    - D) octógono (por que está errada: Octógono tem 8 lados.)
+    - Acerto: Correto! São 6 lados e 6 ângulos iguais: hexágono regular.
+    - Erro: A resposta correta é hexágono (São 6 lados e 6 ângulos iguais: hexágono regular).
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q052** (numérica, fácil, fonte: ia) Quanto mede cada ângulo interno de um triângulo equilátero (em graus)?
+    - Resposta: **60**
+    - Erro previsto 180: 180° é a soma dos três.
+    - Acerto: Exato! 180° ÷ 3 = 60°.
+    - Erro: A resposta correta é 60. 180° ÷ 3 = 60°.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q053** (verdadeiro ou falso, fácil, fonte: ia) Um losango qualquer (sem ângulos retos) é um polígono regular.
+    - Gabarito: **falso**
+    - Acerto: Falso! Ele tem lados iguais, mas ângulos diferentes.
+    - Erro: Para ser regular precisa ter lados E ângulos iguais.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q054** (numérica, fácil, fonte: ia) Qual é o perímetro de um pentágono regular de lado 5 cm?
+    - Figura: poligono
+    - Resposta: **25**
+    - Erro previsto 20: Pentágono tem 5 lados, não 4.
+    - Acerto: Certo! 5 × 5 = 25 cm.
+    - Erro: A resposta correta é 25. 5 × 5 = 25 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q055** (múltipla escolha, fácil, fonte: ia) Quanto mede cada ângulo interno de um quadrado?
+    - Figura: poligono
+    - A) 60° (por que está errada: 60° é do triângulo equilátero.)
+    - B) 90°  **(correta)**
+    - C) 108° (por que está errada: 108° é do pentágono.)
+    - D) 120° (por que está errada: 120° não confere: 120° é do hexágono.)
+    - Acerto: Isso! O quadrado tem 4 ângulos retos de 90°.
+    - Erro: A resposta correta é 90° (O quadrado tem 4 ângulos retos de 90°).
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q056** (verdadeiro ou falso, fácil, fonte: ia) A soma dos ângulos externos de qualquer polígono convexo é sempre 360°.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Isso vale para triângulo, quadrado, hexágono e qualquer outro.
+    - Erro: Lembre da volta completa ao contornar o polígono.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q057** (numérica, fácil, fonte: ia) Quanto mede o ângulo externo de um quadrado?
+    - Resposta: **90**
+    - Erro previsto 45: 360° ÷ 4 = 90°. Releia o enunciado: a resposta correta é 90.
+    - Acerto: Muito bem! 360° ÷ 4 = 90°.
+    - Erro: A resposta correta é 90. 360° ÷ 4 = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q058** (múltipla escolha, fácil, fonte: ia) Quantos lados tem um octógono regular?
+    - Figura: poligono
+    - A) 6 (por que está errada: 6 não confere: 6 é hexágono.)
+    - B) 7 (por que está errada: 7 não confere: 7 é heptágono.)
+    - C) 8  **(correta)**
+    - D) 9 (por que está errada: 9 não confere: 9 é eneágono.)
+    - Acerto: Exato! O prefixo "octo-" indica 8 lados.
+    - Erro: A resposta correta é 8 (O prefixo "octo-" indica 8 lados).
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q059** (verdadeiro ou falso, fácil, fonte: ia) Um retângulo não quadrado é um polígono regular.
+    - Gabarito: **falso**
+    - Acerto: Falso! Tem ângulos iguais (90°), mas lados diferentes.
+    - Erro: Precisa ter lados e ângulos congruentes.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q060** (numérica, fácil, fonte: ia) Quantas diagonais saem de um único vértice de um hexágono?
+    - Figura: poligono
+    - Resposta: **3**
+    - Erro previsto 9: 9 é o total de diagonais do hexágono.
+    - Acerto: Correto! n − 3 = 6 − 3 = 3 diagonais.
+    - Erro: Conte as linhas traçadas do vértice A.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q061** (múltipla escolha, fácil, fonte: ia) Qual é o ângulo externo de um triângulo equilátero?
+    - A) 60° (por que está errada: 60° é o ângulo interno.)
+    - B) 90° (por que está errada: 90° não confere: 90° é do quadrado.)
+    - C) 180° (por que está errada: 180° é a soma interno + externo.)
+    - D) 120°  **(correta)**
+    - Acerto: Certo! 360° ÷ 3 = 120°.
+    - Erro: A resposta correta é 120°. 360° ÷ 3 = 120°.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q062** (verdadeiro ou falso, fácil, fonte: ia) Em todo polígono regular, o ângulo interno mais o externo no mesmo vértice somam 180°.
+    - Figura: poligono
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Eles são suplementares.
+    - Erro: A afirmação é verdadeiro. Eles são suplementares.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q063** (numérica, fácil, fonte: ia) Qual é o perímetro de um octógono regular de lado 3 cm?
+    - Resposta: **24**
+    - Erro previsto 18: Octógono tem 8 lados.
+    - Acerto: Isso! 8 × 3 = 24 cm.
+    - Erro: A resposta correta é 24. 8 × 3 = 24 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q064** (múltipla escolha, fácil, fonte: ia) Quantas diagonais possui um quadrado?
+    - Figura: poligono
+    - A) 2  **(correta)**
+    - B) 1 (por que está errada: 1 não confere: há duas diagonais.)
+    - C) 3 (por que está errada: 3 não confere: não é 3.)
+    - D) 4 (por que está errada: 4 é o número de lados.)
+    - Acerto: Muito bem! n(n − 3)/2 = 4·1/2 = 2.
+    - Erro: A resposta correta é 2 (n(n − 3)/2 = 4·1/2 = 2).
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q065** (verdadeiro ou falso, fácil, fonte: ia) Todo polígono regular pode ser inscrito em uma circunferência.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Todos os seus vértices ficam à mesma distância do centro.
+    - Erro: O centro do polígono é o centro da circunferência.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q066** (numérica, fácil, fonte: ia) Quantos lados tem um decágono?
+    - Figura: poligono
+    - Resposta: **10**
+    - Erro previsto 12: 12 é dodecágono. Releia o enunciado: a resposta correta é 10.
+    - Acerto: Exato! "Deca-" = 10.
+    - Erro: A resposta correta é 10. "Deca-" = 10.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q067** (múltipla escolha, fácil, fonte: ia) Qual é o ângulo central de um hexágono regular?
+    - Figura: poligono
+    - A) 45° (por que está errada: 45° não confere: 45° é do octógono.)
+    - B) 60°  **(correta)**
+    - C) 90° (por que está errada: 90° não confere: 90° é do quadrado.)
+    - D) 120° (por que está errada: 120° é o ângulo interno.)
+    - Acerto: Correto! 360° ÷ 6 = 60°.
+    - Erro: A resposta correta é 60°. 360° ÷ 6 = 60°.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q068** (verdadeiro ou falso, fácil, fonte: ia) Um triângulo não possui diagonais.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! n − 3 = 3 − 3 = 0.
+    - Erro: Todos os vértices já são vizinhos.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q069** (numérica, fácil, fonte: ia) Qual é a soma dos ângulos internos de um quadrado?
+    - Resposta: **360**
+    - Erro previsto 180: 180° é do triângulo.
+    - Acerto: Certo! 4 × 90° = 360°.
+    - Erro: A resposta correta é 360. 4 × 90° = 360°.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q070** (múltipla escolha, fácil, fonte: ia) Quantas diagonais saem de um vértice de um pentágono?
+    - Figura: poligono
+    - A) 1 (por que está errada: 1 não confere: 5 − 3 = 2.)
+    - B) 3 (por que está errada: 3 não confere: 3 é do hexágono.)
+    - C) 2  **(correta)**
+    - D) 5 (por que está errada: 5 é o total de diagonais.)
+    - Acerto: Isso! 5 − 3 = 2 diagonais.
+    - Erro: A resposta correta é 2. 5 − 3 = 2 diagonais.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q071** (numérica, média, fonte: ia) Quanto mede cada ângulo interno de um pentágono regular (em graus)?
+    - Figura: poligono
+    - Resposta: **108**
+    - Erro previsto 72: 72° é o ângulo externo.
+    - Acerto: Perfeito! Ângulo externo = 360°/5 = 72°; interno = 180° − 72° = 108°.
+    - Erro: A resposta correta é 108. Ângulo externo = 360°/5 = 72°; interno = 180° − 72° = 108°.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q072** (múltipla escolha, média, fonte: ia) Quanto mede cada ângulo interno de um hexágono regular?
+    - Figura: poligono
+    - A) 108° (por que está errada: 108° é do pentágono.)
+    - B) 144° (por que está errada: 144° não confere: 144° é do decágono.)
+    - C) 135° (por que está errada: 135° não confere: 135° é do octógono.)
+    - D) 120°  **(correta)**
+    - Acerto: Correto! Externo = 360°/6 = 60°; interno = 180° − 60° = 120°.
+    - Erro: A resposta correta é 120° (Externo = 360°/6 = 60°; interno = 180° − 60° = 120°).
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q073** (numérica, média, fonte: ia) Qual é o ângulo externo de um octógono regular?
+    - Figura: poligono
+    - Resposta: **45**
+    - Erro previsto 135: 135° é o ângulo interno.
+    - Acerto: Exato! 360° ÷ 8 = 45°.
+    - Erro: A resposta correta é 45. 360° ÷ 8 = 45°.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q074** (múltipla escolha, média, fonte: ia) Quantas diagonais no total possui um hexágono?
+    - Figura: poligono
+    - A) 9  **(correta)**
+    - B) 8 (por que está errada: 8 não confere: incorreto.)
+    - C) 6 (por que está errada: 6 é o número de lados.)
+    - D) 12 (por que está errada: 12 não confere: incorreto.)
+    - Acerto: Isso! 6(6 − 3)/2 = 9 diagonais.
+    - Erro: A resposta correta é 9. 6(6 − 3)/2 = 9 diagonais.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q075** (verdadeiro ou falso, média, fonte: ia) Um hexágono regular pode ser decomposto em 6 triângulos equiláteros congruentes.
+    - Figura: poligono
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! O ângulo central é 60° e os raios são iguais.
+    - Erro: Ligue o centro a cada um dos 6 vértices.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q076** (numérica, média, fonte: ia) Se o ângulo externo de um polígono regular mede 30°, quantos lados ele tem?
+    - Figura: poligono
+    - Resposta: **12**
+    - Erro previsto 10: 360 ÷ 30 = 12. Releia o enunciado: a resposta correta é 12.
+    - Acerto: Certo! n = 360° ÷ 30° = 12 (dodecágono).
+    - Erro: A resposta correta é 12 (n = 360° ÷ 30° = 12 (dodecágono)).
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q077** (múltipla escolha, média, fonte: ia) Qual é o ângulo interno de um octógono regular?
+    - Figura: poligono
+    - A) 120° (por que está errada: 120° não confere: 120° é do hexágono.)
+    - B) 135°  **(correta)**
+    - C) 140° (por que está errada: 140° não confere: 140° é do eneágono.)
+    - D) 144° (por que está errada: 144° não confere: 144° é do decágono.)
+    - Acerto: Muito bem! 180° − 45° = 135°.
+    - Erro: A resposta correta é 135°. 180° − 45° = 135°.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q078** (numérica, média, fonte: ia) Quantas diagonais no total possui um heptágono (7 lados)?
+    - Figura: poligono
+    - Resposta: **14**
+    - Erro previsto 28: Esqueceu de dividir por 2.
+    - Acerto: Exato! 7·4/2 = 14 diagonais.
+    - Erro: A resposta correta é 14. 7·4/2 = 14 diagonais.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q079** (múltipla escolha, média, fonte: ia) Qual polígono regular tem ângulo central igual a 40°?
+    - Figura: poligono
+    - A) Octógono (por que está errada: Octógono não confere: 360°/8 = 45°.)
+    - B) Decágono (por que está errada: Decágono não confere: 360°/10 = 36°.)
+    - C) Eneágono  **(correta)**
+    - D) Dodecágono (por que está errada: Dodecágono não confere: 360°/12 = 30°.)
+    - Acerto: Correto! 360° ÷ 40° = 9 lados (eneágono).
+    - Erro: A resposta correta é Eneágono. 360° ÷ 40° = 9 lados (eneágono).
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q080** (numérica, difícil, fonte: ia) Qual é a medida (em graus) do ângulo interno de um decágono regular?
+    - Figura: poligono
+    - Resposta: **144**
+    - Erro previsto 36: 36° é o ângulo externo.
+    - Acerto: Excelente! Externo = 360°/10 = 36°; interno = 180° − 36° = 144°.
+    - Erro: A resposta correta é 144 (Externo = 360°/10 = 36°; interno = 180° − 36° = 144°).
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q081** (múltipla escolha, difícil, fonte: ia) Qual polígono regular tem o ângulo interno igual ao triplo do seu ângulo externo?
+    - Figura: poligono
+    - A) Hexágono (por que está errada: Hexágono: 120° = 2 × 60°.)
+    - B) Dodecágono (por que está errada: Dodecágono: 150° = 5 × 30°.)
+    - C) Decágono (por que está errada: Decágono: 144° = 4 × 36°.)
+    - D) Octógono  **(correta)**
+    - Acerto: Brilhante! i + e = 180° → 3e + e = 180° → e = 45° → n = 360°/45° = 8 (octógono).
+    - Erro: Use 3e + e = 180° para achar e.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q082** (numérica, difícil, fonte: ia) Se um polígono regular tem ângulo interno de 150°, quantos lados ele possui?
+    - Figura: poligono
+    - Resposta: **12**
+    - Erro previsto 10: 10 lados dá 144°. Releia o enunciado: a resposta correta é 12.
+    - Acerto: Perfeito! Externo = 180° − 150° = 30° → n = 360°/30° = 12.
+    - Erro: Ache o ângulo externo primeiro.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q083** (múltipla escolha, difícil, fonte: ia) Qual é o único polígono regular cujo ângulo interno é igual ao seu ângulo externo?
+    - Figura: poligono
+    - A) Quadrado  **(correta)**
+    - B) Triângulo equilátero (por que está errada: Triângulo equilátero não confere: 60° ≠ 120°.)
+    - C) Pentágono (por que está errada: Pentágono não confere: 108° ≠ 72°.)
+    - D) Hexágono (por que está errada: Hexágono não confere: 120° ≠ 60°.)
+    - Acerto: Excelente! i = e = 90° → n = 360°/90° = 4 (quadrado).
+    - Erro: Se i + e = 180° e i = e, ambos valem 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q084** (numérica, difícil, fonte: ia) Quantas diagonais no total possui um decágono (10 lados)?
+    - Figura: poligono
+    - Resposta: **35**
+    - Erro previsto 70: Esqueceu de dividir por 2.
+    - Acerto: Exato! 10·7/2 = 35 diagonais.
+    - Erro: A resposta correta é 35. 10·7/2 = 35 diagonais.
+    - Obs.: ____________________
+
+- [ ] **9G1.4_q085** (múltipla escolha, difícil, fonte: ia) Em um ladrilhamento (pavimentação) do plano usando apenas um tipo de polígono regular, quais três polígonos conseguem preencher 360° ao redor de um vértice?
+    - Figura: poligono
+    - A) Triângulo, quadrado e pentágono (por que está errada: 108° não divide 360°.)
+    - B) Triângulo, quadrado e hexágono  **(correta)**
+    - C) Quadrado, pentágono e hexágono (por que está errada: 108° não divide 360°.)
+    - D) Triângulo, hexágono e octógono (por que está errada: 135° não divide 360°.)
+    - Acerto: Muito bem! Apenas 60° (6×), 90° (4×) e 120° (3×) dividem exatamente 360°.
+    - Erro: Verifique quais ângulos internos dividem 360°.
+    - Obs.: ____________________
+
 ### 9G2.3: Problemas com ângulos de polígonos e cevianas
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+47 questões (22 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G2.3_l01: Ângulos de polígonos e cevianas
 
@@ -9766,9 +16449,283 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: no triângulo escaleno, altura, mediana e bissetriz de um vértice são segmentos distintos.
     - Obs.: ____________________
 
+- [ ] **9G2.3_q051** (numérica, fácil, fonte: ia) Qual é a soma dos ângulos internos de qualquer triângulo (em graus)?
+    - Figura: triangulo
+    - Resposta: **180**
+    - Erro previsto 360: 360° é a soma dos ângulos internos de um quadrilátero.
+    - Acerto: Exato! Todo triângulo tem soma dos ângulos internos igual a 180°.
+    - Erro: A resposta correta é 180 (Todo triângulo tem soma dos ângulos internos igual a 180°).
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q052** (verdadeiro ou falso, fácil, fonte: ia) A soma dos ângulos internos de qualquer quadrilátero convexo é sempre 360°.
+    - Figura: poligono
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Um quadrilátero se divide em 2 triângulos: 2 × 180° = 360°.
+    - Erro: Use S = (n − 2) × 180° com n = 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q053** (múltipla escolha, fácil, fonte: ia) Qual é a fórmula da soma dos ângulos internos (Sᵢ) de um polígono convexo de n lados?
+    - A) (n − 2) × 180°  **(correta)**
+    - B) n × 180° (por que está errada: Esqueceu de subtrair 2 antes de multiplicar.)
+    - C) (n + 2) × 180° (por que está errada: (n + 2) × 180° não confere: sinal trocado no 2.)
+    - D) (n − 1) × 90° (por que está errada: Não corresponde à triangulação.)
+    - Acerto: Correto! Dividimos o polígono em (n − 2) triângulos de 180° cada.
+    - Erro: Conte quantos triângulos se formam a partir de um vértice.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q054** (numérica, fácil, fonte: ia) Qual é a soma dos ângulos internos de um hexágono convexo (6 lados)?
+    - Figura: poligono
+    - Resposta: **720**
+    - Erro previsto 540: 540° é do pentágono (5 lados).
+    - Erro previsto 1080: 1080° é do octógono.
+    - Acerto: Isso! (6 − 2) × 180° = 4 × 180° = 720°.
+    - Erro: A resposta correta é 720. (6 − 2) × 180° = 4 × 180° = 720°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q055** (múltipla escolha, fácil, fonte: ia) Cada ângulo interno de um triângulo equilátero mede:
+    - Figura: triangulo
+    - A) 45° (por que está errada: 3 × 45° = 135° ≠ 180°.)
+    - B) 60°  **(correta)**
+    - C) 90° (por que está errada: 90° não confere: 3 × 90° = 270°.)
+    - D) 120° (por que está errada: 120° é o ângulo externo.)
+    - Acerto: Certo! 180° ÷ 3 = 60°.
+    - Erro: A resposta correta é 60°. 180° ÷ 3 = 60°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q056** (verdadeiro ou falso, fácil, fonte: ia) Em todo polígono convexo, a soma dos ângulos externos é igual a 360°.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Independentemente do número de lados.
+    - Erro: Uma volta completa soma 360°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q057** (numérica, fácil, fonte: ia) Em um triângulo, dois ângulos internos medem 50° e 60°. Quanto mede o terceiro ângulo (em graus)?
+    - Figura: triangulo
+    - Resposta: **70**
+    - Erro previsto 110: 110° é a soma dos dois ângulos dados.
+    - Acerto: Exato! 180° − (50° + 60°) = 70°.
+    - Erro: A resposta correta é 70. 180° − (50° + 60°) = 70°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q058** (múltipla escolha, fácil, fonte: ia) Quanto mede cada ângulo interno de um quadrado?
+    - A) 60° (por que está errada: 60° é do triângulo equilátero.)
+    - B) 108° (por que está errada: 108° é do pentágono regular.)
+    - C) 90°  **(correta)**
+    - D) 120° (por que está errada: 120° é do hexágono regular.)
+    - Acerto: Correto! 360° ÷ 4 = 90°.
+    - Erro: O quadrado tem quatro ângulos retos.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q059** (numérica, fácil, fonte: ia) Um octógono (8 lados) pode ser dividido a partir de um vértice em quantos triângulos?
+    - Figura: poligono
+    - Resposta: **6**
+    - Erro previsto 8: O número de triângulos é n − 2.
+    - Acerto: Muito bem! 8 − 2 = 6 triângulos.
+    - Erro: A resposta correta é 6. 8 − 2 = 6 triângulos.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q060** (verdadeiro ou falso, fácil, fonte: ia) A soma dos ângulos internos de um heptágono (7 lados) é 900°.
+    - Figura: poligono
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! (7 − 2) × 180° = 5 × 180° = 900°.
+    - Erro: A afirmação é verdadeiro. (7 − 2) × 180° = 5 × 180° = 900°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q061** (múltipla escolha, fácil, fonte: ia) Qual é a medida de cada ângulo interno de um pentágono regular?
+    - Figura: poligono
+    - A) 90° (por que está errada: 90° não confere: 90° é do quadrado.)
+    - B) 135° (por que está errada: 135° é do octógono regular.)
+    - C) 120° (por que está errada: 120° é do hexágono regular.)
+    - D) 108°  **(correta)**
+    - Acerto: Certo! 540° ÷ 5 = 108°.
+    - Erro: A resposta correta é 108°. 540° ÷ 5 = 108°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q062** (numérica, fácil, fonte: ia) Três ângulos internos de um quadrilátero medem 80°, 90° e 100°. Quanto mede o quarto ângulo (em graus)?
+    - Figura: tabela
+    - Resposta: **90**
+    - Erro previsto 270: 270° é a soma dos três ângulos dados.
+    - Acerto: Exato! 360° − 270° = 90°.
+    - Erro: A resposta correta é 90. 360° − 270° = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q063** (múltipla escolha, fácil, fonte: ia) Quantos lados tem um polígono cuja soma dos ângulos internos é 540°?
+    - A) 5  **(correta)**
+    - B) 4 (por que está errada: 4 não confere: 4 lados dão 360°.)
+    - C) 6 (por que está errada: 6 não confere: 6 lados dão 720°.)
+    - D) 7 (por que está errada: 7 não confere: 7 lados dão 900°.)
+    - Acerto: Isso! (n − 2) = 540° ÷ 180° = 3 → n = 5 (pentágono).
+    - Erro: Divida 540° por 180° e some 2.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q064** (numérica, fácil, fonte: ia) Quanto mede cada ângulo externo de um quadrado (em graus)?
+    - Resposta: **90**
+    - Erro previsto 180: 180° é a soma de interno + externo.
+    - Acerto: Correto! 360° ÷ 4 = 90°.
+    - Erro: A resposta correta é 90. 360° ÷ 4 = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q065** (múltipla escolha, fácil, fonte: ia) Cada ângulo interno de um hexágono regular mede:
+    - Figura: poligono
+    - A) 108° (por que está errada: 108° é do pentágono.)
+    - B) 120°  **(correta)**
+    - C) 115° (por que está errada: 115° não confere: não é 720° ÷ 6.)
+    - D) 135° (por que está errada: 135° não confere: 135° é do octógono.)
+    - Acerto: Muito bem! 720° ÷ 6 = 120°.
+    - Erro: A resposta correta é 120°. 720° ÷ 6 = 120°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q066** (numérica, fácil, fonte: ia) Em um polígono, se o ângulo interno mede 135°, quanto mede o ângulo externo adjacente (em graus)?
+    - Resposta: **45**
+    - Erro previsto 55: 135 + 55 = 190° ≠ 180°.
+    - Acerto: Certo! 180° − 135° = 45°.
+    - Erro: A resposta correta é 45. 180° − 135° = 45°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q067** (múltipla escolha, fácil, fonte: ia) Qual é o nome do polígono convexo com 9 lados?
+    - A) Octógono (por que está errada: Octógono não confere: 8 lados.)
+    - B) Decágono (por que está errada: Decágono não confere: 10 lados.)
+    - C) Eneágono  **(correta)**
+    - D) Heptágono (por que está errada: Heptágono não confere: 7 lados.)
+    - Acerto: Exato! 9 lados = eneágono.
+    - Erro: Eneágono vem do grego para nove.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q068** (numérica, média, fonte: ia) Qual é a medida de cada ângulo interno de um octógono regular (8 lados)?
+    - Figura: poligono
+    - Resposta: **135**
+    - Erro previsto 45: 45° é o ângulo externo.
+    - Acerto: Correto! S = 6 × 180° = 1080° → 1080° ÷ 8 = 135°.
+    - Erro: A resposta correta é 135 (S = 6 × 180° = 1080° → 1080° ÷ 8 = 135°).
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q069** (múltipla escolha, média, fonte: ia) Um polígono convexo tem soma dos ângulos internos igual a 1260°. Quantos lados ele tem?
+    - Figura: poligono
+    - A) 7 (por que está errada: 7 não confere: 7 lados dão 900°.)
+    - B) 8 (por que está errada: 8 não confere: 8 lados dão 1080°.)
+    - C) 10 (por que está errada: 10 não confere: 10 lados dão 1440°.)
+    - D) 9  **(correta)**
+    - Acerto: Isso! 1260° ÷ 180° = 7 → n = 7 + 2 = 9 (eneágono).
+    - Erro: A resposta correta é 9. 1260° ÷ 180° = 7 → n = 7 + 2 = 9 (eneágono).
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q070** (numérica, média, fonte: ia) Em um polígono regular, cada ângulo externo mede 30°. Quantos lados tem esse polígono?
+    - Figura: poligono
+    - Resposta: **12**
+    - Erro previsto 6: 360° ÷ 30° = 12. Releia o enunciado: a resposta correta é 12.
+    - Acerto: Exato! n = 360° ÷ 30° = 12 (dodecágono).
+    - Erro: A resposta correta é 12 (n = 360° ÷ 30° = 12 (dodecágono)).
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q071** (múltipla escolha, média, contextualizada, fonte: ia) Na colmeia de abelhas, os favos têm formato de hexágonos regulares. Quantos hexágonos se encaixam perfeitamente em torno de um mesmo vértice?
+    - Figura: poligono
+    - A) 3  **(correta)**
+    - B) 2 (por que está errada: 2 × 120° = 240° (sobra espaço).)
+    - C) 4 (por que está errada: 4 × 120° = 480° (passa de 360°).)
+    - D) 6 (por que está errada: 6 não confere: 6 × 120° = 720°.)
+    - Acerto: Perfeito! 3 × 120° = 360°, fechando o ladrilhamento.
+    - Erro: Divida 360° pelo ângulo interno do hexágono (120°).
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q072** (numérica, média, fonte: ia) Em um pentágono, quatro ângulos internos medem 100°, 110°, 105° e 115°. Quanto mede o quinto ângulo (em graus)?
+    - Figura: tabela
+    - Resposta: **110**
+    - Erro previsto 120: 540 − 430 = 110°. Releia o enunciado: a resposta correta é 110.
+    - Acerto: Certo! Soma dada = 430°. Falta 540° − 430° = 110°.
+    - Erro: A resposta correta é 110 (Soma dada = 430°. Falta 540° − 430° = 110°).
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q073** (múltipla escolha, média, fonte: ia) Qual é o ângulo interno de um decágono regular (10 lados)?
+    - Figura: poligono
+    - A) 120° (por que está errada: 120° não confere: 120° é do hexágono.)
+    - B) 144°  **(correta)**
+    - C) 135° (por que está errada: 135° não confere: 135° é do octógono.)
+    - D) 150° (por que está errada: 150° é do dodecágono.)
+    - Acerto: Muito bem! Ângulo externo = 360° ÷ 10 = 36° → interno = 180° − 36° = 144°.
+    - Erro: A resposta correta é 144°. Ângulo externo = 360° ÷ 10 = 36° → interno = 180° − 36° = 144°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q074** (numérica, média, fonte: ia) Os ângulos internos de um quadrilátero medem x, 2x, 3x e 4x. Qual é o valor de x (em graus)?
+    - Figura: poligono
+    - Resposta: **36**
+    - Erro previsto 72: 72° é o valor de 2x.
+    - Acerto: Exato! 10x = 360° → x = 36°.
+    - Erro: Resolva x + 2x + 3x + 4x = 360.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q075** (verdadeiro ou falso, média, fonte: ia) É possível ladrilhar completamente um plano usando apenas pentágonos regulares iguais.
+    - Figura: poligono
+    - Gabarito: **falso**
+    - Acerto: Falso! Cada ângulo interno mede 108°, e 360° não é múltiplo de 108° (3 × 108° = 324°).
+    - Erro: Teste se 360 ÷ 108 é inteiro.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q076** (múltipla escolha, média, fonte: ia) Em um polígono regular, o ângulo interno mede 150°. Qual é o número de lados desse polígono?
+    - Figura: poligono
+    - A) 10 (por que está errada: 10 lados têm ângulo interno 144°.)
+    - B) 15 (por que está errada: 15 não confere: 15 lados têm 156°.)
+    - C) 12  **(correta)**
+    - D) 18 (por que está errada: 18 não confere: 18 lados têm 160°.)
+    - Acerto: Correto! Externo = 180° − 150° = 30° → n = 360° ÷ 30° = 12.
+    - Erro: Ache o ângulo externo primeiro.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q077** (numérica, difícil, fonte: ia) Em um polígono regular, o ângulo interno é igual ao quádruplo do ângulo externo. Quantos lados tem esse polígono?
+    - Figura: poligono
+    - Resposta: **10**
+    - Erro previsto 8: Se 4e + e = 180°, e = 36° → n = 360/36 = 10.
+    - Acerto: Excelente! 4e + e = 180° → e = 36° → n = 360° ÷ 36° = 10 (decágono).
+    - Erro: A resposta correta é 10. 4e + e = 180° → e = 36° → n = 360° ÷ 36° = 10 (decágono).
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q078** (múltipla escolha, difícil, fonte: ia) Um polígono convexo tem soma dos ângulos internos igual a 2160°. Quantas diagonais saem de um único vértice?
+    - Figura: tabela
+    - A) 10 (por que está errada: Incorreta: como n = 14, de um vértice saem 14 − 3 = 11 diagonais, não 10.)
+    - B) 14 (por que está errada: 14 é o número de lados.)
+    - C) 12 (por que está errada: 12 é o número de triângulos (n − 2).)
+    - D) 11  **(correta)**
+    - Acerto: Brilhante! n − 2 = 2160 ÷ 180 = 12 → n = 14. De um vértice saem n − 3 = 11 diagonais.
+    - Erro: Ache n primeiro e depois calcule n − 3.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q079** (numérica, difícil, fonte: ia) Em um hexágono convexo, a soma de cinco ângulos internos é 595°. Quanto mede o sexto ângulo (em graus)?
+    - Figura: poligono
+    - Resposta: **125**
+    - Erro previsto 115: 720 − 595 = 125°. Releia o enunciado: a resposta correta é 125.
+    - Acerto: Isso! S₆ = 720° → 720° − 595° = 125°.
+    - Erro: A resposta correta é 125 (S₆ = 720° → 720° − 595° = 125°).
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q080** (múltipla escolha, difícil, fonte: ia) Se aumentarmos em 2 o número de lados de um polígono convexo, quanto aumenta a soma de seus ângulos internos?
+    - Figura: tabela
+    - A) 360°  **(correta)**
+    - B) 270° (por que está errada: Não é múltiplo de 180°.)
+    - C) 180° (por que está errada: 180° corresponde a aumentar 1 lado.)
+    - D) 540° (por que está errada: 540° corresponde a aumentar 3 lados.)
+    - Acerto: Exato! Cada lado a mais adiciona 180° → 2 × 180° = 360°.
+    - Erro: Compare ((n+2) − 2)·180° com (n − 2)·180°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q081** (numérica, difícil, fonte: ia) A diferença entre a soma dos ângulos internos e a soma dos ângulos externos de um polígono convexo é 720°. Quantos lados ele tem?
+    - Figura: poligono
+    - Resposta: **8**
+    - Erro previsto 6: Sᵢ = 720 + 360 = 1080° → n = 8.
+    - Acerto: Perfeito! Sᵢ − 360° = 720° → Sᵢ = 1080° → n = 1080°/180° + 2 = 8.
+    - Erro: Lembre que a soma dos externos é sempre 360°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q082** (múltipla escolha, difícil, fonte: ia) Qual é a medida do ângulo formado entre dois lados de um pentágono regular e um quadrado que compartilham um lado (fora de ambos)?
+    - Figura: poligono
+    - A) 152° (por que está errada: Incorreta: 152° não resulta de 360° − (108° + 90°) = 162°.)
+    - B) 162°  **(correta)**
+    - C) 168° (por que está errada: Errou a soma 108 + 90.)
+    - D) 172° (por que está errada: Errou a subtração de 360°.)
+    - Acerto: Excelente! 360° − (108° + 90°) = 360° − 198° = 162°.
+    - Erro: A resposta correta é 162°. 360° − (108° + 90°) = 360° − 198° = 162°.
+    - Obs.: ____________________
+
 ### 9M2.2: Perímetro
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9M2.2_l01: Perímetro de figuras planas
 
@@ -9923,9 +16880,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: perímetro igual não garante área igual.
     - Obs.: ____________________
 
+- [ ] **9M2.2_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha de lado 1 cm, qual é o perímetro do retângulo R?
+    - Figura: malha_quadriculada
+    - A) 12 cm  **(correta)**
+    - B) 10 cm (por que está errada: 10 cm não confere: erro de soma.)
+    - C) 8 cm (por que está errada: Calculou a área (4 × 2 = 8).)
+    - D) 14 cm (por que está errada: 14 cm não confere: erro de soma.)
+    - Acerto: Correto! P = 2 × (4 + 2) = 12 cm.
+    - Erro: Somando os 4 lados: 4 + 2 + 4 + 2 = 12 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha de lado 1 m, qual é o perímetro do quadrado Q?
+    - Figura: malha_quadriculada
+    - A) 9 m (por que está errada: Calculou a área (3 × 3 = 9).)
+    - B) 12 m  **(correta)**
+    - C) 15 m (por que está errada: Somou um lado a mais.)
+    - D) 16 m (por que está errada: 16 m não confere: usou lado 4.)
+    - Acerto: Correto! P = 4 × 3 = 12 m.
+    - Erro: O quadrado tem 4 lados de 3 m: 4 × 3 = 12 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela traz os lados de um triângulo. Qual é o seu perímetro?
+    - Figura: tabela
+    - A) 12 cm (por que está errada: 12 cm não confere: faltou 3 cm.)
+    - B) 14 cm (por que está errada: 14 cm não confere: erro de soma.)
+    - C) 15 cm  **(correta)**
+    - D) 18 cm (por que está errada: 18 cm não confere: erro de soma.)
+    - Acerto: Correto! 4 + 5 + 6 = 15 cm.
+    - Erro: Perímetro é a soma de todos os lados: 4 + 5 + 6 = 15 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra as medidas dos 4 lados de um terreno. Qual é o perímetro?
+    - Figura: grafico_colunas
+    - A) 28 m (por que está errada: 28 m não confere: soma menor.)
+    - B) 30 m (por que está errada: 30 m não confere: soma menor.)
+    - C) 34 m (por que está errada: 34 m não confere: soma maior.)
+    - D) 32 m  **(correta)**
+    - Acerto: Correto! 6 + 10 + 7 + 9 = 32 m.
+    - Erro: Somando as 4 colunas: 6 + 10 + 7 + 9 = 32 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha (lado 1 u), qual é o perímetro do retângulo de 5 u por 1 u?
+    - Figura: malha_quadriculada
+    - A) 12 u  **(correta)**
+    - B) 6 u (por que está errada: Apenas meio perímetro.)
+    - C) 10 u (por que está errada: 10 u não confere: erro de soma.)
+    - D) 5 u (por que está errada: 5 u não confere: área.)
+    - Acerto: Correto! 5 + 1 + 5 + 1 = 12 u.
+    - Erro: Somando os 4 lados do retângulo: 12 u.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q056** (numérica, fácil, contextualizada, fonte: ia) Qual é o perímetro (em cm) de um pentágono regular cujos lados medem 6 cm (tabela)?
+    - Figura: tabela
+    - Resposta: **30**
+    - Erro previsto 24: Multiplicou por 4 em vez de 5.
+    - Acerto: Correto! 5 × 6 = 30 cm.
+    - Erro: O pentágono tem 5 lados iguais: 5 × 6 = 30 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q057** (numérica, fácil, contextualizada, fonte: ia) Na malha de lado 1 cm, qual é o perímetro do quadrado A?
+    - Figura: malha_quadriculada
+    - Resposta: **8**
+    - Erro previsto 4: Calculou a área (2 × 2 = 4).
+    - Acerto: Correto! 4 × 2 = 8 cm.
+    - Erro: Cada um dos 4 lados mede 2 cm: 8 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Um hexágono regular de lado 4 cm (tabela) tem perímetro de 24 cm.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 6 × 4 = 24 cm.
+    - Erro: O hexágono tem 6 lados iguais: 6 × 4 = 24 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) O retângulo da malha (3 × 2) tem perímetro igual a 6 unidades.
+    - Figura: malha_quadriculada
+    - Gabarito: **falso**
+    - Acerto: Correto! 6 é a área; o perímetro é 2 × (3 + 2) = 10 unidades.
+    - Erro: Somando os 4 lados: 3 + 2 + 3 + 2 = 10 u.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela dá as dimensões de um campo retangular. Quantos metros de cerca são necessários para dar 1 volta completa?
+    - Figura: tabela
+    - A) 30 m (por que está errada: Meio perímetro (20 + 10).)
+    - B) 60 m  **(correta)**
+    - C) 45 m (por que está errada: 45 m não confere: erro de soma.)
+    - D) 200 m (por que está errada: Calculou a área (20 × 10).)
+    - Acerto: Correto! 2 × (20 + 10) = 60 m.
+    - Erro: Uma volta completa corresponde ao perímetro: 60 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é o perímetro de um quadrado de lado 9 m?
+    - A) 18 m (por que está errada: 18 m não confere: 2 × 9.)
+    - B) 27 m (por que está errada: 27 m não confere: 3 × 9.)
+    - C) 36 m  **(correta)**
+    - D) 81 m (por que está errada: 81 m não confere: área (9 × 9).)
+    - Acerto: Correto! 4 × 9 = 36 m.
+    - Erro: O perímetro do quadrado é 4 vezes o lado: 36 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Um triângulo equilátero tem lado 11 cm. Qual é o seu perímetro?
+    - A) 22 cm (por que está errada: 22 cm não confere: 2 lados.)
+    - B) 55 cm (por que está errada: 55 cm não confere: 5 lados.)
+    - C) 44 cm (por que está errada: 44 cm não confere: 4 lados.)
+    - D) 33 cm  **(correta)**
+    - Acerto: Correto! 3 × 11 = 33 cm.
+    - Erro: Os 3 lados têm a mesma medida: 33 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Um terreno retangular mede 15 m por 8 m. Qual é o seu perímetro?
+    - A) 46 m  **(correta)**
+    - B) 23 m (por que está errada: 23 m não confere: meio perímetro.)
+    - C) 60 m (por que está errada: 60 m não confere: erro de conta.)
+    - D) 120 m (por que está errada: 120 m não confere: área.)
+    - Acerto: Correto! 2 × (15 + 8) = 46 m.
+    - Erro: Somando os 4 lados: 15 + 8 + 15 + 8 = 46 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Um quadrado tem perímetro 28 cm. Quanto mede cada lado?
+    - A) 4 cm (por que está errada: 4 cm não confere: erro de divisão.)
+    - B) 7 cm  **(correta)**
+    - C) 6 cm (por que está errada: 6 cm não confere: erro de divisão.)
+    - D) 14 cm (por que está errada: 14 cm não confere: dividiu por 2.)
+    - Acerto: Correto! 28 ÷ 4 = 7 cm.
+    - Erro: Dividimos o perímetro por 4 lados iguais: 7 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Um octógono regular tem lado 3 m. Qual é o perímetro?
+    - A) 18 m (por que está errada: 18 m não confere: hexágono.)
+    - B) 21 m (por que está errada: 21 m não confere: heptágono.)
+    - C) 24 m  **(correta)**
+    - D) 27 m (por que está errada: 27 m não confere: eneágono.)
+    - Acerto: Correto! 8 × 3 = 24 m.
+    - Erro: O octógono tem 8 lados: 8 × 3 = 24 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q066** (numérica, fácil, contextualizada, fonte: ia) Um retângulo tem lados 12 cm e 5 cm. Qual é o perímetro em cm?
+    - Resposta: **34**
+    - Erro previsto 17: Calculou apenas meio perímetro.
+    - Acerto: Correto! 2 × (12 + 5) = 34 cm.
+    - Erro: Somando os 4 lados: 34 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q067** (numérica, fácil, contextualizada, fonte: ia) Qual é o perímetro (em m) de um losango de lado 7 m?
+    - Resposta: **28**
+    - Erro previsto 14: Somou apenas 2 lados.
+    - Acerto: Correto! 4 × 7 = 28 m.
+    - Erro: O losango tem 4 lados iguais: 28 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Se o lado de um quadrado mede 5 cm, seu perímetro é 25 cm.
+    - Gabarito: **falso**
+    - Acerto: Correto! 25 cm² é a área; o perímetro é 4 × 5 = 20 cm.
+    - Erro: Perímetro = 4 × lado = 20 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) O perímetro de um triângulo com lados 5, 5 e 8 é 18.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 5 + 5 + 8 = 18.
+    - Erro: Somando os 3 lados obtemos 18.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Um jardim em forma de trapézio tem lados 10 m, 6 m, 5 m e 5 m. Qual é o perímetro?
+    - A) 20 m (por que está errada: 20 m não confere: faltou um lado.)
+    - B) 21 m (por que está errada: Faltou um lado de 5 m.)
+    - C) 30 m (por que está errada: 30 m não confere: erro de soma.)
+    - D) 26 m  **(correta)**
+    - Acerto: Correto! 10 + 6 + 5 + 5 = 26 m.
+    - Erro: Somando os 4 lados: 26 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q071** (múltipla escolha, média, contextualizada, fonte: ia) Na malha (lado 1 m), um polígono em forma de "L" tem vértices indicados. Qual é o seu perímetro?
+    - Figura: malha_quadriculada
+    - A) 16 m  **(correta)**
+    - B) 14 m (por que está errada: Faltaram segmentos.)
+    - C) 12 m (por que está errada: Faltaram segmentos.)
+    - D) 18 m (por que está errada: 18 m não confere: contou a mais.)
+    - Acerto: Correto! Percorrendo o contorno: 4 + 4 + 2 + 2 + 2 + 2 = 16 m.
+    - Erro: Somando cada lado externo do polígono L obtemos 16 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q072** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra as medidas de um terreno retangular. Se o dono der 3 voltas de arame farpado, quantos metros de arame usará?
+    - Figura: tabela
+    - A) 50 m (por que está errada: 50 m não confere: meio perímetro.)
+    - B) 300 m  **(correta)**
+    - C) 150 m (por que está errada: Erro de multiplicação.)
+    - D) 100 m (por que está errada: 100 m não confere: 1 volta.)
+    - Acerto: Correto! Perímetro = 2 × (30 + 20) = 100 m; 3 voltas = 3 × 100 = 300 m.
+    - Erro: Multiplicando o perímetro (100 m) por 3 voltas: 300 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q073** (múltipla escolha, média, contextualizada, fonte: ia) Um círculo tem raio 5 cm (usando π ≈ 3,14 da tabela). Qual é o comprimento da circunferência (C = 2πr)?
+    - Figura: tabela
+    - A) 15,7 cm (por que está errada: Esqueceu de multiplicar por 2.)
+    - B) 62,8 cm (por que está errada: Dobrou a resposta.)
+    - C) 31,4 cm  **(correta)**
+    - D) 78,5 cm (por que está errada: 78,5 cm não confere: calculou a área.)
+    - Acerto: Correto! C = 2 × 3,14 × 5 = 31,4 cm.
+    - Erro: Aplicando C = 2πr: 2 × 3,14 × 5 = 31,4 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q074** (numérica, média, contextualizada, fonte: ia) Um retângulo tem perímetro 40 cm e comprimento 12 cm (tabela). Qual é a sua largura em cm?
+    - Figura: tabela
+    - Resposta: **8**
+    - Erro previsto 28: Subtraindo 12 de 40 sem dividir.
+    - Acerto: Correto! Meio perímetro = 20 cm; 20 − 12 = 8 cm.
+    - Erro: 2 × (12 + L) = 40 ⇒ 12 + L = 20 ⇒ L = 8 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q075** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico mostra o perímetro de três polígonos regulares de lado 5 cm. Qual polígono tem perímetro 30 cm?
+    - Figura: grafico_colunas
+    - A) Quadrado (por que está errada: Quadrado não confere: 4 × 5 = 20 cm.)
+    - B) Pentágono (por que está errada: Pentágono não confere: 5 × 5 = 25 cm.)
+    - C) Heptágono (por que está errada: Heptágono não confere: 7 × 5 = 35 cm.)
+    - D) Hexágono  **(correta)**
+    - Acerto: Correto! 30 ÷ 5 = 6 lados (hexágono).
+    - Erro: O hexágono tem 6 lados de 5 cm: 30 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) Dobrando o lado do quadrado da malha (de 2 para 4), o seu perímetro também dobra (de 8 para 16).
+    - Figura: malha_quadriculada
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 4 × 2 = 8 e 4 × 4 = 16.
+    - Erro: O perímetro é diretamente proporcional ao lado.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela traz o comprimento e largura de um pôster. Uma moldura custa R$ 10 por metro. Quanto custará emoldurar todo o pôster?
+    - Figura: tabela
+    - A) R$ 40  **(correta)**
+    - B) R$ 30 (por que está errada: R$ 30 não confere: erro de soma.)
+    - C) R$ 20 (por que está errada: Apenas meio perímetro.)
+    - D) R$ 50 (por que está errada: R$ 50 não confere: erro de conta.)
+    - Acerto: Correto! P = 2 × (1,2 + 0,8) = 4 m; 4 × R$ 10 = R$ 40.
+    - Erro: Perímetro de 4 m multiplicado por R$ 10/m = R$ 40.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q078** (numérica, média, contextualizada, fonte: ia) Qual é o perímetro (em cm) de um triângulo retângulo de catetos 3 cm e 4 cm e hipotenusa 5 cm na malha?
+    - Figura: malha_quadriculada
+    - Resposta: **12**
+    - Erro previsto 6: Calculou a área (3 × 4 ÷ 2).
+    - Acerto: Correto! 3 + 4 + 5 = 12 cm.
+    - Erro: Somando os 3 lados: 3 + 4 + 5 = 12 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q079** (múltipla escolha, média, contextualizada, fonte: ia) Um ciclista deu 5 voltas em uma pista retangular de 200 m por 100 m (tabela). Qual distância total ele percorreu?
+    - Figura: tabela
+    - A) 1,5 km (por que está errada: Erro no perímetro.)
+    - B) 3 km  **(correta)**
+    - C) 2 km (por que está errada: 2 km não confere: erro de conta.)
+    - D) 3,5 km (por que está errada: 3,5 km não confere: erro de conta.)
+    - Acerto: Correto! P = 2 × (200 + 100) = 600 m; 5 × 600 = 3 000 m = 3 km.
+    - Erro: 5 voltas de 600 m somam 3 000 m (3 km).
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma pista circular tem diâmetro 20 m (tabela). Usando π = 3,14, qual é o comprimento de 2 voltas completas?
+    - Figura: tabela
+    - A) 62,8 m (por que está errada: 62,8 m não confere: apenas 1 volta.)
+    - B) 251,2 m (por que está errada: Usou diâmetro como raio.)
+    - C) 125,6 m  **(correta)**
+    - D) 314 m (por que está errada: 314 m não confere: área.)
+    - Acerto: Correto! C = πd = 3,14 × 20 = 62,8 m; 2 voltas = 125,6 m.
+    - Erro: Cada volta tem 62,8 m; logo 2 voltas = 125,6 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Na malha (lado 1 u), o retângulo A (5 × 3) teve um recorte quadrado (1 × 1) removido no canto superior direito. Qual é o perímetro da nova figura?
+    - Figura: malha_quadriculada
+    - A) 14 u (por que está errada: Subtraiu 2 u do perímetro sem perceber que o recorte cria 2 lados internos.)
+    - B) 15 u (por que está errada: 15 u não confere: erro de contagem.)
+    - C) 18 u (por que está errada: 18 u não confere: somou a mais.)
+    - D) 16 u  **(correta)**
+    - Acerto: Correto! Recortar um canto de retângulo mantém o mesmo perímetro: 2 × (5 + 3) = 16 u.
+    - Erro: Os lados que saíram são compensados exatamente pelos 2 novos lados internos: 16 u.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q082** (numérica, difícil, contextualizada, fonte: ia) Um terreno retangular tem comprimento igual ao triplo da largura e perímetro 80 m (tabela). Qual é a largura em metros?
+    - Figura: tabela
+    - Resposta: **10**
+    - Erro previsto 20: Dividiu 80 por 4 esquecendo o dobro.
+    - Acerto: Correto! 2 × (L + 3L) = 8L = 80 ⇒ L = 10 m.
+    - Erro: Largura = 10 m e comprimento = 30 m (P = 2 × 40 = 80 m).
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Dois quadrados idênticos de lado 4 cm são colados lado a lado formando um retângulo (malha). Qual é o perímetro do retângulo formado?
+    - Figura: malha_quadriculada
+    - A) 24 cm  **(correta)**
+    - B) 20 cm (por que está errada: 20 cm não confere: erro de soma.)
+    - C) 16 cm (por que está errada: Apenas 1 quadrado.)
+    - D) 32 cm (por que está errada: Somou 2 perímetros inteiros sem descontar os lados colados.)
+    - Acerto: Correto! O retângulo mede 8 cm × 4 cm; P = 2 × (8 + 4) = 24 cm.
+    - Erro: Ao unir os quadrados, 2 lados internos deixam de ser borda: 32 − 8 = 24 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q084** (numérica, difícil, contextualizada, fonte: ia) Um pátio tem formato de triângulo isósceles com base 10 m e perímetro 34 m (tabela). Quanto mede cada um dos dois lados iguais?
+    - Figura: tabela
+    - Resposta: **12**
+    - Erro previsto 24: Esqueceu de dividir por 2.
+    - Acerto: Correto! 34 − 10 = 24; 24 ÷ 2 = 12 m.
+    - Erro: Cada lado congruente mede (34 − 10) ÷ 2 = 12 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.2_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Um quadrado de lado 6 cm e um retângulo de lados 8 cm e 4 cm (tabela) possuem exatamente o mesmo perímetro.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Quadrado: 4 × 6 = 24 cm. Retângulo: 2 × (8 + 4) = 24 cm.
+    - Erro: Ambos os polígonos têm perímetro igual a 24 cm.
+    - Obs.: ____________________
+
 ### 9M2.3: Área
 
-15 questões (5 fáceis, 6 médias, 4 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9M2.3_l01: Área de figuras planas
 
@@ -10080,9 +17343,315 @@ Obs.: ____________________
     - Erro: A afirmação é falsa: dobrar o lado multiplica a área por 4 (2² = 4).
     - Obs.: ____________________
 
+- [ ] **9M2.3_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha de lado 1 cm, qual é a área do retângulo R?
+    - Figura: malha_quadriculada
+    - A) 8 cm²  **(correta)**
+    - B) 6 cm² (por que está errada: 6 cm² não confere: erro de contagem.)
+    - C) 10 cm² (por que está errada: Erro de multiplicação.)
+    - D) 12 cm² (por que está errada: Calculou o perímetro.)
+    - Acerto: Correto! A = 4 × 2 = 8 cm².
+    - Erro: Multiplicando base (4) pela altura (2): 8 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha (lado 1 m), qual é a área do quadrado Q?
+    - Figura: malha_quadriculada
+    - A) 6 m² (por que está errada: Erro de multiplicação.)
+    - B) 9 m²  **(correta)**
+    - C) 12 m² (por que está errada: Calculou o perímetro.)
+    - D) 16 m² (por que está errada: 16 m² não confere: usou lado 4.)
+    - Acerto: Correto! A = 3 × 3 = 9 m².
+    - Erro: Área do quadrado = lado × lado = 9 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela traz base e altura de um triângulo. Qual é a sua área?
+    - Figura: tabela
+    - A) 30 cm² (por que está errada: Esqueceu de dividir por 2.)
+    - B) 20 cm² (por que está errada: 20 cm² não confere: erro de divisão.)
+    - C) 15 cm²  **(correta)**
+    - D) 40 cm² (por que está errada: 40 cm² não confere: erro de cálculo.)
+    - Acerto: Correto! A = (6 × 5) ÷ 2 = 15 cm².
+    - Erro: Área do triângulo = (base × altura) ÷ 2 = 15 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha de lado 1 u, qual é a área do triângulo T?
+    - Figura: malha_quadriculada
+    - A) 3 u² (por que está errada: 3 u² não confere: dividiu por 4.)
+    - B) 12 u² (por que está errada: Esqueceu de dividir por 2.)
+    - C) 9 u² (por que está errada: 9 u² não confere: erro de cálculo.)
+    - D) 6 u²  **(correta)**
+    - Acerto: Correto! A = (4 × 3) ÷ 2 = 6 u².
+    - Erro: Base 4 e altura 3: (4 × 3) ÷ 2 = 6 u².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra as áreas (em m²) de três cômodos. Qual é a área total?
+    - Figura: grafico_colunas
+    - A) 50 m²  **(correta)**
+    - B) 46 m² (por que está errada: 46 m² não confere: soma menor.)
+    - C) 42 m² (por que está errada: 42 m² não confere: soma menor.)
+    - D) 54 m² (por que está errada: 54 m² não confere: soma maior.)
+    - Acerto: Correto! 20 + 18 + 12 = 50 m².
+    - Erro: Somando as três colunas: 20 + 18 + 12 = 50 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q056** (numérica, fácil, contextualizada, fonte: ia) A tabela indica as diagonais de um losango. Qual é a área em cm²? (A = D × d ÷ 2)
+    - Figura: tabela
+    - Resposta: **24**
+    - Erro previsto 48: Esqueceu de dividir por 2.
+    - Acerto: Correto! A = (8 × 6) ÷ 2 = 24 cm².
+    - Erro: Multiplicando as diagonais e dividindo por 2: 24 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q057** (numérica, fácil, contextualizada, fonte: ia) Na malha (lado 1 cm), qual é a área do paralelogramo P de base 4 e altura 2?
+    - Figura: malha_quadriculada
+    - Resposta: **8**
+    - Erro previsto 6: Somou 4 + 2.
+    - Acerto: Correto! A = base × altura = 4 × 2 = 8 cm².
+    - Erro: Área do paralelogramo = 4 × 2 = 8 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Um quadrado de lado 5 cm (tabela) tem área de 25 cm².
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 5 × 5 = 25 cm².
+    - Erro: A área do quadrado é lado²: 25 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A área do retângulo da malha (5 × 1) é igual a 12 unidades quadradas.
+    - Figura: malha_quadriculada
+    - Gabarito: **falso**
+    - Acerto: Correto! 12 é o perímetro; a área é 5 × 1 = 5 u².
+    - Erro: Área = base × altura = 5 u².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra base maior, base menor e altura de um trapézio. Qual é a sua área?
+    - Figura: tabela
+    - A) 15 m² (por que está errada: 15 m² não confere: erro de soma.)
+    - B) 20 m²  **(correta)**
+    - C) 25 m² (por que está errada: 25 m² não confere: erro de cálculo.)
+    - D) 40 m² (por que está errada: Esqueceu de dividir por 2.)
+    - Acerto: Correto! A = (6 + 4) × 4 ÷ 2 = 20 m².
+    - Erro: Somando as bases (10), multiplicando pela altura (4) e dividindo por 2: 20 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a área de um quadrado de lado 8 m?
+    - A) 16 m² (por que está errada: 16 m² não confere: 2 × 8.)
+    - B) 32 m² (por que está errada: 32 m² não confere: perímetro.)
+    - C) 64 m²  **(correta)**
+    - D) 80 m² (por que está errada: 80 m² não confere: erro de conta.)
+    - Acerto: Correto! 8 × 8 = 64 m².
+    - Erro: Área do quadrado = lado² = 64 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma sala retangular mede 7 m por 4 m. Qual é a sua área?
+    - A) 11 m² (por que está errada: 11 m² não confere: somou.)
+    - B) 22 m² (por que está errada: 22 m² não confere: perímetro.)
+    - C) 32 m² (por que está errada: 32 m² não confere: erro de tabuada.)
+    - D) 28 m²  **(correta)**
+    - Acerto: Correto! 7 × 4 = 28 m².
+    - Erro: A resposta correta é 28 m² (7 × 4 = 28 m²).
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Um triângulo tem base 10 cm e altura 6 cm. Qual é a sua área?
+    - A) 30 cm²  **(correta)**
+    - B) 16 cm² (por que está errada: 16 cm² não confere: somou.)
+    - C) 40 cm² (por que está errada: 40 cm² não confere: erro de conta.)
+    - D) 60 cm² (por que está errada: Não dividiu por 2.)
+    - Acerto: Correto! (10 × 6) ÷ 2 = 30 cm².
+    - Erro: Base × altura ÷ 2 = 30 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Um quadrado tem área 49 cm². Quanto mede o lado?
+    - A) 6 cm (por que está errada: 6 cm não confere: 6² = 36.)
+    - B) 7 cm  **(correta)**
+    - C) 8 cm (por que está errada: 8 cm não confere: 8² = 64.)
+    - D) 12,25 cm (por que está errada: 12,25 cm não confere: dividiu por 4.)
+    - Acerto: Correto! √49 = 7 cm.
+    - Erro: Como 7 × 7 = 49, o lado mede 7 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Um paralelogramo tem base 9 m e altura 5 m. Qual é a área?
+    - A) 14 m² (por que está errada: 14 m² não confere: somou.)
+    - B) 22,5 m² (por que está errada: 22,5 m² não confere: dividiu por 2.)
+    - C) 45 m²  **(correta)**
+    - D) 28 m² (por que está errada: 28 m² não confere: perímetro.)
+    - Acerto: Correto! 9 × 5 = 45 m².
+    - Erro: Área do paralelogramo = base × altura = 45 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q066** (numérica, fácil, contextualizada, fonte: ia) Um retângulo tem área 36 m² e largura 4 m. Qual é o comprimento em metros?
+    - Resposta: **9**
+    - Erro previsto 32: Subtraindo em vez de dividir.
+    - Acerto: Correto! 36 ÷ 4 = 9 m.
+    - Erro: Comprimento = Área ÷ largura = 9 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q067** (numérica, fácil, contextualizada, fonte: ia) Qual é a área (em cm²) de um losango de diagonais 10 cm e 4 cm?
+    - Resposta: **20**
+    - Erro previsto 40: Esqueceu de dividir por 2.
+    - Acerto: Correto! (10 × 4) ÷ 2 = 20 cm².
+    - Erro: Área = (D × d) ÷ 2 = 20 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A área de um triângulo de base 8 cm e altura 4 cm é 32 cm².
+    - Gabarito: **falso**
+    - Acerto: Correto! Faltou dividir por 2: (8 × 4) ÷ 2 = 16 cm².
+    - Erro: Área do triângulo = 16 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Dois retângulos de 4 × 3 e 6 × 2 possuem a mesma área (12).
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 4 × 3 = 12 e 6 × 2 = 12.
+    - Erro: Ambos têm área igual a 12.
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a área de um trapézio com bases 8 cm e 2 cm e altura 6 cm?
+    - A) 24 cm² (por que está errada: 24 cm² não confere: erro de cálculo.)
+    - B) 60 cm² (por que está errada: Não dividiu por 2.)
+    - C) 48 cm² (por que está errada: 48 cm² não confere: erro de cálculo.)
+    - D) 30 cm²  **(correta)**
+    - Acerto: Correto! (8 + 2) × 6 ÷ 2 = 30 cm².
+    - Erro: A resposta correta é 30 cm² ((8 + 2) × 6 ÷ 2 = 30 cm²).
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q071** (múltipla escolha, média, contextualizada, fonte: ia) Na malha (lado 1 m), qual é a área do polígono em forma de "L"?
+    - Figura: malha_quadriculada
+    - A) 12 m²  **(correta)**
+    - B) 10 m² (por que está errada: 10 m² não confere: faltaram 2 m².)
+    - C) 8 m² (por que está errada: Contou menos quadradinhos.)
+    - D) 14 m² (por que está errada: 14 m² não confere: contou a mais.)
+    - Acerto: Correto! Dividindo em dois retângulos: (4 × 2) + (2 × 2) = 8 + 4 = 12 m².
+    - Erro: Ou subtraindo do quadrado 4 × 4 o recorte 2 × 2: 16 − 4 = 12 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q072** (múltipla escolha, média, contextualizada, fonte: ia) Um círculo tem raio 4 cm (tabela). Usando π = 3,14, qual é a área do círculo (A = πr²)?
+    - Figura: tabela
+    - A) 12,56 cm² (por que está errada: Usou r em vez de r².)
+    - B) 50,24 cm²  **(correta)**
+    - C) 25,12 cm² (por que está errada: Calculou o comprimento (2πr).)
+    - D) 64 cm² (por que está errada: Arredondou π para 4.)
+    - Acerto: Correto! A = 3,14 × 4² = 3,14 × 16 = 50,24 cm².
+    - Erro: Elevamos o raio ao quadrado (16) e multiplicamos por 3,14: 50,24 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q073** (múltipla escolha, média, contextualizada, fonte: ia) Uma parede retangular de 5 m × 3 m tem uma janela de 2 m × 1 m (tabela). Qual é a área a ser pintada?
+    - Figura: tabela
+    - A) 12 m² (por que está errada: Subtraiu 3 em vez de 2.)
+    - B) 15 m² (por que está errada: Não descontou a janela.)
+    - C) 13 m²  **(correta)**
+    - D) 17 m² (por que está errada: Somou em vez de subtrair.)
+    - Acerto: Correto! Parede = 15 m²; janela = 2 m²; área = 15 − 2 = 13 m².
+    - Erro: Subtraímos a área da janela (2 m²) da parede (15 m²): 13 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q074** (numérica, média, contextualizada, fonte: ia) Um piso de 4 m × 3 m (tabela) será coberto por ladrilhos quadrados de área 0,25 m². Quantos ladrilhos são necessários?
+    - Figura: tabela
+    - Resposta: **48**
+    - Erro previsto 12: Respondeu apenas a área do piso.
+    - Acerto: Correto! Área = 12 m²; 12 ÷ 0,25 = 48 ladrilhos.
+    - Erro: Cada metro quadrado leva 4 ladrilhos: 12 × 4 = 48.
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q075** (múltipla escolha, média, contextualizada, fonte: ia) Se dobrarmos o lado do quadrado da malha (de 2 para 4), a área será multiplicada por:
+    - Figura: malha_quadriculada
+    - A) 2 (por que está errada: O perímetro dobra, mas a área quadruplica.)
+    - B) 3 (por que está errada: Erro de proporção.)
+    - C) 8 (por que está errada: Volume multiplica por 8.)
+    - D) 4  **(correta)**
+    - Acerto: Correto! De 2² = 4 para 4² = 16: multiplicada por 4.
+    - Erro: Em figuras semelhantes, a área varia com o quadrado da razão: 2² = 4.
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) Um setor de 25% de um círculo de área 80 cm² (gráfico) tem área exata de 20 cm².
+    - Figura: grafico_setores
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 25% de 80 = 80 ÷ 4 = 20 cm².
+    - Erro: A afirmação é verdadeiro (25% de 80 = 80 ÷ 4 = 20 cm²).
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q077** (múltipla escolha, média, contextualizada, fonte: ia) Um triângulo tem área 24 cm² e base 8 cm (tabela). Qual é a sua altura?
+    - Figura: tabela
+    - A) 6 cm  **(correta)**
+    - B) 4 cm (por que está errada: 4 cm não confere: erro de conta.)
+    - C) 3 cm (por que está errada: Esqueceu de multiplicar a área por 2.)
+    - D) 8 cm (por que está errada: 8 cm não confere: erro de conta.)
+    - Acerto: Correto! h = (2 × 24) ÷ 8 = 48 ÷ 8 = 6 cm.
+    - Erro: De (8 × h) ÷ 2 = 24, obtemos h = 6 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q078** (numérica, média, contextualizada, fonte: ia) Qual é a área (em u²) do retângulo recortado A (5 × 3 menos 1 × 1) na malha?
+    - Figura: malha_quadriculada
+    - Resposta: **14**
+    - Erro previsto 15: Não descontou o recorte.
+    - Acerto: Correto! 15 − 1 = 14 u².
+    - Erro: Subtraindo 1 quadradinho do retângulo 5 × 3: 14 u².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q079** (múltipla escolha, média, contextualizada, fonte: ia) Uma quadra mede 30 m × 20 m (tabela). Pintar cada m² custa R$ 8. Qual é o custo total?
+    - Figura: tabela
+    - A) R$ 400 (por que está errada: R$ 400 não confere: usou perímetro.)
+    - B) R$ 4 800  **(correta)**
+    - C) R$ 600 (por que está errada: Não multiplicou pelo preço.)
+    - D) R$ 6 000 (por que está errada: R$ 6 000 não confere: erro de conta.)
+    - Acerto: Correto! Área = 600 m²; 600 × 8 = R$ 4 800.
+    - Erro: Multiplicando a área (600 m²) por R$ 8: R$ 4 800.
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela traz dois círculos concêntricos (coroa circular): raio externo R = 5 m e interno r = 3 m. Usando π = 3,14, qual é a área da coroa?
+    - Figura: tabela
+    - A) 12,56 m² (por que está errada: Calculou π(R − r)².)
+    - B) 28,26 m² (por que está errada: Área do círculo menor.)
+    - C) 50,24 m²  **(correta)**
+    - D) 78,50 m² (por que está errada: Área do círculo maior.)
+    - Acerto: Correto! A = π(R² − r²) = 3,14 × (25 − 9) = 3,14 × 16 = 50,24 m².
+    - Erro: 78,50 − 28,26 = 50,24 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Na malha (lado 1 u), o quadrado inclinado tem vértices em (1,0), (3,1), (2,3) e (0,2). Qual é a sua área?
+    - Figura: malha_quadriculada
+    - A) 4 u² (por que está errada: Subestimou a área.)
+    - B) 9 u² (por que está errada: Área do quadrado envolvente 3 × 3.)
+    - C) 6 u² (por que está errada: 6 u² não confere: superestimou.)
+    - D) 5 u²  **(correta)**
+    - Acerto: Correto! Envolvemos em um quadrado 3 × 3 (área 9) e tiramos 4 triângulos de área 1 cada: 9 − 4 = 5 u².
+    - Erro: Pelo teorema de Pitágoras, o lado é √(2² + 1²) = √5; logo a área é (√5)² = 5 u².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q082** (numérica, difícil, contextualizada, fonte: ia) Um trapézio tem área 60 m², altura 6 m e base maior 12 m (tabela). Quanto mede a base menor em metros?
+    - Figura: tabela
+    - Resposta: **8**
+    - Erro previsto 10: Esqueceu de subtrair a base maior corretamente.
+    - Acerto: Correto! (12 + b) × 6 ÷ 2 = 60 ⇒ 12 + b = 20 ⇒ b = 8 m.
+    - Erro: 2 × 60 ÷ 6 = 20; 20 − 12 = 8 m.
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Um jardim retangular de 10 m × 6 m terá uma calçada de 1 m de largura em toda a volta externa (tabela). Qual é a área apenas da calçada?
+    - Figura: tabela
+    - A) 36 m²  **(correta)**
+    - B) 32 m² (por que está errada: Esqueceu os 4 cantos.)
+    - C) 40 m² (por que está errada: 40 m² não confere: erro de conta.)
+    - D) 96 m² (por que está errada: 96 m² não confere: área total.)
+    - Acerto: Correto! Total com calçada: 12 × 8 = 96 m². Calçada = 96 − 60 = 36 m².
+    - Erro: As dimensões aumentam 2 m em cada direção (1 m de cada lado): 96 − 60 = 36 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q084** (numérica, difícil, contextualizada, fonte: ia) A área de um semicírculo de raio 6 m (usando π = 3,14 na tabela) é igual a quantos m²?
+    - Figura: tabela
+    - Resposta: **56,52** (forma pedida: decimal)
+    - Erro previsto 113,04: Calculou o círculo inteiro.
+    - Acerto: Correto! (3,14 × 6²) ÷ 2 = 113,04 ÷ 2 = 56,52 m².
+    - Erro: Metade da área do círculo de raio 6: 56,52 m².
+    - Obs.: ____________________
+
+- [ ] **9M2.3_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Se o raio de um círculo for triplicado (tabela), sua área será multiplicada por 9.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 3² = 9.
+    - Erro: A área depende de r², portanto triplicar o raio multiplica a área por 9.
+    - Obs.: ____________________
+
 ### 9G1.7: Reconhecer polígonos semelhantes
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+48 questões (25 fáceis, 13 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.7_l01: Reconhecer polígonos semelhantes
 
@@ -10247,9 +17816,284 @@ Obs.: ____________________
     - Erro: A resposta certa é I e II.
     - Obs.: ____________________
 
+- [ ] **9G1.7_q051** (numérica, fácil, fonte: ia) Dois triângulos são semelhantes com razão de semelhança k = 2. Se um lado do menor mede 3 cm, quanto mede o lado correspondente do maior?
+    - Figura: semelhantes
+    - Resposta: **6**
+    - Erro previsto 5: Somou 2 em vez de multiplicar.
+    - Acerto: Correto! 3 × 2 = 6 cm.
+    - Erro: A resposta correta é 6. 3 × 2 = 6 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q052** (verdadeiro ou falso, fácil, fonte: ia) Dois polígonos semelhantes têm os ângulos correspondentes iguais (congruentes).
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Semelhança preserva ângulos e multiplica lados por uma mesma razão.
+    - Erro: Forma igual, tamanho proporcional.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q053** (múltipla escolha, fácil, fonte: ia) Qual é o caso de semelhança que exige apenas dois ângulos correspondentes congruentes?
+    - A) AA  **(correta)**
+    - B) LLL (por que está errada: LLL não confere: lLL usa os 3 lados.)
+    - C) LAL (por que está errada: LAL usa 2 lados e o ângulo entre eles.)
+    - D) ALA (por que está errada: ALA é caso de congruência.)
+    - Acerto: Exato! O caso AA (Ângulo-Ângulo) já garante semelhança em triângulos.
+    - Erro: Se dois ângulos são iguais, o terceiro também é.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q054** (numérica, fácil, fonte: ia) Qual é a razão de semelhança (maior ÷ menor) entre um lado de 12 cm e seu correspondente de 4 cm?
+    - Figura: semelhantes
+    - Resposta: **3**
+    - Erro previsto 8: Subtraiu em vez de dividir.
+    - Acerto: Certo! 12 ÷ 4 = 3.
+    - Erro: A resposta correta é 3. 12 ÷ 4 = 3.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q055** (verdadeiro ou falso, fácil, fonte: ia) Dois triângulos congruentes são sempre semelhantes com razão k = 1.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Congruência é o caso especial de semelhança em que os tamanhos são iguais.
+    - Erro: A afirmação é verdadeiro. Congruência é o caso especial de semelhança em que os tamanhos são iguais.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q056** (múltipla escolha, fácil, fonte: ia) Dois quadrados quaisquer são sempre:
+    - Figura: poligono
+    - A) congruentes (por que está errada: Só são congruentes se tiverem o mesmo lado.)
+    - B) semelhantes  **(correta)**
+    - C) diferentes em ângulos (por que está errada: Todos têm ângulos de 90°.)
+    - D) triângulos (por que está errada: triângulos não confere: são quadriláteros.)
+    - Acerto: Isso! Todos os quadrados têm a mesma forma (ângulos 90° e lados proporcionais).
+    - Erro: Polígonos regulares com mesmo número de lados são sempre semelhantes.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q057** (numérica, fácil, fonte: ia) Os lados de um triângulo medem 2, 3 e 4. Se um triângulo semelhante tem razão k = 3, qual é o seu maior lado?
+    - Resposta: **12**
+    - Erro previsto 7: Somou 3 em vez de multiplicar.
+    - Acerto: Muito bem! 4 × 3 = 12.
+    - Erro: A resposta correta é 12. 4 × 3 = 12.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q058** (múltipla escolha, fácil, fonte: ia) Qual é o perímetro do triângulo maior sabendo que o menor tem perímetro 10 cm e razão k = 2?
+    - Figura: semelhantes
+    - A) 12 cm (por que está errada: 12 cm não confere: somou 2.)
+    - B) 30 cm (por que está errada: 30 cm não confere: multiplicou por 3.)
+    - C) 20 cm  **(correta)**
+    - D) 40 cm (por que está errada: 40 é k² (isso vale para área).)
+    - Acerto: Exato! O perímetro multiplica pela mesma razão k: 10 × 2 = 20 cm.
+    - Erro: A resposta correta é 20 cm (O perímetro multiplica pela mesma razão k: 10 × 2 = 20 cm).
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q059** (verdadeiro ou falso, fácil, fonte: ia) Todos os triângulos equiláteros são semelhantes entre si.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Todos têm ângulos 60°, 60° e 60° (caso AA).
+    - Erro: Mesmos ângulos garantem semelhança.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q060** (numérica, fácil, fonte: ia) Na figura, os triângulos são semelhantes. Se AB = 4, BC = 3 e DE = 8, qual é o valor de EF?
+    - Figura: semelhantes
+    - Resposta: **6**
+    - Erro previsto 7: Somou 4 em vez de multiplicar por 2.
+    - Acerto: Correto! Razão k = 8 ÷ 4 = 2 → EF = 3 × 2 = 6.
+    - Erro: A resposta correta é 6 (Razão k = 8 ÷ 4 = 2 → EF = 3 × 2 = 6).
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q061** (múltipla escolha, fácil, fonte: ia) Duas figuras congruentes possuem:
+    - A) mesma forma e tamanhos diferentes (por que está errada: mesma forma e tamanhos diferentes não confere: isso é semelhança.)
+    - B) lados proporcionais apenas (por que está errada: Os lados são iguais, não apenas proporcionais.)
+    - C) ângulos diferentes (por que está errada: Congruentes têm ângulos iguais.)
+    - D) mesma forma e mesmo tamanho  **(correta)**
+    - Acerto: Certo! Congruentes = exatamente sobreponíveis.
+    - Erro: Mesma forma e mesmas medidas.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q062** (verdadeiro ou falso, fácil, fonte: ia) Dois retângulos quaisquer são sempre semelhantes.
+    - Gabarito: **falso**
+    - Acerto: Falso! Os lados podem não ter a mesma proporção (ex.: 1×2 e 1×10).
+    - Erro: Ângulos iguais não bastam para quadriláteros.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q063** (numérica, fácil, fonte: ia) Se um lado de 10 cm foi reduzido pela metade (k = 0,5), qual é o novo comprimento?
+    - Figura: semelhantes
+    - Resposta: **5**
+    - Erro previsto 20: Dobrou em vez de reduzir pela metade.
+    - Acerto: Isso! 10 × 0,5 = 5 cm.
+    - Erro: A resposta correta é 5. 10 × 0,5 = 5 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q064** (múltipla escolha, fácil, fonte: ia) Dois triângulos têm lados (3, 4, 5) e (6, 8, 10). Eles são semelhantes pelo caso:
+    - Figura: semelhantes
+    - A) LLL  **(correta)**
+    - B) AA (por que está errada: Não foram dados ângulos.)
+    - C) LAL (por que está errada: Foram dados os 3 lados.)
+    - D) não são semelhantes (por que está errada: As razões são todas iguais a 2.)
+    - Acerto: Muito bem! 6/3 = 8/4 = 10/5 = 2 (caso LLL).
+    - Erro: Compare a razão dos três pares de lados.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q065** (verdadeiro ou falso, fácil, fonte: ia) Na semelhança, a razão entre as áreas é igual a k².
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Se os lados dobram (k=2), a área quadruplica (k²=4).
+    - Erro: A afirmação é verdadeiro. Se os lados dobram (k=2), a área quadruplica (k²=4).
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q066** (numérica, fácil, fonte: ia) Se a razão entre os lados é k = 3, por qual número a área fica multiplicada?
+    - Resposta: **9**
+    - Erro previsto 3: 3 é a razão linear. Releia o enunciado: a resposta correta é 9.
+    - Erro previsto 6: Calculou 3×2 em vez de 3².
+    - Acerto: Exato! 3² = 9.
+    - Erro: A resposta correta é 9. 3² = 9.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q067** (múltipla escolha, fácil, fonte: ia) Todos os círculos são sempre:
+    - Figura: circunferencia
+    - A) congruentes (por que está errada: Têm raios diferentes.)
+    - B) semelhantes  **(correta)**
+    - C) quadrados (por que está errada: quadrados não confere: não são quadrados.)
+    - D) polígonos (por que está errada: polígonos não confere: não são polígonos.)
+    - Acerto: Correto! Dois círculos quaisquer diferem apenas pela escala do raio.
+    - Erro: A resposta correta é semelhantes (Dois círculos quaisquer diferem apenas pela escala do raio).
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q068** (verdadeiro ou falso, fácil, fonte: ia) Na congruência de triângulos, o caso AAA (três ângulos iguais) garante que os triângulos são congruentes.
+    - Gabarito: **falso**
+    - Acerto: Falso! AAA garante semelhança, mas os tamanhos podem ser diferentes.
+    - Erro: É preciso pelo menos um lado igual.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q069** (numérica, fácil, fonte: ia) Na figura, os dois triângulos são semelhantes. Se o menor tem ângulo de 40°, quanto mede o ângulo correspondente no maior?
+    - Figura: semelhantes
+    - Resposta: **40**
+    - Erro previsto 80: Ângulos não multiplicam pela razão de semelhança.
+    - Acerto: Certo! Ângulos correspondentes permanecem iguais (40°).
+    - Erro: Semelhança preserva ângulos.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q070** (múltipla escolha, fácil, fonte: ia) Uma maquete está na escala 1:100. Uma parede de 4 cm na maquete mede na realidade:
+    - Figura: tabela
+    - A) 40 cm (por que está errada: 4 × 100 = 400 cm = 4 m.)
+    - B) 40 m (por que está errada: Errou a conversão de cm para m.)
+    - C) 4 m  **(correta)**
+    - D) 400 m (por que está errada: 400 cm = 4 m, não 400 m.)
+    - Acerto: Isso! 4 × 100 = 400 cm = 4 metros.
+    - Erro: A resposta correta é 4 m. 4 × 100 = 400 cm = 4 metros.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q071** (numérica, média, fonte: ia) Nos triângulos semelhantes da figura, calcule o valor de x (lados 6 e 4 no menor; 9 e x no maior).
+    - Figura: semelhantes
+    - Resposta: **6**
+    - Erro previsto 7: Somou 3 em vez de usar proporção.
+    - Acerto: Perfeito! 6/9 = 4/x → 6x = 36 → x = 6.
+    - Erro: A resposta correta é 6. 6/9 = 4/x → 6x = 36 → x = 6.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q072** (múltipla escolha, média, fonte: ia) Dois triângulos semelhantes têm áreas 10 cm² e 40 cm². Qual é a razão de semelhança k (maior ÷ menor) entre os lados?
+    - Figura: semelhantes
+    - A) 16 (por que está errada: 16 não confere: incorreto.)
+    - B) 4 (por que está errada: 4 é a razão entre as áreas (k²).)
+    - C) 8 (por que está errada: 8 não confere: incorreto.)
+    - D) 2  **(correta)**
+    - Acerto: Correto! k² = 40 ÷ 10 = 4 → k = √4 = 2.
+    - Erro: Tire a raiz quadrada da razão das áreas.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q073** (numérica, média, contextualizada, fonte: ia) Um poste de 6 m projeta uma sombra de 4 m. Ao mesmo tempo, uma árvore projeta sombra de 10 m. Qual é a altura da árvore (em m)?
+    - Figura: semelhantes
+    - Resposta: **15**
+    - Erro previsto 12: Somou 6 em vez de aplicar proporção.
+    - Acerto: Exato! 6/4 = h/10 → h = 60/4 = 15 m.
+    - Erro: A resposta correta é 15. 6/4 = h/10 → h = 60/4 = 15 m.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q074** (múltipla escolha, média, fonte: ia) Qual é o perímetro do triângulo maior se os lados do menor são 3, 4 e 5 e o maior lado do triângulo semelhante é 15?
+    - Figura: semelhantes
+    - A) 36  **(correta)**
+    - B) 30 (por que está errada: 30 não confere: incorreto.)
+    - C) 24 (por que está errada: Razão k = 15/5 = 3; perímetro menor = 12.)
+    - D) 48 (por que está errada: Multiplicou por 4 em vez de 3.)
+    - Acerto: Isso! k = 15/5 = 3; perímetro = 12 × 3 = 36.
+    - Erro: Ache k = 15 ÷ 5 e multiplique pelo perímetro 12.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q075** (numérica, média, fonte: ia) Um retângulo tem área 12 cm². Um retângulo semelhante com lados 3 vezes maiores terá que área?
+    - Figura: retangulo
+    - Resposta: **108**
+    - Erro previsto 36: Multiplicou por 3 em vez de 3² = 9.
+    - Acerto: Certo! 12 × 3² = 12 × 9 = 108 cm².
+    - Erro: A resposta correta é 108. 12 × 3² = 12 × 9 = 108 cm².
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q076** (múltipla escolha, média, fonte: ia) Dois triângulos retângulos são sempre semelhantes se:
+    - Figura: semelhantes
+    - A) tiverem perímetros diferentes (por que está errada: Perímetro diferente não garante ângulos iguais.)
+    - B) tiverem um ângulo agudo igual  **(correta)**
+    - C) ambos forem escalenos (por que está errada: Podem ter ângulos distintos.)
+    - D) tiverem áreas iguais (por que está errada: Área igual não garante mesma forma.)
+    - Acerto: Muito bem! Já têm 90° em comum; mais um ângulo igual fecha o caso AA.
+    - Erro: A resposta correta é tiverem um ângulo agudo igual (Já têm 90° em comum; mais um ângulo igual fecha o caso AA).
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q077** (numérica, média, fonte: ia) Se dois triângulos semelhantes têm perímetros 18 cm e 30 cm, e um lado do menor mede 6 cm, quanto mede o correspondente no maior?
+    - Figura: semelhantes
+    - Resposta: **10**
+    - Erro previsto 18: Não aplicou a razão 30/18.
+    - Acerto: Exato! 18/30 = 6/x → x = 10 cm.
+    - Erro: A resposta correta é 10. 18/30 = 6/x → x = 10 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q078** (múltipla escolha, média, fonte: ia) A planta de um apartamento está na escala 1:50. Um quarto de 4 m de comprimento na realidade mede quanto na planta?
+    - Figura: tabela
+    - A) 4 cm (por que está errada: 4 cm não confere: 400 ÷ 50 = 8 cm.)
+    - B) 12 cm (por que está errada: 12 cm não confere: errou a divisão.)
+    - C) 8 cm  **(correta)**
+    - D) 20 cm (por que está errada: 20 cm não confere: errou a divisão.)
+    - Acerto: Correto! 400 cm ÷ 50 = 8 cm.
+    - Erro: Converta 4 m para 400 cm e divida por 50.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q079** (numérica, difícil, fonte: ia) Dois quadrados têm áreas 16 cm² e 36 cm². Qual é a razão entre o perímetro do maior e o do menor (em decimal)?
+    - Figura: tabela
+    - Resposta: **1.5** (forma pedida: decimal)
+    - Erro previsto 2.25: 2,25 é a razão entre as áreas (k²).
+    - Acerto: Excelente! Lados 4 e 6 → perímetros 16 e 24 → 24/16 = 1,5.
+    - Erro: Tire a raiz quadrada de 36/16.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q080** (múltipla escolha, difícil, fonte: ia) A razão de semelhança entre dois triângulos é 2/3. Se a área do maior é 45 cm², qual é a área do menor?
+    - Figura: semelhantes
+    - A) 15 cm² (por que está errada: 15 cm² não confere: dividiu por 3.)
+    - B) 67,5 cm² (por que está errada: Multiplicou pelo inverso.)
+    - C) 30 cm² (por que está errada: Usou k em vez de k².)
+    - D) 20 cm²  **(correta)**
+    - Acerto: Brilhante! (2/3)² = 4/9 → área menor = 45 × 4/9 = 20 cm².
+    - Erro: A resposta correta é 20 cm². (2/3)² = 4/9 → área menor = 45 × 4/9 = 20 cm².
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q081** (numérica, difícil, contextualizada, fonte: ia) Em uma maquete 1:100, a área de uma praça mede 5 cm². Qual é a área real da praça em m²?
+    - Figura: tabela
+    - Resposta: **5**
+    - Erro previsto 500: Esqueceu que 1 m² = 10.000 cm².
+    - Acerto: Perfeito! Área real = 5 × 100² = 50.000 cm² = 5 m².
+    - Erro: A resposta correta é 5. Área real = 5 × 100² = 50.000 cm² = 5 m².
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q082** (múltipla escolha, difícil, fonte: ia) Os lados de um triângulo medem 4, 6 e 8. Um triângulo semelhante tem o perímetro igual a 54. Quanto mede o seu maior lado?
+    - Figura: semelhantes
+    - A) 24  **(correta)**
+    - B) 18 (por que está errada: 18 não confere: 18 é o lado médio.)
+    - C) 12 (por que está errada: 12 não confere: 12 é o menor lado.)
+    - D) 32 (por que está errada: 32 não confere: incorreto.)
+    - Acerto: Excelente! Perímetro menor = 18; k = 54 ÷ 18 = 3; maior lado = 8 × 3 = 24.
+    - Erro: A resposta correta é 24 (Perímetro menor = 18; k = 54 ÷ 18 = 3; maior lado = 8 × 3 = 24).
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q083** (numérica, difícil, fonte: ia) A sombra de um prédio mede 8 m no mesmo instante em que uma vara de 1,5 m projeta sombra de 2 m. Qual é a altura do prédio (em m)?
+    - Figura: semelhantes
+    - Resposta: **6**
+    - Erro previsto 10.6: Inverteu a razão 2/1,5.
+    - Acerto: Muito bem! h/8 = 1,5/2 → h = 12/2 = 6 m.
+    - Erro: A resposta correta é 6 (h/8 = 1,5/2 → h = 12/2 = 6 m).
+    - Obs.: ____________________
+
 ### 9G2.5: Problemas com semelhança
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G2.5_l01: Problemas com semelhança
 
@@ -10415,9 +18259,297 @@ Obs.: ____________________
     - Erro: A resposta certa é 1 800 cm² (7 200 × 10 000 ÷ 200² = 1 800 cm²).
     - Obs.: ____________________
 
+- [ ] **9G2.5_q051** (múltipla escolha, fácil, fonte: ia) Dois triângulos são semelhantes quando têm:
+    - Figura: semelhantes
+    - A) ângulos iguais e lados proporcionais  **(correta)**
+    - B) mesmo perímetro e áreas diferentes (por que está errada: Triângulos com mesmo perímetro podem ter formatos completamente distintos.)
+    - C) mesma área e perímetros diferentes (por que está errada: Ter a mesma área não garante ângulos iguais nem proporcionalidade.)
+    - D) lados correspondentes sempre iguais (por que está errada: Lados correspondentes iguais definem congruência, não apenas semelhança.)
+    - Acerto: Correto! Semelhança preserva ângulos e mantém razão constante entre lados.
+    - Erro: A resposta correta é ângulos iguais e lados proporcionais.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q052** (verdadeiro ou falso, fácil, fonte: ia) Se dois triângulos são semelhantes com razão de semelhança k = 2, cada lado do maior mede o dobro do lado correspondente do menor.
+    - Figura: semelhantes
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! A razão k multiplica todos os comprimentos lineares.
+    - Erro: Compare os lados correspondentes.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q053** (numérica, fácil, fonte: ia) Um triângulo tem lados 3, 4 e 5. Um triângulo semelhante maior tem razão k = 3. Quanto mede o maior lado dele?
+    - Figura: semelhantes
+    - Resposta: **15**
+    - Erro previsto 8: Somou 3 em vez de multiplicar por 3.
+    - Acerto: Exato! 5 × 3 = 15.
+    - Erro: A resposta correta é 15. 5 × 3 = 15.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q054** (múltipla escolha, fácil, fonte: ia) Qual caso garante automaticamente que dois triângulos são semelhantes?
+    - A) mesma área e cor igual (por que está errada: Área e cor não garantem a mesma forma dos triângulos.)
+    - B) dois ângulos iguais (AA)  **(correta)**
+    - C) apenas um lado igual (por que está errada: Um único lado igual deixa os ângulos livres para variar.)
+    - D) apenas a mesma altura (por que está errada: Triângulos de mesma altura podem ter bases e inclinações muito diferentes.)
+    - Acerto: Certo! Pelo caso AA, se dois ângulos são iguais, o terceiro também é.
+    - Erro: A resposta correta é dois ângulos iguais (AA), pois o terceiro ângulo também coincide.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q055** (verdadeiro ou falso, fácil, fonte: ia) Todos os triângulos equiláteros são semelhantes entre si.
+    - Figura: triangulo
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Todos têm ângulos de 60°, 60° e 60° (caso AA).
+    - Erro: Verifique os ângulos internos.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q056** (numérica, fácil, contextualizada, fonte: ia) Um poste de 6 m projeta sombra de 2 m. No mesmo instante, uma vara projeta sombra de 1 m. Qual é a altura da vara (em m)?
+    - Figura: tabela
+    - Resposta: **3**
+    - Erro previsto 4: Subtraiu em vez de dividir pela razão.
+    - Acerto: Isso! A sombra caiu pela metade (2 → 1), então a altura cai pela metade (6 → 3 m).
+    - Erro: A resposta correta é 3 (A sombra caiu pela metade (2 → 1), então a altura cai pela metade (6 → 3 m)).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q057** (múltipla escolha, fácil, fonte: ia) Se o perímetro de um triângulo menor é 12 cm e a razão de semelhança para um maior é 2, o perímetro do maior é:
+    - Figura: semelhantes
+    - A) 14 cm (por que está errada: Somou 2 em vez de multiplicar.)
+    - B) 36 cm (por que está errada: 36 cm não confere: 24 × 1,5.)
+    - C) 24 cm  **(correta)**
+    - D) 48 cm (por que está errada: Multiplicou por 4 (razão de área).)
+    - Acerto: Correto! Perímetro é comprimento linear, então multiplica por k = 2.
+    - Erro: A resposta correta é 24 cm (Perímetro é comprimento linear, então multiplica por k = 2).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q058** (verdadeiro ou falso, fácil, fonte: ia) Em triângulos semelhantes, os ângulos correspondentes também dobram quando os lados dobram.
+    - Gabarito: **falso**
+    - Acerto: Falso! Os ângulos correspondentes permanecem exatamente iguais.
+    - Erro: Semelhança preserva ângulos.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q059** (numérica, fácil, fonte: ia) Dois triângulos são semelhantes. Um lado do menor mede 4 cm e o correspondente do maior mede 12 cm. Qual é a razão de semelhança (maior/menor)?
+    - Figura: semelhantes
+    - Resposta: **3**
+    - Erro previsto 8: Subtraiu 12 − 4. Releia o enunciado: a resposta correta é 3.
+    - Acerto: Exato! k = 12 ÷ 4 = 3.
+    - Erro: A resposta correta é 3 (k = 12 ÷ 4 = 3).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q060** (múltipla escolha, fácil, fonte: ia) Se a razão de semelhança entre dois triângulos é k = 1, eles são:
+    - A) inexistentes (por que está errada: Existem perfeitamente.)
+    - B) retângulos (por que está errada: Podem ter qualquer ângulo.)
+    - C) equiláteros (por que está errada: Podem ser escalenos.)
+    - D) congruentes  **(correta)**
+    - Acerto: Muito bem! Razão 1 significa lados correspondentes iguais (congruência).
+    - Erro: Pense no que ocorre quando todos os lados têm razão 1:1.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q061** (verdadeiro ou falso, fácil, fonte: ia) Uma foto ampliada na mesma proporção gera uma figura semelhante à original.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Não há distorção de ângulos nem de proporção entre largura e altura.
+    - Erro: Ampliação proporcional = semelhança.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q062** (numérica, fácil, fonte: ia) Se dois triângulos têm lados proporcionais na razão 2 e um lado do menor mede 7 cm, quanto mede o lado correspondente do maior (em cm)?
+    - Figura: semelhantes
+    - Resposta: **14**
+    - Erro previsto 9: Somou 2. Releia o enunciado: a resposta correta é 14.
+    - Acerto: Certo! 7 × 2 = 14 cm.
+    - Erro: A resposta correta é 14. 7 × 2 = 14 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q063** (múltipla escolha, fácil, fonte: ia) Os triângulos ABC e DEF são semelhantes com AB = 6 e DE = 3. Se BC = 8, quanto mede EF?
+    - Figura: semelhantes
+    - A) 4  **(correta)**
+    - B) 5 (por que está errada: Incorreta: mantendo a razão de 1/2 (DE/AB = 3/6), EF = 8 ÷ 2 = 4, não 5.)
+    - C) 16 (por que está errada: Multiplicou por 2 em vez de dividir.)
+    - D) 2 (por que está errada: 2 não confere: 8 ÷ 4 = 2.)
+    - Acerto: Exato! O triângulo DEF é metade do ABC → EF = 8 ÷ 2 = 4.
+    - Erro: A resposta correta é 4 (O triângulo DEF é metade do ABC → EF = 8 ÷ 2 = 4).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q064** (verdadeiro ou falso, fácil, fonte: ia) Todo triângulo retângulo é semelhante a qualquer outro triângulo retângulo.
+    - Gabarito: **falso**
+    - Acerto: Falso! Os dois ângulos agudos podem ser diferentes (ex.: 30°/60° vs 45°/45°).
+    - Erro: Precisa de mais um ângulo igual (AA).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q065** (numérica, fácil, contextualizada, fonte: ia) Uma maquete está em escala onde 1 cm representa 2 m. Um muro de 5 cm na maquete mede quantos metros na realidade?
+    - Figura: tabela
+    - Resposta: **10**
+    - Erro previsto 7: Somou 5 + 2. Releia o enunciado: a resposta correta é 10.
+    - Acerto: Correto! 5 × 2 = 10 m.
+    - Erro: A resposta correta é 10. 5 × 2 = 10 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q066** (múltipla escolha, fácil, fonte: ia) Se dois ângulos de um triângulo medem 40° e 60° e dois ângulos de outro medem 40° e 80°, eles são semelhantes?
+    - A) Não, pois os números escritos são diferentes (por que está errada: Incorreta: o terceiro ângulo do primeiro triângulo é 180° − 100° = 80°, então os três ângulos coincidem.)
+    - B) Sim, pois o terceiro ângulo é 80° e 60°, respectivamente  **(correta)**
+    - C) Apenas se forem equiláteros (por que está errada: Não são equiláteros.)
+    - D) Não dá para saber (por que está errada: Dá para saber pelo caso AA.)
+    - Acerto: Isso! Ambos têm ângulos 40°, 60° e 80°.
+    - Erro: A resposta correta é Sim, pois o terceiro ângulo é 80° e 60°, respectivamente (Ambos têm ângulos 40°, 60° e 80°).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q067** (verdadeiro ou falso, fácil, fonte: ia) A soma dos ângulos internos permanece 180° em triângulos semelhantes.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Isso vale para qualquer triângulo.
+    - Erro: Semelhança preserva ângulos.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q068** (numérica, fácil, fonte: ia) Em dois triângulos semelhantes com razão k = 2, se um cateto do menor mede 3 cm, quanto mede o cateto correspondente do maior?
+    - Resposta: **6**
+    - Erro previsto 5: Somou 2. Releia o enunciado: a resposta correta é 6.
+    - Acerto: Exato! 3 × 2 = 6 cm.
+    - Erro: A resposta correta é 6. 3 × 2 = 6 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q069** (múltipla escolha, fácil, fonte: ia) Qual símbolo indica que o triângulo ABC é semelhante ao triângulo DEF?
+    - A) ABC ⊥ DEF (por que está errada: ABC ⊥ DEF não confere: perpendicularidade.)
+    - B) ABC = DEF (por que está errada: ABC = DEF não confere: igualdade simples.)
+    - C) ABC ∼ DEF  **(correta)**
+    - D) ABC ∥ DEF (por que está errada: ABC ∥ DEF não confere: paralelismo.)
+    - Acerto: Certo! O til (∼) indica semelhança.
+    - Erro: Lembre da notação geométrica.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q070** (verdadeiro ou falso, fácil, fonte: ia) Se todos os lados de um triângulo forem multiplicados por 3, a sua área também multiplica por 3.
+    - Gabarito: **falso**
+    - Acerto: Falso! A área multiplica por k² = 3² = 9.
+    - Erro: Área escala com o quadrado da razão.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q071** (numérica, média, contextualizada, fonte: ia) Uma árvore projeta uma sombra de 6 m. No mesmo momento, uma pessoa de 1,8 m projeta sombra de 0,9 m. Qual é a altura da árvore (em m)?
+    - Figura: tabela
+    - Resposta: **12**
+    - Erro previsto 3: Inverteu a razão. Releia o enunciado: a resposta correta é 12.
+    - Acerto: Correto! A altura é o dobro da sombra (1,8 / 0,9 = 2) → 2 × 6 = 12 m.
+    - Erro: A resposta correta é 12 (A altura é o dobro da sombra (1,8 / 0,9 = 2) → 2 × 6 = 12 m).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q072** (múltipla escolha, média, fonte: ia) Dois triângulos são semelhantes com razão de semelhança k = 3 (maior/menor). Se a área do menor é 10 cm², a área do maior é:
+    - Figura: semelhantes
+    - A) 30 cm² (por que está errada: Multiplicou por k em vez de k².)
+    - B) 60 cm² (por que está errada: 60 cm² não confere: 30 × 2.)
+    - C) 100 cm² (por que está errada: 100 cm² não confere: k² = 9, não 10.)
+    - D) 90 cm²  **(correta)**
+    - Acerto: Isso! A₂ = k² · A₁ = 9 × 10 = 90 cm².
+    - Erro: Use razão entre áreas igual a k².
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q073** (numérica, média, fonte: ia) Em um triângulo ABC de lados 6, 8 e 10, um triângulo semelhante menor tem o lado correspondente ao 10 medindo 5. Qual é o perímetro do triângulo menor?
+    - Figura: semelhantes
+    - Resposta: **12**
+    - Erro previsto 24: 24 é o perímetro do maior.
+    - Acerto: Exato! Razão = 5/10 = 1/2. Perímetro maior = 24 → menor = 12.
+    - Erro: A resposta correta é 12 (Razão = 5/10 = 1/2. Perímetro maior = 24 → menor = 12).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q074** (múltipla escolha, média, contextualizada, fonte: ia) Um prédio projeta sombra de 15 m no mesmo instante em que um bastão de 2 m projeta sombra de 1,5 m. Qual é a altura do prédio?
+    - Figura: tabela
+    - A) 20 m  **(correta)**
+    - B) 18 m (por que está errada: 18 m não confere: 15 × 1,2 = 18.)
+    - C) 22,5 m (por que está errada: 22,5 m não confere: inverteu a razão.)
+    - D) 30 m (por que está errada: 30 m não confere: multiplicou por 2.)
+    - Acerto: Certo! h/15 = 2/1,5 → h = 30 ÷ 1,5 = 20 m.
+    - Erro: A resposta correta é 20 m (h/15 = 2/1,5 → h = 30 ÷ 1,5 = 20 m).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q075** (numérica, média, fonte: ia) A razão entre as áreas de dois triângulos semelhantes é 16. Qual é a razão de semelhança (k) entre seus lados?
+    - Figura: semelhantes
+    - Resposta: **4**
+    - Erro previsto 8: Dividiu por 2 em vez de extrair a raiz quadrada.
+    - Acerto: Muito bem! k² = 16 → k = √16 = 4.
+    - Erro: Extraia a raiz quadrada da razão de áreas.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q076** (múltipla escolha, média, fonte: ia) Uma reta paralela ao lado BC de um triângulo ABC corta AB em D e AC em E. Se AD = 4, DB = 6 e AE = 6, quanto mede EC?
+    - Figura: triangulo
+    - A) 8 (por que está errada: 8 não confere: 4/6 ≠ 6/8.)
+    - B) 9  **(correta)**
+    - C) 10 (por que está errada: 10 não confere: 4/6 ≠ 6/10.)
+    - D) 12 (por que está errada: 12 não confere: 4/6 ≠ 6/12.)
+    - Acerto: Exato! 4/6 = 6/EC → 4·EC = 36 → EC = 9.
+    - Erro: A resposta correta é 9. 4/6 = 6/EC → 4·EC = 36 → EC = 9.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q077** (numérica, média, fonte: ia) Dois triângulos semelhantes têm lados correspondentes medindo 4 cm e 10 cm. Se o perímetro do menor é 14 cm, qual é o perímetro do maior (em cm)?
+    - Figura: semelhantes
+    - Resposta: **35**
+    - Erro previsto 20: Somou 6 em vez de multiplicar por 2,5.
+    - Acerto: Correto! k = 10/4 = 2,5 → P₂ = 14 × 2,5 = 35 cm.
+    - Erro: A resposta correta é 35 (k = 10/4 = 2,5 → P₂ = 14 × 2,5 = 35 cm).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q078** (verdadeiro ou falso, média, fonte: ia) A área de um triângulo é 4 vezes a área de um triângulo semelhante menor. Então seus lados são o dobro dos lados do menor.
+    - Figura: semelhantes
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! k² = 4 → k = 2.
+    - Erro: A afirmação é verdadeiro. k² = 4 → k = 2.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q079** (múltipla escolha, média, fonte: ia) Em dois triângulos semelhantes, as alturas correspondentes medem 3 cm e 9 cm. A razão entre as áreas (maior/menor) é:
+    - Figura: semelhantes
+    - A) 3 (por que está errada: 3 é a razão linear k.)
+    - B) 6 (por que está errada: Dobrou em vez de elevar ao quadrado.)
+    - C) 9  **(correta)**
+    - D) 27 (por que está errada: 27 não confere: 27 é k³ (volume).)
+    - Acerto: Isso! k = 9/3 = 3 → razão de áreas = k² = 9.
+    - Erro: Eleve a razão k ao quadrado.
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q080** (numérica, média, contextualizada, fonte: ia) Um farol projeta uma sombra de 24 m. Ao mesmo tempo, uma estaca de 1,5 m projeta sombra de 2 m. Qual é a altura do farol (em m)?
+    - Figura: tabela
+    - Resposta: **18**
+    - Erro previsto 32: Inverteu a proporção.
+    - Acerto: Certo! h/24 = 1,5/2 → h = 12 × 1,5 = 18 m.
+    - Erro: A resposta correta é 18 (h/24 = 1,5/2 → h = 12 × 1,5 = 18 m).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q081** (numérica, difícil, fonte: ia) Em um triângulo ABC, DE é paralelo a BC (D ∈ AB, E ∈ AC). Se AD = 4, DB = 8 e BC = 18, quanto mede DE?
+    - Figura: triangulo
+    - Resposta: **6**
+    - Erro previsto 9: Usou AD/DB = 4/8 em vez de AD/AB = 4/12.
+    - Acerto: Excelente! AB = 4 + 8 = 12. Pela semelhança ΔADE ∼ ΔABC: DE/18 = 4/12 = 1/3 → DE = 6.
+    - Erro: A resposta correta é 6 (AB = 4 + 8 = 12. Pela semelhança ΔADE ∼ ΔABC: DE/18 = 4/12 = 1/3 → DE = 6).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q082** (múltipla escolha, difícil, fonte: ia) Dois triângulos semelhantes têm perímetros 20 cm e 50 cm. Se a área do menor é 16 cm², qual é a área do maior?
+    - Figura: semelhantes
+    - A) 40 cm² (por que está errada: Multiplicou por 2,5 em vez de 2,5².)
+    - B) 64 cm² (por que está errada: 64 cm² não confere: 2² × 16.)
+    - C) 160 cm² (por que está errada: 160 cm² não confere: multiplicou por 10.)
+    - D) 100 cm²  **(correta)**
+    - Acerto: Brilhante! k = 50/20 = 2,5 → k² = 6,25 → A₂ = 16 × 6,25 = 100 cm².
+    - Erro: A resposta correta é 100 cm² (k = 50/20 = 2,5 → k² = 6,25 → A₂ = 16 × 6,25 = 100 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q083** (numérica, difícil, fonte: ia) Em um triângulo retângulo, a altura relativa à hipotenusa divide-a em segmentos de 4 cm e 12 cm. Qual é o quadrado da altura (em cm²)?
+    - Figura: pitagoras
+    - Resposta: **48**
+    - Erro previsto 16: 16 é a soma dos segmentos.
+    - Acerto: Perfeito! Pela semelhança dos triângulos retângulos internos: h² = 4 × 12 = 48.
+    - Erro: A resposta correta é 48 (Pela semelhança dos triângulos retângulos internos: h² = 4 × 12 = 48).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q084** (múltipla escolha, difícil, fonte: ia) Dois triângulos semelhantes têm razão linear k = 2. Se o maior tem área 36 cm², a área do menor é:
+    - Figura: semelhantes
+    - A) 9 cm²  **(correta)**
+    - B) 12 cm² (por que está errada: 12 cm² não confere: dividiu por 3.)
+    - C) 18 cm² (por que está errada: Dividiu por 2 em vez de 4.)
+    - D) 6 cm² (por que está errada: 6 cm² não confere: 6 é √36.)
+    - Acerto: Exato! A₁ = A₂ ÷ k² = 36 ÷ 4 = 9 cm².
+    - Erro: A resposta correta é 9 cm² (A₁ = A₂ ÷ k² = 36 ÷ 4 = 9 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G2.5_q085** (numérica, difícil, fonte: ia) Um triângulo ABC de área 54 cm² é cortado por uma reta paralela à base BC que divide os lados na razão 1 : 2 (a partir de A, logo AD/AB = 1/3). Qual é a área do triângulo menor ADE (em cm²)?
+    - Figura: tabela
+    - Resposta: **6**
+    - Erro previsto 18: Dividiu por 3 em vez de 9 (k²).
+    - Acerto: Excelente! k = 1/3 → k² = 1/9 → Área(ADE) = 54 ÷ 9 = 6 cm².
+    - Erro: A resposta correta é 6 (k = 1/3 → k² = 1/9 → Área(ADE) = 54 ÷ 9 = 6 cm²).
+    - Obs.: ____________________
+
 ### 9G2.6: Teorema de Tales (paralelas e transversais)
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+45 questões (21 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G2.6_l01: Teorema de Tales (paralelas e transversais)
 
@@ -10583,9 +18715,266 @@ Obs.: ____________________
     - Erro: A resposta certa é 20 cm (PD = 12 cm, então BD = 8 + 12 = 20 cm).
     - Obs.: ____________________
 
+- [ ] **9G2.6_q051** (múltipla escolha, fácil, fonte: ia) Um feixe de três retas paralelas corta duas transversais formando os segmentos a e b na primeira e os correspondentes c e d na segunda. Qual proporção expressa corretamente o Teorema de Tales?
+    - Figura: paralelas_transversal
+    - A) a / b = c / d  **(correta)**
+    - B) a / c = d / b (por que está errada: Inverte a segunda razão; o correto seria a/c = b/d.)
+    - C) a + b = c + d (por que está errada: Somas iguais só acontecem se as transversais tiverem a mesma inclinação.)
+    - D) a · b = c · d (por que está errada: Produtos de segmentos da mesma transversal não precisam ser iguais.)
+    - Acerto: Correto! As razões entre os segmentos correspondentes nas duas transversais são iguais: a/b = c/d.
+    - Erro: A resposta correta é a / b = c / d (segmentos correspondentes são proporcionais).
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q052** (verdadeiro ou falso, fácil, fonte: ia) Para aplicar o Teorema de Tales, as retas do feixe precisam ser paralelas.
+    - Figura: paralelas_transversal
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Sem paralelismo não há proporcionalidade garantida.
+    - Erro: Verifique a hipótese do teorema.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q053** (numérica, fácil, fonte: ia) Pelo Teorema de Tales, se 2/4 = 3/x, qual é o valor de x?
+    - Figura: tabela
+    - Resposta: **6**
+    - Erro previsto 5: Somou 2 + 3. Releia o enunciado: a resposta correta é 6.
+    - Acerto: Exato! 2x = 12 → x = 6.
+    - Erro: A resposta correta é 6. 2x = 12 → x = 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q054** (múltipla escolha, fácil, fonte: ia) Na proporção a/b = c/d vinda do Teorema de Tales, vale sempre que:
+    - A) a + d = b + c (por que está errada: Soma não preserva proporção.)
+    - B) a · d = b · c  **(correta)**
+    - C) a · b = c · d (por que está errada: Produto direto não é cruzado.)
+    - D) a − b = c − d (por que está errada: Diferença não é constante.)
+    - Acerto: Certo! Propriedade fundamental das proporções: produto dos meios = produto dos extremos.
+    - Erro: A resposta correta é a · d = b · c (Propriedade fundamental das proporções: produto dos meios = produto dos extremos).
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q055** (verdadeiro ou falso, fácil, fonte: ia) Se três retas paralelas cortam uma transversal em dois segmentos iguais, qualquer outra transversal também será cortada em dois segmentos iguais.
+    - Figura: paralelas_transversal
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! A razão é 1 : 1 em qualquer transversal.
+    - Erro: A afirmação é verdadeiro. A razão é 1 : 1 em qualquer transversal.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q056** (numérica, fácil, fonte: ia) Na tabela de segmentos correspondentes de Tales, se 3/6 = 5/x, quanto vale x?
+    - Figura: tabela
+    - Resposta: **10**
+    - Erro previsto 8: Somou 3 + 5. Releia o enunciado: a resposta correta é 10.
+    - Acerto: Isso! Como 6 é o dobro de 3, x é o dobro de 5: 10.
+    - Erro: A resposta correta é 10 (Como 6 é o dobro de 3, x é o dobro de 5: 10).
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q057** (múltipla escolha, fácil, fonte: ia) Se uma transversal tem segmentos 4 e 8 e outra tem segmentos 3 e x, o valor de x é:
+    - Figura: tabela
+    - A) 5 (por que está errada: 5 não confere: 4/8 ≠ 3/5.)
+    - B) 7 (por que está errada: 7 não confere: 4/8 ≠ 3/7.)
+    - C) 6  **(correta)**
+    - D) 12 (por que está errada: 12 não confere: 12 é 4 × 3.)
+    - Acerto: Correto! 8 é o dobro de 4 → x é o dobro de 3 → x = 6.
+    - Erro: A resposta correta é 6. 8 é o dobro de 4 → x é o dobro de 3 → x = 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q058** (verdadeiro ou falso, fácil, fonte: ia) No Teorema de Tales, as duas retas transversais precisam ser paralelas entre si.
+    - Gabarito: **falso**
+    - Acerto: Falso! Elas podem ter qualquer inclinação (desde que cortem o feixe paralelo).
+    - Erro: Apenas o feixe precisa ser paralelo.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q059** (numérica, fácil, fonte: ia) Resolva a proporção de Tales: 5/10 = x/14. Quanto vale x?
+    - Figura: tabela
+    - Resposta: **7**
+    - Erro previsto 9: 14 − 5 = 9 não é proporção.
+    - Acerto: Exato! 5/10 = 1/2 → x = 14 ÷ 2 = 7.
+    - Erro: A resposta correta é 7. 5/10 = 1/2 → x = 14 ÷ 2 = 7.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q060** (múltipla escolha, fácil, fonte: ia) Um feixe paralelo corta T1 em segmentos 6 e 9 e T2 em 4 e x. Qual é o valor de x?
+    - Figura: tabela
+    - A) 5 (por que está errada: 5 não confere: 6/9 = 2/3 ≠ 4/5.)
+    - B) 8 (por que está errada: 8 não confere: 4/8 = 1/2.)
+    - C) 7 (por que está errada: 7 não confere: 4/7 ≠ 2/3.)
+    - D) 6  **(correta)**
+    - Acerto: Muito bem! 6x = 36 → x = 6.
+    - Erro: Multiplique em cruz: 6·x = 9·4.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q061** (numérica, fácil, fonte: ia) Se x/6 = 4/3, qual é o valor de x?
+    - Resposta: **8**
+    - Erro previsto 7: 6 + 1 = 7. Releia o enunciado: a resposta correta é 8.
+    - Acerto: Certo! 3x = 24 → x = 8.
+    - Erro: A resposta correta é 8. 3x = 24 → x = 8.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q062** (múltipla escolha, fácil, fonte: ia) Se 2/5 = 6/x, então x vale:
+    - Figura: tabela
+    - A) 15  **(correta)**
+    - B) 12 (por que está errada: 12 não confere: 2 × 6 = 12.)
+    - C) 10 (por que está errada: 10 não confere: 2 × 5 = 10.)
+    - D) 18 (por que está errada: 18 não confere: 3 × 6 = 18.)
+    - Acerto: Exato! 6 é 2 × 3 → x = 5 × 3 = 15.
+    - Erro: A resposta correta é 15. 6 é 2 × 3 → x = 5 × 3 = 15.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q063** (numérica, fácil, fonte: ia) Determine x sabendo que 4/x = 2/9.
+    - Resposta: **18**
+    - Erro previsto 11: Somou 2 + 9. Releia o enunciado: a resposta correta é 18.
+    - Acerto: Correto! 2x = 36 → x = 18.
+    - Erro: A resposta correta é 18. 2x = 36 → x = 18.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q064** (múltipla escolha, fácil, fonte: ia) O número mínimo de retas paralelas para formar um feixe do Teorema de Tales com dois segmentos por transversal é:
+    - A) 2 (por que está errada: 2 paralelas formam apenas 1 segmento por transversal.)
+    - B) 3  **(correta)**
+    - C) 4 (por que está errada: 4 formam 3 segmentos.)
+    - D) 5 (por que está errada: 5 formam 4 segmentos.)
+    - Acerto: Isso! Três retas paralelas determinam dois segmentos consecutivos em cada transversal.
+    - Erro: Conte os intervalos entre as retas.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q065** (numérica, fácil, fonte: ia) Qual valor de x torna verdadeira a proporção x/12 = 1/3?
+    - Resposta: **4**
+    - Erro previsto 9: 12 − 3 = 9. Releia o enunciado: a resposta correta é 4.
+    - Acerto: Exato! 3x = 12 → x = 4.
+    - Erro: A resposta correta é 4. 3x = 12 → x = 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q066** (múltipla escolha, fácil, fonte: ia) Em um triângulo, uma reta paralela à base divide um lado em segmentos de 5 e 10. Se o outro lado tem segmento superior 3, o inferior mede:
+    - Figura: triangulo
+    - A) 5 (por que está errada: 5 não confere: 5/10 ≠ 3/5.)
+    - B) 8 (por que está errada: 8 não confere: 5/10 ≠ 3/8.)
+    - C) 6  **(correta)**
+    - D) 9 (por que está errada: 9 não confere: 5/10 ≠ 3/9.)
+    - Acerto: Certo! 5/10 = 3/x → x = 6.
+    - Erro: Pelo corolário de Tales no triângulo.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q067** (numérica, média, contextualizada, fonte: ia) Dois lotes vizinhos têm fundos paralelos para a mesma avenida. Na rua de trás, as larguras são 10 m e 15 m. Na avenida da frente, o primeiro lote mede 12 m. Qual é a largura do segundo lote na avenida (em m)?
+    - Figura: tabela
+    - Resposta: **18**
+    - Erro previsto 17: Somou 5 em vez de manter a razão.
+    - Acerto: Correto! 10/15 = 12/x → 10x = 180 → x = 18 m.
+    - Erro: A resposta correta é 18. 10/15 = 12/x → 10x = 180 → x = 18 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q068** (múltipla escolha, média, fonte: ia) Pelo Teorema de Tales, se x / 4 = (x + 3) / 6, qual é o valor de x?
+    - Figura: tabela
+    - A) 4 (por que está errada: 4 não confere: 4/4 = 1 ≠ 7/6.)
+    - B) 5 (por que está errada: 5 não confere: 5/4 ≠ 8/6.)
+    - C) 8 (por que está errada: 8 não confere: 8/4 = 2 ≠ 11/6.)
+    - D) 6  **(correta)**
+    - Acerto: Isso! 6x = 4x + 12 → 2x = 12 → x = 6.
+    - Erro: A resposta correta é 6. 6x = 4x + 12 → 2x = 12 → x = 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q069** (numérica, média, fonte: ia) Uma transversal tem segmentos x e x + 2; a outra tem segmentos 6 e 9. Quanto vale x?
+    - Figura: tabela
+    - Resposta: **4**
+    - Erro previsto 6: 6 é o valor de x + 2.
+    - Acerto: Exato! 9x = 6(x + 2) → 9x = 6x + 12 → 3x = 12 → x = 4.
+    - Erro: A resposta correta é 4. 9x = 6(x + 2) → 9x = 6x + 12 → 3x = 12 → x = 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q070** (múltipla escolha, média, fonte: ia) Duas transversais são cortadas por três paralelas. Na primeira, os segmentos medem 4 e 6 (total 10). Na segunda, o comprimento total é 15. Qual é a medida do menor segmento na segunda?
+    - Figura: tabela
+    - A) 6  **(correta)**
+    - B) 5 (por que está errada: 5 não confere: 4/10 ≠ 5/15.)
+    - C) 7,5 (por que está errada: 7,5 não confere: 7,5 é metade de 15.)
+    - D) 9 (por que está errada: 9 é o maior segmento.)
+    - Acerto: Certo! 4/10 = x/15 → x = 60/10 = 6.
+    - Erro: A resposta correta é 6. 4/10 = x/15 → x = 60/10 = 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q071** (numérica, média, fonte: ia) Um segmento de comprimento 20 cm é dividido em duas partes proporcionais a 2 e 3. Quanto mede a parte maior (em cm)?
+    - Figura: fracao_barra
+    - Resposta: **12**
+    - Erro previsto 8: 8 cm é a parte menor.
+    - Acerto: Muito bem! 2 + 3 = 5 partes → 20 ÷ 5 = 4 cm/parte → maior = 3 × 4 = 12 cm.
+    - Erro: A resposta correta é 12. 2 + 3 = 5 partes → 20 ÷ 5 = 4 cm/parte → maior = 3 × 4 = 12 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q072** (múltipla escolha, média, fonte: ia) No Teorema de Tales, se (2x) / 8 = 3 / 4, qual é o valor de x?
+    - Figura: tabela
+    - A) 2 (por que está errada: 2 não confere: 4/8 = 1/2.)
+    - B) 3  **(correta)**
+    - C) 4 (por que está errada: 4 não confere: 8/8 = 1.)
+    - D) 6 (por que está errada: 6 não confere: 6 é o valor de 2x.)
+    - Acerto: Exato! 8x = 24 → x = 3.
+    - Erro: Multiplique em cruz: 4·(2x) = 8·3.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q073** (numérica, média, fonte: ia) Três retas paralelas determinam em T1 segmentos de 12 cm e 18 cm. Se em T2 o maior segmento mede 27 cm, quanto mede o menor (em cm)?
+    - Figura: tabela
+    - Resposta: **18**
+    - Erro previsto 21: Subtraiu 6 em vez de aplicar a razão.
+    - Acerto: Correto! 12/18 = x/27 → 2/3 = x/27 → x = 18 cm.
+    - Erro: A resposta correta é 18. 12/18 = x/27 → 2/3 = x/27 → x = 18 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q074** (múltipla escolha, média, fonte: ia) Na proporção (x − 1) / 3 = (x + 1) / 5, quanto vale x?
+    - Figura: tabela
+    - A) 3 (por que está errada: 3 não confere: 2/3 ≠ 4/5.)
+    - B) 5 (por que está errada: 5 não confere: 4/3 ≠ 6/5.)
+    - C) 4  **(correta)**
+    - D) 6 (por que está errada: 6 não confere: 5/3 ≠ 7/5.)
+    - Acerto: Isso! 5(x − 1) = 3(x + 1) → 5x − 5 = 3x + 3 → 2x = 8 → x = 4.
+    - Erro: A resposta correta é 4. 5(x − 1) = 3(x + 1) → 5x − 5 = 3x + 3 → 2x = 8 → x = 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q075** (numérica, média, contextualizada, fonte: ia) Em um mapa urbano, três ruas paralelas são cortadas por duas avenidas. Na avenida A, os quarteirões medem 40 m e 60 m. Na avenida B, o quarteirão menor mede 48 m. Qual é o comprimento total dos dois quarteirões na avenida B (em m)?
+    - Figura: tabela
+    - Resposta: **120**
+    - Erro previsto 72: 72 m é apenas o segundo quarteirão.
+    - Acerto: Certo! Maior = 72 m. Total = 48 + 72 = 120 m.
+    - Erro: A resposta correta é 120 (Maior = 72 m. Total = 48 + 72 = 120 m).
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q076** (numérica, difícil, fonte: ia) Pelo Teorema de Tales, se os segmentos de uma transversal medem x e 4 e os correspondentes na outra medem 9 e x (com x > 0), qual é o valor de x?
+    - Figura: tabela
+    - Resposta: **6**
+    - Erro previsto 6,5: Use média geométrica: x² = 4·9.
+    - Acerto: Excelente! x/4 = 9/x → x² = 36 → x = 6.
+    - Erro: A resposta correta é 6 (x/4 = 9/x → x² = 36 → x = 6).
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q077** (múltipla escolha, difícil, fonte: ia) Em um triângulo ABC, a bissetriz interna do ângulo A corta BC no ponto D. Se AB = 6, AC = 9 e BC = 10, quanto mede BD?
+    - Figura: triangulo
+    - A) 3 (por que está errada: 3 não confere: 3/7 ≠ 6/9.)
+    - B) 6 (por que está errada: 6 não confere: 6 é o valor de DC.)
+    - C) 5 (por que está errada: 5 não confere: 5/5 = 1 ≠ 2/3.)
+    - D) 4  **(correta)**
+    - Acerto: Brilhante! Pelo teorema da bissetriz interna: BD/6 = DC/9 → BD + DC = 10 → BD = 4 e DC = 6.
+    - Erro: A resposta correta é 4 (Pelo teorema da bissetriz interna: BD/6 = DC/9 → BD + DC = 10 → BD = 4 e DC = 6).
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q078** (numérica, difícil, fonte: ia) Quatro retas paralelas determinam em T1 segmentos de 2, 3 e 5. Se em T2 o comprimento total entre a primeira e a última paralela é 30, quanto mede o maior segmento em T2?
+    - Figura: tabela
+    - Resposta: **15**
+    - Erro previsto 10: 30 ÷ 3 = 10 não respeita a proporção 2:3:5.
+    - Acerto: Perfeito! Total em T1 = 2 + 3 + 5 = 10. Razão = 30/10 = 3 → maior = 5 × 3 = 15.
+    - Erro: Ache a razão entre os totais (30/10).
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q079** (múltipla escolha, difícil, fonte: ia) Na proporção de Tales (x + 1) / 4 = (x + 5) / 6, qual é o valor de x?
+    - Figura: tabela
+    - A) 7  **(correta)**
+    - B) 6 (por que está errada: 6 não confere: 7/4 = 1,75 ≠ 11/6.)
+    - C) 5 (por que está errada: 5 não confere: 6/4 = 1,5 ≠ 10/6.)
+    - D) 8 (por que está errada: 8 não confere: 9/4 = 2,25 ≠ 13/6.)
+    - Acerto: Exato! 6(x + 1) = 4(x + 5) → 6x + 6 = 4x + 20 → 2x = 14 → x = 7.
+    - Erro: A resposta correta é 7. 6(x + 1) = 4(x + 5) → 6x + 6 = 4x + 20 → 2x = 14 → x = 7.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q080** (numérica, difícil, fonte: ia) Três terrenos entre duas ruas paralelas têm frentes de 10 m, 15 m e 25 m para a Rua A. Se a soma das frentes para a Rua B é 100 m, quanto mede a frente do terreno do meio na Rua B (em m)?
+    - Figura: tabela
+    - Resposta: **30**
+    - Erro previsto 20: 20 m é o menor terreno.
+    - Acerto: Excelente! Total na Rua A = 50 m. Razão = 100/50 = 2 → meio = 15 × 2 = 30 m.
+    - Erro: A resposta correta é 30 (Total na Rua A = 50 m. Razão = 100/50 = 2 → meio = 15 × 2 = 30 m).
+    - Obs.: ____________________
+
 ### 9G2.4: Pitágoras e relações métricas
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+49 questões (25 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G2.4_l01: Pitágoras e relações métricas
 
@@ -10751,9 +19140,292 @@ Obs.: ____________________
     - Erro: A resposta certa é 10 cm (catetos 6 cm e 8 cm => hipotenusa = 10 cm).
     - Obs.: ____________________
 
+- [ ] **9G2.4_q051** (numérica, fácil, fonte: ia) Em um triângulo retângulo de catetos 3 cm e 4 cm, quanto mede a hipotenusa (em cm)?
+    - Figura: pitagoras
+    - Resposta: **5**
+    - Erro previsto 7: Somou os catetos sem elevar ao quadrado.
+    - Acerto: Exato! 3² + 4² = 9 + 16 = 25 → √25 = 5 cm.
+    - Erro: A resposta correta é 5. 3² + 4² = 9 + 16 = 25 → √25 = 5 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q052** (múltipla escolha, fácil, fonte: ia) No Teorema de Pitágoras, o quadrado da hipotenusa (c) é igual à:
+    - A) soma dos quadrados dos catetos  **(correta)**
+    - B) diferença dos quadrados dos catetos (por que está errada: A diferença dá o quadrado de um cateto.)
+    - C) soma dos catetos (por que está errada: Falta elevar ao quadrado.)
+    - D) metade do produto dos catetos (por que está errada: Isso é a área do triângulo retângulo.)
+    - Acerto: Correto! c² = a² + b².
+    - Erro: Lembre da relação clássica do triângulo retângulo.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q053** (verdadeiro ou falso, fácil, fonte: ia) A hipotenusa é sempre o maior lado de um triângulo retângulo.
+    - Figura: pitagoras
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Ela fica oposta ao ângulo reto de 90°.
+    - Erro: Compare com os dois catetos.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q054** (numérica, fácil, fonte: ia) Um triângulo retângulo tem catetos 6 cm e 8 cm. Quanto mede a hipotenusa (em cm)?
+    - Figura: pitagoras
+    - Resposta: **10**
+    - Erro previsto 14: Somou 6 + 8. Releia o enunciado: a resposta correta é 10.
+    - Acerto: Isso! 6² + 8² = 36 + 64 = 100 → √100 = 10 cm.
+    - Erro: A resposta correta é 10. 6² + 8² = 36 + 64 = 100 → √100 = 10 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q055** (múltipla escolha, fácil, fonte: ia) Qual trio abaixo é um terno pitagórico?
+    - Figura: pitagoras
+    - A) 2, 3 e 4 (por que está errada: 2, 3 e 4 não confere: 4 + 9 = 13 ≠ 16.)
+    - B) 5, 12 e 13  **(correta)**
+    - C) 4, 5 e 6 (por que está errada: 4, 5 e 6 não confere: 16 + 25 = 41 ≠ 36.)
+    - D) 6, 7 e 8 (por que está errada: 6, 7 e 8 não confere: 36 + 49 = 85 ≠ 64.)
+    - Acerto: Certo! 5² + 12² = 25 + 144 = 169 = 13².
+    - Erro: Verifique qual satisfaz a² + b² = c².
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q056** (verdadeiro ou falso, fácil, fonte: ia) Um triângulo de lados 3, 4 e 5 é um triângulo retângulo.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 3² + 4² = 5² (9 + 16 = 25).
+    - Erro: Teste a recíproca de Pitágoras.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q057** (numérica, fácil, fonte: ia) Em um triângulo retângulo, a hipotenusa mede 5 cm e um cateto mede 3 cm. Quanto mede o outro cateto (em cm)?
+    - Figura: pitagoras
+    - Resposta: **4**
+    - Erro previsto 2: Subtraiu 5 − 3 sem elevar ao quadrado.
+    - Acerto: Exato! b² = 25 − 9 = 16 → b = 4 cm.
+    - Erro: A resposta correta é 4 (b² = 25 − 9 = 16 → b = 4 cm).
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q058** (múltipla escolha, fácil, fonte: ia) Se os quadrados construídos sobre os catetos têm áreas 9 cm² e 16 cm², qual é a área do quadrado sobre a hipotenusa?
+    - Figura: pitagoras
+    - A) 7 cm² (por que está errada: 7 cm² não confere: subtraiu as áreas.)
+    - B) 144 cm² (por que está errada: Multiplicou as áreas.)
+    - C) 25 cm²  **(correta)**
+    - D) 5 cm² (por que está errada: 5 cm é o lado da hipotenusa, não a área.)
+    - Acerto: Correto! 9 + 16 = 25 cm².
+    - Erro: A resposta correta é 25 cm². 9 + 16 = 25 cm².
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q059** (verdadeiro ou falso, fácil, fonte: ia) O Teorema de Pitágoras pode ser aplicado em qualquer triângulo, mesmo sem ângulo de 90°.
+    - Gabarito: **falso**
+    - Acerto: Falso! Ele vale apenas para triângulos retângulos.
+    - Erro: Só há hipotenusa quando existe ângulo reto.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q060** (numérica, fácil, fonte: ia) Calcule o valor de x (hipotenusa) se os catetos medem 8 e 15.
+    - Figura: pitagoras
+    - Resposta: **17**
+    - Erro previsto 23: Somou 8 + 15. Releia o enunciado: a resposta correta é 17.
+    - Acerto: Muito bem! 64 + 225 = 289 → √289 = 17.
+    - Erro: A resposta correta é 17. 64 + 225 = 289 → √289 = 17.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma escada apoiada em uma parede vertical forma um triângulo retângulo com o chão. O pé da escada está a 6 m da parede e a parede tem 8 m de altura até o topo da escada. Qual é o comprimento da escada?
+    - Figura: pitagoras
+    - A) 9 m (por que está errada: 9 m não confere: 9² = 81 ≠ 100.)
+    - B) 14 m (por que está errada: 14 m não confere: 14 é 6 + 8.)
+    - C) 12 m (por que está errada: 12 m não confere: 12² = 144 ≠ 100.)
+    - D) 10 m  **(correta)**
+    - Acerto: Certo! √(6² + 8²) = √100 = 10 m.
+    - Erro: A resposta correta é 10 m. √(6² + 8²) = √100 = 10 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q062** (verdadeiro ou falso, fácil, fonte: ia) Dobrar os três lados de um terno pitagórico gera outro terno pitagórico.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Ex.: (3, 4, 5) × 2 = (6, 8, 10).
+    - Erro: Os triângulos continuam semelhantes.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q063** (numérica, fácil, fonte: ia) A hipotenusa mede 10 cm e um cateto mede 6 cm. Quanto mede o outro cateto?
+    - Figura: pitagoras
+    - Resposta: **8**
+    - Erro previsto 4: 10 − 6 = 4 ignora os quadrados.
+    - Acerto: Exato! √(100 − 36) = √64 = 8 cm.
+    - Erro: A resposta correta é 8. √(100 − 36) = √64 = 8 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q064** (múltipla escolha, fácil, fonte: ia) Em um triângulo retângulo com catetos a = 12 e b = 16, a hipotenusa vale:
+    - A) 20  **(correta)**
+    - B) 18 (por que está errada: 18 não confere: 18² = 324 ≠ 400.)
+    - C) 24 (por que está errada: 24 não confere: 24² = 576.)
+    - D) 28 (por que está errada: 28 não confere: 28 = 12 + 16.)
+    - Acerto: Isso! 144 + 256 = 400 → √400 = 20.
+    - Erro: Note que é o terno (3, 4, 5) multiplicado por 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q065** (numérica, fácil, fonte: ia) Qual é o quadrado da hipotenusa quando os catetos medem 5 e 12?
+    - Resposta: **169**
+    - Erro previsto 13: 13 é a hipotenusa, não o quadrado dela.
+    - Acerto: Correto! 5² + 12² = 25 + 144 = 169.
+    - Erro: A resposta correta é 169. 5² + 12² = 25 + 144 = 169.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q066** (verdadeiro ou falso, fácil, fonte: ia) Um triângulo de lados 5, 6 e 7 é retângulo.
+    - Figura: triangulo
+    - Gabarito: **falso**
+    - Acerto: Falso! 5² + 6² = 61 ≠ 49 = 7².
+    - Erro: A afirmação é falso. 5² + 6² = 61 ≠ 49 = 7².
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q067** (múltipla escolha, fácil, fonte: ia) A diagonal de um retângulo de lados 3 cm e 4 cm mede:
+    - Figura: retangulo
+    - A) 6 cm (por que está errada: 6 cm não confere: 6² = 36 ≠ 25.)
+    - B) 5 cm  **(correta)**
+    - C) 7 cm (por que está errada: 7 cm não confere: 7 = 3 + 4.)
+    - D) 12 cm (por que está errada: 12 cm não confere: 12 é a área.)
+    - Acerto: Muito bem! A diagonal é a hipotenusa: √(3² + 4²) = 5 cm.
+    - Erro: Trace a diagonal do retângulo.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q068** (numérica, fácil, fonte: ia) Em um triângulo retângulo de hipotenusa 13 e cateto 5, quanto mede o outro cateto?
+    - Resposta: **12**
+    - Erro previsto 8: 13 − 5 = 8 não usa os quadrados.
+    - Acerto: Certo! 169 − 25 = 144 → √144 = 12.
+    - Erro: A resposta correta é 12. 169 − 25 = 144 → √144 = 12.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q069** (verdadeiro ou falso, fácil, fonte: ia) Os lados 9, 12 e 15 formam um triângulo retângulo.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 81 + 144 = 225 = 15².
+    - Erro: A afirmação é verdadeiro. 81 + 144 = 225 = 15².
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q070** (múltipla escolha, fácil, fonte: ia) Se um triângulo retângulo tem catetos iguais a 1 e 1, a hipotenusa mede:
+    - A) 2 (por que está errada: 2 não confere: 2 é c², não c.)
+    - B) 1 (por que está errada: A hipotenusa é maior que o cateto.)
+    - C) √2  **(correta)**
+    - D) √3 (por que está errada: √3 não confere: 1² + 1² = 2.)
+    - Acerto: Exato! c² = 1² + 1² = 2 → c = √2.
+    - Erro: Extraia a raiz quadrada de 2.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q071** (numérica, média, contextualizada, fonte: ia) Um terreno retangular mede 9 m por 12 m. Qual é o comprimento (em metros) da cerca construída na diagonal?
+    - Figura: retangulo
+    - Resposta: **15**
+    - Erro previsto 21: Somou os lados. Releia o enunciado: a resposta correta é 15.
+    - Acerto: Correto! d = √(9² + 12²) = √(81 + 144) = √225 = 15 m.
+    - Erro: A diagonal divide o retângulo em dois triângulos retângulos.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q072** (múltipla escolha, média, contextualizada, fonte: ia) Uma pipa está presa por um fio esticado de 25 m e voa a 20 m de altura (vertical). A que distância horizontal do menino está a projeção da pipa no chão?
+    - Figura: pitagoras
+    - A) 5 m (por que está errada: 25 − 20 = 5 ignora os quadrados.)
+    - B) 12 m (por que está errada: 12² + 20² = 544 ≠ 625.)
+    - C) 18 m (por que está errada: 18² + 20² = 724 ≠ 625.)
+    - D) 15 m  **(correta)**
+    - Acerto: Isso! x² = 25² − 20² = 625 − 400 = 225 → x = 15 m.
+    - Erro: A resposta correta é 15 m (x² = 25² − 20² = 625 − 400 = 225 → x = 15 m).
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q073** (numérica, média, fonte: ia) A altura de um triângulo retângulo de catetos 6 e 8 em relação à hipotenusa (10) mede h. Quanto vale h (use vírgula)?
+    - Figura: pitagoras
+    - Resposta: **4,8** (forma pedida: decimal)
+    - Erro previsto 5: 5 é a metade da hipotenusa.
+    - Acerto: Exato! Pelo produto dos catetos: 10·h = 6·8 = 48 → h = 4,8.
+    - Erro: A resposta correta é 4,8 (Pelo produto dos catetos: 10·h = 6·8 = 48 → h = 4,8).
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q074** (múltipla escolha, média, fonte: ia) Em um triângulo isósceles de base 12 cm e lados congruentes medindo 10 cm, qual é a altura relativa à base?
+    - Figura: triangulo
+    - A) 8 cm  **(correta)**
+    - B) 6 cm (por que está errada: 6 cm é metade da base.)
+    - C) 9 cm (por que está errada: 9² + 6² = 117 ≠ 100.)
+    - D) 10 cm (por que está errada: A altura é menor que o lado.)
+    - Acerto: Certo! A altura divide a base ao meio (6 cm): h = √(10² − 6²) = 8 cm.
+    - Erro: A resposta correta é 8 cm (A altura divide a base ao meio (6 cm): h = √(10² − 6²) = 8 cm).
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q075** (numérica, média, fonte: ia) Um triângulo retângulo tem hipotenusa 25 e um cateto 7. Quanto mede o outro cateto?
+    - Figura: pitagoras
+    - Resposta: **24**
+    - Erro previsto 18: 25 − 7 = 18. Releia o enunciado: a resposta correta é 24.
+    - Acerto: Muito bem! √(625 − 49) = √576 = 24.
+    - Erro: A resposta correta é 24. √(625 − 49) = √576 = 24.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q076** (múltipla escolha, média, contextualizada, fonte: ia) Um ciclista anda 12 km para o leste e depois 5 km para o norte. Qual é a distância em linha reta até o ponto de partida?
+    - Figura: pitagoras
+    - A) 15 km (por que está errada: 15 km não confere: 15² = 225 ≠ 169.)
+    - B) 13 km  **(correta)**
+    - C) 17 km (por que está errada: 17 km não confere: 17 é a soma 12 + 5.)
+    - D) 7 km (por que está errada: 7 é a diferença 12 − 5.)
+    - Acerto: Exato! d = √(12² + 5²) = √169 = 13 km.
+    - Erro: Os deslocamentos formam um ângulo reto.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q077** (numérica, média, fonte: ia) Qual é a área (em cm²) de um triângulo retângulo cujo cateto mede 9 cm e a hipotenusa mede 15 cm?
+    - Figura: pitagoras
+    - Resposta: **54**
+    - Erro previsto 108: Esqueceu de dividir por 2 na área.
+    - Acerto: Correto! Outro cateto = √(225 − 81) = 12 cm. Área = (9 × 12) ÷ 2 = 54 cm².
+    - Erro: Ache o segundo cateto e calcule (b·h)/2.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q078** (múltipla escolha, média, fonte: ia) Em um losango cujas diagonais medem 12 cm e 16 cm, quanto mede cada lado?
+    - Figura: pitagoras
+    - A) 8 cm (por que está errada: 8 cm é metade de uma diagonal.)
+    - B) 14 cm (por que está errada: 14 cm não confere: 14 cm = 6 + 8.)
+    - C) 10 cm  **(correta)**
+    - D) 20 cm (por que está errada: 20 cm usa diagonais inteiras.)
+    - Acerto: Isso! Metades das diagonais: 6 e 8 cm → lado = √(6² + 8²) = 10 cm.
+    - Erro: As diagonais do losango se cruzam em 90° no ponto médio.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q079** (numérica, média, contextualizada, fonte: ia) Um poste vertical é sustentado por um cabo esticado de 13 m preso no chão a 5 m da base do poste. Qual é a altura do poste (em m)?
+    - Figura: pitagoras
+    - Resposta: **12**
+    - Erro previsto 8: 13 − 5 = 8 não usa Pitágoras.
+    - Acerto: Certo! h = √(13² − 5²) = √144 = 12 m.
+    - Erro: A resposta correta é 12 (h = √(13² − 5²) = √144 = 12 m).
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q080** (numérica, difícil, fonte: ia) As projeções dos catetos sobre a hipotenusa de um triângulo retângulo medem 4 e 9. Qual é a altura relativa à hipotenusa?
+    - Figura: pitagoras
+    - Resposta: **6**
+    - Erro previsto 6,5: 6,5 é a média aritmética; use média geométrica.
+    - Acerto: Excelente! h² = m·n = 4 × 9 = 36 → h = 6.
+    - Erro: A resposta correta é 6 (h² = m·n = 4 × 9 = 36 → h = 6).
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q081** (múltipla escolha, difícil, fonte: ia) Os lados de um triângulo retângulo são expressos por x, x + 1 e x + 2 (com x > 0). Qual é o perímetro desse triângulo?
+    - Figura: pitagoras
+    - A) 9 (por que está errada: 9 não confere: soma 3 + 3 + 3.)
+    - B) 18 (por que está errada: Terno 6, 8, 10 não é consecutivo.)
+    - C) 15 (por que está errada: Terno 3, 4, 5 soma 12.)
+    - D) 12  **(correta)**
+    - Acerto: Brilhante! x² + (x+1)² = (x+2)² → x² − 2x − 3 = 0 → x = 3. Lados: 3, 4, 5 → P = 12.
+    - Erro: A resposta correta é 12 (x² + (x+1)² = (x+2)² → x² − 2x − 3 = 0 → x = 3. Lados: 3, 4, 5 → P = 12).
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q082** (numérica, difícil, fonte: ia) Em um retângulo, o perímetro é 28 cm e um lado mede 6 cm. Quanto mede a diagonal desse retângulo (em cm)?
+    - Figura: retangulo
+    - Resposta: **10**
+    - Erro previsto 8: 8 cm é o outro lado, não a diagonal.
+    - Acerto: Perfeito! Outro lado = (28 − 12) ÷ 2 = 8 cm. Diagonal = √(6² + 8²) = 10 cm.
+    - Erro: Ache o outro lado pelo perímetro antes de usar Pitágoras.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q083** (múltipla escolha, difícil, fonte: ia) Um trapézio retângulo tem bases 8 cm e 14 cm e altura 8 cm. Quanto mede o lado oblíquo?
+    - Figura: pitagoras
+    - A) 10 cm  **(correta)**
+    - B) 9 cm (por que está errada: 9 cm não confere: 9² = 81 ≠ 100.)
+    - C) 11 cm (por que está errada: 11 cm não confere: 11² = 121.)
+    - D) 12 cm (por que está errada: 12 cm não confere: 12² = 144.)
+    - Acerto: Exato! Diferença das bases = 14 − 8 = 6 cm. Lado = √(6² + 8²) = 10 cm.
+    - Erro: Trace a altura formando um triângulo retângulo de catetos 6 e 8.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q084** (numérica, difícil, fonte: ia) Qual é a distância entre os pontos A(1, 2) e B(4, 6) usando o Teorema de Pitágoras?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 7: Somou Δx + Δy. Releia o enunciado: a resposta correta é 5.
+    - Acerto: Excelente! Δx = 3, Δy = 4 → d = √(3² + 4²) = 5.
+    - Erro: A resposta correta é 5 (Δx = 3, Δy = 4 → d = √(3² + 4²) = 5).
+    - Obs.: ____________________
+
 ### 9G1.8: Circunferência e círculo: elementos
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+45 questões (22 fáceis, 13 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.8_l01: Circunferência e círculo: elementos
 
@@ -10918,9 +19590,266 @@ Obs.: ____________________
     - Erro: A resposta certa é 30° (3x + 10 = 2(x + 20) => x = 30°).
     - Obs.: ____________________
 
+- [ ] **9G1.8_q051** (múltipla escolha, fácil, fonte: ia) Qual segmento liga o centro da circunferência a qualquer ponto dela?
+    - Figura: circunferencia
+    - A) raio  **(correta)**
+    - B) diâmetro (por que está errada: Diâmetro liga dois pontos passando pelo centro.)
+    - C) corda (por que está errada: Corda liga dois pontos.)
+    - D) tangente (por que está errada: Tangente é uma reta externa.)
+    - Acerto: Correto! O raio vai do centro até a borda.
+    - Erro: Observe o segmento do centro à circunferência.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q052** (numérica, fácil, fonte: ia) Se o raio de uma circunferência mede 7 cm, quanto mede o diâmetro?
+    - Resposta: **14**
+    - Erro previsto 3.5: Dividiu por 2 em vez de multiplicar.
+    - Acerto: Exato! d = 2r = 2 × 7 = 14 cm.
+    - Erro: O diâmetro é o dobro do raio.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q053** (verdadeiro ou falso, fácil, fonte: ia) O diâmetro é a maior corda de uma circunferência.
+    - Figura: circunferencia
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Ele passa pelo centro.
+    - Erro: Nenhuma corda é maior que 2r.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q054** (numérica, fácil, fonte: ia) Um diâmetro mede 20 cm. Quanto mede o raio?
+    - Resposta: **10**
+    - Erro previsto 40: Dobrou em vez de dividir por 2.
+    - Acerto: Certo! r = d ÷ 2 = 10 cm.
+    - Erro: A resposta correta é 10 (r = d ÷ 2 = 10 cm).
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q055** (múltipla escolha, fácil, fonte: ia) Qual elemento é uma reta que toca a circunferência em exatamente um ponto?
+    - Figura: circunferencia
+    - A) corda (por que está errada: Corda corta em dois pontos.)
+    - B) tangente  **(correta)**
+    - C) raio (por que está errada: Raio liga o centro à borda.)
+    - D) diâmetro (por que está errada: Diâmetro é uma corda.)
+    - Acerto: Isso! A reta tangente toca em um único ponto e é perpendicular ao raio.
+    - Erro: Veja a reta tocando apenas em um ponto.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q056** (verdadeiro ou falso, fácil, fonte: ia) O ângulo inscrito tem metade da medida do ângulo central que enxerga o mesmo arco.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! inscrito = central ÷ 2.
+    - Erro: Ex.: central 80° → inscrito 40°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q057** (numérica, fácil, fonte: ia) Se um ângulo central mede 80°, quanto mede o ângulo inscrito no mesmo arco?
+    - Figura: circunferencia
+    - Resposta: **40**
+    - Erro previsto 160: Dobrou em vez de dividir por 2.
+    - Acerto: Muito bem! 80° ÷ 2 = 40°.
+    - Erro: A resposta correta é 40. 80° ÷ 2 = 40°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q058** (múltipla escolha, fácil, fonte: ia) Qual segmento une dois pontos distintos da circunferência sem precisar passar pelo centro?
+    - Figura: circunferencia
+    - A) raio (por que está errada: Raio parte do centro.)
+    - B) tangente (por que está errada: Tangente é reta externa.)
+    - C) corda  **(correta)**
+    - D) arco (por que está errada: Arco é parte curva da circunferência.)
+    - Acerto: Exato! Toda corda liga dois pontos da circunferência.
+    - Erro: Observe a linha reta ligando dois pontos.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q059** (numérica, fácil, fonte: ia) Se um ângulo inscrito mede 35°, quanto mede o ângulo central correspondente?
+    - Figura: circunferencia
+    - Resposta: **70**
+    - Erro previsto 17.5: Dividiu em vez de multiplicar por 2.
+    - Acerto: Correto! Central = 2 × inscrito = 70°.
+    - Erro: Dobre a medida do ângulo inscrito.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q060** (múltipla escolha, fácil, fonte: ia) Uma semicircunferência corresponde a um arco de:
+    - A) 90° (por que está errada: 90° não confere: 90° é um quarto.)
+    - B) 360° (por que está errada: 360° é a volta toda.)
+    - C) 270° (por que está errada: 270° são três quartos.)
+    - D) 180°  **(correta)**
+    - Acerto: Certo! Metade de 360° é 180°.
+    - Erro: A resposta correta é 180° (Metade de 360° é 180°).
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q061** (numérica, fácil, fonte: ia) Qual é a medida (em graus) de 1/4 de circunferência?
+    - Figura: circunferencia
+    - Resposta: **90**
+    - Erro previsto 45: 360 ÷ 4 = 90. Releia o enunciado: a resposta correta é 90.
+    - Acerto: Isso! 360° ÷ 4 = 90°.
+    - Erro: A resposta correta é 90. 360° ÷ 4 = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q062** (múltipla escolha, fácil, fonte: ia) O vértice de um ângulo central fica localizado:
+    - Figura: circunferencia
+    - A) no centro da circunferência  **(correta)**
+    - B) sobre a circunferência (por que está errada: Sobre a circunferência é o ângulo inscrito.)
+    - C) fora da circunferência (por que está errada: Fora é ângulo excêntrico externo.)
+    - D) no meio de uma corda (por que está errada: no meio de uma corda não confere: incorreto.)
+    - Acerto: Muito bem! É por isso que se chama ângulo central.
+    - Erro: Observe o vértice no centro.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q063** (numérica, fácil, fonte: ia) Um ângulo central mede 120°. Qual é a medida do arco que ele determina (em graus)?
+    - Figura: circunferencia
+    - Resposta: **120**
+    - Erro previsto 60: 60° é o ângulo inscrito, não o arco.
+    - Acerto: Exato! O ângulo central tem a mesma medida em graus do arco correspondente.
+    - Erro: A resposta correta é 120 (O ângulo central tem a mesma medida em graus do arco correspondente).
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q064** (múltipla escolha, fácil, fonte: ia) A reta tangente a uma circunferência forma com o raio no ponto de tangência um ângulo de:
+    - Figura: circunferencia
+    - A) 45° (por que está errada: 45° não confere: incorreto.)
+    - B) 90°  **(correta)**
+    - C) 60° (por que está errada: 60° não confere: incorreto.)
+    - D) 180° (por que está errada: 180° não confere: não é raso.)
+    - Acerto: Correto! Raio e tangente são sempre perpendiculares (90°).
+    - Erro: A resposta correta é 90° (Raio e tangente são sempre perpendiculares (90°)).
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q065** (verdadeiro ou falso, fácil, fonte: ia) O vértice de um ângulo inscrito fica fora da circunferência.
+    - Gabarito: **falso**
+    - Acerto: Falso! O vértice fica exatamente sobre a circunferência.
+    - Erro: A afirmação é falso. O vértice fica exatamente sobre a circunferência.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q066** (numérica, fácil, fonte: ia) Se um arco mede 100°, quanto mede o ângulo inscrito que enxerga esse arco?
+    - Figura: circunferencia
+    - Resposta: **50**
+    - Erro previsto 100: 100° é o ângulo central.
+    - Acerto: Certo! 100° ÷ 2 = 50°.
+    - Erro: A resposta correta é 50. 100° ÷ 2 = 50°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q067** (múltipla escolha, fácil, fonte: ia) A parte curva da circunferência limitada por dois pontos é chamada de:
+    - A) corda (por que está errada: Corda é segmento reto.)
+    - B) raio (por que está errada: Raio é segmento reto.)
+    - C) arco  **(correta)**
+    - D) tangente (por que está errada: Tangente é reta externa.)
+    - Acerto: Isso! O arco é um pedaço da circunferência.
+    - Erro: A resposta correta é arco (O arco é um pedaço da circunferência).
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q068** (numérica, média, fonte: ia) Um ângulo central mede 110°. Quanto mede o ângulo inscrito correspondente?
+    - Figura: circunferencia
+    - Resposta: **55**
+    - Erro previsto 220: Dobrou em vez de dividir.
+    - Acerto: Perfeito! 110° ÷ 2 = 55°.
+    - Erro: A resposta correta é 55. 110° ÷ 2 = 55°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q069** (múltipla escolha, média, fonte: ia) Dois ângulos inscritos enxergam o mesmo arco de 96°. Quanto mede cada um deles?
+    - Figura: circunferencia
+    - A) 24° (por que está errada: 24° não confere: dividiu por 4.)
+    - B) 192° (por que está errada: 192° não confere: dobrou.)
+    - C) 96° (por que está errada: 96° não confere: 96° é o central.)
+    - D) 48°  **(correta)**
+    - Acerto: Correto! Ambos medem 96° ÷ 2 = 48°.
+    - Erro: Ângulos inscritos no mesmo arco são iguais.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q070** (numérica, média, fonte: ia) Um triângulo está inscrito numa semicircunferência (um lado é o diâmetro). Se um ângulo agudo mede 32°, quanto mede o outro ângulo agudo?
+    - Figura: circunferencia
+    - Resposta: **58**
+    - Erro previsto 148: Esqueceu que o terceiro ângulo é 90°.
+    - Acerto: Exato! 90° − 32° = 58°.
+    - Erro: O ângulo oposto ao diâmetro mede 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q071** (múltipla escolha, média, fonte: ia) Um ângulo central mede 2x + 20° e o inscrito no mesmo arco mede 50°. Qual é o valor de x?
+    - Figura: circunferencia
+    - A) 40°  **(correta)**
+    - B) 30° (por que está errada: 2·30 + 20 = 80 ≠ 100.)
+    - C) 50° (por que está errada: 2·50 + 20 = 120 ≠ 100.)
+    - D) 60° (por que está errada: 2·60 + 20 = 140 ≠ 100.)
+    - Acerto: Isso! O central vale 2 × 50° = 100° → 2x + 20° = 100° → x = 40°.
+    - Erro: Primeiro dobre o ângulo inscrito.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q072** (numérica, média, fonte: ia) Em uma circunferência, uma reta tangente encontra o raio de comprimento 6 cm no ponto T. Se um ponto P externo está a 10 cm do centro, qual é a distância PT?
+    - Figura: circunferencia
+    - Resposta: **8**
+    - Erro previsto 4: Subtraiu em vez de aplicar Pitágoras.
+    - Acerto: Certo! Triângulo retângulo em T: √(10² − 6²) = 8 cm.
+    - Erro: Use Pitágoras pois o raio é perpendicular à tangente.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q073** (múltipla escolha, média, fonte: ia) Se um quadrilátero está inscrito em uma circunferência, seus ângulos opostos são:
+    - Figura: circunferencia
+    - A) congruentes (iguais) (por que está errada: Ângulos opostos só são iguais se ambos medirem 90° (retângulo).)
+    - B) suplementares (180°)  **(correta)**
+    - C) complementares (90°) (por que está errada: Ângulos complementares somam 90°, não 180°.)
+    - D) sempre ângulos retos (por que está errada: Um quadrilátero inscrito pode ter ângulos agudos e obtusos.)
+    - Acerto: Muito bem! Os arcos opostos somam 360°, logo os ângulos inscritos somam 180°.
+    - Erro: A resposta correta é suplementares (180°), pois os arcos opostos somam 360°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q074** (numérica, média, fonte: ia) Um quadrilátero está inscrito em uma circunferência e um dos seus ângulos mede 75°. Quanto mede o ângulo oposto?
+    - Figura: circunferencia
+    - Resposta: **105**
+    - Erro previsto 75: Ângulos opostos somam 180°, não são iguais.
+    - Acerto: Exato! 180° − 75° = 105°.
+    - Erro: A resposta correta é 105. 180° − 75° = 105°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q075** (múltipla escolha, média, fonte: ia) Qual é o ângulo central correspondente a 1/3 da circunferência?
+    - Figura: circunferencia
+    - A) 90° (por que está errada: 90° não confere: 1/4.)
+    - B) 150° (por que está errada: 150° não confere: incorreto.)
+    - C) 120°  **(correta)**
+    - D) 180° (por que está errada: 180° não confere: 1/2.)
+    - Acerto: Correto! 360° ÷ 3 = 120°.
+    - Erro: A resposta correta é 120°. 360° ÷ 3 = 120°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q076** (numérica, difícil, fonte: ia) Dois segmentos tangentes partem de um mesmo ponto externo P até a circunferência. Se o ângulo central entre os dois raios de tangência mede 110°, quanto mede o ângulo formado pelas tangentes em P?
+    - Figura: circunferencia
+    - Resposta: **70**
+    - Erro previsto 110: Eles são suplementares: 180 − 110 = 70°.
+    - Acerto: Excelente! No quadrilátero com dois ângulos de 90°, restam 180°: 180° − 110° = 70°.
+    - Erro: Os dois ângulos retos somam 180°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q077** (múltipla escolha, difícil, fonte: ia) Em um círculo, um ângulo central vale 3x e o inscrito no mesmo arco vale x + 15°. Quanto vale o ângulo central?
+    - Figura: circunferencia
+    - A) 30° (por que está errada: 30° não confere: 30° é o valor de x.)
+    - B) 45° (por que está errada: 45° é o ângulo inscrito.)
+    - C) 120° (por que está errada: 120° não confere: incorreto.)
+    - D) 90°  **(correta)**
+    - Acerto: Brilhante! 3x = 2(x + 15°) → x = 30° → central = 3 × 30° = 90°.
+    - Erro: A resposta correta é 90°. 3x = 2(x + 15°) → x = 30° → central = 3 × 30° = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q078** (numérica, difícil, fonte: ia) Uma corda de 8 cm está a uma distância de 3 cm do centro da circunferência. Quanto mede o raio?
+    - Figura: circunferencia
+    - Resposta: **5**
+    - Erro previsto 4: 4 é apenas a metade da corda.
+    - Acerto: Perfeito! Metade da corda = 4; por Pitágoras, r = √(3² + 4²) = 5 cm.
+    - Erro: O raio perpendicular divide a corda ao meio.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q079** (múltipla escolha, difícil, fonte: ia) Qual é a medida de um ângulo inscrito que enxerga um arco correspondente a 5/12 da circunferência?
+    - Figura: circunferencia
+    - A) 75°  **(correta)**
+    - B) 100° (por que está errada: 100° não confere: incorreto.)
+    - C) 150° (por que está errada: 150° é a medida do arco/central.)
+    - D) 180° (por que está errada: 180° não confere: incorreto.)
+    - Acerto: Excelente! Arco = (5/12)×360° = 150° → inscrito = 150°/2 = 75°.
+    - Erro: A resposta correta é 75° (Arco = (5/12)×360° = 150° → inscrito = 150°/2 = 75°).
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q080** (numérica, difícil, fonte: ia) Um arco menor mede 140°. Quanto mede um ângulo inscrito que enxerga o arco maior correspondente?
+    - Figura: circunferencia
+    - Resposta: **110**
+    - Erro previsto 70: 70° enxerga o arco menor de 140°.
+    - Acerto: Muito bem! Arco maior = 360° − 140° = 220° → inscrito = 220° ÷ 2 = 110°.
+    - Erro: A resposta correta é 110 (Arco maior = 360° − 140° = 220° → inscrito = 220° ÷ 2 = 110°).
+    - Obs.: ____________________
+
 ### 9G2.7: Problemas com circunferência
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+45 questões (21 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G2.7_l01: Problemas com circunferência
 
@@ -11085,9 +20014,266 @@ Obs.: ____________________
     - Erro: A resposta certa é 9π cm² (lado = 6 cm => r = 3 cm => A = 9π cm²).
     - Obs.: ____________________
 
+- [ ] **9G2.7_q051** (múltipla escolha, fácil, fonte: ia) Qual é a fórmula do comprimento (C) de uma circunferência de raio r?
+    - Figura: circunferencia
+    - A) C = 2 · π · r  **(correta)**
+    - B) C = π · r² (por que está errada: π·r² é a área do círculo.)
+    - C) C = π · r (por que está errada: É apenas metade da circunferência.)
+    - D) C = 4 · π · r (por que está errada: O dobro do comprimento.)
+    - Acerto: Correto! Como d = 2r, C = π·d = 2·π·r.
+    - Erro: Lembre da relação entre diâmetro e comprimento.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q052** (verdadeiro ou falso, fácil, fonte: ia) A fórmula da área do círculo de raio r é A = π · r².
+    - Figura: circunferencia
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! O raio aparece ao quadrado na fórmula da área.
+    - Erro: Área tem unidade quadrada (cm², m²).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q053** (numérica, fácil, fonte: ia) O raio de um círculo mede 7 cm. Quanto mede o seu diâmetro (em cm)?
+    - Figura: circunferencia
+    - Resposta: **14**
+    - Erro previsto 3,5: Dividiu por 2 em vez de multiplicar.
+    - Acerto: Exato! d = 2 × r = 2 × 7 = 14 cm.
+    - Erro: O diâmetro é o dobro do raio.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q054** (múltipla escolha, fácil, fonte: ia) Usando π ≈ 3,14, qual é o comprimento de uma circunferência de diâmetro 10 cm?
+    - Figura: circunferencia
+    - A) 15,7 cm (por que está errada: 15,7 cm não confere: usou raio 2,5.)
+    - B) 31,4 cm  **(correta)**
+    - C) 62,8 cm (por que está errada: Multiplicou o diâmetro por 2 novamente.)
+    - D) 78,5 cm (por que está errada: 78,5 cm não confere: 78,5 cm² é a área.)
+    - Acerto: Certo! C = π · d = 3,14 × 10 = 31,4 cm.
+    - Erro: A resposta correta é 31,4 cm (C = π · d = 3,14 × 10 = 31,4 cm).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q055** (verdadeiro ou falso, fácil, fonte: ia) A razão entre o comprimento de qualquer circunferência e o seu diâmetro (C ÷ d) é sempre igual ao número π.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Essa é a definição de π ≈ 3,14159...
+    - Erro: A afirmação é verdadeiro. Essa é a definição de π ≈ 3,14159...
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q056** (numérica, fácil, fonte: ia) Usando π = 3, qual é o comprimento (em cm) de uma circunferência de raio 4 cm?
+    - Figura: circunferencia
+    - Resposta: **24**
+    - Erro previsto 12: Calculou π·r em vez de 2·π·r.
+    - Acerto: Isso! C = 2 × 3 × 4 = 24 cm.
+    - Erro: A resposta correta é 24 (C = 2 × 3 × 4 = 24 cm).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q057** (múltipla escolha, fácil, fonte: ia) Usando π = 3, qual é a área de um círculo de raio 5 cm?
+    - Figura: circunferencia
+    - A) 30 cm² (por que está errada: Calculou 2·π·r (comprimento).)
+    - B) 45 cm² (por que está errada: 45 cm² não confere: calculou 3 × 15.)
+    - C) 75 cm²  **(correta)**
+    - D) 150 cm² (por que está errada: 150 cm² não confere: dobrou a área.)
+    - Acerto: Correto! A = π · r² = 3 × 25 = 75 cm².
+    - Erro: Eleve o raio ao quadrado primeiro.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q058** (numérica, fácil, fonte: ia) Uma circunferência tem comprimento C = 12π cm. Quanto mede o seu raio (em cm)?
+    - Figura: circunferencia
+    - Resposta: **6**
+    - Erro previsto 12: 12 cm é o diâmetro. Releia o enunciado: a resposta correta é 6.
+    - Acerto: Exato! 2πr = 12π → r = 6 cm.
+    - Erro: A resposta correta é 6. 2πr = 12π → r = 6 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q059** (múltipla escolha, fácil, fonte: ia) Qual é a área exata (em função de π) de um círculo de raio 3 m?
+    - Figura: circunferencia
+    - A) 3π m² (por que está errada: Esqueceu de elevar o raio ao quadrado.)
+    - B) 6π m² (por que está errada: 6π m é o comprimento.)
+    - C) 12π m² (por que está errada: 12π m² não confere: 3² = 9, não 12.)
+    - D) 9π m²  **(correta)**
+    - Acerto: Muito bem! A = π · 3² = 9π m².
+    - Erro: A resposta correta é 9π m² (A = π · 3² = 9π m²).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q060** (numérica, fácil, fonte: ia) Usando π = 3,14, qual é a área (em cm²) de um círculo de raio 10 cm?
+    - Figura: circunferencia
+    - Resposta: **314**
+    - Erro previsto 62,8: 62,8 cm é o comprimento.
+    - Acerto: Certo! A = 3,14 × 10² = 3,14 × 100 = 314 cm².
+    - Erro: A resposta correta é 314 (A = 3,14 × 10² = 3,14 × 100 = 314 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q061** (múltipla escolha, fácil, fonte: ia) Um círculo tem área igual a 25π cm². Qual é o seu raio?
+    - A) 5 cm  **(correta)**
+    - B) 12,5 cm (por que está errada: 12,5 cm não confere: dividiu 25 por 2.)
+    - C) 25 cm (por que está errada: Não extraiu a raiz quadrada.)
+    - D) 50 cm (por que está errada: Multiplicou 25 por 2.)
+    - Acerto: Exato! r² = 25 → r = √25 = 5 cm.
+    - Erro: Extraia a raiz quadrada de 25.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q062** (verdadeiro ou falso, fácil, fonte: ia) Se o raio de um círculo dobra, sua área também apenas dobra.
+    - Gabarito: **falso**
+    - Acerto: Falso! A área quadruplica (2² = 4 vezes).
+    - Erro: A afirmação é falso. A área quadruplica (2² = 4 vezes).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q063** (numérica, fácil, fonte: ia) Usando π = 3, qual é o comprimento (em m) de uma pista circular de raio 10 m?
+    - Resposta: **60**
+    - Erro previsto 30: Calculou π·r. Releia o enunciado: a resposta correta é 60.
+    - Acerto: Correto! C = 2 × 3 × 10 = 60 m.
+    - Erro: A resposta correta é 60 (C = 2 × 3 × 10 = 60 m).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q064** (múltipla escolha, fácil, fonte: ia) A diferença básica entre circunferência e círculo é que:
+    - Figura: circunferencia
+    - A) são sinônimos para a mesma figura plana (por que está errada: São conceitos distintos: um é linha (1D) e o outro é região plana (2D).)
+    - B) a circunferência é o contorno; o círculo inclui o interior  **(correta)**
+    - C) o círculo é o contorno; a circunferência inclui o interior (por que está errada: Os conceitos estão invertidos nessa alternativa.)
+    - D) a circunferência possui área, e o círculo tem só comprimento (por que está errada: É o oposto: a circunferência tem comprimento e o círculo tem área.)
+    - Acerto: Isso! Circunferência = contorno; círculo = contorno + interior.
+    - Erro: A resposta correta é: a circunferência é o contorno; o círculo inclui o interior.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q065** (numérica, fácil, fonte: ia) Se o diâmetro de um círculo mede 12 cm, quanto mede o seu raio (em cm)?
+    - Resposta: **6**
+    - Erro previsto 24: Dobrou em vez de dividir por 2.
+    - Acerto: Certo! r = 12 ÷ 2 = 6 cm.
+    - Erro: A resposta correta é 6 (r = 12 ÷ 2 = 6 cm).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q066** (múltipla escolha, fácil, fonte: ia) O valor aproximado de π com duas casas decimais é:
+    - A) 3,12 (por que está errada: 3,12 não confere: valor incorreto.)
+    - B) 3,16 (por que está errada: 3,16 não confere: valor incorreto.)
+    - C) 3,14  **(correta)**
+    - D) 3,41 (por que está errada: Inverteu os algarismos decimais.)
+    - Acerto: Exato! π ≈ 3,14.
+    - Erro: A resposta correta é 3,14. π ≈ 3,14.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q067** (numérica, média, contextualizada, fonte: ia) Uma roda de bicicleta tem raio de 30 cm. Usando π = 3,14, quantos centímetros ela percorre em 1 volta completa?
+    - Figura: circunferencia
+    - Resposta: **188,4** (forma pedida: decimal)
+    - Erro previsto 94,2: Calculou π·r em vez de 2·π·r.
+    - Acerto: Correto! C = 2 × 3,14 × 30 = 188,4 cm.
+    - Erro: Uma volta equivale ao comprimento C = 2πr.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q068** (múltipla escolha, média, contextualizada, fonte: ia) Uma praça circular tem diâmetro de 20 m. Usando π = 3,14, qual é a sua área total?
+    - Figura: circunferencia
+    - A) 62,8 m² (por que está errada: 62,8 m é o comprimento.)
+    - B) 157 m² (por que está errada: 157 m² não confere: metade da área.)
+    - C) 1256 m² (por que está errada: Usou d = 20 no lugar do raio r = 10.)
+    - D) 314 m²  **(correta)**
+    - Acerto: Isso! r = 20 ÷ 2 = 10 m → A = 3,14 × 10² = 314 m².
+    - Erro: Ache o raio antes de elevar ao quadrado.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q069** (numérica, média, fonte: ia) Usando π = 3, qual é o comprimento (em cm) de um arco de 90° em uma circunferência de raio 8 cm?
+    - Figura: circunferencia
+    - Resposta: **12**
+    - Erro previsto 48: 48 cm é a circunferência inteira.
+    - Acerto: Exato! C = 2 × 3 × 8 = 48 cm. Como 90° é 1/4 de 360°, arco = 48 ÷ 4 = 12 cm.
+    - Erro: A resposta correta é 12 (C = 2 × 3 × 8 = 48 cm. Como 90° é 1/4 de 360°, arco = 48 ÷ 4 = 12 cm).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q070** (múltipla escolha, média, fonte: ia) Qual é a área de um semicírculo de raio 6 cm (usando π = 3)?
+    - Figura: circunferencia
+    - A) 54 cm²  **(correta)**
+    - B) 36 cm² (por que está errada: 36 cm² não confere: 36 é 6².)
+    - C) 18 cm² (por que está errada: 18 cm é o comprimento do arco.)
+    - D) 108 cm² (por que está errada: 108 cm² é o círculo inteiro.)
+    - Acerto: Certo! Círculo inteiro = 3 × 36 = 108 cm² → metade = 54 cm².
+    - Erro: A resposta correta é 54 cm² (Círculo inteiro = 3 × 36 = 108 cm² → metade = 54 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q071** (numérica, média, contextualizada, fonte: ia) Uma pista circular tem comprimento de 180 m. Usando π = 3, quanto mede o seu raio (em m)?
+    - Figura: circunferencia
+    - Resposta: **30**
+    - Erro previsto 60: 60 m é o diâmetro. Releia o enunciado: a resposta correta é 30.
+    - Acerto: Muito bem! 2 × 3 × r = 180 → 6r = 180 → r = 30 m.
+    - Erro: A resposta correta é 30. 2 × 3 × r = 180 → 6r = 180 → r = 30 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q072** (múltipla escolha, média, fonte: ia) Um setor circular de ângulo central 60° em um círculo de raio 6 cm (usando π = 3) tem área igual a:
+    - Figura: circunferencia
+    - A) 9 cm² (por que está errada: 60° é 1/6 de 360°, não 1/12.)
+    - B) 18 cm²  **(correta)**
+    - C) 36 cm² (por que está errada: 36 cm² não confere: 1/3 da área.)
+    - D) 54 cm² (por que está errada: 54 cm² não confere: 1/2 da área.)
+    - Acerto: Exato! Área total = 3 × 36 = 108 cm². Setor = 108 ÷ 6 = 18 cm².
+    - Erro: A resposta correta é 18 cm². Área total = 3 × 36 = 108 cm². Setor = 108 ÷ 6 = 18 cm².
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q073** (numérica, média, contextualizada, fonte: ia) Uma pizza grande tem raio de 20 cm e uma média tem raio de 10 cm. A área da pizza grande é quantas vezes a área da média?
+    - Figura: tabela
+    - Resposta: **4**
+    - Erro previsto 2: O raio dobra, então a área quadruplica (2² = 4).
+    - Acerto: Correto! (20/10)² = 2² = 4 vezes maior.
+    - Erro: A resposta correta é 4. (20/10)² = 2² = 4 vezes maior.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q074** (múltipla escolha, média, fonte: ia) Um círculo tem área 144π cm². Qual é o comprimento da circunferência que o limita?
+    - Figura: circunferencia
+    - A) 12π cm (por que está errada: 12π cm não confere: 12 cm é o raio.)
+    - B) 36π cm (por que está errada: 36π cm não confere: 36π ≠ 2π·12.)
+    - C) 24π cm  **(correta)**
+    - D) 48π cm (por que está errada: 48π cm não confere: 48π é 4π·12.)
+    - Acerto: Isso! r² = 144 → r = 12 cm → C = 2π(12) = 24π cm.
+    - Erro: Ache r primeiro e depois calcule 2πr.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q075** (numérica, média, contextualizada, fonte: ia) Usando π = 3,14, uma tampa circular de raio 5 cm tem área de quantos cm²?
+    - Figura: circunferencia
+    - Resposta: **78,5** (forma pedida: decimal)
+    - Erro previsto 31,4: 31,4 cm é o comprimento.
+    - Acerto: Certo! A = 3,14 × 25 = 78,5 cm².
+    - Erro: A resposta correta é 78,5 (A = 3,14 × 25 = 78,5 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q076** (numérica, difícil, fonte: ia) Uma coroa circular tem raio externo R = 5 cm e raio interno r = 3 cm. Usando π = 3, qual é a área da coroa (em cm²)?
+    - Figura: tabela
+    - Resposta: **48**
+    - Erro previsto 12: Calculou π(R−r)² em vez de π(R²−r²).
+    - Acerto: Excelente! A = π(R² − r²) = 3(25 − 9) = 3 × 16 = 48 cm².
+    - Erro: A resposta correta é 48 (A = π(R² − r²) = 3(25 − 9) = 3 × 16 = 48 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q077** (múltipla escolha, difícil, fonte: ia) Um círculo está inscrito em um quadrado de lado 10 cm. Usando π = 3,14, qual é a área da região do quadrado fora do círculo?
+    - Figura: retangulo
+    - A) 10,5 cm² (por que está errada: Metade da diferença.)
+    - B) 78,5 cm² (por que está errada: 78,5 cm² é a área do círculo.)
+    - C) 31,4 cm² (por que está errada: 31,4 cm é a circunferência.)
+    - D) 21,5 cm²  **(correta)**
+    - Acerto: Brilhante! Quadrado = 100 cm². Círculo (r = 5) = 78,5 cm². Diferença = 21,5 cm².
+    - Erro: A resposta correta é 21,5 cm² (Quadrado = 100 cm². Círculo (r = 5) = 78,5 cm². Diferença = 21,5 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q078** (numérica, difícil, contextualizada, fonte: ia) Um carro tem rodas de raio 0,5 m (use π = 3). Quantas voltas completas cada roda dá para percorrer 300 m?
+    - Figura: circunferencia
+    - Resposta: **100**
+    - Erro previsto 50: Usou d = 2r incorretamente.
+    - Acerto: Perfeito! C = 2 × 3 × 0,5 = 3 m/volta → 300 ÷ 3 = 100 voltas.
+    - Erro: A resposta correta é 100 (C = 2 × 3 × 0,5 = 3 m/volta → 300 ÷ 3 = 100 voltas).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q079** (múltipla escolha, difícil, fonte: ia) Qual é o perímetro total (arco + diâmetro) de um semicírculo de raio 4 cm, usando π = 3,14?
+    - Figura: circunferencia
+    - A) 20,56 cm  **(correta)**
+    - B) 16,56 cm (por que está errada: Somou só um raio em vez do diâmetro.)
+    - C) 12,56 cm (por que está errada: Apenas o arco, sem o diâmetro.)
+    - D) 25,12 cm (por que está errada: É a circunferência inteira.)
+    - Acerto: Exato! Arco = π·r = 12,56 cm. Diâmetro = 8 cm. Total = 12,56 + 8 = 20,56 cm.
+    - Erro: A resposta correta é 20,56 cm (Arco = π·r = 12,56 cm. Diâmetro = 8 cm. Total = 12,56 + 8 = 20,56 cm).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q080** (numérica, difícil, fonte: ia) Se o comprimento de uma circunferência aumenta em 6π cm, de quanto aumenta o seu raio (em cm)?
+    - Figura: circunferencia
+    - Resposta: **3**
+    - Erro previsto 6: 6 cm é o aumento do diâmetro.
+    - Acerto: Excelente! ΔC = 2π·Δr → 6π = 2π·Δr → Δr = 3 cm.
+    - Erro: A resposta correta é 3 (ΔC = 2π·Δr → 6π = 2π·Δr → Δr = 3 cm).
+    - Obs.: ____________________
+
 ### 9G1.2: Vértices, faces e arestas de prismas e pirâmides
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+49 questões (25 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.2_l01: Vértices, faces e arestas de prismas e pirâmides
 
@@ -11254,9 +20440,292 @@ Obs.: ____________________
     - Erro: A resposta certa é Octaedro regular.
     - Obs.: ____________________
 
+- [ ] **9G1.2_q051** (numérica, fácil, fonte: ia) Quantas faces possui um cubo?
+    - Figura: solido
+    - Resposta: **6**
+    - Erro previsto 8: 8 é o número de vértices.
+    - Erro previsto 12: 12 é o número de arestas.
+    - Acerto: Correto! O cubo tem 6 faces quadradas.
+    - Erro: Conte as faces de um dado comum.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma lata de refrigerante tem o formato aproximado de qual sólido geométrico?
+    - A) cilindro  **(correta)**
+    - B) cone (por que está errada: Cone tem apenas uma base circular.)
+    - C) esfera (por que está errada: Esfera não tem bases planas.)
+    - D) prisma (por que está errada: Prisma tem bases poligonais.)
+    - Acerto: Exato! Duas bases circulares paralelas formam um cilindro.
+    - Erro: Pense em duas tampas circulares iguais.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q053** (verdadeiro ou falso, fácil, fonte: ia) Um cone possui duas bases circulares.
+    - Gabarito: **falso**
+    - Acerto: Falso! O cone tem apenas uma base circular e um vértice.
+    - Erro: O cilindro é que tem duas bases circulares.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q054** (numérica, fácil, fonte: ia) Quantos vértices possui uma pirâmide de base quadrada?
+    - Figura: solido
+    - Resposta: **5**
+    - Erro previsto 4: Faltou contar o vértice do topo (ápice).
+    - Acerto: Certo! 4 na base + 1 no topo = 5 vértices.
+    - Erro: Conte os 4 cantos da base mais o topo.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q055** (múltipla escolha, fácil, fonte: ia) Qual dos sólidos abaixo é um corpo redondo?
+    - Figura: solido
+    - A) cubo (por que está errada: cubo não confere: cubo é poliedro.)
+    - B) esfera  **(correta)**
+    - C) paralelepípedo (por que está errada: Paralelepípedo é poliedro.)
+    - D) pirâmide (por que está errada: Pirâmide é poliedro.)
+    - Acerto: Isso! A esfera tem superfície curva e não tem faces planas.
+    - Erro: Corpos redondos rolam facilmente.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q056** (numérica, fácil, fonte: ia) Quantas arestas possui um paralelepípedo?
+    - Resposta: **12**
+    - Erro previsto 8: 8 é o número de vértices.
+    - Acerto: Muito bem! 4 embaixo + 4 em cima + 4 laterais = 12.
+    - Erro: Conte as linhas que unem as faces.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q057** (verdadeiro ou falso, fácil, fonte: ia) Em todo poliedro convexo vale a relação de Euler: V + F = A + 2.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Vértices + Faces = Arestas + 2.
+    - Erro: Teste no cubo: 8 + 6 = 12 + 2.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q058** (múltipla escolha, fácil, fonte: ia) Qual sólido é representado pela figura?
+    - Figura: solido
+    - A) cubo (por que está errada: Cubo tem base quadrada.)
+    - B) pirâmide triangular (por que está errada: Pirâmide tem apenas uma base e um ápice.)
+    - C) prisma triangular  **(correta)**
+    - D) cilindro (por que está errada: Cilindro tem base circular.)
+    - Acerto: Exato! Duas bases triangulares ligadas por 3 retângulos.
+    - Erro: Observe que há duas bases triangulares paralelas.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q059** (numérica, fácil, contextualizada, fonte: ia) Uma bola de futebol tem formato aproximado de uma esfera. Quantos vértices uma esfera possui?
+    - Resposta: **0**
+    - Erro previsto 1: A esfera não tem pontas nem vértices.
+    - Acerto: Correto! Superfície totalmente curva, 0 vértices.
+    - Erro: A resposta correta é 0 (Superfície totalmente curva, 0 vértices).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q060** (múltipla escolha, fácil, fonte: ia) Quantas faces laterais tem um prisma pentagonal?
+    - Figura: solido
+    - A) 3 (por que está errada: Pentágono tem 5 lados.)
+    - B) 4 (por que está errada: 5 lados geram 5 faces laterais.)
+    - C) 6 (por que está errada: 6 não confere: 6 inclui uma base.)
+    - D) 5  **(correta)**
+    - Acerto: Certo! Cada lado da base pentagonal gera 1 face lateral.
+    - Erro: O número de faces laterais é igual ao número de lados da base.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q061** (verdadeiro ou falso, fácil, fonte: ia) Um prisma sempre possui exatamente duas bases paralelas e congruentes.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! É a definição de prisma.
+    - Erro: As duas bases são iguais e paralelas.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q062** (numérica, fácil, fonte: ia) Quantas faces no total tem uma pirâmide de base triangular (tetraedro)?
+    - Figura: solido
+    - Resposta: **4**
+    - Erro previsto 3: Faltou contar a base.
+    - Acerto: Isso! 1 base + 3 laterais = 4 faces triangulares.
+    - Erro: A resposta correta é 4. 1 base + 3 laterais = 4 faces triangulares.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma casquinha de sorvete lembra qual sólido?
+    - A) cone  **(correta)**
+    - B) cilindro (por que está errada: Cilindro tem duas bases.)
+    - C) prisma (por que está errada: Prisma tem faces planas.)
+    - D) esfera (por que está errada: Esfera é redonda por completo.)
+    - Acerto: Muito bem! Base circular e um vértice no topo.
+    - Erro: Pense no formato pontudo com base redonda.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q064** (numérica, fácil, fonte: ia) Quantos vértices tem um prisma hexagonal?
+    - Figura: solido
+    - Resposta: **12**
+    - Erro previsto 6: 6 é apenas uma das bases.
+    - Acerto: Exato! 6 na base inferior + 6 na superior = 12.
+    - Erro: A resposta correta é 12. 6 na base inferior + 6 na superior = 12.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q065** (verdadeiro ou falso, fácil, fonte: ia) O cilindro é um poliedro.
+    - Gabarito: **falso**
+    - Acerto: Falso! Poliedros têm apenas faces planas; o cilindro tem superfície curva.
+    - Erro: A afirmação é falso. Poliedros têm apenas faces planas; o cilindro tem superfície curva.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q066** (múltipla escolha, fácil, fonte: ia) Qual é a forma das faces laterais de uma pirâmide?
+    - Figura: solido
+    - A) quadrados (por que está errada: Quadrados são do cubo.)
+    - B) triângulos  **(correta)**
+    - C) círculos (por que está errada: Círculos são do cilindro/cone.)
+    - D) hexágonos (por que está errada: Hexágonos podem ser base, não face lateral.)
+    - Acerto: Correto! Todas as faces laterais de uma pirâmide são triângulos.
+    - Erro: Observe as faces que se encontram no topo.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q067** (numérica, fácil, fonte: ia) Em um poliedro com V = 8 e F = 6, quantas arestas (A) ele tem?
+    - Resposta: **12**
+    - Erro previsto 14: Esqueceu de subtrair 2 na fórmula V + F = A + 2.
+    - Acerto: Certo! A = 8 + 6 − 2 = 12.
+    - Erro: A resposta correta é 12 (A = 8 + 6 − 2 = 12).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q068** (verdadeiro ou falso, fácil, fonte: ia) O cubo tem 8 vértices.
+    - Figura: solido
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 4 em cima e 4 embaixo.
+    - Erro: A afirmação é verdadeiro. 4 em cima e 4 embaixo.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q069** (múltipla escolha, fácil, fonte: ia) Quantas bases tem um cilindro?
+    - Figura: solido
+    - A) 0 (por que está errada: 0 não confere: 0 é da esfera.)
+    - B) 1 (por que está errada: 1 não confere: 1 é do cone.)
+    - C) 2  **(correta)**
+    - D) 3 (por que está errada: 3 não confere: apenas 2 bases.)
+    - Acerto: Isso! A tampa e o fundo circulares.
+    - Erro: Observe a parte de cima e a de baixo do cilindro.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q070** (numérica, fácil, fonte: ia) Quantas arestas tem uma pirâmide quadrada?
+    - Resposta: **8**
+    - Erro previsto 4: Contou apenas a base.
+    - Acerto: Muito bem! 4 na base + 4 laterais = 8.
+    - Erro: A resposta correta é 8. 4 na base + 4 laterais = 8.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q071** (numérica, média, fonte: ia) Um poliedro convexo tem F = 10 faces e A = 18 arestas. Quantos vértices (V) ele possui?
+    - Figura: tabela
+    - Resposta: **10**
+    - Erro previsto 8: Esqueceu de somar 2 na fórmula.
+    - Acerto: Perfeito! V = A − F + 2 = 18 − 10 + 2 = 10.
+    - Erro: A resposta correta é 10 (V = A − F + 2 = 18 − 10 + 2 = 10).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q072** (múltipla escolha, média, fonte: ia) Quantas arestas tem um prisma pentagonal?
+    - Figura: solido
+    - A) 10 (por que está errada: 10 é o número de vértices.)
+    - B) 12 (por que está errada: 12 é do paralelepípedo.)
+    - C) 18 (por que está errada: 18 é do prisma hexagonal.)
+    - D) 15  **(correta)**
+    - Acerto: Correto! Em um prisma de base n, A = 3n = 3·5 = 15.
+    - Erro: 5 embaixo + 5 em cima + 5 verticais = 15.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q073** (numérica, média, fonte: ia) Quantas faces no total tem um prisma octogonal?
+    - Figura: solido
+    - Resposta: **10**
+    - Erro previsto 8: Esqueceu as 2 bases.
+    - Acerto: Exato! 8 faces laterais + 2 bases = 10.
+    - Erro: A resposta correta é 10. 8 faces laterais + 2 bases = 10.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q074** (múltipla escolha, média, fonte: ia) Em uma pirâmide hexagonal, qual é a soma V + F?
+    - Figura: solido
+    - A) 14  **(correta)**
+    - B) 12 (por que está errada: V = 7 e F = 7 → 7 + 7 = 14.)
+    - C) 16 (por que está errada: 16 não confere: errou a soma.)
+    - D) 18 (por que está errada: 18 não confere: arestas é 12.)
+    - Acerto: Isso! V = 7, F = 7 e A = 12; V + F = 14 (= A + 2).
+    - Erro: Conte vértices (6+1) e faces (6+1).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q075** (verdadeiro ou falso, média, fonte: ia) Um prisma de base n tem sempre 2n vértices e 3n arestas.
+    - Figura: solido
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! n em cada base e n arestas laterais.
+    - Erro: Teste com n = 3 (V=6, A=9) e n = 4 (V=8, A=12).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q076** (numérica, média, fonte: ia) Quantas arestas tem uma pirâmide heptagonal (base de 7 lados)?
+    - Figura: solido
+    - Resposta: **14**
+    - Erro previsto 7: Contou apenas a base.
+    - Acerto: Certo! 7 na base + 7 laterais = 14 (ou A = 2n).
+    - Erro: A resposta correta é 14. 7 na base + 7 laterais = 14 (ou A = 2n).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q077** (múltipla escolha, média, fonte: ia) Qual é o volume de um cubo de aresta 4 cm?
+    - Figura: solido
+    - A) 16 cm³ (por que está errada: 16 é a área de uma face.)
+    - B) 64 cm³  **(correta)**
+    - C) 32 cm³ (por que está errada: 32 cm³ não confere: 32 é 2×16.)
+    - D) 96 cm³ (por que está errada: 96 cm² é a área total.)
+    - Acerto: Muito bem! V = 4³ = 64 cm³.
+    - Erro: A resposta correta é 64 cm³ (V = 4³ = 64 cm³).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q078** (numérica, média, fonte: ia) Qual é a área total de um cubo de aresta 3 cm (em cm²)?
+    - Figura: solido
+    - Resposta: **54**
+    - Erro previsto 27: 27 é o volume. Releia o enunciado: a resposta correta é 54.
+    - Acerto: Exato! 6 × 3² = 6 × 9 = 54 cm².
+    - Erro: A resposta correta é 54. 6 × 3² = 6 × 9 = 54 cm².
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q079** (múltipla escolha, média, fonte: ia) Um poliedro convexo tem V = 12 e F = 8. Ele pode ser qual prisma?
+    - Figura: solido
+    - A) Prisma triangular (por que está errada: Prisma triangular não confere: v = 6, F = 5.)
+    - B) Prisma quadrangular (por que está errada: Prisma quadrangular não confere: v = 8, F = 6.)
+    - C) Prisma hexagonal  **(correta)**
+    - D) Prisma pentagonal (por que está errada: Prisma pentagonal não confere: v = 10, F = 7.)
+    - Acerto: Correto! No prisma hexagonal: V = 12, F = 8 e A = 18.
+    - Erro: A resposta correta é Prisma hexagonal (No prisma hexagonal: V = 12, F = 8 e A = 18).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q080** (numérica, difícil, fonte: ia) Um poliedro convexo tem 4 faces quadradas e 4 faces triangulares. Quantos vértices (V) ele possui?
+    - Figura: tabela
+    - Resposta: **8**
+    - Erro previsto 14: 14 é o número de arestas A.
+    - Acerto: Excelente! A = (4·4 + 4·3)/2 = 14; F = 8; por Euler, V = 14 − 8 + 2 = 8.
+    - Erro: A resposta correta é 8 (A = (4·4 + 4·3)/2 = 14; F = 8; por Euler, V = 14 − 8 + 2 = 8).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q081** (múltipla escolha, difícil, fonte: ia) Um icosaedro regular tem 20 faces triangulares. Quantas arestas ele possui?
+    - Figura: tabela
+    - A) 20 (por que está errada: 20 é o número de faces.)
+    - B) 60 (por que está errada: 60 é 20×3 sem dividir por 2.)
+    - C) 40 (por que está errada: 40 não confere: não é 40.)
+    - D) 30  **(correta)**
+    - Acerto: Brilhante! Cada aresta pertence a 2 faces: A = (20 × 3)/2 = 30.
+    - Erro: A resposta correta é 30 (Cada aresta pertence a 2 faces: A = (20 × 3)/2 = 30).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q082** (numérica, difícil, fonte: ia) Com base na questão anterior (icosaedro: F = 20, A = 30), quantos vértices (V) ele tem?
+    - Figura: tabela
+    - Resposta: **12**
+    - Erro previsto 10: Esqueceu de somar 2.
+    - Acerto: Perfeito! V = 30 − 20 + 2 = 12.
+    - Erro: A resposta correta é 12 (V = 30 − 20 + 2 = 12).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q083** (múltipla escolha, difícil, fonte: ia) Um dodecaedro regular tem 12 faces pentagonais. Quantos vértices ele possui?
+    - Figura: tabela
+    - A) 20  **(correta)**
+    - B) 16 (por que está errada: 16 não confere: incorreto.)
+    - C) 12 (por que está errada: 12 é o número de faces.)
+    - D) 30 (por que está errada: 30 é o número de arestas.)
+    - Acerto: Excelente! A = (12 × 5)/2 = 30; V = 30 − 12 + 2 = 20.
+    - Erro: A resposta correta é 20 (A = (12 × 5)/2 = 30; V = 30 − 12 + 2 = 20).
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q084** (numérica, difícil, fonte: ia) Um prisma tem 24 arestas no total. Quantas faces ele possui?
+    - Figura: solido
+    - Resposta: **10**
+    - Erro previsto 8: 8 é o número de lados da base (n).
+    - Acerto: Muito bem! 3n = 24 → n = 8; logo F = n + 2 = 10.
+    - Erro: Use A = 3n para achar n, depois F = n + 2.
+    - Obs.: ____________________
+
 ### 9G1.3: Planificações e vistas
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.3_l01: Planificações e vistas
 
@@ -11420,9 +20889,302 @@ Obs.: ____________________
     - Erro: A resposta certa é 180° (α = 360° · r / g = 360° × 3 / 6 = 180°).
     - Obs.: ____________________
 
+- [ ] **9G1.3_q051** (múltipla escolha, fácil, fonte: ia) A planificação mostrada corresponde a qual sólido geométrico?
+    - Figura: planificacao
+    - A) cubo  **(correta)**
+    - B) pirâmide quadrada (por que está errada: Pirâmide tem triângulos.)
+    - C) cilindro (por que está errada: Cilindro tem círculos.)
+    - D) cone (por que está errada: Cone tem setor circular.)
+    - Acerto: Correto! São 6 quadrados iguais que formam um cubo.
+    - Erro: Observe a quantidade e o formato das faces.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q052** (verdadeiro ou falso, fácil, fonte: ia) A planificação de um cilindro é formada por 1 retângulo e 2 círculos.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! O retângulo forma a lateral curva e os 2 círculos são as bases.
+    - Erro: A afirmação é verdadeiro. O retângulo forma a lateral curva e os 2 círculos são as bases.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q053** (múltipla escolha, fácil, fonte: ia) Qual sólido é formado por esta planificação?
+    - Figura: planificacao
+    - A) cone (por que está errada: Cone tem base circular.)
+    - B) pirâmide quadrada  **(correta)**
+    - C) cilindro (por que está errada: Cilindro tem duas bases circulares.)
+    - D) prisma triangular (por que está errada: Prisma triangular tem duas bases triangulares.)
+    - Acerto: Exato! 1 base quadrada e 4 triângulos laterais formam uma pirâmide quadrada.
+    - Erro: Conte o quadrado central e os 4 triângulos.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q054** (numérica, fácil, fonte: ia) Quantos quadrados compõem a planificação de um cubo?
+    - Resposta: **6**
+    - Erro previsto 4: Faltam as 2 tampas. Releia o enunciado: a resposta correta é 6.
+    - Acerto: Certo! Um cubo tem 6 faces quadradas.
+    - Erro: A resposta correta é 6 (Um cubo tem 6 faces quadradas).
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q055** (múltipla escolha, fácil, fonte: ia) A planificação de um cone é formada por:
+    - Figura: planificacao
+    - A) 4 triângulos e 1 quadrado (por que está errada: Essa é da pirâmide quadrada.)
+    - B) 2 círculos e 1 retângulo (por que está errada: 2 círculos e 1 retângulo não confere: essa é do cilindro.)
+    - C) 1 círculo e 1 setor circular  **(correta)**
+    - D) 6 quadrados (por que está errada: 6 quadrados não confere: essa é do cubo.)
+    - Acerto: Isso! Uma base circular e a lateral em forma de setor circular.
+    - Erro: Veja a imagem de um cone aberto.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q056** (verdadeiro ou falso, fácil, fonte: ia) A planificação de um prisma triangular tem 2 triângulos e 3 retângulos.
+    - Figura: planificacao
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! As 2 bases são triângulos e as 3 faces laterais são retângulos.
+    - Erro: Imagine desmontar uma barraca.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q057** (numérica, fácil, fonte: ia) Quantos círculos aparecem na planificação de um cilindro?
+    - Resposta: **2**
+    - Erro previsto 1: 1 círculo é no cone.
+    - Acerto: Muito bem! Uma tampa e um fundo.
+    - Erro: A resposta correta é 2 (Uma tampa e um fundo).
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q058** (múltipla escolha, fácil, fonte: ia) Qual sólido corresponde a esta planificação?
+    - Figura: planificacao
+    - A) pirâmide (por que está errada: Pirâmide tem triângulos.)
+    - B) cone (por que está errada: Cone tem apenas 1 círculo.)
+    - C) cubo (por que está errada: Cubo tem 6 quadrados.)
+    - D) cilindro  **(correta)**
+    - Acerto: Exato! 1 retângulo e 2 círculos formam um cilindro.
+    - Erro: Observe o retângulo e os dois círculos.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q059** (verdadeiro ou falso, fácil, fonte: ia) A esfera possui uma planificação exata formada apenas por polígonos.
+    - Gabarito: **falso**
+    - Acerto: Falso! A esfera não pode ser planificada sem distorção.
+    - Erro: A afirmação é falso. A esfera não pode ser planificada sem distorção.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q060** (numérica, fácil, fonte: ia) Quantos triângulos existem na planificação de uma pirâmide de base pentagonal?
+    - Resposta: **5**
+    - Erro previsto 6: A base é um pentágono, não triângulo.
+    - Acerto: Correto! 5 faces laterais triangulares.
+    - Erro: Um triângulo para cada lado da base.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q061** (múltipla escolha, fácil, fonte: ia) Qual sólido tem a planificação formada por 2 hexágonos e 6 retângulos?
+    - Figura: solido
+    - A) prisma hexagonal  **(correta)**
+    - B) prisma pentagonal (por que está errada: Pentagonal tem pentágonos.)
+    - C) pirâmide hexagonal (por que está errada: Pirâmide tem apenas 1 base e triângulos.)
+    - D) cilindro (por que está errada: Cilindro tem círculos.)
+    - Acerto: Certo! 2 bases hexagonais e 6 faces retangulares.
+    - Erro: Conte as 2 bases de 6 lados.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q062** (verdadeiro ou falso, fácil, fonte: ia) A planificação de um paralelepípedo tem 6 retângulos.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 3 pares de retângulos iguais.
+    - Erro: Desmonte uma caixa de sapato.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q063** (numérica, fácil, fonte: ia) Quantas figuras planas no total formam a planificação de um prisma triangular?
+    - Figura: planificacao
+    - Resposta: **5**
+    - Erro previsto 3: Esqueceu as 2 bases triangulares.
+    - Acerto: Isso! 2 triângulos + 3 retângulos = 5.
+    - Erro: A resposta correta é 5. 2 triângulos + 3 retângulos = 5.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q064** (múltipla escolha, fácil, fonte: ia) A figura mostra a planificação de um:
+    - Figura: planificacao
+    - A) cubo (por que está errada: Cubo tem 6 quadrados.)
+    - B) prisma triangular  **(correta)**
+    - C) cone (por que está errada: cone não confere: cone tem círculo.)
+    - D) cilindro (por que está errada: Cilindro tem retângulo e círculos.)
+    - Acerto: Muito bem! 2 triângulos e 3 retângulos.
+    - Erro: Identifique as 2 bases triangulares.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q065** (verdadeiro ou falso, fácil, fonte: ia) O cubo possui apenas uma única forma de planificação possível.
+    - Gabarito: **falso**
+    - Acerto: Falso! O cubo possui 11 planificações distintas.
+    - Erro: Existem várias maneiras de dispor os 6 quadrados.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q066** (numérica, fácil, fonte: ia) Quantas figuras planas formam a planificação de uma pirâmide quadrada?
+    - Figura: planificacao
+    - Resposta: **5**
+    - Erro previsto 4: Esqueceu a base quadrada.
+    - Acerto: Exato! 1 quadrado + 4 triângulos = 5.
+    - Erro: Conte a base e as 4 faces triangulares.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q067** (múltipla escolha, fácil, contextualizada, fonte: ia) Ao abrir uma caixa de pizza quadrada (com tampa e fundo), o que vemos mais se aproxima da planificação de um:
+    - A) cilindro (por que está errada: cilindro não confere: cilindro é redondo.)
+    - B) cone (por que está errada: cone não confere: cone é pontudo.)
+    - C) paralelepípedo  **(correta)**
+    - D) esfera (por que está errada: esfera não confere: esfera é redonda.)
+    - Acerto: Correto! Caixa retangular aberta lembra um paralelepípedo.
+    - Erro: Observe as faces retangulares.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q068** (verdadeiro ou falso, fácil, fonte: ia) Um tetraedro tem planificação formada por 4 triângulos.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 1 base triangular + 3 faces triangulares.
+    - Erro: Tetraedro é pirâmide triangular.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q069** (numérica, fácil, fonte: ia) Quantos retângulos há na planificação de um prisma pentagonal?
+    - Figura: solido
+    - Resposta: **5**
+    - Erro previsto 7: 7 é o total de faces incluindo os 2 pentágonos.
+    - Acerto: Certo! 5 faces laterais retangulares.
+    - Erro: Um retângulo por lado da base.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q070** (múltipla escolha, fácil, fonte: ia) Qual é a única figura plana curva na planificação de um cone?
+    - Figura: planificacao
+    - A) o quadrado (por que está errada: Não há quadrados no cone.)
+    - B) o retângulo (por que está errada: Retângulo é no cilindro.)
+    - C) o triângulo (por que está errada: Triângulo é na pirâmide.)
+    - D) o círculo/setor  **(correta)**
+    - Acerto: Isso! A base é um círculo e a lateral é um setor circular.
+    - Erro: A resposta correta é o círculo/setor (A base é um círculo e a lateral é um setor circular).
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q071** (múltipla escolha, média, fonte: ia) A planificação alternativa mostrada abaixo fecha corretamente formando um:
+    - Figura: planificacao
+    - A) cubo  **(correta)**
+    - B) pirâmide (por que está errada: pirâmide não confere: não há triângulos.)
+    - C) prisma triangular (por que está errada: prisma triangular não confere: não há triângulos.)
+    - D) paralelepípedo (por que está errada: Todas as 6 faces são quadrados iguais.)
+    - Acerto: Perfeito! Essa é uma das 11 planificações válidas do cubo.
+    - Erro: Confira se os 6 quadrados dobram sem sobreposição.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q072** (numérica, média, fonte: ia) Na planificação de um cilindro de raio 3 cm, qual é o comprimento aproximado da base do retângulo lateral (use π ≈ 3)?
+    - Figura: planificacao
+    - Resposta: **18**
+    - Erro previsto 9: 9 é apenas π·r; use 2πr.
+    - Acerto: Exato! O comprimento do retângulo é igual ao perímetro do círculo: 2·π·r ≈ 2·3·3 = 18 cm.
+    - Erro: A resposta correta é 18 (O comprimento do retângulo é igual ao perímetro do círculo: 2·π·r ≈ 2·3·3 = 18 cm).
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q073** (múltipla escolha, média, fonte: ia) Em uma planificação de cubo, uma face fica sempre oposta a outra após dobrar. No total, quantos pares de faces opostas existem no cubo?
+    - Figura: planificacao
+    - A) 2 (por que está errada: 2 não confere: 6 ÷ 2 = 3 pares.)
+    - B) 3  **(correta)**
+    - C) 4 (por que está errada: 4 não confere: 6 ÷ 2 = 3 pares.)
+    - D) 6 (por que está errada: 6 é o total de faces.)
+    - Acerto: Correto! Frente/trás, esquerda/direita e cima/baixo.
+    - Erro: A resposta correta é 3 (Frente/trás, esquerda/direita e cima/baixo).
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q074** (verdadeiro ou falso, média, fonte: ia) Ao dobrar a planificação de um cubo, duas faces opostas podem compartilhar uma mesma aresta.
+    - Figura: solido
+    - Gabarito: **falso**
+    - Acerto: Falso! Faces opostas são paralelas e nunca se tocam.
+    - Erro: Apenas faces adjacentes compartilham arestas.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q075** (numérica, média, fonte: ia) A planificação de um prisma hexagonal tem 2 hexágonos e quantos retângulos?
+    - Figura: solido
+    - Resposta: **6**
+    - Erro previsto 8: 8 é o total de faces.
+    - Acerto: Muito bem! São 6 faces laterais retangulares.
+    - Erro: Um retângulo para cada lado do hexágono.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q076** (múltipla escolha, média, fonte: ia) Qual é a área total de um cubo cuja planificação é formada por 6 quadrados de lado 2 cm?
+    - Figura: planificacao
+    - A) 12 cm² (por que está errada: Calculou 6×2 em vez de 6×2².)
+    - B) 36 cm² (por que está errada: Errou a área do quadrado.)
+    - C) 24 cm²  **(correta)**
+    - D) 48 cm² (por que está errada: 48 cm² não confere: dobrou o resultado.)
+    - Acerto: Certo! Cada quadrado tem 4 cm²; 6 × 4 = 24 cm².
+    - Erro: A resposta correta é 24 cm² (Cada quadrado tem 4 cm²; 6 × 4 = 24 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q077** (numérica, média, fonte: ia) Na planificação de uma pirâmide quadrada, a base tem lado 4 cm e cada triângulo tem área 10 cm². Qual é a área total (em cm²)?
+    - Figura: planificacao
+    - Resposta: **56**
+    - Erro previsto 40: Esqueceu de somar a área da base (16).
+    - Acerto: Isso! Base = 16; laterais = 4 × 10 = 40; total = 56 cm².
+    - Erro: A resposta correta é 56 (Base = 16; laterais = 4 × 10 = 40; total = 56 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q078** (múltipla escolha, média, fonte: ia) Um cilindro tem base circular de comprimento 12 cm e altura 5 cm. Qual é a área do retângulo lateral na planificação?
+    - Figura: planificacao
+    - A) 17 cm² (por que está errada: Somou em vez de multiplicar.)
+    - B) 30 cm² (por que está errada: Dividiu por 2 sem motivo.)
+    - C) 120 cm² (por que está errada: 120 cm² não confere: dobrou a área.)
+    - D) 60 cm²  **(correta)**
+    - Acerto: Exato! Área do retângulo = 12 × 5 = 60 cm².
+    - Erro: A resposta correta é 60 cm². Área do retângulo = 12 × 5 = 60 cm².
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q079** (verdadeiro ou falso, média, fonte: ia) Se uma planificação tem 1 quadrado e 4 triângulos, ela nunca forma um cubo.
+    - Figura: planificacao
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Forma uma pirâmide quadrada, não um cubo.
+    - Erro: A afirmação é verdadeiro. Forma uma pirâmide quadrada, não um cubo.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q080** (múltipla escolha, média, fonte: ia) A soma das áreas de todas as figuras de uma planificação é chamada de:
+    - Figura: planificacao
+    - A) área total  **(correta)**
+    - B) perímetro (por que está errada: Perímetro é contorno.)
+    - C) volume (por que está errada: Volume é espaço interno (cm³).)
+    - D) diagonal (por que está errada: Diagonal é segmento.)
+    - Acerto: Perfeito! A área da planificação equivale à área total da superfície do sólido.
+    - Erro: Pense no papel necessário para embrulhar o sólido.
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q081** (numérica, difícil, fonte: ia) Um prisma triangular tem base de área 6 cm² e 3 faces retangulares de 5 × 4 cm cada. Qual é a área total na planificação (em cm²)?
+    - Figura: planificacao
+    - Resposta: **72**
+    - Erro previsto 60: Esqueceu de somar as 2 bases triangulares.
+    - Acerto: Excelente! 2 × 6 + 3 × 20 = 12 + 60 = 72 cm².
+    - Erro: A resposta correta é 72. 2 × 6 + 3 × 20 = 12 + 60 = 72 cm².
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q082** (múltipla escolha, difícil, fonte: ia) Quantas planificações diferentes (a menos de rotações/reflexões) existem para um cubo?
+    - Figura: planificacao
+    - A) 6 (por que está errada: 6 é o número de faces.)
+    - B) 11  **(correta)**
+    - C) 8 (por que está errada: 8 não confere: existem mais de 8.)
+    - D) 12 (por que está errada: 12 é o número de arestas.)
+    - Acerto: Brilhante! Existem exatamente 11 planificações distintas do cubo.
+    - Erro: São 11 arranjos clássicos de 6 quadrados (hexaminós).
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q083** (numérica, difícil, fonte: ia) Na planificação de um cubo, o perímetro externo da cruz clássica (cada quadrado com lado 1 cm) mede quantos cm?
+    - Figura: planificacao
+    - Resposta: **14**
+    - Erro previsto 24: 24 é a soma dos perímetros dos 6 quadrados separados.
+    - Acerto: Perfeito! Uma árvore de 6 quadrados tem 5 arestas internas: 6·4 − 2·5 = 24 − 10 = 14 cm.
+    - Erro: Conte as bordas externas da cruz (são 14).
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q084** (múltipla escolha, difícil, fonte: ia) Um paralelepípedo tem dimensões 2 × 3 × 4 cm. Qual é a área total de sua planificação?
+    - Figura: solido
+    - A) 24 cm² (por que está errada: 24 cm² não confere: 24 é o volume.)
+    - B) 26 cm² (por que está errada: 26 é apenas metade da área total.)
+    - C) 52 cm²  **(correta)**
+    - D) 72 cm² (por que está errada: 72 cm² não confere: incorreto.)
+    - Acerto: Excelente! 2(2·3 + 2·4 + 3·4) = 2(6 + 8 + 12) = 52 cm².
+    - Erro: A resposta correta é 52 cm². 2(2·3 + 2·4 + 3·4) = 2(6 + 8 + 12) = 52 cm².
+    - Obs.: ____________________
+
+- [ ] **9G1.3_q085** (numérica, difícil, fonte: ia) A área lateral planificada de um cilindro é 60 cm² e a altura é 6 cm. Qual é o comprimento da circunferência da base?
+    - Figura: planificacao
+    - Resposta: **10**
+    - Erro previsto 30: Dividiu por 2. Releia o enunciado: a resposta correta é 10.
+    - Acerto: Muito bem! Área = C × h → C = 60 ÷ 6 = 10 cm.
+    - Erro: A resposta correta é 10. Área = C × h → C = 60 ÷ 6 = 10 cm.
+    - Obs.: ____________________
+
 ### 9M2.4: Volume de prismas e cilindros
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9M2.4_l01: Volume de prismas e cilindros
 
@@ -11586,11 +21348,317 @@ Obs.: ____________________
     - Erro: A resposta certa é 160π cm³ (π(5² − 3²) × 10 = 160π cm³).
     - Obs.: ____________________
 
+- [ ] **9M2.4_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela traz as dimensões de um paralelepípedo reto. Qual é o seu volume?
+    - Figura: tabela
+    - A) 30 cm³  **(correta)**
+    - B) 24 cm³ (por que está errada: Erro de multiplicação.)
+    - C) 10 cm³ (por que está errada: 10 cm³ não confere: somou 5 + 3 + 2.)
+    - D) 36 cm³ (por que está errada: Erro de multiplicação.)
+    - Acerto: Correto! V = 5 × 3 × 2 = 30 cm³.
+    - Erro: Multiplicando as 3 dimensões: 5 × 3 × 2 = 30 cm³.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela dá a aresta de um cubo. Qual é o seu volume?
+    - Figura: tabela
+    - A) 12 cm³ (por que está errada: 12 cm³ não confere: 3 × 4.)
+    - B) 64 cm³  **(correta)**
+    - C) 32 cm³ (por que está errada: 32 cm³ não confere: erro de cálculo.)
+    - D) 16 cm³ (por que está errada: 16 cm³ não confere: área de uma face.)
+    - Acerto: Correto! V = 4³ = 4 × 4 × 4 = 64 cm³.
+    - Erro: Volume do cubo = aresta³ = 64 cm³.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra o volume (em litros) de três aquários. Qual é o volume total?
+    - Figura: grafico_colunas
+    - A) 140 L (por que está errada: 140 L não confere: soma menor.)
+    - B) 150 L (por que está errada: 150 L não confere: soma menor.)
+    - C) 160 L  **(correta)**
+    - D) 170 L (por que está errada: 170 L não confere: soma maior.)
+    - Acerto: Correto! 40 + 70 + 50 = 160 L.
+    - Erro: Somando as três barras: 160 L.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela traz a área da base e a altura de um prisma. Qual é o volume (V = Ab × h)?
+    - Figura: tabela
+    - A) 22 cm³ (por que está errada: 22 cm³ não confere: somou.)
+    - B) 80 cm³ (por que está errada: 80 cm³ não confere: erro de conta.)
+    - C) 96 cm³ (por que está errada: 96 cm³ não confere: erro de conta.)
+    - D) 120 cm³  **(correta)**
+    - Acerto: Correto! V = 15 × 8 = 120 cm³.
+    - Erro: Multiplicando área da base pela altura: 15 × 8 = 120 cm³.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) A barra representa uma caixa-d’água de 1 000 L. Se ela está 3/4 cheia, quantos litros há nela?
+    - Figura: fracao_barra
+    - A) 750 L  **(correta)**
+    - B) 500 L (por que está errada: 500 L não confere: metade.)
+    - C) 250 L (por que está errada: 250 L não confere: parte vazia.)
+    - D) 900 L (por que está errada: 900 L não confere: erro de fração.)
+    - Acerto: Correto! 3/4 de 1 000 L = 750 L.
+    - Erro: Cada parte vale 250 L; 3 × 250 = 750 L.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q056** (numérica, fácil, contextualizada, fonte: ia) Um cubo tem aresta 3 m (tabela). Qual é o seu volume em m³?
+    - Figura: tabela
+    - Resposta: **27**
+    - Erro previsto 9: Elevou ao quadrado em vez do cubo.
+    - Acerto: Correto! 3³ = 27 m³.
+    - Erro: A resposta correta é 27 (3³ = 27 m³).
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q057** (numérica, fácil, contextualizada, fonte: ia) Na malha está desenhada a base (4 × 2) de uma caixa de altura 3. Qual é o volume da caixa?
+    - Figura: malha_quadriculada
+    - Resposta: **24**
+    - Erro previsto 8: Calculou apenas a área da base.
+    - Acerto: Correto! Ab = 8; V = 8 × 3 = 24 u³.
+    - Erro: Base 8 × altura 3 = 24 u³.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Uma caixa de 2 m × 1 m × 1 m (tabela) comporta exatamente 2 000 litros de água.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! V = 2 m³ = 2 000 L.
+    - Erro: Cada m³ equivale a 1 000 L: 2 000 L.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Um cubo de aresta 2 cm tem volume igual a 6 cm³.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! V = 2³ = 8 cm³, não 6 cm³.
+    - Erro: A afirmação é falso (V = 2³ = 8 cm³, não 6 cm³).
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) Um cilindro tem área da base 10 cm² e altura 7 cm (tabela). Qual é o seu volume?
+    - Figura: tabela
+    - A) 17 cm³ (por que está errada: 17 cm³ não confere: somou.)
+    - B) 70 cm³  **(correta)**
+    - C) 35 cm³ (por que está errada: 35 cm³ não confere: dividiu por 2.)
+    - D) 140 cm³ (por que está errada: 140 cm³ não confere: dobrou.)
+    - Acerto: Correto! V = Ab × h = 10 × 7 = 70 cm³.
+    - Erro: Multiplicamos área da base pela altura: 70 cm³.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é o volume de um paralelepípedo de 4 cm × 4 cm × 2 cm?
+    - A) 10 cm³ (por que está errada: 10 cm³ não confere: somou.)
+    - B) 16 cm³ (por que está errada: 16 cm³ não confere: base.)
+    - C) 32 cm³  **(correta)**
+    - D) 24 cm³ (por que está errada: 24 cm³ não confere: erro de conta.)
+    - Acerto: Correto! 4 × 4 × 2 = 32 cm³.
+    - Erro: A resposta correta é 32 cm³ (4 × 4 × 2 = 32 cm³).
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Quantos cubinhos de 1 cm de aresta cabem em um cubo de 3 cm de aresta?
+    - A) 9 (por que está errada: 9 não confere: área de uma face.)
+    - B) 18 (por que está errada: 18 não confere: 2 camadas.)
+    - C) 36 (por que está errada: 36 não confere: erro de conta.)
+    - D) 27  **(correta)**
+    - Acerto: Correto! 3³ = 27 cubinhos.
+    - Erro: Volume = 27 cm³ → 27 cubinhos.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma piscina tem 5 m de comprimento, 3 m de largura e 2 m de profundidade. Qual é o volume em m³?
+    - A) 30 m³  **(correta)**
+    - B) 15 m³ (por que está errada: 15 m³ não confere: base.)
+    - C) 25 m³ (por que está errada: 25 m³ não confere: erro de conta.)
+    - D) 10 m³ (por que está errada: 10 m³ não confere: somou.)
+    - Acerto: Correto! 5 × 3 × 2 = 30 m³.
+    - Erro: A resposta correta é 30 m³ (5 × 3 × 2 = 30 m³).
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Um prisma reto tem base quadrada de lado 3 cm e altura 10 cm. Qual é o volume?
+    - A) 30 cm³ (por que está errada: 30 cm³ não confere: usou 3 × 10.)
+    - B) 90 cm³  **(correta)**
+    - C) 60 cm³ (por que está errada: 60 cm³ não confere: erro de conta.)
+    - D) 120 cm³ (por que está errada: 120 cm³ não confere: erro de conta.)
+    - Acerto: Correto! Ab = 3² = 9 cm²; V = 9 × 10 = 90 cm³.
+    - Erro: A resposta correta é 90 cm³ (Ab = 3² = 9 cm²; V = 9 × 10 = 90 cm³).
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a capacidade em litros de um tanque de 0,5 m³?
+    - A) 5 L (por que está errada: 5 L não confere: × 10.)
+    - B) 50 L (por que está errada: 50 L não confere: × 100.)
+    - C) 500 L  **(correta)**
+    - D) 5 000 L (por que está errada: 5 000 L não confere: × 10 000.)
+    - Acerto: Correto! 0,5 × 1 000 = 500 L.
+    - Erro: 1 m³ = 1 000 L; logo 0,5 m³ = 500 L.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q066** (numérica, fácil, contextualizada, fonte: ia) Qual é o volume (em cm³) de um paralelepípedo de 10 cm × 2 cm × 3 cm?
+    - Resposta: **60**
+    - Erro previsto 15: Somou as dimensões.
+    - Acerto: Correto! 10 × 2 × 3 = 60 cm³.
+    - Erro: A resposta correta é 60 (10 × 2 × 3 = 60 cm³).
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q067** (numérica, fácil, contextualizada, fonte: ia) Um prisma tem volume 40 cm³ e altura 8 cm. Qual é a área da base em cm²?
+    - Resposta: **5**
+    - Erro previsto 32: Subtraindo em vez de dividir.
+    - Acerto: Correto! Ab = 40 ÷ 8 = 5 cm².
+    - Erro: Área da base = V ÷ h = 5 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A fórmula do volume de qualquer prisma reto ou cilindro é V = Área da base × altura.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Tanto prismas quanto cilindros têm volume igual a Ab × h.
+    - Erro: A afirmação é verdadeiro (Tanto prismas quanto cilindros têm volume igual a Ab × h).
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) 1 dm³ corresponde a exatamente 10 litros.
+    - Gabarito: **falso**
+    - Acerto: Correto! 1 dm³ = 1 litro (não 10 litros).
+    - Erro: A equivalência correta é 1 dm³ = 1 L.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Um cubo tem volume 8 cm³. Qual é a medida da aresta?
+    - A) 1 cm (por que está errada: 1 cm não confere: 1³ = 1.)
+    - B) 4 cm (por que está errada: 4 cm não confere: 4³ = 64.)
+    - C) 3 cm (por que está errada: 3 cm não confere: 3³ = 27.)
+    - D) 2 cm  **(correta)**
+    - Acerto: Correto! ∛8 = 2 cm.
+    - Erro: Como 2³ = 8, a aresta mede 2 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela traz raio e altura de um cilindro. Usando π = 3,14, qual é o volume (V = πr²h)?
+    - Figura: tabela
+    - A) 125,6 cm³  **(correta)**
+    - B) 62,8 cm³ (por que está errada: Calculou 2πrh (área lateral).)
+    - C) 31,4 cm³ (por que está errada: Usou r = 2 sem elevar e sem multiplicar por 2.)
+    - D) 251,2 cm³ (por que está errada: 251,2 cm³ não confere: dobrou.)
+    - Acerto: Correto! V = 3,14 × 2² × 10 = 3,14 × 40 = 125,6 cm³.
+    - Erro: πr²h = 3,14 × 4 × 10 = 125,6 cm³.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q072** (múltipla escolha, média, contextualizada, fonte: ia) Um prisma triangular tem base de área 12 cm² e altura 9 cm (tabela). Qual é o volume?
+    - Figura: tabela
+    - A) 54 cm³ (por que está errada: Dividiu por 2 sem necessidade (a base já está calculada).)
+    - B) 108 cm³  **(correta)**
+    - C) 96 cm³ (por que está errada: 96 cm³ não confere: erro de conta.)
+    - D) 120 cm³ (por que está errada: 120 cm³ não confere: erro de conta.)
+    - Acerto: Correto! V = 12 × 9 = 108 cm³.
+    - Erro: Multiplicando a área da base (12) pela altura (9): 108 cm³.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q073** (múltipla escolha, média, contextualizada, fonte: ia) Uma caixa-d’água cúbica de aresta 2 m (tabela) está cheia pela metade. Quantos litros há nela?
+    - Figura: tabela
+    - A) 1 000 L (por que está errada: 1 000 L não confere: 1 m³.)
+    - B) 2 000 L (por que está errada: 2 000 L não confere: 1/4 da caixa.)
+    - C) 4 000 L  **(correta)**
+    - D) 8 000 L (por que está errada: 8 000 L não confere: caixa cheia.)
+    - Acerto: Correto! V = 2³ = 8 m³ = 8 000 L; metade = 4 000 L.
+    - Erro: Metade de 8 000 L é 4 000 L.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q074** (numérica, média, contextualizada, fonte: ia) Um paralelepípedo tem base de 6 cm × 5 cm e volume 120 cm³ (tabela). Qual é a sua altura em cm?
+    - Figura: tabela
+    - Resposta: **4**
+    - Erro previsto 30: Calculou apenas a área da base.
+    - Acerto: Correto! Ab = 30 cm²; h = 120 ÷ 30 = 4 cm.
+    - Erro: Altura = 120 ÷ (6 × 5) = 4 cm.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q075** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico mostra o volume de água (em m³) de três reservatórios. Quantos litros cabem no maior deles?
+    - Figura: grafico_colunas
+    - A) 3 000 L (por que está errada: Menor reservatório.)
+    - B) 4 500 L (por que está errada: 4 500 L não confere: valor incorreto.)
+    - C) 6 000 L (por que está errada: Maior que o gráfico.)
+    - D) 5 000 L  **(correta)**
+    - Acerto: Correto! O maior tem 5 m³ = 5 000 L.
+    - Erro: A resposta correta é 5 000 L (O maior tem 5 m³ = 5 000 L).
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) Dobrando apenas a altura de um cilindro (mantendo o raio fixo), o seu volume também dobra.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! V = πr²h é diretamente proporcional à altura h.
+    - Erro: Multiplicando h por 2, o volume também é multiplicado por 2.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q077** (múltipla escolha, média, contextualizada, fonte: ia) Um cilindro tem raio 3 cm e altura 5 cm. Usando π = 3,14, qual é o seu volume?
+    - Figura: tabela
+    - A) 141,3 cm³  **(correta)**
+    - B) 94,2 cm³ (por que está errada: 94,2 cm³ não confere: calculou 2πrh.)
+    - C) 47,1 cm³ (por que está errada: Não elevou o raio ao quadrado.)
+    - D) 188,4 cm³ (por que está errada: 188,4 cm³ não confere: erro de conta.)
+    - Acerto: Correto! V = 3,14 × 9 × 5 = 3,14 × 45 = 141,3 cm³.
+    - Erro: 3,14 × 3² × 5 = 141,3 cm³.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q078** (numérica, média, contextualizada, fonte: ia) Quantas caixas cúbicas de lado 1 m cabem dentro de um contêiner de 4 m × 2 m × 3 m (base na malha)?
+    - Figura: malha_quadriculada
+    - Resposta: **24**
+    - Erro previsto 8: Contou apenas uma camada.
+    - Acerto: Correto! 4 × 2 × 3 = 24 caixas.
+    - Erro: Volume total = 24 m³ → 24 caixas.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q079** (múltipla escolha, média, contextualizada, fonte: ia) Um cubo tem aresta 5 cm (tabela). Qual é a área total das suas 6 faces?
+    - Figura: tabela
+    - A) 25 cm² (por que está errada: 25 cm² não confere: 1 face.)
+    - B) 150 cm²  **(correta)**
+    - C) 125 cm² (por que está errada: Calculou o volume (5³).)
+    - D) 100 cm² (por que está errada: 100 cm² não confere: 4 faces.)
+    - Acerto: Correto! 6 × 5² = 6 × 25 = 150 cm².
+    - Erro: Cada face tem 25 cm²; 6 faces somam 150 cm².
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q080** (numérica, média, contextualizada, fonte: ia) Um prisma reto tem base em forma de triângulo retângulo de catetos 3 cm e 4 cm (malha) e altura 10 cm. Qual é o volume em cm³?
+    - Figura: malha_quadriculada
+    - Resposta: **60**
+    - Erro previsto 120: Esqueceu de dividir a área do triângulo por 2.
+    - Acerto: Correto! Ab = (3 × 4) ÷ 2 = 6 cm²; V = 6 × 10 = 60 cm³.
+    - Erro: A resposta correta é 60 (Ab = (3 × 4) ÷ 2 = 6 cm²; V = 6 × 10 = 60 cm³).
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Se dobrarmos a aresta de um cubo (tabela), o seu volume será multiplicado por:
+    - Figura: tabela
+    - A) 2 (por que está errada: Multiplicou por 2.)
+    - B) 4 (por que está errada: Área multiplica por 4.)
+    - C) 8  **(correta)**
+    - D) 6 (por que está errada: 6 não confere: número de faces.)
+    - Acerto: Correto! (2a)³ = 8a³: multiplicado por 8.
+    - Erro: O volume varia com o cubo da razão: 2³ = 8.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma lata cilíndrica tem diâmetro 10 cm e altura 10 cm (tabela). Usando π = 3,14, qual é o volume em mL (1 cm³ = 1 mL)?
+    - Figura: tabela
+    - A) 314 mL (por que está errada: 314 mL não confere: erro de fórmula.)
+    - B) 628 mL (por que está errada: 628 mL não confere: erro de fórmula.)
+    - C) 3 140 mL (por que está errada: Usou o diâmetro como raio.)
+    - D) 785 mL  **(correta)**
+    - Acerto: Correto! Raio r = 5 cm; V = 3,14 × 5² × 10 = 785 cm³ = 785 mL.
+    - Erro: Dividindo o diâmetro por 2 (r = 5): 3,14 × 25 × 10 = 785 mL.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q083** (numérica, difícil, contextualizada, fonte: ia) Um tanque de 2 m × 1,5 m × 1 m recebe água a uma vazão de 50 L/min (tabela). Quantos minutos leva para encher totalmente?
+    - Figura: tabela
+    - Resposta: **60**
+    - Erro previsto 30: Dividiu errado.
+    - Acerto: Correto! V = 3 m³ = 3 000 L; 3 000 ÷ 50 = 60 min.
+    - Erro: 3 000 L divididos por 50 L/min = 60 minutos.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q084** (múltipla escolha, difícil, contextualizada, fonte: ia) Ao mergulhar uma pedra em um aquário de base 50 cm × 40 cm (tabela), o nível da água subiu 3 cm. Qual é o volume da pedra?
+    - Figura: tabela
+    - A) 6 000 cm³  **(correta)**
+    - B) 4 000 cm³ (por que está errada: Erro de multiplicação.)
+    - C) 2 000 cm³ (por que está errada: Apenas a área da base.)
+    - D) 8 000 cm³ (por que está errada: 8 000 cm³ não confere: subiu 4 cm.)
+    - Acerto: Correto! V = 50 × 40 × 3 = 6 000 cm³ (6 L).
+    - Erro: O volume deslocado é o volume da pedra: 6 000 cm³.
+    - Obs.: ____________________
+
+- [ ] **9M2.4_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Dois cilindros têm mesma altura, mas o raio de B é o dobro do raio de A (tabela). O volume de B é 4 vezes o volume de A.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! V_B = π(2r)²h = 4πr²h = 4 V_A.
+    - Erro: Como o raio aparece ao quadrado na fórmula do volume, dobrá-lo quadruplica o volume.
+    - Obs.: ____________________
+
 ## 4º bimestre
 
 ### 9G2.8: Ponto médio e distância no plano cartesiano
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+42 questões (18 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G2.8_l01: Ponto médio e distância no plano cartesiano
 
@@ -11754,9 +21822,248 @@ Obs.: ____________________
     - Erro: A resposta certa é (3, 2) (1/4 de (12, 8)).
     - Obs.: ____________________
 
+- [ ] **9G2.8_q051** (múltipla escolha, fácil, fonte: ia) O ponto médio M do segmento com extremos A(x₁, y₁) e B(x₂, y₂) é dado por:
+    - Figura: plano_cartesiano
+    - A) ((x₁ + x₂)/2, (y₁ + y₂)/2)  **(correta)**
+    - B) (x₂ − x₁, y₂ − y₁) (por que está errada: Isso é o deslocamento de A até B.)
+    - C) (x₁ + x₂, y₁ + y₂) (por que está errada: Faltou dividir por 2.)
+    - D) ((x₂ − x₁)/2, (y₂ − y₁)/2) (por que está errada: Deve somar, não subtrair.)
+    - Acerto: Correto! O ponto médio é a média aritmética das coordenadas.
+    - Erro: Tire a média de x e a média de y.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q052** (numérica, fácil, fonte: ia) Qual é a distância entre os pontos A(2, 3) e B(8, 3)?
+    - Figura: plano_cartesiano
+    - Resposta: **6**
+    - Erro previsto 10: Somou 2 + 8. Releia o enunciado: a resposta correta é 6.
+    - Acerto: Exato! Mesmo y → |8 − 2| = 6.
+    - Erro: A resposta correta é 6 (Mesmo y → |8 − 2| = 6).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q053** (múltipla escolha, fácil, fonte: ia) Qual é o ponto médio entre A(0, 0) e B(6, 4)?
+    - Figura: plano_cartesiano
+    - A) (2, 3) (por que está errada: (2, 3) não confere: inverteu x e y.)
+    - B) (3, 2)  **(correta)**
+    - C) (6, 4) (por que está errada: (6, 4) não confere: não dividiu por 2.)
+    - D) (3, 4) (por que está errada: Não dividiu y por 2.)
+    - Acerto: Certo! M = ((0+6)/2, (0+4)/2) = (3, 2).
+    - Erro: A resposta correta é (3, 2). M = ((0+6)/2, (0+4)/2) = (3, 2).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q054** (numérica, fácil, fonte: ia) Qual é a distância da origem O(0, 0) até o ponto P(3, 4)?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 7: Somou 3 + 4. Releia o enunciado: a resposta correta é 5.
+    - Acerto: Isso! √(3² + 4²) = √25 = 5.
+    - Erro: Use o terno pitagórico (3, 4, 5).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q055** (múltipla escolha, fácil, fonte: ia) A abscissa (coordenada x) do ponto médio entre A(2, 5) e B(10, 1) é:
+    - Figura: plano_cartesiano
+    - A) 4 (por que está errada: 4 não confere: calculou (10−2)/2.)
+    - B) 5 (por que está errada: 5 não confere: 5 é média de 5 e 5.)
+    - C) 6  **(correta)**
+    - D) 8 (por que está errada: 8 não confere: 8 é 10 − 2.)
+    - Acerto: Correto! (2 + 10) ÷ 2 = 6.
+    - Erro: A resposta correta é 6. (2 + 10) ÷ 2 = 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q056** (numérica, fácil, fonte: ia) Qual é a coordenada y do ponto médio entre (1, 2) e (5, 8)?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 3: 3 é a coordenada x. Releia o enunciado: a resposta correta é 5.
+    - Acerto: Exato! (2 + 8) ÷ 2 = 5.
+    - Erro: A resposta correta é 5. (2 + 8) ÷ 2 = 5.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q057** (múltipla escolha, fácil, fonte: ia) A fórmula da distância entre A(x₁, y₁) e B(x₂, y₂) é baseada diretamente no:
+    - A) Cálculo de volume (por que está errada: Cálculo de volume não confere: volume é 3D.)
+    - B) Teorema de Tales (por que está errada: Tales trata de paralelas.)
+    - C) Critério AA (por que está errada: AA trata de semelhança.)
+    - D) Teorema de Pitágoras  **(correta)**
+    - Acerto: Muito bem! Os catetos são Δx e Δy e a hipotenusa é a distância.
+    - Erro: Pense no triângulo retângulo no plano.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q058** (numérica, fácil, fonte: ia) Calcule a distância entre (0, 0) e (6, 8).
+    - Figura: plano_cartesiano
+    - Resposta: **10**
+    - Erro previsto 14: Somou 6 + 8. Releia o enunciado: a resposta correta é 10.
+    - Acerto: Certo! √(36 + 64) = √100 = 10.
+    - Erro: A resposta correta é 10. √(36 + 64) = √100 = 10.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q059** (múltipla escolha, fácil, fonte: ia) Qual é o ponto médio de A(−2, 4) e B(2, 4)?
+    - Figura: plano_cartesiano
+    - A) (0, 4)  **(correta)**
+    - B) (2, 4) (por que está errada: (2, 4) não confere: não somou −2 + 2.)
+    - C) (0, 0) (por que está errada: Dividiu y incorretamente.)
+    - D) (−2, 0) (por que está errada: Coordenadas erradas.)
+    - Acerto: Exato! ((−2+2)/2, (4+4)/2) = (0, 4).
+    - Erro: Média de x = 0; média de y = 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q060** (numérica, fácil, fonte: ia) Qual é a distância entre (−3, 0) e (4, 0)?
+    - Figura: plano_cartesiano
+    - Resposta: **7**
+    - Erro previsto 1: Somou −3 + 4 em vez de subtrair.
+    - Acerto: Correto! |4 − (−3)| = 7.
+    - Erro: Some as distâncias até a origem: 3 + 4 = 7.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q061** (múltipla escolha, fácil, fonte: ia) O ponto médio entre (4, 2) e (8, 6) é:
+    - A) (5, 3) (por que está errada: (5, 3) não confere: errou a média.)
+    - B) (6, 4)  **(correta)**
+    - C) (6, 5) (por que está errada: (6, 5) não confere: errou a média de y.)
+    - D) (12, 8) (por que está errada: Esqueceu de dividir por 2.)
+    - Acerto: Isso! ((4+8)/2, (2+6)/2) = (6, 4).
+    - Erro: A resposta correta é (6, 4). ((4+8)/2, (2+6)/2) = (6, 4).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q062** (numérica, fácil, fonte: ia) Qual é a distância entre (1, 5) e (1, 1)?
+    - Resposta: **4**
+    - Erro previsto 6: Somou 5 + 1. Releia o enunciado: a resposta correta é 4.
+    - Acerto: Certo! |5 − 1| = 4.
+    - Erro: Mesmo x → subtraia os valores de y.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q063** (múltipla escolha, fácil, fonte: ia) Em qual quadrante está o ponto médio entre (2, 2) e (6, 6)?
+    - Figura: plano_cartesiano
+    - A) 3º quadrante (por que está errada: x e y seriam negativos.)
+    - B) 2º quadrante (por que está errada: 2º quadrante não confere: x seria negativo.)
+    - C) 1º quadrante  **(correta)**
+    - D) 4º quadrante (por que está errada: 4º quadrante não confere: y seria negativo.)
+    - Acerto: Exato! M = (4, 4), com x > 0 e y > 0 (1º quadrante).
+    - Erro: A resposta correta é 1º quadrante (M = (4, 4), com x > 0 e y > 0 (1º quadrante)).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q064** (numérica, média, fonte: ia) Qual é a distância entre os pontos A(1, 1) e B(4, 5)?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 7: Somou Δx + Δy. Releia o enunciado: a resposta correta é 5.
+    - Acerto: Correto! Δx = 3, Δy = 4 → d = √(9 + 16) = 5.
+    - Erro: A resposta correta é 5 (Δx = 3, Δy = 4 → d = √(9 + 16) = 5).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q065** (múltipla escolha, média, fonte: ia) O ponto médio de AB é M(5, 4). Se A = (2, 1), quais são as coordenadas de B?
+    - Figura: plano_cartesiano
+    - A) (3, 3) (por que está errada: Subtraiu em vez de usar B = 2M − A.)
+    - B) (7, 5) (por que está errada: (7, 5) não confere: somou M + A.)
+    - C) (10, 8) (por que está errada: Multiplicou M por 2 sem subtrair A.)
+    - D) (8, 7)  **(correta)**
+    - Acerto: Isso! xB = 2(5) − 2 = 8; yB = 2(4) − 1 = 7 → B(8, 7).
+    - Erro: A resposta correta é (8, 7). xB = 2(5) − 2 = 8; yB = 2(4) − 1 = 7 → B(8, 7).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q066** (numérica, média, fonte: ia) Qual é a distância entre A(−1, 2) e B(5, 10)?
+    - Figura: plano_cartesiano
+    - Resposta: **10**
+    - Erro previsto 14: Somou 6 + 8. Releia o enunciado: a resposta correta é 10.
+    - Acerto: Exato! Δx = 6, Δy = 8 → d = √(36 + 64) = 10.
+    - Erro: Cuidado com o sinal: 5 − (−1) = 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q067** (múltipla escolha, média, fonte: ia) Qual é o ponto médio entre A(−4, 6) e B(2, −2)?
+    - Figura: plano_cartesiano
+    - A) (−1, 2)  **(correta)**
+    - B) (−3, 4) (por que está errada: Subtraiu os valores.)
+    - C) (1, 2) (por que está errada: (1, 2) não confere: sinal trocado no x.)
+    - D) (−2, 4) (por que está errada: Esqueceu de dividir por 2.)
+    - Acerto: Certo! ((−4+2)/2, (6−2)/2) = (−1, 2).
+    - Erro: A resposta correta é (−1, 2). ((−4+2)/2, (6−2)/2) = (−1, 2).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q068** (numérica, média, contextualizada, fonte: ia) No mapa da cidade (em km), a escola fica em (2, 3) e a biblioteca em (14, 8). Qual é a distância em linha reta entre elas (em km)?
+    - Figura: plano_cartesiano
+    - Resposta: **13**
+    - Erro previsto 17: Somou 12 + 5. Releia o enunciado: a resposta correta é 13.
+    - Acerto: Muito bem! Δx = 12, Δy = 5 → d = √(144 + 25) = √169 = 13 km.
+    - Erro: A resposta correta é 13 (Δx = 12, Δy = 5 → d = √(144 + 25) = √169 = 13 km).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q069** (múltipla escolha, média, fonte: ia) Qual é o perímetro do triângulo com vértices A(0, 0), B(4, 0) e C(0, 3)?
+    - Figura: plano_cartesiano
+    - A) 7 (por que está errada: Esqueceu a hipotenusa.)
+    - B) 12  **(correta)**
+    - C) 9 (por que está errada: 9 não confere: soma incorreta.)
+    - D) 15 (por que está errada: Perímetro é 4 + 3 + 5 = 12.)
+    - Acerto: Exato! Lados: AB = 4, AC = 3, BC = 5 → P = 12.
+    - Erro: A resposta correta é 12 (Lados: AB = 4, AC = 3, BC = 5 → P = 12).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q070** (numérica, média, fonte: ia) Um círculo tem diâmetro com extremos em A(2, 4) e B(8, 4). Qual é a coordenada x do centro desse círculo?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 6: 6 é o diâmetro. Releia o enunciado: a resposta correta é 5.
+    - Acerto: Correto! O centro é o ponto médio: (2 + 8) ÷ 2 = 5.
+    - Erro: A resposta correta é 5 (O centro é o ponto médio: (2 + 8) ÷ 2 = 5).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q071** (múltipla escolha, média, fonte: ia) Qual é a distância entre P(3, −1) e Q(−5, 5)?
+    - Figura: plano_cartesiano
+    - A) 8 (por que está errada: 8 não confere: apenas Δx = 8.)
+    - B) 12 (por que está errada: 12 não confere: 12 ≠ √100.)
+    - C) 10  **(correta)**
+    - D) 14 (por que está errada: 14 não confere: 14 = 8 + 6.)
+    - Acerto: Isso! Δx = −8, Δy = 6 → d = √(64 + 36) = 10.
+    - Erro: A resposta correta é 10 (Δx = −8, Δy = 6 → d = √(64 + 36) = 10).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q072** (numérica, média, fonte: ia) Em um segmento de extremos (−2, 3) e (6, 7), qual é a soma xM + yM das coordenadas do ponto médio?
+    - Figura: plano_cartesiano
+    - Resposta: **7**
+    - Erro previsto 14: 14 é a soma antes de dividir por 2.
+    - Acerto: Certo! M = (2, 5) → 2 + 5 = 7.
+    - Erro: A resposta correta é 7 (M = (2, 5) → 2 + 5 = 7).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q073** (numérica, difícil, fonte: ia) Sabendo que a distância entre A(x, 1) e B(4, 5) é 5 (com x > 4), qual é o valor de x?
+    - Figura: plano_cartesiano
+    - Resposta: **7**
+    - Erro previsto 1: x = 1 também dá distância 5, mas o enunciado pede x > 4.
+    - Acerto: Excelente! (x − 4)² + 4² = 25 → (x − 4)² = 9 → x − 4 = 3 → x = 7.
+    - Erro: A resposta correta é 7. (x − 4)² + 4² = 25 → (x − 4)² = 9 → x − 4 = 3 → x = 7.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q074** (múltipla escolha, difícil, fonte: ia) Qual é o raio de uma circunferência com centro em C(1, 2) que passa pelo ponto P(9, 8)?
+    - Figura: plano_cartesiano
+    - A) 8 (por que está errada: 8 não confere: δx = 8 apenas.)
+    - B) 14 (por que está errada: 14 não confere: 14 = 8 + 6.)
+    - C) 12 (por que está errada: 12 não confere: não é √100.)
+    - D) 10  **(correta)**
+    - Acerto: Brilhante! r = d(C, P) = √((9−1)² + (8−2)²) = √(64 + 36) = 10.
+    - Erro: O raio é a distância do centro ao ponto P.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q075** (numérica, difícil, fonte: ia) Em um paralelogramo ABCD, as diagonais AC e BD têm o mesmo ponto médio. Se A(0, 0), B(4, 0) e C(6, 4), qual é a coordenada x do vértice D?
+    - Figura: plano_cartesiano
+    - Resposta: **2**
+    - Erro previsto 4: Ponto médio de AC é (3, 2); use xB + xD = 6.
+    - Acerto: Perfeito! M(AC) = (3, 2). Logo (4 + xD)/2 = 3 → xD = 2.
+    - Erro: A resposta correta é 2 (M(AC) = (3, 2). Logo (4 + xD)/2 = 3 → xD = 2).
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q076** (múltipla escolha, difícil, fonte: ia) Qual ponto abaixo pertence ao eixo x e é equidistante de A(1, 3) e B(5, 3)?
+    - Figura: plano_cartesiano
+    - A) (3, 0)  **(correta)**
+    - B) (2, 0) (por que está errada: (2, 0) não confere: mais próximo de A.)
+    - C) (4, 0) (por que está errada: (4, 0) não confere: mais próximo de B.)
+    - D) (0, 3) (por que está errada: (0, 3) não confere: não está no eixo x.)
+    - Acerto: Exato! O ponto médio de AB tem x = 3, logo (3, 0) está à mesma distância de A e B.
+    - Erro: A abscissa deve ser a média entre 1 e 5.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q077** (numérica, difícil, fonte: ia) Qual é a distância do ponto A(2, 0) até o ponto médio M do segmento que liga B(4, 5) e C(6, 3)?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 7: Somou Δx + Δy. Releia o enunciado: a resposta correta é 5.
+    - Acerto: Excelente! M = ((4+6)/2, (5+3)/2) = (5, 4). Distância A→M = √((5−2)² + (4−0)²) = √(9 + 16) = 5.
+    - Erro: Ache o ponto médio M(5, 4) primeiro e depois calcule d(A, M).
+    - Obs.: ____________________
+
 ### 9G1.1: Transformações no plano (reflexão, translação, rotação)
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+44 questões (22 fáceis, 12 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.1_l01: Transformações no plano (reflexão, translação, rotação)
 
@@ -11920,9 +22227,258 @@ Obs.: ____________________
     - Erro: A resposta certa é 1º quadrante.
     - Obs.: ____________________
 
+- [ ] **9G1.1_q051** (múltipla escolha, fácil, fonte: ia) O triângulo F foi deslocado para a direita sem girar nem inverter. Essa transformação é uma:
+    - Figura: plano_cartesiano
+    - A) translação  **(correta)**
+    - B) reflexão (por que está errada: Reflexão espelha a figura em torno de um eixo.)
+    - C) rotação (por que está errada: Rotação gira a figura em torno de um ponto.)
+    - D) ampliação (por que está errada: Ampliação muda o tamanho.)
+    - Acerto: Correto! Deslizar sem girar nem mudar o tamanho é translação.
+    - Erro: Observe se a orientação e o tamanho permaneceram iguais.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q052** (verdadeiro ou falso, fácil, fonte: ia) Uma reflexão em torno do eixo y mantém o tamanho e a forma da figura.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Reflexão é uma isometria: altera a orientação, mas não as medidas.
+    - Erro: Reflexão funciona como um espelho.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q053** (múltipla escolha, fácil, fonte: ia) Qual transformação corresponde ao movimento dos ponteiros de um relógio?
+    - A) translação (por que está errada: Translação é deslocamento reto.)
+    - B) rotação  **(correta)**
+    - C) reflexão (por que está errada: Reflexão é espelhamento.)
+    - D) homotetia (por que está errada: Homotetia muda o tamanho.)
+    - Acerto: Exato! Os ponteiros giram em torno de um ponto central fixo.
+    - Erro: Pense no movimento circular ao redor do centro.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q054** (numérica, fácil, fonte: ia) O ponto A(2, 3) sofre uma translação de +4 unidades no eixo x. Qual é a nova coordenada x?
+    - Figura: plano_cartesiano
+    - Resposta: **6**
+    - Erro previsto 7: Somou 4 à coordenada y.
+    - Acerto: Certo! 2 + 4 = 6 → A'(6, 3).
+    - Erro: A resposta correta é 6. 2 + 4 = 6 → A'(6, 3).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q055** (verdadeiro ou falso, fácil, fonte: ia) Ao refletir o ponto (3, 2) em relação ao eixo x, obtemos (3, −2).
+    - Figura: plano_cartesiano
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Na reflexão sobre o eixo x, x permanece e y troca de sinal.
+    - Erro: Mantenha x e inverta o sinal de y.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q056** (múltipla escolha, fácil, contextualizada, fonte: ia) Quando você se olha no espelho, a imagem formada ilustra uma:
+    - A) translação (por que está errada: Não há apenas deslizamento.)
+    - B) rotação (por que está errada: rotação não confere: não há giro.)
+    - C) reflexão  **(correta)**
+    - D) redução (por que está errada: O espelho plano não reduz.)
+    - Acerto: Isso! O espelho plano realiza uma reflexão.
+    - Erro: Associe espelho a simetria de reflexão.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q057** (numérica, fácil, fonte: ia) Quantos graus correspondem a um quarto de volta (rotação de 90°)?
+    - Resposta: **90**
+    - Erro previsto 180: 180° é meia volta. Releia o enunciado: a resposta correta é 90.
+    - Acerto: Muito bem! 360° ÷ 4 = 90°.
+    - Erro: A resposta correta é 90. 360° ÷ 4 = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q058** (múltipla escolha, fácil, fonte: ia) Qual é o simétrico do ponto (4, 1) em relação ao eixo y?
+    - Figura: plano_cartesiano
+    - A) (1, 4) (por que está errada: (1, 4) não confere: isso troca x e y.)
+    - B) (4, −1) (por que está errada: Isso é reflexão no eixo x.)
+    - C) (−4, −1) (por que está errada: Isso é rotação de 180°.)
+    - D) (−4, 1)  **(correta)**
+    - Acerto: Exato! Na reflexão sobre o eixo y, x troca de sinal e y permanece.
+    - Erro: Inverta o sinal de x e mantenha y.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q059** (verdadeiro ou falso, fácil, fonte: ia) Na translação, a figura muda de tamanho.
+    - Gabarito: **falso**
+    - Acerto: Falso! A translação preserva forma e tamanho.
+    - Erro: É uma transformação isométrica.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q060** (numérica, fácil, fonte: ia) O ponto (1, 2) sobe 3 unidades no eixo y. Qual é a nova coordenada y?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 4: Somou 3 a x em vez de y.
+    - Acerto: Correto! 2 + 3 = 5.
+    - Erro: A resposta correta é 5. 2 + 3 = 5.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q061** (múltipla escolha, fácil, fonte: ia) Qual das transformações abaixo altera as dimensões (tamanho) de uma figura?
+    - A) ampliação  **(correta)**
+    - B) reflexão (por que está errada: Isometria mantém o tamanho.)
+    - C) rotação (por que está errada: Isometria mantém o tamanho.)
+    - D) translação (por que está errada: Isometria mantém o tamanho.)
+    - Acerto: Certo! A ampliação (homotetia) altera o tamanho preservando a forma.
+    - Erro: Diferencie isometrias de semelhanças.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q062** (numérica, fácil, fonte: ia) Quantos graus tem uma meia volta de rotação?
+    - Resposta: **180**
+    - Erro previsto 90: 90° é um quarto de volta.
+    - Acerto: Isso! 360° ÷ 2 = 180°.
+    - Erro: A resposta correta é 180. 360° ÷ 2 = 180°.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q063** (múltipla escolha, fácil, fonte: ia) O triângulo F' foi obtido a partir de F por qual transformação?
+    - Figura: plano_cartesiano
+    - A) Reflexão no eixo x (por que está errada: As figuras estão lado a lado, não acima/abaixo.)
+    - B) Reflexão no eixo y  **(correta)**
+    - C) Translação horizontal (por que está errada: A figura foi invertida.)
+    - D) Ampliação (por que está errada: O tamanho é o mesmo.)
+    - Acerto: Muito bem! Os lados espelham-se em relação ao eixo vertical y.
+    - Erro: Compare a posição dos vértices em relação ao eixo y.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q064** (numérica, fácil, fonte: ia) Quantos eixos de simetria tem um triângulo equilátero?
+    - Figura: poligono
+    - Resposta: **3**
+    - Erro previsto 1: 1 é para isósceles não equilátero.
+    - Acerto: Exato! Um eixo passando por cada vértice até o ponto médio oposto.
+    - Erro: Conte as simetrias do triângulo equilátero.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma gaveta que abre em linha reta faz um movimento de:
+    - A) rotação (por que está errada: rotação não confere: a gaveta não gira.)
+    - B) reflexão (por que está errada: Não há espelhamento.)
+    - C) translação  **(correta)**
+    - D) redução (por que está errada: redução não confere: o tamanho não muda.)
+    - Acerto: Correto! Deslizamento em linha reta é translação.
+    - Erro: Associe deslizar a translação.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q066** (múltipla escolha, fácil, fonte: ia) Se o ponto P(−2, 3) é refletido sobre o eixo x, para onde ele vai?
+    - Figura: plano_cartesiano
+    - A) (3, −2) (por que está errada: (3, −2) não confere: isso troca x e y.)
+    - B) (2, 3) (por que está errada: Isso é reflexão no eixo y.)
+    - C) (2, −3) (por que está errada: Isso é rotação de 180°.)
+    - D) (−2, −3)  **(correta)**
+    - Acerto: Certo! Mantém x = −2 e inverte y para −3.
+    - Erro: No eixo x, troca apenas o sinal de y.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q067** (numérica, fácil, fonte: ia) O ponto (5, 4) sofre uma translação de −2 em x e −1 em y. Qual é a nova coordenada x?
+    - Figura: plano_cartesiano
+    - Resposta: **3**
+    - Erro previsto 7: Somou 2 em vez de subtrair.
+    - Acerto: Isso! 5 − 2 = 3.
+    - Erro: A resposta correta é 3. 5 − 2 = 3.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q068** (numérica, média, fonte: ia) O ponto (3, −4) sofre uma rotação de 180° em torno da origem. Qual é a nova coordenada y?
+    - Figura: plano_cartesiano
+    - Resposta: **4**
+    - Erro previsto -4: Esqueceu de inverter o sinal.
+    - Acerto: Exato! Em 180°, (x, y) → (−x, −y), logo (−3, 4).
+    - Erro: A resposta correta é 4 (Em 180°, (x, y) → (−x, −y), logo (−3, 4)).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q069** (múltipla escolha, média, fonte: ia) Uma figura foi multiplicada por fator k = 2 a partir da origem. Se um lado media 3 cm, quanto mede agora?
+    - Figura: plano_cartesiano
+    - A) 5 cm (por que está errada: Somou 2 em vez de multiplicar.)
+    - B) 6 cm  **(correta)**
+    - C) 9 cm (por que está errada: Elevou ao quadrado (isso vale para área).)
+    - D) 12 cm (por que está errada: 12 cm não confere: multiplicou por 4.)
+    - Acerto: Isso! Comprimento multiplica pelo fator k: 3·2 = 6 cm.
+    - Erro: A resposta correta é 6 cm (Comprimento multiplica pelo fator k: 3·2 = 6 cm).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q070** (numérica, média, fonte: ia) Quantos eixos de simetria possui um hexágono regular?
+    - Figura: poligono
+    - Resposta: **6**
+    - Erro previsto 3: Esqueceu os eixos que passam pelos pontos médios dos lados.
+    - Acerto: Muito bem! Todo polígono regular de n lados tem n eixos de simetria.
+    - Erro: Conte os eixos pelos vértices (3) e pelos pontos médios (3).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q071** (múltipla escolha, média, fonte: ia) O triângulo F foi deslocado para F' seguindo qual vetor de translação (Δx, Δy)?
+    - Figura: plano_cartesiano
+    - A) (−3, −2) (por que está errada: (−3, −2) não confere: sinais invertidos.)
+    - B) (+2, +3) (por que está errada: (+2, +3) não confere: inverteu Δx e Δy.)
+    - C) (+3, +2)  **(correta)**
+    - D) (+3, −2) (por que está errada: Subiu em y (+2), não desceu.)
+    - Acerto: Certo! Cada vértice avançou 3 em x e subiu 2 em y.
+    - Erro: Compare o vértice (0, 0) com (3, 2).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q072** (numérica, média, fonte: ia) O ponto P(−3, 2) é refletido sobre o eixo y e depois sobre o eixo x. Qual é a coordenada x final?
+    - Figura: plano_cartesiano
+    - Resposta: **3**
+    - Erro previsto -3: A reflexão sobre o eixo y muda x de −3 para +3.
+    - Acerto: Exato! (−3, 2) → (3, 2) → (3, −2).
+    - Erro: A resposta correta é 3. (−3, 2) → (3, 2) → (3, −2).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q073** (múltipla escolha, média, fonte: ia) Refletir uma figura sobre o eixo x e depois sobre o eixo y equivale a uma:
+    - Figura: plano_cartesiano
+    - A) ampliação de fator 2 (por que está errada: Reflexões são isometrias e não alteram o tamanho da figura.)
+    - B) translação horizontal (por que está errada: Uma translação soma constantes às coordenadas sem inverter sinais.)
+    - C) rotação de 90° na origem (por que está errada: A rotação de 90° troca x e y de posição, o que não ocorre aqui.)
+    - D) rotação de 180° na origem  **(correta)**
+    - Acerto: Perfeito! (x, y) → (x, −y) → (−x, −y), que é rotação de 180°.
+    - Erro: A resposta correta é rotação de 180° na origem ((x, y) → (x, −y) → (−x, −y)).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q074** (múltipla escolha, média, fonte: ia) Se um retângulo tem área 10 cm² e sofre homotetia de fator k = 3, qual será sua nova área?
+    - Figura: retangulo
+    - A) 90 cm²  **(correta)**
+    - B) 60 cm² (por que está errada: 60 cm² não confere: multiplicou por 6.)
+    - C) 30 cm² (por que está errada: Multiplicou por 3 em vez de 3².)
+    - D) 100 cm² (por que está errada: 100 cm² não confere: não é 10².)
+    - Acerto: Muito bem! Nova área = 10 × 3² = 90 cm².
+    - Erro: A resposta correta é 90 cm² (Nova área = 10 × 3² = 90 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q075** (numérica, difícil, fonte: ia) O ponto A(4, 2) sofre uma homotetia de fator k = 0,5 com centro na origem, seguida de translação (+3, +1). Qual é a nova coordenada x?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 7: Esqueceu de aplicar o fator 0,5 antes de somar 3.
+    - Acerto: Excelente! 0,5·4 = 2 → 2 + 3 = 5.
+    - Erro: Multiplique por 0,5 primeiro e depois some 3.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q076** (múltipla escolha, difícil, fonte: ia) Um polígono regular tem exatamente 8 eixos de simetria. Qual é esse polígono?
+    - Figura: poligono
+    - A) Hexágono regular (por que está errada: Hexágono regular não confere: hexágono tem 6.)
+    - B) Octógono regular  **(correta)**
+    - C) Heptágono regular (por que está errada: Heptágono regular não confere: heptágono tem 7.)
+    - D) Eneágono regular (por que está errada: Eneágono regular não confere: eneágono tem 9.)
+    - Acerto: Brilhante! O número de eixos de simetria de um polígono regular é igual ao número de lados.
+    - Erro: A resposta correta é Octógono regular (O número de eixos de simetria de um polígono regular é igual ao número de lados).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q077** (numérica, difícil, fonte: ia) Um triângulo com área 6 tem seus vértices multiplicados por k = 2 e depois transladados em (+5, +5). Qual é a área final?
+    - Figura: plano_cartesiano
+    - Resposta: **24**
+    - Erro previsto 12: A área multiplica por k² = 4, não por 2.
+    - Acerto: Perfeito! A homotetia multiplica a área por 4 (24) e a translação não altera a área.
+    - Erro: Use k² = 4; translação não muda a área.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q078** (múltipla escolha, difícil, fonte: ia) Qual é a distância entre o ponto P(3, 4) e seu simétrico em relação à origem P'(−3, −4)?
+    - Figura: plano_cartesiano
+    - A) 5 (por que está errada: 5 é a distância até a origem.)
+    - B) 7 (por que está errada: 7 não confere: somou 3 + 4.)
+    - C) 10  **(correta)**
+    - D) 14 (por que está errada: 14 não confere: somou Δx + Δy.)
+    - Acerto: Excelente! Δx = 6 e Δy = 8 → d = √(36 + 64) = 10.
+    - Erro: Aplique Pitágoras ou dobre a distância até a origem (5 × 2 = 10).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q079** (numérica, difícil, fonte: ia) Qual é o menor ângulo de rotação (em graus, > 0) que leva um pentágono regular exatamente sobre si mesmo?
+    - Figura: poligono
+    - Resposta: **72**
+    - Erro previsto 108: 108° é o ângulo interno.
+    - Acerto: Muito bem! 360° ÷ 5 = 72°.
+    - Erro: A resposta correta é 72. 360° ÷ 5 = 72°.
+    - Obs.: ____________________
+
 ### 9G2.1: Deslocamento em mapas e plantas
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+36 questões (17 fáceis, 10 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição 9G2.1_l01: Deslocamento em mapas e plantas
 
@@ -12087,9 +22643,186 @@ Obs.: ____________________
     - Erro: A resposta certa é 4 vezes (forma um quadrado de lado 3 m).
     - Obs.: ____________________
 
+- [ ] **9G2.1_q052** (numérica, fácil, contextualizada, fonte: ia) Quantos graus tem um giro de uma volta completa?
+    - Resposta: **360**
+    - Erro previsto 180: 180° é meia volta. Releia o enunciado: a resposta correta é 360.
+    - Acerto: Exato! Uma volta completa mede 360°.
+    - Erro: Lembre da circunferência completa.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q053** (numérica, fácil, fonte: ia) Saindo de (1, 2) e andando 4 unidades para a direita, qual é a nova coordenada x?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 6: Somou 4 a y. Releia o enunciado: a resposta correta é 5.
+    - Acerto: Isso! 1 + 4 = 5.
+    - Erro: Andar para a direita soma em x.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Voltado para o Sul, ao girar 90° no sentido horário você olha para:
+    - Figura: plano_cartesiano
+    - A) Leste (por que está errada: Leste é 90° no sentido anti-horário.)
+    - B) Norte (por que está errada: Norte não confere: norte é 180°.)
+    - C) Oeste  **(correta)**
+    - D) Sul (por que está errada: Sul não confere: sul é 0°.)
+    - Acerto: Muito bem! Sentido horário: N → L → S → O.
+    - Erro: Acompanhe os ponteiros do relógio.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q055** (numérica, fácil, fonte: ia) Partindo de (3, 5) e descendo 2 unidades, qual é a nova coordenada y?
+    - Figura: plano_cartesiano
+    - Resposta: **3**
+    - Erro previsto 7: Subiu em vez de descer.
+    - Acerto: Exato! 5 − 2 = 3.
+    - Erro: A resposta correta é 3. 5 − 2 = 3.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q056** (múltipla escolha, fácil, fonte: ia) No mapa, um ponto está no 1º quadrante quando:
+    - Figura: plano_cartesiano
+    - A) x > 0 e y < 0 (por que está errada: Isso é 4º quadrante.)
+    - B) x  0 (por que está errada: Isso é 2º quadrante.)
+    - C) x < 0 e y < 0 (por que está errada: Isso é 3º quadrante.)
+    - D) x > 0 e y > 0  **(correta)**
+    - Acerto: Correto! Acima do eixo x e à direita do eixo y.
+    - Erro: 1º quadrante: ambas positivas.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q057** (numérica, fácil, contextualizada, fonte: ia) Um robô anda 3 m para o Norte e depois 4 m para o Leste. Quantos metros ele andou ao todo?
+    - Figura: plano_cartesiano
+    - Resposta: **7**
+    - Erro previsto 5: 5 m é a distância em linha reta (deslocamento), não o total percorrido.
+    - Acerto: Certo! 3 + 4 = 7 metros percorridos.
+    - Erro: A resposta correta é 7. 3 + 4 = 7 metros percorridos.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q058** (múltipla escolha, fácil, contextualizada, fonte: ia) Um giro de 45° corresponde a que fração de uma volta completa?
+    - Figura: angulo
+    - A) 1/8  **(correta)**
+    - B) 1/6 (por que está errada: 1/6 não confere: 1/6 = 60°.)
+    - C) 1/4 (por que está errada: 1/4 não confere: 1/4 = 90°.)
+    - D) 1/12 (por que está errada: 1/12 não confere: 1/12 = 30°.)
+    - Acerto: Isso! 360° ÷ 45° = 8 → 1/8 de volta.
+    - Erro: A resposta correta é 1/8. 360° ÷ 45° = 8 → 1/8 de volta.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q059** (numérica, fácil, fonte: ia) Qual é a distância horizontal (em unidades) entre os pontos A(2, 1) e B(7, 1)?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 9: Somou em vez de subtrair.
+    - Acerto: Muito bem! 7 − 2 = 5.
+    - Erro: A resposta correta é 5. 7 − 2 = 5.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q060** (múltipla escolha, fácil, fonte: ia) Em um relógio analógico, de 12h até 3h o ponteiro dos minutos gira? Não — o ponteiro das horas gira:
+    - A) 30° (por que está errada: 30° é apenas 1 hora.)
+    - B) 90°  **(correta)**
+    - C) 60° (por que está errada: 60° não confere: 60° são 2 horas.)
+    - D) 180° (por que está errada: 180° não confere: 180° são 6 horas.)
+    - Acerto: Exato! 1/4 de volta = 90°.
+    - Erro: A resposta correta é 90°. 1/4 de volta = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q061** (numérica, fácil, contextualizada, fonte: ia) Saindo de (4, 4) e voltando para a esquerda 4 unidades, qual é a nova coordenada x?
+    - Resposta: **0**
+    - Erro previsto 8: Andou para a direita.
+    - Acerto: Correto! 4 − 4 = 0.
+    - Erro: A resposta correta é 0. 4 − 4 = 0.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Andar 2 quarteirões para o Leste e depois 2 para o Oeste deixa você:
+    - A) 4 quarteirões a Oeste (por que está errada: Os deslocamentos se cancelam.)
+    - B) 4 quarteirões a Leste (por que está errada: Os deslocamentos se cancelam.)
+    - C) no ponto de partida  **(correta)**
+    - D) 2 ao Norte (por que está errada: Não houve deslocamento vertical.)
+    - Acerto: Certo! +2 − 2 = 0.
+    - Erro: Deslocamentos opostos iguais se anulam.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q063** (numérica, fácil, fonte: ia) Quantos graus o ponteiro das horas de um relógio avança em 1 hora?
+    - Resposta: **30**
+    - Erro previsto 6: 6° é por minuto para o ponteiro dos minutos.
+    - Acerto: Isso! 360° ÷ 12 = 30°.
+    - Erro: A resposta correta é 30. 360° ÷ 12 = 30°.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q064** (numérica, média, contextualizada, fonte: ia) Um drone parte de (0, 0), voa 3 km para o Leste e 4 km para o Norte. Qual é a distância em linha reta até o ponto inicial?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 7: 7 km é o total voado, não a linha reta.
+    - Acerto: Perfeito! √(3² + 4²) = 5 km.
+    - Erro: A resposta correta é 5. √(3² + 4²) = 5 km.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q066** (numérica, média, contextualizada, fonte: ia) Uma pessoa parte de (2, 1), anda +6 em x e −1 em y, depois −3 em x. Qual é a coordenada x final?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 8: Esqueceu de voltar 3 em x.
+    - Acerto: Exato! 2 + 6 − 3 = 5.
+    - Erro: A resposta correta é 5. 2 + 6 − 3 = 5.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q068** (numérica, média, fonte: ia) Qual é a distância em linha reta entre A(0, 0) e B(6, 8)?
+    - Figura: plano_cartesiano
+    - Resposta: **10**
+    - Erro previsto 14: Somou 6 + 8. Releia o enunciado: a resposta correta é 10.
+    - Acerto: Certo! √(36 + 64) = 10.
+    - Erro: A resposta correta é 10. √(36 + 64) = 10.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q069** (numérica, média, contextualizada, fonte: ia) Um navio vai de (−2, 3) até (4, 3). Qual é a distância percorrida?
+    - Figura: plano_cartesiano
+    - Resposta: **6**
+    - Erro previsto 2: 4 − (−2) = 4 + 2 = 6.
+    - Acerto: Exato! 4 − (−2) = 6 unidades.
+    - Erro: Cuidado com o sinal negativo de −2.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q070** (múltipla escolha, média, fonte: ia) No mapa em malha quadriculada, qual é o deslocamento de A(1, 1) até B(4, 5)?
+    - Figura: plano_cartesiano
+    - A) −3 em x, −4 em y (por que está errada: −3 em x, −4 em y não confere: sinais trocados.)
+    - B) +4 em x, +3 em y (por que está errada: +4 em x, +3 em y não confere: inverteu x e y.)
+    - C) +3 em x, +4 em y  **(correta)**
+    - D) +3 em x, −4 em y (por que está errada: +3 em x, −4 em y não confere: subiu em y.)
+    - Acerto: Correto! (4 − 1, 5 − 1) = (+3, +4).
+    - Erro: A resposta correta é +3 em x, +4 em y. (4 − 1, 5 − 1) = (+3, +4).
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q071** (numérica, difícil, contextualizada, fonte: ia) Um entregador sai de (0, 0), vai 8 km para o Leste, 3 km para o Norte, 4 km para o Oeste. Qual é a distância em linha reta até a origem?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 15: 15 km é a soma total percorrida.
+    - Acerto: Excelente! Posição final: (8 − 4, 3) = (4, 3) → d = √(4² + 3²) = 5 km.
+    - Erro: Ache a posição final e aplique Pitágoras.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q072** (numérica, difícil, contextualizada, fonte: ia) Um caminhante sai de (−3, −1) e vai até (2, 11) em linha reta. Qual é a distância percorrida?
+    - Figura: pitagoras
+    - Resposta: **13**
+    - Erro previsto 17: Somou Δx + Δy (5 + 12).
+    - Acerto: Perfeito! Δx = 5 e Δy = 12 → d = √(25 + 144) = √169 = 13.
+    - Erro: Use Pitágoras com Δx = 5 e Δy = 12.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q073** (múltipla escolha, difícil, contextualizada, fonte: ia) Um robô gira 72° para a direita a cada comando. Quantos comandos seguidos ele precisa para dar uma volta completa?
+    - Figura: poligono
+    - A) 5  **(correta)**
+    - B) 4 (por que está errada: 4 não confere: 4 × 72° = 288°.)
+    - C) 6 (por que está errada: 6 não confere: 6 × 72° = 432°.)
+    - D) 8 (por que está errada: 8 não confere: 8 × 72° = 576°.)
+    - Acerto: Excelente! 360° ÷ 72° = 5 comandos.
+    - Erro: A resposta correta é 5. 360° ÷ 72° = 5 comandos.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q074** (numérica, difícil, fonte: ia) Partindo de (1, 2), uma peça faz +2 em x e +1 em y, repetido 4 vezes. Qual é a coordenada x final?
+    - Figura: tabela
+    - Resposta: **9**
+    - Erro previsto 8: Esqueceu de somar o x inicial (1).
+    - Acerto: Muito bem! 1 + 4 × 2 = 9.
+    - Erro: A resposta correta é 9. 1 + 4 × 2 = 9.
+    - Obs.: ____________________
+
 ### 9A1.5: Equação com duas variáveis e reta
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+49 questões (25 fáceis, 15 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição 9A1.5_l01: Equação com duas variáveis e reta
 
@@ -12253,9 +22986,306 @@ Obs.: ____________________
     - Erro: A resposta certa é 4 (−2 + 3a = 10 => 3a = 12 => a = 4).
     - Obs.: ____________________
 
+- [ ] **9A1.5_q051** (múltipla escolha, fácil, fonte: ia) Qual par ordenado (x, y) é solução da equação x + y = 7?
+    - Figura: tabela
+    - A) (2, 5)  **(correta)**
+    - B) (3, 5) (por que está errada: (3, 5) não confere: 3 + 5 = 8, não 7.)
+    - C) (4, 2) (por que está errada: (4, 2) não confere: 4 + 2 = 6, não 7.)
+    - D) (1, 5) (por que está errada: (1, 5) não confere: 1 + 5 = 6, não 7.)
+    - Acerto: Correto! 2 + 5 = 7, então (2, 5) satisfaz a equação.
+    - Erro: Substitua x e y em x + y e verifique qual soma dá 7.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma feira, maçãs (x) e peras (y) somam 9 frutas: x + y = 9. Se foram compradas 4 maçãs, quantas peras foram compradas?
+    - A) 4 (por que está errada: 4 não confere: 4 + 4 = 8.)
+    - B) 5  **(correta)**
+    - C) 6 (por que está errada: 6 não confere: 4 + 6 = 10.)
+    - D) 13 (por que está errada: Somou 4 + 9 em vez de subtrair.)
+    - Acerto: Isso! 4 + y = 9 dá y = 5 peras.
+    - Erro: Substitua x = 4 em x + y = 9 e isole y.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q053** (numérica, fácil, fonte: ia) Na equação y = 2x + 1, qual é o valor de y quando x = 3?
+    - Figura: tabela
+    - Resposta: **7**
+    - Erro previsto 6: Esqueceu de somar 1.
+    - Erro previsto 5: Calculou 2 + 3 em vez de 2·3 + 1.
+    - Acerto: Exato! y = 2·3 + 1 = 7.
+    - Erro: Substitua x por 3, multiplique por 2 e some 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q054** (verdadeiro ou falso, fácil, fonte: ia) O ponto (0, 4) pertence à reta da equação y = x + 4.
+    - Figura: plano_cartesiano
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Para x = 0, temos y = 0 + 4 = 4.
+    - Erro: Substitua x = 0 na equação: y = 0 + 4 = 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q055** (múltipla escolha, fácil, fonte: ia) Observe o ponto A marcado no plano cartesiano. Qual par ordenado representa A?
+    - Figura: plano_cartesiano
+    - A) (-2, 3) (por que está errada: A está à direita do eixo y, então x é positivo.)
+    - B) (3, 2) (por que está errada: (3, 2) não confere: inverteu x e y.)
+    - C) (2, 3)  **(correta)**
+    - D) (2, -3) (por que está errada: A está acima do eixo x, então y é positivo.)
+    - Acerto: Certo! A está em x = 2 e y = 3, logo A = (2, 3).
+    - Erro: Leia primeiro a coordenada x (horizontal) e depois y (vertical).
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q056** (numérica, fácil, fonte: ia) Qual é o valor de y quando x = 0 na equação y = 3x − 2?
+    - Resposta: **-2**
+    - Erro previsto 2: Esqueceu o sinal negativo.
+    - Erro previsto 1: Calculou 3 − 2 sem zerar 3x.
+    - Acerto: Muito bem! 3·0 − 2 = −2.
+    - Erro: Para x = 0, o termo 3x vale zero.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q057** (verdadeiro ou falso, fácil, fonte: ia) Toda equação do 1º grau com duas variáveis (ax + by = c, com a e b não nulos) tem como gráfico uma reta no plano cartesiano.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Equações lineares em duas variáveis representam retas.
+    - Erro: Uma equação do 1º grau em x e y sempre gera uma reta.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q058** (múltipla escolha, fácil, fonte: ia) Qual dos pontos abaixo está sobre o eixo x (onde y = 0)?
+    - Figura: plano_cartesiano
+    - A) (0, 5) (por que está errada: (0, 5) está sobre o eixo y.)
+    - B) (1, 5) (por que está errada: (1, 5) não confere: y = 5 ≠ 0.)
+    - C) (5, 5) (por que está errada: (5, 5) não confere: y = 5 ≠ 0.)
+    - D) (5, 0)  **(correta)**
+    - Acerto: Exato! Todo ponto sobre o eixo x tem y = 0.
+    - Erro: No eixo x, a segunda coordenada (y) é sempre 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q059** (numérica, fácil, contextualizada, fonte: ia) Um estacionamento cobra R$ 5 fixos mais R$ 2 por hora (y = 2x + 5). Quanto paga quem fica 4 horas?
+    - Resposta: **13**
+    - Erro previsto 11: Calculou 2 + 4 + 5.
+    - Erro previsto 8: Esqueceu a taxa fixa de 5.
+    - Acerto: Correto! y = 2·4 + 5 = 13 reais.
+    - Erro: Substitua x = 4 em y = 2x + 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q060** (múltipla escolha, fácil, fonte: ia) Na equação y = x − 3, quando y = 0, qual é o valor de x?
+    - Figura: plano_cartesiano
+    - A) 3  **(correta)**
+    - B) 0 (por que está errada: 0 não confere: 0 − 3 = −3.)
+    - C) −3 (por que está errada: −3 não confere: −3 − 3 = −6.)
+    - D) 6 (por que está errada: 6 não confere: 6 − 3 = 3.)
+    - Acerto: Isso! 0 = x − 3 implica x = 3.
+    - Erro: Substitua y = 0 e resolva x − 3 = 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q061** (verdadeiro ou falso, fácil, fonte: ia) O par (1, 2) é solução da equação 2x + y = 5.
+    - Gabarito: **falso**
+    - Acerto: Falso! 2·1 + 2 = 4, que é diferente de 5.
+    - Erro: Teste x = 1 e y = 2: 2·1 + 2 = 4 ≠ 5.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q062** (múltipla escolha, fácil, fonte: ia) Pela tabela, qual equação relaciona x e y?
+    - Figura: tabela
+    - A) y = x + 1 (por que está errada: Para x = 2, x + 1 = 3 ≠ 4.)
+    - B) y = 2x  **(correta)**
+    - C) y = x + 2 (por que está errada: Para x = 1, x + 2 = 3 ≠ 2.)
+    - D) y = 3x (por que está errada: Para x = 1, 3x = 3 ≠ 2.)
+    - Acerto: Certo! Em todas as linhas, y é o dobro de x (y = 2x).
+    - Erro: Compare cada valor de y com o correspondente valor de x.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q063** (numérica, fácil, fonte: ia) Quantos pontos distintos são suficientes para determinar e traçar uma reta no plano cartesiano?
+    - Resposta: **2**
+    - Erro previsto 1: Por um único ponto passam infinitas retas.
+    - Erro previsto 3: Basta um número menor de pontos.
+    - Acerto: Exato! Por dois pontos distintos passa uma única reta.
+    - Erro: Dois pontos distintos já definem uma reta única.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q064** (verdadeiro ou falso, fácil, fonte: ia) A reta y = −x passa pela origem (0, 0).
+    - Figura: plano_cartesiano
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Quando x = 0, y = −0 = 0.
+    - Erro: Substitua x = 0 em y = −x.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) A soma de dois números x e y é 12 (x + y = 12). Se y = 7, quanto vale x?
+    - A) 4 (por que está errada: 4 não confere: 4 + 7 = 11.)
+    - B) 6 (por que está errada: 6 não confere: 6 + 7 = 13.)
+    - C) 5  **(correta)**
+    - D) 19 (por que está errada: Somou em vez de subtrair.)
+    - Acerto: Muito bem! x = 12 − 7 = 5.
+    - Erro: Isole x subtraindo 7 de 12.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q066** (numérica, fácil, fonte: ia) Na reta y = x + 2, qual é a coordenada y do ponto cuja coordenada x é 4?
+    - Figura: plano_cartesiano
+    - Resposta: **6**
+    - Erro previsto 2: Subtraiu em vez de somar.
+    - Erro previsto 8: Multiplicou 4 por 2.
+    - Acerto: Correto! y = 4 + 2 = 6.
+    - Erro: Substitua x = 4 em y = x + 2.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q067** (múltipla escolha, fácil, fonte: ia) Qual par ordenado é solução de y = 3x?
+    - A) (1, 4) (por que está errada: (1, 4) não confere: 3·1 = 3 ≠ 4.)
+    - B) (2, 5) (por que está errada: (2, 5) não confere: 3·2 = 6 ≠ 5.)
+    - C) (3, 6) (por que está errada: (3, 6) não confere: 3·3 = 9 ≠ 6.)
+    - D) (2, 6)  **(correta)**
+    - Acerto: Certo! Para x = 2, y = 3·2 = 6.
+    - Erro: Multiplique x por 3 e confira se dá y.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q068** (verdadeiro ou falso, fácil, fonte: ia) A equação x + y = 4 possui apenas uma única solução real.
+    - Gabarito: **falso**
+    - Acerto: Falso! Existem infinitos pares (x, y) cuja soma é 4.
+    - Erro: Uma equação linear com duas variáveis tem infinitas soluções.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q069** (múltipla escolha, fácil, fonte: ia) A reta do gráfico corta o eixo y em qual ponto?
+    - Figura: plano_cartesiano
+    - A) (0, 1)  **(correta)**
+    - B) (1, 0) (por que está errada: Esse é o ponto (1, 0), no eixo x.)
+    - C) (0, −1) (por que está errada: O corte no eixo y é positivo.)
+    - D) (−1, 0) (por que está errada: Esse é o ponto (−1, 0), no eixo x.)
+    - Acerto: Exato! Quando x = 0, a reta y = x + 1 corta o eixo y em (0, 1).
+    - Erro: Procure onde a reta cruza a linha vertical x = 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q070** (numérica, fácil, fonte: ia) Qual é o valor de x na equação 2x + y = 10 quando y = 4?
+    - Resposta: **3**
+    - Erro previsto 6: Esqueceu de dividir por 2.
+    - Erro previsto 7: Somou 4 em vez de subtrair.
+    - Acerto: Isso! 2x + 4 = 10 → 2x = 6 → x = 3.
+    - Erro: Substitua y = 4 e resolva 2x = 6.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q071** (múltipla escolha, média, fonte: ia) Qual equação corresponde à reta desenhada no plano cartesiano?
+    - Figura: plano_cartesiano
+    - A) y = x + 1 (por que está errada: Para x = 1, x + 1 = 2, mas a reta passa por (1, 3).)
+    - B) y = 2x + 1  **(correta)**
+    - C) y = 2x − 1 (por que está errada: A reta corta o eixo y em +1, não −1.)
+    - D) y = −2x + 1 (por que está errada: A reta é crescente, então a inclinação é positiva.)
+    - Acerto: Perfeito! Passa por (0, 1) e (1, 3): coeficiente angular 2 e linear 1.
+    - Erro: Leia o ponto no eixo y (valor de b) e o quanto y sobe quando x aumenta 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q072** (numérica, média, fonte: ia) Em qual valor de x a reta y = −x + 4 corta o eixo x?
+    - Figura: plano_cartesiano
+    - Resposta: **4**
+    - Erro previsto -4: Inverteu o sinal ao passar −x para o outro lado.
+    - Erro previsto 0: 0 é onde ela corta o eixo y, não o eixo x.
+    - Acerto: Correto! Para y = 0, temos 0 = −x + 4 → x = 4.
+    - Erro: Faça y = 0 e resolva a equação.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q073** (múltipla escolha, média, contextualizada, fonte: ia) Um táxi cobra R$ 6 de bandeirada + R$ 2 por km (y = 2x + 6). Pela tabela, qual é o valor de y para x = 5 km?
+    - Figura: tabela
+    - A) R$ 13 (por que está errada: R$ 13 não confere: 2 + 5 + 6 = 13.)
+    - B) R$ 14 (por que está errada: R$ 14 não confere: 2·4 + 6 = 14.)
+    - C) R$ 16  **(correta)**
+    - D) R$ 18 (por que está errada: R$ 18 não confere: 2·6 + 6 = 18.)
+    - Acerto: Exato! y = 2·5 + 6 = 16 reais.
+    - Erro: Substitua x = 5 na fórmula y = 2x + 6.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q074** (verdadeiro ou falso, média, fonte: ia) As retas y = x + 1 e y = x − 2 se cruzam no primeiro quadrante.
+    - Figura: plano_cartesiano
+    - Gabarito: **falso**
+    - Acerto: Falso! Elas têm o mesmo coeficiente angular (1), logo são paralelas e nunca se cruzam.
+    - Erro: Compare o coeficiente que multiplica x nas duas equações.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q075** (numérica, média, fonte: ia) O ponto (2, k) pertence à reta 3x + y = 11. Qual é o valor de k?
+    - Figura: plano_cartesiano
+    - Resposta: **5**
+    - Erro previsto 9: Calculou 11 − 2 sem multiplicar 2 por 3.
+    - Erro previsto 17: Somou 6 + 11; confira a operação pedida no enunciado.
+    - Acerto: Muito bem! 3·2 + k = 11 → 6 + k = 11 → k = 5.
+    - Erro: Substitua x = 2 e y = k na equação.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q076** (múltipla escolha, média, fonte: ia) Qual reta do gráfico representa a equação x + y = 3?
+    - Figura: plano_cartesiano
+    - A) A reta que passa por (0, 3) e (1, 4) (por que está errada: Em (1, 4), 1 + 4 = 5 ≠ 3.)
+    - B) A reta que passa por (0, −3) e (3, 0) (por que está errada: Em (0, −3), 0 + (−3) = −3 ≠ 3.)
+    - C) A reta que passa por (0, 0) e (1, 3) (por que está errada: Em (0, 0), 0 + 0 = 0 ≠ 3.)
+    - D) A reta que passa por (0, 3) e (3, 0)  **(correta)**
+    - Acerto: Certo! 0 + 3 = 3 e 3 + 0 = 3.
+    - Erro: Reescreva como y = −x + 3 e teste os pares.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q077** (numérica, média, fonte: ia) Qual é a coordenada x do ponto de interseção das retas y = x + 1 e y = −x + 5?
+    - Figura: plano_cartesiano
+    - Resposta: **2**
+    - Erro previsto 3: 3 é a coordenada y do encontro, não x.
+    - Erro previsto 4: Esqueceu de dividir 4 por 2.
+    - Acerto: Exato! x + 1 = −x + 5 → 2x = 4 → x = 2.
+    - Erro: Iguale os dois valores de y e resolva para x.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q078** (múltipla escolha, média, fonte: ia) Escrevendo a equação 2x − y = 4 na forma reduzida y = ax + b, obtemos:
+    - Figura: plano_cartesiano
+    - A) y = 2x − 4  **(correta)**
+    - B) y = 2x + 4 (por que está errada: Ao passar y para a direita e 4 para a esquerda, o 4 fica negativo.)
+    - C) y = −2x + 4 (por que está errada: Dividindo por −1, os sinais mudam para +2x e −4.)
+    - D) y = −2x − 4 (por que está errada: O sinal do 2x fica positivo.)
+    - Acerto: Correto! 2x − y = 4 → 2x − 4 = y → y = 2x − 4.
+    - Erro: Isole y passando o −y para o outro lado.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q079** (verdadeiro ou falso, média, fonte: ia) A reta y = 0,5x + 1 passa pelo ponto (4, 3).
+    - Figura: plano_cartesiano
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 0,5·4 + 1 = 2 + 1 = 3.
+    - Erro: Substitua x = 4 na equação e confira se y = 3.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q080** (múltipla escolha, média, fonte: ia) Na reta x − 2y = 6, qual é o valor de y quando x = 0?
+    - Figura: tabela
+    - A) −6 (por que está errada: Esqueceu de dividir por −2.)
+    - B) −3  **(correta)**
+    - C) 3 (por que está errada: 6 ÷ (−2) = −3, não +3.)
+    - D) 6 (por que está errada: Não dividiu por −2.)
+    - Acerto: Isso! −2y = 6 → y = −3.
+    - Erro: Substitua x = 0 e divida 6 por −2.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q081** (numérica, difícil, fonte: ia) Qual é a área do triângulo formado pelos eixos x e y e pela reta y = −2x + 6?
+    - Figura: plano_cartesiano
+    - Resposta: **9**
+    - Erro previsto 18: Esqueceu de dividir base × altura por 2.
+    - Erro previsto 12: Usou base errada; confira a operação pedida no enunciado.
+    - Acerto: Perfeito! Cortes nos eixos: (3, 0) e (0, 6). Área = (3 × 6) ÷ 2 = 9.
+    - Erro: Encontre os cortes nos eixos x e y e calcule (base × altura) / 2.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q082** (numérica, difícil, fonte: ia) Para qual valor de k o ponto (k, k + 1) pertence à reta 2x − y = 3?
+    - Figura: plano_cartesiano
+    - Resposta: **4**
+    - Erro previsto 2: Esqueceu de distribuir o sinal negativo em −(k + 1).
+    - Erro previsto -4: Sinal invertido; confira a operação pedida no enunciado.
+    - Acerto: Excelente! 2k − (k + 1) = 3 → k − 1 = 3 → k = 4.
+    - Erro: Substitua x = k e y = k + 1, lembrando dos parênteses.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Dois planos de internet têm equações de custo: A: y = 10x + 20 e B: y = 15x (x em GB extras). Em que ponto (x, y) os custos se igualam?
+    - Figura: tabela
+    - A) (2, 30) (por que está errada: Em x = 2, A custa 40 e B custa 30.)
+    - B) (6, 80) (por que está errada: Em x = 6, A custa 80 e B custa 90.)
+    - C) (5, 75) (por que está errada: Em x = 5, A custa 70 e B custa 75.)
+    - D) (4, 60)  **(correta)**
+    - Acerto: Muito bem! 10x + 20 = 15x → 5x = 20 → x = 4 e y = 60.
+    - Erro: Iguale as duas equações para encontrar x e depois calcule y.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q084** (numérica, difícil, fonte: ia) Qual é a soma x + y das coordenadas do ponto de encontro das retas y = 2x − 1 e y = x + 3?
+    - Figura: plano_cartesiano
+    - Resposta: **11**
+    - Erro previsto 4: 4 é apenas o valor de x.
+    - Erro previsto 7: 7 é apenas o valor de y.
+    - Acerto: Certo! 2x − 1 = x + 3 → x = 4 e y = 7; logo x + y = 11.
+    - Erro: Primeiro ache o ponto (x, y) igualando y, depois some x + y.
+    - Obs.: ____________________
+
 ### 9A1.8: Representações de função afim e quadrática
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A1.8_l01: Representações de função afim e quadrática
 
@@ -12419,9 +23449,304 @@ Obs.: ____________________
     - Erro: A resposta certa é 9 (Δ = 36 − 4k = 0 => k = 9).
     - Obs.: ____________________
 
+- [ ] **9A1.8_q051** (múltipla escolha, fácil, fonte: ia) O gráfico de uma função quadrática f(x) = ax² + bx + c (a ≠ 0) é sempre uma:
+    - Figura: plano_cartesiano
+    - A) parábola  **(correta)**
+    - B) reta (por que está errada: Reta é o gráfico da função afim.)
+    - C) circunferência (por que está errada: Circunferência não é gráfico de função.)
+    - D) hipérbole (por que está errada: Hipérbole é de função inversa.)
+    - Acerto: Correto! Toda função do 2º grau tem gráfico em forma de parábola.
+    - Erro: Lembre: afim = reta, quadrática = parábola.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q052** (verdadeiro ou falso, fácil, fonte: ia) Se na função quadrática f(x) = ax² + bx + c temos a > 0, a concavidade da parábola é voltada para cima.
+    - Figura: plano_cartesiano
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! a > 0 abre para cima (tem ponto de mínimo).
+    - Erro: Observe o exemplo f(x) = x².
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q053** (múltipla escolha, fácil, fonte: ia) A função afim f(x) = −2x + 3 é:
+    - A) crescente (por que está errada: Seria crescente se a > 0.)
+    - B) decrescente  **(correta)**
+    - C) constante (por que está errada: Seria constante se a = 0.)
+    - D) quadrática (por que está errada: quadrática não confere: não há termo x².)
+    - Acerto: Exato! Como a = −2 < 0, a função é decrescente.
+    - Erro: Olhe o sinal do coeficiente que multiplica x.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q054** (numérica, fácil, fonte: ia) Qual é o valor de f(2) para a função f(x) = 3x + 1?
+    - Figura: tabela
+    - Resposta: **7**
+    - Erro previsto 6: Esqueceu de somar 1.
+    - Acerto: Certo! f(2) = 3·2 + 1 = 7.
+    - Erro: A resposta correta é 7 (f(2) = 3·2 + 1 = 7).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q055** (verdadeiro ou falso, fácil, fonte: ia) A função f(x) = 2x + 5 corta o eixo y no ponto (0, 5).
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! f(0) = 2·0 + 5 = 5.
+    - Erro: A afirmação é verdadeiro (f(0) = 2·0 + 5 = 5).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q056** (múltipla escolha, fácil, fonte: ia) Pelo gráfico, a parábola tem concavidade para baixo porque:
+    - Figura: plano_cartesiano
+    - A) b < 0 (por que está errada: b não define a concavidade.)
+    - B) a > 0 (por que está errada: a > 0 abre para cima.)
+    - C) a < 0  **(correta)**
+    - D) c = 0 (por que está errada: c é apenas o corte no eixo y.)
+    - Acerto: Isso! A abertura para baixo indica a < 0.
+    - Erro: A concavidade depende exclusivamente do sinal de a.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q057** (numérica, fácil, fonte: ia) Qual é o valor de f(3) na função f(x) = x²?
+    - Resposta: **9**
+    - Erro previsto 6: Multiplicou 3 por 2 em vez de elevar ao quadrado.
+    - Acerto: Muito bem! f(3) = 3² = 9.
+    - Erro: A resposta correta é 9 (f(3) = 3² = 9).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q058** (múltipla escolha, fácil, fonte: ia) Qual das tabelas representa uma função afim (crescimento constante)?
+    - Figura: tabela
+    - A) x: 0, 1, 2 → y: 0, 1, 8 (por que está errada: Diferenças 1 e 7 (cúbica).)
+    - B) x: 0, 1, 2 → y: 0, 1, 4 (por que está errada: Diferenças 1 e 3 (quadrática).)
+    - C) x: 0, 1, 2 → y: 1, 2, 4 (por que está errada: Dobra a cada passo (exponencial).)
+    - D) x: 0, 1, 2 → y: 1, 3, 5  **(correta)**
+    - Acerto: Exato! Em (1, 3, 5), y sempre aumenta +2 quando x aumenta +1.
+    - Erro: Em uma função afim, a variação de y é sempre constante.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q059** (verdadeiro ou falso, fácil, fonte: ia) Toda função afim tem um gráfico curvo.
+    - Gabarito: **falso**
+    - Acerto: Falso! O gráfico da função afim é sempre uma reta.
+    - Erro: A curva (parábola) é da função quadrática.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q060** (numérica, fácil, fonte: ia) Onde o gráfico de f(x) = x² − 9 corta o eixo y? Informe apenas o valor de y.
+    - Figura: plano_cartesiano
+    - Resposta: **-9**
+    - Erro previsto 9: Esqueceu o sinal negativo.
+    - Acerto: Correto! f(0) = 0² − 9 = −9.
+    - Erro: A resposta correta é -9 (f(0) = 0² − 9 = −9).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q061** (múltipla escolha, fácil, fonte: ia) Na função f(x) = 4x − 2, qual é o coeficiente linear (corte no eixo y)?
+    - A) −2  **(correta)**
+    - B) 4 (por que está errada: 4 é o coeficiente angular (inclinação).)
+    - C) 2 (por que está errada: Faltou o sinal negativo.)
+    - D) 0 (por que está errada: 0 não confere: f(0) = −2, não 0.)
+    - Acerto: Certo! b = −2.
+    - Erro: Na forma ax + b, o coeficiente linear é b.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q062** (verdadeiro ou falso, fácil, fonte: ia) O gráfico de f(x) = 5x passa pela origem (0, 0).
+    - Figura: plano_cartesiano
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Como b = 0, f(0) = 0.
+    - Erro: A afirmação é verdadeiro (Como b = 0, f(0) = 0).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q063** (numérica, fácil, fonte: ia) Qual é o zero (raiz) da função afim f(x) = 2x − 8?
+    - Resposta: **4**
+    - Erro previsto -4: Sinal trocado ao isolar x.
+    - Acerto: Isso! 2x − 8 = 0 → x = 4.
+    - Erro: Iguale f(x) a zero e resolva.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q064** (múltipla escolha, fácil, fonte: ia) Observe o gráfico da reta. Ela representa uma função:
+    - Figura: plano_cartesiano
+    - A) decrescente (por que está errada: A reta sobe da esquerda para a direita.)
+    - B) crescente  **(correta)**
+    - C) constante (por que está errada: constante não confere: não é horizontal.)
+    - D) quadrática (por que está errada: quadrática não confere: não é curva.)
+    - Acerto: Exato! Como y aumenta quando x aumenta, ela é crescente.
+    - Erro: Observe o comportamento da reta da esquerda para a direita.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q065** (verdadeiro ou falso, fácil, fonte: ia) Na função f(x) = −x² + 4, o vértice é um ponto de máximo.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Como a = −1 < 0, a parábola abre para baixo e o vértice é o ponto mais alto.
+    - Erro: A afirmação é verdadeiro (Como a = −1 < 0, a parábola abre para baixo e o vértice é o ponto mais alto).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q066** (numérica, fácil, fonte: ia) Na tabela da função f(x) = x² + 1, qual é o valor de f(2)?
+    - Figura: tabela
+    - Resposta: **5**
+    - Erro previsto 3: Esqueceu de elevar 2 ao quadrado.
+    - Acerto: Muito bem! f(2) = 2² + 1 = 5.
+    - Erro: Calcule 2² e depois some 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q067** (múltipla escolha, fácil, fonte: ia) Qual função corresponde à descrição: "taxa fixa de 10 mais 3 por unidade"?
+    - A) f(x) = 3x² + 10 (por que está errada: Não há termo quadrático.)
+    - B) f(x) = 10x + 3 (por que está errada: Inverteu o fixo com a taxa por unidade.)
+    - C) f(x) = 3x + 10  **(correta)**
+    - D) f(x) = 13x (por que está errada: Não pode somar 10 com 3x.)
+    - Acerto: Correto! Valor fixo = b = 10; taxa = a = 3.
+    - Erro: Taxa por unidade multiplica x.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q068** (verdadeiro ou falso, fácil, fonte: ia) Uma função quadrática pode ter 0, 1 ou 2 raízes reais.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! A parábola pode não tocar, tocar em 1 ponto ou cortar em 2 pontos o eixo x.
+    - Erro: A afirmação é verdadeiro (A parábola pode não tocar, tocar em 1 ponto ou cortar em 2 pontos o eixo x).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q069** (múltipla escolha, fácil, fonte: ia) Pelo gráfico, qual é o ponto mais baixo (vértice) da parábola?
+    - Figura: plano_cartesiano
+    - A) (2, 0) (por que está errada: O vértice fica em x = 0.)
+    - B) (0, 2) (por que está errada: A parábola está abaixo de y = 2.)
+    - C) (−2, 0) (por que está errada: Está simétrica sobre o eixo y.)
+    - D) (0, −2)  **(correta)**
+    - Acerto: Exato! O vértice de y = x² − 2 fica em (0, −2).
+    - Erro: Localize o ponto mínimo no eixo y.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q070** (numérica, fácil, fonte: ia) Para f(x) = −x + 6, qual é o valor de f(6)?
+    - Resposta: **0**
+    - Erro previsto 12: Somou em vez de considerar −6 + 6.
+    - Acerto: Certo! f(6) = −6 + 6 = 0.
+    - Erro: A resposta correta é 0 (f(6) = −6 + 6 = 0).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q071** (múltipla escolha, média, fonte: ia) Qual função quadrática representa o gráfico desenhado?
+    - Figura: plano_cartesiano
+    - A) f(x) = x² − 1  **(correta)**
+    - B) f(x) = x² + 1 (por que está errada: Corta o eixo y em −1, não +1.)
+    - C) f(x) = −x² + 1 (por que está errada: A concavidade é para cima (a > 0).)
+    - D) f(x) = 2x − 1 (por que está errada: É uma curva, não uma reta.)
+    - Acerto: Correto! Vértice em (0, −1), raízes −1 e 1 → f(x) = x² − 1.
+    - Erro: Olhe a concavidade e o ponto de corte no eixo y.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q072** (numérica, média, fonte: ia) Qual é a coordenada x do vértice (xᵥ = −b/2a) de f(x) = x² − 4x + 3?
+    - Figura: plano_cartesiano
+    - Resposta: **2**
+    - Erro previsto -2: Esqueceu o sinal negativo na fórmula.
+    - Erro previsto 4: Esqueceu de dividir por 2a = 2.
+    - Acerto: Exato! xᵥ = −(−4)/(2·1) = 2.
+    - Erro: A resposta correta é 2 (xᵥ = −(−4)/(2·1) = 2).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q073** (múltipla escolha, média, fonte: ia) Pela tabela, qual lei de formação corresponde aos pontos?
+    - Figura: tabela
+    - A) f(x) = x² (por que está errada: Para x = 0, y é −2.)
+    - B) f(x) = x² − 2  **(correta)**
+    - C) f(x) = 2x − 2 (por que está errada: Para x = 2, 2·2 − 2 = 2, confere, mas para x = −2 dá −6 ≠ 2.)
+    - D) f(x) = x² + 2 (por que está errada: Para x = 0, y é −2, não +2.)
+    - Acerto: Perfeito! Todos os pontos (−2, 2), (0, −2) e (2, 2) satisfazem x² − 2.
+    - Erro: Teste x = 0 e x = −2 nas alternativas.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q074** (verdadeiro ou falso, média, fonte: ia) A reta f(x) = 2x + 1 e a parábola g(x) = x² não têm ponto em comum no primeiro quadrante.
+    - Figura: plano_cartesiano
+    - Gabarito: **falso**
+    - Acerto: Falso! Elas se cruzam no ponto (2, 5)? Não: 2²=4 e 2·2+1=5; mas em x ≈ 2,41 elas se cruzam no 1º quadrante.
+    - Erro: Veja o gráfico: a reta corta a parábola em dois pontos.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q075** (numérica, média, fonte: ia) Qual é o valor mínimo (yᵥ) da função f(x) = x² − 4x + 5?
+    - Figura: plano_cartesiano
+    - Resposta: **1**
+    - Erro previsto 2: 2 é xᵥ, não yᵥ; confira a operação pedida no enunciado.
+    - Erro previsto 5: 5 é o corte no eixo y.
+    - Acerto: Muito bem! xᵥ = 2 → yᵥ = 2² − 4·2 + 5 = 1.
+    - Erro: Ache xᵥ = −b/2a e substitua na função.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q076** (múltipla escolha, média, fonte: ia) Na função f(x) = −x² + 2x + 3, o gráfico corta o eixo y em:
+    - Figura: plano_cartesiano
+    - A) (0, −1) (por que está errada: −1 é o coeficiente a.)
+    - B) (0, 2) (por que está errada: 2 é o coeficiente b.)
+    - C) (0, 3)  **(correta)**
+    - D) (3, 0) (por que está errada: Esse ponto está no eixo x.)
+    - Acerto: Certo! f(0) = 3, logo (0, 3).
+    - Erro: O corte no eixo y é sempre (0, c).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q077** (numérica, média, fonte: ia) Qual é o coeficiente angular a da reta que passa por (0, 2) e (3, 8)?
+    - Figura: plano_cartesiano
+    - Resposta: **2**
+    - Erro previsto 3: 3 é a variação de x.
+    - Erro previsto 6: Esqueceu de dividir pela variação de x (3).
+    - Acerto: Exato! a = (8 − 2)/(3 − 0) = 6/3 = 2.
+    - Erro: A resposta correta é 2 (a = (8 − 2)/(3 − 0) = 6/3 = 2).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q078** (múltipla escolha, média, fonte: ia) Qual é o eixo de simetria da parábola f(x) = x² − 6x + 5?
+    - Figura: plano_cartesiano
+    - A) x = 5 (por que está errada: 5 é o corte no eixo y.)
+    - B) x = −3 (por que está errada: x = −3 não confere: sinal invertido.)
+    - C) x = 6 (por que está errada: Esqueceu de dividir por 2.)
+    - D) x = 3  **(correta)**
+    - Acerto: Isso! O eixo de simetria passa pelo vértice: x = −(−6)/2 = 3.
+    - Erro: A resposta correta é x = 3 (O eixo de simetria passa pelo vértice: x = −(−6)/2 = 3).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q079** (verdadeiro ou falso, média, fonte: ia) No gráfico de f(x) = x² − 2x, a função é positiva entre x = 0 e x = 2.
+    - Figura: plano_cartesiano
+    - Gabarito: **falso**
+    - Acerto: Falso! Como a > 0, entre as raízes 0 e 2 a parábola fica abaixo do eixo x (negativa).
+    - Erro: Teste x = 1: 1² − 2 = −1 < 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q080** (múltipla escolha, média, contextualizada, fonte: ia) A altura de uma bola lançada é h(t) = −t² + 4t (em metros). Pela tabela, em qual instante ela atinge a altura máxima de 4 m?
+    - Figura: tabela
+    - A) t = 2 s  **(correta)**
+    - B) t = 1 s (por que está errada: t = 1 s não confere: h(1) = 3 m.)
+    - C) t = 3 s (por que está errada: t = 3 s não confere: h(3) = 3 m.)
+    - D) t = 4 s (por que está errada: h(4) = 0 m (volta ao chão).)
+    - Acerto: Perfeito! Em t = 2 s, h(2) = −4 + 8 = 4 m (vértice).
+    - Erro: Procure o maior valor de h(t) na tabela.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q081** (numérica, difícil, contextualizada, fonte: ia) O lucro de uma loja é L(x) = −x² + 6x − 5 (x em centenas de peças). Qual é o lucro máximo (yᵥ)?
+    - Figura: plano_cartesiano
+    - Resposta: **4**
+    - Erro previsto 3: 3 é o valor de xᵥ.
+    - Acerto: Excelente! xᵥ = −6/(−2) = 3 → L(3) = −9 + 18 − 5 = 4.
+    - Erro: Calcule xᵥ e substitua em L(x).
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q082** (múltipla escolha, difícil, fonte: ia) Em quais pontos a reta y = x + 2 e a parábola y = x² se cruzam?
+    - Figura: plano_cartesiano
+    - A) (−2, 0) e (1, 1) (por que está errada: (−2, 0) e (1, 1) não confere: (−2)² = 4 ≠ 0.)
+    - B) (−1, 1) e (2, 4)  **(correta)**
+    - C) (0, 2) e (2, 4) (por que está errada: (0, 2) e (2, 4) não confere: 0² = 0 ≠ 2.)
+    - D) (1, 1) e (2, 4) (por que está errada: Em x = 1, 1 + 2 = 3 ≠ 1.)
+    - Acerto: Brilhante! x² = x + 2 → x² − x − 2 = 0 → x = −1 ou x = 2.
+    - Erro: Iguale as duas leis e resolva a equação do 2º grau.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q083** (numérica, difícil, fonte: ia) Uma função quadrática tem vértice em (2, −1) e passa por (0, 3). Qual é o valor de f(4)?
+    - Figura: plano_cartesiano
+    - Resposta: **3**
+    - Erro previsto -1: −1 é o valor no vértice (x = 2).
+    - Acerto: Perfeito! Por simetria em relação a x = 2, x = 4 está à mesma distância que x = 0, logo f(4) = f(0) = 3.
+    - Erro: Use a simetria da parábola em torno de xᵥ = 2.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q084** (múltipla escolha, difícil, fonte: ia) Sobre o gráfico de f(x) = x² − 4 e g(x) = −x² + 4, é correto afirmar que:
+    - Figura: plano_cartesiano
+    - A) Ambas têm raízes (−2 e 2) e vértices opostos  **(correta)**
+    - B) Ambas têm vértice na origem (0, 0) e sem raízes (por que está errada: O vértice fica em (0, −4) e (0, 4), não na origem.)
+    - C) Uma é reta crescente e a outra é parábola (por que está errada: Ambas têm termo x², portanto são parábolas.)
+    - D) As duas têm concavidade voltada para baixo (por que está errada: Apenas g(x) = 4 − x² tem concavidade para baixo.)
+    - Acerto: Exato! Raízes iguais (−2 e 2) e vértices (0, −4) e (0, 4).
+    - Erro: Compare raízes, concavidade e vértices das duas curvas.
+    - Obs.: ____________________
+
+- [ ] **9A1.8_q085** (numérica, difícil, fonte: ia) Qual é a soma x₁ + x₂ + yᵥ para a função f(x) = x² − 2x − 3?
+    - Figura: plano_cartesiano
+    - Resposta: **-2**
+    - Erro previsto 2: Esqueceu o sinal negativo de yᵥ = −4.
+    - Acerto: Excelente! x₁ + x₂ = 2; xᵥ = 1 → yᵥ = 1 − 2 − 3 = −4; total = 2 + (−4) = −2.
+    - Erro: Some S = −b/a com o valor mínimo yᵥ.
+    - Obs.: ____________________
+
 ### 9A2.5: Problemas com função afim
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+44 questões (21 fáceis, 13 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A2.5_l01: Problemas com função afim
 
@@ -12586,9 +23911,262 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 155,00 (R$ 35 fixo + R$ 3/km).
     - Obs.: ____________________
 
+- [ ] **9A2.5_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Um estacionamento cobra R$ 4 fixos mais R$ 3 por hora. Qual função dá o valor P(h) em função das horas h?
+    - Figura: tabela
+    - A) P(h) = 3h + 4  **(correta)**
+    - B) P(h) = 4h + 3 (por que está errada: Inverteu a taxa horária com o valor fixo.)
+    - C) P(h) = 7h (por que está errada: Não se pode somar fixo com variável.)
+    - D) P(h) = 3h − 4 (por que está errada: A taxa fixa é somada, não subtraída.)
+    - Acerto: Correto! Valor por hora multiplica h; o fixo é somado.
+    - Erro: Identifique a parte fixa (b) e a variável (a).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q052** (numérica, fácil, contextualizada, fonte: ia) Um plano de celular cobra R$ 20 fixos mais R$ 2 por GB extra: P(x) = 2x + 20. Quanto paga quem usa 5 GB extras?
+    - Resposta: **30**
+    - Erro previsto 27: Calculou 2 + 5 + 20.
+    - Acerto: Exato! 2·5 + 20 = 30 reais.
+    - Erro: Substitua x = 5 na fórmula.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q053** (numérica, fácil, contextualizada, fonte: ia) Um táxi cobra R$ 5 de bandeirada + R$ 3 por km. Quanto custa uma corrida de 6 km?
+    - Figura: tabela
+    - Resposta: **23**
+    - Erro previsto 18: Esqueceu de somar a bandeirada de R$ 5.
+    - Acerto: Certo! 5 + 3·6 = 23 reais.
+    - Erro: Multiplique 6 por 3 e some 5.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma loja paga salário fixo de R$ 1.200 mais R$ 50 por venda. Qual é o salário para 4 vendas?
+    - Figura: grafico_colunas
+    - A) R$ 1.250 (por que está errada: Somou apenas 1 venda.)
+    - B) R$ 1.400  **(correta)**
+    - C) R$ 1.350 (por que está errada: R$ 1.350 não confere: somou 3 vendas.)
+    - D) R$ 1.450 (por que está errada: R$ 1.450 não confere: somou 5 vendas.)
+    - Acerto: Isso! 1.200 + 4·50 = 1.400 reais.
+    - Erro: Calcule 4 × 50 e some a 1.200.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q055** (numérica, fácil, contextualizada, fonte: ia) Um reservatório tem 100 L e enche 10 L por minuto: V(t) = 10t + 100. Qual o volume após 3 minutos?
+    - Resposta: **130**
+    - Erro previsto 113: Somou 10 + 3 em vez de multiplicar.
+    - Acerto: Muito bem! 10·3 + 100 = 130 L.
+    - Erro: A resposta correta é 130 (10·3 + 100 = 130 L).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q056** (múltipla escolha, fácil, contextualizada, fonte: ia) Um tanque cheio tem 80 L e perde 4 L por minuto. Qual função descreve o volume V(t)?
+    - Figura: tabela
+    - A) V(t) = 80 + 4t (por que está errada: Está perdendo água, logo é negativo.)
+    - B) V(t) = 4t − 80 (por que está errada: V(t) = 4t − 80 não confere: começa com +80 L.)
+    - C) V(t) = 80 − 4t  **(correta)**
+    - D) V(t) = 76t (por que está errada: Não se subtrai 80 − 4t como 76t.)
+    - Acerto: Exato! Começa em 80 e diminui 4 a cada minuto.
+    - Erro: Use V(t) = inicial − taxa·t.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q057** (numérica, fácil, contextualizada, fonte: ia) Um app de entregas cobra R$ 6 por km mais R$ 2 de taxa fixa. Qual é o custo de uma entrega de 5 km?
+    - Resposta: **32**
+    - Erro previsto 30: Esqueceu a taxa fixa de R$ 2.
+    - Acerto: Correto! 6·5 + 2 = 32 reais.
+    - Erro: A resposta correta é 32 (6·5 + 2 = 32 reais).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q058** (múltipla escolha, fácil, contextualizada, fonte: ia) No gráfico, o custo fixo (taxa inicial quando x = 0) é:
+    - Figura: plano_cartesiano
+    - A) R$ 8 (por que está errada: R$ 8 não confere: 8 é para x = 6.)
+    - B) R$ 4 (por que está errada: R$ 4 não confere: 4 é para x = 2.)
+    - C) R$ 6 (por que está errada: R$ 6 não confere: 6 é para x = 4.)
+    - D) R$ 2  **(correta)**
+    - Acerto: Certo! Em x = 0, a reta corta o eixo y em 2.
+    - Erro: Leia o valor de y no ponto em que x = 0.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q059** (numérica, fácil, contextualizada, fonte: ia) Uma vela de 20 cm queima 2 cm por hora: h(t) = 20 − 2t. Qual é a altura após 4 horas?
+    - Figura: reta_numerica
+    - Resposta: **12**
+    - Erro previsto 14: Subtraiu 6 em vez de 8.
+    - Acerto: Isso! 20 − 2·4 = 12 cm.
+    - Erro: A resposta correta é 12 (20 − 2·4 = 12 cm).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma academia, o total pago em m meses é P(m) = 80m + 40. O que representa o número 40?
+    - A) A taxa de matrícula  **(correta)**
+    - B) A mensalidade (por que está errada: A mensalidade é R$ 80 (multiplica m).)
+    - C) O desconto (por que está errada: Está sendo somado, não descontado.)
+    - D) O número de meses (por que está errada: Os meses são representados por m.)
+    - Acerto: Muito bem! 40 é o valor fixo pago uma única vez (matrícula).
+    - Erro: O termo independente b é o valor fixo inicial.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q061** (numérica, fácil, contextualizada, fonte: ia) Para C(x) = 10x + 50, quantas unidades x foram produzidas se C(x) = 90?
+    - Figura: tabela
+    - Resposta: **4**
+    - Erro previsto 9: Esqueceu de subtrair 50 antes de dividir por 10.
+    - Acerto: Exato! 10x = 40 → x = 4.
+    - Erro: A resposta correta é 4 (10x = 40 → x = 4).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Um ciclista pedala a 15 km/h. Qual função dá a distância d(t) em t horas?
+    - A) d(t) = 15 + t (por que está errada: Somar velocidade e tempo não dá distância.)
+    - B) d(t) = 15t  **(correta)**
+    - C) d(t) = t/15 (por que está errada: Inverteu multiplicação por divisão.)
+    - D) d(t) = 15 − t (por que está errada: Distância aumenta com o tempo.)
+    - Acerto: Correto! Distância = velocidade × tempo = 15t.
+    - Erro: A resposta correta é d(t) = 15t (Distância = velocidade × tempo = 15t).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q063** (numérica, fácil, contextualizada, fonte: ia) Um estacionamento cobra R$ 6 na primeira hora mais R$ 2 por hora extra. Quanto custa ficar 1 + 3 = 4 horas?
+    - Figura: tabela
+    - Resposta: **12**
+    - Erro previsto 14: Cobrou R$ 2 pela primeira hora também.
+    - Acerto: Certo! 6 + 3·2 = 12 reais.
+    - Erro: Some R$ 6 fixos com 3 horas extras de R$ 2.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) A temperatura de uma sala sobe 2 °C por hora, partindo de 18 °C. Qual é a temperatura após 3 horas?
+    - A) 20 °C (por que está errada: Subiu apenas 1 hora.)
+    - B) 22 °C (por que está errada: Subiu apenas 2 horas.)
+    - C) 24 °C  **(correta)**
+    - D) 26 °C (por que está errada: 26 °C não confere: subiu 4 horas.)
+    - Acerto: Isso! 18 + 2·3 = 24 °C.
+    - Erro: A resposta correta é 24 °C (18 + 2·3 = 24 °C).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q065** (numérica, fácil, contextualizada, fonte: ia) Uma assinatura custa P(m) = 30m + 10. Quanto se paga por 2 meses?
+    - Figura: grafico_colunas
+    - Resposta: **70**
+    - Erro previsto 60: Esqueceu de somar 10.
+    - Acerto: Muito bem! 30·2 + 10 = 70 reais.
+    - Erro: A resposta correta é 70 (30·2 + 10 = 70 reais).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q066** (múltipla escolha, fácil, contextualizada, fonte: ia) No modelo V(t) = 100 − 10t, em quanto tempo V(t) chega a zero?
+    - A) 5 (por que está errada: 5 não confere: 100 − 50 = 50.)
+    - B) 20 (por que está errada: 20 não confere: 100 − 200 = −100.)
+    - C) 15 (por que está errada: 15 não confere: 100 − 150 = −50.)
+    - D) 10  **(correta)**
+    - Acerto: Exato! 100 − 10t = 0 → t = 10.
+    - Erro: A resposta correta é 10 (100 − 10t = 0 → t = 10).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q067** (numérica, média, contextualizada, fonte: ia) Um tanque de 120 L perde 15 L por hora. Após quantas horas ele ficará vazio?
+    - Figura: tabela
+    - Resposta: **8**
+    - Erro previsto 6: 120 − 6·15 = 30 L ainda.
+    - Acerto: Perfeito! 120 − 15t = 0 → t = 8 horas.
+    - Erro: A resposta correta é 8 (120 − 15t = 0 → t = 8 horas).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q068** (múltipla escolha, média, contextualizada, fonte: ia) Dois planos de academia: Plano A cobra R$ 100/mês sem matrícula; Plano B cobra R$ 80/mês + R$ 60 de matrícula. Em quantos meses os dois custam o mesmo?
+    - Figura: tabela
+    - A) 3 meses  **(correta)**
+    - B) 2 meses (por que está errada: Em 2 meses: A = 200, B = 220.)
+    - C) 4 meses (por que está errada: Em 4 meses: A = 400, B = 380.)
+    - D) 5 meses (por que está errada: Em 5 meses: A = 500, B = 460.)
+    - Acerto: Correto! 100m = 80m + 60 → 20m = 60 → m = 3 meses.
+    - Erro: Iguale as duas funções e isole m.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q069** (numérica, média, contextualizada, fonte: ia) Uma corrida de táxi custa P(x) = 3x + 6. Quantos km foram percorridos se o passageiro pagou R$ 30?
+    - Figura: grafico_linhas
+    - Resposta: **8**
+    - Erro previsto 10: Esqueceu de subtrair a bandeirada de R$ 6.
+    - Acerto: Exato! 3x + 6 = 30 → 3x = 24 → x = 8 km.
+    - Erro: Subtraia 6 e divida por 3.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q070** (múltipla escolha, média, contextualizada, fonte: ia) A partir da tabela de preços de um frete linear, qual é a lei da função P(x)?
+    - Figura: tabela
+    - A) P(x) = 5x + 10 (por que está errada: Para x = 1, 5·1 + 10 = 15 ≠ 14.)
+    - B) P(x) = 4x + 10  **(correta)**
+    - C) P(x) = 4x + 14 (por que está errada: Para x = 0, daria 14 ≠ 10.)
+    - D) P(x) = 10x + 4 (por que está errada: Para x = 1, daria 14, mas para x = 2 daria 24 ≠ 18.)
+    - Acerto: Isso! Fixo b = 10; aumento por unidade a = 14 − 10 = 4.
+    - Erro: Leia o valor para x = 0 (b) e a variação para +1 em x (a).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q071** (numérica, média, contextualizada, fonte: ia) Um vendedor recebe salário fixo mais comissão por peça. Ele ganhou R$ 1.100 com 10 peças e R$ 1.200 com 20 peças. Qual é a comissão por peça (em R$)?
+    - Figura: tabela
+    - Resposta: **10**
+    - Erro previsto 100: 100 é a diferença para 10 peças, divida por 10.
+    - Acerto: Certo! a = (1200 − 1100)/(20 − 10) = 100/10 = R$ 10 por peça.
+    - Erro: Divida a variação do salário pela variação das peças.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q072** (múltipla escolha, média, contextualizada, fonte: ia) Um produto é vendido por R$ 20 cada, com custo fixo de R$ 100 e custo variável de R$ 10 por unidade. Qual função expressa o lucro L(x)?
+    - Figura: tabela
+    - A) L(x) = 30x − 100 (por que está errada: Somou receita e custo.)
+    - B) L(x) = 20x − 100 (por que está errada: Esqueceu de descontar o custo variável de 10x.)
+    - C) L(x) = 10x − 100  **(correta)**
+    - D) L(x) = 10x + 100 (por que está errada: O custo fixo é subtraído.)
+    - Acerto: Muito bem! L(x) = 20x − (10x + 100) = 10x − 100.
+    - Erro: Lucro = Receita − Custo total.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q073** (numérica, média, contextualizada, fonte: ia) Com lucro L(x) = 10x − 100, quantas unidades devem ser vendidas para o lucro ser zero (ponto de equilíbrio)?
+    - Figura: tabela
+    - Resposta: **10**
+    - Erro previsto 100: Esqueceu de dividir por 10.
+    - Acerto: Exato! 10x − 100 = 0 → x = 10 unidades.
+    - Erro: A resposta correta é 10 (10x − 100 = 0 → x = 10 unidades).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q074** (múltipla escolha, média, contextualizada, fonte: ia) Um reservatório tinha 200 L e após 4 horas está com 120 L, esvaziando em taxa constante. Quantos litros perde por hora?
+    - Figura: grafico_linhas
+    - A) 15 L/h (por que está errada: 15 L/h não confere: 15·4 = 60.)
+    - B) 30 L/h (por que está errada: 30 L/h não confere: 30·4 = 120.)
+    - C) 25 L/h (por que está errada: 25 L/h não confere: 25·4 = 100.)
+    - D) 20 L/h  **(correta)**
+    - Acerto: Correto! Perdeu 80 L em 4 h → 80 ÷ 4 = 20 L/h.
+    - Erro: A resposta correta é 20 L/h (Perdeu 80 L em 4 h → 80 ÷ 4 = 20 L/h).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q075** (numérica, difícil, contextualizada, fonte: ia) Uma fábrica tem custo C(x) = 12x + 300 e receita R(x) = 22x. Quantas peças precisa vender para ter lucro de R$ 500?
+    - Figura: tabela
+    - Resposta: **80**
+    - Erro previsto 30: 30 é o ponto de equilíbrio (lucro zero).
+    - Acerto: Excelente! L(x) = 10x − 300 = 500 → 10x = 800 → x = 80 peças.
+    - Erro: Monte R(x) − C(x) = 500 e resolva.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q076** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma empresa A cobra R$ 50 + R$ 5/km; uma empresa B cobra R$ 20 + R$ 10/km. Para qual faixa de distância A é mais barata que B?
+    - Figura: tabela
+    - A) Mais de 6 km  **(correta)**
+    - B) Menos de 6 km (por que está errada: Para x = 2, A = 60 e B = 40 (B é mais barata).)
+    - C) Exatamente 6 km (por que está errada: Em 6 km, ambas custam R$ 80.)
+    - D) Sempre (por que está errada: Para distâncias curtas B é mais barata.)
+    - Acerto: Brilhante! 50 + 5x  6 km.
+    - Erro: Iguale para achar o empate (6 km) e teste um valor maior.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q077** (numérica, difícil, contextualizada, fonte: ia) Uma função afim satisfaz f(2) = 7 e f(5) = 16. Qual é o valor de f(10)?
+    - Figura: plano_cartesiano
+    - Resposta: **31**
+    - Erro previsto 30: Esqueceu o coeficiente linear b = 1.
+    - Acerto: Perfeito! a = (16 − 7)/(5 − 2) = 3; b = 7 − 6 = 1 → f(10) = 3·10 + 1 = 31.
+    - Erro: Encontre a e b e depois substitua x = 10.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q078** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma vela A tem 18 cm e queima 2 cm/h. Uma vela B tem 12 cm e queima 1 cm/h. Após quantas horas terão a mesma altura?
+    - Figura: plano_cartesiano
+    - A) 4 h (por que está errada: Em 4 h: A = 10, B = 8.)
+    - B) 6 h  **(correta)**
+    - C) 5 h (por que está errada: Em 5 h: A = 8, B = 7.)
+    - D) 8 h (por que está errada: Em 8 h: A = 2, B = 4.)
+    - Acerto: Excelente! 18 − 2t = 12 − t → t = 6 horas (ambas com 6 cm).
+    - Erro: Iguale as duas funções de altura.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q079** (numérica, difícil, contextualizada, fonte: ia) Em uma viagem de carro, o tanque vai de 50 L (t = 0 h) a 20 L (t = 3 h) com consumo constante. Qual será o volume após 4 horas?
+    - Figura: grafico_linhas
+    - Resposta: **10**
+    - Erro previsto 15: O consumo é de 10 L/h, não 5 L/h.
+    - Acerto: Muito bem! Consumo = (50 − 20)/3 = 10 L/h → V(4) = 50 − 40 = 10 L.
+    - Erro: Calcule a taxa de consumo por hora e subtraia de 50.
+    - Obs.: ____________________
+
 ### 9A1.6: Montar equação do 2º grau
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+48 questões (24 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A1.6_l01: Montar equação do 2º grau
 
@@ -12753,9 +24331,299 @@ Obs.: ____________________
     - Erro: A resposta certa é x² + x − 12 = 0.
     - Obs.: ____________________
 
+- [ ] **9A1.6_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Um terreno quadrado de lado x tem área de 49 m². Qual equação representa essa situação?
+    - Figura: retangulo
+    - A) x² = 49  **(correta)**
+    - B) 4x = 49 (por que está errada: 4x é o perímetro, não a área.)
+    - C) 2x = 49 (por que está errada: 2x não representa a área do quadrado.)
+    - D) x² + x = 49 (por que está errada: Área do quadrado é apenas x².)
+    - Acerto: Correto! A área do quadrado de lado x é x × x = x², logo x² = 49.
+    - Erro: Lembre: área do quadrado = lado × lado.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q052** (múltipla escolha, fácil, fonte: ia) Na equação 3x² − 5x + 2 = 0, quais são os coeficientes a, b e c?
+    - A) a = 3, b = 5, c = 2 (por que está errada: Esqueceu o sinal negativo de b.)
+    - B) a = 3, b = −5, c = 2  **(correta)**
+    - C) a = −5, b = 3, c = 2 (por que está errada: a multiplica x², não x.)
+    - D) a = 3, b = 2, c = −5 (por que está errada: a = 3, b = 2, c = −5 não confere: inverteu b e c.)
+    - Acerto: Exato! a = 3 (junto de x²), b = −5 (junto de x) e c = 2 (termo independente).
+    - Erro: Observe os sinais que acompanham x², x e o número isolado.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q053** (verdadeiro ou falso, fácil, fonte: ia) A equação 0x² + 4x − 8 = 0 é uma equação do 2º grau.
+    - Gabarito: **falso**
+    - Acerto: Falso! Como a = 0, o termo x² some e a equação é do 1º grau.
+    - Erro: Para ser do 2º grau, o coeficiente a precisa ser diferente de 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q054** (numérica, fácil, fonte: ia) Na equação x² − 7x + 12 = 0, qual é o valor do coeficiente a?
+    - Figura: tabela
+    - Resposta: **1**
+    - Erro previsto 0: Quando não aparece número na frente de x², o coeficiente é 1.
+    - Erro previsto -7: −7 é o coeficiente b.
+    - Acerto: Isso! x² equivale a 1·x², então a = 1.
+    - Erro: Quando o coeficiente não está escrito, ele vale 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Um retângulo tem base x + 2 e altura x, com área igual a 24 cm². Qual equação modela a área?
+    - Figura: retangulo
+    - A) x + (x + 2) = 24 (por que está errada: Isso soma base e altura em vez de multiplicar.)
+    - B) 2x + 2 = 24 (por que está errada: Isso é metade do perímetro.)
+    - C) x(x + 2) = 24  **(correta)**
+    - D) x² + 2 = 24 (por que está errada: Faltou multiplicar x por 2 na distributiva.)
+    - Acerto: Certo! Área = base × altura = x(x + 2) = 24.
+    - Erro: Multiplique a base pela altura para obter a área.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q056** (numérica, fácil, fonte: ia) Escrevendo x² = 16 na forma geral ax² + bx + c = 0 (com a = 1), qual é o valor de c?
+    - Resposta: **-16**
+    - Erro previsto 16: Ao passar 16 para o primeiro membro, o sinal muda.
+    - Erro previsto 0: 0 é o valor de b, pois não há termo em x.
+    - Acerto: Muito bem! x² − 16 = 0, então c = −16.
+    - Erro: Passe o 16 para o lado esquerdo subtraindo.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q057** (verdadeiro ou falso, fácil, fonte: ia) A equação 2x² − 10 = 0 é chamada de equação do 2º grau incompleta.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Como falta o termo em x (b = 0), ela é incompleta.
+    - Erro: Equações com b = 0 ou c = 0 são incompletas.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q058** (múltipla escolha, fácil, fonte: ia) Qual frase corresponde à equação x² − 3x = 0?
+    - Figura: tabela
+    - A) O triplo do quadrado de um número é zero. (por que está errada: Isso seria 3x² = 0.)
+    - B) O dobro de um número menos 3 é zero. (por que está errada: Isso seria 2x − 3 = 0.)
+    - C) A soma de um número com o seu quadrado é 3. (por que está errada: Isso seria x + x² = 3.)
+    - D) O quadrado de um número menos o seu triplo é igual a zero.  **(correta)**
+    - Acerto: Exato! x² é o quadrado e 3x é o triplo do número.
+    - Erro: Traduza x² como "quadrado" e −3x como "menos o triplo".
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q059** (numérica, fácil, fonte: ia) Na equação 5x² + 9x = 0, qual é o valor do termo independente c?
+    - Resposta: **0**
+    - Erro previsto 9: 9 é o coeficiente b.
+    - Erro previsto 5: 5 é o coeficiente a.
+    - Acerto: Certo! Não há termo sem x, logo c = 0.
+    - Erro: O termo c é o número que não multiplica x.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) O produto de um número natural x pelo seu sucessor é 30. Qual equação representa isso?
+    - Figura: tabela
+    - A) x(x + 1) = 30  **(correta)**
+    - B) x + (x + 1) = 30 (por que está errada: Isso é a soma, não o produto.)
+    - C) x² + 1 = 30 (por que está errada: Faltou o termo x na distributiva.)
+    - D) 2x + 1 = 30 (por que está errada: Isso não envolve multiplicação entre x e x + 1.)
+    - Acerto: Isso! Sucessor é x + 1; o produto é x(x + 1) = 30.
+    - Erro: Escreva o sucessor como (x + 1) e multiplique por x.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q061** (verdadeiro ou falso, fácil, fonte: ia) Na equação x² + 6x = 0, os coeficientes são a = 1, b = 6 e c = 0.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! a acompanha x², b acompanha x e c não aparece (logo é 0).
+    - Erro: Compare com ax² + bx + c = 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Um quadrado de lado x teve sua área dobrada e chegou a 72 m². Qual equação traduz o problema?
+    - Figura: retangulo
+    - A) x² = 72 (por que está errada: Faltou dobrar a área.)
+    - B) 2x² = 72  **(correta)**
+    - C) 4x² = 72 (por que está errada: 4x² seria o quádruplo da área.)
+    - D) (2x)² = 72 (por que está errada: (2x)² = 4x² é dobrar o lado, não a área.)
+    - Acerto: Correto! Dobrar a área x² dá 2x² = 72.
+    - Erro: Área original é x²; o dobro dela é 2x².
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q063** (numérica, fácil, fonte: ia) Qual é a soma a + b + c dos coeficientes da equação x² + 4x − 2 = 0?
+    - Resposta: **3**
+    - Erro previsto 7: Esqueceu o sinal negativo de c.
+    - Erro previsto 2: Esqueceu que a = 1.
+    - Acerto: Muito bem! 1 + 4 + (−2) = 3.
+    - Erro: A resposta correta é 3 (1 + 4 + (−2) = 3).
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q064** (verdadeiro ou falso, fácil, fonte: ia) A equação (x + 1)² = 9 é uma equação do 2º grau.
+    - Figura: retangulo
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Desenvolvendo, obtemos x² + 2x − 8 = 0.
+    - Erro: Expanda (x + 1)² = x² + 2x + 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q065** (múltipla escolha, fácil, fonte: ia) Expandindo x(x − 5) = 6 e igualando a zero, obtemos:
+    - A) x² + 5x − 6 = 0 (por que está errada: O termo x·(−5) é −5x.)
+    - B) x² − 5x + 6 = 0 (por que está errada: Ao passar 6 para a esquerda, ele vira −6.)
+    - C) x² − 5x − 6 = 0  **(correta)**
+    - D) 2x − 5 = 6 (por que está errada: 2x − 5 = 6 não confere: x·x é x², não 2x.)
+    - Acerto: Exato! x² − 5x = 6 → x² − 5x − 6 = 0.
+    - Erro: Aplique a distributiva e passe 6 para o lado esquerdo.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q066** (numérica, fácil, fonte: ia) Em −x² + 5x − 4 = 0, qual é o valor de b?
+    - Figura: tabela
+    - Resposta: **5**
+    - Erro previsto -1: −1 é o coeficiente a.
+    - Erro previsto -4: −4 é o coeficiente c.
+    - Acerto: Certo! b é o número que multiplica x, logo b = 5.
+    - Erro: Identifique o coeficiente do termo em x.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q067** (múltipla escolha, fácil, fonte: ia) Qual das equações abaixo tem a = 2, b = 0 e c = −18?
+    - A) 2x² − 18x = 0 (por que está errada: Nessa, b = −18 e c = 0.)
+    - B) x² + 2x − 18 = 0 (por que está errada: Nessa, a = 1 e b = 2.)
+    - C) 2x − 18 = 0 (por que está errada: Essa é do 1º grau.)
+    - D) 2x² − 18 = 0  **(correta)**
+    - Acerto: Isso! Substituindo em ax² + bx + c = 0 temos 2x² − 18 = 0.
+    - Erro: Substitua a, b e c diretamente na forma geral.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q068** (verdadeiro ou falso, fácil, fonte: ia) A área de um triângulo retângulo de base x e altura x é x²/2.
+    - Figura: triangulo
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Área do triângulo = (base × altura)/2 = x²/2.
+    - Erro: Lembre da fórmula da área do triângulo.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q069** (numérica, fácil, fonte: ia) Qual é o grau da equação x³ − x² + 2 = 0?
+    - Resposta: **3**
+    - Erro previsto 2: O maior expoente de x é 3, não 2.
+    - Acerto: Exato! O maior expoente é 3, então não é do 2º grau.
+    - Erro: Observe o maior expoente da incógnita x.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q070** (múltipla escolha, média, contextualizada, fonte: ia) Um jardim quadrado de lado x ganha uma faixa lateral de 3 m, virando um retângulo de área 54 m². Qual equação na forma geral representa isso?
+    - Figura: retangulo
+    - A) x² − 3x − 54 = 0 (por que está errada: A faixa foi adicionada (+3), não retirada.)
+    - B) x² + 3x − 54 = 0  **(correta)**
+    - C) x² + 3x + 54 = 0 (por que está errada: Passando 54 para a esquerda, fica −54.)
+    - D) x² + 9 = 54 (por que está errada: Faltou o produto 3·x.)
+    - Acerto: Correto! x(x + 3) = 54 → x² + 3x − 54 = 0.
+    - Erro: Multiplique a nova base (x + 3) pela altura x.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q071** (numérica, média, fonte: ia) Colocando (x + 2)(x + 3) = 20 na forma x² + bx + c = 0, qual é o valor de c?
+    - Figura: retangulo
+    - Resposta: **-14**
+    - Erro previsto 6: Esqueceu de subtrair 20.
+    - Erro previsto 14: Sinal invertido: 6 − 20 = −14.
+    - Acerto: Muito bem! x² + 5x + 6 = 20 → x² + 5x − 14 = 0, logo c = −14.
+    - Erro: Desenvolva o produto e subtraia 20 de 6.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q072** (múltipla escolha, média, contextualizada, fonte: ia) A soma de dois números é 10 e o produto deles é 21. Chamando um deles de x, qual equação determina x?
+    - Figura: tabela
+    - A) x² − 21x + 10 = 0 (por que está errada: Inverteu soma e produto.)
+    - B) x² + 10x + 21 = 0 (por que está errada: x(10 − x) = 21 → −x² + 10x − 21 = 0 → x² − 10x + 21 = 0.)
+    - C) x² − 10x + 21 = 0  **(correta)**
+    - D) x² − 10x − 21 = 0 (por que está errada: O sinal de 21 é positivo ao multiplicar tudo por −1.)
+    - Acerto: Exato! O outro número é 10 − x; logo x(10 − x) = 21 → x² − 10x + 21 = 0.
+    - Erro: Escreva o segundo número como 10 − x e multiplique por x.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q073** (verdadeiro ou falso, média, fonte: ia) A equação x(x + 4) = x² + 8 é uma equação do 2º grau.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Falso! Os termos x² se cancelam, sobrando 4x = 8 (1º grau).
+    - Erro: Aplique a distributiva e cancele os termos iguais nos dois lados.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q074** (numérica, média, contextualizada, fonte: ia) Um triângulo tem base x + 4, altura x e área 15 cm². Na forma x² + bx + c = 0, quanto vale c?
+    - Figura: triangulo
+    - Resposta: **-30**
+    - Erro previsto -15: Esqueceu de multiplicar a área por 2.
+    - Erro previsto 30: Sinal invertido; confira a operação pedida no enunciado.
+    - Acerto: Certo! x(x + 4)/2 = 15 → x(x + 4) = 30 → x² + 4x − 30 = 0.
+    - Erro: Use Área = (b × h)/2 e multiplique os dois lados por 2.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q075** (múltipla escolha, média, fonte: ia) Passando 2x² + 3 = 5x + 1 para a forma geral, obtemos:
+    - Figura: tabela
+    - A) 2x² − 5x − 2 = 0 (por que está errada: 3 − 1 = +2, não −2.)
+    - B) 2x² + 5x + 2 = 0 (por que está errada: 5x passa negativo.)
+    - C) 2x² − 5x + 4 = 0 (por que está errada: 2x² − 5x + 4 = 0 não confere: 3 − 1 = 2, não 4.)
+    - D) 2x² − 5x + 2 = 0  **(correta)**
+    - Acerto: Isso! 2x² − 5x + 3 − 1 = 0 → 2x² − 5x + 2 = 0.
+    - Erro: Traga todos os termos para o lado esquerdo invertendo o sinal.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q076** (numérica, média, fonte: ia) Na equação (x − 3)² = 16 expandida na forma x² + bx + c = 0, qual é o valor de b?
+    - Figura: retangulo
+    - Resposta: **-6**
+    - Erro previsto -3: No produto notável o termo do meio é 2·x·(−3) = −6x.
+    - Erro previsto 6: Sinal positivo errado.
+    - Acerto: Exato! (x − 3)² = x² − 6x + 9 = 16 → x² − 6x − 7 = 0, logo b = −6.
+    - Erro: Lembre: (a − b)² = a² − 2ab + b².
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q077** (múltipla escolha, média, contextualizada, fonte: ia) Um terreno retangular tem perímetro 20 m e área 24 m². Se um lado é x, o outro é 10 − x. Qual equação determina x?
+    - Figura: retangulo
+    - A) x² − 10x + 24 = 0  **(correta)**
+    - B) x² − 20x + 24 = 0 (por que está errada: A soma dos dois lados é metade do perímetro (10), não 20.)
+    - C) x² + 10x + 24 = 0 (por que está errada: Reorganizando x(10 − x) = 24, b fica negativo.)
+    - D) x² − 10x − 24 = 0 (por que está errada: 24 fica positivo quando a = +1.)
+    - Acerto: Perfeito! x(10 − x) = 24 → x² − 10x + 24 = 0.
+    - Erro: Multiplique x por (10 − x) e iguale a 24.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q078** (múltipla escolha, média, fonte: ia) Uma foto quadrada de lado x recebe uma moldura de 1 cm em todos os lados, totalizando área de 100 cm². Qual equação representa a área total?
+    - Figura: retangulo
+    - A) (x + 1)² = 100 (por que está errada: A moldura entra nos dois lados (esquerda + direita), somando 2 cm.)
+    - B) (x + 2)² = 100  **(correta)**
+    - C) x² + 2 = 100 (por que está errada: Não considerou a área do quadrado maior.)
+    - D) x² + 4 = 100 (por que está errada: Faltou o termo linear 4x.)
+    - Acerto: Muito bem! Cada lado aumenta 1 + 1 = 2 cm, logo (x + 2)² = 100.
+    - Erro: A moldura soma 1 cm em cada ponta do lado.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q079** (múltipla escolha, difícil, contextualizada, fonte: ia) A soma dos quadrados de dois inteiros consecutivos é 61. Na forma geral reduzida, qual equação representa o problema?
+    - Figura: tabela
+    - A) x² + x + 30 = 0 (por que está errada: O sinal do 30 é negativo.)
+    - B) 2x² + 2x − 61 = 0 (por que está errada: Faltou somar +1 com −61 (= −60) e dividir por 2.)
+    - C) x² + x − 30 = 0  **(correta)**
+    - D) x² − x − 30 = 0 (por que está errada: O termo em x é positivo (+x).)
+    - Acerto: Excelente! x² + (x + 1)² = 61 → 2x² + 2x − 60 = 0 → x² + x − 30 = 0.
+    - Erro: Expanda (x + 1)², subtraia 61 e simplifique dividindo por 2.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q080** (numérica, difícil, contextualizada, fonte: ia) Em um triângulo retângulo de catetos x e x + 2 e hipotenusa 10, na forma x² + bx + c = 0, quanto vale c?
+    - Figura: pitagoras
+    - Resposta: **-48**
+    - Erro previsto -96: Esqueceu de dividir toda a equação por 2.
+    - Erro previsto 48: Sinal invertido; confira a operação pedida no enunciado.
+    - Acerto: Brilhante! x² + (x+2)² = 100 → 2x² + 4x − 96 = 0 → x² + 2x − 48 = 0, logo c = −48.
+    - Erro: Use Pitágoras, traga 100 para a esquerda e divida por 2.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma caixa aberta será feita recortando quadrados de lado x nos cantos de um papelão de 10 × 8 cm. Se a base final tem área 48 cm², qual equação modela a base?
+    - Figura: retangulo
+    - A) 80 − 4x² = 48 (por que está errada: Desconsiderou os retângulos retirados ao dobrar.)
+    - B) (10 − x)(8 − x) = 48 (por que está errada: Cada dimensão perde x de cada lado, ou seja, 2x.)
+    - C) 10x + 8x = 48 (por que está errada: Não representa a área da base restante.)
+    - D) (10 − 2x)(8 − 2x) = 48  **(correta)**
+    - Acerto: Perfeito! Base restante mede (10 − 2x) por (8 − 2x), logo (10 − 2x)(8 − 2x) = 48.
+    - Erro: Subtraia 2x do comprimento e 2x da largura.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q082** (numérica, difícil, fonte: ia) Para qual valor de m a equação (m − 2)x² + 3x − 1 = 0 deixa de ser do 2º grau?
+    - Figura: tabela
+    - Resposta: **2**
+    - Erro previsto -2: −2 − 2 = −4 ≠ 0; confira a operação pedida no enunciado.
+    - Erro previsto 0: Para m = 0, o coeficiente a fica −2 ≠ 0.
+    - Acerto: Exato! Quando m − 2 = 0 (m = 2), o termo x² é anulado.
+    - Erro: Iguale o coeficiente de x² a zero.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) Um polígono tem n(n − 3)/2 = 9 diagonais. Qual equação do 2º grau na forma geral determina n?
+    - Figura: poligono
+    - A) n² − 3n − 18 = 0  **(correta)**
+    - B) n² − 3n − 9 = 0 (por que está errada: Esqueceu de multiplicar 9 por 2.)
+    - C) n² + 3n − 18 = 0 (por que está errada: O termo é −3n, não +3n.)
+    - D) 2n² − 3n − 9 = 0 (por que está errada: O 2 multiplica o 9, não o n².)
+    - Acerto: Muito bem! n(n − 3) = 18 → n² − 3n − 18 = 0.
+    - Erro: Multiplique os dois lados por 2 e passe 18 para a esquerda.
+    - Obs.: ____________________
+
 ### 9A1.7: Resolver equação do 2º grau
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+44 questões (20 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A1.7_l01: Resolver equação do 2º grau
 
@@ -12921,9 +24789,272 @@ Obs.: ____________________
     - Erro: A resposta certa é m  0 => m < 4).
     - Obs.: ____________________
 
+- [ ] **9A1.7_q051** (múltipla escolha, fácil, fonte: ia) Quais são as raízes reais de x² − 25 = 0?
+    - Figura: reta_numerica
+    - A) −5 e 5  **(correta)**
+    - B) 0 e 5 (por que está errada: 0² − 25 = −25 ≠ 0.)
+    - C) apenas 5 (por que está errada: (−5)² = 25 também é solução.)
+    - D) −25 e 25 (por que está errada: Faltou tirar a raiz quadrada.)
+    - Acerto: Correto! x² = 25 → x = ±5.
+    - Erro: Isole x² e lembre das duas raízes: positiva e negativa.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q052** (numérica, fácil, contextualizada, fonte: ia) Um quadrado de lado positivo x tem área 81 cm² (x² = 81). Quanto mede o lado?
+    - Figura: retangulo
+    - Resposta: **9**
+    - Erro previsto 40.5: Dividiu por 2 em vez de tirar a raiz quadrada.
+    - Acerto: Exato! Como x > 0, x = √81 = 9 cm.
+    - Erro: Tire a raiz quadrada positiva de 81.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q053** (múltipla escolha, fácil, fonte: ia) Quais são as raízes de x² − 5x = 0?
+    - Figura: reta_numerica
+    - A) −5 e 0 (por que está errada: −5 colocado em x² − 5x dá 25 + 25 = 50 ≠ 0.)
+    - B) 0 e 5  **(correta)**
+    - C) −5 e 5 (por que está errada: Fatorando, sai x(x − 5) = 0.)
+    - D) 1 e 5 (por que está errada: 1 e 5 não confere: 1² − 5 = −4 ≠ 0.)
+    - Acerto: Certo! x(x − 5) = 0 dá x = 0 ou x = 5.
+    - Erro: Coloque x em evidência e iguale cada fator a zero.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q054** (numérica, fácil, fonte: ia) Qual é o valor do discriminante Δ = b² − 4ac da equação x² − 6x + 9 = 0?
+    - Resposta: **0**
+    - Erro previsto 72: Somou 36 + 36 em vez de subtrair.
+    - Acerto: Isso! Δ = (−6)² − 4·1·9 = 36 − 36 = 0.
+    - Erro: Calcule b² − 4ac com atenção aos sinais.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q055** (múltipla escolha, fácil, fonte: ia) Se o discriminante Δ é maior que zero (Δ > 0), quantas raízes reais distintas a equação tem?
+    - Figura: tabela
+    - A) Nenhuma (por que está errada: Isso ocorre quando Δ < 0.)
+    - B) 1 (por que está errada: Isso ocorre quando Δ = 0.)
+    - C) 2  **(correta)**
+    - D) 3 (por que está errada: Uma equação do 2º grau tem no máximo 2 raízes.)
+    - Acerto: Exato! Quando Δ > 0 há duas raízes reais distintas.
+    - Erro: Lembre dos três casos de Δ: positivo (2), zero (1), negativo (0).
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q056** (numérica, fácil, fonte: ia) Qual é a raiz positiva da equação x² − 16 = 0?
+    - Resposta: **4**
+    - Erro previsto 8: Dividiu por 2 em vez de extrair a raiz.
+    - Acerto: Muito bem! x² = 16 → x = ±4; a positiva é 4.
+    - Erro: Resolva x² = 16 e escolha o valor positivo.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q057** (múltipla escolha, fácil, fonte: ia) As raízes de (x − 2)(x − 7) = 0 são:
+    - Figura: reta_numerica
+    - A) −2 e −7 (por que está errada: Os sinais se invertem ao igualar cada parêntese a zero.)
+    - B) −2 e 7 (por que está errada: x − 2 = 0 dá x = 2.)
+    - C) 2 e −7 (por que está errada: x − 7 = 0 dá x = 7.)
+    - D) 2 e 7  **(correta)**
+    - Acerto: Certo! x − 2 = 0 ou x − 7 = 0 → x = 2 ou x = 7.
+    - Erro: Iguale cada fator a zero separadamente.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q058** (numérica, fácil, fonte: ia) Qual é o valor de Δ na equação x² − 5x + 6 = 0?
+    - Resposta: **1**
+    - Erro previsto -49: Calculou (−5)² como −25.
+    - Erro previsto 49: Somou em vez de subtrair 24.
+    - Acerto: Correto! Δ = 25 − 24 = 1.
+    - Erro: A resposta correta é 1 (Δ = 25 − 24 = 1).
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q059** (múltipla escolha, fácil, fonte: ia) Qual é a solução da equação 2x² = 18?
+    - Figura: tabela
+    - A) −3 e 3  **(correta)**
+    - B) −9 e 9 (por que está errada: Esqueceu de tirar a raiz quadrada de 9.)
+    - C) apenas 3 (por que está errada: Faltou a raiz negativa −3.)
+    - D) 0 e 9 (por que está errada: 0 e 9 não confere: 2·9² = 162 ≠ 18.)
+    - Acerto: Exato! x² = 9 → x = ±3.
+    - Erro: Divida por 2 primeiro e depois tire a raiz quadrada.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q060** (numérica, fácil, fonte: ia) Qual é a maior raiz da equação x² − 8x = 0?
+    - Resposta: **8**
+    - Erro previsto 0: 0 é a menor raiz; confira a operação pedida no enunciado.
+    - Erro previsto -8: Verifique o sinal ao resolver x − 8 = 0.
+    - Acerto: Isso! x(x − 8) = 0 → raízes 0 e 8; a maior é 8.
+    - Erro: A resposta correta é 8 (x(x − 8) = 0 → raízes 0 e 8; a maior é 8).
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q061** (múltipla escolha, fácil, fonte: ia) Qual das equações abaixo tem raízes −1 e 1?
+    - A) x² + 1 = 0 (por que está errada: Essa não tem raízes reais.)
+    - B) x² − 1 = 0  **(correta)**
+    - C) x² − 2x = 0 (por que está errada: x² − 2x = 0 não confere: raízes são 0 e 2.)
+    - D) x² − 1 = 1 (por que está errada: x² − 1 = 1 não confere: raízes são ±√2.)
+    - Acerto: Muito bem! (±1)² − 1 = 0.
+    - Erro: Teste x = 1 e x = −1 nas opções.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q062** (numérica, fácil, fonte: ia) Qual é a soma das raízes da equação x² − 7x + 10 = 0 (usando S = −b/a)?
+    - Figura: tabela
+    - Resposta: **7**
+    - Erro previsto -7: Esqueceu o sinal negativo na fórmula −b/a.
+    - Acerto: Correto! S = −(−7)/1 = 7 (as raízes são 2 e 5).
+    - Erro: Use a relação de Girard: S = −b/a.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q063** (múltipla escolha, fácil, fonte: ia) As raízes de x² − 100 = 0 são:
+    - Figura: reta_numerica
+    - A) 0 e 10 (por que está errada: 0 e 10 não confere: 0 não é raiz.)
+    - B) −50 e 50 (por que está errada: Dividiu por 2 em vez de tirar a raiz.)
+    - C) −10 e 10  **(correta)**
+    - D) apenas 10 (por que está errada: Esqueceu a raiz negativa.)
+    - Acerto: Exato! √100 = 10, logo x = −10 ou x = 10.
+    - Erro: Isole x² e extraia a raiz quadrada.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q064** (múltipla escolha, fácil, fonte: ia) Observe o gráfico da parábola y = x² − 4. Quais são as raízes da equação x² − 4 = 0?
+    - Figura: plano_cartesiano
+    - A) apenas 2 (por que está errada: A parábola corta o eixo x em dois pontos.)
+    - B) 0 e −4 (por que está errada: −4 é onde corta o eixo y.)
+    - C) −4 e 4 (por que está errada: Olhe os cortes no eixo horizontal x.)
+    - D) −2 e 2  **(correta)**
+    - Acerto: Certo! A parábola cruza o eixo x em x = −2 e x = 2.
+    - Erro: As raízes são as abscissas dos cortes no eixo x.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q065** (numérica, fácil, fonte: ia) Qual é a raiz positiva de x² − 49 = 0?
+    - Resposta: **7**
+    - Erro previsto 24.5: Dividiu por 2; confira a operação pedida no enunciado.
+    - Acerto: Isso! x² = 49 → x = ±7; positiva: 7.
+    - Erro: A resposta correta é 7 (x² = 49 → x = ±7; positiva: 7).
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q066** (múltipla escolha, média, fonte: ia) Resolvendo x² − 5x + 6 = 0, qual é o conjunto solução?
+    - Figura: plano_cartesiano
+    - A) {2, 3}  **(correta)**
+    - B) {−2, −3} (por que está errada: Soma seria −5, mas é +5.)
+    - C) {1, 6} (por que está errada: Soma seria 7, não 5.)
+    - D) {−1, 6} (por que está errada: Produto seria −6, não +6.)
+    - Acerto: Correto! 2 + 3 = 5 e 2·3 = 6.
+    - Erro: Procure dois números com soma 5 e produto 6.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q067** (numérica, média, fonte: ia) Qual é a maior raiz de x² − 3x − 10 = 0?
+    - Figura: reta_numerica
+    - Resposta: **5**
+    - Erro previsto -2: −2 é a menor raiz.
+    - Erro previsto 2: Verifique os sinais: (x − 5)(x + 2) = 0.
+    - Acerto: Exato! Δ = 9 + 40 = 49; raízes (3 ± 7)/2 → 5 e −2.
+    - Erro: Aplique Bhaskara ou soma/produto (S = 3, P = −10).
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q068** (múltipla escolha, média, fonte: ia) Quantas raízes reais possui x² + 4x + 5 = 0?
+    - Figura: plano_cartesiano
+    - A) 1 (por que está errada: 1 não confere: δ não é zero.)
+    - B) Nenhuma  **(correta)**
+    - C) 2 (por que está errada: Δ = 16 − 20 = −4 < 0.)
+    - D) Infinitas (por que está errada: Infinitas não confere: não é identidade.)
+    - Acerto: Muito bem! Δ = 4² − 4·1·5 = −4 < 0, sem raízes reais.
+    - Erro: Calcule Δ = b² − 4ac e veja o sinal.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q069** (numérica, média, contextualizada, fonte: ia) Um retângulo tem lados x e x + 2 e área 24 cm². Qual é o valor de x?
+    - Figura: retangulo
+    - Resposta: **4**
+    - Erro previsto 6: 6 é o lado maior (x + 2).
+    - Erro previsto -6: Lado não pode ser negativo.
+    - Acerto: Certo! x² + 2x − 24 = 0 → x = 4 (pois x > 0).
+    - Erro: Resolva x(x + 2) = 24 e descarte a raiz negativa.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q070** (múltipla escolha, média, fonte: ia) As raízes de 2x² − 6x = 0 são:
+    - Figura: reta_numerica
+    - A) −3 e 3 (por que está errada: 2·(−3)² − 6·(−3) = 36 ≠ 0.)
+    - B) 0 e 6 (por que está errada: 0 e 6 não confere: 6 ÷ 2 = 3.)
+    - C) 0 e 3  **(correta)**
+    - D) 2 e 3 (por que está errada: Fatore 2x(x − 3) = 0.)
+    - Acerto: Isso! 2x(x − 3) = 0 → x = 0 ou x = 3.
+    - Erro: A resposta correta é 0 e 3 (2x(x − 3) = 0 → x = 0 ou x = 3).
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q071** (numérica, média, fonte: ia) Qual é a menor raiz de x² + 2x − 8 = 0?
+    - Figura: reta_numerica
+    - Resposta: **-4**
+    - Erro previsto 2: 2 é a maior raiz; confira a operação pedida no enunciado.
+    - Erro previsto 4: Verifique os sinais: (x + 4)(x − 2) = 0.
+    - Acerto: Exato! Δ = 4 + 32 = 36 → x = (−2 ± 6)/2 → 2 e −4.
+    - Erro: A resposta correta é -4 (Δ = 4 + 32 = 36 → x = (−2 ± 6)/2 → 2 e −4).
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q072** (múltipla escolha, média, fonte: ia) Quais são as raízes de x² − 8x + 15 = 0?
+    - Figura: tabela
+    - A) 2 e 6 (por que está errada: 2 e 6 não confere: produto seria 12.)
+    - B) −3 e −5 (por que está errada: −3 e −5 não confere: soma seria −8.)
+    - C) 1 e 15 (por que está errada: 1 e 15 não confere: soma seria 16.)
+    - D) 3 e 5  **(correta)**
+    - Acerto: Perfeito! 3 + 5 = 8 e 3·5 = 15.
+    - Erro: Procure dois números cuja soma é 8 e o produto é 15.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q073** (numérica, média, fonte: ia) Qual é a soma Δ + x₁ + x₂ para a equação x² − 4x + 3 = 0?
+    - Figura: plano_cartesiano
+    - Resposta: **8**
+    - Erro previsto 4: Esqueceu de somar Δ = 4.
+    - Acerto: Correto! Δ = 16 − 12 = 4; x₁ + x₂ = 4; total = 4 + 4 = 8.
+    - Erro: Calcule Δ = b² − 4ac e S = −b/a, depois some.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q074** (múltipla escolha, média, fonte: ia) A solução de 3x² − 12 = 0 é:
+    - Figura: tabela
+    - A) −2 e 2  **(correta)**
+    - B) −4 e 4 (por que está errada: Faltou tirar a raiz quadrada de 4.)
+    - C) 0 e 4 (por que está errada: 3·0² − 12 = −12 ≠ 0.)
+    - D) −6 e 6 (por que está errada: −6 e 6 não confere: 3·6² = 108 ≠ 12.)
+    - Acerto: Certo! x² = 4 → x = ±2.
+    - Erro: Divida por 3 e tire a raiz quadrada.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q075** (numérica, difícil, fonte: ia) Qual é o valor de k para que a equação x² − 6x + k = 0 tenha uma única raiz real?
+    - Figura: plano_cartesiano
+    - Resposta: **9**
+    - Erro previsto 6: 6 dá Δ = 36 − 24 = 12 ≠ 0.
+    - Erro previsto -9: −9 dá Δ = 72 ≠ 0; confira a operação pedida no enunciado.
+    - Acerto: Excelente! Δ = 36 − 4k = 0 → k = 9.
+    - Erro: Use a condição de raiz dupla: Δ = 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q076** (múltipla escolha, difícil, fonte: ia) As raízes de 2x² − 5x + 2 = 0 são:
+    - Figura: plano_cartesiano
+    - A) 1 e 2 (por que está errada: 2·1² − 5·1 + 2 = −1 ≠ 0.)
+    - B) 0,5 e 2  **(correta)**
+    - C) −0,5 e 2 (por que está errada: Produto das raízes deve ser +1.)
+    - D) 0,5 e −2 (por que está errada: Soma deve ser +2,5.)
+    - Acerto: Brilhante! Δ = 25 − 16 = 9 → (5 ± 3)/4 → 2 e 1/2 (0,5).
+    - Erro: Use Bhaskara lembrando que o denominador é 2a = 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q077** (numérica, difícil, fonte: ia) Se as raízes de x² + bx + c = 0 são −3 e 5, qual é o valor de b + c?
+    - Figura: tabela
+    - Resposta: **-17**
+    - Erro previsto -13: Verifique o sinal de b: b = −(soma) = −2.
+    - Erro previsto 17: Sinais trocados; confira a operação pedida no enunciado.
+    - Acerto: Perfeito! S = 2 → b = −2; P = −15 → c = −15; b + c = −17.
+    - Erro: A resposta correta é -17 (S = 2 → b = −2; P = −15 → c = −15; b + c = −17).
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q078** (múltipla escolha, difícil, fonte: ia) Qual é a solução de (x − 1)² = 16?
+    - Figura: reta_numerica
+    - A) −4 e 4 (por que está errada: Esqueceu de somar 1 após tirar a raiz.)
+    - B) 3 e 5 (por que está errada: 1 − 4 = −3, não +3.)
+    - C) −3 e 5  **(correta)**
+    - D) −5 e 3 (por que está errada: Sinais invertidos.)
+    - Acerto: Muito bem! x − 1 = ±4 → x = 5 ou x = −3.
+    - Erro: Extraia a raiz: x − 1 = 4 ou x − 1 = −4.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q079** (numérica, difícil, fonte: ia) Qual é a soma dos quadrados das raízes de x² − 6x + 8 = 0?
+    - Figura: plano_cartesiano
+    - Resposta: **20**
+    - Erro previsto 36: 36 é (x₁ + x₂)², não x₁² + x₂².
+    - Acerto: Excelente! As raízes são 2 e 4; 2² + 4² = 4 + 16 = 20.
+    - Erro: Ache as raízes, eleve cada uma ao quadrado e some.
+    - Obs.: ____________________
+
 ### 9A2.4: Problemas com equação do 2º grau
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+48 questões (24 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A2.4_l01: Problemas com equação do 2º grau
 
@@ -13089,9 +25220,290 @@ Obs.: ____________________
     - Erro: A resposta certa é 2 ou 0,5.
     - Obs.: ____________________
 
+- [ ] **9A2.4_q051** (numérica, fácil, contextualizada, fonte: ia) Um piso quadrado tem área de 64 m². Quanto mede o lado desse piso?
+    - Figura: retangulo
+    - Resposta: **8**
+    - Erro previsto 32: Dividiu por 2 em vez de extrair a raiz quadrada.
+    - Acerto: Correto! L² = 64 → L = 8 m.
+    - Erro: Tire a raiz quadrada de 64.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q052** (múltipla escolha, fácil, fonte: ia) O quadrado de um número positivo somado a 5 é igual a 30. Que número é esse?
+    - A) 5  **(correta)**
+    - B) 4 (por que está errada: 4 não confere: 4² + 5 = 21.)
+    - C) 6 (por que está errada: 6 não confere: 6² + 5 = 41.)
+    - D) 7 (por que está errada: 7 não confere: 7² + 5 = 54.)
+    - Acerto: Exato! x² = 25 → x = 5.
+    - Erro: Subtraia 5 de 30 e extraia a raiz quadrada.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q053** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Se o lado de um quadrado dobra, sua área também dobra.
+    - Gabarito: **falso**
+    - Acerto: Falso! A área é multiplicada por 4, pois (2L)² = 4L².
+    - Erro: A afirmação é falso (A área é multiplicada por 4, pois (2L)² = 4L²).
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q054** (numérica, fácil, contextualizada, fonte: ia) Um terreno quadrado tem área de 121 m². Qual é a medida do seu lado?
+    - Figura: retangulo
+    - Resposta: **11**
+    - Erro previsto 60.5: Dividiu por 2; confira a operação pedida no enunciado.
+    - Acerto: Certo! √121 = 11 m.
+    - Erro: Encontre o número positivo cujo quadrado é 121.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) O dobro do quadrado de um número positivo é 50. Qual é esse número?
+    - Figura: tabela
+    - A) 4 (por que está errada: 4 não confere: 2·4² = 32.)
+    - B) 5  **(correta)**
+    - C) 10 (por que está errada: 10 não confere: 2·10² = 200.)
+    - D) 25 (por que está errada: 25 é x², falta tirar a raiz.)
+    - Acerto: Isso! 2x² = 50 → x² = 25 → x = 5.
+    - Erro: Divida 50 por 2 e depois tire a raiz.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q056** (numérica, fácil, fonte: ia) O quadrado de um número positivo é igual ao seu sêxtuplo (x² = 6x). Qual é esse número?
+    - Resposta: **6**
+    - Erro previsto 0: O enunciado pede um número positivo.
+    - Acerto: Muito bem! x(x − 6) = 0 → x = 6.
+    - Erro: A resposta correta é 6 (x(x − 6) = 0 → x = 6).
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q057** (múltipla escolha, fácil, contextualizada, fonte: ia) Um tapete quadrado de lado x tem área 36 m². Qual é o seu perímetro?
+    - Figura: retangulo
+    - A) 6 m (por que está errada: 6 m é apenas um lado.)
+    - B) 12 m (por que está errada: 12 m é apenas 2 lados.)
+    - C) 24 m  **(correta)**
+    - D) 36 m (por que está errada: 36 m não confere: 36 m² é a área.)
+    - Acerto: Exato! Lado = √36 = 6 m; perímetro = 4·6 = 24 m.
+    - Erro: Primeiro ache o lado e depois multiplique por 4.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Em problemas de medidas de comprimento (lados de figuras), raízes negativas da equação devem ser descartadas.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Comprimentos são sempre números positivos.
+    - Erro: Não existe lado com medida negativa.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q059** (numérica, fácil, contextualizada, fonte: ia) O produto de dois números naturais consecutivos é 20. Qual é o menor deles?
+    - Figura: tabela
+    - Resposta: **4**
+    - Erro previsto 5: 5 é o maior dos dois números.
+    - Acerto: Correto! 4 × 5 = 20; o menor é 4.
+    - Erro: Procure dois números seguidos cujo produto seja 20.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q060** (múltipla escolha, fácil, fonte: ia) Qual número positivo multiplicado por ele mesmo dá 144?
+    - A) 11 (por que está errada: 11 não confere: 11² = 121.)
+    - B) 14 (por que está errada: 14 não confere: 14² = 196.)
+    - C) 13 (por que está errada: 13 não confere: 13² = 169.)
+    - D) 12  **(correta)**
+    - Acerto: Certo! 12² = 144.
+    - Erro: Teste os quadrados de 11 a 14.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q061** (numérica, fácil, contextualizada, fonte: ia) Um quadro quadrado tem área de 100 cm². Qual é o comprimento da diagonal? Não — qual é o lado do quadro?
+    - Figura: retangulo
+    - Resposta: **10**
+    - Erro previsto 50: Dividiu por 2; confira a operação pedida no enunciado.
+    - Acerto: Isso! √100 = 10 cm.
+    - Erro: Tire a raiz quadrada de 100.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q062** (verdadeiro ou falso, fácil, fonte: ia) Os números 5 e 6 satisfazem x(x + 1) = 30.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 5 × 6 = 30.
+    - Erro: A afirmação é verdadeiro (5 × 6 = 30).
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Um jardim retangular tem comprimento igual ao dobro da largura (2x e x) e área 32 m². Quanto mede a largura?
+    - Figura: retangulo
+    - A) 4 m  **(correta)**
+    - B) 8 m (por que está errada: 8 m é o comprimento.)
+    - C) 16 m (por que está errada: 16 m não confere: 16 é x².)
+    - D) 6 m (por que está errada: 6 m não confere: 2·6² = 72 ≠ 32.)
+    - Acerto: Muito bem! 2x² = 32 → x² = 16 → x = 4 m.
+    - Erro: A resposta correta é 4 m (2x² = 32 → x² = 16 → x = 4 m).
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q064** (numérica, fácil, fonte: ia) O quadrado de um número positivo menos 9 é igual a 16. Qual é esse número?
+    - Resposta: **5**
+    - Erro previsto 7: Subtraiu em vez de somar 9.
+    - Acerto: Exato! x² = 25 → x = 5.
+    - Erro: Some 9 a 16 e tire a raiz.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Um triplo do quadrado de um número positivo é 27. Qual é o número?
+    - Figura: tabela
+    - A) 6 (por que está errada: 6 não confere: 3·6² = 108.)
+    - B) 3  **(correta)**
+    - C) 9 (por que está errada: 9 é x², falta tirar a raiz.)
+    - D) 1 (por que está errada: 1 não confere: 3·1² = 3.)
+    - Acerto: Correto! 3x² = 27 → x² = 9 → x = 3.
+    - Erro: Divida 27 por 3 e tire a raiz.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q066** (numérica, fácil, contextualizada, fonte: ia) A área de um quadrado de lado x é 81 m². Quanto vale x + 1?
+    - Figura: retangulo
+    - Resposta: **10**
+    - Erro previsto 9: 9 é apenas o lado x.
+    - Acerto: Certo! x = 9 → x + 1 = 10.
+    - Erro: A resposta correta é 10 (x = 9 → x + 1 = 10).
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q067** (múltipla escolha, fácil, contextualizada, fonte: ia) O produto de dois números positivos consecutivos é 42. Qual é o maior?
+    - A) 6 (por que está errada: 6 não confere: 6 é o menor.)
+    - B) 8 (por que está errada: 8 não confere: 7·8 = 56.)
+    - C) 7  **(correta)**
+    - D) 21 (por que está errada: 21 não confere: dividiu por 2.)
+    - Acerto: Isso! 6 × 7 = 42; o maior é 7.
+    - Erro: Fatore 42 em dois inteiros seguidos.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q068** (numérica, fácil, fonte: ia) Quantas unidades mede o lado de um quadrado cuja área é 225 cm²?
+    - Figura: reta_numerica
+    - Resposta: **15**
+    - Erro previsto 25: 25² = 625; confira a operação pedida no enunciado.
+    - Acerto: Muito bem! √225 = 15 cm.
+    - Erro: Extraia a raiz quadrada de 225.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q069** (múltipla escolha, fácil, fonte: ia) Qual é o menor número inteiro positivo cujo quadrado é maior que 30?
+    - A) 5 (por que está errada: 5 não confere: 5² = 25 ≤ 30.)
+    - B) 4 (por que está errada: 4 não confere: 4² = 16.)
+    - C) 7 (por que está errada: 7² = 49, mas 6² = 36 já passa de 30.)
+    - D) 6  **(correta)**
+    - Acerto: Exato! 5² = 25 e 6² = 36 > 30.
+    - Erro: A resposta correta é 6 (5² = 25 e 6² = 36 > 30).
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q070** (numérica, média, contextualizada, fonte: ia) Um retângulo tem lados x e x + 3 e área 40 cm². Qual é o valor de x?
+    - Figura: retangulo
+    - Resposta: **5**
+    - Erro previsto 8: 8 é o lado maior (x + 3).
+    - Acerto: Perfeito! x² + 3x − 40 = 0 → x = 5.
+    - Erro: Fatore x(x + 3) = 40: 5 × 8 = 40.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q071** (múltipla escolha, média, contextualizada, fonte: ia) A soma de dois números é 12 e o produto é 35. Quais são esses números?
+    - Figura: tabela
+    - A) 5 e 7  **(correta)**
+    - B) 4 e 8 (por que está errada: 4 e 8 não confere: 4·8 = 32.)
+    - C) 3 e 9 (por que está errada: 3 e 9 não confere: 3·9 = 27.)
+    - D) 6 e 6 (por que está errada: 6 e 6 não confere: 6·6 = 36.)
+    - Acerto: Correto! 5 + 7 = 12 e 5·7 = 35.
+    - Erro: Resolva x² − 12x + 35 = 0.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q072** (numérica, média, contextualizada, fonte: ia) Um triângulo retângulo tem catetos x e x + 1 e hipotenusa 5. Quanto mede o menor cateto?
+    - Figura: pitagoras
+    - Resposta: **3**
+    - Erro previsto 4: 4 é o maior cateto (x + 1).
+    - Acerto: Exato! x² + (x + 1)² = 25 → 2x² + 2x − 24 = 0 → x = 3.
+    - Erro: Aplique o teorema de Pitágoras.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q073** (múltipla escolha, média, contextualizada, fonte: ia) A altura de uma bola é h(t) = −t² + 6t (em metros). Em qual instante (t > 0) ela volta a tocar o chão (h = 0)?
+    - Figura: plano_cartesiano
+    - A) 3 s (por que está errada: 3 s é o instante da altura máxima.)
+    - B) 6 s  **(correta)**
+    - C) 9 s (por que está errada: 9 s não confere: h(9) = −27.)
+    - D) 12 s (por que está errada: 12 s não confere: h(12) = −72.)
+    - Acerto: Isso! −t(t − 6) = 0 → t = 6 s.
+    - Erro: Resolva −t² + 6t = 0 para t > 0.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q074** (numérica, média, contextualizada, fonte: ia) Um jardim quadrado de lado x teve um lado aumentado em 2 m, atingindo área 48 m². Qual era o lado original x?
+    - Figura: retangulo
+    - Resposta: **6**
+    - Erro previsto 8: 8 é o novo lado (x + 2).
+    - Acerto: Certo! x(x + 2) = 48 → x² + 2x − 48 = 0 → x = 6 m.
+    - Erro: A resposta correta é 6 (x(x + 2) = 48 → x² + 2x − 48 = 0 → x = 6 m).
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q075** (múltipla escolha, média, contextualizada, fonte: ia) A soma dos quadrados de dois números naturais consecutivos é 25. Quais são esses números?
+    - Figura: tabela
+    - A) 2 e 3 (por que está errada: 2 e 3 não confere: 4 + 9 = 13.)
+    - B) 4 e 5 (por que está errada: 4 e 5 não confere: 16 + 25 = 41.)
+    - C) 3 e 4  **(correta)**
+    - D) 1 e 2 (por que está errada: 1 e 2 não confere: 1 + 4 = 5.)
+    - Acerto: Muito bem! 3² + 4² = 9 + 16 = 25.
+    - Erro: Monte x² + (x + 1)² = 25.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q076** (numérica, média, contextualizada, fonte: ia) Um triângulo tem base x + 2, altura x e área 12 cm². Qual é o valor de x?
+    - Figura: triangulo
+    - Resposta: **4**
+    - Erro previsto 6: 6 é a base (x + 2).
+    - Acerto: Exato! x(x + 2)/2 = 12 → x(x + 2) = 24 → x = 4.
+    - Erro: Multiplique a área por 2 primeiro.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q077** (múltipla escolha, média, contextualizada, fonte: ia) Um polígono tem n(n − 3)/2 = 5 diagonais. Quantos lados ele tem?
+    - Figura: poligono
+    - A) 4 (por que está errada: Quadrilátero tem 2 diagonais.)
+    - B) 7 (por que está errada: Heptágono tem 14 diagonais.)
+    - C) 6 (por que está errada: Hexágono tem 9 diagonais.)
+    - D) 5  **(correta)**
+    - Acerto: Correto! n(n − 3) = 10 → n = 5 (pentágono).
+    - Erro: Resolva n² − 3n − 10 = 0.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q078** (numérica, média, contextualizada, fonte: ia) A idade de Ana ao quadrado menos o quíntuplo dela é igual a 14. Quantos anos Ana tem?
+    - Figura: reta_numerica
+    - Resposta: **7**
+    - Erro previsto 2: 2² − 5·2 = −6 ≠ 14.
+    - Acerto: Isso! x² − 5x − 14 = 0 → x = 7 anos.
+    - Erro: Fatore (x − 7)(x + 2) = 0.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q079** (numérica, difícil, contextualizada, fonte: ia) Um foto quadrada de lado x ganha uma moldura de 2 cm em toda a volta, chegando a uma área total de 144 cm². Quanto mede o lado da foto?
+    - Figura: retangulo
+    - Resposta: **8**
+    - Erro previsto 10: Descontou apenas 2 cm em vez de 4 cm (2 de cada lado).
+    - Erro previsto 12: 12 é o lado externo com moldura.
+    - Acerto: Excelente! (x + 4)² = 144 → x + 4 = 12 → x = 8 cm.
+    - Erro: A moldura soma 2 cm à esquerda e 2 cm à direita (+4).
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q080** (múltipla escolha, difícil, contextualizada, fonte: ia) Um terreno retangular de área 60 m² tem comprimento 7 m maior que a largura. Qual é o seu perímetro?
+    - Figura: retangulo
+    - A) 34 m  **(correta)**
+    - B) 28 m (por que está errada: Errou a multiplicação de 17 por 2.)
+    - C) 24 m (por que está errada: Confira: 5 + 12 = 17, dobro = 34.)
+    - D) 38 m (por que está errada: 38 m não confere: não é 38.)
+    - Acerto: Brilhante! x(x + 7) = 60 → x = 5 e x + 7 = 12; perímetro = 2(5 + 12) = 34 m.
+    - Erro: Resolva x² + 7x − 60 = 0 e calcule 2(b + h).
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q081** (numérica, difícil, contextualizada, fonte: ia) Em um triângulo retângulo, os catetos medem x e x + 2 e a hipotenusa mede 10. Quanto mede o maior cateto?
+    - Figura: pitagoras
+    - Resposta: **8**
+    - Erro previsto 6: 6 é o menor cateto (x).
+    - Acerto: Perfeito! x² + (x + 2)² = 100 → x = 6; maior cateto = 6 + 2 = 8.
+    - Erro: Use Pitágoras e depois some 2 a x.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) Um polígono convexo tem 20 diagonais. Quantos lados ele possui?
+    - Figura: poligono
+    - A) 7 (por que está errada: 7 não confere: heptágono tem 14.)
+    - B) 8  **(correta)**
+    - C) 9 (por que está errada: 9 não confere: eneágono tem 27.)
+    - D) 10 (por que está errada: 10 não confere: decágono tem 35.)
+    - Acerto: Excelente! n(n − 3)/2 = 20 → n² − 3n − 40 = 0 → n = 8 (octógono).
+    - Erro: Multiplique 20 por 2 e resolva n² − 3n − 40 = 0.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q083** (numérica, difícil, contextualizada, fonte: ia) Um objeto lançado verticalmente tem altura h(t) = −t² + 8t (metros). Qual é a altura máxima atingida?
+    - Figura: plano_cartesiano
+    - Resposta: **16**
+    - Erro previsto 4: 4 é o tempo (em s) do máximo, não a altura.
+    - Acerto: Muito bem! tᵥ = 4 s → h(4) = −16 + 32 = 16 m.
+    - Erro: Encontre o vértice tᵥ = −b/2a e substitua em h(t).
+    - Obs.: ____________________
+
 ### 9G2.2: Construir figuras com condições dadas
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G2.2_l01: Construir figuras com condições dadas
 
@@ -13256,9 +25668,298 @@ Obs.: ____________________
     - Erro: A resposta certa é: O encontro das mediatrizes dos lados do triângulo ABC (circuncentro).
     - Obs.: ____________________
 
+- [ ] **9G2.2_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Um marceneiro tem três ripas de madeira e quer montar uma moldura triangular sem cortá-las. Qual trio de medidas permite fechar o triângulo?
+    - Figura: triangulo
+    - A) 3, 4 e 5  **(correta)**
+    - B) 1, 2 e 5 (por que está errada: 1, 2 e 5 não confere: 1 + 2 = 3 < 5.)
+    - C) 2, 2 e 5 (por que está errada: 2, 2 e 5 não confere: 2 + 2 = 4 < 5.)
+    - D) 1, 3 e 4 (por que está errada: 1 + 3 = 4 (não é estritamente maior).)
+    - Acerto: Correto! 3 + 4 = 7 > 5.
+    - Erro: A soma dos dois menores lados deve ser maior que o maior lado.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q052** (verdadeiro ou falso, fácil, fonte: ia) É possível construir um triângulo com lados medindo 2 cm, 3 cm e 10 cm.
+    - Gabarito: **falso**
+    - Acerto: Falso! 2 + 3 = 5, que é menor que 10.
+    - Erro: Os dois menores lados precisam somar mais que 10.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q053** (numérica, fácil, fonte: ia) Qual é a soma dos dois menores lados no trio 4, 6 e 7?
+    - Figura: triangulo
+    - Resposta: **10**
+    - Erro previsto 13: Somou 6 + 7. Releia o enunciado: a resposta correta é 10.
+    - Acerto: Exato! 4 + 6 = 10 (> 7, logo forma triângulo).
+    - Erro: A resposta correta é 10. 4 + 6 = 10 (> 7, logo forma triângulo).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q054** (múltipla escolha, fácil, fonte: ia) Para existir um triângulo com lados a, b e c (onde c é o maior), deve valer:
+    - A) a + b < c (por que está errada: Os lados não alcançam para fechar.)
+    - B) a + b > c  **(correta)**
+    - C) a + b = c (por que está errada: Fica apenas um segmento reto.)
+    - D) a · b = c (por que está errada: Não é a desigualdade triangular.)
+    - Acerto: Certo! Desigualdade triangular: a + b > c.
+    - Erro: A soma dos dois menores supera o maior.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q055** (verdadeiro ou falso, fácil, fonte: ia) Com três palitos de 5 cm cada, é sempre possível formar um triângulo.
+    - Figura: triangulo
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 5 + 5 = 10 > 5 (triângulo equilátero).
+    - Erro: A afirmação é verdadeiro. 5 + 5 = 10 > 5 (triângulo equilátero).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q056** (numérica, fácil, fonte: ia) Dois lados de um triângulo medem 3 cm e 4 cm. O terceiro lado deve ser menor que quantos cm?
+    - Resposta: **7**
+    - Erro previsto 1: 1 cm é o limite inferior.
+    - Acerto: Isso! 3 + 4 = 7 cm.
+    - Erro: A resposta correta é 7. 3 + 4 = 7 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q057** (múltipla escolha, fácil, fonte: ia) Qual trio NÃO forma um triângulo?
+    - Figura: tabela
+    - A) 5, 5 e 5 (por que está errada: 5, 5 e 5 não confere: 5 + 5 > 5.)
+    - B) 6, 8 e 10 (por que está errada: 6, 8 e 10 não confere: 6 + 8 > 10.)
+    - C) 2, 4 e 7  **(correta)**
+    - D) 4, 5 e 6 (por que está errada: 4, 5 e 6 não confere: 4 + 5 > 6.)
+    - Acerto: Muito bem! 2 + 4 = 6 < 7.
+    - Erro: A resposta correta é 2, 4 e 7. 2 + 4 = 6 < 7.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q058** (verdadeiro ou falso, fácil, fonte: ia) O trio 3, 5 e 8 forma um triângulo.
+    - Gabarito: **falso**
+    - Acerto: Falso! 3 + 5 = 8 (igualdade não fecha triângulo).
+    - Erro: Precisa ser estritamente maior (> 8).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q059** (numérica, fácil, fonte: ia) Dois lados medem 5 e 8. O terceiro lado deve ser maior que quanto (8 − 5)?
+    - Figura: reta_numerica
+    - Resposta: **3**
+    - Erro previsto 13: 13 é o limite superior.
+    - Acerto: Exato! |8 − 5| = 3.
+    - Erro: A resposta correta é 3. |8 − 5| = 3.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q060** (múltipla escolha, fácil, fonte: ia) O conjunto 7, 7 e 10 forma um triângulo?
+    - Figura: triangulo
+    - A) Sim, retângulo (por que está errada: Sim, retângulo não confere: 49 + 49 ≠ 100.)
+    - B) Sim, equilátero (por que está errada: Sim, equilátero não confere: 10 ≠ 7.)
+    - C) Não forma (por que está errada: Não forma não confere: 7 + 7 = 14 > 10.)
+    - D) Sim, isósceles  **(correta)**
+    - Acerto: Correto! 7 + 7 > 10 e dois lados são iguais.
+    - Erro: Verifique a desigualdade triangular.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q061** (verdadeiro ou falso, fácil, fonte: ia) Em todo triângulo, o maior lado é sempre menor que a soma dos outros dois.
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Essa é a condição de existência.
+    - Erro: Princípio do menor caminho entre dois pontos.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q062** (numérica, fácil, fonte: ia) Se um triângulo tem lados 2, 5 e x, qual é o maior valor inteiro possível para x?
+    - Figura: reta_numerica
+    - Resposta: **6**
+    - Erro previsto 7: Com x = 7, 2 + 5 = 7 não fecha.
+    - Acerto: Certo! x < 2 + 5 = 7 → maior inteiro é 6.
+    - Erro: A resposta correta é 6 (x < 2 + 5 = 7 → maior inteiro é 6).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q063** (múltipla escolha, fácil, fonte: ia) É possível formar um triângulo com lados 10, 4 e 4?
+    - Figura: tabela
+    - A) Não  **(correta)**
+    - B) Sim (por que está errada: Sim não confere: 4 + 4 = 8 < 10.)
+    - C) Apenas se for retângulo (por que está errada: Apenas se for retângulo não confere: não fecha.)
+    - D) Apenas se for equilátero (por que está errada: Lados são diferentes.)
+    - Acerto: Isso! 4 + 4 = 8 < 10, não alcançam um ao outro.
+    - Erro: A resposta correta é Não. 4 + 4 = 8 < 10, não alcançam um ao outro.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q064** (verdadeiro ou falso, fácil, fonte: ia) As medidas 6, 6 e 11 formam um triângulo.
+    - Figura: triangulo
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 6 + 6 = 12 > 11.
+    - Erro: A afirmação é verdadeiro. 6 + 6 = 12 > 11.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q065** (numérica, fácil, fonte: ia) Qual é o menor valor inteiro possível para o terceiro lado de um triângulo cujos outros dois lados medem 4 e 9?
+    - Resposta: **6**
+    - Erro previsto 5: Com 5, 4 + 5 = 9 não fecha.
+    - Acerto: Muito bem! x > 9 − 4 = 5 → menor inteiro é 6.
+    - Erro: A resposta correta é 6 (x > 9 − 4 = 5 → menor inteiro é 6).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q066** (múltipla escolha, fácil, fonte: ia) O menor caminho entre dois pontos A e B é o segmento reto AB. Isso explica por que em qualquer triângulo ABC:
+    - Figura: triangulo
+    - A) AC + CB < AB (por que está errada: A soma não pode ser menor que o caminho direto.)
+    - B) AC + CB > AB  **(correta)**
+    - C) AC + CB = AB (por que está errada: Só ocorre se C estiver sobre AB.)
+    - D) AC = CB (por que está errada: Não precisa ser isósceles.)
+    - Acerto: Exato! Passar por C é sempre mais longo que ir direto de A a B.
+    - Erro: A desigualdade triangular vem do menor caminho.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q067** (verdadeiro ou falso, fácil, fonte: ia) Os lados 1, 1 e 3 formam um triângulo.
+    - Gabarito: **falso**
+    - Acerto: Falso! 1 + 1 = 2 < 3.
+    - Erro: A afirmação é falso. 1 + 1 = 2 < 3.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q068** (numérica, fácil, fonte: ia) Com lados 5, 5 e x (inteiro), qual é o maior valor possível para x?
+    - Figura: reta_numerica
+    - Resposta: **9**
+    - Erro previsto 10: 10 = 5 + 5 não fecha triângulo.
+    - Acerto: Correto! x < 10 → maior inteiro é 9.
+    - Erro: A resposta correta é 9 (x < 10 → maior inteiro é 9).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q069** (múltipla escolha, fácil, fonte: ia) Qual trio de lados abaixo forma um triângulo?
+    - A) 1, 5 e 7 (por que está errada: 1, 5 e 7 não confere: 1 + 5 = 6 < 7.)
+    - B) 2, 6 e 9 (por que está errada: 2, 6 e 9 não confere: 2 + 6 = 8 < 9.)
+    - C) 4, 7 e 10  **(correta)**
+    - D) 3, 3 e 8 (por que está errada: 3, 3 e 8 não confere: 3 + 3 = 6 < 8.)
+    - Acerto: Certo! 4 + 7 = 11 > 10.
+    - Erro: Confira a soma dos dois menores em cada opção.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q070** (verdadeiro ou falso, fácil, fonte: ia) Se os lados medem 8, 8 e 8, o triângulo é válido e equilátero.
+    - Figura: triangulo
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 8 + 8 = 16 > 8.
+    - Erro: A afirmação é verdadeiro. 8 + 8 = 16 > 8.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q071** (múltipla escolha, média, fonte: ia) Dois lados de um triângulo medem 5 cm e 9 cm. Qual intervalo contém todas as medidas possíveis do terceiro lado x?
+    - Figura: reta_numerica
+    - A) 4 ≤ x ≤ 14 (por que está errada: A desigualdade é estrita (<), não ≤.)
+    - B) 5 < x < 9 (por que está errada: x pode ser maior que 9 (ex.: 10).)
+    - C) 0 < x < 14 (por que está errada: x precisa ser maior que 9 − 5 = 4.)
+    - D) 4 < x < 14  **(correta)**
+    - Acerto: Perfeito! |9 − 5| < x < 9 + 5 → 4 < x < 14.
+    - Erro: A resposta correta é 4 < x < 14. |9 − 5| < x < 9 + 5 → 4 < x < 14.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q072** (numérica, média, fonte: ia) Quantos valores inteiros pode assumir o terceiro lado x de um triângulo com outros dois lados medindo 4 e 7?
+    - Figura: reta_numerica
+    - Resposta: **7**
+    - Erro previsto 8: O intervalo é aberto: 4, 5, 6, 7, 8, 9, 10 (7 valores).
+    - Acerto: Exato! 3 < x < 11 → x ∈ {4, 5, 6, 7, 8, 9, 10}: 7 valores.
+    - Erro: Conte os inteiros entre 3 e 11 (excluindo extremos).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q073** (múltipla escolha, média, fonte: ia) Se os lados de um triângulo são x, 6 e 10, qual dos valores abaixo não pode ser x?
+    - Figura: tabela
+    - A) 17  **(correta)**
+    - B) 8 (por que está errada: 8 não confere: 6 + 8 = 14 > 10.)
+    - C) 15 (por que está errada: 15 não confere: 6 + 10 = 16 > 15.)
+    - D) 5 (por que está errada: 5 não confere: 5 + 6 = 11 > 10.)
+    - Acerto: Isso! Com x = 17, 6 + 10 = 16 < 17.
+    - Erro: O intervalo válido é 4 < x < 16.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q074** (numérica, média, fonte: ia) Em um triângulo isósceles, dois lados medem 3 cm e 7 cm. Qual deve ser o perímetro desse triângulo?
+    - Figura: triangulo
+    - Resposta: **17**
+    - Erro previsto 13: 3, 3 e 7 não formam triângulo (3 + 3 = 6 < 7).
+    - Acerto: Certo! Os lados só podem ser 7, 7 e 3 → perímetro = 17 cm.
+    - Erro: A resposta correta é 17 (Os lados só podem ser 7, 7 e 3 → perímetro = 17 cm).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q075** (verdadeiro ou falso, média, fonte: ia) Em um triângulo, se dois lados medem 8 e 8, o terceiro lado pode medir 15.
+    - Figura: triangulo
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! 8 + 8 = 16 > 15.
+    - Erro: A afirmação é verdadeiro. 8 + 8 = 16 > 15.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q076** (numérica, média, fonte: ia) Um triângulo tem dois lados medindo 6 cm e 10 cm. Qual é o maior perímetro inteiro possível para esse triângulo?
+    - Figura: tabela
+    - Resposta: **31**
+    - Erro previsto 32: Com lado 16, não fecha triângulo.
+    - Acerto: Muito bem! Maior x inteiro = 15 → perímetro = 6 + 10 + 15 = 31 cm.
+    - Erro: Ache o maior x < 16 e some os três lados.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q077** (múltipla escolha, média, fonte: ia) Qual é o menor perímetro inteiro possível de um triângulo cujos dois lados medem 5 e 8?
+    - Figura: triangulo
+    - A) 16 (por que está errada: Se x = 3, 5 + 3 = 8 não fecha.)
+    - B) 17  **(correta)**
+    - C) 18 (por que está errada: 18 não confere: x = 4 já fecha.)
+    - D) 19 (por que está errada: 19 não confere: não é o menor.)
+    - Acerto: Exato! Menor x inteiro = 4 → perímetro = 5 + 8 + 4 = 17.
+    - Erro: x > 8 − 5 = 3 → mínimo inteiro é 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q078** (numérica, média, fonte: ia) Em um triângulo isósceles de lados 2 e 6, quanto mede obrigatoriamente o terceiro lado?
+    - Figura: triangulo
+    - Resposta: **6**
+    - Erro previsto 2: 2, 2 e 6 não fecham triângulo.
+    - Acerto: Correto! 2 + 2 = 4 < 6, logo o terceiro lado só pode ser 6.
+    - Erro: A resposta correta é 6. 2 + 2 = 4 < 6, logo o terceiro lado só pode ser 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q079** (múltipla escolha, média, fonte: ia) Um arame de 12 cm será dobrado para formar um triângulo de lados inteiros. Qual trio abaixo funciona?
+    - Figura: triangulo
+    - A) 1, 5 e 6 (por que está errada: 1, 5 e 6 não confere: 1 + 5 = 6.)
+    - B) 2, 4 e 6 (por que está errada: 2, 4 e 6 não confere: 2 + 4 = 6.)
+    - C) 3, 4 e 5  **(correta)**
+    - D) 2, 2 e 8 (por que está errada: 2, 2 e 8 não confere: 2 + 2 = 4 < 8.)
+    - Acerto: Isso! 3 + 4 + 5 = 12 e 3 + 4 > 5.
+    - Erro: Confira soma = 12 e desigualdade triangular.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q080** (verdadeiro ou falso, média, fonte: ia) Em um triângulo, nenhum lado pode medir metade ou mais do perímetro.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Verdadeiro! Pois se um lado ≥ P/2, os outros dois somam ≤ P/2.
+    - Erro: Ex.: com P = 12, lado deve ser < 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q081** (numérica, difícil, fonte: ia) Quantos valores inteiros existem para o lado x de um triângulo de lados x, 2x e 12?
+    - Figura: reta_numerica
+    - Resposta: **7**
+    - Erro previsto 8: O intervalo válido é 4 < x < 12 → 5, 6, 7, 8, 9, 10, 11 (7 valores).
+    - Acerto: Excelente! x + 2x > 12 → x > 4; e x + 12 > 2x → x < 12. Inteiros: 5 a 11 (7 valores).
+    - Erro: A resposta correta é 7 (x + 2x > 12 → x > 4; e x + 12 > 2x → x < 12. Inteiros: 5 a 11 (7 valores)).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q082** (múltipla escolha, difícil, fonte: ia) Para quais valores de x os segmentos x, x + 2 e x + 5 formam um triângulo?
+    - Figura: tabela
+    - A) x > 1 (por que está errada: Teste x = 2: 2, 4, 7 (não fecha).)
+    - B) x > 2 (por que está errada: Teste x = 2,5: 2,5; 4,5; 7 (empate).)
+    - C) x > 5 (por que está errada: x = 4 já fecha (4, 6, 9).)
+    - D) x > 3  **(correta)**
+    - Acerto: Brilhante! x + (x + 2) > x + 5 → 2x + 2 > x + 5 → x > 3.
+    - Erro: A resposta correta é x > 3 (x + (x + 2) > x + 5 → 2x + 2 > x + 5 → x > 3).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q083** (numérica, difícil, fonte: ia) Quantos triângulos não congruentes de lados inteiros têm perímetro igual a 7?
+    - Figura: tabela
+    - Resposta: **2**
+    - Erro previsto 3: Apenas (3, 3, 1) e (3, 2, 2) fecham; (5, 1, 1) e (4, 2, 1) não fecham.
+    - Acerto: Perfeito! Lado máximo < 3,5 → trios válidos: (3, 3, 1) e (3, 2, 2).
+    - Erro: Liste todos os trios com soma 7 e maior lado ≤ 3.
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q084** (múltipla escolha, difícil, fonte: ia) Com segmentos de medidas 2, 4, 6 e 9, quantos triângulos distintos é possível formar escolhendo 3 deles?
+    - Figura: tabela
+    - A) 1  **(correta)**
+    - B) 0 (por que está errada: O trio (4, 6, 9) fecha pois 4 + 6 = 10 > 9.)
+    - C) 2 (por que está errada: (2, 4, 6), (2, 4, 9) e (2, 6, 9) falham.)
+    - D) 3 (por que está errada: Apenas 1 trio fecha.)
+    - Acerto: Excelente! Apenas (4, 6, 9) satisfaz 4 + 6 > 9.
+    - Erro: A resposta correta é 1 (Apenas (4, 6, 9) satisfaz 4 + 6 > 9).
+    - Obs.: ____________________
+
+- [ ] **9G2.2_q085** (numérica, difícil, fonte: ia) Em um triângulo de lados a = 5 e b = 12, qual é o maior valor inteiro de c para que o triângulo seja válido?
+    - Figura: reta_numerica
+    - Resposta: **16**
+    - Erro previsto 17: 5 + 12 = 17 não fecha.
+    - Acerto: Muito bem! c < 5 + 12 = 17 → maior inteiro é 16.
+    - Erro: A resposta correta é 16 (c < 5 + 12 = 17 → maior inteiro é 16).
+    - Obs.: ____________________
+
 ### 9E1.1: População, variáveis e tipos de variável
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9E1.1_l01: População, variáveis e tipos de variável
 
@@ -13423,9 +26124,317 @@ Obs.: ____________________
     - Erro: A resposta certa é Moda.
     - Obs.: ____________________
 
+- [ ] **9E1.1_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela registra dados de alunos de uma escola. Qual das variáveis é qualitativa nominal?
+    - Figura: tabela
+    - A) Cor dos olhos  **(correta)**
+    - B) Altura (por que está errada: Altura é numérica contínua.)
+    - C) Idade (por que está errada: Idade é numérica (quantitativa).)
+    - D) Número de irmãos (por que está errada: Número de irmãos é numérica discreta.)
+    - Acerto: Correto! Cor dos olhos é uma qualidade sem ordem natural (nominal).
+    - Erro: Variáveis qualitativas nominais representam categorias sem ordenação.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra a escolaridade de moradores de um bairro. Essa variável é classificada como:
+    - Figura: grafico_colunas
+    - A) qualitativa nominal (por que está errada: Há uma ordem clara entre os níveis de ensino.)
+    - B) qualitativa ordinal  **(correta)**
+    - C) quantitativa discreta (por que está errada: Não é um número de contagem.)
+    - D) quantitativa contínua (por que está errada: Não é uma medida numérica.)
+    - Acerto: Correto! Fundamental, Médio e Superior têm ordem natural: qualitativa ordinal.
+    - Erro: Quando categorias possuem ordenação, a variável é qualitativa ordinal.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra a quantidade de livros lidos por cada turma. Essa variável é:
+    - Figura: tabela
+    - A) qualitativa nominal (por que está errada: É uma variável numérica.)
+    - B) quantitativa contínua (por que está errada: Livros lidos são contados em números inteiros.)
+    - C) quantitativa discreta  **(correta)**
+    - D) qualitativa ordinal (por que está errada: É uma variável numérica.)
+    - Acerto: Correto! Contagem de livros assume valores inteiros (discreta).
+    - Erro: Variáveis obtidas por contagem são quantitativas discretas.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Na tabela de dados de atletas, qual variável é quantitativa contínua?
+    - Figura: tabela
+    - A) Modalidade (por que está errada: Categoria sem ordem (nominal).)
+    - B) Gênero (por que está errada: Categoria sem ordem (nominal).)
+    - C) Medalha (por que está errada: Categoria com ordem (ordinal).)
+    - D) Massa (kg)  **(correta)**
+    - Acerto: Correto! A massa pode assumir qualquer valor decimal em um intervalo (contínua).
+    - Erro: Medidas físicas como massa, altura e tempo são quantitativas contínuas.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de setores mostra o meio de transporte usado pelos alunos da escola. A variável "meio de transporte" é:
+    - Figura: grafico_setores
+    - A) qualitativa nominal  **(correta)**
+    - B) qualitativa ordinal (por que está errada: Não há ordem natural entre ônibus, pé e carro.)
+    - C) quantitativa discreta (por que está errada: quantitativa discreta não confere: não é número.)
+    - D) quantitativa contínua (por que está errada: quantitativa contínua não confere: não é número.)
+    - Acerto: Correto! São categorias sem ordenação: qualitativa nominal.
+    - Erro: Meio de transporte é uma variável qualitativa nominal.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q056** (numérica, fácil, contextualizada, fonte: ia) Em uma escola com 400 alunos, foram entrevistados os alunos representados na tabela. Quantos alunos compõem a amostra?
+    - Figura: tabela
+    - Resposta: **80**
+    - Erro previsto 400: Respondeu a população inteira em vez da amostra.
+    - Acerto: Correto! 30 + 25 + 25 = 80 alunos na amostra.
+    - Erro: Somando os alunos entrevistados de cada turma: 80.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q057** (numérica, fácil, contextualizada, fonte: ia) A tabela lista 4 variáveis de uma pesquisa. Quantas delas são quantitativas?
+    - Figura: tabela
+    - Resposta: **2**
+    - Erro previsto 3: Classificou uma variável qualitativa como quantitativa.
+    - Acerto: Correto! Idade e Número de pets são quantitativas (2).
+    - Erro: Apenas Idade e Pets são numéricas.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Na tabela de avaliação de atendimento (Ruim, Regular, Bom, Ótimo), a variável é qualitativa ordinal.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Há uma ordem clara de satisfação.
+    - Erro: Categorias com hierarquia/ordem formam variável qualitativa ordinal.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A temperatura registrada na reta numérica (em °C) é uma variável qualitativa nominal.
+    - Figura: reta_numerica
+    - Gabarito: **falso**
+    - Acerto: Correto! Temperatura é uma grandeza medida numericamente (quantitativa contínua).
+    - Erro: Valores numéricos medidos com escala contínua são quantitativos contínuos.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico mostra o número de filhos por família em uma pesquisa. Quantas famílias responderam à pesquisa (tamanho da amostra)?
+    - Figura: grafico_colunas
+    - A) 30 (por que está errada: 30 não confere: soma incompleta.)
+    - B) 50  **(correta)**
+    - C) 40 (por que está errada: 40 não confere: soma incompleta.)
+    - D) 60 (por que está errada: 60 não confere: soma maior.)
+    - Acerto: Correto! 10 + 20 + 15 + 5 = 50 famílias.
+    - Erro: Somando as frequências das 4 barras: 50 famílias.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Para saber o sabor de sorvete preferido de uma cidade com 50 000 habitantes, um pesquisador entrevistou 500 pessoas. Quem é a população da pesquisa?
+    - A) Os 500 entrevistados (por que está errada: Os 500 entrevistados não confere: essa é a amostra.)
+    - B) Os sabores de sorvete (por que está errada: Essa é a variável.)
+    - C) Os 50 000 habitantes  **(correta)**
+    - D) O pesquisador (por que está errada: Não faz parte da população.)
+    - Acerto: Correto! A população é o conjunto completo estudado: os 50 000 habitantes.
+    - Erro: População é o todo; amostra é a parte entrevistada.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual das variáveis abaixo é quantitativa discreta?
+    - A) Peso de uma mochila (por que está errada: Contínua (medida).)
+    - B) Time de futebol (por que está errada: Qualitativa nominal.)
+    - C) Cor de um carro (por que está errada: Qualitativa nominal.)
+    - D) Número de gols em um jogo  **(correta)**
+    - Acerto: Correto! O número de gols é obtido por contagem inteira.
+    - Erro: Contagens inteiras são variáveis quantitativas discretas.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual variável é qualitativa ordinal?
+    - A) Tamanho de camiseta (P, M, G)  **(correta)**
+    - B) Bairro de residência (por que está errada: Bairro de residência não confere: nominal.)
+    - C) Preço de um caderno (por que está errada: Quantitativa contínua.)
+    - D) Número de alunos (por que está errada: Quantitativa discreta.)
+    - Acerto: Correto! P, M e G possuem uma ordem de tamanho.
+    - Erro: Tamanho de roupa é uma categoria ordenada (ordinal).
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) O tempo gasto por um aluno para ir de casa à escola (em minutos) é uma variável:
+    - A) qualitativa nominal (por que está errada: qualitativa nominal não confere: é numérica.)
+    - B) quantitativa contínua  **(correta)**
+    - C) quantitativa discreta (por que está errada: O tempo pode ser fracionado (ex.: 12,5 min).)
+    - D) qualitativa ordinal (por que está errada: qualitativa ordinal não confere: é numérica.)
+    - Acerto: Correto! Tempo é uma medida contínua.
+    - Erro: Grandezas medidas em escala contínua são quantitativas contínuas.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma pesquisa entrevistou 40 estudantes de um colégio com 800 estudantes. A amostra corresponde a:
+    - A) 800 estudantes (por que está errada: 800 estudantes não confere: é a população.)
+    - B) 50 estudantes (por que está errada: 50 estudantes não confere: valor incorreto.)
+    - C) 40 estudantes  **(correta)**
+    - D) 760 estudantes (por que está errada: São os não entrevistados.)
+    - Acerto: Correto! A amostra é o subconjunto selecionado: 40 estudantes.
+    - Erro: A amostra é a parte pesquisada da população.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q066** (numérica, fácil, contextualizada, fonte: ia) Se uma pesquisa consulta 10% de uma população de 600 moradores, quantas pessoas formam a amostra?
+    - Resposta: **60**
+    - Erro previsto 6: Calculou 1%.
+    - Acerto: Correto! 10% de 600 = 60 pessoas.
+    - Erro: A resposta correta é 60 (10% de 600 = 60 pessoas).
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q067** (numérica, fácil, contextualizada, fonte: ia) Uma escola tem 250 alunos e realizou um censo. Quantos alunos foram pesquisados?
+    - Resposta: **250**
+    - Erro previsto 125: Considerou apenas metade.
+    - Acerto: Correto! No censo, toda a população é pesquisada: 250 alunos.
+    - Erro: Censo significa entrevistar 100% da população.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Quando entrevistamos todos os alunos de uma turma para saber a cor favorita, realizamos uma pesquisa censitária.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Censo abrange toda a população definida.
+    - Erro: Pesquisa com 100% da população é censitária.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) O número do telefone celular de uma pessoa é uma variável quantitativa porque é escrito com algarismos.
+    - Gabarito: **falso**
+    - Acerto: Correto! Ele apenas identifica a linha (não faz sentido somar ou calcular média), logo é qualitativa nominal.
+    - Erro: Códigos identificadores (telefone, CEP, CPF) são qualitativos nominais.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual alternativa apresenta apenas variáveis qualitativas nominais?
+    - A) Série escolar e medalha (por que está errada: Ambas qualitativas ordinais.)
+    - B) Altura e massa (por que está errada: Ambas quantitativas contínuas.)
+    - C) Idade e salário (por que está errada: Ambas quantitativas.)
+    - D) Profissão e nacionalidade  **(correta)**
+    - Acerto: Correto! Profissão e nacionalidade são categorias sem ordenação natural.
+    - Erro: Qualitativas nominais não possuem ordem hierárquica.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q071** (múltipla escolha, média, contextualizada, fonte: ia) Observe a tabela de pesquisa de satisfação. Por que a amostra pode ser considerada tendenciosa se for coletada apenas na fila do caixa rápido?
+    - Figura: tabela
+    - A) Porque não inclui clientes com compras grandes  **(correta)**
+    - B) Porque tem muitos números (por que está errada: Não é esse o problema.)
+    - C) Porque usa variável ordinal (por que está errada: Variável ordinal é adequada.)
+    - D) Porque o mercado é grande (por que está errada: Tamanho não gera viés sozinho.)
+    - Acerto: Correto! Excluir parte do público introduz viés de seleção na amostra.
+    - Erro: Uma amostra representativa precisa dar chance de participação a todos os perfis.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q072** (múltipla escolha, média, contextualizada, fonte: ia) A tabela lista três variáveis de um questionário médico. A sequência correta de classificação é:
+    - Figura: tabela
+    - A) Ordinal, nominal, contínua (por que está errada: Inverteu as ordens.)
+    - B) Nominal, contínua, discreta  **(correta)**
+    - C) Discreta, contínua, nominal (por que está errada: Tipo sanguíneo não é discreta.)
+    - D) Nominal, discreta, contínua (por que está errada: Inverteu as duas últimas.)
+    - Acerto: Correto! Tipo sanguíneo (nominal), Pressão (contínua), Consultas/ano (discreta).
+    - Erro: Classificando cada uma na ordem da tabela: nominal, contínua e discreta.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q073** (múltipla escolha, média, contextualizada, fonte: ia) Uma escola tem 200 alunos no 8º ano e 200 no 9º ano. O gráfico mostra quantos foram entrevistados de cada série. Qual porcentagem da população total foi amostrada?
+    - Figura: grafico_colunas
+    - A) 15% (por que está errada: 15% não confere: erro de fração.)
+    - B) 25% (por que está errada: 25% não confere: erro de divisão.)
+    - C) 20%  **(correta)**
+    - D) 30% (por que está errada: 30% não confere: erro de fração.)
+    - Acerto: Correto! Amostra = 40 + 40 = 80; população = 400; 80 ÷ 400 = 20%.
+    - Erro: 80 de 400 representa 20%.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q074** (numérica, média, contextualizada, fonte: ia) De uma população de 500 clientes, a amostra exibida na tabela corresponde a 12%. Quantos clientes foram entrevistados?
+    - Figura: tabela
+    - Resposta: **60**
+    - Erro previsto 50: Calculou 10%.
+    - Acerto: Correto! 12% de 500 = 60 clientes.
+    - Erro: 0,12 × 500 = 60 clientes.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q075** (múltipla escolha, média, contextualizada, fonte: ia) Na tabela de pesquisa sobre esportes, qual variável NÃO pode ser resumida por média aritmética?
+    - Figura: tabela
+    - A) Idade (por que está errada: Quantitativa (tem média).)
+    - B) Horas/semana (por que está errada: Quantitativa (tem média).)
+    - C) Gols marcados (por que está errada: Quantitativa (tem média).)
+    - D) Esporte favorito  **(correta)**
+    - Acerto: Correto! Esporte favorito é qualitativa nominal — usa-se moda, não média.
+    - Erro: Não se calcula média aritmética de categorias nominais.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) No gráfico de setores com conceitos (A, B, C, D), faz sentido afirmar que o conceito B está ordenado entre A e C.
+    - Figura: grafico_setores
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Conceitos escolares formam uma variável qualitativa ordinal.
+    - Erro: Conceitos seguem ordem de desempenho.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q077** (múltipla escolha, média, contextualizada, fonte: ia) Qual é o motivo principal de usar uma amostra em vez de um censo em pesquisas nacionais (tabela)?
+    - Figura: tabela
+    - A) Menor custo e maior rapidez  **(correta)**
+    - B) Resultados sempre exatos (por que está errada: Apenas o censo evita erro amostral.)
+    - C) Elimina variáveis (por que está errada: Não elimina variáveis.)
+    - D) Dispensa cálculos (por que está errada: Exige estatística.)
+    - Acerto: Correto! Amostragens bem feitas economizam tempo e recursos.
+    - Erro: Entrevistar milhões de pessoas custaria muito mais tempo e dinheiro.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q078** (numérica, média, contextualizada, fonte: ia) Em uma lista de 5 variáveis na tabela, quantas são quantitativas contínuas?
+    - Figura: tabela
+    - Resposta: **2**
+    - Erro previsto 3: Contou uma discreta como contínua.
+    - Acerto: Correto! Apenas Altura e Tempo são contínuas (2).
+    - Erro: Número de livros é discreta; cor e turno são qualitativas.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q079** (múltipla escolha, média, contextualizada, fonte: ia) Se uma escola tem 300 alunos no turno da manhã e 100 à tarde, uma amostra estratificada de 40 alunos deve conter quantos da manhã (proporção da tabela)?
+    - Figura: grafico_setores
+    - A) 10 (por que está errada: Esse é o turno da tarde.)
+    - B) 30  **(correta)**
+    - C) 20 (por que está errada: Não respeitou a proporção 3:1.)
+    - D) 35 (por que está errada: Erro de proporção.)
+    - Acerto: Correto! Manhã é 300/400 = 75%; 75% de 40 = 30 alunos.
+    - Erro: Mantendo a proporção de 75%: 0,75 × 40 = 30 alunos da manhã.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q080** (múltipla escolha, média, contextualizada, fonte: ia) Um pesquisador quer medir a satisfação com a merenda usando uma escala de 1 a 5 (tabela). Como essa variável costuma ser classificada?
+    - Figura: tabela
+    - A) Quantitativa contínua (por que está errada: Não assume valores fracionados contínuos.)
+    - B) Qualitativa nominal (por que está errada: Possui ordenação clara.)
+    - C) Qualitativa ordinal  **(correta)**
+    - D) Constante (por que está errada: Varia de aluno para aluno.)
+    - Acerto: Correto! Escalas de satisfação indicam ordem de intensidade (ordinal).
+    - Erro: Notas de opinião (1=péssimo a 5=ótimo) são ordinais.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma pesquisa estratificada (tabela) quer entrevistar 10% de cada turma. Qual será o tamanho total da amostra?
+    - Figura: tabela
+    - A) 12 (por que está errada: Esqueceu uma turma.)
+    - B) 20 (por que está errada: 20 não confere: erro de soma.)
+    - C) 18 (por que está errada: 18 não confere: erro de soma.)
+    - D) 15  **(correta)**
+    - Acerto: Correto! Total = 40 + 60 + 50 = 150; 10% de 150 = 15 alunos.
+    - Erro: 4 + 6 + 5 = 15 alunos entrevistados.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) Ao comparar duas pesquisas sobre o mesmo tema (tabela), qual característica garante maior confiabilidade à amostra?
+    - Figura: tabela
+    - A) Amostra aleatória e representativa  **(correta)**
+    - B) Apenas escolher amigos (por que está errada: Gera viés de conveniência.)
+    - C) Menor número possível de respostas (por que está errada: Aumenta a margem de erro.)
+    - D) Excluir respostas negativas (por que está errada: Manipula o resultado.)
+    - Acerto: Correto! Aleatoriedade e representatividade reduzem o viés.
+    - Erro: A escolha aleatória dá chances iguais aos membros da população.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q083** (numérica, difícil, contextualizada, fonte: ia) Em uma amostra de 80 alunos (tabela), quantos alunos devem ser da turma C para manter a proporção exata de 25%?
+    - Figura: grafico_setores
+    - Resposta: **20**
+    - Erro previsto 25: Repetiu o valor percentual.
+    - Acerto: Correto! 25% de 80 = 20 alunos.
+    - Erro: A resposta correta é 20 (25% de 80 = 20 alunos).
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q084** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma loja registrou o código do produto (ex.: 1042) e o valor pago (ex.: R$ 59,90). Na tabela, a classificação correta dessas duas variáveis é:
+    - Figura: tabela
+    - A) Discreta e contínua (por que está errada: Código não é contagem numérica.)
+    - B) Nominal e contínua  **(correta)**
+    - C) Contínua e nominal (por que está errada: Contínua e nominal não confere: ordem trocada.)
+    - D) Ordinal e discreta (por que está errada: Nenhuma é ordinal/discreta.)
+    - Acerto: Correto! O código apenas identifica o produto (nominal); o preço é quantitativo contínuo.
+    - Erro: Códigos numéricos de identificação são qualitativos nominais.
+    - Obs.: ____________________
+
+- [ ] **9E1.1_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Uma pesquisa que entrevistou 1 000 pessoas apenas em um shopping de luxo representa corretamente a renda média de toda a cidade.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! Há forte viés de seleção: o público desse local não reflete todas as faixas de renda da cidade.
+    - Erro: Para representar a cidade toda, a amostra precisa incluir diferentes bairros e perfis.
+    - Obs.: ____________________
+
 ### 9E1.3: Finalidade de uma pesquisa
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9E1.3_l01: Finalidade de uma pesquisa
 
@@ -13588,9 +26597,317 @@ Obs.: ____________________
     - Erro: A resposta certa é 175 alunos (35% de 500 = 175).
     - Obs.: ____________________
 
+- [ ] **9E1.3_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra os resultados de uma pesquisa escolar sobre lanches. Qual é a principal finalidade dessa pesquisa?
+    - Figura: tabela
+    - A) Definir o cardápio da cantina  **(correta)**
+    - B) Medir a altura dos alunos (por que está errada: Não há dados de altura.)
+    - C) Calcular notas de prova (por que está errada: Não trata de notas.)
+    - D) Contar o número de salas (por que está errada: Contar o número de salas não confere: não conta salas.)
+    - Acerto: Correto! Conhecer os lanches preferidos ajuda a planejar o cardápio da cantina.
+    - Erro: A finalidade se relaciona diretamente ao tema pesquisado: lanches.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas mostra o horário de pico no posto de saúde. Para que serve esse levantamento?
+    - Figura: grafico_colunas
+    - A) Fechar o posto no período da manhã (por que está errada: Manhã também tem demanda.)
+    - B) Reforçar o atendimento nos horários mais cheios  **(correta)**
+    - C) Aumentar o preço do estacionamento (por que está errada: Não tem relação com os dados.)
+    - D) Escolher a cor da parede (por que está errada: Não tem relação com os dados.)
+    - Acerto: Correto! Identificar picos permite alocar mais profissionais quando há mais procura.
+    - Erro: Os dados de atendimento orientam o planejamento da equipe.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de setores mostra como os moradores se deslocam para o trabalho. Qual é o objetivo mais provável dessa pesquisa municipal?
+    - Figura: grafico_setores
+    - A) Medir a temperatura do bairro (por que está errada: Sem relação com clima.)
+    - B) Alterar o calendário escolar (por que está errada: Sem relação com transporte.)
+    - C) Planejar melhorias no transporte público  **(correta)**
+    - D) Avaliar filmes no cinema (por que está errada: Sem relação com lazer.)
+    - Acerto: Correto! Saber que 50% usam ônibus apoia decisões de mobilidade urbana.
+    - Erro: Pesquisas de deslocamento orientam investimentos em transporte.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela registra faltas por dia da semana em um curso. Esse registro ajuda o coordenador a:
+    - Figura: tabela
+    - A) escolher o uniforme (por que está errada: Não trata de uniforme.)
+    - B) calcular o salário dos professores (por que está errada: Não é folha de pagamento.)
+    - C) comprar livros de física (por que está errada: Não trata de livros.)
+    - D) identificar dias com maior ausência  **(correta)**
+    - Acerto: Correto! O levantamento evidencia a sexta-feira como o dia com mais faltas.
+    - Erro: Monitorar ausências ajuda a planejar ações de frequência.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) A pesquisa de satisfação da biblioteca (tabela) serve principalmente para:
+    - Figura: tabela
+    - A) melhorar os serviços oferecidos  **(correta)**
+    - B) escolher notas de matemática (por que está errada: Não avalia provas.)
+    - C) medir o tamanho das mesas (por que está errada: medir o tamanho das mesas não confere: não mede móveis.)
+    - D) definir férias de verão (por que está errada: Não define calendário.)
+    - Acerto: Correto! Pesquisas de satisfação orientam melhorias no atendimento.
+    - Erro: Saber a opinião dos usuários serve para aprimorar o serviço.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q056** (numérica, fácil, contextualizada, fonte: ia) Uma pesquisa (tabela) busca saber o destino preferido para a excursão. Quantos alunos participaram no total?
+    - Figura: tabela
+    - Resposta: **60**
+    - Erro previsto 30: Leu apenas a primeira linha.
+    - Acerto: Correto! 30 + 20 + 10 = 60 alunos.
+    - Erro: Somando os votos das 3 opções: 60.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q057** (numérica, fácil, contextualizada, fonte: ia) Para planejar uma feira de ciências, o gráfico mostra o interesse dos alunos. Qual é a diferença de votos entre Robótica e Astronomia?
+    - Figura: grafico_colunas
+    - Resposta: **15**
+    - Erro previsto 25: Leu apenas uma barra.
+    - Acerto: Correto! 40 − 25 = 15 votos.
+    - Erro: Subtraindo 25 de 40 obtemos 15 votos.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Uma pesquisa sobre hábitos de reciclagem no bairro (tabela) tem como finalidade apoiar campanhas ambientais locais.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Os dados revelam quantos moradores já separam o lixo e onde agir.
+    - Erro: Conhecer hábitos de reciclagem ajuda a planejar políticas ambientais.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) O gráfico de consumo de água mensal serve para descobrir o time de futebol favorito da cidade.
+    - Figura: grafico_colunas
+    - Gabarito: **falso**
+    - Acerto: Correto! O gráfico trata exclusivamente de consumo de água (em m³).
+    - Erro: A finalidade deve sempre estar ligada às variáveis coletadas.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) Segundo o gráfico de setores, 60% dos alunos preferem estudo em grupo. Que decisão o professor pode tomar com esse dado?
+    - Figura: grafico_setores
+    - A) Proibir trabalho em dupla (por que está errada: Contraria a preferência.)
+    - B) Incluir mais atividades colaborativas  **(correta)**
+    - C) Reduzir o tempo de aula pela metade (por que está errada: Reduzir o tempo de aula pela metade não confere: não se justifica.)
+    - D) Cancelar todas as avaliações (por que está errada: Cancelar todas as avaliações não confere: não se justifica.)
+    - Acerto: Correto! Os dados apoiam incluir dinâmicas em grupo nas aulas.
+    - Erro: Usar a pesquisa significa alinhar a ação ao diagnóstico obtido.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é o principal objetivo do Censo Demográfico realizado no Brasil?
+    - A) Definir o preço do combustível (por que está errada: Definir o preço do combustível não confere: não fixa preços.)
+    - B) Escolher o campeão brasileiro (por que está errada: Não é pesquisa esportiva.)
+    - C) Conhecer quantos somos e como vivemos  **(correta)**
+    - D) Criar novos jogos digitais (por que está errada: Criar novos jogos digitais não confere: sem relação.)
+    - Acerto: Correto! O censo mapeia população, moradia, educação e renda.
+    - Erro: O censo fornece dados para planejar saúde, educação e infraestrutura.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma loja faz pesquisa de pós-venda para saber se o cliente ficou satisfeito. A finalidade é:
+    - A) evitar novas vendas (por que está errada: evitar novas vendas não confere: contraproducente.)
+    - B) apagar o cadastro dos clientes (por que está errada: apagar o cadastro dos clientes não confere: não é o objetivo.)
+    - C) esconder os preços (por que está errada: esconder os preços não confere: sem relação.)
+    - D) identificar falhas e melhorar o atendimento  **(correta)**
+    - Acerto: Correto! Ouvir o cliente ajuda a aprimorar produtos e atendimento.
+    - Erro: Pesquisa de satisfação guia melhorias contínuas.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma pesquisa eleitoral serve principalmente para:
+    - A) estimar a intenção de voto em um dado momento  **(correta)**
+    - B) substituir a eleição oficial (por que está errada: Não substitui o voto oficial.)
+    - C) proibir candidatos (por que está errada: Não tem poder legal.)
+    - D) mudar a data do feriado (por que está errada: mudar a data do feriado não confere: sem relação.)
+    - Acerto: Correto! Ela mostra um retrato da opinião pública naquele período.
+    - Erro: Pesquisas eleitorais estimam preferências em uma data específica.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Antes de abrir uma padaria em um bairro, um empreendedor pesquisa o fluxo de pessoas. O objetivo é:
+    - A) descobrir a altura dos prédios (por que está errada: descobrir a altura dos prédios não confere: irrelevante.)
+    - B) avaliar a demanda de clientes  **(correta)**
+    - C) escolher nomes de ruas (por que está errada: escolher nomes de ruas não confere: irrelevante.)
+    - D) calcular impostos federais (por que está errada: Não depende do fluxo.)
+    - Acerto: Correto! Conhecer o fluxo ajuda a estimar o potencial de vendas.
+    - Erro: Pesquisas de mercado reduzem riscos ao abrir um negócio.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma pesquisa médica acompanha pacientes por 1 ano para testar um novo remédio. Sua finalidade é:
+    - A) escolher cor da embalagem (por que está errada: Não é o foco clínico.)
+    - B) medir o tempo de trânsito (por que está errada: medir o tempo de trânsito não confere: sem relação.)
+    - C) verificar eficácia e segurança do tratamento  **(correta)**
+    - D) contar hospitais do país (por que está errada: contar hospitais do país não confere: sem relação.)
+    - Acerto: Correto! Estudos clínicos avaliam benefícios e riscos de tratamentos.
+    - Erro: Testes clínicos buscam evidências sobre eficácia e efeitos.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q066** (numérica, fácil, contextualizada, fonte: ia) Em uma pesquisa escolar com 40 alunos, 30 disseram que gostariam de aulas de xadrez. Qual porcentagem apoiou a ideia?
+    - Resposta: **75**
+    - Erro previsto 30: Respondeu o número absoluto.
+    - Acerto: Correto! 30 ÷ 40 = 0,75 = 75%.
+    - Erro: 3/4 dos alunos equivalem a 75%.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q067** (numérica, fácil, contextualizada, fonte: ia) Se 1 em cada 4 entrevistados prefere estudar de manhã, qual é o percentual correspondente?
+    - Resposta: **25**
+    - Erro previsto 40: Erro de conversão.
+    - Acerto: Correto! 1 ÷ 4 = 0,25 = 25%.
+    - Erro: Um quarto corresponde a 25%.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Toda pesquisa estatística deve começar com uma pergunta ou problema bem definido.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Sem objetivo claro, não se sabe quais dados coletar.
+    - Erro: Definir o problema é o primeiro passo de qualquer pesquisa.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Coletar dados sobre o clima de uma região serve principalmente para escolher a cor do uniforme escolar.
+    - Gabarito: **falso**
+    - Acerto: Correto! Dados climáticos apoiam previsões, agricultura e defesa civil.
+    - Erro: A finalidade deve ser coerente com os dados coletados.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma prefeitura conta quantos carros passam por uma avenida em horário de pico. O objetivo mais coerente é:
+    - A) medir salários (por que está errada: medir salários não confere: sem relação.)
+    - B) contar quantas escolas existem (por que está errada: Não é a finalidade.)
+    - C) definir notas de prova (por que está errada: definir notas de prova não confere: sem relação.)
+    - D) planejar semáforos e vias alternativas  **(correta)**
+    - Acerto: Correto! Contagem de tráfego embasa decisões de engenharia de trânsito.
+    - Erro: Dados de fluxo viário orientam melhorias na mobilidade.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela compara duas pesquisas sobre uso de celular. Qual pergunta de pesquisa é respondida diretamente por esses dados?
+    - Figura: tabela
+    - A) Quanto tempo os alunos usam o celular por dia?  **(correta)**
+    - B) Qual é a marca mais cara? (por que está errada: Não há preços na tabela.)
+    - C) Quantos aplicativos existem na loja? (por que está errada: Não conta aplicativos.)
+    - D) Quem inventou o celular? (por que está errada: Pergunta histórica.)
+    - Acerto: Correto! A tabela apresenta exclusivamente faixas de tempo diário.
+    - Erro: Os dados permitem responder apenas perguntas sobre tempo de uso.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q072** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico mostra o motivo de reprovação em um simulado. Qual ação pedagógica está mais alinhada ao resultado?
+    - Figura: grafico_colunas
+    - A) Suspender aulas de interpretação (por que está errada: Agravaria o problema.)
+    - B) Focar reforço em interpretação de texto  **(correta)**
+    - C) Ignorar os dados do simulado (por que está errada: Desperdiça a pesquisa.)
+    - D) Dar aula apenas de história (por que está errada: Não corresponde ao maior erro.)
+    - Acerto: Correto! Interpretação concentra o maior número de erros (28).
+    - Erro: Atuar sobre a maior causa traz o maior impacto positivo.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q073** (múltipla escolha, média, contextualizada, fonte: ia) Uma empresa pesquisou o horário preferido dos clientes para entregas (setores). Se ela pode escolher apenas dois turnos, quais cobrem 80% da demanda?
+    - Figura: grafico_setores
+    - A) Tarde e Noite (por que está errada: Tarde e Noite não confere: 30% + 20% = 50%.)
+    - B) Manhã e Noite (por que está errada: Manhã e Noite não confere: 50% + 20% = 70%.)
+    - C) Manhã e Tarde  **(correta)**
+    - D) Apenas Manhã (por que está errada: Apenas Manhã não confere: apenas 50%.)
+    - Acerto: Correto! Manhã (50%) + Tarde (30%) = 80% da demanda.
+    - Erro: Somando os dois maiores setores: 50% + 30% = 80%.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q074** (numérica, média, contextualizada, fonte: ia) Em uma pesquisa de mercado (tabela) com 100 consumidores, quantos compraram tanto A quanto B se apenas 15 não compraram nenhum? (A=50, B=45)
+    - Figura: tabela
+    - Resposta: **10**
+    - Erro previsto 15: Repetiu quem não comprou nenhum.
+    - Acerto: Correto! Compraram ao menos um: 100 − 15 = 85. Interseção = 50 + 45 − 85 = 10.
+    - Erro: Pelo princípio da inclusão-exclusão: 95 − 85 = 10.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q075** (múltipla escolha, média, contextualizada, fonte: ia) Qual é o risco de divulgar apenas o título "80% aprovam" sem informar o tamanho da amostra (tabela)?
+    - Figura: tabela
+    - A) Torna os dados falsos automaticamente (por que está errada: Pode ser real, mas incompleto.)
+    - B) Deixa o texto mais longo (por que está errada: Não é questão estética.)
+    - C) Aumenta a população (por que está errada: Não altera a população.)
+    - D) Impede avaliar a confiabilidade do resultado  **(correta)**
+    - Acerto: Correto! 80% de 5 pessoas é muito menos confiável que 80% de 1 000.
+    - Erro: Sem tamanho da amostra e margem de erro não se julga a precisão.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) Uma pesquisa feita para decidir se a escola deve abrir biblioteca aos sábados (tabela) mostra que a maioria apoia a abertura.
+    - Figura: grafico_setores
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 65% (39 de 60) votaram Sim.
+    - Erro: A maioria (65%) é favorável à abertura.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela registra reclamações de clientes em um restaurante. Qual setor exige prioridade imediata?
+    - Figura: tabela
+    - A) Tempo de espera  **(correta)**
+    - B) Temperatura (por que está errada: Apenas 6 reclamações.)
+    - C) Limpeza (por que está errada: Apenas 4 reclamações.)
+    - D) Estacionamento (por que está errada: Apenas 5 reclamações.)
+    - Acerto: Correto! Tempo de espera concentra 25 de 40 reclamações (62,5%).
+    - Erro: Prioriza-se o item com maior frequência de reclamações.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q078** (numérica, média, contextualizada, fonte: ia) Em uma pesquisa de saúde (tabela), 120 de 200 moradores declararam praticar atividade física. Qual é o percentual que NÃO pratica?
+    - Figura: tabela
+    - Resposta: **40**
+    - Erro previsto 60: Respondeu o percentual dos que praticam.
+    - Acerto: Correto! 200 − 120 = 80; 80 ÷ 200 = 40%.
+    - Erro: 80 de 200 moradores equivalem a 40%.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q079** (múltipla escolha, média, contextualizada, fonte: ia) Por que uma escola deve repetir a pesquisa de satisfação a cada semestre (gráfico)?
+    - Figura: grafico_colunas
+    - A) Para gastar mais papel (por que está errada: Para gastar mais papel não confere: não é objetivo.)
+    - B) Para verificar se as melhorias surtiram efeito  **(correta)**
+    - C) Para mudar o nome da escola (por que está errada: Para mudar o nome da escola não confere: sem relação.)
+    - D) Para repetir os mesmos erros (por que está errada: O objetivo é corrigir erros.)
+    - Acerto: Correto! Comparar séries históricas mostra se houve evolução.
+    - Erro: Acompanhamento periódico valida o impacto das ações tomadas.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q080** (múltipla escolha, média, contextualizada, fonte: ia) Um questionário pergunta: "Você concorda que a ótima merenda deve continuar?". Qual é o problema dessa pergunta?
+    - Figura: tabela
+    - A) Usa números (por que está errada: Usa números não confere: não usa números.)
+    - B) É curta demais (por que está errada: Tamanho não é o erro.)
+    - C) É tendenciosa (induz a resposta positiva)  **(correta)**
+    - D) Não tem ponto de interrogação (por que está errada: Não tem ponto de interrogação não confere: tem interrogação.)
+    - Acerto: Correto! O adjetivo "ótima" influencia o entrevistado.
+    - Erro: Perguntas de pesquisa devem ser neutras para não distorcer resultados.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma pesquisa (tabela) mostra aumento de vendas após campanha. Por que não se pode garantir apenas por ela que a campanha foi a ÚNICA causa?
+    - Figura: tabela
+    - A) Gráficos são inválidos (por que está errada: Gráficos são úteis quando bem lidos.)
+    - B) Correlação sempre prova causalidade (por que está errada: Afirmação falsa em estatística.)
+    - C) Vendas nunca variam (por que está errada: Vendas nunca variam não confere: vendas variam.)
+    - D) Outros fatores podem ter ocorrido ao mesmo tempo  **(correta)**
+    - Acerto: Correto! Fatores sazonais, promoções ou feriados também influenciam vendas.
+    - Erro: Correlação observacional não prova automaticamente causalidade única.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela traz uma pesquisa sobre leitura com margem de erro de 3 pontos percentuais. Se o resultado é 42%, qual é o intervalo estimado?
+    - Figura: tabela
+    - A) De 39% a 45%  **(correta)**
+    - B) De 40% a 44% (por que está errada: De 40% a 44% não confere: usou ±2.)
+    - C) De 42% a 45% (por que está errada: Aplicou só para cima.)
+    - D) De 36% a 48% (por que está errada: De 36% a 48% não confere: usou ±6.)
+    - Acerto: Correto! 42% − 3% = 39% e 42% + 3% = 45%.
+    - Erro: Subtraímos e somamos a margem de erro: [39%, 45%].
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q083** (numérica, difícil, contextualizada, fonte: ia) Em uma cidade de 10 000 habitantes, uma amostra aponta 35% de adesão a um programa (tabela). Qual é a estimativa total de pessoas aderentes?
+    - Figura: tabela
+    - Resposta: **3500**
+    - Erro previsto 350: Calculou 3,5%.
+    - Acerto: Correto! 35% de 10 000 = 3 500 pessoas.
+    - Erro: 0,35 × 10 000 = 3 500 habitantes.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q084** (múltipla escolha, difícil, contextualizada, fonte: ia) Para avaliar a eficácia de um curso online (tabela), qual comparação é mais adequada?
+    - Figura: tabela
+    - A) Apenas perguntar se gostaram (por que está errada: Satisfação não mede aprendizagem.)
+    - B) Notas antes e depois com mesmo nível de prova  **(correta)**
+    - C) Olhar só quem tirou 10 (por que está errada: Amostra enviesada.)
+    - D) Comparar com outro assunto (por que está errada: Base incompatível.)
+    - Acerto: Correto! Comparar pré e pós-teste de dificuldade equivalente mede o ganho real.
+    - Erro: Pesquisas avaliativas exigem linha de base comparável.
+    - Obs.: ____________________
+
+- [ ] **9E1.3_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Se duas pesquisas chegam a resultados distintos, devemos sempre desconsiderar ambas sem verificar metodologia e amostra.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! Diferenças podem vir do tamanho da amostra, período de coleta ou público entrevistado.
+    - Erro: Analisar metodologia e fonte permite entender a divergência.
+    - Obs.: ____________________
+
 ### 9E2.3: Passos de uma pesquisa
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9E2.3_l01: Passos de uma pesquisa
 
@@ -13755,9 +27072,317 @@ Obs.: ____________________
     - Erro: A resposta certa é: O tamanho e o perfil da amostra, a data e o local da coleta.
     - Obs.: ____________________
 
+- [ ] **9E2.3_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela lista etapas de uma pesquisa estatística fora de ordem. Qual é o PRIMEIRO passo?
+    - Figura: tabela
+    - A) Definir o problema/objetivo  **(correta)**
+    - B) Coletar os dados (por que está errada: Vem após o planejamento.)
+    - C) Desenhar o gráfico (por que está errada: Vem após a organização.)
+    - D) Publicar a conclusão (por que está errada: Publicar a conclusão não confere: é a etapa final.)
+    - Acerto: Correto! Tudo começa definindo claramente a pergunta e o objetivo.
+    - Erro: Sem objetivo definido não sabemos que dados coletar.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Na tabela de etapas, qual fase vem imediatamente DEPOIS da coleta de dados?
+    - Figura: tabela
+    - A) Definição do tema (por que está errada: Vem antes da coleta.)
+    - B) Organização e tabulação  **(correta)**
+    - C) Ignorar os dados (por que está errada: Ignorar os dados não confere: inválido.)
+    - D) Sorteio de nomes (por que está errada: Faz parte da amostragem (antes).)
+    - Acerto: Correto! Após coletar, organizamos os dados em tabelas.
+    - Erro: Tabulação prepara os dados para cálculo e gráficos.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas faz parte de qual etapa da pesquisa?
+    - Figura: grafico_colunas
+    - A) Redação do questionário (por que está errada: Redação do questionário não confere: instrumento.)
+    - B) Escolha da população (por que está errada: Escolha da população não confere: planejamento.)
+    - C) Apresentação dos dados  **(correta)**
+    - D) Coleta de campo (por que está errada: Coleta de campo não confere: execução.)
+    - Acerto: Correto! Gráficos tornam os resultados fáceis de visualizar e apresentar.
+    - Erro: Representação visual pertence à etapa de apresentação/análise.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual instrumento é mostrado na tabela para registrar as respostas de cada entrevistado?
+    - Figura: tabela
+    - A) Média ponderada (por que está errada: Cálculo estatístico.)
+    - B) Gráfico de pizza (por que está errada: Visualização final.)
+    - C) Reta numérica (por que está errada: Representação numérica.)
+    - D) Questionário / formulário  **(correta)**
+    - Acerto: Correto! Questionários estruturados padronizam a coleta de dados.
+    - Erro: A coleta em campo usa questionários ou formulários.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a ÚLTIMA etapa de uma pesquisa estatística responsável?
+    - Figura: tabela
+    - A) Comunicar conclusões e fonte  **(correta)**
+    - B) Apagar os dados (por que está errada: Prejudica a transparência.)
+    - C) Definir a pergunta (por que está errada: É a primeira etapa.)
+    - D) Trocar a amostra (por que está errada: Trocar a amostra não confere: altera a coleta.)
+    - Acerto: Correto! Divulgar resultados claros com metodologia e fonte encerra o ciclo.
+    - Erro: Conclusões bem fundamentadas devem ser comunicadas com transparência.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q056** (numérica, fácil, contextualizada, fonte: ia) Em uma pesquisa de 5 dias (tabela), quantas entrevistas foram feitas no total?
+    - Figura: tabela
+    - Resposta: **50**
+    - Erro previsto 10: Leu apenas um dia.
+    - Acerto: Correto! 10 + 12 + 8 + 11 + 9 = 50 entrevistas.
+    - Erro: A resposta correta é 50 (10 + 12 + 8 + 11 + 9 = 50 entrevistas).
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q057** (numérica, fácil, contextualizada, fonte: ia) A tabela lista 4 etapas principais de uma pesquisa escolar. Quantas já foram concluídas (marcadas com "OK")?
+    - Figura: tabela
+    - Resposta: **3**
+    - Erro previsto 1: Contou a pendente.
+    - Acerto: Correto! Objetivo, Coleta e Tabulação estão concluídas (3).
+    - Erro: Apenas Relatório ainda está pendente.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A coleta de dados deve acontecer ANTES da definição das perguntas do questionário.
+    - Figura: tabela
+    - Gabarito: **falso**
+    - Acerto: Correto! Primeiro elaboramos as perguntas; depois coletamos as respostas.
+    - Erro: Definir o instrumento precede a coleta.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Verificar respostas em branco ou duplicadas faz parte da limpeza e organização dos dados.
+    - Figura: grafico_setores
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Conferir a qualidade dos dados evita distorções nos cálculos.
+    - Erro: A tabulação inclui revisão e limpeza.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) A etapa em que calculamos média, moda, mediana e porcentagens é chamada de:
+    - Figura: tabela
+    - A) Escolha do tema (por que está errada: Escolha do tema não confere: início.)
+    - B) Análise dos dados  **(correta)**
+    - C) Impressão de panfletos (por que está errada: Impressão de panfletos não confere: sem relação.)
+    - D) Sorteio de prêmios (por que está errada: Sorteio de prêmios não confere: sem relação.)
+    - Acerto: Correto! Cálculos estatísticos compõem a análise dos dados.
+    - Erro: Na análise transformamos números brutos em informação.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a sequência lógica correta de uma pesquisa?
+    - A) Gráfico → Coleta → Pergunta (por que está errada: Gráfico → Coleta → Pergunta não confere: ordem errada.)
+    - B) Conclusão → Coleta → Objetivo (por que está errada: Conclusão → Coleta → Objetivo não confere: ordem invertida.)
+    - C) Objetivo → Coleta → Organização → Análise → Conclusão  **(correta)**
+    - D) Análise → Pergunta → Coleta (por que está errada: Análise → Pergunta → Coleta não confere: ordem errada.)
+    - Acerto: Correto! Essa é a ordem padrão do método estatístico.
+    - Erro: Cada etapa prepara a próxima de forma lógica.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Um "pré-teste" (piloto) do questionário serve para:
+    - A) testar se as perguntas estão claras antes da coleta  **(correta)**
+    - B) alterar os resultados finais que não agradarem (por que está errada: Alterar dados coletados é antiético e invalida a pesquisa.)
+    - C) eliminar todas as respostas consideradas diferentes (por que está errada: Descartar respostas sem critério gera viés nos resultados.)
+    - D) publicar o gráfico antes de entrevistar as pessoas (por que está errada: A publicação só ocorre após a coleta e a análise completa.)
+    - Acerto: Correto! Testar com poucas pessoas evita erros no questionário.
+    - Erro: Corrigir ambiguidades antes da coleta poupa tempo.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) A escolha entre fazer um censo ou uma pesquisa amostral ocorre na etapa de:
+    - A) planejamento  **(correta)**
+    - B) conclusão (por que está errada: conclusão não confere: final.)
+    - C) desenho do gráfico (por que está errada: desenho do gráfico não confere: apresentação.)
+    - D) arquivamento (por que está errada: arquivamento não confere: após término.)
+    - Acerto: Correto! Definir população e amostra faz parte do planejamento.
+    - Erro: Planejamento define como e quem será pesquisado.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual cuidado é importante ao aplicar um questionário com pessoas?
+    - A) Induzir a resposta desejada (por que está errada: Induzir a resposta desejada não confere: gera viés.)
+    - B) Fazer perguntas claras e neutras  **(correta)**
+    - C) Alterar o que a pessoa disse (por que está errada: Alterar o que a pessoa disse não confere: fraude.)
+    - D) Ignorar respostas que não agradam (por que está errada: Ignorar respostas que não agradam não confere: manipulação.)
+    - Acerto: Correto! Neutralidade e respeito garantem dados éticos e confiáveis.
+    - Erro: Perguntas neutras preservam a veracidade das respostas.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) O que é "tabulação" em uma pesquisa?
+    - A) Inventar novos dados (por que está errada: Inventar novos dados não confere: errado.)
+    - B) Jogar os dados fora (por que está errada: Jogar os dados fora não confere: errado.)
+    - C) Organizar os dados coletados em tabelas  **(correta)**
+    - D) Fazer propaganda (por que está errada: Fazer propaganda não confere: errado.)
+    - Acerto: Correto! Tabular significa contar e dispor as respostas em tabelas.
+    - Erro: Tabulação facilita a leitura e os cálculos.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q066** (numérica, fácil, contextualizada, fonte: ia) Em uma pesquisa de campo, 3 alunos entrevistam 15 pessoas cada um. Quantas entrevistas serão coletadas?
+    - Resposta: **45**
+    - Erro previsto 18: Somou em vez de multiplicar.
+    - Acerto: Correto! 3 × 15 = 45 entrevistas.
+    - Erro: A resposta correta é 45 (3 × 15 = 45 entrevistas).
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q067** (numérica, fácil, contextualizada, fonte: ia) Se um questionário tem 10 perguntas e já foram revisadas 7, quantas faltam revisar?
+    - Resposta: **3**
+    - Erro previsto 17: Somou.
+    - Acerto: Correto! 10 − 7 = 3 perguntas.
+    - Erro: A resposta correta é 3 (10 − 7 = 3 perguntas).
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Um relatório de pesquisa deve informar a data em que os dados foram coletados.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Opiniões e indicadores mudam com o tempo.
+    - Erro: Data e fonte contextualizam o resultado.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Podemos descartar respostas verdadeiras apenas porque elas contrariam nossa opinião pessoal.
+    - Gabarito: **falso**
+    - Acerto: Correto! Isso é manipulação antiética dos dados.
+    - Erro: Toda resposta válida deve ser mantida na análise.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Garantir o anonimato dos entrevistados em uma pesquisa sobre hábitos pessoais ajuda a:
+    - A) aumentar os erros (por que está errada: Reduz o viés de constrangimento.)
+    - B) reduzir o número de perguntas (por que está errada: Não altera o tamanho do questionário.)
+    - C) eliminar a necessidade de tabelas (por que está errada: Ainda é preciso tabular.)
+    - D) obter respostas mais sinceras  **(correta)**
+    - Acerto: Correto! Privacidade aumenta a sinceridade e protege os participantes.
+    - Erro: Sigilo é um princípio ético importante em pesquisas.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q071** (múltipla escolha, média, contextualizada, fonte: ia) Observe o cronograma da pesquisa na tabela. Quantos dias dura todo o projeto do início ao fim?
+    - Figura: tabela
+    - A) 10  **(correta)**
+    - B) 8 (por que está errada: 8 não confere: soma menor.)
+    - C) 12 (por que está errada: 12 não confere: soma maior.)
+    - D) 14 (por que está errada: 14 não confere: soma maior.)
+    - Acerto: Correto! 2 + 4 + 2 + 2 = 10 dias.
+    - Erro: Somando as durações das 4 fases: 10 dias.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q072** (múltipla escolha, média, contextualizada, fonte: ia) Durante a revisão dos dados (tabela), 4 de 50 formulários estavam em branco. Qual percentual de formulários foi válido?
+    - Figura: tabela
+    - A) 88% (por que está errada: 88% não confere: erro de conta.)
+    - B) 92%  **(correta)**
+    - C) 90% (por que está errada: 90% não confere: erro de conta.)
+    - D) 96% (por que está errada: Seria 2 inválidos.)
+    - Acerto: Correto! Válidos = 46; 46 ÷ 50 = 0,92 = 92%.
+    - Erro: A resposta correta é 92% (Válidos = 46; 46 ÷ 50 = 0,92 = 92%).
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q073** (múltipla escolha, média, contextualizada, fonte: ia) No gráfico de planejamento, qual etapa consome exatamente 50% do tempo total (20 horas)?
+    - Figura: grafico_colunas
+    - A) Planejamento (por que está errada: Planejamento não confere: 4 h (20%).)
+    - B) Análise (por que está errada: Análise não confere: 4 h (20%).)
+    - C) Coleta  **(correta)**
+    - D) Apresentação (por que está errada: Apresentação não confere: 2 h (10%).)
+    - Acerto: Correto! Coleta = 10 h, que é metade das 20 h.
+    - Erro: A resposta correta é Coleta (Coleta = 10 h, que é metade das 20 h).
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q074** (numérica, média, contextualizada, fonte: ia) Em uma escola com 3 turmas de mesmo tamanho (tabela), a meta é coletar 60 entrevistas no total. Quantas entrevistas cada turma deve ter?
+    - Figura: tabela
+    - Resposta: **20**
+    - Erro previsto 60: Não dividiu por 3.
+    - Acerto: Correto! 60 ÷ 3 = 20 entrevistas por turma.
+    - Erro: Dividindo igualmente entre as 3 turmas: 20.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q075** (múltipla escolha, média, contextualizada, fonte: ia) Qual é a vantagem de incluir opções "Outro" e "Prefiro não responder" em uma pergunta fechada (tabela)?
+    - Figura: tabela
+    - A) Elimina a necessidade de amostra (por que está errada: Amostra continua necessária.)
+    - B) Torna o gráfico impossível de fazer (por que está errada: É fácil tabular essas opções.)
+    - C) Dispensa análise (por que está errada: Dispensa análise não confere: ainda se analisa.)
+    - D) Evita forçar uma resposta que não representa o entrevistado  **(correta)**
+    - Acerto: Correto! Isso aumenta a qualidade e fidelidade da coleta.
+    - Erro: Opções inclusivas evitam respostas aleatórias.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) A escolha do tipo de gráfico (colunas, setores ou linhas) deve ocorrer de acordo com o tipo de variável analisada.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Séries temporais pedem linhas; composições percentuais pedem setores; comparações pedem colunas.
+    - Erro: Cada variável tem representações mais adequadas.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela traz uma pergunta aberta e uma fechada. Por que perguntas fechadas são mais fáceis de tabular em grandes pesquisas?
+    - Figura: tabela
+    - A) Porque padronizam as respostas em categorias fixas  **(correta)**
+    - B) Porque são sempre menores (por que está errada: Porque são sempre menores não confere: nem sempre.)
+    - C) Porque não precisam de revisão (por que está errada: Ainda exigem revisão.)
+    - D) Porque impedem porcentagens (por que está errada: Facilitam porcentagens.)
+    - Acerto: Correto! Categorias padronizadas agilizam a contagem e os gráficos.
+    - Erro: Respostas abertas exigem leitura e categorização manual.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q078** (numérica, média, contextualizada, fonte: ia) Se a coleta (gráfico) planeja 80 entrevistas e já atingiu 75%, quantas entrevistas faltam?
+    - Figura: grafico_setores
+    - Resposta: **20**
+    - Erro previsto 60: Respondeu quantas já foram feitas.
+    - Acerto: Correto! Faltam 25% de 80 = 20 entrevistas.
+    - Erro: A resposta correta é 20 (Faltam 25% de 80 = 20 entrevistas).
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q079** (múltipla escolha, média, contextualizada, fonte: ia) Por que um grupo de pesquisa deve registrar a data, o local e o critério de escolha da amostra?
+    - Figura: tabela
+    - A) Para deixar o relatório mais difícil de ler (por que está errada: Pelo contrário, melhora o rigor.)
+    - B) Para permitir transparência e replicação do estudo  **(correta)**
+    - C) Para esconder falhas (por que está errada: Aumenta a transparência.)
+    - D) Para evitar gráficos (por que está errada: Para evitar gráficos não confere: sem relação.)
+    - Acerto: Correto! Documentar a metodologia valida a credibilidade da pesquisa.
+    - Erro: Outros leitores precisam avaliar como os dados foram obtidos.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q080** (múltipla escolha, média, contextualizada, fonte: ia) Em um projeto escolar (tabela), um grupo pulou a etapa de tabulação e desenhou o gráfico direto das folhas soltas. Qual é o risco?
+    - Figura: tabela
+    - A) Aumento automático da amostra (por que está errada: Não aumenta a amostra.)
+    - B) Nenhum risco (por que está errada: Risco alto de erro.)
+    - C) Erros de contagem e dados repetidos ou esquecidos  **(correta)**
+    - D) Eliminação de viés (por que está errada: Eliminação de viés não confere: não elimina viés.)
+    - Acerto: Correto! Sem tabular e conferir, facilmente ocorrem erros nos gráficos.
+    - Erro: A tabulação é a ponte confiável entre a coleta e o gráfico.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela mostra 3 métodos de amostragem para uma escola de 400 alunos. Qual é o método MAIS imparcial?
+    - Figura: tabela
+    - A) Apenas voluntários na internet (por que está errada: Viés de autosseleção.)
+    - B) Entrevistar apenas amigos (por que está errada: Viés de conveniência.)
+    - C) Perguntar só na fila do recreio (por que está errada: Exclui quem não vai à fila.)
+    - D) Sorteio aleatório da lista de matrícula  **(correta)**
+    - Acerto: Correto! No sorteio aleatório, todos os 400 alunos têm a mesma chance.
+    - Erro: Amostragem aleatória simples evita viés de seleção.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) Durante a execução de uma pesquisa online (tabela), apenas 30 de 150 convidados responderam. Qual é a taxa de resposta?
+    - Figura: tabela
+    - A) 20%  **(correta)**
+    - B) 15% (por que está errada: 15% não confere: erro de fração.)
+    - C) 25% (por que está errada: 25% não confere: erro de fração.)
+    - D) 30% (por que está errada: Repetiu o número absoluto.)
+    - Acerto: Correto! 30 ÷ 150 = 0,2 = 20%.
+    - Erro: Uma taxa de resposta baixa também pode gerar viés.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q083** (numérica, difícil, contextualizada, fonte: ia) Um pesquisador precisa de uma amostra estratificada de 10% em uma escola com 120 alunos do 8º e 180 do 9º (tabela). Quantos alunos do 9º serão sorteados?
+    - Figura: tabela
+    - Resposta: **18**
+    - Erro previsto 30: Somou as duas séries.
+    - Acerto: Correto! 10% de 180 = 18 alunos.
+    - Erro: 180 × 0,10 = 18 alunos do 9º ano.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q084** (múltipla escolha, difícil, contextualizada, fonte: ia) Após concluir a análise (tabela), o grupo percebe que a amostra não representava bem o turno da noite. Qual é a atitude cientificamente correta?
+    - Figura: tabela
+    - A) Esconder a falha e publicar assim mesmo (por que está errada: Esconder a falha e publicar assim mesmo não confere: falta de ética.)
+    - B) Declarar essa limitação no relatório e, se possível, complementar a coleta  **(correta)**
+    - C) Inventar respostas para o turno da noite (por que está errada: Inventar respostas para o turno da noite não confere: fraude de dados.)
+    - D) Multiplicar as respostas da manhã por 2 (por que está errada: Distorce o resultado.)
+    - Acerto: Correto! Transparência sobre limitações é essencial na ciência e estatística.
+    - Erro: Reconhecer lacunas preserva a credibilidade do estudo.
+    - Obs.: ____________________
+
+- [ ] **9E2.3_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) Repetir a coleta com o mesmo instrumento em outro momento permite verificar se os resultados são consistentes ou sazonais.
+    - Figura: grafico_colunas
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Replicação e acompanhamento temporal fortalecem conclusões.
+    - Erro: Comparar períodos ajuda a distinguir tendência de acaso.
+    - Obs.: ____________________
+
 ### 9E2.2: Argumentar com base em tabelas e gráficos
 
-15 questões (5 fáceis, 5 médias, 5 difíceis), 1 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9E2.2_l01: Argumentar com base em tabelas e gráficos
 
@@ -13919,4 +27544,312 @@ Obs.: ____________________
     - D) Nenhuma está correta. (por que está errada: Ambas são verdadeiras.)
     - Acerto: Correto! Média = (80 + 100 + 120 + 100) ÷ 4 = 400 ÷ 4 = 100 mil. Ordenando: 80, 100, 100, 120 => mediana = (100 + 100) ÷ 2 = 100 mil.
     - Erro: A resposta certa é: Ambas estão corretas (média = 100 mil e mediana = 100 mil).
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Com base no gráfico de colunas, qual conclusão é sustentada pelos dados?
+    - Figura: grafico_colunas
+    - A) Futebol é o mais escolhido  **(correta)**
+    - B) Vôlei é o esporte menos escolhido (por que está errada: Basquete é o menor.)
+    - C) Basquete superou Futebol (por que está errada: Futebol (40) > Basquete (15).)
+    - D) Todos têm a mesma preferência (por que está errada: Os valores diferem.)
+    - Acerto: Correto! Futebol tem 40 votos, superando Vôlei (25) e Basquete (15).
+    - Erro: Comparando as barras, Futebol é claramente a maior preferência.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Analisando a tabela de notas, qual aluno apresentou evolução constante nos três bimestres?
+    - Figura: tabela
+    - A) Beto (por que está errada: Beto não confere: caiu do 1º ao 3º.)
+    - B) Ana  **(correta)**
+    - C) Caio (por que está errada: Caio não confere: oscilou.)
+    - D) Nenhum (por que está errada: Nenhum não confere: ana subiu sempre.)
+    - Acerto: Correto! Ana evoluiu 6 → 7 → 8.
+    - Erro: Apenas Ana teve aumento em todos os bimestres.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) No gráfico de setores, qual afirmação é verdadeira?
+    - Figura: grafico_setores
+    - A) B supera A (por que está errada: B (30%) < A (55%).)
+    - B) A opção C é maior que B (por que está errada: C (15%) < B (30%).)
+    - C) A maioria prefere a opção A  **(correta)**
+    - D) Todas são iguais (por que está errada: Percentuais diferentes.)
+    - Acerto: Correto! A opção A tem 55%, mais da metade do total.
+    - Erro: Maioria significa mais de 50%.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela registra faltas mensais. Um aluno afirma que as faltas dobraram de janeiro para fevereiro. Isso é:
+    - Figura: tabela
+    - A) impossível saber (por que está errada: Os dados estão na tabela.)
+    - B) falso, triplicaram (por que está errada: 2 × 4 = 8 (dobrou).)
+    - C) falso, diminuíram (por que está errada: Aumentaram de 4 para 8.)
+    - D) verdadeiro  **(correta)**
+    - Acerto: Correto! De 4 para 8 faltas houve duplicação exata.
+    - Erro: A resposta correta é verdadeiro (De 4 para 8 faltas houve duplicação exata).
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Um gráfico mostra a venda de sorvetes em 3 estações. Qual argumento é coerente com os dados?
+    - Figura: grafico_colunas
+    - A) As vendas caem no inverno  **(correta)**
+    - B) As vendas são maiores no inverno (por que está errada: Inverno é a menor barra.)
+    - C) Não há diferença entre estações (por que está errada: Não há diferença entre estações não confere: varia de 20 a 80.)
+    - D) O verão vende menos (por que está errada: Verão é a maior barra.)
+    - Acerto: Correto! No verão vendeu 80 e no inverno caiu para 20.
+    - Erro: A queda nas temperaturas costuma acompanhar menor procura por sorvete.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q056** (numérica, fácil, contextualizada, fonte: ia) Segundo a tabela, quantos pontos percentuais a opção Sim tem a mais que Não?
+    - Figura: tabela
+    - Resposta: **30**
+    - Erro previsto 65: Respondeu apenas o percentual de Sim.
+    - Acerto: Correto! 65 − 35 = 30 p.p.
+    - Erro: 65% − 35% = 30 pontos percentuais.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q057** (numérica, fácil, contextualizada, fonte: ia) Quantos livros foram lidos a mais em março do que em janeiro, no gráfico?
+    - Figura: grafico_colunas
+    - Resposta: **15**
+    - Erro previsto 25: Leu apenas março.
+    - Acerto: Correto! 25 − 10 = 15 livros.
+    - Erro: A resposta correta é 15 (25 − 10 = 15 livros).
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Com base na tabela, pode-se concluir que o produto B teve preço menor que o produto A em ambos os meses.
+    - Figura: tabela
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Jan: 18 < 20. Fev: 19 < 22.
+    - Erro: Comparando mês a mês, B sempre foi mais barato.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q059** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) O gráfico permite afirmar com certeza a cor favorita dos alunos.
+    - Figura: grafico_setores
+    - Gabarito: **falso**
+    - Acerto: Correto! O gráfico trata de transporte, não de cores.
+    - Erro: Não se pode concluir nada sobre variáveis ausentes.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual loja manteve o mesmo número de vendas em todos os trimestres na tabela?
+    - Figura: tabela
+    - A) Loja A (por que está errada: Loja A não confere: variou.)
+    - B) Loja B  **(correta)**
+    - C) Loja C (por que está errada: Loja C não confere: variou.)
+    - D) Nenhuma (por que está errada: Loja B foi constante (30).)
+    - Acerto: Correto! A Loja B registrou 30 em todos os períodos.
+    - Erro: Constância significa valores iguais ao longo do tempo.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma manchete diz: "Venda de bicicletas dobrou no bairro". Para avaliar se o argumento é justo, o mais importante é saber:
+    - A) o nome da rua (por que está errada: o nome da rua não confere: irrelevante.)
+    - B) a cor das bicicletas (por que está errada: a cor das bicicletas não confere: irrelevante.)
+    - C) o número inicial de bicicletas vendidas  **(correta)**
+    - D) a marca do capacete (por que está errada: a marca do capacete não confere: irrelevante.)
+    - Acerto: Correto! De 1 para 2 também "dobra", mas o impacto é pequeno.
+    - Erro: Percentuais sem base absoluta podem enganar.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Se uma tabela mostra que 70% dos alunos aprovaram a reforma da quadra, qual argumento é válido?
+    - A) Os professores recusaram (por que está errada: Sem dados sobre professores.)
+    - B) Todos os alunos aprovaram (por que está errada: 30% não aprovaram.)
+    - C) Ninguém se opôs (por que está errada: Há 30% de discordância.)
+    - D) A maioria apoiou a reforma  **(correta)**
+    - Acerto: Correto! 70% representa maioria clara.
+    - Erro: Evite generalizações como "todos" ou "ninguém".
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Um gráfico de colunas sem título nem legenda é ruim porque:
+    - A) impede saber o que os números medem  **(correta)**
+    - B) torna a tabela menor para impressão (por que está errada: Reduzir espaço não justifica omitir informações essenciais.)
+    - C) aumenta o valor da média aritmética (por que está errada: Rótulos ausentes não alteram o cálculo numérico da média.)
+    - D) muda o total da soma das categorias (por que está errada: O total matemático continua o mesmo, apenas fica sem contexto.)
+    - Acerto: Correto! Sem identificação, não há como argumentar com segurança.
+    - Erro: Dados precisam de contexto para fazer sentido.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Quando duas pesquisas têm resultados parecidos, isso:
+    - A) prova que uma copiou a outra (por que está errada: prova que uma copiou a outra não confere: não prova plágio.)
+    - B) reforça a confiabilidade do padrão observado  **(correta)**
+    - C) anula ambas (por que está errada: anula ambas não confere: não anula.)
+    - D) proíbe novas pesquisas (por que está errada: Reprodutibilidade é positiva.)
+    - Acerto: Correto! Resultados consistentes aumentam a confiança na conclusão.
+    - Erro: Convergência de evidências fortalece um argumento.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Dizer "em média o brasileiro tem 2 filhos" significa que:
+    - A) ninguém tem 1 filho (por que está errada: ninguém tem 1 filho não confere: falso.)
+    - B) toda família tem exatamente 2 filhos (por que está errada: toda família tem exatamente 2 filhos não confere: falso.)
+    - C) é um resumo numérico, não uma regra para toda família  **(correta)**
+    - D) ninguém tem 3 filhos (por que está errada: ninguém tem 3 filhos não confere: falso.)
+    - Acerto: Correto! A média resume o conjunto sem descrever cada caso individual.
+    - Erro: Há famílias com 0, 1, 2, 3 ou mais filhos.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q066** (numérica, fácil, contextualizada, fonte: ia) Em uma pesquisa, 45% preferem A e 35% preferem B. Qual é a porcentagem dos demais entrevistados?
+    - Resposta: **20**
+    - Erro previsto 80: Somou A e B em vez de subtrair de 100.
+    - Acerto: Correto! 100 − (45 + 35) = 20%.
+    - Erro: A resposta correta é 20 (100 − (45 + 35) = 20%).
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q067** (numérica, fácil, contextualizada, fonte: ia) Um vendedor afirmou ter crescido 50% de 20 para 30 vendas. Quantas vendas ele teve a mais?
+    - Resposta: **10**
+    - Erro previsto 50: Confundiu % com quantidade.
+    - Acerto: Correto! 30 − 20 = 10 vendas a mais.
+    - Erro: Diferença absoluta = 10 vendas.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q068** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Um gráfico pode enganar o leitor se tiver o eixo vertical truncado (começando longe do zero).
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Isso exagera visualmente pequenas diferenças.
+    - Erro: Sempre verifique o ponto de partida dos eixos.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q069** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Se uma tabela não indica a unidade (reais, dólares ou milhares), ainda assim é seguro comparar os valores com outro relatório.
+    - Gabarito: **falso**
+    - Acerto: Correto! Sem unidade não se garante que os números estão na mesma escala.
+    - Erro: Conferir unidade e escala é essencial.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Ao comparar duas cidades usando o número total de acidentes, por que é melhor também olhar a taxa por 100 mil habitantes?
+    - A) cidades maiores geram mais ocorrências pelo tamanho  **(correta)**
+    - B) cidades pequenas nunca registram dados confiáveis (por que está errada: Cidades menores têm registros válidos quando bem coletados.)
+    - C) a taxa relativa sempre dá o mesmo valor absoluto (por que está errada: Taxas relativas servem justamente para comparar proporções distintas.)
+    - D) a população total não influencia o número de casos (por que está errada: Quanto maior a população, maior costuma ser o total bruto.)
+    - Acerto: Correto! Valores relativos (taxas) permitem comparar populações de tamanhos diferentes.
+    - Erro: Proporcionalidade evita conclusões injustas.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra que a Escola X teve mais aprovados (80) que a Y (60). Por que dizer que "X tem melhor taxa de aprovação" é um erro?
+    - Figura: tabela
+    - A) Porque a taxa de Y (80%) é maior que a de X (40%)  **(correta)**
+    - B) Porque X tem menos alunos (por que está errada: X tem o dobro de alunos.)
+    - C) Porque 60 > 80 (por que está errada: Porque 60 > 80 não confere: falso.)
+    - D) Porque tabelas não mostram aprovação (por que está errada: Porque tabelas não mostram aprovação não confere: mostram.)
+    - Acerto: Correto! X: 80/200 = 40%; Y: 60/75 = 80%.
+    - Erro: Comparar absolutos sem considerar o total induz ao erro.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q072** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico mostra o crescimento de dois canais. Qual afirmação está correta?
+    - Figura: grafico_colunas
+    - A) O canal B cresceu mais em números absolutos  **(correta)**
+    - B) O canal A cresceu mais em números absolutos (por que está errada: Percentual alto sobre base pequena gera ganho absoluto menor.)
+    - C) Os dois canais cresceram exatamente a mesma quantia (por que está errada: Bases diferentes resultam em acréscimos absolutos distintos.)
+    - D) Os dois canais perderam inscritos nesse período (por que está errada: Ambos apresentaram variação positiva no período.)
+    - Acerto: Correto! A: 20 → 30 (+10). B: 50 → 80 (+30).
+    - Erro: B aumentou 30 unidades contra 10 de A.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q073** (múltipla escolha, média, contextualizada, fonte: ia) A tabela registra a temperatura e a venda de agasalhos. Um aluno conclui que "vender agasalhos faz a temperatura cair". Qual é a falha do argumento?
+    - Figura: tabela
+    - A) Faltam cores na tabela (por que está errada: Não altera a lógica.)
+    - B) Os números estão errados (por que está errada: Os dados são consistentes.)
+    - C) Inverteu a relação de causa e efeito  **(correta)**
+    - D) Temperatura é qualitativa (por que está errada: Temperatura é quantitativa.)
+    - Acerto: Correto! É o frio que aumenta a procura por agasalhos, não o contrário.
+    - Erro: Correlação não implica causalidade na direção errada.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q074** (numérica, média, contextualizada, fonte: ia) Na tabela, qual é a taxa de acerto (%) da Equipe B?
+    - Figura: tabela
+    - Resposta: **80**
+    - Erro previsto 40: Respondeu o número absoluto de acertos.
+    - Acerto: Correto! 40 ÷ 50 = 80%.
+    - Erro: A resposta correta é 80 (40 ÷ 50 = 80%).
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q075** (múltipla escolha, média, contextualizada, fonte: ia) Se o orçamento de 2026 no gráfico de setores é R$ 1 000, o argumento "gastamos mais com Lazer do que com Transporte e Saúde juntos" é:
+    - Figura: grafico_setores
+    - A) verdadeiro apenas em dezembro (por que está errada: Não depende do mês.)
+    - B) verdadeiro (por que está errada: Lazer (20%) < Transp (25%) + Saúde (15%) = 40%.)
+    - C) impossível verificar (por que está errada: Os percentuais permitem verificar.)
+    - D) falso, pois 20% < 40%  **(correta)**
+    - Acerto: Correto! Lazer = 20%, enquanto Transporte + Saúde = 40%.
+    - Erro: Somando 25% + 15% = 40%, que é o dobro de Lazer.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) Pelo gráfico de colunas, é correto concluir que a diferença entre a maior e a menor turma é inferior a 15 alunos.
+    - Figura: grafico_colunas
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 32 − 20 = 12 alunos (< 15).
+    - Erro: A afirmação é verdadeiro (32 − 20 = 12 alunos (< 15)).
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra o salário de dois grupos. Qual argumento é enganoso?
+    - Figura: tabela
+    - A) Dizer que todos ganham R$ 4 000  **(correta)**
+    - B) Dizer que a moda é R$ 2 000 (por que está errada: Verdadeiro (4 de 5).)
+    - C) Dizer que a amplitude é R$ 10 000 (por que está errada: 12 000 − 2 000 = 10 000.)
+    - D) Dizer que a mediana é R$ 2 000 (por que está errada: Dizer que a mediana é R$ 2 000 não confere: verdadeiro.)
+    - Acerto: Correto! Apenas a média é R$ 4 000; 80% do grupo ganha R$ 2 000.
+    - Erro: A média não descreve o salário de cada indivíduo.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q078** (numérica, média, contextualizada, fonte: ia) Em uma pesquisa de 200 pessoas (tabela), qual é a diferença entre o total de respostas positivas da Turma A (70% de 100) e da Turma B (60% de 100)?
+    - Figura: tabela
+    - Resposta: **10**
+    - Erro previsto 130: Somou em vez de subtrair.
+    - Acerto: Correto! 70 − 60 = 10 pessoas.
+    - Erro: A resposta correta é 10 (70 − 60 = 10 pessoas).
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q079** (múltipla escolha, média, contextualizada, fonte: ia) Um anúncio exibe o gráfico de 2 meses de vendas e conclui: "crescemos sem parar o ano inteiro". A falha do argumento é:
+    - Figura: grafico_colunas
+    - A) usar barras verticais (por que está errada: usar barras verticais não confere: tipo adequado.)
+    - B) generalizar um período curto para o ano todo  **(correta)**
+    - C) mostrar vendas positivas (por que está errada: mostrar vendas positivas não confere: sem problema.)
+    - D) usar números inteiros (por que está errada: usar números inteiros não confere: sem problema.)
+    - Acerto: Correto! Dois meses não provam o comportamento dos outros dez meses.
+    - Erro: Amostras temporais curtas não sustentam conclusões anuais.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q080** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra 3 marcas de lâmpada. Qual marca oferece o melhor custo-benefício (mais horas por real)?
+    - Figura: tabela
+    - A) Marca A (por que está errada: 1000 ÷ 10 = 100 h/R$.)
+    - B) Marca C (por que está errada: 2000 ÷ 25 = 80 h/R$.)
+    - C) Marca B  **(correta)**
+    - D) Empate (por que está errada: B supera as demais.)
+    - Acerto: Correto! B: 2 400 ÷ 20 = 120 horas por real (maior razão).
+    - Erro: Calculando h/R$: A=100, B=120, C=80.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) O gráfico mostra aumento no número absoluto de casos e na população. O que é necessário calcular para saber se a situação realmente piorou?
+    - Figura: tabela
+    - A) A moda dos nomes (por que está errada: A moda dos nomes não confere: sem sentido.)
+    - B) A soma dos anos (por que está errada: A soma dos anos não confere: não mede risco.)
+    - C) O produto dos valores (por que está errada: O produto dos valores não confere: sem sentido.)
+    - D) A taxa de casos por habitante  **(correta)**
+    - Acerto: Correto! Se a população cresceu proporcionalmente mais que os casos, a taxa caiu.
+    - Erro: Comparar taxas relativas corrige o efeito do crescimento populacional.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) Analisando a tabela anterior de 2024 para 2025 (100/10 000 para 120/15 000), a taxa de casos:
+    - Figura: tabela
+    - A) diminuiu de 1% para 0,8%  **(correta)**
+    - B) aumentou de 1% para 1,2% (por que está errada: Não dividiu pela nova população.)
+    - C) manteve-se em 1% (por que está errada: manteve-se em 1% não confere: mudou.)
+    - D) dobrou (por que está errada: dobrou não confere: diminuiu.)
+    - Acerto: Correto! 100/10 000 = 1% e 120/15 000 = 0,8%.
+    - Erro: Apesar do aumento absoluto, a incidência proporcional caiu.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q083** (numérica, difícil, contextualizada, fonte: ia) Em uma pesquisa eleitoral (tabela), o candidato A tem 40% com margem de ±3 p.p., e B tem 35% com margem de ±3 p.p. Qual é o menor valor possível para A?
+    - Figura: tabela
+    - Resposta: **37**
+    - Erro previsto 43: Somou a margem em vez de subtrair.
+    - Acerto: Correto! 40 − 3 = 37%.
+    - Erro: Como os intervalos [37, 43] e [32, 38] se sobrepõem, há empate técnico.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q084** (múltipla escolha, difícil, contextualizada, fonte: ia) Com base nos intervalos da questão anterior (A: 37% a 43%; B: 32% a 38%), qual argumento é estatisticamente correto?
+    - Figura: tabela
+    - A) A já venceu com 100% de certeza (por que está errada: Os intervalos se sobrepõem.)
+    - B) Há empate técnico dentro da margem de erro  **(correta)**
+    - C) B está à frente (por que está errada: A tem estimativa pontual maior.)
+    - D) A margem de erro não se aplica (por que está errada: Margem é essencial.)
+    - Acerto: Correto! Os intervalos compartilham valores entre 37% e 38%.
+    - Erro: Sobreposição de intervalos caracteriza empate técnico.
+    - Obs.: ____________________
+
+- [ ] **9E2.2_q085** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) O fato de um site publicar um gráfico bem desenhado e colorido garante automaticamente que a fonte e os dados são verdadeiros.
+    - Figura: grafico_colunas
+    - Gabarito: **falso**
+    - Acerto: Correto! Visual profissional não substitui checagem de fonte, metodologia e amostra.
+    - Erro: Pensamento crítico exige avaliar origem e critérios da coleta.
     - Obs.: ____________________

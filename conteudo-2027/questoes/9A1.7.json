@@ -403,5 +403,1191 @@
       "C": "m = 4 torna Δ = 0 (apenas uma raiz real dupla).",
       "D": "Para m = 5 (< 16), Δ = 16 − 20 = −4 < 0."
     }
+  },
+  {
+    "id": "9A1.7_q051",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quais são as raízes reais de <strong>x² − 25 = 0</strong>?",
+    "alternativas": [
+      "−5 e 5",
+      "0 e 5",
+      "apenas 5",
+      "−25 e 25"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! x² = 25 → x = ±5.",
+    "explicacao_erro": "Isole x² e lembre das duas raízes: positiva e negativa.",
+    "explicacao_alternativas": {
+      "B": "0² − 25 = −25 ≠ 0.",
+      "C": "(−5)² = 25 também é solução.",
+      "D": "Faltou tirar a raiz quadrada."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -6,
+        "fim": 6,
+        "passo": 2,
+        "pontos": [
+          {
+            "valor": -5,
+            "rotulo": "−5"
+          },
+          {
+            "valor": 5,
+            "rotulo": "5"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q052",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadrado de lado positivo <strong>x</strong> tem área <strong>81 cm²</strong> (x² = 81). Quanto mede o lado?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "40.5",
+        "motivo": "Dividiu por 2 em vez de tirar a raiz quadrada."
+      }
+    ],
+    "explicacao_acerto": "Exato! Como x > 0, x = √81 = 9 cm.",
+    "explicacao_erro": "Tire a raiz quadrada positiva de 81.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 9,
+        "altura": 9,
+        "rotuloBase": "x",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q053",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quais são as raízes de <strong>x² − 5x = 0</strong>?",
+    "alternativas": [
+      "−5 e 0",
+      "0 e 5",
+      "−5 e 5",
+      "1 e 5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Certo! x(x − 5) = 0 dá x = 0 ou x = 5.",
+    "explicacao_erro": "Coloque x em evidência e iguale cada fator a zero.",
+    "explicacao_alternativas": {
+      "A": "−5 colocado em x² − 5x dá 25 + 25 = 50 ≠ 0.",
+      "C": "Fatorando, sai x(x − 5) = 0.",
+      "D": "1 e 5 não confere: 1² − 5 = −4 ≠ 0."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -2,
+        "fim": 6,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": 0,
+            "rotulo": "0"
+          },
+          {
+            "valor": 5,
+            "rotulo": "5"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q054",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor do discriminante <strong>Δ = b² − 4ac</strong> da equação <strong>x² − 6x + 9 = 0</strong>?",
+    "resposta": "0",
+    "erros_previstos": [
+      {
+        "resposta": "72",
+        "motivo": "Somou 36 + 36 em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Isso! Δ = (−6)² − 4·1·9 = 36 − 36 = 0.",
+    "explicacao_erro": "Calcule b² − 4ac com atenção aos sinais."
+  },
+  {
+    "id": "9A1.7_q055",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o discriminante <strong>Δ</strong> é maior que zero (Δ > 0), quantas raízes reais distintas a equação tem?",
+    "alternativas": [
+      "Nenhuma",
+      "1",
+      "2",
+      "3"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! Quando Δ > 0 há duas raízes reais distintas.",
+    "explicacao_erro": "Lembre dos três casos de Δ: positivo (2), zero (1), negativo (0).",
+    "explicacao_alternativas": {
+      "A": "Isso ocorre quando Δ < 0.",
+      "B": "Isso ocorre quando Δ = 0.",
+      "D": "Uma equação do 2º grau tem no máximo 2 raízes."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Análise de Δ",
+        "cabecalho": [
+          "Valor de Δ",
+          "Raízes reais"
+        ],
+        "linhas": [
+          [
+            "Δ > 0",
+            "2 distintas"
+          ],
+          [
+            "Δ = 0",
+            "1 dupla"
+          ],
+          [
+            "Δ < 0",
+            "nenhuma"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q056",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a raiz <strong>positiva</strong> da equação <strong>x² − 16 = 0</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Dividiu por 2 em vez de extrair a raiz."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! x² = 16 → x = ±4; a positiva é 4.",
+    "explicacao_erro": "Resolva x² = 16 e escolha o valor positivo."
+  },
+  {
+    "id": "9A1.7_q057",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As raízes de <strong>(x − 2)(x − 7) = 0</strong> são:",
+    "alternativas": [
+      "−2 e −7",
+      "−2 e 7",
+      "2 e −7",
+      "2 e 7"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! x − 2 = 0 ou x − 7 = 0 → x = 2 ou x = 7.",
+    "explicacao_erro": "Iguale cada fator a zero separadamente.",
+    "explicacao_alternativas": {
+      "A": "Os sinais se invertem ao igualar cada parêntese a zero.",
+      "C": "x − 7 = 0 dá x = 7.",
+      "B": "x − 2 = 0 dá x = 2."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 8,
+        "passo": 2,
+        "pontos": [
+          {
+            "valor": 2,
+            "rotulo": "2"
+          },
+          {
+            "valor": 7,
+            "rotulo": "7"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q058",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>Δ</strong> na equação <strong>x² − 5x + 6 = 0</strong>?",
+    "resposta": "1",
+    "erros_previstos": [
+      {
+        "resposta": "-49",
+        "motivo": "Calculou (−5)² como −25."
+      },
+      {
+        "resposta": "49",
+        "motivo": "Somou em vez de subtrair 24."
+      }
+    ],
+    "explicacao_acerto": "Correto! Δ = 25 − 24 = 1.",
+    "explicacao_erro": "A resposta correta é 1 (Δ = 25 − 24 = 1)."
+  },
+  {
+    "id": "9A1.7_q059",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução da equação <strong>2x² = 18</strong>?",
+    "alternativas": [
+      "−3 e 3",
+      "−9 e 9",
+      "apenas 3",
+      "0 e 9"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! x² = 9 → x = ±3.",
+    "explicacao_erro": "Divida por 2 primeiro e depois tire a raiz quadrada.",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de tirar a raiz quadrada de 9.",
+      "C": "Faltou a raiz negativa −3.",
+      "D": "0 e 9 não confere: 2·9² = 162 ≠ 18."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Resolução",
+        "cabecalho": [
+          "Passo",
+          "Equação"
+        ],
+        "linhas": [
+          [
+            "1",
+            "2x² = 18"
+          ],
+          [
+            "2",
+            "x² = 9"
+          ],
+          [
+            "3",
+            "x = ±3"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q060",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a maior raiz da equação <strong>x² − 8x = 0</strong>?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "0",
+        "motivo": "0 é a menor raiz; confira a operação pedida no enunciado."
+      },
+      {
+        "resposta": "-8",
+        "motivo": "Verifique o sinal ao resolver x − 8 = 0."
+      }
+    ],
+    "explicacao_acerto": "Isso! x(x − 8) = 0 → raízes 0 e 8; a maior é 8.",
+    "explicacao_erro": "A resposta correta é 8 (x(x − 8) = 0 → raízes 0 e 8; a maior é 8)."
+  },
+  {
+    "id": "9A1.7_q061",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das equações abaixo tem raízes <strong>−1 e 1</strong>?",
+    "alternativas": [
+      "x² + 1 = 0",
+      "x² − 1 = 0",
+      "x² − 2x = 0",
+      "x² − 1 = 1"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! (±1)² − 1 = 0.",
+    "explicacao_erro": "Teste x = 1 e x = −1 nas opções.",
+    "explicacao_alternativas": {
+      "A": "Essa não tem raízes reais.",
+      "C": "x² − 2x = 0 não confere: raízes são 0 e 2.",
+      "D": "x² − 1 = 1 não confere: raízes são ±√2."
+    }
+  },
+  {
+    "id": "9A1.7_q062",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma das raízes da equação <strong>x² − 7x + 10 = 0</strong> (usando S = −b/a)?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "-7",
+        "motivo": "Esqueceu o sinal negativo na fórmula −b/a."
+      }
+    ],
+    "explicacao_acerto": "Correto! S = −(−7)/1 = 7 (as raízes são 2 e 5).",
+    "explicacao_erro": "Use a relação de Girard: S = −b/a.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Relações de Girard",
+        "cabecalho": [
+          "Relação",
+          "Fórmula"
+        ],
+        "linhas": [
+          [
+            "Soma",
+            "−b/a"
+          ],
+          [
+            "Produto",
+            "c/a"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q063",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As raízes de <strong>x² − 100 = 0</strong> são:",
+    "alternativas": [
+      "0 e 10",
+      "−50 e 50",
+      "−10 e 10",
+      "apenas 10"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! √100 = 10, logo x = −10 ou x = 10.",
+    "explicacao_erro": "Isole x² e extraia a raiz quadrada.",
+    "explicacao_alternativas": {
+      "B": "Dividiu por 2 em vez de tirar a raiz.",
+      "A": "0 e 10 não confere: 0 não é raiz.",
+      "D": "Esqueceu a raiz negativa."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -12,
+        "fim": 12,
+        "passo": 4,
+        "pontos": [
+          {
+            "valor": -10,
+            "rotulo": "−10"
+          },
+          {
+            "valor": 10,
+            "rotulo": "10"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q064",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe o gráfico da parábola <strong>y = x² − 4</strong>. Quais são as raízes da equação x² − 4 = 0?",
+    "alternativas": [
+      "apenas 2",
+      "0 e −4",
+      "−4 e 4",
+      "−2 e 2"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! A parábola cruza o eixo x em x = −2 e x = 2.",
+    "explicacao_erro": "As raízes são as abscissas dos cortes no eixo x.",
+    "explicacao_alternativas": {
+      "B": "−4 é onde corta o eixo y.",
+      "C": "Olhe os cortes no eixo horizontal x.",
+      "A": "A parábola corta o eixo x em dois pontos."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -4,
+          4
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "pontos": [
+          {
+            "x": -2,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "rotulo": "B"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": 0,
+            "c": -4
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q065",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a raiz <strong>positiva</strong> de <strong>x² − 49 = 0</strong>?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "24.5",
+        "motivo": "Dividiu por 2; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Isso! x² = 49 → x = ±7; positiva: 7.",
+    "explicacao_erro": "A resposta correta é 7 (x² = 49 → x = ±7; positiva: 7)."
+  },
+  {
+    "id": "9A1.7_q066",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolvendo <strong>x² − 5x + 6 = 0</strong>, qual é o conjunto solução?",
+    "alternativas": [
+      "{2, 3}",
+      "{−2, −3}",
+      "{1, 6}",
+      "{−1, 6}"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2 + 3 = 5 e 2·3 = 6.",
+    "explicacao_erro": "Procure dois números com soma 5 e produto 6.",
+    "explicacao_alternativas": {
+      "B": "Soma seria −5, mas é +5.",
+      "C": "Soma seria 7, não 5.",
+      "D": "Produto seria −6, não +6."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          6
+        ],
+        "y": [
+          -2,
+          6
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": -5,
+            "c": 6
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q067",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a maior raiz de <strong>x² − 3x − 10 = 0</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "-2",
+        "motivo": "−2 é a menor raiz."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Verifique os sinais: (x − 5)(x + 2) = 0."
+      }
+    ],
+    "explicacao_acerto": "Exato! Δ = 9 + 40 = 49; raízes (3 ± 7)/2 → 5 e −2.",
+    "explicacao_erro": "Aplique Bhaskara ou soma/produto (S = 3, P = −10).",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -4,
+        "fim": 6,
+        "passo": 2,
+        "pontos": [
+          {
+            "valor": -2,
+            "rotulo": "−2"
+          },
+          {
+            "valor": 5,
+            "rotulo": "5"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q068",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas raízes reais possui <strong>x² + 4x + 5 = 0</strong>?",
+    "alternativas": [
+      "1",
+      "Nenhuma",
+      "2",
+      "Infinitas"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! Δ = 4² − 4·1·5 = −4 < 0, sem raízes reais.",
+    "explicacao_erro": "Calcule Δ = b² − 4ac e veja o sinal.",
+    "explicacao_alternativas": {
+      "A": "1 não confere: δ não é zero.",
+      "C": "Δ = 16 − 20 = −4 < 0.",
+      "D": "Infinitas não confere: não é identidade."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -5,
+          1
+        ],
+        "y": [
+          -1,
+          6
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": 4,
+            "c": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q069",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem lados <strong>x</strong> e <strong>x + 2</strong> e área <strong>24 cm²</strong>. Qual é o valor de <strong>x</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 é o lado maior (x + 2)."
+      },
+      {
+        "resposta": "-6",
+        "motivo": "Lado não pode ser negativo."
+      }
+    ],
+    "explicacao_acerto": "Certo! x² + 2x − 24 = 0 → x = 4 (pois x > 0).",
+    "explicacao_erro": "Resolva x(x + 2) = 24 e descarte a raiz negativa.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 4,
+        "rotuloBase": "x + 2",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q070",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As raízes de <strong>2x² − 6x = 0</strong> são:",
+    "alternativas": [
+      "−3 e 3",
+      "0 e 6",
+      "0 e 3",
+      "2 e 3"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! 2x(x − 3) = 0 → x = 0 ou x = 3.",
+    "explicacao_erro": "A resposta correta é 0 e 3 (2x(x − 3) = 0 → x = 0 ou x = 3).",
+    "explicacao_alternativas": {
+      "B": "0 e 6 não confere: 6 ÷ 2 = 3.",
+      "A": "2·(−3)² − 6·(−3) = 36 ≠ 0.",
+      "D": "Fatore 2x(x − 3) = 0."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -1,
+        "fim": 5,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": 0,
+            "rotulo": "0"
+          },
+          {
+            "valor": 3,
+            "rotulo": "3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q071",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a menor raiz de <strong>x² + 2x − 8 = 0</strong>?",
+    "resposta": "-4",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "2 é a maior raiz; confira a operação pedida no enunciado."
+      },
+      {
+        "resposta": "4",
+        "motivo": "Verifique os sinais: (x + 4)(x − 2) = 0."
+      }
+    ],
+    "explicacao_acerto": "Exato! Δ = 4 + 32 = 36 → x = (−2 ± 6)/2 → 2 e −4.",
+    "explicacao_erro": "A resposta correta é -4 (Δ = 4 + 32 = 36 → x = (−2 ± 6)/2 → 2 e −4).",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -5,
+        "fim": 3,
+        "passo": 2,
+        "pontos": [
+          {
+            "valor": -4,
+            "rotulo": "−4"
+          },
+          {
+            "valor": 2,
+            "rotulo": "2"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q072",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quais são as raízes de <strong>x² − 8x + 15 = 0</strong>?",
+    "alternativas": [
+      "2 e 6",
+      "−3 e −5",
+      "1 e 15",
+      "3 e 5"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Perfeito! 3 + 5 = 8 e 3·5 = 15.",
+    "explicacao_erro": "Procure dois números cuja soma é 8 e o produto é 15.",
+    "explicacao_alternativas": {
+      "B": "−3 e −5 não confere: soma seria −8.",
+      "C": "1 e 15 não confere: soma seria 16.",
+      "A": "2 e 6 não confere: produto seria 12."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Soma e produto",
+        "cabecalho": [
+          "S = 8",
+          "P = 15"
+        ],
+        "linhas": [
+          [
+            "x₁ + x₂ = 8",
+            "x₁ · x₂ = 15"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q073",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma <strong>Δ + x₁ + x₂</strong> para a equação <strong>x² − 4x + 3 = 0</strong>?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Esqueceu de somar Δ = 4."
+      }
+    ],
+    "explicacao_acerto": "Correto! Δ = 16 − 12 = 4; x₁ + x₂ = 4; total = 4 + 4 = 8.",
+    "explicacao_erro": "Calcule Δ = b² − 4ac e S = −b/a, depois some.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          5
+        ],
+        "y": [
+          -2,
+          4
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": -4,
+            "c": 3
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q074",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A solução de <strong>3x² − 12 = 0</strong> é:",
+    "alternativas": [
+      "−2 e 2",
+      "−4 e 4",
+      "0 e 4",
+      "−6 e 6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Certo! x² = 4 → x = ±2.",
+    "explicacao_erro": "Divida por 3 e tire a raiz quadrada.",
+    "explicacao_alternativas": {
+      "B": "Faltou tirar a raiz quadrada de 4.",
+      "C": "3·0² − 12 = −12 ≠ 0.",
+      "D": "−6 e 6 não confere: 3·6² = 108 ≠ 12."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Passo a passo",
+        "cabecalho": [
+          "Etapa",
+          "Resultado"
+        ],
+        "linhas": [
+          [
+            "3x² = 12",
+            "x² = 4"
+          ],
+          [
+            "Raiz",
+            "x = ±2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q075",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>k</strong> para que a equação <strong>x² − 6x + k = 0</strong> tenha <strong>uma única raiz real</strong>?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 dá Δ = 36 − 24 = 12 ≠ 0."
+      },
+      {
+        "resposta": "-9",
+        "motivo": "−9 dá Δ = 72 ≠ 0; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Excelente! Δ = 36 − 4k = 0 → k = 9.",
+    "explicacao_erro": "Use a condição de raiz dupla: Δ = 0.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          -1,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 3,
+            "y": 0,
+            "rotulo": "V"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": -6,
+            "c": 9
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q076",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As raízes de <strong>2x² − 5x + 2 = 0</strong> são:",
+    "alternativas": [
+      "1 e 2",
+      "0,5 e 2",
+      "−0,5 e 2",
+      "0,5 e −2"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Brilhante! Δ = 25 − 16 = 9 → (5 ± 3)/4 → 2 e 1/2 (0,5).",
+    "explicacao_erro": "Use Bhaskara lembrando que o denominador é 2a = 4.",
+    "explicacao_alternativas": {
+      "A": "2·1² − 5·1 + 2 = −1 ≠ 0.",
+      "C": "Produto das raízes deve ser +1.",
+      "D": "Soma deve ser +2,5."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          3
+        ],
+        "y": [
+          -2,
+          3
+        ],
+        "funcoes": [
+          {
+            "a": 2,
+            "b": -5,
+            "c": 2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q077",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se as raízes de <strong>x² + bx + c = 0</strong> são <strong>−3 e 5</strong>, qual é o valor de <strong>b + c</strong>?",
+    "resposta": "-17",
+    "erros_previstos": [
+      {
+        "resposta": "-13",
+        "motivo": "Verifique o sinal de b: b = −(soma) = −2."
+      },
+      {
+        "resposta": "17",
+        "motivo": "Sinais trocados; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! S = 2 → b = −2; P = −15 → c = −15; b + c = −17.",
+    "explicacao_erro": "A resposta correta é -17 (S = 2 → b = −2; P = −15 → c = −15; b + c = −17).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Reconstrução",
+        "cabecalho": [
+          "Soma",
+          "Produto",
+          "b",
+          "c"
+        ],
+        "linhas": [
+          [
+            "−3 + 5 = 2",
+            "(−3)(5) = −15",
+            "−2",
+            "−15"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q078",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução de <strong>(x − 1)² = 16</strong>?",
+    "alternativas": [
+      "−4 e 4",
+      "3 e 5",
+      "−3 e 5",
+      "−5 e 3"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! x − 1 = ±4 → x = 5 ou x = −3.",
+    "explicacao_erro": "Extraia a raiz: x − 1 = 4 ou x − 1 = −4.",
+    "explicacao_alternativas": {
+      "B": "1 − 4 = −3, não +3.",
+      "A": "Esqueceu de somar 1 após tirar a raiz.",
+      "D": "Sinais invertidos."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -4,
+        "fim": 6,
+        "passo": 2,
+        "pontos": [
+          {
+            "valor": -3,
+            "rotulo": "−3"
+          },
+          {
+            "valor": 5,
+            "rotulo": "5"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.7_q079",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma dos <strong>quadrados</strong> das raízes de <strong>x² − 6x + 8 = 0</strong>?",
+    "resposta": "20",
+    "erros_previstos": [
+      {
+        "resposta": "36",
+        "motivo": "36 é (x₁ + x₂)², não x₁² + x₂²."
+      }
+    ],
+    "explicacao_acerto": "Excelente! As raízes são 2 e 4; 2² + 4² = 4 + 16 = 20.",
+    "explicacao_erro": "Ache as raízes, eleve cada uma ao quadrado e some.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          -2,
+          6
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": -6,
+            "c": 8
+          }
+        ]
+      }
+    }
   }
 ]

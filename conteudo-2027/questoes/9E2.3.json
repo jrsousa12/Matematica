@@ -403,5 +403,1398 @@
       "C": "Irrelevante para a metodologia.",
       "D": "A hora do desenho não afeta a amostra."
     }
+  },
+  {
+    "id": "9E2.3_q051",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela lista etapas de uma pesquisa estatística fora de ordem. Qual é o PRIMEIRO passo?",
+    "alternativas": [
+      "Definir o problema/objetivo",
+      "Coletar os dados",
+      "Desenhar o gráfico",
+      "Publicar a conclusão"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Tudo começa definindo claramente a pergunta e o objetivo.",
+    "explicacao_erro": "Sem objetivo definido não sabemos que dados coletar.",
+    "explicacao_alternativas": {
+      "B": "Vem após o planejamento.",
+      "C": "Vem após a organização.",
+      "D": "Publicar a conclusão não confere: é a etapa final."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Etapas",
+        "cabecalho": [
+          "Código",
+          "Ação"
+        ],
+        "linhas": [
+          [
+            "1",
+            "Coleta"
+          ],
+          [
+            "2",
+            "Objetivo"
+          ],
+          [
+            "3",
+            "Gráfico"
+          ],
+          [
+            "4",
+            "Conclusão"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q052",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na tabela de etapas, qual fase vem imediatamente DEPOIS da coleta de dados?",
+    "alternativas": [
+      "Definição do tema",
+      "Organização e tabulação",
+      "Ignorar os dados",
+      "Sorteio de nomes"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Após coletar, organizamos os dados em tabelas.",
+    "explicacao_erro": "Tabulação prepara os dados para cálculo e gráficos.",
+    "explicacao_alternativas": {
+      "A": "Vem antes da coleta.",
+      "C": "Ignorar os dados não confere: inválido.",
+      "D": "Faz parte da amostragem (antes)."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fluxo",
+        "cabecalho": [
+          "Ordem",
+          "Etapa"
+        ],
+        "linhas": [
+          [
+            "1ª",
+            "Objetivo"
+          ],
+          [
+            "2ª",
+            "Coleta"
+          ],
+          [
+            "3ª",
+            "?"
+          ],
+          [
+            "4ª",
+            "Análise"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q053",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de colunas faz parte de qual etapa da pesquisa?",
+    "alternativas": [
+      "Redação do questionário",
+      "Escolha da população",
+      "Apresentação dos dados",
+      "Coleta de campo"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Gráficos tornam os resultados fáceis de visualizar e apresentar.",
+    "explicacao_erro": "Representação visual pertence à etapa de apresentação/análise.",
+    "explicacao_alternativas": {
+      "B": "Escolha da população não confere: planejamento.",
+      "A": "Redação do questionário não confere: instrumento.",
+      "D": "Coleta de campo não confere: execução."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Exemplo",
+        "categorias": [
+          "A",
+          "B",
+          "C"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              10,
+              20,
+              15
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q054",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual instrumento é mostrado na tabela para registrar as respostas de cada entrevistado?",
+    "alternativas": [
+      "Média ponderada",
+      "Gráfico de pizza",
+      "Reta numérica",
+      "Questionário / formulário"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Questionários estruturados padronizam a coleta de dados.",
+    "explicacao_erro": "A coleta em campo usa questionários ou formulários.",
+    "explicacao_alternativas": {
+      "B": "Visualização final.",
+      "C": "Representação numérica.",
+      "A": "Cálculo estatístico."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Instrumento",
+        "cabecalho": [
+          "Pergunta",
+          "Resposta"
+        ],
+        "linhas": [
+          [
+            "Idade",
+            "___"
+          ],
+          [
+            "Transporte",
+            "___"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q055",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a ÚLTIMA etapa de uma pesquisa estatística responsável?",
+    "alternativas": [
+      "Comunicar conclusões e fonte",
+      "Apagar os dados",
+      "Definir a pergunta",
+      "Trocar a amostra"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Divulgar resultados claros com metodologia e fonte encerra o ciclo.",
+    "explicacao_erro": "Conclusões bem fundamentadas devem ser comunicadas com transparência.",
+    "explicacao_alternativas": {
+      "B": "Prejudica a transparência.",
+      "C": "É a primeira etapa.",
+      "D": "Trocar a amostra não confere: altera a coleta."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fechamento",
+        "cabecalho": [
+          "Item",
+          "Presente?"
+        ],
+        "linhas": [
+          [
+            "Conclusão",
+            "Sim"
+          ],
+          [
+            "Fonte/data",
+            "Sim"
+          ],
+          [
+            "Tamanho amostral",
+            "Sim"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q056",
+    "habilidade": "9E2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pesquisa de 5 dias (tabela), quantas entrevistas foram feitas no total?",
+    "resposta": "50",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Leu apenas um dia."
+      }
+    ],
+    "explicacao_acerto": "Correto! 10 + 12 + 8 + 11 + 9 = 50 entrevistas.",
+    "explicacao_erro": "A resposta correta é 50 (10 + 12 + 8 + 11 + 9 = 50 entrevistas).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Coleta diária",
+        "cabecalho": [
+          "Dia",
+          "Entrevistas"
+        ],
+        "linhas": [
+          [
+            "D1",
+            "10"
+          ],
+          [
+            "D2",
+            "12"
+          ],
+          [
+            "D3",
+            "8"
+          ],
+          [
+            "D4",
+            "11"
+          ],
+          [
+            "D5",
+            "9"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q057",
+    "habilidade": "9E2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela lista 4 etapas principais de uma pesquisa escolar. Quantas já foram concluídas (marcadas com \"OK\")?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Contou a pendente."
+      }
+    ],
+    "explicacao_acerto": "Correto! Objetivo, Coleta e Tabulação estão concluídas (3).",
+    "explicacao_erro": "Apenas Relatório ainda está pendente.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Checklist",
+        "cabecalho": [
+          "Etapa",
+          "Status"
+        ],
+        "linhas": [
+          [
+            "Objetivo",
+            "OK"
+          ],
+          [
+            "Coleta",
+            "OK"
+          ],
+          [
+            "Tabulação",
+            "OK"
+          ],
+          [
+            "Relatório",
+            "Pendente"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q058",
+    "habilidade": "9E2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A coleta de dados deve acontecer ANTES da definição das perguntas do questionário.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Primeiro elaboramos as perguntas; depois coletamos as respostas.",
+    "explicacao_erro": "Definir o instrumento precede a coleta.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Ordem lógica",
+        "cabecalho": [
+          "Passo",
+          "Descrição"
+        ],
+        "linhas": [
+          [
+            "1º",
+            "Perguntas"
+          ],
+          [
+            "2º",
+            "Coleta"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q059",
+    "habilidade": "9E2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Verificar respostas em branco ou duplicadas faz parte da limpeza e organização dos dados.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Conferir a qualidade dos dados evita distorções nos cálculos.",
+    "explicacao_erro": "A tabulação inclui revisão e limpeza.",
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Registros",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Válidos",
+            "valor": 95
+          },
+          {
+            "rotulo": "Inválidos",
+            "valor": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q060",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A etapa em que calculamos média, moda, mediana e porcentagens é chamada de:",
+    "alternativas": [
+      "Escolha do tema",
+      "Análise dos dados",
+      "Impressão de panfletos",
+      "Sorteio de prêmios"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Cálculos estatísticos compõem a análise dos dados.",
+    "explicacao_erro": "Na análise transformamos números brutos em informação.",
+    "explicacao_alternativas": {
+      "A": "Escolha do tema não confere: início.",
+      "C": "Impressão de panfletos não confere: sem relação.",
+      "D": "Sorteio de prêmios não confere: sem relação."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Resumo",
+        "cabecalho": [
+          "Medida",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Média",
+            "7,5"
+          ],
+          [
+            "Mediana",
+            "8,0"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q061",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a sequência lógica correta de uma pesquisa?",
+    "alternativas": [
+      "Gráfico → Coleta → Pergunta",
+      "Conclusão → Coleta → Objetivo",
+      "Objetivo → Coleta → Organização → Análise → Conclusão",
+      "Análise → Pergunta → Coleta"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Essa é a ordem padrão do método estatístico.",
+    "explicacao_erro": "Cada etapa prepara a próxima de forma lógica.",
+    "explicacao_alternativas": {
+      "B": "Conclusão → Coleta → Objetivo não confere: ordem invertida.",
+      "A": "Gráfico → Coleta → Pergunta não confere: ordem errada.",
+      "D": "Análise → Pergunta → Coleta não confere: ordem errada."
+    }
+  },
+  {
+    "id": "9E2.3_q062",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um \"pré-teste\" (piloto) do questionário serve para:",
+    "alternativas": [
+      "testar se as perguntas estão claras antes da coleta",
+      "alterar os resultados finais que não agradarem",
+      "eliminar todas as respostas consideradas diferentes",
+      "publicar o gráfico antes de entrevistar as pessoas"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Testar com poucas pessoas evita erros no questionário.",
+    "explicacao_erro": "Corrigir ambiguidades antes da coleta poupa tempo.",
+    "explicacao_alternativas": {
+      "B": "Alterar dados coletados é antiético e invalida a pesquisa.",
+      "C": "Descartar respostas sem critério gera viés nos resultados.",
+      "D": "A publicação só ocorre após a coleta e a análise completa."
+    }
+  },
+  {
+    "id": "9E2.3_q063",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A escolha entre fazer um censo ou uma pesquisa amostral ocorre na etapa de:",
+    "alternativas": [
+      "planejamento",
+      "conclusão",
+      "desenho do gráfico",
+      "arquivamento"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Definir população e amostra faz parte do planejamento.",
+    "explicacao_erro": "Planejamento define como e quem será pesquisado.",
+    "explicacao_alternativas": {
+      "B": "conclusão não confere: final.",
+      "C": "desenho do gráfico não confere: apresentação.",
+      "D": "arquivamento não confere: após término."
+    }
+  },
+  {
+    "id": "9E2.3_q064",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual cuidado é importante ao aplicar um questionário com pessoas?",
+    "alternativas": [
+      "Induzir a resposta desejada",
+      "Fazer perguntas claras e neutras",
+      "Alterar o que a pessoa disse",
+      "Ignorar respostas que não agradam"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Neutralidade e respeito garantem dados éticos e confiáveis.",
+    "explicacao_erro": "Perguntas neutras preservam a veracidade das respostas.",
+    "explicacao_alternativas": {
+      "A": "Induzir a resposta desejada não confere: gera viés.",
+      "C": "Alterar o que a pessoa disse não confere: fraude.",
+      "D": "Ignorar respostas que não agradam não confere: manipulação."
+    }
+  },
+  {
+    "id": "9E2.3_q065",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O que é \"tabulação\" em uma pesquisa?",
+    "alternativas": [
+      "Inventar novos dados",
+      "Jogar os dados fora",
+      "Organizar os dados coletados em tabelas",
+      "Fazer propaganda"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Tabular significa contar e dispor as respostas em tabelas.",
+    "explicacao_erro": "Tabulação facilita a leitura e os cálculos.",
+    "explicacao_alternativas": {
+      "B": "Jogar os dados fora não confere: errado.",
+      "A": "Inventar novos dados não confere: errado.",
+      "D": "Fazer propaganda não confere: errado."
+    }
+  },
+  {
+    "id": "9E2.3_q066",
+    "habilidade": "9E2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pesquisa de campo, 3 alunos entrevistam 15 pessoas cada um. Quantas entrevistas serão coletadas?",
+    "resposta": "45",
+    "erros_previstos": [
+      {
+        "resposta": "18",
+        "motivo": "Somou em vez de multiplicar."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 × 15 = 45 entrevistas.",
+    "explicacao_erro": "A resposta correta é 45 (3 × 15 = 45 entrevistas)."
+  },
+  {
+    "id": "9E2.3_q067",
+    "habilidade": "9E2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um questionário tem 10 perguntas e já foram revisadas 7, quantas faltam revisar?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "Somou."
+      }
+    ],
+    "explicacao_acerto": "Correto! 10 − 7 = 3 perguntas.",
+    "explicacao_erro": "A resposta correta é 3 (10 − 7 = 3 perguntas)."
+  },
+  {
+    "id": "9E2.3_q068",
+    "habilidade": "9E2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um relatório de pesquisa deve informar a data em que os dados foram coletados.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Opiniões e indicadores mudam com o tempo.",
+    "explicacao_erro": "Data e fonte contextualizam o resultado."
+  },
+  {
+    "id": "9E2.3_q069",
+    "habilidade": "9E2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Podemos descartar respostas verdadeiras apenas porque elas contrariam nossa opinião pessoal.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Isso é manipulação antiética dos dados.",
+    "explicacao_erro": "Toda resposta válida deve ser mantida na análise."
+  },
+  {
+    "id": "9E2.3_q070",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Garantir o anonimato dos entrevistados em uma pesquisa sobre hábitos pessoais ajuda a:",
+    "alternativas": [
+      "aumentar os erros",
+      "reduzir o número de perguntas",
+      "eliminar a necessidade de tabelas",
+      "obter respostas mais sinceras"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Privacidade aumenta a sinceridade e protege os participantes.",
+    "explicacao_erro": "Sigilo é um princípio ético importante em pesquisas.",
+    "explicacao_alternativas": {
+      "B": "Não altera o tamanho do questionário.",
+      "C": "Ainda é preciso tabular.",
+      "A": "Reduz o viés de constrangimento."
+    }
+  },
+  {
+    "id": "9E2.3_q071",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe o cronograma da pesquisa na tabela. Quantos dias dura todo o projeto do início ao fim?",
+    "alternativas": [
+      "10",
+      "8",
+      "12",
+      "14"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2 + 4 + 2 + 2 = 10 dias.",
+    "explicacao_erro": "Somando as durações das 4 fases: 10 dias.",
+    "explicacao_alternativas": {
+      "B": "8 não confere: soma menor.",
+      "C": "12 não confere: soma maior.",
+      "D": "14 não confere: soma maior."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Cronograma",
+        "cabecalho": [
+          "Fase",
+          "Dias"
+        ],
+        "linhas": [
+          [
+            "Planejamento",
+            "2"
+          ],
+          [
+            "Coleta",
+            "4"
+          ],
+          [
+            "Análise",
+            "2"
+          ],
+          [
+            "Relatório",
+            "2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q072",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Durante a revisão dos dados (tabela), 4 de 50 formulários estavam em branco. Qual percentual de formulários foi válido?",
+    "alternativas": [
+      "88%",
+      "92%",
+      "90%",
+      "96%"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Válidos = 46; 46 ÷ 50 = 0,92 = 92%.",
+    "explicacao_erro": "A resposta correta é 92% (Válidos = 46; 46 ÷ 50 = 0,92 = 92%).",
+    "explicacao_alternativas": {
+      "A": "88% não confere: erro de conta.",
+      "C": "90% não confere: erro de conta.",
+      "D": "Seria 2 inválidos."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Qualidade da coleta",
+        "cabecalho": [
+          "Status",
+          "Qtd"
+        ],
+        "linhas": [
+          [
+            "Válidos",
+            "46"
+          ],
+          [
+            "Em branco",
+            "4"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q073",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No gráfico de planejamento, qual etapa consome exatamente 50% do tempo total (20 horas)?",
+    "alternativas": [
+      "Planejamento",
+      "Análise",
+      "Coleta",
+      "Apresentação"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Coleta = 10 h, que é metade das 20 h.",
+    "explicacao_erro": "A resposta correta é Coleta (Coleta = 10 h, que é metade das 20 h).",
+    "explicacao_alternativas": {
+      "A": "Planejamento não confere: 4 h (20%).",
+      "B": "Análise não confere: 4 h (20%).",
+      "D": "Apresentação não confere: 2 h (10%)."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Horas por etapa",
+        "categorias": [
+          "Plan.",
+          "Coleta",
+          "Anál.",
+          "Apres."
+        ],
+        "series": [
+          {
+            "nome": "h",
+            "valores": [
+              4,
+              10,
+              4,
+              2
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q074",
+    "habilidade": "9E2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma escola com 3 turmas de mesmo tamanho (tabela), a meta é coletar 60 entrevistas no total. Quantas entrevistas cada turma deve ter?",
+    "resposta": "20",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "Não dividiu por 3."
+      }
+    ],
+    "explicacao_acerto": "Correto! 60 ÷ 3 = 20 entrevistas por turma.",
+    "explicacao_erro": "Dividindo igualmente entre as 3 turmas: 20.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Amostra estratificada",
+        "cabecalho": [
+          "Meta",
+          "Turmas"
+        ],
+        "linhas": [
+          [
+            "60 entrevistas",
+            "3 turmas"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q075",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a vantagem de incluir opções \"Outro\" e \"Prefiro não responder\" em uma pergunta fechada (tabela)?",
+    "alternativas": [
+      "Elimina a necessidade de amostra",
+      "Torna o gráfico impossível de fazer",
+      "Dispensa análise",
+      "Evita forçar uma resposta que não representa o entrevistado"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Isso aumenta a qualidade e fidelidade da coleta.",
+    "explicacao_erro": "Opções inclusivas evitam respostas aleatórias.",
+    "explicacao_alternativas": {
+      "B": "É fácil tabular essas opções.",
+      "C": "Dispensa análise não confere: ainda se analisa.",
+      "A": "Amostra continua necessária."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Pergunta fechada",
+        "cabecalho": [
+          "Opção",
+          "Código"
+        ],
+        "linhas": [
+          [
+            "A",
+            "1"
+          ],
+          [
+            "B",
+            "2"
+          ],
+          [
+            "Outro",
+            "3"
+          ],
+          [
+            "Prefiro não responder",
+            "4"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q076",
+    "habilidade": "9E2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A escolha do tipo de gráfico (colunas, setores ou linhas) deve ocorrer de acordo com o tipo de variável analisada.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Séries temporais pedem linhas; composições percentuais pedem setores; comparações pedem colunas.",
+    "explicacao_erro": "Cada variável tem representações mais adequadas.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Adequação",
+        "cabecalho": [
+          "Dado",
+          "Gráfico"
+        ],
+        "linhas": [
+          [
+            "Tempo",
+            "Linhas"
+          ],
+          [
+            "Partes do todo",
+            "Setores"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q077",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela traz uma pergunta aberta e uma fechada. Por que perguntas fechadas são mais fáceis de tabular em grandes pesquisas?",
+    "alternativas": [
+      "Porque padronizam as respostas em categorias fixas",
+      "Porque são sempre menores",
+      "Porque não precisam de revisão",
+      "Porque impedem porcentagens"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Categorias padronizadas agilizam a contagem e os gráficos.",
+    "explicacao_erro": "Respostas abertas exigem leitura e categorização manual.",
+    "explicacao_alternativas": {
+      "B": "Porque são sempre menores não confere: nem sempre.",
+      "C": "Ainda exigem revisão.",
+      "D": "Facilitam porcentagens."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Tipos de pergunta",
+        "cabecalho": [
+          "Tipo",
+          "Exemplo"
+        ],
+        "linhas": [
+          [
+            "Fechada",
+            "Sim / Não"
+          ],
+          [
+            "Aberta",
+            "Sua opinião: ___"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q078",
+    "habilidade": "9E2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se a coleta (gráfico) planeja 80 entrevistas e já atingiu 75%, quantas entrevistas faltam?",
+    "resposta": "20",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "Respondeu quantas já foram feitas."
+      }
+    ],
+    "explicacao_acerto": "Correto! Faltam 25% de 80 = 20 entrevistas.",
+    "explicacao_erro": "A resposta correta é 20 (Faltam 25% de 80 = 20 entrevistas).",
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Progresso (Meta = 80)",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Feito",
+            "valor": 75
+          },
+          {
+            "rotulo": "Falta",
+            "valor": 25
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q079",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Por que um grupo de pesquisa deve registrar a data, o local e o critério de escolha da amostra?",
+    "alternativas": [
+      "Para deixar o relatório mais difícil de ler",
+      "Para permitir transparência e replicação do estudo",
+      "Para esconder falhas",
+      "Para evitar gráficos"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Documentar a metodologia valida a credibilidade da pesquisa.",
+    "explicacao_erro": "Outros leitores precisam avaliar como os dados foram obtidos.",
+    "explicacao_alternativas": {
+      "A": "Pelo contrário, melhora o rigor.",
+      "C": "Aumenta a transparência.",
+      "D": "Para evitar gráficos não confere: sem relação."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Ficha técnica",
+        "cabecalho": [
+          "Campo",
+          "Registro"
+        ],
+        "linhas": [
+          [
+            "Data",
+            "Out/2026"
+          ],
+          [
+            "Amostra",
+            "200 alunos"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q080",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um projeto escolar (tabela), um grupo pulou a etapa de tabulação e desenhou o gráfico direto das folhas soltas. Qual é o risco?",
+    "alternativas": [
+      "Aumento automático da amostra",
+      "Nenhum risco",
+      "Erros de contagem e dados repetidos ou esquecidos",
+      "Eliminação de viés"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Sem tabular e conferir, facilmente ocorrem erros nos gráficos.",
+    "explicacao_erro": "A tabulação é a ponte confiável entre a coleta e o gráfico.",
+    "explicacao_alternativas": {
+      "B": "Risco alto de erro.",
+      "A": "Não aumenta a amostra.",
+      "D": "Eliminação de viés não confere: não elimina viés."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Risco",
+        "cabecalho": [
+          "Ação",
+          "Consequência"
+        ],
+        "linhas": [
+          [
+            "Pular tabulação",
+            "Erro de contagem"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q081",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela mostra 3 métodos de amostragem para uma escola de 400 alunos. Qual é o método MAIS imparcial?",
+    "alternativas": [
+      "Apenas voluntários na internet",
+      "Entrevistar apenas amigos",
+      "Perguntar só na fila do recreio",
+      "Sorteio aleatório da lista de matrícula"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! No sorteio aleatório, todos os 400 alunos têm a mesma chance.",
+    "explicacao_erro": "Amostragem aleatória simples evita viés de seleção.",
+    "explicacao_alternativas": {
+      "B": "Viés de conveniência.",
+      "C": "Exclui quem não vai à fila.",
+      "A": "Viés de autosseleção."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Amostragem",
+        "cabecalho": [
+          "Método",
+          "Risco de viés"
+        ],
+        "linhas": [
+          [
+            "Sorteio geral",
+            "Baixo"
+          ],
+          [
+            "Amigos",
+            "Alto"
+          ],
+          [
+            "Voluntários",
+            "Alto"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q082",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Durante a execução de uma pesquisa online (tabela), apenas 30 de 150 convidados responderam. Qual é a taxa de resposta?",
+    "alternativas": [
+      "20%",
+      "15%",
+      "25%",
+      "30%"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 30 ÷ 150 = 0,2 = 20%.",
+    "explicacao_erro": "Uma taxa de resposta baixa também pode gerar viés.",
+    "explicacao_alternativas": {
+      "B": "15% não confere: erro de fração.",
+      "C": "25% não confere: erro de fração.",
+      "D": "Repetiu o número absoluto."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Taxa de resposta",
+        "cabecalho": [
+          "Status",
+          "Qtd"
+        ],
+        "linhas": [
+          [
+            "Convidados",
+            "150"
+          ],
+          [
+            "Responderam",
+            "30"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q083",
+    "habilidade": "9E2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um pesquisador precisa de uma amostra estratificada de 10% em uma escola com 120 alunos do 8º e 180 do 9º (tabela). Quantos alunos do 9º serão sorteados?",
+    "resposta": "18",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Somou as duas séries."
+      }
+    ],
+    "explicacao_acerto": "Correto! 10% de 180 = 18 alunos.",
+    "explicacao_erro": "180 × 0,10 = 18 alunos do 9º ano.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Estratificação (10%)",
+        "cabecalho": [
+          "Série",
+          "Total"
+        ],
+        "linhas": [
+          [
+            "8º ano",
+            "120"
+          ],
+          [
+            "9º ano",
+            "180"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q084",
+    "habilidade": "9E2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Após concluir a análise (tabela), o grupo percebe que a amostra não representava bem o turno da noite. Qual é a atitude cientificamente correta?",
+    "alternativas": [
+      "Esconder a falha e publicar assim mesmo",
+      "Declarar essa limitação no relatório e, se possível, complementar a coleta",
+      "Inventar respostas para o turno da noite",
+      "Multiplicar as respostas da manhã por 2"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Transparência sobre limitações é essencial na ciência e estatística.",
+    "explicacao_erro": "Reconhecer lacunas preserva a credibilidade do estudo.",
+    "explicacao_alternativas": {
+      "A": "Esconder a falha e publicar assim mesmo não confere: falta de ética.",
+      "C": "Inventar respostas para o turno da noite não confere: fraude de dados.",
+      "D": "Distorce o resultado."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Cobertura",
+        "cabecalho": [
+          "Turno",
+          "Amostra"
+        ],
+        "linhas": [
+          [
+            "Manhã",
+            "50"
+          ],
+          [
+            "Noite",
+            "2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.3_q085",
+    "habilidade": "9E2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Repetir a coleta com o mesmo instrumento em outro momento permite verificar se os resultados são consistentes ou sazonais.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Replicação e acompanhamento temporal fortalecem conclusões.",
+    "explicacao_erro": "Comparar períodos ajuda a distinguir tendência de acaso.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Replicação",
+        "categorias": [
+          "Etapa 1",
+          "Etapa 2"
+        ],
+        "series": [
+          {
+            "nome": "%",
+            "valores": [
+              64,
+              66
+            ]
+          }
+        ]
+      }
+    }
   }
 ]

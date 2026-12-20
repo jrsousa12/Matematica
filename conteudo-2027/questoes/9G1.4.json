@@ -378,5 +378,982 @@
     "correta": false,
     "explicacao_acerto": "Correto! A afirmação é falsa: além dos lados iguais, um polígono regular precisa ter todos os ângulos iguais (o que só ocorre no quadrado).",
     "explicacao_erro": "A afirmação é falsa: um losango não quadrado tem ângulos diferentes entre si."
+  },
+  {
+    "id": "9G1.4_q051",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual polígono regular é mostrado na figura?",
+    "alternativas": [
+      "hexágono",
+      "pentágono",
+      "heptágono",
+      "octógono"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! São 6 lados e 6 ângulos iguais: hexágono regular.",
+    "explicacao_erro": "A resposta correta é hexágono (São 6 lados e 6 ângulos iguais: hexágono regular).",
+    "explicacao_alternativas": {
+      "B": "Pentágono tem 5 lados.",
+      "C": "Heptágono tem 7 lados.",
+      "D": "Octógono tem 8 lados."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q052",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto mede cada <strong>ângulo interno</strong> de um <strong>triângulo equilátero</strong> (em graus)?",
+    "resposta": "60",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "180° é a soma dos três."
+      }
+    ],
+    "explicacao_acerto": "Exato! 180° ÷ 3 = 60°.",
+    "explicacao_erro": "A resposta correta é 60. 180° ÷ 3 = 60°."
+  },
+  {
+    "id": "9G1.4_q053",
+    "habilidade": "9G1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um <strong>losango</strong> qualquer (sem ângulos retos) é um polígono regular.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Ele tem lados iguais, mas ângulos diferentes.",
+    "explicacao_erro": "Para ser regular precisa ter lados E ângulos iguais."
+  },
+  {
+    "id": "9G1.4_q054",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o perímetro de um <strong>pentágono regular</strong> de lado <strong>5 cm</strong>?",
+    "resposta": "25",
+    "erros_previstos": [
+      {
+        "resposta": "20",
+        "motivo": "Pentágono tem 5 lados, não 4."
+      }
+    ],
+    "explicacao_acerto": "Certo! 5 × 5 = 25 cm.",
+    "explicacao_erro": "A resposta correta é 25. 5 × 5 = 25 cm.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q055",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto mede cada ângulo interno de um <strong>quadrado</strong>?",
+    "alternativas": [
+      "60°",
+      "90°",
+      "108°",
+      "120°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! O quadrado tem 4 ângulos retos de 90°.",
+    "explicacao_erro": "A resposta correta é 90° (O quadrado tem 4 ângulos retos de 90°).",
+    "explicacao_alternativas": {
+      "A": "60° é do triângulo equilátero.",
+      "C": "108° é do pentágono.",
+      "D": "120° não confere: 120° é do hexágono."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q056",
+    "habilidade": "9G1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma dos <strong>ângulos externos</strong> de qualquer polígono convexo é sempre <strong>360°</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Isso vale para triângulo, quadrado, hexágono e qualquer outro.",
+    "explicacao_erro": "Lembre da volta completa ao contornar o polígono."
+  },
+  {
+    "id": "9G1.4_q057",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto mede o <strong>ângulo externo</strong> de um <strong>quadrado</strong>?",
+    "resposta": "90",
+    "erros_previstos": [
+      {
+        "resposta": "45",
+        "motivo": "360° ÷ 4 = 90°. Releia o enunciado: a resposta correta é 90."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 360° ÷ 4 = 90°.",
+    "explicacao_erro": "A resposta correta é 90. 360° ÷ 4 = 90°."
+  },
+  {
+    "id": "9G1.4_q058",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos lados tem um <strong>octógono regular</strong>?",
+    "alternativas": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! O prefixo \"octo-\" indica 8 lados.",
+    "explicacao_erro": "A resposta correta é 8 (O prefixo \"octo-\" indica 8 lados).",
+    "explicacao_alternativas": {
+      "A": "6 não confere: 6 é hexágono.",
+      "B": "7 não confere: 7 é heptágono.",
+      "D": "9 não confere: 9 é eneágono."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q059",
+    "habilidade": "9G1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo não quadrado é um polígono regular.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Tem ângulos iguais (90°), mas lados diferentes.",
+    "explicacao_erro": "Precisa ter lados e ângulos congruentes."
+  },
+  {
+    "id": "9G1.4_q060",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas diagonais saem de <strong>um único vértice</strong> de um <strong>hexágono</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "9 é o total de diagonais do hexágono."
+      }
+    ],
+    "explicacao_acerto": "Correto! n − 3 = 6 − 3 = 3 diagonais.",
+    "explicacao_erro": "Conte as linhas traçadas do vértice A.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q061",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o ângulo externo de um <strong>triângulo equilátero</strong>?",
+    "alternativas": [
+      "60°",
+      "90°",
+      "180°",
+      "120°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! 360° ÷ 3 = 120°.",
+    "explicacao_erro": "A resposta correta é 120°. 360° ÷ 3 = 120°.",
+    "explicacao_alternativas": {
+      "A": "60° é o ângulo interno.",
+      "B": "90° não confere: 90° é do quadrado.",
+      "C": "180° é a soma interno + externo."
+    }
+  },
+  {
+    "id": "9G1.4_q062",
+    "habilidade": "9G1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em todo polígono regular, o ângulo interno mais o externo no mesmo vértice somam <strong>180°</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Eles são suplementares.",
+    "explicacao_erro": "A afirmação é verdadeiro. Eles são suplementares.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q063",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o perímetro de um <strong>octógono regular</strong> de lado <strong>3 cm</strong>?",
+    "resposta": "24",
+    "erros_previstos": [
+      {
+        "resposta": "18",
+        "motivo": "Octógono tem 8 lados."
+      }
+    ],
+    "explicacao_acerto": "Isso! 8 × 3 = 24 cm.",
+    "explicacao_erro": "A resposta correta é 24. 8 × 3 = 24 cm."
+  },
+  {
+    "id": "9G1.4_q064",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas diagonais possui um <strong>quadrado</strong>?",
+    "alternativas": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Muito bem! n(n − 3)/2 = 4·1/2 = 2.",
+    "explicacao_erro": "A resposta correta é 2 (n(n − 3)/2 = 4·1/2 = 2).",
+    "explicacao_alternativas": {
+      "B": "1 não confere: há duas diagonais.",
+      "C": "3 não confere: não é 3.",
+      "D": "4 é o número de lados."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q065",
+    "habilidade": "9G1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Todo polígono regular pode ser inscrito em uma circunferência.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Todos os seus vértices ficam à mesma distância do centro.",
+    "explicacao_erro": "O centro do polígono é o centro da circunferência."
+  },
+  {
+    "id": "9G1.4_q066",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos lados tem um <strong>decágono</strong>?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "12 é dodecágono. Releia o enunciado: a resposta correta é 10."
+      }
+    ],
+    "explicacao_acerto": "Exato! \"Deca-\" = 10.",
+    "explicacao_erro": "A resposta correta é 10. \"Deca-\" = 10.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 10,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q067",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o ângulo central de um <strong>hexágono regular</strong>?",
+    "alternativas": [
+      "45°",
+      "60°",
+      "90°",
+      "120°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 360° ÷ 6 = 60°.",
+    "explicacao_erro": "A resposta correta é 60°. 360° ÷ 6 = 60°.",
+    "explicacao_alternativas": {
+      "A": "45° não confere: 45° é do octógono.",
+      "C": "90° não confere: 90° é do quadrado.",
+      "D": "120° é o ângulo interno."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q068",
+    "habilidade": "9G1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um <strong>triângulo</strong> não possui diagonais.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! n − 3 = 3 − 3 = 0.",
+    "explicacao_erro": "Todos os vértices já são vizinhos."
+  },
+  {
+    "id": "9G1.4_q069",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma dos ângulos internos de um <strong>quadrado</strong>?",
+    "resposta": "360",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "180° é do triângulo."
+      }
+    ],
+    "explicacao_acerto": "Certo! 4 × 90° = 360°.",
+    "explicacao_erro": "A resposta correta é 360. 4 × 90° = 360°."
+  },
+  {
+    "id": "9G1.4_q070",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas diagonais saem de um vértice de um <strong>pentágono</strong>?",
+    "alternativas": [
+      "1",
+      "3",
+      "2",
+      "5"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! 5 − 3 = 2 diagonais.",
+    "explicacao_erro": "A resposta correta é 2. 5 − 3 = 2 diagonais.",
+    "explicacao_alternativas": {
+      "A": "1 não confere: 5 − 3 = 2.",
+      "B": "3 não confere: 3 é do hexágono.",
+      "D": "5 é o total de diagonais."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q071",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto mede cada <strong>ângulo interno</strong> de um <strong>pentágono regular</strong> (em graus)?",
+    "resposta": "108",
+    "erros_previstos": [
+      {
+        "resposta": "72",
+        "motivo": "72° é o ângulo externo."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! Ângulo externo = 360°/5 = 72°; interno = 180° − 72° = 108°.",
+    "explicacao_erro": "A resposta correta é 108. Ângulo externo = 360°/5 = 72°; interno = 180° − 72° = 108°.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q072",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto mede cada <strong>ângulo interno</strong> de um <strong>hexágono regular</strong>?",
+    "alternativas": [
+      "108°",
+      "144°",
+      "135°",
+      "120°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Externo = 360°/6 = 60°; interno = 180° − 60° = 120°.",
+    "explicacao_erro": "A resposta correta é 120° (Externo = 360°/6 = 60°; interno = 180° − 60° = 120°).",
+    "explicacao_alternativas": {
+      "A": "108° é do pentágono.",
+      "C": "135° não confere: 135° é do octógono.",
+      "B": "144° não confere: 144° é do decágono."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q073",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o ângulo <strong>externo</strong> de um <strong>octógono regular</strong>?",
+    "resposta": "45",
+    "erros_previstos": [
+      {
+        "resposta": "135",
+        "motivo": "135° é o ângulo interno."
+      }
+    ],
+    "explicacao_acerto": "Exato! 360° ÷ 8 = 45°.",
+    "explicacao_erro": "A resposta correta é 45. 360° ÷ 8 = 45°.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q074",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas diagonais no total possui um <strong>hexágono</strong>?",
+    "alternativas": [
+      "9",
+      "8",
+      "6",
+      "12"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! 6(6 − 3)/2 = 9 diagonais.",
+    "explicacao_erro": "A resposta correta é 9. 6(6 − 3)/2 = 9 diagonais.",
+    "explicacao_alternativas": {
+      "C": "6 é o número de lados.",
+      "B": "8 não confere: incorreto.",
+      "D": "12 não confere: incorreto."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q075",
+    "habilidade": "9G1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um hexágono regular pode ser decomposto em <strong>6 triângulos equiláteros</strong> congruentes.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! O ângulo central é 60° e os raios são iguais.",
+    "explicacao_erro": "Ligue o centro a cada um dos 6 vértices.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q076",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o ângulo externo de um polígono regular mede <strong>30°</strong>, quantos lados ele tem?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "360 ÷ 30 = 12. Releia o enunciado: a resposta correta é 12."
+      }
+    ],
+    "explicacao_acerto": "Certo! n = 360° ÷ 30° = 12 (dodecágono).",
+    "explicacao_erro": "A resposta correta é 12 (n = 360° ÷ 30° = 12 (dodecágono)).",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 12,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q077",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o ângulo interno de um <strong>octógono regular</strong>?",
+    "alternativas": [
+      "120°",
+      "135°",
+      "140°",
+      "144°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! 180° − 45° = 135°.",
+    "explicacao_erro": "A resposta correta é 135°. 180° − 45° = 135°.",
+    "explicacao_alternativas": {
+      "A": "120° não confere: 120° é do hexágono.",
+      "C": "140° não confere: 140° é do eneágono.",
+      "D": "144° não confere: 144° é do decágono."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q078",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas diagonais no total possui um <strong>heptágono</strong> (7 lados)?",
+    "resposta": "14",
+    "erros_previstos": [
+      {
+        "resposta": "28",
+        "motivo": "Esqueceu de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Exato! 7·4/2 = 14 diagonais.",
+    "explicacao_erro": "A resposta correta é 14. 7·4/2 = 14 diagonais.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 7,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q079",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual polígono regular tem ângulo central igual a <strong>40°</strong>?",
+    "alternativas": [
+      "Octógono",
+      "Decágono",
+      "Eneágono",
+      "Dodecágono"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 360° ÷ 40° = 9 lados (eneágono).",
+    "explicacao_erro": "A resposta correta é Eneágono. 360° ÷ 40° = 9 lados (eneágono).",
+    "explicacao_alternativas": {
+      "A": "Octógono não confere: 360°/8 = 45°.",
+      "B": "Decágono não confere: 360°/10 = 36°.",
+      "D": "Dodecágono não confere: 360°/12 = 30°."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 9,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q080",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a medida (em graus) do ângulo interno de um <strong>decágono regular</strong>?",
+    "resposta": "144",
+    "erros_previstos": [
+      {
+        "resposta": "36",
+        "motivo": "36° é o ângulo externo."
+      }
+    ],
+    "explicacao_acerto": "Excelente! Externo = 360°/10 = 36°; interno = 180° − 36° = 144°.",
+    "explicacao_erro": "A resposta correta é 144 (Externo = 360°/10 = 36°; interno = 180° − 36° = 144°).",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 10,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q081",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual polígono regular tem o ângulo interno igual ao <strong>triplo</strong> do seu ângulo externo?",
+    "alternativas": [
+      "Hexágono",
+      "Dodecágono",
+      "Decágono",
+      "Octógono"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Brilhante! i + e = 180° → 3e + e = 180° → e = 45° → n = 360°/45° = 8 (octógono).",
+    "explicacao_erro": "Use 3e + e = 180° para achar e.",
+    "explicacao_alternativas": {
+      "A": "Hexágono: 120° = 2 × 60°.",
+      "C": "Decágono: 144° = 4 × 36°.",
+      "B": "Dodecágono: 150° = 5 × 30°."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q082",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um polígono regular tem ângulo interno de <strong>150°</strong>, quantos lados ele possui?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "10 lados dá 144°. Releia o enunciado: a resposta correta é 12."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! Externo = 180° − 150° = 30° → n = 360°/30° = 12.",
+    "explicacao_erro": "Ache o ângulo externo primeiro.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 12,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q083",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o único polígono regular cujo ângulo interno é igual ao seu ângulo externo?",
+    "alternativas": [
+      "Quadrado",
+      "Triângulo equilátero",
+      "Pentágono",
+      "Hexágono"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Excelente! i = e = 90° → n = 360°/90° = 4 (quadrado).",
+    "explicacao_erro": "Se i + e = 180° e i = e, ambos valem 90°.",
+    "explicacao_alternativas": {
+      "B": "Triângulo equilátero não confere: 60° ≠ 120°.",
+      "C": "Pentágono não confere: 108° ≠ 72°.",
+      "D": "Hexágono não confere: 120° ≠ 60°."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q084",
+    "habilidade": "9G1.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas diagonais no total possui um <strong>decágono</strong> (10 lados)?",
+    "resposta": "35",
+    "erros_previstos": [
+      {
+        "resposta": "70",
+        "motivo": "Esqueceu de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Exato! 10·7/2 = 35 diagonais.",
+    "explicacao_erro": "A resposta correta é 35. 10·7/2 = 35 diagonais.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 10,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.4_q085",
+    "habilidade": "9G1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um <strong>ladrilhamento</strong> (pavimentação) do plano usando apenas um tipo de polígono regular, quais três polígonos conseguem preencher 360° ao redor de um vértice?",
+    "alternativas": [
+      "Triângulo, quadrado e pentágono",
+      "Triângulo, quadrado e hexágono",
+      "Quadrado, pentágono e hexágono",
+      "Triângulo, hexágono e octógono"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! Apenas 60° (6×), 90° (4×) e 120° (3×) dividem exatamente 360°.",
+    "explicacao_erro": "Verifique quais ângulos internos dividem 360°.",
+    "explicacao_alternativas": {
+      "A": "108° não divide 360°.",
+      "C": "108° não divide 360°.",
+      "D": "135° não divide 360°."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true
+      }
+    }
   }
 ]

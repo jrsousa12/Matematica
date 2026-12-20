@@ -378,5 +378,1389 @@
     "correta": false,
     "explicacao_acerto": "Correto! A afirmação é falsa: 5 + 3 = 8, mas na segunda equação 2(5) + 3 = 13 ≠ 11.",
     "explicacao_erro": "A afirmação é falsa: na segunda equação, 2·5 + 3 = 13 (e não 11)."
+  },
+  {
+    "id": "9A2.3_q051",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução do sistema <strong>x + y = 10</strong> e <strong>x − y = 2</strong>?",
+    "alternativas": [
+      "(6, 4)",
+      "(4, 6)",
+      "(7, 3)",
+      "(5, 5)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Somando as equações: 2x = 12 → x = 6 e y = 4.",
+    "explicacao_erro": "Some as duas equações para eliminar y.",
+    "explicacao_alternativas": {
+      "B": "4 − 6 = −2, não +2.",
+      "C": "(7, 3) não confere: 7 − 3 = 4 ≠ 2.",
+      "D": "(5, 5) não confere: 5 − 5 = 0 ≠ 2."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          10
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "pontos": [
+          {
+            "x": 6,
+            "y": 4,
+            "rotulo": "S"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -1,
+            "b": 10
+          },
+          {
+            "a": 1,
+            "b": -2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q052",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois livros custam juntos R$ 50 e um custa R$ 10 a mais que o outro. Qual é o preço do livro <strong>mais caro</strong>?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "20",
+        "motivo": "20 é o preço do livro mais barato."
+      }
+    ],
+    "explicacao_acerto": "Exato! x + y = 50 e x − y = 10 → 2x = 60 → x = 30.",
+    "explicacao_erro": "Monte x + y = 50 e x − y = 10 e some."
+  },
+  {
+    "id": "9A2.3_q053",
+    "habilidade": "9A2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O par <strong>(3, 2)</strong> é solução do sistema <strong>x + y = 5</strong> e <strong>2x − y = 4</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 3 + 2 = 5 e 2·3 − 2 = 4.",
+    "explicacao_erro": "Teste o par nas duas equações."
+  },
+  {
+    "id": "9A2.3_q054",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No sistema <strong>x + y = 9</strong> e <strong>y = 2x</strong>, qual é o valor de <strong>x</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 é o valor de y; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Certo! x + 2x = 9 → 3x = 9 → x = 3.",
+    "explicacao_erro": "Substitua y por 2x na primeira equação.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Substituição",
+        "cabecalho": [
+          "x",
+          "y = 2x",
+          "x + y"
+        ],
+        "linhas": [
+          [
+            "2",
+            "4",
+            "6"
+          ],
+          [
+            "3",
+            "6",
+            "9"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q055",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Num estacionamento há 12 veículos entre carros e motos, totalizando 34 rodas. Qual sistema modela o problema (c = carros, m = motos)?",
+    "alternativas": [
+      "c + m = 34 e 4c + 2m = 12",
+      "c + m = 12 e 4c + 2m = 34",
+      "c + m = 12 e 2c + 4m = 34",
+      "c − m = 12 e 4c + 2m = 34"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! Total de veículos: c + m = 12; rodas: 4c + 2m = 34.",
+    "explicacao_erro": "Carros têm 4 rodas e motos têm 2 rodas.",
+    "explicacao_alternativas": {
+      "A": "Inverteu o total de veículos com o de rodas.",
+      "C": "Carro tem 4 rodas e moto tem 2.",
+      "D": "A soma dos veículos é 12, não a diferença."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Veículos e rodas",
+        "cabecalho": [
+          "Tipo",
+          "Qtd",
+          "Rodas"
+        ],
+        "linhas": [
+          [
+            "Carros",
+            "c",
+            "4c"
+          ],
+          [
+            "Motos",
+            "m",
+            "2m"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q056",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva <strong>x + y = 8</strong> e <strong>x − y = 0</strong>. Qual é o valor de <strong>x</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Esqueceu de dividir 8 por 2."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! Como x = y, 2x = 8 → x = 4.",
+    "explicacao_erro": "A resposta correta é 4 (Como x = y, 2x = 8 → x = 4)."
+  },
+  {
+    "id": "9A2.3_q057",
+    "habilidade": "9A2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No plano cartesiano, a solução de um sistema possível e determinado corresponde ao ponto de interseção das duas retas.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! O encontro das retas satisfaz ambas as equações.",
+    "explicacao_erro": "Cada equação representa uma reta."
+  },
+  {
+    "id": "9A2.3_q058",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual ponto é a solução do sistema representado no gráfico?",
+    "alternativas": [
+      "(1, 4)",
+      "(3, 2)",
+      "(2, 3)",
+      "(0, 5)"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! As retas se cruzam no ponto (2, 3).",
+    "explicacao_erro": "Localize o ponto onde as duas retas se cruzam.",
+    "explicacao_alternativas": {
+      "B": "(3, 2) não confere: inverteu x e y.",
+      "A": "Não é o ponto de encontro.",
+      "D": "É o corte no eixo y."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          5
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 3,
+            "rotulo": "I"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -1,
+            "b": 5
+          },
+          {
+            "a": 1,
+            "b": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q059",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma das idades de dois irmãos é 20 e a diferença é 4. Qual é a idade do <strong>mais velho</strong>?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "8 é a idade do mais novo."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2x = 24 → x = 12.",
+    "explicacao_erro": "Some 20 + 4 e divida por 2."
+  },
+  {
+    "id": "9A2.3_q060",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No sistema <strong>x + y = 11</strong> e <strong>x = 7</strong>, quanto vale <strong>y</strong>?",
+    "alternativas": [
+      "3",
+      "18",
+      "5",
+      "4"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! 7 + y = 11 → y = 4.",
+    "explicacao_erro": "Substitua x por 7 na primeira equação.",
+    "explicacao_alternativas": {
+      "A": "3 não confere: 7 + 3 = 10.",
+      "C": "5 não confere: 7 + 5 = 12.",
+      "B": "Somou em vez de subtrair."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Sistema simples",
+        "cabecalho": [
+          "x",
+          "y",
+          "x + y"
+        ],
+        "linhas": [
+          [
+            "7",
+            "?",
+            "11"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q061",
+    "habilidade": "9A2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O sistema <strong>x + y = 4</strong> e <strong>x + y = 7</strong> tem infinitas soluções.",
+    "correta": false,
+    "explicacao_acerto": "Falso! É impossível a soma dos mesmos dois números ser 4 e 7 ao mesmo tempo.",
+    "explicacao_erro": "As retas são paralelas e nunca se cruzam."
+  },
+  {
+    "id": "9A2.3_q062",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em <strong>2x + y = 10</strong> e <strong>y = 2</strong>, qual é o valor de <strong>x</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Esqueceu de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Isso! 2x = 8 → x = 4.",
+    "explicacao_erro": "Substitua y = 2 e isole x.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Dados",
+        "cabecalho": [
+          "Equação",
+          "Valor de y"
+        ],
+        "linhas": [
+          [
+            "2x + y = 10",
+            "y = 2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q063",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um bilhete adulto custa R$ 10 e infantil R$ 5. Se foram vendidos 3 adultos e 4 infantis, qual foi a arrecadação total?",
+    "alternativas": [
+      "R$ 50",
+      "R$ 40",
+      "R$ 55",
+      "R$ 60"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Muito bem! 3·10 + 4·5 = 30 + 20 = 50 reais.",
+    "explicacao_erro": "Multiplique quantidade pelo preço e some.",
+    "explicacao_alternativas": {
+      "B": "Esqueceu parte dos bilhetes.",
+      "C": "Errou a multiplicação.",
+      "D": "R$ 60 não confere: calculou 6·10."
+    }
+  },
+  {
+    "id": "9A2.3_q064",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No sistema <strong>x − y = 3</strong> e <strong>x = 9</strong>, qual é o valor de <strong>y</strong>?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Somou em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Exato! 9 − y = 3 → y = 6.",
+    "explicacao_erro": "A resposta correta é 6 (9 − y = 3 → y = 6).",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 10,
+        "passo": 2,
+        "pontos": [
+          {
+            "valor": 6,
+            "rotulo": "y"
+          },
+          {
+            "valor": 9,
+            "rotulo": "x"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q065",
+    "habilidade": "9A2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma de dois números é 15 e eles são iguais; logo cada um vale <strong>7,5</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 2x = 15 → x = 7,5.",
+    "explicacao_erro": "A afirmação é verdadeiro (2x = 15 → x = 7,5)."
+  },
+  {
+    "id": "9A2.3_q066",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual par é solução de <strong>x + y = 6</strong> e <strong>x = y</strong>?",
+    "alternativas": [
+      "(2, 4)",
+      "(3, 3)",
+      "(4, 2)",
+      "(0, 6)"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 3 + 3 = 6 e 3 = 3.",
+    "explicacao_erro": "Os dois valores devem ser iguais e somar 6.",
+    "explicacao_alternativas": {
+      "A": "(2, 4) não confere: 2 ≠ 4.",
+      "C": "(4, 2) não confere: 4 ≠ 2.",
+      "D": "(0, 6) não confere: 0 ≠ 6."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 3,
+            "y": 3,
+            "rotulo": "S"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -1,
+            "b": 6
+          },
+          {
+            "a": 1,
+            "b": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q067",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>x + y</strong> se <strong>x = 4</strong> e <strong>y = 11</strong>?",
+    "resposta": "15",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Subtraiu em vez de somar."
+      }
+    ],
+    "explicacao_acerto": "Certo! 4 + 11 = 15.",
+    "explicacao_erro": "A resposta correta é 15 (4 + 11 = 15)."
+  },
+  {
+    "id": "9A2.3_q068",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No sistema <strong>x + y = 12</strong> e <strong>x − y = 6</strong>, quanto vale <strong>y</strong>?",
+    "alternativas": [
+      "2",
+      "6",
+      "3",
+      "9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! x = 9 e y = 3.",
+    "explicacao_erro": "Some para achar x = 9, depois substitua em x + y = 12.",
+    "explicacao_alternativas": {
+      "A": "2 não confere: 9 − 2 = 7.",
+      "B": "6 é a diferença x − y.",
+      "D": "9 não confere: 9 é o valor de x."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Sistema",
+        "cabecalho": [
+          "Soma",
+          "Diferença"
+        ],
+        "linhas": [
+          [
+            "x + y = 12",
+            "x − y = 6"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q069",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma cesta há 16 frutas entre laranjas e maçãs. Se há 10 laranjas, quantas maçãs há?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "26",
+        "motivo": "Somou em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 16 − 10 = 6 maçãs.",
+    "explicacao_erro": "A resposta correta é 6 (16 − 10 = 6 maçãs)."
+  },
+  {
+    "id": "9A2.3_q070",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual método elimina diretamente a variável y em <strong>x + y = 9</strong> e <strong>x − y = 1</strong>?",
+    "alternativas": [
+      "Dividir uma pela outra",
+      "Multiplicar ambas por 0",
+      "Elevar ao quadrado",
+      "Soma das equações"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Exato! Somando, +y e −y se cancelam.",
+    "explicacao_erro": "Observe os coeficientes opostos de y.",
+    "explicacao_alternativas": {
+      "B": "Multiplicar por 0 apaga a equação.",
+      "C": "Elevar ao quadrado complica.",
+      "A": "Dividir não elimina y."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Adição",
+        "cabecalho": [
+          "Eq. 1",
+          "Eq. 2"
+        ],
+        "linhas": [
+          [
+            "x + y = 9",
+            "x − y = 1"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q071",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No estacionamento há 12 veículos (carros e motos) e 34 rodas. Quantos são os <strong>carros</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "7 é o número de motos."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! c + m = 12 e 4c + 2m = 34 → 2c = 10 → c = 5 carros.",
+    "explicacao_erro": "Resolva c + m = 12 e 4c + 2m = 34.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Estacionamento",
+        "cabecalho": [
+          "Tipo",
+          "Qtd",
+          "Rodas"
+        ],
+        "linhas": [
+          [
+            "Carros",
+            "c",
+            "4c"
+          ],
+          [
+            "Motos",
+            "m",
+            "2m"
+          ],
+          [
+            "Total",
+            "12",
+            "34"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q072",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Numa prova de 20 questões, cada acerto vale 3 pontos e cada erro perde 1 ponto. Um aluno fez 40 pontos. Quantas questões acertou?",
+    "alternativas": [
+      "15",
+      "12",
+      "16",
+      "18"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! a + e = 20 e 3a − e = 40 → 4a = 60 → a = 15.",
+    "explicacao_erro": "Some as duas equações para eliminar e.",
+    "explicacao_alternativas": {
+      "B": "12 não confere: 12·3 − 8 = 28.",
+      "C": "16 não confere: 16·3 − 4 = 44.",
+      "D": "18 não confere: 18·3 − 2 = 52."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Pontuação",
+        "cabecalho": [
+          "Item",
+          "Qtd",
+          "Pontos"
+        ],
+        "linhas": [
+          [
+            "Acertos",
+            "a",
+            "+3a"
+          ],
+          [
+            "Erros",
+            "e",
+            "−e"
+          ],
+          [
+            "Total",
+            "20",
+            "40"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q073",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>x</strong> no sistema <strong>2x + y = 11</strong> e <strong>x − y = 1</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "3 é o valor de y; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Exato! Somando: 3x = 12 → x = 4.",
+    "explicacao_erro": "Some as duas equações para cancelar y.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          -1,
+          8
+        ],
+        "pontos": [
+          {
+            "x": 4,
+            "y": 3,
+            "rotulo": "S"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -2,
+            "b": 11
+          },
+          {
+            "a": 1,
+            "b": -1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q074",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Três cadernos e duas canetas custam R$ 34; um caderno e duas canetas custam R$ 14. Qual é o preço de <strong>1 caderno</strong>?",
+    "alternativas": [
+      "R$ 8",
+      "R$ 10",
+      "R$ 12",
+      "R$ 14"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! Subtraindo as equações: 2 cadernos = 20 → 1 caderno = R$ 10.",
+    "explicacao_erro": "Subtraia a segunda equação da primeira.",
+    "explicacao_alternativas": {
+      "A": "Se caderno = 8, 2c = 6; 3·8 + 6 = 30 ≠ 34.",
+      "C": "Se caderno = 12, 2c = 2; 3·12 + 2 = 38 ≠ 34.",
+      "D": "14 é o preço de caderno + 2 canetas."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Compras",
+        "cabecalho": [
+          "Cadernos",
+          "Canetas",
+          "Total"
+        ],
+        "linhas": [
+          [
+            "3",
+            "2",
+            "34"
+          ],
+          [
+            "1",
+            "2",
+            "14"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q075",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem perímetro 24 cm e a base tem 2 cm a mais que a altura. Quanto mede a <strong>base</strong>?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "5 é a altura; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Certo! b + h = 12 e b − h = 2 → 2b = 14 → b = 7 cm.",
+    "explicacao_erro": "Use metade do perímetro: b + h = 12.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 7,
+        "altura": 5,
+        "rotuloBase": "b",
+        "rotuloAltura": "h"
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q076",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No sistema <strong>3x − y = 7</strong> e <strong>x + y = 5</strong>, qual é o par solução?",
+    "alternativas": [
+      "(4, 1)",
+      "(2, 3)",
+      "(3, 2)",
+      "(5, 0)"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! Somando: 4x = 12 → x = 3 e y = 2.",
+    "explicacao_erro": "Some as equações para eliminar y.",
+    "explicacao_alternativas": {
+      "B": "(2, 3) não confere: 3·2 − 3 = 3 ≠ 7.",
+      "A": "(4, 1) não confere: 3·4 − 1 = 11 ≠ 7.",
+      "D": "(5, 0) não confere: 3·5 − 0 = 15 ≠ 7."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          5
+        ],
+        "y": [
+          -2,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 3,
+            "y": 2,
+            "rotulo": "S"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": 3,
+            "b": -7
+          },
+          {
+            "a": -1,
+            "b": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q077",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma fazenda há galinhas e coelhos: 15 cabeças e 42 pés. Quantos <strong>coelhos</strong> há?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "9 é o número de galinhas."
+      }
+    ],
+    "explicacao_acerto": "Exato! g + c = 15 e 2g + 4c = 42 → 2c = 12 → c = 6.",
+    "explicacao_erro": "Multiplique a primeira equação por 2 e subtraia da segunda.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fazenda",
+        "cabecalho": [
+          "Animal",
+          "Cabeças",
+          "Pés"
+        ],
+        "linhas": [
+          [
+            "Galinha",
+            "g",
+            "2g"
+          ],
+          [
+            "Coelho",
+            "c",
+            "4c"
+          ],
+          [
+            "Total",
+            "15",
+            "42"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q078",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolvendo <strong>x = 2y</strong> e <strong>3x + y = 14</strong>, qual é o valor de <strong>x + y</strong>?",
+    "alternativas": [
+      "4",
+      "10",
+      "8",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3(2y) + y = 14 → 7y = 14 → y = 2, x = 4; logo x + y = 6.",
+    "explicacao_erro": "Substitua x por 2y na segunda equação.",
+    "explicacao_alternativas": {
+      "A": "4 não confere: 4 é apenas x.",
+      "C": "Confira: x = 4, y = 2.",
+      "B": "10 não confere: soma incorreta."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Substituição",
+        "cabecalho": [
+          "y",
+          "x = 2y",
+          "3x + y"
+        ],
+        "linhas": [
+          [
+            "1",
+            "2",
+            "7"
+          ],
+          [
+            "2",
+            "4",
+            "14"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q079",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois cafés e três pães custam R$ 19; três cafés e dois pães custam R$ 21. Quanto custa <strong>1 café</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "3 é o preço do pão."
+      }
+    ],
+    "explicacao_acerto": "Excelente! Somando: 5c + 5p = 40 → c + p = 8; subtraindo: c − p = 2 → c = 5.",
+    "explicacao_erro": "Some e subtraia as duas equações para obter c + p e c − p.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Padaria",
+        "cabecalho": [
+          "Cafés",
+          "Pães",
+          "Total"
+        ],
+        "linhas": [
+          [
+            "2",
+            "3",
+            "19"
+          ],
+          [
+            "3",
+            "2",
+            "21"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q080",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>x · y</strong> na solução de <strong>2x + 3y = 13</strong> e <strong>x − y = −1</strong>?",
+    "alternativas": [
+      "6",
+      "4",
+      "8",
+      "12"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Brilhante! De x = y − 1: 2(y − 1) + 3y = 13 → 5y = 15 → y = 3 e x = 2; logo x·y = 6.",
+    "explicacao_erro": "Use substituição com x = y − 1.",
+    "explicacao_alternativas": {
+      "B": "Verifique x = 2 e y = 3.",
+      "C": "8 não confere: 2·3 = 6, não 8.",
+      "D": "12 não confere: dobrou o produto."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          5
+        ],
+        "y": [
+          -1,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 3,
+            "rotulo": "S"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -0.6667,
+            "b": 4.3333
+          },
+          {
+            "a": 1,
+            "b": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q081",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma de dois números é 30. O dobro do primeiro menos o triplo do segundo é 10. Qual é o <strong>primeiro</strong> número?",
+    "resposta": "20",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "10 é o segundo número."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! x + y = 30 e 2x − 3y = 10 → 5x = 100 → x = 20.",
+    "explicacao_erro": "Multiplique a primeira por 3 e some com a segunda.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equações",
+        "cabecalho": [
+          "Relação",
+          "Equação"
+        ],
+        "linhas": [
+          [
+            "Soma",
+            "x + y = 30"
+          ],
+          [
+            "Condição",
+            "2x − 3y = 10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q082",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para qual valor de <strong>k</strong> o sistema <strong>x + 2y = 5</strong> e <strong>2x + ky = 10</strong> tem infinitas soluções?",
+    "alternativas": [
+      "2",
+      "4",
+      "5",
+      "10"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Excelente! Para ser múltiplo da 1ª equação, k deve ser 2·2 = 4.",
+    "explicacao_erro": "A segunda equação precisa ser o dobro da primeira.",
+    "explicacao_alternativas": {
+      "A": "Com k = 2 as retas se cruzam em um só ponto.",
+      "C": "Não é múltiplo proporcional.",
+      "D": "Não é proporcional."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Proporção",
+        "cabecalho": [
+          "Coef. x",
+          "Coef. y",
+          "Termo ind."
+        ],
+        "linhas": [
+          [
+            "1",
+            "2",
+            "5"
+          ],
+          [
+            "2",
+            "k",
+            "10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q083",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um caixa há notas de R$ 5 e R$ 10, totalizando 14 notas e R$ 100. Quantas notas de <strong>R$ 10</strong> há?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "8 é o número de notas de R$ 5."
+      }
+    ],
+    "explicacao_acerto": "Exato! c + d = 14 e 5c + 10d = 100 → 5d = 30 → d = 6.",
+    "explicacao_erro": "Divida a segunda equação por 5: c + 2d = 20 e subtraia c + d = 14.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Notas",
+        "cabecalho": [
+          "Nota",
+          "Qtd",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "R$ 5",
+            "c",
+            "5c"
+          ],
+          [
+            "R$ 10",
+            "d",
+            "10d"
+          ],
+          [
+            "Total",
+            "14",
+            "100"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.3_q084",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Duas retas se cruzam em <strong>(x, y)</strong> com <strong>x + y = 7</strong> e <strong>2x − y = 5</strong>. Qual é a área do triângulo formado por esse ponto e os pontos (0, 0) e (4, 0)?",
+    "alternativas": [
+      "10",
+      "8",
+      "6",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! 3x = 12 → x = 4 e y = 3. Área = (4 × 3)/2 = 6.",
+    "explicacao_erro": "Resolva o sistema para achar y (altura) e use base 4.",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de dividir por 2 ou usou altura errada.",
+      "A": "10 não confere: altura é y = 3.",
+      "D": "12 é base × altura sem dividir por 2."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          6
+        ],
+        "y": [
+          -1,
+          5
+        ],
+        "poligonos": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "rotulo": "T"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -1,
+            "b": 7
+          },
+          {
+            "a": 2,
+            "b": -5
+          }
+        ]
+      }
+    }
   }
 ]

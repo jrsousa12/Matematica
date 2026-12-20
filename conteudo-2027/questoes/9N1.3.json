@@ -378,5 +378,1367 @@
     "correta": false,
     "explicacao_acerto": "Correto! A afirmação é falsa: por exemplo, √2 + (−√2) = 0, que é racional.",
     "explicacao_erro": "A afirmação é falsa. Contraexemplo: (3 + √2) + (3 − √2) = 6, que é racional."
+  },
+  {
+    "id": "9N1.3_q051",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe a tabela com medições feitas por alunos. Qual medição corresponde a um número irracional?",
+    "alternativas": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! √2 não tem raiz exata e é irracional.",
+    "explicacao_erro": "Apenas √2 (medição C) é decimal infinito não periódico, portanto irracional.",
+    "explicacao_alternativas": {
+      "A": "0,75 é decimal exato, logo racional.",
+      "B": "2/5 é fração de inteiros, logo racional.",
+      "D": "√9 = 3, que é inteiro e racional."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Medições",
+        "cabecalho": [
+          "Aluno",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "A",
+            "0,75"
+          ],
+          [
+            "B",
+            "2/5"
+          ],
+          [
+            "C",
+            "√2"
+          ],
+          [
+            "D",
+            "√9"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q052",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta numérica, o ponto P representa um número irracional entre 1 e 2. Qual número pode ser P?",
+    "alternativas": [
+      "1,5",
+      "√2",
+      "√4",
+      "1,25"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! √2 ≈ 1,414... é irracional e está entre 1 e 2.",
+    "explicacao_erro": "Entre as opções, somente √2 é irracional e fica entre 1 e 2.",
+    "explicacao_alternativas": {
+      "A": "1,5 = 3/2 é racional.",
+      "C": "√4 = 2, que é inteiro.",
+      "D": "1,25 = 5/4 é racional."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 3,
+        "passo": 1,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": 1.41,
+            "rotulo": "P"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q053",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A malha mostra um quadrado de lado 1. Qual é a natureza da medida da diagonal desse quadrado (√2)?",
+    "alternativas": [
+      "Natural",
+      "Inteira",
+      "Irracional",
+      "Racional"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A diagonal do quadrado de lado 1 mede √2, um número irracional.",
+    "explicacao_erro": "Como 2 não é quadrado perfeito, √2 é irracional.",
+    "explicacao_alternativas": {
+      "A": "√2 não é um número inteiro positivo.",
+      "B": "√2 ≈ 1,414... não é inteiro.",
+      "D": "√2 não pode ser escrita como fração de inteiros."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 3,
+        "linhas": 2,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "rotulo": "Q"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q054",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe o gráfico de setores com tipos de números listados em um cartaz. Qual porcentagem corresponde aos irracionais?",
+    "alternativas": [
+      "70%",
+      "30%",
+      "50%",
+      "20%"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O setor de irracionais corresponde a 20% do total.",
+    "explicacao_erro": "Lendo diretamente no gráfico, o grupo Irracionais ocupa 20%.",
+    "explicacao_alternativas": {
+      "B": "30% refere-se aos inteiros.",
+      "C": "50% refere-se aos fracionários.",
+      "A": "70% soma dois grupos racionais."
+    },
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Números no cartaz",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Frac.",
+            "valor": 50
+          },
+          {
+            "rotulo": "Int.",
+            "valor": 30
+          },
+          {
+            "rotulo": "Irrac.",
+            "valor": 20
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q055",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta numérica, o ponto A está próximo de 3,14 e representa uma constante irracional famosa. Que número é esse?",
+    "alternativas": [
+      "π",
+      "3,14",
+      "22/7",
+      "√9"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O número π ≈ 3,14159... é irracional.",
+    "explicacao_erro": "A constante irracional próxima de 3,14 é π (pi).",
+    "explicacao_alternativas": {
+      "B": "3,14 é apenas uma aproximação racional.",
+      "C": "22/7 é uma fração racional.",
+      "D": "√9 não confere: √9 = 3."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 2,
+        "fim": 4,
+        "passo": 1,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": 3.14,
+            "rotulo": "A"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q056",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela mostra 4 raízes quadradas. Quantas delas representam números racionais?",
+    "alternativas": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! √4 = 2, √16 = 4 e √25 = 5 são racionais (3 no total).",
+    "explicacao_erro": "Apenas √10 é irracional; as outras 3 são exatas.",
+    "explicacao_alternativas": {
+      "A": "√4, √16 e √25 são todas racionais.",
+      "C": "São três raízes exatas.",
+      "D": "√10 não tem raiz exata."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Raízes quadradas",
+        "cabecalho": [
+          "Item",
+          "Raiz"
+        ],
+        "linhas": [
+          [
+            "1",
+            "√4"
+          ],
+          [
+            "2",
+            "√10"
+          ],
+          [
+            "3",
+            "√16"
+          ],
+          [
+            "4",
+            "√25"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q057",
+    "habilidade": "9N1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o único número inteiro positivo entre 1 e 4 cujo valor da raiz quadrada aparece pintado na barra (metade de 2 inteiros)?",
+    "resposta": "1",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Leu 2 em vez de calcular a fração 1/2."
+      }
+    ],
+    "explicacao_acerto": "Correto! A parte pintada é 1 parte de 2.",
+    "explicacao_erro": "A barra mostra 1 parte pintada (metade), e √1 = 1 é racional.",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 2,
+        "pintadas": 1
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q058",
+    "habilidade": "9N1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A fração representada na figura (3 partes de 4) é um número racional.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Toda fração de inteiros com denominador diferente de zero é racional.",
+    "explicacao_erro": "3/4 = 0,75 é um número racional.",
+    "figura": {
+      "molde": "fracao_pizza",
+      "dados": {
+        "partes": 4,
+        "pintadas": 3
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q059",
+    "habilidade": "9N1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O número destacado em vermelho na tabela (√7) é um número racional.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Como 7 não é quadrado perfeito, √7 é irracional.",
+    "explicacao_erro": "√7 tem representação decimal infinita e não periódica, logo é irracional.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Classificação",
+        "cabecalho": [
+          "Letra",
+          "Número"
+        ],
+        "linhas": [
+          [
+            "X",
+            "0,5"
+          ],
+          [
+            "Y",
+            "√7"
+          ],
+          [
+            "Z",
+            "−3"
+          ]
+        ],
+        "destacarLinha": 1
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q060",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de colunas mostra quantos números racionais cada equipe encontrou. Qual equipe encontrou mais racionais?",
+    "alternativas": [
+      "Equipe A",
+      "Equipe B",
+      "Equipe D",
+      "Equipe C"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A Equipe D encontrou 9 números racionais.",
+    "explicacao_erro": "A maior coluna pertence à Equipe D (9).",
+    "explicacao_alternativas": {
+      "A": "Equipe A encontrou 6.",
+      "B": "Equipe B encontrou 4.",
+      "D": "Equipe C encontrou 7."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Racionais encontrados",
+        "categorias": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              6,
+              4,
+              7,
+              9
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q061",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual dos números abaixo é racional?",
+    "alternativas": [
+      "√3",
+      "√5",
+      "π",
+      "0,333..."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Toda dízima periódica (0,333... = 1/3) é racional.",
+    "explicacao_erro": "0,333... pode ser escrita como fração (1/3), logo é racional.",
+    "explicacao_alternativas": {
+      "A": "√3 não confere: √3 é irracional.",
+      "B": "√5 não confere: √5 é irracional.",
+      "C": "π não confere: π é irracional."
+    }
+  },
+  {
+    "id": "9N1.3_q062",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual alternativa contém um número irracional?",
+    "alternativas": [
+      "√11",
+      "√36",
+      "1,75",
+      "−8"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 11 não é quadrado perfeito, logo √11 é irracional.",
+    "explicacao_erro": "Somente √11 não é racional.",
+    "explicacao_alternativas": {
+      "D": "−8 é inteiro (racional).",
+      "B": "√36 = 6 (racional).",
+      "C": "1,75 = 7/4 (racional)."
+    }
+  },
+  {
+    "id": "9N1.3_q063",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Todo número natural é também um número:",
+    "alternativas": [
+      "irracional",
+      "racional",
+      "não real",
+      "dízima infinita não periódica"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Todo natural pode ser escrito como fração de denominador 1.",
+    "explicacao_erro": "O conjunto dos naturais está contido nos inteiros e nos racionais.",
+    "explicacao_alternativas": {
+      "A": "Naturais não são irracionais.",
+      "C": "Naturais pertencem aos reais.",
+      "D": "Naturais são exatos."
+    }
+  },
+  {
+    "id": "9N1.3_q064",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das raízes abaixo resulta em um número racional?",
+    "alternativas": [
+      "√2",
+      "√6",
+      "√49",
+      "√8"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! √49 = 7, que é inteiro e racional.",
+    "explicacao_erro": "49 é quadrado perfeito (7 × 7 = 49).",
+    "explicacao_alternativas": {
+      "A": "√2 não confere: √2 é irracional.",
+      "B": "√6 não confere: √6 é irracional.",
+      "D": "√8 não confere: √8 é irracional."
+    }
+  },
+  {
+    "id": "9N1.3_q065",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ciclista percorreu <span class=\"frac\"><span>5</span><span>2</span></span> km. Esse valor pertence ao conjunto dos números:",
+    "alternativas": [
+      "apenas naturais",
+      "apenas inteiros negativos",
+      "irracionais",
+      "racionais"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 5/2 = 2,5 é um número racional.",
+    "explicacao_erro": "Qualquer razão entre inteiros (com denominador ≠ 0) é racional.",
+    "explicacao_alternativas": {
+      "A": "5/2 = 2,5 não é natural.",
+      "C": "5/2 é fração exata.",
+      "B": "É positivo e não inteiro."
+    }
+  },
+  {
+    "id": "9N1.3_q066",
+    "habilidade": "9N1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de √64?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "32",
+        "motivo": "Dividiu 64 por 2 em vez de extrair a raiz."
+      }
+    ],
+    "explicacao_acerto": "Correto! 8 × 8 = 64.",
+    "explicacao_erro": "√64 = 8, um número natural e racional."
+  },
+  {
+    "id": "9N1.3_q067",
+    "habilidade": "9N1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a forma decimal de <span class=\"frac\"><span>3</span><span>4</span></span>? Use vírgula.",
+    "resposta": "0,75",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "0,34",
+        "motivo": "Juntou os algarismos sem dividir."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 ÷ 4 = 0,75.",
+    "explicacao_erro": "Dividindo 3 por 4 obtemos 0,75 (decimal exato, racional)."
+  },
+  {
+    "id": "9N1.3_q068",
+    "habilidade": "9N1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O número 0,123456789... (sem período que se repete) é um número racional.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Sem repetição periódica e infinito, é irracional.",
+    "explicacao_erro": "Dízimas infinitas não periódicas são irracionais."
+  },
+  {
+    "id": "9N1.3_q069",
+    "habilidade": "9N1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A dízima periódica 0,777... é um número racional.",
+    "correta": true,
+    "explicacao_acerto": "Correto! 0,777... = 7/9, logo é racional.",
+    "explicacao_erro": "Toda dízima periódica pode ser escrita como fração (7/9)."
+  },
+  {
+    "id": "9N1.3_q070",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o menor número quadrado perfeito maior que 20?",
+    "alternativas": [
+      "25",
+      "24",
+      "21",
+      "36"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 5² = 25, e √25 = 5 é racional.",
+    "explicacao_erro": "O próximo quadrado perfeito após 16 (4²) é 25 (5²).",
+    "explicacao_alternativas": {
+      "C": "21 não confere: √21 não é exata.",
+      "B": "24 não confere: √24 não é exata.",
+      "D": "36 é maior que 25."
+    }
+  },
+  {
+    "id": "9N1.3_q071",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta numérica, o ponto B indica √5. Entre quais dois inteiros consecutivos √5 está localizado?",
+    "alternativas": [
+      "1 e 2",
+      "2 e 3",
+      "3 e 4",
+      "4 e 5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Como 4 < 5 < 9, temos 2 < √5 < 3.",
+    "explicacao_erro": "√4 = 2 e √9 = 3, logo √5 ≈ 2,236 está entre 2 e 3.",
+    "explicacao_alternativas": {
+      "A": "2² = 4 < 5, então √5 > 2.",
+      "C": "3² = 9 > 5, então √5 < 3.",
+      "D": "4 e 5 não confere: 4² = 16 > 5."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 4,
+        "passo": 1,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": 2.24,
+            "rotulo": "B"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q072",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe a tabela com quatro números. Qual par é formado apenas por números irracionais?",
+    "alternativas": [
+      "A e B",
+      "B e D",
+      "A e C",
+      "C e D"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A (√3) e C (π) são ambos irracionais.",
+    "explicacao_erro": "Apenas √3 e π não podem ser escritos como fração de inteiros.",
+    "explicacao_alternativas": {
+      "A": "B = √16 = 4 é racional.",
+      "B": "B e D são ambos racionais.",
+      "D": "D = 0,666... é racional."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Lista",
+        "cabecalho": [
+          "Cod",
+          "Número"
+        ],
+        "linhas": [
+          [
+            "A",
+            "√3"
+          ],
+          [
+            "B",
+            "√16"
+          ],
+          [
+            "C",
+            "π"
+          ],
+          [
+            "D",
+            "0,666..."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q073",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha, o retângulo R tem lados 2 e 3. A medida da sua diagonal é √13. Esse valor está mais próximo de qual número inteiro?",
+    "alternativas": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 4² = 16 está a 3 de 13, enquanto 3² = 9 está a 4. Logo √13 ≈ 3,61 é mais próximo de 4.",
+    "explicacao_erro": "Como √13 ≈ 3,61, o inteiro mais próximo é 4.",
+    "explicacao_alternativas": {
+      "A": "3² = 9 (distância 4 de 13).",
+      "C": "5² = 25 (muito longe).",
+      "B": "6 não confere: 6² = 36."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 5,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "rotulo": "R"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q074",
+    "habilidade": "9N1.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a parte inteira (inteiro imediatamente menor) do número irracional √18 marcado na reta?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "Usou o inteiro maior (√25 = 5)."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4² = 16 < 18 < 25 = 5², então √18 ≈ 4,24.",
+    "explicacao_erro": "Como 16 < 18 < 25, a parte inteira de √18 é 4.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 3,
+        "fim": 6,
+        "passo": 1,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": 4.24,
+            "rotulo": "K"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q075",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um professor montou o gráfico de colunas com o número de acertos ao classificar racionais e irracionais. Qual foi a diferença entre a maior e a menor pontuação?",
+    "alternativas": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Maior = 9 (Turma B) e menor = 5 (Turma C); 9 − 5 = 4.",
+    "explicacao_erro": "Subtraímos a menor barra (5) da maior barra (9): 4.",
+    "explicacao_alternativas": {
+      "B": "9 − 6 = 3, mas a menor é 5.",
+      "C": "10 − 5 = 5, mas a maior é 9.",
+      "D": "Erro de subtração."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Acertos",
+        "categorias": [
+          "Turma A",
+          "Turma B",
+          "Turma C"
+        ],
+        "series": [
+          {
+            "nome": "Pts",
+            "valores": [
+              7,
+              9,
+              5
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q076",
+    "habilidade": "9N1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma √4 + √1, representada no ponto da reta em 3, é um número irracional.",
+    "correta": false,
+    "explicacao_acerto": "Correto! √4 + √1 = 2 + 1 = 3, que é natural e racional.",
+    "explicacao_erro": "Ambas as raízes são exatas, logo a soma (3) é racional.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 4,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 3,
+            "rotulo": "S"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q077",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela mostra 4 operações com raízes. Qual delas resulta em um número racional?",
+    "alternativas": [
+      "√2 + √2",
+      "√2 × √8",
+      "√3 × √2",
+      "√5 + √5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! √2 × √8 = √16 = 4, que é racional.",
+    "explicacao_erro": "Multiplicando os radicandos: 2 × 8 = 16 e √16 = 4.",
+    "explicacao_alternativas": {
+      "A": "√2 + √2 não confere: 2√2 é irracional.",
+      "C": "√3 × √2 não confere: √6 é irracional.",
+      "D": "√5 + √5 não confere: 2√5 é irracional."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Operações",
+        "cabecalho": [
+          "Item",
+          "Expressão"
+        ],
+        "linhas": [
+          [
+            "1",
+            "√2 + √2"
+          ],
+          [
+            "2",
+            "√2 × √8"
+          ],
+          [
+            "3",
+            "√3 × √2"
+          ],
+          [
+            "4",
+            "√5 + √5"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q078",
+    "habilidade": "9N1.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um teste com 20 itens (tabela), quantos itens do total correspondem a números irracionais se eles são 25%?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Dividiu 20 por 5 em vez de 4."
+      }
+    ],
+    "explicacao_acerto": "Correto! 25% de 20 = 20 ÷ 4 = 5 itens.",
+    "explicacao_erro": "25% equivale a 1/4; 1/4 de 20 é 5.",
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Itens do teste",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Racionais",
+            "valor": 75
+          },
+          {
+            "rotulo": "Irracionais",
+            "valor": 25
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q079",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta, o ponto M representa −√10. Qual das afirmações é verdadeira?",
+    "alternativas": [
+      "M está em −5",
+      "M está entre −3 e −2",
+      "M está entre −4 e −3",
+      "M é racional"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Como 3 < √10 < 4, multiplicando por −1 temos −4 < −√10 < −3.",
+    "explicacao_erro": "√10 ≈ 3,16, logo −√10 ≈ −3,16 está entre −4 e −3.",
+    "explicacao_alternativas": {
+      "B": "3² = 9 < 10, então −√10 < −3.",
+      "A": "M está em −5 não confere: 5² = 25 ≠ 10.",
+      "D": "10 não é quadrado perfeito."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -5,
+        "fim": -1,
+        "passo": 1,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": -3.16,
+            "rotulo": "M"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q080",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha de lado unitário, o quadrado A tem área 5. Qual afirmação sobre o lado L = √5 desse quadrado é correta?",
+    "alternativas": [
+      "L é exatamente 2,5",
+      "L é racional entre 2 e 3",
+      "L é irracional entre 2,4 e 2,5",
+      "L é irracional entre 2,2 e 2,3"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 2,2² = 4,84 e 2,3² = 5,29, então 2,2 < √5 < 2,3.",
+    "explicacao_erro": "Como 4,84 < 5 < 5,29, √5 é irracional e fica entre 2,2 e 2,3.",
+    "explicacao_alternativas": {
+      "A": "L é exatamente 2,5 não confere: 2,5² = 6,25 ≠ 5.",
+      "B": "5 não é quadrado perfeito.",
+      "C": "L é irracional entre 2,4 e 2,5 não confere: 2,4² = 5,76 > 5."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 4,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "rotulo": "A"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q081",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe a tabela de aproximações sucessivas de √10. Qual aproximação com 1 casa decimal está mais próxima de √10?",
+    "alternativas": [
+      "3,2",
+      "3,1",
+      "3,0",
+      "3,3"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 3,2² = 10,24 tem erro de apenas 0,24, menor que 0,39 de 3,1².",
+    "explicacao_erro": "Comparando os erros: |10 − 9,61| = 0,39 e |10 − 10,24| = 0,24; logo 3,2 é mais próxima.",
+    "explicacao_alternativas": {
+      "C": "3,0² = 9,00 (erro 1,00).",
+      "B": "3,1² = 9,61 (erro 0,39).",
+      "D": "3,3² = 10,89 (erro 0,89)."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aproximações",
+        "cabecalho": [
+          "x",
+          "x²"
+        ],
+        "linhas": [
+          [
+            "3,1",
+            "9,61"
+          ],
+          [
+            "3,2",
+            "10,24"
+          ],
+          [
+            "3,3",
+            "10,89"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q082",
+    "habilidade": "9N1.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o menor número natural n maior que 1 que torna o produto √3 × √n (comparado na reta) um número racional inteiro?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Escolheu um quadrado perfeito em vez do menor n que completa o par."
+      }
+    ],
+    "explicacao_acerto": "Correto! √3 × √3 = √9 = 3.",
+    "explicacao_erro": "O menor n > 1 para formar quadrado perfeito com 3 é 3 (pois 3 × 3 = 9).",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 4,
+        "passo": 1,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": 1.73,
+            "rotulo": "√3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q083",
+    "habilidade": "9N1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela mostra 4 números reais. Ordenando do menor para o maior, qual é o segundo número da sequência?",
+    "alternativas": [
+      "−√5",
+      "−2",
+      "√2",
+      "1,5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Ordem crescente: −√5 (≈ −2,24) < −2 < √2 (≈ 1,41) < 1,5.",
+    "explicacao_erro": "Como √5 > 2, temos −√5 < −2; assim o 2º número é −2.",
+    "explicacao_alternativas": {
+      "A": "−√5 ≈ −2,24 é o menor (1º).",
+      "C": "√2 não confere: √2 ≈ 1,41 é o 3º.",
+      "D": "1,5 é o maior (4º)."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Ordenação",
+        "cabecalho": [
+          "Item",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "P",
+            "√2"
+          ],
+          [
+            "Q",
+            "−2"
+          ],
+          [
+            "R",
+            "1,5"
+          ],
+          [
+            "S",
+            "−√5"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q084",
+    "habilidade": "9N1.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pista circular tem raio 1 m e comprimento C = 2π. Usando a aproximação π ≈ 3,14 mostrada no gráfico de referência, qual é o comprimento em metros?",
+    "resposta": "6,28",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "3,14",
+        "motivo": "Esqueceu de multiplicar por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! C = 2 × 3,14 = 6,28 m.",
+    "explicacao_erro": "Como C = 2π e r = 1, temos C ≈ 2 × 3,14 = 6,28 m.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 5,
+        "fim": 7,
+        "passo": 1,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": 6.28,
+            "rotulo": "C"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.3_q085",
+    "habilidade": "9N1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O produto de dois números irracionais distintos sempre resulta em um número irracional (como ilustrado por √2 e √8 na tabela).",
+    "correta": false,
+    "explicacao_acerto": "Correto! Contraexemplo: √2 × √8 = √16 = 4, que é racional.",
+    "explicacao_erro": "Existem pares de irracionais cujo produto é racional, como √2 × √8 = 4.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Contraexemplo",
+        "cabecalho": [
+          "a",
+          "b",
+          "a × b"
+        ],
+        "linhas": [
+          [
+            "√2",
+            "√8",
+            "√16 = 4"
+          ]
+        ]
+      }
+    }
   }
 ]

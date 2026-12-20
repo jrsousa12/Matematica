@@ -403,5 +403,1146 @@
       "C": "x² + x + 12 = 0 tem Δ < 0 (sem raízes reais).",
       "D": "Soma e produto incorretos."
     }
+  },
+  {
+    "id": "9A1.6_q051",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno quadrado de lado <strong>x</strong> tem área de 49 m². Qual equação representa essa situação?",
+    "alternativas": [
+      "x² = 49",
+      "4x = 49",
+      "2x = 49",
+      "x² + x = 49"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A área do quadrado de lado x é x × x = x², logo x² = 49.",
+    "explicacao_erro": "Lembre: área do quadrado = lado × lado.",
+    "explicacao_alternativas": {
+      "B": "4x é o perímetro, não a área.",
+      "C": "2x não representa a área do quadrado.",
+      "D": "Área do quadrado é apenas x²."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 7,
+        "altura": 7,
+        "rotuloBase": "x",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q052",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na equação <strong>3x² − 5x + 2 = 0</strong>, quais são os coeficientes <strong>a, b e c</strong>?",
+    "alternativas": [
+      "a = 3, b = 5, c = 2",
+      "a = 3, b = −5, c = 2",
+      "a = −5, b = 3, c = 2",
+      "a = 3, b = 2, c = −5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Exato! a = 3 (junto de x²), b = −5 (junto de x) e c = 2 (termo independente).",
+    "explicacao_erro": "Observe os sinais que acompanham x², x e o número isolado.",
+    "explicacao_alternativas": {
+      "A": "Esqueceu o sinal negativo de b.",
+      "C": "a multiplica x², não x.",
+      "D": "a = 3, b = 2, c = −5 não confere: inverteu b e c."
+    }
+  },
+  {
+    "id": "9A1.6_q053",
+    "habilidade": "9A1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A equação <strong>0x² + 4x − 8 = 0</strong> é uma equação do 2º grau.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Como a = 0, o termo x² some e a equação é do 1º grau.",
+    "explicacao_erro": "Para ser do 2º grau, o coeficiente a precisa ser diferente de 0."
+  },
+  {
+    "id": "9A1.6_q054",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na equação <strong>x² − 7x + 12 = 0</strong>, qual é o valor do coeficiente <strong>a</strong>?",
+    "resposta": "1",
+    "erros_previstos": [
+      {
+        "resposta": "0",
+        "motivo": "Quando não aparece número na frente de x², o coeficiente é 1."
+      },
+      {
+        "resposta": "-7",
+        "motivo": "−7 é o coeficiente b."
+      }
+    ],
+    "explicacao_acerto": "Isso! x² equivale a 1·x², então a = 1.",
+    "explicacao_erro": "Quando o coeficiente não está escrito, ele vale 1.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Coeficientes",
+        "cabecalho": [
+          "Termo",
+          "Coeficiente"
+        ],
+        "linhas": [
+          [
+            "x²",
+            "a = ?"
+          ],
+          [
+            "−7x",
+            "b = −7"
+          ],
+          [
+            "+12",
+            "c = 12"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q055",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem base <strong>x + 2</strong> e altura <strong>x</strong>, com área igual a 24 cm². Qual equação modela a área?",
+    "alternativas": [
+      "x + (x + 2) = 24",
+      "2x + 2 = 24",
+      "x(x + 2) = 24",
+      "x² + 2 = 24"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Certo! Área = base × altura = x(x + 2) = 24.",
+    "explicacao_erro": "Multiplique a base pela altura para obter a área.",
+    "explicacao_alternativas": {
+      "B": "Isso é metade do perímetro.",
+      "A": "Isso soma base e altura em vez de multiplicar.",
+      "D": "Faltou multiplicar x por 2 na distributiva."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 4,
+        "rotuloBase": "x + 2",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q056",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Escrevendo <strong>x² = 16</strong> na forma geral <strong>ax² + bx + c = 0</strong> (com a = 1), qual é o valor de <strong>c</strong>?",
+    "resposta": "-16",
+    "erros_previstos": [
+      {
+        "resposta": "16",
+        "motivo": "Ao passar 16 para o primeiro membro, o sinal muda."
+      },
+      {
+        "resposta": "0",
+        "motivo": "0 é o valor de b, pois não há termo em x."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! x² − 16 = 0, então c = −16.",
+    "explicacao_erro": "Passe o 16 para o lado esquerdo subtraindo."
+  },
+  {
+    "id": "9A1.6_q057",
+    "habilidade": "9A1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A equação <strong>2x² − 10 = 0</strong> é chamada de equação do 2º grau <strong>incompleta</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Como falta o termo em x (b = 0), ela é incompleta.",
+    "explicacao_erro": "Equações com b = 0 ou c = 0 são incompletas."
+  },
+  {
+    "id": "9A1.6_q058",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual frase corresponde à equação <strong>x² − 3x = 0</strong>?",
+    "alternativas": [
+      "O triplo do quadrado de um número é zero.",
+      "O dobro de um número menos 3 é zero.",
+      "A soma de um número com o seu quadrado é 3.",
+      "O quadrado de um número menos o seu triplo é igual a zero."
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Exato! x² é o quadrado e 3x é o triplo do número.",
+    "explicacao_erro": "Traduza x² como \"quadrado\" e −3x como \"menos o triplo\".",
+    "explicacao_alternativas": {
+      "B": "Isso seria 2x − 3 = 0.",
+      "C": "Isso seria x + x² = 3.",
+      "A": "Isso seria 3x² = 0."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Tradução algébrica",
+        "cabecalho": [
+          "Expressão",
+          "Termo"
+        ],
+        "linhas": [
+          [
+            "x²",
+            "quadrado de x"
+          ],
+          [
+            "−3x",
+            "menos o triplo de x"
+          ],
+          [
+            "= 0",
+            "igual a zero"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q059",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na equação <strong>5x² + 9x = 0</strong>, qual é o valor do termo independente <strong>c</strong>?",
+    "resposta": "0",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "9 é o coeficiente b."
+      },
+      {
+        "resposta": "5",
+        "motivo": "5 é o coeficiente a."
+      }
+    ],
+    "explicacao_acerto": "Certo! Não há termo sem x, logo c = 0.",
+    "explicacao_erro": "O termo c é o número que não multiplica x."
+  },
+  {
+    "id": "9A1.6_q060",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O produto de um número natural <strong>x</strong> pelo seu sucessor é 30. Qual equação representa isso?",
+    "alternativas": [
+      "x(x + 1) = 30",
+      "x + (x + 1) = 30",
+      "x² + 1 = 30",
+      "2x + 1 = 30"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! Sucessor é x + 1; o produto é x(x + 1) = 30.",
+    "explicacao_erro": "Escreva o sucessor como (x + 1) e multiplique por x.",
+    "explicacao_alternativas": {
+      "B": "Isso é a soma, não o produto.",
+      "C": "Faltou o termo x na distributiva.",
+      "D": "Isso não envolve multiplicação entre x e x + 1."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Números consecutivos",
+        "cabecalho": [
+          "Número",
+          "Expressão"
+        ],
+        "linhas": [
+          [
+            "Primeiro",
+            "x"
+          ],
+          [
+            "Sucessor",
+            "x + 1"
+          ],
+          [
+            "Produto",
+            "30"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q061",
+    "habilidade": "9A1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na equação <strong>x² + 6x = 0</strong>, os coeficientes são a = 1, b = 6 e c = 0.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! a acompanha x², b acompanha x e c não aparece (logo é 0).",
+    "explicacao_erro": "Compare com ax² + bx + c = 0."
+  },
+  {
+    "id": "9A1.6_q062",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadrado de lado <strong>x</strong> teve sua área dobrada e chegou a 72 m². Qual equação traduz o problema?",
+    "alternativas": [
+      "x² = 72",
+      "2x² = 72",
+      "4x² = 72",
+      "(2x)² = 72"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Dobrar a área x² dá 2x² = 72.",
+    "explicacao_erro": "Área original é x²; o dobro dela é 2x².",
+    "explicacao_alternativas": {
+      "A": "Faltou dobrar a área.",
+      "C": "4x² seria o quádruplo da área.",
+      "D": "(2x)² = 4x² é dobrar o lado, não a área."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 6,
+        "rotuloBase": "x",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q063",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma <strong>a + b + c</strong> dos coeficientes da equação <strong>x² + 4x − 2 = 0</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Esqueceu o sinal negativo de c."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Esqueceu que a = 1."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 1 + 4 + (−2) = 3.",
+    "explicacao_erro": "A resposta correta é 3 (1 + 4 + (−2) = 3)."
+  },
+  {
+    "id": "9A1.6_q064",
+    "habilidade": "9A1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A equação <strong>(x + 1)² = 9</strong> é uma equação do 2º grau.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Desenvolvendo, obtemos x² + 2x − 8 = 0.",
+    "explicacao_erro": "Expanda (x + 1)² = x² + 2x + 1.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 3,
+        "altura": 3,
+        "rotuloBase": "x + 1",
+        "rotuloAltura": "x + 1"
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q065",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Expandindo <strong>x(x − 5) = 6</strong> e igualando a zero, obtemos:",
+    "alternativas": [
+      "x² + 5x − 6 = 0",
+      "x² − 5x + 6 = 0",
+      "x² − 5x − 6 = 0",
+      "2x − 5 = 6"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! x² − 5x = 6 → x² − 5x − 6 = 0.",
+    "explicacao_erro": "Aplique a distributiva e passe 6 para o lado esquerdo.",
+    "explicacao_alternativas": {
+      "B": "Ao passar 6 para a esquerda, ele vira −6.",
+      "A": "O termo x·(−5) é −5x.",
+      "D": "2x − 5 = 6 não confere: x·x é x², não 2x."
+    }
+  },
+  {
+    "id": "9A1.6_q066",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em <strong>−x² + 5x − 4 = 0</strong>, qual é o valor de <strong>b</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "-1",
+        "motivo": "−1 é o coeficiente a."
+      },
+      {
+        "resposta": "-4",
+        "motivo": "−4 é o coeficiente c."
+      }
+    ],
+    "explicacao_acerto": "Certo! b é o número que multiplica x, logo b = 5.",
+    "explicacao_erro": "Identifique o coeficiente do termo em x.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Identificação",
+        "cabecalho": [
+          "a",
+          "b",
+          "c"
+        ],
+        "linhas": [
+          [
+            "−1",
+            "?",
+            "−4"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q067",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das equações abaixo tem <strong>a = 2, b = 0 e c = −18</strong>?",
+    "alternativas": [
+      "2x² − 18x = 0",
+      "x² + 2x − 18 = 0",
+      "2x − 18 = 0",
+      "2x² − 18 = 0"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Isso! Substituindo em ax² + bx + c = 0 temos 2x² − 18 = 0.",
+    "explicacao_erro": "Substitua a, b e c diretamente na forma geral.",
+    "explicacao_alternativas": {
+      "A": "Nessa, b = −18 e c = 0.",
+      "C": "Essa é do 1º grau.",
+      "B": "Nessa, a = 1 e b = 2."
+    }
+  },
+  {
+    "id": "9A1.6_q068",
+    "habilidade": "9A1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A área de um triângulo retângulo de base x e altura x é <strong>x²/2</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Área do triângulo = (base × altura)/2 = x²/2.",
+    "explicacao_erro": "Lembre da fórmula da área do triângulo.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          5,
+          5,
+          7.07
+        ],
+        "reto": "B",
+        "rotulosLados": [
+          "x",
+          "x",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q069",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o grau da equação <strong>x³ − x² + 2 = 0</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "O maior expoente de x é 3, não 2."
+      }
+    ],
+    "explicacao_acerto": "Exato! O maior expoente é 3, então não é do 2º grau.",
+    "explicacao_erro": "Observe o maior expoente da incógnita x."
+  },
+  {
+    "id": "9A1.6_q070",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um jardim quadrado de lado <strong>x</strong> ganha uma faixa lateral de 3 m, virando um retângulo de área 54 m². Qual equação na forma geral representa isso?",
+    "alternativas": [
+      "x² − 3x − 54 = 0",
+      "x² + 3x − 54 = 0",
+      "x² + 3x + 54 = 0",
+      "x² + 9 = 54"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! x(x + 3) = 54 → x² + 3x − 54 = 0.",
+    "explicacao_erro": "Multiplique a nova base (x + 3) pela altura x.",
+    "explicacao_alternativas": {
+      "A": "A faixa foi adicionada (+3), não retirada.",
+      "C": "Passando 54 para a esquerda, fica −54.",
+      "D": "Faltou o produto 3·x."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 9,
+        "altura": 6,
+        "rotuloBase": "x + 3",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q071",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Colocando <strong>(x + 2)(x + 3) = 20</strong> na forma <strong>x² + bx + c = 0</strong>, qual é o valor de <strong>c</strong>?",
+    "resposta": "-14",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Esqueceu de subtrair 20."
+      },
+      {
+        "resposta": "14",
+        "motivo": "Sinal invertido: 6 − 20 = −14."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! x² + 5x + 6 = 20 → x² + 5x − 14 = 0, logo c = −14.",
+    "explicacao_erro": "Desenvolva o produto e subtraia 20 de 6.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 5,
+        "altura": 4,
+        "rotuloBase": "x + 3",
+        "rotuloAltura": "x + 2"
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q072",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma de dois números é 10 e o produto deles é 21. Chamando um deles de <strong>x</strong>, qual equação determina x?",
+    "alternativas": [
+      "x² − 21x + 10 = 0",
+      "x² + 10x + 21 = 0",
+      "x² − 10x + 21 = 0",
+      "x² − 10x − 21 = 0"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! O outro número é 10 − x; logo x(10 − x) = 21 → x² − 10x + 21 = 0.",
+    "explicacao_erro": "Escreva o segundo número como 10 − x e multiplique por x.",
+    "explicacao_alternativas": {
+      "B": "x(10 − x) = 21 → −x² + 10x − 21 = 0 → x² − 10x + 21 = 0.",
+      "A": "Inverteu soma e produto.",
+      "D": "O sinal de 21 é positivo ao multiplicar tudo por −1."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Dois números",
+        "cabecalho": [
+          "Dado",
+          "Expressão"
+        ],
+        "linhas": [
+          [
+            "1º número",
+            "x"
+          ],
+          [
+            "2º número",
+            "10 − x"
+          ],
+          [
+            "Produto",
+            "21"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q073",
+    "habilidade": "9A1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A equação <strong>x(x + 4) = x² + 8</strong> é uma equação do 2º grau.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Os termos x² se cancelam, sobrando 4x = 8 (1º grau).",
+    "explicacao_erro": "Aplique a distributiva e cancele os termos iguais nos dois lados.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Simplificação",
+        "cabecalho": [
+          "Lado esquerdo",
+          "Lado direito"
+        ],
+        "linhas": [
+          [
+            "x² + 4x",
+            "x² + 8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q074",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem base <strong>x + 4</strong>, altura <strong>x</strong> e área <strong>15 cm²</strong>. Na forma <strong>x² + bx + c = 0</strong>, quanto vale <strong>c</strong>?",
+    "resposta": "-30",
+    "erros_previstos": [
+      {
+        "resposta": "-15",
+        "motivo": "Esqueceu de multiplicar a área por 2."
+      },
+      {
+        "resposta": "30",
+        "motivo": "Sinal invertido; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Certo! x(x + 4)/2 = 15 → x(x + 4) = 30 → x² + 4x − 30 = 0.",
+    "explicacao_erro": "Use Área = (b × h)/2 e multiplique os dois lados por 2.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          6,
+          5,
+          7.81
+        ],
+        "reto": "B",
+        "rotulosLados": [
+          "x + 4",
+          "x",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q075",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Passando <strong>2x² + 3 = 5x + 1</strong> para a forma geral, obtemos:",
+    "alternativas": [
+      "2x² − 5x − 2 = 0",
+      "2x² + 5x + 2 = 0",
+      "2x² − 5x + 4 = 0",
+      "2x² − 5x + 2 = 0"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Isso! 2x² − 5x + 3 − 1 = 0 → 2x² − 5x + 2 = 0.",
+    "explicacao_erro": "Traga todos os termos para o lado esquerdo invertendo o sinal.",
+    "explicacao_alternativas": {
+      "B": "5x passa negativo.",
+      "C": "2x² − 5x + 4 = 0 não confere: 3 − 1 = 2, não 4.",
+      "A": "3 − 1 = +2, não −2."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Organização dos termos",
+        "cabecalho": [
+          "a",
+          "b",
+          "c"
+        ],
+        "linhas": [
+          [
+            "2",
+            "−5",
+            "3 − 1"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q076",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na equação <strong>(x − 3)² = 16</strong> expandida na forma <strong>x² + bx + c = 0</strong>, qual é o valor de <strong>b</strong>?",
+    "resposta": "-6",
+    "erros_previstos": [
+      {
+        "resposta": "-3",
+        "motivo": "No produto notável o termo do meio é 2·x·(−3) = −6x."
+      },
+      {
+        "resposta": "6",
+        "motivo": "Sinal positivo errado."
+      }
+    ],
+    "explicacao_acerto": "Exato! (x − 3)² = x² − 6x + 9 = 16 → x² − 6x − 7 = 0, logo b = −6.",
+    "explicacao_erro": "Lembre: (a − b)² = a² − 2ab + b².",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 4,
+        "altura": 4,
+        "rotuloBase": "x − 3",
+        "rotuloAltura": "x − 3"
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q077",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno retangular tem perímetro 20 m e área 24 m². Se um lado é <strong>x</strong>, o outro é <strong>10 − x</strong>. Qual equação determina x?",
+    "alternativas": [
+      "x² − 10x + 24 = 0",
+      "x² − 20x + 24 = 0",
+      "x² + 10x + 24 = 0",
+      "x² − 10x − 24 = 0"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Perfeito! x(10 − x) = 24 → x² − 10x + 24 = 0.",
+    "explicacao_erro": "Multiplique x por (10 − x) e iguale a 24.",
+    "explicacao_alternativas": {
+      "B": "A soma dos dois lados é metade do perímetro (10), não 20.",
+      "C": "Reorganizando x(10 − x) = 24, b fica negativo.",
+      "D": "24 fica positivo quando a = +1."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 4,
+        "rotuloBase": "10 − x",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q078",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma foto quadrada de lado <strong>x</strong> recebe uma moldura de 1 cm em todos os lados, totalizando área de 100 cm². Qual equação representa a área total?",
+    "alternativas": [
+      "(x + 1)² = 100",
+      "(x + 2)² = 100",
+      "x² + 2 = 100",
+      "x² + 4 = 100"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! Cada lado aumenta 1 + 1 = 2 cm, logo (x + 2)² = 100.",
+    "explicacao_erro": "A moldura soma 1 cm em cada ponta do lado.",
+    "explicacao_alternativas": {
+      "A": "A moldura entra nos dois lados (esquerda + direita), somando 2 cm.",
+      "C": "Não considerou a área do quadrado maior.",
+      "D": "Faltou o termo linear 4x."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 10,
+        "altura": 10,
+        "rotuloBase": "x + 2",
+        "rotuloAltura": "x + 2"
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q079",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma dos quadrados de dois inteiros consecutivos é 61. Na forma geral reduzida, qual equação representa o problema?",
+    "alternativas": [
+      "x² + x + 30 = 0",
+      "2x² + 2x − 61 = 0",
+      "x² + x − 30 = 0",
+      "x² − x − 30 = 0"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Excelente! x² + (x + 1)² = 61 → 2x² + 2x − 60 = 0 → x² + x − 30 = 0.",
+    "explicacao_erro": "Expanda (x + 1)², subtraia 61 e simplifique dividindo por 2.",
+    "explicacao_alternativas": {
+      "B": "Faltou somar +1 com −61 (= −60) e dividir por 2.",
+      "A": "O sinal do 30 é negativo.",
+      "D": "O termo em x é positivo (+x)."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Redução",
+        "cabecalho": [
+          "Etapa",
+          "Equação"
+        ],
+        "linhas": [
+          [
+            "Montagem",
+            "x² + (x+1)² = 61"
+          ],
+          [
+            "Expansão",
+            "2x² + 2x + 1 = 61"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q080",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo de catetos <strong>x</strong> e <strong>x + 2</strong> e hipotenusa <strong>10</strong>, na forma <strong>x² + bx + c = 0</strong>, quanto vale <strong>c</strong>?",
+    "resposta": "-48",
+    "erros_previstos": [
+      {
+        "resposta": "-96",
+        "motivo": "Esqueceu de dividir toda a equação por 2."
+      },
+      {
+        "resposta": "48",
+        "motivo": "Sinal invertido; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Brilhante! x² + (x+2)² = 100 → 2x² + 4x − 96 = 0 → x² + 2x − 48 = 0, logo c = −48.",
+    "explicacao_erro": "Use Pitágoras, traga 100 para a esquerda e divida por 2.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 6,
+        "b": 8,
+        "rotulosLados": [
+          "x",
+          "x + 2",
+          "10"
+        ],
+        "semQuadrados": true
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q081",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma caixa aberta será feita recortando quadrados de lado <strong>x</strong> nos cantos de um papelão de 10 × 8 cm. Se a base final tem área 48 cm², qual equação modela a base?",
+    "alternativas": [
+      "80 − 4x² = 48",
+      "(10 − x)(8 − x) = 48",
+      "10x + 8x = 48",
+      "(10 − 2x)(8 − 2x) = 48"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Perfeito! Base restante mede (10 − 2x) por (8 − 2x), logo (10 − 2x)(8 − 2x) = 48.",
+    "explicacao_erro": "Subtraia 2x do comprimento e 2x da largura.",
+    "explicacao_alternativas": {
+      "B": "Cada dimensão perde x de cada lado, ou seja, 2x.",
+      "C": "Não representa a área da base restante.",
+      "A": "Desconsiderou os retângulos retirados ao dobrar."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 10,
+        "altura": 8,
+        "rotuloBase": "10 cm",
+        "rotuloAltura": "8 cm"
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q082",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para qual valor de <strong>m</strong> a equação <strong>(m − 2)x² + 3x − 1 = 0</strong> deixa de ser do 2º grau?",
+    "resposta": "2",
+    "erros_previstos": [
+      {
+        "resposta": "-2",
+        "motivo": "−2 − 2 = −4 ≠ 0; confira a operação pedida no enunciado."
+      },
+      {
+        "resposta": "0",
+        "motivo": "Para m = 0, o coeficiente a fica −2 ≠ 0."
+      }
+    ],
+    "explicacao_acerto": "Exato! Quando m − 2 = 0 (m = 2), o termo x² é anulado.",
+    "explicacao_erro": "Iguale o coeficiente de x² a zero.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Condição do 2º grau",
+        "cabecalho": [
+          "Condição",
+          "Expressão"
+        ],
+        "linhas": [
+          [
+            "Coef. a",
+            "m − 2"
+          ],
+          [
+            "Anular x²",
+            "m − 2 = 0"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.6_q083",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um polígono tem <strong>n(n − 3)/2 = 9</strong> diagonais. Qual equação do 2º grau na forma geral determina <strong>n</strong>?",
+    "alternativas": [
+      "n² − 3n − 18 = 0",
+      "n² − 3n − 9 = 0",
+      "n² + 3n − 18 = 0",
+      "2n² − 3n − 9 = 0"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Muito bem! n(n − 3) = 18 → n² − 3n − 18 = 0.",
+    "explicacao_erro": "Multiplique os dois lados por 2 e passe 18 para a esquerda.",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de multiplicar 9 por 2.",
+      "C": "O termo é −3n, não +3n.",
+      "D": "O 2 multiplica o 9, não o n²."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true,
+        "diagonais": true
+      }
+    }
   }
 ]

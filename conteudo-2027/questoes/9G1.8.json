@@ -403,5 +403,975 @@
       "B": "15° daria AÔB = 55° e AĈB = 35° (55 ≠ 70).",
       "C": "20° daria AÔB = 70° e AĈB = 40° (70 ≠ 80)."
     }
+  },
+  {
+    "id": "9G1.8_q051",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual segmento liga o <strong>centro</strong> da circunferência a qualquer ponto dela?",
+    "alternativas": [
+      "raio",
+      "diâmetro",
+      "corda",
+      "tangente"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! O raio vai do centro até a borda.",
+    "explicacao_erro": "Observe o segmento do centro à circunferência.",
+    "explicacao_alternativas": {
+      "B": "Diâmetro liga dois pontos passando pelo centro.",
+      "C": "Corda liga dois pontos.",
+      "D": "Tangente é uma reta externa."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ],
+        "rotulos": {
+          "raio": "r"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q052",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o <strong>raio</strong> de uma circunferência mede <strong>7 cm</strong>, quanto mede o <strong>diâmetro</strong>?",
+    "resposta": "14",
+    "erros_previstos": [
+      {
+        "resposta": "3.5",
+        "motivo": "Dividiu por 2 em vez de multiplicar."
+      }
+    ],
+    "explicacao_acerto": "Exato! d = 2r = 2 × 7 = 14 cm.",
+    "explicacao_erro": "O diâmetro é o dobro do raio."
+  },
+  {
+    "id": "9G1.8_q053",
+    "habilidade": "9G1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O <strong>diâmetro</strong> é a maior corda de uma circunferência.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Ele passa pelo centro.",
+    "explicacao_erro": "Nenhuma corda é maior que 2r.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "diametro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q054",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um <strong>diâmetro</strong> mede <strong>20 cm</strong>. Quanto mede o <strong>raio</strong>?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "40",
+        "motivo": "Dobrou em vez de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Certo! r = d ÷ 2 = 10 cm.",
+    "explicacao_erro": "A resposta correta é 10 (r = d ÷ 2 = 10 cm)."
+  },
+  {
+    "id": "9G1.8_q055",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual elemento é uma reta que toca a circunferência em <strong>exatamente um ponto</strong>?",
+    "alternativas": [
+      "corda",
+      "tangente",
+      "raio",
+      "diâmetro"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! A reta tangente toca em um único ponto e é perpendicular ao raio.",
+    "explicacao_erro": "Veja a reta tocando apenas em um ponto.",
+    "explicacao_alternativas": {
+      "A": "Corda corta em dois pontos.",
+      "C": "Raio liga o centro à borda.",
+      "D": "Diâmetro é uma corda."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio",
+          "tangente"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q056",
+    "habilidade": "9G1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ângulo <strong>inscrito</strong> tem metade da medida do ângulo <strong>central</strong> que enxerga o mesmo arco.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! inscrito = central ÷ 2.",
+    "explicacao_erro": "Ex.: central 80° → inscrito 40°."
+  },
+  {
+    "id": "9G1.8_q057",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um <strong>ângulo central</strong> mede <strong>80°</strong>, quanto mede o <strong>ângulo inscrito</strong> no mesmo arco?",
+    "resposta": "40",
+    "erros_previstos": [
+      {
+        "resposta": "160",
+        "motivo": "Dobrou em vez de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 80° ÷ 2 = 40°.",
+    "explicacao_erro": "A resposta correta é 40. 80° ÷ 2 = 40°.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "arco",
+          "angulo_central",
+          "angulo_inscrito"
+        ],
+        "rotulos": {
+          "angulo_central": "80°",
+          "angulo_inscrito": "x"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q058",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual segmento une dois pontos distintos da circunferência sem precisar passar pelo centro?",
+    "alternativas": [
+      "raio",
+      "tangente",
+      "corda",
+      "arco"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! Toda corda liga dois pontos da circunferência.",
+    "explicacao_erro": "Observe a linha reta ligando dois pontos.",
+    "explicacao_alternativas": {
+      "A": "Raio parte do centro.",
+      "B": "Tangente é reta externa.",
+      "D": "Arco é parte curva da circunferência."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "corda"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q059",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um <strong>ângulo inscrito</strong> mede <strong>35°</strong>, quanto mede o <strong>ângulo central</strong> correspondente?",
+    "resposta": "70",
+    "erros_previstos": [
+      {
+        "resposta": "17.5",
+        "motivo": "Dividiu em vez de multiplicar por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! Central = 2 × inscrito = 70°.",
+    "explicacao_erro": "Dobre a medida do ângulo inscrito.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "angulo_central",
+          "angulo_inscrito"
+        ],
+        "rotulos": {
+          "angulo_central": "x",
+          "angulo_inscrito": "35°"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q060",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma <strong>semicircunferência</strong> corresponde a um arco de:",
+    "alternativas": [
+      "90°",
+      "360°",
+      "270°",
+      "180°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! Metade de 360° é 180°.",
+    "explicacao_erro": "A resposta correta é 180° (Metade de 360° é 180°).",
+    "explicacao_alternativas": {
+      "A": "90° não confere: 90° é um quarto.",
+      "C": "270° são três quartos.",
+      "B": "360° é a volta toda."
+    }
+  },
+  {
+    "id": "9G1.8_q061",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a medida (em graus) de <strong>1/4 de circunferência</strong>?",
+    "resposta": "90",
+    "erros_previstos": [
+      {
+        "resposta": "45",
+        "motivo": "360 ÷ 4 = 90. Releia o enunciado: a resposta correta é 90."
+      }
+    ],
+    "explicacao_acerto": "Isso! 360° ÷ 4 = 90°.",
+    "explicacao_erro": "A resposta correta é 90. 360° ÷ 4 = 90°.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "angulo_central",
+          "arco"
+        ],
+        "rotulos": {
+          "angulo_central": "90°"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q062",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O vértice de um <strong>ângulo central</strong> fica localizado:",
+    "alternativas": [
+      "no centro da circunferência",
+      "sobre a circunferência",
+      "fora da circunferência",
+      "no meio de uma corda"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Muito bem! É por isso que se chama ângulo central.",
+    "explicacao_erro": "Observe o vértice no centro.",
+    "explicacao_alternativas": {
+      "B": "Sobre a circunferência é o ângulo inscrito.",
+      "C": "Fora é ângulo excêntrico externo.",
+      "D": "no meio de uma corda não confere: incorreto."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "angulo_central"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q063",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ângulo central mede <strong>120°</strong>. Qual é a medida do <strong>arco</strong> que ele determina (em graus)?",
+    "resposta": "120",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "60° é o ângulo inscrito, não o arco."
+      }
+    ],
+    "explicacao_acerto": "Exato! O ângulo central tem a mesma medida em graus do arco correspondente.",
+    "explicacao_erro": "A resposta correta é 120 (O ângulo central tem a mesma medida em graus do arco correspondente).",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "arco",
+          "angulo_central"
+        ],
+        "rotulos": {
+          "angulo_central": "120°"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q064",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A reta tangente a uma circunferência forma com o raio no ponto de tangência um ângulo de:",
+    "alternativas": [
+      "45°",
+      "90°",
+      "60°",
+      "180°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Raio e tangente são sempre perpendiculares (90°).",
+    "explicacao_erro": "A resposta correta é 90° (Raio e tangente são sempre perpendiculares (90°)).",
+    "explicacao_alternativas": {
+      "A": "45° não confere: incorreto.",
+      "C": "60° não confere: incorreto.",
+      "D": "180° não confere: não é raso."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio",
+          "tangente"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q065",
+    "habilidade": "9G1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O vértice de um <strong>ângulo inscrito</strong> fica fora da circunferência.",
+    "correta": false,
+    "explicacao_acerto": "Falso! O vértice fica exatamente sobre a circunferência.",
+    "explicacao_erro": "A afirmação é falso. O vértice fica exatamente sobre a circunferência."
+  },
+  {
+    "id": "9G1.8_q066",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um arco mede <strong>100°</strong>, quanto mede o <strong>ângulo inscrito</strong> que enxerga esse arco?",
+    "resposta": "50",
+    "erros_previstos": [
+      {
+        "resposta": "100",
+        "motivo": "100° é o ângulo central."
+      }
+    ],
+    "explicacao_acerto": "Certo! 100° ÷ 2 = 50°.",
+    "explicacao_erro": "A resposta correta é 50. 100° ÷ 2 = 50°.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "arco",
+          "angulo_inscrito"
+        ],
+        "rotulos": {
+          "angulo_inscrito": "x"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q067",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A parte curva da circunferência limitada por dois pontos é chamada de:",
+    "alternativas": [
+      "corda",
+      "raio",
+      "arco",
+      "tangente"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! O arco é um pedaço da circunferência.",
+    "explicacao_erro": "A resposta correta é arco (O arco é um pedaço da circunferência).",
+    "explicacao_alternativas": {
+      "A": "Corda é segmento reto.",
+      "B": "Raio é segmento reto.",
+      "D": "Tangente é reta externa."
+    }
+  },
+  {
+    "id": "9G1.8_q068",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ângulo central mede <strong>110°</strong>. Quanto mede o <strong>ângulo inscrito</strong> correspondente?",
+    "resposta": "55",
+    "erros_previstos": [
+      {
+        "resposta": "220",
+        "motivo": "Dobrou em vez de dividir."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! 110° ÷ 2 = 55°.",
+    "explicacao_erro": "A resposta correta é 55. 110° ÷ 2 = 55°.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "angulo_central",
+          "angulo_inscrito"
+        ],
+        "rotulos": {
+          "angulo_central": "110°",
+          "angulo_inscrito": "x"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q069",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois ângulos inscritos enxergam o <strong>mesmo arco</strong> de <strong>96°</strong>. Quanto mede cada um deles?",
+    "alternativas": [
+      "24°",
+      "192°",
+      "96°",
+      "48°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Ambos medem 96° ÷ 2 = 48°.",
+    "explicacao_erro": "Ângulos inscritos no mesmo arco são iguais.",
+    "explicacao_alternativas": {
+      "A": "24° não confere: dividiu por 4.",
+      "C": "96° não confere: 96° é o central.",
+      "B": "192° não confere: dobrou."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "arco",
+          "angulo_inscrito"
+        ],
+        "rotulos": {
+          "arco": "96°",
+          "angulo_inscrito": "x"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q070",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo está inscrito numa semicircunferência (um lado é o diâmetro). Se um ângulo agudo mede <strong>32°</strong>, quanto mede o outro ângulo agudo?",
+    "resposta": "58",
+    "erros_previstos": [
+      {
+        "resposta": "148",
+        "motivo": "Esqueceu que o terceiro ângulo é 90°."
+      }
+    ],
+    "explicacao_acerto": "Exato! 90° − 32° = 58°.",
+    "explicacao_erro": "O ângulo oposto ao diâmetro mede 90°.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "diametro",
+          "angulo_inscrito"
+        ],
+        "rotulos": {
+          "angulo_inscrito": "90°"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q071",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ângulo central mede <strong>2x + 20°</strong> e o inscrito no mesmo arco mede <strong>50°</strong>. Qual é o valor de <strong>x</strong>?",
+    "alternativas": [
+      "40°",
+      "30°",
+      "50°",
+      "60°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! O central vale 2 × 50° = 100° → 2x + 20° = 100° → x = 40°.",
+    "explicacao_erro": "Primeiro dobre o ângulo inscrito.",
+    "explicacao_alternativas": {
+      "B": "2·30 + 20 = 80 ≠ 100.",
+      "C": "2·50 + 20 = 120 ≠ 100.",
+      "D": "2·60 + 20 = 140 ≠ 100."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "angulo_central",
+          "angulo_inscrito"
+        ],
+        "rotulos": {
+          "angulo_central": "2x+20°",
+          "angulo_inscrito": "50°"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q072",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma circunferência, uma reta tangente encontra o raio de comprimento <strong>6 cm</strong> no ponto T. Se um ponto P externo está a <strong>10 cm</strong> do centro, qual é a distância PT?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Subtraiu em vez de aplicar Pitágoras."
+      }
+    ],
+    "explicacao_acerto": "Certo! Triângulo retângulo em T: √(10² − 6²) = 8 cm.",
+    "explicacao_erro": "Use Pitágoras pois o raio é perpendicular à tangente.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio",
+          "tangente"
+        ],
+        "rotulos": {
+          "raio": "6 cm"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q073",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um quadrilátero está <strong>inscrito</strong> em uma circunferência, seus ângulos opostos são:",
+    "alternativas": [
+      "congruentes (iguais)",
+      "suplementares (180°)",
+      "complementares (90°)",
+      "sempre ângulos retos"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! Os arcos opostos somam 360°, logo os ângulos inscritos somam 180°.",
+    "explicacao_erro": "A resposta correta é suplementares (180°), pois os arcos opostos somam 360°.",
+    "explicacao_alternativas": {
+      "A": "Ângulos opostos só são iguais se ambos medirem 90° (retângulo).",
+      "C": "Ângulos complementares somam 90°, não 180°.",
+      "D": "Um quadrilátero inscrito pode ter ângulos agudos e obtusos."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "corda"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q074",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadrilátero está inscrito em uma circunferência e um dos seus ângulos mede <strong>75°</strong>. Quanto mede o ângulo oposto?",
+    "resposta": "105",
+    "erros_previstos": [
+      {
+        "resposta": "75",
+        "motivo": "Ângulos opostos somam 180°, não são iguais."
+      }
+    ],
+    "explicacao_acerto": "Exato! 180° − 75° = 105°.",
+    "explicacao_erro": "A resposta correta é 105. 180° − 75° = 105°.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "arco"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q075",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o ângulo central correspondente a <strong>1/3</strong> da circunferência?",
+    "alternativas": [
+      "90°",
+      "150°",
+      "120°",
+      "180°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 360° ÷ 3 = 120°.",
+    "explicacao_erro": "A resposta correta é 120°. 360° ÷ 3 = 120°.",
+    "explicacao_alternativas": {
+      "A": "90° não confere: 1/4.",
+      "B": "150° não confere: incorreto.",
+      "D": "180° não confere: 1/2."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "angulo_central",
+          "arco"
+        ],
+        "rotulos": {
+          "angulo_central": "120°"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q076",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois segmentos tangentes partem de um mesmo ponto externo P até a circunferência. Se o ângulo central entre os dois raios de tangência mede <strong>110°</strong>, quanto mede o ângulo formado pelas tangentes em P?",
+    "resposta": "70",
+    "erros_previstos": [
+      {
+        "resposta": "110",
+        "motivo": "Eles são suplementares: 180 − 110 = 70°."
+      }
+    ],
+    "explicacao_acerto": "Excelente! No quadrilátero com dois ângulos de 90°, restam 180°: 180° − 110° = 70°.",
+    "explicacao_erro": "Os dois ângulos retos somam 180°.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio",
+          "tangente",
+          "angulo_central"
+        ],
+        "rotulos": {
+          "angulo_central": "110°"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q077",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um círculo, um ângulo central vale <strong>3x</strong> e o inscrito no mesmo arco vale <strong>x + 15°</strong>. Quanto vale o ângulo <strong>central</strong>?",
+    "alternativas": [
+      "30°",
+      "45°",
+      "120°",
+      "90°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Brilhante! 3x = 2(x + 15°) → x = 30° → central = 3 × 30° = 90°.",
+    "explicacao_erro": "A resposta correta é 90°. 3x = 2(x + 15°) → x = 30° → central = 3 × 30° = 90°.",
+    "explicacao_alternativas": {
+      "A": "30° não confere: 30° é o valor de x.",
+      "B": "45° é o ângulo inscrito.",
+      "C": "120° não confere: incorreto."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "angulo_central",
+          "angulo_inscrito"
+        ],
+        "rotulos": {
+          "angulo_central": "3x",
+          "angulo_inscrito": "x+15°"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q078",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma corda de <strong>8 cm</strong> está a uma distância de <strong>3 cm</strong> do centro da circunferência. Quanto mede o <strong>raio</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "4 é apenas a metade da corda."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! Metade da corda = 4; por Pitágoras, r = √(3² + 4²) = 5 cm.",
+    "explicacao_erro": "O raio perpendicular divide a corda ao meio.",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio",
+          "corda"
+        ],
+        "rotulos": {
+          "corda": "8 cm"
+        }
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q079",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a medida de um ângulo inscrito que enxerga um arco correspondente a <strong>5/12</strong> da circunferência?",
+    "alternativas": [
+      "75°",
+      "100°",
+      "150°",
+      "180°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Excelente! Arco = (5/12)×360° = 150° → inscrito = 150°/2 = 75°.",
+    "explicacao_erro": "A resposta correta é 75° (Arco = (5/12)×360° = 150° → inscrito = 150°/2 = 75°).",
+    "explicacao_alternativas": {
+      "B": "100° não confere: incorreto.",
+      "C": "150° é a medida do arco/central.",
+      "D": "180° não confere: incorreto."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "arco",
+          "angulo_inscrito"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.8_q080",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um arco menor mede <strong>140°</strong>. Quanto mede um ângulo inscrito que enxerga o <strong>arco maior</strong> correspondente?",
+    "resposta": "110",
+    "erros_previstos": [
+      {
+        "resposta": "70",
+        "motivo": "70° enxerga o arco menor de 140°."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! Arco maior = 360° − 140° = 220° → inscrito = 220° ÷ 2 = 110°.",
+    "explicacao_erro": "A resposta correta é 110 (Arco maior = 360° − 140° = 220° → inscrito = 220° ÷ 2 = 110°).",
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "arco",
+          "angulo_inscrito"
+        ]
+      }
+    }
   }
 ]
