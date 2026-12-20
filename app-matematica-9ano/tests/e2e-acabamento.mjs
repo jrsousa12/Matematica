@@ -47,6 +47,16 @@ for (const esquema of ['light', 'dark']) {
   ok(P.erros.length === 0, `${esquema}: sem erros no console ${P.erros.join(' | ')}`);
   await P.ctx.close();
 }
+// P7 (conteúdo grande): o botão da missão responde já ao primeiro toque, mesmo logo depois de a Início aparecer
+// (os toques são ligados antes de buscar as missões do dia).
+for (let i = 0; i < 4; i++) {
+  const P = await novaPessoa(browser, '2027-02-15', { url: T.url });
+  await P.abrir(); await P.cadastrar('Aluno Toque');
+  await P.page.click('[data-acao=missao]');
+  await P.page.waitForTimeout(700);
+  ok(!P.page.url().endsWith('/home'), `toque ${i + 1}: o primeiro toque na missão leva à prática (${P.page.url().split('#')[1]})`);
+  await P.ctx.close();
+}
 await browser.close(); T.parar();
 console.log(estado.falhas ? `${estado.falhas} FALHA(S)` : 'Tudo certo.');
 process.exit(estado.falhas ? 1 : 0);

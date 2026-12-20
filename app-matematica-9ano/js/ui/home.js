@@ -94,7 +94,8 @@ export async function render(container, params, { navegar }) {
   const stories = ligarStories(raiz, r, ctx, navegar);
   raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao, mascote)}`;
 
-  montarMissoes(raiz, await obterMissoesHoje().catch(() => null)); // P5d
+  // Os toques são ligados antes de qualquer espera: com o conteúdo grande, buscar as missões leva uns instantes
+  // e um toque nesse intervalo se perdia (o botão já aparecia, mas ainda não respondia).
   ligarTrilha(raiz, trilha, balao);
   ligarMascote(raiz);
   raiz.addEventListener('click', async (e) => {
@@ -103,6 +104,7 @@ export async function render(container, params, { navegar }) {
     botao.disabled = true;
     if (!await executarAcao(botao.dataset.acao, botao.dataset.bimestre, navegar)) botao.disabled = false;
   });
+  montarMissoes(raiz, await obterMissoesHoje().catch(() => null)); // P5d
   container.querySelector('.no--agora')?.scrollIntoView({ block: 'center' });
   mostrarBausPendentes(); // P5d: baú que ficou para abrir (ex.: app fechado no meio)
 }

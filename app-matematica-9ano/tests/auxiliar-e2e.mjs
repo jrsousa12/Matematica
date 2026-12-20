@@ -114,6 +114,8 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
     for (let i = 0; i < 30; i++) {
       await page.waitForTimeout(150);
       if (!(await page.locator('[data-formato]').count())) break;
+      // Fim da sessão: o app já guardou o fim, mas a tela da última questão ainda não trocou para o Resultado (leva ~0,5 s).
+      if (!(await ler('config', 'sessao_atual'))?.value?.corrente) { await page.waitForSelector('[data-formato]', { state: 'detached', timeout: 10000 }); break; }
       await responder(acertar(i));
       await page.click('#proxima');
     }
