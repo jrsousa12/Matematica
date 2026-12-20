@@ -71,8 +71,8 @@ function telaQuestao(sessao, questao, titulos) {
       ${sessao.tipo === 'desafio_bimestre' ? `<p class="desafio-selo"><span>Desafio · tentativa ${sessao.tentativa} de 3</span> No desafio, você vê os acertos só no fim.</p>` : ''}
       ${ehRelampago(sessao) ? htmlRelogio(sessao) : ''}
       ${podeRever(sessao) ? `<div class="linha">${botaoAnterior()}</div>` : ''}
-      <div class="linha linha--entre pequeno suave">
-        <span class="questao-hab">${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)} ${dif}</span>
+      <div class="linha linha--entre pequeno suave questao-meta">
+        <span class="questao-hab"><span class="questao-hab__txt">${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)}</span> ${dif}</span>
         ${seguidosHtml(sessao, prova)}<span class="nowrap">Questão ${sessao.itens.length + 1}${ehRelampago(sessao) ? '' : ` de ${sessao.plano.length}`}</span>
       </div>
       <section class="card card--questao pilha" data-formato="${questao.tipo}">${corpoQuestao(questao)}</section>

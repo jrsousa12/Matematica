@@ -26,6 +26,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 ## Próximos passos (só o que está aberto)
 
+**P7b-1 feita no `teste` (20/12/2026, app 2.15.1; prévia aprovada com A, https://claude.ai/artifact/WKbbtskXksrtfiZqtWqL9w):** Questão e Correção: passos do erro sem numeração dobrada, balão do astronauta com letra escura nos dois céus (`--balao-fundo`/`--balao-texto` em `mascote.css`), linha de contexto numa linha só com reticências, botão "Próxima questão" fixo na correção longa. A dica de teclado já some no celular (`@media (hover: none)`); no navegador de teste de computador ela aparece, é normal. Teste novo: `tests/e2e-acabamento.mjs`. **Faltam na P7b:** revisão geral das outras telas (fotos claro e escuro, com prévia) e sons, vibração e animações. Depois, P7c. Modelo: Sonnet.
+
 **P7a feita no `teste` (20/12/2026, app 2.15.0; prévia aprovada com A em todas as 4 decisões, https://claude.ai/artifact/CdzQXjWNpcnRufwSBR2X6y):** o Mapa mostra um bimestre por vez (`js/ui/mapa-fileira.js`: total de estrelas, fileira de 4 botões que abre no bimestre da habilidade de agora), a estrela de agora com anel que pulsa e "Você está aqui" (`ceu-mapa.js`, `htmlConstelacao`), a lista "Ver como lista" e o código de liberação recolhidos. Testes: `e2e-ceu.mjs` e `e2e-telas.mjs` atualizados. **Próximo: P7b** (acabamento, com prévia do que for visual) e **P7c** (`antes-do-main` e passagem ao `main`, só quando o professor mandar). Modelo: Sonnet.
 
 

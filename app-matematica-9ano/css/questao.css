@@ -128,7 +128,11 @@
 /* Correção do erro em 3 passos */
 .passos-erro {
   margin: 0.4rem 0 0;
-  padding-left: 1.1rem;
+  padding-left: 0;
+  list-style: none; /* o número já vem no texto de cada passo */
   display: grid;
   gap: 0.35rem;
 }
+
+/* P7b: na Correção o botão de seguir fica sempre à vista, mesmo com a explicação longa */
+.gaveta > #proxima { position: sticky; bottom: calc(var(--esp-3) + env(safe-area-inset-bottom, 0px)); z-index: 5; }
