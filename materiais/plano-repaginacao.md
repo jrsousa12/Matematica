@@ -159,7 +159,9 @@ Base: decisão de 19/12/2026, o **astronauta é o mascote principal, sem escolha
 
 **Decidido (19/12/2026, tudo A):** (1) aparência: A pele (5) e cabelo (4) escolhidos pelo aluno, B igual para todos; (2) céu no cadastro: A passo 3, B só em Configurações; (3) correção: A astronauta com fala curta, B só no Resultado; (4) balão da Início: A some em 5 s e volta ao tocar no astronauta, B fixo; (5) falas: A 3 a 5 por momento, uma por dia, B uma fixa; (6) poses: A só as 7 oficiais (~105 KB, guardadas para usar sem internet), B somar poses da biblioteca de 25 no tour.
 
-## P5 em passos (proposta de 20/12/2026, aguardando o professor)
+## P5 em passos (proposta de 20/12/2026; decisões: usadas as recomendadas, todas A, porque o professor pediu "próxima etapa" sem responder; ele ainda pode mudar)
+
+**Feito:** P5a ✅ 20/12/2026 (app 2.5.0, `js/motor/missoes-dia.js`, `tests/motor-missoes-dia.test.mjs`).
 
 Hoje já existem: sons e vibração (`js/ui/som.js`), moedas, escudo da sequência (Loja), cartas, figurinhas, medalhas de domínio (bronze, prata, ouro) e o desafio diário. **Falta de verdade:** as 3 missões do dia, o baú e as medalhas de constância e de superação. Por isso a P5 não mexe nos sons (só ganha o som do baú).
 

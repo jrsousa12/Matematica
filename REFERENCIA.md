@@ -342,3 +342,8 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 - Vistos gravados ao **fechar** o story; `visual` e `passagem` também gravam o aviso antigo ao fechar. "Agora não" do instalar usa a dispensa de 7 dias de `aparelho.js` (`instalarEmAberto`, `dispensarInstalar`, `instalarApp`).
 - Fundos dos stories em `css/tokens.css` (`--story-<cor>-1..3`, contraste mínimo 4,5 com texto branco); anel colorido, vermelho (pede ação) e cinza (visto).
 - Astronauta (pose flutuando) ao lado da bolinha de agora: `icons/mascotes/astronauta-flutuando.svg`, classe `.trilha-mascote`; o tatu-bola saiu do app (fica em `materiais/mascotes-v20/` para o pet do futuro).
+
+### Missões do dia (P5a, 20/12/2026, app 2.5.0)
+
+- Decisões da P5 com as recomendadas (todas A; o professor pode mudar): missões num cartão fino entre a faixa do bimestre e a trilha; acessório do mascote no baú só na P6; medalhas só no Perfil e no painel, sem ranking; missão não cumprida some à meia-noite sem punição; baú sem repetir carta e figurinha (acabou, vira moedas).
+- `js/motor/missoes-dia.js`: 3 por dia (`QUANTAS`), sorteio com `embaralhar` pela semente `dia|aluno`; tipos `trilha`, `seguidas` (5), `erros` (até 3, menos se o caderno tiver menos), `estudo`, `relampago`. O estado do dia (`{ dia, ids, metas, contagem }`) guarda sorteio e metas: mudança no meio do dia não troca as missões. Eventos de `registrar`: `missao`, `resposta` (com `certa`), `erro_revisado`, `estudo`, `relampago`.
