@@ -347,3 +347,9 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 - Decisões da P5 com as recomendadas (todas A; o professor pode mudar): missões num cartão fino entre a faixa do bimestre e a trilha; acessório do mascote no baú só na P6; medalhas só no Perfil e no painel, sem ranking; missão não cumprida some à meia-noite sem punição; baú sem repetir carta e figurinha (acabou, vira moedas).
 - `js/motor/missoes-dia.js`: 3 por dia (`QUANTAS`), sorteio com `embaralhar` pela semente `dia|aluno`; tipos `trilha`, `seguidas` (5), `erros` (até 3, menos se o caderno tiver menos), `estudo`, `relampago`. O estado do dia (`{ dia, ids, metas, contagem }`) guarda sorteio e metas: mudança no meio do dia não troca as missões. Eventos de `registrar`: `missao`, `resposta` (com `certa`), `erro_revisado`, `estudo`, `relampago`.
+
+### Missões do dia guardadas e contadas (P5b, 20/12/2026, app 2.6.0)
+
+- **Sem tabela nova no banco** (o plano dizia "versão 6"): o estado do dia fica em `config` com a chave `missoes_dia`, como os jogos (`config.jogos`). É um registro só, que some no dia seguinte; não precisa de índice nem de migração, e o banco continua na versão 3.
+- `js/db/missoes-repo.js`: `obterMissoesHoje()` (para a tela, P5d) e `contarMissao(...eventos)`. O sorteio acontece na 1ª vez do dia, seja ao abrir a Início, seja no primeiro acontecimento que conta; a semente é o `perfil.ra`. O contexto do dia vem de `contexto(estado, licoes)` em `motor/missoes-dia.js`.
+- Onde conta: `responder` (corrida de acertos e `erro_revisado` quando a questão estava no caderno de erros; nada nas sessões sem correção na hora: diagnóstica, simulados, chefão e relâmpago); `concluirSessao` (missão da trilha e relâmpago terminado); abrir uma lição, a ficha-resumo ou uma colinha conta como estudo (na tela, com `.catch`, para nunca atrapalhar o estudo).

@@ -3,6 +3,8 @@
 // O estado do dia guarda o sorteio e as metas: se o aluno zera o caderno no meio do dia, as missões não mudam.
 
 import { embaralhar } from './embaralhar.js';
+import { listarErros, totalErros } from './caderno.js';
+import { habilidadesRelampago } from './relampago.js';
 
 export const QUANTAS = 3;
 export const SEGUIDAS = 5;
@@ -21,6 +23,18 @@ export const TIPOS = {
 const ZERO = { trilha: 0, seguidas: 0, atual: 0, erros: 0, estudo: 0, relampago: 0 };
 
 // ctx = { podeMissao, semLiberacao, errosNoCaderno, temEstudo, podeRelampago }
+// Montado do estado do motor (carregarEstado) e das lições: o que o aluno consegue fazer hoje.
+export function contexto(estado, licoes = []) {
+  const abertas = new Set(estado.liberadas.map((l) => l.codigo));
+  return {
+    semLiberacao: abertas.size === 0,
+    podeMissao: estado.questoes.some((q) => abertas.has(q.habilidade) && q.uso !== 'diagnostica' && q.ativa !== false),
+    errosNoCaderno: totalErros(listarErros(estado)),
+    temEstudo: licoes.some((l) => abertas.has(l.habilidade)),
+    podeRelampago: habilidadesRelampago(estado).length > 0
+  };
+}
+
 export const disponiveis = (ctx = {}) => Object.keys(TIPOS).filter((id) => TIPOS[id].pode(ctx));
 
 // Sorteio do dia: mesma data e mesmo aluno (semente) dão as mesmas missões. Menos de 3 possíveis, vêm as que houver.

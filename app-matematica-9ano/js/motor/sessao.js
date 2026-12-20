@@ -14,6 +14,7 @@ import { processarResposta, novaHabilidade } from './revisao.js';
 import { avaliarResposta, respostaCerta } from './avaliar.js';
 import { habilidadeAtual } from './liberacao.js';
 import * as gami from './gamification.js';
+import { contarMissao } from '../db/missoes-repo.js';
 
 const TIPOS = { missao: 'missao', treino: 'treino', desafio: 'desafio', diagnostica: 'diagnostica',
   mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo', chefao: 'chefao' };
@@ -154,6 +155,10 @@ export async function responder(sessao, bruto) {
   await hab.gravarRespostaHab({
     resposta, dominio, filaColocar: efeito.colocar, filaRemover: efeito.remover, progresso, sessaoAtual: s
   });
+  if (!semCorrecao(sessao)) { // missões do dia (P5b): corrida de acertos e erro do caderno revisado
+    const doCaderno = estado.fila.some((f) => f.tipo_item === 'questao' && f.item === questao.id);
+    await contarMissao({ tipo: 'resposta', certa: av.correta }, ...(doCaderno ? [{ tipo: 'erro_revisado' }] : []));
+  }
   return { sessao: s, correta: av.correta, questao, xp, motivo: av.motivo, certa: respostaCerta(questao),
     dominouAgora: dominou, medalhaNova };
 }

@@ -82,7 +82,12 @@ ok((await page.locator('.glossario__termo h2').allTextContents()).includes('fun�
 await P.abrir('#/colinhas');
 await page.waitForSelector('.erro-caderno');
 ok(await page.locator('.erro-caderno').count() >= 1, 'as colinhas listam as habilidades abertas com lição');
+const estudoAntes = (await P.ler('config', 'missoes_dia'))?.value?.contagem?.estudo ?? 0;
 await page.click('.erro-caderno summary');
+await page.waitForTimeout(300);
+const missoesDia = (await P.ler('config', 'missoes_dia'))?.value;
+ok(missoesDia?.dia === '2027-02-15' && missoesDia.contagem.estudo === estudoAntes + 1,
+  `abrir a colinha conta para as missões do dia (P5b): ${estudoAntes} -> ${missoesDia?.contagem?.estudo}`);
 ok(await page.locator('.erro-caderno[open] .resumo-licao li').count() >= 3, 'abrir mostra a ficha');
 ok(await page.locator('.erro-caderno[open] a[href^="#/ficha/"]').count() === 1, 'a colinha leva à ficha completa');
 ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="estudar"]').count() === 1, 'aba Estudar marcada');

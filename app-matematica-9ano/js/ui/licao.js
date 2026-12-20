@@ -5,6 +5,7 @@
 
 import { db } from '../db/schema.js';
 import { registrarEvento } from '../db/progress-repo.js';
+import { contarMissao } from '../db/missoes-repo.js';
 import { listarQuestoesHab, listarHabilidades } from '../db/hab-repo.js';
 import { avaliarResposta, respostaCerta } from '../motor/avaliar.js';
 import { montarTelas } from '../motor/licao.js';
@@ -61,6 +62,7 @@ export async function render(container, params) {
     return;
   }
   registrarEvento('licao_aberta', { licao_id: licao.id });
+  contarMissao({ tipo: 'estudo' }).catch(() => {}); // missões do dia (P5b); nunca atrapalha a lição
   const hab = (await listarHabilidades()).find((h) => h.codigo === licao.habilidade);
   const bim = hab?.bimestre || 1;
   const faceis = (await listarQuestoesHab()).filter((q) => q.habilidade === licao.habilidade && q.dificuldade === 'facil'

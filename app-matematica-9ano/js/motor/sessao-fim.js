@@ -12,6 +12,7 @@ import * as gami from './gamification.js';
 import { normalizarLoja, gastar } from './loja.js';
 import { novoRecorde } from './relampago.js';
 import { avaliarChefao } from './chefao.js';
+import { contarMissao } from '../db/missoes-repo.js';
 
 // Proteções da sequência compradas na Loja (V6.7): gasta as usadas e registra o evento.
 async function gastarProtecoes(loja, usadas) {
@@ -117,6 +118,8 @@ export async function concluirSessao(sessao) {
     dominios: diagnostica ? diagnostica.map((x) => x.dominio) : [], config
   });
   await repo.registrarEvento('sessao_concluida', { id: sessao.id, tipo: sessao.tipo, acertos, total });
+  if (missao) await contarMissao({ tipo: 'missao' }); // missões do dia (P5b)
+  if (sessao.relampago && total > 0) await contarMissao({ tipo: 'relampago' });
 
   const resumo = {
     tipo: sessao.tipo, acertos, total, xp: xpTotal, moedas: sessao.moedas_ganhas + moedasExtra,
