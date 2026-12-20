@@ -92,12 +92,21 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
   const { page } = A;
   await A.abrir('#/mapa');
   if (esquema === 'light') {
-    ok(await page.locator('.constelacao').count() === 4, 'mapa: uma constelação por bimestre');
-    ok(await page.locator('[data-estrela]').count() === (await A.ler('habilidades')).length, 'mapa: uma estrela por habilidade');
+    ok(await page.locator('.constelacao').count() === 1 && await page.locator('.chip-bim').count() === 4, 'mapa: um bimestre por vez e fileira de 4 botões');
+    ok(await page.locator('.chip-bim[aria-pressed="true"]').getAttribute('data-bim') === '1', 'mapa: abre no bimestre da habilidade de agora');
+    ok(await page.locator('[data-estrela]').count() === 11, 'mapa: uma estrela por habilidade do bimestre');
     ok(await page.locator('.estrela--ouro').count() === 1 && await page.locator('.estrela--acesa').count() === 2, 'mapa: estrelas acesas e de ouro');
     ok(await page.locator('.ceu-linha--ligada').count() === 2, 'mapa: linha liga as dominadas vizinhas');
-    ok(await page.locator('.estrela--apagada').count() > 0, 'mapa: bimestres fechados ficam apagados');
-    ok(await page.locator('a[data-habilidade]').count() === 11, 'mapa: a lista das habilidades continua');
+    ok(/3 de \d+ estrelas/.test(await page.locator('.mapa-total').innerText()), 'mapa: total de estrelas acesas do ano');
+    ok(await page.locator('.estrela--atual .estrela__aqui').count() <= 1 && await page.locator('.estrela--atual').count() === await page.locator('.estrela__pulso').count(), 'mapa: estrela de agora com anel e "Você está aqui"');
+    ok(await page.locator('.mapa-lista[open]').count() === 0 && await page.locator('a[data-habilidade]').count() === 11, 'mapa: lista recolhida, com as 11 habilidades dentro');
+    ok(await page.locator('.mapa-codigo[open]').count() === 0 && await page.locator('#form-codigo').count() === 1, 'mapa: código de liberação recolhido');
+    await page.locator('.chip-bim[data-bim="2"]').click();
+    await page.waitForSelector('.chip-bim[data-bim="2"][aria-pressed="true"]');
+    ok(await page.locator('.constelacao--fechada').count() === 1 && await page.locator('.estrela--apagada').count() === 17 && await page.locator('.chip-bim[aria-pressed="true"]').getAttribute('data-bim') === '2', 'mapa: bimestre fechado fica apagado');
+    await page.locator('.chip-bim[data-bim="1"]').click();
+    await page.waitForSelector('.chip-bim[data-bim="1"][aria-pressed="true"]');
+    ok(await page.locator('.constelacao--fechada').count() === 0 && await page.locator('[data-estrela]').count() === 11, 'mapa: voltar ao 1º bimestre');
   }
   await page.locator(`[data-estrela="${habs[3]}"]`).click();
   ok(await page.locator('.ceu-cartao').count() === 1, `mapa (${esquema}): tocar na estrela abre o cartão`);

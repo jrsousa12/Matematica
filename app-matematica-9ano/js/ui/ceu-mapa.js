@@ -13,33 +13,35 @@ export const ponta = (x, y, r) => Array.from({ length: 10 }, (_, i) => {
   return `${(x + raio * Math.cos(a)).toFixed(2)},${(y + raio * Math.sin(a)).toFixed(2)}`;
 }).join(' ');
 
-export function estrela(h, p, estado) {
+export function estrela(h, p, estado, aqui = false) {
   const visual = visualAtual();
   if (visual !== 'ceu') { // Caderno (folha) e Arquipélago (ilha): só muda o desenho, o toque é o mesmo
-    return `<g class="estrela estrela--${estado} mv mv--${visual}" data-estrela="${esc(h.codigo)}">
+    return `<g class="estrela estrela--${estado}${aqui ? ' estrela--atual' : ''} mv mv--${visual}" data-estrela="${esc(h.codigo)}">
       <circle class="estrela__toque" cx="${p.x}" cy="${p.y}" r="5.5"/>${formaDoPonto(visual, p, estado)}</g>`;
   }
   const halo = estado === 'acesa' || estado === 'ouro' ? `<circle class="estrela__halo" cx="${p.x}" cy="${p.y}" r="4.6"/>` : '';
   const anel = estado === 'ouro' ? `<circle class="estrela__anel" cx="${p.x}" cy="${p.y}" r="4.2"/>` : '';
   const r = estado === 'apagada' ? 1.8 : 2.8;
-  return `<g class="estrela estrela--${estado}" data-estrela="${esc(h.codigo)}">
-    <circle class="estrela__toque" cx="${p.x}" cy="${p.y}" r="5.5"/>${halo}${anel}
-    <polygon class="estrela__corpo" points="${ponta(p.x, p.y, r)}"/></g>`;
+  // Estrela de agora (P7a): anel que pulsa e o texto "Você está aqui" (o anel para com "menos movimento")
+  const pulso = aqui ? `<circle class="estrela__pulso" cx="${p.x}" cy="${p.y}" r="3.6"/>` : '';
+  const texto = aqui ? `<text class="estrela__aqui" x="${p.x}" y="${p.y + 8.6}" text-anchor="middle">Você está aqui</text>` : '';
+  return `<g class="estrela estrela--${estado}${aqui ? ' estrela--atual' : ''}" data-estrela="${esc(h.codigo)}">
+    <circle class="estrela__toque" cx="${p.x}" cy="${p.y}" r="5.5"/>${halo}${anel}${pulso}
+    <polygon class="estrela__corpo" points="${ponta(p.x, p.y, r)}"/>${texto}</g>`;
 }
 
-export function htmlCeu(bimestres) {
-  return `<div class="ceu-mapa">${bimestres.map((b) => {
-    const pos = constelacao(b.habilidades.length, b.numero);
-    const estados = b.habilidades.map(estadoEstrela);
-    const c = contagemBimestre(b.habilidades);
-    const linhas = pos.slice(1).map((p, i) => `<line class="ceu-linha${linhaLigada(estados[i], estados[i + 1]) ? ' ceu-linha--ligada' : ''}"
-      x1="${pos[i].x}" y1="${pos[i].y}" x2="${p.x}" y2="${p.y}"/>`).join('');
-    return `<section class="constelacao${c.abertas ? '' : ' constelacao--fechada'}" style="--bim: var(--bim-${b.numero}, var(--cor-primaria))" data-bimestre="${b.numero}">
-      <div class="constelacao__cab"><h2>${NOME_BIMESTRE[b.numero] || `Bimestre ${b.numero}`}</h2>
-        <span class="pequeno">${c.abertas ? `${c.acesas} de ${c.total} acesas` : 'Ainda fechado'}</span></div>
-      <svg class="constelacao__svg" viewBox="0 0 100 60" aria-hidden="true">${linhas}${b.habilidades.map((h, i) => estrela(h, pos[i], estados[i])).join('')}</svg>
-      <div class="constelacao__cartao"></div></section>`;
-  }).join('')}</div>`;
+// Uma constelação (o bimestre escolhido na fileira do Mapa). `atual` = código da habilidade de agora.
+export function htmlConstelacao(b, atual) {
+  const pos = constelacao(b.habilidades.length, b.numero);
+  const estados = b.habilidades.map(estadoEstrela);
+  const c = contagemBimestre(b.habilidades);
+  const linhas = pos.slice(1).map((p, i) => `<line class="ceu-linha${linhaLigada(estados[i], estados[i + 1]) ? ' ceu-linha--ligada' : ''}"
+    x1="${pos[i].x}" y1="${pos[i].y}" x2="${p.x}" y2="${p.y}"/>`).join('');
+  return `<section class="constelacao${c.abertas ? '' : ' constelacao--fechada'}" style="--bim: var(--bim-${b.numero}, var(--cor-primaria))" data-bimestre="${b.numero}">
+    <div class="constelacao__cab"><h2>${NOME_BIMESTRE[b.numero] || `Bimestre ${b.numero}`}</h2>
+      <span class="pequeno">${c.abertas ? `${c.acesas} de ${c.total} acesas` : 'Ainda fechado'}</span></div>
+    <svg class="constelacao__svg" viewBox="0 -2 100 64" aria-hidden="true">${linhas}${b.habilidades.map((h, i) => estrela(h, pos[i], estados[i], h.codigo === atual)).join('')}</svg>
+    <div class="constelacao__cartao"></div></section>`;
 }
 
 function cartao(h) {
@@ -53,7 +55,7 @@ function cartao(h) {
     <strong>${esc(h.titulo)}</strong><span class="pequeno suave">${esc(dominio)}</span>${caminhos}</div>`;
 }
 
-// Liga o toque nas estrelas: um cartão aberto por vez, embaixo da constelação.
+// Liga o toque nas estrelas: um cartão aberto por vez, embaixo da constelação. `bimestres` = todos (a busca é por código).
 export function ligarCeu(raiz, bimestres) {
   const porCodigo = new Map(bimestres.flatMap((b) => b.habilidades).map((h) => [h.codigo, h]));
   raiz.querySelectorAll('[data-estrela]').forEach((g) => g.addEventListener('click', () => {

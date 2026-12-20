@@ -67,6 +67,7 @@ ok((await page.locator('.card h2').count()) >= 2, 'ficha-resumo reúne as liçõ
 // ---- Mapa do ano
 await A.abrir('#/mapa');
 ok((await page.locator('a[data-habilidade]').count()) === 11, 'mapa mostra as 11 habilidades abertas do 1º bimestre');
+await page.click('.chip-bim[data-bim="2"]'); await page.waitForSelector('.chip-bim[data-bim="2"][aria-pressed="true"]');
 ok((await page.locator('.trilha__item[aria-disabled]').count()) > 0, 'habilidades de outros bimestres aparecem fechadas');
 
 // ---- Código de liberação (sem calendário)
@@ -75,6 +76,7 @@ await B.ctx.route('**/js/data/calendario.json', (r) => r.fulfill({ contentType: 
 await B.abrir(); await B.cadastrar('Aluno Codigo');
 ok((await B.page.locator('.trilha-momento h2').innerText()) === 'Aguardando liberação', 'sem liberação a tela inicial espera o professor');
 await B.abrir('#/mapa');
+await B.page.click('#bloco-codigo summary');
 await B.page.fill('#codigo', 'L-2222'); await B.page.click('#form-codigo button'); await B.page.waitForTimeout(300);
 ok((await B.page.locator('#erro-codigo').innerText()).includes('não confere'), 'código errado é recusado');
 await B.page.fill('#codigo', codigoLiberacao(3).toLowerCase()); await B.page.click('#form-codigo button'); await B.page.waitForTimeout(500);
