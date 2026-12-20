@@ -27,6 +27,7 @@ import * as flashcards from './ui/flashcards.js';
 import * as extras from './ui/extras.js';
 import * as praticar from './ui/praticar.js';
 import * as estudar from './ui/estudar.js';
+import * as desafio from './ui/desafio.js';
 import { htmlCarregando, htmlErro } from './ui/estados.js';
 import { obterPerfil, obterProgresso } from './db/progress-repo.js';
 import { ICONES } from './ui/icones.js';
@@ -41,6 +42,7 @@ const ROTAS = {
   ficha: { modulo: ficha, titulo: 'Ficha-resumo', barra: false },
   licao: { modulo: licao, titulo: 'Lição', barra: false },
   pratica: { modulo: pratica, titulo: 'Prática', barra: false },
+  desafio: { modulo: desafio, titulo: 'Desafio', barra: false },
   resultado: { modulo: resultado, titulo: 'Resultado', barra: false },
   praticar: { modulo: praticar, titulo: 'Praticar', barra: true, aba: 'praticar' },
   estudar: { modulo: estudar, titulo: 'Estudar', barra: true, aba: 'estudar' },

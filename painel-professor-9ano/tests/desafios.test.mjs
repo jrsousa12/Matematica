@@ -12,7 +12,7 @@ import {
   novoDesafioSalvo, folgaDasTentativas, situacaoDoAluno, resultadosDesafios, desafiosParaFicha, ehDesafio
 } from '../js/planejar/desafios.js';
 import { lerCodigoDesafio } from '../js/compartilhado/motor/desafio.js';
-import { montarDetalhe } from '../js/analytics/detalhe-aluno.js';
+import { montarDetalhe, TIPOS_SESSAO } from '../js/analytics/detalhe-aluno.js';
 
 instalarBancoFalso();
 const { snapshotParaLinhas } = await import('../js/db/teacher-repo.js');
@@ -42,6 +42,23 @@ test('validação: sem o campo vale, com desafio certo vale e cada defeito é re
     assert.equal(r.ok, false, JSON.stringify(ruim));
     assert.match(r.erros.join(' '), /Desafio 1/);
   }
+});
+
+// P6d: o app grava cada tentativa como sessão "desafio_bimestre"; o chefão (V6) gravava "chefao" e o painel recusava o arquivo.
+test('sessões do chefão e do desafio do bimestre (e respostas do chefão) são aceitas e têm nome na ficha', () => {
+  const e = exemplo();
+  const s0 = e.sessoes[0];
+  const r0 = e.respostas[0];
+  const com = {
+    ...e,
+    sessoes: [...e.sessoes, { ...s0, id: 's_chefao', tipo: 'chefao' }, { ...s0, id: 's_desafio', tipo: 'desafio_bimestre', codigo: 'D-2345-6789' }],
+    respostas: [...e.respostas, { ...r0, id: 'r_chefao', sessao_id: 's_chefao', origem: 'chefao' }]
+  };
+  const r = validar(com);
+  assert.equal(r.ok, true, r.erros.join(' '));
+  assert.equal(validar({ ...e, sessoes: [...e.sessoes, { ...s0, id: 'x', tipo: 'inventado' }] }).ok, false);
+  assert.equal(TIPOS_SESSAO.chefao, 'Chefão do bimestre');
+  assert.equal(TIPOS_SESSAO.desafio_bimestre, 'Desafio do bimestre');
 });
 
 test('gravação: o desafio vai para a linha de liberação do aluno (sem tabela nova)', () => {

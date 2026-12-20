@@ -17,9 +17,11 @@ import { marcaDoPonto } from './questao-visuais.js';
 import { htmlFalaResultado } from './mascote-fala.js';
 import { cabecalhoResultado } from './resultado-visuais.js';
 import { mostrarBausPendentes } from './bau.js';
+import { renderDesafio } from './resultado-desafio.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
-  mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre' };
+  mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre',
+  desafio_bimestre: 'Desafio do bimestre' };
 const INICIO = { reforco: 'começa em reforço (questões mais fáceis)', pratica: 'começa em prática normal', adiantado: 'começa adiantada' };
 
 function mensagem(r) {
@@ -56,6 +58,7 @@ export async function render(container, params, { navegar } = {}) {
   if (!r) { location.hash = '#/home'; return; }
   const habs = await listarHabilidades();
   const titulos = new Map(habs.map((h) => [h.codigo, h.titulo]));
+  if (r.desafio) return renderDesafio(container, r, titulos, new Map(habs.map((h) => [h.codigo, h.bimestre]))); // P6d
   const badges = (r.badges || []).map(infoBadge).filter(Boolean);
   const diag = r.tipo === 'diagnostica';
   const simulado = r.simulado ? await blocoSimulado(r, titulos, new Map(habs.map((h) => [h.codigo, h.bimestre]))) : '';

@@ -22,7 +22,7 @@ import { ligarReveja } from './reveja.js';
 import { ehRelampago, precisaPronto, telaPronto, ligarPronto, htmlRelogio, ligarRelogio, pararRelogio } from './relogio.js';
 
 const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
-  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão do bimestre' };
+  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão do bimestre', desafio_bimestre: 'Desafio do bimestre' };
 const ORIGEM = { missao: 'Prática', revisao: 'Revisão', reforco: 'Reforço', treino: 'Treino', desafio: 'Desafio', diagnostica: 'Diagnóstica', simulado: 'Simulado', chefao: 'Chefão' };
 
 const X = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>';
@@ -68,6 +68,7 @@ function telaQuestao(sessao, questao, titulos) {
         <a class="questao-topo__sair" href="#/home" id="sair" aria-label="Sair e continuar depois" title="Sair e continuar depois">${X}</a>
         ${ehRelampago(sessao) ? '' : pontos(sessao)}
       </div>
+      ${sessao.tipo === 'desafio_bimestre' ? `<p class="desafio-selo"><span>Desafio · tentativa ${sessao.tentativa} de 3</span> No desafio, você vê os acertos só no fim.</p>` : ''}
       ${ehRelampago(sessao) ? htmlRelogio(sessao) : ''}
       ${podeRever(sessao) ? `<div class="linha">${botaoAnterior()}</div>` : ''}
       <div class="linha linha--entre pequeno suave">

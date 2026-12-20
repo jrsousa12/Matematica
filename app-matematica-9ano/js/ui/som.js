@@ -32,7 +32,7 @@ export function planoVibracao(evento) {
 }
 
 // Só toca se o aluno deixou o som ligado e a sessão não é uma prova.
-export const somPermitido = (sessao) => lerPreferencia('som') && !['diagnostica', 'mini_simulado', 'simulado_codigo'].includes(sessao?.tipo);
+export const somPermitido = (sessao) => lerPreferencia('som') && !['diagnostica', 'mini_simulado', 'simulado_codigo', 'desafio_bimestre'].includes(sessao?.tipo);
 
 let contexto = null;
 function pegarContexto() {
@@ -62,7 +62,7 @@ export function tocar(evento, seguidas = 1) {
   }
 }
 
-const ehProva = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo'].includes(sessao?.tipo);
+const ehProva = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo', 'desafio_bimestre'].includes(sessao?.tipo);
 export const vibracaoPermitida = (sessao) => lerPreferencia('vibracao') && !ehProva(sessao);
 
 export function vibrar(evento) {

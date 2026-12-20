@@ -5,7 +5,7 @@ import { numeroDoDia } from '../util/datas.js';
 import { mostrarContagem, faseDaProva, textoFaltam } from './prova.js';
 
 // Ordem de base dos stories (fora o "instalar", que é sempre o primeiro). A cada dia a fila gira um passo.
-export const ORDEM_BASE = ['exportar', 'tarefa', 'chefao', 'diagnostica', 'desafio', 'mini', 'semana', 'curiosidade', 'prova', 'passagem', 'visual'];
+export const ORDEM_BASE = ['exportar', 'tarefa', 'chefao', 'desafioBim', 'diagnostica', 'desafio', 'mini', 'semana', 'curiosidade', 'prova', 'passagem', 'visual'];
 
 const bim = (n) => `${n}º bimestre`;
 const story = (id, rotulo, nome, icone, cor, slides, cta = null, acao = false) => ({ id, rotulo, nome, icone, cor, slides, cta, acao });
@@ -31,6 +31,12 @@ const CONSTRUTORES = {
     { titulo: '15 questões', texto: 'Acerte 12 (80%) para conquistar o troféu do bimestre.' },
     { titulo: 'Sem pressa', texto: 'Se não passar, dá para tentar de novo.' }],
   { texto: 'Enfrentar chefão', acao: 'chefao', bimestre: b }, true)),
+
+  // Desafio do bimestre (P6d, decisão 4 A): um story por desafio com tentativa sobrando; anel vermelho na semana da prova.
+  desafioBim: (r, c) => r.sessaoEmAndamento ? [] : (c.desafios || []).map((d) => story(`desafio-bim-${d.codigo}`, 'Desafio', `Desafio do ${bim(d.bimestre)}`, 'trofeu', 'laranja', [
+    { titulo: `Tentativa ${d.tentativa} de 3`, texto: d.feitas ? `Sua melhor nota até agora: ${Math.round(d.melhor * 100)}%. Precisa de 80%.` : 'Acerte 80% para ganhar o tatu-bola como parceiro do astronauta.' },
+    { titulo: d.fim ? `Vale até ${d.fim.slice(8)}/${d.fim.slice(5, 7)}` : 'Sem pressa', texto: 'Cada tentativa tem questões novas.' }],
+  { texto: `Fazer a tentativa ${d.tentativa}`, href: `#/desafio/${d.codigo}` }, d.perto)),
 
   diagnostica: (r) => r.sessaoEmAndamento ? [] : (r.diagnosticas || []).map((b) => story(`diagnostica-${b}`, 'Diagnóstica', `Diagnóstica do ${bim(b)}`, 'lapis', 'vermelho', [
     { titulo: '2 questões por habilidade', texto: 'Cerca de 15 minutos. Ela mostra por onde começar.' },
@@ -86,7 +92,7 @@ const INSTALAR_IOS = story('instalar', 'Instalar', 'Instale o app', 'celular', '
   { titulo: 'Fica na tela do celular', texto: 'Abre mais rápido e funciona sem internet.' },
   { titulo: 'Como instalar', texto: 'No Safari, toque em Compartilhar (o quadrado com a seta para cima) e depois em Adicionar à Tela de Início.' }]);
 
-// r = resumoHome(); ctx = { dia: 'AAAA-MM-DD', instalar, ios, passagem, novosVisuais, curiosidade (texto ou null), miniLivre, vistos: { id: dia } }.
+// r = resumoHome(); ctx = { dia: 'AAAA-MM-DD', desafios (desafiosAbertos()), instalar, ios, passagem, novosVisuais, curiosidade (texto ou null), miniLivre, vistos: { id: dia } }.
 // Ordem: "instalar" sempre primeiro; os demais giram a cada dia (um deles abre a fila); os já vistos hoje vão para o fim.
 export function montarStories(r, ctx = {}) {
   const vistos = ctx.vistos || {};

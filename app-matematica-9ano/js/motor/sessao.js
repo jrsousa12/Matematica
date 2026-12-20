@@ -17,10 +17,10 @@ import * as gami from './gamification.js';
 import { contarMissao } from '../db/missoes-repo.js';
 
 const TIPOS = { missao: 'missao', treino: 'treino', desafio: 'desafio', diagnostica: 'diagnostica',
-  mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo', chefao: 'chefao' };
+  mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo', chefao: 'chefao', desafio_bimestre: 'desafio_bimestre' };
 
-// Sem correção na hora (como numa prova): a diagnóstica, os simulados e o treino relâmpago.
-export const semCorrecao = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo', 'chefao'].includes(sessao?.tipo) || Boolean(sessao?.relampago);
+// Sem correção na hora (como numa prova): a diagnóstica, os simulados, o chefão, o desafio do bimestre e o relâmpago.
+export const semCorrecao = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo', 'chefao', 'desafio_bimestre'].includes(sessao?.tipo) || Boolean(sessao?.relampago);
 
 export async function criarSessao(tipo, planejada, extra = {}) {
   if (!planejada) return null;
@@ -106,7 +106,7 @@ export async function responder(sessao, bruto) {
   const dia = hoje();
   const quando = isoLocal();
   const item = sessao.corrente;
-  const diag = sessao.tipo === 'diagnostica' || sessao.tipo === 'chefao';
+  const diag = ['diagnostica', 'chefao', 'desafio_bimestre'].includes(sessao.tipo); // sem XP, moedas nem domínio
   const estado = await hab.carregarEstado();
   let progresso = estado.progresso;
   let dominio = null;

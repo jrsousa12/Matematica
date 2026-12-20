@@ -121,7 +121,7 @@ test('todo story tem rótulo, nome, ícone, cor e ao menos um slide; a ordem bas
     resumoSemana: { dias: 1, questoes: 1, pct: 1 }, prova: { faltam: 3 } };
   const lista = montarStories(r, { dia: '2027-03-05', instalar: true, miniLivre: true, curiosidade: 'x', novosVisuais: true, passagem: true });
   assert.equal(lista.length, 12);
-  assert.equal(ORDEM_BASE.length, 11);
+  assert.equal(ORDEM_BASE.length, 12);
   for (const s of lista) assert.ok(s.rotulo && s.nome && s.icone && s.cor && s.slides.length >= 1 && s.slides.every((x) => x.titulo), s.id);
 });
 
@@ -145,4 +145,17 @@ test('vistos guardados no aparelho: só os de hoje, sem localStorage e com texto
     Object.keys(mem).forEach((k) => { mem[k] = '{estragado'; });
     assert.deepEqual(lerStoriesVistos('2027-03-01'), {});
   } finally { delete globalThis.localStorage; }
+});
+
+test('desafio do bimestre (P6d): um por desafio aberto, link para a tentativa, anel só perto da prova', () => {
+  const d = { codigo: 'D-2345-6789', bimestre: 1, feitas: 1, tentativa: 2, melhor: 0.7, fim: '2027-04-24', perto: false };
+  const s = um(base, 'desafio-bim-D-2345-6789', { desafios: [d] });
+  assert.deepEqual([s.rotulo, s.nome, s.icone, s.acao], ['Desafio', 'Desafio do 1º bimestre', 'trofeu', false]);
+  assert.match(s.slides[0].texto, /70%/);
+  assert.equal(s.slides[1].titulo, 'Vale até 24/04');
+  assert.deepEqual(s.cta, { texto: 'Fazer a tentativa 2', href: '#/desafio/D-2345-6789' });
+  const novo = um(base, 'desafio-bim-D-2345-6789', { desafios: [{ ...d, feitas: 0, tentativa: 1, fim: null, perto: true }] });
+  assert.match(novo.slides[0].texto, /tatu-bola/);
+  assert.deepEqual([novo.slides[1].titulo, novo.acao], ['Sem pressa', true]);
+  assert.deepEqual(ids({ ...base, sessaoEmAndamento: { tipo: 'missao' } }, { desafios: [d] }), []);
 });

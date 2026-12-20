@@ -6,10 +6,11 @@ const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
 const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao', 'desafios'];
 
 export const HABILIDADE = /^9[NAGME]\d+\.\d+$/;
-export const TIPOS_SESSAO = ['missao', 'desafio', 'treino', 'mini_simulado', 'simulado_codigo', 'diagnostica', 'ferias'];
+export const TIPOS_SESSAO = ['missao', 'desafio', 'treino', 'mini_simulado', 'simulado_codigo', 'diagnostica', 'ferias',
+  'chefao', 'desafio_bimestre']; // chefão (V6) e desafio do bimestre (P6d)
 export const TIPOS_QUESTAO = ['multipla_escolha', 'numerica', 'verdadeiro_falso',
   'lacuna', 'predicao', 'analise_erro', 'ordenar', 'ligar_pares', 'calculo_guiado']; // os 6 últimos: schema 2.1
-export const ORIGENS = ['missao', 'revisao', 'reforco', 'desafio', 'treino', 'simulado', 'diagnostica'];
+export const ORIGENS = ['missao', 'revisao', 'reforco', 'desafio', 'treino', 'simulado', 'diagnostica', 'chefao'];
 const SITUACOES = ['reforco', 'pratica', 'dominada'];
 const MEDALHAS = [null, 'bronze', 'prata', 'ouro'];
 const ETAPAS = [1, 3, 7, 21];

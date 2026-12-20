@@ -13,6 +13,7 @@ import { normalizarLoja, gastar } from './loja.js';
 import { novoRecorde } from './relampago.js';
 import { avaliarChefao } from './chefao.js';
 import { contarMissao } from '../db/missoes-repo.js';
+import { fecharTentativa } from './sessao-desafio.js';
 
 // Proteções da sequência compradas na Loja (V6.7): gasta as usadas e registra o evento.
 async function gastarProtecoes(loja, usadas) {
@@ -57,6 +58,7 @@ export async function concluirSessao(sessao) {
   const missao = sessao.tipo === 'missao' && total > 0;
   const diag = sessao.tipo === 'diagnostica';
   const simulado = ['mini_simulado', 'simulado_codigo'].includes(sessao.tipo) && total > 0;
+  const ehDesafioBim = sessao.tipo === 'desafio_bimestre' && total > 0; // P6d: sem XP e sem moedas
   let xpExtra = 0;
   let moedasExtra = 0;
   let primeiraDoDia = false;
@@ -104,7 +106,7 @@ export async function concluirSessao(sessao) {
     if (novo) config.recorde_relampago = { acertos, data: dia };
     relampago = { acertos, recorde: novo ? acertos : (recorde?.acertos ?? 0), novoRecorde: novo };
   }
-  const superacao = (diag || simulado) ? null : {
+  const superacao = (diag || simulado || ehDesafioBim) ? null : {
     viradas: gami.viradasDaSessao(estado.respostas, sessao.id),
     cadernoVazio: !estado.fila.some((f) => f.tipo_item === 'questao'),
     errosJaFeitos: gami.questoesJaErradas(estado.respostas)
@@ -125,6 +127,7 @@ export async function concluirSessao(sessao) {
   await repo.registrarEvento('sessao_concluida', { id: sessao.id, tipo: sessao.tipo, acertos, total });
   if (missao) await contarMissao({ tipo: 'missao' }); // missões do dia (P5b)
   if (sessao.relampago && total > 0) await contarMissao({ tipo: 'relampago' });
+  const desafio = ehDesafioBim ? await fecharTentativa(sessao, acertos, total) : null;
 
   const resumo = {
     tipo: sessao.tipo, acertos, total, xp: xpTotal, moedas: sessao.moedas_ganhas + moedasExtra,
@@ -138,8 +141,9 @@ export async function concluirSessao(sessao) {
     erradas: ['missao', 'treino', 'desafio'].includes(sessao.tipo)
       ? sessao.itens.filter((i) => !i.correta).map((i) => ({ questao_id: i.questao_id, habilidade: i.habilidade, nivel: i.nivel })) : [],
     codigo: sessao.codigo ?? null,
-    simulado: simulado ? resumoSimulado(sessao.itens) : null,
-    chefao
+    simulado: simulado || ehDesafioBim ? resumoSimulado(sessao.itens) : null,
+    chefao,
+    desafio
   };
   await repo.definirConfig('ultimo_resultado', resumo);
   return resumo;

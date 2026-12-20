@@ -48,7 +48,7 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
 | Campo | O que é |
 | :--- | :--- |
 | `id`, `data` | Identificador e quando terminou. |
-| `tipo` | `missao`, `desafio`, `treino`, `mini_simulado`, `simulado_codigo`, `diagnostica` ou `ferias`. |
+| `tipo` | `missao`, `desafio`, `treino`, `mini_simulado`, `simulado_codigo`, `diagnostica`, `ferias`, `chefao` ou `desafio_bimestre` (os dois últimos aceitos pelo painel desde 20/12/2026; `desafio_bimestre` leva `codigo`). |
 | `codigo` | Só em `simulado_codigo`: o código que o aluno digitou (ex.: `S-7QK2`). |
 | `content_version` | Versão do conteúdo quando a sessão foi feita. **Garante o significado das letras gravadas** se o conteúdo mudar depois. |
 | `habilidades` | Habilidades que apareceram na sessão. |
@@ -63,7 +63,7 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
 | `id`, `sessao_id`, `questao_id`, `tempo_seg`, `respondida_em` | Como no 1.0. |
 | `habilidade` | Código da matriz (`9N1.5`). Substitui `bloco_id`. |
 | `tipo` | `multipla_escolha`, `numerica` ou `verdadeiro_falso`. No **2.1** também `lacuna`, `predicao`, `analise_erro`, `ordenar`, `ligar_pares` e `calculo_guiado` (seção 10). |
-| `origem` | `missao`, `revisao`, `reforco`, `desafio`, `treino`, `simulado` ou `diagnostica`. |
+| `origem` | `missao`, `revisao`, `reforco`, `desafio`, `treino`, `simulado`, `diagnostica` ou `chefao`. |
 | `resposta` | **O que o aluno respondeu:** letra (`"A"` a `"D"`), `"V"` ou `"F"`, ou o texto digitado exatamente como foi escrito (`"0,75"`, `"3/5"`, `"-2"`). `null` só em arquivo 1.0 convertido sem a letra ("não registrada"); desde a versão 1.3.4 o app de hoje já grava a letra no 1.0. |
 | `correta` | Verdadeiro ou falso. |
 

@@ -4,6 +4,7 @@ import { resumoHome, resumoMapa } from '../motor/resumos.js';
 import { montarTrilha } from '../motor/trilha.js';
 import { montarStories, marcarVisto } from '../motor/stories.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
+import { desafiosAbertos } from '../motor/sessao-desafio.js';
 import { hoje } from '../util/datas.js';
 import { lerStoriesVistos, gravarStoriesVistos, mostrarAvisoVisuais, marcarAvisoVisuais, mostrarAvisoPassagem, marcarAvisoPassagem } from '../db/preferencias.js';
 import { htmlTopoTrilha, htmlMomento, htmlTrilha, htmlEstrelasFundo, botaoAgora, idDoNo } from './trilha.js';
@@ -75,10 +76,10 @@ async function montarMascote(r, dia) {
 }
 
 export async function render(container, params, { navegar }) {
-  const [r, miniLivre, mapa] = await Promise.all([resumoHome(), miniDaSemanaDisponivel(), resumoMapa()]);
+  const [r, miniLivre, mapa, desafios] = await Promise.all([resumoHome(), miniDaSemanaDisponivel(), resumoMapa(), desafiosAbertos()]);
   const dia = hoje();
   const ctx = {
-    dia, miniLivre, vistos: lerStoriesVistos(dia), instalar: instalarEmAberto(), ios: emIphone(),
+    dia, miniLivre, desafios, vistos: lerStoriesVistos(dia), instalar: instalarEmAberto(), ios: emIphone(),
     novosVisuais: mostrarAvisoVisuais(), passagem: mostrarAvisoPassagem(), curiosidade: await textoCuriosidade(r)
   };
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
