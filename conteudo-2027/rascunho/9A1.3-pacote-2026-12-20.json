@@ -1,0 +1,1488 @@
+[
+  {
+    "id": "9A1.3_q016",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe a sequência na tabela. Qual é o próximo número (5º termo)?",
+    "alternativas": [
+      "13",
+      "12",
+      "11",
+      "14"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A sequência soma 2 a cada passo: 5, 7, 9, 11, 13.",
+    "explicacao_erro": "Padrão: +2 em cada termo.",
+    "explicacao_alternativas": {
+      "C": "11 não confere: 4º termo.",
+      "B": "12 não confere: somou 1.",
+      "D": "14 não confere: somou 3."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Sequência",
+        "cabecalho": [
+          "Posição",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "1º",
+            "5"
+          ],
+          [
+            "2º",
+            "7"
+          ],
+          [
+            "3º",
+            "9"
+          ],
+          [
+            "4º",
+            "11"
+          ],
+          [
+            "5º",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q017",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de colunas mostra uma sequência de múltiplos de 5. Qual é o 5º termo?",
+    "alternativas": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 5, 10, 15, 20, 25.",
+    "explicacao_erro": "A resposta correta é 25 (5, 10, 15, 20, 25).",
+    "explicacao_alternativas": {
+      "A": "20 não confere: 4º termo.",
+      "C": "30 não confere: 6º termo.",
+      "D": "35 não confere: 7º termo."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Múltiplos de 5",
+        "categorias": [
+          "1º",
+          "2º",
+          "3º",
+          "4º"
+        ],
+        "series": [
+          {
+            "nome": "Val",
+            "valores": [
+              5,
+              10,
+              15,
+              20
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q018",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A sequência na tabela dobra a cada passo. Qual é o 4º termo?",
+    "alternativas": [
+      "12",
+      "16",
+      "24",
+      "20"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 3, 6, 12, 24.",
+    "explicacao_erro": "Multiplicando por 2: 12 × 2 = 24.",
+    "explicacao_alternativas": {
+      "A": "12 não confere: somou 6.",
+      "B": "16 não confere: erro.",
+      "D": "20 não confere: erro."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Dobro",
+        "cabecalho": [
+          "Posição",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "1º",
+            "3"
+          ],
+          [
+            "2º",
+            "6"
+          ],
+          [
+            "3º",
+            "12"
+          ],
+          [
+            "4º",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q019",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta numérica, os pontos saltam de 3 em 3. Qual é o próximo ponto após 11?",
+    "alternativas": [
+      "13",
+      "16",
+      "15",
+      "14"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 2, 5, 8, 11, 14.",
+    "explicacao_erro": "A resposta correta é 14 (2, 5, 8, 11, 14).",
+    "explicacao_alternativas": {
+      "A": "13 não confere: 11+2.",
+      "C": "15 não confere: 11+4.",
+      "B": "16 não confere: 11+5."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 16,
+        "passo": 4,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": 2,
+            "rotulo": "1º"
+          },
+          {
+            "valor": 5,
+            "rotulo": "2º"
+          },
+          {
+            "valor": 8,
+            "rotulo": "3º"
+          },
+          {
+            "valor": 11,
+            "rotulo": "4º"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q020",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão algébrica gera os termos da tabela (n = posição)?",
+    "alternativas": [
+      "2n",
+      "n + 1",
+      "2n + 1",
+      "3n"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2(1)=2, 2(2)=4, 2(3)=6, 2(4)=8.",
+    "explicacao_erro": "Cada termo é o dobro da posição: 2n.",
+    "explicacao_alternativas": {
+      "B": "n + 1 não confere: para n=2 daria 3.",
+      "C": "2n + 1 não confere: para n=1 daria 3.",
+      "D": "3n não confere: para n=1 daria 3."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Regra",
+        "cabecalho": [
+          "n",
+          "Termo"
+        ],
+        "linhas": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "2",
+            "4"
+          ],
+          [
+            "3",
+            "6"
+          ],
+          [
+            "4",
+            "8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q021",
+    "habilidade": "9A1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o próximo número da sequência decrescente da tabela (20, 17, 14, 11, ?)?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Subtraiu 2 em vez de 3."
+      }
+    ],
+    "explicacao_acerto": "Correto! 11 − 3 = 8.",
+    "explicacao_erro": "O padrão subtrai 3 a cada termo.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Decrescente",
+        "cabecalho": [
+          "Posição",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "1º",
+            "20"
+          ],
+          [
+            "2º",
+            "17"
+          ],
+          [
+            "3º",
+            "14"
+          ],
+          [
+            "4º",
+            "11"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q022",
+    "habilidade": "9A1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos quadradinhos terá a próxima figura (4ª) seguindo a sequência 1, 4, 9, ? (quadrados perfeitos)?",
+    "resposta": "16",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Somou 3."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4² = 16 quadradinhos.",
+    "explicacao_erro": "O padrão é n²: 1², 2², 3², 4² = 16.",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 4,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "rotulo": "3ª"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q023",
+    "habilidade": "9A1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na tabela, a regra que gera os valores é 3n (triplo da posição).",
+    "correta": true,
+    "explicacao_acerto": "Correto! 3×1=3, 3×2=6, 3×3=9.",
+    "explicacao_erro": "Todos os termos seguem 3n.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Regra",
+        "cabecalho": [
+          "n",
+          "Termo"
+        ],
+        "linhas": [
+          [
+            "1",
+            "3"
+          ],
+          [
+            "2",
+            "6"
+          ],
+          [
+            "3",
+            "9"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q024",
+    "habilidade": "9A1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O próximo termo da sequência 1, 3, 6, 10 (gráfico) é 14.",
+    "correta": false,
+    "explicacao_acerto": "Correto! As diferenças são +2, +3, +4, logo a próxima é +5: 10 + 5 = 15.",
+    "explicacao_erro": "10 + 5 = 15 (números triangulares).",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Triangulares",
+        "categorias": [
+          "1º",
+          "2º",
+          "3º",
+          "4º"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              1,
+              3,
+              6,
+              10
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q025",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o 5º termo da sequência de potências de 2 na tabela (2, 4, 8, 16, ?)?",
+    "alternativas": [
+      "24",
+      "32",
+      "30",
+      "28"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 16 × 2 = 32 (2⁵).",
+    "explicacao_erro": "Dobramos o termo anterior: 32.",
+    "explicacao_alternativas": {
+      "A": "24 não confere: somou 8.",
+      "D": "28 não confere: erro.",
+      "C": "30 não confere: erro."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Potências",
+        "cabecalho": [
+          "n",
+          "2ⁿ"
+        ],
+        "linhas": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "2",
+            "4"
+          ],
+          [
+            "3",
+            "8"
+          ],
+          [
+            "4",
+            "16"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q026",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o próximo número de 4, 8, 12, 16, ...?",
+    "alternativas": [
+      "18",
+      "22",
+      "20",
+      "24"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Soma 4: 16 + 4 = 20.",
+    "explicacao_erro": "A resposta correta é 20 (Soma 4: 16 + 4 = 20).",
+    "explicacao_alternativas": {
+      "A": "18 não confere: +2.",
+      "B": "22 não confere: +6.",
+      "D": "24 não confere: +8."
+    }
+  },
+  {
+    "id": "9A1.3_q027",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o termo que falta em 10, 20, ?, 40, 50?",
+    "alternativas": [
+      "25",
+      "32",
+      "35",
+      "30"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Padrão +10: 30.",
+    "explicacao_erro": "A resposta correta é 30 (Padrão +10: 30).",
+    "explicacao_alternativas": {
+      "A": "25 não confere: erro.",
+      "C": "35 não confere: erro.",
+      "B": "32 não confere: erro."
+    }
+  },
+  {
+    "id": "9A1.3_q028",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na sequência de números ímpares 1, 3, 5, 7, ..., qual é o 6º termo?",
+    "alternativas": [
+      "11",
+      "9",
+      "13",
+      "15"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2(6) − 1 = 11.",
+    "explicacao_erro": "A resposta correta é 11 (2(6) − 1 = 11).",
+    "explicacao_alternativas": {
+      "B": "9 não confere: 5º termo.",
+      "C": "13 não confere: 7º termo.",
+      "D": "15 não confere: 8º termo."
+    }
+  },
+  {
+    "id": "9A1.3_q029",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o próximo termo de 100, 90, 80, 70, ...?",
+    "alternativas": [
+      "65",
+      "60",
+      "55",
+      "50"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Subtrai 10: 60.",
+    "explicacao_erro": "A resposta correta é 60 (Subtrai 10: 60).",
+    "explicacao_alternativas": {
+      "A": "65 não confere: −5.",
+      "C": "55 não confere: −15.",
+      "D": "50 não confere: −20."
+    }
+  },
+  {
+    "id": "9A1.3_q030",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão dá o n-ésimo número ímpar (1, 3, 5, ...)?",
+    "alternativas": [
+      "n + 2",
+      "2n",
+      "2n − 1",
+      "n²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2(1)−1=1, 2(2)−1=3, 2(3)−1=5.",
+    "explicacao_erro": "Regra dos ímpares: 2n − 1.",
+    "explicacao_alternativas": {
+      "B": "2n não confere: pares.",
+      "A": "n + 2 não confere: dá 3, 4, 5.",
+      "D": "n² não confere: quadrados."
+    }
+  },
+  {
+    "id": "9A1.3_q031",
+    "habilidade": "9A1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o 10º termo da sequência 3n (3, 6, 9, ...)?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "13",
+        "motivo": "Somou 10 + 3."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 × 10 = 30.",
+    "explicacao_erro": "A resposta correta é 30 (3 × 10 = 30)."
+  },
+  {
+    "id": "9A1.3_q032",
+    "habilidade": "9A1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o próximo número de 1, 2, 4, 8, ...?",
+    "resposta": "16",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Somou 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! 8 × 2 = 16.",
+    "explicacao_erro": "A resposta correta é 16 (8 × 2 = 16)."
+  },
+  {
+    "id": "9A1.3_q033",
+    "habilidade": "9A1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A sequência 5, 10, 15, 20 cresce com razão constante +5.",
+    "correta": true,
+    "explicacao_acerto": "Correto! A diferença entre termos consecutivos é sempre 5.",
+    "explicacao_erro": "Trata-se de uma progressão aritmética de razão 5."
+  },
+  {
+    "id": "9A1.3_q034",
+    "habilidade": "9A1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na sequência de Fibonacci (1, 1, 2, 3, 5, ...), o próximo termo é 7.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Cada termo é a soma dos dois anteriores: 3 + 5 = 8.",
+    "explicacao_erro": "A afirmação é falso (Cada termo é a soma dos dois anteriores: 3 + 5 = 8)."
+  },
+  {
+    "id": "9A1.3_q035",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a regra recursiva da sequência 6, 12, 18, 24, ...?",
+    "alternativas": [
+      "Subtrair 6",
+      "Multiplicar o anterior por 2",
+      "Somar 12 ao anterior",
+      "Somar 6 ao anterior"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Sempre somamos 6.",
+    "explicacao_erro": "A resposta correta é Somar 6 ao anterior (Sempre somamos 6).",
+    "explicacao_alternativas": {
+      "B": "Multiplicar o anterior por 2 não confere: daria 6, 12, 24.",
+      "C": "Somar 12 ao anterior não confere: daria 6, 18.",
+      "A": "Subtrair 6 não confere: diminuiria."
+    }
+  },
+  {
+    "id": "9A1.3_q036",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão algébrica gera exatamente a tabela (n = posição)?",
+    "alternativas": [
+      "3n − 1",
+      "2n + 1",
+      "n + 3",
+      "2n + 2"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 3(1)−1=2, 3(2)−1=5, 3(3)−1=8, 3(4)−1=11.",
+    "explicacao_erro": "A razão é 3 (coeficiente de n); ajustando para n=1 dar 2: 3n − 1.",
+    "explicacao_alternativas": {
+      "B": "2n + 1 não confere: para n=2 dá 5.",
+      "C": "n + 3 não confere: para n=1 dá 4.",
+      "D": "2n + 2 não confere: para n=1 dá 4."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Lei de formação",
+        "cabecalho": [
+          "n",
+          "Termo"
+        ],
+        "linhas": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "2",
+            "5"
+          ],
+          [
+            "3",
+            "8"
+          ],
+          [
+            "4",
+            "11"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q037",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A sequência de quadrados na tabela (1º=1, 2º=4, 3º=9...) tem qual 7º termo?",
+    "alternativas": [
+      "36",
+      "49",
+      "42",
+      "64"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 7² = 49.",
+    "explicacao_erro": "Termo geral n² ⇒ 7² = 49.",
+    "explicacao_alternativas": {
+      "A": "36 não confere: 6².",
+      "C": "42 não confere: erro.",
+      "D": "64 não confere: 8²."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadrados",
+        "cabecalho": [
+          "n",
+          "n²"
+        ],
+        "linhas": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "2",
+            "4"
+          ],
+          [
+            "3",
+            "9"
+          ],
+          [
+            "7",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q038",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma sequência figural de palitos usa 4 na 1ª figura, 7 na 2ª e 10 na 3ª (gráfico). Quantos palitos terá a 10ª figura?",
+    "alternativas": [
+      "28",
+      "30",
+      "31",
+      "34"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Fórmula 3n + 1 ⇒ 3(10) + 1 = 31 palitos.",
+    "explicacao_erro": "Cada nova figura acrescenta 3 palitos: 3n + 1.",
+    "explicacao_alternativas": {
+      "A": "28 não confere: 3×9+1.",
+      "B": "30 não confere: 3×10.",
+      "D": "34 não confere: 3×11+1."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Palitos",
+        "categorias": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              4,
+              7,
+              10
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q039",
+    "habilidade": "9A1.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o 20º termo da sequência definida por T(n) = 4n + 2 na tabela?",
+    "resposta": "82",
+    "erros_previstos": [
+      {
+        "resposta": "80",
+        "motivo": "Esqueceu de somar 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4 × 20 + 2 = 82.",
+    "explicacao_erro": "A resposta correta é 82 (4 × 20 + 2 = 82).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Termo geral",
+        "cabecalho": [
+          "n",
+          "4n + 2"
+        ],
+        "linhas": [
+          [
+            "1",
+            "6"
+          ],
+          [
+            "2",
+            "10"
+          ],
+          [
+            "20",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q040",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta, uma sequência segue o padrão +2,5. Qual é o próximo termo após 7,5?",
+    "alternativas": [
+      "9,5",
+      "11",
+      "10,5",
+      "10"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 7,5 + 2,5 = 10.",
+    "explicacao_erro": "A resposta correta é 10 (7,5 + 2,5 = 10).",
+    "explicacao_alternativas": {
+      "A": "9,5 não confere: +2.",
+      "C": "10,5 não confere: +3.",
+      "B": "11 não confere: +3,5."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 12,
+        "passo": 2,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": 2.5,
+            "rotulo": "1º"
+          },
+          {
+            "valor": 5,
+            "rotulo": "2º"
+          },
+          {
+            "valor": 7.5,
+            "rotulo": "3º"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q041",
+    "habilidade": "9A1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A sequência 2, 6, 18, 54 (tabela) é formada multiplicando cada termo por 3.",
+    "correta": true,
+    "explicacao_acerto": "Correto! 2×3=6, 6×3=18, 18×3=54.",
+    "explicacao_erro": "Progressão geométrica de razão 3.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "PG",
+        "cabecalho": [
+          "Posição",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "1º",
+            "2"
+          ],
+          [
+            "2º",
+            "6"
+          ],
+          [
+            "3º",
+            "18"
+          ],
+          [
+            "4º",
+            "54"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q042",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de n (posição) em que o termo da sequência T(n) = 5n − 2 (tabela) vale 48?",
+    "alternativas": [
+      "10",
+      "9",
+      "8",
+      "11"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 5n − 2 = 48 ⇒ 5n = 50 ⇒ n = 10.",
+    "explicacao_erro": "A resposta correta é 10 (5n − 2 = 48 ⇒ 5n = 50 ⇒ n = 10).",
+    "explicacao_alternativas": {
+      "C": "8 não confere: 38.",
+      "B": "9 não confere: 43.",
+      "D": "11 não confere: 53."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Posição",
+        "cabecalho": [
+          "Regra",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "5n − 2",
+            "48"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q043",
+    "habilidade": "9A1.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma sequência começa em 3 e multiplica por 2 a cada termo (tabela). Qual é o 5º termo?",
+    "resposta": "48",
+    "erros_previstos": [
+      {
+        "resposta": "24",
+        "motivo": "Parou no 4º termo."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3, 6, 12, 24, 48.",
+    "explicacao_erro": "A resposta correta é 48 (3, 6, 12, 24, 48).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Crescimento",
+        "cabecalho": [
+          "n",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "1",
+            "3"
+          ],
+          [
+            "2",
+            "6"
+          ],
+          [
+            "3",
+            "12"
+          ],
+          [
+            "5",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q044",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela mostra 3 termos de uma sequência. Qual é o termo geral?",
+    "alternativas": [
+      "2n + 1",
+      "n² + 1",
+      "n + 2",
+      "3n"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 1²+1=2, 2²+1=5, 3²+1=10.",
+    "explicacao_erro": "Cada termo é o quadrado da posição mais 1.",
+    "explicacao_alternativas": {
+      "A": "2n + 1 não confere: para n=3 daria 7.",
+      "C": "n + 2 não confere: para n=3 daria 5.",
+      "D": "3n não confere: para n=1 daria 3."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadrática",
+        "cabecalho": [
+          "n",
+          "Termo"
+        ],
+        "linhas": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "2",
+            "5"
+          ],
+          [
+            "3",
+            "10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q045",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos quadradinhos terá a borda de um quadrado n × n (exemplo 4 × 4 na malha) para n = 10?",
+    "alternativas": [
+      "32",
+      "40",
+      "36",
+      "44"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Fórmula da borda: 4n − 4. Para n = 10: 40 − 4 = 36.",
+    "explicacao_erro": "Subtraímos os 4 cantos contados em dobro: 4(10) − 4 = 36.",
+    "explicacao_alternativas": {
+      "A": "32 não confere: erro.",
+      "B": "Contou os 4 cantos duas vezes.",
+      "D": "44 não confere: erro."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 4,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "rotulo": "4×4"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q046",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma dos 5 primeiros termos da sequência 2, 5, 8, ... (tabela)?",
+    "alternativas": [
+      "35",
+      "50",
+      "45",
+      "40"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Termos: 2, 5, 8, 11, 14. Soma = 2+5+8+11+14 = 40.",
+    "explicacao_erro": "PA: (2 + 14) × 5 ÷ 2 = 40.",
+    "explicacao_alternativas": {
+      "A": "35 não confere: erro de soma.",
+      "C": "45 não confere: erro de soma.",
+      "B": "50 não confere: erro de soma."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Soma PA",
+        "cabecalho": [
+          "n",
+          "Termo"
+        ],
+        "linhas": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "2",
+            "5"
+          ],
+          [
+            "3",
+            "8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q047",
+    "habilidade": "9A1.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o 10º número triangular usando T(n) = n(n + 1)/2 (tabela)?",
+    "resposta": "55",
+    "erros_previstos": [
+      {
+        "resposta": "50",
+        "motivo": "Dividiu n² por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! 10 × 11 ÷ 2 = 55.",
+    "explicacao_erro": "A resposta correta é 55 (10 × 11 ÷ 2 = 55).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Triangulares",
+        "cabecalho": [
+          "n",
+          "n(n+1)/2"
+        ],
+        "linhas": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "2",
+            "3"
+          ],
+          [
+            "3",
+            "6"
+          ],
+          [
+            "4",
+            "10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q048",
+    "habilidade": "9A1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma sequência alterna sinais: 1, −2, 4, −8, ... (tabela). Qual é o 6º termo?",
+    "alternativas": [
+      "−32",
+      "−16",
+      "16",
+      "32"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Razão −2: 1, −2, 4, −8, 16, −32.",
+    "explicacao_erro": "6º termo = 16 × (−2) = −32.",
+    "explicacao_alternativas": {
+      "B": "5º termo invertido.",
+      "C": "16 não confere: 5º termo.",
+      "D": "32 não confere: errou o sinal."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Alternada",
+        "cabecalho": [
+          "n",
+          "Termo"
+        ],
+        "linhas": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "2",
+            "−2"
+          ],
+          [
+            "3",
+            "4"
+          ],
+          [
+            "4",
+            "−8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q049",
+    "habilidade": "9A1.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma sequência linear com a₁ = 7 e a₅ = 23 (tabela), qual é a razão constante r?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "16",
+        "motivo": "Não dividiu por 4 passos."
+      }
+    ],
+    "explicacao_acerto": "Correto! (23 − 7) ÷ (5 − 1) = 16 ÷ 4 = 4.",
+    "explicacao_erro": "De a₁ até a₅ há 4 passos de tamanho 4.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "PA",
+        "cabecalho": [
+          "Termo",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "1º",
+            "7"
+          ],
+          [
+            "5º",
+            "23"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.3_q050",
+    "habilidade": "9A1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na tabela, as expressões n² e 2n + (n−1)² − 1 geram exatamente os mesmos valores para n = 1, 2 e 3.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Expandindo: 2n + (n² − 2n + 1) − 1 = n² para todo n.",
+    "explicacao_erro": "As duas expressões são algebricamente idênticas a n².",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equivalência",
+        "cabecalho": [
+          "n",
+          "n²"
+        ],
+        "linhas": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "2",
+            "4"
+          ],
+          [
+            "3",
+            "9"
+          ]
+        ]
+      }
+    }
+  }
+]

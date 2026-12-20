@@ -1,0 +1,1506 @@
+[
+  {
+    "id": "9A1.5_q016",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual par ordenado (x, y) é solução da equação <strong>x + y = 7</strong>?",
+    "alternativas": [
+      "(2, 5)",
+      "(3, 5)",
+      "(4, 2)",
+      "(1, 5)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2 + 5 = 7, então (2, 5) satisfaz a equação.",
+    "explicacao_erro": "Substitua x e y em x + y e verifique qual soma dá 7.",
+    "explicacao_alternativas": {
+      "B": "(3, 5) não confere: 3 + 5 = 8, não 7.",
+      "C": "(4, 2) não confere: 4 + 2 = 6, não 7.",
+      "D": "(1, 5) não confere: 1 + 5 = 6, não 7."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Teste de pares",
+        "cabecalho": [
+          "Par",
+          "x",
+          "y"
+        ],
+        "linhas": [
+          [
+            "(2, 5)",
+            "2",
+            "5"
+          ],
+          [
+            "(3, 5)",
+            "3",
+            "5"
+          ],
+          [
+            "(4, 2)",
+            "4",
+            "2"
+          ],
+          [
+            "(1, 5)",
+            "1",
+            "5"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q017",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma feira, maçãs (x) e peras (y) somam 9 frutas: <strong>x + y = 9</strong>. Se foram compradas 4 maçãs, quantas peras foram compradas?",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "13"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! 4 + y = 9 dá y = 5 peras.",
+    "explicacao_erro": "Substitua x = 4 em x + y = 9 e isole y.",
+    "explicacao_alternativas": {
+      "A": "4 não confere: 4 + 4 = 8.",
+      "C": "6 não confere: 4 + 6 = 10.",
+      "D": "Somou 4 + 9 em vez de subtrair."
+    }
+  },
+  {
+    "id": "9A1.5_q018",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na equação <strong>y = 2x + 1</strong>, qual é o valor de <strong>y</strong> quando <strong>x = 3</strong>?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Esqueceu de somar 1."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Calculou 2 + 3 em vez de 2·3 + 1."
+      }
+    ],
+    "explicacao_acerto": "Exato! y = 2·3 + 1 = 7.",
+    "explicacao_erro": "Substitua x por 3, multiplique por 2 e some 1.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Valores de y = 2x + 1",
+        "cabecalho": [
+          "x",
+          "y"
+        ],
+        "linhas": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "3"
+          ],
+          [
+            "2",
+            "5"
+          ],
+          [
+            "3",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q019",
+    "habilidade": "9A1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto <strong>(0, 4)</strong> pertence à reta da equação <strong>y = x + 4</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Para x = 0, temos y = 0 + 4 = 4.",
+    "explicacao_erro": "Substitua x = 0 na equação: y = 0 + 4 = 4.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          4
+        ],
+        "y": [
+          -1,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 4,
+            "rotulo": "P"
+          }
+        ],
+        "coordenadas": true,
+        "funcoes": [
+          {
+            "a": 1,
+            "b": 4
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q020",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe o ponto <strong>A</strong> marcado no plano cartesiano. Qual par ordenado representa A?",
+    "alternativas": [
+      "(-2, 3)",
+      "(3, 2)",
+      "(2, 3)",
+      "(2, -3)"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Certo! A está em x = 2 e y = 3, logo A = (2, 3).",
+    "explicacao_erro": "Leia primeiro a coordenada x (horizontal) e depois y (vertical).",
+    "explicacao_alternativas": {
+      "B": "(3, 2) não confere: inverteu x e y.",
+      "A": "A está à direita do eixo y, então x é positivo.",
+      "D": "A está acima do eixo x, então y é positivo."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          5
+        ],
+        "y": [
+          -1,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 3,
+            "rotulo": "A"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q021",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>y</strong> quando <strong>x = 0</strong> na equação <strong>y = 3x − 2</strong>?",
+    "resposta": "-2",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Esqueceu o sinal negativo."
+      },
+      {
+        "resposta": "1",
+        "motivo": "Calculou 3 − 2 sem zerar 3x."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 3·0 − 2 = −2.",
+    "explicacao_erro": "Para x = 0, o termo 3x vale zero."
+  },
+  {
+    "id": "9A1.5_q022",
+    "habilidade": "9A1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Toda equação do 1º grau com duas variáveis (ax + by = c, com a e b não nulos) tem como gráfico uma <strong>reta</strong> no plano cartesiano.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Equações lineares em duas variáveis representam retas.",
+    "explicacao_erro": "Uma equação do 1º grau em x e y sempre gera uma reta."
+  },
+  {
+    "id": "9A1.5_q023",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual dos pontos abaixo está sobre o <strong>eixo x</strong> (onde y = 0)?",
+    "alternativas": [
+      "(0, 5)",
+      "(1, 5)",
+      "(5, 5)",
+      "(5, 0)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Exato! Todo ponto sobre o eixo x tem y = 0.",
+    "explicacao_erro": "No eixo x, a segunda coordenada (y) é sempre 0.",
+    "explicacao_alternativas": {
+      "A": "(0, 5) está sobre o eixo y.",
+      "C": "(5, 5) não confere: y = 5 ≠ 0.",
+      "B": "(1, 5) não confere: y = 5 ≠ 0."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          6
+        ],
+        "y": [
+          -1,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 5,
+            "y": 0,
+            "rotulo": "P"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q024",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um estacionamento cobra R$ 5 fixos mais R$ 2 por hora (<strong>y = 2x + 5</strong>). Quanto paga quem fica 4 horas?",
+    "resposta": "13",
+    "erros_previstos": [
+      {
+        "resposta": "11",
+        "motivo": "Calculou 2 + 4 + 5."
+      },
+      {
+        "resposta": "8",
+        "motivo": "Esqueceu a taxa fixa de 5."
+      }
+    ],
+    "explicacao_acerto": "Correto! y = 2·4 + 5 = 13 reais.",
+    "explicacao_erro": "Substitua x = 4 em y = 2x + 5."
+  },
+  {
+    "id": "9A1.5_q025",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na equação <strong>y = x − 3</strong>, quando <strong>y = 0</strong>, qual é o valor de <strong>x</strong>?",
+    "alternativas": [
+      "3",
+      "0",
+      "−3",
+      "6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! 0 = x − 3 implica x = 3.",
+    "explicacao_erro": "Substitua y = 0 e resolva x − 3 = 0.",
+    "explicacao_alternativas": {
+      "C": "−3 não confere: −3 − 3 = −6.",
+      "B": "0 não confere: 0 − 3 = −3.",
+      "D": "6 não confere: 6 − 3 = 3."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          5
+        ],
+        "y": [
+          -4,
+          3
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": -3
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q026",
+    "habilidade": "9A1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O par <strong>(1, 2)</strong> é solução da equação <strong>2x + y = 5</strong>.",
+    "correta": false,
+    "explicacao_acerto": "Falso! 2·1 + 2 = 4, que é diferente de 5.",
+    "explicacao_erro": "Teste x = 1 e y = 2: 2·1 + 2 = 4 ≠ 5."
+  },
+  {
+    "id": "9A1.5_q027",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Pela tabela, qual equação relaciona <strong>x</strong> e <strong>y</strong>?",
+    "alternativas": [
+      "y = x + 1",
+      "y = 2x",
+      "y = x + 2",
+      "y = 3x"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Certo! Em todas as linhas, y é o dobro de x (y = 2x).",
+    "explicacao_erro": "Compare cada valor de y com o correspondente valor de x.",
+    "explicacao_alternativas": {
+      "A": "Para x = 2, x + 1 = 3 ≠ 4.",
+      "C": "Para x = 1, x + 2 = 3 ≠ 2.",
+      "D": "Para x = 1, 3x = 3 ≠ 2."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Relação entre x e y",
+        "cabecalho": [
+          "x",
+          "y"
+        ],
+        "linhas": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "2",
+            "4"
+          ],
+          [
+            "3",
+            "6"
+          ],
+          [
+            "4",
+            "8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q028",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos pontos distintos são suficientes para determinar e traçar uma <strong>reta</strong> no plano cartesiano?",
+    "resposta": "2",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Por um único ponto passam infinitas retas."
+      },
+      {
+        "resposta": "3",
+        "motivo": "Basta um número menor de pontos."
+      }
+    ],
+    "explicacao_acerto": "Exato! Por dois pontos distintos passa uma única reta.",
+    "explicacao_erro": "Dois pontos distintos já definem uma reta única."
+  },
+  {
+    "id": "9A1.5_q029",
+    "habilidade": "9A1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A reta <strong>y = −x</strong> passa pela origem <strong>(0, 0)</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Quando x = 0, y = −0 = 0.",
+    "explicacao_erro": "Substitua x = 0 em y = −x.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -3,
+          3
+        ],
+        "y": [
+          -3,
+          3
+        ],
+        "funcoes": [
+          {
+            "a": -1,
+            "b": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q030",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma de dois números x e y é 12 (<strong>x + y = 12</strong>). Se y = 7, quanto vale x?",
+    "alternativas": [
+      "4",
+      "6",
+      "5",
+      "19"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! x = 12 − 7 = 5.",
+    "explicacao_erro": "Isole x subtraindo 7 de 12.",
+    "explicacao_alternativas": {
+      "A": "4 não confere: 4 + 7 = 11.",
+      "B": "6 não confere: 6 + 7 = 13.",
+      "D": "Somou em vez de subtrair."
+    }
+  },
+  {
+    "id": "9A1.5_q031",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta <strong>y = x + 2</strong>, qual é a coordenada <strong>y</strong> do ponto cuja coordenada <strong>x</strong> é <strong>4</strong>?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Subtraiu em vez de somar."
+      },
+      {
+        "resposta": "8",
+        "motivo": "Multiplicou 4 por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! y = 4 + 2 = 6.",
+    "explicacao_erro": "Substitua x = 4 em y = x + 2.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          5
+        ],
+        "y": [
+          -1,
+          7
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": 2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q032",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual par ordenado é solução de <strong>y = 3x</strong>?",
+    "alternativas": [
+      "(1, 4)",
+      "(2, 5)",
+      "(3, 6)",
+      "(2, 6)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! Para x = 2, y = 3·2 = 6.",
+    "explicacao_erro": "Multiplique x por 3 e confira se dá y.",
+    "explicacao_alternativas": {
+      "A": "(1, 4) não confere: 3·1 = 3 ≠ 4.",
+      "C": "(3, 6) não confere: 3·3 = 9 ≠ 6.",
+      "B": "(2, 5) não confere: 3·2 = 6 ≠ 5."
+    }
+  },
+  {
+    "id": "9A1.5_q033",
+    "habilidade": "9A1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A equação <strong>x + y = 4</strong> possui apenas uma única solução real.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Existem infinitos pares (x, y) cuja soma é 4.",
+    "explicacao_erro": "Uma equação linear com duas variáveis tem infinitas soluções."
+  },
+  {
+    "id": "9A1.5_q034",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A reta do gráfico corta o eixo y em qual ponto?",
+    "alternativas": [
+      "(0, 1)",
+      "(1, 0)",
+      "(0, −1)",
+      "(−1, 0)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! Quando x = 0, a reta y = x + 1 corta o eixo y em (0, 1).",
+    "explicacao_erro": "Procure onde a reta cruza a linha vertical x = 0.",
+    "explicacao_alternativas": {
+      "B": "Esse é o ponto (1, 0), no eixo x.",
+      "C": "O corte no eixo y é positivo.",
+      "D": "Esse é o ponto (−1, 0), no eixo x."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -3,
+          3
+        ],
+        "y": [
+          -2,
+          4
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q035",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>x</strong> na equação <strong>2x + y = 10</strong> quando <strong>y = 4</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Esqueceu de dividir por 2."
+      },
+      {
+        "resposta": "7",
+        "motivo": "Somou 4 em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Isso! 2x + 4 = 10 → 2x = 6 → x = 3.",
+    "explicacao_erro": "Substitua y = 4 e resolva 2x = 6."
+  },
+  {
+    "id": "9A1.5_q036",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual equação corresponde à reta desenhada no plano cartesiano?",
+    "alternativas": [
+      "y = x + 1",
+      "y = 2x + 1",
+      "y = 2x − 1",
+      "y = −2x + 1"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Perfeito! Passa por (0, 1) e (1, 3): coeficiente angular 2 e linear 1.",
+    "explicacao_erro": "Leia o ponto no eixo y (valor de b) e o quanto y sobe quando x aumenta 1.",
+    "explicacao_alternativas": {
+      "A": "Para x = 1, x + 1 = 2, mas a reta passa por (1, 3).",
+      "C": "A reta corta o eixo y em +1, não −1.",
+      "D": "A reta é crescente, então a inclinação é positiva."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          3
+        ],
+        "y": [
+          -3,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 1,
+            "rotulo": "A"
+          },
+          {
+            "x": 1,
+            "y": 3,
+            "rotulo": "B"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": 2,
+            "b": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q037",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em qual valor de <strong>x</strong> a reta <strong>y = −x + 4</strong> corta o eixo x?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "-4",
+        "motivo": "Inverteu o sinal ao passar −x para o outro lado."
+      },
+      {
+        "resposta": "0",
+        "motivo": "0 é onde ela corta o eixo y, não o eixo x."
+      }
+    ],
+    "explicacao_acerto": "Correto! Para y = 0, temos 0 = −x + 4 → x = 4.",
+    "explicacao_erro": "Faça y = 0 e resolva a equação.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          5
+        ],
+        "y": [
+          -1,
+          5
+        ],
+        "funcoes": [
+          {
+            "a": -1,
+            "b": 4
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q038",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um táxi cobra R$ 6 de bandeirada + R$ 2 por km (<strong>y = 2x + 6</strong>). Pela tabela, qual é o valor de <strong>y</strong> para <strong>x = 5 km</strong>?",
+    "alternativas": [
+      "R$ 13",
+      "R$ 14",
+      "R$ 16",
+      "R$ 18"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! y = 2·5 + 6 = 16 reais.",
+    "explicacao_erro": "Substitua x = 5 na fórmula y = 2x + 6.",
+    "explicacao_alternativas": {
+      "A": "R$ 13 não confere: 2 + 5 + 6 = 13.",
+      "B": "R$ 14 não confere: 2·4 + 6 = 14.",
+      "D": "R$ 18 não confere: 2·6 + 6 = 18."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço da corrida",
+        "cabecalho": [
+          "x (km)",
+          "y (R$)"
+        ],
+        "linhas": [
+          [
+            "0",
+            "6"
+          ],
+          [
+            "2",
+            "10"
+          ],
+          [
+            "3",
+            "12"
+          ],
+          [
+            "5",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q039",
+    "habilidade": "9A1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As retas <strong>y = x + 1</strong> e <strong>y = x − 2</strong> se cruzam no primeiro quadrante.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Elas têm o mesmo coeficiente angular (1), logo são paralelas e nunca se cruzam.",
+    "explicacao_erro": "Compare o coeficiente que multiplica x nas duas equações.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -3,
+          3
+        ],
+        "y": [
+          -3,
+          4
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": 1
+          },
+          {
+            "a": 1,
+            "b": -2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q040",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto <strong>(2, k)</strong> pertence à reta <strong>3x + y = 11</strong>. Qual é o valor de <strong>k</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Calculou 11 − 2 sem multiplicar 2 por 3."
+      },
+      {
+        "resposta": "17",
+        "motivo": "Somou 6 + 11; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 3·2 + k = 11 → 6 + k = 11 → k = 5.",
+    "explicacao_erro": "Substitua x = 2 e y = k na equação.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          4
+        ],
+        "y": [
+          -1,
+          10
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 5,
+            "rotulo": "P"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -3,
+            "b": 11
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q041",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual reta do gráfico representa a equação <strong>x + y = 3</strong>?",
+    "alternativas": [
+      "A reta que passa por (0, 3) e (1, 4)",
+      "A reta que passa por (0, −3) e (3, 0)",
+      "A reta que passa por (0, 0) e (1, 3)",
+      "A reta que passa por (0, 3) e (3, 0)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! 0 + 3 = 3 e 3 + 0 = 3.",
+    "explicacao_erro": "Reescreva como y = −x + 3 e teste os pares.",
+    "explicacao_alternativas": {
+      "B": "Em (0, −3), 0 + (−3) = −3 ≠ 3.",
+      "C": "Em (0, 0), 0 + 0 = 0 ≠ 3.",
+      "A": "Em (1, 4), 1 + 4 = 5 ≠ 3."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          4
+        ],
+        "y": [
+          -1,
+          4
+        ],
+        "pontos": [
+          {
+            "x": 0,
+            "y": 3,
+            "rotulo": "A"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "rotulo": "B"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -1,
+            "b": 3
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q042",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a coordenada <strong>x</strong> do ponto de interseção das retas <strong>y = x + 1</strong> e <strong>y = −x + 5</strong>?",
+    "resposta": "2",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "3 é a coordenada y do encontro, não x."
+      },
+      {
+        "resposta": "4",
+        "motivo": "Esqueceu de dividir 4 por 2."
+      }
+    ],
+    "explicacao_acerto": "Exato! x + 1 = −x + 5 → 2x = 4 → x = 2.",
+    "explicacao_erro": "Iguale os dois valores de y e resolva para x.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          5
+        ],
+        "y": [
+          -1,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 3,
+            "rotulo": "I"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": 1
+          },
+          {
+            "a": -1,
+            "b": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q043",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Escrevendo a equação <strong>2x − y = 4</strong> na forma reduzida <strong>y = ax + b</strong>, obtemos:",
+    "alternativas": [
+      "y = 2x − 4",
+      "y = 2x + 4",
+      "y = −2x + 4",
+      "y = −2x − 4"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2x − y = 4 → 2x − 4 = y → y = 2x − 4.",
+    "explicacao_erro": "Isole y passando o −y para o outro lado.",
+    "explicacao_alternativas": {
+      "B": "Ao passar y para a direita e 4 para a esquerda, o 4 fica negativo.",
+      "C": "Dividindo por −1, os sinais mudam para +2x e −4.",
+      "D": "O sinal do 2x fica positivo."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          4
+        ],
+        "y": [
+          -5,
+          4
+        ],
+        "funcoes": [
+          {
+            "a": 2,
+            "b": -4
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q044",
+    "habilidade": "9A1.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A reta <strong>y = 0,5x + 1</strong> passa pelo ponto <strong>(4, 3)</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 0,5·4 + 1 = 2 + 1 = 3.",
+    "explicacao_erro": "Substitua x = 4 na equação e confira se y = 3.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          6
+        ],
+        "y": [
+          -1,
+          4
+        ],
+        "pontos": [
+          {
+            "x": 4,
+            "y": 3,
+            "rotulo": "P"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": 0.5,
+            "b": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q045",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta <strong>x − 2y = 6</strong>, qual é o valor de <strong>y</strong> quando <strong>x = 0</strong>?",
+    "alternativas": [
+      "−6",
+      "−3",
+      "3",
+      "6"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! −2y = 6 → y = −3.",
+    "explicacao_erro": "Substitua x = 0 e divida 6 por −2.",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de dividir por −2.",
+      "C": "6 ÷ (−2) = −3, não +3.",
+      "D": "Não dividiu por −2."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Pontos de x − 2y = 6",
+        "cabecalho": [
+          "x",
+          "y"
+        ],
+        "linhas": [
+          [
+            "0",
+            "?"
+          ],
+          [
+            "2",
+            "-2"
+          ],
+          [
+            "6",
+            "0"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q046",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a área do triângulo formado pelos eixos x e y e pela reta <strong>y = −2x + 6</strong>?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "18",
+        "motivo": "Esqueceu de dividir base × altura por 2."
+      },
+      {
+        "resposta": "12",
+        "motivo": "Usou base errada; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! Cortes nos eixos: (3, 0) e (0, 6). Área = (3 × 6) ÷ 2 = 9.",
+    "explicacao_erro": "Encontre os cortes nos eixos x e y e calcule (base × altura) / 2.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          4
+        ],
+        "y": [
+          -1,
+          7
+        ],
+        "poligonos": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                0,
+                6
+              ]
+            ],
+            "rotulo": "T"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -2,
+            "b": 6
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q047",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma reta passa pelos pontos <strong>A(1, 2)</strong> e <strong>B(3, 8)</strong>. Qual é a sua equação?",
+    "alternativas": [
+      "y = 2x",
+      "y = 3x + 1",
+      "y = 3x − 1",
+      "y = 4x − 2"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! Inclinação a = (8 − 2)/(3 − 1) = 3; usando A(1, 2), b = −1 → y = 3x − 1.",
+    "explicacao_erro": "Calcule a = (y2 − y1)/(x2 − x1) e depois substitua um ponto para achar b.",
+    "explicacao_alternativas": {
+      "A": "Para x = 3, 2·3 = 6 ≠ 8.",
+      "B": "Para x = 1, 3·1 + 1 = 4 ≠ 2.",
+      "D": "Para x = 3, 4·3 − 2 = 10 ≠ 8."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          4
+        ],
+        "y": [
+          -2,
+          9
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 3,
+            "y": 8,
+            "rotulo": "B"
+          }
+        ],
+        "coordenadas": true,
+        "funcoes": [
+          {
+            "a": 3,
+            "b": -1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q048",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para qual valor de <strong>k</strong> o ponto <strong>(k, k + 1)</strong> pertence à reta <strong>2x − y = 3</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Esqueceu de distribuir o sinal negativo em −(k + 1)."
+      },
+      {
+        "resposta": "-4",
+        "motivo": "Sinal invertido; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Excelente! 2k − (k + 1) = 3 → k − 1 = 3 → k = 4.",
+    "explicacao_erro": "Substitua x = k e y = k + 1, lembrando dos parênteses.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          5
+        ],
+        "y": [
+          -3,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 4,
+            "y": 5,
+            "rotulo": "P"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": 2,
+            "b": -3
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q049",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois planos de internet têm equações de custo: A: <strong>y = 10x + 20</strong> e B: <strong>y = 15x</strong> (x em GB extras). Em que ponto (x, y) os custos se igualam?",
+    "alternativas": [
+      "(2, 30)",
+      "(6, 80)",
+      "(5, 75)",
+      "(4, 60)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Muito bem! 10x + 20 = 15x → 5x = 20 → x = 4 e y = 60.",
+    "explicacao_erro": "Iguale as duas equações para encontrar x e depois calcule y.",
+    "explicacao_alternativas": {
+      "A": "Em x = 2, A custa 40 e B custa 30.",
+      "C": "Em x = 5, A custa 70 e B custa 75.",
+      "B": "Em x = 6, A custa 80 e B custa 90."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Comparação de custos",
+        "cabecalho": [
+          "x",
+          "Plano A",
+          "Plano B"
+        ],
+        "linhas": [
+          [
+            "0",
+            "20",
+            "0"
+          ],
+          [
+            "2",
+            "40",
+            "30"
+          ],
+          [
+            "4",
+            "60",
+            "60"
+          ],
+          [
+            "6",
+            "80",
+            "90"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.5_q050",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma <strong>x + y</strong> das coordenadas do ponto de encontro das retas <strong>y = 2x − 1</strong> e <strong>y = x + 3</strong>?",
+    "resposta": "11",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "4 é apenas o valor de x."
+      },
+      {
+        "resposta": "7",
+        "motivo": "7 é apenas o valor de y."
+      }
+    ],
+    "explicacao_acerto": "Certo! 2x − 1 = x + 3 → x = 4 e y = 7; logo x + y = 11.",
+    "explicacao_erro": "Primeiro ache o ponto (x, y) igualando y, depois some x + y.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          5
+        ],
+        "y": [
+          -1,
+          8
+        ],
+        "pontos": [
+          {
+            "x": 4,
+            "y": 7,
+            "rotulo": "I"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": 2,
+            "b": -1
+          },
+          {
+            "a": 1,
+            "b": 3
+          }
+        ]
+      }
+    }
+  }
+]

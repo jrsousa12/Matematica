@@ -1,0 +1,1318 @@
+[
+  {
+    "id": "9A2.2_q016",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor numérico de <strong>3x + 5</strong> quando <strong>x = 4</strong>?",
+    "alternativas": [
+      "17",
+      "12",
+      "15",
+      "20"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 3·4 + 5 = 12 + 5 = 17.",
+    "explicacao_erro": "Substitua x por 4, multiplique por 3 e some 5.",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de somar 5.",
+      "C": "Calculou 3 + 4 + 8.",
+      "D": "Multiplicou 5 por 4."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "3x + 5",
+        "cabecalho": [
+          "x",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "1",
+            "8"
+          ],
+          [
+            "2",
+            "11"
+          ],
+          [
+            "4",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q017",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule o valor de <strong>2a + b</strong> para <strong>a = 5</strong> e <strong>b = 3</strong>.",
+    "resposta": "13",
+    "erros_previstos": [
+      {
+        "resposta": "11",
+        "motivo": "Somou 2 + 5 + 3 + 1."
+      },
+      {
+        "resposta": "16",
+        "motivo": "Calculou 2(a + b)."
+      }
+    ],
+    "explicacao_acerto": "Exato! 2·5 + 3 = 13.",
+    "explicacao_erro": "Multiplique a por 2 e depois some b."
+  },
+  {
+    "id": "9A2.2_q018",
+    "habilidade": "9A2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para <strong>x = 0</strong>, a expressão <strong>5x + 9</strong> vale <strong>9</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 5·0 + 9 = 9.",
+    "explicacao_erro": "A afirmação é verdadeiro (5·0 + 9 = 9)."
+  },
+  {
+    "id": "9A2.2_q019",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O perímetro de um retângulo é <strong>P = 2b + 2h</strong>. Para <strong>b = 8</strong> e <strong>h = 3</strong>, qual é o perímetro?",
+    "resposta": "22",
+    "erros_previstos": [
+      {
+        "resposta": "11",
+        "motivo": "Somou b + h sem dobrar."
+      },
+      {
+        "resposta": "24",
+        "motivo": "Calculou a área b × h."
+      }
+    ],
+    "explicacao_acerto": "Certo! 2·8 + 2·3 = 16 + 6 = 22.",
+    "explicacao_erro": "Some o dobro da base com o dobro da altura.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 8,
+        "altura": 3,
+        "rotuloBase": "b = 8",
+        "rotuloAltura": "h = 3"
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q020",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>x² − 1</strong> quando <strong>x = 5</strong>?",
+    "alternativas": [
+      "9",
+      "24",
+      "25",
+      "26"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! 5² − 1 = 25 − 1 = 24.",
+    "explicacao_erro": "Eleve 5 ao quadrado e subtraia 1.",
+    "explicacao_alternativas": {
+      "A": "9 não confere: calculou 2·5 − 1.",
+      "C": "Esqueceu de subtrair 1.",
+      "D": "Somou 1 em vez de subtrair."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "x² − 1",
+        "cabecalho": [
+          "x",
+          "x² − 1"
+        ],
+        "linhas": [
+          [
+            "2",
+            "3"
+          ],
+          [
+            "3",
+            "8"
+          ],
+          [
+            "5",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q021",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule <strong>7x − 10</strong> para <strong>x = 3</strong>.",
+    "resposta": "11",
+    "erros_previstos": [
+      {
+        "resposta": "21",
+        "motivo": "Esqueceu de subtrair 10."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 7·3 − 10 = 11.",
+    "explicacao_erro": "Faça 7 × 3 e depois subtraia 10."
+  },
+  {
+    "id": "9A2.2_q022",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A área de um quadrado de lado <strong>L</strong> é <strong>A = L²</strong>. Se <strong>L = 6 m</strong>, qual é a área?",
+    "alternativas": [
+      "12 m²",
+      "24 m²",
+      "36 m²",
+      "48 m²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! 6² = 36 m².",
+    "explicacao_erro": "A resposta correta é 36 m² (6² = 36 m²).",
+    "explicacao_alternativas": {
+      "A": "12 m² não confere: calculou 2·6.",
+      "B": "24 m é o perímetro.",
+      "D": "48 m² não confere: calculou 8·6."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 6,
+        "rotuloBase": "L = 6",
+        "rotuloAltura": "L = 6"
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q023",
+    "habilidade": "9A2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para <strong>x = −2</strong>, o valor de <strong>x²</strong> é <strong>−4</strong>.",
+    "correta": false,
+    "explicacao_acerto": "Falso! (−2)² = (−2)·(−2) = +4.",
+    "explicacao_erro": "Todo número negativo elevado ao quadrado fica positivo."
+  },
+  {
+    "id": "9A2.2_q024",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>m − n</strong> para <strong>m = 12</strong> e <strong>n = 7</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "19",
+        "motivo": "Somou em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Correto! 12 − 7 = 5.",
+    "explicacao_erro": "Substitua m e n e subtraia."
+  },
+  {
+    "id": "9A2.2_q025",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>x = 2</strong> e <strong>y = 4</strong>, quanto vale <strong>x + 2y</strong>?",
+    "alternativas": [
+      "6",
+      "8",
+      "12",
+      "10"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! 2 + 2·4 = 2 + 8 = 10.",
+    "explicacao_erro": "Multiplique y por 2 antes de somar x.",
+    "explicacao_alternativas": {
+      "A": "6 não confere: calculou x + y.",
+      "B": "8 não confere: calculou 2x + y.",
+      "C": "Calculou 2(x + y)."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Substituição",
+        "cabecalho": [
+          "x",
+          "y",
+          "x + 2y"
+        ],
+        "linhas": [
+          [
+            "2",
+            "4",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q026",
+    "habilidade": "9A2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para <strong>k = 1</strong>, a expressão <strong>4k + 6</strong> vale <strong>10</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 4·1 + 6 = 10.",
+    "explicacao_erro": "A afirmação é verdadeiro (4·1 + 6 = 10)."
+  },
+  {
+    "id": "9A2.2_q027",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O custo de imprimir <strong>n</strong> cópias é <strong>C = 2n + 5</strong>. Quanto custam <strong>6 cópias</strong>?",
+    "resposta": "17",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Esqueceu de somar 5."
+      }
+    ],
+    "explicacao_acerto": "Isso! 2·6 + 5 = 17 reais.",
+    "explicacao_erro": "Substitua n = 6 em 2n + 5.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Custo de cópias",
+        "cabecalho": [
+          "n",
+          "C (R$)"
+        ],
+        "linhas": [
+          [
+            "2",
+            "9"
+          ],
+          [
+            "4",
+            "13"
+          ],
+          [
+            "6",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q028",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>10 − 2x</strong> para <strong>x = 3</strong>?",
+    "alternativas": [
+      "4",
+      "2",
+      "16",
+      "24"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Muito bem! 10 − 2·3 = 10 − 6 = 4.",
+    "explicacao_erro": "Faça primeiro a multiplicação 2·3.",
+    "explicacao_alternativas": {
+      "B": "2 não confere: calculou 10 − 8.",
+      "C": "Somou em vez de subtrair.",
+      "D": "24 não confere: fez (10 − 2)·3."
+    }
+  },
+  {
+    "id": "9A2.2_q029",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule <strong>3(x + 2)</strong> quando <strong>x = 5</strong>.",
+    "resposta": "21",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "Calculou 3·5 + 2 sem usar os parênteses."
+      }
+    ],
+    "explicacao_acerto": "Exato! 3·(5 + 2) = 3·7 = 21.",
+    "explicacao_erro": "Resolva primeiro o que está dentro dos parênteses.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 24,
+        "passo": 4,
+        "pontos": [
+          {
+            "valor": 21,
+            "rotulo": "3(x+2)"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q030",
+    "habilidade": "9A2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para <strong>x = 3</strong>, as expressões <strong>2x + 4</strong> e <strong>x + 7</strong> têm o mesmo valor numérico.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 2·3 + 4 = 10 e 3 + 7 = 10.",
+    "explicacao_erro": "Calcule cada uma substituindo x = 3."
+  },
+  {
+    "id": "9A2.2_q031",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>x/2 + 3</strong> quando <strong>x = 8</strong>?",
+    "alternativas": [
+      "5",
+      "7",
+      "11",
+      "19"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 8/2 + 3 = 4 + 3 = 7.",
+    "explicacao_erro": "Divida 8 por 2 e depois some 3.",
+    "explicacao_alternativas": {
+      "A": "5 não confere: calculou 8/4 + 3.",
+      "C": "Não dividiu 8 por 2.",
+      "D": "19 não confere: calculou 8·2 + 3."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "x/2 + 3",
+        "cabecalho": [
+          "x",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "4",
+            "5"
+          ],
+          [
+            "6",
+            "6"
+          ],
+          [
+            "8",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q032",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>a = 2</strong> e <strong>b = 3</strong>, calcule <strong>a · b + 4</strong>.",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Somou 2 + 3 + 4 em vez de multiplicar 2·3."
+      }
+    ],
+    "explicacao_acerto": "Certo! 2·3 + 4 = 10.",
+    "explicacao_erro": "Multiplique primeiro a por b."
+  },
+  {
+    "id": "9A2.2_q033",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A área de um triângulo é <strong>A = (b·h)/2</strong>. Para <strong>b = 10</strong> e <strong>h = 4</strong>, qual é a área?",
+    "alternativas": [
+      "14",
+      "40",
+      "20",
+      "7"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! (10·4)/2 = 20.",
+    "explicacao_erro": "Multiplique base por altura e divida por 2.",
+    "explicacao_alternativas": {
+      "A": "14 não confere: somou b + h.",
+      "B": "Esqueceu de dividir por 2.",
+      "D": "Dividiu a soma por 2."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          10,
+          4,
+          10.77
+        ],
+        "reto": "B",
+        "rotulosLados": [
+          "b = 10",
+          "h = 4",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q034",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para <strong>x = 1</strong>, quanto vale <strong>x² + x + 1</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Somou 1 a mais; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 1 + 1 + 1 = 3.",
+    "explicacao_erro": "Substitua x por 1 em cada termo."
+  },
+  {
+    "id": "9A2.2_q035",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>2x − 5</strong> quando <strong>x = 2</strong>?",
+    "alternativas": [
+      "9",
+      "1",
+      "3",
+      "−1"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Exato! 2·2 − 5 = 4 − 5 = −1.",
+    "explicacao_erro": "Cuidado com o sinal: 4 − 5 = −1.",
+    "explicacao_alternativas": {
+      "B": "1 não confere: calculou 5 − 4.",
+      "C": "Somou em vez de subtrair.",
+      "A": "9 não confere: fez 2·2 + 5."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -3,
+        "fim": 3,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": -1,
+            "rotulo": "−1"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q036",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule o valor de <strong>x² − 3x + 2</strong> para <strong>x = −2</strong>.",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "0",
+        "motivo": "Calculou (−2)² como −4."
+      },
+      {
+        "resposta": "8",
+        "motivo": "Errou o sinal de −3·(−2) = +6."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! 4 + 6 + 2 = 12.",
+    "explicacao_erro": "Atenção aos sinais: (−2)² = +4 e −3·(−2) = +6.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "x² − 3x + 2",
+        "cabecalho": [
+          "x",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "0",
+            "2"
+          ],
+          [
+            "1",
+            "0"
+          ],
+          [
+            "−2",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q037",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>a = −1</strong> e <strong>b = 3</strong>, qual é o valor de <strong>a² − 2ab + b²</strong>?",
+    "alternativas": [
+      "16",
+      "8",
+      "4",
+      "2"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! (−1)² − 2(−1)(3) + 3² = 1 + 6 + 9 = 16 (ou (a − b)² = (−4)² = 16).",
+    "explicacao_erro": "Use (a − b)² ou substitua com parênteses.",
+    "explicacao_alternativas": {
+      "C": "Calculou (a + b)² = 2².",
+      "B": "Errou o sinal de −2ab.",
+      "D": "Esqueceu de elevar ao quadrado."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadrado da diferença",
+        "cabecalho": [
+          "a",
+          "b",
+          "a − b"
+        ],
+        "linhas": [
+          [
+            "−1",
+            "3",
+            "−4"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q038",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O volume de um bloco retangular é <strong>V = a·b·c</strong>. Se <strong>a = 5</strong>, <strong>b = 3</strong> e <strong>c = 4</strong>, qual é o volume?",
+    "resposta": "60",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Somou em vez de multiplicar."
+      },
+      {
+        "resposta": "30",
+        "motivo": "Dividiu por 2 sem necessidade."
+      }
+    ],
+    "explicacao_acerto": "Exato! 5·3·4 = 60.",
+    "explicacao_erro": "Multiplique as três dimensões.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Bloco retangular",
+        "cabecalho": [
+          "a",
+          "b",
+          "c"
+        ],
+        "linhas": [
+          [
+            "5",
+            "3",
+            "4"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q039",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para <strong>x = 1/2</strong>, qual é o valor de <strong>4x² + 2x</strong>?",
+    "alternativas": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! 4·(1/4) + 2·(1/2) = 1 + 1 = 2.",
+    "explicacao_erro": "Primeiro eleve (1/2)² = 1/4.",
+    "explicacao_alternativas": {
+      "A": "4·(1/4) = 1 e 2·(1/2) = 1; soma é 2.",
+      "C": "Esqueceu de elevar 1/2 ao quadrado.",
+      "D": "Esqueceu um dos termos."
+    },
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 4,
+        "pintadas": 2
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q040",
+    "habilidade": "9A2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para <strong>x = −3</strong>, a expressão <strong>x² + 2x</strong> vale <strong>3</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! (−3)² + 2(−3) = 9 − 6 = 3.",
+    "explicacao_erro": "A afirmação é verdadeiro ((−3)² + 2(−3) = 9 − 6 = 3).",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -4,
+        "fim": 4,
+        "passo": 2,
+        "pontos": [
+          {
+            "valor": 3,
+            "rotulo": "3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q041",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma conversão de temperatura aproximada, <strong>F = 1,8C + 32</strong>. Para <strong>C = 20</strong>, qual é o valor de <strong>F</strong>?",
+    "resposta": "68",
+    "erros_previstos": [
+      {
+        "resposta": "52",
+        "motivo": "Multiplicou C por 1 em vez de 1,8."
+      }
+    ],
+    "explicacao_acerto": "Certo! 1,8·20 + 32 = 36 + 32 = 68.",
+    "explicacao_erro": "Calcule 1,8 × 20 e depois some 32.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Conversão Celsius → Fahrenheit",
+        "cabecalho": [
+          "C",
+          "F"
+        ],
+        "linhas": [
+          [
+            "0",
+            "32"
+          ],
+          [
+            "10",
+            "50"
+          ],
+          [
+            "20",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q042",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>(x + y)/(x − y)</strong> para <strong>x = 6</strong> e <strong>y = 2</strong>?",
+    "alternativas": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! (6 + 2)/(6 − 2) = 8/4 = 2.",
+    "explicacao_erro": "Calcule o numerador e o denominador separadamente.",
+    "explicacao_alternativas": {
+      "A": "Calculou (6 − 2)/(6 − 2).",
+      "B": "Errou a divisão 8 ÷ 4.",
+      "D": "Calculou apenas o denominador."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fração algébrica",
+        "cabecalho": [
+          "x + y",
+          "x − y",
+          "Quociente"
+        ],
+        "linhas": [
+          [
+            "8",
+            "4",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q043",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>x = 3</strong>, qual é o valor de <strong>2x³ − x²</strong>?",
+    "resposta": "45",
+    "erros_previstos": [
+      {
+        "resposta": "27",
+        "motivo": "Esqueceu de multiplicar 3³ por 2."
+      },
+      {
+        "resposta": "54",
+        "motivo": "Esqueceu de subtrair x² = 9."
+      }
+    ],
+    "explicacao_acerto": "Exato! 2·27 − 9 = 54 − 9 = 45.",
+    "explicacao_erro": "Calcule 3³ = 27 e 3² = 9 primeiro.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Potências de x = 3",
+        "cabecalho": [
+          "Termo",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "x³",
+            "27"
+          ],
+          [
+            "x²",
+            "9"
+          ],
+          [
+            "2x³ − x²",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q044",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão resulta em <strong>0</strong> quando <strong>x = −2</strong>?",
+    "alternativas": [
+      "x² + 4",
+      "2x + 2",
+      "x − 2",
+      "x² − 4"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (−2)² − 4 = 4 − 4 = 0.",
+    "explicacao_erro": "Substitua x = −2 em cada opção.",
+    "explicacao_alternativas": {
+      "A": "x² + 4 não confere: (−2)² + 4 = 8.",
+      "C": "x − 2 não confere: −2 − 2 = −4.",
+      "B": "2x + 2 não confere: 2(−2) + 2 = −2."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -3,
+          3
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "pontos": [
+          {
+            "x": -2,
+            "y": 0,
+            "rotulo": "P"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": 0,
+            "c": -4
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q045",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>x = −1</strong> e <strong>y = −2</strong>, calcule <strong>x²y − xy²</strong>.",
+    "resposta": "2",
+    "erros_previstos": [
+      {
+        "resposta": "-6",
+        "motivo": "Atenção aos sinais: x²y = −2 e xy² = −4."
+      },
+      {
+        "resposta": "-2",
+        "motivo": "Inverteu o sinal de (−2) − (−4)."
+      }
+    ],
+    "explicacao_acerto": "Excelente! x²y = 1·(−2) = −2; xy² = (−1)·4 = −4; logo −2 − (−4) = 2.",
+    "explicacao_erro": "Calcule cada parcela com parênteses antes de subtrair.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Parcelas",
+        "cabecalho": [
+          "x²y",
+          "xy²",
+          "Diferença"
+        ],
+        "linhas": [
+          [
+            "(−1)²(−2)",
+            "(−1)(−2)²",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q046",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de <strong>(a² − b²)/(a + b)</strong> para <strong>a = 17</strong> e <strong>b = 13</strong>?",
+    "alternativas": [
+      "4",
+      "30",
+      "17",
+      "13"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Brilhante! (a² − b²)/(a + b) = a − b = 17 − 13 = 4.",
+    "explicacao_erro": "Fatore a² − b² = (a + b)(a − b) para simplificar.",
+    "explicacao_alternativas": {
+      "B": "30 é a + b, não a − b.",
+      "C": "17 não confere: não é apenas a.",
+      "D": "13 não confere: não é apenas b."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Produto notável",
+        "cabecalho": [
+          "a",
+          "b",
+          "a − b"
+        ],
+        "linhas": [
+          [
+            "17",
+            "13",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q047",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A distância entre dois pontos no plano é dada por <strong>√((x₂ − x₁)² + (y₂ − y₁)²)</strong>. Para <strong>A(1, 2)</strong> e <strong>B(4, 6)</strong>, qual é a distância?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou 3 + 4 sem usar Pitágoras."
+      },
+      {
+        "resposta": "25",
+        "motivo": "Esqueceu de tirar a raiz quadrada."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! √(3² + 4²) = √25 = 5.",
+    "explicacao_erro": "Calcule as diferenças Δx = 3 e Δy = 4 e aplique Pitágoras.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          5
+        ],
+        "y": [
+          0,
+          7
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 4,
+            "y": 6,
+            "rotulo": "B"
+          }
+        ],
+        "segmentos": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q048",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se <strong>x + 1/x = 4</strong>, qual é o valor de <strong>x² + 1/x²</strong>?",
+    "alternativas": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Excelente! (x + 1/x)² = x² + 2 + 1/x² = 16 → x² + 1/x² = 14.",
+    "explicacao_erro": "Eleve os dois lados ao quadrado.",
+    "explicacao_alternativas": {
+      "A": "Subtraiu 4 em vez de 2.",
+      "C": "Esqueceu o termo do meio 2·x·(1/x) = 2.",
+      "D": "Somou 2 em vez de subtrair."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Identidade",
+        "cabecalho": [
+          "Expressão",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "(x + 1/x)²",
+            "16"
+          ],
+          [
+            "2·x·(1/x)",
+            "2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q049",
+    "habilidade": "9A2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule o valor de <strong>√(b² − 4ac)</strong> quando <strong>a = 2, b = −5, c = 2</strong>.",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "9 é Δ, falta extrair a raiz quadrada."
+      }
+    ],
+    "explicacao_acerto": "Exato! b² − 4ac = 25 − 16 = 9 → √9 = 3.",
+    "explicacao_erro": "Calcule o discriminante Δ e tire a raiz quadrada.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Discriminante",
+        "cabecalho": [
+          "a",
+          "b",
+          "c"
+        ],
+        "linhas": [
+          [
+            "2",
+            "−5",
+            "2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.2_q050",
+    "habilidade": "9A2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor numérico de <strong>(x³ − y³)/(x − y)</strong> quando <strong>x = 3</strong> e <strong>y = 1</strong>?",
+    "alternativas": [
+      "7",
+      "9",
+      "13",
+      "26"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! (27 − 1)/(3 − 1) = 26/2 = 13.",
+    "explicacao_erro": "Calcule numerador e denominador e divida.",
+    "explicacao_alternativas": {
+      "A": "Esqueceu o termo xy.",
+      "B": "9 não confere: calculou 3².",
+      "D": "26 é apenas x³ − y³, faltou dividir por 2."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Cálculo direto",
+        "cabecalho": [
+          "x³ − y³",
+          "x − y",
+          "Resultado"
+        ],
+        "linhas": [
+          [
+            "27 − 1",
+            "3 − 1",
+            "?"
+          ]
+        ]
+      }
+    }
+  }
+]

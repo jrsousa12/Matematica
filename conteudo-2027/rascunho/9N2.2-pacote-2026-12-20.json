@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "9N2.2_q016",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela mostra as opções de lanche (1 sanduíche e 1 suco). De quantas maneiras diferentes é possível montar o lanche?",
+    "alternativas": [
+      "12",
+      "8",
+      "9",
+      "6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Pelo princípio multiplicativo: 4 × 3 = 12 combinações.",
+    "explicacao_erro": "Multiplicamos as opções: 4 sanduíches × 3 sucos = 12.",
+    "explicacao_alternativas": {
+      "D": "6 não confere: somou 3 + 3.",
+      "B": "Erro de multiplicação.",
+      "C": "9 não confere: calculou 3 × 3."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Cardápio",
+        "cabecalho": [
+          "Item",
+          "Opções"
+        ],
+        "linhas": [
+          [
+            "Sanduíche",
+            "4"
+          ],
+          [
+            "Suco",
+            "3"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q017",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de colunas mostra quantas peças de roupa Ana tem de cada tipo. Escolhendo 1 camiseta e 1 calça, quantos conjuntos ela forma?",
+    "alternativas": [
+      "7",
+      "12",
+      "10",
+      "15"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 4 camisetas × 3 calças = 12 conjuntos.",
+    "explicacao_erro": "Usando o princípio multiplicativo: 4 × 3 = 12.",
+    "explicacao_alternativas": {
+      "A": "7 não confere: somou 4 + 3.",
+      "C": "Erro de multiplicação.",
+      "D": "15 não confere: calculou 5 × 3."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Guarda-roupa",
+        "categorias": [
+          "Camisetas",
+          "Calças"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              4,
+              3
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q018",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela indica o número de estradas entre três cidades (A → B → C). De quantos modos diferentes é possível ir de A até C passando por B?",
+    "alternativas": [
+      "5",
+      "8",
+      "6",
+      "9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2 × 3 = 6 caminhos diferentes.",
+    "explicacao_erro": "Multiplicamos as escolhas de cada etapa: 2 × 3 = 6.",
+    "explicacao_alternativas": {
+      "A": "5 não confere: somou 2 + 3.",
+      "B": "8 não confere: erro de cálculo.",
+      "D": "9 não confere: 3 × 3."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Rotas",
+        "cabecalho": [
+          "Trecho",
+          "Estradas"
+        ],
+        "linhas": [
+          [
+            "A até B",
+            "2"
+          ],
+          [
+            "B até C",
+            "3"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q019",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha, há 3 colunas e 2 linhas de quadradinhos. Quantos quadradinhos ao todo formam a região R?",
+    "alternativas": [
+      "5",
+      "10",
+      "8",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3 × 2 = 6 quadradinhos.",
+    "explicacao_erro": "Multiplicando largura pela altura: 3 × 2 = 6.",
+    "explicacao_alternativas": {
+      "A": "5 não confere: somou 3 + 2.",
+      "C": "8 não confere: erro de contagem.",
+      "B": "10 não confere: erro de contagem."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 4,
+        "linhas": 3,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "rotulo": "R"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q020",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela lista opções de pizza: 3 massas e 5 recheios. Quantas pizzas diferentes de 1 massa e 1 recheio podem ser feitas?",
+    "alternativas": [
+      "15",
+      "12",
+      "8",
+      "18"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 3 × 5 = 15 pizzas.",
+    "explicacao_erro": "Pelo princípio multiplicativo: 3 × 5 = 15.",
+    "explicacao_alternativas": {
+      "C": "8 não confere: somou 3 + 5.",
+      "B": "12 não confere: erro de tabuada.",
+      "D": "18 não confere: erro de tabuada."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Pizzaria",
+        "cabecalho": [
+          "Etapa",
+          "Opções"
+        ],
+        "linhas": [
+          [
+            "Massa",
+            "3"
+          ],
+          [
+            "Recheio",
+            "5"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q021",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Com base no gráfico de colunas (2 tipos de pão e 4 recheios), quantos sanduíches simples diferentes podem ser montados?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Somou 2 + 4 em vez de multiplicar."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2 × 4 = 8 sanduíches.",
+    "explicacao_erro": "Multiplicando as duas etapas: 2 × 4 = 8.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Sanduíche",
+        "categorias": [
+          "Pão",
+          "Recheio"
+        ],
+        "series": [
+          {
+            "nome": "Opções",
+            "valores": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q022",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um código tem 2 letras escolhidas entre as 3 opções da tabela (A, B, C), podendo repetir. Quantos códigos existem?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Não permitiu repetição (3 × 2)."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 × 3 = 9 códigos.",
+    "explicacao_erro": "Como pode repetir: 3 opções para a 1ª letra × 3 para a 2ª = 9.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Código",
+        "cabecalho": [
+          "Posição",
+          "Opções"
+        ],
+        "linhas": [
+          [
+            "1ª letra",
+            "3 (A, B, C)"
+          ],
+          [
+            "2ª letra",
+            "3 (A, B, C)"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q023",
+    "habilidade": "9N2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Com 3 tipos de sorvete e 2 coberturas (tabela), é possível montar 6 combinações diferentes.",
+    "correta": true,
+    "explicacao_acerto": "Correto! 3 × 2 = 6 combinações.",
+    "explicacao_erro": "Pelo princípio multiplicativo: 3 × 2 = 6.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Sorveteria",
+        "cabecalho": [
+          "Item",
+          "Qtd"
+        ],
+        "linhas": [
+          [
+            "Sabor",
+            "3"
+          ],
+          [
+            "Cobertura",
+            "2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q024",
+    "habilidade": "9N2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao lançar duas moedas distintas ao mesmo tempo, há exatamente 3 resultados possíveis.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Há 2 × 2 = 4 resultados: (C,C), (C,K), (K,C) e (K,K).",
+    "explicacao_erro": "Cada moeda tem 2 lados: 2 × 2 = 4 resultados possíveis.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Moedas",
+        "categorias": [
+          "Moeda 1",
+          "Moeda 2"
+        ],
+        "series": [
+          {
+            "nome": "Lados",
+            "valores": [
+              2,
+              2
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q025",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de setores mostra as cores de um uniforme. Para montar 1 camiseta e 1 short (cada um com 2 cores possíveis), quantas combinações há?",
+    "alternativas": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 2 × 2 = 4 uniformes diferentes.",
+    "explicacao_erro": "Aplicando o princípio multiplicativo: 2 × 2 = 4.",
+    "explicacao_alternativas": {
+      "A": "2 não confere: apenas 2 opções.",
+      "C": "Somou em vez de multiplicar.",
+      "D": "Multiplicou por 2 a mais."
+    },
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Cores",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Azul",
+            "valor": 50
+          },
+          {
+            "rotulo": "Branco",
+            "valor": 50
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q026",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma sala tem 4 portas. De quantas maneiras uma pessoa pode entrar por uma porta e sair por outra porta diferente?",
+    "alternativas": [
+      "8",
+      "16",
+      "12",
+      "20"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 4 escolhas para entrar × 3 portas restantes para sair = 12.",
+    "explicacao_erro": "Para não repetir a porta: 4 × 3 = 12.",
+    "explicacao_alternativas": {
+      "A": "8 não confere: somou 4 + 4.",
+      "B": "Permitiu sair pela mesma porta (4 × 4).",
+      "D": "20 não confere: calculou 4 × 5."
+    }
+  },
+  {
+    "id": "9N2.2_q027",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos números de 2 algarismos distintos podem ser formados usando apenas 1, 2 e 3?",
+    "alternativas": [
+      "3",
+      "12",
+      "9",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3 × 2 = 6 números.",
+    "explicacao_erro": "Para o 1º algarismo há 3 opções e para o 2º restam 2: 6.",
+    "explicacao_alternativas": {
+      "A": "3 não confere: apenas 3.",
+      "C": "Permitiu repetição (3 × 3).",
+      "B": "Excedeu as possibilidades."
+    }
+  },
+  {
+    "id": "9N2.2_q028",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Lucas tem 5 bonés e 2 óculos. De quantas formas pode escolher 1 boné e 1 óculos?",
+    "alternativas": [
+      "10",
+      "7",
+      "12",
+      "25"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 5 × 2 = 10 formas.",
+    "explicacao_erro": "Multiplicando as escolhas: 5 × 2 = 10.",
+    "explicacao_alternativas": {
+      "B": "7 não confere: somou 5 + 2.",
+      "C": "Erro de multiplicação.",
+      "D": "25 não confere: 5 × 5."
+    }
+  },
+  {
+    "id": "9N2.2_q029",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao lançar 1 dado de 6 faces e 1 moeda, quantos resultados possíveis existem?",
+    "alternativas": [
+      "8",
+      "12",
+      "10",
+      "18"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 6 × 2 = 12 resultados.",
+    "explicacao_erro": "Dado (6) × moeda (2) = 12.",
+    "explicacao_alternativas": {
+      "A": "8 não confere: somou 6 + 2.",
+      "C": "10 não confere: erro de cálculo.",
+      "D": "18 não confere: 6 × 3."
+    }
+  },
+  {
+    "id": "9N2.2_q030",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma prova de V ou F com 3 questões, quantos gabaritos diferentes existem?",
+    "alternativas": [
+      "3",
+      "6",
+      "8",
+      "9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2 × 2 × 2 = 2³ = 8 gabaritos.",
+    "explicacao_erro": "Cada questão tem 2 opções: 2 × 2 × 2 = 8.",
+    "explicacao_alternativas": {
+      "A": "Apenas o número de questões.",
+      "B": "Multiplicou 3 × 2.",
+      "D": "9 não confere: 3²."
+    }
+  },
+  {
+    "id": "9N2.2_q031",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma mochila existe em 3 cores e 3 tamanhos. Quantos modelos diferentes existem?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Somou 3 + 3."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 × 3 = 9 modelos.",
+    "explicacao_erro": "Multiplicando cores e tamanhos: 3 × 3 = 9."
+  },
+  {
+    "id": "9N2.2_q032",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas permutações (ordens diferentes) podem ser feitas com 3 pessoas em uma fila?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Respondeu o número de pessoas."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3! = 3 × 2 × 1 = 6 ordens.",
+    "explicacao_erro": "Para o 1º lugar há 3 opções, para o 2º há 2 e para o 3º há 1: 6."
+  },
+  {
+    "id": "9N2.2_q033",
+    "habilidade": "9N2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se uma cafeteria oferece 4 cafés e 3 bolos, há 7 combinações de 1 café e 1 bolo.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Há 4 × 3 = 12 combinações (não 4 + 3 = 7).",
+    "explicacao_erro": "No princípio multiplicativo multiplicamos: 4 × 3 = 12."
+  },
+  {
+    "id": "9N2.2_q034",
+    "habilidade": "9N2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um cadeado de 2 dígitos (de 0 a 9, podendo repetir) tem 100 combinações possíveis.",
+    "correta": true,
+    "explicacao_acerto": "Correto! 10 × 10 = 100 combinações (de 00 a 99).",
+    "explicacao_erro": "Cada dígito tem 10 opções: 10 × 10 = 100."
+  },
+  {
+    "id": "9N2.2_q035",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para montar um prato feito há 2 carnes, 2 acompanhamentos e 2 saladas. Quantos pratos distintos podem ser montados?",
+    "alternativas": [
+      "4",
+      "6",
+      "12",
+      "8"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 2 × 2 × 2 = 8 pratos.",
+    "explicacao_erro": "Multiplicando as três etapas: 2 × 2 × 2 = 8.",
+    "explicacao_alternativas": {
+      "A": "Multiplicou apenas dois fatores.",
+      "B": "6 não confere: somou 2 + 2 + 2.",
+      "C": "12 não confere: erro de cálculo."
+    }
+  },
+  {
+    "id": "9N2.2_q036",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela mostra as opções de montagem de um computador. Quantas configurações completas diferentes existem?",
+    "alternativas": [
+      "24",
+      "18",
+      "9",
+      "27"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 3 × 2 × 4 = 24 configurações.",
+    "explicacao_erro": "Multiplicamos todas as etapas: 3 × 2 × 4 = 24.",
+    "explicacao_alternativas": {
+      "C": "9 não confere: somou 3 + 2 + 4.",
+      "B": "Erro de multiplicação.",
+      "D": "27 não confere: 3³."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Computador",
+        "cabecalho": [
+          "Peça",
+          "Opções"
+        ],
+        "linhas": [
+          [
+            "CPU",
+            "3"
+          ],
+          [
+            "RAM",
+            "2"
+          ],
+          [
+            "SSD",
+            "4"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q037",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Com os algarismos da tabela (2, 3, 5, 7), quantos números ímpares de 2 algarismos distintos podem ser formados?",
+    "alternativas": [
+      "6",
+      "9",
+      "12",
+      "16"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Para terminar ímpar: 3 opções (3, 5, 7). Para a dezena restam 3 opções: 3 × 3 = 9.",
+    "explicacao_erro": "Unidade tem 3 opções (3, 5, 7) e dezena tem 3 restantes: 3 × 3 = 9.",
+    "explicacao_alternativas": {
+      "A": "Descartou um algarismo ímpar.",
+      "C": "Contou também os pares terminados em 2.",
+      "D": "Permitiu repetição e pares."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Algarismos",
+        "cabecalho": [
+          "Tipo",
+          "Dígitos"
+        ],
+        "linhas": [
+          [
+            "Par",
+            "2"
+          ],
+          [
+            "Ímpares",
+            "3, 5, 7"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q038",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de colunas mostra o número de livros de cada gênero. Se um aluno escolher 1 livro de cada gênero, quantos trios diferentes pode formar?",
+    "alternativas": [
+      "10",
+      "24",
+      "30",
+      "36"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2 × 3 × 5 = 30 trios diferentes.",
+    "explicacao_erro": "Pelo princípio multiplicativo: 2 × 3 × 5 = 30.",
+    "explicacao_alternativas": {
+      "A": "10 não confere: somou 2 + 3 + 5.",
+      "B": "24 não confere: erro de cálculo.",
+      "D": "Calculou 3 × 3 × 4."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Livros",
+        "categorias": [
+          "Ficção",
+          "História",
+          "Ciências"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              2,
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q039",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas senhas de 3 dígitos podem ser criadas usando apenas os algarismos pares 2, 4 e 6 (tabela), sem repetição?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "27",
+        "motivo": "Permitiu repetição (3³)."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 × 2 × 1 = 6 senhas.",
+    "explicacao_erro": "Sem repetição: 3 para o 1º × 2 para o 2º × 1 para o 3º = 6.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Senha sem repetição",
+        "cabecalho": [
+          "Posição",
+          "Opções"
+        ],
+        "linhas": [
+          [
+            "1º dígito",
+            "3"
+          ],
+          [
+            "2º dígito",
+            "2"
+          ],
+          [
+            "3º dígito",
+            "1"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q040",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "De uma cidade A até B há 3 rotas, de B até C há 2 e de C até D há 4 (tabela). Quantas viagens de A até D existem?",
+    "alternativas": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3 × 2 × 4 = 24 rotas.",
+    "explicacao_erro": "Multiplicamos as escolhas dos três trechos: 3 × 2 × 4 = 24.",
+    "explicacao_alternativas": {
+      "A": "9 não confere: somou 3 + 2 + 4.",
+      "B": "12 não confere: 3 × 4.",
+      "C": "Erro de multiplicação."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Viagem",
+        "cabecalho": [
+          "Trecho",
+          "Rotas"
+        ],
+        "linhas": [
+          [
+            "A → B",
+            "3"
+          ],
+          [
+            "B → C",
+            "2"
+          ],
+          [
+            "C → D",
+            "4"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q041",
+    "habilidade": "9N2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Com 4 jogadores (gráfico), o número de maneiras de escolher o capitão e o vice-capitão (pessoas distintas) é 12.",
+    "correta": true,
+    "explicacao_acerto": "Correto! 4 opções para capitão × 3 para vice = 12.",
+    "explicacao_erro": "Como as funções são distintas: 4 × 3 = 12.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Cargos",
+        "categorias": [
+          "Capitão",
+          "Vice"
+        ],
+        "series": [
+          {
+            "nome": "Opções",
+            "valores": [
+              4,
+              3
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q042",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha (4 × 3), um caminho parte de (0,0) até (1,2) dando apenas passos à direita ou para cima. Quantos caminhos mais curtos existem?",
+    "alternativas": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Precisamos de 1 passo à direita (D) e 2 para cima (C): DCC, CDC, CCD (3 caminhos).",
+    "explicacao_erro": "Listando as ordens de (D, C, C), existem 3 caminhos.",
+    "explicacao_alternativas": {
+      "B": "Faltou um caminho.",
+      "C": "Contou caminho que não é mais curto.",
+      "D": "6 não confere: calculou 3!."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 3,
+        "linhas": 3,
+        "eixos": true,
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "B"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q043",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos anagramas (mesmo sem sentido) tem a palavra SOL (3 letras distintas da tabela)?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Usou 3 × 3."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3! = 3 × 2 × 1 = 6 anagramas.",
+    "explicacao_erro": "Sem repetir letras: 3 × 2 × 1 = 6.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Palavra SOL",
+        "cabecalho": [
+          "Posição",
+          "Letras"
+        ],
+        "linhas": [
+          [
+            "1ª",
+            "3"
+          ],
+          [
+            "2ª",
+            "2"
+          ],
+          [
+            "3ª",
+            "1"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q044",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma prova tem 4 questões de múltipla escolha com 4 alternativas (A, B, C, D) cada. Qual potência representa o total de gabaritos?",
+    "alternativas": [
+      "4²",
+      "4⁴",
+      "4³",
+      "2⁴"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 4 × 4 × 4 × 4 = 4⁴ = 256 gabaritos.",
+    "explicacao_erro": "São 4 escolhas independentes com 4 opções cada: 4⁴.",
+    "explicacao_alternativas": {
+      "A": "Apenas 2 questões.",
+      "C": "Apenas 3 questões.",
+      "D": "Apenas 2 alternativas por questão."
+    },
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Alternativas",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "A",
+            "valor": 25
+          },
+          {
+            "rotulo": "B",
+            "valor": 25
+          },
+          {
+            "rotulo": "C",
+            "valor": 25
+          },
+          {
+            "rotulo": "D",
+            "valor": 25
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q045",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma placa simplificada tem 2 letras (dentre 5 vogais) seguidas de 2 algarismos (de 0 a 9), com repetição permitida (tabela). Quantas placas diferentes existem?",
+    "alternativas": [
+      "250",
+      "500",
+      "2500",
+      "5000"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 5 × 5 × 10 × 10 = 2500 placas.",
+    "explicacao_erro": "25 pares de letras × 100 pares de dígitos = 2500.",
+    "explicacao_alternativas": {
+      "A": "250 não confere: 25 × 10.",
+      "B": "500 não confere: 5 × 100.",
+      "D": "5000 não confere: dobrou o total."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Placas",
+        "cabecalho": [
+          "Posição",
+          "Opções"
+        ],
+        "linhas": [
+          [
+            "L1",
+            "5"
+          ],
+          [
+            "L2",
+            "5"
+          ],
+          [
+            "D1",
+            "10"
+          ],
+          [
+            "D2",
+            "10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q046",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Com os algarismos da tabela (0, 1, 2, 3, 4), quantos números de 3 algarismos distintos podem ser formados (o 0 não pode ficar na centena)?",
+    "alternativas": [
+      "100",
+      "60",
+      "64",
+      "48"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Centena: 4 opções (1..4); dezena: 4 (inclui o 0); unidade: 3. Total: 4 × 4 × 3 = 48.",
+    "explicacao_erro": "Excluindo o 0 apenas da centena: 4 × 4 × 3 = 48.",
+    "explicacao_alternativas": {
+      "B": "Permitiu o zero na centena (5 × 4 × 3).",
+      "C": "Permitiu repetição na dezena e unidade.",
+      "A": "100 não confere: 4 × 5 × 5."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Restrição no 0",
+        "cabecalho": [
+          "Casa",
+          "Opções"
+        ],
+        "linhas": [
+          [
+            "Centena",
+            "4 (sem 0)"
+          ],
+          [
+            "Dezena",
+            "4"
+          ],
+          [
+            "Unidade",
+            "3"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q047",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma corrida com 5 atletas (gráfico), de quantas maneiras distintas pode ser formado o pódio (1º, 2º e 3º lugar)?",
+    "resposta": "60",
+    "erros_previstos": [
+      {
+        "resposta": "125",
+        "motivo": "Permitiu repetição (5³)."
+      }
+    ],
+    "explicacao_acerto": "Correto! 5 × 4 × 3 = 60 pódios diferentes.",
+    "explicacao_erro": "Sem repetição de atleta: 5 × 4 × 3 = 60.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Pódio",
+        "categorias": [
+          "1º",
+          "2º",
+          "3º"
+        ],
+        "series": [
+          {
+            "nome": "Opções",
+            "valores": [
+              5,
+              4,
+              3
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q048",
+    "habilidade": "9N2.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha, quantos caminhos mais curtos vão de (0,0) até (2,2) dando apenas passos à direita (D) ou para cima (C)?",
+    "alternativas": [
+      "6",
+      "4",
+      "8",
+      "12"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! São 4 passos (2 D e 2 C): DDCC, DCDC, DCCD, CDDC, CDCD, CCDD = 6 caminhos.",
+    "explicacao_erro": "Existem 6 sequências diferentes com 2 passos D e 2 passos C.",
+    "explicacao_alternativas": {
+      "B": "Faltaram 2 caminhos.",
+      "C": "8 não confere: contou repetidos.",
+      "D": "Não considerou ordens iguais."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 3,
+        "linhas": 3,
+        "eixos": true,
+        "pontos": [
+          {
+            "x": 0,
+            "y": 0,
+            "rotulo": "A"
+          },
+          {
+            "x": 2,
+            "y": 2,
+            "rotulo": "B"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q049",
+    "habilidade": "9N2.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um aluno precisa escolher 1 blusa (4 opções), 1 calça (3 opções) e 1 tênis (2 opções), conforme a tabela. Se 1 blusa está para lavar, quantos looks restam?",
+    "resposta": "18",
+    "erros_previstos": [
+      {
+        "resposta": "24",
+        "motivo": "Esqueceu de descontar a blusa indisponível."
+      }
+    ],
+    "explicacao_acerto": "Correto! Restam 3 blusas × 3 calças × 2 tênis = 18 looks.",
+    "explicacao_erro": "Com 3 blusas disponíveis: 3 × 3 × 2 = 18.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Guarda-roupa",
+        "cabecalho": [
+          "Peça",
+          "Disponível"
+        ],
+        "linhas": [
+          [
+            "Blusa",
+            "3 (era 4)"
+          ],
+          [
+            "Calça",
+            "3"
+          ],
+          [
+            "Tênis",
+            "2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N2.2_q050",
+    "habilidade": "9N2.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O número de anagramas da palavra CASA (4 letras, com dois \"A\" iguais) é igual a 24.",
+    "correta": false,
+    "explicacao_acerto": "Correto! 4! / 2! = 24 / 2 = 12 anagramas distintos.",
+    "explicacao_erro": "Como a letra A se repete 2 vezes, dividimos por 2!: 12 anagramas.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Letras repetidas",
+        "cabecalho": [
+          "Letra",
+          "Frequência"
+        ],
+        "linhas": [
+          [
+            "C",
+            "1"
+          ],
+          [
+            "A",
+            "2"
+          ],
+          [
+            "S",
+            "1"
+          ]
+        ]
+      }
+    }
+  }
+]

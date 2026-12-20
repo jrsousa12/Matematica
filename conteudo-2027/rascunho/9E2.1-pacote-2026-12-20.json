@@ -1,0 +1,1407 @@
+[
+  {
+    "id": "9E2.1_q016",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Pelo gráfico de colunas, qual foi o mês com maior número de atendimentos?",
+    "alternativas": [
+      "Mar",
+      "Fev",
+      "Jan",
+      "Abr"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Março teve 70 atendimentos (a coluna mais alta).",
+    "explicacao_erro": "A maior barra do gráfico corresponde a Março.",
+    "explicacao_alternativas": {
+      "C": "Jan não confere: 40.",
+      "B": "Fev não confere: 55.",
+      "D": "Abr não confere: 50."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Atendimentos",
+        "categorias": [
+          "Jan",
+          "Fev",
+          "Mar",
+          "Abr"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              40,
+              55,
+              70,
+              50
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q017",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na tabela de preços, quanto custa comprar 2 cadernos e 1 caneta?",
+    "alternativas": [
+      "R$ 22",
+      "R$ 24",
+      "R$ 26",
+      "R$ 28"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 2 × R$ 10 + R$ 4 = R$ 24.",
+    "explicacao_erro": "A resposta correta é R$ 24 (2 × R$ 10 + R$ 4 = R$ 24).",
+    "explicacao_alternativas": {
+      "A": "R$ 22 não confere: erro de soma.",
+      "C": "R$ 26 não confere: erro de soma.",
+      "D": "Erro de multiplicação."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Papelaria",
+        "cabecalho": [
+          "Produto",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Caderno",
+            "R$ 10"
+          ],
+          [
+            "Caneta",
+            "R$ 4"
+          ],
+          [
+            "Borracha",
+            "R$ 2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q018",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No gráfico de setores (100 alunos), quantos alunos escolheram Natação?",
+    "alternativas": [
+      "15",
+      "25",
+      "20",
+      "30"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 20% de 100 = 20 alunos.",
+    "explicacao_erro": "O setor Natação representa 20% (20 alunos).",
+    "explicacao_alternativas": {
+      "A": "15 não confere: erro de leitura.",
+      "B": "25 não confere: erro de leitura.",
+      "D": "30 não confere: erro de leitura."
+    },
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Esportes (N = 100)",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Futebol",
+            "valor": 50
+          },
+          {
+            "rotulo": "Vôlei",
+            "valor": 30
+          },
+          {
+            "rotulo": "Natação",
+            "valor": 20
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q019",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o total de alunos na tabela de dupla entrada?",
+    "alternativas": [
+      "40",
+      "50",
+      "70",
+      "60"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (15 + 15) + (12 + 18) = 30 + 30 = 60 alunos.",
+    "explicacao_erro": "Somando todas as células numéricas: 60.",
+    "explicacao_alternativas": {
+      "A": "40 não confere: faltou uma turma.",
+      "B": "50 não confere: erro de soma.",
+      "C": "70 não confere: erro de soma."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Turmas",
+        "cabecalho": [
+          "Turma",
+          "Meninas",
+          "Meninos"
+        ],
+        "linhas": [
+          [
+            "9º A",
+            "15",
+            "15"
+          ],
+          [
+            "9º B",
+            "12",
+            "18"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q020",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual foi a diferença de vendas entre Fevereiro e Janeiro no gráfico?",
+    "alternativas": [
+      "15",
+      "10",
+      "20",
+      "25"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 45 − 30 = 15 unidades.",
+    "explicacao_erro": "Subtraindo Jan (30) de Fev (45): 15.",
+    "explicacao_alternativas": {
+      "B": "Erro de subtração.",
+      "C": "Erro de subtração.",
+      "D": "Erro de subtração."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Vendas",
+        "categorias": [
+          "Jan",
+          "Fev"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              30,
+              45
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q021",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos quilos de alimentos foram arrecadados no total, segundo a tabela?",
+    "resposta": "85",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "Esqueceu uma turma."
+      }
+    ],
+    "explicacao_acerto": "Correto! 25 + 35 + 25 = 85 kg.",
+    "explicacao_erro": "Somando os três valores: 85 kg.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Doações (kg)",
+        "cabecalho": [
+          "Turma",
+          "kg"
+        ],
+        "linhas": [
+          [
+            "7º",
+            "25"
+          ],
+          [
+            "8º",
+            "35"
+          ],
+          [
+            "9º",
+            "25"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q022",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas pessoas participaram da pesquisa no gráfico de colunas?",
+    "resposta": "90",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "Somou só duas colunas."
+      }
+    ],
+    "explicacao_acerto": "Correto! 30 + 40 + 20 = 90.",
+    "explicacao_erro": "Somando as três colunas: 90 pessoas.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Preferência",
+        "categorias": [
+          "A",
+          "B",
+          "C"
+        ],
+        "series": [
+          {
+            "nome": "Votos",
+            "valores": [
+              30,
+              40,
+              20
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q023",
+    "habilidade": "9E2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na tabela de horários de ônibus, o intervalo entre partidas consecutivas é sempre de 30 minutos.",
+    "correta": true,
+    "explicacao_acerto": "Correto! 08:00 → 08:30 → 09:00 → 09:30.",
+    "explicacao_erro": "Todos os intervalos consecutivos são de 30 min.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Ônibus",
+        "cabecalho": [
+          "Saída",
+          "Horário"
+        ],
+        "linhas": [
+          [
+            "1ª",
+            "08:00"
+          ],
+          [
+            "2ª",
+            "08:30"
+          ],
+          [
+            "3ª",
+            "09:00"
+          ],
+          [
+            "4ª",
+            "09:30"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q024",
+    "habilidade": "9E2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Segundo o gráfico de setores, mais da metade das pessoas prefere o turno da Tarde.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Tarde tem apenas 35% (menos que 50%).",
+    "explicacao_erro": "Manhã (55%) é quem passa da metade.",
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Turnos",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Manhã",
+            "valor": 55
+          },
+          {
+            "rotulo": "Tarde",
+            "valor": 35
+          },
+          {
+            "rotulo": "Noite",
+            "valor": 10
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q025",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela registra gastos de uma família. Qual despesa é exatamente o dobro da conta de Água?",
+    "alternativas": [
+      "Internet",
+      "Luz",
+      "Gás",
+      "Nenhuma"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Água = R$ 80 e Luz = R$ 160 (exatamente o dobro).",
+    "explicacao_erro": "A resposta correta é Luz (Água = R$ 80 e Luz = R$ 160 (exatamente o dobro)).",
+    "explicacao_alternativas": {
+      "A": "Internet não confere: 100 ≠ 160.",
+      "C": "Gás não confere: 120 ≠ 160.",
+      "D": "Luz é 160 = 2 × 80."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Contas",
+        "cabecalho": [
+          "Item",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Água",
+            "R$ 80"
+          ],
+          [
+            "Luz",
+            "R$ 160"
+          ],
+          [
+            "Internet",
+            "R$ 100"
+          ],
+          [
+            "Gás",
+            "R$ 120"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q026",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma tabela de vendas, a loja A vendeu 120 itens e a loja B vendeu 95. Quantos itens A vendeu a mais que B?",
+    "alternativas": [
+      "15",
+      "35",
+      "25",
+      "215"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 120 − 95 = 25 itens.",
+    "explicacao_erro": "Diferença = 120 − 95 = 25.",
+    "explicacao_alternativas": {
+      "A": "Erro de subtração.",
+      "B": "Erro de subtração.",
+      "D": "Somou em vez de subtrair."
+    }
+  },
+  {
+    "id": "9E2.1_q027",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um gráfico de pizza de 200 votos, o candidato X recebeu 50%. Quantos votos X recebeu?",
+    "alternativas": [
+      "50",
+      "200",
+      "150",
+      "100"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 50% de 200 = 100 votos.",
+    "explicacao_erro": "Metade de 200 é 100 votos.",
+    "explicacao_alternativas": {
+      "A": "50 não confere: repetiu o %.",
+      "C": "150 não confere: 75%.",
+      "B": "200 não confere: 100%."
+    }
+  },
+  {
+    "id": "9E2.1_q028",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma tabela semanal, uma padaria vendeu 40 pães por dia durante 5 dias úteis. Quantos pães foram vendidos?",
+    "alternativas": [
+      "200",
+      "160",
+      "45",
+      "240"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 5 × 40 = 200 pães.",
+    "explicacao_erro": "Multiplicando 40 por 5 dias: 200.",
+    "explicacao_alternativas": {
+      "C": "45 não confere: somou.",
+      "B": "160 não confere: 4 dias.",
+      "D": "240 não confere: 6 dias."
+    }
+  },
+  {
+    "id": "9E2.1_q029",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um gráfico mostra 10 livros em janeiro, 15 em fevereiro e 20 em março, qual é a tendência?",
+    "alternativas": [
+      "Queda constante",
+      "Crescimento constante de 5 por mês",
+      "Sem variação",
+      "Queda de 10 por mês"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Aumento de +5 livros a cada mês.",
+    "explicacao_erro": "10 → 15 → 20 cresce 5 por mês.",
+    "explicacao_alternativas": {
+      "A": "Queda constante não confere: está aumentando.",
+      "C": "Sem variação não confere: está aumentando.",
+      "D": "Queda de 10 por mês não confere: falso."
+    }
+  },
+  {
+    "id": "9E2.1_q030",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma tabela de ingressos (Inteira R$ 40, Meia R$ 20), quanto pagam 1 adulto (inteira) e 2 estudantes (meia)?",
+    "alternativas": [
+      "R$ 60",
+      "R$ 100",
+      "R$ 80",
+      "R$ 120"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 40 + 2 × 20 = R$ 80.",
+    "explicacao_erro": "A resposta correta é R$ 80 (40 + 2 × 20 = R$ 80).",
+    "explicacao_alternativas": {
+      "A": "1 inteira + 1 meia.",
+      "B": "R$ 100 não confere: erro de soma.",
+      "D": "R$ 120 não confere: 3 inteiras."
+    }
+  },
+  {
+    "id": "9E2.1_q031",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um orçamento familiar de R$ 2 000 dedica 25% à alimentação, quantos reais são gastos com alimentação?",
+    "resposta": "500",
+    "erros_previstos": [
+      {
+        "resposta": "250",
+        "motivo": "Dividiu por 8."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2 000 ÷ 4 = R$ 500.",
+    "explicacao_erro": "A resposta correta é 500 (2 000 ÷ 4 = R$ 500)."
+  },
+  {
+    "id": "9E2.1_q032",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um gráfico mostra 300 visitantes em julho e 210 em agosto. Qual foi a redução no número de visitantes?",
+    "resposta": "90",
+    "erros_previstos": [
+      {
+        "resposta": "510",
+        "motivo": "Somou em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Correto! 300 − 210 = 90 visitantes.",
+    "explicacao_erro": "Redução = 300 − 210 = 90."
+  },
+  {
+    "id": "9E2.1_q033",
+    "habilidade": "9E2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um gráfico de barras, duas barras de mesma altura representam exatamente o mesmo valor.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Desde que compartilhem a mesma escala no eixo.",
+    "explicacao_erro": "Barras iguais indicam frequências iguais."
+  },
+  {
+    "id": "9E2.1_q034",
+    "habilidade": "9E2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um gráfico de pizza com três fatias de 40%, 35% e 35% está matematicamente correto.",
+    "correta": false,
+    "explicacao_acerto": "Correto! 40 + 35 + 35 = 110% (ultrapassa 100%).",
+    "explicacao_erro": "A soma dos setores deve ser exatamente 100%."
+  },
+  {
+    "id": "9E2.1_q035",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual porcentagem corresponde a 18 acertos em uma prova de 30 questões?",
+    "alternativas": [
+      "50%",
+      "55%",
+      "65%",
+      "60%"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 18 ÷ 30 = 0,6 = 60%.",
+    "explicacao_erro": "A resposta correta é 60% (18 ÷ 30 = 0,6 = 60%).",
+    "explicacao_alternativas": {
+      "A": "50% não confere: 15/30.",
+      "B": "55% não confere: erro de conta.",
+      "C": "65% não confere: erro de conta."
+    }
+  },
+  {
+    "id": "9E2.1_q036",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela traz o preço de um produto em três lojas. Qual é a economia ao comprar 4 unidades na loja mais barata em vez da mais cara?",
+    "alternativas": [
+      "R$ 32",
+      "R$ 24",
+      "R$ 40",
+      "R$ 48"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Mais cara: R$ 58; mais barata: R$ 50; economia = 4 × (58 − 50) = R$ 32.",
+    "explicacao_erro": "A resposta correta é R$ 32 (Mais cara: R$ 58; mais barata: R$ 50; economia = 4 × (58 − 50) = R$ 32).",
+    "explicacao_alternativas": {
+      "B": "Diferença de R$ 6/un.",
+      "C": "Diferença de R$ 10/un.",
+      "D": "Diferença de R$ 12/un."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preços unitários",
+        "cabecalho": [
+          "Loja",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Alfa",
+            "R$ 58"
+          ],
+          [
+            "Beta",
+            "R$ 50"
+          ],
+          [
+            "Gama",
+            "R$ 54"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q037",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No gráfico comparativo, qual foi o aumento percentual nas vendas da Loja A entre 2024 e 2025?",
+    "alternativas": [
+      "20%",
+      "25%",
+      "30%",
+      "50%"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Aumento = 50 − 40 = 10; 10 ÷ 40 = 0,25 = 25%.",
+    "explicacao_erro": "Calculamos sobre o valor inicial (40): 10/40 = 25%.",
+    "explicacao_alternativas": {
+      "A": "20% não confere: 10/50.",
+      "C": "30% não confere: erro de fração.",
+      "D": "50% não confere: erro de cálculo."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Vendas Loja A",
+        "categorias": [
+          "2024",
+          "2025"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              40,
+              50
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q038",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Com base na tabela de dupla entrada, quantos alunos do sexo masculino NÃO praticam esporte?",
+    "alternativas": [
+      "5",
+      "10",
+      "7",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Total de meninos = 25; praticam = 18; não praticam = 25 − 18 = 7.",
+    "explicacao_erro": "Na linha Meninos: 25 − 18 = 7.",
+    "explicacao_alternativas": {
+      "A": "5 não confere: erro de linha.",
+      "B": "10 não confere: meninas.",
+      "D": "12 não confere: erro de coluna."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Esporte escolar",
+        "cabecalho": [
+          "Grupo",
+          "Pratica",
+          "Total"
+        ],
+        "linhas": [
+          [
+            "Meninos",
+            "18",
+            "25"
+          ],
+          [
+            "Meninas",
+            "15",
+            "25"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q039",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pesquisa com 400 pessoas (gráfico de setores), quantas escolheram as opções B e C juntas?",
+    "resposta": "220",
+    "erros_previstos": [
+      {
+        "resposta": "55",
+        "motivo": "Somou apenas os percentuais."
+      }
+    ],
+    "explicacao_acerto": "Correto! 35% + 20% = 55%; 55% de 400 = 220 pessoas.",
+    "explicacao_erro": "A resposta correta é 220 (35% + 20% = 55%; 55% de 400 = 220 pessoas).",
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Pesquisa (N = 400)",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "A",
+            "valor": 45
+          },
+          {
+            "rotulo": "B",
+            "valor": 35
+          },
+          {
+            "rotulo": "C",
+            "valor": 20
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q040",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na tabela de vendas trimestrais, qual foi o faturamento total dos dois produtos somados?",
+    "alternativas": [
+      "R$ 1 200",
+      "R$ 1 400",
+      "R$ 1 800",
+      "R$ 1 600"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Produto A: 10 × R$ 100 = R$ 1 000; Produto B: 12 × R$ 50 = R$ 600; total = R$ 1 600.",
+    "explicacao_erro": "A resposta correta é R$ 1 600 (Produto A: 10 × R$ 100 = R$ 1 000; Produto B: 12 × R$ 50 = R$ 600; total = R$ 1 600).",
+    "explicacao_alternativas": {
+      "A": "Esqueceu uma parcela.",
+      "B": "R$ 1 400 não confere: erro de soma.",
+      "C": "R$ 1 800 não confere: erro de soma."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Faturamento",
+        "cabecalho": [
+          "Produto",
+          "Qtd",
+          "Unit."
+        ],
+        "linhas": [
+          [
+            "A",
+            "10",
+            "R$ 100"
+          ],
+          [
+            "B",
+            "12",
+            "R$ 50"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q041",
+    "habilidade": "9E2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No gráfico de colunas duplas, o 9º B superou o 9º A em ambas as matérias.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Em Matemática o 9º A (8) superou o 9º B (7).",
+    "explicacao_erro": "O 9º B venceu apenas em Português (9 vs 7).",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Médias",
+        "categorias": [
+          "Mat.",
+          "Port."
+        ],
+        "series": [
+          {
+            "nome": "9º A",
+            "valores": [
+              8,
+              7
+            ]
+          },
+          {
+            "nome": "9º B",
+            "valores": [
+              7,
+              9
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q042",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela registra o consumo diário de energia (em kWh). Se o kWh custa R$ 0,80, qual foi o custo total nos 3 dias?",
+    "alternativas": [
+      "R$ 24",
+      "R$ 20",
+      "R$ 16",
+      "R$ 30"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Total = 10 + 12 + 8 = 30 kWh; 30 × R$ 0,80 = R$ 24.",
+    "explicacao_erro": "A resposta correta é R$ 24 (Total = 10 + 12 + 8 = 30 kWh; 30 × R$ 0,80 = R$ 24).",
+    "explicacao_alternativas": {
+      "C": "R$ 16 não confere: erro de soma.",
+      "B": "Erro de multiplicação.",
+      "D": "Considerou R$ 1/kWh."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Energia (kWh)",
+        "cabecalho": [
+          "Dia",
+          "kWh"
+        ],
+        "linhas": [
+          [
+            "Seg",
+            "10"
+          ],
+          [
+            "Ter",
+            "12"
+          ],
+          [
+            "Qua",
+            "8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q043",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a diferença entre o total de vendas de B e o total de vendas de A nos dois meses mostrados no gráfico?",
+    "resposta": "15",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "Comparou apenas um mês."
+      }
+    ],
+    "explicacao_acerto": "Correto! A = 20 + 25 = 45; B = 30 + 30 = 60; diferença = 60 − 45 = 15.",
+    "explicacao_erro": "A resposta correta é 15 (A = 20 + 25 = 45; B = 30 + 30 = 60; diferença = 60 − 45 = 15).",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Vendas",
+        "categorias": [
+          "Jan",
+          "Fev"
+        ],
+        "series": [
+          {
+            "nome": "A",
+            "valores": [
+              20,
+              25
+            ]
+          },
+          {
+            "nome": "B",
+            "valores": [
+              30,
+              30
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q044",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma tabela de tarifas de táxi (bandeirada R$ 5 + R$ 3 por km), quanto custa uma corrida de 8 km?",
+    "alternativas": [
+      "R$ 24",
+      "R$ 29",
+      "R$ 27",
+      "R$ 32"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 5 + 3 × 8 = 5 + 24 = R$ 29.",
+    "explicacao_erro": "Taxa fixa + variável: 5 + 24 = R$ 29.",
+    "explicacao_alternativas": {
+      "A": "Esqueceu a bandeirada.",
+      "C": "R$ 27 não confere: erro de soma.",
+      "D": "R$ 32 não confere: erro de conta."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Táxi",
+        "cabecalho": [
+          "Item",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Bandeirada",
+            "R$ 5"
+          ],
+          [
+            "Por km",
+            "R$ 3"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q045",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma empresa teve receita de R$ 80 000 em 2024 e caiu 20% em 2025 (tabela). Quanto precisa crescer em 2026 para voltar exatamente a R$ 80 000?",
+    "alternativas": [
+      "20%",
+      "22%",
+      "25%",
+      "30%"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2025 = 64 000; para subir 16 000 sobre 64 000: 16 ÷ 64 = 25%.",
+    "explicacao_erro": "Queda de 20% exige alta de 25% para retornar ao valor inicial.",
+    "explicacao_alternativas": {
+      "A": "20% de 64 mil é apenas 12,8 mil.",
+      "B": "22% não confere: insuficiente.",
+      "D": "Passaria de 80 mil."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Receita (R$ mil)",
+        "cabecalho": [
+          "Ano",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "2024",
+            "80"
+          ],
+          [
+            "2025",
+            "64"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q046",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na tabela de notas por disciplina, qual porcentagem do total de alunos (80) ficou acima da média tanto em Mat quanto em Port (se 32 passaram em ambas)?",
+    "alternativas": [
+      "30%",
+      "35%",
+      "45%",
+      "40%"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 32 ÷ 80 = 0,40 = 40%.",
+    "explicacao_erro": "32 de 80 alunos equivalem a 40%.",
+    "explicacao_alternativas": {
+      "A": "30% não confere: 24/80.",
+      "B": "35% não confere: 28/80.",
+      "C": "45% não confere: 36/80."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Desempenho (N = 80)",
+        "cabecalho": [
+          "Critério",
+          "Alunos"
+        ],
+        "linhas": [
+          [
+            "Ambas",
+            "32"
+          ],
+          [
+            "Demais",
+            "48"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q047",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um gráfico de setores mostra 25% de desconto sobre um produto de R$ 240. Qual é o preço final pago em reais?",
+    "resposta": "180",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "Respondeu apenas o valor do desconto."
+      }
+    ],
+    "explicacao_acerto": "Correto! Desconto = 240 ÷ 4 = 60; final = 240 − 60 = R$ 180.",
+    "explicacao_erro": "A resposta correta é 180 (Desconto = 240 ÷ 4 = 60; final = 240 − 60 = R$ 180).",
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Preço",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Pago",
+            "valor": 75
+          },
+          {
+            "rotulo": "Desc.",
+            "valor": 25
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q048",
+    "habilidade": "9E2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela traz o custo fixo e variável de duas gráficas para imprimir folhetos. A partir de quantos folhetos a Gráfica B fica mais barata que a A?",
+    "alternativas": [
+      "100",
+      "75",
+      "50",
+      "125"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Em 100 folhetos: A = 100 + 100 = 200; B = 120 + 80 = 200 (empate). Acima de 100, B vence.",
+    "explicacao_erro": "100 + 1,00x = 120 + 0,80x ⇒ 0,20x = 20 ⇒ x = 100.",
+    "explicacao_alternativas": {
+      "C": "Em 50: A=150, B=160.",
+      "B": "Em 75: A=175, B=180.",
+      "D": "125 não confere: já empata antes."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Orçamento",
+        "cabecalho": [
+          "Gráfica",
+          "Fixo",
+          "Por unid."
+        ],
+        "linhas": [
+          [
+            "A",
+            "R$ 100",
+            "R$ 1,00"
+          ],
+          [
+            "B",
+            "R$ 120",
+            "R$ 0,80"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q049",
+    "habilidade": "9E2.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pesquisa (N = 500), 40% preferem o produto X e, dentro desse grupo, 15% têm menos de 18 anos (tabela). Quantos jovens são?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "75",
+        "motivo": "Calculou 15% do total geral."
+      }
+    ],
+    "explicacao_acerto": "Correto! 40% de 500 = 200; 15% de 200 = 30 pessoas.",
+    "explicacao_erro": "A resposta correta é 30 (40% de 500 = 200; 15% de 200 = 30 pessoas).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Subgrupo",
+        "cabecalho": [
+          "Filtro",
+          "Taxa"
+        ],
+        "linhas": [
+          [
+            "Total",
+            "500"
+          ],
+          [
+            "Produto X",
+            "40%"
+          ],
+          [
+            "< 18 anos",
+            "15% de X"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E2.1_q050",
+    "habilidade": "9E2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o estoque cai 10% em um mês e sobe 10% no mês seguinte (tabela), ele volta exatamente ao valor inicial (100).",
+    "correta": false,
+    "explicacao_acerto": "Correto! 100 → 90 → 99 (fica 1% abaixo do inicial).",
+    "explicacao_erro": "Os percentuais incidem sobre bases diferentes: 100 × 0,9 × 1,1 = 99.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Variação sucessiva",
+        "cabecalho": [
+          "Mês",
+          "Estoque"
+        ],
+        "linhas": [
+          [
+            "Início",
+            "100"
+          ],
+          [
+            "Mês 1 (−10%)",
+            "90"
+          ],
+          [
+            "Mês 2 (+10%)",
+            "99"
+          ]
+        ]
+      }
+    }
+  }
+]

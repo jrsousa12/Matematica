@@ -1,0 +1,1360 @@
+[
+  {
+    "id": "9N1.6_q016",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe a tabela com potências de base 2. Qual é o valor de 2⁴?",
+    "alternativas": [
+      "16",
+      "12",
+      "8",
+      "32"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2⁴ = 2 × 2 × 2 × 2 = 16.",
+    "explicacao_erro": "Multiplicando o 2 por ele mesmo 4 vezes obtemos 16.",
+    "explicacao_alternativas": {
+      "C": "8 não confere: 8 = 2³.",
+      "B": "12 = 2 × 6 (não é potência de 2).",
+      "D": "32 não confere: 32 = 2⁵."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Potências de 2",
+        "cabecalho": [
+          "Expoente",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "2²",
+            "4"
+          ],
+          [
+            "2³",
+            "8"
+          ],
+          [
+            "2⁴",
+            "?"
+          ],
+          [
+            "2⁵",
+            "32"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q017",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta numérica, o ponto P representa o valor de √9. Que número está em P?",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "4,5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! √9 = 3.",
+    "explicacao_erro": "O ponto P está exatamente sobre o número 3, pois 3² = 9.",
+    "explicacao_alternativas": {
+      "A": "2 não confere: 2² = 4.",
+      "C": "4 não confere: 4² = 16.",
+      "D": "4,5 não confere: dividiu 9 por 2."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 5,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 3,
+            "rotulo": "P"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q018",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A malha mostra um quadrado de área 9 unidades quadradas. Qual é a medida do seu lado (√9)?",
+    "alternativas": [
+      "2",
+      "4",
+      "3",
+      "9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O lado mede √9 = 3 unidades.",
+    "explicacao_erro": "Contando os quadradinhos ao longo do lado do quadrado Q, temos 3.",
+    "explicacao_alternativas": {
+      "A": "2 não confere: 2 × 2 = 4.",
+      "B": "4 não confere: 4 × 4 = 16.",
+      "D": "9 é a área, não o lado."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 5,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "rotulo": "Q"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q019",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de colunas mostra potências de 3. Qual é o valor de 3³?",
+    "alternativas": [
+      "6",
+      "9",
+      "18",
+      "27"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3³ = 3 × 3 × 3 = 27.",
+    "explicacao_erro": "A terceira coluna (3³) atinge o valor 27.",
+    "explicacao_alternativas": {
+      "A": "6 não confere: 6 = 3 × 2.",
+      "B": "9 não confere: 9 = 3².",
+      "C": "18 não confere: 18 = 2 × 9."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Potências de 3",
+        "categorias": [
+          "3¹",
+          "3²",
+          "3³"
+        ],
+        "series": [
+          {
+            "nome": "Valor",
+            "valores": [
+              3,
+              9,
+              27
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q020",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A fração pintada na barra é <span class=\"frac\"><span>1</span><span>4</span></span>. Qual é o valor da raiz quadrada de <span class=\"frac\"><span>1</span><span>4</span></span>?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>8</span></span>",
+      "<span class=\"frac\"><span>1</span><span>16</span></span>",
+      "2"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! √(1/4) = √1 / √4 = 1/2.",
+    "explicacao_erro": "Extraímos a raiz do numerador e do denominador: 1/2.",
+    "explicacao_alternativas": {
+      "B": "Dividiu o denominador por 2 ao contrário (multiplicou).",
+      "C": "Elevou ao quadrado em vez de extrair a raiz.",
+      "D": "Inverteu a fração."
+    },
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 4,
+        "pintadas": 1
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q021",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de 5² mostrado na tabela de quadrados perfeitos?",
+    "resposta": "25",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Multiplicou 5 × 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! 5² = 5 × 5 = 25.",
+    "explicacao_erro": "Elevar ao quadrado é multiplicar o número por ele mesmo: 25.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadrados",
+        "cabecalho": [
+          "n",
+          "n²"
+        ],
+        "linhas": [
+          [
+            "3",
+            "9"
+          ],
+          [
+            "4",
+            "16"
+          ],
+          [
+            "5",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q022",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de √16 indicado na reta numérica?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Dividiu 16 por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! √16 = 4, pois 4² = 16.",
+    "explicacao_erro": "A resposta correta é 4 (√16 = 4, pois 4² = 16).",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 6,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 4,
+            "rotulo": "R"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q023",
+    "habilidade": "9N1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na tabela, o valor correto para 7⁰ é 1.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Todo número não nulo elevado a zero é igual a 1.",
+    "explicacao_erro": "Por convenção das potências, 7⁰ = 1.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Expoente zero",
+        "cabecalho": [
+          "Potência",
+          "Resultado"
+        ],
+        "linhas": [
+          [
+            "2⁰",
+            "1"
+          ],
+          [
+            "5⁰",
+            "1"
+          ],
+          [
+            "7⁰",
+            "1"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q024",
+    "habilidade": "9N1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O lado do quadrado de área 4 na malha mede 4 unidades.",
+    "correta": false,
+    "explicacao_acerto": "Correto! O lado é √4 = 2 unidades.",
+    "explicacao_erro": "Área 4 corresponde a lado √4 = 2, não 4.",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 4,
+        "linhas": 3,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "A"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q025",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de setores divide 100 pontos. Qual porcentagem corresponde a 2⁴ pontos?",
+    "alternativas": [
+      "8%",
+      "16%",
+      "12%",
+      "32%"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 2⁴ = 16, que corresponde ao setor de 16%.",
+    "explicacao_erro": "Calculando 2⁴ = 16%, encontramos o menor setor do gráfico.",
+    "explicacao_alternativas": {
+      "A": "8% não confere: 8% = 2³.",
+      "C": "12% não é potência de 2.",
+      "D": "32% não confere: 32% = 2⁵."
+    },
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Pontos",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "A",
+            "valor": 52
+          },
+          {
+            "rotulo": "B",
+            "valor": 32
+          },
+          {
+            "rotulo": "C",
+            "valor": 16
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q026",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o resultado de 3⁴ ÷ 3²?",
+    "alternativas": [
+      "3",
+      "6",
+      "9",
+      "27"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 3⁴ ÷ 3² = 3⁴⁻² = 3² = 9.",
+    "explicacao_erro": "Na divisão de potências de mesma base, subtraímos os expoentes: 3² = 9.",
+    "explicacao_alternativas": {
+      "A": "3 não confere: 3¹ = 3.",
+      "B": "Multiplicou 3 × 2.",
+      "D": "27 não confere: 3³ = 27."
+    }
+  },
+  {
+    "id": "9N1.6_q027",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de (−2)³?",
+    "alternativas": [
+      "8",
+      "−6",
+      "6",
+      "−8"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (−2) × (−2) × (−2) = −8.",
+    "explicacao_erro": "Base negativa com expoente ímpar resulta em número negativo: −8.",
+    "explicacao_alternativas": {
+      "B": "Multiplicou −2 × 3.",
+      "C": "Errou o sinal e a operação.",
+      "A": "Expoente ímpar mantém o sinal negativo."
+    }
+  },
+  {
+    "id": "9N1.6_q028",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o resultado de 2² × 2³?",
+    "alternativas": [
+      "2⁵",
+      "2⁶",
+      "4⁵",
+      "4⁶"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Mantemos a base 2 e somamos os expoentes: 2 + 3 = 5.",
+    "explicacao_erro": "Na multiplicação de mesma base, repetimos a base e somamos os expoentes: 2⁵.",
+    "explicacao_alternativas": {
+      "B": "Multiplicou os expoentes em vez de somar.",
+      "C": "Multiplicou as bases.",
+      "D": "Multiplicou bases e expoentes."
+    }
+  },
+  {
+    "id": "9N1.6_q029",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto vale √81?",
+    "alternativas": [
+      "7",
+      "9",
+      "8",
+      "40,5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 9 × 9 = 81.",
+    "explicacao_erro": "A raiz quadrada de 81 é 9.",
+    "explicacao_alternativas": {
+      "A": "7 não confere: 7² = 49.",
+      "C": "8 não confere: 8² = 64.",
+      "D": "40,5 não confere: dividiu por 2."
+    }
+  },
+  {
+    "id": "9N1.6_q030",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de 10³?",
+    "alternativas": [
+      "30",
+      "100",
+      "1000",
+      "10000"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 10³ = 10 × 10 × 10 = 1000.",
+    "explicacao_erro": "O expoente 3 indica três zeros após o 1: 1000.",
+    "explicacao_alternativas": {
+      "A": "30 não confere: 10 × 3 = 30.",
+      "B": "100 não confere: 10² = 100.",
+      "D": "10000 não confere: 10⁴ = 10000."
+    }
+  },
+  {
+    "id": "9N1.6_q031",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de ∛27 (raiz cúbica de 27)?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Dividiu 27 por 3."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 × 3 × 3 = 27.",
+    "explicacao_erro": "Procuramos o número cujo cubo é 27: 3."
+  },
+  {
+    "id": "9N1.6_q032",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de (2²)²?",
+    "resposta": "16",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Somou em vez de multiplicar corretamente."
+      }
+    ],
+    "explicacao_acerto": "Correto! (2²)² = 2⁴ = 16.",
+    "explicacao_erro": "A resposta correta é 16 ((2²)² = 2⁴ = 16)."
+  },
+  {
+    "id": "9N1.6_q033",
+    "habilidade": "9N1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A igualdade (−3)² = 9 é verdadeira.",
+    "correta": true,
+    "explicacao_acerto": "Correto! (−3) × (−3) = +9.",
+    "explicacao_erro": "Base negativa entre parênteses com expoente par dá positivo: 9."
+  },
+  {
+    "id": "9N1.6_q034",
+    "habilidade": "9N1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A igualdade 2³ = 6 é verdadeira.",
+    "correta": false,
+    "explicacao_acerto": "Correto! 2³ = 2 × 2 × 2 = 8, não 6.",
+    "explicacao_erro": "Potência não é multiplicação da base pelo expoente: 2³ = 8."
+  },
+  {
+    "id": "9N1.6_q035",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de √100 + √25?",
+    "alternativas": [
+      "50",
+      "25",
+      "35",
+      "15"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! √100 = 10 e √25 = 5; 10 + 5 = 15.",
+    "explicacao_erro": "Extraímos cada raiz antes de somar: 10 + 5 = 15.",
+    "explicacao_alternativas": {
+      "B": "10 + 15 = 25 (errou √25).",
+      "C": "35 não confere: erro de soma.",
+      "A": "50 não confere: 10 × 5 = 50."
+    }
+  },
+  {
+    "id": "9N1.6_q036",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe a tabela com expoentes negativos. Qual é o valor de 2⁻²?",
+    "alternativas": [
+      "1/4",
+      "−1/4",
+      "−4",
+      "1/2"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2⁻² = 1 / 2² = 1/4.",
+    "explicacao_erro": "Expoente negativo inverte a base e torna o expoente positivo: 1/4.",
+    "explicacao_alternativas": {
+      "C": "Confundiu sinal do expoente com sinal da base.",
+      "B": "Inverteu mas manteve o sinal negativo.",
+      "D": "1/2 não confere: 1/2 = 2⁻¹."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Expoentes negativos",
+        "cabecalho": [
+          "Potência",
+          "Fração"
+        ],
+        "linhas": [
+          [
+            "2⁻¹",
+            "1/2"
+          ],
+          [
+            "2⁻²",
+            "?"
+          ],
+          [
+            "2⁻³",
+            "1/8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q037",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta numérica, o ponto A corresponde ao valor de √121 − √49. Que número é A?",
+    "alternativas": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! √121 = 11 e √49 = 7; 11 − 7 = 4.",
+    "explicacao_erro": "Calculando as raízes: 11 − 7 = 4.",
+    "explicacao_alternativas": {
+      "A": "2 não confere: errado.",
+      "C": "3 não confere: errado.",
+      "D": "5 não confere: errado."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 6,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 4,
+            "rotulo": "A"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q038",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A malha mostra um quadrado de área 16. Se dobrarmos o lado desse quadrado, qual será a nova área?",
+    "alternativas": [
+      "32",
+      "48",
+      "64",
+      "80"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Lado = √16 = 4; dobrando, lado = 8; área = 8² = 64.",
+    "explicacao_erro": "Ao dobrar o lado, a área é multiplicada por 2² = 4: 16 × 4 = 64.",
+    "explicacao_alternativas": {
+      "A": "Dobrou a área em vez do lado.",
+      "B": "Erro de multiplicação.",
+      "D": "80 não confere: excedeu 8²."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 5,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "rotulo": "Q"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q039",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor da expressão 2³ + 3² representada no topo da coluna final?",
+    "resposta": "17",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Somou 6 + 6."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2³ = 8 e 3² = 9; 8 + 9 = 17.",
+    "explicacao_erro": "Calculando cada potência separadamente: 8 + 9 = 17.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Parcelas",
+        "categorias": [
+          "2³",
+          "3²",
+          "Soma"
+        ],
+        "series": [
+          {
+            "nome": "Valor",
+            "valores": [
+              8,
+              9,
+              17
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q040",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de √25 + ∛8?",
+    "alternativas": [
+      "6",
+      "9",
+      "8",
+      "7"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! √25 = 5 e ∛8 = 2; 5 + 2 = 7.",
+    "explicacao_erro": "Como 5² = 25 e 2³ = 8, a soma é 5 + 2 = 7.",
+    "explicacao_alternativas": {
+      "A": "6 não confere: 5 + 1 = 6.",
+      "C": "8 não confere: 5 + 3 = 8.",
+      "B": "9 não confere: 5 + 4 = 9."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 4,
+        "fim": 10,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 7,
+            "rotulo": "S"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q041",
+    "habilidade": "9N1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "De acordo com a propriedade da tabela, (2³)² é igual a 2⁵.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Na potência de potência multiplicamos os expoentes: (2³)² = 2⁶ = 64.",
+    "explicacao_erro": "2³ × 2² = 2⁵, mas (2³)² = 2³ˣ² = 2⁶.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Propriedades",
+        "cabecalho": [
+          "Regra",
+          "Exemplo"
+        ],
+        "linhas": [
+          [
+            "aᵐ · aⁿ",
+            "2³ · 2² = 2⁵"
+          ],
+          [
+            "(aᵐ)ⁿ",
+            "(2³)² = ?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q042",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a forma simplificada de √50?",
+    "alternativas": [
+      "5√2",
+      "2√5",
+      "10√5",
+      "25√2"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! √50 = √(25 × 2) = 5√2.",
+    "explicacao_erro": "Fatorando 50 = 25 × 2, tiramos √25 = 5 para fora da raiz: 5√2.",
+    "explicacao_alternativas": {
+      "B": "2√5 não confere: 2² × 5 = 20.",
+      "C": "10√5 não confere: 10² × 5 = 500.",
+      "D": "25√2 não confere: 25² × 2 = 1250."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fatoração",
+        "cabecalho": [
+          "Fator",
+          "Expoente"
+        ],
+        "linhas": [
+          [
+            "2",
+            "1"
+          ],
+          [
+            "5",
+            "2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q043",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um vírus dobra de quantidade a cada hora, conforme o gráfico (início = 1). Quantos vírus haverá após 5 horas (2⁵)?",
+    "resposta": "32",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Multiplicou 2 × 5."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2⁵ = 32 vírus.",
+    "explicacao_erro": "Seguindo a progressão 1, 2, 4, 8, 16, 32.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Crescimento",
+        "categorias": [
+          "1h",
+          "2h",
+          "3h",
+          "4h"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              2,
+              4,
+              8,
+              16
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q044",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A fração <span class=\"frac\"><span>9</span><span>16</span></span> tem raiz quadrada igual a:",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>9</span><span>4</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! √(9/16) = √9 / √16 = 3/4.",
+    "explicacao_erro": "√9 = 3 e √16 = 4, logo 3/4.",
+    "explicacao_alternativas": {
+      "A": "Dividiu 16 por 2 em vez de tirar a raiz.",
+      "C": "Tirou a raiz apenas do denominador.",
+      "D": "<span class=\"frac\"><span>1</span><span>2</span></span> não confere: errado."
+    },
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 4,
+        "pintadas": 3
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q045",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela traz números em notação científica. Qual é o resultado de (2 × 10³) × (4 × 10²)?",
+    "alternativas": [
+      "6 × 10⁵",
+      "8 × 10⁶",
+      "8 × 10⁵",
+      "6 × 10⁶"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (2 × 4) × 10³⁺² = 8 × 10⁵.",
+    "explicacao_erro": "Multiplicamos os coeficientes (8) e somamos os expoentes de 10 (3 + 2 = 5).",
+    "explicacao_alternativas": {
+      "B": "Multiplicou os expoentes.",
+      "A": "Somou 2 + 4 em vez de multiplicar.",
+      "D": "Somou coeficientes e multiplicou expoentes."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Notação científica",
+        "cabecalho": [
+          "Fator",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "A",
+            "2 × 10³"
+          ],
+          [
+            "B",
+            "4 × 10²"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q046",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o resultado da simplificação de √12 + √27?",
+    "alternativas": [
+      "√39",
+      "3√5",
+      "6√3",
+      "5√3"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! √12 = 2√3 e √27 = 3√3; 2√3 + 3√3 = 5√3.",
+    "explicacao_erro": "Simplificando cada radical para a base √3: 2√3 + 3√3 = 5√3.",
+    "explicacao_alternativas": {
+      "A": "Não se pode somar radicandos diretamente.",
+      "C": "6√3 não confere: 2 + 3 = 5, não 6.",
+      "B": "Inverteu o coeficiente e o radicando."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Radicais",
+        "cabecalho": [
+          "Radical",
+          "Fatoração"
+        ],
+        "linhas": [
+          [
+            "√12",
+            "√(4 × 3)"
+          ],
+          [
+            "√27",
+            "√(9 × 3)"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q047",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de 81^(1/2) ÷ 27^(1/3) mostrado nas potências de expoente fracionário da tabela?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Esqueceu de dividir por ∛27."
+      }
+    ],
+    "explicacao_acerto": "Correto! 81^(1/2) = √81 = 9 e 27^(1/3) = ∛27 = 3; 9 ÷ 3 = 3.",
+    "explicacao_erro": "A resposta correta é 3 (81^(1/2) = √81 = 9 e 27^(1/3) = ∛27 = 3; 9 ÷ 3 = 3).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Expoente fracionário",
+        "cabecalho": [
+          "Expressão",
+          "Raiz"
+        ],
+        "linhas": [
+          [
+            "81^(1/2)",
+            "√81"
+          ],
+          [
+            "27^(1/3)",
+            "∛27"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q048",
+    "habilidade": "9N1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta numérica, qual valor corresponde a 2⁻³ + 2⁻²?",
+    "alternativas": [
+      "3/8",
+      "2/8",
+      "1/8",
+      "5/8"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 1/8 + 1/4 = 1/8 + 2/8 = 3/8 = 0,375.",
+    "explicacao_erro": "Convertendo 1/4 para 2/8 e somando 1/8 obtemos 3/8.",
+    "explicacao_alternativas": {
+      "C": "1/8 não confere: apenas 2⁻³.",
+      "B": "2/8 não confere: apenas 2⁻².",
+      "D": "Erro na soma de frações."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 1,
+        "passo": 1,
+        "subdivisoes": 8,
+        "pontos": [
+          {
+            "valor": 0.375,
+            "rotulo": "X"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q049",
+    "habilidade": "9N1.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O volume de um cubo é 64 cm³ (com cada face na malha). Qual é a área total de suas 6 faces em cm²?",
+    "resposta": "96",
+    "erros_previstos": [
+      {
+        "resposta": "16",
+        "motivo": "Calculou apenas a área de uma face."
+      }
+    ],
+    "explicacao_acerto": "Correto! Aresta = ∛64 = 4 cm; cada face tem 4² = 16 cm²; total = 6 × 16 = 96 cm².",
+    "explicacao_erro": "Com aresta 4 cm, a área total é 6 × 4² = 96 cm².",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 5,
+        "linhas": 5,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "rotulo": "Face"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9N1.6_q050",
+    "habilidade": "9N1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A expressão (3⁻² × 3⁵) / 3³ é igual a 1.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Numerador = 3⁻²⁺⁵ = 3³; 3³ / 3³ = 3⁰ = 1.",
+    "explicacao_erro": "Aplicando as propriedades das potências, o resultado é 3⁰ = 1.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Simplificação",
+        "cabecalho": [
+          "Parte",
+          "Expoente"
+        ],
+        "linhas": [
+          [
+            "Numerador",
+            "−2 + 5 = 3"
+          ],
+          [
+            "Denominador",
+            "3"
+          ]
+        ]
+      }
+    }
+  }
+]

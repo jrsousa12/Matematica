@@ -1,0 +1,1151 @@
+[
+  {
+    "id": "9A2.4_q016",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um piso quadrado tem área de <strong>64 m²</strong>. Quanto mede o lado desse piso?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "32",
+        "motivo": "Dividiu por 2 em vez de extrair a raiz quadrada."
+      }
+    ],
+    "explicacao_acerto": "Correto! L² = 64 → L = 8 m.",
+    "explicacao_erro": "Tire a raiz quadrada de 64.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 8,
+        "altura": 8,
+        "rotuloBase": "L",
+        "rotuloAltura": "L"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q017",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O quadrado de um número positivo somado a 5 é igual a 30. Que número é esse?",
+    "alternativas": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! x² = 25 → x = 5.",
+    "explicacao_erro": "Subtraia 5 de 30 e extraia a raiz quadrada.",
+    "explicacao_alternativas": {
+      "B": "4 não confere: 4² + 5 = 21.",
+      "C": "6 não confere: 6² + 5 = 41.",
+      "D": "7 não confere: 7² + 5 = 54."
+    }
+  },
+  {
+    "id": "9A2.4_q018",
+    "habilidade": "9A2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o lado de um quadrado dobra, sua área também dobra.",
+    "correta": false,
+    "explicacao_acerto": "Falso! A área é multiplicada por 4, pois (2L)² = 4L².",
+    "explicacao_erro": "A afirmação é falso (A área é multiplicada por 4, pois (2L)² = 4L²)."
+  },
+  {
+    "id": "9A2.4_q019",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno quadrado tem área de <strong>121 m²</strong>. Qual é a medida do seu lado?",
+    "resposta": "11",
+    "erros_previstos": [
+      {
+        "resposta": "60.5",
+        "motivo": "Dividiu por 2; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Certo! √121 = 11 m.",
+    "explicacao_erro": "Encontre o número positivo cujo quadrado é 121.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 11,
+        "altura": 11,
+        "rotuloBase": "x",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q020",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O dobro do quadrado de um número positivo é 50. Qual é esse número?",
+    "alternativas": [
+      "4",
+      "5",
+      "10",
+      "25"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! 2x² = 50 → x² = 25 → x = 5.",
+    "explicacao_erro": "Divida 50 por 2 e depois tire a raiz.",
+    "explicacao_alternativas": {
+      "A": "4 não confere: 2·4² = 32.",
+      "C": "10 não confere: 2·10² = 200.",
+      "D": "25 é x², falta tirar a raiz."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equação",
+        "cabecalho": [
+          "Etapa",
+          "Resultado"
+        ],
+        "linhas": [
+          [
+            "2x² = 50",
+            "x² = 25"
+          ],
+          [
+            "Raiz",
+            "x = 5"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q021",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O quadrado de um número positivo é igual ao seu sêxtuplo (x² = 6x). Qual é esse número?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "0",
+        "motivo": "O enunciado pede um número positivo."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! x(x − 6) = 0 → x = 6.",
+    "explicacao_erro": "A resposta correta é 6 (x(x − 6) = 0 → x = 6)."
+  },
+  {
+    "id": "9A2.4_q022",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um tapete quadrado de lado x tem área 36 m². Qual é o seu <strong>perímetro</strong>?",
+    "alternativas": [
+      "6 m",
+      "12 m",
+      "24 m",
+      "36 m"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! Lado = √36 = 6 m; perímetro = 4·6 = 24 m.",
+    "explicacao_erro": "Primeiro ache o lado e depois multiplique por 4.",
+    "explicacao_alternativas": {
+      "A": "6 m é apenas um lado.",
+      "B": "12 m é apenas 2 lados.",
+      "D": "36 m não confere: 36 m² é a área."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 6,
+        "rotuloBase": "x",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q023",
+    "habilidade": "9A2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em problemas de medidas de comprimento (lados de figuras), raízes negativas da equação devem ser descartadas.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Comprimentos são sempre números positivos.",
+    "explicacao_erro": "Não existe lado com medida negativa."
+  },
+  {
+    "id": "9A2.4_q024",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O produto de dois números naturais consecutivos é <strong>20</strong>. Qual é o <strong>menor</strong> deles?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "5 é o maior dos dois números."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4 × 5 = 20; o menor é 4.",
+    "explicacao_erro": "Procure dois números seguidos cujo produto seja 20.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Consecutivos",
+        "cabecalho": [
+          "Menor",
+          "Maior",
+          "Produto"
+        ],
+        "linhas": [
+          [
+            "3",
+            "4",
+            "12"
+          ],
+          [
+            "4",
+            "5",
+            "20"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q025",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual número positivo multiplicado por ele mesmo dá <strong>144</strong>?",
+    "alternativas": [
+      "11",
+      "14",
+      "13",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! 12² = 144.",
+    "explicacao_erro": "Teste os quadrados de 11 a 14.",
+    "explicacao_alternativas": {
+      "A": "11 não confere: 11² = 121.",
+      "C": "13 não confere: 13² = 169.",
+      "B": "14 não confere: 14² = 196."
+    }
+  },
+  {
+    "id": "9A2.4_q026",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadro quadrado tem área de <strong>100 cm²</strong>. Qual é o comprimento da diagonal? Não — qual é o <strong>lado</strong> do quadro?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "50",
+        "motivo": "Dividiu por 2; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Isso! √100 = 10 cm.",
+    "explicacao_erro": "Tire a raiz quadrada de 100.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 10,
+        "altura": 10,
+        "rotuloBase": "x",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q027",
+    "habilidade": "9A2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os números <strong>5 e 6</strong> satisfazem x(x + 1) = 30.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 5 × 6 = 30.",
+    "explicacao_erro": "A afirmação é verdadeiro (5 × 6 = 30)."
+  },
+  {
+    "id": "9A2.4_q028",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um jardim retangular tem comprimento igual ao dobro da largura (2x e x) e área 32 m². Quanto mede a largura?",
+    "alternativas": [
+      "4 m",
+      "8 m",
+      "16 m",
+      "6 m"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Muito bem! 2x² = 32 → x² = 16 → x = 4 m.",
+    "explicacao_erro": "A resposta correta é 4 m (2x² = 32 → x² = 16 → x = 4 m).",
+    "explicacao_alternativas": {
+      "B": "8 m é o comprimento.",
+      "C": "16 m não confere: 16 é x².",
+      "D": "6 m não confere: 2·6² = 72 ≠ 32."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 8,
+        "altura": 4,
+        "rotuloBase": "2x",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q029",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O quadrado de um número positivo menos 9 é igual a 16. Qual é esse número?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Subtraiu em vez de somar 9."
+      }
+    ],
+    "explicacao_acerto": "Exato! x² = 25 → x = 5.",
+    "explicacao_erro": "Some 9 a 16 e tire a raiz."
+  },
+  {
+    "id": "9A2.4_q030",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triplo do quadrado de um número positivo é 27. Qual é o número?",
+    "alternativas": [
+      "6",
+      "3",
+      "9",
+      "1"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 3x² = 27 → x² = 9 → x = 3.",
+    "explicacao_erro": "Divida 27 por 3 e tire a raiz.",
+    "explicacao_alternativas": {
+      "A": "6 não confere: 3·6² = 108.",
+      "C": "9 é x², falta tirar a raiz.",
+      "D": "1 não confere: 3·1² = 3."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equação",
+        "cabecalho": [
+          "Passo",
+          "Resultado"
+        ],
+        "linhas": [
+          [
+            "3x² = 27",
+            "x² = 9"
+          ],
+          [
+            "x > 0",
+            "x = 3"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q031",
+    "habilidade": "9A2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se x² = 49 e x é positivo, então x = 7.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! 7² = 49.",
+    "explicacao_erro": "Extraia a raiz positiva de 49."
+  },
+  {
+    "id": "9A2.4_q032",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A área de um quadrado de lado x é 81 m². Quanto vale <strong>x + 1</strong>?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "9 é apenas o lado x."
+      }
+    ],
+    "explicacao_acerto": "Certo! x = 9 → x + 1 = 10.",
+    "explicacao_erro": "A resposta correta é 10 (x = 9 → x + 1 = 10).",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 9,
+        "altura": 9,
+        "rotuloBase": "x",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q033",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O produto de dois números positivos consecutivos é 42. Qual é o <strong>maior</strong>?",
+    "alternativas": [
+      "6",
+      "8",
+      "7",
+      "21"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! 6 × 7 = 42; o maior é 7.",
+    "explicacao_erro": "Fatore 42 em dois inteiros seguidos.",
+    "explicacao_alternativas": {
+      "A": "6 não confere: 6 é o menor.",
+      "B": "8 não confere: 7·8 = 56.",
+      "D": "21 não confere: dividiu por 2."
+    }
+  },
+  {
+    "id": "9A2.4_q034",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantas unidades mede o lado de um quadrado cuja área é <strong>225 cm²</strong>?",
+    "resposta": "15",
+    "erros_previstos": [
+      {
+        "resposta": "25",
+        "motivo": "25² = 625; confira a operação pedida no enunciado."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! √225 = 15 cm.",
+    "explicacao_erro": "Extraia a raiz quadrada de 225.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 10,
+        "fim": 20,
+        "passo": 2,
+        "pontos": [
+          {
+            "valor": 15,
+            "rotulo": "15"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q035",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o menor número inteiro positivo cujo quadrado é maior que 30?",
+    "alternativas": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Exato! 5² = 25 e 6² = 36 > 30.",
+    "explicacao_erro": "A resposta correta é 6 (5² = 25 e 6² = 36 > 30).",
+    "explicacao_alternativas": {
+      "A": "5 não confere: 5² = 25 ≤ 30.",
+      "C": "7² = 49, mas 6² = 36 já passa de 30.",
+      "B": "4 não confere: 4² = 16."
+    }
+  },
+  {
+    "id": "9A2.4_q036",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem lados <strong>x</strong> e <strong>x + 3</strong> e área <strong>40 cm²</strong>. Qual é o valor de <strong>x</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "8 é o lado maior (x + 3)."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! x² + 3x − 40 = 0 → x = 5.",
+    "explicacao_erro": "Fatore x(x + 3) = 40: 5 × 8 = 40.",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 8,
+        "altura": 5,
+        "rotuloBase": "x + 3",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q037",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma de dois números é 12 e o produto é 35. Quais são esses números?",
+    "alternativas": [
+      "5 e 7",
+      "4 e 8",
+      "3 e 9",
+      "6 e 6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 5 + 7 = 12 e 5·7 = 35.",
+    "explicacao_erro": "Resolva x² − 12x + 35 = 0.",
+    "explicacao_alternativas": {
+      "B": "4 e 8 não confere: 4·8 = 32.",
+      "C": "3 e 9 não confere: 3·9 = 27.",
+      "D": "6 e 6 não confere: 6·6 = 36."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Soma e produto",
+        "cabecalho": [
+          "Soma",
+          "Produto"
+        ],
+        "linhas": [
+          [
+            "x + y = 12",
+            "x · y = 35"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q038",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo retângulo tem catetos <strong>x</strong> e <strong>x + 1</strong> e hipotenusa <strong>5</strong>. Quanto mede o menor cateto?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "4 é o maior cateto (x + 1)."
+      }
+    ],
+    "explicacao_acerto": "Exato! x² + (x + 1)² = 25 → 2x² + 2x − 24 = 0 → x = 3.",
+    "explicacao_erro": "Aplique o teorema de Pitágoras.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 3,
+        "b": 4,
+        "rotulosLados": [
+          "x",
+          "x + 1",
+          "5"
+        ],
+        "semQuadrados": true
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q039",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A altura de uma bola é <strong>h(t) = −t² + 6t</strong> (em metros). Em qual instante (t > 0) ela volta a tocar o chão (h = 0)?",
+    "alternativas": [
+      "3 s",
+      "6 s",
+      "9 s",
+      "12 s"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! −t(t − 6) = 0 → t = 6 s.",
+    "explicacao_erro": "Resolva −t² + 6t = 0 para t > 0.",
+    "explicacao_alternativas": {
+      "A": "3 s é o instante da altura máxima.",
+      "C": "9 s não confere: h(9) = −27.",
+      "D": "12 s não confere: h(12) = −72."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          7
+        ],
+        "y": [
+          0,
+          10
+        ],
+        "funcoes": [
+          {
+            "a": -1,
+            "b": 6,
+            "c": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q040",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um jardim quadrado de lado <strong>x</strong> teve um lado aumentado em 2 m, atingindo área <strong>48 m²</strong>. Qual era o lado original <strong>x</strong>?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "8 é o novo lado (x + 2)."
+      }
+    ],
+    "explicacao_acerto": "Certo! x(x + 2) = 48 → x² + 2x − 48 = 0 → x = 6 m.",
+    "explicacao_erro": "A resposta correta é 6 (x(x + 2) = 48 → x² + 2x − 48 = 0 → x = 6 m).",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 8,
+        "altura": 6,
+        "rotuloBase": "x + 2",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q041",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma dos quadrados de dois números naturais consecutivos é <strong>25</strong>. Quais são esses números?",
+    "alternativas": [
+      "2 e 3",
+      "4 e 5",
+      "3 e 4",
+      "1 e 2"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! 3² + 4² = 9 + 16 = 25.",
+    "explicacao_erro": "Monte x² + (x + 1)² = 25.",
+    "explicacao_alternativas": {
+      "A": "2 e 3 não confere: 4 + 9 = 13.",
+      "B": "4 e 5 não confere: 16 + 25 = 41.",
+      "D": "1 e 2 não confere: 1 + 4 = 5."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadrados consecutivos",
+        "cabecalho": [
+          "Par",
+          "Soma dos quadrados"
+        ],
+        "linhas": [
+          [
+            "2 e 3",
+            "13"
+          ],
+          [
+            "3 e 4",
+            "25"
+          ],
+          [
+            "4 e 5",
+            "41"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q042",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem base <strong>x + 2</strong>, altura <strong>x</strong> e área <strong>12 cm²</strong>. Qual é o valor de <strong>x</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 é a base (x + 2)."
+      }
+    ],
+    "explicacao_acerto": "Exato! x(x + 2)/2 = 12 → x(x + 2) = 24 → x = 4.",
+    "explicacao_erro": "Multiplique a área por 2 primeiro.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          6,
+          4,
+          7.21
+        ],
+        "reto": "B",
+        "rotulosLados": [
+          "x + 2",
+          "x",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q043",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um polígono tem <strong>n(n − 3)/2 = 5</strong> diagonais. Quantos lados ele tem?",
+    "alternativas": [
+      "4",
+      "7",
+      "6",
+      "5"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! n(n − 3) = 10 → n = 5 (pentágono).",
+    "explicacao_erro": "Resolva n² − 3n − 10 = 0.",
+    "explicacao_alternativas": {
+      "A": "Quadrilátero tem 2 diagonais.",
+      "C": "Hexágono tem 9 diagonais.",
+      "B": "Heptágono tem 14 diagonais."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q044",
+    "habilidade": "9A2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno retangular com perímetro 20 m pode ter área de <strong>24 m²</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Os lados seriam 4 m e 6 m (4 + 6 = 10 e 4·6 = 24).",
+    "explicacao_erro": "A afirmação é verdadeiro (Os lados seriam 4 m e 6 m (4 + 6 = 10 e 4·6 = 24)).",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 4,
+        "rotuloBase": "6 m",
+        "rotuloAltura": "4 m"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q045",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A idade de Ana ao quadrado menos o quíntuplo dela é igual a 14. Quantos anos Ana tem?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "2² − 5·2 = −6 ≠ 14."
+      }
+    ],
+    "explicacao_acerto": "Isso! x² − 5x − 14 = 0 → x = 7 anos.",
+    "explicacao_erro": "Fatore (x − 7)(x + 2) = 0.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -3,
+        "fim": 8,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": 7,
+            "rotulo": "7 anos"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q046",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um foto quadrada de lado <strong>x</strong> ganha uma moldura de 2 cm em toda a volta, chegando a uma área total de <strong>144 cm²</strong>. Quanto mede o lado da foto?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Descontou apenas 2 cm em vez de 4 cm (2 de cada lado)."
+      },
+      {
+        "resposta": "12",
+        "motivo": "12 é o lado externo com moldura."
+      }
+    ],
+    "explicacao_acerto": "Excelente! (x + 4)² = 144 → x + 4 = 12 → x = 8 cm.",
+    "explicacao_erro": "A moldura soma 2 cm à esquerda e 2 cm à direita (+4).",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 12,
+        "altura": 12,
+        "rotuloBase": "x + 4",
+        "rotuloAltura": "x + 4"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q047",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um terreno retangular de área 60 m² tem comprimento 7 m maior que a largura. Qual é o seu <strong>perímetro</strong>?",
+    "alternativas": [
+      "34 m",
+      "28 m",
+      "24 m",
+      "38 m"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Brilhante! x(x + 7) = 60 → x = 5 e x + 7 = 12; perímetro = 2(5 + 12) = 34 m.",
+    "explicacao_erro": "Resolva x² + 7x − 60 = 0 e calcule 2(b + h).",
+    "explicacao_alternativas": {
+      "C": "Confira: 5 + 12 = 17, dobro = 34.",
+      "B": "Errou a multiplicação de 17 por 2.",
+      "D": "38 m não confere: não é 38."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 12,
+        "altura": 5,
+        "rotuloBase": "x + 7",
+        "rotuloAltura": "x"
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q048",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo, os catetos medem <strong>x</strong> e <strong>x + 2</strong> e a hipotenusa mede <strong>10</strong>. Quanto mede o maior cateto?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "6 é o menor cateto (x)."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! x² + (x + 2)² = 100 → x = 6; maior cateto = 6 + 2 = 8.",
+    "explicacao_erro": "Use Pitágoras e depois some 2 a x.",
+    "figura": {
+      "molde": "pitagoras",
+      "dados": {
+        "a": 6,
+        "b": 8,
+        "rotulosLados": [
+          "x",
+          "x + 2",
+          "10"
+        ],
+        "semQuadrados": true
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q049",
+    "habilidade": "9A2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um polígono convexo tem <strong>20 diagonais</strong>. Quantos lados ele possui?",
+    "alternativas": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Excelente! n(n − 3)/2 = 20 → n² − 3n − 40 = 0 → n = 8 (octógono).",
+    "explicacao_erro": "Multiplique 20 por 2 e resolva n² − 3n − 40 = 0.",
+    "explicacao_alternativas": {
+      "A": "7 não confere: heptágono tem 14.",
+      "C": "9 não confere: eneágono tem 27.",
+      "D": "10 não confere: decágono tem 35."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9A2.4_q050",
+    "habilidade": "9A2.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um objeto lançado verticalmente tem altura <strong>h(t) = −t² + 8t</strong> (metros). Qual é a <strong>altura máxima</strong> atingida?",
+    "resposta": "16",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "4 é o tempo (em s) do máximo, não a altura."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! tᵥ = 4 s → h(4) = −16 + 32 = 16 m.",
+    "explicacao_erro": "Encontre o vértice tᵥ = −b/2a e substitua em h(t).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          8
+        ],
+        "y": [
+          0,
+          17
+        ],
+        "pontos": [
+          {
+            "x": 4,
+            "y": 16,
+            "rotulo": "M"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -1,
+            "b": 8,
+            "c": 0
+          }
+        ]
+      }
+    }
+  }
+]

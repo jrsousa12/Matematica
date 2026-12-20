@@ -1,0 +1,1290 @@
+[
+  {
+    "id": "9A1.4_q016",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela mostra termos semelhantes. Qual é a forma reduzida de 3x + 5x?",
+    "alternativas": [
+      "8x",
+      "8x²",
+      "15x",
+      "15x²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Somamos os coeficientes: 3x + 5x = 8x.",
+    "explicacao_erro": "A resposta correta é 8x (Somamos os coeficientes: 3x + 5x = 8x).",
+    "explicacao_alternativas": {
+      "B": "Não se soma expoente na adição.",
+      "C": "15x não confere: multiplicou.",
+      "D": "15x² não confere: multiplicou tudo."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Termos semelhantes",
+        "cabecalho": [
+          "Parcela 1",
+          "Parcela 2"
+        ],
+        "linhas": [
+          [
+            "3x",
+            "5x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q017",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão é equivalente a 2(x + 4) (tabela)?",
+    "alternativas": [
+      "2x + 4",
+      "2x + 8",
+      "2x + 6",
+      "x + 8"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Distributiva: 2·x + 2·4 = 2x + 8.",
+    "explicacao_erro": "Aplicando a propriedade distributiva: 2x + 8.",
+    "explicacao_alternativas": {
+      "A": "Não multiplicou o 4.",
+      "C": "2x + 6 não confere: somou 2 + 4.",
+      "D": "Não multiplicou o x."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Distributiva",
+        "cabecalho": [
+          "Fator",
+          "Soma"
+        ],
+        "linhas": [
+          [
+            "2",
+            "x + 4"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q018",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha, o retângulo tem base (x + 2) e altura 3. Qual expressão representa sua área?",
+    "alternativas": [
+      "3x + 2",
+      "x + 6",
+      "3x + 6",
+      "3x + 5"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Área = 3(x + 2) = 3x + 6.",
+    "explicacao_erro": "Multiplicando cada termo por 3: 3x + 6.",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de multiplicar o 2.",
+      "B": "Esqueceu de multiplicar o x.",
+      "D": "3x + 5 não confere: somou 3 + 2."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "rotulo": "Área"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q019",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão é equivalente a 9a − 4a (tabela)?",
+    "alternativas": [
+      "5",
+      "5a²",
+      "13a",
+      "5a"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (9 − 4)a = 5a.",
+    "explicacao_erro": "Mantemos a letra e subtraímos: 5a.",
+    "explicacao_alternativas": {
+      "A": "Perdeu a variável a.",
+      "C": "Somou em vez de subtrair.",
+      "B": "5a² não confere: expoente errado."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Subtração",
+        "cabecalho": [
+          "Expressão",
+          "Resultado"
+        ],
+        "linhas": [
+          [
+            "9a − 4a",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q020",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Simplificando 2x + 3y + x (tabela), obtemos:",
+    "alternativas": [
+      "3x + 3y",
+      "5xy",
+      "6xy",
+      "2x + 4y"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2x + x = 3x, mantendo 3y.",
+    "explicacao_erro": "Juntamos apenas termos semelhantes: 3x + 3y.",
+    "explicacao_alternativas": {
+      "B": "Não se somam x e y.",
+      "C": "Não se somam x e y.",
+      "D": "2x + 4y não confere: somou errado."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Agrupar",
+        "cabecalho": [
+          "Termos",
+          "Variável"
+        ],
+        "linhas": [
+          [
+            "2x, x",
+            "x"
+          ],
+          [
+            "3y",
+            "y"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q021",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o coeficiente de x ao simplificar 4x + 6x − 3x (tabela)?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "13",
+        "motivo": "Somou 3 em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4 + 6 − 3 = 7.",
+    "explicacao_erro": "Resultado: 7x (coeficiente 7).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Coeficientes",
+        "cabecalho": [
+          "Termo",
+          "Sinal"
+        ],
+        "linhas": [
+          [
+            "4x",
+            "+"
+          ],
+          [
+            "6x",
+            "+"
+          ],
+          [
+            "3x",
+            "−"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q022",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No gráfico de áreas (x + x + x + x), qual número multiplica x na expressão equivalente?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Contou metade."
+      }
+    ],
+    "explicacao_acerto": "Correto! x + x + x + x = 4x.",
+    "explicacao_erro": "A resposta correta é 4 (x + x + x + x = 4x).",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Partes iguais",
+        "categorias": [
+          "P1",
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "series": [
+          {
+            "nome": "x",
+            "valores": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q023",
+    "habilidade": "9A1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As expressões x + x + x e 3x (tabela) são equivalentes para qualquer valor de x.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Ambas representam o triplo de x.",
+    "explicacao_erro": "Somar x três vezes é igual a multiplicar por 3.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equivalência",
+        "cabecalho": [
+          "Forma 1",
+          "Forma 2"
+        ],
+        "linhas": [
+          [
+            "x + x + x",
+            "3x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q024",
+    "habilidade": "9A1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As expressões 2x + 3 e 5x são equivalentes.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Não se podem somar termos com x e termos sem x.",
+    "explicacao_erro": "2x + 3 já está na forma mais simples.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Atenção",
+        "cabecalho": [
+          "Termo 1",
+          "Termo 2"
+        ],
+        "linhas": [
+          [
+            "2x",
+            "3 (constante)"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q025",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o resultado de x · x (tabela)?",
+    "alternativas": [
+      "2x",
+      "x²",
+      "x + 2",
+      "2x²"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Multiplicar x por x dá x².",
+    "explicacao_erro": "A resposta correta é x² (Multiplicar x por x dá x²).",
+    "explicacao_alternativas": {
+      "A": "2x não confere: x + x = 2x.",
+      "C": "x + 2 não confere: não é soma.",
+      "D": "Multiplicou por 2 sem necessidade."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Produto",
+        "cabecalho": [
+          "Fator 1",
+          "Fator 2"
+        ],
+        "linhas": [
+          [
+            "x",
+            "x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q026",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão equivale a 5(y − 2)?",
+    "alternativas": [
+      "5y − 2",
+      "5y + 10",
+      "5y − 10",
+      "y − 10"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 5y − 10.",
+    "explicacao_erro": "Distributiva: 5·y − 5·2 = 5y − 10.",
+    "explicacao_alternativas": {
+      "A": "5y − 2 não confere: não distribuiu.",
+      "B": "5y + 10 não confere: sinal errado.",
+      "D": "y − 10 não confere: esqueceu 5y."
+    }
+  },
+  {
+    "id": "9A1.4_q027",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Simplifique: 7m − m.",
+    "alternativas": [
+      "6",
+      "8m",
+      "7",
+      "6m"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 7m − 1m = 6m.",
+    "explicacao_erro": "O coeficiente de −m é −1.",
+    "explicacao_alternativas": {
+      "A": "6 não confere: perdeu m.",
+      "C": "Subtraiu m errado.",
+      "B": "8m não confere: somou."
+    }
+  },
+  {
+    "id": "9A1.4_q028",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o resultado de 2x · 3x?",
+    "alternativas": [
+      "6x²",
+      "5x²",
+      "6x",
+      "5x"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! (2×3)(x·x) = 6x².",
+    "explicacao_erro": "Multiplicamos coeficientes e somamos expoentes.",
+    "explicacao_alternativas": {
+      "D": "5x não confere: somou.",
+      "B": "Somou coeficientes.",
+      "C": "Esqueceu o expoente."
+    }
+  },
+  {
+    "id": "9A1.4_q029",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão é igual a 10 + 2x − 4?",
+    "alternativas": [
+      "14 + 2x",
+      "6 + 2x",
+      "8x",
+      "12x"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 10 − 4 = 6 ⇒ 6 + 2x.",
+    "explicacao_erro": "Reduzimos os termos constantes: 6 + 2x.",
+    "explicacao_alternativas": {
+      "A": "14 + 2x não confere: somou 10+4.",
+      "C": "8x não confere: juntou com x.",
+      "D": "12x não confere: juntou com x."
+    }
+  },
+  {
+    "id": "9A1.4_q030",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Fatorando 4x + 8, obtemos:",
+    "alternativas": [
+      "2(x + 4)",
+      "4(x + 8)",
+      "4(x + 2)",
+      "8(x + 1)"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 4(x + 2) = 4x + 8.",
+    "explicacao_erro": "Colocando o fator comum 4 em evidência: 4(x + 2).",
+    "explicacao_alternativas": {
+      "B": "4(x + 8) não confere: daria 4x + 32.",
+      "A": "2(x + 4) não confere: daria 2x + 8.",
+      "D": "8(x + 1) não confere: daria 8x + 8."
+    }
+  },
+  {
+    "id": "9A1.4_q031",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao expandir 3(x + 5) = 3x + k, qual é o valor de k?",
+    "resposta": "15",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Somou 3 + 5."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 × 5 = 15.",
+    "explicacao_erro": "A resposta correta é 15 (3 × 5 = 15)."
+  },
+  {
+    "id": "9A1.4_q032",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o coeficiente de x² em 5x² + 2x − x²?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Somou 5 + 1."
+      }
+    ],
+    "explicacao_acerto": "Correto! 5 − 1 = 4.",
+    "explicacao_erro": "A resposta correta é 4 (5 − 1 = 4)."
+  },
+  {
+    "id": "9A1.4_q033",
+    "habilidade": "9A1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As expressões a + b e b + a são equivalentes.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Propriedade comutativa da adição.",
+    "explicacao_erro": "A ordem das parcelas não altera a soma."
+  },
+  {
+    "id": "9A1.4_q034",
+    "habilidade": "9A1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "As expressões a − b e b − a são sempre equivalentes.",
+    "correta": false,
+    "explicacao_acerto": "Correto! A subtração não é comutativa (ex.: 5 − 2 ≠ 2 − 5).",
+    "explicacao_erro": "Elas são opostas uma da outra."
+  },
+  {
+    "id": "9A1.4_q035",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o perímetro de um retângulo de lados a e b?",
+    "alternativas": [
+      "ab",
+      "a + b",
+      "a² + b²",
+      "2a + 2b"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 2(a + b) = 2a + 2b.",
+    "explicacao_erro": "P = a + b + a + b = 2a + 2b.",
+    "explicacao_alternativas": {
+      "A": "ab não confere: área.",
+      "B": "a + b não confere: meio perímetro.",
+      "C": "Soma de quadrados."
+    }
+  },
+  {
+    "id": "9A1.4_q036",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão é equivalente ao produto notável (x + 3)² (tabela)?",
+    "alternativas": [
+      "x² + 6x + 9",
+      "x² + 3x + 9",
+      "x² + 9",
+      "2x + 6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! x² + 2·x·3 + 3² = x² + 6x + 9.",
+    "explicacao_erro": "Quadrado da soma: a² + 2ab + b².",
+    "explicacao_alternativas": {
+      "C": "Esqueceu o termo do meio.",
+      "B": "Faltou o fator 2 no meio.",
+      "D": "Dobrou em vez de elevar ao quadrado."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadrado da soma",
+        "cabecalho": [
+          "Forma",
+          "Fórmula"
+        ],
+        "linhas": [
+          [
+            "(a + b)²",
+            "a² + 2ab + b²"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q037",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Expandindo (x + 2)(x − 2) (tabela), obtemos:",
+    "alternativas": [
+      "x² + 4",
+      "x² − 4",
+      "x² − 4x − 4",
+      "2x"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Diferença de quadrados: x² − 2² = x² − 4.",
+    "explicacao_erro": "(a + b)(a − b) = a² − b².",
+    "explicacao_alternativas": {
+      "A": "x² + 4 não confere: sinal errado.",
+      "C": "Não cancelou +2x e −2x.",
+      "D": "2x não confere: erro."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Produto da soma pela diferença",
+        "cabecalho": [
+          "Fator 1",
+          "Fator 2"
+        ],
+        "linhas": [
+          [
+            "x + 2",
+            "x − 2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q038",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A área do retângulo composto na malha é a soma das partes x² e 5x. Qual forma fatorada equivale a x² + 5x?",
+    "alternativas": [
+      "x²(5)",
+      "5(x + 1)",
+      "x(x + 5)",
+      "(x + 5)²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! x(x + 5) = x² + 5x.",
+    "explicacao_erro": "Colocando x em evidência: x(x + 5).",
+    "explicacao_alternativas": {
+      "B": "5(x + 1) não confere: daria 5x + 5.",
+      "A": "x²(5) não confere: daria 5x².",
+      "D": "Daria x² + 10x + 25."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 3,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "rotulo": "A"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q039",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao expandir (x − 4)² = x² − bx + 16 (tabela), qual é o valor de b?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Esqueceu de multiplicar por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2 × 4 = 8.",
+    "explicacao_erro": "A resposta correta é 8 (2 × 4 = 8).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadrado da diferença",
+        "cabecalho": [
+          "Forma",
+          "Expansão"
+        ],
+        "linhas": [
+          [
+            "(x − 4)²",
+            "x² − bx + 16"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q040",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Simplificando 3(x + 2) − (x + 1) (tabela), qual expressão obtemos?",
+    "alternativas": [
+      "2x + 1",
+      "2x + 7",
+      "4x + 5",
+      "2x + 5"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3x + 6 − x − 1 = 2x + 5.",
+    "explicacao_erro": "Atenção ao sinal de −(x + 1) = −x − 1.",
+    "explicacao_alternativas": {
+      "B": "Não distribuiu o sinal negativo.",
+      "C": "4x + 5 não confere: somou x.",
+      "A": "Erro no constante."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Redução",
+        "cabecalho": [
+          "Parte 1",
+          "Parte 2"
+        ],
+        "linhas": [
+          [
+            "3(x + 2)",
+            "−(x + 1)"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q041",
+    "habilidade": "9A1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Fatorando x² − 9 (tabela), obtemos exatamente (x + 3)(x − 3).",
+    "correta": true,
+    "explicacao_acerto": "Correto! Diferença de quadrados: x² − 3² = (x + 3)(x − 3).",
+    "explicacao_erro": "A afirmação é verdadeiro (Diferença de quadrados: x² − 3² = (x + 3)(x − 3)).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fatoração",
+        "cabecalho": [
+          "Expressão",
+          "Fatorada"
+        ],
+        "linhas": [
+          [
+            "x² − 9",
+            "(x + 3)(x − 3)"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q042",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual expressão é equivalente a (x + 1)(x + 4) (tabela)?",
+    "alternativas": [
+      "x² + 5x + 4",
+      "x² + 4x + 4",
+      "x² + 5x + 5",
+      "2x + 5"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! x² + 4x + x + 4 = x² + 5x + 4.",
+    "explicacao_erro": "Distributiva dupla: x² + 5x + 4.",
+    "explicacao_alternativas": {
+      "B": "x² + 4x + 4 não confere: 1+4=5.",
+      "C": "x² + 5x + 5 não confere: 1×4=4.",
+      "D": "Somou em vez de multiplicar."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Produto",
+        "cabecalho": [
+          "Fator 1",
+          "Fator 2"
+        ],
+        "linhas": [
+          [
+            "x + 1",
+            "x + 4"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q043",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se x² + 6x + 9 = (x + k)² (tabela), qual é o valor positivo de k?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Esqueceu de extrair a raiz de 9."
+      }
+    ],
+    "explicacao_acerto": "Correto! √9 = 3 e 2 × 3 = 6.",
+    "explicacao_erro": "A resposta correta é 3 (√9 = 3 e 2 × 3 = 6).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Trinômio",
+        "cabecalho": [
+          "Forma",
+          "Fatorada"
+        ],
+        "linhas": [
+          [
+            "x² + 6x + 9",
+            "(x + k)²"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q044",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Fatorando 6a² + 9a (tabela) pelo fator comum máximo, obtemos:",
+    "alternativas": [
+      "3(2a² + 3a)",
+      "3a(2a + 3)",
+      "a(6a + 9)",
+      "6a(a + 3)"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! MDC(6a², 9a) = 3a ⇒ 3a(2a + 3).",
+    "explicacao_erro": "3a × 2a = 6a² e 3a × 3 = 9a.",
+    "explicacao_alternativas": {
+      "A": "Faltou colocar a em evidência.",
+      "C": "Faltou colocar 3 em evidência.",
+      "D": "6a(a + 3) não confere: daria 6a² + 18a."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fator comum",
+        "cabecalho": [
+          "Termo 1",
+          "Termo 2"
+        ],
+        "linhas": [
+          [
+            "6a²",
+            "9a"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q045",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Simplificando a fração algébrica (x² − 4) / (x − 2) para x ≠ 2 (tabela), obtemos:",
+    "alternativas": [
+      "x² − 2",
+      "x − 2",
+      "x + 2",
+      "2"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! (x + 2)(x − 2) / (x − 2) = x + 2.",
+    "explicacao_erro": "Fatorando o numerador e simplificando (x − 2): x + 2.",
+    "explicacao_alternativas": {
+      "B": "Cancelou o fator errado.",
+      "A": "x² − 2 não confere: erro.",
+      "D": "2 não confere: erro."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Simplificação",
+        "cabecalho": [
+          "Numerador",
+          "Denominador"
+        ],
+        "linhas": [
+          [
+            "x² − 4",
+            "x − 2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q046",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a forma expandida de (2x − 3)² (tabela)?",
+    "alternativas": [
+      "2x² − 12x + 9",
+      "4x² − 6x + 9",
+      "4x² − 9",
+      "4x² − 12x + 9"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (2x)² − 2(2x)(3) + 3² = 4x² − 12x + 9.",
+    "explicacao_erro": "A resposta correta é 4x² − 12x + 9 ((2x)² − 2(2x)(3) + 3² = 4x² − 12x + 9).",
+    "explicacao_alternativas": {
+      "B": "Faltou multiplicar o meio por 2.",
+      "C": "Esqueceu o termo central.",
+      "A": "2x² − 12x + 9 não confere: não elevou o 2."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Produto notável",
+        "cabecalho": [
+          "Expressão",
+          "Expansão"
+        ],
+        "linhas": [
+          [
+            "(2x − 3)²",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q047",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Calcule o valor numérico de (x + y)² − (x − y)² (tabela) quando x = 3 e y = 2.",
+    "resposta": "24",
+    "erros_previstos": [
+      {
+        "resposta": "0",
+        "motivo": "Cancelou os dois termos."
+      }
+    ],
+    "explicacao_acerto": "Correto! (x + y)² − (x − y)² = 4xy = 4 × 3 × 2 = 24.",
+    "explicacao_erro": "A resposta correta é 24 ((x + y)² − (x − y)² = 4xy = 4 × 3 × 2 = 24).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Identidade",
+        "cabecalho": [
+          "x",
+          "y"
+        ],
+        "linhas": [
+          [
+            "3",
+            "2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q048",
+    "habilidade": "9A1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Fatorando x² + 5x + 6 (tabela), qual par de fatores encontramos?",
+    "alternativas": [
+      "(x + 2)(x + 3)",
+      "(x + 1)(x + 6)",
+      "(x − 2)(x − 3)",
+      "(x + 5)(x + 1)"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 2 + 3 = 5 e 2 × 3 = 6.",
+    "explicacao_erro": "(x + 2)(x + 3) = x² + 5x + 6.",
+    "explicacao_alternativas": {
+      "B": "(x + 1)(x + 6) não confere: soma = 7.",
+      "C": "(x − 2)(x − 3) não confere: soma = −5.",
+      "D": "(x + 5)(x + 1) não confere: produto = 5."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Soma e produto",
+        "cabecalho": [
+          "Soma",
+          "Produto"
+        ],
+        "linhas": [
+          [
+            "5",
+            "6"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q049",
+    "habilidade": "9A1.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Usando diferença de quadrados (a² − b² = (a+b)(a−b)), calcule 51² − 49² (tabela).",
+    "resposta": "200",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Calculou (51 − 49)²."
+      }
+    ],
+    "explicacao_acerto": "Correto! (51 + 49)(51 − 49) = 100 × 2 = 200.",
+    "explicacao_erro": "A resposta correta é 200 ((51 + 49)(51 − 49) = 100 × 2 = 200).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Atalho algébrico",
+        "cabecalho": [
+          "a",
+          "b"
+        ],
+        "linhas": [
+          [
+            "51",
+            "49"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.4_q050",
+    "habilidade": "9A1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A expressão (x + 1)² é sempre igual a x² + 1 para todo número real x.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Contraexemplo x = 1: (1+1)² = 4 ≠ 1²+1 = 2. Falta o termo 2x.",
+    "explicacao_erro": "O correto é (x + 1)² = x² + 2x + 1.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Teste x = 1",
+        "cabecalho": [
+          "(x + 1)²",
+          "x² + 1"
+        ],
+        "linhas": [
+          [
+            "4",
+            "2"
+          ]
+        ]
+      }
+    }
+  }
+]
