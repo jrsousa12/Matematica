@@ -158,3 +158,23 @@ Base: decisão de 19/12/2026, o **astronauta é o mascote principal, sem escolha
 | P4d | Correção (pequeno, fala curta; nunca no simulado) e Resultado (comemorando 6+, pensando 3 a 5, consolando abaixo de 3). Fotos claro e escuro. | ✅ 20/12/2026 (app 2.4.0; prévia aprovada https://claude.ai/artifact/GAoqs8Mp6KyRyu9sbMkMTe, opções A) |
 
 **Decidido (19/12/2026, tudo A):** (1) aparência: A pele (5) e cabelo (4) escolhidos pelo aluno, B igual para todos; (2) céu no cadastro: A passo 3, B só em Configurações; (3) correção: A astronauta com fala curta, B só no Resultado; (4) balão da Início: A some em 5 s e volta ao tocar no astronauta, B fixo; (5) falas: A 3 a 5 por momento, uma por dia, B uma fixa; (6) poses: A só as 7 oficiais (~105 KB, guardadas para usar sem internet), B somar poses da biblioteca de 25 no tour.
+
+## P5 em passos (proposta de 20/12/2026, aguardando o professor)
+
+Hoje já existem: sons e vibração (`js/ui/som.js`), moedas, escudo da sequência (Loja), cartas, figurinhas, medalhas de domínio (bronze, prata, ouro) e o desafio diário. **Falta de verdade:** as 3 missões do dia, o baú e as medalhas de constância e de superação. Por isso a P5 não mexe nos sons (só ganha o som do baú).
+
+| Passo | O quê |
+| :--- | :--- |
+| P5a | Motor das missões do dia (`js/motor/missoes-dia.js`, puro): 3 por dia sorteadas pela data entre fazer a missão da trilha, acertar X seguidas, revisar 3 erros, ler uma colinha ou lição e treino relâmpago; só entram as que dá para cumprir naquele dia (sem erros no caderno, não sorteia "revisar erros"). Progresso lido do que o aluno já faz. Teste unitário. Sem mudança visível. |
+| P5b | Guardar o progresso (tabela nova no banco, versão 6, com teste do banco antigo) e ligar o contador nos pontos onde o app já registra acerto, sessão, colinha e relâmpago. |
+| P5c | Motor do baú (`js/motor/bau.js`, puro): baú pequeno ao fim de cada missão da trilha, baú grande ao fechar as 3 do dia; sorteio entre moedas, carta ou figurinha ainda não tiradas e escudo da sequência. Sorteio pela data e pelo aluno (mesmo resultado se abrir de novo). |
+| P5d | Telas: cartão "Missões de hoje" na Início (3 linhas com barrinha), baú abrindo (prévia antes) com o astronauta comemorando, som e vibração do baú. |
+| P5e | Medalhas de constância (7, 30 e 60 dias) e de superação (acertar o que errou 2 vezes; zerar o caderno de erros) no motor de conquistas, com a tela do Perfil e o painel mostrando. |
+
+**Decidir (recomendo A em todas):**
+
+1. **Onde ficam as missões na Início:** A) um cartão fino entre a faixa do bimestre e a trilha, que abre uma folha com as 3 missões. B) mais um story. C) só na aba Praticar.
+2. **Acessório do mascote no baú:** A) fica para a P6 (os 8 acessórios do Gemini entram junto com o par astronauta + tatu-bola); o baú da P5 sorteia moedas, carta, figurinha e escudo. B) entra já.
+3. **Medalhas "no ranking":** não existe ranking no app (só Recordes). A) medalhas só no Perfil e no painel do professor, sem ranking. B) criar um ranking (muda o que o aluno vê dos colegas; não recomendo antes de a turma começar).
+4. **Missão não cumprida:** A) simplesmente some à meia-noite, sem perder nada (sem punição). B) vira dívida do dia seguinte.
+5. **Baú sem repetir:** A) carta e figurinha só saem se ainda não tiradas; quando acabam, vira moedas. B) pode repetir.
