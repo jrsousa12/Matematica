@@ -353,3 +353,11 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 - **Sem tabela nova no banco** (o plano dizia "versão 6"): o estado do dia fica em `config` com a chave `missoes_dia`, como os jogos (`config.jogos`). É um registro só, que some no dia seguinte; não precisa de índice nem de migração, e o banco continua na versão 3.
 - `js/db/missoes-repo.js`: `obterMissoesHoje()` (para a tela, P5d) e `contarMissao(...eventos)`. O sorteio acontece na 1ª vez do dia, seja ao abrir a Início, seja no primeiro acontecimento que conta; a semente é o `perfil.ra`. O contexto do dia vem de `contexto(estado, licoes)` em `motor/missoes-dia.js`.
 - Onde conta: `responder` (corrida de acertos e `erro_revisado` quando a questão estava no caderno de erros; nada nas sessões sem correção na hora: diagnóstica, simulados, chefão e relâmpago); `concluirSessao` (missão da trilha e relâmpago terminado); abrir uma lição, a ficha-resumo ou uma colinha conta como estudo (na tela, com `.catch`, para nunca atrapalhar o estudo).
+
+### Motor do baú (P5c, 20/12/2026, app 2.7.0)
+
+- `js/motor/bau.js` (puro). **Baú pequeno** ao fim de cada missão da trilha, **até 3 por dia** (escolha do Claude, para o baú não virar fonte infinita de moedas); **baú grande** uma vez por dia, só com as 3 missões cumpridas.
+- Pequeno: 5 a 15 moedas e, às vezes (1 em 4), um item: escudo, carta ou figurinha. Grande: 20 a 40 moedas e sempre um item (carta 40%, figurinha 30%, escudo 30%). Valores provisórios, o professor pode mudar (`TABELA`).
+- Sem repetir (decisão 5 A): carta e figurinha só das que faltam; escudo só se o estoque não está cheio (máximo 3, o da Loja). Sem o item, o baú dá **25 moedas a mais** (`TROCA`).
+- O sorteio usa `bau|dia|aluno|chave` (`pequeno-1`, `pequeno-2`, `pequeno-3`, `grande`): abrir de novo dá o mesmo prêmio. Estado do dia `{ dia, pequenos, grande }` (`bausDoDia`, `podeAbrir`, `marcarAberto`); `aplicarPremio` soma moedas e escudo e devolve carta ou figurinha para quem guarda a coleção (P5d).
+- **A confirmar com o professor na P5d:** hoje carta vem de acertos (10 a 1.000) e figurinha de habilidade dominada. O baú adiantar uma carta ainda não ganha parece bom; adiantar a figurinha de uma habilidade que o aluno não dominou muda o sentido do álbum. Alternativa: figurinha sai do sorteio e o peso dela vai para moedas.
