@@ -181,7 +181,9 @@ Hoje já existem: sons e vibração (`js/ui/som.js`), moedas, escudo da sequênc
 4. **Missão não cumprida:** A) simplesmente some à meia-noite, sem perder nada (sem punição). B) vira dívida do dia seguinte.
 5. **Baú sem repetir:** A) carta e figurinha só saem se ainda não tiradas; quando acabam, vira moedas. B) pode repetir.
 
-## P6 em passos (proposta de 20/12/2026, aguardando o professor; recomendo A em todas as decisões)
+## P6 em passos (20/12/2026; professor respondeu "A em todas")
+
+**Feito:** P6a ✅ 20/12/2026 (app 2.10.0, `js/motor/desafio.js`, `tests/motor-desafio.test.mjs`). Prazo do desafio = dia da prova do bimestre em `calendario.json` (campo `provas`); sem data cadastrada, vale sempre. Pouco conteúdo: completa com o mínimo de repetidas.
 
 Base (decisões de 18/12/2026, seção "Desafio do bimestre"): atividade extra do professor, código gerado no painel como o do simulado; **80% ou mais** libera o **astronauta com o tatu-bola juntos** até o fim daquele bimestre, por aluno; **até 3 tentativas**, com questões diferentes em cada uma. Reaproveita `js/motor/codigo-simulado.js` (código, sorteio repetível, prova só do conteúdo). Mascotes do par já estão em `materiais/mascotes-v20/` (tatu-bola: 25 poses; no app só existem as 7 poses do astronauta).
 
@@ -193,7 +195,7 @@ Base (decisões de 18/12/2026, seção "Desafio do bimestre"): atividade extra d
 | P6d | App, telas: digitar o código, tentativa 1/2/3, resultado do desafio (liberou ou "faltou pouco, tente de novo"). Prévia antes. |
 | P6e | Tatu-bola no app (poses do par em `icons/mascotes/` e no `sw.js`), par aparecendo na Início, no Perfil e nas falas até o fim do bimestre; volta ao astronauta sozinho depois. Prévia antes. |
 
-**Decidir (recomendo A em todas):**
+**Decidido (A em todas, 20/12/2026):**
 
 1. **Onde o aluno digita o código:** A) no mesmo campo do código do simulado (reconhece o `D-`). B) campo próprio na aba Praticar.
 2. **Questões diferentes nas 3 tentativas:** A) sorteio sem repetir enquanto houver questões; se faltar, repete o mínimo (o painel avisa quantas questões a escolha exige). B) o painel só deixa gerar com questões suficientes (3 vezes a quantidade).
