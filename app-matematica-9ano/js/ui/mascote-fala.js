@@ -5,6 +5,7 @@ import { falaDaCorrecao, falaDoResultado } from '../motor/falas.js';
 import { carregarFalas } from '../util/extras.js';
 import { carregarPose, htmlMascote } from './mascote.js';
 import { hoje } from '../util/datas.js';
+import { situacaoPar } from '../db/desafio-repo.js';
 import { esc } from './comum.js';
 
 async function montar(fala, classe) {
@@ -25,7 +26,9 @@ export async function htmlFalaCorrecao(acertou, vez) {
 export async function htmlFalaResultado(acertos, total) {
   try {
     const textos = await carregarFalas();
-    const m = textos && await montar(falaDoResultado(textos, acertos, total, { dia: hoje() }), 'grande');
-    return m ? `<div class="fala-card fala-card--resultado"><span class="fala-card__astro fala-card__astro--grande">${m.svg}</span><p class="fala-card__balao" role="status">${m.texto}</p></div>` : '';
+    const par = Boolean((await situacaoPar().catch(() => ({ ativo: null }))).ativo);
+    const fala = textos && falaDoResultado(textos, acertos, total, { dia: hoje(), par });
+    const m = fala && await montar(fala, 'grande');
+    return m ? `<div class="fala-card fala-card--resultado"><span class="fala-card__astro fala-card__astro--grande${fala.pose === 'par' ? ' fala-card__astro--par' : ''}">${m.svg}</span><p class="fala-card__balao" role="status">${m.texto}</p></div>` : '';
   } catch { return ''; }
 }

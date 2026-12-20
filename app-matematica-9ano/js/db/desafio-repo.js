@@ -5,6 +5,7 @@
 import * as repo from './progress-repo.js';
 import { obterCalendario } from './hab-repo.js';
 import { novoDesafio, registrarTentativa, parAtivo } from '../motor/desafio.js';
+import { situacaoDoPar } from '../motor/par.js';
 import { hoje } from '../util/datas.js';
 
 const CHAVE = 'desafios';
@@ -41,4 +42,10 @@ export async function bimestresComPar() {
   const [lista, calendario] = await Promise.all([listarDesafios(), obterCalendario()]);
   const dia = hoje();
   return [...new Set(lista.filter((d) => parAtivo(d, calendario, dia)).map((d) => d.bimestre))].sort((a, b) => a - b);
+}
+
+// P6e: o par ativo hoje e os desafios já concluídos ({ ativo, concluidos }, ver motor/par.js).
+export async function situacaoPar() {
+  const [lista, calendario] = await Promise.all([listarDesafios(), obterCalendario()]);
+  return situacaoDoPar(lista, calendario, hoje());
 }

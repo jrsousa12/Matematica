@@ -5,11 +5,12 @@
 import { numeroDoDia } from '../util/datas.js';
 import { mostrarContagem, faseDaProva } from './prova.js';
 
-export const POSES = ['neutro', 'feliz', 'comemorando', 'consolando', 'pensando', 'acenando', 'flutuando'];
+export const POSES = ['neutro', 'feliz', 'comemorando', 'consolando', 'pensando', 'acenando', 'flutuando', 'par'];
 export const TOUR_POSES = ['acenando', 'pensando', 'comemorando'];
 export const MOMENTOS = ['inicio_sessao_aberta', 'inicio_sem_liberacao', 'inicio_sem_questoes', 'inicio_missao_feita',
   'inicio_sequencia', 'inicio_prova_perto', 'inicio_missao_pendente', 'acerto', 'erro',
-  'resultado_otimo', 'resultado_medio', 'resultado_baixo', 'cadastro'];
+  'resultado_otimo', 'resultado_medio', 'resultado_baixo', 'cadastro',
+  'par_inicio_pendente', 'par_inicio_feita', 'par_resultado_otimo'];
 const MARCAS = ['dias'];
 export const LIMITE_FRASE = 70;
 
@@ -47,8 +48,12 @@ export function momentoDaInicio(r) {
   return 'inicio_missao_pendente';
 }
 
-export function falaDaInicio(textos, r, { dia, hora, nome }) {
-  const momento = momentoDaInicio(r);
+// Com o par ativo (P6e), a missão pendente e a missão feita ganham frases da dupla; os outros momentos seguem como eram.
+const MOMENTO_DO_PAR = { inicio_missao_pendente: 'par_inicio_pendente', inicio_missao_feita: 'par_inicio_feita' };
+
+export function falaDaInicio(textos, r, { dia, hora, nome, par = false }) {
+  const base = momentoDaInicio(r);
+  const momento = par && MOMENTO_DO_PAR[base] ? MOMENTO_DO_PAR[base] : base;
   const fala = falaDe(textos, momento, { dia, dados: { dias: r.progresso?.streak_atual } });
   const quem = primeiroNome(nome);
   return { ...fala, titulo: quem ? `${periodo(hora)}, ${quem}!` : `${periodo(hora)}!` };
@@ -69,8 +74,9 @@ export function faixaDoResultado(acertos, total) {
   return 'baixo';
 }
 
-export function falaDoResultado(textos, acertos, total, { dia }) {
-  return falaDe(textos, `resultado_${faixaDoResultado(acertos, total)}`, { dia });
+export function falaDoResultado(textos, acertos, total, { dia, par = false }) {
+  const faixa = faixaDoResultado(acertos, total);
+  return falaDe(textos, par && faixa === 'otimo' ? 'par_resultado_otimo' : `resultado_${faixa}`, { dia });
 }
 
 // Confere o arquivo de falas: todo momento existe, pose conhecida, 3 a 5 frases (o cadastro tem 1),

@@ -108,6 +108,15 @@ ok((await page.locator('[data-estado=venceu]').count()) === 1 && (await texto())
 await A.abrir('#/praticar/simulado');
 ok((await page.locator('.desafio-cartao').count()) === 0, 'desafio vencido sai de Praticar');
 
+// ---- P6e: o par na Início e no Perfil enquanto está ativo
+await A.abrir('#/home'); await page.waitForTimeout(500);
+ok((await page.locator('.trilha-mascote--par svg').count()) === 1, 'Início: o par (astronauta e tatu-bola) no lugar do astronauta');
+ok((await page.locator('.trilha-mascote--par .fala__par').innerText()).includes('Par ativo'), 'Início: o balão avisa "Par ativo"');
+await A.abrir('#/perfil');
+ok((await page.locator('[data-par=ativo]').count()) === 1 && (await page.locator('[data-par=ativo]').innerText()).includes('vencido com 100%'), 'Perfil: cartão "Seu par" com a nota');
+await foto('5b-perfil-par');
+await A.abrir('#/praticar/simulado');
+
 // ---- Fim das tentativas (outro desafio)
 await digitar(COD2);
 for (let t = 1; t <= 3; t++) {
@@ -125,6 +134,12 @@ ok((await page.locator('[data-estado=acabou]').count()) === 1, 'código de novo:
 await A.gravar('config', [{ key: 'calendario', value: { ...(await A.ler('config', 'calendario')).value, provas: [{ bimestre: 1, data: '2027-02-14' }] } }]);
 await irPara(`#/desafio/${COD3}`);
 ok((await texto()).includes('Este desafio terminou') && (await texto()).includes('14/02'), 'depois da prova: desafio encerrado');
+
+// P6e: passado o prazo o par some e fica o selo
+await irPara('#/perfil');
+ok((await page.locator('[data-par=ativo]').count()) === 0 && (await page.locator('[data-desafio-concluido="1"]').count()) === 1, 'Perfil depois do prazo: sem o par e com o selo "Desafio concluído"');
+await irPara('#/home'); await page.waitForTimeout(500);
+ok((await page.locator('.trilha-mascote--par').count()) === 0, 'Início depois do prazo: volta o astronauta sozinho');
 
 await irPara('#/desafio/XYZ');
 ok((await texto()).includes('Código não reconhecido') && (await texto()).includes('Voltar ao Simulado'), 'endereço com código estragado avisa e oferece voltar');

@@ -1,6 +1,21 @@
 {
   "situacao": "proposta do Claude, aguardando revisão do professor (P4a, 19/12/2026)",
   "momentos": {
+    "par_inicio_pendente": { "pose": "par", "frases": [
+      "A dupla está pronta. Vamos à missão de hoje?",
+      "O tatu-bola já está de prontidão. Bora?",
+      "Astronauta e tatu-bola esperando você."
+    ] },
+    "par_inicio_feita": { "pose": "par", "frases": [
+      "Missão feita! O tatu-bola rolou de alegria.",
+      "A dupla fechou o dia. Até amanhã!",
+      "Dois mascotes orgulhosos de você."
+    ] },
+    "par_resultado_otimo": { "pose": "par", "frases": [
+      "Dupla imbatível! Que resultado!",
+      "O tatu-bola gostou: isso foi nota alta!",
+      "Astronauta e tatu-bola aplaudem você."
+    ] },
     "inicio_sessao_aberta": { "pose": "pensando", "frases": [
       "Você deixou uma sessão aberta. Bora terminar?",
       "Ficou uma sessão pela metade. Vamos fechar ela?",

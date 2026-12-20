@@ -8,12 +8,12 @@ const pasta = new URL('../icons/mascotes/', import.meta.url);
 const ler = (pose) => readFileSync(new URL(NOME_POSE(pose), pasta), 'utf8');
 
 test('as 7 poses oficiais e o par (P6d) estão no app, sem texto, script, filtro nem imagem de fora', () => {
-  for (const pose of [...POSES, 'par']) {
+  for (const pose of POSES) {
     const svg = ler(pose);
     assert.match(svg, /^<svg /, pose);
     assert.doesNotMatch(svg, /<(script|text|filter|image|foreignObject|style)|href="http|@import/, pose);
   }
-  assert.deepEqual(readdirSync(pasta).filter((f) => f.endsWith('.svg')).sort(), [...POSES, 'par'].map(NOME_POSE).sort());
+  assert.deepEqual(readdirSync(pasta).filter((f) => f.endsWith('.svg')).sort(), POSES.map(NOME_POSE).sort());
 });
 
 test('prepararSvg dá ids próprios e liga as referências ao mesmo prefixo', () => {

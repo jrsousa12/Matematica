@@ -3,7 +3,7 @@
 import { SEGUNDOS_BALAO } from '../motor/mascote.js';
 import { esc } from './comum.js';
 
-export const htmlFala = (fala) => `<span class="fala" role="status"><b>${esc(fala.titulo)}</b> ${esc(fala.texto)}</span>`;
+export const htmlFala = (fala) => `<span class="fala" role="status"><b>${esc(fala.titulo)}</b> ${esc(fala.texto)}${fala.rodape ? `<small class="fala__par">${esc(fala.rodape)}</small>` : ''}</span>`;
 
 export function ligarMascote(raiz) {
   const botao = raiz.querySelector('.trilha-mascote');

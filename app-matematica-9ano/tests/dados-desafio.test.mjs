@@ -70,3 +70,13 @@ test('zerar o progresso apaga os desafios', async () => {
   await zerarProgresso();
   assert.deepEqual(await d.listarDesafios(), []);
 });
+
+test('situacaoPar: par ativo até a prova e depois desafio concluído', async () => {
+  await d.abrirDesafio(lido);
+  await d.gravarTentativa(lido.codigo, { acertos: 9, total: 10 });
+  await repo.definirConfig('calendario', { provas: [{ bimestre: 1, data: '2027-03-10' }] });
+  assert.deepEqual(await d.situacaoPar(), { ativo: { bimestre: 1, fim: '2027-03-10', nota: 90 }, concluidos: [] });
+  mock.timers.reset();
+  mock.timers.enable({ apis: ['Date'], now: em('2027-03-11') });
+  assert.deepEqual(await d.situacaoPar(), { ativo: null, concluidos: [{ bimestre: 1, fim: '2027-03-10', nota: 90 }] });
+});

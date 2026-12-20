@@ -5,7 +5,8 @@ import { montarTrilha } from '../motor/trilha.js';
 import { montarStories, marcarVisto } from '../motor/stories.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
 import { desafiosAbertos } from '../motor/sessao-desafio.js';
-import { hoje } from '../util/datas.js';
+import { hoje, formatarDiaBr } from '../util/datas.js';
+import { situacaoPar } from '../db/desafio-repo.js';
 import { lerStoriesVistos, gravarStoriesVistos, mostrarAvisoVisuais, marcarAvisoVisuais, mostrarAvisoPassagem, marcarAvisoPassagem } from '../db/preferencias.js';
 import { htmlTopoTrilha, htmlMomento, htmlTrilha, htmlEstrelasFundo, botaoAgora, idDoNo } from './trilha.js';
 import { abrirFolha } from './trilha-folha.js';
@@ -67,12 +68,13 @@ function ligarStories(raiz, r, ctx, navegar) {
 }
 
 // Astronauta da bolinha de agora: a pose e a frase vêm do momento (js/motor/falas.js). Sem arquivo, a trilha fica sem ele.
-async function montarMascote(r, dia) {
+async function montarMascote(r, dia, par) {
   const textos = await carregarFalas();
   if (!textos) return null;
-  const fala = falaDaInicio(textos, r, { dia, hora: new Date().getHours(), nome: r.nome });
+  const fala = falaDaInicio(textos, r, { dia, hora: new Date().getHours(), nome: r.nome, par: Boolean(par) });
   const svg = htmlMascote(await carregarPose(fala.pose), 'mascote--respira');
-  return svg ? { svg, fala: htmlFala(fala) } : null;
+  const rodape = par ? `Par ativo${par.fim ? ` até ${formatarDiaBr(par.fim)}` : ''}` : '';
+  return svg ? { svg, par: fala.pose === 'par', fala: htmlFala({ ...fala, rodape: fala.pose === 'par' ? rodape : '' }) } : null;
 }
 
 export async function render(container, params, { navegar }) {
@@ -85,7 +87,8 @@ export async function render(container, params, { navegar }) {
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
   const trilha = montarTrilha(mapa.bimestres, r.habilidade, { chefoes: r.chefoes || [], trofeus: r.trofeus || [] });
   const balao = trilha.agora ? botaoAgora(r) : null;
-  const mascote = trilha.agora ? await montarMascote(r, dia) : null;
+  const par = (await situacaoPar().catch(() => ({ ativo: null }))).ativo;
+  const mascote = trilha.agora ? await montarMascote(r, dia, par) : null;
   container.innerHTML = `${htmlEstrelasFundo()}<div class="pilha inicio-trilha"><div data-stories></div></div>`;
   const raiz = container.querySelector('.inicio-trilha');
   const stories = ligarStories(raiz, r, ctx, navegar);

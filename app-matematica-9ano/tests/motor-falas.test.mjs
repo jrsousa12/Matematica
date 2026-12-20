@@ -31,8 +31,9 @@ test('a conferência acusa cada defeito', () => {
   assert.ok(conferirFalas({ momentos: { cadastro: { pose: 'acenando' } } }).includes('cadastro: 0 frases (de 1 a 5)'));
 });
 
-test('as poses do tour e das falas são as 7 oficiais', () => {
-  assert.equal(POSES.length, 7);
+test('as poses do tour e das falas são as 7 oficiais mais o par', () => {
+  assert.equal(POSES.length, 8);
+  assert.equal(POSES[7], 'par');
   for (const p of TOUR_POSES) assert.ok(POSES.includes(p));
 });
 
@@ -104,4 +105,19 @@ test('cadastro: o astronauta se apresenta acenando', () => {
   const f = falaDe(TEXTOS, 'cadastro', { dia: '2027-03-01' });
   assert.equal(f.pose, 'acenando');
   assert.equal(f.texto, 'Esse sou eu! Me deixa com a sua cara?');
+});
+
+test('com o par ativo, missão pendente, missão feita e resultado ótimo usam as frases da dupla', () => {
+  const ctx = { dia: '2027-03-01', hora: 9, nome: 'Ana' };
+  const pendente = falaDaInicio(TEXTOS, base, { ...ctx, par: true });
+  assert.equal(pendente.pose, 'par');
+  assert.ok(TEXTOS.momentos.par_inicio_pendente.frases.includes(pendente.texto));
+  const feita = falaDaInicio(TEXTOS, { ...base, sessoesHoje: 1 }, { ...ctx, par: true });
+  assert.ok(TEXTOS.momentos.par_inicio_feita.frases.includes(feita.texto));
+  // outros momentos e sem par seguem como eram
+  assert.equal(falaDaInicio(TEXTOS, { ...base, semLiberacao: true }, { ...ctx, par: true }).pose, 'neutro');
+  assert.notEqual(falaDaInicio(TEXTOS, base, ctx).pose, 'par');
+  assert.equal(falaDoResultado(TEXTOS, 8, 8, { dia: ctx.dia, par: true }).pose, 'par');
+  assert.equal(falaDoResultado(TEXTOS, 4, 8, { dia: ctx.dia, par: true }).pose, 'pensando');
+  assert.notEqual(falaDoResultado(TEXTOS, 8, 8, { dia: ctx.dia }).pose, 'par');
 });

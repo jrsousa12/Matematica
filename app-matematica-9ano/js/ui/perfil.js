@@ -19,6 +19,7 @@ import { avatarAtual } from '../motor/loja.js';
 import { svgTrofeu } from './chefao-svg.js';
 import { gerarLinkRelatorio } from '../motor/tarefas-link.js';
 import { hoje } from '../util/datas.js';
+import { htmlPar } from './perfil-par.js';
 
 function seloHtml(b, streak) {
   const dias = Number(String(b.id).startsWith('streak_') ? String(b.id).slice(7) : 0);
@@ -102,7 +103,7 @@ async function abrirExportacao(aoConcluir) {
 }
 
 export async function render(container, params, ctx) {
-  const [r, mapa, loja] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja()]);
+  const [r, mapa, loja, par] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), htmlPar()]);
   const nome = nomeDoNivel(r.nivel.nivel);
   const ultima = r.exportacao.ultima_exportacao;
   container.innerHTML = `
@@ -124,6 +125,8 @@ export async function render(container, params, ctx) {
           </div>
         </div>
       </section>
+
+      ${par.cartao}
 
       <section class="card pilha-sm">
         <h2>Seu céu</h2>
@@ -173,6 +176,8 @@ export async function render(container, params, ctx) {
             <span class="pequeno suave">${t.conquistado ? `Conquistado em ${formatarDiaBr(t.data)}` : 'Vença o chefão do bimestre'}</span>
           </div>`).join('')}</div>
       </section>
+
+      ${par.concluidos}
 
       <section class="pilha-sm grade-2__inteiro">
         <h2>Conquistas (${r.badges.filter((b) => b.conquistada).length} de ${r.badges.length})</h2>
