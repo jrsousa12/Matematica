@@ -81,6 +81,52 @@ for (const [bloqueado, motivo] of [['**/falas.json*', 'sem as falas'], ['**/astr
   ok(await S.page.evaluate(() => !document.querySelector('.fala')) && !S.erros.some((e) => /TypeError|ReferenceError/.test(e)), `${motivo}: sem balão e sem erro de programa`);
 }
 
+// ---- P4d: astronauta na Correção (feliz no acerto, consolando no erro) e no Resultado (comemora, pensa, consola)
+const C = await novaPessoa(browser, '2027-03-01', { timezoneId: 'America/Sao_Paulo' });
+await C.abrir(); await C.cadastrar('Caio Correção');
+await C.abrir('#/inicio');
+await C.page.click('[data-acao=missao]'); await C.page.waitForSelector('#comecar'); await C.page.click('#comecar'); await C.page.waitForTimeout(300);
+await C.responder(true);
+const cardOk = C.page.locator('.feedback--acerto .fala-card');
+ok(await cardOk.count() === 1 && await cardOk.locator('svg').count() === 1, 'correção certa: astronauta pequeno dentro do cartão');
+const frasesAcerto = ['Mandou bem, continua assim.', 'Isso aí! Raciocínio certeiro.', 'Certinho! Você está pegando o jeito.', 'Boa! Mais uma para a conta.', 'Acertou em cheio!'];
+const falaOk = (await cardOk.locator('.fala-card__balao').innerText()).trim();
+ok(frasesAcerto.includes(falaOk), `a fala do acerto é uma das frases do arquivo (${falaOk})`);
+ok(await cardOk.locator('.fala-card__balao').getAttribute('role') === 'status', 'a fala é lida pelo leitor de tela');
+const tam = await cardOk.locator('.fala-card__astro').boundingBox();
+ok(Math.abs(tam.width - 56) <= 1 && Math.abs(tam.height - 56) <= 3, `astronauta pequeno de 56 px (${tam.width}x${tam.height})`);
+ok(await C.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'a fala não cria rolagem lateral');
+if (fotos) await C.page.screenshot({ path: pasta + 'correcao-acerto.png' });
+await C.page.click('#proxima'); await C.page.waitForTimeout(300);
+await C.marcar(false);
+await C.page.waitForSelector('#proxima, #ver-resposta, [data-acao=mostrar]', { timeout: 4000 }).catch(() => {});
+const cardNo = C.page.locator('.feedback--erro .fala-card');
+ok(await cardNo.count() === 1, 'correção errada: astronauta consolando dentro do cartão');
+const frasesErro = ['Errar faz parte. Veja o porquê.', 'Quase! Leia a explicação com calma.', 'Esse erro é comum. Entender ele já é aprender.', 'Tudo bem. Na próxima você pega.'];
+ok(frasesErro.includes((await cardNo.locator('.fala-card__balao').innerText()).trim()), 'a fala do erro é uma das frases do arquivo');
+if (fotos) await C.page.screenshot({ path: pasta + 'correcao-erro.png' });
+await C.page.click('#proxima');
+await C.responderSessao((i) => i % 2 === 0); // metade certa: faixa "pensando"
+const res = C.page.locator('.fala-card--resultado');
+ok(await res.count() === 1 && await res.locator('svg').count() === 1, 'resultado: astronauta grande com balão');
+ok(await C.page.locator('.tela-ceu p.suave', { hasText: 'Bom trabalho' }).count() === 0, 'a fala troca a frase antiga do resultado');
+const tamR = await res.locator('.fala-card__astro').boundingBox();
+ok(Math.abs(tamR.width - 132) <= 1, 'astronauta grande de 132 px');
+if (fotos) await C.page.screenshot({ path: pasta + 'resultado.png' });
+ok(C.erros.length === 0, `correção e resultado sem erro no console (${C.erros.join(' | ')})`);
+
+// ---- Sem o arquivo de falas, correção e resultado ficam como antes
+const F = await novaPessoa(browser, '2027-03-01', { timezoneId: 'America/Sao_Paulo', serviceWorkers: 'block' });
+await F.abrir(); await F.cadastrar('Sem Falas');
+await F.ctx.route('**/falas.json*', (rota) => rota.abort());
+await F.abrir('#/inicio');
+await F.page.click('[data-acao=missao]'); await F.page.waitForSelector('#comecar'); await F.page.click('#comecar'); await F.page.waitForTimeout(300);
+await F.responder(true);
+ok(await F.page.locator('.feedback--acerto').count() === 1 && await F.page.locator('.fala-card').count() === 0, 'sem as falas: a correção aparece sem astronauta');
+await F.page.click('#proxima');
+await F.responderSessao();
+ok(await F.page.locator('.fala-card').count() === 0 && await F.page.locator('.tela-ceu p.suave').count() >= 1, 'sem as falas: o resultado mantém a frase de antes');
+
 ok(P.erros.length === 0 && L.erros.length === 0, `sem erro no console (${[...P.erros, ...L.erros].join(' | ')})`);
 await browser.close();
 process.exit(estado.falhas ? 1 : 0);

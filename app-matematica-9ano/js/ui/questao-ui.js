@@ -114,13 +114,14 @@ const htmlFonte = (q) => {
   return t ? `<details class="fonte pequeno suave"><summary>Fonte da questão</summary><p>${t}</p></details>` : '';
 };
 
-export function htmlFeedback(q, r, bruto, terminou) {
+export function htmlFeedback(q, r, bruto, terminou, fala = '') {
   const titulo = r.segunda ? 'Acertou na 2ª tentativa!' : r.correta ? 'Muito bem!' : `Quase. A resposta certa é ${r.certa}.`;
   const extras = [];
   if (r.dominouAgora) extras.push(`<p class="feedback__extra"><span aria-hidden="true">${ICONES.medalha}</span> Habilidade dominada! Medalha de prata e +100 XP.</p>`);
   else if (r.medalhaNova) extras.push(`<p class="feedback__extra"><span aria-hidden="true">${ICONES.medalha}</span> Medalha de ${r.medalhaNova}!</p>`);
   return `<div class="pilha gaveta">
     <div class="feedback ${r.correta ? 'feedback--acerto' : 'feedback--erro'}">
+      ${fala}
       <p class="feedback__titulo"><span class="feedback__selo" aria-hidden="true">${r.correta ? ICONES.certo : ICONES.errado}</span>
         <span class="feedback__texto">${titulo}</span> ${r.segunda ? '' : `<span class="feedback__xp">+${r.xp} XP</span>`}</p>
       ${r.correta ? `<p class="pequeno">${q.explicacao_acerto}</p>` : `<ol class="passos-erro pequeno">

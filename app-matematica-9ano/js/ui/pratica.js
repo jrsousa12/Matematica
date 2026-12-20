@@ -8,6 +8,7 @@ import { NOME_DIFICULDADE, toast, esc } from './comum.js';
 import { tocarSe } from './som.js';
 import { precisaAntes, telaAntes, ligarAntes } from './antes-missao.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao, htmlFeedback } from './questao-ui.js';
+import { htmlFalaCorrecao } from './mascote-fala.js';
 import { lerSozinhoSeLigado } from './voz.js';
 import { dicaPermitida, alternativaRiscada, totalDicas } from '../motor/loja.js';
 import { lojaDoDia, usarDica } from '../db/loja-repo.js';
@@ -143,9 +144,10 @@ export async function render(container, params, { navegar }) {
       return true;
     }
     container.querySelector('#usar-dica')?.remove();
-    const mostrar = (bruto2, rr) => {
+    const mostrar = async (bruto2, rr) => {
       marcarCorrecao(container, questao, bruto2, rr.correta, r.certa);
-      area.innerHTML = htmlFeedback(questao, rr, bruto2, terminou);
+      const fala = await htmlFalaCorrecao(rr.correta, r.sessao.itens.length);
+      area.innerHTML = htmlFeedback(questao, rr, bruto2, terminou, fala);
       if (!rr.correta) ligarReveja(area, questao); // F4.1
       container.querySelector('#sair').classList.add('oculto');
       container.querySelector('#ver-anterior')?.parentElement.classList.add('oculto');

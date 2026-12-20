@@ -14,6 +14,7 @@ import { svgTrofeu } from './chefao-svg.js';
 import { blocoCartaNova, ligarCartaNova } from './cartas.js';
 import { palavra, visualAtual } from './visual.js';
 import { marcaDoPonto } from './questao-visuais.js';
+import { htmlFalaResultado } from './mascote-fala.js';
 import { cabecalhoResultado } from './resultado-visuais.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
@@ -59,6 +60,7 @@ export async function render(container, params, { navegar } = {}) {
   const simulado = r.simulado ? await blocoSimulado(r, titulos, new Map(habs.map((h) => [h.codigo, h.bimestre]))) : '';
   const sub = r.jaFeito ? `Você fez este simulado em ${r.jaFeito.split('-').reverse().join('/')}.` : diag ? 'Obrigado por responder com calma.' : mensagem(r);
   const carta = r.jaFeito ? { html: '', cartas: [] } : await blocoCartaNova(r);
+  const fala = diag || r.simulado || r.jaFeito ? '' : await htmlFalaResultado(r.acertos, r.total);
   const visual = visualAtual();
   const pontos = r.itens.map((i) => diag ? 'feito' : i.correta ? 'certo' : 'errado').map((c) => `<span class="${c}">${marcaDoPonto(visual, c)}</span>`).join('');
   container.innerHTML = `
@@ -67,7 +69,7 @@ export async function render(container, params, { navegar } = {}) {
         ${diag || r.jaFeito ? '' : cabecalhoResultado(visual, r)}
         <span class="rotulo">${r.refazer ? 'Erros refeitos' : r.relampago ? 'Treino relâmpago' : ROTULO[r.tipo] || 'Sessão concluída'}</span>
         <h1>${diag ? `${r.total} questões respondidas` : `${r.acertos} de ${r.total} acertos`}</h1>
-        <p class="suave">${sub}</p>${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}
+        ${fala || `<p class="suave">${sub}</p>`}${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}
         <div class="pontos" aria-hidden="true">${pontos}</div>
       </div>
       ${r.jaFeito || r.refazer || r.relampago ? '' : `<div class="indicadores recompensa" data-som="moedas">
