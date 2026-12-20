@@ -180,3 +180,24 @@ Hoje já existem: sons e vibração (`js/ui/som.js`), moedas, escudo da sequênc
 3. **Medalhas "no ranking":** não existe ranking no app (só Recordes). A) medalhas só no Perfil e no painel do professor, sem ranking. B) criar um ranking (muda o que o aluno vê dos colegas; não recomendo antes de a turma começar).
 4. **Missão não cumprida:** A) simplesmente some à meia-noite, sem perder nada (sem punição). B) vira dívida do dia seguinte.
 5. **Baú sem repetir:** A) carta e figurinha só saem se ainda não tiradas; quando acabam, vira moedas. B) pode repetir.
+
+## P6 em passos (proposta de 20/12/2026, aguardando o professor; recomendo A em todas as decisões)
+
+Base (decisões de 18/12/2026, seção "Desafio do bimestre"): atividade extra do professor, código gerado no painel como o do simulado; **80% ou mais** libera o **astronauta com o tatu-bola juntos** até o fim daquele bimestre, por aluno; **até 3 tentativas**, com questões diferentes em cada uma. Reaproveita `js/motor/codigo-simulado.js` (código, sorteio repetível, prova só do conteúdo). Mascotes do par já estão em `materiais/mascotes-v20/` (tatu-bola: 25 poses; no app só existem as 7 poses do astronauta).
+
+| Passo | O quê |
+| :--- | :--- |
+| P6a | Motor do desafio (`js/motor/desafio.js`, puro): código `D-XXXX-XXXX` (mesmo formato do simulado, prefixo diferente), prova de cada tentativa (semente derivada da tentativa, sem repetir questão entre tentativas enquanto o conteúdo der), nota, 80% e validade até o fim do bimestre (`calendario.json`). Teste unitário. Sem mudança visível. |
+| P6b | Guardar por aluno (`config.desafios`, sem tabela nova, como as missões): tentativas feitas, melhor nota, par liberado e bimestre. Teste do repositório. |
+| P6c | Painel: gerar o código do desafio (aba Simulados, ao lado do código do simulado) e mostrar a nota e as tentativas de cada aluno (exige campo novo opcional na exportação 2.0, compatível com as antigas). Prévia antes. |
+| P6d | App, telas: digitar o código, tentativa 1/2/3, resultado do desafio (liberou ou "faltou pouco, tente de novo"). Prévia antes. |
+| P6e | Tatu-bola no app (poses do par em `icons/mascotes/` e no `sw.js`), par aparecendo na Início, no Perfil e nas falas até o fim do bimestre; volta ao astronauta sozinho depois. Prévia antes. |
+
+**Decidir (recomendo A em todas):**
+
+1. **Onde o aluno digita o código:** A) no mesmo campo do código do simulado (reconhece o `D-`). B) campo próprio na aba Praticar.
+2. **Questões diferentes nas 3 tentativas:** A) sorteio sem repetir enquanto houver questões; se faltar, repete o mínimo (o painel avisa quantas questões a escolha exige). B) o painel só deixa gerar com questões suficientes (3 vezes a quantidade).
+3. **Qual nota vale:** A) a melhor das tentativas. B) a última.
+4. **Depois do fim do bimestre:** A) o par some, volta o astronauta sozinho, e a medalha "Desafio concluído" fica no Perfil. B) some tudo.
+5. **O professor ver o resultado:** A) tentativas e nota entram na exportação (campo opcional, compatível com exportações antigas) e no painel. B) só no celular do aluno.
+6. **Os 8 acessórios do Gemini:** A) ficam fora da P6 (viram prêmio do baú numa etapa própria). B) entram já na P6e.
