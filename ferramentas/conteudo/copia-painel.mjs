@@ -13,6 +13,7 @@ export const PASTA_COMPARTILHADA = join(RAIZ, 'painel-professor-9ano', 'js', 'co
 export const COPIAS = [
   ['app-matematica-9ano/js/motor/liberacao.js', 'motor/liberacao.js'],
   ['app-matematica-9ano/js/motor/codigo-simulado.js', 'motor/codigo-simulado.js'],
+  ['app-matematica-9ano/js/motor/desafio.js', 'motor/desafio.js'],
   ['app-matematica-9ano/js/motor/simulado.js', 'motor/simulado.js'],
   ['app-matematica-9ano/js/motor/missao.js', 'motor/missao.js'],
   ['app-matematica-9ano/js/motor/revisao.js', 'motor/revisao.js'],

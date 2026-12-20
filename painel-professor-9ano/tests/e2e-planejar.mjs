@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { codigoLiberacao, habilidadesLiberadas } from '../../app-matematica-9ano/js/motor/liberacao.js';
 import { montarSimuladoCodigo } from '../../app-matematica-9ano/js/motor/codigo-simulado.js';
+import { lerCodigoDesafio } from '../../app-matematica-9ano/js/motor/desafio.js';
 
 import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 const aqui = join(fileURLToPath(import.meta.url), '..', '..');
@@ -53,6 +54,16 @@ function comSimulado(arquivo, codigo, prova) {
   const destino = join(mkdtempSync(join(tmpdir(), 'painel-sim-')), 'com-simulado.json');
   writeFileSync(destino, JSON.stringify(s));
   return { destino, acertos, total: respostas.length };
+}
+
+// Arquivo 2.0 de um aluno que fez 2 tentativas do desafio (5/10 e 9/10).
+function comDesafio(arquivo, codigo) {
+  const s = JSON.parse(readFileSync(arquivo, 'utf8'));
+  s.desafios = [{ codigo, bimestre: 1, tentativas: [{ acertos: 5, total: 10, dia: '2026-03-18' }, { acertos: 9, total: 10, dia: '2026-03-20' }] }];
+  s.exported_at = '2026-03-21T10:20:00-03:00';
+  const destino = join(mkdtempSync(join(tmpdir(), 'painel-des-')), 'com-desafio.json');
+  writeFileSync(destino, JSON.stringify(s));
+  return { destino, nome: s.perfil.nome };
 }
 
 const servidor = spawn('python3', ['-m', 'http.server', '8082'], { cwd: aqui, stdio: 'ignore' });
@@ -124,6 +135,44 @@ try {
   await page.waitForSelector('#resultado-alunos');
   confere('resultado por aluno com os acertos', (await page.textContent('#resultado-alunos tbody')).includes(`${sim.acertos}/${sim.total}`));
   confere('resultado por habilidade aparece', (await page.$$('#resultado-habilidades tbody tr')).length === prova.habilidades.length);
+
+  // ---- Desafio do bimestre (P6c): gerar o código D-, ver a folga das tentativas, importar notas e ver a ficha.
+  await page.goto('http://localhost:8082/#/simulados');
+  await page.waitForSelector('#form-desafio');
+  confere('o simulado gerado antes não aparece na lista de desafios', (await page.$$('#tabela-desafios')).length === 0);
+  await page.selectOption('#form-desafio [name=quantidade]', '10');
+  confere('folga das 3 tentativas aparece', /tentativas/.test(await page.textContent('#folga-desafio')));
+  await page.selectOption('#form-desafio [name=quantidade]', '40');
+  confere('com todas as habilidades do bimestre dá para as 3 tentativas', /sem repetir/.test(await page.textContent('#folga-desafio')));
+  const marcadas = await page.$$('#form-desafio input[name=hab-desafio]:checked');
+  for (const c of marcadas.slice(1)) await c.uncheck();
+  confere('com uma habilidade só e 40 questões o painel avisa que vai repetir', /Atenção/.test(await page.textContent('#folga-desafio')));
+  for (const c of marcadas.slice(1)) await c.check();
+  await page.selectOption('#form-desafio [name=quantidade]', '10');
+  await page.fill('#form-desafio [name=nome]', 'Desafio do 1º bimestre');
+  await page.click('#form-desafio button[type=submit]');
+  await page.waitForFunction(() => /^D-/.test(document.querySelector('#codigo-desafio')?.textContent ?? ''));
+  const codigoD = (await page.textContent('#codigo-desafio')).trim();
+  confere('código no formato D-XXXX-XXXX que o app lê', /^D-[2-9A-HJ-NP-Z]{4}-[2-9A-HJ-NP-Z]{4}$/.test(codigoD) && lerCodigoDesafio(codigoD).valido, codigoD);
+  confere('desafio na lista, sem alunos e sem data de prova', /Desafio do 1º bimestre/.test(await page.textContent('#tabela-desafios')) && /sem data de prova/.test(await page.textContent('#tabela-desafios')));
+  confere('a lista de simulados não ganhou o desafio', (await page.$$('#tabela-simulados tbody tr')).length === 1);
+  const des = comDesafio(aluno, codigoD);
+  confere('arquivo com desafio é importado', /1 atualizado/.test(await importar([des.destino])));
+  await page.goto('http://localhost:8082/#/simulados');
+  await page.waitForSelector('#tabela-desafios');
+  await page.click('#tabela-desafios [data-desafio]');
+  await page.waitForSelector('#resultado-desafio');
+  const linhaAluno = await page.$eval('#resultado-desafio tbody', (t, nome) => [...t.rows].find((r) => r.textContent.includes(nome))?.textContent ?? '', des.nome);
+  confere('resultado: 2 de 3, melhor nota 9/10 e liberou o par', /2 de 3/.test(linhaAluno) && /9\/10 \(90%\)/.test(linhaAluno) && /Liberou o par/.test(linhaAluno), linhaAluno);
+  confere('resultado: os outros 23 alunos aparecem como "Não fez"', (await page.$$eval('#resultado-desafio tbody tr', (l) => l.filter((r) => /Não fez/.test(r.textContent)).length)) === 23);
+  confere('resumo da turma com 1 que liberou e nota da turma', /1 fizeram/.test(await page.textContent('#resultado-desafios')) && /1 liberaram o par/.test(await page.textContent('#resultado-desafios')) && /90%/.test(await page.textContent('#resultado-desafios')));
+  await page.goto('http://localhost:8082/#/');
+  await page.waitForSelector('.link-aluno');
+  await page.click(`.link-aluno:has-text("${des.nome}")`);
+  await page.waitForSelector('#modal-aluno[open]');
+  const ficha = await page.textContent('#modal-aluno');
+  confere('ficha do aluno: nota de cada tentativa e situação', /Tentativa 1: 5\/10/.test(ficha) && /Tentativa 2: 9\/10/.test(ficha) && /Liberou o par/.test(ficha));
+  await page.keyboard.press('Escape');
 
   // ---- Habilidades: turma x habilidade, alunos da habilidade e distratores.
   await page.goto('http://localhost:8082/#/habilidades');

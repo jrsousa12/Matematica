@@ -7,14 +7,15 @@ import { obterMeta } from '../db/seed.js';
 import { isoLocal, hoje } from '../util/datas.js';
 import { montarSnapshot2, SCHEMA_VERSION_2 } from './montador-2.js';
 import { montarLiberacao } from '../motor/liberacao.js';
+import { listarDesafios } from '../db/desafio-repo.js';
 import { lerVisual, visuaisLiberados } from '../db/preferencias.js';
 
 export const SCHEMA_VERSION = SCHEMA_VERSION_2;
 
 export async function gerarSnapshot() {
-  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja] = await Promise.all([
+  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja, desafios] = await Promise.all([
     obterMeta(), hab.obterMetaConteudo(), repo.obterPerfil(), hab.carregarEstado(), repo.listarSessoes(),
-    repo.listarBadges(), repo.obterExportLog(), repo.obterConfig('preferencias'), repo.obterConfig('loja')
+    repo.listarBadges(), repo.obterExportLog(), repo.obterConfig('preferencias'), repo.obterConfig('loja'), listarDesafios()
   ]);
   return montarSnapshot2({
     quando: isoLocal(),
@@ -29,7 +30,8 @@ export async function gerarSnapshot() {
     revisao: estado.fila,
     badges,
     log,
-    loja
+    loja,
+    desafios
   });
 }
 

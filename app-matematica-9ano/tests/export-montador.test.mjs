@@ -63,3 +63,11 @@ test('numérica guarda as 5 respostas mais dadas e junta o resto em "outras"', (
   const resumo = resumirRespostas(digitadas.map((d) => r('n1', d, d === '1', 'numerica')), 1);
   assert.deepEqual(resumo[0].escolhas, { 1: 3, 2: 2, 3: 1, 4: 1, 5: 1, outras: 2 });
 });
+
+test('desafios (P6c): entram no arquivo só quando existem, sem campos internos', () => {
+  assert.equal('desafios' in montarSnapshot2(base), false);
+  assert.equal('desafios' in montarSnapshot2({ ...base, desafios: [] }), false);
+  const d = { codigo: 'D-2345-6789', bimestre: 1, key: 'x', tentativas: [{ acertos: 8, total: 10, dia: '2027-03-10', extra: 1 }] };
+  const s = montarSnapshot2({ ...base, desafios: [d] });
+  assert.deepEqual(s.desafios, [{ codigo: 'D-2345-6789', bimestre: 1, tentativas: [{ acertos: 8, total: 10, dia: '2027-03-10' }] }]);
+});

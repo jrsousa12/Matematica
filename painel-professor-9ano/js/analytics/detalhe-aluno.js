@@ -4,6 +4,7 @@
 import { listaDoAluno } from './habilidades.js';
 import { visualDoAluno, nomeDoVisual } from './visuais.js';
 import { pistaRapidas } from './pistas.js';
+import { desafiosParaFicha } from '../planejar/desafios.js';
 
 // Badges do app 2027 (app-matematica-9ano/js/motor/gamification.js).
 export const NOMES_BADGES = {
@@ -34,6 +35,7 @@ export function montarDetalhe(item, calc, habilidades = []) {
     convertido: item.aluno.convertido_de === '1.0',
     progresso: item.progresso ?? {}, habilidades: listaDoAluno(item, habilidades), recentes, badges,
     liberadas: item.liberacao?.habilidades?.length ?? 0, visual: nomeDoVisual(visualDoAluno(item)),
+    desafios: desafiosParaFicha(item),
     totalSessoes: item.sessoes.length, totalRespostas: item.respostas.length,
     tempoMedio: tempos.length ? Math.round(tempos.reduce((a, b) => a + b, 0) / tempos.length) : null,
     pistaRapidas: pistaRapidas(item.respostas),

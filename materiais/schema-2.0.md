@@ -35,6 +35,9 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
   Desde o app 1.43.0 (17/12/2026, parte D do visual V6) também `visual`: `ceu`, `caderno` ou `arquipelago`, o visual em
   uso ao exportar. Campo opcional, sem mudar o `schema_version` (2.1): arquivo sem ele é "não informado" no painel.
   A troca de celular devolve o visual.
+- `desafios` (opcional, desde o app 2.12.0 e o painel 1.14.0; Desafio do bimestre): lista com um item por código `D-XXXX-XXXX`
+  que o aluno abriu: `codigo`, `bimestre` (1 a 4) e `tentativas` (até 3, cada uma com `acertos`, `total` maior que 0 e `dia`).
+  Sem mudar o `schema_version`: arquivo sem o campo vale e o painel mostra "Não fez". A troca de celular devolve os desafios.
 - `loja` (opcional, desde a versão 1.6.8 do app): `dicas`, `protecoes`, `temas` (comprados), `tema` (o do céu) e
   `compras` (`item`, `preco`, `em`). Serve só para a troca de celular; o painel ignora.
 

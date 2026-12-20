@@ -3,7 +3,7 @@
 import { ehObjeto, ehNumero, ehTexto, estruturaBasica, valoresBasicos } from './regras-comuns.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
-const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao'];
+const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao', 'desafios'];
 
 export const HABILIDADE = /^9[NAGME]\d+\.\d+$/;
 export const TIPOS_SESSAO = ['missao', 'desafio', 'treino', 'mini_simulado', 'simulado_codigo', 'diagnostica', 'ferias'];
@@ -62,12 +62,20 @@ function itemRevisao(x) {
     ETAPAS.includes(x.etapa) && ehTexto(x.proxima);
 }
 
+// Desafio do bimestre (P6c, opcional): até 3 tentativas, cada uma com acertos e total coerentes.
+function desafio(x) {
+  return ehObjeto(x) && /^D-[0-9A-Z]{4}-[0-9A-Z]{4}$/.test(String(x.codigo)) && [1, 2, 3, 4].includes(x.bimestre) &&
+    Array.isArray(x.tentativas) && x.tentativas.length <= 3 &&
+    x.tentativas.every((t) => ehObjeto(t) && contagemOk(t.acertos, t.total) && t.total > 0 && ehTexto(t.dia));
+}
+
 const CONFERENCIAS = [
   ['sessoes', sessao, 'Sessão', 'id, data, tipo, acertos e total'],
   ['respostas', resposta, 'Resposta', 'id, questão, habilidade, tipo, origem, resposta, correta e data'],
   ['dominio_habilidade', dominio, 'Domínio', 'habilidade, acertos, total, situação, medalha e últimas'],
   ['resumo_respostas', resumo, 'Resumo', 'questão, habilidade, vezes, acertos e escolhas'],
-  ['revisao', itemRevisao, 'Item de revisão', 'tipo, item, etapa e data']
+  ['revisao', itemRevisao, 'Item de revisão', 'tipo, item, etapa e data'],
+  ['desafios', desafio, 'Desafio', 'código D-, bimestre e até 3 tentativas com acertos, total e dia']
 ];
 
 export function valores2(s) {

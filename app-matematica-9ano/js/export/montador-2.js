@@ -20,10 +20,14 @@ function limpar(registro) {
   return resto;
 }
 
+// Desafio do bimestre (P6c, opcional): { codigo, bimestre, tentativas: [{ acertos, total, dia }] }.
+const limparDesafio = (d) => ({ codigo: d.codigo, bimestre: d.bimestre, tentativas: d.tentativas.map(({ acertos, total, dia }) => ({ acertos, total, dia })) });
+
 const escolher = (obj, campos) => Object.fromEntries(campos.map((c) => [c, obj[c] ?? null]));
 
 // dados: { quando, meta, perfil, progresso, liberacao, preferencias, sessoes, respostas,
 //          resumo, dominio, revisao, badges, log, loja }. Listas ausentes viram listas vazias.
+// desafios (P6c, opcional): lista de desafios do aluno; some do arquivo quando vazia.
 // loja (V6.7, opcional): estoque e temas comprados, para voltarem na troca de celular; o painel ignora.
 export function montarSnapshot2(dados) {
   const { quando, meta = {}, perfil, progresso, log = {} } = dados;
@@ -45,7 +49,8 @@ export function montarSnapshot2(dados) {
     revisao: lista('revisao'),
     badges: lista('badges').filter((b) => b.conquistada !== false),
     export_log: { ultima_exportacao: quando, total_exportacoes: (log.total_exportacoes || 0) + 1 },
-    ...(dados.loja ? { loja: dados.loja } : {})
+    ...(dados.loja ? { loja: dados.loja } : {}),
+    ...(dados.desafios?.length ? { desafios: dados.desafios.map(limparDesafio) } : {})
   };
 }
 

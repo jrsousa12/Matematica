@@ -49,7 +49,8 @@ export function paraBanco(s, habilidades = []) {
       codigos_liberacao: (s.liberacao?.codigos || []).map((codigo) => ({ codigo, em: quando })),
       preferencias: s.preferencias || {},
       diagnostica_feita: diagnostica,
-      ...(s.loja ? { loja: s.loja } : {})
+      ...(s.loja ? { loja: s.loja } : {}),
+      ...(s.desafios?.length ? { desafios: Object.fromEntries(s.desafios.map((d) => [d.codigo, d])) } : {})
     }
   };
 }
