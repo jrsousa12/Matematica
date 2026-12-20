@@ -109,6 +109,8 @@ try {
   const exportaram = turma.filter((s) => s.export_log.ultima_exportacao.slice(0, 10) >= '2026-03-15').length;
   const taxa = `${Math.round((exportaram / turma.length) * 100)}%`;
   confere('card Exportação da semana bate', cards[4] === taxa, `${cards[4]} esperado ${taxa}`);
+  const com7 = turma.filter((s) => s.badges.some((b) => ['streak_7', 'streak_14', 'streak_30', 'streak_60'].includes(b.id))).length;
+  confere('quadro Medalhas da turma: 4 colunas e contagem de Constância 7+ bate', (await page.$$('[data-medalha]')).length === 4 && (await page.textContent('[data-medalha="constancia7"]')) === String(com7), String(com7));
   confere('card Visual da turma: arquivos antigos ficam como não informado', cards[5] === '-' && /não informado \d+/.test(await page.textContent('#cards')), cards[5]);
   confere('card Pista de chute aparece com número e explicação', /Pista de chute\s*\d+/.test(await page.textContent('#cards')));
   confere('tabela tem 1 linha por aluno', (await page.$$('#tabela tbody tr')).length === turma.length);
