@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Trapézio retângulo com bases paralelas de 6 cm e 10 cm, altura de 5 cm e dois ângulos retos">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <polygon points="90,220 310,220 230,85 90,85" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <polyline points="90,198 112,198 112,220" fill="none" stroke="#1a1f36" stroke-width="2.5"/>
+  <polyline points="90,107 112,107 112,85" fill="none" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="160" y="72" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">6 cm</text>
+  <text x="200" y="246" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">10 cm</text>
+  <text x="74" y="158" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">5 cm</text>
+</svg>

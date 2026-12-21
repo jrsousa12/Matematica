@@ -1367,5 +1367,187 @@
         "regular": true
       }
     }
+  },
+  {
+    "id": "9G2.3_q083",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No triângulo ABC da figura, AH é a altura relativa à base BC e o ângulo B mede 50°. Qual é a medida do ângulo x (BAH)?",
+    "imagem": {
+      "descricao": "Triângulo ABC com altura AH perpendicular à base BC, ângulo B igual a 50° e ângulo BAH marcado com x.",
+      "arquivo": "9G2.3_q083.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "50°",
+      "130°",
+      "40°",
+      "90°"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Igualou x ao ângulo B em vez de descontar de 90°.",
+      "B": "Subtraiu 50° de 180°, esquecendo o ângulo reto em H.",
+      "D": "90° é o ângulo no vértice H, formado pela altura com a base."
+    },
+    "explicacao_acerto": "Correto! Como AH é altura, o triângulo AHB é retângulo em H. Logo, x = 90° − 50° = 40°.",
+    "explicacao_erro": "A resposta certa é 40°. No triângulo retângulo AHB: 90° + 50° + x = 180° → x = 40°.",
+    "conta": "90 - 50",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q084",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é a medida de cada ângulo interno x do pentágono regular mostrado na figura?",
+    "imagem": {
+      "descricao": "Pentágono regular com um de seus ângulos internos destacado com x.",
+      "arquivo": "9G2.3_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "108°",
+      "120°",
+      "72°",
+      "540°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "120° é o ângulo interno do hexágono regular, não do pentágono.",
+      "C": "72° é o ângulo externo do pentágono regular (360° ÷ 5).",
+      "D": "540° é a soma de todos os cinco ângulos internos."
+    },
+    "explicacao_acerto": "Correto! A soma dos ângulos internos é (5 − 2) × 180° = 540°. Dividindo por 5: 540° ÷ 5 = 108°.",
+    "explicacao_erro": "A resposta certa é 108°. Calcule (5 − 2) × 180° = 540° e divida por 5: 108°.",
+    "conta": "(5 - 2) × 180 ÷ 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q085",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um triângulo, a mediana é o segmento que liga um vértice ao:",
+    "alternativas": [
+      "pé da perpendicular traçada ao lado oposto",
+      "ponto médio do lado oposto",
+      "vértice vizinho",
+      "centro do ângulo reto"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Essa é a definição de altura, não de mediana.",
+      "C": "Ligar dois vértices forma um lado do triângulo.",
+      "D": "Nem todo triângulo tem ângulo reto."
+    },
+    "explicacao_acerto": "Correto! A mediana divide o lado oposto em duas partes de mesmo comprimento (ponto médio).",
+    "explicacao_erro": "A resposta certa é ponto médio do lado oposto. A mediana liga um vértice exatamente à metade do lado oposto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q086",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, a semirreta tracejada é a bissetriz de um ângulo de 84°. Qual é a medida de cada metade x?",
+    "imagem": {
+      "descricao": "Ângulo de 84 graus dividido ao meio por uma bissetriz tracejada formando dois ângulos iguais x.",
+      "arquivo": "9G2.3_q086.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "84°",
+      "44°",
+      "21°",
+      "42°"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Não dividiu o ângulo por 2.",
+      "B": "Erro de cálculo ao dividir 84 por 2.",
+      "C": "Dividiu o ângulo por 4 em vez de 2."
+    },
+    "explicacao_acerto": "Correto! A bissetriz divide um ângulo em duas partes congruentes: 84° ÷ 2 = 42°.",
+    "explicacao_erro": "A resposta certa é 42°. Divida 84° por 2.",
+    "conta": "84 ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q087",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a soma dos ângulos internos, em graus, de um hexágono (polígono de 6 lados)? Escreva apenas o número.",
+    "resposta": "720",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "540",
+        "motivo": "Calculou a soma do pentágono (5 lados) em vez do hexágono."
+      },
+      {
+        "resposta": "360",
+        "motivo": "Usou a soma dos ângulos externos em vez dos internos."
+      }
+    ],
+    "explicacao_acerto": "Correto! S = (6 − 2) × 180° = 4 × 180° = 720°.",
+    "explicacao_erro": "Use a fórmula S = (n − 2) × 180° com n = 6: 4 × 180° = 720°.",
+    "conta": "(6 - 2) × 180",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q088",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a medida, em graus, de cada ângulo externo de um hexágono regular? Escreva apenas o número.",
+    "resposta": "60",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "120",
+        "motivo": "Informou o ângulo interno (120°) em vez do externo (60°)."
+      },
+      {
+        "resposta": "360",
+        "motivo": "Informou a soma dos ângulos externos sem dividir por 6."
+      }
+    ],
+    "explicacao_acerto": "Correto! A soma dos ângulos externos é sempre 360°: 360° ÷ 6 = 60°.",
+    "explicacao_erro": "Divida 360° pelo número de lados: 360° ÷ 6 = 60°.",
+    "conta": "360 ÷ 6",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

@@ -1318,5 +1318,233 @@
         "diagonais": true
       }
     }
+  },
+  {
+    "id": "9G1.6_q081",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Como se classifica o triângulo mostrado na figura em relação aos ângulos e aos lados?",
+    "imagem": {
+      "descricao": "Triângulo com ângulos internos medindo 35°, 35° e 110°.",
+      "arquivo": "9G1.6_q081.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Acutângulo e isósceles",
+      "Retângulo e escaleno",
+      "Obtusângulo e escaleno",
+      "Obtusângulo e isósceles"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Ele possui um ângulo de 110° (maior que 90°), portanto é obtusângulo, não acutângulo.",
+      "B": "Não possui ângulo reto nem três lados diferentes.",
+      "C": "Dois ângulos são iguais (35°), logo dois lados também são iguais (isósceles)."
+    },
+    "explicacao_acerto": "Correto! Como tem um ângulo de 110° (> 90°), é obtusângulo; e como tem dois ângulos iguais (35°), é isósceles.",
+    "explicacao_erro": "A resposta certa é Obtusângulo e isósceles. Um ângulo obtuso (110°) e dois ângulos congruentes (35°) definem essa classificação.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q082",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual quadrilátero corresponde à figura apresentada, que tem lados opostos paralelos e iguais (8 cm e 5 cm) e ângulos agudos de 65°?",
+    "imagem": {
+      "descricao": "Paralelogramo com lados opostos de 8 cm e 5 cm e ângulos agudos opostos de 65°.",
+      "arquivo": "9G1.6_q082.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Losango",
+      "Retângulo",
+      "Paralelogramo",
+      "Trapézio"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O losango exige os quatro lados iguais, mas aqui medem 8 cm e 5 cm.",
+      "B": "O retângulo exige quatro ângulos retos (90°), mas aqui há ângulos de 65°.",
+      "D": "O trapézio tem apenas um par de lados paralelos, enquanto a figura tem dois."
+    },
+    "explicacao_acerto": "Correto! Dois pares de lados opostos paralelos e congruentes sem ângulos retos definem um paralelogramo.",
+    "explicacao_erro": "A resposta certa é Paralelogramo. Como os lados opostos são iguais (8 e 5 cm) e não há ângulos de 90°, trata-se de um paralelogramo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q083",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é a classificação exata do quadrilátero mostrado na figura, que possui um único par de lados paralelos (bases de 6 cm e 10 cm) e dois ângulos retos?",
+    "imagem": {
+      "descricao": "Trapézio retângulo com bases paralelas de 6 cm e 10 cm, altura de 5 cm e dois ângulos retos.",
+      "arquivo": "9G1.6_q083.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Trapézio retângulo",
+      "Trapézio isósceles",
+      "Retângulo",
+      "Trapézio escaleno"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "No trapézio isósceles os lados não paralelos são congruentes e não há ângulos retos.",
+      "C": "No retângulo os dois pares de lados opostos são paralelos e iguais.",
+      "D": "No trapézio escaleno não há ângulos retos."
+    },
+    "explicacao_acerto": "Correto! Um trapézio que possui um lado perpendicular às bases (formando dois ângulos de 90°) chama-se trapézio retângulo.",
+    "explicacao_erro": "A resposta certa é Trapézio retângulo. Apenas um par de lados paralelos define o trapézio, e os dois ângulos de 90° o classificam como retângulo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q084",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No losango da figura, os ângulos agudos opostos medem 70°. Qual é a medida, em graus, de cada ângulo obtuso x? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Losango com ângulos agudos opostos de 70° e ângulos obtusos opostos medindo x.",
+      "arquivo": "9G1.6_q084.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "110",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "220",
+        "motivo": "Calculou 360 − 140 = 220, mas esqueceu de dividir por 2."
+      },
+      {
+        "resposta": "20",
+        "motivo": "Subtraiu 70° de 90° em vez de 180°."
+      }
+    ],
+    "explicacao_acerto": "Correto! Em um losango, ângulos consecutivos somam 180°: x = 180° − 70° = 110°.",
+    "explicacao_erro": "Os ângulos consecutivos de um losango são suplementares: 180° − 70° = 110°.",
+    "conta": "180 - 70",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q085",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Três ângulos internos de um quadrilátero medem 80°, 95° e 110°. Qual é a medida, em graus, do quarto ângulo interno? Escreva apenas o número.",
+    "resposta": "75",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "285",
+        "motivo": "Somou os três ângulos conhecidos e esqueceu de subtrair de 360°."
+      },
+      {
+        "resposta": "85",
+        "motivo": "Erro de cálculo na subtração 360 − 285."
+      }
+    ],
+    "explicacao_acerto": "Correto! A soma dos ângulos internos de um quadrilátero é 360°: 360° − (80° + 95° + 110°) = 360° − 285° = 75°.",
+    "explicacao_erro": "Some os três ângulos (285°) e subtraia de 360°: 360° − 285° = 75°.",
+    "conta": "360 - (80 + 95 + 110)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q086",
+    "habilidade": "9G1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Todo retângulo é, ao mesmo tempo, um quadrado e um losango.",
+    "correta": false,
+    "explicacao_acerto": "Correto! É falso: um retângulo de lados vizinhos com medidas diferentes não é quadrado nem losango.",
+    "explicacao_erro": "É falso. O retângulo tem quatro ângulos retos, mas seus lados vizinhos podem ter medidas diferentes; só quando os quatro lados são iguais ele é um quadrado e um losango.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q087",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um triângulo que possui os três lados com medidas diferentes é classificado como:",
+    "alternativas": [
+      "Equilátero",
+      "Escaleno",
+      "Isósceles",
+      "Retângulo"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "No triângulo equilátero os três lados são iguais.",
+      "C": "No triângulo isósceles pelo menos dois lados são iguais.",
+      "D": "Retângulo classifica o triângulo pelos ângulos (um ângulo de 90°), não pelos lados."
+    },
+    "explicacao_acerto": "Correto! Triângulos com três lados de medidas distintas são chamados de escalenos.",
+    "explicacao_erro": "A resposta certa é Escaleno. Equilátero tem 3 lados iguais, isósceles tem 2 iguais e escaleno tem todos diferentes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q088",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em todo triângulo equilátero, cada um dos três ângulos internos mede exatamente:",
+    "alternativas": [
+      "60°",
+      "90°",
+      "45°",
+      "180°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "3 × 90° = 270°, o que ultrapassa a soma de 180°.",
+      "C": "3 × 45° = 135°, menor que 180°.",
+      "D": "180° é a soma dos três ângulos, e não o valor de cada um."
+    },
+    "explicacao_acerto": "Correto! Como os três ângulos são iguais e somam 180°, cada um mede 180° ÷ 3 = 60°.",
+    "explicacao_erro": "A resposta certa é 60°. Divida a soma 180° igualmente por 3.",
+    "conta": "180 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

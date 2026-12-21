@@ -1505,5 +1505,123 @@
         ]
       }
     }
+  },
+  {
+    "id": "9G2.4_q085",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No triângulo retângulo da figura, os catetos medem 6 m e 8 m. Qual é a medida da hipotenusa x?",
+    "imagem": {
+      "descricao": "Triângulo retângulo com catetos medindo 6 m e 8 m e hipotenusa x.",
+      "arquivo": "9G2.4_q085.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "14 m",
+      "12 m",
+      "10 m",
+      "9 m"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Apenas somou os catetos (6 + 8 = 14) sem aplicar Pitágoras.",
+      "B": "Erro de cálculo na raiz quadrada.",
+      "D": "9² = 81, e não 100."
+    },
+    "explicacao_acerto": "Correto! Por Pitágoras: x² = 6² + 8² = 36 + 64 = 100 → x = 10 m.",
+    "explicacao_erro": "A resposta certa é 10 m. Calcule 6² + 8² = 100 e tire a raiz quadrada.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.4_q086",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma escada de 13 m está apoiada em uma parede vertical, com seu pé a 5 m da base da parede, como mostra a figura. A que altura h a escada toca a parede?",
+    "imagem": {
+      "descricao": "Escada de 13 m apoiada em uma parede vertical a 5 m da base formando um triângulo retângulo de altura h.",
+      "arquivo": "9G2.4_q086.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "8 m",
+      "12 m",
+      "14 m",
+      "10 m"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Subtraiu 13 − 5 diretamente sem elevar ao quadrado.",
+      "C": "14 é maior que a própria escada (hipotenusa = 13 m).",
+      "D": "10² + 5² = 125, e não 169."
+    },
+    "explicacao_acerto": "Correto! h² + 5² = 13² → h² = 169 − 25 = 144 → h = 12 m.",
+    "explicacao_erro": "A resposta certa é 12 m. Faça h² = 13² − 5² = 169 − 25 = 144 e tire a raiz quadrada.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.4_q087",
+    "habilidade": "9G2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um triângulo retângulo, os catetos medem 3 cm e 4 cm. Qual é a medida da hipotenusa, em cm? Escreva apenas o número.",
+    "resposta": "5",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou os catetos (3 + 4 = 7) sem aplicar o teorema de Pitágoras."
+      },
+      {
+        "resposta": "25",
+        "motivo": "Calculou h² = 25, mas esqueceu de tirar a raiz quadrada."
+      }
+    ],
+    "explicacao_acerto": "Correto! h² = 3² + 4² = 9 + 16 = 25 → h = 5 cm.",
+    "explicacao_erro": "Aplique Pitágoras: 3² + 4² = 25, cuja raiz quadrada é 5 cm.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.4_q088",
+    "habilidade": "9G2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual dos trios de medidas abaixo representa os lados de um triângulo retângulo?",
+    "alternativas": [
+      "9 cm, 12 cm e 15 cm",
+      "4 cm, 5 cm e 6 cm",
+      "2 cm, 3 cm e 4 cm",
+      "5 cm, 6 cm e 8 cm"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "4² + 5² = 41 ≠ 36 (6²).",
+      "C": "2² + 3² = 13 ≠ 16 (4²).",
+      "D": "5² + 6² = 61 ≠ 64 (8²)."
+    },
+    "explicacao_acerto": "Correto! 9² + 12² = 81 + 144 = 225, que é igual a 15² (225).",
+    "explicacao_erro": "A resposta certa é 9 cm, 12 cm e 15 cm. Teste Pitágoras: apenas 9² + 12² = 15².",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

@@ -1412,5 +1412,126 @@
         "lados": 8
       }
     }
+  },
+  {
+    "id": "9G1.2_q085",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quantas arestas possui o prisma de base pentagonal mostrado na figura?",
+    "imagem": {
+      "descricao": "Prisma de base pentagonal com duas bases pentagonais e arestas ocultas tracejadas.",
+      "arquivo": "9G1.2_q085.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "15",
+      "10",
+      "7",
+      "12"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "10 é o número de vértices (2 × 5), e não de arestas.",
+      "C": "7 é o número de faces (5 laterais + 2 bases).",
+      "D": "12 é o número de arestas de um prisma quadrangular (3 × 4)."
+    },
+    "explicacao_acerto": "Correto! Em um prisma com base de n lados, há 3n arestas: 3 × 5 = 15 (5 em cima, 5 embaixo e 5 laterais).",
+    "explicacao_erro": "A resposta certa é 15. Conte 5 arestas na base superior, 5 na inferior e 5 verticais: 5 + 5 + 5 = 15.",
+    "conta": "3 × 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.2_q086",
+    "habilidade": "9G1.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quantos vértices possui uma pirâmide cuja base é um octógono (8 lados)? Escreva apenas o número.",
+    "resposta": "9",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Contou apenas os vértices da base, esquecendo o vértice do topo (ápice)."
+      },
+      {
+        "resposta": "16",
+        "motivo": "Calculou 2 × 8 (como se fosse um prisma octogonal)."
+      }
+    ],
+    "explicacao_acerto": "Correto! Uma pirâmide com base de n lados tem n + 1 vértices: 8 + 1 = 9.",
+    "explicacao_erro": "Some os 8 vértices da base com o único vértice do topo: 8 + 1 = 9.",
+    "conta": "8 + 1",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.2_q087",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um prisma possui exatamente 14 vértices. Qual é o polígono da base desse prisma?",
+    "alternativas": [
+      "Pentágono",
+      "Hexágono",
+      "Heptágono",
+      "Octógono"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O prisma pentagonal tem 10 vértices (2 × 5).",
+      "B": "O prisma hexagonal tem 12 vértices (2 × 6).",
+      "D": "O prisma octogonal tem 16 vértices (2 × 8)."
+    },
+    "explicacao_acerto": "Correto! Em um prisma, V = 2n. Se 2n = 14, então n = 7 lados (heptágono).",
+    "explicacao_erro": "A resposta certa é Heptágono. Divida o número de vértices por 2: 14 ÷ 2 = 7 lados.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.2_q088",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela indica os dois sólidos geométricos de uma atividade. Qual é a diferença entre o número de arestas do prisma hexagonal e o número de arestas da pirâmide quadrangular?",
+    "imagem": {
+      "descricao": "Tabela com duas linhas: Prisma hexagonal (6 lados na base) e Pirâmide quadrangular (4 lados na base).",
+      "arquivo": "9G1.2_q088.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "6",
+      "10",
+      "8",
+      "12"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Usou 12 − 6 em vez de 18 − 8.",
+      "C": "8 é apenas o número de arestas da pirâmide quadrangular.",
+      "D": "12 é o número de vértices do prisma hexagonal."
+    },
+    "explicacao_acerto": "Correto! O prisma hexagonal tem 3 × 6 = 18 arestas e a pirâmide quadrangular tem 2 × 4 = 8 arestas. Diferença: 18 − 8 = 10.",
+    "explicacao_erro": "A resposta certa é 10. Calcule 3 × 6 = 18 arestas para o prisma e 2 × 4 = 8 para a pirâmide; 18 − 8 = 10.",
+    "conta": "3 × 6 - 2 × 4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

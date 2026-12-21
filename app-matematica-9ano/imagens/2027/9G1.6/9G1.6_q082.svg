@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Paralelogramo com lados opostos medindo 8 cm e 5 cm e ângulos agudos opostos de 65°">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <polygon points="75,215 275,215 325,95 125,95" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <text x="175" y="242" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">8 cm</text>
+  <text x="225" y="82" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">8 cm</text>
+  <text x="86" y="155" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">5 cm</text>
+  <text x="314" y="155" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">5 cm</text>
+  <text x="115" y="198" font-family="sans-serif" font-size="14" fill="#c2410c">65°</text>
+  <text x="285" y="122" font-family="sans-serif" font-size="14" fill="#c2410c">65°</text>
+</svg>

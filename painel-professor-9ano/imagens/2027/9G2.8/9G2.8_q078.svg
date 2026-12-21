@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Plano cartesiano com segmento horizontal AB entre os pontos A(1, 2) e B(7, 2)">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="50.0" y1="30" x2="50.0" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="128.8" y1="30" x2="128.8" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="207.5" y1="30" x2="207.5" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="286.2" y1="30" x2="286.2" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="365.0" y1="30" x2="365.0" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="258.0" x2="365" y2="258.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="182.0" x2="365" y2="182.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="106.0" x2="365" y2="106.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="30.0" x2="365" y2="30.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="44" y1="258.0" x2="375" y2="258.0" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="375,253.0 384,258.0 375,263.0" fill="#1a1f36"/>
+  <line x1="50.0" y1="264" x2="50.0" y2="20" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="45.0,20 50.0,11 55.0,20" fill="#1a1f36"/>
+  <text x="387" y="263.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">x</text>
+  <text x="58.0" y="20" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">y</text>
+  <line x1="128.8" y1="254.0" x2="128.8" y2="262.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="128.8" y="277.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="207.5" y1="254.0" x2="207.5" y2="262.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="207.5" y="277.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <line x1="286.2" y1="254.0" x2="286.2" y2="262.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="286.2" y="277.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">6</text>
+  <line x1="365.0" y1="254.0" x2="365.0" y2="262.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="365.0" y="277.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">8</text>
+  <line x1="46.0" y1="182.0" x2="54.0" y2="182.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="41.0" y="187.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="46.0" y1="106.0" x2="54.0" y2="106.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="41.0" y="111.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <line x1="46.0" y1="30.0" x2="54.0" y2="30.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="41.0" y="35.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">6</text>
+  <line x1="89.4" y1="182.0" x2="325.6" y2="182.0" stroke="#2a52be" stroke-width="3"/>
+  <circle cx="89.4" cy="182.0" r="6" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <circle cx="325.6" cy="182.0" r="6" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="89.4" y="171.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">A(1, 2)</text>
+  <text x="325.6" y="171.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">B(7, 2)</text>
+</svg>

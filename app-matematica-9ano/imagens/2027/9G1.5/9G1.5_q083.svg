@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Triângulo com um ângulo interno de 45°, outro ângulo interno x e ângulo externo de 115° no terceiro vértice">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <polygon points="75,220 275,220 185,75" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="275" y1="220" x2="360" y2="220" stroke="#1a1f36" stroke-width="2.5"/>
+  <path d="M 105,220 A 30,30 0 0,0 91,195" fill="none" stroke="#2a52be" stroke-width="2.5"/>
+  <path d="M 255,188 A 34,34 0 0,1 309,220" fill="none" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="116" y="206" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">45°</text>
+  <text x="185" y="122" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">x</text>
+  <text x="315" y="196" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">115°</text>
+</svg>

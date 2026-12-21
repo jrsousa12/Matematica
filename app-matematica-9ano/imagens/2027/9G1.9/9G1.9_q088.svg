@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Hexágono regular ABCDEF com os lados opostos AB e ED destacados">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <polygon points="140,65 260,65 320,150 260,235 140,235 80,150" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="140" y1="65" x2="260" y2="65" stroke="#2a52be" stroke-width="4"/>
+  <line x1="140" y1="235" x2="260" y2="235" stroke="#2a52be" stroke-width="4"/>
+  <text x="132" y="56" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">A</text>
+  <text x="268" y="56" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">B</text>
+  <text x="332" y="155" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">C</text>
+  <text x="268" y="252" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">D</text>
+  <text x="132" y="252" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">E</text>
+  <text x="68" y="155" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">F</text>
+</svg>

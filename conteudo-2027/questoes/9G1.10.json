@@ -1355,5 +1355,181 @@
         "regular": false
       }
     }
+  },
+  {
+    "id": "9G1.10_q083",
+    "habilidade": "9G1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, as retas r e s são paralelas e cortadas pela transversal t. Qual é a medida do ângulo correspondente x?",
+    "imagem": {
+      "descricao": "Duas retas paralelas r e s cortadas por uma transversal t, com ângulo correspondente agudo superior de 65 graus e inferior x.",
+      "arquivo": "9G1.10_q083.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "115°",
+      "25°",
+      "130°",
+      "65°"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "115° é o suplemento de 65°, não o ângulo correspondente.",
+      "B": "25° é o complemento de 65° (90° − 65°).",
+      "C": "Dobrou o ângulo de 65°."
+    },
+    "explicacao_acerto": "Correto! Ângulos correspondentes em retas paralelas cortadas por transversal são iguais: x = 65°.",
+    "explicacao_erro": "A resposta certa é 65°. Ângulos correspondentes ocupam a mesma posição relativa e têm sempre a mesma medida.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.10_q084",
+    "habilidade": "9G1.10",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Duas retas paralelas são cortadas por uma transversal. Se um dos ângulos agudos mede 48°, quanto mede, em graus, um dos ângulos obtusos formados? Escreva apenas o número.",
+    "resposta": "132",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "42",
+        "motivo": "Subtraiu 48° de 90° em vez de 180°."
+      },
+      {
+        "resposta": "48",
+        "motivo": "Igualou o ângulo obtuso ao ângulo agudo."
+      }
+    ],
+    "explicacao_acerto": "Correto! Um ângulo agudo e um obtuso são suplementares: 180° − 48° = 132°.",
+    "explicacao_erro": "Subtraia 48° de 180°: 180° − 48° = 132°.",
+    "conta": "180 - 48",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.10_q085",
+    "habilidade": "9G1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, r e s são paralelas e os ângulos de 125° e y são colaterais internos. Qual é a medida de y?",
+    "imagem": {
+      "descricao": "Duas retas paralelas r e s cortadas por uma transversal, mostrando ângulos colaterais internos de 125 graus e y.",
+      "arquivo": "9G1.10_q085.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "55°",
+      "125°",
+      "65°",
+      "45°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Igualou y a 125°, mas colaterais internos somam 180°, não são iguais.",
+      "C": "Erro de cálculo ao subtrair 180° − 125°.",
+      "D": "Erro de cálculo na subtração."
+    },
+    "explicacao_acerto": "Correto! Ângulos colaterais internos são suplementares: y = 180° − 125° = 55°.",
+    "explicacao_erro": "A resposta certa é 55°. Ângulos colaterais internos somam 180°: 180° − 125° = 55°.",
+    "conta": "180 - 125",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.10_q086",
+    "habilidade": "9G1.10",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em duas retas paralelas cortadas por uma transversal, dois ângulos alternos externos medem 112° e x. Qual é o valor de x, em graus? Escreva apenas o número.",
+    "resposta": "112",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "68",
+        "motivo": "Calculou o suplemento (180 − 112) em vez de lembrar que alternos externos são iguais."
+      }
+    ],
+    "explicacao_acerto": "Correto! Ângulos alternos externos em retas paralelas são congruentes: x = 112°.",
+    "explicacao_erro": "Ângulos alternos externos têm a mesma medida: x = 112°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.10_q087",
+    "habilidade": "9G1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, r // s e os ângulos alternos internos medem (3x + 10°) e (5x − 30°). Qual é o valor de x?",
+    "imagem": {
+      "descricao": "Duas retas paralelas r e s cortadas por uma transversal, com ângulos alternos internos medindo 3x + 10° e 5x − 30°.",
+      "arquivo": "9G1.10_q087.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "10°",
+      "20°",
+      "25°",
+      "40°"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Fez 5x − 3x = 30 − 10 = 20 → x = 10, esquecendo de somar 30 + 10.",
+      "C": "Testou um valor incorreto: para x = 25, 3x + 10 = 85° e 5x − 30 = 95°.",
+      "D": "Achou 2x = 40°, mas esqueceu de dividir 40 por 2."
+    },
+    "explicacao_acerto": "Correto! Alternos internos são iguais: 5x − 30° = 3x + 10° → 2x = 40° → x = 20°.",
+    "explicacao_erro": "A resposta certa é 20°. Iguale os ângulos: 5x − 30 = 3x + 10 → 2x = 40 → x = 20°.",
+    "conta": "(30 + 10) ÷ (5 - 3)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.10_q088",
+    "habilidade": "9G1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quando duas retas paralelas são cortadas por uma transversal, dois ângulos alternos internos são sempre:",
+    "alternativas": [
+      "complementares (somam 90°)",
+      "suplementares (somam 180°)",
+      "congruentes (têm a mesma medida)",
+      "ambos retos (90°)"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Eles não precisam somar 90°.",
+      "B": "Suplementares são os colaterais internos, não os alternos internos.",
+      "D": "Só serão retos se a transversal for perpendicular às paralelas."
+    },
+    "explicacao_acerto": "Correto! Ângulos alternos internos formados por paralelas e uma transversal têm sempre a mesma medida.",
+    "explicacao_erro": "A resposta certa é congruentes (têm a mesma medida). Só os colaterais somam 180°.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

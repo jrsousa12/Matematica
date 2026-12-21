@@ -1553,5 +1553,158 @@
         ]
       }
     }
+  },
+  {
+    "id": "9G1.7_q084",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Os dois triângulos mostrados na figura são semelhantes. Qual é a medida do lado x no triângulo maior?",
+    "imagem": {
+      "descricao": "Dois triângulos semelhantes: o menor com lados 4, 6 e 8, e o maior com lados correspondentes 6, 9 e x.",
+      "arquivo": "9G1.7_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "10",
+      "11",
+      "16",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Somou 2 ao lado 8 (6 − 4 = 2) em vez de aplicar a razão de semelhança 1,5.",
+      "B": "Erro de cálculo ao aplicar a proporção.",
+      "C": "Dobrou o lado 8, mas a razão de semelhança é 6 ÷ 4 = 1,5, não 2."
+    },
+    "explicacao_acerto": "Correto! A razão de semelhança é 6 ÷ 4 = 1,5 (e 9 ÷ 6 = 1,5). Logo, x = 8 × 1,5 = 12.",
+    "explicacao_erro": "A resposta certa é 12. Monte a proporção: 4 ÷ 6 = 8 ÷ x → 4x = 48 → x = 12.",
+    "conta": "8 × 6 ÷ 4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q085",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Os dois retângulos da figura são semelhantes. Qual é a medida de x, em cm? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Dois retângulos semelhantes: o menor mede 3 cm por 5 cm e o maior mede 9 cm por x.",
+      "arquivo": "9G1.7_q085.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "15",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "11",
+        "motivo": "Somou 6 ao 5 (9 − 3 = 6) em vez de multiplicar pela razão 3."
+      },
+      {
+        "resposta": "10",
+        "motivo": "Dobrou o 5 em vez de triplicar."
+      }
+    ],
+    "explicacao_acerto": "Correto! O lado de 3 cm virou 9 cm (multiplicado por 3). Logo, x = 5 × 3 = 15 cm.",
+    "explicacao_erro": "A razão de semelhança é 9 ÷ 3 = 3. Multiplique 5 por 3 para obter x = 15 cm.",
+    "conta": "5 × 9 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q086",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Dois polígonos são semelhantes com razão de semelhança igual a 2. Se o perímetro do polígono menor é 18 cm, qual é o perímetro do maior?",
+    "alternativas": [
+      "20 cm",
+      "36 cm",
+      "72 cm",
+      "9 cm"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Somou 2 ao perímetro em vez de multiplicar por 2.",
+      "C": "Multiplicou por 2² = 4 (regra da área, não do perímetro).",
+      "D": "Dividiu o perímetro por 2 em vez de multiplicar."
+    },
+    "explicacao_acerto": "Correto! O perímetro varia na mesma razão dos lados: 18 × 2 = 36 cm.",
+    "explicacao_erro": "A resposta certa é 36 cm. Multiplique o perímetro menor pela razão de semelhança: 18 × 2 = 36 cm.",
+    "conta": "18 × 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q087",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Os dois triângulos mostrados na figura são semelhantes, com bases de 5 cm e 10 cm. Qual é a medida do ângulo α no triângulo maior?",
+    "imagem": {
+      "descricao": "Dois triângulos semelhantes com bases de 5 cm e 10 cm, ângulo de 68° no topo do menor e ângulo correspondente alfa no maior.",
+      "arquivo": "9G1.7_q087.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "136°",
+      "34°",
+      "68°",
+      "102°"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Dobrou o ângulo, mas em figuras semelhantes os ângulos correspondentes são iguais.",
+      "B": "Dividiu o ângulo por 2 indevidamente.",
+      "D": "Somou ou multiplicou o ângulo por 1,5."
+    },
+    "explicacao_acerto": "Correto! Em polígonos semelhantes, os lados são proporcionais, mas os ângulos correspondentes são sempre iguais: α = 68°.",
+    "explicacao_erro": "A resposta certa é 68°. Ampliar ou reduzir uma figura semelhante não altera seus ângulos correspondentes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q088",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para que dois retângulos sejam semelhantes, é necessário que:",
+    "alternativas": [
+      "seus lados correspondentes sejam proporcionais",
+      "tenham exatamente a mesma área",
+      "tenham exatamente o mesmo perímetro",
+      "tenham apenas um lado com a mesma medida"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Retângulos com mesma área podem ter proporções diferentes (ex.: 2 × 6 e 3 × 4).",
+      "C": "Retângulos com mesmo perímetro podem não ser semelhantes (ex.: 2 × 6 e 3 × 5).",
+      "D": "Ter apenas um lado igual não garante proporcionalidade entre os outros lados."
+    },
+    "explicacao_acerto": "Correto! Como todos os ângulos dos retângulos já são 90°, basta que os lados correspondentes sejam proporcionais.",
+    "explicacao_erro": "A resposta certa é seus lados correspondentes sejam proporcionais. Em polígonos semelhantes, os ângulos são iguais e os lados mantêm a mesma razão.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

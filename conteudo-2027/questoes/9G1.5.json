@@ -1356,5 +1356,186 @@
         ]
       }
     }
+  },
+  {
+    "id": "9G1.5_q083",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, um dos ângulos internos do triângulo mede 45° e o ângulo externo não adjacente ao ângulo x mede 115°. Qual é a medida de x?",
+    "imagem": {
+      "descricao": "Triângulo com ângulo interno de 45°, outro ângulo interno x e ângulo externo de 115° no terceiro vértice.",
+      "arquivo": "9G1.5_q083.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "65°",
+      "70°",
+      "115°",
+      "160°"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "65° é o ângulo interno suplementar ao externo de 115°, não o ângulo x.",
+      "C": "Igualou x ao ângulo externo sem descontar 45°.",
+      "D": "Somou 115° + 45° em vez de subtrair."
+    },
+    "explicacao_acerto": "Correto! Pelo teorema do ângulo externo, 45° + x = 115°, logo x = 115° − 45° = 70°.",
+    "explicacao_erro": "A resposta certa é 70°. O ângulo externo é igual à soma dos dois internos não adjacentes: x = 115° − 45° = 70°.",
+    "conta": "115 - 45",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q084",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a medida do ângulo indicado por '?' no triângulo da figura?",
+    "imagem": {
+      "descricao": "Triângulo com dois ângulos internos medindo 55° e 65° e o terceiro marcado com interrogação.",
+      "arquivo": "9G1.5_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "50°",
+      "70°",
+      "80°",
+      "60°"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "55° + 65° + 50° = 170°, e não 180°.",
+      "B": "55° + 65° + 70° = 190°, passando de 180°.",
+      "C": "55° + 65° + 80° = 200°, passando de 180°."
+    },
+    "explicacao_acerto": "Correto! A soma dos ângulos internos é 180°: 180° − (55° + 65°) = 180° − 120° = 60°.",
+    "explicacao_erro": "A resposta certa é 60°. Some os ângulos conhecidos (55° + 65° = 120°) e subtraia de 180°.",
+    "conta": "180 - (55 + 65)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q085",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No triângulo isósceles da figura, o ângulo diferente mede 50°. Qual é a medida, em graus, de cada um dos ângulos da base x? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Triângulo isósceles com ângulo do vértice de 50° e dois ângulos da base iguais a x.",
+      "arquivo": "9G1.5_q085.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "65",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "130",
+        "motivo": "Calculou 180 − 50 = 130, mas esqueceu de dividir por 2."
+      },
+      {
+        "resposta": "50",
+        "motivo": "Achou que os ângulos da base têm a mesma medida do ângulo do vértice."
+      }
+    ],
+    "explicacao_acerto": "Correto! Sobram 180° − 50° = 130° divididos igualmente entre os dois ângulos da base: 130° ÷ 2 = 65°.",
+    "explicacao_erro": "Subtraia 50° de 180° (130°) e divida por 2, pois os ângulos da base são congruentes: 65°.",
+    "conta": "(180 - 50) ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q086",
+    "habilidade": "9G1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um triângulo retângulo, um dos ângulos agudos mede 38°. Quanto mede, em graus, o outro ângulo agudo? Escreva apenas o número.",
+    "resposta": "52",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "142",
+        "motivo": "Subtraiu 38° de 180° esquecendo o ângulo reto de 90°."
+      },
+      {
+        "resposta": "62",
+        "motivo": "Erro de cálculo ao subtrair 90 − 38."
+      }
+    ],
+    "explicacao_acerto": "Correto! Como um ângulo já é 90°, os dois agudos somam 90°: 90° − 38° = 52°.",
+    "explicacao_erro": "Em um triângulo retângulo, os ângulos agudos somam 90°: 90° − 38° = 52°.",
+    "conta": "90 - 38",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q087",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Com qual dos conjuntos de três medidas abaixo é possível construir um triângulo?",
+    "alternativas": [
+      "5 cm, 7 cm e 10 cm",
+      "2 cm, 3 cm e 6 cm",
+      "4 cm, 4 cm e 9 cm",
+      "1 cm, 5 cm e 6 cm"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "2 + 3 = 5, que é menor que 6.",
+      "C": "4 + 4 = 8, que é menor que 9.",
+      "D": "1 + 5 = 6, igual ao maior lado (não fecha triângulo)."
+    },
+    "explicacao_acerto": "Correto! A soma dos dois menores lados é 5 + 7 = 12, que é maior que 10.",
+    "explicacao_erro": "A resposta certa é 5 cm, 7 cm e 10 cm. Para formar triângulo, a soma dos dois menores lados deve ser estritamente maior que o terceiro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.5_q088",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um triângulo ABC, o lado AB é o maior lado. Qual afirmação sobre seus ângulos internos é verdadeira?",
+    "alternativas": [
+      "O maior ângulo está no vértice A.",
+      "O maior ângulo está no vértice B.",
+      "O maior ângulo está no vértice C.",
+      "Todos os ângulos têm a mesma medida."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O ângulo A é oposto ao lado BC, não ao maior lado AB.",
+      "B": "O ângulo B é oposto ao lado AC, não ao maior lado AB.",
+      "D": "Isso só ocorre se os três lados forem iguais (triângulo equilátero)."
+    },
+    "explicacao_acerto": "Correto! Em qualquer triângulo, ao maior lado opõe-se o maior ângulo. O ângulo oposto a AB é C.",
+    "explicacao_erro": "A resposta certa é O maior ângulo está no vértice C. O maior ângulo fica sempre de frente para o maior lado.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

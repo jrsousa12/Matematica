@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Losango com ângulos agudos opostos de 70° e ângulos obtusos opostos medindo x">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <polygon points="200,50 320,150 200,250 80,150" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <text x="122" y="156" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">70°</text>
+  <text x="255" y="156" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">70°</text>
+  <text x="200" y="96" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#c2410c">x</text>
+  <text x="200" y="218" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#c2410c">x</text>
+</svg>

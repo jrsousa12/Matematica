@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Três retas paralelas cortadas por duas transversais determinando segmentos 4 e 6 à esquerda e 6 e x à direita">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="40" y1="65" x2="360" y2="65" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="40" y1="150" x2="360" y2="150" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="40" y1="240" x2="360" y2="240" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="120" y1="45" x2="150" y2="260" stroke="#2a52be" stroke-width="3"/>
+  <line x1="280" y1="45" x2="235" y2="260" stroke="#c2410c" stroke-width="3"/>
+  <text x="115" y="114" text-anchor="end" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">4</text>
+  <text x="128" y="200" text-anchor="end" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">6</text>
+  <text x="278" y="114" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">6</text>
+  <text x="262" y="200" font-family="sans-serif" font-size="16" font-weight="bold" fill="#c2410c">x</text>
+</svg>

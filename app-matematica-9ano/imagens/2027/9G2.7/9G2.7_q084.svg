@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pista circular de raio igual a 25 m">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <circle cx="200" cy="150" r="95" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="200" y1="150" x2="295" y2="150" stroke="#2a52be" stroke-width="3"/>
+  <circle cx="200" cy="150" r="5" fill="#1a1f36"/>
+  <text x="247" y="140" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">r = 25 m</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Circunferência de centro O com diâmetro AB e ponto C na semicircunferência formando o triângulo ABC">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <circle cx="200" cy="150" r="100" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="100" y1="150" x2="300" y2="150" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="100" y1="150" x2="166" y2="56" stroke="#2a52be" stroke-width="2.5"/>
+  <line x1="300" y1="150" x2="166" y2="56" stroke="#2a52be" stroke-width="2.5"/>
+  <circle cx="200" cy="150" r="5" fill="#1a1f36"/>
+  <text x="84" y="156" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">A</text>
+  <text x="314" y="156" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">B</text>
+  <text x="200" y="174" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">O</text>
+  <text x="160" y="44" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">C</text>
+</svg>

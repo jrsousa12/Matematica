@@ -1904,5 +1904,325 @@
         ]
       }
     }
+  },
+  {
+    "id": "9G2.8_q078",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, qual é a distância entre os pontos A(1, 2) e B(7, 2)? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Plano cartesiano com segmento horizontal AB entre os pontos A(1, 2) e B(7, 2).",
+      "arquivo": "9G2.8_q078.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "6",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Somou as coordenadas x (1 + 7) em vez de subtrair."
+      },
+      {
+        "resposta": "4",
+        "motivo": "Calculou a coordenada x do ponto médio (1 + 7) ÷ 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! Como o segmento é horizontal (y igual a 2), a distância é 7 − 1 = 6.",
+    "explicacao_erro": "Subtraia as coordenadas x: 7 − 1 = 6.",
+    "conta": "7 - 1",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q079",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é o ponto médio M do segmento PQ mostrado na figura, com P(2, 2) e Q(6, 6)?",
+    "imagem": {
+      "descricao": "Plano cartesiano com segmento PQ entre os pontos P(2, 2) e Q(6, 6).",
+      "arquivo": "9G2.8_q079.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "(3, 3)",
+      "(4, 4)",
+      "(8, 8)",
+      "(2, 2)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Calculou a média incorreta entre 2 e 6.",
+      "C": "Somou (2 + 6, 2 + 6) sem dividir por 2.",
+      "D": "Subtraíu (6 − 2) ÷ 2 em vez de somar e dividir por 2."
+    },
+    "explicacao_acerto": "Correto! M = ((2 + 6) ÷ 2, (2 + 6) ÷ 2) = (4, 4).",
+    "explicacao_erro": "A resposta certa é (4, 4). Tire a média de x e a média de y: (2 + 6) ÷ 2 = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q080",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância entre os pontos A(1, 1) e B(4, 5) no plano cartesiano da figura?",
+    "imagem": {
+      "descricao": "Plano cartesiano com segmento AB ligando os pontos A(1, 1) e B(4, 5).",
+      "arquivo": "9G2.8_q080.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "5",
+      "7",
+      "6",
+      "4"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Apenas somou as diferenças 3 + 4 = 7 sem aplicar Pitágoras.",
+      "C": "Erro de cálculo ao aplicar a fórmula da distância.",
+      "D": "Informou apenas a diferença em y (5 − 1 = 4)."
+    },
+    "explicacao_acerto": "Correto! Δx = 4 − 1 = 3 e Δy = 5 − 1 = 4. Por Pitágoras: d² = 3² + 4² = 25 → d = 5.",
+    "explicacao_erro": "A resposta certa é 5. Calcule a hipotenusa de catetos 3 e 4: d = 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q081",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, M(3, 2) é o ponto médio do segmento AB, com A(0, 0). Qual é a soma das coordenadas x + y da extremidade B? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Plano cartesiano com ponto inicial A(0, 0), ponto médio M(3, 2) e extremidade desconhecida B(x, y).",
+      "arquivo": "9G2.8_q081.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "10",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "Somou as coordenadas do ponto médio (3 + 2) em vez da extremidade B."
+      },
+      {
+        "resposta": "6",
+        "motivo": "Informou apenas a coordenada x de B."
+      }
+    ],
+    "explicacao_acerto": "Correto! Como M é o ponto médio de A(0, 0) e B(x, y), temos x = 2 × 3 = 6 e y = 2 × 2 = 4. Soma: 6 + 4 = 10.",
+    "explicacao_erro": "Dobre as coordenadas de M para achar B(6, 4). A soma é 6 + 4 = 10.",
+    "conta": "2 × 3 + 2 × 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q082",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância entre os pontos R(1, 2) e S(9, 8) mostrados na figura?",
+    "imagem": {
+      "descricao": "Plano cartesiano com pontos R(1, 2) e S(9, 8) ligados por um segmento.",
+      "arquivo": "9G2.8_q082.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "14",
+      "8",
+      "10",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Somou Δx + Δy (8 + 6 = 14) em vez de aplicar Pitágoras.",
+      "B": "Considerou apenas a diferença em x (9 − 1 = 8).",
+      "D": "Erro de cálculo ao extrair a raiz de 100."
+    },
+    "explicacao_acerto": "Correto! Δx = 8 e Δy = 6. Logo, d² = 8² + 6² = 64 + 36 = 100 → d = 10.",
+    "explicacao_erro": "A resposta certa é 10. Calcule d² = (9 − 1)² + (8 − 2)² = 100 → d = 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q083",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "De acordo com as coordenadas da tabela, qual é o ponto médio do segmento CD?",
+    "imagem": {
+      "descricao": "Tabela de coordenadas: ponto C(−2, 5) e ponto D(4, −1).",
+      "arquivo": "9G2.8_q083.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "(3, 3)",
+      "(1, 2)",
+      "(2, 4)",
+      "(−1, 2)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Subtraiu em vez de somar para calcular a média.",
+      "C": "Somou (−2 + 4, 5 − 1) e esqueceu de dividir por 2.",
+      "D": "Trocou o sinal da coordenada x do ponto médio."
+    },
+    "explicacao_acerto": "Correto! M = ((−2 + 4) ÷ 2, (5 − 1) ÷ 2) = (2 ÷ 2, 4 ÷ 2) = (1, 2).",
+    "explicacao_erro": "A resposta certa é (1, 2). Faça a média aritmética de cada coordenada.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q084",
+    "habilidade": "9G2.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O ponto médio do segmento que liga os pontos (0, 0) e (6, 8) é (3, 4).",
+    "correta": true,
+    "explicacao_acerto": "Correto! ((0 + 6) ÷ 2, (0 + 8) ÷ 2) = (3, 4).",
+    "explicacao_erro": "É verdadeiro. A metade de 6 é 3 e a metade de 8 é 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q085",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância entre os pontos (3, 1) e (3, 9)?",
+    "alternativas": [
+      "10",
+      "6",
+      "4",
+      "8"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Somou 1 + 9 em vez de subtrair.",
+      "B": "Subtraiu 9 − 3 usando x em vez de y.",
+      "C": "Dividiu a distância correta por 2."
+    },
+    "explicacao_acerto": "Correto! Como x é igual a 3 nos dois pontos, a distância vertical é 9 − 1 = 8.",
+    "explicacao_erro": "A resposta certa é 8. Subtraia as coordenadas y: 9 − 1 = 8.",
+    "conta": "9 - 1",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q086",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a distância do ponto (3, 4) até a origem (0, 0)?",
+    "alternativas": [
+      "5",
+      "7",
+      "12",
+      "1"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Somou 3 + 4 = 7 em vez de aplicar Pitágoras.",
+      "C": "Multiplicou 3 × 4 = 12.",
+      "D": "Subtraiu 4 − 3 = 1."
+    },
+    "explicacao_acerto": "Correto! d² = 3² + 4² = 9 + 16 = 25 → d = 5.",
+    "explicacao_erro": "A resposta certa é 5. Aplique Pitágoras com os catetos 3 e 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q087",
+    "habilidade": "9G2.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é a coordenada x do ponto médio do segmento que liga (−4, 3) e (10, 7)? Escreva apenas o número.",
+    "resposta": "3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Calculou (10 + 4) ÷ 2 ignorando o sinal negativo de −4."
+      },
+      {
+        "resposta": "6",
+        "motivo": "Somou −4 + 10 = 6 e esqueceu de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! x = (−4 + 10) ÷ 2 = 6 ÷ 2 = 3.",
+    "explicacao_erro": "Calcule a média das abscissas: (−4 + 10) ÷ 2 = 3.",
+    "conta": "(-4 + 10) ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.8_q088",
+    "habilidade": "9G2.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o ponto médio do segmento que liga (2, 4) e (8, 10)?",
+    "alternativas": [
+      "(6, 6)",
+      "(10, 14)",
+      "(5, 7)",
+      "(4, 5)"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Subtraiu as coordenadas (8 − 2, 10 − 4).",
+      "B": "Somou as coordenadas sem dividir por 2.",
+      "D": "Dividiu apenas um dos pontos por 2."
+    },
+    "explicacao_acerto": "Correto! M = ((2 + 8) ÷ 2, (4 + 10) ÷ 2) = (5, 7).",
+    "explicacao_erro": "A resposta certa é (5, 7). Tire a média de x e de y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

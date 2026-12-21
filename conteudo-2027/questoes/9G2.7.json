@@ -1338,5 +1338,237 @@
         ]
       }
     }
+  },
+  {
+    "id": "9G2.7_q081",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na circunferência da figura, AB é um diâmetro e C é um ponto sobre a semicircunferência. Qual é a medida do ângulo ACB?",
+    "imagem": {
+      "descricao": "Circunferência de centro O com diâmetro AB e ponto C na semicircunferência formando o triângulo ABC.",
+      "arquivo": "9G2.7_q081.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "45°",
+      "60°",
+      "180°",
+      "90°"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Dividiu o ângulo reto por 2.",
+      "B": "60° só ocorre em triângulos equiláteros.",
+      "C": "180° é o ângulo central raso AOB, e não o ângulo inscrito ACB."
+    },
+    "explicacao_acerto": "Correto! Todo ângulo inscrito que subtende um diâmetro (arco de 180°) mede metade disso: 180° ÷ 2 = 90°.",
+    "explicacao_erro": "A resposta certa é 90°. Um ângulo inscrito apoiado em uma semicircunferência é sempre reto (90°).",
+    "conta": "180 ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q082",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ângulo central mede 140°. Qual é a medida do ângulo inscrito x que enxerga o mesmo arco?",
+    "imagem": {
+      "descricao": "Circunferência com ângulo central de 140 graus e ângulo inscrito x subtendendo o mesmo arco.",
+      "arquivo": "9G2.7_q082.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "140°",
+      "40°",
+      "70°",
+      "280°"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "140° é o ângulo central, não o inscrito.",
+      "B": "Subtraiu 140° de 180° em vez de dividir por 2.",
+      "D": "Dobrou o ângulo central em vez de dividir por 2."
+    },
+    "explicacao_acerto": "Correto! O ângulo inscrito vale metade do ângulo central correspondente: 140° ÷ 2 = 70°.",
+    "explicacao_erro": "A resposta certa é 70°. Divida o ângulo central por 2: 140° ÷ 2 = 70°.",
+    "conta": "140 ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q083",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ângulo inscrito mede 45° e o ângulo central correspondente mede 3x. Qual é o valor de x, em graus? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Circunferência com ângulo inscrito de 45 graus e ângulo central 3x subtendendo o mesmo arco.",
+      "arquivo": "9G2.7_q083.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "30",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "90",
+        "motivo": "Encontrou corretamente 3x = 90°, mas esqueceu de dividir por 3."
+      },
+      {
+        "resposta": "15",
+        "motivo": "Igualou 3x a 45° sem dobrar o ângulo inscrito."
+      }
+    ],
+    "explicacao_acerto": "Correto! O ângulo central é o dobro do inscrito: 3x = 2 × 45° = 90° → x = 30°.",
+    "explicacao_erro": "Primeiro ache o ângulo central: 2 × 45° = 90°. Depois divida por 3: x = 30°.",
+    "conta": "2 × 45 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q084",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A pista circular da figura tem raio de 25 m. Qual é a distância máxima em linha reta entre dois pontos dessa pista (seu diâmetro)?",
+    "imagem": {
+      "descricao": "Pista circular de raio igual a 25 m.",
+      "arquivo": "9G2.7_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "50 m",
+      "25 m",
+      "12,5 m",
+      "75 m"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "25 m é apenas o raio (do centro até a borda).",
+      "C": "Dividiu o raio por 2 em vez de multiplicar por 2.",
+      "D": "Multiplicou o raio por 3 em vez de 2."
+    },
+    "explicacao_acerto": "Correto! A maior distância em linha reta é o diâmetro: 2 × 25 = 50 m.",
+    "explicacao_erro": "A resposta certa é 50 m. O diâmetro mede o dobro do raio: 2 × 25 = 50 m.",
+    "conta": "2 × 25",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q085",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um ângulo inscrito mede 30°. Qual é a medida do arco da circunferência correspondente a ele?",
+    "alternativas": [
+      "30°",
+      "60°",
+      "15°",
+      "150°"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Igualou o arco ao ângulo inscrito em vez de dobrar.",
+      "C": "Dividiu por 2 em vez de multiplicar por 2.",
+      "D": "Calculou o suplemento de 30°."
+    },
+    "explicacao_acerto": "Correto! A medida do arco é igual ao ângulo central, ou seja, o dobro do inscrito: 2 × 30° = 60°.",
+    "explicacao_erro": "A resposta certa é 60°. Multiplique o ângulo inscrito por 2.",
+    "conta": "2 × 30",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q086",
+    "habilidade": "9G2.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Dois ângulos inscritos diferentes que subtendem exatamente o mesmo arco de uma circunferência têm a mesma medida.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Ambos medem exatamente a metade do mesmo arco, logo são congruentes.",
+    "explicacao_erro": "É verdadeiro. Como o arco é o mesmo, sua metade tem sempre o mesmo valor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q087",
+    "habilidade": "9G2.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O arco completo de uma circunferência mede 360°. Quanto mede, em graus, um arco que corresponde a um terço da circunferência? Escreva apenas o número.",
+    "resposta": "120",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "Dividiu 360° por 2 em vez de 3."
+      },
+      {
+        "resposta": "90",
+        "motivo": "Dividiu 360° por 4 em vez de 3."
+      }
+    ],
+    "explicacao_acerto": "Correto! 360° ÷ 3 = 120°.",
+    "explicacao_erro": "Divida 360° por 3: 120°.",
+    "conta": "360 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.7_q088",
+    "habilidade": "9G2.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em uma circunferência, qual é a medida em graus do ângulo central de uma meia-volta?",
+    "alternativas": [
+      "180°",
+      "90°",
+      "360°",
+      "60°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "90° é um quarto de volta.",
+      "C": "360° é a volta completa.",
+      "D": "60° é um sexto de volta."
+    },
+    "explicacao_acerto": "Correto! Metade de 360° é 180°.",
+    "explicacao_erro": "A resposta certa é 180°. Divida a volta completa (360°) por 2.",
+    "conta": "360 ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

@@ -1373,5 +1373,235 @@
         ]
       }
     }
+  },
+  {
+    "id": "9G1.8_q081",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na circunferência de centro O mostrada na figura, como se classifica o segmento OC?",
+    "imagem": {
+      "descricao": "Circunferência de centro O com diâmetro AB, raio OC e corda DE tracejada que não passa pelo centro.",
+      "arquivo": "9G1.8_q081.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Diâmetro",
+      "Corda",
+      "Arco",
+      "Raio"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "O diâmetro vai de um ponto da circunferência até outro passando pelo centro, como AB.",
+      "B": "A corda liga dois pontos da circunferência, como DE, e não parte do centro.",
+      "C": "O arco é uma parte curva da circunferência, e não um segmento reto."
+    },
+    "explicacao_acerto": "Correto! Um segmento que liga o centro O a um ponto C da circunferência é um raio.",
+    "explicacao_erro": "A resposta certa é Raio. Todo segmento com uma extremidade no centro e outra na circunferência é chamado de raio.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q082",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A circunferência da figura tem diâmetro igual a 14 cm. Qual é a medida do seu raio?",
+    "imagem": {
+      "descricao": "Circunferência de centro O com diâmetro igual a 14 cm.",
+      "arquivo": "9G1.8_q082.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "28 cm",
+      "7 cm",
+      "14 cm",
+      "3,5 cm"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Dobrou o diâmetro em vez de dividir por 2.",
+      "C": "14 cm é o diâmetro inteiro, não o raio.",
+      "D": "Dividiu por 4 em vez de dividir por 2."
+    },
+    "explicacao_acerto": "Correto! O raio é sempre a metade do diâmetro: 14 ÷ 2 = 7 cm.",
+    "explicacao_erro": "A resposta certa é 7 cm. Divida o diâmetro por 2 para obter o raio: 14 ÷ 2 = 7 cm.",
+    "conta": "14 ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q083",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Uma circunferência tem raio igual a 9 cm. Qual é a medida do seu diâmetro, em cm? Escreva apenas o número.",
+    "resposta": "18",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "4,5",
+        "motivo": "Dividiu o raio por 2 em vez de multiplicar por 2."
+      },
+      {
+        "resposta": "27",
+        "motivo": "Multiplicou o raio por 3 em vez de 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! O diâmetro é o dobro do raio: 2 × 9 = 18 cm.",
+    "explicacao_erro": "Multiplique o raio por 2: 2 × 9 = 18 cm.",
+    "conta": "2 × 9",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q084",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na circunferência de centro O da figura, o ângulo inscrito APB mede 35°. Qual é a medida do ângulo central x (AOB), que subtende o mesmo arco AB?",
+    "imagem": {
+      "descricao": "Circunferência de centro O com ângulo inscrito APB de 35° e ângulo central AOB igual a x.",
+      "arquivo": "9G1.8_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "70°",
+      "35°",
+      "17,5°",
+      "105°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Igualou o ângulo central ao inscrito, mas o central é o dobro.",
+      "C": "Dividiu por 2 em vez de multiplicar por 2.",
+      "D": "Triplicou o ângulo inscrito em vez de dobrar."
+    },
+    "explicacao_acerto": "Correto! O ângulo central mede o dobro do ângulo inscrito que enxerga o mesmo arco: 2 × 35° = 70°.",
+    "explicacao_erro": "A resposta certa é 70°. Multiplique o ângulo inscrito por 2: 2 × 35° = 70°.",
+    "conta": "2 × 35",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q085",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ângulo central AOB mede 110°. Qual é a medida do ângulo inscrito y (APB) correspondente ao mesmo arco?",
+    "imagem": {
+      "descricao": "Circunferência de centro O com ângulo central AOB de 110° e ângulo inscrito APB igual a y.",
+      "arquivo": "9G1.8_q085.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "55°",
+      "110°",
+      "220°",
+      "70°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "110° é o ângulo central, não o inscrito.",
+      "C": "Dobrou o ângulo central em vez de dividir por 2.",
+      "D": "Calculou o suplemento de 110° (180° − 110°) em vez da metade."
+    },
+    "explicacao_acerto": "Correto! O ângulo inscrito vale a metade do ângulo central que subtende o mesmo arco: 110° ÷ 2 = 55°.",
+    "explicacao_erro": "A resposta certa é 55°. Divida o ângulo central por 2: 110° ÷ 2 = 55°.",
+    "conta": "110 ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q086",
+    "habilidade": "9G1.8",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Em uma circunferência, o comprimento de um arco correspondente a um ângulo central de 90° representa que porcentagem da circunferência inteira? Escreva apenas o número, sem o símbolo %.",
+    "resposta": "25",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "90",
+        "motivo": "Informou a medida em graus em vez da porcentagem de 360°."
+      },
+      {
+        "resposta": "50",
+        "motivo": "Usou 180° como referência da volta completa em vez de 360°."
+      }
+    ],
+    "explicacao_acerto": "Correto! 90° ÷ 360° = <span class=\"frac\"><span>1</span><span>4</span></span> = 25% da circunferência.",
+    "explicacao_erro": "Divida 90° por 360° e multiplique por 100: (90 ÷ 360) × 100 = 25%.",
+    "conta": "90 ÷ 360 × 100",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q087",
+    "habilidade": "9G1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o nome da maior corda possível em uma circunferência?",
+    "alternativas": [
+      "Raio",
+      "Arco",
+      "Diâmetro",
+      "Centro"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O raio mede metade do diâmetro e não é uma corda.",
+      "B": "O arco é uma parte da linha curva da circunferência.",
+      "D": "O centro é um ponto, não um segmento."
+    },
+    "explicacao_acerto": "Correto! A maior corda de uma circunferência sempre passa pelo centro e é chamada de diâmetro.",
+    "explicacao_erro": "A resposta certa é Diâmetro. Ele liga dois pontos da circunferência passando exatamente pelo centro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.8_q088",
+    "habilidade": "9G1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Todos os pontos que pertencem a uma circunferência estão exatamente à mesma distância do centro.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Essa distância constante entre o centro e qualquer ponto da circunferência é o raio.",
+    "explicacao_erro": "É verdadeiro. Por definição, a circunferência é o lugar geométrico dos pontos equidistantes do centro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

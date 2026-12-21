@@ -1268,5 +1268,323 @@
         ]
       }
     }
+  },
+  {
+    "id": "9G1.9_q078",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "As retas r e s representadas na figura mantêm sempre a mesma distância entre si e não se encontram. Elas são:",
+    "imagem": {
+      "descricao": "Duas retas horizontais r e s paralelas mantendo sempre a mesma distância d entre si.",
+      "arquivo": "9G1.9_q078.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Concorrentes",
+      "Perpendiculares",
+      "Paralelas",
+      "Coincidentes"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Retas concorrentes se cruzam em um ponto.",
+      "B": "Retas perpendiculares se cruzam formando 90°.",
+      "D": "Retas coincidentes ocupam exatamente a mesma posição."
+    },
+    "explicacao_acerto": "Correto! Retas no mesmo plano que não se cruzam e mantêm distância constante são paralelas.",
+    "explicacao_erro": "A resposta certa é Paralelas. Como r e s nunca se encontram e guardam a mesma distância d, são paralelas.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q079",
+    "habilidade": "9G1.9",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No retângulo ABCD da figura, quantos pares de lados opostos são paralelos? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Retângulo ABCD com os quatro ângulos retos marcados nos vértices.",
+      "arquivo": "9G1.9_q079.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "2",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Contou o total de lados em vez do número de pares de lados paralelos."
+      },
+      {
+        "resposta": "1",
+        "motivo": "Contou apenas o par horizontal (AB e CD), esquecendo o par vertical (AD e BC)."
+      }
+    ],
+    "explicacao_acerto": "Correto! Há 2 pares de lados paralelos: AB // CD e AD // BC.",
+    "explicacao_erro": "Conte os pares opostos: AB paralelo a CD (1º par) e AD paralelo a BC (2º par). Total: 2 pares.",
+    "conta": "4 ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q080",
+    "habilidade": "9G1.9",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "De acordo com a figura, as retas r e s são paralelas entre si.",
+    "imagem": {
+      "descricao": "Duas retas r e s que se cruzam formando um ângulo reto de 90 graus.",
+      "arquivo": "9G1.9_q080.svg",
+      "fonte": "gemini"
+    },
+    "correta": false,
+    "explicacao_acerto": "Correto! É falso: as retas se cruzam formando um ângulo reto, então são perpendiculares. Retas paralelas nunca se cruzam.",
+    "explicacao_erro": "É falso. As retas r e s se cruzam formando ângulo de 90° (símbolo do quadrado com ponto); retas paralelas nunca se cruzam.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q081",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "As retas u e v mostradas na figura se cruzam formando um ângulo de 55°. Como elas são classificadas?",
+    "imagem": {
+      "descricao": "Duas retas u e v que se cruzam formando um ângulo agudo de 55 graus.",
+      "arquivo": "9G1.9_q081.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Concorrentes oblíquas",
+      "Paralelas",
+      "Perpendiculares",
+      "Coincidentes"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Retas paralelas não se cruzam.",
+      "C": "Para serem perpendiculares, o ângulo entre elas precisaria ser 90°.",
+      "D": "Retas coincidentes têm todos os pontos em comum."
+    },
+    "explicacao_acerto": "Correto! Como se cruzam em um ponto com ângulo diferente de 90° (55°), são concorrentes oblíquas.",
+    "explicacao_erro": "A resposta certa é Concorrentes oblíquas. Elas se encontram em um ponto, mas não formam ângulo reto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q082",
+    "habilidade": "9G1.9",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quantos graus mede cada um dos quatro ângulos formados por duas retas perpendiculares? Escreva apenas o número.",
+    "resposta": "90",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "Informou a medida de um ângulo raso em vez de um ângulo reto."
+      },
+      {
+        "resposta": "45",
+        "motivo": "Dividiu o ângulo reto por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! Retas perpendiculares formam quatro ângulos retos iguais a 90° (4 × 90° = 360°).",
+    "explicacao_erro": "Divida a volta completa por 4: 360° ÷ 4 = 90°.",
+    "conta": "360 ÷ 4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q083",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se uma reta r é paralela a uma reta s, e s é paralela a uma reta t (r // s e s // t), qual é a relação entre r e t?",
+    "alternativas": [
+      "São perpendiculares",
+      "São concorrentes oblíquas",
+      "Sempre se cruzam em um ponto",
+      "São paralelas (ou coincidentes)"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Retas paralelas à mesma reta não formam 90° entre si.",
+      "B": "Todas têm a mesma inclinação, então não se cruzam obliquamente.",
+      "C": "Não podem se cruzar em um único ponto."
+    },
+    "explicacao_acerto": "Correto! Pela transitividade do paralelismo, se r // s e s // t, então r e t mantêm a mesma direção (são paralelas).",
+    "explicacao_erro": "A resposta certa é São paralelas (ou coincidentes). Retas paralelas a uma mesma reta também são paralelas entre si.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q084",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Os trilhos retos de uma ferrovia, vistos de cima em um trecho plano, representam um exemplo de segmentos:",
+    "alternativas": [
+      "perpendiculares",
+      "paralelos",
+      "concorrentes",
+      "oblíquos"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Se fossem perpendiculares, os trilhos se cruzariam em 90°.",
+      "C": "Os trilhos de uma mesma linha não se cruzam.",
+      "D": "Oblíquos significa que se cruzam em ângulo diferente de 90°."
+    },
+    "explicacao_acerto": "Correto! Os dois trilhos seguem lado a lado mantendo a mesma distância, representando segmentos paralelos.",
+    "explicacao_erro": "A resposta certa é paralelos. Dois trilhos retos lado a lado mantêm distância constante e não se encontram.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q085",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No croqui de bairro da figura, a Rua A e a Rua B são paralelas, a Rua C é perpendicular a ambas e a Av. D cruza Rua A e Rua B em diagonal. Qual par de vias forma ângulos retos?",
+    "imagem": {
+      "descricao": "Croqui de ruas: Rua A e Rua B paralelas, Rua C perpendicular a ambas e Av. D diagonal cruzando Rua A e Rua B.",
+      "arquivo": "9G1.9_q085.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Rua A e Rua B",
+      "Rua B e Rua C",
+      "Rua A e Av. D",
+      "Rua B e Av. D"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Rua A e Rua B são paralelas e não se cruzam.",
+      "C": "A Av. D cruza a Rua A em diagonal, formando ângulos diferentes de 90°.",
+      "D": "A Av. D cruza a Rua B em diagonal, sem formar ângulo reto."
+    },
+    "explicacao_acerto": "Correto! A Rua C é perpendicular à Rua A e à Rua B, formando ângulos de 90° com ambas.",
+    "explicacao_erro": "A resposta certa é Rua B e Rua C. Observe o símbolo de ângulo reto no cruzamento de Rua B com Rua C.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q086",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um plano, duas retas distintas que têm exatamente um ponto em comum são chamadas de:",
+    "alternativas": [
+      "paralelas",
+      "coincidentes",
+      "concorrentes",
+      "reversas"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Paralelas no plano não têm nenhum ponto em comum.",
+      "B": "Coincidentes têm infinitos pontos em comum.",
+      "D": "Reversas não pertencem ao mesmo plano."
+    },
+    "explicacao_acerto": "Correto! Duas retas coplanares que se cruzam em um único ponto são concorrentes.",
+    "explicacao_erro": "A resposta certa é concorrentes. Paralelas não se tocam; concorrentes cruzam-se em um único ponto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q087",
+    "habilidade": "9G1.9",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um trapézio comum (que não é paralelogramo), quantos pares de lados são paralelos? Escreva apenas o número.",
+    "resposta": "1",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Confundiu trapézio com paralelogramo."
+      },
+      {
+        "resposta": "0",
+        "motivo": "Esqueceu que as bases do trapézio são paralelas."
+      }
+    ],
+    "explicacao_acerto": "Correto! Um trapézio tem exatamente 1 par de lados paralelos (as suas duas bases).",
+    "explicacao_erro": "O trapézio possui apenas 1 par de lados paralelos: a base maior e a base menor.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.9_q088",
+    "habilidade": "9G1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "No hexágono regular ABCDEF mostrado na figura, os lados destacados AB e ED são:",
+    "imagem": {
+      "descricao": "Hexágono regular ABCDEF com os lados opostos AB e ED destacados.",
+      "arquivo": "9G1.9_q088.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "paralelos",
+      "perpendiculares",
+      "concorrentes no vértice C",
+      "concorrentes no vértice F"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Eles não formam 90° entre si.",
+      "C": "O vértice C pertence aos lados BC e CD, não a AB e ED.",
+      "D": "O vértice F pertence aos lados AF e EF, não a AB e ED."
+    },
+    "explicacao_acerto": "Correto! Em um hexágono regular, cada lado é paralelo ao seu lado oposto: AB // ED.",
+    "explicacao_erro": "A resposta certa é paralelos. Lados opostos de um hexágono regular mantêm sempre a mesma direção.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

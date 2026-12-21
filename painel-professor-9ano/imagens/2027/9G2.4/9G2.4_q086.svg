@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Escada de 13 m apoiada em uma parede vertical a 5 m da base formando um triângulo retângulo de altura h">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <polygon points="95,230 245,230 95,55" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <polyline points="95,208 117,208 117,230" fill="none" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="80" y="148" text-anchor="end" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2a52be">h</text>
+  <text x="170" y="256" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">5 m</text>
+  <text x="186" y="130" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">13 m</text>
+</svg>

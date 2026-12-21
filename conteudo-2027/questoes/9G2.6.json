@@ -1526,5 +1526,236 @@
         ]
       }
     }
+  },
+  {
+    "id": "9G2.6_q081",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, as três retas horizontais são paralelas. Aplicando o teorema de Tales, qual é o valor de x? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Três retas paralelas cortadas por duas transversais determinando segmentos 4 e 6 à esquerda e 6 e x à direita.",
+      "arquivo": "9G2.6_q081.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "9",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Somou 2 ao 6 (6 − 4 = 2) em vez de aplicar proporcionalidade."
+      },
+      {
+        "resposta": "4",
+        "motivo": "Inverteu a proporção."
+      }
+    ],
+    "explicacao_acerto": "Correto! Pela proporção: 4 ÷ 6 = 6 ÷ x → 4x = 36 → x = 9.",
+    "explicacao_erro": "Monte a proporção do teorema de Tales: 4 ÷ 6 = 6 ÷ x → x = 36 ÷ 4 = 9.",
+    "conta": "6 × 6 ÷ 4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q082",
+    "habilidade": "9G2.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A figura representa dois terrenos vizinhos entre ruas paralelas. Qual é a medida x da frente do terreno maior na rua da direita, em metros? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Dois terrenos vizinhos entre ruas paralelas com frentes de 10 m e 15 m de um lado e 12 m e x do outro.",
+      "arquivo": "9G2.6_q082.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "18",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "Somou 5 m ao 12 m em vez de manter a razão 1,5."
+      },
+      {
+        "resposta": "8",
+        "motivo": "Inverteu a proporção (10 × 12 ÷ 15)."
+      }
+    ],
+    "explicacao_acerto": "Correto! 10 ÷ 15 = 12 ÷ x → 10x = 180 → x = 18 m.",
+    "explicacao_erro": "Monte a proporção: 10 ÷ 15 = 12 ÷ x → x = (12 × 15) ÷ 10 = 18 m.",
+    "conta": "12 × 15 ÷ 10",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q083",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No triângulo da figura, o segmento interno é paralelo à base. Qual é o valor de x?",
+    "imagem": {
+      "descricao": "Triângulo com segmento paralelo à base dividindo o lado esquerdo em 3 e 6 e o lado direito em 4 e x.",
+      "arquivo": "9G2.6_q083.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "7",
+      "8",
+      "6",
+      "12"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Somou 3 ao 4 em vez de multiplicar pela razão 2.",
+      "C": "Copiou o valor do segmento inferior esquerdo.",
+      "D": "Somou 4 + 8 = 12 (todo o lado direito), e não apenas x."
+    },
+    "explicacao_acerto": "Correto! Como 6 é o dobro de 3, x deve ser o dobro de 4: x = 8.",
+    "explicacao_erro": "A resposta certa é 8. Pela proporção 3 ÷ 6 = 4 ÷ x, temos x = 8.",
+    "conta": "4 × 6 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q084",
+    "habilidade": "9G2.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, os segmentos determinados pelas três retas paralelas sobre as duas transversais são proporcionais entre si.",
+    "imagem": {
+      "descricao": "Três retas paralelas cortadas por duas transversais com segmentos 5 e 10 de um lado e 6 e 12 do outro.",
+      "arquivo": "9G2.6_q084.svg",
+      "fonte": "gemini"
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! A razão 5 ÷ 10 = 0,5 é exatamente igual à razão 6 ÷ 12 = 0,5.",
+    "explicacao_erro": "É verdadeiro. Conferindo as razões: 5 ÷ 10 = 6 ÷ 12 = 0,5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q085",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Três retas paralelas são cortadas por duas transversais. Se na primeira transversal os segmentos medem 2 cm e 4 cm, e na segunda o primeiro segmento mede 5 cm, quanto mede o segundo?",
+    "alternativas": [
+      "10 cm",
+      "7 cm",
+      "2,5 cm",
+      "8 cm"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Somou 2 ao 5 em vez de dobrar o 5.",
+      "C": "Dividiu 5 por 2 em vez de multiplicar por 2.",
+      "D": "Multiplicou 2 × 4 sem usar o 5."
+    },
+    "explicacao_acerto": "Correto! Como 4 é o dobro de 2, o segundo segmento também é o dobro de 5: 10 cm.",
+    "explicacao_erro": "A resposta certa é 10 cm. Monte 2 ÷ 4 = 5 ÷ x → x = 10 cm.",
+    "conta": "4 × 5 ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q086",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quando um feixe de retas paralelas é cortado por duas transversais, a razão entre segmentos correspondentes é sempre:",
+    "alternativas": [
+      "constante",
+      "igual a zero",
+      "igual à soma deles",
+      "diferente para cada par"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Segmentos positivos não têm razão nula.",
+      "C": "A razão é uma divisão, não uma soma.",
+      "D": "O teorema de Tales afirma exatamente que as razões são iguais."
+    },
+    "explicacao_acerto": "Correto! Pelo teorema de Tales, as razões entre segmentos correspondentes são sempre constantes (iguais).",
+    "explicacao_erro": "A resposta certa é constante. Segmentos determinados por paralelas em transversais são proporcionais.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q087",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na mesma hora do dia, uma estaca de 2 m projeta sombra de 3 m. Qual é a altura de uma árvore que projeta sombra de 12 m?",
+    "alternativas": [
+      "11 m",
+      "18 m",
+      "6 m",
+      "8 m"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Subtraiu 1 m da sombra em vez de usar proporcionalidade.",
+      "B": "Inverteu a razão (3 ÷ 2 × 12).",
+      "C": "Dividiu a sombra por 2 sem considerar os 3 m da estaca."
+    },
+    "explicacao_acerto": "Correto! A sombra da árvore é 4 vezes a da estaca (12 ÷ 3 = 4). Logo, a altura é 2 × 4 = 8 m.",
+    "explicacao_erro": "A resposta certa é 8 m. Monte 2 ÷ 3 = h ÷ 12 → h = (2 × 12) ÷ 3 = 8 m.",
+    "conta": "2 × 12 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.6_q088",
+    "habilidade": "9G2.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na proporção <span class=\"frac\"><span>3</span><span>6</span></span> = <span class=\"frac\"><span>5</span><span>x</span></span>, qual é o valor de x?",
+    "alternativas": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Somou 3 ao 5 em vez de multiplicar por 2.",
+      "B": "Erro de cálculo ao multiplicar cruzado.",
+      "D": "Usou 3 × 4 em vez de 2 × 5."
+    },
+    "explicacao_acerto": "Correto! Como 6 é o dobro de 3, x = 2 × 5 = 10.",
+    "explicacao_erro": "A resposta certa é 10. Multiplique cruzado: 3x = 30 → x = 10.",
+    "conta": "6 × 5 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

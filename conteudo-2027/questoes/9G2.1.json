@@ -1461,5 +1461,395 @@
         ]
       }
     }
+  },
+  {
+    "id": "9G2.1_q075",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na malha do bairro mostrada na figura, cada lado de quadrícula equivale a 100 m. Qual é a distância total percorrida, em metros, no trajeto azul de P até E? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Malha de bairro mostrando o trajeto de P até E com 3 quadras para leste e 2 quadras para norte, onde 1 quadrícula vale 100 m.",
+      "arquivo": "9G2.1_q075.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "500",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "Contou corretamente as 5 quadras, mas esqueceu de multiplicar por 100 m."
+      },
+      {
+        "resposta": "600",
+        "motivo": "Contou uma quadra a mais no percurso."
+      }
+    ],
+    "explicacao_acerto": "Correto! São 3 quadras para leste + 2 para norte = 5 quadras. Como cada uma vale 100 m: 5 × 100 = 500 m.",
+    "explicacao_erro": "Conte os lados de quadrícula ao longo do traço azul (3 + 2 = 5) e multiplique por 100 m: 500 m.",
+    "conta": "(3 + 2) × 100",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q076",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Seguindo o trajeto azul do ponto A até o ponto B na malha da figura, qual sequência de movimentos descreve exatamente o percurso?",
+    "imagem": {
+      "descricao": "Malha quadriculada com seta para norte mostrando o percurso do ponto A ao ponto B.",
+      "arquivo": "9G2.1_q076.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "2 Leste, 2 Norte, 2 Leste, 1 Norte",
+      "2 Oeste, 2 Norte, 2 Oeste, 1 Norte",
+      "2 Leste, 3 Norte, 2 Leste",
+      "3 Leste, 2 Norte, 1 Leste, 1 Norte"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Inverteu Leste por Oeste (o caminho vai para a direita no mapa).",
+      "C": "Juntou todo o deslocamento para o norte antes de virar para o leste pela segunda vez.",
+      "D": "O primeiro trecho horizontal tem 2 quadras, e não 3."
+    },
+    "explicacao_acerto": "Correto! Saindo de A: 2 quadras a Leste, 2 ao Norte, 2 a Leste e 1 ao Norte até chegar em B.",
+    "explicacao_erro": "A resposta certa é 2 Leste, 2 Norte, 2 Leste, 1 Norte. Siga trecho por trecho a partir de A respeitando a seta N.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q077",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "De acordo com a planta baixa mostrada na figura, qual cômodo fica exatamente ao sul da Sala?",
+    "imagem": {
+      "descricao": "Planta baixa simplificada com Sala a noroeste, Quarto a nordeste, Cozinha a sudoeste e Banheiro a sudeste.",
+      "arquivo": "9G2.1_q077.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Quarto",
+      "Cozinha",
+      "Banheiro",
+      "Nenhum cômodo"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O Quarto fica ao leste da Sala, não ao sul.",
+      "C": "O Banheiro fica ao sudeste da Sala (ao sul do Quarto).",
+      "D": "A Cozinha está logo abaixo da Sala, na direção sul."
+    },
+    "explicacao_acerto": "Correto! Com o Norte apontando para cima, o Sul é para baixo: logo abaixo da Sala fica a Cozinha.",
+    "explicacao_erro": "A resposta certa é Cozinha. Observe a seta N para cima; o cômodo diretamente ao sul (abaixo) da Sala é a Cozinha.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q078",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "No mapa cartesiano da figura, uma pessoa sai da Praça em (2, 2) para ir até o Museu em (6, 4). Qual deslocamento ela precisa fazer?",
+    "imagem": {
+      "descricao": "Mapa cartesiano com Praça em (2, 2) e Museu em (6, 4).",
+      "arquivo": "9G2.1_q078.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "2 unidades a Leste e 4 ao Norte",
+      "4 unidades a Oeste e 2 ao Sul",
+      "6 unidades a Leste e 4 ao Norte",
+      "4 unidades a Leste e 2 ao Norte"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Inverteu os deslocamentos em x (Leste) e y (Norte).",
+      "B": "Inverteu os sentidos (foi para esquerda e para baixo).",
+      "C": "Usou as coordenadas finais (6, 4) sem descontar o ponto de partida (2, 2)."
+    },
+    "explicacao_acerto": "Correto! Em x (Leste): 6 − 2 = 4. Em y (Norte): 4 − 2 = 2.",
+    "explicacao_erro": "A resposta certa é 4 unidades a Leste e 2 ao Norte. Subtraia as coordenadas: (6 − 2, 4 − 2) = (4, 2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q079",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na malha da figura, para ir em linha reta do ponto X até o ponto Y, qual deslocamento deve ser feito?",
+    "imagem": {
+      "descricao": "Malha quadriculada com ponto X indo diretamente 2 quadras para norte até Y.",
+      "arquivo": "9G2.1_q079.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "2 quadras para o Norte",
+      "2 quadras para o Sul",
+      "2 quadras para o Leste",
+      "2 quadras para o Oeste"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Sul aponta para baixo, mas Y está acima de X.",
+      "C": "Leste aponta para a direita.",
+      "D": "Oeste aponta para a esquerda."
+    },
+    "explicacao_acerto": "Correto! O segmento sobe exatamente 2 quadras na direção da seta N (Norte).",
+    "explicacao_erro": "A resposta certa é 2 quadras para o Norte. O ponto Y está duas quadrículas diretamente acima de X.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q080",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "No croqui de parque da figura, uma caminhada começa no portão P, vai 3 quadras para Leste até o lago L e depois 2 quadras para Norte. Em qual ponto ela termina?",
+    "imagem": {
+      "descricao": "Croqui de parque em malha quadriculada com portão P, lago L, mirante M e quadra Q.",
+      "arquivo": "9G2.1_q080.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "No portão P",
+      "No lago L",
+      "Na quadra Q",
+      "No mirante M"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "P é o ponto de partida.",
+      "B": "L é o ponto intermediário após 3 quadras para Leste.",
+      "C": "Q fica a sudeste do lago L, não ao norte."
+    },
+    "explicacao_acerto": "Correto! Saindo de L e subindo 2 quadras para o Norte, chegamos exatamente ao mirante M.",
+    "explicacao_erro": "A resposta certa é No mirante M. De P a L são 3 quadras a Leste; de L, subindo 2 ao Norte, chega-se a M.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q081",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pessoa caminha 3 quarteirões para o Leste e depois vira à esquerda. Para qual direção cardeal ela passou a caminhar?",
+    "alternativas": [
+      "Sul",
+      "Norte",
+      "Oeste",
+      "Leste"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Virando à direita a partir do Leste é que se vai para o Sul.",
+      "C": "Oeste é a direção oposta (meia-volta de 180°).",
+      "D": "Continuaria no Leste apenas se seguisse em frente."
+    },
+    "explicacao_acerto": "Correto! Quem está olhando para o Leste e gira 90° à esquerda passa a olhar para o Norte.",
+    "explicacao_erro": "A resposta certa é Norte. Imagine a rosa dos ventos: à esquerda do Leste (sentido anti-horário) está o Norte.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q082",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma planta de sala desenhada na escala 1 : 100 (1 cm no desenho = 100 cm reais), uma parede de 4 m aparece com quantos centímetros?",
+    "alternativas": [
+      "40 cm",
+      "0,4 cm",
+      "4 cm",
+      "400 cm"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Dividiu por 10 em vez de 100.",
+      "B": "Dividiu por 1000 em vez de 100.",
+      "D": "400 cm é o tamanho real da parede, não o do desenho."
+    },
+    "explicacao_acerto": "Correto! 4 m = 400 cm reais. Na escala 1 : 100, dividimos por 100: 400 ÷ 100 = 4 cm.",
+    "explicacao_erro": "A resposta certa é 4 cm. Converta 4 m para 400 cm e divida por 100.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q083",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No caminho azul da figura, saindo de A até B, a pessoa caminhou 3 quadras para Leste e 4 quadras para Sul.",
+    "imagem": {
+      "descricao": "Malha quadriculada com caminho de A para B indo 4 unidades para leste e 3 unidades para sul.",
+      "arquivo": "9G2.1_q083.svg",
+      "fonte": "gemini"
+    },
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! Na figura, o trajeto vai 4 quadras para Leste (e não 3) e 3 quadras para Sul (e não 4).",
+    "explicacao_erro": "É falso. Os números foram invertidos: o percurso real é 4 quadras para Leste e 3 para Sul.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q084",
+    "habilidade": "9G2.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Quem caminha 5 quarteirões para o Norte e depois 5 quarteirões para o Sul retorna exatamente ao ponto de partida.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Norte e Sul são direções opostas, então deslocamentos iguais se anulam.",
+    "explicacao_erro": "É verdadeiro. Avançar 5 e recuar 5 na mesma direção leva ao mesmo ponto inicial.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q085",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um robô parte da origem (0, 0) e anda 6 m para Leste, 4 m para Norte e 2 m para Oeste. Qual é a coordenada x (em metros) da sua posição final? Escreva apenas o número.",
+    "resposta": "4",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Somou os 2 m para Oeste em vez de subtrair."
+      },
+      {
+        "resposta": "12",
+        "motivo": "Somou todas as distâncias sem separar direções."
+      }
+    ],
+    "explicacao_acerto": "Correto! No eixo horizontal (Leste/Oeste): 6 − 2 = 4 m.",
+    "explicacao_erro": "Para achar x, considere apenas Leste (+6) e Oeste (−2): 6 − 2 = 4.",
+    "conta": "6 - 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q086",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em um estacionamento, um carro está voltado para o Norte e faz uma curva de 90° para a direita. Para qual direção ele ficou voltado?",
+    "alternativas": [
+      "Oeste",
+      "Sul",
+      "Leste",
+      "Norte"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Oeste fica 90° à esquerda do Norte.",
+      "B": "Sul fica a 180° do Norte.",
+      "D": "Continuaria no Norte se seguisse reto."
+    },
+    "explicacao_acerto": "Correto! Girando 90° à direita (sentido horário) a partir do Norte, chega-se ao Leste.",
+    "explicacao_erro": "A resposta certa é Leste. Na rosa dos ventos, a direita do Norte é sempre o Leste.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q087",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Vendo um dado comum ou um cubo de frente, qual é o formato bidimensional da vista frontal de um cubo?",
+    "alternativas": [
+      "Quadrado",
+      "Triângulo",
+      "Círculo",
+      "Hexágono"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Triângulos aparecem em vistas frontais de pirâmides ou cones.",
+      "C": "Círculos aparecem em vistas de esferas ou bases de cilindros.",
+      "D": "O hexágono aparece em vistas diagonais específicas, não na vista frontal."
+    },
+    "explicacao_acerto": "Correto! Todas as faces de um cubo são quadrados, então sua vista frontal é um quadrado.",
+    "explicacao_erro": "A resposta certa é Quadrado. Ao olhar um cubo exatamente de frente, enxerga-se apenas uma face quadrada.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.1_q088",
+    "habilidade": "9G2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um drone decola de um ponto A, voa 7 m para Leste e 3 m para Leste novamente. Quantos metros ele ficou distante de A? Escreva apenas o número.",
+    "resposta": "10",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Subtraiu 7 − 3 como se fossem direções opostas."
+      }
+    ],
+    "explicacao_acerto": "Correto! Como os dois deslocamentos foram no mesmo sentido (Leste), somamos: 7 + 3 = 10 m.",
+    "explicacao_erro": "Some os dois avanços na mesma direção: 7 + 3 = 10 m.",
+    "conta": "7 + 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

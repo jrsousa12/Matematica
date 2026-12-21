@@ -14312,7 +14312,7 @@ Obs.: ____________________
 
 ### 9G1.9: Retas paralelas, concorrentes e perpendiculares
 
-42 questões (22 fáceis, 11 médias, 9 difíceis), 1 lição(ões).
+53 questões (28 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.9_l01: Retas paralelas, concorrentes e perpendiculares
 
@@ -14699,9 +14699,102 @@ Obs.: ____________________
     - Erro: Reescreva na forma y = mx + n.
     - Obs.: ____________________
 
+- [ ] **9G1.9_q078** (múltipla escolha, fácil, fonte: ia) As retas r e s representadas na figura mantêm sempre a mesma distância entre si e não se encontram. Elas são:
+    - A) Concorrentes (por que está errada: Retas concorrentes se cruzam em um ponto.)
+    - B) Perpendiculares (por que está errada: Retas perpendiculares se cruzam formando 90°.)
+    - C) Paralelas  **(correta)**
+    - D) Coincidentes (por que está errada: Retas coincidentes ocupam exatamente a mesma posição.)
+    - Acerto: Correto! Retas no mesmo plano que não se cruzam e mantêm distância constante são paralelas.
+    - Erro: A resposta certa é Paralelas. Como r e s nunca se encontram e guardam a mesma distância d, são paralelas.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q079** (numérica, média, fonte: ia) No retângulo ABCD da figura, quantos pares de lados opostos são paralelos? Escreva apenas o número.
+    - Resposta: **2** (forma pedida: decimal)
+    - Erro previsto 4: Contou o total de lados em vez do número de pares de lados paralelos.
+    - Erro previsto 1: Contou apenas o par horizontal (AB e CD), esquecendo o par vertical (AD e BC).
+    - Acerto: Correto! Há 2 pares de lados paralelos: AB // CD e AD // BC.
+    - Erro: Conte os pares opostos: AB paralelo a CD (1º par) e AD paralelo a BC (2º par). Total: 2 pares.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q080** (verdadeiro ou falso, fácil, fonte: ia) De acordo com a figura, as retas r e s são paralelas entre si.
+    - Gabarito: **falso**
+    - Acerto: Correto! É falso: as retas se cruzam formando um ângulo reto, então são perpendiculares. Retas paralelas nunca se cruzam.
+    - Erro: É falso. As retas r e s se cruzam formando ângulo de 90° (símbolo do quadrado com ponto); retas paralelas nunca se cruzam.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q081** (múltipla escolha, média, fonte: ia) As retas u e v mostradas na figura se cruzam formando um ângulo de 55°. Como elas são classificadas?
+    - A) Concorrentes oblíquas  **(correta)**
+    - B) Paralelas (por que está errada: Retas paralelas não se cruzam.)
+    - C) Perpendiculares (por que está errada: Para serem perpendiculares, o ângulo entre elas precisaria ser 90°.)
+    - D) Coincidentes (por que está errada: Retas coincidentes têm todos os pontos em comum.)
+    - Acerto: Correto! Como se cruzam em um ponto com ângulo diferente de 90° (55°), são concorrentes oblíquas.
+    - Erro: A resposta certa é Concorrentes oblíquas. Elas se encontram em um ponto, mas não formam ângulo reto.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q082** (numérica, fácil, fonte: ia) Quantos graus mede cada um dos quatro ângulos formados por duas retas perpendiculares? Escreva apenas o número.
+    - Resposta: **90** (forma pedida: decimal)
+    - Erro previsto 180: Informou a medida de um ângulo raso em vez de um ângulo reto.
+    - Erro previsto 45: Dividiu o ângulo reto por 2.
+    - Acerto: Correto! Retas perpendiculares formam quatro ângulos retos iguais a 90° (4 × 90° = 360°).
+    - Erro: Divida a volta completa por 4: 360° ÷ 4 = 90°.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q083** (múltipla escolha, fácil, fonte: ia) Se uma reta r é paralela a uma reta s, e s é paralela a uma reta t (r // s e s // t), qual é a relação entre r e t?
+    - A) São perpendiculares (por que está errada: Retas paralelas à mesma reta não formam 90° entre si.)
+    - B) São concorrentes oblíquas (por que está errada: Todas têm a mesma inclinação, então não se cruzam obliquamente.)
+    - C) Sempre se cruzam em um ponto (por que está errada: Não podem se cruzar em um único ponto.)
+    - D) São paralelas (ou coincidentes)  **(correta)**
+    - Acerto: Correto! Pela transitividade do paralelismo, se r // s e s // t, então r e t mantêm a mesma direção (são paralelas).
+    - Erro: A resposta certa é São paralelas (ou coincidentes). Retas paralelas a uma mesma reta também são paralelas entre si.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q084** (múltipla escolha, média, contextualizada, fonte: ia) Os trilhos retos de uma ferrovia, vistos de cima em um trecho plano, representam um exemplo de segmentos:
+    - A) perpendiculares (por que está errada: Se fossem perpendiculares, os trilhos se cruzariam em 90°.)
+    - B) paralelos  **(correta)**
+    - C) concorrentes (por que está errada: Os trilhos de uma mesma linha não se cruzam.)
+    - D) oblíquos (por que está errada: Oblíquos significa que se cruzam em ângulo diferente de 90°.)
+    - Acerto: Correto! Os dois trilhos seguem lado a lado mantendo a mesma distância, representando segmentos paralelos.
+    - Erro: A resposta certa é paralelos. Dois trilhos retos lado a lado mantêm distância constante e não se encontram.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q085** (múltipla escolha, difícil, contextualizada, fonte: ia) No croqui de bairro da figura, a Rua A e a Rua B são paralelas, a Rua C é perpendicular a ambas e a Av. D cruza Rua A e Rua B em diagonal. Qual par de vias forma ângulos retos?
+    - A) Rua A e Rua B (por que está errada: Rua A e Rua B são paralelas e não se cruzam.)
+    - B) Rua B e Rua C  **(correta)**
+    - C) Rua A e Av. D (por que está errada: A Av. D cruza a Rua A em diagonal, formando ângulos diferentes de 90°.)
+    - D) Rua B e Av. D (por que está errada: A Av. D cruza a Rua B em diagonal, sem formar ângulo reto.)
+    - Acerto: Correto! A Rua C é perpendicular à Rua A e à Rua B, formando ângulos de 90° com ambas.
+    - Erro: A resposta certa é Rua B e Rua C. Observe o símbolo de ângulo reto no cruzamento de Rua B com Rua C.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q086** (múltipla escolha, fácil, fonte: ia) Em um plano, duas retas distintas que têm exatamente um ponto em comum são chamadas de:
+    - A) paralelas (por que está errada: Paralelas no plano não têm nenhum ponto em comum.)
+    - B) coincidentes (por que está errada: Coincidentes têm infinitos pontos em comum.)
+    - C) concorrentes  **(correta)**
+    - D) reversas (por que está errada: Reversas não pertencem ao mesmo plano.)
+    - Acerto: Correto! Duas retas coplanares que se cruzam em um único ponto são concorrentes.
+    - Erro: A resposta certa é concorrentes. Paralelas não se tocam; concorrentes cruzam-se em um único ponto.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q087** (numérica, fácil, fonte: ia) Em um trapézio comum (que não é paralelogramo), quantos pares de lados são paralelos? Escreva apenas o número.
+    - Resposta: **1** (forma pedida: decimal)
+    - Erro previsto 2: Confundiu trapézio com paralelogramo.
+    - Erro previsto 0: Esqueceu que as bases do trapézio são paralelas.
+    - Acerto: Correto! Um trapézio tem exatamente 1 par de lados paralelos (as suas duas bases).
+    - Erro: O trapézio possui apenas 1 par de lados paralelos: a base maior e a base menor.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q088** (múltipla escolha, difícil, fonte: ia) No hexágono regular ABCDEF mostrado na figura, os lados destacados AB e ED são:
+    - A) paralelos  **(correta)**
+    - B) perpendiculares (por que está errada: Eles não formam 90° entre si.)
+    - C) concorrentes no vértice C (por que está errada: O vértice C pertence aos lados BC e CD, não a AB e ED.)
+    - D) concorrentes no vértice F (por que está errada: O vértice F pertence aos lados AF e EF, não a AB e ED.)
+    - Acerto: Correto! Em um hexágono regular, cada lado é paralelo ao seu lado oposto: AB // ED.
+    - Erro: A resposta certa é paralelos. Lados opostos de um hexágono regular mantêm sempre a mesma direção.
+    - Obs.: ____________________
+
 ### 9G1.10: Ângulos entre paralelas e transversal
 
-47 questões (23 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+53 questões (27 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.10_l01: Ângulos entre retas paralelas e transversal
 
@@ -15129,9 +15222,60 @@ Obs.: ____________________
     - Erro: Cada par lateral é colateral interno.
     - Obs.: ____________________
 
+- [ ] **9G1.10_q083** (múltipla escolha, fácil, fonte: ia) Na figura, as retas r e s são paralelas e cortadas pela transversal t. Qual é a medida do ângulo correspondente x?
+    - A) 115° (por que está errada: 115° é o suplemento de 65°, não o ângulo correspondente.)
+    - B) 25° (por que está errada: 25° é o complemento de 65° (90° − 65°).)
+    - C) 130° (por que está errada: Dobrou o ângulo de 65°.)
+    - D) 65°  **(correta)**
+    - Acerto: Correto! Ângulos correspondentes em retas paralelas cortadas por transversal são iguais: x = 65°.
+    - Erro: A resposta certa é 65°. Ângulos correspondentes ocupam a mesma posição relativa e têm sempre a mesma medida.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q084** (numérica, fácil, fonte: ia) Duas retas paralelas são cortadas por uma transversal. Se um dos ângulos agudos mede 48°, quanto mede, em graus, um dos ângulos obtusos formados? Escreva apenas o número.
+    - Resposta: **132** (forma pedida: decimal)
+    - Erro previsto 42: Subtraiu 48° de 90° em vez de 180°.
+    - Erro previsto 48: Igualou o ângulo obtuso ao ângulo agudo.
+    - Acerto: Correto! Um ângulo agudo e um obtuso são suplementares: 180° − 48° = 132°.
+    - Erro: Subtraia 48° de 180°: 180° − 48° = 132°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q085** (múltipla escolha, média, fonte: ia) Na figura, r e s são paralelas e os ângulos de 125° e y são colaterais internos. Qual é a medida de y?
+    - A) 55°  **(correta)**
+    - B) 125° (por que está errada: Igualou y a 125°, mas colaterais internos somam 180°, não são iguais.)
+    - C) 65° (por que está errada: Erro de cálculo ao subtrair 180° − 125°.)
+    - D) 45° (por que está errada: Erro de cálculo na subtração.)
+    - Acerto: Correto! Ângulos colaterais internos são suplementares: y = 180° − 125° = 55°.
+    - Erro: A resposta certa é 55°. Ângulos colaterais internos somam 180°: 180° − 125° = 55°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q086** (numérica, fácil, fonte: ia) Em duas retas paralelas cortadas por uma transversal, dois ângulos alternos externos medem 112° e x. Qual é o valor de x, em graus? Escreva apenas o número.
+    - Resposta: **112** (forma pedida: decimal)
+    - Erro previsto 68: Calculou o suplemento (180 − 112) em vez de lembrar que alternos externos são iguais.
+    - Acerto: Correto! Ângulos alternos externos em retas paralelas são congruentes: x = 112°.
+    - Erro: Ângulos alternos externos têm a mesma medida: x = 112°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q087** (múltipla escolha, difícil, fonte: ia) Na figura, r // s e os ângulos alternos internos medem (3x + 10°) e (5x − 30°). Qual é o valor de x?
+    - A) 10° (por que está errada: Fez 5x − 3x = 30 − 10 = 20 → x = 10, esquecendo de somar 30 + 10.)
+    - B) 20°  **(correta)**
+    - C) 25° (por que está errada: Testou um valor incorreto: para x = 25, 3x + 10 = 85° e 5x − 30 = 95°.)
+    - D) 40° (por que está errada: Achou 2x = 40°, mas esqueceu de dividir 40 por 2.)
+    - Acerto: Correto! Alternos internos são iguais: 5x − 30° = 3x + 10° → 2x = 40° → x = 20°.
+    - Erro: A resposta certa é 20°. Iguale os ângulos: 5x − 30 = 3x + 10 → 2x = 40 → x = 20°.
+    - Obs.: ____________________
+
+- [ ] **9G1.10_q088** (múltipla escolha, fácil, fonte: ia) Quando duas retas paralelas são cortadas por uma transversal, dois ângulos alternos internos são sempre:
+    - A) complementares (somam 90°) (por que está errada: Eles não precisam somar 90°.)
+    - B) suplementares (somam 180°) (por que está errada: Suplementares são os colaterais internos, não os alternos internos.)
+    - C) congruentes (têm a mesma medida)  **(correta)**
+    - D) ambos retos (90°) (por que está errada: Só serão retos se a transversal for perpendicular às paralelas.)
+    - Acerto: Correto! Ângulos alternos internos formados por paralelas e uma transversal têm sempre a mesma medida.
+    - Erro: A resposta certa é congruentes (têm a mesma medida). Só os colaterais somam 180°.
+    - Obs.: ____________________
+
 ### 9G1.5: Propriedades do triângulo (soma dos ângulos, existência)
 
-47 questões (24 fáceis, 13 médias, 10 difíceis), 1 lição(ões).
+53 questões (28 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.5_l01: Propriedades do triângulo
 
@@ -15555,9 +15699,61 @@ Obs.: ____________________
     - Erro: A resposta correta é 110° (Cada ângulo da base = 70°; metade = 35°; ângulo entre bissetrizes = 180° − (35° + 35°) = 110°).
     - Obs.: ____________________
 
+- [ ] **9G1.5_q083** (múltipla escolha, difícil, fonte: ia) Na figura, um dos ângulos internos do triângulo mede 45° e o ângulo externo não adjacente ao ângulo x mede 115°. Qual é a medida de x?
+    - A) 65° (por que está errada: 65° é o ângulo interno suplementar ao externo de 115°, não o ângulo x.)
+    - B) 70°  **(correta)**
+    - C) 115° (por que está errada: Igualou x ao ângulo externo sem descontar 45°.)
+    - D) 160° (por que está errada: Somou 115° + 45° em vez de subtrair.)
+    - Acerto: Correto! Pelo teorema do ângulo externo, 45° + x = 115°, logo x = 115° − 45° = 70°.
+    - Erro: A resposta certa é 70°. O ângulo externo é igual à soma dos dois internos não adjacentes: x = 115° − 45° = 70°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q084** (múltipla escolha, fácil, fonte: ia) Qual é a medida do ângulo indicado por '?' no triângulo da figura?
+    - A) 50° (por que está errada: 55° + 65° + 50° = 170°, e não 180°.)
+    - B) 70° (por que está errada: 55° + 65° + 70° = 190°, passando de 180°.)
+    - C) 80° (por que está errada: 55° + 65° + 80° = 200°, passando de 180°.)
+    - D) 60°  **(correta)**
+    - Acerto: Correto! A soma dos ângulos internos é 180°: 180° − (55° + 65°) = 180° − 120° = 60°.
+    - Erro: A resposta certa é 60°. Some os ângulos conhecidos (55° + 65° = 120°) e subtraia de 180°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q085** (numérica, média, fonte: ia) No triângulo isósceles da figura, o ângulo diferente mede 50°. Qual é a medida, em graus, de cada um dos ângulos da base x? Escreva apenas o número.
+    - Resposta: **65** (forma pedida: decimal)
+    - Erro previsto 130: Calculou 180 − 50 = 130, mas esqueceu de dividir por 2.
+    - Erro previsto 50: Achou que os ângulos da base têm a mesma medida do ângulo do vértice.
+    - Acerto: Correto! Sobram 180° − 50° = 130° divididos igualmente entre os dois ângulos da base: 130° ÷ 2 = 65°.
+    - Erro: Subtraia 50° de 180° (130°) e divida por 2, pois os ângulos da base são congruentes: 65°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q086** (numérica, fácil, fonte: ia) Em um triângulo retângulo, um dos ângulos agudos mede 38°. Quanto mede, em graus, o outro ângulo agudo? Escreva apenas o número.
+    - Resposta: **52** (forma pedida: decimal)
+    - Erro previsto 142: Subtraiu 38° de 180° esquecendo o ângulo reto de 90°.
+    - Erro previsto 62: Erro de cálculo ao subtrair 90 − 38.
+    - Acerto: Correto! Como um ângulo já é 90°, os dois agudos somam 90°: 90° − 38° = 52°.
+    - Erro: Em um triângulo retângulo, os ângulos agudos somam 90°: 90° − 38° = 52°.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q087** (múltipla escolha, fácil, fonte: ia) Com qual dos conjuntos de três medidas abaixo é possível construir um triângulo?
+    - A) 5 cm, 7 cm e 10 cm  **(correta)**
+    - B) 2 cm, 3 cm e 6 cm (por que está errada: 2 + 3 = 5, que é menor que 6.)
+    - C) 4 cm, 4 cm e 9 cm (por que está errada: 4 + 4 = 8, que é menor que 9.)
+    - D) 1 cm, 5 cm e 6 cm (por que está errada: 1 + 5 = 6, igual ao maior lado (não fecha triângulo).)
+    - Acerto: Correto! A soma dos dois menores lados é 5 + 7 = 12, que é maior que 10.
+    - Erro: A resposta certa é 5 cm, 7 cm e 10 cm. Para formar triângulo, a soma dos dois menores lados deve ser estritamente maior que o terceiro.
+    - Obs.: ____________________
+
+- [ ] **9G1.5_q088** (múltipla escolha, fácil, fonte: ia) Em um triângulo ABC, o lado AB é o maior lado. Qual afirmação sobre seus ângulos internos é verdadeira?
+    - A) O maior ângulo está no vértice A. (por que está errada: O ângulo A é oposto ao lado BC, não ao maior lado AB.)
+    - B) O maior ângulo está no vértice B. (por que está errada: O ângulo B é oposto ao lado AC, não ao maior lado AB.)
+    - C) O maior ângulo está no vértice C.  **(correta)**
+    - D) Todos os ângulos têm a mesma medida. (por que está errada: Isso só ocorre se os três lados forem iguais (triângulo equilátero).)
+    - Acerto: Correto! Em qualquer triângulo, ao maior lado opõe-se o maior ângulo. O ângulo oposto a AB é C.
+    - Erro: A resposta certa é O maior ângulo está no vértice C. O maior ângulo fica sempre de frente para o maior lado.
+    - Obs.: ____________________
+
 ### 9G1.6: Classificar triângulos e quadriláteros
 
-45 questões (23 fáceis, 12 médias, 10 difíceis), 1 lição(ões).
+53 questões (28 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.6_l01: Classificar triângulos e quadriláteros
 
@@ -15968,6 +16164,73 @@ Obs.: ____________________
     - Erro previsto 60: Esqueceu de dividir D × d por 2.
     - Acerto: Exato! A = (D × d) ÷ 2 = (10 × 6) ÷ 2 = 30 cm².
     - Erro: A resposta correta é 30 (A = (D × d) ÷ 2 = (10 × 6) ÷ 2 = 30 cm²).
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q081** (múltipla escolha, fácil, fonte: ia) Como se classifica o triângulo mostrado na figura em relação aos ângulos e aos lados?
+    - A) Acutângulo e isósceles (por que está errada: Ele possui um ângulo de 110° (maior que 90°), portanto é obtusângulo, não acutângulo.)
+    - B) Retângulo e escaleno (por que está errada: Não possui ângulo reto nem três lados diferentes.)
+    - C) Obtusângulo e escaleno (por que está errada: Dois ângulos são iguais (35°), logo dois lados também são iguais (isósceles).)
+    - D) Obtusângulo e isósceles  **(correta)**
+    - Acerto: Correto! Como tem um ângulo de 110° (> 90°), é obtusângulo; e como tem dois ângulos iguais (35°), é isósceles.
+    - Erro: A resposta certa é Obtusângulo e isósceles. Um ângulo obtuso (110°) e dois ângulos congruentes (35°) definem essa classificação.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q082** (múltipla escolha, fácil, fonte: ia) Qual quadrilátero corresponde à figura apresentada, que tem lados opostos paralelos e iguais (8 cm e 5 cm) e ângulos agudos de 65°?
+    - A) Losango (por que está errada: O losango exige os quatro lados iguais, mas aqui medem 8 cm e 5 cm.)
+    - B) Retângulo (por que está errada: O retângulo exige quatro ângulos retos (90°), mas aqui há ângulos de 65°.)
+    - C) Paralelogramo  **(correta)**
+    - D) Trapézio (por que está errada: O trapézio tem apenas um par de lados paralelos, enquanto a figura tem dois.)
+    - Acerto: Correto! Dois pares de lados opostos paralelos e congruentes sem ângulos retos definem um paralelogramo.
+    - Erro: A resposta certa é Paralelogramo. Como os lados opostos são iguais (8 e 5 cm) e não há ângulos de 90°, trata-se de um paralelogramo.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q083** (múltipla escolha, difícil, fonte: ia) Qual é a classificação exata do quadrilátero mostrado na figura, que possui um único par de lados paralelos (bases de 6 cm e 10 cm) e dois ângulos retos?
+    - A) Trapézio retângulo  **(correta)**
+    - B) Trapézio isósceles (por que está errada: No trapézio isósceles os lados não paralelos são congruentes e não há ângulos retos.)
+    - C) Retângulo (por que está errada: No retângulo os dois pares de lados opostos são paralelos e iguais.)
+    - D) Trapézio escaleno (por que está errada: No trapézio escaleno não há ângulos retos.)
+    - Acerto: Correto! Um trapézio que possui um lado perpendicular às bases (formando dois ângulos de 90°) chama-se trapézio retângulo.
+    - Erro: A resposta certa é Trapézio retângulo. Apenas um par de lados paralelos define o trapézio, e os dois ângulos de 90° o classificam como retângulo.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q084** (numérica, média, fonte: ia) No losango da figura, os ângulos agudos opostos medem 70°. Qual é a medida, em graus, de cada ângulo obtuso x? Escreva apenas o número.
+    - Resposta: **110** (forma pedida: decimal)
+    - Erro previsto 220: Calculou 360 − 140 = 220, mas esqueceu de dividir por 2.
+    - Erro previsto 20: Subtraiu 70° de 90° em vez de 180°.
+    - Acerto: Correto! Em um losango, ângulos consecutivos somam 180°: x = 180° − 70° = 110°.
+    - Erro: Os ângulos consecutivos de um losango são suplementares: 180° − 70° = 110°.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q085** (numérica, média, fonte: ia) Três ângulos internos de um quadrilátero medem 80°, 95° e 110°. Qual é a medida, em graus, do quarto ângulo interno? Escreva apenas o número.
+    - Resposta: **75** (forma pedida: decimal)
+    - Erro previsto 285: Somou os três ângulos conhecidos e esqueceu de subtrair de 360°.
+    - Erro previsto 85: Erro de cálculo na subtração 360 − 285.
+    - Acerto: Correto! A soma dos ângulos internos de um quadrilátero é 360°: 360° − (80° + 95° + 110°) = 360° − 285° = 75°.
+    - Erro: Some os três ângulos (285°) e subtraia de 360°: 360° − 285° = 75°.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q086** (verdadeiro ou falso, fácil, fonte: ia) Todo retângulo é, ao mesmo tempo, um quadrado e um losango.
+    - Gabarito: **falso**
+    - Acerto: Correto! É falso: um retângulo de lados vizinhos com medidas diferentes não é quadrado nem losango.
+    - Erro: É falso. O retângulo tem quatro ângulos retos, mas seus lados vizinhos podem ter medidas diferentes; só quando os quatro lados são iguais ele é um quadrado e um losango.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q087** (múltipla escolha, fácil, fonte: ia) Um triângulo que possui os três lados com medidas diferentes é classificado como:
+    - A) Equilátero (por que está errada: No triângulo equilátero os três lados são iguais.)
+    - B) Escaleno  **(correta)**
+    - C) Isósceles (por que está errada: No triângulo isósceles pelo menos dois lados são iguais.)
+    - D) Retângulo (por que está errada: Retângulo classifica o triângulo pelos ângulos (um ângulo de 90°), não pelos lados.)
+    - Acerto: Correto! Triângulos com três lados de medidas distintas são chamados de escalenos.
+    - Erro: A resposta certa é Escaleno. Equilátero tem 3 lados iguais, isósceles tem 2 iguais e escaleno tem todos diferentes.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q088** (múltipla escolha, fácil, fonte: ia) Em todo triângulo equilátero, cada um dos três ângulos internos mede exatamente:
+    - A) 60°  **(correta)**
+    - B) 90° (por que está errada: 3 × 90° = 270°, o que ultrapassa a soma de 180°.)
+    - C) 45° (por que está errada: 3 × 45° = 135°, menor que 180°.)
+    - D) 180° (por que está errada: 180° é a soma dos três ângulos, e não o valor de cada um.)
+    - Acerto: Correto! Como os três ângulos são iguais e somam 180°, cada um mede 180° ÷ 3 = 60°.
+    - Erro: A resposta certa é 60°. Divida a soma 180° igualmente por 3.
     - Obs.: ____________________
 
 ### 9G1.4: Polígonos regulares e não regulares
@@ -16421,7 +16684,7 @@ Obs.: ____________________
 
 ### 9G2.3: Problemas com ângulos de polígonos e cevianas
 
-47 questões (22 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
+53 questões (26 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G2.3_l01: Ângulos de polígonos e cevianas
 
@@ -16847,6 +17110,58 @@ Obs.: ____________________
     - D) 172° (por que está errada: Errou a subtração de 360°.)
     - Acerto: Excelente! 360° − (108° + 90°) = 360° − 198° = 162°.
     - Erro: A resposta correta é 162°. 360° − (108° + 90°) = 360° − 198° = 162°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q083** (múltipla escolha, fácil, fonte: ia) No triângulo ABC da figura, AH é a altura relativa à base BC e o ângulo B mede 50°. Qual é a medida do ângulo x (BAH)?
+    - A) 50° (por que está errada: Igualou x ao ângulo B em vez de descontar de 90°.)
+    - B) 130° (por que está errada: Subtraiu 50° de 180°, esquecendo o ângulo reto em H.)
+    - C) 40°  **(correta)**
+    - D) 90° (por que está errada: 90° é o ângulo no vértice H, formado pela altura com a base.)
+    - Acerto: Correto! Como AH é altura, o triângulo AHB é retângulo em H. Logo, x = 90° − 50° = 40°.
+    - Erro: A resposta certa é 40°. No triângulo retângulo AHB: 90° + 50° + x = 180° → x = 40°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q084** (múltipla escolha, difícil, fonte: ia) Qual é a medida de cada ângulo interno x do pentágono regular mostrado na figura?
+    - A) 108°  **(correta)**
+    - B) 120° (por que está errada: 120° é o ângulo interno do hexágono regular, não do pentágono.)
+    - C) 72° (por que está errada: 72° é o ângulo externo do pentágono regular (360° ÷ 5).)
+    - D) 540° (por que está errada: 540° é a soma de todos os cinco ângulos internos.)
+    - Acerto: Correto! A soma dos ângulos internos é (5 − 2) × 180° = 540°. Dividindo por 5: 540° ÷ 5 = 108°.
+    - Erro: A resposta certa é 108°. Calcule (5 − 2) × 180° = 540° e divida por 5: 108°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q085** (múltipla escolha, fácil, fonte: ia) Em um triângulo, a mediana é o segmento que liga um vértice ao:
+    - A) pé da perpendicular traçada ao lado oposto (por que está errada: Essa é a definição de altura, não de mediana.)
+    - B) ponto médio do lado oposto  **(correta)**
+    - C) vértice vizinho (por que está errada: Ligar dois vértices forma um lado do triângulo.)
+    - D) centro do ângulo reto (por que está errada: Nem todo triângulo tem ângulo reto.)
+    - Acerto: Correto! A mediana divide o lado oposto em duas partes de mesmo comprimento (ponto médio).
+    - Erro: A resposta certa é ponto médio do lado oposto. A mediana liga um vértice exatamente à metade do lado oposto.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q086** (múltipla escolha, média, fonte: ia) Na figura, a semirreta tracejada é a bissetriz de um ângulo de 84°. Qual é a medida de cada metade x?
+    - A) 84° (por que está errada: Não dividiu o ângulo por 2.)
+    - B) 44° (por que está errada: Erro de cálculo ao dividir 84 por 2.)
+    - C) 21° (por que está errada: Dividiu o ângulo por 4 em vez de 2.)
+    - D) 42°  **(correta)**
+    - Acerto: Correto! A bissetriz divide um ângulo em duas partes congruentes: 84° ÷ 2 = 42°.
+    - Erro: A resposta certa é 42°. Divida 84° por 2.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q087** (numérica, fácil, fonte: ia) Qual é a soma dos ângulos internos, em graus, de um hexágono (polígono de 6 lados)? Escreva apenas o número.
+    - Resposta: **720** (forma pedida: decimal)
+    - Erro previsto 540: Calculou a soma do pentágono (5 lados) em vez do hexágono.
+    - Erro previsto 360: Usou a soma dos ângulos externos em vez dos internos.
+    - Acerto: Correto! S = (6 − 2) × 180° = 4 × 180° = 720°.
+    - Erro: Use a fórmula S = (n − 2) × 180° com n = 6: 4 × 180° = 720°.
+    - Obs.: ____________________
+
+- [ ] **9G2.3_q088** (numérica, fácil, fonte: ia) Qual é a medida, em graus, de cada ângulo externo de um hexágono regular? Escreva apenas o número.
+    - Resposta: **60** (forma pedida: decimal)
+    - Erro previsto 120: Informou o ângulo interno (120°) em vez do externo (60°).
+    - Erro previsto 360: Informou a soma dos ângulos externos sem dividir por 6.
+    - Acerto: Correto! A soma dos ângulos externos é sempre 360°: 360° ÷ 6 = 60°.
+    - Erro: Divida 360° pelo número de lados: 360° ÷ 6 = 60°.
     - Obs.: ____________________
 
 ### 9M2.2: Perímetro
@@ -17777,7 +18092,7 @@ Obs.: ____________________
 
 ### 9G1.7: Reconhecer polígonos semelhantes
 
-48 questões (25 fáceis, 13 médias, 10 difíceis), 1 lição(ões).
+53 questões (28 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.7_l01: Reconhecer polígonos semelhantes
 
@@ -18215,6 +18530,50 @@ Obs.: ____________________
     - Erro previsto 10.6: Inverteu a razão 2/1,5.
     - Acerto: Muito bem! h/8 = 1,5/2 → h = 12/2 = 6 m.
     - Erro: A resposta correta é 6 (h/8 = 1,5/2 → h = 12/2 = 6 m).
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q084** (múltipla escolha, difícil, fonte: ia) Os dois triângulos mostrados na figura são semelhantes. Qual é a medida do lado x no triângulo maior?
+    - A) 10 (por que está errada: Somou 2 ao lado 8 (6 − 4 = 2) em vez de aplicar a razão de semelhança 1,5.)
+    - B) 11 (por que está errada: Erro de cálculo ao aplicar a proporção.)
+    - C) 16 (por que está errada: Dobrou o lado 8, mas a razão de semelhança é 6 ÷ 4 = 1,5, não 2.)
+    - D) 12  **(correta)**
+    - Acerto: Correto! A razão de semelhança é 6 ÷ 4 = 1,5 (e 9 ÷ 6 = 1,5). Logo, x = 8 × 1,5 = 12.
+    - Erro: A resposta certa é 12. Monte a proporção: 4 ÷ 6 = 8 ÷ x → 4x = 48 → x = 12.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q085** (numérica, fácil, fonte: ia) Os dois retângulos da figura são semelhantes. Qual é a medida de x, em cm? Escreva apenas o número.
+    - Resposta: **15** (forma pedida: decimal)
+    - Erro previsto 11: Somou 6 ao 5 (9 − 3 = 6) em vez de multiplicar pela razão 3.
+    - Erro previsto 10: Dobrou o 5 em vez de triplicar.
+    - Acerto: Correto! O lado de 3 cm virou 9 cm (multiplicado por 3). Logo, x = 5 × 3 = 15 cm.
+    - Erro: A razão de semelhança é 9 ÷ 3 = 3. Multiplique 5 por 3 para obter x = 15 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q086** (múltipla escolha, fácil, fonte: ia) Dois polígonos são semelhantes com razão de semelhança igual a 2. Se o perímetro do polígono menor é 18 cm, qual é o perímetro do maior?
+    - A) 20 cm (por que está errada: Somou 2 ao perímetro em vez de multiplicar por 2.)
+    - B) 36 cm  **(correta)**
+    - C) 72 cm (por que está errada: Multiplicou por 2² = 4 (regra da área, não do perímetro).)
+    - D) 9 cm (por que está errada: Dividiu o perímetro por 2 em vez de multiplicar.)
+    - Acerto: Correto! O perímetro varia na mesma razão dos lados: 18 × 2 = 36 cm.
+    - Erro: A resposta certa é 36 cm. Multiplique o perímetro menor pela razão de semelhança: 18 × 2 = 36 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q087** (múltipla escolha, média, fonte: ia) Os dois triângulos mostrados na figura são semelhantes, com bases de 5 cm e 10 cm. Qual é a medida do ângulo α no triângulo maior?
+    - A) 136° (por que está errada: Dobrou o ângulo, mas em figuras semelhantes os ângulos correspondentes são iguais.)
+    - B) 34° (por que está errada: Dividiu o ângulo por 2 indevidamente.)
+    - C) 68°  **(correta)**
+    - D) 102° (por que está errada: Somou ou multiplicou o ângulo por 1,5.)
+    - Acerto: Correto! Em polígonos semelhantes, os lados são proporcionais, mas os ângulos correspondentes são sempre iguais: α = 68°.
+    - Erro: A resposta certa é 68°. Ampliar ou reduzir uma figura semelhante não altera seus ângulos correspondentes.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q088** (múltipla escolha, fácil, fonte: ia) Para que dois retângulos sejam semelhantes, é necessário que:
+    - A) seus lados correspondentes sejam proporcionais  **(correta)**
+    - B) tenham exatamente a mesma área (por que está errada: Retângulos com mesma área podem ter proporções diferentes (ex.: 2 × 6 e 3 × 4).)
+    - C) tenham exatamente o mesmo perímetro (por que está errada: Retângulos com mesmo perímetro podem não ser semelhantes (ex.: 2 × 6 e 3 × 5).)
+    - D) tenham apenas um lado com a mesma medida (por que está errada: Ter apenas um lado igual não garante proporcionalidade entre os outros lados.)
+    - Acerto: Correto! Como todos os ângulos dos retângulos já são 90°, basta que os lados correspondentes sejam proporcionais.
+    - Erro: A resposta certa é seus lados correspondentes sejam proporcionais. Em polígonos semelhantes, os ângulos são iguais e os lados mantêm a mesma razão.
     - Obs.: ____________________
 
 ### 9G2.5: Problemas com semelhança
@@ -18675,7 +19034,7 @@ Obs.: ____________________
 
 ### 9G2.6: Teorema de Tales (paralelas e transversais)
 
-45 questões (21 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+53 questões (26 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G2.6_l01: Teorema de Tales (paralelas e transversais)
 
@@ -19098,9 +19457,76 @@ Obs.: ____________________
     - Erro: A resposta correta é 30 (Total na Rua A = 50 m. Razão = 100/50 = 2 → meio = 15 × 2 = 30 m).
     - Obs.: ____________________
 
+- [ ] **9G2.6_q081** (numérica, fácil, fonte: ia) Na figura, as três retas horizontais são paralelas. Aplicando o teorema de Tales, qual é o valor de x? Escreva apenas o número.
+    - Resposta: **9** (forma pedida: decimal)
+    - Erro previsto 8: Somou 2 ao 6 (6 − 4 = 2) em vez de aplicar proporcionalidade.
+    - Erro previsto 4: Inverteu a proporção.
+    - Acerto: Correto! Pela proporção: 4 ÷ 6 = 6 ÷ x → 4x = 36 → x = 9.
+    - Erro: Monte a proporção do teorema de Tales: 4 ÷ 6 = 6 ÷ x → x = 36 ÷ 4 = 9.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q082** (numérica, difícil, contextualizada, fonte: ia) A figura representa dois terrenos vizinhos entre ruas paralelas. Qual é a medida x da frente do terreno maior na rua da direita, em metros? Escreva apenas o número.
+    - Resposta: **18** (forma pedida: decimal)
+    - Erro previsto 17: Somou 5 m ao 12 m em vez de manter a razão 1,5.
+    - Erro previsto 8: Inverteu a proporção (10 × 12 ÷ 15).
+    - Acerto: Correto! 10 ÷ 15 = 12 ÷ x → 10x = 180 → x = 18 m.
+    - Erro: Monte a proporção: 10 ÷ 15 = 12 ÷ x → x = (12 × 15) ÷ 10 = 18 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q083** (múltipla escolha, fácil, fonte: ia) No triângulo da figura, o segmento interno é paralelo à base. Qual é o valor de x?
+    - A) 7 (por que está errada: Somou 3 ao 4 em vez de multiplicar pela razão 2.)
+    - B) 8  **(correta)**
+    - C) 6 (por que está errada: Copiou o valor do segmento inferior esquerdo.)
+    - D) 12 (por que está errada: Somou 4 + 8 = 12 (todo o lado direito), e não apenas x.)
+    - Acerto: Correto! Como 6 é o dobro de 3, x deve ser o dobro de 4: x = 8.
+    - Erro: A resposta certa é 8. Pela proporção 3 ÷ 6 = 4 ÷ x, temos x = 8.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q084** (verdadeiro ou falso, média, fonte: ia) Na figura, os segmentos determinados pelas três retas paralelas sobre as duas transversais são proporcionais entre si.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! A razão 5 ÷ 10 = 0,5 é exatamente igual à razão 6 ÷ 12 = 0,5.
+    - Erro: É verdadeiro. Conferindo as razões: 5 ÷ 10 = 6 ÷ 12 = 0,5.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q085** (múltipla escolha, fácil, fonte: ia) Três retas paralelas são cortadas por duas transversais. Se na primeira transversal os segmentos medem 2 cm e 4 cm, e na segunda o primeiro segmento mede 5 cm, quanto mede o segundo?
+    - A) 10 cm  **(correta)**
+    - B) 7 cm (por que está errada: Somou 2 ao 5 em vez de dobrar o 5.)
+    - C) 2,5 cm (por que está errada: Dividiu 5 por 2 em vez de multiplicar por 2.)
+    - D) 8 cm (por que está errada: Multiplicou 2 × 4 sem usar o 5.)
+    - Acerto: Correto! Como 4 é o dobro de 2, o segundo segmento também é o dobro de 5: 10 cm.
+    - Erro: A resposta certa é 10 cm. Monte 2 ÷ 4 = 5 ÷ x → x = 10 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q086** (múltipla escolha, fácil, fonte: ia) Quando um feixe de retas paralelas é cortado por duas transversais, a razão entre segmentos correspondentes é sempre:
+    - A) constante  **(correta)**
+    - B) igual a zero (por que está errada: Segmentos positivos não têm razão nula.)
+    - C) igual à soma deles (por que está errada: A razão é uma divisão, não uma soma.)
+    - D) diferente para cada par (por que está errada: O teorema de Tales afirma exatamente que as razões são iguais.)
+    - Acerto: Correto! Pelo teorema de Tales, as razões entre segmentos correspondentes são sempre constantes (iguais).
+    - Erro: A resposta certa é constante. Segmentos determinados por paralelas em transversais são proporcionais.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q087** (múltipla escolha, média, contextualizada, fonte: ia) Na mesma hora do dia, uma estaca de 2 m projeta sombra de 3 m. Qual é a altura de uma árvore que projeta sombra de 12 m?
+    - A) 11 m (por que está errada: Subtraiu 1 m da sombra em vez de usar proporcionalidade.)
+    - B) 18 m (por que está errada: Inverteu a razão (3 ÷ 2 × 12).)
+    - C) 6 m (por que está errada: Dividiu a sombra por 2 sem considerar os 3 m da estaca.)
+    - D) 8 m  **(correta)**
+    - Acerto: Correto! A sombra da árvore é 4 vezes a da estaca (12 ÷ 3 = 4). Logo, a altura é 2 × 4 = 8 m.
+    - Erro: A resposta certa é 8 m. Monte 2 ÷ 3 = h ÷ 12 → h = (2 × 12) ÷ 3 = 8 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.6_q088** (múltipla escolha, fácil, fonte: ia) Na proporção (3/6) = (5/x), qual é o valor de x?
+    - A) 8 (por que está errada: Somou 3 ao 5 em vez de multiplicar por 2.)
+    - B) 9 (por que está errada: Erro de cálculo ao multiplicar cruzado.)
+    - C) 10  **(correta)**
+    - D) 12 (por que está errada: Usou 3 × 4 em vez de 2 × 5.)
+    - Acerto: Correto! Como 6 é o dobro de 3, x = 2 × 5 = 10.
+    - Erro: A resposta certa é 10. Multiplique cruzado: 3x = 30 → x = 10.
+    - Obs.: ____________________
+
 ### 9G2.4: Pitágoras e relações métricas
 
-49 questões (25 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+53 questões (28 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G2.4_l01: Pitágoras e relações métricas
 
@@ -19549,9 +19975,44 @@ Obs.: ____________________
     - Erro: A resposta correta é 5 (Δx = 3, Δy = 4 → d = √(3² + 4²) = 5).
     - Obs.: ____________________
 
+- [ ] **9G2.4_q085** (múltipla escolha, fácil, fonte: ia) No triângulo retângulo da figura, os catetos medem 6 m e 8 m. Qual é a medida da hipotenusa x?
+    - A) 14 m (por que está errada: Apenas somou os catetos (6 + 8 = 14) sem aplicar Pitágoras.)
+    - B) 12 m (por que está errada: Erro de cálculo na raiz quadrada.)
+    - C) 10 m  **(correta)**
+    - D) 9 m (por que está errada: 9² = 81, e não 100.)
+    - Acerto: Correto! Por Pitágoras: x² = 6² + 8² = 36 + 64 = 100 → x = 10 m.
+    - Erro: A resposta certa é 10 m. Calcule 6² + 8² = 100 e tire a raiz quadrada.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q086** (múltipla escolha, média, contextualizada, fonte: ia) Uma escada de 13 m está apoiada em uma parede vertical, com seu pé a 5 m da base da parede, como mostra a figura. A que altura h a escada toca a parede?
+    - A) 8 m (por que está errada: Subtraiu 13 − 5 diretamente sem elevar ao quadrado.)
+    - B) 12 m  **(correta)**
+    - C) 14 m (por que está errada: 14 é maior que a própria escada (hipotenusa = 13 m).)
+    - D) 10 m (por que está errada: 10² + 5² = 125, e não 169.)
+    - Acerto: Correto! h² + 5² = 13² → h² = 169 − 25 = 144 → h = 12 m.
+    - Erro: A resposta certa é 12 m. Faça h² = 13² − 5² = 169 − 25 = 144 e tire a raiz quadrada.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q087** (numérica, fácil, fonte: ia) Em um triângulo retângulo, os catetos medem 3 cm e 4 cm. Qual é a medida da hipotenusa, em cm? Escreva apenas o número.
+    - Resposta: **5** (forma pedida: decimal)
+    - Erro previsto 7: Somou os catetos (3 + 4 = 7) sem aplicar o teorema de Pitágoras.
+    - Erro previsto 25: Calculou h² = 25, mas esqueceu de tirar a raiz quadrada.
+    - Acerto: Correto! h² = 3² + 4² = 9 + 16 = 25 → h = 5 cm.
+    - Erro: Aplique Pitágoras: 3² + 4² = 25, cuja raiz quadrada é 5 cm.
+    - Obs.: ____________________
+
+- [ ] **9G2.4_q088** (múltipla escolha, fácil, fonte: ia) Qual dos trios de medidas abaixo representa os lados de um triângulo retângulo?
+    - A) 9 cm, 12 cm e 15 cm  **(correta)**
+    - B) 4 cm, 5 cm e 6 cm (por que está errada: 4² + 5² = 41 ≠ 36 (6²).)
+    - C) 2 cm, 3 cm e 4 cm (por que está errada: 2² + 3² = 13 ≠ 16 (4²).)
+    - D) 5 cm, 6 cm e 8 cm (por que está errada: 5² + 6² = 61 ≠ 64 (8²).)
+    - Acerto: Correto! 9² + 12² = 81 + 144 = 225, que é igual a 15² (225).
+    - Erro: A resposta certa é 9 cm, 12 cm e 15 cm. Teste Pitágoras: apenas 9² + 12² = 15².
+    - Obs.: ____________________
+
 ### 9G1.8: Circunferência e círculo: elementos
 
-45 questões (22 fáceis, 13 médias, 10 difíceis), 1 lição(ões).
+53 questões (27 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.8_l01: Circunferência e círculo: elementos
 
@@ -19973,9 +20434,76 @@ Obs.: ____________________
     - Erro: A resposta correta é 110 (Arco maior = 360° − 140° = 220° → inscrito = 220° ÷ 2 = 110°).
     - Obs.: ____________________
 
+- [ ] **9G1.8_q081** (múltipla escolha, fácil, fonte: ia) Na circunferência de centro O mostrada na figura, como se classifica o segmento OC?
+    - A) Diâmetro (por que está errada: O diâmetro vai de um ponto da circunferência até outro passando pelo centro, como AB.)
+    - B) Corda (por que está errada: A corda liga dois pontos da circunferência, como DE, e não parte do centro.)
+    - C) Arco (por que está errada: O arco é uma parte curva da circunferência, e não um segmento reto.)
+    - D) Raio  **(correta)**
+    - Acerto: Correto! Um segmento que liga o centro O a um ponto C da circunferência é um raio.
+    - Erro: A resposta certa é Raio. Todo segmento com uma extremidade no centro e outra na circunferência é chamado de raio.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q082** (múltipla escolha, fácil, fonte: ia) A circunferência da figura tem diâmetro igual a 14 cm. Qual é a medida do seu raio?
+    - A) 28 cm (por que está errada: Dobrou o diâmetro em vez de dividir por 2.)
+    - B) 7 cm  **(correta)**
+    - C) 14 cm (por que está errada: 14 cm é o diâmetro inteiro, não o raio.)
+    - D) 3,5 cm (por que está errada: Dividiu por 4 em vez de dividir por 2.)
+    - Acerto: Correto! O raio é sempre a metade do diâmetro: 14 ÷ 2 = 7 cm.
+    - Erro: A resposta certa é 7 cm. Divida o diâmetro por 2 para obter o raio: 14 ÷ 2 = 7 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q083** (numérica, fácil, fonte: ia) Uma circunferência tem raio igual a 9 cm. Qual é a medida do seu diâmetro, em cm? Escreva apenas o número.
+    - Resposta: **18** (forma pedida: decimal)
+    - Erro previsto 4,5: Dividiu o raio por 2 em vez de multiplicar por 2.
+    - Erro previsto 27: Multiplicou o raio por 3 em vez de 2.
+    - Acerto: Correto! O diâmetro é o dobro do raio: 2 × 9 = 18 cm.
+    - Erro: Multiplique o raio por 2: 2 × 9 = 18 cm.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q084** (múltipla escolha, difícil, fonte: ia) Na circunferência de centro O da figura, o ângulo inscrito APB mede 35°. Qual é a medida do ângulo central x (AOB), que subtende o mesmo arco AB?
+    - A) 70°  **(correta)**
+    - B) 35° (por que está errada: Igualou o ângulo central ao inscrito, mas o central é o dobro.)
+    - C) 17,5° (por que está errada: Dividiu por 2 em vez de multiplicar por 2.)
+    - D) 105° (por que está errada: Triplicou o ângulo inscrito em vez de dobrar.)
+    - Acerto: Correto! O ângulo central mede o dobro do ângulo inscrito que enxerga o mesmo arco: 2 × 35° = 70°.
+    - Erro: A resposta certa é 70°. Multiplique o ângulo inscrito por 2: 2 × 35° = 70°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q085** (múltipla escolha, média, fonte: ia) Na figura, o ângulo central AOB mede 110°. Qual é a medida do ângulo inscrito y (APB) correspondente ao mesmo arco?
+    - A) 55°  **(correta)**
+    - B) 110° (por que está errada: 110° é o ângulo central, não o inscrito.)
+    - C) 220° (por que está errada: Dobrou o ângulo central em vez de dividir por 2.)
+    - D) 70° (por que está errada: Calculou o suplemento de 110° (180° − 110°) em vez da metade.)
+    - Acerto: Correto! O ângulo inscrito vale a metade do ângulo central que subtende o mesmo arco: 110° ÷ 2 = 55°.
+    - Erro: A resposta certa é 55°. Divida o ângulo central por 2: 110° ÷ 2 = 55°.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q086** (numérica, média, fonte: ia) Em uma circunferência, o comprimento de um arco correspondente a um ângulo central de 90° representa que porcentagem da circunferência inteira? Escreva apenas o número, sem o símbolo %.
+    - Resposta: **25** (forma pedida: decimal)
+    - Erro previsto 90: Informou a medida em graus em vez da porcentagem de 360°.
+    - Erro previsto 50: Usou 180° como referência da volta completa em vez de 360°.
+    - Acerto: Correto! 90° ÷ 360° = (1/4) = 25% da circunferência.
+    - Erro: Divida 90° por 360° e multiplique por 100: (90 ÷ 360) × 100 = 25%.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q087** (múltipla escolha, fácil, fonte: ia) Qual é o nome da maior corda possível em uma circunferência?
+    - A) Raio (por que está errada: O raio mede metade do diâmetro e não é uma corda.)
+    - B) Arco (por que está errada: O arco é uma parte da linha curva da circunferência.)
+    - C) Diâmetro  **(correta)**
+    - D) Centro (por que está errada: O centro é um ponto, não um segmento.)
+    - Acerto: Correto! A maior corda de uma circunferência sempre passa pelo centro e é chamada de diâmetro.
+    - Erro: A resposta certa é Diâmetro. Ele liga dois pontos da circunferência passando exatamente pelo centro.
+    - Obs.: ____________________
+
+- [ ] **9G1.8_q088** (verdadeiro ou falso, fácil, fonte: ia) Todos os pontos que pertencem a uma circunferência estão exatamente à mesma distância do centro.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Essa distância constante entre o centro e qualquer ponto da circunferência é o raio.
+    - Erro: É verdadeiro. Por definição, a circunferência é o lugar geométrico dos pontos equidistantes do centro.
+    - Obs.: ____________________
+
 ### 9G2.7: Problemas com circunferência
 
-45 questões (21 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+53 questões (26 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G2.7_l01: Problemas com circunferência
 
@@ -20397,9 +20925,76 @@ Obs.: ____________________
     - Erro: A resposta correta é 3 (ΔC = 2π·Δr → 6π = 2π·Δr → Δr = 3 cm).
     - Obs.: ____________________
 
+- [ ] **9G2.7_q081** (múltipla escolha, média, fonte: ia) Na circunferência da figura, AB é um diâmetro e C é um ponto sobre a semicircunferência. Qual é a medida do ângulo ACB?
+    - A) 45° (por que está errada: Dividiu o ângulo reto por 2.)
+    - B) 60° (por que está errada: 60° só ocorre em triângulos equiláteros.)
+    - C) 180° (por que está errada: 180° é o ângulo central raso AOB, e não o ângulo inscrito ACB.)
+    - D) 90°  **(correta)**
+    - Acerto: Correto! Todo ângulo inscrito que subtende um diâmetro (arco de 180°) mede metade disso: 180° ÷ 2 = 90°.
+    - Erro: A resposta certa é 90°. Um ângulo inscrito apoiado em uma semicircunferência é sempre reto (90°).
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q082** (múltipla escolha, fácil, fonte: ia) Na figura, o ângulo central mede 140°. Qual é a medida do ângulo inscrito x que enxerga o mesmo arco?
+    - A) 140° (por que está errada: 140° é o ângulo central, não o inscrito.)
+    - B) 40° (por que está errada: Subtraiu 140° de 180° em vez de dividir por 2.)
+    - C) 70°  **(correta)**
+    - D) 280° (por que está errada: Dobrou o ângulo central em vez de dividir por 2.)
+    - Acerto: Correto! O ângulo inscrito vale metade do ângulo central correspondente: 140° ÷ 2 = 70°.
+    - Erro: A resposta certa é 70°. Divida o ângulo central por 2: 140° ÷ 2 = 70°.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q083** (numérica, difícil, fonte: ia) Na figura, o ângulo inscrito mede 45° e o ângulo central correspondente mede 3x. Qual é o valor de x, em graus? Escreva apenas o número.
+    - Resposta: **30** (forma pedida: decimal)
+    - Erro previsto 90: Encontrou corretamente 3x = 90°, mas esqueceu de dividir por 3.
+    - Erro previsto 15: Igualou 3x a 45° sem dobrar o ângulo inscrito.
+    - Acerto: Correto! O ângulo central é o dobro do inscrito: 3x = 2 × 45° = 90° → x = 30°.
+    - Erro: Primeiro ache o ângulo central: 2 × 45° = 90°. Depois divida por 3: x = 30°.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q084** (múltipla escolha, fácil, contextualizada, fonte: ia) A pista circular da figura tem raio de 25 m. Qual é a distância máxima em linha reta entre dois pontos dessa pista (seu diâmetro)?
+    - A) 50 m  **(correta)**
+    - B) 25 m (por que está errada: 25 m é apenas o raio (do centro até a borda).)
+    - C) 12,5 m (por que está errada: Dividiu o raio por 2 em vez de multiplicar por 2.)
+    - D) 75 m (por que está errada: Multiplicou o raio por 3 em vez de 2.)
+    - Acerto: Correto! A maior distância em linha reta é o diâmetro: 2 × 25 = 50 m.
+    - Erro: A resposta certa é 50 m. O diâmetro mede o dobro do raio: 2 × 25 = 50 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q085** (múltipla escolha, fácil, fonte: ia) Um ângulo inscrito mede 30°. Qual é a medida do arco da circunferência correspondente a ele?
+    - A) 30° (por que está errada: Igualou o arco ao ângulo inscrito em vez de dobrar.)
+    - B) 60°  **(correta)**
+    - C) 15° (por que está errada: Dividiu por 2 em vez de multiplicar por 2.)
+    - D) 150° (por que está errada: Calculou o suplemento de 30°.)
+    - Acerto: Correto! A medida do arco é igual ao ângulo central, ou seja, o dobro do inscrito: 2 × 30° = 60°.
+    - Erro: A resposta certa é 60°. Multiplique o ângulo inscrito por 2.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q086** (verdadeiro ou falso, média, fonte: ia) Dois ângulos inscritos diferentes que subtendem exatamente o mesmo arco de uma circunferência têm a mesma medida.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Ambos medem exatamente a metade do mesmo arco, logo são congruentes.
+    - Erro: É verdadeiro. Como o arco é o mesmo, sua metade tem sempre o mesmo valor.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q087** (numérica, fácil, fonte: ia) O arco completo de uma circunferência mede 360°. Quanto mede, em graus, um arco que corresponde a um terço da circunferência? Escreva apenas o número.
+    - Resposta: **120** (forma pedida: decimal)
+    - Erro previsto 180: Dividiu 360° por 2 em vez de 3.
+    - Erro previsto 90: Dividiu 360° por 4 em vez de 3.
+    - Acerto: Correto! 360° ÷ 3 = 120°.
+    - Erro: Divida 360° por 3: 120°.
+    - Obs.: ____________________
+
+- [ ] **9G2.7_q088** (múltipla escolha, fácil, fonte: ia) Em uma circunferência, qual é a medida em graus do ângulo central de uma meia-volta?
+    - A) 180°  **(correta)**
+    - B) 90° (por que está errada: 90° é um quarto de volta.)
+    - C) 360° (por que está errada: 360° é a volta completa.)
+    - D) 60° (por que está errada: 60° é um sexto de volta.)
+    - Acerto: Correto! Metade de 360° é 180°.
+    - Erro: A resposta certa é 180°. Divida a volta completa (360°) por 2.
+    - Obs.: ____________________
+
 ### 9G1.2: Vértices, faces e arestas de prismas e pirâmides
 
-49 questões (25 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+53 questões (28 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.2_l01: Vértices, faces e arestas de prismas e pirâmides
 
@@ -20847,6 +21442,41 @@ Obs.: ____________________
     - Erro previsto 8: 8 é o número de lados da base (n).
     - Acerto: Muito bem! 3n = 24 → n = 8; logo F = n + 2 = 10.
     - Erro: Use A = 3n para achar n, depois F = n + 2.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q085** (múltipla escolha, fácil, fonte: ia) Quantas arestas possui o prisma de base pentagonal mostrado na figura?
+    - A) 15  **(correta)**
+    - B) 10 (por que está errada: 10 é o número de vértices (2 × 5), e não de arestas.)
+    - C) 7 (por que está errada: 7 é o número de faces (5 laterais + 2 bases).)
+    - D) 12 (por que está errada: 12 é o número de arestas de um prisma quadrangular (3 × 4).)
+    - Acerto: Correto! Em um prisma com base de n lados, há 3n arestas: 3 × 5 = 15 (5 em cima, 5 embaixo e 5 laterais).
+    - Erro: A resposta certa é 15. Conte 5 arestas na base superior, 5 na inferior e 5 verticais: 5 + 5 + 5 = 15.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q086** (numérica, fácil, fonte: ia) Quantos vértices possui uma pirâmide cuja base é um octógono (8 lados)? Escreva apenas o número.
+    - Resposta: **9** (forma pedida: decimal)
+    - Erro previsto 8: Contou apenas os vértices da base, esquecendo o vértice do topo (ápice).
+    - Erro previsto 16: Calculou 2 × 8 (como se fosse um prisma octogonal).
+    - Acerto: Correto! Uma pirâmide com base de n lados tem n + 1 vértices: 8 + 1 = 9.
+    - Erro: Some os 8 vértices da base com o único vértice do topo: 8 + 1 = 9.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q087** (múltipla escolha, fácil, fonte: ia) Um prisma possui exatamente 14 vértices. Qual é o polígono da base desse prisma?
+    - A) Pentágono (por que está errada: O prisma pentagonal tem 10 vértices (2 × 5).)
+    - B) Hexágono (por que está errada: O prisma hexagonal tem 12 vértices (2 × 6).)
+    - C) Heptágono  **(correta)**
+    - D) Octógono (por que está errada: O prisma octogonal tem 16 vértices (2 × 8).)
+    - Acerto: Correto! Em um prisma, V = 2n. Se 2n = 14, então n = 7 lados (heptágono).
+    - Erro: A resposta certa é Heptágono. Divida o número de vértices por 2: 14 ÷ 2 = 7 lados.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q088** (múltipla escolha, média, fonte: ia) A tabela indica os dois sólidos geométricos de uma atividade. Qual é a diferença entre o número de arestas do prisma hexagonal e o número de arestas da pirâmide quadrangular?
+    - A) 6 (por que está errada: Usou 12 − 6 em vez de 18 − 8.)
+    - B) 10  **(correta)**
+    - C) 8 (por que está errada: 8 é apenas o número de arestas da pirâmide quadrangular.)
+    - D) 12 (por que está errada: 12 é o número de vértices do prisma hexagonal.)
+    - Acerto: Correto! O prisma hexagonal tem 3 × 6 = 18 arestas e a pirâmide quadrangular tem 2 × 4 = 8 arestas. Diferença: 18 − 8 = 10.
+    - Erro: A resposta certa é 10. Calcule 3 × 6 = 18 arestas para o prisma e 2 × 4 = 8 para a pirâmide; 18 − 8 = 10.
     - Obs.: ____________________
 
 ### 9G1.3: Planificações e vistas
@@ -21784,7 +22414,7 @@ Obs.: ____________________
 
 ### 9G2.8: Ponto médio e distância no plano cartesiano
 
-42 questões (18 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+53 questões (24 fáceis, 17 médias, 12 difíceis), 1 lição(ões).
 
 ### Lição 9G2.8_l01: Ponto médio e distância no plano cartesiano
 
@@ -22187,9 +22817,102 @@ Obs.: ____________________
     - Erro: Ache o ponto médio M(5, 4) primeiro e depois calcule d(A, M).
     - Obs.: ____________________
 
+- [ ] **9G2.8_q078** (numérica, fácil, fonte: ia) Na figura, qual é a distância entre os pontos A(1, 2) e B(7, 2)? Escreva apenas o número.
+    - Resposta: **6** (forma pedida: decimal)
+    - Erro previsto 8: Somou as coordenadas x (1 + 7) em vez de subtrair.
+    - Erro previsto 4: Calculou a coordenada x do ponto médio (1 + 7) ÷ 2.
+    - Acerto: Correto! Como o segmento é horizontal (y igual a 2), a distância é 7 − 1 = 6.
+    - Erro: Subtraia as coordenadas x: 7 − 1 = 6.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q079** (múltipla escolha, média, fonte: ia) Qual é o ponto médio M do segmento PQ mostrado na figura, com P(2, 2) e Q(6, 6)?
+    - A) (3, 3) (por que está errada: Calculou a média incorreta entre 2 e 6.)
+    - B) (4, 4)  **(correta)**
+    - C) (8, 8) (por que está errada: Somou (2 + 6, 2 + 6) sem dividir por 2.)
+    - D) (2, 2) (por que está errada: Subtraíu (6 − 2) ÷ 2 em vez de somar e dividir por 2.)
+    - Acerto: Correto! M = ((2 + 6) ÷ 2, (2 + 6) ÷ 2) = (4, 4).
+    - Erro: A resposta certa é (4, 4). Tire a média de x e a média de y: (2 + 6) ÷ 2 = 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q080** (múltipla escolha, fácil, fonte: ia) Qual é a distância entre os pontos A(1, 1) e B(4, 5) no plano cartesiano da figura?
+    - A) 5  **(correta)**
+    - B) 7 (por que está errada: Apenas somou as diferenças 3 + 4 = 7 sem aplicar Pitágoras.)
+    - C) 6 (por que está errada: Erro de cálculo ao aplicar a fórmula da distância.)
+    - D) 4 (por que está errada: Informou apenas a diferença em y (5 − 1 = 4).)
+    - Acerto: Correto! Δx = 4 − 1 = 3 e Δy = 5 − 1 = 4. Por Pitágoras: d² = 3² + 4² = 25 → d = 5.
+    - Erro: A resposta certa é 5. Calcule a hipotenusa de catetos 3 e 4: d = 5.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q081** (numérica, difícil, fonte: ia) Na figura, M(3, 2) é o ponto médio do segmento AB, com A(0, 0). Qual é a soma das coordenadas x + y da extremidade B? Escreva apenas o número.
+    - Resposta: **10** (forma pedida: decimal)
+    - Erro previsto 5: Somou as coordenadas do ponto médio (3 + 2) em vez da extremidade B.
+    - Erro previsto 6: Informou apenas a coordenada x de B.
+    - Acerto: Correto! Como M é o ponto médio de A(0, 0) e B(x, y), temos x = 2 × 3 = 6 e y = 2 × 2 = 4. Soma: 6 + 4 = 10.
+    - Erro: Dobre as coordenadas de M para achar B(6, 4). A soma é 6 + 4 = 10.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q082** (múltipla escolha, média, fonte: ia) Qual é a distância entre os pontos R(1, 2) e S(9, 8) mostrados na figura?
+    - A) 14 (por que está errada: Somou Δx + Δy (8 + 6 = 14) em vez de aplicar Pitágoras.)
+    - B) 8 (por que está errada: Considerou apenas a diferença em x (9 − 1 = 8).)
+    - C) 10  **(correta)**
+    - D) 12 (por que está errada: Erro de cálculo ao extrair a raiz de 100.)
+    - Acerto: Correto! Δx = 8 e Δy = 6. Logo, d² = 8² + 6² = 64 + 36 = 100 → d = 10.
+    - Erro: A resposta certa é 10. Calcule d² = (9 − 1)² + (8 − 2)² = 100 → d = 10.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q083** (múltipla escolha, difícil, fonte: ia) De acordo com as coordenadas da tabela, qual é o ponto médio do segmento CD?
+    - A) (3, 3) (por que está errada: Subtraiu em vez de somar para calcular a média.)
+    - B) (1, 2)  **(correta)**
+    - C) (2, 4) (por que está errada: Somou (−2 + 4, 5 − 1) e esqueceu de dividir por 2.)
+    - D) (−1, 2) (por que está errada: Trocou o sinal da coordenada x do ponto médio.)
+    - Acerto: Correto! M = ((−2 + 4) ÷ 2, (5 − 1) ÷ 2) = (2 ÷ 2, 4 ÷ 2) = (1, 2).
+    - Erro: A resposta certa é (1, 2). Faça a média aritmética de cada coordenada.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q084** (verdadeiro ou falso, fácil, fonte: ia) O ponto médio do segmento que liga os pontos (0, 0) e (6, 8) é (3, 4).
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! ((0 + 6) ÷ 2, (0 + 8) ÷ 2) = (3, 4).
+    - Erro: É verdadeiro. A metade de 6 é 3 e a metade de 8 é 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q085** (múltipla escolha, fácil, fonte: ia) Qual é a distância entre os pontos (3, 1) e (3, 9)?
+    - A) 10 (por que está errada: Somou 1 + 9 em vez de subtrair.)
+    - B) 6 (por que está errada: Subtraiu 9 − 3 usando x em vez de y.)
+    - C) 4 (por que está errada: Dividiu a distância correta por 2.)
+    - D) 8  **(correta)**
+    - Acerto: Correto! Como x é igual a 3 nos dois pontos, a distância vertical é 9 − 1 = 8.
+    - Erro: A resposta certa é 8. Subtraia as coordenadas y: 9 − 1 = 8.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q086** (múltipla escolha, fácil, fonte: ia) Qual é a distância do ponto (3, 4) até a origem (0, 0)?
+    - A) 5  **(correta)**
+    - B) 7 (por que está errada: Somou 3 + 4 = 7 em vez de aplicar Pitágoras.)
+    - C) 12 (por que está errada: Multiplicou 3 × 4 = 12.)
+    - D) 1 (por que está errada: Subtraiu 4 − 3 = 1.)
+    - Acerto: Correto! d² = 3² + 4² = 9 + 16 = 25 → d = 5.
+    - Erro: A resposta certa é 5. Aplique Pitágoras com os catetos 3 e 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q087** (numérica, média, fonte: ia) Qual é a coordenada x do ponto médio do segmento que liga (−4, 3) e (10, 7)? Escreva apenas o número.
+    - Resposta: **3** (forma pedida: decimal)
+    - Erro previsto 7: Calculou (10 + 4) ÷ 2 ignorando o sinal negativo de −4.
+    - Erro previsto 6: Somou −4 + 10 = 6 e esqueceu de dividir por 2.
+    - Acerto: Correto! x = (−4 + 10) ÷ 2 = 6 ÷ 2 = 3.
+    - Erro: Calcule a média das abscissas: (−4 + 10) ÷ 2 = 3.
+    - Obs.: ____________________
+
+- [ ] **9G2.8_q088** (múltipla escolha, fácil, fonte: ia) Qual é o ponto médio do segmento que liga (2, 4) e (8, 10)?
+    - A) (6, 6) (por que está errada: Subtraiu as coordenadas (8 − 2, 10 − 4).)
+    - B) (10, 14) (por que está errada: Somou as coordenadas sem dividir por 2.)
+    - C) (5, 7)  **(correta)**
+    - D) (4, 5) (por que está errada: Dividiu apenas um dos pontos por 2.)
+    - Acerto: Correto! M = ((2 + 8) ÷ 2, (4 + 10) ÷ 2) = (5, 7).
+    - Erro: A resposta certa é (5, 7). Tire a média de x e de y.
+    - Obs.: ____________________
+
 ### 9G1.1: Transformações no plano (reflexão, translação, rotação)
 
-44 questões (22 fáceis, 12 médias, 10 difíceis), 1 lição(ões).
+53 questões (27 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.1_l01: Transformações no plano (reflexão, translação, rotação)
 
@@ -22602,9 +23325,86 @@ Obs.: ____________________
     - Erro: A resposta correta é 72. 360° ÷ 5 = 72°.
     - Obs.: ____________________
 
+- [ ] **9G1.1_q080** (múltipla escolha, média, fonte: ia) No plano cartesiano da figura, qual transformação geométrica leva o triângulo T₁ ao triângulo T₂?
+    - A) Reflexão em relação ao eixo y  **(correta)**
+    - B) Reflexão em relação ao eixo x (por que está errada: A reflexão no eixo x levaria o triângulo para o 4º quadrante, com y negativo.)
+    - C) Translação para cima (por que está errada: Uma translação para cima manteria a figura no 1º quadrante.)
+    - D) Rotação de 180° em torno da origem (por que está errada: A rotação de 180° na origem levaria T₁ para o 3º quadrante.)
+    - Acerto: Correto! Cada ponto (x, y) de T₁ vira (−x, y) em T₂, o que caracteriza uma reflexão em relação ao eixo y.
+    - Erro: A resposta certa é Reflexão em relação ao eixo y. Apenas o sinal de x muda, espelhando o triângulo pelo eixo vertical.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q081** (múltipla escolha, média, fonte: ia) No plano cartesiano da figura, o retângulo F₂ foi obtido a partir de F₁ por qual transformação centrada na origem?
+    - A) Reflexão em relação ao eixo x (por que está errada: A reflexão no eixo x colocaria F₂ no 4º quadrante.)
+    - B) Translação de 2 unidades para a esquerda (por que está errada: Uma translação manteria o lado maior na horizontal, mas em F₂ ele está na vertical.)
+    - C) Rotação de 90° no sentido anti-horário  **(correta)**
+    - D) Rotação de 180° (por que está errada: A rotação de 180° colocaria F₂ no 3º quadrante.)
+    - Acerto: Correto! O lado maior que era horizontal em F₁ ficou vertical em F₂, e cada ponto (x, y) virou (−y, x): rotação de 90° no sentido anti-horário.
+    - Erro: A resposta certa é Rotação de 90° no sentido anti-horário. A figura girou um quarto de volta do 1º para o 2º quadrante em torno de (0, 0).
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q082** (múltipla escolha, fácil, fonte: ia) Observando o deslocamento do triângulo A para o triângulo B na figura, qual regra representa essa translação?
+    - A) (x + 1, y + 3) (por que está errada: Inverteu os deslocamentos horizontal e vertical.)
+    - B) (x − 3, y − 1) (por que está errada: Colocou os sinais negativos, indicando deslocamento para esquerda e para baixo.)
+    - C) (x + 3, y − 1) (por que está errada: Trocou o sinal de y, indicando deslocamento para baixo em vez de para cima.)
+    - D) (x + 3, y + 1)  **(correta)**
+    - Acerto: Correto! O triângulo andou 3 unidades para a direita (+3 em x) e 1 unidade para cima (+1 em y): (x + 3, y + 1).
+    - Erro: A resposta certa é (x + 3, y + 1). Compare o vértice inferior esquerdo de A (0, 1) com o de B (3, 2): somou-se 3 em x e 1 em y.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q083** (numérica, fácil, fonte: ia) Na figura, o ponto P(1, 2) sofreu uma translação horizontal para a direita até o ponto Q(5, 2). De quantas unidades foi essa translação? Escreva apenas o número.
+    - Resposta: **4** (forma pedida: decimal)
+    - Erro previsto 6: Somou as coordenadas x (1 + 5) em vez de subtrair (5 − 1).
+    - Erro previsto 5: Informou a coordenada x final em vez do deslocamento.
+    - Acerto: Correto! A coordenada x foi de 1 para 5: 5 − 1 = 4 unidades para a direita.
+    - Erro: Subtraia a posição inicial da final no eixo x: 5 − 1 = 4 unidades.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q084** (múltipla escolha, fácil, fonte: ia) Qual é a imagem do ponto (4, −2) após uma reflexão em relação ao eixo x?
+    - A) (−4, −2) (por que está errada: Trocou o sinal de x (isso é reflexão no eixo y).)
+    - B) (4, 2)  **(correta)**
+    - C) (−4, 2) (por que está errada: Trocou os dois sinais (isso é rotação de 180° na origem).)
+    - D) (−2, 4) (por que está errada: Trocou a ordem das coordenadas.)
+    - Acerto: Correto! Na reflexão em relação ao eixo x, mantemos x e trocamos o sinal de y: (4, −2) vira (4, 2).
+    - Erro: A resposta certa é (4, 2). Refletir no eixo x mantém a coordenada x e inverte apenas o sinal de y.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q085** (numérica, difícil, fonte: ia) Na figura, o ponto M(2, 3) sofre primeiro uma reflexão no eixo y e, em seguida, uma translação de 4 unidades para baixo. Qual é a soma das coordenadas x + y do ponto final? Escreva apenas o número.
+    - Resposta: **-3** (forma pedida: decimal)
+    - Erro previsto 1: Esqueceu de trocar o sinal de x na reflexão pelo eixo y: 2 + (−1) = 1.
+    - Erro previsto 5: Moveu para cima (+4) em vez de para baixo (−4).
+    - Erro previsto -2: Informou apenas a coordenada x final (−2).
+    - Acerto: Correto! Reflexão no eixo y: M(2, 3) → (−2, 3). Descendo 4 unidades: (−2, 3 − 4) = (−2, −1). Soma: −2 + (−1) = −3.
+    - Erro: Reflita no eixo y: (−2, 3). Depois subtraia 4 de y: (−2, −1). A soma é −2 + (−1) = −3.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q086** (verdadeiro ou falso, fácil, fonte: ia) Uma translação altera a posição de uma figura no plano cartesiano, mas mantém inalterados seu tamanho e sua forma.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! A translação apenas desloca a figura sem girar, espelhar ou mudar suas medidas.
+    - Erro: É verdadeiro. Translações são isometrias: preservam comprimentos, ângulos, forma e tamanho.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q087** (múltipla escolha, fácil, fonte: ia) Aplicando a regra de translação (x − 2, y + 5) ao ponto (3, −1), qual ponto obtemos?
+    - A) (1, 4)  **(correta)**
+    - B) (5, 4) (por que está errada: Somou 2 em x em vez de subtrair 2.)
+    - C) (1, −6) (por que está errada: Subtraiu 5 em y em vez de somar 5.)
+    - D) (5, −6) (por que está errada: Trocou os sinais dos dois deslocamentos.)
+    - Acerto: Correto! Calculamos x = 3 − 2 = 1 e y = −1 + 5 = 4, obtendo (1, 4).
+    - Erro: A resposta certa é (1, 4). Substitua diretamente: 3 − 2 = 1 e −1 + 5 = 4.
+    - Obs.: ____________________
+
+- [ ] **9G1.1_q088** (múltipla escolha, média, fonte: ia) Uma rotação de 180° em torno da origem (0, 0) leva o ponto (−3, 5) para qual quadrante?
+    - A) 1º quadrante (por que está errada: No 1º quadrante, x e y seriam ambos positivos.)
+    - B) 4º quadrante  **(correta)**
+    - C) 2º quadrante (por que está errada: O ponto (−3, 5) já está no 2º quadrante.)
+    - D) 3º quadrante (por que está errada: No 3º quadrante, x e y seriam ambos negativos.)
+    - Acerto: Correto! A rotação de 180° troca os dois sinais: (−3, 5) vira (3, −5), que fica no 4º quadrante.
+    - Erro: A resposta certa é 4º quadrante. Girar 180° na origem transforma (x, y) em (−x, −y): (3, −5) está no 4º quadrante.
+    - Obs.: ____________________
+
 ### 9G2.1: Deslocamento em mapas e plantas
 
-39 questões (18 fáceis, 12 médias, 9 difíceis), 1 lição(ões).
+53 questões (26 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G2.1_l01: Deslocamento em mapas e plantas
 
@@ -22974,6 +23774,122 @@ Obs.: ____________________
     - D) Norte (por que está errada: Norte não confere: norte é 360°.)
     - Acerto: Isso! N → L → S → O (270°).
     - Erro: 270° horário equivale a 90° anti-horário.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q075** (numérica, média, contextualizada, fonte: ia) Na malha do bairro mostrada na figura, cada lado de quadrícula equivale a 100 m. Qual é a distância total percorrida, em metros, no trajeto azul de P até E? Escreva apenas o número.
+    - Resposta: **500** (forma pedida: decimal)
+    - Erro previsto 5: Contou corretamente as 5 quadras, mas esqueceu de multiplicar por 100 m.
+    - Erro previsto 600: Contou uma quadra a mais no percurso.
+    - Acerto: Correto! São 3 quadras para leste + 2 para norte = 5 quadras. Como cada uma vale 100 m: 5 × 100 = 500 m.
+    - Erro: Conte os lados de quadrícula ao longo do traço azul (3 + 2 = 5) e multiplique por 100 m: 500 m.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q076** (múltipla escolha, difícil, contextualizada, fonte: ia) Seguindo o trajeto azul do ponto A até o ponto B na malha da figura, qual sequência de movimentos descreve exatamente o percurso?
+    - A) 2 Leste, 2 Norte, 2 Leste, 1 Norte  **(correta)**
+    - B) 2 Oeste, 2 Norte, 2 Oeste, 1 Norte (por que está errada: Inverteu Leste por Oeste (o caminho vai para a direita no mapa).)
+    - C) 2 Leste, 3 Norte, 2 Leste (por que está errada: Juntou todo o deslocamento para o norte antes de virar para o leste pela segunda vez.)
+    - D) 3 Leste, 2 Norte, 1 Leste, 1 Norte (por que está errada: O primeiro trecho horizontal tem 2 quadras, e não 3.)
+    - Acerto: Correto! Saindo de A: 2 quadras a Leste, 2 ao Norte, 2 a Leste e 1 ao Norte até chegar em B.
+    - Erro: A resposta certa é 2 Leste, 2 Norte, 2 Leste, 1 Norte. Siga trecho por trecho a partir de A respeitando a seta N.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q077** (múltipla escolha, fácil, contextualizada, fonte: ia) De acordo com a planta baixa mostrada na figura, qual cômodo fica exatamente ao sul da Sala?
+    - A) Quarto (por que está errada: O Quarto fica ao leste da Sala, não ao sul.)
+    - B) Cozinha  **(correta)**
+    - C) Banheiro (por que está errada: O Banheiro fica ao sudeste da Sala (ao sul do Quarto).)
+    - D) Nenhum cômodo (por que está errada: A Cozinha está logo abaixo da Sala, na direção sul.)
+    - Acerto: Correto! Com o Norte apontando para cima, o Sul é para baixo: logo abaixo da Sala fica a Cozinha.
+    - Erro: A resposta certa é Cozinha. Observe a seta N para cima; o cômodo diretamente ao sul (abaixo) da Sala é a Cozinha.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q078** (múltipla escolha, média, contextualizada, fonte: ia) No mapa cartesiano da figura, uma pessoa sai da Praça em (2, 2) para ir até o Museu em (6, 4). Qual deslocamento ela precisa fazer?
+    - A) 2 unidades a Leste e 4 ao Norte (por que está errada: Inverteu os deslocamentos em x (Leste) e y (Norte).)
+    - B) 4 unidades a Oeste e 2 ao Sul (por que está errada: Inverteu os sentidos (foi para esquerda e para baixo).)
+    - C) 6 unidades a Leste e 4 ao Norte (por que está errada: Usou as coordenadas finais (6, 4) sem descontar o ponto de partida (2, 2).)
+    - D) 4 unidades a Leste e 2 ao Norte  **(correta)**
+    - Acerto: Correto! Em x (Leste): 6 − 2 = 4. Em y (Norte): 4 − 2 = 2.
+    - Erro: A resposta certa é 4 unidades a Leste e 2 ao Norte. Subtraia as coordenadas: (6 − 2, 4 − 2) = (4, 2).
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q079** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha da figura, para ir em linha reta do ponto X até o ponto Y, qual deslocamento deve ser feito?
+    - A) 2 quadras para o Norte  **(correta)**
+    - B) 2 quadras para o Sul (por que está errada: Sul aponta para baixo, mas Y está acima de X.)
+    - C) 2 quadras para o Leste (por que está errada: Leste aponta para a direita.)
+    - D) 2 quadras para o Oeste (por que está errada: Oeste aponta para a esquerda.)
+    - Acerto: Correto! O segmento sobe exatamente 2 quadras na direção da seta N (Norte).
+    - Erro: A resposta certa é 2 quadras para o Norte. O ponto Y está duas quadrículas diretamente acima de X.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q080** (múltipla escolha, média, contextualizada, fonte: ia) No croqui de parque da figura, uma caminhada começa no portão P, vai 3 quadras para Leste até o lago L e depois 2 quadras para Norte. Em qual ponto ela termina?
+    - A) No portão P (por que está errada: P é o ponto de partida.)
+    - B) No lago L (por que está errada: L é o ponto intermediário após 3 quadras para Leste.)
+    - C) Na quadra Q (por que está errada: Q fica a sudeste do lago L, não ao norte.)
+    - D) No mirante M  **(correta)**
+    - Acerto: Correto! Saindo de L e subindo 2 quadras para o Norte, chegamos exatamente ao mirante M.
+    - Erro: A resposta certa é No mirante M. De P a L são 3 quadras a Leste; de L, subindo 2 ao Norte, chega-se a M.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q081** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma pessoa caminha 3 quarteirões para o Leste e depois vira à esquerda. Para qual direção cardeal ela passou a caminhar?
+    - A) Sul (por que está errada: Virando à direita a partir do Leste é que se vai para o Sul.)
+    - B) Norte  **(correta)**
+    - C) Oeste (por que está errada: Oeste é a direção oposta (meia-volta de 180°).)
+    - D) Leste (por que está errada: Continuaria no Leste apenas se seguisse em frente.)
+    - Acerto: Correto! Quem está olhando para o Leste e gira 90° à esquerda passa a olhar para o Norte.
+    - Erro: A resposta certa é Norte. Imagine a rosa dos ventos: à esquerda do Leste (sentido anti-horário) está o Norte.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q082** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma planta de sala desenhada na escala 1 : 100 (1 cm no desenho = 100 cm reais), uma parede de 4 m aparece com quantos centímetros?
+    - A) 40 cm (por que está errada: Dividiu por 10 em vez de 100.)
+    - B) 0,4 cm (por que está errada: Dividiu por 1000 em vez de 100.)
+    - C) 4 cm  **(correta)**
+    - D) 400 cm (por que está errada: 400 cm é o tamanho real da parede, não o do desenho.)
+    - Acerto: Correto! 4 m = 400 cm reais. Na escala 1 : 100, dividimos por 100: 400 ÷ 100 = 4 cm.
+    - Erro: A resposta certa é 4 cm. Converta 4 m para 400 cm e divida por 100.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q083** (verdadeiro ou falso, difícil, contextualizada, fonte: ia) No caminho azul da figura, saindo de A até B, a pessoa caminhou 3 quadras para Leste e 4 quadras para Sul.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! Na figura, o trajeto vai 4 quadras para Leste (e não 3) e 3 quadras para Sul (e não 4).
+    - Erro: É falso. Os números foram invertidos: o percurso real é 4 quadras para Leste e 3 para Sul.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q084** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Quem caminha 5 quarteirões para o Norte e depois 5 quarteirões para o Sul retorna exatamente ao ponto de partida.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Norte e Sul são direções opostas, então deslocamentos iguais se anulam.
+    - Erro: É verdadeiro. Avançar 5 e recuar 5 na mesma direção leva ao mesmo ponto inicial.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q085** (numérica, média, contextualizada, fonte: ia) Um robô parte da origem (0, 0) e anda 6 m para Leste, 4 m para Norte e 2 m para Oeste. Qual é a coordenada x (em metros) da sua posição final? Escreva apenas o número.
+    - Resposta: **4** (forma pedida: decimal)
+    - Erro previsto 8: Somou os 2 m para Oeste em vez de subtrair.
+    - Erro previsto 12: Somou todas as distâncias sem separar direções.
+    - Acerto: Correto! No eixo horizontal (Leste/Oeste): 6 − 2 = 4 m.
+    - Erro: Para achar x, considere apenas Leste (+6) e Oeste (−2): 6 − 2 = 4.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q086** (múltipla escolha, fácil, contextualizada, fonte: ia) Em um estacionamento, um carro está voltado para o Norte e faz uma curva de 90° para a direita. Para qual direção ele ficou voltado?
+    - A) Oeste (por que está errada: Oeste fica 90° à esquerda do Norte.)
+    - B) Sul (por que está errada: Sul fica a 180° do Norte.)
+    - C) Leste  **(correta)**
+    - D) Norte (por que está errada: Continuaria no Norte se seguisse reto.)
+    - Acerto: Correto! Girando 90° à direita (sentido horário) a partir do Norte, chega-se ao Leste.
+    - Erro: A resposta certa é Leste. Na rosa dos ventos, a direita do Norte é sempre o Leste.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q087** (múltipla escolha, fácil, contextualizada, fonte: ia) Vendo um dado comum ou um cubo de frente, qual é o formato bidimensional da vista frontal de um cubo?
+    - A) Quadrado  **(correta)**
+    - B) Triângulo (por que está errada: Triângulos aparecem em vistas frontais de pirâmides ou cones.)
+    - C) Círculo (por que está errada: Círculos aparecem em vistas de esferas ou bases de cilindros.)
+    - D) Hexágono (por que está errada: O hexágono aparece em vistas diagonais específicas, não na vista frontal.)
+    - Acerto: Correto! Todas as faces de um cubo são quadrados, então sua vista frontal é um quadrado.
+    - Erro: A resposta certa é Quadrado. Ao olhar um cubo exatamente de frente, enxerga-se apenas uma face quadrada.
+    - Obs.: ____________________
+
+- [ ] **9G2.1_q088** (numérica, fácil, contextualizada, fonte: ia) Um drone decola de um ponto A, voa 7 m para Leste e 3 m para Leste novamente. Quantos metros ele ficou distante de A? Escreva apenas o número.
+    - Resposta: **10** (forma pedida: decimal)
+    - Erro previsto 4: Subtraiu 7 − 3 como se fossem direções opostas.
+    - Acerto: Correto! Como os dois deslocamentos foram no mesmo sentido (Leste), somamos: 7 + 3 = 10 m.
+    - Erro: Some os dois avanços na mesma direção: 7 + 3 = 10 m.
     - Obs.: ____________________
 
 ### 9A1.5: Equação com duas variáveis e reta

@@ -101,6 +101,9 @@ test('conferencia.mjs anota ok e problema, atualiza a ficha e o conferir-lote mo
 
 test('aprovar-lote: sem a conferência do Claude não aprova; com ela a imagem vai para conteudo-2027/imagens com o id definitivo', () => {
   const antes = cx.lerJson('conteudo-2027/questoes/9G1.1.json').length;
+  // A 9G1.1 já tem imagens reais no banco: o teste conta só o que ele mesmo traz.
+  const imagensAntes = cx.lerJson('conteudo-2027/questoes/9G1.1.json').filter((q) => q.imagem).length;
+  const arquivosAntes = cx.listar('conteudo-2027/imagens/9G1.1').length;
   const r = cx.rodar(['ferramentas/aprovar-lote.mjs', 'caixa-img']);
   assert.equal(r.status, 1);
   assert.match(r.saida, /sem a conferência do Claude/);
@@ -117,12 +120,12 @@ test('aprovar-lote: sem a conferência do Claude não aprova; com ela a imagem v
   assert.equal(ok.status, 0, ok.saida);
   const banco = cx.lerJson('conteudo-2027/questoes/9G1.1.json');
   const novas = banco.filter((q) => q.imagem);
-  assert.equal(novas.length, 2, 'a questão tirada pelo professor ficou de fora');
+  assert.equal(novas.length, imagensAntes + 2, 'a questão tirada pelo professor ficou de fora');
   for (const q of novas) {
     assert.equal(q.imagem.arquivo, `${q.id}.svg`);
     assert.ok(lerSvg(cx.lerBytes(`conteudo-2027/imagens/9G1.1/${q.id}.svg`)).largura > 0);
   }
-  assert.deepEqual(cx.listar('conteudo-2027/imagens/9G1.1').length, 2);
+  assert.deepEqual(cx.listar('conteudo-2027/imagens/9G1.1').length, arquivosAntes + 2);
   assert.ok(!cx.existe('conteudo-2027/rascunho/imagens/caixa-img'), 'a pasta do rascunho some, com a imagem da questão tirada');
   assert.equal(cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']).status, 0, 'o conferidor aceita o banco com as imagens novas');
 });
