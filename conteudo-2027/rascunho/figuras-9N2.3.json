@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "9N2.3_q001",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia",
+      "referencia": "exemplo do formato 2027 (parte 1b), aprovado pelo professor em 09/12/2026"
+    },
+    "enunciado": "A etiqueta mostra o preço de uma camiseta e o desconto da promoção. Qual é o novo preço da camiseta?",
+    "alternativas": [
+      "R$ 20,00",
+      "R$ 60,00",
+      "R$ 55,00",
+      "R$ 100,00"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 25% de 80 é 80 ÷ 4 = 20. Novo preço: 80 − 20 = R$ 60,00.",
+    "explicacao_erro": "Primeiro calcule o desconto: 25% de 80 = 20. Depois tire do preço: 80 − 20 = R$ 60,00.",
+    "explicacao_alternativas": {
+      "A": "R$ 20,00 é o valor do desconto, e não o novo preço.",
+      "C": "Foram tirados 25 reais, mas o desconto é 25% de 80, que dá 20 reais.",
+      "D": "O desconto foi somado ao preço; desconto diminui o valor."
+    },
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Etiqueta da camiseta",
+        "cabecalho": [
+          "Preço antes",
+          "Desconto"
+        ],
+        "linhas": [
+          [
+            "R$ 80,00",
+            "25%"
+          ]
+        ]
+      },
+      "descricao": "Etiqueta de uma camiseta: preço antes R$ 80,00 e desconto de 25%."
+    }
+  },
+  {
+    "id": "9N2.3_q052",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A etiqueta mostra o preço de uma camiseta e o desconto recebido. Qual foi o valor do desconto?",
+    "explicacao_acerto": "Correto! 10% de R$ 60,00 é 60 ÷ 10 = R$ 6,00.",
+    "explicacao_erro": "A resposta certa é R$ 6,00. Para calcular 10% de um valor, divida-o por 10: 60 ÷ 10 = 6.",
+    "conta": "(10/100) × 60",
+    "alternativas": [
+      "R$ 10,00",
+      "R$ 6,00",
+      "R$ 54,00",
+      "R$ 0,60"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "R$ 10,00 seria o desconto apenas se a camiseta custasse R$ 100,00.",
+      "C": "R$ 54,00 é o preço final após o desconto, e não o valor do desconto.",
+      "D": "R$ 0,60 corresponde a 1% de R$ 60,00."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Etiqueta da camiseta",
+        "cabecalho": [
+          "Preço antes",
+          "Desconto"
+        ],
+        "linhas": [
+          [
+            "R$ 60,00",
+            "10%"
+          ]
+        ]
+      },
+      "descricao": "Etiqueta de uma camiseta: preço antes R$ 60,00 e desconto de 10%."
+    }
+  },
+  {
+    "id": "9N2.3_q056",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A etiqueta mostra o preço de um tênis e o desconto para pagamento à vista. Qual será o valor final pago pelo tênis em reais?",
+    "explicacao_acerto": "Correto! O desconto é 20% de 150 = R$ 30,00; subtraindo: 150 − 30 = R$ 120,00.",
+    "explicacao_erro": "Calcule 20% de 150 (= 30) e subtraia do preço original: 150 − 30 = 120 reais.",
+    "conta": "150 - (20/100) × 150",
+    "resposta": "120",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Calculou apenas o valor do desconto (R$ 30,00), esquecendo de subtrair de R$ 150,00."
+      },
+      {
+        "resposta": "130",
+        "motivo": "Subtraíu 20 reais fixos em vez de 20% de 150."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Etiqueta do tênis",
+        "cabecalho": [
+          "Preço",
+          "Desconto à vista"
+        ],
+        "linhas": [
+          [
+            "R$ 150,00",
+            "20%"
+          ]
+        ]
+      },
+      "descricao": "Etiqueta de um tênis: preço R$ 150,00 e desconto de 20% para pagamento à vista."
+    }
+  },
+  {
+    "id": "9N2.3_q057",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o aluguel de um imóvel e o reajuste que ele sofreu. Qual passou a ser o novo valor do aluguel?",
+    "explicacao_acerto": "Correto! 12% de 800 = 0,12 × 800 = R$ 96,00; somando ao valor anterior: 800 + 96 = R$ 896,00.",
+    "explicacao_erro": "A resposta certa é R$ 896,00. Calcule 12% de 800 (= 96) e some ao aluguel inicial: 800 + 96 = 896.",
+    "conta": "800 + (12/100) × 800",
+    "alternativas": [
+      "R$ 812,00",
+      "R$ 896,00",
+      "R$ 96,00",
+      "R$ 920,00"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Foram somados R$ 12,00 fixos em vez de 12% de R$ 800,00.",
+      "C": "R$ 96,00 é apenas o valor do aumento, faltando somar aos R$ 800,00.",
+      "D": "R$ 920,00 corresponderia a um aumento de 15%."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Reajuste do aluguel",
+        "cabecalho": [
+          "Aluguel antes",
+          "Reajuste (aumento)"
+        ],
+        "linhas": [
+          [
+            "R$ 800,00",
+            "12%"
+          ]
+        ]
+      },
+      "descricao": "Tabela do aluguel de um imóvel: antes R$ 800,00, reajuste de 12%."
+    }
+  },
+  {
+    "id": "9N2.3_q061",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra o preço de um produto antes e depois do aumento. Qual foi o percentual de aumento?",
+    "explicacao_acerto": "Correto! O aumento foi de R$ 20,00 sobre R$ 80,00: 20 ÷ 80 = 0,25 = 25%.",
+    "explicacao_erro": "A resposta certa é 25%. Divida o valor do aumento (100 − 80 = 20) pelo preço inicial (80): 20 ÷ 80 = 0,25 = 25%.",
+    "conta": "((100 - 80) ÷ 80) × 100",
+    "alternativas": [
+      "20%",
+      "25%",
+      "80%",
+      "125%"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "R$ 20,00 foi o aumento em reais, mas R$ 20,00 sobre R$ 80,00 equivale a 25%, e não 20%.",
+      "C": "80% é a razão entre o preço antigo e o novo (80/100).",
+      "D": "125% é o fator total (100/80), mas o aumento foi apenas o que passou de 100% (25%)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço do produto",
+        "cabecalho": [
+          "Antes",
+          "Depois"
+        ],
+        "linhas": [
+          [
+            "R$ 80,00",
+            "R$ 100,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com o preço de um produto: antes R$ 80,00, depois R$ 100,00."
+    }
+  },
+  {
+    "id": "9N2.3_q062",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A etiqueta mostra o preço de um celular e o aumento que ele teve. Qual é o novo preço do celular em reais?",
+    "explicacao_acerto": "Correto! 8% de 1.200 = 0,08 × 1.200 = R$ 96,00; somando: 1.200 + 96 = R$ 1.296,00.",
+    "explicacao_erro": "Calcule 8% de 1.200 (= 96) e some ao valor inicial: 1.200 + 96 = 1.296 reais.",
+    "conta": "1200 + (8/100) × 1200",
+    "resposta": "1296",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "96",
+        "motivo": "Calculou apenas o valor do aumento (R$ 96,00), esquecendo de somar aos R$ 1.200,00."
+      },
+      {
+        "resposta": "1208",
+        "motivo": "Somou 8 reais fixos em vez de 8% de 1.200."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Etiqueta do celular",
+        "cabecalho": [
+          "Preço antes",
+          "Aumento"
+        ],
+        "linhas": [
+          [
+            "R$ 1.200,00",
+            "8%"
+          ]
+        ]
+      },
+      "descricao": "Etiqueta de um celular: preço antes R$ 1.200,00 e aumento de 8%."
+    }
+  },
+  {
+    "id": "9N2.3_q074",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Quanto rendeu de juros? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "R$ 10,00 é o juro de 1 mês. Foram 3 meses."
+      },
+      {
+        "resposta": "530",
+        "motivo": "R$ 530,00 é o montante. A pergunta pede só os juros."
+      }
+    ],
+    "explicacao_acerto": "Correto! J = 500 · <span class=\"frac\"><span>2</span><span>100</span></span> · 3 = 10 · 3 = R$ 30,00.",
+    "explicacao_erro": "J = 500 · <span class=\"frac\"><span>2</span><span>100</span></span> · 3 = 10 · 3 = R$ 30,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês",
+          "Tempo"
+        ],
+        "linhas": [
+          [
+            "R$ 500,00",
+            "2%",
+            "3 meses"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: capital R$ 500,00, taxa ao mês 2%, tempo 3 meses."
+    }
+  },
+  {
+    "id": "9N2.3_q075",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Qual o montante no final? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "resposta": "1440",
+    "erros_previstos": [
+      {
+        "resposta": "240",
+        "motivo": "R$ 240,00 são só os juros. O montante é o capital mais os juros."
+      },
+      {
+        "resposta": "1260",
+        "motivo": "R$ 1.260,00 é o montante de 1 mês só. Foram 4 meses."
+      }
+    ],
+    "explicacao_acerto": "Correto! J = 1 200 · <span class=\"frac\"><span>5</span><span>100</span></span> · 4 = 240. M = 1 200 + 240 = R$ 1.440,00.",
+    "explicacao_erro": "J = 1 200 · <span class=\"frac\"><span>5</span><span>100</span></span> · 4 = 240. M = 1 200 + 240 = R$ 1.440,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês",
+          "Tempo"
+        ],
+        "linhas": [
+          [
+            "R$ 1.200,00",
+            "5%",
+            "4 meses"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: capital R$ 1.200,00, taxa ao mês 5%, tempo 4 meses."
+    }
+  },
+  {
+    "id": "9N2.3_q078",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as duas formas de pagar um produto. Qual a taxa de juros cobrada sobre o preço à vista?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "alternativas": [
+      "15%",
+      "30%",
+      "115%",
+      "13%"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "R$ 30,00 é o valor dos juros, não a porcentagem. Falta comparar com os R$ 200,00.",
+      "C": "<span class=\"frac\"><span>230</span><span>200</span></span> = 115% é o preço a prazo comparado ao à vista. Os juros são 115% − 100%.",
+      "D": "Dividiu os juros pelo preço a prazo (R$ 230,00); a taxa é sobre o preço à vista."
+    },
+    "explicacao_acerto": "Correto! Juros: 230 − 200 = 30. Taxa: <span class=\"frac\"><span>30</span><span>200</span></span> = <span class=\"frac\"><span>15</span><span>100</span></span> = 15%.",
+    "explicacao_erro": "Juros: 230 − 200 = 30. Taxa: <span class=\"frac\"><span>30</span><span>200</span></span> = <span class=\"frac\"><span>15</span><span>100</span></span> = 15%.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço do produto",
+        "cabecalho": [
+          "Pagamento",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "À vista",
+            "R$ 200,00"
+          ],
+          [
+            "A prazo",
+            "R$ 230,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com as duas formas de pagar um produto: à vista, R$ 200,00; a prazo, R$ 230,00."
+    }
+  },
+  {
+    "id": "9N2.3_q080",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Quanto ela rende de juros?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "alternativas": [
+      "R$ 24,00",
+      "R$ 120,00",
+      "R$ 920,00",
+      "R$ 12.000,00"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "R$ 24,00 é o juro de 1 mês. Foram 5 meses.",
+      "C": "R$ 920,00 é o montante (capital mais juros).",
+      "D": "Esqueceu de dividir a taxa por 100: 3% é <span class=\"frac\"><span>3</span><span>100</span></span>."
+    },
+    "explicacao_acerto": "Correto! J = 800 · <span class=\"frac\"><span>3</span><span>100</span></span> · 5 = 24 · 5 = R$ 120,00.",
+    "explicacao_erro": "J = 800 · <span class=\"frac\"><span>3</span><span>100</span></span> · 5 = 24 · 5 = R$ 120,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês",
+          "Tempo"
+        ],
+        "linhas": [
+          [
+            "R$ 800,00",
+            "3%",
+            "5 meses"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: capital R$ 800,00, taxa 3% ao mês, tempo 5 meses."
+    }
+  },
+  {
+    "id": "9N2.3_q081",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as duas formas de pagar um celular. Quantos reais de juros paga quem compra a prazo?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "alternativas": [
+      "R$ 550,00",
+      "R$ 5,00",
+      "R$ 50,00",
+      "R$ 55,00"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "R$ 550,00 é o total a prazo. Os juros são o que passa dos R$ 500,00.",
+      "B": "R$ 5,00 é a diferença em uma parcela só (55 − 50). São 10 parcelas.",
+      "D": "R$ 55,00 é o valor de uma parcela, não os juros."
+    },
+    "explicacao_acerto": "Correto! 10 · 55 = 550. Juros: 550 − 500 = R$ 50,00.",
+    "explicacao_erro": "10 · 55 = 550. Juros: 550 − 500 = R$ 50,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço do celular",
+        "cabecalho": [
+          "Pagamento",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "À vista",
+            "R$ 500,00"
+          ],
+          [
+            "A prazo",
+            "10 × R$ 55,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com as duas formas de pagar um celular: à vista, R$ 500,00; a prazo, 10 × R$ 55,00."
+    }
+  },
+  {
+    "id": "9N2.3_q084",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Em quantos meses ela rende o juro indicado? (resposta em meses)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "20",
+        "motivo": "R$ 20,00 são os juros de 1 mês. A pergunta é quantos meses."
+      },
+      {
+        "resposta": "12",
+        "motivo": "Dividiu 60 por 5, mas 5% de R$ 400,00 são R$ 20,00 por mês."
+      }
+    ],
+    "explicacao_acerto": "Correto! Por mês: 400 · <span class=\"frac\"><span>5</span><span>100</span></span> = 20. Para chegar a 60: 60 ÷ 20 = 3 meses.",
+    "explicacao_erro": "Por mês: 400 · <span class=\"frac\"><span>5</span><span>100</span></span> = 20. Para chegar a 60: 60 ÷ 20 = 3 meses.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "R$ 400,00",
+            "5%",
+            "R$ 60,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: capital R$ 400,00, taxa 5% ao mês, juros R$ 60,00."
+    }
+  },
+  {
+    "id": "9N2.3_q085",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as duas formas de pagar um fogão. Quantos reais de juros paga quem compra a prazo?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "4 × 130 - 400",
+    "alternativas": [
+      "R$ 520,00",
+      "R$ 30,00",
+      "R$ 130,00",
+      "R$ 120,00"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "R$ 520,00 é o total a prazo. Os juros são o que passa de R$ 400,00.",
+      "B": "R$ 30,00 é a diferença em uma parcela só (130 − 100). São 4 parcelas.",
+      "C": "R$ 130,00 é o valor de uma parcela, não os juros."
+    },
+    "explicacao_acerto": "Correto! A prazo: 4 · 130 = 520. Juros: 520 − 400 = R$ 120,00.",
+    "explicacao_erro": "A prazo: 4 · 130 = 520. Juros: 520 − 400 = R$ 120,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço do fogão",
+        "cabecalho": [
+          "Pagamento",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "À vista",
+            "R$ 400,00"
+          ],
+          [
+            "A prazo",
+            "4 × R$ 130,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com as duas formas de pagar um fogão: à vista, R$ 400,00; a prazo, 4 × R$ 130,00."
+    }
+  },
+  {
+    "id": "9N2.3_q086",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Heitor. Quanto rende de juros em 6 meses?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "2000 × 8% × 6",
+    "alternativas": [
+      "R$ 960,00",
+      "R$ 160,00",
+      "R$ 2.960,00",
+      "R$ 96.000,00"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "R$ 160,00 é o juro de 1 mês. Foram 6 meses.",
+      "C": "R$ 2.960,00 é o montante (capital mais juros). A pergunta pede só os juros.",
+      "D": "Esqueceu de dividir a taxa por 100: 8% é <span class=\"frac\"><span>8</span><span>100</span></span>."
+    },
+    "explicacao_acerto": "Correto! J = 2.000 · <span class=\"frac\"><span>8</span><span>100</span></span> · 6 = 160 · 6 = R$ 960,00.",
+    "explicacao_erro": "J = 2.000 · <span class=\"frac\"><span>8</span><span>100</span></span> · 6 = 160 · 6 = R$ 960,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 2.000,00",
+            "8%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Heitor: capital R$ 2.000,00, taxa ao mês 8%."
+    }
+  },
+  {
+    "id": "9N2.3_q087",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Qual foi a taxa mensal?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "60 ÷ 6 ÷ 500 × 100",
+    "alternativas": [
+      "12%",
+      "2%",
+      "10%",
+      "60%"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "12% é a taxa do período todo. Falta dividir pelos 6 meses.",
+      "C": "R$ 10,00 são os juros de 1 mês em reais, não a taxa. Falta comparar com R$ 500,00.",
+      "D": "R$ 60,00 é o valor dos juros, não a porcentagem."
+    },
+    "explicacao_acerto": "Correto! Juros de 1 mês: 60 ÷ 6 = 10. Taxa: <span class=\"frac\"><span>10</span><span>500</span></span> = <span class=\"frac\"><span>2</span><span>100</span></span> = 2%.",
+    "explicacao_erro": "Juros de 1 mês: 60 ÷ 6 = 10. Taxa: <span class=\"frac\"><span>10</span><span>500</span></span> = <span class=\"frac\"><span>2</span><span>100</span></span> = 2%.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Tempo",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "R$ 500,00",
+            "6 meses",
+            "R$ 60,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: capital R$ 500,00, tempo 6 meses, juros R$ 60,00."
+    }
+  },
+  {
+    "id": "9N2.3_q088",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as duas formas de pagar uma geladeira. Quantos reais de juros paga quem compra a prazo?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "6 × 193 - 1140",
+    "alternativas": [
+      "R$ 1.158,00",
+      "R$ 3,00",
+      "R$ 18,00",
+      "R$ 193,00"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "R$ 1.158,00 é o total a prazo. Os juros são o que passa de R$ 1.140,00.",
+      "B": "R$ 3,00 é a diferença em uma parcela só (193 − 190). São 6 parcelas.",
+      "D": "R$ 193,00 é o valor de uma parcela, não os juros."
+    },
+    "explicacao_acerto": "Correto! A prazo: 6 · 193 = 1.158. Juros: 1.158 − 1.140 = R$ 18,00.",
+    "explicacao_erro": "A prazo: 6 · 193 = 1.158. Juros: 1.158 − 1.140 = R$ 18,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço da geladeira",
+        "cabecalho": [
+          "Pagamento",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "À vista",
+            "R$ 1.140,00"
+          ],
+          [
+            "A prazo",
+            "6 × R$ 193,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com as duas formas de pagar uma geladeira: à vista, R$ 1.140,00; a prazo, 6 × R$ 193,00."
+    }
+  },
+  {
+    "id": "9N2.3_q089",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Carla. Quanto rende de juros em 10 meses?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "2500 × 2% × 10",
+    "alternativas": [
+      "R$ 50,00",
+      "R$ 3.000,00",
+      "R$ 50.000,00",
+      "R$ 500,00"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "R$ 50,00 é o juro de 1 mês. Foram 10 meses.",
+      "B": "R$ 3.000,00 é o montante (capital mais juros). A pergunta pede só os juros.",
+      "C": "Esqueceu de dividir a taxa por 100: 2% é <span class=\"frac\"><span>2</span><span>100</span></span>."
+    },
+    "explicacao_acerto": "Correto! J = 2.500 · <span class=\"frac\"><span>2</span><span>100</span></span> · 10 = 50 · 10 = R$ 500,00.",
+    "explicacao_erro": "J = 2.500 · <span class=\"frac\"><span>2</span><span>100</span></span> · 10 = 50 · 10 = R$ 500,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 2.500,00",
+            "2%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Carla: capital R$ 2.500,00, taxa ao mês 2%."
+    }
+  },
+  {
+    "id": "9N2.3_q090",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Ana. Por quantos meses o dinheiro ficou aplicado?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "180 ÷ (1500 × 4%)",
+    "alternativas": [
+      "3 meses",
+      "60 meses",
+      "45 meses",
+      "12 meses"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "R$ 60,00 são os juros de 1 mês. A pergunta é quantos meses.",
+      "C": "Dividiu 180 por 4, mas 4% de R$ 1.500,00 são R$ 60,00 por mês.",
+      "D": "12% é a taxa do período todo, não o número de meses."
+    },
+    "explicacao_acerto": "Correto! Por mês: 1.500 · <span class=\"frac\"><span>4</span><span>100</span></span> = 60. Para chegar a 180: 180 ÷ 60 = 3 meses.",
+    "explicacao_erro": "Por mês: 1.500 · <span class=\"frac\"><span>4</span><span>100</span></span> = 60. Para chegar a 180: 180 ÷ 60 = 3 meses.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "R$ 1.500,00",
+            "4%",
+            "R$ 180,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Ana: capital R$ 1.500,00, taxa ao mês 4%, juros R$ 180,00."
+    }
+  },
+  {
+    "id": "9N2.3_q091",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Bruno. Quanto rende de juros em 1 mês?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "300 × 5%",
+    "alternativas": [
+      "R$ 315,00",
+      "R$ 15,00",
+      "R$ 1.500,00",
+      "R$ 5,00"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "R$ 315,00 é o montante (capital mais juros). A pergunta pede só os juros.",
+      "C": "Esqueceu de dividir a taxa por 100: 5% é <span class=\"frac\"><span>5</span><span>100</span></span>.",
+      "D": "5 é a taxa, não o valor dos juros. Falta calcular 5% de R$ 300,00."
+    },
+    "explicacao_acerto": "Correto! J = 300 · <span class=\"frac\"><span>5</span><span>100</span></span> = 15. Em 1 mês, rende R$ 15,00.",
+    "explicacao_erro": "J = 300 · <span class=\"frac\"><span>5</span><span>100</span></span> = 15. Em 1 mês, rende R$ 15,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 300,00",
+            "5%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Bruno: capital R$ 300,00, taxa ao mês 5%."
+    }
+  },
+  {
+    "id": "9N2.3_q092",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Heitor. Qual é o montante depois de 8 meses?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "250 + 250 × 6% × 8",
+    "alternativas": [
+      "R$ 120,00",
+      "R$ 265,00",
+      "R$ 370,00",
+      "R$ 2.120,00"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "R$ 120,00 são só os juros. O montante é o capital mais os juros.",
+      "B": "R$ 265,00 é o montante de 1 mês só. Foram 8 meses.",
+      "D": "Multiplicou o capital pelos meses também; só os juros se repetem a cada mês."
+    },
+    "explicacao_acerto": "Correto! J = 250 · <span class=\"frac\"><span>6</span><span>100</span></span> · 8 = 120. M = 250 + 120 = R$ 370,00.",
+    "explicacao_erro": "J = 250 · <span class=\"frac\"><span>6</span><span>100</span></span> · 8 = 120. M = 250 + 120 = R$ 370,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 250,00",
+            "6%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Heitor: capital R$ 250,00, taxa ao mês 6%."
+    }
+  },
+  {
+    "id": "9N2.3_q093",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Qual era o capital aplicado?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "1.050 ÷ 5 ÷ 7 × 100",
+    "alternativas": [
+      "R$ 15.000,00",
+      "R$ 4.050,00",
+      "R$ 367,50",
+      "R$ 3.000,00"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Esqueceu os 5 meses: R$ 15.000,00 renderia isso em 1 mês só.",
+      "B": "R$ 4.050,00 é o montante (capital mais juros), não o capital.",
+      "C": "Calculou juros sobre os juros. O caminho é o contrário: dividir."
+    },
+    "explicacao_acerto": "Correto! Juros de 1 mês: 1.050 ÷ 5 = 210. Isso é 7% do capital, então 1% é 30 e 100% é R$ 3.000,00.",
+    "explicacao_erro": "Juros de 1 mês: 1.050 ÷ 5 = 210. Isso é 7% do capital, então 1% é 30 e 100% é R$ 3.000,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Taxa ao mês",
+          "Tempo",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "7%",
+            "5 meses",
+            "R$ 1.050,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: taxa ao mês 7%, tempo 5 meses, juros R$ 1.050,00."
+    }
+  },
+  {
+    "id": "9N2.3_q094",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Heitor. Quanto rende de juros em 1 mês?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "200 × 7%",
+    "alternativas": [
+      "R$ 14,00",
+      "R$ 214,00",
+      "R$ 1.400,00",
+      "R$ 7,00"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "R$ 214,00 é o montante (capital mais juros). A pergunta pede só os juros.",
+      "C": "Esqueceu de dividir a taxa por 100: 7% é <span class=\"frac\"><span>7</span><span>100</span></span>.",
+      "D": "7 é a taxa, não o valor dos juros. Falta calcular 7% de R$ 200,00."
+    },
+    "explicacao_acerto": "Correto! J = 200 · <span class=\"frac\"><span>7</span><span>100</span></span> = 14. Em 1 mês, rende R$ 14,00.",
+    "explicacao_erro": "J = 200 · <span class=\"frac\"><span>7</span><span>100</span></span> = 14. Em 1 mês, rende R$ 14,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 200,00",
+            "7%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Heitor: capital R$ 200,00, taxa ao mês 7%."
+    }
+  },
+  {
+    "id": "9N2.3_q095",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Iara. Quanto rende de juros em 7 meses?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "800 × 7% × 7",
+    "alternativas": [
+      "R$ 56,00",
+      "R$ 392,00",
+      "R$ 1.192,00",
+      "R$ 39.200,00"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "R$ 56,00 é o juro de 1 mês. Foram 7 meses.",
+      "C": "R$ 1.192,00 é o montante (capital mais juros). A pergunta pede só os juros.",
+      "D": "Esqueceu de dividir a taxa por 100: 7% é <span class=\"frac\"><span>7</span><span>100</span></span>."
+    },
+    "explicacao_acerto": "Correto! J = 800 · <span class=\"frac\"><span>7</span><span>100</span></span> · 7 = 56 · 7 = R$ 392,00.",
+    "explicacao_erro": "J = 800 · <span class=\"frac\"><span>7</span><span>100</span></span> · 7 = 56 · 7 = R$ 392,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 800,00",
+            "7%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Iara: capital R$ 800,00, taxa ao mês 7%."
+    }
+  },
+  {
+    "id": "9N2.3_q096",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Qual foi a taxa mensal?",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "36 ÷ 3 ÷ 600 × 100",
+    "alternativas": [
+      "6%",
+      "12%",
+      "2%",
+      "36%"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "6% é a taxa do período todo. Falta dividir pelos 3 meses.",
+      "B": "R$ 12,00 são os juros de 1 mês em reais, não a taxa. Falta comparar com R$ 600,00.",
+      "D": "R$ 36,00 é o valor dos juros, não a porcentagem."
+    },
+    "explicacao_acerto": "Correto! Juros de 1 mês: 36 ÷ 3 = 12. Taxa: <span class=\"frac\"><span>12</span><span>600</span></span> = <span class=\"frac\"><span>2</span><span>100</span></span> = 2%.",
+    "explicacao_erro": "Juros de 1 mês: 36 ÷ 3 = 12. Taxa: <span class=\"frac\"><span>12</span><span>600</span></span> = <span class=\"frac\"><span>2</span><span>100</span></span> = 2%.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Tempo",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "R$ 600,00",
+            "3 meses",
+            "R$ 36,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: capital R$ 600,00, tempo 3 meses, juros R$ 36,00."
+    }
+  },
+  {
+    "id": "9N2.3_q097",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Heitor. Em 1 mês, a aplicação rende R$ 50,00 de juros.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "500 × 10%",
+    "correta": true,
+    "explicacao_acerto": "Correto! J = 500 · <span class=\"frac\"><span>10</span><span>100</span></span> = 50. Em 1 mês, rende R$ 50,00.",
+    "explicacao_erro": "J = 500 · <span class=\"frac\"><span>10</span><span>100</span></span> = 50. Em 1 mês, rende R$ 50,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 500,00",
+            "10%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Heitor: capital R$ 500,00, taxa ao mês 10%."
+    }
+  },
+  {
+    "id": "9N2.3_q098",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Ana. Depois de 10 meses, o montante é R$ 360,00.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "600 + 600 × 6% × 10",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! O valor certo não é R$ 360,00. R$ 360,00 são só os juros. O montante é o capital mais os juros. J = 600 · <span class=\"frac\"><span>6</span><span>100</span></span> · 10 = 360. M = 600 + 360 = R$ 960,00.",
+    "explicacao_erro": "O valor certo não é R$ 360,00. R$ 360,00 são só os juros. O montante é o capital mais os juros. J = 600 · <span class=\"frac\"><span>6</span><span>100</span></span> · 10 = 360. M = 600 + 360 = R$ 960,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 600,00",
+            "6%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Ana: capital R$ 600,00, taxa ao mês 6%."
+    }
+  },
+  {
+    "id": "9N2.3_q099",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as duas formas de pagar um produto. A taxa de juros cobrada sobre o preço à vista é 25%.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "(1.000 - 800) ÷ 800 × 100",
+    "correta": true,
+    "explicacao_acerto": "Correto! Juros: 1.000 − 800 = 200. Taxa: <span class=\"frac\"><span>200</span><span>800</span></span> = <span class=\"frac\"><span>25</span><span>100</span></span> = 25%.",
+    "explicacao_erro": "Juros: 1.000 − 800 = 200. Taxa: <span class=\"frac\"><span>200</span><span>800</span></span> = <span class=\"frac\"><span>25</span><span>100</span></span> = 25%.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço do produto",
+        "cabecalho": [
+          "Pagamento",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "À vista",
+            "R$ 800,00"
+          ],
+          [
+            "A prazo",
+            "R$ 1.000,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com as duas formas de pagar um produto: à vista, R$ 800,00; a prazo, R$ 1.000,00."
+    }
+  },
+  {
+    "id": "9N2.3_q100",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as duas formas de pagar um fogão. Quem compra a prazo paga R$ 4,00 de juros.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "12 × 284 - 3360",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! O valor certo não é R$ 4,00. R$ 4,00 é a diferença em uma parcela só (284 − 280). São 12 parcelas. A prazo: 12 · 284 = 3.408. Juros: 3.408 − 3.360 = R$ 48,00.",
+    "explicacao_erro": "O valor certo não é R$ 4,00. R$ 4,00 é a diferença em uma parcela só (284 − 280). São 12 parcelas. A prazo: 12 · 284 = 3.408. Juros: 3.408 − 3.360 = R$ 48,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço do fogão",
+        "cabecalho": [
+          "Pagamento",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "À vista",
+            "R$ 3.360,00"
+          ],
+          [
+            "A prazo",
+            "12 × R$ 284,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com as duas formas de pagar um fogão: à vista, R$ 3.360,00; a prazo, 12 × R$ 284,00."
+    }
+  },
+  {
+    "id": "9N2.3_q101",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Ana. Depois de 9 meses, o montante é R$ 462,00.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "300 + 300 × 6% × 9",
+    "correta": true,
+    "explicacao_acerto": "Correto! J = 300 · <span class=\"frac\"><span>6</span><span>100</span></span> · 9 = 162. M = 300 + 162 = R$ 462,00.",
+    "explicacao_erro": "J = 300 · <span class=\"frac\"><span>6</span><span>100</span></span> · 9 = 162. M = 300 + 162 = R$ 462,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 300,00",
+            "6%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Ana: capital R$ 300,00, taxa ao mês 6%."
+    }
+  },
+  {
+    "id": "9N2.3_q102",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Iara. O dinheiro ficou aplicado por 20 meses.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "160 ÷ (800 × 4%)",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! O valor certo não é 20 meses. 20% é a taxa do período todo, não o número de meses. Por mês: 800 · <span class=\"frac\"><span>4</span><span>100</span></span> = 32. Para chegar a 160: 160 ÷ 32 = 5 meses.",
+    "explicacao_erro": "O valor certo não é 20 meses. 20% é a taxa do período todo, não o número de meses. Por mês: 800 · <span class=\"frac\"><span>4</span><span>100</span></span> = 32. Para chegar a 160: 160 ÷ 32 = 5 meses.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "R$ 800,00",
+            "4%",
+            "R$ 160,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Iara: capital R$ 800,00, taxa ao mês 4%, juros R$ 160,00."
+    }
+  },
+  {
+    "id": "9N2.3_q103",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as duas formas de pagar um tênis. Quem compra a prazo paga R$ 36,00 de juros.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "12 × 153 - 1800",
+    "correta": true,
+    "explicacao_acerto": "Correto! A prazo: 12 · 153 = 1.836. Juros: 1.836 − 1.800 = R$ 36,00.",
+    "explicacao_erro": "A prazo: 12 · 153 = 1.836. Juros: 1.836 − 1.800 = R$ 36,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço do tênis",
+        "cabecalho": [
+          "Pagamento",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "À vista",
+            "R$ 1.800,00"
+          ],
+          [
+            "A prazo",
+            "12 × R$ 153,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com as duas formas de pagar um tênis: à vista, R$ 1.800,00; a prazo, 12 × R$ 153,00."
+    }
+  },
+  {
+    "id": "9N2.3_q104",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Gabi. Depois de 6 meses, o montante é R$ 360,00.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "2000 + 2000 × 3% × 6",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! O valor certo não é R$ 360,00. R$ 360,00 são só os juros. O montante é o capital mais os juros. J = 2.000 · <span class=\"frac\"><span>3</span><span>100</span></span> · 6 = 360. M = 2.000 + 360 = R$ 2.360,00.",
+    "explicacao_erro": "O valor certo não é R$ 360,00. R$ 360,00 são só os juros. O montante é o capital mais os juros. J = 2.000 · <span class=\"frac\"><span>3</span><span>100</span></span> · 6 = 360. M = 2.000 + 360 = R$ 2.360,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 2.000,00",
+            "3%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Gabi: capital R$ 2.000,00, taxa ao mês 3%."
+    }
+  },
+  {
+    "id": "9N2.3_q105",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Iara. O dinheiro ficou aplicado por 8 meses.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "120 ÷ (500 × 3%)",
+    "correta": true,
+    "explicacao_acerto": "Correto! Por mês: 500 · <span class=\"frac\"><span>3</span><span>100</span></span> = 15. Para chegar a 120: 120 ÷ 15 = 8 meses.",
+    "explicacao_erro": "Por mês: 500 · <span class=\"frac\"><span>3</span><span>100</span></span> = 15. Para chegar a 120: 120 ÷ 15 = 8 meses.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "R$ 500,00",
+            "3%",
+            "R$ 120,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Iara: capital R$ 500,00, taxa ao mês 3%, juros R$ 120,00."
+    }
+  },
+  {
+    "id": "9N2.3_q106",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as duas formas de pagar uma geladeira. Quem compra a prazo paga R$ 1,00 de juros.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "6 × 61 - 360",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! O valor certo não é R$ 1,00. R$ 1,00 é a diferença em uma parcela só (61 − 60). São 6 parcelas. A prazo: 6 · 61 = 366. Juros: 366 − 360 = R$ 6,00.",
+    "explicacao_erro": "O valor certo não é R$ 1,00. R$ 1,00 é a diferença em uma parcela só (61 − 60). São 6 parcelas. A prazo: 6 · 61 = 366. Juros: 366 − 360 = R$ 6,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço da geladeira",
+        "cabecalho": [
+          "Pagamento",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "À vista",
+            "R$ 360,00"
+          ],
+          [
+            "A prazo",
+            "6 × R$ 61,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com as duas formas de pagar uma geladeira: à vista, R$ 360,00; a prazo, 6 × R$ 61,00."
+    }
+  },
+  {
+    "id": "9N2.3_q107",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Bruno. Em 6 meses, a aplicação rende R$ 168,00 de juros.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "400 × 7% × 6",
+    "correta": true,
+    "explicacao_acerto": "Correto! J = 400 · <span class=\"frac\"><span>7</span><span>100</span></span> · 6 = 28 · 6 = R$ 168,00.",
+    "explicacao_erro": "J = 400 · <span class=\"frac\"><span>7</span><span>100</span></span> · 6 = 28 · 6 = R$ 168,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 400,00",
+            "7%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Bruno: capital R$ 400,00, taxa ao mês 7%."
+    }
+  },
+  {
+    "id": "9N2.3_q108",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Ana. O dinheiro ficou aplicado por 24 meses.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "48 ÷ (200 × 4%)",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! O valor certo não é 24 meses. 24% é a taxa do período todo, não o número de meses. Por mês: 200 · <span class=\"frac\"><span>4</span><span>100</span></span> = 8. Para chegar a 48: 48 ÷ 8 = 6 meses.",
+    "explicacao_erro": "O valor certo não é 24 meses. 24% é a taxa do período todo, não o número de meses. Por mês: 200 · <span class=\"frac\"><span>4</span><span>100</span></span> = 8. Para chegar a 48: 48 ÷ 8 = 6 meses.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "R$ 200,00",
+            "4%",
+            "R$ 48,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Ana: capital R$ 200,00, taxa ao mês 4%, juros R$ 48,00."
+    }
+  },
+  {
+    "id": "9N2.3_q109",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Elisa. Em 1 mês, a aplicação rende R$ 75,00 de juros.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "1500 × 5%",
+    "correta": true,
+    "explicacao_acerto": "Correto! J = 1.500 · <span class=\"frac\"><span>5</span><span>100</span></span> = 75. Em 1 mês, rende R$ 75,00.",
+    "explicacao_erro": "J = 1.500 · <span class=\"frac\"><span>5</span><span>100</span></span> = 75. Em 1 mês, rende R$ 75,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 1.500,00",
+            "5%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Elisa: capital R$ 1.500,00, taxa ao mês 5%."
+    }
+  },
+  {
+    "id": "9N2.3_q110",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Depois de 10 meses, o montante é R$ 300,00.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "500 + 500 × 6% × 10",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! O valor certo não é R$ 300,00. R$ 300,00 são só os juros. O montante é o capital mais os juros. J = 500 · <span class=\"frac\"><span>6</span><span>100</span></span> · 10 = 300. M = 500 + 300 = R$ 800,00.",
+    "explicacao_erro": "O valor certo não é R$ 300,00. R$ 300,00 são só os juros. O montante é o capital mais os juros. J = 500 · <span class=\"frac\"><span>6</span><span>100</span></span> · 10 = 300. M = 500 + 300 = R$ 800,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 500,00",
+            "6%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: capital R$ 500,00, taxa ao mês 6%."
+    }
+  },
+  {
+    "id": "9N2.3_q111",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Carla. O dinheiro ficou aplicado por 2 meses.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "120 ÷ (1000 × 6%)",
+    "correta": true,
+    "explicacao_acerto": "Correto! Por mês: 1.000 · <span class=\"frac\"><span>6</span><span>100</span></span> = 60. Para chegar a 120: 120 ÷ 60 = 2 meses.",
+    "explicacao_erro": "Por mês: 1.000 · <span class=\"frac\"><span>6</span><span>100</span></span> = 60. Para chegar a 120: 120 ÷ 60 = 2 meses.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "R$ 1.000,00",
+            "6%",
+            "R$ 120,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Carla: capital R$ 1.000,00, taxa ao mês 6%, juros R$ 120,00."
+    }
+  },
+  {
+    "id": "9N2.3_q112",
+    "habilidade": "9N2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Diego. Em 1 mês, a aplicação rende R$ 12.000,00 de juros.",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "1500 × 8%",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! O valor certo não é R$ 12.000,00. Esqueceu de dividir a taxa por 100: 8% é <span class=\"frac\"><span>8</span><span>100</span></span>. J = 1.500 · <span class=\"frac\"><span>8</span><span>100</span></span> = 120. Em 1 mês, rende R$ 120,00.",
+    "explicacao_erro": "O valor certo não é R$ 12.000,00. Esqueceu de dividir a taxa por 100: 8% é <span class=\"frac\"><span>8</span><span>100</span></span>. J = 1.500 · <span class=\"frac\"><span>8</span><span>100</span></span> = 120. Em 1 mês, rende R$ 120,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 1.500,00",
+            "8%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Diego: capital R$ 1.500,00, taxa ao mês 8%."
+    }
+  },
+  {
+    "id": "9N2.3_q113",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Heitor. Quanto rende de juros em 1 mês? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "200 × 3%",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "206",
+        "motivo": "R$ 206,00 é o montante (capital mais juros). A pergunta pede só os juros."
+      },
+      {
+        "resposta": "600",
+        "motivo": "Esqueceu de dividir a taxa por 100: 3% é <span class=\"frac\"><span>3</span><span>100</span></span>."
+      }
+    ],
+    "explicacao_acerto": "Correto! J = 200 · <span class=\"frac\"><span>3</span><span>100</span></span> = 6. Em 1 mês, rende R$ 6,00.",
+    "explicacao_erro": "J = 200 · <span class=\"frac\"><span>3</span><span>100</span></span> = 6. Em 1 mês, rende R$ 6,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 200,00",
+            "3%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Heitor: capital R$ 200,00, taxa ao mês 3%."
+    }
+  },
+  {
+    "id": "9N2.3_q114",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Carla. Qual é o montante depois de 4 meses? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "100 + 100 × 7% × 4",
+    "resposta": "128",
+    "erros_previstos": [
+      {
+        "resposta": "28",
+        "motivo": "R$ 28,00 são só os juros. O montante é o capital mais os juros."
+      },
+      {
+        "resposta": "107",
+        "motivo": "R$ 107,00 é o montante de 1 mês só. Foram 4 meses."
+      }
+    ],
+    "explicacao_acerto": "Correto! J = 100 · <span class=\"frac\"><span>7</span><span>100</span></span> · 4 = 28. M = 100 + 28 = R$ 128,00.",
+    "explicacao_erro": "J = 100 · <span class=\"frac\"><span>7</span><span>100</span></span> · 4 = 28. M = 100 + 28 = R$ 128,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 100,00",
+            "7%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Carla: capital R$ 100,00, taxa ao mês 7%."
+    }
+  },
+  {
+    "id": "9N2.3_q115",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Qual era o capital aplicado? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "500 ÷ 4 ÷ 5 × 100",
+    "resposta": "2500",
+    "erros_previstos": [
+      {
+        "resposta": "10000",
+        "motivo": "Esqueceu os 4 meses: R$ 10.000,00 renderia isso em 1 mês só."
+      },
+      {
+        "resposta": "3000",
+        "motivo": "R$ 3.000,00 é o montante (capital mais juros), não o capital."
+      }
+    ],
+    "explicacao_acerto": "Correto! Juros de 1 mês: 500 ÷ 4 = 125. Isso é 5% do capital, então 1% é 25 e 100% é R$ 2.500,00.",
+    "explicacao_erro": "Juros de 1 mês: 500 ÷ 4 = 125. Isso é 5% do capital, então 1% é 25 e 100% é R$ 2.500,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Taxa ao mês",
+          "Tempo",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "5%",
+            "4 meses",
+            "R$ 500,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: taxa ao mês 5%, tempo 4 meses, juros R$ 500,00."
+    }
+  },
+  {
+    "id": "9N2.3_q116",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Heitor. Quanto rende de juros em 1 mês? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "1200 × 3%",
+    "resposta": "36",
+    "erros_previstos": [
+      {
+        "resposta": "1236",
+        "motivo": "R$ 1.236,00 é o montante (capital mais juros). A pergunta pede só os juros."
+      },
+      {
+        "resposta": "3600",
+        "motivo": "Esqueceu de dividir a taxa por 100: 3% é <span class=\"frac\"><span>3</span><span>100</span></span>."
+      }
+    ],
+    "explicacao_acerto": "Correto! J = 1.200 · <span class=\"frac\"><span>3</span><span>100</span></span> = 36. Em 1 mês, rende R$ 36,00.",
+    "explicacao_erro": "J = 1.200 · <span class=\"frac\"><span>3</span><span>100</span></span> = 36. Em 1 mês, rende R$ 36,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 1.200,00",
+            "3%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Heitor: capital R$ 1.200,00, taxa ao mês 3%."
+    }
+  },
+  {
+    "id": "9N2.3_q117",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Carla. Quanto rende de juros em 8 meses? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "1500 × 1% × 8",
+    "resposta": "120",
+    "erros_previstos": [
+      {
+        "resposta": "15",
+        "motivo": "R$ 15,00 é o juro de 1 mês. Foram 8 meses."
+      },
+      {
+        "resposta": "1620",
+        "motivo": "R$ 1.620,00 é o montante (capital mais juros). A pergunta pede só os juros."
+      }
+    ],
+    "explicacao_acerto": "Correto! J = 1.500 · <span class=\"frac\"><span>1</span><span>100</span></span> · 8 = 15 · 8 = R$ 120,00.",
+    "explicacao_erro": "J = 1.500 · <span class=\"frac\"><span>1</span><span>100</span></span> · 8 = 15 · 8 = R$ 120,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 1.500,00",
+            "1%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Carla: capital R$ 1.500,00, taxa ao mês 1%."
+    }
+  },
+  {
+    "id": "9N2.3_q118",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Qual era o capital aplicado? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "40 ÷ 4 ÷ 1 × 100",
+    "resposta": "1000",
+    "erros_previstos": [
+      {
+        "resposta": "4000",
+        "motivo": "Esqueceu os 4 meses: R$ 4.000,00 renderia isso em 1 mês só."
+      },
+      {
+        "resposta": "1040",
+        "motivo": "R$ 1.040,00 é o montante (capital mais juros), não o capital."
+      }
+    ],
+    "explicacao_acerto": "Correto! Juros de 1 mês: 40 ÷ 4 = 10. Isso é 1% do capital, então 1% é 10 e 100% é R$ 1.000,00.",
+    "explicacao_erro": "Juros de 1 mês: 40 ÷ 4 = 10. Isso é 1% do capital, então 1% é 10 e 100% é R$ 1.000,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Taxa ao mês",
+          "Tempo",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "1%",
+            "4 meses",
+            "R$ 40,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: taxa ao mês 1%, tempo 4 meses, juros R$ 40,00."
+    }
+  },
+  {
+    "id": "9N2.3_q119",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as duas formas de pagar uma televisão. Quantos reais de juros paga quem compra a prazo? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "4 × 220 - 800",
+    "resposta": "80",
+    "erros_previstos": [
+      {
+        "resposta": "880",
+        "motivo": "R$ 880,00 é o total a prazo. Os juros são o que passa de R$ 800,00."
+      },
+      {
+        "resposta": "20",
+        "motivo": "R$ 20,00 é a diferença em uma parcela só (220 − 200). São 4 parcelas."
+      }
+    ],
+    "explicacao_acerto": "Correto! A prazo: 4 · 220 = 880. Juros: 880 − 800 = R$ 80,00.",
+    "explicacao_erro": "A prazo: 4 · 220 = 880. Juros: 880 − 800 = R$ 80,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço da televisão",
+        "cabecalho": [
+          "Pagamento",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "À vista",
+            "R$ 800,00"
+          ],
+          [
+            "A prazo",
+            "4 × R$ 220,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com as duas formas de pagar uma televisão: à vista, R$ 800,00; a prazo, 4 × R$ 220,00."
+    }
+  },
+  {
+    "id": "9N2.3_q120",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Gabi. Qual é o montante depois de 3 meses? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "1500 + 1500 × 2% × 3",
+    "resposta": "1590",
+    "erros_previstos": [
+      {
+        "resposta": "90",
+        "motivo": "R$ 90,00 são só os juros. O montante é o capital mais os juros."
+      },
+      {
+        "resposta": "1530",
+        "motivo": "R$ 1.530,00 é o montante de 1 mês só. Foram 3 meses."
+      }
+    ],
+    "explicacao_acerto": "Correto! J = 1.500 · <span class=\"frac\"><span>2</span><span>100</span></span> · 3 = 90. M = 1.500 + 90 = R$ 1.590,00.",
+    "explicacao_erro": "J = 1.500 · <span class=\"frac\"><span>2</span><span>100</span></span> · 3 = 90. M = 1.500 + 90 = R$ 1.590,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 1.500,00",
+            "2%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Gabi: capital R$ 1.500,00, taxa ao mês 2%."
+    }
+  },
+  {
+    "id": "9N2.3_q121",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Qual era o capital aplicado? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "120 ÷ 6 ÷ 4 × 100",
+    "resposta": "500",
+    "erros_previstos": [
+      {
+        "resposta": "3000",
+        "motivo": "Esqueceu os 6 meses: R$ 3.000,00 renderia isso em 1 mês só."
+      },
+      {
+        "resposta": "620",
+        "motivo": "R$ 620,00 é o montante (capital mais juros), não o capital."
+      }
+    ],
+    "explicacao_acerto": "Correto! Juros de 1 mês: 120 ÷ 6 = 20. Isso é 4% do capital, então 1% é 5 e 100% é R$ 500,00.",
+    "explicacao_erro": "Juros de 1 mês: 120 ÷ 6 = 20. Isso é 4% do capital, então 1% é 5 e 100% é R$ 500,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Taxa ao mês",
+          "Tempo",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "4%",
+            "6 meses",
+            "R$ 120,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: taxa ao mês 4%, tempo 6 meses, juros R$ 120,00."
+    }
+  },
+  {
+    "id": "9N2.3_q122",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de Elisa. Quanto rende de juros em 1 mês? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "300 × 3%",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "309",
+        "motivo": "R$ 309,00 é o montante (capital mais juros). A pergunta pede só os juros."
+      },
+      {
+        "resposta": "900",
+        "motivo": "Esqueceu de dividir a taxa por 100: 3% é <span class=\"frac\"><span>3</span><span>100</span></span>."
+      }
+    ],
+    "explicacao_acerto": "Correto! J = 300 · <span class=\"frac\"><span>3</span><span>100</span></span> = 9. Em 1 mês, rende R$ 9,00.",
+    "explicacao_erro": "J = 300 · <span class=\"frac\"><span>3</span><span>100</span></span> = 9. Em 1 mês, rende R$ 9,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 300,00",
+            "3%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de Elisa: capital R$ 300,00, taxa ao mês 3%."
+    }
+  },
+  {
+    "id": "9N2.3_q123",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a aplicação a juros simples de João. Quanto rende de juros em 9 meses? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "2500 × 2% × 9",
+    "resposta": "450",
+    "erros_previstos": [
+      {
+        "resposta": "50",
+        "motivo": "R$ 50,00 é o juro de 1 mês. Foram 9 meses."
+      },
+      {
+        "resposta": "2950",
+        "motivo": "R$ 2.950,00 é o montante (capital mais juros). A pergunta pede só os juros."
+      }
+    ],
+    "explicacao_acerto": "Correto! J = 2.500 · <span class=\"frac\"><span>2</span><span>100</span></span> · 9 = 50 · 9 = R$ 450,00.",
+    "explicacao_erro": "J = 2.500 · <span class=\"frac\"><span>2</span><span>100</span></span> · 9 = 50 · 9 = R$ 450,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Capital",
+          "Taxa ao mês"
+        ],
+        "linhas": [
+          [
+            "R$ 2.500,00",
+            "2%"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples de João: capital R$ 2.500,00, taxa ao mês 2%."
+    }
+  },
+  {
+    "id": "9N2.3_q124",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra uma aplicação a juros simples. Qual era o capital aplicado? (resposta em reais)",
+    "fonte": {
+      "tipo": "autoral"
+    },
+    "conta": "48 ÷ 2 ÷ 4 × 100",
+    "resposta": "600",
+    "erros_previstos": [
+      {
+        "resposta": "1200",
+        "motivo": "Esqueceu os 2 meses: R$ 1.200,00 renderia isso em 1 mês só."
+      },
+      {
+        "resposta": "648",
+        "motivo": "R$ 648,00 é o montante (capital mais juros), não o capital."
+      }
+    ],
+    "explicacao_acerto": "Correto! Juros de 1 mês: 48 ÷ 2 = 24. Isso é 4% do capital, então 1% é 6 e 100% é R$ 600,00.",
+    "explicacao_erro": "Juros de 1 mês: 48 ÷ 2 = 24. Isso é 4% do capital, então 1% é 6 e 100% é R$ 600,00.",
+    "uso": "pratica",
+    "ativa": true,
+    "arquivo": "questoes/9N2.3.json",
+    "habilidadeDoArquivo": "9N2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aplicação a juros simples",
+        "cabecalho": [
+          "Taxa ao mês",
+          "Tempo",
+          "Juros"
+        ],
+        "linhas": [
+          [
+            "4%",
+            "2 meses",
+            "R$ 48,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da aplicação a juros simples: taxa ao mês 4%, tempo 2 meses, juros R$ 48,00."
+    }
+  }
+]
