@@ -3125,7 +3125,7 @@ Obs.: ____________________
 
 ### 9N1.8: Frações equivalentes
 
-48 questões (25 fáceis, 14 médias, 9 difíceis), 1 lição(ões).
+52 questões (28 fáceis, 15 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição b06: Frações: representação, equivalência e comparação (provisória)
 
@@ -3581,9 +3581,45 @@ Obs.: ____________________
     - Erro: C está na 3ª marca de 5 ((3/5)). Multiplique por 7: (21/35) → numerador 21.
     - Obs.: ____________________
 
+- [ ] **9N1.8_q090** (múltipla escolha, média, contextualizada, fonte: ia) Um painel decorativo é formado por quadrados iguais, como mostra a figura. Se outro painel de mesmo tamanho for dividido em 12 partes iguais, quantas partes precisam ser pintadas para representar a mesma fração?
+    - A) 3 (por que está errada: O aluno considerou a parte pintada como um quarto do painel, mas 6 de 18 equivale a um terço.)
+    - B) 4  **(correta)**
+    - C) 6 (por que está errada: Manteve o mesmo número de partes pintadas (6) sem ajustar para o novo total de 12 partes.)
+    - D) 8 (por que está errada: Multiplicou indevidamente o valor correto por 2.)
+    - Acerto: Correto! A figura mostra (6/18) = (1/3). Em 12 partes iguais, (1/3) corresponde a (4/12), ou seja, 4 partes.
+    - Erro: A resposta certa é 4. A parte pintada é (6/18), que simplifica para (1/3); multiplicando cima e baixo por 4 obtemos (4/12).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q091** (numérica, fácil, contextualizada, fonte: ia) Uma barra de progresso foi dividida em partes iguais, como mostra a figura. Escreva, na forma de fração irredutível, a parte que ainda falta completar.
+    - Resposta: **1/5** (forma pedida: fracao_irredutivel)
+    - Erro previsto 4/5: Informou a parte já preenchida (8 de 10) em vez da parte que ainda falta.
+    - Erro previsto 1/4: Dividiu as 2 partes em branco pelas 8 preenchidas em vez do total de 10 partes.
+    - Erro previsto 2/5: Dividiu apenas o denominador por 2 sem simplificar o numerador.
+    - Acerto: Correto! Faltam 2 de 10 partes ((2/10)). Dividindo numerador e denominador por 2, obtemos (1/5).
+    - Erro: Há 2 partes em branco em um total de 10: (2/10). Simplificando por 2, chegamos a (1/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q092** (múltipla escolha, fácil, fonte: ia) Qual é a fração equivalente a (5/6) cujo denominador é igual a 42?
+    - A) (35/42)  **(correta)**
+    - B) (41/42) (por que está errada: Somou 36 ao numerador e ao denominador em vez de multiplicar ambos por 7.)
+    - C) (30/42) (por que está errada: Multiplicou o numerador por 6 em vez de 7.)
+    - D) (5/42) (por que está errada: Trocou apenas o denominador sem multiplicar o numerador.)
+    - Acerto: Correto! Como 6 × 7 = 42, multiplicamos o numerador também por 7: 5 × 7 = 35, obtendo (35/42).
+    - Erro: A resposta certa é (35/42). Como 42 ÷ 6 = 7, multiplique numerador e denominador por 7.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q093** (múltipla escolha, fácil, contextualizada, fonte: ia) Em um sorteio escolar, cada turma vendeu parte de um bloco de rifas. A turma A vendeu (9/12) do bloco, a turma B vendeu (15/20), a turma C vendeu (10/15) e a turma D vendeu (12/16). Qual turma vendeu uma fração DIFERENTE das outras três?
+    - A) Turma A (por que está errada: Simplificando (9/12) por 3, obtemos (3/4), igual às turmas B e D.)
+    - B) Turma B (por que está errada: Simplificando (15/20) por 5, obtemos (3/4), igual às turmas A e D.)
+    - C) Turma C  **(correta)**
+    - D) Turma D (por que está errada: Simplificando (12/16) por 4, obtemos (3/4), igual às turmas A e B.)
+    - Acerto: Correto! A turma C vendeu (10/15) = (2/3), enquanto as outras três venderam (3/4).
+    - Erro: A resposta certa é Turma C. Ao simplificar cada fração, A, B e D resultam em (3/4), e apenas C resulta em (2/3).
+    - Obs.: ____________________
+
 ### 9N1.9: Converter fração, decimal e porcentagem
 
-46 questões (23 fáceis, 15 médias, 8 difíceis), 0 lição(ões).
+52 questões (27 fáceis, 16 médias, 9 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -3989,6 +4025,60 @@ Obs.: ____________________
     - Erro previsto 0,54: Dividiu 14 pelas outras escolas (26).
     - Acerto: Correto! Total = 40; Escola B = 14 → (14/40) = 0,35.
     - Erro: Some as 4 colunas (40) e divida 14 por 40: 0,35.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q095** (múltipla escolha, fácil, contextualizada, fonte: ia) A jarra graduada da figura tem capacidade de 1 litro, dividida em partes iguais. Que porcentagem da jarra está cheia?
+    - A) 40% (por que está errada: Usou o número 4 da marcação como se fossem 40%, sem dividir pelo total de 5 partes.)
+    - B) 80%  **(correta)**
+    - C) 45% (por que está errada: Apenas juntou os algarismos 4 e 5 da fração (4/5) em vez de converter para porcentagem.)
+    - D) 20% (por que está errada: Calculou a parte que ainda falta encher ((1/5) = 20%) em vez da parte cheia.)
+    - Acerto: Correto! A jarra está com (4/5) da capacidade, e (4/5) = 0,8 = 80%.
+    - Erro: A resposta certa é 80%. Há 4 de 5 partes cheias: 4 ÷ 5 = 0,8, que equivale a 80%.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q096** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico mostra a quantidade de garrafas recicladas por uma equipe em quatro semanas. Qual número decimal representa a parte do total reciclada na Semana 3?
+    - A) 0,36  **(correta)**
+    - B) 0,9 (por que está errada: Escreveu o valor 9 como décimos, sem dividir pelo total de 25 garrafas.)
+    - C) 0,25 (por que está errada: Usou o total de 25 garrafas como se fosse 25% (0,25).)
+    - D) 0,64 (por que está errada: Calculou a parte das outras três semanas (16 ÷ 25 = 0,64) em vez da Semana 3.)
+    - Acerto: Correto! O total é 4 + 7 + 9 + 5 = 25 garrafas. A Semana 3 representa (9/25) = (36/100) = 0,36.
+    - Erro: A resposta certa é 0,36. Some as quatro barras (25) e divida 9 por 25, ou multiplique cima e baixo por 4 para obter (36/100).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q097** (numérica, fácil, fonte: ia) Escreva a porcentagem 65% na forma de fração irredutível.
+    - Resposta: **13/20** (forma pedida: fracao_irredutivel)
+    - Erro previsto 13/25: Dividiu o numerador por 5 (65 ÷ 5 = 13) e o denominador por 4 (100 ÷ 4 = 25), em vez de dividir ambos por 5.
+    - Erro previsto 13/100: Dividiu apenas o numerador por 5 e esqueceu de dividir o denominador.
+    - Erro previsto 20/13: Inverteu numerador e denominador após simplificar.
+    - Acerto: Correto! 65% = (65/100). Dividindo cima e baixo por 5, obtemos (13/20).
+    - Erro: Escreva 65% como (65/100) e simplifique dividindo numerador e denominador por 5: (13/20).
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q098** (múltipla escolha, difícil, fonte: ia) Na reta numérica da figura, o trecho entre 1 e 2 está dividido em partes iguais. Qual número decimal corresponde ao ponto K?
+    - A) 1,3 (por que está errada: Contou 3 marcas após o 1 e supôs que cada divisão valia 0,1 em vez de (1/8).)
+    - B) 1,38 (por que está errada: Arredondou o resultado para duas casas decimais em vez de usar o valor exato.)
+    - C) 0,375 (por que está errada: Calculou corretamente 3 ÷ 8 = 0,375, mas esqueceu de somar a parte inteira 1.)
+    - D) 1,375  **(correta)**
+    - Acerto: Correto! O intervalo está dividido em 8 partes iguais, cada uma valendo 0,125. Assim, K = 1 + 3 × 0,125 = 1,375.
+    - Erro: A resposta certa é 1,375. Conte as 8 divisões entre 1 e 2: K está em 1 + (3/8) = 1 + 0,375 = 1,375.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q099** (numérica, fácil, contextualizada, fonte: ia) Em uma corrida de 25 km, um ciclista já percorreu (17/25) do trajeto. Escreva essa fração na forma decimal.
+    - Resposta: **0,68** (forma pedida: decimal)
+    - Erro previsto 0,17: Colocou apenas o numerador após a vírgula sem converter o denominador para 100.
+    - Erro previsto 0,34: Multiplicou o numerador por 2 em vez de 4 para obter o denominador 100.
+    - Erro previsto 17,25: Separou numerador e denominador por vírgula em vez de dividir 17 por 25.
+    - Acerto: Correto! Multiplicando cima e baixo por 4: (17/25) = (68/100) = 0,68.
+    - Erro: Para passar (17/25) para decimal, multiplique numerador e denominador por 4: (68/100) = 0,68.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q100** (múltipla escolha, fácil, fonte: ia) Qual fração irredutível corresponde ao número decimal 0,15?
+    - A) (15/10) (por que está errada: Usou denominador 10 em vez de 100 para duas casas decimais.)
+    - B) (1/5) (por que está errada: Juntou os algarismos 1 e 5 como (1/5), que vale 0,20.)
+    - C) (3/20)  **(correta)**
+    - D) (20/3) (por que está errada: Inverteu numerador e denominador depois de simplificar.)
+    - Acerto: Correto! 0,15 = (15/100). Dividindo numerador e denominador por 5, obtemos (3/20).
+    - Erro: A resposta certa é (3/20). Como 0,15 tem duas casas decimais, escreva (15/100) e simplifique por 5.
     - Obs.: ____________________
 
 ### 9N1.4: Comparar e ordenar, reta numérica
@@ -5672,7 +5762,7 @@ Obs.: ____________________
 
 ### 9N2.4: Problemas de MMC e MDC
 
-48 questões (24 fáceis, 14 médias, 10 difíceis), 0 lição(ões).
+52 questões (27 fáceis, 15 médias, 10 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -6098,6 +6188,42 @@ Obs.: ____________________
     - Erro previsto 180: Calculou o MMC em vez do MDC.
     - Acerto: Correto! 45 = 3 × 15 e 60 = 4 × 15 → MDC(45, 60) = 15 litros.
     - Erro: Fatore: 45 = 3²×5 e 60 = 2²×3×5 → MDC = 3×5 = 15.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q099** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra de quanto em quanto tempo duas campainhas tocam. Se as duas tocaram juntas agora, daqui a quantos minutos elas tocarão juntas novamente? Escreva apenas o número.
+    - Resposta: **12** (forma pedida: decimal)
+    - Erro previsto 24: Multiplicou 4 × 6 diretamente sem encontrar o menor múltiplo comum (MMC).
+    - Erro previsto 10: Somou os dois intervalos (4 + 6) em vez de calcular o MMC.
+    - Erro previsto 2: Calculou o MDC(4, 6) em vez do MMC(4, 6).
+    - Acerto: Correto! Os múltiplos de 4 são 4, 8, 12... e os de 6 são 6, 12... Logo, MMC(4, 6) = 12 minutos.
+    - Erro: Calcule o MMC(4, 6): listando múltiplos de 4 (4, 8, 12...) e de 6 (6, 12...), o primeiro em comum é 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q100** (múltipla escolha, fácil, fonte: ia) Qual dos números abaixo é divisor de 24 e múltiplo de 3 ao mesmo tempo?
+    - A) 12  **(correta)**
+    - B) 8 (por que está errada: 8 é divisor de 24, mas não é múltiplo de 3.)
+    - C) 9 (por que está errada: 9 é múltiplo de 3, mas não divide 24 exatamente.)
+    - D) 18 (por que está errada: 18 é múltiplo de 3, mas não divide 24 exatamente.)
+    - Acerto: Correto! 12 divide 24 exatamente (24 ÷ 12 = 2) e também é múltiplo de 3 (3 × 4 = 12).
+    - Erro: A resposta certa é 12. Os divisores de 24 são 1, 2, 3, 4, 6, 8, 12 e 24; entre as opções, apenas 12 também é múltiplo de 3.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q101** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico mostra a quantidade de livros de três gêneros em uma biblioteca. Todos serão guardados em caixas com a mesma quantidade de livros, sem misturar gêneros e sem sobras, usando o MAIOR número possível de livros por caixa. Quantas caixas serão necessárias ao todo?
+    - A) 12 (por que está errada: 12 é o MDC (livros por caixa), mas a pergunta pede o total de caixas.)
+    - B) 5 (por que está errada: Considerou apenas as caixas do gênero Ciências (60 ÷ 12 = 5).)
+    - C) 10  **(correta)**
+    - D) 6 (por que está errada: Dividiu o total de livros por 20 em vez de usar o MDC = 12 livros por caixa.)
+    - Acerto: Correto! O MDC(24, 36, 60) = 12 livros por caixa. Somando os livros (120) e dividindo por 12, precisamos de 10 caixas.
+    - Erro: A resposta certa é 10. Primeiro ache o MDC(24, 36, 60) = 12 livros por caixa; depois divida cada quantidade por 12: 2 + 3 + 5 = 10 caixas.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q102** (múltipla escolha, fácil, fonte: ia) Quantos múltiplos positivos de 4 existem entre 10 e 30?
+    - A) 4 (por que está errada: Esqueceu de contar um dos múltiplos da faixa (como 12 ou 28).)
+    - B) 5  **(correta)**
+    - C) 6 (por que está errada: Incluiu um múltiplo fora da faixa, como 8 ou 32.)
+    - D) 7 (por que está errada: Contou também os múltiplos 4 e 8, que são menores que 10.)
+    - Acerto: Correto! Os múltiplos de 4 entre 10 e 30 são 12, 16, 20, 24 e 28, totalizando 5 números.
+    - Erro: A resposta certa é 5. Liste os múltiplos de 4 maiores que 10 e menores que 30: 12, 16, 20, 24 e 28.
     - Obs.: ____________________
 
 ## 2º bimestre

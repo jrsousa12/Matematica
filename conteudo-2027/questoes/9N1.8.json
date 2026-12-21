@@ -1522,5 +1522,130 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N1.8_q090",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um painel decorativo é formado por quadrados iguais, como mostra a figura. Se outro painel de mesmo tamanho for dividido em 12 partes iguais, quantas partes precisam ser pintadas para representar a mesma fração?",
+    "imagem": {
+      "descricao": "Painel retangular formado por 18 quadrados iguais em 3 linhas e 6 colunas, com 6 quadrados pintados e hachurados.",
+      "arquivo": "9N1.8_q090.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O aluno considerou a parte pintada como um quarto do painel, mas 6 de 18 equivale a um terço.",
+      "C": "Manteve o mesmo número de partes pintadas (6) sem ajustar para o novo total de 12 partes.",
+      "D": "Multiplicou indevidamente o valor correto por 2."
+    },
+    "explicacao_acerto": "Correto! A figura mostra <span class=\"frac\"><span>6</span><span>18</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>. Em 12 partes iguais, <span class=\"frac\"><span>1</span><span>3</span></span> corresponde a <span class=\"frac\"><span>4</span><span>12</span></span>, ou seja, 4 partes.",
+    "explicacao_erro": "A resposta certa é 4. A parte pintada é <span class=\"frac\"><span>6</span><span>18</span></span>, que simplifica para <span class=\"frac\"><span>1</span><span>3</span></span>; multiplicando cima e baixo por 4 obtemos <span class=\"frac\"><span>4</span><span>12</span></span>.",
+    "conta": "6/18 × 12",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q091",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma barra de progresso foi dividida em partes iguais, como mostra a figura. Escreva, na forma de fração irredutível, a parte que ainda falta completar.",
+    "imagem": {
+      "descricao": "Barra horizontal de progresso dividida em 10 partes iguais, com 8 partes preenchidas e hachuradas e 2 partes em branco.",
+      "arquivo": "9N1.8_q091.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "1/5",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "4/5",
+        "motivo": "Informou a parte já preenchida (8 de 10) em vez da parte que ainda falta."
+      },
+      {
+        "resposta": "1/4",
+        "motivo": "Dividiu as 2 partes em branco pelas 8 preenchidas em vez do total de 10 partes."
+      },
+      {
+        "resposta": "2/5",
+        "motivo": "Dividiu apenas o denominador por 2 sem simplificar o numerador."
+      }
+    ],
+    "explicacao_acerto": "Correto! Faltam 2 de 10 partes (<span class=\"frac\"><span>2</span><span>10</span></span>). Dividindo numerador e denominador por 2, obtemos <span class=\"frac\"><span>1</span><span>5</span></span>.",
+    "explicacao_erro": "Há 2 partes em branco em um total de 10: <span class=\"frac\"><span>2</span><span>10</span></span>. Simplificando por 2, chegamos a <span class=\"frac\"><span>1</span><span>5</span></span>.",
+    "conta": "(10 - 8)/10",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q092",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a fração equivalente a <span class=\"frac\"><span>5</span><span>6</span></span> cujo denominador é igual a 42?",
+    "alternativas": [
+      "<span class=\"frac\"><span>35</span><span>42</span></span>",
+      "<span class=\"frac\"><span>41</span><span>42</span></span>",
+      "<span class=\"frac\"><span>30</span><span>42</span></span>",
+      "<span class=\"frac\"><span>5</span><span>42</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Somou 36 ao numerador e ao denominador em vez de multiplicar ambos por 7.",
+      "C": "Multiplicou o numerador por 6 em vez de 7.",
+      "D": "Trocou apenas o denominador sem multiplicar o numerador."
+    },
+    "explicacao_acerto": "Correto! Como 6 × 7 = 42, multiplicamos o numerador também por 7: 5 × 7 = 35, obtendo <span class=\"frac\"><span>35</span><span>42</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>35</span><span>42</span></span>. Como 42 ÷ 6 = 7, multiplique numerador e denominador por 7.",
+    "conta": "(5 × 7)/(6 × 7)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q093",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em um sorteio escolar, cada turma vendeu parte de um bloco de rifas. A turma A vendeu <span class=\"frac\"><span>9</span><span>12</span></span> do bloco, a turma B vendeu <span class=\"frac\"><span>15</span><span>20</span></span>, a turma C vendeu <span class=\"frac\"><span>10</span><span>15</span></span> e a turma D vendeu <span class=\"frac\"><span>12</span><span>16</span></span>. Qual turma vendeu uma fração DIFERENTE das outras três?",
+    "alternativas": [
+      "Turma A",
+      "Turma B",
+      "Turma C",
+      "Turma D"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Simplificando <span class=\"frac\"><span>9</span><span>12</span></span> por 3, obtemos <span class=\"frac\"><span>3</span><span>4</span></span>, igual às turmas B e D.",
+      "B": "Simplificando <span class=\"frac\"><span>15</span><span>20</span></span> por 5, obtemos <span class=\"frac\"><span>3</span><span>4</span></span>, igual às turmas A e D.",
+      "D": "Simplificando <span class=\"frac\"><span>12</span><span>16</span></span> por 4, obtemos <span class=\"frac\"><span>3</span><span>4</span></span>, igual às turmas A e B."
+    },
+    "explicacao_acerto": "Correto! A turma C vendeu <span class=\"frac\"><span>10</span><span>15</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>, enquanto as outras três venderam <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é Turma C. Ao simplificar cada fração, A, B e D resultam em <span class=\"frac\"><span>3</span><span>4</span></span>, e apenas C resulta em <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

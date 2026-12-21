@@ -1580,5 +1580,196 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N1.9_q095",
+    "habilidade": "9N1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A jarra graduada da figura tem capacidade de 1 litro, dividida em partes iguais. Que porcentagem da jarra está cheia?",
+    "imagem": {
+      "descricao": "Jarra graduada de 0 a 1 litro dividida em 5 intervalos iguais, preenchida até a quarta marca.",
+      "arquivo": "9N1.9_q095.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "40%",
+      "80%",
+      "45%",
+      "20%"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Usou o número 4 da marcação como se fossem 40%, sem dividir pelo total de 5 partes.",
+      "C": "Apenas juntou os algarismos 4 e 5 da fração <span class=\"frac\"><span>4</span><span>5</span></span> em vez de converter para porcentagem.",
+      "D": "Calculou a parte que ainda falta encher (<span class=\"frac\"><span>1</span><span>5</span></span> = 20%) em vez da parte cheia."
+    },
+    "explicacao_acerto": "Correto! A jarra está com <span class=\"frac\"><span>4</span><span>5</span></span> da capacidade, e <span class=\"frac\"><span>4</span><span>5</span></span> = 0,8 = 80%.",
+    "explicacao_erro": "A resposta certa é 80%. Há 4 de 5 partes cheias: 4 ÷ 5 = 0,8, que equivale a 80%.",
+    "conta": "4/5 × 100",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q096",
+    "habilidade": "9N1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra a quantidade de garrafas recicladas por uma equipe em quatro semanas. Qual número decimal representa a parte do total reciclada na Semana 3?",
+    "imagem": {
+      "descricao": "Gráfico de barras verticais mostrando garrafas recicladas: Semana 1 com 4, Semana 2 com 7, Semana 3 com 9 destacada e Semana 4 com 5.",
+      "arquivo": "9N1.9_q096.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "0,36",
+      "0,9",
+      "0,25",
+      "0,64"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Escreveu o valor 9 como décimos, sem dividir pelo total de 25 garrafas.",
+      "C": "Usou o total de 25 garrafas como se fosse 25% (0,25).",
+      "D": "Calculou a parte das outras três semanas (16 ÷ 25 = 0,64) em vez da Semana 3."
+    },
+    "explicacao_acerto": "Correto! O total é 4 + 7 + 9 + 5 = 25 garrafas. A Semana 3 representa <span class=\"frac\"><span>9</span><span>25</span></span> = <span class=\"frac\"><span>36</span><span>100</span></span> = 0,36.",
+    "explicacao_erro": "A resposta certa é 0,36. Some as quatro barras (25) e divida 9 por 25, ou multiplique cima e baixo por 4 para obter <span class=\"frac\"><span>36</span><span>100</span></span>.",
+    "conta": "9 ÷ (4 + 7 + 9 + 5)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q097",
+    "habilidade": "9N1.9",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva a porcentagem 65% na forma de fração irredutível.",
+    "resposta": "13/20",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "13/25",
+        "motivo": "Dividiu o numerador por 5 (65 ÷ 5 = 13) e o denominador por 4 (100 ÷ 4 = 25), em vez de dividir ambos por 5."
+      },
+      {
+        "resposta": "13/100",
+        "motivo": "Dividiu apenas o numerador por 5 e esqueceu de dividir o denominador."
+      },
+      {
+        "resposta": "20/13",
+        "motivo": "Inverteu numerador e denominador após simplificar."
+      }
+    ],
+    "explicacao_acerto": "Correto! 65% = <span class=\"frac\"><span>65</span><span>100</span></span>. Dividindo cima e baixo por 5, obtemos <span class=\"frac\"><span>13</span><span>20</span></span>.",
+    "explicacao_erro": "Escreva 65% como <span class=\"frac\"><span>65</span><span>100</span></span> e simplifique dividindo numerador e denominador por 5: <span class=\"frac\"><span>13</span><span>20</span></span>.",
+    "conta": "65 ÷ 100",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q098",
+    "habilidade": "9N1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o trecho entre 1 e 2 está dividido em partes iguais. Qual número decimal corresponde ao ponto K?",
+    "imagem": {
+      "descricao": "Reta numérica entre 1 e 2 dividida em 8 partes iguais, com o ponto K destacado na terceira marca após o 1.",
+      "arquivo": "9N1.9_q098.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "1,3",
+      "1,38",
+      "0,375",
+      "1,375"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Contou 3 marcas após o 1 e supôs que cada divisão valia 0,1 em vez de <span class=\"frac\"><span>1</span><span>8</span></span>.",
+      "B": "Arredondou o resultado para duas casas decimais em vez de usar o valor exato.",
+      "C": "Calculou corretamente 3 ÷ 8 = 0,375, mas esqueceu de somar a parte inteira 1."
+    },
+    "explicacao_acerto": "Correto! O intervalo está dividido em 8 partes iguais, cada uma valendo 0,125. Assim, K = 1 + 3 × 0,125 = 1,375.",
+    "explicacao_erro": "A resposta certa é 1,375. Conte as 8 divisões entre 1 e 2: K está em 1 + <span class=\"frac\"><span>3</span><span>8</span></span> = 1 + 0,375 = 1,375.",
+    "conta": "1 + 3/8",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q099",
+    "habilidade": "9N1.9",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em uma corrida de 25 km, um ciclista já percorreu <span class=\"frac\"><span>17</span><span>25</span></span> do trajeto. Escreva essa fração na forma decimal.",
+    "resposta": "0,68",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "0,17",
+        "motivo": "Colocou apenas o numerador após a vírgula sem converter o denominador para 100."
+      },
+      {
+        "resposta": "0,34",
+        "motivo": "Multiplicou o numerador por 2 em vez de 4 para obter o denominador 100."
+      },
+      {
+        "resposta": "17,25",
+        "motivo": "Separou numerador e denominador por vírgula em vez de dividir 17 por 25."
+      }
+    ],
+    "explicacao_acerto": "Correto! Multiplicando cima e baixo por 4: <span class=\"frac\"><span>17</span><span>25</span></span> = <span class=\"frac\"><span>68</span><span>100</span></span> = 0,68.",
+    "explicacao_erro": "Para passar <span class=\"frac\"><span>17</span><span>25</span></span> para decimal, multiplique numerador e denominador por 4: <span class=\"frac\"><span>68</span><span>100</span></span> = 0,68.",
+    "conta": "17 ÷ 25",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.9_q100",
+    "habilidade": "9N1.9",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração irredutível corresponde ao número decimal 0,15?",
+    "alternativas": [
+      "<span class=\"frac\"><span>15</span><span>10</span></span>",
+      "<span class=\"frac\"><span>1</span><span>5</span></span>",
+      "<span class=\"frac\"><span>3</span><span>20</span></span>",
+      "<span class=\"frac\"><span>20</span><span>3</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Usou denominador 10 em vez de 100 para duas casas decimais.",
+      "B": "Juntou os algarismos 1 e 5 como <span class=\"frac\"><span>1</span><span>5</span></span>, que vale 0,20.",
+      "D": "Inverteu numerador e denominador depois de simplificar."
+    },
+    "explicacao_acerto": "Correto! 0,15 = <span class=\"frac\"><span>15</span><span>100</span></span>. Dividindo numerador e denominador por 5, obtemos <span class=\"frac\"><span>3</span><span>20</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>20</span></span>. Como 0,15 tem duas casas decimais, escreva <span class=\"frac\"><span>15</span><span>100</span></span> e simplifique por 5.",
+    "conta": "0,15",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

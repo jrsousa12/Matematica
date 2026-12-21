@@ -2,7 +2,7 @@
 "content_version": "2027.0.4",
 "origem": "gerado por ferramentas/publicar-conteudo.mjs a partir de conteudo-2027/ (não editar à mão)",
 "bimestres": [
-{"numero":1,"arquivo":"bimestre-1.json","questoes":648,"licoes":12,"imagens":["9N1.7/9N1.7_q071.svg","9N1.7/9N1.7_q073.svg","9N1.7/9N1.7_q075.svg","9N1.7/9N1.7_q077.svg","9N1.7/9N1.7_q079.svg","9N1.7/9N1.7_q081.svg","9N1.7/9N1.7_q083.svg","9N1.7/9N1.7_q085.svg"]},
+{"numero":1,"arquivo":"bimestre-1.json","questoes":662,"licoes":12,"imagens":["9N1.7/9N1.7_q071.svg","9N1.7/9N1.7_q073.svg","9N1.7/9N1.7_q075.svg","9N1.7/9N1.7_q077.svg","9N1.7/9N1.7_q079.svg","9N1.7/9N1.7_q081.svg","9N1.7/9N1.7_q083.svg","9N1.7/9N1.7_q085.svg","9N1.8/9N1.8_q090.svg","9N1.8/9N1.8_q091.svg","9N1.9/9N1.9_q095.svg","9N1.9/9N1.9_q096.svg","9N1.9/9N1.9_q098.svg","9N2.4/9N2.4_q099.svg","9N2.4/9N2.4_q101.svg"]},
 {"numero":2,"arquivo":"bimestre-2.json","questoes":881,"licoes":19},
 {"numero":3,"arquivo":"bimestre-3.json","questoes":809,"licoes":17},
 {"numero":4,"arquivo":"bimestre-4.json","questoes":658,"licoes":14}
