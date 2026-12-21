@@ -84,3 +84,7 @@ Gabarito (não muda): A) 2,3 × 10^5
 - 9N2.1_q068
 - 9N2.1_q069
 - 9N2.1_q070
+
+
+---
+**Aprovado em 2026-12-21:** 4 questões ganharam figura.

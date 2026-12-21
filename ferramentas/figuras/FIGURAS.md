@@ -78,7 +78,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 474x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 575x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 
@@ -154,7 +154,7 @@ Exemplo: `{"molde":"poligono","dados":{"lados":6,"nomes":true,"diagonais":true}}
 
 Exemplo: `{"molde":"angulo","dados":{"graus":50,"nomes":["A","O","B"]}}`
 
-### `retangulo` (9M2.2, 9M2.3; usado 32x; impressão 87d7a18b)
+### `retangulo` (9M2.2, 9M2.3; usado 33x; impressão 87d7a18b)
 
 Retângulo ou quadrado em escala, com medidas e malha opcional (contar quadradinhos de área).
 

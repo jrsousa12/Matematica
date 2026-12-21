@@ -705,3 +705,7 @@ Gabarito (não muda): resposta 30
 - 9A2.1_q059
 - 9A2.1_q060
 - 9A2.1_q061
+
+
+---
+**Aprovado em 2026-12-21:** 46 questões ganharam figura.

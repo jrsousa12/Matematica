@@ -2,12 +2,19 @@
 // Tudo numa cópia do repositório, com um defeito plantado.
 import test, { before, after } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { novaCaixa } from './caixa.mjs';
 
 let cx;
 before(() => {
   cx = novaCaixa();
   ['9N2.3', '9A2.1'].flatMap((h) => [`conteudo-2027/rascunho/figuras-${h}.json`, `materiais/lotes/figuras-${h}.md`, `materiais/lotes/figuras-${h}`]).forEach((a) => cx.apagar(a));   // o que já foi gerado de verdade não vale aqui
+  // O banco de verdade já tem as figuras aprovadas (21/12/2026). Na caixa, as duas habilidades voltam ao estado de antes (sem figura, enunciado antigo).
+  const antes = JSON.parse(readFileSync(new URL('./apoio/figuras-enunciados-antes.json', import.meta.url), 'utf8'));
+  for (const [h, ids] of Object.entries(antes)) {
+    const rel = `conteudo-2027/questoes/${h}.json`, banco = cx.lerJson(rel);
+    cx.escrever(rel, banco.map((q) => (ids[q.id] ? (({ figura, ...resto }) => ({ ...resto, enunciado: ids[q.id] }))(q) : q)));
+  }
 });
 after(() => cx.fechar());
 

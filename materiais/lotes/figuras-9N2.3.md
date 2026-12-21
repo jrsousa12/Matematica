@@ -768,3 +768,7 @@ Gabarito (não muda): resposta 600
 - 9N2.3_q077
 - 9N2.3_q082
 - 9N2.3_q083
+
+
+---
+**Aprovado em 2026-12-21:** 52 questões ganharam figura.

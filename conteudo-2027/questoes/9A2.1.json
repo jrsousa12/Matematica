@@ -10,7 +10,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Uma máquina produz <strong>150 peças em 3 horas</strong>. Mantendo o mesmo ritmo, quantas peças ela produzirá em <strong>5 horas</strong>?",
+    "enunciado": "A tabela relaciona o tempo de funcionamento de uma máquina ao número de peças produzidas. Mantendo o mesmo ritmo, quantas peças ela produzirá em <strong>5 horas</strong>?",
     "alternativas": [
       "200 peças",
       "90 peças",
@@ -24,6 +24,28 @@
       "A": "5 × 50 = 250, não 200.",
       "B": "Tempo e produção são diretamente proporcionais; mais horas produzem mais peças.",
       "D": "300 peças seriam produzidas em 6 horas."
+    },
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Tempo (h)",
+          "Peças"
+        ],
+        "linhas": [
+          [
+            "3",
+            "150"
+          ],
+          [
+            "5",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com tempo (h) e peças: 3 e 150; 5 e ?."
     }
   },
   {
@@ -385,7 +407,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "5 cadernos iguais custam R$ 40,00. Quanto custam 8 desses cadernos?",
+    "enunciado": "A tabela relaciona o número de cadernos ao preço. Quanto custam 8 desses cadernos?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -404,7 +426,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>5</span><span>8</span></span> = 40/x, então 5 · x = 320 e x = 64. Ou: cada caderno custa R$ 8,00, e 8 · 8 = 64.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>5</span><span>8</span></span> = 40/x, então 5 · x = 320 e x = 64. Ou: cada caderno custa R$ 8,00, e 8 · 8 = 64.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Cadernos",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "5",
+            "R$ 40,00"
+          ],
+          [
+            "8",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com cadernos e preço: 5 e R$ 40,00; 8 e ?."
+    }
   },
   {
     "id": "9A2.1_q052",
@@ -428,7 +472,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma torneira enche 3 baldes em 12 minutos. Em quantos minutos ela enche 5 baldes iguais? (resposta em minutos)",
+    "enunciado": "A tabela relaciona o número de baldes ao tempo que a torneira leva para enchê-los. Em quantos minutos ela enche 5 baldes iguais? (resposta em minutos)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -446,7 +490,29 @@
     "explicacao_acerto": "Correto! Diretas: <span class=\"frac\"><span>3</span><span>5</span></span> = 12/x, então 3 · x = 60 e x = 20 minutos.",
     "explicacao_erro": "Diretas: <span class=\"frac\"><span>3</span><span>5</span></span> = 12/x, então 3 · x = 60 e x = 20 minutos.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Baldes",
+          "Tempo (min)"
+        ],
+        "linhas": [
+          [
+            "3",
+            "12"
+          ],
+          [
+            "5",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com baldes e tempo (min): 3 e 12; 5 e ?."
+    }
   },
   {
     "id": "9A2.1_q054",
@@ -454,7 +520,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "4 pedreiros constroem um muro em 6 dias. Trabalhando no mesmo ritmo, em quantos dias 8 pedreiros constroem o mesmo muro? (resposta em dias)",
+    "enunciado": "A tabela relaciona o número de pedreiros ao tempo que eles levam para construir um muro. Trabalhando no mesmo ritmo, em quantos dias 8 pedreiros constroem o mesmo muro? (resposta em dias)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -468,7 +534,29 @@
     "explicacao_acerto": "Correto! Inversas: mais pedreiros, menos dias. Invertendo uma razão: <span class=\"frac\"><span>8</span><span>4</span></span> = 6/x, então 8 · x = 24 e x = 3 dias.",
     "explicacao_erro": "Inversas: mais pedreiros, menos dias. Invertendo uma razão: <span class=\"frac\"><span>8</span><span>4</span></span> = 6/x, então 8 · x = 24 e x = 3 dias.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Pedreiros",
+          "Dias"
+        ],
+        "linhas": [
+          [
+            "4",
+            "6"
+          ],
+          [
+            "8",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com pedreiros e dias: 4 e 6; 8 e ?."
+    }
   },
   {
     "id": "9A2.1_q055",
@@ -525,7 +613,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Um carro a 80 km/h faz um percurso em 3 horas. Quanto tempo levaria a 60 km/h?",
+    "enunciado": "A tabela relaciona a velocidade ao tempo de um percurso. Quanto tempo levaria a 60 km/h?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -544,7 +632,29 @@
     "explicacao_acerto": "Correto! Inversas: <span class=\"frac\"><span>60</span><span>80</span></span> = 3/x, então 60 · x = 240 e x = 4 horas.",
     "explicacao_erro": "Inversas: <span class=\"frac\"><span>60</span><span>80</span></span> = 3/x, então 60 · x = 240 e x = 4 horas.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Velocidade (km/h)",
+          "Tempo (h)"
+        ],
+        "linhas": [
+          [
+            "80",
+            "3"
+          ],
+          [
+            "60",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com velocidade (km/h) e tempo (h): 80 e 3; 60 e ?."
+    }
   },
   {
     "id": "9A2.1_q058",
@@ -552,7 +662,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Para fazer sushi para 30 pessoas, usam-se 6 kg de arroz. Quantos quilos são necessários para 35 pessoas? (resposta em kg)",
+    "enunciado": "A tabela relaciona o número de pessoas à quantidade de arroz usada. Quantos quilos são necessários para 35 pessoas? (resposta em kg)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -566,7 +676,29 @@
     "explicacao_acerto": "Correto! Diretas: <span class=\"frac\"><span>30</span><span>35</span></span> = 6/x, então 30 · x = 210 e x = 7 kg.",
     "explicacao_erro": "Diretas: <span class=\"frac\"><span>30</span><span>35</span></span> = 6/x, então 30 · x = 210 e x = 7 kg.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Pessoas",
+          "Arroz (kg)"
+        ],
+        "linhas": [
+          [
+            "30",
+            "6"
+          ],
+          [
+            "35",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com pessoas e arroz (kg): 30 e 6; 35 e ?."
+    }
   },
   {
     "id": "9A2.1_q059",
@@ -633,7 +765,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Para fazer 4 bolos iguais, uma confeiteira usa 8 ovos. Quantos ovos ela usa para fazer 6 bolos?",
+    "enunciado": "A tabela relaciona o número de bolos à quantidade de ovos que a confeiteira usa. Quantos ovos ela usa para fazer 6 bolos?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -653,7 +785,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>4</span><span>6</span></span> = 8/x, então 4 · x = 48 e x = 12. Ou: 1 bolo corresponde a 2 ovos, e 6 · 2 = 12.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>4</span><span>6</span></span> = 8/x, então 4 · x = 48 e x = 12. Ou: 1 bolo corresponde a 2 ovos, e 6 · 2 = 12.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Bolos",
+          "Ovos"
+        ],
+        "linhas": [
+          [
+            "4",
+            "8"
+          ],
+          [
+            "6",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com bolos e ovos: 4 e 8; 6 e ?."
+    }
   },
   {
     "id": "9A2.1_q063",
@@ -661,7 +815,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Numa sorveteria, 6 picolés custam R$ 15,00. Quanto custam 9 picolés?",
+    "enunciado": "A tabela relaciona o número de picolés ao preço. Quanto custam 9 picolés?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -681,7 +835,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>6</span><span>9</span></span> = 15/x, então 6 · x = 135 e x = 22,5. Ou: 1 picolé corresponde a R$ 2,50, e 9 · 2,5 = 22,5.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>6</span><span>9</span></span> = 15/x, então 6 · x = 135 e x = 22,5. Ou: 1 picolé corresponde a R$ 2,50, e 9 · 2,5 = 22,5.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Picolés",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "6",
+            "R$ 15,00"
+          ],
+          [
+            "9",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com picolés e preço: 6 e R$ 15,00; 9 e ?."
+    }
   },
   {
     "id": "9A2.1_q064",
@@ -689,7 +865,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Com 8 litros de gasolina, um carro percorre 98 km. Quantos km ele percorre com 10 litros, nas mesmas condições?",
+    "enunciado": "A tabela relaciona a gasolina gasta por um carro à distância que ele percorre. Quantos km ele percorre com 10 litros, nas mesmas condições?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -709,7 +885,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>8</span><span>10</span></span> = 98/x, então 8 · x = 980 e x = 122,5. Ou: 1 litro corresponde a 12,25 km, e 10 · 12,25 = 122,5.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>8</span><span>10</span></span> = 98/x, então 8 · x = 980 e x = 122,5. Ou: 1 litro corresponde a 12,25 km, e 10 · 12,25 = 122,5.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Gasolina (L)",
+          "Distância (km)"
+        ],
+        "linhas": [
+          [
+            "8",
+            "98"
+          ],
+          [
+            "10",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com gasolina (l) e distância (km): 8 e 98; 10 e ?."
+    }
   },
   {
     "id": "9A2.1_q065",
@@ -717,7 +915,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma torneira enche 2 baldes iguais em 12 minutos. Em quantos minutos ela enche 5 baldes?",
+    "enunciado": "A tabela relaciona o número de baldes ao tempo que a torneira leva para enchê-los. Em quantos minutos ela enche 5 baldes?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -737,7 +935,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>2</span><span>5</span></span> = 12/x, então 2 · x = 60 e x = 30. Ou: 1 balde corresponde a 6 minutos, e 5 · 6 = 30.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>2</span><span>5</span></span> = 12/x, então 2 · x = 60 e x = 30. Ou: 1 balde corresponde a 6 minutos, e 5 · 6 = 30.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Baldes",
+          "Tempo (min)"
+        ],
+        "linhas": [
+          [
+            "2",
+            "12"
+          ],
+          [
+            "5",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com baldes e tempo (min): 2 e 12; 5 e ?."
+    }
   },
   {
     "id": "9A2.1_q066",
@@ -745,7 +965,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Uma máquina produz 201 peças em 6 horas. Quantas peças ela produz em 9 horas, no mesmo ritmo?",
+    "enunciado": "A tabela relaciona o tempo de funcionamento de uma máquina ao número de peças produzidas. Quantas peças ela produz em 9 horas, no mesmo ritmo?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -765,7 +985,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>6</span><span>9</span></span> = 201/x, então 6 · x = 1.809 e x = 301,5. Ou: 1 hora corresponde a 33,5 peças, e 9 · 33,5 = 301,5.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>6</span><span>9</span></span> = 201/x, então 6 · x = 1.809 e x = 301,5. Ou: 1 hora corresponde a 33,5 peças, e 9 · 33,5 = 301,5.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Tempo (h)",
+          "Peças"
+        ],
+        "linhas": [
+          [
+            "6",
+            "201"
+          ],
+          [
+            "9",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com tempo (h) e peças: 6 e 201; 9 e ?."
+    }
   },
   {
     "id": "9A2.1_q067",
@@ -773,7 +1015,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Um ônibus a 60 km/h faz uma viagem em 8 horas. Qual deveria ser a velocidade para fazer a mesma viagem em 6 horas?",
+    "enunciado": "A tabela relaciona a velocidade ao tempo de uma viagem. Qual deveria ser a velocidade para fazer a mesma viagem em 6 horas?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -793,7 +1035,29 @@
     "explicacao_acerto": "Correto! Inversas: quanto maior a velocidade, menor o tempo. Invertendo uma razão: <span class=\"frac\"><span>6</span><span>8</span></span> = 60/x, então 6 · x = 480 e x = 80 km/h.",
     "explicacao_erro": "Inversas: quanto maior a velocidade, menor o tempo. Invertendo uma razão: <span class=\"frac\"><span>6</span><span>8</span></span> = 60/x, então 6 · x = 480 e x = 80 km/h.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Velocidade (km/h)",
+          "Tempo (h)"
+        ],
+        "linhas": [
+          [
+            "60",
+            "8"
+          ],
+          [
+            "?",
+            "6"
+          ]
+        ]
+      },
+      "descricao": "Tabela com velocidade (km/h) e tempo (h): 60 e 8; ? e 6."
+    }
   },
   {
     "id": "9A2.1_q068",
@@ -801,7 +1065,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Para fazer 3 bolos iguais, uma confeiteira usa 15 ovos. Quantos ovos ela usa para fazer 9 bolos?",
+    "enunciado": "A tabela relaciona o número de bolos à quantidade de ovos que a confeiteira usa. Quantos ovos ela usa para fazer 9 bolos?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -821,7 +1085,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>3</span><span>9</span></span> = 15/x, então 3 · x = 135 e x = 45. Ou: 1 bolo corresponde a 5 ovos, e 9 · 5 = 45.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>3</span><span>9</span></span> = 15/x, então 3 · x = 135 e x = 45. Ou: 1 bolo corresponde a 5 ovos, e 9 · 5 = 45.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Bolos",
+          "Ovos"
+        ],
+        "linhas": [
+          [
+            "3",
+            "15"
+          ],
+          [
+            "9",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com bolos e ovos: 3 e 15; 9 e ?."
+    }
   },
   {
     "id": "9A2.1_q069",
@@ -829,7 +1115,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "11 pedreiros constroem um muro em 6 dias. Em quantos dias 3 pedreiros, no mesmo ritmo, constroem o mesmo muro?",
+    "enunciado": "A tabela relaciona o número de pedreiros ao tempo que eles levam para construir um muro. Em quantos dias 3 pedreiros, no mesmo ritmo, constroem o mesmo muro?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -849,7 +1135,29 @@
     "explicacao_acerto": "Correto! Inversas: quanto mais pedreiros, menos dias. Invertendo uma razão: <span class=\"frac\"><span>3</span><span>11</span></span> = 6/x, então 3 · x = 66 e x = 22.",
     "explicacao_erro": "Inversas: quanto mais pedreiros, menos dias. Invertendo uma razão: <span class=\"frac\"><span>3</span><span>11</span></span> = 6/x, então 3 · x = 66 e x = 22.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Pedreiros",
+          "Dias"
+        ],
+        "linhas": [
+          [
+            "11",
+            "6"
+          ],
+          [
+            "3",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com pedreiros e dias: 11 e 6; 3 e ?."
+    }
   },
   {
     "id": "9A2.1_q070",
@@ -857,7 +1165,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Numa sorveteria, 6 picolés custam R$ 37,50. Quanto custam 7 picolés?",
+    "enunciado": "A tabela relaciona o número de picolés ao preço. Quanto custam 7 picolés?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -877,7 +1185,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>6</span><span>7</span></span> = 37,5/x, então 6 · x = 262,5 e x = 43,75. Ou: 1 picolé corresponde a R$ 6,25, e 7 · 6,25 = 43,75.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>6</span><span>7</span></span> = 37,5/x, então 6 · x = 262,5 e x = 43,75. Ou: 1 picolé corresponde a R$ 6,25, e 7 · 6,25 = 43,75.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Picolés",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "6",
+            "R$ 37,50"
+          ],
+          [
+            "7",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com picolés e preço: 6 e R$ 37,50; 7 e ?."
+    }
   },
   {
     "id": "9A2.1_q071",
@@ -885,7 +1215,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Com 2 litros de gasolina, um carro percorre 28 km. Quantos km ele percorre com 8 litros, nas mesmas condições?",
+    "enunciado": "A tabela relaciona a gasolina gasta por um carro à distância que ele percorre. Quantos km ele percorre com 8 litros, nas mesmas condições?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -905,7 +1235,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>2</span><span>8</span></span> = 28/x, então 2 · x = 224 e x = 112. Ou: 1 litro corresponde a 14 km, e 8 · 14 = 112.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>2</span><span>8</span></span> = 28/x, então 2 · x = 224 e x = 112. Ou: 1 litro corresponde a 14 km, e 8 · 14 = 112.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Gasolina (L)",
+          "Distância (km)"
+        ],
+        "linhas": [
+          [
+            "2",
+            "28"
+          ],
+          [
+            "8",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com gasolina (l) e distância (km): 2 e 28; 8 e ?."
+    }
   },
   {
     "id": "9A2.1_q072",
@@ -913,7 +1265,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Numa sorveteria, 6 picolés custam R$ 15,00. Quanto custam 13 picolés?",
+    "enunciado": "A tabela relaciona o número de picolés ao preço. Quanto custam 13 picolés?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -933,7 +1285,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>6</span><span>13</span></span> = 15/x, então 6 · x = 195 e x = 32,5. Ou: 1 picolé corresponde a R$ 2,50, e 13 · 2,5 = 32,5.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>6</span><span>13</span></span> = 15/x, então 6 · x = 195 e x = 32,5. Ou: 1 picolé corresponde a R$ 2,50, e 13 · 2,5 = 32,5.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Picolés",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "6",
+            "R$ 15,00"
+          ],
+          [
+            "13",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com picolés e preço: 6 e R$ 15,00; 13 e ?."
+    }
   },
   {
     "id": "9A2.1_q073",
@@ -941,7 +1315,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "9 pintores pintam uma escola em 10 dias. Quantos pintores, no mesmo ritmo, são necessários para pintar a escola em 3 dias?",
+    "enunciado": "A tabela relaciona o número de pintores ao tempo que eles levam para pintar uma escola. Quantos pintores, no mesmo ritmo, são necessários para pintar a escola em 3 dias?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -961,7 +1335,29 @@
     "explicacao_acerto": "Correto! Inversas: quanto mais pintores, menos dias. Invertendo uma razão: <span class=\"frac\"><span>3</span><span>10</span></span> = 9/x, então 3 · x = 90 e x = 30.",
     "explicacao_erro": "Inversas: quanto mais pintores, menos dias. Invertendo uma razão: <span class=\"frac\"><span>3</span><span>10</span></span> = 9/x, então 3 · x = 90 e x = 30.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Pintores",
+          "Dias"
+        ],
+        "linhas": [
+          [
+            "9",
+            "10"
+          ],
+          [
+            "?",
+            "3"
+          ]
+        ]
+      },
+      "descricao": "Tabela com pintores e dias: 9 e 10; ? e 3."
+    }
   },
   {
     "id": "9A2.1_q074",
@@ -969,7 +1365,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma torneira enche 2 baldes iguais em 4 minutos. Então ela enche 3 baldes em 6 minutos.",
+    "enunciado": "A tabela relaciona o número de baldes ao tempo que a torneira leva para enchê-los. Com esses valores, ela enche 3 baldes em 6 minutos.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -978,7 +1374,25 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>2</span><span>3</span></span> = 4/x, então 2 · x = 12 e x = 6. Ou: 1 balde corresponde a 2 minutos, e 3 · 2 = 6.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>2</span><span>3</span></span> = 4/x, então 2 · x = 12 e x = 6. Ou: 1 balde corresponde a 2 minutos, e 3 · 2 = 6.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Baldes",
+          "Tempo (min)"
+        ],
+        "linhas": [
+          [
+            "2",
+            "4"
+          ]
+        ]
+      },
+      "descricao": "Tabela com baldes e tempo (min): 2 e 4."
+    }
   },
   {
     "id": "9A2.1_q075",
@@ -986,7 +1400,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "4 máquinas iguais fazem um serviço em 3 horas. Então 2 máquinas iguais fazem o serviço em 12 horas.",
+    "enunciado": "A tabela relaciona o número de máquinas ao tempo que elas levam para fazer um serviço. Com esses valores, 2 máquinas iguais fazem o serviço em 12 horas.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -995,7 +1409,25 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é 12 horas. 12 é o produto 4 · 3. Falta dividir por 2. Inversas: quanto mais máquinas, menos horas. Invertendo uma razão: <span class=\"frac\"><span>2</span><span>4</span></span> = 3/x, então 2 · x = 12 e x = 6.",
     "explicacao_erro": "O valor certo não é 12 horas. 12 é o produto 4 · 3. Falta dividir por 2. Inversas: quanto mais máquinas, menos horas. Invertendo uma razão: <span class=\"frac\"><span>2</span><span>4</span></span> = 3/x, então 2 · x = 12 e x = 6.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Máquinas",
+          "Tempo (h)"
+        ],
+        "linhas": [
+          [
+            "4",
+            "3"
+          ]
+        ]
+      },
+      "descricao": "Tabela com máquinas e tempo (h): 4 e 3."
+    }
   },
   {
     "id": "9A2.1_q076",
@@ -1003,7 +1435,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "8 pintores pintam uma escola em 12 dias. Então, para pintar a escola em 4 dias, são necessários 24 pintores.",
+    "enunciado": "A tabela relaciona o número de pintores ao tempo que eles levam para pintar uma escola. Com esses valores, para pintar a escola em 4 dias, são necessários 24 pintores.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1012,7 +1444,25 @@
     "explicacao_acerto": "Correto! Inversas: quanto mais pintores, menos dias. Invertendo uma razão: <span class=\"frac\"><span>4</span><span>12</span></span> = 8/x, então 4 · x = 96 e x = 24.",
     "explicacao_erro": "Inversas: quanto mais pintores, menos dias. Invertendo uma razão: <span class=\"frac\"><span>4</span><span>12</span></span> = 8/x, então 4 · x = 96 e x = 24.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Pintores",
+          "Dias"
+        ],
+        "linhas": [
+          [
+            "8",
+            "12"
+          ]
+        ]
+      },
+      "descricao": "Tabela com pintores e dias: 8 e 12."
+    }
   },
   {
     "id": "9A2.1_q077",
@@ -1020,7 +1470,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Para fazer 2 bolos iguais, uma confeiteira usa 4 ovos. Então, para 8 bolos, ela usa 32 ovos.",
+    "enunciado": "A tabela relaciona o número de bolos à quantidade de ovos que a confeiteira usa. Com esses valores, para 8 bolos, ela usa 32 ovos.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1029,7 +1479,25 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é 32 ovos. Multiplicou 4 por 8 e esqueceu de dividir por 2. Grandezas diretas: <span class=\"frac\"><span>2</span><span>8</span></span> = 4/x, então 2 · x = 32 e x = 16. Ou: 1 bolo corresponde a 2 ovos, e 8 · 2 = 16.",
     "explicacao_erro": "O valor certo não é 32 ovos. Multiplicou 4 por 8 e esqueceu de dividir por 2. Grandezas diretas: <span class=\"frac\"><span>2</span><span>8</span></span> = 4/x, então 2 · x = 32 e x = 16. Ou: 1 bolo corresponde a 2 ovos, e 8 · 2 = 16.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Bolos",
+          "Ovos"
+        ],
+        "linhas": [
+          [
+            "2",
+            "4"
+          ]
+        ]
+      },
+      "descricao": "Tabela com bolos e ovos: 2 e 4."
+    }
   },
   {
     "id": "9A2.1_q078",
@@ -1037,7 +1505,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Uma torneira enche 5 baldes iguais em 17,5 minutos. Então ela enche 17 baldes em 59,5 minutos.",
+    "enunciado": "A tabela relaciona o número de baldes ao tempo que a torneira leva para enchê-los. Com esses valores, ela enche 17 baldes em 59,5 minutos.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1046,7 +1514,25 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>5</span><span>17</span></span> = 17,5/x, então 5 · x = 297,5 e x = 59,5. Ou: 1 balde corresponde a 3,5 minutos, e 17 · 3,5 = 59,5.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>5</span><span>17</span></span> = 17,5/x, então 5 · x = 297,5 e x = 59,5. Ou: 1 balde corresponde a 3,5 minutos, e 17 · 3,5 = 59,5.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Baldes",
+          "Tempo (min)"
+        ],
+        "linhas": [
+          [
+            "5",
+            "17,5"
+          ]
+        ]
+      },
+      "descricao": "Tabela com baldes e tempo (min): 5 e 17,5."
+    }
   },
   {
     "id": "9A2.1_q079",
@@ -1054,7 +1540,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Um ônibus a 120 km/h faz uma viagem em 8 horas. Para fazer a viagem em 2 horas, a velocidade deveria ser 126 km/h.",
+    "enunciado": "A tabela relaciona a velocidade ao tempo de uma viagem. Para fazer a viagem em 2 horas, a velocidade deveria ser 126 km/h.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1063,7 +1549,25 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é 126 km/h. Usou a diferença entre 8 e 2, mas nas inversas não se soma nem se subtrai: multiplica e divide. Inversas: quanto maior a velocidade, menor o tempo. Invertendo uma razão: <span class=\"frac\"><span>2</span><span>8</span></span> = 120/x, então 2 · x = 960 e x = 480.",
     "explicacao_erro": "O valor certo não é 126 km/h. Usou a diferença entre 8 e 2, mas nas inversas não se soma nem se subtrai: multiplica e divide. Inversas: quanto maior a velocidade, menor o tempo. Invertendo uma razão: <span class=\"frac\"><span>2</span><span>8</span></span> = 120/x, então 2 · x = 960 e x = 480.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Velocidade (km/h)",
+          "Tempo (h)"
+        ],
+        "linhas": [
+          [
+            "120",
+            "8"
+          ]
+        ]
+      },
+      "descricao": "Tabela com velocidade (km/h) e tempo (h): 120 e 8."
+    }
   },
   {
     "id": "9A2.1_q080",
@@ -1071,7 +1575,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Para fazer 3 bolos iguais, uma confeiteira usa 15 ovos. Então, para 5 bolos, ela usa 25 ovos.",
+    "enunciado": "A tabela relaciona o número de bolos à quantidade de ovos que a confeiteira usa. Com esses valores, para 5 bolos, ela usa 25 ovos.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1080,7 +1584,25 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>3</span><span>5</span></span> = 15/x, então 3 · x = 75 e x = 25. Ou: 1 bolo corresponde a 5 ovos, e 5 · 5 = 25.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>3</span><span>5</span></span> = 15/x, então 3 · x = 75 e x = 25. Ou: 1 bolo corresponde a 5 ovos, e 5 · 5 = 25.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Bolos",
+          "Ovos"
+        ],
+        "linhas": [
+          [
+            "3",
+            "15"
+          ]
+        ]
+      },
+      "descricao": "Tabela com bolos e ovos: 3 e 15."
+    }
   },
   {
     "id": "9A2.1_q081",
@@ -1088,7 +1610,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Um ônibus a 100 km/h faz uma viagem em 8 horas. A 40 km/h, ele levaria 800 horas.",
+    "enunciado": "A tabela relaciona a velocidade ao tempo de uma viagem. A 40 km/h, ele levaria 800 horas.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1097,7 +1619,25 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é 800 horas. 800 é o produto 100 · 8. Falta dividir por 40. Inversas: quanto maior a velocidade, menor o tempo. Invertendo uma razão: <span class=\"frac\"><span>40</span><span>100</span></span> = 8/x, então 40 · x = 800 e x = 20.",
     "explicacao_erro": "O valor certo não é 800 horas. 800 é o produto 100 · 8. Falta dividir por 40. Inversas: quanto maior a velocidade, menor o tempo. Invertendo uma razão: <span class=\"frac\"><span>40</span><span>100</span></span> = 8/x, então 40 · x = 800 e x = 20.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Velocidade (km/h)",
+          "Tempo (h)"
+        ],
+        "linhas": [
+          [
+            "100",
+            "8"
+          ]
+        ]
+      },
+      "descricao": "Tabela com velocidade (km/h) e tempo (h): 100 e 8."
+    }
   },
   {
     "id": "9A2.1_q082",
@@ -1105,7 +1645,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "8 máquinas iguais fazem um serviço em 12 horas. Então, para fazer o serviço em 3 horas, são necessárias 32 máquinas.",
+    "enunciado": "A tabela relaciona o número de máquinas ao tempo que elas levam para fazer um serviço. Com esses valores, para fazer o serviço em 3 horas, são necessárias 32 máquinas.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1114,7 +1654,25 @@
     "explicacao_acerto": "Correto! Inversas: quanto mais máquinas, menos horas. Invertendo uma razão: <span class=\"frac\"><span>3</span><span>12</span></span> = 8/x, então 3 · x = 96 e x = 32.",
     "explicacao_erro": "Inversas: quanto mais máquinas, menos horas. Invertendo uma razão: <span class=\"frac\"><span>3</span><span>12</span></span> = 8/x, então 3 · x = 96 e x = 32.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Máquinas",
+          "Tempo (h)"
+        ],
+        "linhas": [
+          [
+            "8",
+            "12"
+          ]
+        ]
+      },
+      "descricao": "Tabela com máquinas e tempo (h): 8 e 12."
+    }
   },
   {
     "id": "9A2.1_q083",
@@ -1122,7 +1680,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Com 6 litros de gasolina, um carro percorre 66 km. Então, com 10 litros, ele percorre 660 km.",
+    "enunciado": "A tabela relaciona a gasolina gasta por um carro à distância que ele percorre. Com esses valores, com 10 litros, ele percorre 660 km.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1131,7 +1689,25 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é 660 km. Multiplicou 66 por 10 e esqueceu de dividir por 6. Grandezas diretas: <span class=\"frac\"><span>6</span><span>10</span></span> = 66/x, então 6 · x = 660 e x = 110. Ou: 1 litro corresponde a 11 km, e 10 · 11 = 110.",
     "explicacao_erro": "O valor certo não é 660 km. Multiplicou 66 por 10 e esqueceu de dividir por 6. Grandezas diretas: <span class=\"frac\"><span>6</span><span>10</span></span> = 66/x, então 6 · x = 660 e x = 110. Ou: 1 litro corresponde a 11 km, e 10 · 11 = 110.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Gasolina (L)",
+          "Distância (km)"
+        ],
+        "linhas": [
+          [
+            "6",
+            "66"
+          ]
+        ]
+      },
+      "descricao": "Tabela com gasolina (l) e distância (km): 6 e 66."
+    }
   },
   {
     "id": "9A2.1_q084",
@@ -1139,7 +1715,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Com 4 litros de gasolina, um carro percorre 58 km. Então, com 10 litros, ele percorre 145 km.",
+    "enunciado": "A tabela relaciona a gasolina gasta por um carro à distância que ele percorre. Com esses valores, com 10 litros, ele percorre 145 km.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1148,7 +1724,25 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>4</span><span>10</span></span> = 58/x, então 4 · x = 580 e x = 145. Ou: 1 litro corresponde a 14,5 km, e 10 · 14,5 = 145.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>4</span><span>10</span></span> = 58/x, então 4 · x = 580 e x = 145. Ou: 1 litro corresponde a 14,5 km, e 10 · 14,5 = 145.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Gasolina (L)",
+          "Distância (km)"
+        ],
+        "linhas": [
+          [
+            "4",
+            "58"
+          ]
+        ]
+      },
+      "descricao": "Tabela com gasolina (l) e distância (km): 4 e 58."
+    }
   },
   {
     "id": "9A2.1_q085",
@@ -1156,7 +1750,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Numa sorveteria, 7 picolés custam R$ 22,75. Então 9 picolés custam R$ 3,25.",
+    "enunciado": "A tabela relaciona o número de picolés ao preço. Com esses valores, 9 picolés custam R$ 3,25.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1165,7 +1759,25 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é R$ 3,25. R$ 3,25 corresponde a 1 picolé. Falta multiplicar por 9. Grandezas diretas: <span class=\"frac\"><span>7</span><span>9</span></span> = 22,75/x, então 7 · x = 204,75 e x = 29,25. Ou: 1 picolé corresponde a R$ 3,25, e 9 · 3,25 = 29,25.",
     "explicacao_erro": "O valor certo não é R$ 3,25. R$ 3,25 corresponde a 1 picolé. Falta multiplicar por 9. Grandezas diretas: <span class=\"frac\"><span>7</span><span>9</span></span> = 22,75/x, então 7 · x = 204,75 e x = 29,25. Ou: 1 picolé corresponde a R$ 3,25, e 9 · 3,25 = 29,25.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Picolés",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "7",
+            "R$ 22,75"
+          ]
+        ]
+      },
+      "descricao": "Tabela com picolés e preço: 7 e R$ 22,75."
+    }
   },
   {
     "id": "9A2.1_q086",
@@ -1173,7 +1785,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "5 cadernos iguais custam R$ 15,00. Então 6 cadernos custam R$ 18,00.",
+    "enunciado": "A tabela relaciona o número de cadernos ao preço. Com esses valores, 6 cadernos custam R$ 18,00.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1182,7 +1794,25 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>5</span><span>6</span></span> = 15/x, então 5 · x = 90 e x = 18. Ou: 1 caderno corresponde a R$ 3,00, e 6 · 3 = 18.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>5</span><span>6</span></span> = 15/x, então 5 · x = 90 e x = 18. Ou: 1 caderno corresponde a R$ 3,00, e 6 · 3 = 18.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Cadernos",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "5",
+            "R$ 15,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com cadernos e preço: 5 e R$ 15,00."
+    }
   },
   {
     "id": "9A2.1_q087",
@@ -1190,7 +1820,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Numa sorveteria, 2 picolés custam R$ 5,00. Então 10 picolés custam R$ 13,00.",
+    "enunciado": "A tabela relaciona o número de picolés ao preço. Com esses valores, 10 picolés custam R$ 13,00.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1199,7 +1829,25 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é R$ 13,00. Somou 8 porque há 8 picolés a mais, mas cada picolé corresponde a R$ 2,50. Grandezas diretas: <span class=\"frac\"><span>2</span><span>10</span></span> = 5/x, então 2 · x = 50 e x = 25. Ou: 1 picolé corresponde a R$ 2,50, e 10 · 2,5 = 25.",
     "explicacao_erro": "O valor certo não é R$ 13,00. Somou 8 porque há 8 picolés a mais, mas cada picolé corresponde a R$ 2,50. Grandezas diretas: <span class=\"frac\"><span>2</span><span>10</span></span> = 5/x, então 2 · x = 50 e x = 25. Ou: 1 picolé corresponde a R$ 2,50, e 10 · 2,5 = 25.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Picolés",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "2",
+            "R$ 5,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela com picolés e preço: 2 e R$ 5,00."
+    }
   },
   {
     "id": "9A2.1_q088",
@@ -1207,7 +1855,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "3 cadernos iguais custam R$ 34,50. Então 4 cadernos custam R$ 46,00.",
+    "enunciado": "A tabela relaciona o número de cadernos ao preço. Com esses valores, 4 cadernos custam R$ 46,00.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1216,7 +1864,25 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>3</span><span>4</span></span> = 34,5/x, então 3 · x = 138 e x = 46. Ou: 1 caderno corresponde a R$ 11,50, e 4 · 11,5 = 46.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>3</span><span>4</span></span> = 34,5/x, então 3 · x = 138 e x = 46. Ou: 1 caderno corresponde a R$ 11,50, e 4 · 11,5 = 46.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Cadernos",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "3",
+            "R$ 34,50"
+          ]
+        ]
+      },
+      "descricao": "Tabela com cadernos e preço: 3 e R$ 34,50."
+    }
   },
   {
     "id": "9A2.1_q089",
@@ -1224,7 +1890,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Com 4 litros de gasolina, um carro percorre 48 km. Então, com 5 litros, ele percorre 240 km.",
+    "enunciado": "A tabela relaciona a gasolina gasta por um carro à distância que ele percorre. Com esses valores, com 5 litros, ele percorre 240 km.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1233,7 +1899,25 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é 240 km. Multiplicou 48 por 5 e esqueceu de dividir por 4. Grandezas diretas: <span class=\"frac\"><span>4</span><span>5</span></span> = 48/x, então 4 · x = 240 e x = 60. Ou: 1 litro corresponde a 12 km, e 5 · 12 = 60.",
     "explicacao_erro": "O valor certo não é 240 km. Multiplicou 48 por 5 e esqueceu de dividir por 4. Grandezas diretas: <span class=\"frac\"><span>4</span><span>5</span></span> = 48/x, então 4 · x = 240 e x = 60. Ou: 1 litro corresponde a 12 km, e 5 · 12 = 60.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Gasolina (L)",
+          "Distância (km)"
+        ],
+        "linhas": [
+          [
+            "4",
+            "48"
+          ]
+        ]
+      },
+      "descricao": "Tabela com gasolina (l) e distância (km): 4 e 48."
+    }
   },
   {
     "id": "9A2.1_q090",
@@ -1241,7 +1925,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Com 4 litros de gasolina, um carro percorre 52 km. Quantos km ele percorre com 6 litros, nas mesmas condições? (resposta em km)",
+    "enunciado": "A tabela relaciona a gasolina gasta por um carro à distância que ele percorre. Quantos km ele percorre com 6 litros, nas mesmas condições? (resposta em km)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1260,7 +1944,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>4</span><span>6</span></span> = 52/x, então 4 · x = 312 e x = 78. Ou: 1 litro corresponde a 13 km, e 6 · 13 = 78.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>4</span><span>6</span></span> = 52/x, então 4 · x = 312 e x = 78. Ou: 1 litro corresponde a 13 km, e 6 · 13 = 78.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Gasolina (L)",
+          "Distância (km)"
+        ],
+        "linhas": [
+          [
+            "4",
+            "52"
+          ],
+          [
+            "6",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com gasolina (l) e distância (km): 4 e 52; 6 e ?."
+    }
   },
   {
     "id": "9A2.1_q091",
@@ -1268,7 +1974,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Numa sorveteria, 2 picolés custam R$ 5,00. Quanto custam 14 picolés? (resposta em reais)",
+    "enunciado": "A tabela relaciona o número de picolés ao preço. Quanto custam 14 picolés? (resposta em reais)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1287,7 +1993,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>2</span><span>14</span></span> = 5/x, então 2 · x = 70 e x = 35. Ou: 1 picolé corresponde a R$ 2,50, e 14 · 2,5 = 35.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>2</span><span>14</span></span> = 5/x, então 2 · x = 70 e x = 35. Ou: 1 picolé corresponde a R$ 2,50, e 14 · 2,5 = 35.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Picolés",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "2",
+            "R$ 5,00"
+          ],
+          [
+            "14",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com picolés e preço: 2 e R$ 5,00; 14 e ?."
+    }
   },
   {
     "id": "9A2.1_q092",
@@ -1295,7 +2023,7 @@
     "tipo": "numerica",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Um ônibus a 60 km/h faz uma viagem em 7 horas. Qual deveria ser a velocidade para fazer a mesma viagem em 12 horas? (resposta em km/h)",
+    "enunciado": "A tabela relaciona a velocidade ao tempo de uma viagem. Qual deveria ser a velocidade para fazer a mesma viagem em 12 horas? (resposta em km/h)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1314,7 +2042,29 @@
     "explicacao_acerto": "Correto! Inversas: quanto maior a velocidade, menor o tempo. Invertendo uma razão: <span class=\"frac\"><span>12</span><span>7</span></span> = 60/x, então 12 · x = 420 e x = 35.",
     "explicacao_erro": "Inversas: quanto maior a velocidade, menor o tempo. Invertendo uma razão: <span class=\"frac\"><span>12</span><span>7</span></span> = 60/x, então 12 · x = 420 e x = 35.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Velocidade (km/h)",
+          "Tempo (h)"
+        ],
+        "linhas": [
+          [
+            "60",
+            "7"
+          ],
+          [
+            "?",
+            "12"
+          ]
+        ]
+      },
+      "descricao": "Tabela com velocidade (km/h) e tempo (h): 60 e 7; ? e 12."
+    }
   },
   {
     "id": "9A2.1_q093",
@@ -1322,7 +2072,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Numa sorveteria, 4 picolés custam R$ 24,00. Quanto custam 7 picolés? (resposta em reais)",
+    "enunciado": "A tabela relaciona o número de picolés ao preço. Quanto custam 7 picolés? (resposta em reais)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1341,7 +2091,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>4</span><span>7</span></span> = 24/x, então 4 · x = 168 e x = 42. Ou: 1 picolé corresponde a R$ 6,00, e 7 · 6 = 42.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>4</span><span>7</span></span> = 24/x, então 4 · x = 168 e x = 42. Ou: 1 picolé corresponde a R$ 6,00, e 7 · 6 = 42.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Picolés",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "4",
+            "R$ 24,00"
+          ],
+          [
+            "7",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com picolés e preço: 4 e R$ 24,00; 7 e ?."
+    }
   },
   {
     "id": "9A2.1_q094",
@@ -1349,7 +2121,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Numa sorveteria, 2 picolés custam R$ 13,00. Quanto custam 14 picolés? (resposta em reais)",
+    "enunciado": "A tabela relaciona o número de picolés ao preço. Quanto custam 14 picolés? (resposta em reais)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1368,7 +2140,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>2</span><span>14</span></span> = 13/x, então 2 · x = 182 e x = 91. Ou: 1 picolé corresponde a R$ 6,50, e 14 · 6,5 = 91.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>2</span><span>14</span></span> = 13/x, então 2 · x = 182 e x = 91. Ou: 1 picolé corresponde a R$ 6,50, e 14 · 6,5 = 91.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Picolés",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "2",
+            "R$ 13,00"
+          ],
+          [
+            "14",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com picolés e preço: 2 e R$ 13,00; 14 e ?."
+    }
   },
   {
     "id": "9A2.1_q095",
@@ -1376,7 +2170,7 @@
     "tipo": "numerica",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Para um almoço de 4 pessoas, usam-se 0,8 kg de arroz. Quantos quilos de arroz são necessários para 6 pessoas? (resposta em kg)",
+    "enunciado": "A tabela relaciona o número de pessoas à quantidade de arroz usada. Quantos quilos de arroz são necessários para 6 pessoas? (resposta em kg)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1395,7 +2189,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>4</span><span>6</span></span> = 0,8/x, então 4 · x = 4,8 e x = 1,2. Ou: 1 pessoa corresponde a 0,2 kg, e 6 · 0,2 = 1,2.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>4</span><span>6</span></span> = 0,8/x, então 4 · x = 4,8 e x = 1,2. Ou: 1 pessoa corresponde a 0,2 kg, e 6 · 0,2 = 1,2.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Pessoas",
+          "Arroz (kg)"
+        ],
+        "linhas": [
+          [
+            "4",
+            "0,8"
+          ],
+          [
+            "6",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com pessoas e arroz (kg): 4 e 0,8; 6 e ?."
+    }
   },
   {
     "id": "9A2.1_q096",
@@ -1403,7 +2219,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Para fazer 3 bolos iguais, uma confeiteira usa 12 ovos. Quantos ovos ela usa para fazer 4 bolos? (resposta em ovos)",
+    "enunciado": "A tabela relaciona o número de bolos à quantidade de ovos que a confeiteira usa. Quantos ovos ela usa para fazer 4 bolos? (resposta em ovos)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1422,7 +2238,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>3</span><span>4</span></span> = 12/x, então 3 · x = 48 e x = 16. Ou: 1 bolo corresponde a 4 ovos, e 4 · 4 = 16.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>3</span><span>4</span></span> = 12/x, então 3 · x = 48 e x = 16. Ou: 1 bolo corresponde a 4 ovos, e 4 · 4 = 16.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Bolos",
+          "Ovos"
+        ],
+        "linhas": [
+          [
+            "3",
+            "12"
+          ],
+          [
+            "4",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com bolos e ovos: 3 e 12; 4 e ?."
+    }
   },
   {
     "id": "9A2.1_q097",
@@ -1430,7 +2268,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Com 2 litros de gasolina, um carro percorre 27 km. Quantos km ele percorre com 15 litros, nas mesmas condições? (resposta em km)",
+    "enunciado": "A tabela relaciona a gasolina gasta por um carro à distância que ele percorre. Quantos km ele percorre com 15 litros, nas mesmas condições? (resposta em km)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1449,7 +2287,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>2</span><span>15</span></span> = 27/x, então 2 · x = 405 e x = 202,5. Ou: 1 litro corresponde a 13,5 km, e 15 · 13,5 = 202,5.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>2</span><span>15</span></span> = 27/x, então 2 · x = 405 e x = 202,5. Ou: 1 litro corresponde a 13,5 km, e 15 · 13,5 = 202,5.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Gasolina (L)",
+          "Distância (km)"
+        ],
+        "linhas": [
+          [
+            "2",
+            "27"
+          ],
+          [
+            "15",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com gasolina (l) e distância (km): 2 e 27; 15 e ?."
+    }
   },
   {
     "id": "9A2.1_q098",
@@ -1457,7 +2317,7 @@
     "tipo": "numerica",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "7 cadernos iguais custam R$ 52,50. Quanto custam 21 cadernos? (resposta em reais)",
+    "enunciado": "A tabela relaciona o número de cadernos ao preço. Quanto custam 21 cadernos? (resposta em reais)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1476,7 +2336,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>7</span><span>21</span></span> = 52,5/x, então 7 · x = 1.102,5 e x = 157,5. Ou: 1 caderno corresponde a R$ 7,50, e 21 · 7,5 = 157,5.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>7</span><span>21</span></span> = 52,5/x, então 7 · x = 1.102,5 e x = 157,5. Ou: 1 caderno corresponde a R$ 7,50, e 21 · 7,5 = 157,5.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Cadernos",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "7",
+            "R$ 52,50"
+          ],
+          [
+            "21",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com cadernos e preço: 7 e R$ 52,50; 21 e ?."
+    }
   },
   {
     "id": "9A2.1_q099",
@@ -1484,7 +2366,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma máquina produz 52 peças em 2 horas. Quantas peças ela produz em 7 horas, no mesmo ritmo? (resposta em peças)",
+    "enunciado": "A tabela relaciona o tempo de funcionamento de uma máquina ao número de peças produzidas. Quantas peças ela produz em 7 horas, no mesmo ritmo? (resposta em peças)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1503,7 +2385,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>2</span><span>7</span></span> = 52/x, então 2 · x = 364 e x = 182. Ou: 1 hora corresponde a 26 peças, e 7 · 26 = 182.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>2</span><span>7</span></span> = 52/x, então 2 · x = 364 e x = 182. Ou: 1 hora corresponde a 26 peças, e 7 · 26 = 182.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Tempo (h)",
+          "Peças"
+        ],
+        "linhas": [
+          [
+            "2",
+            "52"
+          ],
+          [
+            "7",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com tempo (h) e peças: 2 e 52; 7 e ?."
+    }
   },
   {
     "id": "9A2.1_q100",
@@ -1511,7 +2415,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Uma torneira enche 3 baldes iguais em 16,5 minutos. Em quantos minutos ela enche 6 baldes? (resposta em minutos)",
+    "enunciado": "A tabela relaciona o número de baldes ao tempo que a torneira leva para enchê-los. Em quantos minutos ela enche 6 baldes? (resposta em minutos)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1530,7 +2434,29 @@
     "explicacao_acerto": "Correto! Grandezas diretas: <span class=\"frac\"><span>3</span><span>6</span></span> = 16,5/x, então 3 · x = 99 e x = 33. Ou: 1 balde corresponde a 5,5 minutos, e 6 · 5,5 = 33.",
     "explicacao_erro": "Grandezas diretas: <span class=\"frac\"><span>3</span><span>6</span></span> = 16,5/x, então 3 · x = 99 e x = 33. Ou: 1 balde corresponde a 5,5 minutos, e 6 · 5,5 = 33.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Baldes",
+          "Tempo (min)"
+        ],
+        "linhas": [
+          [
+            "3",
+            "16,5"
+          ],
+          [
+            "6",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela com baldes e tempo (min): 3 e 16,5; 6 e ?."
+    }
   },
   {
     "id": "9A2.1_q101",
@@ -1538,7 +2464,7 @@
     "tipo": "numerica",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "5 pintores pintam uma escola em 12 dias. Quantos pintores, no mesmo ritmo, são necessários para pintar a escola em 2 dias? (resposta em pintores)",
+    "enunciado": "A tabela relaciona o número de pintores ao tempo que eles levam para pintar uma escola. Quantos pintores, no mesmo ritmo, são necessários para pintar a escola em 2 dias? (resposta em pintores)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1557,7 +2483,29 @@
     "explicacao_acerto": "Correto! Inversas: quanto mais pintores, menos dias. Invertendo uma razão: <span class=\"frac\"><span>2</span><span>12</span></span> = 5/x, então 2 · x = 60 e x = 30.",
     "explicacao_erro": "Inversas: quanto mais pintores, menos dias. Invertendo uma razão: <span class=\"frac\"><span>2</span><span>12</span></span> = 5/x, então 2 · x = 60 e x = 30.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9A2.1.json",
+    "habilidadeDoArquivo": "9A2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "cabecalho": [
+          "Pintores",
+          "Dias"
+        ],
+        "linhas": [
+          [
+            "5",
+            "12"
+          ],
+          [
+            "?",
+            "2"
+          ]
+        ]
+      },
+      "descricao": "Tabela com pintores e dias: 5 e 12; ? e 2."
+    }
   },
   {
     "id": "9A2.1_q102",
