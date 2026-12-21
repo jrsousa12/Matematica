@@ -38,19 +38,24 @@ test('do zip do Gemini ao conteúdo publicado: receber, conferir, aprovar e publ
   const ids = cx.lerJson('conteudo-2027/rascunho/fluxo.json').filter((q) => q.imagem).map((q) => q.id);
   assert.equal(cx.rodar(['ferramentas/aprovar-lote.mjs', 'fluxo']).status, 1, 'sem a conferência do Claude o lote não passa');
   for (const id of ids) assert.equal(cx.rodar(['ferramentas/imagens/conferencia.mjs', 'fluxo', id, 'ok']).status, 0);
+  // Só as imagens da própria habilidade: o bimestre também guarda as de outras habilidades, e a HAB pode ganhar imagens reais.
+  const bimestre = cx.lerJson('app-matematica-9ano/js/data/2027/indice.json').habilidades.find((h) => h.codigo === HAB).bimestre;
+  const comImagemDaHab = () => cx.lerJson(`app-matematica-9ano/js/data/2027/bimestre-${bimestre}.json`).questoes.filter((q) => q.habilidade === HAB && q.imagem);
+  const jaExistiam = comImagemDaHab().length;
   const ap = cx.rodar(['ferramentas/aprovar-lote.mjs', 'fluxo']);
   assert.equal(ap.status, 0, ap.saida);
 
-  const bimestre = cx.lerJson('app-matematica-9ano/js/data/2027/indice.json').habilidades.find((h) => h.codigo === HAB).bimestre;
-  const publicadas = cx.lerJson(`app-matematica-9ano/js/data/2027/bimestre-${bimestre}.json`).questoes.filter((q) => q.imagem);
-  assert.equal(publicadas.length, 3, 'as 3 questões com imagem chegaram ao conteúdo do app');
+  const publicadas = comImagemDaHab();
+  assert.equal(publicadas.length, jaExistiam + 3, 'as 3 questões com imagem chegaram ao conteúdo do app');
   for (const q of publicadas) assert.ok(cx.existe(`app-matematica-9ano/imagens/2027/${HAB}/${q.imagem.arquivo}`), q.id);
   assert.equal(cx.rodar(['ferramentas/conferir-versoes.mjs']).status, 0, 'versões e imagens publicadas em dia');
-  cx.escrever('combinado.json', { bimestre, ids: publicadas.map((q) => q.id) });
+  // O app guarda as imagens do bimestre inteiro (de todas as habilidades dele), não só as da HAB.
+  const totalDoBimestre = cx.lerJson('app-matematica-9ano/js/data/2027/indice.json').bimestres.find((b) => b.numero === bimestre).imagens.length;
+  cx.escrever('combinado.json', { bimestre, ids: publicadas.map((q) => q.id), totalDoBimestre });
 });
 
 test('no app: a questão publicada mostra a imagem, o app guarda as imagens em silêncio e elas abrem em modo avião', async () => {
-  const { bimestre, ids } = cx.lerJson('combinado.json');
+  const { bimestre, ids, totalDoBimestre } = cx.lerJson('combinado.json');
   const calendario = cx.lerJson('app-matematica-9ano/js/data/calendario.json');
   calendario.habilidades = [{ codigo: HAB, desde: '2026-12-01' }];
   cx.escrever('app-matematica-9ano/js/data/calendario.json', calendario);
@@ -66,8 +71,8 @@ test('no app: a questão publicada mostra a imagem, o app guarda as imagens em s
     await page.goto(APP + 'index.html');
     await page.evaluate(() => navigator.serviceWorker.ready);
     const guardadas = () => page.evaluate(async () => (await (await caches.open('mat9-imagens')).keys()).length);
-    for (let i = 0; i < 40 && (await guardadas()) < ids.length; i++) await page.waitForTimeout(250);
-    assert.equal(await guardadas(), ids.length, 'o app baixou, em silêncio, as imagens da habilidade liberada');
+    for (let i = 0; i < 40 && (await guardadas()) < totalDoBimestre; i++) await page.waitForTimeout(250);
+    assert.equal(await guardadas(), totalDoBimestre, 'o app baixou, em silêncio, as imagens do bimestre da habilidade liberada');
 
     const mostrar = () => page.evaluate(async ([b, id]) => {
       const q = (await (await fetch(`js/data/2027/bimestre-${b}.json`)).json()).questoes.find((x) => x.id === id);

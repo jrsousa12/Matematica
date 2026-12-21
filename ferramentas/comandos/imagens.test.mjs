@@ -131,7 +131,8 @@ test('6.1c: o aprovar-lote publica as imagens no app e no painel, o índice list
   const novas = cx.lerJson('conteudo-2027/questoes/9G1.1.json').filter((q) => q.imagem).map((q) => q.id);
   const indice = cx.lerJson('app-matematica-9ano/js/data/2027/indice.json');
   const bim = indice.habilidades.find((h) => h.codigo === '9G1.1').bimestre;
-  assert.deepEqual(indice.bimestres.find((b) => b.numero === bim).imagens, novas.map((id) => `9G1.1/${id}.svg`).sort());
+  // O bimestre lista também as imagens das outras habilidades dele; aqui só importam as da 9G1.1.
+  assert.deepEqual(indice.bimestres.find((b) => b.numero === bim).imagens.filter((i) => i.startsWith('9G1.1/')), novas.map((id) => `9G1.1/${id}.svg`).sort());
   for (const b of indice.bimestres.filter((x) => x.numero !== bim)) assert.deepEqual(b.imagens, reais.find((r) => r.numero === b.numero).imagens, 'os outros bimestres ficam como estavam (sem imagem, não ganham a lista)');
   for (const base of ['app-matematica-9ano', 'painel-professor-9ano']) {
     assert.deepEqual(cx.listar(`${base}/imagens/2027/9G1.1`).sort(), novas.map((id) => `${id}.svg`).sort());
