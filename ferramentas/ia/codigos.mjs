@@ -28,14 +28,15 @@ export function cotaImagem(dificuldades) {
   return { facil, media, dificil };
 }
 
-export function montarCodigos({ habilidade, quantidade, numero = 1, tiposNovos = false }) {
+// todasComImagem: o pedido combinado de 21/12/2026 (apoio visual de 50% depois de acrescentar as questões) pede imagem em todas.
+export function montarCodigos({ habilidade, quantidade, numero = 1, tiposNovos = false, todasComImagem = false }) {
   const d = distribuicao(quantidade, tiposNovos);
   const rng = criarRng(semente(`${habilidade}-${numero}`));
   const tipos = rng.embaralhar(repetir(d.tipos));
   const dificuldades = rng.embaralhar(repetir(d.dificuldades));
   const letras = rng.embaralhar(repetir(d.letras));
   const vf = rng.embaralhar([...Array(d.verdadeiras).fill(true), ...Array(d.falsas).fill(false)]);
-  const cota = cotaImagem(d.dificuldades);
+  const cota = todasComImagem ? { ...d.dificuldades } : cotaImagem(d.dificuldades);
   return tipos.map((tipo, i) => ({
     codigo: codigoQuestao(habilidade, numero, i + 1), tipo, dificuldade: dificuldades[i],
     correta: COM_LETRA.includes(tipo) ? letras.shift() : tipo === 'verdadeiro_falso' ? vf.shift() : null,

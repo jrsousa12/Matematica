@@ -1,0 +1,23 @@
+[
+  {
+    "codigo": "9G1.9-L5-01",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "A",
+    "imagem": true
+  },
+  {
+    "codigo": "9G1.9-L5-02",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9G1.9-L5-03",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "B",
+    "imagem": true
+  }
+]
