@@ -88,6 +88,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Lote L3 do Gemini (21/12/2026, app 2.16.4):** 14 questões (7 com imagem) em 9N1.8, 9N1.9 e 9N2.4, 0 recusadas; imagens conferidas pelo Claude; 3 contas sem programa conferidas à mão; aprovado e publicado (9N1.8, 9N1.9 e 9N2.4 ficaram com 52). Banco: 3.010.
 
+**Pedidos L4 do Gemini gerados (21/12/2026, aguardando o professor levar ao Gemini):** 19 habilidades do 3º e 4º bimestres, **140 questões pedidas** (falta de 83 mais margem de 3 por habilidade; Geometria com metade em imagem SVG): 9G1.9 (11), 9G1.10 (6), 9G1.5 (6), 9G1.6 (8), 9G2.3 (6), 9G1.7 (5), 9G2.6 (8), 9G2.4 (4), 9G1.8 (8), 9G2.7 (8), 9G1.2 (4), 9G2.8 (11), 9G1.1 (9), 9G2.1 (14), 9A1.5 (4), 9A2.5 (9), 9A1.6 (5), 9A1.7 (9) e 9A2.4 (5), em `materiais/pedidos-gemini/<hab>.md` (lote 4, códigos `<hab>-L4-NN`). Ficam de fora só as 3 do 2º bimestre (9N1.10 +2, 9A2.2 +2, 9A2.3 +1). Volta: `receber-lote` por habilidade, conferência das imagens e `aprovar-lote`.
+
 **6.6 CONCLUÍDO (21/12/2026, marcado pelo professor):** produção do 1º bimestre pelo Gemini. Os lotes enviados já estão no banco ou em rascunho; a contagem de 50 por habilidade não foi reconferida nesta marcação.
 
 **Tarefa anterior (6.6), produção do 1º bimestre pelo Gemini, um lote de **50** por habilidade (decisão do professor, 18/12/2026; pedidos regenerados, o da 9N1.7 é o lote 2;  em `materiais/pedidos-gemini/`; as habilidades com menos de 50 questões no 1º bimestre faltam 182). Antes, decidir com o professor a seção de questões de diagnóstica no pedido (hoje 0). Para cada lote que chegar: `receber-lote`, conferência das imagens, ficha ao professor. Modelo: Sonnet (Opus para a seção de diagnóstica, que é decisão pedagógica).

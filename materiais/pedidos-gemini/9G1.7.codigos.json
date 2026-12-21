@@ -1,0 +1,37 @@
+[
+  {
+    "codigo": "9G1.7-L4-01",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "correta": "D",
+    "imagem": true
+  },
+  {
+    "codigo": "9G1.7-L4-02",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9G1.7-L4-03",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "B",
+    "imagem": false
+  },
+  {
+    "codigo": "9G1.7-L4-04",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "correta": "C",
+    "imagem": true
+  },
+  {
+    "codigo": "9G1.7-L4-05",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "A",
+    "imagem": false
+  }
+]
