@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Triângulo retângulo com catetos medindo x e x + 3 e hipotenusa medindo 15">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <polygon points="90,235 300,235 90,70" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <polyline points="90,213 112,213 112,235" fill="none" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="72" y="158" text-anchor="end" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">x</text>
+  <text x="195" y="263" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">x + 3</text>
+  <text x="212" y="140" text-anchor="start" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2a52be">15</text>
+</svg>

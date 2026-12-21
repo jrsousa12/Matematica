@@ -1634,5 +1634,277 @@
         "titulo": "Combustível (L)"
       }
     }
+  },
+  {
+    "id": "9A2.5_q080",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra o custo total C (em reais) de um serviço em função das horas trabalhadas x. Qual é o custo para 3 horas de serviço?",
+    "imagem": {
+      "descricao": "Gráfico de função afim do custo C em função das horas x, passando pelos pontos (0, 10) e (2, 18).",
+      "arquivo": "9A2.5_q080.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "R$ 22,00",
+      "R$ 20,00",
+      "R$ 24,00",
+      "R$ 18,00"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Considerou aumento de R$ 10,00 por 3 horas em vez de R$ 4,00 por hora.",
+      "C": "Usou taxa de R$ 4,00 por hora partindo de R$ 12,00 em vez de R$ 10,00.",
+      "D": "R$ 18,00 é o custo para 2 horas, não para 3 horas."
+    },
+    "explicacao_acerto": "Correto! De (0, 10) a (2, 18), o custo sobe R$ 8,00 em 2 horas, ou seja, R$ 4,00 por hora. Para 3 horas: 4 × 3 + 10 = R$ 22,00.",
+    "explicacao_erro": "A resposta certa é R$ 22,00. O custo inicial é R$ 10,00 e a taxa é R$ 4,00/h; logo, C(3) = 4 × 3 + 10 = 22.",
+    "conta": "4 × 3 + 10",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q081",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o volume de água em um tanque esvaziando em ritmo constante. Quantos litros saem por hora?",
+    "imagem": {
+      "descricao": "Tabela com tempo (0, 1, 2 e 3 h) e volume correspondente (60, 50, 40 e 30 L).",
+      "arquivo": "9A2.5_q081.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "10 L",
+      "15 L",
+      "20 L",
+      "30 L"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A diferença entre linhas consecutivas da tabela é 10 L, e não 15 L.",
+      "C": "20 L corresponde ao volume perdido em 2 horas, e não em 1 hora.",
+      "D": "30 L é o volume restante após 3 horas, e não a taxa por hora."
+    },
+    "explicacao_acerto": "Correto! A cada hora o volume diminui de 60 para 50, depois 40 e 30, perdendo 10 L por hora.",
+    "explicacao_erro": "A resposta certa é 10 L. Subtraia dois valores consecutivos de volume: 60 − 50 = 10 L por hora.",
+    "conta": "60 - 50",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q082",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um serviço de entrega cobra taxa fixa de R$ 8,00 mais R$ 2,50 por quilômetro rodado. Qual é o valor de uma entrega de 6 km?",
+    "alternativas": [
+      "R$ 15,00",
+      "R$ 23,00",
+      "R$ 16,50",
+      "R$ 50,50"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Calculou apenas 6 × 2,50 = R$ 15,00 e esqueceu a taxa fixa de R$ 8,00.",
+      "C": "Somou 8 + 6 + 2,50 em vez de multiplicar 6 por 2,50.",
+      "D": "Multiplicou 8 × 6 e somou 2,50, invertendo taxa fixa e valor por km."
+    },
+    "explicacao_acerto": "Correto! 8 + 6 × 2,50 = 8 + 15 = R$ 23,00.",
+    "explicacao_erro": "A resposta certa é R$ 23,00. Multiplique 6 km por R$ 2,50 (R$ 15,00) e some a taxa fixa de R$ 8,00.",
+    "conta": "8 + 6 × 2,5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q083",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na função afim f(x) = 3x − 5, qual é o valor de f(4)? Escreva apenas o número.",
+    "resposta": "7",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "Somou 12 + 5 em vez de subtrair 12 − 5."
+      },
+      {
+        "resposta": "12",
+        "motivo": "Calculou 3 × 4 = 12 e esqueceu de subtrair 5."
+      },
+      {
+        "resposta": "-3",
+        "motivo": "Trocou a ordem e fez 3 × (−5) + 12."
+      }
+    ],
+    "explicacao_acerto": "Correto! f(4) = 3 × 4 − 5 = 12 − 5 = 7.",
+    "explicacao_erro": "Substitua x por 4 na fórmula: f(4) = 3 × 4 − 5 = 7.",
+    "conta": "3 × 4 - 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q084",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico compara o custo mensal de dois planos de internet em função dos gigabytes extras x: Plano A (linha contínua) e Plano B (linha tracejada). Em qual quantidade de GB extras os dois planos têm o mesmo custo?",
+    "imagem": {
+      "descricao": "Gráfico com duas retas representando os planos A (linha contínua) e B (linha tracejada), que se cruzam no ponto (5, 20).",
+      "arquivo": "9A2.5_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "2 GB",
+      "4 GB",
+      "5 GB",
+      "20 GB"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Em x = 2, o plano A ainda custa mais que o plano B.",
+      "B": "As retas se cruzam depois de x = 4.",
+      "D": "20 é o custo em reais no ponto de encontro, e não a quantidade de GB extras."
+    },
+    "explicacao_acerto": "Correto! As duas retas se cruzam no ponto (5, 20), então os planos têm o mesmo custo com 5 GB extras.",
+    "explicacao_erro": "A resposta certa é 5 GB. Procure o ponto em que as duas retas se cruzam e leia o valor correspondente no eixo horizontal (GB).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q085",
+    "habilidade": "9A2.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Pelo gráfico da função afim mostrada na figura, ela é crescente e sua taxa de variação (coeficiente angular) é igual a 2.",
+    "imagem": {
+      "descricao": "Gráfico de função afim crescente passando pelos pontos (0, 3) e (4, 11).",
+      "arquivo": "9A2.5_q085.svg",
+      "fonte": "gemini"
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! A reta sobe da esquerda para a direita e sua taxa é (11 − 3) ÷ (4 − 0) = 8 ÷ 4 = 2.",
+    "explicacao_erro": "É verdadeiro. Calcule a variação de y dividida pela variação de x: (11 − 3) ÷ (4 − 0) = 2 > 0, logo a função é crescente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q086",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Uma função afim f(x) = ax + b satisfaz f(1) = 5 e f(3) = 13. Qual é o valor de f(0)?",
+    "alternativas": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "4 é o coeficiente angular a, e não o valor inicial f(0).",
+      "B": "Subtraíu apenas 2 em vez de 4 do valor f(1) = 5.",
+      "C": "Dividiu a diferença 8 por 2 sem ajustar corretamente o valor de b."
+    },
+    "explicacao_acerto": "Correto! A taxa é a = (13 − 5) ÷ (3 − 1) = 4. Como f(1) = 5, então f(0) = 5 − 4 = 1.",
+    "explicacao_erro": "A resposta certa é 1. Primeiro ache a = (13 − 5) ÷ (3 − 1) = 4; depois volte 1 unidade: f(0) = f(1) − 4 = 1.",
+    "conta": "5 - (13 - 5) ÷ (3 - 1)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q087",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para qual valor de x a função afim f(x) = 4x − 12 é igual a zero? Escreva apenas o número.",
+    "resposta": "3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "-3",
+        "motivo": "Não trocou o sinal de −12 ao passar para o outro lado."
+      },
+      {
+        "resposta": "8",
+        "motivo": "Subtraíu 12 − 4 em vez de dividir 12 por 4."
+      },
+      {
+        "resposta": "12",
+        "motivo": "Esqueceu de dividir 12 por 4."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4x − 12 = 0 → 4x = 12 → x = 12 ÷ 4 = 3.",
+    "explicacao_erro": "Iguale a função a zero: 4x − 12 = 0 → 4x = 12 → x = 3.",
+    "conta": "12 ÷ 4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q088",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço P (em reais) de uma corrida por aplicativo em função da distância d (em km), seguindo uma função afim. Qual será o preço de uma corrida de 12 km?",
+    "imagem": {
+      "descricao": "Tabela de preços de corrida: 2 km = R$ 13,00; 5 km = R$ 22,00; 8 km = R$ 31,00.",
+      "arquivo": "9A2.5_q088.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "R$ 39,00",
+      "R$ 43,00",
+      "R$ 44,00",
+      "R$ 40,00"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Multiplicou 12 por 3 (36) e esqueceu de somar corretamente a taxa fixa de R$ 7,00.",
+      "C": "Somou R$ 13,00 ao aumento de 3 km a mais, em vez de usar a taxa fixa R$ 7,00.",
+      "D": "Somou apenas R$ 9,00 aos R$ 31,00 (como se fossem mais 3 km em vez de 4 km)."
+    },
+    "explicacao_acerto": "Correto! O preço sobe R$ 9,00 a cada 3 km, ou seja, R$ 3,00/km. A taxa fixa é 13 − 3 × 2 = R$ 7,00. Para 12 km: 3 × 12 + 7 = R$ 43,00.",
+    "explicacao_erro": "A resposta certa é R$ 43,00. Ache a taxa por km ((22 − 13) ÷ 3 = R$ 3,00/km) e a taxa fixa (R$ 7,00); depois calcule 3 × 12 + 7 = 43.",
+    "conta": "3 × 12 + 7",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

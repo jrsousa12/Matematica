@@ -1589,5 +1589,269 @@
         ]
       }
     }
+  },
+  {
+    "id": "9A1.7_q080",
+    "habilidade": "9A1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "De acordo com o gráfico da parábola y = x² − 9 mostrado na figura, as duas raízes reais da equação x² − 9 = 0 são −3 e 3.",
+    "imagem": {
+      "descricao": "Gráfico da parábola y = x² − 9 cruzando o eixo x nos pontos (−3, 0) e (3, 0).",
+      "arquivo": "9A1.7_q080.svg",
+      "fonte": "gemini"
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! As raízes são os pontos onde a parábola corta o eixo x: (−3, 0) e (3, 0), ou seja, x = −3 e x = 3.",
+    "explicacao_erro": "É verdadeiro. Como a parábola corta o eixo x em −3 e 3, esses são exatamente os dois valores que anulam x² − 9.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q081",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela apresenta os coeficientes a, b e c de uma equação do 2º grau ax² + bx + c = 0. Quais são as duas raízes dessa equação?",
+    "imagem": {
+      "descricao": "Tabela com os coeficientes da equação do 2º grau: a = 1, b = −2 e c = −8.",
+      "arquivo": "9A1.7_q081.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "−4 e 2",
+      "2 e 4",
+      "−4 e −2",
+      "−2 e 4"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Os sinais ficaram invertidos: para a soma ser +2, a maior raiz em módulo deve ser positiva.",
+      "B": "O produto de 2 e 4 é +8, mas c = −8.",
+      "C": "O produto de −4 e −2 é +8, e não −8."
+    },
+    "explicacao_acerto": "Correto! Para x² − 2x − 8 = 0, Δ = (−2)² − 4(1)(−8) = 36. Assim, x = (2 ± 6) ÷ 2, dando −2 e 4.",
+    "explicacao_erro": "A resposta certa é −2 e 4. Calcule Δ = 4 + 32 = 36 e use Bhaskara: x = (2 ± 6) ÷ 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q082",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura representa um terreno quadrado de lado x e área de 144 m². Qual é o valor positivo de x que resolve a equação x² = 144?",
+    "imagem": {
+      "descricao": "Quadrado de lado x e área igual a 144 m².",
+      "arquivo": "9A1.7_q082.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "12",
+      "14",
+      "36",
+      "72"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "14 × 14 = 196, e não 144.",
+      "C": "Dividiu a área por 4 (como se fosse perímetro) em vez de tirar a raiz quadrada.",
+      "D": "Dividiu a área por 2 em vez de tirar a raiz quadrada."
+    },
+    "explicacao_acerto": "Correto! Como 12 × 12 = 144, a solução positiva de x² = 144 é x = 12.",
+    "explicacao_erro": "A resposta certa é 12. Procure o número positivo que multiplicado por ele mesmo dá 144: 12 × 12 = 144.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q083",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o valor do discriminante Δ = b² − 4ac da equação x² + 5x + 6 = 0? Escreva apenas o número.",
+    "resposta": "1",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "49",
+        "motivo": "Somou 25 + 24 em vez de subtrair 25 − 24."
+      },
+      {
+        "resposta": "-1",
+        "motivo": "Inverteu a ordem da subtração (24 − 25)."
+      }
+    ],
+    "explicacao_acerto": "Correto! Com a = 1, b = 5 e c = 6: Δ = 5² − 4 × 1 × 6 = 25 − 24 = 1.",
+    "explicacao_erro": "Substitua a = 1, b = 5 e c = 6 em Δ = b² − 4ac: 25 − 24 = 1.",
+    "conta": "5 × 5 - 4 × 1 × 6",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q084",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observando o gráfico da parábola y = x² − 6x + 9 na figura, quantas raízes reais distintas possui a equação x² − 6x + 9 = 0?",
+    "imagem": {
+      "descricao": "Gráfico da parábola y = x² − 6x + 9 tangenciando o eixo x no ponto (3, 0).",
+      "arquivo": "9A1.7_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Nenhuma raiz real",
+      "Duas raízes reais distintas",
+      "Apenas uma raiz real (x = 3)",
+      "Três raízes reais distintas"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "A parábola toca o eixo x em (3, 0), portanto existe raiz real.",
+      "B": "A parábola não cruza o eixo x em dois pontos; ela apenas o toca em um ponto.",
+      "D": "Uma equação do 2º grau tem no máximo duas raízes reais."
+    },
+    "explicacao_acerto": "Correto! O vértice da parábola apenas toca o eixo x em (3, 0), indicando uma única raiz real (Δ = 0, x = 3).",
+    "explicacao_erro": "A resposta certa é Apenas uma raiz real (x = 3). A parábola tangencia o eixo x em um só ponto, o que corresponde a Δ = 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q085",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quais são as raízes da equação incompleta x² − 7x = 0?",
+    "alternativas": [
+      "−7 e 7",
+      "0 e 7",
+      "0 e −7",
+      "1 e 7"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Essa solução corresponde a x² − 49 = 0, e não x² − 7x = 0.",
+      "C": "Trocou o sinal da raiz não nula: −7 não zera x − 7.",
+      "D": "Esqueceu que x = 0 anula o produto x(x − 7)."
+    },
+    "explicacao_acerto": "Correto! Fatorando: x(x − 7) = 0, logo x = 0 ou x − 7 = 0 → x = 7.",
+    "explicacao_erro": "A resposta certa é 0 e 7. Coloque x em evidência: x(x − 7) = 0. Igualando cada fator a zero, obtemos 0 e 7.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q086",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a soma das raízes da equação x² − 9x + 14 = 0?",
+    "alternativas": [
+      "9",
+      "−9",
+      "14",
+      "−14"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de trocar o sinal na fórmula da soma S = −b ÷ a.",
+      "C": "14 é o produto das raízes, e não a soma.",
+      "D": "Confundiu a soma com o oposto do produto das raízes."
+    },
+    "explicacao_acerto": "Correto! As raízes são 2 e 7, e sua soma é 2 + 7 = 9 (ou S = −(−9) ÷ 1 = 9).",
+    "explicacao_erro": "A resposta certa é 9. Use S = −b ÷ a: com a = 1 e b = −9, a soma é 9.",
+    "conta": "2 + 7",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q087",
+    "habilidade": "9A1.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra os coeficientes da equação 2x² − 7x + 3 = 0. Escreva a MENOR raiz dessa equação na forma de fração irredutível.",
+    "imagem": {
+      "descricao": "Tabela com os coeficientes da equação 2x² − 7x + 3 = 0: a = 2, b = −7 e c = 3.",
+      "arquivo": "9A1.7_q087.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "1/2",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Informou a maior raiz em vez da menor."
+      },
+      {
+        "resposta": "1",
+        "motivo": "Dividiu 7 − 5 apenas por 2 em vez de dividir por 2a = 4."
+      },
+      {
+        "resposta": "-1/2",
+        "motivo": "Trocou o sinal de −b na fórmula de Bhaskara."
+      }
+    ],
+    "explicacao_acerto": "Correto! Δ = (−7)² − 4(2)(3) = 25. As raízes são (7 ± 5) ÷ 4: 3 e <span class=\"frac\"><span>1</span><span>2</span></span>. A menor é <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "Calcule Δ = 49 − 24 = 25. Depois, (7 − 5) ÷ (2 × 2) = <span class=\"frac\"><span>2</span><span>4</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "conta": "(7 - 5) ÷ 4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.7_q088",
+    "habilidade": "9A1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Resolvendo a equação x² + 3x − 18 = 0, qual é o conjunto solução?",
+    "alternativas": [
+      "−3 e 6",
+      "−6 e 3",
+      "−6 e −3",
+      "3 e 6"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "A soma de −3 e 6 é +3, mas pela equação a soma deve ser −3.",
+      "C": "O produto de −6 e −3 é +18, e não −18.",
+      "D": "O produto de 3 e 6 é +18, e não −18."
+    },
+    "explicacao_acerto": "Correto! Δ = 3² − 4(1)(−18) = 81. Logo, x = (−3 ± 9) ÷ 2, dando −6 e 3.",
+    "explicacao_erro": "A resposta certa é −6 e 3. Calcule Δ = 9 + 72 = 81 e aplique Bhaskara: (−3 ± 9) ÷ 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

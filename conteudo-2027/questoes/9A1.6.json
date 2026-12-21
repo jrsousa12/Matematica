@@ -1544,5 +1544,160 @@
         "diagonais": true
       }
     }
+  },
+  {
+    "id": "9A1.6_q084",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um jardim retangular de 12 m × 8 m possui um canteiro central de área 60 m² cercado por uma faixa de passeio de largura uniforme x, como mostra a figura. Qual equação reduzida permite determinar x?",
+    "imagem": {
+      "descricao": "Retângulo externo de 12 m por 8 m com faixa uniforme de largura x ao redor de um canteiro central de área 60 m².",
+      "arquivo": "9A1.6_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "x² − 10x + 36 = 0",
+      "x² − 20x + 36 = 0",
+      "x² + 10x − 9 = 0",
+      "x² − 10x + 9 = 0"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Não dividiu o termo independente 36 por 4 ao simplificar 4x² − 40x + 36 = 0.",
+      "B": "Descontou apenas x em vez de 2x em cada dimensão do canteiro.",
+      "C": "Trocou os sinais dos coeficientes de x e do termo independente."
+    },
+    "explicacao_acerto": "Correto! As dimensões do canteiro são (12 − 2x) e (8 − 2x). De (12 − 2x)(8 − 2x) = 60, temos 4x² − 40x + 36 = 0, que dividido por 4 resulta em x² − 10x + 9 = 0.",
+    "explicacao_erro": "A resposta certa é x² − 10x + 9 = 0. Faça (12 − 2x)(8 − 2x) = 60, obtenha 4x² − 40x + 36 = 0 e divida todos os termos por 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q085",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No triângulo retângulo da figura, os catetos medem x e x + 3, e a hipotenusa mede 15. Aplicando o teorema de Pitágoras e simplificando, qual equação do 2º grau modela o problema?",
+    "imagem": {
+      "descricao": "Triângulo retângulo com catetos medindo x e x + 3 e hipotenusa medindo 15.",
+      "arquivo": "9A1.6_q085.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "x² + 3x − 216 = 0",
+      "x² + 3x − 108 = 0",
+      "x² + 6x − 216 = 0",
+      "x² − 3x − 108 = 0"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de dividir o termo independente −216 por 2 ao dividir a equação por 2.",
+      "C": "Não dividiu o coeficiente 6x por 2 e nem −216 por 2.",
+      "D": "Trocou o sinal do termo do meio (+6x virou −6x)."
+    },
+    "explicacao_acerto": "Correto! Por Pitágoras: x² + (x + 3)² = 15² → 2x² + 6x + 9 = 225 → 2x² + 6x − 216 = 0. Dividindo por 2, obtemos x² + 3x − 108 = 0.",
+    "explicacao_erro": "A resposta certa é x² + 3x − 108 = 0. Expanda x² + x² + 6x + 9 = 225, passe 225 subtraindo (2x² + 6x − 216 = 0) e divida por 2.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q086",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O retângulo da figura tem altura x, base 2x − 1 e área igual a 45 cm². Qual equação na forma reduzida representa essa situação?",
+    "imagem": {
+      "descricao": "Retângulo com altura x, base 2x − 1 e área de 45 cm².",
+      "arquivo": "9A1.6_q086.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "2x² + x − 45 = 0",
+      "x² − x − 45 = 0",
+      "2x² − x − 45 = 0",
+      "2x² − x + 45 = 0"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Trocou o sinal do termo −x para +x.",
+      "B": "Esqueceu de multiplicar o 2 no produto x(2x).",
+      "D": "Não trocou o sinal de 45 ao trazê-lo para o primeiro membro."
+    },
+    "explicacao_acerto": "Correto! A área é x(2x − 1) = 45 → 2x² − x = 45 → 2x² − x − 45 = 0.",
+    "explicacao_erro": "A resposta certa é 2x² − x − 45 = 0. Multiplique base pela altura (x(2x − 1) = 45) e passe 45 subtraindo para o primeiro membro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q087",
+    "habilidade": "9A1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escrevendo a equação (x + 4)(x − 2) = 7 na forma reduzida x² + bx + c = 0, qual é o valor do coeficiente c? Escreva apenas o número.",
+    "resposta": "-15",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "-8",
+        "motivo": "Calculou 4 × (−2) = −8, mas esqueceu de subtrair o 7 do outro lado."
+      },
+      {
+        "resposta": "-1",
+        "motivo": "Somou 7 em vez de subtrair 7 de −8."
+      },
+      {
+        "resposta": "15",
+        "motivo": "Esqueceu o sinal negativo do termo independente."
+      }
+    ],
+    "explicacao_acerto": "Correto! Expandindo: x² + 2x − 8 = 7 → x² + 2x − 15 = 0. Logo, c = −15.",
+    "explicacao_erro": "Multiplique (x + 4)(x − 2) = x² + 2x − 8 e iguale a 7. Passando 7 subtraindo: x² + 2x − 15 = 0, então c = −15.",
+    "conta": "4 × (-2) - 7",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.6_q088",
+    "habilidade": "9A1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O triplo do quadrado de um número positivo x, diminuído de 12, é igual a zero. Qual equação representa essa situação?",
+    "alternativas": [
+      "3x² − 12 = 0",
+      "(3x)² − 12 = 0",
+      "3x² + 12 = 0",
+      "3x − 12 = 0"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Isso representa o quadrado do triplo de x (9x²), e não o triplo do quadrado de x.",
+      "C": "Somou 12 em vez de diminuir 12.",
+      "D": "Esqueceu o expoente 2 em x."
+    },
+    "explicacao_acerto": "Correto! O quadrado de x é x², seu triplo é 3x², e diminuído de 12 fica 3x² − 12 = 0.",
+    "explicacao_erro": "A resposta certa é 3x² − 12 = 0. Traduza por partes: triplo (3×) do quadrado de x (x²), menos 12, igual a 0.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

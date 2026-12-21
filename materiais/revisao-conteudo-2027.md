@@ -22978,7 +22978,7 @@ Obs.: ____________________
 
 ### 9A1.5: Equação com duas variáveis e reta
 
-49 questões (25 fáceis, 15 médias, 9 difíceis), 1 lição(ões).
+53 questões (28 fáceis, 16 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição 9A1.5_l01: Equação com duas variáveis e reta
 
@@ -23437,6 +23437,41 @@ Obs.: ____________________
     - Erro previsto 7: 7 é apenas o valor de y.
     - Acerto: Certo! 2x − 1 = x + 3 → x = 4 e y = 7; logo x + y = 11.
     - Erro: Primeiro ache o ponto (x, y) igualando y, depois some x + y.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q085** (numérica, fácil, fonte: ia) A reta desenhada no plano cartesiano passa pelos pontos (0, 2) e (1, 4). Mantendo essa inclinação, qual é o valor de y quando x = 3? Escreva apenas o número.
+    - Resposta: **8** (forma pedida: decimal)
+    - Erro previsto 6: Multiplicou x = 3 por 2, mas esqueceu de somar o valor inicial 2.
+    - Erro previsto 5: Somou 2 ao valor de x = 3 sem multiplicar pela taxa de variação 2.
+    - Acerto: Correto! A reta sobe 2 unidades em y para cada 1 unidade em x (y = 2x + 2). Para x = 3, y = 2 × 3 + 2 = 8.
+    - Erro: De (0, 2) para (1, 4), y aumenta 2 quando x aumenta 1, então y = 2x + 2. Substituindo x = 3, obtemos y = 8.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q086** (múltipla escolha, fácil, fonte: ia) Qual equação do 1º grau abaixo tem o par ordenado (3, 5) como solução?
+    - A) x + y = 7 (por que está errada: Substituindo (3, 5): 3 + 5 = 8, e não 7.)
+    - B) 2x − y = 4 (por que está errada: Substituindo (3, 5): 2 × 3 − 5 = 1, e não 4.)
+    - C) x + 2y = 13  **(correta)**
+    - D) 3x − y = 2 (por que está errada: Substituindo (3, 5): 3 × 3 − 5 = 4, e não 2.)
+    - Acerto: Correto! Substituindo x = 3 e y = 5 em x + 2y = 13: 3 + 2 × 5 = 3 + 10 = 13.
+    - Erro: A resposta certa é x + 2y = 13. Teste x = 3 e y = 5 em cada equação: apenas 3 + 2 × 5 resulta em 13.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q087** (múltipla escolha, média, fonte: ia) A tabela apresenta quatro pares ordenados que pertencem a uma mesma reta. Qual é a equação dessa reta?
+    - A) y = x − 2 (por que está errada: Para x = 1, y = 1 − 2 = −1, e não 1.)
+    - B) y = 3x − 2  **(correta)**
+    - C) y = 2x − 1 (por que está errada: Para x = 0, y = 2 × 0 − 1 = −1, e não −2.)
+    - D) y = 3x + 2 (por que está errada: Trocou o sinal do termo independente: para x = 0 daria +2 em vez de −2.)
+    - Acerto: Correto! Quando x = 0, y = −2, e a cada aumento de 1 em x, y aumenta 3. Logo, y = 3x − 2.
+    - Erro: A resposta certa é y = 3x − 2. O valor inicial (x = 0) é −2 e a variação de y a cada 1 unidade de x é +3.
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q088** (múltipla escolha, fácil, fonte: ia) No plano cartesiano, a equação x = −3 representa uma reta:
+    - A) vertical que corta o eixo x em (−3, 0)  **(correta)**
+    - B) horizontal que corta o eixo y em (0, −3) (por que está errada: Isso descreve a reta y = −3, e não x = −3.)
+    - C) inclinada que passa pela origem (0, 0) (por que está errada: Todos os pontos têm x = −3, então a reta não passa pela origem.)
+    - D) vertical que corta o eixo y em (0, −3) (por que está errada: Uma reta vertical com x = −3 é paralela ao eixo y e não o corta.)
+    - Acerto: Correto! Todos os pontos da reta x = −3 têm abscissa −3, formando uma reta vertical que corta o eixo x em (−3, 0).
+    - Erro: A resposta certa é vertical que corta o eixo x em (−3, 0). Como x é sempre −3 para qualquer y, a reta sobe e desce passando por (−3, 0).
     - Obs.: ____________________
 
 ### 9A1.8: Representações de função afim e quadrática
@@ -23902,7 +23937,7 @@ Obs.: ____________________
 
 ### 9A2.5: Problemas com função afim
 
-44 questões (21 fáceis, 13 médias, 10 difíceis), 1 lição(ões).
+53 questões (26 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9A2.5_l01: Problemas com função afim
 
@@ -24320,9 +24355,87 @@ Obs.: ____________________
     - Erro: Calcule a taxa de consumo por hora e subtraia de 50.
     - Obs.: ____________________
 
+- [ ] **9A2.5_q080** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico mostra o custo total C (em reais) de um serviço em função das horas trabalhadas x. Qual é o custo para 3 horas de serviço?
+    - A) R$ 22,00  **(correta)**
+    - B) R$ 20,00 (por que está errada: Considerou aumento de R$ 10,00 por 3 horas em vez de R$ 4,00 por hora.)
+    - C) R$ 24,00 (por que está errada: Usou taxa de R$ 4,00 por hora partindo de R$ 12,00 em vez de R$ 10,00.)
+    - D) R$ 18,00 (por que está errada: R$ 18,00 é o custo para 2 horas, não para 3 horas.)
+    - Acerto: Correto! De (0, 10) a (2, 18), o custo sobe R$ 8,00 em 2 horas, ou seja, R$ 4,00 por hora. Para 3 horas: 4 × 3 + 10 = R$ 22,00.
+    - Erro: A resposta certa é R$ 22,00. O custo inicial é R$ 10,00 e a taxa é R$ 4,00/h; logo, C(3) = 4 × 3 + 10 = 22.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q081** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o volume de água em um tanque esvaziando em ritmo constante. Quantos litros saem por hora?
+    - A) 10 L  **(correta)**
+    - B) 15 L (por que está errada: A diferença entre linhas consecutivas da tabela é 10 L, e não 15 L.)
+    - C) 20 L (por que está errada: 20 L corresponde ao volume perdido em 2 horas, e não em 1 hora.)
+    - D) 30 L (por que está errada: 30 L é o volume restante após 3 horas, e não a taxa por hora.)
+    - Acerto: Correto! A cada hora o volume diminui de 60 para 50, depois 40 e 30, perdendo 10 L por hora.
+    - Erro: A resposta certa é 10 L. Subtraia dois valores consecutivos de volume: 60 − 50 = 10 L por hora.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q082** (múltipla escolha, fácil, contextualizada, fonte: ia) Um serviço de entrega cobra taxa fixa de R$ 8,00 mais R$ 2,50 por quilômetro rodado. Qual é o valor de uma entrega de 6 km?
+    - A) R$ 15,00 (por que está errada: Calculou apenas 6 × 2,50 = R$ 15,00 e esqueceu a taxa fixa de R$ 8,00.)
+    - B) R$ 23,00  **(correta)**
+    - C) R$ 16,50 (por que está errada: Somou 8 + 6 + 2,50 em vez de multiplicar 6 por 2,50.)
+    - D) R$ 50,50 (por que está errada: Multiplicou 8 × 6 e somou 2,50, invertendo taxa fixa e valor por km.)
+    - Acerto: Correto! 8 + 6 × 2,50 = 8 + 15 = R$ 23,00.
+    - Erro: A resposta certa é R$ 23,00. Multiplique 6 km por R$ 2,50 (R$ 15,00) e some a taxa fixa de R$ 8,00.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q083** (numérica, fácil, fonte: ia) Na função afim f(x) = 3x − 5, qual é o valor de f(4)? Escreva apenas o número.
+    - Resposta: **7** (forma pedida: decimal)
+    - Erro previsto 17: Somou 12 + 5 em vez de subtrair 12 − 5.
+    - Erro previsto 12: Calculou 3 × 4 = 12 e esqueceu de subtrair 5.
+    - Erro previsto -3: Trocou a ordem e fez 3 × (−5) + 12.
+    - Acerto: Correto! f(4) = 3 × 4 − 5 = 12 − 5 = 7.
+    - Erro: Substitua x por 4 na fórmula: f(4) = 3 × 4 − 5 = 7.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q084** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico compara o custo mensal de dois planos de internet em função dos gigabytes extras x: Plano A (linha contínua) e Plano B (linha tracejada). Em qual quantidade de GB extras os dois planos têm o mesmo custo?
+    - A) 2 GB (por que está errada: Em x = 2, o plano A ainda custa mais que o plano B.)
+    - B) 4 GB (por que está errada: As retas se cruzam depois de x = 4.)
+    - C) 5 GB  **(correta)**
+    - D) 20 GB (por que está errada: 20 é o custo em reais no ponto de encontro, e não a quantidade de GB extras.)
+    - Acerto: Correto! As duas retas se cruzam no ponto (5, 20), então os planos têm o mesmo custo com 5 GB extras.
+    - Erro: A resposta certa é 5 GB. Procure o ponto em que as duas retas se cruzam e leia o valor correspondente no eixo horizontal (GB).
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q085** (verdadeiro ou falso, média, fonte: ia) Pelo gráfico da função afim mostrada na figura, ela é crescente e sua taxa de variação (coeficiente angular) é igual a 2.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! A reta sobe da esquerda para a direita e sua taxa é (11 − 3) ÷ (4 − 0) = 8 ÷ 4 = 2.
+    - Erro: É verdadeiro. Calcule a variação de y dividida pela variação de x: (11 − 3) ÷ (4 − 0) = 2 > 0, logo a função é crescente.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q086** (múltipla escolha, média, fonte: ia) Uma função afim f(x) = ax + b satisfaz f(1) = 5 e f(3) = 13. Qual é o valor de f(0)?
+    - A) 4 (por que está errada: 4 é o coeficiente angular a, e não o valor inicial f(0).)
+    - B) 3 (por que está errada: Subtraíu apenas 2 em vez de 4 do valor f(1) = 5.)
+    - C) 2 (por que está errada: Dividiu a diferença 8 por 2 sem ajustar corretamente o valor de b.)
+    - D) 1  **(correta)**
+    - Acerto: Correto! A taxa é a = (13 − 5) ÷ (3 − 1) = 4. Como f(1) = 5, então f(0) = 5 − 4 = 1.
+    - Erro: A resposta certa é 1. Primeiro ache a = (13 − 5) ÷ (3 − 1) = 4; depois volte 1 unidade: f(0) = f(1) − 4 = 1.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q087** (numérica, fácil, fonte: ia) Para qual valor de x a função afim f(x) = 4x − 12 é igual a zero? Escreva apenas o número.
+    - Resposta: **3** (forma pedida: decimal)
+    - Erro previsto -3: Não trocou o sinal de −12 ao passar para o outro lado.
+    - Erro previsto 8: Subtraíu 12 − 4 em vez de dividir 12 por 4.
+    - Erro previsto 12: Esqueceu de dividir 12 por 4.
+    - Acerto: Correto! 4x − 12 = 0 → 4x = 12 → x = 12 ÷ 4 = 3.
+    - Erro: Iguale a função a zero: 4x − 12 = 0 → 4x = 12 → x = 3.
+    - Obs.: ____________________
+
+- [ ] **9A2.5_q088** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela mostra o preço P (em reais) de uma corrida por aplicativo em função da distância d (em km), seguindo uma função afim. Qual será o preço de uma corrida de 12 km?
+    - A) R$ 39,00 (por que está errada: Multiplicou 12 por 3 (36) e esqueceu de somar corretamente a taxa fixa de R$ 7,00.)
+    - B) R$ 43,00  **(correta)**
+    - C) R$ 44,00 (por que está errada: Somou R$ 13,00 ao aumento de 3 km a mais, em vez de usar a taxa fixa R$ 7,00.)
+    - D) R$ 40,00 (por que está errada: Somou apenas R$ 9,00 aos R$ 31,00 (como se fossem mais 3 km em vez de 4 km).)
+    - Acerto: Correto! O preço sobe R$ 9,00 a cada 3 km, ou seja, R$ 3,00/km. A taxa fixa é 13 − 3 × 2 = R$ 7,00. Para 12 km: 3 × 12 + 7 = R$ 43,00.
+    - Erro: A resposta certa é R$ 43,00. Ache a taxa por km ((22 − 13) ÷ 3 = R$ 3,00/km) e a taxa fixa (R$ 7,00); depois calcule 3 × 12 + 7 = 43.
+    - Obs.: ____________________
+
 ### 9A1.6: Montar equação do 2º grau
 
-48 questões (24 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+53 questões (27 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9A1.6_l01: Montar equação do 2º grau
 
@@ -24777,9 +24890,54 @@ Obs.: ____________________
     - Erro: Multiplique os dois lados por 2 e passe 18 para a esquerda.
     - Obs.: ____________________
 
+- [ ] **9A1.6_q084** (múltipla escolha, difícil, contextualizada, fonte: ia) Um jardim retangular de 12 m × 8 m possui um canteiro central de área 60 m² cercado por uma faixa de passeio de largura uniforme x, como mostra a figura. Qual equação reduzida permite determinar x?
+    - A) x² − 10x + 36 = 0 (por que está errada: Não dividiu o termo independente 36 por 4 ao simplificar 4x² − 40x + 36 = 0.)
+    - B) x² − 20x + 36 = 0 (por que está errada: Descontou apenas x em vez de 2x em cada dimensão do canteiro.)
+    - C) x² + 10x − 9 = 0 (por que está errada: Trocou os sinais dos coeficientes de x e do termo independente.)
+    - D) x² − 10x + 9 = 0  **(correta)**
+    - Acerto: Correto! As dimensões do canteiro são (12 − 2x) e (8 − 2x). De (12 − 2x)(8 − 2x) = 60, temos 4x² − 40x + 36 = 0, que dividido por 4 resulta em x² − 10x + 9 = 0.
+    - Erro: A resposta certa é x² − 10x + 9 = 0. Faça (12 − 2x)(8 − 2x) = 60, obtenha 4x² − 40x + 36 = 0 e divida todos os termos por 4.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q085** (múltipla escolha, média, fonte: ia) No triângulo retângulo da figura, os catetos medem x e x + 3, e a hipotenusa mede 15. Aplicando o teorema de Pitágoras e simplificando, qual equação do 2º grau modela o problema?
+    - A) x² + 3x − 216 = 0 (por que está errada: Esqueceu de dividir o termo independente −216 por 2 ao dividir a equação por 2.)
+    - B) x² + 3x − 108 = 0  **(correta)**
+    - C) x² + 6x − 216 = 0 (por que está errada: Não dividiu o coeficiente 6x por 2 e nem −216 por 2.)
+    - D) x² − 3x − 108 = 0 (por que está errada: Trocou o sinal do termo do meio (+6x virou −6x).)
+    - Acerto: Correto! Por Pitágoras: x² + (x + 3)² = 15² → 2x² + 6x + 9 = 225 → 2x² + 6x − 216 = 0. Dividindo por 2, obtemos x² + 3x − 108 = 0.
+    - Erro: A resposta certa é x² + 3x − 108 = 0. Expanda x² + x² + 6x + 9 = 225, passe 225 subtraindo (2x² + 6x − 216 = 0) e divida por 2.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q086** (múltipla escolha, fácil, fonte: ia) O retângulo da figura tem altura x, base 2x − 1 e área igual a 45 cm². Qual equação na forma reduzida representa essa situação?
+    - A) 2x² + x − 45 = 0 (por que está errada: Trocou o sinal do termo −x para +x.)
+    - B) x² − x − 45 = 0 (por que está errada: Esqueceu de multiplicar o 2 no produto x(2x).)
+    - C) 2x² − x − 45 = 0  **(correta)**
+    - D) 2x² − x + 45 = 0 (por que está errada: Não trocou o sinal de 45 ao trazê-lo para o primeiro membro.)
+    - Acerto: Correto! A área é x(2x − 1) = 45 → 2x² − x = 45 → 2x² − x − 45 = 0.
+    - Erro: A resposta certa é 2x² − x − 45 = 0. Multiplique base pela altura (x(2x − 1) = 45) e passe 45 subtraindo para o primeiro membro.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q087** (numérica, fácil, fonte: ia) Escrevendo a equação (x + 4)(x − 2) = 7 na forma reduzida x² + bx + c = 0, qual é o valor do coeficiente c? Escreva apenas o número.
+    - Resposta: **-15** (forma pedida: decimal)
+    - Erro previsto -8: Calculou 4 × (−2) = −8, mas esqueceu de subtrair o 7 do outro lado.
+    - Erro previsto -1: Somou 7 em vez de subtrair 7 de −8.
+    - Erro previsto 15: Esqueceu o sinal negativo do termo independente.
+    - Acerto: Correto! Expandindo: x² + 2x − 8 = 7 → x² + 2x − 15 = 0. Logo, c = −15.
+    - Erro: Multiplique (x + 4)(x − 2) = x² + 2x − 8 e iguale a 7. Passando 7 subtraindo: x² + 2x − 15 = 0, então c = −15.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q088** (múltipla escolha, fácil, fonte: ia) O triplo do quadrado de um número positivo x, diminuído de 12, é igual a zero. Qual equação representa essa situação?
+    - A) 3x² − 12 = 0  **(correta)**
+    - B) (3x)² − 12 = 0 (por que está errada: Isso representa o quadrado do triplo de x (9x²), e não o triplo do quadrado de x.)
+    - C) 3x² + 12 = 0 (por que está errada: Somou 12 em vez de diminuir 12.)
+    - D) 3x − 12 = 0 (por que está errada: Esqueceu o expoente 2 em x.)
+    - Acerto: Correto! O quadrado de x é x², seu triplo é 3x², e diminuído de 12 fica 3x² − 12 = 0.
+    - Erro: A resposta certa é 3x² − 12 = 0. Traduza por partes: triplo (3×) do quadrado de x (x²), menos 12, igual a 0.
+    - Obs.: ____________________
+
 ### 9A1.7: Resolver equação do 2º grau
 
-44 questões (20 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+53 questões (25 fáceis, 17 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9A1.7_l01: Resolver equação do 2º grau
 
@@ -25208,9 +25366,86 @@ Obs.: ____________________
     - Erro: Ache as raízes, eleve cada uma ao quadrado e some.
     - Obs.: ____________________
 
+- [ ] **9A1.7_q080** (verdadeiro ou falso, fácil, fonte: ia) De acordo com o gráfico da parábola y = x² − 9 mostrado na figura, as duas raízes reais da equação x² − 9 = 0 são −3 e 3.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! As raízes são os pontos onde a parábola corta o eixo x: (−3, 0) e (3, 0), ou seja, x = −3 e x = 3.
+    - Erro: É verdadeiro. Como a parábola corta o eixo x em −3 e 3, esses são exatamente os dois valores que anulam x² − 9.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q081** (múltipla escolha, média, fonte: ia) A tabela apresenta os coeficientes a, b e c de uma equação do 2º grau ax² + bx + c = 0. Quais são as duas raízes dessa equação?
+    - A) −4 e 2 (por que está errada: Os sinais ficaram invertidos: para a soma ser +2, a maior raiz em módulo deve ser positiva.)
+    - B) 2 e 4 (por que está errada: O produto de 2 e 4 é +8, mas c = −8.)
+    - C) −4 e −2 (por que está errada: O produto de −4 e −2 é +8, e não −8.)
+    - D) −2 e 4  **(correta)**
+    - Acerto: Correto! Para x² − 2x − 8 = 0, Δ = (−2)² − 4(1)(−8) = 36. Assim, x = (2 ± 6) ÷ 2, dando −2 e 4.
+    - Erro: A resposta certa é −2 e 4. Calcule Δ = 4 + 32 = 36 e use Bhaskara: x = (2 ± 6) ÷ 2.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q082** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura representa um terreno quadrado de lado x e área de 144 m². Qual é o valor positivo de x que resolve a equação x² = 144?
+    - A) 12  **(correta)**
+    - B) 14 (por que está errada: 14 × 14 = 196, e não 144.)
+    - C) 36 (por que está errada: Dividiu a área por 4 (como se fosse perímetro) em vez de tirar a raiz quadrada.)
+    - D) 72 (por que está errada: Dividiu a área por 2 em vez de tirar a raiz quadrada.)
+    - Acerto: Correto! Como 12 × 12 = 144, a solução positiva de x² = 144 é x = 12.
+    - Erro: A resposta certa é 12. Procure o número positivo que multiplicado por ele mesmo dá 144: 12 × 12 = 144.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q083** (numérica, fácil, fonte: ia) Qual é o valor do discriminante Δ = b² − 4ac da equação x² + 5x + 6 = 0? Escreva apenas o número.
+    - Resposta: **1** (forma pedida: decimal)
+    - Erro previsto 49: Somou 25 + 24 em vez de subtrair 25 − 24.
+    - Erro previsto -1: Inverteu a ordem da subtração (24 − 25).
+    - Acerto: Correto! Com a = 1, b = 5 e c = 6: Δ = 5² − 4 × 1 × 6 = 25 − 24 = 1.
+    - Erro: Substitua a = 1, b = 5 e c = 6 em Δ = b² − 4ac: 25 − 24 = 1.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q084** (múltipla escolha, média, fonte: ia) Observando o gráfico da parábola y = x² − 6x + 9 na figura, quantas raízes reais distintas possui a equação x² − 6x + 9 = 0?
+    - A) Nenhuma raiz real (por que está errada: A parábola toca o eixo x em (3, 0), portanto existe raiz real.)
+    - B) Duas raízes reais distintas (por que está errada: A parábola não cruza o eixo x em dois pontos; ela apenas o toca em um ponto.)
+    - C) Apenas uma raiz real (x = 3)  **(correta)**
+    - D) Três raízes reais distintas (por que está errada: Uma equação do 2º grau tem no máximo duas raízes reais.)
+    - Acerto: Correto! O vértice da parábola apenas toca o eixo x em (3, 0), indicando uma única raiz real (Δ = 0, x = 3).
+    - Erro: A resposta certa é Apenas uma raiz real (x = 3). A parábola tangencia o eixo x em um só ponto, o que corresponde a Δ = 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q085** (múltipla escolha, fácil, fonte: ia) Quais são as raízes da equação incompleta x² − 7x = 0?
+    - A) −7 e 7 (por que está errada: Essa solução corresponde a x² − 49 = 0, e não x² − 7x = 0.)
+    - B) 0 e 7  **(correta)**
+    - C) 0 e −7 (por que está errada: Trocou o sinal da raiz não nula: −7 não zera x − 7.)
+    - D) 1 e 7 (por que está errada: Esqueceu que x = 0 anula o produto x(x − 7).)
+    - Acerto: Correto! Fatorando: x(x − 7) = 0, logo x = 0 ou x − 7 = 0 → x = 7.
+    - Erro: A resposta certa é 0 e 7. Coloque x em evidência: x(x − 7) = 0. Igualando cada fator a zero, obtemos 0 e 7.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q086** (múltipla escolha, fácil, fonte: ia) Qual é a soma das raízes da equação x² − 9x + 14 = 0?
+    - A) 9  **(correta)**
+    - B) −9 (por que está errada: Esqueceu de trocar o sinal na fórmula da soma S = −b ÷ a.)
+    - C) 14 (por que está errada: 14 é o produto das raízes, e não a soma.)
+    - D) −14 (por que está errada: Confundiu a soma com o oposto do produto das raízes.)
+    - Acerto: Correto! As raízes são 2 e 7, e sua soma é 2 + 7 = 9 (ou S = −(−9) ÷ 1 = 9).
+    - Erro: A resposta certa é 9. Use S = −b ÷ a: com a = 1 e b = −9, a soma é 9.
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q087** (numérica, difícil, fonte: ia) A tabela mostra os coeficientes da equação 2x² − 7x + 3 = 0. Escreva a MENOR raiz dessa equação na forma de fração irredutível.
+    - Resposta: **1/2** (forma pedida: fracao_irredutivel)
+    - Erro previsto 3: Informou a maior raiz em vez da menor.
+    - Erro previsto 1: Dividiu 7 − 5 apenas por 2 em vez de dividir por 2a = 4.
+    - Erro previsto -1/2: Trocou o sinal de −b na fórmula de Bhaskara.
+    - Acerto: Correto! Δ = (−7)² − 4(2)(3) = 25. As raízes são (7 ± 5) ÷ 4: 3 e (1/2). A menor é (1/2).
+    - Erro: Calcule Δ = 49 − 24 = 25. Depois, (7 − 5) ÷ (2 × 2) = (2/4) = (1/2).
+    - Obs.: ____________________
+
+- [ ] **9A1.7_q088** (múltipla escolha, média, fonte: ia) Resolvendo a equação x² + 3x − 18 = 0, qual é o conjunto solução?
+    - A) −3 e 6 (por que está errada: A soma de −3 e 6 é +3, mas pela equação a soma deve ser −3.)
+    - B) −6 e 3  **(correta)**
+    - C) −6 e −3 (por que está errada: O produto de −6 e −3 é +18, e não −18.)
+    - D) 3 e 6 (por que está errada: O produto de 3 e 6 é +18, e não −18.)
+    - Acerto: Correto! Δ = 3² − 4(1)(−18) = 81. Logo, x = (−3 ± 9) ÷ 2, dando −6 e 3.
+    - Erro: A resposta certa é −6 e 3. Calcule Δ = 9 + 72 = 81 e aplique Bhaskara: (−3 ± 9) ÷ 2.
+    - Obs.: ____________________
+
 ### 9A2.4: Problemas com equação do 2º grau
 
-48 questões (24 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+53 questões (27 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9A2.4_l01: Problemas com equação do 2º grau
 
@@ -25655,6 +25890,51 @@ Obs.: ____________________
     - Erro previsto 4: 4 é o tempo (em s) do máximo, não a altura.
     - Acerto: Muito bem! tᵥ = 4 s → h(4) = −16 + 32 = 16 m.
     - Erro: Encontre o vértice tᵥ = −b/2a e substitua em h(t).
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q084** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura mostra um espelho quadrado cuja área é 169 cm². Qual é a medida do lado x desse espelho?
+    - A) 11 cm (por que está errada: 11² = 121 cm², e não 169 cm².)
+    - B) 12 cm (por que está errada: 12² = 144 cm², e não 169 cm².)
+    - C) 13 cm  **(correta)**
+    - D) 14 cm (por que está errada: 14² = 196 cm², e não 169 cm².)
+    - Acerto: Correto! Como x² = 169 e o lado é positivo, x = 13 cm (pois 13 × 13 = 169).
+    - Erro: A resposta certa é 13 cm. Resolva x² = 169 buscando o número positivo cujo quadrado é 169.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q085** (múltipla escolha, fácil, fonte: ia) A soma dos quadrados de dois números positivos iguais é 72 (2x² = 72). Qual é esse número?
+    - A) 4 (por que está errada: 2 × 4² = 32, e não 72.)
+    - B) 6  **(correta)**
+    - C) 9 (por que está errada: 2 × 9² = 162, e não 72.)
+    - D) 12 (por que está errada: 2 × 12² = 288, e não 72.)
+    - Acerto: Correto! Dividindo por 2: x² = 36, então o número positivo é x = 6.
+    - Erro: A resposta certa é 6. Divida 72 por 2 para achar x² = 36 e tire a raiz quadrada positiva.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q086** (numérica, difícil, fonte: ia) No triângulo retângulo da figura, os catetos medem x e x + 4, e a hipotenusa mede 20 cm. Qual é o perímetro desse triângulo, em cm? Escreva apenas o número.
+    - Resposta: **48** (forma pedida: decimal)
+    - Erro previsto 12: Encontrou corretamente x = 12 cm, mas esqueceu de calcular o perímetro.
+    - Erro previsto 28: Somou apenas os dois catetos (12 + 16), esquecendo a hipotenusa 20 cm.
+    - Erro previsto 96: Calculou a área (12 × 16 ÷ 2 = 96) em vez do perímetro.
+    - Acerto: Correto! Por Pitágoras: x² + (x + 4)² = 20² → x² + 4x − 192 = 0 → x = 12 cm. Os lados são 12, 16 e 20 cm; perímetro = 48 cm.
+    - Erro: Use Pitágoras para achar x = 12 cm. Os lados são 12 cm, 16 cm e 20 cm; somando os três, o perímetro é 48 cm.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q087** (múltipla escolha, fácil, contextualizada, fonte: ia) Um retângulo tem comprimento igual ao triplo da largura (3x e x) e área de 48 cm². Quanto mede a largura x desse retângulo?
+    - A) 12 cm (por que está errada: 12 cm é o comprimento (3 × 4), e não a largura.)
+    - B) 8 cm (por que está errada: Para x = 8, a área seria 8 × 24 = 192 cm².)
+    - C) 6 cm (por que está errada: Para x = 6, a área seria 6 × 18 = 108 cm².)
+    - D) 4 cm  **(correta)**
+    - Acerto: Correto! De 3x × x = 48, temos 3x² = 48 → x² = 16 → x = 4 cm.
+    - Erro: A resposta certa é 4 cm. Monte 3x² = 48, divida por 3 (x² = 16) e encontre a medida positiva x = 4 cm.
+    - Obs.: ____________________
+
+- [ ] **9A2.4_q088** (múltipla escolha, média, contextualizada, fonte: ia) O terreno retangular da figura tem largura x, comprimento x + 5 e área de 50 m². Qual é o comprimento desse terreno?
+    - A) 10 m  **(correta)**
+    - B) 5 m (por que está errada: 5 m é a largura x; o enunciado pede o comprimento (x + 5).)
+    - C) 15 m (por que está errada: Somou o lado com o dobro de 5 em vez de x + 5.)
+    - D) 25 m (por que está errada: Dividiu a área 50 por 2 sem resolver a equação do 2º grau.)
+    - Acerto: Correto! De x(x + 5) = 50, temos x² + 5x − 50 = 0, cuja raiz positiva é x = 5 m. Logo, o comprimento é 5 + 5 = 10 m.
+    - Erro: A resposta certa é 10 m. Resolva x² + 5x − 50 = 0 para achar x = 5 m e depois some 5 para obter o comprimento.
     - Obs.: ____________________
 
 ### 9G2.2: Construir figuras com condições dadas

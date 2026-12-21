@@ -5,7 +5,7 @@
 {"numero":1,"arquivo":"bimestre-1.json","questoes":662,"licoes":12,"imagens":["9N1.7/9N1.7_q071.svg","9N1.7/9N1.7_q073.svg","9N1.7/9N1.7_q075.svg","9N1.7/9N1.7_q077.svg","9N1.7/9N1.7_q079.svg","9N1.7/9N1.7_q081.svg","9N1.7/9N1.7_q083.svg","9N1.7/9N1.7_q085.svg","9N1.8/9N1.8_q090.svg","9N1.8/9N1.8_q091.svg","9N1.9/9N1.9_q095.svg","9N1.9/9N1.9_q096.svg","9N1.9/9N1.9_q098.svg","9N2.4/9N2.4_q099.svg","9N2.4/9N2.4_q101.svg"]},
 {"numero":2,"arquivo":"bimestre-2.json","questoes":881,"licoes":19},
 {"numero":3,"arquivo":"bimestre-3.json","questoes":809,"licoes":17},
-{"numero":4,"arquivo":"bimestre-4.json","questoes":658,"licoes":14}
+{"numero":4,"arquivo":"bimestre-4.json","questoes":690,"licoes":14,"imagens":["9A1.5/9A1.5_q085.svg","9A1.5/9A1.5_q087.svg","9A1.6/9A1.6_q084.svg","9A1.6/9A1.6_q085.svg","9A1.6/9A1.6_q086.svg","9A1.7/9A1.7_q080.svg","9A1.7/9A1.7_q081.svg","9A1.7/9A1.7_q082.svg","9A1.7/9A1.7_q084.svg","9A1.7/9A1.7_q087.svg","9A2.4/9A2.4_q084.svg","9A2.4/9A2.4_q086.svg","9A2.4/9A2.4_q088.svg","9A2.5/9A2.5_q080.svg","9A2.5/9A2.5_q081.svg","9A2.5/9A2.5_q084.svg","9A2.5/9A2.5_q085.svg","9A2.5/9A2.5_q088.svg"]}
 ],
 "habilidades": [
 {"codigo":"9N1.5","titulo":"Calcular as quatro operações com números reais","bimestre":1,"ordem":1},

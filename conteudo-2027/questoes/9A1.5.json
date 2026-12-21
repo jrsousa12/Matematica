@@ -1848,5 +1848,124 @@
         ]
       }
     }
+  },
+  {
+    "id": "9A1.5_q085",
+    "habilidade": "9A1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A reta desenhada no plano cartesiano passa pelos pontos (0, 2) e (1, 4). Mantendo essa inclinação, qual é o valor de y quando x = 3? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Plano cartesiano com reta crescente passando pelos pontos (0, 2) e (1, 4).",
+      "arquivo": "9A1.5_q085.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "8",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Multiplicou x = 3 por 2, mas esqueceu de somar o valor inicial 2."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Somou 2 ao valor de x = 3 sem multiplicar pela taxa de variação 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! A reta sobe 2 unidades em y para cada 1 unidade em x (y = 2x + 2). Para x = 3, y = 2 × 3 + 2 = 8.",
+    "explicacao_erro": "De (0, 2) para (1, 4), y aumenta 2 quando x aumenta 1, então y = 2x + 2. Substituindo x = 3, obtemos y = 8.",
+    "conta": "2 × 3 + 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q086",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual equação do 1º grau abaixo tem o par ordenado (3, 5) como solução?",
+    "alternativas": [
+      "x + y = 7",
+      "2x − y = 4",
+      "x + 2y = 13",
+      "3x − y = 2"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Substituindo (3, 5): 3 + 5 = 8, e não 7.",
+      "B": "Substituindo (3, 5): 2 × 3 − 5 = 1, e não 4.",
+      "D": "Substituindo (3, 5): 3 × 3 − 5 = 4, e não 2."
+    },
+    "explicacao_acerto": "Correto! Substituindo x = 3 e y = 5 em x + 2y = 13: 3 + 2 × 5 = 3 + 10 = 13.",
+    "explicacao_erro": "A resposta certa é x + 2y = 13. Teste x = 3 e y = 5 em cada equação: apenas 3 + 2 × 5 resulta em 13.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q087",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A tabela apresenta quatro pares ordenados que pertencem a uma mesma reta. Qual é a equação dessa reta?",
+    "imagem": {
+      "descricao": "Tabela de valores com x igual a 0, 1, 2 e 3 e y igual a −2, 1, 4 e 7, respectivamente.",
+      "arquivo": "9A1.5_q087.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "y = x − 2",
+      "y = 3x − 2",
+      "y = 2x − 1",
+      "y = 3x + 2"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Para x = 1, y = 1 − 2 = −1, e não 1.",
+      "C": "Para x = 0, y = 2 × 0 − 1 = −1, e não −2.",
+      "D": "Trocou o sinal do termo independente: para x = 0 daria +2 em vez de −2."
+    },
+    "explicacao_acerto": "Correto! Quando x = 0, y = −2, e a cada aumento de 1 em x, y aumenta 3. Logo, y = 3x − 2.",
+    "explicacao_erro": "A resposta certa é y = 3x − 2. O valor inicial (x = 0) é −2 e a variação de y a cada 1 unidade de x é +3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A1.5_q088",
+    "habilidade": "9A1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No plano cartesiano, a equação x = −3 representa uma reta:",
+    "alternativas": [
+      "vertical que corta o eixo x em (−3, 0)",
+      "horizontal que corta o eixo y em (0, −3)",
+      "inclinada que passa pela origem (0, 0)",
+      "vertical que corta o eixo y em (0, −3)"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Isso descreve a reta y = −3, e não x = −3.",
+      "C": "Todos os pontos têm x = −3, então a reta não passa pela origem.",
+      "D": "Uma reta vertical com x = −3 é paralela ao eixo y e não o corta."
+    },
+    "explicacao_acerto": "Correto! Todos os pontos da reta x = −3 têm abscissa −3, formando uma reta vertical que corta o eixo x em (−3, 0).",
+    "explicacao_erro": "A resposta certa é vertical que corta o eixo x em (−3, 0). Como x é sempre −3 para qualquer y, a reta sobe e desce passando por (−3, 0).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]
