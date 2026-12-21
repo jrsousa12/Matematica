@@ -16,9 +16,10 @@ export function fichaDasFiguras({ lote, habilidade, data, novas, antes, total, s
   for (const q of novas) {
     const a = antes.find((x) => x.id === q.id);
     const { titulo, cabecalho, linhas } = q.figura.dados;
+    const corpo = cabecalho   // tabela: mostra as linhas; outro molde (ex.: retângulo): a descrição da figura
+      ? [`| ${cabecalho.join(' | ')} |`, `| ${cabecalho.map(() => '---').join(' | ')} |`, ...linhas.map((r) => `| ${r.join(' | ')} |`)] : [q.figura.descricao];
     l.push(`### ${q.id} · ${NOME_TIPO[q.tipo]} · ${q.dificuldade}`, '', `**Antes:** ${limparEnunciado(a.enunciado)}`, '', `**Agora:** ${limparEnunciado(q.enunciado)}`, '',
-      `Figura (\`${q.figura.molde}\`, arquivo \`${lote}/${q.id}.svg\`): ${titulo ? `**${titulo}**` : ''}`, '',
-      `| ${cabecalho.join(' | ')} |`, `| ${cabecalho.map(() => '---').join(' | ')} |`, ...linhas.map((r) => `| ${r.join(' | ')} |`), '',
+      `Figura (\`${q.figura.molde}\`, arquivo \`${lote}/${q.id}.svg\`): ${titulo ? `**${titulo}**` : ''}`, '', ...corpo, '',
       `Gabarito (não muda): ${gabarito(q)}`, '');
   }
   if (sem.length) l.push('## Ficaram sem figura (nenhuma regra serve)', '', ...sem.map((id) => `- ${id}`), '');
