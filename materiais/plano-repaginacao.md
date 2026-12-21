@@ -203,3 +203,9 @@ Base (decisões de 18/12/2026, seção "Desafio do bimestre"): atividade extra d
 4. **Depois do fim do bimestre:** A) o par some, volta o astronauta sozinho, e a medalha "Desafio concluído" fica no Perfil. B) some tudo.
 5. **O professor ver o resultado:** A) tentativas e nota entram na exportação (campo opcional, compatível com exportações antigas) e no painel. B) só no celular do aluno.
 6. **Os 8 acessórios do Gemini:** A) ficam fora da P6 (viram prêmio do baú numa etapa própria). B) entram já na P6e.
+
+## Situação em 21/12/2026 (conferida; não refazer)
+
+**P1 a P7 feitas no `teste` (19 e 20/12/2026, app 1.46.1 a 2.16.3, painel 1.15.0):** P1 letras B, degrau só nos botões, dois céus, corte de animação e Caderno/Arquipélago só no teste; P2 barra de 5 botões e abas Praticar e Estudar (com busca); P3 Início em trilha com stories; P4 mascotes (astronauta e tatu-bola), falas, cadastro em 3 passos, tour, Correção e Resultado; P5 missões do dia, baú e medalhas, com sons e vibração; P6 desafio do bimestre (app e painel) e o par; P7 Mapa com um bimestre por vez, acabamento da Questão e da Correção, revisão das telas, sons e testes das 97 linhas que faltavam. O `antes-do-main` deu PODE em 20/12 (45 testes de ponta a ponta, 100% de cobertura).
+
+**Ainda não feito:** (1) passagem ao `main` (só quando o professor mandar, depois de testar o `teste`); (2) os 8 acessórios do Gemini como prêmio do baú (etapa própria, depois da P6); (3) revisão do professor das falas novas (`falas.json`, 9 do par e as da P4a); (4) mapa completo das 4 constelações juntas ficou como "um bimestre por vez" por decisão da P7a; (5) som e vibração dependem do aparelho do aluno, por isso o teste no celular de 21/12 (professor) é a prova.

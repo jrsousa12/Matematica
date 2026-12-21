@@ -4,7 +4,26 @@ Leia isto antes de mexer no código. A especificação completa (v3.0) está em 
 aqui estão o estado atual e o que falta.
 Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias futuras): `REFERENCIA.md`, só por trecho com `ferramentas/buscar.mjs`.
 
-## Estado atual
+## Panorama de 21/12/2026 (vale sobre tudo o que está abaixo; ler só esta seção antes de começar)
+
+**Regra anti-retrabalho:** o que está marcado como feito aqui não se refaz nem se relê. Quantitativo na hora: `node ferramentas/contar-questoes.mjs [--faltam]` (não contar à mão).
+
+| Frente | Situação (21/12/2026) |
+| :--- | :--- |
+| App do aluno | **`teste` em 2.16.3**, painel 1.15.0. `antes-do-main` deu **PODE em 20/12** (45 testes de ponta a ponta, 100% de cobertura). O `main` ainda está em 1.44.x: a passagem fica para quando o professor mandar, depois de testar o `teste`. |
+| Banco de questões | **2.996 questões em 59 habilidades** (2.455 de IA, 541 autorais; 1.830 múltipla escolha, 735 numéricas, 410 V/F, 21 de tipos novos) e **62 lições**. **34 habilidades já têm 50 ou mais; 25 estão abaixo e faltam 96** (1º bim.: 8, em 9N1.8, 9N1.9 e 9N2.4; 2º: 5; 3º: 41; 4º: 42). Lista: `contar-questoes.mjs --faltam`. |
+| Revisão do professor | Aprovadas pelo professor: **cerca de 1.387** (as 150 antigas, 159 do 7º ano, lotes de 16 e 19/12, piloto 9N1.7). **1.609 do pacote de 20/12 subiram ao `teste` sem a revisão das fichas** (`materiais/lotes/*-pacote-2026-12-20.md`); estão conferidas por cálculo, estrutura e figura, mas faltam os olhos do professor. |
+| Apoio visual | **1.281 questões com figura, tabela ou imagem (43%)**; a meta é metade em cada habilidade. 21 habilidades abaixo de 50% (5 delas com 0: 9N1.5, 9N2.1, 9N2.3, 9A2.1 e 9E2.4, as mais antigas e as do 7º ano). |
+| Proporção de dificuldade | 5 habilidades com fáceis de menos (9A2.1, 9E2.4, 9N1.5, 9N2.1, 9N2.3): AVISO, não FALHA. |
+| Guardadas fora do banco | 6 recusadas pelo conferidor (9N1.8 #17 e #19; 9N1.9 #10, #12, #25 e #27), 15 com texto saindo da figura, 3 de 9G2.1 com rótulos sobrepostos e 75 verdadeiras a mais (`materiais/lotes/sobras-*-pacote-2026-12-20.json`). Refazê-las fecha boa parte da falta do 1º bimestre. |
+| Repaginação (`materiais/plano-repaginacao.md`) | **P1 a P7 feitas no `teste` (19 a 20/12/2026):** letras e céus, barra de 5 botões e abas, Início em trilha, mascotes (astronauta e tatu-bola), missões e baú, desafio do bimestre e par, Mapa com um bimestre por vez, acabamento da Questão e sons. **Não feito:** passagem ao `main`; os 8 acessórios do Gemini como prêmio do baú (etapa própria); revisão das falas novas (`falas.json`). |
+| Funcionalidades dos outros projetos | Etapas **1, 2, 3, 4, 5, 7, 8, 9 e 11 concluídas**. Parciais: 6 (app pronto; faltam questões dos tipos novos, 21 de 2.996), 10 (faltam F10.2 e F10.4, Opus), 12 (faltam F12.1 e F12.5, Opus). Etapa 13 é ideia futura. Guardados: F4.3, F7.4, F7.9. |
+| Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco quase completo, falta a revisão do professor** e o material da primeira avaliação. |
+| Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Pedidos novos só para as 25 habilidades abaixo de 50, com `--quantidade` igual à falta mais margem. |
+
+**O que falta, em ordem:** (1) o professor revisar as fichas do pacote de 20/12 e as sobras, e dizer o que sai do `teste`; (2) receber o lote do Gemini que o professor já mandou (não chegou nesta branch; reenviar o `.json` ou `.zip`) e fechar 9N1.8, 9N1.9 e 9N2.4; (3) 2º ao 4º bimestre: 91 questões, começando pelo 3º e 4º (Geometria, com imagem); (4) subir o apoio visual das 21 habilidades abaixo de 50%; (5) material da primeira avaliação e Fase 7; (6) calendário escolar 2027 no painel; (7) preços e nomes dos temas da Loja e dos símbolos do perfil; (8) passagem ao `main` com `antes-do-main` PODE; (9) depois de um mês de uso, `analisar-questoes.mjs`; (10) só quando o professor pedir: acessórios do baú, modelos de documentos, Etapas 10, 12 e 13.
+
+## Estado atual (histórico até 11/12/2026; as linhas abaixo estão desatualizadas, vale o panorama acima)
 
 | Parte | Situação |
 | :--- | :--- |
