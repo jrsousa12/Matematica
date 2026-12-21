@@ -314,8 +314,8 @@ Obs.: ____________________
 Calcule −8 + 3.
 
 - Os sinais são diferentes: −8 é negativo e 3 é positivo.
-- Subtraia o menor valor do maior: 8 − 3 = [[5]].
-- O maior valor é o 8, que é negativo. Então o resultado é [[negativo]].
+- Subtraia o menor número (sem o sinal) do maior: 8 − 3 = [[5]].
+- O maior número, sem o sinal, é o 8, e ele é negativo. Então o resultado é [[negativo]].
 - Resposta: −5.
 
 **Exemplo 2: números com vírgula**
@@ -324,7 +324,7 @@ Calcule 12,5 − 4,75.
 
 - Complete com zero para os dois terem as mesmas casas: 12,5 = [[12,50]].
 - Alinhe vírgula embaixo de vírgula e subtraia como se não houvesse vírgula: 1250 − 475 = [[775]].
-- Volte a vírgula para o mesmo lugar: duas casas depois da vírgula, [[7,75]].
+- Volte a vírgula para o mesmo lugar: com duas casas decimais, [[7,75]].
 - Resposta: 7,75.
 
 **Exercício guiado:** Calcule −6 + 10 − 9. (dica: Faça uma conta de cada vez, da esquerda para a direita. Comece por −6 + 10.)
@@ -335,7 +335,7 @@ Em uma cidade, a temperatura era −3 °C de manhã e subiu 7 °C até a tarde. 
 
 - Subir 7 °C é somar 7: a conta é −3 + 7.
 - Os sinais são diferentes: 7 − 3 = [[4]].
-- O maior valor é o 7, que é positivo. Então o resultado é [[positivo]].
+- O maior número, sem o sinal, é o 7, e ele é positivo. Então o resultado é [[positivo]].
 - Resposta: 4 °C.
 
 Obs.: ____________________
