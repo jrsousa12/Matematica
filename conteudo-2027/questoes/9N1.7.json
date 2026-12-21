@@ -1570,5 +1570,137 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N1.7_q098",
+    "habilidade": "9N1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Cada barra inteira da figura representa 1 unidade. Escreva na forma de fração irredutível o total pintado nas duas barras.",
+    "imagem": {
+      "descricao": "Duas barras idênticas divididas em 4 partes cada, com 5 partes pintadas no total (1 barra inteira e 1 quarto da segunda).",
+      "arquivo": "9N1.7_q098.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "5/4",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "5/8",
+        "motivo": "Dividiu pelo total de partes das duas barras (8) em vez de 4 (1 unidade)."
+      },
+      {
+        "resposta": "3/4",
+        "motivo": "Contou a parte vazia da segunda barra."
+      }
+    ],
+    "explicacao_acerto": "Correto! Há 5 quartos pintados, o que corresponde à fração imprópria <span class=\"frac\"><span>5</span><span>4</span></span>.",
+    "explicacao_erro": "Cada unidade tem 4 partes; com 5 partes pintadas, temos <span class=\"frac\"><span>5</span><span>4</span></span>.",
+    "conta": "5/4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q099",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração representa a parte pintada do círculo na figura?",
+    "imagem": {
+      "descricao": "Círculo dividido em 8 fatias iguais com 5 fatias pintadas.",
+      "arquivo": "9N1.7_q099.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>8</span><span>5</span></span>",
+      "<span class=\"frac\"><span>5</span><span>8</span></span>",
+      "<span class=\"frac\"><span>5</span><span>3</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Informou a parte em branco (3 de 8).",
+      "B": "Inverteu numerador e denominador.",
+      "D": "Dividiu as fatias pintadas pelas vazias."
+    },
+    "explicacao_acerto": "Correto! São 5 fatias pintadas em um total de 8: <span class=\"frac\"><span>5</span><span>8</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>8</span></span>. Conte as partes pintadas (5) sobre o total (8).",
+    "conta": "5/8",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q100",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Considerando que cada barra representa 1 inteiro, qual fração imprópria representa o total pintado nas duas barras da figura?",
+    "imagem": {
+      "descricao": "Duas barras divididas em 3 partes cada, com 4 partes pintadas no total.",
+      "arquivo": "9N1.7_q100.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>3</span></span>",
+      "<span class=\"frac\"><span>4</span><span>6</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Somou os denominadores das duas barras (3 + 3 = 6).",
+      "C": "Contou apenas a parte vazia.",
+      "D": "Inverteu numerador e denominador."
+    },
+    "explicacao_acerto": "Correto! Cada inteiro tem 3 partes, e há 4 pintadas: <span class=\"frac\"><span>4</span><span>3</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>4</span><span>3</span></span>. Conte 3 terços na primeira barra + 1 terço na segunda.",
+    "conta": "4/3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.7_q101",
+    "habilidade": "9N1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração corresponde à parte pintada da barra mostrada na figura?",
+    "imagem": {
+      "descricao": "Barra dividida em 7 partes iguais com 3 partes pintadas e hachuradas.",
+      "arquivo": "9N1.7_q101.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>7</span></span>",
+      "<span class=\"frac\"><span>3</span><span>7</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>7</span><span>3</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Informou a parte em branco (4 de 7).",
+      "C": "Dividiu as partes pintadas pelas vazias.",
+      "D": "Inverteu numerador e denominador."
+    },
+    "explicacao_acerto": "Correto! Há 3 partes pintadas de um total de 7: <span class=\"frac\"><span>3</span><span>7</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>7</span></span>.",
+    "conta": "3/7",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

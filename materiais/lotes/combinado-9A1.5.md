@@ -30,3 +30,8 @@ _Conferência da imagem:_ rótulos conferidos
 _Acerto:_ Correto! O cruzamento com o eixo y ocorre em x = 0 e y = 3, isto é, (0, 3).
 _Erro:_ A resposta certa é (0, 3).
 > AVISO: sem "conta": cálculo não conferido por programa
+
+
+---
+**Aprovado em 2026-12-21:** 1 questões entraram no banco.
+IDs definitivos: 9A1.5_q089 → 9A1.5_q089

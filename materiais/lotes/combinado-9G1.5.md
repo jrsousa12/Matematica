@@ -29,3 +29,8 @@ _Conferência da imagem:_ rótulos conferidos
 
 _Acerto:_ Correto! x = 180° − (50° + 70°) = 60°.
 _Erro:_ A resposta certa é 60°. Subtraia 120° de 180°.
+
+
+---
+**Aprovado em 2026-12-21:** 1 questões entraram no banco.
+IDs definitivos: 9G1.5_q089 → 9G1.5_q089

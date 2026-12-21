@@ -48,3 +48,8 @@ _Conferência da imagem:_ rótulos conferidos
 
 _Acerto:_ Correto! 0,272727... = (27/99). Dividindo cima e baixo por 9, temos (3/11).
 _Erro:_ A resposta certa é (3/11). Com dois algarismos no período, divida por 99: (27/99) = (3/11).
+
+
+---
+**Aprovado em 2026-12-21:** 2 questões entraram no banco.
+IDs definitivos: 9N1.10_q084 → 9N1.10_q084; 9N1.10_q085 → 9N1.10_q085

@@ -30,3 +30,8 @@ _Conferência da imagem:_ rótulos conferidos
 _Acerto:_ Correto! A área do quadrado é lado × lado = x², logo x² = 36.
 _Erro:_ A resposta certa é x² = 36.
 > AVISO: sem "conta": cálculo não conferido por programa
+
+
+---
+**Aprovado em 2026-12-21:** 1 questões entraram no banco.
+IDs definitivos: 9A1.6_q089 → 9A1.6_q089

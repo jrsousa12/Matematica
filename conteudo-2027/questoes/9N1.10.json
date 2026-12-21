@@ -1535,5 +1535,71 @@
         ]
       }
     }
+  },
+  {
+    "id": "9N1.10_q084",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração geratriz irredutível corresponde à dízima periódica simples mostrada na tabela?",
+    "imagem": {
+      "descricao": "Tabela com o valor decimal periódico 0,666...",
+      "arquivo": "9N1.10_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>6</span><span>10</span></span>",
+      "<span class=\"frac\"><span>3</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>6</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "0,6 exato é 6/10, não a dízima 0,666...",
+      "C": "Inverteu numerador e denominador.",
+      "D": "1/6 equivale a 0,1666..."
+    },
+    "explicacao_acerto": "Correto! 0,666... = <span class=\"frac\"><span>6</span><span>9</span></span>, que simplificada por 3 resulta em <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>2</span><span>3</span></span>. Use um 9 no denominador para o período 6: <span class=\"frac\"><span>6</span><span>9</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "conta": "6/9",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.10_q085",
+    "habilidade": "9N1.10",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração geratriz irredutível representa a dízima periódica exibida na tabela?",
+    "imagem": {
+      "descricao": "Tabela com o valor decimal periódico 0,272727...",
+      "arquivo": "9N1.10_q085.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>27</span><span>100</span></span>",
+      "<span class=\"frac\"><span>3</span><span>11</span></span>",
+      "<span class=\"frac\"><span>11</span><span>3</span></span>",
+      "<span class=\"frac\"><span>2</span><span>7</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "0,27 exato é 27/100, não uma dízima periódica.",
+      "C": "Inverteu numerador e denominador.",
+      "D": "2/7 ≈ 0,2857..."
+    },
+    "explicacao_acerto": "Correto! 0,272727... = <span class=\"frac\"><span>27</span><span>99</span></span>. Dividindo cima e baixo por 9, temos <span class=\"frac\"><span>3</span><span>11</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>11</span></span>. Com dois algarismos no período, divida por 99: <span class=\"frac\"><span>27</span><span>99</span></span> = <span class=\"frac\"><span>3</span><span>11</span></span>.",
+    "conta": "27/99",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

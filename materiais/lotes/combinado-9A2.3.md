@@ -30,3 +30,8 @@ _Conferência da imagem:_ rótulos conferidos
 _Acerto:_ Correto! 5 + 3 = 8 e 5 − 3 = 2.
 _Erro:_ A resposta certa é (5, 3). Somando as equações: 2x = 10 → x = 5 e y = 3.
 > AVISO: sem "conta": cálculo não conferido por programa
+
+
+---
+**Aprovado em 2026-12-21:** 1 questões entraram no banco.
+IDs definitivos: 9A2.3_q085 → 9A2.3_q085

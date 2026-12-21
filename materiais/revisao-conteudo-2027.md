@@ -2686,7 +2686,7 @@ Obs.: ____________________
 
 ### 9N1.7: Frações e figuras
 
-50 questões (25 fáceis, 15 médias, 10 difíceis), 0 lição(ões).
+54 questões (28 fáceis, 16 médias, 10 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -3123,9 +3123,44 @@ Obs.: ____________________
     - Erro: Total comido = 22 pedaços; 1 barra = 8 pedaços → (22/8) = (11/4).
     - Obs.: ____________________
 
+- [ ] **9N1.7_q098** (numérica, fácil, fonte: ia) Cada barra inteira da figura representa 1 unidade. Escreva na forma de fração irredutível o total pintado nas duas barras.
+    - Resposta: **5/4** (forma pedida: fracao_irredutivel)
+    - Erro previsto 5/8: Dividiu pelo total de partes das duas barras (8) em vez de 4 (1 unidade).
+    - Erro previsto 3/4: Contou a parte vazia da segunda barra.
+    - Acerto: Correto! Há 5 quartos pintados, o que corresponde à fração imprópria (5/4).
+    - Erro: Cada unidade tem 4 partes; com 5 partes pintadas, temos (5/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q099** (múltipla escolha, fácil, fonte: ia) Qual fração representa a parte pintada do círculo na figura?
+    - A) (3/8) (por que está errada: Informou a parte em branco (3 de 8).)
+    - B) (8/5) (por que está errada: Inverteu numerador e denominador.)
+    - C) (5/8)  **(correta)**
+    - D) (5/3) (por que está errada: Dividiu as fatias pintadas pelas vazias.)
+    - Acerto: Correto! São 5 fatias pintadas em um total de 8: (5/8).
+    - Erro: A resposta certa é (5/8). Conte as partes pintadas (5) sobre o total (8).
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q100** (múltipla escolha, média, fonte: ia) Considerando que cada barra representa 1 inteiro, qual fração imprópria representa o total pintado nas duas barras da figura?
+    - A) (4/3)  **(correta)**
+    - B) (4/6) (por que está errada: Somou os denominadores das duas barras (3 + 3 = 6).)
+    - C) (2/3) (por que está errada: Contou apenas a parte vazia.)
+    - D) (3/4) (por que está errada: Inverteu numerador e denominador.)
+    - Acerto: Correto! Cada inteiro tem 3 partes, e há 4 pintadas: (4/3).
+    - Erro: A resposta certa é (4/3). Conte 3 terços na primeira barra + 1 terço na segunda.
+    - Obs.: ____________________
+
+- [ ] **9N1.7_q101** (múltipla escolha, fácil, fonte: ia) Qual fração corresponde à parte pintada da barra mostrada na figura?
+    - A) (4/7) (por que está errada: Informou a parte em branco (4 de 7).)
+    - B) (3/7)  **(correta)**
+    - C) (3/4) (por que está errada: Dividiu as partes pintadas pelas vazias.)
+    - D) (7/3) (por que está errada: Inverteu numerador e denominador.)
+    - Acerto: Correto! Há 3 partes pintadas de um total de 7: (3/7).
+    - Erro: A resposta certa é (3/7).
+    - Obs.: ____________________
+
 ### 9N1.8: Frações equivalentes
 
-52 questões (28 fáceis, 15 médias, 9 difíceis), 1 lição(ões).
+64 questões (35 fáceis, 18 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição b06: Frações: representação, equivalência e comparação (provisória)
 
@@ -3617,9 +3652,110 @@ Obs.: ____________________
     - Erro: A resposta certa é Turma C. Ao simplificar cada fração, A, B e D resultam em (3/4), e apenas C resulta em (2/3).
     - Obs.: ____________________
 
+- [ ] **9N1.8_q094** (numérica, fácil, fonte: ia) Escreva na forma de fração irredutível a parte pintada da barra mostrada na figura.
+    - Resposta: **3/4** (forma pedida: fracao_irredutivel)
+    - Erro previsto 1/4: Informou a parte em branco em vez da parte pintada.
+    - Erro previsto 3/8: Dividiu apenas o numerador por 2.
+    - Acerto: Correto! (6/8) simplificada por 2 resulta em (3/4).
+    - Erro: Há 6 de 8 partes pintadas ((6/8)); dividindo cima e baixo por 2, temos (3/4).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q095** (múltipla escolha, fácil, fonte: ia) Qual fração abaixo é equivalente à parte pintada da malha da figura?
+    - A) (1/4) (por que está errada: Confundiu 4 partes pintadas com 1 quarto do total.)
+    - B) (2/3) (por que está errada: (2/3) é a parte em branco, não a pintada.)
+    - C) (1/2) (por que está errada: Metade de 12 seriam 6 partes, não 4.)
+    - D) (1/3)  **(correta)**
+    - Acerto: Correto! (4/12) simplificada por 4 equivale a (1/3).
+    - Erro: A resposta certa é (1/3). Há 4 de 12 partes pintadas: 4 ÷ 4 = 1 e 12 ÷ 4 = 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q096** (numérica, fácil, fonte: ia) Escreva a fração irredutível equivalente à parte pintada do círculo na figura.
+    - Resposta: **2/3** (forma pedida: fracao_irredutivel)
+    - Erro previsto 1/3: Informou a parte não pintada.
+    - Erro previsto 3/2: Inverteu numerador e denominador.
+    - Acerto: Correto! (4/6) = (2/3) após dividir cima e baixo por 2.
+    - Erro: Há 4 fatias pintadas de 6 ((4/6)). Simplificando por 2: (2/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q097** (múltipla escolha, difícil, fonte: ia) A tabela mostra frações equivalentes em três linhas. Qual número substitui o '?' na última linha?
+    - A) 20 (por que está errada: Multiplicou 5 por 4 em vez de 5.)
+    - B) 25  **(correta)**
+    - C) 15 (por que está errada: Manteve o denominador da linha anterior.)
+    - D) 30 (por que está errada: Multiplicou 5 por 6 em vez de 5.)
+    - Acerto: Correto! De 2 para 10 multiplicamos por 5; logo, 5 × 5 = 25.
+    - Erro: A resposta certa é 25. Como 10 ÷ 2 = 5, multiplique o denominador 5 por 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q098** (múltipla escolha, fácil, fonte: ia) Na reta numérica da figura, o trecho entre 0 e 1 está dividido em 6 partes iguais. Qual fração equivalente corresponde ao ponto P?
+    - A) (1/3) (por que está errada: P está na 3ª marca de 6, não na 2ª.)
+    - B) (2/3) (por que está errada: (2/3) ficaria na 4ª marca.)
+    - C) (1/2)  **(correta)**
+    - D) (1/6) (por que está errada: (1/6) fica na 1ª marca.)
+    - Acerto: Correto! P está em (3/6), que é equivalente a (1/2).
+    - Erro: A resposta certa é (1/2). Três partes de seis equivalem à metade.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q099** (múltipla escolha, fácil, fonte: ia) Qual fração com denominador 10 é equivalente à parte pintada da barra da figura?
+    - A) (4/10)  **(correta)**
+    - B) (2/10) (por que está errada: Dobrou apenas o denominador sem dobrar o numerador.)
+    - C) (6/10) (por que está errada: (6/10) representa a parte em branco ((3/5)).)
+    - D) (5/10) (por que está errada: (5/10) equivale à metade da barra.)
+    - Acerto: Correto! (2/5) multiplicada por 2 em cima e embaixo resulta em (4/10).
+    - Erro: A resposta certa é (4/10). Dobre numerador e denominador de (2/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q100** (múltipla escolha, média, fonte: ia) Observe a fração pintada no círculo da figura. Qual fração equivalente tem denominador 12?
+    - A) (3/12) (por que está errada: Multiplicou apenas o denominador por 3.)
+    - B) (6/12) (por que está errada: (6/12) equivale à metade do círculo.)
+    - C) (9/12)  **(correta)**
+    - D) (8/12) (por que está errada: (8/12) equivale a (2/3).)
+    - Acerto: Correto! (3/4) = (9/12) (multiplicando cima e baixo por 3).
+    - Erro: A resposta certa é (9/12). Como 12 ÷ 4 = 3, multiplique 3 × 3 = 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q101** (múltipla escolha, difícil, fonte: ia) A tabela lista quatro frações de uma receita. Apenas UMA linha NÃO é equivalente às outras três. Qual é?
+    - A) Linha D  **(correta)**
+    - B) Linha A (por que está errada: (6/9) simplifica para (2/3).)
+    - C) Linha B (por que está errada: (8/12) simplifica para (2/3).)
+    - D) Linha C (por que está errada: (2/3) é a própria fração base das linhas B e C.)
+    - Acerto: Correto! A, B e C equivalem a (2/3), enquanto D ((10/18)) simplifica para (5/9).
+    - Erro: A resposta certa é Linha D. Simplificando todas: A = B = C = (2/3), e D = (5/9).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q102** (numérica, fácil, fonte: ia) Escreva na forma de fração irredutível a parte pintada da malha da figura.
+    - Resposta: **1/2** (forma pedida: fracao_irredutivel)
+    - Erro previsto 5/2: Inverteu as partes pintadas pelas não pintadas.
+    - Acerto: Correto! (5/10) simplifica por 5 para (1/2).
+    - Erro: Há 5 de 10 quadrados pintados ((5/10) = (1/2)).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q103** (verdadeiro ou falso, média, fonte: ia) A parte pintada na barra da figura é equivalente à fração (3/5).
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! A barra mostra (6/10), que dividida por 2 em cima e embaixo resulta em (3/5).
+    - Erro: É verdadeiro. 6 de 10 partes equivalem a (3/5).
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q104** (múltipla escolha, média, fonte: ia) Na reta numérica entre 0 e 1 dividida em 8 partes iguais, qual fração equivalente corresponde ao ponto Q?
+    - A) (2/4) (por que está errada: (2/4) ficaria na 4ª marca (metade).)
+    - B) (3/4)  **(correta)**
+    - C) (5/8) (por que está errada: Q está na 6ª marca, não na 5ª.)
+    - D) (7/8) (por que está errada: Q está antes da 7ª marca.)
+    - Acerto: Correto! Q está em (6/8), que simplificado por 2 é (3/4).
+    - Erro: A resposta certa é (3/4). Seis oitavos equivalem a três quartos.
+    - Obs.: ____________________
+
+- [ ] **9N1.8_q105** (múltipla escolha, fácil, fonte: ia) Qual fração abaixo é equivalente à parte pintada da barra mostrada na figura?
+    - A) (1/2) (por que está errada: (1/2) corresponderia a 3 partes pintadas.)
+    - B) (2/3) (por que está errada: (2/3) corresponde à parte em branco.)
+    - C) (3/6) (por que está errada: (3/6) corresponde a 3 partes pintadas.)
+    - D) (1/3)  **(correta)**
+    - Acerto: Correto! (2/6) simplifica por 2 para (1/3).
+    - Erro: A resposta certa é (1/3). Divida numerador e denominador de (2/6) por 2.
+    - Obs.: ____________________
+
 ### 9N1.9: Converter fração, decimal e porcentagem
 
-52 questões (27 fáceis, 16 médias, 9 difíceis), 0 lição(ões).
+56 questões (30 fáceis, 17 médias, 9 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -4079,6 +4215,41 @@ Obs.: ____________________
     - D) (20/3) (por que está errada: Inverteu numerador e denominador depois de simplificar.)
     - Acerto: Correto! 0,15 = (15/100). Dividindo numerador e denominador por 5, obtemos (3/20).
     - Erro: A resposta certa é (3/20). Como 0,15 tem duas casas decimais, escreva (15/100) e simplifique por 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q101** (numérica, fácil, fonte: ia) Converta a parte pintada da barra mostrada na figura para a forma decimal.
+    - Resposta: **0,25** (forma pedida: decimal)
+    - Erro previsto 0,75: Informou a parte em branco em vez da pintada.
+    - Erro previsto 0,14: Juntou 1 e 4 após a vírgula.
+    - Acerto: Correto! (1/4) = 1 ÷ 4 = 0,25.
+    - Erro: Divida 1 por 4 para obter 0,25.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q102** (múltipla escolha, média, fonte: ia) Qual porcentagem corresponde à parte pintada da malha da figura?
+    - A) 70%  **(correta)**
+    - B) 30% (por que está errada: 30% é a parte em branco.)
+    - C) 7% (por que está errada: Esqueceu de multiplicar 0,7 por 100.)
+    - D) 0,7% (por que está errada: Colocou % em cima do valor decimal sem converter.)
+    - Acerto: Correto! (7/10) = 0,7 = 70%.
+    - Erro: A resposta certa é 70%. Divida 7 por 10 (0,7) e multiplique por 100.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q103** (múltipla escolha, fácil, fonte: ia) Na reta numérica entre 0 e 1 dividida em 5 partes iguais, qual número decimal corresponde ao ponto M?
+    - A) 0,2 (por que está errada: 0,2 fica na 1ª marca.)
+    - B) 0,4  **(correta)**
+    - C) 0,5 (por que está errada: 0,5 fica exatamente na metade.)
+    - D) 0,6 (por que está errada: 0,6 fica na 3ª marca.)
+    - Acerto: Correto! Cada divisão vale 0,2; na 2ª marca temos 2 × 0,2 = 0,4.
+    - Erro: A resposta certa é 0,4. M está em 2 ÷ 5 = 0,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.9_q104** (múltipla escolha, fácil, fonte: ia) A tabela mostra um desconto promocional. Qual fração irredutível corresponde a esse desconto?
+    - A) (4/100) (por que está errada: 4% é que vale 4/100.)
+    - B) (1/4) (por que está errada: 1/4 equivale a 25%, não 40%.)
+    - C) (2/5)  **(correta)**
+    - D) (5/2) (por que está errada: Inverteu numerador e denominador.)
+    - Acerto: Correto! 40% = (40/100) = (2/5).
+    - Erro: A resposta certa é (2/5). Simplifique (40/100) dividindo por 20.
     - Obs.: ____________________
 
 ### 9N1.4: Comparar e ordenar, reta numérica
@@ -5333,7 +5504,7 @@ Obs.: ____________________
 
 ### 9N1.11: Primos, múltiplos, divisores, fatoração
 
-50 questões (21 fáceis, 19 médias, 10 difíceis), 0 lição(ões).
+82 questões (38 fáceis, 28 médias, 16 difíceis), 0 lição(ões).
 
 #### Questões
 
@@ -5758,6 +5929,273 @@ Obs.: ____________________
     - Gabarito: **verdadeiro**
     - Acerto: Correto! A equipe B fez 25 pontos, e 25 = 5 × 5 (múltiplo de 5).
     - Erro: É verdadeiro. 25 termina em 5 e divide exatamente por 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q101** (múltipla escolha, média, fonte: ia) A fatoração em números primos mostrada na figura corresponde a qual número natural?
+    - A) 60 (por que está errada: Calculou 2² × 3 × 5 = 60 em vez de 2³ × 3 × 5.)
+    - B) 120  **(correta)**
+    - C) 90 (por que está errada: Calculou 2 × 3² × 5 = 90.)
+    - D) 30 (por que está errada: Multiplicou apenas 2 × 3 × 5 = 30, ignorando o expoente 3.)
+    - Acerto: Correto! 2³ × 3 × 5 = 8 × 3 × 5 = 120.
+    - Erro: A resposta certa é 120. Calcule 2³ = 8 e multiplique: 8 × 3 × 5 = 120.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q102** (múltipla escolha, difícil, fonte: ia) A tabela mostra a decomposição prima do número 180 = 2² × 3² × 5. Quantos divisores naturais positivos possui o número 180?
+    - A) 6 (por que está errada: Multiplicou apenas os expoentes 2 × 2 × 1 + 2 incorretamente.)
+    - B) 9 (por que está errada: Multiplicou (2 + 1) × (2 + 1) = 9 e esqueceu o fator 5¹.)
+    - C) 12 (por que está errada: Usou (2 + 1) × (1 + 1) × (1 + 1) = 12.)
+    - D) 18  **(correta)**
+    - Acerto: Correto! Some 1 a cada expoente e multiplique: (2 + 1) × (2 + 1) × (1 + 1) = 3 × 3 × 2 = 18 divisores.
+    - Erro: A resposta certa é 18. Para achar a quantidade de divisores, some 1 a cada expoente de 2² × 3² × 5¹ e multiplique: 3 × 3 × 2 = 18.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q103** (numérica, média, fonte: ia) Na árvore de fatores da figura, qual número substitui o símbolo '?'? Escreva apenas o número.
+    - Resposta: **3** (forma pedida: decimal)
+    - Erro previsto 6: Subtraiu 9 − 3 = 6 em vez de dividir 9 ÷ 3.
+    - Erro previsto 2: Confundiu com o fator primo de 8.
+    - Acerto: Correto! Como 3 × ? = 9, o número que substitui '?' é 3.
+    - Erro: Divida 9 por 3 para completar o ramo direito da árvore: 9 ÷ 3 = 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q104** (numérica, média, fonte: ia) Observe a decomposição incompleta do número 84 na figura. Qual fator primo substitui o símbolo '?'? Escreva apenas o número.
+    - Resposta: **7** (forma pedida: decimal)
+    - Erro previsto 3: Repetiu o fator 3 anterior em vez de dividir 7 por 7.
+    - Erro previsto 1: Confundiu o quociente final 1 com o divisor primo 7.
+    - Acerto: Correto! Como 7 é primo, só pode ser dividido por ele mesmo: 7 ÷ 7 = 1.
+    - Erro: O último divisor primo de 7 é o próprio 7, pois 7 ÷ 7 = 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q105** (múltipla escolha, média, fonte: ia) Entre os quatro números mostrados nos cartões da figura, qual é um número PRIMO?
+    - A) 21 (por que está errada: 21 é composto, pois 21 = 3 × 7.)
+    - B) 27 (por que está errada: 27 é composto, pois 27 = 3³.)
+    - C) 33 (por que está errada: 33 é composto, pois 33 = 3 × 11.)
+    - D) 29  **(correta)**
+    - Acerto: Correto! O número 29 só possui dois divisores naturais: 1 e 29.
+    - Erro: A resposta certa é 29. Os outros são múltiplos de 3 (21, 27 e 33).
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q106** (verdadeiro ou falso, fácil, fonte: ia) De acordo com a árvore de fatores da figura, a decomposição em fatores primos do número 24 é 2³ × 3.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Na base da árvore aparecem três fatores 2 e um fator 3: 2 × 2 × 2 × 3 = 2³ × 3 = 24.
+    - Erro: É verdadeiro. Conte os fatores primos finais: são três números 2 e um 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q107** (múltipla escolha, difícil, fonte: ia) A tabela exibe a decomposição prima de dois números: A = 2² × 3 × 5 e B = 2 × 3² × 7. Qual é o MDC(A, B)?
+    - A) 6  **(correta)**
+    - B) 12 (por que está errada: Usou o maior expoente de 2 (2² × 3 = 12) em vez do menor.)
+    - C) 18 (por que está errada: Usou o maior expoente de 3 (2 × 3² = 18) em vez do menor.)
+    - D) 36 (por que está errada: Usou o maior expoente de 2 e de 3 (2² × 3² = 36).)
+    - Acerto: Correto! No MDC multiplicamos apenas os fatores comuns com o menor expoente: 2¹ × 3¹ = 6.
+    - Erro: A resposta certa é 6. Os fatores comuns são 2 e 3; com os menores expoentes temos 2 × 3 = 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q108** (múltipla escolha, fácil, fonte: ia) Qual número da tabela possui EXATAMENTE dois divisores naturais distintos (1 e ele mesmo)?
+    - A) 17  **(correta)**
+    - B) 15 (por que está errada: 15 = 3 × 5 (composto).)
+    - C) 25 (por que está errada: 25 = 5 × 5 (composto).)
+    - D) 9 (por que está errada: 9 = 3 × 3 (composto).)
+    - Acerto: Correto! 17 é primo: seus únicos divisores naturais são 1 e 17.
+    - Erro: A resposta certa é 17. Todos os demais têm divisores além de 1 e deles mesmos.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q109** (numérica, fácil, fonte: ia) Observe os números nos cartões da figura. Quantos deles são números PRIMOS? Escreva apenas o número.
+    - Resposta: **2** (forma pedida: decimal)
+    - Erro previsto 1: Esqueceu que o 2 é um número primo (o único primo par).
+    - Erro previsto 3: Contou um número composto (4 ou 6) como primo.
+    - Acerto: Correto! Apenas 2 e 5 são primos, totalizando 2 números.
+    - Erro: Os números primos na figura são 2 e 5. Logo, há 2 números primos.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q110** (verdadeiro ou falso, fácil, fonte: ia) Segundo a reta numérica destacada na figura, o número 15 é um número primo.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! 15 é composto, pois é divisível por 1, 3, 5 e 15.
+    - Erro: É falso. Como 15 = 3 × 5, ele tem quatro divisores e portanto é composto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q111** (múltipla escolha, média, fonte: ia) Qual número é representado pela decomposição em escada mostrada na figura?
+    - A) 45 (por que está errada: Multiplicou 3 × 3 × 5 = 45, esquecendo o fator 2.)
+    - B) 90  **(correta)**
+    - C) 60 (por que está errada: Calculou 2 × 2 × 3 × 5 = 60.)
+    - D) 30 (por que está errada: Usou apenas um fator 3 (2 × 3 × 5 = 30).)
+    - Acerto: Correto! Multiplicando todos os fatores primos: 2 × 3 × 3 × 5 = 90.
+    - Erro: A resposta certa é 90. Multiplique a coluna da direita: 2 × 3 × 3 × 5 = 90.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q112** (múltipla escolha, fácil, fonte: ia) Qual dos números nos cartões da figura é múltiplo de 7?
+    - A) 24 (por que está errada: 24 ÷ 7 não dá divisão exata.)
+    - B) 28  **(correta)**
+    - C) 32 (por que está errada: 32 ÷ 7 deixa resto 4.)
+    - D) 36 (por que está errada: 36 ÷ 7 deixa resto 1.)
+    - Acerto: Correto! 7 × 4 = 28, portanto 28 é múltiplo de 7.
+    - Erro: A resposta certa é 28. Na tabuada do 7: 7, 14, 21, 28.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q113** (múltipla escolha, difícil, fonte: ia) A tabela mostra a decomposição prima de X = 2³ × 5 e Y = 2 × 3 × 5². Qual é o MMC(X, Y)?
+    - A) 10 (por que está errada: 10 é o MDC(X, Y), não o MMC.)
+    - B) 120 (por que está errada: Esqueceu de elevar o 5 ao quadrado (2³ × 3 × 5 = 120).)
+    - C) 600  **(correta)**
+    - D) 200 (por que está errada: Esqueceu o fator primo 3 (2³ × 5² = 200).)
+    - Acerto: Correto! No MMC usamos todos os fatores primos com os maiores expoentes: 2³ × 3 × 5² = 8 × 3 × 25 = 600.
+    - Erro: A resposta certa é 600. Pegue os maiores expoentes de 2, 3 e 5: 8 × 3 × 25 = 600.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q114** (verdadeiro ou falso, fácil, fonte: ia) De acordo com o cartão destacado na figura, o número 1 é considerado um número primo.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! O número 1 tem apenas um divisor natural (ele mesmo) e, por isso, não é primo nem composto.
+    - Erro: É falso. Para ser primo, um número precisa ter exatamente dois divisores naturais distintos.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q115** (múltipla escolha, fácil, fonte: ia) Qual é o único número primo PAR presente nos cartões da figura?
+    - A) 2  **(correta)**
+    - B) 4 (por que está errada: 4 é divisível por 1, 2 e 4 (composto).)
+    - C) 8 (por que está errada: 8 é divisível por 1, 2, 4 e 8 (composto).)
+    - D) 10 (por que está errada: 10 é divisível por 1, 2, 5 e 10 (composto).)
+    - Acerto: Correto! O número 2 é o único número par que tem apenas dois divisores: 1 e 2.
+    - Erro: A resposta certa é 2. Qualquer outro número par é divisível por 2 além de 1 e dele mesmo.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q116** (numérica, fácil, fonte: ia) Na árvore de fatores do número 30 mostrada na figura, qual número primo falta na base? Escreva apenas o número.
+    - Resposta: **5** (forma pedida: decimal)
+    - Erro previsto 24: Subtraiu 30 − 6 = 24 em vez de dividir 30 ÷ 6.
+    - Erro previsto 6: Repetiu o fator 6 em vez de dividir 30 por 6.
+    - Acerto: Correto! Como 30 ÷ 6 = 5, o fator primo que falta é 5.
+    - Erro: Divida 30 por 6: 30 ÷ 6 = 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q117** (múltipla escolha, fácil, fonte: ia) Qual número natural corresponde à decomposição prima 2 × 5² exibida na tabela?
+    - A) 50  **(correta)**
+    - B) 20 (por que está errada: Calculou 2 × 5 × 2 = 20 em vez de 2 × 25.)
+    - C) 100 (por que está errada: Calculou 2² × 5² = 100.)
+    - D) 25 (por que está errada: Esqueceu de multiplicar por 2.)
+    - Acerto: Correto! 5² = 25, e 2 × 25 = 50.
+    - Erro: A resposta certa é 50. Primeiro calcule 5² = 25, depois multiplique por 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q118** (múltipla escolha, fácil, fonte: ia) Qual dos números nos cartões da figura é divisor exato de 36?
+    - A) 9  **(correta)**
+    - B) 8 (por que está errada: 36 ÷ 8 deixa resto 4.)
+    - C) 7 (por que está errada: 36 ÷ 7 deixa resto 1.)
+    - D) 5 (por que está errada: 36 ÷ 5 deixa resto 1.)
+    - Acerto: Correto! 36 ÷ 9 = 4, divisão exata com resto zero.
+    - Erro: A resposta certa é 9. Apenas 9 divide 36 sem deixar resto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q119** (múltipla escolha, fácil, fonte: ia) Qual número é classificado como COMPOSTO entre os quatro cartões da figura?
+    - A) 11 (por que está errada: 11 é primo.)
+    - B) 13 (por que está errada: 13 é primo.)
+    - C) 18  **(correta)**
+    - D) 19 (por que está errada: 19 é primo.)
+    - Acerto: Correto! 18 = 2 × 3², possuindo mais de dois divisores naturais.
+    - Erro: A resposta certa é 18. Os números 11, 13 e 19 são primos; apenas 18 é composto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q120** (múltipla escolha, difícil, fonte: ia) A tabela mostra a decomposição prima de 75 = 3 × 5². Qual das afirmações abaixo é verdadeira?
+    - A) 75 é divisível por 2 (por que está errada: O fator 2 não aparece na decomposição de 75.)
+    - B) 75 tem exatamente 6 divisores naturais  **(correta)**
+    - C) 75 é um número primo (por que está errada: 75 é composto, pois tem fatores 3 e 5.)
+    - D) 75 é divisível por 9 (por que está errada: Para ser divisível por 9, o expoente do 3 precisaria ser pelo menos 2.)
+    - Acerto: Correto! Somando 1 a cada expoente: (1 + 1) × (2 + 1) = 2 × 3 = 6 divisores (1, 3, 5, 15, 25 e 75).
+    - Erro: A resposta certa é 75 tem exatamente 6 divisores naturais. Calcule (1 + 1) × (2 + 1) = 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q121** (numérica, difícil, fonte: ia) Com base na tabela de decomposição do número 200 = 2³ × 5², quantos divisores naturais positivos possui 200? Escreva apenas o número.
+    - Resposta: **12** (forma pedida: decimal)
+    - Erro previsto 6: Multiplicou os expoentes 3 × 2 diretamente sem somar 1 a cada um.
+    - Erro previsto 5: Somou os expoentes (3 + 2) em vez de aplicar a fórmula.
+    - Acerto: Correto! (3 + 1) × (2 + 1) = 4 × 3 = 12 divisores naturais.
+    - Erro: Some 1 a cada expoente e multiplique: (3 + 1) × (2 + 1) = 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q122** (numérica, fácil, fonte: ia) Na árvore de fatores do número 20 da figura, qual número completa o ramo indicado por '?'? Escreva apenas o número.
+    - Resposta: **2** (forma pedida: decimal)
+    - Erro previsto 4: Repetiu o 4 sem dividi-lo por 2.
+    - Erro previsto 5: Confundiu com o outro ramo da árvore.
+    - Acerto: Correto! Como 4 = 2 × 2, o número que falta é 2.
+    - Erro: Divida 4 por 2: 4 ÷ 2 = 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q123** (múltipla escolha, média, fonte: ia) Na escada de decomposição do número 42 mostrada na figura, qual é a forma fatorada correta de 42?
+    - A) 2² × 3 × 7 (por que está errada: 2² × 3 × 7 = 84, o dobro de 42.)
+    - B) 2 × 3² × 7 (por que está errada: 2 × 3² × 7 = 126, o triplo de 42.)
+    - C) 2 × 3 × 7  **(correta)**
+    - D) 6 × 7 (por que está errada: 6 não é um número primo (deve ser escrito como 2 × 3).)
+    - Acerto: Correto! 2 × 3 × 7 = 42, e todos os fatores são primos.
+    - Erro: A resposta certa é 2 × 3 × 7. Multiplique apenas os fatores primos da coluna direita.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q124** (verdadeiro ou falso, fácil, fonte: ia) Pelos valores marcados na reta numérica da figura, o número 12 é múltiplo tanto de 3 quanto de 4.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! 12 = 3 × 4, portanto 12 é divisível por 3 e por 4.
+    - Erro: É verdadeiro. Como 12 ÷ 3 = 4 e 12 ÷ 4 = 3, 12 é múltiplo de ambos.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q125** (numérica, fácil, fonte: ia) Quantos fatores primos distintos aparecem na decomposição em escada da figura? Escreva apenas o número.
+    - Resposta: **2** (forma pedida: decimal)
+    - Erro previsto 4: Contou fatores repetidos em vez de apenas os distintos (2 e 3).
+    - Acerto: Correto! Apenas os primos 2 e 3 aparecem na fatoração, logo são 2 fatores primos distintos.
+    - Erro: Embora haja 4 divisões, os únicos primos diferentes usados são 2 e 3 (total: 2).
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q126** (múltipla escolha, média, fonte: ia) Entre os números mostrados nos cartões da figura, qual é divisível simultaneamente por 2 e por 5?
+    - A) 15 (por que está errada: 15 é divisível por 5, mas não por 2 (é ímpar).)
+    - B) 22 (por que está errada: 22 é divisível por 2, mas não por 5.)
+    - C) 40  **(correta)**
+    - D) 35 (por que está errada: 35 é divisível por 5, mas não por 2 (é ímpar).)
+    - Acerto: Correto! Para ser divisível por 2 e 5 ao mesmo tempo, o número precisa terminar em 0: apenas 40.
+    - Erro: A resposta certa é 40. Somente números terminados em 0 são múltiplos de 2 e de 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q127** (múltipla escolha, fácil, fonte: ia) Qual número primo aparece na tabela como divisor de 49?
+    - A) 3 (por que está errada: 49 ÷ 3 deixa resto 1.)
+    - B) 5 (por que está errada: 49 ÷ 5 deixa resto 4.)
+    - C) 7  **(correta)**
+    - D) 11 (por que está errada: 49 ÷ 11 deixa resto 5.)
+    - Acerto: Correto! 49 = 7 × 7 = 7², então o primo divisor é 7.
+    - Erro: A resposta certa é 7. Como 7 × 7 = 49, 7 divide 49 exatamente.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q128** (múltipla escolha, difícil, fonte: ia) A tabela mostra N = 2 × 3² × 5. Qual é o MENOR número natural positivo pelo qual devemos multiplicar N para obter um quadrado perfeito?
+    - A) 6 (por que está errada: O fator 3 já está com expoente par (2), não precisa multiplicar por 3.)
+    - B) 10  **(correta)**
+    - C) 15 (por que está errada: Falta um fator 2, não um fator 3.)
+    - D) 30 (por que está errada: Multiplicou por 3 desnecessariamente.)
+    - Acerto: Correto! Para todos os expoentes ficarem pares, precisamos de mais um 2 e mais um 5: 2 × 5 = 10 (N × 10 = 900 = 30²).
+    - Erro: A resposta certa é 10. Os fatores com expoente ímpar são 2 e 5; multiplicando por 2 × 5 = 10, todos ficam pares.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q129** (múltipla escolha, fácil, fonte: ia) Qual cartão da figura apresenta um número primo?
+    - A) 12 (por que está errada: 12 é par e composto.)
+    - B) 14 (por que está errada: 14 = 2 × 7 (composto).)
+    - C) 16 (por que está errada: 16 = 2⁴ (composto).)
+    - D) 23  **(correta)**
+    - Acerto: Correto! 23 só é divisível por 1 e por 23.
+    - Erro: A resposta certa é 23. Os números 12, 14 e 16 são pares maiores que 2, portanto compostos.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q130** (múltipla escolha, fácil, fonte: ia) Qual dos números nos cartões da figura NÃO é divisor de 20?
+    - A) 2 (por que está errada: 20 ÷ 2 = 10 (é divisor).)
+    - B) 4 (por que está errada: 20 ÷ 4 = 5 (é divisor).)
+    - C) 5 (por que está errada: 20 ÷ 5 = 4 (é divisor).)
+    - D) 6  **(correta)**
+    - Acerto: Correto! 20 ÷ 6 = 3 com resto 2, logo 6 não divide 20 exatamente.
+    - Erro: A resposta certa é 6. Teste dividir 20 por cada cartão: apenas 6 deixa resto.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q131** (múltipla escolha, média, fonte: ia) Qual número corresponde à fatoração prima exibida na tabela (2² × 3 × 7)?
+    - A) 42 (por que está errada: Esqueceu o expoente 2 em 2 (calculou 2 × 3 × 7 = 42).)
+    - B) 56 (por que está errada: Calculou 2³ × 7 = 56, esquecendo o fator 3.)
+    - C) 28 (por que está errada: Esqueceu o fator 3 (calculou 2² × 7 = 28).)
+    - D) 84  **(correta)**
+    - Acerto: Correto! 2² × 3 × 7 = 4 × 3 × 7 = 84.
+    - Erro: A resposta certa é 84. Multiplique 4 × 3 × 7 = 84.
+    - Obs.: ____________________
+
+- [ ] **9N1.11_q132** (numérica, média, fonte: ia) Qual é a soma dos dois maiores fatores primos que aparecem na escada de decomposição do número 70 mostrada na figura? Escreva apenas o número.
+    - Resposta: **12** (forma pedida: decimal)
+    - Erro previsto 14: Somou todos os fatores primos (2 + 5 + 7) em vez dos dois maiores.
+    - Erro previsto 35: Multiplicou 5 × 7 em vez de somar 5 + 7.
+    - Acerto: Correto! Os fatores primos são 2, 5 e 7. Os dois maiores são 5 e 7: 5 + 7 = 12.
+    - Erro: Some os dois maiores fatores primos da coluna direita: 5 + 7 = 12.
     - Obs.: ____________________
 
 ### 9N2.4: Problemas de MMC e MDC
@@ -6687,7 +7125,7 @@ Obs.: ____________________
 
 ### 9N1.10: Fração geratriz de dízima periódica
 
-48 questões (25 fáceis, 14 médias, 9 difíceis), 1 lição(ões).
+50 questões (27 fáceis, 14 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição 9N1.10_l01: Fração geratriz de dízima periódica
 
@@ -7129,6 +7567,24 @@ Obs.: ____________________
     - Erro previsto 108: Usou 9/99 sem simplificar.
     - Acerto: Correto! 0,090909... = 9/99 = 1/11; logo p + q = 1 + 11 = 12.
     - Erro: Simplificando 9/99 por 9 temos 1/11, e 1 + 11 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q084** (múltipla escolha, fácil, fonte: ia) Qual fração geratriz irredutível corresponde à dízima periódica simples mostrada na tabela?
+    - A) (2/3)  **(correta)**
+    - B) (6/10) (por que está errada: 0,6 exato é 6/10, não a dízima 0,666...)
+    - C) (3/2) (por que está errada: Inverteu numerador e denominador.)
+    - D) (1/6) (por que está errada: 1/6 equivale a 0,1666...)
+    - Acerto: Correto! 0,666... = (6/9), que simplificada por 3 resulta em (2/3).
+    - Erro: A resposta certa é (2/3). Use um 9 no denominador para o período 6: (6/9) = (2/3).
+    - Obs.: ____________________
+
+- [ ] **9N1.10_q085** (múltipla escolha, fácil, fonte: ia) Qual fração geratriz irredutível representa a dízima periódica exibida na tabela?
+    - A) (27/100) (por que está errada: 0,27 exato é 27/100, não uma dízima periódica.)
+    - B) (3/11)  **(correta)**
+    - C) (11/3) (por que está errada: Inverteu numerador e denominador.)
+    - D) (2/7) (por que está errada: 2/7 ≈ 0,2857...)
+    - Acerto: Correto! 0,272727... = (27/99). Dividindo cima e baixo por 9, temos (3/11).
+    - Erro: A resposta certa é (3/11). Com dois algarismos no período, divida por 99: (27/99) = (3/11).
     - Obs.: ____________________
 
 ### 9N1.6: Potenciação e radiciação
@@ -8059,7 +8515,7 @@ Obs.: ____________________
 
 ### 9A2.2: Valor numérico de expressões
 
-48 questões (24 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+50 questões (26 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A2.2_l01: Valor numérico de expressões algébricas
 
@@ -8499,6 +8955,24 @@ Obs.: ____________________
     - D) 26 (por que está errada: 26 é apenas x³ − y³, faltou dividir por 2.)
     - Acerto: Muito bem! (27 − 1)/(3 − 1) = 26/2 = 13.
     - Erro: Calcule numerador e denominador e divida.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q084** (múltipla escolha, fácil, fonte: ia) De acordo com a tabela, qual é o valor numérico da expressão 2x + 5y para os valores dados?
+    - A) 16  **(correta)**
+    - B) 12 (por que está errada: Calculou apenas 2 × 3 + 3 × 2.)
+    - C) 19 (por que está errada: Inverteu x e y (2 × 2 + 5 × 3 = 19).)
+    - D) 13 (por que está errada: Somou x e y aos coeficientes incorretamente.)
+    - Acerto: Correto! 2 × 3 + 5 × 2 = 6 + 10 = 16.
+    - Erro: A resposta certa é 16. Substitua x = 3 e y = 2: 2(3) + 5(2) = 16.
+    - Obs.: ____________________
+
+- [ ] **9A2.2_q085** (múltipla escolha, fácil, fonte: ia) Com base na tabela, qual é o valor numérico de a² − b?
+    - A) 3 (por que está errada: Fez 2 × 4 − 5 = 3 em vez de 4² − 5.)
+    - B) 11  **(correta)**
+    - C) 21 (por que está errada: Somou 16 + 5 em vez de subtrair.)
+    - D) 16 (por que está errada: Esqueceu de subtrair b = 5.)
+    - Acerto: Correto! 4² − 5 = 16 − 5 = 11.
+    - Erro: A resposta certa é 11. Calcule 4² = 16 e subtraia 5.
     - Obs.: ____________________
 
 ### 9A1.4: Expressões algébricas equivalentes
@@ -10355,7 +10829,7 @@ Obs.: ____________________
 
 ### 9A2.3: Problemas com sistema do 1º grau
 
-49 questões (25 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
+50 questões (26 fáceis, 14 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9A2.3_l01: Problemas com sistema do 1º grau
 
@@ -10797,6 +11271,15 @@ Obs.: ____________________
     - D) 12 (por que está errada: 12 é base × altura sem dividir por 2.)
     - Acerto: Muito bem! 3x = 12 → x = 4 e y = 3. Área = (4 × 3)/2 = 6.
     - Erro: Resolva o sistema para achar y (altura) e use base 4.
+    - Obs.: ____________________
+
+- [ ] **9A2.3_q085** (múltipla escolha, fácil, fonte: ia) A tabela apresenta duas equações que formam um sistema do 1º grau. Qual par (x, y) é solução desse sistema?
+    - A) (5, 3)  **(correta)**
+    - B) (3, 5) (por que está errada: 3 − 5 = −2, e não 2.)
+    - C) (4, 4) (por que está errada: 4 − 4 = 0, e não 2.)
+    - D) (6, 2) (por que está errada: 6 − 2 = 4, e não 2.)
+    - Acerto: Correto! 5 + 3 = 8 e 5 − 3 = 2.
+    - Erro: A resposta certa é (5, 3). Somando as equações: 2x = 10 → x = 5 e y = 3.
     - Obs.: ____________________
 
 ### 9A2.1: Proporcionalidade direta e inversa, escalas
@@ -14312,7 +14795,7 @@ Obs.: ____________________
 
 ### 9G1.9: Retas paralelas, concorrentes e perpendiculares
 
-53 questões (28 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
+56 questões (30 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.9_l01: Retas paralelas, concorrentes e perpendiculares
 
@@ -14790,6 +15273,31 @@ Obs.: ____________________
     - D) concorrentes no vértice F (por que está errada: O vértice F pertence aos lados AF e EF, não a AB e ED.)
     - Acerto: Correto! Em um hexágono regular, cada lado é paralelo ao seu lado oposto: AB // ED.
     - Erro: A resposta certa é paralelos. Lados opostos de um hexágono regular mantêm sempre a mesma direção.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q089** (múltipla escolha, fácil, fonte: ia) Na figura, as retas r e s nunca se encontram e mantêm sempre a mesma distância entre si. Elas são:
+    - A) paralelas  **(correta)**
+    - B) perpendiculares (por que está errada: Perpendiculares se cruzam em 90°.)
+    - C) concorrentes (por que está errada: Concorrentes se cruzam em um ponto.)
+    - D) oblíquas (por que está errada: Oblíquas se cruzam em ângulo diferente de 90°.)
+    - Acerto: Correto! Retas coplanares que não se cruzam são paralelas.
+    - Erro: A resposta certa é paralelas.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q090** (numérica, média, fonte: ia) No retângulo PQRS da figura, quantos pares de lados consecutivos são perpendiculares entre si? Escreva apenas o número.
+    - Resposta: **4** (forma pedida: decimal)
+    - Erro previsto 2: Informou o número de pares paralelos em vez de perpendiculares.
+    - Acerto: Correto! Em cada um dos 4 vértices do retângulo, dois lados se encontram formando 90°.
+    - Erro: Um retângulo possui 4 cantos retos, ou seja, 4 pares de lados consecutivos perpendiculares.
+    - Obs.: ____________________
+
+- [ ] **9G1.9_q091** (múltipla escolha, fácil, fonte: ia) As retas a e b da figura se cruzam formando quatro ângulos retos (90°). Como são classificadas?
+    - A) Paralelas (por que está errada: Paralelas não se cruzam.)
+    - B) Perpendiculares  **(correta)**
+    - C) Coincidentes (por que está errada: Coincidentes são a mesma reta.)
+    - D) Oblíquas (por que está errada: Oblíquas formam ângulos diferentes de 90°.)
+    - Acerto: Correto! Retas que se cruzam em ângulo de 90° são perpendiculares.
+    - Erro: A resposta certa é Perpendiculares.
     - Obs.: ____________________
 
 ### 9G1.10: Ângulos entre paralelas e transversal
@@ -15275,7 +15783,7 @@ Obs.: ____________________
 
 ### 9G1.5: Propriedades do triângulo (soma dos ângulos, existência)
 
-53 questões (28 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
+54 questões (29 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.5_l01: Propriedades do triângulo
 
@@ -15751,9 +16259,18 @@ Obs.: ____________________
     - Erro: A resposta certa é O maior ângulo está no vértice C. O maior ângulo fica sempre de frente para o maior lado.
     - Obs.: ____________________
 
+- [ ] **9G1.5_q089** (múltipla escolha, fácil, fonte: ia) Qual é a medida do ângulo x no triângulo da figura?
+    - A) 60°  **(correta)**
+    - B) 50° (por que está errada: 50° + 70° + 50° = 170°, menor que 180°.)
+    - C) 70° (por que está errada: 50° + 70° + 70° = 190°.)
+    - D) 80° (por que está errada: 50° + 70° + 80° = 200°.)
+    - Acerto: Correto! x = 180° − (50° + 70°) = 60°.
+    - Erro: A resposta certa é 60°. Subtraia 120° de 180°.
+    - Obs.: ____________________
+
 ### 9G1.6: Classificar triângulos e quadriláteros
 
-53 questões (28 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
+54 questões (29 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.6_l01: Classificar triângulos e quadriláteros
 
@@ -16231,6 +16748,15 @@ Obs.: ____________________
     - D) 180° (por que está errada: 180° é a soma dos três ângulos, e não o valor de cada um.)
     - Acerto: Correto! Como os três ângulos são iguais e somam 180°, cada um mede 180° ÷ 3 = 60°.
     - Erro: A resposta certa é 60°. Divida a soma 180° igualmente por 3.
+    - Obs.: ____________________
+
+- [ ] **9G1.6_q089** (múltipla escolha, fácil, fonte: ia) Qual classificação corresponde ao triângulo da figura, que tem um ângulo reto e dois lados de 5 cm?
+    - A) Retângulo e isósceles  **(correta)**
+    - B) Retângulo e escaleno (por que está errada: Dois lados são iguais (5 cm), então é isósceles.)
+    - C) Acutângulo e equilátero (por que está errada: Possui um ângulo reto (90°).)
+    - D) Obtusângulo e isósceles (por que está errada: Não possui ângulo maior que 90°.)
+    - Acerto: Correto! Tem um ângulo de 90° (retângulo) e dois lados congruentes (isósceles).
+    - Erro: A resposta certa é Retângulo e isósceles.
     - Obs.: ____________________
 
 ### 9G1.4: Polígonos regulares e não regulares
@@ -18092,7 +18618,7 @@ Obs.: ____________________
 
 ### 9G1.7: Reconhecer polígonos semelhantes
 
-53 questões (28 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
+54 questões (29 fáceis, 14 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.7_l01: Reconhecer polígonos semelhantes
 
@@ -18574,6 +19100,15 @@ Obs.: ____________________
     - D) tenham apenas um lado com a mesma medida (por que está errada: Ter apenas um lado igual não garante proporcionalidade entre os outros lados.)
     - Acerto: Correto! Como todos os ângulos dos retângulos já são 90°, basta que os lados correspondentes sejam proporcionais.
     - Erro: A resposta certa é seus lados correspondentes sejam proporcionais. Em polígonos semelhantes, os ângulos são iguais e os lados mantêm a mesma razão.
+    - Obs.: ____________________
+
+- [ ] **9G1.7_q089** (múltipla escolha, fácil, fonte: ia) Os dois quadrados mostrados na figura são semelhantes. Qual é a razão de semelhança do maior para o menor?
+    - A) 3  **(correta)**
+    - B) 6 (por que está errada: Subtraiu 9 − 3 em vez de dividir 9 ÷ 3.)
+    - C) 9 (por que está errada: Informou o lado do quadrado maior.)
+    - D) 2 (por que está errada: Divisão incorreta.)
+    - Acerto: Correto! A razão é 9 ÷ 3 = 3.
+    - Erro: A resposta certa é 3. Divida o lado correspondente do maior pelo menor: 9 ÷ 3 = 3.
     - Obs.: ____________________
 
 ### 9G2.5: Problemas com semelhança
@@ -20994,7 +21529,7 @@ Obs.: ____________________
 
 ### 9G1.2: Vértices, faces e arestas de prismas e pirâmides
 
-53 questões (28 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
+54 questões (29 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
 
 ### Lição 9G1.2_l01: Vértices, faces e arestas de prismas e pirâmides
 
@@ -21477,6 +22012,15 @@ Obs.: ____________________
     - D) 12 (por que está errada: 12 é o número de vértices do prisma hexagonal.)
     - Acerto: Correto! O prisma hexagonal tem 3 × 6 = 18 arestas e a pirâmide quadrangular tem 2 × 4 = 8 arestas. Diferença: 18 − 8 = 10.
     - Erro: A resposta certa é 10. Calcule 3 × 6 = 18 arestas para o prisma e 2 × 4 = 8 para a pirâmide; 18 − 8 = 10.
+    - Obs.: ____________________
+
+- [ ] **9G1.2_q089** (múltipla escolha, fácil, fonte: ia) Quantas faces possui a pirâmide de base quadrada mostrada na figura?
+    - A) 5  **(correta)**
+    - B) 4 (por que está errada: Esqueceu de contar a base quadrada.)
+    - C) 6 (por que está errada: 6 faces tem um cubo ou prisma quadrangular.)
+    - D) 8 (por que está errada: 8 é o número de arestas da pirâmide quadrangular.)
+    - Acerto: Correto! São 4 faces triangulares laterais + 1 base quadrada = 5 faces.
+    - Erro: A resposta certa é 5. Some a base (1) com as 4 faces laterais.
     - Obs.: ____________________
 
 ### 9G1.3: Planificações e vistas
@@ -22912,7 +23456,7 @@ Obs.: ____________________
 
 ### 9G1.1: Transformações no plano (reflexão, translação, rotação)
 
-53 questões (27 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
+54 questões (28 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G1.1_l01: Transformações no plano (reflexão, translação, rotação)
 
@@ -23402,9 +23946,18 @@ Obs.: ____________________
     - Erro: A resposta certa é 4º quadrante. Girar 180° na origem transforma (x, y) em (−x, −y): (3, −5) está no 4º quadrante.
     - Obs.: ____________________
 
+- [ ] **9G1.1_q089** (múltipla escolha, fácil, fonte: ia) Na figura, qual transformação leva o ponto A(1, 2) ao ponto B(4, 2)?
+    - A) Translação de 3 unidades para a direita  **(correta)**
+    - B) Reflexão no eixo x (por que está errada: Reflexão no eixo x levaria A para (1, −2).)
+    - C) Reflexão no eixo y (por que está errada: Reflexão no eixo y levaria A para (−1, 2).)
+    - D) Rotação de 180° (por que está errada: Rotação de 180° levaria A para (−1, −2).)
+    - Acerto: Correto! A coordenada x aumentou de 1 para 4 (+3) mantendo y = 2.
+    - Erro: A resposta certa é Translação de 3 unidades para a direita.
+    - Obs.: ____________________
+
 ### 9G2.1: Deslocamento em mapas e plantas
 
-53 questões (26 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
+54 questões (27 fáceis, 16 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9G2.1_l01: Deslocamento em mapas e plantas
 
@@ -23892,9 +24445,18 @@ Obs.: ____________________
     - Erro: Some os dois avanços na mesma direção: 7 + 3 = 10 m.
     - Obs.: ____________________
 
+- [ ] **9G2.1_q089** (múltipla escolha, fácil, contextualizada, fonte: ia) Na malha da figura, qual deslocamento leva o ponto A ao ponto B?
+    - A) 3 quadras para o Leste  **(correta)**
+    - B) 3 quadras para o Oeste (por que está errada: Oeste é para a esquerda.)
+    - C) 3 quadras para o Norte (por que está errada: Norte é para cima.)
+    - D) 3 quadras para o Sul (por que está errada: Sul é para baixo.)
+    - Acerto: Correto! B está exatamente 3 quadras à direita (Leste) de A.
+    - Erro: A resposta certa é 3 quadras para o Leste.
+    - Obs.: ____________________
+
 ### 9A1.5: Equação com duas variáveis e reta
 
-53 questões (28 fáceis, 16 médias, 9 difíceis), 1 lição(ões).
+54 questões (29 fáceis, 16 médias, 9 difíceis), 1 lição(ões).
 
 ### Lição 9A1.5_l01: Equação com duas variáveis e reta
 
@@ -24388,6 +24950,15 @@ Obs.: ____________________
     - D) vertical que corta o eixo y em (0, −3) (por que está errada: Uma reta vertical com x = −3 é paralela ao eixo y e não o corta.)
     - Acerto: Correto! Todos os pontos da reta x = −3 têm abscissa −3, formando uma reta vertical que corta o eixo x em (−3, 0).
     - Erro: A resposta certa é vertical que corta o eixo x em (−3, 0). Como x é sempre −3 para qualquer y, a reta sobe e desce passando por (−3, 0).
+    - Obs.: ____________________
+
+- [ ] **9A1.5_q089** (múltipla escolha, fácil, fonte: ia) Qual ponto a reta mostrada no plano cartesiano corta no eixo y?
+    - A) (0, 3)  **(correta)**
+    - B) (3, 0) (por que está errada: (3, 0) fica sobre o eixo x.)
+    - C) (0, 1) (por que está errada: A reta passa acima de (0, 1).)
+    - D) (1, 3) (por que está errada: (1, 3) não está sobre o eixo y.)
+    - Acerto: Correto! O cruzamento com o eixo y ocorre em x = 0 e y = 3, isto é, (0, 3).
+    - Erro: A resposta certa é (0, 3).
     - Obs.: ____________________
 
 ### 9A1.8: Representações de função afim e quadrática
@@ -25351,7 +25922,7 @@ Obs.: ____________________
 
 ### 9A1.6: Montar equação do 2º grau
 
-53 questões (27 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
+54 questões (28 fáceis, 15 médias, 11 difíceis), 1 lição(ões).
 
 ### Lição 9A1.6_l01: Montar equação do 2º grau
 
@@ -25849,6 +26420,15 @@ Obs.: ____________________
     - D) 3x − 12 = 0 (por que está errada: Esqueceu o expoente 2 em x.)
     - Acerto: Correto! O quadrado de x é x², seu triplo é 3x², e diminuído de 12 fica 3x² − 12 = 0.
     - Erro: A resposta certa é 3x² − 12 = 0. Traduza por partes: triplo (3×) do quadrado de x (x²), menos 12, igual a 0.
+    - Obs.: ____________________
+
+- [ ] **9A1.6_q089** (múltipla escolha, fácil, fonte: ia) Qual equação do 2º grau representa a área do quadrado de lado x mostrado na figura?
+    - A) x² = 36  **(correta)**
+    - B) 2x = 36 (por que está errada: 2x não é a área do quadrado.)
+    - C) 4x = 36 (por que está errada: 4x = 36 representa o perímetro, não a área.)
+    - D) x² = 18 (por que está errada: Dividiu a área por 2.)
+    - Acerto: Correto! A área do quadrado é lado × lado = x², logo x² = 36.
+    - Erro: A resposta certa é x² = 36.
     - Obs.: ____________________
 
 ### 9A1.7: Resolver equação do 2º grau

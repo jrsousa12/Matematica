@@ -29,3 +29,8 @@ _Conferência da imagem:_ rótulos conferidos
 
 _Acerto:_ Correto! São 4 faces triangulares laterais + 1 base quadrada = 5 faces.
 _Erro:_ A resposta certa é 5. Some a base (1) com as 4 faces laterais.
+
+
+---
+**Aprovado em 2026-12-21:** 1 questões entraram no banco.
+IDs definitivos: 9G1.2_q089 → 9G1.2_q089

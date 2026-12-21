@@ -30,3 +30,8 @@ _Conferência da imagem:_ rótulos conferidos
 _Acerto:_ Correto! Tem um ângulo de 90° (retângulo) e dois lados congruentes (isósceles).
 _Erro:_ A resposta certa é Retângulo e isósceles.
 > AVISO: sem "conta": cálculo não conferido por programa
+
+
+---
+**Aprovado em 2026-12-21:** 1 questões entraram no banco.
+IDs definitivos: 9G1.6_q089 → 9G1.6_q089

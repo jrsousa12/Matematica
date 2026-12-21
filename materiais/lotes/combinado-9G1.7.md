@@ -29,3 +29,8 @@ _Conferência da imagem:_ rótulos conferidos
 
 _Acerto:_ Correto! A razão é 9 ÷ 3 = 3.
 _Erro:_ A resposta certa é 3. Divida o lado correspondente do maior pelo menor: 9 ÷ 3 = 3.
+
+
+---
+**Aprovado em 2026-12-21:** 1 questões entraram no banco.
+IDs definitivos: 9G1.7_q089 → 9G1.7_q089

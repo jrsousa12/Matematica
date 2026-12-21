@@ -220,3 +220,8 @@ _Conferência da imagem:_ rótulos conferidos
 
 _Acerto:_ Correto! (2/6) simplifica por 2 para (1/3).
 _Erro:_ A resposta certa é (1/3). Divida numerador e denominador de (2/6) por 2.
+
+
+---
+**Aprovado em 2026-12-21:** 12 questões entraram no banco.
+IDs definitivos: 9N1.8_q094 → 9N1.8_q094; 9N1.8_q095 → 9N1.8_q095; 9N1.8_q096 → 9N1.8_q096; 9N1.8_q097 → 9N1.8_q097; 9N1.8_q098 → 9N1.8_q098; 9N1.8_q099 → 9N1.8_q099; 9N1.8_q100 → 9N1.8_q100; 9N1.8_q101 → 9N1.8_q101; 9N1.8_q102 → 9N1.8_q102; 9N1.8_q103 → 9N1.8_q103; 9N1.8_q104 → 9N1.8_q104; 9N1.8_q105 → 9N1.8_q105

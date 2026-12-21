@@ -82,3 +82,8 @@ _Conferência da imagem:_ rótulos conferidos
 
 _Acerto:_ Correto! 40% = (40/100) = (2/5).
 _Erro:_ A resposta certa é (2/5). Simplifique (40/100) dividindo por 20.
+
+
+---
+**Aprovado em 2026-12-21:** 4 questões entraram no banco.
+IDs definitivos: 9N1.9_q101 → 9N1.9_q101; 9N1.9_q102 → 9N1.9_q102; 9N1.9_q103 → 9N1.9_q103; 9N1.9_q104 → 9N1.9_q104

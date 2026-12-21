@@ -30,3 +30,8 @@ _Conferência da imagem:_ rótulos conferidos
 _Acerto:_ Correto! B está exatamente 3 quadras à direita (Leste) de A.
 _Erro:_ A resposta certa é 3 quadras para o Leste.
 > AVISO: sem "conta": cálculo não conferido por programa
+
+
+---
+**Aprovado em 2026-12-21:** 1 questões entraram no banco.
+IDs definitivos: 9G2.1_q089 → 9G2.1_q089

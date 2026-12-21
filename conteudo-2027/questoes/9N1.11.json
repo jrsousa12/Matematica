@@ -1482,5 +1482,995 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9N1.11_q101",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A fatoração em números primos mostrada na figura corresponde a qual número natural?",
+    "imagem": {
+      "descricao": "Tabela com decomposição em fatores primos: 2³ × 3 × 5.",
+      "arquivo": "9N1.11_q101.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "60",
+      "120",
+      "90",
+      "30"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Calculou 2² × 3 × 5 = 60 em vez de 2³ × 3 × 5.",
+      "C": "Calculou 2 × 3² × 5 = 90.",
+      "D": "Multiplicou apenas 2 × 3 × 5 = 30, ignorando o expoente 3."
+    },
+    "explicacao_acerto": "Correto! 2³ × 3 × 5 = 8 × 3 × 5 = 120.",
+    "explicacao_erro": "A resposta certa é 120. Calcule 2³ = 8 e multiplique: 8 × 3 × 5 = 120.",
+    "conta": "2 × 2 × 2 × 3 × 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q102",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra a decomposição prima do número 180 = 2² × 3² × 5. Quantos divisores naturais positivos possui o número 180?",
+    "imagem": {
+      "descricao": "Decomposição em fatores primos em escada do número 180: 2, 2, 3, 3, 5.",
+      "arquivo": "9N1.11_q102.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "6",
+      "9",
+      "12",
+      "18"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Multiplicou apenas os expoentes 2 × 2 × 1 + 2 incorretamente.",
+      "B": "Multiplicou (2 + 1) × (2 + 1) = 9 e esqueceu o fator 5¹.",
+      "C": "Usou (2 + 1) × (1 + 1) × (1 + 1) = 12."
+    },
+    "explicacao_acerto": "Correto! Some 1 a cada expoente e multiplique: (2 + 1) × (2 + 1) × (1 + 1) = 3 × 3 × 2 = 18 divisores.",
+    "explicacao_erro": "A resposta certa é 18. Para achar a quantidade de divisores, some 1 a cada expoente de 2² × 3² × 5¹ e multiplique: 3 × 3 × 2 = 18.",
+    "conta": "(2 + 1) × (2 + 1) × (1 + 1)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q103",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na árvore de fatores da figura, qual número substitui o símbolo '?'? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Árvore de fatores do número 72 ramificando em 8 e 9, depois 8 em 2 e 4, e 9 em 3 e ?.",
+      "arquivo": "9N1.11_q103.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Subtraiu 9 − 3 = 6 em vez de dividir 9 ÷ 3."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Confundiu com o fator primo de 8."
+      }
+    ],
+    "explicacao_acerto": "Correto! Como 3 × ? = 9, o número que substitui '?' é 3.",
+    "explicacao_erro": "Divida 9 por 3 para completar o ramo direito da árvore: 9 ÷ 3 = 3.",
+    "conta": "9 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q104",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe a decomposição incompleta do número 84 na figura. Qual fator primo substitui o símbolo '?'? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Escada de decomposição do número 84: 84 ÷ 2 = 42, 42 ÷ 2 = 21, 21 ÷ 3 = 7, 7 ÷ ? = 1.",
+      "arquivo": "9N1.11_q104.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "7",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Repetiu o fator 3 anterior em vez de dividir 7 por 7."
+      },
+      {
+        "resposta": "1",
+        "motivo": "Confundiu o quociente final 1 com o divisor primo 7."
+      }
+    ],
+    "explicacao_acerto": "Correto! Como 7 é primo, só pode ser dividido por ele mesmo: 7 ÷ 7 = 1.",
+    "explicacao_erro": "O último divisor primo de 7 é o próprio 7, pois 7 ÷ 7 = 1.",
+    "conta": "7 ÷ 1",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q105",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Entre os quatro números mostrados nos cartões da figura, qual é um número PRIMO?",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 21, 27, 33 e 29.",
+      "arquivo": "9N1.11_q105.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "21",
+      "27",
+      "33",
+      "29"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "21 é composto, pois 21 = 3 × 7.",
+      "B": "27 é composto, pois 27 = 3³.",
+      "C": "33 é composto, pois 33 = 3 × 11."
+    },
+    "explicacao_acerto": "Correto! O número 29 só possui dois divisores naturais: 1 e 29.",
+    "explicacao_erro": "A resposta certa é 29. Os outros são múltiplos de 3 (21, 27 e 33).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q106",
+    "habilidade": "9N1.11",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "De acordo com a árvore de fatores da figura, a decomposição em fatores primos do número 24 é 2³ × 3.",
+    "imagem": {
+      "descricao": "Árvore de fatores mostrando 24 = 4 × 6, 4 = 2 × 2 e 6 = 2 × 3.",
+      "arquivo": "9N1.11_q106.svg",
+      "fonte": "gemini"
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! Na base da árvore aparecem três fatores 2 e um fator 3: 2 × 2 × 2 × 3 = 2³ × 3 = 24.",
+    "explicacao_erro": "É verdadeiro. Conte os fatores primos finais: são três números 2 e um 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q107",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela exibe a decomposição prima de dois números: A = 2² × 3 × 5 e B = 2 × 3² × 7. Qual é o MDC(A, B)?",
+    "imagem": {
+      "descricao": "Tabela comparando a decomposição prima de A (2² × 3 × 5) e B (2 × 3² × 7).",
+      "arquivo": "9N1.11_q107.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "6",
+      "12",
+      "18",
+      "36"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Usou o maior expoente de 2 (2² × 3 = 12) em vez do menor.",
+      "C": "Usou o maior expoente de 3 (2 × 3² = 18) em vez do menor.",
+      "D": "Usou o maior expoente de 2 e de 3 (2² × 3² = 36)."
+    },
+    "explicacao_acerto": "Correto! No MDC multiplicamos apenas os fatores comuns com o menor expoente: 2¹ × 3¹ = 6.",
+    "explicacao_erro": "A resposta certa é 6. Os fatores comuns são 2 e 3; com os menores expoentes temos 2 × 3 = 6.",
+    "conta": "2 × 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q108",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual número da tabela possui EXATAMENTE dois divisores naturais distintos (1 e ele mesmo)?",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 17, 15, 25 e 9.",
+      "arquivo": "9N1.11_q108.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "17",
+      "15",
+      "25",
+      "9"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "15 = 3 × 5 (composto).",
+      "C": "25 = 5 × 5 (composto).",
+      "D": "9 = 3 × 3 (composto)."
+    },
+    "explicacao_acerto": "Correto! 17 é primo: seus únicos divisores naturais são 1 e 17.",
+    "explicacao_erro": "A resposta certa é 17. Todos os demais têm divisores além de 1 e deles mesmos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q109",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe os números nos cartões da figura. Quantos deles são números PRIMOS? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 2, 4, 5 e 6.",
+      "arquivo": "9N1.11_q109.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "2",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Esqueceu que o 2 é um número primo (o único primo par)."
+      },
+      {
+        "resposta": "3",
+        "motivo": "Contou um número composto (4 ou 6) como primo."
+      }
+    ],
+    "explicacao_acerto": "Correto! Apenas 2 e 5 são primos, totalizando 2 números.",
+    "explicacao_erro": "Os números primos na figura são 2 e 5. Logo, há 2 números primos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q110",
+    "habilidade": "9N1.11",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Segundo a reta numérica destacada na figura, o número 15 é um número primo.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 20 com o número 15 destacado.",
+      "arquivo": "9N1.11_q110.svg",
+      "fonte": "gemini"
+    },
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! 15 é composto, pois é divisível por 1, 3, 5 e 15.",
+    "explicacao_erro": "É falso. Como 15 = 3 × 5, ele tem quatro divisores e portanto é composto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q111",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual número é representado pela decomposição em escada mostrada na figura?",
+    "imagem": {
+      "descricao": "Escada de decomposição com fatores primos 2, 3, 3 e 5.",
+      "arquivo": "9N1.11_q111.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "45",
+      "90",
+      "60",
+      "30"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Multiplicou 3 × 3 × 5 = 45, esquecendo o fator 2.",
+      "C": "Calculou 2 × 2 × 3 × 5 = 60.",
+      "D": "Usou apenas um fator 3 (2 × 3 × 5 = 30)."
+    },
+    "explicacao_acerto": "Correto! Multiplicando todos os fatores primos: 2 × 3 × 3 × 5 = 90.",
+    "explicacao_erro": "A resposta certa é 90. Multiplique a coluna da direita: 2 × 3 × 3 × 5 = 90.",
+    "conta": "2 × 3 × 3 × 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q112",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual dos números nos cartões da figura é múltiplo de 7?",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 24, 28, 32 e 36.",
+      "arquivo": "9N1.11_q112.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "24",
+      "28",
+      "32",
+      "36"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "24 ÷ 7 não dá divisão exata.",
+      "C": "32 ÷ 7 deixa resto 4.",
+      "D": "36 ÷ 7 deixa resto 1."
+    },
+    "explicacao_acerto": "Correto! 7 × 4 = 28, portanto 28 é múltiplo de 7.",
+    "explicacao_erro": "A resposta certa é 28. Na tabuada do 7: 7, 14, 21, 28.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q113",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra a decomposição prima de X = 2³ × 5 e Y = 2 × 3 × 5². Qual é o MMC(X, Y)?",
+    "imagem": {
+      "descricao": "Tabela mostrando X = 2³ × 5 e Y = 2 × 3 × 5².",
+      "arquivo": "9N1.11_q113.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "10",
+      "120",
+      "600",
+      "200"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "10 é o MDC(X, Y), não o MMC.",
+      "B": "Esqueceu de elevar o 5 ao quadrado (2³ × 3 × 5 = 120).",
+      "D": "Esqueceu o fator primo 3 (2³ × 5² = 200)."
+    },
+    "explicacao_acerto": "Correto! No MMC usamos todos os fatores primos com os maiores expoentes: 2³ × 3 × 5² = 8 × 3 × 25 = 600.",
+    "explicacao_erro": "A resposta certa é 600. Pegue os maiores expoentes de 2, 3 e 5: 8 × 3 × 25 = 600.",
+    "conta": "8 × 3 × 25",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q114",
+    "habilidade": "9N1.11",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "De acordo com o cartão destacado na figura, o número 1 é considerado um número primo.",
+    "imagem": {
+      "descricao": "Três cartões exibindo os números 1, 2 e 3, com o número 1 destacado.",
+      "arquivo": "9N1.11_q114.svg",
+      "fonte": "gemini"
+    },
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! O número 1 tem apenas um divisor natural (ele mesmo) e, por isso, não é primo nem composto.",
+    "explicacao_erro": "É falso. Para ser primo, um número precisa ter exatamente dois divisores naturais distintos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q115",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o único número primo PAR presente nos cartões da figura?",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 2, 4, 8 e 10.",
+      "arquivo": "9N1.11_q115.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "2",
+      "4",
+      "8",
+      "10"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "4 é divisível por 1, 2 e 4 (composto).",
+      "C": "8 é divisível por 1, 2, 4 e 8 (composto).",
+      "D": "10 é divisível por 1, 2, 5 e 10 (composto)."
+    },
+    "explicacao_acerto": "Correto! O número 2 é o único número par que tem apenas dois divisores: 1 e 2.",
+    "explicacao_erro": "A resposta certa é 2. Qualquer outro número par é divisível por 2 além de 1 e dele mesmo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q116",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na árvore de fatores do número 30 mostrada na figura, qual número primo falta na base? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Árvore de fatores de 30 ramificando em 6 e ?, e 6 ramificando em 2 e 3.",
+      "arquivo": "9N1.11_q116.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "5",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "24",
+        "motivo": "Subtraiu 30 − 6 = 24 em vez de dividir 30 ÷ 6."
+      },
+      {
+        "resposta": "6",
+        "motivo": "Repetiu o fator 6 em vez de dividir 30 por 6."
+      }
+    ],
+    "explicacao_acerto": "Correto! Como 30 ÷ 6 = 5, o fator primo que falta é 5.",
+    "explicacao_erro": "Divida 30 por 6: 30 ÷ 6 = 5.",
+    "conta": "30 ÷ 6",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q117",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual número natural corresponde à decomposição prima 2 × 5² exibida na tabela?",
+    "imagem": {
+      "descricao": "Tabela de fatores primos: fator 2 com expoente 1 e fator 5 com expoente 2.",
+      "arquivo": "9N1.11_q117.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "50",
+      "20",
+      "100",
+      "25"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Calculou 2 × 5 × 2 = 20 em vez de 2 × 25.",
+      "C": "Calculou 2² × 5² = 100.",
+      "D": "Esqueceu de multiplicar por 2."
+    },
+    "explicacao_acerto": "Correto! 5² = 25, e 2 × 25 = 50.",
+    "explicacao_erro": "A resposta certa é 50. Primeiro calcule 5² = 25, depois multiplique por 2.",
+    "conta": "2 × 5 × 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q118",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual dos números nos cartões da figura é divisor exato de 36?",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 9, 8, 7 e 5.",
+      "arquivo": "9N1.11_q118.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "9",
+      "8",
+      "7",
+      "5"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "36 ÷ 8 deixa resto 4.",
+      "C": "36 ÷ 7 deixa resto 1.",
+      "D": "36 ÷ 5 deixa resto 1."
+    },
+    "explicacao_acerto": "Correto! 36 ÷ 9 = 4, divisão exata com resto zero.",
+    "explicacao_erro": "A resposta certa é 9. Apenas 9 divide 36 sem deixar resto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q119",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual número é classificado como COMPOSTO entre os quatro cartões da figura?",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 11, 13, 18 e 19.",
+      "arquivo": "9N1.11_q119.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "11",
+      "13",
+      "18",
+      "19"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "11 é primo.",
+      "B": "13 é primo.",
+      "D": "19 é primo."
+    },
+    "explicacao_acerto": "Correto! 18 = 2 × 3², possuindo mais de dois divisores naturais.",
+    "explicacao_erro": "A resposta certa é 18. Os números 11, 13 e 19 são primos; apenas 18 é composto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q120",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra a decomposição prima de 75 = 3 × 5². Qual das afirmações abaixo é verdadeira?",
+    "imagem": {
+      "descricao": "Tabela com decomposição prima do número 75: fator 3 (expoente 1) e fator 5 (expoente 2).",
+      "arquivo": "9N1.11_q120.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "75 é divisível por 2",
+      "75 tem exatamente 6 divisores naturais",
+      "75 é um número primo",
+      "75 é divisível por 9"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O fator 2 não aparece na decomposição de 75.",
+      "C": "75 é composto, pois tem fatores 3 e 5.",
+      "D": "Para ser divisível por 9, o expoente do 3 precisaria ser pelo menos 2."
+    },
+    "explicacao_acerto": "Correto! Somando 1 a cada expoente: (1 + 1) × (2 + 1) = 2 × 3 = 6 divisores (1, 3, 5, 15, 25 e 75).",
+    "explicacao_erro": "A resposta certa é 75 tem exatamente 6 divisores naturais. Calcule (1 + 1) × (2 + 1) = 6.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q121",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Com base na tabela de decomposição do número 200 = 2³ × 5², quantos divisores naturais positivos possui 200? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Tabela com a fatoração prima de 200: 2 elevado a 3 e 5 elevado a 2.",
+      "arquivo": "9N1.11_q121.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "12",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Multiplicou os expoentes 3 × 2 diretamente sem somar 1 a cada um."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Somou os expoentes (3 + 2) em vez de aplicar a fórmula."
+      }
+    ],
+    "explicacao_acerto": "Correto! (3 + 1) × (2 + 1) = 4 × 3 = 12 divisores naturais.",
+    "explicacao_erro": "Some 1 a cada expoente e multiplique: (3 + 1) × (2 + 1) = 12.",
+    "conta": "(3 + 1) × (2 + 1)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q122",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na árvore de fatores do número 20 da figura, qual número completa o ramo indicado por '?'? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Árvore de fatores de 20 ramificando em 4 e 5, e 4 em 2 e ?.",
+      "arquivo": "9N1.11_q122.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "2",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Repetiu o 4 sem dividi-lo por 2."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Confundiu com o outro ramo da árvore."
+      }
+    ],
+    "explicacao_acerto": "Correto! Como 4 = 2 × 2, o número que falta é 2.",
+    "explicacao_erro": "Divida 4 por 2: 4 ÷ 2 = 2.",
+    "conta": "4 ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q123",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na escada de decomposição do número 42 mostrada na figura, qual é a forma fatorada correta de 42?",
+    "imagem": {
+      "descricao": "Escada de decomposição de 42 pelos fatores primos 2, 3 e 7.",
+      "arquivo": "9N1.11_q123.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "2² × 3 × 7",
+      "2 × 3² × 7",
+      "2 × 3 × 7",
+      "6 × 7"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "2² × 3 × 7 = 84, o dobro de 42.",
+      "B": "2 × 3² × 7 = 126, o triplo de 42.",
+      "D": "6 não é um número primo (deve ser escrito como 2 × 3)."
+    },
+    "explicacao_acerto": "Correto! 2 × 3 × 7 = 42, e todos os fatores são primos.",
+    "explicacao_erro": "A resposta certa é 2 × 3 × 7. Multiplique apenas os fatores primos da coluna direita.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q124",
+    "habilidade": "9N1.11",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Pelos valores marcados na reta numérica da figura, o número 12 é múltiplo tanto de 3 quanto de 4.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 16 destacando o número 12.",
+      "arquivo": "9N1.11_q124.svg",
+      "fonte": "gemini"
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! 12 = 3 × 4, portanto 12 é divisível por 3 e por 4.",
+    "explicacao_erro": "É verdadeiro. Como 12 ÷ 3 = 4 e 12 ÷ 4 = 3, 12 é múltiplo de ambos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q125",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quantos fatores primos distintos aparecem na decomposição em escada da figura? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Escada de decomposição do número 36 com fatores primos 2, 2, 3 e 3.",
+      "arquivo": "9N1.11_q125.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "2",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Contou fatores repetidos em vez de apenas os distintos (2 e 3)."
+      }
+    ],
+    "explicacao_acerto": "Correto! Apenas os primos 2 e 3 aparecem na fatoração, logo são 2 fatores primos distintos.",
+    "explicacao_erro": "Embora haja 4 divisões, os únicos primos diferentes usados são 2 e 3 (total: 2).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q126",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Entre os números mostrados nos cartões da figura, qual é divisível simultaneamente por 2 e por 5?",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 15, 22, 40 e 35.",
+      "arquivo": "9N1.11_q126.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "15",
+      "22",
+      "40",
+      "35"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "15 é divisível por 5, mas não por 2 (é ímpar).",
+      "B": "22 é divisível por 2, mas não por 5.",
+      "D": "35 é divisível por 5, mas não por 2 (é ímpar)."
+    },
+    "explicacao_acerto": "Correto! Para ser divisível por 2 e 5 ao mesmo tempo, o número precisa terminar em 0: apenas 40.",
+    "explicacao_erro": "A resposta certa é 40. Somente números terminados em 0 são múltiplos de 2 e de 5.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q127",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual número primo aparece na tabela como divisor de 49?",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 3, 5, 7 e 11.",
+      "arquivo": "9N1.11_q127.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "3",
+      "5",
+      "7",
+      "11"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "49 ÷ 3 deixa resto 1.",
+      "B": "49 ÷ 5 deixa resto 4.",
+      "D": "49 ÷ 11 deixa resto 5."
+    },
+    "explicacao_acerto": "Correto! 49 = 7 × 7 = 7², então o primo divisor é 7.",
+    "explicacao_erro": "A resposta certa é 7. Como 7 × 7 = 49, 7 divide 49 exatamente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q128",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra N = 2 × 3² × 5. Qual é o MENOR número natural positivo pelo qual devemos multiplicar N para obter um quadrado perfeito?",
+    "imagem": {
+      "descricao": "Tabela com a fatoração prima de N: 2 elevado a 1, 3 elevado a 2 e 5 elevado a 1.",
+      "arquivo": "9N1.11_q128.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "6",
+      "10",
+      "15",
+      "30"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O fator 3 já está com expoente par (2), não precisa multiplicar por 3.",
+      "C": "Falta um fator 2, não um fator 3.",
+      "D": "Multiplicou por 3 desnecessariamente."
+    },
+    "explicacao_acerto": "Correto! Para todos os expoentes ficarem pares, precisamos de mais um 2 e mais um 5: 2 × 5 = 10 (N × 10 = 900 = 30²).",
+    "explicacao_erro": "A resposta certa é 10. Os fatores com expoente ímpar são 2 e 5; multiplicando por 2 × 5 = 10, todos ficam pares.",
+    "conta": "2 × 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q129",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual cartão da figura apresenta um número primo?",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 12, 14, 16 e 23.",
+      "arquivo": "9N1.11_q129.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "12",
+      "14",
+      "16",
+      "23"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "12 é par e composto.",
+      "B": "14 = 2 × 7 (composto).",
+      "C": "16 = 2⁴ (composto)."
+    },
+    "explicacao_acerto": "Correto! 23 só é divisível por 1 e por 23.",
+    "explicacao_erro": "A resposta certa é 23. Os números 12, 14 e 16 são pares maiores que 2, portanto compostos.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q130",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual dos números nos cartões da figura NÃO é divisor de 20?",
+    "imagem": {
+      "descricao": "Quatro cartões com os números 2, 4, 5 e 6.",
+      "arquivo": "9N1.11_q130.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "20 ÷ 2 = 10 (é divisor).",
+      "B": "20 ÷ 4 = 5 (é divisor).",
+      "C": "20 ÷ 5 = 4 (é divisor)."
+    },
+    "explicacao_acerto": "Correto! 20 ÷ 6 = 3 com resto 2, logo 6 não divide 20 exatamente.",
+    "explicacao_erro": "A resposta certa é 6. Teste dividir 20 por cada cartão: apenas 6 deixa resto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q131",
+    "habilidade": "9N1.11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual número corresponde à fatoração prima exibida na tabela (2² × 3 × 7)?",
+    "imagem": {
+      "descricao": "Tabela de fatores primos: 2 elevado a 2, 3 elevado a 1 e 7 elevado a 1.",
+      "arquivo": "9N1.11_q131.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "42",
+      "56",
+      "28",
+      "84"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Esqueceu o expoente 2 em 2 (calculou 2 × 3 × 7 = 42).",
+      "B": "Calculou 2³ × 7 = 56, esquecendo o fator 3.",
+      "C": "Esqueceu o fator 3 (calculou 2² × 7 = 28)."
+    },
+    "explicacao_acerto": "Correto! 2² × 3 × 7 = 4 × 3 × 7 = 84.",
+    "explicacao_erro": "A resposta certa é 84. Multiplique 4 × 3 × 7 = 84.",
+    "conta": "4 × 3 × 7",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.11_q132",
+    "habilidade": "9N1.11",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é a soma dos dois maiores fatores primos que aparecem na escada de decomposição do número 70 mostrada na figura? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Escada de decomposição do número 70 pelos fatores primos 2, 5 e 7.",
+      "arquivo": "9N1.11_q132.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "12",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "Somou todos os fatores primos (2 + 5 + 7) em vez dos dois maiores."
+      },
+      {
+        "resposta": "35",
+        "motivo": "Multiplicou 5 × 7 em vez de somar 5 + 7."
+      }
+    ],
+    "explicacao_acerto": "Correto! Os fatores primos são 2, 5 e 7. Os dois maiores são 5 e 7: 5 + 7 = 12.",
+    "explicacao_erro": "Some os dois maiores fatores primos da coluna direita: 5 + 7 = 12.",
+    "conta": "5 + 7",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

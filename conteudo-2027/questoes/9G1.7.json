@@ -1706,5 +1706,38 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G1.7_q089",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Os dois quadrados mostrados na figura são semelhantes. Qual é a razão de semelhança do maior para o menor?",
+    "imagem": {
+      "descricao": "Dois quadrados semelhantes: menor com lado 3 cm e maior com lado 9 cm.",
+      "arquivo": "9G1.7_q089.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "3",
+      "6",
+      "9",
+      "2"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Subtraiu 9 − 3 em vez de dividir 9 ÷ 3.",
+      "C": "Informou o lado do quadrado maior.",
+      "D": "Divisão incorreta."
+    },
+    "explicacao_acerto": "Correto! A razão é 9 ÷ 3 = 3.",
+    "explicacao_erro": "A resposta certa é 3. Divida o lado correspondente do maior pelo menor: 9 ÷ 3 = 3.",
+    "conta": "9 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

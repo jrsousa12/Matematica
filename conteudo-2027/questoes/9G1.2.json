@@ -1533,5 +1533,38 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G1.2_q089",
+    "habilidade": "9G1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quantas faces possui a pirâmide de base quadrada mostrada na figura?",
+    "imagem": {
+      "descricao": "Pirâmide de base quadrada com 4 faces laterais triangulares e 1 base quadrada.",
+      "arquivo": "9G1.2_q089.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "5",
+      "4",
+      "6",
+      "8"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de contar a base quadrada.",
+      "C": "6 faces tem um cubo ou prisma quadrangular.",
+      "D": "8 é o número de arestas da pirâmide quadrangular."
+    },
+    "explicacao_acerto": "Correto! São 4 faces triangulares laterais + 1 base quadrada = 5 faces.",
+    "explicacao_erro": "A resposta certa é 5. Some a base (1) com as 4 faces laterais.",
+    "conta": "4 + 1",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

@@ -30,3 +30,8 @@ _Conferência da imagem:_ rótulos conferidos
 _Acerto:_ Correto! A coordenada x aumentou de 1 para 4 (+3) mantendo y = 2.
 _Erro:_ A resposta certa é Translação de 3 unidades para a direita.
 > AVISO: sem "conta": cálculo não conferido por programa
+
+
+---
+**Aprovado em 2026-12-21:** 1 questões entraram no banco.
+IDs definitivos: 9G1.1_q089 → 9G1.1_q089

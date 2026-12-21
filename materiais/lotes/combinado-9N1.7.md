@@ -82,3 +82,8 @@ _Conferência da imagem:_ rótulos conferidos
 
 _Acerto:_ Correto! Há 3 partes pintadas de um total de 7: (3/7).
 _Erro:_ A resposta certa é (3/7).
+
+
+---
+**Aprovado em 2026-12-21:** 4 questões entraram no banco.
+IDs definitivos: 9N1.7_q098 → 9N1.7_q098; 9N1.7_q099 → 9N1.7_q099; 9N1.7_q100 → 9N1.7_q100; 9N1.7_q101 → 9N1.7_q101

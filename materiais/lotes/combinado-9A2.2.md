@@ -48,3 +48,8 @@ _Conferência da imagem:_ rótulos conferidos
 
 _Acerto:_ Correto! 4² − 5 = 16 − 5 = 11.
 _Erro:_ A resposta certa é 11. Calcule 4² = 16 e subtraia 5.
+
+
+---
+**Aprovado em 2026-12-21:** 2 questões entraram no banco.
+IDs definitivos: 9A2.2_q084 → 9A2.2_q084; 9A2.2_q085 → 9A2.2_q085

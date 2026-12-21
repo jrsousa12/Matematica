@@ -1762,5 +1762,37 @@
         ]
       }
     }
+  },
+  {
+    "id": "9A2.3_q085",
+    "habilidade": "9A2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A tabela apresenta duas equações que formam um sistema do 1º grau. Qual par (x, y) é solução desse sistema?",
+    "imagem": {
+      "descricao": "Tabela com duas equações: x + y = 8 e x − y = 2.",
+      "arquivo": "9A2.3_q085.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "(5, 3)",
+      "(3, 5)",
+      "(4, 4)",
+      "(6, 2)"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "3 − 5 = −2, e não 2.",
+      "C": "4 − 4 = 0, e não 2.",
+      "D": "6 − 2 = 4, e não 2."
+    },
+    "explicacao_acerto": "Correto! 5 + 3 = 8 e 5 − 3 = 2.",
+    "explicacao_erro": "A resposta certa é (5, 3). Somando as equações: 2x = 10 → x = 5 e y = 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

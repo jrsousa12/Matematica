@@ -1851,5 +1851,37 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9G2.1_q089",
+    "habilidade": "9G2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na malha da figura, qual deslocamento leva o ponto A ao ponto B?",
+    "imagem": {
+      "descricao": "Malha quadriculada mostrando o trajeto de A para B com 3 quadras para Leste.",
+      "arquivo": "9G2.1_q089.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "3 quadras para o Leste",
+      "3 quadras para o Oeste",
+      "3 quadras para o Norte",
+      "3 quadras para o Sul"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Oeste é para a esquerda.",
+      "C": "Norte é para cima.",
+      "D": "Sul é para baixo."
+    },
+    "explicacao_acerto": "Correto! B está exatamente 3 quadras à direita (Leste) de A.",
+    "explicacao_erro": "A resposta certa é 3 quadras para o Leste.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

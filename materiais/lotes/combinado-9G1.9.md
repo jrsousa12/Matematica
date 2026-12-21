@@ -65,3 +65,8 @@ _Conferência da imagem:_ rótulos conferidos
 _Acerto:_ Correto! Retas que se cruzam em ângulo de 90° são perpendiculares.
 _Erro:_ A resposta certa é Perpendiculares.
 > AVISO: sem "conta": cálculo não conferido por programa
+
+
+---
+**Aprovado em 2026-12-21:** 3 questões entraram no banco.
+IDs definitivos: 9G1.9_q089 → 9G1.9_q089; 9G1.9_q090 → 9G1.9_q090; 9G1.9_q091 → 9G1.9_q091
