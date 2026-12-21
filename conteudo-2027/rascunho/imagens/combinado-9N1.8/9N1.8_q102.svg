@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Malha de 5 por 2 com 5 quadrados pintados e hachurados">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <defs><pattern id="g52" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#2a52be" stroke-width="2"/></pattern></defs>
+  <rect x="85.0" y="104.0" width="46" height="46" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="85.0" y="104.0" width="46" height="46" fill="url(#g52)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="131.0" y="104.0" width="46" height="46" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="131.0" y="104.0" width="46" height="46" fill="url(#g52)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="177.0" y="104.0" width="46" height="46" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="177.0" y="104.0" width="46" height="46" fill="url(#g52)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="223.0" y="104.0" width="46" height="46" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="223.0" y="104.0" width="46" height="46" fill="url(#g52)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="269.0" y="104.0" width="46" height="46" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="269.0" y="104.0" width="46" height="46" fill="url(#g52)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="85.0" y="150.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="131.0" y="150.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="177.0" y="150.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="223.0" y="150.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="269.0" y="150.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="85.0" y="104.0" width="230" height="92" fill="none" stroke="#1a1f36" stroke-width="3"/>
+</svg>

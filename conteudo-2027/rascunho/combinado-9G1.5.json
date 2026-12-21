@@ -1,0 +1,35 @@
+[
+  {
+    "id": "9G1.5_q089",
+    "habilidade": "9G1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a medida do ângulo x no triângulo da figura?",
+    "imagem": {
+      "descricao": "Triângulo com ângulos internos medindo 50°, 70° e x.",
+      "arquivo": "9G1.5_q089.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "60°",
+      "50°",
+      "70°",
+      "80°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "50° + 70° + 50° = 170°, menor que 180°.",
+      "C": "50° + 70° + 70° = 190°.",
+      "D": "50° + 70° + 80° = 200°."
+    },
+    "explicacao_acerto": "Correto! x = 180° − (50° + 70°) = 60°.",
+    "explicacao_erro": "A resposta certa é 60°. Subtraia 120° de 180°.",
+    "conta": "180 - (50 + 70)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

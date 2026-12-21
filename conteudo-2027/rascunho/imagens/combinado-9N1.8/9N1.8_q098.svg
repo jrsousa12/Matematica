@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Reta numérica entre 0 e 1 dividida em 6 partes iguais com ponto P na terceira marca">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="25" y1="150" x2="375" y2="150" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="375,144 387,150 375,156" fill="#1a1f36"/>
+  <line x1="45.0" y1="136" x2="45.0" y2="164" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="96.7" y1="142" x2="96.7" y2="158" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="148.3" y1="142" x2="148.3" y2="158" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="200.0" y1="142" x2="200.0" y2="158" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="251.7" y1="142" x2="251.7" y2="158" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="303.3" y1="142" x2="303.3" y2="158" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="355.0" y1="136" x2="355.0" y2="164" stroke="#1a1f36" stroke-width="3"/>
+  <text x="45" y="190" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">0</text>
+  <text x="355" y="190" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">1</text>
+  <circle cx="200.0" cy="150" r="8" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200.0" y="122" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2a52be">P</text>
+</svg>

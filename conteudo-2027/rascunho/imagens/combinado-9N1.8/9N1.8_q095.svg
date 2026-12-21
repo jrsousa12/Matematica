@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Malha de 4 por 3 com 4 quadrados pintados e hachurados">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <defs><pattern id="g43" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#2a52be" stroke-width="2"/></pattern></defs>
+  <rect x="108.0" y="81.0" width="46" height="46" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="108.0" y="81.0" width="46" height="46" fill="url(#g43)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="154.0" y="81.0" width="46" height="46" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="154.0" y="81.0" width="46" height="46" fill="url(#g43)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="200.0" y="81.0" width="46" height="46" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="200.0" y="81.0" width="46" height="46" fill="url(#g43)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="246.0" y="81.0" width="46" height="46" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="246.0" y="81.0" width="46" height="46" fill="url(#g43)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="108.0" y="127.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="154.0" y="127.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="200.0" y="127.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="246.0" y="127.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="108.0" y="173.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="154.0" y="173.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="200.0" y="173.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="246.0" y="173.0" width="46" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="108.0" y="81.0" width="184" height="138" fill="none" stroke="#1a1f36" stroke-width="3"/>
+</svg>

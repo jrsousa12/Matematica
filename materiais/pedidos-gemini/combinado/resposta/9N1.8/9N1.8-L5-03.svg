@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Círculo dividido em 6 fatias iguais com 4 fatias pintadas">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <circle cx="200" cy="150" r="100" fill="#ffffff" stroke="#1a1f36" stroke-width="3"/>
+  <path d="M 200 150 L 200.0 50.0 A 100 100 0 0 1 286.6 100.0 Z" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 286.6 100.0 A 100 100 0 0 1 286.6 200.0 Z" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 286.6 200.0 A 100 100 0 0 1 200.0 250.0 Z" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 200.0 250.0 A 100 100 0 0 1 113.4 200.0 Z" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 113.4 200.0 A 100 100 0 0 1 113.4 100.0 Z" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 113.4 100.0 A 100 100 0 0 1 200.0 50.0 Z" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <circle cx="200" cy="150" r="100" fill="none" stroke="#1a1f36" stroke-width="3"/>
+</svg>

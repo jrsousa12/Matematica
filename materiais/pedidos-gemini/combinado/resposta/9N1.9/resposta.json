@@ -1,0 +1,102 @@
+[
+  {
+    "codigo": "9N1.9-L5-01",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Converta a parte pintada da barra mostrada na figura para a forma decimal.",
+    "imagem": {
+      "descricao": "Barra dividida em 4 partes iguais com 1 parte pintada e hachurada."
+    },
+    "resposta": "0,25",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "0,75",
+        "motivo": "Informou a parte em branco em vez da pintada."
+      },
+      {
+        "resposta": "0,14",
+        "motivo": "Juntou 1 e 4 após a vírgula."
+      }
+    ],
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>1</span><span>4</span></span> = 1 ÷ 4 = 0,25.",
+    "explicacao_erro": "Divida 1 por 4 para obter 0,25.",
+    "conta": "1 ÷ 4"
+  },
+  {
+    "codigo": "9N1.9-L5-02",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual porcentagem corresponde à parte pintada da malha da figura?",
+    "imagem": {
+      "descricao": "Malha de 5 colunas por 2 linhas (10 quadrados) com 7 quadrados pintados."
+    },
+    "alternativas": [
+      "70%",
+      "30%",
+      "7%",
+      "0,7%"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "30% é a parte em branco.",
+      "C": "Esqueceu de multiplicar 0,7 por 100.",
+      "D": "Colocou % em cima do valor decimal sem converter."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>7</span><span>10</span></span> = 0,7 = 70%.",
+    "explicacao_erro": "A resposta certa é 70%. Divida 7 por 10 (0,7) e multiplique por 100.",
+    "conta": "7 ÷ 10 × 100"
+  },
+  {
+    "codigo": "9N1.9-L5-03",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica entre 0 e 1 dividida em 5 partes iguais, qual número decimal corresponde ao ponto M?",
+    "imagem": {
+      "descricao": "Reta numérica entre 0 e 1 dividida em 5 partes iguais com o ponto M na segunda marca."
+    },
+    "alternativas": [
+      "0,2",
+      "0,4",
+      "0,5",
+      "0,6"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "0,2 fica na 1ª marca.",
+      "C": "0,5 fica exatamente na metade.",
+      "D": "0,6 fica na 3ª marca."
+    },
+    "explicacao_acerto": "Correto! Cada divisão vale 0,2; na 2ª marca temos 2 × 0,2 = 0,4.",
+    "explicacao_erro": "A resposta certa é 0,4. M está em 2 ÷ 5 = 0,4.",
+    "conta": "2 ÷ 5"
+  },
+  {
+    "codigo": "9N1.9-L5-04",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra um desconto promocional. Qual fração irredutível corresponde a esse desconto?",
+    "imagem": {
+      "descricao": "Tabela exibindo um desconto de 40%."
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>100</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>2</span><span>5</span></span>",
+      "<span class=\"frac\"><span>5</span><span>2</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "4% é que vale 4/100.",
+      "B": "1/4 equivale a 25%, não 40%.",
+      "D": "Inverteu numerador e denominador."
+    },
+    "explicacao_acerto": "Correto! 40% = <span class=\"frac\"><span>40</span><span>100</span></span> = <span class=\"frac\"><span>2</span><span>5</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>2</span><span>5</span></span>. Simplifique <span class=\"frac\"><span>40</span><span>100</span></span> dividindo por 20.",
+    "conta": "40/100"
+  }
+]

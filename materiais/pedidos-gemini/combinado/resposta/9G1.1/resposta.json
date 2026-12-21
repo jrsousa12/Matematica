@@ -1,0 +1,26 @@
+[
+  {
+    "codigo": "9G1.1-L5-01",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, qual transformação leva o ponto A(1, 2) ao ponto B(4, 2)?",
+    "imagem": {
+      "descricao": "Plano cartesiano com o ponto A(1, 2) deslocado 3 unidades para a direita até B(4, 2)."
+    },
+    "alternativas": [
+      "Translação de 3 unidades para a direita",
+      "Reflexão no eixo x",
+      "Reflexão no eixo y",
+      "Rotação de 180°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Reflexão no eixo x levaria A para (1, −2).",
+      "C": "Reflexão no eixo y levaria A para (−1, 2).",
+      "D": "Rotação de 180° levaria A para (−1, −2)."
+    },
+    "explicacao_acerto": "Correto! A coordenada x aumentou de 1 para 4 (+3) mantendo y = 2.",
+    "explicacao_erro": "A resposta certa é Translação de 3 unidades para a direita."
+  }
+]

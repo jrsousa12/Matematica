@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Círculo dividido em 8 fatias iguais com 5 pintadas">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <circle cx="200" cy="150" r="100" fill="#ffffff" stroke="#1a1f36" stroke-width="3"/>
+  <path d="M 200 150 L 200.0 50.0 A 100 100 0 0 1 270.7 79.3 Z" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 270.7 79.3 A 100 100 0 0 1 300.0 150.0 Z" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 300.0 150.0 A 100 100 0 0 1 270.7 220.7 Z" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 270.7 220.7 A 100 100 0 0 1 200.0 250.0 Z" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 200.0 250.0 A 100 100 0 0 1 129.3 220.7 Z" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 129.3 220.7 A 100 100 0 0 1 100.0 150.0 Z" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 100.0 150.0 A 100 100 0 0 1 129.3 79.3 Z" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <path d="M 200 150 L 129.3 79.3 A 100 100 0 0 1 200.0 50.0 Z" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <circle cx="200" cy="150" r="100" fill="none" stroke="#1a1f36" stroke-width="3"/>
+</svg>

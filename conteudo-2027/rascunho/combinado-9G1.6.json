@@ -1,0 +1,34 @@
+[
+  {
+    "id": "9G1.6_q089",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual classificação corresponde ao triângulo da figura, que tem um ângulo reto e dois lados de 5 cm?",
+    "imagem": {
+      "descricao": "Triângulo retângulo isósceles com dois catetos medindo 5 cm.",
+      "arquivo": "9G1.6_q089.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Retângulo e isósceles",
+      "Retângulo e escaleno",
+      "Acutângulo e equilátero",
+      "Obtusângulo e isósceles"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Dois lados são iguais (5 cm), então é isósceles.",
+      "C": "Possui um ângulo reto (90°).",
+      "D": "Não possui ângulo maior que 90°."
+    },
+    "explicacao_acerto": "Correto! Tem um ângulo de 90° (retângulo) e dois lados congruentes (isósceles).",
+    "explicacao_erro": "A resposta certa é Retângulo e isósceles.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

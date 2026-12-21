@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tabela exibindo desconto de 40 por cento">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <rect x="35" y="104.0" width="330" height="46" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <rect x="35" y="150.0" width="330" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="200.0" y1="104.0" x2="200.0" y2="196.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="117.5" y="133.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">Item</text>
+  <text x="282.5" y="133.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">Desconto</text>
+  <text x="117.5" y="179.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="normal" fill="#1a1f36">Camiseta</text>
+  <text x="282.5" y="179.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">40%</text>
+</svg>
