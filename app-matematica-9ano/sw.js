@@ -176,6 +176,7 @@ const ARQUIVOS = [
   'js/figuras/moldes-retas.js',
   'js/figuras/moldes-semelhanca.js',
   'js/figuras/moldes-solidos.js',
+  'js/figuras/moldes-sorteio.js',
   'js/figuras/moldes-tabela.js',
   'js/figuras/pecas.js',
   'js/figuras/regras.js',

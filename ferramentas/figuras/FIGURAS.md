@@ -1,6 +1,6 @@
 # Catálogo de figuras (gerado por `node ferramentas/figuras/figura.mjs catalogo`: não editar)
 
-27 moldes. Achar um molde: `node ferramentas/figuras/figura.mjs buscar <palavra>`. Ver o desenho: `figura.mjs ver <molde>`. Como usar e como criar um molde novo: `ferramentas/figuras/LEIA.md`.
+28 moldes. Achar um molde: `node ferramentas/figuras/figura.mjs buscar <palavra>`. Ver o desenho: `figura.mjs ver <molde>`. Como usar e como criar um molde novo: `ferramentas/figuras/LEIA.md`.
 
 ## Números
 
@@ -99,6 +99,21 @@ Pictograma: cada símbolo vale uma quantidade (legenda); meio símbolo vale a me
 - `titulo`: opcional
 
 Exemplo: `{"molde":"pictograma","dados":{"titulo":"Garrafas recolhidas","valorIcone":10,"itens":[{"rotulo":"Segunda","quantidade":30},{"rotulo":"Terça","quantidade":45},{"rotulo":"Quarta","quantidade":20}]}}`
+
+## Probabilidade: sorteio
+
+### `sorteio` (9E2.4; usado 0x; impressão 4b18ede8)
+
+Sorteio para probabilidade: urna com bolas coloridas, roleta de partes iguais, as faces de um dado ou as faces de uma moeda.
+
+- `objeto`: urna, roleta, dado ou moeda
+- `bolas`: urna: lista de { cor, quantidade } (até 20 bolas)
+- `recipiente`: urna: opcional, urna, caixa, saco ou sacola (só no texto falado)
+- `setores`: roleta: lista de cores, uma por parte igual (2 a 12; "cinza" = parte sem cor citada)
+- `numeros`: roleta: opcional, true numera as partes de 1 em diante
+- `quantidade`: dado (1 ou 2) ou moeda (1 a 3): opcional, padrão 1
+
+Exemplo: `{"molde":"sorteio","dados":{"objeto":"urna","bolas":[{"cor":"vermelha","quantidade":3},{"cor":"azul","quantidade":2},{"cor":"branca","quantidade":5}]}}`
 
 ## Geometria: figuras planas
 
