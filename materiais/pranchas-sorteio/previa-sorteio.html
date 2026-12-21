@@ -1,0 +1,142 @@
+<title>Molde sorteio, prévia</title>
+<meta name="claude:search" content="Prévia do molde de figura sorteio para questões de probabilidade do 9º ano: urna com bolas coloridas, roleta com setores, dado e moeda, desenhados em cartões de questão no tema claro e escuro. O professor compara opções de acessibilidade das cores e escolhe como cada figura será usada.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600&family=Lilita+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#14245a,#0b1233);--ceu2:light-dark(#2b4aa6,#18265e);--ink:#f3f6ff;--folha:#fffdf7;--tinta:#1d2440;--borda:#1d2440;--amarelo:#ffd23f;--suave:#c9d4ff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(180deg,var(--ceu2),var(--bg) 420px);background-color:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:'Lilita One',Lexend,sans-serif;font-weight:400;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:clamp(24px,4vw,32px);margin-top:.6em}h3{font-size:20px}
+p{max-width:68ch}.mut{color:var(--suave)}
+.barra{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+button{font:inherit;font-family:'Lilita One',sans-serif;font-size:17px;min-height:44px;padding:8px 16px;border:3px solid var(--borda);border-radius:14px;background:#fff;color:var(--tinta);box-shadow:0 4px 0 var(--borda);cursor:pointer}
+button[aria-pressed=true]{background:var(--amarelo)}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:22px;margin-top:18px}
+.cartao{background:var(--folha);color:var(--tinta);border:3px solid var(--borda);border-radius:20px;box-shadow:0 5px 0 var(--borda);padding:18px;display:flex;flex-direction:column;gap:10px}
+.escuro .cartao{background:#1a202d;color:#e9edf8;border-color:#0a0e18;box-shadow:0 5px 0 #05070d}
+.etq{font-size:13px;font-weight:600;letter-spacing:.01em;color:#5a6488}.escuro .etq{color:#a9b3d6}
+.enun{font-size:16px;margin:0}
+.antes{font-size:13.5px;color:#6b7393;border-left:3px solid #d5dbef;padding-left:10px;margin:0}.escuro .antes{color:#9aa3c4;border-color:#333c50}
+.fig{display:flex;justify-content:center}.fig svg{max-width:100%;height:auto}
+.alts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.alts span{border:2px solid currentColor;border-radius:12px;padding:6px 10px;font-size:15px;opacity:.85}
+.dec{display:grid;gap:16px;margin-top:14px}
+.d{background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.18);border-radius:18px;padding:16px 18px}
+.d ol{margin:.3em 0 0;padding-left:1.4em}.d li{margin:.25em 0}
+.rec{background:var(--amarelo);color:var(--tinta);border-radius:8px;padding:1px 7px;font-size:13px;font-weight:600;white-space:nowrap}
+.nota{font-size:14px;color:var(--suave)}
+</style>
+
+<div class="band">
+  <h1>Molde novo de figura: sorteio</h1>
+  <p>Para a <strong>9E2.4</strong> (probabilidade). As 69 questões estão sem figura: 14 de urna ou caixa, 10 de roleta, 16 de dado e 7 de moeda. A figura passa a mostrar os dados, e o aluno conta. Abaixo, quatro questões reais como ficariam no app.</p>
+  <div class="barra" role="group" aria-label="Opções de visualização">
+    <button id="bt-claro" aria-pressed="true">Tema claro</button>
+    <button id="bt-escuro" aria-pressed="false">Tema escuro</button>
+    <button id="bt-tex" aria-pressed="true">Cores com textura</button>
+    <button id="bt-cubo" aria-pressed="false">Dado em 3D</button>
+  </div>
+  <p class="nota">Os botões trocam o tema, a textura das cores (decisão 1) e o desenho do dado (decisão 3).</p>
+  <div id="cartoes" class="grade"></div>
+</div>
+
+<div class="band">
+  <h2>O que você decide</h2>
+  <div class="dec">
+    <div class="d"><h3>1. Cores para quem não distingue vermelho e verde</h3>
+      <ol type="A"><li>Cor + textura própria (azul listrada, verde com bolinhas, amarela quadriculada; vermelha, branca e preta lisas) e legenda com o nome. <span class="rec">recomendo</span></li>
+      <li>Só a cor, com legenda com o nome.</li></ol>
+      <p class="nota">As cores são fixas (a bola vermelha é vermelha nos dois temas) e toda bola tem contorno, para a branca aparecer no claro e a preta no escuro.</p></div>
+    <div class="d"><h3>2. Onde ficam os números</h3>
+      <ol type="A"><li>Na figura: o texto diz "A urna da figura tem bolas vermelhas e azuis", e o aluno conta. Vale até 20 bolas e 12 setores; acima disso, os números ficam no texto. <span class="rec">recomendo</span></li>
+      <li>No texto e na figura: a figura só ilustra.</li></ol></div>
+    <div class="d"><h3>3. Dado</h3>
+      <ol type="A"><li>As seis faces lado a lado: o aluno vê o espaço amostral (1 a 6) e conta as faces que servem. <span class="rec">recomendo</span></li>
+      <li>Dado em 3D (três faces à mostra): só ilustração.</li></ol>
+      <p class="nota">Questões com dois dados ou moedas: o desenho dos objetos, sem a tabela 6 × 6 nem a lista dos resultados (seria dar a resposta). Fáceis só ganham figura quando dependem dela.</p></div>
+    <div class="d"><h3>4. Moeda</h3>
+      <ol type="A"><li>As duas faces: cara (rosto de perfil) e coroa (o valor "1 real"). <span class="rec">recomendo</span></li>
+      <li>Só a moeda, sem mostrar as faces.</li></ol></div>
+  </div>
+  <p class="nota">Ficam fora deste molde: rifa, turma e combinações de roupas (essas pedem uma árvore de possibilidades, que seria outro molde). Responda, por exemplo, "aprovado" (vale tudo o recomendado) ou "1B, o resto A".</p>
+</div>
+
+<script>
+{
+const COR={vermelha:'#d93a2b',azul:'#2f63d6',verde:'#24944a',amarela:'#f3c21b',branca:'#ffffff',preta:'#26262b',cinza:'#c9ced9'};
+const TEX={azul:'listras',verde:'bolinhas',amarela:'xadrez'};
+let tex=true,cubo=false,escuro=false,uid=0;
+const tra=()=>escuro?'#e9edf8':'#1d2440';
+function defs(p){return `<defs>
+<pattern id="${p}listras" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2.6" height="6" fill="rgba(255,255,255,.6)"/></pattern>
+<pattern id="${p}bolinhas" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="rgba(255,255,255,.7)"/></pattern>
+<pattern id="${p}xadrez" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="rgba(0,0,0,.28)"/><rect x="3" y="3" width="3" height="3" fill="rgba(0,0,0,.28)"/></pattern></defs>`}
+function bola(p,x,y,r,c){let s=`<circle cx="${x}" cy="${y}" r="${r}" fill="${COR[c]}" stroke="${tra()}" stroke-width="1.6"/>`;
+  if(tex&&TEX[c])s+=`<circle cx="${x}" cy="${y}" r="${r-1}" fill="url(#${p}${TEX[c]})"/>`;
+  return s+`<circle cx="${x-r*.35}" cy="${y-r*.38}" r="${r*.22}" fill="rgba(255,255,255,.55)"/>`}
+function legenda(p,cores,y,W){const w=cores.map(c=>c.length*8+34),linhas=[[]];let acc=0;
+  cores.forEach((c,i)=>{if(acc+w[i]>W-16&&linhas.at(-1).length){linhas.push([]);acc=0}linhas.at(-1).push(i);acc+=w[i]+14});let s='';
+  linhas.forEach((L,j)=>{const tot=L.reduce((a,i)=>a+w[i]+14,-14);let x=(W-tot)/2;L.forEach(i=>{const c=cores[i];
+    s+=bola(p,x+9,y+j*24,8,c)+`<text x="${x+24}" y="${y+j*24+5}" font-size="14" fill="${tra()}">${c}</text>`;x+=w[i]+14})});return s}
+function mistura(lista){const a=[];lista.forEach(([c,n])=>{for(let i=0;i<n;i++)a.push(c)});let s=7;for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=s%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+function urna(lista){const p='u'+(uid++)+'_',a=mistura(lista),n=a.length,col=Math.min(6,Math.ceil(Math.sqrt(n*1.7))),lin=Math.ceil(n/col),r=14,d=31,
+  W=Math.max(280,col*d+90),cx=W/2,topo=34,alt=lin*d+40,base=topo+alt;let s=defs(p);
+  s+=`<path d="M${cx-col*d/2-22} ${topo} L${cx-col*d/2-22} ${base-18} Q${cx-col*d/2-22} ${base} ${cx-col*d/2} ${base} L${cx+col*d/2} ${base} Q${cx+col*d/2+22} ${base} ${cx+col*d/2+22} ${base-18} L${cx+col*d/2+22} ${topo}" fill="${escuro?'rgba(143,170,255,.10)':'rgba(47,99,214,.07)'}" stroke="${tra()}" stroke-width="2.4" stroke-linejoin="round"/>`;
+  s+=`<line x1="${cx-col*d/2-32}" y1="${topo}" x2="${cx+col*d/2+32}" y2="${topo}" stroke="${tra()}" stroke-width="3" stroke-linecap="round"/>`;
+  a.forEach((c,i)=>{const L=Math.floor(i/col),k=i%col,naLinha=L===lin-1?n-L*col:col,x0=cx-naLinha*d/2+d/2;s+=bola(p,x0+k*d,base-22-L*d,r,c)});
+  const cores=[...new Set(lista.map(l=>l[0]))];s+=legenda(p,cores,base+28,W);
+  return `<svg viewBox="0 0 ${W} ${base+44}" width="${W}">${s}</svg>`}
+function roleta(set,nums){const p='r'+(uid++)+'_',W=280,cx=140,cy=128,R=96,n=set.length;let s=defs(p);
+  set.forEach((c,i)=>{const a0=-Math.PI/2+i*2*Math.PI/n,a1=a0+2*Math.PI/n,x0=cx+R*Math.cos(a0),y0=cy+R*Math.sin(a0),x1=cx+R*Math.cos(a1),y1=cy+R*Math.sin(a1);
+    const d=`M${cx} ${cy} L${x0} ${y0} A${R} ${R} 0 0 1 ${x1} ${y1}Z`;s+=`<path d="${d}" fill="${COR[c]}" stroke="${tra()}" stroke-width="1.6"/>`;
+    if(tex&&TEX[c])s+=`<path d="${d}" fill="url(#${p}${TEX[c]})"/>`;
+    if(nums){const am=(a0+a1)/2;s+=`<text x="${cx+R*.68*Math.cos(am)}" y="${cy+R*.68*Math.sin(am)+5}" text-anchor="middle" font-size="14" font-weight="700" fill="#1d2440" stroke="#fff" stroke-width="3" paint-order="stroke">${i+1}</text>`}});
+  s+=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${tra()}" stroke-width="2.6"/><circle cx="${cx}" cy="${cy}" r="9" fill="${tra()}"/>`;
+  s+=`<path d="M${cx-11} ${cy-R-26} L${cx+11} ${cy-R-26} L${cx} ${cy-R+6}Z" fill="#ffd23f" stroke="${tra()}" stroke-width="2" stroke-linejoin="round"/>`;
+  const cores=[...new Set(set)].filter(c=>c!=='cinza');if(cores.length)s+=legenda(p,cores,cy+R+30,W);
+  return `<svg viewBox="0 0 ${W} ${cy+R+46}" width="${W}">${s}</svg>`}
+const PIPS={1:[[.5,.5]],2:[[.27,.27],[.73,.73]],3:[[.27,.27],[.5,.5],[.73,.73]],4:[[.27,.27],[.73,.27],[.27,.73],[.73,.73]],5:[[.27,.27],[.73,.27],[.5,.5],[.27,.73],[.73,.73]],6:[[.27,.25],[.73,.25],[.27,.5],[.73,.5],[.27,.75],[.73,.75]]};
+function face(x,y,l,v){let s=`<rect x="${x}" y="${y}" width="${l}" height="${l}" rx="${l*.18}" fill="#fff" stroke="${tra()}" stroke-width="2.2"/>`;
+  PIPS[v].forEach(([a,b])=>s+=`<circle cx="${x+a*l}" cy="${y+b*l}" r="${l*.085}" fill="#1d2440"/>`);return s}
+function dado(){if(cubo){const s=[],l=70,x=105,y=40,dx=30,dy=-22;
+    s.push(`<path d="M${x} ${y} l${dx} ${dy} h${l} l${-dx} ${-dy}Z" fill="#eef1f8" stroke="${tra()}" stroke-width="2.2" stroke-linejoin="round"/>`);
+    s.push(`<path d="M${x+l} ${y} l${dx} ${dy} v${l} l${-dx} ${-dy}Z" fill="#d9deea" stroke="${tra()}" stroke-width="2.2" stroke-linejoin="round"/>`);
+    s.push(face(x,y,l,5));[[.5,.5]].forEach(()=>s.push(`<ellipse cx="${x+dx/2+l/2}" cy="${y+dy/2}" rx="7" ry="4" fill="#1d2440"/>`));
+    s.push(`<ellipse cx="${x+l+dx*.3}" cy="${y+l*.3+dy*.3}" rx="3.5" ry="6" fill="#1d2440"/><ellipse cx="${x+l+dx*.7}" cy="${y+l*.7+dy*.7}" rx="3.5" ry="6" fill="#1d2440"/>`);
+    return `<svg viewBox="0 0 280 130" width="280">${s.join('')}</svg>`}
+  let s='';for(let v=1;v<=6;v++)s+=face(8+(v-1)*46,10,38,v)+`<text x="${27+(v-1)*46}" y="68" text-anchor="middle" font-size="13" fill="${tra()}">${v}</text>`;
+  return `<svg viewBox="0 0 290 78" width="290">${s}</svg>`}
+function moedas(n){let s='';const W=n*130;for(let i=0;i<n;i++){const cx=65+i*130;
+  s+=`<circle cx="${cx-26}" cy="52" r="24" fill="#e0b54a" stroke="${tra()}" stroke-width="2"/><circle cx="${cx-26}" cy="52" r="19" fill="none" stroke="#8a6a1a" stroke-width="1.2"/>`;
+  s+=`<circle cx="${cx-26}" cy="45" r="6.5" fill="#8a6a1a"/><path d="M${cx-37} 66 q11 -15 22 0" fill="#8a6a1a"/>`;
+  s+=`<circle cx="${cx+26}" cy="52" r="24" fill="#cfd5df" stroke="${tra()}" stroke-width="2"/><circle cx="${cx+26}" cy="52" r="19" fill="none" stroke="#6b7385" stroke-width="1.2"/>`;
+  s+=`<text x="${cx+26}" y="55" text-anchor="middle" font-size="16" font-weight="700" fill="#3a4252">1</text><text x="${cx+26}" y="67" text-anchor="middle" font-size="8" fill="#3a4252">REAL</text>`;
+  s+=`<text x="${cx-26}" y="96" text-anchor="middle" font-size="13" fill="${tra()}">cara</text><text x="${cx+26}" y="96" text-anchor="middle" font-size="13" fill="${tra()}">coroa</text>`;
+  if(n>1)s+=`<text x="${cx}" y="16" text-anchor="middle" font-size="13" font-weight="600" fill="${tra()}">moeda ${i+1}</text>`}
+  return `<svg viewBox="0 0 ${W} 104" width="${W}">${s}</svg>`}
+const Q=[
+ {id:'9E2.4_q066 · média',antes:'Uma caixa tem 3 bolas vermelhas, 2 bolas azuis e 5 bolas brancas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade de a bola NÃO ser branca?',
+  agora:'A caixa da figura tem bolas vermelhas, azuis e brancas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade de a bola NÃO ser branca?',fig:()=>urna([['vermelha',3],['azul',2],['branca',5]]),alts:['1/2','1/5','3/10','5/10']},
+ {id:'9E2.4_q058 · média',antes:'Uma roleta tem 10 partes iguais, e 3 delas são amarelas. Qual a probabilidade, em porcentagem, de a roleta parar no amarelo? (resposta em %)',
+  agora:'A roleta da figura tem 10 partes iguais. Qual a probabilidade, em porcentagem, de a seta parar no amarelo? (resposta em %)',nota:'Roletas de 20 e 25 partes ficam com os números no texto (decisão 2). As partes sem cor citada ficam cinza, fora da legenda.',
+  fig:()=>roleta(['amarela','cinza','cinza','amarela','cinza','cinza','cinza','amarela','cinza','cinza'],false),alts:['Resposta: 30 (teclado numérico)']},
+ {id:'9E2.4_q001 · fácil',antes:'Ao lançar um dado comum de 6 faces (numeradas de 1 a 6), qual é a probabilidade de obter um número maior que 4?',
+  agora:'A figura mostra as faces de um dado comum. Ao lançar esse dado, qual é a probabilidade de obter um número maior que 4?',fig:dado,alts:['1/6','1/3','1/2','2/3']},
+ {id:'9E2.4_q007 · média',antes:'Ao lançar duas moedas comuns simultaneamente, qual é a probabilidade de saírem duas caras?',
+  agora:'As duas moedas da figura são lançadas ao mesmo tempo. Qual é a probabilidade de saírem duas caras?',fig:()=>moedas(2),alts:['1/2','1/3','1/4','2/3']},
+];
+function desenhar(){uid=0;document.getElementById('cartoes').className='grade'+(escuro?' escuro':'');
+  document.getElementById('cartoes').innerHTML=Q.map(q=>`<article class="cartao"><div class="etq">${q.id}</div><p class="antes">Antes: ${q.antes}</p><p class="enun">${q.agora}</p>
+  <div class="fig">${q.fig()}</div>${q.nota?`<p class="antes">${q.nota}</p>`:''}<div class="alts">${q.alts.map((a,i)=>`<span>${q.alts.length>1?'ABCD'[i]+') ':''}${a}</span>`).join('')}</div></article>`).join('')}
+const liga=(id,f)=>document.getElementById(id).addEventListener('click',f);
+const marca=()=>{document.getElementById('bt-claro').setAttribute('aria-pressed',!escuro);document.getElementById('bt-escuro').setAttribute('aria-pressed',escuro);
+  document.getElementById('bt-tex').setAttribute('aria-pressed',tex);document.getElementById('bt-cubo').setAttribute('aria-pressed',cubo);desenhar()};
+liga('bt-claro',()=>{escuro=false;marca()});liga('bt-escuro',()=>{escuro=true;marca()});liga('bt-tex',()=>{tex=!tex;marca()});liga('bt-cubo',()=>{cubo=!cubo;marca()});
+desenhar();
+}
+</script>
