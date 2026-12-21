@@ -1,9 +1,9 @@
 // Regras da 9N2.3 (porcentagem, descontos e juros simples): quais questões ganham tabela e como o enunciado muda.
 // Os dados da primeira frase (capital, taxa, preço...) passam para a tabela; a pergunta fica como estava.
 // Só as questões "9N2.3_qNNN": as "b10_*" vêm da migração (AJUSTES de ferramentas/conteudo/migracao.mjs) e não se mexem aqui.
+import { frases, candidatas } from './util.mjs';
 const D = String.raw`R\$ ?(\d[\d.]*(?:,\d+)?)`;
 const dinheiro = (v) => `R$ ${v}`;
-const frases = (t) => t.split(/(?<=[.?])\s+(?=[A-ZÁÉÍÓÚ(])/);
 
 // Aplicação a juros simples: tabela com o que a primeira frase informa.
 function juros(q) {
@@ -70,7 +70,7 @@ const MANUAIS = {
 // Devolve a lista de ajustes { id, enunciado, figura } e as questões que ficaram sem regra (para o relatório).
 export function gerarAjustes(questoes) {
   const ajustes = [], sem = [];
-  for (const q of questoes.filter((x) => x.ativa && !x.figura && !x.imagem && /^9N2\.3_q\d{3}$/.test(x.id) && ['multipla_escolha', 'numerica', 'verdadeiro_falso'].includes(x.tipo))) {
+  for (const q of candidatas(questoes, '9N2.3')) {
     const r = MANUAIS[q.id] ?? juros(q) ?? prazo(q);
     if (r) ajustes.push({ id: q.id, ...r }); else sem.push(q.id);
   }

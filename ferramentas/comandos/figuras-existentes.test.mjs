@@ -7,7 +7,7 @@ import { novaCaixa } from './caixa.mjs';
 let cx;
 before(() => {
   cx = novaCaixa();
-  ['conteudo-2027/rascunho/figuras-9N2.3.json', 'materiais/lotes/figuras-9N2.3.md', 'materiais/lotes/figuras-9N2.3'].forEach((a) => cx.apagar(a));   // o que já foi gerado de verdade não vale aqui
+  ['9N2.3', '9A2.1'].flatMap((h) => [`conteudo-2027/rascunho/figuras-${h}.json`, `materiais/lotes/figuras-${h}.md`, `materiais/lotes/figuras-${h}`]).forEach((a) => cx.apagar(a));   // o que já foi gerado de verdade não vale aqui
 });
 after(() => cx.fechar());
 
@@ -74,4 +74,19 @@ test('aprovar-figuras: erros de uso (sem lote, lote que não existe, ID que não
   const d = cx.rodar(['ferramentas/aprovar-figuras.mjs', 'figuras-9N2.3']);
   assert.equal(d.status, 1);
   assert.match(d.saida, /já tem figura no banco/);
+});
+
+test('9A2.1: a tabela de duas colunas com o "?" entra no banco e os conferidores continuam passando', () => {
+  const r = cx.rodar(['ferramentas/figura-em-existente.mjs', '--habilidade', '9A2.1']);
+  assert.equal(r.status, 0, r.saida);
+  const rasc = cx.lerJson('conteudo-2027/rascunho/figuras-9A2.1.json');
+  assert.ok(rasc.length >= 34, 'metade das 67 questões ou mais');
+  assert.ok(rasc.some((q) => q.figura.dados.linhas.some((l) => l.includes('?'))), 'as perguntas levam a linha do "?"');
+  const d = cx.rodar(['ferramentas/aprovar-figuras.mjs', 'figuras-9A2.1']);
+  assert.equal(d.status, 0, d.saida);
+  assert.equal(cx.lerJson('conteudo-2027/questoes/9A2.1.json').filter((q) => q.figura).length, rasc.length);
+  for (const [script, args] of [['conferir-estrutura-2027.mjs', []], ['conferir-calculo.mjs', ['--2027']], ['conferir-figuras.mjs', []]]) {
+    const c = cx.rodar([`ferramentas/${script}`, ...args]);
+    assert.equal(c.status, 0, `${script}: ${c.saida.slice(-400)}`);
+  }
 });
