@@ -429,3 +429,7 @@ Gabarito (não muda): resposta 60
 - 9E2.4_q099
 - 9E2.4_q100
 - 9E2.4_q101
+
+
+---
+**Aprovado em 2026-12-21:** 32 questões ganharam figura.

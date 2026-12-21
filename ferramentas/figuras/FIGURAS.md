@@ -102,7 +102,7 @@ Exemplo: `{"molde":"pictograma","dados":{"titulo":"Garrafas recolhidas","valorIc
 
 ## Probabilidade: sorteio
 
-### `sorteio` (9E2.4; usado 0x; impressão 4b18ede8)
+### `sorteio` (9E2.4; usado 32x; impressão 4b18ede8)
 
 Sorteio para probabilidade: urna com bolas coloridas, roleta de partes iguais, as faces de um dado ou as faces de uma moeda.
 

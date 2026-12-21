@@ -12399,7 +12399,8 @@ Obs.: ____________________
 
 #### Questões
 
-- [ ] **9E2.4_q001** (múltipla escolha, fácil, contextualizada, fonte: ia) Ao lançar um dado comum de 6 faces (numeradas de 1 a 6), qual é a probabilidade de obter um número maior que 4?
+- [ ] **9E2.4_q001** (múltipla escolha, fácil, contextualizada, fonte: ia) Ao lançar o dado da figura, qual é a probabilidade de obter um número maior que 4?
+    - Figura: sorteio
     - A) (2/3) (por que está errada: 2/3 (4/6) seria para menor ou igual a 4.)
     - B) (1/2) (por que está errada: 1/2 (3/6) seria para maior ou igual a 4 ({4, 5, 6}).)
     - C) (1/3)  **(correta)**
@@ -12453,7 +12454,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 3/5 (15/25 = 3/5).
     - Obs.: ____________________
 
-- [ ] **9E2.4_q007** (múltipla escolha, média, contextualizada, fonte: ia) Ao lançar duas moedas comuns simultaneamente, qual é a probabilidade de saírem duas caras?
+- [ ] **9E2.4_q007** (múltipla escolha, média, contextualizada, fonte: ia) Ao lançar ao mesmo tempo as duas moedas da figura, qual é a probabilidade de saírem duas caras?
+    - Figura: sorteio
     - A) 50% (por que está errada: 50% (2/4) é a chance de sair exatamente uma cara e uma coroa.)
     - B) 33% (por que está errada: São 4 resultados possíveis igualmente prováveis, não 3.)
     - C) 25%  **(correta)**
@@ -12462,7 +12464,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 25%, pois há 1 caso favorável em 4 resultados possíveis (1/4 = 25%).
     - Obs.: ____________________
 
-- [ ] **9E2.4_q008** (múltipla escolha, difícil, contextualizada, fonte: ia) Ao lançar dois dados comuns de 6 faces, qual é a probabilidade de a soma dos pontos obtidos ser igual a 7?
+- [ ] **9E2.4_q008** (múltipla escolha, difícil, contextualizada, fonte: ia) Ao lançar os dois dados da figura, qual é a probabilidade de a soma dos pontos obtidos ser igual a 7?
+    - Figura: sorteio
     - A) (1/6)  **(correta)**
     - B) (1/12) (por que está errada: 1/12 seria 3/36, mas esqueceria as ordens invertidas como (6,1), (5,2) e (4,3).)
     - C) (1/9) (por que está errada: 1/9 = 4/36, mas são 6 pares.)
@@ -12489,7 +12492,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 4/13: são 13 de Copas + 3 outros Reis = 16 cartas favoráveis; 16/52 = 4/13.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q011** (numérica, fácil, contextualizada, fonte: ia) Uma roleta está dividida em 8 setores iguais numerados de 1 a 8. Qual é a probabilidade percentual (apenas o número, sem %) de a seta parar em um número par?
+- [ ] **9E2.4_q011** (numérica, fácil, contextualizada, fonte: ia) A roleta da figura está dividida em 8 setores iguais, numerados de 1 a 8. Qual é a probabilidade percentual (apenas o número, sem %) de a seta parar em um número par?
+    - Figura: sorteio
     - Resposta: **50**
     - Erro previsto 4: 4 é a quantidade de números pares; em porcentagem sobre 8 setores, 4/8 = 50%.
     - Erro previsto 0,5: 0,5 é a forma decimal; a pergunta pede a probabilidade percentual (50).
@@ -12513,7 +12517,8 @@ Obs.: ____________________
     - Erro: Restam 24 estudantes; 24 ÷ 80 = 0,30 = 30%.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q014** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Julgue a afirmação: "Ao lançar um dado comum de 6 faces, a probabilidade de sair o número 7 é igual a 0 (evento impossível)."
+- [ ] **9E2.4_q014** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Julgue a afirmação: "Ao lançar o dado da figura, a probabilidade de sair o número 7 é igual a 0 (evento impossível)."
+    - Figura: sorteio
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Um dado comum só possui as faces de 1 a 6, logo 0/6 = 0.
     - Erro: A afirmação é verdadeira: não existe face 7, portanto a probabilidade é zero.
@@ -12541,7 +12546,8 @@ Obs.: ____________________
     - Erro: O espaço amostral é {1, 2, 3, 4, 5, 6}.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q053** (múltipla escolha, fácil, fonte: autoral) Ao lançar um dado comum, qual a probabilidade de sair um número par?
+- [ ] **9E2.4_q053** (múltipla escolha, fácil, fonte: autoral) Ao lançar o dado da figura, qual a probabilidade de sair um número par?
+    - Figura: sorteio
     - A) (1/3) (por que está errada: Contou só 2 e 4 como pares e esqueceu o 6.)
     - B) (1/2)  **(correta)**
     - C) (1/6) (por que está errada: (1/6) é a chance de sair um número só, não qualquer par.)
@@ -12550,13 +12556,15 @@ Obs.: ____________________
     - Erro: Favoráveis: 2, 4 e 6 (3 resultados). Possíveis: 6. p = (3/6) = (1/2) = 50%.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q054** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) A probabilidade de sair o número 7 em um dado comum de 6 faces é 0.
+- [ ] **9E2.4_q054** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) A probabilidade de sair o número 7 no dado da figura é 0.
+    - Figura: sorteio
     - Gabarito: **verdadeiro**
     - Acerto: Correto! É um evento impossível: o 7 não está no espaço amostral.
     - Erro: É um evento impossível: o 7 não está no espaço amostral.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q055** (múltipla escolha, média, contextualizada, fonte: autoral) Uma caixa tem 3 bolas vermelhas e 5 azuis. Sorteando uma bola, qual a probabilidade de ser vermelha?
+- [ ] **9E2.4_q055** (múltipla escolha, média, contextualizada, fonte: autoral) A caixa da figura tem bolas vermelhas e azuis, todas do mesmo tamanho. Sorteando uma bola, qual a probabilidade de ser vermelha?
+    - Figura: sorteio
     - A) (3/5) (por que está errada: Dividiu vermelhas por azuis. O denominador é o total de bolas: 8.)
     - B) (5/8) (por que está errada: (5/8) é a chance de sair azul.)
     - C) (3/8)  **(correta)**
@@ -12580,7 +12588,8 @@ Obs.: ____________________
     - Erro: A probabilidade vai de 0 (impossível) a 1 (certo), ou de 0% a 100%.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q058** (numérica, média, contextualizada, fonte: autoral) Uma roleta tem 10 partes iguais, e 3 delas são amarelas. Qual a probabilidade, em porcentagem, de a roleta parar no amarelo? (resposta em %)
+- [ ] **9E2.4_q058** (numérica, média, contextualizada, fonte: autoral) A roleta da figura tem 10 partes iguais. Qual a probabilidade, em porcentagem, de a roleta parar no amarelo? (resposta em %)
+    - Figura: sorteio
     - Resposta: **30**
     - Erro previsto 3: 3 é o número de partes amarelas. Em porcentagem, (3/10) = 30%.
     - Erro previsto 70: 70% é a chance de NÃO parar no amarelo.
@@ -12588,7 +12597,8 @@ Obs.: ____________________
     - Erro: p = (3/10) = (30/100) = 30%.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q059** (numérica, média, fonte: autoral) Quantos resultados tem o espaço amostral do lançamento de duas moedas? (resposta em resultados)
+- [ ] **9E2.4_q059** (numérica, média, fonte: autoral) Quantos resultados tem o espaço amostral do lançamento das duas moedas da figura? (resposta em resultados)
+    - Figura: sorteio
     - Resposta: **4**
     - Erro previsto 2: 2 são os resultados de uma moeda só.
     - Erro previsto 3: (cara, coroa) e (coroa, cara) são resultados diferentes: a primeira moeda muda.
@@ -12596,19 +12606,22 @@ Obs.: ____________________
     - Erro: (cara, cara), (cara, coroa), (coroa, cara) e (coroa, coroa): 4 resultados.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q060** (verdadeiro ou falso, média, contextualizada, fonte: autoral) Ao lançar um dado comum, sair um número menor que 7 é um evento certo, com probabilidade 100%.
+- [ ] **9E2.4_q060** (verdadeiro ou falso, média, contextualizada, fonte: autoral) Ao lançar o dado da figura, sair um número menor que 7 é um evento certo, com probabilidade 100%.
+    - Figura: sorteio
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Todos os 6 resultados são menores que 7: p = (6/6) = 1 = 100%.
     - Erro: Todos os 6 resultados são menores que 7: p = (6/6) = 1 = 100%.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q061** (verdadeiro ou falso, média, contextualizada, fonte: autoral) Uma caixa tem 2 bolas vermelhas e 6 azuis. A probabilidade de sortear uma vermelha é (1/3).
+- [ ] **9E2.4_q061** (verdadeiro ou falso, média, contextualizada, fonte: autoral) A caixa da figura tem bolas vermelhas e azuis, todas do mesmo tamanho. A probabilidade de sortear uma vermelha é (1/3).
+    - Figura: sorteio
     - Gabarito: **falso**
     - Acerto: Correto, é falso! São 2 + 6 = 8 bolas, e 2 são vermelhas: p = (2/8) = (1/4). O (1/3) aparece quando se divide vermelhas por azuis.
     - Erro: São 2 + 6 = 8 bolas, e 2 são vermelhas: p = (2/8) = (1/4). O (1/3) aparece quando se divide vermelhas por azuis.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q062** (múltipla escolha, fácil, contextualizada, fonte: autoral) Um dado comum de 6 faces é lançado. Qual é a probabilidade de sair um número par?
+- [ ] **9E2.4_q062** (múltipla escolha, fácil, contextualizada, fonte: autoral) O dado da figura é lançado. Qual é a probabilidade de sair um número par?
+    - Figura: sorteio
     - A) (1/3) (por que está errada: Esqueceu um dos resultados favoráveis: são 3 (2, 4, 6).)
     - B) (1/6) (por que está errada: (1/6) é a chance de um resultado só, mas há 3 favoráveis.)
     - C) (6/3) (por que está errada: Inverteu a fração: possíveis sobre favoráveis. A probabilidade nunca passa de 1.)
@@ -12635,7 +12648,8 @@ Obs.: ____________________
     - Erro: Princípio multiplicativo: 4 · 4 · 3 = 48.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q065** (múltipla escolha, fácil, contextualizada, fonte: autoral) Uma roleta tem 10 partes iguais, e 6 delas são verdes. Qual é a probabilidade de parar numa parte verde?
+- [ ] **9E2.4_q065** (múltipla escolha, fácil, contextualizada, fonte: autoral) A roleta da figura tem 10 partes iguais. Qual é a probabilidade de parar numa parte verde?
+    - Figura: sorteio
     - A) (2/5) (por que está errada: (2/5) é a chance de isso NÃO acontecer.)
     - B) (1/2) (por que está errada: Esqueceu um dos resultados favoráveis: são 6 (as partes verdes).)
     - C) (3/5)  **(correta)**
@@ -12644,7 +12658,8 @@ Obs.: ____________________
     - Erro: Possíveis: 10 partes. Favoráveis: as partes verdes (6). p = (6/10) = (3/5).
     - Obs.: ____________________
 
-- [ ] **9E2.4_q066** (múltipla escolha, média, contextualizada, fonte: autoral) Uma caixa tem 3 bolas vermelhas, 2 bolas azuis e 5 bolas brancas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade de a bola NÃO ser branca?
+- [ ] **9E2.4_q066** (múltipla escolha, média, contextualizada, fonte: autoral) A caixa da figura tem bolas vermelhas, azuis e brancas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade de a bola NÃO ser branca?
+    - Figura: sorteio
     - A) (2/5) (por que está errada: Esqueceu um dos resultados favoráveis: são 5 (as vermelhas e as azuis).)
     - B) (1/10) (por que está errada: (1/10) é a chance de um resultado só, mas há 5 favoráveis.)
     - C) (10/5) (por que está errada: Inverteu a fração: possíveis sobre favoráveis. A probabilidade nunca passa de 1.)
@@ -12653,7 +12668,8 @@ Obs.: ____________________
     - Erro: Possíveis: 3 + 2 + 5 = 10 bolas. Favoráveis: as vermelhas e as azuis (5). p = (5/10) = (1/2).
     - Obs.: ____________________
 
-- [ ] **9E2.4_q067** (múltipla escolha, difícil, fonte: autoral) Três moedas são lançadas. Quantos resultados tem o espaço amostral?
+- [ ] **9E2.4_q067** (múltipla escolha, difícil, fonte: autoral) As três moedas da figura são lançadas. Quantos resultados tem o espaço amostral?
+    - Figura: sorteio
     - A) 8 resultados  **(correta)**
     - B) 6 resultados (por que está errada: Somou 2 + 2 + 2, mas os resultados se multiplicam.)
     - C) 4 resultados (por que está errada: 4 é o número de resultados de duas moedas.)
@@ -12662,7 +12678,8 @@ Obs.: ____________________
     - Erro: 2 · 2 · 2 = 8.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q068** (múltipla escolha, fácil, contextualizada, fonte: autoral) Uma roleta tem 5 partes iguais, e 4 delas são brancas. Qual é a probabilidade de parar numa parte branca?
+- [ ] **9E2.4_q068** (múltipla escolha, fácil, contextualizada, fonte: autoral) A roleta da figura tem 5 partes iguais. Qual é a probabilidade de parar numa parte branca?
+    - Figura: sorteio
     - A) (1/5) (por que está errada: (1/5) é a chance de isso NÃO acontecer.)
     - B) (4/5)  **(correta)**
     - C) (3/5) (por que está errada: Esqueceu um dos resultados favoráveis: são 4 (as partes brancas).)
@@ -12689,7 +12706,8 @@ Obs.: ____________________
     - Erro: Brancas: 25 − 2 − 8 = 15. p = (15/25) = 60%.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q071** (múltipla escolha, fácil, contextualizada, fonte: autoral) Um dado comum de 6 faces é lançado. Qual é a probabilidade de sair o número 1?
+- [ ] **9E2.4_q071** (múltipla escolha, fácil, contextualizada, fonte: autoral) O dado da figura é lançado. Qual é a probabilidade de sair o número 1?
+    - Figura: sorteio
     - A) (1/6)  **(correta)**
     - B) (5/6) (por que está errada: (5/6) é a chance de isso NÃO acontecer.)
     - C) (1/5) (por que está errada: Dividiu os favoráveis pelos desfavoráveis. O denominador é o total de resultados: 6.)
@@ -12716,7 +12734,8 @@ Obs.: ____________________
     - Erro: Brancas: 20 − 3 − 4 = 13. p = (13/20) = 65%.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q074** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) Um dado comum de 6 faces é lançado. A probabilidade de sair o número 1 é (1/6).
+- [ ] **9E2.4_q074** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) O dado da figura é lançado. A probabilidade de sair o número 1 é (1/6).
+    - Figura: sorteio
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Possíveis: 6 (de 1 a 6). Favoráveis: 1 (1). p = (1/6).
     - Erro: Possíveis: 6 (de 1 a 6). Favoráveis: 1 (1). p = (1/6).
@@ -12734,7 +12753,8 @@ Obs.: ____________________
     - Erro: Princípio multiplicativo: 6 · 6 · 4 = 144.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q077** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) Um dado comum de 6 faces é lançado. A probabilidade de sair o número 1 é (1/5).
+- [ ] **9E2.4_q077** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) O dado da figura é lançado. A probabilidade de sair o número 1 é (1/5).
+    - Figura: sorteio
     - Gabarito: **falso**
     - Acerto: Correto, é falso! O valor certo não é (1/5). Dividiu os favoráveis pelos desfavoráveis. O denominador é o total de resultados: 6. Possíveis: 6 (de 1 a 6). Favoráveis: 1 (1). p = (1/6).
     - Erro: O valor certo não é (1/5). Dividiu os favoráveis pelos desfavoráveis. O denominador é o total de resultados: 6. Possíveis: 6 (de 1 a 6). Favoráveis: 1 (1). p = (1/6).
@@ -12746,13 +12766,15 @@ Obs.: ____________________
     - Erro: p = (8/40) = 0,2 = 20%.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q079** (verdadeiro ou falso, difícil, contextualizada, fonte: autoral) Duas moedas são lançadas. A probabilidade de sair cara nas duas é (3/4).
+- [ ] **9E2.4_q079** (verdadeiro ou falso, difícil, contextualizada, fonte: autoral) As duas moedas da figura são lançadas. A probabilidade de sair cara nas duas é (3/4).
+    - Figura: sorteio
     - Gabarito: **falso**
     - Acerto: Correto, é falso! O valor certo não é (3/4). (3/4) é a chance de NÃO sair cara nas duas. Possíveis: 4 (cara-cara, cara-coroa, coroa-cara, coroa-coroa). Favoráveis: {cara-cara}. p = (1/4).
     - Erro: O valor certo não é (3/4). (3/4) é a chance de NÃO sair cara nas duas. Possíveis: 4 (cara-cara, cara-coroa, coroa-cara, coroa-coroa). Favoráveis: {cara-cara}. p = (1/4).
     - Obs.: ____________________
 
-- [ ] **9E2.4_q080** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) Uma urna tem 6 bolas vermelhas e 4 bolas azuis, todas iguais no tamanho. Uma bola é sorteada. A probabilidade de sair uma bola vermelha é 60%.
+- [ ] **9E2.4_q080** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) A urna da figura tem bolas vermelhas e azuis, todas do mesmo tamanho. Uma bola é sorteada. A probabilidade de sair uma bola vermelha é 60%.
+    - Figura: sorteio
     - Gabarito: **verdadeiro**
     - Acerto: Correto! p = (6/10) = 0,6 = 60%.
     - Erro: p = (6/10) = 0,6 = 60%.
@@ -12770,13 +12792,15 @@ Obs.: ____________________
     - Erro: Princípio multiplicativo: 6 · 3 · 3 = 54.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q083** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) Um dado comum de 6 faces é lançado. A probabilidade de sair um número menor que 3 é (2/4).
+- [ ] **9E2.4_q083** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) O dado da figura é lançado. A probabilidade de sair um número menor que 3 é (2/4).
+    - Figura: sorteio
     - Gabarito: **falso**
     - Acerto: Correto, é falso! O valor certo não é (2/4). Dividiu os favoráveis pelos desfavoráveis. O denominador é o total de resultados: 6. Possíveis: 6 (de 1 a 6). Favoráveis: 1, 2 (2). p = (2/6) = (1/3).
     - Erro: O valor certo não é (2/4). Dividiu os favoráveis pelos desfavoráveis. O denominador é o total de resultados: 6. Possíveis: 6 (de 1 a 6). Favoráveis: 1, 2 (2). p = (2/6) = (1/3).
     - Obs.: ____________________
 
-- [ ] **9E2.4_q084** (verdadeiro ou falso, média, contextualizada, fonte: autoral) Uma caixa tem 1 bola amarela, 1 bola azul e 4 bolas verdes, todas do mesmo tamanho. Uma bola é sorteada. A probabilidade de a bola NÃO ser verde é (1/3).
+- [ ] **9E2.4_q084** (verdadeiro ou falso, média, contextualizada, fonte: autoral) A caixa da figura tem bolas amarelas, azuis e verdes, todas do mesmo tamanho. Uma bola é sorteada. A probabilidade de a bola NÃO ser verde é (1/3).
+    - Figura: sorteio
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Possíveis: 1 + 1 + 4 = 6 bolas. Favoráveis: as amarelas e as azuis (2). p = (2/6) = (1/3).
     - Erro: Possíveis: 1 + 1 + 4 = 6 bolas. Favoráveis: as amarelas e as azuis (2). p = (2/6) = (1/3).
@@ -12788,7 +12812,8 @@ Obs.: ____________________
     - Erro: O valor certo não é 19 maneiras. Somou os bonés no fim; cada uma das 15 combinações vale para cada um dos 4 bonés. Princípio multiplicativo: 3 · 5 · 4 = 60.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q086** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) Uma roleta tem 8 partes iguais, e 4 delas são azuis. A probabilidade de parar numa parte azul é (1/2).
+- [ ] **9E2.4_q086** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) A roleta da figura tem 8 partes iguais. A probabilidade de parar numa parte azul é (1/2).
+    - Figura: sorteio
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Possíveis: 8 partes. Favoráveis: as partes azuis (4). p = (4/8) = (1/2).
     - Erro: Possíveis: 8 partes. Favoráveis: as partes azuis (4). p = (4/8) = (1/2).
@@ -12800,19 +12825,22 @@ Obs.: ____________________
     - Erro: O valor certo não é 8 resultados. Somou 2 + 6, mas cada lado da moeda combina com as 6 faces. Princípio multiplicativo: 2 · 6 = 12.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q088** (verdadeiro ou falso, difícil, contextualizada, fonte: autoral) Duas moedas são lançadas. A probabilidade de sair pelo menos uma cara é (3/4).
+- [ ] **9E2.4_q088** (verdadeiro ou falso, difícil, contextualizada, fonte: autoral) As duas moedas da figura são lançadas. A probabilidade de sair pelo menos uma cara é (3/4).
+    - Figura: sorteio
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Possíveis: 4 (cara-cara, cara-coroa, coroa-cara, coroa-coroa). Favoráveis: {cara-cara, cara-coroa, coroa-cara}. p = (3/4).
     - Erro: Possíveis: 4 (cara-cara, cara-coroa, coroa-cara, coroa-coroa). Favoráveis: {cara-cara, cara-coroa, coroa-cara}. p = (3/4).
     - Obs.: ____________________
 
-- [ ] **9E2.4_q089** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) Uma roleta tem 10 partes iguais, e 7 delas são pretas. A probabilidade de parar numa parte preta é (3/5).
+- [ ] **9E2.4_q089** (verdadeiro ou falso, fácil, contextualizada, fonte: autoral) A roleta da figura tem 10 partes iguais. A probabilidade de parar numa parte preta é (3/5).
+    - Figura: sorteio
     - Gabarito: **falso**
     - Acerto: Correto, é falso! O valor certo não é (3/5). Esqueceu um dos resultados favoráveis: são 7 (as partes pretas). Possíveis: 10 partes. Favoráveis: as partes pretas (7). p = (7/10).
     - Erro: O valor certo não é (3/5). Esqueceu um dos resultados favoráveis: são 7 (as partes pretas). Possíveis: 10 partes. Favoráveis: as partes pretas (7). p = (7/10).
     - Obs.: ____________________
 
-- [ ] **9E2.4_q090** (numérica, fácil, contextualizada, fonte: autoral) Uma urna tem 6 bolas brancas e 14 bolas amarelas, todas iguais no tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola branca? (resposta em %)
+- [ ] **9E2.4_q090** (numérica, fácil, contextualizada, fonte: autoral) A urna da figura tem bolas brancas e amarelas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola branca? (resposta em %)
+    - Figura: sorteio
     - Resposta: **30**
     - Erro previsto 6: 6 é a quantidade (bolas brancas), não a porcentagem. Falta dividir por 20.
     - Erro previsto 70: 70% é a chance de sair uma bola amarela.
@@ -12820,7 +12848,8 @@ Obs.: ____________________
     - Erro: p = (6/20) = 0,3 = 30%.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q091** (numérica, média, fonte: autoral) Duas moedas são lançadas. Quantos resultados tem o espaço amostral? (resposta em resultados)
+- [ ] **9E2.4_q091** (numérica, média, fonte: autoral) As duas moedas da figura são lançadas. Quantos resultados tem o espaço amostral? (resposta em resultados)
+    - Figura: sorteio
     - Resposta: **4**
     - Erro previsto 2: Contou só cara e coroa de uma moeda.
     - Erro previsto 3: Cara-coroa e coroa-cara são resultados diferentes.
@@ -12828,7 +12857,8 @@ Obs.: ____________________
     - Erro: {cara-cara, cara-coroa, coroa-cara, coroa-coroa}: 2 · 2 = 4.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q092** (numérica, difícil, fonte: autoral) Dois dados comuns são lançados. Quantos resultados tem o espaço amostral? (resposta em resultados)
+- [ ] **9E2.4_q092** (numérica, difícil, fonte: autoral) Os dois dados da figura são lançados. Quantos resultados tem o espaço amostral? (resposta em resultados)
+    - Figura: sorteio
     - Resposta: **36**
     - Erro previsto 12: Somou 6 + 6, mas cada face de um combina com as 6 do outro.
     - Erro previsto 11: 11 é o número de somas possíveis (de 2 a 12), não de resultados.
@@ -12836,7 +12866,8 @@ Obs.: ____________________
     - Erro: 6 · 6 = 36.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q093** (numérica, fácil, contextualizada, fonte: autoral) Uma urna tem 2 bolas brancas e 3 bolas vermelhas, todas iguais no tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola branca? (resposta em %)
+- [ ] **9E2.4_q093** (numérica, fácil, contextualizada, fonte: autoral) A urna da figura tem bolas brancas e vermelhas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola branca? (resposta em %)
+    - Figura: sorteio
     - Resposta: **40**
     - Erro previsto 2: 2 é a quantidade (bolas brancas), não a porcentagem. Falta dividir por 5.
     - Erro previsto 60: 60% é a chance de sair uma bola vermelha.
@@ -12860,7 +12891,8 @@ Obs.: ____________________
     - Erro: Princípio multiplicativo: 5 · 2 · 2 = 20.
     - Obs.: ____________________
 
-- [ ] **9E2.4_q096** (numérica, fácil, contextualizada, fonte: autoral) Uma urna tem 12 bolas azuis e 8 bolas pretas, todas iguais no tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola azul? (resposta em %)
+- [ ] **9E2.4_q096** (numérica, fácil, contextualizada, fonte: autoral) A urna da figura tem bolas azuis e pretas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola azul? (resposta em %)
+    - Figura: sorteio
     - Resposta: **60**
     - Erro previsto 12: 12 é a quantidade (bolas azuis), não a porcentagem. Falta dividir por 20.
     - Erro previsto 40: 40% é a chance de sair uma bola preta.

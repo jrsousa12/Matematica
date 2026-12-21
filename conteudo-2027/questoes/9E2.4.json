@@ -10,7 +10,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Ao lançar um dado comum de 6 faces (numeradas de 1 a 6), qual é a probabilidade de obter um número <strong>maior que 4</strong>?",
+    "enunciado": "Ao lançar o dado da figura, qual é a probabilidade de obter um número <strong>maior que 4</strong>?",
     "alternativas": [
       "<span class=\"frac\"><span>2</span><span>3</span></span>",
       "<span class=\"frac\"><span>1</span><span>2</span></span>",
@@ -24,6 +24,14 @@
       "A": "2/3 (4/6) seria para menor ou igual a 4.",
       "B": "1/2 (3/6) seria para maior ou igual a 4 ({4, 5, 6}).",
       "D": "1/6 é a chance de tirar apenas um número específico."
+    },
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado"
+      }
     }
   },
   {
@@ -172,7 +180,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Ao lançar <strong>duas moedas</strong> comuns simultaneamente, qual é a probabilidade de saírem <strong>duas caras</strong>?",
+    "enunciado": "Ao lançar ao mesmo tempo as <strong>duas moedas</strong> da figura, qual é a probabilidade de saírem <strong>duas caras</strong>?",
     "alternativas": [
       "50%",
       "33%",
@@ -186,6 +194,15 @@
       "A": "50% (2/4) é a chance de sair exatamente uma cara e uma coroa.",
       "B": "São 4 resultados possíveis igualmente prováveis, não 3.",
       "D": "75% (3/4) é a chance de sair pelo menos uma cara."
+    },
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "moeda",
+        "quantidade": 2
+      }
     }
   },
   {
@@ -199,7 +216,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Ao lançar <strong>dois dados comuns</strong> de 6 faces, qual é a probabilidade de a <strong>soma</strong> dos pontos obtidos ser igual a <strong>7</strong>?",
+    "enunciado": "Ao lançar os <strong>dois dados</strong> da figura, qual é a probabilidade de a <strong>soma</strong> dos pontos obtidos ser igual a <strong>7</strong>?",
     "alternativas": [
       "<span class=\"frac\"><span>1</span><span>6</span></span>",
       "<span class=\"frac\"><span>1</span><span>12</span></span>",
@@ -213,6 +230,15 @@
       "B": "1/12 seria 3/36, mas esqueceria as ordens invertidas como (6,1), (5,2) e (4,3).",
       "C": "1/9 = 4/36, mas são 6 pares.",
       "D": "7 é o valor da soma, não o número de pares favoráveis."
+    },
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado",
+        "quantidade": 2
+      }
     }
   },
   {
@@ -280,7 +306,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Uma roleta está dividida em <strong>8 setores iguais</strong> numerados de 1 a 8. Qual é a probabilidade percentual (apenas o número, sem %) de a seta parar em um número <strong>par</strong>?",
+    "enunciado": "A roleta da figura está dividida em 8 setores iguais, numerados de 1 a 8. Qual é a probabilidade percentual (apenas o número, sem %) de a seta parar em um número <strong>par</strong>?",
     "resposta": "50",
     "erros_previstos": [
       {
@@ -293,7 +319,26 @@
       }
     ],
     "explicacao_acerto": "Correto! São 4 pares {2, 4, 6, 8} em 8 setores: 4/8 = 50%.",
-    "explicacao_erro": "4/8 = 0,5 = 50%."
+    "explicacao_erro": "4/8 = 0,5 = 50%.",
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "roleta",
+        "setores": [
+          "cinza",
+          "cinza",
+          "cinza",
+          "cinza",
+          "cinza",
+          "cinza",
+          "cinza",
+          "cinza"
+        ],
+        "numeros": true
+      }
+    }
   },
   {
     "id": "9E2.4_q012",
@@ -358,10 +403,18 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Julgue a afirmação: <em>\"Ao lançar um dado comum de 6 faces, a probabilidade de sair o número 7 é igual a 0 (evento impossível).\"</em>",
+    "enunciado": "Julgue a afirmação: <em>\"Ao lançar o dado da figura, a probabilidade de sair o número 7 é igual a 0 (evento impossível).\"</em>",
     "correta": true,
     "explicacao_acerto": "Correto! Um dado comum só possui as faces de 1 a 6, logo 0/6 = 0.",
-    "explicacao_erro": "A afirmação é verdadeira: não existe face 7, portanto a probabilidade é zero."
+    "explicacao_erro": "A afirmação é verdadeira: não existe face 7, portanto a probabilidade é zero.",
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado"
+      }
+    }
   },
   {
     "id": "9E2.4_q015",
@@ -434,7 +487,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": false,
-    "enunciado": "Ao lançar um dado comum, qual a probabilidade de sair um número par?",
+    "enunciado": "Ao lançar o dado da figura, qual a probabilidade de sair um número par?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -453,7 +506,15 @@
     "explicacao_acerto": "Correto! Favoráveis: 2, 4 e 6 (3 resultados). Possíveis: 6. p = <span class=\"frac\"><span>3</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span> = 50%.",
     "explicacao_erro": "Favoráveis: 2, 4 e 6 (3 resultados). Possíveis: 6. p = <span class=\"frac\"><span>3</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span> = 50%.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado"
+      }
+    }
   },
   {
     "id": "9E2.4_q054",
@@ -461,7 +522,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "A probabilidade de sair o número 7 em um dado comum de 6 faces é 0.",
+    "enunciado": "A probabilidade de sair o número 7 no dado da figura é 0.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -469,7 +530,15 @@
     "explicacao_acerto": "Correto! É um evento impossível: o 7 não está no espaço amostral.",
     "explicacao_erro": "É um evento impossível: o 7 não está no espaço amostral.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado"
+      }
+    }
   },
   {
     "id": "9E2.4_q055",
@@ -477,7 +546,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Uma caixa tem 3 bolas vermelhas e 5 azuis. Sorteando uma bola, qual a probabilidade de ser vermelha?",
+    "enunciado": "A caixa da figura tem bolas vermelhas e azuis, todas do mesmo tamanho. Sorteando uma bola, qual a probabilidade de ser vermelha?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -496,7 +565,26 @@
     "explicacao_acerto": "Correto! Possíveis: 3 + 5 = 8 bolas. Favoráveis: 3 vermelhas. p = <span class=\"frac\"><span>3</span><span>8</span></span>.",
     "explicacao_erro": "Possíveis: 3 + 5 = 8 bolas. Favoráveis: 3 vermelhas. p = <span class=\"frac\"><span>3</span><span>8</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "recipiente": "caixa",
+        "bolas": [
+          {
+            "cor": "vermelha",
+            "quantidade": 3
+          },
+          {
+            "cor": "azul",
+            "quantidade": 5
+          }
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q056",
@@ -553,7 +641,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Uma roleta tem 10 partes iguais, e 3 delas são amarelas. Qual a probabilidade, em porcentagem, de a roleta parar no amarelo? (resposta em %)",
+    "enunciado": "A roleta da figura tem 10 partes iguais. Qual a probabilidade, em porcentagem, de a roleta parar no amarelo? (resposta em %)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -571,7 +659,27 @@
     "explicacao_acerto": "Correto! p = <span class=\"frac\"><span>3</span><span>10</span></span> = <span class=\"frac\"><span>30</span><span>100</span></span> = 30%.",
     "explicacao_erro": "p = <span class=\"frac\"><span>3</span><span>10</span></span> = <span class=\"frac\"><span>30</span><span>100</span></span> = 30%.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "roleta",
+        "setores": [
+          "cinza",
+          "amarela",
+          "cinza",
+          "cinza",
+          "amarela",
+          "cinza",
+          "cinza",
+          "cinza",
+          "amarela",
+          "cinza"
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q059",
@@ -579,7 +687,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": false,
-    "enunciado": "Quantos resultados tem o espaço amostral do lançamento de duas moedas? (resposta em resultados)",
+    "enunciado": "Quantos resultados tem o espaço amostral do lançamento das duas moedas da figura? (resposta em resultados)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -597,7 +705,16 @@
     "explicacao_acerto": "Correto! (cara, cara), (cara, coroa), (coroa, cara) e (coroa, coroa): 4 resultados.",
     "explicacao_erro": "(cara, cara), (cara, coroa), (coroa, cara) e (coroa, coroa): 4 resultados.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "moeda",
+        "quantidade": 2
+      }
+    }
   },
   {
     "id": "9E2.4_q060",
@@ -605,7 +722,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Ao lançar um dado comum, sair um número menor que 7 é um evento certo, com probabilidade 100%.",
+    "enunciado": "Ao lançar o dado da figura, sair um número menor que 7 é um evento certo, com probabilidade 100%.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -613,7 +730,15 @@
     "explicacao_acerto": "Correto! Todos os 6 resultados são menores que 7: p = <span class=\"frac\"><span>6</span><span>6</span></span> = 1 = 100%.",
     "explicacao_erro": "Todos os 6 resultados são menores que 7: p = <span class=\"frac\"><span>6</span><span>6</span></span> = 1 = 100%.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado"
+      }
+    }
   },
   {
     "id": "9E2.4_q061",
@@ -621,7 +746,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Uma caixa tem 2 bolas vermelhas e 6 azuis. A probabilidade de sortear uma vermelha é <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "enunciado": "A caixa da figura tem bolas vermelhas e azuis, todas do mesmo tamanho. A probabilidade de sortear uma vermelha é <span class=\"frac\"><span>1</span><span>3</span></span>.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -629,7 +754,26 @@
     "explicacao_acerto": "Correto, é falso! São 2 + 6 = 8 bolas, e 2 são vermelhas: p = <span class=\"frac\"><span>2</span><span>8</span></span> = <span class=\"frac\"><span>1</span><span>4</span></span>. O <span class=\"frac\"><span>1</span><span>3</span></span> aparece quando se divide vermelhas por azuis.",
     "explicacao_erro": "São 2 + 6 = 8 bolas, e 2 são vermelhas: p = <span class=\"frac\"><span>2</span><span>8</span></span> = <span class=\"frac\"><span>1</span><span>4</span></span>. O <span class=\"frac\"><span>1</span><span>3</span></span> aparece quando se divide vermelhas por azuis.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "recipiente": "caixa",
+        "bolas": [
+          {
+            "cor": "vermelha",
+            "quantidade": 2
+          },
+          {
+            "cor": "azul",
+            "quantidade": 6
+          }
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q062",
@@ -637,7 +781,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Um dado comum de 6 faces é lançado. Qual é a probabilidade de sair um número par?",
+    "enunciado": "O dado da figura é lançado. Qual é a probabilidade de sair um número par?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -657,7 +801,15 @@
     "explicacao_acerto": "Correto! Possíveis: 6 (de 1 a 6). Favoráveis: 2, 4, 6 (3). p = <span class=\"frac\"><span>3</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
     "explicacao_erro": "Possíveis: 6 (de 1 a 6). Favoráveis: 2, 4, 6 (3). p = <span class=\"frac\"><span>3</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado"
+      }
+    }
   },
   {
     "id": "9E2.4_q063",
@@ -721,7 +873,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma roleta tem 10 partes iguais, e 6 delas são verdes. Qual é a probabilidade de parar numa parte verde?",
+    "enunciado": "A roleta da figura tem 10 partes iguais. Qual é a probabilidade de parar numa parte verde?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -741,7 +893,27 @@
     "explicacao_acerto": "Correto! Possíveis: 10 partes. Favoráveis: as partes verdes (6). p = <span class=\"frac\"><span>6</span><span>10</span></span> = <span class=\"frac\"><span>3</span><span>5</span></span>.",
     "explicacao_erro": "Possíveis: 10 partes. Favoráveis: as partes verdes (6). p = <span class=\"frac\"><span>6</span><span>10</span></span> = <span class=\"frac\"><span>3</span><span>5</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "roleta",
+        "setores": [
+          "verde",
+          "cinza",
+          "verde",
+          "cinza",
+          "verde",
+          "verde",
+          "cinza",
+          "verde",
+          "cinza",
+          "verde"
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q066",
@@ -749,7 +921,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Uma caixa tem 3 bolas vermelhas, 2 bolas azuis e 5 bolas brancas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade de a bola NÃO ser branca?",
+    "enunciado": "A caixa da figura tem bolas vermelhas, azuis e brancas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade de a bola NÃO ser branca?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -769,7 +941,30 @@
     "explicacao_acerto": "Correto! Possíveis: 3 + 2 + 5 = 10 bolas. Favoráveis: as vermelhas e as azuis (5). p = <span class=\"frac\"><span>5</span><span>10</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
     "explicacao_erro": "Possíveis: 3 + 2 + 5 = 10 bolas. Favoráveis: as vermelhas e as azuis (5). p = <span class=\"frac\"><span>5</span><span>10</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "recipiente": "caixa",
+        "bolas": [
+          {
+            "cor": "vermelha",
+            "quantidade": 3
+          },
+          {
+            "cor": "azul",
+            "quantidade": 2
+          },
+          {
+            "cor": "branca",
+            "quantidade": 5
+          }
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q067",
@@ -777,7 +972,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": false,
-    "enunciado": "Três moedas são lançadas. Quantos resultados tem o espaço amostral?",
+    "enunciado": "As três moedas da figura são lançadas. Quantos resultados tem o espaço amostral?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -797,7 +992,16 @@
     "explicacao_acerto": "Correto! 2 · 2 · 2 = 8.",
     "explicacao_erro": "2 · 2 · 2 = 8.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "moeda",
+        "quantidade": 3
+      }
+    }
   },
   {
     "id": "9E2.4_q068",
@@ -805,7 +1009,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma roleta tem 5 partes iguais, e 4 delas são brancas. Qual é a probabilidade de parar numa parte branca?",
+    "enunciado": "A roleta da figura tem 5 partes iguais. Qual é a probabilidade de parar numa parte branca?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -825,7 +1029,22 @@
     "explicacao_acerto": "Correto! Possíveis: 5 partes. Favoráveis: as partes brancas (4). p = <span class=\"frac\"><span>4</span><span>5</span></span>.",
     "explicacao_erro": "Possíveis: 5 partes. Favoráveis: as partes brancas (4). p = <span class=\"frac\"><span>4</span><span>5</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "roleta",
+        "setores": [
+          "branca",
+          "branca",
+          "cinza",
+          "branca",
+          "branca"
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q069",
@@ -889,7 +1108,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Um dado comum de 6 faces é lançado. Qual é a probabilidade de sair o número 1?",
+    "enunciado": "O dado da figura é lançado. Qual é a probabilidade de sair o número 1?",
     "fonte": {
       "tipo": "autoral"
     },
@@ -909,7 +1128,15 @@
     "explicacao_acerto": "Correto! Possíveis: 6 (de 1 a 6). Favoráveis: 1 (1). p = <span class=\"frac\"><span>1</span><span>6</span></span>.",
     "explicacao_erro": "Possíveis: 6 (de 1 a 6). Favoráveis: 1 (1). p = <span class=\"frac\"><span>1</span><span>6</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado"
+      }
+    }
   },
   {
     "id": "9E2.4_q072",
@@ -973,7 +1200,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Um dado comum de 6 faces é lançado. A probabilidade de sair o número 1 é <span class=\"frac\"><span>1</span><span>6</span></span>.",
+    "enunciado": "O dado da figura é lançado. A probabilidade de sair o número 1 é <span class=\"frac\"><span>1</span><span>6</span></span>.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -982,7 +1209,15 @@
     "explicacao_acerto": "Correto! Possíveis: 6 (de 1 a 6). Favoráveis: 1 (1). p = <span class=\"frac\"><span>1</span><span>6</span></span>.",
     "explicacao_erro": "Possíveis: 6 (de 1 a 6). Favoráveis: 1 (1). p = <span class=\"frac\"><span>1</span><span>6</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado"
+      }
+    }
   },
   {
     "id": "9E2.4_q075",
@@ -1024,7 +1259,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Um dado comum de 6 faces é lançado. A probabilidade de sair o número 1 é <span class=\"frac\"><span>1</span><span>5</span></span>.",
+    "enunciado": "O dado da figura é lançado. A probabilidade de sair o número 1 é <span class=\"frac\"><span>1</span><span>5</span></span>.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1033,7 +1268,15 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é <span class=\"frac\"><span>1</span><span>5</span></span>. Dividiu os favoráveis pelos desfavoráveis. O denominador é o total de resultados: 6. Possíveis: 6 (de 1 a 6). Favoráveis: 1 (1). p = <span class=\"frac\"><span>1</span><span>6</span></span>.",
     "explicacao_erro": "O valor certo não é <span class=\"frac\"><span>1</span><span>5</span></span>. Dividiu os favoráveis pelos desfavoráveis. O denominador é o total de resultados: 6. Possíveis: 6 (de 1 a 6). Favoráveis: 1 (1). p = <span class=\"frac\"><span>1</span><span>6</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado"
+      }
+    }
   },
   {
     "id": "9E2.4_q078",
@@ -1058,7 +1301,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Duas moedas são lançadas. A probabilidade de sair cara nas duas é <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "enunciado": "As duas moedas da figura são lançadas. A probabilidade de sair cara nas duas é <span class=\"frac\"><span>3</span><span>4</span></span>.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1067,7 +1310,16 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é <span class=\"frac\"><span>3</span><span>4</span></span>. <span class=\"frac\"><span>3</span><span>4</span></span> é a chance de NÃO sair cara nas duas. Possíveis: 4 (cara-cara, cara-coroa, coroa-cara, coroa-coroa). Favoráveis: {cara-cara}. p = <span class=\"frac\"><span>1</span><span>4</span></span>.",
     "explicacao_erro": "O valor certo não é <span class=\"frac\"><span>3</span><span>4</span></span>. <span class=\"frac\"><span>3</span><span>4</span></span> é a chance de NÃO sair cara nas duas. Possíveis: 4 (cara-cara, cara-coroa, coroa-cara, coroa-coroa). Favoráveis: {cara-cara}. p = <span class=\"frac\"><span>1</span><span>4</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "moeda",
+        "quantidade": 2
+      }
+    }
   },
   {
     "id": "9E2.4_q080",
@@ -1075,7 +1327,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma urna tem 6 bolas vermelhas e 4 bolas azuis, todas iguais no tamanho. Uma bola é sorteada. A probabilidade de sair uma bola vermelha é 60%.",
+    "enunciado": "A urna da figura tem bolas vermelhas e azuis, todas do mesmo tamanho. Uma bola é sorteada. A probabilidade de sair uma bola vermelha é 60%.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1084,7 +1336,26 @@
     "explicacao_acerto": "Correto! p = <span class=\"frac\"><span>6</span><span>10</span></span> = 0,6 = 60%.",
     "explicacao_erro": "p = <span class=\"frac\"><span>6</span><span>10</span></span> = 0,6 = 60%.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "recipiente": "urna",
+        "bolas": [
+          {
+            "cor": "vermelha",
+            "quantidade": 6
+          },
+          {
+            "cor": "azul",
+            "quantidade": 4
+          }
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q081",
@@ -1126,7 +1397,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Um dado comum de 6 faces é lançado. A probabilidade de sair um número menor que 3 é <span class=\"frac\"><span>2</span><span>4</span></span>.",
+    "enunciado": "O dado da figura é lançado. A probabilidade de sair um número menor que 3 é <span class=\"frac\"><span>2</span><span>4</span></span>.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1135,7 +1406,15 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é <span class=\"frac\"><span>2</span><span>4</span></span>. Dividiu os favoráveis pelos desfavoráveis. O denominador é o total de resultados: 6. Possíveis: 6 (de 1 a 6). Favoráveis: 1, 2 (2). p = <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>.",
     "explicacao_erro": "O valor certo não é <span class=\"frac\"><span>2</span><span>4</span></span>. Dividiu os favoráveis pelos desfavoráveis. O denominador é o total de resultados: 6. Possíveis: 6 (de 1 a 6). Favoráveis: 1, 2 (2). p = <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado"
+      }
+    }
   },
   {
     "id": "9E2.4_q084",
@@ -1143,7 +1422,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Uma caixa tem 1 bola amarela, 1 bola azul e 4 bolas verdes, todas do mesmo tamanho. Uma bola é sorteada. A probabilidade de a bola NÃO ser verde é <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "enunciado": "A caixa da figura tem bolas amarelas, azuis e verdes, todas do mesmo tamanho. Uma bola é sorteada. A probabilidade de a bola NÃO ser verde é <span class=\"frac\"><span>1</span><span>3</span></span>.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1152,7 +1431,30 @@
     "explicacao_acerto": "Correto! Possíveis: 1 + 1 + 4 = 6 bolas. Favoráveis: as amarelas e as azuis (2). p = <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>.",
     "explicacao_erro": "Possíveis: 1 + 1 + 4 = 6 bolas. Favoráveis: as amarelas e as azuis (2). p = <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "recipiente": "caixa",
+        "bolas": [
+          {
+            "cor": "amarela",
+            "quantidade": 1
+          },
+          {
+            "cor": "azul",
+            "quantidade": 1
+          },
+          {
+            "cor": "verde",
+            "quantidade": 4
+          }
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q085",
@@ -1177,7 +1479,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma roleta tem 8 partes iguais, e 4 delas são azuis. A probabilidade de parar numa parte azul é <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "enunciado": "A roleta da figura tem 8 partes iguais. A probabilidade de parar numa parte azul é <span class=\"frac\"><span>1</span><span>2</span></span>.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1186,7 +1488,25 @@
     "explicacao_acerto": "Correto! Possíveis: 8 partes. Favoráveis: as partes azuis (4). p = <span class=\"frac\"><span>4</span><span>8</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
     "explicacao_erro": "Possíveis: 8 partes. Favoráveis: as partes azuis (4). p = <span class=\"frac\"><span>4</span><span>8</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "roleta",
+        "setores": [
+          "azul",
+          "cinza",
+          "azul",
+          "cinza",
+          "azul",
+          "cinza",
+          "azul",
+          "cinza"
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q087",
@@ -1211,7 +1531,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Duas moedas são lançadas. A probabilidade de sair pelo menos uma cara é <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "enunciado": "As duas moedas da figura são lançadas. A probabilidade de sair pelo menos uma cara é <span class=\"frac\"><span>3</span><span>4</span></span>.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1220,7 +1540,16 @@
     "explicacao_acerto": "Correto! Possíveis: 4 (cara-cara, cara-coroa, coroa-cara, coroa-coroa). Favoráveis: {cara-cara, cara-coroa, coroa-cara}. p = <span class=\"frac\"><span>3</span><span>4</span></span>.",
     "explicacao_erro": "Possíveis: 4 (cara-cara, cara-coroa, coroa-cara, coroa-coroa). Favoráveis: {cara-cara, cara-coroa, coroa-cara}. p = <span class=\"frac\"><span>3</span><span>4</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "moeda",
+        "quantidade": 2
+      }
+    }
   },
   {
     "id": "9E2.4_q089",
@@ -1228,7 +1557,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma roleta tem 10 partes iguais, e 7 delas são pretas. A probabilidade de parar numa parte preta é <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "enunciado": "A roleta da figura tem 10 partes iguais. A probabilidade de parar numa parte preta é <span class=\"frac\"><span>3</span><span>5</span></span>.",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1237,7 +1566,27 @@
     "explicacao_acerto": "Correto, é falso! O valor certo não é <span class=\"frac\"><span>3</span><span>5</span></span>. Esqueceu um dos resultados favoráveis: são 7 (as partes pretas). Possíveis: 10 partes. Favoráveis: as partes pretas (7). p = <span class=\"frac\"><span>7</span><span>10</span></span>.",
     "explicacao_erro": "O valor certo não é <span class=\"frac\"><span>3</span><span>5</span></span>. Esqueceu um dos resultados favoráveis: são 7 (as partes pretas). Possíveis: 10 partes. Favoráveis: as partes pretas (7). p = <span class=\"frac\"><span>7</span><span>10</span></span>.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "roleta",
+        "setores": [
+          "preta",
+          "cinza",
+          "preta",
+          "preta",
+          "preta",
+          "cinza",
+          "preta",
+          "preta",
+          "cinza",
+          "preta"
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q090",
@@ -1245,7 +1594,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma urna tem 6 bolas brancas e 14 bolas amarelas, todas iguais no tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola branca? (resposta em %)",
+    "enunciado": "A urna da figura tem bolas brancas e amarelas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola branca? (resposta em %)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1264,7 +1613,26 @@
     "explicacao_acerto": "Correto! p = <span class=\"frac\"><span>6</span><span>20</span></span> = 0,3 = 30%.",
     "explicacao_erro": "p = <span class=\"frac\"><span>6</span><span>20</span></span> = 0,3 = 30%.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "recipiente": "urna",
+        "bolas": [
+          {
+            "cor": "branca",
+            "quantidade": 6
+          },
+          {
+            "cor": "amarela",
+            "quantidade": 14
+          }
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q091",
@@ -1272,7 +1640,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": false,
-    "enunciado": "Duas moedas são lançadas. Quantos resultados tem o espaço amostral? (resposta em resultados)",
+    "enunciado": "As duas moedas da figura são lançadas. Quantos resultados tem o espaço amostral? (resposta em resultados)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1291,7 +1659,16 @@
     "explicacao_acerto": "Correto! {cara-cara, cara-coroa, coroa-cara, coroa-coroa}: 2 · 2 = 4.",
     "explicacao_erro": "{cara-cara, cara-coroa, coroa-cara, coroa-coroa}: 2 · 2 = 4.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "moeda",
+        "quantidade": 2
+      }
+    }
   },
   {
     "id": "9E2.4_q092",
@@ -1299,7 +1676,7 @@
     "tipo": "numerica",
     "dificuldade": "dificil",
     "contextualizada": false,
-    "enunciado": "Dois dados comuns são lançados. Quantos resultados tem o espaço amostral? (resposta em resultados)",
+    "enunciado": "Os dois dados da figura são lançados. Quantos resultados tem o espaço amostral? (resposta em resultados)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1318,7 +1695,16 @@
     "explicacao_acerto": "Correto! 6 · 6 = 36.",
     "explicacao_erro": "6 · 6 = 36.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "dado",
+        "quantidade": 2
+      }
+    }
   },
   {
     "id": "9E2.4_q093",
@@ -1326,7 +1712,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma urna tem 2 bolas brancas e 3 bolas vermelhas, todas iguais no tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola branca? (resposta em %)",
+    "enunciado": "A urna da figura tem bolas brancas e vermelhas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola branca? (resposta em %)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1345,7 +1731,26 @@
     "explicacao_acerto": "Correto! p = <span class=\"frac\"><span>2</span><span>5</span></span> = 0,4 = 40%.",
     "explicacao_erro": "p = <span class=\"frac\"><span>2</span><span>5</span></span> = 0,4 = 40%.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "recipiente": "urna",
+        "bolas": [
+          {
+            "cor": "branca",
+            "quantidade": 2
+          },
+          {
+            "cor": "vermelha",
+            "quantidade": 3
+          }
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q094",
@@ -1407,7 +1812,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma urna tem 12 bolas azuis e 8 bolas pretas, todas iguais no tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola azul? (resposta em %)",
+    "enunciado": "A urna da figura tem bolas azuis e pretas, todas do mesmo tamanho. Uma bola é sorteada. Qual é a probabilidade, em porcentagem, de sair uma bola azul? (resposta em %)",
     "fonte": {
       "tipo": "autoral"
     },
@@ -1426,7 +1831,26 @@
     "explicacao_acerto": "Correto! p = <span class=\"frac\"><span>12</span><span>20</span></span> = 0,6 = 60%.",
     "explicacao_erro": "p = <span class=\"frac\"><span>12</span><span>20</span></span> = 0,6 = 60%.",
     "uso": "pratica",
-    "ativa": true
+    "ativa": true,
+    "arquivo": "questoes/9E2.4.json",
+    "habilidadeDoArquivo": "9E2.4",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "recipiente": "urna",
+        "bolas": [
+          {
+            "cor": "azul",
+            "quantidade": 12
+          },
+          {
+            "cor": "preta",
+            "quantidade": 8
+          }
+        ]
+      }
+    }
   },
   {
     "id": "9E2.4_q097",
