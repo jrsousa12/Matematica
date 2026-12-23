@@ -61,12 +61,14 @@ try {
 
   // Versão nova do app: o cache das imagens fica.
   const sw = join(app, 'sw.js');
+  const velha = readFileSync(sw, 'utf8').match(/VERSAO = '([^']+)'/)[1];
   writeFileSync(sw, readFileSync(sw, 'utf8').replace(/VERSAO = '([^']*-v)[^']+'/, "VERSAO = '$19.9.9'"));
   await page.evaluate(async () => (await navigator.serviceWorker.getRegistration()).update());
-  for (let i = 0; i < 120; i++) { const k = await page.evaluate(() => caches.keys());
-    if (k.includes('mat9-v9.9.9') && !k.includes('mat9-v1.45.0')) break; await page.waitForTimeout(500); }
+  for (let i = 0; i < 200; i++) { const k = await page.evaluate(() => caches.keys()); // a versão nova só apaga a velha ao assumir
+    if (k.includes('mat9-v9.9.9') && !k.includes(velha)) break; await page.waitForTimeout(500); }
   const chaves = await page.evaluate(() => caches.keys());
-  ok(chaves.includes('mat9-v9.9.9') && !chaves.includes('mat9-v1.45.0'), 'a versão nova do app assumiu e apagou a versão velha');
+  console.log('     caches:', chaves.join(', '));
+  ok(chaves.includes('mat9-v9.9.9') && !chaves.includes(velha), 'a versão nova do app assumiu e apagou a versão velha');
   ok(JSON.stringify(await guardadas('mat9-imagens')) === JSON.stringify(imgs1), 'a versão nova do app não apagou as imagens baixadas');
 
   // Uma imagem sai do conteúdo: a próxima abertura apaga do aparelho.

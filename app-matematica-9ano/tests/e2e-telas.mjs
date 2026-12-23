@@ -93,6 +93,8 @@ const base = { tipo: 'multipla_escolha', dificuldade: 'facil', uso: 'diagnostica
 await C.gravar('questoes_hab', ['d1', 'd2'].map((id, i) => ({ ...base, id: `diag_${id}`, habilidade: '9N1.5' }))
   .concat(['d3', 'd4'].map((id) => ({ ...base, id: `diag_${id}`, habilidade: '9N2.1' }))));
 await C.abrir('#/home');
+await C.page.locator('.trilha-topo').waitFor(); // espera a tela, não um tempo fixo
+await C.page.locator('[data-story^=diagnostica]').first().waitFor({ timeout: 3000 }).catch(() => {});
 ok((await C.page.locator('[data-story^=diagnostica]').count()) === 1, 'story da diagnóstica aparece');
 await acionarStory(C.page, await C.page.locator('[data-story^=diagnostica]').getAttribute('data-story')); await C.page.waitForTimeout(300);
 for (let i = 0; i < 4; i++) {
@@ -107,6 +109,8 @@ ok(dom.find((d) => d.habilidade === '9N1.5').inicio === 'reforco' && dom.find((d
   '0 de 2 começa em reforço e 2 de 2 começa adiantada');
 ok((await C.ler('progresso', 'aluno')).xp_total === 30, 'diagnóstica dá só o bônus de concluir (30 XP)');
 await C.abrir('#/home');
+await C.page.locator('.trilha-topo').waitFor(); // espera a tela, não um tempo fixo
+await C.page.locator('[data-story^=diagnostica]').first().waitFor({ timeout: 3000 }).catch(() => {});
 ok((await C.page.locator('[data-story^=diagnostica]').count()) === 0, 'a diagnóstica não reaparece depois de feita');
 
 // ---- Troca de celular: o JSON exportado restaura tudo num celular novo
