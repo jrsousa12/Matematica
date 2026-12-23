@@ -161,3 +161,28 @@ Técnicas (resolvidas na Fase 1, com recomendação para o professor aprovar):
 ## Situação em 21/12/2026 (conferida; não refazer)
 
 Fases **0 a 6 feitas**. **Fase 8 (QA pré-turma)** feita pelo professor em 21/12/2026 (2 celulares, modo avião). **Fase 7 (conteúdo do 1º bimestre)**: o banco está com **3.150 questões em 59 habilidades**, 56 com 50 ou mais e 3 abaixo (faltam 5, só no 2º bimestre; o 1º bimestre está fechado, com 50 ou mais em todas as habilidades); 1.609 dessas entraram no `teste` do pacote de 20/12 **sem a revisão das fichas**, e o professor ainda precisa revisá-las. Os avisos de questão difícil faltando em 9N1.1, 9N1.7 e 9N1.9 já foram resolvidos (as três têm questões difíceis: 10, 10 e 8). Falta o material da primeira avaliação, o calendário escolar 2027 e a passagem ao `main`. Números sempre por `node ferramentas/contar-questoes.mjs`.
+
+## Revisão de 23/12/2026 (medida no repositório; a ordem é proposta, aguarda validação do professor)
+
+Prevalece sobre a "Situação em 21/12/2026". Banco: **3.218 questões, 59 habilidades, todas com 50 ou mais**, 49% com apoio visual.
+
+**Lacunas que o panorama não mostrava:**
+
+| Lacuna | Medida |
+| :--- | :--- |
+| Lições do 1º bimestre | **8 das 11 habilidades sem nenhuma lição:** 9N1.1, 9N1.2, 9N1.4, 9N1.7, 9N1.9, 9N1.11, 9N2.1 e 9N2.4. A 9N1.8 só tem lição provisória. As 48 habilidades dos outros bimestres têm lição. |
+| Contas não conferidas por programa | **2.268 questões** (218 no 1º bimestre) sem `conta` nem solução escrita: o `conferir-calculo --2027 --detalhe` lista os IDs. O V/F (426) também se confere só pela explicação. |
+| Diagnóstica no app | Motor pronto, **0 questões** com `uso: "diagnostica"`. Para o 1º bimestre: 22 (2 por habilidade). |
+| Promessas da seção 8 sem código | Férias, recessos e feriados (a sequência não congela), missão de férias, celular compartilhado, trilha adaptada (só o campo na exportação), nota de participação no painel. |
+
+**Ordem proposta até a turma começar:**
+
+1. Conferir as 218 contas do 1º bimestre (Claude), antes de o professor revisar as fichas.
+2. Escrever as lições das 8 habilidades, em lotes de 2 ou 3 (Claude propõe, professor aprova).
+3. Revisão das fichas do 1º bimestre (professor), já com as contas conferidas.
+4. 22 questões da diagnóstica do app (podem aproveitar o material da primeira avaliação).
+5. Calendário 2027 (datas do professor), com férias e feriados congelando a sequência.
+6. `antes-do-main` e passagem ao `main`, com uma ou duas semanas de folga antes da aula.
+
+Depois do início: contas e fichas dos bimestres 2 a 4, cada um até 3 semanas antes de começar; nota de participação antes do fim do 1º bimestre.
+Decidir com o professor: celular compartilhado e trilha adaptada (só se houver aluno que precise); preços da Loja.
