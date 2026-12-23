@@ -104,11 +104,17 @@ export async function renderizar() {
   const execucao = ++renderizando;
   let { nome, params } = lerHash();
   const temPerfil = Boolean(await obterPerfil());
+  if (execucao !== renderizando) return; // o aluno já pediu outra tela
   if (!temPerfil && nome !== 'onboarding') nome = 'onboarding';
   if (temPerfil && nome === 'onboarding') nome = 'home';
   const rota = ROTAS[nome] || ROTAS.home;
 
-  const container = document.getElementById('conteudo');
+  // Cada abertura ganha uma área nova: a tela que atrasar escreve numa área que já saiu da página, sem cobrir a atual.
+  const anterior = document.getElementById('conteudo');
+  const container = anterior.cloneNode(false);
+  anterior.replaceWith(container);
+  let pronta = false;
+  const irPara = (caminho) => { if (pronta || execucao === renderizando) navegar(caminho); }; // tela atrasada não puxa o aluno
   document.body.classList.toggle('sem-barra', !rota.barra);
   document.getElementById('titulo-pagina').textContent = rota.titulo;
   document.getElementById('topo-extra').textContent = '';
@@ -116,8 +122,9 @@ export async function renderizar() {
   mostrarMoedas(rota.barra && nome !== 'loja', execucao);
   container.innerHTML = htmlCarregando();
   try {
+    await rota.modulo.render(container, params, { navegar: irPara });
+    pronta = true;
     if (execucao !== renderizando) return;
-    await rota.modulo.render(container, params, { navegar });
     window.scrollTo(0, 0);
     container.focus({ preventScroll: true });
   } catch (erro) {

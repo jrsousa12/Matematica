@@ -86,6 +86,7 @@ export async function render(container, params, { navegar }) {
     dia, miniLivre, desafios, vistos: lerStoriesVistos(dia), instalar: instalarEmAberto(), ios: emIphone(),
     novosVisuais: mostrarAvisoVisuais(), passagem: mostrarAvisoPassagem(), curiosidade: await textoCuriosidade(r)
   };
+  if (container.isConnected === false) return; // outra tela já abriu por cima
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
   const trilha = montarTrilha(mapa.bimestres, r.habilidade, { chefoes: r.chefoes || [], trofeus: r.trofeus || [] });
   const balao = trilha.agora ? botaoAgora(r) : null;
