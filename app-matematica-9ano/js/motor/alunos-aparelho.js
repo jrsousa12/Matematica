@@ -33,4 +33,9 @@ export function guardarAluno(lista, aluno) {
   return normalizarLista([aluno, ...lista.filter((a) => a.n !== aluno.n)]);
 }
 
+// Compara sem ligar para maiúsculas, acentos e espaços a mais.
+const semAcento = (t) => String(t ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim().replace(/\s+/g, ' ');
+export const nomeRepetido = (lista, nome) => lista.some((a) => semAcento(a.nome) === semAcento(nome));
+export const primeiroNome = (nome) => String(nome ?? '').trim().split(/\s+/)[0];
+
 export const tirarAluno = (lista, n) => lista.filter((a) => a.n !== n);

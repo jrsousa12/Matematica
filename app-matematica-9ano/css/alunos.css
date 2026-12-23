@@ -1,0 +1,31 @@
+/* Celular compartilhado: "Quem vai estudar?" e a senha de 4 números (js/ui/alunos-escolher.js e teclado-senha.js). */
+.escolher__aluno { display: flex; align-items: center; gap: var(--esp-3); width: 100%; text-align: left; cursor: pointer; }
+.escolher__aluno strong { display: block; overflow-wrap: anywhere; }
+.escolher__aluno small { display: block; font-size: var(--texto-sm); color: var(--cor-texto-suave); }
+.escolher__letra {
+  flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
+  border: 3px solid var(--ic-contorno); color: var(--ic-contorno); font-family: var(--fonte-titulo); font-size: var(--texto-lg);
+}
+.escolher__letra--1 { background: var(--ic-ciano); }
+.escolher__letra--2 { background: var(--ic-coral); }
+.escolher__letra--3 { background: var(--ic-amarelo); }
+.escolher__letra--4 { background: var(--ic-verde); }
+
+/* Botão transparente: o contorno é da cor do texto do céu (nos outros visuais, da borda comum) */
+.botao.escolher__adicionar, :root[data-visual="ceu"] .botao.escolher__adicionar { border: 2px solid var(--ceu-vidro-borda, var(--cor-borda)); }
+
+.senha { max-width: 340px; margin-inline: auto; }
+.senha h1:focus, .escolher h1:focus { outline: none; }
+.senha__pontos { display: flex; justify-content: center; gap: var(--esp-4); }
+.senha__pontos i { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--cor-texto); }
+.senha__pontos i.on { background: var(--cor-texto); }
+.senha__erro { min-height: 2.4em; border-radius: var(--raio-sm); padding: var(--esp-2); text-align: center; font-weight: 600; font-size: var(--texto-sm); }
+.senha__erro:not(:empty) { background: var(--cor-erro-suave); color: var(--cor-erro); }
+.senha__teclas { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-3); }
+.senha__teclas .tecla { color: var(--folha-texto, var(--cor-texto)); }
+
+/* Arquipélago: texto direto sobre o mar é claro */
+:root[data-visual="arquipelago"] :is(.escolher__adicionar, .senha > .botao--fantasma) { color: #fff; border-color: #fff; }
+:root[data-visual="arquipelago"] .senha > .botao--fantasma { border-color: transparent; }
+:root[data-visual="arquipelago"] .senha__pontos i { border-color: #fff; }
+:root[data-visual="arquipelago"] .senha__pontos i.on { background: #fff; }

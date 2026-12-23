@@ -82,6 +82,7 @@ ok((await B.page.locator('#erro-codigo').innerText()).includes('não confere'), 
 await B.page.fill('#codigo', codigoLiberacao(3).toLowerCase()); await B.page.click('#form-codigo button'); await B.page.waitForTimeout(500);
 ok((await B.page.locator('a[data-habilidade]').count()) === 3, 'código libera as 3 primeiras habilidades');
 await B.abrir('#/home');
+await B.page.locator('[data-acao=missao]').first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
 ok((await B.page.locator('[data-acao=missao]').count()) === 1, 'com o código, a missão do dia aparece');
 
 // ---- Diagnóstica: só para o bimestre liberado e com questões próprias; sem correção na hora
@@ -125,6 +126,7 @@ await D.page.fill('#texto-progresso', json); await D.page.click('[data-acao=rest
 const prog = await D.ler('progresso', 'aluno');
 ok(prog.xp_total === antes.progresso.xp_total && (await D.ler('respostas')).length === antes.respostas.length, 'restaurar devolve XP e respostas');
 ok((await D.ler('perfil', 'aluno')).nome === 'Aluno Diagnostica', 'restaurar devolve o perfil');
+await D.page.locator('.trilha-topo').first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
 ok(await D.page.locator('.trilha-topo').count() === 1, 'abre direto na tela inicial (a trilha)');
 ok((await D.page.locator('[data-story^=diagnostica]').count()) === 0, 'diagnóstica feita continua feita');
 

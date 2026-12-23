@@ -9,6 +9,8 @@ import { aplicarCeu } from './ceu-dia.js';
 import { htmlEscolhaAparencia, ligarAparencia } from './aparencia.js';
 import { esc } from './comum.js';
 import { abrirRestauracao } from './restaurar.js';
+import { lerAlunos, sairDoAluno, sincronizarNome } from '../db/alunos-aparelho.js';
+import { NUMERO_ATIVO } from '../util/aluno-ativo.js';
 import { htmlCeuMini } from './ceu-mapa.js';
 
 // Céu do ano todo, ainda apagado (11, 17, 17 e 14 habilidades por bimestre).
@@ -18,6 +20,7 @@ export const ceuApagado = () => htmlCeuMini([11, 17, 17, 14].map((n, i) => ({
 
 export async function render(container, params, { navegar }) {
   const turma = await turmaConfigurada();
+  const daLista = lerAlunos().find((a) => a.n === NUMERO_ATIVO); // celular compartilhado: o nome já foi digitado
   container.innerHTML = `
     <div class="pilha tela-ceu abertura">
       <div class="pilha-sm centro">
@@ -43,13 +46,14 @@ export async function render(container, params, { navegar }) {
           <p class="pequeno suave">Se você já usava o app, recupere o seu progresso pelo último arquivo exportado.</p>
           <button class="botao botao--secundario" type="button" id="restaurar">Restaurar meu progresso</button>
         </section>
+        ${daLista ? '<button class="botao botao--fantasma" type="button" id="trocar-aluno">Trocar de aluno</button>' : ''}
       </div>
 
       <form class="card pilha oculto" id="form-cadastro" novalidate>
         <h2>Como você se chama?</h2>
         <div class="campo">
           <label for="nome">Seu nome</label>
-          <input id="nome" name="nome" autocomplete="name" required>
+          <input id="nome" name="nome" autocomplete="name" value="${esc(daLista?.nome)}" required>
           <span class="erro-campo" data-erro="nome"></span>
         </div>
         <label class="caixa-check">
@@ -102,6 +106,7 @@ export async function render(container, params, { navegar }) {
   container.querySelector('#voltar-passo').addEventListener('click', () => irPara(1));
   container.querySelector('#voltar-passo-2').addEventListener('click', () => irPara(2));
   container.querySelector('#restaurar').addEventListener('click', () => abrirRestauracao(navegar));
+  container.querySelector('#trocar-aluno')?.addEventListener('click', sairDoAluno);
   const entrada = () => ({ nome: form.nome.value, aceite: form.aceite.checked });
   const mostrarErros = (erros) => {
     form.querySelectorAll('[data-erro]').forEach((el) => { el.textContent = erros[el.dataset.erro] || ''; });
@@ -120,7 +125,7 @@ export async function render(container, params, { navegar }) {
     comecar.disabled = true;
     const r = await cadastrar(entrada());
     comecar.disabled = false;
-    if (r.valido) navegar('tour');
+    if (r.valido) { sincronizarNome(r.dados.nome); navegar('tour'); }
     else { irPara(2); mostrarErros(r.erros); }
   });
 }

@@ -14,6 +14,8 @@ import { aplicarCeu, ligarRelogioCeu } from './ui/ceu-dia.js';
 import { aplicarTemaGuardado } from './db/loja-repo.js';
 import { observarRedeEAtualizacao } from './ui/estados.js';
 import { registrarComAvisoDeVersao } from './ui/aviso-versao.js';
+import { escolherAluno } from './ui/alunos-escolher.js';
+import { sincronizarNome } from './db/alunos-aparelho.js';
 import { hoje } from './util/datas.js';
 import { marcarAmbiente } from './util/ambiente.js';
 import { ligarImagens } from './ui/imagem-ampliar.js';
@@ -35,7 +37,9 @@ async function pedirPersistencia() {
 }
 
 async function executarRotina() {
-  if (!(await obterPerfil())) return;
+  const perfil = await obterPerfil();
+  if (!perfil) return;
+  sincronizarNome(perfil.nome);
   diaDaRotina = hoje();
   await rotinaDiaria();
   aplicarTemaGuardado();
@@ -64,6 +68,7 @@ async function boot() {
   registrarComAvisoDeVersao();
   observarRedeEAtualizacao();
   await pedirPersistencia();
+  await escolherAluno(document.getElementById('conteudo')); // celular compartilhado: antes de abrir o banco
   try {
     await carregarConteudo(APP_VERSION);
   } catch (erro) {

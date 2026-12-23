@@ -1,7 +1,7 @@
 # Plano: celular compartilhado (23/12/2026)
 
 Prévia aprovada pelo professor ("tudo A", senha de 4 números): https://claude.ai/artifact/Xo3SaG8dVnu11WTp3cGddh
-Situação: **aprovado em 23/12/2026, com tudo A.** C1 feita (app 2.20.0, sem tela). Próxima: C2.
+Situação: **aprovado em 23/12/2026, com tudo A.** C1 (app 2.20.0) e C2 (app 2.21.0) feitas no `teste`. Próxima: C3.
 
 ## Ideia
 
@@ -23,7 +23,7 @@ A senha evita confusão entre colegas. Ela não protege contra quem entende de c
 | Parte | O que faz | Testes |
 |---|---|---|
 | C1 (feita) | Lista de alunos, senha e escolha do banco (sem tela) | Unitários; `e2e-banco-antigo` prova que o aluno de hoje continua igual |
-| C2 | "Quem vai estudar?", senha, "Adicionar outro aluno" e "Trocar de aluno" no Perfil | Ponta a ponta com 2 alunos: progressos separados, exportações separadas, modo avião |
+| C2 (feita) | "Quem vai estudar?", senha, "Adicionar outro aluno" e "Trocar de aluno" no Perfil | Ponta a ponta com 2 alunos: progressos separados, exportações separadas, modo avião |
 | C3 | Esqueceu a senha e tirar um aluno do aparelho | Ponta a ponta e unitários |
 
 ## Decisões do professor (23/12/2026: A nas três)

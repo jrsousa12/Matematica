@@ -90,3 +90,32 @@ test('aluno sem senha não entra com nenhuma; lista estragada vira vazia; falha 
   assert.throws(() => dados.gravarAlunos([{ n: 1, nome: 'Ana' }]));
   limpar();
 });
+
+test('nome repetido ignora maiúsculas, acentos e espaços; primeiro nome', () => {
+  const lista = [{ n: 1, nome: 'José  Souza' }];
+  assert.equal(regras.nomeRepetido(lista, ' jose SOUZA '), true);
+  assert.equal(regras.nomeRepetido(lista, 'José Lima'), false);
+  assert.equal(regras.primeiroNome(' Ana Souza '), 'Ana');
+  assert.equal(regras.primeiroNome(undefined), '');
+});
+
+test('sem sessionStorage, o app pergunta de novo em vez de quebrar', () => {
+  assert.equal(dados.jaEntrou(), false);
+  assert.doesNotThrow(() => dados.marcarEntrada(1));
+});
+
+test('nome da lista acompanha o do cadastro; sem lista, ou sem espaço, nada quebra', async () => {
+  limpar();
+  dados.sincronizarNome('Ana');
+  assert.deepEqual(dados.lerAlunos(), []);
+  await dados.registrarAluno({ n: 1, nome: 'Ana', senha: '1234' });
+  dados.sincronizarNome('Ana Souza');
+  assert.equal(dados.lerAlunos()[0].nome, 'Ana Souza');
+  assert.equal(await dados.conferirSenha(1, '1234'), true, 'a senha continua a mesma');
+  const gravar = globalThis.localStorage.setItem;
+  globalThis.localStorage.setItem = () => { throw new Error('cheio'); };
+  assert.doesNotThrow(() => dados.sincronizarNome('Outra'));
+  globalThis.localStorage.setItem = gravar;
+  assert.equal(dados.lerAlunos()[0].nome, 'Ana Souza');
+  limpar();
+});

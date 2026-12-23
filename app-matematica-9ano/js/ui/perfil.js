@@ -28,6 +28,7 @@ function primeiraVisita() {
 import { gerarLinkRelatorio } from '../motor/tarefas-link.js';
 import { hoje } from '../util/datas.js';
 import { htmlPar } from './perfil-par.js';
+import { htmlAlunos, ligarAlunos } from './perfil-alunos.js';
 
 function seloHtml(b, streak) {
   const dias = Number(String(b.id).startsWith('streak_') ? String(b.id).slice(7) : 0);
@@ -200,10 +201,13 @@ export async function render(container, params, ctx) {
         ${badgesHtml(r.badges, r.progresso.streak_atual || 0)}
       </details>
 
+      ${htmlAlunos()}
+
       ${cartaoSobre()}
     </div>`;
 
   const recarregar = () => render(container, [], ctx);
+  ligarAlunos(container, r.perfil.nome);
   container.querySelector('#exportar').addEventListener('click', () => abrirExportacao(recarregar));
   container.querySelector('#copiar-link-rel')?.addEventListener('click', async () => {
     const link = gerarLinkRelatorio({ nome: r.perfil.nome, turma: r.perfil.turma_codigo, xp: r.progresso.xp_total,
