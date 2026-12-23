@@ -4,7 +4,11 @@
 // Numérica (2027): a conta tem de dar o valor de "resposta". Verdadeiro ou falso: não há conta, só é contado.
 import { avaliar, valorAlternativa, ultimoNumero } from './racional.mjs';
 import { resolverDireto, limparEnunciado } from './auto.mjs';
-import { SOLUCOES, LIDAS } from './solucoes.mjs';
+import { SOLUCOES as ANTIGAS, LIDAS as LIDAS_ANTIGAS } from './solucoes.mjs';
+import { SOLUCOES_2027, LIDAS_2027 } from './solucoes-2027.mjs';
+
+const SOLUCOES = { ...ANTIGAS, ...SOLUCOES_2027 };
+const LIDAS = { ...LIDAS_ANTIGAS, ...LIDAS_2027 };
 
 // Alternativa do tipo "50 - 3 x 12 = R$ 14": a conta da esquerda tem de dar o valor da direita.
 function consistente(texto) {

@@ -33,7 +33,7 @@ export async function rotinaDiaria() {
   const estado = await hab.carregarEstado();
   const freezeAtivo = await repo.obterConfig('freeze_automatico');
   const loja = normalizarLoja(await repo.obterConfig('loja'));
-  const av = avaliarDiasPerdidos(estado.progresso, dia, freezeAtivo, loja.protecoes);
+  const av = avaliarDiasPerdidos(estado.progresso, dia, freezeAtivo, loja.protecoes, estado.calendario?.pausas);
   await gastarProtecoes(loja, av.protecoesUsadas);
   if (av.freezesConsumidos) await repo.registrarEvento('freeze_consumido', { dias: av.freezesConsumidos });
   if (av.quebrou) await repo.registrarEvento('streak_quebrado', { data: dia });
@@ -68,7 +68,7 @@ export async function concluirSessao(sessao) {
 
   if (missao) {
     const loja = normalizarLoja(await repo.obterConfig('loja'));
-    const r = registrarMissao(progresso, dia, await repo.obterConfig('freeze_automatico'), loja.protecoes);
+    const r = registrarMissao(progresso, dia, await repo.obterConfig('freeze_automatico'), loja.protecoes, estado.calendario?.pausas);
     await gastarProtecoes(loja, r.protecoesUsadas);
     progresso = r.progresso;
     primeiraDoDia = r.primeiraDoDia;

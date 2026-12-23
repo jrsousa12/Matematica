@@ -186,3 +186,10 @@ Prevalece sobre a "Situação em 21/12/2026". Banco: **3.218 questões, 59 habil
 
 Depois do início: contas e fichas dos bimestres 2 a 4, cada um até 3 semanas antes de começar; nota de participação antes do fim do 1º bimestre.
 Decidir com o professor: celular compartilhado e trilha adaptada (só se houver aluno que precise); preços da Loja.
+
+### Atualização de 23/12/2026 (app 2.17.0, no `teste`)
+
+- **Contas do 1º bimestre: conferidas (item 1 da ordem proposta, feito).** 227 questões (as 218 do 1º bimestre e as do pedido L5) resolvidas sem ver o gabarito, 0 divergências; registradas em `ferramentas/calculo/solucoes-2027.mjs`. Restam **2.041 sem conferência por programa**, todas dos bimestres 2 a 4 (conferir cada bimestre até 3 semanas antes).
+- **Pedido combinado L5 (68 questões):** já estava no banco, em 16 habilidades (aprovado em 21/12); o zip reenviado foi conferido e é igual ao banco.
+- **Seção 8, sequência em férias e feriados: regra pronta no app** (`calendario.json`, campo `pausas: [{ "de", "ate", "nome" }]`). **Falta** a tela do painel que grava as pausas; até lá, um calendário gerado pelo painel sai sem elas.
+- **Seção 8, aguardando o professor:** prévia do cadastro de pausas, da missão de férias e da nota de participação (https://claude.ai/artifact/NuY3kwnjSovPP9W1x7NGRm). Celular compartilhado e trilha adaptada continuam sem código e dependem de saber se há aluno que precise.
