@@ -21,7 +21,9 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco quase completo, falta a revisão do professor** e o material da primeira avaliação. |
 | Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Pedidos novos só para as 25 habilidades abaixo de 50, com `--quantidade` igual à falta mais margem. |
 
-**23/12/2026, app 2.17.0 no `teste`:** contas do 1º bimestre conferidas (227, 0 divergências; restam 2.041 dos bimestres 2 a 4); sequência não conta em `pausas` do calendário; **aguardando aprovação** da prévia de férias e participação (https://claude.ai/artifact/NuY3kwnjSovPP9W1x7NGRm). **A investigar:** `e2e-aluno` e `e2e-offline` falham quando 4 testes de ponta a ponta rodam ao mesmo tempo (sozinhos passam).
+**23/12/2026, app 2.18.0 e painel 1.16.0 no `teste`:** prévia de férias e participação aprovada ("tudo A") e feita: pausas na aba Liberação, missão de férias e nota de participação na aba Painel. **Falta:** o professor testar e publicar o `calendario.json` com as pausas; celular compartilhado e trilha adaptada sem resposta.
+
+**Antes (2.17.0):** contas do 1º bimestre conferidas (227, 0 divergências; restam 2.041 dos bimestres 2 a 4); sequência não conta em `pausas` do calendário; prévia: https://claude.ai/artifact/NuY3kwnjSovPP9W1x7NGRm. **A investigar:** `e2e-aluno` e `e2e-offline` falham quando 4 testes de ponta a ponta rodam ao mesmo tempo (sozinhos passam).
 
 **Planejamento revisto em 23/12/2026 (ordem nova proposta, aguarda validação do professor):** ver o fim de `materiais/planejamento-2027.md`. Achados: 8 das 11 habilidades do 1º bimestre sem lição, 0 questões de diagnóstica, contas por conferir.
 

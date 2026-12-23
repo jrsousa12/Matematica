@@ -106,6 +106,20 @@ try {
   confere('a liberação fica salva no painel', (await page.inputValue('#ate')) === '5');
   confere('seção de liberação atrasada aparece', (await page.textContent('#lista-atrasados')).length > 0);
 
+  // Férias e feriados: cadastra duas, tira uma, e o calendario.json leva a que ficou.
+  for (const [nome, de, ate] of [['Recesso', '2026-07-13', '2026-07-31'], ['Carnaval', '2026-02-16', '2026-02-18']]) {
+    await page.fill('#nova-pausa [name=nome]', nome);
+    await page.fill('#nova-pausa [name=de]', de);
+    await page.fill('#nova-pausa [name=ate]', ate);
+    await page.click('#nova-pausa button');
+    await page.waitForFunction((n) => document.querySelector('#lista-pausas').textContent.includes(n), nome);
+  }
+  await page.click('[data-tirar="0"]');
+  await page.waitForFunction(() => !document.querySelector('#lista-pausas').textContent.includes('Carnaval'));
+  const [dlp] = await Promise.all([page.waitForEvent('download'), page.click('#baixar-calendario')]);
+  const comPausas = JSON.parse(readFileSync(await dlp.path(), 'utf8'));
+  confere('calendario.json leva a pausa que ficou', JSON.stringify(comPausas.pausas) === JSON.stringify([{ nome: 'Recesso', de: '2026-07-13', ate: '2026-07-31' }]), JSON.stringify(comPausas.pausas));
+
   // ---- Simulados: gerar o código e conferir a prova contra o motor do app.
   await page.goto('http://localhost:8082/#/simulados');
   await page.waitForSelector('#form-simulado');
@@ -195,6 +209,18 @@ try {
   confere('CSV por habilidade com cabeçalho e nome certo', texto.includes('Código;Habilidade;Bimestre;Reforço') && /^habilidades_9A-2027_.*\.csv$/.test(csv.suggestedFilename()));
   const [pdf] = await Promise.all([page.waitForEvent('download'), page.click('#pdf-hab')]);
   confere('PDF por habilidade gerado', readFileSync(await pdf.path()).subarray(0, 4).toString() === '%PDF');
+
+  // Nota de participação: todos com nota entre 0 e o valor; a meta e o valor ficam salvos.
+  await page.goto('http://localhost:8082/#/painel');
+  await page.waitForSelector('#tabela-participacao tbody tr');
+  await page.fill('#form-participacao [name=meta]', '1');
+  await page.fill('#form-participacao [name=valor]', '2');
+  await page.locator('#form-participacao [name=valor]').blur();
+  const notas = await page.$$eval('#tabela-participacao tbody tr', (l) => l.map((tr) => [...tr.cells].slice(1).map((c) => c.textContent)));
+  confere('nota de participação: com meta 1, quem fez missão tem 2,0', notas.length > 0 && notas.every(([m, n]) => n === (Number(m) ? '2,0' : '0,0')), JSON.stringify(notas.slice(0, 5)));
+  await page.reload();
+  await page.waitForSelector('#tabela-participacao');
+  confere('meta e valor ficam salvos', (await page.inputValue('#form-participacao [name=meta]')) === '1' && (await page.inputValue('#form-participacao [name=valor]')) === '2');
 
   if (process.env.CAPTURA) {
     for (const aba of ['liberacao', 'simulados', 'habilidades']) {

@@ -21,7 +21,7 @@ import { renderDesafio } from './resultado-desafio.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
   mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre',
-  desafio_bimestre: 'Desafio do bimestre' };
+  desafio_bimestre: 'Desafio do bimestre', ferias: 'Missão de férias concluída' };
 const INICIO = { reforco: 'começa em reforço (questões mais fáceis)', pratica: 'começa em prática normal', adiantado: 'começa adiantada' };
 
 function mensagem(r) {

@@ -87,6 +87,7 @@ export async function concluirSessao(sessao) {
     moedasExtra += gami.MOEDAS.diagnostica;
   }
   if (simulado) { xpExtra += gami.XP.simulado; moedasExtra += gami.MOEDAS.simulado; } // não vale o streak
+  if (sessao.tipo === 'ferias' && total > 0) xpExtra += gami.XP.missao * 2; // férias: não vale a sequência
   let chefao = null;
   if (sessao.tipo === 'chefao' && total > 0) {
     const av = avaliarChefao(acertos, total);
@@ -138,7 +139,7 @@ export async function concluirSessao(sessao) {
       ({ habilidade, acertos: a, total: t, inicio: dominio.inicio })) : null,
     refazer: !!sessao.refazer,
     relampago,
-    erradas: ['missao', 'treino', 'desafio'].includes(sessao.tipo)
+    erradas: ['missao', 'treino', 'desafio', 'ferias'].includes(sessao.tipo)
       ? sessao.itens.filter((i) => !i.correta).map((i) => ({ questao_id: i.questao_id, habilidade: i.habilidade, nivel: i.nivel })) : [],
     codigo: sessao.codigo ?? null,
     simulado: simulado || ehDesafioBim ? resumoSimulado(sessao.itens) : null,

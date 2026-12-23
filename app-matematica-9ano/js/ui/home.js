@@ -12,6 +12,8 @@ import { htmlTopoTrilha, htmlMomento, htmlTrilha, htmlEstrelasFundo, botaoAgora,
 import { abrirFolha } from './trilha-folha.js';
 import { htmlFileiraStories, htmlBotoesStories, criarVisor } from './stories.js';
 import { executarAcao } from './home-acoes.js';
+import { situacaoFerias } from '../motor/sessao-ferias.js';
+import { htmlFerias } from './ferias.js';
 import { instalarEmAberto, emIphone, dispensarInstalar } from './aparelho.js';
 import { textoCuriosidade } from './curiosidade.js';
 import { carregarPose, htmlMascote } from './mascote.js';
@@ -92,7 +94,8 @@ export async function render(container, params, { navegar }) {
   container.innerHTML = `${htmlEstrelasFundo()}<div class="pilha inicio-trilha"><div data-stories></div></div>`;
   const raiz = container.querySelector('.inicio-trilha');
   const stories = ligarStories(raiz, r, ctx, navegar);
-  raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao, mascote)}`;
+  const ferias = htmlFerias(await situacaoFerias());
+  raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${ferias}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao, mascote)}`;
 
   // Os toques são ligados antes de qualquer espera: com o conteúdo grande, buscar as missões leva uns instantes
   // e um toque nesse intervalo se perdia (o botão já aparecia, mas ainda não respondia).

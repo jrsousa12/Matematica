@@ -1,7 +1,7 @@
 // Bloco "Continuar" da Início (P3b): qual texto e qual botão aparecem, conforme o momento do aluno. Regra pura.
 
 const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio',
-  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão', desafio_bimestre: 'Desafio' };
+  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão', desafio_bimestre: 'Desafio', ferias: 'Missão de férias' };
 
 // r = resumoHome(). Devolve { rotulo, titulo?, texto, botao: { texto, acao | href } | null }.
 export function planoContinuar(r) {

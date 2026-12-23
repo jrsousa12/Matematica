@@ -5,7 +5,7 @@
 
 import { codigoLiberacao, ordenarHabilidades, habilidadesLiberadas } from '../compartilhado/motor/liberacao.js';
 
-export const LIBERACAO_PADRAO = { ate: 0, datas: {}, provas: {} };
+export const LIBERACAO_PADRAO = { ate: 0, datas: {}, provas: {}, pausas: [] };
 
 // Provas do ano (F5.1): o aluno vê "Faltam N dias para ..." na tela inicial. O nome já traz o artigo.
 export const PROVAS = [
@@ -20,6 +20,14 @@ export function provasDoEstado(estado) {
     .map((p) => ({ ...p, data: estado.provas[p.id] })).sort((a, b) => a.data.localeCompare(b.data));
 }
 
+// Férias, recessos e feriados válidos, em ordem. Sem "até" (ou "até" antes do "de"), vale um dia.
+export function pausasDoEstado(estado) {
+  const data = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d ?? '');
+  return (estado.pausas ?? []).filter((p) => data(p.de))
+    .map((p) => ({ nome: String(p.nome ?? '').trim() || 'Feriado', de: p.de, ate: data(p.ate) && p.ate >= p.de ? p.ate : p.de }))
+    .sort((a, b) => a.de.localeCompare(b.de));
+}
+
 // As N primeiras habilidades do ano, cada uma com a data (a de hoje, se o professor não escolheu).
 export function abertasNaOrdem(habilidades, estado, hojeDia) {
   return ordenarHabilidades(habilidades).slice(0, estado.ate)
@@ -32,7 +40,8 @@ export function montarCalendario(habilidades, estado, hojeDia) {
     versao: hojeDia,
     origem: 'gerado pelo painel do professor (aba Liberação); publicar em app-matematica-9ano/js/data/calendario.json',
     habilidades: abertasNaOrdem(habilidades, estado, hojeDia).map(({ codigo, desde }) => ({ codigo, desde })),
-    provas: provasDoEstado(estado)
+    provas: provasDoEstado(estado),
+    pausas: pausasDoEstado(estado)
   };
 }
 

@@ -193,3 +193,7 @@ Decidir com o professor: celular compartilhado e trilha adaptada (só se houver 
 - **Pedido combinado L5 (68 questões):** já estava no banco, em 16 habilidades (aprovado em 21/12); o zip reenviado foi conferido e é igual ao banco.
 - **Seção 8, sequência em férias e feriados: regra pronta no app** (`calendario.json`, campo `pausas: [{ "de", "ate", "nome" }]`). **Falta** a tela do painel que grava as pausas; até lá, um calendário gerado pelo painel sai sem elas.
 - **Seção 8, aguardando o professor:** prévia do cadastro de pausas, da missão de férias e da nota de participação (https://claude.ai/artifact/NuY3kwnjSovPP9W1x7NGRm). Celular compartilhado e trilha adaptada continuam sem código e dependem de saber se há aluno que precise.
+
+### Atualização de 23/12/2026 (app 2.18.0, painel 1.16.0, no `teste`)
+
+Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recessos e feriados (cadastro na aba Liberação, sequência parada, cartão na Início), **missão de férias** (8 questões já vistas, XP em dobro, uma por dia, não vale a sequência) e **nota de participação** (aba Painel: período, meta de missões e valor; conta só missão feita). Fim de semana segue como antes. **Continuam sem código:** celular compartilhado e trilha adaptada.
