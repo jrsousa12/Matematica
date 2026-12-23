@@ -80,14 +80,13 @@ O arquivo é só desenho:
 
 ## 7. O que falta produzir (fila, em ordem)
 
-**Estado do banco (23/12/2026):** 3.217 questões; só a 9N2.4 (faltam 18) e a 9N1.3 (falta 1) estão abaixo de 50.
+**Estado do banco (23/12/2026):** 3.217 questões; só a 9N2.4 (faltam 18) está abaixo de 50.
 
 1. **Pedido em aberto (23/12/2026): 9N2.4, lote 4**, em `materiais/pedidos-gemini/9N2.4.md`.
    - **Quanto:** 22 questões (5 fáceis, 11 médias, 6 difíceis; faltam 18 para chegar a 50, e 4 são margem), códigos `9N2.4-L4-01` a `9N2.4-L4-22`, 13 com imagem.
    - **Assunto:** só múltiplos, divisores, MMC e MDC, em problemas. **Nada de equação** (20 questões de equação saíram desta habilidade em 23/12/2026).
    - **Como entregar:** um `.zip` chamado `9N2.4-lote-4.zip`, com o JSON e um `.svg` por questão com imagem (seções 2 a 5). Siga a tabela de códigos do pedido linha por linha.
    - **Antes de escrever:** leia o pedido inteiro (ele lista os enunciados que já existem) e as regras das seções 4 e 5 deste arquivo.
-   - Também falta 1 questão na 9N1.3 (2º bimestre), sem pedido gerado.
 2. **Tipos novos, cerca de 30% de cada lote:** lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado. Hoje são 21 de 2.996 (0,7%). Pedido com `--tipos-novos`; formato em `materiais/modelo-questao-professor-tipos-novos.md`.
 3. **Questões de diagnóstica** (`uso: "diagnostica"`): 2 por habilidade, sem repetir as de prática. Hoje são 0. **Ainda não há seção no pedido para isto:** fazer antes de pedir.
 4. **Imagens: pelo menos metade de cada habilidade, em todas as unidades** (diretriz do professor, 19/12/2026, `materiais/diretriz-50-questoes.md`): cerca de 90% das difíceis, 70% das médias e as fáceis só quando dependem da imagem (localizar, identificar figura, ler mapa, tabela ou reta). Vale figura, malha ou plano com eixos e escala, mapa ou croqui, tabela, quadro, gráfico ou esquema, com as regras da seção 5; variar bem os contextos de localização e coordenadas. **Dificuldade: 50% fáceis, 30% médias e 20% difíceis** (25/15/10 em 50).

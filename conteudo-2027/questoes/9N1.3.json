@@ -689,24 +689,44 @@
       "tipo": "ia"
     },
     "uso": "pratica",
-    "ativa": false,
-    "enunciado": "Qual é o único número inteiro positivo entre 1 e 4 cujo valor da raiz quadrada aparece pintado na barra (metade de 2 inteiros)?",
-    "resposta": "1",
+    "ativa": true,
+    "enunciado": "A tabela mostra quatro números. Só um deles é racional. Calcule o valor desse número.",
+    "resposta": "5",
     "erros_previstos": [
       {
-        "resposta": "2",
-        "motivo": "Leu 2 em vez de calcular a fração 1/2."
+        "resposta": "25",
+        "motivo": "Você escreveu o número de dentro da raiz. Calcule a raiz de 25."
+      },
+      {
+        "resposta": "10",
+        "motivo": "√10 não é exata: nenhum número inteiro vezes ele mesmo dá 10."
       }
     ],
-    "explicacao_acerto": "Correto! A parte pintada é 1 parte de 2.",
-    "explicacao_erro": "A barra mostra 1 parte pintada (metade), e √1 = 1 é racional.",
+    "explicacao_acerto": "Correto! √25 = 5, porque 5 × 5 = 25. O 5 pode ser escrito como fração (5/1), então é racional.",
+    "explicacao_erro": "O número racional é √25, que vale 5. As outras raízes não são exatas, e π tem casas decimais que nunca se repetem.",
     "figura": {
-      "molde": "fracao_barra",
+      "molde": "tabela",
       "dados": {
-        "partes": 2,
-        "pintadas": 1
-      }
-    }
+        "cabecalho": [
+          "Letra",
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "linhas": [
+          [
+            "Número",
+            "√3",
+            "π",
+            "√25",
+            "√10"
+          ]
+        ]
+      },
+      "descricao": "Tabela com quatro números: A é raiz de 3, B é pi, C é raiz de 25 e D é raiz de 10."
+    },
+    "forma": "decimal"
   },
   {
     "id": "9N1.3_q058",

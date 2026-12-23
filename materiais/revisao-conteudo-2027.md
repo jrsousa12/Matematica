@@ -7160,12 +7160,13 @@ Obs.: ____________________
     - Erro: Apenas √10 é irracional; as outras 3 são exatas.
     - Obs.: ____________________
 
-- [ ] **9N1.3_q057** (numérica, fácil, INATIVA, fonte: ia) Qual é o único número inteiro positivo entre 1 e 4 cujo valor da raiz quadrada aparece pintado na barra (metade de 2 inteiros)?
-    - Figura: fracao_barra
-    - Resposta: **1**
-    - Erro previsto 2: Leu 2 em vez de calcular a fração 1/2.
-    - Acerto: Correto! A parte pintada é 1 parte de 2.
-    - Erro: A barra mostra 1 parte pintada (metade), e √1 = 1 é racional.
+- [ ] **9N1.3_q057** (numérica, fácil, fonte: ia) A tabela mostra quatro números. Só um deles é racional. Calcule o valor desse número.
+    - Figura: tabela (Tabela com quatro números: A é raiz de 3, B é pi, C é raiz de 25 e D é raiz de 10.)
+    - Resposta: **5** (forma pedida: decimal)
+    - Erro previsto 25: Você escreveu o número de dentro da raiz. Calcule a raiz de 25.
+    - Erro previsto 10: √10 não é exata: nenhum número inteiro vezes ele mesmo dá 10.
+    - Acerto: Correto! √25 = 5, porque 5 × 5 = 25. O 5 pode ser escrito como fração (5/1), então é racional.
+    - Erro: O número racional é √25, que vale 5. As outras raízes não são exatas, e π tem casas decimais que nunca se repetem.
     - Obs.: ____________________
 
 - [ ] **9N1.3_q058** (verdadeiro ou falso, fácil, fonte: ia) A fração representada na figura (3 partes de 4) é um número racional.
