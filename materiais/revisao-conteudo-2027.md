@@ -2768,7 +2768,42 @@ Obs.: ____________________
 
 ### 9N1.7: Frações e figuras
 
-54 questões (28 fáceis, 16 médias, 10 difíceis), 0 lição(ões).
+54 questões (28 fáceis, 16 médias, 10 difíceis), 1 lição(ões).
+
+### Lição 9N1.7_l01: Frações em figuras
+
+- [ ] Lição revisada
+
+**Exemplo 1: ler a figura**
+
+Uma pizza foi cortada em 8 fatias iguais e 5 foram comidas. Que fração foi comida? E que fração sobrou?
+
+- A pizza inteira tem [[8]] fatias. Esse é o número de baixo.
+- Foram comidas 5 fatias: (5/8).
+- Sobraram 8 − 5 = [[3]] fatias.
+- Resposta: comeram (5/8) e sobraram (3/8).
+
+**Exemplo 2: mais de um inteiro**
+
+Duas barras iguais têm 5 partes cada. Há 8 partes pintadas ao todo. Que fração de barra está pintada?
+
+- Cada barra inteira tem [[5]] partes. O número de baixo é 5.
+- O número de cima é o total de partes pintadas: [[8]].
+- 8 partes são 5 partes (1 barra) e mais [[3]] partes.
+- Resposta: (8/5), ou seja, 1 barra e (3/5).
+
+**Exercício guiado:** Uma barra foi dividida em 5 partes iguais e 2 foram pintadas. Que fração da barra ficou sem pintar? (dica: Quantas partes ficaram sem pintar? E quantas partes a barra tem ao todo?)
+
+**Exemplo 3: problema (SAEB)**
+
+Numa lanchonete, cada torta é cortada em 6 fatias iguais. Foram vendidas 11 fatias. Que fração de torta foi vendida?
+
+- Uma torta inteira tem [[6]] fatias.
+- Foram vendidas [[11]] fatias, então o número de cima é 11.
+- 11 fatias são 6 fatias (1 torta) e mais [[5]] fatias.
+- Resposta: (11/6) de torta, ou 1 torta e (5/6).
+
+Obs.: ____________________
 
 #### Questões
 
@@ -3837,7 +3872,40 @@ Obs.: ____________________
 
 ### 9N1.9: Converter fração, decimal e porcentagem
 
-56 questões (30 fáceis, 17 médias, 9 difíceis), 0 lição(ões).
+56 questões (30 fáceis, 17 médias, 9 difíceis), 1 lição(ões).
+
+### Lição 9N1.9_l01: Fração, decimal e porcentagem
+
+- [ ] Lição revisada
+
+**Exemplo 1: fração para decimal e porcentagem**
+
+Escreva (3/5) como decimal e como porcentagem.
+
+- Divida o de cima pelo de baixo: 3 ÷ 5 = [[0,6]].
+- Porcentagem é “de cada 100”: 0,6 = 0,60 = [[60]] em cada 100.
+- Resposta: 0,6 e 60%.
+
+**Exemplo 2: decimal para fração**
+
+Escreva 0,125 como fração irredutível.
+
+- 0,125 tem 3 casas, então é [[125]] milésimos: (125/1000).
+- Divida em cima e embaixo por 125.
+- Resposta: (1/8).
+
+**Exercício guiado:** Escreva (9/20) como porcentagem. Responda só o número. (dica: Quanto é preciso multiplicar o 20 para chegar a 100?)
+
+**Exemplo 3: problema (SAEB)**
+
+Numa turma, (3/8) dos alunos preferem futebol e 35% preferem vôlei. Qual esporte tem mais preferência?
+
+- Para comparar, escreva os dois do mesmo jeito.
+- 3 ÷ 8 = [[0,375]], que é 37,5%.
+- Compare: 37,5% é maior que 35%.
+- Resposta: o futebol.
+
+Obs.: ____________________
 
 #### Questões
 
@@ -5709,7 +5777,73 @@ Obs.: ____________________
 
 ### 9N1.11: Primos, múltiplos, divisores, fatoração
 
-82 questões (38 fáceis, 28 médias, 16 difíceis), 0 lição(ões).
+82 questões (38 fáceis, 28 médias, 16 difíceis), 2 lição(ões).
+
+### Lição 9N1.11_l01: Múltiplos, divisores e primos
+
+- [ ] Lição revisada
+
+**Exemplo 1: achar divisores**
+
+Quais são os divisores de 18?
+
+- Procure os pares de números que, multiplicados, dão 18.
+- 1 × 18, 2 × [[9]] e 3 × [[6]].
+- Resposta: 1, 2, 3, 6, 9 e 18.
+
+**Exemplo 2: testar se é primo**
+
+O número 29 é primo ou composto?
+
+- Não é par, então não divide por 2.
+- A soma 2 + 9 = [[11]] não é múltipla de 3. E não termina em 0 nem em 5.
+- Não precisa testar mais, pois 7 × 7 = [[49]] já passa de 29.
+- Resposta: 29 é primo.
+
+**Exercício guiado:** Qual destes números é primo? (dica: Some os algarismos de cada número e veja quais dividem por 3.)
+
+**Exemplo 3: problema (SAEB)**
+
+Uma professora quer organizar 24 alunos em filas iguais, com mais de 1 fila e mais de 1 aluno por fila. Quantas opções de número de filas existem?
+
+- O número de filas precisa ser divisor de 24.
+- Divisores de 24: 1, 2, 3, 4, 6, 8, 12 e 24.
+- Tire o 1 (uma fila só) e o 24 (um aluno por fila).
+- Resposta: [[6]] opções (2, 3, 4, 6, 8 e 12).
+
+Obs.: ____________________
+
+### Lição 9N1.11_l02: Decomposição em fatores primos
+
+- [ ] Lição revisada
+
+**Exemplo 1: decompor o 60**
+
+Escreva 60 em fatores primos.
+
+- 60 ÷ 2 = [[30]] e 30 ÷ 2 = [[15]].
+- 15 ÷ 3 = [[5]] e 5 ÷ 5 = [[1]].
+- Resposta: 60 = 2² × 3 × 5.
+
+**Exemplo 2: decompor o 72**
+
+Escreva 72 em fatores primos.
+
+- 72 ÷ 2 = 36, 36 ÷ 2 = 18 e 18 ÷ 2 = [[9]].
+- 9 ÷ 3 = 3 e 3 ÷ 3 = [[1]].
+- Resposta: 72 = 2³ × 3².
+
+**Exercício guiado:** Qual número é igual a 2² × 3 × 7? (dica: Comece calculando o 2².)
+
+**Exemplo 3: problema (SAEB)**
+
+Há 90 alunos, e 90 = 2 × 3² × 5. Dá para formar grupos de 6? E grupos de 4, sem sobrar ninguém?
+
+- 6 = 2 × 3. O 90 tem um 2 e um 3, então dá: 90 ÷ 6 = [[15]] grupos.
+- 4 = 2 × 2. O 90 tem só [[um]] fator 2.
+- Resposta: grupos de 6, sim; grupos de 4, não.
+
+Obs.: ____________________
 
 #### Questões
 
