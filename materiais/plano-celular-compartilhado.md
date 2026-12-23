@@ -2,6 +2,7 @@
 
 Prévia aprovada pelo professor ("tudo A", senha de 4 números): https://claude.ai/artifact/Xo3SaG8dVnu11WTp3cGddh
 Situação: **aprovado em 23/12/2026, com tudo A.** C1 (app 2.20.0) e C2 (app 2.21.0) feitas no `teste`. Próxima: C3.
+Prévia da C3 (23/12/2026, **aguarda aprovação**): https://claude.ai/artifact/8ZWmzYdQeByMPj9fKo2DPG
 
 ## Ideia
 

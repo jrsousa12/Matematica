@@ -35,12 +35,15 @@
 }
 
 /* ... e cada cartão é um pedaço de folha, com a tinta de volta */
-:root[data-visual="ceu"] :is(.card, .folha-no__janela, .indicador, .trilha__item, .badge, .modal, .aviso-toast, .alternativa, .feedback, .figurinha, .trofeu-card, .campo :is(input, select, textarea)) {
+:root[data-visual="ceu"] :is(.card, .folha-no__janela, .indicador, .trilha__item, .badge, .modal, .alternativa, .feedback, .figurinha, .trofeu-card, .lab-card, .campo :is(input, select, textarea)) {
   --cor-texto: var(--folha-texto);
   --cor-texto-suave: var(--folha-texto-suave);
   --cor-primaria: var(--folha-primaria);
   color: var(--cor-texto);
 }
+
+/* Botão branco solto no céu: letra da folha, não o ciano do céu */
+:root[data-visual="ceu"] .botao--secundario { --cor-primaria: var(--folha-primaria); }
 
 /* ---------- Folha: questão, lição, ficha, resultado, cadastro ---------- */
 :root[data-visual="ceu"] body.sem-barra:not(:has(.tela-ceu)) {

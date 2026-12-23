@@ -16,6 +16,6 @@
 
 /* Tour contado pelo astronauta: balão claro com o texto, astronauta grande em cima */
 .tour__astro { width: 190px; height: 190px; margin: 0 auto; }
-.tour__balao { background: #fff; color: var(--folha-texto); border-radius: 16px; padding: var(--esp-3) var(--esp-4); text-align: center; box-shadow: var(--sombra); }
-.tour__balao h1 { font-size: var(--texto-lg); margin: 0 0 var(--esp-1); color: var(--folha-texto); }
+.tour__balao { background: var(--balao-fundo); color: var(--balao-texto); border-radius: 16px; padding: var(--esp-3) var(--esp-4); text-align: center; box-shadow: var(--sombra); }
+.tour__balao h1 { font-size: var(--texto-lg); margin: 0 0 var(--esp-1); color: var(--balao-texto); }
 .tour__balao p { margin: 0; font-size: var(--texto-sm); }
