@@ -1068,7 +1068,63 @@ Obs.: ____________________
 
 ### 9N2.1: Problemas com as operações
 
-83 questões (24 fáceis, 36 médias, 23 difíceis), 0 lição(ões).
+83 questões (24 fáceis, 36 médias, 23 difíceis), 2 lição(ões).
+
+### Lição 9N2.1_l01: Problemas com as quatro operações
+
+- [ ] Lição revisada
+
+**Exemplo 1: duas operações**
+
+Lia tinha R$ 50 e comprou 3 cadernos de R$ 12. Quanto sobrou?
+
+- Primeiro o gasto: 3 × 12 = [[36]].
+- Depois o troco: 50 − 36 = [[14]].
+- Resposta: sobraram R$ 14.
+
+**Exemplo 2: saldo negativo (SAEB)**
+
+De manhã fazia −6 °C e à tarde, 9 °C. Quanto a temperatura subiu?
+
+- Subtraia a menor da maior: 9 − (−6).
+- Tirar um negativo é somar: 9 + 6 = [[15]].
+- Resposta: subiu 15 °C.
+
+**Exemplo 3: fração de uma quantidade**
+
+Um livro tem 180 páginas. Rafael leu (5/6) dele. Quantas faltam?
+
+- (1/6) de 180 é 180 ÷ 6 = [[30]].
+- Se leu (5/6), falta (1/6).
+- Resposta: faltam 30 páginas.
+
+**Exercício guiado:** Um motorista pôs 20 litros de gasolina a R$ 5,50 o litro e pagou com R$ 150,00. Qual é o troco, em reais? (dica: Primeiro descubra quanto custaram os 20 litros.)
+
+Obs.: ____________________
+
+### Lição 9N2.1_l02: Potência, raiz e notação científica
+
+- [ ] Lição revisada
+
+**Exemplo 1: lado do quadrado**
+
+Um terreno quadrado tem 144 m^2. Quanto mede o contorno?
+
+- O lado é √144 = [[12]] m.
+- O contorno tem 4 lados: 4 × 12 = [[48]].
+- Resposta: 48 m.
+
+**Exemplo 2: multiplicar em notação científica (SAEB)**
+
+Calcule (3 × 10^4) × (4 × 10^2).
+
+- Multiplique os números: 3 × 4 = [[12]].
+- Some os expoentes: 4 + 2 = [[6]].
+- 12 × 10^6 ainda passa de 10. Resposta: [[1,2 × 10^7]].
+
+**Exercício guiado:** Uma caixa em forma de cubo tem arestas de 5 cm. Qual é o volume, em cm^3? (dica: O cubo tem comprimento, largura e altura iguais.)
+
+Obs.: ____________________
 
 #### Questões
 
@@ -6539,7 +6595,63 @@ Obs.: ____________________
 
 ### 9N2.4: Problemas de MMC e MDC
 
-52 questões (27 fáceis, 15 médias, 10 difíceis), 0 lição(ões).
+52 questões (27 fáceis, 15 médias, 10 difíceis), 2 lição(ões).
+
+### Lição 9N2.4_l01: Problemas com o MMC
+
+- [ ] Lição revisada
+
+**Exemplo 1: dois ônibus**
+
+Um ônibus sai a cada 6 minutos e outro a cada 8. Saíram juntos. Depois de quanto tempo sairão juntos de novo?
+
+- Múltiplos de 6: 6, 12, 18, [[24]].
+- Múltiplos de 8: 8, 16, [[24]].
+- Resposta: depois de 24 minutos.
+
+**Exemplo 2: que horas? (SAEB)**
+
+Dois remédios foram tomados às 8 h. Um é a cada 4 horas e o outro a cada 6. A que horas serão tomados juntos de novo?
+
+- MMC de 4 e 6 é [[12]].
+- Some às 8 h: 8 + 12 = [[20]].
+- Resposta: às 20 h.
+
+**Exercício guiado:** Uma luz pisca a cada 10 segundos e outra a cada 15. Elas piscaram juntas agora. Depois de quantos segundos piscarão juntas de novo? (dica: Liste os múltiplos de 15 e veja qual é o primeiro que também é de 10.)
+
+Obs.: ____________________
+
+### Lição 9N2.4_l02: Problemas com o MDC
+
+- [ ] Lição revisada
+
+**Exemplo 1: montar kits**
+
+Há 24 lápis e 36 canetas. Qual é o maior número de kits iguais, sem sobrar nada?
+
+- Divisores de 24: 1, 2, 3, 4, 6, 8, [[12]], 24.
+- Divisores de 36: 1, 2, 3, 4, 6, 9, [[12]], 18, 36.
+- Resposta: 12 kits.
+
+**Exemplo 2: o que vai em cada kit**
+
+Nos 12 kits, quantos lápis e quantas canetas vão em cada um?
+
+- Lápis: 24 ÷ 12 = [[2]].
+- Canetas: 36 ÷ 12 = [[3]].
+- Resposta: 2 lápis e 3 canetas.
+
+**Exemplo 3: piso quadrado (SAEB)**
+
+Um chão de 300 cm por 420 cm será coberto com pisos quadrados iguais, os maiores possíveis, sem cortar. Qual é o lado?
+
+- Procure o MDC de 300 e 420.
+- Os dois dividem por 10: 30 e 42, com MDC [[6]].
+- MDC = 10 × 6 = [[60]]. Resposta: lado de 60 cm.
+
+**Exercício guiado:** Duas fitas, de 40 cm e 56 cm, serão cortadas em pedaços iguais, os maiores possíveis, sem sobra. Quantos cm terá cada pedaço? (dica: O pedaço precisa caber um número inteiro de vezes nas duas fitas.)
+
+Obs.: ____________________
 
 #### Questões
 

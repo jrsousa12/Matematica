@@ -146,7 +146,7 @@
     "passos": [
      "Multiplique os números: 3 × 4 = [[12]].",
      "Some os expoentes: 4 + 2 = [[6]].",
-     "12 × 10<sup>6</sup> ainda passa de 10: fica [[1,2 × 10<sup>7</sup>]]."
+     "12 × 10<sup>6</sup> ainda passa de 10. Resposta: [[1,2 × 10<sup>7</sup>]]."
     ]
    },
    {
