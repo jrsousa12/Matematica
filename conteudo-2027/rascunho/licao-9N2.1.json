@@ -1,0 +1,197 @@
+[
+ {
+  "id": "9N2.1_l01",
+  "habilidade": "9N2.1",
+  "titulo": "Problemas com as quatro operações",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Antes da conta, descubra o que o problema pede. Juntar é somar. Tirar ou comparar é subtrair. Repetir partes iguais é multiplicar. Repartir é dividir."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1: duas operações",
+    "enunciado": "Lia tinha R$ 50 e comprou 3 cadernos de R$ 12. Quanto sobrou?",
+    "passos": [
+     "Primeiro o gasto: 3 × 12 = [[36]].",
+     "Depois o troco: 50 − 36 = [[14]].",
+     "Resposta: sobraram R$ 14."
+    ]
+   },
+   {
+    "tipo": "ideia",
+    "texto": "Numa expressão, faça primeiro multiplicação e divisão, depois adição e subtração. Os parênteses vêm antes de tudo."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2: saldo negativo (SAEB)",
+    "enunciado": "De manhã fazia −6 °C e à tarde, 9 °C. Quanto a temperatura subiu?",
+    "passos": [
+     "Subtraia a menor da maior: 9 − (−6).",
+     "Tirar um negativo é somar: 9 + 6 = [[15]].",
+     "Resposta: subiu 15 °C."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 3: fração de uma quantidade",
+    "enunciado": "Um livro tem 180 páginas. Rafael leu <span class=\"frac\"><span>5</span><span>6</span></span> dele. Quantas faltam?",
+    "passos": [
+     "<span class=\"frac\"><span>1</span><span>6</span></span> de 180 é 180 ÷ 6 = [[30]].",
+     "Se leu <span class=\"frac\"><span>5</span><span>6</span></span>, falta <span class=\"frac\"><span>1</span><span>6</span></span>.",
+     "Resposta: faltam 30 páginas."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Calcular 50 − 3 × 12 da esquerda para a direita e achar 564.",
+    "certo": "A multiplicação vem primeiro: 50 − 36 = 14."
+   },
+   {
+    "tipo": "guiado",
+    "dica": "Primeiro descubra quanto custaram os 20 litros.",
+    "questao": {
+     "tipo": "numerica",
+     "enunciado": "Um motorista pôs 20 litros de gasolina a R$ 5,50 o litro e pagou com R$ 150,00. Qual é o troco, em reais?",
+     "resposta": "40",
+     "explicacao_acerto": "Isso! 20 × 5,50 = 110 e 150 − 110 = 40.",
+     "explicacao_erro": "Calcule o preço: 20 × 5,50 = 110. O troco é 150 − 110 = 40.",
+     "erros_previstos": [
+      {
+       "resposta": "110",
+       "motivo": "Este é o valor da gasolina. O problema pede o troco."
+      },
+      {
+       "resposta": "144,5",
+       "motivo": "Não subtraia o preço de um litro só. São 20 litros."
+      }
+     ]
+    }
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Leia e descubra o que é pedido.",
+    "Juntar soma, comparar subtrai, repetir multiplica, repartir divide.",
+    "Parênteses, depois × e ÷, depois + e −.",
+    "Subtrair um número negativo é somar."
+   ],
+   "exemplo": {
+    "enunciado": "20 − 4 × (−3)",
+    "resposta": "32"
+   },
+   "cuidado": "A primeira conta que você achar pode ser só uma parte. Confira se respondeu à pergunta."
+  },
+  "leia_mais": [
+   "Antes de calcular, vale estimar. Se 20 litros custam perto de 6 reais cada, o total fica perto de 120 reais. Um resultado muito longe disso mostra que houve erro na conta.",
+   "Nos sinais da multiplicação e da divisão, sinais iguais dão resultado positivo e sinais diferentes dão negativo: (−4) × (−3) = 12 e (−4) × 3 = −12."
+  ]
+ },
+ {
+  "id": "9N2.1_l02",
+  "habilidade": "9N2.1",
+  "titulo": "Potência, raiz e notação científica",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Potência é multiplicação repetida: 2<sup>3</sup> = 2 × 2 × 2 = 8. Raiz quadrada faz o caminho de volta: √81 = 9, porque 9<sup>2</sup> = 81."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1: lado do quadrado",
+    "enunciado": "Um terreno quadrado tem 144 m<sup>2</sup>. Quanto mede o contorno?",
+    "passos": [
+     "O lado é √144 = [[12]] m.",
+     "O contorno tem 4 lados: 4 × 12 = [[48]].",
+     "Resposta: 48 m."
+    ]
+   },
+   {
+    "tipo": "ideia",
+    "texto": "Com base negativa, o expoente par dá resultado positivo e o ímpar dá negativo: (−3)<sup>2</sup> = 9 e (−2)<sup>3</sup> = −8."
+   },
+   {
+    "tipo": "ideia",
+    "texto": "Na notação científica, um número de 1 até menor que 10 é multiplicado por uma potência de 10.",
+    "figura": {
+     "molde": "tabela",
+     "dados": {
+      "titulo": "Exemplos",
+      "cabecalho": [
+       "Número",
+       "Notação científica"
+      ],
+      "linhas": [
+       [
+        "300 000",
+        "3 × 10⁵"
+       ],
+       [
+        "45 000",
+        "4,5 × 10⁴"
+       ],
+       [
+        "0,002",
+        "2 × 10⁻³"
+       ]
+      ]
+     },
+     "descricao": "Tabela com três números e sua notação científica."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2: multiplicar em notação científica (SAEB)",
+    "enunciado": "Calcule (3 × 10<sup>4</sup>) × (4 × 10<sup>2</sup>).",
+    "passos": [
+     "Multiplique os números: 3 × 4 = [[12]].",
+     "Some os expoentes: 4 + 2 = [[6]].",
+     "12 × 10<sup>6</sup> ainda passa de 10: fica [[1,2 × 10<sup>7</sup>]]."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Fazer 2<sup>5</sup> como 2 × 5 = 10.",
+    "certo": "O expoente diz quantas vezes a base se repete: 2 × 2 × 2 × 2 × 2 = 32."
+   },
+   {
+    "tipo": "guiado",
+    "dica": "O cubo tem comprimento, largura e altura iguais.",
+    "questao": {
+     "tipo": "numerica",
+     "enunciado": "Uma caixa em forma de cubo tem arestas de 5 cm. Qual é o volume, em cm<sup>3</sup>?",
+     "resposta": "125",
+     "explicacao_acerto": "Isso! 5<sup>3</sup> = 125.",
+     "explicacao_erro": "O volume do cubo é 5 × 5 × 5 = 125.",
+     "erros_previstos": [
+      {
+       "resposta": "15",
+       "motivo": "Isso é 3 × 5. O expoente 3 repete o 5 na multiplicação."
+      },
+      {
+       "resposta": "25",
+       "motivo": "Este é 5 ao quadrado, a área de uma face."
+      }
+     ]
+    }
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "O expoente conta quantas vezes a base se repete.",
+    "A raiz quadrada é o número que, ao quadrado, dá o de dentro.",
+    "Base negativa: expoente par dá positivo, ímpar dá negativo.",
+    "Notação científica: número de 1 a menor que 10, vezes potência de 10."
+   ],
+   "exemplo": {
+    "enunciado": "√49 + (−2)<sup>3</sup>",
+    "resposta": "−1"
+   },
+   "cuidado": "Potência não é a base vezes o expoente."
+  },
+  "leia_mais": [
+   "Cientistas usam a notação científica para números muito grandes ou muito pequenos. A distância da Terra ao Sol é de cerca de 150 000 000 km, ou seja, 1,5 × 10<sup>8</sup> km.",
+   "Expoente negativo indica um número pequeno: 10<sup>−3</sup> é o mesmo que 0,001, um milésimo."
+  ]
+ }
+]
