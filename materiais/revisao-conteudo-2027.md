@@ -1811,7 +1811,42 @@ Obs.: ____________________
 
 ### 9N1.1: Escrever racionais em algarismos ou por extenso
 
-50 questões (25 fáceis, 15 médias, 10 difíceis), 0 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
+
+### Lição 9N1.1_l01: Ler e escrever decimais e frações
+
+- [ ] Lição revisada
+
+**Exemplo 1: do número para as palavras**
+
+Como se lê 3,25?
+
+- Leia a parte inteira: [[três inteiros]].
+- Leia os algarismos depois da vírgula como um número comum: [[vinte e cinco]].
+- Termine com o nome da última casa. O 5 está na 2ª casa: [[centésimos]].
+- Resposta: três inteiros e vinte e cinco centésimos.
+
+**Exemplo 2: das palavras para o número**
+
+Escreva com algarismos: quatro inteiros e nove milésimos.
+
+- A parte inteira é [[4]].
+- Milésimos pedem [[3 casas]] depois da vírgula.
+- O 9 fica na última casa, e as casas vazias recebem zero: [[009]].
+- Resposta: 4,009.
+
+**Exercício guiado:** Escreva com algarismos: oito inteiros e seis centésimos. (dica: Quantas casas depois da vírgula os centésimos pedem?)
+
+**Exemplo 3: problema (SAEB)**
+
+A receita médica diz: tomar 2,5 mL do remédio. Como se lê essa medida?
+
+- A parte inteira é 2: [[dois inteiros]].
+- O 5 está na 1ª casa depois da vírgula: [[cinco décimos]].
+- Cinco décimos é a metade de um inteiro: 0,5 = (5/10) = [[(1/2)]].
+- Resposta: dois inteiros e cinco décimos de mililitro, ou dois mililitros e meio.
+
+Obs.: ____________________
 
 #### Questões
 
@@ -2254,7 +2289,45 @@ Obs.: ____________________
 
 ### 9N1.2: Compor e decompor decimais
 
-50 questões (25 fáceis, 15 médias, 10 difíceis), 0 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
+
+### Lição 9N1.2_l01: Compor e decompor números
+
+- [ ] Lição revisada
+
+**Exemplo 1: decompor**
+
+Decomponha 5,208.
+
+- O 5 está nas unidades: 5 × 1 = [[5]].
+- O 2 está nos décimos: 2 × 0,1 = [[0,2]].
+- O 0 está nos centésimos e não acrescenta nada.
+- O 8 está nos milésimos: 8 × 0,001 = [[0,008]].
+- Resposta: 5,208 = 5 + 0,2 + 0,008, ou 5 × 1 + 2 × 0,1 + 8 × 0,001.
+
+**Exemplo 2: compor**
+
+Que número tem 3 centenas, 8 unidades e 5 centésimos?
+
+- 3 centenas valem [[300]].
+- 8 unidades valem [[8]].
+- 5 centésimos valem [[0,05]].
+- Some as partes: 300 + 8 + 0,05 = [[308,05]].
+- Resposta: 308,05.
+
+**Exercício guiado:** Qual número é igual a 2 × 10 + 6 × 1 + 4 × 0,01? Escreva na forma decimal. (dica: Faça cada multiplicação primeiro. Quanto é 4 × 0,01?)
+
+**Exemplo 3: problema (SAEB)**
+
+Lia tem 3 notas de R$ 10,00, 4 moedas de R$ 1,00, 7 moedas de R$ 0,10 e 1 moeda de R$ 0,05. Quanto ela tem?
+
+- Notas de 10 reais: 3 × 10 = [[30]].
+- Moedas de 1 real: 4 × 1 = [[4]].
+- Moedas de 10 centavos: 7 × 0,10 = [[0,70]].
+- Some tudo: 30 + 4 + 0,70 + 0,05 = [[34,75]].
+- Resposta: R$ 34,75.
+
+Obs.: ____________________
 
 #### Questões
 
@@ -4263,7 +4336,78 @@ Obs.: ____________________
 
 ### 9N1.4: Comparar e ordenar, reta numérica
 
-50 questões (25 fáceis, 15 médias, 10 difíceis), 0 lição(ões).
+50 questões (25 fáceis, 15 médias, 10 difíceis), 2 lição(ões).
+
+### Lição 9N1.4_l01: Comparar e ordenar números
+
+- [ ] Lição revisada
+
+**Exemplo 1: ordenar decimais**
+
+Coloque em ordem crescente (do menor para o maior): 1,7; 1,65; 1,702.
+
+- Complete com zeros para todos terem 3 casas: [[1,700]]; [[1,650]]; [[1,702]].
+- As partes inteiras são iguais. Compare o que vem depois da vírgula: [[650 < 700 < 702]].
+- Resposta: 1,65 < 1,7 < 1,702.
+
+**Exemplo 2: comparar frações**
+
+Qual é maior: (3/5) ou (5/8)?
+
+- Transforme em decimal, dividindo o de cima pelo de baixo: (3/5) = 3 ÷ 5 = [[0,6]].
+- Faça o mesmo com a outra: (5/8) = 5 ÷ 8 = [[0,625]].
+- Complete com zeros e compare: 0,600 < 0,625.
+- Resposta: (5/8) é maior.
+
+**Exercício guiado:** Qual destes números é o maior? (dica: Todos são negativos. Qual deles está mais perto do zero?)
+
+**Exemplo 3: problema (SAEB)**
+
+As temperaturas em quatro cidades foram −4,5 °C, 2 °C, −1 °C e −4,8 °C. Escreva da mais fria para a mais quente.
+
+- A mais fria é a menor temperatura. Comece pelos negativos.
+- O mais longe do zero é o menor: [[−4,8]], depois [[−4,5]], depois [[−1]].
+- O positivo é o maior de todos: [[2]].
+- Resposta: −4,8 °C; −4,5 °C; −1 °C; 2 °C.
+
+Obs.: ____________________
+
+### Lição 9N1.4_l02: Localizar raízes e aproximar números
+
+- [ ] Lição revisada
+
+**Exemplo 1: comparar com raiz**
+
+Qual é maior: √20 ou 4,5?
+
+- Os dois são positivos. Então podemos comparar os seus quadrados.
+- O quadrado de √20 é [[20]].
+- O quadrado de 4,5 é 4,5 × 4,5 = [[20,25]].
+- Como 20 < 20,25, então √20 < 4,5.
+- Resposta: 4,5 é maior.
+
+**Exemplo 2: aproximar**
+
+Aproxime 6372 para a centena mais próxima.
+
+- O algarismo das centenas é o [[3]]. O número está entre 6300 e 6400.
+- Olhe o algarismo logo à direita, o das dezenas: [[7]].
+- De 0 a 4, a centena fica igual. De 5 a 9, ela aumenta 1. Como é 7, o 3 vira [[4]].
+- Troque por zero o que vem depois.
+- Resposta: 6400.
+
+**Exercício guiado:** Aproxime 768 para a centena mais próxima. (dica: O número 768 está entre 700 e 800. De qual ele está mais perto?)
+
+**Exemplo 3: problema (SAEB)**
+
+Um show teve 12 480 pessoas. O jornal vai publicar o público aproximado para o milhar mais próximo. Que número vai aparecer?
+
+- O algarismo dos milhares é o [[2]]. O número está entre 12 000 e 13 000.
+- O algarismo logo à direita, o das centenas, é [[4]].
+- De 0 a 4, o milhar fica igual.
+- Resposta: 12 000 pessoas.
+
+Obs.: ____________________
 
 #### Questões
 

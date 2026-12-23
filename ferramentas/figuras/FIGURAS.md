@@ -14,7 +14,7 @@ Fração em círculos divididos em partes iguais (pizza); mais de um círculo pa
 
 Exemplo: `{"molde":"fracao_pizza","dados":{"partes":8,"pintadas":3}}`
 
-### `fracao_barra` (9N1.7, 9N1.8; usado 37x; impressão d292450f)
+### `fracao_barra` (9N1.7, 9N1.8; usado 38x; impressão d292450f)
 
 Fração em barras retangulares divididas em partes iguais; mais de uma barra para frações maiores que 1.
 
@@ -24,7 +24,7 @@ Fração em barras retangulares divididas em partes iguais; mais de uma barra pa
 
 Exemplo: `{"molde":"fracao_barra","dados":{"partes":5,"pintadas":7}}`
 
-### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 87x; impressão adf51ba2)
+### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 89x; impressão adf51ba2)
 
 Reta numérica com marcas igualmente espaçadas, subdivisões e pontos destacados com letra.
 
@@ -78,7 +78,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 578x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 580x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 

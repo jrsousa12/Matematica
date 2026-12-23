@@ -29,7 +29,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Antes (2.17.0):** contas do 1º bimestre conferidas (227, 0 divergências); sequência não conta em `pausas` do calendário; prévia: https://claude.ai/artifact/NuY3kwnjSovPP9W1x7NGRm.
 
-**23/12/2026, lições do 1º bimestre, lote 1 de 3: escritas, aguardando o "aprovado" do professor** (não publicadas): 9N1.1_l01, 9N1.2_l01, 9N1.4_l01 e 9N1.4_l02, em `conteudo-2027/rascunho/licao-<hab>.json`, fichas em `materiais/lotes/licao-<id>.md`. **Depois do aprovado:** mover para `conteudo-2027/licoes/<hab>.json`, `publicar-conteudo`, subir `content_version` e `VERSAO`, testes e enviar ao `teste`. **Faltam escrever:** lote 2 (9N1.7, 9N1.9 e 9N1.11) e lote 3 (9N2.1 e 9N2.4).
+**23/12/2026, lições do 1º bimestre, lote 1 de 3: aprovadas pelo professor e publicadas no `teste`** (app 2.22.2): 9N1.1_l01, 9N1.2_l01, 9N1.4_l01 e 9N1.4_l02. **Faltam:** lote 2 (9N1.7, 9N1.9 e 9N1.11) e lote 3 (9N2.1 e 9N2.4). **Revisão dos textos pelo Gemini:** instrução na seção 10 de `materiais/para-gemini/LEIA.md`; o modelo o professor ainda vai discutir com o Gemini.
 
 **Planejamento revisto em 23/12/2026 (ordem nova proposta, aguarda validação do professor):** ver o fim de `materiais/planejamento-2027.md`. Achados: 8 das 11 habilidades do 1º bimestre sem lição, 0 questões de diagnóstica, contas por conferir.
 

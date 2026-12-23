@@ -12,6 +12,7 @@ Versão: 21/12/2026. O histórico do que já foi feito está na seção 9.
 - Antes de escrever, leia só: o pedido da habilidade e 3 questões parecidas em `conteudo-2027/questoes/<habilidade>.json`.
 - Você **não** envia `id`, `habilidade`, `ativa` nem `fonte`: o Claude Code preenche.
 - O professor aprova. Nada entra no app sem a aprovação dele.
+- **Há também um pedido de revisão dos textos:** ler a seção 10.
 
 ## 2. Entrega
 
@@ -111,3 +112,13 @@ Se uma questão for recusada, o Claude Code informa o motivo ao professor, que d
 - **19/12/2026:** pacote de lotes de 50 (9N1.1 +28, 9N1.2 +30, 9N1.4 +26), feito com IA e o molde da malha com eixos. Aprovado e publicado (app 1.53.0). A conferência achou: 33 contas com ponto decimal, 5 contas em questões de resposta em frase ou rótulo, 2 erros previstos iguais à certa sem simplificar, 3 enunciados que não batiam com a figura ou as alternativas e 11 títulos de tabela longos. As regras viraram a seção 3 (`conta`) e as regras 4, 10, 11 e 12 da seção 4.
 - **20/12/2026:** pacote consolidado de 5 eixos (9A, 9E, 9G, 9M, 9N): 1.708 questões novas em 55 habilidades; **1.609 entraram no `teste` sem a revisão das fichas** (pedido do professor, para testar); ficaram de fora 6 recusadas, 15 com texto saindo da figura, 3 com rótulos sobrepostos e 75 verdadeiras a mais (`materiais/lotes/sobras-*-pacote-2026-12-20.json`).
 - **21/12/2026:** conferido o banco (2.996 questões; 96 faltam para 50 em todas as habilidades); criado `ferramentas/contar-questoes.mjs`; pedidos de 4, 6 e 4 questões gerados para 9N1.8, 9N1.9 e 9N2.4 e enviados pelo professor ao Gemini (a resposta ainda não chegou à branch de desenvolvimento). A diretriz de proporção em vigor é **25/15/10** (50% fáceis, 30% médias, 20% difíceis); o "8/4/3" de 18/12 está superado.
+
+## 10. Revisão dos textos (pedido do professor, 23/12/2026)
+
+O professor quer que você **revise os textos do app seguindo um modelo que ele vai discutir com você** na conversa.
+
+1. Antes de revisar, converse com o professor sobre o modelo: como o texto deve soar, o tamanho e o que não pode mudar. Se ele ainda não definiu, pergunte e espere; não reescreva nada por conta própria.
+2. Faça primeiro uma amostra (uma lição, por exemplo a `conteudo-2027/licoes/9N1.1.json`) e só continue depois do "aprovado".
+3. Na revisão, não mude números, contas, gabaritos, IDs nem figuras. Valem os limites de palavras das lições e as regras da seção 4.
+4. Entregue só o JSON revisado. O Claude Code confere e o professor aprova antes de entrar no app.
+5. Depois de combinado, resuma o modelo aqui nesta seção para as próximas vezes.
