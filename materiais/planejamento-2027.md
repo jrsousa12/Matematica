@@ -197,3 +197,4 @@ Decidir com o professor: celular compartilhado e trilha adaptada (só se houver 
 ### Atualização de 23/12/2026 (app 2.18.0, painel 1.16.0, no `teste`)
 
 Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recessos e feriados (cadastro na aba Liberação, sequência parada, cartão na Início), **missão de férias** (8 questões já vistas, XP em dobro, uma por dia, não vale a sequência) e **nota de participação** (aba Painel: período, meta de missões e valor; conta só missão feita). Fim de semana segue como antes. **Continuam sem código:** celular compartilhado e trilha adaptada.
+- **Contas dos bimestres 2 a 4: conferidas (23/12/2026).** 2.035 questões resolvidas sem ver o gabarito (`ferramentas/calculo/respostas/`), nenhum gabarito errado. Falta o professor decidir a redação de `9N1.3_q057`, `9E2.1_q083`, `9A2.4_q061`, `9G2.1_q060` e `9G1.10_q010`. Próximo: prévia do celular compartilhado e da trilha adaptada.

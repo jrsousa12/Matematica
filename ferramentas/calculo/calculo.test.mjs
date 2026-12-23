@@ -121,3 +121,19 @@ test('regras de texto: emoji, tags e texto simples da ficha', async () => {
   assert.deepEqual(problemasDeTexto('0,58 < 0,60 e 3 <4'), ['HTML fora do padrão (4)']);   // '<' de comparação não é tag; '<4' colado é
   assert.equal(textoSimples('−<span class="frac"><span>3</span><span>4</span></span> e 2<sup>3</sup>'), '−(3/4) e 2^3');
 });
+
+test('respostas compactas: letra, valor com vírgula e recusa de linha ilegível ou repetida', async () => {
+  const { lerRespostas } = await import('./solucoes-compactas.mjs');
+  const r = lerRespostas('# comentário\n\n9A1.1 001C 002=10.5 003=7/9');
+  assert.deepEqual(r.lidas, { '9A1.1_q001': 'C' });
+  assert.deepEqual(r.solucoes, { '9A1.1_q002': '10,5', '9A1.1_q003': '7/9' });
+  assert.throws(() => lerRespostas('9A1.1 001E'), /ilegível/);
+  assert.throws(() => lerRespostas('9A1.1 001C 001D'), /repetida/);
+});
+
+test('gabarito numérico escrito com ponto vale como decimal, igual no app', async () => {
+  const { conferirPorConta } = await import('./conferir-questao.mjs');
+  const falhas = [], cont = { manual: 0, auto: 0, pendente: [] };
+  conferirPorConta({ id: 'x', tipo: 'numerica', enunciado: '', conta: '3/2', resposta: '1.5' }, { cont, falha: (q, m) => falhas.push(m) });
+  assert.deepEqual(falhas, []);
+});
