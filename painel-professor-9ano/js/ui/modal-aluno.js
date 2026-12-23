@@ -5,6 +5,7 @@ import { corSituacao } from '../analytics/risk-detector.js';
 import { SITUACOES } from '../analytics/habilidades.js';
 import { formatarDataHoraBr, formatarDiaBr } from '../util/datas.js';
 import { htmlTrilhaAdaptada, mostrarCodigoTrilha } from './trilha-adaptada.js';
+import { htmlSenhaAluno, mostrarCodigoSenha } from './senha-esquecida.js';
 import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
 
 const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
@@ -50,6 +51,7 @@ function htmlDetalhe(d) {
     ${d.convertido ? '<p class="suave">Arquivo do app antigo (1.0), convertido: as respostas foram encaixadas nas habilidades e não têm a letra escolhida.</p>' : ''}
     ${htmlDesafios(d.desafios)}
     ${htmlTrilhaAdaptada(d.trilhaAdaptada)}
+    ${htmlSenhaAluno(d.ra)}
     <h3>Domínio por habilidade</h3>${htmlHabilidades(d.habilidades)}
     <h3>Últimas sessões</h3>${htmlSessoes(d.recentes)}
     <h3>Badges (${d.badges.filter((b) => b.conquistada).length} de ${d.badges.length})</h3>
@@ -73,6 +75,7 @@ export function abrirModalAluno(item, calc, habilidades) {
     dialogo.setAttribute('aria-labelledby', 'modal-titulo');
     dialogo.addEventListener('click', (e) => { if (e.target === dialogo || e.target.closest('[data-fechar]')) dialogo.close();
       else if (e.target.closest('[data-trilha]')) mostrarCodigoTrilha(e.target.closest('[data-trilha]'));
+      else if (e.target.closest('[data-senha-ra]')) mostrarCodigoSenha(e.target.dataset.senhaRa, dialogo.querySelector('#senha-aluno output'));
       else if (e.target.closest('[data-imprimir]')) window.print(); // F12.9: o CSS de impressão deixa só o resumo do aluno
     });
     document.body.append(dialogo);

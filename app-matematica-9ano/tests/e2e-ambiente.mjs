@@ -50,7 +50,7 @@ try {
   await ir(`${BASE}teste/app-matematica-9ano/index.html`);
   ok(await page.locator('.faixa-teste').isVisible(), 'tester: faixa "Versão de TESTE" visível');
   ok((await page.title()).startsWith('TESTE'), 'tester: "TESTE" no título da aba');
-  ok(await page.locator('#nome, #continuar').count() > 0, 'tester: abre no cadastro (não vê o aluno do principal)');
+  ok(await page.waitForSelector('#nome, #continuar', { state: 'attached' }).catch(() => null), 'tester: abre no cadastro (não vê o aluno do principal)');
   ok(await page.evaluate(() => document.documentElement.dataset.visual) === 'ceu', 'tester: não herda o visual escolhido no principal');
   await P.cadastrar('Aluno Tester');
   ok(await page.locator('[data-story="passagem"]').count() === 0 && await page.locator('[data-story="visual"]').count() === 1,

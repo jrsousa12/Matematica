@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.17.0';
+const VERSAO = 'painel-v1.18.0';
 // Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -82,6 +82,7 @@ const ARQUIVOS = [
   'js/ui/tab-questoes.js', 'js/ui/imagem-questao.js', 'js/ui/grafico-semanas.js', 'js/util/pin.js', 'js/util/tarefas-link.js',
   'js/ui/tab-simulados.js',
   'js/ui/desafios-painel.js', 'js/ui/trilha-adaptada.js', 'js/compartilhado/motor/trilha-adaptada.js',
+  'js/ui/senha-esquecida.js', 'js/compartilhado/motor/senha-esquecida.js',
   'js/planejar/desafios.js',
   'js/compartilhado/motor/desafio.js',
   'js/util/datas.js',

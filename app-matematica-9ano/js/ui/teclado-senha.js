@@ -6,8 +6,9 @@ import { senhaValida } from '../motor/alunos-aparelho.js';
 const TECLAS = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', 'apagar'];
 const TAMANHO = 4;
 
+// aoEsquecer: só quem passa mostra o botão "Esqueci a senha".
 // aoCompletar(senha): devolve um texto de erro (limpa e deixa tentar de novo) ou nada, quando a tela vai mudar.
-export function pedirSenha(container, { titulo, texto = '4 números', rodape = '', aoCompletar, aoVoltar }) {
+export function pedirSenha(container, { titulo, texto = '4 números', rodape = '', voltar = 'Voltar', aoEsquecer, aoCompletar, aoVoltar }) {
   container.innerHTML = `
     <div class="pilha tela-ceu senha">
       <h1 class="centro" id="senha-titulo" tabindex="-1">${esc(titulo)}</h1>
@@ -17,7 +18,8 @@ export function pedirSenha(container, { titulo, texto = '4 números', rodape = '
       <p class="senha__erro" role="alert" id="senha-erro"></p>
       <div class="senha__teclas">${TECLAS.map((t) => (t === '' ? '<span></span>'
     : `<button type="button" class="tecla ${t === 'apagar' ? 'tecla--apagar' : ''}" data-senha="${t}">${t === 'apagar' ? 'Apagar' : t}</button>`)).join('')}</div>
-      <button type="button" class="botao botao--fantasma" data-acao="voltar">Voltar</button>
+      <button type="button" class="botao botao--fantasma" data-acao="voltar">${esc(voltar)}</button>
+      ${aoEsquecer ? '<button type="button" class="botao botao--fantasma" data-acao="esqueci">Esqueci a senha</button>' : ''}
       ${rodape ? `<p class="pequeno suave centro">${esc(rodape)}</p>` : ''}
     </div>`;
   const tela = container.querySelector('.senha');
@@ -54,6 +56,7 @@ export function pedirSenha(container, { titulo, texto = '4 números', rodape = '
     const t = e.target.closest('[data-senha]')?.dataset.senha;
     if (t) tocar(t);
     else if (e.target.closest('[data-acao="voltar"]') && !ocupado) aoVoltar();
+    else if (e.target.closest('[data-acao="esqueci"]') && !ocupado) aoEsquecer();
   });
   tela.querySelector('#senha-titulo').focus({ preventScroll: true });
 }

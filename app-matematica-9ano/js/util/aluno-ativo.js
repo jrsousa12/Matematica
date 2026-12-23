@@ -23,5 +23,11 @@ const sufixo = (n) => (n === 1 ? '' : `_a${n}`);
 export const nomeDoBanco = (n = NUMERO_ATIVO, teste = EM_TESTE) =>
   `app_matematica_9ano${teste ? '_teste' : ''}${sufixo(n)}`;
 
+// Todas as preferências que são do aluno: "Sair deste celular" apaga estas (js/db/alunos-remover.js). Preferência nova
+// criada com chaveDoAluno() entra aqui; tests/alunos-remover.test.mjs acusa a que faltar.
+export const CHAVES_DO_ALUNO = ['mat9_letra', 'mat9_visual', 'mat9_aviso_visuais', 'mat9_stories_vistos', 'mat9_aviso_passagem',
+  'mat9_som', 'mat9_vibracao', 'mat9_animacoes', 'mat9_contraste', 'mat9_espacamento', 'mat9_ler_sozinho', 'mat9_tema',
+  'mat9_ceu', 'mat9_aparencia', 'mat9_perfil_secoes'];
+
 // Nome de uma preferência que é do aluno (letra, tema, aparência...). As que são do aparelho usam só chave().
 export const chaveDoAluno = (nome, n = NUMERO_ATIVO, teste = EM_TESTE) => chave(nome, teste) + sufixo(n);

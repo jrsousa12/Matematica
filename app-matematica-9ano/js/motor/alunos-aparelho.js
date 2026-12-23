@@ -1,5 +1,5 @@
 // Celular compartilhado: regras da lista de alunos do aparelho. Funções puras (não gravam nada).
-// Um aluno da lista: { n, nome, sal, senha }, com "senha" já embaralhada (js/db/alunos-aparelho.js), nunca a escrita.
+// Um aluno da lista: { n, nome, sal, senha, usados? } (usados: códigos A-XXXX já gastos, motor/senha-esquecida.js), com "senha" já embaralhada (js/db/alunos-aparelho.js), nunca a escrita.
 // Lista vazia ou com um só aluno: o app não pergunta quem vai estudar.
 import { MAX_ALUNOS } from '../util/aluno-ativo.js';
 
@@ -14,7 +14,8 @@ export function normalizarLista(lista) {
   const porNumero = new Map();
   for (const a of lista) {
     if (!alunoValido(a) || porNumero.has(a.n)) continue;
-    porNumero.set(a.n, { n: a.n, nome: a.nome.trim(), sal: a.sal || null, senha: a.senha || null });
+    const usados = Array.isArray(a.usados) ? a.usados.filter((c) => typeof c === 'string') : [];
+    porNumero.set(a.n, { n: a.n, nome: a.nome.trim(), sal: a.sal || null, senha: a.senha || null, ...(usados.length ? { usados } : {}) });
   }
   return [...porNumero.values()].sort((a, b) => a.n - b.n);
 }

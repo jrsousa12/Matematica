@@ -29,6 +29,7 @@ import * as praticar from './ui/praticar.js';
 import * as estudar from './ui/estudar.js';
 import * as desafio from './ui/desafio.js';
 import * as adicionarAluno from './ui/alunos-adicionar.js';
+import * as sairDoCelular from './ui/alunos-sair.js';
 import { htmlCarregando, htmlErro } from './ui/estados.js';
 import { obterPerfil, obterProgresso } from './db/progress-repo.js';
 import { ICONES } from './ui/icones.js';
@@ -64,6 +65,7 @@ const ROTAS = {
   sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' },
   'adicionar-aluno': { modulo: adicionarAluno, titulo: 'Outro aluno', barra: false },
+  'sair-do-celular': { modulo: sairDoCelular, titulo: 'Sair deste celular', barra: false },
   visual: { modulo: escolherVisual, titulo: 'Visual do app', barra: true, aba: 'perfil' }
 };
 

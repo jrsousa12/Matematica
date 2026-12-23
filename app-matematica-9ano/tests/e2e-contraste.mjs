@@ -52,11 +52,26 @@ async function rodar(tema) {
   ok((await conferir('guia do astronauta')).medidos >= 2, `${tema}, guia: o balão foi medido`);
   await page.click('#pular-tour'); await page.waitForSelector('.trilha-topo');
   for (const t of TELAS) {
-    await page.evaluate((h) => { location.hash = `#/${h}`; }, t);
-    await page.waitForFunction(() => document.querySelector('#conteudo').children.length && !document.querySelector('#conteudo .carregando'));
-    await page.waitForTimeout(150); // as telas terminam de se desenhar em etapas
-    await conferir(t);
+    // Marca a tela velha e só mede quando ela sumiu, o "Carregando..." acabou e a tela nova parou de mudar.
+    await page.evaluate(async (h) => { document.querySelector('#conteudo').innerHTML = '<i class="tela-velha"></i>'; (await import('./js/router.js')).navegar(h); }, t);
+    await page.waitForFunction(() => {
+      const c = document.querySelector('#conteudo');
+      if (!c.children.length || c.querySelector('.tela-velha, .estado--carregando')) return false;
+      const agora = `${c.querySelectorAll('*').length} ${c.innerText.length}`;
+      const igual = window.telaAntes === agora;
+      window.telaAntes = agora;
+      return igual;
+    }, undefined, { polling: 250, timeout: 8000 });
+    ok((await conferir(t)).medidos >= 3, `${tema}, ${t}: a tela pronta foi medida`);
   }
+  // Celular compartilhado: com 2 alunos, "Sair deste celular"; depois, "Quem vai estudar?", a senha e "Esqueci a senha".
+  await page.evaluate(() => localStorage.setItem('mat9_alunos', JSON.stringify([1, 2].map((n) => ({ n, nome: `Aluno ${n}`, sal: 's', senha: 'h' })))));
+  const passo = async (fazer, seletor, nome) => { await fazer(); await page.waitForSelector(seletor); await conferir(nome); };
+  await passo(() => page.evaluate(() => { location.hash = '#/sair-do-celular'; }), '[data-acao=apagar]', 'sair do celular');
+  await passo(() => page.click('[data-acao=cancelar]'), '.perfil-sair', 'perfil com 2 alunos');
+  await passo(() => page.click('#trocar-aluno'), '[data-aluno="1"]', 'quem vai estudar');
+  await passo(() => page.click('[data-aluno="1"]'), '[data-acao=esqueci]', 'senha');
+  await passo(() => page.click('[data-acao=esqueci]'), '#form-esqueci', 'esqueci a senha');
   await page.evaluate(async () => { (await import('./js/ui/comum.js')).toast('Aviso rápido de teste'); });
   const aviso = await page.evaluate(medir);
   ok(await page.locator('.aviso-toast').isVisible() && !aviso.ruins.some((r) => /aviso-toast/.test(r)), `${tema}, aviso rápido legível`);

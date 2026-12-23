@@ -26,11 +26,15 @@ export function gravarAlunos(lista) {
   return v;
 }
 
-// Põe o aluno na lista (ou troca o nome e a senha dele).
-export async function registrarAluno({ n, nome, senha }) {
+// Põe o aluno na lista (ou troca o nome e a senha dele). codigoUsado: o código do professor que permitiu a troca; é gravado
+// junto com a senha nova, para um não valer sem o outro.
+export async function registrarAluno({ n, nome, senha, codigoUsado }) {
   if (!senhaValida(senha)) throw new RangeError('a senha precisa ter 4 números');
   const sal = emHex(crypto.getRandomValues(new Uint8Array(8)));
-  return gravarAlunos(guardarAluno(lerAlunos(), { n, nome, sal, senha: await embaralhar(senha, sal) }));
+  const embaralhada = await embaralhar(senha, sal);
+  const lista = lerAlunos();
+  const usados = [...(lista.find((a) => a.n === n)?.usados || []), ...(codigoUsado ? [codigoUsado] : [])];
+  return gravarAlunos(guardarAluno(lista, { n, nome, sal, senha: embaralhada, usados }));
 }
 
 // Aluno sem senha guardada (apagada pelo código do professor) não passa por aqui: a tela pede uma senha nova.

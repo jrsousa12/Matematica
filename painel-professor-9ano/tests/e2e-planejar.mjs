@@ -1,6 +1,7 @@
 // Teste de ponta a ponta das abas da Fase 5 (Playwright): Liberação, Simulados, Habilidades e relatório por habilidade.
 // Sobe o próprio servidor na porta 8082. Rodar: cd painel-professor-9ano && node tests/e2e-planejar.mjs
 // Confere contra os motores do APP (não os do painel): o código e a prova têm de sair iguais nos dois.
+import { lerCodigoSenha } from '../js/compartilhado/motor/senha-esquecida.js';
 import { spawn, execFileSync } from 'node:child_process';
 import { readdirSync, existsSync, readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -189,10 +190,25 @@ try {
   await page.click('#trilha-adaptada [data-trilha="ligar"]');
   confere('ficha: gera o código da trilha adaptada', /T-[2-9A-Z]{4}/.test(await page.textContent('#trilha-adaptada output')));
   if (process.argv.includes('--fotos')) await page.locator('#trilha-adaptada').screenshot({ path: '../ferramentas/saida/trilha-painel.png' });
+  // Senha esquecida (celular compartilhado): o código gerado na ficha serve para este aluno e só para ele.
+  await page.click('#senha-aluno [data-senha-ra]');
+  const raFicha = await page.getAttribute('[data-senha-ra]', 'data-senha-ra');
+  const codigoFicha = await page.textContent('#senha-aluno output strong');
+  confere('ficha: código da senha esquecida vale para este aluno', lerCodigoSenha(codigoFicha, raFicha).valido, codigoFicha);
   await page.emulateMedia({ media: 'print' });
   confere('ficha: a trilha adaptada não sai impressa', !(await page.isVisible('#trilha-adaptada')));
   await page.emulateMedia({ media: 'screen' });
   await page.keyboard.press('Escape');
+
+  // Aba Configurações: aluno que nunca exportou, código digitado à mão.
+  await page.goto('http://localhost:8082/#/config');
+  await page.fill('#cartao-senha-esquecida [name=ra]', 'k7');
+  await page.click('#cartao-senha-esquecida button');
+  confere('senha esquecida: código do aluno incompleto é recusado', /6 letras e números/.test(await page.textContent('#cartao-senha-esquecida output')));
+  await page.fill('#cartao-senha-esquecida [name=ra]', ' k7p2qx ');
+  await page.keyboard.press('Enter');
+  confere('senha esquecida: código para quem nunca exportou', lerCodigoSenha(await page.textContent('#cartao-senha-esquecida output strong'), 'K7P2QX').valido);
+  if (process.argv.includes('--fotos')) await page.locator('#cartao-senha-esquecida').screenshot({ path: '../ferramentas/saida/senha-painel.png' });
 
   // ---- Habilidades: turma x habilidade, alunos da habilidade e distratores.
   await page.goto('http://localhost:8082/#/habilidades');

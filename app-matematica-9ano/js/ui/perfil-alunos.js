@@ -1,4 +1,4 @@
-// Celular compartilhado no Perfil: "Trocar de aluno" (só com 2 ou mais) e "Adicionar outro aluno".
+// Celular compartilhado no Perfil: "Trocar de aluno" e "Sair deste celular" (só com 2 ou mais) e "Adicionar outro aluno".
 import { lerAlunos, sairDoAluno, sincronizarNome } from '../db/alunos-aparelho.js';
 import { precisaEscolher } from '../motor/alunos-aparelho.js';
 import { MAX_ALUNOS } from '../util/aluno-ativo.js';
@@ -13,6 +13,7 @@ export function htmlAlunos() {
     <div class="pilha-sm">
       ${varios ? '<button type="button" class="botao botao--secundario" id="trocar-aluno">Trocar de aluno</button>' : ''}
       ${lista.length < MAX_ALUNOS ? `<a class="botao ${varios ? 'botao--fantasma' : 'botao--secundario'}" href="#/adicionar-aluno">Adicionar outro aluno</a>` : ''}
+      ${varios ? '<a class="botao botao--fantasma perfil-sair" href="#/sair-do-celular">Sair deste celular</a>' : ''}
     </div>
   </section>`;
 }

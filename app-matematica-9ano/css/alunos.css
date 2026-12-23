@@ -24,8 +24,16 @@
 .senha__teclas { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-3); }
 .senha__teclas .tecla { color: var(--folha-texto, var(--cor-texto)); }
 
+/* "Esqueci a senha" e "Sair deste celular" */
+.esqueci__codigo {
+  margin: 0; padding: var(--esp-3); border-radius: var(--raio-sm); background: var(--cor-primaria-suave);
+  text-align: center; font-size: var(--texto-xl); font-weight: 800; letter-spacing: 0.15em; overflow-wrap: anywhere; user-select: all;
+}
+.sair__alerta { margin: 0; padding: var(--esp-3); border-radius: var(--raio-sm); background: var(--cor-erro-suave); color: var(--cor-erro); }
+#cartao-alunos .perfil-sair, .card .botao.sair__apagar { color: var(--cor-erro); }
+
 /* Arquipélago: texto direto sobre o mar é claro */
-:root[data-visual="arquipelago"] :is(.escolher__adicionar, .senha > .botao--fantasma) { color: #fff; border-color: #fff; }
-:root[data-visual="arquipelago"] .senha > .botao--fantasma { border-color: transparent; }
+:root[data-visual="arquipelago"] :is(.escolher__adicionar, .senha > .botao--fantasma, .esqueci > .botao--fantasma) { color: #fff; border-color: #fff; }
+:root[data-visual="arquipelago"] :is(.senha, .esqueci) > .botao--fantasma { border-color: transparent; }
 :root[data-visual="arquipelago"] .senha__pontos i { border-color: #fff; }
 :root[data-visual="arquipelago"] .senha__pontos i.on { background: #fff; }
