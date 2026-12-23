@@ -1728,5 +1728,201 @@
         ]
       }
     }
+  },
+  {
+    "id": "9A1.2_q086",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O triplo de um número somado com 4 é igual a 22. Qual equação representa essa situação?",
+    "explicacao_acerto": "Correto! 'O triplo de um número' é 3x, 'somado com 4' é + 4, resultando em 3x + 4 = 22.",
+    "explicacao_erro": "A resposta certa é 3x + 4 = 22. Represente o triplo do número por 3x e some 4.",
+    "alternativas": [
+      "x + 3 + 4 = 22",
+      "3x + 4 = 22",
+      "3(x + 4) = 22",
+      "3x − 4 = 22"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "x + 3 é o número mais 3, e não o triplo do número (3x).",
+      "C": "3(x + 4) é o triplo da soma do número com 4.",
+      "D": "O sinal deveria ser de adição (+ 4), e não subtração."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.2_q087",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Carlos comprou 2 cadernos de mesmo preço e pagou com uma nota de R$ 50,00, recebendo R$ 14,00 de troco. Quanto custou cada caderno?",
+    "explicacao_acerto": "Correto! Os 2 cadernos custaram 50 − 14 = R$ 36,00; dividindo por 2, cada um custou R$ 18,00.",
+    "explicacao_erro": "A resposta certa é R$ 18,00. Monte a equação 2x + 14 = 50 → 2x = 36 → x = 18.",
+    "alternativas": [
+      "R$ 32,00",
+      "R$ 36,00",
+      "R$ 25,00",
+      "R$ 18,00"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Foi somado o troco (50 + 14 = 64) em vez de subtrair.",
+      "B": "R$ 36,00 foi o valor gasto nos 2 cadernos juntos, faltando dividir por 2.",
+      "C": "R$ 25,00 seria o valor se não houvesse troco."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.2_q088",
+    "habilidade": "9A1.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A soma de dois números inteiros consecutivos é igual a 45. Qual é o MENOR desses dois números?",
+    "explicacao_acerto": "Correto! Fazendo x + (x + 1) = 45 → 2x + 1 = 45 → 2x = 44 → x = 22.",
+    "explicacao_erro": "Represente os números por x e x + 1: 2x + 1 = 45 → 2x = 44 → x = 22.",
+    "resposta": "22",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "23",
+        "motivo": "Escreveu o maior dos dois números consecutivos (22 e 23) em vez do menor."
+      },
+      {
+        "resposta": "22,5",
+        "motivo": "Dividiu 45 por 2 sem considerar que os números são consecutivos (x e x + 1)."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.2_q089",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um retângulo tem perímetro igual a 42 cm. Sabendo que o comprimento mede o dobro da largura, qual é a medida da largura desse retângulo?",
+    "explicacao_acerto": "Correto! O perímetro é x + 2x + x + 2x = 6x = 42 → x = 7 cm.",
+    "explicacao_erro": "A resposta certa é 7 cm. Com largura x e comprimento 2x, o perímetro é 2(x + 2x) = 6x = 42 → x = 7 cm.",
+    "alternativas": [
+      "7 cm",
+      "14 cm",
+      "21 cm",
+      "6 cm"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "14 cm é a medida do comprimento (2x), e não da largura (x).",
+      "C": "21 cm é a soma de um comprimento com uma largura (semiperímetro), faltando dividir por 3.",
+      "D": "6 × 6 = 36 cm de perímetro, e não 42 cm."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.2_q090",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Hoje, a idade de Pedro é o triplo da idade de seu filho. Daqui a 10 anos, a soma das idades dos dois será 68 anos. Qual é a idade atual do filho?",
+    "explicacao_acerto": "Correto! Hoje têm x e 3x; daqui a 10 anos: (x + 10) + (3x + 10) = 68 → 4x + 20 = 68 → 4x = 48 → x = 12 anos.",
+    "explicacao_erro": "A resposta certa é 12 anos. Some 10 anos às duas idades: (x + 10) + (3x + 10) = 68 → 4x = 48 → x = 12.",
+    "alternativas": [
+      "14 anos",
+      "12 anos",
+      "17 anos",
+      "36 anos"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Foi somado 10 apenas uma vez (4x + 10 = 68) em vez de somar 10 anos para cada um.",
+      "C": "68 foi dividido diretamente por 4 sem descontar os 20 anos futuros.",
+      "D": "36 anos é a idade atual de Pedro (3x), e não do filho (x)."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.2_q091",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um tanque estava com <span class=\"frac\"><span>1</span><span>3</span></span> de sua capacidade cheia. Após receber 150 litros de água, passou a ficar com <span class=\"frac\"><span>3</span><span>4</span></span> de sua capacidade cheia. Qual é a capacidade total desse tanque em litros?",
+    "explicacao_acerto": "Correto! Temos <span class=\"frac\"><span>x</span><span>3</span></span> + 150 = <span class=\"frac\"><span>3x</span><span>4</span></span> → multiplicando por 12: 4x + 1.800 = 9x → 5x = 1.800 → x = 360 L.",
+    "explicacao_erro": "A resposta certa é 360 L. Resolva <span class=\"frac\"><span>3x</span><span>4</span></span> − <span class=\"frac\"><span>x</span><span>3</span></span> = 150 → <span class=\"frac\"><span>5x</span><span>12</span></span> = 150 → x = 360 L.",
+    "alternativas": [
+      "450 L",
+      "600 L",
+      "360 L",
+      "300 L"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "450 L seria se 150 L correspondesse a 1/3 da capacidade.",
+      "B": "600 L seria se 150 L correspondesse a 1/4 da capacidade.",
+      "D": "300 L seria se 150 L correspondesse à metade do tanque."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.2_q092",
+    "habilidade": "9A1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Em uma loja, cada camiseta custa R$ 35,00 e há uma taxa fixa de entrega de R$ 15,00 por pedido. Se um cliente pagou R$ 225,00 no total, quantas camisetas ele comprou?",
+    "explicacao_acerto": "Correto! Montando 35x + 15 = 225 → 35x = 210 → x = 210 ÷ 35 = 6 camisetas.",
+    "explicacao_erro": "A resposta certa é 6. Desconte a entrega (225 − 15 = 210) e divida pelo preço unitário: 210 ÷ 35 = 6.",
+    "alternativas": [
+      "7",
+      "5",
+      "8",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Foi somado 225 + 15 = 240 em vez de subtrair a taxa de entrega.",
+      "B": "5 × 35 + 15 = R$ 190,00, e não R$ 225,00.",
+      "C": "8 × 35 + 15 = R$ 295,00."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
   }
 ]

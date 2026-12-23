@@ -1794,5 +1794,33 @@
     "fonte": {
       "tipo": "ia"
     }
+  },
+  {
+    "id": "9A2.3_q086",
+    "habilidade": "9A2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Em um estacionamento há carros (4 rodas) e motos (2 rodas), totalizando 18 veículos e 56 rodas. Quantos carros há nesse estacionamento?",
+    "explicacao_acerto": "Correto! Sendo x carros e (18 − x) motos: 4x + 2(18 − x) = 56 → 2x + 36 = 56 → 2x = 20 → x = 10 carros.",
+    "explicacao_erro": "Monte 4x + 2(18 − x) = 56 → 4x + 36 − 2x = 56 → 2x = 20 → x = 10 carros.",
+    "resposta": "10",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Calculou o número de motos (8) em vez do número de carros (10)."
+      },
+      {
+        "resposta": "14",
+        "motivo": "Dividiu 56 por 4 sem descontar as motos."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
   }
 ]

@@ -1633,5 +1633,308 @@
         ]
       }
     }
+  },
+  {
+    "id": "9A1.1_q086",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A equação x + 9 = 15 tem como solução no conjunto dos números naturais o valor:",
+    "explicacao_acerto": "Correto! Subtraindo 9 dos dois lados: x = 15 − 9 = 6.",
+    "explicacao_erro": "A resposta certa é 6. Passe o 9 subtraindo: x = 15 − 9 = 6.",
+    "alternativas": [
+      "6",
+      "24",
+      "5",
+      "7"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Foi somado 15 + 9 = 24 em vez de subtrair 9.",
+      "C": "5 + 9 = 14, e não 15.",
+      "D": "7 + 9 = 16, e não 15."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q087",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a raiz da equação 4x − 5 = 19?",
+    "explicacao_acerto": "Correto! 4x = 19 + 5 → 4x = 24 → x = 24 ÷ 4 = 6.",
+    "explicacao_erro": "A resposta certa é 6. Some 5 aos dois lados (4x = 24) e divida por 4: x = 6.",
+    "alternativas": [
+      "3,5",
+      "14",
+      "6",
+      "5"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Foi subtraído 5 de 19 (19 − 5 = 14) em vez de somar 5.",
+      "B": "14 é apenas 19 − 5, sem dividir por 4.",
+      "D": "4 × 5 − 5 = 15, e não 19."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q088",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Resolva a equação 5x + 3 = 38 e escreva o valor de x.",
+    "explicacao_acerto": "Correto! 5x = 38 − 3 → 5x = 35 → x = 35 ÷ 5 = 7.",
+    "explicacao_erro": "Subtraia 3 dos dois lados (5x = 35) e divida por 5: x = 7.",
+    "resposta": "7",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "8,2",
+        "motivo": "Somou 38 + 3 = 41 em vez de subtrair 3."
+      },
+      {
+        "resposta": "35",
+        "motivo": "Subtraíu 38 − 3 = 35, mas esqueceu de dividir por 5."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q089",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é a solução da equação 7x − 8 = 3x + 12?",
+    "explicacao_acerto": "Correto! Isolando x: 7x − 3x = 12 + 8 → 4x = 20 → x = 5.",
+    "explicacao_erro": "A resposta certa é 5. Agrupe os termos com x à esquerda (7x − 3x = 4x) e os números à direita (12 + 8 = 20): x = 5.",
+    "alternativas": [
+      "1",
+      "5",
+      "2",
+      "10"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O −8 foi passado subtraindo (12 − 8 = 4) em vez de somar (12 + 8 = 20).",
+      "C": "Os termos em x foram somados (7x + 3x = 10x) em vez de subtraídos.",
+      "D": "Foi dividido 20 por 2 em vez de dividir 20 por 4."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q090",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Resolvendo a equação 3(x − 2) + 4 = 16, encontramos x igual a:",
+    "explicacao_acerto": "Correto! Aplicando a distributiva: 3x − 6 + 4 = 16 → 3x − 2 = 16 → 3x = 18 → x = 6.",
+    "explicacao_erro": "A resposta certa é 6. Desenvolva os parênteses: 3x − 6 + 4 = 16 → 3x = 18 → x = 6.",
+    "alternativas": [
+      "4",
+      "8",
+      "6",
+      "5"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Ao aplicar a distributiva, foi feito 3x − 2 em vez de 3x − 6.",
+      "B": "Os sinais de −6 e +4 foram somados como −10.",
+      "D": "3(5 − 2) + 4 = 13, e não 16."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q091",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é a raiz da equação <span class=\"frac\"><span>x</span><span>3</span></span> + 5 = 9?",
+    "explicacao_acerto": "Correto! Subtraindo 5: <span class=\"frac\"><span>x</span><span>3</span></span> = 4 → x = 4 × 3 = 12.",
+    "explicacao_erro": "A resposta certa é 12. Passe o 5 subtraindo (<span class=\"frac\"><span>x</span><span>3</span></span> = 4) e multiplique por 3: x = 12.",
+    "alternativas": [
+      "42",
+      "27",
+      "4",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Foi somado 9 + 5 = 14 antes de multiplicar por 3.",
+      "B": "9 foi multiplicado por 3 sem subtrair o 5 antes.",
+      "C": "Foi subtraído 9 − 5 = 4, esquecendo de multiplicar por 3."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q092",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Determine o valor de x na equação 4(2x − 1) = 3(x + 2) + 5.",
+    "explicacao_acerto": "Correto! Desenvolvendo: 8x − 4 = 3x + 6 + 5 → 8x − 3x = 11 + 4 → 5x = 15 → x = 3.",
+    "explicacao_erro": "Aplique a distributiva: 8x − 4 = 3x + 11. Isolando x: 5x = 15 → x = 3.",
+    "resposta": "3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Errou os sinais ao transpor os termos constantes."
+      },
+      {
+        "resposta": "2,2",
+        "motivo": "Somou os termos em x (8x + 3x = 11x) em vez de subtrair."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q093",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O número −3 é raiz da equação 2x + 10 = 4.",
+    "explicacao_acerto": "Correto! Substituindo x = −3: 2(−3) + 10 = −6 + 10 = 4, tornando a igualdade verdadeira.",
+    "explicacao_erro": "Substitua x por −3: 2 × (−3) + 10 = −6 + 10 = 4, portanto −3 é solução da equação.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q094",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "As equações 2x + 6 = 14 e 3x − 1 = 11 possuem exatamente a mesma solução.",
+    "explicacao_acerto": "Correto! Na primeira, 2x = 8 → x = 4; na segunda, 3x = 12 → x = 4. Ambas têm solução x = 4.",
+    "explicacao_erro": "Resolvendo cada uma: 2x = 14 − 6 = 8 → x = 4; e 3x = 11 + 1 = 12 → x = 4.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q095",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é a solução da equação fracionária <span class=\"frac\"><span>x + 1</span><span>2</span></span> + <span class=\"frac\"><span>x − 2</span><span>3</span></span> = 4?",
+    "explicacao_acerto": "Correto! Multiplicando tudo pelo MMC(2, 3) = 6: 3(x + 1) + 2(x − 2) = 24 → 3x + 3 + 2x − 4 = 24 → 5x − 1 = 24 → 5x = 25 → x = 5.",
+    "explicacao_erro": "A resposta certa é 5. Multiplique a equação por 6: 3(x + 1) + 2(x − 2) = 24 → 5x − 1 = 24 → x = 5.",
+    "alternativas": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "O lado direito (4) não foi multiplicado pelo MMC 6.",
+      "C": "Erro de sinal ao desenvolver 3(x + 1) + 2(x − 2).",
+      "D": "Substituindo x = 7: 8/2 + 5/3 = 4 + 5/3 ≠ 4."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q096",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Determine o valor de x na equação <span class=\"frac\"><span>2x − 1</span><span>3</span></span> − <span class=\"frac\"><span>x + 2</span><span>4</span></span> = 2.",
+    "explicacao_acerto": "Correto! Multiplicando por 12: 4(2x − 1) − 3(x + 2) = 24 → 8x − 4 − 3x − 6 = 24 → 5x − 10 = 24 → 5x = 34 → x = 6,8.",
+    "explicacao_erro": "Multiplique por 12: 4(2x − 1) − 3(x + 2) = 24 → 8x − 4 − 3x − 6 = 24 → 5x = 34 → x = 6,8.",
+    "resposta": "6,8",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "4,4",
+        "motivo": "Esqueceu de distribuir o sinal negativo para o +2 no numerador −(x + 2)."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Não multiplicou o 2 do segundo membro pelo MMC 12."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q097",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A equação 2(x + 3) = 2x + 5 possui infinitas soluções reais.",
+    "explicacao_acerto": "Correto, é falso! Desenvolvendo, temos 2x + 6 = 2x + 5 → 6 = 5, uma igualdade impossível (nenhuma solução).",
+    "explicacao_erro": "É falso. Ao simplificar 2x + 6 = 2x + 5, chegamos a 6 = 5, o que mostra que a equação é impossível (não tem solução).",
+    "correta": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
   }
 ]
