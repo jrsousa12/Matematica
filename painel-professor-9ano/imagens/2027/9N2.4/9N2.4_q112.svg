@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tabela mostrando o intervalo de uso de dois remédios: Gotas A a cada 6 horas e Gotas B a cada 8 horas."><rect width="400" height="300" fill="#ffffff"/>
+    <rect x="45" y="75" width="310" height="150" fill="#ffffff" stroke="#1a1f36" stroke-width="2.5"/>
+    <rect x="45" y="75" width="310" height="50" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+    <line x1="205" y1="75" x2="205" y2="225" stroke="#1a1f36" stroke-width="2"/>
+    <line x1="45" y1="175" x2="355" y2="175" stroke="#c9d1e3" stroke-width="2"/>
+    <text x="125" y="106" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">Remédio</text>
+    <text x="280" y="106" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">Intervalo</text>
+    <text x="125" y="156" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">Gotas A</text>
+    <text x="280" y="156" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2a52be">6 h</text>
+    <text x="125" y="206" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">Gotas B</text>
+    <text x="280" y="206" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2a52be">8 h</text>
+    </svg>

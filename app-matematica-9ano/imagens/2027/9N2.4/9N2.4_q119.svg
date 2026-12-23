@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Croqui com três circuitos fechados partindo do mesmo ponto P: Verde de 12 min, Azul de 15 min e Laranja de 20 min."><rect width="400" height="300" fill="#ffffff"/>
+    <ellipse cx="125" cy="150" rx="65" ry="45" fill="none" stroke="#1e7a46" stroke-width="3"/>
+    <ellipse cx="160" cy="150" rx="100" ry="70" fill="none" stroke="#2a52be" stroke-width="3" stroke-dasharray="10,5"/>
+    <ellipse cx="200" cy="150" rx="140" ry="100" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="4,5"/>
+    <circle cx="60" cy="150" r="8" fill="#1a1f36"/>
+    <text x="42" y="156" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">P</text>
+    <text x="125" y="124" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e7a46">12 min</text>
+    <text x="170" y="97" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2a52be">15 min</text>
+    <text x="215" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">20 min</text>
+    </svg>

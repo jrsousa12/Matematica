@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Três rodas dentadas acopladas em sequência com 12, 18 e 30 dentes."><rect width="400" height="300" fill="#ffffff"/>
+    <circle cx="90" cy="150" r="38" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3" stroke-dasharray="10,4"/>
+    <circle cx="90" cy="150" r="24" fill="#ffffff" stroke="#2a52be" stroke-width="2"/>
+    <text x="90" y="156" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a1f36">12</text>
+    <text x="90" y="218" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">12 dentes</text>
+
+    <circle cx="182" cy="150" r="52" fill="#9db4f0" stroke="#1a1f36" stroke-width="3" stroke-dasharray="12,4"/>
+    <circle cx="182" cy="150" r="34" fill="#ffffff" stroke="#2a52be" stroke-width="2"/>
+    <text x="182" y="156" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#1a1f36">18</text>
+    <text x="182" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">18 dentes</text>
+
+    <circle cx="305" cy="150" r="68" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3" stroke-dasharray="14,5"/>
+    <circle cx="305" cy="150" r="46" fill="#ffffff" stroke="#2a52be" stroke-width="2"/>
+    <text x="305" y="156" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">30</text>
+    <text x="305" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">30 dentes</text>
+    </svg>

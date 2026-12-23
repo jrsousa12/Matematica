@@ -6595,7 +6595,7 @@ Obs.: ____________________
 
 ### 9N2.4: Problemas de MMC e MDC
 
-32 questões (21 fáceis, 6 médias, 5 difíceis), 2 lição(ões).
+54 questões (26 fáceis, 17 médias, 11 difíceis), 2 lição(ões).
 
 ### Lição 9N2.4_l01: Problemas com o MMC
 
@@ -6947,6 +6947,193 @@ Obs.: ____________________
     - D) 7 (por que está errada: Contou também os múltiplos 4 e 8, que são menores que 10.)
     - Acerto: Correto! Os múltiplos de 4 entre 10 e 30 são 12, 16, 20, 24 e 28, totalizando 5 números.
     - Erro: A resposta certa é 5. Liste os múltiplos de 4 maiores que 10 e menores que 30: 12, 16, 20, 24 e 28.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q103** (múltipla escolha, difícil, contextualizada, fonte: ia) Na tabela, estão os intervalos de saída de três linhas de barco de um porto. Se as três saíram juntas às 07h00, em qual horário sairão juntas novamente?
+    - A) 08h12  **(correta)**
+    - B) 07h36 (por que está errada: 36 é múltiplo de 18 e 36, mas não é múltiplo de 24.)
+    - C) 08h00 (por que está errada: 08h00 equivale a 60 minutos depois, mas 60 não é múltiplo de 18, 24 nem 36.)
+    - D) 08h18 (por que está errada: 08h18 equivale a 78 minutos depois, valor que não é múltiplo de 24 nem de 36.)
+    - Acerto: Correto! MMC(18, 24, 36) = 72 minutos, que equivalem a 1h12. Somando às 07h00, obtemos 08h12.
+    - Erro: Calcule MMC(18, 24, 36): 18 = 2 × 3², 24 = 2³ × 3 e 36 = 2² × 3², logo MMC = 2³ × 3² = 72 min = 1h12. A partir das 07h00, o próximo encontro é 08h12.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q104** (numérica, média, contextualizada, fonte: ia) Dois tanques guardam água da chuva com os volumes indicados na figura. Toda a água será transferida para galões iguais de maior capacidade inteira possível, sem sobras e sem misturar os tanques. Qual deve ser a capacidade (em litros) de cada galão? Escreva apenas o número.
+    - Resposta: **12** (forma pedida: decimal)
+    - Erro previsto 6: Encontrou um divisor comum, mas não o maior divisor comum.
+    - Erro previsto 420: Calculou o MMC em vez do MDC.
+    - Erro previsto 24: Subtraiu os volumes em vez de calcular o MDC.
+    - Acerto: Correto! 60 = 2² × 3 × 5 e 84 = 2² × 3 × 7, então MDC(60, 84) = 2² × 3 = 12 L.
+    - Erro: Como queremos dividir sem sobra em galões iguais do maior tamanho possível, calculamos o MDC(60, 84) = 12 L.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q105** (múltipla escolha, média, contextualizada, fonte: ia) O pátio retangular representado na figura será revestido com placas quadradas inteiras, todas do mesmo tamanho e com o maior lado possível, sem recortes. Qual deve ser o lado de cada placa?
+    - A) 2 m (por que está errada: 2 m divide 12 e 18, mas não é o maior lado possível.)
+    - B) 3 m (por que está errada: 3 m divide 12 e 18, mas ainda há um divisor comum maior.)
+    - C) 4 m (por que está errada: 4 m divide 12, mas não divide 18 sem deixar resto.)
+    - D) 6 m  **(correta)**
+    - Acerto: Correto! 12 = 2² × 3 e 18 = 2 × 3², logo MDC(12, 18) = 2 × 3 = 6 m.
+    - Erro: O lado da maior placa quadrada é o MDC das dimensões do pátio: MDC(12, 18) = 6 m.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q106** (múltipla escolha, difícil, contextualizada, fonte: ia) Um terreno retangular de 24 m × 16 m será cercado com postes igualmente espaçados com a maior distância inteira possível entre eles, havendo um poste em cada um dos quatro vértices, como mostra a figura. Quantos postes serão necessários no total?
+    - A) 8 (por que está errada: 8 m é a distância entre dois postes seguidos, não a quantidade total de postes.)
+    - B) 12 (por que está errada: Somou um poste a mais em cada lado sem descontar os postes dos cantos.)
+    - C) 10  **(correta)**
+    - D) 16 (por que está errada: Dividiu o perímetro por 5 ou confundiu com uma das dimensões do terreno.)
+    - Acerto: Correto! A distância máxima é MDC(24, 16) = 8 m. O perímetro é 24 + 16 + 24 + 16 = 80 m, e 80 ÷ 8 = 10 postes.
+    - Erro: Primeiro ache a maior distância: MDC(24, 16) = 8 m. Depois divida o perímetro (80 m) por 8 m: 80 ÷ 8 = 10 postes.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q107** (verdadeiro ou falso, média, fonte: ia) Todos os números marcados com triângulo acima da reta numérica (12, 24 e 36) são múltiplos comuns de 4 e de 6.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! O MMC(4, 6) = 12, então os múltiplos comuns positivos de 4 e 6 são 12, 24, 36 e assim por diante.
+    - Erro: A afirmação é verdadeira: 12, 24 e 36 são divisíveis tanto por 4 quanto por 6, sem resto.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q108** (múltipla escolha, média, contextualizada, fonte: ia) O gráfico mostra a quantidade de voluntários inscritos em três oficinas. Cada oficina será dividida em equipes com o mesmo número de pessoas, sem misturar oficinas e sem sobrar ninguém. Qual é o maior número possível de voluntários por equipe?
+    - A) 3 (por que está errada: 3 divide os três números, mas não é o maior divisor comum.)
+    - B) 5 (por que está errada: 5 divide os três números, mas ainda há um divisor comum maior.)
+    - C) 10 (por que está errada: 10 divide 30, mas não divide 45 nem 75 sem resto.)
+    - D) 15  **(correta)**
+    - Acerto: Correto! 30 = 2 × 3 × 5, 45 = 3² × 5 e 75 = 3 × 5², logo MDC(30, 45, 75) = 3 × 5 = 15 voluntários.
+    - Erro: Para achar o maior tamanho igual de equipe, calcule MDC(30, 45, 75) = 15.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q109** (numérica, média, contextualizada, fonte: ia) Os três rolos de arame mostrados na figura serão cortados em pedaços iguais, do maior comprimento inteiro possível, sem desperdício. Qual é o comprimento (em metros) de cada pedaço? Escreva apenas o número.
+    - Resposta: **12** (forma pedida: decimal)
+    - Erro previsto 6: Calculou um divisor comum menor que o máximo.
+    - Erro previsto 144: Calculou o MMC em vez do MDC.
+    - Erro previsto 9: 9 é o total de pedaços, não o comprimento de cada um.
+    - Acerto: Correto! 24 = 2³ × 3, 36 = 2² × 3² e 48 = 2⁴ × 3, logo MDC(24, 36, 48) = 2² × 3 = 12 m.
+    - Erro: O maior comprimento igual para os cortes é o MDC(24, 36, 48) = 12 m.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q110** (numérica, fácil, fonte: ia) Qual é o menor múltiplo positivo comum de 6 e 8? Escreva apenas o número.
+    - Resposta: **24** (forma pedida: decimal)
+    - Erro previsto 48: Multiplicou 6 × 8 sem buscar o menor múltiplo comum.
+    - Erro previsto 2: Calculou o MDC em vez do MMC.
+    - Acerto: Correto! Múltiplos de 6: 6, 12, 18, 24...; múltiplos de 8: 8, 16, 24... → MMC(6, 8) = 24.
+    - Erro: Listando os múltiplos de 6 e de 8, o primeiro número positivo que aparece nas duas listas é 24.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q111** (múltipla escolha, fácil, contextualizada, fonte: ia) Numa feira, 20 maçãs serão distribuídas igualmente em bandejas, sem sobrar nenhuma. Qual quantidade de bandejas NÃO é possível?
+    - A) 4 (por que está errada: 20 ÷ 4 = 5 maçãs por bandeja, sem resto.)
+    - B) 5 (por que está errada: 20 ÷ 5 = 4 maçãs por bandeja, sem resto.)
+    - C) 6  **(correta)**
+    - D) 10 (por que está errada: 20 ÷ 10 = 2 maçãs por bandeja, sem resto.)
+    - Acerto: Correto! Os divisores de 20 são 1, 2, 4, 5, 10 e 20. Logo, 6 bandejas não divide 20 igualmente.
+    - Erro: 6 não é divisor de 20, pois 20 ÷ 6 = 3 com resto 2.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q112** (numérica, média, contextualizada, fonte: ia) A tabela mostra os intervalos de tempo para tomar dois remédios. Se uma pessoa tomou os dois juntos ao meio-dia, depois de quantas horas voltará a tomá-los juntos? Escreva apenas o número.
+    - Resposta: **24** (forma pedida: decimal)
+    - Erro previsto 48: Multiplicou 6 × 8 em vez de calcular o mínimo múltiplo comum.
+    - Erro previsto 2: Calculou o MDC em vez do MMC.
+    - Acerto: Correto! Múltiplos de 6: 6, 12, 18, 24...; múltiplos de 8: 8, 16, 24... → MMC(6, 8) = 24 horas.
+    - Erro: Para descobrir quando os dois horários coincidem de novo, calcule MMC(6, 8) = 24 horas.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q113** (múltipla escolha, difícil, contextualizada, fonte: ia) As três engrenagens da figura têm 12, 18 e 30 dentes e estão marcadas num ponto inicial de contato. Quantas voltas completas a engrenagem menor (12 dentes) dará até que as três marcas voltem a se encontrar na mesma posição inicial?
+    - A) 15  **(correta)**
+    - B) 10 (por que está errada: 10 é o número de voltas da engrenagem de 18 dentes (180 ÷ 18 = 10).)
+    - C) 6 (por que está errada: 6 é o número de voltas da engrenagem de 30 dentes (180 ÷ 30 = 6).)
+    - D) 180 (por que está errada: 180 é o total de dentes que passam no ponto de contato, não o número de voltas.)
+    - Acerto: Correto! MMC(12, 18, 30) = 180 dentes. Como a menor tem 12 dentes, ela dará 180 ÷ 12 = 15 voltas.
+    - Erro: Calcule primeiro o MMC(12, 18, 30) = 180. Depois divida pelo número de dentes da menor engrenagem: 180 ÷ 12 = 15 voltas.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q114** (múltipla escolha, fácil, fonte: ia) Qual é o maior divisor comum de 16 e 24?
+    - A) 8  **(correta)**
+    - B) 4 (por que está errada: 4 é divisor comum, mas não é o maior.)
+    - C) 12 (por que está errada: 12 divide 24, mas não divide 16.)
+    - D) 48 (por que está errada: 48 é o MMC de 16 e 24, não o MDC.)
+    - Acerto: Correto! Divisores de 16: 1, 2, 4, 8, 16; de 24: 1, 2, 3, 4, 6, 8, 12, 24 → MDC = 8.
+    - Erro: O maior número que divide 16 e 24 ao mesmo tempo é 8.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q115** (verdadeiro ou falso, média, fonte: ia) A quantidade total de quadradinhos da malha mostrada na figura é um múltiplo comum de 6 e 8.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! A malha tem 3 × 8 = 24 quadradinhos, e 24 é múltiplo de 6 (6 × 4 = 24) e de 8 (8 × 3 = 24).
+    - Erro: A afirmação é verdadeira: 3 × 8 = 24, e o número 24 é divisível por 6 e por 8 sem resto.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q116** (numérica, média, contextualizada, fonte: ia) No plano cartesiano da figura, cada quadradinho representa 1 m × 1 m. O retângulo destacado vai de x = 1 até x = 9 e de y = 2 até y = 8. Qual deve ser o lado (em metros) do maior ladrilho quadrado inteiro que cobre esse retângulo sem cortes? Escreva apenas o número.
+    - Resposta: **2** (forma pedida: decimal)
+    - Erro previsto 1: Indicou um divisor comum menor que o máximo.
+    - Erro previsto 24: Calculou o MMC de 8 e 6 em vez do MDC.
+    - Erro previsto 48: Calculou a área do retângulo em vez do lado do ladrilho.
+    - Acerto: Correto! O retângulo mede 9 − 1 = 8 m por 8 − 2 = 6 m. Logo, MDC(8, 6) = 2 m.
+    - Erro: Primeiro ache os lados: 9 − 1 = 8 m e 8 − 2 = 6 m. Depois calcule o MDC(8, 6) = 2 m.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q117** (múltipla escolha, média, contextualizada, fonte: ia) Uma escola recebeu 42 cadernos e 56 lápis e quer montar kits idênticos, usando todo o material sem sobras, para atender o maior número possível de alunos. Quantos kits serão formados?
+    - A) 7 (por que está errada: 7 é um divisor comum, mas não é o maior divisor comum de 42 e 56.)
+    - B) 14  **(correta)**
+    - C) 28 (por que está errada: 28 divide 56, mas não divide 42 sem sobra.)
+    - D) 168 (por que está errada: 168 é o MMC de 42 e 56, não o MDC.)
+    - Acerto: Correto! 42 = 2 × 3 × 7 e 56 = 2³ × 7, então MDC(42, 56) = 2 × 7 = 14 kits.
+    - Erro: O maior número de kits iguais é o MDC(42, 56) = 14.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q118** (múltipla escolha, difícil, fonte: ia) Observe no quadro a decomposição em fatores primos dos números 36 e 60. Qual é o mínimo múltiplo comum (MMC) de 36 e 60?
+    - A) 12 (por que está errada: 12 é o MDC (fatores comuns de menor expoente: 2² × 3 = 12).)
+    - B) 180  **(correta)**
+    - C) 90 (por que está errada: 90 não é múltiplo de 36 nem de 60.)
+    - D) 360 (por que está errada: 360 é múltiplo comum, mas não o menor; repetiu o fator 2 a mais.)
+    - Acerto: Correto! Para o MMC, tomamos todos os fatores primos com o maior expoente: 2² × 3² × 5 = 4 × 9 × 5 = 180.
+    - Erro: No MMC de 36 = 2² × 3² e 60 = 2² × 3 × 5, usamos os maiores expoentes de cada fator: 2² × 3² × 5 = 180.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q119** (múltipla escolha, difícil, contextualizada, fonte: ia) No croqui do parque, três circuitos fechados partem do mesmo ponto P com tempos de volta de 12 min, 15 min e 20 min. Três corredores iniciam juntos em P no mesmo sentido. Depois de quantos minutos os três estarão juntos em P novamente pela primeira vez?
+    - A) 30 (por que está errada: 30 não é múltiplo de 12 nem de 20.)
+    - B) 45 (por que está errada: 45 é múltiplo de 15, mas não de 12 nem de 20.)
+    - C) 60  **(correta)**
+    - D) 120 (por que está errada: 120 é múltiplo comum, mas não o menor tempo possível.)
+    - Acerto: Correto! 12 = 2² × 3, 15 = 3 × 5 e 20 = 2² × 5, logo MMC(12, 15, 20) = 2² × 3 × 5 = 60 minutos.
+    - Erro: O primeiro reencontro ocorre no MMC(12, 15, 20) = 60 minutos.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q120** (múltipla escolha, média, contextualizada, fonte: ia) Dois faróis piscam em intervalos regulares: um a cada 9 segundos e o outro a cada 15 segundos. Se ambos piscaram juntos agora, depois de quantos segundos piscarão juntos novamente?
+    - A) 3 (por que está errada: 3 é o MDC de 9 e 15, não o MMC.)
+    - B) 24 (por que está errada: 24 é a soma 9 + 15, mas 24 não é múltiplo de 9 nem de 15.)
+    - C) 30 (por que está errada: 30 é múltiplo de 15, mas não de 9.)
+    - D) 45  **(correta)**
+    - Acerto: Correto! 9 = 3² e 15 = 3 × 5, logo MMC(9, 15) = 3² × 5 = 45 segundos.
+    - Erro: Calcule o MMC(9, 15): múltiplos de 9 são 9, 18, 27, 36, 45; múltiplos de 15 são 15, 30, 45. Logo, 45 segundos.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q121** (múltipla escolha, fácil, fonte: ia) Qual dos números abaixo é múltiplo de 7 e menor que 30?
+    - A) 18 (por que está errada: 18 não é divisível por 7.)
+    - B) 21  **(correta)**
+    - C) 25 (por que está errada: 25 não é divisível por 7.)
+    - D) 35 (por que está errada: 35 é múltiplo de 7, mas não é menor que 30.)
+    - Acerto: Correto! 7 × 3 = 21, e 21 é menor que 30.
+    - Erro: Os múltiplos positivos de 7 são 7, 14, 21, 28, 35... Entre as opções menores que 30, apenas 21 está na lista.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q122** (múltipla escolha, fácil, fonte: ia) Qual é o maior número natural que divide igualmente 12 e 18 sem deixar resto?
+    - A) 6  **(correta)**
+    - B) 3 (por que está errada: 3 divide 12 e 18, mas não é o maior divisor comum.)
+    - C) 9 (por que está errada: 9 divide 18, mas não divide 12 sem resto.)
+    - D) 36 (por que está errada: 36 é o MMC de 12 e 18, não o MDC.)
+    - Acerto: Correto! Divisores de 12: 1, 2, 3, 4, 6, 12; de 18: 1, 2, 3, 6, 9, 18 → maior comum é 6.
+    - Erro: Entre os divisores comuns de 12 e 18 (1, 2, 3 e 6), o maior é 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q123** (verdadeiro ou falso, média, fonte: ia) O mínimo múltiplo comum (MMC) de 8 e 12 é 96.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! 96 é o produto 8 × 12, mas o menor múltiplo comum é MMC(8, 12) = 24.
+    - Erro: É falso. Múltiplos de 8: 8, 16, 24...; múltiplos de 12: 12, 24... Portanto, MMC(8, 12) = 24.
+    - Obs.: ____________________
+
+- [ ] **9N2.4_q124** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma biblioteca empilha livros de duas coleções separadas até atingirem exatamente a mesma altura: a coleção A tem livros de 4 cm de espessura e a coleção B tem livros de 6 cm. Qual é a menor altura possível acima de 30 cm em que as duas pilhas ficam iguais?
+    - A) 24 cm (por que está errada: 24 cm é múltiplo comum de 4 e 6, mas não é maior que 30 cm.)
+    - B) 36 cm  **(correta)**
+    - C) 32 cm (por que está errada: 32 cm é múltiplo de 4, mas não de 6.)
+    - D) 48 cm (por que está errada: 48 cm é múltiplo comum acima de 30 cm, mas não é o menor.)
+    - Acerto: Correto! MMC(4, 6) = 12 cm. Os múltiplos de 12 são 12, 24, 36, 48... Logo, o menor acima de 30 cm é 36 cm.
+    - Erro: As alturas iguais são múltiplos de MMC(4, 6) = 12 cm. Passando de 30 cm, o primeiro múltiplo de 12 é 36 cm.
     - Obs.: ____________________
 
 ## 2º bimestre
