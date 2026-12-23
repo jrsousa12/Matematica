@@ -2,7 +2,7 @@
 
 Este é o **único** arquivo de instruções. O pedido de cada habilidade (`materiais/pedidos-gemini/<habilidade>.md`) repete estas regras. Se algum dia divergirem, vale este arquivo, e o pedido é gerado de novo.
 
-Versão: 21/12/2026. O histórico do que já foi feito está na seção 9.
+Versão: 23/12/2026. O histórico do que já foi feito está na seção 9.
 
 ---
 
@@ -80,9 +80,14 @@ O arquivo é só desenho:
 
 ## 7. O que falta produzir (fila, em ordem)
 
-**Estado do banco (21/12/2026):** **3.150 questões em 59 habilidades** (56 já com 50 ou mais; **3 abaixo, faltam 5**, todas no 2º bimestre: 9N1.10 +2, 9A2.2 +2, 9A2.3 +1; os lotes L3 e L4 de 21/12 fecharam o 1º, 3º e 4º bimestres). Apoio visual em 1.362 (43%). Conferir sempre na hora com `node ferramentas/contar-questoes.mjs --faltam`, sem contar à mão. Os pacotes de 19 e 20/12 já entraram; **não peça de novo o que já está no banco**.
+**Estado do banco (23/12/2026):** 3.217 questões; só a 9N2.4 (faltam 18) e a 9N1.3 (falta 1) estão abaixo de 50.
 
-1. **Fechar a meta de 50, só o que falta** (decisão do professor, 21/12/2026). **Faltam só 5 questões, no 2º bimestre:** 9N1.10 +2, 9A2.2 +2 e 9A2.3 +1 (pedido com margem: `node ferramentas/gerar-pedido-ia.mjs --habilidade 9N1.10 --quantidade 5 --numero 4`, idem 9A2.2 e 9A2.3). Depois disso o próximo foco é **apoio visual**: 21 habilidades abaixo de metade (`contar-questoes.mjs` mostra a coluna visual). As 6 recusadas de 20/12 e as 18 questões do pacote com texto saindo da figura estão em `materiais/lotes/` e podem ser corrigidas em vez de pedir novas.
+1. **Pedido em aberto (23/12/2026): 9N2.4, lote 4**, em `materiais/pedidos-gemini/9N2.4.md`.
+   - **Quanto:** 22 questões (5 fáceis, 11 médias, 6 difíceis; faltam 18 para chegar a 50, e 4 são margem), códigos `9N2.4-L4-01` a `9N2.4-L4-22`, 13 com imagem.
+   - **Assunto:** só múltiplos, divisores, MMC e MDC, em problemas. **Nada de equação** (20 questões de equação saíram desta habilidade em 23/12/2026).
+   - **Como entregar:** um `.zip` chamado `9N2.4-lote-4.zip`, com o JSON e um `.svg` por questão com imagem (seções 2 a 5). Siga a tabela de códigos do pedido linha por linha.
+   - **Antes de escrever:** leia o pedido inteiro (ele lista os enunciados que já existem) e as regras das seções 4 e 5 deste arquivo.
+   - Também falta 1 questão na 9N1.3 (2º bimestre), sem pedido gerado.
 2. **Tipos novos, cerca de 30% de cada lote:** lacuna, predição, análise do erro, ordenar, ligar pares e cálculo guiado. Hoje são 21 de 2.996 (0,7%). Pedido com `--tipos-novos`; formato em `materiais/modelo-questao-professor-tipos-novos.md`.
 3. **Questões de diagnóstica** (`uso: "diagnostica"`): 2 por habilidade, sem repetir as de prática. Hoje são 0. **Ainda não há seção no pedido para isto:** fazer antes de pedir.
 4. **Imagens: pelo menos metade de cada habilidade, em todas as unidades** (diretriz do professor, 19/12/2026, `materiais/diretriz-50-questoes.md`): cerca de 90% das difíceis, 70% das médias e as fáceis só quando dependem da imagem (localizar, identificar figura, ler mapa, tabela ou reta). Vale figura, malha ou plano com eixos e escala, mapa ou croqui, tabela, quadro, gráfico ou esquema, com as regras da seção 5; variar bem os contextos de localização e coordenadas. **Dificuldade: 50% fáceis, 30% médias e 20% difíceis** (25/15/10 em 50).
@@ -112,6 +117,7 @@ Se uma questão for recusada, o Claude Code informa o motivo ao professor, que d
 - **19/12/2026:** pacote de lotes de 50 (9N1.1 +28, 9N1.2 +30, 9N1.4 +26), feito com IA e o molde da malha com eixos. Aprovado e publicado (app 1.53.0). A conferência achou: 33 contas com ponto decimal, 5 contas em questões de resposta em frase ou rótulo, 2 erros previstos iguais à certa sem simplificar, 3 enunciados que não batiam com a figura ou as alternativas e 11 títulos de tabela longos. As regras viraram a seção 3 (`conta`) e as regras 4, 10, 11 e 12 da seção 4.
 - **20/12/2026:** pacote consolidado de 5 eixos (9A, 9E, 9G, 9M, 9N): 1.708 questões novas em 55 habilidades; **1.609 entraram no `teste` sem a revisão das fichas** (pedido do professor, para testar); ficaram de fora 6 recusadas, 15 com texto saindo da figura, 3 com rótulos sobrepostos e 75 verdadeiras a mais (`materiais/lotes/sobras-*-pacote-2026-12-20.json`).
 - **21/12/2026:** conferido o banco (2.996 questões; 96 faltam para 50 em todas as habilidades); criado `ferramentas/contar-questoes.mjs`; pedidos de 4, 6 e 4 questões gerados para 9N1.8, 9N1.9 e 9N2.4 e enviados pelo professor ao Gemini (a resposta ainda não chegou à branch de desenvolvimento). A diretriz de proporção em vigor é **25/15/10** (50% fáceis, 30% médias, 20% difíceis); o "8/4/3" de 18/12 está superado.
+- **23/12/2026:** as 20 questões de equação da 9N2.4 foram para 9A1.1, 9A1.2 e 9A2.3 (aprovado pelo professor) e a habilidade ficou com 32. Pedido do lote 4 gerado (22 questões).
 
 ## 10. Revisão dos textos (pedido do professor, 23/12/2026)
 
