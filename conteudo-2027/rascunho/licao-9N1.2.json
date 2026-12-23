@@ -1,0 +1,133 @@
+[
+ {
+  "id": "9N1.2_l01",
+  "habilidade": "9N1.2",
+  "titulo": "Compor e decompor números",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "O valor de um algarismo depende da casa em que ele está. No número 47,36, o 4 vale 40 e o 3 vale 0,3.",
+    "figura": {
+     "molde": "tabela",
+     "dados": {
+      "cabecalho": [
+       "Algarismo",
+       "Casa",
+       "Valor"
+      ],
+      "linhas": [
+       [
+        "4",
+        "Dezenas",
+        "40"
+       ],
+       [
+        "7",
+        "Unidades",
+        "7"
+       ],
+       [
+        "3",
+        "Décimos",
+        "0,3"
+       ],
+       [
+        "6",
+        "Centésimos",
+        "0,06"
+       ]
+      ]
+     },
+     "descricao": "Tabela com os algarismos de 47,36: 4 dezenas valem 40, 7 unidades valem 7, 3 décimos valem 0,3 e 6 centésimos valem 0,06."
+    }
+   },
+   {
+    "tipo": "ideia",
+    "texto": "Decompor é separar o número em partes: 47,36 = 40 + 7 + 0,3 + 0,06. Compor é o caminho de volta: juntar as partes e formar o número."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1: decompor",
+    "enunciado": "Decomponha 5,208.",
+    "passos": [
+     "O 5 está nas unidades: 5 × 1 = [[5]].",
+     "O 2 está nos décimos: 2 × 0,1 = [[0,2]].",
+     "O 0 está nos centésimos e não acrescenta nada.",
+     "O 8 está nos milésimos: 8 × 0,001 = [[0,008]].",
+     "Resposta: 5,208 = 5 + 0,2 + 0,008, ou 5 × 1 + 2 × 0,1 + 8 × 0,001."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Em 6 + 0,4 + 0,009, juntar os algarismos e escrever 6,49.",
+    "certo": "Cada parte vai para a sua casa. Não há centésimos, então essa casa recebe zero: 6,409."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2: compor",
+    "enunciado": "Que número tem 3 centenas, 8 unidades e 5 centésimos?",
+    "passos": [
+     "3 centenas valem [[300]].",
+     "8 unidades valem [[8]].",
+     "5 centésimos valem [[0,05]].",
+     "Some as partes: 300 + 8 + 0,05 = [[308,05]].",
+     "Resposta: 308,05."
+    ]
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "numerica",
+     "enunciado": "Qual número é igual a 2 × 10 + 6 × 1 + 4 × 0,01? Escreva na forma decimal.",
+     "resposta": "26,04",
+     "explicacao_acerto": "Isso! 20 + 6 + 0,04 = 26,04.",
+     "explicacao_erro": "Faça as multiplicações e depois some: 20 + 6 + 0,04 = 26,04.",
+     "erros_previstos": [
+      {
+       "resposta": "26,4",
+       "motivo": "O 4 multiplica 0,01, então são 4 centésimos: 0,04, e não 0,4."
+      },
+      {
+       "resposta": "26,004",
+       "motivo": "4 × 0,01 dá 0,04, com 2 casas depois da vírgula, e não 3."
+      },
+      {
+       "resposta": "2,64",
+       "motivo": "2 × 10 vale 20, e não 2. O 2 fica na casa das dezenas."
+      }
+     ]
+    },
+    "dica": "Faça cada multiplicação primeiro. Quanto é 4 × 0,01?"
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 3: problema (SAEB)",
+    "enunciado": "Lia tem 3 notas de R$ 10,00, 4 moedas de R$ 1,00, 7 moedas de R$ 0,10 e 1 moeda de R$ 0,05. Quanto ela tem?",
+    "passos": [
+     "Notas de 10 reais: 3 × 10 = [[30]].",
+     "Moedas de 1 real: 4 × 1 = [[4]].",
+     "Moedas de 10 centavos: 7 × 0,10 = [[0,70]].",
+     "Some tudo: 30 + 4 + 0,70 + 0,05 = [[34,75]].",
+     "Resposta: R$ 34,75."
+    ]
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "O valor do algarismo depende da casa em que ele está.",
+    "Decompor: 47,36 = 40 + 7 + 0,3 + 0,06.",
+    "Com multiplicações: 47,36 = 4 × 10 + 7 × 1 + 3 × 0,1 + 6 × 0,01.",
+    "Compor: some as partes e ponha zero nas casas vazias."
+   ],
+   "exemplo": {
+    "enunciado": "300 + 8 + 0,05",
+    "resposta": "308,05"
+   },
+   "cuidado": "6 + 0,4 + 0,009 é 6,409, e não 6,49. O zero guarda a casa dos centésimos."
+  },
+  "leia_mais": [
+   "Às vezes aparece mais de 9 em uma casa. Em 7 × 1 + 13 × 0,1, temos 13 décimos. Como 10 décimos formam 1 inteiro, 13 décimos valem 1,3. A soma é 7 + 1,3 = 8,3, e não 7,13.",
+   "Nosso sistema agrupa de 10 em 10, mas o relógio agrupa de 60 em 60. Por isso 1,5 hora não é 1 hora e 50 minutos: 0,5 hora é metade de 60 minutos, ou seja, 1 hora e 30 minutos."
+  ]
+ }
+]
