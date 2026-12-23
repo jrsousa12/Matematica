@@ -1657,7 +1657,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Na feira, um feirante vendeu 46 maçãs pela manhã e 38 à tarde. Quantas maçãs ele vendeu ao todo?",
+    "enunciado": "A tabela mostra as maçãs que um feirante vendeu em um dia. Quantas maçãs ele vendeu ao todo?",
     "explicacao_acerto": "Correto! Somando as vendas da manhã e da tarde: 46 + 38 = 84 maçãs.",
     "explicacao_erro": "A resposta certa é 84. Junte as duas quantidades somando 46 + 38 = 84.",
     "conta": "46 + 38",
@@ -1678,6 +1678,29 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Maçãs vendidas",
+        "cabecalho": [
+          "Período",
+          "Maçãs"
+        ],
+        "linhas": [
+          [
+            "Manhã",
+            "46"
+          ],
+          [
+            "Tarde",
+            "38"
+          ]
+        ]
+      },
+      "descricao": "Tabela de maçãs vendidas: 46 pela manhã e 38 à tarde."
     }
   },
   {
@@ -1686,7 +1709,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": false,
-    "enunciado": "Qual é o resultado de (−11) + 6?",
+    "enunciado": "A figura mostra o ponto A na reta numérica. Qual é o resultado de somar 6 ao número representado por A?",
     "explicacao_acerto": "Correto! Como os sinais são diferentes, subtraímos 11 − 6 = 5 e mantemos o sinal de −11, dando −5.",
     "explicacao_erro": "A resposta certa é −5. Em sinais diferentes, subtraia os módulos (11 − 6 = 5) e use o sinal do número de maior módulo (−11).",
     "conta": "-11 + 6",
@@ -1707,6 +1730,23 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -12,
+        "fim": -2,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": -11,
+            "rotulo": "A"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −12 a −2, de 1 em 1, com o ponto A marcado em −11."
     }
   },
   {
@@ -1860,7 +1900,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Um pacote de arroz custa R$ 18,40 e um pacote de feijão custa R$ 7,85. Quanto custam os dois juntos?",
+    "enunciado": "A tabela mostra o preço de um pacote de arroz e de um pacote de feijão. Quanto custam os dois juntos?",
     "explicacao_acerto": "Correto! Somando os centavos (0,40 + 0,85 = 1,25) e os reais (18 + 7 = 25), obtemos R$ 26,25.",
     "explicacao_erro": "A resposta certa é R$ 26,25. Alinhe as vírgulas e some: 18,40 + 7,85 = 26,25.",
     "conta": "1840/100 + 785/100",
@@ -1881,6 +1921,29 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preços",
+        "cabecalho": [
+          "Produto",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Arroz",
+            "R$ 18,40"
+          ],
+          [
+            "Feijão",
+            "R$ 7,85"
+          ]
+        ]
+      },
+      "descricao": "Tabela de preços: arroz, R$ 18,40; feijão, R$ 7,85."
     }
   },
   {
@@ -1976,7 +2039,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Uma fita de 4,5 metros será cortada em 3 pedaços de mesmo tamanho. Quantos metros terá cada pedaço? Escreva a resposta na forma decimal.",
+    "enunciado": "A figura mostra uma fita de 4,5 metros dividida em pedaços de mesmo tamanho. Quantos metros tem cada pedaço? Escreva a resposta na forma decimal.",
     "explicacao_acerto": "Correto! Dividindo 4,5 por 3, obtemos 1,5 metro para cada pedaço.",
     "explicacao_erro": "Divida 4,5 por 3: 4 ÷ 3 dá 1 (sobra 1,5), e 1,5 ÷ 3 dá 0,5, resultando em 1,5.",
     "conta": "(45/10) ÷ 3",
@@ -1997,6 +2060,16 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 3,
+        "pintadas": 1
+      },
+      "descricao": "Fita representada por uma barra dividida em 3 pedaços iguais, com 1 pedaço pintado."
     }
   },
   {
@@ -2068,7 +2141,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Um tanque tinha 20 litros de água. Foram retirados 4,5 litros de manhã e, à tarde, colocaram o dobro do que havia sido retirado. Com quantos litros o tanque ficou?",
+    "enunciado": "A tabela mostra a água de um tanque ao longo de um dia. À tarde, colocaram o dobro da quantidade retirada de manhã. Com quantos litros o tanque ficou?",
     "explicacao_acerto": "Correto! Retirando 4,5 L de 20 L sobram 15,5 L, e somando o dobro de 4,5 L (9 L) chegamos a 24,5 L.",
     "explicacao_erro": "A resposta certa é 24,5. Calcule 20 − 4,5 + 2 × 4,5 = 15,5 + 9 = 24,5 litros.",
     "conta": "20 - 45/10 + 2 × 45/10",
@@ -2089,6 +2162,29 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Tanque",
+        "cabecalho": [
+          "Momento",
+          "Água"
+        ],
+        "linhas": [
+          [
+            "No início",
+            "20 litros"
+          ],
+          [
+            "Retirada pela manhã",
+            "4,5 litros"
+          ]
+        ]
+      },
+      "descricao": "Tabela do tanque: 20 litros no início e 4,5 litros retirados pela manhã."
     }
   },
   {

@@ -872,7 +872,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 752. Some 5 + 7 = 12 (fica 2 e vai 1), 1 + 8 + 6 = 15 (fica 5 e vai 1) e 1 + 4 + 2 = 7.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q052** (múltipla escolha, fácil, contextualizada, fonte: autoral) Na feira, um feirante vendeu 46 maçãs pela manhã e 38 à tarde. Quantas maçãs ele vendeu ao todo?
+- [ ] **9N1.5_q052** (múltipla escolha, fácil, contextualizada, fonte: autoral) A tabela mostra as maçãs que um feirante vendeu em um dia. Quantas maçãs ele vendeu ao todo?
+    - Figura: tabela (Tabela de maçãs vendidas: 46 pela manhã e 38 à tarde.)
     - A) 84  **(correta)**
     - B) 74 (por que está errada: Faltou levar 1 dezena da soma 6 + 8 = 14.)
     - C) 714 (por que está errada: O 14 foi escrito inteiro sem levar 1 para a casa das dezenas.)
@@ -881,7 +882,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 84. Junte as duas quantidades somando 46 + 38 = 84.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q053** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado de (−11) + 6?
+- [ ] **9N1.5_q053** (múltipla escolha, fácil, fonte: autoral) A figura mostra o ponto A na reta numérica. Qual é o resultado de somar 6 ao número representado por A?
+    - Figura: reta_numerica (Reta numérica de −12 a −2, de 1 em 1, com o ponto A marcado em −11.)
     - A) −17 (por que está errada: Os números foram somados como se ambos fossem negativos (−11 − 6).)
     - B) 17 (por que está errada: Os valores absolutos foram somados e o sinal ficou positivo.)
     - C) −5  **(correta)**
@@ -933,7 +935,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −8. Resolva na ordem: (−6) × (−4) = +24 e, em seguida, (+24) ÷ (−3) = −8.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q059** (múltipla escolha, média, contextualizada, fonte: autoral) Um pacote de arroz custa R$ 18,40 e um pacote de feijão custa R$ 7,85. Quanto custam os dois juntos?
+- [ ] **9N1.5_q059** (múltipla escolha, média, contextualizada, fonte: autoral) A tabela mostra o preço de um pacote de arroz e de um pacote de feijão. Quanto custam os dois juntos?
+    - Figura: tabela (Tabela de preços: arroz, R$ 18,40; feijão, R$ 7,85.)
     - A) R$ 26,25  **(correta)**
     - B) R$ 25,25 (por que está errada: Faltou somar 1 real vindo dos centavos (0,40 + 0,85 = 1,25).)
     - C) R$ 26,15 (por que está errada: Houve erro na soma dos centavos 40 + 85.)
@@ -968,7 +971,8 @@ Obs.: ____________________
     - Erro: Transforme (1/4) em (2/8) e some os numeradores: (3/8) + (2/8) = (5/8).
     - Obs.: ____________________
 
-- [ ] **9N1.5_q063** (numérica, média, contextualizada, fonte: autoral) Uma fita de 4,5 metros será cortada em 3 pedaços de mesmo tamanho. Quantos metros terá cada pedaço? Escreva a resposta na forma decimal.
+- [ ] **9N1.5_q063** (numérica, média, contextualizada, fonte: autoral) A figura mostra uma fita de 4,5 metros dividida em pedaços de mesmo tamanho. Quantos metros tem cada pedaço? Escreva a resposta na forma decimal.
+    - Figura: fracao_barra (Fita representada por uma barra dividida em 3 pedaços iguais, com 1 pedaço pintado.)
     - Resposta: **1,5** (forma pedida: decimal)
     - Erro previsto 15: Esqueceu de colocar a vírgula ao dividir 4,5 por 3.
     - Erro previsto 1,35: Multiplicou 4,5 por 0,3 em vez de dividir por 3.
@@ -997,7 +1001,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −1. Resolva a multiplicação primeiro: (3/4) × (−(2/3)) = −(6/12) = −(1/2). Depois, −(1/2) − (1/2) = −1.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um tanque tinha 20 litros de água. Foram retirados 4,5 litros de manhã e, à tarde, colocaram o dobro do que havia sido retirado. Com quantos litros o tanque ficou?
+- [ ] **9N1.5_q067** (múltipla escolha, difícil, contextualizada, fonte: autoral) A tabela mostra a água de um tanque ao longo de um dia. À tarde, colocaram o dobro da quantidade retirada de manhã. Com quantos litros o tanque ficou?
+    - Figura: tabela (Tabela do tanque: 20 litros no início e 4,5 litros retirados pela manhã.)
     - A) 11 (por que está errada: Os 9 litros colocados à tarde foram subtraídos em vez de somados.)
     - B) 29 (por que está errada: Os 4,5 litros retirados de manhã não foram descontados do total inicial.)
     - C) 24,5  **(correta)**

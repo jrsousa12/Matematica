@@ -97,3 +97,7 @@ Gabarito (não muda): C) 24,5
 - 9N1.5_q068
 - 9N1.5_q069
 - 9N1.5_q070
+
+
+---
+**Aprovado em 2026-12-23:** 5 questões ganharam figura.
