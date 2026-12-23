@@ -56,7 +56,7 @@
   <link rel="stylesheet" href="css/ceu-dia.css">
   <link rel="stylesheet" href="css/contraste-escuro.css" media="(prefers-color-scheme: dark)" data-escuro>
   <script>/* Tema escolhido em Configurações (mat9_tema), antes de desenhar, para não piscar. Igual a aplicarTema (js/ui/ajustes.js). */
-    try { var t = localStorage.getItem((location.pathname.indexOf('/teste/') >= 0 ? 'teste_' : '') + 'mat9_tema'), m = t === 'escuro' ? 'all' : t === 'claro' ? 'not all' : null;
+    try { var p = location.pathname.indexOf('/teste/') >= 0 ? 'teste_' : '', n = localStorage.getItem(p + 'mat9_aluno_ativo'), t = localStorage.getItem(p + 'mat9_tema' + (/^[2-4]$/.test(n) ? '_a' + n : '')), m = t === 'escuro' ? 'all' : t === 'claro' ? 'not all' : null;
       if (m) document.querySelectorAll('link[data-escuro]').forEach(function (l) { l.media = m; }); } catch (e) {}</script>
 </head>
 <body class="sem-barra">

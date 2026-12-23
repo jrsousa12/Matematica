@@ -17,10 +17,10 @@ import { bloco } from './blocos-aba.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
 import { svgTrofeu } from './chefao-svg.js';
-import { chave } from '../util/ambiente.js';
+import { chaveDoAluno } from '../util/aluno-ativo.js';
 
 // Seções longas do Perfil abertas só na primeira visita (P7b-2); depois, fechadas até o aluno abrir.
-const CHAVE_SECOES = chave('mat9_perfil_secoes');
+const CHAVE_SECOES = chaveDoAluno('mat9_perfil_secoes');
 function primeiraVisita() {
   try { if (localStorage.getItem(CHAVE_SECOES)) return false; localStorage.setItem(CHAVE_SECOES, '1'); } catch { /* sem armazenamento */ }
   return true;

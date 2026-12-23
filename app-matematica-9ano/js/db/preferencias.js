@@ -1,8 +1,10 @@
-// Preferências do aparelho (não do aluno): ficam no localStorage, não entram na exportação nem no backup.
+// Preferências guardadas no aparelho (localStorage): não entram na exportação nem no backup.
+// Celular compartilhado: as de chaveDoAluno() são de cada aluno; as de chave() (voz, modo leve, notificação) são do aparelho.
 // Tamanho da letra ('normal', 'grande' ou 'maior'), escolhido no Perfil (js/ui/ajustes.js).
 import { chave, EM_TESTE } from '../util/ambiente.js';
+import { chaveDoAluno } from '../util/aluno-ativo.js';
 
-const CHAVE_LETRA = chave('mat9_letra');
+const CHAVE_LETRA = chaveDoAluno('mat9_letra');
 export const TAMANHOS_LETRA = ['normal', 'grande', 'maior'];
 
 export function lerLetra() {
@@ -21,7 +23,7 @@ export function gravarLetra(valor) {
 }
 
 // Visual do app (V6): 'ceu' (Constelação), 'caderno' e 'arquipelago' (Etapa 2; só no app de teste desde a P1e).
-const CHAVE_VISUAL = chave('mat9_visual');
+const CHAVE_VISUAL = chaveDoAluno('mat9_visual');
 export const VISUAL_PADRAO = 'ceu';
 export const IDS_VISUAIS = ['ceu', 'caderno', 'arquipelago']; // os mesmos de VISUAIS em js/ui/visual.js
 // Repaginação P1e: Caderno e Arquipélago só no app de teste; no principal, só a Constelação. A escolha antiga
@@ -45,7 +47,7 @@ export function gravarVisual(valor, disponiveis = [VISUAL_PADRAO]) {
 
 // Aviso único "Novos visuais: quer conhecer?" (Etapa 2 do V6, parte C): aparece na Início até o aluno
 // tocar em "Conhecer" ou "Agora não". Não aparece para quem já escolheu um visual em Configurações.
-const CHAVE_AVISO_VISUAIS = chave('mat9_aviso_visuais');
+const CHAVE_AVISO_VISUAIS = chaveDoAluno('mat9_aviso_visuais');
 
 export function mostrarAvisoVisuais(teste = EM_TESTE) {
   if (!teste) return false; // P1e: no principal só há a Constelação
@@ -61,7 +63,7 @@ export function marcarAvisoVisuais() {
 }
 
 // Stories da Início (P3f): quais já foram vistos HOJE, no aparelho ({ id: 'AAAA-MM-DD' }). Valem só no dia e não entram no backup.
-const CHAVE_STORIES = chave('mat9_stories_vistos');
+const CHAVE_STORIES = chaveDoAluno('mat9_stories_vistos');
 
 export function lerStoriesVistos(dia) {
   try {
@@ -77,7 +79,7 @@ export function gravarStoriesVistos(vistos) {
 }
 
 // Passagem (P1e): no principal, quem tinha escolhido Caderno ou Arquipélago vê uma vez "o app ganhou um visual novo".
-const CHAVE_AVISO_PASSAGEM = chave('mat9_aviso_passagem');
+const CHAVE_AVISO_PASSAGEM = chaveDoAluno('mat9_aviso_passagem');
 
 export function mostrarAvisoPassagem(teste = EM_TESTE) {
   if (teste) return false;
@@ -97,12 +99,12 @@ export function marcarAvisoPassagem() {
 // notificação de versão nova (desligados).
 // Guardados como 'sim' ou 'nao' no aparelho; não entram na exportação.
 export const PREFERENCIAS = {
-  som: { chave: chave('mat9_som'), padrao: true },
-  vibracao: { chave: chave('mat9_vibracao'), padrao: true },
-  animacoes: { chave: chave('mat9_animacoes'), padrao: true },
-  contraste: { chave: chave('mat9_contraste'), padrao: false },
-  espacamento: { chave: chave('mat9_espacamento'), padrao: false }, // F2.2: mais espaço entre letras, palavras e linhas
-  lerSozinho: { chave: chave('mat9_ler_sozinho'), padrao: false }, // F2.1: lê o enunciado ao abrir a questão (nunca no simulado)
+  som: { chave: chaveDoAluno('mat9_som'), padrao: true },
+  vibracao: { chave: chaveDoAluno('mat9_vibracao'), padrao: true },
+  animacoes: { chave: chaveDoAluno('mat9_animacoes'), padrao: true },
+  contraste: { chave: chaveDoAluno('mat9_contraste'), padrao: false },
+  espacamento: { chave: chaveDoAluno('mat9_espacamento'), padrao: false }, // F2.2: mais espaço entre letras, palavras e linhas
+  lerSozinho: { chave: chaveDoAluno('mat9_ler_sozinho'), padrao: false }, // F2.1: lê o enunciado ao abrir a questão (nunca no simulado)
   notificacao: { chave: chave('mat9_notificacao'), padrao: false } // versão nova por notificação (js/ui/notificacao-versao.js)
 };
 
@@ -122,7 +124,7 @@ export function gravarPreferencia(nome, ligado) {
 }
 
 // Tema (F1.2): 'auto' segue o celular (padrão), 'claro' ou 'escuro'. Vale para os 3 visuais (decisão de 12/12/2026).
-const CHAVE_TEMA = chave('mat9_tema');
+const CHAVE_TEMA = chaveDoAluno('mat9_tema');
 export const TEMAS = ['auto', 'claro', 'escuro'];
 
 export function lerTema() {
@@ -141,7 +143,7 @@ export function gravarTema(valor) {
 }
 
 // Céu da Constelação (P1c): 'escuro' (padrão, sempre estrelado) ou 'dia-noite' (claro das 6h às 18h).
-const CHAVE_CEU = chave('mat9_ceu');
+const CHAVE_CEU = chaveDoAluno('mat9_ceu');
 const MODOS_CEU = ['escuro', 'dia-noite']; // os mesmos de js/motor/ceu-hora.js
 
 export function lerCeu() {

@@ -1,9 +1,9 @@
 // Aparência do astronauta guardada neste aparelho (P4c): fica no localStorage como as outras preferências
-// (js/db/preferencias.js), com a chave do ambiente, e não entra na exportação nem no backup.
-import { chave } from '../util/ambiente.js';
+// (js/db/preferencias.js), uma por aluno do aparelho, e não entra na exportação nem no backup.
+import { chaveDoAluno } from '../util/aluno-ativo.js';
 import { normalizarAparencia } from '../motor/aparencia.js';
 
-const CHAVE = chave('mat9_aparencia');
+const CHAVE = chaveDoAluno('mat9_aparencia');
 
 export function lerAparencia() {
   try { return normalizarAparencia(JSON.parse(localStorage.getItem(CHAVE) || 'null')); } catch { return normalizarAparencia(null); }

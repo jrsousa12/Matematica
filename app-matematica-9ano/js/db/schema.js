@@ -1,10 +1,10 @@
 // Definicao das stores IndexedDB (Dexie carregado globalmente via vendor/dexie.min.js).
 // Stores em portugues, conforme contrato de dados (secao 4.1 da especificacao).
-import { EM_TESTE } from '../util/ambiente.js';
+import { nomeDoBanco } from '../util/aluno-ativo.js';
 
 /* global Dexie */
 
-export const db = new Dexie(EM_TESTE ? 'app_matematica_9ano_teste' : 'app_matematica_9ano'); // tester: banco próprio
+export const db = new Dexie(nomeDoBanco()); // um banco por aluno do aparelho; o app de teste tem os seus
 
 db.version(1).stores({
   // Conteudo (estatico / versionado)
