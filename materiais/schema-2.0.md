@@ -31,7 +31,7 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
   `codigos` (os códigos digitados, ex.: `L-4K7P`) e `habilidades` (cada uma com `desde`, a data em que abriu).
   O painel usa isso para avisar quem está com a liberação atrasada.
 - `preferencias`: `letra_grande`, `alto_contraste`, `leitura_voz` e `trilha_adaptada` (verdadeiro ou falso).
-  A trilha adaptada é marcada pelo professor; o app só guarda.
+  A trilha adaptada liga e desliga com o código `T-XXXX` gerado no painel (app 2.19.0): missão de 5 questões, sem difíceis.
   Desde o app 1.43.0 (17/12/2026, parte D do visual V6) também `visual`: `ceu`, `caderno` ou `arquipelago`, o visual em
   uso ao exportar. Campo opcional, sem mudar o `schema_version` (2.1): arquivo sem ele é "não informado" no painel.
   A troca de celular devolve o visual.

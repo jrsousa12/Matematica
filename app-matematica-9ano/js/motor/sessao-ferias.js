@@ -4,9 +4,10 @@ import * as repo from '../db/progress-repo.js';
 import * as hab from '../db/hab-repo.js';
 import { hoje } from '../util/datas.js';
 import { pausaDe, montarFerias } from './ferias.js';
+import { tamanhoDaMissao } from './missao.js';
 import { criarSessao } from './sessao.js';
 
-// null fora das pausas. Senão: { nome, volta, dias, feita, andamento, disponivel }.
+// null fora das pausas. Senão: { nome, volta, dias, feita, andamento, total, disponivel }.
 export async function situacaoFerias() {
   // Primeiro só o calendário: carregar o estado (todo o banco de questões) fora das pausas atrasava a Início.
   const pausa = pausaDe(hoje(), (await hab.obterCalendario())?.pausas);
@@ -15,7 +16,7 @@ export async function situacaoFerias() {
   const feita = sessoes.some((s) => s.tipo === 'ferias' && String(s.data).slice(0, 10) === estado.dia);
   return {
     ...pausa, dias: estado.progresso.streak_atual || 0, feita, andamento: atual?.tipo === 'ferias',
-    disponivel: !feita && !atual && Boolean(montarFerias(estado))
+    total: tamanhoDaMissao(estado), disponivel: !feita && !atual && Boolean(montarFerias(estado))
   };
 }
 

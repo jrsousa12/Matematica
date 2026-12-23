@@ -45,12 +45,17 @@ export async function liberadasHoje(habilidades) {
 
 // Estado completo que o motor usa para montar e corrigir as sessões.
 export async function carregarEstado() {
-  const [habilidades, questoes, dominio, fila, respostas, progresso] = await Promise.all([
+  const [habilidades, questoes, dominio, fila, respostas, progresso, preferencias] = await Promise.all([
     listarHabilidades(), listarQuestoesHab(), listarDominioHab(), listarRevisao(), repo.listarRespostas(),
-    repo.obterProgresso()
+    repo.obterProgresso(), repo.obterConfig('preferencias')
   ]);
   const lib = await liberadasHoje(habilidades);
-  return { habilidades, questoes, dominio, fila, respostas, progresso, dia: hoje(), ...lib };
+  return { habilidades, questoes, dominio, fila, respostas, progresso, dia: hoje(), adaptada: preferencias?.trilha_adaptada === true, ...lib };
+}
+
+// Trilha adaptada: fica nas preferências do aluno (config), que já vão na exportação e voltam na troca de celular.
+export async function definirTrilhaAdaptada(ligada) {
+  await repo.definirConfig('preferencias', { ...(await repo.obterConfig('preferencias')), trilha_adaptada: Boolean(ligada) });
 }
 
 export const respostasDaSessao = (sessaoId) => db.respostas.where('sessao_id').equals(sessaoId).toArray();

@@ -186,6 +186,12 @@ try {
   await page.waitForSelector('#modal-aluno[open]');
   const ficha = await page.textContent('#modal-aluno');
   confere('ficha do aluno: nota de cada tentativa e situação', /Tentativa 1: 5\/10/.test(ficha) && /Tentativa 2: 9\/10/.test(ficha) && /Liberou o par/.test(ficha));
+  await page.click('#trilha-adaptada [data-trilha="ligar"]');
+  confere('ficha: gera o código da trilha adaptada', /T-[2-9A-Z]{4}/.test(await page.textContent('#trilha-adaptada output')));
+  if (process.argv.includes('--fotos')) await page.locator('#trilha-adaptada').screenshot({ path: '../ferramentas/saida/trilha-painel.png' });
+  await page.emulateMedia({ media: 'print' });
+  confere('ficha: a trilha adaptada não sai impressa', !(await page.isVisible('#trilha-adaptada')));
+  await page.emulateMedia({ media: 'screen' });
   await page.keyboard.press('Escape');
 
   // ---- Habilidades: turma x habilidade, alunos da habilidade e distratores.

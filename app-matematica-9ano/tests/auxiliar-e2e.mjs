@@ -69,8 +69,9 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
     await page.fill('#nome', nome);
     await page.check('input[name=aceite]'); await page.click('button[type=submit]');
     await page.click('#comecar'); // passo 3 (aparência e céu): o que já vem marcado serve
-    await page.waitForTimeout(500);
-    if (await page.locator('#pular-tour').count()) { await page.click('#pular-tour'); await page.waitForTimeout(400); }
+    await page.waitForSelector('#pular-tour, .trilha-topo'); // espera a tela, não um tempo fixo (celular lento)
+    if (await page.locator('#pular-tour').count()) await page.click('#pular-tour');
+    await page.waitForSelector('.trilha-topo');
   };
   // Responde a questão que está na tela. certa = true acerta; false erra de propósito. Devolve a questão.
   // Marca a resposta de qualquer tipo, sem esperar correção (serve também para prova sem feedback).

@@ -2,6 +2,7 @@
 // ("Hoje: ... · 8 questões · revisão de 2") para dar sensação de plano de estudo, não de sorteio.
 
 import { resumoDoPlano } from '../motor/treinou.js';
+import { minutosDe } from '../motor/continuar.js';
 import { esc, plural } from './comum.js';
 
 const vistas = new Set(); // sessões cujo plano já foi mostrado (se o aluno sair e voltar, não repete)
@@ -19,7 +20,7 @@ export function telaAntes(sessao, titulos) {
       ${nomes.length > 1 ? `<p class="suave">e mais ${plural(nomes.length - 1, 'habilidade', 'habilidades')}</p>` : ''}
     </div>
     <ul class="lista-simples antes__lista">
-      <li>${plural(r.total, 'questão', 'questões')}, cerca de 10 minutos</li>${rev}
+      <li>${plural(r.total, 'questão', 'questões')}, cerca de ${minutosDe(r.total)} minutos</li>${rev}
       <li>Errar não tira nada: o erro volta amanhã para você rever</li>
     </ul>
     <button class="botao" id="comecar">Começar</button>

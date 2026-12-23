@@ -27,7 +27,7 @@ ok(fila.length === 1 && fila[0].etapa === 1 && fila[0].proxima === '2027-02-16',
 // ---- Desafio diário
 await A.abrir('#/home');
 const xpAntes = (await A.ler('progresso', 'aluno')).xp_total;
-await acionarStory(page, 'desafio'); await page.waitForTimeout(300);
+await acionarStory(page, 'desafio'); await page.waitForSelector('[data-formato]');
 const qd = await A.ler('questoes_hab', (await A.ler('config', 'sessao_atual')).value.corrente.questao_id);
 ok(qd.dificuldade === 'dificil', `desafio é questão difícil (${qd.dificuldade})`);
 await A.responder(true); await page.click('#proxima'); await page.waitForTimeout(500);

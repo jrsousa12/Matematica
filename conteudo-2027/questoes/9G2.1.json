@@ -783,7 +783,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Em um relógio analógico, de 12h até 3h o ponteiro dos minutos gira? Não — o ponteiro das <strong>horas</strong> gira:",
+    "enunciado": "Em um relógio analógico, de 12h até 3h, quantos graus gira o ponteiro das <strong>horas</strong>?",
     "alternativas": [
       "30°",
       "90°",

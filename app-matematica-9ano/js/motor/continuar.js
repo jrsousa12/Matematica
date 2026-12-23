@@ -3,6 +3,9 @@
 const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio',
   mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão', desafio_bimestre: 'Desafio', ferias: 'Missão de férias' };
 
+// Tempo aproximado da missão: 8 questões levam uns 10 minutos.
+export const minutosDe = (total) => Math.round((total * 10) / 8);
+
 // r = resumoHome(). Devolve { rotulo, titulo?, texto, botao: { texto, acao | href } | null }.
 export function planoContinuar(r) {
   const s = r.sessaoEmAndamento;
@@ -24,7 +27,9 @@ export function planoContinuar(r) {
     return { rotulo: 'Missão de hoje feita', texto: 'Quer praticar mais? Uma nova prática também vale XP.',
       botao: { texto: 'Nova prática', acao: 'missao' } };
   }
-  const revisao = r.revisaoPendente ? ` ${Math.min(3, r.revisaoPendente)} delas são revisão.` : '';
-  return { rotulo: 'Missão do dia', texto: `8 questões, cerca de 10 minutos.${revisao}`,
+  const total = r.tamanhoMissao ?? 8;
+  const nRevisao = Math.min(total < 8 ? 1 : 3, r.revisaoPendente);
+  const revisao = nRevisao ? ` ${nRevisao === 1 ? 'Uma delas é' : `${nRevisao} delas são`} revisão.` : '';
+  return { rotulo: 'Missão do dia', texto: `${total} questões, cerca de ${minutosDe(total)} minutos.${revisao}`,
     botao: { texto: r.habilidade ? `Continuar: ${r.habilidade.titulo}` : 'Começar a missão', acao: 'missao' } };
 }

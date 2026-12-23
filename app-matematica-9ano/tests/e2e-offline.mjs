@@ -26,10 +26,10 @@ ok((await page.locator('#nome').count()) === 1, 'abre sem internet (tela de cada
 await page.click('#continuar');
 await page.fill('#nome', 'Aluno Offline');
 await page.check('input[name=aceite]'); await page.click('button[type=submit]'); await page.click('#comecar');
-await page.waitForTimeout(1000);
+await page.waitForSelector('#tour-proximo');
 ok((await page.locator('#tour-proximo').count()) === 1, 'cadastro offline abre o tour');
 for (let i = 0; i < 3; i++) await page.click('#tour-proximo');
-await page.waitForTimeout(800);
+await page.waitForSelector('.trilha-topo');
 ok((await page.locator('[data-acao=missao]').count()) === 1, 'tour termina na tela inicial');
 
 await page.click('[data-acao=missao]'); await page.waitForSelector('#comecar'); await page.click('#comecar'); await page.waitForTimeout(500);

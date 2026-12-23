@@ -9,7 +9,7 @@ import { percentualRecente } from './dominio.js';
 import { progressoBanco } from './banco.js';
 import { vencidas } from './revisao.js';
 import { habilidadeAtual } from './liberacao.js';
-import { montarMissao, bimestresComDiagnostica } from './missao.js';
+import { montarMissao, tamanhoDaMissao, bimestresComDiagnostica } from './missao.js';
 import { desafioDisponivel } from './sessao.js';
 import { proximaProva } from './prova.js';
 import { chefoesDisponiveis, listaTrofeus } from './chefao.js';
@@ -53,6 +53,7 @@ export async function resumoHome() {
     prova: proximaProva(estado.calendario, dia),
     semLiberacao: liberadas.length === 0,
     podeMissao: Boolean(montarMissao(estado)),
+    tamanhoMissao: tamanhoDaMissao(estado),
     revisaoPendente: vencidas(fila, dia).length,
     sessaoEmAndamento: sessao,
     desafioDisponivel: temDesafio,

@@ -12,5 +12,5 @@ export function htmlFerias(s) {
   return `<section class="card pilha-sm" id="cartao-pausa"><h2>${esc(s.nome)}</h2><p>${guardada}</p>
       <p class="pequeno suave">Volta a contar em ${formatarDiaBr(s.volta)}.</p></section>
     <section class="card pilha-sm" id="cartao-ferias"><span class="rotulo">Missão de férias</span>
-      <p class="pequeno">${s.feita ? 'Missão de férias de hoje feita. Amanhã tem outra.' : 'Opcional: 8 questões do que você já viu, com XP em dobro.'}</p>${botao}</section>`;
+      <p class="pequeno">${s.feita ? 'Missão de férias de hoje feita. Amanhã tem outra.' : `Opcional: ${s.total ?? 8} questões do que você já viu, com XP em dobro.`}</p>${botao}</section>`;
 }

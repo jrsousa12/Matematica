@@ -1,0 +1,33 @@
+# Plano: celular compartilhado (23/12/2026)
+
+Prévia aprovada pelo professor ("tudo A", senha de 4 números): https://claude.ai/artifact/Xo3SaG8dVnu11WTp3cGddh
+Situação: **aguarda o "aprovado" deste plano**. Nenhum código feito.
+
+## Ideia
+
+Cada aluno tem o seu próprio banco de dados no aparelho. O primeiro continua no banco que já existe: ninguém perde nada
+e não há migração. Trocar de aluno é marcar quem está usando e recarregar o app. Com um aluno só, nada muda na tela.
+
+- **Banco:** hoje o nome é `app_matematica_9ano`. O 2º aluno usa `app_matematica_9ano_a2`, o 3º `_a3`, e assim por diante.
+  As telas, o motor e a exportação continuam iguais, porque só veem o banco do aluno ativo.
+- **Lista de alunos:** nome, número do banco e senha embaralhada (nunca a senha escrita), guardados no aparelho.
+- **Ajustes:** letra, contraste, tema, aparência do astronauta e stories vistos passam a ser de cada aluno.
+  Instalação, versão e voz continuam do aparelho.
+- **Espaço:** o conteúdo ocupa cerca de 3 MB por aluno. As imagens são divididas entre todos.
+- **Exportação e painel:** não mudam. Cada aluno exporta o próprio arquivo, com o próprio código.
+
+A senha evita confusão entre colegas. Ela não protege contra quem entende de computador e tem o celular na mão.
+
+## Partes
+
+| Parte | O que faz | Testes |
+|---|---|---|
+| C1 | Lista de alunos, senha e escolha do banco (sem tela) | Unitários; `e2e-banco-antigo` prova que o aluno de hoje continua igual |
+| C2 | "Quem vai estudar?", senha, "Adicionar outro aluno" e "Trocar de aluno" no Perfil | Ponta a ponta com 2 alunos: progressos separados, exportações separadas, modo avião |
+| C3 | Esqueceu a senha e tirar um aluno do aparelho | Ponta a ponta e unitários |
+
+## Decisões do professor
+
+1. **Esqueceu a senha:** **A (sugerida).** O painel gera um código que apaga a senha daquele aluno. B. O aluno digita o próprio código de aluno (RA).
+2. **Tirar um aluno do aparelho:** **A (sugerida).** Pode, com a senha dele e o aviso para exportar antes. B. Não pode.
+3. **Máximo de alunos por aparelho:** **A (sugerida).** 4. B. 2.

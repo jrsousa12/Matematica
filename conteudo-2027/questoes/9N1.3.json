@@ -689,7 +689,7 @@
       "tipo": "ia"
     },
     "uso": "pratica",
-    "ativa": true,
+    "ativa": false,
     "enunciado": "Qual é o único número inteiro positivo entre 1 e 4 cujo valor da raiz quadrada aparece pintado na barra (metade de 2 inteiros)?",
     "resposta": "1",
     "erros_previstos": [

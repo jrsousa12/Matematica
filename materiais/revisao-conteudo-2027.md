@@ -6936,7 +6936,7 @@ Obs.: ____________________
     - Erro: Apenas √10 é irracional; as outras 3 são exatas.
     - Obs.: ____________________
 
-- [ ] **9N1.3_q057** (numérica, fácil, fonte: ia) Qual é o único número inteiro positivo entre 1 e 4 cujo valor da raiz quadrada aparece pintado na barra (metade de 2 inteiros)?
+- [ ] **9N1.3_q057** (numérica, fácil, INATIVA, fonte: ia) Qual é o único número inteiro positivo entre 1 e 4 cujo valor da raiz quadrada aparece pintado na barra (metade de 2 inteiros)?
     - Figura: fracao_barra
     - Resposta: **1**
     - Erro previsto 2: Leu 2 em vez de calcular a fração 1/2.
@@ -13977,13 +13977,13 @@ Obs.: ____________________
     - Erro: A resposta correta é 180 (Desconto = 240 ÷ 4 = 60; final = 240 − 60 = R$ 180).
     - Obs.: ____________________
 
-- [ ] **9E2.1_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela traz o custo fixo e variável de duas gráficas para imprimir folhetos. A partir de quantos folhetos a Gráfica B fica mais barata que a A?
+- [ ] **9E2.1_q083** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela traz o custo fixo e variável de duas gráficas para imprimir folhetos. Para quantos folhetos as duas gráficas cobram o mesmo valor?
     - Figura: tabela
     - A) 100  **(correta)**
     - B) 75 (por que está errada: Em 75: A=175, B=180.)
     - C) 50 (por que está errada: Em 50: A=150, B=160.)
-    - D) 125 (por que está errada: 125 não confere: já empata antes.)
-    - Acerto: Correto! Em 100 folhetos: A = 100 + 100 = 200; B = 120 + 80 = 200 (empate). Acima de 100, B vence.
+    - D) 125 (por que está errada: Em 125: A=225, B=220.)
+    - Acerto: Correto! Em 100 folhetos: A = 100 + 100 = 200; B = 120 + 80 = 200. O valor é o mesmo.
     - Erro: 100 + 1,00x = 120 + 0,80x ⇒ 0,20x = 20 ⇒ x = 100.
     - Obs.: ____________________
 
@@ -15552,7 +15552,7 @@ Obs.: ____________________
     - Erro: A resposta certa é 92°: x = 20, o ângulo é 88° e seu suplemento é 180° − 88° = 92°.
     - Obs.: ____________________
 
-- [ ] **9G1.10_q010** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma rampa reta atravessa duas vigas horizontais paralelas. Um ângulo formado acima da viga superior mede (2x + 15)° e o ângulo colateral interno correspondente à parte inferior mede (x + 45)°. Qual é a medida do ângulo agudo que a rampa forma com as vigas?
+- [ ] **9G1.10_q010** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma rampa reta atravessa duas vigas horizontais paralelas. Do mesmo lado da rampa e entre as vigas, os ângulos medem (2x + 15)° e (x + 45)°. Qual é a medida do ângulo agudo que a rampa forma com as vigas?
     - A) 40° (por que está errada: 40 é o valor de x, não do ângulo agudo.)
     - B) 85°  **(correta)**
     - C) 95° (por que está errada: 95° é o ângulo obtuso.)
@@ -24330,7 +24330,7 @@ Obs.: ____________________
     - Erro: A resposta correta é 5. 7 − 2 = 5.
     - Obs.: ____________________
 
-- [ ] **9G2.1_q060** (múltipla escolha, fácil, fonte: ia) Em um relógio analógico, de 12h até 3h o ponteiro dos minutos gira? Não — o ponteiro das horas gira:
+- [ ] **9G2.1_q060** (múltipla escolha, fácil, fonte: ia) Em um relógio analógico, de 12h até 3h, quantos graus gira o ponteiro das horas?
     - A) 30° (por que está errada: 30° é apenas 1 hora.)
     - B) 90°  **(correta)**
     - C) 60° (por que está errada: 60° não confere: 60° são 2 horas.)
@@ -27327,7 +27327,7 @@ Obs.: ____________________
     - Erro: Teste os quadrados de 11 a 14.
     - Obs.: ____________________
 
-- [ ] **9A2.4_q061** (numérica, fácil, contextualizada, fonte: ia) Um quadro quadrado tem área de 100 cm². Qual é o comprimento da diagonal? Não — qual é o lado do quadro?
+- [ ] **9A2.4_q061** (numérica, fácil, contextualizada, fonte: ia) Um quadro quadrado tem área de 100 cm². Qual é o comprimento do lado do quadro, em cm?
     - Figura: retangulo
     - Resposta: **10**
     - Erro previsto 50: Dividiu por 2; confira a operação pedida no enunciado.

@@ -1659,7 +1659,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "A tabela traz o custo fixo e variável de duas gráficas para imprimir folhetos. A partir de quantos folhetos a Gráfica B fica mais barata que a A?",
+    "enunciado": "A tabela traz o custo fixo e variável de duas gráficas para imprimir folhetos. Para quantos folhetos as duas gráficas cobram o mesmo valor?",
     "alternativas": [
       "100",
       "75",
@@ -1667,12 +1667,12 @@
       "125"
     ],
     "correta": "A",
-    "explicacao_acerto": "Correto! Em 100 folhetos: A = 100 + 100 = 200; B = 120 + 80 = 200 (empate). Acima de 100, B vence.",
+    "explicacao_acerto": "Correto! Em 100 folhetos: A = 100 + 100 = 200; B = 120 + 80 = 200. O valor é o mesmo.",
     "explicacao_erro": "100 + 1,00x = 120 + 0,80x ⇒ 0,20x = 20 ⇒ x = 100.",
     "explicacao_alternativas": {
       "C": "Em 50: A=150, B=160.",
       "B": "Em 75: A=175, B=180.",
-      "D": "125 não confere: já empata antes."
+      "D": "Em 125: A=225, B=220."
     },
     "figura": {
       "molde": "tabela",

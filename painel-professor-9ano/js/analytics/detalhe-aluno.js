@@ -36,6 +36,7 @@ export function montarDetalhe(item, calc, habilidades = []) {
     convertido: item.aluno.convertido_de === '1.0',
     progresso: item.progresso ?? {}, habilidades: listaDoAluno(item, habilidades), recentes, badges,
     liberadas: item.liberacao?.habilidades?.length ?? 0, visual: nomeDoVisual(visualDoAluno(item)),
+    trilhaAdaptada: item.liberacao?.preferencias?.trilha_adaptada === true,
     desafios: desafiosParaFicha(item),
     totalSessoes: item.sessoes.length, totalRespostas: item.respostas.length,
     tempoMedio: tempos.length ? Math.round(tempos.reduce((a, b) => a + b, 0) / tempos.length) : null,

@@ -253,7 +253,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Uma rampa reta atravessa duas vigas horizontais paralelas. Um ângulo formado acima da viga superior mede <strong>(2x + 15)°</strong> e o ângulo colateral interno correspondente à parte inferior mede <strong>(x + 45)°</strong>. Qual é a medida do ângulo agudo que a rampa forma com as vigas?",
+    "enunciado": "Uma rampa reta atravessa duas vigas horizontais paralelas. Do mesmo lado da rampa e entre as vigas, os ângulos medem <strong>(2x + 15)°</strong> e <strong>(x + 45)°</strong>. Qual é a medida do ângulo agudo que a rampa forma com as vigas?",
     "alternativas": [
       "40°",
       "85°",

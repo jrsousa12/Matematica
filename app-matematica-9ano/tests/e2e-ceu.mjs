@@ -27,7 +27,7 @@ async function pessoa(esquema) {
 {
   const N = await novaPessoa(browser, '2027-02-15');
   const { page } = N;
-  await N.abrir();
+  await N.abrir(); await page.waitForSelector('.abertura .ceu-mini');
   ok(await page.locator('.abertura .ceu-mini').count() === 1 && await page.locator('.estrela--apagada').count() === 59, 'abertura: céu do ano apagado');
   ok(await page.locator('#nome:visible').count() === 0, 'cadastro: passo 1 mostra o aviso, sem o nome');
   if (FOTOS) await page.screenshot({ path: `${PASTA}light-abertura.png`, fullPage: true });
@@ -70,7 +70,7 @@ async function pessoa(esquema) {
   ok(await page.locator('.tour h1').innerText() === 'Uma missão por dia', 'tour: 2ª tela é a missão');
   await page.click('#tour-proximo');
   ok(await page.locator('#pular-tour').count() === 0 && (await page.locator('#tour-proximo').innerText()).includes('Começar'), 'tour: 3ª tela termina com "Começar"');
-  await page.click('#tour-proximo'); await page.waitForTimeout(500);
+  await page.click('#tour-proximo'); await page.waitForSelector('.trilha-topo');
   ok(await page.locator('[data-acao=missao]').count() === 1, 'tour leva ao Início');
   await page.evaluate(() => { location.hash = '#/perfil'; });
   await page.waitForSelector('.card');

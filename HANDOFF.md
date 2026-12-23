@@ -21,11 +21,13 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco quase completo, falta a revisão do professor** e o material da primeira avaliação. |
 | Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Pedidos novos só para as 25 habilidades abaixo de 50, com `--quantidade` igual à falta mais margem. |
 
-**23/12/2026, app 2.18.0 e painel 1.16.0 no `teste`:** prévia de férias e participação aprovada ("tudo A") e feita: pausas na aba Liberação, missão de férias e nota de participação na aba Painel. **Falta:** o professor testar e publicar o `calendario.json` com as pausas; celular compartilhado e trilha adaptada sem resposta.
+**23/12/2026, app 2.18.0 e painel 1.16.0 no `teste`:** prévia de férias e participação aprovada ("tudo A") e feita: pausas na aba Liberação, missão de férias e nota de participação na aba Painel. **Falta:** o professor testar e publicar o `calendario.json` com as pausas.
 
-**23/12/2026, contas dos bimestres 2 a 4 conferidas** (2.035 questões resolvidas sem ver o gabarito, `ferramentas/calculo/respostas/`): nenhum gabarito errado. **Para o professor decidir:** `9N1.3_q057` (enunciado sem sentido), `9E2.1_q083` (em 100 folhetos há empate; "fica mais barata" é a partir de 101), `9A2.4_q061` e `9G2.1_q060` (enunciado se corrige no meio, "Não — ..."), `9G1.10_q010` (redação confusa). Os 33 desenhos do Gemini foram abertos e conferem.
+**23/12/2026, app 2.19.0 e painel 1.17.0 no `teste`: trilha adaptada feita** (prévia aprovada, "tudo A": https://claude.ai/artifact/Xo3SaG8dVnu11WTp3cGddh). Código `T-XXXX` gerado na ficha do aluno (painel), digitado em Configurações > Código do professor; missão de 5 questões (4 fáceis, 1 média), sem rótulo na tela. **Próximo: celular compartilhado** (senha de 4 números por aluno; plano em `materiais/plano-celular-compartilhado.md`, aguarda o "aprovado"). **Testes de tela:** com 4 ao mesmo tempo, vários ainda falham por usarem espera de tempo fixo (`waitForTimeout`) no lugar de esperar a tela; sozinhos passam. Corrigidos: `auxiliar-e2e`, `e2e-aluno`, `e2e-offline`, `e2e-ceu`. Falta trocar nos outros. O `antes-do-main` não foi rodado nesta versão.
 
-**Antes (2.17.0):** contas do 1º bimestre conferidas (227, 0 divergências); sequência não conta em `pausas` do calendário; prévia: https://claude.ai/artifact/NuY3kwnjSovPP9W1x7NGRm. **A investigar:** `e2e-aluno` e `e2e-offline` falham quando 4 testes de ponta a ponta rodam ao mesmo tempo (sozinhos passam).
+**23/12/2026, contas dos bimestres 2 a 4 conferidas** (2.035 questões, nenhum gabarito errado, `ferramentas/calculo/respostas/`). Redação de 4 questões corrigida e `9N1.3_q057` retirada (`ativa: false`; a 9N1.3 ficou com 49), com aprovação do professor.
+
+**Antes (2.17.0):** contas do 1º bimestre conferidas (227, 0 divergências); sequência não conta em `pausas` do calendário; prévia: https://claude.ai/artifact/NuY3kwnjSovPP9W1x7NGRm.
 
 **Planejamento revisto em 23/12/2026 (ordem nova proposta, aguarda validação do professor):** ver o fim de `materiais/planejamento-2027.md`. Achados: 8 das 11 habilidades do 1º bimestre sem lição, 0 questões de diagnóstica, contas por conferir.
 

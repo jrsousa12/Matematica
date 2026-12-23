@@ -713,7 +713,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Um quadro quadrado tem área de <strong>100 cm²</strong>. Qual é o comprimento da diagonal? Não — qual é o <strong>lado</strong> do quadro?",
+    "enunciado": "Um quadro quadrado tem área de <strong>100 cm²</strong>. Qual é o comprimento do <strong>lado</strong> do quadro, em cm?",
     "resposta": "10",
     "erros_previstos": [
       {

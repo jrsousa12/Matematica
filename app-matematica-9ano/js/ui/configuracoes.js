@@ -9,6 +9,7 @@ import { cartaoModoLeve, ligarModoLeve } from './modo-leve.js';
 import { VISUAIS, visualAtual } from './visual.js';
 import { cartoesAparelho, ligarAparelho } from './aparelho.js';
 import { cartaoZerar, ligarZerar } from './zerar.js';
+import { cartaoCodigoProfessor, ligarCodigoProfessor } from './codigo-professor.js';
 import { vozDisponivel } from './voz.js';
 import { cartaoVoz, ligarCartaoVoz } from './voz-ajustes.js';
 import { perguntarVersao } from './aviso-versao.js';
@@ -60,6 +61,7 @@ export async function render(container) {
       ${vozDisponivel() ? cartaoItem(LER_SOZINHO) : ''}
       ${notificacaoPossivel() ? cartaoItem(NOTIFICACAO, await notificacaoLigada()) : ''}
       ${cartoesAparelho()}
+      ${cartaoCodigoProfessor()}
       ${cartaoZerar()}
       <p class="pequeno suave grade-2__inteiro">Estes ajustes ficam guardados só neste aparelho.</p>
       ${versao ? `<p class="pequeno suave grade-2__inteiro" id="versao-app">Versão do app: ${versao}</p>` : ''}
@@ -70,6 +72,7 @@ export async function render(container) {
   ligarModoLeve(container);
   ligarAparelho(container);
   ligarZerar(container);
+  ligarCodigoProfessor(container);
   ligarCartaoVoz(container);
   const marcar = (pref, ligado) => container.querySelectorAll(`[data-pref="${pref}"]`)
     .forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.valor === 'sim') === ligado)));

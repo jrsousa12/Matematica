@@ -10,6 +10,9 @@ import { lerConteudo } from './conteudo/leitor.mjs';
 import { problemasDeTexto } from './conteudo/regras-texto.mjs';
 import { leiaMaisRepetidos } from './conteudo/regras-licao.mjs';
 
+// Questões retiradas (ativa: false) com aprovação do professor: não geram aviso. 9N1.3_q057: enunciado sem sentido (23/12/2026).
+const RETIRADAS = new Set(['9N1.3_q057']);
+
 const c = lerConteudo();
 let falhas = 0, avisos = 0;
 const falha = (m) => { falhas++; console.log(`FALHA ${m}`); };
@@ -19,7 +22,7 @@ const verTexto = (onde, ...textos) => problemasDeTexto(textos.filter(Boolean).jo
 for (const q of c.questoes) {
   verTexto(q.id, q.enunciado, q.explicacao_acerto, q.explicacao_erro, q.figura?.descricao, ...(q.alternativas ?? []),
     ...Object.values(q.explicacao_alternativas ?? {}), ...(q.erros_previstos ?? []).map((e) => e.motivo));
-  if (q.ativa === false) aviso(`${q.id}: questão inativa`);
+  if (q.ativa === false && !RETIRADAS.has(q.id)) aviso(`${q.id}: questão inativa`);
 }
 
 for (const l of c.licoes) {
