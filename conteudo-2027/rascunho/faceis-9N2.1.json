@@ -1,0 +1,694 @@
+[
+  {
+    "id": "9N2.1_q071",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura representa um canteiro quadrado de área 36 m². Quantos metros mede cada lado?",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 6,
+        "rotuloBase": "?",
+        "rotuloAltura": "?"
+      },
+      "descricao": "Quadrado com os lados marcados com \"?\", representando um canteiro."
+    },
+    "explicacao_acerto": "Correto! 6 × 6 = 36.",
+    "explicacao_erro": "O lado é a raiz quadrada da área: √36 = 6.",
+    "conta": "6",
+    "resposta": "6",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Dividiu a área por 4, como se fosse o perímetro."
+      },
+      {
+        "resposta": "18",
+        "motivo": "Dividiu a área por 2."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q072",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura representa um tapete quadrado de área 49 m². Quantos metros mede cada lado?",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 7,
+        "altura": 7,
+        "rotuloBase": "?",
+        "rotuloAltura": "?"
+      },
+      "descricao": "Quadrado com os lados marcados com \"?\", representando um tapete."
+    },
+    "explicacao_acerto": "Correto! 7 × 7 = 49.",
+    "explicacao_erro": "O lado é a raiz quadrada da área: √49 = 7.",
+    "conta": "7",
+    "resposta": "7",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "12,25",
+        "motivo": "Dividiu a área por 4, como se fosse o perímetro."
+      },
+      {
+        "resposta": "24,5",
+        "motivo": "Dividiu a área por 2."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q073",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura representa um quintal quadrado de área 64 m². Quantos metros mede cada lado?",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 8,
+        "altura": 8,
+        "rotuloBase": "?",
+        "rotuloAltura": "?"
+      },
+      "descricao": "Quadrado com os lados marcados com \"?\", representando um quintal."
+    },
+    "explicacao_acerto": "Correto! 8 × 8 = 64.",
+    "explicacao_erro": "O lado é a raiz quadrada da área: √64 = 8.",
+    "conta": "8",
+    "resposta": "8",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "16",
+        "motivo": "Dividiu a área por 4, como se fosse o perímetro."
+      },
+      {
+        "resposta": "32",
+        "motivo": "Dividiu a área por 2."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q074",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura representa um salão quadrado de área 144 m². Quantos metros mede cada lado?",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 12,
+        "altura": 12,
+        "rotuloBase": "?",
+        "rotuloAltura": "?"
+      },
+      "descricao": "Quadrado com os lados marcados com \"?\", representando um salão."
+    },
+    "explicacao_acerto": "Correto! 12 × 12 = 144.",
+    "explicacao_erro": "O lado é a raiz quadrada da área: √144 = 12.",
+    "conta": "12",
+    "resposta": "12",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "36",
+        "motivo": "Dividiu a área por 4, como se fosse o perímetro."
+      },
+      {
+        "resposta": "72",
+        "motivo": "Dividiu a área por 2."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q075",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura mostra um piso quadrado. Qual potência dá a sua área, em metros quadrados?",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 5,
+        "altura": 5,
+        "rotuloBase": "5 m",
+        "rotuloAltura": "5 m"
+      },
+      "descricao": "Quadrado de 5 metros de lado."
+    },
+    "explicacao_acerto": "Correto! Área = 5 × 5 = 25 m².",
+    "explicacao_erro": "A área do quadrado é lado × lado: 5² = 25.",
+    "conta": "5^2",
+    "alternativas": [
+      "5<sup>2</sup> = 10",
+      "2<sup>5</sup> = 32",
+      "5<sup>2</sup> = 25",
+      "4 × 5 = 20"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Multiplicou a base pelo expoente.",
+      "B": "Trocou a base com o expoente.",
+      "D": "Calculou o perímetro, não a área."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q076",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura mostra um jardim quadrado. Qual potência dá a sua área, em metros quadrados?",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 9,
+        "altura": 9,
+        "rotuloBase": "9 m",
+        "rotuloAltura": "9 m"
+      },
+      "descricao": "Quadrado de 9 metros de lado."
+    },
+    "explicacao_acerto": "Correto! Área = 9 × 9 = 81 m².",
+    "explicacao_erro": "A área do quadrado é lado × lado: 9² = 81.",
+    "conta": "9^2",
+    "alternativas": [
+      "9<sup>2</sup> = 18",
+      "2<sup>9</sup> = 512",
+      "4 × 9 = 36",
+      "9<sup>2</sup> = 81"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Multiplicou a base pelo expoente.",
+      "B": "Trocou a base com o expoente.",
+      "C": "Calculou o perímetro, não a área."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q077",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura mostra um painel quadrado. Qual potência dá a sua área, em metros quadrados?",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 11,
+        "altura": 11,
+        "rotuloBase": "11 m",
+        "rotuloAltura": "11 m"
+      },
+      "descricao": "Quadrado de 11 metros de lado."
+    },
+    "explicacao_acerto": "Correto! Área = 11 × 11 = 121 m².",
+    "explicacao_erro": "A área do quadrado é lado × lado: 11² = 121.",
+    "conta": "11^2",
+    "alternativas": [
+      "11<sup>2</sup> = 121",
+      "11<sup>2</sup> = 22",
+      "2<sup>11</sup> = 2048",
+      "4 × 11 = 44"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Multiplicou a base pelo expoente.",
+      "C": "Trocou a base com o expoente.",
+      "D": "Calculou o perímetro, não a área."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q078",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura mostra um terreno quadrado. Qual potência dá a sua área, em metros quadrados?",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 15,
+        "altura": 15,
+        "rotuloBase": "15 m",
+        "rotuloAltura": "15 m"
+      },
+      "descricao": "Quadrado de 15 metros de lado."
+    },
+    "explicacao_acerto": "Correto! Área = 15 × 15 = 225 m².",
+    "explicacao_erro": "A área do quadrado é lado × lado: 15² = 225.",
+    "conta": "15^2",
+    "alternativas": [
+      "15<sup>2</sup> = 30",
+      "15<sup>2</sup> = 225",
+      "2<sup>15</sup> = 32768",
+      "4 × 15 = 60"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Multiplicou a base pelo expoente.",
+      "C": "Trocou a base com o expoente.",
+      "D": "Calculou o perímetro, não a área."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q079",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o número de habitantes de uma cidade. Como esse número é escrito em notação científica?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Cidade",
+        "cabecalho": [
+          "O que é contado",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "habitantes de uma cidade",
+            "45.000"
+          ]
+        ]
+      },
+      "descricao": "Tabela Cidade: habitantes de uma cidade, 45.000."
+    },
+    "explicacao_acerto": "Correto! A vírgula anda 4 casas.",
+    "explicacao_erro": "Deixe um só algarismo antes da vírgula e conte as casas: 4.",
+    "alternativas": [
+      "4,5 × 10<sup>3</sup>",
+      "4,5 × 10<sup>5</sup>",
+      "4,5 × 10<sup>4</sup>",
+      "45 × 10<sup>3</sup>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Contou uma casa a menos.",
+      "B": "Contou uma casa a mais.",
+      "D": "O número antes da potência precisa ser menor que 10."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q080",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o número de lugares de um estádio. Como esse número é escrito em notação científica?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Estádio",
+        "cabecalho": [
+          "O que é contado",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "lugares de um estádio",
+            "80.000"
+          ]
+        ]
+      },
+      "descricao": "Tabela Estádio: lugares de um estádio, 80.000."
+    },
+    "explicacao_acerto": "Correto! A vírgula anda 4 casas.",
+    "explicacao_erro": "Deixe um só algarismo antes da vírgula e conte as casas: 4.",
+    "alternativas": [
+      "8 × 10<sup>3</sup>",
+      "8 × 10<sup>5</sup>",
+      "80 × 10<sup>3</sup>",
+      "8 × 10<sup>4</sup>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Contou uma casa a menos.",
+      "B": "Contou uma casa a mais.",
+      "C": "O número antes da potência precisa ser menor que 10."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q081",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o número de livros de uma biblioteca. Como esse número é escrito em notação científica?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Biblioteca",
+        "cabecalho": [
+          "O que é contado",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "livros de uma biblioteca",
+            "3.200"
+          ]
+        ]
+      },
+      "descricao": "Tabela Biblioteca: livros de uma biblioteca, 3.200."
+    },
+    "explicacao_acerto": "Correto! A vírgula anda 3 casas.",
+    "explicacao_erro": "Deixe um só algarismo antes da vírgula e conte as casas: 3.",
+    "alternativas": [
+      "3,2 × 10<sup>3</sup>",
+      "3,2 × 10<sup>2</sup>",
+      "3,2 × 10<sup>4</sup>",
+      "32 × 10<sup>2</sup>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Contou uma casa a menos.",
+      "C": "Contou uma casa a mais.",
+      "D": "O número antes da potência precisa ser menor que 10."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q082",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o número de visitas de um site. Como esse número é escrito em notação científica?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Site",
+        "cabecalho": [
+          "O que é contado",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "visitas de um site",
+            "2.500.000"
+          ]
+        ]
+      },
+      "descricao": "Tabela Site: visitas de um site, 2.500.000."
+    },
+    "explicacao_acerto": "Correto! A vírgula anda 6 casas.",
+    "explicacao_erro": "Deixe um só algarismo antes da vírgula e conte as casas: 6.",
+    "alternativas": [
+      "2,5 × 10<sup>5</sup>",
+      "2,5 × 10<sup>6</sup>",
+      "2,5 × 10<sup>7</sup>",
+      "25 × 10<sup>5</sup>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Contou uma casa a menos.",
+      "C": "Contou uma casa a mais.",
+      "D": "O número antes da potência precisa ser menor que 10."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q083",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra como cresce a quantidade de bactérias. Seguindo o padrão, quantas haverá na etapa 5?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Crescimento",
+        "cabecalho": [
+          "Etapa",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "1",
+            2
+          ],
+          [
+            "2",
+            4
+          ],
+          [
+            "5",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Crescimento: 1, 2; 2, 4; 5, ?."
+    },
+    "explicacao_acerto": "Correto! 2^5 = 32.",
+    "explicacao_erro": "Cada etapa multiplica por 2: na etapa 5 são 2^5 = 32.",
+    "conta": "2^5",
+    "resposta": "32",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Multiplicou a base pelo expoente."
+      },
+      {
+        "resposta": "16",
+        "motivo": "Parou uma etapa antes."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q084",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra como cresce a quantidade de mensagens. Seguindo o padrão, quantas haverá na etapa 4?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Crescimento",
+        "cabecalho": [
+          "Etapa",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "1",
+            3
+          ],
+          [
+            "2",
+            9
+          ],
+          [
+            "4",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Crescimento: 1, 3; 2, 9; 4, ?."
+    },
+    "explicacao_acerto": "Correto! 3^4 = 81.",
+    "explicacao_erro": "Cada etapa multiplica por 3: na etapa 4 são 3^4 = 81.",
+    "conta": "3^4",
+    "resposta": "81",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Multiplicou a base pelo expoente."
+      },
+      {
+        "resposta": "27",
+        "motivo": "Parou uma etapa antes."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q085",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra como cresce a quantidade de caixas. Seguindo o padrão, quantas haverá na etapa 6?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Crescimento",
+        "cabecalho": [
+          "Etapa",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "1",
+            2
+          ],
+          [
+            "2",
+            4
+          ],
+          [
+            "6",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Crescimento: 1, 2; 2, 4; 6, ?."
+    },
+    "explicacao_acerto": "Correto! 2^6 = 64.",
+    "explicacao_erro": "Cada etapa multiplica por 2: na etapa 6 são 2^6 = 64.",
+    "conta": "2^6",
+    "resposta": "64",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Multiplicou a base pelo expoente."
+      },
+      {
+        "resposta": "32",
+        "motivo": "Parou uma etapa antes."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.1_q086",
+    "habilidade": "9N2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra como cresce a quantidade de fichas. Seguindo o padrão, quantas haverá na etapa 3?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Crescimento",
+        "cabecalho": [
+          "Etapa",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "1",
+            5
+          ],
+          [
+            "2",
+            25
+          ],
+          [
+            "3",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Crescimento: 1, 5; 2, 25; 3, ?."
+    },
+    "explicacao_acerto": "Correto! 5^3 = 125.",
+    "explicacao_erro": "Cada etapa multiplica por 5: na etapa 3 são 5^3 = 125.",
+    "conta": "5^3",
+    "resposta": "125",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "15",
+        "motivo": "Multiplicou a base pelo expoente."
+      },
+      {
+        "resposta": "25",
+        "motivo": "Parou uma etapa antes."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

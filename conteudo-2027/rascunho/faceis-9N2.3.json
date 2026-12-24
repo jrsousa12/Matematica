@@ -1,0 +1,558 @@
+[
+  {
+    "id": "9N2.3_q127",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço de um tênis e o desconto à vista. Qual é o preço à vista, em reais?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Promoção",
+        "cabecalho": [
+          "Preço",
+          "Desconto"
+        ],
+        "linhas": [
+          [
+            "R$ 200,00",
+            "10%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Promoção: R$ 200,00, 10%."
+    },
+    "explicacao_acerto": "Correto! 10% de 200 = 20; 200 − 20 = 180.",
+    "explicacao_erro": "Ache 10% de 200 (20) e tire do preço.",
+    "conta": "200 - 200*10/100",
+    "resposta": "180",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "20",
+        "motivo": "Calculou só o desconto."
+      },
+      {
+        "resposta": "190",
+        "motivo": "Subtraiu a porcentagem como se fosse reais."
+      },
+      {
+        "resposta": "220",
+        "motivo": "Somou o desconto em vez de subtrair."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q128",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço de uma mochila e o desconto à vista. Qual é o preço à vista, em reais?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Promoção",
+        "cabecalho": [
+          "Preço",
+          "Desconto"
+        ],
+        "linhas": [
+          [
+            "R$ 80,00",
+            "25%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Promoção: R$ 80,00, 25%."
+    },
+    "explicacao_acerto": "Correto! 25% de 80 = 20; 80 − 20 = 60.",
+    "explicacao_erro": "Ache 25% de 80 (20) e tire do preço.",
+    "conta": "80 - 80*25/100",
+    "resposta": "60",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "20",
+        "motivo": "Calculou só o desconto."
+      },
+      {
+        "resposta": "55",
+        "motivo": "Subtraiu a porcentagem como se fosse reais."
+      },
+      {
+        "resposta": "100",
+        "motivo": "Somou o desconto em vez de subtrair."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q129",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço de uma camiseta e o desconto à vista. Qual é o preço à vista, em reais?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Promoção",
+        "cabecalho": [
+          "Preço",
+          "Desconto"
+        ],
+        "linhas": [
+          [
+            "R$ 60,00",
+            "15%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Promoção: R$ 60,00, 15%."
+    },
+    "explicacao_acerto": "Correto! 15% de 60 = 9; 60 − 9 = 51.",
+    "explicacao_erro": "Ache 15% de 60 (9) e tire do preço.",
+    "conta": "60 - 60*15/100",
+    "resposta": "51",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Calculou só o desconto."
+      },
+      {
+        "resposta": "45",
+        "motivo": "Subtraiu a porcentagem como se fosse reais."
+      },
+      {
+        "resposta": "69",
+        "motivo": "Somou o desconto em vez de subtrair."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q130",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço de um fone de ouvido e o desconto à vista. Qual é o preço à vista, em reais?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Promoção",
+        "cabecalho": [
+          "Preço",
+          "Desconto"
+        ],
+        "linhas": [
+          [
+            "R$ 150,00",
+            "20%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Promoção: R$ 150,00, 20%."
+    },
+    "explicacao_acerto": "Correto! 20% de 150 = 30; 150 − 30 = 120.",
+    "explicacao_erro": "Ache 20% de 150 (30) e tire do preço.",
+    "conta": "150 - 150*20/100",
+    "resposta": "120",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Calculou só o desconto."
+      },
+      {
+        "resposta": "130",
+        "motivo": "Subtraiu a porcentagem como se fosse reais."
+      },
+      {
+        "resposta": "180",
+        "motivo": "Somou o desconto em vez de subtrair."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q131",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o valor atual de um aluguel e o reajuste anunciado. Qual será o novo valor?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Reajuste",
+        "cabecalho": [
+          "Valor atual",
+          "Aumento"
+        ],
+        "linhas": [
+          [
+            "R$ 800,00",
+            "5%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Reajuste: R$ 800,00, 5%."
+    },
+    "explicacao_acerto": "Correto! 800 + 40 = 840.",
+    "explicacao_erro": "Ache 5% de 800 (40) e some ao valor atual.",
+    "conta": "800 + 800*5/100",
+    "alternativas": [
+      "R$ 760,00",
+      "R$ 40,00",
+      "R$ 840,00",
+      "R$ 805,00"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Tirou a porcentagem em vez de somar.",
+      "B": "Calculou só o aumento.",
+      "D": "Somou a porcentagem como se fosse reais."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q132",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o valor atual de um ingresso e o reajuste anunciado. Qual será o novo valor?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Reajuste",
+        "cabecalho": [
+          "Valor atual",
+          "Aumento"
+        ],
+        "linhas": [
+          [
+            "R$ 40,00",
+            "15%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Reajuste: R$ 40,00, 15%."
+    },
+    "explicacao_acerto": "Correto! 40 + 6 = 46.",
+    "explicacao_erro": "Ache 15% de 40 (6) e some ao valor atual.",
+    "conta": "40 + 40*15/100",
+    "alternativas": [
+      "R$ 34,00",
+      "R$ 6,00",
+      "R$ 55,00",
+      "R$ 46,00"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Tirou a porcentagem em vez de somar.",
+      "B": "Calculou só o aumento.",
+      "C": "Somou a porcentagem como se fosse reais."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q133",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o valor atual de um plano de internet e o reajuste anunciado. Qual será o novo valor?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Reajuste",
+        "cabecalho": [
+          "Valor atual",
+          "Aumento"
+        ],
+        "linhas": [
+          [
+            "R$ 90,00",
+            "10%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Reajuste: R$ 90,00, 10%."
+    },
+    "explicacao_acerto": "Correto! 90 + 9 = 99.",
+    "explicacao_erro": "Ache 10% de 90 (9) e some ao valor atual.",
+    "conta": "90 + 90*10/100",
+    "alternativas": [
+      "R$ 99,00",
+      "R$ 81,00",
+      "R$ 9,00",
+      "R$ 100,00"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Tirou a porcentagem em vez de somar.",
+      "C": "Calculou só o aumento.",
+      "D": "Somou a porcentagem como se fosse reais."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q134",
+    "habilidade": "9N2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o valor atual de um passe mensal de ônibus e o reajuste anunciado. Qual será o novo valor?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Reajuste",
+        "cabecalho": [
+          "Valor atual",
+          "Aumento"
+        ],
+        "linhas": [
+          [
+            "R$ 120,00",
+            "5%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Reajuste: R$ 120,00, 5%."
+    },
+    "explicacao_acerto": "Correto! 120 + 6 = 126.",
+    "explicacao_erro": "Ache 5% de 120 (6) e some ao valor atual.",
+    "conta": "120 + 120*5/100",
+    "alternativas": [
+      "R$ 114,00",
+      "R$ 126,00",
+      "R$ 6,00",
+      "R$ 125,00"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Tirou a porcentagem em vez de somar.",
+      "C": "Calculou só o aumento.",
+      "D": "Somou a porcentagem como se fosse reais."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q135",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o total de alunos de uma escola e a porcentagem dos que vão de bicicleta. Quantos vão de bicicleta?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Dados",
+        "cabecalho": [
+          "Total",
+          "Porcentagem"
+        ],
+        "linhas": [
+          [
+            "400",
+            "30%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Dados: 400, 30%."
+    },
+    "explicacao_acerto": "Correto! 30% de 400 = 120.",
+    "explicacao_erro": "Multiplique 400 por 30 e divida por 100.",
+    "conta": "400*30/100",
+    "resposta": "120",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "280",
+        "motivo": "Calculou a parte que falta, não a pedida."
+      },
+      {
+        "resposta": "30",
+        "motivo": "Respondeu a porcentagem, sem aplicar ao total."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q136",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o total de ingressos de um show e a porcentagem dos que foram vendidos. Quantos foram vendidos?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Dados",
+        "cabecalho": [
+          "Total",
+          "Porcentagem"
+        ],
+        "linhas": [
+          [
+            "250",
+            "60%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Dados: 250, 60%."
+    },
+    "explicacao_acerto": "Correto! 60% de 250 = 150.",
+    "explicacao_erro": "Multiplique 250 por 60 e divida por 100.",
+    "conta": "250*60/100",
+    "resposta": "150",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "100",
+        "motivo": "Calculou a parte que falta, não a pedida."
+      },
+      {
+        "resposta": "60",
+        "motivo": "Respondeu a porcentagem, sem aplicar ao total."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q137",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o total de livros de uma estante e a porcentagem dos que são de poesia. Quantos são de poesia?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Dados",
+        "cabecalho": [
+          "Total",
+          "Porcentagem"
+        ],
+        "linhas": [
+          [
+            "120",
+            "25%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Dados: 120, 25%."
+    },
+    "explicacao_acerto": "Correto! 25% de 120 = 30.",
+    "explicacao_erro": "Multiplique 120 por 25 e divida por 100.",
+    "conta": "120*25/100",
+    "resposta": "30",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "90",
+        "motivo": "Calculou a parte que falta, não a pedida."
+      },
+      {
+        "resposta": "25",
+        "motivo": "Respondeu a porcentagem, sem aplicar ao total."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.3_q138",
+    "habilidade": "9N2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o total de votos de uma eleição de grêmio e a porcentagem dos que foram para a chapa A. Quantos foram para a chapa A?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Dados",
+        "cabecalho": [
+          "Total",
+          "Porcentagem"
+        ],
+        "linhas": [
+          [
+            "300",
+            "45%"
+          ]
+        ]
+      },
+      "descricao": "Tabela Dados: 300, 45%."
+    },
+    "explicacao_acerto": "Correto! 45% de 300 = 135.",
+    "explicacao_erro": "Multiplique 300 por 45 e divida por 100.",
+    "conta": "300*45/100",
+    "resposta": "135",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "165",
+        "motivo": "Calculou a parte que falta, não a pedida."
+      },
+      {
+        "resposta": "45",
+        "motivo": "Respondeu a porcentagem, sem aplicar ao total."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]

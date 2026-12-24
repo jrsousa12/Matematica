@@ -1,0 +1,267 @@
+[
+  {
+    "id": "9E2.4_q105",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A urna da figura tem bolas do mesmo tamanho. Sorteando uma, qual é a probabilidade de sair uma bola vermelha?",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "bolas": [
+          {
+            "cor": "vermelha",
+            "quantidade": 3
+          },
+          {
+            "cor": "azul",
+            "quantidade": 7
+          }
+        ]
+      },
+      "descricao": "Urna com 3 bolas de cor vermelha e 7 de cor azul."
+    },
+    "explicacao_acerto": "Correto! 3 de 10 bolas.",
+    "explicacao_erro": "Probabilidade = favoráveis sobre o total: 3/10.",
+    "conta": "3/10",
+    "alternativas": [
+      "3/7",
+      "7/10",
+      "3/10",
+      "1/10"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Comparou com as bolas da outra cor, não com o total.",
+      "B": "Calculou a chance da outra cor.",
+      "D": "Contou só uma bola vermelha."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.4_q106",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A urna da figura tem bolas do mesmo tamanho. Sorteando uma, qual é a probabilidade de sair uma bola verde?",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "bolas": [
+          {
+            "cor": "verde",
+            "quantidade": 1
+          },
+          {
+            "cor": "amarela",
+            "quantidade": 4
+          }
+        ]
+      },
+      "descricao": "Urna com 1 bolas de cor verde e 4 de cor amarela."
+    },
+    "explicacao_acerto": "Correto! 1 de 5 bolas.",
+    "explicacao_erro": "Probabilidade = favoráveis sobre o total: 1/5.",
+    "conta": "1/5",
+    "alternativas": [
+      "1/4",
+      "4/5",
+      "1/2",
+      "1/5"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Comparou com as bolas da outra cor, não com o total.",
+      "B": "Calculou a chance da outra cor.",
+      "C": "Achou que, por serem duas cores, a chance é meio a meio."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.4_q107",
+    "habilidade": "9E2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A urna da figura tem bolas do mesmo tamanho. Sorteando uma, qual é a probabilidade de sair uma bola preta?",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "urna",
+        "bolas": [
+          {
+            "cor": "preta",
+            "quantidade": 2
+          },
+          {
+            "cor": "branca",
+            "quantidade": 6
+          }
+        ]
+      },
+      "descricao": "Urna com 2 bolas de cor preta e 6 de cor branca."
+    },
+    "explicacao_acerto": "Correto! 2 de 8 bolas.",
+    "explicacao_erro": "Probabilidade = favoráveis sobre o total: 2/8.",
+    "conta": "2/8",
+    "alternativas": [
+      "2/8",
+      "2/6",
+      "6/8",
+      "1/8"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Comparou com as bolas da outra cor, não com o total.",
+      "C": "Calculou a chance da outra cor.",
+      "D": "Contou só uma bola preta."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.4_q108",
+    "habilidade": "9E2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A roleta da figura tem partes iguais. Qual é a probabilidade, em porcentagem, de parar na cor azul?",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "roleta",
+        "setores": [
+          "azul",
+          "vermelha",
+          "vermelha",
+          "verde"
+        ]
+      },
+      "descricao": "Roleta com 4 partes iguais: azul, vermelha, vermelha, verde."
+    },
+    "explicacao_acerto": "Correto! 1 de 4 partes = 25%.",
+    "explicacao_erro": "Divida as partes azul pelo total (1/4) e multiplique por 100.",
+    "conta": "1*100/4",
+    "resposta": "25",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Contou as partes, sem transformar em porcentagem."
+      },
+      {
+        "resposta": "75",
+        "motivo": "Calculou a chance de não sair essa cor."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.4_q109",
+    "habilidade": "9E2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A roleta da figura tem partes iguais. Qual é a probabilidade, em porcentagem, de parar na cor vermelha?",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "roleta",
+        "setores": [
+          "vermelha",
+          "amarela",
+          "amarela",
+          "amarela",
+          "azul"
+        ]
+      },
+      "descricao": "Roleta com 5 partes iguais: vermelha, amarela, amarela, amarela, azul."
+    },
+    "explicacao_acerto": "Correto! 1 de 5 partes = 20%.",
+    "explicacao_erro": "Divida as partes vermelha pelo total (1/5) e multiplique por 100.",
+    "conta": "1*100/5",
+    "resposta": "20",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Contou as partes, sem transformar em porcentagem."
+      },
+      {
+        "resposta": "80",
+        "motivo": "Calculou a chance de não sair essa cor."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9E2.4_q110",
+    "habilidade": "9E2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A roleta da figura tem partes iguais. Qual é a probabilidade, em porcentagem, de parar na cor verde?",
+    "figura": {
+      "molde": "sorteio",
+      "dados": {
+        "objeto": "roleta",
+        "setores": [
+          "verde",
+          "verde",
+          "verde",
+          "azul",
+          "azul",
+          "vermelha",
+          "vermelha",
+          "vermelha",
+          "vermelha",
+          "vermelha"
+        ]
+      },
+      "descricao": "Roleta com 10 partes iguais: verde, verde, verde, azul, azul, vermelha, vermelha, vermelha, vermelha, vermelha."
+    },
+    "explicacao_acerto": "Correto! 3 de 10 partes = 30%.",
+    "explicacao_erro": "Divida as partes verde pelo total (3/10) e multiplique por 100.",
+    "conta": "3*100/10",
+    "resposta": "30",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Contou as partes, sem transformar em porcentagem."
+      },
+      {
+        "resposta": "70",
+        "motivo": "Calculou a chance de não sair essa cor."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  }
+]
