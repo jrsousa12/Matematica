@@ -55,14 +55,13 @@ export async function render(container, params, { navegar }) {
   const total = totalErros(grupos);
   container.innerHTML = `<div class="pilha">
     <section class="card pilha-sm">
-      <h1>Caderno de erros</h1>
+      <h1 class="sr">Caderno de erros</h1>
       <p class="pequeno suave">${total
     ? `${plural(total, 'questão para rever', 'questões para rever')}. Cada erro sai do caderno quando você acerta na revisão de 21 dias.`
     : 'Aqui ficam as questões que você errar, com a resposta certa e a explicação.'}</p>
       ${total ? '<button class="botao" id="treinar-erros">Treinar meus erros</button>' : ''}
     </section>
     ${total ? grupos.map((g) => grupoHtml(g, estado.dia)).join('') : htmlEstado('vazio', { titulo: 'Nenhum erro por enquanto', frase: 'Continue praticando. Quando errar, a questão aparece aqui.' })}
-    <a class="botao botao--fantasma" href="#/perfil">Voltar ao perfil</a>
   </div>`;
   container.querySelector('#treinar-erros')?.addEventListener('click', async (e) => {
     const b = e.currentTarget;

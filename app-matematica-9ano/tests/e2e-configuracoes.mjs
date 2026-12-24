@@ -112,11 +112,11 @@ await page.click('[data-pref="espacamento"][data-valor="sim"]');
 ok(await marca('espacamento') === 'amplo' && await espaco() !== antes, 'espaçamento amplo muda o espaço das letras e das linhas');
 await page.click('[data-pref="espacamento"][data-valor="nao"]');
 ok(await marca('espacamento') === null && await espaco() === antes, 'espaçamento amplo desligado volta ao normal');
-await page.click('a:has-text("Voltar ao Perfil")');
+await page.click('#topo-voltar');
 await page.click('a[href="#/sobre/privacidade"]');
 await page.waitForSelector('h1:has-text("Privacidade e responsáveis")');
 ok(await page.getByText('não coleta e-mail, telefone, fotos ou localização').count() === 1, 'privacidade: texto do termo aparece');
-await page.click('a:has-text("Voltar ao Perfil")');
+await page.click('#topo-voltar');
 await page.click('a[href="#/sobre/fontes"]');
 await page.waitForSelector('h1:has-text("Fontes de referência")');
 ok(await page.getByText('Matriz de Referência do SAEB').count() === 1, 'fontes: lista aparece');
@@ -138,9 +138,9 @@ ok(await page.getAttribute('[data-apar=pele][aria-label="Pele muito clara"]', 'a
 await P.abrir('#/home'); await page.waitForSelector('.trilha-mascote .mascote');
 ok(await page.$eval('.trilha-mascote .mascote .pele', (e) => getComputedStyle(e).fill) === 'rgb(243, 210, 179)', 'aparência: o astronauta da Início usa a escolha');
 await P.abrir('#/configuracoes'); await page.waitForSelector('#titulo-aparencia');
-await page.click('a:has-text("Voltar ao Perfil")');
+await page.click('#topo-voltar');
 await page.waitForSelector('#exportar');
-ok(page.url().endsWith('#/perfil'), '"Voltar ao Perfil" funciona');
+ok(page.url().endsWith('#/perfil'), 'a seta de voltar leva ao Perfil');
 ok(P.erros.length === 0, 'sem erros no console: ' + P.erros.join(' | '));
 
 await P.ctx.close(); await browser.close();

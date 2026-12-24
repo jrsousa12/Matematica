@@ -116,7 +116,7 @@ const htmlFonte = (q) => {
 };
 
 export function htmlFeedback(q, r, bruto, terminou, fala = '') {
-  const titulo = r.segunda ? 'Acertou na 2ª tentativa!' : r.correta ? 'Muito bem!' : `Quase. A resposta certa é ${r.certa}.`;
+  const titulo = r.segunda ? 'Acertou na 2ª tentativa!' : r.correta ? 'Muito bem!' : `A resposta certa é ${r.certa}.`;
   const extras = [];
   if (r.dominouAgora) extras.push(`<p class="feedback__extra"><span aria-hidden="true">${ICONES.medalha}</span> Habilidade dominada! Medalha de prata e +100 XP.</p>`);
   else if (r.medalhaNova) extras.push(`<p class="feedback__extra"><span aria-hidden="true">${ICONES.medalha}</span> Medalha de ${r.medalhaNova}!</p>`);
@@ -128,7 +128,6 @@ export function htmlFeedback(q, r, bruto, terminou, fala = '') {
       ${r.correta ? `<p class="pequeno">${q.explicacao_acerto}</p>` : `<ol class="passos-erro pequeno">
         <li><strong>1. O que você respondeu:</strong> ${esc(respostaDada(q, bruto))}${r.motivo ? ` — ${r.motivo}` : ''}</li>
         <li><strong>2. O ponto-chave:</strong> ${q.explicacao_erro}</li>
-        <li><strong>3. Resposta certa:</strong> ${r.certa}</li>
       </ol>`}
       ${htmlFonte(q)}
       ${extras.join('')}

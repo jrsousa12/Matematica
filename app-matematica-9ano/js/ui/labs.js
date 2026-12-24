@@ -10,18 +10,14 @@ export async function render(container, params) {
     const atual = LABS.find((l) => l.id === ativo);
     container.innerHTML = `
       <div class="pilha">
-        <div class="linha linha--entre">
-          <h1>Laboratórios interativos</h1>
-          <a class="botao botao--fantasma botao--compacto" href="#/jogos">Voltar</a>
-        </div>
+        <h1 class="sr">Laboratórios interativos</h1>
         <section class="card pilha-sm">
-          <span class="rotulo">${esc(atual.cod)} · ${esc(atual.sub)}</span>
+          <span class="rotulo">${esc(atual.sub)}</span>
           <h2>${esc(atual.titulo)}</h2>
           <div id="lab-palco"></div>
         </section>
         <div class="labs-grade">
           ${LABS.map((l) => `<button type="button" class="lab-card ${l.id === ativo ? 'lab-card--ativo' : ''}" data-lab="${l.id}">
-            <span class="pequeno suave">${esc(l.cod)}</span>
             <strong>${esc(l.titulo)}</strong>
             <span class="pequeno suave">${esc(l.sub)}</span>
           </button>`).join('')}

@@ -3,6 +3,7 @@
 import { esc, formatarNumero, NOME_BIMESTRE } from './comum.js';
 import { ICONES } from './icones.js';
 import { nomeDoNivel } from './visual.js';
+import { nomeCurto } from './nomes-curtos.js';
 import { planoContinuar } from '../motor/continuar.js';
 
 const sv = (corpo) => `<svg viewBox="0 0 24 24" aria-hidden="true">${corpo}</svg>`;
@@ -67,7 +68,7 @@ function htmlNo(n, balao, mascote) {
   return `<div class="no-linha"><div class="no-caixa" style="--x:${n.x}">
     ${agora && balao ? htmlBalao(balao) : ''}
     <button type="button" class="no no--${n.estado}" data-no="${esc(idDoNo(n))}" aria-label="${esc(`${rotuloDoNo(n)}, ${TEXTO_ESTADO[n.estado]}`)}">${GLIFO[n.estado]}</button>
-    <span class="no__nome no__nome--${n.lado}${agora ? ' no__nome--agora' : ''}">${esc(rotuloDoNo(n))}</span>
+    <span class="no__nome no__nome--${n.lado}${agora ? ' no__nome--agora' : ''}">${esc(n.tipo === 'chefao' ? rotuloDoNo(n) : nomeCurto(n.codigo, n.titulo))}</span>
     ${agora && mascote ? `<button type="button" class="trilha-mascote trilha-mascote--${oposto}${mascote.par ? ' trilha-mascote--par' : ''}" aria-label="${mascote.par ? 'Astronauta e tatu-bola' : 'Astronauta'}: ouvir de novo">${mascote.svg}${mascote.fala}</button>` : ''}
   </div></div>`;
 }

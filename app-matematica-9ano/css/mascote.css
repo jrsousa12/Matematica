@@ -27,7 +27,7 @@
 /* Fala do astronauta na Correção (pequeno, ao lado) e no Resultado (grande, balão embaixo) (P4d). Balão claro nos dois temas. */
 .fala-card { display: flex; align-items: center; gap: var(--esp-2); margin-bottom: var(--esp-2); }
 .fala-card__astro { flex: none; display: block; }
-.fala-card__astro--pequeno { width: 56px; height: 56px; }
+.fala-card__astro--pequeno { width: 78px; height: 104px; }
 .fala-card__astro--grande { width: 132px; height: 132px; }
 .fala-card__balao { position: relative; flex: 1; min-width: 0; padding: 8px 12px; border-radius: 14px; background: var(--balao-fundo); color: var(--balao-texto); font-size: var(--texto-xs); line-height: 1.35; box-shadow: var(--sombra); }
 .fala-card__balao::before { content: ""; position: absolute; left: -6px; top: 50%; width: 12px; height: 12px; background: var(--balao-fundo); transform: translateY(-50%) rotate(45deg); }

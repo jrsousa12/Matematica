@@ -115,14 +115,14 @@ export async function render(container, params, ctx) {
 
       <section class="card pilha-sm">
         <h2>Estatísticas</h2>
-        <div class="indicadores">
-          <div class="indicador"><strong>${r.estatisticas.questoes}</strong><span class="pequeno">questões</span></div>
+        <div class="indicadores indicadores--pares">
+          <div class="indicador"><strong>${r.estatisticas.questoes}</strong><span class="pequeno">${r.estatisticas.questoes === 1 ? 'questão' : 'questões'}</span></div>
           <div class="indicador"><strong>${r.estatisticas.percentual === null ? '-' : `${r.estatisticas.percentual}%`}</strong>
             <span class="pequeno">de acerto</span></div>
-          <div class="indicador"><strong>${r.estatisticas.missoes}</strong><span class="pequeno">missões</span></div>
-          <div class="indicador"><strong>${r.estatisticas.dominadas}</strong><span class="pequeno">dominadas</span></div>
+          <div class="indicador"><strong>${r.estatisticas.missoes}</strong><span class="pequeno">${r.estatisticas.missoes === 1 ? 'missão' : 'missões'}</span></div>
+          <div class="indicador"><strong>${r.estatisticas.dominadas}</strong><span class="pequeno">${r.estatisticas.dominadas === 1 ? 'dominada' : 'dominadas'}</span></div>
         </div>
-        <p class="pequeno suave">Maior sequência: ${r.progresso.streak_recorde} dias ·
+        <p class="pequeno suave">Maior sequência: ${r.progresso.streak_recorde} ${r.progresso.streak_recorde === 1 ? 'dia' : 'dias'} ·
           Desafios feitos: ${r.estatisticas.desafios}</p>
       </section>
 

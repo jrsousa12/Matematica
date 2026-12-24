@@ -53,7 +53,7 @@ export async function render(container, params = []) {
         <ol class="pequeno">${c.passos.map((p) => `<li>${esc(p)}</li>`).join('')}</ol></section>`).join('');
     }
     container.innerHTML = `<div class="pilha">
-      <div class="linha linha--entre"><h1>Materiais extras</h1><a class="botao botao--fantasma botao--compacto" href="#/estudar">Voltar</a></div>
+      <h1 class="sr">Materiais extras</h1>
       <div class="linha">
         ${SECOES.map(([k, rot]) =>
           `<button type="button" class="botao botao--compacto ${aba === k ? '' : 'botao--fantasma'}" data-aba="${k}">${rot}</button>`).join('')}

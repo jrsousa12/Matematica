@@ -92,13 +92,13 @@ await B.abrir('#/licao/nao-existe');
 await page.waitForSelector('text=Lição em breve');
 ok(true, 'lição que não existe: "Lição em breve"');
 
-// jogos: aberto direto pelo endereço, "Voltar" leva à Início; "Qual é?" sem nada liberado
+// jogos: aberto direto pelo endereço, a seta do topo leva a Praticar; "Qual é?" sem nada liberado
 const [direto] = await Promise.all([B.ctx.waitForEvent('page'), // aba nova, com o endereço como 1º item do histórico
   page.evaluate((u) => { window.open(u, '_blank'); }, URL_APP + 'index.html#/jogos')]);
-await direto.waitForSelector('#jogos-voltar');
-await direto.click('#jogos-voltar');
-await direto.waitForFunction(() => location.hash === '#/home');
-ok(true, 'jogos aberto direto: "Voltar" vai para a Início');
+await direto.waitForSelector('#topo-voltar:visible');
+await direto.click('#topo-voltar');
+await direto.waitForFunction(() => location.hash === '#/praticar');
+ok(true, 'jogos aberto direto: a seta vai para Praticar');
 await direto.click('a[href="#/jogos"]').catch(() => direto.evaluate(() => { location.hash = '#/jogos'; }));
 await direto.waitForSelector('a[data-jogo=pistas]');
 await direto.click('a[data-jogo=pistas]');

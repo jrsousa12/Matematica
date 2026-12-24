@@ -39,7 +39,6 @@ export async function render(container, params = []) {
   const fontes = params[0] === 'fontes';
   container.innerHTML = `
     <div class="pilha">
-      <div><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar ao Perfil</a></div>
       <h1>${fontes ? 'Fontes de referência' : 'Privacidade e responsáveis'}</h1>
       ${fontes ? cartoesFontes() : PRIVACIDADE}
     </div>`;

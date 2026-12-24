@@ -15,6 +15,5 @@ export async function render(container) {
       <h2>${NOME_BIMESTRE[g.bimestre] ?? ''}</h2>
       <ul class="lista-simples pilha" role="list">${g.habilidades.map(habilidadeHtml).join('')}</ul></section>`).join('')
     : '<section class="card"><p>Ainda não há lição aberta. Elas aparecem aqui quando o professor liberar uma habilidade.</p></section>';
-  container.innerHTML = `<div class="pilha" id="t-estudar-licoes">${corpo}
-    <a class="botao botao--fantasma botao--compacto" href="#/estudar">Voltar a Estudar</a></div>`;
+  container.innerHTML = `<div class="pilha" id="t-estudar-licoes">${corpo}</div>`;
 }

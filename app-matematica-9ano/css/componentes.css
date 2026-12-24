@@ -149,3 +149,4 @@
 
 /* Faixa do app tester (endereço /teste/, js/util/ambiente.js): sempre visível no topo */
 .faixa-teste { position: sticky; top: 0; z-index: 1000; padding: 4px var(--esp-3, 12px); background: var(--teste-fundo); color: var(--teste-texto); font-size: 0.8rem; font-weight: 700; text-align: center; }
+.indicadores.indicadores--pares { grid-template-columns: repeat(2, minmax(0, 1fr)); }

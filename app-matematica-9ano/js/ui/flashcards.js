@@ -17,6 +17,9 @@ const BARALHO = [
   { b: 4, f: 'Probabilidade de um evento', v: 'P(E) = casos favoráveis / total de casos possíveis.' }
 ];
 
+// "a^(-n)" e "10^n" viram expoente de verdade (depois de escapar o texto)
+export const potencias = (t) => esc(t).replace(/\^(?:\(([^)]*)\)|([\w-]+))/g, (_, comParenteses, solto) => `<sup>${(comParenteses ?? solto).replace(/-/g, '−')}</sup>`);
+
 export async function render(container) {
   let bim = 0;
   let idx = 0;
@@ -28,11 +31,11 @@ export async function render(container) {
     idx = idx % lista.length;
     const carta = lista[idx];
     container.innerHTML = `<div class="pilha">
-      <div class="linha linha--entre"><h1>Flashcards</h1><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar</a></div>
+      <h1 class="sr">Flashcards</h1>
       <div class="linha">${[0, 1, 2, 3, 4].map((n) => `<button type="button" class="botao botao--compacto ${bim === n ? '' : 'botao--fantasma'}" data-bim="${n}">${n ? `${n}º Bim.` : 'Todos'}</button>`).join('')}</div>
       <section class="card flashcard ${virada ? 'flashcard--verso' : ''}" id="fc-carta" tabindex="0">
         <span class="rotulo">${carta.b}º Bimestre · Carta ${idx + 1} de ${lista.length}${sabidas.has(carta.f) ? ' · Já sei' : ''}</span>
-        <h2>${esc(virada ? carta.v : carta.f)}</h2>
+        <h2>${potencias(virada ? carta.v : carta.f)}</h2>
         <p class="pequeno suave">${virada ? 'Toque para voltar à pergunta' : 'Toque para ver a resposta'}</p>
       </section>
       <div class="linha linha--entre">

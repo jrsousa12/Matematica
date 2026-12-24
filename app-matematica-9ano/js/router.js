@@ -34,6 +34,7 @@ import { htmlCarregando, htmlErro } from './ui/estados.js';
 import { obterPerfil, obterProgresso } from './db/progress-repo.js';
 import { ICONES } from './ui/icones.js';
 import { formatarNumero } from './ui/comum.js';
+import { mostrarVoltar } from './ui/topo-voltar.js';
 
 const ROTAS = {
   onboarding: { modulo: onboarding, titulo: 'Bem-vindo', barra: false },
@@ -119,6 +120,7 @@ export async function renderizar() {
   document.getElementById('titulo-pagina').textContent = rota.titulo;
   document.getElementById('topo-extra').textContent = '';
   marcarAba(rota.aba);
+  mostrarVoltar(nome, params);
   mostrarMoedas(rota.barra && nome !== 'loja', execucao);
   container.innerHTML = htmlCarregando();
   try {

@@ -17,13 +17,12 @@ export async function render(container, params = []) {
     return;
   }
   container.innerHTML = `<div class="pilha">
-    <section class="card pilha-sm"><h1>Glossário</h1>
+    <section class="card pilha-sm"><h1 class="sr">Glossário</h1>
       <p class="pequeno suave">Os termos do ano, com explicação curta e um exemplo.</p>
       <label class="sr" for="busca-glossario">Buscar um termo</label>
       <input id="busca-glossario" class="campo-busca" type="search" placeholder="Buscar um termo" autocomplete="off">
       <p class="pequeno suave" id="conta-glossario" aria-live="polite"></p></section>
-    <ul class="lista-simples" role="list" id="lista-glossario"></ul>
-    <a class="botao botao--fantasma" href="#/estudar">Voltar a Estudar</a></div>`;
+    <ul class="lista-simples" role="list" id="lista-glossario"></ul></div>`;
   const lista = container.querySelector('#lista-glossario');
   const conta = container.querySelector('#conta-glossario');
   const mostrar = (q) => {

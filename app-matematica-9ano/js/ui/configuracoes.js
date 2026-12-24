@@ -45,8 +45,7 @@ export async function render(container) {
   const versao = await perguntarVersao();
   container.innerHTML = `
     <div class="pilha grade-2">
-      <div class="grade-2__inteiro"><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar ao Perfil</a></div>
-      <h1 class="grade-2__inteiro">Configurações</h1>
+            <h1 class="sr">Configurações</h1>
       ${cartaoAjustes()}
       ${visuaisLiberados().length > 1 ? `<section class="card pilha-sm"><h2>Visual do app</h2>
         <p class="pequeno suave">Atual: <strong>${VISUAIS[visualAtual()].nome}</strong>. Troque entre Constelação, Caderno e Arquipélago.</p>

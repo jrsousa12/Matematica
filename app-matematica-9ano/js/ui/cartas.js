@@ -25,7 +25,7 @@ export async function renderCartas(container) {
   const prox = proximaCarta(cartas, acertos, doBau);
 
   container.innerHTML = `<div class="pilha">
-    <div class="linha linha--entre"><h1>Cartas colecionáveis</h1><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar</a></div>
+    <h1 class="sr">Cartas colecionáveis</h1>
     <section class="card pilha-sm"><strong>${ganhas} de ${lista.length} cartas</strong>
       <p class="pequeno suave">Você tem ${plural(acertos, 'acerto', 'acertos')}. ${prox ? `Faltam ${prox.faltam} para a próxima carta.` : 'Você tem todas as cartas!'}
       Cada carta traz uma pessoa importante da história da Matemática.</p></section>
@@ -67,7 +67,7 @@ export async function renderRanking(container) {
   ]);
   const r = rankingAparelho(sessoes, progresso, recorde);
   container.innerHTML = `<div class="pilha">
-    <div class="linha linha--entre"><h1>Recordes no aparelho</h1><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar</a></div>
+    <h1 class="sr">Recordes no aparelho</h1>
     <div class="indicadores">
       <div class="indicador"><strong>${r.xpTotal}</strong><span class="pequeno">XP total</span></div>
       <div class="indicador"><strong>${r.maiorSequencia}</strong><span class="pequeno">maior sequência</span></div>

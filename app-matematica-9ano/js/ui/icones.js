@@ -23,7 +23,8 @@ const LINHA = {
   escudo: svg('<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/>'),
   cuidado: svg('<path d="M12 3 2 20h20z"/><path d="M12 9v5M12 17v.5"/>'),
   jogo: svg('<rect x="2.5" y="7" width="19" height="11" rx="5" fill="currentColor" fill-opacity=".25"/><path d="M7.5 10.5v4M5.5 12.5h4"/><circle cx="15.5" cy="11.5" r=".6" fill="currentColor"/><circle cx="17.5" cy="13.5" r=".6" fill="currentColor"/>'),
-  som: svg('<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/>')
+  som: svg('<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a7.5 7.5 0 0 1 0 11"/>'),
+  voltar: svg('<path d="M15 5l-7 7 7 7"/>')
 };
 
 export const ICONES = lerVisual() === 'ceu' ? { ...LINHA, ...ICONES_CEU } : LINHA;

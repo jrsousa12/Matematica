@@ -3,8 +3,6 @@ import { listaRelampago, iniciarRelampago } from '../motor/sessao-relampago.js';
 import { sessaoEmAndamento } from '../motor/sessao.js';
 import { esc, toast } from './comum.js';
 
-const voltar = '<a class="botao botao--fantasma botao--compacto" href="#/praticar">Voltar a Praticar</a>';
-
 export async function render(container, navegar) {
   document.getElementById('titulo-pagina').textContent = 'Treino relâmpago';
   const lista = await listaRelampago();
@@ -17,7 +15,6 @@ export async function render(container, navegar) {
     <p>60 segundos para acertar o máximo. Escolha a habilidade:</p>
     ${lista.length ? `<ul class="lista-relampago" role="list">${itens}</ul>`
     : '<section class="card"><p>Ainda não há habilidade aberta com questões rápidas. Volte quando o professor liberar mais.</p></section>'}
-    ${voltar}
   </div>`;
   container.querySelectorAll('[data-hab]').forEach((b) => b.addEventListener('click', async () => {
     b.disabled = true;

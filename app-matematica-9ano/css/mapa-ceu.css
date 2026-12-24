@@ -35,7 +35,7 @@
   border: 2px solid var(--ceu-vidro-borda, var(--cor-borda)); background: var(--ceu-vidro, var(--cor-superficie)); color: inherit; font: inherit; cursor: pointer; }
 .chip-bim b { font-family: var(--fonte-titulo, inherit); font-weight: var(--peso-titulo, 700); font-size: var(--texto-md); line-height: 1; }
 .chip-bim span { font-size: 0.75rem; font-weight: 700; }
-.chip-bim .icone { width: 14px; height: 14px; }
+.chip-bim .icone { width: 22px; height: 22px; color: var(--ceu-texto, var(--cor-texto)); }
 .chip-bim[aria-pressed="true"] { border-color: var(--bim); box-shadow: 0 0 0 2px var(--bim); }
 .constelacao { padding: var(--esp-3); border-radius: var(--raio-sm); background: var(--ceu-vidro, transparent); border: 1px solid var(--ceu-vidro-borda, transparent); }
 .estrela__pulso { fill: none; stroke: var(--bim); stroke-width: 0.7; animation: estrela-onda 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }

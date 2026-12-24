@@ -34,8 +34,7 @@ export async function render(container) {
   container.innerHTML = `
     <div class="pilha">
       <div class="linha linha--entre">
-        <h1>Álbum de figurinhas</h1>
-        <a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar</a>
+        <h1 class="sr">Álbum de figurinhas</h1>
       </div>
       <section class="card pilha-sm">
         <div class="linha linha--entre">

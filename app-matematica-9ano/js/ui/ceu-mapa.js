@@ -24,7 +24,9 @@ export function estrela(h, p, estado, aqui = false) {
   const r = estado === 'apagada' ? 1.8 : 2.8;
   // Estrela de agora (P7a): anel que pulsa e o texto "Você está aqui" (o anel para com "menos movimento")
   const pulso = aqui ? `<circle class="estrela__pulso" cx="${p.x}" cy="${p.y}" r="3.6"/>` : '';
-  const texto = aqui ? `<text class="estrela__aqui" x="${p.x}" y="${p.y + 8.6}" text-anchor="middle">Você está aqui</text>` : '';
+  // perto da borda o texto começa (ou termina) junto da estrela, para não sair do quadro
+  const [ancora, xTexto] = p.x < 18 ? ['start', p.x - 4] : p.x > 82 ? ['end', p.x + 4] : ['middle', p.x];
+  const texto = aqui ? `<text class="estrela__aqui" x="${xTexto}" y="${p.y + 8.6}" text-anchor="${ancora}">Você está aqui</text>` : '';
   return `<g class="estrela estrela--${estado}${aqui ? ' estrela--atual' : ''}" data-estrela="${esc(h.codigo)}">
     <circle class="estrela__toque" cx="${p.x}" cy="${p.y}" r="5.5"/>${halo}${anel}${pulso}
     <polygon class="estrela__corpo" points="${ponta(p.x, p.y, r)}"/>${texto}</g>`;
