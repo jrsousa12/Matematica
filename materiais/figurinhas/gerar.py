@@ -95,6 +95,7 @@ def svg(cod):
       f'<defs>{BASE}{grad("f" + area, FUNDO[area])}</defs><rect x="1" y="1" width="94" height="94" rx="17" fill="#fff"/><rect x="4.5" y="4.5" width="87" height="87" rx="13.5" fill="url(#f{area})"/>'
       f'<path d="M4.5 40 V18 A13.5 13.5 0 0 1 18 4.5 H60 Z" fill="#fff" fill-opacity=".13"/>{F[cod]()}</svg>\n')
 if __name__ == '__main__':
+    sys.exit('Desenhos V1 substituídos em 24/12/2026: os atuais (V3, do professor) estão em desenhos/. Não regravar.')
     os.makedirs(f'{AQUI}/desenhos', exist_ok=True)
     for cod in F:
         with open(f'{AQUI}/desenhos/{cod}.svg', 'w') as f: f.write(svg(cod))

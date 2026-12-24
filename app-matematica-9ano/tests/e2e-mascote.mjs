@@ -104,7 +104,7 @@ await C.marcar(false);
 await C.page.waitForSelector('#proxima, #ver-resposta, [data-acao=mostrar]', { timeout: 4000 }).catch(() => {});
 const cardNo = C.page.locator('.feedback--erro .fala-card');
 ok(await cardNo.count() === 1, 'correção errada: astronauta dentro do cartão');
-const frasesErro = ['Errar faz parte. Veja o porquê.', 'Quase! Leia a explicação com calma.', 'Esse erro é comum. Entender ele já é aprender.', 'Tudo bem. Na próxima você pega.'];
+const frasesErro = ['Errar faz parte. Veja o porquê.', 'Ainda não. Leia a explicação com calma.', 'Esse erro é comum. Entender o porquê já é aprender.', 'Tudo bem. Na próxima você pega.'];
 ok(frasesErro.includes((await cardNo.locator('.fala-card__balao').innerText()).trim()), 'a fala do erro é uma das frases do arquivo');
 if (fotos) await C.page.screenshot({ path: pasta + 'correcao-erro.png' });
 await C.page.click('#proxima');

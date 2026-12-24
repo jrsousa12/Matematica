@@ -1,5 +1,5 @@
 {
-  "situacao": "proposta do Claude, aguardando revisão do professor (P4a, 19/12/2026)",
+  "situacao": "revisado e aprovado pelo professor em 24/12/2026",
   "momentos": {
     "par_inicio_pendente": { "pose": "par", "frases": [
       "A dupla está pronta. Vamos à missão de hoje?",
@@ -9,7 +9,7 @@
     "par_inicio_feita": { "pose": "par", "frases": [
       "Missão feita! O tatu-bola rolou de alegria.",
       "A dupla fechou o dia. Até amanhã!",
-      "Dois mascotes orgulhosos de você."
+      "Astronauta e tatu-bola orgulhosos de você."
     ] },
     "par_resultado_otimo": { "pose": "par", "frases": [
       "Dupla imbatível! Que resultado!",
@@ -18,8 +18,8 @@
     ] },
     "inicio_sessao_aberta": { "pose": "pensando", "frases": [
       "Você deixou uma sessão aberta. Bora terminar?",
-      "Ficou uma sessão pela metade. Vamos fechar ela?",
-      "Sua sessão está esperando você. Continua de onde parou?"
+      "Ficou uma sessão pela metade. Vamos terminar?",
+      "Sua sessão está esperando. Quer continuar de onde parou?"
     ] },
     "inicio_sem_liberacao": { "pose": "neutro", "frases": [
       "O professor ainda vai liberar as habilidades. Já já começa!",
@@ -51,7 +51,7 @@
       "Bora? A missão de hoje já está pronta.",
       "Falta só a missão de hoje. São uns 10 minutos.",
       "Sua missão de hoje está esperando. Vamos juntos?",
-      "8 questões e a estrela brilha mais. Bora?"
+      "Poucas questões e a estrela brilha mais. Bora?"
     ] },
     "acerto": { "pose": ["vitoria", "pulando"], "frases": [
       "Mandou bem, continua assim.",
@@ -62,8 +62,8 @@
     ] },
     "erro": { "pose": ["dica", "duvida"], "frases": [
       "Errar faz parte. Veja o porquê.",
-      "Quase! Leia a explicação com calma.",
-      "Esse erro é comum. Entender ele já é aprender.",
+      "Ainda não. Leia a explicação com calma.",
+      "Esse erro é comum. Entender o porquê já é aprender.",
       "Tudo bem. Na próxima você pega."
     ] },
     "resultado_otimo": { "pose": "comemorando", "frases": [
@@ -88,7 +88,7 @@
       "Três missões e o baú grande é seu. Vamos à primeira?"
     ] },
     "missoes_meio": { "pose": "apontando", "frases": [
-      "Três missões e o baú grande é seu. Vamos à próxima?"
+      "O baú grande está mais perto. Vamos à próxima?"
     ] }
   }
 }

@@ -17,8 +17,8 @@ function textos(r, d) {
   }
   if (d.restantes > 0 && d.prazo) {
     const faltam = Math.ceil(r.total * 0.8) - r.acertos;
-    return { pose: 'consolando', titulo: 'Faltou pouco!', regua: true,
-      fala: `${faltam === 1 ? 'Mais 1 acerto e o tatu-bola vinha.' : `Faltaram ${faltam} acertos para chegar aos 80%.`} Revise os erros e tente de novo!` };
+    return { pose: 'consolando', titulo: 'Ainda não foi desta vez!', regua: true,
+      fala: `${faltam === 1 ? 'Só mais 1 acerto e o tatu-bola viria com você.' : `Faltaram ${faltam} acertos para chegar aos 80%.`} Revise os erros e tente de novo!` };
   }
   return { pose: 'pensando', titulo: d.restantes > 0 ? 'Fim do prazo' : 'Fim das tentativas',
     fala: `Você treinou ${d.treinadas} questões! Isso ajuda muito na prova. O professor vê a sua melhor nota.` };

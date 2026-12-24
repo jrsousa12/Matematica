@@ -82,7 +82,7 @@ ok((await A.ler('config', 'sessao_atual')).value.itens.length === 2, 'continua d
 await responderTentativa(() => false);
 
 // ---- Faltou pouco: 2 de 5
-ok((await page.locator('[data-resultado=faltou]').count()) === 1 && (await texto()).includes('Faltou pouco!'), 'resultado: faltou pouco');
+ok((await page.locator('[data-resultado=faltou]').count()) === 1 && (await texto()).includes('Ainda não foi desta vez!'), 'resultado: faltou pouco');
 ok((await page.locator('.desafio-regua').count()) === 1 && (await texto()).includes('restam 2 tentativas'), 'régua até os 80% e tentativas que restam');
 ok((await texto()).includes('Faltaram 2 acertos'), 'balão diz quantos acertos faltaram');
 ok(!(await page.locator('#erros-desafio').isVisible()), 'revisão das erradas começa fechada');
