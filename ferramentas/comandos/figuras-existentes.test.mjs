@@ -20,9 +20,9 @@ after(() => cx.fechar());
 
 test('figura-em-existente: sem habilidade ou sem regras, avisa e para', () => {
   assert.equal(cx.rodar(['ferramentas/figura-em-existente.mjs']).status, 1);
-  const r = cx.rodar(['ferramentas/figura-em-existente.mjs', '--habilidade', '9A1.1']);
+  const r = cx.rodar(['ferramentas/figura-em-existente.mjs', '--habilidade', '9G1.1']);
   assert.equal(r.status, 1);
-  assert.match(r.saida, /Ainda não há regras para 9A1\.1/);
+  assert.match(r.saida, /Ainda não há regras para 9G1\.1/);
 });
 
 test('figura-em-existente: defeito plantado (molde que não existe) recusa tudo e não grava nada', () => {
