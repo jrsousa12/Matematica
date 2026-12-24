@@ -1225,7 +1225,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Na malha (5 × 4), o espaço destacado R representa uma quadra. Escreva a área ocupada pela quadra como número decimal em relação à malha toda.",
+    "enunciado": "Na malha (5 × 4), o espaço destacado R representa uma quadra. Qual número decimal representa a área ocupada pela quadra em relação à malha toda?",
     "figura": {
       "molde": "malha_quadriculada",
       "dados": {

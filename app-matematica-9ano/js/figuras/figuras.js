@@ -14,10 +14,11 @@ import { MOLDES as PLANIFICACAO } from './moldes-planificacao.js';
 import { MOLDES as ALGEBRA } from './moldes-algebra.js';
 import { MOLDES as EXPLICACAO } from './moldes-explicacao.js';
 import { MOLDES as SORTEIO } from './moldes-sorteio.js';
+import { MOLDES as RAIZES } from './moldes-raizes.js';
 
 // Grupo de cada arquivo de moldes (usado no catálogo).
 export const GRUPOS = [
-  ['Números', NUMEROS], ['Estatística: gráficos', GRAFICOS], ['Estatística: tabelas', TABELA], ['Probabilidade: sorteio', SORTEIO], ['Geometria: figuras planas', GEOMETRIA],
+  ['Números', NUMEROS], ['Radiciação', RAIZES], ['Estatística: gráficos', GRAFICOS], ['Estatística: tabelas', TABELA], ['Probabilidade: sorteio', SORTEIO], ['Geometria: figuras planas', GEOMETRIA],
   ['Geometria: retas e circunferência', RETAS], ['Geometria: Pitágoras e semelhança', SEMELHANCA], ['Plano cartesiano e malha', PLANO],
   ['Sólidos', SOLIDOS], ['Planificações', PLANIFICACAO], ['Álgebra', ALGEBRA], ['Explicações', EXPLICACAO],
 ];

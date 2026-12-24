@@ -1,6 +1,6 @@
 # Catálogo de figuras (gerado por `node ferramentas/figuras/figura.mjs catalogo`: não editar)
 
-28 moldes. Achar um molde: `node ferramentas/figuras/figura.mjs buscar <palavra>`. Ver o desenho: `figura.mjs ver <molde>`. Como usar e como criar um molde novo: `ferramentas/figuras/LEIA.md`.
+29 moldes. Achar um molde: `node ferramentas/figuras/figura.mjs buscar <palavra>`. Ver o desenho: `figura.mjs ver <molde>`. Como usar e como criar um molde novo: `ferramentas/figuras/LEIA.md`.
 
 ## Números
 
@@ -36,6 +36,16 @@ Reta numérica com marcas igualmente espaçadas, subdivisões e pontos destacado
 - `ocultar`: opcional: valores cujo número não aparece (ex.: o que a questão pergunta)
 
 Exemplo: `{"molde":"reta_numerica","dados":{"inicio":-2,"fim":3,"passo":1,"subdivisoes":1,"pontos":[{"valor":-1.5,"rotulo":"A"},{"valor":2.5,"rotulo":"B"}],"ocultar":[]}}`
+
+## Radiciação
+
+### `raizes` (9N1.6; usado 0x; impressão f324b4ad)
+
+Um ou dois quadrados (área) ou cubos (volume), em escala, com a medida dentro e o lado ou a aresta embaixo: raiz quadrada e raiz cúbica.
+
+- `itens`: de 1 a 2: [{ "tipo": "quadrado" ou "cubo", "medida": área ou volume, "unidade": "cm", "lado": texto embaixo, ex.: "?" ou "√50 cm" }]
+
+Exemplo: `{"molde":"raizes","dados":{"itens":[{"tipo":"quadrado","medida":81,"unidade":"cm","lado":"√81 cm"},{"tipo":"cubo","medida":64,"unidade":"cm","lado":"∛64 cm"}]}}`
 
 ## Estatística: gráficos
 

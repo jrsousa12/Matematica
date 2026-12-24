@@ -28,8 +28,10 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Feito (app 2.26.1):** as questões de raízes da 9N1.11 (q071 a q090; eram 20, não 15) foram para a 9N1.6, 2º bimestre (q086 a q105).
 
+**Feito (app 2.26.2):** fichas do 1º bimestre revisadas pelo professor (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`) e as 19 questões corrigidas. **Aguarda aprovação:** figuras em 10 questões da 9N1.6 (rascunho `figuras-9N1.6`, molde novo `raizes`; aprovar com `aprovar-figuras.mjs figuras-9N1.6`) e troca da 9N1.9_q092 por um erro real (linha 3 com 1,2%).
+
 **LISTA DO PROFESSOR (o que depende só dele):**
-1. **Revisar as fichas do 1º bimestre** do pacote de 20/12 (`materiais/lotes/*-pacote-2026-12-20.md`).
+1. **Aprovar as 10 figuras da 9N1.6 e decidir a 9N1.9_q092.**
 2. **Testar o app do `teste`** (acessórios, selos, trilha adaptada, celular compartilhado, desenhos novos) e só então mandar passar ao `main` (rodar `antes-do-main.mjs` antes).
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 2º ao 4º bimestre (50 lições).
 

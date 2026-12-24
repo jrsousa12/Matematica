@@ -630,10 +630,10 @@
       }
     },
     "alternativas": [
-      "A (14)",
-      "B (20)",
-      "C (24)",
-      "D (32)"
+      "A",
+      "B",
+      "C",
+      "D"
     ],
     "correta": "C",
     "explicacao_alternativas": {
@@ -680,10 +680,10 @@
       }
     },
     "alternativas": [
-      "C1 (7)",
-      "C2 (8)",
-      "C3 (10)",
-      "C4 (12)"
+      "C1",
+      "C2",
+      "C3",
+      "C4"
     ],
     "correta": "D",
     "explicacao_alternativas": {
@@ -742,9 +742,9 @@
     ],
     "correta": "A",
     "explicacao_alternativas": {
-      "B": "Linha 2 não confere: 2² × 3 = 12.",
-      "C": "Linha 3 não confere: 2 × 5 = 10.",
-      "D": "Linha 4 não confere: 3 × 5 = 15."
+      "B": "2² × 3 = 12, não 18.",
+      "C": "2 × 5 = 10, não 18.",
+      "D": "3 × 5 = 15, não 18."
     },
     "explicacao_acerto": "Correto! 2 × 3² = 2 × 9 = 18.",
     "explicacao_erro": "Calcule o produto: 2 × 9 = 18 (Linha 1).",
@@ -790,14 +790,14 @@
       }
     },
     "alternativas": [
-      "A (9)",
-      "B (11)",
-      "C (12)",
-      "D (14)"
+      "A",
+      "B",
+      "C",
+      "D"
     ],
     "correta": "B",
     "explicacao_alternativas": {
-      "A": "A (9) não confere: 9 = 3 × 3.",
+      "A": "9 é composto, pois 9 = 3 × 3.",
       "C": "12 é par (composto).",
       "D": "14 é par (composto)."
     },

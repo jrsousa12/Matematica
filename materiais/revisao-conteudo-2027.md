@@ -4301,7 +4301,7 @@ Obs.: ____________________
     - Erro: É falso. Para virar porcentagem, multiplique por 100: 0,4 × 100 = 40%.
     - Obs.: ____________________
 
-- [ ] **9N1.9_q088** (múltipla escolha, média, contextualizada, fonte: ia) Na malha (5 × 4), o espaço destacado R representa uma quadra. Escreva a área ocupada pela quadra como número decimal em relação à malha toda.
+- [ ] **9N1.9_q088** (múltipla escolha, média, contextualizada, fonte: ia) Na malha (5 × 4), o espaço destacado R representa uma quadra. Qual número decimal representa a área ocupada pela quadra em relação à malha toda?
     - Figura: malha_quadriculada
     - A) 0,25 (por que está errada: 0,25 seria 5 de 20, não 6 de 20.)
     - B) 0,3  **(correta)**
@@ -6090,20 +6090,20 @@ Obs.: ____________________
 
 - [ ] **9N1.11_q093** (múltipla escolha, fácil, fonte: ia) Observe os números destacados na tabela. Qual deles é múltiplo de 6?
     - Figura: tabela
-    - A) A (14) (por que está errada: 14 não é divisível por 3.)
-    - B) B (20) (por que está errada: 20 não é divisível por 3.)
-    - C) C (24)  **(correta)**
-    - D) D (32) (por que está errada: 32 não é divisível por 3.)
+    - A) A (por que está errada: 14 não é divisível por 3.)
+    - B) B (por que está errada: 20 não é divisível por 3.)
+    - C) C  **(correta)**
+    - D) D (por que está errada: 32 não é divisível por 3.)
     - Acerto: Correto! 24 = 6 × 4, portanto 24 é múltiplo de 6.
     - Erro: Para ser múltiplo de 6, o número deve ser par e divisível por 3: 24.
     - Obs.: ____________________
 
 - [ ] **9N1.11_q094** (múltipla escolha, fácil, fonte: ia) O gráfico mostra a quantidade de livros em quatro caixas. Qual caixa contém um número de livros que é divisor de 36?
     - Figura: grafico_colunas
-    - A) C1 (7) (por que está errada: 36 ÷ 7 não é exata.)
-    - B) C2 (8) (por que está errada: 36 ÷ 8 não é exata.)
-    - C) C3 (10) (por que está errada: 36 ÷ 10 não é exata.)
-    - D) C4 (12)  **(correta)**
+    - A) C1 (por que está errada: 36 ÷ 7 não é exata.)
+    - B) C2 (por que está errada: 36 ÷ 8 não é exata.)
+    - C) C3 (por que está errada: 36 ÷ 10 não é exata.)
+    - D) C4  **(correta)**
     - Acerto: Correto! 36 ÷ 12 = 3 (divisão exata), logo 12 é divisor de 36.
     - Erro: Procure o número que divide 36 sem deixar resto: 36 ÷ 12 = 3 (C4).
     - Obs.: ____________________
@@ -6111,19 +6111,19 @@ Obs.: ____________________
 - [ ] **9N1.11_q095** (múltipla escolha, fácil, fonte: ia) A tabela apresenta decomposições em fatores primos. Qual linha corresponde ao número 18?
     - Figura: tabela
     - A) Linha 1  **(correta)**
-    - B) Linha 2 (por que está errada: Linha 2 não confere: 2² × 3 = 12.)
-    - C) Linha 3 (por que está errada: Linha 3 não confere: 2 × 5 = 10.)
-    - D) Linha 4 (por que está errada: Linha 4 não confere: 3 × 5 = 15.)
+    - B) Linha 2 (por que está errada: 2² × 3 = 12, não 18.)
+    - C) Linha 3 (por que está errada: 2 × 5 = 10, não 18.)
+    - D) Linha 4 (por que está errada: 3 × 5 = 15, não 18.)
     - Acerto: Correto! 2 × 3² = 2 × 9 = 18.
     - Erro: Calcule o produto: 2 × 9 = 18 (Linha 1).
     - Obs.: ____________________
 
 - [ ] **9N1.11_q096** (múltipla escolha, fácil, contextualizada, fonte: ia) Na reta numérica, estão marcados quatro dias de coleta de lixo. Qual ponto representa um número primo?
     - Figura: reta_numerica
-    - A) A (9) (por que está errada: A (9) não confere: 9 = 3 × 3.)
-    - B) B (11)  **(correta)**
-    - C) C (12) (por que está errada: 12 é par (composto).)
-    - D) D (14) (por que está errada: 14 é par (composto).)
+    - A) A (por que está errada: 9 é composto, pois 9 = 3 × 3.)
+    - B) B  **(correta)**
+    - C) C (por que está errada: 12 é par (composto).)
+    - D) D (por que está errada: 14 é par (composto).)
     - Acerto: Correto! O ponto B (11) tem apenas os divisores 1 e 11.
     - Erro: Entre 9, 11, 12 e 14, apenas 11 (ponto B) é primo.
     - Obs.: ____________________
@@ -6489,7 +6489,7 @@ Obs.: ____________________
 
 #### Questões
 
-- [ ] **9N2.4_q071** (múltipla escolha, fácil, contextualizada, fonte: ia) Na tabela, estão registrados os horários de saída de dois ônibus a partir das 8h. Qual é o intervalo de tempo (MMC) até eles saírem juntos novamente?
+- [ ] **9N2.4_q071** (múltipla escolha, fácil, contextualizada, fonte: ia) Na tabela, estão registrados os horários de saída de dois ônibus a partir das 8h. Qual é o intervalo de tempo até eles saírem juntos novamente?
     - Figura: tabela
     - A) 12 min  **(correta)**
     - B) 10 min (por que está errada: Somou 4 + 6 em vez de calcular o MMC.)
@@ -6509,10 +6509,10 @@ Obs.: ____________________
     - Erro: Procure o ponto divisível por 2 e por 3 ao mesmo tempo: B (6).
     - Obs.: ____________________
 
-- [ ] **9N2.4_q073** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra quantas frutas serão divididas em cestas iguais, sem sobra. Qual é o MAIOR número de cestas possíveis (MDC)?
+- [ ] **9N2.4_q073** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra quantas frutas serão divididas em cestas iguais, sem sobra. Qual é o MAIOR número de cestas possíveis?
     - Figura: tabela
     - A) 2 (por que está errada: 2 divide 8 e 12, mas não é o maior.)
-    - B) 3 (por que está errada: 3 não confere: 3 não divide 8.)
+    - B) 3 (por que está errada: 3 não divide 8 sem deixar resto.)
     - C) 4  **(correta)**
     - D) 24 (por que está errada: 24 é o MMC, não o MDC.)
     - Acerto: Correto! Os divisores comuns de 8 e 12 são 1, 2 e 4 → MDC(8, 12) = 4 cestas.
@@ -6521,8 +6521,8 @@ Obs.: ____________________
 
 - [ ] **9N2.4_q074** (múltipla escolha, fácil, fonte: ia) O gráfico mostra a quantidade de alunos em duas turmas. Queremos formar grupos iguais em cada turma, sem sobras, com o maior número possível de alunos por grupo. Quantos alunos terá cada grupo?
     - Figura: grafico_colunas
-    - A) 2 (por que está errada: 2 não confere: 2 não divide 15.)
-    - B) 3 (por que está errada: 3 não confere: 3 não divide 10.)
+    - A) 2 (por que está errada: 2 não divide 15.)
+    - B) 3 (por que está errada: 3 não divide 10.)
     - C) 30 (por que está errada: 30 é o MMC, não o MDC.)
     - D) 5  **(correta)**
     - Acerto: Correto! MDC(10, 15) = 5 alunos por grupo.
@@ -6541,7 +6541,7 @@ Obs.: ____________________
 
 - [ ] **9N2.4_q076** (múltipla escolha, fácil, contextualizada, fonte: ia) Na tabela, um alarme toca a cada 3 minutos e outro a cada 5 minutos. Depois de quantos minutos eles tocarão juntos?
     - Figura: tabela
-    - A) 8 min (por que está errada: 8 min não confere: somou 3 + 5.)
+    - A) 8 min (por que está errada: Somou 3 + 5 em vez de calcular o mínimo múltiplo comum.)
     - B) 15 min  **(correta)**
     - C) 10 min (por que está errada: 10 não é múltiplo de 3.)
     - D) 1 min (por que está errada: 1 é o MDC, não o MMC.)
@@ -6551,10 +6551,10 @@ Obs.: ____________________
 
 - [ ] **9N2.4_q077** (múltipla escolha, fácil, fonte: ia) A barra representa 12 blocos iguais. Qual número abaixo NÃO é um divisor de 12?
     - Figura: fracao_barra
-    - A) 3 (por que está errada: 3 não confere: 12 ÷ 3 = 4.)
-    - B) 4 (por que está errada: 4 não confere: 12 ÷ 4 = 3.)
+    - A) 3 (por que está errada: 3 é divisor de 12 (12 ÷ 3 = 4).)
+    - B) 4 (por que está errada: 4 é divisor de 12 (12 ÷ 4 = 3).)
     - C) 5  **(correta)**
-    - D) 6 (por que está errada: 6 não confere: 12 ÷ 6 = 2.)
+    - D) 6 (por que está errada: 6 é divisor de 12 (12 ÷ 6 = 2).)
     - Acerto: Correto! 12 ÷ 5 deixa resto 2, portanto 5 não é divisor de 12.
     - Erro: Divisores de 12: 1, 2, 3, 4, 6 e 12. O único que não divide é 5.
     - Obs.: ____________________
@@ -6563,7 +6563,7 @@ Obs.: ____________________
     - Figura: grafico_colunas
     - A) 2 (por que está errada: 2 é divisor comum, mas não o maior.)
     - B) 3 (por que está errada: 3 é divisor comum, mas não o maior.)
-    - C) 4 (por que está errada: 4 não confere: 4 não divide 18.)
+    - C) 4 (por que está errada: 4 divide 12, mas não divide 18.)
     - D) 6  **(correta)**
     - Acerto: Correto! MDC(12, 18) = 6 pacotinhos.
     - Erro: Divisores comuns de 12 e 18: 1, 2, 3, 6. O maior é 6.
@@ -6619,7 +6619,7 @@ Obs.: ____________________
 
 - [ ] **9N2.4_q085** (múltipla escolha, fácil, fonte: ia) Qual é o menor múltiplo comum de 5 e 10?
     - A) 10  **(correta)**
-    - B) 5 (por que está errada: 5 não confere: 5 é o MDC.)
+    - B) 5 (por que está errada: 5 é o MDC de 5 e 10, não o MMC.)
     - C) 15 (por que está errada: 15 não é múltiplo de 10.)
     - D) 50 (por que está errada: 50 é múltiplo comum, mas não o menor.)
     - Acerto: Correto! Como 10 já é múltiplo de 5, MMC(5, 10) = 10.
@@ -6627,10 +6627,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9N2.4_q086** (múltipla escolha, fácil, contextualizada, fonte: ia) Um professor quer dividir 18 cadernos igualmente entre seus alunos, sem sobra. Qual número de alunos NÃO é possível?
-    - A) 3 (por que está errada: 3 não confere: 18 ÷ 3 = 6.)
+    - A) 3 (por que está errada: 3 divide 18 igualmente (18 ÷ 3 = 6 cadernos por aluno).)
     - B) 4  **(correta)**
-    - C) 6 (por que está errada: 6 não confere: 18 ÷ 6 = 3.)
-    - D) 9 (por que está errada: 9 não confere: 18 ÷ 9 = 2.)
+    - C) 6 (por que está errada: 6 divide 18 igualmente (18 ÷ 6 = 3 cadernos por aluno).)
+    - D) 9 (por que está errada: 9 divide 18 igualmente (18 ÷ 9 = 2 cadernos por aluno).)
     - Acerto: Correto! 18 ÷ 4 não é exata (sobram 2 cadernos).
     - Erro: Procure o número que não divide 18: 4.
     - Obs.: ____________________
@@ -6648,7 +6648,7 @@ Obs.: ____________________
     - Erro previsto 18: 18 é menor que 20.
     - Erro previsto 36: 36 não é o menor múltiplo acima de 20.
     - Acerto: Correto! Múltiplos de 9: 9, 18, 27... → o primeiro maior que 20 é 27.
-    - Erro: 9 × 2 = 18 (menor que 20); 9 × 3 = 27 (maior que 20).
+    - Erro: 9 × 2 = 18 (menor que 20) e 9 × 3 = 27 (maior que 20).
     - Obs.: ____________________
 
 - [ ] **9N2.4_q089** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra a frequência de manutenção de três máquinas. Se todas passaram por manutenção hoje, daqui a quantos dias passarão juntas novamente?
@@ -6675,13 +6675,13 @@ Obs.: ____________________
     - Figura: malha_quadriculada
     - A) 2 m  **(correta)**
     - B) 1 m (por que está errada: 1 m serve, mas não é o maior.)
-    - C) 3 m (por que está errada: 3 m não confere: 3 não divide 4.)
-    - D) 4 m (por que está errada: 4 m não confere: 4 não divide 6.)
+    - C) 3 m (por que está errada: 3 m não divide 4 m.)
+    - D) 4 m (por que está errada: 4 m não divide 6 m.)
     - Acerto: Correto! MDC(6, 4) = 2 m.
     - Erro: Calcule o MDC das dimensões da sala (6 e 4): 2 m.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q092** (numérica, média, contextualizada, fonte: ia) A tabela mostra dois comprimentos de fita (em cm). Eles serão cortados em pedaços iguais de maior tamanho possível, sem sobras. Qual será o comprimento de cada pedaço (em cm)?
+- [ ] **9N2.4_q092** (numérica, média, contextualizada, fonte: ia) A tabela mostra dois comprimentos de fita (em cm). Eles serão cortados em pedaços iguais de maior tamanho possível, sem sobras. Qual será o comprimento de cada pedaço (em cm)? Escreva apenas o número.
     - Figura: tabela
     - Resposta: **4** (forma pedida: decimal)
     - Erro previsto 2: Não encontrou o maior divisor comum (4).
@@ -6709,19 +6709,19 @@ Obs.: ____________________
     - Erro: Fatorando: 10=2×5, 12=2²×3, 15=3×5 → MMC = 2²×3×5 = 60 s (1 min).
     - Obs.: ____________________
 
-- [ ] **9N2.4_q095** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela indica o número de peças em três caixas. Todas serão guardadas em pacotes iguais com o maior número possível de peças por pacote (MDC). Quantos PACOTES serão formados ao todo?
+- [ ] **9N2.4_q095** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela indica o número de peças em três caixas. Todas serão guardadas em pacotes iguais com o maior número possível de peças por pacote. Quantos PACOTES serão formados ao todo?
     - Figura: tabela
     - A) 12 (por que está errada: 12 é o tamanho de cada pacote (MDC), não o total de pacotes.)
-    - B) 8 (por que está errada: Esqueceu parte das peças ao dividir.)
+    - B) 8 (por que está errada: Não somou os quocientes das três caixas corretamente (2 + 3 + 5 = 10).)
     - C) 10  **(correta)**
-    - D) 15 (por que está errada: Errou a soma dos quocientes.)
+    - D) 15 (por que está errada: Dividiu o total de peças (120) por 8, mas 8 não divide 36 nem 60.)
     - Acerto: Correto! MDC(24,36,60) = 12 peças/pacote; pacotes = 2 + 3 + 5 = 10.
     - Erro: Divida cada caixa pelo MDC (12): 24÷12=2, 36÷12=3, 60÷12=5 → total 10 pacotes.
     - Obs.: ____________________
 
 - [ ] **9N2.4_q096** (múltipla escolha, difícil, contextualizada, fonte: ia) No plano cartesiano do pátio, uma lajota cobre cada quadradinho de 1 × 1. O retângulo destacado mede 6 × 4. Usando lajotas quadradas inteiras de lado 2, quantas lajotas cobrirão o retângulo?
     - Figura: malha_quadriculada
-    - A) 4 (por que está errada: Subestimou a cobertura.)
+    - A) 4 (por que está errada: Contou menos lajotas do que o necessário para cobrir as 3 colunas por 2 linhas.)
     - B) 12 (por que está errada: Dividiu área por 2 em vez de por 4.)
     - C) 24 (por que está errada: Usou lajotas 1×1 em vez de 2×2.)
     - D) 6  **(correta)**
@@ -6738,7 +6738,7 @@ Obs.: ____________________
     - Erro: Calcule MMC = 18 e MDC = 3. Somando: 18 + 3 = 21.
     - Obs.: ____________________
 
-- [ ] **9N2.4_q098** (numérica, difícil, contextualizada, fonte: ia) A tabela mostra as quantidades de água e suco em galões. Para encher garrafas iguais com a MAIOR capacidade inteira possível (MDC), quantos litros terá cada garrafa?
+- [ ] **9N2.4_q098** (numérica, difícil, contextualizada, fonte: ia) A tabela mostra as quantidades de água e suco em galões. Para encher garrafas iguais com a MAIOR capacidade inteira possível, quantos litros terá cada garrafa?
     - Figura: tabela
     - Resposta: **15** (forma pedida: decimal)
     - Erro previsto 5: Usou um divisor comum menor (5) em vez do maior (15).

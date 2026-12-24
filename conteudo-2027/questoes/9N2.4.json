@@ -5,7 +5,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Na tabela, estão registrados os horários de saída de dois ônibus a partir das 8h. Qual é o intervalo de tempo (MMC) até eles saírem juntos novamente?",
+    "enunciado": "Na tabela, estão registrados os horários de saída de dois ônibus a partir das 8h. Qual é o intervalo de tempo até eles saírem juntos novamente?",
     "figura": {
       "molde": "tabela",
       "dados": {
@@ -104,7 +104,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "A tabela mostra quantas frutas serão divididas em cestas iguais, sem sobra. Qual é o MAIOR número de cestas possíveis (MDC)?",
+    "enunciado": "A tabela mostra quantas frutas serão divididas em cestas iguais, sem sobra. Qual é o MAIOR número de cestas possíveis?",
     "figura": {
       "molde": "tabela",
       "dados": {
@@ -134,7 +134,7 @@
     "correta": "C",
     "explicacao_alternativas": {
       "A": "2 divide 8 e 12, mas não é o maior.",
-      "B": "3 não confere: 3 não divide 8.",
+      "B": "3 não divide 8 sem deixar resto.",
       "D": "24 é o MMC, não o MDC."
     },
     "explicacao_acerto": "Correto! Os divisores comuns de 8 e 12 são 1, 2 e 4 → MDC(8, 12) = 4 cestas.",
@@ -179,8 +179,8 @@
     ],
     "correta": "D",
     "explicacao_alternativas": {
-      "A": "2 não confere: 2 não divide 15.",
-      "B": "3 não confere: 3 não divide 10.",
+      "A": "2 não divide 15.",
+      "B": "3 não divide 10.",
       "C": "30 é o MMC, não o MDC."
     },
     "explicacao_acerto": "Correto! MDC(10, 15) = 5 alunos por grupo.",
@@ -261,7 +261,7 @@
     ],
     "correta": "B",
     "explicacao_alternativas": {
-      "A": "8 min não confere: somou 3 + 5.",
+      "A": "Somou 3 + 5 em vez de calcular o mínimo múltiplo comum.",
       "C": "10 não é múltiplo de 3.",
       "D": "1 é o MDC, não o MMC."
     },
@@ -296,9 +296,9 @@
     ],
     "correta": "C",
     "explicacao_alternativas": {
-      "A": "3 não confere: 12 ÷ 3 = 4.",
-      "B": "4 não confere: 12 ÷ 4 = 3.",
-      "D": "6 não confere: 12 ÷ 6 = 2."
+      "A": "3 é divisor de 12 (12 ÷ 3 = 4).",
+      "B": "4 é divisor de 12 (12 ÷ 4 = 3).",
+      "D": "6 é divisor de 12 (12 ÷ 6 = 2)."
     },
     "explicacao_acerto": "Correto! 12 ÷ 5 deixa resto 2, portanto 5 não é divisor de 12.",
     "explicacao_erro": "Divisores de 12: 1, 2, 3, 4, 6 e 12. O único que não divide é 5.",
@@ -344,7 +344,7 @@
     "explicacao_alternativas": {
       "A": "2 é divisor comum, mas não o maior.",
       "B": "3 é divisor comum, mas não o maior.",
-      "C": "4 não confere: 4 não divide 18."
+      "C": "4 divide 12, mas não divide 18."
     },
     "explicacao_acerto": "Correto! MDC(12, 18) = 6 pacotinhos.",
     "explicacao_erro": "Divisores comuns de 12 e 18: 1, 2, 3, 6. O maior é 6.",
@@ -587,7 +587,7 @@
     ],
     "correta": "A",
     "explicacao_alternativas": {
-      "B": "5 não confere: 5 é o MDC.",
+      "B": "5 é o MDC de 5 e 10, não o MMC.",
       "C": "15 não é múltiplo de 10.",
       "D": "50 é múltiplo comum, mas não o menor."
     },
@@ -614,9 +614,9 @@
     ],
     "correta": "B",
     "explicacao_alternativas": {
-      "A": "3 não confere: 18 ÷ 3 = 6.",
-      "C": "6 não confere: 18 ÷ 6 = 3.",
-      "D": "9 não confere: 18 ÷ 9 = 2."
+      "A": "3 divide 18 igualmente (18 ÷ 3 = 6 cadernos por aluno).",
+      "C": "6 divide 18 igualmente (18 ÷ 6 = 3 cadernos por aluno).",
+      "D": "9 divide 18 igualmente (18 ÷ 9 = 2 cadernos por aluno)."
     },
     "explicacao_acerto": "Correto! 18 ÷ 4 não é exata (sobram 2 cadernos).",
     "explicacao_erro": "Procure o número que não divide 18: 4.",
@@ -674,7 +674,7 @@
       }
     ],
     "explicacao_acerto": "Correto! Múltiplos de 9: 9, 18, 27... → o primeiro maior que 20 é 27.",
-    "explicacao_erro": "9 × 2 = 18 (menor que 20); 9 × 3 = 27 (maior que 20).",
+    "explicacao_erro": "9 × 2 = 18 (menor que 20) e 9 × 3 = 27 (maior que 20).",
     "conta": "9 * 3",
     "uso": "pratica",
     "ativa": true,
@@ -806,8 +806,8 @@
     "correta": "A",
     "explicacao_alternativas": {
       "B": "1 m serve, mas não é o maior.",
-      "C": "3 m não confere: 3 não divide 4.",
-      "D": "4 m não confere: 4 não divide 6."
+      "C": "3 m não divide 4 m.",
+      "D": "4 m não divide 6 m."
     },
     "explicacao_acerto": "Correto! MDC(6, 4) = 2 m.",
     "explicacao_erro": "Calcule o MDC das dimensões da sala (6 e 4): 2 m.",
@@ -823,7 +823,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "A tabela mostra dois comprimentos de fita (em cm). Eles serão cortados em pedaços iguais de maior tamanho possível, sem sobras. Qual será o comprimento de cada pedaço (em cm)?",
+    "enunciado": "A tabela mostra dois comprimentos de fita (em cm). Eles serão cortados em pedaços iguais de maior tamanho possível, sem sobras. Qual será o comprimento de cada pedaço (em cm)? Escreva apenas o número.",
     "figura": {
       "molde": "tabela",
       "dados": {
@@ -970,7 +970,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "A tabela indica o número de peças em três caixas. Todas serão guardadas em pacotes iguais com o maior número possível de peças por pacote (MDC). Quantos PACOTES serão formados ao todo?",
+    "enunciado": "A tabela indica o número de peças em três caixas. Todas serão guardadas em pacotes iguais com o maior número possível de peças por pacote. Quantos PACOTES serão formados ao todo?",
     "figura": {
       "molde": "tabela",
       "dados": {
@@ -1004,8 +1004,8 @@
     "correta": "C",
     "explicacao_alternativas": {
       "A": "12 é o tamanho de cada pacote (MDC), não o total de pacotes.",
-      "B": "Esqueceu parte das peças ao dividir.",
-      "D": "Errou a soma dos quocientes."
+      "B": "Não somou os quocientes das três caixas corretamente (2 + 3 + 5 = 10).",
+      "D": "Dividiu o total de peças (120) por 8, mas 8 não divide 36 nem 60."
     },
     "explicacao_acerto": "Correto! MDC(24,36,60) = 12 peças/pacote; pacotes = 2 + 3 + 5 = 10.",
     "explicacao_erro": "Divida cada caixa pelo MDC (12): 24÷12=2, 36÷12=3, 60÷12=5 → total 10 pacotes.",
@@ -1063,7 +1063,7 @@
     ],
     "correta": "D",
     "explicacao_alternativas": {
-      "A": "Subestimou a cobertura.",
+      "A": "Contou menos lajotas do que o necessário para cobrir as 3 colunas por 2 linhas.",
       "B": "Dividiu área por 2 em vez de por 4.",
       "C": "Usou lajotas 1×1 em vez de 2×2."
     },
@@ -1129,7 +1129,7 @@
     "tipo": "numerica",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "A tabela mostra as quantidades de água e suco em galões. Para encher garrafas iguais com a MAIOR capacidade inteira possível (MDC), quantos litros terá cada garrafa?",
+    "enunciado": "A tabela mostra as quantidades de água e suco em galões. Para encher garrafas iguais com a MAIOR capacidade inteira possível, quantos litros terá cada garrafa?",
     "figura": {
       "molde": "tabela",
       "dados": {
