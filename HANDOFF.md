@@ -40,6 +40,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **PASSADO AO MAIN em 24/12/2026 (app 2.26.3, painel 1.18.0), por ordem do professor:** `antes-do-main` disse PODE (54 testes de tela, 100% de cobertura); atualização de um celular com a 1.44.3 e progresso conferida, sem perda. Para voltar: o `main` anterior era `fd4b1f0`.
 
+**Em rascunho, aguardando o professor (24/12/2026, só no ramo de trabalho):** 14 figuras em questões de álgebra (`figuras-9A1.1`, `9A1.2`, `9A2.3`), 50 questões fáceis com figura (`faceis-9N1.5`, `9N2.1`, `9N2.3`, `9A2.1`, `9E2.4`) e 22 figuras nas lições do 2º bimestre (`figuras-licoes-2bim`). Aprovar com `aprovar-figuras`, `aprovar-lote` e `figura-em-licao --aprovar`. A instrução "V4" das figurinhas ficou parada a pedido do professor ("aguarde").
+
 **LISTA DO PROFESSOR (o que depende só dele):**
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 2º ao 4º bimestre (50 lições).

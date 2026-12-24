@@ -263,6 +263,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **24/12, rascunhos para aprovação:** 14 figuras de álgebra, 50 questões fáceis com figura e 22 figuras em lições do 2º bimestre (nada no app).
 - **24/12, app 2.26.5: passagem ao `main`** (antes 2.26.3), com as falas revisadas e as figurinhas novas.
 - **24/12, 2.26.5 (só no `teste`):** as 59 figurinhas trocadas pelas novas do professor, com as cores novas de Geometria e Estatística.
 - **24/12, 2.26.4 (só no `teste`):** as 65 falas do astronauta e do tatu-bola revisadas pelo professor, 9 trocadas (ficha `materiais/lotes/falas-astronauta.md`, página em `materiais/pranchas-falas/`).
