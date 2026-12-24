@@ -349,5 +349,6 @@ Molde composto que exibe duas figuras lado a lado (ex.: tabela e gráfico, ou s�
 - `titulo`: opcional: título acima do conjunto
 - `rotuloEsquerda`: opcional: legenda curta abaixo da figura esquerda
 - `rotuloDireita`: opcional: legenda curta abaixo da figura direita
+- `empilhado`: opcional: true põe uma figura embaixo da outra, maiores (bom para barras e figuras largas no celular)
 
 Exemplo: `{"molde":"lado_a_lado","dados":{"titulo":"Mesma fração em duas representações","esquerda":{"molde":"fracao_pizza","dados":{"partes":4,"pintadas":3}},"direita":{"molde":"fracao_barra","dados":{"partes":4,"pintadas":3}},"rotuloEsquerda":"Pizza (3/4)","rotuloDireita":"Barra (3/4)"}}`

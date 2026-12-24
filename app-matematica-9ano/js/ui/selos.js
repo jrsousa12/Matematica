@@ -43,7 +43,7 @@ export function htmlSelos(dados) {
   const r = resumoSelos(dados);
   return `<details class="pilha-sm grade-2__inteiro secao-aberta" id="sec-selos">
     <summary><h2>Selos (${r.ganhos} de ${r.total})</h2></summary>
-    <p class="pequeno">Acerte tudo numa missão, num treino relâmpago ou num simulado: é uma rodada perfeita. Ela vale para cada área com 5 questões ou mais.</p>
+    <p class="pequeno">Acerte tudo numa missão, num treino relâmpago ou num simulado: é uma rodada perfeita. Ela conta para as áreas que mais apareceram na rodada.</p>
     <div class="selos-areas">${r.areas.map(htmlArea).join('')}</div>
   </details>`;
 }

@@ -128,7 +128,9 @@ export async function renderizar() {
     pronta = true;
     if (execucao !== renderizando) return;
     window.scrollTo(0, 0);
-    container.focus({ preventScroll: true });
+    // Tela que termina de carregar depois de um toque não tira o foco de onde o aluno já está (ex.: um story aberto).
+    const foco = document.activeElement;
+    if (!container.contains(foco) && !foco?.closest('[role="dialog"]')) container.focus({ preventScroll: true });
   } catch (erro) {
     console.error(erro);
     container.innerHTML = htmlErro();

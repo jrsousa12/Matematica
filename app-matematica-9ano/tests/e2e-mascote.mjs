@@ -17,6 +17,7 @@ await P.abrir('#/inicio');
 
 // ---- Desenho
 const botao = page.locator('.trilha-mascote');
+await botao.locator('svg').waitFor({ timeout: 10000 }).catch(() => {}); // o desenho chega depois da trilha
 ok(await botao.count() === 1 && await botao.locator('svg').count() === 1, 'um astronauta desenhado dentro da página, ao lado da bolinha de agora');
 ok(await botao.locator('img').count() === 0 && await botao.getAttribute('aria-label') === 'Astronauta: ouvir de novo', 'não é imagem solta e o botão tem nome');
 ok(await botao.locator('svg').getAttribute('aria-hidden') === 'true', 'o desenho fica escondido do leitor de tela (a fala é que é lida)');
@@ -77,6 +78,7 @@ for (const [bloqueado, motivo] of [['**/falas.json*', 'sem as falas'], ['**/astr
   await S.abrir(); await S.cadastrar('Sem Arquivo');
   await S.ctx.route(bloqueado, (rota) => rota.abort());
   await S.abrir('#/inicio');
+  await S.page.waitForSelector('.no--agora', { state: 'attached' }).catch(() => {}); // espera a trilha, não um tempo fixo
   ok(await S.page.locator('.trilha-mascote').count() === 0 && await S.page.locator('.no--agora').count() === 1, `${motivo}: a trilha abre sem o astronauta`);
   ok(await S.page.evaluate(() => !document.querySelector('.fala')) && !S.erros.some((e) => /TypeError|ReferenceError/.test(e)), `${motivo}: sem balão e sem erro de programa`);
 }

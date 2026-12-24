@@ -1,0 +1,643 @@
+[
+ {
+  "licao": "9N1.11_l01",
+  "tela": 1,
+  "figura": {
+   "molde": "retangulo",
+   "dados": {
+    "base": 4,
+    "altura": 3,
+    "malha": true
+   },
+   "descricao": "12 quadradinhos arrumados em 3 filas de 4: o 3 e o 4 são divisores de 12."
+  }
+ },
+ {
+  "licao": "9N1.11_l01",
+  "tela": 3,
+  "figura": {
+   "molde": "lado_a_lado",
+   "dados": {
+    "esquerda": {
+     "molde": "retangulo",
+     "dados": {
+      "base": 7,
+      "altura": 1,
+      "malha": true
+     }
+    },
+    "direita": {
+     "molde": "retangulo",
+     "dados": {
+      "base": 3,
+      "altura": 2,
+      "malha": true
+     }
+    },
+    "rotuloEsquerda": "7: só 1 × 7",
+    "rotuloDireita": "6: também 2 × 3",
+    "empilhado": true
+   },
+   "descricao": "À esquerda, 7 quadradinhos numa fila só: 7 é primo. À direita, 6 quadradinhos em 2 filas de 3: 6 é composto."
+  }
+ },
+ {
+  "licao": "b01",
+  "tela": 1,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "Centena",
+     "Dezena",
+     "Unidade"
+    ],
+    "linhas": [
+     [
+      "3",
+      "8",
+      "7"
+     ],
+     [
+      "2",
+      "4",
+      "5"
+     ]
+    ]
+   },
+   "descricao": "Os números 387 e 245 escritos um embaixo do outro, com centena, dezena e unidade alinhadas em colunas."
+  }
+ },
+ {
+  "licao": "b01",
+  "tela": 3,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "O problema diz",
+     "A conta é"
+    ],
+    "linhas": [
+     [
+      "juntar, total",
+      "adição (+)"
+     ],
+     [
+      "acrescentar",
+      "adição (+)"
+     ],
+     [
+      "quanto falta",
+      "subtração (−)"
+     ],
+     [
+      "troco, diferença",
+      "subtração (−)"
+     ]
+    ]
+   },
+   "descricao": "Tabela: juntar, acrescentar e total indicam adição; diferença, quanto falta e troco indicam subtração."
+  }
+ },
+ {
+  "licao": "b02",
+  "tela": 1,
+  "figura": {
+   "molde": "retangulo",
+   "dados": {
+    "base": 6,
+    "altura": 3,
+    "malha": true
+   },
+   "descricao": "3 filas com 6 quadradinhos cada: 6 + 6 + 6 é o mesmo que 3 × 6, que dá 18."
+  }
+ },
+ {
+  "licao": "b02",
+  "tela": 2,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "Parte da conta 17 ÷ 5",
+     "Valor"
+    ],
+    "linhas": [
+     [
+      "Dividendo",
+      "17"
+     ],
+     [
+      "Divisor",
+      "5"
+     ],
+     [
+      "Quociente",
+      "3"
+     ],
+     [
+      "Resto",
+      "2"
+     ]
+    ]
+   },
+   "descricao": "Na conta 17 dividido por 5, o dividendo é 17, o divisor é 5, o quociente é 3 e o resto é 2. Confere: 5 vezes 3 mais 2 é 17."
+  }
+ },
+ {
+  "licao": "b03",
+  "tela": 1,
+  "figura": {
+   "molde": "reta_numerica",
+   "dados": {
+    "inicio": -5,
+    "fim": 5,
+    "passo": 1,
+    "pontos": [
+     {
+      "valor": -3,
+      "rotulo": "A"
+     },
+     {
+      "valor": 4,
+      "rotulo": "B"
+     }
+    ]
+   },
+   "descricao": "Reta numérica de −5 a 5. O ponto A está no −3, à esquerda do zero, e o ponto B está no 4, à direita do zero."
+  }
+ },
+ {
+  "licao": "b03",
+  "tela": 2,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "Conta",
+     "Sinais",
+     "Resultado"
+    ],
+    "linhas": [
+     [
+      "(−4) + (−3)",
+      "iguais",
+      "−7"
+     ],
+     [
+      "(−9) + 4",
+      "diferentes",
+      "−5"
+     ],
+     [
+      "(−2) + 6",
+      "diferentes",
+      "+4"
+     ]
+    ]
+   },
+   "descricao": "Exemplos de adição: menos 4 com menos 3 dá menos 7; menos 9 com 4 dá menos 5; menos 2 com 6 dá mais 4."
+  }
+ },
+ {
+  "licao": "b04",
+  "tela": 1,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "Sinais",
+     "Resultado"
+    ],
+    "linhas": [
+     [
+      "(+) e (+)",
+      "+"
+     ],
+     [
+      "(−) e (−)",
+      "+"
+     ],
+     [
+      "(+) e (−)",
+      "−"
+     ],
+     [
+      "(−) e (+)",
+      "−"
+     ]
+    ]
+   },
+   "descricao": "Regra de sinais da multiplicação e da divisão: sinais iguais dão mais; sinais diferentes dão menos."
+  }
+ },
+ {
+  "licao": "b05",
+  "tela": 2,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "Ordem",
+     "O que resolver"
+    ],
+    "linhas": [
+     [
+      "1º",
+      "parênteses, colchetes e chaves"
+     ],
+     [
+      "2º",
+      "multiplicação e divisão"
+     ],
+     [
+      "3º",
+      "adição e subtração"
+     ]
+    ]
+   },
+   "descricao": "Ordem das operações: primeiro parênteses, colchetes e chaves; depois multiplicação e divisão; por último adição e subtração."
+  }
+ },
+ {
+  "licao": "b05",
+  "tela": 3,
+  "figura": {
+   "molde": "resolucao",
+   "dados": {
+    "linhas": [
+     "2 + 3 × 4 = 2 + 12",
+     "2 + 12 = 14"
+    ],
+    "notas": [
+     null,
+     "a multiplicação veio antes"
+    ]
+   },
+   "descricao": "Resolução: 2 mais 3 vezes 4 é igual a 2 mais 12, que é igual a 14. A multiplicação veio antes."
+  }
+ },
+ {
+  "licao": "b07",
+  "tela": 1,
+  "figura": {
+   "molde": "fracao_barra",
+   "dados": {
+    "partes": 7,
+    "pintadas": 5
+   },
+   "descricao": "Barra dividida em 7 partes iguais, com 5 pintadas: 2 sétimos mais 3 sétimos são 5 sétimos."
+  }
+ },
+ {
+  "licao": "b07",
+  "tela": 2,
+  "figura": {
+   "molde": "lado_a_lado",
+   "dados": {
+    "esquerda": {
+     "molde": "fracao_barra",
+     "dados": {
+      "partes": 2,
+      "pintadas": 1
+     }
+    },
+    "direita": {
+     "molde": "fracao_barra",
+     "dados": {
+      "partes": 6,
+      "pintadas": 3
+     }
+    },
+    "rotuloEsquerda": "1/2",
+    "rotuloDireita": "3/6",
+    "empilhado": true
+   },
+   "descricao": "Duas barras do mesmo tamanho: uma com 1 de 2 partes pintada, outra com 3 de 6 partes pintadas. A parte pintada é igual."
+  }
+ },
+ {
+  "licao": "b08",
+  "tela": 2,
+  "figura": {
+   "molde": "fracao_barra",
+   "dados": {
+    "partes": 5,
+    "pintadas": 2
+   },
+   "descricao": "Barra que representa 30, dividida em 5 partes iguais de 6. Estão pintadas 2 partes: 2 quintos de 30 são 12."
+  }
+ },
+ {
+  "licao": "b09",
+  "tela": 1,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "Dez.",
+     "Unid.",
+     ",",
+     "Déc.",
+     "Cent."
+    ],
+    "linhas": [
+     [
+      "1",
+      "2",
+      ",",
+      "5",
+      "0"
+     ],
+     [
+      "",
+      "4",
+      ",",
+      "7",
+      "5"
+     ]
+    ]
+   },
+   "descricao": "Os números 12,50 e 4,75 um embaixo do outro, com vírgula embaixo de vírgula. O zero completa a casa dos centésimos."
+  }
+ },
+ {
+  "licao": "b09",
+  "tela": 3,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "Conta",
+     "Resultado"
+    ],
+    "linhas": [
+     [
+      "3,45 × 10",
+      "34,5"
+     ],
+     [
+      "3,45 × 100",
+      "345"
+     ],
+     [
+      "3,45 ÷ 10",
+      "0,345"
+     ]
+    ]
+   },
+   "descricao": "Exemplos: 3,45 vezes 10 dá 34,5; 3,45 vezes 100 dá 345; 3,45 dividido por 10 dá 0,345."
+  }
+ },
+ {
+  "licao": "b06",
+  "tela": 1,
+  "figura": {
+   "molde": "fracao_pizza",
+   "dados": {
+    "partes": 4,
+    "pintadas": 3
+   },
+   "descricao": "Círculo dividido em 4 partes iguais, com 3 pintadas: a fração é três quartos."
+  }
+ },
+ {
+  "licao": "b06",
+  "tela": 2,
+  "figura": {
+   "molde": "lado_a_lado",
+   "dados": {
+    "esquerda": {
+     "molde": "fracao_barra",
+     "dados": {
+      "partes": 3,
+      "pintadas": 2
+     }
+    },
+    "direita": {
+     "molde": "fracao_barra",
+     "dados": {
+      "partes": 6,
+      "pintadas": 4
+     }
+    },
+    "rotuloEsquerda": "2/3",
+    "rotuloDireita": "4/6",
+    "empilhado": true
+   },
+   "descricao": "Duas barras do mesmo tamanho: uma com 2 de 3 partes pintadas, outra com 4 de 6 partes pintadas. A parte pintada é igual."
+  }
+ },
+ {
+  "licao": "b06",
+  "tela": 3,
+  "figura": {
+   "molde": "lado_a_lado",
+   "dados": {
+    "esquerda": {
+     "molde": "fracao_barra",
+     "dados": {
+      "partes": 4,
+      "pintadas": 3
+     }
+    },
+    "direita": {
+     "molde": "fracao_barra",
+     "dados": {
+      "partes": 5,
+      "pintadas": 3
+     }
+    },
+    "rotuloEsquerda": "3/4 = 0,75",
+    "rotuloDireita": "3/5 = 0,6",
+    "empilhado": true
+   },
+   "descricao": "Duas barras do mesmo tamanho: em três quartos a parte pintada é maior que em três quintos."
+  }
+ },
+ {
+  "licao": "9N2.1_l01",
+  "tela": 1,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "No problema",
+     "A conta é"
+    ],
+    "linhas": [
+     [
+      "juntar",
+      "adição (+)"
+     ],
+     [
+      "tirar ou comparar",
+      "subtração (−)"
+     ],
+     [
+      "repetir partes iguais",
+      "multiplicação (×)"
+     ],
+     [
+      "repartir",
+      "divisão (÷)"
+     ]
+    ]
+   },
+   "descricao": "Tabela: juntar é adição; tirar ou comparar é subtração; repetir partes iguais é multiplicação; repartir é divisão."
+  }
+ },
+ {
+  "licao": "9N2.1_l01",
+  "tela": 3,
+  "figura": {
+   "molde": "resolucao",
+   "dados": {
+    "linhas": [
+     "5 + 2 × 3 = 5 + 6",
+     "5 + 6 = 11"
+    ],
+    "notas": [
+     null,
+     "a multiplicação veio antes"
+    ]
+   },
+   "descricao": "Resolução: 5 mais 2 vezes 3 é igual a 5 mais 6, que é igual a 11."
+  }
+ },
+ {
+  "licao": "b10",
+  "tela": 1,
+  "figura": {
+   "molde": "malha_quadriculada",
+   "dados": {
+    "colunas": 10,
+    "linhas": 10,
+    "figuras": [
+     {
+      "pontos": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        0,
+        5
+       ]
+      ],
+      "rotulo": "25%"
+     }
+    ]
+   },
+   "descricao": "Quadrado com 100 quadradinhos, dos quais 25 estão pintados: 25 de cada 100 é 25%."
+  }
+ },
+ {
+  "licao": "b10",
+  "tela": 2,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "Porcentagem",
+     "Como fazer",
+     "De 200"
+    ],
+    "linhas": [
+     [
+      "50%",
+      "dividir por 2",
+      "100"
+     ],
+     [
+      "25%",
+      "dividir por 4",
+      "50"
+     ],
+     [
+      "10%",
+      "dividir por 10",
+      "20"
+     ],
+     [
+      "1%",
+      "dividir por 100",
+      "2"
+     ]
+    ]
+   },
+   "descricao": "Porcentagens de 200: 50% é 100, 25% é 50, 10% é 20 e 1% é 2."
+  }
+ },
+ {
+  "licao": "9N2.3_l01",
+  "tela": 2,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "Mês",
+     "Juros do mês",
+     "Montante"
+    ],
+    "linhas": [
+     [
+      "1",
+      "R$ 20",
+      "R$ 1.020"
+     ],
+     [
+      "2",
+      "R$ 20",
+      "R$ 1.040"
+     ],
+     [
+      "3",
+      "R$ 20",
+      "R$ 1.060"
+     ]
+    ],
+    "titulo": "R$ 1.000 a 2% ao mês"
+   },
+   "descricao": "Mil reais a 2% ao mês, juros simples: 20 reais de juros em cada mês. Os montantes são 1.020, 1.040 e 1.060 reais."
+  }
+ },
+ {
+  "licao": "9N2.4_l02",
+  "tela": 1,
+  "figura": {
+   "molde": "tabela",
+   "dados": {
+    "cabecalho": [
+     "Número",
+     "Divisores"
+    ],
+    "linhas": [
+     [
+      "8",
+      "1, 2, 4, 8"
+     ],
+     [
+      "12",
+      "1, 2, 3, 4, 6, 12"
+     ],
+     [
+      "Comuns",
+      "1, 2, 4"
+     ]
+    ],
+    "destacarLinha": 3
+   },
+   "descricao": "Divisores de 8: 1, 2, 4 e 8. Divisores de 12: 1, 2, 3, 4, 6 e 12. Os comuns são 1, 2 e 4; o maior é 4."
+  }
+ }
+]

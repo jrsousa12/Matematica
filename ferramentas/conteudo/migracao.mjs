@@ -98,7 +98,10 @@ export function juntar(migradas, existentes = [], antiga = /^b\d{2}_q\d{2}$/) {
   const comExtras = migradas.map((m) => {
     const velho = porId.get(m.id);
     const extras = Object.entries(velho || {}).filter(([k]) => !(k in m));
-    return extras.length ? { ...m, ...Object.fromEntries(extras) } : m;
+    const junto = extras.length ? { ...m, ...Object.fromEntries(extras) } : m;
+    // Figura posta depois numa tela da lição (figura-em-licao.mjs) fica, enquanto o texto da tela for o mesmo.
+    if (!junto.telas || !velho?.telas) return junto;
+    return { ...junto, telas: junto.telas.map((t, i) => (velho.telas[i]?.figura && velho.telas[i].texto === t.texto ? { ...t, figura: velho.telas[i].figura } : t)) };
   });
   return comExtras.sort(ordem).concat(existentes.filter((q) => !antiga.test(q.id)));
 }

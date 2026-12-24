@@ -81,6 +81,19 @@ const resolucao = {
 };
 
 
+// Uma figura embaixo da outra, na largura toda, com a legenda logo abaixo de cada uma.
+function empilhar(d, ctx) {
+  const W = 340, larg = 320, altMax = 130;
+  let y = d.titulo ? 28 : 6, corpo = d.titulo ? texto(W / 2, 18, d.titulo, { negrito: true, tam: 14 }) : '';
+  [[d.esquerda, d.rotuloEsquerda], [d.direita, d.rotuloDireita]].forEach(([fig, rotulo], i) => {
+    const f = ctx.corpoDe(fig), esc = Math.min(larg / f.larg, altMax / f.alt), w = f.larg * esc, h = f.alt * esc;
+    corpo += passo(i, `<svg x="${r2((W - w) / 2)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" viewBox="0 0 ${r2(f.larg)} ${r2(f.alt)}">${f.corpo}</svg>`
+      + (rotulo ? texto(W / 2, y + h + 14, rotulo, { tam: 15, negrito: true }) : ''));
+    y += h + (rotulo ? 30 : 10);
+  });
+  return { larg: W, alt: y, corpo };
+}
+
 const lado_a_lado = {
   resumo: 'Molde composto que exibe duas figuras lado a lado (ex.: tabela e gráfico, ou sólido e planificação).',
   habilidades: ['todas'],
@@ -90,6 +103,7 @@ const lado_a_lado = {
     titulo: 'opcional: título acima do conjunto',
     rotuloEsquerda: 'opcional: legenda curta abaixo da figura esquerda',
     rotuloDireita: 'opcional: legenda curta abaixo da figura direita',
+    empilhado: 'opcional: true põe uma figura embaixo da outra, maiores (bom para barras e figuras largas no celular)',
   },
   exemplo: {
     titulo: 'Mesma fração em duas representações',
@@ -106,8 +120,9 @@ const lado_a_lado = {
     else e.push(...ctx.validar(d.direita).map((m) => `direita: ${m}`));
     return e;
   },
-  descrever: (d) => `${d.titulo ? d.titulo + '. ' : ''}Comparação lado a lado${d.rotuloEsquerda ? `: ${d.rotuloEsquerda}` : ''}${d.rotuloDireita ? ` e ${d.rotuloDireita}` : ''}.`,
+  descrever: (d) => `${d.titulo ? d.titulo + '. ' : ''}Comparação ${d.empilhado ? 'de duas figuras' : 'lado a lado'}${d.rotuloEsquerda ? `: ${d.rotuloEsquerda}` : ''}${d.rotuloDireita ? ` e ${d.rotuloDireita}` : ''}.`,
   desenhar(d, ctx) {
+    if (d.empilhado) return empilhar(d, ctx);
     const W = 420, slotW = 192, slotH = 190, gap = 16, topY = d.titulo ? 28 : 8;
     const f1 = ctx.corpoDe(d.esquerda), f2 = ctx.corpoDe(d.direita);
     const encaixarSlot = (f, x0) => {

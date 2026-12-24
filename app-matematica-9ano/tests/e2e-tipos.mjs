@@ -9,7 +9,7 @@ const erros = [];
 page.on('pageerror', (e) => erros.push(e.message));
 page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
 await page.goto(URL_APP + 'index.html?x=' + Date.now());
-await page.waitForTimeout(1200);
+await page.waitForSelector('#continuar:visible, #nome:visible'); // o app terminou de abrir: só então o teste troca a página
 
 const rodar = (q, acao) => page.evaluate(async ([questao, passos]) => {
   const ui = await import('./js/ui/questao-ui.js');

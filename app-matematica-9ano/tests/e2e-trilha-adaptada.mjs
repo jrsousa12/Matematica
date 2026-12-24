@@ -38,6 +38,7 @@ for (let i = 0; i < 5; i++) {
 }
 await page.waitForSelector('.indicador--xp');
 ok((await P.ler('config', 'ultimo_resultado')).value.streak === 1, 'a missão menor vale um dia de sequência');
+ok(await page.locator('.selo-novo').count() === 1, 'a missão menor perfeita também dá o selo');
 const prefs = await page.evaluate(async () => (await (await import('./js/export/snapshot.js')).gerarSnapshot()).preferencias);
 ok(prefs.trilha_adaptada === true, 'a exportação avisa o painel');
 

@@ -167,6 +167,12 @@ test('lado_a_lado: duas figuras, legendas, camadas e erros apontando o lado com 
   const simples = desenhar({ molde: 'lado_a_lado', dados: { esquerda: dados.esquerda, direita: dados.direita } });
   assert.deepEqual(simples.erros, []);
   assert.match(simples.descricao, /^Comparação lado a lado\.$/);
+  const alto = (extra) => { const p = desenhar({ molde: 'lado_a_lado', dados: { ...dados, ...extra } }); assert.deepEqual(p.erros, []); return p; };
+  const pilha = alto({ empilhado: true });
+  assert.match(pilha.descricao, /Comparação de duas figuras: Pizza e Barra\./);
+  const ys = [...pilha.svg.matchAll(/<svg x="[^"]+" y="([\d.]+)"/g)].map((m) => Number(m[1]));
+  assert.ok(ys.length === 2 && ys[1] > ys[0] + 100, 'a segunda fica embaixo da primeira');
+  assert.deepEqual(desenhar({ molde: 'lado_a_lado', dados: { esquerda: dados.esquerda, direita: dados.direita, empilhado: true } }).erros, []);
   const faltam = validar({ molde: 'lado_a_lado', dados: {} });
   assert.ok(faltam.some((e) => /falta a figura "esquerda"/.test(e)) && faltam.some((e) => /falta a figura "direita"/.test(e)));
   const ruim = validar({ molde: 'lado_a_lado', dados: { esquerda: { molde: 'nao_existe', dados: {} }, direita: { molde: 'fracao_pizza', dados: { partes: 0, pintadas: 1 } } } });

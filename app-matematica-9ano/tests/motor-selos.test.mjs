@@ -51,6 +51,16 @@ test('rodada misturada: conta para cada área com 5 questões ou mais; um erro e
   assert.deepEqual(areasPerfeitas({ tipo: 'simulado_codigo', itens: itens(['9N1.1', 10], ['9G1.1', 1, false]) }), []);
 });
 
+test('trilha adaptada: na missão bastam 4 da mesma área; fora da missão continua 5', () => {
+  const m = missao(['9N1.1', 4], ['9A1.1', 1]);
+  assert.deepEqual(areasPerfeitas(m, true), ['N']);
+  assert.deepEqual(areasPerfeitas(m), []);
+  assert.deepEqual(contarRodada(null, m, 'd', true).novos, [{ area: 'N', nivel: 1 }]);
+  assert.deepEqual(areasPerfeitas(missao(['9N1.1', 3], ['9A1.1', 2]), true), []);
+  assert.deepEqual(areasPerfeitas(missao(['9N1.1', 4], ['9A1.1', 1, false]), true), [], 'um erro anula');
+  assert.deepEqual(areasPerfeitas({ tipo: 'simulado_codigo', itens: itens(['9N1.1', 4]) }, true), []);
+});
+
 test('os níveis chegam em 1, 5, 15, 30 e 50 rodadas, com a data de cada um', () => {
   let selos = null;
   const quando = {};

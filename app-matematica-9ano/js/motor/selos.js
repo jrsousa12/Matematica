@@ -1,6 +1,7 @@
 // Selos de conquista (refinamento, 24/12/2026): 5 áreas x 5 níveis = 25 selos. Funções puras, sem banco.
 // Rodada perfeita: tudo certo numa missão, treino relâmpago ou simulado. Conta para cada área que teve pelo menos
-// 5 questões na rodada. Guardado na config "selos": { N: { perfeitas: 7, datas: ['2027-03-01', '2027-04-02'] }, ... };
+// 5 questões na rodada (4 na missão da trilha adaptada, que só tem 5 questões e pode trazer 1 revisão de outra área:
+// decisão do professor, 24/12/2026). Guardado na config "selos": { N: { perfeitas: 7, datas: ['2027-03-01', '2027-04-02'] }, ... };
 // datas[0] é o dia do Bronze, datas[1] o da Prata, e assim por diante.
 
 export const AREAS_SELOS = [
@@ -15,6 +16,7 @@ export const NIVEIS_SELOS = [
   { nivel: 4, nome: 'Cristal', meta: 30 }, { nivel: 5, nome: 'Lendário', meta: 50 }
 ];
 export const MINIMO_POR_AREA = 5;
+export const MINIMO_ADAPTADA = 4;
 export const TOTAL_SELOS = AREAS_SELOS.length * NIVEIS_SELOS.length;
 const TIPOS = ['missao', 'mini_simulado', 'simulado_codigo'];
 
@@ -33,15 +35,16 @@ export function normalizarSelos(dados) {
 }
 
 // Áreas que ganham 1 rodada perfeita com esta sessão (lista vazia quando não conta).
-export function areasPerfeitas({ tipo, relampago, itens = [] }) {
+export function areasPerfeitas({ tipo, relampago, itens = [] }, adaptada = false) {
   if (!(TIPOS.includes(tipo) || relampago) || !itens.length || itens.some((i) => !i.correta)) return [];
+  const minimo = adaptada && tipo === 'missao' ? MINIMO_ADAPTADA : MINIMO_POR_AREA;
   return AREAS_SELOS.map((a) => a.id)
-    .filter((id) => itens.filter((i) => areaDaHabilidade(i.habilidade) === id).length >= MINIMO_POR_AREA);
+    .filter((id) => itens.filter((i) => areaDaHabilidade(i.habilidade) === id).length >= minimo);
 }
 
 // Devolve { selos, novos: [{ area, nivel }] }; selos é null quando a rodada não conta (nada a gravar).
-export function contarRodada(dados, sessao, dia) {
-  const areas = areasPerfeitas(sessao);
+export function contarRodada(dados, sessao, dia, adaptada = false) {
+  const areas = areasPerfeitas(sessao, adaptada);
   if (!areas.length) return { selos: null, novos: [] };
   const selos = normalizarSelos(dados);
   const novos = [];

@@ -53,7 +53,8 @@ for (let i = 0; i < 4; i++) {
   const P = await novaPessoa(browser, '2027-02-15', { url: T.url });
   await P.abrir(); await P.cadastrar('Aluno Toque');
   await P.page.click('[data-acao=missao]');
-  await P.page.waitForTimeout(700);
+  // Espera a troca de tela (montar a missão demora em celular lento). Toque perdido não troca nunca e continua reprovando.
+  await P.page.waitForURL((u) => !u.href.endsWith('/home'), { timeout: 8000 }).catch(() => {});
   ok(!P.page.url().endsWith('/home'), `toque ${i + 1}: o primeiro toque na missão leva à prática (${P.page.url().split('#')[1]})`);
   await P.ctx.close();
 }

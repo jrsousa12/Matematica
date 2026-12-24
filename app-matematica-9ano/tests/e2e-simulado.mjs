@@ -44,7 +44,8 @@ await A.responderSessao();
 await A.abrir('#/home');
 const xpAntes = (await A.ler('progresso', 'aluno')).xp_total;
 const streakAntes = (await A.ler('progresso', 'aluno')).streak_atual;
-await acionarStory(page, 'mini'); await page.waitForTimeout(300);
+await acionarStory(page, 'mini');
+await page.waitForFunction(() => document.getElementById('titulo-pagina').textContent === 'Mini-simulado', null, { timeout: 10000 }).catch(() => {}); // espera a tela
 ok((await page.locator('#titulo-pagina').innerText()) === 'Mini-simulado', 'título do mini-simulado');
 const acertosMini = await responderProva(A, (i) => i % 3 !== 0);
 ok((await texto()).toLowerCase().includes('mini-simulado concluído'), 'resultado do mini-simulado');
@@ -80,6 +81,7 @@ await page.waitForTimeout(400);
 ok((await page.locator('#titulo-pagina').innerText()) === 'Simulado', 'código certo (minúsculo, com espaços) abre o simulado');
 const plano = (await A.ler('config', 'sessao_atual')).value.plano.map((i) => i.questao_id);
 await A.abrir('#/home');
+await page.getByText(/simulado em andamento/i).first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
 ok((await texto()).toLowerCase().includes('simulado em andamento'), 'simulado começado aparece para continuar');
 await page.click('[data-acao=continuar]'); await page.waitForTimeout(300);
 await responderProva(A, () => true);
@@ -91,7 +93,8 @@ ok(sim && sim.codigo === CODIGO && sim.total === 5, 'sessão simulado_codigo gra
 // Mesma prova em outro celular
 const B = await novaPessoa(browser, '2027-02-22');
 await B.abrir(); await B.cadastrar('Outro Aluno'); await B.abrir('#/praticar/simulado');
-await B.page.fill('#codigo-simulado', CODIGO); await B.page.click('#form-simulado button'); await B.page.waitForTimeout(400);
+await B.page.fill('#codigo-simulado', CODIGO); await B.page.click('#form-simulado button');
+for (let i = 0; i < 50 && !(await B.ler('config', 'sessao_atual'))?.value; i++) await B.page.waitForTimeout(100); // espera a prova ser gravada
 const planoB = (await B.ler('config', 'sessao_atual')).value.plano.map((i) => i.questao_id);
 ok(JSON.stringify(planoB) === JSON.stringify(plano), 'o mesmo código monta a mesma prova em outro celular');
 

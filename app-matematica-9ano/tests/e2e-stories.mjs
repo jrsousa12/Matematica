@@ -20,6 +20,8 @@ ok((await page.locator('[data-story="instalar"]').getAttribute('aria-label')).in
 ok(await page.locator('.stories').evaluate((e) => e.scrollWidth >= e.clientWidth) && await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'a fileira não cria rolagem lateral na página');
 
 await page.click('[data-story="instalar"]');
+// "Segurar" pausa o story: sem isso ele fecha sozinho aos 10 s e, em máquina lenta, some no meio da conferência.
+await page.locator('.sv__lado--dir').dispatchEvent('pointerdown');
 ok(await page.locator('.sv[role="dialog"][aria-modal="true"]').count() === 1, 'tocar abre o visor como diálogo');
 ok(await page.evaluate(() => document.activeElement.className) === 'sv__fechar', 'o foco vai para o botão de fechar');
 ok(await page.locator('.sv__barras i').count() === 1 && (await page.textContent('.sv__corpo h2')).length > 5, 'uma barrinha e o título do slide');
@@ -32,7 +34,23 @@ for (let i = 0; i < 7; i++) { await page.keyboard.press('Tab'); preso = preso &&
 ok(preso, 'Tab não sai do visor');
 await page.keyboard.press('Escape');
 ok(await page.locator('.sv').count() === 0, 'Esc fecha o visor');
+// a fileira é redesenhada (lê o banco) antes de devolver o foco: espera por ele
+await page.waitForFunction(() => document.activeElement?.dataset.story === 'instalar', null, { timeout: 5000 }).catch(() => {});
 ok(await page.evaluate(() => document.activeElement.dataset.story) === 'instalar', 'o foco volta para a bolinha');
+// Tela que termina de carregar depois do toque não rouba o foco (as missões chegam atrasadas de propósito).
+await page.evaluate(async () => {
+  const { renderizar } = await import('./js/router.js');
+  const antiga = document.getElementById('conteudo');
+  // focar assim que a fileira nova é desenhada, antes de a Início acabar de buscar as missões
+  const olho = new MutationObserver(() => {
+    const b = !antiga.isConnected && document.querySelector('[data-story="instalar"]');
+    if (b) { olho.disconnect(); b.focus(); }
+  });
+  olho.observe(document.body, { childList: true, subtree: true });
+  const espera = renderizar();
+  await espera;
+});
+ok(await page.evaluate(() => document.activeElement.dataset.story) === 'instalar', 'a tela que termina de carregar não tira o foco de onde o aluno está');
 lista = await ids(page);
 ok(lista[0] === 'instalar' && await page.locator('[data-story="instalar"]').evaluate((b) => b.classList.contains('story--visto')), 'instalar visto continua em primeiro, mas cinza');
 ok((await page.locator('[data-story="instalar"]').getAttribute('aria-label')).endsWith('visto'), 'o nome diz "visto"');
@@ -91,7 +109,7 @@ await page.locator('.sv__lado--esq').click();
 ok((await page.textContent('.sv__sub')) === '1 de 2', 'tocar na metade esquerda volta');
 await page.keyboard.press('ArrowRight');
 await page.locator('a.sv__cta:visible').click();
-await page.waitForTimeout(300);
+await page.waitForFunction(() => location.hash.endsWith('/perfil') && !document.querySelector('.sv'), null, { timeout: 8000 }).catch(() => {}); // espera a troca, não um tempo fixo
 ok(page.url().endsWith('#/perfil') && await page.locator('.sv').count() === 0, 'o link do fim leva a exportar e fecha o visor');
 ok(P.erros.length === 0, `sem erros no console (${P.erros.slice(0, 2)})`);
 

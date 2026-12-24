@@ -108,7 +108,7 @@ export async function concluirSessao(sessao) {
     if (novo) config.recorde_relampago = { acertos, data: dia };
     relampago = { acertos, recorde: novo ? acertos : (recorde?.acertos ?? 0), novoRecorde: novo };
   }
-  const rodada = contarRodada(await repo.obterConfig('selos'), sessao, dia); // selos por área (24/12/2026)
+  const rodada = contarRodada(await repo.obterConfig('selos'), sessao, dia, estado.adaptada); // selos por área (24/12/2026)
   if (rodada.selos) config.selos = rodada.selos;
   const superacao = (diag || simulado || ehDesafioBim) ? null : {
     viradas: gami.viradasDaSessao(estado.respostas, sessao.id),

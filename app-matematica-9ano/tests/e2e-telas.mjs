@@ -98,11 +98,11 @@ await C.page.locator('[data-story^=diagnostica]').first().waitFor({ timeout: 300
 ok((await C.page.locator('[data-story^=diagnostica]').count()) === 1, 'story da diagnóstica aparece');
 await acionarStory(C.page, await C.page.locator('[data-story^=diagnostica]').getAttribute('data-story')); await C.page.waitForTimeout(300);
 for (let i = 0; i < 4; i++) {
-  await C.page.waitForTimeout(250);
+  await C.questaoDaVez(i);
   ok((await C.page.locator('.feedback').count()) === 0, `diagnóstica não corrige na hora (questão ${i + 1})`);
   await C.page.click(`.alternativa[data-valor="${i < 2 ? 'B' : 'A'}"]`);
 }
-await C.page.waitForTimeout(600);
+await C.page.getByText('Por onde começar').waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
 ok((await C.page.locator('body').innerText()).includes('Por onde começar'), 'resultado da diagnóstica mostra o ponto de partida');
 const dom = await C.ler('dominio_habilidade');
 ok(dom.find((d) => d.habilidade === '9N1.5').inicio === 'reforco' && dom.find((d) => d.habilidade === '9N2.1').inicio === 'adiantado',

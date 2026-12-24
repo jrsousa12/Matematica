@@ -48,10 +48,23 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
   page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
   const dia = (iso) => page.clock.setFixedTime(new Date(`${iso}T10:00:00-03:00`));
   await dia(diaInicial);
+  // Espera a tela terminar de carregar (celular lento): o conteúdo existe e o "Carregando" já saiu.
+  const pronta = () => page.waitForFunction(() => { const c = document.getElementById('conteudo');
+    return c && c.childElementCount > 0 && !c.querySelector('.carregando, .estado--carregando'); }, null, { timeout: 15000 }).catch(() => {});
+  // Prova sem correção: espera a questão i (a partir de 0) estar gravada como a da vez e desenhada.
+  const questaoDaVez = async (i) => {
+    for (let k = 0; k < 100; k++) {
+      const s = (await ler('config', 'sessao_atual'))?.value;
+      if (s?.corrente && s.itens.length === i) break;
+      await page.waitForTimeout(100);
+    }
+    await page.waitForFunction((n) => document.querySelectorAll('.pontos .feito').length === n, i, { timeout: 10000 }).catch(() => {});
+  };
   const abrir = async (hash = '') => {
     await page.goto(url + 'index.html?x=' + Date.now());
     if (hash) await page.evaluate((h) => { location.hash = h; }, hash);
     await page.waitForTimeout(1100);
+    await pronta();
   };
   const banco = /\/teste\//.test(url) ? 'app_matematica_9ano_teste' : 'app_matematica_9ano'; // app de teste: banco próprio
   const ler = (loja, chave) => page.evaluate(async ([l, c, b]) => new Promise((res) => {
@@ -128,7 +141,7 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
     await page.waitForTimeout(300);
     for (let i = 0; i < 5 && await page.locator('.bau-tela').count(); i++) { await page.keyboard.press('Escape'); await page.waitForTimeout(250); }
   }
-  return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, marcar, responder, responderSessao, fecharBaus };
+  return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, marcar, responder, responderSessao, fecharBaus, pronta, questaoDaVez };
 }
 
 // Stories da Início (P3g): abre o story pelo id, avança até o último slide e toca no botão de ação dele.

@@ -30,9 +30,19 @@ const digitar = async (cod) => {
 };
 // Responde as questões que faltam da tentativa; acertar(i) diz se a i-ésima (desta chamada) fica certa.
 async function responderTentativa(acertar, ate = 10) {
+  await page.waitForSelector('[data-formato]', { timeout: 8000 }).catch(() => {});
+  let feitas = -1;
   for (let i = 0; i < ate; i++) {
-    await page.waitForTimeout(500);
-    if (!(await page.locator('[data-formato]').count())) break;
+    // Celular lento: espera a próxima questão estar gravada e desenhada, ou a tentativa ter terminado (sem sessão).
+    let s = null;
+    for (let k = 0; k < 100; k++) {
+      s = (await A.ler('config', 'sessao_atual'))?.value;
+      if (!s || (s.corrente && s.itens.length > feitas)) break;
+      await page.waitForTimeout(100);
+    }
+    await page.waitForTimeout(400);
+    if (!s?.corrente || !(await page.locator('[data-formato]').count())) break;
+    feitas = s.itens.length;
     await A.marcar(acertar(i));
   }
   await page.waitForTimeout(900);
