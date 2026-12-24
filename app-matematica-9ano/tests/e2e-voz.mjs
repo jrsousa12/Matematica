@@ -32,6 +32,9 @@ await page.addInitScript(VOZ_FALSA);
 await A.abrir(); await A.cadastrar('Aluno Voz');
 const falado = () => page.evaluate(() => window.__falado);
 const limpar = () => page.evaluate(() => { window.__falado = []; });
+const ouviu = () => page.waitForFunction(() => window.__falado.length > 0); // espera a voz, não um tempo fixo
+// o baú das missões do dia pode aparecer por cima de qualquer tela (as missões variam de aluno para aluno): fecha
+await page.addLocatorHandler(page.locator('.bau-cena'), () => page.keyboard.press('Escape'));
 
 // ---- Missão: botão no enunciado, lê só o enunciado
 await page.click('[data-acao=missao]'); await page.waitForSelector('#comecar'); await page.click('#comecar');
@@ -39,7 +42,7 @@ await page.waitForSelector('[data-formato]');
 ok(await page.locator('.card--questao [data-ouvir]').count() === 1, 'a questão tem o alto-falante');
 await page.waitForTimeout(500);
 ok((await falado()).length === 0, '"ler sozinho" vem desligado: nada é lido ao abrir');
-await page.click('.card--questao [data-ouvir]'); await page.waitForTimeout(100);
+await page.click('.card--questao [data-ouvir]'); await ouviu();
 const enunciado = await page.locator('.enunciado').innerText();
 const lido = (await falado()).map((f) => f.texto).join(' ');
 ok(lido.length > 0, 'tocar no alto-falante lê o texto');
@@ -55,7 +58,7 @@ await A.abrir('#/configuracoes'); await page.waitForSelector('#escolha-voz');
 ok(await page.locator('#escolha-voz option').count() === 2, 'a lista mostra só as vozes em português');
 ok(await page.locator('[data-pref="lerSozinho"][data-valor="nao"][aria-pressed="true"]').count() === 1, '"Ler as perguntas sozinho" começa desligado');
 await page.selectOption('#escolha-voz', 'Luciana');
-await limpar(); await page.click('#ouvir-exemplo'); await page.waitForTimeout(100);
+await limpar(); await page.click('#ouvir-exemplo'); await ouviu();
 ok((await falado())[0]?.voz === 'Luciana', 'o exemplo usa a voz escolhida');
 ok(await page.evaluate(() => localStorage.getItem('mat9_voz')) === 'Luciana', 'a voz escolhida fica guardada');
 await page.click('[data-pref="lerSozinho"][data-valor="sim"]');
@@ -65,7 +68,7 @@ ok(await page.evaluate(() => localStorage.getItem('mat9_ler_sozinho')) === 'sim'
 await A.abrir('#/home'); await limpar();
 await page.click('[data-acao=continuar], [data-acao=missao]');
 if (await page.locator('#comecar').count()) await page.click('#comecar');
-await page.waitForSelector('[data-formato]'); await page.waitForTimeout(600);
+await page.waitForSelector('[data-formato]'); await ouviu();
 ok((await falado()).length > 0 && (await falado())[0].voz === 'Luciana', 'com "ler sozinho", a questão é lida ao abrir, na voz escolhida');
 
 // ---- Simulado: só pelo botão (o código aparece depois da missão do dia)
@@ -78,9 +81,9 @@ ok(await page.locator('.modo-prova [data-ouvir]').count() === 1, 'no simulado o 
 
 // ---- Lição: alto-falante em cada tela
 await A.gravar('licoes_hab', [licao]);
-await A.abrir(`#/licao/${licao.id}`); await limpar();
+await A.abrir(`#/licao/${licao.id}`); await page.waitForSelector('.tela-licao [data-ouvir]'); await limpar();
 ok(await page.locator('.tela-licao [data-ouvir]').count() === 1, 'a tela da lição tem o alto-falante');
-await page.click('.tela-licao [data-ouvir]'); await page.waitForTimeout(100);
+await page.click('.tela-licao [data-ouvir]'); await ouviu();
 ok((await falado()).length > 0 && !(await falado()).some((f) => f.texto.includes('[[')), 'lê a tela da lição sem as marcas [[ ]]');
 await page.click('#avancar'); await page.waitForTimeout(100);
 ok(await page.locator('.tela-licao [data-ouvir][aria-pressed="true"]').count() === 0, 'trocar de tela para a leitura');
