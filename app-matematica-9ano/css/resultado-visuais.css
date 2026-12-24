@@ -41,3 +41,14 @@
 :root[data-visual="arquipelago"] .card.folha-licao { margin-bottom: 10px; }
 /* Rótulos fora de cartão (Resultado e Lição) ficam sobre o mar: brancos, como os títulos */
 :root[data-visual="arquipelago"] #conteudo .pilha-sm:not(.card) > .rotulo { color: var(--ic-branco); }
+
+/* Brilho que passa pelo cartão de XP quando os números sobem (P7b-3) */
+.indicador--brilha { position: relative; overflow: hidden; }
+.indicador--brilha::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transform: translateX(-100%); animation: indicador-brilho 0.9s 0.2s ease-out forwards;
+}
+@keyframes indicador-brilho { to { transform: translateX(100%); } }
+:root[data-leve="on"] .indicador--brilha::after, :root[data-animacoes="off"] .indicador--brilha::after { animation: none; display: none; }
+@media (prefers-reduced-motion: reduce) { .indicador--brilha::after { animation: none; display: none; } }

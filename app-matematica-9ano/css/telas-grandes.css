@@ -21,9 +21,9 @@
     padding-right: var(--esp-5);
   }
 
-  /* Barra de baixo: os quatro botões agrupados no centro, com ícone e nome lado a lado */
+  /* Barra de baixo: os cinco botões agrupados no centro, com ícone e nome lado a lado */
   .barra-inferior {
-    grid-template-columns: repeat(4, minmax(0, 168px));
+    grid-template-columns: repeat(5, minmax(0, 150px));
     justify-content: center;
     align-content: center;
     gap: var(--esp-4);
@@ -58,14 +58,6 @@
 
 /* ---- V5b: telas de cartões (Início, Mapa, Habilidade, Perfil) ---- */
 @media (min-width: 700px) {
-  /* Início: a lousa em cima e os cartões em 2 colunas */
-  .grade-home > .pilha:last-child {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--esp-4);
-    align-items: start;
-  }
-
   /* Habilidade e Perfil: cartões em 2 colunas; grade-2__inteiro ocupa a linha toda */
   .grade-2 {
     display: grid;
@@ -78,7 +70,6 @@
   .grade-2 > .grade-2__inteiro { grid-column: 1 / -1; }
 
   /* nas grades, o espaço entre os cartões vem do gap, não da margem da pilha */
-  .grade-home > .pilha:last-child > *,
   .grade-2 > * { margin-top: 0; }
 
   /* Mapa: habilidades de cada bimestre em 2 colunas, cartões da mesma altura */
@@ -93,22 +84,6 @@
 }
 
 @media (min-width: 1100px) {
-  /* Início: lousa à esquerda (parada ao rolar) e cartões à direita */
-  .grade-home {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    gap: var(--esp-5);
-    align-items: start;
-  }
-
-  .grade-home > * { margin-top: 0; }
-  /* gruda logo abaixo da barra de cima: altura da barra (2 espaçamentos + 1 linha de título + borda) + margem */
-  .grade-home > .pilha:first-child {
-    position: sticky;
-    top: calc(var(--esp-3) * 2 + var(--texto-md) * 1.5 + 1px + var(--esp-4));
-  }
-  .grade-home > .pilha:last-child { grid-template-columns: minmax(0, 1fr); }
-
   .trilha { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 

@@ -31,10 +31,17 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
   `codigos` (os códigos digitados, ex.: `L-4K7P`) e `habilidades` (cada uma com `desde`, a data em que abriu).
   O painel usa isso para avisar quem está com a liberação atrasada.
 - `preferencias`: `letra_grande`, `alto_contraste`, `leitura_voz` e `trilha_adaptada` (verdadeiro ou falso).
-  A trilha adaptada é marcada pelo professor; o app só guarda.
+  A trilha adaptada liga e desliga com o código `T-XXXX` gerado no painel (app 2.19.0): missão de 5 questões, sem difíceis.
   Desde o app 1.43.0 (17/12/2026, parte D do visual V6) também `visual`: `ceu`, `caderno` ou `arquipelago`, o visual em
   uso ao exportar. Campo opcional, sem mudar o `schema_version` (2.1): arquivo sem ele é "não informado" no painel.
   A troca de celular devolve o visual.
+- `desafios` (opcional, desde o app 2.12.0 e o painel 1.14.0; Desafio do bimestre): lista com um item por código `D-XXXX-XXXX`
+  que o aluno abriu: `codigo`, `bimestre` (1 a 4) e `tentativas` (até 3, cada uma com `acertos`, `total` maior que 0 e `dia`).
+  Sem mudar o `schema_version`: arquivo sem o campo vale e o painel mostra "Não fez". A troca de celular devolve os desafios.
+- `selos` (opcional, desde o app 2.24.0): por área (`N`, `A`, `G`, `M`, `E`), `perfeitas` (rodadas perfeitas) e `datas` (dia em que
+  cada selo foi ganho, do Bronze ao Lendário). Serve só para a troca de celular; o painel ignora. Sem mudar o `schema_version`.
+- `bau` (opcional, desde o app 2.26.0): `cartas` (ids das cartas que saíram do baú) e `acessorios` (ids dos acessórios do astronauta).
+  Serve só para a troca de celular; o painel ignora. Sem mudar o `schema_version`.
 - `loja` (opcional, desde a versão 1.6.8 do app): `dicas`, `protecoes`, `temas` (comprados), `tema` (o do céu) e
   `compras` (`item`, `preco`, `em`). Serve só para a troca de celular; o painel ignora.
 
@@ -45,7 +52,7 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
 | Campo | O que é |
 | :--- | :--- |
 | `id`, `data` | Identificador e quando terminou. |
-| `tipo` | `missao`, `desafio`, `treino`, `mini_simulado`, `simulado_codigo`, `diagnostica` ou `ferias`. |
+| `tipo` | `missao`, `desafio`, `treino`, `mini_simulado`, `simulado_codigo`, `diagnostica`, `ferias`, `chefao` ou `desafio_bimestre` (os dois últimos aceitos pelo painel desde 20/12/2026; `desafio_bimestre` leva `codigo`). |
 | `codigo` | Só em `simulado_codigo`: o código que o aluno digitou (ex.: `S-7QK2`). |
 | `content_version` | Versão do conteúdo quando a sessão foi feita. **Garante o significado das letras gravadas** se o conteúdo mudar depois. |
 | `habilidades` | Habilidades que apareceram na sessão. |
@@ -60,7 +67,7 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
 | `id`, `sessao_id`, `questao_id`, `tempo_seg`, `respondida_em` | Como no 1.0. |
 | `habilidade` | Código da matriz (`9N1.5`). Substitui `bloco_id`. |
 | `tipo` | `multipla_escolha`, `numerica` ou `verdadeiro_falso`. No **2.1** também `lacuna`, `predicao`, `analise_erro`, `ordenar`, `ligar_pares` e `calculo_guiado` (seção 10). |
-| `origem` | `missao`, `revisao`, `reforco`, `desafio`, `treino`, `simulado` ou `diagnostica`. |
+| `origem` | `missao`, `revisao`, `reforco`, `desafio`, `treino`, `simulado`, `diagnostica` ou `chefao`. |
 | `resposta` | **O que o aluno respondeu:** letra (`"A"` a `"D"`), `"V"` ou `"F"`, ou o texto digitado exatamente como foi escrito (`"0,75"`, `"3/5"`, `"-2"`). `null` só em arquivo 1.0 convertido sem a letra ("não registrada"); desde a versão 1.3.4 o app de hoje já grava a letra no 1.0. |
 | `correta` | Verdadeiro ou falso. |
 

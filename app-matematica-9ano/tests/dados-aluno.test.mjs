@@ -55,11 +55,11 @@ test('dicas grátis: creditadas uma vez por dia e gastas antes das compradas', a
   await limpar(100);
   await lojaRepo.comprarItem(item('dica'));
   const dia1 = await lojaRepo.lojaDoDia();
-  assert.equal(dia1.dicas_gratis, 2);
-  assert.equal((await lojaRepo.lojaDoDia()).dicas_gratis, 2, 'abrir de novo no mesmo dia não soma');
+  assert.equal(dia1.dicas_gratis, 1);
+  assert.equal((await lojaRepo.lojaDoDia()).dicas_gratis, 1, 'abrir de novo no mesmo dia não soma');
   await lojaRepo.usarDica('q1');
   const depois = await lojaRepo.obterLoja();
-  assert.equal(depois.dicas_gratis, 1);
+  assert.equal(depois.dicas_gratis, 0);
   assert.equal(depois.dicas, 1, 'a comprada fica guardada');
   assert.ok((await db.eventos.toArray()).some((e) => e.tipo === 'dica_usada' && e.payload.gratis === true));
 });

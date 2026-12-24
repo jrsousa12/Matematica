@@ -1,6 +1,6 @@
 {
 "versao": "2027.0.1",
-"nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.3). Cada modo tem uma pergunta, uma habilidade (o item só aparece depois que ela é liberada) e a lista de itens: texto, opção certa (certa) e o porquê.",
+"nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.3). Cada modo tem uma pergunta, uma habilidade (o item só aparece depois que ela é liberada) e a lista de itens: texto, opção certa (certa) e o porquê.",
 "modos": [
   { "id": "racional", "pergunta": "Racional ou irracional?", "habilidade": "9N1.3",
     "opcoes": [{ "id": "r", "rotulo": "Racional" }, { "id": "i", "rotulo": "Irracional" }],

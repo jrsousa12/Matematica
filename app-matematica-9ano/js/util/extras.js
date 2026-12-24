@@ -15,3 +15,4 @@ export function carregarExtra(arquivo) {
 export const carregarGlossario = async () => (await carregarExtra('glossario.json'))?.termos ?? [];
 export const carregarCartas = async () => (await carregarExtra('cartas.json'))?.cartas ?? [];
 export const carregarCuriosidades = async () => (await carregarExtra('curiosidades.json'))?.curiosidades ?? [];
+export const carregarFalas = async () => (await carregarExtra('falas.json'));

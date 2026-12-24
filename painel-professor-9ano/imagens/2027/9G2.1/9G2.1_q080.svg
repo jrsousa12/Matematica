@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Croqui de parque em malha quadriculada com portão P, lago L, mirante M e quadra Q">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <rect x="55" y="45" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="97" y="45" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="139" y="45" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="181" y="45" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="223" y="45" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="265" y="45" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="55" y="87" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="97" y="87" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="139" y="87" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="181" y="87" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="223" y="87" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="265" y="87" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="55" y="129" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="97" y="129" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="139" y="129" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="181" y="129" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="223" y="129" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="265" y="129" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="55" y="171" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="97" y="171" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="139" y="171" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="181" y="171" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="223" y="171" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="265" y="171" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="55" y="213" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="97" y="213" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="139" y="213" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="181" y="213" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="223" y="213" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="265" y="213" width="42" height="42" fill="#ffffff" stroke="#c9d1e3" stroke-width="1.5"/>
+  <rect x="55" y="45" width="252" height="210" fill="none" stroke="#1a1f36" stroke-width="2.5"/>
+  <circle cx="76.0" cy="150.0" r="8" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="76.0" y="138.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">P</text>
+  <circle cx="202.0" cy="150.0" r="8" fill="#1e7a46" stroke="#1a1f36" stroke-width="2"/>
+  <text x="202.0" y="138.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">L</text>
+  <circle cx="202.0" cy="66.0" r="8" fill="#c2410c" stroke="#1a1f36" stroke-width="2"/>
+  <text x="202.0" y="54.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">M</text>
+  <circle cx="286.0" cy="234.0" r="8" fill="#6b3fc4" stroke="#1a1f36" stroke-width="2"/>
+  <text x="286.0" y="222.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">Q</text>
+  <text x="368" y="55" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">N</text>
+  <line x1="368" y1="90" x2="368" y2="62" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="362,67 368,58 374,67" fill="#1a1f36"/>
+</svg>

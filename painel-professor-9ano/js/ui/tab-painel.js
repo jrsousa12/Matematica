@@ -12,6 +12,8 @@ import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
 import { abrirModalAluno } from './modal-aluno.js';
 import { contarVisuais, NOMES_VISUAIS } from '../analytics/visuais.js';
 import { alunosComPista } from '../analytics/pistas.js';
+import { htmlQuadroMedalhas } from './quadro-medalhas.js';
+import { montarParticipacao } from './participacao.js';
 import { semanasDeRespostas, htmlGraficoSemanas } from './grafico-semanas.js';
 
 const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
@@ -103,7 +105,7 @@ export async function renderizar(el) {
       <label class="so-personalizado">Até<input type="date" name="ate" value="${filtros.ate}"></label>
       <label>Ordenar por<select name="ordem"><option value="risco">Risco</option><option value="nome">Nome</option><option value="uso">Uso</option><option value="acerto">Acerto</option></select></label>
     </form>
-    <p class="suave" id="periodo" aria-live="polite"></p><div id="tabela"></div>`;
+    <p class="suave" id="periodo" aria-live="polite"></p><div id="tabela"></div><div id="participacao"></div>`;
   const form = el.querySelector('#filtros');
   for (const [nome, valor] of Object.entries(filtros)) if (form.elements[nome]) form.elements[nome].value = valor;
 
@@ -118,7 +120,8 @@ export async function renderizar(el) {
       .sort(ORDENS[filtros.ordem]);
     const ras = new Set(turma.alunos.map((a) => a.ra));
     const daTurma = base.filter((i) => ras.has(i.aluno.ra));
-    el.querySelector('#cards').innerHTML = htmlCards(turma.resumo, config, contarVisuais(daTurma), alunosComPista(daTurma));
+    el.querySelector('#cards').innerHTML = htmlCards(turma.resumo, config, contarVisuais(daTurma), alunosComPista(daTurma))
+      + htmlQuadroMedalhas(daTurma, daTurma[0]?.aluno?.turma_codigo ?? 'Turma');
     el.querySelector('#periodo').textContent =
       `Período: ${formatarDiaBr(turma.periodo.inicio)} a ${formatarDiaBr(turma.periodo.fim)}. Mostrando ${lista.length} de ${turma.alunos.length} alunos.`;
     const todasResp = base.flatMap((i) => i.respostas || []);
@@ -135,4 +138,5 @@ export async function renderizar(el) {
   form.addEventListener('input', desenhar);
   form.addEventListener('submit', (e) => e.preventDefault());
   desenhar();
+  montarParticipacao(el.querySelector('#participacao'), base, config.participacao);
 }

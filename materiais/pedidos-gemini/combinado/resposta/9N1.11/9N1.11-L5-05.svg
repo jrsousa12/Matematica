@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Quatro cartões exibindo os números 21, 27, 33 e 29">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <rect x="30.0" y="122.0" width="76" height="56" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="68.0" y="156.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">21</text>
+  <rect x="118.0" y="122.0" width="76" height="56" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="156.0" y="156.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">27</text>
+  <rect x="206.0" y="122.0" width="76" height="56" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="244.0" y="156.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">33</text>
+  <rect x="294.0" y="122.0" width="76" height="56" rx="8" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="332.0" y="156.0" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">29</text>
+</svg>

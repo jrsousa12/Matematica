@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Dois quadrados semelhantes com lados de 3 cm e 9 cm">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <rect x="65" y="140" width="60" height="60" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="95" y="222" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">3 cm</text>
+  <rect x="195" y="70" width="130" height="130" fill="#9db4f0" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="260" y="222" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">9 cm</text>
+</svg>

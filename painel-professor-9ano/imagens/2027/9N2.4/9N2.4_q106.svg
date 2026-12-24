@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Terreno retangular de 24 metros por 16 metros com pontos nos quatro vértices."><rect width="400" height="300" fill="#ffffff"/>
+    <rect x="80" y="70" width="240" height="160" fill="#ffffff" stroke="#1a1f36" stroke-width="2.5"/>
+    <circle cx="80" cy="70" r="6" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+    <circle cx="320" cy="70" r="6" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+    <circle cx="80" cy="230" r="6" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+    <circle cx="320" cy="230" r="6" fill="#c2410c" stroke="#1a1f36" stroke-width="1.5"/>
+    <text x="200" y="54" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2a52be">24 m</text>
+    <text x="200" y="260" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">24 m</text>
+    <text x="45" y="156" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2a52be">16 m</text>
+    <text x="355" y="156" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">16 m</text>
+    </svg>

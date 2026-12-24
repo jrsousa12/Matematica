@@ -8,6 +8,7 @@ import { NOME_DIFICULDADE, toast, esc } from './comum.js';
 import { tocarSe } from './som.js';
 import { precisaAntes, telaAntes, ligarAntes } from './antes-missao.js';
 import { corpoQuestao, ligarQuestao, marcarCorrecao, htmlFeedback } from './questao-ui.js';
+import { htmlFalaCorrecao } from './mascote-fala.js';
 import { lerSozinhoSeLigado } from './voz.js';
 import { dicaPermitida, alternativaRiscada, totalDicas } from '../motor/loja.js';
 import { lojaDoDia, usarDica } from '../db/loja-repo.js';
@@ -21,7 +22,7 @@ import { ligarReveja } from './reveja.js';
 import { ehRelampago, precisaPronto, telaPronto, ligarPronto, htmlRelogio, ligarRelogio, pararRelogio } from './relogio.js';
 
 const TITULO = { missao: 'Missão do dia', treino: 'Treino livre', desafio: 'Desafio diário', diagnostica: 'Diagnóstica',
-  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão do bimestre' };
+  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão do bimestre', desafio_bimestre: 'Desafio do bimestre', ferias: 'Missão de férias' };
 const ORIGEM = { missao: 'Prática', revisao: 'Revisão', reforco: 'Reforço', treino: 'Treino', desafio: 'Desafio', diagnostica: 'Diagnóstica', simulado: 'Simulado', chefao: 'Chefão' };
 
 const X = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>';
@@ -67,10 +68,11 @@ function telaQuestao(sessao, questao, titulos) {
         <a class="questao-topo__sair" href="#/home" id="sair" aria-label="Sair e continuar depois" title="Sair e continuar depois">${X}</a>
         ${ehRelampago(sessao) ? '' : pontos(sessao)}
       </div>
+      ${sessao.tipo === 'desafio_bimestre' ? `<p class="desafio-selo"><span>Desafio · tentativa ${sessao.tentativa} de 3</span> No desafio, você vê os acertos só no fim.</p>` : ''}
       ${ehRelampago(sessao) ? htmlRelogio(sessao) : ''}
       ${podeRever(sessao) ? `<div class="linha">${botaoAnterior()}</div>` : ''}
-      <div class="linha linha--entre pequeno suave">
-        <span class="questao-hab">${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)} ${dif}</span>
+      <div class="linha linha--entre pequeno suave questao-meta">
+        <span class="questao-hab"><span class="questao-hab__txt">${ORIGEM[item.origem] || 'Prática'} · ${esc(titulos.get(item.habilidade) || item.habilidade)}</span> ${dif}</span>
         ${seguidosHtml(sessao, prova)}<span class="nowrap">Questão ${sessao.itens.length + 1}${ehRelampago(sessao) ? '' : ` de ${sessao.plano.length}`}</span>
       </div>
       <section class="card card--questao pilha" data-formato="${questao.tipo}">${corpoQuestao(questao)}</section>
@@ -112,6 +114,7 @@ export async function render(container, params, { navegar }) {
   const questao = await sessoes.questaoCorrente(sessao);
   if (!questao) return finalizar(sessao, navegar);
   const titulos = new Map((await listarHabilidades()).map((h) => [h.codigo, h.titulo]));
+  if (container.isConnected === false) return; // o aluno já saiu daqui
   document.getElementById('titulo-pagina').textContent = (sessao.refazer ? 'Refazer os erros' : sessao.relampago ? 'Treino relâmpago' : TITULO[sessao.tipo]) || 'Prática';
   if (precisaAntes(sessao)) {
     container.innerHTML = telaAntes(sessao, titulos);
@@ -127,6 +130,7 @@ export async function render(container, params, { navegar }) {
   if (ehRelampago(sessao)) ligarRelogio(container, sessao, () => fimDoTempo(navegar));
   const area = container.querySelector('#area-feedback');
   await oferecerDica(container, sessao, questao);
+  if (container.isConnected === false) return;
   ligarAnterior(container, sessao);
   if (!sessoes.semCorrecao(sessao)) lerSozinhoSeLigado(container); // F2.1: nunca lê sozinho no simulado nem na diagnóstica
 
@@ -143,9 +147,10 @@ export async function render(container, params, { navegar }) {
       return true;
     }
     container.querySelector('#usar-dica')?.remove();
-    const mostrar = (bruto2, rr) => {
+    const mostrar = async (bruto2, rr) => {
       marcarCorrecao(container, questao, bruto2, rr.correta, r.certa);
-      area.innerHTML = htmlFeedback(questao, rr, bruto2, terminou);
+      const fala = await htmlFalaCorrecao(rr.correta, r.sessao.itens.length);
+      area.innerHTML = htmlFeedback(questao, rr, bruto2, terminou, fala);
       if (!rr.correta) ligarReveja(area, questao); // F4.1
       container.querySelector('#sair').classList.add('oculto');
       container.querySelector('#ver-anterior')?.parentElement.classList.add('oculto');
@@ -172,11 +177,11 @@ export async function render(container, params, { navegar }) {
           tocarSe(sessao, a2.correta ? 'acerto' : 'erro', 0);
           mostrar(b2, { ...r, correta: a2.correta, motivo: a2.motivo, segunda: a2.correta });
           return true;
-        });
+        }, () => tocarSe(sessao, 'toque'));
       }, () => mostrar(bruto, r));
       return true;
     }
     mostrar(bruto, r);
     return true;
-  });
+  }, () => tocarSe(sessao, 'toque'));
 }

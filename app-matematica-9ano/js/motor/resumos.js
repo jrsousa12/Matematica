@@ -9,7 +9,7 @@ import { percentualRecente } from './dominio.js';
 import { progressoBanco } from './banco.js';
 import { vencidas } from './revisao.js';
 import { habilidadeAtual } from './liberacao.js';
-import { montarMissao, bimestresComDiagnostica } from './missao.js';
+import { montarMissao, tamanhoDaMissao, bimestresComDiagnostica } from './missao.js';
 import { desafioDisponivel } from './sessao.js';
 import { proximaProva } from './prova.js';
 import { chefoesDisponiveis, listaTrofeus } from './chefao.js';
@@ -53,12 +53,14 @@ export async function resumoHome() {
     prova: proximaProva(estado.calendario, dia),
     semLiberacao: liberadas.length === 0,
     podeMissao: Boolean(montarMissao(estado)),
+    tamanhoMissao: tamanhoDaMissao(estado),
     revisaoPendente: vencidas(fila, dia).length,
     sessaoEmAndamento: sessao,
     desafioDisponivel: temDesafio,
     sessoesHoje: sessoes.filter((s) => s.tipo === 'missao' && String(s.data).slice(0, 10) === dia).length,
     diagnosticas: bimestresComDiagnostica(estado, feitas),
     chefoes: chefoesDisponiveis(estado, trofeus || {}),
+    trofeus: Object.keys(trofeus || {}).map(Number),
     tarefaProfessor: tarefaProf || null,
     resumoSemana: resumoSemana(sessoes, estado.respostas, dia),
     medalhas,
@@ -107,9 +109,10 @@ export async function resumoHabilidade(codigo) {
 }
 
 export async function resumoPerfil() {
-  const [perfil, progresso, respostas, sessoes, badges, log, dominio, habilidades, trofeus] = await Promise.all([
+  const [perfil, progresso, respostas, sessoes, badges, log, dominio, habilidades, trofeus, selos] = await Promise.all([
     repo.obterPerfil(), repo.obterProgresso(), repo.listarRespostas(), repo.listarSessoes(),
-    repo.listarBadges(), repo.obterExportLog(), hab.listarDominioHab(), hab.listarHabilidades(), repo.obterConfig('trofeus_bimestre')
+    repo.listarBadges(), repo.obterExportLog(), hab.listarDominioHab(), hab.listarHabilidades(), repo.obterConfig('trofeus_bimestre'),
+    repo.obterConfig('selos')
   ]);
   const conquistadas = new Map(badges.filter((b) => b.conquistada).map((b) => [b.id, b]));
   const valem = respostas.filter((r) => r.origem !== 'diagnostica');
@@ -129,6 +132,7 @@ export async function resumoPerfil() {
       conquistada_em: conquistadas.has(b.id) ? conquistadas.get(b.id).conquistada_em : null })),
     album: resumoAlbum(figurinhasDoAlbum(habilidades, dominio)),
     trofeus: listaTrofeus(trofeus || {}),
+    selos,
     exportacao: log
   };
 }

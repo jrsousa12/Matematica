@@ -5,6 +5,7 @@
 // é igual à que o exportar-revisao.mjs geraria agora (o arquivo é restaurado no fim, nada é alterado);
 // (4) a ficha materiais/revisao-conteudo-2027.md (formato 2027, por habilidade) é igual à que o exportar-revisao-2027.mjs geraria;
 // (5) a cópia do conteúdo 2027 no app e no painel (js/data/2027/) é igual à que o publicar-conteudo.mjs geraria agora;
+// (5b) as imagens das questões (SVG) em imagens/2027/ do app e do painel são iguais às de conteudo-2027/imagens/;
 // (6) os motores copiados para o painel (js/compartilhado/) são iguais aos do app.
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
@@ -12,6 +13,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gerarFicha2027, FICHA_2027 } from './exportar-revisao-2027.mjs';
 import { gerarPublicacao, DESTINO, DESTINO_PAINEL } from './publicar-conteudo.mjs';
+import { diferencasImagens, DESTINO_IMAGENS, DESTINO_IMAGENS_PAINEL } from './conteudo/publicar-imagens.mjs';
 import { gerarCopiaMotores, PASTA_COMPARTILHADA } from './conteudo/copia-painel.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -55,13 +57,20 @@ if (!existsSync(FICHA_2027) || readFileSync(FICHA_2027, 'utf8') !== gerarFicha20
 else ok('materiais/revisao-conteudo-2027.md está em dia com o conteudo-2027');
 
 // (5) cópia do conteúdo 2027 dentro do app e do painel em dia (compara com o texto gerado agora, sem gravar nada)
-const { arquivos } = gerarPublicacao();
+const { arquivos, imagens } = gerarPublicacao();
 for (const [pasta, nome] of [[DESTINO, 'app-matematica-9ano'], [DESTINO_PAINEL, 'painel-professor-9ano']]) {
   const presentes = existsSync(pasta) ? readdirSync(pasta) : [];
   const velhos = Object.keys(arquivos).filter((f) => !existsSync(join(pasta, f)) || readFileSync(join(pasta, f), 'utf8') !== arquivos[f]);
   const sobrando = presentes.filter((f) => !arquivos[f]);
   if (velhos.length || sobrando.length) falha(`${nome}/js/data/2027/ desatualizada (${[...velhos, ...sobrando].join(', ')}): rode node ferramentas/publicar-conteudo.mjs`);
   else ok(`conteúdo 2027 em ${nome} em dia com o conteudo-2027 (${presentes.length} arquivos)`);
+}
+
+// (5b) imagens das questões (SVG) copiadas para o app e para o painel (imagens/2027/), iguais às de conteudo-2027/imagens/
+for (const [pasta, nome] of [[DESTINO_IMAGENS, 'app-matematica-9ano'], [DESTINO_IMAGENS_PAINEL, 'painel-professor-9ano']]) {
+  const { velhas, sobrando } = diferencasImagens(pasta, imagens);
+  if (velhas.length || sobrando.length) falha(`${nome}/imagens/2027/ desatualizada (${[...velhas, ...sobrando].join(', ')}): rode node ferramentas/publicar-conteudo.mjs`);
+  else ok(`imagens em ${nome} em dia com o conteudo-2027 (${Object.keys(imagens).length} imagens)`);
 }
 
 // (6) motores do painel iguais aos do app

@@ -403,5 +403,1539 @@
       "C": "3º quadrante ocorre com rotação de 90° no sentido anti-horário.",
       "D": "4º quadrante ocorre com rotação de 180°."
     }
+  },
+  {
+    "id": "9G1.1_q051",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O triângulo F foi deslocado para a direita sem girar nem inverter. Essa transformação é uma:",
+    "alternativas": [
+      "translação",
+      "reflexão",
+      "rotação",
+      "ampliação"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Deslizar sem girar nem mudar o tamanho é translação.",
+    "explicacao_erro": "Observe se a orientação e o tamanho permaneceram iguais.",
+    "explicacao_alternativas": {
+      "B": "Reflexão espelha a figura em torno de um eixo.",
+      "C": "Rotação gira a figura em torno de um ponto.",
+      "D": "Ampliação muda o tamanho."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          7
+        ],
+        "y": [
+          0,
+          4
+        ],
+        "poligonos": [
+          {
+            "pontos": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "rotulo": "F"
+          },
+          {
+            "pontos": [
+              [
+                4,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                5,
+                3
+              ]
+            ],
+            "rotulo": "F'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q052",
+    "habilidade": "9G1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma <strong>reflexão</strong> em torno do eixo y mantém o tamanho e a forma da figura.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Reflexão é uma isometria: altera a orientação, mas não as medidas.",
+    "explicacao_erro": "Reflexão funciona como um espelho."
+  },
+  {
+    "id": "9G1.1_q053",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual transformação corresponde ao movimento dos ponteiros de um relógio?",
+    "alternativas": [
+      "translação",
+      "rotação",
+      "reflexão",
+      "homotetia"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Exato! Os ponteiros giram em torno de um ponto central fixo.",
+    "explicacao_erro": "Pense no movimento circular ao redor do centro.",
+    "explicacao_alternativas": {
+      "A": "Translação é deslocamento reto.",
+      "C": "Reflexão é espelhamento.",
+      "D": "Homotetia muda o tamanho."
+    }
+  },
+  {
+    "id": "9G1.1_q054",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto <strong>A(2, 3)</strong> sofre uma translação de <strong>+4 unidades no eixo x</strong>. Qual é a nova coordenada <strong>x</strong>?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou 4 à coordenada y."
+      }
+    ],
+    "explicacao_acerto": "Certo! 2 + 4 = 6 → A'(6, 3).",
+    "explicacao_erro": "A resposta correta é 6. 2 + 4 = 6 → A'(6, 3).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          8
+        ],
+        "y": [
+          0,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 3,
+            "rotulo": "A"
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "rotulo": "A'"
+          }
+        ],
+        "coordenadas": true
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q055",
+    "habilidade": "9G1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Ao refletir o ponto <strong>(3, 2)</strong> em relação ao eixo x, obtemos <strong>(3, −2)</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Na reflexão sobre o eixo x, x permanece e y troca de sinal.",
+    "explicacao_erro": "Mantenha x e inverta o sinal de y.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          5
+        ],
+        "y": [
+          -3,
+          3
+        ],
+        "pontos": [
+          {
+            "x": 3,
+            "y": 2,
+            "rotulo": "P"
+          },
+          {
+            "x": 3,
+            "y": -2,
+            "rotulo": "P'"
+          }
+        ],
+        "coordenadas": true
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q056",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quando você se olha no espelho, a imagem formada ilustra uma:",
+    "alternativas": [
+      "translação",
+      "rotação",
+      "reflexão",
+      "redução"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! O espelho plano realiza uma reflexão.",
+    "explicacao_erro": "Associe espelho a simetria de reflexão.",
+    "explicacao_alternativas": {
+      "A": "Não há apenas deslizamento.",
+      "B": "rotação não confere: não há giro.",
+      "D": "O espelho plano não reduz."
+    }
+  },
+  {
+    "id": "9G1.1_q057",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos graus correspondem a <strong>um quarto de volta</strong> (rotação de 90°)?",
+    "resposta": "90",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "180° é meia volta. Releia o enunciado: a resposta correta é 90."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 360° ÷ 4 = 90°.",
+    "explicacao_erro": "A resposta correta é 90. 360° ÷ 4 = 90°."
+  },
+  {
+    "id": "9G1.1_q058",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o simétrico do ponto <strong>(4, 1)</strong> em relação ao <strong>eixo y</strong>?",
+    "alternativas": [
+      "(1, 4)",
+      "(4, −1)",
+      "(−4, −1)",
+      "(−4, 1)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Exato! Na reflexão sobre o eixo y, x troca de sinal e y permanece.",
+    "explicacao_erro": "Inverta o sinal de x e mantenha y.",
+    "explicacao_alternativas": {
+      "B": "Isso é reflexão no eixo x.",
+      "C": "Isso é rotação de 180°.",
+      "A": "(1, 4) não confere: isso troca x e y."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -1,
+          3
+        ],
+        "pontos": [
+          {
+            "x": 4,
+            "y": 1,
+            "rotulo": "P"
+          },
+          {
+            "x": -4,
+            "y": 1,
+            "rotulo": "P'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q059",
+    "habilidade": "9G1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na <strong>translação</strong>, a figura muda de tamanho.",
+    "correta": false,
+    "explicacao_acerto": "Falso! A translação preserva forma e tamanho.",
+    "explicacao_erro": "É uma transformação isométrica."
+  },
+  {
+    "id": "9G1.1_q060",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto <strong>(1, 2)</strong> sobe <strong>3 unidades</strong> no eixo y. Qual é a nova coordenada <strong>y</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Somou 3 a x em vez de y."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2 + 3 = 5.",
+    "explicacao_erro": "A resposta correta é 5. 2 + 3 = 5.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          3
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 1,
+            "y": 5,
+            "rotulo": "A'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q061",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual das transformações abaixo altera as <strong>dimensões</strong> (tamanho) de uma figura?",
+    "alternativas": [
+      "ampliação",
+      "reflexão",
+      "rotação",
+      "translação"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Certo! A ampliação (homotetia) altera o tamanho preservando a forma.",
+    "explicacao_erro": "Diferencie isometrias de semelhanças.",
+    "explicacao_alternativas": {
+      "D": "Isometria mantém o tamanho.",
+      "B": "Isometria mantém o tamanho.",
+      "C": "Isometria mantém o tamanho."
+    }
+  },
+  {
+    "id": "9G1.1_q062",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos graus tem uma <strong>meia volta</strong> de rotação?",
+    "resposta": "180",
+    "erros_previstos": [
+      {
+        "resposta": "90",
+        "motivo": "90° é um quarto de volta."
+      }
+    ],
+    "explicacao_acerto": "Isso! 360° ÷ 2 = 180°.",
+    "explicacao_erro": "A resposta correta é 180. 360° ÷ 2 = 180°."
+  },
+  {
+    "id": "9G1.1_q063",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O triângulo F' foi obtido a partir de F por qual transformação?",
+    "alternativas": [
+      "Reflexão no eixo x",
+      "Reflexão no eixo y",
+      "Translação horizontal",
+      "Ampliação"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! Os lados espelham-se em relação ao eixo vertical y.",
+    "explicacao_erro": "Compare a posição dos vértices em relação ao eixo y.",
+    "explicacao_alternativas": {
+      "A": "As figuras estão lado a lado, não acima/abaixo.",
+      "C": "A figura foi invertida.",
+      "D": "O tamanho é o mesmo."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -4,
+          4
+        ],
+        "y": [
+          0,
+          4
+        ],
+        "poligonos": [
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "rotulo": "F"
+          },
+          {
+            "pontos": [
+              [
+                -1,
+                1
+              ],
+              [
+                -3,
+                1
+              ],
+              [
+                -1,
+                3
+              ]
+            ],
+            "rotulo": "F'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q064",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos eixos de simetria tem um <strong>triângulo equilátero</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "1 é para isósceles não equilátero."
+      }
+    ],
+    "explicacao_acerto": "Exato! Um eixo passando por cada vértice até o ponto médio oposto.",
+    "explicacao_erro": "Conte as simetrias do triângulo equilátero.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 3,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q065",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma gaveta que abre em linha reta faz um movimento de:",
+    "alternativas": [
+      "rotação",
+      "reflexão",
+      "translação",
+      "redução"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Deslizamento em linha reta é translação.",
+    "explicacao_erro": "Associe deslizar a translação.",
+    "explicacao_alternativas": {
+      "B": "Não há espelhamento.",
+      "A": "rotação não confere: a gaveta não gira.",
+      "D": "redução não confere: o tamanho não muda."
+    }
+  },
+  {
+    "id": "9G1.1_q066",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o ponto <strong>P(−2, 3)</strong> é refletido sobre o <strong>eixo x</strong>, para onde ele vai?",
+    "alternativas": [
+      "(3, −2)",
+      "(2, 3)",
+      "(2, −3)",
+      "(−2, −3)"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! Mantém x = −2 e inverte y para −3.",
+    "explicacao_erro": "No eixo x, troca apenas o sinal de y.",
+    "explicacao_alternativas": {
+      "B": "Isso é reflexão no eixo y.",
+      "C": "Isso é rotação de 180°.",
+      "A": "(3, −2) não confere: isso troca x e y."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -4,
+          2
+        ],
+        "y": [
+          -4,
+          4
+        ],
+        "pontos": [
+          {
+            "x": -2,
+            "y": 3,
+            "rotulo": "P"
+          },
+          {
+            "x": -2,
+            "y": -3,
+            "rotulo": "P'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q067",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto <strong>(5, 4)</strong> sofre uma translação de <strong>−2 em x</strong> e <strong>−1 em y</strong>. Qual é a nova coordenada <strong>x</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou 2 em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Isso! 5 − 2 = 3.",
+    "explicacao_erro": "A resposta correta é 3. 5 − 2 = 3.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 5,
+            "y": 4,
+            "rotulo": "A"
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "rotulo": "A'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q068",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto <strong>(3, −4)</strong> sofre uma rotação de <strong>180°</strong> em torno da origem. Qual é a nova coordenada <strong>y</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "-4",
+        "motivo": "Esqueceu de inverter o sinal."
+      }
+    ],
+    "explicacao_acerto": "Exato! Em 180°, (x, y) → (−x, −y), logo (−3, 4).",
+    "explicacao_erro": "A resposta correta é 4 (Em 180°, (x, y) → (−x, −y), logo (−3, 4)).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -4,
+          4
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 3,
+            "y": -4,
+            "rotulo": "P"
+          },
+          {
+            "x": -3,
+            "y": 4,
+            "rotulo": "P'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q069",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma figura foi multiplicada por fator <strong>k = 2</strong> a partir da origem. Se um lado media 3 cm, quanto mede agora?",
+    "alternativas": [
+      "5 cm",
+      "6 cm",
+      "9 cm",
+      "12 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! Comprimento multiplica pelo fator k: 3·2 = 6 cm.",
+    "explicacao_erro": "A resposta correta é 6 cm (Comprimento multiplica pelo fator k: 3·2 = 6 cm).",
+    "explicacao_alternativas": {
+      "A": "Somou 2 em vez de multiplicar.",
+      "C": "Elevou ao quadrado (isso vale para área).",
+      "D": "12 cm não confere: multiplicou por 4."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          7
+        ],
+        "y": [
+          0,
+          5
+        ],
+        "poligonos": [
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "rotulo": "F"
+          },
+          {
+            "pontos": [
+              [
+                2,
+                2
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "rotulo": "F'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q070",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos eixos de simetria possui um <strong>hexágono regular</strong>?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Esqueceu os eixos que passam pelos pontos médios dos lados."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! Todo polígono regular de n lados tem n eixos de simetria.",
+    "explicacao_erro": "Conte os eixos pelos vértices (3) e pelos pontos médios (3).",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q071",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O triângulo F foi deslocado para F' seguindo qual vetor de translação (Δx, Δy)?",
+    "alternativas": [
+      "(−3, −2)",
+      "(+2, +3)",
+      "(+3, +2)",
+      "(+3, −2)"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Certo! Cada vértice avançou 3 em x e subiu 2 em y.",
+    "explicacao_erro": "Compare o vértice (0, 0) com (3, 2).",
+    "explicacao_alternativas": {
+      "B": "(+2, +3) não confere: inverteu Δx e Δy.",
+      "A": "(−3, −2) não confere: sinais invertidos.",
+      "D": "Subiu em y (+2), não desceu."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          6
+        ],
+        "y": [
+          -1,
+          5
+        ],
+        "poligonos": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "rotulo": "F"
+          },
+          {
+            "pontos": [
+              [
+                3,
+                2
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "rotulo": "F'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q072",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto <strong>P(−3, 2)</strong> é refletido sobre o eixo y e depois sobre o eixo x. Qual é a coordenada <strong>x</strong> final?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "-3",
+        "motivo": "A reflexão sobre o eixo y muda x de −3 para +3."
+      }
+    ],
+    "explicacao_acerto": "Exato! (−3, 2) → (3, 2) → (3, −2).",
+    "explicacao_erro": "A resposta correta é 3. (−3, 2) → (3, 2) → (3, −2).",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -4,
+          4
+        ],
+        "y": [
+          -3,
+          3
+        ],
+        "pontos": [
+          {
+            "x": -3,
+            "y": 2,
+            "rotulo": "P"
+          },
+          {
+            "x": 3,
+            "y": -2,
+            "rotulo": "P'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q073",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Refletir uma figura sobre o eixo x e depois sobre o eixo y equivale a uma:",
+    "alternativas": [
+      "ampliação de fator 2",
+      "translação horizontal",
+      "rotação de 90° na origem",
+      "rotação de 180° na origem"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Perfeito! (x, y) → (x, −y) → (−x, −y), que é rotação de 180°.",
+    "explicacao_erro": "A resposta correta é rotação de 180° na origem ((x, y) → (x, −y) → (−x, −y)).",
+    "explicacao_alternativas": {
+      "A": "Reflexões são isometrias e não alteram o tamanho da figura.",
+      "B": "Uma translação soma constantes às coordenadas sem inverter sinais.",
+      "C": "A rotação de 90° troca x e y de posição, o que não ocorre aqui."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -3,
+          3
+        ],
+        "y": [
+          -3,
+          3
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 1,
+            "rotulo": "A"
+          },
+          {
+            "x": -2,
+            "y": -1,
+            "rotulo": "A'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q074",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um retângulo tem área 10 cm² e sofre homotetia de fator <strong>k = 3</strong>, qual será sua nova área?",
+    "alternativas": [
+      "90 cm²",
+      "60 cm²",
+      "30 cm²",
+      "100 cm²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Muito bem! Nova área = 10 × 3² = 90 cm².",
+    "explicacao_erro": "A resposta correta é 90 cm² (Nova área = 10 × 3² = 90 cm²).",
+    "explicacao_alternativas": {
+      "C": "Multiplicou por 3 em vez de 3².",
+      "B": "60 cm² não confere: multiplicou por 6.",
+      "D": "100 cm² não confere: não é 10²."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 5,
+        "rotuloBase": "3b",
+        "rotuloAltura": "3h"
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q075",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O ponto <strong>A(4, 2)</strong> sofre uma homotetia de fator <strong>k = 0,5</strong> com centro na origem, seguida de translação <strong>(+3, +1)</strong>. Qual é a nova coordenada <strong>x</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Esqueceu de aplicar o fator 0,5 antes de somar 3."
+      }
+    ],
+    "explicacao_acerto": "Excelente! 0,5·4 = 2 → 2 + 3 = 5.",
+    "explicacao_erro": "Multiplique por 0,5 primeiro e depois some 3.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          4
+        ],
+        "pontos": [
+          {
+            "x": 4,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 5,
+            "y": 2,
+            "rotulo": "A'"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q076",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um polígono regular tem exatamente <strong>8 eixos de simetria</strong>. Qual é esse polígono?",
+    "alternativas": [
+      "Hexágono regular",
+      "Octógono regular",
+      "Heptágono regular",
+      "Eneágono regular"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Brilhante! O número de eixos de simetria de um polígono regular é igual ao número de lados.",
+    "explicacao_erro": "A resposta correta é Octógono regular (O número de eixos de simetria de um polígono regular é igual ao número de lados).",
+    "explicacao_alternativas": {
+      "A": "Hexágono regular não confere: hexágono tem 6.",
+      "C": "Heptágono regular não confere: heptágono tem 7.",
+      "D": "Eneágono regular não confere: eneágono tem 9."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q077",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo com área <strong>6</strong> tem seus vértices multiplicados por <strong>k = 2</strong> e depois transladados em <strong>(+5, +5)</strong>. Qual é a <strong>área final</strong>?",
+    "resposta": "24",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "A área multiplica por k² = 4, não por 2."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! A homotetia multiplica a área por 4 (24) e a translação não altera a área.",
+    "explicacao_erro": "Use k² = 4; translação não muda a área.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          6
+        ],
+        "poligonos": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "rotulo": "T"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q078",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a distância entre o ponto <strong>P(3, 4)</strong> e seu simétrico em relação à origem <strong>P'(−3, −4)</strong>?",
+    "alternativas": [
+      "5",
+      "7",
+      "10",
+      "14"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Excelente! Δx = 6 e Δy = 8 → d = √(36 + 64) = 10.",
+    "explicacao_erro": "Aplique Pitágoras ou dobre a distância até a origem (5 × 2 = 10).",
+    "explicacao_alternativas": {
+      "A": "5 é a distância até a origem.",
+      "B": "7 não confere: somou 3 + 4.",
+      "D": "14 não confere: somou Δx + Δy."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -4,
+          4
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "pontos": [
+          {
+            "x": 3,
+            "y": 4,
+            "rotulo": "P"
+          },
+          {
+            "x": -3,
+            "y": -4,
+            "rotulo": "P'"
+          }
+        ],
+        "segmentos": [
+          [
+            "P",
+            "P'"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q079",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o menor ângulo de rotação (em graus, > 0) que leva um <strong>pentágono regular</strong> exatamente sobre si mesmo?",
+    "resposta": "72",
+    "erros_previstos": [
+      {
+        "resposta": "108",
+        "motivo": "108° é o ângulo interno."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 360° ÷ 5 = 72°.",
+    "explicacao_erro": "A resposta correta é 72. 360° ÷ 5 = 72°.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.1_q080",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No plano cartesiano da figura, qual transformação geométrica leva o triângulo T₁ ao triângulo T₂?",
+    "imagem": {
+      "descricao": "Plano cartesiano com triângulo T1 no primeiro quadrante e T2 no segundo quadrante, simétricos em relação ao eixo y.",
+      "arquivo": "9G1.1_q080.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Reflexão em relação ao eixo y",
+      "Reflexão em relação ao eixo x",
+      "Translação para cima",
+      "Rotação de 180° em torno da origem"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A reflexão no eixo x levaria o triângulo para o 4º quadrante, com y negativo.",
+      "C": "Uma translação para cima manteria a figura no 1º quadrante.",
+      "D": "A rotação de 180° na origem levaria T₁ para o 3º quadrante."
+    },
+    "explicacao_acerto": "Correto! Cada ponto (x, y) de T₁ vira (−x, y) em T₂, o que caracteriza uma reflexão em relação ao eixo y.",
+    "explicacao_erro": "A resposta certa é Reflexão em relação ao eixo y. Apenas o sinal de x muda, espelhando o triângulo pelo eixo vertical.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q081",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No plano cartesiano da figura, o retângulo F₂ foi obtido a partir de F₁ por qual transformação centrada na origem?",
+    "imagem": {
+      "descricao": "Plano cartesiano com retângulo F1 no primeiro quadrante girado 90° no sentido anti-horário até F2 no segundo quadrante.",
+      "arquivo": "9G1.1_q081.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Reflexão em relação ao eixo x",
+      "Translação de 2 unidades para a esquerda",
+      "Rotação de 90° no sentido anti-horário",
+      "Rotação de 180°"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "A reflexão no eixo x colocaria F₂ no 4º quadrante.",
+      "B": "Uma translação manteria o lado maior na horizontal, mas em F₂ ele está na vertical.",
+      "D": "A rotação de 180° colocaria F₂ no 3º quadrante."
+    },
+    "explicacao_acerto": "Correto! O lado maior que era horizontal em F₁ ficou vertical em F₂, e cada ponto (x, y) virou (−y, x): rotação de 90° no sentido anti-horário.",
+    "explicacao_erro": "A resposta certa é Rotação de 90° no sentido anti-horário. A figura girou um quarto de volta do 1º para o 2º quadrante em torno de (0, 0).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q082",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observando o deslocamento do triângulo A para o triângulo B na figura, qual regra representa essa translação?",
+    "imagem": {
+      "descricao": "Plano cartesiano mostrando o triângulo A transladado 3 unidades para a direita e 1 unidade para cima até o triângulo B.",
+      "arquivo": "9G1.1_q082.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "(x + 1, y + 3)",
+      "(x − 3, y − 1)",
+      "(x + 3, y − 1)",
+      "(x + 3, y + 1)"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Inverteu os deslocamentos horizontal e vertical.",
+      "B": "Colocou os sinais negativos, indicando deslocamento para esquerda e para baixo.",
+      "C": "Trocou o sinal de y, indicando deslocamento para baixo em vez de para cima."
+    },
+    "explicacao_acerto": "Correto! O triângulo andou 3 unidades para a direita (+3 em x) e 1 unidade para cima (+1 em y): (x + 3, y + 1).",
+    "explicacao_erro": "A resposta certa é (x + 3, y + 1). Compare o vértice inferior esquerdo de A (0, 1) com o de B (3, 2): somou-se 3 em x e 1 em y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q083",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ponto P(1, 2) sofreu uma translação horizontal para a direita até o ponto Q(5, 2). De quantas unidades foi essa translação? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Plano cartesiano com o ponto P(1, 2) transladado horizontalmente para a direita até Q(5, 2).",
+      "arquivo": "9G1.1_q083.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "4",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Somou as coordenadas x (1 + 5) em vez de subtrair (5 − 1)."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Informou a coordenada x final em vez do deslocamento."
+      }
+    ],
+    "explicacao_acerto": "Correto! A coordenada x foi de 1 para 5: 5 − 1 = 4 unidades para a direita.",
+    "explicacao_erro": "Subtraia a posição inicial da final no eixo x: 5 − 1 = 4 unidades.",
+    "conta": "5 - 1",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q084",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a imagem do ponto (4, −2) após uma reflexão em relação ao eixo x?",
+    "alternativas": [
+      "(−4, −2)",
+      "(4, 2)",
+      "(−4, 2)",
+      "(−2, 4)"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Trocou o sinal de x (isso é reflexão no eixo y).",
+      "C": "Trocou os dois sinais (isso é rotação de 180° na origem).",
+      "D": "Trocou a ordem das coordenadas."
+    },
+    "explicacao_acerto": "Correto! Na reflexão em relação ao eixo x, mantemos x e trocamos o sinal de y: (4, −2) vira (4, 2).",
+    "explicacao_erro": "A resposta certa é (4, 2). Refletir no eixo x mantém a coordenada x e inverte apenas o sinal de y.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q085",
+    "habilidade": "9G1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na figura, o ponto M(2, 3) sofre primeiro uma reflexão no eixo y e, em seguida, uma translação de 4 unidades para baixo. Qual é a soma das coordenadas x + y do ponto final? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Plano cartesiano com o ponto M(2, 3) no primeiro quadrante.",
+      "arquivo": "9G1.1_q085.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "-3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Esqueceu de trocar o sinal de x na reflexão pelo eixo y: 2 + (−1) = 1."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Moveu para cima (+4) em vez de para baixo (−4)."
+      },
+      {
+        "resposta": "-2",
+        "motivo": "Informou apenas a coordenada x final (−2)."
+      }
+    ],
+    "explicacao_acerto": "Correto! Reflexão no eixo y: M(2, 3) → (−2, 3). Descendo 4 unidades: (−2, 3 − 4) = (−2, −1). Soma: −2 + (−1) = −3.",
+    "explicacao_erro": "Reflita no eixo y: (−2, 3). Depois subtraia 4 de y: (−2, −1). A soma é −2 + (−1) = −3.",
+    "conta": "(-2) + (3 - 4)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q086",
+    "habilidade": "9G1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Uma translação altera a posição de uma figura no plano cartesiano, mas mantém inalterados seu tamanho e sua forma.",
+    "correta": true,
+    "explicacao_acerto": "Correto! A translação apenas desloca a figura sem girar, espelhar ou mudar suas medidas.",
+    "explicacao_erro": "É verdadeiro. Translações são isometrias: preservam comprimentos, ângulos, forma e tamanho.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q087",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Aplicando a regra de translação (x − 2, y + 5) ao ponto (3, −1), qual ponto obtemos?",
+    "alternativas": [
+      "(1, 4)",
+      "(5, 4)",
+      "(1, −6)",
+      "(5, −6)"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Somou 2 em x em vez de subtrair 2.",
+      "C": "Subtraiu 5 em y em vez de somar 5.",
+      "D": "Trocou os sinais dos dois deslocamentos."
+    },
+    "explicacao_acerto": "Correto! Calculamos x = 3 − 2 = 1 e y = −1 + 5 = 4, obtendo (1, 4).",
+    "explicacao_erro": "A resposta certa é (1, 4). Substitua diretamente: 3 − 2 = 1 e −1 + 5 = 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q088",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Uma rotação de 180° em torno da origem (0, 0) leva o ponto (−3, 5) para qual quadrante?",
+    "alternativas": [
+      "1º quadrante",
+      "4º quadrante",
+      "2º quadrante",
+      "3º quadrante"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "No 1º quadrante, x e y seriam ambos positivos.",
+      "C": "O ponto (−3, 5) já está no 2º quadrante.",
+      "D": "No 3º quadrante, x e y seriam ambos negativos."
+    },
+    "explicacao_acerto": "Correto! A rotação de 180° troca os dois sinais: (−3, 5) vira (3, −5), que fica no 4º quadrante.",
+    "explicacao_erro": "A resposta certa é 4º quadrante. Girar 180° na origem transforma (x, y) em (−x, −y): (3, −5) está no 4º quadrante.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.1_q089",
+    "habilidade": "9G1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, qual transformação leva o ponto A(1, 2) ao ponto B(4, 2)?",
+    "imagem": {
+      "descricao": "Plano cartesiano com o ponto A(1, 2) deslocado 3 unidades para a direita até B(4, 2).",
+      "arquivo": "9G1.1_q089.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Translação de 3 unidades para a direita",
+      "Reflexão no eixo x",
+      "Reflexão no eixo y",
+      "Rotação de 180°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Reflexão no eixo x levaria A para (1, −2).",
+      "C": "Reflexão no eixo y levaria A para (−1, 2).",
+      "D": "Rotação de 180° levaria A para (−1, −2)."
+    },
+    "explicacao_acerto": "Correto! A coordenada x aumentou de 1 para 4 (+3) mantendo y = 2.",
+    "explicacao_erro": "A resposta certa é Translação de 3 unidades para a direita.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

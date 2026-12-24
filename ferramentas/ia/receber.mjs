@@ -1,6 +1,7 @@
 // Recebe a resposta de uma IA: extrai o JSON, completa os campos, confere e separa aceitas de recusadas.
 // Funções puras, sem gravar arquivo (a gravação está em receber-lote.mjs). Testes em ia.test.mjs.
 import { conferirQuestao } from '../conteudo/regras-questao.mjs';
+import { chaveQuestao } from '../conteudo/regras-imagem.mjs';
 import { conferirConjunto } from '../conteudo/regras-conjunto.mjs';
 import { avaliar, valorAlternativa } from '../calculo/racional.mjs';
 import { limparEnunciado } from '../calculo/auto.mjs';
@@ -53,22 +54,28 @@ export function conferirConta(q, conta) {
 
 // itens = lista crua (da IA, do gerador ou do professor). "fontePadrao" vale para o item que não traz "fonte" própria.
 // A "conta" fica na questão (o conferir-calculo lê; o publicar retira). Devolve { aceitas[], recusadas[{ pos, q, problemas }], avisos{id:[texto]}, avisosLote[] }.
-export function processarLote(itens, { habilidade, lote, data, idsExistentes, enunciadosExistentes, habilidades, fontePadrao }) {
-  const aceitas = [], recusadas = [], avisos = {}, vistos = new Set(enunciadosExistentes);
+// Imagens (Fase 6): o "codigo" que a IA põe em cada item sai da questão e vai para "codigos" {id: código}; "problemasPorPos" e "avisosPorPos"
+// ({ 1: [texto] }, posição na resposta) trazem o que já se sabe de fora (imagem que falta, código diferente do pedido).
+// "posAceitas" diz a posição de cada questão aceita na resposta (liga a imagem à questão).
+export function processarLote(itens, { habilidade, lote, data, idsExistentes, enunciadosExistentes, habilidades, fontePadrao, problemasPorPos = {}, avisosPorPos = {} }) {
+  const aceitas = [], recusadas = [], avisos = {}, vistos = new Set(enunciadosExistentes), codigos = {}, posAceitas = [];
   let n = proximoNumero(habilidade, idsExistentes);
   itens.forEach((bruto, i) => {
-    const { conta } = bruto ?? {};
-    const q = { id: `${habilidade}_q${String(n).padStart(3, '0')}`, habilidade, ...bruto, uso: 'pratica', ativa: true,
+    const { codigo, ...resto } = bruto ?? {};
+    const { conta } = resto;
+    const q = { id: `${habilidade}_q${String(n).padStart(3, '0')}`, habilidade, ...resto, uso: 'pratica', ativa: true,
       fonte: bruto?.fonte ?? fontePadrao ?? { tipo: 'ia' } };   // questão da IA não leva autoria (sem referência)
-    const problemas = conferirQuestao(q, { habilidades });
+    const problemas = [...conferirQuestao(q, { habilidades }), ...(problemasPorPos[i + 1] ?? [])];
     const c = conferirConta(q, conta);
     if (c?.problema) problemas.push(c.problema);
-    const chave = `${q.enunciado}|${JSON.stringify(q.figura ?? null)}`;
+    const chave = chaveQuestao(q);
     if (vistos.has(chave)) problemas.push('enunciado igual ao de outra questão (do banco ou deste lote)');
-    if (problemas.length) return recusadas.push({ pos: i + 1, q, problemas });
+    if (problemas.length) return recusadas.push({ pos: i + 1, q, problemas, codigo });
     vistos.add(chave); n += 1;
-    if (c?.aviso && q.fonte.tipo === 'ia') avisos[q.id] = [c.aviso];   // gerador e professor não precisam de conta (o conferir-calculo avisa depois)
-    aceitas.push(q);
+    const dela = [...(c?.aviso && q.fonte.tipo === 'ia' ? [c.aviso] : []), ...(avisosPorPos[i + 1] ?? [])];   // gerador e professor não precisam de conta (o conferir-calculo avisa depois)
+    if (dela.length) avisos[q.id] = dela;
+    if (codigo) codigos[q.id] = codigo;
+    aceitas.push(q); posAceitas.push(i + 1);
   });
-  return { aceitas, recusadas, avisos, avisosLote: conferirConjunto(aceitas) };
+  return { aceitas, recusadas, avisos, avisosLote: conferirConjunto(aceitas), codigos, posAceitas };
 }

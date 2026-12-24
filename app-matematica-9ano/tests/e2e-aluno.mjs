@@ -1,7 +1,7 @@
 // Teste de ponta a ponta do PWA do aluno: missão, desafio, exportação 2.0, streak, revisão e domínio.
 // Uso: cd app-matematica-9ano && python3 -m http.server 8080 &  node tests/e2e-aluno.mjs
 // Simula datas com page.clock.setFixedTime (sem esperar dias reais). 15/02/2027 é uma segunda-feira.
-import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+import { chromium, conferidor, novaPessoa, acionarStory } from './auxiliar-e2e.mjs';
 
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
@@ -27,13 +27,13 @@ ok(fila.length === 1 && fila[0].etapa === 1 && fila[0].proxima === '2027-02-16',
 // ---- Desafio diário
 await A.abrir('#/home');
 const xpAntes = (await A.ler('progresso', 'aluno')).xp_total;
-await page.click('[data-acao=desafio]'); await page.waitForTimeout(300);
+await acionarStory(page, 'desafio'); await page.waitForSelector('[data-formato]');
 const qd = await A.ler('questoes_hab', (await A.ler('config', 'sessao_atual')).value.corrente.questao_id);
 ok(qd.dificuldade === 'dificil', `desafio é questão difícil (${qd.dificuldade})`);
 await A.responder(true); await page.click('#proxima'); await page.waitForTimeout(500);
 ok((await A.ler('progresso', 'aluno')).xp_total - xpAntes >= 25, 'desafio certo rende 10 + 15 de XP');
 await A.abrir('#/home');
-ok(await page.locator('[data-acao=desafio]').count() === 0, 'o desafio não reaparece no mesmo dia');
+ok(await page.locator('[data-story=desafio]').count() === 0, 'o desafio não reaparece no mesmo dia');
 
 // ---- Exportação 2.0
 await A.abrir('#/perfil');

@@ -1,0 +1,30 @@
+[
+  {
+    "codigo": "9N1.8-L3-01",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "correta": "B",
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.8-L3-02",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.8-L3-03",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "A",
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.8-L3-04",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "C",
+    "imagem": false
+  }
+]

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tabela de preços de corrida: 2 km = R$ 13, 5 km = R$ 22, 8 km = R$ 31">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <rect x="40" y="58.0" width="320" height="46" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <rect x="40" y="104.0" width="320" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="40" y="150.0" width="320" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="40" y="196.0" width="320" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="200.0" y1="58.0" x2="200.0" y2="242.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="120.0" y="87.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">Distância (km)</text>
+  <text x="280.0" y="87.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">Preço (R$)</text>
+  <text x="120.0" y="133.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="normal" fill="#1a1f36">2</text>
+  <text x="280.0" y="133.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">13,00</text>
+  <text x="120.0" y="179.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="normal" fill="#1a1f36">5</text>
+  <text x="280.0" y="179.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">22,00</text>
+  <text x="120.0" y="225.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="normal" fill="#1a1f36">8</text>
+  <text x="280.0" y="225.0" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">31,00</text>
+</svg>

@@ -795,5 +795,1236 @@
     "explicacao_erro": "Descubra por quanto o 3 foi multiplicado para virar 12 (por 4) e multiplique o 2 pelo mesmo número: 2 × 4 = 8.",
     "uso": "pratica",
     "ativa": true
+  },
+  {
+    "id": "9N1.8_q072",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração abaixo é equivalente à parte pintada da barra mostrada na figura?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 4,
+        "pintadas": 2
+      }
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>10</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>2</span><span>6</span></span>",
+      "<span class=\"frac\"><span>4</span><span>6</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "<span class=\"frac\"><span>3</span><span>5</span></span> é maior que a metade.",
+      "C": "<span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>, menor que a metade.",
+      "D": "<span class=\"frac\"><span>4</span><span>6</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>, maior que a metade."
+    },
+    "explicacao_acerto": "Correto! A barra mostra <span class=\"frac\"><span>2</span><span>4</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>, equivalente a <span class=\"frac\"><span>5</span><span>10</span></span>.",
+    "explicacao_erro": "A figura representa metade (<span class=\"frac\"><span>2</span><span>4</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>). Entre as opções, apenas <span class=\"frac\"><span>5</span><span>10</span></span> vale metade.",
+    "conta": "2/4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q073",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma pizza foi dividida em 8 fatias iguais e a parte pintada foi servida. Qual fração equivalente representa essa quantidade?",
+    "figura": {
+      "molde": "fracao_pizza",
+      "dados": {
+        "partes": 8,
+        "pintadas": 2
+      }
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>2</span><span>6</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>1</span><span>2</span></span> equivaleria a 4 fatias de 8.",
+      "C": "Usou as 6 fatias restantes como denominador.",
+      "D": "<span class=\"frac\"><span>1</span><span>3</span></span> não tem o mesmo valor de <span class=\"frac\"><span>2</span><span>8</span></span>."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>8</span></span> simplificada por 2 é <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_erro": "São 2 fatias de 8 (<span class=\"frac\"><span>2</span><span>8</span></span>). Dividindo cima e baixo por 2: <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "conta": "2/8",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q074",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe a fração pintada na barra. Qual das opções apresenta uma fração equivalente a ela?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 6,
+        "pintadas": 4
+      }
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>5</span><span>6</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>4</span><span>8</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>, menor que <span class=\"frac\"><span>4</span><span>6</span></span>.",
+      "B": "<span class=\"frac\"><span>3</span><span>4</span></span> = 0,75, maior que <span class=\"frac\"><span>4</span><span>6</span></span>.",
+      "D": "<span class=\"frac\"><span>5</span><span>6</span></span> é maior que <span class=\"frac\"><span>4</span><span>6</span></span>."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>4</span><span>6</span></span> simplificada por 2 dá <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "A barra mostra <span class=\"frac\"><span>4</span><span>6</span></span>. Divida numerador e denominador por 2 para obter <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "conta": "4/6",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q075",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Se cada fatia pintada do círculo fosse dividida em 2 partes iguais, qual fração equivalente à figura seria obtida?",
+    "figura": {
+      "molde": "fracao_pizza",
+      "dados": {
+        "partes": 5,
+        "pintadas": 3
+      }
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>10</span></span>",
+      "<span class=\"frac\"><span>6</span><span>5</span></span>",
+      "<span class=\"frac\"><span>5</span><span>10</span></span>",
+      "<span class=\"frac\"><span>6</span><span>10</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Dobrou apenas o denominador.",
+      "B": "Dobrou apenas o numerador.",
+      "C": "Somou 2 ao numerador em vez de multiplicar por 2."
+    },
+    "explicacao_acerto": "Correto! Multiplicando numerador e denominador por 2: <span class=\"frac\"><span>3</span><span>5</span></span> = <span class=\"frac\"><span>6</span><span>10</span></span>.",
+    "explicacao_erro": "Ao dividir cada parte em 2, tanto o total (5 → 10) quanto as pintadas (3 → 6) dobram: <span class=\"frac\"><span>6</span><span>10</span></span>.",
+    "conta": "3/5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q076",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o ponto A marca a metade entre 0 e 1. Qual fração equivalente também ocupa exatamente o ponto A?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 1,
+        "passo": 1,
+        "subdivisoes": 3,
+        "pontos": [
+          {
+            "valor": 0.5,
+            "rotulo": "A"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>8</span></span>",
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>5</span><span>8</span></span>",
+      "<span class=\"frac\"><span>2</span><span>6</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "<span class=\"frac\"><span>3</span><span>8</span></span> fica à esquerda da metade.",
+      "C": "<span class=\"frac\"><span>5</span><span>8</span></span> fica à direita da metade.",
+      "D": "<span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>, menor que metade."
+    },
+    "explicacao_acerto": "Correto! O ponto A vale <span class=\"frac\"><span>1</span><span>2</span></span> = <span class=\"frac\"><span>2</span><span>4</span></span> = <span class=\"frac\"><span>4</span><span>8</span></span>.",
+    "explicacao_erro": "A está exatamente no meio (<span class=\"frac\"><span>1</span><span>2</span></span>). Em oitavos, metade de 8 é 4: <span class=\"frac\"><span>4</span><span>8</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q077",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na malha (4 × 3), a parte A representa a área de um canteiro. Qual fração equivalente representa essa região em relação à malha toda?",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 4,
+        "linhas": 3,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "rotulo": "A"
+          }
+        ]
+      }
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "A malha tem 3 linhas, não 4.",
+      "C": "<span class=\"frac\"><span>2</span><span>3</span></span> é a parte não pintada.",
+      "D": "Não corresponde à área 4 de 12."
+    },
+    "explicacao_acerto": "Correto! São 4 quadradinhos de 12: <span class=\"frac\"><span>4</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "explicacao_erro": "Total: 12 quadradinhos; canteiro A: 4 → <span class=\"frac\"><span>4</span><span>12</span></span>, simplificada por 4 dá <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "conta": "4/12",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q078",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a fração de um muro pintada por quatro equipes. Quais duas equipes pintaram exatamente a mesma parte do muro?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fração pintada do muro",
+        "cabecalho": [
+          "Equipe",
+          "Fração"
+        ],
+        "linhas": [
+          [
+            "Azul",
+            "2/6"
+          ],
+          [
+            "Verde",
+            "3/5"
+          ],
+          [
+            "Ouro",
+            "1/3"
+          ],
+          [
+            "Prata",
+            "2/5"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "Azul e Verde",
+      "Verde e Prata",
+      "Azul e Ouro",
+      "Ouro e Prata"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>, diferente de <span class=\"frac\"><span>3</span><span>5</span></span>.",
+      "B": "<span class=\"frac\"><span>3</span><span>5</span></span> é maior que <span class=\"frac\"><span>2</span><span>5</span></span>.",
+      "D": "<span class=\"frac\"><span>1</span><span>3</span></span> não é equivalente a <span class=\"frac\"><span>2</span><span>5</span></span>."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>6</span></span> simplificada por 2 resulta em <span class=\"frac\"><span>1</span><span>3</span></span> (Azul e Ouro).",
+    "explicacao_erro": "Simplifique <span class=\"frac\"><span>2</span><span>6</span></span> por 2: obtém-se <span class=\"frac\"><span>1</span><span>3</span></span>, igual à equipe Ouro.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q079",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração com denominador 12 é equivalente à parte pintada da barra na figura?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 4,
+        "pintadas": 3
+      }
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>6</span><span>12</span></span>",
+      "<span class=\"frac\"><span>8</span><span>12</span></span>",
+      "<span class=\"frac\"><span>3</span><span>12</span></span>",
+      "<span class=\"frac\"><span>9</span><span>12</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>6</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>, menor que <span class=\"frac\"><span>3</span><span>4</span></span>.",
+      "B": "<span class=\"frac\"><span>8</span><span>12</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "C": "Manteve o numerador 3 em vez de multiplicar por 3."
+    },
+    "explicacao_acerto": "Correto! Multiplicando <span class=\"frac\"><span>3</span><span>4</span></span> por 3 em cima e embaixo: <span class=\"frac\"><span>9</span><span>12</span></span>.",
+    "explicacao_erro": "De 4 para 12 multiplicou por 3; faça o mesmo com 3: 3 × 3 = 9 → <span class=\"frac\"><span>9</span><span>12</span></span>.",
+    "conta": "3/4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q080",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva a fração irredutível equivalente à parte pintada da figura.",
+    "figura": {
+      "molde": "fracao_pizza",
+      "dados": {
+        "partes": 10,
+        "pintadas": 6
+      }
+    },
+    "resposta": "3/5",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "2/5",
+        "motivo": "Representou a parte não pintada."
+      }
+    ],
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>6</span><span>10</span></span> simplificada por 2 resulta em <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "explicacao_erro": "Conte 6 de 10 (<span class=\"frac\"><span>6</span><span>10</span></span>) e simplifique por 2: <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "conta": "6/10",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q081",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva a fração irredutível equivalente à parte pintada da barra.",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 12,
+        "pintadas": 8
+      }
+    },
+    "resposta": "2/3",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "1/3",
+        "motivo": "Representou a parte em branco."
+      }
+    ],
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>8</span><span>12</span></span> simplificada por 4 é <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "Divida 8 e 12 pelo máximo divisor comum (4): <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "conta": "8/12",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q082",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "No gráfico de setores de uma turma de 18 alunos, escreva como fração irredutível a parte que escolheu Música.",
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Oficina escolhida",
+        "mostrarPercentual": false,
+        "fatias": [
+          {
+            "rotulo": "Música",
+            "valor": 6
+          },
+          {
+            "rotulo": "Teatro",
+            "valor": 9
+          },
+          {
+            "rotulo": "Dança",
+            "valor": 3
+          }
+        ]
+      }
+    },
+    "resposta": "1/3",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "1/2",
+        "motivo": "Escreveu a fração de Teatro."
+      }
+    ],
+    "explicacao_acerto": "Correto! 6 de 18 = <span class=\"frac\"><span>6</span><span>18</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "explicacao_erro": "Total = 18; Música = 6 → <span class=\"frac\"><span>6</span><span>18</span></span>, simplificada por 6 dá <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "conta": "6/18",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q083",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra pares de frações equivalentes. Qual número substitui o '?' na última linha? Escreva apenas o número.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Frações equivalentes",
+        "cabecalho": [
+          "Base",
+          "Equivalente"
+        ],
+        "linhas": [
+          [
+            "1/3",
+            "2/6"
+          ],
+          [
+            "1/3",
+            "3/9"
+          ],
+          [
+            "1/3",
+            "?/15"
+          ]
+        ]
+      }
+    },
+    "resposta": "5",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "13",
+        "motivo": "Somou 12 ao denominador e ao numerador."
+      },
+      {
+        "resposta": "3",
+        "motivo": "Manteve o numerador de outra linha."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 × 5 = 15, então 1 × 5 = 5.",
+    "explicacao_erro": "Como o denominador 3 foi multiplicado por 5 para virar 15, multiplique o numerador por 5: 1 × 5 = 5.",
+    "conta": "15/3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q084",
+    "habilidade": "9N1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A fração pintada na figura é equivalente a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "figura": {
+      "molde": "fracao_pizza",
+      "dados": {
+        "partes": 8,
+        "pintadas": 4
+      }
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>4</span><span>8</span></span> simplificada por 4 equivale exatamente a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "É verdadeiro. 4 de 8 fatias correspondem exatamente à metade (<span class=\"frac\"><span>1</span><span>2</span></span>).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q085",
+    "habilidade": "9N1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A fração pintada na barra é equivalente a <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 9,
+        "pintadas": 5
+      }
+    },
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! A figura mostra <span class=\"frac\"><span>5</span><span>9</span></span>, enquanto <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>6</span><span>9</span></span>.",
+    "explicacao_erro": "É falso. Para equivaler a <span class=\"frac\"><span>2</span><span>3</span></span>, a barra de 9 partes precisaria ter 6 pintadas (<span class=\"frac\"><span>6</span><span>9</span></span>).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q086",
+    "habilidade": "9N1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o ponto B corresponde tanto a <span class=\"frac\"><span>3</span><span>4</span></span> quanto a <span class=\"frac\"><span>6</span><span>8</span></span>.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 1,
+        "passo": 1,
+        "subdivisoes": 3,
+        "pontos": [
+          {
+            "valor": 0.75,
+            "rotulo": "B"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3</span><span>4</span></span> e <span class=\"frac\"><span>6</span><span>8</span></span> são frações equivalentes (ambas valem 0,75).",
+    "explicacao_erro": "É verdadeiro. Multiplicando <span class=\"frac\"><span>3</span><span>4</span></span> por 2 em cima e embaixo, obtemos <span class=\"frac\"><span>6</span><span>8</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q087",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na malha (6 × 4), o retângulo P está destacado. Se redesenharmos um jardim mantendo a mesma fração de área ocupada em uma malha de 100 quadradinhos, quantos quadradinhos ficarão ocupados?",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "rotulo": "P"
+          }
+        ]
+      }
+    },
+    "alternativas": [
+      "25",
+      "24",
+      "30",
+      "50"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Confundiu o total da malha (24) com a área ocupada.",
+      "C": "Estimou sem calcular a fração equivalente.",
+      "D": "50 equivaleria à metade da malha, mas P é um quarto."
+    },
+    "explicacao_acerto": "Correto! P ocupa 6 de 24 = <span class=\"frac\"><span>1</span><span>4</span></span>, que em 100 equivale a <span class=\"frac\"><span>25</span><span>100</span></span> (25 quadradinhos).",
+    "explicacao_erro": "Área P = 3×2 = 6; malha = 24 → <span class=\"frac\"><span>6</span><span>24</span></span> = <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>25</span><span>100</span></span>.",
+    "conta": "(6/24) * 100",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q088",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra frações de concentração de tinta. Apenas UMA linha NÃO é equivalente às outras três. Qual é?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Misturas de tinta",
+        "cabecalho": [
+          "Mistura",
+          "Fração"
+        ],
+        "linhas": [
+          [
+            "M1",
+            "6/9"
+          ],
+          [
+            "M2",
+            "10/15"
+          ],
+          [
+            "M3",
+            "14/20"
+          ],
+          [
+            "M4",
+            "16/24"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "M1",
+      "M2",
+      "M3",
+      "M4"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>6</span><span>9</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "B": "<span class=\"frac\"><span>10</span><span>15</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "D": "<span class=\"frac\"><span>16</span><span>24</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>."
+    },
+    "explicacao_acerto": "Correto! M3 = <span class=\"frac\"><span>14</span><span>20</span></span> = <span class=\"frac\"><span>7</span><span>10</span></span>, diferente de <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "explicacao_erro": "Simplifique cada fração: M1, M2 e M4 dão <span class=\"frac\"><span>2</span><span>3</span></span>; apenas M3 dá <span class=\"frac\"><span>7</span><span>10</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q089",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o intervalo entre 0 e 1 está dividido em 5 partes iguais. Uma fração equivalente ao ponto C tem denominador 35. Qual é o numerador dessa fração?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 1,
+        "passo": 1,
+        "subdivisoes": 4,
+        "pontos": [
+          {
+            "valor": 0.6,
+            "rotulo": "C"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "resposta": "21",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "Usou o ponto 2/5 em vez de 3/5."
+      },
+      {
+        "resposta": "28",
+        "motivo": "Usou o ponto 4/5 em vez de 3/5."
+      }
+    ],
+    "explicacao_acerto": "Correto! C vale <span class=\"frac\"><span>3</span><span>5</span></span>. Como 5 × 7 = 35, 3 × 7 = 21.",
+    "explicacao_erro": "C está na 3ª marca de 5 (<span class=\"frac\"><span>3</span><span>5</span></span>). Multiplique por 7: <span class=\"frac\"><span>21</span><span>35</span></span> → numerador 21.",
+    "conta": "(3/5) * 35",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q090",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Um painel decorativo é formado por quadrados iguais, como mostra a figura. Se outro painel de mesmo tamanho for dividido em 12 partes iguais, quantas partes precisam ser pintadas para representar a mesma fração?",
+    "imagem": {
+      "descricao": "Painel retangular formado por 18 quadrados iguais em 3 linhas e 6 colunas, com 6 quadrados pintados e hachurados.",
+      "arquivo": "9N1.8_q090.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O aluno considerou a parte pintada como um quarto do painel, mas 6 de 18 equivale a um terço.",
+      "C": "Manteve o mesmo número de partes pintadas (6) sem ajustar para o novo total de 12 partes.",
+      "D": "Multiplicou indevidamente o valor correto por 2."
+    },
+    "explicacao_acerto": "Correto! A figura mostra <span class=\"frac\"><span>6</span><span>18</span></span> = <span class=\"frac\"><span>1</span><span>3</span></span>. Em 12 partes iguais, <span class=\"frac\"><span>1</span><span>3</span></span> corresponde a <span class=\"frac\"><span>4</span><span>12</span></span>, ou seja, 4 partes.",
+    "explicacao_erro": "A resposta certa é 4. A parte pintada é <span class=\"frac\"><span>6</span><span>18</span></span>, que simplifica para <span class=\"frac\"><span>1</span><span>3</span></span>; multiplicando cima e baixo por 4 obtemos <span class=\"frac\"><span>4</span><span>12</span></span>.",
+    "conta": "6/18 × 12",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q091",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Uma barra de progresso foi dividida em partes iguais, como mostra a figura. Escreva, na forma de fração irredutível, a parte que ainda falta completar.",
+    "imagem": {
+      "descricao": "Barra horizontal de progresso dividida em 10 partes iguais, com 8 partes preenchidas e hachuradas e 2 partes em branco.",
+      "arquivo": "9N1.8_q091.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "1/5",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "4/5",
+        "motivo": "Informou a parte já preenchida (8 de 10) em vez da parte que ainda falta."
+      },
+      {
+        "resposta": "1/4",
+        "motivo": "Dividiu as 2 partes em branco pelas 8 preenchidas em vez do total de 10 partes."
+      },
+      {
+        "resposta": "2/5",
+        "motivo": "Dividiu apenas o denominador por 2 sem simplificar o numerador."
+      }
+    ],
+    "explicacao_acerto": "Correto! Faltam 2 de 10 partes (<span class=\"frac\"><span>2</span><span>10</span></span>). Dividindo numerador e denominador por 2, obtemos <span class=\"frac\"><span>1</span><span>5</span></span>.",
+    "explicacao_erro": "Há 2 partes em branco em um total de 10: <span class=\"frac\"><span>2</span><span>10</span></span>. Simplificando por 2, chegamos a <span class=\"frac\"><span>1</span><span>5</span></span>.",
+    "conta": "(10 - 8)/10",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q092",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a fração equivalente a <span class=\"frac\"><span>5</span><span>6</span></span> cujo denominador é igual a 42?",
+    "alternativas": [
+      "<span class=\"frac\"><span>35</span><span>42</span></span>",
+      "<span class=\"frac\"><span>41</span><span>42</span></span>",
+      "<span class=\"frac\"><span>30</span><span>42</span></span>",
+      "<span class=\"frac\"><span>5</span><span>42</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Somou 36 ao numerador e ao denominador em vez de multiplicar ambos por 7.",
+      "C": "Multiplicou o numerador por 6 em vez de 7.",
+      "D": "Trocou apenas o denominador sem multiplicar o numerador."
+    },
+    "explicacao_acerto": "Correto! Como 6 × 7 = 42, multiplicamos o numerador também por 7: 5 × 7 = 35, obtendo <span class=\"frac\"><span>35</span><span>42</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>35</span><span>42</span></span>. Como 42 ÷ 6 = 7, multiplique numerador e denominador por 7.",
+    "conta": "(5 × 7)/(6 × 7)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q093",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Em um sorteio escolar, cada turma vendeu parte de um bloco de rifas. A turma A vendeu <span class=\"frac\"><span>9</span><span>12</span></span> do bloco, a turma B vendeu <span class=\"frac\"><span>15</span><span>20</span></span>, a turma C vendeu <span class=\"frac\"><span>10</span><span>15</span></span> e a turma D vendeu <span class=\"frac\"><span>12</span><span>16</span></span>. Qual turma vendeu uma fração DIFERENTE das outras três?",
+    "alternativas": [
+      "Turma A",
+      "Turma B",
+      "Turma C",
+      "Turma D"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Simplificando <span class=\"frac\"><span>9</span><span>12</span></span> por 3, obtemos <span class=\"frac\"><span>3</span><span>4</span></span>, igual às turmas B e D.",
+      "B": "Simplificando <span class=\"frac\"><span>15</span><span>20</span></span> por 5, obtemos <span class=\"frac\"><span>3</span><span>4</span></span>, igual às turmas A e D.",
+      "D": "Simplificando <span class=\"frac\"><span>12</span><span>16</span></span> por 4, obtemos <span class=\"frac\"><span>3</span><span>4</span></span>, igual às turmas A e B."
+    },
+    "explicacao_acerto": "Correto! A turma C vendeu <span class=\"frac\"><span>10</span><span>15</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span>, enquanto as outras três venderam <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é Turma C. Ao simplificar cada fração, A, B e D resultam em <span class=\"frac\"><span>3</span><span>4</span></span>, e apenas C resulta em <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q094",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva na forma de fração irredutível a parte pintada da barra mostrada na figura.",
+    "imagem": {
+      "descricao": "Barra dividida em 8 partes iguais com 6 partes pintadas e hachuradas.",
+      "arquivo": "9N1.8_q094.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "3/4",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "1/4",
+        "motivo": "Informou a parte em branco em vez da parte pintada."
+      },
+      {
+        "resposta": "3/8",
+        "motivo": "Dividiu apenas o numerador por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>6</span><span>8</span></span> simplificada por 2 resulta em <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "Há 6 de 8 partes pintadas (<span class=\"frac\"><span>6</span><span>8</span></span>); dividindo cima e baixo por 2, temos <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "conta": "6/8",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q095",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração abaixo é equivalente à parte pintada da malha da figura?",
+    "imagem": {
+      "descricao": "Malha de 4 colunas por 3 linhas (12 quadrados) com 4 quadrados pintados.",
+      "arquivo": "9N1.8_q095.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Confundiu 4 partes pintadas com 1 quarto do total.",
+      "B": "<span class=\"frac\"><span>2</span><span>3</span></span> é a parte em branco, não a pintada.",
+      "C": "Metade de 12 seriam 6 partes, não 4."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>4</span><span>12</span></span> simplificada por 4 equivale a <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>3</span></span>. Há 4 de 12 partes pintadas: 4 ÷ 4 = 1 e 12 ÷ 4 = 3.",
+    "conta": "4/12",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q096",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva a fração irredutível equivalente à parte pintada do círculo na figura.",
+    "imagem": {
+      "descricao": "Círculo dividido em 6 fatias iguais com 4 fatias pintadas.",
+      "arquivo": "9N1.8_q096.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "2/3",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "1/3",
+        "motivo": "Informou a parte não pintada."
+      },
+      {
+        "resposta": "3/2",
+        "motivo": "Inverteu numerador e denominador."
+      }
+    ],
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>4</span><span>6</span></span> = <span class=\"frac\"><span>2</span><span>3</span></span> após dividir cima e baixo por 2.",
+    "explicacao_erro": "Há 4 fatias pintadas de 6 (<span class=\"frac\"><span>4</span><span>6</span></span>). Simplificando por 2: <span class=\"frac\"><span>2</span><span>3</span></span>.",
+    "conta": "4/6",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q097",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra frações equivalentes em três linhas. Qual número substitui o '?' na última linha?",
+    "imagem": {
+      "descricao": "Tabela de frações equivalentes: 2/5, 6/15 e 10/?.",
+      "arquivo": "9N1.8_q097.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "20",
+      "25",
+      "15",
+      "30"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Multiplicou 5 por 4 em vez de 5.",
+      "C": "Manteve o denominador da linha anterior.",
+      "D": "Multiplicou 5 por 6 em vez de 5."
+    },
+    "explicacao_acerto": "Correto! De 2 para 10 multiplicamos por 5; logo, 5 × 5 = 25.",
+    "explicacao_erro": "A resposta certa é 25. Como 10 ÷ 2 = 5, multiplique o denominador 5 por 5.",
+    "conta": "5 × 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q098",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica da figura, o trecho entre 0 e 1 está dividido em 6 partes iguais. Qual fração equivalente corresponde ao ponto P?",
+    "imagem": {
+      "descricao": "Reta numérica entre 0 e 1 dividida em 6 partes iguais com o ponto P na terceira marca.",
+      "arquivo": "9N1.8_q098.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>3</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>6</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "P está na 3ª marca de 6, não na 2ª.",
+      "B": "<span class=\"frac\"><span>2</span><span>3</span></span> ficaria na 4ª marca.",
+      "D": "<span class=\"frac\"><span>1</span><span>6</span></span> fica na 1ª marca."
+    },
+    "explicacao_acerto": "Correto! P está em <span class=\"frac\"><span>3</span><span>6</span></span>, que é equivalente a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>2</span></span>. Três partes de seis equivalem à metade.",
+    "conta": "3/6",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q099",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração com denominador 10 é equivalente à parte pintada da barra da figura?",
+    "imagem": {
+      "descricao": "Barra dividida em 5 partes iguais com 2 partes pintadas e hachuradas.",
+      "arquivo": "9N1.8_q099.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>4</span><span>10</span></span>",
+      "<span class=\"frac\"><span>2</span><span>10</span></span>",
+      "<span class=\"frac\"><span>6</span><span>10</span></span>",
+      "<span class=\"frac\"><span>5</span><span>10</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Dobrou apenas o denominador sem dobrar o numerador.",
+      "C": "<span class=\"frac\"><span>6</span><span>10</span></span> representa a parte em branco (<span class=\"frac\"><span>3</span><span>5</span></span>).",
+      "D": "<span class=\"frac\"><span>5</span><span>10</span></span> equivale à metade da barra."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>5</span></span> multiplicada por 2 em cima e embaixo resulta em <span class=\"frac\"><span>4</span><span>10</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>4</span><span>10</span></span>. Dobre numerador e denominador de <span class=\"frac\"><span>2</span><span>5</span></span>.",
+    "conta": "2/5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q100",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Observe a fração pintada no círculo da figura. Qual fração equivalente tem denominador 12?",
+    "imagem": {
+      "descricao": "Círculo dividido em 4 fatias iguais com 3 fatias pintadas.",
+      "arquivo": "9N1.8_q100.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>12</span></span>",
+      "<span class=\"frac\"><span>6</span><span>12</span></span>",
+      "<span class=\"frac\"><span>9</span><span>12</span></span>",
+      "<span class=\"frac\"><span>8</span><span>12</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Multiplicou apenas o denominador por 3.",
+      "B": "<span class=\"frac\"><span>6</span><span>12</span></span> equivale à metade do círculo.",
+      "D": "<span class=\"frac\"><span>8</span><span>12</span></span> equivale a <span class=\"frac\"><span>2</span><span>3</span></span>."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span> (multiplicando cima e baixo por 3).",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>9</span><span>12</span></span>. Como 12 ÷ 4 = 3, multiplique 3 × 3 = 9.",
+    "conta": "3/4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q101",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela lista quatro frações de uma receita. Apenas UMA linha NÃO é equivalente às outras três. Qual é?",
+    "imagem": {
+      "descricao": "Tabela com quatro linhas: A = 2/3, B = 6/9, C = 8/12 e D = 10/18.",
+      "arquivo": "9N1.8_q101.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Linha D",
+      "Linha A",
+      "Linha B",
+      "Linha C"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "<span class=\"frac\"><span>6</span><span>9</span></span> simplifica para <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "C": "<span class=\"frac\"><span>8</span><span>12</span></span> simplifica para <span class=\"frac\"><span>2</span><span>3</span></span>.",
+      "D": "<span class=\"frac\"><span>2</span><span>3</span></span> é a própria fração base das linhas B e C."
+    },
+    "explicacao_acerto": "Correto! A, B e C equivalem a <span class=\"frac\"><span>2</span><span>3</span></span>, enquanto D (<span class=\"frac\"><span>10</span><span>18</span></span>) simplifica para <span class=\"frac\"><span>5</span><span>9</span></span>.",
+    "explicacao_erro": "A resposta certa é Linha D. Simplificando todas: A = B = C = <span class=\"frac\"><span>2</span><span>3</span></span>, e D = <span class=\"frac\"><span>5</span><span>9</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q102",
+    "habilidade": "9N1.8",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva na forma de fração irredutível a parte pintada da malha da figura.",
+    "imagem": {
+      "descricao": "Malha de 5 colunas por 2 linhas (10 quadrados) com 5 quadrados pintados.",
+      "arquivo": "9N1.8_q102.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "1/2",
+    "forma": "fracao_irredutivel",
+    "erros_previstos": [
+      {
+        "resposta": "5/2",
+        "motivo": "Inverteu as partes pintadas pelas não pintadas."
+      }
+    ],
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>5</span><span>10</span></span> simplifica por 5 para <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "Há 5 de 10 quadrados pintados (<span class=\"frac\"><span>5</span><span>10</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>).",
+    "conta": "5/10",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q103",
+    "habilidade": "9N1.8",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A parte pintada na barra da figura é equivalente à fração <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "imagem": {
+      "descricao": "Barra dividida em 10 partes iguais com 6 partes pintadas e hachuradas.",
+      "arquivo": "9N1.8_q103.svg",
+      "fonte": "gemini"
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! A barra mostra <span class=\"frac\"><span>6</span><span>10</span></span>, que dividida por 2 em cima e embaixo resulta em <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "explicacao_erro": "É verdadeiro. 6 de 10 partes equivalem a <span class=\"frac\"><span>3</span><span>5</span></span>.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q104",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica entre 0 e 1 dividida em 8 partes iguais, qual fração equivalente corresponde ao ponto Q?",
+    "imagem": {
+      "descricao": "Reta numérica entre 0 e 1 dividida em 8 partes iguais com o ponto Q na sexta marca.",
+      "arquivo": "9N1.8_q104.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>5</span><span>8</span></span>",
+      "<span class=\"frac\"><span>7</span><span>8</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>2</span><span>4</span></span> ficaria na 4ª marca (metade).",
+      "C": "Q está na 6ª marca, não na 5ª.",
+      "D": "Q está antes da 7ª marca."
+    },
+    "explicacao_acerto": "Correto! Q está em <span class=\"frac\"><span>6</span><span>8</span></span>, que simplificado por 2 é <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. Seis oitavos equivalem a três quartos.",
+    "conta": "6/8",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.8_q105",
+    "habilidade": "9N1.8",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual fração abaixo é equivalente à parte pintada da barra mostrada na figura?",
+    "imagem": {
+      "descricao": "Barra dividida em 6 partes iguais com 2 partes pintadas e hachuradas.",
+      "arquivo": "9N1.8_q105.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>6</span></span>",
+      "<span class=\"frac\"><span>1</span><span>3</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>1</span><span>2</span></span> corresponderia a 3 partes pintadas.",
+      "B": "<span class=\"frac\"><span>2</span><span>3</span></span> corresponde à parte em branco.",
+      "C": "<span class=\"frac\"><span>3</span><span>6</span></span> corresponde a 3 partes pintadas."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>6</span></span> simplifica por 2 para <span class=\"frac\"><span>1</span><span>3</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>3</span></span>. Divida numerador e denominador de <span class=\"frac\"><span>2</span><span>6</span></span> por 2.",
+    "conta": "2/6",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

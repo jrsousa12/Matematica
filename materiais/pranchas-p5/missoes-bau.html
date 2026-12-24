@@ -1,0 +1,389 @@
+<title>Prévia P5d missões e baú</title>
+<meta name="claude:search" content="Prévia de tela de um aplicativo escolar de matemática: cartão de missões do dia na tela inicial, folha com três missões e barrinhas de progresso, e um baú que abre ao tocar e mostra o prêmio com um astronauta comemorando. Telas de celular em céu noturno estrelado, com botões amarelos e decisões para o professor marcar.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ceu1:#0b1240;--ceu2:#1b1160;--ceu3:#341470;--txt:#fff;--suave:#c9d2ff;--destaque:#5ef0ff;--vidro:rgba(255,255,255,.08);--vidro-b:rgba(160,185,255,.4);
+--folha:#f7f9ff;--sup:#fff;--sup2:#eef3ff;--tinta:#1a1f36;--tinta-s:#5a6390;--cont:#0a0e33;--ouro:#ffd23f;--verde:#2fbf71;--verde-f:#1a7f42;--coral:#ff7a6b;--xp:#6a3fe0;
+--bot:linear-gradient(180deg,#ffe45c,#ffb800);--madeira:#b8642a;--madeira-e:#7a3b12;--metal:#ffd23f;--metal-e:#c98a00}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(var(--ceu1),var(--ceu2) 60%,var(--ceu3));color:var(--txt);font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.tt{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.08;margin:0}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1300px;margin:auto}
+header h1{font-size:clamp(30px,5vw,46px)}
+header p{color:var(--suave);max-width:68ch;margin:.6em 0 0}
+.telas{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;margin-top:28px}
+.cel{width:340px;max-width:100%;display:flex;flex-direction:column;gap:10px}
+.cel>b{font-family:"Baloo 2";font-size:20px}
+.cel>span{color:var(--suave);font-size:14px;min-height:42px}
+.tela{position:relative;height:640px;border-radius:34px;border:3px solid var(--cont);overflow:hidden;background:linear-gradient(var(--ceu1),var(--ceu2) 70%,var(--ceu3));box-shadow:0 14px 32px #0008}
+.estr{position:absolute;inset:0;pointer-events:none}
+.estr i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.7;animation:pisca 3s ease-in-out infinite}
+@keyframes pisca{50%{opacity:.15}}
+.topo{display:flex;justify-content:space-between;align-items:center;padding:14px 16px 6px;font-weight:700;position:relative}
+.topo span{display:flex;align-items:center;gap:5px}
+.ic{width:20px;height:20px;flex:none}
+.faixa{margin:8px 14px;padding:10px 14px;border-radius:16px;background:var(--verde);box-shadow:0 5px 0 var(--verde-f);position:relative}
+.faixa small{display:block;font-size:11px;font-weight:700;opacity:.9}.faixa b{font-family:"Baloo 2";font-size:17px}
+.missao-c{all:unset;cursor:pointer;margin:12px 14px 4px;padding:9px 12px;border-radius:14px;background:var(--vidro);border:1.5px solid var(--vidro-b);display:flex;align-items:center;gap:10px;position:relative;width:calc(100% - 28px);box-sizing:border-box}
+.missao-c:focus-visible{outline:3px solid var(--destaque);outline-offset:2px}
+.missao-c .txt{flex:1;font-size:14px;font-weight:600}
+.missao-c .txt small{display:block;color:var(--suave);font-weight:400;font-size:12px}
+.pontos{display:flex;gap:4px}.pontos i{width:10px;height:10px;border-radius:50%;border:2px solid var(--suave)}.pontos i.ok{background:var(--ouro);border-color:var(--ouro)}
+.mini-bau{width:34px;height:30px;flex:none}
+.trilha{position:relative;height:330px;margin-top:6px}
+.no{position:absolute;width:56px;height:50px;border-radius:50%;display:grid;place-items:center;left:50%}
+.no.f{background:var(--ouro);box-shadow:0 6px 0 var(--metal-e)}.no.a{background:var(--verde);box-shadow:0 6px 0 var(--verde-f);outline:5px solid #2fbf7144;outline-offset:5px;width:64px;height:58px}
+.no.t{background:#4a4a7a;box-shadow:0 6px 0 #2f2f58}
+.no svg{width:24px;height:24px;stroke:#fff;stroke-width:3.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.no.t svg{stroke:#9a9ad0}
+.barra{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-around;padding:10px 0 14px;background:rgba(8,10,40,.94);font-size:11px;color:#9aa6d9}
+.barra .on{color:#ffd23f;font-weight:700}
+/* folha */
+.vela{position:absolute;inset:0;background:#05082288}
+.folha{position:absolute;left:0;right:0;bottom:0;background:var(--folha);color:var(--tinta);border-radius:24px 24px 0 0;padding:10px 18px 22px}
+.alca{width:44px;height:5px;border-radius:3px;background:#c8cee6;margin:0 auto 12px}
+.folha h3{font-size:22px}.folha .sub{color:var(--tinta-s);font-size:13px;margin:2px 0 12px}
+.lin{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:14px;background:var(--sup);box-shadow:0 2px 4px #0a0e330f,0 8px 18px #0a0e331a;margin-bottom:10px}
+.lin .ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none}
+.lin .ico svg{width:22px;height:22px;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.lin .c{flex:1}.lin b{font-size:15px;display:block}
+.trk{height:9px;border-radius:5px;background:var(--sup2);margin-top:6px;overflow:hidden}.trk i{display:block;height:100%;border-radius:5px;background:var(--xp)}
+.lin .n{font-size:13px;font-weight:700;color:var(--tinta-s);white-space:nowrap}
+.lin.ok .trk i{background:var(--verde)}.lin.ok .n{color:var(--verde-f)}
+.grande{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;border:2px dashed #b7bfe0;margin-top:4px}
+.grande svg.bau{width:56px;height:50px;flex:none}
+.grande p{margin:0;font-size:13px;color:var(--tinta-s)}.grande b{color:var(--tinta);display:block;font-size:15px}
+.nota{font-size:12px;color:var(--tinta-s);margin:12px 0 0}
+/* baú */
+.cena{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:12px}
+.cena h3{font-size:28px}
+.cena p{margin:0;color:var(--suave);font-size:14px}
+.bauG{width:190px;height:170px;cursor:pointer;filter:drop-shadow(0 10px 0 #0006)}
+.bauG{overflow:visible;transition:width .4s,height .4s}.bauG:focus:not(:focus-visible){outline:none}.aberto .bauG{width:130px;height:116px}
+.bauG .tampa{transform-box:view-box;transform-origin:10px 52px;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.aberto .bauG .tampa{transform:rotate(-38deg)}
+.bauG.treme{animation:treme .5s ease-in-out}
+@keyframes treme{20%{transform:rotate(-5deg)}40%{transform:rotate(5deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(3deg)}}
+.luz{opacity:0;transition:opacity .4s}.aberto .luz{opacity:1}
+.premio{display:none;flex-direction:column;align-items:center;gap:10px;width:100%}
+.aberto .premio{display:flex;animation:sobe .5s ease-out}
+.aberto .fecha-txt{display:none}
+@keyframes sobe{from{transform:translateY(20px);opacity:0}}
+.astro{width:120px;height:120px}
+.itens{display:flex;gap:10px;justify-content:center}
+.item{background:var(--sup);color:var(--tinta);border-radius:16px;padding:10px 12px;min-width:110px;box-shadow:0 5px 0 var(--cont);border:3px solid var(--cont)}
+.item svg{width:34px;height:34px}.item b{display:block;font-family:"Baloo 2";font-size:20px}.item small{font-size:12px;color:var(--tinta-s)}
+.btn{all:unset;cursor:pointer;background:var(--bot);color:#2a1a00;font-family:"Baloo 2";font-size:19px;padding:10px 26px;border-radius:16px;border:3px solid var(--cont);box-shadow:0 5px 0 var(--cont);text-align:center}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--cont)}
+.btn:focus-visible,.bauG:focus-visible{outline:3px solid var(--destaque);outline-offset:4px}
+.ctrl{display:flex;gap:8px;justify-content:center}
+.lk{all:unset;cursor:pointer;color:var(--destaque);font-size:13px;text-decoration:underline;padding:6px}
+/* decisões */
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;margin-top:18px}
+.cx{background:var(--folha);color:var(--tinta);border-radius:20px;padding:18px 20px}
+.cx h3{font-size:22px;margin-bottom:6px}.cx p{margin:.4em 0;font-size:15px}
+.op{display:block;padding:10px 12px;border-radius:12px;background:var(--sup2);margin-top:8px;font-size:14px}
+.op.rec{background:#e6f9ee;border:2px solid var(--verde)}
+.op b{color:var(--verde-f)}
+table{color:inherit;border-collapse:collapse;width:100%;font-size:14px;margin-top:8px}td,th{padding:6px 4px;border-bottom:1px solid #d5dbef;text-align:left}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<header class="band">
+<h1>P5d: missões de hoje e o baú</h1>
+<p>Prévia de como vai ficar no app, com o visual Constelação. Toque no cartão "Missões de hoje" e nos baús para ver a animação. Embaixo, três pontos para o senhor decidir antes de eu escrever o código.</p>
+<div class="telas">
+
+ <div class="cel"><b>1. Início</b><span>Cartão fino entre a faixa do bimestre e a trilha (decisão 1 A da P5). Três pontinhos mostram quantas missões já foram feitas; o baú pequeno acende quando as 3 fecham.</span>
+  <div class="tela" id="t1">
+   <div class="estr"></div>
+   <div class="topo"><span><svg class="ic" viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 12a6 6 0 01-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z" fill="#ff9a3c" stroke="#c4561a" stroke-width="1.5"/></svg> 5</span><span><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#ffd23f" stroke="#c98a00" stroke-width="2"/><path d="M12 7v10M9 9.5h4.5a1.8 1.8 0 010 3.6H10.5a1.8 1.8 0 000 3.6H15" stroke="#7a4b00" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg> 120</span><span style="color:var(--destaque)">Nível 3</span></div>
+   <div class="faixa"><small>1º bimestre</small><b>Números e operações</b></div>
+   <button class="missao-c" id="abreFolha" aria-label="Missões de hoje: 1 de 3 feitas. Abrir.">
+    <div class="pontos"><i class="ok"></i><i></i><i></i></div>
+    <div class="txt">Missões de hoje<small>1 de 3 feitas</small></div>
+    <svg class="mini-bau" viewBox="0 0 120 108" aria-hidden="true">
+<g class="luz"><path d="M60 50 L30 0 L50 0Z M60 50 L72 0 L90 0Z M60 50 L110 10 L118 24Z M60 50 L2 22 L10 8Z" fill="#ffe45c" opacity=".55"/></g>
+<rect x="10" y="50" width="100" height="52" rx="8" fill="#b8642a" stroke="#0a0e33" stroke-width="3"/>
+<rect x="10" y="50" width="100" height="12" fill="#7a3b12" opacity=".45"/>
+<rect x="52" y="50" width="16" height="52" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/>
+<g class="tampa"><path d="M10 52 V40 Q10 22 30 22 H90 Q110 22 110 40 V52 Z" fill="#d07a38" stroke="#0a0e33" stroke-width="3"/>
+<path d="M18 34 Q24 28 36 28" stroke="#fff" stroke-width="3" fill="none" opacity=".5" stroke-linecap="round"/>
+<rect x="52" y="22" width="16" height="30" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/></g>
+<rect x="50" y="48" width="20" height="18" rx="4" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/><circle cx="60" cy="57" r="3" fill="#0a0e33"/></svg>
+   </button>
+   <div class="trilha">
+    <div class="no f" style="top:10px;transform:translateX(-80%)"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <div class="no f" style="top:90px;transform:translateX(-10%)"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <div class="no a" style="top:170px;transform:translateX(-90%)"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div>
+    <div class="no t" style="top:260px;transform:translateX(-30%)"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div>
+   </div>
+   <div class="barra"><span class="on">Início</span><span>Mapa</span><span>Praticar</span><span>Estudar</span><span>Perfil</span></div>
+  </div>
+ </div>
+
+ <div class="cel"><b>2. Folha das missões</b><span>Abre ao tocar no cartão (embaixo no celular, ao lado no computador, como a folha da trilha). Barrinha por missão; a feita fica verde.</span>
+  <div class="tela">
+   <div class="estr"></div>
+   <div class="topo"><span><svg class="ic" viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 12a6 6 0 01-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z" fill="#ff9a3c" stroke="#c4561a" stroke-width="1.5"/></svg> 5</span><span><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#ffd23f" stroke="#c98a00" stroke-width="2"/><path d="M12 7v10M9 9.5h4.5a1.8 1.8 0 010 3.6H10.5a1.8 1.8 0 000 3.6H15" stroke="#7a4b00" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg> 120</span><span style="color:var(--destaque)">Nível 3</span></div>
+   <div class="vela"></div>
+   <div class="folha" role="dialog" aria-label="Missões de hoje">
+    <div class="alca"></div>
+    <h3>Missões de hoje</h3>
+    <div class="sub">Novas missões amanhã. Não cumpriu? Elas só somem, sem perder nada.</div>
+    <div class="lin ok"><div class="ico" style="background:#e6f9ee"><svg viewBox="0 0 24 24" stroke="#1a7f42"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div class="c"><b>Faça a missão da trilha</b><div class="trk"><i style="width:100%"></i></div></div><span class="n">Feita</span></div>
+    <div class="lin"><div class="ico" style="background:#efe9ff"><svg viewBox="0 0 24 24" stroke="#6a3fe0"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><div class="c"><b>Acerte 5 seguidas</b><div class="trk"><i style="width:60%"></i></div></div><span class="n">3 de 5</span></div>
+    <div class="lin"><div class="ico" style="background:#fdecea"><svg viewBox="0 0 24 24" stroke="#c0392b"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/></svg></div><div class="c"><b>Revise 3 erros</b><div class="trk"><i style="width:0%"></i></div></div><span class="n">0 de 3</span></div>
+    <div class="grande"><svg class="bau" viewBox="0 0 120 108" aria-hidden="true">
+<g class="luz"><path d="M60 50 L30 0 L50 0Z M60 50 L72 0 L90 0Z M60 50 L110 10 L118 24Z M60 50 L2 22 L10 8Z" fill="#ffe45c" opacity=".55"/></g>
+<rect x="10" y="50" width="100" height="52" rx="8" fill="#b8642a" stroke="#0a0e33" stroke-width="3"/>
+<rect x="10" y="50" width="100" height="12" fill="#7a3b12" opacity=".45"/>
+<rect x="52" y="50" width="16" height="52" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/>
+<g class="tampa"><path d="M10 52 V40 Q10 22 30 22 H90 Q110 22 110 40 V52 Z" fill="#d07a38" stroke="#0a0e33" stroke-width="3"/>
+<path d="M18 34 Q24 28 36 28" stroke="#fff" stroke-width="3" fill="none" opacity=".5" stroke-linecap="round"/>
+<rect x="52" y="22" width="16" height="30" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/></g>
+<rect x="50" y="48" width="20" height="18" rx="4" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/><circle cx="60" cy="57" r="3" fill="#0a0e33"/></svg><div><b>Baú grande</b><p>Feche as 3 missões para abrir: moedas e sempre um prêmio.</p></div></div>
+    <p class="nota">Cada missão da trilha feita também dá um baú pequeno (até 3 por dia).</p>
+   </div>
+  </div>
+ </div>
+
+ <div class="cel"><b>3. Baú pequeno</b><span>Aparece no fim da missão da trilha, antes do Resultado. Toque no baú: ele treme, abre, toca o som e vibra. Este exemplo saiu só com moedas (3 em cada 4 vezes).</span>
+  <div class="tela bau-tela" data-premio="pequeno">
+   <div class="estr"></div>
+   <div class="cena">
+    <div class="fecha-txt"><h3>Baú pequeno!</h3><p>Missão da trilha feita. Toque para abrir.</p></div>
+    <svg class="bauG" viewBox="0 0 120 108" role="button" tabindex="0" aria-label="Abrir o baú">
+<g class="luz"><path d="M60 50 L30 0 L50 0Z M60 50 L72 0 L90 0Z M60 50 L110 10 L118 24Z M60 50 L2 22 L10 8Z" fill="#ffe45c" opacity=".55"/></g>
+<rect x="10" y="50" width="100" height="52" rx="8" fill="#b8642a" stroke="#0a0e33" stroke-width="3"/>
+<rect x="10" y="50" width="100" height="12" fill="#7a3b12" opacity=".45"/>
+<rect x="52" y="50" width="16" height="52" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/>
+<g class="tampa"><path d="M10 52 V40 Q10 22 30 22 H90 Q110 22 110 40 V52 Z" fill="#d07a38" stroke="#0a0e33" stroke-width="3"/>
+<path d="M18 34 Q24 28 36 28" stroke="#fff" stroke-width="3" fill="none" opacity=".5" stroke-linecap="round"/>
+<rect x="52" y="22" width="16" height="30" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/></g>
+<rect x="50" y="48" width="20" height="18" rx="4" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/><circle cx="60" cy="57" r="3" fill="#0a0e33"/></svg>
+    <div class="premio">
+     <h3>Você ganhou</h3>
+     <div class="itens"><div class="item"><svg class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#ffd23f" stroke="#c98a00" stroke-width="2"/><path d="M12 7v10M9 9.5h4.5a1.8 1.8 0 010 3.6H10.5a1.8 1.8 0 000 3.6H15" stroke="#7a4b00" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><b>+12</b><small>moedas</small></div></div>
+     <button class="btn segue">Continuar</button>
+    </div>
+    <button class="lk refaz" hidden>Ver de novo</button>
+   </div>
+  </div>
+ </div>
+
+ <div class="cel"><b>4. Baú grande</b><span>Ao fechar as 3 missões. O astronauta comemora; moedas e sempre um item (carta, figurinha ou escudo). Se o item já acabou, vira +25 moedas.</span>
+  <div class="tela bau-tela" data-premio="grande">
+   <div class="estr"></div>
+   <div class="cena">
+    <div class="fecha-txt"><h3>Baú grande!</h3><p>As 3 missões de hoje estão feitas. Toque para abrir.</p></div>
+    <svg class="bauG" viewBox="0 0 120 108" role="button" tabindex="0" aria-label="Abrir o baú">
+<g class="luz"><path d="M60 50 L30 0 L50 0Z M60 50 L72 0 L90 0Z M60 50 L110 10 L118 24Z M60 50 L2 22 L10 8Z" fill="#ffe45c" opacity=".55"/></g>
+<rect x="10" y="50" width="100" height="52" rx="8" fill="#b8642a" stroke="#0a0e33" stroke-width="3"/>
+<rect x="10" y="50" width="100" height="12" fill="#7a3b12" opacity=".45"/>
+<rect x="52" y="50" width="16" height="52" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/>
+<g class="tampa"><path d="M10 52 V40 Q10 22 30 22 H90 Q110 22 110 40 V52 Z" fill="#d07a38" stroke="#0a0e33" stroke-width="3"/>
+<path d="M18 34 Q24 28 36 28" stroke="#fff" stroke-width="3" fill="none" opacity=".5" stroke-linecap="round"/>
+<rect x="52" y="22" width="16" height="30" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/></g>
+<rect x="50" y="48" width="20" height="18" rx="4" fill="#ffd23f" stroke="#0a0e33" stroke-width="3"/><circle cx="60" cy="57" r="3" fill="#0a0e33"/></svg>
+    <div class="premio">
+     <div class="astro-c"><svg class="astro" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+  <linearGradient id="ag-suit" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#ffffff"/>
+    <stop offset="65%" stop-color="#f2f4ff"/>
+    <stop offset="100%" stop-color="#cbd5f0"/>
+  </linearGradient>
+  <linearGradient id="ag-visor" x1="0.1" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#28408f"/>
+    <stop offset="50%" stop-color="#1b2a6b"/>
+    <stop offset="100%" stop-color="#0e163d"/>
+  </linearGradient>
+  <linearGradient id="ag-cyan" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#7be1fb"/>
+    <stop offset="35%" stop-color="#1fb8e8"/>
+    <stop offset="100%" stop-color="#1187b0"/>
+  </linearGradient>
+</defs>
+<g id="sombra"><ellipse cx="100" cy="190" rx="28.2" ry="4.6" fill="#0a0e33" fill-opacity="0.2"/></g>
+  <g transform="translate(0 -7) rotate(0 100 120)">
+  <g id="mochila" transform="translate(100 140) scale(0.93 1.02) translate(-100 -140)">
+    <path d="M75 93 C68 93 64 99 64 108 L64 132 C64 139 69 142 75 142 L125 142 C131 142 136 139 136 132 L136 108 C136 99 132 93 125 93 Z" fill="#e6ecf8" stroke="#0a0e33" stroke-width="2.3"/>
+    <rect x="68" y="108" width="5" height="14" rx="2.5" fill="#1fb8e8" fill-opacity="0.7"/>
+    <rect x="127" y="108" width="5" height="14" rx="2.5" fill="#1fb8e8" fill-opacity="0.7"/>
+  </g>
+  <g id="braco-esq" transform="translate(3.0 -2.0)" data-ombro="74.0,102.0">
+    <path d="M77.7 95.6 L59.0 86.0 A6.3 6.3 0 0 0 52.7 97.0 L70.3 108.4 A7.4 7.4 0 0 0 77.7 95.6 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M61.4 88.5 L51.3 71.3 A5.5 5.5 0 0 0 41.6 76.4 L50.3 94.5 A6.3 6.3 0 0 0 61.4 88.5 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M77.7 95.6 L59.0 86.0 A6.3 6.3 0 0 0 52.7 97.0 L70.3 108.4 A7.4 7.4 0 0 0 77.7 95.6 Z" fill="url(#ag-suit)" stroke="none"/>
+    <g id="antebraco-esq" data-cotovelo="55.8,91.5">
+      <circle cx="55.8" cy="91.5" r="6.3" fill="url(#ag-suit)"/>
+      <path d="M61.4 88.5 L51.3 71.3 A5.5 5.5 0 0 0 41.6 76.4 L50.3 94.5 A6.3 6.3 0 0 0 61.4 88.5 Z" fill="url(#ag-suit)" stroke="none"/>
+      <g transform="translate(46.4 73.8) rotate(152.0)"><path d="M-5.6 -0.5 C-6.7 3.0 -6.2 8.2 -4.0 10.8 C-2.0 13.0 2.2 13.0 4.2 10.6 C5.2 9.4 5.8 7.8 6.0 6.4 C8.0 6.2 9.3 4.5 8.8 2.6 C8.4 1.2 7.0 0.5 5.6 -0.5 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.3"/><path d="M-2.6 8.3 Q-2.6 10.7 -2.1 11.8" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M0.0 8.5 Q0.0 11.0 0.0 12.2" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M2.5 8.1 Q2.5 10.5 2.0 11.6" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M3.8 5.4 Q5.1 5.8 5.9 4.8" stroke="#9fb0dc" stroke-width="1.1" stroke-opacity="0.7" fill="none"/></g>
+      <rect x="40.8" y="73.3" width="13.6" height="5.4" rx="2.7" transform="rotate(152.0 47.6 76.0)" fill="url(#ag-cyan)" stroke="#0a0e33" stroke-width="2.1"/>
+      <path d="M42.4 71.8 Q47.6 73.4 52.8 71.8" transform="rotate(152.0 47.6 76.0)" stroke="#9fb0dc" stroke-width="1" stroke-opacity="0.6" fill="none"/>
+    </g>
+    <circle class="pivot-debug" cx="74.0" cy="102.0" r="2.2" fill="#ff7a6b" fill-opacity="0"/>
+    <circle class="pivot-debug" cx="55.8" cy="91.5" r="2.2" fill="#1fb8e8" fill-opacity="0"/>
+  </g>
+  <g id="braco-dir" transform="translate(-3.0 -2.0)" data-ombro="126.0,102.0">
+    <path d="M129.7 108.4 L147.3 97.0 A6.3 6.3 0 0 0 141.0 86.0 L122.3 95.6 A7.4 7.4 0 0 0 129.7 108.4 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M149.7 94.5 L158.4 76.4 A5.5 5.5 0 0 0 148.7 71.3 L138.6 88.5 A6.3 6.3 0 0 0 149.7 94.5 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M129.7 108.4 L147.3 97.0 A6.3 6.3 0 0 0 141.0 86.0 L122.3 95.6 A7.4 7.4 0 0 0 129.7 108.4 Z" fill="url(#ag-suit)" stroke="none"/>
+    <g id="antebraco-dir" data-cotovelo="144.2,91.5">
+      <circle cx="144.2" cy="91.5" r="6.3" fill="url(#ag-suit)"/>
+      <path d="M149.7 94.5 L158.4 76.4 A5.5 5.5 0 0 0 148.7 71.3 L138.6 88.5 A6.3 6.3 0 0 0 149.7 94.5 Z" fill="url(#ag-suit)" stroke="none"/>
+      <g transform="translate(153.6 73.8) rotate(-152.0)"><path d="M5.6 -0.5 C6.7 3.0 6.2 8.2 4.0 10.8 C2.0 13.0 -2.2 13.0 -4.2 10.6 C-5.2 9.4 -5.8 7.8 -6.0 6.4 C-8.0 6.2 -9.3 4.5 -8.8 2.6 C-8.4 1.2 -7.0 0.5 -5.6 -0.5 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.3"/><path d="M2.6 8.3 Q2.6 10.7 2.1 11.8" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M0.0 8.5 Q0.0 11.0 0.0 12.2" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M-2.5 8.1 Q-2.5 10.5 -2.0 11.6" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M-3.8 5.4 Q-5.1 5.8 -5.9 4.8" stroke="#9fb0dc" stroke-width="1.1" stroke-opacity="0.7" fill="none"/></g>
+      <rect x="145.6" y="73.3" width="13.6" height="5.4" rx="2.7" transform="rotate(-152.0 152.4 76.0)" fill="url(#ag-cyan)" stroke="#0a0e33" stroke-width="2.1"/>
+      <path d="M147.2 71.8 Q152.4 73.4 157.6 71.8" transform="rotate(-152.0 152.4 76.0)" stroke="#9fb0dc" stroke-width="1" stroke-opacity="0.6" fill="none"/>
+    </g>
+    <circle class="pivot-debug" cx="126.0" cy="102.0" r="2.2" fill="#ff7a6b" fill-opacity="0"/>
+    <circle class="pivot-debug" cx="144.2" cy="91.5" r="2.2" fill="#1fb8e8" fill-opacity="0"/>
+  </g>
+  <g id="corpo" transform="translate(100 190) scale(0.92 1.03) translate(-100 -190)">
+    <g id="perna-esq">
+    <path d="M78.3 139.8 L76.8 158.8 A7.6 7.6 0 0 0 91.9 160.9 L95.7 142.2 A8.8 8.8 0 0 0 78.3 139.8 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M76.8 159.5 L76.5 178.6 A7.2 7.2 0 0 0 90.9 179.1 L92.0 160.1 A7.6 7.6 0 0 0 76.8 159.5 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M78.3 139.8 L76.8 158.8 A7.6 7.6 0 0 0 91.9 160.9 L95.7 142.2 A8.8 8.8 0 0 0 78.3 139.8 Z" fill="url(#ag-suit)" stroke="none"/>
+    <path d="M76.8 159.5 L76.5 178.6 A7.2 7.2 0 0 0 90.9 179.1 L92.0 160.1 A7.6 7.6 0 0 0 76.8 159.5 Z" fill="url(#ag-suit)" stroke="none"/>
+    <g transform="rotate(2.0 84.4 159.8)"><ellipse cx="84.4" cy="160.0" rx="5.8" ry="6.2" fill="#e6ecf8" stroke="#6f82b5" stroke-width="1.4"/><path d="M80.6 156.8 Q84.4 155.3 88.2 156.8" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.8" fill="none"/></g>
+    <g transform="rotate(2.0 83.7 178.8)">
+      <path d="M73.7 177.8 C73.7 173.8 93.7 173.8 93.7 177.8 L94.7 185.8 C94.7 188.8 91.7 189.8 87.7 189.8 L75.7 189.8 C72.7 189.8 71.7 186.8 72.7 182.8 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.5"/>
+      <path d="M74.7 181.3 H92.7" stroke="#1fb8e8" stroke-width="2.8"/>
+      <path d="M76.7 183.4 Q83.7 184.4 90.7 183.4" stroke="#9fb0dc" stroke-width="1.1" fill="none"/>
+      <path d="M77.2 176.6 Q83.7 175.4 90.2 176.6" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.8" fill="none"/>
+      <path d="M73.7 186.6 H93.7" stroke="#0a0e33" stroke-width="2.7"/>
+      <path d="M74.7 188.2 H92.7" stroke="#2f3f85" stroke-width="1.3" stroke-opacity="0.5"/>
+    </g>
+  </g>
+    <g id="perna-dir">
+    <path d="M104.3 142.2 L108.1 160.9 A7.6 7.6 0 0 0 123.2 158.8 L121.7 139.8 A8.8 8.8 0 0 0 104.3 142.2 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M108.0 160.1 L109.1 179.1 A7.2 7.2 0 0 0 123.5 178.6 L123.2 159.5 A7.6 7.6 0 0 0 108.0 160.1 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M104.3 142.2 L108.1 160.9 A7.6 7.6 0 0 0 123.2 158.8 L121.7 139.8 A8.8 8.8 0 0 0 104.3 142.2 Z" fill="url(#ag-suit)" stroke="none"/>
+    <path d="M108.0 160.1 L109.1 179.1 A7.2 7.2 0 0 0 123.5 178.6 L123.2 159.5 A7.6 7.6 0 0 0 108.0 160.1 Z" fill="url(#ag-suit)" stroke="none"/>
+    <g transform="rotate(-2.0 115.6 159.8)"><ellipse cx="115.6" cy="160.0" rx="5.8" ry="6.2" fill="#e6ecf8" stroke="#6f82b5" stroke-width="1.4"/><path d="M111.8 156.8 Q115.6 155.3 119.4 156.8" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.8" fill="none"/></g>
+    <g transform="rotate(-2.0 116.3 178.8)">
+      <path d="M106.3 177.8 C106.3 173.8 126.3 173.8 126.3 177.8 L127.3 185.8 C127.3 188.8 124.3 189.8 120.3 189.8 L108.3 189.8 C105.3 189.8 104.3 186.8 105.3 182.8 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.5"/>
+      <path d="M107.3 181.3 H125.3" stroke="#1fb8e8" stroke-width="2.8"/>
+      <path d="M109.3 183.4 Q116.3 184.4 123.3 183.4" stroke="#9fb0dc" stroke-width="1.1" fill="none"/>
+      <path d="M109.8 176.6 Q116.3 175.4 122.8 176.6" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.8" fill="none"/>
+      <path d="M106.3 186.6 H126.3" stroke="#0a0e33" stroke-width="2.7"/>
+      <path d="M107.3 188.2 H125.3" stroke="#2f3f85" stroke-width="1.3" stroke-opacity="0.5"/>
+    </g>
+  </g>
+    <path d="M74 99 C74 92 126 92 126 99 L123 139 C123 145 77 145 77 139 Z" fill="url(#ag-suit)" stroke="#0a0e33" stroke-width="2.5"/>
+    <path d="M80 101 C80 112 80 123 81 130" stroke="#ffffff" stroke-width="2.6"/>
+    <path d="M90 144 Q100 148 110 144" stroke="#9fb0dc" stroke-width="1.5" fill="none"/>
+    <path d="M76.5 135.5 Q100 139.2 123.5 135.5" stroke="#0a0e33" stroke-width="2.0" fill="none"/>
+    <path d="M77.5 133.2 Q100 136.8 122.5 133.2" stroke="#9fb0dc" stroke-width="1.3" stroke-opacity="0.7" fill="none"/>
+    <path d="M92 140.5 Q100 144.8 108 140.5" stroke="#0a0e33" stroke-width="1.3" stroke-opacity="0.2" fill="none"/>
+    <path d="M80 100 L120 100 L117 129 L83 129 Z" fill="#cbd5f0" fill-opacity="0.4" stroke="#9fb0dc" stroke-width="1"/>
+    <path d="M82 95 C79 109 79 122 86 126 L92 124 C86 120 86 109 87 95 Z" fill="#b4c0d8" stroke="#0a0e33" stroke-width="1.7"/>
+    <path d="M118 95 C121 109 121 122 114 126 L108 124 C114 120 114 109 113 95 Z" fill="#b4c0d8" stroke="#0a0e33" stroke-width="1.7"/>
+    <path d="M77 125 C84 128 91 128.5 96 126" stroke="#b4c0d8" stroke-width="4.2" fill="none"/>
+    <path d="M123 125 C116 128 109 128.5 104 126" stroke="#b4c0d8" stroke-width="4.2" fill="none"/>
+    <path d="M77 125 C84 128 91 128.5 96 126" stroke="#0a0e33" stroke-width="1.5" fill="none"/>
+    <path d="M123 125 C116 128 109 128.5 104 126" stroke="#0a0e33" stroke-width="1.5" fill="none"/>
+    <rect x="90" y="107" width="20" height="20" rx="4.5" fill="url(#ag-cyan)" stroke="#0a0e33" stroke-width="2"/>
+    <rect x="91.8" y="108.8" width="16.4" height="16.4" rx="3.2" fill="none" stroke="#7be1fb" stroke-width="1" stroke-opacity="0.7"/>
+    <polygon points="100.0,109.8 101.9,114.4 106.8,114.8 103.0,118.0 104.2,122.8 100.0,120.2 95.8,122.8 97.0,118.0 93.2,114.8 98.1,114.4" fill="#ffd23f" stroke="#0a0e33" stroke-width="1.2"/>
+    <path d="M98 115 L100 110.5 L102 115 Z" fill="#fff1a3" fill-opacity="0.7"/>
+    <path d="M92 109.5 L99.5 109.5" stroke="#ffffff" stroke-width="1.3" stroke-opacity="0.5" fill="none"/>
+    <path d="M77 98 Q100 104 123 98 L122 102 Q100 107 78 102 Z" fill="#0a0e33" fill-opacity="0.1"/>
+    <path d="M77 90 C77 87 123 87 123 90 L123 97 C123 101 77 101 77 97 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.5"/>
+    <path d="M82 94.5 Q100 98 118 94.5" stroke="#1fb8e8" stroke-width="3"/>
+    <path d="M88 94.2 Q100 96.6 112 94.2" stroke="#7be1fb" stroke-width="1.1" stroke-opacity="0.7" fill="none"/>
+  </g>
+  <g id="capacete" transform="translate(0 -2.5)">
+    <rect x="59.5" y="48.5" width="7" height="4.5" rx="2" fill="#cbd5f0" stroke="#0a0e33" stroke-width="1.8"/>
+    <path d="M63 49 L63 29" stroke="#0a0e33" stroke-width="2.6"/>
+    <path d="M63 49 L63 29" stroke="#f2f4ff" stroke-width="1"/>
+    <circle cx="63" cy="26" r="3.9" fill="#ff7a6b" stroke="#0a0e33" stroke-width="1.8"/>
+    <circle cx="61.8" cy="24.7" r="1.2" fill="#ffb3aa"/>
+    <path d="M67 51 C62.5 51 59.5 55.5 59.5 61 L59.5 65 C59.5 70.5 62.5 75 67 75 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.3"/>
+    <path d="M133 51 C137.5 51 140.5 55.5 140.5 61 L140.5 65 C140.5 70.5 137.5 75 133 75 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.3"/>
+    <path d="M100 26 C122 26 135 39 135 60 C135 81 121 94 100 94 C79 94 65 81 65 60 C65 39 78 26 100 26 Z" fill="url(#ag-suit)" stroke="#0a0e33" stroke-width="2.5"/>
+    <path d="M89.5 27.2 Q100 25.2 110.5 27.2 L107.8 34.8 Q100 33.4 92.2 34.8 Z" fill="#1fb8e8" stroke="#0a0e33" stroke-width="1.3"/>
+    <path d="M121 33 C130 41 133 51 133 61 C133 80 119 92 102 92 C116 89 125 76 125 60 C125 47 123 39 121 33 Z" fill="#cbd5f0"/>
+    <path d="M74 41 C79 34 86 31 94 30" stroke="#ffffff" stroke-width="3.6"/>
+    <path d="M100 37 C116 37 126 46 126 60.5 C126 75 116 84 100 84 C84 84 74 75 74 60.5 C74 46 84 37 100 37 Z" fill="url(#ag-visor)" stroke="#0a0e33" stroke-width="2.5"/>
+    <path d="M78 51 C81 43 89 39.5 98 39.5" stroke="#5c80e0" stroke-width="2.6" stroke-opacity="0.8" fill="none"/>
+    <path d="M76.5 57 C77 55 77.5 53.5 78 52.5" stroke="#5c80e0" stroke-width="1.8" stroke-opacity="0.7" fill="none"/>
+    <circle cx="71.5" cy="36" r="1.4" fill="#ffffff"/>
+    <circle cx="128.5" cy="36" r="1.4" fill="#9fb0dc"/>
+    <path d="M67 52 C68 38 79 28 92 27.5" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.9" fill="none"/>
+    <path d="M77 83 C84 91 116 91 123 83" stroke="#9fb0dc" stroke-width="1.8" stroke-opacity="0.5" fill="none"/>
+  </g>
+  <g id="rosto" transform="translate(0 -2.5)">
+    <ellipse cx="79" cy="64" rx="2.8" ry="4" fill="#a8683f" class="pele"/>
+    <ellipse cx="121" cy="64" rx="2.8" ry="4" fill="#a8683f" class="pele"/>
+    <path d="M80 60.5 C80 47 120 47 120 60.5 C120 73 111.5 80.8 100 80.8 C88.5 80.8 80 73 80 60.5 Z" fill="#a8683f" class="pele"/>
+    <path d="M82 69 C85 76 92 80.5 100 80.5 C108 80.5 115 76 118 69 C114 75 107.5 78.2 100 78.2 C92.5 78.2 86 75 82 69 Z" fill="#0a0e33" fill-opacity="0.1"/>
+    <path d="M79 62.5 C78.5 46 89.5 41 101.5 41.5 C113 42 121.5 46.5 121 62.5 C119.5 56.5 117 52.5 113 51.5 C109 53.5 104 51.5 99.5 49.5 C95 53 89.5 54 84.5 52 C81.5 54.5 80 58 79 62.5 Z" fill="#1a0f05" class="cabelo"/>
+    <path d="M84 48 C90 43.5 99 42.5 106 44.5" stroke="#523720" stroke-width="1.8" stroke-opacity="0.7" fill="none"/>
+    <path d="M96 45 C102 43.5 109 44.5 114 47.5" stroke="#523720" stroke-width="1.4" stroke-opacity="0.5" fill="none"/>
+    <path d="M98.2 66 Q100 68.2 101.8 66" stroke="#6f3e20" stroke-width="1.4" fill="none"/>
+    <ellipse cx="85" cy="69" rx="3.4" ry="1.9" fill="#ff7a6b" fill-opacity="0.3"/>
+    <ellipse cx="115" cy="69" rx="3.4" ry="1.9" fill="#ff7a6b" fill-opacity="0.3"/>
+  </g>
+  <g id="sobrancelhas" transform="translate(0 -2.5)"><path d="M85 54 Q90.5 50.5 96 53.5" stroke="#1a0f05" stroke-width="2.4" fill="none" class="cabelo"/><path d="M104 53.5 Q109.5 50.5 115 54" stroke="#1a0f05" stroke-width="2.4" fill="none" class="cabelo"/></g>
+  <g id="olho-esq" transform="translate(0 -2.5)"><path d="M85.5 64 Q90.5 58 95.5 64" stroke="#0a0e33" stroke-width="2.6" fill="none"/></g>
+  <g id="olho-dir" transform="translate(0 -2.5)"><path d="M104.5 64 Q109.5 58 114.5 64" stroke="#0a0e33" stroke-width="2.6" fill="none"/></g>
+  <g id="boca" transform="translate(0 -2.5)"><path d="M91 70 Q100 80.5 109 70 Z" fill="#fff" stroke="#0a0e33" stroke-width="2"/><path d="M93.2 73.2 Q100 77.8 106.8 73.2" fill="#ff7a6b"/></g>
+  
+  
+  <g id="acessorio"/>
+  </g>
+</svg>
+</div>
+     <h3>Que dia!</h3>
+     <div class="itens"><div class="item"><svg class="" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#ffd23f" stroke="#c98a00" stroke-width="2"/><path d="M12 7v10M9 9.5h4.5a1.8 1.8 0 010 3.6H10.5a1.8 1.8 0 000 3.6H15" stroke="#7a4b00" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><b>+32</b><small>moedas</small></div><div class="item"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5" fill="#efe9ff" stroke="#6a3fe0" stroke-width="2"/><path d="M8 17l8-9M8 17h8V8" stroke="#6a3fe0" stroke-width="2" fill="none" stroke-linejoin="round"/></svg><b>Carta nova</b><small>Pitágoras</small></div></div>
+     <button class="btn segue">Ver na coleção</button>
+    </div>
+    <button class="lk refaz" hidden>Ver de novo</button>
+   </div>
+  </div>
+ </div>
+
+</div>
+</header>
+
+<section class="band">
+<h2 style="font-size:30px">Para o senhor decidir</h2>
+<div class="dec">
+ <div class="cx"><h3>1. Figurinha no baú</h3>
+  <p>Hoje a figurinha do Álbum é prêmio de habilidade dominada. Se o baú der uma figurinha de habilidade que o aluno ainda não dominou, o Álbum deixa de mostrar o que ele aprendeu.</p>
+  <span class="op rec"><b>A (recomendo).</b> Figurinha sai do baú; o lugar dela vira moedas. O baú dá moedas, carta e escudo.</span>
+  <span class="op"><b>B.</b> Mantém a figurinha no baú, como está no motor.</span></div>
+ <div class="cx"><h3>2. Valores do baú</h3>
+  <table><tr><th></th><th>Moedas</th><th>Item</th></tr>
+  <tr><td>Pequeno (até 3 por dia)</td><td>5 a 15</td><td>1 em 4 vezes</td></tr>
+  <tr><td>Grande (1 por dia)</td><td>20 a 40</td><td>sempre</td></tr></table>
+  <p>Um dia cheio dá de 35 a 85 moedas. Na Loja, o escudo custa 50.</p>
+  <span class="op rec"><b>A (recomendo).</b> Fica assim.</span>
+  <span class="op"><b>B.</b> O senhor diz outros números.</span></div>
+ <div class="cx"><h3>3. Quando o baú aparece</h3>
+  <span class="op rec"><b>A (recomendo).</b> Baú pequeno logo ao terminar a missão da trilha, antes do Resultado; baú grande na hora em que a 3ª missão fecha, onde o aluno estiver.</span>
+  <span class="op"><b>B.</b> Os baús ficam guardados no cartão da Início e o aluno abre quando quiser.</span></div>
+</div>
+<p style="color:var(--suave);margin-top:18px">Exemplos com dados de mentira (aluno no nível 3, 120 moedas). Sem o desenho do astronauta, a tela do baú abre sem ele. Com "reduzir movimento", o baú abre sem tremer.</p>
+</section>
+
+<script>
+{
+const est=()=>Array.from({length:26},()=>`<i style="left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${(Math.random()*3).toFixed(1)}s"></i>`).join('');
+document.querySelectorAll('.estr').forEach(e=>e.innerHTML=est());
+let ctx;
+function som(){try{ctx=ctx||new AudioContext();[523,659,784,1047].forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.0001,ctx.currentTime+i*.09);g.gain.exponentialRampToValueAtTime(.18,ctx.currentTime+i*.09+.02);g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+i*.09+.3);o.connect(g).connect(ctx.destination);o.start(ctx.currentTime+i*.09);o.stop(ctx.currentTime+i*.09+.35)})}catch(e){}try{navigator.vibrate&&navigator.vibrate([30,40,60])}catch(e){}}
+document.querySelectorAll('.bau-tela').forEach(t=>{
+ const b=t.querySelector('.bauG'),r=t.querySelector('.refaz');
+ const abrir=()=>{if(t.classList.contains('aberto'))return;b.classList.add('treme');setTimeout(()=>{b.classList.remove('treme');t.classList.add('aberto');som();r.hidden=false},500)};
+ b.addEventListener('click',abrir);b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}});
+ r.addEventListener('click',()=>{t.classList.remove('aberto');r.hidden=true});
+ t.querySelectorAll('.segue').forEach(s=>s.addEventListener('click',()=>{t.classList.remove('aberto');r.hidden=true}));
+});
+document.getElementById('abreFolha').addEventListener('click',()=>document.querySelectorAll('.cel')[1].scrollIntoView({behavior:'smooth',block:'center'}));
+}
+</script>

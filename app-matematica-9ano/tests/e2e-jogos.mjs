@@ -9,10 +9,10 @@ const P = await novaPessoa(browser, '2027-03-01');
 const { page } = P;
 await P.abrir(); await P.cadastrar('Aluno Jogos');
 
-// Início: cartão abre a tela; a barra continua com 4 botões
-await page.waitForSelector('[data-cartao=jogos]');
-ok(await page.locator('.barra-inferior a').count() === 4, 'a barra de baixo continua com 4 botões');
-await page.click('[data-cartao=jogos]');
+// Praticar abre a tela dos jogos (o cartão da Início saiu na P3c); a barra tem 5 botões (repaginação P2a)
+await P.abrir('#/praticar');
+ok(await page.locator('.barra-inferior a').count() === 5, 'a barra de baixo tem 5 botões');
+await page.click('#t-praticar a[href="#/jogos"]');
 await page.waitForSelector('#t-jogos');
 ok(await page.textContent('#titulo-pagina') === 'Jogos e laboratórios', 'título da tela');
 ok(await page.locator('[data-jogo]').count() === 6, 'os 6 jogos da fila aparecem');
@@ -29,8 +29,8 @@ await page.click('a[href="#/jogos"]');
 await page.waitForSelector('#t-jogos');
 ok(true, 'laboratório volta para "Jogos e laboratórios"');
 
-// Perfil leva à mesma tela
-await page.evaluate(() => { location.hash = '#/perfil'; });
+// A aba Praticar leva à mesma tela (repaginação P2a)
+await page.evaluate(() => { location.hash = '#/praticar'; });
 await page.waitForSelector('a[href="#/jogos"]');
 await page.click('a[href="#/jogos"]');
 await page.waitForSelector('#t-jogos');
@@ -100,7 +100,7 @@ ok((await P.ler('config', 'jogos')).value.partidas.teste === 4, 'sair pelo X nã
 
 // Decida rápido (F8.3): sem habilidade liberada, avisa; liberando as três, joga uma partida de 10
 await page.click('a[data-jogo=decida]');
-await page.waitForSelector('text=ainda não há nada liberado');
+await page.waitForSelector('text=Este jogo abre em breve');
 ok(true, 'Decida rápido sem habilidade liberada avisa em vez de abrir vazio');
 await page.evaluate(async () => {
   const { salvarCalendario } = await import('./js/db/hab-repo.js');
@@ -135,7 +135,7 @@ await page.evaluate(async () => {
   await salvarCalendario({ versao: 'teste', habilidades: [] });
 });
 await page.click('a[data-jogo=memoria]');
-await page.waitForSelector('text=ainda não há nada liberado');
+await page.waitForSelector('text=Este jogo abre em breve');
 ok(true, 'Jogo da memória sem habilidade liberada avisa em vez de abrir vazio');
 await page.evaluate(async () => {
   const { salvarCalendario } = await import('./js/db/hab-repo.js');
@@ -179,7 +179,7 @@ await page.evaluate(async () => {
   await salvarCalendario({ versao: 'teste', habilidades: [] });
 });
 await page.click('a[data-jogo=mitos]');
-await page.waitForSelector('text=ainda não há nada liberado');
+await page.waitForSelector('text=Este jogo abre em breve');
 ok(true, 'Mito ou verdade sem habilidade liberada avisa em vez de abrir vazio');
 await page.evaluate(async () => {
   const { salvarCalendario } = await import('./js/db/hab-repo.js');
@@ -209,7 +209,7 @@ await page.evaluate(async () => {
   await salvarCalendario({ versao: 'teste', habilidades: [] });
 });
 await page.click('a[data-jogo=classifique]');
-await page.waitForSelector('text=ainda não há nada liberado');
+await page.waitForSelector('text=Este jogo abre em breve');
 ok(true, 'Classifique sem habilidade liberada avisa em vez de abrir vazio');
 await page.evaluate(async () => {
   const { salvarCalendario } = await import('./js/db/hab-repo.js');

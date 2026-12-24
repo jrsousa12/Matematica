@@ -378,5 +378,1205 @@
     "correta": false,
     "explicacao_acerto": "Correto! A afirmação é falsa: se já existe um ângulo de 90°, a soma dos outros dois é 90°, logo ambos precisam ser agudos (< 90°).",
     "explicacao_erro": "A afirmação é falsa: 90° + (ângulo > 90°) já passaria de 180°."
+  },
+  {
+    "id": "9G1.6_q051",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo com os <strong>três lados de medidas diferentes</strong> é chamado de:",
+    "alternativas": [
+      "escaleno",
+      "isósceles",
+      "equilátero",
+      "retângulo"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Três lados distintos = escaleno.",
+    "explicacao_erro": "Classificação quanto aos lados: equilátero, isósceles ou escaleno.",
+    "explicacao_alternativas": {
+      "C": "Equilátero tem 3 lados iguais.",
+      "B": "Isósceles tem 2 lados iguais.",
+      "D": "Retângulo refere-se aos ângulos."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "escaleno"
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q052",
+    "habilidade": "9G1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Todo triângulo <strong>equilátero</strong> possui os três ângulos internos iguais a 60°.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Lados iguais opõem-se a ângulos iguais.",
+    "explicacao_erro": "A afirmação é verdadeiro. Lados iguais opõem-se a ângulos iguais.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "equilatero"
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q053",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo que possui um ângulo interno de <strong>90°</strong> é classificado como:",
+    "alternativas": [
+      "acutângulo",
+      "retângulo",
+      "obtusângulo",
+      "equilátero"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Exato! Um ângulo reto caracteriza o triângulo retângulo.",
+    "explicacao_erro": "Observe o símbolo de ângulo reto.",
+    "explicacao_alternativas": {
+      "A": "Acutângulo tem os 3 ângulos agudos.",
+      "C": "Obtusângulo tem um ângulo > 90°.",
+      "D": "Equilátero tem ângulos de 60°."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          5,
+          4,
+          3
+        ],
+        "reto": "C"
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q054",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos <strong>lados iguais</strong> tem um triângulo <strong>equilátero</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "2 é no isósceles. Releia o enunciado: a resposta correta é 3."
+      }
+    ],
+    "explicacao_acerto": "Certo! Todos os 3 lados são congruentes.",
+    "explicacao_erro": "A resposta correta é 3 (Todos os 3 lados são congruentes)."
+  },
+  {
+    "id": "9G1.6_q055",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadrilátero que tem <strong>todos os ângulos retos</strong> e os <strong>quatro lados iguais</strong> é um:",
+    "alternativas": [
+      "retângulo",
+      "losango",
+      "quadrado",
+      "trapézio"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! O quadrado reúne as propriedades de retângulo e losango.",
+    "explicacao_erro": "A resposta correta é quadrado (O quadrado reúne as propriedades de retângulo e losango).",
+    "explicacao_alternativas": {
+      "A": "Retângulo não precisa ter lados iguais.",
+      "B": "Losango não precisa ter ângulos retos.",
+      "D": "Trapézio tem apenas um par de lados paralelos."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q056",
+    "habilidade": "9G1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Todo <strong>quadrado</strong> é também um retângulo.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! O quadrado possui os 4 ângulos retos, que é a definição de retângulo.",
+    "explicacao_erro": "A afirmação é verdadeiro. O quadrado possui os 4 ângulos retos, que é a definição de retângulo."
+  },
+  {
+    "id": "9G1.6_q057",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos <strong>pares de lados paralelos</strong> possui um <strong>trapézio</strong> (propriamente dito)?",
+    "resposta": "1",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "2 pares é no paralelogramo."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! Um par de bases paralelas.",
+    "explicacao_erro": "Observe as bases do trapézio."
+  },
+  {
+    "id": "9G1.6_q058",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O triângulo mostrado possui um ângulo maior que 90°. Ele é:",
+    "alternativas": [
+      "acutângulo",
+      "retângulo",
+      "equilátero",
+      "obtusângulo"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Exato! Um ângulo obtuso (> 90°) define o triângulo obtusângulo.",
+    "explicacao_erro": "Observe o ângulo aberto na base.",
+    "explicacao_alternativas": {
+      "A": "Acutângulo só tem ângulos < 90°.",
+      "B": "Retângulo tem ângulo = 90°.",
+      "C": "Equilátero tem ângulos de 60°."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "obtusangulo"
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q059",
+    "habilidade": "9G1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um <strong>paralelogramo</strong> tem os dois pares de lados opostos paralelos.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Essa é a definição de paralelogramo.",
+    "explicacao_erro": "Ex.: retângulo, losango e quadrado."
+  },
+  {
+    "id": "9G1.6_q060",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos lados iguais um triângulo <strong>isósceles</strong> tem pelo menos?",
+    "resposta": "2",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "3 é o caso específico do equilátero."
+      }
+    ],
+    "explicacao_acerto": "Correto! Pelo menos dois lados congruentes.",
+    "explicacao_erro": "Observe os lados laterais iguais.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "isosceles"
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q061",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo com ângulos <strong>50°, 60° e 70°</strong> é:",
+    "alternativas": [
+      "acutângulo",
+      "retângulo",
+      "obtusângulo",
+      "equilátero"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Certo! Todos os três ângulos são menores que 90°.",
+    "explicacao_erro": "Compare cada ângulo com 90°.",
+    "explicacao_alternativas": {
+      "B": "retângulo não confere: não tem 90°.",
+      "C": "Não tem ângulo > 90°.",
+      "D": "Os ângulos não são iguais."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "escaleno",
+        "rotulosAngulos": [
+          "50°",
+          "60°",
+          "70°"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q062",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo equilátero de perímetro <strong>18 cm</strong>, quanto mede cada lado?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Dividiu por 2 em vez de 3."
+      }
+    ],
+    "explicacao_acerto": "Isso! 18 ÷ 3 = 6 cm.",
+    "explicacao_erro": "A resposta correta é 6. 18 ÷ 3 = 6 cm.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "equilatero",
+        "rotulosLados": [
+          "6 cm",
+          "6 cm",
+          "6 cm"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q063",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual quadrilátero possui <strong>4 ângulos retos</strong> e lados opostos congruentes?",
+    "alternativas": [
+      "trapézio",
+      "retângulo",
+      "losango qualquer",
+      "pentágono"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! É a definição de retângulo.",
+    "explicacao_erro": "A resposta correta é retângulo. É a definição de retângulo.",
+    "explicacao_alternativas": {
+      "A": "Trapézio não tem necessariamente 4 ângulos retos.",
+      "C": "Losango qualquer não tem ângulos retos.",
+      "D": "Pentágono tem 5 lados."
+    },
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 3
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q064",
+    "habilidade": "9G1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo pode ter lados <strong>3 cm, 3 cm e 4 cm</strong> e ser chamado de escaleno.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Como dois lados são iguais (3 cm), ele é isósceles.",
+    "explicacao_erro": "Escaleno exige os três lados diferentes."
+  },
+  {
+    "id": "9G1.6_q065",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos <strong>lados</strong> possui um quadrilátero?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "3 é triângulo. Releia o enunciado: a resposta correta é 4."
+      }
+    ],
+    "explicacao_acerto": "Exato! Quadri- = 4.",
+    "explicacao_erro": "A resposta correta é 4 (Quadri- = 4)."
+  },
+  {
+    "id": "9G1.6_q066",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo com lados <strong>5 cm, 5 cm e 8 cm</strong> é:",
+    "alternativas": [
+      "equilátero",
+      "escaleno",
+      "isósceles",
+      "quadrilátero"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Dois lados congruentes → isósceles.",
+    "explicacao_erro": "Conte quantos lados têm a mesma medida.",
+    "explicacao_alternativas": {
+      "A": "Um lado mede 8 cm (diferente de 5).",
+      "B": "Dois lados são iguais.",
+      "D": "quadrilátero não confere: tem apenas 3 lados."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "isosceles",
+        "rotulosLados": [
+          "5 cm",
+          "8 cm",
+          "5 cm"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q067",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um <strong>trapézio isósceles</strong>, os lados não paralelos são:",
+    "alternativas": [
+      "perpendiculares",
+      "nulos",
+      "paralelos",
+      "congruentes"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! Os dois lados oblíquos têm o mesmo comprimento.",
+    "explicacao_erro": "Isósceles significa lados iguais.",
+    "explicacao_alternativas": {
+      "A": "Perpendiculares ocorrem no trapézio retângulo.",
+      "C": "Eles não são paralelos.",
+      "B": "nulos não confere: impossível."
+    }
+  },
+  {
+    "id": "9G1.6_q068",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos ângulos <strong>retos</strong> possui um <strong>trapézio retângulo</strong>?",
+    "resposta": "2",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Como as bases são paralelas, há dois ângulos de 90°."
+      }
+    ],
+    "explicacao_acerto": "Isso! Um lado é perpendicular às duas bases paralelas.",
+    "explicacao_erro": "A resposta correta é 2 (Um lado é perpendicular às duas bases paralelas)."
+  },
+  {
+    "id": "9G1.6_q069",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem ângulos internos <strong>40°, 40° e 100°</strong>. Como ele é classificado quanto aos lados e aos ângulos?",
+    "alternativas": [
+      "Isósceles e obtusângulo",
+      "Escaleno e obtusângulo",
+      "Isósceles e acutângulo",
+      "Equilátero e retângulo"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Perfeito! Dois ângulos iguais (isósceles) e um maior que 90° (obtusângulo).",
+    "explicacao_erro": "Classifique separadamente por lados e por ângulos.",
+    "explicacao_alternativas": {
+      "B": "Dois ângulos iguais implicam dois lados iguais (isósceles).",
+      "C": "100° > 90°, logo é obtusângulo.",
+      "D": "Não tem 60° nem 90°."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "obtusangulo",
+        "rotulosAngulos": [
+          "40°",
+          "100°",
+          "40°"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q070",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo isósceles de perímetro <strong>22 cm</strong>, a base mede <strong>6 cm</strong>. Quanto mede cada um dos lados congruentes?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "16",
+        "motivo": "Esqueceu de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Exato! (22 − 6) ÷ 2 = 8 cm.",
+    "explicacao_erro": "A resposta correta é 8. (22 − 6) ÷ 2 = 8 cm.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "isosceles",
+        "rotulosLados": [
+          "x",
+          "6 cm",
+          "x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q071",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem lados <strong>6 cm, 8 cm e 10 cm</strong>. Quanto aos ângulos, ele é:",
+    "alternativas": [
+      "acutângulo",
+      "retângulo",
+      "obtusângulo",
+      "equilátero"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 36 + 64 = 100 → triângulo retângulo.",
+    "explicacao_erro": "A resposta correta é retângulo. 36 + 64 = 100 → triângulo retângulo.",
+    "explicacao_alternativas": {
+      "A": "6² + 8² = 10² (vale Pitágoras).",
+      "C": "Não há ângulo > 90°.",
+      "D": "Os lados são diferentes."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          10,
+          8,
+          6
+        ],
+        "reto": "C",
+        "rotulosLados": [
+          "10",
+          "8",
+          "6"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q072",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual afirmação é <strong>falsa</strong>?",
+    "alternativas": [
+      "Todo quadrado é um losango.",
+      "Todo quadrado é um retângulo.",
+      "Todo losango é um quadrado.",
+      "Todo retângulo é um paralelogramo."
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! Nem todo losango tem ângulos retos de 90°.",
+    "explicacao_erro": "Lembre de um losango inclinado.",
+    "explicacao_alternativas": {
+      "A": "Verdadeira: quadrado tem 4 lados iguais.",
+      "B": "Verdadeira: quadrado tem 4 ângulos retos.",
+      "D": "Verdadeira: retângulo tem lados opostos paralelos."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q073",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os lados de um triângulo equilátero medem <strong>2x − 1</strong> e <strong>x + 4</strong>. Qual é o valor de <strong>x</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "9 é a medida do lado."
+      }
+    ],
+    "explicacao_acerto": "Certo! 2x − 1 = x + 4 → x = 5.",
+    "explicacao_erro": "A resposta correta é 5. 2x − 1 = x + 4 → x = 5.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "equilatero",
+        "rotulosLados": [
+          "2x−1",
+          "x+4",
+          "x+4"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q074",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo retângulo com dois lados iguais (catetos congruentes), os ângulos agudos medem:",
+    "alternativas": [
+      "30° e 60°",
+      "60° e 60°",
+      "40° e 50°",
+      "45° e 45°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Muito bem! (180° − 90°) ÷ 2 = 45°.",
+    "explicacao_erro": "Triângulo retângulo isósceles.",
+    "explicacao_alternativas": {
+      "A": "Nesse os catetos são diferentes.",
+      "C": "40° e 50° não confere: não são iguais.",
+      "B": "Não fecha 180° com 90°."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          5,
+          5,
+          7.07
+        ],
+        "reto": "B",
+        "rotulosAngulos": [
+          "45°",
+          "90°",
+          "45°"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q075",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem lados <strong>4 cm, 5 cm e 7 cm</strong>. Comparando 4² + 5² com 7², ele é:",
+    "alternativas": [
+      "obtusângulo",
+      "retângulo",
+      "acutângulo",
+      "equilátero"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Excelente! Como 4² + 5² = 41 < 49 = 7², o maior ângulo é obtuso (> 90°).",
+    "explicacao_erro": "Use a regra: a² + b² < c² → obtusângulo.",
+    "explicacao_alternativas": {
+      "C": "acutângulo não confere: 16 + 25 = 41 < 49.",
+      "B": "retângulo não confere: não dá igualdade.",
+      "D": "equilátero não confere: lados diferentes."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          7,
+          5,
+          4
+        ],
+        "rotulosLados": [
+          "7",
+          "5",
+          "4"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q076",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um losango tem diagonais medindo <strong>6 cm e 8 cm</strong>. Quanto mede cada lado do losango?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Esqueceu de dividir as diagonais por 2."
+      }
+    ],
+    "explicacao_acerto": "Brilhante! As metades são 3 e 4; por Pitágoras, L = √(3² + 4²) = 5 cm.",
+    "explicacao_erro": "A resposta correta é 5 (As metades são 3 e 4; por Pitágoras, L = √(3² + 4²) = 5 cm).",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q077",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se as diagonais de um quadrilátero são <strong>congruentes e perpendiculares</strong> e se cortam ao meio, ele é necessariamente um:",
+    "alternativas": [
+      "trapézio",
+      "quadrado",
+      "losango não quadrado",
+      "retângulo não quadrado"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Perfeito! Apenas o quadrado reúne todas essas propriedades nas diagonais.",
+    "explicacao_erro": "Combine as propriedades de retângulo e losango.",
+    "explicacao_alternativas": {
+      "A": "Trapézio não tem essa propriedade.",
+      "D": "No retângulo não quadrado não são perpendiculares.",
+      "C": "No losango não quadrado não são congruentes."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q078",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo isósceles tem base <strong>10 cm</strong> e perímetro <strong>36 cm</strong>. Qual é a altura relativa à base?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "13",
+        "motivo": "13 é a medida de cada lado lateral."
+      }
+    ],
+    "explicacao_acerto": "Excelente! Cada lado mede (36 − 10)/2 = 13 cm; com metade da base = 5 cm, h = √(13² − 5²) = 12 cm.",
+    "explicacao_erro": "Ache o lado x e aplique Pitágoras com a metade da base.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          10,
+          13,
+          13
+        ],
+        "cevianas": [
+          {
+            "tipo": "altura",
+            "vertice": "C"
+          }
+        ],
+        "rotulosLados": [
+          "10",
+          "13",
+          "13"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q079",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo <strong>5, 6 e 7</strong>, comparando 5² + 6² com 7², concluímos que ele é:",
+    "alternativas": [
+      "obtusângulo",
+      "retângulo",
+      "acutângulo",
+      "isósceles"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! 5² + 6² = 61 > 49 = 7² → acutângulo.",
+    "explicacao_erro": "Se a² + b² > c², o triângulo é acutângulo.",
+    "explicacao_alternativas": {
+      "B": "retângulo não confere: 25 + 36 = 61 ≠ 49.",
+      "A": "obtusângulo não confere: 61 > 49, não menor.",
+      "D": "Todos os lados são diferentes."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "lados": [
+          7,
+          6,
+          5
+        ],
+        "rotulosLados": [
+          "7",
+          "6",
+          "5"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q080",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a <strong>área</strong> de um losango cujas diagonais medem <strong>10 cm e 6 cm</strong>?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "Esqueceu de dividir D × d por 2."
+      }
+    ],
+    "explicacao_acerto": "Exato! A = (D × d) ÷ 2 = (10 × 6) ÷ 2 = 30 cm².",
+    "explicacao_erro": "A resposta correta é 30 (A = (D × d) ÷ 2 = (10 × 6) ÷ 2 = 30 cm²).",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G1.6_q081",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Como se classifica o triângulo mostrado na figura em relação aos ângulos e aos lados?",
+    "imagem": {
+      "descricao": "Triângulo com ângulos internos medindo 35°, 35° e 110°.",
+      "arquivo": "9G1.6_q081.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Acutângulo e isósceles",
+      "Retângulo e escaleno",
+      "Obtusângulo e escaleno",
+      "Obtusângulo e isósceles"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Ele possui um ângulo de 110° (maior que 90°), portanto é obtusângulo, não acutângulo.",
+      "B": "Não possui ângulo reto nem três lados diferentes.",
+      "C": "Dois ângulos são iguais (35°), logo dois lados também são iguais (isósceles)."
+    },
+    "explicacao_acerto": "Correto! Como tem um ângulo de 110° (> 90°), é obtusângulo; e como tem dois ângulos iguais (35°), é isósceles.",
+    "explicacao_erro": "A resposta certa é Obtusângulo e isósceles. Um ângulo obtuso (110°) e dois ângulos congruentes (35°) definem essa classificação.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q082",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual quadrilátero corresponde à figura apresentada, que tem lados opostos paralelos e iguais (8 cm e 5 cm) e ângulos agudos de 65°?",
+    "imagem": {
+      "descricao": "Paralelogramo com lados opostos de 8 cm e 5 cm e ângulos agudos opostos de 65°.",
+      "arquivo": "9G1.6_q082.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Losango",
+      "Retângulo",
+      "Paralelogramo",
+      "Trapézio"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "O losango exige os quatro lados iguais, mas aqui medem 8 cm e 5 cm.",
+      "B": "O retângulo exige quatro ângulos retos (90°), mas aqui há ângulos de 65°.",
+      "D": "O trapézio tem apenas um par de lados paralelos, enquanto a figura tem dois."
+    },
+    "explicacao_acerto": "Correto! Dois pares de lados opostos paralelos e congruentes sem ângulos retos definem um paralelogramo.",
+    "explicacao_erro": "A resposta certa é Paralelogramo. Como os lados opostos são iguais (8 e 5 cm) e não há ângulos de 90°, trata-se de um paralelogramo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q083",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é a classificação exata do quadrilátero mostrado na figura, que possui um único par de lados paralelos (bases de 6 cm e 10 cm) e dois ângulos retos?",
+    "imagem": {
+      "descricao": "Trapézio retângulo com bases paralelas de 6 cm e 10 cm, altura de 5 cm e dois ângulos retos.",
+      "arquivo": "9G1.6_q083.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Trapézio retângulo",
+      "Trapézio isósceles",
+      "Retângulo",
+      "Trapézio escaleno"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "No trapézio isósceles os lados não paralelos são congruentes e não há ângulos retos.",
+      "C": "No retângulo os dois pares de lados opostos são paralelos e iguais.",
+      "D": "No trapézio escaleno não há ângulos retos."
+    },
+    "explicacao_acerto": "Correto! Um trapézio que possui um lado perpendicular às bases (formando dois ângulos de 90°) chama-se trapézio retângulo.",
+    "explicacao_erro": "A resposta certa é Trapézio retângulo. Apenas um par de lados paralelos define o trapézio, e os dois ângulos de 90° o classificam como retângulo.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q084",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No losango da figura, os ângulos agudos opostos medem 70°. Qual é a medida, em graus, de cada ângulo obtuso x? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Losango com ângulos agudos opostos de 70° e ângulos obtusos opostos medindo x.",
+      "arquivo": "9G1.6_q084.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "110",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "220",
+        "motivo": "Calculou 360 − 140 = 220, mas esqueceu de dividir por 2."
+      },
+      {
+        "resposta": "20",
+        "motivo": "Subtraiu 70° de 90° em vez de 180°."
+      }
+    ],
+    "explicacao_acerto": "Correto! Em um losango, ângulos consecutivos somam 180°: x = 180° − 70° = 110°.",
+    "explicacao_erro": "Os ângulos consecutivos de um losango são suplementares: 180° − 70° = 110°.",
+    "conta": "180 - 70",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q085",
+    "habilidade": "9G1.6",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Três ângulos internos de um quadrilátero medem 80°, 95° e 110°. Qual é a medida, em graus, do quarto ângulo interno? Escreva apenas o número.",
+    "resposta": "75",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "285",
+        "motivo": "Somou os três ângulos conhecidos e esqueceu de subtrair de 360°."
+      },
+      {
+        "resposta": "85",
+        "motivo": "Erro de cálculo na subtração 360 − 285."
+      }
+    ],
+    "explicacao_acerto": "Correto! A soma dos ângulos internos de um quadrilátero é 360°: 360° − (80° + 95° + 110°) = 360° − 285° = 75°.",
+    "explicacao_erro": "Some os três ângulos (285°) e subtraia de 360°: 360° − 285° = 75°.",
+    "conta": "360 - (80 + 95 + 110)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q086",
+    "habilidade": "9G1.6",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Todo retângulo é, ao mesmo tempo, um quadrado e um losango.",
+    "correta": false,
+    "explicacao_acerto": "Correto! É falso: um retângulo de lados vizinhos com medidas diferentes não é quadrado nem losango.",
+    "explicacao_erro": "É falso. O retângulo tem quatro ângulos retos, mas seus lados vizinhos podem ter medidas diferentes; só quando os quatro lados são iguais ele é um quadrado e um losango.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q087",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Um triângulo que possui os três lados com medidas diferentes é classificado como:",
+    "alternativas": [
+      "Equilátero",
+      "Escaleno",
+      "Isósceles",
+      "Retângulo"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "No triângulo equilátero os três lados são iguais.",
+      "C": "No triângulo isósceles pelo menos dois lados são iguais.",
+      "D": "Retângulo classifica o triângulo pelos ângulos (um ângulo de 90°), não pelos lados."
+    },
+    "explicacao_acerto": "Correto! Triângulos com três lados de medidas distintas são chamados de escalenos.",
+    "explicacao_erro": "A resposta certa é Escaleno. Equilátero tem 3 lados iguais, isósceles tem 2 iguais e escaleno tem todos diferentes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q088",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em todo triângulo equilátero, cada um dos três ângulos internos mede exatamente:",
+    "alternativas": [
+      "60°",
+      "90°",
+      "45°",
+      "180°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "3 × 90° = 270°, o que ultrapassa a soma de 180°.",
+      "C": "3 × 45° = 135°, menor que 180°.",
+      "D": "180° é a soma dos três ângulos, e não o valor de cada um."
+    },
+    "explicacao_acerto": "Correto! Como os três ângulos são iguais e somam 180°, cada um mede 180° ÷ 3 = 60°.",
+    "explicacao_erro": "A resposta certa é 60°. Divida a soma 180° igualmente por 3.",
+    "conta": "180 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.6_q089",
+    "habilidade": "9G1.6",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual classificação corresponde ao triângulo da figura, que tem um ângulo reto e dois lados de 5 cm?",
+    "imagem": {
+      "descricao": "Triângulo retângulo isósceles com dois catetos medindo 5 cm.",
+      "arquivo": "9G1.6_q089.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "Retângulo e isósceles",
+      "Retângulo e escaleno",
+      "Acutângulo e equilátero",
+      "Obtusângulo e isósceles"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Dois lados são iguais (5 cm), então é isósceles.",
+      "C": "Possui um ângulo reto (90°).",
+      "D": "Não possui ângulo maior que 90°."
+    },
+    "explicacao_acerto": "Correto! Tem um ângulo de 90° (retângulo) e dois lados congruentes (isósceles).",
+    "explicacao_erro": "A resposta certa é Retângulo e isósceles.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

@@ -41,8 +41,7 @@ export async function render(container, params) {
     ? `Cada partida terminada vale ${MOEDAS_POR_PARTIDA} moedas, até ${PARTIDAS_PAGAS_POR_DIA} por dia. Hoje ainda ${restam === 1 ? 'vale 1 partida' : `valem ${restam} partidas`}.`
     : 'Você já ganhou as moedas dos jogos hoje. Pode continuar jogando pelo recorde.';
   container.innerHTML = `<div class="pilha">
-    <div class="linha linha--entre"><h1>Jogos e laboratórios</h1>
-      <button type="button" class="botao botao--fantasma botao--compacto" id="jogos-voltar">Voltar</button></div>
+    <h1 class="sr">Jogos e laboratórios</h1>
     <section class="card pilha-sm" aria-labelledby="t-jogos">
       <h2 id="t-jogos">Jogos rápidos</h2>
       <p class="pequeno suave jogo-aviso" data-aviso-moedas>${ICONES.moeda} ${aviso} Jogos não valem XP nem mudam o seu domínio.</p>
@@ -52,12 +51,8 @@ export async function render(container, params) {
       <h2 id="t-labs">Laboratórios interativos</h2>
       <p class="pequeno suave">Mexa nos números e veja a Matemática mudar na hora.</p>
       <div class="labs-grade">${LABS.map((l) => `<a class="lab-card" href="#/labs/${l.id}" data-lab="${l.id}">
-        <span class="pequeno suave">${esc(l.cod)}</span><strong>${esc(l.titulo)}</strong>
+        <strong>${esc(l.titulo)}</strong>
         <span class="pequeno suave">${esc(l.sub)}</span></a>`).join('')}</div>
     </section>
   </div>`;
-  // Volta para onde veio (Início ou Perfil); aberto direto pelo endereço, vai para a Início.
-  container.querySelector('#jogos-voltar').addEventListener('click', () => {
-    if (history.length > 1) history.back(); else location.hash = '#/home';
-  });
 }

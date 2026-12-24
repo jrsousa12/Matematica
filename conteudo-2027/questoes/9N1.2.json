@@ -538,5 +538,1291 @@
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
     }
+  },
+  {
+    "id": "9N1.2_q071",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as ordens de um número decimal registrado em uma balança. Qual número está representado?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadro de ordens",
+        "cabecalho": [
+          "U",
+          "d",
+          "c"
+        ],
+        "linhas": [
+          [
+            "3",
+            "5",
+            "2"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "3,52",
+      "35,2",
+      "0,352",
+      "3,25"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Deslocou a vírgula uma casa para a direita (35 inteiros e 2 décimos).",
+      "C": "Deslocou a vírgula uma casa para a esquerda, zerando as unidades.",
+      "D": "Trocou a ordem dos décimos (5) pela dos centésimos (2)."
+    },
+    "explicacao_acerto": "Correto! 3 unidades + 5 décimos + 2 centésimos = 3 + 0,5 + 0,02 = 3,52.",
+    "explicacao_erro": "Componha cada ordem: 3 × 1 + 5 × 0,1 + 2 × 0,01 = 3,52.",
+    "conta": "3 + 5*0,1 + 2*0,01",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q072",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Cada barra inteira vale 1 unidade e está dividida em 10 décimos. Qual composição aditiva representa o total pintado na figura?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 10,
+        "pintadas": 14
+      }
+    },
+    "alternativas": [
+      "1 + 0,04",
+      "1 + 0,4",
+      "10 + 0,4",
+      "1 + 4"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "0,04 representa 4 centésimos, mas cada parte vale 1 décimo (0,1).",
+      "C": "Contou a barra inteira como 10 unidades em vez de 1 unidade.",
+      "D": "Somou as 4 partes como inteiros (4) em vez de décimos (0,4)."
+    },
+    "explicacao_acerto": "Correto! Há 1 barra completa (1) mais 4 décimos (0,4): 1 + 0,4 = 1,4.",
+    "explicacao_erro": "Uma barra inteira vale 1 e 4 partes de 10 valem 0,4. Logo, a composição é 1 + 0,4.",
+    "conta": "1 + 4*0,1",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q073",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o intervalo entre 1 e 2 está dividido em 5 partes iguais. Qual composição representa o ponto A?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 1,
+        "fim": 2,
+        "passo": 1,
+        "subdivisoes": 4,
+        "pontos": [
+          {
+            "valor": 1.4,
+            "rotulo": "A"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "alternativas": [
+      "1 + 0,2",
+      "1 + 0,04",
+      "1 + 0,4",
+      "1 + 0,6"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "1 + 0,2 fica na primeira marca após o 1, não na segunda.",
+      "B": "Confundiu 4 décimos (0,4) com 4 centésimos (0,04).",
+      "D": "1 + 0,6 fica na terceira marca após o 1."
+    },
+    "explicacao_acerto": "Correto! Cada parte vale 0,2; na 2ª marca após o 1 temos 1 + 2 × 0,2 = 1 + 0,4 = 1,4.",
+    "explicacao_erro": "Dividindo 1 unidade em 5 partes iguais, cada marca vale 0,2. O ponto A está em 1 + 0,4.",
+    "conta": "1 + 2*0,2",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q074",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela lista a decomposição em moedas usada por quatro alunos. Qual é o valor total da linha destacada?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Moedas no cofrinho",
+        "cabecalho": [
+          "Aluno",
+          "R$ 1",
+          "R$ 0,10"
+        ],
+        "linhas": [
+          [
+            "Ana",
+            "2",
+            "5"
+          ],
+          [
+            "Beto",
+            "4",
+            "3"
+          ],
+          [
+            "Cris",
+            "6",
+            "7"
+          ]
+        ],
+        "destacarLinha": 2
+      }
+    },
+    "alternativas": [
+      "R$ 4,03",
+      "R$ 3,40",
+      "R$ 43,00",
+      "R$ 4,30"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Tratou as 3 moedas de R$ 0,10 como 3 centésimos (R$ 0,03).",
+      "B": "Inverteu a quantidade de moedas de R$ 1 com as de R$ 0,10.",
+      "C": "Somou como dezenas e unidades (40 + 3) sem a vírgula."
+    },
+    "explicacao_acerto": "Correto! Beto tem 4 × 1 + 3 × 0,10 = 4 + 0,30 = R$ 4,30.",
+    "explicacao_erro": "Na linha destacada (Beto): 4 moedas de R$ 1 e 3 moedas de R$ 0,10 formam R$ 4,30.",
+    "conta": "4*1 + 3*0,1",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q075",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "No mapa da malha, o caminho sai da origem (0, 0) e vai até a Padaria. Qual soma representa o deslocamento horizontal mais o vertical?",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 5,
+        "linhas": 4,
+        "eixos": true,
+        "passo": 0.1,
+        "unidade": "km",
+        "caminhos": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          }
+        ],
+        "pontos": [
+          {
+            "x": 3,
+            "y": 2,
+            "rotulo": "Padaria"
+          }
+        ]
+      }
+    },
+    "alternativas": [
+      "0,3 + 0,2",
+      "0,03 + 0,02",
+      "3 + 2",
+      "0,2 + 0,4"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Usou centésimos (0,01) em vez de décimos (0,1).",
+      "C": "Ignorou o valor de cada intervalo no eixo (0,1 km).",
+      "D": "Leu valores incorretos nos eixos."
+    },
+    "explicacao_acerto": "Correto! São 0,3 km na horizontal mais 0,2 km na vertical: 0,3 + 0,2 = 0,5 km.",
+    "explicacao_erro": "Leia os eixos: o caminho avança até 0,3 no eixo x e sobe até 0,2 no eixo y (0,3 + 0,2).",
+    "conta": "0,3 + 0,2",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q076",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe o quadro de ordens da figura. Qual é o número decimal formado?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Decomposição por ordens",
+        "cabecalho": [
+          "D",
+          "U",
+          "d",
+          "c"
+        ],
+        "linhas": [
+          [
+            "1",
+            "0",
+            "4",
+            "8"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "1,48",
+      "10,48",
+      "104,8",
+      "10,048"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Descartou o zero na ordem das unidades.",
+      "C": "Colocou a vírgula depois dos décimos.",
+      "D": "Inseriu um zero extra entre a vírgula e o 4."
+    },
+    "explicacao_acerto": "Correto! 10 + 0 + 0,4 + 0,08 = 10,48.",
+    "explicacao_erro": "Mantenha cada algarismo em sua ordem: 1 dezena (10), 0 unidades, 4 décimos (0,4) e 8 centésimos (0,08) = 10,48.",
+    "conta": "10 + 0 + 0,4 + 0,08",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q077",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Cada disco da figura representa 1 inteiro dividido em 4 partes iguais. Qual soma representa a parte pintada?",
+    "figura": {
+      "molde": "fracao_pizza",
+      "dados": {
+        "partes": 4,
+        "pintadas": 7
+      }
+    },
+    "alternativas": [
+      "1 + 0,25",
+      "1 + 0,5",
+      "1 + 0,75",
+      "2 + 0,25"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "0,25 corresponde à parte não pintada (1 quarto).",
+      "B": "0,5 corresponde a apenas 2 quartos pintados no segundo disco.",
+      "D": "O segundo disco não está completo; faltam 1 quarto para 2 inteiros."
+    },
+    "explicacao_acerto": "Correto! Há 1 inteiro completo (1) e 3 quartos (0,75): 1 + 0,75 = 1,75.",
+    "explicacao_erro": "Cada parte vale 1 ÷ 4 = 0,25. Há 1 disco inteiro mais 3 partes: 1 + 3 × 0,25 = 1 + 0,75.",
+    "conta": "1 + 3*0,25",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q078",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o ponto B está exatamente no meio entre 2 e 3. Qual decomposição representa o ponto B?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 2,
+        "fim": 4,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 2.5,
+            "rotulo": "B"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "alternativas": [
+      "2 + 0,05",
+      "3 + 0,5",
+      "2 + 0,2",
+      "2 + 0,5"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "0,05 é cinco centésimos, não cinco décimos.",
+      "B": "3 + 0,5 fica entre 3 e 4, não entre 2 e 3.",
+      "C": "2 + 0,2 fica mais próximo de 2 do que a metade."
+    },
+    "explicacao_acerto": "Correto! A metade entre 2 e 3 é 2,5 = 2 + 0,5.",
+    "explicacao_erro": "Entre 2 e 3, o ponto médio vale 2 inteiros mais 5 décimos: 2 + 0,5.",
+    "conta": "2 + 0,5",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q079",
+    "habilidade": "9N1.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Componha o número mostrado na tabela de ordens. Escreva a resposta na forma decimal.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Valor posicional",
+        "cabecalho": [
+          "U",
+          "d",
+          "c",
+          "m"
+        ],
+        "linhas": [
+          [
+            "5",
+            "0",
+            "3",
+            "6"
+          ]
+        ]
+      }
+    },
+    "resposta": "5,036",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "5,36",
+        "motivo": "Omitiu o zero da casa dos décimos."
+      },
+      {
+        "resposta": "50,36",
+        "motivo": "Colocou a vírgula após os décimos."
+      }
+    ],
+    "explicacao_acerto": "Correto! 5 + 0 × 0,1 + 3 × 0,01 + 6 × 0,001 = 5,036.",
+    "explicacao_erro": "Mantenha o 0 nos décimos: 5 + 0,03 + 0,006 = 5,036.",
+    "conta": "5 + 0*0,1 + 3*0,01 + 6*0,001",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q080",
+    "habilidade": "9N1.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Cada barra vale 1 unidade (10 décimos). Escreva na forma decimal o número formado pelas barras pintadas na figura.",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 10,
+        "pintadas": 23
+      }
+    },
+    "resposta": "2,3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "2,03",
+        "motivo": "Escreveu 3 centésimos em vez de 3 décimos."
+      },
+      {
+        "resposta": "23",
+        "motivo": "Contou os décimos como inteiros."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2 barras inteiras + 3 décimos = 2 + 0,3 = 2,3.",
+    "explicacao_erro": "São 2 barras completas (2) e 3 partes de 10 (0,3): 2 + 0,3 = 2,3.",
+    "conta": "2 + 3*0,1",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q081",
+    "habilidade": "9N1.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na malha do parque, o trajeto vai de (0, 0) até o Lago seguindo as setas. Somando os deslocamentos horizontal e vertical, qual distância total é percorrida? Escreva na forma decimal.",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 5,
+        "linhas": 4,
+        "eixos": true,
+        "passo": 0.5,
+        "unidade": "km",
+        "caminhos": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 3,
+            "rotulo": "Lago"
+          }
+        ]
+      }
+    },
+    "resposta": "2,5",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "Somou o número de quadradinhos sem usar o passo 0,5 km."
+      },
+      {
+        "resposta": "1",
+        "motivo": "Contou apenas o trecho horizontal."
+      }
+    ],
+    "explicacao_acerto": "Correto! Horizontal = 1 km e vertical = 1,5 km; 1 + 1,5 = 2,5 km.",
+    "explicacao_erro": "Leia os eixos: 1,0 km em x e 1,5 km em y. Somando: 1 + 1,5 = 2,5 km.",
+    "conta": "1 + 1,5",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q082",
+    "habilidade": "9N1.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O número representado na tabela pode ser escrito como 2 × 1 + 4 × 0,1 + 9 × 0,01.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadro posicional",
+        "cabecalho": [
+          "U",
+          "d",
+          "c"
+        ],
+        "linhas": [
+          [
+            "2",
+            "4",
+            "9"
+          ]
+        ]
+      }
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! 2 × 1 + 4 × 0,1 + 9 × 0,01 = 2,49.",
+    "explicacao_erro": "É verdadeiro. Cada algarismo multiplica o valor de sua ordem: 2 + 0,4 + 0,09 = 2,49.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q083",
+    "habilidade": "9N1.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o ponto P corresponde à composição 3 + 0,2.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 3,
+        "fim": 4,
+        "passo": 1,
+        "subdivisoes": 4,
+        "pontos": [
+          {
+            "valor": 3.8,
+            "rotulo": "P"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! Cada marca vale 0,2; o ponto P está na 4ª marca (3 + 0,8 = 3,8).",
+    "explicacao_erro": "É falso. P está próximo de 4, na quarta marca após o 3: 3 + 4 × 0,2 = 3,8.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q084",
+    "habilidade": "9N1.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra quantas moedas de cada valor há em um pote. O valor total é igual a 3 × 1 + 2 × 0,5 + 4 × 0,25.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Moedas no pote",
+        "categorias": [
+          "R$ 1",
+          "R$ 0,50",
+          "R$ 0,25"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              3,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! São 3 de R$ 1, 2 de R$ 0,50 e 4 de R$ 0,25, somando R$ 5,00.",
+    "explicacao_erro": "É verdadeiro. Cada barra mostra a quantidade multiplicada pelo valor da moeda: 3 + 1 + 1 = 5.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q085",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual número é obtido pela soma 9 + 0,04?",
+    "alternativas": [
+      "9,04",
+      "9,4",
+      "9,004",
+      "90,4"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "9,4 é 9 + 0,4 (quatro décimos).",
+      "C": "9,004 é 9 + 0,004 (quatro milésimos).",
+      "D": "90,4 é 90 + 0,4."
+    },
+    "explicacao_acerto": "Correto! 9 unidades + 4 centésimos = 9,04.",
+    "explicacao_erro": "O 4 está na casa dos centésimos (2ª casa após a vírgula): 9,04.",
+    "conta": "9 + 0,04",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q086",
+    "habilidade": "9N1.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Calcule a composição 10 + 7 + 0,5 + 0,03. Escreva a resposta na forma decimal.",
+    "resposta": "17,53",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "17,8",
+        "motivo": "Somou 5 décimos com 3 centésimos na mesma casa."
+      },
+      {
+        "resposta": "17,053",
+        "motivo": "Colocou zero indevido nos décimos."
+      }
+    ],
+    "explicacao_acerto": "Correto! 10 + 7 + 0,5 + 0,03 = 17,53.",
+    "explicacao_erro": "Some cada ordem separadamente: parte inteira 17, décimos 5, centésimos 3 → 17,53.",
+    "conta": "10 + 7 + 0,5 + 0,03",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q087",
+    "habilidade": "9N1.2",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um cabo tem 3 metros, 4 décimos de metro e 2 centésimos de metro. Escreva o comprimento total em metros na forma decimal.",
+    "resposta": "3,42",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "3,6",
+        "motivo": "Somou 4 décimos e 2 centésimos como 6 décimos."
+      },
+      {
+        "resposta": "34,2",
+        "motivo": "Deslocou a vírgula uma casa para a direita."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 + 0,4 + 0,02 = 3,42 m.",
+    "explicacao_erro": "Alinhe as casas decimais: 3 + 0,4 + 0,02 = 3,42 m.",
+    "conta": "3 + 0,4 + 0,02",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q088",
+    "habilidade": "9N1.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No número 8,37, o algarismo 3 ocupa a ordem dos centésimos.",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! Em 8,37, o 3 está logo após a vírgula — ordem dos décimos.",
+    "explicacao_erro": "É falso. Quem ocupa os centésimos é o 7; o 3 ocupa os décimos.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q089",
+    "habilidade": "9N1.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A decomposição aditiva de 0,68 é 6 + 8.",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! Em 0,68, o 6 vale 0,6 e o 8 vale 0,08: 0,6 + 0,08.",
+    "explicacao_erro": "É falso. 6 + 8 = 14; a decomposição correta de 0,68 é 0,6 + 0,08.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q090",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra quantas moedas foram separadas em quatro caixas. Qual caixa totaliza exatamente R$ 7,65?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Caixas de moedas",
+        "cabecalho": [
+          "Caixa",
+          "R$ 1",
+          "R$ 0,10",
+          "R$ 0,05"
+        ],
+        "linhas": [
+          [
+            "A",
+            "7",
+            "5",
+            "2"
+          ],
+          [
+            "B",
+            "7",
+            "6",
+            "1"
+          ],
+          [
+            "C",
+            "6",
+            "15",
+            "2"
+          ],
+          [
+            "D",
+            "7",
+            "6",
+            "3"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "Caixa A",
+      "Caixa B",
+      "Caixa C",
+      "Caixa D"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Caixa A: 7 + 0,50 + 0,10 = R$ 7,60.",
+      "C": "Caixa C: 6 + 1,50 + 0,10 = R$ 7,60.",
+      "D": "Caixa D: 7 + 0,60 + 0,15 = R$ 7,75."
+    },
+    "explicacao_acerto": "Correto! Caixa B: 7 × 1 + 6 × 0,10 + 1 × 0,05 = 7 + 0,60 + 0,05 = R$ 7,65.",
+    "explicacao_erro": "Multiplique e some cada linha. Apenas a Caixa B dá 7,65 (7 + 0,60 + 0,05).",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q091",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O gráfico indica quantas unidades, décimos e centésimos foram usados para compor um número decimal. Qual número é esse?",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Quantidade por ordem",
+        "categorias": [
+          "Unidades",
+          "Décimos",
+          "Centésimos"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              4,
+              12,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    "alternativas": [
+      "4,125",
+      "4,17",
+      "5,25",
+      "16,5"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Escreveu 12 décimos como se fossem 125 milésimos.",
+      "B": "Somou 12 + 5 sem respeitar as ordens decimais.",
+      "D": "Tratou os 12 décimos como 12 unidades (4 + 12 = 16)."
+    },
+    "explicacao_acerto": "Correto! 4 + 12 × 0,1 + 5 × 0,01 = 4 + 1,2 + 0,05 = 5,25.",
+    "explicacao_erro": "12 décimos equivalem a 1,2. Somando tudo: 4 + 1,2 + 0,05 = 5,25.",
+    "conta": "4 + 12*0,1 + 5*0,01",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q092",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na malha, cada intervalo dos eixos vale 0,25 km. Qual é a composição da distância horizontal e vertical do ponto Q?",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 5,
+        "eixos": true,
+        "passo": 0.25,
+        "unidade": "km",
+        "pontos": [
+          {
+            "x": 5,
+            "y": 3,
+            "rotulo": "Q"
+          }
+        ]
+      }
+    },
+    "alternativas": [
+      "5 + 3",
+      "1,25 + 0,5",
+      "1,5 + 0,75",
+      "1,25 + 0,75"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Ignorou a escala de 0,25 km nos eixos.",
+      "B": "Subestimou a coordenada vertical (0,5 km = 2 intervalos, não 3).",
+      "C": "Aumentou a coordenada horizontal em 1 intervalo extra."
+    },
+    "explicacao_acerto": "Correto! Em x: 5 × 0,25 = 1,25; em y: 3 × 0,25 = 0,75 → 1,25 + 0,75 = 2 km.",
+    "explicacao_erro": "Siga as guias tracejadas até os eixos: Q fica em x = 1,25 km e y = 0,75 km.",
+    "conta": "5*0,25 + 3*0,25",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q093",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o intervalo entre 0 e 1 está dividido em 4 partes iguais. Qual expressão corresponde ao ponto M?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 2,
+        "passo": 1,
+        "subdivisoes": 3,
+        "pontos": [
+          {
+            "valor": 1.75,
+            "rotulo": "M"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "alternativas": [
+      "1 + 7 × 0,1 + 5 × 0,01",
+      "1 + 5 × 0,1 + 7 × 0,01",
+      "1 + 2 × 0,25",
+      "7 × 0,025"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Inverteu décimos (7) e centésimos (5), obtendo 1,57.",
+      "C": "1 + 2 × 0,25 = 1,5, que é a marca do meio.",
+      "D": "7 × 0,025 = 0,175, dez vezes menor que 1,75."
+    },
+    "explicacao_acerto": "Correto! M está em 1,75 = 1 + 0,7 + 0,05 = 1 + 7 × 0,1 + 5 × 0,01.",
+    "explicacao_erro": "M fica 3 marcas após o 1 (cada marca = 0,25), logo 1,75 = 1 + 7 × 0,1 + 5 × 0,01.",
+    "conta": "1 + 7*0,1 + 5*0,01",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q094",
+    "habilidade": "9N1.2",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Componha o número indicado na tabela multiplicando cada quantidade pelo valor da ordem. Escreva na forma decimal.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Decomposição",
+        "cabecalho": [
+          "Ordem",
+          "Qtd"
+        ],
+        "linhas": [
+          [
+            "10",
+            "2"
+          ],
+          [
+            "0,1",
+            "15"
+          ],
+          [
+            "0,01",
+            "4"
+          ]
+        ]
+      }
+    },
+    "resposta": "21,54",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "20,154",
+        "motivo": "Tratou 15 décimos como 15 centésimos/milésimos."
+      },
+      {
+        "resposta": "21,9",
+        "motivo": "Somou 5 + 4 na mesma ordem decimal."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2 × 10 + 15 × 0,1 + 4 × 0,01 = 20 + 1,5 + 0,04 = 21,54.",
+    "explicacao_erro": "Calcule cada linha: 20 + 1,5 + 0,04 = 21,54.",
+    "conta": "2*10 + 15*0,1 + 4*0,01",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q095",
+    "habilidade": "9N1.2",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A quantidade pintada na figura equivale à decomposição 1 + 2 × <span class=\"frac\"><span>1</span><span>8</span></span> + 0,25.",
+    "figura": {
+      "molde": "fracao_pizza",
+      "dados": {
+        "partes": 8,
+        "pintadas": 12
+      }
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! 12/8 = 1,5 e 1 + 2/8 + 0,25 = 1 + 0,25 + 0,25 = 1,5.",
+    "explicacao_erro": "É verdadeiro. 1 disco inteiro (1) mais 4 oitavos (0,5) = 1,5, igual a 1 + 0,25 + 0,25.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q096",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela compara quatro decomposições. Qual alternativa identifica a ÚNICA que NÃO resulta no número 12,45?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Decomposições propostas",
+        "cabecalho": [
+          "Item",
+          "Expressão"
+        ],
+        "linhas": [
+          [
+            "A",
+            "12 + 0,4 + 0,05"
+          ],
+          [
+            "B",
+            "10 + 2,4 + 0,5"
+          ],
+          [
+            "C",
+            "11 + 14×0,1 + 5×0,01"
+          ],
+          [
+            "D",
+            "12 + 40×0,01 + 5×0,01"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "Item A",
+      "Item B",
+      "Item C",
+      "Item D"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "12 + 0,4 + 0,05 = 12,45 (correta).",
+      "C": "11 + 1,4 + 0,05 = 12,45 (correta).",
+      "D": "12 + 0,40 + 0,05 = 12,45 (correta)."
+    },
+    "explicacao_acerto": "Correto! No Item B, 10 + 2,4 + 0,5 = 12,90 (e não 12,45), pois 0,5 são 5 décimos em vez de 5 centésimos.",
+    "explicacao_erro": "O único item diferente de 12,45 é o B: 10 + 2,4 + 0,5 = 12,90.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q097",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No plano cartesiano do mapa de uma escola, cada unidade vale 1 metro. Observe o ponto E (entrada). Qual par de decomposições representa corretamente suas coordenadas (x, y)?",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -1,
+          4
+        ],
+        "y": [
+          -1,
+          4
+        ],
+        "pontos": [
+          {
+            "x": 2.5,
+            "y": 1.5,
+            "rotulo": "E"
+          }
+        ],
+        "coordenadas": false
+      }
+    },
+    "alternativas": [
+      "(1 + 0,5; 2 + 0,5)",
+      "(2 + 0,05; 1 + 0,05)",
+      "(2 + 5 × 0,1; 1 + 5 × 0,1)",
+      "(2 + 1 × 0,1; 1 + 5 × 0,1)"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Inverteu as coordenadas x e y.",
+      "B": "Escreveu 5 centésimos (0,05) em vez de 5 décimos (0,5).",
+      "D": "Na coordenada x usou 1 décimo em vez de 5 décimos."
+    },
+    "explicacao_acerto": "Correto! E está em (2,5; 1,5), ou seja, (2 + 5 × 0,1; 1 + 5 × 0,1).",
+    "explicacao_erro": "Leia primeiro o eixo x (2,5 = 2 + 5 × 0,1) e depois o eixo y (1,5 = 1 + 5 × 0,1).",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q098",
+    "habilidade": "9N1.2",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra a quantidade de fichas usadas por um aluno para montar um número decimal. Cada ficha vale 10, 0,1 ou 0,001. Qual número ele montou?",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Fichas usadas",
+        "categorias": [
+          "10",
+          "0,1",
+          "0,001"
+        ],
+        "series": [
+          {
+            "nome": "Fichas",
+            "valores": [
+              3,
+              25,
+              14
+            ]
+          }
+        ]
+      }
+    },
+    "alternativas": [
+      "30,264",
+      "32,64",
+      "302,64",
+      "32,514"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Trocou os 25 décimos por 0,25.",
+      "B": "Somou 14 milésimos como 14 centésimos (0,14).",
+      "C": "Multiplicou os valores por 10."
+    },
+    "explicacao_acerto": "Correto! 3 × 10 + 25 × 0,1 + 14 × 0,001 = 30 + 2,5 + 0,014 = 32,514.",
+    "explicacao_erro": "Calcule: 30 + 2,5 + 0,014 = 32,514.",
+    "conta": "3*10 + 25*0,1 + 14*0,001",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q099",
+    "habilidade": "9N1.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na malha de uma reserva ambiental, cada intervalo vale 0,2 km. O caminho sai da origem (0, 0) e chega ao Posto. Escreva na forma decimal a composição total do percurso.",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 7,
+        "linhas": 6,
+        "eixos": true,
+        "passo": 0.2,
+        "unidade": "km",
+        "caminhos": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                4
+              ]
+            ]
+          }
+        ],
+        "pontos": [
+          {
+            "x": 6,
+            "y": 4,
+            "rotulo": "Posto"
+          }
+        ]
+      }
+    },
+    "resposta": "2",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Somou 6 + 4 quadradinhos sem multiplicar pelo passo 0,2 km."
+      },
+      {
+        "resposta": "1,2",
+        "motivo": "Considerou apenas o deslocamento horizontal."
+      }
+    ],
+    "explicacao_acerto": "Correto! Horizontal: 6 × 0,2 = 1,2 km; vertical: 4 × 0,2 = 0,8 km; total: 1,2 + 0,8 = 2 km.",
+    "explicacao_erro": "Leia os eixos: 1,2 km em x + 0,8 km em y = 2 km.",
+    "conta": "6*0,2 + 4*0,2",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.2_q100",
+    "habilidade": "9N1.2",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A tabela mostra uma decomposição em ordens. Calcule o número decimal resultante e escreva a resposta na forma decimal.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Composição avançada",
+        "cabecalho": [
+          "Fator",
+          "Qtd"
+        ],
+        "linhas": [
+          [
+            "1",
+            "18"
+          ],
+          [
+            "0,1",
+            "23"
+          ],
+          [
+            "0,01",
+            "17"
+          ],
+          [
+            "0,001",
+            "8"
+          ]
+        ]
+      }
+    },
+    "resposta": "20,478",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "18,23178",
+        "motivo": "Apenas juntou os números após a vírgula."
+      },
+      {
+        "resposta": "20,408",
+        "motivo": "Esqueceu de somar o 7 da ordem dos centésimos."
+      }
+    ],
+    "explicacao_acerto": "Correto! 18 + 2,3 + 0,17 + 0,008 = 20,478.",
+    "explicacao_erro": "Multiplique cada linha e alinhe as vírgulas: 18,000 + 2,300 + 0,170 + 0,008 = 20,478.",
+    "conta": "18*1 + 23*0,1 + 17*0,01 + 8*0,001",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
   }
 ]

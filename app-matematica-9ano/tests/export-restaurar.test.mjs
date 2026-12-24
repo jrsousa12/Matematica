@@ -87,3 +87,24 @@ test('mensagens claras para arquivo ruim', () => {
   assert.match(lerExportacao('{"schema_version":"2.0","perfil":{}}').erro, /incompleto/);
   assert.equal(lerExportacao('').ok, false);
 });
+
+test('desafios (P6c): vão no arquivo, passam no validador do painel e voltam na troca de celular', async () => {
+  await alunoComHistorico();
+  const desafios = await import('../js/db/desafio-repo.js');
+  const { criarCodigoDesafio, lerCodigoDesafio } = await import('../js/motor/desafio.js');
+  assert.equal('desafios' in (await snap.gerarSnapshot()), false);
+  const lido = lerCodigoDesafio(criarCodigoDesafio({ bimestre: 1, mascara: 3, quantidade: 10, semente: 5 }));
+  await desafios.abrirDesafio(lido);
+  await desafios.gravarTentativa(lido.codigo, { acertos: 6, total: 10 });
+  await desafios.gravarTentativa(lido.codigo, { acertos: 9, total: 10 });
+  const antes = await snap.gerarSnapshot();
+  assert.deepEqual(antes.desafios, [{ codigo: lido.codigo, bimestre: 1, tentativas: [
+    { acertos: 6, total: 10, dia: '2027-02-15' }, { acertos: 9, total: 10, dia: '2027-02-15' }] }]);
+  const v = validarSnapshot(snap.serializar(antes), { turma_codigo: '9A-2027', agora: new Date('2027-02-16T12:00:00-03:00') });
+  assert.equal(v.ok, true, (v.erros || []).join(' | '));
+  for (const t of Object.values(db.tabelas)) await t.clear();
+  await carregarConteudo2027(db);
+  await hab.restaurarProgresso(paraBanco(lerExportacao(snap.serializar(antes)).snapshot, await hab.listarHabilidades()));
+  assert.deepEqual((await snap.gerarSnapshot()).desafios, antes.desafios);
+  assert.equal((await desafios.obterDesafio(lido.codigo)).tentativas.length, 2);
+});

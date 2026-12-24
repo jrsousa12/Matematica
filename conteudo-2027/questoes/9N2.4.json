@@ -1,529 +1,1953 @@
 [
   {
-    "id": "9N2.4_q051",
+    "id": "9N2.4_q071",
     "habilidade": "9N2.4",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
-    "enunciado": "A equação x + 9 = 15 tem como solução no conjunto dos números naturais o valor:",
-    "explicacao_acerto": "Correto! Subtraindo 9 dos dois lados: x = 15 − 9 = 6.",
-    "explicacao_erro": "A resposta certa é 6. Passe o 9 subtraindo: x = 15 − 9 = 6.",
+    "contextualizada": true,
+    "enunciado": "Na tabela, estão registrados os horários de saída de dois ônibus a partir das 8h. Qual é o intervalo de tempo até eles saírem juntos novamente?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Saída de ônibus (min)",
+        "cabecalho": [
+          "Linha",
+          "Intervalo"
+        ],
+        "linhas": [
+          [
+            "Azul",
+            "4 min"
+          ],
+          [
+            "Verde",
+            "6 min"
+          ]
+        ]
+      }
+    },
     "alternativas": [
-      "6",
-      "24",
-      "5",
-      "7"
+      "12 min",
+      "10 min",
+      "24 min",
+      "2 min"
     ],
     "correta": "A",
     "explicacao_alternativas": {
-      "B": "Foi somado 15 + 9 = 24 em vez de subtrair 9.",
-      "C": "5 + 9 = 14, e não 15.",
-      "D": "7 + 9 = 16, e não 15."
+      "B": "Somou 4 + 6 em vez de calcular o MMC.",
+      "C": "Calculou 4 × 6, que é múltiplo comum mas não o mínimo.",
+      "D": "Calculou o MDC (2) em vez do MMC (12)."
     },
+    "explicacao_acerto": "Correto! Múltiplos de 4: 4, 8, 12...; de 6: 6, 12... → MMC(4, 6) = 12 min.",
+    "explicacao_erro": "Encontre o menor múltiplo comum entre 4 e 6: 12 min.",
+    "conta": "12",
     "uso": "pratica",
     "ativa": true,
     "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+      "tipo": "ia"
     }
   },
   {
-    "id": "9N2.4_q052",
+    "id": "9N2.4_q072",
     "habilidade": "9N2.4",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": true,
-    "enunciado": "O triplo de um número somado com 4 é igual a 22. Qual equação representa essa situação?",
-    "explicacao_acerto": "Correto! 'O triplo de um número' é 3x, 'somado com 4' é + 4, resultando em 3x + 4 = 22.",
-    "explicacao_erro": "A resposta certa é 3x + 4 = 22. Represente o triplo do número por 3x e some 4.",
+    "contextualizada": false,
+    "enunciado": "Observe os múltiplos marcados na reta numérica. Qual número é múltiplo comum de 2 e 3?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 10,
+        "passo": 2,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 4,
+            "rotulo": "A"
+          },
+          {
+            "valor": 6,
+            "rotulo": "B"
+          },
+          {
+            "valor": 9,
+            "rotulo": "C"
+          }
+        ],
+        "ocultar": []
+      }
+    },
     "alternativas": [
-      "x + 3 + 4 = 22",
-      "3x + 4 = 22",
-      "3(x + 4) = 22",
-      "3x − 4 = 22"
+      "A (4)",
+      "B (6)",
+      "C (9)",
+      "Nenhum"
     ],
     "correta": "B",
     "explicacao_alternativas": {
-      "A": "x + 3 é o número mais 3, e não o triplo do número (3x).",
-      "C": "3(x + 4) é o triplo da soma do número com 4.",
-      "D": "O sinal deveria ser de adição (+ 4), e não subtração."
+      "A": "4 não é múltiplo de 3.",
+      "C": "9 não é múltiplo de 2.",
+      "D": "6 é múltiplo de ambos."
     },
+    "explicacao_acerto": "Correto! 6 é divisível por 2 (6÷2=3) e por 3 (6÷3=2).",
+    "explicacao_erro": "Procure o ponto divisível por 2 e por 3 ao mesmo tempo: B (6).",
     "uso": "pratica",
     "ativa": true,
     "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+      "tipo": "ia"
     }
   },
   {
-    "id": "9N2.4_q053",
-    "habilidade": "9N2.4",
-    "tipo": "multipla_escolha",
-    "dificuldade": "facil",
-    "contextualizada": false,
-    "enunciado": "Qual é a raiz da equação 4x − 5 = 19?",
-    "explicacao_acerto": "Correto! 4x = 19 + 5 → 4x = 24 → x = 24 ÷ 4 = 6.",
-    "explicacao_erro": "A resposta certa é 6. Some 5 aos dois lados (4x = 24) e divida por 4: x = 6.",
-    "alternativas": [
-      "3,5",
-      "14",
-      "6",
-      "5"
-    ],
-    "correta": "C",
-    "explicacao_alternativas": {
-      "A": "Foi subtraído 5 de 19 (19 − 5 = 14) em vez de somar 5.",
-      "B": "14 é apenas 19 − 5, sem dividir por 4.",
-      "D": "4 × 5 − 5 = 15, e não 19."
-    },
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q054",
+    "id": "9N2.4_q073",
     "habilidade": "9N2.4",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Carlos comprou 2 cadernos de mesmo preço e pagou com uma nota de R$ 50,00, recebendo R$ 14,00 de troco. Quanto custou cada caderno?",
-    "explicacao_acerto": "Correto! Os 2 cadernos custaram 50 − 14 = R$ 36,00; dividindo por 2, cada um custou R$ 18,00.",
-    "explicacao_erro": "A resposta certa é R$ 18,00. Monte a equação 2x + 14 = 50 → 2x = 36 → x = 18.",
-    "alternativas": [
-      "R$ 32,00",
-      "R$ 36,00",
-      "R$ 25,00",
-      "R$ 18,00"
-    ],
-    "correta": "D",
-    "explicacao_alternativas": {
-      "A": "Foi somado o troco (50 + 14 = 64) em vez de subtrair.",
-      "B": "R$ 36,00 foi o valor gasto nos 2 cadernos juntos, faltando dividir por 2.",
-      "C": "R$ 25,00 seria o valor se não houvesse troco."
+    "enunciado": "A tabela mostra quantas frutas serão divididas em cestas iguais, sem sobra. Qual é o MAIOR número de cestas possíveis?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Frutas disponíveis",
+        "cabecalho": [
+          "Fruta",
+          "Qtd"
+        ],
+        "linhas": [
+          [
+            "Maçã",
+            "8"
+          ],
+          [
+            "Pera",
+            "12"
+          ]
+        ]
+      }
     },
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q055",
-    "habilidade": "9N2.4",
-    "tipo": "numerica",
-    "dificuldade": "facil",
-    "contextualizada": false,
-    "enunciado": "Resolva a equação 5x + 3 = 38 e escreva o valor de x.",
-    "explicacao_acerto": "Correto! 5x = 38 − 3 → 5x = 35 → x = 35 ÷ 5 = 7.",
-    "explicacao_erro": "Subtraia 3 dos dois lados (5x = 35) e divida por 5: x = 7.",
-    "resposta": "7",
-    "forma": "decimal",
-    "erros_previstos": [
-      {
-        "resposta": "8,2",
-        "motivo": "Somou 38 + 3 = 41 em vez de subtrair 3."
-      },
-      {
-        "resposta": "35",
-        "motivo": "Subtraíu 38 − 3 = 35, mas esqueceu de dividir por 5."
-      }
-    ],
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q056",
-    "habilidade": "9N2.4",
-    "tipo": "numerica",
-    "dificuldade": "facil",
-    "contextualizada": true,
-    "enunciado": "A soma de dois números inteiros consecutivos é igual a 45. Qual é o MENOR desses dois números?",
-    "explicacao_acerto": "Correto! Fazendo x + (x + 1) = 45 → 2x + 1 = 45 → 2x = 44 → x = 22.",
-    "explicacao_erro": "Represente os números por x e x + 1: 2x + 1 = 45 → 2x = 44 → x = 22.",
-    "resposta": "22",
-    "forma": "decimal",
-    "erros_previstos": [
-      {
-        "resposta": "23",
-        "motivo": "Escreveu o maior dos dois números consecutivos (22 e 23) em vez do menor."
-      },
-      {
-        "resposta": "22,5",
-        "motivo": "Dividiu 45 por 2 sem considerar que os números são consecutivos (x e x + 1)."
-      }
-    ],
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q057",
-    "habilidade": "9N2.4",
-    "tipo": "multipla_escolha",
-    "dificuldade": "media",
-    "contextualizada": false,
-    "enunciado": "Qual é a solução da equação 7x − 8 = 3x + 12?",
-    "explicacao_acerto": "Correto! Isolando x: 7x − 3x = 12 + 8 → 4x = 20 → x = 5.",
-    "explicacao_erro": "A resposta certa é 5. Agrupe os termos com x à esquerda (7x − 3x = 4x) e os números à direita (12 + 8 = 20): x = 5.",
     "alternativas": [
-      "1",
-      "5",
       "2",
-      "10"
-    ],
-    "correta": "B",
-    "explicacao_alternativas": {
-      "A": "O −8 foi passado subtraindo (12 − 8 = 4) em vez de somar (12 + 8 = 20).",
-      "C": "Os termos em x foram somados (7x + 3x = 10x) em vez de subtraídos.",
-      "D": "Foi dividido 20 por 2 em vez de dividir 20 por 4."
-    },
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q058",
-    "habilidade": "9N2.4",
-    "tipo": "multipla_escolha",
-    "dificuldade": "media",
-    "contextualizada": false,
-    "enunciado": "Resolvendo a equação 3(x − 2) + 4 = 16, encontramos x igual a:",
-    "explicacao_acerto": "Correto! Aplicando a distributiva: 3x − 6 + 4 = 16 → 3x − 2 = 16 → 3x = 18 → x = 6.",
-    "explicacao_erro": "A resposta certa é 6. Desenvolva os parênteses: 3x − 6 + 4 = 16 → 3x = 18 → x = 6.",
-    "alternativas": [
+      "3",
       "4",
-      "8",
-      "6",
-      "5"
+      "24"
     ],
     "correta": "C",
     "explicacao_alternativas": {
-      "A": "Ao aplicar a distributiva, foi feito 3x − 2 em vez de 3x − 6.",
-      "B": "Os sinais de −6 e +4 foram somados como −10.",
-      "D": "3(5 − 2) + 4 = 13, e não 16."
+      "A": "2 divide 8 e 12, mas não é o maior.",
+      "B": "3 não divide 8 sem deixar resto.",
+      "D": "24 é o MMC, não o MDC."
     },
+    "explicacao_acerto": "Correto! Os divisores comuns de 8 e 12 são 1, 2 e 4 → MDC(8, 12) = 4 cestas.",
+    "explicacao_erro": "Liste divisores: D(8)={1,2,4,8}, D(12)={1,2,3,4,6,12}. O maior comum é 4.",
     "uso": "pratica",
     "ativa": true,
     "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+      "tipo": "ia"
     }
   },
   {
-    "id": "9N2.4_q059",
+    "id": "9N2.4_q074",
     "habilidade": "9N2.4",
     "tipo": "multipla_escolha",
-    "dificuldade": "media",
-    "contextualizada": true,
-    "enunciado": "Um retângulo tem perímetro igual a 42 cm. Sabendo que o comprimento mede o dobro da largura, qual é a medida da largura desse retângulo?",
-    "explicacao_acerto": "Correto! O perímetro é x + 2x + x + 2x = 6x = 42 → x = 7 cm.",
-    "explicacao_erro": "A resposta certa é 7 cm. Com largura x e comprimento 2x, o perímetro é 2(x + 2x) = 6x = 42 → x = 7 cm.",
-    "alternativas": [
-      "7 cm",
-      "14 cm",
-      "21 cm",
-      "6 cm"
-    ],
-    "correta": "A",
-    "explicacao_alternativas": {
-      "B": "14 cm é a medida do comprimento (2x), e não da largura (x).",
-      "C": "21 cm é a soma de um comprimento com uma largura (semiperímetro), faltando dividir por 3.",
-      "D": "6 × 6 = 36 cm de perímetro, e não 42 cm."
-    },
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q060",
-    "habilidade": "9N2.4",
-    "tipo": "multipla_escolha",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "contextualizada": false,
-    "enunciado": "Qual é a raiz da equação <span class=\"frac\"><span>x</span><span>3</span></span> + 5 = 9?",
-    "explicacao_acerto": "Correto! Subtraindo 5: <span class=\"frac\"><span>x</span><span>3</span></span> = 4 → x = 4 × 3 = 12.",
-    "explicacao_erro": "A resposta certa é 12. Passe o 5 subtraindo (<span class=\"frac\"><span>x</span><span>3</span></span> = 4) e multiplique por 3: x = 12.",
+    "enunciado": "O gráfico mostra a quantidade de alunos em duas turmas. Queremos formar grupos iguais em cada turma, sem sobras, com o maior número possível de alunos por grupo. Quantos alunos terá cada grupo?",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Alunos por turma",
+        "categorias": [
+          "9º A",
+          "9º B"
+        ],
+        "series": [
+          {
+            "nome": "Alunos",
+            "valores": [
+              10,
+              15
+            ]
+          }
+        ]
+      }
+    },
     "alternativas": [
-      "42",
-      "27",
-      "4",
-      "12"
+      "2",
+      "3",
+      "30",
+      "5"
     ],
     "correta": "D",
     "explicacao_alternativas": {
-      "A": "Foi somado 9 + 5 = 14 antes de multiplicar por 3.",
-      "B": "9 foi multiplicado por 3 sem subtrair o 5 antes.",
-      "C": "Foi subtraído 9 − 5 = 4, esquecendo de multiplicar por 3."
+      "A": "2 não divide 15.",
+      "B": "3 não divide 10.",
+      "C": "30 é o MMC, não o MDC."
     },
+    "explicacao_acerto": "Correto! MDC(10, 15) = 5 alunos por grupo.",
+    "explicacao_erro": "Encontre o maior divisor comum de 10 e 15: 5.",
     "uso": "pratica",
     "ativa": true,
     "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+      "tipo": "ia"
     }
   },
   {
-    "id": "9N2.4_q061",
+    "id": "9N2.4_q075",
     "habilidade": "9N2.4",
     "tipo": "multipla_escolha",
-    "dificuldade": "media",
+    "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Hoje, a idade de Pedro é o triplo da idade de seu filho. Daqui a 10 anos, a soma das idades dos dois será 68 anos. Qual é a idade atual do filho?",
-    "explicacao_acerto": "Correto! Hoje têm x e 3x; daqui a 10 anos: (x + 10) + (3x + 10) = 68 → 4x + 20 = 68 → 4x = 48 → x = 12 anos.",
-    "explicacao_erro": "A resposta certa é 12 anos. Some 10 anos às duas idades: (x + 10) + (3x + 10) = 68 → 4x = 48 → x = 12.",
-    "alternativas": [
-      "14 anos",
-      "12 anos",
-      "17 anos",
-      "36 anos"
-    ],
-    "correta": "B",
-    "explicacao_alternativas": {
-      "A": "Foi somado 10 apenas uma vez (4x + 10 = 68) em vez de somar 10 anos para cada um.",
-      "C": "68 foi dividido diretamente por 4 sem descontar os 20 anos futuros.",
-      "D": "36 anos é a idade atual de Pedro (3x), e não do filho (x)."
+    "enunciado": "Na malha (6 × 4), cada quadradinho representa uma lajota. Se um corredor tem comprimento igual a um divisor de 24, qual das medidas abaixo é possível?",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true
+      }
     },
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q062",
-    "habilidade": "9N2.4",
-    "tipo": "numerica",
-    "dificuldade": "media",
-    "contextualizada": false,
-    "enunciado": "Determine o valor de x na equação 4(2x − 1) = 3(x + 2) + 5.",
-    "explicacao_acerto": "Correto! Desenvolvendo: 8x − 4 = 3x + 6 + 5 → 8x − 3x = 11 + 4 → 5x = 15 → x = 3.",
-    "explicacao_erro": "Aplique a distributiva: 8x − 4 = 3x + 11. Isolando x: 5x = 15 → x = 3.",
-    "resposta": "3",
-    "forma": "decimal",
-    "erros_previstos": [
-      {
-        "resposta": "1",
-        "motivo": "Errou os sinais ao transpor os termos constantes."
-      },
-      {
-        "resposta": "2,2",
-        "motivo": "Somou os termos em x (8x + 3x = 11x) em vez de subtrair."
-      }
-    ],
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q063",
-    "habilidade": "9N2.4",
-    "tipo": "numerica",
-    "dificuldade": "media",
-    "contextualizada": true,
-    "enunciado": "Em um estacionamento há carros (4 rodas) e motos (2 rodas), totalizando 18 veículos e 56 rodas. Quantos carros há nesse estacionamento?",
-    "explicacao_acerto": "Correto! Sendo x carros e (18 − x) motos: 4x + 2(18 − x) = 56 → 2x + 36 = 56 → 2x = 20 → x = 10 carros.",
-    "explicacao_erro": "Monte 4x + 2(18 − x) = 56 → 4x + 36 − 2x = 56 → 2x = 20 → x = 10 carros.",
-    "resposta": "10",
-    "forma": "decimal",
-    "erros_previstos": [
-      {
-        "resposta": "8",
-        "motivo": "Calculou o número de motos (8) em vez do número de carros (10)."
-      },
-      {
-        "resposta": "14",
-        "motivo": "Dividiu 56 por 4 sem descontar as motos."
-      }
-    ],
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q064",
-    "habilidade": "9N2.4",
-    "tipo": "verdadeiro_falso",
-    "dificuldade": "media",
-    "contextualizada": false,
-    "enunciado": "O número −3 é raiz da equação 2x + 10 = 4.",
-    "explicacao_acerto": "Correto! Substituindo x = −3: 2(−3) + 10 = −6 + 10 = 4, tornando a igualdade verdadeira.",
-    "explicacao_erro": "Substitua x por −3: 2 × (−3) + 10 = −6 + 10 = 4, portanto −3 é solução da equação.",
-    "correta": true,
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q065",
-    "habilidade": "9N2.4",
-    "tipo": "verdadeiro_falso",
-    "dificuldade": "media",
-    "contextualizada": false,
-    "enunciado": "As equações 2x + 6 = 14 e 3x − 1 = 11 possuem exatamente a mesma solução.",
-    "explicacao_acerto": "Correto! Na primeira, 2x = 8 → x = 4; na segunda, 3x = 12 → x = 4. Ambas têm solução x = 4.",
-    "explicacao_erro": "Resolvendo cada uma: 2x = 14 − 6 = 8 → x = 4; e 3x = 11 + 1 = 12 → x = 4.",
-    "correta": true,
-    "uso": "pratica",
-    "ativa": true,
-    "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
-    }
-  },
-  {
-    "id": "9N2.4_q066",
-    "habilidade": "9N2.4",
-    "tipo": "multipla_escolha",
-    "dificuldade": "dificil",
-    "contextualizada": false,
-    "enunciado": "Qual é a solução da equação fracionária <span class=\"frac\"><span>x + 1</span><span>2</span></span> + <span class=\"frac\"><span>x − 2</span><span>3</span></span> = 4?",
-    "explicacao_acerto": "Correto! Multiplicando tudo pelo MMC(2, 3) = 6: 3(x + 1) + 2(x − 2) = 24 → 3x + 3 + 2x − 4 = 24 → 5x − 1 = 24 → 5x = 25 → x = 5.",
-    "explicacao_erro": "A resposta certa é 5. Multiplique a equação por 6: 3(x + 1) + 2(x − 2) = 24 → 5x − 1 = 24 → x = 5.",
     "alternativas": [
+      "8",
       "5",
-      "4",
-      "6",
-      "7"
+      "7",
+      "9"
     ],
     "correta": "A",
     "explicacao_alternativas": {
-      "B": "O lado direito (4) não foi multiplicado pelo MMC 6.",
-      "C": "Erro de sinal ao desenvolver 3(x + 1) + 2(x − 2).",
-      "D": "Substituindo x = 7: 8/2 + 5/3 = 4 + 5/3 ≠ 4."
+      "B": "24 ÷ 5 não é exata.",
+      "C": "24 ÷ 7 não é exata.",
+      "D": "24 ÷ 9 não é exata."
     },
+    "explicacao_acerto": "Correto! 24 ÷ 8 = 3, logo 8 é divisor de 24.",
+    "explicacao_erro": "Total de lajotas = 6 × 4 = 24. O único divisor nas opções é 8.",
     "uso": "pratica",
     "ativa": true,
     "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+      "tipo": "ia"
     }
   },
   {
-    "id": "9N2.4_q067",
+    "id": "9N2.4_q076",
     "habilidade": "9N2.4",
     "tipo": "multipla_escolha",
-    "dificuldade": "dificil",
+    "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Um tanque estava com <span class=\"frac\"><span>1</span><span>3</span></span> de sua capacidade cheia. Após receber 150 litros de água, passou a ficar com <span class=\"frac\"><span>3</span><span>4</span></span> de sua capacidade cheia. Qual é a capacidade total desse tanque em litros?",
-    "explicacao_acerto": "Correto! Temos <span class=\"frac\"><span>x</span><span>3</span></span> + 150 = <span class=\"frac\"><span>3x</span><span>4</span></span> → multiplicando por 12: 4x + 1.800 = 9x → 5x = 1.800 → x = 360 L.",
-    "explicacao_erro": "A resposta certa é 360 L. Resolva <span class=\"frac\"><span>3x</span><span>4</span></span> − <span class=\"frac\"><span>x</span><span>3</span></span> = 150 → <span class=\"frac\"><span>5x</span><span>12</span></span> = 150 → x = 360 L.",
+    "enunciado": "Na tabela, um alarme toca a cada 3 minutos e outro a cada 5 minutos. Depois de quantos minutos eles tocarão juntos?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Intervalo dos alarmes",
+        "cabecalho": [
+          "Alarme",
+          "Tempo"
+        ],
+        "linhas": [
+          [
+            "A",
+            "3 min"
+          ],
+          [
+            "B",
+            "5 min"
+          ]
+        ]
+      }
+    },
     "alternativas": [
-      "450 L",
-      "600 L",
-      "360 L",
-      "300 L"
+      "8 min",
+      "15 min",
+      "10 min",
+      "1 min"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Somou 3 + 5 em vez de calcular o mínimo múltiplo comum.",
+      "C": "10 não é múltiplo de 3.",
+      "D": "1 é o MDC, não o MMC."
+    },
+    "explicacao_acerto": "Correto! Como 3 e 5 são primos entre si, MMC(3, 5) = 3 × 5 = 15 min.",
+    "explicacao_erro": "Calcule o MMC de 3 e 5: 3 × 5 = 15 min.",
+    "conta": "3 * 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q077",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A barra representa 12 blocos iguais. Qual número abaixo NÃO é um divisor de 12?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 12,
+        "pintadas": 6
+      }
+    },
+    "alternativas": [
+      "3",
+      "4",
+      "5",
+      "6"
     ],
     "correta": "C",
     "explicacao_alternativas": {
-      "A": "450 L seria se 150 L correspondesse a 1/3 da capacidade.",
-      "B": "600 L seria se 150 L correspondesse a 1/4 da capacidade.",
-      "D": "300 L seria se 150 L correspondesse à metade do tanque."
+      "A": "3 é divisor de 12 (12 ÷ 3 = 4).",
+      "B": "4 é divisor de 12 (12 ÷ 4 = 3).",
+      "D": "6 é divisor de 12 (12 ÷ 6 = 2)."
     },
+    "explicacao_acerto": "Correto! 12 ÷ 5 deixa resto 2, portanto 5 não é divisor de 12.",
+    "explicacao_erro": "Divisores de 12: 1, 2, 3, 4, 6 e 12. O único que não divide é 5.",
     "uso": "pratica",
     "ativa": true,
     "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+      "tipo": "ia"
     }
   },
   {
-    "id": "9N2.4_q068",
+    "id": "9N2.4_q078",
     "habilidade": "9N2.4",
     "tipo": "multipla_escolha",
-    "dificuldade": "dificil",
-    "contextualizada": false,
-    "enunciado": "Em uma loja, cada camiseta custa R$ 35,00 e há uma taxa fixa de entrega de R$ 15,00 por pedido. Se um cliente pagou R$ 225,00 no total, quantas camisetas ele comprou?",
-    "explicacao_acerto": "Correto! Montando 35x + 15 = 225 → 35x = 210 → x = 210 ÷ 35 = 6 camisetas.",
-    "explicacao_erro": "A resposta certa é 6. Desconte a entrega (225 − 15 = 210) e divida pelo preço unitário: 210 ÷ 35 = 6.",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra a quantidade de doces em dois potes. Qual é o maior número de pacotinhos iguais que podemos montar com os dois potes, sem sobrar nenhum doce?",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Doces nos potes",
+        "categorias": [
+          "Brigadeiro",
+          "Beijinho"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              12,
+              18
+            ]
+          }
+        ]
+      }
+    },
     "alternativas": [
-      "7",
-      "5",
-      "8",
+      "2",
+      "3",
+      "4",
       "6"
     ],
     "correta": "D",
     "explicacao_alternativas": {
-      "A": "Foi somado 225 + 15 = 240 em vez de subtrair a taxa de entrega.",
-      "B": "5 × 35 + 15 = R$ 190,00, e não R$ 225,00.",
-      "C": "8 × 35 + 15 = R$ 295,00."
+      "A": "2 é divisor comum, mas não o maior.",
+      "B": "3 é divisor comum, mas não o maior.",
+      "C": "4 divide 12, mas não divide 18."
     },
+    "explicacao_acerto": "Correto! MDC(12, 18) = 6 pacotinhos.",
+    "explicacao_erro": "Divisores comuns de 12 e 18: 1, 2, 3, 6. O maior é 6.",
     "uso": "pratica",
     "ativa": true,
     "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+      "tipo": "ia"
     }
   },
   {
-    "id": "9N2.4_q069",
+    "id": "9N2.4_q079",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe os dois valores na tabela. Qual é o MMC(4, 10)? Escreva apenas o número.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Valores",
+        "cabecalho": [
+          "1º",
+          "2º"
+        ],
+        "linhas": [
+          [
+            "4",
+            "10"
+          ]
+        ]
+      }
+    },
+    "resposta": "20",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "40",
+        "motivo": "Multiplicou 4 × 10 sem dividir pelo MDC (2)."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Calculou o MDC em vez do MMC."
+      }
+    ],
+    "explicacao_acerto": "Correto! Múltiplos de 10: 10, 20... e 20 é múltiplo de 4 → MMC(4, 10) = 20.",
+    "explicacao_erro": "O menor múltiplo comum de 4 e 10 é 20.",
+    "conta": "20",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q080",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o MDC entre as quantidades mostradas no gráfico? Escreva apenas o número.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Quantidades",
+        "categorias": [
+          "A",
+          "B"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              9,
+              15
+            ]
+          }
+        ]
+      }
+    },
+    "resposta": "3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "45",
+        "motivo": "Calculou o MMC em vez do MDC."
+      },
+      {
+        "resposta": "1",
+        "motivo": "Não encontrou o divisor comum 3."
+      }
+    ],
+    "explicacao_acerto": "Correto! Os divisores comuns de 9 e 15 são 1 e 3 → MDC = 3.",
+    "explicacao_erro": "D(9)={1,3,9} e D(15)={1,3,5,15}. O maior comum é 3.",
+    "conta": "3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q081",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na reta numérica, estão marcados o intervalo de rega de duas plantas (2 e 7 dias). Em quantos dias as duas serão regadas juntas novamente? Escreva apenas o número.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 10,
+        "passo": 2,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 2,
+            "rotulo": "P1"
+          },
+          {
+            "valor": 7,
+            "rotulo": "P2"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "resposta": "14",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Somou 2 + 7."
+      },
+      {
+        "resposta": "1",
+        "motivo": "Calculou o MDC."
+      }
+    ],
+    "explicacao_acerto": "Correto! MMC(2, 7) = 2 × 7 = 14 dias.",
+    "explicacao_erro": "2 e 7 são primos entre si: 2 × 7 = 14 dias.",
+    "conta": "2 * 7",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q082",
+    "habilidade": "9N2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na tabela, o MMC dos dois números indicados é 12.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Par de números",
+        "cabecalho": [
+          "A",
+          "B"
+        ],
+        "linhas": [
+          [
+            "3",
+            "4"
+          ]
+        ]
+      }
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! MMC(3, 4) = 12.",
+    "explicacao_erro": "É verdadeiro. Como 3 e 4 não têm divisor comum além de 1, MMC = 3 × 4 = 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q083",
+    "habilidade": "9N2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O total de quadradinhos da malha (5 × 3) é divisível por 2.",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 5,
+        "linhas": 3,
+        "eixos": true
+      }
+    },
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! 5 × 3 = 15 é ímpar, portanto não é divisível por 2.",
+    "explicacao_erro": "É falso. 15 não é par; seus divisores são 1, 3, 5 e 15.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q084",
+    "habilidade": "9N2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Com as 8 fatias mostradas na figura, é possível dividir igualmente entre 4 amigos sem sobrar fatias.",
+    "figura": {
+      "molde": "fracao_pizza",
+      "dados": {
+        "partes": 8,
+        "pintadas": 8
+      }
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! 4 é divisor de 8 (cada amigo recebe 2 fatias).",
+    "explicacao_erro": "É verdadeiro. 8 ÷ 4 = 2 sem resto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q085",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o menor múltiplo comum de 5 e 10?",
+    "alternativas": [
+      "10",
+      "5",
+      "15",
+      "50"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "5 é o MDC de 5 e 10, não o MMC.",
+      "C": "15 não é múltiplo de 10.",
+      "D": "50 é múltiplo comum, mas não o menor."
+    },
+    "explicacao_acerto": "Correto! Como 10 já é múltiplo de 5, MMC(5, 10) = 10.",
+    "explicacao_erro": "Múltiplos de 5: 5, 10...; de 10: 10... → menor comum é 10.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q086",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um professor quer dividir 18 cadernos igualmente entre seus alunos, sem sobra. Qual número de alunos NÃO é possível?",
+    "alternativas": [
+      "3",
+      "4",
+      "6",
+      "9"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "3 divide 18 igualmente (18 ÷ 3 = 6 cadernos por aluno).",
+      "C": "6 divide 18 igualmente (18 ÷ 6 = 3 cadernos por aluno).",
+      "D": "9 divide 18 igualmente (18 ÷ 9 = 2 cadernos por aluno)."
+    },
+    "explicacao_acerto": "Correto! 18 ÷ 4 não é exata (sobram 2 cadernos).",
+    "explicacao_erro": "Procure o número que não divide 18: 4.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q087",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o MDC de 14 e 21? Escreva apenas o número.",
+    "resposta": "7",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "42",
+        "motivo": "Calculou o MMC em vez do MDC."
+      },
+      {
+        "resposta": "1",
+        "motivo": "Não identificou o fator 7."
+      }
+    ],
+    "explicacao_acerto": "Correto! 14 = 2 × 7 e 21 = 3 × 7 → MDC = 7.",
+    "explicacao_erro": "O maior número que divide 14 e 21 é 7.",
+    "conta": "7",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q088",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Escreva o menor múltiplo positivo de 9 que seja maior que 20.",
+    "resposta": "27",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "18",
+        "motivo": "18 é menor que 20."
+      },
+      {
+        "resposta": "36",
+        "motivo": "36 não é o menor múltiplo acima de 20."
+      }
+    ],
+    "explicacao_acerto": "Correto! Múltiplos de 9: 9, 18, 27... → o primeiro maior que 20 é 27.",
+    "explicacao_erro": "9 × 2 = 18 (menor que 20) e 9 × 3 = 27 (maior que 20).",
+    "conta": "9 * 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q089",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a frequência de manutenção de três máquinas. Se todas passaram por manutenção hoje, daqui a quantos dias passarão juntas novamente?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Manutenção (dias)",
+        "cabecalho": [
+          "Máquina",
+          "Intervalo"
+        ],
+        "linhas": [
+          [
+            "M1",
+            "4 dias"
+          ],
+          [
+            "M2",
+            "6 dias"
+          ],
+          [
+            "M3",
+            "12 dias"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "6 dias",
+      "24 dias",
+      "12 dias",
+      "22 dias"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "6 não é múltiplo de 4 nem de 12.",
+      "B": "24 é múltiplo comum, mas não o mínimo.",
+      "D": "Somou os intervalos."
+    },
+    "explicacao_acerto": "Correto! Como 12 já é múltiplo de 4 e de 6, MMC(4, 6, 12) = 12 dias.",
+    "explicacao_erro": "Verifique se o maior (12) é divisível pelos outros: sim! MMC = 12 dias.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q090",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico indica a quantidade de lápis, canetas e borrachas para kits escolares idênticos (sem sobras). Qual é o MAIOR número de kits que podem ser feitos?",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Material escolar",
+        "categorias": [
+          "Lápis",
+          "Caneta",
+          "Borracha"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              24,
+              18,
+              30
+            ]
+          }
+        ]
+      }
+    },
+    "alternativas": [
+      "2",
+      "3",
+      "12",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "2 não é o maior divisor.",
+      "B": "3 não é o maior divisor.",
+      "C": "12 não divide 18 nem 30."
+    },
+    "explicacao_acerto": "Correto! MDC(24, 18, 30) = 6 kits.",
+    "explicacao_erro": "Todos são divisíveis por 6 (24=6×4, 18=6×3, 30=6×5) → 6 kits.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q091",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na malha, cada lado de quadradinho vale 1 m. Queremos revestir uma sala de 6 m × 4 m com placas quadradas do MAIOR tamanho inteiro possível (sem cortes). Qual deve ser o lado da placa?",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true,
+        "unidade": "m"
+      }
+    },
+    "alternativas": [
+      "2 m",
+      "1 m",
+      "3 m",
+      "4 m"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "1 m serve, mas não é o maior.",
+      "C": "3 m não divide 4 m.",
+      "D": "4 m não divide 6 m."
+    },
+    "explicacao_acerto": "Correto! MDC(6, 4) = 2 m.",
+    "explicacao_erro": "Calcule o MDC das dimensões da sala (6 e 4): 2 m.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q092",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra dois comprimentos de fita (em cm). Eles serão cortados em pedaços iguais de maior tamanho possível, sem sobras. Qual será o comprimento de cada pedaço (em cm)? Escreva apenas o número.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fitas (cm)",
+        "cabecalho": [
+          "Cor",
+          "Comprimento"
+        ],
+        "linhas": [
+          [
+            "Azul",
+            "20 cm"
+          ],
+          [
+            "Verde",
+            "32 cm"
+          ]
+        ]
+      }
+    },
+    "resposta": "4",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Não encontrou o maior divisor comum (4)."
+      },
+      {
+        "resposta": "160",
+        "motivo": "Calculou o MMC em vez do MDC."
+      }
+    ],
+    "explicacao_acerto": "Correto! MDC(20, 32) = 4 cm.",
+    "explicacao_erro": "20 = 4 × 5 e 32 = 4 × 8 → maior divisor comum é 4 cm.",
+    "conta": "4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q093",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, estão marcados os valores 6 e 8. Calcule o MMC(6, 8) e escreva apenas o número.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 4,
+        "fim": 10,
+        "passo": 2,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 6,
+            "rotulo": "A"
+          },
+          {
+            "valor": 8,
+            "rotulo": "B"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "resposta": "24",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "48",
+        "motivo": "Multiplicou 6 × 8 sem dividir pelo MDC (2)."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Calculou o MDC em vez do MMC."
+      }
+    ],
+    "explicacao_acerto": "Correto! Múltiplos de 8: 8, 16, 24... (24 também é múltiplo de 6) → MMC = 24.",
+    "explicacao_erro": "MMC(6, 8) = (6 × 8) ÷ MDC(6, 8) = 48 ÷ 2 = 24.",
+    "conta": "24",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q094",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra os tempos (em s) de três sinais luminosos. Se piscaram juntos às 10h00min00s, em qual horário piscarão juntos pela próxima vez?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Sinais luminosos",
+        "cabecalho": [
+          "Sinal",
+          "Período"
+        ],
+        "linhas": [
+          [
+            "Verde",
+            "10 s"
+          ],
+          [
+            "Amarelo",
+            "12 s"
+          ],
+          [
+            "Vermelho",
+            "15 s"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "10h00min30s",
+      "10h01min00s",
+      "10h01min30s",
+      "10h02min00s"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "30 não é múltiplo de 12.",
+      "C": "90 não é múltiplo de 12.",
+      "D": "120 é múltiplo comum, mas não o mínimo."
+    },
+    "explicacao_acerto": "Correto! MMC(10, 12, 15) = 60 s = 1 minuto → 10h01min00s.",
+    "explicacao_erro": "Fatorando: 10=2×5, 12=2²×3, 15=3×5 → MMC = 2²×3×5 = 60 s (1 min).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q095",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela indica o número de peças em três caixas. Todas serão guardadas em pacotes iguais com o maior número possível de peças por pacote. Quantos PACOTES serão formados ao todo?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Peças em estoque",
+        "cabecalho": [
+          "Caixa",
+          "Peças"
+        ],
+        "linhas": [
+          [
+            "A",
+            "24"
+          ],
+          [
+            "B",
+            "36"
+          ],
+          [
+            "C",
+            "60"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "12",
+      "8",
+      "10",
+      "15"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "12 é o tamanho de cada pacote (MDC), não o total de pacotes.",
+      "B": "Não somou os quocientes das três caixas corretamente (2 + 3 + 5 = 10).",
+      "D": "Dividiu o total de peças (120) por 8, mas 8 não divide 36 nem 60."
+    },
+    "explicacao_acerto": "Correto! MDC(24,36,60) = 12 peças/pacote; pacotes = 2 + 3 + 5 = 10.",
+    "explicacao_erro": "Divida cada caixa pelo MDC (12): 24÷12=2, 36÷12=3, 60÷12=5 → total 10 pacotes.",
+    "conta": "(24 + 36 + 60) / 12",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q096",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No plano cartesiano do pátio, uma lajota cobre cada quadradinho de 1 × 1. O retângulo destacado mede 6 × 4. Usando lajotas quadradas inteiras de lado 2, quantas lajotas cobrirão o retângulo?",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true,
+        "unidade": "m",
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "rotulo": "Pátio"
+          }
+        ]
+      }
+    },
+    "alternativas": [
+      "4",
+      "12",
+      "24",
+      "6"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Contou menos lajotas do que o necessário para cobrir as 3 colunas por 2 linhas.",
+      "B": "Dividiu área por 2 em vez de por 4.",
+      "C": "Usou lajotas 1×1 em vez de 2×2."
+    },
+    "explicacao_acerto": "Correto! Área do pátio = 24 m²; cada lajota 2×2 = 4 m² → 24 ÷ 4 = 6 lajotas.",
+    "explicacao_erro": "Divida cada lado por 2: (6÷2) × (4÷2) = 3 × 2 = 6 lajotas.",
+    "conta": "(6*4) / (2*2)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q097",
     "habilidade": "9N2.4",
     "tipo": "numerica",
     "dificuldade": "dificil",
     "contextualizada": false,
-    "enunciado": "Determine o valor de x na equação <span class=\"frac\"><span>2x − 1</span><span>3</span></span> − <span class=\"frac\"><span>x + 2</span><span>4</span></span> = 2.",
-    "explicacao_acerto": "Correto! Multiplicando por 12: 4(2x − 1) − 3(x + 2) = 24 → 8x − 4 − 3x − 6 = 24 → 5x − 10 = 24 → 5x = 34 → x = 6,8.",
-    "explicacao_erro": "Multiplique por 12: 4(2x − 1) − 3(x + 2) = 24 → 8x − 4 − 3x − 6 = 24 → 5x = 34 → x = 6,8.",
-    "resposta": "6,8",
+    "enunciado": "Calcule a soma MMC(6, 9) + MDC(6, 9) usando os dois valores mostrados no gráfico. Escreva apenas o número.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Par de inteiros",
+        "categorias": [
+          "A",
+          "B"
+        ],
+        "series": [
+          {
+            "nome": "Valor",
+            "valores": [
+              6,
+              9
+            ]
+          }
+        ]
+      }
+    },
+    "resposta": "21",
     "forma": "decimal",
     "erros_previstos": [
       {
-        "resposta": "4,4",
-        "motivo": "Esqueceu de distribuir o sinal negativo para o +2 no numerador −(x + 2)."
+        "resposta": "18",
+        "motivo": "Esqueceu de somar o MDC (3)."
       },
       {
-        "resposta": "2",
-        "motivo": "Não multiplicou o 2 do segundo membro pelo MMC 12."
+        "resposta": "15",
+        "motivo": "Somou apenas 6 + 9."
       }
     ],
+    "explicacao_acerto": "Correto! MMC(6, 9) = 18 e MDC(6, 9) = 3; 18 + 3 = 21.",
+    "explicacao_erro": "Calcule MMC = 18 e MDC = 3. Somando: 18 + 3 = 21.",
+    "conta": "18 + 3",
     "uso": "pratica",
     "ativa": true,
     "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+      "tipo": "ia"
     }
   },
   {
-    "id": "9N2.4_q070",
+    "id": "9N2.4_q098",
     "habilidade": "9N2.4",
-    "tipo": "verdadeiro_falso",
+    "tipo": "numerica",
     "dificuldade": "dificil",
-    "contextualizada": false,
-    "enunciado": "A equação 2(x + 3) = 2x + 5 possui infinitas soluções reais.",
-    "explicacao_acerto": "Correto, é falso! Desenvolvendo, temos 2x + 6 = 2x + 5 → 6 = 5, uma igualdade impossível (nenhuma solução).",
-    "explicacao_erro": "É falso. Ao simplificar 2x + 6 = 2x + 5, chegamos a 6 = 5, o que mostra que a equação é impossível (não tem solução).",
-    "correta": false,
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as quantidades de água e suco em galões. Para encher garrafas iguais com a MAIOR capacidade inteira possível, quantos litros terá cada garrafa?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Volumes (L)",
+        "cabecalho": [
+          "Bebida",
+          "Litros"
+        ],
+        "linhas": [
+          [
+            "Água",
+            "45"
+          ],
+          [
+            "Suco",
+            "60"
+          ]
+        ]
+      }
+    },
+    "resposta": "15",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "Usou um divisor comum menor (5) em vez do maior (15)."
+      },
+      {
+        "resposta": "180",
+        "motivo": "Calculou o MMC em vez do MDC."
+      }
+    ],
+    "explicacao_acerto": "Correto! 45 = 3 × 15 e 60 = 4 × 15 → MDC(45, 60) = 15 litros.",
+    "explicacao_erro": "Fatore: 45 = 3²×5 e 60 = 2²×3×5 → MDC = 3×5 = 15.",
+    "conta": "15",
     "uso": "pratica",
     "ativa": true,
     "fonte": {
-      "tipo": "autoral",
-      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q099",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra de quanto em quanto tempo duas campainhas tocam. Se as duas tocaram juntas agora, daqui a quantos minutos elas tocarão juntas novamente? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Tabela com duas linhas: Campainha A com intervalo de 4 min e Campainha B com intervalo de 6 min.",
+      "arquivo": "9N2.4_q099.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "12",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "24",
+        "motivo": "Multiplicou 4 × 6 diretamente sem encontrar o menor múltiplo comum (MMC)."
+      },
+      {
+        "resposta": "10",
+        "motivo": "Somou os dois intervalos (4 + 6) em vez de calcular o MMC."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Calculou o MDC(4, 6) em vez do MMC(4, 6)."
+      }
+    ],
+    "explicacao_acerto": "Correto! Os múltiplos de 4 são 4, 8, 12... e os de 6 são 6, 12... Logo, MMC(4, 6) = 12 minutos.",
+    "explicacao_erro": "Calcule o MMC(4, 6): listando múltiplos de 4 (4, 8, 12...) e de 6 (6, 12...), o primeiro em comum é 12.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q100",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual dos números abaixo é divisor de 24 e múltiplo de 3 ao mesmo tempo?",
+    "alternativas": [
+      "12",
+      "8",
+      "9",
+      "18"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "8 é divisor de 24, mas não é múltiplo de 3.",
+      "C": "9 é múltiplo de 3, mas não divide 24 exatamente.",
+      "D": "18 é múltiplo de 3, mas não divide 24 exatamente."
+    },
+    "explicacao_acerto": "Correto! 12 divide 24 exatamente (24 ÷ 12 = 2) e também é múltiplo de 3 (3 × 4 = 12).",
+    "explicacao_erro": "A resposta certa é 12. Os divisores de 24 são 1, 2, 3, 4, 6, 8, 12 e 24; entre as opções, apenas 12 também é múltiplo de 3.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q101",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra a quantidade de livros de três gêneros em uma biblioteca. Todos serão guardados em caixas com a mesma quantidade de livros, sem misturar gêneros e sem sobras, usando o MAIOR número possível de livros por caixa. Quantas caixas serão necessárias ao todo?",
+    "imagem": {
+      "descricao": "Gráfico de barras horizontais mostrando a quantidade de livros: Ficção 24, História 36 e Ciências 60.",
+      "arquivo": "9N2.4_q101.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "12",
+      "5",
+      "10",
+      "6"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "12 é o MDC (livros por caixa), mas a pergunta pede o total de caixas.",
+      "B": "Considerou apenas as caixas do gênero Ciências (60 ÷ 12 = 5).",
+      "D": "Dividiu o total de livros por 20 em vez de usar o MDC = 12 livros por caixa."
+    },
+    "explicacao_acerto": "Correto! O MDC(24, 36, 60) = 12 livros por caixa. Somando os livros (120) e dividindo por 12, precisamos de 10 caixas.",
+    "explicacao_erro": "A resposta certa é 10. Primeiro ache o MDC(24, 36, 60) = 12 livros por caixa; depois divida cada quantidade por 12: 2 + 3 + 5 = 10 caixas.",
+    "conta": "(24 + 36 + 60) ÷ 12",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q102",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Quantos múltiplos positivos de 4 existem entre 10 e 30?",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Esqueceu de contar um dos múltiplos da faixa (como 12 ou 28).",
+      "C": "Incluiu um múltiplo fora da faixa, como 8 ou 32.",
+      "D": "Contou também os múltiplos 4 e 8, que são menores que 10."
+    },
+    "explicacao_acerto": "Correto! Os múltiplos de 4 entre 10 e 30 são 12, 16, 20, 24 e 28, totalizando 5 números.",
+    "explicacao_erro": "A resposta certa é 5. Liste os múltiplos de 4 maiores que 10 e menores que 30: 12, 16, 20, 24 e 28.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q103",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Na tabela, estão os intervalos de saída de três linhas de barco de um porto. Se as três saíram juntas às 07h00, em qual horário sairão juntas novamente?",
+    "alternativas": [
+      "08h12",
+      "07h36",
+      "08h00",
+      "08h18"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "36 é múltiplo de 18 e 36, mas não é múltiplo de 24.",
+      "C": "08h00 equivale a 60 minutos depois, mas 60 não é múltiplo de 18, 24 nem 36.",
+      "D": "08h18 equivale a 78 minutos depois, valor que não é múltiplo de 24 nem de 36."
+    },
+    "explicacao_acerto": "Correto! MMC(18, 24, 36) = 72 minutos, que equivalem a 1h12. Somando às 07h00, obtemos 08h12.",
+    "explicacao_erro": "Calcule MMC(18, 24, 36): 18 = 2 × 3², 24 = 2³ × 3 e 36 = 2² × 3², logo MMC = 2³ × 3² = 72 min = 1h12. A partir das 07h00, o próximo encontro é 08h12.",
+    "imagem": {
+      "descricao": "Tabela com três linhas de barco e seus intervalos de saída: Linha A a cada 18 min, Linha B a cada 24 min e Linha C a cada 36 min.",
+      "arquivo": "9N2.4_q103.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q104",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Dois tanques guardam água da chuva com os volumes indicados na figura. Toda a água será transferida para galões iguais de maior capacidade inteira possível, sem sobras e sem misturar os tanques. Qual deve ser a capacidade (em litros) de cada galão? Escreva apenas o número.",
+    "resposta": "12",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Encontrou um divisor comum, mas não o maior divisor comum."
+      },
+      {
+        "resposta": "420",
+        "motivo": "Calculou o MMC em vez do MDC."
+      },
+      {
+        "resposta": "24",
+        "motivo": "Subtraiu os volumes em vez de calcular o MDC."
+      }
+    ],
+    "explicacao_acerto": "Correto! 60 = 2² × 3 × 5 e 84 = 2² × 3 × 7, então MDC(60, 84) = 2² × 3 = 12 L.",
+    "explicacao_erro": "Como queremos dividir sem sobra em galões iguais do maior tamanho possível, calculamos o MDC(60, 84) = 12 L.",
+    "conta": "12",
+    "imagem": {
+      "descricao": "Dois tanques de água lado a lado com rótulos de 60 L no Tanque 1 e 84 L no Tanque 2.",
+      "arquivo": "9N2.4_q104.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q105",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O pátio retangular representado na figura será revestido com placas quadradas inteiras, todas do mesmo tamanho e com o maior lado possível, sem recortes. Qual deve ser o lado de cada placa?",
+    "alternativas": [
+      "2 m",
+      "3 m",
+      "4 m",
+      "6 m"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "2 m divide 12 e 18, mas não é o maior lado possível.",
+      "B": "3 m divide 12 e 18, mas ainda há um divisor comum maior.",
+      "C": "4 m divide 12, mas não divide 18 sem deixar resto."
+    },
+    "explicacao_acerto": "Correto! 12 = 2² × 3 e 18 = 2 × 3², logo MDC(12, 18) = 2 × 3 = 6 m.",
+    "explicacao_erro": "O lado da maior placa quadrada é o MDC das dimensões do pátio: MDC(12, 18) = 6 m.",
+    "conta": "6",
+    "imagem": {
+      "descricao": "Retângulo representando um pátio com comprimento de 18 m e largura de 12 m.",
+      "arquivo": "9N2.4_q105.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q106",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Um terreno retangular de 24 m × 16 m será cercado com postes igualmente espaçados com a maior distância inteira possível entre eles, havendo um poste em cada um dos quatro vértices, como mostra a figura. Quantos postes serão necessários no total?",
+    "alternativas": [
+      "8",
+      "12",
+      "10",
+      "16"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "8 m é a distância entre dois postes seguidos, não a quantidade total de postes.",
+      "B": "Somou um poste a mais em cada lado sem descontar os postes dos cantos.",
+      "D": "Dividiu o perímetro por 5 ou confundiu com uma das dimensões do terreno."
+    },
+    "explicacao_acerto": "Correto! A distância máxima é MDC(24, 16) = 8 m. O perímetro é 24 + 16 + 24 + 16 = 80 m, e 80 ÷ 8 = 10 postes.",
+    "explicacao_erro": "Primeiro ache a maior distância: MDC(24, 16) = 8 m. Depois divida o perímetro (80 m) por 8 m: 80 ÷ 8 = 10 postes.",
+    "conta": "(24 + 16 + 24 + 16) ÷ 8",
+    "imagem": {
+      "descricao": "Terreno retangular de 24 m por 16 m com círculos marcando os quatro vértices.",
+      "arquivo": "9N2.4_q106.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q107",
+    "habilidade": "9N2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Todos os números marcados com triângulo acima da reta numérica (12, 24 e 36) são múltiplos comuns de 4 e de 6.",
+    "correta": true,
+    "explicacao_acerto": "Correto! O MMC(4, 6) = 12, então os múltiplos comuns positivos de 4 e 6 são 12, 24, 36 e assim por diante.",
+    "explicacao_erro": "A afirmação é verdadeira: 12, 24 e 36 são divisíveis tanto por 4 quanto por 6, sem resto.",
+    "imagem": {
+      "descricao": "Reta numérica de 0 a 40 com marcadores triangulares acima dos números 12, 24 e 36.",
+      "arquivo": "9N2.4_q107.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q108",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra a quantidade de voluntários inscritos em três oficinas. Cada oficina será dividida em equipes com o mesmo número de pessoas, sem misturar oficinas e sem sobrar ninguém. Qual é o maior número possível de voluntários por equipe?",
+    "alternativas": [
+      "3",
+      "5",
+      "10",
+      "15"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "3 divide os três números, mas não é o maior divisor comum.",
+      "B": "5 divide os três números, mas ainda há um divisor comum maior.",
+      "C": "10 divide 30, mas não divide 45 nem 75 sem resto."
+    },
+    "explicacao_acerto": "Correto! 30 = 2 × 3 × 5, 45 = 3² × 5 e 75 = 3 × 5², logo MDC(30, 45, 75) = 3 × 5 = 15 voluntários.",
+    "explicacao_erro": "Para achar o maior tamanho igual de equipe, calcule MDC(30, 45, 75) = 15.",
+    "conta": "15",
+    "imagem": {
+      "descricao": "Gráfico de barras mostrando três oficinas: Ofic. A com 30, Ofic. B com 45 e Ofic. C com 75 voluntários.",
+      "arquivo": "9N2.4_q108.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q109",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Os três rolos de arame mostrados na figura serão cortados em pedaços iguais, do maior comprimento inteiro possível, sem desperdício. Qual é o comprimento (em metros) de cada pedaço? Escreva apenas o número.",
+    "resposta": "12",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Calculou um divisor comum menor que o máximo."
+      },
+      {
+        "resposta": "144",
+        "motivo": "Calculou o MMC em vez do MDC."
+      },
+      {
+        "resposta": "9",
+        "motivo": "9 é o total de pedaços, não o comprimento de cada um."
+      }
+    ],
+    "explicacao_acerto": "Correto! 24 = 2³ × 3, 36 = 2² × 3² e 48 = 2⁴ × 3, logo MDC(24, 36, 48) = 2² × 3 = 12 m.",
+    "explicacao_erro": "O maior comprimento igual para os cortes é o MDC(24, 36, 48) = 12 m.",
+    "conta": "12",
+    "imagem": {
+      "descricao": "Três barras horizontais proporcionais representando rolos de arame de 24 m, 36 m e 48 m.",
+      "arquivo": "9N2.4_q109.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q110",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o menor múltiplo positivo comum de 6 e 8? Escreva apenas o número.",
+    "resposta": "24",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "48",
+        "motivo": "Multiplicou 6 × 8 sem buscar o menor múltiplo comum."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Calculou o MDC em vez do MMC."
+      }
+    ],
+    "explicacao_acerto": "Correto! Múltiplos de 6: 6, 12, 18, 24...; múltiplos de 8: 8, 16, 24... → MMC(6, 8) = 24.",
+    "explicacao_erro": "Listando os múltiplos de 6 e de 8, o primeiro número positivo que aparece nas duas listas é 24.",
+    "conta": "24",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q111",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Numa feira, 20 maçãs serão distribuídas igualmente em bandejas, sem sobrar nenhuma. Qual quantidade de bandejas NÃO é possível?",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "10"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "20 ÷ 4 = 5 maçãs por bandeja, sem resto.",
+      "B": "20 ÷ 5 = 4 maçãs por bandeja, sem resto.",
+      "D": "20 ÷ 10 = 2 maçãs por bandeja, sem resto."
+    },
+    "explicacao_erro": "6 não é divisor de 20, pois 20 ÷ 6 = 3 com resto 2.",
+    "explicacao_acerto": "Correto! Os divisores de 20 são 1, 2, 4, 5, 10 e 20. Logo, 6 bandejas não divide 20 igualmente.",
+    "conta": "6",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q112",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra os intervalos de tempo para tomar dois remédios. Se uma pessoa tomou os dois juntos ao meio-dia, depois de quantas horas voltará a tomá-los juntos? Escreva apenas o número.",
+    "resposta": "24",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "48",
+        "motivo": "Multiplicou 6 × 8 em vez de calcular o mínimo múltiplo comum."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Calculou o MDC em vez do MMC."
+      }
+    ],
+    "explicacao_acerto": "Correto! Múltiplos de 6: 6, 12, 18, 24...; múltiplos de 8: 8, 16, 24... → MMC(6, 8) = 24 horas.",
+    "explicacao_erro": "Para descobrir quando os dois horários coincidem de novo, calcule MMC(6, 8) = 24 horas.",
+    "conta": "24",
+    "imagem": {
+      "descricao": "Tabela com duas linhas indicando os intervalos de uso de Gotas A (6 h) e Gotas B (8 h).",
+      "arquivo": "9N2.4_q112.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q113",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "As três engrenagens da figura têm 12, 18 e 30 dentes e estão marcadas num ponto inicial de contato. Quantas voltas completas a engrenagem menor (12 dentes) dará até que as três marcas voltem a se encontrar na mesma posição inicial?",
+    "alternativas": [
+      "15",
+      "10",
+      "6",
+      "180"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "10 é o número de voltas da engrenagem de 18 dentes (180 ÷ 18 = 10).",
+      "C": "6 é o número de voltas da engrenagem de 30 dentes (180 ÷ 30 = 6).",
+      "D": "180 é o total de dentes que passam no ponto de contato, não o número de voltas."
+    },
+    "explicacao_acerto": "Correto! MMC(12, 18, 30) = 180 dentes. Como a menor tem 12 dentes, ela dará 180 ÷ 12 = 15 voltas.",
+    "explicacao_erro": "Calcule primeiro o MMC(12, 18, 30) = 180. Depois divida pelo número de dentes da menor engrenagem: 180 ÷ 12 = 15 voltas.",
+    "conta": "180 ÷ 12",
+    "imagem": {
+      "descricao": "Três rodas dentadas acopladas em sequência com rótulos de 12, 18 e 30 dentes.",
+      "arquivo": "9N2.4_q113.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q114",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o maior divisor comum de 16 e 24?",
+    "alternativas": [
+      "8",
+      "4",
+      "12",
+      "48"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "4 é divisor comum, mas não é o maior.",
+      "C": "12 divide 24, mas não divide 16.",
+      "D": "48 é o MMC de 16 e 24, não o MDC."
+    },
+    "explicacao_acerto": "Correto! Divisores de 16: 1, 2, 4, 8, 16; de 24: 1, 2, 3, 4, 6, 8, 12, 24 → MDC = 8.",
+    "explicacao_erro": "O maior número que divide 16 e 24 ao mesmo tempo é 8.",
+    "conta": "8",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q115",
+    "habilidade": "9N2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "A quantidade total de quadradinhos da malha mostrada na figura é um múltiplo comum de 6 e 8.",
+    "correta": true,
+    "explicacao_acerto": "Correto! A malha tem 3 × 8 = 24 quadradinhos, e 24 é múltiplo de 6 (6 × 4 = 24) e de 8 (8 × 3 = 24).",
+    "explicacao_erro": "A afirmação é verdadeira: 3 × 8 = 24, e o número 24 é divisível por 6 e por 8 sem resto.",
+    "imagem": {
+      "descricao": "Malha quadriculada com 3 linhas e 8 colunas, formando 24 quadradinhos.",
+      "arquivo": "9N2.4_q115.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q116",
+    "habilidade": "9N2.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "No plano cartesiano da figura, cada quadradinho representa 1 m × 1 m. O retângulo destacado vai de x = 1 até x = 9 e de y = 2 até y = 8. Qual deve ser o lado (em metros) do maior ladrilho quadrado inteiro que cobre esse retângulo sem cortes? Escreva apenas o número.",
+    "resposta": "2",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Indicou um divisor comum menor que o máximo."
+      },
+      {
+        "resposta": "24",
+        "motivo": "Calculou o MMC de 8 e 6 em vez do MDC."
+      },
+      {
+        "resposta": "48",
+        "motivo": "Calculou a área do retângulo em vez do lado do ladrilho."
+      }
+    ],
+    "explicacao_acerto": "Correto! O retângulo mede 9 − 1 = 8 m por 8 − 2 = 6 m. Logo, MDC(8, 6) = 2 m.",
+    "explicacao_erro": "Primeiro ache os lados: 9 − 1 = 8 m e 8 − 2 = 6 m. Depois calcule o MDC(8, 6) = 2 m.",
+    "conta": "2",
+    "imagem": {
+      "descricao": "Plano cartesiano com eixos de 0 a 10 destacando um retângulo de vértices (1,2), (9,2), (9,8) e (1,8).",
+      "arquivo": "9N2.4_q116.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q117",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Uma escola recebeu 42 cadernos e 56 lápis e quer montar kits idênticos, usando todo o material sem sobras, para atender o maior número possível de alunos. Quantos kits serão formados?",
+    "alternativas": [
+      "7",
+      "14",
+      "28",
+      "168"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "7 é um divisor comum, mas não é o maior divisor comum de 42 e 56.",
+      "C": "28 divide 56, mas não divide 42 sem sobra.",
+      "D": "168 é o MMC de 42 e 56, não o MDC."
+    },
+    "explicacao_acerto": "Correto! 42 = 2 × 3 × 7 e 56 = 2³ × 7, então MDC(42, 56) = 2 × 7 = 14 kits.",
+    "explicacao_erro": "O maior número de kits iguais é o MDC(42, 56) = 14.",
+    "conta": "14",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q118",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Observe no quadro a decomposição em fatores primos dos números 36 e 60. Qual é o mínimo múltiplo comum (MMC) de 36 e 60?",
+    "alternativas": [
+      "12",
+      "180",
+      "90",
+      "360"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "12 é o MDC (fatores comuns de menor expoente: 2² × 3 = 12).",
+      "C": "90 não é múltiplo de 36 nem de 60.",
+      "D": "360 é múltiplo comum, mas não o menor; repetiu o fator 2 a mais."
+    },
+    "explicacao_acerto": "Correto! Para o MMC, tomamos todos os fatores primos com o maior expoente: 2² × 3² × 5 = 4 × 9 × 5 = 180.",
+    "explicacao_erro": "No MMC de 36 = 2² × 3² e 60 = 2² × 3 × 5, usamos os maiores expoentes de cada fator: 2² × 3² × 5 = 180.",
+    "conta": "4 × 9 × 5",
+    "imagem": {
+      "descricao": "Quadro comparativo mostrando as fatorações em primos: 36 = 2² × 3² e 60 = 2² × 3 × 5.",
+      "arquivo": "9N2.4_q118.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q119",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No croqui do parque, três circuitos fechados partem do mesmo ponto P com tempos de volta de 12 min, 15 min e 20 min. Três corredores iniciam juntos em P no mesmo sentido. Depois de quantos minutos os três estarão juntos em P novamente pela primeira vez?",
+    "alternativas": [
+      "30",
+      "45",
+      "60",
+      "120"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "30 não é múltiplo de 12 nem de 20.",
+      "B": "45 é múltiplo de 15, mas não de 12 nem de 20.",
+      "D": "120 é múltiplo comum, mas não o menor tempo possível."
+    },
+    "explicacao_acerto": "Correto! 12 = 2² × 3, 15 = 3 × 5 e 20 = 2² × 5, logo MMC(12, 15, 20) = 2² × 3 × 5 = 60 minutos.",
+    "explicacao_erro": "O primeiro reencontro ocorre no MMC(12, 15, 20) = 60 minutos.",
+    "conta": "4 × 3 × 5",
+    "imagem": {
+      "descricao": "Croqui com três circuitos fechados partindo do ponto P: 12 min, 15 min e 20 min.",
+      "arquivo": "9N2.4_q119.svg",
+      "fonte": "gemini"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q120",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Dois faróis piscam em intervalos regulares: um a cada 9 segundos e o outro a cada 15 segundos. Se ambos piscaram juntos agora, depois de quantos segundos piscarão juntos novamente?",
+    "alternativas": [
+      "3",
+      "24",
+      "30",
+      "45"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "3 é o MDC de 9 e 15, não o MMC.",
+      "B": "24 é a soma 9 + 15, mas 24 não é múltiplo de 9 nem de 15.",
+      "C": "30 é múltiplo de 15, mas não de 9."
+    },
+    "explicacao_acerto": "Correto! 9 = 3² e 15 = 3 × 5, logo MMC(9, 15) = 3² × 5 = 45 segundos.",
+    "explicacao_erro": "Calcule o MMC(9, 15): múltiplos de 9 são 9, 18, 27, 36, 45; múltiplos de 15 são 15, 30, 45. Logo, 45 segundos.",
+    "conta": "45",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q121",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual dos números abaixo é múltiplo de 7 e menor que 30?",
+    "alternativas": [
+      "18",
+      "21",
+      "25",
+      "35"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "18 não é divisível por 7.",
+      "C": "25 não é divisível por 7.",
+      "D": "35 é múltiplo de 7, mas não é menor que 30."
+    },
+    "explicacao_acerto": "Correto! 7 × 3 = 21, e 21 é menor que 30.",
+    "explicacao_erro": "Os múltiplos positivos de 7 são 7, 14, 21, 28, 35... Entre as opções menores que 30, apenas 21 está na lista.",
+    "conta": "7 × 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q122",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é o maior número natural que divide igualmente 12 e 18 sem deixar resto?",
+    "alternativas": [
+      "6",
+      "3",
+      "9",
+      "36"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "3 divide 12 e 18, mas não é o maior divisor comum.",
+      "C": "9 divide 18, mas não divide 12 sem resto.",
+      "D": "36 é o MMC de 12 e 18, não o MDC."
+    },
+    "explicacao_acerto": "Correto! Divisores de 12: 1, 2, 3, 4, 6, 12; de 18: 1, 2, 3, 6, 9, 18 → maior comum é 6.",
+    "explicacao_erro": "Entre os divisores comuns de 12 e 18 (1, 2, 3 e 6), o maior é 6.",
+    "conta": "6",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q123",
+    "habilidade": "9N2.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O mínimo múltiplo comum (MMC) de 8 e 12 é 96.",
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! 96 é o produto 8 × 12, mas o menor múltiplo comum é MMC(8, 12) = 24.",
+    "explicacao_erro": "É falso. Múltiplos de 8: 8, 16, 24...; múltiplos de 12: 12, 24... Portanto, MMC(8, 12) = 24.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N2.4_q124",
+    "habilidade": "9N2.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "Uma biblioteca empilha livros de duas coleções separadas até atingirem exatamente a mesma altura: a coleção A tem livros de 4 cm de espessura e a coleção B tem livros de 6 cm. Qual é a menor altura possível acima de 30 cm em que as duas pilhas ficam iguais?",
+    "alternativas": [
+      "24 cm",
+      "36 cm",
+      "32 cm",
+      "48 cm"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "24 cm é múltiplo comum de 4 e 6, mas não é maior que 30 cm.",
+      "C": "32 cm é múltiplo de 4, mas não de 6.",
+      "D": "48 cm é múltiplo comum acima de 30 cm, mas não é o menor."
+    },
+    "explicacao_acerto": "Correto! MMC(4, 6) = 12 cm. Os múltiplos de 12 são 12, 24, 36, 48... Logo, o menor acima de 30 cm é 36 cm.",
+    "explicacao_erro": "As alturas iguais são múltiplos de MMC(4, 6) = 12 cm. Passando de 30 cm, o primeiro múltiplo de 12 é 36 cm.",
+    "conta": "12 × 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
     }
   }
 ]

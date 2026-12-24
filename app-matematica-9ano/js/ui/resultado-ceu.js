@@ -8,6 +8,20 @@ import { tocarSe } from './som.js';
 import { confete } from './festa.js';
 import { ICONES } from './icones.js';
 
+// Números que sobem contando (P7b-3): "+N" vai de 0 a N em ~0,8 s e um brilho passa pelo cartão.
+function contar(el) {
+  const alvo = Number(/\d+/.exec(el.textContent)?.[0]);
+  if (!alvo) return;
+  const t0 = performance.now();
+  const passo = (t) => {
+    if (!el.isConnected) return;
+    const p = Math.min((t - t0) / 800, 1);
+    el.textContent = `+${Math.round(alvo * (1 - (1 - p) ** 3))}`;
+    if (p < 1) requestAnimationFrame(passo);
+  };
+  requestAnimationFrame(passo);
+}
+
 const SEMANA = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
 
 export function blocoTreinou(r, titulos) {
@@ -36,6 +50,8 @@ export function revelarRecompensas(container, tipoSessao) {
     if (el.dataset.som) tocarSe({ tipo: tipoSessao }, el.dataset.som);
     if (el.hasAttribute('data-festa')) confete(el); // F7.1: só nos momentos grandes
     const xp = el.querySelector('.indicador--xp');
+    if (animar) el.querySelectorAll('.indicador--xp strong, .indicador--moeda strong').forEach(contar);
+    if (animar && xp) xp.classList.add('indicador--brilha');
     if (animar && xp && !xp.dataset.voou) {
       xp.dataset.voou = '1';
       const est = document.createElement('span');

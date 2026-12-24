@@ -1,0 +1,137 @@
+[
+ {
+  "id": "9N1.1_l01",
+  "habilidade": "9N1.1",
+  "titulo": "Ler e escrever decimais e frações",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Depois da vírgula, cada casa tem um nome: a 1ª é a dos décimos, a 2ª é a dos centésimos e a 3ª é a dos milésimos. A tabela mostra o número 12,057.",
+    "figura": {
+     "molde": "tabela",
+     "dados": {
+      "cabecalho": [
+       "Casa",
+       "Algarismo"
+      ],
+      "linhas": [
+       [
+        "Dezenas",
+        "1"
+       ],
+       [
+        "Unidades",
+        "2"
+       ],
+       [
+        "Décimos",
+        "0"
+       ],
+       [
+        "Centésimos",
+        "5"
+       ],
+       [
+        "Milésimos",
+        "7"
+       ]
+      ]
+     },
+     "descricao": "Tabela com as casas do número 12,057: 1 dezena, 2 unidades, 0 décimos, 5 centésimos e 7 milésimos."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1: do número para as palavras",
+    "enunciado": "Como se lê 3,25?",
+    "passos": [
+     "Leia a parte inteira: [[três inteiros]].",
+     "Leia os algarismos depois da vírgula como um número comum: [[vinte e cinco]].",
+     "Termine com o nome da última casa. O 5 está na 2ª casa: [[centésimos]].",
+     "Resposta: três inteiros e vinte e cinco centésimos."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2: das palavras para o número",
+    "enunciado": "Escreva com algarismos: quatro inteiros e nove milésimos.",
+    "passos": [
+     "A parte inteira é [[4]].",
+     "Milésimos pedem [[3 casas]] depois da vírgula.",
+     "O 9 fica na última casa, e as casas vazias recebem zero: [[009]].",
+     "Resposta: 4,009."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Escrever “cinco centésimos” como 0,5, sem colocar o zero.",
+    "certo": "Centésimos ocupam 2 casas depois da vírgula: cinco centésimos é 0,05. O número 0,5 se lê “cinco décimos”."
+   },
+   {
+    "tipo": "ideia",
+    "texto": "Na fração <span class=\"frac\"><span>3</span><span>5</span></span>, lemos primeiro o número de cima e depois o de baixo: três quintos. São 3 partes de um inteiro dividido em 5 partes iguais.",
+    "figura": {
+     "molde": "fracao_barra",
+     "dados": {
+      "partes": 5,
+      "pintadas": 3
+     },
+     "descricao": "Barra dividida em 5 partes iguais, com 3 partes pintadas."
+    }
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "numerica",
+     "enunciado": "Escreva com algarismos: oito inteiros e seis centésimos.",
+     "resposta": "8,06",
+     "explicacao_acerto": "Isso! Centésimos pedem 2 casas depois da vírgula: 8,06.",
+     "explicacao_erro": "Centésimos pedem 2 casas depois da vírgula. O 6 fica na 2ª casa e a 1ª recebe zero: 8,06.",
+     "erros_previstos": [
+      {
+       "resposta": "8,6",
+       "motivo": "Este é oito inteiros e seis décimos: o 6 ficou na 1ª casa."
+      },
+      {
+       "resposta": "8,006",
+       "motivo": "Este é oito inteiros e seis milésimos: o 6 ficou na 3ª casa."
+      },
+      {
+       "resposta": "0,86",
+       "motivo": "Aqui o 8 virou décimos. Ele é a parte inteira e fica antes da vírgula."
+      }
+     ]
+    },
+    "dica": "Quantas casas depois da vírgula os centésimos pedem?"
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 3: problema (SAEB)",
+    "enunciado": "A receita médica diz: tomar 2,5 mL do remédio. Como se lê essa medida?",
+    "passos": [
+     "A parte inteira é 2: [[dois inteiros]].",
+     "O 5 está na 1ª casa depois da vírgula: [[cinco décimos]].",
+     "Cinco décimos é a metade de um inteiro: 0,5 = <span class=\"frac\"><span>5</span><span>10</span></span> = [[<span class=\"frac\"><span>1</span><span>2</span></span>]].",
+     "Resposta: dois inteiros e cinco décimos de mililitro, ou dois mililitros e meio."
+    ]
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Casas depois da vírgula: 1ª décimos, 2ª centésimos, 3ª milésimos.",
+    "Para ler: parte inteira, depois os algarismos após a vírgula e, no fim, o nome da última casa.",
+    "Para escrever: conte as casas pedidas pelo nome e complete com zeros.",
+    "Frações: <span class=\"frac\"><span>1</span><span>2</span></span> é um meio, <span class=\"frac\"><span>1</span><span>3</span></span> é um terço, <span class=\"frac\"><span>3</span><span>5</span></span> é três quintos e <span class=\"frac\"><span>7</span><span>12</span></span> é sete doze avos."
+   ],
+   "exemplo": {
+    "enunciado": "Quatro inteiros e nove milésimos",
+    "resposta": "4,009"
+   },
+   "cuidado": "Cinco centésimos é 0,05, e não 0,5. O zero guarda o lugar dos décimos."
+  },
+  "leia_mais": [
+   "De 2 a 9, o número de baixo da fração tem nome próprio: meio, terço, quarto, quinto, sexto, sétimo, oitavo e nono. Com 10, 100 e 1000, usamos décimo, centésimo e milésimo. Para os outros números maiores que 10, usamos a palavra “avos”: <span class=\"frac\"><span>7</span><span>12</span></span> é sete doze avos e <span class=\"frac\"><span>1</span><span>20</span></span> é um vinte avos.",
+   "Em alguns países, como os Estados Unidos, usa-se ponto no lugar da vírgula. Por isso a calculadora do celular pode mostrar 3.25 em vez de 3,25. É o mesmo número."
+  ]
+ }
+]

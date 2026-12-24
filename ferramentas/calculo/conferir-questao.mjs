@@ -4,7 +4,12 @@
 // Numérica (2027): a conta tem de dar o valor de "resposta". Verdadeiro ou falso: não há conta, só é contado.
 import { avaliar, valorAlternativa, ultimoNumero } from './racional.mjs';
 import { resolverDireto, limparEnunciado } from './auto.mjs';
-import { SOLUCOES, LIDAS } from './solucoes.mjs';
+import { SOLUCOES as ANTIGAS, LIDAS as LIDAS_ANTIGAS } from './solucoes.mjs';
+import { SOLUCOES_2027, LIDAS_2027 } from './solucoes-2027.mjs';
+import { SOLUCOES_COMPACTAS, LIDAS_COMPACTAS } from './solucoes-compactas.mjs';
+
+const SOLUCOES = { ...ANTIGAS, ...SOLUCOES_2027, ...SOLUCOES_COMPACTAS };
+const LIDAS = { ...LIDAS_ANTIGAS, ...LIDAS_2027, ...LIDAS_COMPACTAS };
 
 // Alternativa do tipo "50 - 3 x 12 = R$ 14": a conta da esquerda tem de dar o valor da direita.
 function consistente(texto) {
@@ -94,7 +99,7 @@ function conferirNumerica(q, { cont, falha, detalhe }) {
   const { origem, r } = res;
   cont[origem]++;
   let gab;
-  try { gab = avaliar(String(q.resposta)); } catch { return falha(q, `"resposta" ${JSON.stringify(q.resposta)} nao e um numero`); }
+  try { gab = avaliar(String(q.resposta).replace(/^(-?\d+)\.(\d+)$/, '$1,$2')); } catch { return falha(q, `"resposta" ${JSON.stringify(q.resposta)} nao e um numero`); }
   if (!gab.igual(r.valor)) falha(q, `[${origem}] ${r.expr} = ${r.valor}, mas a "resposta" diz ${q.resposta}`);
   else if (detalhe) console.log(`ok    ${q.id} [${origem}] ${r.expr} = ${r.valor}`);
 }

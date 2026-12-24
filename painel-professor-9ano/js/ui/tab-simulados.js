@@ -8,6 +8,9 @@ import { opcoesDoBimestre, sementeAleatoria, novoSimulado, provaDoCodigo, result
 import { formatarDataHoraBr, isoLocal } from '../util/datas.js';
 import { esc, pilula } from './comum.js';
 import { respostaCerta } from '../compartilhado/motor/avaliar.js';
+import { htmlImagem } from './imagem-questao.js';
+import { montarDesafios } from './desafios-painel.js';
+import { ehDesafio } from '../planejar/desafios.js';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
 const pct = (v) => (v === null || v === undefined ? '-' : `${v}%`);
@@ -25,7 +28,7 @@ function htmlQuestao(q) {
   const resposta = ['multipla_escolha', 'lacuna', 'predicao'].includes(x.tipo)
     ? `<ol class="alternativas">${(x.alternativas ?? []).map((a, i) => `<li class="${LETRAS[i] === x.correta ? 'certa' : ''}"><b>${LETRAS[i]})</b> ${a}</li>`).join('')}</ol>`
     : `<p class="suave">Resposta: <strong>${esc(respostaCerta(x))}</strong></p>`;
-  return `<li class="questao-prova" data-questao="${esc(x.id)}"><p><span class="suave">${esc(x.id)} · ${esc(q.habilidade)} · ${esc(x.dificuldade ?? '')}</span><br>${x.enunciado}</p>${resposta}</li>`;
+  return `<li class="questao-prova" data-questao="${esc(x.id)}"><p><span class="suave">${esc(x.id)} · ${esc(q.habilidade)} · ${esc(x.dificuldade ?? '')}</span><br>${x.enunciado}</p>${htmlImagem(x)}${resposta}</li>`;
 }
 
 function htmlProva(sim, prova) {
@@ -67,7 +70,7 @@ function htmlResultado(r, titulos) {
 }
 
 export async function renderizar(el) {
-  const [conteudo, base, salvos] = await Promise.all([carregarConteudo(), lerBase(), db.simulados.toArray()]);
+  const [conteudo, base, salvos] = await Promise.all([carregarConteudo(), lerBase(), db.simulados.toArray().then((l) => l.filter((s) => !ehDesafio(s)))]);
   const titulos = new Map(conteudo.habilidades.map((h) => [h.codigo, h.titulo]));
   el.innerHTML = `<h1>Simulados</h1>
     <section class="cartao nao-imprimir"><h2>Montar um simulado</h2>
@@ -80,7 +83,8 @@ export async function renderizar(el) {
       </form></section>
     <section class="cartao area-prova" id="prova" hidden></section>
     <section class="cartao nao-imprimir"><h2>Simulados gerados</h2><div id="lista"></div></section>
-    <section class="cartao nao-imprimir" id="resultado" hidden></section>`;
+    <section class="cartao nao-imprimir" id="resultado" hidden></section>
+    <div id="area-desafios"></div>`;
   const $ = (id) => el.querySelector(`#${id}`);
   const form = $('form-simulado');
   let resultados = resultadosSimulados(base, salvos);
@@ -104,7 +108,7 @@ export async function renderizar(el) {
       semente: sementeAleatoria(), conteudo, agora: isoLocal()
     });
     await db.simulados.put(sim);
-    resultados = resultadosSimulados(base, await db.simulados.toArray());
+    resultados = resultadosSimulados(base, (await db.simulados.toArray()).filter((s) => !ehDesafio(s)));
     $('aviso-simulado').textContent = `Código ${sim.codigo} gerado e guardado.`;
     desenharLista();
     mostrarProva(sim);
@@ -121,4 +125,5 @@ export async function renderizar(el) {
   });
   desenharHabs();
   desenharLista();
+  await montarDesafios($('area-desafios'), { conteudo, base });
 }

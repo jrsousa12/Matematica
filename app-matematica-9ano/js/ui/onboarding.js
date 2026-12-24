@@ -1,10 +1,16 @@
-// Abertura e cadastro (V6.9): céu com as 4 constelações apagadas e o nome do app; cadastro em 2 passos
-// (1: o que é e o aviso de privacidade; 2: nome e aceite). Depois do cadastro, o tour de 3 telas (tour.js).
+// Abertura e cadastro (V6.9, P4c): céu com as 4 constelações apagadas e o nome do app; cadastro em 3 passos
+// (1: o que é e o aviso de privacidade; 2: nome e aceite; 3: pele, cabelo e céu do astronauta). O perfil só é criado
+// no passo 3. Depois do cadastro, o tour de 3 telas contado pelo astronauta (tour.js).
 // Os campos de RA e código da turma estão desligados (ver cadastro.js).
 
-import { cadastrar, turmaConfigurada } from '../motor/cadastro.js';
+import { cadastrar, turmaConfigurada, validarCadastro } from '../motor/cadastro.js';
+import { lerCeu, gravarCeu } from '../db/preferencias.js';
+import { aplicarCeu } from './ceu-dia.js';
+import { htmlEscolhaAparencia, ligarAparencia } from './aparencia.js';
 import { esc } from './comum.js';
 import { abrirRestauracao } from './restaurar.js';
+import { lerAlunos, sairDoAluno, sincronizarNome } from '../db/alunos-aparelho.js';
+import { NUMERO_ATIVO } from '../util/aluno-ativo.js';
 import { htmlCeuMini } from './ceu-mapa.js';
 
 // Céu do ano todo, ainda apagado (11, 17, 17 e 14 habilidades por bimestre).
@@ -14,13 +20,14 @@ export const ceuApagado = () => htmlCeuMini([11, 17, 17, 14].map((n, i) => ({
 
 export async function render(container, params, { navegar }) {
   const turma = await turmaConfigurada();
+  const daLista = lerAlunos().find((a) => a.n === NUMERO_ATIVO); // celular compartilhado: o nome já foi digitado
   container.innerHTML = `
     <div class="pilha tela-ceu abertura">
       <div class="pilha-sm centro">
         ${ceuApagado()}
         <h1>Matemática 9º Ano</h1>
         <p>Seu ano de Matemática, estrela por estrela.</p>
-        <p class="pequeno passo-cadastro" id="passo">Passo 1 de 2</p>
+        <p class="pequeno passo-cadastro" id="passo">Passo 1 de 3</p>
       </div>
 
       <div id="passo-1" class="pilha">
@@ -39,13 +46,14 @@ export async function render(container, params, { navegar }) {
           <p class="pequeno suave">Se você já usava o app, recupere o seu progresso pelo último arquivo exportado.</p>
           <button class="botao botao--secundario" type="button" id="restaurar">Restaurar meu progresso</button>
         </section>
+        ${daLista ? '<button class="botao botao--fantasma" type="button" id="trocar-aluno">Trocar de aluno</button>' : ''}
       </div>
 
       <form class="card pilha oculto" id="form-cadastro" novalidate>
         <h2>Como você se chama?</h2>
         <div class="campo">
           <label for="nome">Seu nome</label>
-          <input id="nome" name="nome" autocomplete="name" required>
+          <input id="nome" name="nome" autocomplete="name" value="${esc(daLista?.nome)}" required>
           <span class="erro-campo" data-erro="nome"></span>
         </div>
         <label class="caixa-check">
@@ -53,35 +61,71 @@ export async function render(container, params, { navegar }) {
           <span>Li o aviso de privacidade e meu responsável assinou o termo de autorização.</span>
         </label>
         <span class="erro-campo" data-erro="aceite"></span>
-        <button class="botao" type="submit">Começar</button>
+        <button class="botao" type="submit">Continuar</button>
         <button class="botao botao--fantasma" type="button" id="voltar-passo">Voltar</button>
         ${turma.nome ? `<p class="pequeno suave centro">Turma: ${esc(turma.nome)}</p>` : ''}
       </form>
+
+      <section class="pilha oculto" id="passo-3" aria-labelledby="titulo-aparencia-cad">
+        <h2 id="titulo-aparencia-cad" class="centro">Monte o seu astronauta</h2>
+        <div class="apar__astro" data-apar-previa></div>
+        <div class="card pilha">
+          ${htmlEscolhaAparencia('-cad')}
+          <div class="apar__grupo"><b id="apar-ceu">Céu</b>
+            <div class="opcoes-letra" role="group" aria-labelledby="apar-ceu">
+              <button type="button" class="botao botao--secundario botao--compacto" data-ceu-cad="escuro">Céu escuro</button>
+              <button type="button" class="botao botao--secundario botao--compacto" data-ceu-cad="dia-noite">Dia e noite</button>
+            </div>
+            <p class="pequeno suave">Você pode mudar tudo isso depois, em Configurações.</p>
+          </div>
+        </div>
+        <button class="botao" type="button" id="comecar">Começar</button>
+        <button class="botao botao--fantasma" type="button" id="voltar-passo-2">Voltar</button>
+      </section>
     </div>`;
 
   const form = container.querySelector('#form-cadastro');
   const passo1 = container.querySelector('#passo-1');
+  const passo3 = container.querySelector('#passo-3');
   const irPara = (n) => {
     passo1.classList.toggle('oculto', n !== 1);
     form.classList.toggle('oculto', n !== 2);
-    container.querySelector('#passo').textContent = `Passo ${n} de 2`;
+    passo3.classList.toggle('oculto', n !== 3);
+    container.querySelector('#passo').textContent = `Passo ${n} de 3`;
     if (n === 2) form.nome.focus();
   };
+  const marcarCeu = () => container.querySelectorAll('[data-ceu-cad]')
+    .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ceuCad === lerCeu())));
+  marcarCeu();
+  ligarAparencia(passo3, passo3.querySelector('[data-apar-previa]'));
+  container.querySelectorAll('[data-ceu-cad]').forEach((botao) => botao.addEventListener('click', () => {
+    aplicarCeu(gravarCeu(botao.dataset.ceuCad));
+    marcarCeu();
+  }));
   container.querySelector('#continuar').addEventListener('click', () => irPara(2));
   container.querySelector('#voltar-passo').addEventListener('click', () => irPara(1));
+  container.querySelector('#voltar-passo-2').addEventListener('click', () => irPara(2));
   container.querySelector('#restaurar').addEventListener('click', () => abrirRestauracao(navegar));
-  form.addEventListener('submit', async (e) => {
+  container.querySelector('#trocar-aluno')?.addEventListener('click', sairDoAluno);
+  const entrada = () => ({ nome: form.nome.value, aceite: form.aceite.checked });
+  const mostrarErros = (erros) => {
+    form.querySelectorAll('[data-erro]').forEach((el) => { el.textContent = erros[el.dataset.erro] || ''; });
+    const primeiro = Object.keys(erros)[0];
+    if (primeiro) form.querySelector(`[name="${primeiro}"]`)?.focus();
+  };
+  // Passo 2 só confere o nome e o aceite; quem cria o perfil é o "Começar" do passo 3.
+  form.addEventListener('submit', (e) => {
     e.preventDefault();
-    const botao = form.querySelector('button[type="submit"]');
-    botao.disabled = true;
-    const r = await cadastrar({ nome: form.nome.value, aceite: form.aceite.checked });
-    form.querySelectorAll('[data-erro]').forEach((el) => { el.textContent = r.erros[el.dataset.erro] || ''; });
-    botao.disabled = false;
-    if (r.valido) navegar('tour');
-    else {
-      const primeiro = Object.keys(r.erros)[0];
-      const campo = form.querySelector(`[name="${primeiro}"]`);
-      if (campo) campo.focus();
-    }
+    const r = validarCadastro(entrada(), turma.codigo);
+    mostrarErros(r.erros);
+    if (r.valido) irPara(3);
+  });
+  const comecar = container.querySelector('#comecar');
+  comecar.addEventListener('click', async () => {
+    comecar.disabled = true;
+    const r = await cadastrar(entrada());
+    comecar.disabled = false;
+    if (r.valido) { sincronizarNome(r.dados.nome); navegar('tour'); }
+    else { irPara(2); mostrarErros(r.erros); }
   });
 }

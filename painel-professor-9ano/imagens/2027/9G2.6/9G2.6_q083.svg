@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Triângulo com segmento paralelo à base dividindo o lado esquerdo em 3 e 6 e o lado direito em 4 e x">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <polygon points="200,45 65,245 335,245" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="155" y1="112" x2="245" y2="112" stroke="#c2410c" stroke-width="3"/>
+  <text x="165" y="82" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">3</text>
+  <text x="98" y="182" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">6</text>
+  <text x="235" y="82" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">4</text>
+  <text x="302" y="182" font-family="sans-serif" font-size="16" font-weight="bold" fill="#c2410c">x</text>
+</svg>

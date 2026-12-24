@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+  <linearGradient id="ag-suit" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#ffffff"/>
+    <stop offset="65%" stop-color="#f2f4ff"/>
+    <stop offset="100%" stop-color="#cbd5f0"/>
+  </linearGradient>
+  <linearGradient id="ag-visor" x1="0.1" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#28408f"/>
+    <stop offset="50%" stop-color="#1b2a6b"/>
+    <stop offset="100%" stop-color="#0e163d"/>
+  </linearGradient>
+  <linearGradient id="ag-cyan" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#7be1fb"/>
+    <stop offset="35%" stop-color="#1fb8e8"/>
+    <stop offset="100%" stop-color="#1187b0"/>
+  </linearGradient>
+</defs>
+<g id="sombra"><ellipse cx="100" cy="190" rx="29.9" ry="4.6" fill="#0a0e33" fill-opacity="0.2"/></g>
+  <g transform="translate(0 -5) rotate(-11 100 120)">
+  <g id="mochila" transform="translate(100 140) scale(0.93 1.02) translate(-100 -140)">
+    <path d="M75 93 C68 93 64 99 64 108 L64 132 C64 139 69 142 75 142 L125 142 C131 142 136 139 136 132 L136 108 C136 99 132 93 125 93 Z" fill="#e6ecf8" stroke="#0a0e33" stroke-width="2.3"/>
+    <rect x="68" y="108" width="5" height="14" rx="2.5" fill="#1fb8e8" fill-opacity="0.7"/>
+    <rect x="127" y="108" width="5" height="14" rx="2.5" fill="#1fb8e8" fill-opacity="0.7"/>
+  </g>
+  <g id="braco-esq" transform="translate(3.0 -2.0)" data-ombro="74.0,102.0">
+    <path d="M73.0 94.7 L52.3 98.7 A6.3 6.3 0 0 0 54.1 111.2 L75.0 109.3 A7.4 7.4 0 0 0 73.0 94.7 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M49.3 100.0 L34.1 112.9 A5.5 5.5 0 0 0 40.8 121.6 L57.1 109.9 A6.3 6.3 0 0 0 49.3 100.0 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M73.0 94.7 L52.3 98.7 A6.3 6.3 0 0 0 54.1 111.2 L75.0 109.3 A7.4 7.4 0 0 0 73.0 94.7 Z" fill="url(#ag-suit)" stroke="none"/>
+    <g id="antebraco-esq" data-cotovelo="53.2,104.9">
+      <circle cx="53.2" cy="104.9" r="6.3" fill="url(#ag-suit)"/>
+      <path d="M49.3 100.0 L34.1 112.9 A5.5 5.5 0 0 0 40.8 121.6 L57.1 109.9 A6.3 6.3 0 0 0 49.3 100.0 Z" fill="url(#ag-suit)" stroke="none"/>
+      <g transform="translate(37.4 117.2) rotate(52.0)"><path d="M-5.6 -0.5 C-6.7 3.0 -6.2 8.2 -4.0 10.8 C-2.0 13.0 2.2 13.0 4.2 10.6 C5.2 9.4 5.8 7.8 6.0 6.4 C8.0 6.2 9.3 4.5 8.8 2.6 C8.4 1.2 7.0 0.5 5.6 -0.5 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.3"/><path d="M-2.6 8.3 Q-2.6 10.7 -2.1 11.8" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M0.0 8.5 Q0.0 11.0 0.0 12.2" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M2.5 8.1 Q2.5 10.5 2.0 11.6" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M3.8 5.4 Q5.1 5.8 5.9 4.8" stroke="#9fb0dc" stroke-width="1.1" stroke-opacity="0.7" fill="none"/></g>
+      <rect x="32.6" y="113.0" width="13.6" height="5.4" rx="2.7" transform="rotate(52.0 39.4 115.7)" fill="url(#ag-cyan)" stroke="#0a0e33" stroke-width="2.1"/>
+      <path d="M34.2 111.5 Q39.4 113.1 44.6 111.5" transform="rotate(52.0 39.4 115.7)" stroke="#9fb0dc" stroke-width="1" stroke-opacity="0.6" fill="none"/>
+    </g>
+    <circle class="pivot-debug" cx="74.0" cy="102.0" r="2.2" fill="#ff7a6b" fill-opacity="0"/>
+    <circle class="pivot-debug" cx="53.2" cy="104.9" r="2.2" fill="#1fb8e8" fill-opacity="0"/>
+  </g>
+  <g id="braco-dir" transform="translate(-3.0 -2.0)" data-ombro="126.0,102.0">
+    <path d="M122.5 108.5 L141.6 117.4 A6.3 6.3 0 0 0 147.5 106.3 L129.5 95.5 A7.4 7.4 0 0 0 122.5 108.5 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M139.6 115.7 L152.5 131.0 A5.5 5.5 0 0 0 161.2 124.2 L149.5 108.0 A6.3 6.3 0 0 0 139.6 115.7 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M122.5 108.5 L141.6 117.4 A6.3 6.3 0 0 0 147.5 106.3 L129.5 95.5 A7.4 7.4 0 0 0 122.5 108.5 Z" fill="url(#ag-suit)" stroke="none"/>
+    <g id="antebraco-dir" data-cotovelo="144.5,111.9">
+      <circle cx="144.5" cy="111.9" r="6.3" fill="url(#ag-suit)"/>
+      <path d="M139.6 115.7 L152.5 131.0 A5.5 5.5 0 0 0 161.2 124.2 L149.5 108.0 A6.3 6.3 0 0 0 139.6 115.7 Z" fill="url(#ag-suit)" stroke="none"/>
+      <g transform="translate(156.9 127.6) rotate(-38.0)"><path d="M5.6 -0.5 C6.7 3.0 6.2 8.2 4.0 10.8 C2.0 13.0 -2.2 13.0 -4.2 10.6 C-5.2 9.4 -5.8 7.8 -6.0 6.4 C-8.0 6.2 -9.3 4.5 -8.8 2.6 C-8.4 1.2 -7.0 0.5 -5.6 -0.5 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.3"/><path d="M2.6 8.3 Q2.6 10.7 2.1 11.8" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M0.0 8.5 Q0.0 11.0 0.0 12.2" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M-2.5 8.1 Q-2.5 10.5 -2.0 11.6" stroke="#9fb0dc" stroke-width="1.1" fill="none"/><path d="M-3.8 5.4 Q-5.1 5.8 -5.9 4.8" stroke="#9fb0dc" stroke-width="1.1" stroke-opacity="0.7" fill="none"/></g>
+      <rect x="148.5" y="122.9" width="13.6" height="5.4" rx="2.7" transform="rotate(-38.0 155.3 125.6)" fill="url(#ag-cyan)" stroke="#0a0e33" stroke-width="2.1"/>
+      <path d="M150.1 121.4 Q155.3 123.0 160.5 121.4" transform="rotate(-38.0 155.3 125.6)" stroke="#9fb0dc" stroke-width="1" stroke-opacity="0.6" fill="none"/>
+    </g>
+    <circle class="pivot-debug" cx="126.0" cy="102.0" r="2.2" fill="#ff7a6b" fill-opacity="0"/>
+    <circle class="pivot-debug" cx="144.5" cy="111.9" r="2.2" fill="#1fb8e8" fill-opacity="0"/>
+  </g>
+  <g id="corpo" transform="translate(100 190) scale(0.92 1.03) translate(-100 -190)">
+    <g id="perna-esq">
+    <path d="M78.8 137.7 L72.8 155.8 A7.6 7.6 0 0 0 86.9 161.5 L95.2 144.3 A8.8 8.8 0 0 0 78.8 137.7 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M74.1 153.7 L62.2 168.5 A7.2 7.2 0 0 0 73.2 177.8 L85.7 163.5 A7.6 7.6 0 0 0 74.1 153.7 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M78.8 137.7 L72.8 155.8 A7.6 7.6 0 0 0 86.9 161.5 L95.2 144.3 A8.8 8.8 0 0 0 78.8 137.7 Z" fill="url(#ag-suit)" stroke="none"/>
+    <path d="M74.1 153.7 L62.2 168.5 A7.2 7.2 0 0 0 73.2 177.8 L85.7 163.5 A7.6 7.6 0 0 0 74.1 153.7 Z" fill="url(#ag-suit)" stroke="none"/>
+    <g transform="rotate(40.0 79.9 158.6)"><ellipse cx="79.9" cy="158.8" rx="5.8" ry="6.2" fill="#e6ecf8" stroke="#6f82b5" stroke-width="1.4"/><path d="M76.1 155.6 Q79.9 154.1 83.7 155.6" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.8" fill="none"/></g>
+    <g transform="rotate(40.0 67.7 173.2)">
+      <path d="M57.7 172.2 C57.7 168.2 77.7 168.2 77.7 172.2 L78.7 180.2 C78.7 183.2 75.7 184.2 71.7 184.2 L59.7 184.2 C56.7 184.2 55.7 181.2 56.7 177.2 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.5"/>
+      <path d="M58.7 175.7 H76.7" stroke="#1fb8e8" stroke-width="2.8"/>
+      <path d="M60.7 177.8 Q67.7 178.8 74.7 177.8" stroke="#9fb0dc" stroke-width="1.1" fill="none"/>
+      <path d="M61.2 171.0 Q67.7 169.8 74.2 171.0" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.8" fill="none"/>
+      <path d="M57.7 181.0 H77.7" stroke="#0a0e33" stroke-width="2.7"/>
+      <path d="M58.7 182.6 H76.7" stroke="#2f3f85" stroke-width="1.3" stroke-opacity="0.5"/>
+    </g>
+  </g>
+    <g id="perna-dir">
+    <path d="M105.2 145.1 L115.2 161.3 A7.6 7.6 0 0 0 128.6 154.2 L120.8 136.9 A8.8 8.8 0 0 0 105.2 145.1 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M114.4 159.1 L118.1 177.7 A7.2 7.2 0 0 0 132.3 175.2 L129.4 156.5 A7.6 7.6 0 0 0 114.4 159.1 Z" fill="#0a0e33" stroke="#0a0e33" stroke-width="5.0"/>
+    <path d="M105.2 145.1 L115.2 161.3 A7.6 7.6 0 0 0 128.6 154.2 L120.8 136.9 A8.8 8.8 0 0 0 105.2 145.1 Z" fill="url(#ag-suit)" stroke="none"/>
+    <path d="M114.4 159.1 L118.1 177.7 A7.2 7.2 0 0 0 132.3 175.2 L129.4 156.5 A7.6 7.6 0 0 0 114.4 159.1 Z" fill="url(#ag-suit)" stroke="none"/>
+    <g transform="rotate(-10.0 121.9 157.8)"><ellipse cx="121.9" cy="158.0" rx="5.8" ry="6.2" fill="#e6ecf8" stroke="#6f82b5" stroke-width="1.4"/><path d="M118.1 154.8 Q121.9 153.3 125.7 154.8" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.8" fill="none"/></g>
+    <g transform="rotate(-10.0 125.2 176.5)">
+      <path d="M115.2 175.5 C115.2 171.5 135.2 171.5 135.2 175.5 L136.2 183.5 C136.2 186.5 133.2 187.5 129.2 187.5 L117.2 187.5 C114.2 187.5 113.2 184.5 114.2 180.5 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.5"/>
+      <path d="M116.2 179.0 H134.2" stroke="#1fb8e8" stroke-width="2.8"/>
+      <path d="M118.2 181.1 Q125.2 182.1 132.2 181.1" stroke="#9fb0dc" stroke-width="1.1" fill="none"/>
+      <path d="M118.7 174.3 Q125.2 173.1 131.7 174.3" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.8" fill="none"/>
+      <path d="M115.2 184.3 H135.2" stroke="#0a0e33" stroke-width="2.7"/>
+      <path d="M116.2 185.9 H134.2" stroke="#2f3f85" stroke-width="1.3" stroke-opacity="0.5"/>
+    </g>
+  </g>
+    <path d="M74 99 C74 92 126 92 126 99 L123 139 C123 145 77 145 77 139 Z" fill="url(#ag-suit)" stroke="#0a0e33" stroke-width="2.5"/>
+    <path d="M80 101 C80 112 80 123 81 130" stroke="#ffffff" stroke-width="2.6"/>
+    <path d="M90 144 Q100 148 110 144" stroke="#9fb0dc" stroke-width="1.5" fill="none"/>
+    <path d="M76.5 135.5 Q100 139.2 123.5 135.5" stroke="#0a0e33" stroke-width="2.0" fill="none"/>
+    <path d="M77.5 133.2 Q100 136.8 122.5 133.2" stroke="#9fb0dc" stroke-width="1.3" stroke-opacity="0.7" fill="none"/>
+    <path d="M92 140.5 Q100 144.8 108 140.5" stroke="#0a0e33" stroke-width="1.3" stroke-opacity="0.2" fill="none"/>
+    <path d="M80 100 L120 100 L117 129 L83 129 Z" fill="#cbd5f0" fill-opacity="0.4" stroke="#9fb0dc" stroke-width="1"/>
+    <path d="M82 95 C79 109 79 122 86 126 L92 124 C86 120 86 109 87 95 Z" fill="#b4c0d8" stroke="#0a0e33" stroke-width="1.7"/>
+    <path d="M118 95 C121 109 121 122 114 126 L108 124 C114 120 114 109 113 95 Z" fill="#b4c0d8" stroke="#0a0e33" stroke-width="1.7"/>
+    <path d="M77 125 C84 128 91 128.5 96 126" stroke="#b4c0d8" stroke-width="4.2" fill="none"/>
+    <path d="M123 125 C116 128 109 128.5 104 126" stroke="#b4c0d8" stroke-width="4.2" fill="none"/>
+    <path d="M77 125 C84 128 91 128.5 96 126" stroke="#0a0e33" stroke-width="1.5" fill="none"/>
+    <path d="M123 125 C116 128 109 128.5 104 126" stroke="#0a0e33" stroke-width="1.5" fill="none"/>
+    <rect x="90" y="107" width="20" height="20" rx="4.5" fill="url(#ag-cyan)" stroke="#0a0e33" stroke-width="2"/>
+    <rect x="91.8" y="108.8" width="16.4" height="16.4" rx="3.2" fill="none" stroke="#7be1fb" stroke-width="1" stroke-opacity="0.7"/>
+    <polygon points="100.0,109.8 101.9,114.4 106.8,114.8 103.0,118.0 104.2,122.8 100.0,120.2 95.8,122.8 97.0,118.0 93.2,114.8 98.1,114.4" fill="#ffd23f" stroke="#0a0e33" stroke-width="1.2"/>
+    <path d="M98 115 L100 110.5 L102 115 Z" fill="#fff1a3" fill-opacity="0.7"/>
+    <path d="M92 109.5 L99.5 109.5" stroke="#ffffff" stroke-width="1.3" stroke-opacity="0.5" fill="none"/>
+    <path d="M77 98 Q100 104 123 98 L122 102 Q100 107 78 102 Z" fill="#0a0e33" fill-opacity="0.1"/>
+    <path d="M77 90 C77 87 123 87 123 90 L123 97 C123 101 77 101 77 97 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.5"/>
+    <path d="M82 94.5 Q100 98 118 94.5" stroke="#1fb8e8" stroke-width="3"/>
+    <path d="M88 94.2 Q100 96.6 112 94.2" stroke="#7be1fb" stroke-width="1.1" stroke-opacity="0.7" fill="none"/>
+  </g>
+  <g id="capacete" transform="translate(0 -2.5)">
+    <rect x="59.5" y="48.5" width="7" height="4.5" rx="2" fill="#cbd5f0" stroke="#0a0e33" stroke-width="1.8"/>
+    <path d="M63 49 L63 29" stroke="#0a0e33" stroke-width="2.6"/>
+    <path d="M63 49 L63 29" stroke="#f2f4ff" stroke-width="1"/>
+    <circle cx="63" cy="26" r="3.9" fill="#ff7a6b" stroke="#0a0e33" stroke-width="1.8"/>
+    <circle cx="61.8" cy="24.7" r="1.2" fill="#ffb3aa"/>
+    <path d="M67 51 C62.5 51 59.5 55.5 59.5 61 L59.5 65 C59.5 70.5 62.5 75 67 75 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.3"/>
+    <path d="M133 51 C137.5 51 140.5 55.5 140.5 61 L140.5 65 C140.5 70.5 137.5 75 133 75 Z" fill="#f2f4ff" stroke="#0a0e33" stroke-width="2.3"/>
+    <path d="M100 26 C122 26 135 39 135 60 C135 81 121 94 100 94 C79 94 65 81 65 60 C65 39 78 26 100 26 Z" fill="url(#ag-suit)" stroke="#0a0e33" stroke-width="2.5"/>
+    <path d="M89.5 27.2 Q100 25.2 110.5 27.2 L107.8 34.8 Q100 33.4 92.2 34.8 Z" fill="#1fb8e8" stroke="#0a0e33" stroke-width="1.3"/>
+    <path d="M121 33 C130 41 133 51 133 61 C133 80 119 92 102 92 C116 89 125 76 125 60 C125 47 123 39 121 33 Z" fill="#cbd5f0"/>
+    <path d="M74 41 C79 34 86 31 94 30" stroke="#ffffff" stroke-width="3.6"/>
+    <path d="M100 37 C116 37 126 46 126 60.5 C126 75 116 84 100 84 C84 84 74 75 74 60.5 C74 46 84 37 100 37 Z" fill="url(#ag-visor)" stroke="#0a0e33" stroke-width="2.5"/>
+    <path d="M78 51 C81 43 89 39.5 98 39.5" stroke="#5c80e0" stroke-width="2.6" stroke-opacity="0.8" fill="none"/>
+    <path d="M76.5 57 C77 55 77.5 53.5 78 52.5" stroke="#5c80e0" stroke-width="1.8" stroke-opacity="0.7" fill="none"/>
+    <circle cx="71.5" cy="36" r="1.4" fill="#ffffff"/>
+    <circle cx="128.5" cy="36" r="1.4" fill="#9fb0dc"/>
+    <path d="M67 52 C68 38 79 28 92 27.5" stroke="#ffffff" stroke-width="1.6" stroke-opacity="0.9" fill="none"/>
+    <path d="M77 83 C84 91 116 91 123 83" stroke="#9fb0dc" stroke-width="1.8" stroke-opacity="0.5" fill="none"/>
+  </g>
+  <g id="rosto" transform="translate(0 -2.5)">
+    <ellipse cx="79" cy="64" rx="2.8" ry="4" fill="#a8683f" class="pele"/>
+    <ellipse cx="121" cy="64" rx="2.8" ry="4" fill="#a8683f" class="pele"/>
+    <path d="M80 60.5 C80 47 120 47 120 60.5 C120 73 111.5 80.8 100 80.8 C88.5 80.8 80 73 80 60.5 Z" fill="#a8683f" class="pele"/>
+    <path d="M82 69 C85 76 92 80.5 100 80.5 C108 80.5 115 76 118 69 C114 75 107.5 78.2 100 78.2 C92.5 78.2 86 75 82 69 Z" fill="#0a0e33" fill-opacity="0.1"/>
+    <path d="M79 62.5 C78.5 46 89.5 41 101.5 41.5 C113 42 121.5 46.5 121 62.5 C119.5 56.5 117 52.5 113 51.5 C109 53.5 104 51.5 99.5 49.5 C95 53 89.5 54 84.5 52 C81.5 54.5 80 58 79 62.5 Z" fill="#1a0f05" class="cabelo"/>
+    <path d="M84 48 C90 43.5 99 42.5 106 44.5" stroke="#523720" stroke-width="1.8" stroke-opacity="0.7" fill="none"/>
+    <path d="M96 45 C102 43.5 109 44.5 114 47.5" stroke="#523720" stroke-width="1.4" stroke-opacity="0.5" fill="none"/>
+    <path d="M98.2 66 Q100 68.2 101.8 66" stroke="#6f3e20" stroke-width="1.4" fill="none"/>
+    <ellipse cx="85" cy="69" rx="3.4" ry="1.9" fill="#ff7a6b" fill-opacity="0.3"/>
+    <ellipse cx="115" cy="69" rx="3.4" ry="1.9" fill="#ff7a6b" fill-opacity="0.3"/>
+  </g>
+  <g id="sobrancelhas" transform="translate(0 -2.5)"><path d="M84.5 55 Q90.5 51.5 96 54.5" stroke="#1a0f05" stroke-width="2.4" fill="none" class="cabelo"/><path d="M104 54.5 Q109.5 51.5 115.5 55" stroke="#1a0f05" stroke-width="2.4" fill="none" class="cabelo"/></g>
+  <g id="olho-esq" transform="translate(0 -2.5)"><ellipse cx="90.5" cy="62.8" rx="4.6" ry="4.8" fill="#fff" stroke="#0a0e33" stroke-width="1.5"/><ellipse cx="90.8" cy="62.8" rx="3.3" ry="3.6" fill="#2c1d13"/><circle cx="91.9" cy="61.3" r="1.2" fill="#fff"/></g>
+  <g id="olho-dir" transform="translate(0 -2.5)"><ellipse cx="109.5" cy="62.8" rx="4.6" ry="4.8" fill="#fff" stroke="#0a0e33" stroke-width="1.5"/><ellipse cx="109.2" cy="62.8" rx="3.3" ry="3.6" fill="#2c1d13"/><circle cx="110.3" cy="61.3" r="1.2" fill="#fff"/></g>
+  <g id="boca" transform="translate(0 -2.5)"><path d="M92 70.5 Q100 79 108 70.5 Z" fill="#fff" stroke="#0a0e33" stroke-width="1.9"/><path d="M94.2 73.5 Q100 77 105.8 73.5" fill="#ff7a6b"/></g>
+  
+  
+  <g id="acessorio"/>
+  </g>
+</svg>

@@ -23,24 +23,65 @@ async function pessoa(esquema) {
   return { A, habs };
 }
 
-// ---- Abertura, cadastro em 2 passos e tour (V6.9)
+// ---- Abertura, cadastro em 3 passos e tour contado pelo astronauta (V6.9, P4c)
 {
   const N = await novaPessoa(browser, '2027-02-15');
   const { page } = N;
-  await N.abrir();
+  await N.abrir(); await page.waitForSelector('.abertura .ceu-mini');
   ok(await page.locator('.abertura .ceu-mini').count() === 1 && await page.locator('.estrela--apagada').count() === 59, 'abertura: céu do ano apagado');
   ok(await page.locator('#nome:visible').count() === 0, 'cadastro: passo 1 mostra o aviso, sem o nome');
   if (FOTOS) await page.screenshot({ path: `${PASTA}light-abertura.png`, fullPage: true });
   await page.click('#continuar');
-  ok(await page.locator('#nome:visible').count() === 1 && /Passo 2 de 2/.test(await page.locator('#passo').innerText()), 'cadastro: passo 2 pede o nome');
+  ok(await page.locator('#nome:visible').count() === 1 && /Passo 2 de 3/.test(await page.locator('#passo').innerText()), 'cadastro: passo 2 pede o nome');
+  await page.click('button[type=submit]');
+  ok(await page.locator('#passo-3:visible').count() === 0, 'cadastro: sem nome e sem aceite não passa ao passo 3');
   await page.fill('#nome', 'Aluna Nova'); await page.check('input[name=aceite]'); await page.click('button[type=submit]');
+  await page.waitForSelector('#passo-3:visible');
+  ok(/Passo 3 de 3/.test(await page.locator('#passo').innerText()), 'cadastro: passo 3 é o último');
+  ok((await N.ler('perfil')).length === 0, 'cadastro: o perfil só nasce no "Começar" do passo 3');
+  await page.waitForSelector('#passo-3 .mascote');
+  const corDe = (cls) => page.$eval(`#passo-3 .mascote .${cls}`, (e) => getComputedStyle(e).fill);
+  ok(await corDe('pele') === 'rgb(168, 104, 63)' && await corDe('cabelo') === 'rgb(26, 15, 5)', 'passo 3: astronauta nasce moreno de cabelo preto (o desenho original)');
+  ok(await page.locator('#passo-3 [data-apar=pele]').count() === 5 && await page.locator('#passo-3 [data-apar=cabelo]').count() === 4, 'passo 3: 5 tons de pele e 4 cores de cabelo');
+  await page.click('#passo-3 [aria-label="Pele escura"]'); await page.click('#passo-3 [aria-label="Cabelo ruivo"]');
+  ok(await corDe('pele') === 'rgb(74, 44, 26)' && await corDe('cabelo') === 'rgb(181, 72, 42)', 'passo 3: tocar na cor repinta o astronauta na hora');
+  ok(await page.locator('#passo-3 [aria-label="Pele escura"][aria-pressed=true]').count() === 1, 'passo 3: a cor escolhida fica marcada');
+  await page.click('#passo-3 [data-ceu-cad="dia-noite"]');
+  ok(await page.evaluate(() => localStorage.getItem([...Object.keys(localStorage)].find((k) => k.endsWith('mat9_ceu')))) === 'dia-noite', 'passo 3: o céu escolhido fica guardado');
+  await page.click('#voltar-passo-2');
+  ok(await page.locator('#nome').inputValue() === 'Aluna Nova', 'passo 3: Voltar mantém o nome digitado');
+  await page.click('button[type=submit]'); await page.waitForSelector('#passo-3:visible');
+  await page.click('#passo-3 [data-ceu-cad="escuro"]');
+  if (FOTOS) await page.screenshot({ path: `${PASTA}light-cadastro-aparencia.png`, fullPage: true });
+  await page.evaluate(() => { document.querySelector('#nome').value = ''; }); // nome some depois de validado: volta ao passo 2, sem perfil
+  await page.click('#comecar'); await page.waitForSelector('#nome:visible');
+  ok(await page.locator('#nome:visible').count() === 1 && /Passo 2 de 3/.test(await page.locator('#passo').innerText()) && (await N.ler('perfil')).length === 0,
+    'cadastro: se o nome falhar no "Começar", volta ao passo 2 sem criar o perfil');
+  await page.fill('#nome', 'Aluna Nova'); await page.click('button[type=submit]'); await page.waitForSelector('#passo-3:visible');
+  await page.click('#comecar');
   await page.waitForSelector('#tour-proximo');
-  ok(await page.locator('.tour h1').innerText() === 'O céu é o seu ano', 'tour: 1ª tela é o céu');
+  ok(/Oi, Aluna!/.test(await page.locator('.tour h1').innerText()) && await page.locator('.tour .mascote').count() === 1, 'tour: 1ª tela é o astronauta chamando a aluna pelo nome');
+  ok(await page.$eval('.tour .mascote .pele', (e) => getComputedStyle(e).fill) === 'rgb(74, 44, 26)', 'tour: o astronauta usa a aparência escolhida');
+  const letra = await page.evaluate(async () => { await document.fonts.ready; const h = getComputedStyle(document.querySelector('.tour h1'));
+    return { familia: h.fontFamily, peso: h.fontWeight, carregada: [...document.fonts].some((f) => f.family.replace(/"/g, '') === 'Baloo 2' && f.status === 'loaded') }; });
+  ok(/^"?Baloo 2"?,/.test(letra.familia) && letra.peso === '800' && letra.carregada, `letras B: título em Baloo 2 800, de dentro do app (${letra.familia} ${letra.peso})`);
   if (FOTOS) await page.screenshot({ path: `${PASTA}light-tour.png`, fullPage: true });
-  await page.click('#tour-proximo'); await page.click('#tour-proximo');
+  await page.click('#tour-proximo');
+  ok(await page.locator('.tour h1').innerText() === 'Uma missão por dia', 'tour: 2ª tela é a missão');
+  await page.click('#tour-proximo');
   ok(await page.locator('#pular-tour').count() === 0 && (await page.locator('#tour-proximo').innerText()).includes('Começar'), 'tour: 3ª tela termina com "Começar"');
-  await page.click('#tour-proximo'); await page.waitForTimeout(500);
+  await page.click('#tour-proximo'); await page.waitForSelector('.trilha-topo');
   ok(await page.locator('[data-acao=missao]').count() === 1, 'tour leva ao Início');
+  await page.evaluate(() => { location.hash = '#/perfil'; });
+  await page.waitForSelector('.card');
+  const pecas = await page.evaluate(() => {
+    const ver = (sel) => { const e = document.querySelector(sel); if (!e) return null; const c = getComputedStyle(e);
+      return { borda: parseFloat(c.borderTopWidth), sombra: c.boxShadow }; };
+    return { card: ver('.card'), botao: ver('.botao:not(.botao--fantasma)') };
+  });
+  // Contorno A: cartão sem contorno escuro e com sombra desfocada; botão com contorno de 3 px e degrau sólido (desfoque 0)
+  ok(pecas.card && pecas.card.borda <= 1 && /\d+px \d+px [1-9]\d*px/.test(pecas.card.sombra), `contorno A: cartão sem contorno, sombra macia (${pecas.card && pecas.card.sombra})`);
+  ok(pecas.botao && pecas.botao.borda === 3 && /rgb\([^)]*\) 0px 5px 0px/.test(pecas.botao.sombra), `contorno A: botão com degrau (${pecas.botao && pecas.botao.sombra})`);
   await page.evaluate(() => { location.hash = '#/rota-que-quebra'; });
   ok(N.erros.length === 0, `abertura sem erros no console (${N.erros.slice(0, 2).join(' | ')})`);
   await N.ctx.close();
@@ -51,12 +92,21 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
   const { page } = A;
   await A.abrir('#/mapa');
   if (esquema === 'light') {
-    ok(await page.locator('.constelacao').count() === 4, 'mapa: uma constelação por bimestre');
-    ok(await page.locator('[data-estrela]').count() === (await A.ler('habilidades')).length, 'mapa: uma estrela por habilidade');
+    ok(await page.locator('.constelacao').count() === 1 && await page.locator('.chip-bim').count() === 4, 'mapa: um bimestre por vez e fileira de 4 botões');
+    ok(await page.locator('.chip-bim[aria-pressed="true"]').getAttribute('data-bim') === '1', 'mapa: abre no bimestre da habilidade de agora');
+    ok(await page.locator('[data-estrela]').count() === 11, 'mapa: uma estrela por habilidade do bimestre');
     ok(await page.locator('.estrela--ouro').count() === 1 && await page.locator('.estrela--acesa').count() === 2, 'mapa: estrelas acesas e de ouro');
     ok(await page.locator('.ceu-linha--ligada').count() === 2, 'mapa: linha liga as dominadas vizinhas');
-    ok(await page.locator('.estrela--apagada').count() > 0, 'mapa: bimestres fechados ficam apagados');
-    ok(await page.locator('a[data-habilidade]').count() === 11, 'mapa: a lista das habilidades continua');
+    ok(/3 de \d+ estrelas/.test(await page.locator('.mapa-total').innerText()), 'mapa: total de estrelas acesas do ano');
+    ok(await page.locator('.estrela--atual .estrela__aqui').count() <= 1 && await page.locator('.estrela--atual').count() === await page.locator('.estrela__pulso').count(), 'mapa: estrela de agora com anel e "Você está aqui"');
+    ok(await page.locator('.mapa-lista[open]').count() === 0 && await page.locator('a[data-habilidade]').count() === 11, 'mapa: lista recolhida, com as 11 habilidades dentro');
+    ok(await page.locator('.mapa-codigo[open]').count() === 0 && await page.locator('#form-codigo').count() === 1, 'mapa: código de liberação recolhido');
+    await page.locator('.chip-bim[data-bim="2"]').click();
+    await page.waitForSelector('.chip-bim[data-bim="2"][aria-pressed="true"]');
+    ok(await page.locator('.constelacao--fechada').count() === 1 && await page.locator('.estrela--apagada').count() === 17 && await page.locator('.chip-bim[aria-pressed="true"]').getAttribute('data-bim') === '2', 'mapa: bimestre fechado fica apagado');
+    await page.locator('.chip-bim[data-bim="1"]').click();
+    await page.waitForSelector('.chip-bim[data-bim="1"][aria-pressed="true"]');
+    ok(await page.locator('.constelacao--fechada').count() === 0 && await page.locator('[data-estrela]').count() === 11, 'mapa: voltar ao 1º bimestre');
   }
   await page.locator(`[data-estrela="${habs[3]}"]`).click();
   ok(await page.locator('.ceu-cartao').count() === 1, `mapa (${esquema}): tocar na estrela abre o cartão`);
@@ -78,7 +128,7 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
   await A.gravar('progresso', [{ ...prog, moedas: 400, xp_total: 600 }]);
   await A.abrir('#/loja');
   if (esquema === 'light') {
-    ok(await page.locator('.barra-inferior a[data-aba="loja"]').count() === 1, 'loja: 4º botão da barra');
+    ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]').count() === 1, 'loja: fica no Perfil (aba Perfil marcada)');
     ok(await page.locator('.item-loja').count() === 5 && await page.locator('.item-loja--oferta').count() === 1, 'loja: 5 itens com uma oferta do dia');
     await page.click('[data-comprar="dica"]'); await page.click('[data-sim]'); await page.waitForTimeout(300);
     ok((await A.ler('config', 'loja')).value.dicas === 1, 'loja: comprar dica guarda no estoque');
@@ -106,7 +156,7 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
     ok(await page.locator('.alternativa--riscada').count() === 1, 'dica: risca uma alternativa errada');
     ok(!(await page.locator('.alternativa--riscada').getAttribute('data-valor')).includes(dificil.correta), 'dica: nunca risca a certa');
     const lojaDepois = (await A.ler('config', 'loja')).value;
-    ok(lojaDepois.dicas === 1 && lojaDepois.dicas_gratis === 1, 'dica: gasta primeiro a grátis do dia (2 por dia)');
+    ok(lojaDepois.dicas === 1 && lojaDepois.dicas_gratis === 0, 'dica: gasta primeiro a grátis do dia (1 por dia)');
   }
 
   // ---- Perfil (V6.7): brasão, seu céu e selos
@@ -114,7 +164,18 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
   if (esquema === 'light') {
     ok(await page.locator('.brasao').count() === 1, 'perfil: brasão do nível');
     ok(await page.locator('.ceu-mini [data-estrela]').count() === (await A.ler('habilidades')).length, 'perfil: "Seu céu" com todas as estrelas');
-    ok(await page.locator('.selo--falta').count() > 0 && /Como ganhar/.test(await page.locator('.selo--falta').first().innerText()), 'perfil: conquista que falta mostra como ganhar');
+    await page.evaluate(() => localStorage.removeItem('mat9_perfil_secoes'));
+    await A.abrir('#/inicio'); await A.abrir('#/perfil');
+    ok(await page.locator('#sec-conquistas[open]').count() === 1, 'perfil: na primeira visita, conquistas e troféus abertos');
+    await A.abrir('#/inicio'); await A.abrir('#/perfil');
+    ok(await page.locator('#sec-conquistas[open]').count() === 0 && await page.locator('#sec-trofeus[open]').count() === 0, 'perfil: depois da primeira visita, as seções vêm fechadas');
+    await page.locator('#sec-conquistas > summary').click();
+    ok(await page.locator('.selo--falta').count() > 0 && !/Como ganhar/.test(await page.locator('.selo--falta').first().innerText()), 'perfil: conquista que falta esconde o como ganhar');
+    await page.locator('.selo--falta summary').first().click();
+    ok(/Como ganhar/.test(await page.locator('.selo--falta').first().innerText()), 'perfil: tocar na conquista mostra como ganhar');
+    ok(await page.locator('.grupo-badges').count() === 3 && await page.locator('.grupo-badges[data-grupo="constancia"] [data-badge]').count() === 5
+      && await page.locator('[data-badge="streak_60"], [data-badge="virou_o_jogo"], [data-badge="caderno_limpo"]').count() === 3,
+      'perfil: conquistas em 3 grupos (constância com 5, superação) e as 3 medalhas novas aparecem');
   }
   if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-perfil.png`, fullPage: true });
   ok(A.erros.length === 0, `sem erros no console (${A.erros.slice(0, 3).join(' | ')})`);

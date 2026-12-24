@@ -196,3 +196,35 @@ test('sem habilidade liberada não há missão', async () => {
   await db.config.put({ key: 'calendario', value: { versao: 'x', habilidades: [] } });
   assert.equal(await sessao.iniciarMissao(), null);
 });
+
+const erroAntigo = (q, n, origem = 'missao') => ({ id: `ra${q}${n}`, sessao_id: `sa${n}`, questao_id: q, habilidade: '9N1.5',
+  tipo: 'escolha', origem, correta: false, resposta: 'x', tempo_seg: 5, respondida_em: '2027-02-10T10:00:00-03:00' });
+
+test('P5e: "Virou o jogo" ao acertar uma questão que já tinha 2 erros', async () => {
+  await novoAluno();
+  const s = await sessao.iniciarMissao();
+  const alvo = s.plano[0].questao_id;
+  await db.respostas.bulkPut([erroAntigo(alvo, 1), erroAntigo(alvo, 2)]);
+  const r = await fim.concluirSessao(await responderTudo(s));
+  assert.ok(r.badges.includes('virou_o_jogo'));
+  assert.ok(!r.badges.includes('caderno_limpo'), 'só 1 questão errada antes: caderno ainda não conta');
+});
+
+test('P5e: "Caderno limpo" com a fila vazia depois de 3 questões erradas; uma vez só', async () => {
+  await novoAluno();
+  const s = await sessao.iniciarMissao();
+  await db.respostas.bulkPut(s.plano.slice(0, 3).map((i, n) => erroAntigo(i.questao_id, n)));
+  const r = await fim.concluirSessao(await responderTudo(s));
+  assert.ok(r.badges.includes('caderno_limpo'));
+  dia('2027-02-16');
+  const r2 = await fim.concluirSessao(await responderTudo(await sessao.iniciarMissao()));
+  assert.ok(!r2.badges.includes('caderno_limpo'));
+});
+
+test('P5e: com erro ainda no caderno não ganha "Caderno limpo"', async () => {
+  await novoAluno();
+  const s = await sessao.iniciarMissao();
+  await db.respostas.bulkPut(s.plano.slice(0, 3).map((i, n) => erroAntigo(i.questao_id, n)));
+  const r = await fim.concluirSessao(await responderTudo(s, (i) => i !== 5));
+  assert.ok(!r.badges.includes('caderno_limpo'));
+});

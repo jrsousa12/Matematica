@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gráfico de barras com o número de voluntários em três oficinas: A com 30, B com 45 e C com 75."><rect width="400" height="300" fill="#ffffff"/>
+
+    <line x1="60" y1="240" x2="360" y2="240" stroke="#1a1f36" stroke-width="2.5"/>
+    <line x1="60" y1="50" x2="60" y2="240" stroke="#1a1f36" stroke-width="2.5"/>
+    <line x1="60" y1="180" x2="360" y2="180" stroke="#c9d1e3" stroke-width="1.5"/>
+    <line x1="60" y1="120" x2="360" y2="120" stroke="#c9d1e3" stroke-width="1.5"/>
+    <line x1="60" y1="60" x2="360" y2="60" stroke="#c9d1e3" stroke-width="1.5"/>
+    <text x="50" y="245" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">0</text>
+    <text x="50" y="185" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">30</text>
+    <text x="50" y="125" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">60</text>
+    <text x="50" y="65" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">90</text>
+    <rect x="95" y="180" width="55" height="60" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+    <rect x="185" y="150" width="55" height="90" fill="#c2410c" stroke="#1a1f36" stroke-width="2"/>
+    <line x1="185" y1="170" x2="205" y2="150" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="185" y1="190" x2="225" y2="150" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="185" y1="210" x2="240" y2="155" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="185" y1="230" x2="240" y2="175" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="195" y1="240" x2="240" y2="195" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="215" y1="240" x2="240" y2="215" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <rect x="275" y="90" width="55" height="150" fill="#1e7a46" stroke="#1a1f36" stroke-width="2"/>
+    <text x="122" y="172" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">30</text>
+    <text x="212" y="142" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">45</text>
+    <text x="302" y="82" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">75</text>
+    <text x="122" y="264" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1a1f36">Ofic. A</text>
+    <text x="212" y="264" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1a1f36">Ofic. B</text>
+    <text x="302" y="264" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1a1f36">Ofic. C</text>
+    </svg>

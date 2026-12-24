@@ -61,7 +61,7 @@ await A.abrir('#/configuracoes');
 if (FOTOS) {
   await A.page.evaluate(() => scrollTo(0, 0));
   await A.page.screenshot({ path: `${PASTA}celular-perfil-letra-muito-grande-topo.png` });
-  await A.page.locator('.opcoes-letra').scrollIntoViewIfNeeded();
+  await A.page.locator('.opcoes-letra').first().scrollIntoViewIfNeeded();
   await A.page.screenshot({ path: `${PASTA}celular-perfil-letra-muito-grande-ajuste.png` });
 }
 await A.page.click('.opcoes-letra [data-letra="normal"]');
@@ -77,14 +77,11 @@ for (const t of TAMANHOS.slice(1)) {
   const { page } = P;
   await P.abrir(); await P.cadastrar('Aluno Colunas');
   await P.abrir('#/home');
-  const cartoes = '.grade-home > .pilha:last-child > *';
   if (t.nome === 'computador') {
-    const [lousa, lista] = [await topo(page, '.grade-home > .pilha', 0), await topo(page, '.grade-home > .pilha', 1)];
-    ok(lousa.x + lousa.width < lista.x && Math.abs(lousa.y - lista.y) < 2, 'computador, Início: lousa à esquerda e cartões à direita');
-  } else {
-    const [c1, c2] = [await topo(page, cartoes, 0), await topo(page, cartoes, 1)];
-    ok(Math.abs(c1.y - c2.y) < 2 && c1.x < c2.x, 'tablet, Início: cartões em 2 colunas');
+    const coluna = await topo(page, '.inicio-trilha');
+    ok(coluna.width <= 521 && Math.abs(coluna.x + coluna.width / 2 - 683) < 40, 'computador, Início: a trilha numa coluna central de até 520 px');
   }
+  ok(await page.locator('.stories [data-story]').count() >= 2 && await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${t.nome}, Início: stories do dia sem rolagem da página`);
   await P.abrir('#/mapa');
   const [h1, h2] = [await topo(page, '.trilha > li', 0), await topo(page, '.trilha > li', 1)];
   ok(Math.abs(h1.y - h2.y) < 2, `${t.nome}, Mapa: habilidades lado a lado`);

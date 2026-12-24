@@ -378,5 +378,1176 @@
     "correta": false,
     "explicacao_acerto": "Correto! A afirmação é falsa: isso ocorre no triângulo equilátero (e em relação à base do isósceles), não no escaleno.",
     "explicacao_erro": "A afirmação é falsa: no triângulo escaleno, altura, mediana e bissetriz de um vértice são segmentos distintos."
+  },
+  {
+    "id": "9G2.3_q051",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma dos ângulos internos de qualquer <strong>triângulo</strong> (em graus)?",
+    "resposta": "180",
+    "erros_previstos": [
+      {
+        "resposta": "360",
+        "motivo": "360° é a soma dos ângulos internos de um quadrilátero."
+      }
+    ],
+    "explicacao_acerto": "Exato! Todo triângulo tem soma dos ângulos internos igual a 180°.",
+    "explicacao_erro": "A resposta correta é 180 (Todo triângulo tem soma dos ângulos internos igual a 180°).",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "escaleno",
+        "nomes": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q052",
+    "habilidade": "9G2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma dos ângulos internos de qualquer <strong>quadrilátero convexo</strong> é sempre <strong>360°</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Um quadrilátero se divide em 2 triângulos: 2 × 180° = 360°.",
+    "explicacao_erro": "Use S = (n − 2) × 180° com n = 4.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true,
+        "diagonais": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q053",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a fórmula da soma dos ângulos internos (Sᵢ) de um polígono convexo de <strong>n</strong> lados?",
+    "alternativas": [
+      "(n − 2) × 180°",
+      "n × 180°",
+      "(n + 2) × 180°",
+      "(n − 1) × 90°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Dividimos o polígono em (n − 2) triângulos de 180° cada.",
+    "explicacao_erro": "Conte quantos triângulos se formam a partir de um vértice.",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de subtrair 2 antes de multiplicar.",
+      "C": "(n + 2) × 180° não confere: sinal trocado no 2.",
+      "D": "Não corresponde à triangulação."
+    }
+  },
+  {
+    "id": "9G2.3_q054",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a soma dos ângulos internos de um <strong>hexágono</strong> convexo (6 lados)?",
+    "resposta": "720",
+    "erros_previstos": [
+      {
+        "resposta": "540",
+        "motivo": "540° é do pentágono (5 lados)."
+      },
+      {
+        "resposta": "1080",
+        "motivo": "1080° é do octógono."
+      }
+    ],
+    "explicacao_acerto": "Isso! (6 − 2) × 180° = 4 × 180° = 720°.",
+    "explicacao_erro": "A resposta correta é 720. (6 − 2) × 180° = 4 × 180° = 720°.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q055",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Cada ângulo interno de um <strong>triângulo equilátero</strong> mede:",
+    "alternativas": [
+      "45°",
+      "60°",
+      "90°",
+      "120°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Certo! 180° ÷ 3 = 60°.",
+    "explicacao_erro": "A resposta correta é 60°. 180° ÷ 3 = 60°.",
+    "explicacao_alternativas": {
+      "A": "3 × 45° = 135° ≠ 180°.",
+      "C": "90° não confere: 3 × 90° = 270°.",
+      "D": "120° é o ângulo externo."
+    },
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "equilatero"
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q056",
+    "habilidade": "9G2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em todo <strong>polígono convexo</strong>, a soma dos ângulos externos é igual a <strong>360°</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Independentemente do número de lados.",
+    "explicacao_erro": "Uma volta completa soma 360°."
+  },
+  {
+    "id": "9G2.3_q057",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um triângulo, dois ângulos internos medem <strong>50° e 60°</strong>. Quanto mede o terceiro ângulo (em graus)?",
+    "resposta": "70",
+    "erros_previstos": [
+      {
+        "resposta": "110",
+        "motivo": "110° é a soma dos dois ângulos dados."
+      }
+    ],
+    "explicacao_acerto": "Exato! 180° − (50° + 60°) = 70°.",
+    "explicacao_erro": "A resposta correta é 70. 180° − (50° + 60°) = 70°.",
+    "figura": {
+      "molde": "triangulo",
+      "dados": {
+        "forma": "escaleno",
+        "nomes": [
+          "A",
+          "B",
+          "C"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q058",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto mede cada ângulo interno de um <strong>quadrado</strong>?",
+    "alternativas": [
+      "60°",
+      "108°",
+      "90°",
+      "120°"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 360° ÷ 4 = 90°.",
+    "explicacao_erro": "O quadrado tem quatro ângulos retos.",
+    "explicacao_alternativas": {
+      "A": "60° é do triângulo equilátero.",
+      "B": "108° é do pentágono regular.",
+      "D": "120° é do hexágono regular."
+    }
+  },
+  {
+    "id": "9G2.3_q059",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um <strong>octógono</strong> (8 lados) pode ser dividido a partir de um vértice em quantos triângulos?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "O número de triângulos é n − 2."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 8 − 2 = 6 triângulos.",
+    "explicacao_erro": "A resposta correta é 6. 8 − 2 = 6 triângulos.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q060",
+    "habilidade": "9G2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A soma dos ângulos internos de um <strong>heptágono</strong> (7 lados) é <strong>900°</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! (7 − 2) × 180° = 5 × 180° = 900°.",
+    "explicacao_erro": "A afirmação é verdadeiro. (7 − 2) × 180° = 5 × 180° = 900°.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 7,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q061",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a medida de cada ângulo interno de um <strong>pentágono regular</strong>?",
+    "alternativas": [
+      "90°",
+      "135°",
+      "120°",
+      "108°"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! 540° ÷ 5 = 108°.",
+    "explicacao_erro": "A resposta correta é 108°. 540° ÷ 5 = 108°.",
+    "explicacao_alternativas": {
+      "A": "90° não confere: 90° é do quadrado.",
+      "C": "120° é do hexágono regular.",
+      "B": "135° é do octógono regular."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q062",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Três ângulos internos de um quadrilátero medem <strong>80°, 90° e 100°</strong>. Quanto mede o quarto ângulo (em graus)?",
+    "resposta": "90",
+    "erros_previstos": [
+      {
+        "resposta": "270",
+        "motivo": "270° é a soma dos três ângulos dados."
+      }
+    ],
+    "explicacao_acerto": "Exato! 360° − 270° = 90°.",
+    "explicacao_erro": "A resposta correta é 90. 360° − 270° = 90°.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Ângulos",
+        "cabecalho": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "linhas": [
+          [
+            "80°",
+            "90°",
+            "100°",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q063",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quantos lados tem um polígono cuja soma dos ângulos internos é <strong>540°</strong>?",
+    "alternativas": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! (n − 2) = 540° ÷ 180° = 3 → n = 5 (pentágono).",
+    "explicacao_erro": "Divida 540° por 180° e some 2.",
+    "explicacao_alternativas": {
+      "B": "4 não confere: 4 lados dão 360°.",
+      "C": "6 não confere: 6 lados dão 720°.",
+      "D": "7 não confere: 7 lados dão 900°."
+    }
+  },
+  {
+    "id": "9G2.3_q064",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Quanto mede cada ângulo externo de um <strong>quadrado</strong> (em graus)?",
+    "resposta": "90",
+    "erros_previstos": [
+      {
+        "resposta": "180",
+        "motivo": "180° é a soma de interno + externo."
+      }
+    ],
+    "explicacao_acerto": "Correto! 360° ÷ 4 = 90°.",
+    "explicacao_erro": "A resposta correta é 90. 360° ÷ 4 = 90°."
+  },
+  {
+    "id": "9G2.3_q065",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Cada ângulo interno de um <strong>hexágono regular</strong> mede:",
+    "alternativas": [
+      "108°",
+      "120°",
+      "115°",
+      "135°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! 720° ÷ 6 = 120°.",
+    "explicacao_erro": "A resposta correta é 120°. 720° ÷ 6 = 120°.",
+    "explicacao_alternativas": {
+      "A": "108° é do pentágono.",
+      "C": "115° não confere: não é 720° ÷ 6.",
+      "D": "135° não confere: 135° é do octógono."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q066",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um polígono, se o ângulo interno mede <strong>135°</strong>, quanto mede o ângulo externo adjacente (em graus)?",
+    "resposta": "45",
+    "erros_previstos": [
+      {
+        "resposta": "55",
+        "motivo": "135 + 55 = 190° ≠ 180°."
+      }
+    ],
+    "explicacao_acerto": "Certo! 180° − 135° = 45°.",
+    "explicacao_erro": "A resposta correta é 45. 180° − 135° = 45°."
+  },
+  {
+    "id": "9G2.3_q067",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o nome do polígono convexo com <strong>9 lados</strong>?",
+    "alternativas": [
+      "Octógono",
+      "Decágono",
+      "Eneágono",
+      "Heptágono"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! 9 lados = eneágono.",
+    "explicacao_erro": "Eneágono vem do grego para nove.",
+    "explicacao_alternativas": {
+      "A": "Octógono não confere: 8 lados.",
+      "B": "Decágono não confere: 10 lados.",
+      "D": "Heptágono não confere: 7 lados."
+    }
+  },
+  {
+    "id": "9G2.3_q068",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a medida de cada ângulo interno de um <strong>octógono regular</strong> (8 lados)?",
+    "resposta": "135",
+    "erros_previstos": [
+      {
+        "resposta": "45",
+        "motivo": "45° é o ângulo externo."
+      }
+    ],
+    "explicacao_acerto": "Correto! S = 6 × 180° = 1080° → 1080° ÷ 8 = 135°.",
+    "explicacao_erro": "A resposta correta é 135 (S = 6 × 180° = 1080° → 1080° ÷ 8 = 135°).",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q069",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um polígono convexo tem soma dos ângulos internos igual a <strong>1260°</strong>. Quantos lados ele tem?",
+    "alternativas": [
+      "7",
+      "8",
+      "10",
+      "9"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Isso! 1260° ÷ 180° = 7 → n = 7 + 2 = 9 (eneágono).",
+    "explicacao_erro": "A resposta correta é 9. 1260° ÷ 180° = 7 → n = 7 + 2 = 9 (eneágono).",
+    "explicacao_alternativas": {
+      "A": "7 não confere: 7 lados dão 900°.",
+      "B": "8 não confere: 8 lados dão 1080°.",
+      "C": "10 não confere: 10 lados dão 1440°."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 9,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q070",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um polígono regular, cada ângulo externo mede <strong>30°</strong>. Quantos lados tem esse polígono?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "360° ÷ 30° = 12. Releia o enunciado: a resposta correta é 12."
+      }
+    ],
+    "explicacao_acerto": "Exato! n = 360° ÷ 30° = 12 (dodecágono).",
+    "explicacao_erro": "A resposta correta é 12 (n = 360° ÷ 30° = 12 (dodecágono)).",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 12,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q071",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na colmeia de abelhas, os favos têm formato de <strong>hexágonos regulares</strong>. Quantos hexágonos se encaixam perfeitamente em torno de um mesmo vértice?",
+    "alternativas": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Perfeito! 3 × 120° = 360°, fechando o ladrilhamento.",
+    "explicacao_erro": "Divida 360° pelo ângulo interno do hexágono (120°).",
+    "explicacao_alternativas": {
+      "B": "2 × 120° = 240° (sobra espaço).",
+      "C": "4 × 120° = 480° (passa de 360°).",
+      "D": "6 não confere: 6 × 120° = 720°."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q072",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um pentágono, quatro ângulos internos medem <strong>100°, 110°, 105° e 115°</strong>. Quanto mede o quinto ângulo (em graus)?",
+    "resposta": "110",
+    "erros_previstos": [
+      {
+        "resposta": "120",
+        "motivo": "540 − 430 = 110°. Releia o enunciado: a resposta correta é 110."
+      }
+    ],
+    "explicacao_acerto": "Certo! Soma dada = 430°. Falta 540° − 430° = 110°.",
+    "explicacao_erro": "A resposta correta é 110 (Soma dada = 430°. Falta 540° − 430° = 110°).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Pentágono",
+        "cabecalho": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "linhas": [
+          [
+            "100°",
+            "110°",
+            "105°",
+            "115°",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q073",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o ângulo interno de um <strong>decágono regular</strong> (10 lados)?",
+    "alternativas": [
+      "120°",
+      "144°",
+      "135°",
+      "150°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! Ângulo externo = 360° ÷ 10 = 36° → interno = 180° − 36° = 144°.",
+    "explicacao_erro": "A resposta correta é 144°. Ângulo externo = 360° ÷ 10 = 36° → interno = 180° − 36° = 144°.",
+    "explicacao_alternativas": {
+      "A": "120° não confere: 120° é do hexágono.",
+      "C": "135° não confere: 135° é do octógono.",
+      "D": "150° é do dodecágono."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 10,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q074",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os ângulos internos de um quadrilátero medem <strong>x, 2x, 3x e 4x</strong>. Qual é o valor de <strong>x</strong> (em graus)?",
+    "resposta": "36",
+    "erros_previstos": [
+      {
+        "resposta": "72",
+        "motivo": "72° é o valor de 2x."
+      }
+    ],
+    "explicacao_acerto": "Exato! 10x = 360° → x = 36°.",
+    "explicacao_erro": "Resolva x + 2x + 3x + 4x = 360.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": false
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q075",
+    "habilidade": "9G2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "É possível ladrilhar completamente um plano usando apenas <strong>pentágonos regulares</strong> iguais.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Cada ângulo interno mede 108°, e 360° não é múltiplo de 108° (3 × 108° = 324°).",
+    "explicacao_erro": "Teste se 360 ÷ 108 é inteiro.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q076",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um polígono regular, o ângulo interno mede <strong>150°</strong>. Qual é o número de lados desse polígono?",
+    "alternativas": [
+      "10",
+      "15",
+      "12",
+      "18"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Externo = 180° − 150° = 30° → n = 360° ÷ 30° = 12.",
+    "explicacao_erro": "Ache o ângulo externo primeiro.",
+    "explicacao_alternativas": {
+      "A": "10 lados têm ângulo interno 144°.",
+      "B": "15 não confere: 15 lados têm 156°.",
+      "D": "18 não confere: 18 lados têm 160°."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 12,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q077",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um polígono regular, o ângulo interno é igual ao <strong>quádruplo</strong> do ângulo externo. Quantos lados tem esse polígono?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Se 4e + e = 180°, e = 36° → n = 360/36 = 10."
+      }
+    ],
+    "explicacao_acerto": "Excelente! 4e + e = 180° → e = 36° → n = 360° ÷ 36° = 10 (decágono).",
+    "explicacao_erro": "A resposta correta é 10. 4e + e = 180° → e = 36° → n = 360° ÷ 36° = 10 (decágono).",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 10,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q078",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um polígono convexo tem soma dos ângulos internos igual a <strong>2160°</strong>. Quantas <strong>diagonais</strong> saem de um único vértice?",
+    "alternativas": [
+      "10",
+      "14",
+      "12",
+      "11"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Brilhante! n − 2 = 2160 ÷ 180 = 12 → n = 14. De um vértice saem n − 3 = 11 diagonais.",
+    "explicacao_erro": "Ache n primeiro e depois calcule n − 3.",
+    "explicacao_alternativas": {
+      "A": "Incorreta: como n = 14, de um vértice saem 14 − 3 = 11 diagonais, não 10.",
+      "C": "12 é o número de triângulos (n − 2).",
+      "B": "14 é o número de lados."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Polígono",
+        "cabecalho": [
+          "Sᵢ",
+          "n − 2",
+          "n",
+          "n − 3"
+        ],
+        "linhas": [
+          [
+            "2160°",
+            "12",
+            "14",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q079",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em um hexágono convexo, a soma de cinco ângulos internos é <strong>595°</strong>. Quanto mede o sexto ângulo (em graus)?",
+    "resposta": "125",
+    "erros_previstos": [
+      {
+        "resposta": "115",
+        "motivo": "720 − 595 = 125°. Releia o enunciado: a resposta correta é 125."
+      }
+    ],
+    "explicacao_acerto": "Isso! S₆ = 720° → 720° − 595° = 125°.",
+    "explicacao_erro": "A resposta correta é 125 (S₆ = 720° → 720° − 595° = 125°).",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 6,
+        "regular": false
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q080",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se aumentarmos em <strong>2</strong> o número de lados de um polígono convexo, quanto aumenta a soma de seus ângulos internos?",
+    "alternativas": [
+      "360°",
+      "270°",
+      "180°",
+      "540°"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! Cada lado a mais adiciona 180° → 2 × 180° = 360°.",
+    "explicacao_erro": "Compare ((n+2) − 2)·180° com (n − 2)·180°.",
+    "explicacao_alternativas": {
+      "C": "180° corresponde a aumentar 1 lado.",
+      "B": "Não é múltiplo de 180°.",
+      "D": "540° corresponde a aumentar 3 lados."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Aumento",
+        "cabecalho": [
+          "n",
+          "n + 2",
+          "Diferença"
+        ],
+        "linhas": [
+          [
+            "4 (360°)",
+            "6 (720°)",
+            "+360°"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q081",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A diferença entre a soma dos ângulos internos e a soma dos ângulos externos de um polígono convexo é <strong>720°</strong>. Quantos lados ele tem?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Sᵢ = 720 + 360 = 1080° → n = 8."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! Sᵢ − 360° = 720° → Sᵢ = 1080° → n = 1080°/180° + 2 = 8.",
+    "explicacao_erro": "Lembre que a soma dos externos é sempre 360°.",
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 8,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q082",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a medida do ângulo formado entre dois lados de um <strong>pentágono regular</strong> e um <strong>quadrado</strong> que compartilham um lado (fora de ambos)?",
+    "alternativas": [
+      "152°",
+      "162°",
+      "168°",
+      "172°"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Excelente! 360° − (108° + 90°) = 360° − 198° = 162°.",
+    "explicacao_erro": "A resposta correta é 162°. 360° − (108° + 90°) = 360° − 198° = 162°.",
+    "explicacao_alternativas": {
+      "A": "Incorreta: 152° não resulta de 360° − (108° + 90°) = 162°.",
+      "C": "Errou a soma 108 + 90.",
+      "D": "Errou a subtração de 360°."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 5,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G2.3_q083",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "No triângulo ABC da figura, AH é a altura relativa à base BC e o ângulo B mede 50°. Qual é a medida do ângulo x (BAH)?",
+    "imagem": {
+      "descricao": "Triângulo ABC com altura AH perpendicular à base BC, ângulo B igual a 50° e ângulo BAH marcado com x.",
+      "arquivo": "9G2.3_q083.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "50°",
+      "130°",
+      "40°",
+      "90°"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Igualou x ao ângulo B em vez de descontar de 90°.",
+      "B": "Subtraiu 50° de 180°, esquecendo o ângulo reto em H.",
+      "D": "90° é o ângulo no vértice H, formado pela altura com a base."
+    },
+    "explicacao_acerto": "Correto! Como AH é altura, o triângulo AHB é retângulo em H. Logo, x = 90° − 50° = 40°.",
+    "explicacao_erro": "A resposta certa é 40°. No triângulo retângulo AHB: 90° + 50° + x = 180° → x = 40°.",
+    "conta": "90 - 50",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q084",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é a medida de cada ângulo interno x do pentágono regular mostrado na figura?",
+    "imagem": {
+      "descricao": "Pentágono regular com um de seus ângulos internos destacado com x.",
+      "arquivo": "9G2.3_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "108°",
+      "120°",
+      "72°",
+      "540°"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "120° é o ângulo interno do hexágono regular, não do pentágono.",
+      "C": "72° é o ângulo externo do pentágono regular (360° ÷ 5).",
+      "D": "540° é a soma de todos os cinco ângulos internos."
+    },
+    "explicacao_acerto": "Correto! A soma dos ângulos internos é (5 − 2) × 180° = 540°. Dividindo por 5: 540° ÷ 5 = 108°.",
+    "explicacao_erro": "A resposta certa é 108°. Calcule (5 − 2) × 180° = 540° e divida por 5: 108°.",
+    "conta": "(5 - 2) × 180 ÷ 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q085",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Em um triângulo, a mediana é o segmento que liga um vértice ao:",
+    "alternativas": [
+      "pé da perpendicular traçada ao lado oposto",
+      "ponto médio do lado oposto",
+      "vértice vizinho",
+      "centro do ângulo reto"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Essa é a definição de altura, não de mediana.",
+      "C": "Ligar dois vértices forma um lado do triângulo.",
+      "D": "Nem todo triângulo tem ângulo reto."
+    },
+    "explicacao_acerto": "Correto! A mediana divide o lado oposto em duas partes de mesmo comprimento (ponto médio).",
+    "explicacao_erro": "A resposta certa é ponto médio do lado oposto. A mediana liga um vértice exatamente à metade do lado oposto.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q086",
+    "habilidade": "9G2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na figura, a semirreta tracejada é a bissetriz de um ângulo de 84°. Qual é a medida de cada metade x?",
+    "imagem": {
+      "descricao": "Ângulo de 84 graus dividido ao meio por uma bissetriz tracejada formando dois ângulos iguais x.",
+      "arquivo": "9G2.3_q086.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "84°",
+      "44°",
+      "21°",
+      "42°"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Não dividiu o ângulo por 2.",
+      "B": "Erro de cálculo ao dividir 84 por 2.",
+      "C": "Dividiu o ângulo por 4 em vez de 2."
+    },
+    "explicacao_acerto": "Correto! A bissetriz divide um ângulo em duas partes congruentes: 84° ÷ 2 = 42°.",
+    "explicacao_erro": "A resposta certa é 42°. Divida 84° por 2.",
+    "conta": "84 ÷ 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q087",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a soma dos ângulos internos, em graus, de um hexágono (polígono de 6 lados)? Escreva apenas o número.",
+    "resposta": "720",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "540",
+        "motivo": "Calculou a soma do pentágono (5 lados) em vez do hexágono."
+      },
+      {
+        "resposta": "360",
+        "motivo": "Usou a soma dos ângulos externos em vez dos internos."
+      }
+    ],
+    "explicacao_acerto": "Correto! S = (6 − 2) × 180° = 4 × 180° = 720°.",
+    "explicacao_erro": "Use a fórmula S = (n − 2) × 180° com n = 6: 4 × 180° = 720°.",
+    "conta": "(6 - 2) × 180",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G2.3_q088",
+    "habilidade": "9G2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a medida, em graus, de cada ângulo externo de um hexágono regular? Escreva apenas o número.",
+    "resposta": "60",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "120",
+        "motivo": "Informou o ângulo interno (120°) em vez do externo (60°)."
+      },
+      {
+        "resposta": "360",
+        "motivo": "Informou a soma dos ângulos externos sem dividir por 6."
+      }
+    ],
+    "explicacao_acerto": "Correto! A soma dos ângulos externos é sempre 360°: 360° ÷ 6 = 60°.",
+    "explicacao_erro": "Divida 360° pelo número de lados: 360° ÷ 6 = 60°.",
+    "conta": "360 ÷ 6",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

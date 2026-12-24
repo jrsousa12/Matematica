@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Retângulo com altura x, base 2x − 1 e área de 45 cm²">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <rect x="75" y="85" width="250" height="130" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <text x="200" y="156" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">45 cm²</text>
+  <text x="200" y="242" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">2x − 1</text>
+  <text x="60" y="156" text-anchor="end" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">x</text>
+</svg>

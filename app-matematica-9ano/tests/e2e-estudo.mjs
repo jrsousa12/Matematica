@@ -9,13 +9,15 @@ const P = await novaPessoa(browser, '2027-02-15', { viewport: { width: 360, heig
 const { page } = P;
 await P.abrir(); await P.cadastrar('Aluno Estudo');
 
-// F4.5: curiosidade na tela inicial, a mesma no mesmo dia
-await P.abrir('#/home');
-await page.waitForSelector('.curiosidade');
-const fato = await page.textContent('.curiosidade p');
+// F4.5: curiosidade na tela inicial (story), a mesma no mesmo dia
+const lerFato = async () => {
+  await P.abrir('#/home'); await page.waitForSelector('[data-story="curiosidade"]');
+  await page.click('[data-story="curiosidade"]');
+  const t = await page.textContent('.sv__corpo p'); await page.keyboard.press('Escape'); return t;
+};
+const fato = await lerFato();
 ok(fato.length > 20, 'a tela inicial mostra a curiosidade do dia');
-await P.abrir('#/home'); await page.waitForSelector('.curiosidade');
-ok(await page.textContent('.curiosidade p') === fato, 'a curiosidade é a mesma no mesmo dia');
+ok(await lerFato() === fato, 'a curiosidade é a mesma no mesmo dia');
 
 // F4.1: errar na missão e abrir o Reveja
 await page.click('[data-acao=missao]');
@@ -65,8 +67,8 @@ for (let i = 0; i < 12 && !(await page.locator('.tela-licao--fim').count()); i++
 ok(await page.locator('#leia-mais').count() === 0, 'lição sem "leia_mais": não tem o botão');
 
 // F4.2: tela do glossário e busca
-await P.abrir('#/perfil');
-ok(await page.locator('a[href="#/glossario"]').count() === 1 && await page.locator('a[href="#/colinhas"]').count() === 1, 'o Perfil tem os dois atalhos');
+await P.abrir('#/estudar');
+ok(await page.locator('a[href="#/glossario"]').count() === 1 && await page.locator('a[href="#/colinhas"]').count() === 1, 'a aba Estudar tem os dois atalhos');
 await page.click('a[href="#/glossario"]');
 await page.waitForSelector('.glossario__termo');
 ok(await page.locator('.glossario__termo').count() >= 30, 'o glossário lista os termos');
@@ -80,10 +82,15 @@ ok((await page.locator('.glossario__termo h2').allTextContents()).includes('fun�
 await P.abrir('#/colinhas');
 await page.waitForSelector('.erro-caderno');
 ok(await page.locator('.erro-caderno').count() >= 1, 'as colinhas listam as habilidades abertas com lição');
+const estudoAntes = (await P.ler('config', 'missoes_dia'))?.value?.contagem?.estudo ?? 0;
 await page.click('.erro-caderno summary');
+await page.waitForTimeout(300);
+const missoesDia = (await P.ler('config', 'missoes_dia'))?.value;
+ok(missoesDia?.dia === '2027-02-15' && missoesDia.contagem.estudo === estudoAntes + 1,
+  `abrir a colinha conta para as missões do dia (P5b): ${estudoAntes} -> ${missoesDia?.contagem?.estudo}`);
 ok(await page.locator('.erro-caderno[open] .resumo-licao li').count() >= 3, 'abrir mostra a ficha');
 ok(await page.locator('.erro-caderno[open] a[href^="#/ficha/"]').count() === 1, 'a colinha leva à ficha completa');
-ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]').count() === 1, 'aba Perfil marcada');
+ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="estudar"]').count() === 1, 'aba Estudar marcada');
 
 ok(P.erros.length === 0, 'sem erros no console: ' + P.erros.join(' | '));
 await P.ctx.close(); await browser.close();

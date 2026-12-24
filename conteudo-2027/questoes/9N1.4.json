@@ -630,5 +630,1208 @@
     "explicacao_erro": "Escreva todos em decimal com duas casas: 0,65; 0,70; <span class=\"frac\"><span>3</span><span>4</span></span> = 0,75 e <span class=\"frac\"><span>4</span><span>5</span></span> = 0,80. Depois compare.",
     "uso": "pratica",
     "ativa": true
+  },
+  {
+    "id": "9N1.4_q072",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe os pontos A e B na reta numérica. Qual afirmação está correta?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -3,
+        "fim": 3,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": -2,
+            "rotulo": "A"
+          },
+          {
+            "valor": 1,
+            "rotulo": "B"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "alternativas": [
+      "A < B",
+      "A > B",
+      "A = B",
+      "B < 0"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Inverteu o sentido da reta: à esquerda ficam os menores.",
+      "C": "Os pontos estão em posições distintas (−2 e 1).",
+      "D": "B vale 1, que é positivo (maior que 0)."
+    },
+    "explicacao_acerto": "Correto! A = −2 está à esquerda de B = 1, portanto A < B.",
+    "explicacao_erro": "Na reta numérica, todo número à esquerda é menor que os que estão à direita: −2 < 1.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q073",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, qual ponto representa o MAIOR número?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -4,
+        "fim": 2,
+        "passo": 1,
+        "subdivisoes": 0,
+        "pontos": [
+          {
+            "valor": -4,
+            "rotulo": "P"
+          },
+          {
+            "valor": -2,
+            "rotulo": "Q"
+          },
+          {
+            "valor": 0,
+            "rotulo": "R"
+          },
+          {
+            "valor": 1,
+            "rotulo": "S"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "alternativas": [
+      "P",
+      "S",
+      "Q",
+      "R"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "P = −4 é o menor número (mais à esquerda).",
+      "C": "Q = −2 é negativo, menor que R e S.",
+      "D": "R = 0 fica à esquerda de S = 1."
+    },
+    "explicacao_acerto": "Correto! S = 1 é o ponto mais à direita na reta, portanto é o maior.",
+    "explicacao_erro": "O maior número é sempre o que está mais à direita na reta numérica: ponto S (1).",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q074",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra as temperaturas mínimas registradas em quatro cidades. Qual cidade teve a temperatura MAIS BAIXA?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Temperaturas mínimas (°C)",
+        "cabecalho": [
+          "Cidade",
+          "Temp. (°C)"
+        ],
+        "linhas": [
+          [
+            "Norte",
+            "2"
+          ],
+          [
+            "Sul",
+            "−4"
+          ],
+          [
+            "Leste",
+            "−1"
+          ],
+          [
+            "Oeste",
+            "5"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "Norte",
+      "Leste",
+      "Sul",
+      "Oeste"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "2 °C é positiva, maior que as negativas.",
+      "B": "−1 °C é maior que −4 °C.",
+      "D": "5 °C é a temperatura mais alta da tabela."
+    },
+    "explicacao_acerto": "Correto! Entre −4, −1, 2 e 5, o menor valor é −4 °C (Sul).",
+    "explicacao_erro": "Nos números negativos, o mais afastado do zero é o menor: −4 °C (Sul).",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q075",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra a pontuação de quatro equipes na gincana. Qual é a ordem crescente (da menor para a maior) das equipes?",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Pontos na gincana",
+        "categorias": [
+          "Azul",
+          "Verde",
+          "Amarela",
+          "Vermelha"
+        ],
+        "series": [
+          {
+            "nome": "Pontos",
+            "valores": [
+              18,
+              25,
+              12,
+              20
+            ]
+          }
+        ]
+      }
+    },
+    "alternativas": [
+      "Verde, Vermelha, Azul, Amarela",
+      "Azul, Amarela, Vermelha, Verde",
+      "Amarela, Vermelha, Azul, Verde",
+      "Amarela, Azul, Vermelha, Verde"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Está em ordem decrescente (da maior para a menor).",
+      "B": "Colocou Azul (18) antes de Amarela (12).",
+      "C": "Colocou Vermelha (20) antes de Azul (18)."
+    },
+    "explicacao_acerto": "Correto! 12 < 18 < 20 < 25, isto é: Amarela, Azul, Vermelha, Verde.",
+    "explicacao_erro": "Ordene os valores das colunas do menor para o maior: 12 (Amarela), 18 (Azul), 20 (Vermelha), 25 (Verde).",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q076",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A barra mostra <span class=\"frac\"><span>5</span><span>8</span></span> pintados. Comparando com a metade da barra (<span class=\"frac\"><span>1</span><span>2</span></span>), o que se pode afirmar?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 8,
+        "pintadas": 5
+      }
+    },
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>8</span></span> é maior que <span class=\"frac\"><span>1</span><span>2</span></span>.",
+      "<span class=\"frac\"><span>5</span><span>8</span></span> é menor que <span class=\"frac\"><span>1</span><span>2</span></span>.",
+      "<span class=\"frac\"><span>5</span><span>8</span></span> é igual a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+      "<span class=\"frac\"><span>5</span><span>8</span></span> é maior que 1."
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Metade de 8 é 4, e 5 > 4.",
+      "C": "Para ser igual à metade, seriam 4 partes pintadas.",
+      "D": "Ainda faltam 3 partes para completar 1 inteiro."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>1</span><span>2</span></span> = <span class=\"frac\"><span>4</span><span>8</span></span>, e 5 partes são mais que 4 partes.",
+    "explicacao_erro": "Metade de 8 partes são 4 (<span class=\"frac\"><span>4</span><span>8</span></span>). Como há 5 pintadas, <span class=\"frac\"><span>5</span><span>8</span></span> > <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q077",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe o ponto K na reta numérica. Qual número inteiro é o mais próximo de K?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 3,
+        "passo": 1,
+        "subdivisoes": 4,
+        "pontos": [
+          {
+            "valor": 1.8,
+            "rotulo": "K"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "alternativas": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "K = 1,8 está bem mais perto de 2 (distância 0,2) do que de 1 (distância 0,8).",
+      "C": "0 está muito distante de K.",
+      "D": "3 está à direita de 2."
+    },
+    "explicacao_acerto": "Correto! K = 1,8 fica a apenas 0,2 unidade de 2.",
+    "explicacao_erro": "Conte as marcas: K está na 4ª marca entre 1 e 2 (1,8), muito mais perto de 2.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q078",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a altura de quatro atletas. Quem é o MAIS ALTO?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Altura dos atletas",
+        "cabecalho": [
+          "Atleta",
+          "Altura (m)"
+        ],
+        "linhas": [
+          [
+            "Léo",
+            "1,68"
+          ],
+          [
+            "Caio",
+            "1,7"
+          ],
+          [
+            "Rui",
+            "1,75"
+          ],
+          [
+            "Téo",
+            "1,69"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "Léo",
+      "Caio",
+      "Rui",
+      "Téo"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "1,68 m é a menor altura.",
+      "B": "1,7 = 1,70 m, menor que 1,75 m.",
+      "D": "1,69 m é menor que 1,70 m e 1,75 m."
+    },
+    "explicacao_acerto": "Correto! Comparando: 1,68 < 1,69 < 1,70 < 1,75. Rui é o mais alto.",
+    "explicacao_erro": "Iguale as casas decimais (1,70) e compare: 1,75 m (Rui) é a maior medida.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q079",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "O círculo mostra a fração <span class=\"frac\"><span>2</span><span>6</span></span>. Em relação a 1 inteiro, essa fração está mais próxima de:",
+    "figura": {
+      "molde": "fracao_pizza",
+      "dados": {
+        "partes": 6,
+        "pintadas": 2
+      }
+    },
+    "alternativas": [
+      "1 inteiro",
+      "2 inteiros",
+      "3 inteiros",
+      "0 (zero)"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Faltam 4 partes para 1 inteiro, enquanto só há 2 pintadas.",
+      "B": "A fração é menor que 1 inteiro.",
+      "C": "A fração é menor que 1 inteiro."
+    },
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>6</span></span> é menor que a metade (<span class=\"frac\"><span>3</span><span>6</span></span>), logo está mais próxima de 0.",
+    "explicacao_erro": "Como 2 é menor que a metade de 6 (que é 3), <span class=\"frac\"><span>2</span><span>6</span></span> está mais perto de 0 do que de 1.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q080",
+    "habilidade": "9N1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Observe os pontos marcados na reta numérica. Qual é o MENOR número marcado? Escreva na forma decimal.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -3,
+        "fim": 2,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": -2.5,
+            "rotulo": "A"
+          },
+          {
+            "valor": -1,
+            "rotulo": "B"
+          },
+          {
+            "valor": 0.5,
+            "rotulo": "C"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "resposta": "-2,5",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "-1",
+        "motivo": "Escolheu o maior número negativo em vez do menor."
+      },
+      {
+        "resposta": "0,5",
+        "motivo": "Escolheu o maior número marcado."
+      }
+    ],
+    "explicacao_acerto": "Correto! A = −2,5 está mais à esquerda na reta numérica.",
+    "explicacao_erro": "O menor número é sempre o ponto mais à esquerda: A = −2,5.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q081",
+    "habilidade": "9N1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço de um mesmo caderno em quatro lojas. Qual é o MENOR preço? Escreva apenas o número na forma decimal.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preço do caderno (R$)",
+        "cabecalho": [
+          "Loja",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "A",
+            "14,90"
+          ],
+          [
+            "B",
+            "14,09"
+          ],
+          [
+            "C",
+            "14,50"
+          ],
+          [
+            "D",
+            "15,00"
+          ]
+        ]
+      }
+    },
+    "resposta": "14,09",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "14,90",
+        "motivo": "Confundiu maior com menor."
+      },
+      {
+        "resposta": "14,50",
+        "motivo": "Ignorou a casa dos décimos em 14,09."
+      }
+    ],
+    "explicacao_acerto": "Correto! 14,09 < 14,50 < 14,90 < 15,00.",
+    "explicacao_erro": "Compare a primeira casa após a vírgula: 0 < 5 < 9, então 14,09 é o menor preço.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q082",
+    "habilidade": "9N1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Na malha do bairro, cada intervalo dos eixos vale 0,1 km. Qual ponto está mais longe do eixo y (maior coordenada x)? Escreva essa coordenada x na forma decimal.",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true,
+        "passo": 0.1,
+        "unidade": "km",
+        "pontos": [
+          {
+            "x": 2,
+            "y": 3,
+            "rotulo": "A"
+          },
+          {
+            "x": 5,
+            "y": 1,
+            "rotulo": "B"
+          }
+        ]
+      }
+    },
+    "resposta": "0,5",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "0,2",
+        "motivo": "Leu a coordenada x do ponto A em vez de B."
+      },
+      {
+        "resposta": "5",
+        "motivo": "Ignorou o passo 0,1 km dos eixos."
+      }
+    ],
+    "explicacao_acerto": "Correto! O ponto B tem x = 0,5 km (maior que x = 0,2 km de A).",
+    "explicacao_erro": "Siga as guias tracejadas verticais até o eixo x: A está em 0,2 e B está em 0,5.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q083",
+    "habilidade": "9N1.4",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Arredonde o maior valor mostrado no gráfico para a dezena exata mais próxima. Escreva apenas o número.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Público por dia",
+        "categorias": [
+          "Qui",
+          "Sex",
+          "Sáb",
+          "Dom"
+        ],
+        "series": [
+          {
+            "nome": "Pessoas",
+            "valores": [
+              23,
+              31,
+              48,
+              39
+            ]
+          }
+        ]
+      }
+    },
+    "resposta": "50",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "40",
+        "motivo": "Arredondou 48 para baixo em vez de para a dezena mais próxima."
+      },
+      {
+        "resposta": "48",
+        "motivo": "Não arredondou para a dezena exata."
+      }
+    ],
+    "explicacao_acerto": "Correto! O maior valor é 48, que está mais próximo de 50 do que de 40.",
+    "explicacao_erro": "Sábado teve o maior público (48). A dezena exata mais próxima de 48 é 50.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q084",
+    "habilidade": "9N1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o número −1 é maior que o número −3.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -4,
+        "fim": 1,
+        "passo": 1,
+        "subdivisoes": 0,
+        "pontos": [
+          {
+            "valor": -3,
+            "rotulo": "A"
+          },
+          {
+            "valor": -1,
+            "rotulo": "B"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! O ponto B (−1) está à direita de A (−3), portanto −1 > −3.",
+    "explicacao_erro": "É verdadeiro. Na reta numérica, −1 fica à direita de −3.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q085",
+    "habilidade": "9N1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o ponto A está mais próximo de 1 do que de 0.",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 1,
+        "passo": 1,
+        "subdivisoes": 4,
+        "pontos": [
+          {
+            "valor": 0.2,
+            "rotulo": "A"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! A = 0,2 está a 0,2 do 0 e a 0,8 do 1.",
+    "explicacao_erro": "É falso. O ponto A (0,2) fica bem mais perto do 0 do que do 1.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q086",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A barra representa 1 inteiro dividido em 10 partes. Qual número decimal é MENOR que a parte pintada na figura?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 10,
+        "pintadas": 4
+      }
+    },
+    "alternativas": [
+      "0,35",
+      "0,4",
+      "0,45",
+      "0,5"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "0,4 é igual à parte pintada, não menor.",
+      "C": "0,45 é maior que 0,4.",
+      "D": "0,5 é maior que 0,4."
+    },
+    "explicacao_acerto": "Correto! A figura mostra 0,4 (0,40), e 0,35 < 0,40.",
+    "explicacao_erro": "A barra pintada equivale a 0,4. Entre as opções, apenas 0,35 é menor que 0,4.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q087",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o saldo (em reais) de quatro contas bancárias. Qual conta tem o PIOR saldo (menor número)?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Saldo bancário (R$)",
+        "cabecalho": [
+          "Conta",
+          "Saldo"
+        ],
+        "linhas": [
+          [
+            "1",
+            "−12,00"
+          ],
+          [
+            "2",
+            "−25,50"
+          ],
+          [
+            "3",
+            "0,00"
+          ],
+          [
+            "4",
+            "10,00"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "Conta 1",
+      "Conta 2",
+      "Conta 3",
+      "Conta 4"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "−12,00 é maior que −25,50.",
+      "C": "Zero é maior que qualquer número negativo.",
+      "D": "10,00 é positivo (maior saldo)."
+    },
+    "explicacao_acerto": "Correto! −25,50 é o menor número da tabela (maior dívida).",
+    "explicacao_erro": "Quanto mais negativo for o saldo, menor ele é: −25,50 < −12,00 < 0 < 10.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q088",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "No plano cartesiano do mapa de uma cidade, cada unidade vale 1 km. Qual ponto está mais ao NORTE (maior coordenada y)?",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -2,
+          4
+        ],
+        "y": [
+          -2,
+          4
+        ],
+        "pontos": [
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "A"
+          },
+          {
+            "x": 3,
+            "y": -1,
+            "rotulo": "B"
+          },
+          {
+            "x": -1,
+            "y": 3,
+            "rotulo": "C"
+          }
+        ],
+        "coordenadas": false
+      }
+    },
+    "alternativas": [
+      "A",
+      "B",
+      "C",
+      "A e C estão igualmente ao norte"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "A está em y = 2, mais ao sul que C (y = 3).",
+      "B": "B está em y = −1, o mais ao sul.",
+      "D": "A tem y = 2 e C tem y = 3."
+    },
+    "explicacao_acerto": "Correto! C tem coordenada y = 3, a maior entre A (2), B (−1) e C (3).",
+    "explicacao_erro": "Compare apenas o eixo vertical (y): o ponto mais alto é C (y = 3).",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q089",
+    "habilidade": "9N1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "De acordo com o gráfico, a equipe C fez mais pontos que a equipe A e menos pontos que a equipe B.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Pontuação final",
+        "categorias": [
+          "A",
+          "B",
+          "C"
+        ],
+        "series": [
+          {
+            "nome": "Pts",
+            "valores": [
+              15,
+              28,
+              21
+            ]
+          }
+        ]
+      }
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! 15 < 21 < 28, logo C está entre A e B.",
+    "explicacao_erro": "É verdadeiro. Comparando as colunas: A = 15, C = 21 e B = 28.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q090",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual potência de 10 (10, 100, 1000 ou 10000) está mais próxima do número 820?",
+    "alternativas": [
+      "10",
+      "100",
+      "10000",
+      "1000"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "10 está muito abaixo de 820.",
+      "B": "A distância até 100 é 720, bem maior que até 1000.",
+      "C": "10000 está muito acima de 820."
+    },
+    "explicacao_acerto": "Correto! |1000 − 820| = 180, muito menor que |820 − 100| = 720.",
+    "explicacao_erro": "Compare as distâncias: 820 está a 180 de 1000 e a 720 de 100. Mais perto de 1000.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q091",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o ponto X está exatamente entre 1 e 2, na 3ª marca de 4 partes iguais. Qual número é MENOR que X?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 2,
+        "passo": 1,
+        "subdivisoes": 3,
+        "pontos": [
+          {
+            "valor": 1.75,
+            "rotulo": "X"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "alternativas": [
+      "1,68",
+      "1,75",
+      "1,8",
+      "2,0"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "1,75 é igual a X.",
+      "C": "1,8 é maior que 1,75.",
+      "D": "2,0 é maior que 1,75."
+    },
+    "explicacao_acerto": "Correto! X = 1,75 e 1,68 < 1,75.",
+    "explicacao_erro": "X fica em 1,75. Comparando com as opções, apenas 1,68 é menor que 1,75.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q092",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a variação de temperatura em quatro cidades. Qual é a ordem decrescente (da maior para a menor) das temperaturas?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Registro térmico (°C)",
+        "cabecalho": [
+          "Cidade",
+          "Valor (°C)"
+        ],
+        "linhas": [
+          [
+            "A",
+            "−1,2"
+          ],
+          [
+            "B",
+            "0,5"
+          ],
+          [
+            "C",
+            "−1,05"
+          ],
+          [
+            "D",
+            "0,05"
+          ]
+        ]
+      }
+    },
+    "alternativas": [
+      "B, D, A, C",
+      "B, D, C, A",
+      "D, B, C, A",
+      "B, C, D, A"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Colocou −1,2 antes de −1,05, mas −1,05 > −1,2.",
+      "C": "Colocou 0,05 antes de 0,5.",
+      "D": "Colocou um número negativo antes de 0,05."
+    },
+    "explicacao_acerto": "Correto! 0,5 > 0,05 > −1,05 > −1,2 (B, D, C, A).",
+    "explicacao_erro": "Separe positivos (0,5 > 0,05) e negativos (−1,05 > −1,2): ordem B, D, C, A.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q093",
+    "habilidade": "9N1.4",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "Na malha, cada intervalo dos eixos vale 0,25 km. Observe os pontos M e N e escreva a DIFERENÇA entre as coordenadas x deles (maior menos menor) na forma decimal.",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true,
+        "passo": 0.25,
+        "unidade": "km",
+        "pontos": [
+          {
+            "x": 1,
+            "y": 2,
+            "rotulo": "M"
+          },
+          {
+            "x": 5,
+            "y": 3,
+            "rotulo": "N"
+          }
+        ]
+      }
+    },
+    "resposta": "1",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "4",
+        "motivo": "Subtraiu os quadradinhos sem usar o passo 0,25 km."
+      },
+      {
+        "resposta": "1,25",
+        "motivo": "Respondeu apenas a coordenada x de N."
+      }
+    ],
+    "explicacao_acerto": "Correto! x de N = 1,25 km e x de M = 0,25 km; 1,25 − 0,25 = 1 km.",
+    "explicacao_erro": "Leia os eixos: 1,25 − 0,25 = 1,0 km.",
+    "conta": "1,25 - 0,25",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q094",
+    "habilidade": "9N1.4",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, o número irracional √2 (≈ 1,41) estaria localizado à direita do ponto B (1,5).",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 2,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 1.5,
+            "rotulo": "B"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "correta": false,
+    "explicacao_acerto": "Correto, é falso! √2 ≈ 1,41 é menor que 1,5, portanto fica à esquerda de B.",
+    "explicacao_erro": "É falso. Como 1,41 < 1,5, √2 fica à esquerda do ponto B.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q095",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Na reta numérica, √10 está localizado entre dois inteiros consecutivos. Sabendo que 3² = 9 e 4² = 16, em qual posição da reta √10 fica mais próximo?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 2,
+        "fim": 5,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 3,
+            "rotulo": "3"
+          },
+          {
+            "valor": 3.5,
+            "rotulo": "3,5"
+          }
+        ],
+        "ocultar": []
+      }
+    },
+    "alternativas": [
+      "Entre 2 e 3.",
+      "Exatamente em 3,5.",
+      "Entre 3 e 3,5 (mais perto de 3).",
+      "Entre 3,5 e 4 (mais perto de 4)."
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "3² = 9 < 10, então √10 é maior que 3.",
+      "B": "3,5² = 12,25, maior que 10.",
+      "D": "Como 10 < 12,25, √10 é menor que 3,5."
+    },
+    "explicacao_acerto": "Correto! Como 9 < 10 < 12,25 (3² < 10 < 3,5²), √10 ≈ 3,16 está entre 3 e 3,5.",
+    "explicacao_erro": "Compare os quadrados: 3² = 9 e 3,5² = 12,25. Como 10 é mais perto de 9, √10 fica entre 3 e 3,5.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q096",
+    "habilidade": "9N1.4",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "No plano cartesiano do mapa de uma região, os pontos representam quatro sensores de temperatura. Ordenando suas coordenadas x da MENOR para a MAIOR, qual é a sequência correta?",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          -3,
+          3
+        ],
+        "y": [
+          -2,
+          3
+        ],
+        "pontos": [
+          {
+            "x": -2.5,
+            "y": 1,
+            "rotulo": "P"
+          },
+          {
+            "x": -0.5,
+            "y": 2,
+            "rotulo": "Q"
+          },
+          {
+            "x": 1.5,
+            "y": -1,
+            "rotulo": "R"
+          },
+          {
+            "x": 2.5,
+            "y": 0,
+            "rotulo": "S"
+          }
+        ],
+        "coordenadas": false
+      }
+    },
+    "alternativas": [
+      "S, R, Q, P",
+      "Q, P, R, S",
+      "P, R, Q, S",
+      "P, Q, R, S"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Está em ordem decrescente (da maior para a menor).",
+      "B": "Inverteu P (−2,5) com Q (−0,5).",
+      "C": "Colocou R (1,5) antes de Q (−0,5)."
+    },
+    "explicacao_acerto": "Correto! −2,5 < −0,5 < 1,5 < 2,5 → ordem P, Q, R, S.",
+    "explicacao_erro": "No plano cartesiano, basta ler os pontos da esquerda para a direita: P, Q, R, S.",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
+  },
+  {
+    "id": "9N1.4_q097",
+    "habilidade": "9N1.4",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela lista distâncias estimadas (em km) de quatro trilhas. Qual é a diferença entre a MAIOR e a MENOR distância? Escreva na forma decimal.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Comprimento das trilhas (km)",
+        "cabecalho": [
+          "Trilha",
+          "Medida"
+        ],
+        "linhas": [
+          [
+            "T1",
+            "2,4"
+          ],
+          [
+            "T2",
+            "5/2"
+          ],
+          [
+            "T3",
+            "2,08"
+          ],
+          [
+            "T4",
+            "9/4"
+          ]
+        ]
+      }
+    },
+    "resposta": "0,42",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "0,32",
+        "motivo": "Usou 2,4 como maior em vez de 5/2 = 2,5."
+      },
+      {
+        "resposta": "0,25",
+        "motivo": "Usou 9/4 = 2,25 como menor em vez de 2,08."
+      }
+    ],
+    "explicacao_acerto": "Correto! 5/2 = 2,5 (maior) e 2,08 (menor); 2,5 − 2,08 = 0,42 km.",
+    "explicacao_erro": "Converta para decimal: 2,4; 2,5; 2,08; 2,25. Maior − menor = 2,5 − 2,08 = 0,42 km.",
+    "conta": "2,5 - 2,08",
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true
   }
 ]

@@ -1,0 +1,21 @@
+/* Aparência do astronauta (P4c): as cores de pele e cabelo vêm das variáveis --pele e --cabelo no próprio astronauta
+   (js/ui/mascote.js). O valor depois da vírgula é o do desenho original. Passo 3 do cadastro, tour e cartão de Configurações. */
+.mascote .pele { fill: var(--pele, #a8683f); }
+.mascote .cabelo { fill: var(--cabelo, #1a0f05); }
+.mascote path.cabelo[stroke] { fill: none; stroke: var(--cabelo, #1a0f05); }
+
+.apar__astro { width: 170px; height: 170px; margin: 0 auto; }
+.apar__astro--pequeno { width: 84px; height: 84px; margin: 0; flex: none; }
+.apar__linha { display: flex; gap: var(--esp-3); align-items: center; }
+.apar__grupo { display: grid; gap: var(--esp-2); }
+.apar__grupo b { font-size: var(--texto-sm); }
+.apar__cores { display: flex; flex-wrap: wrap; gap: var(--esp-3); }
+.apar__cor { width: 44px; height: 44px; border-radius: 50%; padding: 0; cursor: pointer; border: 3px solid var(--cor-superficie); box-shadow: 0 0 0 2px var(--folha-texto-suave); }
+.apar__cor[aria-pressed="true"] { box-shadow: 0 0 0 4px var(--folha-primaria); }
+.apar__cor:focus-visible { outline: 3px solid var(--folha-texto); outline-offset: 3px; }
+
+/* Tour contado pelo astronauta: balão claro com o texto, astronauta grande em cima */
+.tour__astro { width: 190px; height: 190px; margin: 0 auto; }
+.tour__balao { background: var(--balao-fundo); color: var(--balao-texto); border-radius: 16px; padding: var(--esp-3) var(--esp-4); text-align: center; box-shadow: var(--sombra); }
+.tour__balao h1 { font-size: var(--texto-lg); margin: 0 0 var(--esp-1); color: var(--balao-texto); }
+.tour__balao p { margin: 0; font-size: var(--texto-sm); }

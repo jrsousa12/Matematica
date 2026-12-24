@@ -1,6 +1,6 @@
 {
  "versao": "2027.0.1",
- "nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.7). Cada conjunto tem uma habilidade (só aparece depois que ela é liberada), as caixas e os itens, cada um com a caixa certa.",
+ "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.7). Cada conjunto tem uma habilidade (só aparece depois que ela é liberada), as caixas e os itens, cada um com a caixa certa.",
  "conjuntos": [
   {
    "id": "numeros",

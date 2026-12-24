@@ -1,0 +1,52 @@
+[
+  {
+    "codigo": "9A2.2-L5-01",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "De acordo com a tabela, qual é o valor numérico da expressão 2x + 5y para os valores dados?",
+    "imagem": {
+      "descricao": "Tabela indicando x = 3 e y = 2."
+    },
+    "alternativas": [
+      "16",
+      "12",
+      "19",
+      "13"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Calculou apenas 2 × 3 + 3 × 2.",
+      "C": "Inverteu x e y (2 × 2 + 5 × 3 = 19).",
+      "D": "Somou x e y aos coeficientes incorretamente."
+    },
+    "explicacao_acerto": "Correto! 2 × 3 + 5 × 2 = 6 + 10 = 16.",
+    "explicacao_erro": "A resposta certa é 16. Substitua x = 3 e y = 2: 2(3) + 5(2) = 16.",
+    "conta": "2 × 3 + 5 × 2"
+  },
+  {
+    "codigo": "9A2.2-L5-02",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Com base na tabela, qual é o valor numérico de a² − b?",
+    "imagem": {
+      "descricao": "Tabela indicando a = 4 e b = 5."
+    },
+    "alternativas": [
+      "3",
+      "11",
+      "21",
+      "16"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Fez 2 × 4 − 5 = 3 em vez de 4² − 5.",
+      "C": "Somou 16 + 5 em vez de subtrair.",
+      "D": "Esqueceu de subtrair b = 5."
+    },
+    "explicacao_acerto": "Correto! 4² − 5 = 16 − 5 = 11.",
+    "explicacao_erro": "A resposta certa é 11. Calcule 4² = 16 e subtraia 5.",
+    "conta": "4 × 4 - 5"
+  }
+]

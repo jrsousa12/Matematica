@@ -8,6 +8,8 @@ import { salvarFichaComoImagem } from './ficha-imagem.js';
 import { corpoFicha } from './ficha-corpo.js';
 import { imprimirFicha } from './ficha-imprimir.js';
 import { esc, toast } from './comum.js';
+import { contarMissao } from '../db/missoes-repo.js';
+import { mostrarBausPendentes } from './bau.js';
 
 function cartao(l, d) {
   return `<section class="card folha-licao pilha-sm ficha-estudo">
@@ -22,6 +24,7 @@ export async function render(container, params, { navegar }) {
   const licoes = (await listarLicoesHab()).filter((l) => l.habilidade === codigo).sort((a, b) => a.id.localeCompare(b.id));
   if (!hab || !licoes.length) return navegar('mapa');
   const dados = licoes.map(dadosFicha);
+  contarMissao({ tipo: 'estudo' }).then(mostrarBausPendentes).catch(() => {}); // missões do dia (P5b)
   const bim = hab.bimestre || 1;
   container.innerHTML = `<div class="pilha" style="--licao-bim: var(--bim-${bim}); --licao-bim-texto: var(--bim-${bim}-texto)">
     <div class="pilha-sm"><span class="rotulo">Ficha-resumo · ${esc(codigo)}</span><h1>${esc(hab.titulo)}</h1></div>

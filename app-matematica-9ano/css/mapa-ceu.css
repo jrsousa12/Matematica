@@ -2,7 +2,6 @@
    Constelação cai na cor primária. Só var(); as animações somem com "menos movimento" (configuracoes.css). */
 
 /* ---------- Céu: uma constelação por bimestre ---------- */
-.ceu-mapa { display: grid; gap: var(--esp-4); grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
 .constelacao { display: grid; gap: var(--esp-2); }
 .constelacao__cab { display: flex; align-items: baseline; justify-content: space-between; gap: var(--esp-2); }
 .constelacao__cab h2 { margin: 0; font-size: var(--texto-md); }
@@ -26,6 +25,31 @@
 .ceu-cartao { display: grid; gap: var(--esp-1); justify-items: start; animation: gaveta-sobe 0.2s ease-out; }
 .ceu-cartao .linha { flex-wrap: wrap; }
 .ceu-cartao .botao { width: auto; }
+
+/* ---------- Mapa (P7a): total, fileira de bimestres, estrela de agora, lista e código recolhidos ---------- */
+.mapa-total { display: flex; align-items: center; gap: var(--esp-3); font-weight: 600; }
+.mapa-total__barra { flex: 1; height: 10px; border-radius: 999px; background: var(--ceu-vidro, var(--cor-borda)); border: 1px solid var(--ceu-vidro-borda, var(--cor-borda)); overflow: hidden; }
+.mapa-total__barra i { display: block; height: 100%; border-radius: 999px; background: var(--cor-ouro); }
+.fileira-bim { display: flex; gap: var(--esp-2); }
+.chip-bim { flex: 1; display: grid; justify-items: center; gap: 1px; padding: var(--esp-2) var(--esp-1); min-height: 52px; border-radius: var(--raio-sm);
+  border: 2px solid var(--ceu-vidro-borda, var(--cor-borda)); background: var(--ceu-vidro, var(--cor-superficie)); color: inherit; font: inherit; cursor: pointer; }
+.chip-bim b { font-family: var(--fonte-titulo, inherit); font-weight: var(--peso-titulo, 700); font-size: var(--texto-md); line-height: 1; }
+.chip-bim span { font-size: 0.75rem; font-weight: 700; }
+.chip-bim .icone { width: 22px; height: 22px; color: var(--ceu-texto, var(--cor-texto)); }
+.chip-bim[aria-pressed="true"] { border-color: var(--bim); box-shadow: 0 0 0 2px var(--bim); }
+.constelacao { padding: var(--esp-3); border-radius: var(--raio-sm); background: var(--ceu-vidro, transparent); border: 1px solid var(--ceu-vidro-borda, transparent); }
+.estrela__pulso { fill: none; stroke: var(--bim); stroke-width: 0.7; animation: estrela-onda 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+.estrela--atual .estrela__corpo { fill: var(--ceu-texto, var(--cor-texto)); stroke: var(--bim); stroke-width: 0.7; opacity: 1; }
+.estrela__aqui { font: 700 3.2px var(--fonte, sans-serif); fill: var(--ceu-texto, var(--cor-texto)); pointer-events: none; }
+@keyframes estrela-onda { from { transform: scale(1); opacity: 0.9; } to { transform: scale(2.1); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .estrela__pulso { animation: none; opacity: 0.6; } }
+.mapa-lista > summary, .mapa-codigo > summary { cursor: pointer; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: var(--esp-2); min-height: 44px; list-style: none; }
+.mapa-lista > summary { padding: var(--esp-2) var(--esp-3); border-radius: var(--raio-sm); background: var(--ceu-vidro, var(--cor-superficie)); border: 1px solid var(--ceu-vidro-borda, var(--cor-borda)); }
+.mapa-lista > summary::-webkit-details-marker, .mapa-codigo > summary::-webkit-details-marker { display: none; }
+.mapa-lista > summary::after, .mapa-codigo > summary::after { content: "+"; font-size: var(--texto-lg); line-height: 1; }
+.mapa-lista[open] > summary::after, .mapa-codigo[open] > summary::after { content: "–"; }
+.mapa-lista > .trilha { margin-top: var(--esp-2); }
+.mapa-codigo[open] > summary { margin-bottom: var(--esp-2); }
 
 /* ---------- Habilidade: estrela grande com o anel do domínio ---------- */
 .hab-cab__topo { display: flex; align-items: center; gap: var(--esp-3); }

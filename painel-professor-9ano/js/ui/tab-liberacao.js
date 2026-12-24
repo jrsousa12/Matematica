@@ -9,6 +9,7 @@ import {
   LIBERACAO_PADRAO, PROVAS, abertasNaOrdem, montarCalendario, textoCalendario, codigoDoEstado, avisosDatas, mesmaData, alunosAtrasados
 } from '../planejar/calendario.js';
 import { ordenarHabilidades } from '../compartilhado/motor/liberacao.js';
+import { htmlSecaoPausas, ligarPausas } from './pausas.js';
 import { hoje } from '../util/datas.js';
 import { esc, baixar } from './comum.js';
 
@@ -51,6 +52,7 @@ export async function renderizar(el) {
       <p class="suave">O aluno vê "Faltam N dias para a prova" na tela inicial (até 21 dias antes) e, na véspera, o plano da véspera. Deixe em branco a prova sem data.</p>
       <div class="filtros" id="provas">${PROVAS.map((p) => `<label>${esc(p.nome.replace(/^(a|o) /, '').replace(/^./, (c) => c.toUpperCase()))}
         <input type="date" data-prova="${p.id}" value="${esc(estado.provas?.[p.id] ?? '')}"></label>`).join('')}</div></section>
+    ${htmlSecaoPausas()}
     <section class="cartao"><h2>Código para o quadro</h2>
       <p class="codigo-grande" id="codigo-liberacao"></p>
       <p class="suave">O aluno digita este código no app (Mapa do ano) e abre na hora as habilidades marcadas, sem esperar as datas e sem internet.</p></section>
@@ -101,6 +103,11 @@ export async function renderizar(el) {
   });
   $('baixar-calendario').addEventListener('click', () => {
     baixar(textoCalendario(montarCalendario(conteudo.habilidades, estado, dia)), 'calendario.json');
+  });
+  ligarPausas(el, () => estado.pausas ?? [], async (pausas) => {
+    estado = { ...estado, pausas };
+    await salvar();
+    desenhar();
   });
   desenhar();
 }

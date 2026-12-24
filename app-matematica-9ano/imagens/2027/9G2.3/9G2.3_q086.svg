@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ângulo de 84 graus com vértice O dividido ao meio por uma bissetriz tracejada formando dois ângulos iguais x">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="75" y1="225" x2="345" y2="225" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="75" y1="225" x2="175" y2="50" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="75" y1="225" x2="295" y2="105" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="7,4"/>
+  <text x="165" y="138" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">x</text>
+  <text x="215" y="198" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2a52be">x</text>
+  <text x="70" y="246" text-anchor="end" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">O</text>
+  <text x="305" y="105" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">bissetriz</text>
+</svg>

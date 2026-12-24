@@ -28,11 +28,16 @@ await page.waitForTimeout(2500); // espera as recompensas aparecerem uma a uma
 const aviso = await page.textContent('[data-carta-nova]');
 ok(aviso.includes('Carta nova!') && aviso.includes('Pitágoras'), `o resultado avisa a carta nova (${aviso.replace(/\s+/g, ' ').trim().slice(0, 40)})`);
 await page.click('[data-carta-nova]'); await page.waitForTimeout(300);
-ok((await page.locator('.carta-aberta').textContent()).includes('a² + b² = c²'), 'tocar no aviso abre a carta com o texto');
+ok((await page.locator('.carta-aberta').textContent()).includes('a² = b² + c²'), 'tocar no aviso abre a carta com o texto');
 
 // na tela de cartas: Pitágoras ganha, com desenho próprio
 await P.abrir('#/cartas');
-ok((await page.locator('.figurinha--colada').count()) === 1, '1 carta ganha');
+await page.waitForSelector('.figurinha--colada'); // espera a tela desenhar, não um tempo fixo
+// o baú da missão pode dar mais uma carta, sorteada: ela também aparece como ganha
+const doBau = (await P.ler('config', 'cartas_bau'))?.value ?? [];
+const ganhas = new Set(['c01', ...doBau]).size;
+ok((await page.locator('.figurinha--colada').count()) === ganhas, `carta da meta ganha (${ganhas - 1} do baú)`);
+ok(await page.locator('[data-c=c01] img').evaluate(async (i) => { await i.decode(); return i.naturalWidth > 0; }), 'a carta ganha mostra a ilustração');
 ok((await page.textContent('[data-c=c01]')).includes('Pitágoras'), 'a carta ganha mostra o nome');
 
 // nova missão sem cruzar meta: sem aviso

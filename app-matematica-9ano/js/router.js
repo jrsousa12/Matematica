@@ -25,8 +25,16 @@ import * as jogos from './ui/jogos.js';
 import * as cartas from './ui/cartas.js';
 import * as flashcards from './ui/flashcards.js';
 import * as extras from './ui/extras.js';
-import { htmlCarregando, htmlErro } from './ui/estados.js';
-import { obterPerfil } from './db/progress-repo.js';
+import * as praticar from './ui/praticar.js';
+import * as estudar from './ui/estudar.js';
+import * as desafio from './ui/desafio.js';
+import * as adicionarAluno from './ui/alunos-adicionar.js';
+import * as sairDoCelular from './ui/alunos-sair.js';
+import { htmlCarregando, htmlFalha, prepararEstados } from './ui/estados.js';
+import { obterPerfil, obterProgresso } from './db/progress-repo.js';
+import { ICONES } from './ui/icones.js';
+import { formatarNumero } from './ui/comum.js';
+import { mostrarVoltar } from './ui/topo-voltar.js';
 
 const ROTAS = {
   onboarding: { modulo: onboarding, titulo: 'Bem-vindo', barra: false },
@@ -37,23 +45,28 @@ const ROTAS = {
   ficha: { modulo: ficha, titulo: 'Ficha-resumo', barra: false },
   licao: { modulo: licao, titulo: 'Lição', barra: false },
   pratica: { modulo: pratica, titulo: 'Prática', barra: false },
+  desafio: { modulo: desafio, titulo: 'Desafio', barra: false },
   resultado: { modulo: resultado, titulo: 'Resultado', barra: false },
-  loja: { modulo: loja, titulo: 'Loja', barra: true, aba: 'loja' },
+  praticar: { modulo: praticar, titulo: 'Praticar', barra: true, aba: 'praticar' },
+  estudar: { modulo: estudar, titulo: 'Estudar', barra: true, aba: 'estudar' },
+  loja: { modulo: loja, titulo: 'Loja', barra: true, aba: 'perfil' },
   perfil: { modulo: perfil, titulo: 'Perfil', barra: true, aba: 'perfil' },
-  caderno: { modulo: caderno, titulo: 'Caderno de erros', barra: true, aba: 'perfil' },
-  glossario: { modulo: glossario, titulo: 'Glossário', barra: true, aba: 'perfil' },
-  colinhas: { modulo: colinhas, titulo: 'Minhas colinhas', barra: true, aba: 'perfil' },
-  tabelas: { modulo: tabelas, titulo: 'Tabelas', barra: true, aba: 'perfil' },
+  caderno: { modulo: caderno, titulo: 'Caderno de erros', barra: true, aba: 'praticar' },
+  glossario: { modulo: glossario, titulo: 'Glossário', barra: true, aba: 'estudar' },
+  colinhas: { modulo: colinhas, titulo: 'Minhas colinhas', barra: true, aba: 'estudar' },
+  tabelas: { modulo: tabelas, titulo: 'Tabelas', barra: true, aba: 'estudar' },
   vespera: { modulo: vespera, titulo: 'Plano da véspera', barra: true, aba: 'home' },
   album: { modulo: album, titulo: 'Álbum de figurinhas', barra: true, aba: 'perfil' },
-  jogos: { modulo: jogos, titulo: 'Jogos e laboratórios', barra: true, aba: 'perfil' },
-  labs: { modulo: labs, titulo: 'Laboratórios interativos', barra: true, aba: 'perfil' },
+  jogos: { modulo: jogos, titulo: 'Jogos e laboratórios', barra: true, aba: 'praticar' },
+  labs: { modulo: labs, titulo: 'Laboratórios interativos', barra: true, aba: 'praticar' },
   cartas: { modulo: { render: cartas.renderCartas }, titulo: 'Cartas colecionáveis', barra: true, aba: 'perfil' },
   ranking: { modulo: { render: cartas.renderRanking }, titulo: 'Recordes no aparelho', barra: true, aba: 'perfil' },
-  flashcards: { modulo: flashcards, titulo: 'Flashcards', barra: true, aba: 'perfil' },
-  extras: { modulo: extras, titulo: 'Materiais extras', barra: true, aba: 'perfil' },
+  flashcards: { modulo: flashcards, titulo: 'Flashcards', barra: true, aba: 'praticar' },
+  extras: { modulo: extras, titulo: 'Materiais extras', barra: true, aba: 'estudar' },
   sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' },
+  'adicionar-aluno': { modulo: adicionarAluno, titulo: 'Outro aluno', barra: false },
+  'sair-do-celular': { modulo: sairDoCelular, titulo: 'Sair deste celular', barra: false },
   visual: { modulo: escolherVisual, titulo: 'Visual do app', barra: true, aba: 'perfil' }
 };
 
@@ -77,32 +90,55 @@ function marcarAba(aba) {
   });
 }
 
+// Moedas no topo das telas com a barra (repaginação P2a): tocar abre a Loja, que agora fica no Perfil.
+async function mostrarMoedas(mostrar, execucao) {
+  const el = document.getElementById('topo-moedas');
+  if (!mostrar) { el.hidden = true; return; }
+  const { moedas } = await obterProgresso();
+  if (execucao !== renderizando) return; // outra tela já abriu por cima
+  el.innerHTML = `${ICONES.moeda}<span>${formatarNumero(moedas)}</span>`;
+  el.setAttribute('aria-label', `${formatarNumero(moedas)} moedas: abrir a Loja`);
+  el.hidden = false;
+}
+
 export async function renderizar() {
   const execucao = ++renderizando;
   let { nome, params } = lerHash();
   const temPerfil = Boolean(await obterPerfil());
+  if (execucao !== renderizando) return; // o aluno já pediu outra tela
   if (!temPerfil && nome !== 'onboarding') nome = 'onboarding';
   if (temPerfil && nome === 'onboarding') nome = 'home';
   const rota = ROTAS[nome] || ROTAS.home;
 
-  const container = document.getElementById('conteudo');
+  // Cada abertura ganha uma área nova: a tela que atrasar escreve numa área que já saiu da página, sem cobrir a atual.
+  const anterior = document.getElementById('conteudo');
+  const container = anterior.cloneNode(false);
+  anterior.replaceWith(container);
+  let pronta = false;
+  const irPara = (caminho) => { if (pronta || execucao === renderizando) navegar(caminho); }; // tela atrasada não puxa o aluno
   document.body.classList.toggle('sem-barra', !rota.barra);
   document.getElementById('titulo-pagina').textContent = rota.titulo;
   document.getElementById('topo-extra').textContent = '';
   marcarAba(rota.aba);
+  mostrarVoltar(nome, params);
+  mostrarMoedas(rota.barra && nome !== 'loja', execucao);
   container.innerHTML = htmlCarregando();
   try {
+    await rota.modulo.render(container, params, { navegar: irPara });
+    pronta = true;
     if (execucao !== renderizando) return;
-    await rota.modulo.render(container, params, { navegar });
     window.scrollTo(0, 0);
-    container.focus({ preventScroll: true });
+    // Tela que termina de carregar depois de um toque não tira o foco de onde o aluno já está (ex.: um story aberto).
+    const foco = document.activeElement;
+    if (!container.contains(foco) && !foco?.closest('[role="dialog"]')) container.focus({ preventScroll: true });
   } catch (erro) {
     console.error(erro);
-    container.innerHTML = htmlErro();
+    container.innerHTML = htmlFalha();
   }
 }
 
 export function iniciarRouter() {
+  prepararEstados();
   window.addEventListener('hashchange', renderizar);
   renderizar();
 }

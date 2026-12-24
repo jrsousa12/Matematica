@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Plano cartesiano com ponto inicial A(0, 0), ponto médio M(3, 2) e extremidade desconhecida B(x, y)">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="50.0" y1="30" x2="50.0" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="113.0" y1="30" x2="113.0" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="176.0" y1="30" x2="176.0" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="239.0" y1="30" x2="239.0" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="302.0" y1="30" x2="302.0" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="365.0" y1="30" x2="365.0" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="258.0" x2="365" y2="258.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="201.0" x2="365" y2="201.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="144.0" x2="365" y2="144.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="87.0" x2="365" y2="87.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="30.0" x2="365" y2="30.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="44" y1="201.0" x2="375" y2="201.0" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="375,196.0 384,201.0 375,206.0" fill="#1a1f36"/>
+  <line x1="113.0" y1="264" x2="113.0" y2="20" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="108.0,20 113.0,11 118.0,20" fill="#1a1f36"/>
+  <text x="387" y="206.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">x</text>
+  <text x="121.0" y="20" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">y</text>
+  <line x1="50.0" y1="197.0" x2="50.0" y2="205.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="50.0" y="220.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">−2</text>
+  <line x1="176.0" y1="197.0" x2="176.0" y2="205.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="176.0" y="220.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="239.0" y1="197.0" x2="239.0" y2="205.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="239.0" y="220.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <line x1="302.0" y1="197.0" x2="302.0" y2="205.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="302.0" y="220.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">6</text>
+  <line x1="365.0" y1="197.0" x2="365.0" y2="205.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="365.0" y="220.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">8</text>
+  <line x1="109.0" y1="258.0" x2="117.0" y2="258.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="104.0" y="263.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">−2</text>
+  <line x1="109.0" y1="144.0" x2="117.0" y2="144.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="104.0" y="149.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="109.0" y1="87.0" x2="117.0" y2="87.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="104.0" y="92.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <line x1="109.0" y1="30.0" x2="117.0" y2="30.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="104.0" y="35.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">6</text>
+  <line x1="113.0" y1="201.0" x2="302.0" y2="87.0" stroke="#2a52be" stroke-width="3"/>
+  <circle cx="113.0" cy="201.0" r="6" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <circle cx="207.5" cy="144.0" r="6" fill="#c2410c" stroke="#1a1f36" stroke-width="2"/>
+  <text x="123.0" y="219.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">A(0, 0)</text>
+  <text x="207.5" y="133.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">M(3, 2)</text>
+  <text x="302.0" y="76.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2a52be">B(x, y)</text>
+</svg>

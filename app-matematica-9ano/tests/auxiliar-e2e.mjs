@@ -4,6 +4,22 @@ import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 export const URL_APP = process.env.APP_URL || 'http://localhost:8080/';
 export { chromium };
 
+// App de teste (/teste/): sobe um servidor numa pasta temporária em que teste/app-matematica-9ano aponta para este
+// código. Caderno e Arquipélago só existem lá (repaginação P1e). Devolve o endereço e como parar.
+export async function servirTester(porta) {
+  const { mkdtempSync, mkdirSync, symlinkSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const { spawn } = await import('node:child_process');
+  const pasta = mkdtempSync(join(tmpdir(), 'mat9-tester-'));
+  mkdirSync(join(pasta, 'teste'));
+  symlinkSync(new URL('..', import.meta.url).pathname, join(pasta, 'teste', 'app-matematica-9ano'));
+  const servidor = spawn('python3', ['-m', 'http.server', String(porta)], { cwd: pasta, stdio: 'ignore' });
+  await new Promise((r) => setTimeout(r, 800));
+  return { url: `http://localhost:${porta}/teste/app-matematica-9ano/`,
+    parar: () => { servidor.kill(); rmSync(pasta, { recursive: true, force: true }); } };
+}
+
 // Ordenar: leva cada item ao lugar do alvo com as setas da tela e confere.
 async function responderOrdenar(page, alvo) {
   for (let i = 0; i < alvo.length; i++) {
@@ -20,35 +36,55 @@ export function conferidor() {
 }
 
 // Uma "pessoa" com celular próprio: contexto do navegador, página, relógio simulado e leitura do banco.
-export async function novaPessoa(browser, diaInicial, opcoes = {}) {
+// Modo leve (P1d): fica em "animações completas", para a máquina dos testes, mais lenta, não cortar o que
+// os testes conferem (confete, passos da lição). Só o e2e-modo-leve.mjs passa { modoLeve: true }.
+export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = URL_APP, ...opcoes } = {}) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, acceptDownloads: true,
     permissions: ['clipboard-read', 'clipboard-write'], ...opcoes });
+  if (!modoLeve) await ctx.addInitScript(() => { try { localStorage.setItem('mat9_modo_leve', 'completo'); localStorage.setItem('teste_mat9_modo_leve', 'completo'); } catch { /* sem armazenamento */ } });
   const page = await ctx.newPage();
   const erros = [];
   page.on('pageerror', (e) => erros.push(e.message));
   page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
   const dia = (iso) => page.clock.setFixedTime(new Date(`${iso}T10:00:00-03:00`));
   await dia(diaInicial);
+  // Espera a tela terminar de carregar (celular lento): o conteúdo existe e o "Carregando" já saiu.
+  const pronta = () => page.waitForFunction(() => { const c = document.getElementById('conteudo');
+    return c && c.childElementCount > 0 && !c.querySelector('.carregando, .estado--carregando'); }, null, { timeout: 15000 }).catch(() => {});
+  // Prova sem correção: espera a questão i (a partir de 0) estar gravada como a da vez e desenhada.
+  const questaoDaVez = async (i) => {
+    for (let k = 0; k < 100; k++) {
+      const s = (await ler('config', 'sessao_atual'))?.value;
+      if (s?.corrente && s.itens.length === i) break;
+      await page.waitForTimeout(100);
+    }
+    await page.waitForFunction((n) => document.querySelectorAll('.pontos .feito').length === n, i, { timeout: 10000 }).catch(() => {});
+  };
   const abrir = async (hash = '') => {
-    await page.goto(URL_APP + 'index.html?x=' + Date.now());
+    await page.goto(url + 'index.html?x=' + Date.now());
     if (hash) await page.evaluate((h) => { location.hash = h; }, hash);
     await page.waitForTimeout(1100);
+    await pronta();
   };
-  const ler = (loja, chave) => page.evaluate(async ([l, c]) => new Promise((res) => {
-    const q = indexedDB.open('app_matematica_9ano');
+  const banco = /\/teste\//.test(url) ? 'app_matematica_9ano_teste' : 'app_matematica_9ano'; // app de teste: banco próprio
+  const ler = (loja, chave) => page.evaluate(async ([l, c, b]) => new Promise((res) => {
+    const q = indexedDB.open(b);
     q.onsuccess = () => { const t = q.result.transaction(l).objectStore(l);
-      const g = c === undefined ? t.getAll() : t.get(c); g.onsuccess = () => res(g.result); }; }), [loja, chave]);
-  const gravar = (loja, registros) => page.evaluate(async ([l, rs]) => new Promise((res) => {
-    const q = indexedDB.open('app_matematica_9ano');
+      const g = c === undefined ? t.getAll() : t.get(c); g.onsuccess = () => res(g.result); }; }), [loja, chave, banco]);
+  const gravar = (loja, registros) => page.evaluate(async ([l, rs, b]) => new Promise((res) => {
+    const q = indexedDB.open(b);
     q.onsuccess = () => { const t = q.result.transaction(l, 'readwrite');
-      rs.forEach((r) => t.objectStore(l).put(r)); t.oncomplete = res; }; }), [loja, registros]);
+      rs.forEach((r) => t.objectStore(l).put(r)); t.oncomplete = res; }; }), [loja, registros, banco]);
   // Cadastro em 2 passos (V6.9) e tour pulado.
   const cadastrar = async (nome) => {
+    await page.waitForSelector('#continuar:visible, #nome:visible'); // a abertura pode demorar a aparecer
     if (await page.locator('#continuar:visible').count()) await page.click('#continuar');
     await page.fill('#nome', nome);
     await page.check('input[name=aceite]'); await page.click('button[type=submit]');
-    await page.waitForTimeout(500);
-    if (await page.locator('#pular-tour').count()) { await page.click('#pular-tour'); await page.waitForTimeout(400); }
+    await page.click('#comecar'); // passo 3 (aparência e céu): o que já vem marcado serve
+    await page.waitForSelector('#pular-tour, .trilha-topo'); // espera a tela, não um tempo fixo (celular lento)
+    if (await page.locator('#pular-tour').count()) await page.click('#pular-tour');
+    await page.waitForSelector('.trilha-topo');
   };
   // Responde a questão que está na tela. certa = true acerta; false erra de propósito. Devolve a questão.
   // Marca a resposta de qualquer tipo, sem esperar correção (serve também para prova sem feedback).
@@ -86,14 +122,32 @@ export async function novaPessoa(browser, diaInicial, opcoes = {}) {
     return q;
   };
   // Responde a sessão inteira; acertar(i) diz se a questão i deve estar certa.
-  const responderSessao = async (acertar = () => true) => {
+  // P5d: no fim da missão da trilha o baú abre por cima do Resultado; por padrão ele é fechado (Esc) para o teste
+  // seguir no Resultado. O e2e-missoes.mjs passa { fecharBau: false } para conferir o baú.
+  const responderSessao = async (acertar = () => true, { fecharBau = true } = {}) => {
     for (let i = 0; i < 30; i++) {
       await page.waitForTimeout(150);
       if (!(await page.locator('[data-formato]').count())) break;
+      // Fim da sessão: o app já guardou o fim, mas a tela da última questão ainda não trocou para o Resultado (leva ~0,5 s).
+      if (!(await ler('config', 'sessao_atual'))?.value?.corrente) { await page.waitForSelector('[data-formato]', { state: 'detached', timeout: 10000 }); break; }
       await responder(acertar(i));
       await page.click('#proxima');
     }
     await page.waitForTimeout(500);
+    if (fecharBau && await page.locator('.tela-ceu').count()) await fecharBaus();
   };
-  return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, marcar, responder, responderSessao };
+  // Fecha os baús que estiverem na frente (P5d: o grande abre onde o aluno estiver quando a 3ª missão do dia fecha).
+  async function fecharBaus() {
+    await page.waitForTimeout(300);
+    for (let i = 0; i < 5 && await page.locator('.bau-tela').count(); i++) { await page.keyboard.press('Escape'); await page.waitForTimeout(250); }
+  }
+  return { ctx, page, erros, dia, abrir, ler, gravar, cadastrar, marcar, responder, responderSessao, fecharBaus, pronta, questaoDaVez };
+}
+
+// Stories da Início (P3g): abre o story pelo id, avança até o último slide e toca no botão de ação dele.
+export async function acionarStory(page, id) {
+  await page.click(`[data-story="${id}"]`);
+  const cta = page.locator('.sv__cta:visible');
+  for (let i = 0; i < 4 && !(await cta.count()); i++) await page.keyboard.press('ArrowRight');
+  await cta.click();
 }

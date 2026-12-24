@@ -3,6 +3,7 @@
 import test, { before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { novaCaixa } from './caixa.mjs';
 
@@ -87,6 +88,10 @@ test('defeitos plantados: cada conferidor acusa o seu', () => {
 });
 
 test('lote com mais da metade da habilidade vinda de variação ganha aviso', () => {
+  // o aviso conta o banco e os rascunhos da habilidade: na cópia, a 9N1.2 fica com 5 questões e sem rascunho (o teste não depende do tamanho do banco)
+  cx.apagar('conteudo-2027/rascunho/pacote-1912-9N1.2.json');
+  const banco = JSON.parse(cx.ler('conteudo-2027/questoes/9N1.2.json'));
+  cx.escrever('conteudo-2027/questoes/9N1.2.json', JSON.stringify(Array.isArray(banco) ? banco.slice(0, 5) : { ...banco, questoes: banco.questoes.slice(0, 5) }, null, 2));
   assert.equal(cx.rodar(['ferramentas/gerar-variacoes.mjs', '--modelo', 'compor-decimal', '--quantidade', '12', '--semente', '3', '--lote', 'caixa-v1']).status, 0);
   const r = cx.rodar(['ferramentas/gerar-variacoes.mjs', '--modelo', 'valor-posicional-decimal', '--quantidade', '12', '--semente', '3', '--lote', 'caixa-v2']);
   assert.match(r.saida + cx.ler('materiais/lotes/caixa-v2.md'), /viriam de variação \(mais da metade\)/);
@@ -95,6 +100,31 @@ test('lote com mais da metade da habilidade vinda de variação ganha aviso', ()
 test('conta escrita à mão inválida é acusada pelo conferidor de cálculo', () => {
   cx.trocar('ferramentas/calculo/solucoes.mjs', 'export const SOLUCOES = {', "export const SOLUCOES = {\n  b01_q01: '2 +* 3',");
   assert.match(cx.rodar(['ferramentas/conferir-calculo.mjs']).saida, /solucao escrita invalida/);
+});
+
+test('imagem de questão no conferir-estrutura-2027: aviso de peso não barra; SVG com script e arquivo ausente barram', () => {
+  const arq = 'conteudo-2027/questoes/9N1.5.json';
+  const lista = cx.lerJson(arq);
+  const i = lista.findIndex((q) => q.tipo === 'verdadeiro_falso');
+  const q = lista[i];
+  const svg = (extra = '') => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="100%" height="100%" fill="#fff"/>${extra}</svg>\n`;
+  const grava = (texto, nome = `${q.id}.svg`) => {
+    mkdirSync(join(cx.pasta, 'conteudo-2027/imagens/9N1.5'), { recursive: true });
+    writeFileSync(join(cx.pasta, 'conteudo-2027/imagens/9N1.5', nome), texto);
+  };
+  lista[i] = { ...q, imagem: { arquivo: `${q.id}.svg`, descricao: 'Reta numérica de 0 a 10 com o ponto 3 marcado.', fonte: 'gemini' } };
+  cx.escrever(arq, lista);
+  falhou(cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']), new RegExp(`FALHA.*${q.id}.*não encontrado`));
+  grava(svg('<script>alert(1)</script>'));
+  falhou(cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']), new RegExp(`FALHA.*${q.id}.*<script>`));
+  grava(svg(`<!-- ${'x'.repeat(100 * 1024)} -->`));
+  grava(svg(), '9N1.5_q999.svg');
+  const r = cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']);
+  assert.equal(r.status, 0, r.saida.slice(-1500));
+  assert.match(r.saida, new RegExp(`AVISO ${q.id}: imagem: 1\\d\\d KB`));
+  assert.match(r.saida, /AVISO imagens\/9N1\.5\/9N1\.5_q999\.svg: nenhuma questão usa/);
+  cx.escrever(arq, [...lista.slice(0, i), q, ...lista.slice(i + 1)]);   // devolve a caixa ao normal para os próximos testes
+  cx.apagar('conteudo-2027/imagens');
 });
 
 test('defeitos plantados no conteúdo 2027: gabarito trocado e questão com 3 alternativas', () => {
@@ -109,4 +139,12 @@ test('defeitos plantados no conteúdo 2027: gabarito trocado e questão com 3 al
   lista[i] = { ...q, alternativas: q.alternativas.slice(0, 3) };
   cx.escrever(arq, lista);
   falhou(cx.rodar(['ferramentas/conferir-estrutura-2027.mjs']), new RegExp(`FALHA.*${q.id}`));
+});
+
+test('defeito plantado: o mesmo leia_mais em 3 lições faz o conferidor de teoria 2027 acusar', () => {
+  const arq = 'conteudo-2027/licoes/9N1.5.json';
+  const lista = cx.lerJson(arq);
+  for (const l of lista.slice(0, 3)) l.leia_mais = ['Texto colado no lugar errado.'];
+  cx.escrever(arq, lista);
+  falhou(cx.rodar(['ferramentas/conferir-teoria-2027.mjs']), /FALHA o mesmo "leia_mais" aparece em 3 lições/);
 });

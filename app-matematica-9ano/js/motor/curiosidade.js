@@ -2,10 +2,7 @@
 // Dados em js/data/curiosidades.json: { curiosidades: [{ id, texto, bimestre?, habilidade? }] }.
 // Entram no sorteio as da habilidade atual, as do bimestre dela e as gerais (sem habilidade nem bimestre).
 
-function numeroDoDia(dia) {
-  const [a, m, d] = String(dia).split('-').map(Number);
-  return Math.floor(Date.UTC(a, m - 1, d) / 86400000);
-}
+import { numeroDoDia } from '../util/datas.js';
 
 export function escolherCurioso(lista, { dia, habilidade, bimestre }) {
   if (!lista?.length) return null;

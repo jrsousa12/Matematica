@@ -72,9 +72,10 @@ export function avaliar(texto) {
   return r;
 }
 
-// Valor de uma alternativa: "R$ 46,25", "−R$ 90", "(5/7)", "42,8", "120 copos", "35%".
+// Valor de uma alternativa: "R$ 46,25", "−R$ 90", "(5/7)", "42,8", "120 copos", "35%", "80 km/h".
+// Unidade com barra no fim (km/h, m/s) não é divisão: sai antes da leitura.
 export function valorAlternativa(txt) {
-  const t = txt.replace(/R\$/g, '').replace(/\s+/g, ' ').trim().replace(/[−–—]/g, '-').replace(/^-\s+/, '-');
+  const t = txt.replace(/R\$/g, '').replace(/\s+(km\/h|m\/s)\s*$/, '').replace(/\s+/g, ' ').trim().replace(/[−–—]/g, '-').replace(/^-\s+/, '-');
   const m = t.match(/^(-?)\(?(\d[\d.,]*)(?:\/(\d[\d.,]*))?\)?(%?)/);
   if (!m || /[\d=+×÷*/-]/.test(t.slice(m[0].length))) return null; // so valores puros (nao expressoes)
   try {

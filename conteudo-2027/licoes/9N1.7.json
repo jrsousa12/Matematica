@@ -1,0 +1,110 @@
+[
+ {
+  "id": "9N1.7_l01",
+  "habilidade": "9N1.7",
+  "titulo": "Frações em figuras",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "A fração mostra partes de um inteiro dividido em partes iguais. O número de baixo diz em quantas partes ele foi dividido. O de cima diz quantas pegamos.",
+    "figura": {
+     "molde": "fracao_barra",
+     "dados": {
+      "partes": 4,
+      "pintadas": 3
+     },
+     "descricao": "Uma barra dividida em 4 partes iguais, com 3 pintadas."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1: ler a figura",
+    "enunciado": "Uma pizza foi cortada em 8 fatias iguais e 5 foram comidas. Que fração foi comida? E que fração sobrou?",
+    "passos": [
+     "A pizza inteira tem [[8]] fatias. Esse é o número de baixo.",
+     "Foram comidas 5 fatias: <span class=\"frac\"><span>5</span><span>8</span></span>.",
+     "Sobraram 8 − 5 = [[3]] fatias.",
+     "Resposta: comeram <span class=\"frac\"><span>5</span><span>8</span></span> e sobraram <span class=\"frac\"><span>3</span><span>8</span></span>."
+    ]
+   },
+   {
+    "tipo": "ideia",
+    "texto": "Quando o número de cima é maior que o de baixo, a fração passa de um inteiro. <span class=\"frac\"><span>7</span><span>4</span></span> é um inteiro e mais <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "figura": {
+     "molde": "fracao_pizza",
+     "dados": {
+      "partes": 4,
+      "pintadas": 7
+     },
+     "descricao": "Dois círculos divididos em 4 partes iguais: o primeiro todo pintado e o segundo com 3 partes pintadas."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2: mais de um inteiro",
+    "enunciado": "Duas barras iguais têm 5 partes cada. Há 8 partes pintadas ao todo. Que fração de barra está pintada?",
+    "passos": [
+     "Cada barra inteira tem [[5]] partes. O número de baixo é 5.",
+     "O número de cima é o total de partes pintadas: [[8]].",
+     "8 partes são 5 partes (1 barra) e mais [[3]] partes.",
+     "Resposta: <span class=\"frac\"><span>8</span><span>5</span></span>, ou seja, 1 barra e <span class=\"frac\"><span>3</span><span>5</span></span>."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Em duas barras de 4 partes, com 7 partes pintadas, contar as 8 partes e responder sete oitavos.",
+    "certo": "O número de baixo é a quantidade de partes de um inteiro, que é 4. A resposta é sete quartos."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Uma barra foi dividida em 5 partes iguais e 2 foram pintadas. Que fração da barra ficou sem pintar?",
+     "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>5</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>2</span><span>3</span></span>",
+      "<span class=\"frac\"><span>3</span><span>2</span></span>"
+     ],
+     "correta": "B",
+     "explicacao_acerto": "Isso! São 5 partes e 3 ficaram sem pintar.",
+     "explicacao_erro": "Sem pintar ficaram 5 − 2 = 3 partes, de um total de 5: <span class=\"frac\"><span>3</span><span>5</span></span>.",
+     "explicacao_alternativas": {
+      "A": "Essa é a parte pintada. A pergunta é sobre a parte sem pintar.",
+      "C": "Você comparou pintadas com não pintadas. O número de baixo é o total: 5.",
+      "D": "Aqui também falta usar o total de partes, 5, no número de baixo."
+     }
+    },
+    "dica": "Quantas partes ficaram sem pintar? E quantas partes a barra tem ao todo?"
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 3: problema (SAEB)",
+    "enunciado": "Numa lanchonete, cada torta é cortada em 6 fatias iguais. Foram vendidas 11 fatias. Que fração de torta foi vendida?",
+    "passos": [
+     "Uma torta inteira tem [[6]] fatias.",
+     "Foram vendidas [[11]] fatias, então o número de cima é 11.",
+     "11 fatias são 6 fatias (1 torta) e mais [[5]] fatias.",
+     "Resposta: <span class=\"frac\"><span>11</span><span>6</span></span> de torta, ou 1 torta e <span class=\"frac\"><span>5</span><span>6</span></span>."
+    ]
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "O número de baixo diz em quantas partes iguais o inteiro foi dividido.",
+    "O número de cima diz quantas partes pegamos.",
+    "Cima menor que baixo: menos que um inteiro.",
+    "Cima maior que baixo: mais que um inteiro."
+   ],
+   "exemplo": {
+    "enunciado": "11 fatias, com 6 em cada torta",
+    "resposta": "<span class=\"frac\"><span>11</span><span>6</span></span> de torta"
+   },
+   "cuidado": "As partes precisam ser iguais, e o número de baixo é o de um inteiro só."
+  },
+  "leia_mais": [
+   "Uma fração maior que o inteiro pode ser escrita como número misto: um número inteiro e uma fração. Para escrever <span class=\"frac\"><span>17</span><span>6</span></span>, divida 17 por 6: dá 2 e sobram 5. Então <span class=\"frac\"><span>17</span><span>6</span></span> são 2 inteiros e <span class=\"frac\"><span>5</span><span>6</span></span>.",
+   "Frações diferentes podem pintar o mesmo pedaço. Se cada parte de uma barra com <span class=\"frac\"><span>1</span><span>2</span></span> pintada for cortada ao meio, teremos <span class=\"frac\"><span>2</span><span>4</span></span> pintados. A parte pintada é a mesma."
+  ]
+ }
+]

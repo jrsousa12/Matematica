@@ -4,6 +4,8 @@
 //  - 1 freeze por semana: faltar 1 dia consome o freeze e preserva o streak (sem somar).
 //  - Faltar um segundo dia na mesma semana (sem freeze disponivel) zera o streak;
 //    a proxima missao concluida recomeca em 1.
+//  - Ferias, recessos e feriados (calendario.json, campo "pausas"): os dias da pausa nao contam;
+//    nao gastam freeze nem protecao e nao zeram o streak.
 // Funcoes puras: recebem um objeto de progresso e devolvem uma copia atualizada.
 
 import { somarDias, diferencaDias, semanaIso } from '../util/datas.js';
@@ -15,6 +17,11 @@ function ultimoDiaCoberto(p) {
 
 function freezesNaSemana(diasCongelados, semana) {
   return diasCongelados.filter((d) => semanaIso(d) === semana).length;
+}
+
+// pausas: [{ de, ate, nome }] em AAAA-MM-DD; "ate" ausente = um dia só.
+export function emPausa(dia, pausas = []) {
+  return (pausas || []).some((p) => p?.de && dia >= p.de && dia <= (p.ate || p.de));
 }
 
 // Atualiza semana_ref e freezes_usados_semana para a semana do dia informado.
@@ -30,7 +37,7 @@ export function aplicarViradaSemanal(progresso, diaHoje) {
 
 // Percorre os dias perdidos ate ONTEM, consumindo freezes ou zerando o streak.
 // protecoes: quantas "Proteção da sequência" (Loja, V6.7) o aluno tem; cada uma cobre um dia a mais na semana.
-export function avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo = true, protecoes = 0) {
+export function avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo = true, protecoes = 0, pausas = []) {
   let p = { ...progresso, dias_congelados: [...(progresso.dias_congelados || [])] };
   const congeladosAntes = p.dias_congelados.length;
   if (!p.streak_atual || !p.ultima_missao_data) {
@@ -41,6 +48,10 @@ export function avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo = true, prot
   let dia = somarDias(ultimoDiaCoberto(p), 1);
   let quebrou = false;
   while (dia <= ontem) {
+    if (emPausa(dia, pausas)) {
+      dia = somarDias(dia, 1);
+      continue;
+    }
     const semana = semanaIso(dia);
     if (freezeAtivo && freezesNaSemana(p.dias_congelados, semana) < 1) {
       p.dias_congelados.push(dia);
@@ -61,8 +72,8 @@ export function avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo = true, prot
 }
 
 // Registra uma missao concluida hoje. Retorna se foi a primeira missao do dia.
-export function registrarMissao(progresso, diaHoje, freezeAtivo = true, protecoes = 0) {
-  const { progresso: avaliado, protecoesUsadas } = avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo, protecoes);
+export function registrarMissao(progresso, diaHoje, freezeAtivo = true, protecoes = 0, pausas = []) {
+  const { progresso: avaliado, protecoesUsadas } = avaliarDiasPerdidos(progresso, diaHoje, freezeAtivo, protecoes, pausas);
   const p = { ...avaliado };
   const primeiraDoDia = p.ultima_missao_data !== diaHoje;
   if (primeiraDoDia) {

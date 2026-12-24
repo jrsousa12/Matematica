@@ -1,0 +1,115 @@
+/* Início em trilha (P3e): bolinhas das habilidades num caminho em S, faixa do bimestre, folha de toque e estrelas de fundo.
+   Só var(). Cores dos estados nos tokens de cada visual (--ic-*, --cor-*); degrau = a mesma cor mais escura. */
+
+.inicio-trilha { max-width: 520px; margin: 0 auto; }
+
+/* Estrelas de fundo: 36 pontos, só a opacidade anima (modo leve e "reduzir movimento" cortam tudo) */
+.trilha-estrelas { position: fixed; inset: 0; z-index: -1; pointer-events: none; display: none; }
+:root[data-visual="ceu"]:not([data-ceu="dia"]) .trilha-estrelas { display: block; }
+.trilha-estrelas i {
+  position: absolute; width: 3px; height: 3px; border-radius: 50%; background: var(--ceu-texto);
+  animation: trilha-brilha 3s ease-in-out infinite;
+}
+.trilha-estrelas i:nth-child(3n) { width: 2px; height: 2px; }
+.trilha-estrelas i:nth-child(7n) { width: 4px; height: 4px; background: var(--ceu-destaque); }
+@keyframes trilha-brilha { 0%, 100% { opacity: 0.15; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.25); } }
+@media (prefers-reduced-motion: reduce) { .trilha-estrelas i { animation: none; opacity: 0.6; } }
+
+/* Números do aluno no topo */
+.trilha-topo { display: grid; gap: var(--esp-2); color: var(--ceu-texto); }
+.trilha-topo__linha { display: flex; flex-wrap: wrap; gap: var(--esp-2); align-items: center; }
+.pilula { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: var(--texto-sm); }
+.pilula b { font-size: var(--texto-md); }
+.pilula--nivel { margin-left: auto; color: var(--ceu-destaque); }
+.trilha-topo .barra-progresso { height: 8px; }
+.trilha-topo__nota { font-size: var(--texto-xs); color: var(--ceu-texto-suave); }
+.trilha-momento h2 { font-size: var(--texto-md); }
+
+/* Bimestre: faixa verde e a trilha */
+.trilha-s { display: grid; gap: var(--esp-3); }
+.trilha-faixa {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--esp-3); width: 100%; text-align: left;
+  padding: var(--esp-3) var(--esp-4); border-radius: 18px; border: 0; font: inherit; color: var(--cor-sobre-certo);
+  background: var(--bim, var(--cor-certo-vivo));
+  box-shadow: 0 5px 0 color-mix(in srgb, var(--bim, var(--cor-certo-vivo)) 65%, black);
+}
+.trilha-faixa small { display: block; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.9; }
+.trilha-faixa b { display: block; font-size: var(--texto-md); }
+.trilha-faixa--botao { cursor: pointer; --bim: var(--ic-cinza); color: var(--ceu-texto); }
+.trilha-bim--recolhida:not(.trilha-bim--fechada) .trilha-faixa--botao { --bim: var(--cor-primaria-forte); }
+.trilha-bim--fechada .trilha-faixa--botao { opacity: 0.75; cursor: default; }
+.trilha-faixa--botao[aria-expanded="true"] .trilha-faixa__seta { transform: rotate(180deg); }
+.trilha-nos { display: grid; gap: 14px; padding: var(--esp-4) 0 var(--esp-2); }
+
+/* Bolinha: 62 px (74 a de agora), nome ao lado e S pela variável --x (afastamento do centro) */
+.no-linha { display: flex; justify-content: center; }
+.no-caixa { position: relative; transform: translateX(calc(var(--x, 0) * var(--escala-s, 1) * 1px)); }
+/* Com o astronauta ao lado, a bolinha só se afasta do centro até onde ele ainda cabe na tela (metade da bolinha + astronauta) */
+.no-caixa:has(.trilha-mascote) { --lim: max(0px, 50vw - 34px - var(--larg-astro)); transform: translateX(clamp(-1 * var(--lim), var(--x, 0) * var(--escala-s, 1) * 1px, var(--lim))); }
+.no-caixa { --larg-astro: 96px; }
+.no-caixa:has(.trilha-mascote--par) { --larg-astro: min(144px, 50vw - 34px); }
+.no {
+  --cor: var(--ic-cinza);
+  display: grid; place-items: center; width: 62px; height: 56px; border-radius: 50%; border: 0; cursor: pointer;
+  color: #fff; background: var(--cor); box-shadow: 0 6px 0 color-mix(in srgb, var(--cor) 62%, black);
+  transition: transform 0.12s;
+}
+.no:active { transform: translateY(4px); box-shadow: 0 2px 0 color-mix(in srgb, var(--cor) 62%, black); }
+.no svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.no--feito { --cor: var(--cor-ouro); }
+.no--ouro { --cor: var(--cor-ouro); } .no--ouro svg, .no--agora svg { fill: currentColor; }
+.no--pratica { --cor: var(--cor-primaria-forte); }
+.no--aberta { --cor: var(--ic-ciano); }
+.no--fechada, .no--chefao_fechado { --cor: var(--ic-cinza); opacity: 0.75; }
+.no--chefao { --cor: var(--cor-errado-vivo); }
+.no--chefao_feito { --cor: var(--cor-ouro); }
+.no--agora { --cor: var(--cor-certo-vivo); width: 74px; height: 66px; outline: 6px solid color-mix(in srgb, var(--cor-certo-vivo) 30%, transparent); outline-offset: 6px; }
+.no--agora svg { width: 32px; height: 32px; }
+.no:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 4px; }
+
+.no__nome {
+  position: absolute; top: 50%; transform: translateY(-50%); width: max-content; max-width: min(8rem, calc(50vw - 72px)); font-size: var(--texto-xs); font-weight: 700; line-height: 1.2;
+  color: var(--ceu-texto); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; pointer-events: none;
+}
+.no__nome--direita { left: calc(100% + 14px); }
+.no__nome--esquerda { right: calc(100% + 14px); text-align: right; }
+.no__nome--agora { font-size: var(--texto-sm); }
+
+/* Balão "COMEÇAR" pulando em cima da bolinha de agora, e o astronauta do outro lado */
+.no__balao {
+  position: absolute; left: 50%; bottom: calc(100% + 16px); transform: translateX(-50%); white-space: nowrap; z-index: 2;
+  padding: 0; border: 0; background: none; font: inherit; text-decoration: none; cursor: pointer;
+}
+/* quem pula é o miolo: a caixa do botão fica parada (o toque e os testes não correm atrás dela) */
+.no__balao-miolo {
+  display: block; position: relative; padding: 6px 12px; border-radius: 12px; background: #fff; color: #2f7a00; font-weight: 800;
+  font-size: var(--texto-xs); letter-spacing: 0.04em; animation: trilha-pula 1.2s ease-in-out infinite;
+}
+.no__balao-miolo::after { content: ""; position: absolute; left: 50%; bottom: -6px; margin-left: -6px; border: 6px solid transparent; border-top-color: #fff; border-bottom: 0; }
+@keyframes trilha-pula { 50% { transform: translateY(-5px); } }
+.trilha-mascote { position: absolute; top: -22px; width: var(--larg-astro); height: 96px; padding: 0; border: 0; background: none; cursor: pointer; animation: trilha-flutua 3.5s ease-in-out infinite alternate; }
+.trilha-mascote:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; border-radius: 16px; }
+@keyframes trilha-flutua { to { transform: translateY(-6px); } }
+:root[data-leve="on"] .trilha-mascote { animation: none; }
+@media (prefers-reduced-motion: reduce) { .trilha-mascote { animation: none; } }
+.trilha-mascote--esquerda { right: calc(100% - 8px); }
+.trilha-mascote--direita { left: calc(100% - 8px); }
+.no-linha:has(.no--agora) { padding-top: 34px; }
+
+@media (max-width: 360px) { .trilha-s { --escala-s: 0.72; } .no__nome { max-width: min(6.5rem, calc(50vw - 72px)); } }
+
+/* Folha de toque: embaixo no celular, ao lado no computador */
+.folha-no { position: fixed; inset: 0; z-index: 30; display: flex; align-items: flex-end; justify-content: center; }
+.folha-no__fundo { position: absolute; inset: 0; background: rgba(5, 8, 40, 0.5); }
+.folha-no__janela {
+  position: relative; width: min(100%, 520px); padding: var(--esp-4) var(--esp-4) calc(var(--esp-5) + env(safe-area-inset-bottom));
+  border-radius: 24px 24px 0 0; background: var(--cor-superficie); color: var(--cor-texto); box-shadow: var(--sombra);
+}
+.folha-no__janela h2 { font-size: var(--texto-md); }
+.folha-no__janela .botao { margin-top: var(--esp-2); }
+.folha-no__fechar { border: 0; background: none; color: inherit; font-size: 28px; line-height: 1; cursor: pointer; padding: 0 var(--esp-2); }
+@media (min-width: 1100px) {
+  .folha-no { align-items: flex-start; justify-content: flex-end; padding: 96px var(--esp-5) 0; pointer-events: none; }
+  .folha-no__fundo { display: none; }
+  .folha-no__janela { width: 360px; border-radius: 24px; pointer-events: auto; }
+}

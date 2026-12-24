@@ -2,8 +2,9 @@
 // conferirConjunto(questoes) -> lista de avisos (as regras das lições ficam em regras-licao.mjs).
 import { LETRAS } from './regras-questao.mjs';
 
-// Proporção de dificuldade por habilidade (decisão 6 do plano da Fase 1): ~1/3 fáceis, 2/5 médias, 1/4 difíceis.
-export const PROPORCAO = { facil: 1 / 3, media: 2 / 5, dificil: 1 / 4 };
+// Proporção de dificuldade por habilidade, no banco inteiro, nos lotes e no pedido ao Gemini (diretriz do professor,
+// 19/12/2026, meta de 50 questões por habilidade; antes 8/4/3 a cada 15): 50% fáceis, 30% médias e 20% difíceis (25/15/10).
+export const PROPORCAO = { facil: 0.5, media: 0.3, dificil: 0.2 };
 export const FOLGA = 0.12;          // tolerância em pontos (12 pontos percentuais para mais ou para menos)
 export const MINIMO_PROPORCAO = 12; // só confere a proporção com pelo menos 12 questões de prática ativas
 const MINIMO_LETRAS = 8, MINIMO_VF = 6;

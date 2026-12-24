@@ -5,6 +5,7 @@ import { db, lerConfig } from '../db/schema.js';
 import { gerarBackup, validarBackup, restaurarBackup, resetarDados, baixarBackup, nomeBackup } from '../db/backup.js';
 import { hoje } from '../util/datas.js';
 import { esc } from './comum.js';
+import { cartaoSenhaEsquecida } from './senha-esquecida.js';
 import { temPin, definirPin, removerPin } from '../util/pin.js';
 
 const NUMEROS = [
@@ -90,6 +91,8 @@ export async function renderizar(el) {
       avisoBackup.textContent = 'Não foi possível ler este arquivo como backup.';
     }
   });
+
+  el.querySelector('section').after(cartaoSenhaEsquecida());
 
   const pinCard = document.createElement('section');
   pinCard.className = 'cartao';

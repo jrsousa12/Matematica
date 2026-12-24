@@ -35,12 +35,15 @@
 }
 
 /* ... e cada cartão é um pedaço de folha, com a tinta de volta */
-:root[data-visual="ceu"] :is(.card, .indicador, .trilha__item, .badge, .modal, .aviso-toast, .alternativa, .feedback, .figurinha, .trofeu-card, .campo :is(input, select, textarea)) {
+:root[data-visual="ceu"] :is(.card, .folha-no__janela, .indicador, .trilha__item, .badge, .modal, .alternativa, .feedback, .figurinha, .trofeu-card, .lab-card, .campo :is(input, select, textarea)) {
   --cor-texto: var(--folha-texto);
   --cor-texto-suave: var(--folha-texto-suave);
   --cor-primaria: var(--folha-primaria);
   color: var(--cor-texto);
 }
+
+/* Botão branco solto no céu: letra da folha, não o ciano do céu */
+:root[data-visual="ceu"] .botao--secundario { --cor-primaria: var(--folha-primaria); }
 
 /* ---------- Folha: questão, lição, ficha, resultado, cadastro ---------- */
 :root[data-visual="ceu"] body.sem-barra:not(:has(.tela-ceu)) {
@@ -69,40 +72,8 @@
 :root[data-visual="ceu"] .barra-inferior a:not([aria-current="page"]) svg { opacity: 0.78; }
 
 /* ---------- Lousa do Início ---------- */
-:root[data-visual="ceu"] .lousa__avatar {
-  border: var(--borda-peca) solid var(--cor-contorno);
-  box-shadow: 0 3px 0 var(--cor-contorno);
-}
-:root[data-visual="ceu"] .selos .selo {
-  background: var(--ceu-vidro);
-  border: 2px solid var(--ceu-vidro-borda);
-}
-:root[data-visual="ceu"] .lousa__nivel .linha--entre { align-items: center; }
-:root[data-visual="ceu"] .lousa__nivel .linha--entre strong {
-  background: rgba(94, 240, 255, 0.14);
-  border: 1.5px solid var(--ceu-vidro-borda);
-  border-radius: 999px;
-  padding: 2px 10px;
-  color: var(--ceu-destaque);
-  font-family: var(--fonte-titulo);
-  font-weight: var(--peso-titulo);
-  letter-spacing: 0.02em;
-}
-:root[data-visual="ceu"] .lousa .barra-progresso {
-  height: 12px;
-  border: 2px solid var(--cor-contorno);
-}
-:root[data-visual="ceu"] .lousa__missao {
-  border: 2px solid var(--ceu-vidro-borda);
-  box-shadow: 0 6px 0 rgba(5, 8, 30, 0.45);
-}
-:root[data-visual="ceu"] .lousa__missao:has(.botao--claro) {
-  border-style: dashed;
-  background: rgba(255, 255, 255, 0.06);
-  box-shadow: none;
-}
 
-/* ---------- Peças com "degrau" em todas as telas ---------- */
+/* ---------- "Degrau" só nos botões e nas fases; cartões com sombra macia ---------- */
 :root[data-visual="ceu"] :focus-visible { outline-color: var(--cor-foco); outline-width: 4px; }
 
 :root[data-visual="ceu"] .botao {
@@ -117,22 +88,22 @@
   transform: translateY(4px);
   box-shadow: 0 1px 0 var(--cor-contorno);
 }
-:root[data-visual="ceu"] .botao--secundario,
-:root[data-visual="ceu"] .botao--claro {
-  background: var(--botao-2-fundo);
-  color: var(--botao-2-texto);
-}
 :root[data-visual="ceu"] .botao--fantasma {
   border-color: transparent;
   box-shadow: none;
   color: var(--cor-primaria);
 }
 
-:root[data-visual="ceu"] :is(.card, .lousa, .indicador, .trilha__item, .badge, .modal, .feedback, .figurinha, .trofeu-card) {
-  border: var(--borda-peca) solid var(--cor-contorno);
+:root[data-visual="ceu"] :is(.card, .indicador, .badge, .modal, .figurinha, .trofeu-card) {
+  border: 1px solid var(--card-borda);
   box-shadow: var(--sombra);
 }
-:root[data-visual="ceu"] .card--destaque { border-color: var(--cor-primaria); }
+:root[data-visual="ceu"] .trilha__item {
+  border: var(--borda-peca) solid var(--cor-contorno);
+  box-shadow: 0 var(--degrau) 0 var(--cor-contorno);
+}
+:root[data-visual="ceu"] .feedback { border-width: var(--borda-peca); box-shadow: var(--sombra); }
+:root[data-visual="ceu"] .card--destaque { border: 2px solid var(--cor-primaria); }
 :root[data-visual="ceu"] .card--alerta { background: var(--cor-alerta-suave); }
 :root[data-visual="ceu"] .atalho__icone,
 :root[data-visual="ceu"] .medalhas__item,
@@ -147,6 +118,9 @@
   border-style: dashed;
   box-shadow: none;
   opacity: 0.72;
+}
+:root[data-visual="ceu"] :is(.figurinha--falta, .trofeu-card--falta, .badge:not(.badge--conquistada)) {
+  border: 2px dashed var(--cor-borda);
 }
 
 /* Alternativas, teclado, lição e formulários */
@@ -176,10 +150,13 @@
 :root[data-visual="ceu"] .feedback--acerto { border-color: var(--cor-certo-vivo); }
 :root[data-visual="ceu"] .feedback--erro { border-color: var(--cor-errado-vivo); }
 
-:root[data-visual="ceu"] .tecla,
+:root[data-visual="ceu"] .tecla {
+  border: var(--borda-peca) solid var(--cor-contorno);
+  border-radius: var(--raio-sm);
+}
 :root[data-visual="ceu"] .visor,
 :root[data-visual="ceu"] .campo :is(input, select, textarea) {
-  border: var(--borda-peca) solid var(--cor-contorno);
+  border: 2px solid var(--campo-borda);
   border-radius: var(--raio-sm);
 }
 :root[data-visual="ceu"] .tecla { box-shadow: 0 3px 0 var(--cor-contorno); }
@@ -190,7 +167,7 @@
   border: 2px solid var(--cor-borda);
   border-radius: var(--raio-sm);
 }
-:root[data-visual="ceu"] .navegacao-licao { border-top: var(--borda-peca) solid var(--cor-contorno); }
+:root[data-visual="ceu"] .navegacao-licao { border-top: 1px solid var(--cor-borda); }
 :root[data-visual="ceu"] .modal { border-radius: var(--raio) var(--raio) 0 0; border-bottom: 0; }
 
 /* Estrela que voa até o indicador de XP no resultado */
@@ -209,3 +186,7 @@
   35% { opacity: 1; transform: translate(-50%, 8px) scale(1.15); }
   100% { opacity: 0; transform: translate(-50%, -18px) scale(0.85); }
 }
+
+/* Alto-falante: moldura e ondas claras (as ondas do ícone usavam o contorno escuro e sumiam no tema escuro) */
+:root[data-visual="ceu"] .botao-ouvir { border: 2px solid var(--cor-primaria); border-radius: 12px; background: var(--cor-primaria-suave); }
+:root[data-visual="ceu"] .botao-ouvir svg path:last-child { stroke: var(--cor-primaria) !important; }

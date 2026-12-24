@@ -29,7 +29,7 @@ const FONTES = [
   ['Base Nacional Comum Curricular (BNCC), Matemática, 9º ano (MEC)', 'Os códigos das habilidades são os da matriz alinhada à BNCC.'],
   ['Itens liberados do SAEB e da Prova Brasil (Inep)', 'Inspiram o formato e o nível das questões.'],
   ['Questões autorais do professor', 'As questões e as lições foram escritas, adaptadas ou revisadas pelo professor da turma.'],
-  ['Letras Lexend e Lilita One', 'Licença SIL Open Font License, guardadas dentro do app.']
+  ['Letras Lexend, Baloo 2 e Lilita One', 'Licença SIL Open Font License, guardadas dentro do app.']
 ];
 
 const cartoesFontes = () => `<section class="card pilha-sm"><ul class="pilha-sm">${FONTES.map(([nome, nota]) =>
@@ -39,7 +39,6 @@ export async function render(container, params = []) {
   const fontes = params[0] === 'fontes';
   container.innerHTML = `
     <div class="pilha">
-      <div><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar ao Perfil</a></div>
       <h1>${fontes ? 'Fontes de referência' : 'Privacidade e responsáveis'}</h1>
       ${fontes ? cartoesFontes() : PRIVACIDADE}
     </div>`;

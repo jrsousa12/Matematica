@@ -7,11 +7,75 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Porcentagem significa uma razão por 100. O símbolo % indica quantas partes estamos tomando de cada 100: por exemplo, 25% = <span class=\"frac\"><span>25</span><span>100</span></span> = 0,25."
+        "texto": "Porcentagem significa uma razão por 100. O símbolo % indica quantas partes estamos tomando de cada 100: por exemplo, 25% = <span class=\"frac\"><span>25</span><span>100</span></span> = 0,25.",
+        "figura": {
+          "molde": "malha_quadriculada",
+          "dados": {
+            "colunas": 10,
+            "linhas": 10,
+            "figuras": [
+              {
+                "pontos": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    5,
+                    0
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                "rotulo": "25%"
+              }
+            ]
+          },
+          "descricao": "Quadrado com 100 quadradinhos, dos quais 25 estão pintados: 25 de cada 100 é 25%."
+        }
       },
       {
         "tipo": "texto",
-        "texto": "Algumas porcentagens são muito rápidas de calcular de cabeça: 50% é a metade (dividir por 2), 25% é um quarto (dividir por 4), 10% é a décima parte (dividir por 10) e 1% é dividir por 100."
+        "texto": "Algumas porcentagens são muito rápidas de calcular de cabeça: 50% é a metade (dividir por 2), 25% é um quarto (dividir por 4), 10% é a décima parte (dividir por 10) e 1% é dividir por 100.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Porcentagem",
+              "Como fazer",
+              "De 200"
+            ],
+            "linhas": [
+              [
+                "50%",
+                "dividir por 2",
+                "100"
+              ],
+              [
+                "25%",
+                "dividir por 4",
+                "50"
+              ],
+              [
+                "10%",
+                "dividir por 10",
+                "20"
+              ],
+              [
+                "1%",
+                "dividir por 100",
+                "2"
+              ]
+            ]
+          },
+          "descricao": "Porcentagens de 200: 50% é 100, 25% é 50, 10% é 20 e 1% é 2."
+        }
       },
       {
         "tipo": "texto",
@@ -49,7 +113,123 @@
       }
     ],
     "leia_mais": [
-      "Uma função afim f(x) = ax + b cresce quando a > 0 e decresce quando a < 0. O número b mostra exatamente onde a reta cruza o eixo y, enquanto a indica a inclinação (taxa de variação)."
+      "Porcentagem significa \"por cem\". Toda taxa percentual pode ser escrita como fração de denominador 100 ou como número decimal (ex.: 25% = <span class=\"frac\"><span>25</span><span>100</span></span> = 0,25), o que facilita calcular descontos, acréscimos e juros rapidamente.",
+      "Cuidado com porcentagens seguidas: um aumento de 10% seguido de um desconto de 10% não volta ao preço inicial. R$ 100 sobe para R$ 110 e, com 10% de desconto, cai para R$ 99."
     ]
+  },
+  {
+    "id": "9N2.3_l01",
+    "habilidade": "9N2.3",
+    "titulo": "Juros simples: capital, taxa e montante",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Juro é o valor a mais que se paga pelo uso do dinheiro. Capital é o valor inicial, taxa é a porcentagem por período e tempo é o número de períodos."
+      },
+      {
+        "tipo": "ideia",
+        "texto": "Montante é o capital somado aos juros: M = C + J. No juro simples, a taxa incide sempre sobre o capital inicial, então os juros de cada mês são iguais.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Mês",
+              "Juros do mês",
+              "Montante"
+            ],
+            "linhas": [
+              [
+                "1",
+                "R$ 20",
+                "R$ 1.020"
+              ],
+              [
+                "2",
+                "R$ 20",
+                "R$ 1.040"
+              ],
+              [
+                "3",
+                "R$ 20",
+                "R$ 1.060"
+              ]
+            ],
+            "titulo": "R$ 1.000 a 2% ao mês"
+          },
+          "descricao": "Mil reais a 2% ao mês, juros simples: 20 reais de juros em cada mês. Os montantes são 1.020, 1.040 e 1.060 reais."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1: à vista ou a prazo",
+        "enunciado": "Um celular custa R$ 500,00 à vista ou 10 parcelas de R$ 55,00. Quanto são os juros?",
+        "passos": [
+          "A prazo: 10 · 55 = [[550]].",
+          "Juros: 550 − 500 = [[50]].",
+          "Taxa: 50 ÷ 500 = 0,10 = 10% a mais sobre o preço à vista.",
+          "Resposta: R$ 50,00 de juros."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Juros e montante são a mesma coisa: em R$ 1.200,00 que rendem R$ 240,00, o montante seria R$ 240,00.",
+        "certo": "Juros são só o valor a mais: R$ 240,00. Montante é o total: 1.200 + 240 = R$ 1.440,00."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2: juros e montante",
+        "enunciado": "R$ 1.200,00 aplicados a juros simples de 5% ao mês durante 4 meses. Quais são os juros e o montante?",
+        "passos": [
+          "Juros de 1 mês: 5% de 1.200 = [[60]].",
+          "Em 4 meses: 60 · 4 = [[240]].",
+          "Montante: 1.200 + 240 = [[1440]].",
+          "Resposta: juros de R$ 240,00 e montante de R$ 1.440,00."
+        ]
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "numerica",
+          "enunciado": "Um capital de R$ 500,00 foi aplicado a juros simples de 2% ao mês durante 3 meses. Quantos reais rendeu de juros?",
+          "resposta": "30",
+          "explicacao_acerto": "Isso! 2% de 500 = 10 por mês, e 10 · 3 = 30.",
+          "explicacao_erro": "Calcule 2% de 500 = 10 por mês e multiplique por 3 meses: R$ 30,00.",
+          "erros_previstos": [
+            {
+              "resposta": "10",
+              "motivo": "R$ 10,00 é o juro de 1 mês. Foram 3 meses."
+            },
+            {
+              "resposta": "530",
+              "motivo": "R$ 530,00 é o montante, que inclui o capital. A pergunta é só dos juros."
+            }
+          ]
+        },
+        "dica": "Calcule primeiro o juro de 1 mês: 2% de 500."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 3: quantos meses",
+        "enunciado": "Em quantos meses R$ 400,00, a juros simples de 5% ao mês, rendem R$ 60,00?",
+        "passos": [
+          "Juros de 1 mês: 5% de 400 = [[20]].",
+          "Divida os juros totais pelos de 1 mês: 60 ÷ 20 = [[3]].",
+          "Resposta: 3 meses."
+        ]
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Juro é o valor a mais pago pelo dinheiro.",
+        "Montante é o capital mais os juros: M = C + J.",
+        "Juro simples: a taxa incide sempre sobre o capital inicial.",
+        "Juros = capital · taxa · tempo."
+      ],
+      "exemplo": {
+        "enunciado": "R$ 500,00 a 2% ao mês durante 3 meses",
+        "resposta": "Juros de R$ 30,00"
+      },
+      "cuidado": "Taxa e tempo precisam estar na mesma unidade: taxa ao mês com tempo em meses."
+    }
   }
 ]

@@ -42,7 +42,7 @@ export function abrirRestauracao(navegar) {
       return erro('Não foi possível restaurar. Tente de novo.');
     }
     const visual = lido.snapshot.preferencias?.visual; // troca de celular: o celular novo abre com o visual de antes
-    if (IDS_VISUAIS.includes(visual)) aplicarVisual(gravarVisual(visual, IDS_VISUAIS));
+    if (IDS_VISUAIS.includes(visual)) { gravarVisual(visual, IDS_VISUAIS); aplicarVisual(); } // no principal, abre na Constelação (P1e)
     fechar();
     navegar('home');
   });

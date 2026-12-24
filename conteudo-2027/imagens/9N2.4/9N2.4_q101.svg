@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gráfico de barras horizontais mostrando a quantidade de livros: Ficção 24, História 36 e Ciências 60">
+  <defs>
+    <pattern id="h1" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#ffffff" stroke-width="2"/>
+    </pattern>
+    <pattern id="h2" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#ffffff" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="115" y1="55" x2="115" y2="235" stroke="#c9d1e3" stroke-width="1.5"/><text x="115" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">0</text><line x1="163" y1="55" x2="163" y2="235" stroke="#c9d1e3" stroke-width="1.5"/><text x="163" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">12</text><line x1="211" y1="55" x2="211" y2="235" stroke="#c9d1e3" stroke-width="1.5"/><text x="211" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">24</text><line x1="259" y1="55" x2="259" y2="235" stroke="#c9d1e3" stroke-width="1.5"/><text x="259" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">36</text><line x1="307" y1="55" x2="307" y2="235" stroke="#c9d1e3" stroke-width="1.5"/><text x="307" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">48</text><line x1="355" y1="55" x2="355" y2="235" stroke="#c9d1e3" stroke-width="1.5"/><text x="355" y="258" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">60</text>
+  <line x1="115" y1="55" x2="115" y2="235" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="115" y1="235" x2="365" y2="235" stroke="#1a1f36" stroke-width="2.5"/>
+  <rect x="115" y="75" width="96" height="34" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/><text x="105" y="98" text-anchor="end" font-family="sans-serif" font-size="15" fill="#1a1f36">Ficção</text><text x="219" y="98" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">24</text><rect x="115" y="130" width="144" height="34" fill="#c2410c" stroke="#1a1f36" stroke-width="2"/><rect x="115" y="130" width="144" height="34" fill="url(#h1)" stroke="#1a1f36" stroke-width="2"/><text x="105" y="153" text-anchor="end" font-family="sans-serif" font-size="15" fill="#1a1f36">História</text><text x="267" y="153" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">36</text><rect x="115" y="185" width="240" height="34" fill="#1e7a46" stroke="#1a1f36" stroke-width="2"/><rect x="115" y="185" width="240" height="34" fill="url(#h2)" stroke="#1a1f36" stroke-width="2"/><text x="105" y="208" text-anchor="end" font-family="sans-serif" font-size="15" fill="#1a1f36">Ciências</text><text x="363" y="208" text-anchor="start" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">60</text>
+</svg>

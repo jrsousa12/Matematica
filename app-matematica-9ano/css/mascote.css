@@ -1,0 +1,41 @@
+:root { --balao-fundo: #fff; --balao-texto: #1a1f36; } /* balão sempre branco: letra escura nos dois céus */
+/* Astronauta dentro da página (P4b): respira e pisca. Só transform e opacidade; o modo leve e "reduzir movimento" cortam tudo. */
+.mascote { display: block; width: 100%; height: 100%; }
+.mascote svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.mascote--respira svg { animation: mascote-respira 3.2s ease-in-out infinite; transform-origin: 50% 100%; }
+.mascote--respira svg [id$="-olho-esq"] > *, .mascote--respira svg [id$="-olho-dir"] > * { transform-box: fill-box; transform-origin: center; animation: mascote-pisca 4.5s infinite; }
+@keyframes mascote-respira { 50% { transform: scaleY(1.025); } }
+@keyframes mascote-pisca { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+:root[data-leve="on"] .mascote--respira svg, :root[data-leve="on"] .mascote--respira svg * { animation: none; }
+@media (prefers-reduced-motion: reduce) { .mascote--respira svg, .mascote--respira svg * { animation: none; } }
+
+/* Balão de fala: fica por cima da trilha por 5 s (não empurra nada, não pega o toque), aparece e some só pela opacidade.
+   Do lado do astronauta que olha para o centro da tela, para nunca sair dela. */
+.fala {
+  position: absolute; bottom: calc(100% + 22px); width: 188px; padding: 8px 12px; border-radius: 16px; background: var(--balao-fundo); color: var(--balao-texto);
+  font-size: var(--texto-xs); line-height: 1.3; text-align: left; box-shadow: var(--sombra); opacity: 0; transition: opacity 0.25s; pointer-events: none; z-index: 3;
+}
+.fala b { display: block; font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-sm); }
+.fala--aberta { opacity: 1; }
+.trilha-mascote--esquerda .fala { left: -4px; }
+.trilha-mascote--direita .fala { right: -4px; }
+.fala::after { content: ""; position: absolute; top: 100%; border: 9px solid transparent; border-top: 18px solid #fff; border-bottom: 0; }
+.trilha-mascote--esquerda .fala::after { left: 30px; }
+.trilha-mascote--direita .fala::after { right: 30px; }
+@media (prefers-reduced-motion: reduce) { .fala { transition: none; } }
+
+/* Fala do astronauta na Correção (pequeno, ao lado) e no Resultado (grande, balão embaixo) (P4d). Balão claro nos dois temas. */
+.fala-card { display: flex; align-items: center; gap: var(--esp-2); margin-bottom: var(--esp-2); }
+.fala-card__astro { flex: none; display: block; }
+.fala-card__astro--pequeno { width: 78px; height: 104px; }
+.fala-card__astro--grande { width: 132px; height: 132px; }
+.fala-card__balao { position: relative; flex: 1; min-width: 0; padding: 8px 12px; border-radius: 14px; background: var(--balao-fundo); color: var(--balao-texto); font-size: var(--texto-xs); line-height: 1.35; box-shadow: var(--sombra); }
+.fala-card__balao::before { content: ""; position: absolute; left: -6px; top: 50%; width: 12px; height: 12px; background: var(--balao-fundo); transform: translateY(-50%) rotate(45deg); }
+.fala-card--resultado { flex-direction: column; margin: 0; }
+.fala-card--resultado .fala-card__balao { flex: none; max-width: 260px; text-align: center; font-size: var(--texto-sm); }
+.fala-card--resultado .fala-card__balao::before { left: 50%; top: -6px; transform: translateX(-50%) rotate(45deg); }
+/* P6e: o par (astronauta + tatu-bola) é mais largo que o astronauta sozinho (desenho 3:2). */
+.fala-card__astro--par { width: 198px; }
+.fala__par { display: block; margin-top: 2px; font-size: var(--texto-xs, 0.75rem); font-weight: 700; opacity: 0.8; }
+.perfil-par { text-align: center; }
+.perfil-par__desenho { width: 220px; max-width: 100%; height: 147px; margin: 0 auto; }

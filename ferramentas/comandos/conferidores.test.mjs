@@ -10,7 +10,7 @@ after(() => cx.fechar());
 
 const CONFERIDORES = [
   ['conferir-calculo.mjs'], ['conferir-calculo.mjs', '--2027', '--detalhe'], ['conferir-teoria.mjs'], ['conferir-teoria-2027.mjs'],
-  ['conferir-estrutura.mjs'], ['conferir-estrutura-2027.mjs'], ['conferir-diagnostica.mjs'], ['conferir-versoes.mjs'],
+  ['conferir-estrutura.mjs'], ['conferir-estrutura-2027.mjs'], ['conferir-estrutura-2027.mjs', '--detalhe'], ['conferir-diagnostica.mjs'], ['conferir-versoes.mjs'],
   ['conferir-figuras.mjs', '--detalhe'],
 ];
 
@@ -24,12 +24,17 @@ for (const [nome, ...args] of CONFERIDORES) {
 }
 
 test('conferir-licao: confere a lição em rascunho e grava a ficha', () => {
-  const r = cx.rodar(['ferramentas/conferir-licao.mjs', 'conteudo-2027/rascunho/licao-9N1.5.json']);
+  // O teste cria o próprio rascunho (os rascunhos de verdade somem quando o professor aprova).
+  const licao = cx.lerJson('conteudo-2027/licoes/9N1.5.json').find((l) => l.id === '9N1.5_l01');
+  cx.escrever('conteudo-2027/rascunho/licao-caixa.json', [licao]);
+  const r = cx.rodar(['ferramentas/conferir-licao.mjs', 'conteudo-2027/rascunho/licao-caixa.json']);
   assert.equal(r.status, 0, r.saida);
   assert.match(r.saida, /^OK/m);
 });
 
 test('conferir-lote: reconfere um lote em rascunho', () => {
-  const r = cx.rodar(['ferramentas/conferir-lote.mjs', 'rev7-9A2.1-aut']);
-  assert.match(r.saida, /^(OK|AVISO)/m, r.saida);
+  const g = cx.rodar(['ferramentas/gerar-variacoes.mjs', '--modelo', 'compor-decimal', '--quantidade', '3', '--semente', '1', '--lote', 'caixa-conf']);
+  assert.equal(g.status, 0, g.saida);
+  const r = cx.rodar(['ferramentas/conferir-lote.mjs', 'caixa-conf']);
+  assert.match(r.saida, /^OK +3 questões do lote caixa-conf em ordem/m, r.saida);
 });

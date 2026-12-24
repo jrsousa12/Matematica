@@ -1,0 +1,157 @@
+/* Abas Praticar e Estudar, moedas no topo e estrelas que piscam no céu (repaginação P2a, 19/12/2026). Só var(). */
+
+/* ---------- Blocos grandes das abas (js/ui/blocos-aba.js) ---------- */
+.bloco-aba {
+  display: flex;
+  gap: var(--esp-3);
+  align-items: center;
+  text-decoration: none;
+  color: var(--cor-texto);
+  min-height: 72px;
+  transition: transform 0.12s ease;
+}
+.bloco-aba:active { transform: translateY(2px); }
+.bloco-aba:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 3px; }
+.bloco-aba__icone {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--raio-sm);
+  background: var(--bloco-cor, var(--cor-primaria-suave));
+  color: var(--ic-contorno, var(--cor-texto));
+}
+.bloco-aba__texto { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.bloco-aba__titulo {
+  font-family: var(--fonte-titulo);
+  font-weight: var(--peso-titulo);
+  font-size: var(--texto-lg);
+  line-height: 1.15;
+}
+.blocos-dupla { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--esp-3); }
+.blocos-dupla .bloco-aba { flex-direction: column; align-items: flex-start; }
+.aba-blocos > .blocos-dupla + *, .aba-blocos > * + .blocos-dupla { margin-top: var(--esp-3); }
+.aba-blocos.pilha > * + * { margin-top: var(--esp-3); }
+
+/* O bloco dos erros é o botão amarelo da tela, com degrau */
+.bloco-aba--destaque {
+  background: var(--botao-fundo, var(--cor-primaria));
+  color: var(--cor-sobre-primaria);
+  border: var(--borda-peca, 2px) solid var(--cor-contorno);
+  box-shadow: var(--botao-sombra, none);
+}
+/* a cor vai nos filhos: a regra do céu para .card (mais forte) pintaria o título de claro no tema escuro */
+.bloco-aba--destaque .bloco-aba__titulo { color: var(--cor-sobre-primaria); }
+.bloco-aba--destaque .suave { color: var(--cor-sobre-primaria); opacity: 0.85; }
+
+/* ---------- Moedas no topo: abrem a Loja ---------- */
+.topo-moedas {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-1);
+  min-height: 36px;
+  padding: 2px var(--esp-3);
+  border-radius: 999px;
+  border: 1px solid var(--cor-borda);
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.topo-moedas .icone, .topo-moedas svg { width: 20px; height: 20px; }
+:root[data-visual="ceu"] .topo-moedas { background: var(--ceu-vidro); border-color: var(--ceu-vidro-borda); }
+
+/* ---------- Estrelas que piscam no céu da Constelação (à noite) ----------
+   Duas camadas fixas atrás do conteúdo, cada uma acendendo e apagando no seu tempo.
+   Só a opacidade anima (leve para o celular); modo leve e "reduzir movimento" deixam as estrelas paradas. */
+:root[data-visual="ceu"]:not([data-ceu="dia"]) :is(body:not(.sem-barra), body:has(.tela-ceu))::before,
+:root[data-visual="ceu"]:not([data-ceu="dia"]) :is(body:not(.sem-barra), body:has(.tela-ceu))::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  will-change: opacity;
+  animation: estrelas-piscam 3.6s ease-in-out infinite alternate;
+}
+:root[data-visual="ceu"]:not([data-ceu="dia"]) :is(body:not(.sem-barra), body:has(.tela-ceu))::before {
+  background-image:
+    radial-gradient(2px 2px at 18% 27%, var(--ceu-texto), transparent 70%),
+    radial-gradient(1.5px 1.5px at 71% 15%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2.5px 2.5px at 83% 44%, var(--ceu-destaque), transparent 70%),
+    radial-gradient(1.5px 1.5px at 36% 66%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2px 2px at 9% 52%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2px 2px at 58% 79%, var(--ceu-texto), transparent 70%),
+    radial-gradient(1.5px 1.5px at 93% 86%, var(--ceu-texto), transparent 70%);
+}
+:root[data-visual="ceu"]:not([data-ceu="dia"]) :is(body:not(.sem-barra), body:has(.tela-ceu))::after {
+  animation-duration: 4.8s;
+  animation-delay: -2.1s;
+  background-image:
+    radial-gradient(1.5px 1.5px at 27% 9%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2px 2px at 49% 38%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2.5px 2.5px at 14% 74%, var(--ceu-destaque), transparent 70%),
+    radial-gradient(1.5px 1.5px at 66% 57%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2px 2px at 88% 31%, var(--ceu-texto), transparent 70%),
+    radial-gradient(1.5px 1.5px at 41% 92%, var(--ceu-texto), transparent 70%),
+    radial-gradient(2px 2px at 77% 70%, var(--ceu-texto), transparent 70%);
+}
+@keyframes estrelas-piscam {
+  from { opacity: 0.15; }
+  to { opacity: 0.95; }
+}
+
+/* ---------- Praticar > Treino relâmpago: lista das habilidades (P2b) ---------- */
+.lista-relampago { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); }
+.relampago-hab {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 2px var(--esp-3);
+  align-items: center;
+  text-align: left;
+  font: inherit;
+  color: var(--cor-texto);
+  cursor: pointer;
+  min-height: 56px;
+}
+.relampago-hab:disabled { opacity: 0.6; }
+.relampago-hab__codigo { font-weight: 700; color: var(--cor-primaria); }
+.relampago-hab__marca {
+  grid-column: 2;
+  justify-self: start;
+  font-size: var(--texto-xs);
+  font-weight: 600;
+  padding: 1px var(--esp-2);
+  border-radius: 999px;
+  background: var(--cor-primaria-suave);
+  color: var(--cor-primaria);
+}
+
+/* ---------- Aba Estudar: busca "O que você quer rever?" e lições (P2c) ---------- */
+.estudar-busca__rotulo { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-lg); }
+.estudar-achado { display: flex; flex-direction: column; gap: 2px; min-width: 0; text-decoration: none; color: var(--cor-texto); }
+.estudar-achado:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 3px; }
+.estudar-achado__titulo { font-weight: 700; }
+.estudar-achado__sub { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.estudar-licao { width: 100%; justify-content: flex-start; text-align: left; }
+
+/* ---------- Perfil: seções que abrem e fecham, conquistas que faltam (P7b-2) ---------- */
+.secao-aberta > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: var(--esp-2); min-height: 44px; }
+.secao-aberta > summary::-webkit-details-marker { display: none; }
+.secao-aberta > summary h2 { margin: 0; }
+.secao-aberta > summary::after { content: "+"; font-size: var(--texto-lg); line-height: 1; }
+.secao-aberta[open] > summary::after { content: "–"; }
+.secao-aberta[open] > summary { margin-bottom: var(--esp-2); }
+.selo--falta > summary { cursor: pointer; list-style: none; min-height: 44px; }
+.selo--falta > summary::-webkit-details-marker { display: none; }
+.selo--falta > span { display: block; margin-top: var(--esp-2); }
+:root[data-visual] .badge.selo--falta { opacity: 1; color: var(--cor-texto); }
+.bloco-aba:not(.bloco-aba--destaque)#bloco-erros { opacity: 0.85; }
+
+/* Seta de voltar no topo, sempre no mesmo lugar (js/ui/topo-voltar.js) */
+.topo-voltar { display: grid; place-items: center; min-width: 44px; min-height: 44px; margin: -6px 0 -6px -10px; color: inherit; }
+.topo-voltar[hidden] { display: none; }
+.topo-voltar svg { width: 26px; height: 26px; }
+.topo-voltar:not([hidden]) + .app-topo__titulo { margin-right: auto; }

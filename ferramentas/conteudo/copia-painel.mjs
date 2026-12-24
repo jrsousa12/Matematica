@@ -13,12 +13,16 @@ export const PASTA_COMPARTILHADA = join(RAIZ, 'painel-professor-9ano', 'js', 'co
 export const COPIAS = [
   ['app-matematica-9ano/js/motor/liberacao.js', 'motor/liberacao.js'],
   ['app-matematica-9ano/js/motor/codigo-simulado.js', 'motor/codigo-simulado.js'],
+  ['app-matematica-9ano/js/motor/desafio.js', 'motor/desafio.js'],
   ['app-matematica-9ano/js/motor/simulado.js', 'motor/simulado.js'],
   ['app-matematica-9ano/js/motor/missao.js', 'motor/missao.js'],
+  ['app-matematica-9ano/js/motor/trilha-adaptada.js', 'motor/trilha-adaptada.js'],
+  ['app-matematica-9ano/js/motor/senha-esquecida.js', 'motor/senha-esquecida.js'],
   ['app-matematica-9ano/js/motor/revisao.js', 'motor/revisao.js'],
   ['app-matematica-9ano/js/util/datas.js', 'util/datas.js'],
   ['app-matematica-9ano/js/motor/avaliar.js', 'motor/avaliar.js'],
   ['app-matematica-9ano/js/motor/resposta-numerica.js', 'motor/resposta-numerica.js'],
+  ['app-matematica-9ano/js/motor/imagem.js', 'motor/imagem.js'],
   ['ferramentas/analise-distratores.mjs', 'analise-distratores.js']
 ];
 

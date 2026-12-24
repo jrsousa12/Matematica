@@ -5,6 +5,8 @@
 
 import { db } from '../db/schema.js';
 import { registrarEvento } from '../db/progress-repo.js';
+import { contarMissao } from '../db/missoes-repo.js';
+import { mostrarBausPendentes } from './bau.js';
 import { listarQuestoesHab, listarHabilidades } from '../db/hab-repo.js';
 import { avaliarResposta, respostaCerta } from '../motor/avaliar.js';
 import { montarTelas } from '../motor/licao.js';
@@ -18,7 +20,7 @@ import { sublinharTermos } from './termo.js';
 import { ligarLeiaMais } from './leia-mais.js';
 
 const X = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>';
-const parado = () => document.documentElement.dataset.animacoes === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches;
+const parado = () => document.documentElement.dataset.animacoes === 'off' || document.documentElement.dataset.leve === 'on' || matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function ligarExemplo(area) {
   const lista = area.querySelector('#passos');
@@ -61,6 +63,7 @@ export async function render(container, params) {
     return;
   }
   registrarEvento('licao_aberta', { licao_id: licao.id });
+  contarMissao({ tipo: 'estudo' }).then(mostrarBausPendentes).catch(() => {}); // missões do dia (P5b); nunca atrapalha a lição
   const hab = (await listarHabilidades()).find((h) => h.codigo === licao.habilidade);
   const bim = hab?.bimestre || 1;
   const faceis = (await listarQuestoesHab()).filter((q) => q.habilidade === licao.habilidade && q.dificuldade === 'facil'

@@ -35,3 +35,21 @@ export const novoRecorde = (acertos, recorde) => acertos > 0 && acertos > (recor
 export const novoRelogio = () => ({ total_ms: TEMPO_RELAMPAGO_S * 1000, restante_ms: TEMPO_RELAMPAGO_S * 1000 });
 export const descontar = (restanteMs, passouMs) => Math.max(0, restanteMs - Math.max(0, passouMs));
 export const segundosRestantes = (ms) => Math.ceil(ms / 1000);
+
+// Lista da aba Praticar (repaginação P2b): habilidades abertas com questões rápidas suficientes, a última
+// praticada primeiro (pela resposta mais recente); as nunca praticadas vêm depois, na ordem do ano.
+export function habilidadesRelampago(estado) {
+  const abertas = new Set(estado.liberadas.map((l) => l.codigo));
+  const rapidas = new Map();
+  estado.questoes.filter((q) => abertas.has(q.habilidade) && ehRapida(q))
+    .forEach((q) => rapidas.set(q.habilidade, (rapidas.get(q.habilidade) || 0) + 1));
+  const ultima = new Map();
+  estado.respostas.forEach((r) => {
+    if ((ultima.get(r.habilidade) || '') < (r.respondida_em || '')) ultima.set(r.habilidade, r.respondida_em);
+  });
+  return estado.habilidades
+    .map((h, ordem) => ({ codigo: h.codigo, titulo: h.titulo, bimestre: h.bimestre, ordem, ultima: ultima.get(h.codigo) || '' }))
+    .filter((h) => (rapidas.get(h.codigo) || 0) >= MIN_QUESTOES_RELAMPAGO)
+    .sort((a, b) => b.ultima.localeCompare(a.ultima) || a.ordem - b.ordem)
+    .map(({ codigo, titulo, bimestre, ultima: u }) => ({ codigo, titulo, bimestre, praticada: Boolean(u) }));
+}

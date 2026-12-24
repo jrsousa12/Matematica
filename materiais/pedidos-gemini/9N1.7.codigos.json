@@ -1,0 +1,86 @@
+[
+  {
+    "codigo": "9N1.7-L2-01",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "correta": "B",
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.7-L2-02",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "D",
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.7-L2-03",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.7-L2-04",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "correta": "A",
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.7-L2-05",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "correta": true,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.7-L2-06",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "A",
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.7-L2-07",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "B",
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.7-L2-08",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "C",
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.7-L2-09",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "C",
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.7-L2-10",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "correta": null,
+    "imagem": true
+  },
+  {
+    "codigo": "9N1.7-L2-11",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "correta": "D",
+    "imagem": false
+  },
+  {
+    "codigo": "9N1.7-L2-12",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": false
+  }
+]

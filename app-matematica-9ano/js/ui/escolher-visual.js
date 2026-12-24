@@ -1,6 +1,6 @@
-// Tela de escolha do visual com prévia (#/visual — Etapa 2 do V6).
+// Tela de escolha do visual com prévia (#/visual — Etapa 2 do V6). Só no app de teste (P1e); no principal leva a Configurações.
 
-import { gravarVisual } from '../db/preferencias.js';
+import { gravarVisual, visuaisLiberados } from '../db/preferencias.js';
 import { VISUAIS, visualAtual, aplicarVisual } from './visual.js';
 import { previaVisualSvg } from './visuais-ilustra.js';
 import { toast } from './comum.js';
@@ -12,6 +12,7 @@ const DESCRICOES = {
 };
 
 export async function render(container) {
+  if (visuaisLiberados().length === 1) { location.hash = '#/configuracoes'; return; }
   const desenhar = () => {
     const atual = visualAtual();
     container.innerHTML = `<div class="pilha">

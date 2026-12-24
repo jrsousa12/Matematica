@@ -1,0 +1,26 @@
+// Seta de voltar no topo, sempre no mesmo lugar, nas telas secundárias. Fora desta lista não aparece.
+
+import { ICONES } from './icones.js';
+
+const DESTINOS = {
+  caderno: 'praticar', flashcards: 'praticar', jogos: 'praticar', labs: 'jogos',
+  glossario: 'estudar', colinhas: 'estudar', tabelas: 'estudar', extras: 'estudar',
+  album: 'perfil', cartas: 'perfil', ranking: 'perfil', configuracoes: 'perfil', sobre: 'perfil', visual: 'configuracoes'
+};
+
+export function destinoDoVoltar(nome, params = []) {
+  // Praticar e Estudar só têm volta nas telas de dentro (#/praticar/relampago, #/estudar/licoes)
+  if (nome === 'praticar' || nome === 'estudar') return params.length ? nome : '';
+  if (nome === 'jogos' && params.length) return 'jogos';
+  return DESTINOS[nome] || '';
+}
+
+export function mostrarVoltar(nome, params) {
+  const el = document.getElementById('topo-voltar');
+  if (!el) return; // index.html antigo guardado no aparelho
+  const destino = destinoDoVoltar(nome, params);
+  el.hidden = !destino;
+  if (!destino) return;
+  el.setAttribute('href', `#/${destino}`);
+  el.innerHTML = ICONES.voltar;
+}

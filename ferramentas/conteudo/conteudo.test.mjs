@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { lerConteudo } from './leitor.mjs';
 import { conferirQuestao } from './regras-questao.mjs';
-import { problemasDoLeiaMais, conferirLicao as conferirLicaoNova } from './regras-licao.mjs';
+import { problemasDoLeiaMais, leiaMaisRepetidos, conferirLicao as conferirLicaoNova } from './regras-licao.mjs';
 import { conferirConjunto, conferirLicao, conferirLicoes } from './regras-conjunto.mjs';
 import { lerListaQuestoes, lerEncaixe, converterQuestao, converterLicao, juntar } from './migracao.mjs';
 
@@ -66,6 +66,11 @@ test('conjunto: proporção de dificuldade, letras e V/F por habilidade', () => 
   assert.deepEqual(conferirConjunto(lista.slice(0, 3)), [], 'poucas questões não geram aviso');
   const vfs = Array.from({ length: 6 }, (_, i) => ({ ...vf, id: `9N1.5_q${200 + i}` }));
   assert.ok(conferirConjunto(vfs).some((a) => a.includes('verdadeiras')));
+  const dif = (i) => (i < 10 ? 'facil' : i < 16 ? 'media' : 'dificil');
+  const lote = Array.from({ length: 20 }, (_, i) => ({ ...me, id: `9N1.5_q${300 + i}`, correta: 'ABCD'[i % 4], dificuldade: dif(i) }));
+  assert.deepEqual(conferirConjunto(lote), [], '10/6/4 (50/30/20) não gera aviso');
+  const antigo = lote.map((q, i) => ({ ...q, dificuldade: i < 6 ? 'facil' : i < 15 ? 'media' : 'dificil' }));
+  assert.ok(conferirConjunto(antigo).some((a) => a.includes('médias') && a.includes('alvo ~6')), 'a proporção antiga 6/9/5 passa a gerar aviso');
 });
 
 const FICHA = { topicos: ['Somar é juntar.', 'Subtrair é tirar.', 'Confira com a operação inversa.'],
@@ -157,4 +162,14 @@ test('juntar: migrar de novo guarda campo que entrou depois (ex.: leia_mais) e m
   const existentes = [{ id: 'b01', titulo: 'Velho', leia_mais: ['texto'] }, { id: '9N1.5_l01', titulo: 'Nova' }];
   const r = juntar(migradas, existentes, /^b\d{2}$/);
   assert.deepEqual(r, [{ id: 'b01', titulo: 'Novo título', leia_mais: ['texto'] }, { id: '9N1.5_l01', titulo: 'Nova' }]);
+});
+
+test('leia_mais repetido: 3 lições com o mesmo texto é defeito; 2, texto diferente ou sem leia_mais passam', () => {
+  const l = (id, t) => ({ id, leia_mais: t === undefined ? undefined : [t] });
+  assert.deepEqual(leiaMaisRepetidos([l('a', 'x'), l('b', 'x'), l('c', 'y'), l('d')]), []);
+  const p = leiaMaisRepetidos([l('a', 'x'), l('b', 'x'), l('c', 'x'), l('d', 'y')]);
+  assert.equal(p.length, 1);
+  assert.match(p[0], /3 lições \(a, b, c\)/);
+  assert.equal(leiaMaisRepetidos([l('a', 'x'), l('b', 'x')], 2).length, 1);
+  assert.deepEqual(leiaMaisRepetidos(lerConteudo().licoes), [], 'o conteúdo real não pode repetir leia_mais');
 });

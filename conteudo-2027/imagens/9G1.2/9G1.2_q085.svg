@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Prisma de base pentagonal com duas bases pentagonais e arestas ocultas tracejadas">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <polygon points="150,70 250,70 280,105 200,130 120,105" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <polyline points="120,105 120,215 200,240 280,215 280,105" fill="none" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="200" y1="130" x2="200" y2="240" stroke="#1a1f36" stroke-width="2.5"/>
+  <line x1="150" y1="70" x2="150" y2="180" stroke="#2a52be" stroke-width="2" stroke-dasharray="6,4"/>
+  <line x1="250" y1="70" x2="250" y2="180" stroke="#2a52be" stroke-width="2" stroke-dasharray="6,4"/>
+  <polyline points="120,215 150,180 250,180 280,215" fill="none" stroke="#2a52be" stroke-width="2" stroke-dasharray="6,4"/>
+</svg>

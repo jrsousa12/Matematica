@@ -378,5 +378,1563 @@
     "correta": false,
     "explicacao_acerto": "Correto! A afirmação é falsa, pois x = 10 ÷ (−2) = −5.",
     "explicacao_erro": "A afirmação é falsa: −2·5 = −10 ≠ 10. A solução correta é x = −5."
+  },
+  {
+    "id": "9A1.1_q051",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Observe a equação na tabela. Qual é o valor de x?",
+    "alternativas": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! x = 12 − 7 = 5.",
+    "explicacao_erro": "Subtraindo 7 dos dois lados: x = 5.",
+    "explicacao_alternativas": {
+      "C": "3 não confere: 3 + 7 = 10.",
+      "B": "4 não confere: 4 + 7 = 11.",
+      "D": "6 não confere: 6 + 7 = 13."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equação",
+        "cabecalho": [
+          "1º membro",
+          "2º membro"
+        ],
+        "linhas": [
+          [
+            "x + 7",
+            "12"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q052",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução de 3x = 18 (valores na tabela)?",
+    "alternativas": [
+      "4",
+      "6",
+      "5",
+      "9"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! x = 18 ÷ 3 = 6.",
+    "explicacao_erro": "Dividindo ambos os lados por 3: x = 6.",
+    "explicacao_alternativas": {
+      "A": "4 não confere: 3 × 4 = 12.",
+      "C": "5 não confere: 3 × 5 = 15.",
+      "D": "9 não confere: 3 × 9 = 27."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Balança",
+        "cabecalho": [
+          "Esquerda",
+          "Direita"
+        ],
+        "linhas": [
+          [
+            "3x",
+            "18"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q053",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta numérica, o ponto P é a raiz da equação x − 4 = 1. Que número é P?",
+    "alternativas": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! x = 1 + 4 = 5.",
+    "explicacao_erro": "Somando 4 aos dois lados: x = 5.",
+    "explicacao_alternativas": {
+      "A": "3 não confere: 3 − 4 = −1.",
+      "B": "4 não confere: 4 − 4 = 0.",
+      "D": "6 não confere: 6 − 4 = 2."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 8,
+        "passo": 2,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": 5,
+            "rotulo": "P"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q054",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico mostra o valor de x e o de 2x + 1. Se 2x + 1 = 9, quanto vale x?",
+    "alternativas": [
+      "3",
+      "8",
+      "5",
+      "4"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 2x = 8 ⇒ x = 4.",
+    "explicacao_erro": "Subtraímos 1 (8) e dividimos por 2: x = 4.",
+    "explicacao_alternativas": {
+      "A": "3 não confere: 2×3+1 = 7.",
+      "C": "5 não confere: 2×5+1 = 11.",
+      "B": "Não dividiu por 2."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Relação",
+        "categorias": [
+          "x",
+          "2x",
+          "2x+1"
+        ],
+        "series": [
+          {
+            "nome": "Valor",
+            "valores": [
+              4,
+              8,
+              9
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q055",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva a equação x/2 = 6 indicada na tabela.",
+    "alternativas": [
+      "12",
+      "8",
+      "10",
+      "3"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! x = 6 × 2 = 12.",
+    "explicacao_erro": "Multiplicando ambos os lados por 2: x = 12.",
+    "explicacao_alternativas": {
+      "D": "Dividiu em vez de multiplicar.",
+      "B": "8 não confere: somou.",
+      "C": "10 não confere: erro de tabuada."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fração",
+        "cabecalho": [
+          "1º membro",
+          "2º membro"
+        ],
+        "linhas": [
+          [
+            "x / 2",
+            "6"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q056",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de x na equação 2x = 14 apresentada na tabela?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Subtraindo 2 em vez de dividir."
+      }
+    ],
+    "explicacao_acerto": "Correto! x = 14 ÷ 2 = 7.",
+    "explicacao_erro": "A resposta correta é 7 (x = 14 ÷ 2 = 7).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equilíbrio",
+        "cabecalho": [
+          "Esquerda",
+          "Direita"
+        ],
+        "linhas": [
+          [
+            "2x",
+            "14"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q057",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a raiz de x + 9 = 15 marcada na reta?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "24",
+        "motivo": "Somou 15 + 9."
+      }
+    ],
+    "explicacao_acerto": "Correto! x = 15 − 9 = 6.",
+    "explicacao_erro": "A resposta correta é 6 (x = 15 − 9 = 6).",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 10,
+        "passo": 2,
+        "subdivisoes": 2,
+        "pontos": [
+          {
+            "valor": 6,
+            "rotulo": "x"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q058",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O número x = 3 é solução da equação 4x − 2 = 10 (tabela).",
+    "correta": true,
+    "explicacao_acerto": "Correto! 4(3) − 2 = 12 − 2 = 10.",
+    "explicacao_erro": "Substituindo x = 3, a igualdade é verdadeira.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Verificação",
+        "cabecalho": [
+          "x",
+          "4x − 2"
+        ],
+        "linhas": [
+          [
+            "3",
+            "10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q059",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O número x = 5 é solução da equação 2x + 3 = 11 (tabela).",
+    "correta": false,
+    "explicacao_acerto": "Correto! 2(5) + 3 = 13 ≠ 11 (a solução correta é x = 4).",
+    "explicacao_erro": "Substituindo x = 5 obtemos 13, não 11.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Teste",
+        "cabecalho": [
+          "Testado",
+          "Equação"
+        ],
+        "linhas": [
+          [
+            "x = 5",
+            "2x + 3 = 11"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q060",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na tabela, 5x − 5 = 20. Qual é o valor de x?",
+    "alternativas": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 5x = 25 ⇒ x = 5.",
+    "explicacao_erro": "Somando 5 (25) e dividindo por 5: x = 5.",
+    "explicacao_alternativas": {
+      "A": "3 não confere: 5×3−5 = 10.",
+      "C": "4 não confere: 5×4−5 = 15.",
+      "D": "6 não confere: 5×6−5 = 25."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equação",
+        "cabecalho": [
+          "1º membro",
+          "2º membro"
+        ],
+        "linhas": [
+          [
+            "5x − 5",
+            "20"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q061",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de x em x + 8 = 20?",
+    "alternativas": [
+      "10",
+      "14",
+      "12",
+      "28"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! x = 20 − 8 = 12.",
+    "explicacao_erro": "A resposta correta é 12 (x = 20 − 8 = 12).",
+    "explicacao_alternativas": {
+      "A": "10 não confere: erro de conta.",
+      "B": "14 não confere: erro de conta.",
+      "D": "Somou em vez de subtrair."
+    }
+  },
+  {
+    "id": "9A1.1_q062",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva: 4x = 36.",
+    "alternativas": [
+      "6",
+      "8",
+      "32",
+      "9"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! x = 36 ÷ 4 = 9.",
+    "explicacao_erro": "A resposta correta é 9 (x = 36 ÷ 4 = 9).",
+    "explicacao_alternativas": {
+      "A": "6 não confere: 4×6=24.",
+      "B": "8 não confere: 4×8=32.",
+      "C": "32 não confere: subtraindo 4."
+    }
+  },
+  {
+    "id": "9A1.1_q063",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução de x − 7 = 10?",
+    "alternativas": [
+      "17",
+      "13",
+      "3",
+      "70"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! x = 10 + 7 = 17.",
+    "explicacao_erro": "A resposta correta é 17 (x = 10 + 7 = 17).",
+    "explicacao_alternativas": {
+      "C": "3 não confere: subtraiu.",
+      "B": "13 não confere: erro de conta.",
+      "D": "70 não confere: multiplicou."
+    }
+  },
+  {
+    "id": "9A1.1_q064",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva: 2x + 6 = 16.",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "11"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! 2x = 10 ⇒ x = 5.",
+    "explicacao_erro": "A resposta correta é 5 (2x = 10 ⇒ x = 5).",
+    "explicacao_alternativas": {
+      "A": "4 não confere: 14.",
+      "C": "6 não confere: 18.",
+      "D": "11 não confere: somou 6 ao 16."
+    }
+  },
+  {
+    "id": "9A1.1_q065",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de x em 3x − 1 = 8?",
+    "alternativas": [
+      "2",
+      "4",
+      "3",
+      "9"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 3x = 9 ⇒ x = 3.",
+    "explicacao_erro": "A resposta correta é 3 (3x = 9 ⇒ x = 3).",
+    "explicacao_alternativas": {
+      "A": "2 não confere: 5.",
+      "B": "4 não confere: 11.",
+      "D": "Não dividiu por 3."
+    }
+  },
+  {
+    "id": "9A1.1_q066",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução de 6x = 42?",
+    "resposta": "7",
+    "erros_previstos": [
+      {
+        "resposta": "36",
+        "motivo": "Subtraindo 6."
+      }
+    ],
+    "explicacao_acerto": "Correto! 42 ÷ 6 = 7.",
+    "explicacao_erro": "A resposta correta é 7 (42 ÷ 6 = 7)."
+  },
+  {
+    "id": "9A1.1_q067",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de x em x + 15 = 30?",
+    "resposta": "15",
+    "erros_previstos": [
+      {
+        "resposta": "45",
+        "motivo": "Somou em vez de subtrair."
+      }
+    ],
+    "explicacao_acerto": "Correto! 30 − 15 = 15.",
+    "explicacao_erro": "A resposta correta é 15 (30 − 15 = 15)."
+  },
+  {
+    "id": "9A1.1_q068",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em 2x = 0, a única solução é x = 0.",
+    "correta": true,
+    "explicacao_acerto": "Correto! 0 ÷ 2 = 0.",
+    "explicacao_erro": "A afirmação é verdadeiro (0 ÷ 2 = 0)."
+  },
+  {
+    "id": "9A1.1_q069",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A solução de x − 3 = −5 é x = 2.",
+    "correta": false,
+    "explicacao_acerto": "Correto! x = −5 + 3 = −2 (não 2).",
+    "explicacao_erro": "A afirmação é falso (x = −5 + 3 = −2 (não 2))."
+  },
+  {
+    "id": "9A1.1_q070",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a raiz de −2x = 10?",
+    "alternativas": [
+      "8",
+      "−8",
+      "5",
+      "−5"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! x = 10 ÷ (−2) = −5.",
+    "explicacao_erro": "Divisão de sinais opostos dá negativo: −5.",
+    "explicacao_alternativas": {
+      "B": "−8 não confere: erro.",
+      "C": "5 não confere: esqueceu o sinal.",
+      "A": "8 não confere: erro."
+    }
+  },
+  {
+    "id": "9A1.1_q071",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela traz uma equação com x nos dois lados: 5x − 4 = 2x + 8. Qual é o valor de x?",
+    "alternativas": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 5x − 2x = 8 + 4 ⇒ 3x = 12 ⇒ x = 4.",
+    "explicacao_erro": "Isolando x: 3x = 12 ⇒ x = 4.",
+    "explicacao_alternativas": {
+      "C": "2 não confere: 6 ≠ 12.",
+      "B": "3 não confere: 11 ≠ 14.",
+      "D": "5 não confere: 21 ≠ 18."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equação",
+        "cabecalho": [
+          "1º membro",
+          "2º membro"
+        ],
+        "linhas": [
+          [
+            "5x − 4",
+            "2x + 8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q072",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução de 3(x − 2) = 15 mostrada na tabela?",
+    "alternativas": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! x − 2 = 5 ⇒ x = 7.",
+    "explicacao_erro": "Dividindo por 3 e somando 2: x = 7.",
+    "explicacao_alternativas": {
+      "A": "5 não confere: 3(3)=9.",
+      "C": "6 não confere: 3(4)=12.",
+      "D": "8 não confere: 3(6)=18."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Distributiva",
+        "cabecalho": [
+          "Esquerda",
+          "Direita"
+        ],
+        "linhas": [
+          [
+            "3(x − 2)",
+            "15"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q073",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na reta, o ponto R representa a raiz de 4x + 6 = 2x − 2. Que número é R?",
+    "alternativas": [
+      "2",
+      "−2",
+      "−4",
+      "4"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2x = −8 ⇒ x = −4.",
+    "explicacao_erro": "4x − 2x = −2 − 6 ⇒ 2x = −8 ⇒ x = −4.",
+    "explicacao_alternativas": {
+      "B": "−2 não confere: erro de sinal.",
+      "A": "2 não confere: erro de sinal.",
+      "D": "4 não confere: erro de sinal."
+    },
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -6,
+        "fim": 0,
+        "passo": 2,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": -4,
+            "rotulo": "R"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q074",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva 2(x + 3) = x + 10 (tabela). Qual é o valor de x?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Esqueceu de multiplicar o 3 por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2x + 6 = x + 10 ⇒ x = 4.",
+    "explicacao_erro": "A resposta correta é 4 (2x + 6 = x + 10 ⇒ x = 4).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equação",
+        "cabecalho": [
+          "1º membro",
+          "2º membro"
+        ],
+        "linhas": [
+          [
+            "2(x + 3)",
+            "x + 10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q075",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução de x/3 + 2 = 5 (tabela)?",
+    "alternativas": [
+      "3",
+      "6",
+      "15",
+      "9"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! x/3 = 3 ⇒ x = 9.",
+    "explicacao_erro": "Subtraímos 2 (3) e multiplicamos por 3: x = 9.",
+    "explicacao_alternativas": {
+      "A": "3 não confere: 1+2=3.",
+      "B": "6 não confere: 2+2=4.",
+      "C": "15 não confere: 5+2=7."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fracionária",
+        "cabecalho": [
+          "Esquerda",
+          "Direita"
+        ],
+        "linhas": [
+          [
+            "x/3 + 2",
+            "5"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q076",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A equação 2(x + 1) = 2x + 2 (tabela) possui uma única solução x = 1.",
+    "correta": false,
+    "explicacao_acerto": "Correto! 2x + 2 = 2x + 2 é uma identidade: qualquer número real é solução (infinitas soluções).",
+    "explicacao_erro": "Ambos os lados são idênticos para todo x.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Identidade",
+        "cabecalho": [
+          "1º membro",
+          "2º membro"
+        ],
+        "linhas": [
+          [
+            "2(x + 1)",
+            "2x + 2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q077",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela traz o custo fixo e por hora de um serviço. Se o total pago foi R$ 110, quantas horas (x) durou o serviço?",
+    "alternativas": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 20 + 30x = 110 ⇒ 30x = 90 ⇒ x = 3 horas.",
+    "explicacao_erro": "A resposta correta é 3 (20 + 30x = 110 ⇒ 30x = 90 ⇒ x = 3 horas).",
+    "explicacao_alternativas": {
+      "B": "2 não confere: 80.",
+      "C": "4 não confere: 140.",
+      "D": "5 não confere: 170."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Serviço",
+        "cabecalho": [
+          "Item",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Taxa fixa",
+            "R$ 20"
+          ],
+          [
+            "Por hora",
+            "R$ 30"
+          ],
+          [
+            "Total",
+            "R$ 110"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q078",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a solução de 7x − 10 = 4x + 5 (tabela)?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "Errou o sinal ao passar −10."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3x = 15 ⇒ x = 5.",
+    "explicacao_erro": "7x − 4x = 5 + 10 ⇒ 3x = 15 ⇒ x = 5.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equação",
+        "cabecalho": [
+          "1º membro",
+          "2º membro"
+        ],
+        "linhas": [
+          [
+            "7x − 10",
+            "4x + 5"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q079",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A fração da barra equivale a 3/4. Se x/8 = 3/4, quanto vale x?",
+    "alternativas": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! x = (3 × 8) ÷ 4 = 6.",
+    "explicacao_erro": "A resposta correta é 6 (x = (3 × 8) ÷ 4 = 6).",
+    "explicacao_alternativas": {
+      "A": "4 não confere: 1/2.",
+      "C": "5 não confere: erro.",
+      "D": "7 não confere: erro."
+    },
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 4,
+        "pintadas": 3
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q080",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Resolva a equação com frações da tabela: x/2 + x/3 = 10.",
+    "alternativas": [
+      "10",
+      "15",
+      "12",
+      "20"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! MMC(2,3) = 6 ⇒ (3x + 2x)/6 = 10 ⇒ 5x = 60 ⇒ x = 12.",
+    "explicacao_erro": "A resposta correta é 12 (MMC(2,3) = 6 ⇒ (3x + 2x)/6 = 10 ⇒ 5x = 60 ⇒ x = 12).",
+    "explicacao_alternativas": {
+      "A": "10 não confere: 8,3.",
+      "B": "15 não confere: 12,5.",
+      "D": "20 não confere: 16,7."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Equação fracionária",
+        "cabecalho": [
+          "Esquerda",
+          "Direita"
+        ],
+        "linhas": [
+          [
+            "x/2 + x/3",
+            "10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q081",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de x em 3(x − 1) − 2(x − 4) = 9 (tabela)?",
+    "alternativas": [
+      "2",
+      "8",
+      "6",
+      "4"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 3x − 3 − 2x + 8 = 9 ⇒ x + 5 = 9 ⇒ x = 4.",
+    "explicacao_erro": "Atenção ao sinal de −2 × (−4) = +8: x = 4.",
+    "explicacao_alternativas": {
+      "A": "2 não confere: 7.",
+      "C": "6 não confere: 11.",
+      "B": "8 não confere: 13."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Sinais",
+        "cabecalho": [
+          "Esquerda",
+          "Direita"
+        ],
+        "linhas": [
+          [
+            "3(x − 1) − 2(x − 4)",
+            "9"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q082",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o valor de x na equação (2x + 1)/3 = (x + 5)/2 (tabela)?",
+    "resposta": "13",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Errou a distributiva."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2(2x + 1) = 3(x + 5) ⇒ 4x + 2 = 3x + 15 ⇒ x = 13.",
+    "explicacao_erro": "Multiplicando em cruz: 4x + 2 = 3x + 15 ⇒ x = 13.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Proporção",
+        "cabecalho": [
+          "1º membro",
+          "2º membro"
+        ],
+        "linhas": [
+          [
+            "(2x + 1)/3",
+            "(x + 5)/2"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q083",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A equação 0,5x + 1,5 = 0,2x + 3 (tabela) tem solução:",
+    "alternativas": [
+      "x = 5",
+      "x = 4",
+      "x = 3",
+      "x = 6"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 0,3x = 1,5 ⇒ x = 5.",
+    "explicacao_erro": "Multiplicando tudo por 10: 5x + 15 = 2x + 30 ⇒ 3x = 15 ⇒ x = 5.",
+    "explicacao_alternativas": {
+      "C": "x = 3 não confere: 3 ≠ 3,6.",
+      "B": "x = 4 não confere: 3,5 ≠ 3,8.",
+      "D": "x = 6 não confere: 4,5 ≠ 4,2."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Decimais",
+        "cabecalho": [
+          "1º membro",
+          "2º membro"
+        ],
+        "linhas": [
+          [
+            "0,5x + 1,5",
+            "0,2x + 3"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q084",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem perímetro 32 cm, base (2x + 1) e altura x (malha). Qual é o valor de x?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "11",
+        "motivo": "Esqueceu de dobrar no perímetro."
+      }
+    ],
+    "explicacao_acerto": "Correto! 2 × (2x + 1 + x) = 32 ⇒ 6x + 2 = 32 ⇒ 6x = 30 ⇒ x = 5.",
+    "explicacao_erro": "6x + 2 = 32 ⇒ 6x = 30 ⇒ x = 5.",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "rotulo": "R"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q085",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A equação 3x + 4 = 3x + 9 (tabela) não possui nenhuma solução real (é impossível).",
+    "correta": true,
+    "explicacao_acerto": "Correto! Subtraindo 3x de ambos os lados obtemos 4 = 9 (absurdo).",
+    "explicacao_erro": "Não existe valor de x que torne 4 = 9.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Impossível",
+        "cabecalho": [
+          "1º membro",
+          "2º membro"
+        ],
+        "linhas": [
+          [
+            "3x + 4",
+            "3x + 9"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A1.1_q086",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "A equação x + 9 = 15 tem como solução no conjunto dos números naturais o valor:",
+    "explicacao_acerto": "Correto! Subtraindo 9 dos dois lados: x = 15 − 9 = 6.",
+    "explicacao_erro": "A resposta certa é 6. Passe o 9 subtraindo: x = 15 − 9 = 6.",
+    "alternativas": [
+      "6",
+      "24",
+      "5",
+      "7"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Foi somado 15 + 9 = 24 em vez de subtrair 9.",
+      "C": "5 + 9 = 14, e não 15.",
+      "D": "7 + 9 = 16, e não 15."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q087",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Qual é a raiz da equação 4x − 5 = 19?",
+    "explicacao_acerto": "Correto! 4x = 19 + 5 → 4x = 24 → x = 24 ÷ 4 = 6.",
+    "explicacao_erro": "A resposta certa é 6. Some 5 aos dois lados (4x = 24) e divida por 4: x = 6.",
+    "alternativas": [
+      "3,5",
+      "14",
+      "6",
+      "5"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Foi subtraído 5 de 19 (19 − 5 = 14) em vez de somar 5.",
+      "B": "14 é apenas 19 − 5, sem dividir por 4.",
+      "D": "4 × 5 − 5 = 15, e não 19."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q088",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Resolva a equação 5x + 3 = 38 e escreva o valor de x.",
+    "explicacao_acerto": "Correto! 5x = 38 − 3 → 5x = 35 → x = 35 ÷ 5 = 7.",
+    "explicacao_erro": "Subtraia 3 dos dois lados (5x = 35) e divida por 5: x = 7.",
+    "resposta": "7",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "8,2",
+        "motivo": "Somou 38 + 3 = 41 em vez de subtrair 3."
+      },
+      {
+        "resposta": "35",
+        "motivo": "Subtraíu 38 − 3 = 35, mas esqueceu de dividir por 5."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q089",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é a solução da equação 7x − 8 = 3x + 12?",
+    "explicacao_acerto": "Correto! Isolando x: 7x − 3x = 12 + 8 → 4x = 20 → x = 5.",
+    "explicacao_erro": "A resposta certa é 5. Agrupe os termos com x à esquerda (7x − 3x = 4x) e os números à direita (12 + 8 = 20): x = 5.",
+    "alternativas": [
+      "1",
+      "5",
+      "2",
+      "10"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "O −8 foi passado subtraindo (12 − 8 = 4) em vez de somar (12 + 8 = 20).",
+      "C": "Os termos em x foram somados (7x + 3x = 10x) em vez de subtraídos.",
+      "D": "Foi dividido 20 por 2 em vez de dividir 20 por 4."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q090",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Resolvendo a equação 3(x − 2) + 4 = 16, encontramos x igual a:",
+    "explicacao_acerto": "Correto! Aplicando a distributiva: 3x − 6 + 4 = 16 → 3x − 2 = 16 → 3x = 18 → x = 6.",
+    "explicacao_erro": "A resposta certa é 6. Desenvolva os parênteses: 3x − 6 + 4 = 16 → 3x = 18 → x = 6.",
+    "alternativas": [
+      "4",
+      "8",
+      "6",
+      "5"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Ao aplicar a distributiva, foi feito 3x − 2 em vez de 3x − 6.",
+      "B": "Os sinais de −6 e +4 foram somados como −10.",
+      "D": "3(5 − 2) + 4 = 13, e não 16."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q091",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Qual é a raiz da equação <span class=\"frac\"><span>x</span><span>3</span></span> + 5 = 9?",
+    "explicacao_acerto": "Correto! Subtraindo 5: <span class=\"frac\"><span>x</span><span>3</span></span> = 4 → x = 4 × 3 = 12.",
+    "explicacao_erro": "A resposta certa é 12. Passe o 5 subtraindo (<span class=\"frac\"><span>x</span><span>3</span></span> = 4) e multiplique por 3: x = 12.",
+    "alternativas": [
+      "42",
+      "27",
+      "4",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Foi somado 9 + 5 = 14 antes de multiplicar por 3.",
+      "B": "9 foi multiplicado por 3 sem subtrair o 5 antes.",
+      "C": "Foi subtraído 9 − 5 = 4, esquecendo de multiplicar por 3."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q092",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Determine o valor de x na equação 4(2x − 1) = 3(x + 2) + 5.",
+    "explicacao_acerto": "Correto! Desenvolvendo: 8x − 4 = 3x + 6 + 5 → 8x − 3x = 11 + 4 → 5x = 15 → x = 3.",
+    "explicacao_erro": "Aplique a distributiva: 8x − 4 = 3x + 11. Isolando x: 5x = 15 → x = 3.",
+    "resposta": "3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "1",
+        "motivo": "Errou os sinais ao transpor os termos constantes."
+      },
+      {
+        "resposta": "2,2",
+        "motivo": "Somou os termos em x (8x + 3x = 11x) em vez de subtrair."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q093",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "O número −3 é raiz da equação 2x + 10 = 4.",
+    "explicacao_acerto": "Correto! Substituindo x = −3: 2(−3) + 10 = −6 + 10 = 4, tornando a igualdade verdadeira.",
+    "explicacao_erro": "Substitua x por −3: 2 × (−3) + 10 = −6 + 10 = 4, portanto −3 é solução da equação.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q094",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "As equações 2x + 6 = 14 e 3x − 1 = 11 possuem exatamente a mesma solução.",
+    "explicacao_acerto": "Correto! Na primeira, 2x = 8 → x = 4; na segunda, 3x = 12 → x = 4. Ambas têm solução x = 4.",
+    "explicacao_erro": "Resolvendo cada uma: 2x = 14 − 6 = 8 → x = 4; e 3x = 11 + 1 = 12 → x = 4.",
+    "correta": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q095",
+    "habilidade": "9A1.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Qual é a solução da equação fracionária <span class=\"frac\"><span>x + 1</span><span>2</span></span> + <span class=\"frac\"><span>x − 2</span><span>3</span></span> = 4?",
+    "explicacao_acerto": "Correto! Multiplicando tudo pelo MMC(2, 3) = 6: 3(x + 1) + 2(x − 2) = 24 → 3x + 3 + 2x − 4 = 24 → 5x − 1 = 24 → 5x = 25 → x = 5.",
+    "explicacao_erro": "A resposta certa é 5. Multiplique a equação por 6: 3(x + 1) + 2(x − 2) = 24 → 5x − 1 = 24 → x = 5.",
+    "alternativas": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "O lado direito (4) não foi multiplicado pelo MMC 6.",
+      "C": "Erro de sinal ao desenvolver 3(x + 1) + 2(x − 2).",
+      "D": "Substituindo x = 7: 8/2 + 5/3 = 4 + 5/3 ≠ 4."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q096",
+    "habilidade": "9A1.1",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Determine o valor de x na equação <span class=\"frac\"><span>2x − 1</span><span>3</span></span> − <span class=\"frac\"><span>x + 2</span><span>4</span></span> = 2.",
+    "explicacao_acerto": "Correto! Multiplicando por 12: 4(2x − 1) − 3(x + 2) = 24 → 8x − 4 − 3x − 6 = 24 → 5x − 10 = 24 → 5x = 34 → x = 6,8.",
+    "explicacao_erro": "Multiplique por 12: 4(2x − 1) − 3(x + 2) = 24 → 8x − 4 − 3x − 6 = 24 → 5x = 34 → x = 6,8.",
+    "resposta": "6,8",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "4,4",
+        "motivo": "Esqueceu de distribuir o sinal negativo para o +2 no numerador −(x + 2)."
+      },
+      {
+        "resposta": "2",
+        "motivo": "Não multiplicou o 2 do segundo membro pelo MMC 12."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
+  },
+  {
+    "id": "9A1.1_q097",
+    "habilidade": "9A1.1",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "A equação 2(x + 3) = 2x + 5 possui infinitas soluções reais.",
+    "explicacao_acerto": "Correto, é falso! Desenvolvendo, temos 2x + 6 = 2x + 5 → 6 = 5, uma igualdade impossível (nenhuma solução).",
+    "explicacao_erro": "É falso. Ao simplificar 2x + 6 = 2x + 5, chegamos a 6 = 5, o que mostra que a equação é impossível (não tem solução).",
+    "correta": false,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    }
   }
 ]

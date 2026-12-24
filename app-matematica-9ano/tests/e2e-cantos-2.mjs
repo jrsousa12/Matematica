@@ -29,8 +29,10 @@ await X.page.click('a[data-jogo=pistas]');
 await X.page.waitForSelector('[data-pista]');
 const rotulos = (await X.page.locator('[data-opcao]').allTextContents()).map((x) => x.trim()).sort().join('|');
 const item = pistas.find((i) => [...i.opcoes].sort().join('|') === rotulos);
+// A certa é a opção 0. Texto EXATO: com "contém" o item 9N1.3 (7, −7, 24,5, √7) não deixava nenhum botão errado (falhava 1 em ~14).
+const certaExata = new RegExp(`^\\s*${item.opcoes[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`);
 for (let t = 0; t < 3 && !(await X.page.locator('#jogo-proximo').count()); t++) {
-  await X.page.locator('[data-opcao]:not([disabled])', { hasNotText: item.opcoes[0] }).first().click();
+  await X.page.locator('[data-opcao]:not([disabled])', { hasNotText: certaExata }).first().click();
 }
 await X.page.waitForSelector('#jogo-proximo');
 ok(/Com as 3 pistas, a resposta era/.test(await X.page.textContent('#jogo-correcao')), '"Qual é?": errou as 3 pistas, mostra a resposta');
@@ -67,11 +69,13 @@ await page.evaluate(() => { window.__falhaBanco = false; });
 await page.click('.modal [data-acao=fechar]');
 await B.cadastrar('Aluno iPhone');
 
-// início: sem ler a dispensa, o cartão de instalar aparece, com a ajuda do iPhone
+// início: sem ler a dispensa, o story de instalar aparece, com a ajuda do iPhone
 await B.abrir('#/home');
-await page.waitForSelector('.grade-home');
-ok(await page.locator('.grade-home [data-instalar]').count() === 1, 'dispensa ilegível: o cartão de instalar aparece');
-ok((await page.textContent('[data-instalar]')).includes('Adicionar à Tela de Início'), 'iPhone: mostra o caminho pelo Safari');
+await page.waitForSelector('.inicio-trilha');
+ok(await page.locator('.stories [data-story="instalar"]').count() === 1, 'dispensa ilegível: o story de instalar aparece');
+await page.click('[data-story="instalar"]'); await page.keyboard.press('ArrowRight');
+ok((await page.textContent('.sv__corpo')).includes('Adicionar à Tela de Início'), 'iPhone: mostra o caminho pelo Safari');
+await page.keyboard.press('Escape');
 
 // Configurações: navegador sem voz; notificação ligada, mas sem consulta de permissão
 await page.evaluate(() => localStorage.setItem('mat9_notificacao', 'sim'));
@@ -88,17 +92,17 @@ await B.abrir('#/licao/nao-existe');
 await page.waitForSelector('text=Lição em breve');
 ok(true, 'lição que não existe: "Lição em breve"');
 
-// jogos: aberto direto pelo endereço, "Voltar" leva à Início; "Qual é?" sem nada liberado
+// jogos: aberto direto pelo endereço, a seta do topo leva a Praticar; "Qual é?" sem nada liberado
 const [direto] = await Promise.all([B.ctx.waitForEvent('page'), // aba nova, com o endereço como 1º item do histórico
   page.evaluate((u) => { window.open(u, '_blank'); }, URL_APP + 'index.html#/jogos')]);
-await direto.waitForSelector('#jogos-voltar');
-await direto.click('#jogos-voltar');
-await direto.waitForFunction(() => location.hash === '#/home');
-ok(true, 'jogos aberto direto: "Voltar" vai para a Início');
+await direto.waitForSelector('#topo-voltar:visible');
+await direto.click('#topo-voltar');
+await direto.waitForFunction(() => location.hash === '#/praticar');
+ok(true, 'jogos aberto direto: a seta vai para Praticar');
 await direto.click('a[href="#/jogos"]').catch(() => direto.evaluate(() => { location.hash = '#/jogos'; }));
 await direto.waitForSelector('a[data-jogo=pistas]');
 await direto.click('a[data-jogo=pistas]');
-await direto.waitForSelector('text=ainda não há nada liberado');
+await direto.waitForSelector('text=Este jogo abre em breve');
 ok(true, '"Qual é?" sem habilidade liberada avisa');
 
 const esperados = /Failed to load resource|ERR_FAILED|cheio|QuotaExceeded/;

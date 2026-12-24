@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+  <linearGradient id="tg-shell" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#e0ab78"/>
+    <stop offset="55%" stop-color="#c98b55"/>
+    <stop offset="100%" stop-color="#a46939"/>
+  </linearGradient>
+  <linearGradient id="tg-face" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f4cca2"/>
+    <stop offset="70%" stop-color="#e2ad78"/>
+    <stop offset="100%" stop-color="#c68d56"/>
+  </linearGradient>
+  <linearGradient id="tg-cyan" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#7be1fb"/>
+    <stop offset="38%" stop-color="#1fb8e8"/>
+    <stop offset="100%" stop-color="#1187b0"/>
+  </linearGradient>
+</defs>
+<g id="sombra"><ellipse cx="100" cy="190" rx="60" ry="5.5" fill="#3a220f" fill-opacity="0.2"/></g>
+  <g id="cauda">
+    <path d="M47 174 C33 175 26 164 33 157 C40 151 49 160 56 167 Z" fill="url(#tg-shell)" stroke="#3a220f" stroke-width="2.5"/>
+    <path d="M39 160 L44 170" stroke="#8a5530" stroke-width="3.8"/>
+  </g>
+  <g id="pata-tras">
+    <path d="M62 182 C62 176 80 176 82 183 C83 188 76 190 70 190 C64 190 62 187 62 182 Z" fill="#c68d56" stroke="#3a220f" stroke-width="2.5"/>
+  </g>
+  <g id="corpo">
+    <path d="M45 168 C45 123 128 117 141 159 C144 173 134 187 116 188 L62 188 C49 188 45 178 45 168 Z" fill="url(#tg-shell)" stroke="#3a220f" stroke-width="2.5"/>
+    <path d="M56 141 C78 134 106 135 126 145 L120 156 C100 148 74 148 49 154 Z" fill="#8a5530" stroke="#3a220f" stroke-width="2.5"/>
+    <path d="M58 142.5 C78 136 105 137 123 146" stroke="#a66c41" stroke-width="1.6" fill="none"/>
+    <path d="M46 165 C75 158 106 159 128 168 L124 179 C101 172 72 171 46 177 Z" fill="#8a5530" stroke="#3a220f" stroke-width="2.5"/>
+    <path d="M49 166.5 C75 160 104 161 125 169" stroke="#a66c41" stroke-width="1.6" fill="none"/>
+    <path d="M63 140 C79 131 101 130 118 136" stroke="#e0ab78" stroke-width="3.2" stroke-opacity="0.8" fill="none"/>
+  </g>
+  <g id="pata-frente">
+    <path d="M98 177 C104 172 121 175 128 182 C131 186.5 126 190 118 190 L102 188 C97 186.5 95 181 98 177 Z" fill="url(#tg-face)" stroke="#3a220f" stroke-width="2.5"/>
+    <path d="M119 189.5 Q120 186.5 119 184.5 M123.5 189 Q124.2 186 123 184.2 M127.2 187.5 Q127.5 185 126.2 183.5" stroke="#3a220f" stroke-width="1.5" fill="none"/>
+  </g>
+  <g id="lenco">
+    <path d="M111 144 C122 142 134 146 138 154 L133 165 C123 160 114 156 104 153 Z" fill="url(#tg-cyan)" stroke="#3a220f" stroke-width="2.5"/>
+    <path d="M110 150 C102 155 96 161 93 168 C91 172 96 175 100 172 C104 167 108 161 113 155 Z" fill="#1187b0" stroke="#3a220f" stroke-width="2.1"/>
+    <path d="M114 147 C122 146 129 149 133 154" stroke="#7be1fb" stroke-width="1.3" stroke-opacity="0.8" fill="none"/>
+    <circle cx="111" cy="150" r="3.6" fill="#1fb8e8" stroke="#3a220f" stroke-width="1.9"/>
+  </g>
+  <g id="cabeca">
+    <ellipse cx="122" cy="144" rx="6" ry="8.5" transform="rotate(-18 122 144)" fill="#c98b55" stroke="#3a220f" stroke-width="2.5"/>
+    <ellipse cx="122.4" cy="144.8" rx="3" ry="4.8" transform="rotate(-18 122.4 144.8)" fill="#e2ad78"/>
+    <path d="M114 158 C116 144 136 140 148 149 L161 160 C166 164 162 174 153 175 L130 176 C119 176 112 168 114 158 Z" fill="url(#tg-face)" stroke="#3a220f" stroke-width="2.5"/>
+    <ellipse cx="158.5" cy="165.5" rx="4.5" ry="3.7" fill="#9c463d" stroke="#3a220f" stroke-width="1.5"/>
+    <circle cx="157.2" cy="164.2" r="1" fill="#fff" fill-opacity="0.6"/>
+    <ellipse cx="137" cy="168.5" rx="3.8" ry="2" fill="#ff7a6b" fill-opacity="0.3"/>
+  </g>
+  <g id="olho"><path d="M132 159 Q138 164.5 144 159" stroke="#3a220f" stroke-width="2.5" fill="none"/></g>
+  <g id="sobrancelha"><path d="M132 152 Q137 150 143 152" stroke="#3a220f" stroke-width="2" fill="none"/></g>
+  <g id="boca"><path d="M142 170.5 Q146 173 150 170.5" stroke="#3a220f" stroke-width="1.9" fill="none"/></g>
+  <g id="acessorio"/>
+</svg>

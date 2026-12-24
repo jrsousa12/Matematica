@@ -1,0 +1,44 @@
+[
+  {
+    "codigo": "9G1.10-L4-01",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "D",
+    "imagem": true
+  },
+  {
+    "codigo": "9G1.10-L4-02",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9G1.10-L4-03",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "correta": "A",
+    "imagem": true
+  },
+  {
+    "codigo": "9G1.10-L4-04",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "correta": null,
+    "imagem": false
+  },
+  {
+    "codigo": "9G1.10-L4-05",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "correta": "B",
+    "imagem": true
+  },
+  {
+    "codigo": "9G1.10-L4-06",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "correta": "C",
+    "imagem": false
+  }
+]

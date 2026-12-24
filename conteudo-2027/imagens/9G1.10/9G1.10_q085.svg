@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Duas retas paralelas r e s cortadas por uma transversal, mostrando ângulos colaterais internos de 125 graus e y">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="45" y1="100" x2="355" y2="100" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="45" y1="200" x2="355" y2="200" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="125" y1="260" x2="275" y2="40" stroke="#2a52be" stroke-width="3"/>
+  <text x="362" y="105" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">r</text>
+  <text x="362" y="205" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">s</text>
+  <text x="242" y="128" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">125°</text>
+  <text x="194" y="188" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2a52be">y</text>
+</svg>

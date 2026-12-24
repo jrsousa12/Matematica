@@ -25,6 +25,22 @@
   --cor-errado-vivo: #d93a4e;
   --cor-sobre-certo: #ffffff;
   --peso-titulo: 800;
+  /* Baú das missões (P5d): madeira, metal e luz, iguais em todo visual e tema (a tela do baú é sempre um céu à noite) */
+  --bau-madeira: #b8642a; --bau-madeira-clara: #d07a38; --bau-madeira-escura: #7a3b12;
+  --bau-metal: #ffd23f; --bau-luz: #ffe45c; --bau-contorno: #0a0e33;
+  --bau-ceu-1: #0b1240; --bau-ceu-2: #341470; --bau-texto: #ffffff; --bau-texto-suave: #c9d2ff;
+  --selo-brilho: #ffffffd9; --selo-estrela: #ffffff; --selo-raio: #ffd23f70; --selo-aura-azul: #7cc4ffb0; --selo-aura-lilas: #b98cffb8;
+  --selo-silhueta: brightness(0);
+  /* Fundos dos stories da Início, com contraste 4,5 com texto branco (iguais no claro e no escuro: o visor é sempre uma tela cheia colorida) */
+  --story-vermelho-1: #c81e53; --story-vermelho-2: #7a1030; --story-vermelho-3: #2a0a20;
+  --story-laranja-1: #c2410c; --story-laranja-2: #b3123f; --story-laranja-3: #6a1b9a;
+  --story-azul-1: #1769c9; --story-azul-2: #2f4bc4; --story-azul-3: #2a1f78;
+  --story-verde-1: #27801a; --story-verde-2: #1f6b2a; --story-verde-3: #0f4a3a;
+  --story-roxo-1: #8a2be2; --story-roxo-2: #5b2bd6; --story-roxo-3: #2a1f78;
+  --story-anel: conic-gradient(#ffc800, #ff7a00, #ff3d9a, #a64dff, #ffc800);
+  --story-anel-acao: conic-gradient(#ff4b4b, #ff8a4b, #ff4b4b);
+  --story-anel-visto: #5a5a8a;
+  --story-sobre: #ffffff;
 
   --cor-sucesso: #1e7a46;
   --cor-sucesso-suave: #dff3e7;
@@ -51,6 +67,10 @@
   --esp-4: 16px;
   --esp-5: 24px;
   --esp-6: 32px;
+
+  --imagem-fundo: #ffffff; /* o desenho do Gemini é feito para fundo branco, em qualquer tema */
+  --imagem-borda: #c9d2ea;
+  --imagem-pano: rgba(8, 14, 36, 0.86);
 
   --raio: 20px;
   --raio-sm: 12px;

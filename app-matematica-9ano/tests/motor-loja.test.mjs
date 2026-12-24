@@ -62,12 +62,14 @@ test('símbolos do perfil: 3 de graça, os outros se compram; só usa o que tem'
   assert.ok(!ITENS.some((i) => i.tipo === 'avatar'));
 });
 
-test('dicas grátis: 2 por dia, uma vez por dia, acumulam até o limite, grátis gastam primeiro', () => {
+test('dicas grátis: 1 por dia, uma vez por dia, acumulam até 3, grátis gastam primeiro', () => {
+  assert.equal(LIMITE_DICAS_GRATIS, 3);
   let l = creditarGratis(lojaVazia(), '2027-02-15');
-  assert.equal(l.dicas_gratis, 2);
-  assert.equal(creditarGratis(l, '2027-02-15').dicas_gratis, 2);
+  assert.equal(l.dicas_gratis, 1);
+  assert.equal(creditarGratis(l, '2027-02-15').dicas_gratis, 1);
   l = creditarGratis(l, '2027-02-16');
-  assert.equal(l.dicas_gratis, 4);
+  assert.equal(l.dicas_gratis, 2);
+  assert.equal(creditarGratis({ ...l, dicas_gratis: 6 }, '2027-02-17').dicas_gratis, 3, 'quem tinha 6 (regra antiga) fica com 3');
   for (let d = 17; d < 25; d++) l = creditarGratis(l, `2027-02-${d}`);
   assert.equal(l.dicas_gratis, LIMITE_DICAS_GRATIS);
   const g = gastarDica({ ...l, dicas: 3 });

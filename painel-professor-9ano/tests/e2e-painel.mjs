@@ -109,6 +109,8 @@ try {
   const exportaram = turma.filter((s) => s.export_log.ultima_exportacao.slice(0, 10) >= '2026-03-15').length;
   const taxa = `${Math.round((exportaram / turma.length) * 100)}%`;
   confere('card Exportação da semana bate', cards[4] === taxa, `${cards[4]} esperado ${taxa}`);
+  const com7 = turma.filter((s) => s.badges.some((b) => ['streak_7', 'streak_14', 'streak_30', 'streak_60'].includes(b.id))).length;
+  confere('quadro Medalhas da turma: 4 colunas e contagem de Constância 7+ bate', (await page.$$('[data-medalha]')).length === 4 && (await page.textContent('[data-medalha="constancia7"]')) === String(com7), String(com7));
   confere('card Visual da turma: arquivos antigos ficam como não informado', cards[5] === '-' && /não informado \d+/.test(await page.textContent('#cards')), cards[5]);
   confere('card Pista de chute aparece com número e explicação', /Pista de chute\s*\d+/.test(await page.textContent('#cards')));
   confere('tabela tem 1 linha por aluno', (await page.$$('#tabela tbody tr')).length === turma.length);
@@ -135,7 +137,7 @@ try {
   await page.click('#tabela tbody tr:first-child .link-aluno');
   await page.waitForSelector('#modal-aluno[open]');
   confere('modal abre com nome e RA do aluno', /Código 9000/.test(await page.textContent('#modal-aluno')));
-  confere('modal mostra domínio por habilidade e 12 badges', (await page.$$('#modal-aluno .lista-blocos li')).length >= 1 && (await page.$$('#modal-aluno .badges .pilula')).length === 12);
+  confere('modal mostra domínio por habilidade e 15 badges', (await page.$$('#modal-aluno .lista-blocos li')).length >= 1 && (await page.$$('#modal-aluno .badges .pilula')).length === 15);
   confere('modal avisa que o arquivo veio do app antigo', /convertido/.test(await page.textContent('#modal-aluno')));
   confere('modal mostra o visual do app (não informado no arquivo antigo)', /Visual do app\s*Não informado/.test(await page.textContent('#modal-aluno')));
   confere('modal mostra as respostas muito rápidas', /Respostas muito rápidas \(até 4 s\)\s*\d+, das quais \d+ erradas/.test(await page.textContent('#modal-aluno')));
@@ -242,6 +244,40 @@ try {
   confere('projetor: Anterior volta', /Questão 1 de/.test(await topo()));
   await page.click('[data-p="fechar"]');
   confere('projetor: Fechar volta à aba', (await page.$$('.projetor-tela')).length === 0);
+
+  // ---- Imagem da questão (Fase 6, 6.1e): uma cópia do conteúdo em que toda questão tem imagem, sem service worker (para o roteamento enxergar).
+  const SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 12"><rect width="20" height="12" fill="#fff"/><circle cx="10" cy="6" r="4" fill="#2552e0"/></svg>';
+  const ctxImg = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+  const pg = await ctxImg.newPage();
+  const errosImg = [];
+  pg.on('pageerror', (e) => errosImg.push(e.message));
+  await pg.route('**/imagens/2027/**', (r) => r.fulfill({ status: 200, contentType: 'image/svg+xml', body: SVG }));
+  await pg.route('**/js/data/2027/bimestre-*.json', async (r) => {
+    const j = await (await r.fetch()).json();
+    j.questoes.forEach((q) => { q.imagem = { arquivo: `${q.id}.svg`, descricao: `Desenho da questão ${q.id}.`, fonte: 'gemini' }; });
+    await r.fulfill({ json: j });
+  });
+  await pg.goto('http://localhost:8081/#/questoes');
+  await pg.waitForSelector('.questao-professor .questao-imagem img');
+  const srcImg = await pg.getAttribute('.questao-professor .questao-imagem img', 'src');
+  confere('aba Questões mostra a imagem da questão, pelo endereço publicado', /^imagens\/2027\/9[A-Z]\d\.\d+\/[\w.]+\.svg$/.test(srcImg), srcImg);
+  confere('a descrição da imagem aparece embaixo', /^Imagem: Desenho da questão /.test(await pg.textContent('.questao-professor .questao-imagem figcaption')));
+  confere('a imagem carregou', await pg.$eval('.questao-professor .questao-imagem img', (i) => i.complete && i.naturalWidth > 0));
+  await pg.click('#q-projetor');
+  await pg.waitForSelector('.projetor-tela .questao-imagem img');
+  confere('modo projetor também mostra a imagem', (await pg.$$('.projetor-tela .questao-imagem img')).length === 1);
+  await pg.click('[data-p="fechar"]');
+  await pg.goto('http://localhost:8081/#/simulados');
+  await pg.waitForSelector('#form-simulado');
+  await pg.fill('#form-simulado [name=nome]', 'Prova com imagem');
+  await pg.selectOption('#form-simulado [name=quantidade]', '10');
+  await pg.click('#form-simulado button[type=submit]');
+  await pg.waitForSelector('#lista-prova .questao-prova');
+  const nProva = (await pg.$$('#lista-prova .questao-prova')).length;
+  const nImg = (await pg.$$('#lista-prova .questao-prova .questao-imagem img')).length;
+  confere('a prova impressa leva a imagem de cada questão', nProva > 0 && nImg === nProva, `${nImg} imagens em ${nProva} questões`);
+  confere('sem erros nesta parte', errosImg.length === 0, errosImg.join(' | '));
+  await ctxImg.close();
 
   if (process.env.CAPTURA) await page.screenshot({ path: process.env.CAPTURA });
 

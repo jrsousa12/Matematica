@@ -24,6 +24,7 @@ code { font-size: 0.95em; padding: 0 3px; border-radius: 3px; background: var(--
 .frac > span:first-child { border-bottom: 1px solid currentColor; padding: 0 2px; }
 
 @media print {
+  .questao-prova .questao-imagem img { max-width: 9cm; max-height: 6cm; border: 0; }
   .topo, .nao-imprimir { display: none !important; }
   main { padding: 0; }
   .area-prova { border: 0; box-shadow: none; }

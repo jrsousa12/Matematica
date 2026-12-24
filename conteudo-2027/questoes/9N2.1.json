@@ -1827,7 +1827,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Um terreno quadrado tem área igual a 81 m<sup>2</sup>. Quanto mede cada lado desse terreno?",
+    "enunciado": "A figura mostra um terreno quadrado de área igual a 81 m<sup>2</sup>. Quanto mede cada lado desse terreno?",
     "explicacao_acerto": "Correto! Como 9 × 9 = 81, a raiz quadrada de 81 é 9, logo cada lado mede 9 m.",
     "explicacao_erro": "A resposta certa é 9 m. A área do quadrado é lado × lado, e 9 × 9 = 81.",
     "alternativas": [
@@ -1847,6 +1847,18 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 9,
+        "altura": 9,
+        "rotuloBase": "?",
+        "rotuloAltura": "?"
+      },
+      "descricao": "Quadrado que representa o terreno, com o lado desconhecido marcado com \"?\" nos dois lados."
     }
   },
   {
@@ -1883,7 +1895,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Um caderno custa R$ 14,50 e um estojo custa R$ 9,80. Quanto custam os dois itens juntos? Escreva a resposta na forma decimal.",
+    "enunciado": "A tabela mostra o preço de um caderno e de um estojo. Quanto custam os dois itens juntos? Escreva a resposta na forma decimal.",
     "explicacao_acerto": "Correto! Somando 14,50 + 9,80, obtemos 24,30 (ou 24,3).",
     "explicacao_erro": "Some os dois valores alinhando as vírgulas: 14,50 + 9,80 = 24,30.",
     "conta": "1450/100 + 980/100",
@@ -1904,6 +1916,29 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Preços",
+        "cabecalho": [
+          "Item",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Caderno",
+            "R$ 14,50"
+          ],
+          [
+            "Estojo",
+            "R$ 9,80"
+          ]
+        ]
+      },
+      "descricao": "Tabela de preços: caderno, R$ 14,50; estojo, R$ 9,80."
     }
   },
   {
@@ -2084,7 +2119,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Um reservatório tinha 120 litros de água. Foram usados 35% dessa água para lavar o pátio. Quantos litros restaram no reservatório? Escreva a resposta na forma decimal.",
+    "enunciado": "A tabela mostra a água de um reservatório e a parte dela usada para lavar o pátio. Quantos litros restaram no reservatório? Escreva a resposta na forma decimal.",
     "explicacao_acerto": "Correto! 35% de 120 é 42 litros gastos, então restaram 120 − 42 = 78 litros.",
     "explicacao_erro": "Calcule 35% de 120: 0,35 × 120 = 42 litros usados. Subtraia do total: 120 − 42 = 78 litros.",
     "conta": "120 - (35/100) × 120",
@@ -2105,6 +2140,25 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Reservatório",
+        "cabecalho": [
+          "Água no reservatório",
+          "Usada no pátio"
+        ],
+        "linhas": [
+          [
+            "120 litros",
+            "35%"
+          ]
+        ]
+      },
+      "descricao": "Tabela do reservatório: 120 litros de água, dos quais 35% foram usados no pátio."
     }
   },
   {
@@ -2176,7 +2230,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Em um experimento, uma amostra tem 2 × 10<sup>5</sup> bactérias e outra tem 3 × 10<sup>4</sup> bactérias. Qual é o total de bactérias nas duas amostras juntas?",
+    "enunciado": "A tabela mostra o número de bactérias de duas amostras de um experimento. Qual é o total de bactérias nas duas amostras juntas?",
     "explicacao_acerto": "Correto! 2 × 10<sup>5</sup> = 200.000 e 3 × 10<sup>4</sup> = 30.000, somando 230.000 = 2,3 × 10<sup>5</sup>.",
     "explicacao_erro": "A resposta certa é 2,3 × 10<sup>5</sup>. Transforme para o mesmo expoente: 2 × 10<sup>5</sup> + 0,3 × 10<sup>5</sup> = 2,3 × 10<sup>5</sup>.",
     "alternativas": [
@@ -2196,6 +2250,29 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Experimento",
+        "cabecalho": [
+          "Amostra",
+          "Bactérias"
+        ],
+        "linhas": [
+          [
+            "A",
+            "2 × 10⁵"
+          ],
+          [
+            "B",
+            "3 × 10⁴"
+          ]
+        ]
+      },
+      "descricao": "Tabela do experimento: amostra A, 2 × 10 elevado a 5 bactérias; amostra B, 3 × 10 elevado a 4 bactérias."
     }
   },
   {

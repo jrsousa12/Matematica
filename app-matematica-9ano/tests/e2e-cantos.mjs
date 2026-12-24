@@ -3,7 +3,7 @@
 // As falhas são ligadas por window.__falha (blob, share, clip, banco e leitura de uma tabela), montado antes de o app abrir.
 // Uso: servidor na porta 8080 e  node tests/e2e-cantos.mjs   (parte 2: e2e-cantos-2.mjs)
 import { readFileSync } from 'node:fs';
-import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+import { chromium, conferidor, novaPessoa, acionarStory } from './auxiliar-e2e.mjs';
 
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
@@ -46,12 +46,12 @@ await P.cadastrar('Aluno Cantos');
 
 // desafio aberto: a tela inicial oferece "Continuar desafio"
 await P.abrir('#/home');
-await page.click('[data-acao=desafio]');
+await acionarStory(page, 'desafio');
 await page.waitForSelector('[data-formato]');
 await P.abrir('#/home');
-await page.waitForSelector('[data-acao=continuar]');
-ok((await page.textContent('body')).includes('Você tem um desafio aberto.'), 'desafio aberto aparece na tela inicial');
-await page.click('[data-acao=continuar]');
+await page.click('[data-story="desafio"]');
+ok((await page.textContent('.sv__corpo')).includes('Você tem um desafio aberto.'), 'desafio aberto aparece na tela inicial');
+await page.click('.sv__cta:visible');
 await page.waitForSelector('[data-formato]');
 ok(true, '"Continuar desafio" volta para a questão');
 await P.responderSessao((i) => i > 0); // uma errada: vai para o caderno de erros
@@ -161,19 +161,24 @@ await page.click('.modal [data-acao="fechar"]');
 await P.gravar('sessoes', [{ id: 'missao-feita', tipo: 'missao', data: '2027-03-03T09:00:00', itens: [] }]); // missão de hoje feita: libera o mini
 await P.abrir('#/home');
 await page.waitForSelector('[data-acao=missao]');
+const Q = await P.ctx.newPage(); // segunda aba já aberta em Praticar > Simulado, antes de apagar as questões
+await Q.goto(page.url().split('#')[0] + '#/praticar/simulado');
+await Q.waitForSelector('[data-simulado="mini"]');
 await page.evaluate(() => new Promise((res) => { const q = indexedDB.open('app_matematica_9ano');
   q.onsuccess = () => { const t = q.result.transaction('questoes_hab', 'readwrite'); t.objectStore('questoes_hab').clear(); t.oncomplete = res; }; }));
 await page.click('[data-acao=missao]');
 ok(await aviso('Não há questões disponíveis agora.'), 'missão sem questões avisa');
-if (await page.locator('[data-simulado="mini"]').count()) {
-  await page.waitForSelector('.aviso-toast', { state: 'detached' }); // o aviso da missão sai antes
-  await page.click('[data-simulado="mini"]');
-  ok(await aviso('Não há questões disponíveis agora.'), 'mini-simulado sem questões avisa');
-  ok(!(await page.locator('[data-simulado="mini"]').isDisabled()), 'mini-simulado sem questões: o botão volta a funcionar');
-} else ok(false, 'o mini-simulado da semana deveria aparecer');
+ok(await page.locator('[data-story="mini"]').count() === 1, 'o story do mini-simulado da semana aparece');
+await Q.click('[data-simulado="mini"]');
+await Q.waitForSelector('.aviso-toast:has-text("Não há questões disponíveis agora.")');
+ok(!(await Q.locator('[data-simulado="mini"]').isDisabled()), 'Praticar, simulado: o mini sem questões avisa e o botão volta a funcionar');
+await Q.close();
+await page.waitForSelector('.aviso-toast', { state: 'detached' }); // o aviso da missão sai antes
+await acionarStory(page, 'mini');
+ok(await aviso('Não há questões disponíveis agora.'), 'mini-simulado sem questões avisa');
 await P.abrir('#/home');
-await page.waitForSelector('.lousa__missao');
-ok((await page.textContent('.lousa__missao')).includes('Questões em breve'), 'sem questões: "Questões em breve"');
+await page.waitForSelector('.trilha-momento');
+ok((await page.textContent('.trilha-momento')).includes('Questões em breve'), 'sem questões: "Questões em breve"');
 
 // banco que não deixa ler o progresso: a tela não abre e aparece "Algo deu errado"
 const errosAntes = P.erros.length;

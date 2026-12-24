@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Croqui de ruas: Rua A e Rua B paralelas, Rua C perpendicular a ambas e Av. D diagonal cruzando Rua A e Rua B">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="40" y1="90" x2="360" y2="90" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="40" y1="200" x2="360" y2="200" stroke="#1a1f36" stroke-width="3"/>
+  <line x1="130" y1="40" x2="130" y2="255" stroke="#2a52be" stroke-width="3"/>
+  <polyline points="130,110 150,110 150,90" fill="none" stroke="#1a1f36" stroke-width="2"/>
+  <polyline points="130,220 150,220 150,200" fill="none" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="200" y1="255" x2="325" y2="40" stroke="#c2410c" stroke-width="3" stroke-dasharray="7,4"/>
+  <text x="50" y="80" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">Rua A</text>
+  <text x="50" y="190" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">Rua B</text>
+  <text x="120" y="55" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2a52be">Rua C</text>
+  <text x="315" y="52" text-anchor="end" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c2410c">Av. D</text>
+</svg>

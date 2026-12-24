@@ -12,6 +12,9 @@ import * as gami from './gamification.js';
 import { normalizarLoja, gastar } from './loja.js';
 import { novoRecorde } from './relampago.js';
 import { avaliarChefao } from './chefao.js';
+import { contarMissao } from '../db/missoes-repo.js';
+import { contarRodada } from './selos.js';
+import { fecharTentativa } from './sessao-desafio.js';
 
 // Proteções da sequência compradas na Loja (V6.7): gasta as usadas e registra o evento.
 async function gastarProtecoes(loja, usadas) {
@@ -31,7 +34,7 @@ export async function rotinaDiaria() {
   const estado = await hab.carregarEstado();
   const freezeAtivo = await repo.obterConfig('freeze_automatico');
   const loja = normalizarLoja(await repo.obterConfig('loja'));
-  const av = avaliarDiasPerdidos(estado.progresso, dia, freezeAtivo, loja.protecoes);
+  const av = avaliarDiasPerdidos(estado.progresso, dia, freezeAtivo, loja.protecoes, estado.calendario?.pausas);
   await gastarProtecoes(loja, av.protecoesUsadas);
   if (av.freezesConsumidos) await repo.registrarEvento('freeze_consumido', { dias: av.freezesConsumidos });
   if (av.quebrou) await repo.registrarEvento('streak_quebrado', { data: dia });
@@ -56,6 +59,7 @@ export async function concluirSessao(sessao) {
   const missao = sessao.tipo === 'missao' && total > 0;
   const diag = sessao.tipo === 'diagnostica';
   const simulado = ['mini_simulado', 'simulado_codigo'].includes(sessao.tipo) && total > 0;
+  const ehDesafioBim = sessao.tipo === 'desafio_bimestre' && total > 0; // P6d: sem XP e sem moedas
   let xpExtra = 0;
   let moedasExtra = 0;
   let primeiraDoDia = false;
@@ -65,7 +69,7 @@ export async function concluirSessao(sessao) {
 
   if (missao) {
     const loja = normalizarLoja(await repo.obterConfig('loja'));
-    const r = registrarMissao(progresso, dia, await repo.obterConfig('freeze_automatico'), loja.protecoes);
+    const r = registrarMissao(progresso, dia, await repo.obterConfig('freeze_automatico'), loja.protecoes, estado.calendario?.pausas);
     await gastarProtecoes(loja, r.protecoesUsadas);
     progresso = r.progresso;
     primeiraDoDia = r.primeiraDoDia;
@@ -84,6 +88,7 @@ export async function concluirSessao(sessao) {
     moedasExtra += gami.MOEDAS.diagnostica;
   }
   if (simulado) { xpExtra += gami.XP.simulado; moedasExtra += gami.MOEDAS.simulado; } // não vale o streak
+  if (sessao.tipo === 'ferias' && total > 0) xpExtra += gami.XP.missao * 2; // férias: não vale a sequência
   let chefao = null;
   if (sessao.tipo === 'chefao' && total > 0) {
     const av = avaliarChefao(acertos, total);
@@ -103,7 +108,14 @@ export async function concluirSessao(sessao) {
     if (novo) config.recorde_relampago = { acertos, data: dia };
     relampago = { acertos, recorde: novo ? acertos : (recorde?.acertos ?? 0), novoRecorde: novo };
   }
-  const novas = await badgesNovas({ progresso, missaoConcluida: missao, acertosSessao: acertos, totalSessao: total, dominio: dominios });
+  const rodada = contarRodada(await repo.obterConfig('selos'), sessao, dia, estado.adaptada); // selos por área (24/12/2026)
+  if (rodada.selos) config.selos = rodada.selos;
+  const superacao = (diag || simulado || ehDesafioBim) ? null : {
+    viradas: gami.viradasDaSessao(estado.respostas, sessao.id),
+    cadernoVazio: !estado.fila.some((f) => f.tipo_item === 'questao'),
+    errosJaFeitos: gami.questoesJaErradas(estado.respostas)
+  };
+  const novas = await badgesNovas({ progresso, missaoConcluida: missao, acertosSessao: acertos, totalSessao: total, dominio: dominios, superacao });
   const meta = await hab.obterMetaConteudo();
   const xpTotal = sessao.xp_ganho + xpExtra;
   const registro = {
@@ -117,6 +129,9 @@ export async function concluirSessao(sessao) {
     dominios: diagnostica ? diagnostica.map((x) => x.dominio) : [], config
   });
   await repo.registrarEvento('sessao_concluida', { id: sessao.id, tipo: sessao.tipo, acertos, total });
+  if (missao) await contarMissao({ tipo: 'missao' }); // missões do dia (P5b)
+  if (sessao.relampago && total > 0) await contarMissao({ tipo: 'relampago' });
+  const desafio = ehDesafioBim ? await fecharTentativa(sessao, acertos, total) : null;
 
   const resumo = {
     tipo: sessao.tipo, acertos, total, xp: xpTotal, moedas: sessao.moedas_ganhas + moedasExtra,
@@ -127,11 +142,13 @@ export async function concluirSessao(sessao) {
       ({ habilidade, acertos: a, total: t, inicio: dominio.inicio })) : null,
     refazer: !!sessao.refazer,
     relampago,
-    erradas: ['missao', 'treino', 'desafio'].includes(sessao.tipo)
+    erradas: ['missao', 'treino', 'desafio', 'ferias'].includes(sessao.tipo)
       ? sessao.itens.filter((i) => !i.correta).map((i) => ({ questao_id: i.questao_id, habilidade: i.habilidade, nivel: i.nivel })) : [],
     codigo: sessao.codigo ?? null,
-    simulado: simulado ? resumoSimulado(sessao.itens) : null,
-    chefao
+    simulado: simulado || ehDesafioBim ? resumoSimulado(sessao.itens) : null,
+    chefao,
+    selos: rodada.novos,
+    desafio
   };
   await repo.definirConfig('ultimo_resultado', resumo);
   return resumo;

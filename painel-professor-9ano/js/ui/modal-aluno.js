@@ -4,6 +4,8 @@ import { montarDetalhe } from '../analytics/detalhe-aluno.js';
 import { corSituacao } from '../analytics/risk-detector.js';
 import { SITUACOES } from '../analytics/habilidades.js';
 import { formatarDataHoraBr, formatarDiaBr } from '../util/datas.js';
+import { htmlTrilhaAdaptada, mostrarCodigoTrilha } from './trilha-adaptada.js';
+import { htmlSenhaAluno, mostrarCodigoSenha } from './senha-esquecida.js';
 import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
 
 const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
@@ -47,10 +49,21 @@ function htmlDetalhe(d) {
     </dl>
     ${d.pistaRapidas.pista ? '<p>' + pilula('Pista de chute', 'amarelo') + ' Muitas respostas erradas em até 4 segundos. É só uma pista, não prova: vale conversar com o aluno.</p>' : ''}
     ${d.convertido ? '<p class="suave">Arquivo do app antigo (1.0), convertido: as respostas foram encaixadas nas habilidades e não têm a letra escolhida.</p>' : ''}
+    ${htmlDesafios(d.desafios)}
+    ${htmlTrilhaAdaptada(d.trilhaAdaptada)}
+    ${htmlSenhaAluno(d.ra)}
     <h3>Domínio por habilidade</h3>${htmlHabilidades(d.habilidades)}
     <h3>Últimas sessões</h3>${htmlSessoes(d.recentes)}
     <h3>Badges (${d.badges.filter((b) => b.conquistada).length} de ${d.badges.length})</h3>
     <p class="badges">${d.badges.map((b) => pilula(b.nome, b.conquistada ? 'verde' : 'cinza')).join(' ')}</p>`;
+}
+
+const ROTULO_DESAFIO = { liberou: 'Liberou o par (80% ou mais).', esgotou: 'Não liberou o par (precisa de 80%).', tentando: 'Ainda pode tentar de novo.', nao_fez: 'Não fez.' };
+// Desafio do bimestre (P6c): nota de cada tentativa; sem desafio na exportação, a seção nem aparece.
+function htmlDesafios(lista) {
+  if (!lista.length) return '';
+  return `<h3>Desafio do bimestre</h3><dl class="fatos">${lista.map((x) => fato(`Desafio do ${x.bimestre}º bimestre <code>${esc(x.codigo)}</code>`,
+    `${x.tentativas.map((t, i) => `Tentativa ${i + 1}: ${t.acertos}/${t.total} (${formatarDiaBr(t.dia)})`).join(' · ') || 'Nenhuma tentativa'}<br>${ROTULO_DESAFIO[x.situacao]}`)).join('')}</dl>`;
 }
 
 export function abrirModalAluno(item, calc, habilidades) {
@@ -61,6 +74,8 @@ export function abrirModalAluno(item, calc, habilidades) {
     dialogo.className = 'modal';
     dialogo.setAttribute('aria-labelledby', 'modal-titulo');
     dialogo.addEventListener('click', (e) => { if (e.target === dialogo || e.target.closest('[data-fechar]')) dialogo.close();
+      else if (e.target.closest('[data-trilha]')) mostrarCodigoTrilha(e.target.closest('[data-trilha]'));
+      else if (e.target.closest('[data-senha-ra]')) mostrarCodigoSenha(e.target.dataset.senhaRa, dialogo.querySelector('#senha-aluno output'));
       else if (e.target.closest('[data-imprimir]')) window.print(); // F12.9: o CSS de impressão deixa só o resumo do aluno
     });
     document.body.append(dialogo);

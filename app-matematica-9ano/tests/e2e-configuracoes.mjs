@@ -24,7 +24,7 @@ ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]
 ok(await pressionado('som', 'sim') === 'true', 'som começa ligado');
 ok(await pressionado('animacoes', 'sim') === 'true', 'animações começam ligadas');
 ok(await pressionado('contraste', 'nao') === 'true', 'alto contraste começa desligado');
-ok(await page.getByText("Visual do app").count() > 0, "a tela tem o item \"Visual do app\" (Etapa 2)");
+ok(await page.getByText("Visual do app").count() === 0, 'no app principal não há "Visual do app" (só a Constelação, P1e)');
 
 await page.click('[data-pref="animacoes"][data-valor="nao"]');
 ok(await marca('animacoes') === 'off', 'animações desligadas: marca na página');
@@ -58,6 +58,30 @@ ok(await pressionado('notificacao', 'sim') === 'true', 'depois de reabrir, a not
 ok(await page.evaluate(() => document.documentElement.dataset.letra) === 'grande', 'a letra grande continua');
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'sem rolagem para o lado');
 
+// Repaginação P1c: dois céus. "Céu escuro" é o padrão; "Dia e noite" clareia das 6h às 18h (o teste roda às 10h).
+const ceu = () => page.evaluate(() => ({ marca: document.documentElement.dataset.ceu || null,
+  fundo: getComputedStyle(document.body).backgroundColor, barra: document.querySelector('meta[name="theme-color"]').content }));
+ok(await page.getAttribute('button[data-ceu="escuro"]', 'aria-pressed') === 'true' && (await ceu()).marca === null, 'céu: começa no céu escuro');
+await page.click('button[data-ceu="dia-noite"]');
+const dia = await ceu();
+ok(dia.marca === 'dia' && dia.fundo === 'rgb(143, 211, 255)' && dia.barra === '#8fd3ff', `céu: "Dia e noite" às 10h fica claro (${dia.fundo})`);
+ok(await pref('ceu') === 'dia-noite' && /6h às 18h/.test(await page.textContent('#ceu-explica')), 'céu: escolha guardada e explicada');
+await P.abrir('#/perfil');
+ok((await ceu()).marca === 'dia' && await page.evaluate(() => getComputedStyle(document.querySelector('#conteudo')).color) === 'rgb(10, 14, 51)', 'céu: depois de reabrir, céu claro e texto escuro no Perfil');
+if (process.argv.includes('--fotos')) {
+  for (const rota of ['', '#/mapa', '#/perfil']) {
+    await P.abrir(rota || '#/'); await page.waitForTimeout(300);
+    await page.screenshot({ path: `../ferramentas/saida/fotos-ceu/dia-${rota.slice(2) || 'inicio'}.png`, fullPage: true });
+  }
+}
+await page.clock.setFixedTime(new Date('2027-02-15T19:00:00-03:00'));
+await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+ok((await ceu()).marca === null && (await ceu()).barra === '#0b1240', 'céu: às 19h, ao voltar ao app, o céu fica estrelado');
+await page.clock.setFixedTime(new Date('2027-02-15T10:00:00-03:00'));
+await P.abrir('#/configuracoes');
+await page.click('button[data-ceu="escuro"]');
+ok((await ceu()).marca === null && await pref('ceu') === 'escuro', 'céu: voltar ao céu escuro');
+
 // F1.4 Zerar progresso: aviso, palavra ZERAR, apaga o progresso e mantém os ajustes do aparelho.
 await P.abrir('#/configuracoes');
 await page.click('[data-acao="zerar"]');
@@ -88,11 +112,11 @@ await page.click('[data-pref="espacamento"][data-valor="sim"]');
 ok(await marca('espacamento') === 'amplo' && await espaco() !== antes, 'espaçamento amplo muda o espaço das letras e das linhas');
 await page.click('[data-pref="espacamento"][data-valor="nao"]');
 ok(await marca('espacamento') === null && await espaco() === antes, 'espaçamento amplo desligado volta ao normal');
-await page.click('a:has-text("Voltar ao Perfil")');
+await page.click('#topo-voltar');
 await page.click('a[href="#/sobre/privacidade"]');
 await page.waitForSelector('h1:has-text("Privacidade e responsáveis")');
 ok(await page.getByText('não coleta e-mail, telefone, fotos ou localização').count() === 1, 'privacidade: texto do termo aparece');
-await page.click('a:has-text("Voltar ao Perfil")');
+await page.click('#topo-voltar');
 await page.click('a[href="#/sobre/fontes"]');
 await page.waitForSelector('h1:has-text("Fontes de referência")');
 ok(await page.getByText('Matriz de Referência do SAEB').count() === 1, 'fontes: lista aparece');
@@ -102,9 +126,21 @@ await P.abrir('#/configuracoes');
 await page.click('[data-pref="contraste"][data-valor="nao"]');
 await page.click('[data-pref="animacoes"][data-valor="sim"]');
 ok(await marca('contraste') === null && await marca('animacoes') === null, 'ligar de novo tira as marcas');
-await page.click('a:has-text("Voltar ao Perfil")');
+// P4c: aparência do astronauta (pele e cabelo) em Configurações, guardada no aparelho.
+await P.abrir('#/configuracoes'); await page.waitForSelector('#titulo-aparencia');
+await page.waitForSelector('[data-apar-previa] .mascote');
+const corAstro = (cls) => page.$eval(`[data-apar-previa] .mascote .${cls}`, (e) => getComputedStyle(e).fill);
+ok(await corAstro('pele') === 'rgb(168, 104, 63)', 'aparência: o cartão mostra o astronauta com a pele de hoje');
+await page.click('[data-apar=pele][aria-label="Pele muito clara"]'); await page.click('[data-apar=cabelo][aria-label="Cabelo loiro"]');
+ok(await corAstro('pele') === 'rgb(243, 210, 179)' && await corAstro('cabelo') === 'rgb(217, 164, 65)', 'aparência: tocar na cor repinta o astronauta');
+await P.abrir('#/configuracoes'); await page.waitForSelector('[data-apar-previa] .mascote');
+ok(await page.getAttribute('[data-apar=pele][aria-label="Pele muito clara"]', 'aria-pressed') === 'true' && await corAstro('cabelo') === 'rgb(217, 164, 65)', 'aparência: a escolha continua depois de reabrir');
+await P.abrir('#/home'); await page.waitForSelector('.trilha-mascote .mascote');
+ok(await page.$eval('.trilha-mascote .mascote .pele', (e) => getComputedStyle(e).fill) === 'rgb(243, 210, 179)', 'aparência: o astronauta da Início usa a escolha');
+await P.abrir('#/configuracoes'); await page.waitForSelector('#titulo-aparencia');
+await page.click('#topo-voltar');
 await page.waitForSelector('#exportar');
-ok(page.url().endsWith('#/perfil'), '"Voltar ao Perfil" funciona');
+ok(page.url().endsWith('#/perfil'), 'a seta de voltar leva ao Perfil');
 ok(P.erros.length === 0, 'sem erros no console: ' + P.erros.join(' | '));
 
 await P.ctx.close(); await browser.close();

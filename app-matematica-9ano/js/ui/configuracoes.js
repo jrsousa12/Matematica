@@ -1,11 +1,15 @@
 // Configurações (V6.2b e V6.8), aberta pela engrenagem do Perfil: letra, tema, som, vibração, animações, alto contraste,
 // espaçamento amplo, ouvir o texto (voz e leitura sozinha, js/ui/voz-ajustes.js), instalar o app, tela cheia (Etapa 1 das funcionalidades, js/ui/aparelho.js) e zerar o progresso (js/ui/zerar.js).
 // Tudo vale só para este aparelho (js/db/preferencias.js). "Visual do app" entra na Etapa 2 (plano do visual V6).
-import { lerPreferencia, gravarPreferencia } from '../db/preferencias.js';
+import { lerPreferencia, gravarPreferencia, visuaisLiberados } from '../db/preferencias.js';
 import { cartaoAjustes, cartaoTema, ligarAjustes, aplicarPreferencias } from './ajustes.js';
+import { cartaoCeu, ligarCartaoCeu } from './ceu-dia.js';
+import { cartaoAparencia, ligarCartaoAparencia } from './aparencia.js';
+import { cartaoModoLeve, ligarModoLeve } from './modo-leve.js';
 import { VISUAIS, visualAtual } from './visual.js';
 import { cartoesAparelho, ligarAparelho } from './aparelho.js';
 import { cartaoZerar, ligarZerar } from './zerar.js';
+import { cartaoCodigoProfessor, ligarCodigoProfessor } from './codigo-professor.js';
 import { vozDisponivel } from './voz.js';
 import { cartaoVoz, ligarCartaoVoz } from './voz-ajustes.js';
 import { perguntarVersao } from './aviso-versao.js';
@@ -41,26 +45,33 @@ export async function render(container) {
   const versao = await perguntarVersao();
   container.innerHTML = `
     <div class="pilha grade-2">
-      <div class="grade-2__inteiro"><a class="botao botao--fantasma botao--compacto" href="#/perfil">Voltar ao Perfil</a></div>
-      <h1 class="grade-2__inteiro">Configurações</h1>
+            <h1 class="sr">Configurações</h1>
       ${cartaoAjustes()}
-      <section class="card pilha-sm"><h2>Visual do app</h2>
+      ${visuaisLiberados().length > 1 ? `<section class="card pilha-sm"><h2>Visual do app</h2>
         <p class="pequeno suave">Atual: <strong>${VISUAIS[visualAtual()].nome}</strong>. Troque entre Constelação, Caderno e Arquipélago.</p>
         <a class="botao botao--secundario botao--compacto" href="#/visual">Escolher visual</a>
-      </section>
+      </section>` : ''}
       ${cartaoTema()}
+      ${cartaoCeu(visualAtual())}
+      ${cartaoAparencia()}
       ${ITENS.map((item) => cartaoItem(item)).join('')}
+      ${cartaoModoLeve()}
       ${cartaoVoz()}
       ${vozDisponivel() ? cartaoItem(LER_SOZINHO) : ''}
       ${notificacaoPossivel() ? cartaoItem(NOTIFICACAO, await notificacaoLigada()) : ''}
       ${cartoesAparelho()}
+      ${cartaoCodigoProfessor()}
       ${cartaoZerar()}
       <p class="pequeno suave grade-2__inteiro">Estes ajustes ficam guardados só neste aparelho.</p>
       ${versao ? `<p class="pequeno suave grade-2__inteiro" id="versao-app">Versão do app: ${versao}</p>` : ''}
     </div>`;
   ligarAjustes(container);
+  ligarCartaoCeu(container);
+  ligarCartaoAparencia(container);
+  ligarModoLeve(container);
   ligarAparelho(container);
   ligarZerar(container);
+  ligarCodigoProfessor(container);
   ligarCartaoVoz(container);
   const marcar = (pref, ligado) => container.querySelectorAll(`[data-pref="${pref}"]`)
     .forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.valor === 'sim') === ligado)));

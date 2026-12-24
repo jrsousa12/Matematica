@@ -8,6 +8,7 @@ import { ligarTecladoFisico } from './teclado-fisico.js';
 import { botaoOuvir } from './voz.js';
 import { respostaDada } from '../motor/avaliar.js';
 import { esc } from './comum.js';
+import { htmlImagem } from './imagem-ampliar.js';
 import { EH_NOVO_TIPO, corpoNovoTipo, ligarNovoTipo, marcarNovoTipo } from './questao-tipos.js';
 
 const LETRAS = ['A', 'B', 'C', 'D'];
@@ -19,6 +20,7 @@ export const TECLAS = [
 ];
 
 function figura(q) {
+  if (q.imagem) return htmlImagem(q); // imagem do Gemini (SVG publicado), Fase 6
   if (!q.figura) return '';
   const f = desenhar(q.figura);
   if (f.svg) return `<figure class="figura">${f.svg}</figure>`;
@@ -69,7 +71,7 @@ export function corpoQuestao(q) {
 }
 
 // Liga os controles do formato. aoResponder(bruto) devolve uma Promise; a resposta fica travada enquanto ela corre.
-export function ligarQuestao(container, q, aoResponder) {
+export function ligarQuestao(container, q, aoResponder, aoToque = () => {}) {
   let travada = false;
   const enviar = async (bruto) => {
     if (travada) return;
@@ -83,6 +85,7 @@ export function ligarQuestao(container, q, aoResponder) {
     const campo = container.querySelector('#digitado');
     container.querySelectorAll('[data-tecla]').forEach((b) => b.addEventListener('click', () => {
       if (travada) return;
+      aoToque();
       const t = b.dataset.tecla;
       campo.value = t === 'apagar' ? campo.value.slice(0, -1) : campo.value + t;
       campo.focus({ preventScroll: true });
@@ -91,7 +94,7 @@ export function ligarQuestao(container, q, aoResponder) {
     container.querySelector('#conferir').addEventListener('click', () => enviar(campo.value));
     return;
   }
-  container.querySelectorAll('.alternativa').forEach((b) => b.addEventListener('click', () => enviar(b.dataset.valor)));
+  container.querySelectorAll('.alternativa').forEach((b) => b.addEventListener('click', () => { aoToque(); enviar(b.dataset.valor); }));
 }
 
 // Depois de corrigir: trava os controles e pinta certo e errado.
@@ -112,19 +115,19 @@ const htmlFonte = (q) => {
   return t ? `<details class="fonte pequeno suave"><summary>Fonte da questão</summary><p>${t}</p></details>` : '';
 };
 
-export function htmlFeedback(q, r, bruto, terminou) {
-  const titulo = r.segunda ? 'Acertou na 2ª tentativa!' : r.correta ? 'Muito bem!' : `Quase. A resposta certa é ${r.certa}.`;
+export function htmlFeedback(q, r, bruto, terminou, fala = '') {
+  const titulo = r.segunda ? 'Acertou na 2ª tentativa!' : r.correta ? 'Muito bem!' : `A resposta certa é ${r.certa}.`;
   const extras = [];
   if (r.dominouAgora) extras.push(`<p class="feedback__extra"><span aria-hidden="true">${ICONES.medalha}</span> Habilidade dominada! Medalha de prata e +100 XP.</p>`);
   else if (r.medalhaNova) extras.push(`<p class="feedback__extra"><span aria-hidden="true">${ICONES.medalha}</span> Medalha de ${r.medalhaNova}!</p>`);
   return `<div class="pilha gaveta">
     <div class="feedback ${r.correta ? 'feedback--acerto' : 'feedback--erro'}">
+      ${fala}
       <p class="feedback__titulo"><span class="feedback__selo" aria-hidden="true">${r.correta ? ICONES.certo : ICONES.errado}</span>
         <span class="feedback__texto">${titulo}</span> ${r.segunda ? '' : `<span class="feedback__xp">+${r.xp} XP</span>`}</p>
       ${r.correta ? `<p class="pequeno">${q.explicacao_acerto}</p>` : `<ol class="passos-erro pequeno">
         <li><strong>1. O que você respondeu:</strong> ${esc(respostaDada(q, bruto))}${r.motivo ? ` — ${r.motivo}` : ''}</li>
         <li><strong>2. O ponto-chave:</strong> ${q.explicacao_erro}</li>
-        <li><strong>3. Resposta certa:</strong> ${r.certa}</li>
       </ol>`}
       ${htmlFonte(q)}
       ${extras.join('')}

@@ -14,12 +14,13 @@ import { processarResposta, novaHabilidade } from './revisao.js';
 import { avaliarResposta, respostaCerta } from './avaliar.js';
 import { habilidadeAtual } from './liberacao.js';
 import * as gami from './gamification.js';
+import { contarMissao } from '../db/missoes-repo.js';
 
 const TIPOS = { missao: 'missao', treino: 'treino', desafio: 'desafio', diagnostica: 'diagnostica',
-  mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo', chefao: 'chefao' };
+  mini_simulado: 'mini_simulado', simulado_codigo: 'simulado_codigo', chefao: 'chefao', desafio_bimestre: 'desafio_bimestre', ferias: 'ferias' };
 
-// Sem correção na hora (como numa prova): a diagnóstica, os simulados e o treino relâmpago.
-export const semCorrecao = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo', 'chefao'].includes(sessao?.tipo) || Boolean(sessao?.relampago);
+// Sem correção na hora (como numa prova): a diagnóstica, os simulados, o chefão, o desafio do bimestre e o relâmpago.
+export const semCorrecao = (sessao) => ['diagnostica', 'mini_simulado', 'simulado_codigo', 'chefao', 'desafio_bimestre'].includes(sessao?.tipo) || Boolean(sessao?.relampago);
 
 export async function criarSessao(tipo, planejada, extra = {}) {
   if (!planejada) return null;
@@ -105,7 +106,7 @@ export async function responder(sessao, bruto) {
   const dia = hoje();
   const quando = isoLocal();
   const item = sessao.corrente;
-  const diag = sessao.tipo === 'diagnostica' || sessao.tipo === 'chefao';
+  const diag = ['diagnostica', 'chefao', 'desafio_bimestre'].includes(sessao.tipo); // sem XP, moedas nem domínio
   const estado = await hab.carregarEstado();
   let progresso = estado.progresso;
   let dominio = null;
@@ -126,7 +127,7 @@ export async function responder(sessao, bruto) {
     if (dominou) efeito.colocar = efeito.colocar.filter((c) => c.item !== questao.habilidade).concat(novaHabilidade(questao.habilidade, dia));
   }
 
-  let xp = diag ? 0 : gami.xpPorResposta(av.correta);
+  let xp = diag ? 0 : gami.xpPorResposta(av.correta) * (sessao.tipo === 'ferias' ? 2 : 1); // férias: XP em dobro
   if (sessao.tipo === 'desafio' && av.correta) xp += gami.XP.desafio;
   let moedas = diag ? 0 : gami.moedasPorResposta(av.correta);
   if (dominou) { xp += gami.XP.habilidade; moedas += gami.MOEDAS.habilidade; }
@@ -154,6 +155,10 @@ export async function responder(sessao, bruto) {
   await hab.gravarRespostaHab({
     resposta, dominio, filaColocar: efeito.colocar, filaRemover: efeito.remover, progresso, sessaoAtual: s
   });
+  if (!semCorrecao(sessao)) { // missões do dia (P5b): corrida de acertos e erro do caderno revisado
+    const doCaderno = estado.fila.some((f) => f.tipo_item === 'questao' && f.item === questao.id);
+    await contarMissao({ tipo: 'resposta', certa: av.correta }, ...(doCaderno ? [{ tipo: 'erro_revisado' }] : []));
+  }
   return { sessao: s, correta: av.correta, questao, xp, motivo: av.motivo, certa: respostaCerta(questao),
     dominouAgora: dominou, medalhaNova };
 }

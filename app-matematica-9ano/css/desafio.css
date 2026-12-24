@@ -1,0 +1,46 @@
+/* Desafio do bimestre (P6d, prévia em materiais/pranchas-p6/): cartão dourado de Praticar > Simulado, abertura,
+   selo na questão e resultado. Só var(); cores em tokens.css e nos tokens de cada visual. */
+
+.desafio-cartao { border: 3px solid var(--cor-ouro); }
+.desafio-cartao__rot { display: flex; align-items: center; gap: var(--esp-1); }
+.desafio-cartao__rot svg, .desafio-regras svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.desafio-cartao__rot svg { color: var(--cor-ouro); }
+
+/* Bolinhas das 3 tentativas */
+.desafio-tent { display: flex; align-items: center; justify-content: center; gap: 6px; font-size: var(--texto-xs); font-weight: 600; }
+.desafio-cartao .desafio-tent { justify-content: flex-start; color: var(--cor-texto-suave); }
+.desafio-tent i { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-weight: 700;
+  border: 2px dashed currentColor; opacity: 0.85; }
+.desafio-tent i.feita { border: 2px solid var(--cor-erro); background: var(--cor-erro-suave); color: var(--cor-erro); opacity: 1; }
+.desafio-tent i.ok { border: 2px solid var(--cor-sucesso); background: var(--cor-sucesso-suave); color: var(--cor-sucesso); opacity: 1; }
+.desafio-tent i.agora { border: 3px solid var(--cor-primaria); opacity: 1; }
+.desafio-tela .desafio-tent i.agora { border-color: var(--cor-ouro); }
+
+/* Abertura e resultado (no céu) */
+.desafio-tela { align-items: center; }
+.desafio-par { width: 230px; height: 154px; margin: 0 auto; }
+.desafio-tela[data-estado]:not([data-estado="pode"]):not([data-estado="venceu"]) .desafio-par,
+.desafio-tela[data-resultado="faltou"] .desafio-par, .desafio-tela[data-resultado="fim"] .desafio-par { width: 150px; height: 150px; }
+.desafio-regras { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); width: 100%; max-width: 420px; text-align: left; }
+.desafio-regras li { display: flex; gap: var(--esp-2); align-items: center; padding: var(--esp-2) var(--esp-3); border-radius: 14px;
+  background: var(--ceu-vidro, var(--cor-superficie)); border: 1px solid var(--ceu-vidro-borda, var(--cor-borda)); font-size: var(--texto-sm); }
+.desafio-regras svg { color: var(--cor-ouro); }
+.desafio-nota { margin: 0; font-size: var(--texto-md); color: var(--ceu-texto-suave, var(--cor-texto-suave)); }
+.desafio-nota strong { font-family: var(--fonte-titulo, inherit); font-size: 3rem; line-height: 1; color: var(--cor-ouro); }
+.desafio-balao { flex: none; max-width: 300px; text-align: center; font-size: var(--texto-sm); }
+.desafio-tela .desafio-balao::before { left: 50%; top: -6px; transform: translateX(-50%) rotate(45deg); }
+.desafio-regua { width: 100%; max-width: 300px; }
+.desafio-regua__trilho { position: relative; height: 14px; border-radius: 7px; background: var(--ceu-vidro, var(--cor-superficie-2)); }
+.desafio-regua__trilho i { display: block; height: 100%; border-radius: 7px; background: var(--cor-errado-vivo, var(--cor-erro)); }
+.desafio-regua__trilho u { position: absolute; top: -6px; bottom: -6px; left: 80%; width: 3px; border-radius: 2px; background: var(--cor-ouro); }
+.desafio-regua small { display: flex; justify-content: space-between; margin-top: 4px; font-size: var(--texto-xs); color: var(--ceu-texto-suave, var(--cor-texto-suave)); }
+.desafio-tela > .botao { width: 100%; max-width: 420px; }
+.desafio-erros { width: 100%; text-align: left; }
+.desafio-pula { animation: desafio-pula 1.2s ease-in-out infinite; }
+@keyframes desafio-pula { 50% { transform: translateY(-8px); } }
+:root[data-animacoes="off"] .desafio-pula { animation: none; }
+@media (prefers-reduced-motion: reduce) { .desafio-pula { animation: none; } }
+
+/* Selo na questão */
+.desafio-selo { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-2); font-size: var(--texto-xs); color: var(--cor-texto-suave); }
+.desafio-selo span { padding: 3px 10px; border-radius: 99px; background: var(--botao-fundo); color: var(--cor-sobre-primaria); font-weight: 700; }

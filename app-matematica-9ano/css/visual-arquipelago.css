@@ -28,59 +28,13 @@
 }
 
 /* Placas de pergaminho: contorno 3px e sombra sólida embaixo (4 a 6px), cantos 18-22px */
-:root[data-visual="arquipelago"] :is(.card, .indicador, .trilha__item, .badge, .modal, .alternativa, .feedback, .lousa__missao, .figurinha, .trofeu-card) {
+:root[data-visual="arquipelago"] :is(.card, .indicador, .trilha__item, .badge, .modal, .alternativa, .feedback, .figurinha, .trofeu-card) {
   background: var(--cor-superficie);
   color: var(--cor-texto);
   border: 3px solid var(--arq-contorno);
   border-radius: 20px;
   box-shadow: 0 5px 0 var(--arq-contorno);
 }
-
-:root[data-visual="arquipelago"] .lousa {
-  background: transparent;
-  border: none;
-  box-shadow: none;
-  padding: 0;
-  color: #ffffff;
-  overflow: visible;
-}
-:root[data-visual="arquipelago"] .lousa h1 { color: var(--cor-texto); }
-:root[data-visual="arquipelago"] .lousa__missao h2 { color: var(--cor-texto); }
-
-:root[data-visual="arquipelago"] .lousa__topo {
-  background: var(--cor-superficie);
-  color: var(--cor-texto);
-  border: 3px solid var(--arq-contorno);
-  border-radius: 18px;
-  box-shadow: 0 4px 0 var(--arq-contorno);
-  padding: 0.65rem 0.85rem;
-}
-:root[data-visual="arquipelago"] .lousa__avatar {
-  border-radius: 12px;
-  background: linear-gradient(180deg, #fde047, #f59e0b);
-  color: #2b2118;
-  border: 2.5px solid var(--arq-contorno);
-  box-shadow: 0 3px 0 var(--arq-contorno);
-}
-:root[data-visual="arquipelago"] .lousa__ola span { color: var(--cor-texto-suave); opacity: 1; }
-
-:root[data-visual="arquipelago"] .selos .selo {
-  background: var(--cor-superficie);
-  color: var(--cor-texto);
-  border: 2.5px solid var(--arq-contorno);
-  box-shadow: 0 3px 0 var(--arq-contorno);
-}
-
-:root[data-visual="arquipelago"] .lousa__nivel {
-  color: #ffffff;
-  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.28);
-}
-:root[data-visual="arquipelago"] .lousa .barra-progresso {
-  height: 12px;
-  background: rgba(15, 23, 42, 0.35);
-  border: 2.5px solid var(--arq-contorno);
-}
-:root[data-visual="arquipelago"] .lousa__nota { opacity: 0.92; }
 
 /* Ilha do topo */
 :root[data-visual="arquipelago"] .ilha-topo {
@@ -95,34 +49,6 @@
 :root[data-visual="arquipelago"] .ilha-topo svg { display: block; width: 100%; height: auto; }
 :root[data-visual="arquipelago"] .ilha-lua { display: none; }
 
-/* Missão do dia com faixa vermelha no topo e botão laranja */
-:root[data-visual="arquipelago"] .lousa__missao {
-  position: relative;
-  margin-top: 1.05rem;
-  padding-top: 1.55rem;
-}
-:root[data-visual="arquipelago"] .lousa__missao p { color: var(--cor-texto-suave); opacity: 1; }
-:root[data-visual="arquipelago"] .lousa__missao .rotulo {
-  position: absolute;
-  top: -14px;
-  left: 16px;
-  background: var(--arq-bandeira);
-  color: #ffffff;
-  padding: 0.2rem 0.75rem;
-  border-radius: 999px;
-  border: 2.5px solid var(--arq-contorno);
-  font-family: var(--fonte-titulo);
-  text-transform: uppercase;
-  font-size: 0.78rem;
-}
-:root[data-visual="arquipelago"] .lousa__missao:has(.botao--claro) {
-  border-style: dashed;
-  background: rgba(255, 255, 255, 0.14);
-  color: #ffffff;
-  box-shadow: none;
-}
-:root[data-visual="arquipelago"] .lousa__missao:has(.botao--claro) h2,
-:root[data-visual="arquipelago"] .lousa__missao:has(.botao--claro) p { color: #ffffff; }
 
 :root[data-visual="arquipelago"] .botao:not(.botao--fantasma) {
   border: 3px solid var(--arq-contorno);
@@ -130,11 +56,6 @@
   box-shadow: 0 4px 0 var(--arq-contorno);
   font-family: var(--fonte-titulo);
   font-weight: var(--peso-titulo);
-}
-:root[data-visual="arquipelago"] .lousa__missao .botao:not(.botao--claro) {
-  background: linear-gradient(180deg, var(--arq-botao-1), var(--arq-botao-2));
-  color: #ffffff;
-  text-shadow: 0 1.5px 0 rgba(0, 0, 0, 0.35);
 }
 :root[data-visual="arquipelago"] .botao:not(.botao--fantasma):active:not(:disabled) {
   transform: translateY(4px);

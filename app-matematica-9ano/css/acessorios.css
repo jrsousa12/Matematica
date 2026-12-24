@@ -1,0 +1,16 @@
+/* Acessórios do astronauta: cartão do Perfil (js/ui/perfil-acessorios.js) e prêmio do baú grande (js/ui/bau.js). */
+.acessorios__astro { width: 170px; height: 170px; margin: 0 auto; }
+.acessorios__grade { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--esp-2); }
+.acessorio { display: grid; justify-items: center; align-content: start; gap: 4px; min-height: 86px; padding: 6px 2px; border: 2px solid transparent;
+  border-radius: 14px; background: var(--cor-superficie-2); color: var(--cor-texto); font: inherit; font-size: var(--texto-xs); font-weight: 600; line-height: 1.2; text-align: center; }
+button.acessorio { cursor: pointer; }
+button.acessorio:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+.acessorio[aria-pressed="true"] { border-color: var(--bau-contorno); background: var(--bau-metal); color: var(--bau-contorno); }
+.acessorio--falta { border: 2px dashed var(--cor-borda); background: none; color: var(--cor-texto-suave); }
+.acessorio--falta img { filter: var(--selo-silhueta); opacity: 0.28; }
+
+.bau-tela--acessorio .mascote--bau svg { width: 200px; height: 200px; }
+.bau-tela--acessorio .bau-premio > h2 { order: -1; }
+.bau-tela--acessorio.bau--aberto .bau-botao { display: none; }
+.bau-item--acessorio { justify-content: center; }
+button.bau-link { border: 0; background: none; font: inherit; font-size: var(--texto-sm); min-height: 44px; text-decoration: underline; cursor: pointer; }

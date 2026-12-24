@@ -4,9 +4,11 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { lerConteudo, PASTA, RAIZ } from '../conteudo/leitor.mjs';
+import { chaveQuestao } from '../conteudo/regras-imagem.mjs';
 import { processarLote } from '../ia/receber.mjs';
 import { fichaDoLote } from '../ia/ficha.mjs';
 import { limparEnunciado } from '../calculo/auto.mjs';
+import { gravarImagens } from '../imagens/receber-imagens.mjs';
 
 export const PASTA_RASCUNHO = join(PASTA, 'rascunho');
 export const PASTA_FICHAS = join(RAIZ, 'materiais', 'lotes');
@@ -16,18 +18,20 @@ export function dataLocal(d = new Date()) {
 }
 
 // Questões em rascunho (de todos os lotes, menos "exceto"), cada uma com o nome do lote em "lote".
+// Os arquivos licao-*.json são lições em rascunho, não questões: ficam de fora.
 export function lerRascunhos(exceto) {
   if (!existsSync(PASTA_RASCUNHO)) return [];
-  return readdirSync(PASTA_RASCUNHO).filter((f) => f.endsWith('.json') && f !== `${exceto}.json`)
+  return readdirSync(PASTA_RASCUNHO).filter((f) => f.endsWith('.json') && !f.startsWith('licao-') && f !== `${exceto}.json`)
     .flatMap((f) => JSON.parse(readFileSync(join(PASTA_RASCUNHO, f), 'utf8')).map((q) => ({ ...q, lote: f.slice(0, -5) })));
 }
 
-const chave = (q) => `${q.enunciado}|${JSON.stringify(q.figura ?? null)}`;
+const chave = chaveQuestao;
 const limiteVariacao = 0.5;   // regra 3 do plano: no máximo metade da habilidade vinda de variação (AVISO, o professor decide)
 
 // itens: lista crua. Opções: habilidade, lote, origem (texto da ficha), fontePadrao, avisosExtracao.
-// Devolve o resultado do processarLote (aceitas, recusadas, avisos, avisosLote).
-export function registrarLote({ itens, habilidade, lote, origem, fontePadrao, avisosExtracao = [] }) {
+// Questões com imagem (Fase 6): "externo" = { problemasPorPos, avisosPorPos, avisosLote, imagens (Map posição -> Buffer), info } do receber-lote.
+// Devolve o resultado do processarLote (aceitas, recusadas, avisos, avisosLote, codigos).
+export function registrarLote({ itens, habilidade, lote, origem, fontePadrao, avisosExtracao = [], externo = {} }) {
   const c = lerConteudo();
   const data = dataLocal();
   const todas = [...c.questoes, ...lerRascunhos(lote)];
@@ -36,7 +40,10 @@ export function registrarLote({ itens, habilidade, lote, origem, fontePadrao, av
     idsExistentes: todas.map((q) => q.id),
     enunciadosExistentes: todas.map(chave),
     habilidades: new Set(c.matriz.map((h) => h.codigo)),
+    problemasPorPos: externo.problemasPorPos, avisosPorPos: externo.avisosPorPos,
   });
+  r.avisosLote.push(...(externo.avisosLote ?? []));
+  const info = externo.imagens ? gravarImagens(join(PASTA_RASCUNHO, 'imagens', lote), r.aceitas, r.posAceitas, externo.imagens, externo.info) : {};
   const daHab = todas.filter((q) => q.habilidade === habilidade);
   const variacoes = [...daHab, ...r.aceitas].filter((q) => q.fonte?.tipo === 'variacao').length;
   const total = daHab.length + r.aceitas.length;
@@ -46,10 +53,11 @@ export function registrarLote({ itens, habilidade, lote, origem, fontePadrao, av
   mkdirSync(PASTA_RASCUNHO, { recursive: true });
   mkdirSync(PASTA_FICHAS, { recursive: true });
   writeFileSync(join(PASTA_RASCUNHO, `${lote}.json`), JSON.stringify(r.aceitas, null, 2) + '\n');
-  writeFileSync(join(PASTA_FICHAS, `${lote}.md`), fichaDoLote({ lote, habilidade, data, origem, total: itens.length, avisosExtracao, limpar: limparEnunciado, ...r }));
+  writeFileSync(join(PASTA_FICHAS, `${lote}.md`), fichaDoLote({ lote, habilidade, data, origem, total: itens.length, avisosExtracao, limpar: limparEnunciado, ...r,
+    imagens: { info, conferencia: {}, caminho: `../../conteudo-2027/rascunho/imagens/${lote}` } }));
   console.log(`Lote ${lote}: ${r.aceitas.length} aceitas, ${r.recusadas.length} recusadas, de ${itens.length}.`);
   avisosExtracao.forEach((a) => console.log(`AVISO ${a}`));
-  r.recusadas.forEach((x) => console.log(`RECUSADA #${x.pos}: ${x.problemas.join('; ')}`));
+  r.recusadas.forEach((x) => console.log(`RECUSADA #${x.pos}${x.codigo ? ` (${x.codigo})` : ''}: ${x.problemas.join('; ')}`));
   r.avisosLote.forEach((a) => console.log(`AVISO ${a}`));
   console.log(`Rascunho: conteudo-2027/rascunho/${lote}.json  |  Ficha para revisar: materiais/lotes/${lote}.md`);
   return r;

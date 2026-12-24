@@ -1,6 +1,6 @@
 // Ponta a ponta das telas novas: questões numérica e verdadeiro/falso, lição em telas, mapa e código de liberação,
 // diagnóstica e troca de celular (restaurar). Uso: servidor na porta 8080 e  node tests/e2e-telas.mjs
-import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+import { chromium, conferidor, novaPessoa, acionarStory } from './auxiliar-e2e.mjs';
 import { codigoLiberacao } from '../js/motor/liberacao.js';
 
 const { ok, estado } = conferidor();
@@ -67,19 +67,22 @@ ok((await page.locator('.card h2').count()) >= 2, 'ficha-resumo reúne as liçõ
 // ---- Mapa do ano
 await A.abrir('#/mapa');
 ok((await page.locator('a[data-habilidade]').count()) === 11, 'mapa mostra as 11 habilidades abertas do 1º bimestre');
+await page.click('.chip-bim[data-bim="2"]'); await page.waitForSelector('.chip-bim[data-bim="2"][aria-pressed="true"]');
 ok((await page.locator('.trilha__item[aria-disabled]').count()) > 0, 'habilidades de outros bimestres aparecem fechadas');
 
 // ---- Código de liberação (sem calendário)
 const B = await novaPessoa(browser, '2027-02-15');
 await B.ctx.route('**/js/data/calendario.json', (r) => r.fulfill({ contentType: 'application/json', body: '{"versao":"vazio","habilidades":[]}' }));
 await B.abrir(); await B.cadastrar('Aluno Codigo');
-ok((await B.page.locator('.lousa__missao h2').innerText()) === 'Aguardando liberação', 'sem liberação a tela inicial espera o professor');
+ok((await B.page.locator('.trilha-momento h2').innerText()) === 'Aguardando liberação', 'sem liberação a tela inicial espera o professor');
 await B.abrir('#/mapa');
+await B.page.click('#bloco-codigo summary');
 await B.page.fill('#codigo', 'L-2222'); await B.page.click('#form-codigo button'); await B.page.waitForTimeout(300);
 ok((await B.page.locator('#erro-codigo').innerText()).includes('não confere'), 'código errado é recusado');
 await B.page.fill('#codigo', codigoLiberacao(3).toLowerCase()); await B.page.click('#form-codigo button'); await B.page.waitForTimeout(500);
 ok((await B.page.locator('a[data-habilidade]').count()) === 3, 'código libera as 3 primeiras habilidades');
 await B.abrir('#/home');
+await B.page.locator('[data-acao=missao]').first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
 ok((await B.page.locator('[data-acao=missao]').count()) === 1, 'com o código, a missão do dia aparece');
 
 // ---- Diagnóstica: só para o bimestre liberado e com questões próprias; sem correção na hora
@@ -90,21 +93,25 @@ const base = { tipo: 'multipla_escolha', dificuldade: 'facil', uso: 'diagnostica
 await C.gravar('questoes_hab', ['d1', 'd2'].map((id, i) => ({ ...base, id: `diag_${id}`, habilidade: '9N1.5' }))
   .concat(['d3', 'd4'].map((id) => ({ ...base, id: `diag_${id}`, habilidade: '9N2.1' }))));
 await C.abrir('#/home');
-ok((await C.page.locator('[data-acao=diagnostica]').count()) === 1, 'cartão da diagnóstica aparece');
-await C.page.click('[data-acao=diagnostica]'); await C.page.waitForTimeout(300);
+await C.page.locator('.trilha-topo').waitFor(); // espera a tela, não um tempo fixo
+await C.page.locator('[data-story^=diagnostica]').first().waitFor({ timeout: 3000 }).catch(() => {});
+ok((await C.page.locator('[data-story^=diagnostica]').count()) === 1, 'story da diagnóstica aparece');
+await acionarStory(C.page, await C.page.locator('[data-story^=diagnostica]').getAttribute('data-story')); await C.page.waitForTimeout(300);
 for (let i = 0; i < 4; i++) {
-  await C.page.waitForTimeout(250);
+  await C.questaoDaVez(i);
   ok((await C.page.locator('.feedback').count()) === 0, `diagnóstica não corrige na hora (questão ${i + 1})`);
   await C.page.click(`.alternativa[data-valor="${i < 2 ? 'B' : 'A'}"]`);
 }
-await C.page.waitForTimeout(600);
+await C.page.getByText('Por onde começar').waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
 ok((await C.page.locator('body').innerText()).includes('Por onde começar'), 'resultado da diagnóstica mostra o ponto de partida');
 const dom = await C.ler('dominio_habilidade');
 ok(dom.find((d) => d.habilidade === '9N1.5').inicio === 'reforco' && dom.find((d) => d.habilidade === '9N2.1').inicio === 'adiantado',
   '0 de 2 começa em reforço e 2 de 2 começa adiantada');
 ok((await C.ler('progresso', 'aluno')).xp_total === 30, 'diagnóstica dá só o bônus de concluir (30 XP)');
 await C.abrir('#/home');
-ok((await C.page.locator('[data-acao=diagnostica]').count()) === 0, 'a diagnóstica não reaparece depois de feita');
+await C.page.locator('.trilha-topo').waitFor(); // espera a tela, não um tempo fixo
+await C.page.locator('[data-story^=diagnostica]').first().waitFor({ timeout: 3000 }).catch(() => {});
+ok((await C.page.locator('[data-story^=diagnostica]').count()) === 0, 'a diagnóstica não reaparece depois de feita');
 
 // ---- Troca de celular: o JSON exportado restaura tudo num celular novo
 await C.page.click('[data-acao=missao]'); await C.page.waitForSelector('#comecar'); await C.page.click('#comecar'); await C.page.waitForTimeout(300);
@@ -123,8 +130,9 @@ await D.page.fill('#texto-progresso', json); await D.page.click('[data-acao=rest
 const prog = await D.ler('progresso', 'aluno');
 ok(prog.xp_total === antes.progresso.xp_total && (await D.ler('respostas')).length === antes.respostas.length, 'restaurar devolve XP e respostas');
 ok((await D.ler('perfil', 'aluno')).nome === 'Aluno Diagnostica', 'restaurar devolve o perfil');
-ok((await D.page.locator('.lousa h1').innerText()) === 'Aluno', 'abre direto na tela inicial, já com o nome');
-ok((await D.page.locator('[data-acao=diagnostica]').count()) === 0, 'diagnóstica feita continua feita');
+await D.page.locator('.trilha-topo').first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
+ok(await D.page.locator('.trilha-topo').count() === 1, 'abre direto na tela inicial (a trilha)');
+ok((await D.page.locator('[data-story^=diagnostica]').count()) === 0, 'diagnóstica feita continua feita');
 
 const todosErros = [...A.erros, ...B.erros, ...C.erros, ...D.erros];
 ok(todosErros.length === 0, `sem erros no console (${todosErros.slice(0, 3).join(' | ')})`);

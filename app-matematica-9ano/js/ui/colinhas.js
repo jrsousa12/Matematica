@@ -6,6 +6,8 @@ import { dadosFicha } from '../motor/ficha.js';
 import { agruparColinhas } from '../motor/colinhas.js';
 import { corpoFicha } from './ficha-corpo.js';
 import { esc, NOME_BIMESTRE } from './comum.js';
+import { contarMissao } from '../db/missoes-repo.js';
+import { mostrarBausPendentes } from './bau.js';
 
 const habilidadeHtml = (h) => `<li><details class="erro-caderno">
   <summary>${esc(h.codigo)} · ${esc(h.titulo)}</summary>
@@ -19,7 +21,11 @@ export async function render(container) {
       <span class="rotulo">${NOME_BIMESTRE[g.bimestre] ?? ''}</span>
       <ul class="lista-simples" role="list">${g.habilidades.map(habilidadeHtml).join('')}</ul></section>`).join('')
     : `<section class="card pilha-sm"><p class="suave">Ainda não há fichas. Elas aparecem aqui quando o professor abrir uma habilidade que tenha lição.</p></section>`;
-  container.innerHTML = `<div class="pilha"><section class="card pilha-sm"><h1>Minhas colinhas</h1>
+  container.innerHTML = `<div class="pilha"><section class="card pilha-sm"><h1 class="sr">Minhas colinhas</h1>
     <p class="pequeno suave">As fichas-resumo das habilidades já abertas, para estudar antes da prova.</p></section>
-    ${corpo}<a class="botao botao--fantasma" href="#/perfil">Voltar ao perfil</a></div>`;
+    ${corpo}</div>`;
+  // Missões do dia (P5b): abrir uma colinha conta como "ler uma colinha".
+  container.querySelectorAll('details').forEach((d) => d.addEventListener('toggle', () => {
+    if (d.open) contarMissao({ tipo: 'estudo' }).then(mostrarBausPendentes).catch(() => {});
+  }));
 }

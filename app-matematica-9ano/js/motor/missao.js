@@ -1,9 +1,10 @@
 // Montagem das sessões (Fase 3, parte 3d): missão do dia (8 questões), treino livre, desafio e diagnóstica.
 // Funções puras, sem banco. A sessão inteira é planejada de uma vez e guardada: retomar é só continuar a lista.
-// estado: { questoes, habilidades, liberadas: [{codigo}], dominio, fila, respostas, dia }.
+// estado: { questoes, habilidades, liberadas: [{codigo}], dominio, fila, respostas, dia, adaptada (opcional) }.
 
 import { vencidas } from './revisao.js';
 import { ordenarHabilidades } from './liberacao.js';
+import { TAMANHO_ADAPTADA, CURVA_ADAPTADA, POSICOES_REVISAO_ADAPTADA, semDificeis } from './trilha-adaptada.js';
 
 export const TAMANHO_MISSAO = 8;
 export const MAX_REVISAO = 3;
@@ -11,6 +12,8 @@ export const POSICOES_REVISAO = [1, 4, 6];            // onde as revisões entra
 const NIVEL = { facil: 1, media: 2, dificil: 3 };
 const CURVA = [1, 2, 2, 3, 2, 3, 2, 1];               // dificuldade desejada em cada posição
 const CURVA_REFORCO = [1, 1, 2, 1, 2, 1, 2, 1];       // reforço: só fácil e média
+// Quantas questões tem a missão deste aluno (5 na trilha adaptada).
+export const tamanhoDaMissao = (estado) => (estado.adaptada ? TAMANHO_ADAPTADA : TAMANHO_MISSAO);
 export const nivelDe = (q) => NIVEL[q.dificuldade] || 2;
 
 export function embaralhar(lista, rand) {
@@ -72,11 +75,11 @@ function curvaDe(dom) {
   return { curva: CURVA, origem: 'missao' };
 }
 
-// Revisões do dia: até 3 itens vencidos (os mais atrasados), cada um vira uma questão.
-function escolherRevisoes(estado, ix, usadas, rand) {
+// Revisões do dia: até `max` (3) itens vencidos (os mais atrasados), cada um vira uma questão.
+function escolherRevisoes(estado, ix, usadas, rand, max) {
   const out = [];
   for (const item of vencidas(estado.fila, estado.dia)) {
-    if (out.length >= MAX_REVISAO) break;
+    if (out.length >= max) break;
     const ativas = ix.questoes.filter((q) => !usadas.has(q.id));
     let q = null;
     if (item.tipo_item === 'questao') q = ativas.find((x) => x.id === item.item) ?? null;
@@ -90,7 +93,8 @@ function escolherRevisoes(estado, ix, usadas, rand) {
 }
 
 // Preenche `quantas` posições com questões das habilidades de `prio`, pela ordem de prioridade.
-function preencher({ estado, ix, prio, quantas, usadas, posicoes, rand }) {
+// curvaFixa (trilha adaptada): vale no lugar da curva da habilidade, e só sai da dificuldade pedida se ela acabar.
+function preencher({ estado, ix, prio, quantas, usadas, posicoes, rand, curvaFixa = null }) {
   const emFila = new Set(estado.fila.filter((f) => f.tipo_item === 'questao').map((f) => f.item));
   const out = [];
   for (let k = 0; k < quantas; k++) {
@@ -101,7 +105,10 @@ function preencher({ estado, ix, prio, quantas, usadas, posicoes, rand }) {
       const doHab = ix.questoes.filter((q) => q.habilidade === hab && !usadas.has(q.id));
       const livres = doHab.filter((q) => !emFila.has(q.id));
       const { curva, origem: o } = curvaDe(ix.dominio.get(hab));
-      escolhida = melhor(livres.length ? livres : doHab, curva[pos % curva.length], ix.hist, rand);
+      const alvo = (curvaFixa ?? curva)[pos % (curvaFixa ?? curva).length];
+      const candidatas = livres.length ? livres : doHab;
+      const exatas = curvaFixa ? candidatas.filter((q) => nivelDe(q) === alvo) : [];
+      escolhida = melhor(exatas.length ? exatas : candidatas, alvo, ix.hist, rand);
       if (escolhida) { origem = o; break; }
     }
     if (!escolhida) break;
@@ -112,16 +119,21 @@ function preencher({ estado, ix, prio, quantas, usadas, posicoes, rand }) {
 }
 
 // Missão do dia: até 3 revisões nas posições 2, 5 e 7; o resto vem das habilidades abertas, a atual primeiro.
-export function montarMissao(estado, rand = Math.random) {
+// Trilha adaptada: 5 questões (4 fáceis e 1 média), nenhuma difícil e no máximo 1 revisão.
+export function montarMissao(completo, rand = Math.random) {
+  const adaptada = Boolean(completo.adaptada);
+  const estado = adaptada ? semDificeis(completo) : completo;
+  const posicoesRevisao = adaptada ? POSICOES_REVISAO_ADAPTADA : POSICOES_REVISAO;
   const ix = indice(estado);
   const prio = prioridade(ix);
   if (!ix.questoes.length || !ix.ordem.length) return null;
   const usadas = new Set();
-  const revisoes = escolherRevisoes(estado, ix, usadas, rand);
-  const total = TAMANHO_MISSAO;
-  const posRev = POSICOES_REVISAO.slice(0, revisoes.length);
+  const revisoes = escolherRevisoes(estado, ix, usadas, rand, adaptada ? 1 : MAX_REVISAO);
+  const total = tamanhoDaMissao(estado);
+  const posRev = posicoesRevisao.slice(0, revisoes.length);
   const posLivres = Array.from({ length: total }, (_, i) => i).filter((i) => !posRev.includes(i));
-  const novas = preencher({ estado, ix, prio, quantas: posLivres.length, usadas, posicoes: posLivres, rand });
+  const novas = preencher({ estado, ix, prio, quantas: posLivres.length, usadas, posicoes: posLivres, rand,
+    curvaFixa: adaptada ? CURVA_ADAPTADA : null });
   const itens = [];
   let r = 0, n = 0;
   for (let i = 0; i < total; i++) {

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Escada de decomposição do número 84 com o último fator primo oculto por interrogação">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="225" y1="42" x2="225" y2="234" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="207" y="70" text-anchor="end" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">84</text>
+  <text x="243" y="70" text-anchor="start" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2a52be">2</text>
+  <text x="207" y="108" text-anchor="end" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">42</text>
+  <text x="243" y="108" text-anchor="start" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2a52be">2</text>
+  <text x="207" y="146" text-anchor="end" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">21</text>
+  <text x="243" y="146" text-anchor="start" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2a52be">3</text>
+  <text x="207" y="184" text-anchor="end" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">7</text>
+  <text x="243" y="184" text-anchor="start" font-family="sans-serif" font-size="18" font-weight="bold" fill="#c2410c">?</text>
+  <text x="207" y="222" text-anchor="end" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">1</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gráfico de função afim do custo C em função das horas x, passando por (0, 10) e (2, 18)">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="58.0" y1="32" x2="58.0" y2="255" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="130.5" y1="32" x2="130.5" y2="255" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="203.0" y1="32" x2="203.0" y2="255" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="275.5" y1="32" x2="275.5" y2="255" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="348.0" y1="32" x2="348.0" y2="255" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="58" y1="255.0" x2="348" y2="255.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="58" y1="223.1" x2="348" y2="223.1" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="58" y1="191.3" x2="348" y2="191.3" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="58" y1="159.4" x2="348" y2="159.4" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="58" y1="127.6" x2="348" y2="127.6" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="58" y1="95.7" x2="348" y2="95.7" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="58" y1="63.9" x2="348" y2="63.9" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="58" y1="32.0" x2="348" y2="32.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="52" y1="255.0" x2="358" y2="255.0" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="358,250.0 367,255.0 358,260.0" fill="#1a1f36"/>
+  <line x1="58.0" y1="261" x2="58.0" y2="22" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="53.0,22 58.0,13 63.0,22" fill="#1a1f36"/>
+  <text x="370" y="260.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">x (h)</text>
+  <text x="66.0" y="22" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">C</text>
+  <line x1="130.5" y1="251.0" x2="130.5" y2="259.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="130.5" y="275.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">1</text>
+  <line x1="203.0" y1="251.0" x2="203.0" y2="259.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="203.0" y="275.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="275.5" y1="251.0" x2="275.5" y2="259.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="275.5" y="275.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">3</text>
+  <line x1="348.0" y1="251.0" x2="348.0" y2="259.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="348.0" y="275.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <line x1="54.0" y1="223.1" x2="62.0" y2="223.1" stroke="#1a1f36" stroke-width="2"/>
+  <text x="48.0" y="228.1" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <line x1="54.0" y1="191.3" x2="62.0" y2="191.3" stroke="#1a1f36" stroke-width="2"/>
+  <text x="48.0" y="196.3" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">8</text>
+  <line x1="54.0" y1="159.4" x2="62.0" y2="159.4" stroke="#1a1f36" stroke-width="2"/>
+  <text x="48.0" y="164.4" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">12</text>
+  <line x1="54.0" y1="127.6" x2="62.0" y2="127.6" stroke="#1a1f36" stroke-width="2"/>
+  <text x="48.0" y="132.6" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">16</text>
+  <line x1="54.0" y1="95.7" x2="62.0" y2="95.7" stroke="#1a1f36" stroke-width="2"/>
+  <text x="48.0" y="100.7" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">20</text>
+  <line x1="54.0" y1="63.9" x2="62.0" y2="63.9" stroke="#1a1f36" stroke-width="2"/>
+  <text x="48.0" y="68.9" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">24</text>
+  <line x1="54.0" y1="32.0" x2="62.0" y2="32.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="48.0" y="37.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">28</text>
+  <line x1="58.0" y1="175.4" x2="348.0" y2="47.9" stroke="#2a52be" stroke-width="3"/>
+  <circle cx="58.0" cy="175.4" r="5.5" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <circle cx="203.0" cy="111.6" r="5.5" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <circle cx="348.0" cy="47.9" r="5.5" fill="#2a52be" stroke="#1a1f36" stroke-width="2"/>
+  <text x="211.0" y="127.6" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2a52be">(2, 18)</text>
+  <text x="66.0" y="191.4" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2a52be">(0, 10)</text>
+</svg>

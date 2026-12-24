@@ -39,8 +39,13 @@ const tabela = {
   },
 };
 
+// Largura de cada coluna pelo texto mais longo; se o título (ou a fonte) for mais largo que a tabela, a sobra é repartida
+// entre as colunas, para nada sair da figura (tabela estreita de título longo, 19/12/2026).
 function colunas(d) {
-  return d.cabecalho.map((c, j) => Math.max(largura(c, 13), ...d.linhas.map((l) => largura(typeof l[j] === 'number' ? num(l[j]) : l[j] ?? '', 13))) + 18);
+  const cols = d.cabecalho.map((c, j) => Math.max(largura(c, 13), ...d.linhas.map((l) => largura(typeof l[j] === 'number' ? num(l[j]) : l[j] ?? '', 13))) + 18);
+  const minimo = Math.max(d.titulo ? largura(d.titulo, 14) + 12 : 0, d.fonteDados ? largura(d.fonteDados, 11) + 4 : 0);
+  const falta = minimo - cols.reduce((a, b) => a + b, 0);
+  return falta > 0 ? cols.map((c) => c + falta / cols.length) : cols;
 }
 
 // Ícone do pictograma: círculo inteiro ou meio círculo (metade esquerda).

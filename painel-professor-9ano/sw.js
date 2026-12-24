@@ -3,7 +3,7 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.11.1';
+const VERSAO = 'painel-v1.18.0';
 // Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -28,7 +28,8 @@ const ARQUIVOS = [
   'index.html',
   'js/analytics/detalhe-aluno.js',
   'js/analytics/visuais.js',
-  'js/analytics/pistas.js',
+  'js/analytics/medalhas.js',
+  'js/analytics/pistas.js', 'js/analytics/participacao.js',
   'js/analytics/distratores.js',
   'js/analytics/habilidades.js',
   'js/analytics/metrics.js',
@@ -37,6 +38,7 @@ const ARQUIVOS = [
   'js/compartilhado/analise-distratores.js',
   'js/compartilhado/motor/avaliar.js',
   'js/compartilhado/motor/resposta-numerica.js',
+  'js/compartilhado/motor/imagem.js',
   'js/compartilhado/motor/codigo-simulado.js',
   'js/compartilhado/motor/liberacao.js',
   'js/compartilhado/motor/missao.js',
@@ -74,10 +76,15 @@ const ARQUIVOS = [
   'js/ui/tab-exportar.js',
   'js/ui/tab-habilidades.js',
   'js/ui/tab-importar.js',
-  'js/ui/tab-liberacao.js',
-  'js/ui/tab-painel.js',
-  'js/ui/tab-questoes.js', 'js/ui/grafico-semanas.js', 'js/util/pin.js', 'js/util/tarefas-link.js',
+  'js/ui/tab-liberacao.js', 'js/ui/pausas.js',
+  'js/ui/tab-painel.js', 'js/ui/participacao.js',
+  'js/ui/quadro-medalhas.js',
+  'js/ui/tab-questoes.js', 'js/ui/imagem-questao.js', 'js/ui/grafico-semanas.js', 'js/util/pin.js', 'js/util/tarefas-link.js',
   'js/ui/tab-simulados.js',
+  'js/ui/desafios-painel.js', 'js/ui/trilha-adaptada.js', 'js/compartilhado/motor/trilha-adaptada.js',
+  'js/ui/senha-esquecida.js', 'js/compartilhado/motor/senha-esquecida.js',
+  'js/planejar/desafios.js',
+  'js/compartilhado/motor/desafio.js',
   'js/util/datas.js',
   'manifest.webmanifest',
   'vendor/dexie.min.js',

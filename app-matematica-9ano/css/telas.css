@@ -55,6 +55,10 @@
   background: var(--cor-superficie);
 }
 
+/* Grupos de conquistas (P5e) */
+.grupo-badges { display: grid; gap: var(--esp-2); margin-top: var(--esp-3); }
+.grupo-badges h3 { margin: 0; font-size: var(--texto-md, 1rem); }
+
 /* Formularios */
 .campo { display: grid; gap: var(--esp-1); }
 .campo label { font-weight: 600; font-size: var(--texto-sm); }
@@ -123,7 +127,7 @@
 
 /* Treino relâmpago (F5.4/F5.5): tempo, barra e botão Pausar acima da questão */
 .relogio { display: flex; align-items: center; gap: var(--esp-3); }
-.relogio__tempo { font-family: var(--fonte-titulo); font-size: 1.4rem; min-width: 3.2rem; }
+.relogio__tempo { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 1.4rem; min-width: 3.2rem; }
 .relogio .barra-progresso { flex: 1; }
 
 /* Festa (F7.1) e acertos seguidos (F7.2) */
@@ -143,6 +147,7 @@
   #folha-impressa .resumo-licao { color: #000; }
   .folha__cab { border-bottom: 2px solid #000; margin-bottom: 12pt; }
   .folha__questao { margin-bottom: 14pt; break-inside: avoid; }
+  .folha__imagem { display: block; max-width: 9cm; max-height: 6cm; margin-bottom: 6pt; }
   .folha__alternativas { list-style-type: upper-alpha; }
   .folha__gabarito { break-before: page; }
 }

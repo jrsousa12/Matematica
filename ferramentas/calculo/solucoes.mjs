@@ -55,5 +55,5 @@ export const SOLUCOES = {
 export const LIDAS = {
   b06_q06: 'B', b06_q10: 'C', b06_q11: 'B', b06_q12: 'B', b06_q13: 'A', b06_q15: 'D',
   // Formato 2027: leitura de fração em palavras e raiz cúbica (o motor não calcula estes casos)
-  '9N1.1_q068': 'D', '9N1.11_q078': 'C'
+  '9N1.1_q068': 'D', '9N1.6_q093': 'C'
 };

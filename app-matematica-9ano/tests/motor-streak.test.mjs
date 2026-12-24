@@ -90,3 +90,21 @@ test('proteção não é gasta quando a sequência quebra mesmo assim', () => {
   assert.equal(r.quebrou, true);
   assert.equal(r.protecoesUsadas, 0);
 });
+
+test('pausa (férias ou feriado): os dias não gastam freeze nem zeram o streak', () => {
+  const pausas = [{ de: '2026-02-17', ate: '2026-03-01', nome: 'Recesso' }];
+  const r = avaliarDiasPerdidos(base, '2026-03-02', true, 0, pausas);
+  assert.equal(r.quebrou, false);
+  assert.equal(r.freezesConsumidos, 0);
+  assert.equal(r.progresso.streak_atual, 4);
+  assert.deepEqual(r.progresso.dias_congelados, []);
+  assert.equal(registrarMissao(base, '2026-03-02', true, 0, pausas).progresso.streak_atual, 5);
+});
+
+test('feriado de um dia (sem "ate") não conta; a falta fora dele segue a regra normal', () => {
+  const pausas = [{ de: '2026-02-17' }];
+  const um = avaliarDiasPerdidos(base, '2026-02-19', true, 0, pausas);
+  assert.equal(um.freezesConsumidos, 1);
+  assert.deepEqual(um.progresso.dias_congelados, ['2026-02-18']);
+  assert.equal(avaliarDiasPerdidos(base, '2026-02-20', true, 0, pausas).quebrou, true);
+});

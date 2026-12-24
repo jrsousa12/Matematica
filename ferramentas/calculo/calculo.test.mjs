@@ -39,6 +39,9 @@ test('valor de alternativa: só aceita valores puros', () => {
   assert.equal(valorAlternativa('(5/7)').toString(), '5/7');
   assert.equal(valorAlternativa('35%').toString(), '7/20');
   assert.equal(valorAlternativa('120 copos').toString(), '120');
+  assert.equal(valorAlternativa('80 km/h').toString(), '80');
+  assert.equal(valorAlternativa('2,5 m/s').toString(), '5/2');
+  assert.equal(valorAlternativa('80 km/h + 5'), null);
   assert.equal(valorAlternativa('50 − 3 × 12 = R$ 14'), null);
   assert.equal(valorAlternativa('(3/0)'), null);
 });
@@ -88,7 +91,7 @@ test('conferência por conta: porcentagem, forma irredutível e leitura à mão'
   const dup = { ...irr, enunciado: 'Qual é o valor de 12/18?' };
   assert.match(rodar(dup).falhas[0], /duas respostas certas/);
   // Leitura à mão tem prioridade sobre o automático (raiz cúbica)
-  const raiz = { id: '9N1.11_q078', tipo: 'multipla_escolha', enunciado: 'Qual é o valor de ∛(−64)?', alternativas: ['8', '4', '−4', 'Não existe'], correta: 'C' };
+  const raiz = { id: '9N1.6_q093', tipo: 'multipla_escolha', enunciado: 'Qual é o valor de ∛(−64)?', alternativas: ['8', '4', '−4', 'Não existe'], correta: 'C' };
   assert.equal(rodar(raiz).falhas.length, 0);
 });
 
@@ -117,4 +120,20 @@ test('regras de texto: emoji, tags e texto simples da ficha', async () => {
   assert.match(problemasDeTexto('<div>x</div>')[0], /div/);
   assert.deepEqual(problemasDeTexto('0,58 < 0,60 e 3 <4'), ['HTML fora do padrão (4)']);   // '<' de comparação não é tag; '<4' colado é
   assert.equal(textoSimples('−<span class="frac"><span>3</span><span>4</span></span> e 2<sup>3</sup>'), '−(3/4) e 2^3');
+});
+
+test('respostas compactas: letra, valor com vírgula e recusa de linha ilegível ou repetida', async () => {
+  const { lerRespostas } = await import('./solucoes-compactas.mjs');
+  const r = lerRespostas('# comentário\n\n9A1.1 001C 002=10.5 003=7/9');
+  assert.deepEqual(r.lidas, { '9A1.1_q001': 'C' });
+  assert.deepEqual(r.solucoes, { '9A1.1_q002': '10,5', '9A1.1_q003': '7/9' });
+  assert.throws(() => lerRespostas('9A1.1 001E'), /ilegível/);
+  assert.throws(() => lerRespostas('9A1.1 001C 001D'), /repetida/);
+});
+
+test('gabarito numérico escrito com ponto vale como decimal, igual no app', async () => {
+  const { conferirPorConta } = await import('./conferir-questao.mjs');
+  const falhas = [], cont = { manual: 0, auto: 0, pendente: [] };
+  conferirPorConta({ id: 'x', tipo: 'numerica', enunciado: '', conta: '3/2', resposta: '1.5' }, { cont, falha: (q, m) => falhas.push(m) });
+  assert.deepEqual(falhas, []);
 });

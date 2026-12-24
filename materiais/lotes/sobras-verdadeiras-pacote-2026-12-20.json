@@ -1,0 +1,1744 @@
+{
+  "9A1.6": [
+    {
+      "id": "9A1.6_q044",
+      "habilidade": "9A1.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A soma dos quadrados de dois números consecutivos é 25 pode ser escrita como <strong>x² + (x + 1)² = 25</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Elevando cada um ao quadrado e somando, obtemos x² + (x + 1)² = 25.",
+      "explicacao_erro": "Os consecutivos são x e x + 1.",
+      "figura": {
+        "molde": "tabela",
+        "dados": {
+          "titulo": "Quadrados consecutivos",
+          "cabecalho": [
+            "Número",
+            "Quadrado"
+          ],
+          "linhas": [
+            [
+              "x",
+              "x²"
+            ],
+            [
+              "x + 1",
+              "(x + 1)²"
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "9A1.7": [
+    {
+      "id": "9A1.7_q041",
+      "habilidade": "9A1.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A equação <strong>x² − 6x + 9 = 0</strong> tem como única raiz real <strong>x = 3</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! É um quadrado perfeito: (x − 3)² = 0 → x = 3.",
+      "explicacao_erro": "Calcule Δ ou fatore (x − 3)².",
+      "figura": {
+        "molde": "plano_cartesiano",
+        "dados": {
+          "x": [
+            0,
+            6
+          ],
+          "y": [
+            -1,
+            5
+          ],
+          "pontos": [
+            {
+              "x": 3,
+              "y": 0,
+              "rotulo": "V"
+            }
+          ],
+          "funcoes": [
+            {
+              "a": 1,
+              "b": -6,
+              "c": 9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9A1.7_q033",
+      "habilidade": "9A1.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Na equação <strong>x² − 3x + 2 = 0</strong>, o produto das raízes é igual a <strong>2</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! P = c/a = 2/1 = 2 (raízes 1 e 2).",
+      "explicacao_erro": "A afirmação é verdadeiro (P = c/a = 2/1 = 2 (raízes 1 e 2))."
+    },
+    {
+      "id": "9A1.7_q029",
+      "habilidade": "9A1.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Quando <strong>Δ = 0</strong>, a equação do 2º grau tem uma única raiz real (raiz dupla).",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Na fórmula de Bhaskara, ±√0 = 0, resultando em um só valor.",
+      "explicacao_erro": "Veja o caso x² − 4x + 4 = 0: apenas x = 2.",
+      "figura": {
+        "molde": "plano_cartesiano",
+        "dados": {
+          "x": [
+            -1,
+            5
+          ],
+          "y": [
+            -1,
+            5
+          ],
+          "funcoes": [
+            {
+              "a": 1,
+              "b": -4,
+              "c": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9A1.7_q026",
+      "habilidade": "9A1.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Toda equação incompleta da forma <strong>ax² + bx = 0</strong> (com a ≠ 0) tem <strong>x = 0</strong> como uma das raízes.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Substituindo x = 0, a·0 + b·0 = 0 sempre.",
+      "explicacao_erro": "A afirmação é verdadeiro (Substituindo x = 0, a·0 + b·0 = 0 sempre)."
+    },
+    {
+      "id": "9A1.7_q022",
+      "habilidade": "9A1.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "O número <strong>x = 2</strong> é raiz da equação <strong>x² − 4 = 0</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 2² − 4 = 4 − 4 = 0.",
+      "explicacao_erro": "Substitua x por 2 e confira se dá 0."
+    },
+    {
+      "id": "9A1.7_q018",
+      "habilidade": "9A1.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A equação <strong>x² + 9 = 0</strong> não possui raízes reais.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Não existe número real cujo quadrado seja −9.",
+      "explicacao_erro": "A afirmação é verdadeiro (Não existe número real cujo quadrado seja −9)."
+    }
+  ],
+  "9A2.2": [
+    {
+      "id": "9A2.2_q040",
+      "habilidade": "9A2.2",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Para <strong>x = −3</strong>, a expressão <strong>x² + 2x</strong> vale <strong>3</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! (−3)² + 2(−3) = 9 − 6 = 3.",
+      "explicacao_erro": "A afirmação é verdadeiro ((−3)² + 2(−3) = 9 − 6 = 3).",
+      "figura": {
+        "molde": "reta_numerica",
+        "dados": {
+          "inicio": -4,
+          "fim": 4,
+          "passo": 2,
+          "pontos": [
+            {
+              "valor": 3,
+              "rotulo": "3"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "9A2.3": [
+    {
+      "id": "9A2.3_q040",
+      "habilidade": "9A2.3",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "O sistema <strong>2x + y = 6</strong> e <strong>4x + 2y = 12</strong> possui infinitas soluções (é possível e indeterminado).",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! A segunda equação é exatamente o dobro da primeira.",
+      "explicacao_erro": "Compare as duas equações.",
+      "figura": {
+        "molde": "plano_cartesiano",
+        "dados": {
+          "x": [
+            0,
+            4
+          ],
+          "y": [
+            0,
+            7
+          ],
+          "funcoes": [
+            {
+              "a": -2,
+              "b": 6
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "9A2.4": [
+    {
+      "id": "9A2.4_q044",
+      "habilidade": "9A2.4",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Um terreno retangular com perímetro 20 m pode ter área de <strong>24 m²</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Os lados seriam 4 m e 6 m (4 + 6 = 10 e 4·6 = 24).",
+      "explicacao_erro": "A afirmação é verdadeiro (Os lados seriam 4 m e 6 m (4 + 6 = 10 e 4·6 = 24)).",
+      "figura": {
+        "molde": "retangulo",
+        "dados": {
+          "base": 6,
+          "altura": 4,
+          "rotuloBase": "6 m",
+          "rotuloAltura": "4 m"
+        }
+      }
+    },
+    {
+      "id": "9A2.4_q031",
+      "habilidade": "9A2.4",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se x² = 49 e x é positivo, então x = 7.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 7² = 49.",
+      "explicacao_erro": "Extraia a raiz positiva de 49."
+    }
+  ],
+  "9A2.5": [
+    {
+      "id": "9A2.5_q045",
+      "habilidade": "9A2.5",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se o volume cai 20 L/h a partir de 200 L, o reservatório esvazia completamente em <strong>10 horas</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 200 ÷ 20 = 10 horas.",
+      "explicacao_erro": "A afirmação é verdadeiro (200 ÷ 20 = 10 horas).",
+      "figura": {
+        "molde": "reta_numerica",
+        "dados": {
+          "inicio": 0,
+          "fim": 12,
+          "passo": 2,
+          "pontos": [
+            {
+              "valor": 10,
+              "rotulo": "10 h"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9A2.5_q041",
+      "habilidade": "9A2.5",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "No problema anterior, o salário fixo do vendedor é <strong>R$ 1.000</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 1.100 − 10·10 = 1.000.",
+      "explicacao_erro": "Subtraia 10 comissões de 1.100.",
+      "figura": {
+        "molde": "grafico_colunas",
+        "dados": {
+          "categorias": [
+            "0 pç",
+            "10 pç",
+            "20 pç"
+          ],
+          "series": [
+            {
+              "nome": "Salário (R$)",
+              "valores": [
+                1000,
+                1100,
+                1200
+              ]
+            }
+          ],
+          "titulo": "Composição salarial"
+        }
+      }
+    },
+    {
+      "id": "9A2.5_q031",
+      "habilidade": "9A2.5",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se o gráfico de custo é uma reta que sobe da esquerda para a direita, o custo aumenta conforme a quantidade aumenta.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Reta crescente significa a > 0.",
+      "explicacao_erro": "Observe o comportamento da reta.",
+      "figura": {
+        "molde": "plano_cartesiano",
+        "dados": {
+          "x": [
+            0,
+            5
+          ],
+          "y": [
+            0,
+            6
+          ],
+          "funcoes": [
+            {
+              "a": 1,
+              "b": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9A2.5_q026",
+      "habilidade": "9A2.5",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se cada unidade custa R$ 15 sem taxa fixa, o custo total é dado por uma função linear <strong>C(x) = 15x</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Sem taxa fixa, b = 0.",
+      "explicacao_erro": "Função afim com b = 0 é linear."
+    },
+    {
+      "id": "9A2.5_q022",
+      "habilidade": "9A2.5",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Uma função afim <strong>V(t) = 50 − 5t</strong> representa uma quantidade que <strong>diminui</strong> com o tempo.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Como o coeficiente de t é negativo (−5), a quantidade decresce.",
+      "explicacao_erro": "A afirmação é verdadeiro (Como o coeficiente de t é negativo (−5), a quantidade decresce)."
+    },
+    {
+      "id": "9A2.5_q018",
+      "habilidade": "9A2.5",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Na função <strong>P(x) = 5x + 10</strong>, o valor inicial (quando x = 0) é <strong>10</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! P(0) = 5·0 + 10 = 10.",
+      "explicacao_erro": "A afirmação é verdadeiro (P(0) = 5·0 + 10 = 10)."
+    }
+  ],
+  "9G1.1": [
+    {
+      "id": "9G1.1_q044",
+      "habilidade": "9G1.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Uma rotação de <strong>90° no sentido horário</strong> leva o ponto <strong>(x, y)</strong> em <strong>(y, −x)</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Ex.: (2, 1) → (1, −2).",
+      "explicacao_erro": "Teste com (1, 0): gira para (0, −1).",
+      "figura": {
+        "molde": "plano_cartesiano",
+        "dados": {
+          "x": [
+            -2,
+            3
+          ],
+          "y": [
+            -3,
+            2
+          ],
+          "pontos": [
+            {
+              "x": 2,
+              "y": 1,
+              "rotulo": "A"
+            },
+            {
+              "x": 1,
+              "y": -2,
+              "rotulo": "A'"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9G1.1_q039",
+      "habilidade": "9G1.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se os lados de um triângulo são multiplicados por <strong>2</strong>, sua área é multiplicada por <strong>4</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! A área multiplica por k² = 2² = 4.",
+      "explicacao_erro": "Área cresce com o quadrado do fator de escala.",
+      "figura": {
+        "molde": "retangulo",
+        "dados": {
+          "base": 4,
+          "altura": 2,
+          "rotuloBase": "2b",
+          "rotuloAltura": "2h"
+        }
+      }
+    },
+    {
+      "id": "9G1.1_q033",
+      "habilidade": "9G1.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Translação, reflexão e rotação são chamadas de <strong>isometrias</strong> porque preservam medidas.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! \"Isometria\" significa mesma medida.",
+      "explicacao_erro": "Lembre do prefixo iso- = igual."
+    },
+    {
+      "id": "9G1.1_q030",
+      "habilidade": "9G1.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Na <strong>rotação</strong> de 360° em torno de um ponto, a figura volta exatamente à posição original.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 360° é uma volta completa.",
+      "explicacao_erro": "Uma volta inteira retorna ao início."
+    },
+    {
+      "id": "9G1.1_q027",
+      "habilidade": "9G1.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Um quadrado tem <strong>4 eixos</strong> de simetria de reflexão.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 2 horizontais/verticais (pelos pontos médios) e 2 diagonais.",
+      "explicacao_erro": "Conte as retas que dividem o quadrado ao meio simetricamente.",
+      "figura": {
+        "molde": "poligono",
+        "dados": {
+          "lados": 4,
+          "regular": true,
+          "diagonais": true
+        }
+      }
+    }
+  ],
+  "9G1.10": [
+    {
+      "id": "9G1.10_q040",
+      "habilidade": "9G1.10",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Dois ângulos alternos externos medem <strong>5x</strong> e <strong>2x + 60°</strong>; logo <strong>x = 20°</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 5x = 2x + 60° → 3x = 60° → x = 20°.",
+      "explicacao_erro": "A afirmação é verdadeiro. 5x = 2x + 60° → 3x = 60° → x = 20°.",
+      "figura": {
+        "molde": "paralelas_transversal",
+        "dados": {
+          "angulo": 100,
+          "rotulos": {
+            "2": "5x",
+            "8": "2x+60°"
+          }
+        }
+      }
+    },
+    {
+      "id": "9G1.10_q033",
+      "habilidade": "9G1.10",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Em duas paralelas cortadas por transversal, todos os 4 ângulos agudos têm medidas iguais.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! E todos os 4 obtusos também.",
+      "explicacao_erro": "Apenas dois valores diferentes (salvo 90°).",
+      "figura": {
+        "molde": "paralelas_transversal",
+        "dados": {
+          "angulo": 55
+        }
+      }
+    },
+    {
+      "id": "9G1.10_q030",
+      "habilidade": "9G1.10",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Quando duas retas são cortadas por uma transversal e formam ângulos correspondentes iguais, as retas são paralelas.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! É a recíproca do teorema das paralelas.",
+      "explicacao_erro": "Correspondentes iguais garantem paralelismo."
+    }
+  ],
+  "9G1.6": [
+    {
+      "id": "9G1.6_q044",
+      "habilidade": "9G1.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Em um <strong>paralelogramo</strong>, os ângulos opostos são congruentes (têm a mesma medida).",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Propriedade básica dos paralelogramos.",
+      "explicacao_erro": "A afirmação é verdadeiro. Propriedade básica dos paralelogramos.",
+      "figura": {
+        "molde": "poligono",
+        "dados": {
+          "lados": 4,
+          "regular": false
+        }
+      }
+    },
+    {
+      "id": "9G1.6_q040",
+      "habilidade": "9G1.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "As diagonais de um <strong>retângulo</strong> têm sempre o mesmo comprimento.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Elas são congruentes e se cruzam no ponto médio.",
+      "explicacao_erro": "Teste com Pitágoras nas duas diagonais.",
+      "figura": {
+        "molde": "retangulo",
+        "dados": {
+          "base": 4,
+          "altura": 3
+        }
+      }
+    },
+    {
+      "id": "9G1.6_q037",
+      "habilidade": "9G1.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "As <strong>diagonais de um losango</strong> são sempre perpendiculares entre si (formam 90°).",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Além de se cruzarem ao meio, formam ângulos retos.",
+      "explicacao_erro": "Propriedade característica do losango.",
+      "figura": {
+        "molde": "poligono",
+        "dados": {
+          "lados": 4,
+          "regular": true,
+          "diagonais": true
+        }
+      }
+    },
+    {
+      "id": "9G1.6_q033",
+      "habilidade": "9G1.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Todo triângulo <strong>retângulo</strong> tem dois ângulos agudos.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Um é 90° e os outros dois somam 90° (logo ambos < 90°).",
+      "explicacao_erro": "A afirmação é verdadeiro. Um é 90° e os outros dois somam 90° (logo ambos < 90°).",
+      "figura": {
+        "molde": "triangulo",
+        "dados": {
+          "lados": [
+            5,
+            4,
+            3
+          ],
+          "reto": "C"
+        }
+      }
+    },
+    {
+      "id": "9G1.6_q027",
+      "habilidade": "9G1.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Um <strong>losango</strong> tem os quatro lados de mesmo comprimento.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Essa é a definição de losango.",
+      "explicacao_erro": "Pense no formato de uma pipa simétrica."
+    }
+  ],
+  "9G1.7": [
+    {
+      "id": "9G1.7_q045",
+      "habilidade": "9G1.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Em triângulos semelhantes, as alturas correspondentes estão na mesma razão k que os lados.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Toda medida linear mantém a razão k.",
+      "explicacao_erro": "Altura é medida de comprimento.",
+      "figura": {
+        "molde": "semelhantes",
+        "dados": {
+          "lados": [
+            4,
+            3,
+            2.5
+          ],
+          "razao": 2
+        }
+      }
+    },
+    {
+      "id": "9G1.7_q040",
+      "habilidade": "9G1.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A razão entre os <strong>volumes</strong> de dois cubos semelhantes com razão de arestas k = 2 é igual a <strong>8</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Volume cresce com k³ = 2³ = 8.",
+      "explicacao_erro": "A afirmação é verdadeiro. Volume cresce com k³ = 2³ = 8.",
+      "figura": {
+        "molde": "solido",
+        "dados": {
+          "tipo": "cubo"
+        }
+      }
+    }
+  ],
+  "9G1.8": [
+    {
+      "id": "9G1.8_q045",
+      "habilidade": "9G1.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Em uma circunferência, o arco menor somado ao arco maior com as mesmas extremidades dá <strong>360°</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Juntos completam a circunferência.",
+      "explicacao_erro": "A afirmação é verdadeiro. Juntos completam a circunferência.",
+      "figura": {
+        "molde": "circunferencia",
+        "dados": {
+          "elementos": [
+            "arco"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9G1.8_q040",
+      "habilidade": "9G1.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Um ângulo inscrito de <strong>60°</strong> subtende um arco de <strong>120°</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 2 × 60° = 120°.",
+      "explicacao_erro": "A afirmação é verdadeiro. 2 × 60° = 120°.",
+      "figura": {
+        "molde": "circunferencia",
+        "dados": {
+          "elementos": [
+            "arco",
+            "angulo_inscrito"
+          ],
+          "rotulos": {
+            "angulo_inscrito": "60°"
+          }
+        }
+      }
+    },
+    {
+      "id": "9G1.8_q030",
+      "habilidade": "9G1.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Todos os raios de uma mesma circunferência têm medidas iguais.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Definição de circunferência.",
+      "explicacao_erro": "Pontos equidistantes do centro."
+    },
+    {
+      "id": "9G1.8_q027",
+      "habilidade": "9G1.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Qualquer ângulo inscrito que enxerga um <strong>diâmetro</strong> (semicircunferência) mede <strong>90°</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Metade de 180° é 90°.",
+      "explicacao_erro": "Propriedade clássica do triângulo inscrito."
+    },
+    {
+      "id": "9G1.8_q024",
+      "habilidade": "9G1.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A circunferência inteira corresponde a um arco de <strong>360°</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Uma volta completa.",
+      "explicacao_erro": "A afirmação é verdadeiro. Uma volta completa."
+    }
+  ],
+  "9G1.9": [
+    {
+      "id": "9G1.9_q042",
+      "habilidade": "9G1.9",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se duas retas <em>r</em> e <em>s</em> são perpendiculares a uma mesma reta <em>t</em> no plano, então <em>r</em> e <em>s</em> são <strong>paralelas</strong> entre si.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Ambas fazem 90° com t, logo nunca se encontram.",
+      "explicacao_erro": "Propriedade de paralelismo por perpendicular comum.",
+      "figura": {
+        "molde": "paralelas_transversal",
+        "dados": {
+          "angulo": 90
+        }
+      }
+    },
+    {
+      "id": "9G1.9_q037",
+      "habilidade": "9G1.9",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "As retas <strong>y = x</strong> e <strong>y = −x</strong> são <strong>perpendiculares</strong> entre si.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! O produto dos coeficientes angulares é 1 × (−1) = −1.",
+      "explicacao_erro": "A afirmação é verdadeiro. O produto dos coeficientes angulares é 1 × (−1) = −1.",
+      "figura": {
+        "molde": "plano_cartesiano",
+        "dados": {
+          "x": [
+            -3,
+            3
+          ],
+          "y": [
+            -3,
+            3
+          ],
+          "funcoes": [
+            {
+              "a": 1,
+              "b": 0
+            },
+            {
+              "a": -1,
+              "b": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9G1.9_q033",
+      "habilidade": "9G1.9",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Retas paralelas sempre têm a mesma inclinação no plano cartesiano.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Mesmo coeficiente angular a.",
+      "explicacao_erro": "Ex.: y = 2x + 1 e y = 2x − 3.",
+      "figura": {
+        "molde": "plano_cartesiano",
+        "dados": {
+          "x": [
+            -2,
+            3
+          ],
+          "y": [
+            -3,
+            5
+          ],
+          "funcoes": [
+            {
+              "a": 2,
+              "b": 1
+            },
+            {
+              "a": 2,
+              "b": -2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9G1.9_q027",
+      "habilidade": "9G1.9",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Toda reta perpendicular é também concorrente.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Pois ela se cruza em 1 ponto (formando 90°).",
+      "explicacao_erro": "Perpendicular é um caso especial de concorrente."
+    }
+  ],
+  "9G2.1": [
+    {
+      "id": "9G2.1_q045",
+      "habilidade": "9G2.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Girar <strong>135° no sentido horário</strong> a partir do Norte aponta para o <strong>Sudeste</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 90° (Leste) + 45° = 135° (Sudeste).",
+      "explicacao_erro": "Entre Leste e Sul fica o Sudeste.",
+      "figura": {
+        "molde": "angulo",
+        "dados": {
+          "graus": 135,
+          "nomes": [
+            "N",
+            "O",
+            "SE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9G2.1_q040",
+      "habilidade": "9G2.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Entre <strong>Norte</strong> e <strong>Nordeste</strong> o ângulo formado é de <strong>45°</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! O Nordeste fica exatamente na metade entre Norte e Leste (90° ÷ 2).",
+      "explicacao_erro": "Pontos colaterais dividem os 90° ao meio.",
+      "figura": {
+        "molde": "angulo",
+        "dados": {
+          "graus": 45,
+          "nomes": [
+            "L",
+            "O",
+            "NE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9G2.1_q032",
+      "habilidade": "9G2.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "O ponto <strong>(−2, 3)</strong> fica no <strong>2º quadrante</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! x negativo e y positivo.",
+      "explicacao_erro": "À esquerda e acima da origem.",
+      "figura": {
+        "molde": "plano_cartesiano",
+        "dados": {
+          "x": [
+            -3,
+            2
+          ],
+          "y": [
+            -1,
+            4
+          ],
+          "pontos": [
+            {
+              "x": -2,
+              "y": 3,
+              "rotulo": "P"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9G2.1_q029",
+      "habilidade": "9G2.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Um giro de <strong>360°</strong> deixa a pessoa olhando para a mesma direção inicial.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! É uma volta inteira.",
+      "explicacao_erro": "A afirmação é verdadeiro. É uma volta inteira."
+    },
+    {
+      "id": "9G2.1_q026",
+      "habilidade": "9G2.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A direção oposta ao <strong>Norte</strong> é o <strong>Sul</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Separados por 180°.",
+      "explicacao_erro": "A afirmação é verdadeiro. Separados por 180°."
+    },
+    {
+      "id": "9G2.1_q023",
+      "habilidade": "9G2.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Girar <strong>90° para a esquerda</strong> três vezes seguidas é igual a girar <strong>90° para a direita</strong> uma única vez.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 270° anti-horário = 90° horário.",
+      "explicacao_erro": "A afirmação é verdadeiro. 270° anti-horário = 90° horário."
+    },
+    {
+      "id": "9G2.1_q020",
+      "habilidade": "9G2.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Dois giros consecutivos de <strong>90° para a direita</strong> equivalem a um único giro de <strong>180°</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 90° + 90° = 180°.",
+      "explicacao_erro": "A afirmação é verdadeiro. 90° + 90° = 180°."
+    },
+    {
+      "id": "9G2.1_q017",
+      "habilidade": "9G2.1",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": true,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Um giro de <strong>180°</strong> leva uma pessoa do <strong>Leste</strong> para o <strong>Oeste</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 180° é meia volta, indo para a direção oposta.",
+      "explicacao_erro": "A afirmação é verdadeiro. 180° é meia volta, indo para a direção oposta."
+    }
+  ],
+  "9G2.3": [
+    {
+      "id": "9G2.3_q035",
+      "habilidade": "9G2.3",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A soma dos ângulos internos de um polígono de <strong>12 lados</strong> (dodecágono) é <strong>1800°</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! (12 − 2) × 180° = 10 × 180° = 1800°.",
+      "explicacao_erro": "A afirmação é verdadeiro. (12 − 2) × 180° = 10 × 180° = 1800°."
+    },
+    {
+      "id": "9G2.3_q032",
+      "habilidade": "9G2.3",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Um <strong>decágono</strong> (10 lados) tem soma dos ângulos internos igual a <strong>1440°</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! (10 − 2) × 180° = 8 × 180° = 1440°.",
+      "explicacao_erro": "A afirmação é verdadeiro. (10 − 2) × 180° = 8 × 180° = 1440°.",
+      "figura": {
+        "molde": "poligono",
+        "dados": {
+          "lados": 10,
+          "regular": true
+        }
+      }
+    },
+    {
+      "id": "9G2.3_q028",
+      "habilidade": "9G2.3",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Em um polígono regular, o ângulo interno e o ângulo externo de um mesmo vértice são <strong>suplementares</strong> (somam 180°).",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Formam um ângulo raso juntos.",
+      "explicacao_erro": "A afirmação é verdadeiro. Formam um ângulo raso juntos."
+    }
+  ],
+  "9G2.4": [
+    {
+      "id": "9G2.4_q041",
+      "habilidade": "9G2.4",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A diagonal de um quadrado de lado <strong>5 cm</strong> mede <strong>5√2 cm</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! d = √(5² + 5²) = √50 = 5√2 cm.",
+      "explicacao_erro": "Aplique Pitágoras com catetos iguais a 5.",
+      "figura": {
+        "molde": "retangulo",
+        "dados": {
+          "base": 5,
+          "altura": 5,
+          "rotuloBase": "5 cm",
+          "rotuloAltura": "5 cm"
+        }
+      }
+    }
+  ],
+  "9G2.6": [
+    {
+      "id": "9G2.6_q043",
+      "habilidade": "9G2.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se <strong>AB/BC = 2/3</strong> em uma transversal, então na outra transversal <strong>A'B'/B'C'</strong> também é igual a <strong>2/3</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Essa é exatamente a razão de Tales.",
+      "explicacao_erro": "Segmentos correspondentes mantêm a razão.",
+      "figura": {
+        "molde": "paralelas_transversal",
+        "dados": {
+          "angulo": 62
+        }
+      }
+    },
+    {
+      "id": "9G2.6_q035",
+      "habilidade": "9G2.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "O Teorema de Tales também vale para o caso em que as transversais se cruzam <strong>entre</strong> duas retas paralelas.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Os ângulos alternos internos garantem semelhança.",
+      "explicacao_erro": "Pense no formato de ampulheta."
+    },
+    {
+      "id": "9G2.6_q032",
+      "habilidade": "9G2.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se <strong>3/4 = 6/8</strong>, então os segmentos formam uma proporção verdadeira.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 3 × 8 = 24 e 4 × 6 = 24.",
+      "explicacao_erro": "A afirmação é verdadeiro. 3 × 8 = 24 e 4 × 6 = 24."
+    },
+    {
+      "id": "9G2.6_q029",
+      "habilidade": "9G2.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A proporção <strong>a/c = b/d</strong> é equivalente a <strong>a/b = c/d</strong> (com b, c, d ≠ 0).",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Ambas dão a · d = b · c.",
+      "explicacao_erro": "Trocar os meios mantém a igualdade."
+    },
+    {
+      "id": "9G2.6_q026",
+      "habilidade": "9G2.6",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Três ruas paralelas cortadas por duas avenidas formam quarteirões com frentes proporcionais.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! É uma aplicação clássica do Teorema de Tales.",
+      "explicacao_erro": "Ruas paralelas = feixe de paralelas.",
+      "figura": {
+        "molde": "paralelas_transversal",
+        "dados": {
+          "angulo": 55
+        }
+      }
+    }
+  ],
+  "9G2.7": [
+    {
+      "id": "9G2.7_q043",
+      "habilidade": "9G2.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Duas voltas completas em uma circunferência de raio <strong>5 cm</strong> (com π = 3) totalizam <strong>60 cm</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! 1 volta = 2 × 3 × 5 = 30 cm → 2 voltas = 60 cm.",
+      "explicacao_erro": "A afirmação é verdadeiro. 1 volta = 2 × 3 × 5 = 30 cm → 2 voltas = 60 cm.",
+      "figura": {
+        "molde": "circunferencia",
+        "dados": {
+          "elementos": [
+            "raio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "9G2.7_q035",
+      "habilidade": "9G2.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Uma <strong>corda</strong> que passa pelo centro da circunferência é chamada de diâmetro.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! O diâmetro é a maior corda possível.",
+      "explicacao_erro": "Observe uma corda pelo centro."
+    },
+    {
+      "id": "9G2.7_q032",
+      "habilidade": "9G2.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "O comprimento de um <strong>semicírculo</strong> (apenas a parte curva) é <strong>π · r</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Metade de 2·π·r é π·r.",
+      "explicacao_erro": "A afirmação é verdadeiro. Metade de 2·π·r é π·r."
+    },
+    {
+      "id": "9G2.7_q026",
+      "habilidade": "9G2.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se o raio de um círculo <strong>dobra</strong>, o comprimento da circunferência também <strong>dobra</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! C é proporcional a r (expoente 1).",
+      "explicacao_erro": "A afirmação é verdadeiro. C é proporcional a r (expoente 1)."
+    },
+    {
+      "id": "9G2.7_q023",
+      "habilidade": "9G2.7",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "O raio de uma circunferência é igual à <strong>metade</strong> do diâmetro.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! r = d ÷ 2.",
+      "explicacao_erro": "Compare o segmento que vai do centro à borda com o que atravessa o centro."
+    }
+  ],
+  "9G2.8": [
+    {
+      "id": "9G2.8_q043",
+      "habilidade": "9G2.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Os pontos <strong>A(0, 0)</strong>, <strong>B(5, 0)</strong> e <strong>C(3, 4)</strong> têm <strong>d(A, C) = 5</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! √(3² + 4²) = 5.",
+      "explicacao_erro": "Logo o triângulo é isósceles (AB = AC = 5).",
+      "figura": {
+        "molde": "plano_cartesiano",
+        "dados": {
+          "x": [
+            0,
+            6
+          ],
+          "y": [
+            0,
+            6
+          ],
+          "pontos": [
+            {
+              "x": 0,
+              "y": 0,
+              "rotulo": "A"
+            },
+            {
+              "x": 5,
+              "y": 0,
+              "rotulo": "B"
+            },
+            {
+              "x": 3,
+              "y": 4,
+              "rotulo": "C"
+            }
+          ],
+          "segmentos": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "A",
+              "B"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "9G2.8_q035",
+      "habilidade": "9G2.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se M(3, 3) é o ponto médio entre A(0, 0) e B, então B = (6, 6).",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! ((0+6)/2, (0+6)/2) = (3, 3).",
+      "explicacao_erro": "A afirmação é verdadeiro. ((0+6)/2, (0+6)/2) = (3, 3)."
+    },
+    {
+      "id": "9G2.8_q032",
+      "habilidade": "9G2.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Um segmento paralelo ao eixo x tem <strong>Δy = 0</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Todos os pontos dele têm o mesmo valor de y.",
+      "explicacao_erro": "A afirmação é verdadeiro. Todos os pontos dele têm o mesmo valor de y."
+    },
+    {
+      "id": "9G2.8_q029",
+      "habilidade": "9G2.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "Se dois pontos coincidem (mesmas coordenadas), a distância entre eles é <strong>0</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Δx = 0 e Δy = 0 → d = 0.",
+      "explicacao_erro": "A afirmação é verdadeiro. Δx = 0 e Δy = 0 → d = 0."
+    },
+    {
+      "id": "9G2.8_q026",
+      "habilidade": "9G2.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A distância entre A e B é sempre igual à distância entre B e A.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Como elevamos Δx e Δy ao quadrado, a ordem não altera.",
+      "explicacao_erro": "A afirmação é verdadeiro. Como elevamos Δx e Δy ao quadrado, a ordem não altera."
+    },
+    {
+      "id": "9G2.8_q023",
+      "habilidade": "9G2.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "O ponto médio de um segmento sempre está <strong>a igual distância</strong> dos dois extremos.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! AM = MB.",
+      "explicacao_erro": "A afirmação é verdadeiro. AM = MB."
+    },
+    {
+      "id": "9G2.8_q020",
+      "habilidade": "9G2.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A distância entre <strong>A(4, 1)</strong> e <strong>B(4, 9)</strong> é igual a <strong>8</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Mesmo x → |9 − 1| = 8.",
+      "explicacao_erro": "A afirmação é verdadeiro. Mesmo x → |9 − 1| = 8."
+    },
+    {
+      "id": "9G2.8_q017",
+      "habilidade": "9G2.8",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A distância entre dois pontos distintos no plano cartesiano é sempre um número <strong>positivo</strong>.",
+      "correta": true,
+      "explicacao_acerto": "Verdadeiro! Distância geométrica nunca é negativa.",
+      "explicacao_erro": "Raiz quadrada principal de soma de quadrados > 0."
+    }
+  ],
+  "9N1.10": [
+    {
+      "id": "9N1.10_q050",
+      "habilidade": "9N1.10",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "dificil",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A fração <span class=\"frac\"><span>1</span><span>7</span></span> gera uma dízima periódica simples cujo período tem 6 algarismos (142857).",
+      "correta": true,
+      "explicacao_acerto": "Correto! 1 ÷ 7 = 0,142857142857...",
+      "explicacao_erro": "O período de 1/7 é 142857, com 6 algarismos.",
+      "figura": {
+        "molde": "reta_numerica",
+        "dados": {
+          "inicio": 0,
+          "fim": 1,
+          "passo": 1,
+          "subdivisoes": 7,
+          "pontos": [
+            {
+              "valor": 0.143,
+              "rotulo": "1/7"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9N1.10_q041",
+      "habilidade": "9N1.10",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": false,
+      "fonte": {
+        "tipo": "ia"
+      },
+      "uso": "pratica",
+      "ativa": true,
+      "enunciado": "A soma de <span class=\"frac\"><span>1</span><span>3</span></span> + <span class=\"frac\"><span>2</span><span>3</span></span> mostrada na barra inteira é equivalente a 0,333... + 0,666... = 0,999... = 1.",
+      "correta": true,
+      "explicacao_acerto": "Correto! 3/9 + 6/9 = 9/9 = 1.",
+      "explicacao_erro": "As duas dízimas somam 0,999..., que é exatamente igual a 1.",
+      "figura": {
+        "molde": "fracao_barra",
+        "dados": {
+          "partes": 3,
+          "pintadas": 3
+        }
+      }
+    }
+  ],
+  "9N2.4": [
+    {
+      "id": "9N2.4_q095",
+      "habilidade": "9N2.4",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "media",
+      "contextualizada": true,
+      "enunciado": "Segundo o gráfico, com 16 maçãs e 24 laranjas é possível montar exatamente 8 cestas iguais, cada uma com 2 maçãs e 3 laranjas.",
+      "figura": {
+        "molde": "grafico_colunas",
+        "dados": {
+          "titulo": "Frutas",
+          "categorias": [
+            "Maçã",
+            "Laranja"
+          ],
+          "series": [
+            {
+              "nome": "Qtd",
+              "valores": [
+                16,
+                24
+              ]
+            }
+          ]
+        }
+      },
+      "correta": true,
+      "explicacao_acerto": "Correto! MDC(16, 24) = 8; 16÷8 = 2 maçãs e 24÷8 = 3 laranjas.",
+      "explicacao_erro": "É verdadeiro. 8 × 2 = 16 e 8 × 3 = 24.",
+      "uso": "pratica",
+      "ativa": true,
+      "fonte": {
+        "tipo": "ia"
+      }
+    },
+    {
+      "id": "9N2.4_q089",
+      "habilidade": "9N2.4",
+      "tipo": "verdadeiro_falso",
+      "dificuldade": "facil",
+      "contextualizada": false,
+      "enunciado": "O número 1 é divisor de todos os números naturais.",
+      "correta": true,
+      "explicacao_acerto": "Correto! Qualquer número natural dividido por 1 resulta nele mesmo, sem resto.",
+      "explicacao_erro": "É verdadeiro. Todo natural n é divisível por 1 (n ÷ 1 = n).",
+      "uso": "pratica",
+      "ativa": true,
+      "fonte": {
+        "tipo": "ia"
+      }
+    }
+  ]
+}

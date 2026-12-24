@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tabela de coordenadas: ponto C(−2, 5) e ponto D(4, −1)">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <rect x="35" y="81.0" width="330" height="46" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+  <rect x="35" y="127.0" width="330" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="35" y="173.0" width="330" height="46" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="145.0" y1="81.0" x2="145.0" y2="219.0" stroke="#1a1f36" stroke-width="2"/>
+  <line x1="255.0" y1="81.0" x2="255.0" y2="219.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="90.0" y="110.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">Ponto</text>
+  <text x="200.0" y="110.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">x</text>
+  <text x="310.0" y="110.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">y</text>
+  <text x="90.0" y="156.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="normal" fill="#1a1f36">C</text>
+  <text x="200.0" y="156.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">−2</text>
+  <text x="310.0" y="156.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">5</text>
+  <text x="90.0" y="202.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="normal" fill="#1a1f36">D</text>
+  <text x="200.0" y="202.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">4</text>
+  <text x="310.0" y="202.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#1a1f36">−1</text>
+</svg>

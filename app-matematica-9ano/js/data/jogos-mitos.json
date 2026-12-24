@@ -1,6 +1,6 @@
 {
  "versao": "2027.0.1",
- "nota": "PROPOSTA do Claude, aguardando revisão do professor (F8.5). Cada modo tem uma habilidade (o item só aparece depois que ela é liberada) e a lista de afirmações: texto, certa (v = verdade, m = mito) e o porquê.",
+ "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.5). Cada modo tem uma habilidade (o item só aparece depois que ela é liberada) e a lista de afirmações: texto, certa (v = verdade, m = mito) e o porquê.",
  "modos": [
   {
    "id": "produtos",
@@ -280,7 +280,7 @@
     {
      "texto": "6 ÷ 0 = 0",
      "certa": "m",
-     "porque": "Não existe divisão por zero."
+     "porque": "A divisão por zero não é definida: nenhum número vezes 0 dá 6."
     },
     {
      "texto": "−5 + 8 = 3",

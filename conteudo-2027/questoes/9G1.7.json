@@ -403,5 +403,1341 @@
       "C": "III é falsa e I é verdadeira.",
       "D": "III é falsa, pois um quadrado de lado 3 e um retângulo 1×5 têm perímetro 12 e não são semelhantes."
     }
+  },
+  {
+    "id": "9G1.7_q051",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois triângulos são semelhantes com razão de semelhança <strong>k = 2</strong>. Se um lado do menor mede <strong>3 cm</strong>, quanto mede o lado correspondente do maior?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "5",
+        "motivo": "Somou 2 em vez de multiplicar."
+      }
+    ],
+    "explicacao_acerto": "Correto! 3 × 2 = 6 cm.",
+    "explicacao_erro": "A resposta correta é 6. 3 × 2 = 6 cm.",
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          3,
+          4,
+          2.5
+        ],
+        "razao": 2,
+        "rotulos1": [
+          "3",
+          "4",
+          null
+        ],
+        "rotulos2": [
+          "x",
+          "8",
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q052",
+    "habilidade": "9G1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois polígonos semelhantes têm os ângulos correspondentes <strong>iguais</strong> (congruentes).",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Semelhança preserva ângulos e multiplica lados por uma mesma razão.",
+    "explicacao_erro": "Forma igual, tamanho proporcional."
+  },
+  {
+    "id": "9G1.7_q053",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o caso de semelhança que exige apenas <strong>dois ângulos correspondentes congruentes</strong>?",
+    "alternativas": [
+      "AA",
+      "LLL",
+      "LAL",
+      "ALA"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Exato! O caso AA (Ângulo-Ângulo) já garante semelhança em triângulos.",
+    "explicacao_erro": "Se dois ângulos são iguais, o terceiro também é.",
+    "explicacao_alternativas": {
+      "B": "LLL não confere: lLL usa os 3 lados.",
+      "C": "LAL usa 2 lados e o ângulo entre eles.",
+      "D": "ALA é caso de congruência."
+    }
+  },
+  {
+    "id": "9G1.7_q054",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a razão de semelhança (maior ÷ menor) entre um lado de <strong>12 cm</strong> e seu correspondente de <strong>4 cm</strong>?",
+    "resposta": "3",
+    "erros_previstos": [
+      {
+        "resposta": "8",
+        "motivo": "Subtraiu em vez de dividir."
+      }
+    ],
+    "explicacao_acerto": "Certo! 12 ÷ 4 = 3.",
+    "explicacao_erro": "A resposta correta é 3. 12 ÷ 4 = 3.",
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          4,
+          3,
+          2.5
+        ],
+        "razao": 3,
+        "rotulos1": [
+          "4",
+          null,
+          null
+        ],
+        "rotulos2": [
+          "12",
+          null,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q055",
+    "habilidade": "9G1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois triângulos <strong>congruentes</strong> são sempre semelhantes com razão k = 1.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Congruência é o caso especial de semelhança em que os tamanhos são iguais.",
+    "explicacao_erro": "A afirmação é verdadeiro. Congruência é o caso especial de semelhança em que os tamanhos são iguais."
+  },
+  {
+    "id": "9G1.7_q056",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois quadrados quaisquer são sempre:",
+    "alternativas": [
+      "congruentes",
+      "semelhantes",
+      "diferentes em ângulos",
+      "triângulos"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! Todos os quadrados têm a mesma forma (ângulos 90° e lados proporcionais).",
+    "explicacao_erro": "Polígonos regulares com mesmo número de lados são sempre semelhantes.",
+    "explicacao_alternativas": {
+      "A": "Só são congruentes se tiverem o mesmo lado.",
+      "C": "Todos têm ângulos de 90°.",
+      "D": "triângulos não confere: são quadriláteros."
+    },
+    "figura": {
+      "molde": "poligono",
+      "dados": {
+        "lados": 4,
+        "regular": true
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q057",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os lados de um triângulo medem <strong>2, 3 e 4</strong>. Se um triângulo semelhante tem razão <strong>k = 3</strong>, qual é o seu maior lado?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou 3 em vez de multiplicar."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 4 × 3 = 12.",
+    "explicacao_erro": "A resposta correta é 12. 4 × 3 = 12."
+  },
+  {
+    "id": "9G1.7_q058",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o perímetro do triângulo maior sabendo que o menor tem perímetro <strong>10 cm</strong> e razão <strong>k = 2</strong>?",
+    "alternativas": [
+      "12 cm",
+      "30 cm",
+      "20 cm",
+      "40 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! O perímetro multiplica pela mesma razão k: 10 × 2 = 20 cm.",
+    "explicacao_erro": "A resposta correta é 20 cm (O perímetro multiplica pela mesma razão k: 10 × 2 = 20 cm).",
+    "explicacao_alternativas": {
+      "A": "12 cm não confere: somou 2.",
+      "B": "30 cm não confere: multiplicou por 3.",
+      "D": "40 é k² (isso vale para área)."
+    },
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          4,
+          3,
+          3
+        ],
+        "razao": 2
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q059",
+    "habilidade": "9G1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Todos os <strong>triângulos equiláteros</strong> são semelhantes entre si.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Todos têm ângulos 60°, 60° e 60° (caso AA).",
+    "explicacao_erro": "Mesmos ângulos garantem semelhança."
+  },
+  {
+    "id": "9G1.7_q060",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na figura, os triângulos são semelhantes. Se AB = 4, BC = 3 e DE = 8, qual é o valor de <strong>EF</strong>?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou 4 em vez de multiplicar por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! Razão k = 8 ÷ 4 = 2 → EF = 3 × 2 = 6.",
+    "explicacao_erro": "A resposta correta é 6 (Razão k = 8 ÷ 4 = 2 → EF = 3 × 2 = 6).",
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          4,
+          3,
+          2.5
+        ],
+        "razao": 2,
+        "rotulos1": [
+          "4",
+          "3",
+          null
+        ],
+        "rotulos2": [
+          "8",
+          "x",
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q061",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Duas figuras congruentes possuem:",
+    "alternativas": [
+      "mesma forma e tamanhos diferentes",
+      "lados proporcionais apenas",
+      "ângulos diferentes",
+      "mesma forma e mesmo tamanho"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! Congruentes = exatamente sobreponíveis.",
+    "explicacao_erro": "Mesma forma e mesmas medidas.",
+    "explicacao_alternativas": {
+      "A": "mesma forma e tamanhos diferentes não confere: isso é semelhança.",
+      "C": "Congruentes têm ângulos iguais.",
+      "B": "Os lados são iguais, não apenas proporcionais."
+    }
+  },
+  {
+    "id": "9G1.7_q062",
+    "habilidade": "9G1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois retângulos quaisquer são sempre semelhantes.",
+    "correta": false,
+    "explicacao_acerto": "Falso! Os lados podem não ter a mesma proporção (ex.: 1×2 e 1×10).",
+    "explicacao_erro": "Ângulos iguais não bastam para quadriláteros."
+  },
+  {
+    "id": "9G1.7_q063",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se um lado de <strong>10 cm</strong> foi reduzido pela metade (<strong>k = 0,5</strong>), qual é o novo comprimento?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "20",
+        "motivo": "Dobrou em vez de reduzir pela metade."
+      }
+    ],
+    "explicacao_acerto": "Isso! 10 × 0,5 = 5 cm.",
+    "explicacao_erro": "A resposta correta é 5. 10 × 0,5 = 5 cm.",
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          5,
+          4,
+          3
+        ],
+        "razao": 0.5,
+        "rotulos1": [
+          "10",
+          null,
+          null
+        ],
+        "rotulos2": [
+          "x",
+          null,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q064",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois triângulos têm lados <strong>(3, 4, 5)</strong> e <strong>(6, 8, 10)</strong>. Eles são semelhantes pelo caso:",
+    "alternativas": [
+      "LLL",
+      "AA",
+      "LAL",
+      "não são semelhantes"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Muito bem! 6/3 = 8/4 = 10/5 = 2 (caso LLL).",
+    "explicacao_erro": "Compare a razão dos três pares de lados.",
+    "explicacao_alternativas": {
+      "B": "Não foram dados ângulos.",
+      "C": "Foram dados os 3 lados.",
+      "D": "As razões são todas iguais a 2."
+    },
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          3,
+          4,
+          5
+        ],
+        "razao": 2,
+        "rotulos1": [
+          "3",
+          "4",
+          "5"
+        ],
+        "rotulos2": [
+          "6",
+          "8",
+          "10"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q065",
+    "habilidade": "9G1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na semelhança, a razão entre as <strong>áreas</strong> é igual a <strong>k²</strong>.",
+    "correta": true,
+    "explicacao_acerto": "Verdadeiro! Se os lados dobram (k=2), a área quadruplica (k²=4).",
+    "explicacao_erro": "A afirmação é verdadeiro. Se os lados dobram (k=2), a área quadruplica (k²=4)."
+  },
+  {
+    "id": "9G1.7_q066",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se a razão entre os lados é <strong>k = 3</strong>, por qual número a <strong>área</strong> fica multiplicada?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "3",
+        "motivo": "3 é a razão linear. Releia o enunciado: a resposta correta é 9."
+      },
+      {
+        "resposta": "6",
+        "motivo": "Calculou 3×2 em vez de 3²."
+      }
+    ],
+    "explicacao_acerto": "Exato! 3² = 9.",
+    "explicacao_erro": "A resposta correta é 9. 3² = 9."
+  },
+  {
+    "id": "9G1.7_q067",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Todos os <strong>círculos</strong> são sempre:",
+    "alternativas": [
+      "congruentes",
+      "semelhantes",
+      "quadrados",
+      "polígonos"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Dois círculos quaisquer diferem apenas pela escala do raio.",
+    "explicacao_erro": "A resposta correta é semelhantes (Dois círculos quaisquer diferem apenas pela escala do raio).",
+    "explicacao_alternativas": {
+      "A": "Têm raios diferentes.",
+      "C": "quadrados não confere: não são quadrados.",
+      "D": "polígonos não confere: não são polígonos."
+    },
+    "figura": {
+      "molde": "circunferencia",
+      "dados": {
+        "elementos": [
+          "raio"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q068",
+    "habilidade": "9G1.7",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na congruência de triângulos, o caso <strong>AAA</strong> (três ângulos iguais) garante que os triângulos são congruentes.",
+    "correta": false,
+    "explicacao_acerto": "Falso! AAA garante semelhança, mas os tamanhos podem ser diferentes.",
+    "explicacao_erro": "É preciso pelo menos um lado igual."
+  },
+  {
+    "id": "9G1.7_q069",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na figura, os dois triângulos são semelhantes. Se o menor tem ângulo de <strong>40°</strong>, quanto mede o ângulo correspondente no maior?",
+    "resposta": "40",
+    "erros_previstos": [
+      {
+        "resposta": "80",
+        "motivo": "Ângulos não multiplicam pela razão de semelhança."
+      }
+    ],
+    "explicacao_acerto": "Certo! Ângulos correspondentes permanecem iguais (40°).",
+    "explicacao_erro": "Semelhança preserva ângulos.",
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          4,
+          3,
+          2.5
+        ],
+        "razao": 1.5,
+        "rotulosAngulos": [
+          "40°",
+          null,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q070",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma maquete está na escala <strong>1:100</strong>. Uma parede de 4 cm na maquete mede na realidade:",
+    "alternativas": [
+      "40 cm",
+      "40 m",
+      "4 m",
+      "400 m"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! 4 × 100 = 400 cm = 4 metros.",
+    "explicacao_erro": "A resposta correta é 4 m. 4 × 100 = 400 cm = 4 metros.",
+    "explicacao_alternativas": {
+      "A": "4 × 100 = 400 cm = 4 m.",
+      "B": "Errou a conversão de cm para m.",
+      "D": "400 cm = 4 m, não 400 m."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Escala 1:100",
+        "cabecalho": [
+          "Maquete",
+          "Real (cm)",
+          "Real (m)"
+        ],
+        "linhas": [
+          [
+            "4 cm",
+            "400 cm",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q071",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Nos triângulos semelhantes da figura, calcule o valor de <strong>x</strong> (lados 6 e 4 no menor; 9 e x no maior).",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "7",
+        "motivo": "Somou 3 em vez de usar proporção."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! 6/9 = 4/x → 6x = 36 → x = 6.",
+    "explicacao_erro": "A resposta correta é 6. 6/9 = 4/x → 6x = 36 → x = 6.",
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          6,
+          4,
+          3.5
+        ],
+        "razao": 1.5,
+        "rotulos1": [
+          "6",
+          "4",
+          null
+        ],
+        "rotulos2": [
+          "9",
+          "x",
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q072",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois triângulos semelhantes têm áreas <strong>10 cm²</strong> e <strong>40 cm²</strong>. Qual é a razão de semelhança <strong>k</strong> (maior ÷ menor) entre os lados?",
+    "alternativas": [
+      "16",
+      "4",
+      "8",
+      "2"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! k² = 40 ÷ 10 = 4 → k = √4 = 2.",
+    "explicacao_erro": "Tire a raiz quadrada da razão das áreas.",
+    "explicacao_alternativas": {
+      "B": "4 é a razão entre as áreas (k²).",
+      "C": "8 não confere: incorreto.",
+      "A": "16 não confere: incorreto."
+    },
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          4,
+          3,
+          2.5
+        ],
+        "razao": 2
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q073",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um poste de <strong>6 m</strong> projeta uma sombra de <strong>4 m</strong>. Ao mesmo tempo, uma árvore projeta sombra de <strong>10 m</strong>. Qual é a altura da árvore (em m)?",
+    "resposta": "15",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Somou 6 em vez de aplicar proporção."
+      }
+    ],
+    "explicacao_acerto": "Exato! 6/4 = h/10 → h = 60/4 = 15 m.",
+    "explicacao_erro": "A resposta correta é 15. 6/4 = h/10 → h = 60/4 = 15 m.",
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          4,
+          6,
+          7.2
+        ],
+        "razao": 2.5,
+        "rotulos1": [
+          "4",
+          "6",
+          null
+        ],
+        "rotulos2": [
+          "10",
+          "h",
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q074",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o perímetro do triângulo maior se os lados do menor são <strong>3, 4 e 5</strong> e o maior lado do triângulo semelhante é <strong>15</strong>?",
+    "alternativas": [
+      "36",
+      "30",
+      "24",
+      "48"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Isso! k = 15/5 = 3; perímetro = 12 × 3 = 36.",
+    "explicacao_erro": "Ache k = 15 ÷ 5 e multiplique pelo perímetro 12.",
+    "explicacao_alternativas": {
+      "C": "Razão k = 15/5 = 3; perímetro menor = 12.",
+      "B": "30 não confere: incorreto.",
+      "D": "Multiplicou por 4 em vez de 3."
+    },
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          3,
+          4,
+          5
+        ],
+        "razao": 3,
+        "rotulos1": [
+          "3",
+          "4",
+          "5"
+        ],
+        "rotulos2": [
+          null,
+          null,
+          "15"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q075",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem área <strong>12 cm²</strong>. Um retângulo semelhante com lados <strong>3 vezes maiores</strong> terá que área?",
+    "resposta": "108",
+    "erros_previstos": [
+      {
+        "resposta": "36",
+        "motivo": "Multiplicou por 3 em vez de 3² = 9."
+      }
+    ],
+    "explicacao_acerto": "Certo! 12 × 3² = 12 × 9 = 108 cm².",
+    "explicacao_erro": "A resposta correta é 108. 12 × 3² = 12 × 9 = 108 cm².",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 6,
+        "altura": 2
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q076",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois triângulos retângulos são sempre semelhantes se:",
+    "alternativas": [
+      "tiverem perímetros diferentes",
+      "tiverem um ângulo agudo igual",
+      "ambos forem escalenos",
+      "tiverem áreas iguais"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Muito bem! Já têm 90° em comum; mais um ângulo igual fecha o caso AA.",
+    "explicacao_erro": "A resposta correta é tiverem um ângulo agudo igual (Já têm 90° em comum; mais um ângulo igual fecha o caso AA).",
+    "explicacao_alternativas": {
+      "A": "Perímetro diferente não garante ângulos iguais.",
+      "C": "Podem ter ângulos distintos.",
+      "D": "Área igual não garante mesma forma."
+    },
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          5,
+          4,
+          3
+        ],
+        "razao": 1.5
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q077",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se dois triângulos semelhantes têm perímetros <strong>18 cm</strong> e <strong>30 cm</strong>, e um lado do menor mede <strong>6 cm</strong>, quanto mede o correspondente no maior?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "18",
+        "motivo": "Não aplicou a razão 30/18."
+      }
+    ],
+    "explicacao_acerto": "Exato! 18/30 = 6/x → x = 10 cm.",
+    "explicacao_erro": "A resposta correta é 10. 18/30 = 6/x → x = 10 cm.",
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          6,
+          6,
+          6
+        ],
+        "razao": 1.5,
+        "rotulos1": [
+          "6",
+          null,
+          null
+        ],
+        "rotulos2": [
+          "x",
+          null,
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q078",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A planta de um apartamento está na escala <strong>1:50</strong>. Um quarto de 4 m de comprimento na realidade mede quanto na planta?",
+    "alternativas": [
+      "4 cm",
+      "12 cm",
+      "8 cm",
+      "20 cm"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 400 cm ÷ 50 = 8 cm.",
+    "explicacao_erro": "Converta 4 m para 400 cm e divida por 50.",
+    "explicacao_alternativas": {
+      "A": "4 cm não confere: 400 ÷ 50 = 8 cm.",
+      "B": "12 cm não confere: errou a divisão.",
+      "D": "20 cm não confere: errou a divisão."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Escala 1:50",
+        "cabecalho": [
+          "Real (m)",
+          "Real (cm)",
+          "Planta (cm)"
+        ],
+        "linhas": [
+          [
+            "4 m",
+            "400 cm",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q079",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois quadrados têm áreas <strong>16 cm²</strong> e <strong>36 cm²</strong>. Qual é a razão entre o perímetro do maior e o do menor (em decimal)?",
+    "resposta": "1.5",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "2.25",
+        "motivo": "2,25 é a razão entre as áreas (k²)."
+      }
+    ],
+    "explicacao_acerto": "Excelente! Lados 4 e 6 → perímetros 16 e 24 → 24/16 = 1,5.",
+    "explicacao_erro": "Tire a raiz quadrada de 36/16.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadrados",
+        "cabecalho": [
+          "Quadrado",
+          "Área",
+          "Lado"
+        ],
+        "linhas": [
+          [
+            "Menor",
+            "16",
+            "4"
+          ],
+          [
+            "Maior",
+            "36",
+            "6"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q080",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A razão de semelhança entre dois triângulos é <strong>2/3</strong>. Se a área do maior é <strong>45 cm²</strong>, qual é a área do menor?",
+    "alternativas": [
+      "15 cm²",
+      "67,5 cm²",
+      "30 cm²",
+      "20 cm²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Brilhante! (2/3)² = 4/9 → área menor = 45 × 4/9 = 20 cm².",
+    "explicacao_erro": "A resposta correta é 20 cm². (2/3)² = 4/9 → área menor = 45 × 4/9 = 20 cm².",
+    "explicacao_alternativas": {
+      "A": "15 cm² não confere: dividiu por 3.",
+      "C": "Usou k em vez de k².",
+      "B": "Multiplicou pelo inverso."
+    },
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          4,
+          3,
+          2.5
+        ],
+        "razao": 1.5
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q081",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma maquete 1:100, a área de uma praça mede <strong>5 cm²</strong>. Qual é a área real da praça em <strong>m²</strong>?",
+    "resposta": "5",
+    "erros_previstos": [
+      {
+        "resposta": "500",
+        "motivo": "Esqueceu que 1 m² = 10.000 cm²."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! Área real = 5 × 100² = 50.000 cm² = 5 m².",
+    "explicacao_erro": "A resposta correta é 5. Área real = 5 × 100² = 50.000 cm² = 5 m².",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Escala de área",
+        "cabecalho": [
+          "Linear",
+          "Área",
+          "Praça"
+        ],
+        "linhas": [
+          [
+            "1:100",
+            "1:10.000",
+            "5 cm² → ?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q082",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Os lados de um triângulo medem <strong>4, 6 e 8</strong>. Um triângulo semelhante tem o <strong>perímetro igual a 54</strong>. Quanto mede o seu maior lado?",
+    "alternativas": [
+      "24",
+      "18",
+      "12",
+      "32"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Excelente! Perímetro menor = 18; k = 54 ÷ 18 = 3; maior lado = 8 × 3 = 24.",
+    "explicacao_erro": "A resposta correta é 24 (Perímetro menor = 18; k = 54 ÷ 18 = 3; maior lado = 8 × 3 = 24).",
+    "explicacao_alternativas": {
+      "C": "12 não confere: 12 é o menor lado.",
+      "B": "18 não confere: 18 é o lado médio.",
+      "D": "32 não confere: incorreto."
+    },
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          4,
+          6,
+          8
+        ],
+        "razao": 1.5,
+        "rotulos1": [
+          "4",
+          "6",
+          "8"
+        ],
+        "rotulos2": [
+          null,
+          null,
+          "x"
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q083",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A sombra de um prédio mede <strong>8 m</strong> no mesmo instante em que uma vara de <strong>1,5 m</strong> projeta sombra de <strong>2 m</strong>. Qual é a altura do prédio (em m)?",
+    "resposta": "6",
+    "erros_previstos": [
+      {
+        "resposta": "10.6",
+        "motivo": "Inverteu a razão 2/1,5."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! h/8 = 1,5/2 → h = 12/2 = 6 m.",
+    "explicacao_erro": "A resposta correta é 6 (h/8 = 1,5/2 → h = 12/2 = 6 m).",
+    "figura": {
+      "molde": "semelhantes",
+      "dados": {
+        "lados": [
+          2,
+          1.5,
+          2.5
+        ],
+        "razao": 4,
+        "rotulos1": [
+          "2",
+          "1,5",
+          null
+        ],
+        "rotulos2": [
+          "8",
+          "h",
+          null
+        ]
+      }
+    }
+  },
+  {
+    "id": "9G1.7_q084",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": false,
+    "enunciado": "Os dois triângulos mostrados na figura são semelhantes. Qual é a medida do lado x no triângulo maior?",
+    "imagem": {
+      "descricao": "Dois triângulos semelhantes: o menor com lados 4, 6 e 8, e o maior com lados correspondentes 6, 9 e x.",
+      "arquivo": "9G1.7_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "10",
+      "11",
+      "16",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Somou 2 ao lado 8 (6 − 4 = 2) em vez de aplicar a razão de semelhança 1,5.",
+      "B": "Erro de cálculo ao aplicar a proporção.",
+      "C": "Dobrou o lado 8, mas a razão de semelhança é 6 ÷ 4 = 1,5, não 2."
+    },
+    "explicacao_acerto": "Correto! A razão de semelhança é 6 ÷ 4 = 1,5 (e 9 ÷ 6 = 1,5). Logo, x = 8 × 1,5 = 12.",
+    "explicacao_erro": "A resposta certa é 12. Monte a proporção: 4 ÷ 6 = 8 ÷ x → 4x = 48 → x = 12.",
+    "conta": "8 × 6 ÷ 4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q085",
+    "habilidade": "9G1.7",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Os dois retângulos da figura são semelhantes. Qual é a medida de x, em cm? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Dois retângulos semelhantes: o menor mede 3 cm por 5 cm e o maior mede 9 cm por x.",
+      "arquivo": "9G1.7_q085.svg",
+      "fonte": "gemini"
+    },
+    "resposta": "15",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "11",
+        "motivo": "Somou 6 ao 5 (9 − 3 = 6) em vez de multiplicar pela razão 3."
+      },
+      {
+        "resposta": "10",
+        "motivo": "Dobrou o 5 em vez de triplicar."
+      }
+    ],
+    "explicacao_acerto": "Correto! O lado de 3 cm virou 9 cm (multiplicado por 3). Logo, x = 5 × 3 = 15 cm.",
+    "explicacao_erro": "A razão de semelhança é 9 ÷ 3 = 3. Multiplique 5 por 3 para obter x = 15 cm.",
+    "conta": "5 × 9 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q086",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Dois polígonos são semelhantes com razão de semelhança igual a 2. Se o perímetro do polígono menor é 18 cm, qual é o perímetro do maior?",
+    "alternativas": [
+      "20 cm",
+      "36 cm",
+      "72 cm",
+      "9 cm"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Somou 2 ao perímetro em vez de multiplicar por 2.",
+      "C": "Multiplicou por 2² = 4 (regra da área, não do perímetro).",
+      "D": "Dividiu o perímetro por 2 em vez de multiplicar."
+    },
+    "explicacao_acerto": "Correto! O perímetro varia na mesma razão dos lados: 18 × 2 = 36 cm.",
+    "explicacao_erro": "A resposta certa é 36 cm. Multiplique o perímetro menor pela razão de semelhança: 18 × 2 = 36 cm.",
+    "conta": "18 × 2",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q087",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Os dois triângulos mostrados na figura são semelhantes, com bases de 5 cm e 10 cm. Qual é a medida do ângulo α no triângulo maior?",
+    "imagem": {
+      "descricao": "Dois triângulos semelhantes com bases de 5 cm e 10 cm, ângulo de 68° no topo do menor e ângulo correspondente alfa no maior.",
+      "arquivo": "9G1.7_q087.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "136°",
+      "34°",
+      "68°",
+      "102°"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Dobrou o ângulo, mas em figuras semelhantes os ângulos correspondentes são iguais.",
+      "B": "Dividiu o ângulo por 2 indevidamente.",
+      "D": "Somou ou multiplicou o ângulo por 1,5."
+    },
+    "explicacao_acerto": "Correto! Em polígonos semelhantes, os lados são proporcionais, mas os ângulos correspondentes são sempre iguais: α = 68°.",
+    "explicacao_erro": "A resposta certa é 68°. Ampliar ou reduzir uma figura semelhante não altera seus ângulos correspondentes.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q088",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para que dois retângulos sejam semelhantes, é necessário que:",
+    "alternativas": [
+      "seus lados correspondentes sejam proporcionais",
+      "tenham exatamente a mesma área",
+      "tenham exatamente o mesmo perímetro",
+      "tenham apenas um lado com a mesma medida"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Retângulos com mesma área podem ter proporções diferentes (ex.: 2 × 6 e 3 × 4).",
+      "C": "Retângulos com mesmo perímetro podem não ser semelhantes (ex.: 2 × 6 e 3 × 5).",
+      "D": "Ter apenas um lado igual não garante proporcionalidade entre os outros lados."
+    },
+    "explicacao_acerto": "Correto! Como todos os ângulos dos retângulos já são 90°, basta que os lados correspondentes sejam proporcionais.",
+    "explicacao_erro": "A resposta certa é seus lados correspondentes sejam proporcionais. Em polígonos semelhantes, os ângulos são iguais e os lados mantêm a mesma razão.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9G1.7_q089",
+    "habilidade": "9G1.7",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Os dois quadrados mostrados na figura são semelhantes. Qual é a razão de semelhança do maior para o menor?",
+    "imagem": {
+      "descricao": "Dois quadrados semelhantes: menor com lado 3 cm e maior com lado 9 cm.",
+      "arquivo": "9G1.7_q089.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "3",
+      "6",
+      "9",
+      "2"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Subtraiu 9 − 3 em vez de dividir 9 ÷ 3.",
+      "C": "Informou o lado do quadrado maior.",
+      "D": "Divisão incorreta."
+    },
+    "explicacao_acerto": "Correto! A razão é 9 ÷ 3 = 3.",
+    "explicacao_erro": "A resposta certa é 3. Divida o lado correspondente do maior pelo menor: 9 ÷ 3 = 3.",
+    "conta": "9 ÷ 3",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

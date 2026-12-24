@@ -133,3 +133,8 @@ Se 2 kg de arroz servem 10 pessoas, então 4 kg servem 5 pessoas.
 
 _Acerto:_ Correto, é falso! Arroz e pessoas são diretamente proporcionais: dobrando o arroz, dobram as pessoas. 4 kg servem 20 pessoas.
 _Erro:_ Arroz e pessoas são diretamente proporcionais: dobrando o arroz, dobram as pessoas. 4 kg servem 20 pessoas.
+
+
+---
+**Aprovado em 2026-12-17:** 11 questões entraram no banco.
+IDs definitivos: 9A2.1_q051 → 9A2.1_q051; 9A2.1_q052 → 9A2.1_q052; 9A2.1_q053 → 9A2.1_q053; 9A2.1_q054 → 9A2.1_q054; 9A2.1_q055 → 9A2.1_q055; 9A2.1_q056 → 9A2.1_q056; 9A2.1_q057 → 9A2.1_q057; 9A2.1_q058 → 9A2.1_q058; 9A2.1_q059 → 9A2.1_q059; 9A2.1_q060 → 9A2.1_q060; 9A2.1_q061 → 9A2.1_q061

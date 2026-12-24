@@ -1,224 +1,114 @@
-// Tela inicial: sequência, XP, missão do dia, desafio, diagnóstica, simulados, habilidade atual e medalhas.
+// Tela inicial (P3g): números do aluno, stories do dia, "momento" e a trilha de habilidades em S.
 
-import { resumoHome } from '../motor/resumos.js';
-import { iniciarMissao, iniciarDesafio, iniciarDiagnostica, iniciarChefao } from '../motor/sessao.js';
-import { svgChefao } from './chefao-svg.js';
-import { esc, toast, formatarNumero, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.js';
-import { ICONES } from './icones.js';
-import { nomeDoNivel, visualAtual, palavra } from './visual.js';
-import { ilhaTopoSvg, rabiscoCadernoSvg } from './visuais-ilustra.js';
-import { cardMini, cardCodigo, ligarSimulados } from './home-simulado.js';
-import { cartaoInstalarHome, ligarAparelho } from './aparelho.js';
-import { cardCuriosidade } from './curiosidade.js';
-import { cartaoNovosVisuais, ligarAvisoVisuais } from './aviso-visuais.js';
-import { cardProva } from './prova-card.js';
+import { resumoHome, resumoMapa } from '../motor/resumos.js';
+import { montarTrilha } from '../motor/trilha.js';
+import { montarStories, marcarVisto } from '../motor/stories.js';
 import { miniDaSemanaDisponivel } from '../motor/sessao-simulado.js';
+import { desafiosAbertos } from '../motor/sessao-desafio.js';
+import { hoje, formatarDiaBr } from '../util/datas.js';
+import { situacaoPar } from '../db/desafio-repo.js';
+import { lerStoriesVistos, gravarStoriesVistos, mostrarAvisoVisuais, marcarAvisoVisuais, mostrarAvisoPassagem, marcarAvisoPassagem } from '../db/preferencias.js';
+import { htmlTopoTrilha, htmlMomento, htmlTrilha, htmlEstrelasFundo, botaoAgora, idDoNo } from './trilha.js';
+import { abrirFolha } from './trilha-folha.js';
+import { htmlFileiraStories, htmlBotoesStories, criarVisor } from './stories.js';
+import { executarAcao } from './home-acoes.js';
+import { situacaoFerias } from '../motor/sessao-ferias.js';
+import { htmlFerias } from './ferias.js';
+import { instalarEmAberto, emIphone, dispensarInstalar } from './aparelho.js';
+import { textoCuriosidade } from './curiosidade.js';
+import { carregarPose, htmlMascote } from './mascote.js';
+import { htmlFala, ligarMascote } from './home-mascote.js';
+import { carregarFalas } from '../util/extras.js';
+import { falaDaInicio } from '../motor/falas.js';
+import { obterMissoesHoje } from '../db/missoes-repo.js';
+import { montarMissoes } from './missoes.js';
+import { mostrarBausPendentes } from './bau.js';
 
-const ROTULO_SESSAO = { missao: 'Missão', treino: 'Treino livre', diagnostica: 'Diagnóstica', desafio: 'Desafio',
-  mini_simulado: 'Mini-simulado', simulado_codigo: 'Simulado', chefao: 'Chefão' };
-
-function textoStreak(r) {
-  if (r.streak === 'feito_hoje') return 'Missão de hoje concluída. Volte amanhã para manter a sequência.';
-  if (r.streak === 'pendente_hoje') return 'Faça a missão de hoje para manter a sequência.';
-  return 'Conclua uma missão para começar a sua sequência.';
+// Toques na trilha: abrir/fechar bimestre recolhido e a folha de cada bolinha.
+function ligarTrilha(raiz, trilha, balao) {
+  const nos = new Map(trilha.secoes.flatMap((s) => s.nos.map((n) => [idDoNo(n), n])));
+  raiz.addEventListener('click', (e) => {
+    const faixa = e.target.closest('.trilha-faixa--botao');
+    if (faixa) {
+      const aberto = faixa.getAttribute('aria-expanded') === 'true';
+      faixa.setAttribute('aria-expanded', String(!aberto));
+      faixa.nextElementSibling.hidden = aberto;
+      return;
+    }
+    const no = e.target.closest('[data-no]');
+    if (no) abrirFolha(raiz, nos.get(no.dataset.no), balao, no);
+  });
 }
 
-function missao(r) {
-  const icone = ICONES.alvo;
-  const s = r.sessaoEmAndamento;
-  if (s && s.tipo !== 'desafio') {
-    return `<section class="lousa__missao">
-      <span class="rotulo">${icone} ${ROTULO_SESSAO[s.tipo]} em andamento</span>
-      <h2>Continue de onde parou</h2>
-      <p>${s.itens.length} de ${s.plano.length} questões respondidas.</p>
-      <button class="botao" data-acao="continuar">Continuar</button>
-    </section>`;
-  }
-  if (r.semLiberacao) {
-    return `<section class="lousa__missao">
-      <span class="rotulo">${icone} Missão do dia</span>
-      <h2>Aguardando liberação</h2>
-      <p>O professor ainda não abriu nenhuma habilidade. Se ele passou um código, digite no Mapa.</p>
-      <a class="botao botao--claro" href="#/mapa">Abrir o mapa</a>
-    </section>`;
-  }
-  if (!r.podeMissao) {
-    return `<section class="lousa__missao">
-      <span class="rotulo">${icone} Missão do dia</span>
-      <h2>Questões em breve</h2>
-      <p>As habilidades abertas ainda não têm questões. Volte em alguns dias.</p>
-    </section>`;
-  }
-  const feita = r.sessoesHoje > 0;
-  const revisao = r.revisaoPendente ? ` ${Math.min(3, r.revisaoPendente)} delas são revisão.` : '';
-  const bim = r.habilidade ? ` data-bimestre="${r.habilidade.bimestre}"` : '';
-  const rabisco = visualAtual() === 'caderno' ? rabiscoCadernoSvg() : '';
-  return `<section class="lousa__missao"${bim}>${rabisco}
-    <span class="rotulo">${icone} ${feita ? 'Missão de hoje feita' : 'Missão do dia'}</span>
-    <h2>${r.habilidade ? esc(r.habilidade.titulo) : 'Prática do dia'}</h2>
-    <p>${feita ? 'Quer praticar mais? Uma nova prática também vale XP.' : `8 questões, cerca de 10 minutos.${revisao}`}</p>
-    <button class="botao" data-acao="missao">${feita ? 'Nova prática' : 'Começar missão'}</button>
-  </section>`;
+// Fileira de stories e visor. Ao fechar um story ele vira "visto hoje" e vai para o fim da fileira.
+function ligarStories(raiz, r, ctx, navegar) {
+  let vistos = ctx.vistos;
+  let lista = montarStories(r, ctx);
+  const visor = criarVisor({
+    buscar: (id) => lista.find((s) => s.id === id),
+    aoAcionar: (cta) => executarAcao(cta.acao, cta.bimestre, navegar),
+    aoDispensar: () => { dispensarInstalar(); },
+    aoFechar: (story, origem) => {
+      vistos = marcarVisto(vistos, story.id, ctx.dia);
+      gravarStoriesVistos(vistos);
+      if (story.id === 'visual') marcarAvisoVisuais();
+      if (story.id === 'passagem') marcarAvisoPassagem();
+      ctx.instalar = instalarEmAberto();
+      lista = montarStories(r, { ...ctx, vistos });
+      const fila = raiz.querySelector('.stories');
+      const rolagem = fila.scrollLeft;
+      fila.innerHTML = htmlBotoesStories(lista);
+      fila.scrollLeft = rolagem;
+      if (origem) raiz.querySelector(`[data-story="${origem}"]`)?.focus();
+    }
+  });
+  raiz.addEventListener('click', (e) => {
+    const botao = e.target.closest('[data-story]');
+    if (botao) visor.abrir(botao.dataset.story, botao.dataset.story);
+  });
+  return htmlFileiraStories(lista);
 }
 
-function atalho(icone, corpo) {
-  return `<section class="card atalho"><span class="atalho__icone">${ICONES[icone]}</span>
-    <div class="atalho__corpo pilha-sm">${corpo}</div></section>`;
-}
-
-function cardDesafio(r) {
-  const titulo = '<span class="rotulo">Desafio diário</span>';
-  if (r.semLiberacao || !r.podeMissao) return '';
-  if (r.sessaoEmAndamento && r.sessaoEmAndamento.tipo !== 'desafio') {
-    return atalho('raio', `${titulo}<p class="pequeno suave">Termine a sessão em andamento para liberar o desafio.</p>`);
-  }
-  if (r.sessaoEmAndamento) {
-    return atalho('raio', `${titulo}<p class="pequeno">Você tem um desafio aberto.</p>
-      <button class="botao botao--secundario" data-acao="continuar">Continuar desafio</button>`);
-  }
-  if (!r.desafioDisponivel) {
-    return atalho('raio', `${titulo}<p class="pequeno suave">Desafio de hoje já feito. Amanhã tem outro.</p>`);
-  }
-  return atalho('raio', `${titulo}<p class="pequeno">Uma questão difícil, estilo SAEB e OBMEP. Acertou, ganha +15 XP extra.</p>
-    <button class="botao botao--secundario" data-acao="desafio">Aceitar desafio</button>`);
-}
-
-// Etapa 8: cartão de "Jogos e laboratórios" (a barra de baixo continua com 4 botões).
-const cardJogos = () => atalho('jogo', `<span class="rotulo">Jogos e laboratórios</span>
-    <p class="pequeno">Partidas rápidas valem moedas, até 3 por dia. E os laboratórios para mexer nos números.</p>
-    <a class="botao botao--secundario" href="#/jogos" data-cartao="jogos">Abrir os jogos</a>`);
-
-function cardTarefa(r) {
-  const t = r.tarefaProfessor;
-  if (!t) return '';
-  const hab = t.habilidades?.[0] || '';
-  return `<section class="card card--destaque pilha-sm">
-    <span class="rotulo">Tarefa do professor</span>
-    <strong>${esc(t.titulo)}</strong>
-    ${t.recado ? `<p class="pequeno">${esc(t.recado)}</p>` : ''}
-    ${hab ? `<a class="botao botao--compacto" href="#/habilidade/${esc(hab)}">Praticar ${esc(hab)}</a>` : ''}
-  </section>`;
-}
-
-function cardSemana(r) {
-  const s = r.resumoSemana;
-  if (!s || !s.questoes) return '';
-  return `<section class="card pilha-sm"><span class="rotulo">Sua semana (últimos 7 dias)</span>
-    <p class="pequeno">${s.dias} ${s.dias === 1 ? 'dia' : 'dias'} de estudo · ${s.questoes} questões · ${s.pct}% de acerto.</p></section>`;
-}
-
-function cardChefao(r) {
-  if (r.sessaoEmAndamento || !r.chefoes?.length) return '';
-  return r.chefoes.map((b) => `<section class="card atalho" data-bimestre="${b}">
-    <span class="atalho__icone" style="color:var(--bim)">${svgChefao(b)}</span>
-    <div class="atalho__corpo pilha-sm">
-      <span class="rotulo">Chefão do ${NOME_BIMESTRE[b]}</span>
-      <p class="pequeno">15 questões do bimestre. Acerte 12 (80%) para conquistar o troféu!</p>
-      <button class="botao botao--secundario" data-acao="chefao" data-bimestre="${b}">Enfrentar chefão</button>
-    </div></section>`).join('');
-}
-
-function cardDiagnostica(r) {
-  if (r.sessaoEmAndamento || !r.diagnosticas.length) return '';
-  return r.diagnosticas.map((b) => atalho('lapis', `<span class="rotulo">Diagnóstica do ${NOME_BIMESTRE[b]}</span>
-    <p class="pequeno">2 questões por habilidade, cerca de 15 minutos. Ela mostra por onde começar. Não vale XP de acerto.</p>
-    <button class="botao botao--secundario" data-acao="diagnostica" data-bimestre="${b}">Fazer a diagnóstica</button>`)).join('');
-}
-
-function cardHabilidade(r) {
-  if (!r.habilidade) return '';
-  const d = r.dominioAtual;
-  const pct = d.percentual === null ? 'Ainda sem respostas' : `${d.percentual}% de acerto nas últimas 10`;
-  const reforco = d.situacao === 'reforco'
-    ? '<p class="pequeno">Vamos reforçar: as questões ficam mais fáceis. Que tal rever a lição?</p>' : '';
-  const barra = d.percentual === null ? '' : `<div class="barra-progresso barra-progresso--dominio" aria-hidden="true">
-    <span style="width:${d.percentual}%"></span></div>`;
-  const rotHab = visualAtual() === 'arquipelago' ? 'Sua parada agora' : 'Sua habilidade agora';
-  return atalho('livro', `<span class="rotulo">${rotHab} ${htmlMedalha(d.medalha)}</span>
-    <p><strong>${esc(r.habilidade.titulo)}</strong></p>
-    <p class="pequeno suave">${NOME_SITUACAO[d.situacao]} · ${pct}</p>${barra}${reforco}
-    <a class="botao botao--fantasma botao--compacto" href="#/habilidade/${r.habilidade.codigo}">Lição, ficha e treino</a>`);
-}
-
-function cardMedalhas(r) {
-  if (r.semLiberacao) return '';
-  const m = r.medalhas;
-  return `<section class="card pilha-sm" aria-label="Suas medalhas">
-    <div class="linha linha--entre"><span class="rotulo">${visualAtual() === 'arquipelago' ? 'Seu tesouro' : 'Suas medalhas'}</span><a class="pequeno link" href="#/mapa">Ver o ${palavra('mapa').toLowerCase()}</a></div>
-    <div class="medalhas">
-      ${['bronze', 'prata', 'ouro'].map((t) => `<span class="medalhas__item ${m[t] ? '' : 'medalhas__item--vazio'}">
-        <span class="medalha medalha--${t}" aria-hidden="true">${ICONES.medalha}</span><strong>${m[t]}</strong><small>${t}</small></span>`).join('')}
-    </div>
-  </section>`;
-}
-
-function cardExportacao(r) {
-  if (!r.lembrarExportacao) return '';
-  const texto = r.nuncaExportou
-    ? 'Você ainda não enviou seu progresso ao professor.'
-    : `Faz ${r.diasSemExportar} dias que você não envia seu progresso.`;
-  return `<section class="card card--alerta pilha-sm" role="status">
-    <strong>Hora de exportar</strong>
-    <p class="pequeno">${texto} Exporte e entregue o arquivo ao professor.</p>
-    <a class="botao botao--compacto" href="#/perfil/exportar">Exportar agora</a>
-  </section>`;
-}
-
-function lousa(r) {
-  const p = r.progresso;
-  const inicial = esc((r.nome || '?').trim().charAt(0).toUpperCase());
-  return `<section class="lousa" aria-label="Seu progresso">
-    <div class="lousa__topo">
-      <span class="lousa__avatar" aria-hidden="true">${inicial}</span>
-      <div class="lousa__ola"><span>Olá,</span><h1>${esc(r.nome)}</h1></div>
-    </div>
-    <div class="selos" aria-label="Seus números">
-      <span class="selo selo--chama" title="dias seguidos">${ICONES.chama}${p.streak_atual} <small>${p.streak_atual === 1 ? 'dia' : 'dias'}<span class="sr"> seguidos</span></small></span>
-      <span class="selo selo--estrela">${ICONES.estrela}${formatarNumero(p.xp_total)} <small>XP</small></span>
-      <span class="selo selo--moeda">${ICONES.moeda}${formatarNumero(p.moedas)} <small>moedas</small></span>
-    </div>
-    ${visualAtual() === 'arquipelago' ? ilhaTopoSvg(r.habilidade?.bimestre || 1, NOME_BIMESTRE[r.habilidade?.bimestre || 1]) : ''}
-    <div class="lousa__nivel">
-      <div class="linha linha--entre"><strong>Nível ${r.nivel.nivel} · ${nomeDoNivel(r.nivel.nivel)}</strong>
-        <span>${r.nivel.faltam ? `faltam ${r.nivel.faltam} XP` : 'nível máximo'}</span></div>
-      <div class="barra-progresso" role="progressbar" aria-valuemin="0" aria-valuemax="100"
-        aria-valuenow="${r.nivel.percentual}"><span style="width:${r.nivel.percentual}%"></span></div>
-      <p class="lousa__nota">${textoStreak(r)} ${r.freezeDisponivel
-    ? 'Proteção da semana disponível.' : 'Proteção da semana já usada.'}</p>
-    </div>
-    ${missao(r)}
-  </section>`;
+// Astronauta da bolinha de agora: a pose e a frase vêm do momento (js/motor/falas.js). Sem arquivo, a trilha fica sem ele.
+async function montarMascote(r, dia, par) {
+  const textos = await carregarFalas();
+  if (!textos) return null;
+  const fala = falaDaInicio(textos, r, { dia, hora: new Date().getHours(), nome: r.nome, par: Boolean(par) });
+  const svg = htmlMascote(await carregarPose(fala.pose), 'mascote--respira');
+  const rodape = par ? `Par ativo${par.fim ? ` até ${formatarDiaBr(par.fim)}` : ''}` : '';
+  return svg ? { svg, par: fala.pose === 'par', fala: htmlFala({ ...fala, rodape: fala.pose === 'par' ? rodape : '' }) } : null;
 }
 
 export async function render(container, params, { navegar }) {
-  const [r, miniLivre] = await Promise.all([resumoHome(), miniDaSemanaDisponivel()]);
-  const curiosidade = await cardCuriosidade(r);
+  const [r, miniLivre, mapa, desafios] = await Promise.all([resumoHome(), miniDaSemanaDisponivel(), resumoMapa(), desafiosAbertos()]);
+  const dia = hoje();
+  const ctx = {
+    dia, miniLivre, desafios, vistos: lerStoriesVistos(dia), instalar: instalarEmAberto(), ios: emIphone(),
+    novosVisuais: mostrarAvisoVisuais(), passagem: mostrarAvisoPassagem(), curiosidade: await textoCuriosidade(r)
+  };
+  if (container.isConnected === false) return; // outra tela já abriu por cima
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
-  container.innerHTML = `
-    <div class="pilha grade-home">
-      <div class="pilha">${lousa(r)}</div>
-      <div class="pilha">${cartaoNovosVisuais()}${cartaoInstalarHome()}${cardProva(r)}${cardExportacao(r)}${cardTarefa(r)}${cardDiagnostica(r)}${cardChefao(r)}${cardDesafio(r)}${cardSemana(r)}${cardMini(r, miniLivre)}${cardCodigo(r)}${cardHabilidade(r)}${cardMedalhas(r)}${cardJogos()}${curiosidade}</div>
-    </div>`;
+  const trilha = montarTrilha(mapa.bimestres, r.habilidade, { chefoes: r.chefoes || [], trofeus: r.trofeus || [] });
+  const balao = trilha.agora ? botaoAgora(r) : null;
+  const par = (await situacaoPar().catch(() => ({ ativo: null }))).ativo;
+  const mascote = trilha.agora ? await montarMascote(r, dia, par) : null;
+  container.innerHTML = `${htmlEstrelasFundo()}<div class="pilha inicio-trilha"><div data-stories></div></div>`;
+  const raiz = container.querySelector('.inicio-trilha');
+  const stories = ligarStories(raiz, r, ctx, navegar);
+  const ferias = htmlFerias(await situacaoFerias());
+  raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${ferias}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao, mascote)}`;
 
-  ligarSimulados(container, navegar);
-  ligarAparelho(container);
-  ligarAvisoVisuais(container);
-  container.querySelectorAll('[data-acao]').forEach((botao) => {
-    botao.addEventListener('click', async () => {
-      botao.disabled = true;
-      const acao = botao.dataset.acao;
-      let sessao;
-      if (acao === 'continuar') sessao = true;
-      else if (acao === 'missao') sessao = await iniciarMissao();
-      else if (acao === 'desafio') sessao = await iniciarDesafio();
-      else if (acao === 'chefao') sessao = await iniciarChefao(Number(botao.dataset.bimestre));
-      else sessao = await iniciarDiagnostica(Number(botao.dataset.bimestre));
-      if (!sessao) {
-        toast('Não há questões disponíveis agora.');
-        botao.disabled = false;
-        return;
-      }
-      navegar('pratica');
-    });
+  // Os toques são ligados antes de qualquer espera: com o conteúdo grande, buscar as missões leva uns instantes
+  // e um toque nesse intervalo se perdia (o botão já aparecia, mas ainda não respondia).
+  ligarTrilha(raiz, trilha, balao);
+  ligarMascote(raiz);
+  raiz.addEventListener('click', async (e) => {
+    const botao = e.target.closest('[data-acao]');
+    if (!botao) return;
+    botao.disabled = true;
+    if (!await executarAcao(botao.dataset.acao, botao.dataset.bimestre, navegar)) botao.disabled = false;
   });
+  montarMissoes(raiz, await obterMissoesHoje().catch(() => null)); // P5d
+  container.querySelector('.no--agora')?.scrollIntoView({ block: 'center' });
+  mostrarBausPendentes(); // P5d: baú que ficou para abrir (ex.: app fechado no meio)
 }

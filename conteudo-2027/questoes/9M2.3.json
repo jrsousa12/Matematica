@@ -378,5 +378,1462 @@
     "correta": false,
     "explicacao_acerto": "Correto! A afirmação é falsa: se o lado dobra (2L), a área passa a ser (2L)² = 4L², ou seja, quadruplica!",
     "explicacao_erro": "A afirmação é falsa: dobrar o lado multiplica a área por 4 (2² = 4)."
+  },
+  {
+    "id": "9M2.3_q051",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha de lado 1 cm, qual é a área do retângulo R?",
+    "alternativas": [
+      "8 cm²",
+      "6 cm²",
+      "10 cm²",
+      "12 cm²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A = 4 × 2 = 8 cm².",
+    "explicacao_erro": "Multiplicando base (4) pela altura (2): 8 cm².",
+    "explicacao_alternativas": {
+      "B": "6 cm² não confere: erro de contagem.",
+      "C": "Erro de multiplicação.",
+      "D": "Calculou o perímetro."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "rotulo": "R"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q052",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha (lado 1 m), qual é a área do quadrado Q?",
+    "alternativas": [
+      "6 m²",
+      "9 m²",
+      "12 m²",
+      "16 m²"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! A = 3 × 3 = 9 m².",
+    "explicacao_erro": "Área do quadrado = lado × lado = 9 m².",
+    "explicacao_alternativas": {
+      "A": "Erro de multiplicação.",
+      "C": "Calculou o perímetro.",
+      "D": "16 m² não confere: usou lado 4."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 5,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "rotulo": "Q"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q053",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela traz base e altura de um triângulo. Qual é a sua área?",
+    "alternativas": [
+      "30 cm²",
+      "20 cm²",
+      "15 cm²",
+      "40 cm²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A = (6 × 5) ÷ 2 = 15 cm².",
+    "explicacao_erro": "Área do triângulo = (base × altura) ÷ 2 = 15 cm².",
+    "explicacao_alternativas": {
+      "B": "20 cm² não confere: erro de divisão.",
+      "A": "Esqueceu de dividir por 2.",
+      "D": "40 cm² não confere: erro de cálculo."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Triângulo",
+        "cabecalho": [
+          "Medida",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Base",
+            "6 cm"
+          ],
+          [
+            "Altura",
+            "5 cm"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q054",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha de lado 1 u, qual é a área do triângulo T?",
+    "alternativas": [
+      "3 u²",
+      "12 u²",
+      "9 u²",
+      "6 u²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A = (4 × 3) ÷ 2 = 6 u².",
+    "explicacao_erro": "Base 4 e altura 3: (4 × 3) ÷ 2 = 6 u².",
+    "explicacao_alternativas": {
+      "A": "3 u² não confere: dividiu por 4.",
+      "C": "9 u² não confere: erro de cálculo.",
+      "B": "Esqueceu de dividir por 2."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 5,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "rotulo": "T"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q055",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de colunas mostra as áreas (em m²) de três cômodos. Qual é a área total?",
+    "alternativas": [
+      "50 m²",
+      "46 m²",
+      "42 m²",
+      "54 m²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 20 + 18 + 12 = 50 m².",
+    "explicacao_erro": "Somando as três colunas: 20 + 18 + 12 = 50 m².",
+    "explicacao_alternativas": {
+      "C": "42 m² não confere: soma menor.",
+      "B": "46 m² não confere: soma menor.",
+      "D": "54 m² não confere: soma maior."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Área (m²)",
+        "categorias": [
+          "Sala",
+          "Quarto",
+          "Coz."
+        ],
+        "series": [
+          {
+            "nome": "m²",
+            "valores": [
+              20,
+              18,
+              12
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q056",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela indica as diagonais de um losango. Qual é a área em cm²? (A = D × d ÷ 2)",
+    "resposta": "24",
+    "erros_previstos": [
+      {
+        "resposta": "48",
+        "motivo": "Esqueceu de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! A = (8 × 6) ÷ 2 = 24 cm².",
+    "explicacao_erro": "Multiplicando as diagonais e dividindo por 2: 24 cm².",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Losango",
+        "cabecalho": [
+          "Diagonal",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Maior (D)",
+            "8 cm"
+          ],
+          [
+            "Menor (d)",
+            "6 cm"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q057",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha (lado 1 cm), qual é a área do paralelogramo P de base 4 e altura 2?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "Somou 4 + 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! A = base × altura = 4 × 2 = 8 cm².",
+    "explicacao_erro": "Área do paralelogramo = 4 × 2 = 8 cm².",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "rotulo": "P"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q058",
+    "habilidade": "9M2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadrado de lado 5 cm (tabela) tem área de 25 cm².",
+    "correta": true,
+    "explicacao_acerto": "Correto! 5 × 5 = 25 cm².",
+    "explicacao_erro": "A área do quadrado é lado²: 25 cm².",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadrado",
+        "cabecalho": [
+          "Dado",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Lado",
+            "5 cm"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q059",
+    "habilidade": "9M2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A área do retângulo da malha (5 × 1) é igual a 12 unidades quadradas.",
+    "correta": false,
+    "explicacao_acerto": "Correto! 12 é o perímetro; a área é 5 × 1 = 5 u².",
+    "explicacao_erro": "Área = base × altura = 5 u².",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 3,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "rotulo": "F"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q060",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela mostra base maior, base menor e altura de um trapézio. Qual é a sua área?",
+    "alternativas": [
+      "15 m²",
+      "20 m²",
+      "25 m²",
+      "40 m²"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! A = (6 + 4) × 4 ÷ 2 = 20 m².",
+    "explicacao_erro": "Somando as bases (10), multiplicando pela altura (4) e dividindo por 2: 20 m².",
+    "explicacao_alternativas": {
+      "A": "15 m² não confere: erro de soma.",
+      "C": "25 m² não confere: erro de cálculo.",
+      "D": "Esqueceu de dividir por 2."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Trapézio",
+        "cabecalho": [
+          "Dado",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "B",
+            "6 m"
+          ],
+          [
+            "b",
+            "4 m"
+          ],
+          [
+            "h",
+            "4 m"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q061",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a área de um quadrado de lado 8 m?",
+    "alternativas": [
+      "16 m²",
+      "32 m²",
+      "64 m²",
+      "80 m²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 8 × 8 = 64 m².",
+    "explicacao_erro": "Área do quadrado = lado² = 64 m².",
+    "explicacao_alternativas": {
+      "A": "16 m² não confere: 2 × 8.",
+      "B": "32 m² não confere: perímetro.",
+      "D": "80 m² não confere: erro de conta."
+    }
+  },
+  {
+    "id": "9M2.3_q062",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma sala retangular mede 7 m por 4 m. Qual é a sua área?",
+    "alternativas": [
+      "11 m²",
+      "22 m²",
+      "32 m²",
+      "28 m²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 7 × 4 = 28 m².",
+    "explicacao_erro": "A resposta correta é 28 m² (7 × 4 = 28 m²).",
+    "explicacao_alternativas": {
+      "A": "11 m² não confere: somou.",
+      "B": "22 m² não confere: perímetro.",
+      "C": "32 m² não confere: erro de tabuada."
+    }
+  },
+  {
+    "id": "9M2.3_q063",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem base 10 cm e altura 6 cm. Qual é a sua área?",
+    "alternativas": [
+      "30 cm²",
+      "16 cm²",
+      "40 cm²",
+      "60 cm²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! (10 × 6) ÷ 2 = 30 cm².",
+    "explicacao_erro": "Base × altura ÷ 2 = 30 cm².",
+    "explicacao_alternativas": {
+      "B": "16 cm² não confere: somou.",
+      "C": "40 cm² não confere: erro de conta.",
+      "D": "Não dividiu por 2."
+    }
+  },
+  {
+    "id": "9M2.3_q064",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um quadrado tem área 49 cm². Quanto mede o lado?",
+    "alternativas": [
+      "6 cm",
+      "7 cm",
+      "8 cm",
+      "12,25 cm"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! √49 = 7 cm.",
+    "explicacao_erro": "Como 7 × 7 = 49, o lado mede 7 cm.",
+    "explicacao_alternativas": {
+      "A": "6 cm não confere: 6² = 36.",
+      "C": "8 cm não confere: 8² = 64.",
+      "D": "12,25 cm não confere: dividiu por 4."
+    }
+  },
+  {
+    "id": "9M2.3_q065",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um paralelogramo tem base 9 m e altura 5 m. Qual é a área?",
+    "alternativas": [
+      "14 m²",
+      "22,5 m²",
+      "45 m²",
+      "28 m²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 9 × 5 = 45 m².",
+    "explicacao_erro": "Área do paralelogramo = base × altura = 45 m².",
+    "explicacao_alternativas": {
+      "A": "14 m² não confere: somou.",
+      "B": "22,5 m² não confere: dividiu por 2.",
+      "D": "28 m² não confere: perímetro."
+    }
+  },
+  {
+    "id": "9M2.3_q066",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um retângulo tem área 36 m² e largura 4 m. Qual é o comprimento em metros?",
+    "resposta": "9",
+    "erros_previstos": [
+      {
+        "resposta": "32",
+        "motivo": "Subtraindo em vez de dividir."
+      }
+    ],
+    "explicacao_acerto": "Correto! 36 ÷ 4 = 9 m.",
+    "explicacao_erro": "Comprimento = Área ÷ largura = 9 m."
+  },
+  {
+    "id": "9M2.3_q067",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a área (em cm²) de um losango de diagonais 10 cm e 4 cm?",
+    "resposta": "20",
+    "erros_previstos": [
+      {
+        "resposta": "40",
+        "motivo": "Esqueceu de dividir por 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! (10 × 4) ÷ 2 = 20 cm².",
+    "explicacao_erro": "Área = (D × d) ÷ 2 = 20 cm²."
+  },
+  {
+    "id": "9M2.3_q068",
+    "habilidade": "9M2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A área de um triângulo de base 8 cm e altura 4 cm é 32 cm².",
+    "correta": false,
+    "explicacao_acerto": "Correto! Faltou dividir por 2: (8 × 4) ÷ 2 = 16 cm².",
+    "explicacao_erro": "Área do triângulo = 16 cm²."
+  },
+  {
+    "id": "9M2.3_q069",
+    "habilidade": "9M2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois retângulos de 4 × 3 e 6 × 2 possuem a mesma área (12).",
+    "correta": true,
+    "explicacao_acerto": "Correto! 4 × 3 = 12 e 6 × 2 = 12.",
+    "explicacao_erro": "Ambos têm área igual a 12."
+  },
+  {
+    "id": "9M2.3_q070",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a área de um trapézio com bases 8 cm e 2 cm e altura 6 cm?",
+    "alternativas": [
+      "24 cm²",
+      "60 cm²",
+      "48 cm²",
+      "30 cm²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (8 + 2) × 6 ÷ 2 = 30 cm².",
+    "explicacao_erro": "A resposta correta é 30 cm² ((8 + 2) × 6 ÷ 2 = 30 cm²).",
+    "explicacao_alternativas": {
+      "A": "24 cm² não confere: erro de cálculo.",
+      "C": "48 cm² não confere: erro de cálculo.",
+      "B": "Não dividiu por 2."
+    }
+  },
+  {
+    "id": "9M2.3_q071",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha (lado 1 m), qual é a área do polígono em forma de \"L\"?",
+    "alternativas": [
+      "12 m²",
+      "10 m²",
+      "8 m²",
+      "14 m²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Dividindo em dois retângulos: (4 × 2) + (2 × 2) = 8 + 4 = 12 m².",
+    "explicacao_erro": "Ou subtraindo do quadrado 4 × 4 o recorte 2 × 2: 16 − 4 = 12 m².",
+    "explicacao_alternativas": {
+      "C": "Contou menos quadradinhos.",
+      "B": "10 m² não confere: faltaram 2 m².",
+      "D": "14 m² não confere: contou a mais."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 5,
+        "linhas": 5,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "rotulo": "L"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q072",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um círculo tem raio 4 cm (tabela). Usando π = 3,14, qual é a área do círculo (A = πr²)?",
+    "alternativas": [
+      "12,56 cm²",
+      "50,24 cm²",
+      "25,12 cm²",
+      "64 cm²"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! A = 3,14 × 4² = 3,14 × 16 = 50,24 cm².",
+    "explicacao_erro": "Elevamos o raio ao quadrado (16) e multiplicamos por 3,14: 50,24 cm².",
+    "explicacao_alternativas": {
+      "A": "Usou r em vez de r².",
+      "C": "Calculou o comprimento (2πr).",
+      "D": "Arredondou π para 4."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Círculo",
+        "cabecalho": [
+          "Dado",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Raio (r)",
+            "4 cm"
+          ],
+          [
+            "π",
+            "3,14"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q073",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma parede retangular de 5 m × 3 m tem uma janela de 2 m × 1 m (tabela). Qual é a área a ser pintada?",
+    "alternativas": [
+      "12 m²",
+      "15 m²",
+      "13 m²",
+      "17 m²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Parede = 15 m²; janela = 2 m²; área = 15 − 2 = 13 m².",
+    "explicacao_erro": "Subtraímos a área da janela (2 m²) da parede (15 m²): 13 m².",
+    "explicacao_alternativas": {
+      "A": "Subtraiu 3 em vez de 2.",
+      "B": "Não descontou a janela.",
+      "D": "Somou em vez de subtrair."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Pintura",
+        "cabecalho": [
+          "Parte",
+          "Dimensão"
+        ],
+        "linhas": [
+          [
+            "Parede",
+            "5 m × 3 m"
+          ],
+          [
+            "Janela",
+            "2 m × 1 m"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q074",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um piso de 4 m × 3 m (tabela) será coberto por ladrilhos quadrados de área 0,25 m². Quantos ladrilhos são necessários?",
+    "resposta": "48",
+    "erros_previstos": [
+      {
+        "resposta": "12",
+        "motivo": "Respondeu apenas a área do piso."
+      }
+    ],
+    "explicacao_acerto": "Correto! Área = 12 m²; 12 ÷ 0,25 = 48 ladrilhos.",
+    "explicacao_erro": "Cada metro quadrado leva 4 ladrilhos: 12 × 4 = 48.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Revestimento",
+        "cabecalho": [
+          "Item",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Piso",
+            "4 m × 3 m"
+          ],
+          [
+            "Ladrilho",
+            "0,25 m²"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q075",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se dobrarmos o lado do quadrado da malha (de 2 para 4), a área será multiplicada por:",
+    "alternativas": [
+      "2",
+      "3",
+      "8",
+      "4"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! De 2² = 4 para 4² = 16: multiplicada por 4.",
+    "explicacao_erro": "Em figuras semelhantes, a área varia com o quadrado da razão: 2² = 4.",
+    "explicacao_alternativas": {
+      "A": "O perímetro dobra, mas a área quadruplica.",
+      "B": "Erro de proporção.",
+      "C": "Volume multiplica por 8."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 5,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "rotulo": "Q"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q076",
+    "habilidade": "9M2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um setor de 25% de um círculo de área 80 cm² (gráfico) tem área exata de 20 cm².",
+    "correta": true,
+    "explicacao_acerto": "Correto! 25% de 80 = 80 ÷ 4 = 20 cm².",
+    "explicacao_erro": "A afirmação é verdadeiro (25% de 80 = 80 ÷ 4 = 20 cm²).",
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Setor",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Resto",
+            "valor": 75
+          },
+          {
+            "rotulo": "Setor",
+            "valor": 25
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q077",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um triângulo tem área 24 cm² e base 8 cm (tabela). Qual é a sua altura?",
+    "alternativas": [
+      "6 cm",
+      "4 cm",
+      "3 cm",
+      "8 cm"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! h = (2 × 24) ÷ 8 = 48 ÷ 8 = 6 cm.",
+    "explicacao_erro": "De (8 × h) ÷ 2 = 24, obtemos h = 6 cm.",
+    "explicacao_alternativas": {
+      "C": "Esqueceu de multiplicar a área por 2.",
+      "B": "4 cm não confere: erro de conta.",
+      "D": "8 cm não confere: erro de conta."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Altura",
+        "cabecalho": [
+          "Dado",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Área",
+            "24 cm²"
+          ],
+          [
+            "Base",
+            "8 cm"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q078",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é a área (em u²) do retângulo recortado A (5 × 3 menos 1 × 1) na malha?",
+    "resposta": "14",
+    "erros_previstos": [
+      {
+        "resposta": "15",
+        "motivo": "Não descontou o recorte."
+      }
+    ],
+    "explicacao_acerto": "Correto! 15 − 1 = 14 u².",
+    "explicacao_erro": "Subtraindo 1 quadradinho do retângulo 5 × 3: 14 u².",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 6,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "rotulo": "A"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q079",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma quadra mede 30 m × 20 m (tabela). Pintar cada m² custa R$ 8. Qual é o custo total?",
+    "alternativas": [
+      "R$ 400",
+      "R$ 4 800",
+      "R$ 600",
+      "R$ 6 000"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Área = 600 m²; 600 × 8 = R$ 4 800.",
+    "explicacao_erro": "Multiplicando a área (600 m²) por R$ 8: R$ 4 800.",
+    "explicacao_alternativas": {
+      "A": "R$ 400 não confere: usou perímetro.",
+      "C": "Não multiplicou pelo preço.",
+      "D": "R$ 6 000 não confere: erro de conta."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Orçamento",
+        "cabecalho": [
+          "Dado",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Quadra",
+            "30 m × 20 m"
+          ],
+          [
+            "Custo/m²",
+            "R$ 8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q080",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela traz dois círculos concêntricos (coroa circular): raio externo R = 5 m e interno r = 3 m. Usando π = 3,14, qual é a área da coroa?",
+    "alternativas": [
+      "12,56 m²",
+      "28,26 m²",
+      "50,24 m²",
+      "78,50 m²"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! A = π(R² − r²) = 3,14 × (25 − 9) = 3,14 × 16 = 50,24 m².",
+    "explicacao_erro": "78,50 − 28,26 = 50,24 m².",
+    "explicacao_alternativas": {
+      "A": "Calculou π(R − r)².",
+      "B": "Área do círculo menor.",
+      "D": "Área do círculo maior."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Coroa circular",
+        "cabecalho": [
+          "Dado",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Raio R",
+            "5 m"
+          ],
+          [
+            "Raio r",
+            "3 m"
+          ],
+          [
+            "π",
+            "3,14"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q081",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Na malha (lado 1 u), o quadrado inclinado tem vértices em (1,0), (3,1), (2,3) e (0,2). Qual é a sua área?",
+    "alternativas": [
+      "4 u²",
+      "9 u²",
+      "6 u²",
+      "5 u²"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Envolvemos em um quadrado 3 × 3 (área 9) e tiramos 4 triângulos de área 1 cada: 9 − 4 = 5 u².",
+    "explicacao_erro": "Pelo teorema de Pitágoras, o lado é √(2² + 1²) = √5; logo a área é (√5)² = 5 u².",
+    "explicacao_alternativas": {
+      "A": "Subestimou a área.",
+      "C": "6 u² não confere: superestimou.",
+      "B": "Área do quadrado envolvente 3 × 3."
+    },
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 4,
+        "linhas": 4,
+        "eixos": true,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "rotulo": "Q"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q082",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um trapézio tem área 60 m², altura 6 m e base maior 12 m (tabela). Quanto mede a base menor em metros?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Esqueceu de subtrair a base maior corretamente."
+      }
+    ],
+    "explicacao_acerto": "Correto! (12 + b) × 6 ÷ 2 = 60 ⇒ 12 + b = 20 ⇒ b = 8 m.",
+    "explicacao_erro": "2 × 60 ÷ 6 = 20; 20 − 12 = 8 m.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Trapézio",
+        "cabecalho": [
+          "Dado",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Área",
+            "60 m²"
+          ],
+          [
+            "h",
+            "6 m"
+          ],
+          [
+            "B",
+            "12 m"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q083",
+    "habilidade": "9M2.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um jardim retangular de 10 m × 6 m terá uma calçada de 1 m de largura em toda a volta externa (tabela). Qual é a área apenas da calçada?",
+    "alternativas": [
+      "36 m²",
+      "32 m²",
+      "40 m²",
+      "96 m²"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Total com calçada: 12 × 8 = 96 m². Calçada = 96 − 60 = 36 m².",
+    "explicacao_erro": "As dimensões aumentam 2 m em cada direção (1 m de cada lado): 96 − 60 = 36 m².",
+    "explicacao_alternativas": {
+      "B": "Esqueceu os 4 cantos.",
+      "C": "40 m² não confere: erro de conta.",
+      "D": "96 m² não confere: área total."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Calçada externa",
+        "cabecalho": [
+          "Parte",
+          "Dimensão"
+        ],
+        "linhas": [
+          [
+            "Jardim",
+            "10 m × 6 m"
+          ],
+          [
+            "Largura da calçada",
+            "1 m"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q084",
+    "habilidade": "9M2.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A área de um semicírculo de raio 6 m (usando π = 3,14 na tabela) é igual a quantos m²?",
+    "resposta": "56,52",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "113,04",
+        "motivo": "Calculou o círculo inteiro."
+      }
+    ],
+    "explicacao_acerto": "Correto! (3,14 × 6²) ÷ 2 = 113,04 ÷ 2 = 56,52 m².",
+    "explicacao_erro": "Metade da área do círculo de raio 6: 56,52 m².",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Semicírculo",
+        "cabecalho": [
+          "Dado",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Raio",
+            "6 m"
+          ],
+          [
+            "π",
+            "3,14"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9M2.3_q085",
+    "habilidade": "9M2.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se o raio de um círculo for triplicado (tabela), sua área será multiplicada por 9.",
+    "correta": true,
+    "explicacao_acerto": "Correto! 3² = 9.",
+    "explicacao_erro": "A área depende de r², portanto triplicar o raio multiplica a área por 9.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Escala",
+        "cabecalho": [
+          "Raio",
+          "Fator na área"
+        ],
+        "linhas": [
+          [
+            "r",
+            "1"
+          ],
+          [
+            "3r",
+            "3² = 9"
+          ]
+        ]
+      }
+    }
   }
 ]

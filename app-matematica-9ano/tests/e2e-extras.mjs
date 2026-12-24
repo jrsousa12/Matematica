@@ -35,7 +35,7 @@ const css = await page.evaluate(() => [...document.styleSheets].flatMap((s) => {
 ok(css, 'há regras de impressão no CSS');
 
 // F10.7: tabelas interativas
-await P.abrir('#/perfil');
+await P.abrir('#/estudar');
 await page.waitForSelector('a[href="#/tabelas"]');
 await page.click('a[href="#/tabelas"]');
 await page.waitForSelector('.tabela-cores');

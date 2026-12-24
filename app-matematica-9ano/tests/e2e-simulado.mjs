@@ -2,7 +2,7 @@
 // resultado com revisão das erradas, "uma vez" por semana e por código, exportação 2.0 e restaurar em outro celular.
 // Uso: servidor na porta 8080 e  node tests/e2e-simulado.mjs
 import { readFileSync } from 'node:fs';
-import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+import { chromium, conferidor, novaPessoa, acionarStory } from './auxiliar-e2e.mjs';
 import { criarCodigoSimulado, mascaraDe, habilidadesDoBimestre } from '../js/motor/codigo-simulado.js';
 import { validarSnapshot } from '../../painel-professor-9ano/js/import/validator.js';
 
@@ -34,14 +34,18 @@ async function responderProva(P, acertar) {
 }
 
 // ---- Mini-simulado: só depois da missão do dia
-ok((await texto()).includes('Fica disponível depois da missão de hoje'), 'mini aparece, mas só depois da missão');
-ok((await page.locator('[data-simulado=mini]').count()) === 0, 'sem botão do mini antes da missão');
+ok((await page.locator('[data-story=mini]').count()) === 0 && !(await texto()).includes('Mini-simulado da semana'), 'Início: sem cartão do mini antes da missão');
+await A.abrir('#/praticar/simulado');
+ok((await texto()).includes('Fica disponível depois da missão de hoje'), 'Praticar: o mini aparece, mas só depois da missão');
+ok((await page.locator('[data-story=mini]').count()) === 0, 'sem story do mini antes da missão');
+await A.abrir('#/home');
 await page.click('[data-acao=missao]'); await page.waitForSelector('#comecar'); await page.click('#comecar'); await page.waitForTimeout(300);
 await A.responderSessao();
 await A.abrir('#/home');
 const xpAntes = (await A.ler('progresso', 'aluno')).xp_total;
 const streakAntes = (await A.ler('progresso', 'aluno')).streak_atual;
-await page.click('[data-simulado=mini]'); await page.waitForTimeout(300);
+await acionarStory(page, 'mini');
+await page.waitForFunction(() => document.getElementById('titulo-pagina').textContent === 'Mini-simulado', null, { timeout: 10000 }).catch(() => {}); // espera a tela
 ok((await page.locator('#titulo-pagina').innerText()) === 'Mini-simulado', 'título do mini-simulado');
 const acertosMini = await responderProva(A, (i) => i % 3 !== 0);
 ok((await texto()).toLowerCase().includes('mini-simulado concluído'), 'resultado do mini-simulado');
@@ -60,13 +64,15 @@ ok(prog.xp_total - xpAntes >= acertosMini * 10 + erradasMini * 2 + 20, 'XP de ca
 ok(prog.streak_atual === streakAntes, 'simulado não mexe na sequência de dias');
 ok((await A.ler('revisao_hab')).some((f) => respMini.some((r) => !r.correta && r.questao_id === f.item)), 'erradas do mini entram na revisão');
 await A.abrir('#/home');
+ok((await page.locator('[data-story=mini]').count()) === 0 && !(await texto()).includes('Mini-simulado da semana'), 'Início: o mini feito sai dos stories');
+await A.abrir('#/praticar/simulado');
 ok((await texto()).includes('Mini-simulado desta semana feito'), 'mini não pode ser repetido na mesma semana');
-await A.dia('2027-02-21'); await A.abrir('#/home');
+await A.dia('2027-02-21'); await A.abrir('#/praticar/simulado');
 ok((await texto()).includes('Mini-simulado desta semana feito'), 'domingo ainda é a mesma semana');
-await A.dia('2027-02-22'); await A.abrir('#/home');
+await A.dia('2027-02-22'); await A.abrir('#/praticar/simulado');
 ok((await texto()).includes('Fica disponível depois da missão de hoje'), 'na segunda seguinte tem mini de novo');
 
-// ---- Simulado com código
+// ---- Simulado com código (cartão só em Praticar > Simulado desde a P3c)
 await page.fill('#codigo-simulado', 'S-2222-2222'); await page.click('#form-simulado button');
 await page.waitForTimeout(300);
 ok((await page.locator('#erro-simulado').innerText()).includes('não reconhecido'), 'código errado é recusado com mensagem');
@@ -75,6 +81,7 @@ await page.waitForTimeout(400);
 ok((await page.locator('#titulo-pagina').innerText()) === 'Simulado', 'código certo (minúsculo, com espaços) abre o simulado');
 const plano = (await A.ler('config', 'sessao_atual')).value.plano.map((i) => i.questao_id);
 await A.abrir('#/home');
+await page.getByText(/simulado em andamento/i).first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
 ok((await texto()).toLowerCase().includes('simulado em andamento'), 'simulado começado aparece para continuar');
 await page.click('[data-acao=continuar]'); await page.waitForTimeout(300);
 await responderProva(A, () => true);
@@ -85,13 +92,14 @@ ok(sim && sim.codigo === CODIGO && sim.total === 5, 'sessão simulado_codigo gra
 
 // Mesma prova em outro celular
 const B = await novaPessoa(browser, '2027-02-22');
-await B.abrir(); await B.cadastrar('Outro Aluno');
-await B.page.fill('#codigo-simulado', CODIGO); await B.page.click('#form-simulado button'); await B.page.waitForTimeout(400);
+await B.abrir(); await B.cadastrar('Outro Aluno'); await B.abrir('#/praticar/simulado');
+await B.page.fill('#codigo-simulado', CODIGO); await B.page.click('#form-simulado button');
+for (let i = 0; i < 50 && !(await B.ler('config', 'sessao_atual'))?.value; i++) await B.page.waitForTimeout(100); // espera a prova ser gravada
 const planoB = (await B.ler('config', 'sessao_atual')).value.plano.map((i) => i.questao_id);
 ok(JSON.stringify(planoB) === JSON.stringify(plano), 'o mesmo código monta a mesma prova em outro celular');
 
 // Código já feito mostra o resultado
-await A.abrir('#/home');
+await A.abrir('#/praticar/simulado');
 await page.fill('#codigo-simulado', CODIGO); await page.click('#form-simulado button'); await page.waitForTimeout(600);
 ok((await texto()).includes('Você fez este simulado em 22/02/2027'), 'código já feito mostra o resultado de novo');
 
@@ -110,7 +118,7 @@ const C = await novaPessoa(browser, '2027-02-17');
 await C.abrir();
 await C.page.click('#restaurar'); await C.page.fill('#texto-progresso', json);
 await C.page.click('[data-acao=restaurar]'); await C.page.waitForTimeout(900);
-await C.abrir('#/home');
+await C.abrir('#/praticar/simulado');
 ok((await C.page.locator('body').innerText()).includes('Mini-simulado desta semana feito'), 'restaurado: mini da semana continua feito');
 await C.page.fill('#codigo-simulado', CODIGO); await C.page.click('#form-simulado button'); await C.page.waitForTimeout(600);
 ok((await C.page.locator('body').innerText()).includes('Você fez este simulado'), 'restaurado: código já feito continua feito');

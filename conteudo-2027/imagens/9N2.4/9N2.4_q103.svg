@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Tabela com intervalos de saída de três linhas de barco: Linha A 18 min, Linha B 24 min, Linha C 36 min."><rect width="400" height="300" fill="#ffffff"/>
+    <rect x="45" y="55" width="310" height="190" fill="#ffffff" stroke="#1a1f36" stroke-width="2.5"/>
+    <rect x="45" y="55" width="310" height="46" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2.5"/>
+    <line x1="200" y1="55" x2="200" y2="245" stroke="#1a1f36" stroke-width="2"/>
+    <line x1="45" y1="149" x2="355" y2="149" stroke="#c9d1e3" stroke-width="2"/>
+    <line x1="45" y1="197" x2="355" y2="197" stroke="#c9d1e3" stroke-width="2"/>
+    <text x="122" y="84" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">Linha</text>
+    <text x="277" y="84" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">Intervalo</text>
+    <text x="122" y="131" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">Linha A</text>
+    <text x="277" y="131" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#2a52be" font-weight="bold">18 min</text>
+    <text x="122" y="179" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">Linha B</text>
+    <text x="277" y="179" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#2a52be" font-weight="bold">24 min</text>
+    <text x="122" y="227" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1a1f36">Linha C</text>
+    <text x="277" y="227" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#2a52be" font-weight="bold">36 min</text>
+    </svg>

@@ -1,0 +1,70 @@
+[
+  {
+    "codigo": "9G1.9-L5-01",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na figura, as retas r e s nunca se encontram e mantêm sempre a mesma distância entre si. Elas são:",
+    "imagem": {
+      "descricao": "Duas retas horizontais paralelas r e s."
+    },
+    "alternativas": [
+      "paralelas",
+      "perpendiculares",
+      "concorrentes",
+      "oblíquas"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Perpendiculares se cruzam em 90°.",
+      "C": "Concorrentes se cruzam em um ponto.",
+      "D": "Oblíquas se cruzam em ângulo diferente de 90°."
+    },
+    "explicacao_acerto": "Correto! Retas coplanares que não se cruzam são paralelas.",
+    "explicacao_erro": "A resposta certa é paralelas."
+  },
+  {
+    "codigo": "9G1.9-L5-02",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "No retângulo PQRS da figura, quantos pares de lados consecutivos são perpendiculares entre si? Escreva apenas o número.",
+    "imagem": {
+      "descricao": "Retângulo PQRS com quatro ângulos retos nos vértices."
+    },
+    "resposta": "4",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "2",
+        "motivo": "Informou o número de pares paralelos em vez de perpendiculares."
+      }
+    ],
+    "explicacao_acerto": "Correto! Em cada um dos 4 vértices do retângulo, dois lados se encontram formando 90°.",
+    "explicacao_erro": "Um retângulo possui 4 cantos retos, ou seja, 4 pares de lados consecutivos perpendiculares."
+  },
+  {
+    "codigo": "9G1.9-L5-03",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "As retas a e b da figura se cruzam formando quatro ângulos retos (90°). Como são classificadas?",
+    "imagem": {
+      "descricao": "Duas retas a e b perpendiculares formando ângulo reto."
+    },
+    "alternativas": [
+      "Paralelas",
+      "Perpendiculares",
+      "Coincidentes",
+      "Oblíquas"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Paralelas não se cruzam.",
+      "C": "Coincidentes são a mesma reta.",
+      "D": "Oblíquas formam ângulos diferentes de 90°."
+    },
+    "explicacao_acerto": "Correto! Retas que se cruzam em ângulo de 90° são perpendiculares.",
+    "explicacao_erro": "A resposta certa é Perpendiculares."
+  }
+]

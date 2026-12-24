@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Duas retas horizontais r e s paralelas mantendo sempre a mesma distância d entre si">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="50" y1="105" x2="350" y2="105" stroke="#2a52be" stroke-width="3"/>
+  <line x1="50" y1="195" x2="350" y2="195" stroke="#2a52be" stroke-width="3"/>
+  <text x="360" y="110" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">r</text>
+  <text x="360" y="200" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">s</text>
+  <line x1="200" y1="105" x2="200" y2="195" stroke="#c9d1e3" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="210" y="156" font-family="sans-serif" font-size="14" fill="#1a1f36">d</text>
+</svg>

@@ -1,7 +1,7 @@
 // Treino relâmpago (F5.4) e meta de treino (F5.3): regras puras.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { ehRapida, montarRelampago, novoRecorde, descontar, segundosRestantes } from '../js/motor/relampago.js';
+import { ehRapida, montarRelampago, habilidadesRelampago, novoRecorde, descontar, segundosRestantes } from '../js/motor/relampago.js';
 import { feitasNoDia, progressoMeta } from '../js/motor/meta.js';
 
 const q = (id, extra = {}) => ({ id, habilidade: 'A', tipo: 'multipla_escolha', dificuldade: 'facil', uso: 'pratica', ativa: true,
@@ -53,4 +53,21 @@ test('meta de treino: conta só treino do dia e limita a barra', () => {
   assert.deepEqual(progressoMeta(5, 9), { meta: 5, feitas: 9, percentual: 100, batida: true });
   assert.equal(progressoMeta(null, 3).meta, null);
   assert.equal(progressoMeta(7, 3).meta, null);
+});
+
+test('lista do relâmpago na aba Praticar: só abertas com 3+ rápidas, a última praticada primeiro', () => {
+  const qs = (hab, n, extra = {}) => Array.from({ length: n }, (_, i) => q(`${hab}${i}`, { habilidade: hab, ...extra }));
+  const estado = {
+    habilidades: [{ codigo: 'A', titulo: 'Ana', bimestre: 1 }, { codigo: 'B', titulo: 'Bia', bimestre: 1 },
+      { codigo: 'C', titulo: 'Cid', bimestre: 1 }, { codigo: 'D', titulo: 'Dan', bimestre: 2 }, { codigo: 'E', titulo: 'Eva', bimestre: 2 }],
+    liberadas: [{ codigo: 'A' }, { codigo: 'B' }, { codigo: 'C' }, { codigo: 'E' }],
+    questoes: [...qs('A', 3), ...qs('B', 4), ...qs('C', 2), ...qs('D', 5), ...qs('E', 3, { tipo: 'numerica' })],
+    respostas: [{ habilidade: 'A', respondida_em: '2027-03-01T10:00' }, { habilidade: 'B', respondida_em: '2027-03-02T09:00' },
+      { habilidade: 'A', respondida_em: '2027-02-20T10:00' }, { habilidade: 'X' }]
+  };
+  const lista = habilidadesRelampago(estado);
+  assert.deepEqual(lista.map((h) => h.codigo), ['B', 'A'], 'C tem só 2 rápidas, D está fechada e E não tem rápidas');
+  assert.deepEqual(lista[0], { codigo: 'B', titulo: 'Bia', bimestre: 1, praticada: true });
+  estado.respostas = [];
+  assert.deepEqual(habilidadesRelampago(estado).map((h) => [h.codigo, h.praticada]), [['A', false], ['B', false]], 'sem prática: ordem do ano');
 });

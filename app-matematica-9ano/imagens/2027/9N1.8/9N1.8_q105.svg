@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Barra dividida em 6 partes iguais com 2 pintadas e hachuradas">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <defs><pattern id="b62" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#2a52be" stroke-width="2"/></pattern></defs>
+  <rect x="40.0" y="118" width="53.3" height="64" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="40.0" y="118" width="53.3" height="64" fill="url(#b62)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="93.3" y="118" width="53.3" height="64" fill="#9db4f0" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="93.3" y="118" width="53.3" height="64" fill="url(#b62)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="146.7" y="118" width="53.3" height="64" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="200.0" y="118" width="53.3" height="64" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="253.3" y="118" width="53.3" height="64" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="306.7" y="118" width="53.3" height="64" fill="#ffffff" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="40" y="118" width="320" height="64" fill="none" stroke="#1a1f36" stroke-width="3"/>
+</svg>

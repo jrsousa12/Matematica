@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Retângulo externo de 12 m por 8 m com faixa uniforme de largura x ao redor de um canteiro central de área 60 m²">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <defs>
+    <pattern id="soil" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#2a52be" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+  <rect x="65" y="55" width="270" height="180" fill="#e3e9fb" stroke="#1a1f36" stroke-width="3"/>
+  <rect x="103" y="93" width="194" height="104" fill="#9db4f0" stroke="#1a1f36" stroke-width="2.5"/>
+  <rect x="103" y="93" width="194" height="104" fill="url(#soil)" stroke="#1a1f36" stroke-width="2.5"/>
+  <text x="200" y="151" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#1a1f36">60 m²</text>
+  <text x="200" y="42" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">12 m</text>
+  <text x="48" y="151" text-anchor="end" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1a1f36">8 m</text>
+  <text x="84" y="150" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">x</text>
+  <text x="316" y="150" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">x</text>
+  <text x="200" y="79" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">x</text>
+  <text x="200" y="219" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#c2410c">x</text>
+</svg>

@@ -4,7 +4,7 @@
 import * as repo from '../db/progress-repo.js';
 import * as hab from '../db/hab-repo.js';
 import { criarSessao } from './sessao.js';
-import { montarRelampago, novoRelogio, descontar } from './relampago.js';
+import { montarRelampago, novoRelogio, descontar, habilidadesRelampago } from './relampago.js';
 
 export async function iniciarRelampago(habilidade = null) {
   const atual = await repo.obterSessaoAtual();
@@ -20,3 +20,8 @@ export async function guardarRestante(restanteMs) {
 }
 
 export const restanteDaSessao = (sessao, passouMs = 0) => descontar(sessao.relampago.restante_ms, passouMs);
+
+// Lista da aba Praticar (P2b): habilidades abertas que têm relâmpago, a última praticada primeiro.
+export async function listaRelampago() {
+  return habilidadesRelampago(await hab.carregarEstado());
+}

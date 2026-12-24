@@ -403,5 +403,1508 @@
       "C": "R$ 175,00 soma R$ 65 + R$ 110 diretamente.",
       "D": "R$ 185,00 usa taxa de R$ 5/km."
     }
+  },
+  {
+    "id": "9A2.5_q051",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um estacionamento cobra R$ 4 fixos mais R$ 3 por hora. Qual função dá o valor <strong>P(h)</strong> em função das horas h?",
+    "alternativas": [
+      "P(h) = 3h + 4",
+      "P(h) = 4h + 3",
+      "P(h) = 7h",
+      "P(h) = 3h − 4"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Valor por hora multiplica h; o fixo é somado.",
+    "explicacao_erro": "Identifique a parte fixa (b) e a variável (a).",
+    "explicacao_alternativas": {
+      "B": "Inverteu a taxa horária com o valor fixo.",
+      "C": "Não se pode somar fixo com variável.",
+      "D": "A taxa fixa é somada, não subtraída."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Estacionamento",
+        "cabecalho": [
+          "h",
+          "P (R$)"
+        ],
+        "linhas": [
+          [
+            "0",
+            "4"
+          ],
+          [
+            "1",
+            "7"
+          ],
+          [
+            "2",
+            "10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q052",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um plano de celular cobra R$ 20 fixos mais R$ 2 por GB extra: <strong>P(x) = 2x + 20</strong>. Quanto paga quem usa <strong>5 GB</strong> extras?",
+    "resposta": "30",
+    "erros_previstos": [
+      {
+        "resposta": "27",
+        "motivo": "Calculou 2 + 5 + 20."
+      }
+    ],
+    "explicacao_acerto": "Exato! 2·5 + 20 = 30 reais.",
+    "explicacao_erro": "Substitua x = 5 na fórmula."
+  },
+  {
+    "id": "9A2.5_q053",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um táxi cobra R$ 5 de bandeirada + R$ 3 por km. Quanto custa uma corrida de <strong>6 km</strong>?",
+    "resposta": "23",
+    "erros_previstos": [
+      {
+        "resposta": "18",
+        "motivo": "Esqueceu de somar a bandeirada de R$ 5."
+      }
+    ],
+    "explicacao_acerto": "Certo! 5 + 3·6 = 23 reais.",
+    "explicacao_erro": "Multiplique 6 por 3 e some 5.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Corrida de táxi",
+        "cabecalho": [
+          "km",
+          "Valor (R$)"
+        ],
+        "linhas": [
+          [
+            "0",
+            "5"
+          ],
+          [
+            "2",
+            "11"
+          ],
+          [
+            "6",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q054",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma loja paga salário fixo de R$ 1.200 mais R$ 50 por venda. Qual é o salário para <strong>4 vendas</strong>?",
+    "alternativas": [
+      "R$ 1.250",
+      "R$ 1.400",
+      "R$ 1.350",
+      "R$ 1.450"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! 1.200 + 4·50 = 1.400 reais.",
+    "explicacao_erro": "Calcule 4 × 50 e some a 1.200.",
+    "explicacao_alternativas": {
+      "A": "Somou apenas 1 venda.",
+      "C": "R$ 1.350 não confere: somou 3 vendas.",
+      "D": "R$ 1.450 não confere: somou 5 vendas."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "categorias": [
+          "0",
+          "2",
+          "4"
+        ],
+        "series": [
+          {
+            "nome": "Salário (R$)",
+            "valores": [
+              1200,
+              1300,
+              1400
+            ]
+          }
+        ],
+        "titulo": "Salário por vendas"
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q055",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um reservatório tem 100 L e enche 10 L por minuto: <strong>V(t) = 10t + 100</strong>. Qual o volume após <strong>3 minutos</strong>?",
+    "resposta": "130",
+    "erros_previstos": [
+      {
+        "resposta": "113",
+        "motivo": "Somou 10 + 3 em vez de multiplicar."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 10·3 + 100 = 130 L.",
+    "explicacao_erro": "A resposta correta é 130 (10·3 + 100 = 130 L)."
+  },
+  {
+    "id": "9A2.5_q056",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um tanque cheio tem 80 L e perde 4 L por minuto. Qual função descreve o volume <strong>V(t)</strong>?",
+    "alternativas": [
+      "V(t) = 80 + 4t",
+      "V(t) = 4t − 80",
+      "V(t) = 80 − 4t",
+      "V(t) = 76t"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Exato! Começa em 80 e diminui 4 a cada minuto.",
+    "explicacao_erro": "Use V(t) = inicial − taxa·t.",
+    "explicacao_alternativas": {
+      "A": "Está perdendo água, logo é negativo.",
+      "B": "V(t) = 4t − 80 não confere: começa com +80 L.",
+      "D": "Não se subtrai 80 − 4t como 76t."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Esvaziamento",
+        "cabecalho": [
+          "t (min)",
+          "V (L)"
+        ],
+        "linhas": [
+          [
+            "0",
+            "80"
+          ],
+          [
+            "5",
+            "60"
+          ],
+          [
+            "10",
+            "40"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q057",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um app de entregas cobra R$ 6 por km mais R$ 2 de taxa fixa. Qual é o custo de uma entrega de <strong>5 km</strong>?",
+    "resposta": "32",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Esqueceu a taxa fixa de R$ 2."
+      }
+    ],
+    "explicacao_acerto": "Correto! 6·5 + 2 = 32 reais.",
+    "explicacao_erro": "A resposta correta é 32 (6·5 + 2 = 32 reais)."
+  },
+  {
+    "id": "9A2.5_q058",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No gráfico, o custo fixo (taxa inicial quando x = 0) é:",
+    "alternativas": [
+      "R$ 8",
+      "R$ 4",
+      "R$ 6",
+      "R$ 2"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Certo! Em x = 0, a reta corta o eixo y em 2.",
+    "explicacao_erro": "Leia o valor de y no ponto em que x = 0.",
+    "explicacao_alternativas": {
+      "B": "R$ 4 não confere: 4 é para x = 2.",
+      "C": "R$ 6 não confere: 6 é para x = 4.",
+      "A": "R$ 8 não confere: 8 é para x = 6."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          9
+        ],
+        "funcoes": [
+          {
+            "a": 1,
+            "b": 2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q059",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma vela de 20 cm queima 2 cm por hora: <strong>h(t) = 20 − 2t</strong>. Qual é a altura após <strong>4 horas</strong>?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "Subtraiu 6 em vez de 8."
+      }
+    ],
+    "explicacao_acerto": "Isso! 20 − 2·4 = 12 cm.",
+    "explicacao_erro": "A resposta correta é 12 (20 − 2·4 = 12 cm).",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 20,
+        "passo": 4,
+        "pontos": [
+          {
+            "valor": 12,
+            "rotulo": "12 cm"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q060",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma academia, o total pago em <strong>m</strong> meses é <strong>P(m) = 80m + 40</strong>. O que representa o número <strong>40</strong>?",
+    "alternativas": [
+      "A taxa de matrícula",
+      "A mensalidade",
+      "O desconto",
+      "O número de meses"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Muito bem! 40 é o valor fixo pago uma única vez (matrícula).",
+    "explicacao_erro": "O termo independente b é o valor fixo inicial.",
+    "explicacao_alternativas": {
+      "B": "A mensalidade é R$ 80 (multiplica m).",
+      "C": "Está sendo somado, não descontado.",
+      "D": "Os meses são representados por m."
+    }
+  },
+  {
+    "id": "9A2.5_q061",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para <strong>C(x) = 10x + 50</strong>, quantas unidades <strong>x</strong> foram produzidas se <strong>C(x) = 90</strong>?",
+    "resposta": "4",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Esqueceu de subtrair 50 antes de dividir por 10."
+      }
+    ],
+    "explicacao_acerto": "Exato! 10x = 40 → x = 4.",
+    "explicacao_erro": "A resposta correta é 4 (10x = 40 → x = 4).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Custo",
+        "cabecalho": [
+          "x",
+          "C(x)"
+        ],
+        "linhas": [
+          [
+            "2",
+            "70"
+          ],
+          [
+            "4",
+            "90"
+          ],
+          [
+            "6",
+            "110"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q062",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um ciclista pedala a 15 km/h. Qual função dá a distância <strong>d(t)</strong> em t horas?",
+    "alternativas": [
+      "d(t) = 15 + t",
+      "d(t) = 15t",
+      "d(t) = t/15",
+      "d(t) = 15 − t"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Distância = velocidade × tempo = 15t.",
+    "explicacao_erro": "A resposta correta é d(t) = 15t (Distância = velocidade × tempo = 15t).",
+    "explicacao_alternativas": {
+      "A": "Somar velocidade e tempo não dá distância.",
+      "C": "Inverteu multiplicação por divisão.",
+      "D": "Distância aumenta com o tempo."
+    }
+  },
+  {
+    "id": "9A2.5_q063",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um estacionamento cobra R$ 6 na primeira hora mais R$ 2 por hora extra. Quanto custa ficar <strong>1 + 3 = 4 horas</strong>?",
+    "resposta": "12",
+    "erros_previstos": [
+      {
+        "resposta": "14",
+        "motivo": "Cobrou R$ 2 pela primeira hora também."
+      }
+    ],
+    "explicacao_acerto": "Certo! 6 + 3·2 = 12 reais.",
+    "explicacao_erro": "Some R$ 6 fixos com 3 horas extras de R$ 2.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Horas",
+        "cabecalho": [
+          "Total h",
+          "Extras",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "1",
+            "0",
+            "6"
+          ],
+          [
+            "2",
+            "1",
+            "8"
+          ],
+          [
+            "4",
+            "3",
+            "?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q064",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A temperatura de uma sala sobe 2 °C por hora, partindo de 18 °C. Qual é a temperatura após <strong>3 horas</strong>?",
+    "alternativas": [
+      "20 °C",
+      "22 °C",
+      "24 °C",
+      "26 °C"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Isso! 18 + 2·3 = 24 °C.",
+    "explicacao_erro": "A resposta correta é 24 °C (18 + 2·3 = 24 °C).",
+    "explicacao_alternativas": {
+      "A": "Subiu apenas 1 hora.",
+      "B": "Subiu apenas 2 horas.",
+      "D": "26 °C não confere: subiu 4 horas."
+    }
+  },
+  {
+    "id": "9A2.5_q065",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma assinatura custa <strong>P(m) = 30m + 10</strong>. Quanto se paga por <strong>2 meses</strong>?",
+    "resposta": "70",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "Esqueceu de somar 10."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! 30·2 + 10 = 70 reais.",
+    "explicacao_erro": "A resposta correta é 70 (30·2 + 10 = 70 reais).",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "categorias": [
+          "1 mês",
+          "2 meses",
+          "3 meses"
+        ],
+        "series": [
+          {
+            "nome": "Total (R$)",
+            "valores": [
+              40,
+              70,
+              100
+            ]
+          }
+        ],
+        "titulo": "Assinatura"
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q066",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "No modelo <strong>V(t) = 100 − 10t</strong>, em quanto tempo <strong>V(t)</strong> chega a zero?",
+    "alternativas": [
+      "5",
+      "20",
+      "15",
+      "10"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Exato! 100 − 10t = 0 → t = 10.",
+    "explicacao_erro": "A resposta correta é 10 (100 − 10t = 0 → t = 10).",
+    "explicacao_alternativas": {
+      "A": "5 não confere: 100 − 50 = 50.",
+      "C": "15 não confere: 100 − 150 = −50.",
+      "B": "20 não confere: 100 − 200 = −100."
+    }
+  },
+  {
+    "id": "9A2.5_q067",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um tanque de 120 L perde 15 L por hora. Após quantas horas ele ficará <strong>vazio</strong>?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "6",
+        "motivo": "120 − 6·15 = 30 L ainda."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! 120 − 15t = 0 → t = 8 horas.",
+    "explicacao_erro": "A resposta correta é 8 (120 − 15t = 0 → t = 8 horas).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Esvaziamento",
+        "cabecalho": [
+          "t (h)",
+          "V (L)"
+        ],
+        "linhas": [
+          [
+            "0",
+            "120"
+          ],
+          [
+            "4",
+            "60"
+          ],
+          [
+            "?",
+            "0"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q068",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Dois planos de academia: Plano A cobra R$ 100/mês sem matrícula; Plano B cobra R$ 80/mês + R$ 60 de matrícula. Em quantos meses os dois custam o mesmo?",
+    "alternativas": [
+      "3 meses",
+      "2 meses",
+      "4 meses",
+      "5 meses"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 100m = 80m + 60 → 20m = 60 → m = 3 meses.",
+    "explicacao_erro": "Iguale as duas funções e isole m.",
+    "explicacao_alternativas": {
+      "B": "Em 2 meses: A = 200, B = 220.",
+      "C": "Em 4 meses: A = 400, B = 380.",
+      "D": "Em 5 meses: A = 500, B = 460."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Comparação",
+        "cabecalho": [
+          "Meses",
+          "Plano A",
+          "Plano B"
+        ],
+        "linhas": [
+          [
+            "1",
+            "100",
+            "140"
+          ],
+          [
+            "2",
+            "200",
+            "220"
+          ],
+          [
+            "3",
+            "300",
+            "300"
+          ],
+          [
+            "4",
+            "400",
+            "380"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q069",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma corrida de táxi custa <strong>P(x) = 3x + 6</strong>. Quantos km foram percorridos se o passageiro pagou <strong>R$ 30</strong>?",
+    "resposta": "8",
+    "erros_previstos": [
+      {
+        "resposta": "10",
+        "motivo": "Esqueceu de subtrair a bandeirada de R$ 6."
+      }
+    ],
+    "explicacao_acerto": "Exato! 3x + 6 = 30 → 3x = 24 → x = 8 km.",
+    "explicacao_erro": "Subtraia 6 e divida por 3.",
+    "figura": {
+      "molde": "grafico_linhas",
+      "dados": {
+        "rotulos": [
+          "0 km",
+          "4 km",
+          "8 km"
+        ],
+        "series": [
+          {
+            "nome": "Valor (R$)",
+            "valores": [
+              6,
+              18,
+              30
+            ]
+          }
+        ],
+        "titulo": "Corrida de táxi"
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q070",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A partir da tabela de preços de um frete linear, qual é a lei da função <strong>P(x)</strong>?",
+    "alternativas": [
+      "P(x) = 5x + 10",
+      "P(x) = 4x + 10",
+      "P(x) = 4x + 14",
+      "P(x) = 10x + 4"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Isso! Fixo b = 10; aumento por unidade a = 14 − 10 = 4.",
+    "explicacao_erro": "Leia o valor para x = 0 (b) e a variação para +1 em x (a).",
+    "explicacao_alternativas": {
+      "A": "Para x = 1, 5·1 + 10 = 15 ≠ 14.",
+      "C": "Para x = 0, daria 14 ≠ 10.",
+      "D": "Para x = 1, daria 14, mas para x = 2 daria 24 ≠ 18."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Frete",
+        "cabecalho": [
+          "x (km)",
+          "0",
+          "1",
+          "2"
+        ],
+        "linhas": [
+          [
+            "P (R$)",
+            "10",
+            "14",
+            "18"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q071",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um vendedor recebe salário fixo mais comissão por peça. Ele ganhou R$ 1.100 com 10 peças e R$ 1.200 com 20 peças. Qual é a comissão por peça (em R$)?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "100",
+        "motivo": "100 é a diferença para 10 peças, divida por 10."
+      }
+    ],
+    "explicacao_acerto": "Certo! a = (1200 − 1100)/(20 − 10) = 100/10 = R$ 10 por peça.",
+    "explicacao_erro": "Divida a variação do salário pela variação das peças.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Salário",
+        "cabecalho": [
+          "Peças",
+          "Salário (R$)"
+        ],
+        "linhas": [
+          [
+            "10",
+            "1100"
+          ],
+          [
+            "20",
+            "1200"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q072",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um produto é vendido por R$ 20 cada, com custo fixo de R$ 100 e custo variável de R$ 10 por unidade. Qual função expressa o <strong>lucro L(x)</strong>?",
+    "alternativas": [
+      "L(x) = 30x − 100",
+      "L(x) = 20x − 100",
+      "L(x) = 10x − 100",
+      "L(x) = 10x + 100"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Muito bem! L(x) = 20x − (10x + 100) = 10x − 100.",
+    "explicacao_erro": "Lucro = Receita − Custo total.",
+    "explicacao_alternativas": {
+      "B": "Esqueceu de descontar o custo variável de 10x.",
+      "A": "Somou receita e custo.",
+      "D": "O custo fixo é subtraído."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Receita e Custo",
+        "cabecalho": [
+          "Item",
+          "Fixo",
+          "Por unidade"
+        ],
+        "linhas": [
+          [
+            "Receita",
+            "0",
+            "20x"
+          ],
+          [
+            "Custo",
+            "100",
+            "10x"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q073",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Com lucro <strong>L(x) = 10x − 100</strong>, quantas unidades devem ser vendidas para o lucro ser <strong>zero</strong> (ponto de equilíbrio)?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "100",
+        "motivo": "Esqueceu de dividir por 10."
+      }
+    ],
+    "explicacao_acerto": "Exato! 10x − 100 = 0 → x = 10 unidades.",
+    "explicacao_erro": "A resposta correta é 10 (10x − 100 = 0 → x = 10 unidades).",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Lucro",
+        "cabecalho": [
+          "x",
+          "L(x)"
+        ],
+        "linhas": [
+          [
+            "0",
+            "−100"
+          ],
+          [
+            "5",
+            "−50"
+          ],
+          [
+            "10",
+            "0"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q074",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um reservatório tinha 200 L e após 4 horas está com 120 L, esvaziando em taxa constante. Quantos litros perde por hora?",
+    "alternativas": [
+      "15 L/h",
+      "30 L/h",
+      "25 L/h",
+      "20 L/h"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Perdeu 80 L em 4 h → 80 ÷ 4 = 20 L/h.",
+    "explicacao_erro": "A resposta correta é 20 L/h (Perdeu 80 L em 4 h → 80 ÷ 4 = 20 L/h).",
+    "explicacao_alternativas": {
+      "A": "15 L/h não confere: 15·4 = 60.",
+      "C": "25 L/h não confere: 25·4 = 100.",
+      "B": "30 L/h não confere: 30·4 = 120."
+    },
+    "figura": {
+      "molde": "grafico_linhas",
+      "dados": {
+        "rotulos": [
+          "0 h",
+          "2 h",
+          "4 h"
+        ],
+        "series": [
+          {
+            "nome": "Volume (L)",
+            "valores": [
+              200,
+              160,
+              120
+            ]
+          }
+        ],
+        "titulo": "Volume (L)"
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q075",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma fábrica tem custo <strong>C(x) = 12x + 300</strong> e receita <strong>R(x) = 22x</strong>. Quantas peças precisa vender para ter lucro de <strong>R$ 500</strong>?",
+    "resposta": "80",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "30 é o ponto de equilíbrio (lucro zero)."
+      }
+    ],
+    "explicacao_acerto": "Excelente! L(x) = 10x − 300 = 500 → 10x = 800 → x = 80 peças.",
+    "explicacao_erro": "Monte R(x) − C(x) = 500 e resolva.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Receita e Custo",
+        "cabecalho": [
+          "x",
+          "C(x)",
+          "R(x)",
+          "Lucro"
+        ],
+        "linhas": [
+          [
+            "30",
+            "660",
+            "660",
+            "0"
+          ],
+          [
+            "80",
+            "1260",
+            "1760",
+            "500"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q076",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma empresa A cobra R$ 50 + R$ 5/km; uma empresa B cobra R$ 20 + R$ 10/km. Para qual faixa de distância <strong>A é mais barata</strong> que B?",
+    "alternativas": [
+      "Mais de 6 km",
+      "Menos de 6 km",
+      "Exatamente 6 km",
+      "Sempre"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Brilhante! 50 + 5x < 20 + 10x → 30 < 5x → x > 6 km.",
+    "explicacao_erro": "Iguale para achar o empate (6 km) e teste um valor maior.",
+    "explicacao_alternativas": {
+      "B": "Para x = 2, A = 60 e B = 40 (B é mais barata).",
+      "C": "Em 6 km, ambas custam R$ 80.",
+      "D": "Para distâncias curtas B é mais barata."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "A vs B",
+        "cabecalho": [
+          "km",
+          "A (R$)",
+          "B (R$)"
+        ],
+        "linhas": [
+          [
+            "4",
+            "70",
+            "60"
+          ],
+          [
+            "6",
+            "80",
+            "80"
+          ],
+          [
+            "8",
+            "90",
+            "100"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q077",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma função afim satisfaz <strong>f(2) = 7</strong> e <strong>f(5) = 16</strong>. Qual é o valor de <strong>f(10)</strong>?",
+    "resposta": "31",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Esqueceu o coeficiente linear b = 1."
+      }
+    ],
+    "explicacao_acerto": "Perfeito! a = (16 − 7)/(5 − 2) = 3; b = 7 − 6 = 1 → f(10) = 3·10 + 1 = 31.",
+    "explicacao_erro": "Encontre a e b e depois substitua x = 10.",
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          6
+        ],
+        "y": [
+          0,
+          18
+        ],
+        "pontos": [
+          {
+            "x": 2,
+            "y": 7,
+            "rotulo": "A"
+          },
+          {
+            "x": 5,
+            "y": 16,
+            "rotulo": "B"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": 3,
+            "b": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q078",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma vela A tem 18 cm e queima 2 cm/h. Uma vela B tem 12 cm e queima 1 cm/h. Após quantas horas terão a mesma altura?",
+    "alternativas": [
+      "4 h",
+      "6 h",
+      "5 h",
+      "8 h"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Excelente! 18 − 2t = 12 − t → t = 6 horas (ambas com 6 cm).",
+    "explicacao_erro": "Iguale as duas funções de altura.",
+    "explicacao_alternativas": {
+      "A": "Em 4 h: A = 10, B = 8.",
+      "C": "Em 5 h: A = 8, B = 7.",
+      "D": "Em 8 h: A = 2, B = 4."
+    },
+    "figura": {
+      "molde": "plano_cartesiano",
+      "dados": {
+        "x": [
+          0,
+          9
+        ],
+        "y": [
+          0,
+          19
+        ],
+        "pontos": [
+          {
+            "x": 6,
+            "y": 6,
+            "rotulo": "I"
+          }
+        ],
+        "funcoes": [
+          {
+            "a": -2,
+            "b": 18
+          },
+          {
+            "a": -1,
+            "b": 12
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q079",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma viagem de carro, o tanque vai de 50 L (t = 0 h) a 20 L (t = 3 h) com consumo constante. Qual será o volume após <strong>4 horas</strong>?",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "15",
+        "motivo": "O consumo é de 10 L/h, não 5 L/h."
+      }
+    ],
+    "explicacao_acerto": "Muito bem! Consumo = (50 − 20)/3 = 10 L/h → V(4) = 50 − 40 = 10 L.",
+    "explicacao_erro": "Calcule a taxa de consumo por hora e subtraia de 50.",
+    "figura": {
+      "molde": "grafico_linhas",
+      "dados": {
+        "rotulos": [
+          "0 h",
+          "1 h",
+          "2 h",
+          "3 h"
+        ],
+        "series": [
+          {
+            "nome": "Combustível (L)",
+            "valores": [
+              50,
+              40,
+              30,
+              20
+            ]
+          }
+        ],
+        "titulo": "Combustível (L)"
+      }
+    }
+  },
+  {
+    "id": "9A2.5_q080",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "O gráfico mostra o custo total C (em reais) de um serviço em função das horas trabalhadas x. Qual é o custo para 3 horas de serviço?",
+    "imagem": {
+      "descricao": "Gráfico de função afim do custo C em função das horas x, passando pelos pontos (0, 10) e (2, 18).",
+      "arquivo": "9A2.5_q080.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "R$ 22,00",
+      "R$ 20,00",
+      "R$ 24,00",
+      "R$ 18,00"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Considerou aumento de R$ 10,00 por 3 horas em vez de R$ 4,00 por hora.",
+      "C": "Usou taxa de R$ 4,00 por hora partindo de R$ 12,00 em vez de R$ 10,00.",
+      "D": "R$ 18,00 é o custo para 2 horas, não para 3 horas."
+    },
+    "explicacao_acerto": "Correto! De (0, 10) a (2, 18), o custo sobe R$ 8,00 em 2 horas, ou seja, R$ 4,00 por hora. Para 3 horas: 4 × 3 + 10 = R$ 22,00.",
+    "explicacao_erro": "A resposta certa é R$ 22,00. O custo inicial é R$ 10,00 e a taxa é R$ 4,00/h; logo, C(3) = 4 × 3 + 10 = 22.",
+    "conta": "4 × 3 + 10",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q081",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o volume de água em um tanque esvaziando em ritmo constante. Quantos litros saem por hora?",
+    "imagem": {
+      "descricao": "Tabela com tempo (0, 1, 2 e 3 h) e volume correspondente (60, 50, 40 e 30 L).",
+      "arquivo": "9A2.5_q081.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "10 L",
+      "15 L",
+      "20 L",
+      "30 L"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "A diferença entre linhas consecutivas da tabela é 10 L, e não 15 L.",
+      "C": "20 L corresponde ao volume perdido em 2 horas, e não em 1 hora.",
+      "D": "30 L é o volume restante após 3 horas, e não a taxa por hora."
+    },
+    "explicacao_acerto": "Correto! A cada hora o volume diminui de 60 para 50, depois 40 e 30, perdendo 10 L por hora.",
+    "explicacao_erro": "A resposta certa é 10 L. Subtraia dois valores consecutivos de volume: 60 − 50 = 10 L por hora.",
+    "conta": "60 - 50",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q082",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "Um serviço de entrega cobra taxa fixa de R$ 8,00 mais R$ 2,50 por quilômetro rodado. Qual é o valor de uma entrega de 6 km?",
+    "alternativas": [
+      "R$ 15,00",
+      "R$ 23,00",
+      "R$ 16,50",
+      "R$ 50,50"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Calculou apenas 6 × 2,50 = R$ 15,00 e esqueceu a taxa fixa de R$ 8,00.",
+      "C": "Somou 8 + 6 + 2,50 em vez de multiplicar 6 por 2,50.",
+      "D": "Multiplicou 8 × 6 e somou 2,50, invertendo taxa fixa e valor por km."
+    },
+    "explicacao_acerto": "Correto! 8 + 6 × 2,50 = 8 + 15 = R$ 23,00.",
+    "explicacao_erro": "A resposta certa é R$ 23,00. Multiplique 6 km por R$ 2,50 (R$ 15,00) e some a taxa fixa de R$ 8,00.",
+    "conta": "8 + 6 × 2,5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q083",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Na função afim f(x) = 3x − 5, qual é o valor de f(4)? Escreva apenas o número.",
+    "resposta": "7",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "17",
+        "motivo": "Somou 12 + 5 em vez de subtrair 12 − 5."
+      },
+      {
+        "resposta": "12",
+        "motivo": "Calculou 3 × 4 = 12 e esqueceu de subtrair 5."
+      },
+      {
+        "resposta": "-3",
+        "motivo": "Trocou a ordem e fez 3 × (−5) + 12."
+      }
+    ],
+    "explicacao_acerto": "Correto! f(4) = 3 × 4 − 5 = 12 − 5 = 7.",
+    "explicacao_erro": "Substitua x por 4 na fórmula: f(4) = 3 × 4 − 5 = 7.",
+    "conta": "3 × 4 - 5",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q084",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "enunciado": "O gráfico compara o custo mensal de dois planos de internet em função dos gigabytes extras x: Plano A (linha contínua) e Plano B (linha tracejada). Em qual quantidade de GB extras os dois planos têm o mesmo custo?",
+    "imagem": {
+      "descricao": "Gráfico com duas retas representando os planos A (linha contínua) e B (linha tracejada), que se cruzam no ponto (5, 20).",
+      "arquivo": "9A2.5_q084.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "2 GB",
+      "4 GB",
+      "5 GB",
+      "20 GB"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Em x = 2, o plano A ainda custa mais que o plano B.",
+      "B": "As retas se cruzam depois de x = 4.",
+      "D": "20 é o custo em reais no ponto de encontro, e não a quantidade de GB extras."
+    },
+    "explicacao_acerto": "Correto! As duas retas se cruzam no ponto (5, 20), então os planos têm o mesmo custo com 5 GB extras.",
+    "explicacao_erro": "A resposta certa é 5 GB. Procure o ponto em que as duas retas se cruzam e leia o valor correspondente no eixo horizontal (GB).",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q085",
+    "habilidade": "9A2.5",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Pelo gráfico da função afim mostrada na figura, ela é crescente e sua taxa de variação (coeficiente angular) é igual a 2.",
+    "imagem": {
+      "descricao": "Gráfico de função afim crescente passando pelos pontos (0, 3) e (4, 11).",
+      "arquivo": "9A2.5_q085.svg",
+      "fonte": "gemini"
+    },
+    "correta": true,
+    "explicacao_acerto": "Correto! A reta sobe da esquerda para a direita e sua taxa é (11 − 3) ÷ (4 − 0) = 8 ÷ 4 = 2.",
+    "explicacao_erro": "É verdadeiro. Calcule a variação de y dividida pela variação de x: (11 − 3) ÷ (4 − 0) = 2 > 0, logo a função é crescente.",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q086",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": false,
+    "enunciado": "Uma função afim f(x) = ax + b satisfaz f(1) = 5 e f(3) = 13. Qual é o valor de f(0)?",
+    "alternativas": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "4 é o coeficiente angular a, e não o valor inicial f(0).",
+      "B": "Subtraíu apenas 2 em vez de 4 do valor f(1) = 5.",
+      "C": "Dividiu a diferença 8 por 2 sem ajustar corretamente o valor de b."
+    },
+    "explicacao_acerto": "Correto! A taxa é a = (13 − 5) ÷ (3 − 1) = 4. Como f(1) = 5, então f(0) = 5 − 4 = 1.",
+    "explicacao_erro": "A resposta certa é 1. Primeiro ache a = (13 − 5) ÷ (3 − 1) = 4; depois volte 1 unidade: f(0) = f(1) − 4 = 1.",
+    "conta": "5 - (13 - 5) ÷ (3 - 1)",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q087",
+    "habilidade": "9A2.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": false,
+    "enunciado": "Para qual valor de x a função afim f(x) = 4x − 12 é igual a zero? Escreva apenas o número.",
+    "resposta": "3",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "-3",
+        "motivo": "Não trocou o sinal de −12 ao passar para o outro lado."
+      },
+      {
+        "resposta": "8",
+        "motivo": "Subtraíu 12 − 4 em vez de dividir 12 por 4."
+      },
+      {
+        "resposta": "12",
+        "motivo": "Esqueceu de dividir 12 por 4."
+      }
+    ],
+    "explicacao_acerto": "Correto! 4x − 12 = 0 → 4x = 12 → x = 12 ÷ 4 = 3.",
+    "explicacao_erro": "Iguale a função a zero: 4x − 12 = 0 → 4x = 12 → x = 3.",
+    "conta": "12 ÷ 4",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.5_q088",
+    "habilidade": "9A2.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço P (em reais) de uma corrida por aplicativo em função da distância d (em km), seguindo uma função afim. Qual será o preço de uma corrida de 12 km?",
+    "imagem": {
+      "descricao": "Tabela de preços de corrida: 2 km = R$ 13,00; 5 km = R$ 22,00; 8 km = R$ 31,00.",
+      "arquivo": "9A2.5_q088.svg",
+      "fonte": "gemini"
+    },
+    "alternativas": [
+      "R$ 39,00",
+      "R$ 43,00",
+      "R$ 44,00",
+      "R$ 40,00"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Multiplicou 12 por 3 (36) e esqueceu de somar corretamente a taxa fixa de R$ 7,00.",
+      "C": "Somou R$ 13,00 ao aumento de 3 km a mais, em vez de usar a taxa fixa R$ 7,00.",
+      "D": "Somou apenas R$ 9,00 aos R$ 31,00 (como se fossem mais 3 km em vez de 4 km)."
+    },
+    "explicacao_acerto": "Correto! O preço sobe R$ 9,00 a cada 3 km, ou seja, R$ 3,00/km. A taxa fixa é 13 − 3 × 2 = R$ 7,00. Para 12 km: 3 × 12 + 7 = R$ 43,00.",
+    "explicacao_erro": "A resposta certa é R$ 43,00. Ache a taxa por km ((22 − 13) ÷ 3 = R$ 3,00/km) e a taxa fixa (R$ 7,00); depois calcule 3 × 12 + 7 = 43.",
+    "conta": "3 × 12 + 7",
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

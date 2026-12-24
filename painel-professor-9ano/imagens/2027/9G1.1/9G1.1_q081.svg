@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Plano cartesiano com retângulo F1 no primeiro quadrante rotacionado 90° no sentido anti-horário em torno da origem até F2 no segundo quadrante">
+  <rect width="400" height="300" fill="#ffffff"/>
+  <line x1="50.0" y1="30" x2="50.0" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="89.4" y1="30" x2="89.4" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="128.8" y1="30" x2="128.8" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="168.1" y1="30" x2="168.1" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="207.5" y1="30" x2="207.5" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="246.9" y1="30" x2="246.9" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="286.2" y1="30" x2="286.2" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="325.6" y1="30" x2="325.6" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="365.0" y1="30" x2="365.0" y2="258" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="258.0" x2="365" y2="258.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="229.5" x2="365" y2="229.5" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="201.0" x2="365" y2="201.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="172.5" x2="365" y2="172.5" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="144.0" x2="365" y2="144.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="115.5" x2="365" y2="115.5" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="87.0" x2="365" y2="87.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="58.5" x2="365" y2="58.5" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="50" y1="30.0" x2="365" y2="30.0" stroke="#c9d1e3" stroke-width="1"/>
+  <line x1="44" y1="144.0" x2="375" y2="144.0" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="375,139.0 384,144.0 375,149.0" fill="#1a1f36"/>
+  <line x1="207.5" y1="264" x2="207.5" y2="20" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="202.5,20 207.5,11 212.5,20" fill="#1a1f36"/>
+  <text x="387" y="149.0" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">x</text>
+  <text x="215.5" y="20" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">y</text>
+  <line x1="50.0" y1="140.0" x2="50.0" y2="148.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="50.0" y="163.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">−4</text>
+  <line x1="89.4" y1="140.0" x2="89.4" y2="148.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="89.4" y="163.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">−3</text>
+  <line x1="128.8" y1="140.0" x2="128.8" y2="148.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="128.8" y="163.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">−2</text>
+  <line x1="168.1" y1="140.0" x2="168.1" y2="148.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="168.1" y="163.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">−1</text>
+  <line x1="246.9" y1="140.0" x2="246.9" y2="148.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="246.9" y="163.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">1</text>
+  <line x1="286.2" y1="140.0" x2="286.2" y2="148.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="286.2" y="163.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="325.6" y1="140.0" x2="325.6" y2="148.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="325.6" y="163.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">3</text>
+  <line x1="365.0" y1="140.0" x2="365.0" y2="148.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="365.0" y="163.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <line x1="203.5" y1="258.0" x2="211.5" y2="258.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="198.5" y="263.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">−4</text>
+  <line x1="203.5" y1="229.5" x2="211.5" y2="229.5" stroke="#1a1f36" stroke-width="2"/>
+  <text x="198.5" y="234.5" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">−3</text>
+  <line x1="203.5" y1="201.0" x2="211.5" y2="201.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="198.5" y="206.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">−2</text>
+  <line x1="203.5" y1="172.5" x2="211.5" y2="172.5" stroke="#1a1f36" stroke-width="2"/>
+  <text x="198.5" y="177.5" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">−1</text>
+  <line x1="203.5" y1="115.5" x2="211.5" y2="115.5" stroke="#1a1f36" stroke-width="2"/>
+  <text x="198.5" y="120.5" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">1</text>
+  <line x1="203.5" y1="87.0" x2="211.5" y2="87.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="198.5" y="92.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">2</text>
+  <line x1="203.5" y1="58.5" x2="211.5" y2="58.5" stroke="#1a1f36" stroke-width="2"/>
+  <text x="198.5" y="63.5" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">3</text>
+  <line x1="203.5" y1="30.0" x2="211.5" y2="30.0" stroke="#1a1f36" stroke-width="2"/>
+  <text x="198.5" y="35.0" text-anchor="end" font-family="sans-serif" font-size="14" fill="#1a1f36">4</text>
+  <polygon points="246.9,115.5 325.6,115.5 325.6,87.0 246.9,87.0" fill="#9db4f0" stroke="#1a1f36" stroke-width="2.5"/>
+  <polygon points="168.1,115.5 168.1,58.5 128.8,58.5 128.8,115.5" fill="#e3e9fb" stroke="#2a52be" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <circle cx="207.5" cy="144.0" r="5" fill="#c2410c"/>
+  <text x="286.2" y="104.1" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1a1f36">F₁</text>
+  <text x="148.4" y="87.0" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2a52be">F₂</text>
+</svg>

@@ -36,7 +36,7 @@
 .nivel-perfil > .pilha-sm { flex: 1; min-width: 0; }
 .nivel-perfil__nome { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); }
 .brasao { width: 88px; height: 97px; flex: none; }
-.brasao__num { font-family: var(--fonte-titulo); font-size: 14px; fill: var(--ic-branco, var(--cor-sobre-primaria)); }
+.brasao__num { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 14px; fill: var(--ic-branco, var(--cor-sobre-primaria)); }
 .ceu-mini { width: 100%; height: auto; border-radius: var(--raio); background: linear-gradient(180deg, var(--ceu-1, var(--cor-primaria)), var(--ceu-3, var(--cor-primaria))); padding: var(--esp-2); }
 .ceu-mini .estrela { cursor: default; }
 .selo { display: grid; justify-items: center; gap: 2px; }

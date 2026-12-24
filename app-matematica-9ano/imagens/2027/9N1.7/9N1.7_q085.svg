@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="Barra retangular dividida em 4 faixas de larguras diferentes (desiguais), com a faixa mais estreita pintada.">
+  <defs><pattern id="hachura" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="8" height="8" fill="#9db4f0"/>
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#2a52be" stroke-width="1.4" stroke-opacity="0.45"/>
+  </pattern></defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="200" y="48" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#1a1f36">Observe os tamanhos das faixas</text>
+  <rect x="40" y="82" width="44" height="60" fill="url(#hachura)" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="84" y="82" width="96" height="60" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="180" y="82" width="120" height="60" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <rect x="300" y="82" width="60" height="60" fill="#e3e9fb" stroke="#1a1f36" stroke-width="2"/>
+  <text x="200" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1a1f36">4 faixas desenhadas na mesma barra</text>
+</svg>

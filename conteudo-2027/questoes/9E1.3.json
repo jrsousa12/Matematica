@@ -403,5 +403,1382 @@
       "B": "140 corresponde a 28% de 500.",
       "D": "210 corresponde a 42% de 500."
     }
+  },
+  {
+    "id": "9E1.3_q051",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela mostra os resultados de uma pesquisa escolar sobre lanches. Qual é a principal finalidade dessa pesquisa?",
+    "alternativas": [
+      "Definir o cardápio da cantina",
+      "Medir a altura dos alunos",
+      "Calcular notas de prova",
+      "Contar o número de salas"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Conhecer os lanches preferidos ajuda a planejar o cardápio da cantina.",
+    "explicacao_erro": "A finalidade se relaciona diretamente ao tema pesquisado: lanches.",
+    "explicacao_alternativas": {
+      "B": "Não há dados de altura.",
+      "C": "Não trata de notas.",
+      "D": "Contar o número de salas não confere: não conta salas."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Lanches preferidos",
+        "cabecalho": [
+          "Opção",
+          "Votos"
+        ],
+        "linhas": [
+          [
+            "Salgado",
+            "45"
+          ],
+          [
+            "Fruta",
+            "30"
+          ],
+          [
+            "Bolo",
+            "25"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q052",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de colunas mostra o horário de pico no posto de saúde. Para que serve esse levantamento?",
+    "alternativas": [
+      "Fechar o posto no período da manhã",
+      "Reforçar o atendimento nos horários mais cheios",
+      "Aumentar o preço do estacionamento",
+      "Escolher a cor da parede"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Identificar picos permite alocar mais profissionais quando há mais procura.",
+    "explicacao_erro": "Os dados de atendimento orientam o planejamento da equipe.",
+    "explicacao_alternativas": {
+      "A": "Manhã também tem demanda.",
+      "C": "Não tem relação com os dados.",
+      "D": "Não tem relação com os dados."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Atendimentos",
+        "categorias": [
+          "Manhã",
+          "Tarde",
+          "Noite"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              60,
+              40,
+              20
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q053",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de setores mostra como os moradores se deslocam para o trabalho. Qual é o objetivo mais provável dessa pesquisa municipal?",
+    "alternativas": [
+      "Medir a temperatura do bairro",
+      "Alterar o calendário escolar",
+      "Planejar melhorias no transporte público",
+      "Avaliar filmes no cinema"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Saber que 50% usam ônibus apoia decisões de mobilidade urbana.",
+    "explicacao_erro": "Pesquisas de deslocamento orientam investimentos em transporte.",
+    "explicacao_alternativas": {
+      "B": "Sem relação com transporte.",
+      "A": "Sem relação com clima.",
+      "D": "Sem relação com lazer."
+    },
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Deslocamento",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Ônibus",
+            "valor": 50
+          },
+          {
+            "rotulo": "Carro",
+            "valor": 30
+          },
+          {
+            "rotulo": "Bicicleta",
+            "valor": 20
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q054",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela registra faltas por dia da semana em um curso. Esse registro ajuda o coordenador a:",
+    "alternativas": [
+      "escolher o uniforme",
+      "calcular o salário dos professores",
+      "comprar livros de física",
+      "identificar dias com maior ausência"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! O levantamento evidencia a sexta-feira como o dia com mais faltas.",
+    "explicacao_erro": "Monitorar ausências ajuda a planejar ações de frequência.",
+    "explicacao_alternativas": {
+      "B": "Não é folha de pagamento.",
+      "C": "Não trata de livros.",
+      "A": "Não trata de uniforme."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Faltas",
+        "cabecalho": [
+          "Dia",
+          "Faltas"
+        ],
+        "linhas": [
+          [
+            "Seg",
+            "4"
+          ],
+          [
+            "Qua",
+            "3"
+          ],
+          [
+            "Sex",
+            "12"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q055",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A pesquisa de satisfação da biblioteca (tabela) serve principalmente para:",
+    "alternativas": [
+      "melhorar os serviços oferecidos",
+      "escolher notas de matemática",
+      "medir o tamanho das mesas",
+      "definir férias de verão"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Pesquisas de satisfação orientam melhorias no atendimento.",
+    "explicacao_erro": "Saber a opinião dos usuários serve para aprimorar o serviço.",
+    "explicacao_alternativas": {
+      "B": "Não avalia provas.",
+      "C": "medir o tamanho das mesas não confere: não mede móveis.",
+      "D": "Não define calendário."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Biblioteca",
+        "cabecalho": [
+          "Avaliação",
+          "Votos"
+        ],
+        "linhas": [
+          [
+            "Ótima",
+            "35"
+          ],
+          [
+            "Boa",
+            "25"
+          ],
+          [
+            "Regular",
+            "10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q056",
+    "habilidade": "9E1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pesquisa (tabela) busca saber o destino preferido para a excursão. Quantos alunos participaram no total?",
+    "resposta": "60",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Leu apenas a primeira linha."
+      }
+    ],
+    "explicacao_acerto": "Correto! 30 + 20 + 10 = 60 alunos.",
+    "explicacao_erro": "Somando os votos das 3 opções: 60.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Excursão",
+        "cabecalho": [
+          "Local",
+          "Votos"
+        ],
+        "linhas": [
+          [
+            "Museu",
+            "30"
+          ],
+          [
+            "Parque",
+            "20"
+          ],
+          [
+            "Zoológico",
+            "10"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q057",
+    "habilidade": "9E1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para planejar uma feira de ciências, o gráfico mostra o interesse dos alunos. Qual é a diferença de votos entre Robótica e Astronomia?",
+    "resposta": "15",
+    "erros_previstos": [
+      {
+        "resposta": "25",
+        "motivo": "Leu apenas uma barra."
+      }
+    ],
+    "explicacao_acerto": "Correto! 40 − 25 = 15 votos.",
+    "explicacao_erro": "Subtraindo 25 de 40 obtemos 15 votos.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Temas",
+        "categorias": [
+          "Robótica",
+          "Astron.",
+          "Química"
+        ],
+        "series": [
+          {
+            "nome": "Votos",
+            "valores": [
+              40,
+              25,
+              15
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q058",
+    "habilidade": "9E1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pesquisa sobre hábitos de reciclagem no bairro (tabela) tem como finalidade apoiar campanhas ambientais locais.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Os dados revelam quantos moradores já separam o lixo e onde agir.",
+    "explicacao_erro": "Conhecer hábitos de reciclagem ajuda a planejar políticas ambientais.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Reciclagem",
+        "cabecalho": [
+          "Separa lixo?",
+          "Moradores"
+        ],
+        "linhas": [
+          [
+            "Sim",
+            "40"
+          ],
+          [
+            "Não",
+            "60"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q059",
+    "habilidade": "9E1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico de consumo de água mensal serve para descobrir o time de futebol favorito da cidade.",
+    "correta": false,
+    "explicacao_acerto": "Correto! O gráfico trata exclusivamente de consumo de água (em m³).",
+    "explicacao_erro": "A finalidade deve sempre estar ligada às variáveis coletadas.",
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Água (m³)",
+        "categorias": [
+          "Jan",
+          "Fev",
+          "Mar"
+        ],
+        "series": [
+          {
+            "nome": "m³",
+            "valores": [
+              18,
+              22,
+              16
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q060",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Segundo o gráfico de setores, 60% dos alunos preferem estudo em grupo. Que decisão o professor pode tomar com esse dado?",
+    "alternativas": [
+      "Proibir trabalho em dupla",
+      "Incluir mais atividades colaborativas",
+      "Reduzir o tempo de aula pela metade",
+      "Cancelar todas as avaliações"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Os dados apoiam incluir dinâmicas em grupo nas aulas.",
+    "explicacao_erro": "Usar a pesquisa significa alinhar a ação ao diagnóstico obtido.",
+    "explicacao_alternativas": {
+      "A": "Contraria a preferência.",
+      "C": "Reduzir o tempo de aula pela metade não confere: não se justifica.",
+      "D": "Cancelar todas as avaliações não confere: não se justifica."
+    },
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Preferência",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Grupo",
+            "valor": 60
+          },
+          {
+            "rotulo": "Individual",
+            "valor": 40
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q061",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o principal objetivo do Censo Demográfico realizado no Brasil?",
+    "alternativas": [
+      "Definir o preço do combustível",
+      "Escolher o campeão brasileiro",
+      "Conhecer quantos somos e como vivemos",
+      "Criar novos jogos digitais"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O censo mapeia população, moradia, educação e renda.",
+    "explicacao_erro": "O censo fornece dados para planejar saúde, educação e infraestrutura.",
+    "explicacao_alternativas": {
+      "B": "Não é pesquisa esportiva.",
+      "A": "Definir o preço do combustível não confere: não fixa preços.",
+      "D": "Criar novos jogos digitais não confere: sem relação."
+    }
+  },
+  {
+    "id": "9E1.3_q062",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma loja faz pesquisa de pós-venda para saber se o cliente ficou satisfeito. A finalidade é:",
+    "alternativas": [
+      "evitar novas vendas",
+      "apagar o cadastro dos clientes",
+      "esconder os preços",
+      "identificar falhas e melhorar o atendimento"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Ouvir o cliente ajuda a aprimorar produtos e atendimento.",
+    "explicacao_erro": "Pesquisa de satisfação guia melhorias contínuas.",
+    "explicacao_alternativas": {
+      "B": "apagar o cadastro dos clientes não confere: não é o objetivo.",
+      "C": "esconder os preços não confere: sem relação.",
+      "A": "evitar novas vendas não confere: contraproducente."
+    }
+  },
+  {
+    "id": "9E1.3_q063",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pesquisa eleitoral serve principalmente para:",
+    "alternativas": [
+      "estimar a intenção de voto em um dado momento",
+      "substituir a eleição oficial",
+      "proibir candidatos",
+      "mudar a data do feriado"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Ela mostra um retrato da opinião pública naquele período.",
+    "explicacao_erro": "Pesquisas eleitorais estimam preferências em uma data específica.",
+    "explicacao_alternativas": {
+      "B": "Não substitui o voto oficial.",
+      "C": "Não tem poder legal.",
+      "D": "mudar a data do feriado não confere: sem relação."
+    }
+  },
+  {
+    "id": "9E1.3_q064",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Antes de abrir uma padaria em um bairro, um empreendedor pesquisa o fluxo de pessoas. O objetivo é:",
+    "alternativas": [
+      "descobrir a altura dos prédios",
+      "avaliar a demanda de clientes",
+      "escolher nomes de ruas",
+      "calcular impostos federais"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Conhecer o fluxo ajuda a estimar o potencial de vendas.",
+    "explicacao_erro": "Pesquisas de mercado reduzem riscos ao abrir um negócio.",
+    "explicacao_alternativas": {
+      "A": "descobrir a altura dos prédios não confere: irrelevante.",
+      "C": "escolher nomes de ruas não confere: irrelevante.",
+      "D": "Não depende do fluxo."
+    }
+  },
+  {
+    "id": "9E1.3_q065",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pesquisa médica acompanha pacientes por 1 ano para testar um novo remédio. Sua finalidade é:",
+    "alternativas": [
+      "escolher cor da embalagem",
+      "medir o tempo de trânsito",
+      "verificar eficácia e segurança do tratamento",
+      "contar hospitais do país"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Estudos clínicos avaliam benefícios e riscos de tratamentos.",
+    "explicacao_erro": "Testes clínicos buscam evidências sobre eficácia e efeitos.",
+    "explicacao_alternativas": {
+      "B": "medir o tempo de trânsito não confere: sem relação.",
+      "A": "Não é o foco clínico.",
+      "D": "contar hospitais do país não confere: sem relação."
+    }
+  },
+  {
+    "id": "9E1.3_q066",
+    "habilidade": "9E1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pesquisa escolar com 40 alunos, 30 disseram que gostariam de aulas de xadrez. Qual porcentagem apoiou a ideia?",
+    "resposta": "75",
+    "erros_previstos": [
+      {
+        "resposta": "30",
+        "motivo": "Respondeu o número absoluto."
+      }
+    ],
+    "explicacao_acerto": "Correto! 30 ÷ 40 = 0,75 = 75%.",
+    "explicacao_erro": "3/4 dos alunos equivalem a 75%."
+  },
+  {
+    "id": "9E1.3_q067",
+    "habilidade": "9E1.3",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se 1 em cada 4 entrevistados prefere estudar de manhã, qual é o percentual correspondente?",
+    "resposta": "25",
+    "erros_previstos": [
+      {
+        "resposta": "40",
+        "motivo": "Erro de conversão."
+      }
+    ],
+    "explicacao_acerto": "Correto! 1 ÷ 4 = 0,25 = 25%.",
+    "explicacao_erro": "Um quarto corresponde a 25%."
+  },
+  {
+    "id": "9E1.3_q068",
+    "habilidade": "9E1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Toda pesquisa estatística deve começar com uma pergunta ou problema bem definido.",
+    "correta": true,
+    "explicacao_acerto": "Correto! Sem objetivo claro, não se sabe quais dados coletar.",
+    "explicacao_erro": "Definir o problema é o primeiro passo de qualquer pesquisa."
+  },
+  {
+    "id": "9E1.3_q069",
+    "habilidade": "9E1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Coletar dados sobre o clima de uma região serve principalmente para escolher a cor do uniforme escolar.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Dados climáticos apoiam previsões, agricultura e defesa civil.",
+    "explicacao_erro": "A finalidade deve ser coerente com os dados coletados."
+  },
+  {
+    "id": "9E1.3_q070",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma prefeitura conta quantos carros passam por uma avenida em horário de pico. O objetivo mais coerente é:",
+    "alternativas": [
+      "medir salários",
+      "contar quantas escolas existem",
+      "definir notas de prova",
+      "planejar semáforos e vias alternativas"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Contagem de tráfego embasa decisões de engenharia de trânsito.",
+    "explicacao_erro": "Dados de fluxo viário orientam melhorias na mobilidade.",
+    "explicacao_alternativas": {
+      "B": "Não é a finalidade.",
+      "C": "definir notas de prova não confere: sem relação.",
+      "A": "medir salários não confere: sem relação."
+    }
+  },
+  {
+    "id": "9E1.3_q071",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela compara duas pesquisas sobre uso de celular. Qual pergunta de pesquisa é respondida diretamente por esses dados?",
+    "alternativas": [
+      "Quanto tempo os alunos usam o celular por dia?",
+      "Qual é a marca mais cara?",
+      "Quantos aplicativos existem na loja?",
+      "Quem inventou o celular?"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! A tabela apresenta exclusivamente faixas de tempo diário.",
+    "explicacao_erro": "Os dados permitem responder apenas perguntas sobre tempo de uso.",
+    "explicacao_alternativas": {
+      "B": "Não há preços na tabela.",
+      "C": "Não conta aplicativos.",
+      "D": "Pergunta histórica."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Uso diário do celular",
+        "cabecalho": [
+          "Tempo",
+          "Alunos"
+        ],
+        "linhas": [
+          [
+            "Até 2 h",
+            "12"
+          ],
+          [
+            "2 a 4 h",
+            "20"
+          ],
+          [
+            "Mais de 4 h",
+            "8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q072",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "O gráfico mostra o motivo de reprovação em um simulado. Qual ação pedagógica está mais alinhada ao resultado?",
+    "alternativas": [
+      "Suspender aulas de interpretação",
+      "Focar reforço em interpretação de texto",
+      "Ignorar os dados do simulado",
+      "Dar aula apenas de história"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Interpretação concentra o maior número de erros (28).",
+    "explicacao_erro": "Atuar sobre a maior causa traz o maior impacto positivo.",
+    "explicacao_alternativas": {
+      "A": "Agravaria o problema.",
+      "C": "Desperdiça a pesquisa.",
+      "D": "Não corresponde ao maior erro."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Erros por causa",
+        "categorias": [
+          "Interpr.",
+          "Cálculo",
+          "Fórmula"
+        ],
+        "series": [
+          {
+            "nome": "Qtd",
+            "valores": [
+              28,
+              14,
+              8
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q073",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma empresa pesquisou o horário preferido dos clientes para entregas (setores). Se ela pode escolher apenas dois turnos, quais cobrem 80% da demanda?",
+    "alternativas": [
+      "Tarde e Noite",
+      "Manhã e Noite",
+      "Manhã e Tarde",
+      "Apenas Manhã"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Manhã (50%) + Tarde (30%) = 80% da demanda.",
+    "explicacao_erro": "Somando os dois maiores setores: 50% + 30% = 80%.",
+    "explicacao_alternativas": {
+      "B": "Manhã e Noite não confere: 50% + 20% = 70%.",
+      "A": "Tarde e Noite não confere: 30% + 20% = 50%.",
+      "D": "Apenas Manhã não confere: apenas 50%."
+    },
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Entrega",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Manhã",
+            "valor": 50
+          },
+          {
+            "rotulo": "Tarde",
+            "valor": 30
+          },
+          {
+            "rotulo": "Noite",
+            "valor": 20
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q074",
+    "habilidade": "9E1.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pesquisa de mercado (tabela) com 100 consumidores, quantos compraram tanto A quanto B se apenas 15 não compraram nenhum? (A=50, B=45)",
+    "resposta": "10",
+    "erros_previstos": [
+      {
+        "resposta": "15",
+        "motivo": "Repetiu quem não comprou nenhum."
+      }
+    ],
+    "explicacao_acerto": "Correto! Compraram ao menos um: 100 − 15 = 85. Interseção = 50 + 45 − 85 = 10.",
+    "explicacao_erro": "Pelo princípio da inclusão-exclusão: 95 − 85 = 10.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Consumo (N = 100)",
+        "cabecalho": [
+          "Grupo",
+          "Qtd"
+        ],
+        "linhas": [
+          [
+            "Produto A",
+            "50"
+          ],
+          [
+            "Produto B",
+            "45"
+          ],
+          [
+            "Nenhum",
+            "15"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q075",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Qual é o risco de divulgar apenas o título \"80% aprovam\" sem informar o tamanho da amostra (tabela)?",
+    "alternativas": [
+      "Torna os dados falsos automaticamente",
+      "Deixa o texto mais longo",
+      "Aumenta a população",
+      "Impede avaliar a confiabilidade do resultado"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 80% de 5 pessoas é muito menos confiável que 80% de 1 000.",
+    "explicacao_erro": "Sem tamanho da amostra e margem de erro não se julga a precisão.",
+    "explicacao_alternativas": {
+      "B": "Não é questão estética.",
+      "C": "Não altera a população.",
+      "A": "Pode ser real, mas incompleto."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Transparência",
+        "cabecalho": [
+          "Pesquisa",
+          "Amostra"
+        ],
+        "linhas": [
+          [
+            "A",
+            "5 pessoas"
+          ],
+          [
+            "B",
+            "1 000 pessoas"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q076",
+    "habilidade": "9E1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pesquisa feita para decidir se a escola deve abrir biblioteca aos sábados (tabela) mostra que a maioria apoia a abertura.",
+    "correta": true,
+    "explicacao_acerto": "Correto! 65% (39 de 60) votaram Sim.",
+    "explicacao_erro": "A maioria (65%) é favorável à abertura.",
+    "figura": {
+      "molde": "grafico_setores",
+      "dados": {
+        "titulo": "Abrir sábado?",
+        "mostrarPercentual": true,
+        "fatias": [
+          {
+            "rotulo": "Sim",
+            "valor": 65
+          },
+          {
+            "rotulo": "Não",
+            "valor": 35
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q077",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela registra reclamações de clientes em um restaurante. Qual setor exige prioridade imediata?",
+    "alternativas": [
+      "Tempo de espera",
+      "Temperatura",
+      "Limpeza",
+      "Estacionamento"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Tempo de espera concentra 25 de 40 reclamações (62,5%).",
+    "explicacao_erro": "Prioriza-se o item com maior frequência de reclamações.",
+    "explicacao_alternativas": {
+      "B": "Apenas 6 reclamações.",
+      "C": "Apenas 4 reclamações.",
+      "D": "Apenas 5 reclamações."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Reclamações",
+        "cabecalho": [
+          "Motivo",
+          "Qtd"
+        ],
+        "linhas": [
+          [
+            "Espera",
+            "25"
+          ],
+          [
+            "Temperatura",
+            "6"
+          ],
+          [
+            "Limpeza",
+            "4"
+          ],
+          [
+            "Estacionamento",
+            "5"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q078",
+    "habilidade": "9E1.3",
+    "tipo": "numerica",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma pesquisa de saúde (tabela), 120 de 200 moradores declararam praticar atividade física. Qual é o percentual que NÃO pratica?",
+    "resposta": "40",
+    "erros_previstos": [
+      {
+        "resposta": "60",
+        "motivo": "Respondeu o percentual dos que praticam."
+      }
+    ],
+    "explicacao_acerto": "Correto! 200 − 120 = 80; 80 ÷ 200 = 40%.",
+    "explicacao_erro": "80 de 200 moradores equivalem a 40%.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Atividade física (N = 200)",
+        "cabecalho": [
+          "Resposta",
+          "Qtd"
+        ],
+        "linhas": [
+          [
+            "Pratica",
+            "120"
+          ],
+          [
+            "Não pratica",
+            "80"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q079",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Por que uma escola deve repetir a pesquisa de satisfação a cada semestre (gráfico)?",
+    "alternativas": [
+      "Para gastar mais papel",
+      "Para verificar se as melhorias surtiram efeito",
+      "Para mudar o nome da escola",
+      "Para repetir os mesmos erros"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Comparar séries históricas mostra se houve evolução.",
+    "explicacao_erro": "Acompanhamento periódico valida o impacto das ações tomadas.",
+    "explicacao_alternativas": {
+      "A": "Para gastar mais papel não confere: não é objetivo.",
+      "C": "Para mudar o nome da escola não confere: sem relação.",
+      "D": "O objetivo é corrigir erros."
+    },
+    "figura": {
+      "molde": "grafico_colunas",
+      "dados": {
+        "titulo": "Satisfação (%)",
+        "categorias": [
+          "2025.1",
+          "2025.2",
+          "2026.1"
+        ],
+        "series": [
+          {
+            "nome": "%",
+            "valores": [
+              60,
+              72,
+              85
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q080",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Um questionário pergunta: \"Você concorda que a ótima merenda deve continuar?\". Qual é o problema dessa pergunta?",
+    "alternativas": [
+      "Usa números",
+      "É curta demais",
+      "É tendenciosa (induz a resposta positiva)",
+      "Não tem ponto de interrogação"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O adjetivo \"ótima\" influencia o entrevistado.",
+    "explicacao_erro": "Perguntas de pesquisa devem ser neutras para não distorcer resultados.",
+    "explicacao_alternativas": {
+      "B": "Tamanho não é o erro.",
+      "A": "Usa números não confere: não usa números.",
+      "D": "Não tem ponto de interrogação não confere: tem interrogação."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Formulações",
+        "cabecalho": [
+          "Tipo",
+          "Exemplo"
+        ],
+        "linhas": [
+          [
+            "Indutiva",
+            "Concorda que é ótima?"
+          ],
+          [
+            "Neutra",
+            "Como você avalia?"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q081",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Uma pesquisa (tabela) mostra aumento de vendas após campanha. Por que não se pode garantir apenas por ela que a campanha foi a ÚNICA causa?",
+    "alternativas": [
+      "Gráficos são inválidos",
+      "Correlação sempre prova causalidade",
+      "Vendas nunca variam",
+      "Outros fatores podem ter ocorrido ao mesmo tempo"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Fatores sazonais, promoções ou feriados também influenciam vendas.",
+    "explicacao_erro": "Correlação observacional não prova automaticamente causalidade única.",
+    "explicacao_alternativas": {
+      "B": "Afirmação falsa em estatística.",
+      "C": "Vendas nunca variam não confere: vendas variam.",
+      "A": "Gráficos são úteis quando bem lidos."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Vendas",
+        "cabecalho": [
+          "Mês",
+          "Vendas"
+        ],
+        "linhas": [
+          [
+            "Antes",
+            "100"
+          ],
+          [
+            "Depois",
+            "140"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q082",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "A tabela traz uma pesquisa sobre leitura com margem de erro de 3 pontos percentuais. Se o resultado é 42%, qual é o intervalo estimado?",
+    "alternativas": [
+      "De 39% a 45%",
+      "De 40% a 44%",
+      "De 42% a 45%",
+      "De 36% a 48%"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 42% − 3% = 39% e 42% + 3% = 45%.",
+    "explicacao_erro": "Subtraímos e somamos a margem de erro: [39%, 45%].",
+    "explicacao_alternativas": {
+      "B": "De 40% a 44% não confere: usou ±2.",
+      "C": "Aplicou só para cima.",
+      "D": "De 36% a 48% não confere: usou ±6."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Estimativa",
+        "cabecalho": [
+          "Dado",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Resultado",
+            "42%"
+          ],
+          [
+            "Margem",
+            "±3 p.p."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q083",
+    "habilidade": "9E1.3",
+    "tipo": "numerica",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Em uma cidade de 10 000 habitantes, uma amostra aponta 35% de adesão a um programa (tabela). Qual é a estimativa total de pessoas aderentes?",
+    "resposta": "3500",
+    "erros_previstos": [
+      {
+        "resposta": "350",
+        "motivo": "Calculou 3,5%."
+      }
+    ],
+    "explicacao_acerto": "Correto! 35% de 10 000 = 3 500 pessoas.",
+    "explicacao_erro": "0,35 × 10 000 = 3 500 habitantes.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Projeção",
+        "cabecalho": [
+          "Dado",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "População",
+            "10 000"
+          ],
+          [
+            "Adesão",
+            "35%"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q084",
+    "habilidade": "9E1.3",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Para avaliar a eficácia de um curso online (tabela), qual comparação é mais adequada?",
+    "alternativas": [
+      "Apenas perguntar se gostaram",
+      "Notas antes e depois com mesmo nível de prova",
+      "Olhar só quem tirou 10",
+      "Comparar com outro assunto"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Comparar pré e pós-teste de dificuldade equivalente mede o ganho real.",
+    "explicacao_erro": "Pesquisas avaliativas exigem linha de base comparável.",
+    "explicacao_alternativas": {
+      "A": "Satisfação não mede aprendizagem.",
+      "C": "Amostra enviesada.",
+      "D": "Base incompatível."
+    },
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Avaliação",
+        "cabecalho": [
+          "Etapa",
+          "Média"
+        ],
+        "linhas": [
+          [
+            "Pré-teste",
+            "5,2"
+          ],
+          [
+            "Pós-teste",
+            "7,8"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "id": "9E1.3_q085",
+    "habilidade": "9E1.3",
+    "tipo": "verdadeiro_falso",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "fonte": {
+      "tipo": "ia"
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "enunciado": "Se duas pesquisas chegam a resultados distintos, devemos sempre desconsiderar ambas sem verificar metodologia e amostra.",
+    "correta": false,
+    "explicacao_acerto": "Correto! Diferenças podem vir do tamanho da amostra, período de coleta ou público entrevistado.",
+    "explicacao_erro": "Analisar metodologia e fonte permite entender a divergência.",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Comparação",
+        "cabecalho": [
+          "Fonte",
+          "Amostra"
+        ],
+        "linhas": [
+          [
+            "P1",
+            "200 (online)"
+          ],
+          [
+            "P2",
+            "1 500 (presencial)"
+          ]
+        ]
+      }
+    }
   }
 ]

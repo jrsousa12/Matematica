@@ -12,12 +12,17 @@ import { blocoRelampago } from './resultado-relampago.js';
 import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
 import { svgTrofeu } from './chefao-svg.js';
 import { blocoCartaNova, ligarCartaNova } from './cartas.js';
+import { blocoSelosNovos } from './selos.js';
 import { palavra, visualAtual } from './visual.js';
 import { marcaDoPonto } from './questao-visuais.js';
+import { htmlFalaResultado } from './mascote-fala.js';
 import { cabecalhoResultado } from './resultado-visuais.js';
+import { mostrarBausPendentes } from './bau.js';
+import { renderDesafio } from './resultado-desafio.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
-  mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre' };
+  mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre',
+  desafio_bimestre: 'Desafio do bimestre', ferias: 'Missão de férias concluída' };
 const INICIO = { reforco: 'começa em reforço (questões mais fáceis)', pratica: 'começa em prática normal', adiantado: 'começa adiantada' };
 
 function mensagem(r) {
@@ -31,7 +36,7 @@ function blocoChefao(r) {
   const c = r.chefao;
   if (!c) return '';
   if (c.venceu) {
-    return `<section class="card card--destaque centro pilha-sm recompensa" data-bimestre="${c.bimestre}" data-som="nivel" data-festa>
+    return `<section class="card card--destaque centro pilha-sm recompensa" data-bimestre="${c.bimestre}" data-som="vitoria" data-festa>
       <div style="color:var(--bim)">${svgTrofeu(true)}</div>
       <h2>Chefão derrotado!</h2>
       <p>${c.novoTrofeu ? 'Você conquistou o troféu deste bimestre! Veja no seu Perfil.' : 'Vitória confirmada contra o chefão do bimestre!'}</p>
@@ -54,11 +59,13 @@ export async function render(container, params, { navegar } = {}) {
   if (!r) { location.hash = '#/home'; return; }
   const habs = await listarHabilidades();
   const titulos = new Map(habs.map((h) => [h.codigo, h.titulo]));
+  if (r.desafio) return renderDesafio(container, r, titulos, new Map(habs.map((h) => [h.codigo, h.bimestre]))); // P6d
   const badges = (r.badges || []).map(infoBadge).filter(Boolean);
   const diag = r.tipo === 'diagnostica';
   const simulado = r.simulado ? await blocoSimulado(r, titulos, new Map(habs.map((h) => [h.codigo, h.bimestre]))) : '';
   const sub = r.jaFeito ? `Você fez este simulado em ${r.jaFeito.split('-').reverse().join('/')}.` : diag ? 'Obrigado por responder com calma.' : mensagem(r);
   const carta = r.jaFeito ? { html: '', cartas: [] } : await blocoCartaNova(r);
+  const fala = diag || r.simulado || r.jaFeito ? '' : await htmlFalaResultado(r.acertos, r.total);
   const visual = visualAtual();
   const pontos = r.itens.map((i) => diag ? 'feito' : i.correta ? 'certo' : 'errado').map((c) => `<span class="${c}">${marcaDoPonto(visual, c)}</span>`).join('');
   container.innerHTML = `
@@ -67,7 +74,7 @@ export async function render(container, params, { navegar } = {}) {
         ${diag || r.jaFeito ? '' : cabecalhoResultado(visual, r)}
         <span class="rotulo">${r.refazer ? 'Erros refeitos' : r.relampago ? 'Treino relâmpago' : ROTULO[r.tipo] || 'Sessão concluída'}</span>
         <h1>${diag ? `${r.total} questões respondidas` : `${r.acertos} de ${r.total} acertos`}</h1>
-        <p class="suave">${sub}</p>${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}
+        ${fala || `<p class="suave">${sub}</p>`}${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}
         <div class="pontos" aria-hidden="true">${pontos}</div>
       </div>
       ${r.jaFeito || r.refazer || r.relampago ? '' : `<div class="indicadores recompensa" data-som="moedas">
@@ -75,6 +82,7 @@ export async function render(container, params, { navegar } = {}) {
         <div class="indicador indicador--moeda"><strong>+${r.moedas}</strong><span class="pequeno">moedas</span></div>
         <div class="indicador indicador--streak"><strong>${r.streak}</strong><span class="pequeno">dias seguidos</span></div>
       </div>`}
+      ${r.jaFeito ? '' : blocoSelosNovos(r)}
       ${r.subiuNivel ? `<section class="card card--destaque centro recompensa" data-som="nivel" data-festa><h2>Você chegou ao nível ${r.nivel}!</h2></section>` : ''}
       ${r.dominadas.length ? `<section class="card card--destaque centro pilha-sm recompensa" data-som="dominio" data-festa><h2>Habilidade dominada!</h2>
         <p>${r.dominadas.map((c) => esc(titulos.get(c) || c)).join(', ')}</p>
@@ -99,6 +107,7 @@ export async function render(container, params, { navegar } = {}) {
       <a class="botao${r.erradas?.length ? ' botao--fantasma' : ''}" href="#/home">${palavra('voltar')}</a>
       <a class="botao botao--fantasma" href="#/mapa">Ver o ${palavra('mapa').toLowerCase()}</a>
     </div>`;
+  mostrarBausPendentes(); // P5d: baú pequeno da missão da trilha e grande das 3 missões, por cima do Resultado
   revelarRecompensas(container, r.tipo);
   ligarCompartilhar(container, r);
   ligarCartaNova(container, carta.cartas);
