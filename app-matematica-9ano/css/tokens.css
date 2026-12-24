@@ -29,6 +29,8 @@
   --bau-madeira: #b8642a; --bau-madeira-clara: #d07a38; --bau-madeira-escura: #7a3b12;
   --bau-metal: #ffd23f; --bau-luz: #ffe45c; --bau-contorno: #0a0e33;
   --bau-ceu-1: #0b1240; --bau-ceu-2: #341470; --bau-texto: #ffffff; --bau-texto-suave: #c9d2ff;
+  --selo-brilho: #ffffffd9; --selo-estrela: #ffffff; --selo-raio: #ffd23f70; --selo-aura-azul: #7cc4ffb0; --selo-aura-lilas: #b98cffb8;
+  --selo-silhueta: brightness(0);
   /* Fundos dos stories da Início, com contraste 4,5 com texto branco (iguais no claro e no escuro: o visor é sempre uma tela cheia colorida) */
   --story-vermelho-1: #c81e53; --story-vermelho-2: #7a1030; --story-vermelho-3: #2a0a20;
   --story-laranja-1: #c2410c; --story-laranja-2: #b3123f; --story-laranja-3: #6a1b9a;

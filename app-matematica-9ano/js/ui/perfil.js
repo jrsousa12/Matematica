@@ -13,6 +13,7 @@ import { cartaoSobre } from './sobre.js';
 import { nomeDoNivel } from './visual.js';
 import { avatar } from './avatares.js';
 import { GRUPOS_BADGES } from '../motor/gamification.js';
+import { htmlSelos, ligarSelos } from './selos.js';
 import { bloco } from './blocos-aba.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
@@ -138,6 +139,8 @@ export async function render(container, params, ctx) {
 
       ${par.concluidos}
 
+      ${htmlSelos(r.selos)}
+
       <details class="pilha-sm grade-2__inteiro secao-aberta" id="sec-conquistas" ${abertas}>
         <summary><h2>Conquistas (${r.badges.filter((b) => b.conquistada).length} de ${r.badges.length})</h2></summary>
         ${badgesHtml(r.badges, r.progresso.streak_atual || 0)}
@@ -150,6 +153,7 @@ export async function render(container, params, ctx) {
 
   const recarregar = () => render(container, [], ctx);
   ligarAlunos(container, r.perfil.nome);
+  ligarSelos(container, r.selos);
   container.querySelector('#exportar').addEventListener('click', () => abrirExportacao(recarregar));
   container.querySelector('#copiar-link-rel')?.addEventListener('click', async () => {
     const link = gerarLinkRelatorio({ nome: r.perfil.nome, turma: r.perfil.turma_codigo, xp: r.progresso.xp_total,

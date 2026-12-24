@@ -13,6 +13,7 @@ import { normalizarLoja, gastar } from './loja.js';
 import { novoRecorde } from './relampago.js';
 import { avaliarChefao } from './chefao.js';
 import { contarMissao } from '../db/missoes-repo.js';
+import { contarRodada } from './selos.js';
 import { fecharTentativa } from './sessao-desafio.js';
 
 // Proteções da sequência compradas na Loja (V6.7): gasta as usadas e registra o evento.
@@ -107,6 +108,8 @@ export async function concluirSessao(sessao) {
     if (novo) config.recorde_relampago = { acertos, data: dia };
     relampago = { acertos, recorde: novo ? acertos : (recorde?.acertos ?? 0), novoRecorde: novo };
   }
+  const rodada = contarRodada(await repo.obterConfig('selos'), sessao, dia); // selos por área (24/12/2026)
+  if (rodada.selos) config.selos = rodada.selos;
   const superacao = (diag || simulado || ehDesafioBim) ? null : {
     viradas: gami.viradasDaSessao(estado.respostas, sessao.id),
     cadernoVazio: !estado.fila.some((f) => f.tipo_item === 'questao'),
@@ -144,6 +147,7 @@ export async function concluirSessao(sessao) {
     codigo: sessao.codigo ?? null,
     simulado: simulado || ehDesafioBim ? resumoSimulado(sessao.itens) : null,
     chefao,
+    selos: rodada.novos,
     desafio
   };
   await repo.definirConfig('ultimo_resultado', resumo);

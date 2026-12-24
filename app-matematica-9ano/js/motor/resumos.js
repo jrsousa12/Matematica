@@ -109,9 +109,10 @@ export async function resumoHabilidade(codigo) {
 }
 
 export async function resumoPerfil() {
-  const [perfil, progresso, respostas, sessoes, badges, log, dominio, habilidades, trofeus] = await Promise.all([
+  const [perfil, progresso, respostas, sessoes, badges, log, dominio, habilidades, trofeus, selos] = await Promise.all([
     repo.obterPerfil(), repo.obterProgresso(), repo.listarRespostas(), repo.listarSessoes(),
-    repo.listarBadges(), repo.obterExportLog(), hab.listarDominioHab(), hab.listarHabilidades(), repo.obterConfig('trofeus_bimestre')
+    repo.listarBadges(), repo.obterExportLog(), hab.listarDominioHab(), hab.listarHabilidades(), repo.obterConfig('trofeus_bimestre'),
+    repo.obterConfig('selos')
   ]);
   const conquistadas = new Map(badges.filter((b) => b.conquistada).map((b) => [b.id, b]));
   const valem = respostas.filter((r) => r.origem !== 'diagnostica');
@@ -131,6 +132,7 @@ export async function resumoPerfil() {
       conquistada_em: conquistadas.has(b.id) ? conquistadas.get(b.id).conquistada_em : null })),
     album: resumoAlbum(figurinhasDoAlbum(habilidades, dominio)),
     trofeus: listaTrofeus(trofeus || {}),
+    selos,
     exportacao: log
   };
 }

@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.23.0';
+const VERSAO = 'mat9-v2.24.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -44,7 +44,9 @@ const ARQUIVOS = [
   'css/telas-grandes.css',
   'css/visual-ceu.css', 'css/tokens-caderno.css', 'css/tokens-caderno-escuro.css', 'css/visual-caderno.css', 'css/tokens-arquipelago.css', 'css/tokens-arquipelago-escuro.css', 'css/visual-arquipelago.css',
   'css/configuracoes.css',
-  'css/abas.css',
+  'css/abas.css', 'css/selos.css', 'js/motor/selos.js', 'js/ui/selos.js',
+  'icons/selos/centro-numeros.svg', 'icons/selos/centro-algebra.svg', 'icons/selos/centro-geometria.svg', 'icons/selos/centro-medidas.svg', 'icons/selos/centro-dados.svg',
+  'icons/selos/moldura-1-bronze.svg', 'icons/selos/moldura-2-prata.svg', 'icons/selos/moldura-3-ouro.svg', 'icons/selos/moldura-4-cristal.svg', 'icons/selos/moldura-5-lendario.svg',
   'css/ceu-dia.css', 'js/motor/ceu-hora.js', 'js/ui/ceu-dia.js',
   'js/motor/modo-leve.js', 'js/ui/modo-leve.js',
   'js/ui/praticar.js', 'js/ui/estudar.js', 'js/ui/blocos-aba.js', 'js/ui/praticar-relampago.js', 'js/ui/praticar-simulado.js', 'js/ui/estudar-licoes.js',

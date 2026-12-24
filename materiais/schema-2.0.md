@@ -38,6 +38,8 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
 - `desafios` (opcional, desde o app 2.12.0 e o painel 1.14.0; Desafio do bimestre): lista com um item por código `D-XXXX-XXXX`
   que o aluno abriu: `codigo`, `bimestre` (1 a 4) e `tentativas` (até 3, cada uma com `acertos`, `total` maior que 0 e `dia`).
   Sem mudar o `schema_version`: arquivo sem o campo vale e o painel mostra "Não fez". A troca de celular devolve os desafios.
+- `selos` (opcional, desde o app 2.24.0): por área (`N`, `A`, `G`, `M`, `E`), `perfeitas` (rodadas perfeitas) e `datas` (dia em que
+  cada selo foi ganho, do Bronze ao Lendário). Serve só para a troca de celular; o painel ignora. Sem mudar o `schema_version`.
 - `loja` (opcional, desde a versão 1.6.8 do app): `dicas`, `protecoes`, `temas` (comprados), `tema` (o do céu) e
   `compras` (`item`, `preco`, `em`). Serve só para a troca de celular; o painel ignora.
 

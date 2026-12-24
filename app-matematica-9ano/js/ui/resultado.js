@@ -12,6 +12,7 @@ import { blocoRelampago } from './resultado-relampago.js';
 import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
 import { svgTrofeu } from './chefao-svg.js';
 import { blocoCartaNova, ligarCartaNova } from './cartas.js';
+import { blocoSelosNovos } from './selos.js';
 import { palavra, visualAtual } from './visual.js';
 import { marcaDoPonto } from './questao-visuais.js';
 import { htmlFalaResultado } from './mascote-fala.js';
@@ -81,6 +82,7 @@ export async function render(container, params, { navegar } = {}) {
         <div class="indicador indicador--moeda"><strong>+${r.moedas}</strong><span class="pequeno">moedas</span></div>
         <div class="indicador indicador--streak"><strong>${r.streak}</strong><span class="pequeno">dias seguidos</span></div>
       </div>`}
+      ${r.jaFeito ? '' : blocoSelosNovos(r)}
       ${r.subiuNivel ? `<section class="card card--destaque centro recompensa" data-som="nivel" data-festa><h2>Você chegou ao nível ${r.nivel}!</h2></section>` : ''}
       ${r.dominadas.length ? `<section class="card card--destaque centro pilha-sm recompensa" data-som="dominio" data-festa><h2>Habilidade dominada!</h2>
         <p>${r.dominadas.map((c) => esc(titulos.get(c) || c)).join(', ')}</p>

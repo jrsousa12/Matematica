@@ -3,6 +3,7 @@
 // (só se perde o que foi feito depois dessa exportação).
 
 import { progressoInicial } from '../db/schema.js';
+import { normalizarSelos } from '../motor/selos.js';
 import { VERSOES_2 } from './montador-2.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
@@ -50,7 +51,8 @@ export function paraBanco(s, habilidades = []) {
       preferencias: s.preferencias || {},
       diagnostica_feita: diagnostica,
       ...(s.loja ? { loja: s.loja } : {}),
-      ...(s.desafios?.length ? { desafios: Object.fromEntries(s.desafios.map((d) => [d.codigo, d])) } : {})
+      ...(s.desafios?.length ? { desafios: Object.fromEntries(s.desafios.map((d) => [d.codigo, d])) } : {}),
+      ...(s.selos ? { selos: normalizarSelos(s.selos) } : {})
     }
   };
 }

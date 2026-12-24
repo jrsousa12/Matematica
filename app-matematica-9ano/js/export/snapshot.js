@@ -13,9 +13,10 @@ import { lerVisual, visuaisLiberados } from '../db/preferencias.js';
 export const SCHEMA_VERSION = SCHEMA_VERSION_2;
 
 export async function gerarSnapshot() {
-  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja, desafios] = await Promise.all([
+  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja, desafios, selos] = await Promise.all([
     obterMeta(), hab.obterMetaConteudo(), repo.obterPerfil(), hab.carregarEstado(), repo.listarSessoes(),
-    repo.listarBadges(), repo.obterExportLog(), repo.obterConfig('preferencias'), repo.obterConfig('loja'), listarDesafios()
+    repo.listarBadges(), repo.obterExportLog(), repo.obterConfig('preferencias'), repo.obterConfig('loja'), listarDesafios(),
+    repo.obterConfig('selos')
   ]);
   return montarSnapshot2({
     quando: isoLocal(),
@@ -31,7 +32,8 @@ export async function gerarSnapshot() {
     badges,
     log,
     loja,
-    desafios
+    desafios,
+    selos
   });
 }
 
