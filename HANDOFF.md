@@ -29,6 +29,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 5. **Revisar as fichas do 1º bimestre** do pacote de 20/12 (`materiais/lotes/*-pacote-2026-12-20.md`).
 6. **Decidir as 15 questões de raízes** que estão na 9N1.11 (fora do texto da habilidade).
 7. **Testar o app do `teste`** (selos, trilha adaptada, celular compartilhado) e só então mandar passar ao `main` (rodar `antes-do-main.mjs` antes).
+**Bateria completa de 24/12 (app 2.24.0): todos os testes passaram, 100% de cobertura; no ar no `teste`.**
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 2º ao 4º bimestre (50 lições).
 
 **24/12/2026, conserto no roteador (app 2.24.0):** a tela que termina de carregar depois de um toque não tira mais o foco de onde o aluno está (story aberto, bolinha). Testes que falhavam em máquina lenta (telas, simulado, mascote, tipos, desafio, stories, acabamento) agora esperam a tela, não um tempo fixo. Selos na trilha adaptada: bastam 4 questões da mesma área (decisão do professor).
