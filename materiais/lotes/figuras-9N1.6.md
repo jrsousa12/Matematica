@@ -183,3 +183,7 @@ Gabarito (não muda): D) 8√2
 - 9N1.6_q101
 - 9N1.6_q104
 - 9N1.6_q105
+
+
+---
+**Aprovado em 2026-12-24:** 10 questões ganharam figura.

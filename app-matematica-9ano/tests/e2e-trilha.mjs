@@ -30,6 +30,27 @@ ok(await page.locator('.trilha-mascote svg').count() === 1, 'o astronauta aparec
 const caixa = await page.locator('.no--agora').boundingBox();
 ok(caixa.y > 40 && caixa.y + caixa.height < 800, 'ao abrir, a trilha rola até a bolinha de agora');
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'sem rolagem lateral');
+// Em cada ponto da curva, sozinho ou com o tatu-bola, o astronauta cabe na tela e não a alarga (erro visto pelo professor em 24/12/2026)
+const fora = [];
+for (const width of [320, 360, 390]) {
+  await page.setViewportSize({ width, height: 800 });
+  fora.push(...await page.evaluate(() => {
+    const caixa = document.querySelector('.no--agora').closest('.no-caixa'), astro = caixa.querySelector('.trilha-mascote'), nome = caixa.querySelector('.no__nome');
+    const antes = [caixa.getAttribute('style'), astro.className, nome.className], erros = [];
+    for (const par of [false, true]) for (const x of [0, 57, 80, -57, -80]) {
+      const lado = x >= 0 ? ['direita', 'esquerda'] : ['esquerda', 'direita'];
+      caixa.style.setProperty('--x', x);
+      astro.className = `trilha-mascote trilha-mascote--${lado[0]}${par ? ' trilha-mascote--par' : ''}`;
+      nome.className = `no__nome no__nome--${lado[1]} no__nome--agora`;
+      const r = astro.getBoundingClientRect(), n = nome.getBoundingClientRect();
+      if (r.left < 0 || r.right > innerWidth || n.left < 0 || n.right > innerWidth || document.documentElement.scrollWidth > innerWidth) erros.push(`${innerWidth}px x=${x}${par ? ' par' : ''}`);
+    }
+    [caixa.style.cssText, astro.className, nome.className] = antes;
+    return erros;
+  }));
+}
+await page.setViewportSize({ width: 390, height: 800 });
+ok(fora.length === 0, `o astronauta e o nome cabem na tela em toda a curva (${fora.join('; ') || 'todas'})`);
 ok(await page.locator('.lousa, .home-ceu, .trilha-faixa small').first().innerText().then((t) => /1º bimestre/i.test(t)), 'faixa do bimestre em foco');
 
 // ---- Folha: bolinha fechada, aberta, Esc, botão X e fundo

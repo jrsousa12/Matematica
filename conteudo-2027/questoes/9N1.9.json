@@ -1444,7 +1444,7 @@
             "3",
             "3/25",
             "0,12",
-            "12%"
+            "1,2%"
           ],
           [
             "4",
@@ -1456,19 +1456,19 @@
       }
     },
     "alternativas": [
-      "Nenhuma linha está errada",
       "Linha 1",
       "Linha 2",
-      "Linha 3"
+      "Linha 3",
+      "Linha 4"
     ],
-    "correta": "A",
+    "correta": "C",
     "explicacao_alternativas": {
-      "B": "3 ÷ 8 = 0,375 = 37,5% (correta).",
-      "C": "5 ÷ 4 = 1,25 = 125% (correta).",
-      "D": "3 ÷ 25 = 0,12 = 12% (correta)."
+      "A": "3 ÷ 8 = 0,375 = 37,5%: a linha 1 está correta.",
+      "B": "5 ÷ 4 = 1,25 = 125%: a linha 2 está correta.",
+      "D": "7 ÷ 20 = 0,35 = 35%: a linha 4 está correta."
     },
-    "explicacao_acerto": "Correto! Todas as quatro linhas (3/8, 5/4, 3/25 e 7/20) estão convertidas corretamente.",
-    "explicacao_erro": "Confira cada divisão: 3÷8=0,375; 5÷4=1,25; 3÷25=0,12; 7÷20=0,35. Todas corretas!",
+    "explicacao_acerto": "Correto! 3 ÷ 25 = 0,12, e 0,12 × 100 = 12%, não 1,2%.",
+    "explicacao_erro": "Confira cada linha multiplicando o decimal por 100: 0,12 × 100 = 12%. O erro está na linha 3, que mostra 1,2%.",
     "uso": "pratica",
     "ativa": true,
     "fonte": {

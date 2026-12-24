@@ -39,7 +39,7 @@ Exemplo: `{"molde":"reta_numerica","dados":{"inicio":-2,"fim":3,"passo":1,"subdi
 
 ## Radiciação
 
-### `raizes` (9N1.6; usado 0x; impressão f324b4ad)
+### `raizes` (9N1.6; usado 6x; impressão f324b4ad)
 
 Um ou dois quadrados (área) ou cubos (volume), em escala, com a medida dentro e o lado ou a aresta embaixo: raiz quadrada e raiz cúbica.
 
@@ -88,7 +88,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 596x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 599x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 
@@ -265,7 +265,7 @@ Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (trans
 
 Exemplo: `{"molde":"plano_cartesiano","dados":{"x":[-4,5],"y":[-3,5],"pontos":[{"x":1,"y":3,"rotulo":"A"},{"x":4,"y":-1,"rotulo":"B"}],"segmentos":[["A","B"]],"funcoes":[{"a":0.5,"b":1}]}}`
 
-### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 65x; impressão b6687066)
+### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 66x; impressão b6687066)
 
 Malha quadriculada com figuras (área, perímetro, ampliação, simetria), eixos numerados com escala e caminhos com seta (deslocamento em mapa).
 

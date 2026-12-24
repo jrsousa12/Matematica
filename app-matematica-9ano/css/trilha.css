@@ -44,6 +44,10 @@
 /* Bolinha: 62 px (74 a de agora), nome ao lado e S pela variável --x (afastamento do centro) */
 .no-linha { display: flex; justify-content: center; }
 .no-caixa { position: relative; transform: translateX(calc(var(--x, 0) * var(--escala-s, 1) * 1px)); }
+/* Com o astronauta ao lado, a bolinha só se afasta do centro até onde ele ainda cabe na tela (metade da bolinha + astronauta) */
+.no-caixa:has(.trilha-mascote) { --lim: max(0px, 50vw - 34px - var(--larg-astro)); transform: translateX(clamp(-1 * var(--lim), var(--x, 0) * var(--escala-s, 1) * 1px, var(--lim))); }
+.no-caixa { --larg-astro: 96px; }
+.no-caixa:has(.trilha-mascote--par) { --larg-astro: min(144px, 50vw - 34px); }
 .no {
   --cor: var(--ic-cinza);
   display: grid; place-items: center; width: 62px; height: 56px; border-radius: 50%; border: 0; cursor: pointer;
@@ -83,13 +87,13 @@
 }
 .no__balao-miolo::after { content: ""; position: absolute; left: 50%; bottom: -6px; margin-left: -6px; border: 6px solid transparent; border-top-color: #fff; border-bottom: 0; }
 @keyframes trilha-pula { 50% { transform: translateY(-5px); } }
-.trilha-mascote { position: absolute; top: -22px; width: 96px; height: 96px; padding: 0; border: 0; background: none; cursor: pointer; animation: trilha-flutua 3.5s ease-in-out infinite alternate; }
+.trilha-mascote { position: absolute; top: -22px; width: var(--larg-astro); height: 96px; padding: 0; border: 0; background: none; cursor: pointer; animation: trilha-flutua 3.5s ease-in-out infinite alternate; }
 .trilha-mascote:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; border-radius: 16px; }
 @keyframes trilha-flutua { to { transform: translateY(-6px); } }
 :root[data-leve="on"] .trilha-mascote { animation: none; }
 @media (prefers-reduced-motion: reduce) { .trilha-mascote { animation: none; } }
-.trilha-mascote--esquerda { right: calc(100% + 8px); }
-.trilha-mascote--direita { left: calc(100% + 8px); }
+.trilha-mascote--esquerda { right: calc(100% - 8px); }
+.trilha-mascote--direita { left: calc(100% - 8px); }
 .no-linha:has(.no--agora) { padding-top: 34px; }
 
 @media (max-width: 360px) { .trilha-s { --escala-s: 0.72; } .no__nome { max-width: min(6.5rem, calc(50vw - 72px)); } }

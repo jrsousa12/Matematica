@@ -35,7 +35,6 @@
 .fala-card--resultado .fala-card__balao { flex: none; max-width: 260px; text-align: center; font-size: var(--texto-sm); }
 .fala-card--resultado .fala-card__balao::before { left: 50%; top: -6px; transform: translateX(-50%) rotate(45deg); }
 /* P6e: o par (astronauta + tatu-bola) é mais largo que o astronauta sozinho (desenho 3:2). */
-.trilha-mascote--par { width: 144px; }
 .fala-card__astro--par { width: 198px; }
 .fala__par { display: block; margin-top: 2px; font-size: var(--texto-xs, 0.75rem); font-weight: 700; opacity: 0.8; }
 .perfil-par { text-align: center; }

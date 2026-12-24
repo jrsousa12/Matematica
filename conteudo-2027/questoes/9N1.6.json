@@ -1771,7 +1771,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": false,
-    "enunciado": "Entre quais dois números inteiros consecutivos está localizado o valor de √10?",
+    "enunciado": "A malha mostra um quadrado de 9 quadradinhos e outro de 16 quadradinhos. Um quadrado com a área de 10 quadradinhos teria lado √10. Entre quais dois números inteiros consecutivos está o valor de √10?",
     "explicacao_acerto": "Correto! Como 3² = 9 e 4² = 16, e 9 < 10 < 16, temos 3 < √10 < 4.",
     "explicacao_erro": "A resposta certa é 3 e 4. Compare 10 com os quadrados perfeitos mais próximos: 9 < 10 < 16, logo 3 < √10 < 4.",
     "alternativas": [
@@ -1791,6 +1791,60 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.6.json",
+    "habilidadeDoArquivo": "9N1.6",
+    "figura": {
+      "molde": "malha_quadriculada",
+      "dados": {
+        "colunas": 10,
+        "linhas": 6,
+        "figuras": [
+          {
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "rotulo": "9"
+          },
+          {
+            "pontos": [
+              [
+                5,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                5
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            "rotulo": "16"
+          }
+        ]
+      },
+      "descricao": "Malha quadriculada com dois quadrados: um de 9 quadradinhos e outro de 16 quadradinhos."
     }
   },
   {
@@ -1799,7 +1853,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Um jardim quadrado tem área de 64 m². Qual é a medida do lado desse jardim?",
+    "enunciado": "A figura mostra a planta de um jardim quadrado, com a sua área. Qual é a medida do lado desse jardim?",
     "explicacao_acerto": "Correto! A área do quadrado é lado × lado; como 8 × 8 = 64, o lado mede √64 = 8 m.",
     "explicacao_erro": "A resposta certa é 8 m. Extraia a raiz quadrada da área: √64 = 8 m.",
     "alternativas": [
@@ -1819,6 +1873,21 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.6.json",
+    "habilidadeDoArquivo": "9N1.6",
+    "figura": {
+      "molde": "raizes",
+      "dados": {
+        "itens": [
+          {
+            "tipo": "quadrado",
+            "medida": 64,
+            "unidade": "m",
+            "lado": "?"
+          }
+        ]
+      }
     }
   },
   {
@@ -1827,7 +1896,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": false,
-    "enunciado": "Qual é o valor de ∛8?",
+    "enunciado": "A figura mostra um cubo com o seu volume. A medida da aresta, em centímetros, é ∛8. Qual é o valor de ∛8?",
     "explicacao_acerto": "Correto! Como 2 × 2 × 2 = 8, temos ∛8 = 2.",
     "explicacao_erro": "A resposta certa é 2. Na raiz cúbica de 8, buscamos o número que elevado ao cubo dá 8: 2³ = 8.",
     "alternativas": [
@@ -1847,6 +1916,21 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.6.json",
+    "habilidadeDoArquivo": "9N1.6",
+    "figura": {
+      "molde": "raizes",
+      "dados": {
+        "itens": [
+          {
+            "tipo": "cubo",
+            "medida": 8,
+            "unidade": "cm",
+            "lado": "∛8 cm"
+          }
+        ]
+      }
     }
   },
   {
@@ -1883,7 +1967,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Uma caixa cúbica tem volume igual a 27 cm³. Qual é a medida da aresta dessa caixa em centímetros?",
+    "enunciado": "A figura mostra uma caixa cúbica, com o seu volume. Qual é a medida da aresta dessa caixa em centímetros?",
     "explicacao_acerto": "Correto! Como 3 × 3 × 3 = 27, a aresta mede ∛27 = 3 cm.",
     "explicacao_erro": "O volume do cubo é aresta³. Como 3³ = 27, a aresta mede 3 cm.",
     "resposta": "3",
@@ -1903,6 +1987,21 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.6.json",
+    "habilidadeDoArquivo": "9N1.6",
+    "figura": {
+      "molde": "raizes",
+      "dados": {
+        "itens": [
+          {
+            "tipo": "cubo",
+            "medida": 27,
+            "unidade": "cm",
+            "lado": "?"
+          }
+        ]
+      }
     }
   },
   {
@@ -1911,7 +2010,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": false,
-    "enunciado": "Qual número inteiro está mais próximo do valor de √45?",
+    "enunciado": "A tabela mostra alguns números inteiros e os seus quadrados. Com a ajuda dela, responda: qual número inteiro está mais próximo do valor de √45?",
     "explicacao_acerto": "Correto! Como 36 < 45 < 49 e 45 está bem mais perto de 49 (49 − 45 = 4) do que de 36 (45 − 36 = 9), √45 ≈ 6,7, mais próximo de 7.",
     "explicacao_erro": "A resposta certa é 7. Compare 45 com 36 (6²) e 49 (7²): como 45 está mais perto de 49, √45 aproxima-se mais de 7.",
     "alternativas": [
@@ -1931,6 +2030,37 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.6.json",
+    "habilidadeDoArquivo": "9N1.6",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Quadrados",
+        "cabecalho": [
+          "Número",
+          "Quadrado"
+        ],
+        "linhas": [
+          [
+            "5",
+            "25"
+          ],
+          [
+            "6",
+            "36"
+          ],
+          [
+            "7",
+            "49"
+          ],
+          [
+            "8",
+            "64"
+          ]
+        ]
+      },
+      "descricao": "Tabela de quadrados: 5 ao quadrado é 25; 6 ao quadrado, 36; 7 ao quadrado, 49; 8 ao quadrado, 64."
     }
   },
   {
@@ -1967,7 +2097,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": true,
-    "enunciado": "Um terreno quadrado tem área de 50 m². O comprimento de cada lado desse terreno está entre:",
+    "enunciado": "A tabela mostra a área de terrenos quadrados conforme a medida do lado. Outro terreno quadrado tem área de 50 m². O comprimento de cada lado desse terreno está entre:",
     "explicacao_acerto": "Correto! Como 7² = 49 e 8² = 64, e 49 < 50 < 64, o lado √50 mede aproximadamente 7,07 m (entre 7 m e 8 m).",
     "explicacao_erro": "A resposta certa é 7 m e 8 m. Como 49 < 50 < 64, temos 7 < √50 < 8.",
     "alternativas": [
@@ -1987,6 +2117,37 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.6.json",
+    "habilidadeDoArquivo": "9N1.6",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Terrenos quadrados",
+        "cabecalho": [
+          "Lado",
+          "Área"
+        ],
+        "linhas": [
+          [
+            "6 m",
+            "36 m²"
+          ],
+          [
+            "7 m",
+            "49 m²"
+          ],
+          [
+            "8 m",
+            "64 m²"
+          ],
+          [
+            "9 m",
+            "81 m²"
+          ]
+        ]
+      },
+      "descricao": "Tabela de terrenos quadrados: lado de 6 m, área de 36 m²; 7 m, 49 m²; 8 m, 64 m²; 9 m, 81 m²."
     }
   },
   {
@@ -2051,7 +2212,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": false,
-    "enunciado": "Calcule o valor da expressão √81 + ∛64.",
+    "enunciado": "A figura mostra um quadrado, com a sua área, e um cubo, com o seu volume. Some a medida do lado do quadrado com a medida da aresta do cubo, ou seja, calcule √81 + ∛64.",
     "explicacao_acerto": "Correto! Como √81 = 9 e ∛64 = 4, a soma é 9 + 4 = 13.",
     "explicacao_erro": "Calcule cada raiz separadamente: √81 = 9 e ∛64 = 4 (pois 4³ = 64). Depois some: 9 + 4 = 13.",
     "conta": "9 + 4",
@@ -2072,6 +2233,27 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.6.json",
+    "habilidadeDoArquivo": "9N1.6",
+    "figura": {
+      "molde": "raizes",
+      "dados": {
+        "itens": [
+          {
+            "tipo": "quadrado",
+            "medida": 81,
+            "unidade": "cm",
+            "lado": "√81 cm"
+          },
+          {
+            "tipo": "cubo",
+            "medida": 64,
+            "unidade": "cm",
+            "lado": "∛64 cm"
+          }
+        ]
+      }
     }
   },
   {
@@ -2080,7 +2262,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": false,
-    "enunciado": "Entre quais dois inteiros consecutivos está ∛30? Escreva o MENOR desses dois inteiros.",
+    "enunciado": "A tabela mostra alguns números inteiros e os seus cubos. Com a ajuda dela, descubra entre quais dois inteiros consecutivos está ∛30. Escreva o MENOR desses dois inteiros.",
     "explicacao_acerto": "Correto! Como 3³ = 27 e 4³ = 64, temos 3 < ∛30 < 4, sendo 3 o menor inteiro.",
     "explicacao_erro": "Compare 30 com os cubos perfeitos: 3³ = 27 e 4³ = 64. Como 27 < 30 < 64, o menor inteiro é 3.",
     "resposta": "3",
@@ -2100,6 +2282,41 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.6.json",
+    "habilidadeDoArquivo": "9N1.6",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Cubos",
+        "cabecalho": [
+          "Número",
+          "Cubo"
+        ],
+        "linhas": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "2",
+            "8"
+          ],
+          [
+            "3",
+            "27"
+          ],
+          [
+            "4",
+            "64"
+          ],
+          [
+            "5",
+            "125"
+          ]
+        ]
+      },
+      "descricao": "Tabela de cubos: 1 ao cubo é 1; 2 ao cubo, 8; 3 ao cubo, 27; 4 ao cubo, 64; 5 ao cubo, 125."
     }
   },
   {
@@ -2170,7 +2387,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": true,
-    "enunciado": "Um reservatório cúbico tem capacidade de 1.000 litros (1 m³). Se outro reservatório cúbico tiver metade desse volume (0,5 m³), a medida da sua aresta em metros será:",
+    "enunciado": "A figura mostra dois reservatórios em forma de cubo. O primeiro tem capacidade de 1.000 litros (1 m³), e o segundo tem metade desse volume (0,5 m³). A medida da aresta do segundo reservatório, em metros, será:",
     "explicacao_acerto": "Correto! Como o volume do cubo é V = a³, para V = 0,5 m³ a aresta é a = ∛0,5 m.",
     "explicacao_erro": "A resposta certa é ∛0,5 m. Como o volume do cubo é a³, isolando a aresta temos a = ∛V = ∛0,5 m.",
     "alternativas": [
@@ -2190,6 +2407,27 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.6.json",
+    "habilidadeDoArquivo": "9N1.6",
+    "figura": {
+      "molde": "raizes",
+      "dados": {
+        "itens": [
+          {
+            "tipo": "cubo",
+            "medida": 1,
+            "unidade": "m",
+            "lado": "1 m"
+          },
+          {
+            "tipo": "cubo",
+            "medida": 0.5,
+            "unidade": "m",
+            "lado": "?"
+          }
+        ]
+      }
     }
   },
   {
@@ -2198,7 +2436,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": false,
-    "enunciado": "Simplificando a expressão √50 + √18, qual resultado obtemos?",
+    "enunciado": "A figura mostra dois quadrados, com as suas áreas. A soma das medidas dos seus lados, em centímetros, é √50 + √18. Simplificando essa expressão, qual resultado obtemos?",
     "explicacao_acerto": "Correto! Fatorando: √50 = √(25 × 2) = 5√2 e √18 = √(9 × 2) = 3√2; somando: 5√2 + 3√2 = 8√2.",
     "explicacao_erro": "A resposta certa é 8√2. Fatore os radicandos: √50 = 5√2 e √18 = 3√2, somando 8√2.",
     "alternativas": [
@@ -2218,6 +2456,27 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.6.json",
+    "habilidadeDoArquivo": "9N1.6",
+    "figura": {
+      "molde": "raizes",
+      "dados": {
+        "itens": [
+          {
+            "tipo": "quadrado",
+            "medida": 50,
+            "unidade": "cm",
+            "lado": "√50 cm"
+          },
+          {
+            "tipo": "quadrado",
+            "medida": 18,
+            "unidade": "cm",
+            "lado": "√18 cm"
+          }
+        ]
+      }
     }
   },
   {

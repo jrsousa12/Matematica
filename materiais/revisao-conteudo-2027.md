@@ -4342,12 +4342,12 @@ Obs.: ____________________
 
 - [ ] **9N1.9_q092** (múltipla escolha, difícil, fonte: ia) A tabela compara conversões entre fração, decimal e porcentagem. Em qual linha há um ERRO?
     - Figura: tabela
-    - A) Nenhuma linha está errada  **(correta)**
-    - B) Linha 1 (por que está errada: 3 ÷ 8 = 0,375 = 37,5% (correta).)
-    - C) Linha 2 (por que está errada: 5 ÷ 4 = 1,25 = 125% (correta).)
-    - D) Linha 3 (por que está errada: 3 ÷ 25 = 0,12 = 12% (correta).)
-    - Acerto: Correto! Todas as quatro linhas (3/8, 5/4, 3/25 e 7/20) estão convertidas corretamente.
-    - Erro: Confira cada divisão: 3÷8=0,375; 5÷4=1,25; 3÷25=0,12; 7÷20=0,35. Todas corretas!
+    - A) Linha 1 (por que está errada: 3 ÷ 8 = 0,375 = 37,5%: a linha 1 está correta.)
+    - B) Linha 2 (por que está errada: 5 ÷ 4 = 1,25 = 125%: a linha 2 está correta.)
+    - C) Linha 3  **(correta)**
+    - D) Linha 4 (por que está errada: 7 ÷ 20 = 0,35 = 35%: a linha 4 está correta.)
+    - Acerto: Correto! 3 ÷ 25 = 0,12, e 0,12 × 100 = 12%, não 1,2%.
+    - Erro: Confira cada linha multiplicando o decimal por 100: 0,12 × 100 = 12%. O erro está na linha 3, que mostra 1,2%.
     - Obs.: ____________________
 
 - [ ] **9N1.9_q093** (múltipla escolha, difícil, contextualizada, fonte: ia) Na malha (10 × 4), o triângulo T está destacado. Qual porcentagem da área total da malha é ocupada por T?
@@ -8367,7 +8367,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 7. Procure o número não negativo que multiplicado por ele mesmo dá 49: 7 × 7 = 49.
     - Obs.: ____________________
 
-- [ ] **9N1.6_q087** (múltipla escolha, fácil, fonte: autoral) Entre quais dois números inteiros consecutivos está localizado o valor de √10?
+- [ ] **9N1.6_q087** (múltipla escolha, fácil, fonte: autoral) A malha mostra um quadrado de 9 quadradinhos e outro de 16 quadradinhos. Um quadrado com a área de 10 quadradinhos teria lado √10. Entre quais dois números inteiros consecutivos está o valor de √10?
+    - Figura: malha_quadriculada (Malha quadriculada com dois quadrados: um de 9 quadradinhos e outro de 16 quadradinhos.)
     - A) 2 e 3 (por que está errada: Entre 2 e 3 estão raízes de números entre 4 e 9.)
     - B) 3 e 4  **(correta)**
     - C) 4 e 5 (por que está errada: Entre 4 e 5 estão raízes de números entre 16 e 25.)
@@ -8376,7 +8377,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 3 e 4. Compare 10 com os quadrados perfeitos mais próximos: 9 < 10 < 16, logo 3 < √10 < 4.
     - Obs.: ____________________
 
-- [ ] **9N1.6_q088** (múltipla escolha, fácil, contextualizada, fonte: autoral) Um jardim quadrado tem área de 64 m². Qual é a medida do lado desse jardim?
+- [ ] **9N1.6_q088** (múltipla escolha, fácil, contextualizada, fonte: autoral) A figura mostra a planta de um jardim quadrado, com a sua área. Qual é a medida do lado desse jardim?
+    - Figura: raizes
     - A) 32 m (por que está errada: 64 foi dividido por 2 em vez de calcular √64.)
     - B) 16 m (por que está errada: 64 foi dividido por 4 (perímetro dividido por 4), mas 64 m² é a área.)
     - C) 8 m  **(correta)**
@@ -8385,7 +8387,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 8 m. Extraia a raiz quadrada da área: √64 = 8 m.
     - Obs.: ____________________
 
-- [ ] **9N1.6_q089** (múltipla escolha, fácil, fonte: autoral) Qual é o valor de ∛8?
+- [ ] **9N1.6_q089** (múltipla escolha, fácil, fonte: autoral) A figura mostra um cubo com o seu volume. A medida da aresta, em centímetros, é ∛8. Qual é o valor de ∛8?
+    - Figura: raizes
     - A) 4 (por que está errada: 4 é 8 ÷ 2, mas 4³ = 64.)
     - B) 2,66... (por que está errada: 8 foi dividido por 3 em vez de calcular a raiz cúbica.)
     - C) 8 (por que está errada: 8³ = 512, e não 8.)
@@ -8402,7 +8405,8 @@ Obs.: ____________________
     - Erro: Multiplique 11 × 11 = 121, portanto √121 = 11.
     - Obs.: ____________________
 
-- [ ] **9N1.6_q091** (numérica, fácil, contextualizada, fonte: autoral) Uma caixa cúbica tem volume igual a 27 cm³. Qual é a medida da aresta dessa caixa em centímetros?
+- [ ] **9N1.6_q091** (numérica, fácil, contextualizada, fonte: autoral) A figura mostra uma caixa cúbica, com o seu volume. Qual é a medida da aresta dessa caixa em centímetros?
+    - Figura: raizes
     - Resposta: **3** (forma pedida: decimal)
     - Erro previsto 9: Dividiu 27 por 3 em vez de extrair a raiz cúbica (∛27).
     - Erro previsto 27: Repetiu o valor do volume em vez da aresta.
@@ -8410,7 +8414,8 @@ Obs.: ____________________
     - Erro: O volume do cubo é aresta³. Como 3³ = 27, a aresta mede 3 cm.
     - Obs.: ____________________
 
-- [ ] **9N1.6_q092** (múltipla escolha, média, fonte: autoral) Qual número inteiro está mais próximo do valor de √45?
+- [ ] **9N1.6_q092** (múltipla escolha, média, fonte: autoral) A tabela mostra alguns números inteiros e os seus quadrados. Com a ajuda dela, responda: qual número inteiro está mais próximo do valor de √45?
+    - Figura: tabela (Tabela de quadrados: 5 ao quadrado é 25; 6 ao quadrado, 36; 7 ao quadrado, 49; 8 ao quadrado, 64.)
     - A) 6 (por que está errada: 6² = 36 (distância 9 até 45), enquanto 7² = 49 (distância 4 até 45).)
     - B) 7  **(correta)**
     - C) 8 (por que está errada: 8² = 64, que está bem acima de 45.)
@@ -8428,7 +8433,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −4. Na raiz cúbica (índice ímpar), o sinal negativo é mantido: (−4)³ = −64.
     - Obs.: ____________________
 
-- [ ] **9N1.6_q094** (múltipla escolha, média, contextualizada, fonte: autoral) Um terreno quadrado tem área de 50 m². O comprimento de cada lado desse terreno está entre:
+- [ ] **9N1.6_q094** (múltipla escolha, média, contextualizada, fonte: autoral) A tabela mostra a área de terrenos quadrados conforme a medida do lado. Outro terreno quadrado tem área de 50 m². O comprimento de cada lado desse terreno está entre:
+    - Figura: tabela (Tabela de terrenos quadrados: lado de 6 m, área de 36 m²; 7 m, 49 m²; 8 m, 64 m²; 9 m, 81 m².)
     - A) 7 m e 8 m  **(correta)**
     - B) 6 m e 7 m (por que está errada: Entre 6 m e 7 m a área estaria entre 36 m² e 49 m².)
     - C) 8 m e 9 m (por que está errada: Entre 8 m e 9 m a área estaria entre 64 m² e 81 m².)
@@ -8455,7 +8461,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,6. Escreva 0,36 como 36/100: √(36/100) = 6/10 = 0,6.
     - Obs.: ____________________
 
-- [ ] **9N1.6_q097** (numérica, média, fonte: autoral) Calcule o valor da expressão √81 + ∛64.
+- [ ] **9N1.6_q097** (numérica, média, fonte: autoral) A figura mostra um quadrado, com a sua área, e um cubo, com o seu volume. Some a medida do lado do quadrado com a medida da aresta do cubo, ou seja, calcule √81 + ∛64.
+    - Figura: raizes
     - Resposta: **13** (forma pedida: decimal)
     - Erro previsto 17: Calculou √64 = 8 em vez de ∛64 = 4 (9 + 8 = 17).
     - Erro previsto 12: Errou uma das raízes ao somar.
@@ -8463,7 +8470,8 @@ Obs.: ____________________
     - Erro: Calcule cada raiz separadamente: √81 = 9 e ∛64 = 4 (pois 4³ = 64). Depois some: 9 + 4 = 13.
     - Obs.: ____________________
 
-- [ ] **9N1.6_q098** (numérica, média, fonte: autoral) Entre quais dois inteiros consecutivos está ∛30? Escreva o MENOR desses dois inteiros.
+- [ ] **9N1.6_q098** (numérica, média, fonte: autoral) A tabela mostra alguns números inteiros e os seus cubos. Com a ajuda dela, descubra entre quais dois inteiros consecutivos está ∛30. Escreva o MENOR desses dois inteiros.
+    - Figura: tabela (Tabela de cubos: 1 ao cubo é 1; 2 ao cubo, 8; 3 ao cubo, 27; 4 ao cubo, 64; 5 ao cubo, 125.)
     - Resposta: **3** (forma pedida: decimal)
     - Erro previsto 5: Estimou a raiz quadrada √30 (entre 5 e 6) em vez da raiz cúbica ∛30.
     - Erro previsto 4: Escreveu o maior inteiro (4³ = 64) em vez do menor (3³ = 27).
@@ -8492,7 +8500,8 @@ Obs.: ____________________
     - Erro: A resposta certa é ∛60  √16 = 4.
     - Obs.: ____________________
 
-- [ ] **9N1.6_q102** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um reservatório cúbico tem capacidade de 1.000 litros (1 m³). Se outro reservatório cúbico tiver metade desse volume (0,5 m³), a medida da sua aresta em metros será:
+- [ ] **9N1.6_q102** (múltipla escolha, difícil, contextualizada, fonte: autoral) A figura mostra dois reservatórios em forma de cubo. O primeiro tem capacidade de 1.000 litros (1 m³), e o segundo tem metade desse volume (0,5 m³). A medida da aresta do segundo reservatório, em metros, será:
+    - Figura: raizes
     - A) 0,5 m (por que está errada: Se a aresta fosse 0,5 m, o volume seria 0,5³ = 0,125 m³.)
     - B) √0,5 m (por que está errada: √0,5 corresponde ao lado de um quadrado de área 0,5 m², e não à aresta de um cubo.)
     - C) ∛0,5 m  **(correta)**
@@ -8501,7 +8510,8 @@ Obs.: ____________________
     - Erro: A resposta certa é ∛0,5 m. Como o volume do cubo é a³, isolando a aresta temos a = ∛V = ∛0,5 m.
     - Obs.: ____________________
 
-- [ ] **9N1.6_q103** (múltipla escolha, difícil, fonte: autoral) Simplificando a expressão √50 + √18, qual resultado obtemos?
+- [ ] **9N1.6_q103** (múltipla escolha, difícil, fonte: autoral) A figura mostra dois quadrados, com as suas áreas. A soma das medidas dos seus lados, em centímetros, é √50 + √18. Simplificando essa expressão, qual resultado obtemos?
+    - Figura: raizes
     - A) √68 (por que está errada: Não se pode somar diretamente os radicandos de raízes quadradas (√50 + √18 ≠ √68).)
     - B) 34 (por que está errada: 50 + 18 = 68, e 34 é apenas a metade de 68.)
     - C) 16√2 (por que está errada: Foi somado 5 + 3 = 8, mas dobrado indevidamente para 16√2.)
