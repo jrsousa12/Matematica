@@ -10,13 +10,13 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (24/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.26.5 (falas revisadas e figurinhas novas); `main` em 2.26.3; painel 1.18.0 nos dois** (2.26.3 passado ao principal em 24/12/2026, com `antes-do-main` dizendo PODE: 54 testes de tela, 100% de cobertura). Para voltar: `main` anterior em `fd4b1f0`. |
+| App do aluno | **`main` e `teste` em 2.26.5, painel 1.18.0** (falas revisadas e figurinhas novas passadas ao principal em 24/12/2026, com `antes-do-main` dizendo PODE: 100% de cobertura). Para voltar: `main` anterior em `c74fba5`. |
 | Banco de questões | **3.240 questões em 59 habilidades** (2.699 de IA, 541 autorais; 1.997 múltipla escolha, 793 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.592 questões com figura, tabela ou imagem (49%)**; a meta é metade em cada habilidade. 6 abaixo: 9N1.5 (5 de 82), 9N2.1 (4 de 83), 9A1.1 (25 de 62), 9A1.2 (25 de 57), 9A2.3 (25 de 51) e 9E2.4 (32 de 69). |
 | Proporção de dificuldade | 5 habilidades com fáceis de menos (9A2.1, 9E2.4, 9N1.5, 9N2.1, 9N2.3): AVISO, não FALHA. |
 | Guardadas fora do banco | 6 recusadas pelo conferidor (9N1.8 #17 e #19; 9N1.9 #10, #12, #25 e #27), 15 com texto saindo da figura, 3 de 9G2.1 com rótulos sobrepostos e 75 verdadeiras a mais (`materiais/lotes/sobras-*-pacote-2026-12-20.json`). (O 1º bimestre já fechou com o lote L3.) |
-| Repaginação (`materiais/plano-repaginacao.md`) | **P1 a P7 feitas (19 a 20/12/2026):** letras e céus, barra de 5 botões e abas, Início em trilha, mascotes (astronauta e tatu-bola), missões e baú, desafio do bimestre e par, Mapa com um bimestre por vez, acabamento da Questão e sons. **Refinamento visual (24/12) feito:** selos, desenhos SVG próprios, astronauta nas telas, cartas, figurinhas e 8 acessórios. **Tudo no `main`.** Falas: revisadas pelo professor e aplicadas no `teste` (app 2.26.4). |
+| Repaginação (`materiais/plano-repaginacao.md`) | **P1 a P7 feitas (19 a 20/12/2026):** letras e céus, barra de 5 botões e abas, Início em trilha, mascotes (astronauta e tatu-bola), missões e baú, desafio do bimestre e par, Mapa com um bimestre por vez, acabamento da Questão e sons. **Refinamento visual (24/12) feito:** selos, desenhos SVG próprios, astronauta nas telas, cartas, figurinhas e 8 acessórios. **Tudo no `main`.** Falas: revisadas pelo professor e no `main` (app 2.26.5). |
 | Funcionalidades dos outros projetos | Etapas **1, 2, 3, 4, 5, 7, 8, 9 e 11 concluídas**. Parciais: 6 (app pronto; faltam questões dos tipos novos, 21 de 3.240), 10 (faltam F10.2 e F10.4, Opus), 12 (faltam F12.1 e F12.5, Opus). Etapa 13 é ideia futura. Guardados: F4.3, F7.4, F7.9. |
 | Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco, lições e revisão feitos**; falta o material da primeira avaliação. Fevereiro: diagnóstica e calendário. |
 | Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Nenhuma habilidade está abaixo de 50: pedido novo só se o professor quiser. |
@@ -32,15 +32,16 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Feito (app 2.26.3, 24/12/2026):** as 10 figuras da 9N1.6 aprovadas e no banco (35 de 70 com apoio visual); 9N1.9_q092 trocada por um erro real (linha 3, gabarito C); Início mais larga que o celular corrigida (o astronauta passava da borda na 3ª parada da trilha; o `e2e-trilha` agora confere toda a curva em 320, 360 e 390 px); cor da barra do Android no `manifest` igual à do app.
 
-**Feito (app 2.26.4, 24/12/2026, só no `teste`):** as 65 falas do astronauta e do tatu-bola revisadas pelo professor: 56 como estavam e 9 trocadas (`materiais/lotes/falas-astronauta.md`).
+**Feito (app 2.26.4, 24/12/2026, já no `main`):** as 65 falas do astronauta e do tatu-bola revisadas pelo professor: 56 como estavam e 9 trocadas (`materiais/lotes/falas-astronauta.md`).
 
-**Feito (app 2.26.5, 24/12/2026, só no `teste`):** 59 figurinhas novas enviadas pelo professor (acabamento novo; Geometria verde e Probabilidade e Estatística azul-petróleo; 9N1.8 sem a linha tracejada).
+**Feito (app 2.26.5, 24/12/2026, já no `main`):** 59 figurinhas novas enviadas pelo professor (acabamento novo; Geometria verde e Probabilidade e Estatística azul-petróleo; 9N1.8 sem a linha tracejada).
+
+**PASSADO AO MAIN em 24/12/2026 (app 2.26.5, painel 1.18.0), por ordem do professor:** falas e figurinhas novas; `antes-do-main` disse PODE (100% de cobertura). Para voltar: o `main` anterior era `c74fba5`.
 
 **PASSADO AO MAIN em 24/12/2026 (app 2.26.3, painel 1.18.0), por ordem do professor:** `antes-do-main` disse PODE (54 testes de tela, 100% de cobertura); atualização de um celular com a 1.44.3 e progresso conferida, sem perda. Para voltar: o `main` anterior era `fd4b1f0`.
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
-2. **Conferir no app tester (2.26.5) as falas e as figurinhas novas** (Perfil, Álbum) e dizer se podem ir para o `main`.
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 2º ao 4º bimestre (50 lições).
 
 **24/12/2026, conserto no roteador (app 2.24.0):** a tela que termina de carregar depois de um toque não tira mais o foco de onde o aluno está (story aberto, bolinha). Testes que falhavam em máquina lenta (telas, simulado, mascote, tipos, desafio, stories, acabamento) agora esperam a tela, não um tempo fixo. Selos na trilha adaptada: bastam 4 questões da mesma área (decisão do professor).
