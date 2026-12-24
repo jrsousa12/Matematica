@@ -209,7 +209,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **Feito, da ordem de 23/12:** item 1 (contas conferidas), item 2 (lições das 59 habilidades), item 3 (fichas do 1º bimestre revisadas e corrigidas) e item 6 (passagem ao `main`, app 2.26.3 e painel 1.18.0). Refinamento visual completo: figuras nas lições do 1º bimestre, astronauta nas telas, acessórios, selos, álbum e cartas.
 
-**Agora:** professor revisa as 65 falas dos mascotes (lista pronta; link no `HANDOFF.md`, lista do professor) e o Claude aplica no `teste`.
+**Falas dos mascotes:** revisadas e aplicadas no `teste` (app 2.26.4); falta o professor autorizar a passagem ao `main`.
 
 **Falta, na ordem:**
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).

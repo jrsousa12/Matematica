@@ -1,6 +1,6 @@
 # Falas do astronauta e do tatu-bola (24/12/2026)
 
-**Situação:** 65 falas em 22 momentos, **aguardando a revisão do professor**; 9 têm sugestão de troca. Página para revisar: https://claude.ai/artifact/DyDgnRjdifaCUg5oPXj73V (fonte em `materiais/pranchas-falas/`).
+**Situação:** 65 falas em 22 momentos, **revisadas e aprovadas pelo professor em 24/12/2026** (56 como estavam e 9 trocadas, app 2.26.4). Página da revisão: https://claude.ai/artifact/DyDgnRjdifaCUg5oPXj73V (fonte em `materiais/pranchas-falas/`).
 
 **Onde ficam:** `app-matematica-9ano/js/data/falas.json` (até 70 letras; 3 a 5 por momento, ou 1 fixa); as de `desafio_*` em `js/ui/resultado-desafio.js` e as do `tour` em `js/motor/tour.js`. O código de cada fala é `momento-número`.
 
@@ -11,8 +11,7 @@ A fala mais comum. Vem depois de "Bom dia, Nome!". Pose: acenando.
 1. Bora? A missão de hoje já está pronta.
 2. Falta só a missão de hoje. São uns 10 minutos.
 3. Sua missão de hoje está esperando. Vamos juntos?
-4. 8 questões e a estrela brilha mais. Bora?
-   - Sugestão: Poucas questões e a estrela brilha mais. Bora? (Na trilha adaptada a missão tem 5 questões, então o "8" fica errado.)
+4. Poucas questões e a estrela brilha mais. Bora?
 
 ## Início: missão de hoje feita (`inicio_missao_feita`)
 
@@ -36,10 +35,8 @@ Tem dias seguidos e ainda não fez a missão. {dias} vira o número de dias. Pos
 O aluno saiu antes de terminar. Pose: pensando.
 
 1. Você deixou uma sessão aberta. Bora terminar?
-2. Ficou uma sessão pela metade. Vamos fechar ela?
-   - Sugestão: Ficou uma sessão pela metade. Vamos terminar? ("Fechar ela" foge da norma e pode parecer sair da sessão.)
-3. Sua sessão está esperando você. Continua de onde parou?
-   - Sugestão: Sua sessão está esperando. Quer continuar de onde parou? (A pergunta "Continua de onde parou?" fica ambígua.)
+2. Ficou uma sessão pela metade. Vamos terminar?
+3. Sua sessão está esperando. Quer continuar de onde parou?
 
 ## Início: prova chegando (`inicio_prova_perto`)
 
@@ -80,10 +77,8 @@ Muda a cada questão. No simulado ele não fala. Pose: vitoria, pulando.
 Aparece em qualquer erro, junto da explicação. Pose: dica, duvida.
 
 1. Errar faz parte. Veja o porquê.
-2. Quase! Leia a explicação com calma.
-   - Sugestão: Ainda não. Leia a explicação com calma. (Aparece em qualquer erro, mesmo quando a resposta passou longe.)
-3. Esse erro é comum. Entender ele já é aprender.
-   - Sugestão: Esse erro é comum. Entender o porquê já é aprender. ("Entender ele" foge da norma.)
+2. Ainda não. Leia a explicação com calma.
+3. Esse erro é comum. Entender o porquê já é aprender.
 4. Tudo bem. Na próxima você pega.
 
 ## Resultado: 6 ou mais acertos em 8 (`resultado_otimo`)
@@ -120,8 +115,7 @@ Na folha das três missões do dia. Pose: apontando.
 
 Na mesma folha, com parte já cumprida. Pose: apontando.
 
-1. Três missões e o baú grande é seu. Vamos à próxima?
-   - Sugestão: O baú grande está mais perto. Vamos à próxima? (Quem já fez uma ou duas não precisa mais de três.)
+1. O baú grande está mais perto. Vamos à próxima?
 
 ## Dupla na Início: missão por fazer (`par_inicio_pendente`)
 
@@ -137,8 +131,7 @@ Só com o tatu-bola ativo. Pose: par.
 
 1. Missão feita! O tatu-bola rolou de alegria.
 2. A dupla fechou o dia. Até amanhã!
-3. Dois mascotes orgulhosos de você.
-   - Sugestão: Astronauta e tatu-bola orgulhosos de você. ("Mascotes" é palavra nossa, de bastidor.)
+3. Astronauta e tatu-bola orgulhosos de você.
 
 ## Dupla no Resultado: 6 ou mais em 8 (`par_resultado_otimo`)
 
@@ -159,10 +152,8 @@ Quem fala é o tatu-bola. DD/MM vira a data da prova. Pose: par.
 
 Ainda tem tentativa. A 1ª é o título; a 2ª, quando faltou 1 acerto; a 3ª, quando faltaram mais (N é o número). Pose: consolando.
 
-1. Faltou pouco!
-   - Sugestão: Ainda não foi desta vez! (O título aparece em qualquer nota abaixo de 80%, até com 2 acertos.)
-2. Mais 1 acerto e o tatu-bola vinha. Revise os erros e tente de novo!
-   - Sugestão: Só mais 1 acerto e o tatu-bola viria com você. Revise os erros e tente de novo! ("Vinha" soa solto; assim fica claro o que faltou.)
+1. Ainda não foi desta vez!
+2. Só mais 1 acerto e o tatu-bola viria com você. Revise os erros e tente de novo!
 3. Faltaram N acertos para chegar aos 80%. Revise os erros e tente de novo!
 
 ## Desafio do bimestre: acabaram as tentativas (`desafio_fim`)
