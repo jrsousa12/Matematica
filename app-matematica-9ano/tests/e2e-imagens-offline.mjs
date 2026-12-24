@@ -65,7 +65,10 @@ try {
   writeFileSync(sw, readFileSync(sw, 'utf8').replace(/VERSAO = '([^']*-v)[^']+'/, "VERSAO = '$19.9.9'"));
   await page.evaluate(async () => (await navigator.serviceWorker.getRegistration()).update());
   for (let i = 0; i < 200; i++) { const k = await page.evaluate(() => caches.keys()); // a versão nova só apaga a velha ao assumir
-    if (k.includes('mat9-v9.9.9') && !k.includes(velha)) break; await page.waitForTimeout(500); }
+    if (k.includes('mat9-v9.9.9') && !k.includes(velha)) break;
+    // o navegador às vezes não percebe a versão nova no primeiro pedido (o app pede de novo a cada abertura)
+    if (i % 20 === 19) await page.evaluate(async () => (await navigator.serviceWorker.getRegistration()).update().catch(() => {}));
+    await page.waitForTimeout(500); }
   const chaves = await page.evaluate(() => caches.keys());
   console.log('     caches:', chaves.join(', '));
   ok(chaves.includes('mat9-v9.9.9') && !chaves.includes(velha), 'a versão nova do app assumiu e apagou a versão velha');
