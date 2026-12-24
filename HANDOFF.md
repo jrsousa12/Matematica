@@ -31,7 +31,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **23/12/2026, lições do 1º bimestre, lote 1 de 3: aprovadas pelo professor e publicadas no `teste`** (app 2.22.2): 9N1.1_l01, 9N1.2_l01, 9N1.4_l01 e 9N1.4_l02. **Lote 2 aprovado e publicado no `teste`** (app 2.22.3): 9N1.7_l01, 9N1.9_l01, 9N1.11_l01 e 9N1.11_l02. **Lote 3 (9N2.1 e 9N2.4) aprovado e publicado no `teste`** (app 2.22.4): as 11 habilidades do 1º bimestre têm lição. **Feito (app 2.22.5):** as 20 questões de equação da 9N2.4 foram para 9A1.1 (12), 9A1.2 (7) e 9A2.3 (1), 2º bimestre; **a 9N2.4 ficou com 32 e faltam 18**: **lote 4 do Gemini (22 questões) aprovado e publicado no `teste` em 23/12 (app 2.22.7): 3.240 questões, nenhuma habilidade abaixo de 50.** **A decidir:** 15 das 82 questões de 9N1.11 são de raízes, fora do texto da habilidade. **Revisão dos textos pelo Gemini:** instrução na seção 10 de `materiais/para-gemini/LEIA.md`; o modelo o professor ainda vai discutir com o Gemini.
 
-**24/12/2026, decisão do professor:** as **22 questões de diagnóstica do 1º bimestre ficam para fevereiro de 2027**; pular a etapa até lá (não propor antes).
+**24/12/2026, decisão do professor:** as **22 questões de diagnóstica do 1º bimestre ficam para fevereiro de 2027**; pular a etapa até lá (não propor antes). **O calendário escolar 2027 (datas do professor) também fica para fevereiro.**
 
 **Planejamento revisto em 23/12/2026 (ordem nova proposta, aguarda validação do professor):** ver o fim de `materiais/planejamento-2027.md`. Achados: 8 das 11 habilidades do 1º bimestre sem lição, 0 questões de diagnóstica, contas por conferir.
 

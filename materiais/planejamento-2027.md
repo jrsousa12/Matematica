@@ -203,3 +203,4 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 ### Atualização de 24/12/2026
 
 - **Diagnóstica no app (item 4 da ordem proposta): adiada para fevereiro de 2027**, por decisão do professor. Não propor antes.
+- **Calendário 2027 (item 5): também adiado para fevereiro de 2027**, por decisão do professor.
