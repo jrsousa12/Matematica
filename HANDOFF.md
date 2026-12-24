@@ -24,6 +24,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 **24/12/2026, app 2.25.0: as 5 partes da prancha foram aprovadas pelo professor** (https://claude.ai/artifact/AnEqiWCLnazihPYWMfYXBc). **No app:** 25 figuras em 14 lições do 1º bimestre; astronauta nas telas vazias, na correção, nas missões e no "Carregando" (`REFERENCIA.md`, "Desenhos do refinamento"); 15 cartas ilustradas; 59 figurinhas, uma por habilidade.
 **Acessórios feitos (app 2.26.0):** prévia aprovada em 24/12/2026 (https://claude.ai/artifact/QnNULNFconHewyQz1PvKbs), com a chance de **1 em 10 baús grandes** (decisão do professor). Detalhes: `REFERENCIA.md`, "Acessórios do astronauta".
 
+**Bateria completa de 24/12 (app 2.26.0): 54 testes de tela e os unitários passaram, 100% de cobertura.**
+
 **LISTA DO PROFESSOR (o que depende só dele):**
 1. **Revisar as fichas do 1º bimestre** do pacote de 20/12 (`materiais/lotes/*-pacote-2026-12-20.md`).
 2. **Decidir as 15 questões de raízes** que estão na 9N1.11 (fora do texto da habilidade).
