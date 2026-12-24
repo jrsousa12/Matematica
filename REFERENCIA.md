@@ -263,6 +263,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **24/12, 2.26.5 (só no `teste`):** as 59 figurinhas trocadas pelas novas do professor, com as cores novas de Geometria e Estatística.
 - **24/12, 2.26.4 (só no `teste`):** as 65 falas do astronauta e do tatu-bola revisadas pelo professor, 9 trocadas (ficha `materiais/lotes/falas-astronauta.md`, página em `materiais/pranchas-falas/`).
 - **24/12, app 2.26.3 e painel 1.18.0: passagem ao `main`** (antes 1.44.3), com a repaginação, o refinamento visual, o celular compartilhado e o conteúdo revisado.
 - **24/12, 2.26.3:** Início mais larga que o celular corrigida (astronauta na 3ª parada da trilha); figuras em 10 questões da 9N1.6; 9N1.9_q092 com um erro real.
@@ -427,7 +428,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 - `ferramentas/figura-em-licao.mjs` confere o rascunho e grava a ficha; com `--aprovar` grava em `conteudo-2027/licoes/`. Figura só entra em tela de ideia, com `descricao`. A migração (`migrar-2027`) mantém a figura enquanto o texto da tela for o mesmo.
 - Molde `lado_a_lado` ganhou `empilhado: true` (uma embaixo da outra, maiores no celular).
-- Desenhos SVG do Claude têm o gerador guardado junto (`materiais/selos`, `acessorios`, `cartas-desenhos`, `figurinhas`): mudar o desenho é mudar o gerador e rodar de novo.
+- Desenhos SVG do Claude têm o gerador guardado junto (`materiais/selos`, `acessorios`, `cartas-desenhos`, `figurinhas`): mudar o desenho é mudar o gerador e rodar de novo. Exceção: as figurinhas V3 (app 2.26.5, enviadas pelo professor) se editam direto em `materiais/figurinhas/desenhos/`, copiando para `icons/figurinhas/`; o `gerar.py` antigo está travado. Cores por área nas figurinhas: N azul, A roxo, G verde, M laranja, E azul-petróleo.
 
 ### Selos de conquista (24/12/2026, app 2.24.0)
 - **Regra (aprovada):** 5 áreas (Números, Álgebra, Geometria, Grandezas e Medidas, Probabilidade e Estatística) x 5 níveis (1, 5, 15, 30, 50 rodadas perfeitas). Rodada perfeita: missão, treino relâmpago, mini-simulado ou simulado com código, tudo certo; vale para **cada área com 5 questões ou mais** na rodada (na missão da **trilha adaptada**, de 5 questões, bastam **4**: decisão do professor, 24/12/2026). Treino comum, desafios, férias, chefão, diagnóstica, refazer erros e jogos não contam. Começa do zero (rodadas antigas não contam).
