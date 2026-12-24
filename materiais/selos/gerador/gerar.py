@@ -37,6 +37,7 @@ def bronze():
 def prata():
     s=Svg('p'); L='#1d2748'
     for l in (-1,1): s.fita(l,('2f4470','4e6a9c','8ba8d4','dfeaff'),linha=L)
+    ramo(s,PRA,L,a0=106,a1=182,n=6,comp=32,larg=15)  # meio ramo: menos que o ouro
     N=12; d=180/N; q=lambda p:f'{f(p[0])} {f(p[1])}'
     # pontas finas nos vales
     for i in range(N):
@@ -69,6 +70,8 @@ def prata():
     labio(s,PRA,L)
     s.cunha(96.5,101,200,235,op=.8,inc=2)
     s.arco(113,192,265,2.4,'#fff',1); s.arco(113,35,60,1.6,'#cfe2ff',.9); s.arco(94,25,80,1.8,'#fff',.9)
+    # fecho embaixo, onde os ramos se encontram
+    s.add(f'<circle cx="200" cy="326" r="13" fill="{s.claro(PRA)}" stroke="{L}" stroke-width="3"/>'); estrela(s,200,326,7,PRA,L)
     # crista de prata em cima, sem pedra
     for a,k,w in ((-48,32,16),(48,32,16),(0,46,19)): s.folha(200,70,a-90,k,w,PRA,L)
     s.add(f'<circle cx="200" cy="69" r="10" fill="{s.claro(PRA)}" stroke="{L}" stroke-width="3"/><circle cx="200" cy="69" r="5.500" fill="{s.escuro(PRA)}"/>')
