@@ -32,7 +32,11 @@ ok((await page.locator('.carta-aberta').textContent()).includes('a² = b² + c²
 
 // na tela de cartas: Pitágoras ganha, com desenho próprio
 await P.abrir('#/cartas');
-ok((await page.locator('.figurinha--colada').count()) === 1, '1 carta ganha');
+await page.waitForSelector('.figurinha--colada'); // espera a tela desenhar, não um tempo fixo
+// o baú da missão pode dar mais uma carta, sorteada: ela também aparece como ganha
+const doBau = (await P.ler('config', 'cartas_bau'))?.value ?? [];
+const ganhas = new Set(['c01', ...doBau]).size;
+ok((await page.locator('.figurinha--colada').count()) === ganhas, `carta da meta ganha (${ganhas - 1} do baú)`);
 ok((await page.textContent('[data-c=c01]')).includes('Pitágoras'), 'a carta ganha mostra o nome');
 
 // nova missão sem cruzar meta: sem aviso
