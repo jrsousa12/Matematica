@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { sortearBau, bausDoDia, podeAbrir, marcarAberto, aplicarPremio, pendentes, TABELA, TROCA, PEQUENOS_POR_DIA } from '../js/motor/bau.js';
 
-const faltam = { cartas: ['euclides', 'hipatia', 'souza'], escudos: 0 };
+const faltam = { cartas: ['euclides', 'hipatia', 'souza'], acessorios: ['bone', 'capa'], escudos: 0 };
 const dias = Array.from({ length: 28 }, (_, i) => `2027-02-${String(i + 1).padStart(2, '0')}`);
 
 test('mesmo dia, mesmo aluno e mesmo baú dão o mesmo prêmio; outro baú ou outro aluno podem mudar', () => {
@@ -17,7 +17,7 @@ test('mesmo dia, mesmo aluno e mesmo baú dão o mesmo prêmio; outro baú ou ou
   assert.throws(() => sortearBau('medio', { dia: '2027-03-01' }), /Baú desconhecido/);
 });
 
-test('moedas na faixa de cada baú; o grande traz carta, escudo ou +25 moedas (sem figurinha); o pequeno quase sempre só moedas', () => {
+test('moedas na faixa de cada baú; o grande traz carta, escudo, acessório ou +25 moedas (sem figurinha); o pequeno quase sempre só moedas', () => {
   const tipos = { pequeno: new Set(), grande: new Set() };
   let pequenoSoMoedas = 0;
   for (const dia of dias) {
@@ -30,14 +30,25 @@ test('moedas na faixa de cada baú; o grande traz carta, escudo ou +25 moedas (s
         assert.equal(p.trocado, false);
         tipos[tipo].add(p.item?.tipo || (extra ? 'moedas' : 'nada'));
         if (tipo === 'pequeno' && !p.item) pequenoSoMoedas += 1;
+        if (p.item?.tipo === 'acessorio') assert.ok(tipo === 'grande' && faltam.acessorios.includes(p.item.id));
         if (p.item?.tipo === 'carta') assert.ok(faltam.cartas.includes(p.item.id));
       }
     }
   }
-  assert.deepEqual([...tipos.grande].sort(), ['carta', 'escudo', 'moedas']);
+  assert.deepEqual([...tipos.grande].sort(), ['acessorio', 'carta', 'escudo', 'moedas']);
   assert.ok(![...tipos.pequeno].includes('figurinha'));
   assert.ok(tipos.pequeno.has('nada') && tipos.pequeno.size > 1);
   assert.ok(pequenoSoMoedas > 112 * 0.6, `pequeno só moedas em ${pequenoSoMoedas} de 112`);
+});
+
+test('acessório: 1 em cada 10 baús grandes; com os 8 ganhos, vira moedas', () => {
+  let n = 0;
+  for (let i = 0; i < 4000; i += 1) if (sortearBau('grande', { dia: '2027-03-01', semente: `s${i}`, faltam }).item?.tipo === 'acessorio') n += 1;
+  assert.ok(n > 320 && n < 480, `${n} em 4000`);
+  const todos = { ...faltam, acessorios: [] };
+  const antes = Array.from({ length: 200 }, (_, i) => ({ dia: '2027-03-01', semente: `s${i}` })).filter((o) => sortearBau('grande', { ...o, faltam }).item?.tipo === 'acessorio');
+  assert.ok(antes.length > 0);
+  for (const o of antes) { const p = sortearBau('grande', { ...o, faltam: todos }); assert.equal(p.item, null); assert.equal(p.trocado, true); assert.ok(p.moedas >= 20 + TROCA); }
 });
 
 test('sem carta para tirar e com escudos no máximo, o item vira moedas (sem repetir)', () => {

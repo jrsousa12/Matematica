@@ -64,9 +64,12 @@ PECAS = {
     f'<path d="M66 116 C58 134 54 152 53 168 M134 116 C142 134 146 152 147 168" stroke="#a8281c" stroke-width="2" stroke-opacity=".6" fill="none"/><path d="M58 126 C52 140 48 154 45 166" stroke="#ffd0c8" stroke-width="2" stroke-opacity=".8" fill="none"/>',
     f'<path d="M77 95 Q100 107 123 95" stroke="{T}" stroke-width="6.4" fill="none"/><path d="M77 95 Q100 107 123 95" stroke="#ff7a6b" stroke-width="3" fill="none"/><path d="{ESTRELA(100, 101.4, 6.4)}" fill="url(#ac-ouro)" stroke="{T}" stroke-width="1.6"/>'),
 }
+# Recorte de cada peça sozinha (cartão do Perfil e baú). Vestir no astronauta não usa o recorte.
+CAIXAS = {'bone': '62 4 96 48', 'oculos': '70 44 60 36', 'fone': '50 14 100 82', 'capa': '32 88 136 98', 'adesivo-planeta': '108 22 36 36',
+          'adesivo-raio': '108 22 36 36', 'capacete-dourado': '56 2 88 98', 'mochila-jato': '34 80 132 96'}
 if __name__ == '__main__':
     for nome, (defs, tras, frente) in PECAS.items():
         with open(f'{AQUI}/desenhos/{nome}.svg', 'w') as f:
-            f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" stroke-linecap="round" stroke-linejoin="round">'
+            f.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{CAIXAS[nome]}" fill="none" stroke-linecap="round" stroke-linejoin="round">'
                     f'<defs>{defs}</defs><g id="tras">{tras}</g><g id="frente">{frente}</g></svg>\n')
     print(f'{len(PECAS)} acessórios gravados')

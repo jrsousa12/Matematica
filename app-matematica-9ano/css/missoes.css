@@ -67,7 +67,7 @@
 .bau--aberto .bau-svg__tampa { transform: rotate(-38deg); }
 .bau--aberto .bau-svg__luz { opacity: 0.55; }
 @keyframes bau-sobe { from { transform: translateY(20px); opacity: 0; } }
-.mascote--bau svg { width: 120px; height: 120px; }
+.mascote--bau svg { width: 120px; height: 120px; margin: 0 auto; }
 .bau-itens { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--esp-3); }
 .bau-item {
   display: flex; flex-direction: column; align-items: center; min-width: 110px; padding: var(--esp-2) var(--esp-3); border-radius: 16px;

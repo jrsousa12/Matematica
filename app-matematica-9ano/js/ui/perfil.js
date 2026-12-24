@@ -29,6 +29,8 @@ function primeiraVisita() {
 import { gerarLinkRelatorio } from '../motor/tarefas-link.js';
 import { hoje } from '../util/datas.js';
 import { htmlPar } from './perfil-par.js';
+import { acessoriosGanhos } from '../db/bau-repo.js';
+import { htmlAcessorios, ligarAcessorios } from './perfil-acessorios.js';
 import { htmlAlunos, ligarAlunos } from './perfil-alunos.js';
 
 function seloHtml(b, streak) {
@@ -62,7 +64,8 @@ function badgesHtml(badges, streak) {
 }
 
 export async function render(container, params, ctx) {
-  const [r, mapa, loja, par] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), htmlPar()]);
+  const [r, mapa, loja, par, ganhos] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), htmlPar(), acessoriosGanhos()]);
+  const acessorios = await htmlAcessorios(ganhos);
   const nome = nomeDoNivel(r.nivel.nivel);
   const ultima = r.exportacao.ultima_exportacao;
   const abertas = primeiraVisita() ? 'open' : '';
@@ -85,6 +88,8 @@ export async function render(container, params, ctx) {
           </div>
         </div>
       </section>
+
+      ${acessorios}
 
       ${par.cartao}
 
@@ -154,6 +159,7 @@ export async function render(container, params, ctx) {
   const recarregar = () => render(container, [], ctx);
   ligarAlunos(container, r.perfil.nome);
   ligarSelos(container, r.selos);
+  ligarAcessorios(container, ganhos);
   container.querySelector('#exportar').addEventListener('click', () => abrirExportacao(recarregar));
   container.querySelector('#copiar-link-rel')?.addEventListener('click', async () => {
     const link = gerarLinkRelatorio({ nome: r.perfil.nome, turma: r.perfil.turma_codigo, xp: r.progresso.xp_total,

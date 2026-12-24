@@ -1,6 +1,7 @@
 // Baú (P5c): prêmio ao fim de cada missão da trilha (baú pequeno) e ao fechar as 3 missões do dia (baú grande).
 // Regras puras, sem tela nem banco. O sorteio usa a data, o aluno e qual baú é: abrir de novo dá o mesmo prêmio.
-// Decisões do plano (todas A): sem acessório do mascote (fica para a P6); carta só sai se ainda não tirada e, quando
+// Acessório do astronauta (24/12/2026, decisão do professor): só no grande, 1 em 10, sem repetir.
+// Decisões do plano (todas A): carta só sai se ainda não tirada e, quando
 // acabam, vira moedas (o mesmo vale para o escudo quando o estoque está cheio). P5d (decisão 1 A do professor): a
 // figurinha saiu do baú (continua prêmio de habilidade dominada); o peso dela virou moedas.
 
@@ -15,8 +16,10 @@ const MAX_ESCUDOS = ITENS.find((i) => i.id === 'protecao').maximo;
 // da antiga figurinha: em vez de um item, +TROCA moedas.
 export const TABELA = {
   pequeno: { moedas: [5, 15], itens: { nada: 16, escudo: 2, carta: 2 } },
-  grande: { moedas: [20, 40], itens: { carta: 8, moedas: 6, escudo: 6 } }
+  grande: { moedas: [20, 40], itens: { carta: 7, moedas: 6, escudo: 5, acessorio: 2 } }
 };
+
+const LISTA = { carta: 'cartas', acessorio: 'acessorios' }; // prêmio que se coleciona -> lista do que falta
 
 // Sorteador do baú: números entre 0 e 1, sempre os mesmos para a mesma semente.
 function numeros(semente) {
@@ -33,8 +36,8 @@ function escolher(pesos, n) {
 }
 
 // tipo: 'pequeno' | 'grande'; chave: qual baú do dia ('pequeno-1', 'pequeno-2'..., 'grande').
-// faltam: { cartas: [ids ainda não tiradas], escudos: quantos o aluno tem }.
-// Devolve { tipo, moedas, item: null | { tipo: 'escudo' } | { tipo: 'carta', id }, trocado }.
+// faltam: { cartas e acessorios: [ids ainda não tirados], escudos: quantos o aluno tem }.
+// Devolve { tipo, moedas, item: null | { tipo: 'escudo' } | { tipo: 'carta' | 'acessorio', id }, trocado }.
 export function sortearBau(tipo, { dia, semente = '', chave = tipo, faltam = {} } = {}) {
   const regra = TABELA[tipo];
   if (!regra) throw new Error(`Baú desconhecido: ${tipo}`);
@@ -46,9 +49,9 @@ export function sortearBau(tipo, { dia, semente = '', chave = tipo, faltam = {} 
   let trocado = false;
   if (sorteado === 'escudo') {
     if ((faltam.escudos || 0) < MAX_ESCUDOS) item = { tipo: 'escudo' }; else trocado = true;
-  } else if (sorteado === 'carta') {
-    const lista = faltam.cartas || [];
-    if (lista.length) item = { tipo: 'carta', id: lista[Math.floor(prox() * lista.length)] }; else trocado = true;
+  } else if (LISTA[sorteado]) {
+    const lista = faltam[LISTA[sorteado]] || [];
+    if (lista.length) item = { tipo: sorteado, id: lista[Math.floor(prox() * lista.length)] }; else trocado = true;
   }
   if (trocado || sorteado === 'moedas') moedas += TROCA;
   return { tipo, moedas, item, trocado };
@@ -79,7 +82,7 @@ export function pendentes(baus, { trilhas = 0, todas = false } = {}) {
 export const marcarAberto = (baus, tipo) =>
   (tipo === 'grande' ? { ...baus, grande: true } : { ...baus, pequenos: baus.pequenos + 1 });
 
-// Soma o prêmio às moedas e ao estoque de escudos. A carta volta em "ganhou" para quem guarda a coleção.
+// Soma o prêmio às moedas e ao estoque de escudos. Carta e acessório voltam em "ganhou" para quem guarda a coleção.
 export function aplicarPremio(premio, progresso = {}, loja = {}) {
   const l = normalizarLoja(loja);
   if (premio.item?.tipo === 'escudo') l.protecoes = Math.min(MAX_ESCUDOS, l.protecoes + 1);

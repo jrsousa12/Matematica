@@ -20,6 +20,7 @@ await P.abrir('#/inicio');
 
 // ---- Cartão na Início
 const cartao = page.locator('[data-missoes]');
+await cartao.waitFor({ timeout: 10000 }).catch(() => {}); // chega depois da trilha
 ok(await cartao.count() === 1, 'um cartão "Missões de hoje" na Início');
 ok(await page.evaluate(() => document.querySelector('[data-missoes]').previousElementSibling?.classList.contains('trilha-faixa')), 'o cartão fica logo abaixo da faixa do bimestre');
 ok((await cartao.innerText()).includes('0 de 3 feitas'), 'o cartão diz quantas missões já foram feitas');
@@ -39,6 +40,7 @@ if (fotos) await page.screenshot({ path: pasta + 'inicio.png' });
 await cartao.click();
 const folha = page.locator('.folha-missoes');
 ok(await folha.count() === 1 && await folha.getAttribute('role') === 'dialog', 'tocar no cartão abre a folha das missões');
+await folha.locator('.fala-card svg').waitFor({ timeout: 5000 }).catch(() => {});
 ok((await folha.locator('.fala-card__balao').innerText()).includes('Vamos à primeira?') && await folha.locator('.fala-card svg').count() === 1, 'o astronauta aponta para o balão na folha');
 ok(await folha.locator('.missao-linha').count() === 3, 'três missões na folha');
 ok(await folha.locator('.missao-barra[role=progressbar]').count() === 3, 'cada missão tem a sua barrinha');

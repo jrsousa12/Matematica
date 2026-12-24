@@ -22,13 +22,12 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Pedidos novos só para as 25 habilidades abaixo de 50, com `--quantidade` igual à falta mais margem. |
 
 **24/12/2026, app 2.25.0: as 5 partes da prancha foram aprovadas pelo professor** (https://claude.ai/artifact/AnEqiWCLnazihPYWMfYXBc). **No app:** 25 figuras em 14 lições do 1º bimestre; astronauta nas telas vazias, na correção, nas missões e no "Carregando" (`REFERENCIA.md`, "Desenhos do refinamento"); 15 cartas ilustradas; 59 figurinhas, uma por habilidade.
-**Falta dos 8 acessórios:** desenhos e regra aprovados (só no baú grande, sem repetir, um por vez, escolha no Perfil; acabou, volta a dar moedas). As duas telas (baú e cartão no Perfil) **aguardam o "aprovo" da prévia**: https://claude.ai/artifact/QnNULNFconHewyQz1PvKbs (chance proposta: 1 em 4 baús grandes). Programar só depois.
+**Acessórios feitos (app 2.26.0):** prévia aprovada em 24/12/2026 (https://claude.ai/artifact/QnNULNFconHewyQz1PvKbs), com a chance de **1 em 10 baús grandes** (decisão do professor). Detalhes: `REFERENCIA.md`, "Acessórios do astronauta".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
-1. **Prévia dos acessórios** (acima).
-2. **Revisar as fichas do 1º bimestre** do pacote de 20/12 (`materiais/lotes/*-pacote-2026-12-20.md`).
-3. **Decidir as 15 questões de raízes** que estão na 9N1.11 (fora do texto da habilidade).
-4. **Testar o app do `teste`** (selos, trilha adaptada, celular compartilhado, desenhos novos) e só então mandar passar ao `main` (rodar `antes-do-main.mjs` antes).
+1. **Revisar as fichas do 1º bimestre** do pacote de 20/12 (`materiais/lotes/*-pacote-2026-12-20.md`).
+2. **Decidir as 15 questões de raízes** que estão na 9N1.11 (fora do texto da habilidade).
+3. **Testar o app do `teste`** (acessórios, selos, trilha adaptada, celular compartilhado, desenhos novos) e só então mandar passar ao `main` (rodar `antes-do-main.mjs` antes).
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 2º ao 4º bimestre (50 lições).
 
 **24/12/2026, conserto no roteador (app 2.24.0):** a tela que termina de carregar depois de um toque não tira mais o foco de onde o aluno está (story aberto, bolinha). Testes que falhavam em máquina lenta (telas, simulado, mascote, tipos, desafio, stories, acabamento) agora esperam a tela, não um tempo fixo. Selos na trilha adaptada: bastam 4 questões da mesma área (decisão do professor).

@@ -69,9 +69,9 @@ test('até 3 pequenos por dia; o grande sai com as missões cumpridas e só uma 
   assert.deepEqual(await bau.bausPendentes(), ['pequeno']);
 });
 
-test('grande: carta vai para "cartas_bau" (com a carta inteira para a tela), escudo para a loja, sem repetir', async () => {
+test('grande: acessório vai para "acessorios", carta vai para "cartas_bau" (com a carta inteira para a tela), escudo para a loja, sem repetir', async () => {
   const vistos = new Set();
-  for (let d = 1; d <= 28 && vistos.size < 3; d += 1) {
+  for (let d = 1; d <= 28 && vistos.size < 4; d += 1) {
     await novoAluno(`RA${d}`);
     const dia = `2027-02-${String(d).padStart(2, '0')}`;
     mock.timers.setTime(em(dia));
@@ -85,6 +85,10 @@ test('grande: carta vai para "cartas_bau" (com a carta inteira para a tela), esc
       assert.deepEqual(doBau, [p.item.id]);
       assert.equal(p.item.carta.id, p.item.id);
       assert.ok(p.item.carta.nome);
+    } else if (p.item?.tipo === 'acessorio') {
+      vistos.add('acessorio');
+      assert.deepEqual(await bau.acessoriosGanhos(), [p.item.id]);
+      assert.deepEqual(doBau, []);
     } else if (p.item?.tipo === 'escudo') {
       vistos.add('escudo');
       assert.equal(loja.protecoes, 1);
@@ -94,7 +98,7 @@ test('grande: carta vai para "cartas_bau" (com a carta inteira para a tela), esc
       assert.ok(p.moedas >= 20 + TROCA);
     }
   }
-  assert.deepEqual([...vistos].sort(), ['carta', 'escudo', 'moedas']);
+  assert.deepEqual([...vistos].sort(), ['acessorio', 'carta', 'escudo', 'moedas']);
 });
 
 test('sem a lista de cartas, a carta sorteada vira moedas (sem repetir nem quebrar)', async () => {
@@ -104,7 +108,7 @@ test('sem a lista de cartas, a carta sorteada vira moedas (sem repetir nem quebr
     mock.timers.setTime(em(dia));
     await soGrande(dia);
     const p = await bau.abrirProximoBau();
-    assert.ok(p.item === null || p.item.tipo === 'escudo');
+    assert.ok(p.item?.tipo !== 'carta');
     assert.deepEqual(await bau.cartasDoBau(), []);
   }
 });

@@ -19,8 +19,8 @@ test('o padrão é o desenho original (pele morena, cabelo preto)', () => {
 });
 
 test('normalizar troca o que não existe pelo padrão e mantém o que existe', () => {
-  assert.deepEqual(normalizarAparencia({ pele: 'p5', cabelo: 'c4' }), { pele: 'p5', cabelo: 'c4' });
-  assert.deepEqual(normalizarAparencia({ pele: 'p9', cabelo: 'c2' }), { pele: 'p3', cabelo: 'c2' });
+  assert.deepEqual(normalizarAparencia({ pele: 'p5', cabelo: 'c4', acessorio: 'capa' }), { pele: 'p5', cabelo: 'c4', acessorio: 'capa' });
+  assert.deepEqual(normalizarAparencia({ pele: 'p9', cabelo: 'c2', acessorio: 'coroa' }), { pele: 'p3', cabelo: 'c2', acessorio: null });
   for (const lixo of [null, undefined, 7, 'x', {}, []]) assert.deepEqual(normalizarAparencia(lixo), APARENCIA_PADRAO);
 });
 

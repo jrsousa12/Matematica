@@ -30,6 +30,7 @@ const escolher = (obj, campos) => Object.fromEntries(campos.map((c) => [c, obj[c
 // desafios (P6c, opcional): lista de desafios do aluno; some do arquivo quando vazia.
 // selos (opcional): rodadas perfeitas e datas dos selos por área, para a troca de celular; o painel ignora.
 // loja (V6.7, opcional): estoque e temas comprados, para voltarem na troca de celular; o painel ignora.
+// bau (opcional): cartas e acessórios que saíram do baú, para a troca de celular; some quando não há nenhum.
 export function montarSnapshot2(dados) {
   const { quando, meta = {}, perfil, progresso, log = {} } = dados;
   const lista = (nome) => (dados[nome] || []).map(limpar);
@@ -52,7 +53,8 @@ export function montarSnapshot2(dados) {
     export_log: { ultima_exportacao: quando, total_exportacoes: (log.total_exportacoes || 0) + 1 },
     ...(dados.loja ? { loja: dados.loja } : {}),
     ...(dados.desafios?.length ? { desafios: dados.desafios.map(limparDesafio) } : {}),
-    ...(dados.selos ? { selos: dados.selos } : {})
+    ...(dados.selos ? { selos: dados.selos } : {}),
+    ...(dados.bau?.cartas.length || dados.bau?.acessorios.length ? { bau: dados.bau } : {})
   };
 }
 

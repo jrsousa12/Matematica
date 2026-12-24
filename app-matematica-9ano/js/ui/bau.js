@@ -1,5 +1,5 @@
 // Baú das missões (P5d, prévia aprovada em materiais/pranchas-p5/): tela cheia com o baú fechado; ao tocar ele treme,
-// abre, toca o som e vibra e mostra o prêmio. Baú grande: astronauta comemorando. O prêmio já foi gravado ao montar
+// abre, toca o som e vibra e mostra o prêmio. Baú grande: astronauta comemorando, já vestido se o prêmio for um acessório. O prêmio já foi gravado ao montar
 // a tela (db/bau-repo.js), então fechar antes de tocar não perde nada. Decisão 3 A: o pequeno aparece no fim da
 // missão da trilha, antes do Resultado; o grande quando a 3ª missão fecha (fora das questões, para não cortar a sessão).
 
@@ -7,7 +7,9 @@ import { esc, formatarNumero } from './comum.js';
 import { ICONES } from './icones.js';
 import { tocarSe } from './som.js';
 import { confete } from './festa.js';
-import { carregarPose, htmlMascote } from './mascote.js';
+import { carregarAcessorio, carregarPose, htmlMascote, vestirDeNovo } from './mascote.js';
+import { acessorio, arquivoAcessorio } from '../motor/acessorios.js';
+import { gravarAparencia, lerAparencia } from '../db/aparencia.js';
 import { desenhoCarta } from './cartas-svg.js';
 import { abrirProximoBau, bausPendentes } from '../db/bau-repo.js';
 import { carregarCartas } from '../util/extras.js';
@@ -34,22 +36,35 @@ function htmlItens(p) {
     const c = p.item.carta;
     return `${moedas}<div class="bau-item bau-item--carta">${desenhoCarta(c, true, 96)}<b>Carta nova</b><small>${esc(c.nome)}</small></div>`;
   }
+  if (p.item?.tipo === 'acessorio') {
+    return `${moedas}<div class="bau-item bau-item--acessorio"><img src="${arquivoAcessorio(p.item.id)}" alt="" width="66" height="66">
+      <b>${acessorio(p.item.id).nome}</b><small>acessório novo</small></div>`;
+  }
   return moedas;
+}
+
+// Astronauta do baú grande. Com acessório, ele já aparece vestido com o prêmio (a escolha só muda em "Usar agora").
+async function htmlAstro(novo) {
+  await carregarAcessorio(novo);
+  const aparencia = novo ? { ...lerAparencia(), acessorio: novo } : lerAparencia();
+  return htmlMascote(await carregarPose('comemorando'), 'mascote--bau', aparencia);
 }
 
 // Monta a tela de um prêmio já sorteado. Devolve uma promessa que termina quando o aluno fecha.
 export async function telaBau(p) {
   const t = TEXTO[p.tipo];
-  const astro = p.tipo === 'grande' ? htmlMascote(await carregarPose('comemorando'), 'mascote--bau') : '';
+  const novo = p.item?.tipo === 'acessorio' ? p.item.id : null;
+  const astro = p.tipo === 'grande' ? await htmlAstro(novo) : '';
   const troca = p.trocado ? '<p class="pequeno">O prêmio sorteado você já tinha: virou moedas.</p>' : '';
   const colecao = p.item?.carta ? '<a class="bau-link" href="#/cartas" data-fechar-bau>Ver na coleção</a>' : '';
   const tela = document.createElement('div');
-  tela.className = `bau-tela bau-tela--${p.tipo}`;
+  tela.className = `bau-tela bau-tela--${p.tipo}${novo ? ' bau-tela--acessorio' : ''}`;
   tela.innerHTML = `<div class="bau-cena" role="dialog" aria-modal="true" aria-labelledby="bau-titulo">
     <div class="bau-fechado"><h2 id="bau-titulo">${t.titulo}</h2><p>${t.sub}</p></div>
     <button type="button" class="bau-botao" aria-label="Abrir o baú">${svgBau('bau-grande')}</button>
     <div class="bau-premio" aria-live="polite">${astro}<h2>${t.ganhou}</h2><div class="bau-itens">${htmlItens(p)}</div>${troca}
-      <button type="button" class="botao" data-fechar-bau>Continuar</button>${colecao}</div></div>`;
+      ${novo ? `<button type="button" class="botao" data-fechar-bau data-usar>Usar agora</button>
+        <button type="button" class="bau-link" data-fechar-bau>Continuar sem usar</button>` : '<button type="button" class="botao" data-fechar-bau>Continuar</button>'}${colecao}</div></div>`;
   document.body.appendChild(tela);
   const botao = tela.querySelector('.bau-botao');
   botao.focus();
@@ -72,7 +87,13 @@ export async function telaBau(p) {
     };
     tocarSe(null, 'missao'); // missão cumprida: o baú acabou de chegar
     botao.addEventListener('click', abrir);
-    tela.addEventListener('click', (e) => { if (e.target.closest('[data-fechar-bau]')) fechar(); });
+    tela.addEventListener('click', (e) => {
+      if (!e.target.closest('[data-fechar-bau]')) return;
+      fechar();
+      if (!e.target.closest('[data-usar]')) return;
+      gravarAparencia({ ...lerAparencia(), acessorio: novo });
+      vestirDeNovo(); // o astronauta que ficou por baixo do baú já aparece com ele
+    });
     document.addEventListener('keydown', tecla);
   });
 }
