@@ -36,6 +36,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
+2. **Revisar as falas novas** do astronauta e do tatu-bola (`falas.json`); o Claude prepara a lista.
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 2º ao 4º bimestre (50 lições).
 
 **24/12/2026, conserto no roteador (app 2.24.0):** a tela que termina de carregar depois de um toque não tira mais o foco de onde o aluno está (story aberto, bolinha). Testes que falhavam em máquina lenta (telas, simulado, mascote, tipos, desafio, stories, acabamento) agora esperam a tela, não um tempo fixo. Selos na trilha adaptada: bastam 4 questões da mesma área (decisão do professor).
