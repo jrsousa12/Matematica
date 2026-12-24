@@ -263,6 +263,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **24/12, sem versão nova:** lista das 65 falas do astronauta e do tatu-bola pronta para o professor revisar, com 9 sugestões (página em `materiais/pranchas-falas/`, ficha `materiais/lotes/falas-astronauta.md`).
 - **24/12, app 2.26.3 e painel 1.18.0: passagem ao `main`** (antes 1.44.3), com a repaginação, o refinamento visual, o celular compartilhado e o conteúdo revisado.
 - **24/12, 2.26.3:** Início mais larga que o celular corrigida (astronauta na 3ª parada da trilha); figuras em 10 questões da 9N1.6; 9N1.9_q092 com um erro real.
 - **24/12, 2.26.2:** revisão do professor nas fichas do 1º bimestre (19 questões corrigidas); molde de figura `raizes`.

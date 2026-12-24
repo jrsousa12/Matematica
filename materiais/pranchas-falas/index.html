@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Revisão das falas dos mascotes</title>
+<meta name="claude:search" content="Página de revisão das falas curtas do astronauta e do tatu-bola em um app de Matemática. O revisor lê cada fala por momento, corrige no próprio balão, usa uma sugestão ou retira a frase, e copia a lista de mudanças. Visual de céu noturno com balões brancos.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Lexend:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--ceu:#1b1f5e;--ceu2:#262b7a;--txt:#fff;--suave:#cfd3ff;--balao:#fff;--tinta:#1d1f3d;--ouro:#ffcf3f;--mud:#0b6b4a;--sug:#fff3c9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ceu);color:var(--txt);font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:25px}
+.w{max-width:1080px;margin:auto;padding:0 16px}
+header{background:var(--ceu2)}
+header .w{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center;padding-block:28px}
+header img{width:100%;max-height:270px;object-fit:contain}
+header p{max-width:60ch}
+section{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;padding-block:28px;border-bottom:1px solid #4a50a8}
+.poses{display:flex;flex-direction:column;gap:10px;align-items:center}
+.poses img{width:130px;height:140px;object-fit:contain}
+.quando{color:var(--suave);margin:4px 0 14px}
+.f{background:var(--balao);color:var(--tinta);border-radius:18px;padding:12px 14px;margin:0 0 12px}
+.f textarea{width:100%;border:0;background:transparent;color:inherit;font:600 17px/1.4 Lexend,sans-serif;resize:none;overflow:hidden;padding:4px;border-radius:8px;display:block}
+.l{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+.l span{flex:1 1 130px;color:#565978}.f.mudou .l span{color:var(--mud);font-weight:600}.f .l span.longa{color:#b3261e}
+.f.fora textarea{text-decoration:line-through;opacity:.55}
+.s{background:var(--sug);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:15px}.s b{display:block}
+button{min-height:44px;border-radius:12px;border:2px solid #565978;background:transparent;color:inherit;font:600 15px Lexend,sans-serif;padding:0 14px;cursor:pointer}
+.s button{margin-top:8px;background:#fff}
+.ouro{background:var(--ouro);border-color:var(--ouro);color:var(--tinta)}
+:focus-visible{outline:3px solid #1473e6;outline-offset:2px}
+footer{background:var(--ceu2);padding-block:28px}
+#saida{width:100%;min-height:170px;margin:14px 0;padding:14px;border-radius:14px;border:0;background:#fff;color:var(--tinta);font:16px/1.5 Lexend,sans-serif}
+[hidden]{display:none!important}
+@media(max-width:640px){header .w{grid-template-columns:1fr}header img{max-height:180px}section{grid-template-columns:1fr;gap:12px}.poses{flex-direction:row;justify-content:flex-start}.poses img{width:84px;height:92px}}
+</style></head><body>
+<header><div class="w"><div><h1>O que o astronauta e o tatu-bola dizem</h1>
+<p>São <span id="total"></span> falas. Leia e mexa só no que quiser: toque na frase para reescrever, ou em Tirar. O que ficar como está conta como aprovado.</p>
+<p>Em <span id="nsug"></span> delas deixei uma sugestão, em amarelo. Se não tocar em "Usar sugestão", vale o texto atual.</p>
+<p>No fim, copie o resultado e cole na conversa.</p></div><img src="poses/par.svg" alt="Astronauta e tatu-bola juntos"></div></header>
+<main class="w" id="lista"></main>
+<footer><div class="w"><h2 id="conta"></h2><textarea id="saida" readonly aria-label="Resultado da revisão"></textarea>
+<button class="ouro" id="copiar">Copiar o resultado</button> <button id="zerar">Desfazer tudo</button> <span id="aviso" role="status"></span></div></footer>
+<script>{
+const DADOS=[
+ {
+  "id": "inicio_missao_pendente",
+  "t": "Início: missão de hoje por fazer",
+  "q": "A fala mais comum. Vem depois de \"Bom dia, Nome!\".",
+  "p": [
+   "acenando"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Bora? A missão de hoje já está pronta."
+   ],
+   [
+    "Falta só a missão de hoje. São uns 10 minutos."
+   ],
+   [
+    "Sua missão de hoje está esperando. Vamos juntos?"
+   ],
+   [
+    "8 questões e a estrela brilha mais. Bora?",
+    "Poucas questões e a estrela brilha mais. Bora?",
+    "Na trilha adaptada a missão tem 5 questões, então o \"8\" fica errado."
+   ]
+  ]
+ },
+ {
+  "id": "inicio_missao_feita",
+  "t": "Início: missão de hoje feita",
+  "q": "O aluno já fez pelo menos uma missão no dia.",
+  "p": [
+   "feliz"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Missão de hoje feita. Quer praticar mais um pouco?"
+   ],
+   [
+    "Mandou bem hoje! Amanhã tem missão nova."
+   ],
+   [
+    "Missão cumprida! Um jogo rápido para fechar o dia?"
+   ],
+   [
+    "Hoje já foi. Sua estrela agradece!"
+   ]
+  ]
+ },
+ {
+  "id": "inicio_sequencia",
+  "t": "Início: sequência em risco",
+  "q": "Tem dias seguidos e ainda não fez a missão. {dias} vira o número de dias.",
+  "p": [
+   "acenando"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Sua sequência de {dias} dias depende da missão de hoje."
+   ],
+   [
+    "São {dias} dias seguidos. Bora manter a chama acesa?"
+   ],
+   [
+    "{dias} dias sem parar! Falta só a missão de hoje."
+   ]
+  ]
+ },
+ {
+  "id": "inicio_sessao_aberta",
+  "t": "Início: ficou uma sessão pela metade",
+  "q": "O aluno saiu antes de terminar.",
+  "p": [
+   "pensando"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Você deixou uma sessão aberta. Bora terminar?"
+   ],
+   [
+    "Ficou uma sessão pela metade. Vamos fechar ela?",
+    "Ficou uma sessão pela metade. Vamos terminar?",
+    "\"Fechar ela\" foge da norma e pode parecer sair da sessão."
+   ],
+   [
+    "Sua sessão está esperando você. Continua de onde parou?",
+    "Sua sessão está esperando. Quer continuar de onde parou?",
+    "A pergunta \"Continua de onde parou?\" fica ambígua."
+   ]
+  ]
+ },
+ {
+  "id": "inicio_prova_perto",
+  "t": "Início: prova chegando",
+  "q": "Véspera ou dia da prova.",
+  "p": [
+   "pensando"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "A prova está chegando. Que tal o plano da véspera?"
+   ],
+   [
+    "Prova à vista! Uma revisão rápida ajuda muito."
+   ],
+   [
+    "Revise os seus erros hoje: é o melhor treino para a prova."
+   ]
+  ]
+ },
+ {
+  "id": "inicio_sem_liberacao",
+  "t": "Início: nada liberado ainda",
+  "q": "Antes de o professor abrir a primeira habilidade.",
+  "p": [
+   "neutro"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "O professor ainda vai liberar as habilidades. Já já começa!"
+   ],
+   [
+    "Ainda não tem habilidade aberta. Enquanto isso, explore o app."
+   ],
+   [
+    "Logo o céu acende. Fica de olho!"
+   ]
+  ]
+ },
+ {
+  "id": "inicio_sem_questoes",
+  "t": "Início: liberado, mas sem questões",
+  "q": "Caso raro.",
+  "p": [
+   "pensando"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "As questões chegam em breve. Dá uma olhada no Estudar."
+   ],
+   [
+    "Ainda sem questões para hoje. Que tal rever uma lição?"
+   ],
+   [
+    "Enquanto as questões não chegam, o Estudar está aberto."
+   ]
+  ]
+ },
+ {
+  "id": "acerto",
+  "t": "Correção: acertou",
+  "q": "Muda a cada questão. No simulado ele não fala.",
+  "p": [
+   "vitoria",
+   "pulando"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Mandou bem, continua assim."
+   ],
+   [
+    "Isso aí! Raciocínio certeiro."
+   ],
+   [
+    "Certinho! Você está pegando o jeito."
+   ],
+   [
+    "Boa! Mais uma para a conta."
+   ],
+   [
+    "Acertou em cheio!"
+   ]
+  ]
+ },
+ {
+  "id": "erro",
+  "t": "Correção: errou",
+  "q": "Aparece em qualquer erro, junto da explicação.",
+  "p": [
+   "dica",
+   "duvida"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Errar faz parte. Veja o porquê."
+   ],
+   [
+    "Quase! Leia a explicação com calma.",
+    "Ainda não. Leia a explicação com calma.",
+    "Aparece em qualquer erro, mesmo quando a resposta passou longe."
+   ],
+   [
+    "Esse erro é comum. Entender ele já é aprender.",
+    "Esse erro é comum. Entender o porquê já é aprender.",
+    "\"Entender ele\" foge da norma."
+   ],
+   [
+    "Tudo bem. Na próxima você pega."
+   ]
+  ]
+ },
+ {
+  "id": "resultado_otimo",
+  "t": "Resultado: 6 ou mais acertos em 8",
+  "q": "Fim da sessão.",
+  "p": [
+   "comemorando"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Que sessão! Sua estrela está cada vez mais acesa."
+   ],
+   [
+    "Excelente! Amanhã tem mais."
+   ],
+   [
+    "Você está voando! Continua assim."
+   ]
+  ]
+ },
+ {
+  "id": "resultado_medio",
+  "t": "Resultado: 3 a 5 acertos em 8",
+  "q": "Fim da sessão.",
+  "p": [
+   "pensando"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Bom caminho! Revise os erros para subir ainda mais."
+   ],
+   [
+    "Metade do caminho andado. Os erros mostram o que treinar."
+   ],
+   [
+    "Deu para aprender bastante. Bora rever os erros?"
+   ]
+  ]
+ },
+ {
+  "id": "resultado_baixo",
+  "t": "Resultado: menos de 3 acertos em 8",
+  "q": "Fim da sessão.",
+  "p": [
+   "consolando"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Hoje foi difícil, e tudo bem. Que tal rever a lição?"
+   ],
+   [
+    "Todo mundo tem dia assim. A lição ajuda a destravar."
+   ],
+   [
+    "Não desanima! Cada erro mostra o que estudar."
+   ]
+  ]
+ },
+ {
+  "id": "missoes_inicio",
+  "t": "Missões de hoje: nenhuma feita",
+  "q": "Na folha das três missões do dia.",
+  "p": [
+   "apontando"
+  ],
+  "lim": true,
+  "fixa": true,
+  "f": [
+   [
+    "Três missões e o baú grande é seu. Vamos à primeira?"
+   ]
+  ]
+ },
+ {
+  "id": "missoes_meio",
+  "t": "Missões de hoje: uma ou duas feitas",
+  "q": "Na mesma folha, com parte já cumprida.",
+  "p": [
+   "apontando"
+  ],
+  "lim": true,
+  "fixa": true,
+  "f": [
+   [
+    "Três missões e o baú grande é seu. Vamos à próxima?",
+    "O baú grande está mais perto. Vamos à próxima?",
+    "Quem já fez uma ou duas não precisa mais de três."
+   ]
+  ]
+ },
+ {
+  "id": "par_inicio_pendente",
+  "t": "Dupla na Início: missão por fazer",
+  "q": "Só para quem venceu o desafio do bimestre e ganhou o tatu-bola.",
+  "p": [
+   "par"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "A dupla está pronta. Vamos à missão de hoje?"
+   ],
+   [
+    "O tatu-bola já está de prontidão. Bora?"
+   ],
+   [
+    "Astronauta e tatu-bola esperando você."
+   ]
+  ]
+ },
+ {
+  "id": "par_inicio_feita",
+  "t": "Dupla na Início: missão feita",
+  "q": "Só com o tatu-bola ativo.",
+  "p": [
+   "par"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Missão feita! O tatu-bola rolou de alegria."
+   ],
+   [
+    "A dupla fechou o dia. Até amanhã!"
+   ],
+   [
+    "Dois mascotes orgulhosos de você.",
+    "Astronauta e tatu-bola orgulhosos de você.",
+    "\"Mascotes\" é palavra nossa, de bastidor."
+   ]
+  ]
+ },
+ {
+  "id": "par_resultado_otimo",
+  "t": "Dupla no Resultado: 6 ou mais em 8",
+  "q": "Só com o tatu-bola ativo.",
+  "p": [
+   "par"
+  ],
+  "lim": true,
+  "fixa": false,
+  "f": [
+   [
+    "Dupla imbatível! Que resultado!"
+   ],
+   [
+    "O tatu-bola gostou: isso foi nota alta!"
+   ],
+   [
+    "Astronauta e tatu-bola aplaudem você."
+   ]
+  ]
+ },
+ {
+  "id": "desafio_venceu",
+  "t": "Desafio do bimestre: venceu",
+  "q": "Quem fala é o tatu-bola. DD/MM vira a data da prova.",
+  "p": [
+   "par"
+  ],
+  "fixa": true,
+  "f": [
+   [
+    "Desafio vencido!"
+   ],
+   [
+    "Agora somos dois! Eu fico com você até a prova, dia DD/MM."
+   ]
+  ]
+ },
+ {
+  "id": "desafio_faltou",
+  "t": "Desafio do bimestre: não chegou a 80%",
+  "q": "Ainda tem tentativa. A 1ª é o título; a 2ª, quando faltou 1 acerto; a 3ª, quando faltaram mais (N é o número).",
+  "p": [
+   "consolando"
+  ],
+  "fixa": true,
+  "f": [
+   [
+    "Faltou pouco!",
+    "Ainda não foi desta vez!",
+    "O título aparece em qualquer nota abaixo de 80%, até com 2 acertos."
+   ],
+   [
+    "Mais 1 acerto e o tatu-bola vinha. Revise os erros e tente de novo!",
+    "Só mais 1 acerto e o tatu-bola viria com você. Revise os erros e tente de novo!",
+    "\"Vinha\" soa solto; assim fica claro o que faltou."
+   ],
+   [
+    "Faltaram N acertos para chegar aos 80%. Revise os erros e tente de novo!"
+   ]
+  ]
+ },
+ {
+  "id": "desafio_fim",
+  "t": "Desafio do bimestre: acabaram as tentativas",
+  "q": "Ou acabou o prazo. N é o número de questões feitas.",
+  "p": [
+   "pensando"
+  ],
+  "fixa": true,
+  "f": [
+   [
+    "Você treinou N questões! Isso ajuda muito na prova. O professor vê a sua melhor nota."
+   ]
+  ]
+ },
+ {
+  "id": "cadastro",
+  "t": "Cadastro: escolher a aparência",
+  "q": "Passo 3, quando o aluno escolhe pele e cabelo.",
+  "p": [
+   "acenando"
+  ],
+  "lim": true,
+  "fixa": true,
+  "f": [
+   [
+    "Esse sou eu! Me deixa com a sua cara?"
+   ]
+  ]
+ },
+ {
+  "id": "tour",
+  "t": "Tour da primeira vez",
+  "q": "Três telas, logo depois do cadastro. Cada uma tem título e texto.",
+  "p": [
+   "acenando",
+   "flutuando",
+   "feliz"
+  ],
+  "fixa": true,
+  "f": [
+   [
+    "Oi, Nome! Eu sou o seu guia."
+   ],
+   [
+    "O céu é o seu ano: cada estrela é uma habilidade de Matemática e acende quando você a domina."
+   ],
+   [
+    "Uma missão por dia"
+   ],
+   [
+    "8 questões, cerca de 10 minutos. Acertos dão XP e moedas, e a sua sequência de dias cresce."
+   ],
+   [
+    "A folha é o estudo"
+   ],
+   [
+    "Lições curtas, exemplos passo a passo e uma ficha-resumo para revisar antes da prova. Vamos lá?"
+   ]
+  ]
+ }
+];
+const $=i=>document.getElementById(i),K='falas-revisao-1';
+const itens=DADOS.flatMap(m=>m.f.map((x,i)=>({id:m.id+'-'+(i+1),n:i+1,m,t:x[0],s:x[1],p:x[2]})));
+let st={};
+try{st=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('total').textContent=itens.length;$('nsug').textContent=itens.filter(x=>x.s).length;
+$('lista').innerHTML=DADOS.map(m=>`<section><div class="poses">${m.p.map(p=>`<img src="poses/${p}.svg" alt="" loading="lazy">`).join('')}</div><div><h2>${e(m.t)}</h2><p class="quando">${e(m.q)}</p>${itens.filter(x=>x.m===m).map(x=>`<div class="f" id="${x.id}"><textarea rows="1" id="t-${x.id}" aria-label="${e(m.t)}, fala ${x.n}"></textarea>${x.s?`<div class="s"><b>Sugestão: ${e(x.s)}</b>${e(x.p)}<br><button data-a="sug">Usar sugestão</button></div>`:''}<div class="l"><span></span><button data-a="volta">Desfazer</button><button data-a="fora"></button></div></div>`).join('')}</div></section>`).join('');
+const cresce=t=>{t.style.height='auto';t.style.height=t.scrollHeight+'px'};
+const mudou=x=>{const v=st[x.id];return v&&(v.fora||(v.t!==undefined&&v.t.trim()&&v.t.trim()!==x.t))};
+function pinta(x,campo=true){const d=$(x.id),v=st[x.id]||{},t=d.querySelector('textarea'),s=d.querySelector('.l span'),txt=v.t??x.t;
+ if(campo)t.value=txt;cresce(t);
+ const longa=x.m.lim&&txt.trim().length>70;
+ d.className='f'+(v.fora?' fora':'')+(mudou(x)?' mudou':'');
+ s.className=longa?'longa':'';
+ s.textContent=v.fora?'Vai sair do app':longa?`Longa: ${txt.trim().length} de 70 letras`:mudou(x)?'Alterada por você':!txt.trim()?'Vazia: vale o texto atual':'Como está hoje';
+ d.querySelector('[data-a=volta]').hidden=!mudou(x)&&txt===x.t;
+ const f=d.querySelector('[data-a=fora]');f.textContent=v.fora?'Manter':'Tirar';f.hidden=x.m.fixa;}
+function fim(){const c=itens.filter(mudou);
+ $('conta').textContent=c.length?`${c.length} ${c.length===1?'mudança':'mudanças'}, ${itens.length-c.length} aprovadas como estão`:'Nenhuma mudança: todas aprovadas como estão';
+ $('saida').value='Revisão das falas: '+(c.length?`${itens.length-c.length} aprovadas como estão e ${c.length} com mudança:\n`+c.map(x=>`- ${x.id} | ${st[x.id].fora?'TIRAR: '+x.t:'"'+x.t+'" passa a "'+st[x.id].t.trim()+'"'}`).join('\n'):`todas as ${itens.length} aprovadas como estão.`);
+ try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}}
+const tudo=()=>{itens.forEach(x=>pinta(x));fim()};
+const de=n=>itens.find(x=>x.id===n.closest('.f')?.id);
+$('lista').addEventListener('input',ev=>{const x=de(ev.target);st[x.id]={t:ev.target.value.replace(/\n/g,' ')};pinta(x,false);fim()});
+$('lista').addEventListener('click',ev=>{const a=ev.target.dataset.a;if(!a)return;const x=de(ev.target);
+ if(a==='sug')st[x.id]={t:x.s};else if(a==='volta')delete st[x.id];else st[x.id]=st[x.id]?.fora?{}:{fora:true};pinta(x);fim()});
+$('copiar').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('saida').value);$('aviso').textContent='Copiado. Agora cole na conversa.'}catch(e){$('saida').select();$('aviso').textContent='Selecionei o texto: copie pelo menu do aparelho.'}});
+let certeza=0;$('zerar').addEventListener('click',()=>{if(!certeza){certeza=1;$('zerar').textContent='Toque de novo para desfazer';setTimeout(()=>{certeza=0;$('zerar').textContent='Desfazer tudo'},4000);return}st={};certeza=0;$('zerar').textContent='Desfazer tudo';tudo()});
+addEventListener('resize',()=>document.querySelectorAll('.f textarea').forEach(cresce));document.fonts?.ready.then(()=>document.querySelectorAll('.f textarea').forEach(cresce));
+const h=window.claude?.hot;h?.snapshot?.(()=>({st}));
+const boot=d=>{if(d?.st)st=d.st;tudo()};h?.ready?h.ready(boot):boot(h?.data);
+}</script></body></html>
