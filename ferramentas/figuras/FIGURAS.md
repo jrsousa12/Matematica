@@ -4,7 +4,7 @@
 
 ## Números
 
-### `fracao_pizza` (9N1.7, 9N1.8; usado 26x; impressão a1df60f2)
+### `fracao_pizza` (9N1.7, 9N1.8; usado 27x; impressão a1df60f2)
 
 Fração em círculos divididos em partes iguais (pizza); mais de um círculo para frações maiores que 1.
 
@@ -14,7 +14,7 @@ Fração em círculos divididos em partes iguais (pizza); mais de um círculo pa
 
 Exemplo: `{"molde":"fracao_pizza","dados":{"partes":8,"pintadas":3}}`
 
-### `fracao_barra` (9N1.7, 9N1.8; usado 39x; impressão d292450f)
+### `fracao_barra` (9N1.7, 9N1.8; usado 41x; impressão d292450f)
 
 Fração em barras retangulares divididas em partes iguais; mais de uma barra para frações maiores que 1.
 
@@ -24,7 +24,7 @@ Fração em barras retangulares divididas em partes iguais; mais de uma barra pa
 
 Exemplo: `{"molde":"fracao_barra","dados":{"partes":5,"pintadas":7}}`
 
-### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 89x; impressão adf51ba2)
+### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 90x; impressão adf51ba2)
 
 Reta numérica com marcas igualmente espaçadas, subdivisões e pontos destacados com letra.
 
@@ -78,7 +78,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 584x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 596x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 
@@ -154,7 +154,7 @@ Exemplo: `{"molde":"poligono","dados":{"lados":6,"nomes":true,"diagonais":true}}
 
 Exemplo: `{"molde":"angulo","dados":{"graus":50,"nomes":["A","O","B"]}}`
 
-### `retangulo` (9M2.2, 9M2.3; usado 33x; impressão 87d7a18b)
+### `retangulo` (9M2.2, 9M2.3; usado 35x; impressão 87d7a18b)
 
 Retângulo ou quadrado em escala, com medidas e malha opcional (contar quadradinhos de área).
 
@@ -255,7 +255,7 @@ Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (trans
 
 Exemplo: `{"molde":"plano_cartesiano","dados":{"x":[-4,5],"y":[-3,5],"pontos":[{"x":1,"y":3,"rotulo":"A"},{"x":4,"y":-1,"rotulo":"B"}],"segmentos":[["A","B"]],"funcoes":[{"a":0.5,"b":1}]}}`
 
-### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 64x; impressão b6687066)
+### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 65x; impressão b6687066)
 
 Malha quadriculada com figuras (área, perímetro, ampliação, simetria), eixos numerados com escala e caminhos com seta (deslocamento em mapa).
 
@@ -328,7 +328,7 @@ Explicação em passos numerados (até 6), com figura opcional em cima; animada,
 
 Exemplo: `{"molde":"passos","dados":{"titulo":"Fração de um número","figura":{"molde":"fracao_barra","dados":{"partes":4,"pintadas":3}},"passos":["Divida 20 em 4 partes iguais: 20 ÷ 4 = 5.","Cada parte vale 5. Pegue 3 partes.",{"texto":"3 × 5 = 15. Então 3/4 de 20 = 15.","destaque":true}]}}`
 
-### `resolucao` (9A1.1, 9A1.7, 9N1.5, 9N2.1; usado 0x; impressão 30e2bed8)
+### `resolucao` (9A1.1, 9A1.7, 9N1.5, 9N2.1; usado 2x; impressão 30e2bed8)
 
 Resolução de conta ou equação, linha por linha, alinhada pelo sinal de igual, com nota de cada passagem.
 
@@ -340,7 +340,7 @@ Resolução de conta ou equação, linha por linha, alinhada pelo sinal de igual
 
 Exemplo: `{"molde":"resolucao","dados":{"titulo":"Resolvendo a equação","linhas":["2x + 3 = 11","2x = 11 − 3","2x = 8","x = 8 ÷ 2","x = 4"],"notas":[null,"o 3 passa subtraindo",null,"o 2 passa dividindo",null]}}`
 
-### `lado_a_lado` (todas; usado 0x; impressão c00fcab1)
+### `lado_a_lado` (todas; usado 4x; impressão c00fcab1)
 
 Molde composto que exibe duas figuras lado a lado (ex.: tabela e gráfico, ou sólido e planificação).
 

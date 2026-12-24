@@ -32,7 +32,7 @@ function htmlItens(p) {
   if (p.item?.tipo === 'escudo') return `${moedas}<div class="bau-item">${ICONES.escudo}<b>Escudo</b><small>protege a sequência</small></div>`;
   if (p.item?.carta) {
     const c = p.item.carta;
-    return `${moedas}<div class="bau-item bau-item--carta">${desenhoCarta(c, true, 40)}<b>Carta nova</b><small>${esc(c.nome)}</small></div>`;
+    return `${moedas}<div class="bau-item bau-item--carta">${desenhoCarta(c, true, 96)}<b>Carta nova</b><small>${esc(c.nome)}</small></div>`;
   }
   return moedas;
 }

@@ -7,15 +7,69 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Uma fração representa uma ou mais partes iguais de um todo dividido. O número de baixo (denominador) diz em quantas partes iguais o todo foi dividido; o de cima (numerador) diz quantas partes pegamos."
+        "texto": "Uma fração representa uma ou mais partes iguais de um todo dividido. O número de baixo (denominador) diz em quantas partes iguais o todo foi dividido; o de cima (numerador) diz quantas partes pegamos.",
+        "figura": {
+          "molde": "fracao_pizza",
+          "dados": {
+            "partes": 4,
+            "pintadas": 3
+          },
+          "descricao": "Círculo dividido em 4 partes iguais, com 3 pintadas: a fração é três quartos."
+        }
       },
       {
         "tipo": "texto",
-        "texto": "Frações equivalentes representam a mesma quantidade mesmo com números diferentes. Para encontrá-las, multiplicamos ou dividimos o numerador e o denominador pelo mesmo número (simplificação)."
+        "texto": "Frações equivalentes representam a mesma quantidade mesmo com números diferentes. Para encontrá-las, multiplicamos ou dividimos o numerador e o denominador pelo mesmo número (simplificação).",
+        "figura": {
+          "molde": "lado_a_lado",
+          "dados": {
+            "esquerda": {
+              "molde": "fracao_barra",
+              "dados": {
+                "partes": 3,
+                "pintadas": 2
+              }
+            },
+            "direita": {
+              "molde": "fracao_barra",
+              "dados": {
+                "partes": 6,
+                "pintadas": 4
+              }
+            },
+            "rotuloEsquerda": "2/3",
+            "rotuloDireita": "4/6",
+            "empilhado": true
+          },
+          "descricao": "Duas barras do mesmo tamanho: uma com 2 de 3 partes pintadas, outra com 4 de 6 partes pintadas. A parte pintada é igual."
+        }
       },
       {
         "tipo": "texto",
-        "texto": "Para comparar duas frações com denominadores diferentes, podemos transformá-las em frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador para comparar os decimais."
+        "texto": "Para comparar duas frações com denominadores diferentes, podemos transformá-las em frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador para comparar os decimais.",
+        "figura": {
+          "molde": "lado_a_lado",
+          "dados": {
+            "esquerda": {
+              "molde": "fracao_barra",
+              "dados": {
+                "partes": 4,
+                "pintadas": 3
+              }
+            },
+            "direita": {
+              "molde": "fracao_barra",
+              "dados": {
+                "partes": 5,
+                "pintadas": 3
+              }
+            },
+            "rotuloEsquerda": "3/4 = 0,75",
+            "rotuloDireita": "3/5 = 0,6",
+            "empilhado": true
+          },
+          "descricao": "Duas barras do mesmo tamanho: em três quartos a parte pintada é maior que em três quintos."
+        }
       },
       {
         "tipo": "exemplo",

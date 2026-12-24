@@ -1,6 +1,7 @@
 // Jogo "Classifique" (Etapa 8, F8.7): toque no item e depois na caixa certa (funciona com o dedo e com o teclado).
 // Um tabuleiro por item da moldura (jogo-rodada.js); termina quando todos os itens estiverem nas caixas.
 
+import { htmlJogoFechado } from './estados.js';
 import { jogarRodada } from './jogo-rodada.js';
 import { carregarExtra } from '../util/extras.js';
 import { listarHabilidades, liberadasHoje } from '../db/hab-repo.js';
@@ -54,9 +55,7 @@ export async function abrir(container, jogo) {
   const [dados, hab] = await Promise.all([carregarExtra('jogos-classifique.json'), listarHabilidades().then(liberadasHoje)]);
   const sortear = () => montarPartida(dados?.conjuntos, hab.liberadas);
   if (!dados || !sortear().length) {
-    container.innerHTML = `<div class="pilha"><section class="card pilha-sm"><h1>${esc(jogo.titulo)}</h1>
-      <p>Este jogo usa o que você já estudou, e ainda não há nada liberado para ele. Volte quando o professor liberar mais habilidades.</p>
-      <a class="botao" href="#/jogos">Voltar aos jogos</a></section></div>`;
+    container.innerHTML = htmlJogoFechado(jogo);
     return;
   }
   jogarRodada(container, { jogo: jogo.id, titulo: jogo.titulo, sortear, desenharItem });

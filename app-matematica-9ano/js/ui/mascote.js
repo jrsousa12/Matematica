@@ -7,11 +7,14 @@ import { lerAparencia } from '../db/aparencia.js';
 
 const lidos = new Map();
 let contador = 0;
+const prontas = new Map(); // poses já lidas, para quem monta a tela sem poder esperar (estados.js)
+export const poseLida = (pose) => prontas.get(pose) || null;
 
 export function carregarPose(pose) {
   if (!lidos.has(pose)) {
     lidos.set(pose, fetch(`icons/mascotes/${NOME_POSE(pose)}`)
       .then((r) => { if (!r.ok) throw new Error(pose); return r.text(); })
+      .then((texto) => { prontas.set(pose, texto); return texto; })
       .catch(() => { lidos.delete(pose); return null; }));
   }
   return lidos.get(pose);

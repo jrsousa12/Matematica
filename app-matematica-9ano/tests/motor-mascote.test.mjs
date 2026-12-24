@@ -7,7 +7,7 @@ import { POSES } from '../js/motor/falas.js';
 const pasta = new URL('../icons/mascotes/', import.meta.url);
 const ler = (pose) => readFileSync(new URL(NOME_POSE(pose), pasta), 'utf8');
 
-test('as 7 poses oficiais e o par (P6d) estão no app, sem texto, script, filtro nem imagem de fora', () => {
+test('as poses oficiais, as do refinamento e o par estão no app, sem texto, script, filtro nem imagem de fora', () => {
   for (const pose of POSES) {
     const svg = ler(pose);
     assert.match(svg, /^<svg /, pose);

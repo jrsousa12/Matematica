@@ -4,6 +4,7 @@
 import { esc } from './comum.js';
 import { ICONES } from './icones.js';
 import { svgBau } from './bau.js';
+import { htmlFalaMissoes } from './mascote-fala.js';
 
 const ICONE = { trilha: 'estrela', seguidas: 'raio', erros: 'refazer', estudo: 'livro', relampago: 'raio' };
 
@@ -34,7 +35,8 @@ function htmlLinha(m) {
 }
 
 // Folha das missões: mesma folha das bolinhas da trilha (embaixo no celular, ao lado no computador).
-export function abrirFolhaMissoes(raiz, p, origem) {
+// fala: html do astronauta com o balão ('' = sem ele).
+export function abrirFolhaMissoes(raiz, p, origem, fala = '') {
   raiz.querySelector('.folha-no')?.fechar();
   const folha = document.createElement('div');
   folha.className = 'folha-no';
@@ -43,7 +45,7 @@ export function abrirFolhaMissoes(raiz, p, origem) {
     <section class="folha-no__janela pilha-sm folha-missoes" role="dialog" aria-modal="true" aria-label="Missões de hoje" tabindex="-1">
       <div class="linha linha--entre"><h2>Missões de hoje</h2>
         <button type="button" class="folha-no__fechar" data-fechar aria-label="Fechar">×</button></div>
-      <p class="pequeno suave">Novas missões amanhã. Não cumpriu? Elas só somem, sem perder nada.</p>
+      ${fala}<p class="pequeno suave">Novas missões amanhã. Não cumpriu? Elas só somem, sem perder nada.</p>
       <ul class="missoes-lista">${p.lista.map(htmlLinha).join('')}</ul>
       <div class="missoes-grande${p.todas ? ' missoes-grande--ok' : ''}">${svgBau('bau-folha')}
         <p><b>Baú grande</b>${grande}</p></div>
@@ -64,5 +66,7 @@ export function montarMissoes(raiz, p) {
   const faixa = raiz.querySelector('.trilha-bim:not(.trilha-bim--recolhida) > .trilha-faixa');
   (faixa || raiz.querySelector('.trilha-s'))?.insertAdjacentHTML(faixa ? 'afterend' : 'beforebegin', html);
   const botao = raiz.querySelector('[data-missoes]');
-  botao?.addEventListener('click', () => abrirFolhaMissoes(raiz, p, botao));
+  let fala = ''; // lida já ao abrir a Início, para a folha não esperar
+  htmlFalaMissoes(p).then((html) => { fala = html; });
+  botao?.addEventListener('click', () => abrirFolhaMissoes(raiz, p, botao, fala));
 }

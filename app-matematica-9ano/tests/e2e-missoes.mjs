@@ -39,6 +39,7 @@ if (fotos) await page.screenshot({ path: pasta + 'inicio.png' });
 await cartao.click();
 const folha = page.locator('.folha-missoes');
 ok(await folha.count() === 1 && await folha.getAttribute('role') === 'dialog', 'tocar no cartão abre a folha das missões');
+ok((await folha.locator('.fala-card__balao').innerText()).includes('Vamos à primeira?') && await folha.locator('.fala-card svg').count() === 1, 'o astronauta aponta para o balão na folha');
 ok(await folha.locator('.missao-linha').count() === 3, 'três missões na folha');
 ok(await folha.locator('.missao-barra[role=progressbar]').count() === 3, 'cada missão tem a sua barrinha');
 ok((await folha.innerText()).includes('Baú grande'), 'a folha mostra o baú grande');

@@ -1,13 +1,12 @@
 // Cartas colecionáveis (F7.6): regras puras e o arquivo de dados js/data/cartas.json.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { contarAcertos, cartasDesbloqueadas, cartasNovas, cartasQueFaltam, proximaCarta, rankingAparelho } from '../js/motor/cartas.js';
-import { EMBLEMAS_DISPONIVEIS } from '../js/ui/cartas-svg.js';
 
 const { cartas } = JSON.parse(readFileSync(new URL('../js/data/cartas.json', import.meta.url), 'utf8'));
 
-test('dados: 15 cartas, ids e metas sem repetir, metas de 10 a 1000, emblema existente', () => {
+test('dados: 15 cartas, ids e metas sem repetir, metas de 10 a 1000, desenho existente e diferente', () => {
   assert.equal(cartas.length, 15);
   assert.equal(new Set(cartas.map((c) => c.id)).size, 15);
   assert.equal(new Set(cartas.map((c) => c.meta)).size, 15);
@@ -15,8 +14,9 @@ test('dados: 15 cartas, ids e metas sem repetir, metas de 10 a 1000, emblema exi
   assert.equal(Math.max(...cartas.map((c) => c.meta)), 1000);
   for (const c of cartas) {
     for (const k of ['nome', 'epoca', 'tema', 'fato']) assert.ok(c[k], `${c.id} sem ${k}`);
-    assert.ok(EMBLEMAS_DISPONIVEIS.includes(c.emblema), `${c.id}: emblema ${c.emblema} não existe`);
+    assert.ok(existsSync(new URL(`../${c.imagem}`, import.meta.url)), `${c.id}: falta o desenho ${c.imagem}`);
   }
+  assert.equal(new Set(cartas.map((c) => c.imagem)).size, 15);
 });
 
 test('contarAcertos ignora erros e a diagnóstica', () => {

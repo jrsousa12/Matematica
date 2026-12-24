@@ -21,15 +21,14 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco quase completo, falta a revisão do professor** e o material da primeira avaliação. |
 | Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Pedidos novos só para as 25 habilidades abaixo de 50, com `--quantidade` igual à falta mais margem. |
 
-**24/12/2026, LISTA ÚNICA DO PROFESSOR (o que sobrou depende só dele).** Prancha com tudo para julgar: https://claude.ai/artifact/AnEqiWCLnazihPYWMfYXBc
-1. **Figuras nas lições do 1º bimestre:** 25 figuras em 14 lições, em rascunho (`conteudo-2027/rascunho/figuras-licoes-1bim.json`, ficha `materiais/lotes/figuras-licoes-1bim.md`). Aprovadas: `node ferramentas/figura-em-licao.mjs conteudo-2027/rascunho/figuras-licoes-1bim.json --aprovar [--menos b03:2]`, depois `publicar-conteudo`, `content_version` e `VERSAO`.
-2. **Astronauta nas telas vazias, na correção e nas missões:** poses de `materiais/mascotes-v20/poses-25-astronauta/` (caderno e acerto: 24 e 17; erro: 10 e 14; sem internet 07; defeito 23; jogo fechado 20; carregando 16; missões 08). Programar só depois do "aprovo".
-3. **8 acessórios como prêmio do baú grande:** desenhos em `materiais/acessorios/` (camada de trás antes do grupo `mochila`, da frente no grupo `acessorio`). Regra proposta: só no baú grande, sem repetir, um por vez, escolha no Perfil. Programar só depois do "aprovo".
-4. **15 cartas ilustradas** (`materiais/cartas-desenhos/`) e **59 figurinhas, uma por habilidade** (`materiais/figurinhas/`; hoje são 10 desenhos repetidos). Trocar no app só depois do "aprovo".
-5. **Revisar as fichas do 1º bimestre** do pacote de 20/12 (`materiais/lotes/*-pacote-2026-12-20.md`).
-6. **Decidir as 15 questões de raízes** que estão na 9N1.11 (fora do texto da habilidade).
-7. **Testar o app do `teste`** (selos, trilha adaptada, celular compartilhado) e só então mandar passar ao `main` (rodar `antes-do-main.mjs` antes).
-**Bateria completa de 24/12 (app 2.24.0): todos os testes passaram, 100% de cobertura; no ar no `teste`.**
+**24/12/2026, app 2.25.0: as 5 partes da prancha foram aprovadas pelo professor** (https://claude.ai/artifact/AnEqiWCLnazihPYWMfYXBc). **No app:** 25 figuras em 14 lições do 1º bimestre; astronauta nas telas vazias, na correção, nas missões e no "Carregando" (`REFERENCIA.md`, "Desenhos do refinamento"); 15 cartas ilustradas; 59 figurinhas, uma por habilidade.
+**Falta dos 8 acessórios:** desenhos e regra aprovados (só no baú grande, sem repetir, um por vez, escolha no Perfil; acabou, volta a dar moedas). As duas telas (baú e cartão no Perfil) **aguardam o "aprovo" da prévia**: https://claude.ai/artifact/QnNULNFconHewyQz1PvKbs (chance proposta: 1 em 4 baús grandes). Programar só depois.
+
+**LISTA DO PROFESSOR (o que depende só dele):**
+1. **Prévia dos acessórios** (acima).
+2. **Revisar as fichas do 1º bimestre** do pacote de 20/12 (`materiais/lotes/*-pacote-2026-12-20.md`).
+3. **Decidir as 15 questões de raízes** que estão na 9N1.11 (fora do texto da habilidade).
+4. **Testar o app do `teste`** (selos, trilha adaptada, celular compartilhado, desenhos novos) e só então mandar passar ao `main` (rodar `antes-do-main.mjs` antes).
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 2º ao 4º bimestre (50 lições).
 
 **24/12/2026, conserto no roteador (app 2.24.0):** a tela que termina de carregar depois de um toque não tira mais o foco de onde o aluno está (story aberto, bolinha). Testes que falhavam em máquina lenta (telas, simulado, mascote, tipos, desafio, stories, acabamento) agora esperam a tela, não um tempo fixo. Selos na trilha adaptada: bastam 4 questões da mesma área (decisão do professor).

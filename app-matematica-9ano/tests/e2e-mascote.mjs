@@ -83,7 +83,7 @@ for (const [bloqueado, motivo] of [['**/falas.json*', 'sem as falas'], ['**/astr
   ok(await S.page.evaluate(() => !document.querySelector('.fala')) && !S.erros.some((e) => /TypeError|ReferenceError/.test(e)), `${motivo}: sem balão e sem erro de programa`);
 }
 
-// ---- P4d: astronauta na Correção (feliz no acerto, consolando no erro) e no Resultado (comemora, pensa, consola)
+// ---- P4d: astronauta na Correção (vitória ou pulo no acerto, dica ou dúvida no erro) e no Resultado (comemora, pensa, consola)
 const C = await novaPessoa(browser, '2027-03-01', { timezoneId: 'America/Sao_Paulo' });
 await C.abrir(); await C.cadastrar('Caio Correção');
 await C.abrir('#/inicio');
@@ -103,7 +103,7 @@ await C.page.click('#proxima'); await C.page.waitForTimeout(300);
 await C.marcar(false);
 await C.page.waitForSelector('#proxima, #ver-resposta, [data-acao=mostrar]', { timeout: 4000 }).catch(() => {});
 const cardNo = C.page.locator('.feedback--erro .fala-card');
-ok(await cardNo.count() === 1, 'correção errada: astronauta consolando dentro do cartão');
+ok(await cardNo.count() === 1, 'correção errada: astronauta dentro do cartão');
 const frasesErro = ['Errar faz parte. Veja o porquê.', 'Quase! Leia a explicação com calma.', 'Esse erro é comum. Entender ele já é aprender.', 'Tudo bem. Na próxima você pega.'];
 ok(frasesErro.includes((await cardNo.locator('.fala-card__balao').innerText()).trim()), 'a fala do erro é uma das frases do arquivo');
 if (fotos) await C.page.screenshot({ path: pasta + 'correcao-erro.png' });

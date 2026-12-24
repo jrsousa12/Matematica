@@ -30,7 +30,7 @@ import * as estudar from './ui/estudar.js';
 import * as desafio from './ui/desafio.js';
 import * as adicionarAluno from './ui/alunos-adicionar.js';
 import * as sairDoCelular from './ui/alunos-sair.js';
-import { htmlCarregando, htmlErro } from './ui/estados.js';
+import { htmlCarregando, htmlFalha, prepararEstados } from './ui/estados.js';
 import { obterPerfil, obterProgresso } from './db/progress-repo.js';
 import { ICONES } from './ui/icones.js';
 import { formatarNumero } from './ui/comum.js';
@@ -133,11 +133,12 @@ export async function renderizar() {
     if (!container.contains(foco) && !foco?.closest('[role="dialog"]')) container.focus({ preventScroll: true });
   } catch (erro) {
     console.error(erro);
-    container.innerHTML = htmlErro();
+    container.innerHTML = htmlFalha();
   }
 }
 
 export function iniciarRouter() {
+  prepararEstados();
   window.addEventListener('hashchange', renderizar);
   renderizar();
 }

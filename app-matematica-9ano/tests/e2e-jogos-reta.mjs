@@ -14,7 +14,7 @@ await page.evaluate(async () => {
 await page.evaluate(() => { location.hash = '#/jogos'; });
 await page.waitForSelector('#t-jogos');
 await page.click('a[data-jogo=reta]');
-await page.waitForSelector('text=ainda não há nada liberado');
+await page.waitForSelector('text=Este jogo abre em breve');
 ok(true, 'Ordenar na reta sem habilidade liberada avisa em vez de abrir vazio');
 
 // Ordenar na reta (F8.8): toque na ordem pedida; número fora da vez conta erro

@@ -102,7 +102,7 @@ ok(true, 'jogos aberto direto: a seta vai para Praticar');
 await direto.click('a[href="#/jogos"]').catch(() => direto.evaluate(() => { location.hash = '#/jogos'; }));
 await direto.waitForSelector('a[data-jogo=pistas]');
 await direto.click('a[data-jogo=pistas]');
-await direto.waitForSelector('text=ainda não há nada liberado');
+await direto.waitForSelector('text=Este jogo abre em breve');
 ok(true, '"Qual é?" sem habilidade liberada avisa');
 
 const esperados = /Failed to load resource|ERR_FAILED|cheio|QuotaExceeded/;

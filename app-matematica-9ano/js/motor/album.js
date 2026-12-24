@@ -35,7 +35,6 @@ export function figurinhasDoAlbum(habilidades = [], dominio = []) {
       bimestre: h.bimestre,
       eixo,
       eixoNome: nomeEixo(eixo),
-      simbolo: i % 10,
       colada,
       medalha: d?.medalha ?? null
     };

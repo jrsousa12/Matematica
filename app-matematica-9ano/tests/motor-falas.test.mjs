@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { periodo, primeiroNome, escolher, falaDe, momentoDaInicio, falaDaInicio, falaDaCorrecao,
+import { falaDasMissoes, periodo, primeiroNome, escolher, falaDe, momentoDaInicio, falaDaInicio, falaDaCorrecao,
   faixaDoResultado, falaDoResultado, conferirFalas, MOMENTOS, POSES, TOUR_POSES } from '../js/motor/falas.js';
 
 const TEXTOS = JSON.parse(readFileSync(new URL('../js/data/falas.json', import.meta.url)));
@@ -31,8 +31,8 @@ test('a conferência acusa cada defeito', () => {
   assert.ok(conferirFalas({ momentos: { cadastro: { pose: 'acenando' } } }).includes('cadastro: 0 frases (de 1 a 5)'));
 });
 
-test('as poses do tour e das falas são as 7 oficiais mais o par', () => {
-  assert.equal(POSES.length, 8);
+test('as poses do tour e das falas são oficiais (7), as do refinamento (8) e o par', () => {
+  assert.equal(POSES.length, 16);
   assert.equal(POSES[7], 'par');
   for (const p of TOUR_POSES) assert.ok(POSES.includes(p));
 });
@@ -84,10 +84,10 @@ test('fala da Início: saudação com o primeiro nome, pose e dias da sequência
   assert.equal(falaDaInicio(TEXTOS, base, { dia: '2027-03-01', hora: 8, nome: '' }).titulo, 'Bom dia!');
 });
 
-test('correção: feliz no acerto, consolando no erro, nada no simulado, frase varia por questão', () => {
+test('correção: vitória e pulando no acerto, dica e dúvida no erro, nada no simulado, frase varia por questão', () => {
   const dia = '2027-03-01';
-  assert.equal(falaDaCorrecao(TEXTOS, true, { dia }).pose, 'feliz');
-  assert.equal(falaDaCorrecao(TEXTOS, false, { dia }).pose, 'consolando');
+  assert.deepEqual([1, 2, 3].map((vez) => falaDaCorrecao(TEXTOS, true, { dia, vez }).pose), ['pulando', 'vitoria', 'pulando']);
+  assert.deepEqual([1, 2].map((vez) => falaDaCorrecao(TEXTOS, false, { dia, vez }).pose), ['duvida', 'dica']);
   assert.equal(falaDaCorrecao(TEXTOS, true, { dia, simulado: true }), null);
   assert.notEqual(falaDaCorrecao(TEXTOS, true, { dia, vez: 0 }).texto, falaDaCorrecao(TEXTOS, true, { dia, vez: 1 }).texto);
   assert.ok(TEXTOS.momentos.acerto.frases.includes(falaDaCorrecao(TEXTOS, true, { dia, vez: 3 }).texto));
@@ -120,4 +120,11 @@ test('com o par ativo, missão pendente, missão feita e resultado ótimo usam a
   assert.equal(falaDoResultado(TEXTOS, 8, 8, { dia: ctx.dia, par: true }).pose, 'par');
   assert.equal(falaDoResultado(TEXTOS, 4, 8, { dia: ctx.dia, par: true }).pose, 'pensando');
   assert.notEqual(falaDoResultado(TEXTOS, 8, 8, { dia: ctx.dia }).pose, 'par');
+});
+
+test('missões de hoje: aponta para o balão; a frase muda depois da 1ª e some com todas feitas', () => {
+  const dia = '2027-03-01';
+  assert.deepEqual(falaDasMissoes(TEXTOS, { cumpridas: 0, todas: false }, { dia }), { pose: 'apontando', texto: 'Três missões e o baú grande é seu. Vamos à primeira?' });
+  assert.match(falaDasMissoes(TEXTOS, { cumpridas: 2, todas: false }, { dia }).texto, /Vamos à próxima/);
+  assert.equal(falaDasMissoes(TEXTOS, { cumpridas: 3, todas: true }, { dia }), null);
 });

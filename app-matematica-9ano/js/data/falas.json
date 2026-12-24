@@ -53,14 +53,14 @@
       "Sua missão de hoje está esperando. Vamos juntos?",
       "8 questões e a estrela brilha mais. Bora?"
     ] },
-    "acerto": { "pose": "feliz", "frases": [
+    "acerto": { "pose": ["vitoria", "pulando"], "frases": [
       "Mandou bem, continua assim.",
       "Isso aí! Raciocínio certeiro.",
       "Certinho! Você está pegando o jeito.",
       "Boa! Mais uma para a conta.",
       "Acertou em cheio!"
     ] },
-    "erro": { "pose": "consolando", "frases": [
+    "erro": { "pose": ["dica", "duvida"], "frases": [
       "Errar faz parte. Veja o porquê.",
       "Quase! Leia a explicação com calma.",
       "Esse erro é comum. Entender ele já é aprender.",
@@ -83,6 +83,12 @@
     ] },
     "cadastro": { "pose": "acenando", "frases": [
       "Esse sou eu! Me deixa com a sua cara?"
+    ] },
+    "missoes_inicio": { "pose": "apontando", "frases": [
+      "Três missões e o baú grande é seu. Vamos à primeira?"
+    ] },
+    "missoes_meio": { "pose": "apontando", "frases": [
+      "Três missões e o baú grande é seu. Vamos à próxima?"
     ] }
   }
 }

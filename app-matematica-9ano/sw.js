@@ -2,13 +2,16 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.24.0';
+const VERSAO = 'mat9-v2.25.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
 importScripts('sw-imagens.js'); // imagemPrimeiro(): cache próprio das imagens, sem a versão no nome
 
 const ARQUIVOS = [
+  'icons/mascotes/astronauta-apontando.svg', 'icons/mascotes/astronauta-dica.svg', 'icons/mascotes/astronauta-duvida.svg', 'icons/mascotes/astronauta-caminhando.svg', 'icons/mascotes/astronauta-pulando.svg', 'icons/mascotes/astronauta-relogio.svg', 'icons/mascotes/astronauta-surpreso.svg', 'icons/mascotes/astronauta-vitoria.svg', 'icons/cartas/ada.svg', 'icons/cartas/alkhwarizmi.svg', 'icons/cartas/avila.svg', 'icons/cartas/bhaskara.svg', 'icons/cartas/euclides.svg', 'icons/cartas/euler.svg', 'icons/cartas/gauss.svg', 'icons/cartas/gomide.svg', 'icons/cartas/hipatia.svg', 'icons/cartas/katherine.svg', 'icons/cartas/kovalevskaya.svg', 'icons/cartas/malbatahan.svg', 'icons/cartas/mirzakhani.svg', 'icons/cartas/noether.svg', 'icons/cartas/pitagoras.svg',
+  'icons/figurinhas/9A1.1.svg', 'icons/figurinhas/9A1.2.svg', 'icons/figurinhas/9A1.3.svg', 'icons/figurinhas/9A1.4.svg', 'icons/figurinhas/9A1.5.svg', 'icons/figurinhas/9A1.6.svg', 'icons/figurinhas/9A1.7.svg', 'icons/figurinhas/9A1.8.svg', 'icons/figurinhas/9A2.1.svg', 'icons/figurinhas/9A2.2.svg', 'icons/figurinhas/9A2.3.svg', 'icons/figurinhas/9A2.4.svg', 'icons/figurinhas/9A2.5.svg', 'icons/figurinhas/9E1.1.svg', 'icons/figurinhas/9E1.2.svg', 'icons/figurinhas/9E1.3.svg', 'icons/figurinhas/9E1.4.svg', 'icons/figurinhas/9E1.5.svg', 'icons/figurinhas/9E2.1.svg', 'icons/figurinhas/9E2.2.svg', 'icons/figurinhas/9E2.3.svg', 'icons/figurinhas/9E2.4.svg', 'icons/figurinhas/9G1.1.svg', 'icons/figurinhas/9G1.10.svg', 'icons/figurinhas/9G1.2.svg', 'icons/figurinhas/9G1.3.svg', 'icons/figurinhas/9G1.4.svg', 'icons/figurinhas/9G1.5.svg', 'icons/figurinhas/9G1.6.svg', 'icons/figurinhas/9G1.7.svg',
+  'icons/figurinhas/9G1.8.svg', 'icons/figurinhas/9G1.9.svg', 'icons/figurinhas/9G2.1.svg', 'icons/figurinhas/9G2.2.svg', 'icons/figurinhas/9G2.3.svg', 'icons/figurinhas/9G2.4.svg', 'icons/figurinhas/9G2.5.svg', 'icons/figurinhas/9G2.6.svg', 'icons/figurinhas/9G2.7.svg', 'icons/figurinhas/9G2.8.svg', 'icons/figurinhas/9M2.1.svg', 'icons/figurinhas/9M2.2.svg', 'icons/figurinhas/9M2.3.svg', 'icons/figurinhas/9M2.4.svg', 'icons/figurinhas/9N1.1.svg', 'icons/figurinhas/9N1.10.svg', 'icons/figurinhas/9N1.11.svg', 'icons/figurinhas/9N1.2.svg', 'icons/figurinhas/9N1.3.svg', 'icons/figurinhas/9N1.4.svg', 'icons/figurinhas/9N1.5.svg', 'icons/figurinhas/9N1.6.svg', 'icons/figurinhas/9N1.7.svg', 'icons/figurinhas/9N1.8.svg', 'icons/figurinhas/9N1.9.svg', 'icons/figurinhas/9N2.1.svg', 'icons/figurinhas/9N2.2.svg', 'icons/figurinhas/9N2.3.svg', 'icons/figurinhas/9N2.4.svg',
   'js/util/ambiente.js', 'js/util/aluno-ativo.js', 'js/motor/alunos-aparelho.js', 'js/db/alunos-aparelho.js', 'js/db/alunos-resumo.js',
   'js/ui/teclado-senha.js', 'js/ui/alunos-adicionar.js', 'js/ui/alunos-escolher.js', 'js/ui/perfil-alunos.js', 'css/alunos.css',
   'js/motor/senha-esquecida.js', 'js/db/alunos-remover.js', 'js/ui/alunos-esqueci.js', 'js/ui/alunos-sair.js', 'js/ui/exportar.js',

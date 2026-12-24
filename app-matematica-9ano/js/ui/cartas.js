@@ -11,7 +11,7 @@ import { formatarDiaBr } from '../util/datas.js';
 function abrirCarta(c) {
   const { el, fechar } = abrirModal(`<div class="pilha-sm centro carta-aberta">
     <span class="rotulo">${c.ganha ? `${esc(c.tema)} · ${esc(c.epoca)}` : `${c.meta} acertos`}</span>
-    <div class="carta__desenho">${desenhoCarta(c, c.ganha, 96)}</div><h2>${esc(c.ganha ? c.nome : 'Carta bloqueada')}</h2>
+    <div class="carta__desenho">${desenhoCarta(c, c.ganha, 240)}</div><h2>${esc(c.ganha ? c.nome : 'Carta bloqueada')}</h2>
     <p class="pequeno">${c.ganha ? esc(c.fato) : `Chegue a ${c.meta} acertos no app para ganhar esta carta.`}</p>
     <button type="button" class="botao botao--fantasma botao--compacto" data-f>Fechar</button></div>`);
   el.querySelector('[data-f]').onclick = fechar;
@@ -31,7 +31,7 @@ export async function renderCartas(container) {
       Cada carta traz uma pessoa importante da história da Matemática.</p></section>
     <div class="album-grade">
       ${lista.map((c) => `<button type="button" class="figurinha ${c.ganha ? 'figurinha--colada' : 'figurinha--falta'}" data-c="${c.id}">
-        <span class="figurinha__num">${c.meta} acertos</span>${desenhoCarta(c, c.ganha, 48)}
+        <span class="figurinha__num">${c.meta} acertos</span>${desenhoCarta(c, c.ganha, 84)}
         <span class="figurinha__cod">${esc(c.ganha ? c.nome : 'Bloqueada')}</span></button>`).join('')}
     </div></div>`;
 
@@ -51,7 +51,7 @@ export async function blocoCartaNova(r) {
   if (!novas.length) return { html: '', cartas: [] };
   const html = `<button type="button" class="card card--destaque centro pilha-sm recompensa carta-nova" data-som="nivel" data-festa data-carta-nova>
     <h2>${novas.length > 1 ? `${novas.length} cartas novas!` : 'Carta nova!'}</h2>
-    <div class="carta-nova__desenhos">${novas.map((c) => desenhoCarta(c, true, 64)).join('')}</div>
+    <div class="carta-nova__desenhos">${novas.map((c) => desenhoCarta(c, true, 96)).join('')}</div>
     <p>${novas.map((c) => `<strong>${esc(c.nome)}</strong>`).join(', ')}</p>
     <span class="pequeno suave">Toque para ver a carta.</span></button>`;
   return { html, cartas: novas.map((c) => ({ ...c, ganha: true })) };

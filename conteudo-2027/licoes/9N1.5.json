@@ -7,7 +7,30 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Na adição e na subtração, o segredo é alinhar sempre unidade embaixo de unidade, dezena embaixo de dezena e centena embaixo de centena."
+        "texto": "Na adição e na subtração, o segredo é alinhar sempre unidade embaixo de unidade, dezena embaixo de dezena e centena embaixo de centena.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Centena",
+              "Dezena",
+              "Unidade"
+            ],
+            "linhas": [
+              [
+                "3",
+                "8",
+                "7"
+              ],
+              [
+                "2",
+                "4",
+                "5"
+              ]
+            ]
+          },
+          "descricao": "Os números 387 e 245 escritos um embaixo do outro, com centena, dezena e unidade alinhadas em colunas."
+        }
       },
       {
         "tipo": "texto",
@@ -15,7 +38,35 @@
       },
       {
         "tipo": "texto",
-        "texto": "Em problemas do dia a dia, palavras como juntar, acrescentar e total indicam adição. Já diferença, quanto falta, troco e retirar indicam subtração."
+        "texto": "Em problemas do dia a dia, palavras como juntar, acrescentar e total indicam adição. Já diferença, quanto falta, troco e retirar indicam subtração.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "O problema diz",
+              "A conta é"
+            ],
+            "linhas": [
+              [
+                "juntar, total",
+                "adição (+)"
+              ],
+              [
+                "acrescentar",
+                "adição (+)"
+              ],
+              [
+                "quanto falta",
+                "subtração (−)"
+              ],
+              [
+                "troco, diferença",
+                "subtração (−)"
+              ]
+            ]
+          },
+          "descricao": "Tabela: juntar, acrescentar e total indicam adição; diferença, quanto falta e troco indicam subtração."
+        }
       },
       {
         "tipo": "exemplo",
@@ -62,11 +113,48 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "A multiplicação é uma soma de parcelas iguais. Ao armar a conta com dois algarismos no multiplicador, desloque a segunda linha uma casa para a esquerda (ou coloque um zero na unidade), pois multiplicamos por dezenas."
+        "texto": "A multiplicação é uma soma de parcelas iguais. Ao armar a conta com dois algarismos no multiplicador, desloque a segunda linha uma casa para a esquerda (ou coloque um zero na unidade), pois multiplicamos por dezenas.",
+        "figura": {
+          "molde": "retangulo",
+          "dados": {
+            "base": 6,
+            "altura": 3,
+            "malha": true
+          },
+          "descricao": "3 filas com 6 quadradinhos cada: 6 + 6 + 6 é o mesmo que 3 × 6, que dá 18."
+        }
       },
       {
         "tipo": "texto",
-        "texto": "A divisão reparte uma quantidade em partes iguais. O dividendo é igual ao divisor vezes o quociente mais o resto. Atenção: o resto sempre precisa ser menor que o divisor!"
+        "texto": "A divisão reparte uma quantidade em partes iguais. O dividendo é igual ao divisor vezes o quociente mais o resto. Atenção: o resto sempre precisa ser menor que o divisor!",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Parte da conta 17 ÷ 5",
+              "Valor"
+            ],
+            "linhas": [
+              [
+                "Dividendo",
+                "17"
+              ],
+              [
+                "Divisor",
+                "5"
+              ],
+              [
+                "Quociente",
+                "3"
+              ],
+              [
+                "Resto",
+                "2"
+              ]
+            ]
+          },
+          "descricao": "Na conta 17 dividido por 5, o dividendo é 17, o divisor é 5, o quociente é 3 e o resto é 2. Confere: 5 vezes 3 mais 2 é 17."
+        }
       },
       {
         "tipo": "texto",
@@ -119,11 +207,58 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Os números inteiros incluem os positivos (+), os negativos (−) e o zero. Na reta numérica, os negativos ficam à esquerda do zero e representam dívidas, temperaturas abaixo de zero ou profundidade."
+        "texto": "Os números inteiros incluem os positivos (+), os negativos (−) e o zero. Na reta numérica, os negativos ficam à esquerda do zero e representam dívidas, temperaturas abaixo de zero ou profundidade.",
+        "figura": {
+          "molde": "reta_numerica",
+          "dados": {
+            "inicio": -5,
+            "fim": 5,
+            "passo": 1,
+            "pontos": [
+              {
+                "valor": -3,
+                "rotulo": "A"
+              },
+              {
+                "valor": 4,
+                "rotulo": "B"
+              }
+            ]
+          },
+          "descricao": "Reta numérica de −5 a 5. O ponto A está no −3, à esquerda do zero, e o ponto B está no 4, à direita do zero."
+        }
       },
       {
         "tipo": "texto",
-        "texto": "Na adição de inteiros: se os sinais são iguais, somamos os valores e mantemos o sinal. Se os sinais são diferentes, subtraímos o menor valor do maior e ficamos com o sinal do número de maior valor absoluto."
+        "texto": "Na adição de inteiros: se os sinais são iguais, somamos os valores e mantemos o sinal. Se os sinais são diferentes, subtraímos o menor valor do maior e ficamos com o sinal do número de maior valor absoluto.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Conta",
+              "Sinais",
+              "Resultado"
+            ],
+            "linhas": [
+              [
+                "(−4) + (−3)",
+                "iguais",
+                "−7"
+              ],
+              [
+                "(−9) + 4",
+                "diferentes",
+                "−5"
+              ],
+              [
+                "(−2) + 6",
+                "diferentes",
+                "+4"
+              ]
+            ]
+          },
+          "descricao": "Exemplos de adição: menos 4 com menos 3 dá menos 7; menos 9 com 4 dá menos 5; menos 2 com 6 dá mais 4."
+        }
       },
       {
         "tipo": "texto",
@@ -173,7 +308,35 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Na multiplicação e na divisão de números inteiros, a regra de sinais é bem direta: sinais iguais dão resultado positivo (+), e sinais diferentes dão resultado negativo (−)."
+        "texto": "Na multiplicação e na divisão de números inteiros, a regra de sinais é bem direta: sinais iguais dão resultado positivo (+), e sinais diferentes dão resultado negativo (−).",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Sinais",
+              "Resultado"
+            ],
+            "linhas": [
+              [
+                "(+) e (+)",
+                "+"
+              ],
+              [
+                "(−) e (−)",
+                "+"
+              ],
+              [
+                "(+) e (−)",
+                "−"
+              ],
+              [
+                "(−) e (+)",
+                "−"
+              ]
+            ]
+          },
+          "descricao": "Regra de sinais da multiplicação e da divisão: sinais iguais dão mais; sinais diferentes dão menos."
+        }
       },
       {
         "tipo": "texto",
@@ -231,11 +394,49 @@
       },
       {
         "tipo": "texto",
-        "texto": "Primeiro resolvemos o que está dentro dos parênteses ( ), depois colchetes [ ] e chaves { }. Dentro de cada sinal de associação, fazemos primeiro multiplicações e divisões (na ordem em que aparecem) e por último adições e subtrações."
+        "texto": "Primeiro resolvemos o que está dentro dos parênteses ( ), depois colchetes [ ] e chaves { }. Dentro de cada sinal de associação, fazemos primeiro multiplicações e divisões (na ordem em que aparecem) e por último adições e subtrações.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Ordem",
+              "O que resolver"
+            ],
+            "linhas": [
+              [
+                "1º",
+                "parênteses, colchetes e chaves"
+              ],
+              [
+                "2º",
+                "multiplicação e divisão"
+              ],
+              [
+                "3º",
+                "adição e subtração"
+              ]
+            ]
+          },
+          "descricao": "Ordem das operações: primeiro parênteses, colchetes e chaves; depois multiplicação e divisão; por último adição e subtração."
+        }
       },
       {
         "tipo": "texto",
-        "texto": "Um erro muito comum é somar antes de multiplicar: em 2 + 3 × 4, primeiro calculamos 3 × 4 = 12 e só depois somamos 2, chegando a 14."
+        "texto": "Um erro muito comum é somar antes de multiplicar: em 2 + 3 × 4, primeiro calculamos 3 × 4 = 12 e só depois somamos 2, chegando a 14.",
+        "figura": {
+          "molde": "resolucao",
+          "dados": {
+            "linhas": [
+              "2 + 3 × 4 = 2 + 12",
+              "2 + 12 = 14"
+            ],
+            "notas": [
+              null,
+              "a multiplicação veio antes"
+            ]
+          },
+          "descricao": "Resolução: 2 mais 3 vezes 4 é igual a 2 mais 12, que é igual a 14. A multiplicação veio antes."
+        }
       },
       {
         "tipo": "exemplo",
@@ -284,11 +485,42 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Quando duas frações têm o mesmo denominador, somar ou subtrair é simples: mantemos o denominador e operamos apenas os numeradores."
+        "texto": "Quando duas frações têm o mesmo denominador, somar ou subtrair é simples: mantemos o denominador e operamos apenas os numeradores.",
+        "figura": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 7,
+            "pintadas": 5
+          },
+          "descricao": "Barra dividida em 7 partes iguais, com 5 pintadas: 2 sétimos mais 3 sétimos são 5 sétimos."
+        }
       },
       {
         "tipo": "texto",
-        "texto": "Quando os denominadores são diferentes, NÃO podemos somar cima com cima e baixo com baixo. Primeiro precisamos encontrar frações equivalentes com o mesmo denominador (usando o MMC ou multiplicando os denominadores)."
+        "texto": "Quando os denominadores são diferentes, NÃO podemos somar cima com cima e baixo com baixo. Primeiro precisamos encontrar frações equivalentes com o mesmo denominador (usando o MMC ou multiplicando os denominadores).",
+        "figura": {
+          "molde": "lado_a_lado",
+          "dados": {
+            "esquerda": {
+              "molde": "fracao_barra",
+              "dados": {
+                "partes": 2,
+                "pintadas": 1
+              }
+            },
+            "direita": {
+              "molde": "fracao_barra",
+              "dados": {
+                "partes": 6,
+                "pintadas": 3
+              }
+            },
+            "rotuloEsquerda": "1/2",
+            "rotuloDireita": "3/6",
+            "empilhado": true
+          },
+          "descricao": "Duas barras do mesmo tamanho: uma com 1 de 2 partes pintada, outra com 3 de 6 partes pintadas. A parte pintada é igual."
+        }
       },
       {
         "tipo": "texto",
@@ -343,7 +575,15 @@
       },
       {
         "tipo": "texto",
-        "texto": "Para calcular uma fração de uma quantidade (como <span class=\"frac\"><span>2</span><span>5</span></span> de 30), basta multiplicar a fração pelo número: dividimos pelo de baixo e multiplicamos pelo de cima."
+        "texto": "Para calcular uma fração de uma quantidade (como <span class=\"frac\"><span>2</span><span>5</span></span> de 30), basta multiplicar a fração pelo número: dividimos pelo de baixo e multiplicamos pelo de cima.",
+        "figura": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 5,
+            "pintadas": 2
+          },
+          "descricao": "Barra que representa 30, dividida em 5 partes iguais de 6. Estão pintadas 2 partes: 2 quintos de 30 são 12."
+        }
       },
       {
         "tipo": "texto",
@@ -393,7 +633,36 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Na adição e na subtração de números decimais, a regra de ouro é alinhar vírgula embaixo de vírgula. Se faltar alguma casa decimal, completamos com zeros à direita."
+        "texto": "Na adição e na subtração de números decimais, a regra de ouro é alinhar vírgula embaixo de vírgula. Se faltar alguma casa decimal, completamos com zeros à direita.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Dez.",
+              "Unid.",
+              ",",
+              "Déc.",
+              "Cent."
+            ],
+            "linhas": [
+              [
+                "1",
+                "2",
+                ",",
+                "5",
+                "0"
+              ],
+              [
+                "",
+                "4",
+                ",",
+                "7",
+                "5"
+              ]
+            ]
+          },
+          "descricao": "Os números 12,50 e 4,75 um embaixo do outro, com vírgula embaixo de vírgula. O zero completa a casa dos centésimos."
+        }
       },
       {
         "tipo": "texto",
@@ -401,7 +670,31 @@
       },
       {
         "tipo": "texto",
-        "texto": "Para multiplicar por 10, 100 ou 1.000, deslocamos a vírgula para a direita 1, 2 ou 3 casas. Para dividir por 10, 100 ou 1.000, deslocamos a vírgula para a esquerda."
+        "texto": "Para multiplicar por 10, 100 ou 1.000, deslocamos a vírgula para a direita 1, 2 ou 3 casas. Para dividir por 10, 100 ou 1.000, deslocamos a vírgula para a esquerda.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Conta",
+              "Resultado"
+            ],
+            "linhas": [
+              [
+                "3,45 × 10",
+                "34,5"
+              ],
+              [
+                "3,45 × 100",
+                "345"
+              ],
+              [
+                "3,45 ÷ 10",
+                "0,345"
+              ]
+            ]
+          },
+          "descricao": "Exemplos: 3,45 vezes 10 dá 34,5; 3,45 vezes 100 dá 345; 3,45 dividido por 10 dá 0,345."
+        }
       },
       {
         "tipo": "exemplo",

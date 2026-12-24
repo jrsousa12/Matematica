@@ -36,8 +36,10 @@ test('Arquipélago: a ilha brilhando tem palmeira e a dominada tem bandeira', ()
 });
 
 test('carta com imagem do professor: usa a imagem, com o endereço protegido', () => {
-  const html = desenhoCarta({ imagem: 'a"b.png', emblema: 'x' }, true, 40);
+  const html = desenhoCarta({ imagem: 'a"b.png' }, true, 40);
   assert.match(html, /<img src="a&quot;b\.png"/);
   assert.match(html, /width="40"/);
-  assert.doesNotMatch(desenhoCarta({ imagem: 'a.png' }, false), /<img/, 'bloqueada não mostra a imagem');
+  const presa = desenhoCarta({ imagem: 'a.png' }, false);
+  assert.doesNotMatch(presa, /<img/, 'bloqueada não mostra a imagem');
+  assert.match(presa, />\?<\/text>/, 'e mostra a interrogação');
 });

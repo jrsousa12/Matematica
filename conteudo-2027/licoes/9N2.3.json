@@ -7,11 +7,75 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Porcentagem significa uma razão por 100. O símbolo % indica quantas partes estamos tomando de cada 100: por exemplo, 25% = <span class=\"frac\"><span>25</span><span>100</span></span> = 0,25."
+        "texto": "Porcentagem significa uma razão por 100. O símbolo % indica quantas partes estamos tomando de cada 100: por exemplo, 25% = <span class=\"frac\"><span>25</span><span>100</span></span> = 0,25.",
+        "figura": {
+          "molde": "malha_quadriculada",
+          "dados": {
+            "colunas": 10,
+            "linhas": 10,
+            "figuras": [
+              {
+                "pontos": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    5,
+                    0
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    0,
+                    5
+                  ]
+                ],
+                "rotulo": "25%"
+              }
+            ]
+          },
+          "descricao": "Quadrado com 100 quadradinhos, dos quais 25 estão pintados: 25 de cada 100 é 25%."
+        }
       },
       {
         "tipo": "texto",
-        "texto": "Algumas porcentagens são muito rápidas de calcular de cabeça: 50% é a metade (dividir por 2), 25% é um quarto (dividir por 4), 10% é a décima parte (dividir por 10) e 1% é dividir por 100."
+        "texto": "Algumas porcentagens são muito rápidas de calcular de cabeça: 50% é a metade (dividir por 2), 25% é um quarto (dividir por 4), 10% é a décima parte (dividir por 10) e 1% é dividir por 100.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Porcentagem",
+              "Como fazer",
+              "De 200"
+            ],
+            "linhas": [
+              [
+                "50%",
+                "dividir por 2",
+                "100"
+              ],
+              [
+                "25%",
+                "dividir por 4",
+                "50"
+              ],
+              [
+                "10%",
+                "dividir por 10",
+                "20"
+              ],
+              [
+                "1%",
+                "dividir por 100",
+                "2"
+              ]
+            ]
+          },
+          "descricao": "Porcentagens de 200: 50% é 100, 25% é 50, 10% é 20 e 1% é 2."
+        }
       },
       {
         "tipo": "texto",
@@ -64,7 +128,36 @@
       },
       {
         "tipo": "ideia",
-        "texto": "Montante é o capital somado aos juros: M = C + J. No juro simples, a taxa incide sempre sobre o capital inicial, então os juros de cada mês são iguais."
+        "texto": "Montante é o capital somado aos juros: M = C + J. No juro simples, a taxa incide sempre sobre o capital inicial, então os juros de cada mês são iguais.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Mês",
+              "Juros do mês",
+              "Montante"
+            ],
+            "linhas": [
+              [
+                "1",
+                "R$ 20",
+                "R$ 1.020"
+              ],
+              [
+                "2",
+                "R$ 20",
+                "R$ 1.040"
+              ],
+              [
+                "3",
+                "R$ 20",
+                "R$ 1.060"
+              ]
+            ],
+            "titulo": "R$ 1.000 a 2% ao mês"
+          },
+          "descricao": "Mil reais a 2% ao mês, juros simples: 20 reais de juros em cada mês. Os montantes são 1.020, 1.040 e 1.060 reais."
+        }
       },
       {
         "tipo": "exemplo",

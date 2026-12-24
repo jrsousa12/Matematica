@@ -100,7 +100,7 @@ ok((await P.ler('config', 'jogos')).value.partidas.teste === 4, 'sair pelo X nã
 
 // Decida rápido (F8.3): sem habilidade liberada, avisa; liberando as três, joga uma partida de 10
 await page.click('a[data-jogo=decida]');
-await page.waitForSelector('text=ainda não há nada liberado');
+await page.waitForSelector('text=Este jogo abre em breve');
 ok(true, 'Decida rápido sem habilidade liberada avisa em vez de abrir vazio');
 await page.evaluate(async () => {
   const { salvarCalendario } = await import('./js/db/hab-repo.js');
@@ -135,7 +135,7 @@ await page.evaluate(async () => {
   await salvarCalendario({ versao: 'teste', habilidades: [] });
 });
 await page.click('a[data-jogo=memoria]');
-await page.waitForSelector('text=ainda não há nada liberado');
+await page.waitForSelector('text=Este jogo abre em breve');
 ok(true, 'Jogo da memória sem habilidade liberada avisa em vez de abrir vazio');
 await page.evaluate(async () => {
   const { salvarCalendario } = await import('./js/db/hab-repo.js');
@@ -179,7 +179,7 @@ await page.evaluate(async () => {
   await salvarCalendario({ versao: 'teste', habilidades: [] });
 });
 await page.click('a[data-jogo=mitos]');
-await page.waitForSelector('text=ainda não há nada liberado');
+await page.waitForSelector('text=Este jogo abre em breve');
 ok(true, 'Mito ou verdade sem habilidade liberada avisa em vez de abrir vazio');
 await page.evaluate(async () => {
   const { salvarCalendario } = await import('./js/db/hab-repo.js');
@@ -209,7 +209,7 @@ await page.evaluate(async () => {
   await salvarCalendario({ versao: 'teste', habilidades: [] });
 });
 await page.click('a[data-jogo=classifique]');
-await page.waitForSelector('text=ainda não há nada liberado');
+await page.waitForSelector('text=Este jogo abre em breve');
 ok(true, 'Classifique sem habilidade liberada avisa em vez de abrir vazio');
 await page.evaluate(async () => {
   const { salvarCalendario } = await import('./js/db/hab-repo.js');

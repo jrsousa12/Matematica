@@ -19,6 +19,7 @@ await page.waitForSelector('.album-grade');
 ok(/1 de \d+ coladas/.test(await texto('.card')), 'álbum: o resumo conta 1 figurinha colada');
 ok(await page.locator('.figurinha--colada').count() === 1, 'álbum: só a figurinha da habilidade dominada está colada');
 ok(await page.locator('[data-bimestre="1"] .figurinha').count() > 1, 'álbum: o 1º bimestre mostra as figurinhas que faltam');
+ok(await page.locator('.figurinha--colada img').evaluate(async (i) => { await i.decode(); return i.naturalWidth > 0 && i.src.endsWith('/9N1.5.svg'); }), 'álbum: a figurinha usa o desenho da própria habilidade');
 await page.click('.figurinha--colada');
 await page.waitForSelector('.modal');
 ok(/Colada no álbum \(medalha de ouro\)/.test(await texto('.modal')), 'álbum: o detalhe diz que está colada e com a medalha');

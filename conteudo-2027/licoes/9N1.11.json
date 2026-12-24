@@ -1,218 +1,252 @@
 [
- {
-  "id": "9N1.11_l01",
-  "habilidade": "9N1.11",
-  "titulo": "Múltiplos, divisores e primos",
-  "telas": [
-   {
-    "tipo": "ideia",
-    "texto": "Como 12 ÷ 3 = 4 e não sobra resto, dizemos que 3 é divisor de 12. Também dizemos que 3 é fator de 12 e que 12 é múltiplo de 3."
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 1: achar divisores",
-    "enunciado": "Quais são os divisores de 18?",
-    "passos": [
-     "Procure os pares de números que, multiplicados, dão 18.",
-     "1 × 18, 2 × [[9]] e 3 × [[6]].",
-     "Resposta: 1, 2, 3, 6, 9 e 18."
-    ]
-   },
-   {
-    "tipo": "ideia",
-    "texto": "Número primo tem só dois divisores: 1 e ele mesmo. Número composto tem mais de dois. O número 1 não é primo nem composto."
-   },
-   {
-    "tipo": "ideia",
-    "texto": "Atalhos: número par divide por 2. Se termina em 0 ou 5, divide por 5. Se a soma dos algarismos é múltipla de 3, divide por 3."
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 2: testar se é primo",
-    "enunciado": "O número 29 é primo ou composto?",
-    "passos": [
-     "Não é par, então não divide por 2.",
-     "A soma 2 + 9 = [[11]] não é múltipla de 3. E não termina em 0 nem em 5.",
-     "Não precisa testar mais, pois 7 × 7 = [[49]] já passa de 29.",
-     "Resposta: 29 é primo."
-    ]
-   },
-   {
-    "tipo": "atencao",
-    "erro": "Achar que todo número ímpar é primo.",
-    "certo": "Vários ímpares são compostos. O 15 é 3 × 5 e o 49 é 7 × 7."
-   },
-   {
-    "tipo": "guiado",
-    "questao": {
-     "tipo": "multipla_escolha",
-     "enunciado": "Qual destes números é primo?",
-     "alternativas": [
-      "21",
-      "27",
-      "33",
-      "23"
-     ],
-     "correta": "D",
-     "explicacao_acerto": "Isso! O 23 só divide por 1 e por 23.",
-     "explicacao_erro": "O 23 é o único que só divide por 1 e por ele mesmo.",
-     "explicacao_alternativas": {
-      "A": "21 = 3 × 7, então é composto.",
-      "B": "27 = 3 × 9, então é composto.",
-      "C": "33 = 3 × 11, então é composto."
-     }
-    },
-    "dica": "Some os algarismos de cada número e veja quais dividem por 3."
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 3: problema (SAEB)",
-    "enunciado": "Uma professora quer organizar 24 alunos em filas iguais, com mais de 1 fila e mais de 1 aluno por fila. Quantas opções de número de filas existem?",
-    "passos": [
-     "O número de filas precisa ser divisor de 24.",
-     "Divisores de 24: 1, 2, 3, 4, 6, 8, 12 e 24.",
-     "Tire o 1 (uma fila só) e o 24 (um aluno por fila).",
-     "Resposta: [[6]] opções (2, 3, 4, 6, 8 e 12)."
-    ]
-   }
-  ],
-  "ficha": {
-   "topicos": [
-    "Divisor (ou fator): divide sem deixar resto.",
-    "Múltiplo: resultado da tabuada do número.",
-    "Primo: só dois divisores. Composto: mais de dois.",
-    "Atalhos para 2, 3 e 5 ajudam a testar rápido."
-   ],
-   "exemplo": {
-    "enunciado": "O 29 é primo?",
-    "resposta": "Sim: só divide por 1 e por 29."
-   },
-   "cuidado": "O 1 não é primo, e o 2 é o único primo par."
-  },
-  "leia_mais": [
-   "Para saber se um número é primo, basta testar os primos cujo quadrado não passa dele. Para 97, teste 2, 3, 5 e 7, porque 11 × 11 = 121 já passa de 97. Nenhum divide, então 97 é primo.",
-   "Os primos não acabam nunca. Os dez primeiros são 2, 3, 5, 7, 11, 13, 17, 19, 23 e 29."
-  ]
- },
- {
-  "id": "9N1.11_l02",
-  "habilidade": "9N1.11",
-  "titulo": "Decomposição em fatores primos",
-  "telas": [
-   {
-    "tipo": "ideia",
-    "texto": "Todo número composto pode ser escrito como multiplicação de primos. Para achar, divida por primos, um de cada vez, até chegar em 1.",
-    "figura": {
-     "molde": "tabela",
-     "dados": {
-      "titulo": "Decomposição do 60",
-      "cabecalho": [
-       "Número",
-       "Fator primo"
-      ],
-      "linhas": [
-       [
-        "60",
-        "2"
-       ],
-       [
-        "30",
-        "2"
-       ],
-       [
-        "15",
-        "3"
-       ],
-       [
-        "5",
-        "5"
-       ],
-       [
-        "1",
-        ""
-       ]
-      ]
-     },
-     "descricao": "Tabela: 60 dividido por 2 dá 30; 30 por 2 dá 15; 15 por 3 dá 5; 5 por 5 dá 1."
-    }
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 1: decompor o 60",
-    "enunciado": "Escreva 60 em fatores primos.",
-    "passos": [
-     "60 ÷ 2 = [[30]] e 30 ÷ 2 = [[15]].",
-     "15 ÷ 3 = [[5]] e 5 ÷ 5 = [[1]].",
-     "Resposta: 60 = 2² × 3 × 5."
-    ]
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 2: decompor o 72",
-    "enunciado": "Escreva 72 em fatores primos.",
-    "passos": [
-     "72 ÷ 2 = 36, 36 ÷ 2 = 18 e 18 ÷ 2 = [[9]].",
-     "9 ÷ 3 = 3 e 3 ÷ 3 = [[1]].",
-     "Resposta: 72 = 2³ × 3²."
-    ]
-   },
-   {
-    "tipo": "ideia",
-    "texto": "A decomposição mostra os divisores. Como 60 = 2 × 2 × 3 × 5, ele divide por 6, porque tem um 2 e um 3 entre os fatores."
-   },
-   {
-    "tipo": "atencao",
-    "erro": "Escrever 40 = 4 × 10 e parar.",
-    "certo": "Os fatores precisam ser todos primos. Continue: 4 = 2 × 2 e 10 = 2 × 5. Então 40 = 2³ × 5."
-   },
-   {
-    "tipo": "guiado",
-    "questao": {
-     "tipo": "numerica",
-     "enunciado": "Qual número é igual a 2² × 3 × 7?",
-     "resposta": "84",
-     "explicacao_acerto": "Isso! 4 × 3 × 7 = 84.",
-     "explicacao_erro": "O 2² é 2 × 2 = 4. Depois faça 4 × 3 × 7 = 84.",
-     "erros_previstos": [
+  {
+    "id": "9N1.11_l01",
+    "habilidade": "9N1.11",
+    "titulo": "Múltiplos, divisores e primos",
+    "telas": [
       {
-       "resposta": "42",
-       "motivo": "Você usou o 2 uma vez só. 2² é 2 × 2."
+        "tipo": "ideia",
+        "texto": "Como 12 ÷ 3 = 4 e não sobra resto, dizemos que 3 é divisor de 12. Também dizemos que 3 é fator de 12 e que 12 é múltiplo de 3.",
+        "figura": {
+          "molde": "retangulo",
+          "dados": {
+            "base": 4,
+            "altura": 3,
+            "malha": true
+          },
+          "descricao": "12 quadradinhos arrumados em 3 filas de 4: o 3 e o 4 são divisores de 12."
+        }
       },
       {
-       "resposta": "14",
-       "motivo": "Os fatores são multiplicados, não somados."
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1: achar divisores",
+        "enunciado": "Quais são os divisores de 18?",
+        "passos": [
+          "Procure os pares de números que, multiplicados, dão 18.",
+          "1 × 18, 2 × [[9]] e 3 × [[6]].",
+          "Resposta: 1, 2, 3, 6, 9 e 18."
+        ]
+      },
+      {
+        "tipo": "ideia",
+        "texto": "Número primo tem só dois divisores: 1 e ele mesmo. Número composto tem mais de dois. O número 1 não é primo nem composto.",
+        "figura": {
+          "molde": "lado_a_lado",
+          "dados": {
+            "esquerda": {
+              "molde": "retangulo",
+              "dados": {
+                "base": 7,
+                "altura": 1,
+                "malha": true
+              }
+            },
+            "direita": {
+              "molde": "retangulo",
+              "dados": {
+                "base": 3,
+                "altura": 2,
+                "malha": true
+              }
+            },
+            "rotuloEsquerda": "7: só 1 × 7",
+            "rotuloDireita": "6: também 2 × 3",
+            "empilhado": true
+          },
+          "descricao": "À esquerda, 7 quadradinhos numa fila só: 7 é primo. À direita, 6 quadradinhos em 2 filas de 3: 6 é composto."
+        }
+      },
+      {
+        "tipo": "ideia",
+        "texto": "Atalhos: número par divide por 2. Se termina em 0 ou 5, divide por 5. Se a soma dos algarismos é múltipla de 3, divide por 3."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2: testar se é primo",
+        "enunciado": "O número 29 é primo ou composto?",
+        "passos": [
+          "Não é par, então não divide por 2.",
+          "A soma 2 + 9 = [[11]] não é múltipla de 3. E não termina em 0 nem em 5.",
+          "Não precisa testar mais, pois 7 × 7 = [[49]] já passa de 29.",
+          "Resposta: 29 é primo."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que todo número ímpar é primo.",
+        "certo": "Vários ímpares são compostos. O 15 é 3 × 5 e o 49 é 7 × 7."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual destes números é primo?",
+          "alternativas": [
+            "21",
+            "27",
+            "33",
+            "23"
+          ],
+          "correta": "D",
+          "explicacao_acerto": "Isso! O 23 só divide por 1 e por 23.",
+          "explicacao_erro": "O 23 é o único que só divide por 1 e por ele mesmo.",
+          "explicacao_alternativas": {
+            "A": "21 = 3 × 7, então é composto.",
+            "B": "27 = 3 × 9, então é composto.",
+            "C": "33 = 3 × 11, então é composto."
+          }
+        },
+        "dica": "Some os algarismos de cada número e veja quais dividem por 3."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 3: problema (SAEB)",
+        "enunciado": "Uma professora quer organizar 24 alunos em filas iguais, com mais de 1 fila e mais de 1 aluno por fila. Quantas opções de número de filas existem?",
+        "passos": [
+          "O número de filas precisa ser divisor de 24.",
+          "Divisores de 24: 1, 2, 3, 4, 6, 8, 12 e 24.",
+          "Tire o 1 (uma fila só) e o 24 (um aluno por fila).",
+          "Resposta: [[6]] opções (2, 3, 4, 6, 8 e 12)."
+        ]
       }
-     ]
+    ],
+    "ficha": {
+      "topicos": [
+        "Divisor (ou fator): divide sem deixar resto.",
+        "Múltiplo: resultado da tabuada do número.",
+        "Primo: só dois divisores. Composto: mais de dois.",
+        "Atalhos para 2, 3 e 5 ajudam a testar rápido."
+      ],
+      "exemplo": {
+        "enunciado": "O 29 é primo?",
+        "resposta": "Sim: só divide por 1 e por 29."
+      },
+      "cuidado": "O 1 não é primo, e o 2 é o único primo par."
     },
-    "dica": "Comece calculando o 2²."
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 3: problema (SAEB)",
-    "enunciado": "Há 90 alunos, e 90 = 2 × 3² × 5. Dá para formar grupos de 6? E grupos de 4, sem sobrar ninguém?",
-    "passos": [
-     "6 = 2 × 3. O 90 tem um 2 e um 3, então dá: 90 ÷ 6 = [[15]] grupos.",
-     "4 = 2 × 2. O 90 tem só [[um]] fator 2.",
-     "Resposta: grupos de 6, sim; grupos de 4, não."
+    "leia_mais": [
+      "Para saber se um número é primo, basta testar os primos cujo quadrado não passa dele. Para 97, teste 2, 3, 5 e 7, porque 11 × 11 = 121 já passa de 97. Nenhum divide, então 97 é primo.",
+      "Os primos não acabam nunca. Os dez primeiros são 2, 3, 5, 7, 11, 13, 17, 19, 23 e 29."
     ]
-   }
-  ],
-  "ficha": {
-   "topicos": [
-    "Divida por primos até chegar em 1.",
-    "Use só primos: 2, 3, 5, 7, 11...",
-    "Fatores repetidos viram potência: 2 × 2 × 2 = 2³.",
-    "Um número divide o outro se todos os seus fatores estão lá."
-   ],
-   "exemplo": {
-    "enunciado": "72 em fatores primos",
-    "resposta": "2³ × 3²"
-   },
-   "cuidado": "Não pare em um fator composto, como 4, 6 ou 9."
   },
-  "leia_mais": [
-   "A decomposição de um número é única. Não importa por onde você começa: o 60 sempre terá dois fatores 2, um 3 e um 5.",
-   "Dá para contar os divisores pelos expoentes. Some 1 a cada um e multiplique. Em 200 = 2³ × 5², são (3 + 1) × (2 + 1) = 12 divisores."
-  ]
- }
+  {
+    "id": "9N1.11_l02",
+    "habilidade": "9N1.11",
+    "titulo": "Decomposição em fatores primos",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Todo número composto pode ser escrito como multiplicação de primos. Para achar, divida por primos, um de cada vez, até chegar em 1.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Decomposição do 60",
+            "cabecalho": [
+              "Número",
+              "Fator primo"
+            ],
+            "linhas": [
+              [
+                "60",
+                "2"
+              ],
+              [
+                "30",
+                "2"
+              ],
+              [
+                "15",
+                "3"
+              ],
+              [
+                "5",
+                "5"
+              ],
+              [
+                "1",
+                ""
+              ]
+            ]
+          },
+          "descricao": "Tabela: 60 dividido por 2 dá 30; 30 por 2 dá 15; 15 por 3 dá 5; 5 por 5 dá 1."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1: decompor o 60",
+        "enunciado": "Escreva 60 em fatores primos.",
+        "passos": [
+          "60 ÷ 2 = [[30]] e 30 ÷ 2 = [[15]].",
+          "15 ÷ 3 = [[5]] e 5 ÷ 5 = [[1]].",
+          "Resposta: 60 = 2² × 3 × 5."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2: decompor o 72",
+        "enunciado": "Escreva 72 em fatores primos.",
+        "passos": [
+          "72 ÷ 2 = 36, 36 ÷ 2 = 18 e 18 ÷ 2 = [[9]].",
+          "9 ÷ 3 = 3 e 3 ÷ 3 = [[1]].",
+          "Resposta: 72 = 2³ × 3²."
+        ]
+      },
+      {
+        "tipo": "ideia",
+        "texto": "A decomposição mostra os divisores. Como 60 = 2 × 2 × 3 × 5, ele divide por 6, porque tem um 2 e um 3 entre os fatores."
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Escrever 40 = 4 × 10 e parar.",
+        "certo": "Os fatores precisam ser todos primos. Continue: 4 = 2 × 2 e 10 = 2 × 5. Então 40 = 2³ × 5."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "numerica",
+          "enunciado": "Qual número é igual a 2² × 3 × 7?",
+          "resposta": "84",
+          "explicacao_acerto": "Isso! 4 × 3 × 7 = 84.",
+          "explicacao_erro": "O 2² é 2 × 2 = 4. Depois faça 4 × 3 × 7 = 84.",
+          "erros_previstos": [
+            {
+              "resposta": "42",
+              "motivo": "Você usou o 2 uma vez só. 2² é 2 × 2."
+            },
+            {
+              "resposta": "14",
+              "motivo": "Os fatores são multiplicados, não somados."
+            }
+          ]
+        },
+        "dica": "Comece calculando o 2²."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 3: problema (SAEB)",
+        "enunciado": "Há 90 alunos, e 90 = 2 × 3² × 5. Dá para formar grupos de 6? E grupos de 4, sem sobrar ninguém?",
+        "passos": [
+          "6 = 2 × 3. O 90 tem um 2 e um 3, então dá: 90 ÷ 6 = [[15]] grupos.",
+          "4 = 2 × 2. O 90 tem só [[um]] fator 2.",
+          "Resposta: grupos de 6, sim; grupos de 4, não."
+        ]
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Divida por primos até chegar em 1.",
+        "Use só primos: 2, 3, 5, 7, 11...",
+        "Fatores repetidos viram potência: 2 × 2 × 2 = 2³.",
+        "Um número divide o outro se todos os seus fatores estão lá."
+      ],
+      "exemplo": {
+        "enunciado": "72 em fatores primos",
+        "resposta": "2³ × 3²"
+      },
+      "cuidado": "Não pare em um fator composto, como 4, 6 ou 9."
+    },
+    "leia_mais": [
+      "A decomposição de um número é única. Não importa por onde você começa: o 60 sempre terá dois fatores 2, um 3 e um 5.",
+      "Dá para contar os divisores pelos expoentes. Some 1 a cada um e multiplique. Em 200 = 2³ × 5², são (3 + 1) × (2 + 1) = 12 divisores."
+    ]
+  }
 ]

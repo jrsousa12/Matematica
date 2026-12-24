@@ -33,22 +33,23 @@
   opacity: 0.55;
 }
 
-.figurinha__svg { width: 46px; height: 46px; }
+.figurinha__svg { width: 76px; height: 76px; }
+.figurinha--falta img.figurinha__svg { filter: grayscale(1) contrast(0.7); }
 .figurinha__num { font-size: 0.72rem; font-weight: 700; color: var(--texto-suave); }
 .figurinha__cod { font-size: 0.72rem; font-weight: 700; color: var(--texto); }
 
 .figurinha-modal {
   display: grid;
   place-items: center;
-  width: 96px;
-  height: 96px;
+  width: 168px;
+  height: 168px;
   margin: 0 auto;
   border-radius: 20px;
   border: 2px solid var(--bim, var(--cor-primaria));
   color: var(--bim, var(--cor-primaria));
   background: var(--cor-superficie);
 }
-.figurinha-modal .figurinha__svg { width: 68px; height: 68px; }
+.figurinha-modal .figurinha__svg { width: 144px; height: 144px; }
 
 .trofeus-grade {
   display: grid;
@@ -84,6 +85,6 @@
 
 /* Cartas colecionáveis (F7.6): desenho grande ao abrir e aviso de carta nova no resultado */
 .carta__desenho { display: flex; justify-content: center; color: var(--cor-primaria); }
-.carta__imagem { border-radius: var(--raio-sm); object-fit: cover; }
+.carta__imagem { border-radius: var(--raio-sm); object-fit: cover; max-width: 100%; }
 .carta-nova { width: 100%; font: inherit; color: inherit; cursor: pointer; }
 .carta-nova__desenhos { display: flex; justify-content: center; gap: var(--esp-3); color: var(--cor-primaria); }

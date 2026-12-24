@@ -42,7 +42,7 @@ export async function render(container) {
           <span class="pequeno suave">${pct}%</span>
         </div>
         <div class="barra-progresso" aria-hidden="true"><span style="width:${pct}%"></span></div>
-        <p class="pequeno suave">Cada habilidade dominada cola uma figurinha geométrica nova no seu álbum.</p>
+        <p class="pequeno suave">Cada habilidade dominada cola uma figurinha nova no seu álbum.</p>
       </section>
       ${res.porBimestre.map((b) => `
         <section class="pilha-sm" data-bimestre="${b.bimestre}">

@@ -37,6 +37,7 @@ await page.waitForSelector('.figurinha--colada'); // espera a tela desenhar, nã
 const doBau = (await P.ler('config', 'cartas_bau'))?.value ?? [];
 const ganhas = new Set(['c01', ...doBau]).size;
 ok((await page.locator('.figurinha--colada').count()) === ganhas, `carta da meta ganha (${ganhas - 1} do baú)`);
+ok(await page.locator('[data-c=c01] img').evaluate(async (i) => { await i.decode(); return i.naturalWidth > 0; }), 'a carta ganha mostra a ilustração');
 ok((await page.textContent('[data-c=c01]')).includes('Pitágoras'), 'a carta ganha mostra o nome');
 
 // nova missão sem cruzar meta: sem aviso
