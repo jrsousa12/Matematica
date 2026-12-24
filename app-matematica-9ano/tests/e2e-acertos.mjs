@@ -2,7 +2,7 @@
 // nomes curtos na trilha e laboratórios sem código interno.
 import { chromium, novaPessoa, conferidor } from './auxiliar-e2e.mjs';
 
-const { ok, fim } = conferidor();
+const { ok, estado } = conferidor();
 const b = await chromium.launch();
 const P = await novaPessoa(b, '2027-03-02');
 const { page } = P;
@@ -29,4 +29,5 @@ await page.waitForSelector('.lab-card');
 ok(!/F9\./.test(await page.locator('#conteudo').innerText()), 'laboratórios sem os códigos internos');
 ok(P.erros.length === 0, `sem erro no console (${P.erros.join(' | ')})`);
 await b.close();
-fim();
+console.log(estado.falhas ? `${estado.falhas} FALHA(S)` : 'Tudo certo.');
+process.exit(estado.falhas ? 1 : 0);

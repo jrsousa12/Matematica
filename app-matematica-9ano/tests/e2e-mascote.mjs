@@ -94,7 +94,7 @@ const falaOk = (await cardOk.locator('.fala-card__balao').innerText()).trim();
 ok(frasesAcerto.includes(falaOk), `a fala do acerto é uma das frases do arquivo (${falaOk})`);
 ok(await cardOk.locator('.fala-card__balao').getAttribute('role') === 'status', 'a fala é lida pelo leitor de tela');
 const tam = await cardOk.locator('.fala-card__astro').boundingBox();
-ok(Math.abs(tam.width - 56) <= 1 && Math.abs(tam.height - 56) <= 3, `astronauta pequeno de 56 px (${tam.width}x${tam.height})`);
+ok(Math.abs(tam.width - 78) <= 1 && Math.abs(tam.height - 104) <= 3, `astronauta da correção com 78 x 104 px (${tam.width}x${tam.height})`);
 ok(await C.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'a fala não cria rolagem lateral');
 if (fotos) await C.page.screenshot({ path: pasta + 'correcao-acerto.png' });
 await C.page.click('#proxima'); await C.page.waitForTimeout(300);
