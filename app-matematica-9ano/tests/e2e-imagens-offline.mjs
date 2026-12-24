@@ -44,7 +44,7 @@ try {
   page.on('pageerror', (e) => erros.push(e.message));
   await page.clock.setFixedTime(new Date('2027-02-15T10:00:00-03:00'));
   const guardadas = (nome) => page.evaluate(async (n) => (await (await caches.open(n)).keys()).map((r) => decodeURIComponent(new URL(r.url).pathname).split('imagens/2027/').pop()).sort(), nome);
-  const esperar = async (nome, qtd) => { for (let i = 0; i < 40; i++) { if ((await guardadas(nome)).length >= qtd) return; await page.waitForTimeout(250); } };
+  const esperar = async (nome, qtd) => { for (let i = 0; i < 160; i++) { if ((await guardadas(nome)).length >= qtd) return; await page.waitForTimeout(250); } };
 
   await page.goto('http://localhost:8093/app/index.html');
   await page.evaluate(() => navigator.serviceWorker.ready);
@@ -73,7 +73,8 @@ try {
 
   // Uma imagem sai do conteúdo: a próxima abertura apaga do aparelho.
   gravarIndice([imgs1[0]], [img2]);
-  await page.reload(); await page.waitForTimeout(2500);
+  await page.reload();
+  for (let i = 0; i < 160 && (await guardadas('mat9-imagens')).length !== 1; i++) await page.waitForTimeout(250); // espera apagar
   ok(JSON.stringify(await guardadas('mat9-imagens')) === JSON.stringify([imgs1[0]]), 'a imagem que saiu do conteúdo é apagada do aparelho');
 
   // Tester: cache com outro nome, sem misturar com o do app principal.
@@ -81,7 +82,9 @@ try {
   await teste.clock.setFixedTime(new Date('2027-02-15T10:00:00-03:00'));
   await teste.goto('http://localhost:8093/teste/index.html');
   await teste.evaluate(() => navigator.serviceWorker.ready);
-  await teste.waitForTimeout(3500);
+  for (let i = 0; i < 160; i++) { // espera o tester baixar a sua imagem, não um tempo fixo
+    if (await teste.evaluate(async () => (await (await caches.open('teste-mat9-imagens')).keys()).length) >= 1) break;
+    await teste.waitForTimeout(250); }
   const nomes = await teste.evaluate(() => caches.keys());
   ok(nomes.includes('teste-mat9-imagens') && (await teste.evaluate(async () => (await (await caches.open('teste-mat9-imagens')).keys()).length)) === 1, 'o tester guarda as imagens em "teste-mat9-imagens"');
   ok(nomes.includes('mat9-imagens') && nomes.includes('teste-mat9-imagens') && (await guardadas('mat9-imagens')).length === 1, 'os dois ambientes têm cache próprio (o principal segue com a sua 1 imagem)');
