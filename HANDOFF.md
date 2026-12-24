@@ -32,8 +32,10 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Feito (app 2.26.3, 24/12/2026):** as 10 figuras da 9N1.6 aprovadas e no banco (35 de 70 com apoio visual); 9N1.9_q092 trocada por um erro real (linha 3, gabarito C); Início mais larga que o celular corrigida (o astronauta passava da borda na 3ª parada da trilha; o `e2e-trilha` agora confere toda a curva em 320, 360 e 390 px); cor da barra do Android no `manifest` igual à do app.
 
+**PASSADO AO MAIN em 24/12/2026 (app 2.26.3, painel 1.18.0), por ordem do professor:** `antes-do-main` disse PODE (54 testes de tela, 100% de cobertura); atualização de um celular com a 1.44.3 e progresso conferida, sem perda. Para voltar: o `main` anterior era `fd4b1f0`.
+
 **LISTA DO PROFESSOR (o que depende só dele):**
-1. **Testar o app do `teste`** (acessórios, selos, trilha adaptada, celular compartilhado, desenhos novos) e só então mandar passar ao `main` (rodar `antes-do-main.mjs` antes).
+1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 2º ao 4º bimestre (50 lições).
 
 **24/12/2026, conserto no roteador (app 2.24.0):** a tela que termina de carregar depois de um toque não tira mais o foco de onde o aluno está (story aberto, bolinha). Testes que falhavam em máquina lenta (telas, simulado, mascote, tipos, desafio, stories, acabamento) agora esperam a tela, não um tempo fixo. Selos na trilha adaptada: bastam 4 questões da mesma área (decisão do professor).
