@@ -205,8 +205,12 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 - **Diagnóstica no app (item 4 da ordem proposta): adiada para fevereiro de 2027**, por decisão do professor. Não propor antes.
 - **Calendário 2027 (item 5): também adiado para fevereiro de 2027**, por decisão do professor.
 
-## Situação em 24/12/2026 (ordem do refinamento aprovada pelo professor)
+## Situação em 24/12/2026 (fim do ciclo de refinamento)
 
-- Itens 1 (contas conferidas) e 2 (lições das 59 habilidades) da ordem de 23/12: **feitos**. Item 3 (fichas do 1º bimestre): **com o professor**. Itens 4 (diagnóstica) e 5 (calendário): **fevereiro de 2027**. Item 6 (`main`): depois do ciclo de refinamento.
-- Refinamento, ordem aprovada: figuras nas lições, astronauta nas telas, acessórios, álbum e cartas, bateria completa e `main`. Os quatro primeiros têm os desenhos prontos e esperam o "aprovo" (lista única no `HANDOFF.md`).
+**Feito, da ordem de 23/12:** item 1 (contas conferidas), item 2 (lições das 59 habilidades), item 3 (fichas do 1º bimestre revisadas e corrigidas) e item 6 (passagem ao `main`, app 2.26.3 e painel 1.18.0). Refinamento visual completo: figuras nas lições do 1º bimestre, astronauta nas telas, acessórios, selos, álbum e cartas.
 
+**Falta, na ordem:**
+1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).
+2. **Até 3 semanas antes de cada bimestre (2º ao 4º):** professor revisa as fichas; figuras nas lições.
+3. **Antes do fim do 1º bimestre:** professor define como usar a nota de participação (a ferramenta está pronta).
+4. **Sem data:** miniaturas de jogos e laboratórios; figuras nas 6 habilidades abaixo da metade com apoio visual (lista no Panorama do `HANDOFF.md`).

@@ -262,6 +262,18 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 ## Histórico (já feito, para consulta)
 
+**Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **24/12, app 2.26.3 e painel 1.18.0: passagem ao `main`** (antes 1.44.3), com a repaginação, o refinamento visual, o celular compartilhado e o conteúdo revisado.
+- **24/12, 2.26.3:** Início mais larga que o celular corrigida (astronauta na 3ª parada da trilha); figuras em 10 questões da 9N1.6; 9N1.9_q092 com um erro real.
+- **24/12, 2.26.2:** revisão do professor nas fichas do 1º bimestre (19 questões corrigidas); molde de figura `raizes`.
+- **24/12, 2.26.1:** 20 questões de raízes movidas da 9N1.11 para a 9N1.6.
+- **24/12, 2.26.0:** acessórios do astronauta (baú grande, 1 em 10).
+- **24/12, 2.25.0:** figuras em 14 lições do 1º bimestre, astronauta nas telas, 15 cartas e 59 figurinhas.
+- **24/12, 2.24.0:** selos de conquista.
+- **23/12, 2.18.0 a 2.22.5:** férias e nota de participação, trilha adaptada, celular compartilhado, lições das 11 habilidades do 1º bimestre e 20 questões de equação movidas da 9N2.4.
+
+**Antes disso:**
+
 - Testes do app do aluno (`tests/e2e-aluno.mjs`, inclui avanço por 20 questões e 80% e modos reforço/dominado) e testes unitários de `js/motor/` (`tests/motor-*.test.mjs`).
 - Painel do professor, partes 3.1 a 3.7 (casca, validador, importação em lote, aba Painel, detalhe do aluno, relatórios CSV/PDF, configurações): todas feitas e testadas.
 4. QA da seção 7.1 (modo avião, Android de entrada): roteiro pronto em `materiais/roteiro-qa.md`; **QA nos 2 aparelhos físicos concluído pelo professor (sem bugs críticos relatados).** Simulado também: `tests/e2e-offline.mjs` (modo avião, Android pequeno, CPU 4x mais lenta) passa.
