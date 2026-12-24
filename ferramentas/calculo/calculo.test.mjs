@@ -91,7 +91,7 @@ test('conferência por conta: porcentagem, forma irredutível e leitura à mão'
   const dup = { ...irr, enunciado: 'Qual é o valor de 12/18?' };
   assert.match(rodar(dup).falhas[0], /duas respostas certas/);
   // Leitura à mão tem prioridade sobre o automático (raiz cúbica)
-  const raiz = { id: '9N1.11_q078', tipo: 'multipla_escolha', enunciado: 'Qual é o valor de ∛(−64)?', alternativas: ['8', '4', '−4', 'Não existe'], correta: 'C' };
+  const raiz = { id: '9N1.6_q093', tipo: 'multipla_escolha', enunciado: 'Qual é o valor de ∛(−64)?', alternativas: ['8', '4', '−4', 'Não existe'], correta: 'C' };
   assert.equal(rodar(raiz).falhas.length, 0);
 });
 

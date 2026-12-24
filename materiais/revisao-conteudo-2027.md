@@ -5833,7 +5833,7 @@ Obs.: ____________________
 
 ### 9N1.11: Primos, múltiplos, divisores, fatoração
 
-82 questões (38 fáceis, 28 médias, 16 difíceis), 2 lição(ões).
+62 questões (32 fáceis, 19 médias, 11 difíceis), 2 lição(ões).
 
 ### Lição 9N1.11_l01: Múltiplos, divisores e primos
 
@@ -6067,172 +6067,6 @@ Obs.: ____________________
     - Gabarito: **falso**
     - Acerto: Correto, é falso! O número 1 não é primo porque tem apenas um divisor natural (ele mesmo), e números primos têm dois divisores.
     - Erro: É falso. Um número primo precisa ter exatamente dois divisores naturais diferentes; o 1 tem apenas um divisor, que é 1.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q071** (múltipla escolha, fácil, fonte: autoral) Qual número é igual a √49?
-    - A) 7  **(correta)**
-    - B) 24,5 (por que está errada: 49 foi dividido por 2 em vez de extrair a raiz quadrada.)
-    - C) 14 (por que está errada: 14 é 7 × 2, mas 14² = 196.)
-    - D) 9 (por que está errada: 9² = 81, e não 49.)
-    - Acerto: Correto! Como 7 × 7 = 49, temos √49 = 7.
-    - Erro: A resposta certa é 7. Procure o número não negativo que multiplicado por ele mesmo dá 49: 7 × 7 = 49.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q072** (múltipla escolha, fácil, fonte: autoral) Entre quais dois números inteiros consecutivos está localizado o valor de √10?
-    - A) 2 e 3 (por que está errada: Entre 2 e 3 estão raízes de números entre 4 e 9.)
-    - B) 3 e 4  **(correta)**
-    - C) 4 e 5 (por que está errada: Entre 4 e 5 estão raízes de números entre 16 e 25.)
-    - D) 9 e 11 (por que está errada: 9 e 11 são os inteiros vizinhos de 10, e não de √10.)
-    - Acerto: Correto! Como 3² = 9 e 4² = 16, e 9 < 10 < 16, temos 3 < √10 < 4.
-    - Erro: A resposta certa é 3 e 4. Compare 10 com os quadrados perfeitos mais próximos: 9 < 10 < 16, logo 3 < √10 < 4.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q073** (múltipla escolha, fácil, contextualizada, fonte: autoral) Um jardim quadrado tem área de 64 m². Qual é a medida do lado desse jardim?
-    - A) 32 m (por que está errada: 64 foi dividido por 2 em vez de calcular √64.)
-    - B) 16 m (por que está errada: 64 foi dividido por 4 (perímetro dividido por 4), mas 64 m² é a área.)
-    - C) 8 m  **(correta)**
-    - D) 6 m (por que está errada: 6 × 6 = 36 m², que é menor que 64 m².)
-    - Acerto: Correto! A área do quadrado é lado × lado; como 8 × 8 = 64, o lado mede √64 = 8 m.
-    - Erro: A resposta certa é 8 m. Extraia a raiz quadrada da área: √64 = 8 m.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q074** (múltipla escolha, fácil, fonte: autoral) Qual é o valor de ∛8?
-    - A) 4 (por que está errada: 4 é 8 ÷ 2, mas 4³ = 64.)
-    - B) 2,66... (por que está errada: 8 foi dividido por 3 em vez de calcular a raiz cúbica.)
-    - C) 8 (por que está errada: 8³ = 512, e não 8.)
-    - D) 2  **(correta)**
-    - Acerto: Correto! Como 2 × 2 × 2 = 8, temos ∛8 = 2.
-    - Erro: A resposta certa é 2. Na raiz cúbica de 8, buscamos o número que elevado ao cubo dá 8: 2³ = 8.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q075** (numérica, fácil, fonte: autoral) Calcule o valor de √121.
-    - Resposta: **11** (forma pedida: decimal)
-    - Erro previsto 60,5: Dividiu 121 por 2 em vez de extrair a raiz quadrada.
-    - Erro previsto 12: Confundiu com 12² = 144.
-    - Acerto: Correto! Como 11 × 11 = 121, temos √121 = 11.
-    - Erro: Multiplique 11 × 11 = 121, portanto √121 = 11.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q076** (numérica, fácil, contextualizada, fonte: autoral) Uma caixa cúbica tem volume igual a 27 cm³. Qual é a medida da aresta dessa caixa em centímetros?
-    - Resposta: **3** (forma pedida: decimal)
-    - Erro previsto 9: Dividiu 27 por 3 em vez de extrair a raiz cúbica (∛27).
-    - Erro previsto 27: Repetiu o valor do volume em vez da aresta.
-    - Acerto: Correto! Como 3 × 3 × 3 = 27, a aresta mede ∛27 = 3 cm.
-    - Erro: O volume do cubo é aresta³. Como 3³ = 27, a aresta mede 3 cm.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q077** (múltipla escolha, média, fonte: autoral) Qual número inteiro está mais próximo do valor de √45?
-    - A) 6 (por que está errada: 6² = 36 (distância 9 até 45), enquanto 7² = 49 (distância 4 até 45).)
-    - B) 7  **(correta)**
-    - C) 8 (por que está errada: 8² = 64, que está bem acima de 45.)
-    - D) 22 (por que está errada: 45 foi dividido por 2 em vez de estimar √45.)
-    - Acerto: Correto! Como 36 < 45 < 49 e 45 está bem mais perto de 49 (49 − 45 = 4) do que de 36 (45 − 36 = 9), √45 ≈ 6,7, mais próximo de 7.
-    - Erro: A resposta certa é 7. Compare 45 com 36 (6²) e 49 (7²): como 45 está mais perto de 49, √45 aproxima-se mais de 7.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q078** (múltipla escolha, média, fonte: autoral) Qual é o valor de ∛(−64)?
-    - A) 8 (por que está errada: 8 é a raiz quadrada de +64.)
-    - B) 4 (por que está errada: (+4)³ = +64, e não −64.)
-    - C) −4  **(correta)**
-    - D) Não existe nos números reais (por que está errada: Raiz quadrada de negativo não existe no conjunto dos números reais, mas raiz cúbica de número negativo existe e é negativa.)
-    - Acerto: Correto! Como (−4) × (−4) × (−4) = −64, temos ∛(−64) = −4.
-    - Erro: A resposta certa é −4. Na raiz cúbica (índice ímpar), o sinal negativo é mantido: (−4)³ = −64.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q079** (múltipla escolha, média, contextualizada, fonte: autoral) Um terreno quadrado tem área de 50 m². O comprimento de cada lado desse terreno está entre:
-    - A) 7 m e 8 m  **(correta)**
-    - B) 6 m e 7 m (por que está errada: Entre 6 m e 7 m a área estaria entre 36 m² e 49 m².)
-    - C) 8 m e 9 m (por que está errada: Entre 8 m e 9 m a área estaria entre 64 m² e 81 m².)
-    - D) 24 m e 26 m (por que está errada: 50 foi dividido por 2 em vez de extrair a raiz quadrada.)
-    - Acerto: Correto! Como 7² = 49 e 8² = 64, e 49 < 50 < 64, o lado √50 mede aproximadamente 7,07 m (entre 7 m e 8 m).
-    - Erro: A resposta certa é 7 m e 8 m. Como 49 < 50 < 64, temos 7 < √50 < 8.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q080** (múltipla escolha, média, fonte: autoral) Qual das expressões abaixo tem valor igual a 5?
-    - A) √10 (por que está errada: √10 vale aproximadamente 3,16.)
-    - B) ∛25 (por que está errada: ∛25 vale aproximadamente 2,92 (5 é √25, raiz quadrada).)
-    - C) √15 (por que está errada: √15 vale aproximadamente 3,87.)
-    - D) ∛125  **(correta)**
-    - Acerto: Correto! Como 5 × 5 × 5 = 125, temos ∛125 = 5.
-    - Erro: A resposta certa é ∛125. Elevando 5 ao cubo obtemos 5³ = 125, logo ∛125 = 5.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q081** (múltipla escolha, média, fonte: autoral) Qual é o valor de √0,36?
-    - A) 0,18 (por que está errada: 0,36 foi dividido por 2 em vez de extrair a raiz quadrada.)
-    - B) 0,6  **(correta)**
-    - C) 0,06 (por que está errada: 0,06 × 0,06 = 0,0036, e não 0,36.)
-    - D) 6 (por que está errada: 6 × 6 = 36, e não 0,36.)
-    - Acerto: Correto! Como 0,6 × 0,6 = 0,36 (ou √(36/100) = 6/10), temos √0,36 = 0,6.
-    - Erro: A resposta certa é 0,6. Escreva 0,36 como 36/100: √(36/100) = 6/10 = 0,6.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q082** (numérica, média, fonte: autoral) Calcule o valor da expressão √81 + ∛64.
-    - Resposta: **13** (forma pedida: decimal)
-    - Erro previsto 17: Calculou √64 = 8 em vez de ∛64 = 4 (9 + 8 = 17).
-    - Erro previsto 12: Errou uma das raízes ao somar.
-    - Acerto: Correto! Como √81 = 9 e ∛64 = 4, a soma é 9 + 4 = 13.
-    - Erro: Calcule cada raiz separadamente: √81 = 9 e ∛64 = 4 (pois 4³ = 64). Depois some: 9 + 4 = 13.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q083** (numérica, média, fonte: autoral) Entre quais dois inteiros consecutivos está ∛30? Escreva o MENOR desses dois inteiros.
-    - Resposta: **3** (forma pedida: decimal)
-    - Erro previsto 5: Estimou a raiz quadrada √30 (entre 5 e 6) em vez da raiz cúbica ∛30.
-    - Erro previsto 4: Escreveu o maior inteiro (4³ = 64) em vez do menor (3³ = 27).
-    - Acerto: Correto! Como 3³ = 27 e 4³ = 64, temos 3 < ∛30 < 4, sendo 3 o menor inteiro.
-    - Erro: Compare 30 com os cubos perfeitos: 3³ = 27 e 4³ = 64. Como 27 < 30 < 64, o menor inteiro é 3.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q084** (verdadeiro ou falso, média, fonte: autoral) O valor de √72 está localizado entre 8 e 9.
-    - Gabarito: **verdadeiro**
-    - Acerto: Correto! Como 8² = 64 e 9² = 81, e 64 < 72 < 81, temos 8 < √72 < 9.
-    - Erro: Como 64 < 72 < 81, extraindo a raiz quadrada concluímos que √72 está entre 8 e 9.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q085** (verdadeiro ou falso, média, fonte: autoral) A raiz cúbica de 216 é igual a 6.
-    - Gabarito: **verdadeiro**
-    - Acerto: Correto! Multiplicando 6 × 6 × 6 = 36 × 6 = 216, confirmamos que ∛216 = 6.
-    - Erro: Como 6³ = 6 × 6 × 6 = 216, a raiz cúbica de 216 é 6.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q086** (múltipla escolha, difícil, fonte: autoral) Qual das alternativas ordena corretamente os números 4 ; √19 e ∛60 em ordem crescente?
-    - A) ∛60 < 4 < √19  **(correta)**
-    - B) 4 < ∛60 < √19 (por que está errada: Como 4³ = 64 e 60 < 64, temos ∛60 < 4.)
-    - C) √19 < 4 < ∛60 (por que está errada: Como 4² = 16 e 19 > 16, temos √19 > 4.)
-    - D) ∛60 < √19 < 4 (por que está errada: √19 é maior que 4 (pois √19 > √16 = 4).)
-    - Acerto: Correto! Como ∛60 < ∛64 = 4 e 4 = √16 < √19, a ordem crescente é ∛60 < 4 < √19.
-    - Erro: A resposta certa é ∛60  √16 = 4.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q087** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um reservatório cúbico tem capacidade de 1.000 litros (1 m³). Se outro reservatório cúbico tiver metade desse volume (0,5 m³), a medida da sua aresta em metros será:
-    - A) 0,5 m (por que está errada: Se a aresta fosse 0,5 m, o volume seria 0,5³ = 0,125 m³.)
-    - B) √0,5 m (por que está errada: √0,5 corresponde ao lado de um quadrado de área 0,5 m², e não à aresta de um cubo.)
-    - C) ∛0,5 m  **(correta)**
-    - D) 0,25 m (por que está errada: 0,25³ = 0,015625 m³, muito menor que 0,5 m³.)
-    - Acerto: Correto! Como o volume do cubo é V = a³, para V = 0,5 m³ a aresta é a = ∛0,5 m.
-    - Erro: A resposta certa é ∛0,5 m. Como o volume do cubo é a³, isolando a aresta temos a = ∛V = ∛0,5 m.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q088** (múltipla escolha, difícil, fonte: autoral) Simplificando a expressão √50 + √18, qual resultado obtemos?
-    - A) √68 (por que está errada: Não se pode somar diretamente os radicandos de raízes quadradas (√50 + √18 ≠ √68).)
-    - B) 34 (por que está errada: 50 + 18 = 68, e 34 é apenas a metade de 68.)
-    - C) 16√2 (por que está errada: Foi somado 5 + 3 = 8, mas dobrado indevidamente para 16√2.)
-    - D) 8√2  **(correta)**
-    - Acerto: Correto! Fatorando: √50 = √(25 × 2) = 5√2 e √18 = √(9 × 2) = 3√2; somando: 5√2 + 3√2 = 8√2.
-    - Erro: A resposta certa é 8√2. Fatore os radicandos: √50 = 5√2 e √18 = 3√2, somando 8√2.
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q089** (numérica, difícil, fonte: autoral) Quantos números inteiros existem entre √12 e √95?
-    - Resposta: **6** (forma pedida: decimal)
-    - Erro previsto 7: Incluiu o 3 (3² = 9  95) na contagem.
-    - Erro previsto 5: Subtraíu 9 − 4 = 5 sem incluir ambos os extremos (4, 5, 6, 7, 8, 9).
-    - Acerto: Correto! Como √12 ≈ 3,46 e √95 ≈ 9,74, os inteiros entre eles são 4, 5, 6, 7, 8 e 9, totalizando 6 números.
-    - Erro: Determine os limites: 3 < √12 < 4 e 9 < √95 < 10. Os inteiros nesse intervalo são 4, 5, 6, 7, 8 e 9 (6 números).
-    - Obs.: ____________________
-
-- [ ] **9N1.11_q090** (verdadeiro ou falso, difícil, fonte: autoral) Para quaisquer números reais positivos a e b, a igualdade √(a + b) = √a + √b é sempre verdadeira.
-    - Gabarito: **falso**
-    - Acerto: Correto, é falso! Por exemplo, √(9 + 16) = √25 = 5, enquanto √9 + √16 = 3 + 4 = 7.
-    - Erro: É falso. A raiz quadrada não se distribui na adição: √(9 + 16) = 5, mas √9 + √16 = 3 + 4 = 7.
     - Obs.: ____________________
 
 - [ ] **9N1.11_q091** (análise do erro, média, fonte: autoral) Bia decompôs o 60 em fatores primos. Em qual linha ela errou?
@@ -8062,7 +7896,7 @@ Obs.: ____________________
 
 ### 9N1.6: Potenciação e radiciação
 
-50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
+70 questões (31 fáceis, 24 médias, 15 difíceis), 1 lição(ões).
 
 ### Lição 9N1.6_l01: Potenciação e radiciação
 
@@ -8522,6 +8356,172 @@ Obs.: ____________________
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Numerador = 3⁻²⁺⁵ = 3³; 3³ / 3³ = 3⁰ = 1.
     - Erro: Aplicando as propriedades das potências, o resultado é 3⁰ = 1.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q086** (múltipla escolha, fácil, fonte: autoral) Qual número é igual a √49?
+    - A) 7  **(correta)**
+    - B) 24,5 (por que está errada: 49 foi dividido por 2 em vez de extrair a raiz quadrada.)
+    - C) 14 (por que está errada: 14 é 7 × 2, mas 14² = 196.)
+    - D) 9 (por que está errada: 9² = 81, e não 49.)
+    - Acerto: Correto! Como 7 × 7 = 49, temos √49 = 7.
+    - Erro: A resposta certa é 7. Procure o número não negativo que multiplicado por ele mesmo dá 49: 7 × 7 = 49.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q087** (múltipla escolha, fácil, fonte: autoral) Entre quais dois números inteiros consecutivos está localizado o valor de √10?
+    - A) 2 e 3 (por que está errada: Entre 2 e 3 estão raízes de números entre 4 e 9.)
+    - B) 3 e 4  **(correta)**
+    - C) 4 e 5 (por que está errada: Entre 4 e 5 estão raízes de números entre 16 e 25.)
+    - D) 9 e 11 (por que está errada: 9 e 11 são os inteiros vizinhos de 10, e não de √10.)
+    - Acerto: Correto! Como 3² = 9 e 4² = 16, e 9 < 10 < 16, temos 3 < √10 < 4.
+    - Erro: A resposta certa é 3 e 4. Compare 10 com os quadrados perfeitos mais próximos: 9 < 10 < 16, logo 3 < √10 < 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q088** (múltipla escolha, fácil, contextualizada, fonte: autoral) Um jardim quadrado tem área de 64 m². Qual é a medida do lado desse jardim?
+    - A) 32 m (por que está errada: 64 foi dividido por 2 em vez de calcular √64.)
+    - B) 16 m (por que está errada: 64 foi dividido por 4 (perímetro dividido por 4), mas 64 m² é a área.)
+    - C) 8 m  **(correta)**
+    - D) 6 m (por que está errada: 6 × 6 = 36 m², que é menor que 64 m².)
+    - Acerto: Correto! A área do quadrado é lado × lado; como 8 × 8 = 64, o lado mede √64 = 8 m.
+    - Erro: A resposta certa é 8 m. Extraia a raiz quadrada da área: √64 = 8 m.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q089** (múltipla escolha, fácil, fonte: autoral) Qual é o valor de ∛8?
+    - A) 4 (por que está errada: 4 é 8 ÷ 2, mas 4³ = 64.)
+    - B) 2,66... (por que está errada: 8 foi dividido por 3 em vez de calcular a raiz cúbica.)
+    - C) 8 (por que está errada: 8³ = 512, e não 8.)
+    - D) 2  **(correta)**
+    - Acerto: Correto! Como 2 × 2 × 2 = 8, temos ∛8 = 2.
+    - Erro: A resposta certa é 2. Na raiz cúbica de 8, buscamos o número que elevado ao cubo dá 8: 2³ = 8.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q090** (numérica, fácil, fonte: autoral) Calcule o valor de √121.
+    - Resposta: **11** (forma pedida: decimal)
+    - Erro previsto 60,5: Dividiu 121 por 2 em vez de extrair a raiz quadrada.
+    - Erro previsto 12: Confundiu com 12² = 144.
+    - Acerto: Correto! Como 11 × 11 = 121, temos √121 = 11.
+    - Erro: Multiplique 11 × 11 = 121, portanto √121 = 11.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q091** (numérica, fácil, contextualizada, fonte: autoral) Uma caixa cúbica tem volume igual a 27 cm³. Qual é a medida da aresta dessa caixa em centímetros?
+    - Resposta: **3** (forma pedida: decimal)
+    - Erro previsto 9: Dividiu 27 por 3 em vez de extrair a raiz cúbica (∛27).
+    - Erro previsto 27: Repetiu o valor do volume em vez da aresta.
+    - Acerto: Correto! Como 3 × 3 × 3 = 27, a aresta mede ∛27 = 3 cm.
+    - Erro: O volume do cubo é aresta³. Como 3³ = 27, a aresta mede 3 cm.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q092** (múltipla escolha, média, fonte: autoral) Qual número inteiro está mais próximo do valor de √45?
+    - A) 6 (por que está errada: 6² = 36 (distância 9 até 45), enquanto 7² = 49 (distância 4 até 45).)
+    - B) 7  **(correta)**
+    - C) 8 (por que está errada: 8² = 64, que está bem acima de 45.)
+    - D) 22 (por que está errada: 45 foi dividido por 2 em vez de estimar √45.)
+    - Acerto: Correto! Como 36 < 45 < 49 e 45 está bem mais perto de 49 (49 − 45 = 4) do que de 36 (45 − 36 = 9), √45 ≈ 6,7, mais próximo de 7.
+    - Erro: A resposta certa é 7. Compare 45 com 36 (6²) e 49 (7²): como 45 está mais perto de 49, √45 aproxima-se mais de 7.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q093** (múltipla escolha, média, fonte: autoral) Qual é o valor de ∛(−64)?
+    - A) 8 (por que está errada: 8 é a raiz quadrada de +64.)
+    - B) 4 (por que está errada: (+4)³ = +64, e não −64.)
+    - C) −4  **(correta)**
+    - D) Não existe nos números reais (por que está errada: Raiz quadrada de negativo não existe no conjunto dos números reais, mas raiz cúbica de número negativo existe e é negativa.)
+    - Acerto: Correto! Como (−4) × (−4) × (−4) = −64, temos ∛(−64) = −4.
+    - Erro: A resposta certa é −4. Na raiz cúbica (índice ímpar), o sinal negativo é mantido: (−4)³ = −64.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q094** (múltipla escolha, média, contextualizada, fonte: autoral) Um terreno quadrado tem área de 50 m². O comprimento de cada lado desse terreno está entre:
+    - A) 7 m e 8 m  **(correta)**
+    - B) 6 m e 7 m (por que está errada: Entre 6 m e 7 m a área estaria entre 36 m² e 49 m².)
+    - C) 8 m e 9 m (por que está errada: Entre 8 m e 9 m a área estaria entre 64 m² e 81 m².)
+    - D) 24 m e 26 m (por que está errada: 50 foi dividido por 2 em vez de extrair a raiz quadrada.)
+    - Acerto: Correto! Como 7² = 49 e 8² = 64, e 49 < 50 < 64, o lado √50 mede aproximadamente 7,07 m (entre 7 m e 8 m).
+    - Erro: A resposta certa é 7 m e 8 m. Como 49 < 50 < 64, temos 7 < √50 < 8.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q095** (múltipla escolha, média, fonte: autoral) Qual das expressões abaixo tem valor igual a 5?
+    - A) √10 (por que está errada: √10 vale aproximadamente 3,16.)
+    - B) ∛25 (por que está errada: ∛25 vale aproximadamente 2,92 (5 é √25, raiz quadrada).)
+    - C) √15 (por que está errada: √15 vale aproximadamente 3,87.)
+    - D) ∛125  **(correta)**
+    - Acerto: Correto! Como 5 × 5 × 5 = 125, temos ∛125 = 5.
+    - Erro: A resposta certa é ∛125. Elevando 5 ao cubo obtemos 5³ = 125, logo ∛125 = 5.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q096** (múltipla escolha, média, fonte: autoral) Qual é o valor de √0,36?
+    - A) 0,18 (por que está errada: 0,36 foi dividido por 2 em vez de extrair a raiz quadrada.)
+    - B) 0,6  **(correta)**
+    - C) 0,06 (por que está errada: 0,06 × 0,06 = 0,0036, e não 0,36.)
+    - D) 6 (por que está errada: 6 × 6 = 36, e não 0,36.)
+    - Acerto: Correto! Como 0,6 × 0,6 = 0,36 (ou √(36/100) = 6/10), temos √0,36 = 0,6.
+    - Erro: A resposta certa é 0,6. Escreva 0,36 como 36/100: √(36/100) = 6/10 = 0,6.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q097** (numérica, média, fonte: autoral) Calcule o valor da expressão √81 + ∛64.
+    - Resposta: **13** (forma pedida: decimal)
+    - Erro previsto 17: Calculou √64 = 8 em vez de ∛64 = 4 (9 + 8 = 17).
+    - Erro previsto 12: Errou uma das raízes ao somar.
+    - Acerto: Correto! Como √81 = 9 e ∛64 = 4, a soma é 9 + 4 = 13.
+    - Erro: Calcule cada raiz separadamente: √81 = 9 e ∛64 = 4 (pois 4³ = 64). Depois some: 9 + 4 = 13.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q098** (numérica, média, fonte: autoral) Entre quais dois inteiros consecutivos está ∛30? Escreva o MENOR desses dois inteiros.
+    - Resposta: **3** (forma pedida: decimal)
+    - Erro previsto 5: Estimou a raiz quadrada √30 (entre 5 e 6) em vez da raiz cúbica ∛30.
+    - Erro previsto 4: Escreveu o maior inteiro (4³ = 64) em vez do menor (3³ = 27).
+    - Acerto: Correto! Como 3³ = 27 e 4³ = 64, temos 3 < ∛30 < 4, sendo 3 o menor inteiro.
+    - Erro: Compare 30 com os cubos perfeitos: 3³ = 27 e 4³ = 64. Como 27 < 30 < 64, o menor inteiro é 3.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q099** (verdadeiro ou falso, média, fonte: autoral) O valor de √72 está localizado entre 8 e 9.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Como 8² = 64 e 9² = 81, e 64 < 72 < 81, temos 8 < √72 < 9.
+    - Erro: Como 64 < 72 < 81, extraindo a raiz quadrada concluímos que √72 está entre 8 e 9.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q100** (verdadeiro ou falso, média, fonte: autoral) A raiz cúbica de 216 é igual a 6.
+    - Gabarito: **verdadeiro**
+    - Acerto: Correto! Multiplicando 6 × 6 × 6 = 36 × 6 = 216, confirmamos que ∛216 = 6.
+    - Erro: Como 6³ = 6 × 6 × 6 = 216, a raiz cúbica de 216 é 6.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q101** (múltipla escolha, difícil, fonte: autoral) Qual das alternativas ordena corretamente os números 4 ; √19 e ∛60 em ordem crescente?
+    - A) ∛60 < 4 < √19  **(correta)**
+    - B) 4 < ∛60 < √19 (por que está errada: Como 4³ = 64 e 60 < 64, temos ∛60 < 4.)
+    - C) √19 < 4 < ∛60 (por que está errada: Como 4² = 16 e 19 > 16, temos √19 > 4.)
+    - D) ∛60 < √19 < 4 (por que está errada: √19 é maior que 4 (pois √19 > √16 = 4).)
+    - Acerto: Correto! Como ∛60 < ∛64 = 4 e 4 = √16 < √19, a ordem crescente é ∛60 < 4 < √19.
+    - Erro: A resposta certa é ∛60  √16 = 4.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q102** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um reservatório cúbico tem capacidade de 1.000 litros (1 m³). Se outro reservatório cúbico tiver metade desse volume (0,5 m³), a medida da sua aresta em metros será:
+    - A) 0,5 m (por que está errada: Se a aresta fosse 0,5 m, o volume seria 0,5³ = 0,125 m³.)
+    - B) √0,5 m (por que está errada: √0,5 corresponde ao lado de um quadrado de área 0,5 m², e não à aresta de um cubo.)
+    - C) ∛0,5 m  **(correta)**
+    - D) 0,25 m (por que está errada: 0,25³ = 0,015625 m³, muito menor que 0,5 m³.)
+    - Acerto: Correto! Como o volume do cubo é V = a³, para V = 0,5 m³ a aresta é a = ∛0,5 m.
+    - Erro: A resposta certa é ∛0,5 m. Como o volume do cubo é a³, isolando a aresta temos a = ∛V = ∛0,5 m.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q103** (múltipla escolha, difícil, fonte: autoral) Simplificando a expressão √50 + √18, qual resultado obtemos?
+    - A) √68 (por que está errada: Não se pode somar diretamente os radicandos de raízes quadradas (√50 + √18 ≠ √68).)
+    - B) 34 (por que está errada: 50 + 18 = 68, e 34 é apenas a metade de 68.)
+    - C) 16√2 (por que está errada: Foi somado 5 + 3 = 8, mas dobrado indevidamente para 16√2.)
+    - D) 8√2  **(correta)**
+    - Acerto: Correto! Fatorando: √50 = √(25 × 2) = 5√2 e √18 = √(9 × 2) = 3√2; somando: 5√2 + 3√2 = 8√2.
+    - Erro: A resposta certa é 8√2. Fatore os radicandos: √50 = 5√2 e √18 = 3√2, somando 8√2.
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q104** (numérica, difícil, fonte: autoral) Quantos números inteiros existem entre √12 e √95?
+    - Resposta: **6** (forma pedida: decimal)
+    - Erro previsto 7: Incluiu o 3 (3² = 9  95) na contagem.
+    - Erro previsto 5: Subtraíu 9 − 4 = 5 sem incluir ambos os extremos (4, 5, 6, 7, 8, 9).
+    - Acerto: Correto! Como √12 ≈ 3,46 e √95 ≈ 9,74, os inteiros entre eles são 4, 5, 6, 7, 8 e 9, totalizando 6 números.
+    - Erro: Determine os limites: 3 < √12 < 4 e 9 < √95 < 10. Os inteiros nesse intervalo são 4, 5, 6, 7, 8 e 9 (6 números).
+    - Obs.: ____________________
+
+- [ ] **9N1.6_q105** (verdadeiro ou falso, difícil, fonte: autoral) Para quaisquer números reais positivos a e b, a igualdade √(a + b) = √a + √b é sempre verdadeira.
+    - Gabarito: **falso**
+    - Acerto: Correto, é falso! Por exemplo, √(9 + 16) = √25 = 5, enquanto √9 + √16 = 3 + 4 = 7.
+    - Erro: É falso. A raiz quadrada não se distribui na adição: √(9 + 16) = 5, mas √9 + √16 = 3 + 4 = 7.
     - Obs.: ____________________
 
 ### 9M2.1: Medidas e conversão de unidades
