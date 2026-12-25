@@ -1,6 +1,6 @@
 # Etapa 12 — Painel: ferramentas do professor
 
-Modelo geral: **Sonnet**; F12.1 e F12.5 pedem **Opus**.
+Modelo geral: **Sonnet**; F12.1 pede **Opus**.
 
 ### F12.1 Editor de questões no painel
 
@@ -38,11 +38,9 @@ Modelo geral: **Sonnet**; F12.1 e F12.5 pedem **Opus**.
 
 ### F12.5 Relatório cifrado
 
-**Situação:** 💡 Ideia futura (Opus; risco de perder a chave).
+**Situação:** ❌ Excluído pelo professor em 25/12/2026; não propor de novo. Motivos: atrapalha a troca de celular (usa o mesmo arquivo), risco de perder a chave e todos os dados, pouco ganho.
 - **O que é:** o arquivo do aluno é cifrado com a chave pública do professor; só ele abre.
 - **Onde ver:** OND `js/crypto.js`, `js/chave-publica.js`, `professor.html`.
-- **Decidir:** o 5A recusou; risco de o professor perder a chave e perder tudo.
-- **Tamanho:** grande · **Opus**.
 
 ### F12.6 Modo projetor
 
