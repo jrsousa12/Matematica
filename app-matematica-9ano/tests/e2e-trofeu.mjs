@@ -38,13 +38,14 @@ await page.waitForTimeout(500);
 ok((await festa.textContent()).includes('Guardião dos Números'), 'mostra "Troféu conquistado!" com o nome do troféu');
 const caixa = await page.locator('.trofeu-festa__trofeu').boundingBox();
 ok(Math.abs(caixa.x + caixa.width / 2 - 195) < 3 && caixa.width > 250, 'troféu grande no centro da tela');
-ok(await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => { // o canvas tem mesmo um troféu dourado
+// O desenho 3D só pode ser lido no mesmo quadro em que foi feito: tenta em vários quadros até achar o dourado.
+ok(await page.waitForFunction(() => {
   const c = document.createElement('canvas'); c.width = c.height = 64;
   const x = c.getContext('2d'); x.drawImage(document.querySelector('.trofeu-festa__trofeu'), 0, 0, 64, 64);
   const d = x.getImageData(0, 0, 64, 64).data; let ouro = 0;
   for (let i = 0; i < d.length; i += 4) if (d[i + 3] > 200 && d[i] > 180 && d[i + 2] < 120) ouro++;
-  r(ouro);
-}))) > 300, 'o troféu 3D está desenhado, dourado');
+  return ouro > 300;
+}, null, { polling: 'raf', timeout: 1500 }).then(() => true, () => false), 'o troféu 3D está desenhado, dourado');
 await foto('1-brilho');
 await fase('voa');
 await festa.waitFor({ state: 'detached', timeout: 5000 });
