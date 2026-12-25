@@ -264,6 +264,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
 - **25/12, app 2.29.0 (`teste`):** 18 miniaturas nos cartões de jogos e laboratórios, 2 cartões por linha no celular e subtítulo novo do Simulador de sorte.
+- **25/12, sem versão nova (rascunho):** 66 figuras propostas para questões que já existem (34 na 9N1.5, 32 na 9N2.1), aguardando o professor. Questão migrada (`b*`) passa a ganhar figura pelo mesmo caminho das outras (`regras/<hab>.mjs` e `aprovar-figuras.mjs`), e `juntar` (`migracao.mjs`) guarda a figura e o enunciado ao migrar de novo; `AJUSTES` fica só com as 2 antigas. Novos: `--lote` no `figura-em-existente.mjs` e `pagina-figuras.mjs` (página de revisão).
 - **25/12, app 2.28.0 (`teste`):** acabamentos Vitral V4.1 e Metálico V4.2 do professor, com movimento só no item aberto.
 - **25/12, app 2.27.0 (`teste`):** figurinhas e cartas V4 com 3 acabamentos, escolha do aluno, 9 desenhos corrigidos e 4 cartas novas (19 ao todo).
 - **24/12, app 2.26.6 (`teste`):** aprovadas 14 figuras de álgebra, 50 questões fáceis com figura e 22 figuras em lições do 2º bimestre.

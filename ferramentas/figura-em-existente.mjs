@@ -1,5 +1,6 @@
 // Põe figura em questões que JÁ estão no banco (o ID, o gabarito e as explicações não mudam; só o enunciado e a figura).
-// Uso (na raiz): node ferramentas/figura-em-existente.mjs --habilidade 9N2.3
+// Uso (na raiz): node ferramentas/figura-em-existente.mjs --habilidade 9N2.3 [--lote figuras-9N2.3-2]
+// (--lote: nome do rascunho e da ficha, para uma segunda rodada não apagar a ficha já aprovada; padrão figuras-<hab>)
 // Grava: conteudo-2027/rascunho/figuras-<hab>.json (o app e o painel NÃO leem), a ficha materiais/lotes/figuras-<hab>.md e as figuras
 // em materiais/lotes/figuras-<hab>/<id>.svg. Depois do "aprovado" do professor: node ferramentas/aprovar-figuras.mjs figuras-<hab> [--menos q052,q080].
 // As regras de cada habilidade ficam em ferramentas/figuras-existentes/regras/<hab>.mjs (um arquivo por habilidade).
@@ -23,7 +24,8 @@ const { ajustes, sem } = (await import(regras)).gerarAjustes(daHab);
 const { novas, problemas } = aplicarAjustes(daHab, ajustes, new Set(c.matriz.map((h) => h.codigo)));
 if (problemas.length) { problemas.forEach((p) => console.log(`FALHA ${p}`)); console.log('Nada foi gravado.'); process.exit(1); }
 
-const lote = `figuras-${hab}`;
+const l = process.argv.indexOf('--lote');
+const lote = l > 0 ? process.argv[l + 1] : `figuras-${hab}`;
 const pastaSvg = join(PASTA_FICHAS, lote);
 mkdirSync(pastaSvg, { recursive: true });
 mkdirSync(PASTA_RASCUNHO, { recursive: true });

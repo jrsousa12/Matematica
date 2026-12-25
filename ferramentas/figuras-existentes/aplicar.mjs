@@ -16,7 +16,7 @@ export function aplicarAjustes(questoes, ajustes, habilidades) {
     if (!a.enunciado || a.enunciado === q.enunciado) { problemas.push(`${a.id}: o enunciado precisa mudar (os dados passam para a figura)`); continue; }
     const erros = validarFigura(a.figura);
     if (erros.length) { problemas.push(`${a.id}: figura: ${erros.join('; ')}`); continue; }
-    const nova = { ...q, enunciado: a.enunciado, figura: a.figura };
+    const nova = { ...q, enunciado: a.enunciado, figura: a.figura, contextualizada: a.contextualizada ?? q.contextualizada };
     const conf = conferirQuestao(nova, { habilidades });
     if (conf.length) { problemas.push(`${a.id}: ${conf.join('; ')}`); continue; }
     novas.push(nova);

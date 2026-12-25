@@ -1,0 +1,1569 @@
+[
+  {
+    "id": "b01_q07",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "A tabela mostra o que Mariana comprou. Se ela pagou com uma nota de R$ 200, quanto recebeu de troco?",
+    "alternativas": [
+      "R$ 67",
+      "R$ 143",
+      "R$ 57",
+      "R$ 63"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! O gasto foi 28 + 115 = 143, e o troco foi 200 − 143 = 57 reais.",
+    "explicacao_erro": "A resposta certa é R$ 57. Primeiro somamos os gastos (28 + 115 = 143) e depois subtraímos do valor pago (200 − 143 = 57).",
+    "explicacao_alternativas": {
+      "A": "Na conta 200 − 143, as trocas deixam a dezena com 9. Então 9 − 4 = 5, e não 6.",
+      "B": "Esse é o total gasto. O troco é o que sobra dos R$ 200.",
+      "D": "Nas unidades, o 0 − 3 virou 3 − 0. O certo é trocar 1 dezena por 10 unidades."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Compra de Mariana",
+        "cabecalho": [
+          "Item",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Caderno",
+            "R$ 28"
+          ],
+          [
+            "Mochila",
+            "R$ 115"
+          ]
+        ]
+      },
+      "descricao": "Tabela da compra de Mariana: caderno, R$ 28; mochila, R$ 115."
+    }
+  },
+  {
+    "id": "b01_q10",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Um ônibus saiu do terminal com 32 passageiros. A tabela mostra quantas pessoas subiram e desceram nas duas paradas seguintes. Com quantos passageiros o ônibus seguiu viagem?",
+    "alternativas": [
+      "37",
+      "19",
+      "33",
+      "23"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 32 + 14 − 9 = 37; depois 37 + 7 − 11 = 33 passageiros.",
+    "explicacao_erro": "A resposta certa é 33. Somamos quem sobe e subtraímos quem desce: 32 + 14 − 9 + 7 − 11 = 33.",
+    "explicacao_alternativas": {
+      "A": "Esse é o número depois da 1ª parada. Ainda faltou a 2ª.",
+      "B": "Os 7 que subiram foram subtraídos. Quem sobe entra no ônibus, então soma.",
+      "D": "Na 1ª parada, \"subiu\" e \"desceu\" foram trocados. Quem sobe soma (+14) e quem desce subtrai (−9)."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Paradas do ônibus",
+        "cabecalho": [
+          "Parada",
+          "Subiram",
+          "Desceram"
+        ],
+        "linhas": [
+          [
+            "1ª",
+            "14",
+            "9"
+          ],
+          [
+            "2ª",
+            "7",
+            "11"
+          ]
+        ]
+      },
+      "descricao": "Tabela das paradas do ônibus: na 1ª, subiram 14 e desceram 9; na 2ª, subiram 7 e desceram 11."
+    }
+  },
+  {
+    "id": "b01_q13",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "Uma loja tinha 1.250 camisetas no estoque. A tabela mostra o que aconteceu em três dias. Quantas camisetas há no estoque agora?",
+    "alternativas": [
+      "2.345",
+      "455",
+      "155",
+      "755"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 1.250 − 380 − 415 = 455; somando a reposição de 300, temos 755 camisetas.",
+    "explicacao_erro": "A resposta certa é 755. Subtraia as vendas (1.250 − 380 − 415 = 455) e depois some a reposição (+ 300 = 755).",
+    "explicacao_alternativas": {
+      "A": "As vendas foram somadas, mas vender tira camisetas do estoque.",
+      "B": "Faltou somar a reposição de 300 camisetas que chegou na quarta.",
+      "C": "A reposição foi subtraída, mas ela acrescenta camisetas."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Movimento do estoque",
+        "cabecalho": [
+          "Dia",
+          "Movimento",
+          "Camisetas"
+        ],
+        "linhas": [
+          [
+            "Segunda",
+            "Venda",
+            "380"
+          ],
+          [
+            "Terça",
+            "Venda",
+            "415"
+          ],
+          [
+            "Quarta",
+            "Reposição",
+            "300"
+          ]
+        ]
+      },
+      "descricao": "Tabela do movimento do estoque: segunda, venda de 380 camisetas; terça, venda de 415; quarta, reposição de 300."
+    }
+  },
+  {
+    "id": "b01_q15",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 1 (descritor antigo D19)"
+    },
+    "enunciado": "A tabela mostra os pontos de duas equipes antes da última prova de uma gincana e os pontos que cada uma ganhou nessa prova. Quem venceu e por qual diferença de pontos?",
+    "alternativas": [
+      "Equipe Verde, por 25 pontos",
+      "Equipe Azul, por 55 pontos",
+      "Equipe Verde, por 65 pontos",
+      "Equipe Azul, por 25 pontos"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Azul ficou com 1.480 + 90 = 1.570 e Verde com 1.195 + 350 = 1.545. Diferença: 1.570 − 1.545 = 25 pontos.",
+    "explicacao_erro": "A resposta certa é Equipe Azul, por 25 pontos. Azul: 1.480 + 90 = 1.570; Verde: 1.195 + 350 = 1.545. A diferença é 25.",
+    "explicacao_alternativas": {
+      "A": "A diferença está certa, mas o vencedor não. A Azul ficou com 1.570 e a Verde com 1.545.",
+      "B": "Confira a Verde: 1.195 + 350 = 1.545 (9 + 5 = 14, vai 1).",
+      "C": "A Verde ganhou mais pontos na última prova, mas não o bastante para passar a Azul."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Gincana",
+        "cabecalho": [
+          "Equipe",
+          "Antes",
+          "Última prova"
+        ],
+        "linhas": [
+          [
+            "Azul",
+            "1.480",
+            "90"
+          ],
+          [
+            "Verde",
+            "1.195",
+            "350"
+          ]
+        ]
+      },
+      "descricao": "Tabela da gincana: Equipe Azul, 1.480 pontos antes e 90 na última prova; Equipe Verde, 1.195 pontos antes e 350 na última prova."
+    }
+  },
+  {
+    "id": "b03_q05",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "O ponto A da figura mostra a temperatura, em °C, que um termômetro marcava no começo da noite. Durante a noite, a temperatura caiu 9 °C. Qual passou a ser a temperatura?",
+    "alternativas": [
+      "−5 °C",
+      "5 °C",
+      "−13 °C",
+      "13 °C"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 4 − 9 = −5 °C.",
+    "explicacao_erro": "A resposta certa é −5 °C. Ao cair 9 graus a partir de 4 °C, a temperatura passa pelo zero e chega a −5 °C.",
+    "explicacao_alternativas": {
+      "B": "Caindo 9 graus a partir de 4 °C, a temperatura passa do zero e fica negativa.",
+      "C": "Foi feito −4 − 9, mas o termômetro começou em +4 °C.",
+      "D": "Foi somado 4 + 9, mas a temperatura caiu."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -2,
+        "fim": 8,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": 4,
+            "rotulo": "A"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −2 a 8, de 1 em 1, com o ponto A marcado em 4."
+    }
+  },
+  {
+    "id": "b03_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "O ponto S da figura mostra a posição de um submarino, em metros; o zero é a superfície da água. Ele subiu 45 m. Qual é a sua nova posição?",
+    "alternativas": [
+      "−165 m",
+      "75 m",
+      "−75 m",
+      "165 m"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Subir é somar positivo: (−120) + 45 = −75 metros.",
+    "explicacao_erro": "A resposta certa é −75 m. Como o submarino subiu, aproximou-se da superfície: −120 + 45 = −75 m.",
+    "explicacao_alternativas": {
+      "A": "Subir aproxima da superfície: soma-se 45, e não se subtrai.",
+      "B": "Subindo 45 m a partir de −120 m, o submarino ainda está abaixo da superfície: a posição é negativa.",
+      "D": "Foi somado 120 + 45, como se o submarino estivesse acima da superfície."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -200,
+        "fim": 40,
+        "passo": 40,
+        "pontos": [
+          {
+            "valor": -120,
+            "rotulo": "S"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −200 a 40, de 40 em 40, com o ponto S marcado em −120."
+    }
+  },
+  {
+    "id": "b03_q09",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "A figura mostra, na reta numérica, o saldo de gols do time A e do time B em um campeonato de futebol. Qual é a diferença de gols entre o saldo do time B e o do time A?",
+    "alternativas": [
+      "3",
+      "−11",
+      "−3",
+      "11"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! A diferença é (+7) − (−4) = 7 + 4 = 11 gols.",
+    "explicacao_erro": "A resposta certa é 11. Na reta numérica, de −4 até +7 existem 4 + 7 = 11 unidades de distância.",
+    "explicacao_alternativas": {
+      "A": "Foi feito 7 − 4, mas a diferença é 7 − (−4) = 7 + 4.",
+      "B": "A diferença B − A é 7 − (−4) = +11, positiva.",
+      "C": "Os sinais foram invertidos (−7 + 4). A diferença é 7 − (−4) = 7 + 4 = 11."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -5,
+        "fim": 7,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": -4,
+            "rotulo": "A"
+          },
+          {
+            "valor": 7,
+            "rotulo": "B"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −5 a 7, de 1 em 1, com o ponto A em −4 e o ponto B em 7."
+    }
+  },
+  {
+    "id": "b03_q11",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "O ponto E da figura mostra o andar de onde um elevador partiu; o zero é o térreo e os números negativos são os subsolos. Ele subiu 7 andares e depois desceu 3 andares. Em qual andar ele parou?",
+    "alternativas": [
+      "8º andar",
+      "12º andar",
+      "2º subsolo",
+      "2º andar"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! (−2) + 7 = +5 (5º andar); depois 5 − 3 = +2 (2º andar).",
+    "explicacao_erro": "A resposta certa é 2º andar. Fazemos −2 + 7 = 5, e depois 5 − 3 = 2.",
+    "explicacao_alternativas": {
+      "A": "Os 3 andares de descida foram somados. Descer é subtrair: 5 − 3 = 2.",
+      "B": "Tudo foi somado como se o elevador só subisse e partisse do 2º andar. Ele partiu de −2 e desceu 3.",
+      "C": "O sinal está errado: −2 + 7 = 5, já acima do térreo, e 5 − 3 = 2, positivo."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -4,
+        "fim": 8,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": -2,
+            "rotulo": "E"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −4 a 8, de 1 em 1, com o ponto E marcado em −2."
+    }
+  },
+  {
+    "id": "b03_q12",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "A tabela mostra a temperatura mínima e a máxima de um dia em uma cidade fria. Qual foi a amplitude térmica (diferença entre a máxima e a mínima) nesse dia?",
+    "alternativas": [
+      "15 °C",
+      "3 °C",
+      "−15 °C",
+      "−3 °C"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Máxima menos mínima: 9 − (−6) = 9 + 6 = 15 °C.",
+    "explicacao_erro": "A resposta certa é 15 °C. Para ir de −6 °C até +9 °C, a temperatura subiu 6 graus até o zero e mais 9 graus acima dele (6 + 9 = 15 °C).",
+    "explicacao_alternativas": {
+      "B": "Foi feito 9 − 6, mas a mínima é −6: 9 − (−6) = 15.",
+      "C": "A amplitude é a máxima menos a mínima, e dá um valor positivo.",
+      "D": "Foi feito 6 − 9, com a mínima sem sinal menos a máxima. O certo é 9 − (−6) = 15."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Temperaturas do dia",
+        "cabecalho": [
+          "Mínima",
+          "Máxima"
+        ],
+        "linhas": [
+          [
+            "−6 °C",
+            "+9 °C"
+          ]
+        ]
+      },
+      "descricao": "Tabela das temperaturas do dia: mínima de −6 °C e máxima de +9 °C."
+    }
+  },
+  {
+    "id": "b03_q14",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 3 (descritor antigo D20)"
+    },
+    "enunciado": "Ana tinha R$ 150 na conta. A tabela mostra o que aconteceu depois. Qual ficou o saldo final de Ana?",
+    "alternativas": [
+      "R$ 25",
+      "−R$ 215",
+      "−R$ 25",
+      "R$ 35"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Entradas: 150 + 95 = 245. Saídas: 210 + 60 = 270. Saldo: 245 − 270 = −25 reais.",
+    "explicacao_erro": "A resposta certa é −R$ 25. Some tudo que entrou (150 + 95 = 245) e subtraia tudo que saiu (210 + 60 = 270): 245 − 270 = −25.",
+    "explicacao_alternativas": {
+      "A": "Saiu mais dinheiro do que entrou (270 contra 245), então o saldo é negativo.",
+      "B": "O Pix foi tirado da conta, mas Pix recebido é entrada de dinheiro.",
+      "D": "R$ 35 é o saldo antes de pagar a última conta. Falta tirar os R$ 60: 35 − 60 = −25."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Conta de Ana",
+        "cabecalho": [
+          "Movimento",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Conta paga",
+            "R$ 210"
+          ],
+          [
+            "Pix recebido",
+            "R$ 95"
+          ],
+          [
+            "Conta paga",
+            "R$ 60"
+          ]
+        ]
+      },
+      "descricao": "Tabela da conta de Ana: conta paga de R$ 210, Pix recebido de R$ 95 e conta paga de R$ 60."
+    }
+  },
+  {
+    "id": "b04_q13",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "A tabela mostra o resultado de Beatriz em uma prova de 20 questões e quantos pontos vale cada uma. Qual foi a pontuação final dela?",
+    "alternativas": [
+      "82 pontos",
+      "70 pontos",
+      "64 pontos",
+      "58 pontos"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Acertos: 14 × 5 = 70. Erros: 6 × (−2) = −12. Total: 70 − 12 = 58 pontos.",
+    "explicacao_erro": "A resposta certa é 58 pontos. Calcule 14 × 5 = 70 e some com os pontos dos erros: 6 × (−2) = −12. Assim, 70 − 12 = 58.",
+    "explicacao_alternativas": {
+      "A": "Os 12 pontos dos erros foram somados. Cada erro vale −2, então eles tiram 12 pontos.",
+      "B": "Faltou descontar os erros: 6 × (−2) = −12.",
+      "C": "Foi descontado 1 ponto por erro. Cada erro vale −2: 6 × (−2) = −12."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Prova de Beatriz",
+        "cabecalho": [
+          "Resultado",
+          "Questões",
+          "Pontos de cada"
+        ],
+        "linhas": [
+          [
+            "Acerto",
+            "14",
+            "+5"
+          ],
+          [
+            "Erro",
+            "6",
+            "−2"
+          ]
+        ]
+      },
+      "descricao": "Tabela da prova de Beatriz: 14 acertos, que valem +5 pontos cada; 6 erros, que valem −2 pontos cada."
+    }
+  },
+  {
+    "id": "b04_q15",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 4 (descritor antigo D20)"
+    },
+    "enunciado": "A tabela mostra a temperatura em uma montanha em dois momentos. Em média, quantos graus a temperatura variou por hora?",
+    "alternativas": [
+      "4 °C",
+      "−8 °C",
+      "−4 °C",
+      "−20 °C"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Variação total: (−14) − 6 = −20 °C. Dividindo por 5 horas: (−20) ÷ 5 = −4 °C por hora.",
+    "explicacao_erro": "A resposta certa é −4 °C. De +6 °C para −14 °C houve uma queda de 20 °C (−20). Dividindo por 5 horas, temos −4 °C/h.",
+    "explicacao_alternativas": {
+      "A": "A temperatura caiu, então a variação é negativa.",
+      "B": "Foi feito −14 + 6 e faltou dividir por 5. A variação é −14 − 6 = −20, e −20 ÷ 5 = −4.",
+      "D": "−20 °C é a variação total. Falta dividir pelas 5 horas."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Montanha",
+        "cabecalho": [
+          "Momento",
+          "Temperatura"
+        ],
+        "linhas": [
+          [
+            "Início",
+            "+6 °C"
+          ],
+          [
+            "5 horas depois",
+            "−14 °C"
+          ]
+        ]
+      },
+      "descricao": "Tabela da montanha: +6 °C no início e −14 °C cinco horas depois."
+    }
+  },
+  {
+    "id": "b05_q02",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "A tabela mostra quantas pessoas de uma família foram ao cinema. Todas pagaram o mesmo preço pelo ingresso: R$ 5 cada. Quantos reais foram pagos ao todo?",
+    "alternativas": [
+      "19",
+      "23",
+      "35",
+      "12"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Todos pagaram o mesmo valor. Primeiro contamos as pessoas: 4 + 3 = 7, e 7 × 5 = 35 reais.",
+    "explicacao_erro": "A resposta certa é 35. Os 5 reais valem para cada pessoa, então primeiro somamos as pessoas (4 + 3 = 7) e depois multiplicamos por 5.",
+    "explicacao_alternativas": {
+      "A": "Só as crianças pagaram R$ 5 nessa conta. Cada pessoa paga R$ 5: (4 + 3) × 5.",
+      "B": "Só os adultos pagaram R$ 5 nessa conta. Cada pessoa paga R$ 5: (4 + 3) × 5.",
+      "D": "Foi somado 4 + 3 + 5. O preço vale para cada uma das 7 pessoas: 7 × 5."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Ida ao cinema",
+        "cabecalho": [
+          "Público",
+          "Pessoas"
+        ],
+        "linhas": [
+          [
+            "Adultos",
+            "4"
+          ],
+          [
+            "Crianças",
+            "3"
+          ]
+        ]
+      },
+      "descricao": "Tabela da ida ao cinema: 4 adultos e 3 crianças."
+    }
+  },
+  {
+    "id": "b05_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "A tabela mostra os preços de um estacionamento. Quanto pagará um motorista que deixar o carro por 5 horas?",
+    "alternativas": [
+      "R$ 20",
+      "R$ 55",
+      "R$ 23",
+      "R$ 40"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! 1ª hora (R$ 8) + 4 horas adicionais (4 × 3 = R$ 12) = 8 + 4 × 3 = 20 reais.",
+    "explicacao_erro": "A resposta certa é R$ 20. Das 5 horas, 1 custa R$ 8 e as outras 4 custam R$ 3 cada: 8 + 4 × 3 = 20.",
+    "explicacao_alternativas": {
+      "B": "Foi feito (8 + 3) × 5. A 1ª hora custa R$ 8 e só as outras 4 custam R$ 3.",
+      "C": "A 1ª hora foi cobrada duas vezes. As horas adicionais são 4: 8 + 4 × 3.",
+      "D": "Todas as horas foram cobradas a R$ 8. Só a 1ª custa R$ 8; as outras 4 custam R$ 3."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Estacionamento",
+        "cabecalho": [
+          "Tempo",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Primeira hora",
+            "R$ 8"
+          ],
+          [
+            "Cada hora adicional",
+            "R$ 3"
+          ]
+        ]
+      },
+      "descricao": "Tabela do estacionamento: primeira hora, R$ 8; cada hora adicional, R$ 3."
+    }
+  },
+  {
+    "id": "b05_q10",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D19)"
+    },
+    "enunciado": "A tabela mostra as caixas de bombons de uma festa. Se 12 bombons foram comidos, quantos restaram?",
+    "alternativas": [
+      "60",
+      "72",
+      "48",
+      "13"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 2 × 15 + 3 × 10 − 12 = 30 + 30 − 12 = 48 bombons.",
+    "explicacao_erro": "A resposta certa é 48. Total inicial: 2 × 15 + 3 × 10 = 60. Tirando 12, restam 48.",
+    "explicacao_alternativas": {
+      "A": "60 é o total de bombons. Faltou tirar os 12 que foram comidos.",
+      "B": "Os 12 bombons comidos foram somados. Comer tira bombons: 60 − 12.",
+      "D": "Foi contada só uma caixa de cada tipo. São 2 caixas de 15 e 3 de 10."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Bombons da festa",
+        "cabecalho": [
+          "Tipo de caixa",
+          "Caixas",
+          "Bombons em cada"
+        ],
+        "linhas": [
+          [
+            "Grande",
+            "2",
+            "15"
+          ],
+          [
+            "Pequena",
+            "3",
+            "10"
+          ]
+        ]
+      },
+      "descricao": "Tabela dos bombons da festa: 2 caixas grandes com 15 bombons cada e 3 caixas pequenas com 10 bombons cada."
+    }
+  },
+  {
+    "id": "b05_q15",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 5 (descritor antigo D20)"
+    },
+    "enunciado": "A tabela mostra os resultados de um atleta e quantos pontos vale cada um. Qual expressão fornece a pontuação total dele?",
+    "alternativas": [
+      "6 × 10 − 5 × (−4) + 3 × 2 = 86",
+      "(6 + 5 + 3) × (10 − 4 + 2) = 112",
+      "6 × 10 + 5 × (−4) − 3 × 2 = 34",
+      "6 × 10 + 5 × (−4) + 3 × 2 = 46"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 60 + (−20) + 6 = 46 pontos.",
+    "explicacao_erro": "A resposta certa é 6 × 10 + 5 × (−4) + 3 × 2 = 46. Somamos cada resultado: 60 − 20 + 6 = 46.",
+    "explicacao_alternativas": {
+      "A": "Erro de sinal: − 5 × (−4) vira +20. As derrotas tiram pontos: + 5 × (−4).",
+      "B": "Todos os jogos e todos os pontos foram juntados. Cada resultado tem a sua pontuação.",
+      "C": "Os empates valem +2, então somam: + 3 × 2."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Campeonato",
+        "cabecalho": [
+          "Resultado",
+          "Quantidade",
+          "Pontos de cada"
+        ],
+        "linhas": [
+          [
+            "Vitória",
+            "6",
+            "+10"
+          ],
+          [
+            "Derrota",
+            "5",
+            "−4"
+          ],
+          [
+            "Empate",
+            "3",
+            "+2"
+          ]
+        ]
+      },
+      "descricao": "Tabela do campeonato: 6 vitórias, de +10 pontos cada; 5 derrotas, de −4 pontos cada; 3 empates, de +2 pontos cada."
+    }
+  },
+  {
+    "id": "b07_q01",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "As duas barras representam a mesma garrafa de suco. As partes pintadas mostram quanto Maria bebeu pela manhã e à tarde. Que fração da garrafa ela bebeu ao todo?",
+    "alternativas": [
+      "<span class=\"frac\"><span>5</span><span>14</span></span>",
+      "<span class=\"frac\"><span>6</span><span>7</span></span>",
+      "<span class=\"frac\"><span>5</span><span>7</span></span>",
+      "<span class=\"frac\"><span>6</span><span>49</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! As duas partes são de sétimos: repetimos o 7 e somamos 2 + 3 = 5, resultando em <span class=\"frac\"><span>5</span><span>7</span></span> da garrafa.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>7</span></span>. Quando os denominadores são iguais, não somamos os números de baixo: mantemos o 7.",
+    "explicacao_alternativas": {
+      "A": "Os denominadores foram somados. Com denominadores iguais, o 7 se mantém.",
+      "B": "Os numeradores foram multiplicados (2 × 3). Na adição, eles são somados.",
+      "D": "Foi feita uma multiplicação. A pergunta pede a soma <span class=\"frac\"><span>2</span><span>7</span></span> + <span class=\"frac\"><span>3</span><span>7</span></span>."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Manhã",
+        "rotuloDireita": "Tarde",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 7,
+            "pintadas": 2
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 7,
+            "pintadas": 3
+          }
+        }
+      },
+      "descricao": "Duas barras divididas em 7 partes iguais cada. Manhã: 2 partes pintadas. Tarde: 3 partes pintadas."
+    }
+  },
+  {
+    "id": "b07_q03",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "As duas barras representam o mesmo pacote de farinha. As partes pintadas mostram quanto Júlia usou de manhã e à tarde para fazer um bolo. Que fração do pacote de farinha ela usou ao todo?",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>10</span></span>",
+      "<span class=\"frac\"><span>3</span><span>5</span></span>",
+      "<span class=\"frac\"><span>2</span><span>5</span></span>",
+      "<span class=\"frac\"><span>1</span><span>5</span></span>"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>2</span><span>5</span></span> + <span class=\"frac\"><span>1</span><span>5</span></span> = <span class=\"frac\"><span>3</span><span>5</span></span> do pacote.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>5</span></span>. Somamos apenas os numeradores (2 + 1 = 3) e mantemos o denominador 5.",
+    "explicacao_alternativas": {
+      "A": "Os denominadores foram somados. Com denominadores iguais, o 5 se mantém.",
+      "C": "<span class=\"frac\"><span>2</span><span>5</span></span> é só a farinha da manhã. Falta somar a da tarde.",
+      "D": "<span class=\"frac\"><span>1</span><span>5</span></span> é só a farinha da tarde. A pergunta pede o total."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Manhã",
+        "rotuloDireita": "Tarde",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 5,
+            "pintadas": 2
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 5,
+            "pintadas": 1
+          }
+        }
+      },
+      "descricao": "Duas barras divididas em 5 partes iguais cada. Manhã: 2 partes pintadas. Tarde: 1 parte pintada."
+    }
+  },
+  {
+    "id": "b07_q05",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "A parte pintada da figura mostra a água que havia em um tanque. Foram gastos <span class=\"frac\"><span>2</span><span>6</span></span> da capacidade do tanque para regar o jardim. Que fração da capacidade restou no tanque?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>2</span></span>",
+      "<span class=\"frac\"><span>3</span><span>12</span></span>",
+      "<span class=\"frac\"><span>7</span><span>6</span></span>",
+      "<span class=\"frac\"><span>2</span><span>6</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! <span class=\"frac\"><span>5</span><span>6</span></span> − <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>3</span><span>6</span></span>, que simplificado por 3 equivale a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>2</span></span>. Subtraindo <span class=\"frac\"><span>5</span><span>6</span></span> − <span class=\"frac\"><span>2</span><span>6</span></span> temos <span class=\"frac\"><span>3</span><span>6</span></span>, e dividindo cima e baixo por 3 chegamos a <span class=\"frac\"><span>1</span><span>2</span></span>.",
+    "explicacao_alternativas": {
+      "B": "Os denominadores foram somados. Com denominadores iguais, o 6 se mantém.",
+      "C": "Foi feita a soma. Água gasta sai do tanque, então se subtrai.",
+      "D": "<span class=\"frac\"><span>2</span><span>6</span></span> é o que foi gasto. A pergunta pede o que restou."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 6,
+        "pintadas": 5
+      },
+      "descricao": "Barra que representa o tanque, dividida em 6 partes iguais, com 5 partes pintadas."
+    }
+  },
+  {
+    "id": "b07_q06",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "As barras representam duas xícaras de mesmo tamanho. As partes pintadas mostram o leite e a água que Paulo usou em uma receita. Que fração de xícara de líquido ele usou ao todo?",
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>6</span></span>",
+      "<span class=\"frac\"><span>1</span><span>8</span></span>",
+      "<span class=\"frac\"><span>2</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>4</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Como <span class=\"frac\"><span>1</span><span>2</span></span> = <span class=\"frac\"><span>2</span><span>4</span></span>, fazemos <span class=\"frac\"><span>2</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span> de xícara.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>4</span></span>. Não some 1 + 1 e 2 + 4! Troque <span class=\"frac\"><span>1</span><span>2</span></span> pela equivalente <span class=\"frac\"><span>2</span><span>4</span></span> e some <span class=\"frac\"><span>2</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>3</span><span>4</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foram somados cima com cima e baixo com baixo. Troque <span class=\"frac\"><span>1</span><span>2</span></span> por <span class=\"frac\"><span>2</span><span>4</span></span> antes.",
+      "B": "Foi feita a multiplicação <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>1</span><span>4</span></span>. A pergunta pede a soma.",
+      "C": "<span class=\"frac\"><span>2</span><span>4</span></span> é só o leite convertido. Falta somar a água, <span class=\"frac\"><span>1</span><span>4</span></span>."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Leite",
+        "rotuloDireita": "Água",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 2,
+            "pintadas": 1
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 4,
+            "pintadas": 1
+          }
+        }
+      },
+      "descricao": "Duas barras do mesmo tamanho. Leite: dividida em 2 partes iguais, com 1 pintada. Água: dividida em 4 partes iguais, com 1 pintada."
+    }
+  },
+  {
+    "id": "b07_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "As duas barras representam o mesmo percurso. As partes pintadas mostram quanto Marcos dirigiu pela manhã e à tarde. Que fração do percurso ele já percorreu?",
+    "alternativas": [
+      "<span class=\"frac\"><span>7</span><span>10</span></span>",
+      "<span class=\"frac\"><span>5</span><span>15</span></span>",
+      "<span class=\"frac\"><span>4</span><span>10</span></span>",
+      "<span class=\"frac\"><span>5</span><span>10</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Transformando <span class=\"frac\"><span>2</span><span>5</span></span> em décimos (<span class=\"frac\"><span>4</span><span>10</span></span>), somamos <span class=\"frac\"><span>4</span><span>10</span></span> + <span class=\"frac\"><span>3</span><span>10</span></span> = <span class=\"frac\"><span>7</span><span>10</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>7</span><span>10</span></span>. Igualamos os denominadores: <span class=\"frac\"><span>2</span><span>5</span></span> = <span class=\"frac\"><span>4</span><span>10</span></span>, e <span class=\"frac\"><span>4</span><span>10</span></span> + <span class=\"frac\"><span>3</span><span>10</span></span> = <span class=\"frac\"><span>7</span><span>10</span></span>.",
+    "explicacao_alternativas": {
+      "B": "Foram somados cima com cima e baixo com baixo. Converta <span class=\"frac\"><span>2</span><span>5</span></span> em <span class=\"frac\"><span>4</span><span>10</span></span> antes.",
+      "C": "<span class=\"frac\"><span>4</span><span>10</span></span> é só a parte da manhã. Falta somar a da tarde, <span class=\"frac\"><span>3</span><span>10</span></span>.",
+      "D": "<span class=\"frac\"><span>2</span><span>5</span></span> não vale <span class=\"frac\"><span>2</span><span>10</span></span>. Convertendo, <span class=\"frac\"><span>2</span><span>5</span></span> = <span class=\"frac\"><span>4</span><span>10</span></span>."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Manhã",
+        "rotuloDireita": "Tarde",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 5,
+            "pintadas": 2
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 10,
+            "pintadas": 3
+          }
+        }
+      },
+      "descricao": "Duas barras do mesmo tamanho. Manhã: dividida em 5 partes iguais, com 2 pintadas. Tarde: dividida em 10 partes iguais, com 3 pintadas."
+    }
+  },
+  {
+    "id": "b07_q10",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "A barra inteira representa 1 litro, e a parte pintada mostra o suco que há em uma jarra. Se Bebeto beber <span class=\"frac\"><span>1</span><span>3</span></span> de litro, quanto suco restará na jarra?",
+    "alternativas": [
+      "<span class=\"frac\"><span>2</span><span>1</span></span> de litro",
+      "<span class=\"frac\"><span>5</span><span>12</span></span> de litro",
+      "<span class=\"frac\"><span>2</span><span>12</span></span> de litro",
+      "<span class=\"frac\"><span>13</span><span>12</span></span> de litro"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Com denominador 12: <span class=\"frac\"><span>3</span><span>4</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span> e <span class=\"frac\"><span>1</span><span>3</span></span> = <span class=\"frac\"><span>4</span><span>12</span></span>. Subtraindo: <span class=\"frac\"><span>9</span><span>12</span></span> − <span class=\"frac\"><span>4</span><span>12</span></span> = <span class=\"frac\"><span>5</span><span>12</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>5</span><span>12</span></span> de litro. Converta para denominador 12: <span class=\"frac\"><span>9</span><span>12</span></span> − <span class=\"frac\"><span>4</span><span>12</span></span> = <span class=\"frac\"><span>5</span><span>12</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foram subtraídos cima com cima e baixo com baixo. Converta para denominador 12.",
+      "C": "Só o denominador foi trocado. Os numeradores também mudam: <span class=\"frac\"><span>9</span><span>12</span></span> e <span class=\"frac\"><span>4</span><span>12</span></span>.",
+      "D": "Foi feita a soma. Bebeto bebeu suco, então se subtrai."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 4,
+        "pintadas": 3
+      },
+      "descricao": "Barra que representa 1 litro, dividida em 4 partes iguais, com 3 partes pintadas."
+    }
+  },
+  {
+    "id": "b07_q11",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "As duas barras representam o mesmo muro. As partes pintadas mostram quanto João pintou no sábado e no domingo. Que fração do muro ainda falta pintar?",
+    "alternativas": [
+      "<span class=\"frac\"><span>1</span><span>12</span></span>",
+      "<span class=\"frac\"><span>11</span><span>12</span></span>",
+      "<span class=\"frac\"><span>3</span><span>7</span></span>",
+      "<span class=\"frac\"><span>4</span><span>7</span></span>"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Ele já pintou <span class=\"frac\"><span>1</span><span>4</span></span> + <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>3</span><span>12</span></span> + <span class=\"frac\"><span>8</span><span>12</span></span> = <span class=\"frac\"><span>11</span><span>12</span></span>. Portanto, falta <span class=\"frac\"><span>12</span><span>12</span></span> − <span class=\"frac\"><span>11</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>12</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>12</span></span>. Somando o que já foi pintado temos <span class=\"frac\"><span>3</span><span>12</span></span> + <span class=\"frac\"><span>8</span><span>12</span></span> = <span class=\"frac\"><span>11</span><span>12</span></span>; para completar o muro (<span class=\"frac\"><span>12</span><span>12</span></span>), falta <span class=\"frac\"><span>1</span><span>12</span></span>.",
+    "explicacao_alternativas": {
+      "B": "<span class=\"frac\"><span>11</span><span>12</span></span> é o que já foi pintado. A pergunta pede o que falta.",
+      "C": "Foram somados cima com cima e baixo com baixo, e falta tirar do muro inteiro.",
+      "D": "Foram somados cima com cima e baixo com baixo (<span class=\"frac\"><span>3</span><span>7</span></span>) antes de tirar do inteiro."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Sábado",
+        "rotuloDireita": "Domingo",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 4,
+            "pintadas": 1
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 3,
+            "pintadas": 2
+          }
+        }
+      },
+      "descricao": "Duas barras do mesmo tamanho. Sábado: dividida em 4 partes iguais, com 1 pintada. Domingo: dividida em 3 partes iguais, com 2 pintadas."
+    }
+  },
+  {
+    "id": "b07_q12",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 7 (descritor antigo D25)"
+    },
+    "enunciado": "A tabela mostra que fração do dia Carla gasta em cada atividade. Que fração do dia sobra livre para ela?",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>13</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>5</span><span>12</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Com denominador 12: <span class=\"frac\"><span>4</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> + <span class=\"frac\"><span>2</span><span>12</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span>. Sobrou <span class=\"frac\"><span>12</span><span>12</span></span> − <span class=\"frac\"><span>9</span><span>12</span></span> = <span class=\"frac\"><span>3</span><span>12</span></span>, que simplificado por 3 é <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>4</span></span>. Somando as atividades: <span class=\"frac\"><span>4</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> + <span class=\"frac\"><span>2</span><span>12</span></span> = <span class=\"frac\"><span>9</span><span>12</span></span>. O tempo livre é <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "explicacao_alternativas": {
+      "A": "<span class=\"frac\"><span>3</span><span>4</span></span> é o tempo ocupado. A pergunta pede o tempo livre.",
+      "B": "Foram somados cima com cima e baixo com baixo. Use denominador 12.",
+      "D": "Faltou contar as tarefas e esportes (<span class=\"frac\"><span>1</span><span>6</span></span>)."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Dia de Carla",
+        "cabecalho": [
+          "Atividade",
+          "Fração do dia"
+        ],
+        "linhas": [
+          [
+            "Dormir",
+            "1/3"
+          ],
+          [
+            "Escola",
+            "1/4"
+          ],
+          [
+            "Tarefas e esportes",
+            "1/6"
+          ]
+        ]
+      },
+      "descricao": "Tabela do dia de Carla: dormir, 1/3 do dia; escola, 1/4 do dia; tarefas e esportes, 1/6 do dia."
+    }
+  },
+  {
+    "id": "b08_q03",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "A barra inteira representa 1 metro. A parte pintada mostra o tamanho de um pedaço de fita. Quantos metros de fita há em 3 pedaços iguais a esse?",
+    "alternativas": [
+      "<span class=\"frac\"><span>6</span><span>21</span></span>",
+      "<span class=\"frac\"><span>5</span><span>7</span></span>",
+      "<span class=\"frac\"><span>2</span><span>21</span></span>",
+      "<span class=\"frac\"><span>6</span><span>7</span></span>"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! Multiplicamos o inteiro apenas pelo numerador: 3 × <span class=\"frac\"><span>2</span><span>7</span></span> = <span class=\"frac\"><span>6</span><span>7</span></span> de metro.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>6</span><span>7</span></span>. Como 3 = <span class=\"frac\"><span>3</span><span>1</span></span>, multiplicamos 3 × 2 = 6 e mantemos o denominador 7.",
+    "explicacao_alternativas": {
+      "A": "O denominador também foi multiplicado. Como 3 = <span class=\"frac\"><span>3</span><span>1</span></span>, só o numerador muda.",
+      "B": "Foi somado 2 + 3. São 3 pedaços de <span class=\"frac\"><span>2</span><span>7</span></span>: 3 × 2 = 6.",
+      "C": "Foi feita uma divisão. São 3 pedaços, então se multiplica."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 7,
+        "pintadas": 2
+      },
+      "descricao": "Barra que representa 1 metro, dividida em 7 partes iguais, com 2 partes pintadas."
+    }
+  },
+  {
+    "id": "b08_q04",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "A barra inteira representa uma caixa com 30 bombons. A parte pintada mostra os que são de morango. Quantos bombons são de morango?",
+    "alternativas": [
+      "75",
+      "15",
+      "18",
+      "12"
+    ],
+    "correta": "D",
+    "explicacao_acerto": "Correto! 30 ÷ 5 = 6, e 6 × 2 = 12 bombons.",
+    "explicacao_erro": "A resposta certa é 12. Divida o total pelo denominador (30 ÷ 5 = 6) e multiplique pelo numerador (6 × 2 = 12).",
+    "explicacao_alternativas": {
+      "A": "A fração foi invertida (5/2 de 30). 2/5 de 30 é 30 ÷ 5 × 2 = 12.",
+      "B": "15 é a metade de 30. <span class=\"frac\"><span>2</span><span>5</span></span> é menos que a metade.",
+      "C": "18 são os <span class=\"frac\"><span>3</span><span>5</span></span> que não são de morango."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 5,
+        "pintadas": 2
+      },
+      "descricao": "Barra que representa a caixa de bombons, dividida em 5 partes iguais, com 2 partes pintadas."
+    }
+  },
+  {
+    "id": "b08_q08",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "A barra inteira representa 1 litro, e a parte pintada mostra o suco que há em uma garrafa. Maria bebeu metade desse suco. Que fração de litro ela bebeu?",
+    "alternativas": [
+      "<span class=\"frac\"><span>3</span><span>2</span></span>",
+      "<span class=\"frac\"><span>1</span><span>4</span></span>",
+      "<span class=\"frac\"><span>3</span><span>8</span></span>",
+      "<span class=\"frac\"><span>4</span><span>6</span></span>"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! Metade de <span class=\"frac\"><span>3</span><span>4</span></span> é (<span class=\"frac\"><span>1</span><span>2</span></span>) × (<span class=\"frac\"><span>3</span><span>4</span></span>) = <span class=\"frac\"><span>3</span><span>8</span></span> de litro.",
+    "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>3</span><span>8</span></span>. Calcular <span class=\"frac\"><span>1</span><span>2</span></span> de <span class=\"frac\"><span>3</span><span>4</span></span> significa multiplicar: (<span class=\"frac\"><span>1</span><span>2</span></span>) × (<span class=\"frac\"><span>3</span><span>4</span></span>) = <span class=\"frac\"><span>3</span><span>8</span></span>.",
+    "explicacao_alternativas": {
+      "A": "Foi feita uma divisão. Metade de algo é multiplicar por <span class=\"frac\"><span>1</span><span>2</span></span>.",
+      "B": "Foi feito <span class=\"frac\"><span>3</span><span>4</span></span> − <span class=\"frac\"><span>1</span><span>2</span></span>. Metade de <span class=\"frac\"><span>3</span><span>4</span></span> é <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span>.",
+      "D": "Foram somados cima com cima e baixo com baixo. Metade de <span class=\"frac\"><span>3</span><span>4</span></span> é <span class=\"frac\"><span>1</span><span>2</span></span> × <span class=\"frac\"><span>3</span><span>4</span></span>."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 4,
+        "pintadas": 3
+      },
+      "descricao": "Barra que representa 1 litro, dividida em 4 partes iguais, com 3 partes pintadas."
+    }
+  },
+  {
+    "id": "b08_q10",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "A barra inteira representa um livro de 180 páginas. A parte pintada mostra o que Rafael já leu. Quantas páginas ainda faltam para ele terminar a leitura?",
+    "alternativas": [
+      "30 páginas",
+      "150 páginas",
+      "36 páginas",
+      "144 páginas"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Se ele leu <span class=\"frac\"><span>5</span><span>6</span></span>, falta <span class=\"frac\"><span>1</span><span>6</span></span>. Como 180 ÷ 6 = 30, faltam 30 páginas.",
+    "explicacao_erro": "A resposta certa é 30 páginas. <span class=\"frac\"><span>5</span><span>6</span></span> de 180 são 150 páginas (já lidas); logo, faltam 180 − 150 = 30 páginas.",
+    "explicacao_alternativas": {
+      "B": "150 são as páginas já lidas. A pergunta pede as que faltam.",
+      "C": "Foi feito 180 ÷ 5. O denominador é 6: falta <span class=\"frac\"><span>1</span><span>6</span></span> do livro.",
+      "D": "Foi usado 180 ÷ 5 = 36. O denominador é 6: <span class=\"frac\"><span>5</span><span>6</span></span> de 180 = 150."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 6,
+        "pintadas": 5
+      },
+      "descricao": "Barra que representa o livro, dividida em 6 partes iguais, com 5 partes pintadas."
+    }
+  },
+  {
+    "id": "b08_q13",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 8 (descritor antigo D25)"
+    },
+    "enunciado": "A barra inteira representa o dinheiro que Pedro tinha. A parte pintada mostra o que ele gastou, e ele ainda ficou com R$ 40,00. Quanto dinheiro Pedro tinha inicialmente?",
+    "alternativas": [
+      "R$ 66,00",
+      "R$ 100,00",
+      "R$ 200,00",
+      "R$ 24,00"
+    ],
+    "correta": "B",
+    "explicacao_acerto": "Correto! Se gastou <span class=\"frac\"><span>3</span><span>5</span></span>, sobraram <span class=\"frac\"><span>2</span><span>5</span></span>, que valem R$ 40. Então <span class=\"frac\"><span>1</span><span>5</span></span> vale R$ 20, e o total (<span class=\"frac\"><span>5</span><span>5</span></span>) é 5 × 20 = R$ 100,00.",
+    "explicacao_erro": "A resposta certa é R$ 100,00. Os R$ 40 que sobraram correspondem a <span class=\"frac\"><span>2</span><span>5</span></span> do total. Assim, <span class=\"frac\"><span>1</span><span>5</span></span> = R$ 20, e <span class=\"frac\"><span>5</span><span>5</span></span> = R$ 100.",
+    "explicacao_alternativas": {
+      "A": "40 foi dividido por <span class=\"frac\"><span>3</span><span>5</span></span>. Mas R$ 40 é a parte que sobrou, <span class=\"frac\"><span>2</span><span>5</span></span>.",
+      "C": "Foi feito 40 × 5, como se R$ 40 fosse <span class=\"frac\"><span>1</span><span>5</span></span>. R$ 40 são <span class=\"frac\"><span>2</span><span>5</span></span>.",
+      "D": "Foi calculado 3/5 de 40. Os R$ 40 são os 2/5 que sobraram: 1/5 = R$ 20, e o total é R$ 100."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 5,
+        "pintadas": 3
+      },
+      "descricao": "Barra que representa o dinheiro de Pedro, dividida em 5 partes iguais, com 3 partes pintadas."
+    }
+  },
+  {
+    "id": "b09_q03",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "A tabela mostra os preços de uma lanchonete. Quanto custam um salgado e um suco juntos?",
+    "alternativas": [
+      "R$ 7,25",
+      "R$ 8,75",
+      "R$ 7,75",
+      "R$ 1,25"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 4,50 + 3,25 = 7,75 reais.",
+    "explicacao_erro": "A resposta certa é R$ 7,75. Somando os centavos (50 + 25 = 75) e os reais (4 + 3 = 7), temos R$ 7,75.",
+    "explicacao_alternativas": {
+      "A": "Confira os centavos: 50 + 25 = 75.",
+      "B": "Confira os reais: 4 + 3 = 7.",
+      "D": "Foi feita a subtração. \"Os dois juntos\" pede soma."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Lanchonete",
+        "cabecalho": [
+          "Produto",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Salgado",
+            "R$ 4,50"
+          ],
+          [
+            "Suco",
+            "R$ 3,25"
+          ]
+        ]
+      },
+      "descricao": "Tabela de preços da lanchonete: salgado, R$ 4,50; suco, R$ 3,25."
+    }
+  },
+  {
+    "id": "b09_q11",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "media",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "A tabela mostra os tempos dos três atletas de uma equipe em uma corrida de revezamento. Qual foi o tempo total da equipe?",
+    "alternativas": [
+      "35,30 s",
+      "36,20 s",
+      "36,30 s",
+      "25,48 s"
+    ],
+    "correta": "C",
+    "explicacao_acerto": "Correto! 12,45 + 11,80 + 12,05 = 36,30 segundos.",
+    "explicacao_erro": "A resposta certa é 36,30 s. Lembre-se de escrever 11,8 como 11,80 para alinhar corretamente as casas decimais.",
+    "explicacao_alternativas": {
+      "A": "Faltou o \"vai um\" dos décimos para os inteiros.",
+      "B": "Faltou o \"vai um\" dos centésimos: 5 + 0 + 5 = 10.",
+      "D": "O 11,8 foi alinhado errado. Escreva 11,80, vírgula sob vírgula."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Revezamento",
+        "cabecalho": [
+          "Atleta",
+          "Tempo"
+        ],
+        "linhas": [
+          [
+            "1º",
+            "12,45 s"
+          ],
+          [
+            "2º",
+            "11,8 s"
+          ],
+          [
+            "3º",
+            "12,05 s"
+          ]
+        ]
+      },
+      "descricao": "Tabela do revezamento: 1º atleta, 12,45 segundos; 2º atleta, 11,8 segundos; 3º atleta, 12,05 segundos."
+    }
+  },
+  {
+    "id": "b09_q15",
+    "habilidade": "9N2.1",
+    "tipo": "multipla_escolha",
+    "dificuldade": "dificil",
+    "contextualizada": true,
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "autoral",
+      "referencia": "app 2026, bloco 9 (descritor antigo D25)"
+    },
+    "enunciado": "A tabela mostra o peso de uma caixa vazia e o peso dela com 12 pacotes iguais de café dentro. Quanto pesa cada pacote de café?",
+    "alternativas": [
+      "0,50 kg",
+      "0,54 kg",
+      "5,00 kg",
+      "0,45 kg"
+    ],
+    "correta": "A",
+    "explicacao_acerto": "Correto! Só os pacotes pesam 6,45 − 0,45 = 6,00 kg. Dividindo por 12 pacotes: 6 ÷ 12 = 0,50 kg (500 g).",
+    "explicacao_erro": "A resposta certa é 0,50 kg. Primeiro tire o peso da caixa vazia (6,45 − 0,45 = 6 kg) e depois divida 6 kg por 12 pacotes (0,5 kg).",
+    "explicacao_alternativas": {
+      "B": "Faltou tirar o peso da caixa antes de dividir.",
+      "C": "6 ÷ 12 dá menos que 1: são 0,5 kg.",
+      "D": "0,45 kg é o peso da caixa vazia."
+    },
+    "arquivo": "questoes/9N2.1.json",
+    "habilidadeDoArquivo": "9N2.1",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Pesagem",
+        "cabecalho": [
+          "Caixa",
+          "Peso"
+        ],
+        "linhas": [
+          [
+            "Vazia",
+            "0,45 kg"
+          ],
+          [
+            "Com 12 pacotes",
+            "6,45 kg"
+          ]
+        ]
+      },
+      "descricao": "Tabela da pesagem: caixa vazia, 0,45 kg; caixa com 12 pacotes, 6,45 kg."
+    }
+  }
+]

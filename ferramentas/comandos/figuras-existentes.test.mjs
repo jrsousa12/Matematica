@@ -8,8 +8,8 @@ import { novaCaixa } from './caixa.mjs';
 let cx;
 before(() => {
   cx = novaCaixa();
-  ['9N2.3', '9A2.1'].flatMap((h) => [`conteudo-2027/rascunho/figuras-${h}.json`, `materiais/lotes/figuras-${h}.md`, `materiais/lotes/figuras-${h}`]).forEach((a) => cx.apagar(a));   // o que já foi gerado de verdade não vale aqui
-  // O banco de verdade já tem as figuras aprovadas (21/12/2026). Na caixa, as duas habilidades voltam ao estado de antes (sem figura, enunciado antigo).
+  ['9N2.3', '9A2.1', '9N1.5-2', '9N2.1-2'].flatMap((h) => [`conteudo-2027/rascunho/figuras-${h}.json`, `materiais/lotes/figuras-${h}.md`, `materiais/lotes/figuras-${h}`]).forEach((a) => cx.apagar(a));   // o que já foi gerado de verdade não vale aqui
+  // O banco de verdade já tem as figuras aprovadas (21/12/2026). Na caixa, as habilidades voltam ao estado de antes (sem figura, enunciado antigo).
   const antes = JSON.parse(readFileSync(new URL('./apoio/figuras-enunciados-antes.json', import.meta.url), 'utf8'));
   for (const [h, ids] of Object.entries(antes)) {
     const rel = `conteudo-2027/questoes/${h}.json`, banco = cx.lerJson(rel);
@@ -93,6 +93,42 @@ test('9A2.1: a tabela de duas colunas com o "?" entra no banco e os conferidores
   const d = cx.rodar(['ferramentas/aprovar-figuras.mjs', 'figuras-9A2.1']);
   assert.equal(d.status, 0, d.saida);
   assert.equal(cx.lerJson('conteudo-2027/questoes/9A2.1.json').filter((q) => q.figura).length, rasc.length);
+  for (const [script, args] of [['conferir-estrutura-2027.mjs', []], ['conferir-calculo.mjs', ['--2027']], ['conferir-figuras.mjs', []]]) {
+    const c = cx.rodar([`ferramentas/${script}`, ...args]);
+    assert.equal(c.status, 0, `${script}: ${c.saida.slice(-400)}`);
+  }
+});
+
+test('9N1.5 e 9N2.1, 2ª parte: --lote guarda a ficha antiga, a página mostra tudo e as migradas entram e sobrevivem à migração', () => {
+  const pagina = 'materiais/lotes/pagina-teste.html', lotes = ['figuras-9N1.5-2', 'figuras-9N2.1-2'];
+  const fichaAntiga = cx.ler('materiais/lotes/figuras-9N1.5.md');
+  for (const [h, n] of [['9N1.5', 34], ['9N2.1', 32]]) {
+    const r = cx.rodar(['ferramentas/figura-em-existente.mjs', '--habilidade', h, '--lote', `figuras-${h}-2`]);
+    assert.equal(r.status, 0, r.saida);
+    assert.equal(cx.lerJson(`conteudo-2027/rascunho/figuras-${h}-2.json`).length, n);
+  }
+  assert.equal(cx.ler('materiais/lotes/figuras-9N1.5.md'), fichaAntiga, 'a ficha já aprovada não muda');
+
+  assert.equal(cx.rodar(['ferramentas/pagina-figuras.mjs', ...lotes]).status, 1, 'sem --saida, avisa e para');
+  assert.match(cx.rodar(['ferramentas/pagina-figuras.mjs', 'nao-existe', '--saida', pagina]).saida, /Não existe o rascunho nao-existe/);
+  const p = cx.rodar(['ferramentas/pagina-figuras.mjs', ...lotes, '--saida', pagina]);
+  assert.equal(p.status, 0, p.saida);
+  const html = cx.ler(pagina);
+  assert.equal(html.match(/<article class="cartao"/g).length, 66);
+  assert.equal(html.match(/<div class="fig"><svg/g).length, 66, 'todo cartão tem a figura desenhada');
+  assert.match(html, /Resposta: verdadeiro/);
+  assert.match(html, /Resposta: 5\/8/);
+  assert.match(html, /B\) 749 \(certa\)/);
+
+  for (const lote of lotes) { const d = cx.rodar(['ferramentas/aprovar-figuras.mjs', lote]); assert.equal(d.status, 0, d.saida); }
+  const q = () => cx.lerJson('conteudo-2027/questoes/9N1.5.json').find((x) => x.id === 'b01_q06');
+  const aprovada = q();
+  assert.equal(aprovada.figura.molde, 'tabela');
+  assert.equal(aprovada.contextualizada, true);
+  const m = cx.rodar(['ferramentas/migrar-2027.mjs']);
+  assert.equal(m.status, 0, m.saida);
+  assert.deepEqual(q().figura, aprovada.figura, 'migrar de novo não apaga a figura');
+  assert.equal(q().enunciado, aprovada.enunciado);
   for (const [script, args] of [['conferir-estrutura-2027.mjs', []], ['conferir-calculo.mjs', ['--2027']], ['conferir-figuras.mjs', []]]) {
     const c = cx.rodar([`ferramentas/${script}`, ...args]);
     assert.equal(c.status, 0, `${script}: ${c.saida.slice(-400)}`);

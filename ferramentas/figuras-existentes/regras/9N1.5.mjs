@@ -1,8 +1,7 @@
-// Regras da 9N1.5 (operações com números reais): a habilidade é quase toda conta pura, então só 5 das questões próprias têm
-// dado que a figura pode mostrar. As demais ficam como estão: figura ali só repetiria a conta. As "b*" não têm contexto.
-import { candidatas } from './util.mjs';
-
-const tab = (titulo, cabecalho, linhas, descricao) => ({ molde: 'tabela', dados: { titulo, cabecalho, linhas }, descricao });
+// Regras da 9N1.5 (operações com números reais), escritas à mão: a habilidade é quase toda conta pura, então só entram as questões
+// em que a figura guarda o dado (ponto na reta, parte pintada, medida do retângulo, tabela) e o aluno precisa ler a figura para fazer a conta.
+// 1ª parte: questões próprias (23/12/2026). 2ª parte: migradas "b*" e as que faltavam para a metade visual (25/12/2026).
+import { ajustesManuais, tab, reta, barra, barras } from './util.mjs';
 
 const MANUAIS = {
   '9N1.5_q052': { enunciado: 'A tabela mostra as maçãs que um feirante vendeu em um dia. Quantas maçãs ele vendeu ao todo?',
@@ -15,14 +14,83 @@ const MANUAIS = {
     figura: { molde: 'fracao_barra', dados: { partes: 3, pintadas: 1 }, descricao: 'Fita representada por uma barra dividida em 3 pedaços iguais, com 1 pedaço pintado.' } },
   '9N1.5_q067': { enunciado: 'A tabela mostra a água de um tanque ao longo de um dia. À tarde, colocaram o dobro da quantidade retirada de manhã. Com quantos litros o tanque ficou?',
     figura: tab('Tanque', ['Momento', 'Água'], [['No início', '20 litros'], ['Retirada pela manhã', '4,5 litros']], 'Tabela do tanque: 20 litros no início e 4,5 litros retirados pela manhã.') },
+
+  // Pontos na reta numérica
+  b03_q01: { enunciado: 'A figura mostra o ponto A na reta numérica. Qual é o resultado de somar 4 ao número representado por A?',
+    figura: reta(-10, 0, 1, { A: -9 }, 'Reta numérica de −10 a 0, de 1 em 1, com o ponto A marcado em −9.') },
+  b03_q02: { enunciado: 'A figura mostra os pontos A e B na reta numérica. Qual é o valor de A + B?',
+    figura: reta(-9, 0, 1, { A: -7, B: -6 }, 'Reta numérica de −9 a 0, de 1 em 1, com o ponto A em −7 e o ponto B em −6.') },
+  b03_q04: { enunciado: 'A figura mostra o ponto A na reta numérica. Qual é o resultado de subtrair 12 do número representado por A?',
+    figura: reta(-2, 8, 1, { A: 5 }, 'Reta numérica de −2 a 8, de 1 em 1, com o ponto A marcado em 5.') },
+  b03_q06: { enunciado: 'A figura mostra os pontos A e B na reta numérica. Qual é o valor de A − B?',
+    figura: reta(-10, 10, 2, { A: 8, B: -6 }, 'Reta numérica de −10 a 10, de 2 em 2, com o ponto A em 8 e o ponto B em −6.') },
+  b03_q07: { enunciado: 'A figura mostra os pontos A e B na reta numérica. Qual é o valor de A − B?',
+    figura: reta(-20, 5, 5, { A: -15, B: -10 }, 'Reta numérica de −20 a 5, de 5 em 5, com o ponto A em −15 e o ponto B em −10.') },
+  b03_q15: { enunciado: 'A figura mostra os pontos a e b na reta numérica. Qual é o valor de a − b + (−5)?',
+    figura: reta(-14, -4, 1, { a: -12, b: -7 }, 'Reta numérica de −14 a −4, de 1 em 1, com o ponto a em −12 e o ponto b em −7.') },
+  b04_q02: { enunciado: 'A figura mostra os pontos A e B na reta numérica. Qual é o valor de A × B?',
+    figura: reta(-9, 1, 1, { A: -5, B: -7 }, 'Reta numérica de −9 a 1, de 1 em 1, com o ponto A em −5 e o ponto B em −7.') },
+  b04_q12: { enunciado: 'A figura mostra os pontos x e y na reta numérica. Qual é o valor de 2 · x · y?',
+    figura: reta(-6, 4, 1, { x: -4, y: -3 }, 'Reta numérica de −6 a 4, de 1 em 1, com o ponto x em −4 e o ponto y em −3.') },
+  b09_q10: { enunciado: 'A figura mostra os pontos A e B na reta numérica, que tem um tracinho no meio de cada intervalo. Qual é o valor de A ÷ B?',
+    figura: reta(0, 9, 1, { A: 7.5, B: 1.5 }, 'Reta numérica de 0 a 9, de 1 em 1, com um tracinho no meio de cada intervalo; o ponto A está em 7,5 e o ponto B em 1,5.', { subdivisoes: 1 }) },
+  '9N1.5_q001': { enunciado: 'Na reta numérica da figura, cada unidade está dividida em 4 partes iguais. Calcule A + B. Escreva a resposta como fração.',
+    figura: reta(-1, 1, 1, { A: -0.75, B: 0.5 }, 'Reta numérica de −1 a 1, com cada unidade dividida em 4 partes iguais; o ponto A está 3 partes à esquerda do zero e o ponto B, 2 partes à direita do zero.', { subdivisoes: 3 }) },
+
+  // Partes pintadas de barras
+  b07_q02: { enunciado: 'As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Calcule a fração de A menos a fração de B e simplifique o resultado.',
+    figura: barras(['Barra A', 7, 9], ['Barra B', 4, 9], 'Duas barras do mesmo tamanho, cada uma dividida em 9 partes iguais. Barra A: 7 partes pintadas. Barra B: 4 partes pintadas.') },
+  b07_q04: { enunciado: 'A parte pintada da figura representa uma fração da barra. Que fração falta pintar para completar a barra inteira?',
+    figura: barra(5, 8, 'Barra dividida em 8 partes iguais, com 5 partes pintadas.') },
+  b07_q07: { enunciado: 'As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Qual é o resultado da fração de A menos a fração de B?',
+    figura: barras(['Barra A', 3, 4], ['Barra B', 1, 2], 'Duas barras do mesmo tamanho. Barra A: dividida em 4 partes iguais, com 3 pintadas. Barra B: dividida em 2 partes iguais, com 1 pintada.') },
+  b07_q09: { enunciado: 'As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Calcule a soma dessas duas frações.',
+    figura: barras(['Barra A', 1, 3], ['Barra B', 2, 5], 'Duas barras do mesmo tamanho. Barra A: dividida em 3 partes iguais, com 1 pintada. Barra B: dividida em 5 partes iguais, com 2 pintadas.') },
+  b07_q15: { enunciado: 'Na figura, cada barra inteira vale 1, e as partes pintadas representam as frações A e B (a fração B passa de 1 inteiro). Qual fração somada com A resulta em B?',
+    figura: barras(['Fração A', 2, 3], ['Fração B', 5, 4], 'Fração A: uma barra dividida em 3 partes iguais, com 2 pintadas. Fração B: duas barras divididas em 4 partes iguais cada, com 5 partes pintadas no total.') },
+  '9N1.5_q057': { enunciado: 'As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Qual é o resultado da fração de A menos a fração de B?',
+    figura: barras(['Barra A', 5, 6], ['Barra B', 1, 3], 'Duas barras do mesmo tamanho. Barra A: dividida em 6 partes iguais, com 5 pintadas. Barra B: dividida em 3 partes iguais, com 1 pintada.') },
+  '9N1.5_q062': { enunciado: 'As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Calcule a soma dessas duas frações. Escreva a resposta como fração irredutível.',
+    figura: barras(['Barra A', 3, 8], ['Barra B', 1, 4], 'Duas barras do mesmo tamanho. Barra A: dividida em 8 partes iguais, com 3 pintadas. Barra B: dividida em 4 partes iguais, com 1 pintada.') },
+  b08_q05: { enunciado: 'As barras A e B têm o mesmo tamanho. Quantas vezes a parte pintada de B cabe na parte pintada de A?',
+    figura: barras(['Barra A', 1, 2], ['Barra B', 1, 4], 'Duas barras do mesmo tamanho. Barra A: dividida em 2 partes iguais, com 1 pintada. Barra B: dividida em 4 partes iguais, com 1 pintada.') },
+  '9N1.5_q065': { enunciado: 'As barras A e B têm o mesmo tamanho. A parte pintada de B cabe exatamente 4 vezes na parte pintada de A.',
+    figura: barras(['Barra A', 2, 3], ['Barra B', 1, 6], 'Duas barras do mesmo tamanho. Barra A: dividida em 3 partes iguais, com 2 pintadas. Barra B: dividida em 6 partes iguais, com 1 pintada.') },
+  b08_q11: { enunciado: 'A parte pintada da figura representa uma fração da barra. Divida essa fração por 5. Qual é o resultado?',
+    figura: barra(5, 6, 'Barra dividida em 6 partes iguais, com 5 partes pintadas.') },
+
+  // Medidas do retângulo
+  b08_q01: { contextualizada: true, enunciado: 'A figura mostra uma placa retangular e as medidas dos seus lados. Quantos metros quadrados tem a área dessa placa?',
+    figura: { molde: 'retangulo', dados: { base: 0.8, altura: 0.6667, rotuloBase: '4/5 m', rotuloAltura: '2/3 m' }, descricao: 'Placa retangular com lados de 4/5 de metro e 2/3 de metro.' } },
+  b09_q07: { contextualizada: true, enunciado: 'A figura mostra o tampo de uma mesa retangular. Quantos metros quadrados tem a área desse tampo?',
+    figura: { molde: 'retangulo', dados: { base: 0.6, altura: 1.4, rotuloBase: '0,6 m', rotuloAltura: '1,4 m' }, descricao: 'Tampo de mesa retangular com lados de 0,6 metro e 1,4 metro.' } },
+
+  // Tabelas
+  b01_q05: { contextualizada: true, enunciado: 'A tabela mostra quantas latinhas uma turma já juntou e a meta dela. Quantas latinhas faltam para chegar à meta?',
+    figura: tab('Coleta de latinhas', ['Latinhas', 'Quantidade'], [['Já juntadas', '430'], ['Meta', '700']], 'Tabela da coleta de latinhas: 430 já juntadas e meta de 700.') },
+  b01_q02: { contextualizada: true, enunciado: 'A tabela mostra o número de páginas de um livro e quantas Rita já leu. Quantas páginas faltam para ela terminar?',
+    figura: tab('Leitura de Rita', ['Páginas', 'Quantidade'], [['Do livro', '695'], ['Já lidas', '241']], 'Tabela da leitura de Rita: o livro tem 695 páginas e ela já leu 241.') },
+  b01_q06: { contextualizada: true, enunciado: 'A tabela mostra quantos ingressos de um show foram postos à venda e quantos foram vendidos. Quantos ingressos sobraram?',
+    figura: tab('Ingressos do show', ['Ingressos', 'Quantidade'], [['À venda', '1.408'], ['Vendidos', '659']], 'Tabela de ingressos do show: 1.408 à venda e 659 vendidos.') },
+  b01_q11: { contextualizada: true, enunciado: 'A tabela mostra os votos de cada chapa em uma eleição. Quantos votos as três chapas receberam ao todo?',
+    figura: tab('Eleição', ['Chapa', 'Votos'], [['1', '2.345'], ['2', '678'], ['3', '92']], 'Tabela da eleição: chapa 1, 2.345 votos; chapa 2, 678 votos; chapa 3, 92 votos.') },
+  '9N1.5_q051': { contextualizada: true, enunciado: 'A tabela mostra os quilômetros que uma caminhoneira percorreu em dois dias. Quantos quilômetros ela percorreu ao todo?',
+    figura: tab('Viagem', ['Dia', 'Quilômetros'], [['Segunda', '485'], ['Terça', '267']], 'Tabela da viagem: 485 quilômetros na segunda e 267 quilômetros na terça.') },
+  b02_q05: { contextualizada: true, enunciado: 'A tabela mostra quantos ovos foram recolhidos em um sítio e quantos cabem em cada caixa. Depois de encher o maior número possível de caixas, quantos ovos sobram?',
+    figura: tab('Ovos do sítio', ['Item', 'Quantidade'], [['Ovos recolhidos', '47'], ['Ovos por caixa', '6']], 'Tabela dos ovos do sítio: 47 ovos recolhidos e 6 ovos por caixa.') },
+  b03_q10: { contextualizada: true, enunciado: 'A tabela mostra quanto variou o saldo de pontos de um jogador em 4 rodadas. Qual é a soma dessas quatro variações?',
+    figura: tab('Saldo de pontos', ['Rodada', 'Variação'], [['1ª', '−10'], ['2ª', '+18'], ['3ª', '−12'], ['4ª', '+3']], 'Tabela do saldo de pontos: 1ª rodada, −10; 2ª rodada, +18; 3ª rodada, −12; 4ª rodada, +3.') },
+  b05_q07: { enunciado: 'A tabela mostra o valor de cada letra. Calcule o resultado de a × b + c ÷ d.',
+    figura: tab('Valores', ['a', 'b', 'c', 'd'], [['−5', '3', '20', '−4']], 'Tabela com o valor das letras: a vale −5, b vale 3, c vale 20 e d vale −4.') },
+  b09_q01: { contextualizada: true, enunciado: 'A tabela mostra a massa das frutas que Davi comprou. Quantos quilogramas de frutas ele comprou ao todo?',
+    figura: tab('Compra de Davi', ['Fruta', 'Massa'], [['Laranja', '3,4 kg'], ['Maçã', '2,35 kg']], 'Tabela da compra de Davi: laranja, 3,4 quilogramas; maçã, 2,35 quilogramas.') },
+  b09_q02: { contextualizada: true, enunciado: 'A tabela mostra o comprimento de duas fitas. Quantos metros a fita azul tem a mais que a verde?',
+    figura: tab('Fitas', ['Cor', 'Comprimento'], [['Azul', '8,6 m'], ['Verde', '3,2 m']], 'Tabela das fitas: azul, 8,6 metros; verde, 3,2 metros.') },
+  b09_q14: { contextualizada: true, enunciado: 'A tabela mostra os preços de uma cantina. Quantos reais 2 sucos custam a mais que 4 bombons?',
+    figura: tab('Cantina', ['Produto', 'Preço'], [['Suco', 'R$ 3,50'], ['Bombom', 'R$ 1,25']], 'Tabela de preços da cantina: suco, R$ 3,50; bombom, R$ 1,25.') },
+  '9N1.5_q056': { enunciado: 'A tabela mostra quantas laranjas havia em uma banca e em quantas sacolas elas foram divididas igualmente. Quantas laranjas ficaram em cada sacola? Escreva a resposta na forma decimal.',
+    figura: tab('Banca', ['Item', 'Quantidade'], [['Laranjas', '72'], ['Sacolas', '8']], 'Tabela da banca: 72 laranjas e 8 sacolas.') },
 };
 
 // Devolve a lista de ajustes { id, enunciado, figura } e as questões que ficaram sem regra (para o relatório).
-export function gerarAjustes(questoes) {
-  const ajustes = [], sem = [];
-  for (const q of candidatas(questoes, '9N1.5')) {
-    const r = MANUAIS[q.id];
-    if (r) ajustes.push({ id: q.id, ...r }); else sem.push(q.id);
-  }
-  return { ajustes, sem };
-}
+export const gerarAjustes = (questoes) => ajustesManuais(questoes, '9N1.5', MANUAIS);
