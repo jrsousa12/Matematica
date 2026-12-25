@@ -15,7 +15,7 @@ export const ponta = (x, y, r) => Array.from({ length: 10 }, (_, i) => {
 
 export function estrela(h, p, estado, aqui = false) {
   const visual = visualAtual();
-  if (visual !== 'ceu') { // Caderno (folha) e Arquipélago (ilha): só muda o desenho, o toque é o mesmo
+  if (visual !== 'ceu') { // Arquipélago (ilha): só muda o desenho, o toque é o mesmo
     return `<g class="estrela estrela--${estado}${aqui ? ' estrela--atual' : ''} mv mv--${visual}" data-estrela="${esc(h.codigo)}">
       <circle class="estrela__toque" cx="${p.x}" cy="${p.y}" r="5.5"/>${formaDoPonto(visual, p, estado)}</g>`;
   }

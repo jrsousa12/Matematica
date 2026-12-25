@@ -23,10 +23,11 @@ test('aviso dos visuais novos: sem localStorage (bloqueado ou ausente) não apar
   assert.equal(mostrarAvisoVisuais(), false);
 });
 
-test('P1e: Caderno e Arquipélago só no app de teste; avisos sem localStorage não aparecem', async () => {
+test('P1e: Arquipélago só no app de teste; avisos sem localStorage não aparecem', async () => {
   const { visuaisLiberados, IDS_VISUAIS, mostrarAvisoPassagem, mostrarAvisoVisuais, marcarAvisoPassagem } = await import('../js/db/preferencias.js');
   assert.deepEqual(visuaisLiberados(false), ['ceu']);
   assert.deepEqual(visuaisLiberados(true), IDS_VISUAIS);
+  assert.deepEqual(IDS_VISUAIS, ['ceu', 'arquipelago'], 'o Caderno de campo foi excluído');
   assert.equal(mostrarAvisoPassagem(true), false, 'no app de teste não há passagem');
   assert.equal(mostrarAvisoPassagem(false), false, 'sem localStorage');
   assert.equal(mostrarAvisoVisuais(false), false, 'no principal não há "Novos visuais"');

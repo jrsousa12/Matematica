@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.30.0';
+const VERSAO = 'mat9-v2.31.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -43,7 +43,7 @@ const ARQUIVOS = [
   'css/estados.css',
   'css/questao-ceu.css',
   'css/telas-grandes.css',
-  'css/visual-ceu.css', 'css/tokens-caderno.css', 'css/tokens-caderno-escuro.css', 'css/visual-caderno.css', 'css/tokens-arquipelago.css', 'css/tokens-arquipelago-escuro.css', 'css/visual-arquipelago.css',
+  'css/visual-ceu.css', 'css/tokens-arquipelago.css', 'css/tokens-arquipelago-escuro.css', 'css/visual-arquipelago.css',
   'css/configuracoes.css',
   'css/acessorios.css', 'js/motor/acessorios.js', 'js/ui/perfil-acessorios.js', 'icons/acessorios/bone.svg', 'icons/acessorios/oculos.svg', 'icons/acessorios/fone.svg', 'icons/acessorios/capa.svg', 'icons/acessorios/adesivo-planeta.svg', 'icons/acessorios/adesivo-raio.svg', 'icons/acessorios/capacete-dourado.svg', 'icons/acessorios/mochila-jato.svg',
   'css/abas.css', 'css/selos.css', 'js/motor/selos.js', 'js/ui/selos.js',

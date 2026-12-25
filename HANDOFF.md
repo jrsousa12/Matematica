@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (24/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.30.0; `main` em 2.26.5; painel 1.18.0.** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) e a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
+| App do aluno | **`teste` em 2.31.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) e a 2.31.0 (Caderno de campo excluído, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
@@ -49,6 +49,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 **Feito (app 2.29.0, 25/12/2026, no `teste`): 18 miniaturas nos cartões de jogos e laboratórios**, aprovadas pelo professor (prévia 2: https://claude.ai/artifact/KNL5puMH68JN5h6x4J11bH). Desenhos em `js/ui/miniaturas.js`, cores `--mini-*`; no celular são sempre 2 cartões por linha. Subtítulo do Simulador de sorte: "Cara ou coroa na prática". Corrigida a rolagem lateral dos Laboratórios em celular de 320 px no visual Caderno.
 
 **Feito (app 2.30.0, 25/12/2026, no `teste`): figuras em 66 questões que já existiam**, aprovadas pelo professor sem tirar nenhuma: 34 na 9N1.5 e 32 na 9N2.1 (quase todas migradas, `b*`). Página: https://claude.ai/artifact/RVdm7TraXJoY6EVjPdcFEF; fichas `figuras-9N1.5-2.md` e `figuras-9N2.1-2.md`. Com isso, o item "sem data" do plano está completo e **todas as habilidades têm metade ou mais das questões com apoio visual**.
+
+**Feito (app 2.31.0 e painel 1.18.1, 25/12/2026, no `teste`): visual Caderno de campo excluído**, por ordem do professor. Restam a Constelação e o Arquipélago (só no app de teste). O caderno de erros continua. Detalhes: `REFERENCIA.md`, "Caderno de campo excluído".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 0. **Figurinhas e cartas V4 (app 2.28.0):** testar no app de teste e dizer se passa ao principal.

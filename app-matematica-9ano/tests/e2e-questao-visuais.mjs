@@ -1,11 +1,11 @@
-// Ponta a ponta de Questão, Correção, Resultado e Lição nos visuais Caderno e Arquipélago (Etapa 2 do V6, partes B1 e B2):
+// Ponta a ponta de Questão, Correção, Resultado e Lição no visual Arquipélago (Etapa 2 do V6, partes B1 e B2):
 // progresso com marcas desenhadas numa linha só, selo da correção colorido (não preto), desenho do topo do Resultado,
 // texto dos cartões sem a cor branca do mar e progresso da lição desenhado; sem rolagem lateral.
 // Uso (sobe o próprio servidor do app de teste):  node tests/e2e-questao-visuais.mjs
 import { readFileSync } from 'node:fs';
 import { chromium, conferidor, novaPessoa, servirTester } from './auxiliar-e2e.mjs';
 
-// Caderno e Arquipélago só existem no app de teste (repaginação P1e).
+// O Arquipélago só existe no app de teste (repaginação P1e).
 const T = await servirTester(8096);
 
 const licao = JSON.parse(readFileSync(new URL('../../conteudo-2027/licoes/9N1.5.json', import.meta.url))).find((l) => l.id === '9N1.5_l01');
@@ -13,7 +13,7 @@ const licao = JSON.parse(readFileSync(new URL('../../conteudo-2027/licoes/9N1.5.
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
 for (const esquema of ['light', 'dark']) {
-  for (const v of ['caderno', 'arquipelago']) {
+  for (const v of ['arquipelago']) {
     const P = await novaPessoa(browser, '2027-02-15', { url: T.url, viewport: { width: 360, height: 740 }, colorScheme: esquema });
     const { page } = P;
     await P.abrir(); await P.cadastrar('Aluno Questão');
@@ -23,7 +23,7 @@ for (const esquema of ['light', 'dark']) {
     await page.waitForSelector('[data-formato]');
     const nome = `${esquema}, ${v}`;
     ok(await page.locator('.pontos span').count() === 8, `${nome}: 8 marcas de progresso`);
-    ok(await page.locator('.pontos .atual svg').count() === 1, `${nome}: a atual tem desenho próprio (lápis ou barquinho)`);
+    ok(await page.locator('.pontos .atual svg').count() === 1, `${nome}: a atual tem desenho próprio (barquinho)`);
     const caixa = await page.evaluate(() => { const r = document.querySelector('.pontos').getBoundingClientRect(); return r.height; });
     ok(caixa < 40, `${nome}: o progresso cabe numa linha só (${Math.round(caixa)} px)`);
     await P.responder(false); await page.waitForSelector('#proxima');
@@ -36,7 +36,7 @@ for (const esquema of ['light', 'dark']) {
     // Resultado: desenho do topo, uma marca desenhada por questão e cartões com texto escuro
     await page.click('#proxima'); await P.responderSessao();
     await page.waitForSelector('.rv');
-    ok(await page.locator(`.rv--${v === 'caderno' ? 'caderno' : 'ilha'}`).count() === 1, `${nome}: Resultado com desenho próprio no topo`);
+    ok(await page.locator('.rv--ilha').count() === 1, `${nome}: Resultado com desenho próprio no topo`);
     ok(await page.locator('.tela-ceu > .pilha-sm .pontos span svg').count() === 8, `${nome}: Resultado com as 8 marcas desenhadas`);
     const cor = await page.evaluate(() => getComputedStyle([...document.querySelectorAll('.card.pilha-sm p')].at(-1) || document.body).color);
     ok(cor !== 'rgb(255, 255, 255)', `${nome}: texto dos cartões não fica branco (${cor})`);

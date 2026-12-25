@@ -7,7 +7,6 @@ import { toast } from './comum.js';
 
 const DESCRICOES = {
   ceu: 'Céu estrelado à noite com estrelas por habilidade e folha limpa para estudar.',
-  caderno: 'Folha quadriculada com espiral, margem vermelha, post-its e marca-texto.',
   arquipelago: 'Ilhas no mar azul, placas de pergaminho, bandeira da missão e farol.'
 };
 

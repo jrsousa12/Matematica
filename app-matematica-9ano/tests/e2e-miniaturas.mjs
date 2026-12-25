@@ -1,4 +1,4 @@
-// Ponta a ponta das miniaturas de "Jogos e laboratórios": as duas telas, nos 3 visuais, claro e escuro, celular e tablet.
+// Ponta a ponta das miniaturas de "Jogos e laboratórios": as duas telas, nos 2 visuais, claro e escuro, celular e tablet.
 // Uso (sobe o próprio servidor do app de teste):  node tests/e2e-miniaturas.mjs [--fotos]  (fotos em ferramentas/saida/fotos-miniaturas/)
 import { mkdirSync } from 'node:fs';
 import { chromium, conferidor, novaPessoa, servirTester } from './auxiliar-e2e.mjs';
@@ -37,7 +37,7 @@ await Promise.all(['light', 'dark'].map(async (esquema) => {
     await P.abrir(rota);
     await page.waitForSelector('.lab-card .mini');
     ok(await page.locator('.lab-card .mini').count() === total, `${esquema} ${rota}: ${total} miniaturas`);
-    for (const visual of ['ceu', 'caderno', 'arquipelago']) {
+    for (const visual of ['ceu', 'arquipelago']) {
       await page.evaluate((v) => { document.documentElement.dataset.visual = v; }, visual);
       for (const largura of [320, 360, 820]) {
         await page.setViewportSize({ width: largura, height: 740 });

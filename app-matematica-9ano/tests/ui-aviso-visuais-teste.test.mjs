@@ -14,10 +14,11 @@ const elemento = (filhos = {}) => ({
   remove() { this.removido = true; }
 });
 
-test('teste: o cartão mostra a prévia dos três visuais', () => {
+test('teste: o cartão mostra a prévia dos dois visuais', () => {
   const html = cartaoNovosVisuais();
   assert.match(html, /data-aviso-visuais/);
-  assert.equal((html.match(/<figure>/g) || []).length, 3, 'uma prévia por visual');
+  assert.equal((html.match(/<figure>/g) || []).length, 2, 'uma prévia por visual');
+  assert.doesNotMatch(html, /Caderno/, 'o Caderno de campo foi excluído');
   assert.match(html, /href="#\/visual"/);
 });
 
@@ -39,6 +40,6 @@ test('teste: "Conhecer" marca como visto, e "Agora não" também tira o cartão'
 
 test('teste: quem já escolheu um visual não vê o aviso', () => {
   for (const k of Object.keys(mem)) delete mem[k];
-  mem.teste_mat9_visual = 'caderno';
+  mem.teste_mat9_visual = 'arquipelago';
   assert.equal(cartaoNovosVisuais(), '');
 });

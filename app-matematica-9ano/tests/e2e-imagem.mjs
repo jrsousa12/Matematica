@@ -95,9 +95,9 @@ await page.evaluate(async (q) => {
 }, Q('9N1.7_q904'));
 ok(await page.locator('#f img.folha__imagem').getAttribute('alt') === 'Triângulo retângulo com base 4 cm e altura 3 cm.', 'a folha impressa leva a imagem');
 
-// ---- Fotos nos 3 visuais, claro e escuro
+// ---- Fotos nos 2 visuais, claro e escuro
 if (FOTOS) {
-  for (const visual of ['ceu', 'caderno', 'ilhas']) for (const tema of ['claro', 'escuro']) {
+  for (const visual of ['ceu', 'arquipelago']) for (const tema of ['claro', 'escuro']) {
     const c2 = await browser.newContext({ viewport: { width: 390, height: 800 }, serviceWorkers: 'block', colorScheme: tema === 'escuro' ? 'dark' : 'light' });
     const p = await c2.newPage();
     await p.route('**/imagens/2027/**', (r) => r.fulfill({ status: 200, contentType: 'image/svg+xml', body: SVG }));

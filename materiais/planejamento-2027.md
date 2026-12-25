@@ -215,6 +215,8 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **Falas dos mascotes e figurinhas novas:** no `main` desde 24/12/2026 (app 2.26.5).
 
+**Visual Caderno de campo excluído (25/12):** app 2.31.0 (`teste`), por ordem do professor.
+
 **Falta, na ordem:**
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).
 2. **Até 3 semanas antes de cada bimestre (2º ao 4º):** professor revisa as fichas; figuras nas lições.

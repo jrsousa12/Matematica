@@ -4,7 +4,7 @@ Levantamento em 24 perguntas (6 rodadas). Ainda **sem código**: o próximo pass
 
 ## Rumo
 
-- **Um visual só para os alunos: a Constelação, repaginada.** Caderno de campo e Arquipélago ficam guardados no código e continuam disponíveis **só no app de teste**.
+- **Um visual só para os alunos: a Constelação, repaginada.** O Arquipélago fica guardado no código, **só no app de teste**; o Caderno de campo foi excluído em 25/12/2026 (app 2.31.0).
 - Referência: **Duolingo**, com acabamento **premium**.
 - Incomoda hoje: parece antigo/amador, não se acham as coisas, telas paradas, falta sensação premium.
 - **Primeira tela a ficar pronta: Início.** A tela da Questão só depois da Início aprovada.

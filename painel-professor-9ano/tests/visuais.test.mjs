@@ -7,8 +7,9 @@ import { montarDetalhe } from '../js/analytics/detalhe-aluno.js';
 const comVisual = (visual) => ({ liberacao: { preferencias: { visual } } });
 
 test('lê o visual das preferências e ignora valor desconhecido ou ausente', () => {
-  assert.equal(visualDoAluno(comVisual('caderno')), 'caderno');
+  assert.equal(visualDoAluno(comVisual('arquipelago')), 'arquipelago');
   assert.equal(visualDoAluno(comVisual('xadrez')), null);
+  assert.equal(visualDoAluno(comVisual('caderno')), null, 'o Caderno foi excluído: arquivo antigo vira não informado');
   assert.equal(visualDoAluno({ liberacao: { preferencias: null } }), null);
   assert.equal(visualDoAluno({ liberacao: null }), null);
   assert.equal(nomeDoVisual('arquipelago'), 'Arquipélago');
@@ -16,8 +17,8 @@ test('lê o visual das preferências e ignora valor desconhecido ou ausente', ()
 });
 
 test('conta a turma e acha o visual mais usado', () => {
-  const v = contarVisuais([comVisual('ceu'), comVisual('caderno'), comVisual('caderno'), { liberacao: null }]);
-  assert.deepEqual(v, { ceu: 1, caderno: 2, arquipelago: 0, sem: 1, maisUsado: 'caderno' });
+  const v = contarVisuais([comVisual('ceu'), comVisual('arquipelago'), comVisual('arquipelago'), { liberacao: null }]);
+  assert.deepEqual(v, { ceu: 1, arquipelago: 2, sem: 1, maisUsado: 'arquipelago' });
   assert.equal(contarVisuais([{ liberacao: null }]).maisUsado, null);
 });
 

@@ -1,5 +1,7 @@
 # Plano V6: o aluno escolhe o visual (A, B ou C)
 
+> **25/12/2026: o visual C, Caderno de campo, foi excluído por ordem do professor.** Este plano fica só como história.
+
 Ideia do professor (11/12/2026), depois de ver as pranchas da V6.0: em vez de escolher uma direção, o app
 tem **as três** e o **aluno escolhe** no começo, com prévia, e pode trocar depois em Configurações.
 Complementa `plano-visual-v6.md` (as partes V6.1 a V6.11 continuam, agora feitas nas três direções).

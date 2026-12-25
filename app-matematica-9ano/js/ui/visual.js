@@ -1,19 +1,17 @@
 // Visual do app (V6): marca <html data-visual="..."> (tokens-*.css e visual-*.css leem a marca),
 // cor da barra do navegador, ícones da barra de baixo e palavras próprias de cada visual.
-// Constelação ('ceu') para todos; Caderno e Arquipélago só no app de teste (repaginação P1e).
+// Constelação ('ceu') para todos; Arquipélago só no app de teste (repaginação P1e). O Caderno de campo foi excluído em 25/12/2026.
 import { lerVisual, visuaisLiberados } from '../db/preferencias.js';
 import { ICONES_CEU } from './icones-ceu.js';
-import { ICONES_CADERNO, ICONES_ARQUIPELAGO } from './icones-visuais.js';
+import { ICONES_ARQUIPELAGO } from './icones-visuais.js';
 
 export const VISUAIS = {
   ceu: { nome: 'Constelação', corBarra: '#0b1240', icones: ICONES_CEU },
-  caderno: { nome: 'Caderno de campo', corBarra: '#fdfaf0', icones: ICONES_CADERNO },
   arquipelago: { nome: 'Arquipélago', corBarra: '#0284c7', icones: ICONES_ARQUIPELAGO }
 };
 
 const PALAVRAS = {
   ceu: { niveis: ['Faísca', 'Cometa', 'Estrela', 'Constelação', 'Galáxia'], voltar: 'Voltar ao céu', mapa: 'Mapa do ano' },
-  caderno: { niveis: ['Rabisco', 'Esboço', 'Desenho', 'Projeto', 'Obra-prima'], voltar: 'Fechar o caderno', mapa: 'Sumário' },
   arquipelago: { niveis: ['Náufrago', 'Explorador', 'Navegador', 'Capitão', 'Almirante'], voltar: 'Voltar à ilha', mapa: 'Mapa do ano' }
 };
 

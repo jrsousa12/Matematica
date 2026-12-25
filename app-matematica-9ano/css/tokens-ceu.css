@@ -1,8 +1,8 @@
 /* Visual "Constelação" (V6, guia em materiais/guia-visual-constelacao.md).
    Vale quando <html data-visual="ceu">. Só cores e medidas; as regras ficam em visual-ceu.css.
    Dois "lugares": a FOLHA (estudo, cartões; padrão) e o CÉU (fundo do Início, Mapa e Perfil),
-   ligado por .ceu-contexto em visual-ceu.css. Os visuais Caderno e Arquipélago virão em tokens-caderno.css
-   e tokens-ilhas.css, com os mesmos nomes. */
+   ligado por .ceu-contexto em visual-ceu.css. O Arquipélago tem os mesmos nomes em
+   tokens-arquipelago.css. */
 :root[data-visual="ceu"] {
   --fonte: "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --fonte-titulo: "Baloo 2", "Lexend", system-ui, sans-serif;

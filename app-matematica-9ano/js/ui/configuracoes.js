@@ -48,7 +48,7 @@ export async function render(container) {
             <h1 class="sr">Configurações</h1>
       ${cartaoAjustes()}
       ${visuaisLiberados().length > 1 ? `<section class="card pilha-sm"><h2>Visual do app</h2>
-        <p class="pequeno suave">Atual: <strong>${VISUAIS[visualAtual()].nome}</strong>. Troque entre Constelação, Caderno e Arquipélago.</p>
+        <p class="pequeno suave">Atual: <strong>${VISUAIS[visualAtual()].nome}</strong>. Troque entre Constelação e Arquipélago.</p>
         <a class="botao botao--secundario botao--compacto" href="#/visual">Escolher visual</a>
       </section>` : ''}
       ${cartaoTema()}

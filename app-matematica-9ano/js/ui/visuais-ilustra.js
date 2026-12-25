@@ -1,16 +1,4 @@
-// Ilustrações SVG exclusivas dos visuais Caderno de campo e Arquipélago (Etapa 2 do V6).
-
-export function rabiscoCadernoSvg() {
-  return `<svg class="caderno-rabisco" viewBox="0 0 76 44" width="68" height="38" aria-hidden="true">
-    <text x="6" y="16" font-size="12" fill="currentColor" font-family="serif" font-style="italic">2</text>
-    <line x1="4" y1="21" x2="17" y2="21" stroke="currentColor" stroke-width="1.6"/>
-    <text x="6" y="34" font-size="12" fill="currentColor" font-family="serif" font-style="italic">3</text>
-    <text x="24" y="25" font-size="13" fill="currentColor">=</text>
-    <text x="41" y="16" font-size="12" fill="currentColor" font-family="serif" font-style="italic">6</text>
-    <line x1="39" y1="21" x2="52" y2="21" stroke="currentColor" stroke-width="1.6"/>
-    <text x="41" y="34" font-size="12" fill="currentColor" font-family="serif" font-style="italic">9</text>
-  </svg>`;
-}
+// Ilustrações SVG exclusivas do visual Arquipélago (Etapa 2 do V6).
 
 export function ilhaTopoSvg(bimestre = 1, nomeBim = 'Números') {
   const prox1 = bimestre < 4 ? bimestre + 1 : 1;
@@ -61,17 +49,6 @@ export function ilhaTopoSvg(bimestre = 1, nomeBim = 'Números') {
 }
 
 export function previaVisualSvg(id) {
-  if (id === 'caderno') {
-    return `<svg viewBox="0 0 180 96" width="100%" aria-hidden="true">
-      <rect width="180" height="96" rx="10" fill="#fdfaf0" stroke="#1e1b18" stroke-width="2.5"/>
-      <line x1="22" y1="0" x2="22" y2="96" stroke="#ef4444" stroke-width="1.5"/>
-      <circle cx="10" cy="20" r="3" fill="#1e1b18"/><circle cx="10" cy="48" r="3" fill="#1e1b18"/><circle cx="10" cy="76" r="3" fill="#1e1b18"/>
-      <rect x="36" y="16" width="128" height="62" rx="8" fill="#ffffff" stroke="#1e1b18" stroke-width="2.5"/>
-      <rect x="82" y="11" width="36" height="9" fill="#fde047" opacity="0.8"/>
-      <rect x="48" y="30" width="84" height="10" rx="3" fill="#fde047"/>
-      <rect x="48" y="49" width="104" height="18" rx="6" fill="#ffd23f" stroke="#1e1b18" stroke-width="2"/>
-    </svg>`;
-  }
   if (id === 'arquipelago') {
     return `<svg viewBox="0 0 180 96" width="100%" aria-hidden="true">
       <rect width="180" height="96" rx="10" fill="#0270b0" stroke="#2b2118" stroke-width="2.5"/>

@@ -36,7 +36,7 @@ export async function render(container, params, ctx, bimEscolhido = null) {
     <div class="pilha">
       <div class="pilha-sm">
         <h1>${palavra('mapa')}</h1>
-        <p class="suave pequeno">${visualAtual() === 'caderno' ? 'Cada folha é uma habilidade do caderno. Toque para abrir a lição ou praticar.' : (visualAtual() === 'arquipelago' ? 'Cada ilha é um bimestre e cada parada é uma habilidade.' : 'Cada estrela é uma habilidade. Ela acende quando você domina a habilidade. Toque numa estrela.')}</p>
+        <p class="suave pequeno">${visualAtual() === 'arquipelago' ? 'Cada ilha é um bimestre e cada parada é uma habilidade.' : 'Cada estrela é uma habilidade. Ela acende quando você domina a habilidade. Toque numa estrela.'}</p>
       </div>
       ${htmlTotal(mapa.bimestres)}
       ${htmlFileira(mapa.bimestres, escolhido)}

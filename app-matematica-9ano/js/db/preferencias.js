@@ -22,12 +22,12 @@ export function gravarLetra(valor) {
   return v;
 }
 
-// Visual do app (V6): 'ceu' (Constelação), 'caderno' e 'arquipelago' (Etapa 2; só no app de teste desde a P1e).
+// Visual do app (V6): 'ceu' (Constelação) e 'arquipelago' (só no app de teste desde a P1e).
 const CHAVE_VISUAL = chaveDoAluno('mat9_visual');
 export const VISUAL_PADRAO = 'ceu';
-export const IDS_VISUAIS = ['ceu', 'caderno', 'arquipelago']; // os mesmos de VISUAIS em js/ui/visual.js
-// Repaginação P1e: Caderno e Arquipélago só no app de teste; no principal, só a Constelação. A escolha antiga
-// fica guardada (não é apagada): o principal só não a usa.
+export const IDS_VISUAIS = ['ceu', 'arquipelago']; // os mesmos de VISUAIS em js/ui/visual.js
+// Repaginação P1e: Arquipélago só no app de teste; no principal, só a Constelação. A escolha antiga
+// fica guardada (não é apagada), sem uso. Quem tinha o Caderno de campo (excluído em 25/12/2026) abre na Constelação.
 export const visuaisLiberados = (teste = EM_TESTE) => (teste ? IDS_VISUAIS : [VISUAL_PADRAO]);
 
 export function lerVisual(disponiveis = [VISUAL_PADRAO]) {
@@ -85,7 +85,7 @@ export function mostrarAvisoPassagem(teste = EM_TESTE) {
   if (teste) return false;
   try {
     const antigo = localStorage.getItem(CHAVE_VISUAL);
-    return IDS_VISUAIS.includes(antigo) && antigo !== VISUAL_PADRAO && localStorage.getItem(CHAVE_AVISO_PASSAGEM) !== 'visto';
+    return ['caderno', 'arquipelago'].includes(antigo) && localStorage.getItem(CHAVE_AVISO_PASSAGEM) !== 'visto';
   } catch {
     return false;
   }
@@ -123,7 +123,7 @@ export function gravarPreferencia(nome, ligado) {
   return Boolean(ligado);
 }
 
-// Tema (F1.2): 'auto' segue o celular (padrão), 'claro' ou 'escuro'. Vale para os 3 visuais (decisão de 12/12/2026).
+// Tema (F1.2): 'auto' segue o celular (padrão), 'claro' ou 'escuro'. Vale para todos os visuais (decisão de 12/12/2026).
 const CHAVE_TEMA = chaveDoAluno('mat9_tema');
 export const TEMAS = ['auto', 'claro', 'escuro'];
 
