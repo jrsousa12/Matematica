@@ -1,5 +1,7 @@
 // Cartas colecionáveis de matemáticos e matemáticas (F7.6) + Ranking no aparelho (F7.4).
 
+import { nivelDaCarta } from './acabamentos.js';
+
 // Os textos ficam em js/data/cartas.json (o professor edita). Funções puras: recebem a lista de cartas.
 
 // Acertos que contam para as cartas: toda resposta certa, menos as da avaliação diagnóstica.
@@ -8,8 +10,12 @@ export function contarAcertos(respostas = []) {
 }
 
 // doBau = ids das cartas que vieram do baú (P5d, config "cartas_bau"): ganhas antes de chegar aos acertos.
+// nivel: 0 bloqueada, 1 a 3 = acabamentos liberados.
 export function cartasDesbloqueadas(cartas = [], totalAcertos = 0, doBau = []) {
-  return [...cartas].sort((a, b) => a.meta - b.meta).map((c) => ({ ...c, ganha: totalAcertos >= c.meta || doBau.includes(c.id) }));
+  return [...cartas].sort((a, b) => a.meta - b.meta).map((c) => {
+    const nivel = nivelDaCarta(c.meta, totalAcertos, doBau.includes(c.id));
+    return { ...c, nivel, ganha: nivel > 0 };
+  });
 }
 
 // Cartas cuja meta foi alcançada entre `antes` (exclusive) e `depois` (inclusive): as ganhas nesta sessão.

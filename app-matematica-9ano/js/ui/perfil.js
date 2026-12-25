@@ -104,7 +104,7 @@ export async function render(container, params, ctx) {
 
       <section class="card pilha-sm">
         <h2>Álbum de figurinhas</h2>
-        <p class="pequeno suave">${r.album.coladas} de ${r.album.total} figurinhas coladas (1 por habilidade dominada).</p>
+        <p class="pequeno suave">${r.album.coladas} de ${r.album.total} figurinhas coladas (1 por habilidade com medalha).</p>
         <div class="linha"><a class="botao botao--secundario botao--compacto" href="#/album">Álbum</a>
           <a class="botao botao--secundario botao--compacto" href="#/cartas">Cartas</a>
           <a class="botao botao--secundario botao--compacto" href="#/ranking">Recordes</a></div>

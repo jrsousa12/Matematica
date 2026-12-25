@@ -263,7 +263,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
-- **25/12 (sem versão nova):** figurinhas e cartas V4: 9 desenhos corrigidos e aprovados; regras e desenhos no código, com teste, ainda fora das telas.
+- **25/12, app 2.27.0 (`teste`):** figurinhas e cartas V4 com 3 acabamentos, escolha do aluno, 9 desenhos corrigidos e 4 cartas novas (19 ao todo).
 - **24/12, app 2.26.6 (`teste`):** aprovadas 14 figuras de álgebra, 50 questões fáceis com figura e 22 figuras em lições do 2º bimestre.
 - **24/12, app 2.26.5: passagem ao `main`** (antes 2.26.3), com as falas revisadas e as figurinhas novas.
 - **24/12, 2.26.5 (só no `teste`):** as 59 figurinhas trocadas pelas novas do professor, com as cores novas de Geometria e Estatística.
@@ -423,19 +423,19 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 ### Acabamentos das figurinhas e cartas, V4 (25/12/2026)
 
-Um desenho por item e 3 acabamentos que só trocam as cores (`js/ui/colecao/`); números desenhados como traço (`tracos.js`), sem `<text>`. Figurinha pela medalha (bronze, prata, ouro), e não por taxa de acerto: com a regra antiga quase só sairia o Vitral. Carta por 1×, 1,5× e 2× a meta (3× pediria 3.000 acertos na última). O nível é calculado na hora, porque nunca cai; só a escolha do aluno precisa ser guardada. Não criar SVG por acabamento.
+Um desenho por item e 3 acabamentos que só trocam as cores (`js/ui/colecao/`); números desenhados como traço (`tracos.js`), sem `<text>`. Figurinha pela medalha (bronze, prata, ouro), e não por taxa de acerto: com a regra antiga quase só sairia o Vitral. Carta por 1×, 1,5× e 2× a meta (3× pediria 3.000 acertos na última). O nível é calculado na hora, porque nunca cai; só a escolha do aluno precisa ser guardada. Não criar SVG por acabamento. A escolha fica na config `acabamentos` (`js/db/acabamentos-repo.js`) e no campo `acabamentos` da exportação. Na tela, cada desenho é um `<img>` com o SVG no endereço, para os ids não se misturarem. Mudar um desenho: editar `js/ui/colecao/` direto (os `gerar.py` e `desenhos/` de `materiais/figurinhas` e `cartas-desenhos` são só histórico). Habilidade ou carta nova sem desenho falha no `motor-acabamentos.test.mjs`.
 
 ### Desenhos do refinamento (24/12/2026, app 2.25.0)
 - **Poses do astronauta** (`icons/mascotes/`, cópias de `materiais/mascotes-v20/poses-25-astronauta/`): apontando 08, dica 10, duvida 14, caminhando 16, pulando 17, relogio 20, surpreso 23, vitoria 24. Pose nova entra em `POSES` (`js/motor/falas.js`) e no `sw.js`.
 - **Correção:** `pose` em `falas.json` pode ser uma lista, que alterna a cada questão. **Missões:** momentos `missoes_inicio` e `missoes_meio`; com todas feitas, sem balão.
 - **Telas vazias** (`js/ui/estados.js`): o tipo escolhe a pose; se o arquivo não chegou, fica o desenho pequeno e troca depois. "Carregando" só aparece depois de 0,25 s. `htmlFalha` separa "Sem internet agora" de "Algo deu errado"; `htmlJogoFechado` serve aos 5 jogos.
-- **Cartas:** `icons/cartas/`, campo `imagem` de `cartas.json` (o campo `emblema` saiu). **Figurinhas:** `icons/figurinhas/<código>.svg`; habilidade nova sem desenho falha no `ui-estados.test.mjs`. Mudou um desenho: rodar o `gerar.py` da pasta em `materiais/` e copiar.
+- **Cartas e figurinhas:** trocadas pelo V4 em 25/12 (seção acima).
 
 ### Figura em lição que já existe (24/12/2026)
 
 - `ferramentas/figura-em-licao.mjs` confere o rascunho e grava a ficha; com `--aprovar` grava em `conteudo-2027/licoes/`. Figura só entra em tela de ideia, com `descricao`. A migração (`migrar-2027`) mantém a figura enquanto o texto da tela for o mesmo.
 - Molde `lado_a_lado` ganhou `empilhado: true` (uma embaixo da outra, maiores no celular).
-- Desenhos SVG do Claude têm o gerador guardado junto (`materiais/selos`, `acessorios`, `cartas-desenhos`, `figurinhas`): mudar o desenho é mudar o gerador e rodar de novo. Exceção: as figurinhas V3 (app 2.26.5, enviadas pelo professor) se editam direto em `materiais/figurinhas/desenhos/`, copiando para `icons/figurinhas/`; o `gerar.py` antigo está travado. Cores por área nas figurinhas: N azul, A roxo, G verde, M laranja, E azul-petróleo.
+- Desenhos SVG do Claude têm o gerador guardado junto (`materiais/selos`, `acessorios`, `cartas-desenhos`, `figurinhas`): mudar o desenho é mudar o gerador e rodar de novo. Exceção: figurinhas e cartas, que desde o V4 ficam em `js/ui/colecao/`. Cores por área nas figurinhas: N azul, A roxo, G verde, M laranja, E azul-petróleo.
 
 ### Selos de conquista (24/12/2026, app 2.24.0)
 - **Regra (aprovada):** 5 áreas (Números, Álgebra, Geometria, Grandezas e Medidas, Probabilidade e Estatística) x 5 níveis (1, 5, 15, 30, 50 rodadas perfeitas). Rodada perfeita: missão, treino relâmpago, mini-simulado ou simulado com código, tudo certo; vale para **cada área com 5 questões ou mais** na rodada (na missão da **trilha adaptada**, de 5 questões, bastam **4**: decisão do professor, 24/12/2026). Treino comum, desafios, férias, chefão, diagnóstica, refazer erros e jogos não contam. Começa do zero (rodadas antigas não contam).

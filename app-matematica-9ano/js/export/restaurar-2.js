@@ -5,6 +5,7 @@
 import { progressoInicial } from '../db/schema.js';
 import { normalizarSelos } from '../motor/selos.js';
 import { normalizarGanhos } from '../motor/acessorios.js';
+import { normalizarEscolhas } from '../motor/acabamentos.js';
 import { VERSOES_2 } from './montador-2.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
@@ -54,7 +55,8 @@ export function paraBanco(s, habilidades = []) {
       ...(s.loja ? { loja: s.loja } : {}),
       ...(s.desafios?.length ? { desafios: Object.fromEntries(s.desafios.map((d) => [d.codigo, d])) } : {}),
       ...(s.selos ? { selos: normalizarSelos(s.selos) } : {}),
-      ...(s.bau ? { cartas_bau: [s.bau.cartas ?? []].flat().map(String), acessorios: normalizarGanhos(s.bau.acessorios) } : {})
+      ...(s.bau ? { cartas_bau: [s.bau.cartas ?? []].flat().map(String), acessorios: normalizarGanhos(s.bau.acessorios) } : {}),
+      ...(s.acabamentos ? { acabamentos: normalizarEscolhas(s.acabamentos) } : {})
     }
   };
 }

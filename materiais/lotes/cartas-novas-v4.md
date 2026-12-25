@@ -1,6 +1,6 @@
 # Cartas novas: proposta de texto e meta (25/12/2026)
 
-Escrita pelo Claude para revisão do professor. **Ainda não está no app.** Os desenhos já foram aprovados.
+Escrita pelo Claude para revisão do professor. **Aprovada pelo professor em 25/12/2026; no app desde a 2.27.0.** Os desenhos já foram aprovados.
 Metas: 1× = Vibrante, 1,5× = Vitral, 2× = Metálico. As metas ficam entre as que já existem, e nenhuma se repete.
 
 ## Eratóstenes (c16)

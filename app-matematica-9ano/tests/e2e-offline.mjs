@@ -37,6 +37,7 @@ const lerSessao = () => page.evaluate(() => new Promise((res) => { const q = ind
   q.onsuccess = () => { const g = q.result.transaction('config').objectStore('config').get('sessao_atual');
     g.onsuccess = () => res(g.result && g.result.value); }; }));
 for (let i = 0; i < 2; i++) {
+  await page.waitForSelector('#digitado:enabled, .alternativa:enabled'); // espera a questão, não um tempo fixo
   if (await page.locator('#digitado').count()) { await page.fill('#digitado', '1'); await page.click('#conferir'); }
   else await page.locator('.alternativa').first().click();
   await page.locator('#proxima').click(); await page.waitForTimeout(400);

@@ -35,3 +35,7 @@ export function acabamentoAtual(nivel, escolhido) {
   if (e && e.nivel <= nivel) return e.id;
   return ACABAMENTOS[nivel - 1]?.id ?? null;
 }
+
+// Escolhas guardadas (ou vindas de um arquivo): só entram acabamentos que existem.
+export const normalizarEscolhas = (escolhas) => Object.fromEntries(
+  Object.entries(escolhas && typeof escolhas === 'object' ? escolhas : {}).filter(([, id]) => ACABAMENTOS.some((a) => a.id === id)));

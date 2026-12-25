@@ -4,13 +4,13 @@ Leia isto antes de mexer no código. A especificação completa (v3.0) está em 
 aqui estão o estado atual e o que falta.
 Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias futuras): `REFERENCIA.md`, só por trecho com `ferramentas/buscar.mjs`.
 
-## Panorama (atualizado em 24/12/2026; vale sobre tudo o que está abaixo; ler só esta seção antes de começar)
+## Panorama (atualizado em 25/12/2026; vale sobre tudo o que está abaixo; ler só esta seção antes de começar)
 
 **Regra anti-retrabalho:** o que está marcado como feito aqui não se refaz nem se relê. Quantitativo na hora: `node ferramentas/contar-questoes.mjs [--faltam]` (não contar à mão).
 
 | Frente | Situação (24/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.26.6; `main` em 2.26.5; painel 1.18.0.** A 2.26.6 (lotes de 24/12) só passa ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
+| App do aluno | **`teste` em 2.27.0; `main` em 2.26.5; painel 1.18.0.** A 2.26.6 (lotes de 24/12) e a 2.27.0 (acabamentos, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.656 questões com figura, tabela ou imagem (50%)**; a meta é metade em cada habilidade. Só 2 abaixo: 9N1.5 (13 de 90) e 9N2.1 (20 de 99), que são quase só conta. |
@@ -42,10 +42,10 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Feito (app 2.26.6, no `teste`):** lotes aprovados pelo professor: 14 figuras em álgebra, 50 questões fáceis com figura e 22 figuras nas lições do 2º bimestre. 
 
-**Em andamento (25/12/2026): figurinhas e cartas V4, com 3 acabamentos.** Aprovado pelo professor: os desenhos (`materiais/pranchas-figurinhas-v4/desenhos-aprovados.html`), figurinha pela medalha (bronze = Vibrante, prata = Vitral, ouro = Metálico) e carta por 1×, 1,5× e 2× a meta. **Pronto, com teste, mas ainda não ligado às telas:** `js/motor/acabamentos.js` e `js/ui/colecao/`. **Espera o professor:** a prévia das telas (`previa-telas.html` na mesma pasta) e o texto e a meta das 4 cartas novas (`materiais/lotes/cartas-novas-v4.md`). **Falta depois:** ligar em `album.js`, `cartas.js`, `cartas-svg.js` e Baú; guardar a escolha do aluno (config, exportação e restauração); tirar os SVG de `icons/figurinhas` e `icons/cartas` e do `sw.js`; subir a versão; testes de tela.
+**Feito (app 2.27.0, 25/12/2026, no `teste`): figurinhas e cartas V4, com 3 acabamentos.** Telas e 4 cartas novas aprovadas pelo professor (agora são 19). Figurinha cola no bronze (Vibrante); prata = Vitral, ouro = Metálico. Carta: 1×, 1,5× e 2× a meta. O aluno escolhe entre os que já ganhou; a escolha vai na exportação. Regras em `js/motor/acabamentos.js`, desenhos em `js/ui/colecao/`; as pastas `icons/figurinhas` e `icons/cartas` saíram.
 
 **LISTA DO PROFESSOR (o que depende só dele):**
-0. **Figurinhas e cartas V4:** aprovar a prévia das telas e revisar as 4 cartas novas.
+0. **Figurinhas e cartas V4 (app 2.27.0):** testar no app de teste e dizer se passa ao principal.
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 3º e 4º bimestre.
 

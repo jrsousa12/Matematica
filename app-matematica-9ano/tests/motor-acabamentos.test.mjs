@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { ACABAMENTOS, nivelDaFigurinha, nivelDaCarta, acertosDoNivel, proximoDaCarta, acabamentoAtual } from '../js/motor/acabamentos.js';
+import { ACABAMENTOS, nivelDaFigurinha, nivelDaCarta, acertosDoNivel, proximoDaCarta, acabamentoAtual, normalizarEscolhas } from '../js/motor/acabamentos.js';
 import { FIGURINHAS, CARTAS, svgDaFigurinha, svgDaCarta, SVG_BLOQUEADA, comoImagem } from '../js/ui/colecao/desenhar.js';
 
 const dados = (f) => JSON.parse(readFileSync(new URL(`../js/data/${f}`, import.meta.url), 'utf8'));
@@ -42,10 +42,15 @@ test('acabamento que aparece: o escolhido, se já foi ganho; senão o maior', ()
   assert.equal(acabamentoAtual(0, 'vibrante'), null);
 });
 
+test('escolhas guardadas: só entram acabamentos que existem; dado estragado vira vazio', () => {
+  assert.deepEqual(normalizarEscolhas({ c01: 'vitral', '9N1.5': 'ouro' }), { c01: 'vitral' });
+  assert.deepEqual([undefined, null, 'x', 3].map(normalizarEscolhas), [{}, {}, {}, {}]);
+});
+
 test('um desenho para cada habilidade e para cada carta, sem sobra', () => {
   const codigos = dados('2027/indice.json').habilidades.map((h) => h.codigo);
   assert.deepEqual(Object.keys(FIGURINHAS).sort(), [...codigos].sort());
-  for (const c of dados('cartas.json').cartas) assert.ok(CARTAS[c.imagem.match(/(\w+)\.svg$/)[1]], `${c.nome}: falta o desenho`);
+  assert.deepEqual(Object.keys(CARTAS).sort(), dados('cartas.json').cartas.map((c) => c.desenho).sort());
 });
 
 test('todo desenho sai inteiro nos 3 acabamentos: sem texto, sem valor vazio e com todas as cores definidas', () => {

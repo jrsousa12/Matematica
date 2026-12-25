@@ -3,24 +3,41 @@
 import * as repo from '../db/progress-repo.js';
 import { cartasDoBau } from '../db/bau-repo.js';
 import { contarAcertos, cartasDesbloqueadas, cartasNovas, proximaCarta, rankingAparelho } from '../motor/cartas.js';
+import { acabamentoAtual, acertosDoNivel, proximoDaCarta } from '../motor/acabamentos.js';
+import { obterEscolhas } from '../db/acabamentos-repo.js';
 import { carregarCartas } from '../util/extras.js';
-import { desenhoCarta } from './cartas-svg.js';
+import { desenhoCarta, enderecoCarta } from './cartas-svg.js';
+import { htmlNiveis, htmlEscolha, ligarEscolha } from './acabamento-escolha.js';
 import { esc, abrirModal, plural } from './comum.js';
 import { formatarDiaBr } from '../util/datas.js';
 
-function abrirCarta(c) {
+// Junta a cada carta o acabamento que aparece e o que falta para o próximo.
+const vestir = (lista, escolhas, acertos, doBau) => lista.map((c) => ({
+  ...c, acabamento: acabamentoAtual(c.nivel, escolhas[c.id]), proximo: proximoDaCarta(c.meta, acertos, doBau.includes(c.id))
+}));
+
+function textoProximo(c) {
+  if (!c.ganha) return `Chegue a ${c.meta} acertos no app para ganhar esta carta.`;
+  return c.proximo ? `${c.proximo.faltam === 1 ? 'Falta 1 acerto' : `Faltam ${c.proximo.faltam} acertos`} para o ${c.proximo.nome}.` : 'Você tem todos os acabamentos!';
+}
+
+function abrirCarta(c, naGrade) {
+  const endereco = (id) => enderecoCarta(c, id);
   const { el, fechar } = abrirModal(`<div class="pilha-sm centro carta-aberta">
     <span class="rotulo">${c.ganha ? `${esc(c.tema)} · ${esc(c.epoca)}` : `${c.meta} acertos`}</span>
-    <div class="carta__desenho">${desenhoCarta(c, c.ganha, 240)}</div><h2>${esc(c.ganha ? c.nome : 'Carta bloqueada')}</h2>
-    <p class="pequeno">${c.ganha ? esc(c.fato) : `Chegue a ${c.meta} acertos no app para ganhar esta carta.`}</p>
+    <div class="carta__desenho">${desenhoCarta(c, c.acabamento, 160)}</div><h2>${esc(c.ganha ? c.nome : 'Carta bloqueada')}</h2>
+    ${c.ganha ? `<p class="pequeno">${esc(c.fato)}</p>` : ''}
+    ${htmlEscolha({ nivel: c.nivel, atual: c.acabamento, endereco, condicao: (a) => `${acertosDoNivel(c.meta, a.nivel)} acertos` })}
+    <p class="pequeno suave">${textoProximo(c)}</p>
     <button type="button" class="botao botao--fantasma botao--compacto" data-f>Fechar</button></div>`);
   el.querySelector('[data-f]').onclick = fechar;
+  ligarEscolha(el, { chave: c.id, endereco, imagens: [el.querySelector('.carta__imagem'), naGrade], aoTrocar: (id) => { c.acabamento = id; } });
 }
 
 export async function renderCartas(container) {
-  const [respostas, cartas, doBau] = await Promise.all([repo.listarRespostas(), carregarCartas(), cartasDoBau()]);
+  const [respostas, cartas, doBau, escolhas] = await Promise.all([repo.listarRespostas(), carregarCartas(), cartasDoBau(), obterEscolhas()]);
   const acertos = contarAcertos(respostas);
-  const lista = cartasDesbloqueadas(cartas, acertos, doBau);
+  const lista = vestir(cartasDesbloqueadas(cartas, acertos, doBau), escolhas, acertos, doBau);
   const ganhas = lista.filter((c) => c.ganha).length;
   const prox = proximaCarta(cartas, acertos, doBau);
 
@@ -28,17 +45,17 @@ export async function renderCartas(container) {
     <h1 class="sr">Cartas colecionáveis</h1>
     <section class="card pilha-sm"><strong>${ganhas} de ${lista.length} cartas</strong>
       <p class="pequeno suave">Você tem ${plural(acertos, 'acerto', 'acertos')}. ${prox ? `Faltam ${prox.faltam} para a próxima carta.` : 'Você tem todas as cartas!'}
-      Cada carta traz uma pessoa importante da história da Matemática.</p></section>
+      Continue acertando para liberar os acabamentos Vitral e Metálico.</p></section>
     <div class="album-grade">
       ${lista.map((c) => `<button type="button" class="figurinha ${c.ganha ? 'figurinha--colada' : 'figurinha--falta'}" data-c="${c.id}">
-        <span class="figurinha__num">${c.meta} acertos</span>${desenhoCarta(c, c.ganha, 84)}
+        <span class="figurinha__num">${c.meta} acertos</span>${desenhoCarta(c, c.acabamento, 84)}${htmlNiveis(c.nivel)}
         <span class="figurinha__cod">${esc(c.ganha ? c.nome : 'Bloqueada')}</span></button>`).join('')}
     </div></div>`;
 
   const mapa = new Map(lista.map((c) => [c.id, c]));
   container.querySelectorAll('[data-c]').forEach((b) => b.addEventListener('click', () => {
     const c = mapa.get(b.dataset.c);
-    if (c) abrirCarta(c);
+    if (c) abrirCarta(c, b.querySelector('img'));
   }));
 }
 
@@ -47,14 +64,15 @@ export async function blocoCartaNova(r) {
   if (!r || r.tipo === 'diagnostica' || !r.acertos) return { html: '', cartas: [] };
   const [respostas, cartas, doBau] = await Promise.all([repo.listarRespostas(), carregarCartas(), cartasDoBau()]);
   const depois = contarAcertos(respostas);
-  const novas = cartasNovas(cartas, depois - r.acertos, depois, doBau);
+  const ids = cartasNovas(cartas, depois - r.acertos, depois, doBau).map((c) => c.id);
+  const novas = vestir(cartasDesbloqueadas(cartas, depois, doBau).filter((c) => ids.includes(c.id)), {}, depois, doBau);
   if (!novas.length) return { html: '', cartas: [] };
   const html = `<button type="button" class="card card--destaque centro pilha-sm recompensa carta-nova" data-som="nivel" data-festa data-carta-nova>
     <h2>${novas.length > 1 ? `${novas.length} cartas novas!` : 'Carta nova!'}</h2>
-    <div class="carta-nova__desenhos">${novas.map((c) => desenhoCarta(c, true, 96)).join('')}</div>
+    <div class="carta-nova__desenhos">${novas.map((c) => desenhoCarta(c, c.acabamento, 96)).join('')}</div>
     <p>${novas.map((c) => `<strong>${esc(c.nome)}</strong>`).join(', ')}</p>
     <span class="pequeno suave">Toque para ver a carta.</span></button>`;
-  return { html, cartas: novas.map((c) => ({ ...c, ganha: true })) };
+  return { html, cartas: novas };
 }
 
 export function ligarCartaNova(container, cartas) {

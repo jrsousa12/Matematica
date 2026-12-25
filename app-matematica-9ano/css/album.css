@@ -34,7 +34,6 @@
 }
 
 .figurinha__svg { width: 76px; height: 76px; }
-.figurinha--falta img.figurinha__svg { filter: grayscale(1) contrast(0.7); }
 .figurinha__num { font-size: 0.72rem; font-weight: 700; color: var(--texto-suave); }
 .figurinha__cod { font-size: 0.72rem; font-weight: 700; color: var(--texto); }
 
@@ -44,12 +43,36 @@
   width: 168px;
   height: 168px;
   margin: 0 auto;
-  border-radius: 20px;
-  border: 2px solid var(--bim, var(--cor-primaria));
-  color: var(--bim, var(--cor-primaria));
-  background: var(--cor-superficie);
+  border: 0;
+  box-shadow: none;
 }
-.figurinha-modal .figurinha__svg { width: 144px; height: 144px; }
+.figurinha-modal .figurinha__svg { width: 160px; height: 160px; }
+
+.modal .linha--centro { justify-content: center; }
+
+/* Acabamentos (V4): pontinhos do nível na grade e a escolha no detalhe */
+.niveis { display: flex; gap: 4px; }
+.niveis i { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--texto-suave); }
+.niveis .niveis--sim { background: var(--cor-ouro); border-color: var(--texto); }
+.acabamentos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; }
+.acabamento {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 8px 4px;
+  border: 2px solid var(--cor-borda);
+  border-radius: 14px;
+  background: var(--cor-superficie);
+  color: var(--texto);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.acabamento small { font-size: 0.72rem; color: var(--texto-suave); }
+.acabamento[aria-pressed="true"] { border-color: var(--cor-primaria); box-shadow: 0 0 0 2px var(--cor-primaria); }
+.acabamento:disabled { border-style: dashed; color: var(--texto-suave); cursor: default; }
+.acabamento:disabled img { filter: grayscale(1); opacity: 0.4; }
 
 .trofeus-grade {
   display: grid;

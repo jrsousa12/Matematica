@@ -35,11 +35,9 @@ test('Arquipélago: a ilha brilhando tem palmeira e a dominada tem bandeira', ()
   assert.equal(formaDoPonto('ceu', p, 'ouro'), '', 'a Constelação não usa esta forma');
 });
 
-test('carta com imagem do professor: usa a imagem, com o endereço protegido', () => {
-  const html = desenhoCarta({ imagem: 'a"b.png' }, true, 40);
-  assert.match(html, /<img src="a&quot;b\.png"/);
-  assert.match(html, /width="40"/);
-  const presa = desenhoCarta({ imagem: 'a.png' }, false);
-  assert.doesNotMatch(presa, /<img/, 'bloqueada não mostra a imagem');
-  assert.match(presa, />\?<\/text>/, 'e mostra a interrogação');
+test('carta: o desenho da pessoa no acabamento pedido; sem acabamento, o cadeado', () => {
+  const html = desenhoCarta({ desenho: 'pitagoras' }, 'vitral', 40);
+  assert.match(html, /<img src="data:image\/svg\+xml,[^"]+" alt="" width="40"/);
+  assert.notEqual(html, desenhoCarta({ desenho: 'pitagoras' }, 'metalico', 40));
+  assert.equal(desenhoCarta({ desenho: 'pitagoras' }, null), desenhoCarta({ desenho: 'gauss' }, null), 'bloqueada não mostra de quem é');
 });

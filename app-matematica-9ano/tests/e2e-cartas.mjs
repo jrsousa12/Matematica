@@ -8,10 +8,10 @@ const P = await novaPessoa(browser, '2027-03-01');
 const { page } = P;
 await P.abrir(); await P.cadastrar('Aluno Cartas');
 
-// tela vazia: 0 de 15, todas bloqueadas, falta 10 para a primeira
+// tela vazia: 0 de 19, todas bloqueadas, falta 10 para a primeira
 await P.abrir('#/cartas');
-ok((await page.textContent('.card strong')).includes('0 de 15 cartas'), 'sem acertos: 0 de 15 cartas');
-ok((await page.locator('.figurinha--falta').count()) === 15, 'as 15 começam bloqueadas');
+ok((await page.textContent('.card strong')).includes('0 de 19 cartas'), 'sem acertos: 0 de 19 cartas');
+ok((await page.locator('.figurinha--falta').count()) === 19, 'as 19 começam bloqueadas');
 ok((await page.textContent('.card p')).includes('Faltam 10'), 'mostra quantos acertos faltam');
 await page.click('[data-c=c01]');
 ok((await page.textContent('.modal, dialog, body')).includes('Chegue a 10 acertos'), 'carta bloqueada diz a meta');
@@ -39,6 +39,26 @@ const ganhas = new Set(['c01', ...doBau]).size;
 ok((await page.locator('.figurinha--colada').count()) === ganhas, `carta da meta ganha (${ganhas - 1} do baú)`);
 ok(await page.locator('[data-c=c01] img').evaluate(async (i) => { await i.decode(); return i.naturalWidth > 0; }), 'a carta ganha mostra a ilustração');
 ok((await page.textContent('[data-c=c01]')).includes('Pitágoras'), 'a carta ganha mostra o nome');
+
+// acabamentos: 13 acertos = só o Vibrante; com 16, o Vitral abre, o aluno escolhe e a escolha fica guardada
+await page.click('[data-c=c01]');
+const botao = (id) => page.locator(`.modal [data-acabamento=${id}]`);
+ok(await botao('vibrante').isEnabled() && await botao('vitral').isDisabled() && /Faltam 2 acertos para o Vitral/.test(await page.textContent('.modal')), 'com 13 acertos: só o Vibrante, e diz quanto falta para o Vitral');
+await page.click('.modal [data-f]');
+await P.gravar('respostas', Array.from({ length: 3 }, (_, i) => ({ id: `mais-${i}`, sessao_id: 'antiga', questao_id: `y${i}`,
+  habilidade: '9N1.5', correta: true, origem: 'treino', respondida_em: `2027-02-2${i}T11:00:00` })));
+await P.abrir('#/cartas'); await page.waitForSelector('.figurinha--colada');
+const imagem = () => page.locator('[data-c=c01] img').getAttribute('src');
+const vitral = await imagem();
+await page.click('[data-c=c01]');
+ok(await botao('vitral').getAttribute('aria-pressed') === 'true' && await botao('metalico').isDisabled(), 'com 16 acertos: o Vitral aparece sozinho e o Metálico continua fechado');
+await botao('vibrante').click();
+ok(await imagem() !== vitral && await page.locator('.modal .carta__imagem').getAttribute('src') === await imagem(), 'escolher o Vibrante troca a carta aberta e a da coleção');
+await page.click('.modal [data-f]');
+await page.waitForTimeout(200);
+ok((await P.ler('config', 'acabamentos'))?.value.c01 === 'vibrante', 'a escolha fica guardada');
+await P.abrir('#/cartas'); await page.waitForSelector('.figurinha--colada');
+ok(await imagem() !== vitral, 'ao voltar, a carta continua no acabamento escolhido');
 
 // nova missão sem cruzar meta: sem aviso
 await P.dia('2027-03-02'); await P.abrir();
