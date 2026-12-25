@@ -79,7 +79,8 @@ await B.abrir('#/mapa');
 await B.page.click('#bloco-codigo summary');
 await B.page.fill('#codigo', 'L-2222'); await B.page.click('#form-codigo button'); await B.page.waitForTimeout(300);
 ok((await B.page.locator('#erro-codigo').innerText()).includes('não confere'), 'código errado é recusado');
-await B.page.fill('#codigo', codigoLiberacao(3).toLowerCase()); await B.page.click('#form-codigo button'); await B.page.waitForTimeout(500);
+await B.page.fill('#codigo', codigoLiberacao(3).toLowerCase()); await B.page.click('#form-codigo button');
+await B.page.locator('a[data-habilidade]').nth(2).waitFor({ timeout: 10000 }).catch(() => {});
 ok((await B.page.locator('a[data-habilidade]').count()) === 3, 'código libera as 3 primeiras habilidades');
 await B.abrir('#/home');
 await B.page.locator('[data-acao=missao]').first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo

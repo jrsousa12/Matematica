@@ -14,7 +14,7 @@ Fração em círculos divididos em partes iguais (pizza); mais de um círculo pa
 
 Exemplo: `{"molde":"fracao_pizza","dados":{"partes":8,"pintadas":3}}`
 
-### `fracao_barra` (9N1.7, 9N1.8; usado 43x; impressão d292450f)
+### `fracao_barra` (9N1.7, 9N1.8; usado 52x; impressão d292450f)
 
 Fração em barras retangulares divididas em partes iguais; mais de uma barra para frações maiores que 1.
 
@@ -24,7 +24,7 @@ Fração em barras retangulares divididas em partes iguais; mais de uma barra pa
 
 Exemplo: `{"molde":"fracao_barra","dados":{"partes":5,"pintadas":7}}`
 
-### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 92x; impressão adf51ba2)
+### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 106x; impressão adf51ba2)
 
 Reta numérica com marcas igualmente espaçadas, subdivisões e pontos destacados com letra.
 
@@ -88,7 +88,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 651x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 679x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 
@@ -164,7 +164,7 @@ Exemplo: `{"molde":"poligono","dados":{"lados":6,"nomes":true,"diagonais":true}}
 
 Exemplo: `{"molde":"angulo","dados":{"graus":50,"nomes":["A","O","B"]}}`
 
-### `retangulo` (9M2.2, 9M2.3; usado 43x; impressão 87d7a18b)
+### `retangulo` (9M2.2, 9M2.3; usado 45x; impressão 87d7a18b)
 
 Retângulo ou quadrado em escala, com medidas e malha opcional (contar quadradinhos de área).
 
@@ -350,7 +350,7 @@ Resolução de conta ou equação, linha por linha, alinhada pelo sinal de igual
 
 Exemplo: `{"molde":"resolucao","dados":{"titulo":"Resolvendo a equação","linhas":["2x + 3 = 11","2x = 11 − 3","2x = 8","x = 8 ÷ 2","x = 4"],"notas":[null,"o 3 passa subtraindo",null,"o 2 passa dividindo",null]}}`
 
-### `lado_a_lado` (todas; usado 4x; impressão c00fcab1)
+### `lado_a_lado` (todas; usado 17x; impressão c00fcab1)
 
 Molde composto que exibe duas figuras lado a lado (ex.: tabela e gráfico, ou sólido e planificação).
 

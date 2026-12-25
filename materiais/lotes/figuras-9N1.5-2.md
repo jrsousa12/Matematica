@@ -497,3 +497,7 @@ Gabarito (não muda): verdadeiro
 - 9N1.5_q068
 - 9N1.5_q069
 - 9N1.5_q070
+
+
+---
+**Aprovado em 2026-12-25:** 34 questões ganharam figura.

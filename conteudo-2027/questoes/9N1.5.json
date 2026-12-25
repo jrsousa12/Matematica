@@ -32,14 +32,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 1 (descritor antigo D19)"
     },
-    "enunciado": "Calcule o valor de 695 − 241.",
+    "enunciado": "A tabela mostra o número de páginas de um livro e quantas Rita já leu. Quantas páginas faltam para ela terminar?",
     "alternativas": [
       "444",
       "456",
@@ -53,6 +53,29 @@
       "A": "Erro nas dezenas: 9 − 4 = 5.",
       "B": "Nas unidades foi feito 5 + 1. O certo é 5 − 1 = 4.",
       "C": "Esse é o resultado da adição. A questão pede subtração."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Leitura de Rita",
+        "cabecalho": [
+          "Páginas",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "Do livro",
+            "695"
+          ],
+          [
+            "Já lidas",
+            "241"
+          ]
+        ]
+      },
+      "descricao": "Tabela da leitura de Rita: o livro tem 695 páginas e ela já leu 241."
     }
   },
   {
@@ -60,14 +83,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 1 (descritor antigo D19)"
     },
-    "enunciado": "Qual número completa corretamente a igualdade: 430 + ___ = 700?",
+    "enunciado": "A tabela mostra quantas latinhas uma turma já juntou e a meta dela. Quantas latinhas faltam para chegar à meta?",
     "alternativas": [
       "370",
       "270",
@@ -81,6 +104,29 @@
       "A": "Na conta 700 − 430, a centena trocada deixa o 7 como 6. Então 6 − 4 = 2, e não 3.",
       "C": "Nas dezenas, o 0 − 3 virou 3 − 0. Não se inverte: troca-se 1 centena. Confira: 430 + 330 = 760.",
       "D": "Isso é 430 + 700. Para achar o número que falta, faz-se 700 − 430."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Coleta de latinhas",
+        "cabecalho": [
+          "Latinhas",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "Já juntadas",
+            "430"
+          ],
+          [
+            "Meta",
+            "700"
+          ]
+        ]
+      },
+      "descricao": "Tabela da coleta de latinhas: 430 já juntadas e meta de 700."
     }
   },
   {
@@ -88,14 +134,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "media",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 1 (descritor antigo D19)"
     },
-    "enunciado": "Qual é o resultado de 1.408 − 659?",
+    "enunciado": "A tabela mostra quantos ingressos de um show foram postos à venda e quantos foram vendidos. Quantos ingressos sobraram?",
     "alternativas": [
       "851",
       "749",
@@ -109,6 +155,29 @@
       "A": "Nas unidades e nas dezenas foi feito \"o maior menos o menor\" (9 − 8 e 5 − 0). Quando o algarismo de cima é menor, é preciso trocar.",
       "C": "Depois de emprestar para as unidades, a dezena ficou 9. Então 9 − 5 = 4, e não 5.",
       "D": "A centena 4 já tinha emprestado e virou 3. Então 13 − 6 = 7, e não 8."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Ingressos do show",
+        "cabecalho": [
+          "Ingressos",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "À venda",
+            "1.408"
+          ],
+          [
+            "Vendidos",
+            "659"
+          ]
+        ]
+      },
+      "descricao": "Tabela de ingressos do show: 1.408 à venda e 659 vendidos."
     }
   },
   {
@@ -144,14 +213,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "media",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 1 (descritor antigo D19)"
     },
-    "enunciado": "Calcule: 2.345 + 678 + 92.",
+    "enunciado": "A tabela mostra os votos de cada chapa em uma eleição. Quantos votos as três chapas receberam ao todo?",
     "alternativas": [
       "3.115",
       "3.015",
@@ -165,6 +234,33 @@
       "B": "Nas dezenas, 1 + 4 + 7 + 9 = 21. Vão 2 para as centenas, e não 1.",
       "C": "Faltou o 1 que veio das unidades. Nas dezenas é 1 + 4 + 7 + 9 = 21.",
       "D": "Faltaram os 2 que vieram das dezenas. Nas centenas, 2 + 3 + 6 = 11."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Eleição",
+        "cabecalho": [
+          "Chapa",
+          "Votos"
+        ],
+        "linhas": [
+          [
+            "1",
+            "2.345"
+          ],
+          [
+            "2",
+            "678"
+          ],
+          [
+            "3",
+            "92"
+          ]
+        ]
+      },
+      "descricao": "Tabela da eleição: chapa 1, 2.345 votos; chapa 2, 678 votos; chapa 3, 92 votos."
     }
   },
   {
@@ -256,14 +352,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 2 (descritor antigo D19)"
     },
-    "enunciado": "Qual é o resto da divisão de 47 por 6?",
+    "enunciado": "A tabela mostra quantos ovos foram recolhidos em um sítio e quantos cabem em cada caixa. Depois de encher o maior número possível de caixas, quantos ovos sobram?",
     "alternativas": [
       "7",
       "1",
@@ -277,6 +373,29 @@
       "A": "7 é o quociente (6 × 7 = 42). A pergunta pede o resto, o que sobra.",
       "B": "6 × 8 = 48 passa de 47. Use 6 × 7 = 42 e veja quanto sobra.",
       "C": "Com 6 × 6 = 36 sobram 11, mas o resto precisa ser menor que o divisor: o 6 ainda cabe mais uma vez."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Ovos do sítio",
+        "cabecalho": [
+          "Item",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "Ovos recolhidos",
+            "47"
+          ],
+          [
+            "Ovos por caixa",
+            "6"
+          ]
+        ]
+      },
+      "descricao": "Tabela dos ovos do sítio: 47 ovos recolhidos e 6 ovos por caixa."
     }
   },
   {
@@ -431,7 +550,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 3 (descritor antigo D20)"
     },
-    "enunciado": "Qual é o resultado de (−9) + 4?",
+    "enunciado": "A figura mostra o ponto A na reta numérica. Qual é o resultado de somar 4 ao número representado por A?",
     "alternativas": [
       "5",
       "−5",
@@ -445,6 +564,23 @@
       "A": "O sinal ficou errado: o número de maior valor é o −9, então o resultado é negativo.",
       "C": "Foi somado 9 + 4. Com sinais diferentes, subtrai-se: 9 − 4.",
       "D": "Foi feita a multiplicação (−9) × 4. A operação é adição."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -10,
+        "fim": 0,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": -9,
+            "rotulo": "A"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −10 a 0, de 1 em 1, com o ponto A marcado em −9."
     }
   },
   {
@@ -459,7 +595,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 3 (descritor antigo D20)"
     },
-    "enunciado": "Calcule o valor de (−7) + (−6).",
+    "enunciado": "A figura mostra os pontos A e B na reta numérica. Qual é o valor de A + B?",
     "alternativas": [
       "13",
       "−13",
@@ -473,6 +609,27 @@
       "A": "Dois negativos somados não viram positivo: juntar dívidas dá uma dívida maior.",
       "C": "Foi feito 7 − 6. Com sinais iguais, soma-se 7 + 6 e mantém-se o sinal −.",
       "D": "Foi feito 7 − 6 e o sinal se perdeu. Com sinais iguais, soma-se e mantém-se o sinal −."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -9,
+        "fim": 0,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": -7,
+            "rotulo": "A"
+          },
+          {
+            "valor": -6,
+            "rotulo": "B"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −9 a 0, de 1 em 1, com o ponto A em −7 e o ponto B em −6."
     }
   },
   {
@@ -487,7 +644,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 3 (descritor antigo D20)"
     },
-    "enunciado": "Qual é o resultado de 5 − 12?",
+    "enunciado": "A figura mostra o ponto A na reta numérica. Qual é o resultado de subtrair 12 do número representado por A?",
     "alternativas": [
       "7",
       "−17",
@@ -501,6 +658,23 @@
       "A": "Tirar 12 de 5 passa do zero, então o resultado é negativo.",
       "B": "Foi somado 5 + 12. A conta é 12 − 5, com sinal negativo.",
       "C": "Foi somado 5 + 12. Tirando 12 de 5, o resultado fica abaixo de zero."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -2,
+        "fim": 8,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": 5,
+            "rotulo": "A"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −2 a 8, de 1 em 1, com o ponto A marcado em 5."
     }
   },
   {
@@ -515,7 +689,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 3 (descritor antigo D20)"
     },
-    "enunciado": "Calcule o valor de 8 − (−6).",
+    "enunciado": "A figura mostra os pontos A e B na reta numérica. Qual é o valor de A − B?",
     "alternativas": [
       "14",
       "2",
@@ -529,6 +703,27 @@
       "B": "Foi feito 8 − 6, mas − (−6) vira +6.",
       "C": "− (−6) vira +6, e 8 + 6 = 14 é positivo.",
       "D": "O sinal de menos foi parar no 8. O 8 é positivo; só o −6 muda: 8 + 6 = 14."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -10,
+        "fim": 10,
+        "passo": 2,
+        "pontos": [
+          {
+            "valor": 8,
+            "rotulo": "A"
+          },
+          {
+            "valor": -6,
+            "rotulo": "B"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −10 a 10, de 2 em 2, com o ponto A em 8 e o ponto B em −6."
     }
   },
   {
@@ -543,7 +738,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 3 (descritor antigo D20)"
     },
-    "enunciado": "Qual é o resultado de (−15) − (−10)?",
+    "enunciado": "A figura mostra os pontos A e B na reta numérica. Qual é o valor de A − B?",
     "alternativas": [
       "−25",
       "5",
@@ -557,6 +752,27 @@
       "A": "Foi feito −15 − 10, mas − (−10) vira +10.",
       "B": "Em −15 + 10, o 15 tem maior valor e é negativo, então o resultado é negativo.",
       "C": "Foi somado 15 + 10. O certo é −15 + 10."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -20,
+        "fim": 5,
+        "passo": 5,
+        "pontos": [
+          {
+            "valor": -15,
+            "rotulo": "A"
+          },
+          {
+            "valor": -10,
+            "rotulo": "B"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −20 a 5, de 5 em 5, com o ponto A em −15 e o ponto B em −10."
     }
   },
   {
@@ -564,14 +780,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 3 (descritor antigo D20)"
     },
-    "enunciado": "Resolva a expressão: −10 + 18 − 12 + 3.",
+    "enunciado": "A tabela mostra quanto variou o saldo de pontos de um jogador em 4 rodadas. Qual é a soma dessas quatro variações?",
     "alternativas": [
       "1",
       "−7",
@@ -585,6 +801,37 @@
       "A": "Os positivos somam 21 e os negativos −22. O negativo é maior, então o resultado é −1.",
       "B": "O +3 foi subtraído. No fim é −4 + 3 = −1.",
       "D": "Todos os números foram somados, ignorando os sinais de menos."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Saldo de pontos",
+        "cabecalho": [
+          "Rodada",
+          "Variação"
+        ],
+        "linhas": [
+          [
+            "1ª",
+            "−10"
+          ],
+          [
+            "2ª",
+            "+18"
+          ],
+          [
+            "3ª",
+            "−12"
+          ],
+          [
+            "4ª",
+            "+3"
+          ]
+        ]
+      },
+      "descricao": "Tabela do saldo de pontos: 1ª rodada, −10; 2ª rodada, +18; 3ª rodada, −12; 4ª rodada, +3."
     }
   },
   {
@@ -627,7 +874,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 3 (descritor antigo D20)"
     },
-    "enunciado": "Se a = −12 e b = −7, qual é o valor de a − b + (−5)?",
+    "enunciado": "A figura mostra os pontos a e b na reta numérica. Qual é o valor de a − b + (−5)?",
     "alternativas": [
       "−24",
       "0",
@@ -641,6 +888,27 @@
       "A": "Foi feito −12 − 7 − 5, mas − b = − (−7) = +7.",
       "B": "O + (−5) foi trocado por +5. O certo é −12 + 7 − 5 = −10.",
       "D": "Os sinais foram trocados: − (−7) vira +7, e + (−5) vira −5."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -14,
+        "fim": -4,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": -12,
+            "rotulo": "a"
+          },
+          {
+            "valor": -7,
+            "rotulo": "b"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −14 a −4, de 1 em 1, com o ponto a em −12 e o ponto b em −7."
     }
   },
   {
@@ -683,7 +951,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 4 (descritor antigo D20)"
     },
-    "enunciado": "Calcule o produto (−5) × (−7).",
+    "enunciado": "A figura mostra os pontos A e B na reta numérica. Qual é o valor de A × B?",
     "alternativas": [
       "−35",
       "−12",
@@ -697,6 +965,27 @@
       "A": "Na multiplicação, sinais iguais (− com −) dão resultado positivo.",
       "B": "Foi feito (−5) + (−7). A operação é multiplicação.",
       "C": "Foi somado 5 + 7. A operação é multiplicação."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -9,
+        "fim": 1,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": -5,
+            "rotulo": "A"
+          },
+          {
+            "valor": -7,
+            "rotulo": "B"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −9 a 1, de 1 em 1, com o ponto A em −5 e o ponto B em −7."
     }
   },
   {
@@ -823,7 +1112,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 4 (descritor antigo D20)"
     },
-    "enunciado": "Se x = −4 e y = −3, qual é o valor de 2 · x · y?",
+    "enunciado": "A figura mostra os pontos x e y na reta numérica. Qual é o valor de 2 · x · y?",
     "alternativas": [
       "−24",
       "14",
@@ -837,6 +1126,27 @@
       "A": "Dois fatores negativos dão positivo: (−8) × (−3) = +24.",
       "B": "x e y foram somados. O ponto significa multiplicar: 2 × (−4) × (−3).",
       "D": "Foi feito 2 · (x + y). O ponto significa multiplicar x por y também."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -6,
+        "fim": 4,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": -4,
+            "rotulo": "x"
+          },
+          {
+            "valor": -3,
+            "rotulo": "y"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −6 a 4, de 1 em 1, com o ponto x em −4 e o ponto y em −3."
     }
   },
   {
@@ -991,7 +1301,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 5 (descritor antigo D20)"
     },
-    "enunciado": "Calcule o resultado de (−5) × 3 + 20 ÷ (−4).",
+    "enunciado": "A tabela mostra o valor de cada letra. Calcule o resultado de a × b + c ÷ d.",
     "alternativas": [
       "−10",
       "10",
@@ -1005,6 +1315,29 @@
       "A": "O sinal da divisão está errado: 20 ÷ (−4) = −5, então −15 − 5 = −20.",
       "B": "O produto (−5) × 3 é negativo: −15, e não +15.",
       "D": "Os dois resultados são negativos (−15 e −5), então a soma é negativa."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Valores",
+        "cabecalho": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "linhas": [
+          [
+            "−5",
+            "3",
+            "20",
+            "−4"
+          ]
+        ]
+      },
+      "descricao": "Tabela com o valor das letras: a vale −5, b vale 3, c vale 20 e d vale −4."
     }
   },
   {
@@ -1103,7 +1436,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 7 (descritor antigo D25)"
     },
-    "enunciado": "Calcule <span class=\"frac\"><span>7</span><span>9</span></span> − <span class=\"frac\"><span>4</span><span>9</span></span> e simplifique o resultado.",
+    "enunciado": "As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Calcule a fração de A menos a fração de B e simplifique o resultado.",
     "alternativas": [
       "<span class=\"frac\"><span>3</span><span>9</span></span>",
       "<span class=\"frac\"><span>11</span><span>9</span></span>",
@@ -1117,6 +1450,31 @@
       "A": "A subtração está certa (3/9), mas o enunciado pede o resultado simplificado: dividindo por 3, 3/9 = 1/3.",
       "B": "Foi feita a soma. A conta é subtração: 7 − 4 = 3.",
       "D": "Os denominadores foram somados. Com denominadores iguais, o 9 se mantém."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Barra A",
+        "rotuloDireita": "Barra B",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 9,
+            "pintadas": 7
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 9,
+            "pintadas": 4
+          }
+        }
+      },
+      "descricao": "Duas barras do mesmo tamanho, cada uma dividida em 9 partes iguais. Barra A: 7 partes pintadas. Barra B: 4 partes pintadas."
     }
   },
   {
@@ -1131,7 +1489,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 7 (descritor antigo D25)"
     },
-    "enunciado": "Qual fração falta para completar um inteiro em <span class=\"frac\"><span>5</span><span>8</span></span> + ___ = 1?",
+    "enunciado": "A parte pintada da figura representa uma fração da barra. Que fração falta pintar para completar a barra inteira?",
     "alternativas": [
       "<span class=\"frac\"><span>5</span><span>8</span></span>",
       "<span class=\"frac\"><span>3</span><span>8</span></span>",
@@ -1145,6 +1503,16 @@
       "A": "<span class=\"frac\"><span>5</span><span>8</span></span> é o que já existe. Falta o que completa <span class=\"frac\"><span>8</span><span>8</span></span>.",
       "C": "Foi somado <span class=\"frac\"><span>5</span><span>8</span></span> + 1. Para achar o que falta, subtrai-se: 1 − <span class=\"frac\"><span>5</span><span>8</span></span>.",
       "D": "O denominador continua 8: as partes ainda são oitavos."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 8,
+        "pintadas": 5
+      },
+      "descricao": "Barra dividida em 8 partes iguais, com 5 partes pintadas."
     }
   },
   {
@@ -1159,7 +1527,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 7 (descritor antigo D25)"
     },
-    "enunciado": "Qual é o resultado de <span class=\"frac\"><span>3</span><span>4</span></span> − <span class=\"frac\"><span>1</span><span>2</span></span>?",
+    "enunciado": "As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Qual é o resultado da fração de A menos a fração de B?",
     "alternativas": [
       "<span class=\"frac\"><span>2</span><span>2</span></span>",
       "<span class=\"frac\"><span>5</span><span>4</span></span>",
@@ -1173,6 +1541,31 @@
       "A": "Foram subtraídos cima com cima e baixo com baixo. Troque <span class=\"frac\"><span>1</span><span>2</span></span> por <span class=\"frac\"><span>2</span><span>4</span></span> antes.",
       "B": "Foi feita a soma. A conta é subtração: <span class=\"frac\"><span>3</span><span>4</span></span> − <span class=\"frac\"><span>2</span><span>4</span></span>.",
       "C": "Foi feito 3 − 1 sem converter <span class=\"frac\"><span>1</span><span>2</span></span> em <span class=\"frac\"><span>2</span><span>4</span></span>."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Barra A",
+        "rotuloDireita": "Barra B",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 4,
+            "pintadas": 3
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 2,
+            "pintadas": 1
+          }
+        }
+      },
+      "descricao": "Duas barras do mesmo tamanho. Barra A: dividida em 4 partes iguais, com 3 pintadas. Barra B: dividida em 2 partes iguais, com 1 pintada."
     }
   },
   {
@@ -1187,7 +1580,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 7 (descritor antigo D25)"
     },
-    "enunciado": "Calcule <span class=\"frac\"><span>1</span><span>3</span></span> + <span class=\"frac\"><span>2</span><span>5</span></span>.",
+    "enunciado": "As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Calcule a soma dessas duas frações.",
     "alternativas": [
       "<span class=\"frac\"><span>3</span><span>8</span></span>",
       "<span class=\"frac\"><span>3</span><span>15</span></span>",
@@ -1201,6 +1594,31 @@
       "A": "Foram somados cima com cima e baixo com baixo. Iguale os denominadores para 15.",
       "B": "Só o denominador foi trocado. Os numeradores também mudam: <span class=\"frac\"><span>5</span><span>15</span></span> e <span class=\"frac\"><span>6</span><span>15</span></span>.",
       "D": "Só <span class=\"frac\"><span>1</span><span>3</span></span> foi convertida. <span class=\"frac\"><span>2</span><span>5</span></span> também vira <span class=\"frac\"><span>6</span><span>15</span></span>."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Barra A",
+        "rotuloDireita": "Barra B",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 3,
+            "pintadas": 1
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 5,
+            "pintadas": 2
+          }
+        }
+      },
+      "descricao": "Duas barras do mesmo tamanho. Barra A: dividida em 3 partes iguais, com 1 pintada. Barra B: dividida em 5 partes iguais, com 2 pintadas."
     }
   },
   {
@@ -1243,7 +1661,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 7 (descritor antigo D25)"
     },
-    "enunciado": "Qual fração somada com <span class=\"frac\"><span>2</span><span>3</span></span> resulta em <span class=\"frac\"><span>5</span><span>4</span></span>?",
+    "enunciado": "Na figura, cada barra inteira vale 1, e as partes pintadas representam as frações A e B (a fração B passa de 1 inteiro). Qual fração somada com A resulta em B?",
     "alternativas": [
       "<span class=\"frac\"><span>3</span><span>1</span></span>",
       "<span class=\"frac\"><span>1</span><span>12</span></span>",
@@ -1257,6 +1675,31 @@
       "A": "Foram subtraídos cima com cima e baixo com baixo. Use denominador 12.",
       "B": "Só o denominador foi trocado. Os numeradores também mudam: <span class=\"frac\"><span>15</span><span>12</span></span> e <span class=\"frac\"><span>8</span><span>12</span></span>.",
       "C": "Foi feita a soma. Para achar o que falta, subtrai-se: <span class=\"frac\"><span>5</span><span>4</span></span> − <span class=\"frac\"><span>2</span><span>3</span></span>."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Fração A",
+        "rotuloDireita": "Fração B",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 3,
+            "pintadas": 2
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 4,
+            "pintadas": 5
+          }
+        }
+      },
+      "descricao": "Fração A: uma barra dividida em 3 partes iguais, com 2 pintadas. Fração B: duas barras divididas em 4 partes iguais cada, com 5 partes pintadas no total."
     }
   },
   {
@@ -1264,14 +1707,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 8 (descritor antigo D25)"
     },
-    "enunciado": "Qual é o resultado da multiplicação (<span class=\"frac\"><span>2</span><span>3</span></span>) × (<span class=\"frac\"><span>4</span><span>5</span></span>)?",
+    "enunciado": "A figura mostra uma placa retangular e as medidas dos seus lados. Quantos metros quadrados tem a área dessa placa?",
     "alternativas": [
       "<span class=\"frac\"><span>6</span><span>8</span></span>",
       "<span class=\"frac\"><span>8</span><span>15</span></span>",
@@ -1285,6 +1728,18 @@
       "A": "Foram somados cima com cima e baixo com baixo. Na multiplicação, multiplica-se.",
       "C": "A multiplicação foi feita em cruz. É cima com cima e baixo com baixo.",
       "D": "Os denominadores foram somados. Eles também são multiplicados: 3 × 5."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 0.8,
+        "altura": 0.6667,
+        "rotuloBase": "4/5 m",
+        "rotuloAltura": "2/3 m"
+      },
+      "descricao": "Placa retangular com lados de 4/5 de metro e 2/3 de metro."
     }
   },
   {
@@ -1299,7 +1754,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 8 (descritor antigo D25)"
     },
-    "enunciado": "Qual é o resultado da divisão (<span class=\"frac\"><span>1</span><span>2</span></span>) ÷ (<span class=\"frac\"><span>1</span><span>4</span></span>)?",
+    "enunciado": "As barras A e B têm o mesmo tamanho. Quantas vezes a parte pintada de B cabe na parte pintada de A?",
     "alternativas": [
       "<span class=\"frac\"><span>1</span><span>8</span></span>",
       "<span class=\"frac\"><span>1</span><span>2</span></span>",
@@ -1313,6 +1768,31 @@
       "A": "Foi feita a multiplicação. Na divisão, inverte-se a segunda fração.",
       "B": "A ordem foi trocada: a conta é <span class=\"frac\"><span>1</span><span>2</span></span> ÷ <span class=\"frac\"><span>1</span><span>4</span></span>, e não <span class=\"frac\"><span>1</span><span>4</span></span> ÷ <span class=\"frac\"><span>1</span><span>2</span></span>.",
       "D": "Faltou multiplicar pelo <span class=\"frac\"><span>1</span><span>2</span></span>: <span class=\"frac\"><span>1</span><span>2</span></span> × 4 = 2."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Barra A",
+        "rotuloDireita": "Barra B",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 2,
+            "pintadas": 1
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 4,
+            "pintadas": 1
+          }
+        }
+      },
+      "descricao": "Duas barras do mesmo tamanho. Barra A: dividida em 2 partes iguais, com 1 pintada. Barra B: dividida em 4 partes iguais, com 1 pintada."
     }
   },
   {
@@ -1383,7 +1863,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 8 (descritor antigo D25)"
     },
-    "enunciado": "Calcule (<span class=\"frac\"><span>5</span><span>6</span></span>) ÷ 5.",
+    "enunciado": "A parte pintada da figura representa uma fração da barra. Divida essa fração por 5. Qual é o resultado?",
     "alternativas": [
       "<span class=\"frac\"><span>25</span><span>6</span></span>",
       "<span class=\"frac\"><span>1</span><span>30</span></span>",
@@ -1397,6 +1877,16 @@
       "A": "Foi feita a multiplicação. Dividir por 5 é multiplicar por <span class=\"frac\"><span>1</span><span>5</span></span>.",
       "B": "O 5 foi aplicado duas vezes. Basta <span class=\"frac\"><span>5</span><span>6</span></span> × <span class=\"frac\"><span>1</span><span>5</span></span> = <span class=\"frac\"><span>5</span><span>30</span></span> = <span class=\"frac\"><span>1</span><span>6</span></span>.",
       "C": "A primeira fração foi invertida. Só o 5 se inverte, virando <span class=\"frac\"><span>1</span><span>5</span></span>."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 6,
+        "pintadas": 5
+      },
+      "descricao": "Barra dividida em 6 partes iguais, com 5 partes pintadas."
     }
   },
   {
@@ -1432,14 +1922,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 9 (descritor antigo D25)"
     },
-    "enunciado": "Qual é o resultado de 3,4 + 2,35?",
+    "enunciado": "A tabela mostra a massa das frutas que Davi comprou. Quantos quilogramas de frutas ele comprou ao todo?",
     "alternativas": [
       "5,39",
       "5,75",
@@ -1453,6 +1943,29 @@
       "A": "Foi somado 4 com 35. Escreva 3,40 e some vírgula sob vírgula.",
       "C": "O 3,4 foi alinhado pela direita, como se fosse 0,34. Alinhe vírgula sob vírgula.",
       "D": "A vírgula ficou no lugar errado: 3,40 + 2,35 = 5,75."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Compra de Davi",
+        "cabecalho": [
+          "Fruta",
+          "Massa"
+        ],
+        "linhas": [
+          [
+            "Laranja",
+            "3,4 kg"
+          ],
+          [
+            "Maçã",
+            "2,35 kg"
+          ]
+        ]
+      },
+      "descricao": "Tabela da compra de Davi: laranja, 3,4 quilogramas; maçã, 2,35 quilogramas."
     }
   },
   {
@@ -1460,14 +1973,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 9 (descritor antigo D25)"
     },
-    "enunciado": "Calcule 8,6 − 3,2.",
+    "enunciado": "A tabela mostra o comprimento de duas fitas. Quantos metros a fita azul tem a mais que a verde?",
     "alternativas": [
       "5,8",
       "5,4",
@@ -1481,6 +1994,29 @@
       "A": "Nos décimos foi feito 6 + 2. O certo é 6 − 2 = 4.",
       "C": "Foi feita a soma. A conta é subtração.",
       "D": "Foi feita uma troca desnecessária: 6 é maior que 2, então não se empresta do inteiro."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Fitas",
+        "cabecalho": [
+          "Cor",
+          "Comprimento"
+        ],
+        "linhas": [
+          [
+            "Azul",
+            "8,6 m"
+          ],
+          [
+            "Verde",
+            "3,2 m"
+          ]
+        ]
+      },
+      "descricao": "Tabela das fitas: azul, 8,6 metros; verde, 3,2 metros."
     }
   },
   {
@@ -1516,14 +2052,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "media",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 9 (descritor antigo D25)"
     },
-    "enunciado": "Qual é o produto 1,4 × 0,6?",
+    "enunciado": "A figura mostra o tampo de uma mesa retangular. Quantos metros quadrados tem a área desse tampo?",
     "alternativas": [
       "8,4",
       "84",
@@ -1537,6 +2073,18 @@
       "A": "Foi contada só 1 casa decimal. 1,4 e 0,6 têm 2 casas juntos.",
       "B": "A vírgula foi esquecida: 14 × 6 = 84, mas 1,4 e 0,6 têm 2 casas decimais juntos.",
       "D": "Foi feita a soma. A conta é multiplicação."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "retangulo",
+      "dados": {
+        "base": 0.6,
+        "altura": 1.4,
+        "rotuloBase": "0,6 m",
+        "rotuloAltura": "1,4 m"
+      },
+      "descricao": "Tampo de mesa retangular com lados de 0,6 metro e 1,4 metro."
     }
   },
   {
@@ -1551,7 +2099,7 @@
       "tipo": "autoral",
       "referencia": "app 2026, bloco 9 (descritor antigo D25)"
     },
-    "enunciado": "Calcule 7,5 ÷ 1,5.",
+    "enunciado": "A figura mostra os pontos A e B na reta numérica, que tem um tracinho no meio de cada intervalo. Qual é o valor de A ÷ B?",
     "alternativas": [
       "0,5",
       "50",
@@ -1565,6 +2113,28 @@
       "A": "A vírgula ficou errada: 75 ÷ 15 = 5.",
       "B": "Só o 7,5 virou 75. Os dois números precisam ser multiplicados por 10.",
       "C": "Foi feita a subtração. A conta é divisão."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": 0,
+        "fim": 9,
+        "passo": 1,
+        "subdivisoes": 1,
+        "pontos": [
+          {
+            "valor": 7.5,
+            "rotulo": "A"
+          },
+          {
+            "valor": 1.5,
+            "rotulo": "B"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de 0 a 9, de 1 em 1, com um tracinho no meio de cada intervalo; o ponto A está em 7,5 e o ponto B em 1,5."
     }
   },
   {
@@ -1572,14 +2142,14 @@
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
-    "contextualizada": false,
+    "contextualizada": true,
     "uso": "pratica",
     "ativa": true,
     "fonte": {
       "tipo": "autoral",
       "referencia": "app 2026, bloco 9 (descritor antigo D25)"
     },
-    "enunciado": "Calcule o valor da expressão: 3,5 × 2 − 1,25 × 4.",
+    "enunciado": "A tabela mostra os preços de uma cantina. Quantos reais 2 sucos custam a mais que 4 bombons?",
     "alternativas": [
       "2",
       "23",
@@ -1593,6 +2163,29 @@
       "B": "A subtração foi feita antes da última multiplicação. Multiplicações vêm primeiro.",
       "C": "A subtração foi feita antes: 3,5 × (2 − 1,25) × 4. As multiplicações vêm primeiro: 7 − 5 = 2.",
       "D": "1,25 × 4 = 5, e não 4."
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Cantina",
+        "cabecalho": [
+          "Produto",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Suco",
+            "R$ 3,50"
+          ],
+          [
+            "Bombom",
+            "R$ 1,25"
+          ]
+        ]
+      },
+      "descricao": "Tabela de preços da cantina: suco, R$ 3,50; bombom, R$ 1,25."
     }
   },
   {
@@ -1607,7 +2200,7 @@
       "tipo": "ia",
       "referencia": "exemplo do formato 2027 (parte 1b), aprovado pelo professor em 09/12/2026"
     },
-    "enunciado": "Calcule −<span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>1</span><span>2</span></span>. Escreva a resposta como fração.",
+    "enunciado": "Na reta numérica da figura, cada unidade está dividida em 4 partes iguais. Calcule A + B. Escreva a resposta como fração.",
     "resposta": "-1/4",
     "erros_previstos": [
       {
@@ -1620,15 +2213,37 @@
       }
     ],
     "explicacao_acerto": "Correto! Com denominador 4: −<span class=\"frac\"><span>3</span><span>4</span></span> + <span class=\"frac\"><span>2</span><span>4</span></span> = −<span class=\"frac\"><span>1</span><span>4</span></span>.",
-    "explicacao_erro": "Escreva <span class=\"frac\"><span>1</span><span>2</span></span> como <span class=\"frac\"><span>2</span><span>4</span></span> para ter o mesmo denominador. Depois, −3 + 2 = −1, então o resultado é −<span class=\"frac\"><span>1</span><span>4</span></span>."
+    "explicacao_erro": "Escreva <span class=\"frac\"><span>1</span><span>2</span></span> como <span class=\"frac\"><span>2</span><span>4</span></span> para ter o mesmo denominador. Depois, −3 + 2 = −1, então o resultado é −<span class=\"frac\"><span>1</span><span>4</span></span>.",
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -1,
+        "fim": 1,
+        "passo": 1,
+        "subdivisoes": 3,
+        "pontos": [
+          {
+            "valor": -0.75,
+            "rotulo": "A"
+          },
+          {
+            "valor": 0.5,
+            "rotulo": "B"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de −1 a 1, com cada unidade dividida em 4 partes iguais; o ponto A está 3 partes à esquerda do zero e o ponto B, 2 partes à direita do zero."
+    }
   },
   {
     "id": "9N1.5_q051",
     "habilidade": "9N1.5",
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
-    "contextualizada": false,
-    "enunciado": "Qual é o resultado de 485 + 267?",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra os quilômetros que uma caminhoneira percorreu em dois dias. Quantos quilômetros ela percorreu ao todo?",
     "explicacao_acerto": "Correto! Somando unidade com unidade, dezena com dezena e centena com centena: 485 + 267 = 752.",
     "explicacao_erro": "A resposta certa é 752. Some 5 + 7 = 12 (fica 2 e vai 1), 1 + 8 + 6 = 15 (fica 5 e vai 1) e 1 + 4 + 2 = 7.",
     "conta": "485 + 267",
@@ -1649,6 +2264,29 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Viagem",
+        "cabecalho": [
+          "Dia",
+          "Quilômetros"
+        ],
+        "linhas": [
+          [
+            "Segunda",
+            "485"
+          ],
+          [
+            "Terça",
+            "267"
+          ]
+        ]
+      },
+      "descricao": "Tabela da viagem: 485 quilômetros na segunda e 267 quilômetros na terça."
     }
   },
   {
@@ -1813,7 +2451,7 @@
     "tipo": "numerica",
     "dificuldade": "facil",
     "contextualizada": true,
-    "enunciado": "Em uma banca, 72 laranjas foram divididas igualmente em 8 sacolas. Quantas laranjas ficaram em cada sacola? Escreva a resposta na forma decimal.",
+    "enunciado": "A tabela mostra quantas laranjas havia em uma banca e em quantas sacolas elas foram divididas igualmente. Quantas laranjas ficaram em cada sacola? Escreva a resposta na forma decimal.",
     "explicacao_acerto": "Correto! Dividindo 72 por 8, cada sacola recebeu 9 laranjas.",
     "explicacao_erro": "Faça a divisão 72 ÷ 8 = 9, pois 8 × 9 = 72.",
     "conta": "72 ÷ 8",
@@ -1834,6 +2472,29 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Banca",
+        "cabecalho": [
+          "Item",
+          "Quantidade"
+        ],
+        "linhas": [
+          [
+            "Laranjas",
+            "72"
+          ],
+          [
+            "Sacolas",
+            "8"
+          ]
+        ]
+      },
+      "descricao": "Tabela da banca: 72 laranjas e 8 sacolas."
     }
   },
   {
@@ -1842,7 +2503,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "media",
     "contextualizada": false,
-    "enunciado": "Qual é o resultado de <span class=\"frac\"><span>5</span><span>6</span></span> − <span class=\"frac\"><span>1</span><span>3</span></span>?",
+    "enunciado": "As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Qual é o resultado da fração de A menos a fração de B?",
     "explicacao_acerto": "Correto! Como <span class=\"frac\"><span>1</span><span>3</span></span> = <span class=\"frac\"><span>2</span><span>6</span></span>, temos <span class=\"frac\"><span>5</span><span>6</span></span> − <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>3</span><span>6</span></span> = <span class=\"frac\"><span>1</span><span>2</span></span>.",
     "explicacao_erro": "A resposta certa é <span class=\"frac\"><span>1</span><span>2</span></span>. Iguale os denominadores escrevendo <span class=\"frac\"><span>1</span><span>3</span></span> = <span class=\"frac\"><span>2</span><span>6</span></span> e faça <span class=\"frac\"><span>5</span><span>6</span></span> − <span class=\"frac\"><span>2</span><span>6</span></span> = <span class=\"frac\"><span>3</span><span>6</span></span>, que simplifica para <span class=\"frac\"><span>1</span><span>2</span></span>.",
     "conta": "5/6 - 1/3",
@@ -1863,6 +2524,31 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Barra A",
+        "rotuloDireita": "Barra B",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 6,
+            "pintadas": 5
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 3,
+            "pintadas": 1
+          }
+        }
+      },
+      "descricao": "Duas barras do mesmo tamanho. Barra A: dividida em 6 partes iguais, com 5 pintadas. Barra B: dividida em 3 partes iguais, com 1 pintada."
     }
   },
   {
@@ -2010,7 +2696,7 @@
     "tipo": "numerica",
     "dificuldade": "media",
     "contextualizada": false,
-    "enunciado": "Calcule o resultado de <span class=\"frac\"><span>3</span><span>8</span></span> + <span class=\"frac\"><span>1</span><span>4</span></span>. Escreva a resposta como fração irredutível.",
+    "enunciado": "As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Calcule a soma dessas duas frações. Escreva a resposta como fração irredutível.",
     "explicacao_acerto": "Correto! Como <span class=\"frac\"><span>1</span><span>4</span></span> = <span class=\"frac\"><span>2</span><span>8</span></span>, somamos <span class=\"frac\"><span>3</span><span>8</span></span> + <span class=\"frac\"><span>2</span><span>8</span></span> = <span class=\"frac\"><span>5</span><span>8</span></span>.",
     "explicacao_erro": "Transforme <span class=\"frac\"><span>1</span><span>4</span></span> em <span class=\"frac\"><span>2</span><span>8</span></span> e some os numeradores: <span class=\"frac\"><span>3</span><span>8</span></span> + <span class=\"frac\"><span>2</span><span>8</span></span> = <span class=\"frac\"><span>5</span><span>8</span></span>.",
     "conta": "3/8 + 1/4",
@@ -2031,6 +2717,31 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Barra A",
+        "rotuloDireita": "Barra B",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 8,
+            "pintadas": 3
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 4,
+            "pintadas": 1
+          }
+        }
+      },
+      "descricao": "Duas barras do mesmo tamanho. Barra A: dividida em 8 partes iguais, com 3 pintadas. Barra B: dividida em 4 partes iguais, com 1 pintada."
     }
   },
   {
@@ -2095,7 +2806,7 @@
     "tipo": "verdadeiro_falso",
     "dificuldade": "media",
     "contextualizada": false,
-    "enunciado": "A divisão <span class=\"frac\"><span>2</span><span>3</span></span> ÷ <span class=\"frac\"><span>1</span><span>6</span></span> resulta em um número inteiro igual a 4.",
+    "enunciado": "As barras A e B têm o mesmo tamanho. A parte pintada de B cabe exatamente 4 vezes na parte pintada de A.",
     "explicacao_acerto": "Correto! Mantendo <span class=\"frac\"><span>2</span><span>3</span></span> e multiplicando pelo inverso de <span class=\"frac\"><span>1</span><span>6</span></span>, temos <span class=\"frac\"><span>2</span><span>3</span></span> × 6 = <span class=\"frac\"><span>12</span><span>3</span></span> = 4.",
     "explicacao_erro": "Para dividir frações, multiplicamos a primeira pelo inverso da segunda: <span class=\"frac\"><span>2</span><span>3</span></span> × <span class=\"frac\"><span>6</span><span>1</span></span> = <span class=\"frac\"><span>12</span><span>3</span></span> = 4.",
     "correta": true,
@@ -2104,6 +2815,31 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9N1.5.json",
+    "habilidadeDoArquivo": "9N1.5",
+    "figura": {
+      "molde": "lado_a_lado",
+      "dados": {
+        "empilhado": true,
+        "rotuloEsquerda": "Barra A",
+        "rotuloDireita": "Barra B",
+        "esquerda": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 3,
+            "pintadas": 2
+          }
+        },
+        "direita": {
+          "molde": "fracao_barra",
+          "dados": {
+            "partes": 6,
+            "pintadas": 1
+          }
+        }
+      },
+      "descricao": "Duas barras do mesmo tamanho. Barra A: dividida em 3 partes iguais, com 2 pintadas. Barra B: dividida em 6 partes iguais, com 1 pintada."
     }
   },
   {

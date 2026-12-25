@@ -351,7 +351,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 384. Ao somar as unidades (6 + 8 = 14), não esqueça de levar 1 dezena para a coluna seguinte.
     - Obs.: ____________________
 
-- [ ] **b01_q02** (múltipla escolha, fácil, fonte: autoral) Calcule o valor de 695 − 241.
+- [ ] **b01_q02** (múltipla escolha, fácil, contextualizada, fonte: autoral) A tabela mostra o número de páginas de um livro e quantas Rita já leu. Quantas páginas faltam para ela terminar?
+    - Figura: tabela (Tabela da leitura de Rita: o livro tem 695 páginas e ela já leu 241.)
     - A) 444 (por que está errada: Erro nas dezenas: 9 − 4 = 5.)
     - B) 456 (por que está errada: Nas unidades foi feito 5 + 1. O certo é 5 − 1 = 4.)
     - C) 936 (por que está errada: Esse é o resultado da adição. A questão pede subtração.)
@@ -360,7 +361,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 454. Subtraia unidade de unidade (5 − 1), dezena de dezena (9 − 4) e centena de centena (6 − 2).
     - Obs.: ____________________
 
-- [ ] **b01_q05** (múltipla escolha, fácil, fonte: autoral) Qual número completa corretamente a igualdade: 430 + ___ = 700?
+- [ ] **b01_q05** (múltipla escolha, fácil, contextualizada, fonte: autoral) A tabela mostra quantas latinhas uma turma já juntou e a meta dela. Quantas latinhas faltam para chegar à meta?
+    - Figura: tabela (Tabela da coleta de latinhas: 430 já juntadas e meta de 700.)
     - A) 370 (por que está errada: Na conta 700 − 430, a centena trocada deixa o 7 como 6. Então 6 − 4 = 2, e não 3.)
     - B) 270  **(correta)**
     - C) 330 (por que está errada: Nas dezenas, o 0 − 3 virou 3 − 0. Não se inverte: troca-se 1 centena. Confira: 430 + 330 = 760.)
@@ -369,7 +371,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 270. Para descobrir o valor que falta na soma, fazemos 700 − 430 = 270.
     - Obs.: ____________________
 
-- [ ] **b01_q06** (múltipla escolha, média, fonte: autoral) Qual é o resultado de 1.408 − 659?
+- [ ] **b01_q06** (múltipla escolha, média, contextualizada, fonte: autoral) A tabela mostra quantos ingressos de um show foram postos à venda e quantos foram vendidos. Quantos ingressos sobraram?
+    - Figura: tabela (Tabela de ingressos do show: 1.408 à venda e 659 vendidos.)
     - A) 851 (por que está errada: Nas unidades e nas dezenas foi feito "o maior menos o menor" (9 − 8 e 5 − 0). Quando o algarismo de cima é menor, é preciso trocar.)
     - B) 749  **(correta)**
     - C) 759 (por que está errada: Depois de emprestar para as unidades, a dezena ficou 9. Então 9 − 5 = 4, e não 5.)
@@ -387,7 +390,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 804. Se algo menos 385 dá 419, então esse número é 385 + 419 = 804.
     - Obs.: ____________________
 
-- [ ] **b01_q11** (múltipla escolha, média, fonte: autoral) Calcule: 2.345 + 678 + 92.
+- [ ] **b01_q11** (múltipla escolha, média, contextualizada, fonte: autoral) A tabela mostra os votos de cada chapa em uma eleição. Quantos votos as três chapas receberam ao todo?
+    - Figura: tabela (Tabela da eleição: chapa 1, 2.345 votos; chapa 2, 678 votos; chapa 3, 92 votos.)
     - A) 3.115  **(correta)**
     - B) 3.015 (por que está errada: Nas dezenas, 1 + 4 + 7 + 9 = 21. Vão 2 para as centenas, e não 1.)
     - C) 3.105 (por que está errada: Faltou o 1 que veio das unidades. Nas dezenas é 1 + 4 + 7 + 9 = 21.)
@@ -423,7 +427,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 63. Divida 31 por 5 (dá 6 e sobra 1) e junte o resto 1 com o 5, formando 15 ÷ 5 = 3.
     - Obs.: ____________________
 
-- [ ] **b02_q05** (múltipla escolha, fácil, fonte: autoral) Qual é o resto da divisão de 47 por 6?
+- [ ] **b02_q05** (múltipla escolha, fácil, contextualizada, fonte: autoral) A tabela mostra quantos ovos foram recolhidos em um sítio e quantos cabem em cada caixa. Depois de encher o maior número possível de caixas, quantos ovos sobram?
+    - Figura: tabela (Tabela dos ovos do sítio: 47 ovos recolhidos e 6 ovos por caixa.)
     - A) 7 (por que está errada: 7 é o quociente (6 × 7 = 42). A pergunta pede o resto, o que sobra.)
     - B) 1 (por que está errada: 6 × 8 = 48 passa de 47. Use 6 × 7 = 42 e veja quanto sobra.)
     - C) 11 (por que está errada: Com 6 × 6 = 36 sobram 11, mas o resto precisa ser menor que o divisor: o 6 ainda cabe mais uma vez.)
@@ -477,7 +482,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 884. Aumentar 1 no segundo fator significa somar uma vez o primeiro fator (34): 850 + 34 = 884.
     - Obs.: ____________________
 
-- [ ] **b03_q01** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado de (−9) + 4?
+- [ ] **b03_q01** (múltipla escolha, fácil, fonte: autoral) A figura mostra o ponto A na reta numérica. Qual é o resultado de somar 4 ao número representado por A?
+    - Figura: reta_numerica (Reta numérica de −10 a 0, de 1 em 1, com o ponto A marcado em −9.)
     - A) 5 (por que está errada: O sinal ficou errado: o número de maior valor é o −9, então o resultado é negativo.)
     - B) −5  **(correta)**
     - C) −13 (por que está errada: Foi somado 9 + 4. Com sinais diferentes, subtrai-se: 9 − 4.)
@@ -486,7 +492,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −5. Você deve 9 e paga 4: ainda fica devendo 5 (−5).
     - Obs.: ____________________
 
-- [ ] **b03_q02** (múltipla escolha, fácil, fonte: autoral) Calcule o valor de (−7) + (−6).
+- [ ] **b03_q02** (múltipla escolha, fácil, fonte: autoral) A figura mostra os pontos A e B na reta numérica. Qual é o valor de A + B?
+    - Figura: reta_numerica (Reta numérica de −9 a 0, de 1 em 1, com o ponto A em −7 e o ponto B em −6.)
     - A) 13 (por que está errada: Dois negativos somados não viram positivo: juntar dívidas dá uma dívida maior.)
     - B) −13  **(correta)**
     - C) −1 (por que está errada: Foi feito 7 − 6. Com sinais iguais, soma-se 7 + 6 e mantém-se o sinal −.)
@@ -495,7 +502,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −13. Na soma de dois números negativos, juntamos as dívidas: −7 com −6 dá −13 (não vira positivo!).
     - Obs.: ____________________
 
-- [ ] **b03_q04** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado de 5 − 12?
+- [ ] **b03_q04** (múltipla escolha, fácil, fonte: autoral) A figura mostra o ponto A na reta numérica. Qual é o resultado de subtrair 12 do número representado por A?
+    - Figura: reta_numerica (Reta numérica de −2 a 8, de 1 em 1, com o ponto A marcado em 5.)
     - A) 7 (por que está errada: Tirar 12 de 5 passa do zero, então o resultado é negativo.)
     - B) −17 (por que está errada: Foi somado 5 + 12. A conta é 12 − 5, com sinal negativo.)
     - C) 17 (por que está errada: Foi somado 5 + 12. Tirando 12 de 5, o resultado fica abaixo de zero.)
@@ -504,7 +512,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −7. Como estamos tirando 12 de 5, o resultado fica abaixo de zero: 12 − 5 = 7, com sinal negativo (−7).
     - Obs.: ____________________
 
-- [ ] **b03_q06** (múltipla escolha, média, fonte: autoral) Calcule o valor de 8 − (−6).
+- [ ] **b03_q06** (múltipla escolha, média, fonte: autoral) A figura mostra os pontos A e B na reta numérica. Qual é o valor de A − B?
+    - Figura: reta_numerica (Reta numérica de −10 a 10, de 2 em 2, com o ponto A em 8 e o ponto B em −6.)
     - A) 14  **(correta)**
     - B) 2 (por que está errada: Foi feito 8 − 6, mas − (−6) vira +6.)
     - C) −14 (por que está errada: − (−6) vira +6, e 8 + 6 = 14 é positivo.)
@@ -513,7 +522,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 14. Dois sinais de menos seguidos viram soma: 8 − (−6) = 8 + 6 = 14.
     - Obs.: ____________________
 
-- [ ] **b03_q07** (múltipla escolha, média, fonte: autoral) Qual é o resultado de (−15) − (−10)?
+- [ ] **b03_q07** (múltipla escolha, média, fonte: autoral) A figura mostra os pontos A e B na reta numérica. Qual é o valor de A − B?
+    - Figura: reta_numerica (Reta numérica de −20 a 5, de 5 em 5, com o ponto A em −15 e o ponto B em −10.)
     - A) −25 (por que está errada: Foi feito −15 − 10, mas − (−10) vira +10.)
     - B) 5 (por que está errada: Em −15 + 10, o 15 tem maior valor e é negativo, então o resultado é negativo.)
     - C) 25 (por que está errada: Foi somado 15 + 10. O certo é −15 + 10.)
@@ -522,7 +532,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −5. Transformamos − (−10) em +10: ficamos com −15 + 10 = −5.
     - Obs.: ____________________
 
-- [ ] **b03_q10** (múltipla escolha, difícil, fonte: autoral) Resolva a expressão: −10 + 18 − 12 + 3.
+- [ ] **b03_q10** (múltipla escolha, difícil, contextualizada, fonte: autoral) A tabela mostra quanto variou o saldo de pontos de um jogador em 4 rodadas. Qual é a soma dessas quatro variações?
+    - Figura: tabela (Tabela do saldo de pontos: 1ª rodada, −10; 2ª rodada, +18; 3ª rodada, −12; 4ª rodada, +3.)
     - A) 1 (por que está errada: Os positivos somam 21 e os negativos −22. O negativo é maior, então o resultado é −1.)
     - B) −7 (por que está errada: O +3 foi subtraído. No fim é −4 + 3 = −1.)
     - C) −1  **(correta)**
@@ -540,7 +551,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −8. Para sair de −14 e chegar em −6 precisamos somar +8, o que equivale a subtrair −8.
     - Obs.: ____________________
 
-- [ ] **b03_q15** (múltipla escolha, difícil, fonte: autoral) Se a = −12 e b = −7, qual é o valor de a − b + (−5)?
+- [ ] **b03_q15** (múltipla escolha, difícil, fonte: autoral) A figura mostra os pontos a e b na reta numérica. Qual é o valor de a − b + (−5)?
+    - Figura: reta_numerica (Reta numérica de −14 a −4, de 1 em 1, com o ponto a em −12 e o ponto b em −7.)
     - A) −24 (por que está errada: Foi feito −12 − 7 − 5, mas − b = − (−7) = +7.)
     - B) 0 (por que está errada: O + (−5) foi trocado por +5. O certo é −12 + 7 − 5 = −10.)
     - C) −10  **(correta)**
@@ -558,7 +570,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −24. Multiplicamos 8 × 3 = 24 e aplicamos a regra: sinais diferentes (− com +) dão negativo.
     - Obs.: ____________________
 
-- [ ] **b04_q02** (múltipla escolha, fácil, fonte: autoral) Calcule o produto (−5) × (−7).
+- [ ] **b04_q02** (múltipla escolha, fácil, fonte: autoral) A figura mostra os pontos A e B na reta numérica. Qual é o valor de A × B?
+    - Figura: reta_numerica (Reta numérica de −9 a 1, de 1 em 1, com o ponto A em −5 e o ponto B em −7.)
     - A) −35 (por que está errada: Na multiplicação, sinais iguais (− com −) dão resultado positivo.)
     - B) −12 (por que está errada: Foi feito (−5) + (−7). A operação é multiplicação.)
     - C) 12 (por que está errada: Foi somado 5 + 7. A operação é multiplicação.)
@@ -603,7 +616,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −8. Resolvendo da esquerda para a direita: (−80) ÷ (−5) = 16, e 16 ÷ (−2) = −8.
     - Obs.: ____________________
 
-- [ ] **b04_q12** (múltipla escolha, difícil, fonte: autoral) Se x = −4 e y = −3, qual é o valor de 2 · x · y?
+- [ ] **b04_q12** (múltipla escolha, difícil, fonte: autoral) A figura mostra os pontos x e y na reta numérica. Qual é o valor de 2 · x · y?
+    - Figura: reta_numerica (Reta numérica de −6 a 4, de 1 em 1, com o ponto x em −4 e o ponto y em −3.)
     - A) −24 (por que está errada: Dois fatores negativos dão positivo: (−8) × (−3) = +24.)
     - B) 14 (por que está errada: x e y foram somados. O ponto significa multiplicar: 2 × (−4) × (−3).)
     - C) 24  **(correta)**
@@ -657,7 +671,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 6. Faça os parênteses (8 + 4 = 12), multiplique por 2 (24) e subtraia de 30 (30 − 24 = 6).
     - Obs.: ____________________
 
-- [ ] **b05_q07** (múltipla escolha, média, fonte: autoral) Calcule o resultado de (−5) × 3 + 20 ÷ (−4).
+- [ ] **b05_q07** (múltipla escolha, média, fonte: autoral) A tabela mostra o valor de cada letra. Calcule o resultado de a × b + c ÷ d.
+    - Figura: tabela (Tabela com o valor das letras: a vale −5, b vale 3, c vale 20 e d vale −4.)
     - A) −10 (por que está errada: O sinal da divisão está errado: 20 ÷ (−4) = −5, então −15 − 5 = −20.)
     - B) 10 (por que está errada: O produto (−5) × 3 é negativo: −15, e não +15.)
     - C) −20  **(correta)**
@@ -693,7 +708,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (20 − 8) ÷ 2 + 2. Calculando: 12 ÷ 2 + 2 = 6 + 2 = 8.
     - Obs.: ____________________
 
-- [ ] **b07_q02** (múltipla escolha, fácil, fonte: autoral) Calcule (7/9) − (4/9) e simplifique o resultado.
+- [ ] **b07_q02** (múltipla escolha, fácil, fonte: autoral) As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Calcule a fração de A menos a fração de B e simplifique o resultado.
+    - Figura: lado_a_lado (Duas barras do mesmo tamanho, cada uma dividida em 9 partes iguais. Barra A: 7 partes pintadas. Barra B: 4 partes pintadas.)
     - A) (3/9) (por que está errada: A subtração está certa (3/9), mas o enunciado pede o resultado simplificado: dividindo por 3, 3/9 = 1/3.)
     - B) (11/9) (por que está errada: Foi feita a soma. A conta é subtração: 7 − 4 = 3.)
     - C) (1/3)  **(correta)**
@@ -702,7 +718,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/3). Subtraindo os numeradores temos (3/9), que dividido por 3 em cima e embaixo dá (1/3).
     - Obs.: ____________________
 
-- [ ] **b07_q04** (múltipla escolha, fácil, fonte: autoral) Qual fração falta para completar um inteiro em (5/8) + ___ = 1?
+- [ ] **b07_q04** (múltipla escolha, fácil, fonte: autoral) A parte pintada da figura representa uma fração da barra. Que fração falta pintar para completar a barra inteira?
+    - Figura: fracao_barra (Barra dividida em 8 partes iguais, com 5 partes pintadas.)
     - A) (5/8) (por que está errada: (5/8) é o que já existe. Falta o que completa (8/8).)
     - B) (3/8)  **(correta)**
     - C) (13/8) (por que está errada: Foi somado (5/8) + 1. Para achar o que falta, subtrai-se: 1 − (5/8).)
@@ -711,7 +728,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/8). Como 1 inteiro = (8/8), faltam 8 − 5 = 3 oitavos ((3/8)).
     - Obs.: ____________________
 
-- [ ] **b07_q07** (múltipla escolha, média, fonte: autoral) Qual é o resultado de (3/4) − (1/2)?
+- [ ] **b07_q07** (múltipla escolha, média, fonte: autoral) As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Qual é o resultado da fração de A menos a fração de B?
+    - Figura: lado_a_lado (Duas barras do mesmo tamanho. Barra A: dividida em 4 partes iguais, com 3 pintadas. Barra B: dividida em 2 partes iguais, com 1 pintada.)
     - A) (2/2) (por que está errada: Foram subtraídos cima com cima e baixo com baixo. Troque (1/2) por (2/4) antes.)
     - B) (5/4) (por que está errada: Foi feita a soma. A conta é subtração: (3/4) − (2/4).)
     - C) (1/2) (por que está errada: Foi feito 3 − 1 sem converter (1/2) em (2/4).)
@@ -720,7 +738,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/4). Transformando (1/2) em (2/4), subtraímos: (3/4) − (2/4) = (1/4).
     - Obs.: ____________________
 
-- [ ] **b07_q09** (múltipla escolha, média, fonte: autoral) Calcule (1/3) + (2/5).
+- [ ] **b07_q09** (múltipla escolha, média, fonte: autoral) As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Calcule a soma dessas duas frações.
+    - Figura: lado_a_lado (Duas barras do mesmo tamanho. Barra A: dividida em 3 partes iguais, com 1 pintada. Barra B: dividida em 5 partes iguais, com 2 pintadas.)
     - A) (3/8) (por que está errada: Foram somados cima com cima e baixo com baixo. Iguale os denominadores para 15.)
     - B) (3/15) (por que está errada: Só o denominador foi trocado. Os numeradores também mudam: (5/15) e (6/15).)
     - C) (11/15)  **(correta)**
@@ -738,7 +757,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/2). Como 2 = (20/10) e (3/5) = (6/10), temos (20/10) − (6/10) + (1/10) = (15/10) = (3/2).
     - Obs.: ____________________
 
-- [ ] **b07_q15** (múltipla escolha, difícil, fonte: autoral) Qual fração somada com (2/3) resulta em (5/4)?
+- [ ] **b07_q15** (múltipla escolha, difícil, fonte: autoral) Na figura, cada barra inteira vale 1, e as partes pintadas representam as frações A e B (a fração B passa de 1 inteiro). Qual fração somada com A resulta em B?
+    - Figura: lado_a_lado (Fração A: uma barra dividida em 3 partes iguais, com 2 pintadas. Fração B: duas barras divididas em 4 partes iguais cada, com 5 partes pintadas no total.)
     - A) (3/1) (por que está errada: Foram subtraídos cima com cima e baixo com baixo. Use denominador 12.)
     - B) (1/12) (por que está errada: Só o denominador foi trocado. Os numeradores também mudam: (15/12) e (8/12).)
     - C) (23/12) (por que está errada: Foi feita a soma. Para achar o que falta, subtrai-se: (5/4) − (2/3).)
@@ -747,7 +767,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (7/12). Para descobrir o valor que falta, subtraímos: (5/4) − (2/3) = (15/12) − (8/12) = (7/12).
     - Obs.: ____________________
 
-- [ ] **b08_q01** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado da multiplicação ((2/3)) × ((4/5))?
+- [ ] **b08_q01** (múltipla escolha, fácil, contextualizada, fonte: autoral) A figura mostra uma placa retangular e as medidas dos seus lados. Quantos metros quadrados tem a área dessa placa?
+    - Figura: retangulo (Placa retangular com lados de 4/5 de metro e 2/3 de metro.)
     - A) (6/8) (por que está errada: Foram somados cima com cima e baixo com baixo. Na multiplicação, multiplica-se.)
     - B) (8/15)  **(correta)**
     - C) (10/12) (por que está errada: A multiplicação foi feita em cruz. É cima com cima e baixo com baixo.)
@@ -756,7 +777,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (8/15). Na multiplicação de frações, multiplicamos cima com cima (2 × 4 = 8) e baixo com baixo (3 × 5 = 15).
     - Obs.: ____________________
 
-- [ ] **b08_q05** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado da divisão ((1/2)) ÷ ((1/4))?
+- [ ] **b08_q05** (múltipla escolha, fácil, fonte: autoral) As barras A e B têm o mesmo tamanho. Quantas vezes a parte pintada de B cabe na parte pintada de A?
+    - Figura: lado_a_lado (Duas barras do mesmo tamanho. Barra A: dividida em 2 partes iguais, com 1 pintada. Barra B: dividida em 4 partes iguais, com 1 pintada.)
     - A) (1/8) (por que está errada: Foi feita a multiplicação. Na divisão, inverte-se a segunda fração.)
     - B) (1/2) (por que está errada: A ordem foi trocada: a conta é (1/2) ÷ (1/4), e não (1/4) ÷ (1/2).)
     - C) 2  **(correta)**
@@ -783,7 +805,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (6/5). Invertemos a segunda fração e multiplicamos: ((4/5)) × ((3/2)) = (12/10) = (6/5).
     - Obs.: ____________________
 
-- [ ] **b08_q11** (múltipla escolha, média, fonte: autoral) Calcule ((5/6)) ÷ 5.
+- [ ] **b08_q11** (múltipla escolha, média, fonte: autoral) A parte pintada da figura representa uma fração da barra. Divida essa fração por 5. Qual é o resultado?
+    - Figura: fracao_barra (Barra dividida em 6 partes iguais, com 5 partes pintadas.)
     - A) (25/6) (por que está errada: Foi feita a multiplicação. Dividir por 5 é multiplicar por (1/5).)
     - B) (1/30) (por que está errada: O 5 foi aplicado duas vezes. Basta (5/6) × (1/5) = (5/30) = (1/6).)
     - C) (6/25) (por que está errada: A primeira fração foi invertida. Só o 5 se inverte, virando (1/5).)
@@ -801,7 +824,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 1. A multiplicação inicial dá (6/12) = (1/2); dividindo (1/2) por (1/2) obtemos 1.
     - Obs.: ____________________
 
-- [ ] **b09_q01** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado de 3,4 + 2,35?
+- [ ] **b09_q01** (múltipla escolha, fácil, contextualizada, fonte: autoral) A tabela mostra a massa das frutas que Davi comprou. Quantos quilogramas de frutas ele comprou ao todo?
+    - Figura: tabela (Tabela da compra de Davi: laranja, 3,4 quilogramas; maçã, 2,35 quilogramas.)
     - A) 5,39 (por que está errada: Foi somado 4 com 35. Escreva 3,40 e some vírgula sob vírgula.)
     - B) 5,75  **(correta)**
     - C) 2,69 (por que está errada: O 3,4 foi alinhado pela direita, como se fosse 0,34. Alinhe vírgula sob vírgula.)
@@ -810,7 +834,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 5,75. Complete com zero para igualar as casas: 3,40 + 2,35 = 5,75 (não some 4 com 35!).
     - Obs.: ____________________
 
-- [ ] **b09_q02** (múltipla escolha, fácil, fonte: autoral) Calcule 8,6 − 3,2.
+- [ ] **b09_q02** (múltipla escolha, fácil, contextualizada, fonte: autoral) A tabela mostra o comprimento de duas fitas. Quantos metros a fita azul tem a mais que a verde?
+    - Figura: tabela (Tabela das fitas: azul, 8,6 metros; verde, 3,2 metros.)
     - A) 5,8 (por que está errada: Nos décimos foi feito 6 + 2. O certo é 6 − 2 = 4.)
     - B) 5,4  **(correta)**
     - C) 11,8 (por que está errada: Foi feita a soma. A conta é subtração.)
@@ -828,7 +853,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 42,8. Ao multiplicar por 10, a vírgula anda 1 casa para a direita.
     - Obs.: ____________________
 
-- [ ] **b09_q07** (múltipla escolha, média, fonte: autoral) Qual é o produto 1,4 × 0,6?
+- [ ] **b09_q07** (múltipla escolha, média, contextualizada, fonte: autoral) A figura mostra o tampo de uma mesa retangular. Quantos metros quadrados tem a área desse tampo?
+    - Figura: retangulo (Tampo de mesa retangular com lados de 0,6 metro e 1,4 metro.)
     - A) 8,4 (por que está errada: Foi contada só 1 casa decimal. 1,4 e 0,6 têm 2 casas juntos.)
     - B) 84 (por que está errada: A vírgula foi esquecida: 14 × 6 = 84, mas 1,4 e 0,6 têm 2 casas decimais juntos.)
     - C) 0,84  **(correta)**
@@ -837,7 +863,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 0,84. Multiplique 14 × 6 = 84 e conte 2 casas decimais da direita para a esquerda: 0,84.
     - Obs.: ____________________
 
-- [ ] **b09_q10** (múltipla escolha, média, fonte: autoral) Calcule 7,5 ÷ 1,5.
+- [ ] **b09_q10** (múltipla escolha, média, fonte: autoral) A figura mostra os pontos A e B na reta numérica, que tem um tracinho no meio de cada intervalo. Qual é o valor de A ÷ B?
+    - Figura: reta_numerica (Reta numérica de 0 a 9, de 1 em 1, com um tracinho no meio de cada intervalo; o ponto A está em 7,5 e o ponto B em 1,5.)
     - A) 0,5 (por que está errada: A vírgula ficou errada: 75 ÷ 15 = 5.)
     - B) 50 (por que está errada: Só o 7,5 virou 75. Os dois números precisam ser multiplicados por 10.)
     - C) 6 (por que está errada: Foi feita a subtração. A conta é divisão.)
@@ -846,7 +873,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 5. Multiplicando ambos por 10 para tirar a vírgula, temos 75 ÷ 15 = 5.
     - Obs.: ____________________
 
-- [ ] **b09_q14** (múltipla escolha, difícil, fonte: autoral) Calcule o valor da expressão: 3,5 × 2 − 1,25 × 4.
+- [ ] **b09_q14** (múltipla escolha, difícil, contextualizada, fonte: autoral) A tabela mostra os preços de uma cantina. Quantos reais 2 sucos custam a mais que 4 bombons?
+    - Figura: tabela (Tabela de preços da cantina: suco, R$ 3,50; bombom, R$ 1,25.)
     - A) 2  **(correta)**
     - B) 23 (por que está errada: A subtração foi feita antes da última multiplicação. Multiplicações vêm primeiro.)
     - C) 10,5 (por que está errada: A subtração foi feita antes: 3,5 × (2 − 1,25) × 4. As multiplicações vêm primeiro: 7 − 5 = 2.)
@@ -855,7 +883,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 2. Resolva as multiplicações primeiro: 3,5 × 2 = 7 e 1,25 × 4 = 5; depois faça 7 − 5 = 2.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q001** (numérica, média, fonte: ia) Calcule −(3/4) + (1/2). Escreva a resposta como fração.
+- [ ] **9N1.5_q001** (numérica, média, fonte: ia) Na reta numérica da figura, cada unidade está dividida em 4 partes iguais. Calcule A + B. Escreva a resposta como fração.
+    - Figura: reta_numerica (Reta numérica de −1 a 1, com cada unidade dividida em 4 partes iguais; o ponto A está 3 partes à esquerda do zero e o ponto B, 2 partes à direita do zero.)
     - Resposta: **-1/4**
     - Erro previsto 1/4: O sinal ficou de fora: −3/4 é maior em módulo que 1/2, então o resultado é negativo.
     - Erro previsto -2/6: Numeradores e denominadores foram somados entre si. Antes de somar, as frações precisam ter o mesmo denominador.
@@ -863,7 +892,8 @@ Obs.: ____________________
     - Erro: Escreva (1/2) como (2/4) para ter o mesmo denominador. Depois, −3 + 2 = −1, então o resultado é −(1/4).
     - Obs.: ____________________
 
-- [ ] **9N1.5_q051** (múltipla escolha, fácil, fonte: autoral) Qual é o resultado de 485 + 267?
+- [ ] **9N1.5_q051** (múltipla escolha, fácil, contextualizada, fonte: autoral) A tabela mostra os quilômetros que uma caminhoneira percorreu em dois dias. Quantos quilômetros ela percorreu ao todo?
+    - Figura: tabela (Tabela da viagem: 485 quilômetros na segunda e 267 quilômetros na terça.)
     - A) 742 (por que está errada: Faltou o 'vai um' da soma 5 + 7 = 12 para as dezenas.)
     - B) 752  **(correta)**
     - C) 642 (por que está errada: Faltou somar as centenas de reserva vindas das dezenas e unidades.)
@@ -909,7 +939,8 @@ Obs.: ____________________
     - Erro: Multiplique 29 por 4: 4 × 9 = 36 (fica 6 e vai 3) e 4 × 2 = 8, mais 3 dá 11, totalizando 116.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q056** (numérica, fácil, contextualizada, fonte: autoral) Em uma banca, 72 laranjas foram divididas igualmente em 8 sacolas. Quantas laranjas ficaram em cada sacola? Escreva a resposta na forma decimal.
+- [ ] **9N1.5_q056** (numérica, fácil, contextualizada, fonte: autoral) A tabela mostra quantas laranjas havia em uma banca e em quantas sacolas elas foram divididas igualmente. Quantas laranjas ficaram em cada sacola? Escreva a resposta na forma decimal.
+    - Figura: tabela (Tabela da banca: 72 laranjas e 8 sacolas.)
     - Resposta: **9** (forma pedida: decimal)
     - Erro previsto 8: Calculou 64 ÷ 8 em vez de 72 ÷ 8.
     - Erro previsto 64: Subtraiu 72 − 8 em vez de dividir.
@@ -917,7 +948,8 @@ Obs.: ____________________
     - Erro: Faça a divisão 72 ÷ 8 = 9, pois 8 × 9 = 72.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q057** (múltipla escolha, média, fonte: autoral) Qual é o resultado de (5/6) − (1/3)?
+- [ ] **9N1.5_q057** (múltipla escolha, média, fonte: autoral) As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Qual é o resultado da fração de A menos a fração de B?
+    - Figura: lado_a_lado (Duas barras do mesmo tamanho. Barra A: dividida em 6 partes iguais, com 5 pintadas. Barra B: dividida em 3 partes iguais, com 1 pintada.)
     - A) (4/3) (por que está errada: Numeradores e denominadores foram subtraídos diretamente (5 − 1 e 6 − 3).)
     - B) (1/2)  **(correta)**
     - C) (4/6) (por que está errada: O numerador foi subtraído, mas (1/3) não foi convertido para (2/6).)
@@ -963,7 +995,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 12. Iguale as casas decimais multiplicando por 10: 9,6 ÷ 0,8 = 96 ÷ 8 = 12.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q062** (numérica, média, fonte: autoral) Calcule o resultado de (3/8) + (1/4). Escreva a resposta como fração irredutível.
+- [ ] **9N1.5_q062** (numérica, média, fonte: autoral) As barras A e B têm o mesmo tamanho, e a parte pintada de cada uma representa uma fração. Calcule a soma dessas duas frações. Escreva a resposta como fração irredutível.
+    - Figura: lado_a_lado (Duas barras do mesmo tamanho. Barra A: dividida em 8 partes iguais, com 3 pintadas. Barra B: dividida em 4 partes iguais, com 1 pintada.)
     - Resposta: **5/8** (forma pedida: fracao_irredutivel)
     - Erro previsto 4/12: Somou numeradores e denominadores entre si sem igualar os denominadores.
     - Erro previsto 1/3: Somou numeradores e denominadores (4/12) e simplificou.
@@ -986,7 +1019,8 @@ Obs.: ____________________
     - Erro: Na multiplicação de dois números negativos, os sinais iguais resultam em um produto positivo.
     - Obs.: ____________________
 
-- [ ] **9N1.5_q065** (verdadeiro ou falso, média, fonte: autoral) A divisão (2/3) ÷ (1/6) resulta em um número inteiro igual a 4.
+- [ ] **9N1.5_q065** (verdadeiro ou falso, média, fonte: autoral) As barras A e B têm o mesmo tamanho. A parte pintada de B cabe exatamente 4 vezes na parte pintada de A.
+    - Figura: lado_a_lado (Duas barras do mesmo tamanho. Barra A: dividida em 3 partes iguais, com 2 pintadas. Barra B: dividida em 6 partes iguais, com 1 pintada.)
     - Gabarito: **verdadeiro**
     - Acerto: Correto! Mantendo (2/3) e multiplicando pelo inverso de (1/6), temos (2/3) × 6 = (12/3) = 4.
     - Erro: Para dividir frações, multiplicamos a primeira pelo inverso da segunda: (2/3) × (6/1) = (12/3) = 4.
@@ -1224,7 +1258,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 55. Na subtração 180 − 125, trocamos 1 dezena por 10 unidades: 10 − 5 = 5 e 7 − 2 = 5.
     - Obs.: ____________________
 
-- [ ] **b01_q07** (múltipla escolha, média, contextualizada, fonte: autoral) Mariana comprou um caderno por R$ 28 e uma mochila por R$ 115. Se ela pagou com uma nota de R$ 200, quanto recebeu de troco?
+- [ ] **b01_q07** (múltipla escolha, média, contextualizada, fonte: autoral) A tabela mostra o que Mariana comprou. Se ela pagou com uma nota de R$ 200, quanto recebeu de troco?
+    - Figura: tabela (Tabela da compra de Mariana: caderno, R$ 28; mochila, R$ 115.)
     - A) R$ 67 (por que está errada: Na conta 200 − 143, as trocas deixam a dezena com 9. Então 9 − 4 = 5, e não 6.)
     - B) R$ 143 (por que está errada: Esse é o total gasto. O troco é o que sobra dos R$ 200.)
     - C) R$ 57  **(correta)**
@@ -1242,7 +1277,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 427 kg. '79 kg a mais' significa somar 348 + 79 = 427.
     - Obs.: ____________________
 
-- [ ] **b01_q10** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um ônibus saiu do terminal com 32 passageiros. Na primeira parada, subiram 14 e desceram 9. Na segunda parada, subiram 7 e desceram 11. Com quantos passageiros o ônibus seguiu viagem?
+- [ ] **b01_q10** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um ônibus saiu do terminal com 32 passageiros. A tabela mostra quantas pessoas subiram e desceram nas duas paradas seguintes. Com quantos passageiros o ônibus seguiu viagem?
+    - Figura: tabela (Tabela das paradas do ônibus: na 1ª, subiram 14 e desceram 9; na 2ª, subiram 7 e desceram 11.)
     - A) 37 (por que está errada: Esse é o número depois da 1ª parada. Ainda faltou a 2ª.)
     - B) 19 (por que está errada: Os 7 que subiram foram subtraídos. Quem sobe entra no ônibus, então soma.)
     - C) 33  **(correta)**
@@ -1260,7 +1296,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 2024. O ano de nascimento de Pedro (2011) é uma informação extra; basta somar 1984 + 40.
     - Obs.: ____________________
 
-- [ ] **b01_q13** (múltipla escolha, difícil, contextualizada, fonte: autoral) Uma loja tinha 1.250 camisetas no estoque. Na segunda-feira vendeu 380, na terça-feira vendeu 415 e na quarta-feira recebeu uma reposição de 300 camisetas. Quantas camisetas há no estoque agora?
+- [ ] **b01_q13** (múltipla escolha, difícil, contextualizada, fonte: autoral) Uma loja tinha 1.250 camisetas no estoque. A tabela mostra o que aconteceu em três dias. Quantas camisetas há no estoque agora?
+    - Figura: tabela (Tabela do movimento do estoque: segunda, venda de 380 camisetas; terça, venda de 415; quarta, reposição de 300.)
     - A) 2.345 (por que está errada: As vendas foram somadas, mas vender tira camisetas do estoque.)
     - B) 455 (por que está errada: Faltou somar a reposição de 300 camisetas que chegou na quarta.)
     - C) 155 (por que está errada: A reposição foi subtraída, mas ela acrescenta camisetas.)
@@ -1269,7 +1306,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 755. Subtraia as vendas (1.250 − 380 − 415 = 455) e depois some a reposição (+ 300 = 755).
     - Obs.: ____________________
 
-- [ ] **b01_q15** (múltipla escolha, difícil, contextualizada, fonte: autoral) Na tabela de pontos de uma gincana, a Equipe Azul tem 1.480 pontos e a Equipe Verde tem 1.195 pontos. Na última prova, a Equipe Verde ganhou 350 pontos e a Equipe Azul ganhou 90 pontos. Quem venceu e por qual diferença de pontos?
+- [ ] **b01_q15** (múltipla escolha, difícil, contextualizada, fonte: autoral) A tabela mostra os pontos de duas equipes antes da última prova de uma gincana e os pontos que cada uma ganhou nessa prova. Quem venceu e por qual diferença de pontos?
+    - Figura: tabela (Tabela da gincana: Equipe Azul, 1.480 pontos antes e 90 na última prova; Equipe Verde, 1.195 pontos antes e 350 na última prova.)
     - A) Equipe Verde, por 25 pontos (por que está errada: A diferença está certa, mas o vencedor não. A Azul ficou com 1.570 e a Verde com 1.545.)
     - B) Equipe Azul, por 55 pontos (por que está errada: Confira a Verde: 1.195 + 350 = 1.545 (9 + 5 = 14, vai 1).)
     - C) Equipe Verde, por 65 pontos (por que está errada: A Verde ganhou mais pontos na última prova, mas não o bastante para passar a Azul.)
@@ -1350,7 +1388,8 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 60. O depósito de 100 quita a dívida de 40 e ainda sobram 60 reais positivos.
     - Obs.: ____________________
 
-- [ ] **b03_q05** (múltipla escolha, fácil, contextualizada, fonte: autoral) Um termômetro marcava 4 °C e a temperatura caiu 9 °C durante a noite. Qual passou a ser a temperatura?
+- [ ] **b03_q05** (múltipla escolha, fácil, contextualizada, fonte: autoral) O ponto A da figura mostra a temperatura, em °C, que um termômetro marcava no começo da noite. Durante a noite, a temperatura caiu 9 °C. Qual passou a ser a temperatura?
+    - Figura: reta_numerica (Reta numérica de −2 a 8, de 1 em 1, com o ponto A marcado em 4.)
     - A) −5 °C  **(correta)**
     - B) 5 °C (por que está errada: Caindo 9 graus a partir de 4 °C, a temperatura passa do zero e fica negativa.)
     - C) −13 °C (por que está errada: Foi feito −4 − 9, mas o termômetro começou em +4 °C.)
@@ -1359,7 +1398,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −5 °C. Ao cair 9 graus a partir de 4 °C, a temperatura passa pelo zero e chega a −5 °C.
     - Obs.: ____________________
 
-- [ ] **b03_q08** (múltipla escolha, média, contextualizada, fonte: autoral) Um submarino estava na posição −120 m (120 m abaixo da superfície) e subiu 45 m. Qual é a sua nova posição?
+- [ ] **b03_q08** (múltipla escolha, média, contextualizada, fonte: autoral) O ponto S da figura mostra a posição de um submarino, em metros; o zero é a superfície da água. Ele subiu 45 m. Qual é a sua nova posição?
+    - Figura: reta_numerica (Reta numérica de −200 a 40, de 40 em 40, com o ponto S marcado em −120.)
     - A) −165 m (por que está errada: Subir aproxima da superfície: soma-se 45, e não se subtrai.)
     - B) 75 m (por que está errada: Subindo 45 m a partir de −120 m, o submarino ainda está abaixo da superfície: a posição é negativa.)
     - C) −75 m  **(correta)**
@@ -1368,7 +1408,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −75 m. Como o submarino subiu, aproximou-se da superfície: −120 + 45 = −75 m.
     - Obs.: ____________________
 
-- [ ] **b03_q09** (múltipla escolha, média, contextualizada, fonte: autoral) Em um campeonato de futebol, o time A tem saldo de gols igual a −4 e o time B tem saldo igual a +7. Qual é a diferença de gols entre o saldo do time B e o do time A?
+- [ ] **b03_q09** (múltipla escolha, média, contextualizada, fonte: autoral) A figura mostra, na reta numérica, o saldo de gols do time A e do time B em um campeonato de futebol. Qual é a diferença de gols entre o saldo do time B e o do time A?
+    - Figura: reta_numerica (Reta numérica de −5 a 7, de 1 em 1, com o ponto A em −4 e o ponto B em 7.)
     - A) 3 (por que está errada: Foi feito 7 − 4, mas a diferença é 7 − (−4) = 7 + 4.)
     - B) −11 (por que está errada: A diferença B − A é 7 − (−4) = +11, positiva.)
     - C) −3 (por que está errada: Os sinais foram invertidos (−7 + 4). A diferença é 7 − (−4) = 7 + 4 = 11.)
@@ -1377,7 +1418,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 11. Na reta numérica, de −4 até +7 existem 4 + 7 = 11 unidades de distância.
     - Obs.: ____________________
 
-- [ ] **b03_q11** (múltipla escolha, média, contextualizada, fonte: autoral) Um elevador partiu do 2º subsolo (−2), subiu 7 andares e depois desceu 3 andares. Em qual andar ele parou?
+- [ ] **b03_q11** (múltipla escolha, média, contextualizada, fonte: autoral) O ponto E da figura mostra o andar de onde um elevador partiu; o zero é o térreo e os números negativos são os subsolos. Ele subiu 7 andares e depois desceu 3 andares. Em qual andar ele parou?
+    - Figura: reta_numerica (Reta numérica de −4 a 8, de 1 em 1, com o ponto E marcado em −2.)
     - A) 8º andar (por que está errada: Os 3 andares de descida foram somados. Descer é subtrair: 5 − 3 = 2.)
     - B) 12º andar (por que está errada: Tudo foi somado como se o elevador só subisse e partisse do 2º andar. Ele partiu de −2 e desceu 3.)
     - C) 2º subsolo (por que está errada: O sinal está errado: −2 + 7 = 5, já acima do térreo, e 5 − 3 = 2, positivo.)
@@ -1386,7 +1428,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 2º andar. Fazemos −2 + 7 = 5, e depois 5 − 3 = 2.
     - Obs.: ____________________
 
-- [ ] **b03_q12** (múltipla escolha, média, contextualizada, fonte: autoral) Em uma cidade fria, a temperatura mínima foi de −6 °C e a máxima foi de +9 °C. Qual foi a amplitude térmica (diferença entre a máxima e a mínima) nesse dia?
+- [ ] **b03_q12** (múltipla escolha, média, contextualizada, fonte: autoral) A tabela mostra a temperatura mínima e a máxima de um dia em uma cidade fria. Qual foi a amplitude térmica (diferença entre a máxima e a mínima) nesse dia?
+    - Figura: tabela (Tabela das temperaturas do dia: mínima de −6 °C e máxima de +9 °C.)
     - A) 15 °C  **(correta)**
     - B) 3 °C (por que está errada: Foi feito 9 − 6, mas a mínima é −6: 9 − (−6) = 15.)
     - C) −15 °C (por que está errada: A amplitude é a máxima menos a mínima, e dá um valor positivo.)
@@ -1395,7 +1438,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 15 °C. Para ir de −6 °C até +9 °C, a temperatura subiu 6 graus até o zero e mais 9 graus acima dele (6 + 9 = 15 °C).
     - Obs.: ____________________
 
-- [ ] **b03_q14** (múltipla escolha, difícil, contextualizada, fonte: autoral) Ana tinha R$ 150 na conta. Pagou uma conta de R$ 210, recebeu um Pix de R$ 95 e depois pagou outra conta de R$ 60. Qual ficou o saldo final de Ana?
+- [ ] **b03_q14** (múltipla escolha, difícil, contextualizada, fonte: autoral) Ana tinha R$ 150 na conta. A tabela mostra o que aconteceu depois. Qual ficou o saldo final de Ana?
+    - Figura: tabela (Tabela da conta de Ana: conta paga de R$ 210, Pix recebido de R$ 95 e conta paga de R$ 60.)
     - A) R$ 25 (por que está errada: Saiu mais dinheiro do que entrou (270 contra 245), então o saldo é negativo.)
     - B) −R$ 215 (por que está errada: O Pix foi tirado da conta, mas Pix recebido é entrada de dinheiro.)
     - C) −R$ 25  **(correta)**
@@ -1449,7 +1493,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −R$ 125. Multiplicamos 5 dias por −25 reais: 5 × (−25) = −125.
     - Obs.: ____________________
 
-- [ ] **b04_q13** (múltipla escolha, difícil, contextualizada, fonte: autoral) Em uma prova de 20 questões, cada acerto vale +5 pontos e cada erro vale −2 pontos. Se Beatriz acertou 14 questões e errou as outras 6, qual foi sua pontuação final?
+- [ ] **b04_q13** (múltipla escolha, difícil, contextualizada, fonte: autoral) A tabela mostra o resultado de Beatriz em uma prova de 20 questões e quantos pontos vale cada uma. Qual foi a pontuação final dela?
+    - Figura: tabela (Tabela da prova de Beatriz: 14 acertos, que valem +5 pontos cada; 6 erros, que valem −2 pontos cada.)
     - A) 82 pontos (por que está errada: Os 12 pontos dos erros foram somados. Cada erro vale −2, então eles tiram 12 pontos.)
     - B) 70 pontos (por que está errada: Faltou descontar os erros: 6 × (−2) = −12.)
     - C) 64 pontos (por que está errada: Foi descontado 1 ponto por erro. Cada erro vale −2: 6 × (−2) = −12.)
@@ -1458,7 +1503,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 58 pontos. Calcule 14 × 5 = 70 e some com os pontos dos erros: 6 × (−2) = −12. Assim, 70 − 12 = 58.
     - Obs.: ____________________
 
-- [ ] **b04_q15** (múltipla escolha, difícil, contextualizada, fonte: autoral) A temperatura em uma montanha caiu de +6 °C para −14 °C em um intervalo de 5 horas. Em média, quantos graus a temperatura variou por hora?
+- [ ] **b04_q15** (múltipla escolha, difícil, contextualizada, fonte: autoral) A tabela mostra a temperatura em uma montanha em dois momentos. Em média, quantos graus a temperatura variou por hora?
+    - Figura: tabela (Tabela da montanha: +6 °C no início e −14 °C cinco horas depois.)
     - A) 4 °C (por que está errada: A temperatura caiu, então a variação é negativa.)
     - B) −8 °C (por que está errada: Foi feito −14 + 6 e faltou dividir por 5. A variação é −14 − 6 = −20, e −20 ÷ 5 = −4.)
     - C) −4 °C  **(correta)**
@@ -1467,7 +1513,8 @@ Obs.: ____________________
     - Erro: A resposta certa é −4 °C. De +6 °C para −14 °C houve uma queda de 20 °C (−20). Dividindo por 5 horas, temos −4 °C/h.
     - Obs.: ____________________
 
-- [ ] **b05_q02** (múltipla escolha, fácil, contextualizada, fonte: autoral) Em um cinema, 4 adultos e 3 crianças pagaram ingressos de mesmo preço, R$ 5 cada. Quantos reais foram pagos ao todo?
+- [ ] **b05_q02** (múltipla escolha, fácil, contextualizada, fonte: autoral) A tabela mostra quantas pessoas de uma família foram ao cinema. Todas pagaram o mesmo preço pelo ingresso: R$ 5 cada. Quantos reais foram pagos ao todo?
+    - Figura: tabela (Tabela da ida ao cinema: 4 adultos e 3 crianças.)
     - A) 19 (por que está errada: Só as crianças pagaram R$ 5 nessa conta. Cada pessoa paga R$ 5: (4 + 3) × 5.)
     - B) 23 (por que está errada: Só os adultos pagaram R$ 5 nessa conta. Cada pessoa paga R$ 5: (4 + 3) × 5.)
     - C) 35  **(correta)**
@@ -1485,7 +1532,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 50 − 3 × 12 = R$ 14. Primeiro calculamos o gasto (3 × 12 = 36) e subtraímos de 50.
     - Obs.: ____________________
 
-- [ ] **b05_q08** (múltipla escolha, média, contextualizada, fonte: autoral) Um estacionamento cobra R$ 8 pela primeira hora e R$ 3 por cada hora adicional. Quanto pagará um motorista que deixar o carro por 5 horas?
+- [ ] **b05_q08** (múltipla escolha, média, contextualizada, fonte: autoral) A tabela mostra os preços de um estacionamento. Quanto pagará um motorista que deixar o carro por 5 horas?
+    - Figura: tabela (Tabela do estacionamento: primeira hora, R$ 8; cada hora adicional, R$ 3.)
     - A) R$ 20  **(correta)**
     - B) R$ 55 (por que está errada: Foi feito (8 + 3) × 5. A 1ª hora custa R$ 8 e só as outras 4 custam R$ 3.)
     - C) R$ 23 (por que está errada: A 1ª hora foi cobrada duas vezes. As horas adicionais são 4: 8 + 4 × 3.)
@@ -1494,7 +1542,8 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 20. Das 5 horas, 1 custa R$ 8 e as outras 4 custam R$ 3 cada: 8 + 4 × 3 = 20.
     - Obs.: ____________________
 
-- [ ] **b05_q10** (múltipla escolha, média, contextualizada, fonte: autoral) Duas caixas têm 15 bombons cada e outras três caixas têm 10 bombons cada. Se 12 bombons foram comidos, quantos restaram?
+- [ ] **b05_q10** (múltipla escolha, média, contextualizada, fonte: autoral) A tabela mostra as caixas de bombons de uma festa. Se 12 bombons foram comidos, quantos restaram?
+    - Figura: tabela (Tabela dos bombons da festa: 2 caixas grandes com 15 bombons cada e 3 caixas pequenas com 10 bombons cada.)
     - A) 60 (por que está errada: 60 é o total de bombons. Faltou tirar os 12 que foram comidos.)
     - B) 72 (por que está errada: Os 12 bombons comidos foram somados. Comer tira bombons: 60 − 12.)
     - C) 48  **(correta)**
@@ -1521,7 +1570,8 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 50. Primeiro divide a conta por 4 (180 ÷ 4 = 45) e depois soma os R$ 5 individuais de gorjeta (50).
     - Obs.: ____________________
 
-- [ ] **b05_q15** (múltipla escolha, difícil, contextualizada, fonte: autoral) Um atleta ganha +10 pontos por vitória, −4 pontos por derrota e +2 pontos por empate. Após 6 vitórias, 5 derrotas e 3 empates, qual expressão fornece sua pontuação total?
+- [ ] **b05_q15** (múltipla escolha, difícil, contextualizada, fonte: autoral) A tabela mostra os resultados de um atleta e quantos pontos vale cada um. Qual expressão fornece a pontuação total dele?
+    - Figura: tabela (Tabela do campeonato: 6 vitórias, de +10 pontos cada; 5 derrotas, de −4 pontos cada; 3 empates, de +2 pontos cada.)
     - A) 6 × 10 − 5 × (−4) + 3 × 2 = 86 (por que está errada: Erro de sinal: − 5 × (−4) vira +20. As derrotas tiram pontos: + 5 × (−4).)
     - B) (6 + 5 + 3) × (10 − 4 + 2) = 112 (por que está errada: Todos os jogos e todos os pontos foram juntados. Cada resultado tem a sua pontuação.)
     - C) 6 × 10 + 5 × (−4) − 3 × 2 = 34 (por que está errada: Os empates valem +2, então somam: + 3 × 2.)
@@ -1530,7 +1580,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 6 × 10 + 5 × (−4) + 3 × 2 = 46. Somamos cada resultado: 60 − 20 + 6 = 46.
     - Obs.: ____________________
 
-- [ ] **b07_q01** (múltipla escolha, fácil, contextualizada, fonte: autoral) Maria bebeu (2/7) de uma garrafa de suco pela manhã e (3/7) da mesma garrafa à tarde. Que fração da garrafa ela bebeu ao todo?
+- [ ] **b07_q01** (múltipla escolha, fácil, contextualizada, fonte: autoral) As duas barras representam a mesma garrafa de suco. As partes pintadas mostram quanto Maria bebeu pela manhã e à tarde. Que fração da garrafa ela bebeu ao todo?
+    - Figura: lado_a_lado (Duas barras divididas em 7 partes iguais cada. Manhã: 2 partes pintadas. Tarde: 3 partes pintadas.)
     - A) (5/14) (por que está errada: Os denominadores foram somados. Com denominadores iguais, o 7 se mantém.)
     - B) (6/7) (por que está errada: Os numeradores foram multiplicados (2 × 3). Na adição, eles são somados.)
     - C) (5/7)  **(correta)**
@@ -1539,7 +1590,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (5/7). Quando os denominadores são iguais, não somamos os números de baixo: mantemos o 7.
     - Obs.: ____________________
 
-- [ ] **b07_q03** (múltipla escolha, fácil, contextualizada, fonte: autoral) Para fazer um bolo, Júlia usou (2/5) de um pacote de farinha de manhã e mais (1/5) à tarde. Que fração do pacote de farinha ela usou ao todo?
+- [ ] **b07_q03** (múltipla escolha, fácil, contextualizada, fonte: autoral) As duas barras representam o mesmo pacote de farinha. As partes pintadas mostram quanto Júlia usou de manhã e à tarde para fazer um bolo. Que fração do pacote de farinha ela usou ao todo?
+    - Figura: lado_a_lado (Duas barras divididas em 5 partes iguais cada. Manhã: 2 partes pintadas. Tarde: 1 parte pintada.)
     - A) (3/10) (por que está errada: Os denominadores foram somados. Com denominadores iguais, o 5 se mantém.)
     - B) (3/5)  **(correta)**
     - C) (2/5) (por que está errada: (2/5) é só a farinha da manhã. Falta somar a da tarde.)
@@ -1548,7 +1600,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/5). Somamos apenas os numeradores (2 + 1 = 3) e mantemos o denominador 5.
     - Obs.: ____________________
 
-- [ ] **b07_q05** (múltipla escolha, fácil, contextualizada, fonte: autoral) Um tanque estava com (5/6) de sua capacidade de água. Foram gastos (2/6) dessa capacidade para regar o jardim. Que fração da capacidade restou no tanque?
+- [ ] **b07_q05** (múltipla escolha, fácil, contextualizada, fonte: autoral) A parte pintada da figura mostra a água que havia em um tanque. Foram gastos (2/6) da capacidade do tanque para regar o jardim. Que fração da capacidade restou no tanque?
+    - Figura: fracao_barra (Barra que representa o tanque, dividida em 6 partes iguais, com 5 partes pintadas.)
     - A) (1/2)  **(correta)**
     - B) (3/12) (por que está errada: Os denominadores foram somados. Com denominadores iguais, o 6 se mantém.)
     - C) (7/6) (por que está errada: Foi feita a soma. Água gasta sai do tanque, então se subtrai.)
@@ -1557,7 +1610,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/2). Subtraindo (5/6) − (2/6) temos (3/6), e dividindo cima e baixo por 3 chegamos a (1/2).
     - Obs.: ____________________
 
-- [ ] **b07_q06** (múltipla escolha, média, contextualizada, fonte: autoral) Em uma receita, Paulo usou (1/2) de xícara de leite e (1/4) de xícara de água. Que fração de xícara de líquido ele usou ao todo?
+- [ ] **b07_q06** (múltipla escolha, média, contextualizada, fonte: autoral) As barras representam duas xícaras de mesmo tamanho. As partes pintadas mostram o leite e a água que Paulo usou em uma receita. Que fração de xícara de líquido ele usou ao todo?
+    - Figura: lado_a_lado (Duas barras do mesmo tamanho. Leite: dividida em 2 partes iguais, com 1 pintada. Água: dividida em 4 partes iguais, com 1 pintada.)
     - A) (2/6) (por que está errada: Foram somados cima com cima e baixo com baixo. Troque (1/2) por (2/4) antes.)
     - B) (1/8) (por que está errada: Foi feita a multiplicação (1/2) × (1/4). A pergunta pede a soma.)
     - C) (2/4) (por que está errada: (2/4) é só o leite convertido. Falta somar a água, (1/4).)
@@ -1566,7 +1620,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (3/4). Não some 1 + 1 e 2 + 4! Troque (1/2) pela equivalente (2/4) e some (2/4) + (1/4) = (3/4).
     - Obs.: ____________________
 
-- [ ] **b07_q08** (múltipla escolha, média, contextualizada, fonte: autoral) Em uma viagem, Marcos dirigiu (2/5) do percurso pela manhã e (3/10) à tarde. Que fração do percurso ele já percorreu?
+- [ ] **b07_q08** (múltipla escolha, média, contextualizada, fonte: autoral) As duas barras representam o mesmo percurso. As partes pintadas mostram quanto Marcos dirigiu pela manhã e à tarde. Que fração do percurso ele já percorreu?
+    - Figura: lado_a_lado (Duas barras do mesmo tamanho. Manhã: dividida em 5 partes iguais, com 2 pintadas. Tarde: dividida em 10 partes iguais, com 3 pintadas.)
     - A) (7/10)  **(correta)**
     - B) (5/15) (por que está errada: Foram somados cima com cima e baixo com baixo. Converta (2/5) em (4/10) antes.)
     - C) (4/10) (por que está errada: (4/10) é só a parte da manhã. Falta somar a da tarde, (3/10).)
@@ -1575,7 +1630,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (7/10). Igualamos os denominadores: (2/5) = (4/10), e (4/10) + (3/10) = (7/10).
     - Obs.: ____________________
 
-- [ ] **b07_q10** (múltipla escolha, média, contextualizada, fonte: autoral) Uma jarra tem (3/4) de litro de suco. Se Bebeto beber (1/3) de litro, quanto suco restará na jarra?
+- [ ] **b07_q10** (múltipla escolha, média, contextualizada, fonte: autoral) A barra inteira representa 1 litro, e a parte pintada mostra o suco que há em uma jarra. Se Bebeto beber (1/3) de litro, quanto suco restará na jarra?
+    - Figura: fracao_barra (Barra que representa 1 litro, dividida em 4 partes iguais, com 3 partes pintadas.)
     - A) (2/1) de litro (por que está errada: Foram subtraídos cima com cima e baixo com baixo. Converta para denominador 12.)
     - B) (5/12) de litro  **(correta)**
     - C) (2/12) de litro (por que está errada: Só o denominador foi trocado. Os numeradores também mudam: (9/12) e (4/12).)
@@ -1584,7 +1640,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (5/12) de litro. Converta para denominador 12: (9/12) − (4/12) = (5/12).
     - Obs.: ____________________
 
-- [ ] **b07_q11** (múltipla escolha, média, contextualizada, fonte: autoral) Para pintar um muro, João pintou (1/4) no sábado e (2/3) no domingo. Que fração do muro ainda falta pintar?
+- [ ] **b07_q11** (múltipla escolha, média, contextualizada, fonte: autoral) As duas barras representam o mesmo muro. As partes pintadas mostram quanto João pintou no sábado e no domingo. Que fração do muro ainda falta pintar?
+    - Figura: lado_a_lado (Duas barras do mesmo tamanho. Sábado: dividida em 4 partes iguais, com 1 pintada. Domingo: dividida em 3 partes iguais, com 2 pintadas.)
     - A) (1/12)  **(correta)**
     - B) (11/12) (por que está errada: (11/12) é o que já foi pintado. A pergunta pede o que falta.)
     - C) (3/7) (por que está errada: Foram somados cima com cima e baixo com baixo, e falta tirar do muro inteiro.)
@@ -1593,7 +1650,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/12). Somando o que já foi pintado temos (3/12) + (8/12) = (11/12); para completar o muro ((12/12)), falta (1/12).
     - Obs.: ____________________
 
-- [ ] **b07_q12** (múltipla escolha, difícil, contextualizada, fonte: autoral) Carla dividiu seu dia da seguinte forma: (1/3) dormindo, (1/4) na escola e (1/6) fazendo tarefas e esportes. Que fração do dia sobrou livre para Carla?
+- [ ] **b07_q12** (múltipla escolha, difícil, contextualizada, fonte: autoral) A tabela mostra que fração do dia Carla gasta em cada atividade. Que fração do dia sobra livre para ela?
+    - Figura: tabela (Tabela do dia de Carla: dormir, 1/3 do dia; escola, 1/4 do dia; tarefas e esportes, 1/6 do dia.)
     - A) (3/4) (por que está errada: (3/4) é o tempo ocupado. A pergunta pede o tempo livre.)
     - B) (3/13) (por que está errada: Foram somados cima com cima e baixo com baixo. Use denominador 12.)
     - C) (1/4)  **(correta)**
@@ -1620,7 +1678,8 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 5. Calcular (1/4) de 20 é o mesmo que dividir 20 em 4 partes iguais (20 ÷ 4 = 5).
     - Obs.: ____________________
 
-- [ ] **b08_q03** (múltipla escolha, fácil, contextualizada, fonte: autoral) Cada pedaço de fita mede (2/7) de metro. Quantos metros de fita há em 3 pedaços iguais a esse?
+- [ ] **b08_q03** (múltipla escolha, fácil, contextualizada, fonte: autoral) A barra inteira representa 1 metro. A parte pintada mostra o tamanho de um pedaço de fita. Quantos metros de fita há em 3 pedaços iguais a esse?
+    - Figura: fracao_barra (Barra que representa 1 metro, dividida em 7 partes iguais, com 2 partes pintadas.)
     - A) (6/21) (por que está errada: O denominador também foi multiplicado. Como 3 = (3/1), só o numerador muda.)
     - B) (5/7) (por que está errada: Foi somado 2 + 3. São 3 pedaços de (2/7): 3 × 2 = 6.)
     - C) (2/21) (por que está errada: Foi feita uma divisão. São 3 pedaços, então se multiplica.)
@@ -1629,7 +1688,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (6/7). Como 3 = (3/1), multiplicamos 3 × 2 = 6 e mantemos o denominador 7.
     - Obs.: ____________________
 
-- [ ] **b08_q04** (múltipla escolha, fácil, contextualizada, fonte: autoral) Em uma caixa com 30 bombons, (2/5) são de morango. Quantos bombons são de morango?
+- [ ] **b08_q04** (múltipla escolha, fácil, contextualizada, fonte: autoral) A barra inteira representa uma caixa com 30 bombons. A parte pintada mostra os que são de morango. Quantos bombons são de morango?
+    - Figura: fracao_barra (Barra que representa a caixa de bombons, dividida em 5 partes iguais, com 2 partes pintadas.)
     - A) 75 (por que está errada: A fração foi invertida (5/2 de 30). 2/5 de 30 é 30 ÷ 5 × 2 = 12.)
     - B) 15 (por que está errada: 15 é a metade de 30. (2/5) é menos que a metade.)
     - C) 18 (por que está errada: 18 são os (3/5) que não são de morango.)
@@ -1638,7 +1698,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 12. Divida o total pelo denominador (30 ÷ 5 = 6) e multiplique pelo numerador (6 × 2 = 12).
     - Obs.: ____________________
 
-- [ ] **b08_q08** (múltipla escolha, média, contextualizada, fonte: autoral) Uma garrafa contém (3/4) de litro de suco. Maria bebeu metade ((1/2)) desse suco. Que fração de litro ela bebeu?
+- [ ] **b08_q08** (múltipla escolha, média, contextualizada, fonte: autoral) A barra inteira representa 1 litro, e a parte pintada mostra o suco que há em uma garrafa. Maria bebeu metade desse suco. Que fração de litro ela bebeu?
+    - Figura: fracao_barra (Barra que representa 1 litro, dividida em 4 partes iguais, com 3 partes pintadas.)
     - A) (3/2) (por que está errada: Foi feita uma divisão. Metade de algo é multiplicar por (1/2).)
     - B) (1/4) (por que está errada: Foi feito (3/4) − (1/2). Metade de (3/4) é (1/2) × (3/4).)
     - C) (3/8)  **(correta)**
@@ -1656,7 +1717,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 8 pedaços. Fazemos 6 ÷ ((3/4)) = 6 × ((4/3)) = 24 ÷ 3 = 8.
     - Obs.: ____________________
 
-- [ ] **b08_q10** (múltipla escolha, média, contextualizada, fonte: autoral) Um livro tem 180 páginas. Rafael já leu (5/6) do livro. Quantas páginas ainda faltam para Rafael terminar a leitura?
+- [ ] **b08_q10** (múltipla escolha, média, contextualizada, fonte: autoral) A barra inteira representa um livro de 180 páginas. A parte pintada mostra o que Rafael já leu. Quantas páginas ainda faltam para ele terminar a leitura?
+    - Figura: fracao_barra (Barra que representa o livro, dividida em 6 partes iguais, com 5 partes pintadas.)
     - A) 30 páginas  **(correta)**
     - B) 150 páginas (por que está errada: 150 são as páginas já lidas. A pergunta pede as que faltam.)
     - C) 36 páginas (por que está errada: Foi feito 180 ÷ 5. O denominador é 6: falta (1/6) do livro.)
@@ -1674,7 +1736,8 @@ Obs.: ____________________
     - Erro: A resposta certa é (1/2). Multiplicamos as frações: ((2/3)) × ((3/4)) = (6/12), que simplificado é (1/2).
     - Obs.: ____________________
 
-- [ ] **b08_q13** (múltipla escolha, difícil, contextualizada, fonte: autoral) Pedro gastou (3/5) do dinheiro que tinha e ainda ficou com R$ 40,00. Quanto dinheiro Pedro tinha inicialmente?
+- [ ] **b08_q13** (múltipla escolha, difícil, contextualizada, fonte: autoral) A barra inteira representa o dinheiro que Pedro tinha. A parte pintada mostra o que ele gastou, e ele ainda ficou com R$ 40,00. Quanto dinheiro Pedro tinha inicialmente?
+    - Figura: fracao_barra (Barra que representa o dinheiro de Pedro, dividida em 5 partes iguais, com 3 partes pintadas.)
     - A) R$ 66,00 (por que está errada: 40 foi dividido por (3/5). Mas R$ 40 é a parte que sobrou, (2/5).)
     - B) R$ 100,00  **(correta)**
     - C) R$ 200,00 (por que está errada: Foi feito 40 × 5, como se R$ 40 fosse (1/5). R$ 40 são (2/5).)
@@ -1692,7 +1755,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 5 frascos. Dividimos o total pela capacidade de cada frasco: ((3/2)) × ((10/3)) = (30/6) = 5.
     - Obs.: ____________________
 
-- [ ] **b09_q03** (múltipla escolha, fácil, contextualizada, fonte: autoral) Um salgado custa R$ 4,50 e um suco custa R$ 3,25. Quanto custam os dois juntos?
+- [ ] **b09_q03** (múltipla escolha, fácil, contextualizada, fonte: autoral) A tabela mostra os preços de uma lanchonete. Quanto custam um salgado e um suco juntos?
+    - Figura: tabela (Tabela de preços da lanchonete: salgado, R$ 4,50; suco, R$ 3,25.)
     - A) R$ 7,25 (por que está errada: Confira os centavos: 50 + 25 = 75.)
     - B) R$ 8,75 (por que está errada: Confira os reais: 4 + 3 = 7.)
     - C) R$ 7,75  **(correta)**
@@ -1737,7 +1801,8 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 13,50. Metade de 54 é 27, e metade de 27 é 13,50.
     - Obs.: ____________________
 
-- [ ] **b09_q11** (múltipla escolha, média, contextualizada, fonte: autoral) Em uma corrida de revezamento, os três atletas de uma equipe fizeram os tempos: 12,45 s, 11,8 s e 12,05 s. Qual foi o tempo total da equipe?
+- [ ] **b09_q11** (múltipla escolha, média, contextualizada, fonte: autoral) A tabela mostra os tempos dos três atletas de uma equipe em uma corrida de revezamento. Qual foi o tempo total da equipe?
+    - Figura: tabela (Tabela do revezamento: 1º atleta, 12,45 segundos; 2º atleta, 11,8 segundos; 3º atleta, 12,05 segundos.)
     - A) 35,30 s (por que está errada: Faltou o "vai um" dos décimos para os inteiros.)
     - B) 36,20 s (por que está errada: Faltou o "vai um" dos centésimos: 5 + 0 + 5 = 10.)
     - C) 36,30 s  **(correta)**
@@ -1764,7 +1829,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 12 copos. Escreva 1,8 como 1,80 e corte as vírgulas: 180 ÷ 15 = 12.
     - Obs.: ____________________
 
-- [ ] **b09_q15** (múltipla escolha, difícil, contextualizada, fonte: autoral) Uma caixa vazia pesa 0,45 kg. Ao colocar 12 pacotes iguais de café dentro dela, o peso total passa a ser 6,45 kg. Quanto pesa cada pacote de café?
+- [ ] **b09_q15** (múltipla escolha, difícil, contextualizada, fonte: autoral) A tabela mostra o peso de uma caixa vazia e o peso dela com 12 pacotes iguais de café dentro. Quanto pesa cada pacote de café?
+    - Figura: tabela (Tabela da pesagem: caixa vazia, 0,45 kg; caixa com 12 pacotes, 6,45 kg.)
     - A) 0,50 kg  **(correta)**
     - B) 0,54 kg (por que está errada: Faltou tirar o peso da caixa antes de dividir.)
     - C) 5,00 kg (por que está errada: 6 ÷ 12 dá menos que 1: são 0,5 kg.)

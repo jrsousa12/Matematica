@@ -79,6 +79,7 @@ ok((await page.locator('#erro-simulado').innerText()).includes('não reconhecido
 await page.fill('#codigo-simulado', CODIGO.toLowerCase().replace(/-/g, ' ')); await page.click('#form-simulado button');
 await page.waitForTimeout(400);
 ok((await page.locator('#titulo-pagina').innerText()) === 'Simulado', 'código certo (minúsculo, com espaços) abre o simulado');
+for (let i = 0; i < 50 && !(await A.ler('config', 'sessao_atual'))?.value?.plano; i += 1) await page.waitForTimeout(200);   // a prova é gravada logo depois de a tela abrir
 const plano = (await A.ler('config', 'sessao_atual')).value.plano.map((i) => i.questao_id);
 await A.abrir('#/home');
 await page.getByText(/simulado em andamento/i).first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo

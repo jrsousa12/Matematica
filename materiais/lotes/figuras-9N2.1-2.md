@@ -495,3 +495,7 @@ Gabarito (não muda): A) 0,50 kg
 - 9N2.1_q068
 - 9N2.1_q069
 - 9N2.1_q070
+
+
+---
+**Aprovado em 2026-12-25:** 32 questões ganharam figura.
