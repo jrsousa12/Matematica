@@ -36,7 +36,6 @@ export function festaDoTrofeu(bimestre, alvo) {
   document.body.appendChild(tela);
   tela.querySelector('button').focus({ preventScroll: true });
   alvo.style.visibility = 'hidden';
-  alvo.scrollIntoView({ block: 'center' }); // atrás do véu: no pouso o cartão está à vista
 
   return new Promise((resolver) => {
     let inicio = null, fase = '', destino = null, pedido = 0;
@@ -57,7 +56,10 @@ export function festaDoTrofeu(bimestre, alvo) {
       if (agora - inicio >= DURACAO) { terminar(); return; }
       if (q.fase !== fase) {
         fase = tela.dataset.fase = q.fase;
-        if (fase === 'brilha') tocarSe(null, 'vitoria');
+        if (fase === 'brilha') {
+          tocarSe(null, 'vitoria');
+          alvo.parentElement.scrollIntoView({ block: 'center', behavior: 'instant' }); // atrás do véu: no pouso o cartão está à vista
+        }
       }
       const [cx, cy] = centro();
       if (fase === 'voa') destino = alvo.getBoundingClientRect(); // a cada quadro: a página pode rolar

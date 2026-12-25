@@ -1,10 +1,48 @@
 /* Troféu do bimestre: imagem parada (Resultado e Perfil) e animação do troféu novo (js/ui/trofeu-festa.js).
    A cena é sempre um céu à noite, em qualquer visual: cores --bau-* e --trofeu-* de tokens.css. */
-.trofeu-img { width: 72px; height: 72px; margin-inline: auto; object-fit: contain; }
-.trofeu-img--grande { width: 104px; height: 104px; }
+.trofeu-img { width: 92px; height: 92px; margin-inline: auto; object-fit: contain; }
+.trofeu-img--grande { width: 128px; height: 128px; }
 .trofeu-img--falta { filter: grayscale(1); opacity: 0.85; }
 .trofeu-pousou { animation: trofeu-pousou 0.55s ease; }
 @keyframes trofeu-pousou { 35% { transform: scale(1.04); } }
+
+/* Resultado: "Noite de gala", fundo escuro com raios, igual à cena da animação (prévia previa-cartao.html, opção C) */
+:root[data-visual] .card.trofeu-gala {
+  position: relative; display: grid; justify-items: center; gap: var(--esp-2); padding: var(--esp-4); text-align: center;
+  background: var(--bau-ceu-1); color: var(--bau-texto); border: 3px solid var(--bau-metal);
+}
+.trofeu-gala::before {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: repeating-conic-gradient(from 0deg at 50% 80px, var(--trofeu-raio) 0 9deg, transparent 9deg 30deg);
+  -webkit-mask: radial-gradient(circle at 50% 80px, #000 20px, transparent 170px); mask: radial-gradient(circle at 50% 80px, #000 20px, transparent 170px);
+}
+.trofeu-gala > :not(.confete) { position: relative; margin-block: 0; }
+.trofeu-gala h2 { font-size: 1.6rem; line-height: 1.15; color: var(--bau-metal); }
+.trofeu-gala strong { color: var(--bau-texto); }
+.trofeu-gala p { text-wrap: balance; color: var(--bau-texto-suave); }
+.trofeu-gala__link {
+  display: inline-flex; align-items: center; min-height: 44px; margin-top: var(--esp-2); padding: 0 var(--esp-5);
+  border: 2px solid var(--bau-metal); border-radius: 14px; color: var(--bau-metal); font-weight: 700; text-decoration: none;
+}
+
+/* Perfil: "Vitrine", troféu sobre a cor do bimestre; cartões da mesma altura, com nome e situação na mesma linha */
+.trofeus-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: var(--esp-3); }
+.trofeu-card { --bim: var(--bim-1); --bim-texto: var(--bim-1-texto); }
+.trofeu-card[data-bimestre="2"] { --bim: var(--bim-2); --bim-texto: var(--bim-2-texto); }
+.trofeu-card[data-bimestre="3"] { --bim: var(--bim-3); --bim-texto: var(--bim-3-texto); }
+.trofeu-card[data-bimestre="4"] { --bim: var(--bim-4); --bim-texto: var(--bim-4-texto); }
+:root[data-visual] .trofeu-card.trofeu-card {
+  display: grid; grid-template-rows: 116px auto minmax(2.5em, auto) auto; justify-items: center; align-items: center; row-gap: 6px;
+  overflow: hidden; padding: 0 0 var(--esp-3); text-align: center; border: 2px solid var(--bim); border-radius: 18px;
+  background: var(--cor-superficie); color: var(--cor-texto); opacity: 1;
+}
+:root[data-visual] .trofeu-card.trofeu-card--falta { border: 2px dashed var(--cor-texto-suave); }
+.trofeu-card__vitrine { display: grid; place-items: center; width: 100%; height: 100%; background: radial-gradient(circle at 50% 60%, var(--cor-superficie), color-mix(in srgb, var(--bim) 24%, var(--cor-superficie)) 70%); }
+.trofeu-card--falta .trofeu-card__vitrine { background: color-mix(in srgb, var(--cor-texto-suave) 16%, var(--cor-superficie)); }
+.trofeu-card__etiqueta { margin-top: -18px; padding: 3px 12px; border-radius: 99px; background: var(--bim-texto); color: var(--cor-superficie); font-size: 0.75rem; font-weight: 700; }
+.trofeu-card--falta .trofeu-card__etiqueta { background: var(--cor-texto-suave); }
+.trofeu-card strong { padding: 0 var(--esp-2); font-size: 0.95rem; line-height: 1.25; }
+.trofeu-card small { padding: 0 var(--esp-1); font-size: 0.8rem; color: var(--cor-texto-suave); }
 
 .trofeu-festa { position: fixed; inset: 0; z-index: 150; overflow: hidden; text-align: center; color: var(--bau-texto); }
 .trofeu-festa__veu { position: absolute; inset: 0; background: var(--bau-ceu-1); opacity: 0.95; transition: opacity 0.35s; }

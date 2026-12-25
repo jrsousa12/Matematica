@@ -136,9 +136,10 @@ export async function render(container, params, ctx) {
         <summary><h2>Troféus dos bimestres (${r.trofeus.filter((t) => t.conquistado).length} de ${r.trofeus.length})</h2></summary>
         <div class="trofeus-grade">${r.trofeus.map((t) => `
           <div class="trofeu-card ${t.conquistado ? 'trofeu-card--ganho' : 'trofeu-card--falta'}" data-bimestre="${t.bimestre}">
-            ${htmlTrofeu(t.bimestre, t.conquistado)}<strong>${esc(t.nome)}</strong>
-            <span class="pequeno">${t.sub}</span>
-            <span class="pequeno suave">${t.conquistado ? `Conquistado em ${formatarDiaBr(t.data)}` : 'Vença o chefão do bimestre'}</span>
+            <div class="trofeu-card__vitrine">${htmlTrofeu(t.bimestre, t.conquistado)}</div>
+            <span class="trofeu-card__etiqueta">${t.sub}</span>
+            <strong>${esc(t.nome)}</strong>
+            <small>${t.conquistado ? `Ganho em ${formatarDiaBr(t.data)}` : 'Vença o chefão'}</small>
           </div>`).join('')}</div>
       </details>
 
@@ -171,5 +172,10 @@ export async function render(container, params, ctx) {
   if (params[0] === 'exportar') {
     history.replaceState(null, '', '#/perfil');
     abrirExportacao(recarregar);
+  }
+  if (params[0] === 'trofeus') { // "Ver no Perfil" do Resultado do chefão
+    const sec = container.querySelector('#sec-trofeus');
+    sec.open = true;
+    setTimeout(() => sec.scrollIntoView({ block: 'center' }), 50); // depois de o router voltar ao topo
   }
 }

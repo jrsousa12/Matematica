@@ -74,37 +74,6 @@
 .acabamento:disabled { border-style: dashed; color: var(--texto-suave); cursor: default; }
 .acabamento:disabled img { filter: grayscale(1); opacity: 0.4; }
 
-.trofeus-grade {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-  gap: 0.65rem;
-}
-
-.trofeu-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 0.3rem;
-  padding: 0.85rem 0.65rem;
-  border-radius: var(--raio-card, 16px);
-  border: 2px solid var(--cor-borda);
-  background: var(--cor-superficie);
-}
-
-.trofeu-card--ganho {
-  border-color: var(--bim, var(--cor-primaria));
-  color: var(--bim, var(--cor-primaria));
-}
-
-.trofeu-card--falta {
-  border-style: dashed;
-  color: var(--texto-suave);
-  opacity: 0.62;
-}
-
-.trofeu-card strong { color: var(--texto); font-size: 0.9rem; }
-
 /* Cartas colecionáveis (F7.6): desenho grande ao abrir e aviso de carta nova no resultado */
 .carta__desenho { display: flex; justify-content: center; color: var(--cor-primaria); }
 .carta__imagem { border-radius: var(--raio-sm); object-fit: cover; max-width: 100%; }

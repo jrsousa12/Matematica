@@ -11,6 +11,7 @@ import { blocoTreinou, blocoRevisar, revelarRecompensas } from './resultado-ceu.
 import { blocoRelampago } from './resultado-relampago.js';
 import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
 import { htmlTrofeu } from './chefao-svg.js';
+import { TROFEUS_BIMESTRE } from '../motor/chefao.js';
 import { festaDoTrofeu } from './trofeu-festa.js';
 import { confete } from './festa.js';
 import { blocoCartaNova, ligarCartaNova } from './cartas.js';
@@ -38,10 +39,12 @@ function blocoChefao(r) {
   const c = r.chefao;
   if (!c) return '';
   if (c.venceu) {
-    return `<section class="card card--destaque centro pilha-sm recompensa" data-bimestre="${c.bimestre}" data-som="vitoria" data-festa>
+    return `<section class="card trofeu-gala recompensa" data-bimestre="${c.bimestre}" data-som="vitoria" data-festa>
       ${htmlTrofeu(c.bimestre, true, true)}
       <h2>Chefão derrotado!</h2>
-      <p>${c.novoTrofeu ? 'Você conquistou o troféu deste bimestre! Veja no seu Perfil.' : 'Vitória confirmada contra o chefão do bimestre!'}</p>
+      <strong>${esc(TROFEUS_BIMESTRE.find((t) => t.bimestre === c.bimestre).nome)}</strong>
+      <p>${c.novoTrofeu ? `Você conquistou o troféu do ${c.bimestre}º\u00a0bimestre!` : 'Vitória confirmada: o troféu já é seu.'}</p>
+      <a class="trofeu-gala__link" href="#/perfil/trofeus">Ver no Perfil</a>
     </section>`;
   }
   return `<section class="card centro pilha-sm" data-bimestre="${c.bimestre}">

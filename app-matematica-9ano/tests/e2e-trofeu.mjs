@@ -58,6 +58,10 @@ ok(true, 'depois do troféu, as outras recompensas aparecem');
 await page.waitForTimeout(2300);
 await foto('2-cartao');
 
+const cor = (sel, p) => page.$eval(sel, (e, q) => getComputedStyle(e)[q], p);
+ok(await cor('.trofeu-gala', 'backgroundColor') === 'rgb(11, 18, 64)' && await cor('.trofeu-gala h2', 'color') === 'rgb(255, 210, 63)', 'cartão "Noite de gala": fundo escuro e título dourado');
+ok(await page.$$eval('.trofeu-gala > *', (l) => { const c = l[0].parentElement.getBoundingClientRect(); return l.filter((e) => !e.matches('.confete')).every((e) => { const b = e.getBoundingClientRect(); return Math.abs(b.left + b.right - c.left - c.right) < 3; }); }), 'tudo no cartão está no mesmo eixo');
+
 // ---- Uma vez só
 await abrirResultado();
 ok(await semFesta() && await visivel(), 'reabrir o Resultado não repete a animação');
@@ -86,12 +90,27 @@ ok(await page.locator('.trofeu-pousou, .bau-tela').count() === 0, 'sair no meio 
 
 // ---- Perfil: os 4 troféus parados
 await P.gravar('config', [{ key: 'trofeus_bimestre', value: { 1: '2027-03-01' } }]);
-await P.abrir('#/perfil');
-await page.evaluate(() => { document.querySelector('#sec-trofeus').open = true; });
-await page.locator('.trofeus-grade').scrollIntoViewIfNeeded();
+await abrirResultado(vitoria(1, { trofeuVisto: true }));
+await page.click('.trofeu-gala__link');
+await page.waitForSelector('#sec-trofeus[open]');
+await page.waitForTimeout(500);
+ok(await page.$eval('.trofeus-grade', (e) => { const b = e.getBoundingClientRect(); return b.top >= 0 && b.top < innerHeight / 2; }), '"Ver no Perfil" abre os troféus e rola até eles');
 await page.waitForFunction(() => [...document.querySelectorAll('.trofeus-grade img')].every((i) => i.complete && i.naturalWidth === 288));
 ok(await page.locator('.trofeus-grade img').count() === 4 && await page.locator('.trofeu-img--falta').count() === 3, 'Perfil: 1 troféu colorido e 3 em cinza');
+const alinhado = () => page.$$eval('.trofeu-card', (l) => {
+  const y = (e, s) => Math.round(e.querySelector(s).getBoundingClientRect().top - e.getBoundingClientRect().top);
+  return new Set(l.map((e) => Math.round(e.offsetHeight))).size === 1 && ['img', '.trofeu-card__etiqueta', 'small'].every((s) => new Set(l.map((e) => y(e, s))).size === 1);
+});
+ok(await alinhado(), 'Perfil: os 4 cartões têm a mesma altura e as mesmas linhas');
 await foto('3-perfil');
+await page.setViewportSize({ width: 320, height: 700 });
+ok(await page.evaluate(() => document.documentElement.scrollWidth <= 320), 'Perfil em tela estreita: nada sai para o lado');
+await foto('4-perfil-estreito');
+await page.setViewportSize({ width: 390, height: 800 });
+await page.emulateMedia({ colorScheme: 'dark' });
+await page.waitForTimeout(300);
+await foto('5-perfil-escuro');
+await page.emulateMedia({ colorScheme: 'light' });
 
 // ---- Sem animação
 for (const [nome, marca] of [['animações desligadas', 'animacoes=off'], ['modo leve', 'leve=on']]) {
