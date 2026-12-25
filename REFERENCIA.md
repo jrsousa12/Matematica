@@ -271,6 +271,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **25/12, sem mudar o app:** prévia do item 9 (Resultado com rolagem automática e vibração), com a tela real; aguarda a escolha do professor (https://claude.ai/artifact/XHyMECJco3jHz25iodZeG3).
 - **25/12, app 2.32.0 (`teste`):** verdadeiro ou falso em dois blocos, botões "Voltar" com contorno e seta, seta no topo da Loja, da habilidade e do Plano da véspera.
 - **25/12, app 2.33.0 (`teste`):** bolinha vermelha na aba Praticar e no cartão Simulado enquanto há simulado a fazer; o desafio passa a ser guardado assim que o código é digitado.
 - **25/12, app 2.36.0 (`teste`):** confete novo aprovado (recomendação da prévia 2: A + C juntas, 130 peças, desenho Matemática, cores vivas). `js/ui/festa.js` anima com `element.animate`; cores `--confete-*` em `css/tokens.css`; a camada vai no `<body>` e sai na troca de tela ou em 5,5 s; continua desligado no modo leve e sem animações.
