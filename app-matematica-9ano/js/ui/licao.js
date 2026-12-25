@@ -88,7 +88,7 @@ export async function render(container, params) {
         </div>
         ${htmlTela(t, licao)}
         <div class="linha navegacao-licao">
-          <button class="botao botao--fantasma" id="voltar" ${n === 0 ? 'disabled' : ''}>Voltar</button>
+          <button class="botao botao--secundario botao--voltar" id="voltar" ${n === 0 ? 'disabled' : ''}>Voltar</button>
           ${ultima ? `<a class="botao" href="${voltarA}">Concluir</a>`
     : `<button class="botao${t.tipo === 'guiado' ? ' botao--secundario' : ''}" id="avancar">Continuar</button>`}
         </div>

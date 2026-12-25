@@ -63,6 +63,10 @@
   min-height: 44px;
 }
 
+/* "Voltar": botão com contorno e uma seta desenhada antes do texto */
+.botao--voltar::before { content: ''; width: 9px; height: 9px; margin-right: 2px; border-left: 3px solid currentColor;
+  border-bottom: 3px solid currentColor; transform: rotate(45deg); flex: none; }
+
 .botao--compacto {
   width: auto;
   min-height: 40px;

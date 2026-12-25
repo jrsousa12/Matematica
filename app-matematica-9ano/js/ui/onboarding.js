@@ -62,7 +62,7 @@ export async function render(container, params, { navegar }) {
         </label>
         <span class="erro-campo" data-erro="aceite"></span>
         <button class="botao" type="submit">Continuar</button>
-        <button class="botao botao--fantasma" type="button" id="voltar-passo">Voltar</button>
+        <button class="botao botao--secundario botao--voltar" type="button" id="voltar-passo">Voltar</button>
         ${turma.nome ? `<p class="pequeno suave centro">Turma: ${esc(turma.nome)}</p>` : ''}
       </form>
 
@@ -80,7 +80,7 @@ export async function render(container, params, { navegar }) {
           </div>
         </div>
         <button class="botao" type="button" id="comecar">Começar</button>
-        <button class="botao botao--fantasma" type="button" id="voltar-passo-2">Voltar</button>
+        <button class="botao botao--secundario botao--voltar" type="button" id="voltar-passo-2">Voltar</button>
       </section>
     </div>`;
 

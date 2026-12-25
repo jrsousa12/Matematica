@@ -17,7 +17,7 @@ export async function render(container) {
     container.innerHTML = `<div class="pilha">
       <div class="linha linha--entre">
         <h1>Escolha o visual</h1>
-        <a class="botao botao--fantasma botao--compacto" href="#/configuracoes">Voltar</a>
+        <a class="botao botao--secundario botao--voltar botao--compacto" href="#/configuracoes">Voltar</a>
       </div>
       <p class="pequeno suave">Você pode trocar quando quiser. Seus pontos, missões e progresso continuam iguais.</p>
       <div class="grade-2">

@@ -15,15 +15,19 @@ await P.abrir('#/praticar');
 await page.waitForSelector('#t-praticar');
 const icone = await page.locator('.blocos-dupla .bloco-aba__icone').first().boundingBox();
 ok(Math.round(icone.width) === 48 && Math.round(icone.height) === 48, 'ícone do cartão menor é quadrado');
-for (const [rota, volta] of [['caderno', 'praticar'], ['glossario', 'estudar'], ['album', 'perfil'], ['praticar/relampago', 'praticar'], ['estudar/licoes', 'estudar']]) {
+for (const [rota, volta] of [['caderno', 'praticar'], ['glossario', 'estudar'], ['album', 'perfil'], ['praticar/relampago', 'praticar'], ['loja', 'perfil'], ['habilidade/9N1.1', 'mapa'], ['estudar/licoes', 'estudar']]) {
   await P.abrir('#/' + rota);
   await page.waitForSelector('#topo-voltar:visible');
   ok(await page.getAttribute('#topo-voltar', 'href') === `#/${volta}`, `${rota}: a seta leva a ${volta}`);
-  ok(await page.locator('#conteudo h1:not(.sr)').count() === 0, `${rota}: o nome não se repete`);
+  if (rota !== 'loja' && rota !== 'habilidade/9N1.1') ok(await page.locator('#conteudo h1:not(.sr)').count() === 0, `${rota}: o nome não se repete`);
 }
 await page.click('#topo-voltar');
 await page.waitForSelector('#t-estudar');
 ok(true, 'tocar na seta volta');
+await P.abrir('#/habilidade/9N1.1');
+await page.waitForSelector('.botao--voltar');
+ok(await page.$eval('.botao--voltar', (e) => parseFloat(getComputedStyle(e).borderTopWidth) >= 2 && getComputedStyle(e).borderTopColor !== 'rgba(0, 0, 0, 0)'
+  && getComputedStyle(e, '::before').borderLeftWidth === '3px'), '"Voltar ao mapa" tem contorno e seta');
 await P.abrir('#/labs');
 await page.waitForSelector('.lab-card');
 ok(!/F9\./.test(await page.locator('#conteudo').innerText()), 'laboratórios sem os códigos internos');

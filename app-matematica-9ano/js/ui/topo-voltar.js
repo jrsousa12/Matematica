@@ -5,7 +5,7 @@ import { ICONES } from './icones.js';
 const DESTINOS = {
   caderno: 'praticar', flashcards: 'praticar', jogos: 'praticar', labs: 'jogos',
   glossario: 'estudar', colinhas: 'estudar', tabelas: 'estudar', extras: 'estudar',
-  album: 'perfil', cartas: 'perfil', ranking: 'perfil', configuracoes: 'perfil', sobre: 'perfil', visual: 'configuracoes'
+  album: 'perfil', loja: 'perfil', habilidade: 'mapa', vespera: 'home', cartas: 'perfil', ranking: 'perfil', configuracoes: 'perfil', sobre: 'perfil', visual: 'configuracoes'
 };
 
 export function destinoDoVoltar(nome, params = []) {

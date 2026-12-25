@@ -94,6 +94,8 @@
   color: var(--cor-primaria);
 }
 
+:root[data-visual="ceu"] .botao.botao--voltar { background: var(--botao-2-fundo); color: var(--botao-2-texto); }
+
 :root[data-visual="ceu"] :is(.card, .indicador, .badge, .modal, .figurinha, .trofeu-card) {
   border: 1px solid var(--card-borda);
   box-shadow: var(--sombra);

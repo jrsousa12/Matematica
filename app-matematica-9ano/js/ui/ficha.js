@@ -31,7 +31,7 @@ export async function render(container, params, { navegar }) {
     <div class="linha"><button class="botao" id="salvar-imagem">Salvar como imagem</button>
       <button class="botao botao--secundario" id="imprimir-ficha">Imprimir a ficha</button></div>
     ${licoes.map((l, i) => cartao(l, dados[i])).join('')}
-    <a class="botao botao--fantasma" href="#/habilidade/${esc(codigo)}">Voltar à habilidade</a></div>`;
+    <a class="botao botao--secundario botao--voltar" href="#/habilidade/${esc(codigo)}">Voltar à habilidade</a></div>`;
   container.querySelector('#imprimir-ficha').addEventListener('click', () => imprimirFicha({ codigo, habilidade: hab.titulo, dados }));
   const botao = container.querySelector('#salvar-imagem');
   botao.addEventListener('click', async () => {

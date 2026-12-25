@@ -104,7 +104,7 @@ export async function render(container, params, { navegar } = {}) {
       ${r.erradas?.length ? `<button class="botao" id="refazer-erros">Refazer só os erros (${r.erradas.length})</button>
         <p class="pequeno suave centro">Rodada só de estudo: não dá XP nem moedas.</p>` : ''}
       ${botaoCompartilhar(r)}
-      <a class="botao${r.erradas?.length ? ' botao--fantasma' : ''}" href="#/home">${palavra('voltar')}</a>
+      <a class="botao${r.erradas?.length ? ' botao--secundario botao--voltar' : ''}" href="#/home">${palavra('voltar')}</a>
       <a class="botao botao--fantasma" href="#/mapa">Ver o ${palavra('mapa').toLowerCase()}</a>
     </div>`;
   mostrarBausPendentes(); // P5d: baú pequeno da missão da trilha e grande das 3 missões, por cima do Resultado

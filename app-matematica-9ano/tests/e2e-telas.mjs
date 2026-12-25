@@ -32,6 +32,8 @@ ok((await A.ler('respostas'))[0].resposta === '-1/4', 'guarda exatamente o que f
 // ---- Verdadeiro ou falso (e figura na mesma questão, se houver)
 await sessaoCom(['9N1.8_q001']);
 ok((await page.locator('[data-formato]').getAttribute('data-formato')) === 'verdadeiro_falso', 'verdadeiro ou falso mostra dois botões');
+const blocos = await page.$$eval('.alternativas--vf .alternativa', (l) => l.map((e) => e.getBoundingClientRect()).map((r) => [Math.round(r.width), Math.round(r.height)]));
+ok(blocos.length === 2 && blocos[0].join() === blocos[1].join() && blocos[0][1] >= 116, `verdadeiro ou falso: blocos iguais e altos (${blocos.join(' e ')})`);
 const vf = await A.ler('questoes_hab', '9N1.8_q001');
 await page.click(`.alternativa[data-valor="${vf.correta ? 'F' : 'V'}"]`); await page.waitForSelector('#proxima');
 ok((await page.locator('.feedback--erro').count()) === 1, 'resposta errada mostra a correção');

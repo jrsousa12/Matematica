@@ -56,7 +56,7 @@ export function telaFim(r, titulo, fim) {
       ${recorde}${moedas}
     </section>
     <button type="button" class="botao" id="jogo-de-novo">Jogar de novo</button>
-    <button type="button" class="botao botao--secundario" data-ir-jogos>Voltar aos jogos</button>
+    <button type="button" class="botao botao--secundario botao--voltar" data-ir-jogos>Voltar aos jogos</button>
   </div>`;
 }
 

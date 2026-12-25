@@ -38,7 +38,7 @@ export async function cartoesDesafio() {
 }
 
 const regra = (ic, html) => `<li>${IC[ic]}<span>${html}</span></li>`;
-const voltar = '<a class="botao botao--fantasma" href="#/praticar/simulado">Voltar ao Simulado</a>';
+const voltar = '<a class="botao botao--secundario botao--voltar" href="#/praticar/simulado">Voltar ao Simulado</a>';
 
 function corpoPode(s, par) {
   const n = s.quantidade;
