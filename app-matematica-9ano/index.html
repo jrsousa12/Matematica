@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="css/tokens-arquipelago.css">
   <link rel="stylesheet" href="css/tokens-arquipelago-escuro.css" media="(prefers-color-scheme: dark)" data-escuro>
   <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/carga.css">
   <link rel="stylesheet" href="css/componentes.css">
   <link rel="stylesheet" href="css/telas.css">
   <link rel="stylesheet" href="css/inicio.css">
@@ -62,6 +63,22 @@
       if (m) document.querySelectorAll('link[data-escuro]').forEach(function (l) { l.media = m; }); } catch (e) {}</script>
 </head>
 <body class="sem-barra">
+  <div id="carga" class="carga" role="status">
+    <svg class="carga__desenho" viewBox="0 0 250 250" aria-hidden="true">
+      <circle class="carga__trilho" cx="125" cy="125" r="54"/>
+      <circle class="carga__anel" cx="125" cy="125" r="54" pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1.05" transform="rotate(-90 125 125)"/>
+      <polygon class="carga__estrela" points="125.0,91.0 134.5,113.9 159.2,115.9 140.4,132.0 146.2,156.1 125.0,143.2 103.8,156.1 109.6,132.0 90.8,115.9 115.5,113.9"/>
+      <g class="carga__orbita">
+        <g class="carga__sinal carga__sinal--mais"><circle cx="125" cy="37" r="18"/><path transform="translate(125 37)" d="M-7 0H7M0-7V7"/></g>
+        <g class="carga__sinal carga__sinal--menos"><circle cx="213" cy="125" r="18"/><path transform="translate(213 125)" d="M-7 0H7"/></g>
+        <g class="carga__sinal carga__sinal--vezes"><circle cx="125" cy="213" r="18"/><path transform="translate(125 213)" d="M-6-6L6 6M6-6L-6 6"/></g>
+        <g class="carga__sinal carga__sinal--dividir"><circle cx="37" cy="125" r="18"/><path transform="translate(37 125)" d="M-7 0H7M0-8V-8M0 8V8"/></g>
+      </g>
+    </svg>
+    <p class="carga__texto"><span class="carga__titulo"></span><span class="carga__resto"></span></p>
+  </div>
+  <noscript><style>.carga { display: none; }</style></noscript>
+
   <header class="app-topo">
     <a class="topo-voltar" id="topo-voltar" href="#/home" aria-label="Voltar" hidden></a>
     <span class="app-topo__titulo" id="titulo-pagina">Matemática 9º Ano</span>

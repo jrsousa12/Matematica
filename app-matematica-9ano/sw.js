@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.38.0';
+const VERSAO = 'mat9-v2.39.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -21,7 +21,7 @@ const ARQUIVOS = [
   'icons/icone-512.png',
   'icons/icone-maskable-512.png',
   'vendor/dexie.min.js',
-  'css/fontes.css',
+  'css/fontes.css', 'css/carga.css', 'js/ui/carga.js', 'js/motor/carga.js',
   'css/tokens.css',
   'css/tokens-escuro.css',
   'css/tokens-ceu.css',

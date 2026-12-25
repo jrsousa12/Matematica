@@ -142,5 +142,5 @@ export async function renderizar() {
 export function iniciarRouter() {
   prepararEstados();
   window.addEventListener('hashchange', renderizar);
-  renderizar();
+  return renderizar();
 }

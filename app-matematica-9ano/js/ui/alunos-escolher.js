@@ -39,8 +39,9 @@ async function telaEscolher(container, aoEntrar) {
 }
 
 // Só termina quando o aluno deste banco entra; com um aluno só, ou se ele já entrou nesta visita, segue direto.
-export function escolherAluno(container) {
+export function escolherAluno(container, aoMostrar = () => {}) {
   if (!precisaEscolher(lerAlunos()) || jaEntrou()) return Promise.resolve();
+  aoMostrar();
   return new Promise((seguir) => {
     telaEscolher(container, () => { marcarEntrada(NUMERO_ATIVO); container.innerHTML = '<p class="carregando">Carregando...</p>'; seguir(); });
   });

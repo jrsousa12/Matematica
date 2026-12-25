@@ -50,7 +50,8 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
   await dia(diaInicial);
   // Espera a tela terminar de carregar (celular lento): o conteúdo existe e o "Carregando" já saiu.
   const pronta = () => page.waitForFunction(() => { const c = document.getElementById('conteudo');
-    return c && c.childElementCount > 0 && !c.querySelector('.carregando, .estado--carregando'); }, null, { timeout: 15000 }).catch(() => {});
+    return c && c.childElementCount > 0 && !c.querySelector('.carregando, .estado--carregando')
+      && !document.querySelector('#carga:not([hidden])'); }, null, { timeout: 15000 }).catch(() => {});
   // Prova sem correção: espera a questão i (a partir de 0) estar gravada como a da vez e desenhada.
   const questaoDaVez = async (i) => {
     for (let k = 0; k < 100; k++) {

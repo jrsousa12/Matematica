@@ -35,6 +35,11 @@
   --bau-madeira: #b8642a; --bau-madeira-clara: #d07a38; --bau-madeira-escura: #7a3b12;
   --bau-metal: #ffd23f; --bau-luz: #ffe45c; --bau-contorno: #0a0e33;
   --trofeu-raio: rgba(255, 214, 90, 0.38); --trofeu-halo: rgba(255, 226, 130, 0.75);
+  /* tela de abertura (css/carga.css): segue o céu escolhido na Loja; sempre escura */
+  --carga-ceu-1: var(--ceu-1, #0b1240); --carga-ceu-2: var(--ceu-2, #1b1160); --carga-ceu-3: var(--ceu-3, #341470);
+  --carga-texto: #ffffff; --carga-texto-suave: #c9d2ff; --carga-estrela: rgba(255, 255, 255, 0.75);
+  --carga-trilho: #46539c; --carga-anel: #5ef0ff; --carga-estrela-cheia: #ffd23f; --carga-contorno: #0a0e33;
+  --carga-sinal-mais: #1fb8e8; --carga-sinal-menos: #a98aff; --carga-sinal-vezes: #2fd09d; --carga-sinal-dividir: #ff8a3d;
   --bau-ceu-1: #0b1240; --bau-ceu-2: #341470; --bau-texto: #ffffff; --bau-texto-suave: #c9d2ff;
   --selo-brilho: #ffffffd9; --selo-estrela: #ffffff; --selo-raio: #ffd23f70; 
   --selo-aura-n: #4f8dffb8; --selo-aura-a: #a855f7b8; --selo-aura-g: #2dd4a0b8; --selo-aura-m: #ff9a3db8; --selo-aura-e: #ff5fa8b8;

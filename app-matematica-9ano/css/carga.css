@@ -1,0 +1,44 @@
+/* Tela de abertura "sinais em órbita" (js/ui/carga.js). Cores em tokens.css; só transform, opacidade e o traço do anel. */
+.carga {
+  position: fixed; inset: 0; z-index: 90;
+  display: grid; grid-template-rows: 1fr auto auto 1fr; justify-items: center; text-align: center;
+  padding: var(--esp-4); color: var(--carga-texto);
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, var(--carga-estrela), transparent 60%),
+    radial-gradient(1px 1px at 78% 9%, var(--carga-estrela), transparent 60%),
+    radial-gradient(1.5px 1.5px at 64% 28%, var(--carga-estrela), transparent 60%),
+    radial-gradient(1px 1px at 30% 72%, var(--carga-estrela), transparent 60%),
+    radial-gradient(1.5px 1.5px at 88% 61%, var(--carga-estrela), transparent 60%),
+    radial-gradient(1px 1px at 8% 79%, var(--carga-estrela), transparent 60%),
+    radial-gradient(2px 2px at 42% 14%, var(--carga-anel), transparent 65%),
+    linear-gradient(180deg, var(--carga-ceu-1), var(--carga-ceu-2) 55%, var(--carga-ceu-3));
+  transition: opacity 0.35s;
+}
+.carga[hidden] { display: none; }
+.carga--sai { opacity: 0; pointer-events: none; }
+/* Abriu quase na hora: só o céu; o desenho e a frase esperam 0,25 s. */
+.carga > * { grid-row: 2; animation: carga-surge 0.2s 0.25s both; }
+.carga__desenho { width: min(250px, 72vw); height: auto; overflow: visible; }
+.carga__texto { grid-row: 3; min-height: 6rem; margin-top: var(--esp-4); }
+.carga__titulo { display: block; font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 1.25rem; line-height: 1.2; }
+.carga__resto { display: block; margin-top: var(--esp-1); font-size: var(--texto-sm); color: var(--carga-texto-suave); }
+
+.carga__trilho, .carga__anel { fill: none; stroke-width: 7; }
+.carga__trilho { stroke: var(--carga-trilho); }
+.carga__anel { stroke: var(--carga-anel); stroke-linecap: round; transition: stroke-dashoffset 0.4s ease-out; }
+.carga__estrela { fill: var(--carga-estrela-cheia); stroke: var(--carga-contorno); stroke-width: 3; stroke-linejoin: round;
+  transform-box: fill-box; transform-origin: center; animation: carga-pulsa 1.6s ease-in-out infinite; }
+.carga__orbita { transform-origin: 125px 125px; animation: carga-gira 9s linear infinite; }
+.carga__sinal { transform-box: fill-box; transform-origin: center; animation: carga-gira 9s linear infinite reverse; }
+.carga__sinal circle { stroke: var(--carga-contorno); stroke-width: 3; }
+.carga__sinal path { stroke: var(--carga-contorno); stroke-width: 4; stroke-linecap: round; fill: none; }
+.carga__sinal--mais circle { fill: var(--carga-sinal-mais); }
+.carga__sinal--menos circle { fill: var(--carga-sinal-menos); }
+.carga__sinal--vezes circle { fill: var(--carga-sinal-vezes); }
+.carga__sinal--dividir circle { fill: var(--carga-sinal-dividir); }
+
+@keyframes carga-surge { from { opacity: 0; } }
+@keyframes carga-gira { to { transform: rotate(360deg); } }
+@keyframes carga-pulsa { 50% { transform: scale(1.09); } }
+:root[data-leve="on"] .carga :is(.carga__estrela, .carga__orbita, .carga__sinal) { animation: none; }
+@media (prefers-reduced-motion: reduce) { .carga :is(.carga__estrela, .carga__orbita, .carga__sinal) { animation: none; } }

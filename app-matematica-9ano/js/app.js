@@ -15,6 +15,7 @@ import { aplicarTemaGuardado } from './db/loja-repo.js';
 import { observarRedeEAtualizacao } from './ui/estados.js';
 import { registrarComAvisoDeVersao } from './ui/aviso-versao.js';
 import { escolherAluno } from './ui/alunos-escolher.js';
+import { iniciarCarga } from './ui/carga.js';
 import { sincronizarNome } from './db/alunos-aparelho.js';
 import { hoje } from './util/datas.js';
 import { marcarAmbiente } from './util/ambiente.js';
@@ -56,7 +57,7 @@ function observarViradaDeDia() {
   });
 }
 
-async function boot() {
+async function boot(carga) {
   aplicarCeu();
   aplicarVisual();
   ligarRelogioCeu();
@@ -68,24 +69,33 @@ async function boot() {
   registrarComAvisoDeVersao();
   observarRedeEAtualizacao();
   await pedirPersistencia();
-  await escolherAluno(document.getElementById('conteudo')); // celular compartilhado: antes de abrir o banco
+  // Celular compartilhado: antes de abrir o banco; a tela de abertura sai da frente enquanto se escolhe.
+  await escolherAluno(document.getElementById('conteudo'), () => carga.esconder());
+  carga.mostrar();
+  carga.andar('aparelho');
   try {
     await carregarConteudo(APP_VERSION);
   } catch (erro) {
     document.getElementById('conteudo').innerHTML =
       '<div class="card card--alerta"><h2>Sem conexão</h2>' +
       '<p>Abra o aplicativo uma vez com internet para baixar o conteúdo.</p></div>';
+    carga.terminar();
     return;
   }
+  carga.andar('conteudo');
   try {
-    await carregarConteudo2027();
+    await carregarConteudo2027((parte) => carga.andar('bimestres', parte));
   } catch (erro) { /* as telas de hoje seguem com os blocos */ }
+  carga.andar('bimestres');
   await executarRotina();
+  carga.andar('rotina');
   observarViradaDeDia();
   ligarImagens();
-  iniciarRouter();
+  await iniciarRouter(); // a abertura só sai com a primeira tela desenhada
+  carga.terminar();
   medirFluidez(); // P1d: celular lento liga o modo leve (vale já e nas próximas aberturas)
   sincronizarImagens().catch(() => { /* sem internet ou sem imagens: segue sem avisar */ });
 }
 
-boot();
+const carga = iniciarCarga();
+boot(carga).catch((erro) => { carga.terminar(); throw erro; }); // defeito no boot nunca deixa a abertura presa
