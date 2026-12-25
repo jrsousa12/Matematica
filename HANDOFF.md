@@ -62,7 +62,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 4 | Bolinha de notificação no Simulado até o aluno concluir (mini da semana; o de código só depois de digitado) | ✅ app 2.33.0 (`teste`): vermelha, apagada antes da missão do dia (prévia: https://claude.ai/artifact/D2kTJEYBNXz7y71w3gPafp) |
 | 5 | Troféu que surge pequeno, gira e cresce, para com brilho e cintilações e vai para o seu lugar | ✅ app 2.34.0 (`teste`): em 3D, acabamento "Brinquedo", base na cor do bimestre; só no troféu novo e uma vez só. Cartão do Resultado "Noite de gala" e troféus do Perfil em "Vitrine", alinhados (prévias: https://claude.ai/artifact/BvTq36GfFswVnqm266Hkin e https://claude.ai/artifact/9aXPr2q7VS26xUcEYmryaD) |
 | 6 | Estrelas do Mapa cintilando com movimento leve (hoje só pulsam a de agora e as que brilham) | ✅ app 2.35.0 (`teste`): opção B, cintilar e flutuar (prévia: https://claude.ai/artifact/9ggXXMenYF2gdsNuW7LVDW) |
-| 7 | Confete mais lento e fluido (hoje 28 peças em 1,8 s, `js/ui/festa.js`) | Prévia pronta, esperando a escolha do professor (A Chuva lenta, B Estouro e queda, C Dois canhões; cores de hoje ou vivas; recomendada: B com cores vivas): https://claude.ai/artifact/Ckuj26KeZ2xpJHq8dAAUtF. Nada no app ainda. O movimento das opções está em `materiais/pranchas-confete/confete.html` |
+| 7 | Confete mais lento e fluido (hoje 28 peças em 1,8 s, `js/ui/festa.js`) | Professor gostou da A e da C e pediu mais peças e desenho melhor (25/12). Prévia 2, esperando a escolha (A, C ou A+C; 80, 130 ou 200 peças; desenho Festa ou Matemática; cores vivas): https://claude.ai/artifact/Ckuj26KeZ2xpJHq8dAAUtF. Nada no app ainda. Movimento e desenhos em `materiais/pranchas-confete/confete.html` |
 | 8 | Animação de atualização enquanto o app carrega | A fazer |
 | 9 | Resultado com rolagem automática, valores aparecendo junto e vibração em cada parte | A fazer |
 | 10 | Apresentação dos jogos (as miniaturas já entraram na 2.29.0; falta a organização da tela) | A fazer |
@@ -73,7 +73,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. Nada programado ainda: antes, plano validado (região, login dos alunos, LGPD e termo, regras de acesso, modo avião). Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
-0000. **Confete:** escolher A, B ou C e as cores na prévia (https://claude.ai/artifact/Ckuj26KeZ2xpJHq8dAAUtF).
+0000. **Confete:** escolher na prévia 2 o movimento, a quantidade e o desenho (https://claude.ai/artifact/Ckuj26KeZ2xpJHq8dAAUtF).
 000. **Estrelas do Mapa (app 2.35.0, no `teste`):** olhar no celular.
 00a. **Bolinha do Simulado (app 2.33.0, no `teste`):** olhar no celular.
 00b. **Troféu em 3D (app 2.34.0, no `teste`):** vencer o chefão no celular e dizer se o movimento está fluido; olhar os troféus no Perfil.

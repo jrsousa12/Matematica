@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Confete mais lento: 3 opções</title>
-<meta name="claude:search" content="Prévia da animação de confete do app de Matemática: a versão de hoje e três opções mais lentas e fluidas. Toque em cada tela para repetir e escolha entre cores de hoje e cores vivas.">
+<meta name="claude:search" content="Prévia da animação de confete do app de Matemática: chuva lenta, dois canhões e as duas juntas, com peças desenhadas. Dá para escolher a quantidade, o desenho e tocar para repetir.">
 <style>
   :root { color-scheme: light dark; --pg:#f2f4fb; --tx:#10143a; --cx:#fff; --bd:#c9d0ea; }
   @media (prefers-color-scheme: dark) { :root { --pg:#0c0e1c; --tx:#eef0ff; --cx:#171a30; --bd:#343a63; } }
@@ -19,84 +19,92 @@
     background:linear-gradient(#0b1240,#1b1160 55%,#341470); }
   .cartao { position:absolute; left:22px; right:22px; top:190px; background:#fff; color:#0a0e33; border:3px solid #0a0e33; border-radius:18px; box-shadow:0 5px 0 #0a0e33; padding:18px 12px; text-align:center; }
   .cartao b { display:block; font-size:1.25rem; } .cartao span { display:block; font-weight:500; font-size:.9rem; }
+  .grupo { display:inline-flex; gap:6px; align-items:center; margin-right:10px; }
   .tela i { position:absolute; left:0; top:0; pointer-events:none; opacity:0; }
   figcaption { text-align:center; margin-top:10px; } figcaption b { display:block; }
 </style>
 </head>
 <body>
-<h1>Confete mais lento e fluido</h1>
-<p>Toque numa tela para repetir. O confete aparece nos mesmos momentos de hoje: subir de nível, dominar uma habilidade, recorde, baú e troféu.</p>
+<h1>Confete: A e C, com mais peças e novo desenho</h1>
+<p>Toque numa tela para repetir. As cores são as vivas.</p>
 <div class="barra">
+  <span class="grupo">Quantidade <button data-q="80">80</button><button data-q="130" aria-pressed="true">130</button><button data-q="200">200</button></span>
+  <span class="grupo">Desenho <button data-d="festa" aria-pressed="true">Festa</button><button data-d="mat">Matemática</button></span>
   <button id="todas">Repetir todas</button>
-  <button id="cor-hoje" aria-pressed="true">Cores de hoje</button>
-  <button id="cor-viva" aria-pressed="false">Cores vivas</button>
 </div>
 <div class="grade" id="grade"></div>
 <script>
 const OPCOES = [
-  ['hoje', 'Hoje', '28 peças, 1,8 s, caem retas e aceleram.'],
-  ['a', 'A. Chuva lenta', 'Desce balançando como papel. Cerca de 3,5 s.'],
-  ['b', 'B. Estouro e queda', 'Explode a partir do cartão e desce flutuando. Cerca de 3,5 s.'],
-  ['c', 'C. Dois canhões', 'Sai dos dois cantos de baixo, cruza e desce. Cerca de 3,5 s.'],
+  ['a', 'A. Chuva lenta', 'Cai de cima, balançando. Cerca de 4 s.'],
+  ['c', 'C. Dois canhões', 'Sai dos cantos de baixo, cruza e desce. Cerca de 4 s.'],
+  ['ac', 'A + C juntas', 'Os canhões disparam e depois vem a chuva. Cerca de 4,5 s.'],
 ];
-const CORES = { hoje: ['#0a6f8f', '#1a7f42', '#8a5a00', '#c0392b'], viva: ['#5ef0ff', '#4ade80', '#ffd23f', '#ff6b6b', '#ff8ad8'] };
-let cores = CORES.hoje;
+const CORES = [['#5ef0ff', '#1fb6d6'], ['#4ade80', '#1f9d55'], ['#ffd23f', '#e09b00'], ['#ff6b6b', '#d63a48'], ['#ff8ad8', '#d4499f'], ['#b49bff', '#7d5fe0']];
+let total = 130, desenho = 'festa';
 const rnd = (a, b) => a + Math.random() * (b - a);
 const grade = document.getElementById('grade');
 for (const [id, nome, desc] of OPCOES) {
   grade.insertAdjacentHTML('beforeend', `<figure><button class="tela" data-id="${id}" aria-label="Repetir ${nome}"><div class="cartao"><b>Novo nível!</b><span>Você chegou ao nível 4</span></div></button><figcaption><b>${nome}</b>${desc}</figcaption></figure>`);
 }
-function peca(tela, i, formas) {
+// Cada desenho: [largura, altura, miolo do SVG]. "a" é a cor clara e "b" a escura (dobra do papel, sombra).
+const traco = (d, w, c) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const FESTA = [
+  [10, 16, (a, b) => `<path d="M1 1h8v7H1z" fill="${a}"/><path d="M1 8h8v7H1z" fill="${b}"/>`], // papel dobrado
+  [10, 30, (a, b) => traco('M3 2C11 7-1 11 6 16S0 24 7 28', 3.4, a) + traco('M3 2C11 7-1 11 6 16', 1.2, b)], // serpentina
+  [16, 16, (a, b) => `<path d="M8 0l2.3 5.2 5.7.6-4.3 3.800 1.2 5.600L8 12.300l-4.9 2.900 1.200-5.600L0 5.800l5.700-.6z" fill="${a}"/><path d="M8 0v12.300l-4.9 2.900 1.200-5.600L0 5.800l5.700-.6z" fill="${b}" opacity=".55"/>`], // estrela
+  [11, 11, (a, b) => `<circle cx="5.5" cy="5.5" r="5.500" fill="${a}"/><circle cx="3.800" cy="3.800" r="1.700" fill="#fff" opacity=".75"/>`], // disco com brilho
+  [13, 12, (a, b) => `<path d="M6.500 0L13 12H0z" fill="${a}"/><path d="M6.500 0V12H0z" fill="${b}"/>`], // triângulo
+];
+const sinal = (d) => [16, 16, (a, b) => traco(d, 4.6, b) + traco(d, 2.4, a), 1.45];
+const MAT = [
+  sinal('M8 3v10M3 8h10'), sinal('M4 4l8 8M12 4l-8 8'), sinal('M3 8h10M8 3.500v.1M8 12.500v.1'),
+  sinal('M3 5h10M6 5c0 5-1 7-2.500 8M10.500 5v6q0 2 2 1.500'), sinal('M2.500 9l2.500-1 2.500 5L10.500 3H14'),
+  FESTA[0], FESTA[1], FESTA[2],
+];
+function peca(tela, i) {
   const p = document.createElement('i');
-  const tipo = formas ? i % 3 : 0;
-  const [w, h] = tipo === 0 ? [8, 14] : tipo === 1 ? [9, 9] : [5, 20];
-  Object.assign(p.style, { width: w + 'px', height: h + 'px', borderRadius: tipo === 1 ? '50%' : '2px', background: cores[i % cores.length] });
+  const lista = desenho === 'mat' ? MAT : FESTA;
+  const [w, h, miolo, escala = 1] = lista[i % lista.length];
+  const [a, b] = CORES[(i * 5 + (i / 7 | 0)) % CORES.length];
+  const k = rnd(.7, 1.25) * escala;
+  p.innerHTML = `<svg width="${w * k}" height="${h * k}" viewBox="0 0 ${w} ${h}" style="display:block;overflow:visible">${miolo(a, b)}</svg>`;
   tela.appendChild(p);
   return p;
 }
-const T = (x, y, z, rx) => `translate(${x}px,${y}px) rotate(${z}deg) rotateX(${rx}deg)`;
+const T = (x, y, z, rx) => `translate3d(${x}px,${y}px,0) rotate(${z}deg) rotate3d(1,.35,0,${rx}deg)`;
+function chuva(W, H, q) {
+  const x = rnd(0, W), fase = rnd(0, 6.28), amp = rnd(10, 32), voltas = rnd(1.5, 3), giro = rnd(-280, 280), y0 = -rnd(20, 90);
+  for (let k = 0; k <= 60; k++) { const t = k / 60;
+    q.push({ transform: T(x + Math.sin(fase + t * voltas * 6.28) * amp, y0 + (H + 40 - y0) * (t * .85 + t * t * .15), giro * t, t * voltas * 360), opacity: t > .88 ? (1 - t) / .12 : 1 }); }
+}
+function canhao(W, H, lado, q) {
+  const x0 = lado ? W + 6 : -6, y0 = H - 30, x1 = lado ? rnd(-W * .05, W * .8) : rnd(W * .2, W * 1.05), y1 = rnd(10, 300);
+  const s = .2, fase = rnd(0, 6.28), amp = rnd(8, 28), voltas = rnd(1.5, 3), giro = rnd(-360, 360);
+  for (let k = 0; k <= 60; k++) { const t = k / 60; let x, y;
+    if (t < s) { const u = 1 - Math.pow(1 - t / s, 3); x = x0 + (x1 - x0) * u; y = y0 + (y1 - y0) * u; }
+    else { const u = (t - s) / (1 - s); x = x1 + (Math.sin(fase + u * voltas * 6.28) - Math.sin(fase)) * amp; y = y1 + (H + 30 - y1) * (u * u * .4 + u * .6); }
+    q.push({ transform: T(x, y, giro * t, t * voltas * 360), opacity: t > .88 ? (1 - t) / .12 : 1 }); }
+}
 function tocar(tela) {
   tela.querySelectorAll('i').forEach((p) => p.remove());
   const id = tela.dataset.id, W = tela.clientWidth, H = tela.clientHeight;
-  const total = id === 'hoje' ? 28 : 44;
   for (let i = 0; i < total; i++) {
-    const p = peca(tela, i, id !== 'hoje');
-    const giro = rnd(-360, 360), fase = rnd(0, 6.28), amp = rnd(10, 30), voltas = rnd(2, 4);
-    const quadros = [], N = 60;
-    let dur, atraso, ease = 'linear';
-    if (id === 'hoje') {
-      const x = rnd(0, W); dur = 1800; atraso = rnd(0, 300); ease = 'ease-in';
-      quadros.push({ transform: T(x, -14, 0, 0), opacity: 1 }, { transform: T(x, H * 1.05, giro, 0), opacity: .9 });
-    } else if (id === 'a') {
-      const x = rnd(0, W); dur = rnd(2600, 3400); atraso = rnd(0, 600);
-      for (let k = 0; k <= N; k++) { const t = k / N;
-        quadros.push({ transform: T(x + Math.sin(fase + t * voltas * 6.28) * amp, -20 + (H + 40) * (t * .85 + t * t * .15), giro * t, t * voltas * 360), opacity: t > .85 ? (1 - t) / .15 : 1 }); }
-    } else {
-      // voo: sobe desacelerando até o ponto alto e depois desce flutuando
-      const lado = i % 2;
-      const x0 = id === 'b' ? W / 2 : lado ? W + 6 : -6;
-      const y0 = id === 'b' ? 230 : H - 30;
-      const x1 = id === 'b' ? rnd(W * .02, W * .98) : lado ? rnd(W * .05, W * .75) : rnd(W * .25, W * .95);
-      const y1 = rnd(30, id === 'b' ? 200 : 230);
-      const s = .22; dur = rnd(3000, 3600); atraso = rnd(0, 180);
-      for (let k = 0; k <= N; k++) { const t = k / N;
-        let x, y;
-        if (t < s) { const u = 1 - Math.pow(1 - t / s, 3); x = x0 + (x1 - x0) * u; y = y0 + (y1 - y0) * u; }
-        else { const u = (t - s) / (1 - s); x = x1 + Math.sin(u * voltas * 6.28) * amp * Math.min(1, u * 3); y = y1 + (H + 20 - y1) * (u * u * .35 + u * .65); }
-        quadros.push({ transform: T(x, y, giro * t, t * voltas * 360), opacity: t > .85 ? (1 - t) / .15 : 1 }); }
-    }
-    p.animate(quadros, { duration: dur, delay: atraso, easing: ease, fill: 'forwards' });
+    const p = peca(tela, i), q = [];
+    const tiro = id === 'c' || (id === 'ac' && i % 2 === 0);
+    if (tiro) canhao(W, H, (i >> 1) % 2, q); else chuva(W, H, q);
+    const atraso = tiro ? rnd(0, 250) : rnd(0, 900) + (id === 'ac' ? 500 : 0);
+    p.animate(q, { duration: tiro ? rnd(3300, 4100) : rnd(3000, 3900), delay: atraso, fill: 'both' });
   }
 }
 const telas = [...document.querySelectorAll('.tela')];
 telas.forEach((t) => t.addEventListener('click', () => tocar(t)));
 const todas = () => telas.forEach(tocar);
 document.getElementById('todas').onclick = todas;
-for (const k of ['hoje', 'viva']) document.getElementById('cor-' + k).onclick = () => {
-  cores = CORES[k];
-  for (const j of ['hoje', 'viva']) document.getElementById('cor-' + j).setAttribute('aria-pressed', j === k);
+for (const chave of ['q', 'd']) document.querySelectorAll(`[data-${chave}]`).forEach((b) => b.onclick = () => {
+  if (chave === 'q') total = +b.dataset.q; else desenho = b.dataset.d;
+  document.querySelectorAll(`[data-${chave}]`).forEach((o) => o.setAttribute('aria-pressed', o === b));
   todas();
-};
+});
 todas();
 </script>
 </body>
