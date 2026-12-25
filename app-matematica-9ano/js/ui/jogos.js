@@ -8,6 +8,7 @@ import { partidasPagasRestantes, PARTIDAS_PAGAS_POR_DIA, MOEDAS_POR_PARTIDA } fr
 import { hoje } from '../util/datas.js';
 import { ICONES } from './icones.js';
 import { esc } from './comum.js';
+import { miniatura } from './miniaturas.js';
 
 // Ordem combinada com o professor (16/12/2026). `carregar` entra quando o jogo ficar pronto.
 export const JOGOS = [
@@ -22,7 +23,7 @@ export const JOGOS = [
 function cartaoJogo(j, recorde) {
   const pronto = Boolean(j.carregar);
   const rec = recorde ? `<span class="pequeno suave">Recorde: ${recorde.pontos}</span>` : '';
-  const corpo = `<strong>${esc(j.titulo)}</strong><span class="pequeno">${esc(j.desc)}</span>${pronto ? rec : '<span class="selo-breve pequeno">Em breve</span>'}`;
+  const corpo = `${miniatura(j.id)}<span class="lab-card__texto"><strong>${esc(j.titulo)}</strong><span class="pequeno">${esc(j.desc)}</span>${pronto ? rec : '<span class="selo-breve pequeno">Em breve</span>'}</span>`;
   return pronto
     ? `<a class="lab-card" href="#/jogos/${j.id}" data-jogo="${j.id}">${corpo}</a>`
     : `<div class="lab-card lab-card--breve" data-jogo="${j.id}" aria-disabled="true">${corpo}</div>`;
@@ -50,9 +51,9 @@ export async function render(container, params) {
     <section class="card pilha-sm" aria-labelledby="t-labs">
       <h2 id="t-labs">Laboratórios interativos</h2>
       <p class="pequeno suave">Mexa nos números e veja a Matemática mudar na hora.</p>
-      <div class="labs-grade">${LABS.map((l) => `<a class="lab-card" href="#/labs/${l.id}" data-lab="${l.id}">
-        <strong>${esc(l.titulo)}</strong>
-        <span class="pequeno suave">${esc(l.sub)}</span></a>`).join('')}</div>
+      <div class="labs-grade">${LABS.map((l) => `<a class="lab-card" href="#/labs/${l.id}" data-lab="${l.id}">${miniatura(l.id)}
+        <span class="lab-card__texto"><strong>${esc(l.titulo)}</strong>
+        <span class="pequeno suave">${esc(l.sub)}</span></span></a>`).join('')}</div>
     </section>
   </div>`;
 }

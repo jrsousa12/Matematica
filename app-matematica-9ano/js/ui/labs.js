@@ -2,6 +2,7 @@
 
 import { LABS, montarLab } from './labs-jogos.js';
 import { esc } from './comum.js';
+import { miniatura } from './miniaturas.js';
 
 export async function render(container, params) {
   let ativo = params[0] && LABS.some((l) => l.id === params[0]) ? params[0] : LABS[0].id;
@@ -17,9 +18,9 @@ export async function render(container, params) {
           <div id="lab-palco"></div>
         </section>
         <div class="labs-grade">
-          ${LABS.map((l) => `<button type="button" class="lab-card ${l.id === ativo ? 'lab-card--ativo' : ''}" data-lab="${l.id}">
-            <strong>${esc(l.titulo)}</strong>
-            <span class="pequeno suave">${esc(l.sub)}</span>
+          ${LABS.map((l) => `<button type="button" class="lab-card ${l.id === ativo ? 'lab-card--ativo' : ''}" data-lab="${l.id}">${miniatura(l.id)}
+            <span class="lab-card__texto"><strong>${esc(l.titulo)}</strong>
+            <span class="pequeno suave">${esc(l.sub)}</span></span>
           </button>`).join('')}
         </div>
       </div>`;

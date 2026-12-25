@@ -10,7 +10,7 @@ export const LABS = [
   { id: 'cartesiano', cod: 'F9.5', titulo: 'Plano cartesiano', sub: 'Coordenadas (x, y)' },
   { id: 'equacao', cod: 'F9.6', titulo: 'Equação passo a passo', sub: '1º e 2º grau' },
   { id: 'espaco', cod: 'F9.7', titulo: 'Espaço amostral', sub: 'Probabilidade no 9º ano' },
-  { id: 'sorte', cod: 'F9.8', titulo: 'Simulador de sorte', sub: 'Moeda e dados na prática' },
+  { id: 'sorte', cod: 'F9.8', titulo: 'Simulador de sorte', sub: 'Cara ou coroa na prática' },
   { id: 'funcao', cod: 'F9.9', titulo: 'Gráfico de função', sub: 'Reta (ax+b) e parábola' },
   { id: 'queme', cod: 'F9.10', titulo: 'Quem é este?', sub: 'Pedaço ampliado' },
   { id: 'sequencia', cod: 'F9.11', titulo: 'Sequência e Compare', sub: 'Pitágoras e funções' },

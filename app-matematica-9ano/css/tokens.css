@@ -93,6 +93,10 @@
   --fig-fundo: #ffffff;
   --fig-alerta: #c2410c;
 
+  /* Miniaturas dos jogos e laboratórios (js/ui/miniaturas.js) */
+  --mini-fundo: #e3f6fd; --mini-grade: #bfe6f5; --mini-traco: #0a0e33;
+  --mini-noite-1: #1b1f6b; --mini-noite-2: #3a1d86;
+
   /* Imagem da ficha-resumo (js/ui/ficha-imagem.js): sempre papel claro, também no tema escuro */
   --ficha-papel: #ffffff; --ficha-tinta: #1a1f36; --ficha-tinta-suave: #5a6390; --ficha-caixa: #eef4fb;
   --ficha-coral: #b4382b; --ficha-coral-suave: #fdecea; --ficha-faixa: #2552e0;

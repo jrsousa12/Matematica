@@ -219,4 +219,4 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).
 2. **Até 3 semanas antes de cada bimestre (2º ao 4º):** professor revisa as fichas; figuras nas lições.
 3. **Antes do fim do 1º bimestre:** professor define como usar a nota de participação (a ferramenta está pronta).
-4. **Sem data:** miniaturas de jogos e laboratórios; figuras nas 6 habilidades abaixo da metade com apoio visual (lista no Panorama do `HANDOFF.md`).
+4. **Sem data:** ~~miniaturas de jogos e laboratórios~~ (feitas em 25/12, app 2.29.0, no `teste`); figuras nas 2 habilidades abaixo da metade com apoio visual (9N1.5 e 9N2.1).
