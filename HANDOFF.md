@@ -59,7 +59,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 1 | Correção: compra na Loja e tela preta | ✅ app 2.31.1 (`teste`): dois toques rápidos em "Comprar" compravam 2 vezes; a Início aparecia vazia por um instante, só com o céu. O professor diz que a tela preta parece resolvida; a causa dela não foi comprovada |
 | 2 | Correção: tela de verdadeiro ou falso | ✅ app 2.32.0 (`teste`): opção A, dois blocos iguais e altos |
 | 3 | Correção: destaque nos botões "Voltar" e seta no topo | ✅ app 2.32.0 (`teste`): opção A (contorno, relevo e seta) e seta no topo da Loja, da habilidade e do Plano da véspera. Sem mudança: "Cancelar", "Fechar", "Agora não", "Anterior/Seguinte" e a meta de treino seguem como texto |
-| 4 | Bolinha de notificação no Simulado até o aluno concluir (mini da semana; o de código só depois de digitado) | A fazer |
+| 4 | Bolinha de notificação no Simulado até o aluno concluir (mini da semana; o de código só depois de digitado) | Prévia enviada (https://claude.ai/artifact/D2kTJEYBNXz7y71w3gPafp), falta escolher a cor e o caso bloqueado |
 | 5 | Troféu que surge pequeno, gira e cresce, para com brilho e cintilações e vai para o seu lugar | A fazer |
 | 6 | Estrelas do Mapa cintilando com movimento leve (hoje só pulsam a de agora e as que brilham) | A fazer |
 | 7 | Confete mais lento e fluido (hoje 28 peças em 1,8 s, `js/ui/festa.js`) | A fazer |
