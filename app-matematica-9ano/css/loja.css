@@ -32,11 +32,19 @@
 .botao-dica { justify-self: start; }
 
 /* Perfil (V6.7): brasão do nível, "Seu céu" e selos das conquistas */
-.nivel-perfil { display: flex; align-items: center; gap: var(--esp-3); }
-.nivel-perfil > .pilha-sm { flex: 1; min-width: 0; }
+.nivel-perfil { display: grid; gap: var(--esp-2); text-align: center; }
+.nivel-perfil__brasao { justify-self: center; }
 .nivel-perfil__nome { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); }
-.brasao { width: 88px; height: 97px; flex: none; }
-.brasao__num { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 14px; fill: var(--ic-branco, var(--cor-sobre-primaria)); }
+.brasao { display: block; width: 180px; height: 180px; }
+.brasao__nome { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); fill: var(--ic-branco, #fff); }
+.nivel-perfil__montar { text-align: left; }
+.nivel-perfil__montar summary { min-height: 44px; display: flex; align-items: center; justify-content: center; font-weight: 700; cursor: pointer; }
+.pecas { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin: var(--esp-1) 0 var(--esp-3); }
+.peca { font: inherit; font-size: var(--texto-sm, 14px); color: var(--cor-texto); background: var(--cor-superficie); border: 2px solid var(--cor-contorno, var(--cor-borda)); border-radius: var(--raio); padding: var(--esp-1) var(--esp-2); min-height: 44px; cursor: pointer; }
+.peca[aria-pressed="true"] { background: var(--ic-amarelo, var(--cor-primaria-suave)); color: var(--ic-contorno, var(--cor-texto)); font-weight: 700; }
+.peca:disabled { color: var(--cor-texto-suave); border-style: dashed; cursor: default; }
+.peca small { display: block; font-size: 12px; }
+.peca__cor { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; border-radius: 50%; border: 2px solid var(--cor-contorno, var(--cor-borda)); }
 .ceu-mini { width: 100%; height: auto; border-radius: var(--raio); background: linear-gradient(180deg, var(--ceu-1, var(--cor-primaria)), var(--ceu-3, var(--cor-primaria))); padding: var(--esp-2); }
 .ceu-mini .estrela { cursor: default; }
 .selo { display: grid; justify-items: center; gap: 2px; }

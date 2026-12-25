@@ -14,16 +14,16 @@ test('bônus de streak: 5 por dia, teto 50', () => {
 
 test('níveis nas fronteiras da curva', () => {
   assert.equal(nivelPorXp(0), 1);
-  assert.equal(nivelPorXp(99), 1);
-  assert.equal(nivelPorXp(100), 2);
-  assert.equal(nivelPorXp(4499), 9);
-  assert.equal(nivelPorXp(4500), 10);
-  assert.equal(nivelPorXp(99999), 10);
+  assert.equal(nivelPorXp(149), 1);
+  assert.equal(nivelPorXp(150), 2);
+  assert.equal(nivelPorXp(18699), 14);
+  assert.equal(nivelPorXp(18700), 15);
+  assert.equal(nivelPorXp(99999), 15);
 });
 
 test('progressoNivel: barra de XP', () => {
-  assert.deepEqual(progressoNivel(175), { nivel: 2, inicio: 100, fim: 250, percentual: 50, faltam: 75 });
-  assert.equal(progressoNivel(5000).percentual, 100);
+  assert.deepEqual(progressoNivel(275), { nivel: 2, inicio: 150, fim: 400, percentual: 50, faltam: 125 });
+  assert.equal(progressoNivel(20000).percentual, 100);
 });
 
 test('XP e moedas por resposta', () => {
@@ -34,12 +34,12 @@ test('XP e moedas por resposta', () => {
 });
 
 test('aplicarGanhos soma e recalcula o nível sem mutar a entrada', () => {
-  const p = { xp_total: 95, moedas: 10, nivel: 1 };
+  const p = { xp_total: 145, moedas: 10, nivel: 1 };
   const r = aplicarGanhos(p, 10, 5);
-  assert.equal(r.xp_total, 105);
+  assert.equal(r.xp_total, 155);
   assert.equal(r.moedas, 15);
   assert.equal(r.nivel, 2);
-  assert.equal(p.xp_total, 95);
+  assert.equal(p.xp_total, 145);
 });
 
 test('sequência de acertos zera no erro', () => {

@@ -4,12 +4,15 @@ import assert from 'node:assert/strict';
 import { lerVisual, gravarVisual, VISUAL_PADRAO } from '../js/db/preferencias.js';
 import { nomeDoNivel, palavra } from '../js/ui/visual.js';
 
-test('os 10 níveis viram 5 nomes, 2 níveis cada', () => {
-  const nomes = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => nomeDoNivel(n, 'ceu'));
-  assert.deepEqual(nomes, ['Faísca', 'Faísca', 'Cometa', 'Cometa', 'Estrela', 'Estrela',
-    'Constelação', 'Constelação', 'Galáxia', 'Galáxia']);
-  assert.equal(nomeDoNivel(15, 'ceu'), 'Galáxia');
-  assert.equal(nomeDoNivel(0, 'ceu'), 'Faísca');
+test('um nome para cada um dos 15 níveis', () => {
+  for (const visual of ['ceu', 'arquipelago']) {
+    const nomes = Array.from({ length: 15 }, (_, i) => nomeDoNivel(i + 1, visual));
+    assert.equal(new Set(nomes).size, 15);
+  }
+  assert.equal(nomeDoNivel(1, 'ceu'), 'Poeira');
+  assert.equal(nomeDoNivel(15, 'ceu'), 'Universo');
+  assert.equal(nomeDoNivel(99, 'ceu'), 'Universo');
+  assert.equal(nomeDoNivel(0, 'ceu'), 'Poeira');
 });
 
 test('visual desconhecido usa a Constelação', () => {

@@ -18,7 +18,8 @@ export const MOEDAS = {
   simulado: 10
 };
 
-export const CURVA_NIVEIS = [0, 100, 250, 500, 850, 1300, 1900, 2600, 3500, 4500];
+// 15 níveis para o ano letivo inteiro (25/12/2026).
+export const CURVA_NIVEIS = [0, 150, 400, 750, 1200, 1800, 2600, 3600, 4800, 6200, 7900, 9900, 12300, 15200, 18700];
 
 export const BADGES = [
   { id: 'primeiro_passo', titulo: 'Primeiro passo', descricao: 'Concluiu a primeira missão.' },

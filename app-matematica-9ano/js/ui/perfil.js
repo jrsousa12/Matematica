@@ -3,7 +3,8 @@
 // P2a (repaginação): caderno e estudo saíram para as abas Praticar e Estudar; a Loja virou cartão aqui.
 
 import { resumoPerfil, resumoMapa } from '../motor/resumos.js';
-import { brasao, selo } from './brasoes.js';
+import { selo } from './brasoes.js';
+import { htmlBrasao, ligarBrasao } from './perfil-brasao.js';
 import { htmlCeuMini } from './ceu-mapa.js';
 import { abrirExportacao } from './exportar.js';
 import { esc, toast, formatarNumero } from './comum.js';
@@ -79,14 +80,7 @@ export async function render(container, params, ctx) {
             aria-label="Configurações">${ICONES.engrenagem}</a>
         </div>
         <p class="pequeno suave">Turma ${esc(r.perfil.turma_codigo)}</p>
-        <div class="nivel-perfil">${brasao(r.nivel.nivel, nome)}
-          <div class="pilha-sm">
-            <strong class="nivel-perfil__nome">${nome} · nível ${r.nivel.nivel}</strong>
-            <div class="barra-progresso" aria-hidden="true"><span style="width:${r.nivel.percentual}%"></span></div>
-            <span class="pequeno">${r.nivel.faltam ? `Faltam ${formatarNumero(r.nivel.faltam)} XP para o nível ${r.nivel.nivel + 1}` : 'Nível máximo!'}</span>
-            <span class="pequeno suave">${formatarNumero(r.progresso.xp_total)} XP · ${formatarNumero(r.progresso.moedas)} moedas</span>
-          </div>
-        </div>
+        ${htmlBrasao(r.nivel, nome, `${formatarNumero(r.progresso.xp_total)} XP · ${formatarNumero(r.progresso.moedas)} moedas`)}
       </section>
 
       ${acessorios}
@@ -160,6 +154,7 @@ export async function render(container, params, ctx) {
   const recarregar = () => render(container, [], ctx);
   ligarAlunos(container, r.perfil.nome);
   ligarSelos(container, r.selos);
+  ligarBrasao(container, r.nivel.nivel, nome);
   ligarAcessorios(container, ganhos);
   container.querySelector('#exportar').addEventListener('click', () => abrirExportacao(recarregar));
   container.querySelector('#copiar-link-rel')?.addEventListener('click', async () => {

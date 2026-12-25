@@ -1,18 +1,22 @@
 // Desenhos em SVG das telas (brasões, estados, laboratórios, mapa dos visuais e cartas): cada variante sai certa.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { brasao } from '../js/ui/brasoes.js';
+import { brasao } from '../js/ui/brasao-desenho.js';
+import { normalizarBrasao } from '../js/motor/brasao.js';
 import { desenhoEstado } from '../js/ui/estados.js';
 import { svgQuemE } from '../js/ui/labs-svg.js';
 import { formaDoPonto } from '../js/ui/mapa-visuais.js';
 import { desenhoCarta } from '../js/ui/cartas-svg.js';
 
-test('brasão: um desenho por nome de nível, do 1 ao 10', () => {
-  const desenhos = new Set([1, 3, 5, 7, 9].map((n) => brasao(n, 'x').replace(/nível \d+/, '')));
-  assert.equal(desenhos.size, 5, 'cinco desenhos diferentes');
-  assert.match(brasao(7, 'Constelação'), /M30 66L48 38 70 56/, 'nível 7 desenha a constelação');
-  assert.match(brasao(10, 'Galáxia'), /var\(--ic-roxo/, 'nível 10 desenha a galáxia');
-  assert.match(brasao(99, 'Galáxia'), /var\(--ic-roxo/, 'acima de 10 fica na galáxia');
+test('brasão: um desenho diferente em cada um dos 15 níveis', () => {
+  const escolha = normalizarBrasao(null, 15);
+  const semIds = (s) => s.replace(/nível \d+/, '').replace(/(id="|#)(br|p|o|c|h)\d+/g, '$1$2');
+  const desenhos = new Set(Array.from({ length: 15 }, (_, i) => semIds(brasao(i + 1, 'x', escolha))));
+  assert.equal(desenhos.size, 15, 'quinze desenhos diferentes');
+  assert.doesNotMatch(brasao(3, 'Meteoro', escolha), /<text/, 'sem faixa antes do nível 4');
+  assert.match(brasao(4, 'Cometa', escolha), />Cometa</, 'do nível 4 em diante a faixa tem o nome');
+  assert.match(brasao(10, 'Constelação', escolha), /font-size="13"/, 'nome comprido usa letra menor');
+  assert.notEqual(semIds(brasao(9, 'x', escolha)), semIds(brasao(9, 'x', { forma: 'ogiva', cor: 'sol', simbolo: 'foguete' })));
 });
 
 test('estados: o desenho de "conteúdo novo" e o de tipo desconhecido', () => {

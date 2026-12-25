@@ -14,7 +14,7 @@ const { ok, estado } = conferidor();
 const browser = await chromium.launch();
 const TELAS = ['#/home', '#/mapa', '#/loja', '#/perfil', '#/configuracoes', '#/visual'];
 const ESPERADO = { ceu: 'Mapa do ano', arquipelago: 'Mapa do ano' };
-const NIVEL = { ceu: 'Faísca', arquipelago: 'Náufrago' };
+const NIVEL = { ceu: 'Poeira', arquipelago: 'Náufrago' };
 const semRolagem = (page) => page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
 
 for (const esquema of ['light', 'dark']) {

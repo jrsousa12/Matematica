@@ -181,6 +181,12 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
   await A.abrir('#/perfil');
   if (esquema === 'light') {
     ok(await page.locator('.brasao').count() === 1, 'perfil: brasão do nível');
+    await page.locator('.nivel-perfil__montar summary').click();
+    ok(await page.locator('[data-peca="forma"]').count() === 5 && await page.locator('[data-peca="forma"][data-id="ogiva"]').isDisabled(), 'perfil: peça de nível alto fechada');
+    await page.locator('[data-peca="cor"][data-id="mata"]').click();
+    ok((await page.locator('.brasao').innerHTML()).includes('#2fbf71'), 'perfil: a cor escolhida pinta o brasão');
+    await A.abrir('#/inicio'); await A.abrir('#/perfil');
+    ok(await page.locator('[data-peca="cor"][data-id="mata"]').getAttribute('aria-pressed') === 'true', 'perfil: a escolha do brasão fica guardada');
     ok(await page.locator('.ceu-mini [data-estrela]').count() === (await A.ler('habilidades')).length, 'perfil: "Seu céu" com todas as estrelas');
     await page.evaluate(() => localStorage.removeItem('mat9_perfil_secoes'));
     await A.abrir('#/inicio'); await A.abrir('#/perfil');

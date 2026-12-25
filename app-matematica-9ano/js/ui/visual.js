@@ -11,8 +11,8 @@ export const VISUAIS = {
 };
 
 const PALAVRAS = {
-  ceu: { niveis: ['Faísca', 'Cometa', 'Estrela', 'Constelação', 'Galáxia'], voltar: 'Voltar ao céu', mapa: 'Mapa do ano' },
-  arquipelago: { niveis: ['Náufrago', 'Explorador', 'Navegador', 'Capitão', 'Almirante'], voltar: 'Voltar à ilha', mapa: 'Mapa do ano' }
+  ceu: { niveis: ['Poeira', 'Faísca', 'Meteoro', 'Cometa', 'Lua', 'Planeta', 'Estrela', 'Gigante', 'Binárias', 'Constelação', 'Aglomerado', 'Nebulosa', 'Galáxia', 'Supernova', 'Universo'], voltar: 'Voltar ao céu', mapa: 'Mapa do ano' },
+  arquipelago: { niveis: ['Náufrago', 'Remador', 'Jangadeiro', 'Grumete', 'Marujo', 'Explorador', 'Cartógrafo', 'Timoneiro', 'Navegador', 'Piloto', 'Imediato', 'Capitão', 'Comandante', 'Almirante', 'Lenda'], voltar: 'Voltar à ilha', mapa: 'Mapa do ano' }
 };
 
 export const visualAtual = () => lerVisual(visuaisLiberados());
@@ -22,10 +22,10 @@ export function palavra(chave, visual = visualAtual()) {
   return (PALAVRAS[visual] || PALAVRAS.ceu)[chave];
 }
 
-// Nome do nível no visual: os 10 níveis viram 5 nomes, 2 níveis cada (guia V6.1).
+// Nome do nível no visual: um para cada um dos 15 níveis.
 export function nomeDoNivel(nivel, visual = visualAtual()) {
   const nomes = palavra('niveis', visual);
-  const i = Math.min(nomes.length - 1, Math.max(0, Math.ceil(nivel / 2) - 1));
+  const i = Math.min(nomes.length - 1, Math.max(0, nivel - 1));
   return nomes[i];
 }
 
