@@ -8,7 +8,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Regra anti-retrabalho:** o que está marcado como feito aqui não se refaz nem se relê. Quantitativo na hora: `node ferramentas/contar-questoes.mjs [--faltam]` (não contar à mão).
 
-| Frente | Situação (24/12/2026) |
+| Frente | Situação (25/12/2026) |
 | :--- | :--- |
 | App do aluno | **`teste` em 2.34.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) e a 2.34.0 (troféu em 3D, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
