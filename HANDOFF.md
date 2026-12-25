@@ -44,6 +44,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Feito (app 2.27.0, 25/12/2026, no `teste`): figurinhas e cartas V4, com 3 acabamentos.** Telas e 4 cartas novas aprovadas pelo professor (agora são 19). Figurinha cola no bronze (Vibrante); prata = Vitral, ouro = Metálico. Carta: 1×, 1,5× e 2× a meta. O aluno escolhe entre os que já ganhou; a escolha vai na exportação. Regras em `js/motor/acabamentos.js`, desenhos em `js/ui/colecao/`; as pastas `icons/figurinhas` e `icons/cartas` saíram.
 
+**Espera o professor (25/12/2026): acabamentos animados V4.1 (Vitral) e V4.2 (Metálico)**, enviados por ele. Só mudam os acabamentos; os desenhos do app (com as 9 correções) continuam. Prévia em `materiais/pranchas-figurinhas-v4/previa-animada.html`; os dois arquivos prontos para o app estão em `acabamentos-animados/`. Falta decidir: coleção parada ou animada. Mantidas as regras aprovadas (medalhas; 1×, 1,5× e 2×).
+
 **LISTA DO PROFESSOR (o que depende só dele):**
 0. **Figurinhas e cartas V4 (app 2.27.0):** testar no app de teste e dizer se passa ao principal.
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
