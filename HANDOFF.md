@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (25/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.39.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) a 2.34.0 (troféu em 3D, 25/12) a 2.35.0 (estrelas do Mapa, 25/12) a 2.36.0 (confete novo, 25/12) e as seguintes até a 2.39.0 (tela de abertura, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
+| App do aluno | **`teste` em 2.40.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) a 2.34.0 (troféu em 3D, 25/12) a 2.35.0 (estrelas do Mapa, 25/12) a 2.36.0 (confete novo, 25/12) e as seguintes até a 2.40.0 (Resultado com rolagem, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
@@ -20,6 +20,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Funcionalidades dos outros projetos | Etapas **1, 2, 3, 4, 5, 7, 8, 9 e 11 concluídas**. Parciais: 6 (app pronto; faltam questões dos tipos novos, 21 de 3.240), 10 (faltam F10.2 e F10.4, Opus), 12 (falta F12.1, Opus; F12.5, relatório cifrado, ❌ excluído pelo professor em 25/12). Etapa 13 é ideia futura, menos a F13.2 (Firebase), decidida em 25/12. Guardados: F4.3, F7.4, F7.9. |
 | Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco, lições e revisão feitos**; falta o material da primeira avaliação. Fevereiro: diagnóstica e calendário. |
 | Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Nenhuma habilidade está abaixo de 50: pedido novo só se o professor quiser. |
+
+**Feito (app 2.40.0, 25/12/2026, no `teste`):** Resultado com rolagem automática: cada parte entra por vez, a tela desce até ela, XP, moedas e dias sobem juntos e o celular vibra; um toque mostra tudo; o baú abre antes. Provas, animações desligadas e modo leve sem rolagem. **Falta o professor testar no celular.**
 
 **Feito (app 2.39.0, 25/12/2026, no `teste`):** tela de abertura com sinais em órbita no lugar da folha branca com "Carregando...". O anel acompanha o carregamento real e a tela não atrasa o app. A cor de abertura do app instalado passou a ser a do céu. Bateria completa: passou, 100% de cobertura.
 
@@ -70,7 +72,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 6 | Estrelas do Mapa cintilando com movimento leve (hoje só pulsam a de agora e as que brilham) | ✅ app 2.35.0 (`teste`): opção B, cintilar e flutuar (prévia: https://claude.ai/artifact/9ggXXMenYF2gdsNuW7LVDW) |
 | 7 | Confete mais lento e fluido | ✅ app 2.36.0 (`teste`): dois canhões e depois chuva, 130 peças com sinais de Matemática, cores vivas (prévia: https://claude.ai/artifact/Ckuj26KeZ2xpJHq8dAAUtF) |
 | 8 | Animação de atualização enquanto o app carrega | ✅ app 2.39.0 (`teste`): opção C, sinais em órbita, aprovada com as frases (prévia: https://claude.ai/artifact/RALQgYEYFUUGFRCFiRXhcb) |
-| 9 | Resultado com rolagem automática, valores aparecendo junto e vibração em cada parte | Prévia enviada em 25/12, aguarda o professor escolher o ritmo e o fim (https://claude.ai/artifact/XHyMECJco3jHz25iodZeG3); nada no código |
+| 9 | Resultado com rolagem automática, valores aparecendo junto e vibração em cada parte | ✅ app 2.40.0 (`teste`): ritmo calmo e termina nos botões (escolhas A e A); só o celular vibra, a tela não treme (prévia: https://claude.ai/artifact/XHyMECJco3jHz25iodZeG3) |
 | 10 | Apresentação dos jogos (as miniaturas já entraram na 2.29.0; falta a organização da tela) | A fazer |
 | 11 | Curiosidade do dia como notificação flutuante dentro do app (hoje é um story) | A fazer |
 | 12 | Equipes: montadas pelo professor no painel, ou pelos alunos com convite pelo app ou WhatsApp | A fazer por último; depende do Firebase (plano do Opus antes) |

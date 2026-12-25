@@ -7,7 +7,7 @@ import { infoBadge } from '../motor/gamification.js';
 import { iniciarRefazerErros, sessaoEmAndamento } from '../motor/sessao.js';
 import { esc, htmlMedalha, toast } from './comum.js';
 import { blocoSimulado } from './resultado-simulado.js';
-import { blocoTreinou, blocoRevisar, revelarRecompensas } from './resultado-ceu.js';
+import { blocoTreinou, blocoRevisar, esconderPartes, revelarRecompensas } from './resultado-ceu.js';
 import { blocoRelampago } from './resultado-relampago.js';
 import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
 import { htmlTrofeu } from './chefao-svg.js';
@@ -59,8 +59,12 @@ function blocoDiagnostica(r, titulos) {
       ${d.acertos} de ${d.total}, ${INICIO[d.inicio] || 'prática normal'}</li>`).join('')}</ul></section>`;
 }
 
-// Troféu novo: primeiro a animação dele (uma vez só), depois as outras recompensas e os baús.
+const PROVAS = ['diagnostica', 'mini_simulado', 'simulado_codigo'];
+
+// Troféu novo: primeiro a animação dele (uma vez só), depois os baús e então as partes da tela, uma por vez.
+// Nas provas (e no simulado já feito) não há rolagem nem vibração.
 async function recompensas(container, r) {
+  const roteiro = !PROVAS.includes(r.tipo) && !r.jaFeito;
   const alvo = r.chefao?.novoTrofeu && !r.trofeuVisto && container.querySelector('.trofeu-img');
   if (alvo) {
     marcarTrofeuVisto(r);
@@ -68,15 +72,16 @@ async function recompensas(container, r) {
     if (festa) {
       const cartao = alvo.closest('.recompensa');
       cartao.classList.remove('recompensa'); // já vai estar à vista quando o troféu pousar
-      container.querySelectorAll('.recompensa').forEach((el) => el.classList.add('recompensa--espera'));
+      esconderPartes(container, roteiro);
       await festa;
       if (!location.hash.startsWith('#/resultado') || !container.contains(cartao)) return; // o aluno saiu no meio: os baús esperam
       cartao.classList.add('trofeu-pousou');
+      cartao.classList.remove('recompensa', 'recompensa--espera');
       confete();
     }
   }
-  mostrarBausPendentes(); // P5d: baú pequeno da missão da trilha e grande das 3 missões, por cima do Resultado
-  revelarRecompensas(container, r.tipo);
+  // P5d: baú pequeno da missão da trilha e grande das 3 missões, por cima do Resultado; a sequência espera fechar.
+  revelarRecompensas(container, r.tipo, { roteiro, antes: mostrarBausPendentes });
 }
 
 export async function render(container, params, { navegar } = {}) {
@@ -125,12 +130,14 @@ export async function render(container, params, { navegar } = {}) {
       ${badges.length ? `<section class="card pilha-sm recompensa"><h2>Nova conquista</h2>
         <div class="badges">${badges.map((b) => `<div class="badge badge--conquistada">
           <strong>${esc(b.titulo)}</strong>${esc(b.descricao)}</div>`).join('')}</div></section>` : ''}
+      <div class="pilha resultado-fim">
       ${r.tipo === 'missao' && r.primeiraDoDia ? '<p class="pequeno suave centro">Missão de hoje registrada na sua sequência.</p>' : ''}
       ${r.erradas?.length ? `<button class="botao" id="refazer-erros">Refazer só os erros (${r.erradas.length})</button>
         <p class="pequeno suave centro">Rodada só de estudo: não dá XP nem moedas.</p>` : ''}
       ${botaoCompartilhar(r)}
       <a class="botao${r.erradas?.length ? ' botao--secundario botao--voltar' : ''}" href="#/home">${palavra('voltar')}</a>
       <a class="botao botao--fantasma" href="#/mapa">Ver o ${palavra('mapa').toLowerCase()}</a>
+      </div>
     </div>`;
   recompensas(container, r);
   ligarCompartilhar(container, r);

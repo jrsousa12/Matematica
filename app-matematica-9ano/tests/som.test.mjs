@@ -30,6 +30,7 @@ test('V6.8: som do domínio sobe e vibração só no que é bom', async () => {
   assert.ok(d.every((n, i) => i === 0 || n.f > d[i - 1].f));
   assert.deepEqual(planoVibracao('acerto'), [25]);
   assert.deepEqual(planoVibracao('erro'), []);
+  assert.deepEqual(planoVibracao('parte'), [15]);
   assert.ok(planoVibracao('dominio').length > 1);
 });
 

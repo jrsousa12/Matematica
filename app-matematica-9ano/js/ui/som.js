@@ -35,7 +35,7 @@ export function planoDoSom(evento, seguidas = 1) {
 // Vibração (milissegundos ligado, desligado, ligado...): curtinha no acerto; nada no erro (sem punir).
 export function planoVibracao(evento) {
   return { acerto: [25], nivel: [40, 60, 40], bau: [30, 40, 60], dominio: [50, 50, 50, 50, 120],
-    moedas: [15, 60, 15], missao: [30, 50, 30], vitoria: [40, 40, 40, 40, 150] }[evento] || [];
+    moedas: [15, 60, 15], missao: [30, 50, 30], parte: [15], vitoria: [40, 40, 40, 40, 150] }[evento] || [];
 }
 
 // Só toca se o aluno deixou o som ligado e a sessão não é uma prova.
