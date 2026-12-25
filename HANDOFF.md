@@ -75,6 +75,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. Nada programado ainda: antes, plano validado (região, login dos alunos, LGPD e termo, regras de acesso, modo avião). Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+00000. **Selos V2.4 (ainda fora do app):** aprovar a prévia (https://claude.ai/artifact/D6xtDfwhdKQpqfbV1oFsV5) e escolher A ou B na Geometria Lendário. Tudo pronto em `materiais/pranchas-selos/` (`enviado/`, `corrigido/`, `selos.css`). Aprovado: copiar os 50 SVG para `icons/selos/`, trocar o CSS, ajustar `js/ui/selos.js` (centro e moldura por área e nível, luz só do nível 4 em diante, 3 estrelas no Cristal, `--aura-area`; cores da aura em `tokens.css`), `sw.js`, testes e versão.
 0000. **Confete novo (app 2.36.0, no `teste`):** olhar no celular (baú, novo nível ou recorde) e dizer se o movimento está fluido.
 000. **Estrelas do Mapa (app 2.35.0, no `teste`):** olhar no celular.
 00a. **Bolinha do Simulado (app 2.33.0, no `teste`):** olhar no celular.
