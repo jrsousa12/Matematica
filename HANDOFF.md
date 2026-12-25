@@ -60,7 +60,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 2 | Correção: tela de verdadeiro ou falso | ✅ app 2.32.0 (`teste`): opção A, dois blocos iguais e altos |
 | 3 | Correção: destaque nos botões "Voltar" e seta no topo | ✅ app 2.32.0 (`teste`): opção A (contorno, relevo e seta) e seta no topo da Loja, da habilidade e do Plano da véspera. Sem mudança: "Cancelar", "Fechar", "Agora não", "Anterior/Seguinte" e a meta de treino seguem como texto |
 | 4 | Bolinha de notificação no Simulado até o aluno concluir (mini da semana; o de código só depois de digitado) | ✅ app 2.33.0 (`teste`): vermelha, apagada antes da missão do dia (prévia: https://claude.ai/artifact/D2kTJEYBNXz7y71w3gPafp) |
-| 5 | Troféu que surge pequeno, gira e cresce, para com brilho e cintilações e vai para o seu lugar | A fazer |
+| 5 | Troféu que surge pequeno, gira e cresce, para com brilho e cintilações e vai para o seu lugar | Prévia enviada, aguardando aprovação (https://claude.ai/artifact/Bfz1V232KVTSfZYbMpsJkJ) |
 | 6 | Estrelas do Mapa cintilando com movimento leve (hoje só pulsam a de agora e as que brilham) | A fazer |
 | 7 | Confete mais lento e fluido (hoje 28 peças em 1,8 s, `js/ui/festa.js`) | A fazer |
 | 8 | Animação de atualização enquanto o app carrega | A fazer |
