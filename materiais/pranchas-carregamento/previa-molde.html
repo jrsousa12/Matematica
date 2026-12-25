@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Animação de carregamento</title>
+<meta name="claude:search" content="Prévia da animação que aparece enquanto o app de Matemática do 9º ano abre ou se atualiza. Três celulares lado a lado mostram três opções que se mexem, com botões para escolher a situação, repetir e desligar o movimento. Visual de céu noturno, com constelação, astronauta e estrela.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Lexend:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#070b2a;color:#fff;font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+header,.controles,.notas{max-width:1240px;margin:auto;padding:0 max(4vw,16px)}
+header{padding-top:28px}
+h1,h2,h3{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:26px}h3{font-size:22px}
+p{margin:8px 0;max-width:68ch;color:#d5dcff}
+.controles{display:flex;flex-wrap:wrap;gap:10px;padding-block:18px;align-items:center}
+button,.chave{min-height:46px;padding:8px 16px;border-radius:14px;border:2px solid #7d8bd0;background:#141b52;color:#fff;font:600 16px Lexend,sans-serif;cursor:pointer}
+button[aria-pressed=true]{background:#fff;color:#0a0e33;border-color:#fff}
+#repetir{background:#ffd23f;border-color:#ffd23f;color:#2a1a00}
+.chave{display:flex;align-items:center;gap:8px;border-color:transparent;background:none}
+.chave input{width:22px;height:22px;accent-color:#ffd23f}
+:focus-visible{outline:3px solid #5ef0ff;outline-offset:3px}
+.fila{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(4vw,16px) 20px;max-width:1240px;margin:auto}
+.op{flex:0 0 270px;scroll-snap-align:center;margin:0 auto}
+.op p{min-height:48px;font-size:15px;margin:4px 0 12px}
+.fone{position:relative;width:270px;height:540px;border-radius:34px;border:7px solid #02041a;box-shadow:0 0 0 2px #46539c;overflow:hidden;background:#0b1240}
+.fone>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tela{position:absolute;inset:0;display:grid;grid-template-rows:1fr auto 92px;justify-items:center;text-align:center;transition:opacity .35s;background:
+radial-gradient(1.5px 1.5px at 12% 18%,#fffc,#0000 60%),radial-gradient(1px 1px at 78% 9%,#fffc,#0000 60%),radial-gradient(1.5px 1.5px at 64% 28%,#fff9,#0000 60%),radial-gradient(1px 1px at 30% 72%,#fffc,#0000 60%),radial-gradient(1.5px 1.5px at 88% 61%,#fffc,#0000 60%),radial-gradient(1px 1px at 8% 79%,#fffc,#0000 60%),radial-gradient(2px 2px at 42% 14%,#5ef0ff,#0000 65%),radial-gradient(ellipse at 12% 72%,#8b5cff30,#0000 48%),linear-gradient(#0b1240,#1b1160 55%,#341470)}
+.fim .tela{opacity:0}
+.tela svg{display:block;width:250px;height:330px;align-self:end;overflow:visible}
+.txt{padding:6px 10px;min-height:96px}
+.txt b{display:block;font:800 19px/1.15 "Baloo 2",Lexend,sans-serif}
+.txt span{display:block;font-size:14px;line-height:1.4;color:#c9d2ff;margin-top:4px}
+.hoje .tela{background:#f7f9ff;display:block;background-image:linear-gradient(#1fb8e817 1px,#0000 1px),linear-gradient(90deg,#1fb8e817 1px,#0000 1px);background-size:18px 18px}
+.hoje i{display:block;width:100%;background:#0b1240;height:40px;font:800 14px/40px "Baloo 2";text-align:left;padding-left:14px}
+.hoje .tela>span{display:block;margin-top:34px;color:#5a6390}
+.no{fill:#46539c;transform-box:fill-box;transform-origin:center;transition:fill .15s}
+.no.on{fill:#ffd23f;stroke:#0a0e33;stroke-width:1.5;animation:acende .45s ease-out}
+.traco{stroke:#5ef0ff;stroke-width:2.5;stroke-linecap:round}
+.guia{stroke:#7f8edb;stroke-width:1.5;stroke-dasharray:2 6;opacity:.55;fill:none}
+.cheia .desenho{animation:brilha .4s ease-out}
+.desenho{transform-box:fill-box;transform-origin:center}
+.boia{animation:boia 2.4s ease-in-out infinite}
+.gira{transform-origin:125px 175px;animation:gira 9s linear infinite}
+.volta{transform-box:fill-box;transform-origin:center;animation:gira 9s linear infinite reverse}
+.pulsa{transform-box:fill-box;transform-origin:center;animation:pulsa 1.6s ease-in-out infinite}
+@keyframes acende{0%{transform:scale(.4)}55%{transform:scale(1.7)}}
+@keyframes brilha{50%{transform:scale(1.08)}}
+@keyframes boia{50%{transform:translateY(-7px) rotate(3deg)}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes pulsa{50%{transform:scale(1.09)}}
+.parado *{animation:none!important}
+@media(prefers-reduced-motion:reduce){.fone *{animation:none!important}}
+.notas{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px 40px;padding-block:26px 56px}
+.notas ul{margin:8px 0;padding-left:20px;color:#d5dcff}.notas li{margin:6px 0}
+</style></head><body>
+<header><h1>Animação de carregamento</h1>
+<p>Aparece enquanto o app abre ou se atualiza, no lugar da folha branca com "Carregando...". Toque numa situação e compare as três opções.</p></header>
+<div class="controles" id="controles">
+<button id="s-nova" aria-pressed="true">Versão nova</button><button id="s-comum" aria-pressed="false">Abertura do dia a dia</button><button id="s-primeira" aria-pressed="false">Primeira vez</button>
+<button id="repetir">Repetir</button>
+<label class="chave"><input type="checkbox" id="parado"> Sem movimento (modo leve)</label></div>
+<div class="fila" id="fila"></div>
+<section class="notas">
+<div><h2>Minha indicação: opção A</h2><p>Funciona bem em 1 segundo ou em 10, repete a ideia do Mapa (estudar acende estrelas) e o desenho formado é o π. Na B, a viagem fica apressada quando o app abre rápido.</p></div>
+<div><h2>Como vai funcionar</h2><ul>
+<li>O avanço é real: acompanha cada parte do conteúdo sendo guardada.</li>
+<li>Não atrasa o app: terminou de carregar, a Início aparece.</li>
+<li>Se abrir quase na hora, só o céu aparece, sem texto piscando.</li>
+<li>Funciona sem internet.</li></ul></div>
+<div><h2>O que preciso saber</h2><ul>
+<li>Qual opção: A, B ou C?</li>
+<li>As frases estão boas?</li></ul>
+<p>Tempos desta prévia: 1,2 s no dia a dia e 3 s na primeira vez, medidos em celular lento simulado, sem contar a internet. A versão nova está em 4 s, um pouco mais devagar, para dar tempo de olhar.</p></div>
+</section>
+<script>
+{
+const ASTRO='@@ASTRO@@',INICIO='@@INICIO@@';
+const $=i=>document.getElementById(i);
+const ponta=(x,y,r)=>Array.from({length:10},(_,i)=>{const a=-Math.PI/2+i*Math.PI/5,k=i%2?r*.45:r;return (x+k*Math.cos(a)).toFixed(1)+','+(y+k*Math.sin(a)).toFixed(1)}).join(' ');
+// A: estrelas e linhas do π
+const N=[[22,132],[52,108],[92,110],[164,110],[226,100],[90,168],[72,236],[162,170],[172,226],[204,232]];
+const L=[[0,1],[1,2],[2,3],[3,4],[2,5],[5,6],[3,7],[7,8],[8,9]];
+const linha=(l,c,x='')=>`<line class="${c}" x1="${N[l[0]][0]}" y1="${N[l[0]][1]}" x2="${N[l[1]][0]}" y2="${N[l[1]][1]}" ${x}/>`;
+const A=`<svg viewBox="0 0 250 330" aria-hidden="true"><g class="desenho">${L.map(l=>linha(l,'guia')).join('')}${L.map(l=>linha(l,'traco','pathLength="1" stroke-dasharray="1 2" stroke-dashoffset="1.1"')).join('')}${N.map(n=>`<polygon class="no" points="${ponta(n[0],n[1],11)}"/>`).join('')}</g></svg>`;
+const ROTA='M44 262C190 262 230 215 130 190S50 90 190 52';
+const B=`<svg viewBox="0 0 250 330" aria-hidden="true"><circle cx="30" cy="280" r="38" fill="#1fb8e8" stroke="#0a0e33" stroke-width="3"/><path d="M8 254q14-12 26-6t10 16-14 12-20 2-12-8zM34 292q14-8 24 0t-6 16-16 4-2-20z" fill="#14b88a"/><path class="guia" d="${ROTA}" style="stroke-width:3;opacity:.8"/><path class="traco rota" d="${ROTA}" fill="none" style="stroke-width:4"/><g class="desenho"><polygon class="pulsa" points="${ponta(200,42,28)}" fill="#ffd23f" stroke="#0a0e33" stroke-width="3" stroke-linejoin="round"/></g><g class="nave"><g class="boia" style="transform-box:fill-box;transform-origin:center"><image href="${ASTRO}" x="-52" y="-62" width="104" height="104"/></g></g></svg>`;
+const sinal=(a,cor,d)=>{const x=125+88*Math.cos(a),y=175+88*Math.sin(a);return `<g class="volta"><circle cx="${x}" cy="${y}" r="18" fill="${cor}" stroke="#0a0e33" stroke-width="3"/><path transform="translate(${x} ${y})" d="${d}" stroke="#0a0e33" stroke-width="4" stroke-linecap="round"/></g>`};
+const C=`<svg viewBox="0 0 250 330" aria-hidden="true"><circle cx="125" cy="175" r="54" fill="none" stroke="#46539c" stroke-width="7"/><circle class="anel" cx="125" cy="175" r="54" fill="none" stroke="#5ef0ff" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-dasharray="1 2" transform="rotate(-90 125 175)"/><g class="desenho"><polygon class="pulsa" points="${ponta(125,177,36)}" fill="#ffd23f" stroke="#0a0e33" stroke-width="3" stroke-linejoin="round"/></g><g class="gira">${sinal(-1.57,'#1fb8e8','M-7 0H7M0-7V7')}${sinal(0,'#a98aff','M-7 0H7')}${sinal(1.57,'#2fd09d','M-6-6L6 6M6-6L-6 6')}${sinal(3.14,'#ff8a3d','M-7 0H7M0-8V-8M0 8V8')}</g></svg>`;
+const OPS=[['a','A. O π se acende','As estrelas acendem e formam o π conforme o app carrega.',A],['b','B. Viagem do astronauta','Ele vai da Terra até a estrela, pela rota que se ilumina.',B],['c','C. Sinais em órbita','Os quatro sinais giram; o anel mostra quanto falta.',C],['hoje','Como é hoje','Folha branca e texto parado.','']];
+$('fila').innerHTML=OPS.map(o=>`<article class="op"><h3>${o[1]}</h3><p>${o[2]}</p><div class="fone ${o[0]}" id="f-${o[0]}"><img src="${INICIO}" alt="Tela Início do app"><div class="tela">${o[3]?o[3]+'<div class="txt"><b></b><span></span></div>':'<i>Matemática 9º Ano</i><span>Carregando...</span>'}</div></div></article>`).join('');
+const SIT={nova:[4000,'Preparando a versão nova','Seu progresso está guardado.'],comum:[1200,'Abrindo o seu céu...',''],primeira:[3000,'Preparando as questões','Só na primeira vez. Depois abre rápido.']};
+// passos como no app: abrir, 4 bimestres guardados, rotina do dia
+const real=t=>{const p=[0,.12,.32,.52,.72,.9,1],i=Math.min(5,Math.floor(t*6)),f=Math.min(1,(t*6-i)*1.5);return p[i]+(p[i+1]-p[i])*(1-(1-f)*(1-f))};
+const fones=[...document.querySelectorAll('.fone')],tr=[...document.querySelectorAll('.a .traco')],nos=[...document.querySelectorAll('.a .no')],rota=document.querySelector('.rota'),nave=document.querySelector('.nave'),anel=document.querySelector('.anel'),T=rota.getTotalLength();
+rota.style.strokeDasharray=T+' '+T;
+function pinta(p){
+ tr.forEach((e,i)=>e.setAttribute('stroke-dashoffset',p>=1?0:1.1-1.1*Math.max(0,Math.min(1,p*9-i))));
+ nos.forEach((e,i)=>e.classList.toggle('on',i===0?p>.01:p*9>=L.findIndex(l=>l[1]===i)+.98));
+ rota.style.strokeDashoffset=T*(1-p);const q=rota.getPointAtLength(T*p*.93);nave.setAttribute('transform',`translate(${q.x} ${q.y})`);
+ anel.setAttribute('stroke-dashoffset',1.05-1.05*p);
+}
+let sit='nova',vez=0;
+function toca(){
+ const eu=++vez,[ms,t,s]=SIT[sit],i0=performance.now();
+ document.querySelectorAll('.txt').forEach(e=>{e.children[0].textContent=t;e.children[1].textContent=s});
+ fones.forEach(f=>f.classList.remove('fim','cheia'));
+ const passo=n=>{if(eu!==vez)return;const x=Math.max(0,Math.min(1,(n-i0)/ms));pinta(real(x));if(x<1)return requestAnimationFrame(passo);
+  fones.forEach(f=>f.classList.add('cheia'));
+  setTimeout(()=>{if(eu===vez)fones.forEach(f=>f.classList.add('fim'))},350);
+  setTimeout(()=>{if(eu===vez)toca()},3200)};
+ pinta(0);requestAnimationFrame(passo);
+}
+for(const k in SIT)$('s-'+k).onclick=()=>{sit=k;for(const j in SIT)$('s-'+j).setAttribute('aria-pressed',j===k);toca()};
+$('repetir').onclick=toca;
+$('parado').onchange=e=>fones.forEach(f=>f.classList.toggle('parado',e.target.checked));
+toca();
+}
+</script></body></html>

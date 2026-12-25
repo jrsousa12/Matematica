@@ -67,7 +67,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 5 | Troféu que surge pequeno, gira e cresce, para com brilho e cintilações e vai para o seu lugar | ✅ app 2.34.0 (`teste`): em 3D, acabamento "Brinquedo", base na cor do bimestre; só no troféu novo e uma vez só. Cartão do Resultado "Noite de gala" e troféus do Perfil em "Vitrine", alinhados (prévias: https://claude.ai/artifact/BvTq36GfFswVnqm266Hkin e https://claude.ai/artifact/9aXPr2q7VS26xUcEYmryaD) |
 | 6 | Estrelas do Mapa cintilando com movimento leve (hoje só pulsam a de agora e as que brilham) | ✅ app 2.35.0 (`teste`): opção B, cintilar e flutuar (prévia: https://claude.ai/artifact/9ggXXMenYF2gdsNuW7LVDW) |
 | 7 | Confete mais lento e fluido | ✅ app 2.36.0 (`teste`): dois canhões e depois chuva, 130 peças com sinais de Matemática, cores vivas (prévia: https://claude.ai/artifact/Ckuj26KeZ2xpJHq8dAAUtF) |
-| 8 | Animação de atualização enquanto o app carrega | A fazer |
+| 8 | Animação de atualização enquanto o app carrega | Prévia pronta, 3 opções (indicada a A), esperando o professor escolher: https://claude.ai/artifact/RALQgYEYFUUGFRCFiRXhcb. Molde em `materiais/pranchas-carregamento/`; código só depois |
 | 9 | Resultado com rolagem automática, valores aparecendo junto e vibração em cada parte | A fazer |
 | 10 | Apresentação dos jogos (as miniaturas já entraram na 2.29.0; falta a organização da tela) | A fazer |
 | 11 | Curiosidade do dia como notificação flutuante dentro do app (hoje é um story) | A fazer |
@@ -77,6 +77,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. Nada programado ainda: antes, plano validado (região, login dos alunos, LGPD e termo, regras de acesso, modo avião). Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+000000. **Animação de carregamento (prévia, ideia 8):** escolher A, B ou C e dizer se as frases estão boas (https://claude.ai/artifact/RALQgYEYFUUGFRCFiRXhcb).
 00000. **Selos V2.4 (app 2.38.0, no `teste`):** abrir a coleção no Perfil, tocar num Cristal e num Lendário, e dizer se o movimento está fluido e se passa ao principal.
 0000. **Confete novo (app 2.36.0, no `teste`):** olhar no celular (baú, novo nível ou recorde) e dizer se o movimento está fluido.
 000. **Estrelas do Mapa (app 2.35.0, no `teste`):** olhar no celular.
