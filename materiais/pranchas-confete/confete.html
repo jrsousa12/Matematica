@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confete mais lento: 3 opções</title>
+<meta name="claude:search" content="Prévia da animação de confete do app de Matemática: a versão de hoje e três opções mais lentas e fluidas. Toque em cada tela para repetir e escolha entre cores de hoje e cores vivas.">
+<style>
+  :root { color-scheme: light dark; --pg:#f2f4fb; --tx:#10143a; --cx:#fff; --bd:#c9d0ea; }
+  @media (prefers-color-scheme: dark) { :root { --pg:#0c0e1c; --tx:#eef0ff; --cx:#171a30; --bd:#343a63; } }
+  body { margin:0; background:var(--pg); color:var(--tx); font:16px/1.45 system-ui,sans-serif; padding:20px 16px 40px; }
+  h1 { font-size:1.4rem; margin:0 0 4px; } p { margin:0 0 12px; }
+  .barra { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 20px; }
+  button { font:inherit; font-weight:600; border:2px solid var(--bd); background:var(--cx); color:var(--tx); border-radius:999px; padding:8px 16px; cursor:pointer; }
+  button[aria-pressed="true"] { background:#ffd23f; border-color:#0a0e33; color:#0a0e33; }
+  .grade { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; max-width:1100px; }
+  figure { margin:0; }
+  .tela { display:block; width:100%; max-width:300px; height:520px; margin:0 auto; position:relative; overflow:hidden; border:3px solid #0a0e33; border-radius:28px; padding:0;
+    background:linear-gradient(#0b1240,#1b1160 55%,#341470); }
+  .cartao { position:absolute; left:22px; right:22px; top:190px; background:#fff; color:#0a0e33; border:3px solid #0a0e33; border-radius:18px; box-shadow:0 5px 0 #0a0e33; padding:18px 12px; text-align:center; }
+  .cartao b { display:block; font-size:1.25rem; } .cartao span { display:block; font-weight:500; font-size:.9rem; }
+  .tela i { position:absolute; left:0; top:0; pointer-events:none; opacity:0; }
+  figcaption { text-align:center; margin-top:10px; } figcaption b { display:block; }
+</style>
+</head>
+<body>
+<h1>Confete mais lento e fluido</h1>
+<p>Toque numa tela para repetir. O confete aparece nos mesmos momentos de hoje: subir de nível, dominar uma habilidade, recorde, baú e troféu.</p>
+<div class="barra">
+  <button id="todas">Repetir todas</button>
+  <button id="cor-hoje" aria-pressed="true">Cores de hoje</button>
+  <button id="cor-viva" aria-pressed="false">Cores vivas</button>
+</div>
+<div class="grade" id="grade"></div>
+<script>
+const OPCOES = [
+  ['hoje', 'Hoje', '28 peças, 1,8 s, caem retas e aceleram.'],
+  ['a', 'A. Chuva lenta', 'Desce balançando como papel. Cerca de 3,5 s.'],
+  ['b', 'B. Estouro e queda', 'Explode a partir do cartão e desce flutuando. Cerca de 3,5 s.'],
+  ['c', 'C. Dois canhões', 'Sai dos dois cantos de baixo, cruza e desce. Cerca de 3,5 s.'],
+];
+const CORES = { hoje: ['#0a6f8f', '#1a7f42', '#8a5a00', '#c0392b'], viva: ['#5ef0ff', '#4ade80', '#ffd23f', '#ff6b6b', '#ff8ad8'] };
+let cores = CORES.hoje;
+const rnd = (a, b) => a + Math.random() * (b - a);
+const grade = document.getElementById('grade');
+for (const [id, nome, desc] of OPCOES) {
+  grade.insertAdjacentHTML('beforeend', `<figure><button class="tela" data-id="${id}" aria-label="Repetir ${nome}"><div class="cartao"><b>Novo nível!</b><span>Você chegou ao nível 4</span></div></button><figcaption><b>${nome}</b>${desc}</figcaption></figure>`);
+}
+function peca(tela, i, formas) {
+  const p = document.createElement('i');
+  const tipo = formas ? i % 3 : 0;
+  const [w, h] = tipo === 0 ? [8, 14] : tipo === 1 ? [9, 9] : [5, 20];
+  Object.assign(p.style, { width: w + 'px', height: h + 'px', borderRadius: tipo === 1 ? '50%' : '2px', background: cores[i % cores.length] });
+  tela.appendChild(p);
+  return p;
+}
+const T = (x, y, z, rx) => `translate(${x}px,${y}px) rotate(${z}deg) rotateX(${rx}deg)`;
+function tocar(tela) {
+  tela.querySelectorAll('i').forEach((p) => p.remove());
+  const id = tela.dataset.id, W = tela.clientWidth, H = tela.clientHeight;
+  const total = id === 'hoje' ? 28 : 44;
+  for (let i = 0; i < total; i++) {
+    const p = peca(tela, i, id !== 'hoje');
+    const giro = rnd(-360, 360), fase = rnd(0, 6.28), amp = rnd(10, 30), voltas = rnd(2, 4);
+    const quadros = [], N = 60;
+    let dur, atraso, ease = 'linear';
+    if (id === 'hoje') {
+      const x = rnd(0, W); dur = 1800; atraso = rnd(0, 300); ease = 'ease-in';
+      quadros.push({ transform: T(x, -14, 0, 0), opacity: 1 }, { transform: T(x, H * 1.05, giro, 0), opacity: .9 });
+    } else if (id === 'a') {
+      const x = rnd(0, W); dur = rnd(2600, 3400); atraso = rnd(0, 600);
+      for (let k = 0; k <= N; k++) { const t = k / N;
+        quadros.push({ transform: T(x + Math.sin(fase + t * voltas * 6.28) * amp, -20 + (H + 40) * (t * .85 + t * t * .15), giro * t, t * voltas * 360), opacity: t > .85 ? (1 - t) / .15 : 1 }); }
+    } else {
+      // voo: sobe desacelerando até o ponto alto e depois desce flutuando
+      const lado = i % 2;
+      const x0 = id === 'b' ? W / 2 : lado ? W + 6 : -6;
+      const y0 = id === 'b' ? 230 : H - 30;
+      const x1 = id === 'b' ? rnd(W * .02, W * .98) : lado ? rnd(W * .05, W * .75) : rnd(W * .25, W * .95);
+      const y1 = rnd(30, id === 'b' ? 200 : 230);
+      const s = .22; dur = rnd(3000, 3600); atraso = rnd(0, 180);
+      for (let k = 0; k <= N; k++) { const t = k / N;
+        let x, y;
+        if (t < s) { const u = 1 - Math.pow(1 - t / s, 3); x = x0 + (x1 - x0) * u; y = y0 + (y1 - y0) * u; }
+        else { const u = (t - s) / (1 - s); x = x1 + Math.sin(u * voltas * 6.28) * amp * Math.min(1, u * 3); y = y1 + (H + 20 - y1) * (u * u * .35 + u * .65); }
+        quadros.push({ transform: T(x, y, giro * t, t * voltas * 360), opacity: t > .85 ? (1 - t) / .15 : 1 }); }
+    }
+    p.animate(quadros, { duration: dur, delay: atraso, easing: ease, fill: 'forwards' });
+  }
+}
+const telas = [...document.querySelectorAll('.tela')];
+telas.forEach((t) => t.addEventListener('click', () => tocar(t)));
+const todas = () => telas.forEach(tocar);
+document.getElementById('todas').onclick = todas;
+for (const k of ['hoje', 'viva']) document.getElementById('cor-' + k).onclick = () => {
+  cores = CORES[k];
+  for (const j of ['hoje', 'viva']) document.getElementById('cor-' + j).setAttribute('aria-pressed', j === k);
+  todas();
+};
+todas();
+</script>
+</body>
+</html>
