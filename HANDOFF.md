@@ -61,7 +61,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 3 | Correção: destaque nos botões "Voltar" e seta no topo | ✅ app 2.32.0 (`teste`): opção A (contorno, relevo e seta) e seta no topo da Loja, da habilidade e do Plano da véspera. Sem mudança: "Cancelar", "Fechar", "Agora não", "Anterior/Seguinte" e a meta de treino seguem como texto |
 | 4 | Bolinha de notificação no Simulado até o aluno concluir (mini da semana; o de código só depois de digitado) | ✅ app 2.33.0 (`teste`): vermelha, apagada antes da missão do dia (prévia: https://claude.ai/artifact/D2kTJEYBNXz7y71w3gPafp) |
 | 5 | Troféu que surge pequeno, gira e cresce, para com brilho e cintilações e vai para o seu lugar | ✅ app 2.34.0 (`teste`): em 3D, acabamento "Brinquedo", base na cor do bimestre; só no troféu novo e uma vez só. Cartão do Resultado "Noite de gala" e troféus do Perfil em "Vitrine", alinhados (prévias: https://claude.ai/artifact/BvTq36GfFswVnqm266Hkin e https://claude.ai/artifact/9aXPr2q7VS26xUcEYmryaD) |
-| 6 | Estrelas do Mapa cintilando com movimento leve (hoje só pulsam a de agora e as que brilham) | A fazer |
+| 6 | Estrelas do Mapa cintilando com movimento leve (hoje só pulsam a de agora e as que brilham) | Prévia pronta, esperando a escolha do professor (A Respirar, B Cintilar e flutuar, C Céu vivo; recomendada: B): https://claude.ai/artifact/9ggXXMenYF2gdsNuW7LVDW. Nada no app ainda. O CSS das opções está em `materiais/pranchas-mapa/previa-molde.html` |
 | 7 | Confete mais lento e fluido (hoje 28 peças em 1,8 s, `js/ui/festa.js`) | A fazer |
 | 8 | Animação de atualização enquanto o app carrega | A fazer |
 | 9 | Resultado com rolagem automática, valores aparecendo junto e vibração em cada parte | A fazer |
@@ -73,6 +73,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. Nada programado ainda: antes, plano validado (região, login dos alunos, LGPD e termo, regras de acesso, modo avião). Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+000. **Estrelas do Mapa:** escolher A, B ou C na prévia (https://claude.ai/artifact/9ggXXMenYF2gdsNuW7LVDW).
 00a. **Bolinha do Simulado (app 2.33.0, no `teste`):** olhar no celular.
 00b. **Troféu em 3D (app 2.34.0, no `teste`):** vencer o chefão no celular e dizer se o movimento está fluido; olhar os troféus no Perfil.
 00. **Correções (app 2.32.0, no `teste`):** olhar no celular; e dizer se "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno.

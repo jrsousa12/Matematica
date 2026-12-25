@@ -273,6 +273,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
 - **25/12, app 2.32.0 (`teste`):** verdadeiro ou falso em dois blocos, botões "Voltar" com contorno e seta, seta no topo da Loja, da habilidade e do Plano da véspera.
 - **25/12, app 2.33.0 (`teste`):** bolinha vermelha na aba Praticar e no cartão Simulado enquanto há simulado a fazer; o desafio passa a ser guardado assim que o código é digitado.
+- **25/12, prévia (sem versão nova):** movimento das estrelas do Mapa em 3 opções (https://claude.ai/artifact/9ggXXMenYF2gdsNuW7LVDW; `materiais/pranchas-mapa/`, refeita com `gerar-previa.mjs`).
 - **25/12, app 2.34.0 (`teste`):** troféu do chefão em 3D: animação no Resultado quando é novo e o mesmo desenho, parado, no Perfil; cartão "Noite de gala" e Perfil em "Vitrine". Os 52 testes de tela passaram; o `e2e-offline.mjs` falhava com a máquina cheia por esperas fixas e agora espera cada tela aparecer (12 de 12 com carga). Uma parada dele na questão não se repetiu: ficar de olho.
 - **25/12, app 2.31.1 (`teste`):** compra dupla na Loja e Início vazia por um instante corrigidas; 12 ideias do professor no `HANDOFF.md`; prévia de verdadeiro ou falso e Voltar.
 - **25/12, só planos (sem versão nova):** relatório cifrado (F12.5) excluído, por ordem do professor.

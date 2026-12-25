@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estrelas do Mapa: movimento</title>
+<meta name="claude:search" content="Prévia do movimento das estrelas na tela Mapa do app de Matemática do 9º ano. Um celular interativo com o céu estrelado compara o movimento de hoje com três opções (respirar, cintilar e flutuar, céu vivo), de noite, de dia e sem movimento. Dá para trocar de bimestre e tocar nas estrelas.">
+<style>
+/*FONTES*/
+/*APP*/
+</style>
+<style>
+/* ===== Página ===== */
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:#140d45;color:#fff;font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+.pg{max-width:1120px;margin:auto;padding:28px 16px 48px}
+.palco{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:24px 56px;align-items:start}
+.pg h1.t{font:800 clamp(32px,5vw,46px)/1.05 "Baloo 2",Lexend,sans-serif;margin:0 0 10px;color:#fff}
+.pg h2.t{font:800 26px/1.15 "Baloo 2",Lexend,sans-serif;margin:0 0 6px;color:#fff}
+.pg p.t{margin:0 0 18px;color:#d5dcff;max-width:62ch}
+.ops{display:grid;gap:10px;margin:0 0 22px}
+.op{all:unset;box-sizing:border-box;cursor:pointer;display:block;padding:12px 16px;border-radius:14px;background:#231a63;border:2px solid transparent}
+.op b{display:block;font:800 19px/1.25 "Baloo 2",Lexend,sans-serif}.op span{color:#d5dcff;font-size:15px;line-height:1.45;display:block}
+.op[aria-pressed=true]{background:#ffd23f}.op[aria-pressed=true] b,.op[aria-pressed=true] span{color:#1c1400}
+.op:focus-visible,.seg button:focus-visible{outline:3px solid #5ef0ff;outline-offset:2px}
+.linha-seg{display:flex;flex-wrap:wrap;gap:10px 22px}
+.seg{border:0;padding:0;margin:0}.seg legend{padding:0;font-size:14px;color:#d5dcff;margin-bottom:6px}
+.seg div{display:inline-flex;background:#231a63;border-radius:12px;padding:3px}
+.seg button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 14px;display:grid;place-items:center;border-radius:10px;font-size:15px}
+.seg button[aria-pressed=true]{background:#fff;color:#140d45;font-weight:600}
+.estados{margin-top:44px}
+.tira{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.tira svg{width:100%;height:auto;display:block;max-width:150px;margin:auto}
+.tira{--bim:#1fb8e8;--cor-ouro:#ffd23f;--ceu-texto:#fff;--ceu-estrela:rgba(255,255,255,.75)}
+.tira .estrela{cursor:default}
+.tira b{display:block;font-size:16px}.tira span{font-size:14px;line-height:1.45;color:#d5dcff;display:block}
+.fone{width:100%;max-width:390px;height:780px;margin:auto;border-radius:38px;border:9px solid #05061c;overflow:hidden;position:relative;transform:translateZ(0)}
+.fone .corpo{height:100%;min-height:0!important;padding:0!important;margin:0;display:flex;flex-direction:column;background-attachment:scroll!important}
+.fone .app-topo{flex:none;position:static;padding-left:16px;padding-right:16px}
+.fone #conteudo{flex:1;overflow-y:auto;width:100%;min-height:0;padding:16px 16px 90px;margin:0}
+.fone .barra-inferior{position:absolute;left:0;right:0;bottom:0;width:100%}
+@media(max-width:860px){.palco{grid-template-columns:minmax(0,1fr)}.tira{grid-template-columns:repeat(2,minmax(0,1fr))}.op{padding:10px 14px}}
+
+.tira .estrela__toque{fill:transparent}
+.tira .estrela__corpo{fill:var(--bim);stroke:var(--bim);stroke-width:.4;stroke-linejoin:round;transform-box:fill-box;transform-origin:center}
+.tira .estrela--apagada .estrela__corpo{fill:var(--ceu-estrela);stroke:none;opacity:.5}
+.tira .estrela--contorno .estrela__corpo{fill:transparent;stroke-width:.6}
+.tira .estrela__halo{fill:var(--bim);opacity:.28}
+.tira .estrela__anel{fill:none;stroke:var(--cor-ouro);stroke-width:.6}
+.tira:not(.mov) .estrela--brilhando .estrela__corpo{animation:estrela-pulsa 2.4s ease-in-out infinite}
+
+/* ===== Proposta: o que entraria no app (só opacidade e transform) ===== */
+.mov .estrela__corpo,.mov .estrela__halo{animation:none;transform-box:fill-box;transform-origin:center}
+/* A, B e C: cada estrela respira no seu próprio tempo (--t e --a) */
+.mov .estrela--acesa .estrela__corpo,.mov .estrela--ouro .estrela__corpo{animation:cintila var(--t) ease-in-out var(--a) infinite}
+.mov .estrela--brilhando .estrela__corpo{animation:cintila-forte calc(var(--t)*.7) ease-in-out var(--a) infinite}
+.mov .estrela--contorno .estrela__corpo{animation:cintila-leve var(--t) ease-in-out var(--a) infinite}
+.mov .estrela--apagada .estrela__corpo{animation:cintila-apagada calc(var(--t)*1.4) ease-in-out var(--a) infinite}
+.mov .estrela--atual .estrela__corpo{animation:none}
+.mov .estrela__halo{animation:halo var(--t) ease-in-out var(--a) infinite}
+@keyframes cintila{0%,100%{transform:scale(.94);opacity:.82}50%{transform:scale(1.08);opacity:1}}
+@keyframes cintila-forte{0%,100%{transform:scale(.88);opacity:.7}50%{transform:scale(1.18);opacity:1}}
+@keyframes cintila-leve{0%,100%{opacity:.6}50%{opacity:1}}
+@keyframes cintila-apagada{0%,100%{opacity:.3}50%{opacity:.6}}
+@keyframes halo{0%,100%{transform:scale(.88);opacity:.16}50%{transform:scale(1.16);opacity:.36}}
+/* B e C: flutua de leve e solta um brilho de 4 pontas (dominadas) */
+.flutua .estrela:not(.estrela--atual):not(.estrela--apagada){animation:flutua calc(var(--t)*1.9) ease-in-out var(--a) infinite}
+@keyframes flutua{0%,100%{transform:translate(0,0)}25%{transform:translate(.35px,-.55px)}50%{transform:translate(0,-.8px)}75%{transform:translate(-.35px,-.3px)}}
+.lampejo{display:none;fill:var(--ceu-texto);transform-box:fill-box;transform-origin:center;opacity:0;pointer-events:none}
+.estrela--ouro .lampejo{fill:#ffe88a}
+.flutua .lampejo{display:block;animation:lampejo calc(var(--t)*1.7) ease-in-out var(--a) infinite}
+@keyframes lampejo{0%,62%,100%{transform:scale(0) rotate(-30deg);opacity:0}78%{transform:scale(1) rotate(10deg);opacity:1}92%{transform:scale(.2) rotate(35deg);opacity:0}}
+[data-ceu=dia] .lampejo{fill:#fff;stroke:#0a0e33;stroke-width:.25}
+/* C: poeira de estrelas atrás e uma luz que corre pelas linhas ligadas */
+.poeira,.corre{display:none}
+.vivo .poeira{display:block;fill:var(--ceu-texto);animation:poeira var(--t) ease-in-out var(--a) infinite}
+[data-ceu=dia] .poeira{display:none!important}
+@keyframes poeira{0%,100%{opacity:.1}50%{opacity:.8}}
+.vivo .corre{display:block;fill:#fff;animation:corre 7s linear var(--a) infinite;opacity:0}
+@keyframes corre{0%{transform:translate(0,0);opacity:0}6%{opacity:1}22%{opacity:1}28%,100%{transform:translate(var(--dx),var(--dy));opacity:0}}
+/* Sem movimento: "reduzir movimento", animações desligadas ou modo leve */
+.parado *,.parado *::before,.parado *::after{animation:none!important}
+.parado .estrela__pulso{opacity:.6}
+</style></head><body>
+<div class="pg">
+ <div class="palco">
+  <div>
+   <h1 class="t">Como as estrelas do Mapa se mexem</h1>
+   <p class="t">Escolha uma opção e veja no celular. Dá para trocar de bimestre e tocar nas estrelas. O progresso mostrado é de um aluno inventado.</p>
+   <div class="ops" id="ops"></div>
+   <div class="linha-seg">
+    <fieldset class="seg"><legend>Céu</legend><div id="ceus"></div></fieldset>
+    <fieldset class="seg"><legend>Movimento</legend><div id="movs"></div></fieldset>
+   </div>
+  </div>
+  <div class="fone" id="fone" data-visual="ceu"><div class="corpo" id="corpo"></div></div>
+ </div>
+ <section class="estados">
+  <h2 class="t">Cada estado tem o seu ritmo</h2>
+  <p class="t">As estrelas abaixo seguem a opção escolhida acima. A cor e a forma continuam dizendo o estado; o movimento só acompanha.</p>
+  <div class="tira" id="tira"></div>
+ </section>
+</div>
+<script type="application/json" id="dados">/*DADOS*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('dados').textContent),$=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+const OPS=[['hoje','Hoje','Só pulsam a estrela de agora e as que estão em prática. As outras ficam paradas; os pontinhos do fundo já piscam.',''],
+['a','A. Respirar','Todas as estrelas mudam de brilho e um pouco de tamanho, cada uma no seu tempo. Ninguém sai do lugar.','mov'],
+['b','B. Cintilar e flutuar (recomendada)','A opção A, mais um balanço de até 3 pixels e um brilho de 4 pontas nas estrelas dominadas.','mov flutua'],
+['c','C. Céu vivo','A opção B, mais estrelinhas piscando dentro do quadro (só à noite) e uma luz que corre pelas linhas ligadas. É a que mais exige do celular.','mov flutua vivo']];
+const CEUS=[['noite','Noite'],['dia','Dia'],['aurora','Aurora']],MOVS=[['sim','Ligado'],['nao','Reduzido']];
+const E={op:'b',ceu:'noite',mov:'sim',bim:1};
+const sorte=(n,k)=>{const x=Math.sin(n*127.1+k*311.7)*43758.5453;return x-Math.floor(x)};
+const el=(n,c,at)=>{const e=document.createElementNS(NS,n);e.setAttribute('class',c);for(const k in at)e.setAttribute(k,at[k]);return e};
+const tempo=(e,i,s=1)=>{e.style.setProperty('--t',(2.6+sorte(i,s)*2.2).toFixed(2)+'s');e.style.setProperty('--a',(-sorte(i,s+4)*8).toFixed(2)+'s')};
+function brilho(g,i){tempo(g,i);
+ if(!g.matches('.estrela--acesa,.estrela--ouro'))return;
+ const c=g.querySelector('.estrela__toque'),x=+c.getAttribute('cx')+2.3,y=+c.getAttribute('cy')-2.3;
+ g.append(el('path','lampejo',{d:`M${x} ${y-2.2}Q${x+.25} ${y-.25} ${x+2.2} ${y}Q${x+.25} ${y+.25} ${x} ${y+2.2}Q${x-.25} ${y+.25} ${x-2.2} ${y}Q${x-.25} ${y-.25} ${x} ${y-2.2}Z`}))}
+function enfeitar(svg){
+ const primeira=svg.firstChild;
+ for(let i=0;i<22;i++){const p=el('circle','poeira',{cx:(sorte(i,11)*100).toFixed(1),cy:(sorte(i,12)*60).toFixed(1),r:(.2+sorte(i,13)*.3).toFixed(2)});tempo(p,i,14);svg.insertBefore(p,primeira)}
+ let n=0;svg.querySelectorAll('.ceu-linha--ligada').forEach(l=>{const v=k=>+l.getAttribute(k),p=el('circle','corre',{cx:v('x1'),cy:v('y1'),r:.75});
+  p.style.setProperty('--dx',v('x2')-v('x1')+'px');p.style.setProperty('--dy',v('y2')-v('y1')+'px');p.style.setProperty('--a',(n++*1.6-7).toFixed(1)+'s');l.after(p)});
+ svg.querySelectorAll('.estrela').forEach(brilho)}
+function tela(){
+ $('corpo').innerHTML=D.topo+'<main id="conteudo">'+D.telas[E.bim]+'</main>'+D.barra;
+ enfeitar($('corpo').querySelector('.constelacao__svg'))}
+$('corpo').addEventListener('click',e=>{
+ if(e.target.closest('a'))e.preventDefault();
+ const b=e.target.closest('[data-bim]');if(b){E.bim=+b.dataset.bim;return tela()}
+ const g=e.target.closest('[data-estrela]');if(!g)return;
+ const ja=g.classList.contains('estrela--escolhida'),c=$('corpo').querySelector('.constelacao__cartao');
+ $('corpo').querySelectorAll('.estrela--escolhida').forEach(x=>x.classList.remove('estrela--escolhida'));c.innerHTML='';
+ if(!ja){g.classList.add('estrela--escolhida');c.innerHTML=D.cartoes[g.dataset.estrela]}});
+$('corpo').addEventListener('submit',e=>e.preventDefault());
+const ponta=(x,y,r)=>Array.from({length:10},(_,i)=>{const a=-Math.PI/2+i*Math.PI/5,q=i%2?r*.45:r;return (x+q*Math.cos(a)).toFixed(2)+','+(y+q*Math.sin(a)).toFixed(2)}).join(' ');
+const EST=[['apagada','Fechada','Quase parada: só o brilho sobe e desce, bem fraco.',1.8],['contorno','Aberta, sem prática','O contorno clareia e escurece devagar.',2.8],['brilhando','Em prática ou reforço','A mais agitada, para chamar o aluno.',2.8],['acesa','Dominada','Respira com o halo; em B e C, solta o brilho.',2.8],['ouro','Medalha de ouro','Igual à dominada, com brilho dourado.',2.8]];
+$('tira').innerHTML=EST.map(([c,n,t,r])=>`<div><svg viewBox="0 0 16 14" aria-hidden="true"><g class="estrela estrela--${c}"><circle class="estrela__toque" cx="8" cy="7" r="5.5"/>${/acesa|ouro/.test(c)?'<circle class="estrela__halo" cx="8" cy="7" r="4.6"/>':''}${c==='ouro'?'<circle class="estrela__anel" cx="8" cy="7" r="4.2"/>':''}<polygon class="estrela__corpo" points="${ponta(8,7,r)}"/></g></svg><b>${n}</b><span>${t}</span></div>`).join('');
+$('tira').querySelectorAll('.estrela').forEach(brilho);
+function aplicar(){
+ const cl=OPS.find(o=>o[0]===E.op)[3]+(E.mov==='nao'?' parado':'');
+ $('fone').className='fone '+cl;$('tira').className='tira '+cl;
+ E.ceu==='dia'?$('fone').dataset.ceu='dia':delete $('fone').dataset.ceu;
+ E.ceu==='aurora'?$('fone').dataset.temaCeu='aurora':delete $('fone').dataset.temaCeu;
+ document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',E[b.dataset.g]===b.dataset.v))}
+$('ops').innerHTML=OPS.map(([v,n,t])=>`<button class="op" type="button" data-g="op" data-v="${v}"><b>${n}</b><span>${t}</span></button>`).join('');
+for(const [id,g,l] of [['ceus','ceu',CEUS],['movs','mov',MOVS]])$(id).innerHTML=l.map(([v,n])=>`<button type="button" data-g="${g}" data-v="${v}">${n}</button>`).join('');
+document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{E[b.dataset.g]=b.dataset.v;aplicar()}));
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)E.mov='nao';
+tela();aplicar();
+}
+</script></body></html>
