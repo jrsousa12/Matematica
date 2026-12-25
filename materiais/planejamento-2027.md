@@ -17,7 +17,7 @@ Rascunho para o professor validar. Nada aqui foi implementado. Depois de aprovad
 | Simulados | Não há | **Mini-simulado semanal**, **bimestral**, **SAEB completo** e **montado pelo professor no painel** |
 | Diagnóstica | Só papel (Pré e Pós) | **Papel** (pesquisa Pré e Pós) **e no app** (1º acesso, orienta o reforço) |
 | Motivação | XP, nível, streak, freeze | Mantém e soma **medalhas por habilidade**, **mapa do ano** e **desafios OBMEP** opcionais |
-| Dados | Exportação JSON, schema 1.0 | **Continua JSON, sem servidor**; schema 2.0 grava também **a letra escolhida** (item que já estava planejado) |
+| Dados | Exportação JSON, schema 1.0 | **Continua JSON, sem servidor** (25/12/2026: o professor decidiu usar o Firebase; muda quando o plano for validado); schema 2.0 grava também **a letra escolhida** (item que já estava planejado) |
 | Conteúdo atual | 10 lições e 150 questões | **Reaproveitado:** cada questão é encaixada na habilidade que cobre |
 
 ## 2. Como cada decisão funciona sem servidor
@@ -218,6 +218,8 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 **Visual Caderno de campo excluído (25/12):** app 2.31.0 (`teste`), por ordem do professor.
 
 **Relatório cifrado (F12.5) excluído dos planos (25/12):** por ordem do professor; não propor de novo.
+
+**Correções e ideias do professor (25/12):** app 2.31.1 (`teste`) com a compra dupla e a Início vazia corrigidas; verdadeiro ou falso e botões Voltar esperam a escolha na prévia. Fila das 12 ideias: `HANDOFF.md`, "Ideias do professor".
 
 **Falta, na ordem:**
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).

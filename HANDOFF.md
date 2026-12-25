@@ -10,14 +10,14 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (24/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.31.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) e a 2.31.0 (Caderno de campo excluído, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
+| App do aluno | **`teste` em 2.31.1 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) e a 2.31.1 (correções, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
 | Proporção de dificuldade | As 5 habilidades com fáceis de menos ganharam 50 questões fáceis em 24/12; o conferidor não acusa mais nenhuma. |
 | Guardadas fora do banco | 6 recusadas pelo conferidor (9N1.8 #17 e #19; 9N1.9 #10, #12, #25 e #27), 15 com texto saindo da figura, 3 de 9G2.1 com rótulos sobrepostos e 75 verdadeiras a mais (`materiais/lotes/sobras-*-pacote-2026-12-20.json`). (O 1º bimestre já fechou com o lote L3.) |
 | Repaginação (`materiais/plano-repaginacao.md`) | **P1 a P7 feitas (19 a 20/12/2026):** letras e céus, barra de 5 botões e abas, Início em trilha, mascotes (astronauta e tatu-bola), missões e baú, desafio do bimestre e par, Mapa com um bimestre por vez, acabamento da Questão e sons. **Refinamento visual (24/12) feito:** selos, desenhos SVG próprios, astronauta nas telas, cartas, figurinhas e 8 acessórios. **Tudo no `main`.** Falas: revisadas pelo professor e no `main` (app 2.26.5). |
-| Funcionalidades dos outros projetos | Etapas **1, 2, 3, 4, 5, 7, 8, 9 e 11 concluídas**. Parciais: 6 (app pronto; faltam questões dos tipos novos, 21 de 3.240), 10 (faltam F10.2 e F10.4, Opus), 12 (falta F12.1, Opus; F12.5, relatório cifrado, ❌ excluído pelo professor em 25/12). Etapa 13 é ideia futura. Guardados: F4.3, F7.4, F7.9. |
+| Funcionalidades dos outros projetos | Etapas **1, 2, 3, 4, 5, 7, 8, 9 e 11 concluídas**. Parciais: 6 (app pronto; faltam questões dos tipos novos, 21 de 3.240), 10 (faltam F10.2 e F10.4, Opus), 12 (falta F12.1, Opus; F12.5, relatório cifrado, ❌ excluído pelo professor em 25/12). Etapa 13 é ideia futura, menos a F13.2 (Firebase), decidida em 25/12. Guardados: F4.3, F7.4, F7.9. |
 | Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco, lições e revisão feitos**; falta o material da primeira avaliação. Fevereiro: diagnóstica e calendário. |
 | Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Nenhuma habilidade está abaixo de 50: pedido novo só se o professor quiser. |
 
@@ -52,7 +52,28 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Feito (app 2.31.0 e painel 1.18.1, 25/12/2026, no `teste`): visual Caderno de campo excluído**, por ordem do professor. Restam a Constelação e o Arquipélago (só no app de teste). O caderno de erros continua. Detalhes: `REFERENCIA.md`, "Caderno de campo excluído".
 
+**IDEIAS DO PROFESSOR (25/12/2026), registradas a pedido dele; uma por vez, com prévia aprovada antes do código:**
+
+| Ordem | Ideia | Situação |
+| :---: | :--- | :--- |
+| 1 | Correção: compra na Loja e tela preta | ✅ app 2.31.1 (`teste`): dois toques rápidos em "Comprar" compravam 2 vezes; a Início aparecia vazia por um instante, só com o céu. O professor diz que a tela preta parece resolvida; a causa dela não foi comprovada |
+| 2 | Correção: tela de verdadeiro ou falso | ⏳ prévia feita, **esperando o professor escolher A ou B**: https://claude.ai/artifact/2rC8Hueyzb3yUvHGRL2Hdz (`materiais/pranchas-correcoes/`) |
+| 3 | Correção: destaque nos botões "Voltar" e seta no topo da Loja, da habilidade e do Plano da véspera | ⏳ na mesma prévia, **esperando a escolha** |
+| 4 | Bolinha de notificação no Simulado até o aluno concluir (mini da semana; o de código só depois de digitado) | A fazer |
+| 5 | Troféu que surge pequeno, gira e cresce, para com brilho e cintilações e vai para o seu lugar | A fazer |
+| 6 | Estrelas do Mapa cintilando com movimento leve (hoje só pulsam a de agora e as que brilham) | A fazer |
+| 7 | Confete mais lento e fluido (hoje 28 peças em 1,8 s, `js/ui/festa.js`) | A fazer |
+| 8 | Animação de atualização enquanto o app carrega | A fazer |
+| 9 | Resultado com rolagem automática, valores aparecendo junto e vibração em cada parte | A fazer |
+| 10 | Apresentação dos jogos (as miniaturas já entraram na 2.29.0; falta a organização da tela) | A fazer |
+| 11 | Curiosidade do dia como notificação flutuante dentro do app (hoje é um story) | A fazer |
+| 12 | Equipes: montadas pelo professor no painel, ou pelos alunos com convite pelo app ou WhatsApp | A fazer por último; depende do Firebase (plano do Opus antes) |
+
+Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simulados (Praticar > Simulado). **Excluída pelo professor:** lápis que desenha o certo ou o errado (era do visual Caderno); não propor de novo.
+**Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. Nada programado ainda: antes, plano validado (região, login dos alunos, LGPD e termo, regras de acesso, modo avião). Ver `REFERENCIA.md`, "Firebase".
+
 **LISTA DO PROFESSOR (o que depende só dele):**
+00. **Prévia das correções** (https://claude.ai/artifact/2rC8Hueyzb3yUvHGRL2Hdz): verdadeiro ou falso A ou B, Voltar A ou B, seta no topo sim ou não.
 0. **Figurinhas e cartas V4 (app 2.28.0):** testar no app de teste e dizer se passa ao principal.
 0b. **Miniaturas dos jogos e laboratórios (app 2.29.0, no `teste`):** olhar no celular e dizer se passa ao principal.
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.

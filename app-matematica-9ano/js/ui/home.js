@@ -92,10 +92,11 @@ export async function render(container, params, { navegar }) {
   const balao = trilha.agora ? botaoAgora(r) : null;
   const par = (await situacaoPar().catch(() => ({ ativo: null }))).ativo;
   const mascote = trilha.agora ? await montarMascote(r, dia, par) : null;
+  const ferias = htmlFerias(await situacaoFerias());
+  // Daqui até o conteúdo entrar não pode haver espera: a tela ficaria só com o céu, vazia, em celular lento.
   container.innerHTML = `${htmlEstrelasFundo()}<div class="pilha inicio-trilha"><div data-stories></div></div>`;
   const raiz = container.querySelector('.inicio-trilha');
   const stories = ligarStories(raiz, r, ctx, navegar);
-  const ferias = htmlFerias(await situacaoFerias());
   raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${ferias}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao, mascote)}`;
 
   // Os toques são ligados antes de qualquer espera: com o conteúdo grande, buscar as missões leva uns instantes

@@ -89,7 +89,8 @@ export async function render(container, params, ctxRota) {
       <p>Custa <strong>${precoHoje(item, dia)} moedas</strong>. Você fica com ${ctx.moedas - precoHoje(item, dia)}.</p>
       <button class="botao" data-sim>Comprar</button><button class="botao botao--fantasma" data-nao>Agora não</button>`);
     el.querySelector('[data-nao]').addEventListener('click', fechar);
-    el.querySelector('[data-sim]').addEventListener('click', async () => {
+    el.querySelector('[data-sim]').addEventListener('click', async (e) => {
+      e.currentTarget.disabled = true; // dois toques rápidos não compram duas vezes
       try {
         await comprarItem(item);
         toast(item.tipo === 'tema' ? `${item.nome} no seu céu!` : item.tipo === 'avatar' ? `${item.nome} é o seu símbolo!` : `${item.nome} guardada.`);
