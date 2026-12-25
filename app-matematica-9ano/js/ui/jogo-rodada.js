@@ -89,7 +89,7 @@ export function jogarRodada(container, { jogo, titulo, sortear, desenharItem }) 
     const fim = await gravarPartida({ jogo, pontos: pontosDaRodada(r), total: r.itens.length });
     container.innerHTML = telaFim(r, titulo, fim);
     tocarSe(SESSAO_JOGO, fim.recorde ? 'nivel' : 'moedas');
-    if (fim.recorde) confete(container);
+    if (fim.recorde) confete();
     ligarSaida(container);
     container.querySelector('#jogo-de-novo').addEventListener('click', () => jogarRodada(container, { jogo, titulo, sortear, desenharItem }));
   };

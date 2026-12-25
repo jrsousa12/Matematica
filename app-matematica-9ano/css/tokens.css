@@ -26,6 +26,10 @@
   --cor-certo-vivo: #12935f;
   --cor-errado-vivo: #d93a4e;
   --cor-sobre-certo: #ffffff;
+  /* Confete (js/ui/festa.js): 6 cores vivas, cada uma com a sua sombra */
+  --confete-1: #5ef0ff; --confete-1-sombra: #1fb6d6; --confete-2: #4ade80; --confete-2-sombra: #1f9d55;
+  --confete-3: #ffd23f; --confete-3-sombra: #e09b00; --confete-4: #ff6b6b; --confete-4-sombra: #d63a48;
+  --confete-5: #ff8ad8; --confete-5-sombra: #d4499f; --confete-6: #b49bff; --confete-6-sombra: #7d5fe0;
   --peso-titulo: 800;
   /* Baú das missões (P5d): madeira, metal e luz, iguais em todo visual e tema (a tela do baú é sempre um céu à noite) */
   --bau-madeira: #b8642a; --bau-madeira-clara: #d07a38; --bau-madeira-escura: #7a3b12;

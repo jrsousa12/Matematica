@@ -34,11 +34,18 @@ ok(!/Aluno Festa/.test(copiado), 'o texto não leva o nome do aluno');
 // F7.1: confete no nível novo / habilidade dominada (cartão com data-festa) e nunca com animações desligadas
 const festa = async () => {
   await page.evaluate(() => { const c = document.querySelector('.tela-ceu'); c.insertAdjacentHTML('beforeend', '<section class="card recompensa" data-festa id="teste-festa"></section>'); });
-  await page.evaluate(async () => { const m = await import('/js/ui/festa.js'); m.confete(document.body); });
+  await page.evaluate(async () => { const m = await import('/js/ui/festa.js'); m.confete(); });
   return page.locator('.confete').count();
 };
 ok(await festa() === 1, 'com animações ligadas, o confete aparece');
-await page.waitForTimeout(2400);
+const pecas = await page.evaluate(() => {
+  const lista = [...document.querySelectorAll('.confete span')];
+  const cores = new Set(lista.map((p) => getComputedStyle(p.querySelector('path')).stroke + getComputedStyle(p.querySelector('path')).fill));
+  return { total: lista.length, animadas: lista.filter((p) => p.getAnimations().length === 1).length, cores: cores.size };
+});
+ok(pecas.total === 130 && pecas.animadas === 130, `130 peças desenhadas e em movimento (${pecas.total}, ${pecas.animadas})`);
+ok(pecas.cores >= 6, `as peças têm várias cores (${pecas.cores})`);
+await page.waitForSelector('.confete', { state: 'detached', timeout: 9000 });
 ok(await page.locator('.confete').count() === 0, 'o confete some sozinho');
 await page.evaluate(() => { document.documentElement.dataset.animacoes = 'off'; });
 ok(await festa() === 0, 'com animações desligadas, não há confete');

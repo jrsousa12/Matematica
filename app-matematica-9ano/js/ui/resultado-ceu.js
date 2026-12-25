@@ -48,7 +48,7 @@ export function revelarRecompensas(container, tipoSessao) {
   const mostrar = (el, animar) => {
     el.classList.remove('recompensa--espera');
     if (el.dataset.som) tocarSe({ tipo: tipoSessao }, el.dataset.som);
-    if (el.hasAttribute('data-festa')) confete(el); // F7.1: só nos momentos grandes
+    if (el.hasAttribute('data-festa')) confete(); // F7.1: só nos momentos grandes
     const xp = el.querySelector('.indicador--xp');
     if (animar) el.querySelectorAll('.indicador--xp strong, .indicador--moeda strong').forEach(contar);
     if (animar && xp) xp.classList.add('indicador--brilha');

@@ -81,7 +81,7 @@ export async function telaBau(p) {
         botao.setAttribute('aria-hidden', 'true');
         botao.tabIndex = -1;
         tocarSe(null, 'bau');
-        confete(tela);
+        confete();
         tela.querySelector('.bau-premio .botao').focus();
       }, 450);
     };

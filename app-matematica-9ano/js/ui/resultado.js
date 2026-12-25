@@ -72,7 +72,7 @@ async function recompensas(container, r) {
       await festa;
       if (!location.hash.startsWith('#/resultado') || !container.contains(cartao)) return; // o aluno saiu no meio: os baús esperam
       cartao.classList.add('trofeu-pousou');
-      confete(cartao);
+      confete();
     }
   }
   mostrarBausPendentes(); // P5d: baú pequeno da missão da trilha e grande das 3 missões, por cima do Resultado

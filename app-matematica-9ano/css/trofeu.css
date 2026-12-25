@@ -16,7 +16,7 @@
   background: repeating-conic-gradient(from 0deg at 50% 80px, var(--trofeu-raio) 0 9deg, transparent 9deg 30deg);
   -webkit-mask: radial-gradient(circle at 50% 80px, #000 20px, transparent 170px); mask: radial-gradient(circle at 50% 80px, #000 20px, transparent 170px);
 }
-.trofeu-gala > :not(.confete) { position: relative; margin-block: 0; }
+.trofeu-gala > * { position: relative; margin-block: 0; }
 .trofeu-gala h2 { font-size: 1.6rem; line-height: 1.15; color: var(--bau-metal); }
 .trofeu-gala strong { color: var(--bau-texto); }
 .trofeu-gala p { text-wrap: balance; color: var(--bau-texto-suave); }

@@ -51,7 +51,7 @@ await fase('voa');
 await festa.waitFor({ state: 'detached', timeout: 5000 });
 ok(await visivel(), 'no pouso, o troféu parado aparece no cartão');
 ok(await page.$eval('.trofeu-img--grande', (e) => { const i = e.getBoundingClientRect(), c = e.closest('.card').getBoundingClientRect(); return Math.abs(i.left + i.right - c.left - c.right) < 4; }), 'troféu no meio do cartão');
-ok(await page.locator('.trofeu-pousou .confete').count() === 1, 'o cartão pulsa e solta confete');
+ok(await page.locator('body > .confete').count() === 1 && await page.locator('.trofeu-pousou').count() === 1, 'o cartão pulsa e solta confete');
 ok(await page.$eval('.trofeu-pousou', (e) => { const r = e.getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }), 'o cartão está à vista');
 await page.waitForFunction(() => !document.querySelector('.recompensa--espera'), null, { timeout: 5000 });
 ok(true, 'depois do troféu, as outras recompensas aparecem');

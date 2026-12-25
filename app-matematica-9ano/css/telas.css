@@ -131,10 +131,9 @@
 .relogio .barra-progresso { flex: 1; }
 
 /* Festa (F7.1) e acertos seguidos (F7.2) */
-.confete { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 20; }
-.confete span { position: absolute; top: -12px; left: var(--x); width: 8px; height: 14px; border-radius: 2px;
-  animation: confete-cai 1.8s ease-in var(--atraso) forwards; }
-@keyframes confete-cai { to { transform: translateY(105vh) rotate(var(--giro)); opacity: 0.9; } }
+.confete { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 200; }
+.confete span { position: absolute; top: 0; left: 0; line-height: 0; }
+.confete svg { overflow: visible; }
 .seguidos { font-weight: 700; color: var(--cor-alerta); margin-right: var(--esp-2); }
 /* Fonte da questão (F10.9) */
 .fonte summary { cursor: pointer; }
