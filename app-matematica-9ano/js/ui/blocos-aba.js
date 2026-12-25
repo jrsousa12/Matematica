@@ -21,10 +21,10 @@ export const ICONES_BLOCO = {
 };
 
 // { href, icone, cor ('amarelo'|'roxo'|'ciano'|'verde'|'laranja'|'coral'), titulo, texto, classe, id }
-export function bloco({ href, icone, cor = 'ciano', titulo, texto = '', classe = '', id = '' }) {
+export function bloco({ href, icone, cor = 'ciano', titulo, texto = '', classe = '', id = '', extra = '' }) {
   return `<a class="card bloco-aba ${classe}" href="${href}"${id ? ` id="${id}"` : ''}>
     <span class="bloco-aba__icone" style="--bloco-cor: var(--ic-${cor})">${ICONES_BLOCO[icone]}</span>
-    <span class="bloco-aba__texto"><span class="bloco-aba__titulo">${esc(titulo)}</span>${texto ? `<span class="pequeno suave">${esc(texto)}</span>` : ''}</span>
+    <span class="bloco-aba__texto"><span class="bloco-aba__titulo">${esc(titulo)}</span>${texto ? `<span class="pequeno suave">${esc(texto)}</span>` : ''}</span>${extra}
   </a>`;
 }
 

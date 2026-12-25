@@ -219,7 +219,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **Relatório cifrado (F12.5) excluído dos planos (25/12):** por ordem do professor; não propor de novo.
 
-**Correções e ideias do professor (25/12):** app 2.31.1 (`teste`) com a compra dupla e a Início vazia corrigidas; verdadeiro ou falso e botões Voltar feitos no 2.32.0 (opções A aprovadas, 25/12). Fila das 12 ideias: `HANDOFF.md`, "Ideias do professor".
+**Correções e ideias do professor (25/12):** app 2.31.1 (`teste`) com a compra dupla e a Início vazia corrigidas; verdadeiro ou falso e botões Voltar feitos no 2.32.0 (opções A aprovadas, 25/12); bolinha do Simulado no 2.33.0. Fila das 12 ideias: `HANDOFF.md`, "Ideias do professor".
 
 **Falta, na ordem:**
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).

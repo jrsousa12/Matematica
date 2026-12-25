@@ -64,6 +64,10 @@ ok((await texto()).includes('5 questões') && (await texto()).includes('4 ou mai
 ok(!(await texto()).includes('Vale até'), 'sem data de prova no calendário, sem prazo na tela');
 ok((await page.locator('.desafio-par svg').count()) === 1, 'abertura mostra o desenho do par');
 await foto('1-abertura');
+await A.abrir('#/praticar'); // código digitado e não começado: a bolinha lembra
+await page.locator('.barra-inferior .bolinha-aviso').waitFor({ timeout: 5000 }).catch(() => {});
+ok((await page.locator('#bloco-simulado .bolinha-aviso').count()) === 1, 'desafio digitado e não começado: bolinha acesa');
+await irPara(`#/desafio/${COD}`);
 await page.click('#comecar-desafio'); await page.waitForTimeout(700);
 
 // ---- Questão: modo prova, selo, sem correção; sair no meio e continuar
@@ -117,6 +121,8 @@ await irPara(`#/desafio/${COD}`);
 ok((await page.locator('[data-estado=venceu]').count()) === 1 && (await texto()).includes('5 de 5'), 'código de novo: mostra a vitória');
 await A.abrir('#/praticar/simulado');
 ok((await page.locator('.desafio-cartao').count()) === 0, 'desafio vencido sai de Praticar');
+await A.abrir('#/praticar'); await page.waitForSelector('#t-praticar'); await page.waitForTimeout(500);
+ok((await page.locator('.bolinha-aviso').count()) === 0, 'desafio vencido: bolinha apagada');
 
 // ---- P6e: o par na Início e no Perfil enquanto está ativo
 await A.abrir('#/home'); await page.waitForTimeout(500);

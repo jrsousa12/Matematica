@@ -155,3 +155,30 @@
 .topo-voltar[hidden] { display: none; }
 .topo-voltar svg { width: 26px; height: 26px; }
 .topo-voltar:not([hidden]) + .app-topo__titulo { margin-right: auto; }
+
+/* ---------- Bolinha "simulado a fazer" (js/ui/aviso-simulado.js): na aba Praticar e no cartão Simulado ---------- */
+.barra-inferior a, .bloco-aba { position: relative; }
+.bolinha-aviso {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  border: 2px solid var(--cor-aviso-borda);
+  background: var(--cor-aviso);
+  box-shadow: 0 0 6px 2px var(--cor-aviso);
+  animation: bolinha-brilha 1.4s ease-in-out infinite;
+  pointer-events: none;
+}
+.bolinha-aviso::after { /* onda: só aparece com o movimento ligado */
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid var(--cor-aviso);
+  opacity: 0;
+  animation: bolinha-onda 1.4s ease-out infinite;
+}
+.barra-inferior .bolinha-aviso { top: 2px; left: calc(50% + 8px); }
+.bloco-aba .bolinha-aviso { top: -4px; right: -4px; width: 19px; height: 19px; }
+@keyframes bolinha-brilha { 50% { transform: scale(1.18); box-shadow: 0 0 14px 5px var(--cor-aviso); } }
+@keyframes bolinha-onda { from { transform: scale(0.8); opacity: 0.9; } to { transform: scale(2); opacity: 0; } }

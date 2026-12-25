@@ -1,7 +1,7 @@
 // Desafio do bimestre (P6d, prévia aprovada em materiais/pranchas-p6/): tela de abertura de cada tentativa
 // (#/desafio/D-XXXX-XXXX) e cartão dourado de Praticar > Simulado. Regras em motor/sessao-desafio.js.
 
-import { situacaoDesafio, iniciarTentativa, desafiosAbertos } from '../motor/sessao-desafio.js';
+import { situacaoDesafio, iniciarTentativa, desafiosAbertos, guardarDesafio } from '../motor/sessao-desafio.js';
 import { carregarPose, htmlMascote } from './mascote.js';
 import { esc, toast, NOME_BIMESTRE } from './comum.js';
 
@@ -76,6 +76,8 @@ export async function render(container, params, { navegar }) {
     container.innerHTML = `<div class="pilha tela-ceu centro"><h1>Código não reconhecido</h1><p class="suave">${s.erro}</p>${voltar}</div>`;
     return;
   }
+  // Código digitado já fica guardado: a bolinha do Simulado lembra o aluno mesmo sem ele começar.
+  if (s.estado === 'pode' || s.estado === 'ocupado') await guardarDesafio(s.codigo);
   const pose = s.estado === 'pode' || s.estado === 'venceu' ? 'par' : 'pensando';
   const desenho = htmlMascote(await carregarPose(pose), 'mascote--respira');
   container.innerHTML = `<div class="pilha tela-ceu centro desafio-tela" data-estado="${s.estado}">

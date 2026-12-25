@@ -36,6 +36,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 ## Decisões tomadas (não estão explícitas na especificação)
 
+- **Bolinha do Simulado (25/12/2026, app 2.33.0):** decisão do professor: vermelha; mini-simulado antes da missão do dia fica **apagada**. Regra pura em `js/motor/aviso-simulado.js`, tela em `js/ui/aviso-simulado.js`, cores `--cor-aviso*`. Acende com simulado ou desafio em andamento, mini liberado ou desafio digitado que ainda dá para tentar; com outra sessão aberta fica apagada.
+
 - **Pausas da sequência (23/12/2026, app 2.17.0):** `calendario.json` aceita `pausas: [{ de, ate, nome }]` (AAAA-MM-DD; sem `ate` = um dia). Nesses dias a sequência não conta, não gasta freeze nem proteção e não zera; missão feita na pausa soma normalmente. **Missão de férias (2.18.0):** sessão `ferias`, só dentro de uma pausa, uma por dia, 8 questões (erradas primeiro), XP em dobro por resposta e no bônus, sem moedas extras e sem sequência. **Nota de participação (painel 1.16.0):** missões no período ÷ meta × valor, com teto no valor; o período é digitado (o app não sabe as datas do bimestre).
 
 - **Pedido combinado (21/12/2026):** uma só resposta do Gemini para várias habilidades. `ferramentas/ia/combinado.mjs` (plano `PLANO_COMBINADO`, texto único, separação por habilidade pelo prefixo do código), `gerar-pedido-combinado.mjs` e `dividir-resposta-combinada.mjs`. Cota de apoio visual para o pedido: `montarCodigos({ todasComImagem: true })`. Conta do plano: para chegar a 50% de figura depois de acrescentar as questões novas, todas com imagem, é preciso `k ≥ n − 2v` (não só a falta de hoje). Por isso são 68 questões, não 44.
@@ -269,6 +271,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
 - **25/12, app 2.32.0 (`teste`):** verdadeiro ou falso em dois blocos, botões "Voltar" com contorno e seta, seta no topo da Loja, da habilidade e do Plano da véspera.
+- **25/12, app 2.33.0 (`teste`):** bolinha vermelha na aba Praticar e no cartão Simulado enquanto há simulado a fazer; o desafio passa a ser guardado assim que o código é digitado.
 - **25/12, app 2.31.1 (`teste`):** compra dupla na Loja e Início vazia por um instante corrigidas; 12 ideias do professor no `HANDOFF.md`; prévia de verdadeiro ou falso e Voltar.
 - **25/12, só planos (sem versão nova):** relatório cifrado (F12.5) excluído, por ordem do professor.
 - **25/12, app 2.29.0 (`teste`):** 18 miniaturas nos cartões de jogos e laboratórios, 2 cartões por linha no celular e subtítulo novo do Simulador de sorte.

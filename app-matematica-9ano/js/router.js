@@ -35,6 +35,7 @@ import { obterPerfil, obterProgresso } from './db/progress-repo.js';
 import { ICONES } from './ui/icones.js';
 import { formatarNumero } from './ui/comum.js';
 import { mostrarVoltar } from './ui/topo-voltar.js';
+import { marcarAbaDoSimulado } from './ui/aviso-simulado.js';
 
 const ROTAS = {
   onboarding: { modulo: onboarding, titulo: 'Bem-vindo', barra: false },
@@ -128,6 +129,7 @@ export async function renderizar() {
     pronta = true;
     if (execucao !== renderizando) return;
     window.scrollTo(0, 0);
+    if (rota.barra && temPerfil) marcarAbaDoSimulado().catch((e) => console.error(e));
     // Tela que termina de carregar depois de um toque não tira o foco de onde o aluno já está (ex.: um story aberto).
     const foco = document.activeElement;
     if (!container.contains(foco) && !foco?.closest('[role="dialog"]')) container.focus({ preventScroll: true });

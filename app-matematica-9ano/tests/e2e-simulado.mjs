@@ -33,7 +33,18 @@ async function responderProva(P, acertar) {
   return acertos;
 }
 
+// Bolinha "simulado a fazer" na aba Praticar e no cartão Simulado (espera: ela é posta depois de a tela abrir)
+const bolinha = async (quer, quando) => {
+  await A.abrir('#/praticar');
+  await page.waitForSelector('#t-praticar');
+  if (quer) await page.locator('.barra-inferior .bolinha-aviso').waitFor({ timeout: 5000 }).catch(() => {});
+  else await page.waitForTimeout(500);
+  const n = [await page.locator('.barra-inferior .bolinha-aviso').count(), await page.locator('#bloco-simulado .bolinha-aviso').count()];
+  ok(n.join() === (quer ? '1,1' : '0,0'), `bolinha ${quer ? 'acesa' : 'apagada'} ${quando} (${n})`);
+};
+
 // ---- Mini-simulado: só depois da missão do dia
+await bolinha(false, 'antes da missão do dia');
 ok((await page.locator('[data-story=mini]').count()) === 0 && !(await texto()).includes('Mini-simulado da semana'), 'Início: sem cartão do mini antes da missão');
 await A.abrir('#/praticar/simulado');
 ok((await texto()).includes('Fica disponível depois da missão de hoje'), 'Praticar: o mini aparece, mas só depois da missão');
@@ -41,6 +52,9 @@ ok((await page.locator('[data-story=mini]').count()) === 0, 'sem story do mini a
 await A.abrir('#/home');
 await page.click('[data-acao=missao]'); await page.waitForSelector('#comecar'); await page.click('#comecar'); await page.waitForTimeout(300);
 await A.responderSessao();
+await bolinha(true, 'com o mini liberado');
+await A.abrir('#/praticar/simulado');
+await bolinha(true, 'depois de o aluno só olhar o Simulado');
 await A.abrir('#/home');
 const xpAntes = (await A.ler('progresso', 'aluno')).xp_total;
 const streakAntes = (await A.ler('progresso', 'aluno')).streak_atual;
@@ -81,6 +95,7 @@ await page.waitForTimeout(400);
 ok((await page.locator('#titulo-pagina').innerText()) === 'Simulado', 'código certo (minúsculo, com espaços) abre o simulado');
 for (let i = 0; i < 50 && !(await A.ler('config', 'sessao_atual'))?.value?.plano; i += 1) await page.waitForTimeout(200);   // a prova é gravada logo depois de a tela abrir
 const plano = (await A.ler('config', 'sessao_atual')).value.plano.map((i) => i.questao_id);
+await bolinha(true, 'com o simulado de código em andamento');
 await A.abrir('#/home');
 await page.getByText(/simulado em andamento/i).first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo
 ok((await texto()).toLowerCase().includes('simulado em andamento'), 'simulado começado aparece para continuar');
@@ -90,6 +105,8 @@ ok((await texto()).toLowerCase().includes('simulado concluído') && (await texto
 ok((await texto()).includes('Você acertou todas'), 'sem erradas, parabeniza');
 const sim = (await A.ler('sessoes')).find((s) => s.tipo === 'simulado_codigo');
 ok(sim && sim.codigo === CODIGO && sim.total === 5, 'sessão simulado_codigo gravada com o código');
+
+await bolinha(false, 'depois de concluir o mini e o simulado de código');
 
 // Mesma prova em outro celular
 const B = await novaPessoa(browser, '2027-02-22');
