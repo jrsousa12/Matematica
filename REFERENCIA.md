@@ -263,6 +263,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **25/12, app 2.28.0 (`teste`):** acabamentos Vitral V4.1 e Metálico V4.2 do professor, com movimento só no item aberto.
 - **25/12, app 2.27.0 (`teste`):** figurinhas e cartas V4 com 3 acabamentos, escolha do aluno, 9 desenhos corrigidos e 4 cartas novas (19 ao todo).
 - **24/12, app 2.26.6 (`teste`):** aprovadas 14 figuras de álgebra, 50 questões fáceis com figura e 22 figuras em lições do 2º bimestre.
 - **24/12, app 2.26.5: passagem ao `main`** (antes 2.26.3), com as falas revisadas e as figurinhas novas.
@@ -423,7 +424,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 ### Acabamentos das figurinhas e cartas, V4 (25/12/2026)
 
-Um desenho por item e 3 acabamentos que só trocam as cores (`js/ui/colecao/`); números desenhados como traço (`tracos.js`), sem `<text>`. Figurinha pela medalha (bronze, prata, ouro), e não por taxa de acerto: com a regra antiga quase só sairia o Vitral. Carta por 1×, 1,5× e 2× a meta (3× pediria 3.000 acertos na última). O nível é calculado na hora, porque nunca cai; só a escolha do aluno precisa ser guardada. Não criar SVG por acabamento. A escolha fica na config `acabamentos` (`js/db/acabamentos-repo.js`) e no campo `acabamentos` da exportação. Na tela, cada desenho é um `<img>` com o SVG no endereço, para os ids não se misturarem. Mudar um desenho: editar `js/ui/colecao/` direto (os `gerar.py` e `desenhos/` de `materiais/figurinhas` e `cartas-desenhos` são só histórico). Habilidade ou carta nova sem desenho falha no `motor-acabamentos.test.mjs`.
+Um desenho por item e 3 acabamentos que só trocam as cores (`js/ui/colecao/`); números desenhados como traço (`tracos.js`), sem `<text>`. Figurinha pela medalha (bronze, prata, ouro), e não por taxa de acerto: com a regra antiga quase só sairia o Vitral. Carta por 1×, 1,5× e 2× a meta (3× pediria 3.000 acertos na última). O nível é calculado na hora, porque nunca cai; só a escolha do aluno precisa ser guardada. Movimento (V4.1 e V4.2): decisão do professor, coleção parada e só o item aberto se mexe; por isso o detalhe é um `<svg>` na página (`comoDesenhoVivo`) e a grade é `<img>`, sem a faixa de luz. Dois ajustes nos motores dele: a luz do aro corre por dentro do ouro e a faixa começa invisível. Não criar SVG por acabamento. A escolha fica na config `acabamentos` (`js/db/acabamentos-repo.js`) e no campo `acabamentos` da exportação. Na tela, cada desenho é um `<img>` com o SVG no endereço, para os ids não se misturarem. Mudar um desenho: editar `js/ui/colecao/` direto (os `gerar.py` e `desenhos/` de `materiais/figurinhas` e `cartas-desenhos` são só histórico). Habilidade ou carta nova sem desenho falha no `motor-acabamentos.test.mjs`.
 
 ### Desenhos do refinamento (24/12/2026, app 2.25.0)
 - **Poses do astronauta** (`icons/mascotes/`, cópias de `materiais/mascotes-v20/poses-25-astronauta/`): apontando 08, dica 10, duvida 14, caminhando 16, pulando 17, relogio 20, surpreso 23, vitoria 24. Pose nova entra em `POSES` (`js/motor/falas.js`) e no `sw.js`.

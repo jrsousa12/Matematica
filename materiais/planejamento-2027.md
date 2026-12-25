@@ -209,7 +209,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **Feito, da ordem de 23/12:** item 1 (contas conferidas), item 2 (lições das 59 habilidades), item 3 (fichas do 1º bimestre revisadas e corrigidas) e item 6 (passagem ao `main`, app 2.26.3 e painel 1.18.0). Refinamento visual completo: figuras nas lições do 1º bimestre, astronauta nas telas, acessórios, selos, álbum e cartas.
 
-**Figurinhas e cartas V4 (25/12):** feitas no app 2.27.0 (`teste`), com 4 cartas novas.
+**Figurinhas e cartas V4 (25/12):** feitas no app 2.27.0 (`teste`), com 4 cartas novas. Acabamentos animados no 2.28.0 (`teste`).
 
 **App 2.26.6 no `teste` (24/12):** álgebra com figura, 50 fáceis e figuras das lições do 2º bimestre, aprovadas.
 

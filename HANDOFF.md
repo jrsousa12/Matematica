@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (24/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.27.0; `main` em 2.26.5; painel 1.18.0.** A 2.26.6 (lotes de 24/12) e a 2.27.0 (acabamentos, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
+| App do aluno | **`teste` em 2.28.0; `main` em 2.26.5; painel 1.18.0.** A 2.26.6 (lotes de 24/12) e as 2.27.0 e 2.28.0 (acabamentos, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.656 questões com figura, tabela ou imagem (50%)**; a meta é metade em cada habilidade. Só 2 abaixo: 9N1.5 (13 de 90) e 9N2.1 (20 de 99), que são quase só conta. |
@@ -44,10 +44,10 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Feito (app 2.27.0, 25/12/2026, no `teste`): figurinhas e cartas V4, com 3 acabamentos.** Telas e 4 cartas novas aprovadas pelo professor (agora são 19). Figurinha cola no bronze (Vibrante); prata = Vitral, ouro = Metálico. Carta: 1×, 1,5× e 2× a meta. O aluno escolhe entre os que já ganhou; a escolha vai na exportação. Regras em `js/motor/acabamentos.js`, desenhos em `js/ui/colecao/`; as pastas `icons/figurinhas` e `icons/cartas` saíram.
 
-**Espera o professor (25/12/2026): acabamentos animados V4.1 (Vitral) e V4.2 (Metálico)**, enviados por ele. Só mudam os acabamentos; os desenhos do app (com as 9 correções) continuam. Prévia em `materiais/pranchas-figurinhas-v4/previa-animada.html`; os dois arquivos prontos para o app estão em `acabamentos-animados/`. Falta decidir: coleção parada ou animada. Mantidas as regras aprovadas (medalhas; 1×, 1,5× e 2×).
+**Feito (app 2.28.0, 25/12/2026, no `teste`): Vitral V4.1 e Metálico V4.2, enviados e aprovados pelo professor.** Coleção parada; só a figurinha ou carta aberta se mexe (`css/colecao-viva.css`). No modo leve e com "reduzir movimento", nada se mexe. Regras iguais às da 2.27.0.
 
 **LISTA DO PROFESSOR (o que depende só dele):**
-0. **Figurinhas e cartas V4 (app 2.27.0):** testar no app de teste e dizer se passa ao principal.
+0. **Figurinhas e cartas V4 (app 2.28.0):** testar no app de teste e dizer se passa ao principal.
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 3º e 4º bimestre.
 

@@ -12,13 +12,14 @@ export const htmlEscolha = ({ nivel, atual, endereco, condicao }) => (nivel
     <button type="button" class="acabamento" data-acabamento="${a.id}" aria-pressed="${a.id === atual}"${a.nivel > nivel ? ' disabled' : ''}>
       <img src="${endereco(a.id)}" alt="" width="52" height="52">${a.nome}<small>${condicao(a)}</small></button>`).join('')}</div>` : '');
 
-// Tocar troca na hora (a figura grande do detalhe e a da grade) e guarda a escolha.
-export function ligarEscolha(el, { chave, endereco, imagens, aoTrocar }) {
+// Tocar troca na hora (o desenho vivo do detalhe, em `palco`, e a imagem da grade, se houver) e guarda a escolha.
+export function ligarEscolha(el, { chave, palco, vivo, naGrade, endereco, aoTrocar }) {
   const botoes = [...el.querySelectorAll('[data-acabamento]')];
   botoes.forEach((b) => b.addEventListener('click', async () => {
     const id = b.dataset.acabamento;
     botoes.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    imagens.forEach((img) => { if (img) img.src = endereco(id); });
+    palco.innerHTML = vivo(id);
+    if (naGrade) naGrade.src = endereco(id);
     aoTrocar(id);
     await escolherAcabamento(chave, id);
   }));

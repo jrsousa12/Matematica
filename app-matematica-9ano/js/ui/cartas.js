@@ -6,7 +6,7 @@ import { contarAcertos, cartasDesbloqueadas, cartasNovas, proximaCarta, rankingA
 import { acabamentoAtual, acertosDoNivel, proximoDaCarta } from '../motor/acabamentos.js';
 import { obterEscolhas } from '../db/acabamentos-repo.js';
 import { carregarCartas } from '../util/extras.js';
-import { desenhoCarta, enderecoCarta } from './cartas-svg.js';
+import { desenhoCarta, enderecoCarta, cartaViva } from './cartas-svg.js';
 import { htmlNiveis, htmlEscolha, ligarEscolha } from './acabamento-escolha.js';
 import { esc, abrirModal, plural } from './comum.js';
 import { formatarDiaBr } from '../util/datas.js';
@@ -23,15 +23,16 @@ function textoProximo(c) {
 
 function abrirCarta(c, naGrade) {
   const endereco = (id) => enderecoCarta(c, id);
+  const vivo = (id) => cartaViva(c, id);
   const { el, fechar } = abrirModal(`<div class="pilha-sm centro carta-aberta">
     <span class="rotulo">${c.ganha ? `${esc(c.tema)} · ${esc(c.epoca)}` : `${c.meta} acertos`}</span>
-    <div class="carta__desenho">${desenhoCarta(c, c.acabamento, 160)}</div><h2>${esc(c.ganha ? c.nome : 'Carta bloqueada')}</h2>
+    <div class="carta__desenho">${c.ganha ? vivo(c.acabamento) : desenhoCarta(c, null, 160)}</div><h2>${esc(c.ganha ? c.nome : 'Carta bloqueada')}</h2>
     ${c.ganha ? `<p class="pequeno">${esc(c.fato)}</p>` : ''}
     ${htmlEscolha({ nivel: c.nivel, atual: c.acabamento, endereco, condicao: (a) => `${acertosDoNivel(c.meta, a.nivel)} acertos` })}
     <p class="pequeno suave">${textoProximo(c)}</p>
     <button type="button" class="botao botao--fantasma botao--compacto" data-f>Fechar</button></div>`);
   el.querySelector('[data-f]').onclick = fechar;
-  ligarEscolha(el, { chave: c.id, endereco, imagens: [el.querySelector('.carta__imagem'), naGrade], aoTrocar: (id) => { c.acabamento = id; } });
+  ligarEscolha(el, { chave: c.id, palco: el.querySelector('.carta__desenho'), vivo, naGrade, endereco, aoTrocar: (id) => { c.acabamento = id; } });
 }
 
 export async function renderCartas(container) {

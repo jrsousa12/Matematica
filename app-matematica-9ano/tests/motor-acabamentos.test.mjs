@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { ACABAMENTOS, nivelDaFigurinha, nivelDaCarta, acertosDoNivel, proximoDaCarta, acabamentoAtual, normalizarEscolhas } from '../js/motor/acabamentos.js';
-import { FIGURINHAS, CARTAS, svgDaFigurinha, svgDaCarta, SVG_BLOQUEADA, comoImagem } from '../js/ui/colecao/desenhar.js';
+import { FIGURINHAS, CARTAS, svgDaFigurinha, svgDaCarta, SVG_BLOQUEADA, comoImagem, comoDesenhoVivo } from '../js/ui/colecao/desenhar.js';
 
 const dados = (f) => JSON.parse(readFileSync(new URL(`../js/data/${f}`, import.meta.url), 'utf8'));
 
@@ -66,6 +66,24 @@ test('todo desenho sai inteiro nos 3 acabamentos: sem texto, sem valor vazio e c
   }
   assert.equal(vistos.size, todos.length * 3, 'nenhum desenho repetido');
   assert.equal(svgDaFigurinha('9X9.9', 'vitral') + svgDaCarta('ninguem', 'vitral'), '');
+});
+
+test('parado, sai a faixa de luz; vivo, ela fica e o desenho ganha a classe do movimento', () => {
+  for (const id of ['vitral', 'metalico']) for (const svg of [svgDaFigurinha('9N1.5', id), svgDaCarta('gauss', id)]) {
+    const parado = decodeURIComponent(comoImagem(svg));
+    assert.match(svg, /anim-faixa/);
+    assert.doesNotMatch(parado, /anim-faixa/);
+    assert.equal(parado.split('<g').length, parado.split('</g>').length, 'nenhum grupo aberto');
+    assert.match(comoDesenhoVivo(svg, 'colecao-viva'), /^<svg class="colecao-viva" aria-hidden="true" [^]*anim-faixa/);
+  }
+});
+
+test('todo movimento dos desenhos existe no css/colecao-viva.css', () => {
+  const css = readFileSync(new URL('../css/colecao-viva.css', import.meta.url), 'utf8');
+  const usadas = new Set(['vitral', 'metalico'].flatMap((id) => [svgDaFigurinha('9N1.5', id), svgDaCarta('gauss', id)])
+    .flatMap((svg) => [...svg.matchAll(/class="(anim-\w+)/g)].map((m) => m[1])));
+  assert.equal(usadas.size, 7);
+  for (const c of usadas) assert.ok(css.includes(`.${c}`), `falta ${c}`);
 });
 
 test('a imagem leva o SVG dentro do próprio endereço', () => {

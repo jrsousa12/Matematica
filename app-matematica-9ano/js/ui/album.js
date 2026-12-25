@@ -4,7 +4,7 @@ import { listarHabilidades, listarDominioHab } from '../db/hab-repo.js';
 import { figurinhasDoAlbum, resumoAlbum } from '../motor/album.js';
 import { acabamentoAtual, ACABAMENTOS } from '../motor/acabamentos.js';
 import { obterEscolhas } from '../db/acabamentos-repo.js';
-import { svgFigurinha, enderecoFigurinha } from './album-svg.js';
+import { svgFigurinha, enderecoFigurinha, figurinhaViva } from './album-svg.js';
 import { htmlNiveis, htmlEscolha, ligarEscolha } from './acabamento-escolha.js';
 import { esc, abrirModal, NOME_BIMESTRE } from './comum.js';
 
@@ -16,10 +16,11 @@ function textoStatus(fig) {
 
 function abrirDetalhe(fig, naGrade) {
   const endereco = (id) => enderecoFigurinha(fig.codigo, id);
+  const vivo = (id) => figurinhaViva(fig.codigo, id);
   const { el, fechar } = abrirModal(`
     <div class="pilha-sm centro" data-bimestre="${fig.bimestre}">
       <span class="rotulo">${esc(fig.etiqueta)} · ${esc(fig.codigo)}</span>
-      <div class="figurinha-modal ${fig.colada ? 'figurinha--colada' : 'figurinha--falta'}">${svgFigurinha(fig.codigo, fig.acabamento)}</div>
+      <div class="figurinha-modal ${fig.colada ? 'figurinha--colada' : 'figurinha--falta'}">${fig.nivel ? vivo(fig.acabamento) : svgFigurinha(fig.codigo, null)}</div>
       <h2>${esc(fig.titulo)}</h2>
       <p class="pequeno">${esc(fig.eixoNome)} · ${NOME_BIMESTRE[fig.bimestre]}</p>
       ${htmlEscolha({ nivel: fig.nivel, atual: fig.acabamento, endereco, condicao: (a) => a.medalha })}
@@ -31,7 +32,7 @@ function abrirDetalhe(fig, naGrade) {
     </div>`);
   el.querySelector('[data-fechar]').addEventListener('click', fechar);
   el.querySelector('[data-ir]').addEventListener('click', fechar);
-  ligarEscolha(el, { chave: fig.codigo, endereco, imagens: [el.querySelector('.figurinha__svg'), naGrade], aoTrocar: (id) => { fig.acabamento = id; } });
+  ligarEscolha(el, { chave: fig.codigo, palco: el.querySelector('.figurinha-modal'), vivo, naGrade, endereco, aoTrocar: (id) => { fig.acabamento = id; } });
 }
 
 export async function render(container) {

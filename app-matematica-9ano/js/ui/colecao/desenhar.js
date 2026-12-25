@@ -1,5 +1,6 @@
 // Monta o SVG de uma figurinha ou carta no acabamento pedido. Um desenho por item; o acabamento só troca as cores.
-// Vai para a tela como <img> com o SVG dentro: assim os ids de um desenho nunca se misturam com os de outro.
+// Na coleção, vai para a tela como <img> com o SVG dentro: parado, e os ids de um desenho não se misturam com os de outro.
+// No detalhe aberto (um por vez), vai como <svg> na página, para se mexer (css/colecao-viva.css).
 
 import { acabamentoFigurinha } from './acabamentos-figurinha.js';
 import { acabamentoCarta } from './acabamentos-carta.js';
@@ -27,4 +28,8 @@ export const SVG_BLOQUEADA = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0
   + '<path d="M40 45V38A8 8 0 0 1 56 38V45" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>'
   + '<circle cx="48" cy="55" r="3" fill="#94a3b8"/></svg>';
 
-export const comoImagem = (svg) => `data:image/svg+xml,${encodeURIComponent(svg)}`;
+// Parado, a faixa de luz ficaria atravessada no desenho: sai.
+export const comoImagem = (svg) => `data:image/svg+xml,${encodeURIComponent(svg.replace(/<g class="anim-faixa[^>]*>.*?<\/g>/, ''))}`;
+
+// classe: 'colecao-viva', mais 'colecao-viva--carta' nas cartas (o movimento anda conforme o tamanho do desenho).
+export const comoDesenhoVivo = (svg, classe) => svg.replace('<svg ', `<svg class="${classe}" aria-hidden="true" `);
