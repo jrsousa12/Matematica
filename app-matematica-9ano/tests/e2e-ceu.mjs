@@ -108,6 +108,15 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
     await page.waitForSelector('.chip-bim[data-bim="1"][aria-pressed="true"]');
     ok(await page.locator('.constelacao--fechada').count() === 0 && await page.locator('[data-estrela]').count() === 11, 'mapa: voltar ao 1º bimestre');
   }
+  // Céu vivo: as estrelas cintilam e flutuam, cada uma no seu tempo; com "menos movimento" tudo para
+  const animacoes = () => page.evaluate(() => document.querySelector('.constelacao__svg').getAnimations({ subtree: true }).map((a) => a.animationName));
+  const nomes = await animacoes();
+  ok(['estrela-cintila', 'estrela-chama', 'estrela-voo', 'estrela-halo', 'estrela-lampejo'].every((n) => nomes.includes(n)), `mapa (${esquema}): estrelas cintilam, flutuam e soltam brilho`);
+  ok(await page.locator('.constelacao__svg .estrela__lampejo').count() === 3, 'mapa: brilho de 4 pontas só nas 3 dominadas');
+  ok(new Set(await page.locator('.estrela--viva').evaluateAll((g) => g.map((x) => x.style.getPropertyValue('--t')))).size > 5, 'mapa: cada estrela no seu tempo');
+  await page.emulateMedia({ reducedMotion: 'reduce', colorScheme: esquema });
+  ok((await animacoes()).length === 0, 'mapa: "reduzir movimento" para as estrelas');
+  await page.emulateMedia({ reducedMotion: 'no-preference', colorScheme: esquema });
   await page.locator(`[data-estrela="${habs[3]}"]`).click();
   ok(await page.locator('.ceu-cartao').count() === 1, `mapa (${esquema}): tocar na estrela abre o cartão`);
   await page.waitForTimeout(400);

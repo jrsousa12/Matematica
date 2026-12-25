@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { constelacao, estadoEstrela, linhaLigada, contagemBimestre } from '../js/motor/ceu.js';
+import { constelacao, estadoEstrela, linhaLigada, contagemBimestre, ritmo } from '../js/motor/ceu.js';
 
 test('constelacao: n estrelas dentro da caixa e sempre iguais', () => {
   for (const n of [1, 11, 14, 17]) {
@@ -26,4 +26,12 @@ test('linha liga só entre dominadas; contagem do bimestre', () => {
   assert.ok(!linhaLigada('acesa', 'brilhando'));
   const c = contagemBimestre([{ aberta: false }, { aberta: true, situacao: 'dominada' }, { aberta: true, situacao: 'nova' }]);
   assert.deepEqual(c, { total: 3, abertas: 2, acesas: 1 });
+});
+
+test('ritmo: cada estrela no seu tempo, sempre o mesmo', () => {
+  const lista = Array.from({ length: 17 }, (_, i) => ritmo(i, 2));
+  lista.forEach(({ t, a }) => { assert.ok(t >= 2.6 && t <= 4.8, `t ${t}`); assert.ok(a <= 0 && a >= -8, `a ${a}`); });
+  assert.ok(new Set(lista.map((r) => r.t)).size > 10);
+  assert.deepEqual(ritmo(3, 2), ritmo(3, 2));
+  assert.notDeepEqual(ritmo(3, 2), ritmo(3, 1));
 });

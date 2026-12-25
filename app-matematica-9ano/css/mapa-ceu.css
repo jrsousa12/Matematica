@@ -22,6 +22,26 @@
 .estrela__anel { fill: none; stroke: var(--cor-ouro); stroke-width: 0.6; }
 .estrela--escolhida .estrela__toque { fill: var(--ceu-texto, var(--cor-texto)); opacity: 0.16; }
 @keyframes estrela-pulsa { 50% { transform: scale(1.18); } }
+/* ---------- Céu vivo: cada estrela cintila e flutua no seu tempo (--t e --a, motor/ceu.js). Só no Mapa. ----------
+   "Menos movimento" e o modo leve cortam tudo (configuracoes.css): parado, o brilho de 4 pontas não aparece. */
+.estrela--viva .estrela__corpo { animation: estrela-cintila var(--t) ease-in-out var(--a) infinite; }
+.estrela--viva.estrela--brilhando .estrela__corpo { animation: estrela-chama calc(var(--t) * 0.7) ease-in-out var(--a) infinite; }
+.estrela--viva.estrela--contorno .estrela__corpo { animation-name: estrela-clareia; }
+.estrela--viva.estrela--apagada .estrela__corpo { animation: estrela-fraca calc(var(--t) * 1.4) ease-in-out var(--a) infinite; }
+.estrela--viva.estrela--atual .estrela__corpo { animation: none; }
+.estrela--viva .estrela__halo { transform-box: fill-box; transform-origin: center; animation: estrela-halo var(--t) ease-in-out var(--a) infinite; }
+.estrela--viva:not(.estrela--atual):not(.estrela--apagada) .estrela__voo { animation: estrela-voo calc(var(--t) * 1.9) ease-in-out var(--a) infinite; }
+.estrela__lampejo { fill: var(--ceu-texto, var(--cor-texto)); opacity: 0; pointer-events: none; transform-box: fill-box; transform-origin: center; animation: estrela-lampejo calc(var(--t) * 1.7) ease-in-out var(--a) infinite; }
+.estrela--ouro .estrela__lampejo { fill: var(--cor-ouro); }
+:root[data-ceu="dia"] .estrela__lampejo { fill: var(--botao-2-fundo); stroke: var(--cor-contorno); stroke-width: 0.25; }
+@keyframes estrela-cintila { 0%, 100% { transform: scale(0.94); opacity: 0.82; } 50% { transform: scale(1.08); opacity: 1; } }
+@keyframes estrela-chama { 0%, 100% { transform: scale(0.88); opacity: 0.7; } 50% { transform: scale(1.18); opacity: 1; } }
+@keyframes estrela-clareia { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+@keyframes estrela-fraca { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.6; } }
+@keyframes estrela-halo { 0%, 100% { transform: scale(0.88); opacity: 0.16; } 50% { transform: scale(1.16); opacity: 0.36; } }
+@keyframes estrela-voo { 0%, 100% { transform: translate(0, 0); } 25% { transform: translate(0.35px, -0.55px); } 50% { transform: translate(0, -0.8px); } 75% { transform: translate(-0.35px, -0.3px); } }
+@keyframes estrela-lampejo { 0%, 62%, 100% { transform: scale(0) rotate(-30deg); opacity: 0; } 78% { transform: scale(1) rotate(10deg); opacity: 1; } 92% { transform: scale(0.2) rotate(35deg); opacity: 0; } }
+
 .ceu-cartao { display: grid; gap: var(--esp-1); justify-items: start; animation: gaveta-sobe 0.2s ease-out; }
 .ceu-cartao .linha { flex-wrap: wrap; }
 .ceu-cartao .botao { width: auto; }
