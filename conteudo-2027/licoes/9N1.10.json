@@ -6,7 +6,32 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Fração geratriz é a fração que dá origem a uma dízima periódica quando dividimos o numerador pelo denominador."
+        "texto": "Fração geratriz é a fração que dá origem a uma dízima periódica quando dividimos o numerador pelo denominador.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Fração e dízima",
+            "cabecalho": [
+              "Fração",
+              "Decimal"
+            ],
+            "linhas": [
+              [
+                "1/9",
+                "0,111..."
+              ],
+              [
+                "4/9",
+                "0,444..."
+              ],
+              [
+                "7/9",
+                "0,777..."
+              ]
+            ]
+          },
+          "descricao": "Tabela: 1/9 é 0,111 periódico; 4/9 é 0,444; 7/9 é 0,777."
+        }
       },
       {
         "tipo": "exemplo",

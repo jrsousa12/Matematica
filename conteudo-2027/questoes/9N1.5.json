@@ -2367,5 +2367,359 @@
     "explicacao_erro": "Para somar frações, primeiro deixe os denominadores iguais (12): <span class=\"frac\"><span>8</span><span>12</span></span> + <span class=\"frac\"><span>3</span><span>12</span></span> = <span class=\"frac\"><span>11</span><span>12</span></span>. Não se somam os denominadores.",
     "uso": "pratica",
     "ativa": true
+  },
+  {
+    "id": "9N1.5_q075",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra os preços de uma lanchonete. Quanto custam os dois itens juntos?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Lanchonete",
+        "cabecalho": [
+          "Item",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Sanduíche",
+            "R$ 8,50"
+          ],
+          [
+            "Suco",
+            "R$ 3,75"
+          ]
+        ]
+      },
+      "descricao": "Tabela Lanchonete: Sanduíche, R$ 8,50; Suco, R$ 3,75."
+    },
+    "explicacao_acerto": "Correto! 8,5 + 3,75 = 12,25.",
+    "explicacao_erro": "Some alinhando as vírgulas: 8,5 + 3,75 = 12,25.",
+    "conta": "8,5 + 3,75",
+    "alternativas": [
+      "R$ 12,25",
+      "R$ 4,75",
+      "R$ 11,25",
+      "R$ 13,25"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Subtraiu os preços em vez de somar.",
+      "C": "Esqueceu o \"vai um\" na parte dos reais.",
+      "D": "Somou 1 real a mais ao juntar os centavos."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q076",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra os preços de uma papelaria. Quanto custam os dois itens juntos?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Papelaria",
+        "cabecalho": [
+          "Item",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Caderno",
+            "R$ 12,85"
+          ],
+          [
+            "Caneta",
+            "R$ 2,35"
+          ]
+        ]
+      },
+      "descricao": "Tabela Papelaria: Caderno, R$ 12,85; Caneta, R$ 2,35."
+    },
+    "explicacao_acerto": "Correto! 12,85 + 2,35 = 15,2.",
+    "explicacao_erro": "Some alinhando as vírgulas: 12,85 + 2,35 = 15,2.",
+    "conta": "12,85 + 2,35",
+    "alternativas": [
+      "R$ 10,50",
+      "R$ 15,20",
+      "R$ 14,20",
+      "R$ 16,20"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Subtraiu os preços em vez de somar.",
+      "C": "Esqueceu o \"vai um\" na parte dos reais.",
+      "D": "Somou 1 real a mais ao juntar os centavos."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q077",
+    "habilidade": "9N1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra quanto Lia levou ao mercado e quanto gastou. Quantos reais sobraram?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Compra",
+        "cabecalho": [
+          "Situação",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Levou",
+            "R$ 20,00"
+          ],
+          [
+            "Gastou",
+            "R$ 13,60"
+          ]
+        ]
+      },
+      "descricao": "Tabela Compra: Levou, R$ 20,00; Gastou, R$ 13,60."
+    },
+    "explicacao_acerto": "Correto! 20 − 13,6 = 6,4.",
+    "explicacao_erro": "Subtraia o gasto do valor que levou: 20 − 13,6 = 6,4.",
+    "conta": "20 - 13,6",
+    "resposta": "6,4",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "33,6",
+        "motivo": "Somou o gasto em vez de subtrair."
+      },
+      {
+        "resposta": "7,4",
+        "motivo": "Errou o empréstimo ao subtrair os centavos."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q078",
+    "habilidade": "9N1.5",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra quanto Caio levou ao mercado e quanto gastou. Quantos reais sobraram?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Compra",
+        "cabecalho": [
+          "Situação",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Levou",
+            "R$ 50,00"
+          ],
+          [
+            "Gastou",
+            "R$ 32,75"
+          ]
+        ]
+      },
+      "descricao": "Tabela Compra: Levou, R$ 50,00; Gastou, R$ 32,75."
+    },
+    "explicacao_acerto": "Correto! 50 − 32,75 = 17,25.",
+    "explicacao_erro": "Subtraia o gasto do valor que levou: 50 − 32,75 = 17,25.",
+    "conta": "50 - 32,75",
+    "resposta": "17,25",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "82,75",
+        "motivo": "Somou o gasto em vez de subtrair."
+      },
+      {
+        "resposta": "18,25",
+        "motivo": "Errou o empréstimo ao subtrair os centavos."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q079",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura mostra o ponto A na reta numérica. Qual é o resultado de somar 7 ao número representado por A?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -8,
+        "fim": 2,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": -5,
+            "rotulo": "A"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de -8 a 2, com o ponto A marcado em -5."
+    },
+    "explicacao_acerto": "Correto! A vale -5 e o resultado é 2.",
+    "explicacao_erro": "Primeiro leia A (-5); depois ande 7 casas para a direita: 2.",
+    "conta": "-5 + 7",
+    "alternativas": [
+      "−12",
+      "−2",
+      "2",
+      "−5"
+    ],
+    "correta": "C",
+    "explicacao_alternativas": {
+      "A": "Fez a operação contrária.",
+      "B": "Trocou o sinal do resultado.",
+      "D": "Só leu o ponto A, sem fazer a operação."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q080",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura mostra o ponto A na reta numérica. Qual é o resultado de subtrair 9 do número representado por A?",
+    "figura": {
+      "molde": "reta_numerica",
+      "dados": {
+        "inicio": -4,
+        "fim": 8,
+        "passo": 1,
+        "pontos": [
+          {
+            "valor": 6,
+            "rotulo": "A"
+          }
+        ]
+      },
+      "descricao": "Reta numérica de -4 a 8, com o ponto A marcado em 6."
+    },
+    "explicacao_acerto": "Correto! A vale 6 e o resultado é -3.",
+    "explicacao_erro": "Primeiro leia A (6); depois ande 9 casas para a esquerda: -3.",
+    "conta": "6 + -9",
+    "alternativas": [
+      "15",
+      "3",
+      "6",
+      "−3"
+    ],
+    "correta": "D",
+    "explicacao_alternativas": {
+      "A": "Fez a operação contrária.",
+      "B": "Trocou o sinal do resultado.",
+      "C": "Só leu o ponto A, sem fazer a operação."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q081",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura mostra a parte de uma pizza que já foi comida (pintada). Se for comido mais 2/8, que fração terá sido comida ao todo?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 8,
+        "pintadas": 3
+      },
+      "descricao": "Barra dividida em 8 partes iguais, com 3 pintadas."
+    },
+    "explicacao_acerto": "Correto! 3/8 + 2/8 = 5/8.",
+    "explicacao_erro": "Com o mesmo denominador, some só os numeradores: 3 + 2 = 5, sobre 8.",
+    "conta": "3/8 + 2/8",
+    "alternativas": [
+      "5/8",
+      "5/16",
+      "1/8",
+      "6/8"
+    ],
+    "correta": "A",
+    "explicacao_alternativas": {
+      "B": "Somou também os denominadores.",
+      "C": "Subtraiu em vez de somar.",
+      "D": "Multiplicou os numeradores em vez de somar."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9N1.5_q082",
+    "habilidade": "9N1.5",
+    "tipo": "multipla_escolha",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A figura mostra a parte de uma barra de chocolate que já foi comida (pintada). Se for comido mais 3/10, que fração terá sido comida ao todo?",
+    "figura": {
+      "molde": "fracao_barra",
+      "dados": {
+        "partes": 10,
+        "pintadas": 4
+      },
+      "descricao": "Barra dividida em 10 partes iguais, com 4 pintadas."
+    },
+    "explicacao_acerto": "Correto! 4/10 + 3/10 = 7/10.",
+    "explicacao_erro": "Com o mesmo denominador, some só os numeradores: 4 + 3 = 7, sobre 10.",
+    "conta": "4/10 + 3/10",
+    "alternativas": [
+      "7/20",
+      "7/10",
+      "1/10",
+      "12/10"
+    ],
+    "correta": "B",
+    "explicacao_alternativas": {
+      "A": "Somou também os denominadores.",
+      "C": "Subtraiu em vez de somar.",
+      "D": "Multiplicou os numeradores em vez de somar."
+    },
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

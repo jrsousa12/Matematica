@@ -228,3 +228,8 @@ A tabela mostra como cresce a quantidade de fichas. Seguindo o padrão, quantas 
 
 _Acerto:_ Correto! 5^3 = 125.
 _Erro:_ Cada etapa multiplica por 5: na etapa 3 são 5^3 = 125.
+
+
+---
+**Aprovado em 2026-12-25:** 16 questões entraram no banco.
+IDs definitivos: 9N2.1_q071 → 9N2.1_q071; 9N2.1_q072 → 9N2.1_q072; 9N2.1_q073 → 9N2.1_q073; 9N2.1_q074 → 9N2.1_q074; 9N2.1_q075 → 9N2.1_q075; 9N2.1_q076 → 9N2.1_q076; 9N2.1_q077 → 9N2.1_q077; 9N2.1_q078 → 9N2.1_q078; 9N2.1_q079 → 9N2.1_q079; 9N2.1_q080 → 9N2.1_q080; 9N2.1_q081 → 9N2.1_q081; 9N2.1_q082 → 9N2.1_q082; 9N2.1_q083 → 9N2.1_q083; 9N2.1_q084 → 9N2.1_q084; 9N2.1_q085 → 9N2.1_q085; 9N2.1_q086 → 9N2.1_q086

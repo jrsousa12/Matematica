@@ -6,7 +6,34 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Enquanto média, moda e mediana indicam onde os dados se concentram, a amplitude (maior valor menos menor valor) mostra o quanto os dados estão espalhados."
+        "texto": "Enquanto média, moda e mediana indicam onde os dados se concentram, a amplitude (maior valor menos menor valor) mostra o quanto os dados estão espalhados.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Onde os dados estão",
+            "cabecalho": [
+              "Turma",
+              "Notas",
+              "Média",
+              "Amplitude"
+            ],
+            "linhas": [
+              [
+                "A",
+                "6, 7, 8",
+                7,
+                2
+              ],
+              [
+                "B",
+                "2, 9, 10",
+                7,
+                8
+              ]
+            ]
+          },
+          "descricao": "Tabela: turma A, notas 6, 7, 8, média 7 e amplitude 2; turma B, notas 2, 9, 10, média 7 e amplitude 8."
+        }
       },
       {
         "tipo": "exemplo",

@@ -164,3 +164,8 @@ A tabela mostra o total de votos de uma eleição de grêmio e a porcentagem dos
 
 _Acerto:_ Correto! 45% de 300 = 135.
 _Erro:_ Multiplique 300 por 45 e divida por 100.
+
+
+---
+**Aprovado em 2026-12-25:** 12 questões entraram no banco.
+IDs definitivos: 9N2.3_q127 → 9N2.3_q127; 9N2.3_q128 → 9N2.3_q128; 9N2.3_q129 → 9N2.3_q129; 9N2.3_q130 → 9N2.3_q130; 9N2.3_q131 → 9N2.3_q131; 9N2.3_q132 → 9N2.3_q132; 9N2.3_q133 → 9N2.3_q133; 9N2.3_q134 → 9N2.3_q134; 9N2.3_q135 → 9N2.3_q135; 9N2.3_q136 → 9N2.3_q136; 9N2.3_q137 → 9N2.3_q137; 9N2.3_q138 → 9N2.3_q138

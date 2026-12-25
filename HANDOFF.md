@@ -10,11 +10,11 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (24/12/2026) |
 | :--- | :--- |
-| App do aluno | **`main` e `teste` em 2.26.5, painel 1.18.0** (falas revisadas e figurinhas novas passadas ao principal em 24/12/2026, com `antes-do-main` dizendo PODE: 100% de cobertura). Para voltar: `main` anterior em `c74fba5`. |
-| Banco de questões | **3.240 questões em 59 habilidades** (2.699 de IA, 541 autorais; 1.997 múltipla escolha, 793 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
+| App do aluno | **`teste` em 2.26.6; `main` em 2.26.5; painel 1.18.0.** A 2.26.6 (lotes de 24/12) só passa ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
+| Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
-| Apoio visual | **1.592 questões com figura, tabela ou imagem (49%)**; a meta é metade em cada habilidade. 6 abaixo: 9N1.5 (5 de 82), 9N2.1 (4 de 83), 9A1.1 (25 de 62), 9A1.2 (25 de 57), 9A2.3 (25 de 51) e 9E2.4 (32 de 69). |
-| Proporção de dificuldade | 5 habilidades com fáceis de menos (9A2.1, 9E2.4, 9N1.5, 9N2.1, 9N2.3): AVISO, não FALHA. |
+| Apoio visual | **1.656 questões com figura, tabela ou imagem (50%)**; a meta é metade em cada habilidade. Só 2 abaixo: 9N1.5 (13 de 90) e 9N2.1 (20 de 99), que são quase só conta. |
+| Proporção de dificuldade | As 5 habilidades com fáceis de menos ganharam 50 questões fáceis em 24/12; o conferidor não acusa mais nenhuma. |
 | Guardadas fora do banco | 6 recusadas pelo conferidor (9N1.8 #17 e #19; 9N1.9 #10, #12, #25 e #27), 15 com texto saindo da figura, 3 de 9G2.1 com rótulos sobrepostos e 75 verdadeiras a mais (`materiais/lotes/sobras-*-pacote-2026-12-20.json`). (O 1º bimestre já fechou com o lote L3.) |
 | Repaginação (`materiais/plano-repaginacao.md`) | **P1 a P7 feitas (19 a 20/12/2026):** letras e céus, barra de 5 botões e abas, Início em trilha, mascotes (astronauta e tatu-bola), missões e baú, desafio do bimestre e par, Mapa com um bimestre por vez, acabamento da Questão e sons. **Refinamento visual (24/12) feito:** selos, desenhos SVG próprios, astronauta nas telas, cartas, figurinhas e 8 acessórios. **Tudo no `main`.** Falas: revisadas pelo professor e no `main` (app 2.26.5). |
 | Funcionalidades dos outros projetos | Etapas **1, 2, 3, 4, 5, 7, 8, 9 e 11 concluídas**. Parciais: 6 (app pronto; faltam questões dos tipos novos, 21 de 3.240), 10 (faltam F10.2 e F10.4, Opus), 12 (faltam F12.1 e F12.5, Opus). Etapa 13 é ideia futura. Guardados: F4.3, F7.4, F7.9. |
@@ -40,11 +40,11 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **PASSADO AO MAIN em 24/12/2026 (app 2.26.3, painel 1.18.0), por ordem do professor:** `antes-do-main` disse PODE (54 testes de tela, 100% de cobertura); atualização de um celular com a 1.44.3 e progresso conferida, sem perda. Para voltar: o `main` anterior era `fd4b1f0`.
 
-**Em rascunho, aguardando o professor (24/12/2026, só no ramo de trabalho):** 14 figuras em questões de álgebra (`figuras-9A1.1`, `9A1.2`, `9A2.3`), 50 questões fáceis com figura (`faceis-9N1.5`, `9N2.1`, `9N2.3`, `9A2.1`, `9E2.4`) e 22 figuras nas lições do 2º bimestre (`figuras-licoes-2bim`). Aprovar com `aprovar-figuras`, `aprovar-lote` e `figura-em-licao --aprovar`. A instrução "V4" das figurinhas ficou parada a pedido do professor ("aguarde").
+**Feito (app 2.26.6, no `teste`):** lotes aprovados pelo professor: 14 figuras em álgebra, 50 questões fáceis com figura e 22 figuras nas lições do 2º bimestre. A instrução "V4" das figurinhas ficou parada ("aguarde").
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
-Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 2º ao 4º bimestre (50 lições).
+Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 3º e 4º bimestre.
 
 **24/12/2026, conserto no roteador (app 2.24.0):** a tela que termina de carregar depois de um toque não tira mais o foco de onde o aluno está (story aberto, bolinha). Testes que falhavam em máquina lenta (telas, simulado, mascote, tipos, desafio, stories, acabamento) agora esperam a tela, não um tempo fixo. Selos na trilha adaptada: bastam 4 questões da mesma área (decisão do professor).
 

@@ -6,7 +6,32 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Na multiplicação de potências de mesma base, somamos os expoentes; na divisão, subtraímos. Expoente negativo inverte a base, e expoente fracionário vira raiz."
+        "texto": "Na multiplicação de potências de mesma base, somamos os expoentes; na divisão, subtraímos. Expoente negativo inverte a base, e expoente fracionário vira raiz.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Regras das potências",
+            "cabecalho": [
+              "Operação",
+              "Exemplo"
+            ],
+            "linhas": [
+              [
+                "Multiplicar",
+                "2² × 2³ = 2⁵"
+              ],
+              [
+                "Dividir",
+                "2⁵ ÷ 2² = 2³"
+              ],
+              [
+                "Expoente negativo",
+                "2⁻¹ = 1/2"
+              ]
+            ]
+          },
+          "descricao": "Tabela com exemplos das regras das potências."
+        }
       },
       {
         "tipo": "exemplo",

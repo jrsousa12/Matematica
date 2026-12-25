@@ -80,3 +80,7 @@ Gabarito (não muda): A) R$ 50
 - 9A2.3_q067
 - 9A2.3_q069
 - 9A2.3_q086
+
+
+---
+**Aprovado em 2026-12-25:** 3 questões ganharam figura.

@@ -13,7 +13,8 @@ before(() => {
   const antes = JSON.parse(readFileSync(new URL('./apoio/figuras-enunciados-antes.json', import.meta.url), 'utf8'));
   for (const [h, ids] of Object.entries(antes)) {
     const rel = `conteudo-2027/questoes/${h}.json`, banco = cx.lerJson(rel);
-    cx.escrever(rel, banco.map((q) => (ids[q.id] ? (({ figura, ...resto }) => ({ ...resto, enunciado: ids[q.id] }))(q) : q)));
+    // Questões que já nasceram com figura (lote de fáceis de 24/12/2026) saem da caixa.
+    cx.escrever(rel, banco.filter((q) => ids[q.id] || !q.figura).map((q) => (ids[q.id] ? (({ figura, ...resto }) => ({ ...resto, enunciado: ids[q.id] }))(q) : q)));
   }
 });
 after(() => cx.fechar());

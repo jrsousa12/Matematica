@@ -126,3 +126,7 @@ Gabarito (não muda): A) 6
 - 9A1.1_q095
 - 9A1.1_q096
 - 9A1.1_q097
+
+
+---
+**Aprovado em 2026-12-25:** 7 questões ganharam figura.

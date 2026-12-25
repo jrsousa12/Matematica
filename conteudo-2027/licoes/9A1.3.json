@@ -6,7 +6,20 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Identificar o padrão de uma sequência é descobrir a regra que gera o próximo termo (lei recursiva) ou que calcula qualquer termo direto pela sua posição n (termo geral)."
+        "texto": "Identificar o padrão de uma sequência é descobrir a regra que gera o próximo termo (lei recursiva) ou que calcula qualquer termo direto pela sua posição n (termo geral).",
+        "figura": {
+          "molde": "sequencia",
+          "dados": {
+            "termos": [
+              1,
+              3,
+              6
+            ],
+            "arranjo": "triangulo",
+            "proxima": true
+          },
+          "descricao": "Sequência de bolinhas em triângulo com 1, 3 e 6, e a próxima figura em branco."
+        }
       },
       {
         "tipo": "exemplo",

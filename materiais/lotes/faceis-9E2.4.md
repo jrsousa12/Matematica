@@ -87,3 +87,8 @@ A roleta da figura tem partes iguais. Qual é a probabilidade, em porcentagem, d
 
 _Acerto:_ Correto! 3 de 10 partes = 30%.
 _Erro:_ Divida as partes verde pelo total (3/10) e multiplique por 100.
+
+
+---
+**Aprovado em 2026-12-25:** 6 questões entraram no banco.
+IDs definitivos: 9E2.4_q105 → 9E2.4_q105; 9E2.4_q106 → 9E2.4_q106; 9E2.4_q107 → 9E2.4_q107; 9E2.4_q108 → 9E2.4_q108; 9E2.4_q109 → 9E2.4_q109; 9E2.4_q110 → 9E2.4_q110

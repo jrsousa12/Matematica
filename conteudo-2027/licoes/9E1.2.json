@@ -6,7 +6,32 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Escolher o gráfico certo transforma números soltos em informação visual rápida: barras comparam categorias, linhas mostram evolução no tempo e setores mostram partes de um todo."
+        "texto": "Escolher o gráfico certo transforma números soltos em informação visual rápida: barras comparam categorias, linhas mostram evolução no tempo e setores mostram partes de um todo.",
+        "figura": {
+          "molde": "grafico_setores",
+          "dados": {
+            "titulo": "Esporte preferido",
+            "fatias": [
+              {
+                "rotulo": "Futebol",
+                "valor": 12
+              },
+              {
+                "rotulo": "Vôlei",
+                "valor": 6
+              },
+              {
+                "rotulo": "Basquete",
+                "valor": 4
+              },
+              {
+                "rotulo": "Outros",
+                "valor": 2
+              }
+            ]
+          },
+          "descricao": "Gráfico de setores do esporte preferido: futebol 12, vôlei 6, basquete 4, outros 2."
+        }
       },
       {
         "tipo": "exemplo",

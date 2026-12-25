@@ -100,3 +100,7 @@ Gabarito (não muda): D) 6
 - 9A1.2_q089
 - 9A1.2_q090
 - 9A1.2_q091
+
+
+---
+**Aprovado em 2026-12-25:** 4 questões ganharam figura.

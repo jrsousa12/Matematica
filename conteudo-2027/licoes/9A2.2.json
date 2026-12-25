@@ -6,7 +6,36 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Calcular o valor numérico de uma expressão algébrica é trocar cada letra pelo número informado e resolver as operações na ordem correta."
+        "texto": "Calcular o valor numérico de uma expressão algébrica é trocar cada letra pelo número informado e resolver as operações na ordem correta.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Trocando a letra por número",
+            "cabecalho": [
+              "x",
+              "Conta de 2x + 1",
+              "Valor"
+            ],
+            "linhas": [
+              [
+                1,
+                "2·1 + 1",
+                3
+              ],
+              [
+                4,
+                "2·4 + 1",
+                9
+              ],
+              [
+                10,
+                "2·10 + 1",
+                21
+              ]
+            ]
+          },
+          "descricao": "Tabela com o valor de 2x + 1 para x igual a 1, 4 e 10."
+        }
       },
       {
         "tipo": "exemplo",

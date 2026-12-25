@@ -40,12 +40,16 @@ after(() => caixa.fechar());
 test('comando: confere, recusa defeito, aprova sem as de --menos', () => {
   const cmd = 'ferramentas/figura-em-licao.mjs', arq = 'conteudo-2027/rascunho/teste-figuras.json';
   assert.equal(caixa.rodar([cmd]).status, 1);
-  const semFigura = (l) => l.telas.map((t, i) => [t, i + 1]).filter(([t]) => t.tipo === 'ideia' && !t.figura).map(([, i]) => i);
-  const nome = caixa.listar('conteudo-2027/licoes').find((n) => semFigura(caixa.lerJson(`conteudo-2027/licoes/${n}`)[0]).length >= 2);
-  assert.ok(nome, 'há uma lição com 2 telas de ideia sem figura para o teste');
+  const ideias = (l) => l.telas.map((t, i) => [t, i + 1]).filter(([t]) => t.tipo === 'ideia').map(([, i]) => i);
+  const nome = caixa.listar('conteudo-2027/licoes').find((n) => ideias(caixa.lerJson(`conteudo-2027/licoes/${n}`)[0]).length >= 2);
+  assert.ok(nome, 'há uma lição com 2 telas de ideia para o teste');
   const caminho = `conteudo-2027/licoes/${nome}`;
-  const alvo = caixa.lerJson(caminho)[0];
-  const telas = semFigura(alvo);
+  // na caixa, a lição volta a ficar sem figura
+  const original = caixa.lerJson(caminho);
+  original[0].telas.forEach((t) => { delete t.figura; });
+  caixa.escrever(caminho, original);
+  const alvo = original[0];
+  const telas = ideias(alvo);
   caixa.escrever(arq, JSON.stringify(telas.slice(0, 2).map((tela) => ({ licao: alvo.id, tela, figura }))));
   const conf = caixa.rodar([cmd, arq]);
   assert.equal(conf.status, 0, conf.saida);

@@ -121,3 +121,8 @@ A figura mostra a parte de uma barra de chocolate que já foi comida (pintada). 
 
 _Acerto:_ Correto! 4/10 + 3/10 = 7/10.
 _Erro:_ Com o mesmo denominador, some só os numeradores: 4 + 3 = 7, sobre 10.
+
+
+---
+**Aprovado em 2026-12-25:** 8 questões entraram no banco.
+IDs definitivos: 9N1.5_q075 → 9N1.5_q075; 9N1.5_q076 → 9N1.5_q076; 9N1.5_q077 → 9N1.5_q077; 9N1.5_q078 → 9N1.5_q078; 9N1.5_q079 → 9N1.5_q079; 9N1.5_q080 → 9N1.5_q080; 9N1.5_q081 → 9N1.5_q081; 9N1.5_q082 → 9N1.5_q082

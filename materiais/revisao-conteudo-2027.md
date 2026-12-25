@@ -7,7 +7,7 @@ Marque `[x]` quando revisar e anote correções na linha "Obs.". Só aparecem as
 
 ### 9N1.5: Calcular as quatro operações com números reais
 
-82 questões (29 fáceis, 33 médias, 20 difíceis), 9 lição(ões).
+90 questões (37 fáceis, 33 médias, 20 difíceis), 9 lição(ões).
 
 ### Lição b01: Adição e subtração com números naturais (provisória)
 
@@ -1066,9 +1066,87 @@ Obs.: ____________________
     - Erro: Para somar frações, primeiro deixe os denominadores iguais (12): (8/12) + (3/12) = (11/12). Não se somam os denominadores.
     - Obs.: ____________________
 
+- [ ] **9N1.5_q075** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra os preços de uma lanchonete. Quanto custam os dois itens juntos?
+    - Figura: tabela (Tabela Lanchonete: Sanduíche, R$ 8,50; Suco, R$ 3,75.)
+    - A) R$ 12,25  **(correta)**
+    - B) R$ 4,75 (por que está errada: Subtraiu os preços em vez de somar.)
+    - C) R$ 11,25 (por que está errada: Esqueceu o "vai um" na parte dos reais.)
+    - D) R$ 13,25 (por que está errada: Somou 1 real a mais ao juntar os centavos.)
+    - Acerto: Correto! 8,5 + 3,75 = 12,25.
+    - Erro: Some alinhando as vírgulas: 8,5 + 3,75 = 12,25.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q076** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra os preços de uma papelaria. Quanto custam os dois itens juntos?
+    - Figura: tabela (Tabela Papelaria: Caderno, R$ 12,85; Caneta, R$ 2,35.)
+    - A) R$ 10,50 (por que está errada: Subtraiu os preços em vez de somar.)
+    - B) R$ 15,20  **(correta)**
+    - C) R$ 14,20 (por que está errada: Esqueceu o "vai um" na parte dos reais.)
+    - D) R$ 16,20 (por que está errada: Somou 1 real a mais ao juntar os centavos.)
+    - Acerto: Correto! 12,85 + 2,35 = 15,2.
+    - Erro: Some alinhando as vírgulas: 12,85 + 2,35 = 15,2.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q077** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra quanto Lia levou ao mercado e quanto gastou. Quantos reais sobraram?
+    - Figura: tabela (Tabela Compra: Levou, R$ 20,00; Gastou, R$ 13,60.)
+    - Resposta: **6,4** (forma pedida: decimal)
+    - Erro previsto 33,6: Somou o gasto em vez de subtrair.
+    - Erro previsto 7,4: Errou o empréstimo ao subtrair os centavos.
+    - Acerto: Correto! 20 − 13,6 = 6,4.
+    - Erro: Subtraia o gasto do valor que levou: 20 − 13,6 = 6,4.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q078** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra quanto Caio levou ao mercado e quanto gastou. Quantos reais sobraram?
+    - Figura: tabela (Tabela Compra: Levou, R$ 50,00; Gastou, R$ 32,75.)
+    - Resposta: **17,25** (forma pedida: decimal)
+    - Erro previsto 82,75: Somou o gasto em vez de subtrair.
+    - Erro previsto 18,25: Errou o empréstimo ao subtrair os centavos.
+    - Acerto: Correto! 50 − 32,75 = 17,25.
+    - Erro: Subtraia o gasto do valor que levou: 50 − 32,75 = 17,25.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q079** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura mostra o ponto A na reta numérica. Qual é o resultado de somar 7 ao número representado por A?
+    - Figura: reta_numerica (Reta numérica de -8 a 2, com o ponto A marcado em -5.)
+    - A) −12 (por que está errada: Fez a operação contrária.)
+    - B) −2 (por que está errada: Trocou o sinal do resultado.)
+    - C) 2  **(correta)**
+    - D) −5 (por que está errada: Só leu o ponto A, sem fazer a operação.)
+    - Acerto: Correto! A vale -5 e o resultado é 2.
+    - Erro: Primeiro leia A (-5); depois ande 7 casas para a direita: 2.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q080** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura mostra o ponto A na reta numérica. Qual é o resultado de subtrair 9 do número representado por A?
+    - Figura: reta_numerica (Reta numérica de -4 a 8, com o ponto A marcado em 6.)
+    - A) 15 (por que está errada: Fez a operação contrária.)
+    - B) 3 (por que está errada: Trocou o sinal do resultado.)
+    - C) 6 (por que está errada: Só leu o ponto A, sem fazer a operação.)
+    - D) −3  **(correta)**
+    - Acerto: Correto! A vale 6 e o resultado é -3.
+    - Erro: Primeiro leia A (6); depois ande 9 casas para a esquerda: -3.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q081** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura mostra a parte de uma pizza que já foi comida (pintada). Se for comido mais 2/8, que fração terá sido comida ao todo?
+    - Figura: fracao_barra (Barra dividida em 8 partes iguais, com 3 pintadas.)
+    - A) 5/8  **(correta)**
+    - B) 5/16 (por que está errada: Somou também os denominadores.)
+    - C) 1/8 (por que está errada: Subtraiu em vez de somar.)
+    - D) 6/8 (por que está errada: Multiplicou os numeradores em vez de somar.)
+    - Acerto: Correto! 3/8 + 2/8 = 5/8.
+    - Erro: Com o mesmo denominador, some só os numeradores: 3 + 2 = 5, sobre 8.
+    - Obs.: ____________________
+
+- [ ] **9N1.5_q082** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura mostra a parte de uma barra de chocolate que já foi comida (pintada). Se for comido mais 3/10, que fração terá sido comida ao todo?
+    - Figura: fracao_barra (Barra dividida em 10 partes iguais, com 4 pintadas.)
+    - A) 7/20 (por que está errada: Somou também os denominadores.)
+    - B) 7/10  **(correta)**
+    - C) 1/10 (por que está errada: Subtraiu em vez de somar.)
+    - D) 12/10 (por que está errada: Multiplicou os numeradores em vez de somar.)
+    - Acerto: Correto! 4/10 + 3/10 = 7/10.
+    - Erro: Com o mesmo denominador, some só os numeradores: 4 + 3 = 7, sobre 10.
+    - Obs.: ____________________
+
 ### 9N2.1: Problemas com as operações
 
-83 questões (24 fáceis, 36 médias, 23 difíceis), 2 lição(ões).
+99 questões (40 fáceis, 36 médias, 23 difíceis), 2 lição(ões).
 
 ### Lição 9N2.1_l01: Problemas com as quatro operações
 
@@ -1863,6 +1941,158 @@ Obs.: ____________________
     - Gabarito: **falso**
     - Acerto: Correto, é falso! Sem parênteses, o expoente 2 afeta apenas o 3, então −3^2 = −(3 × 3) = −9.
     - Erro: É falso. Como não há parênteses envolvendo o sinal de menos, calcula-se primeiro 3^2 = 9 e mantém-se o sinal negativo, resultando em −9.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q071** (numérica, fácil, contextualizada, fonte: ia) A figura representa um canteiro quadrado de área 36 m². Quantos metros mede cada lado?
+    - Figura: retangulo (Quadrado com os lados marcados com "?", representando um canteiro.)
+    - Resposta: **6** (forma pedida: decimal)
+    - Erro previsto 9: Dividiu a área por 4, como se fosse o perímetro.
+    - Erro previsto 18: Dividiu a área por 2.
+    - Acerto: Correto! 6 × 6 = 36.
+    - Erro: O lado é a raiz quadrada da área: √36 = 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q072** (numérica, fácil, contextualizada, fonte: ia) A figura representa um tapete quadrado de área 49 m². Quantos metros mede cada lado?
+    - Figura: retangulo (Quadrado com os lados marcados com "?", representando um tapete.)
+    - Resposta: **7** (forma pedida: decimal)
+    - Erro previsto 12,25: Dividiu a área por 4, como se fosse o perímetro.
+    - Erro previsto 24,5: Dividiu a área por 2.
+    - Acerto: Correto! 7 × 7 = 49.
+    - Erro: O lado é a raiz quadrada da área: √49 = 7.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q073** (numérica, fácil, contextualizada, fonte: ia) A figura representa um quintal quadrado de área 64 m². Quantos metros mede cada lado?
+    - Figura: retangulo (Quadrado com os lados marcados com "?", representando um quintal.)
+    - Resposta: **8** (forma pedida: decimal)
+    - Erro previsto 16: Dividiu a área por 4, como se fosse o perímetro.
+    - Erro previsto 32: Dividiu a área por 2.
+    - Acerto: Correto! 8 × 8 = 64.
+    - Erro: O lado é a raiz quadrada da área: √64 = 8.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q074** (numérica, fácil, contextualizada, fonte: ia) A figura representa um salão quadrado de área 144 m². Quantos metros mede cada lado?
+    - Figura: retangulo (Quadrado com os lados marcados com "?", representando um salão.)
+    - Resposta: **12** (forma pedida: decimal)
+    - Erro previsto 36: Dividiu a área por 4, como se fosse o perímetro.
+    - Erro previsto 72: Dividiu a área por 2.
+    - Acerto: Correto! 12 × 12 = 144.
+    - Erro: O lado é a raiz quadrada da área: √144 = 12.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q075** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura mostra um piso quadrado. Qual potência dá a sua área, em metros quadrados?
+    - Figura: retangulo (Quadrado de 5 metros de lado.)
+    - A) 5^2 = 10 (por que está errada: Multiplicou a base pelo expoente.)
+    - B) 2^5 = 32 (por que está errada: Trocou a base com o expoente.)
+    - C) 5^2 = 25  **(correta)**
+    - D) 4 × 5 = 20 (por que está errada: Calculou o perímetro, não a área.)
+    - Acerto: Correto! Área = 5 × 5 = 25 m².
+    - Erro: A área do quadrado é lado × lado: 5² = 25.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q076** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura mostra um jardim quadrado. Qual potência dá a sua área, em metros quadrados?
+    - Figura: retangulo (Quadrado de 9 metros de lado.)
+    - A) 9^2 = 18 (por que está errada: Multiplicou a base pelo expoente.)
+    - B) 2^9 = 512 (por que está errada: Trocou a base com o expoente.)
+    - C) 4 × 9 = 36 (por que está errada: Calculou o perímetro, não a área.)
+    - D) 9^2 = 81  **(correta)**
+    - Acerto: Correto! Área = 9 × 9 = 81 m².
+    - Erro: A área do quadrado é lado × lado: 9² = 81.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q077** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura mostra um painel quadrado. Qual potência dá a sua área, em metros quadrados?
+    - Figura: retangulo (Quadrado de 11 metros de lado.)
+    - A) 11^2 = 121  **(correta)**
+    - B) 11^2 = 22 (por que está errada: Multiplicou a base pelo expoente.)
+    - C) 2^11 = 2048 (por que está errada: Trocou a base com o expoente.)
+    - D) 4 × 11 = 44 (por que está errada: Calculou o perímetro, não a área.)
+    - Acerto: Correto! Área = 11 × 11 = 121 m².
+    - Erro: A área do quadrado é lado × lado: 11² = 121.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q078** (múltipla escolha, fácil, contextualizada, fonte: ia) A figura mostra um terreno quadrado. Qual potência dá a sua área, em metros quadrados?
+    - Figura: retangulo (Quadrado de 15 metros de lado.)
+    - A) 15^2 = 30 (por que está errada: Multiplicou a base pelo expoente.)
+    - B) 15^2 = 225  **(correta)**
+    - C) 2^15 = 32768 (por que está errada: Trocou a base com o expoente.)
+    - D) 4 × 15 = 60 (por que está errada: Calculou o perímetro, não a área.)
+    - Acerto: Correto! Área = 15 × 15 = 225 m².
+    - Erro: A área do quadrado é lado × lado: 15² = 225.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q079** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o número de habitantes de uma cidade. Como esse número é escrito em notação científica?
+    - Figura: tabela (Tabela Cidade: habitantes de uma cidade, 45.000.)
+    - A) 4,5 × 10^3 (por que está errada: Contou uma casa a menos.)
+    - B) 4,5 × 10^5 (por que está errada: Contou uma casa a mais.)
+    - C) 4,5 × 10^4  **(correta)**
+    - D) 45 × 10^3 (por que está errada: O número antes da potência precisa ser menor que 10.)
+    - Acerto: Correto! A vírgula anda 4 casas.
+    - Erro: Deixe um só algarismo antes da vírgula e conte as casas: 4.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q080** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o número de lugares de um estádio. Como esse número é escrito em notação científica?
+    - Figura: tabela (Tabela Estádio: lugares de um estádio, 80.000.)
+    - A) 8 × 10^3 (por que está errada: Contou uma casa a menos.)
+    - B) 8 × 10^5 (por que está errada: Contou uma casa a mais.)
+    - C) 80 × 10^3 (por que está errada: O número antes da potência precisa ser menor que 10.)
+    - D) 8 × 10^4  **(correta)**
+    - Acerto: Correto! A vírgula anda 4 casas.
+    - Erro: Deixe um só algarismo antes da vírgula e conte as casas: 4.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q081** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o número de livros de uma biblioteca. Como esse número é escrito em notação científica?
+    - Figura: tabela (Tabela Biblioteca: livros de uma biblioteca, 3.200.)
+    - A) 3,2 × 10^3  **(correta)**
+    - B) 3,2 × 10^2 (por que está errada: Contou uma casa a menos.)
+    - C) 3,2 × 10^4 (por que está errada: Contou uma casa a mais.)
+    - D) 32 × 10^2 (por que está errada: O número antes da potência precisa ser menor que 10.)
+    - Acerto: Correto! A vírgula anda 3 casas.
+    - Erro: Deixe um só algarismo antes da vírgula e conte as casas: 3.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q082** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o número de visitas de um site. Como esse número é escrito em notação científica?
+    - Figura: tabela (Tabela Site: visitas de um site, 2.500.000.)
+    - A) 2,5 × 10^5 (por que está errada: Contou uma casa a menos.)
+    - B) 2,5 × 10^6  **(correta)**
+    - C) 2,5 × 10^7 (por que está errada: Contou uma casa a mais.)
+    - D) 25 × 10^5 (por que está errada: O número antes da potência precisa ser menor que 10.)
+    - Acerto: Correto! A vírgula anda 6 casas.
+    - Erro: Deixe um só algarismo antes da vírgula e conte as casas: 6.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q083** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra como cresce a quantidade de bactérias. Seguindo o padrão, quantas haverá na etapa 5?
+    - Figura: tabela (Tabela Crescimento: 1, 2; 2, 4; 5, ?.)
+    - Resposta: **32** (forma pedida: decimal)
+    - Erro previsto 10: Multiplicou a base pelo expoente.
+    - Erro previsto 16: Parou uma etapa antes.
+    - Acerto: Correto! 2^5 = 32.
+    - Erro: Cada etapa multiplica por 2: na etapa 5 são 2^5 = 32.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q084** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra como cresce a quantidade de mensagens. Seguindo o padrão, quantas haverá na etapa 4?
+    - Figura: tabela (Tabela Crescimento: 1, 3; 2, 9; 4, ?.)
+    - Resposta: **81** (forma pedida: decimal)
+    - Erro previsto 12: Multiplicou a base pelo expoente.
+    - Erro previsto 27: Parou uma etapa antes.
+    - Acerto: Correto! 3^4 = 81.
+    - Erro: Cada etapa multiplica por 3: na etapa 4 são 3^4 = 81.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q085** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra como cresce a quantidade de caixas. Seguindo o padrão, quantas haverá na etapa 6?
+    - Figura: tabela (Tabela Crescimento: 1, 2; 2, 4; 6, ?.)
+    - Resposta: **64** (forma pedida: decimal)
+    - Erro previsto 12: Multiplicou a base pelo expoente.
+    - Erro previsto 32: Parou uma etapa antes.
+    - Acerto: Correto! 2^6 = 64.
+    - Erro: Cada etapa multiplica por 2: na etapa 6 são 2^6 = 64.
+    - Obs.: ____________________
+
+- [ ] **9N2.1_q086** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra como cresce a quantidade de fichas. Seguindo o padrão, quantas haverá na etapa 3?
+    - Figura: tabela (Tabela Crescimento: 1, 5; 2, 25; 3, ?.)
+    - Resposta: **125** (forma pedida: decimal)
+    - Erro previsto 15: Multiplicou a base pelo expoente.
+    - Erro previsto 25: Parou uma etapa antes.
+    - Acerto: Correto! 5^3 = 125.
+    - Erro: Cada etapa multiplica por 5: na etapa 3 são 5^3 = 125.
     - Obs.: ____________________
 
 ### 9N1.1: Escrever racionais em algarismos ou por extenso
@@ -4977,7 +5207,7 @@ Obs.: ____________________
 
 ### 9N2.3: Porcentagem
 
-91 questões (29 fáceis, 36 médias, 26 difíceis), 2 lição(ões).
+103 questões (41 fáceis, 36 médias, 26 difíceis), 2 lição(ões).
 
 ### Lição b10: Porcentagem básica (provisória)
 
@@ -5829,6 +6059,122 @@ Obs.: ____________________
     - Par: R$ 800,00 a 1% ao mês, por 2 meses ↔ R$ 816,00
     - Acerto: Correto! J = C · i/100 · t e M = C + J. 250 · (9/100) · 4 = 90, M = 340; 100 · (4/100) · 5 = 20, M = 120; 400 · (1/100) · 2 = 8, M = 408; 800 · (1/100) · 2 = 16, M = 816.
     - Erro: J = C · i/100 · t e M = C + J. 250 · (9/100) · 4 = 90, M = 340; 100 · (4/100) · 5 = 20, M = 120; 400 · (1/100) · 2 = 8, M = 408; 800 · (1/100) · 2 = 16, M = 816.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q127** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o preço de um tênis e o desconto à vista. Qual é o preço à vista, em reais?
+    - Figura: tabela (Tabela Promoção: R$ 200,00, 10%.)
+    - Resposta: **180** (forma pedida: decimal)
+    - Erro previsto 20: Calculou só o desconto.
+    - Erro previsto 190: Subtraiu a porcentagem como se fosse reais.
+    - Erro previsto 220: Somou o desconto em vez de subtrair.
+    - Acerto: Correto! 10% de 200 = 20; 200 − 20 = 180.
+    - Erro: Ache 10% de 200 (20) e tire do preço.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q128** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o preço de uma mochila e o desconto à vista. Qual é o preço à vista, em reais?
+    - Figura: tabela (Tabela Promoção: R$ 80,00, 25%.)
+    - Resposta: **60** (forma pedida: decimal)
+    - Erro previsto 20: Calculou só o desconto.
+    - Erro previsto 55: Subtraiu a porcentagem como se fosse reais.
+    - Erro previsto 100: Somou o desconto em vez de subtrair.
+    - Acerto: Correto! 25% de 80 = 20; 80 − 20 = 60.
+    - Erro: Ache 25% de 80 (20) e tire do preço.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q129** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o preço de uma camiseta e o desconto à vista. Qual é o preço à vista, em reais?
+    - Figura: tabela (Tabela Promoção: R$ 60,00, 15%.)
+    - Resposta: **51** (forma pedida: decimal)
+    - Erro previsto 9: Calculou só o desconto.
+    - Erro previsto 45: Subtraiu a porcentagem como se fosse reais.
+    - Erro previsto 69: Somou o desconto em vez de subtrair.
+    - Acerto: Correto! 15% de 60 = 9; 60 − 9 = 51.
+    - Erro: Ache 15% de 60 (9) e tire do preço.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q130** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o preço de um fone de ouvido e o desconto à vista. Qual é o preço à vista, em reais?
+    - Figura: tabela (Tabela Promoção: R$ 150,00, 20%.)
+    - Resposta: **120** (forma pedida: decimal)
+    - Erro previsto 30: Calculou só o desconto.
+    - Erro previsto 130: Subtraiu a porcentagem como se fosse reais.
+    - Erro previsto 180: Somou o desconto em vez de subtrair.
+    - Acerto: Correto! 20% de 150 = 30; 150 − 30 = 120.
+    - Erro: Ache 20% de 150 (30) e tire do preço.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q131** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o valor atual de um aluguel e o reajuste anunciado. Qual será o novo valor?
+    - Figura: tabela (Tabela Reajuste: R$ 800,00, 5%.)
+    - A) R$ 760,00 (por que está errada: Tirou a porcentagem em vez de somar.)
+    - B) R$ 40,00 (por que está errada: Calculou só o aumento.)
+    - C) R$ 840,00  **(correta)**
+    - D) R$ 805,00 (por que está errada: Somou a porcentagem como se fosse reais.)
+    - Acerto: Correto! 800 + 40 = 840.
+    - Erro: Ache 5% de 800 (40) e some ao valor atual.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q132** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o valor atual de um ingresso e o reajuste anunciado. Qual será o novo valor?
+    - Figura: tabela (Tabela Reajuste: R$ 40,00, 15%.)
+    - A) R$ 34,00 (por que está errada: Tirou a porcentagem em vez de somar.)
+    - B) R$ 6,00 (por que está errada: Calculou só o aumento.)
+    - C) R$ 55,00 (por que está errada: Somou a porcentagem como se fosse reais.)
+    - D) R$ 46,00  **(correta)**
+    - Acerto: Correto! 40 + 6 = 46.
+    - Erro: Ache 15% de 40 (6) e some ao valor atual.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q133** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o valor atual de um plano de internet e o reajuste anunciado. Qual será o novo valor?
+    - Figura: tabela (Tabela Reajuste: R$ 90,00, 10%.)
+    - A) R$ 99,00  **(correta)**
+    - B) R$ 81,00 (por que está errada: Tirou a porcentagem em vez de somar.)
+    - C) R$ 9,00 (por que está errada: Calculou só o aumento.)
+    - D) R$ 100,00 (por que está errada: Somou a porcentagem como se fosse reais.)
+    - Acerto: Correto! 90 + 9 = 99.
+    - Erro: Ache 10% de 90 (9) e some ao valor atual.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q134** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o valor atual de um passe mensal de ônibus e o reajuste anunciado. Qual será o novo valor?
+    - Figura: tabela (Tabela Reajuste: R$ 120,00, 5%.)
+    - A) R$ 114,00 (por que está errada: Tirou a porcentagem em vez de somar.)
+    - B) R$ 126,00  **(correta)**
+    - C) R$ 6,00 (por que está errada: Calculou só o aumento.)
+    - D) R$ 125,00 (por que está errada: Somou a porcentagem como se fosse reais.)
+    - Acerto: Correto! 120 + 6 = 126.
+    - Erro: Ache 5% de 120 (6) e some ao valor atual.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q135** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o total de alunos de uma escola e a porcentagem dos que vão de bicicleta. Quantos vão de bicicleta?
+    - Figura: tabela (Tabela Dados: 400, 30%.)
+    - Resposta: **120** (forma pedida: decimal)
+    - Erro previsto 280: Calculou a parte que falta, não a pedida.
+    - Erro previsto 30: Respondeu a porcentagem, sem aplicar ao total.
+    - Acerto: Correto! 30% de 400 = 120.
+    - Erro: Multiplique 400 por 30 e divida por 100.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q136** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o total de ingressos de um show e a porcentagem dos que foram vendidos. Quantos foram vendidos?
+    - Figura: tabela (Tabela Dados: 250, 60%.)
+    - Resposta: **150** (forma pedida: decimal)
+    - Erro previsto 100: Calculou a parte que falta, não a pedida.
+    - Erro previsto 60: Respondeu a porcentagem, sem aplicar ao total.
+    - Acerto: Correto! 60% de 250 = 150.
+    - Erro: Multiplique 250 por 60 e divida por 100.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q137** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o total de livros de uma estante e a porcentagem dos que são de poesia. Quantos são de poesia?
+    - Figura: tabela (Tabela Dados: 120, 25%.)
+    - Resposta: **30** (forma pedida: decimal)
+    - Erro previsto 90: Calculou a parte que falta, não a pedida.
+    - Erro previsto 25: Respondeu a porcentagem, sem aplicar ao total.
+    - Acerto: Correto! 25% de 120 = 30.
+    - Erro: Multiplique 120 por 25 e divida por 100.
+    - Obs.: ____________________
+
+- [ ] **9N2.3_q138** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o total de votos de uma eleição de grêmio e a porcentagem dos que foram para a chapa A. Quantos foram para a chapa A?
+    - Figura: tabela (Tabela Dados: 300, 45%.)
+    - Resposta: **135** (forma pedida: decimal)
+    - Erro previsto 165: Calculou a parte que falta, não a pedida.
+    - Erro previsto 45: Respondeu a porcentagem, sem aplicar ao total.
+    - Acerto: Correto! 45% de 300 = 135.
+    - Erro: Multiplique 300 por 45 e divida por 100.
     - Obs.: ____________________
 
 ### 9N1.11: Primos, múltiplos, divisores, fatoração
@@ -10415,7 +10761,8 @@ Obs.: ____________________
 
 #### Questões
 
-- [ ] **9A1.1_q001** (múltipla escolha, fácil, fonte: ia) Qual é o valor de x na equação 3x + 4 = 19?
+- [ ] **9A1.1_q001** (múltipla escolha, fácil, fonte: ia) A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?
+    - Figura: balanca (Balança em equilíbrio. Prato da esquerda: 3 caixa(s) x e um peso de 4. Prato da direita: um peso de 19.)
     - A) 15 (por que está errada: 15 é o valor de 3x; faltou dividir por 3.)
     - B) 7 (por que está errada: Ao passar 4 para o outro lado, subtraímos (19 − 4 = 15), não somamos.)
     - C) 5  **(correta)**
@@ -10505,7 +10852,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 11,5: 6x − 3 = 4x + 20 → 2x = 23 → x = 11,5.
     - Obs.: ____________________
 
-- [ ] **9A1.1_q011** (numérica, fácil, fonte: ia) Determine o valor de x na equação 2x + 9 = 21.
+- [ ] **9A1.1_q011** (numérica, fácil, fonte: ia) A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?
+    - Figura: balanca (Balança em equilíbrio. Prato da esquerda: 2 caixa(s) x e um peso de 9. Prato da direita: um peso de 21.)
     - Resposta: **6**
     - Erro previsto 12: 12 é o valor de 2x; falta dividir por 2.
     - Erro previsto 15: O +9 passa subtraindo para o outro lado (21 − 9 = 12), não somando.
@@ -10631,7 +10979,8 @@ Obs.: ____________________
     - Erro: Somando 5 (25) e dividindo por 5: x = 5.
     - Obs.: ____________________
 
-- [ ] **9A1.1_q061** (múltipla escolha, fácil, fonte: ia) Qual é o valor de x em x + 8 = 20?
+- [ ] **9A1.1_q061** (múltipla escolha, fácil, fonte: ia) A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?
+    - Figura: balanca (Balança em equilíbrio. Prato da esquerda: 1 caixa(s) x e um peso de 8. Prato da direita: um peso de 20.)
     - A) 10 (por que está errada: 10 não confere: erro de conta.)
     - B) 14 (por que está errada: 14 não confere: erro de conta.)
     - C) 12  **(correta)**
@@ -10640,7 +10989,8 @@ Obs.: ____________________
     - Erro: A resposta correta é 12 (x = 20 − 8 = 12).
     - Obs.: ____________________
 
-- [ ] **9A1.1_q062** (múltipla escolha, fácil, fonte: ia) Resolva: 4x = 36.
+- [ ] **9A1.1_q062** (múltipla escolha, fácil, fonte: ia) A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?
+    - Figura: balanca (Balança em equilíbrio. Prato da esquerda: 4 caixa(s) x. Prato da direita: um peso de 36.)
     - A) 6 (por que está errada: 6 não confere: 4×6=24.)
     - B) 8 (por que está errada: 8 não confere: 4×8=32.)
     - C) 32 (por que está errada: 32 não confere: subtraindo 4.)
@@ -10658,7 +11008,8 @@ Obs.: ____________________
     - Erro: A resposta correta é 17 (x = 10 + 7 = 17).
     - Obs.: ____________________
 
-- [ ] **9A1.1_q064** (múltipla escolha, fácil, fonte: ia) Resolva: 2x + 6 = 16.
+- [ ] **9A1.1_q064** (múltipla escolha, fácil, fonte: ia) A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?
+    - Figura: balanca (Balança em equilíbrio. Prato da esquerda: 2 caixa(s) x e um peso de 6. Prato da direita: um peso de 16.)
     - A) 4 (por que está errada: 4 não confere: 14.)
     - B) 5  **(correta)**
     - C) 6 (por que está errada: 6 não confere: 18.)
@@ -10683,7 +11034,8 @@ Obs.: ____________________
     - Erro: A resposta correta é 7 (42 ÷ 6 = 7).
     - Obs.: ____________________
 
-- [ ] **9A1.1_q067** (numérica, fácil, fonte: ia) Qual é o valor de x em x + 15 = 30?
+- [ ] **9A1.1_q067** (numérica, fácil, fonte: ia) A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?
+    - Figura: balanca (Balança em equilíbrio. Prato da esquerda: 1 caixa(s) x e um peso de 15. Prato da direita: um peso de 30.)
     - Resposta: **15**
     - Erro previsto 45: Somou em vez de subtrair.
     - Acerto: Correto! 30 − 15 = 15.
@@ -10847,7 +11199,8 @@ Obs.: ____________________
     - Erro: Não existe valor de x que torne 4 = 9.
     - Obs.: ____________________
 
-- [ ] **9A1.1_q086** (múltipla escolha, fácil, fonte: autoral) A equação x + 9 = 15 tem como solução no conjunto dos números naturais o valor:
+- [ ] **9A1.1_q086** (múltipla escolha, fácil, fonte: autoral) A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?
+    - Figura: balanca (Balança em equilíbrio. Prato da esquerda: 1 caixa(s) x e um peso de 9. Prato da direita: um peso de 15.)
     - A) 6  **(correta)**
     - B) 24 (por que está errada: Foi somado 15 + 9 = 24 em vez de subtrair 9.)
     - C) 5 (por que está errada: 5 + 9 = 14, e não 15.)
@@ -11010,7 +11363,8 @@ Obs.: ____________________
     - Erro: A resposta certa é b + t = 18 e 2b + 3t = 42.
     - Obs.: ____________________
 
-- [ ] **9A1.2_q005** (múltipla escolha, média, contextualizada, fonte: ia) Uma operadora de celular oferece um plano de R$ 40,00 mensais mais R$ 1,50 por gigabyte extra usado. Se Marina pode gastar no máximo R$ 70,00 no mês, qual inequação determina quantos gigabytes extras g ela pode usar?
+- [ ] **9A1.2_q005** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra o plano de uma operadora de celular. Se Marina pode gastar no máximo R$ 70,00 no mês, qual inequação determina quantos gigabytes extras g ela pode usar?
+    - Figura: tabela (Tabela do plano: mensalidade de R$ 40,00 e R$ 1,50 por gigabyte extra.)
     - A) 40 + 1,5g ≤ 70  **(correta)**
     - B) 40 + 1,5g ≥ 70 (por que está errada: ≥ 70 indicaria gastar pelo menos 70 reais.)
     - C) 40g + 1,5 ≤ 70 (por que está errada: A taxa fixa é 40 e a variável por GB é 1,5g.)
@@ -11046,7 +11400,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 2L + 2(3L − 2) = 44.
     - Obs.: ____________________
 
-- [ ] **9A1.2_q009** (múltipla escolha, difícil, contextualizada, fonte: ia) Em um concurso com 50 questões, cada acerto (a) vale 4 pontos e cada erro (e) desconta 1 ponto. Um candidato respondeu todas as 50 questões e obteve pelo menos 140 pontos. Qual sistema de sentenças descreve a situação?
+- [ ] **9A1.2_q009** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela mostra a pontuação de um concurso com 50 questões. Um candidato respondeu todas, com a acertos e e erros, e obteve pelo menos 140 pontos. Qual sistema de sentenças descreve a situação?
+    - Figura: tabela (Tabela da pontuação: cada acerto ganha 4 pontos e cada erro perde 1 ponto.)
     - A) a + e = 50 e 4a + e ≥ 140 (por que está errada: O erro desconta 1 ponto (−e), não soma (+e).)
     - B) a − e = 50 e 4a − e ≥ 140 (por que está errada: A soma de acertos e erros é 50 (a + e = 50).)
     - C) a + e = 50 e 4a − e ≤ 140 (por que está errada: 'Pelo menos 140' significa maior ou igual (≥ 140), não ≤.)
@@ -11080,7 +11435,8 @@ Obs.: ____________________
     - Erro: Os números são 28 e 29; o maior é 29.
     - Obs.: ____________________
 
-- [ ] **9A1.2_q013** (numérica, difícil, contextualizada, fonte: ia) Um frete cobra R$ 30,00 fixos mais R$ 4,00 por quilômetro rodado. Se o cliente tem orçamento de no máximo R$ 110,00 (modelado por 30 + 4x ≤ 110), qual é a distância máxima x, em km, que pode ser percorrida?
+- [ ] **9A1.2_q013** (numérica, difícil, contextualizada, fonte: ia) A tabela mostra o preço de um frete. Se o cliente pode gastar no máximo R$ 110,00, qual é a distância máxima x, em km, que pode ser percorrida?
+    - Figura: tabela (Tabela do frete: taxa fixa de R$ 30,00 e R$ 4,00 por quilômetro.)
     - Resposta: **20**
     - Erro previsto 80: 80 é o valor disponível após pagar os R$ 30,00 fixos; divida por 4 para achar os km.
     - Erro previsto 27,5: Desconte primeiro a taxa fixa de R$ 30,00 antes de dividir por 4.
@@ -11459,7 +11815,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 360 L. Resolva (3x/4) − (x/3) = 150 → (5x/12) = 150 → x = 360 L.
     - Obs.: ____________________
 
-- [ ] **9A1.2_q092** (múltipla escolha, difícil, fonte: autoral) Em uma loja, cada camiseta custa R$ 35,00 e há uma taxa fixa de entrega de R$ 15,00 por pedido. Se um cliente pagou R$ 225,00 no total, quantas camisetas ele comprou?
+- [ ] **9A1.2_q092** (múltipla escolha, difícil, fonte: autoral) A tabela mostra os preços de uma loja. Um cliente fez um pedido de camisetas e pagou R$ 225,00 no total. Quantas camisetas ele comprou?
+    - Figura: tabela (Tabela da loja: camiseta a R$ 35,00 cada e entrega de R$ 15,00 por pedido.)
     - A) 7 (por que está errada: Foi somado 225 + 15 = 240 em vez de subtrair a taxa de entrega.)
     - B) 5 (por que está errada: 5 × 35 + 15 = R$ 190,00, e não R$ 225,00.)
     - C) 8 (por que está errada: 8 × 35 + 15 = R$ 295,00.)
@@ -11518,7 +11875,8 @@ Obs.: ____________________
     - Erro: A resposta certa é R$ 30,00 (Júlia tem 50 e Marcos tem 30: 50 + 30 = 80 e 50 − 30 = 20).
     - Obs.: ____________________
 
-- [ ] **9A2.3_q003** (múltipla escolha, fácil, contextualizada, fonte: ia) Um lanche e um suco custam juntos R$ 19,00. Dois lanches e um suco custam R$ 31,00. Qual é o preço de um lanche?
+- [ ] **9A2.3_q003** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra o valor de dois pedidos em uma lanchonete. Qual é o preço de um lanche?
+    - Figura: tabela (Tabela de pedidos: 1 lanche e 1 suco custam R$ 19,00; 2 lanches e 1 suco custam R$ 31,00.)
     - A) R$ 7,00 (por que está errada: R$ 7,00 é o preço do suco.)
     - B) R$ 15,00 (por que está errada: 15 + 4 = 19, mas 2·15 + 4 = 34 ≠ 31.)
     - C) R$ 12,00  **(correta)**
@@ -11572,7 +11930,8 @@ Obs.: ____________________
     - Erro: A resposta certa é 22 questões (22×5 − 8×2 = 110 − 16 = 94 pontos).
     - Obs.: ____________________
 
-- [ ] **9A2.3_q009** (múltipla escolha, difícil, contextualizada, fonte: ia) Em uma loja, 3 camisetas e 2 bonés custam R$ 170,00. Já 2 camisetas e 3 bonés custam R$ 155,00. Quanto custa 1 camiseta?
+- [ ] **9A2.3_q009** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela mostra o valor de duas compras em uma loja. Quanto custa 1 camiseta?
+    - Figura: tabela (Tabela de compras: 3 camisetas e 2 bonés custam R$ 170,00; 2 camisetas e 3 bonés custam R$ 155,00.)
     - A) R$ 25,00 (por que está errada: R$ 25,00 é o preço de 1 boné.)
     - B) R$ 35,00 (por que está errada: 3(35) + 2(30) = 165 ≠ 170.)
     - C) R$ 45,00 (por que está errada: Se a camiseta fosse 45, o boné seria 17,50, e 2(45) + 3(17,50) = 142,50 ≠ 155.)
@@ -11721,7 +12080,8 @@ Obs.: ____________________
     - Erro: Substitua y = 2 e isole x.
     - Obs.: ____________________
 
-- [ ] **9A2.3_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Um bilhete adulto custa R$ 10 e infantil R$ 5. Se foram vendidos 3 adultos e 4 infantis, qual foi a arrecadação total?
+- [ ] **9A2.3_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) A tabela mostra os preços dos bilhetes e quantos foram vendidos. Qual foi a arrecadação total?
+    - Figura: tabela (Tabela de bilhetes: adulto a R$ 10, 3 vendidos; infantil a R$ 5, 4 vendidos.)
     - A) R$ 50  **(correta)**
     - B) R$ 40 (por que está errada: Esqueceu parte dos bilhetes.)
     - C) R$ 55 (por que está errada: Errou a multiplicação.)
@@ -11933,7 +12293,7 @@ Obs.: ____________________
 
 ### 9A2.1: Proporcionalidade direta e inversa, escalas
 
-67 questões (23 fáceis, 26 médias, 18 difíceis), 2 lição(ões).
+75 questões (31 fáceis, 26 médias, 18 difíceis), 2 lição(ões).
 
 ### Lição 9A2.1_l01: Proporcionalidade direta, inversa e escalas
 
@@ -12562,6 +12922,78 @@ Obs.: ____________________
     - Erro: Inversas: multiplique os dois valores conhecidos e divida pelo novo. 2 · x = 64, x = 32; 4 · x = 16, x = 4; 3 · x = 54, x = 18; 9 · x = 54, x = 6.
     - Obs.: ____________________
 
+- [ ] **9A2.1_q103** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o preço dos pães, em uma relação de proporção direta. Quanto custam 10 pães? (resposta em reais)
+    - Figura: tabela (Tabela Padaria: 2, R$ 1,60; 4, R$ 3,20; 10, ?.)
+    - Resposta: **8** (forma pedida: decimal)
+    - Erro previsto 9,2: Somou a diferença, como se a relação fosse de adição.
+    - Erro previsto 3,2: Repetiu o último valor da tabela.
+    - Acerto: Correto! Cada unidade vale 0,8: 10 × 0,8 = 8.
+    - Erro: Descubra o valor de 1 (0,8) e multiplique por 10.
+    - Obs.: ____________________
+
+- [ ] **9A2.1_q104** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o número de páginas feitas por uma impressora, em uma relação de proporção direta. Quantas páginas a impressora faz em 6 minutos?
+    - Figura: tabela (Tabela Impressora: 1, 15; 2, 30; 6, ?.)
+    - Resposta: **90** (forma pedida: decimal)
+    - Erro previsto 34: Somou a diferença, como se a relação fosse de adição.
+    - Erro previsto 30: Repetiu o último valor da tabela.
+    - Acerto: Correto! Cada unidade vale 15: 6 × 15 = 90.
+    - Erro: Descubra o valor de 1 (15) e multiplique por 6.
+    - Obs.: ____________________
+
+- [ ] **9A2.1_q105** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra a distância percorrida por um ciclista, em uma relação de proporção direta. Quantos quilômetros o ciclista percorre em 4 horas?
+    - Figura: tabela (Tabela Ciclista: 1, 18; 2, 36; 4, ?.)
+    - Resposta: **72** (forma pedida: decimal)
+    - Erro previsto 38: Somou a diferença, como se a relação fosse de adição.
+    - Erro previsto 36: Repetiu o último valor da tabela.
+    - Acerto: Correto! Cada unidade vale 18: 4 × 18 = 72.
+    - Erro: Descubra o valor de 1 (18) e multiplique por 4.
+    - Obs.: ____________________
+
+- [ ] **9A2.1_q106** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra a farinha usada em uma receita de bolo, em uma relação de proporção direta. Quantas xícaras de farinha são usadas em 5 bolos?
+    - Figura: tabela (Tabela Receita: 1, 3; 2, 6; 5, ?.)
+    - Resposta: **15** (forma pedida: decimal)
+    - Erro previsto 9: Somou a diferença, como se a relação fosse de adição.
+    - Erro previsto 6: Repetiu o último valor da tabela.
+    - Acerto: Correto! Cada unidade vale 3: 5 × 3 = 15.
+    - Erro: Descubra o valor de 1 (3) e multiplique por 5.
+    - Obs.: ____________________
+
+- [ ] **9A2.1_q107** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o preço de uma fruta na feira, em uma relação de proporção direta. Quanto custam 5 quilos? (resposta em reais)
+    - Figura: tabela (Tabela Feira: 1, R$ 7,00; 3, R$ 21,00; 5, ?.)
+    - Resposta: **35** (forma pedida: decimal)
+    - Erro previsto 23: Somou a diferença, como se a relação fosse de adição.
+    - Erro previsto 21: Repetiu o último valor da tabela.
+    - Acerto: Correto! Cada unidade vale 7: 5 × 7 = 35.
+    - Erro: Descubra o valor de 1 (7) e multiplique por 5.
+    - Obs.: ____________________
+
+- [ ] **9A2.1_q108** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra a água que sai de uma torneira, em uma relação de proporção direta. Quantos litros saem da torneira em 8 minutos?
+    - Figura: tabela (Tabela Torneira: 2, 18; 3, 27; 8, ?.)
+    - Resposta: **72** (forma pedida: decimal)
+    - Erro previsto 32: Somou a diferença, como se a relação fosse de adição.
+    - Erro previsto 27: Repetiu o último valor da tabela.
+    - Acerto: Correto! Cada unidade vale 9: 8 × 9 = 72.
+    - Erro: Descubra o valor de 1 (9) e multiplique por 8.
+    - Obs.: ____________________
+
+- [ ] **9A2.1_q109** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra o número de cartões nas caixas de uma gráfica, em uma relação de proporção direta. Quantos cartões há em 6 caixas?
+    - Figura: tabela (Tabela Gráfica: 1, 250; 2, 500; 6, ?.)
+    - Resposta: **1500** (forma pedida: decimal)
+    - Erro previsto 504: Somou a diferença, como se a relação fosse de adição.
+    - Erro previsto 500: Repetiu o último valor da tabela.
+    - Acerto: Correto! Cada unidade vale 250: 6 × 250 = 1500.
+    - Erro: Descubra o valor de 1 (250) e multiplique por 6.
+    - Obs.: ____________________
+
+- [ ] **9A2.1_q110** (numérica, fácil, contextualizada, fonte: ia) A tabela mostra os passageiros levados por um táxi aquático, em uma relação de proporção direta. Quantos passageiros o barco leva em 9 viagens?
+    - Figura: tabela (Tabela Táxi aquático: 2, 24; 5, 60; 9, ?.)
+    - Resposta: **108** (forma pedida: decimal)
+    - Erro previsto 64: Somou a diferença, como se a relação fosse de adição.
+    - Erro previsto 60: Repetiu o último valor da tabela.
+    - Acerto: Correto! Cada unidade vale 12: 9 × 12 = 108.
+    - Erro: Descubra o valor de 1 (12) e multiplique por 9.
+    - Obs.: ____________________
+
 ### 9N2.2: Contagem (princípio multiplicativo)
 
 50 questões (25 fáceis, 15 médias, 10 difíceis), 1 lição(ões).
@@ -13030,7 +13462,7 @@ Obs.: ____________________
 
 ### 9E2.4: Probabilidade
 
-69 questões (25 fáceis, 25 médias, 19 difíceis), 2 lição(ões).
+75 questões (31 fáceis, 25 médias, 19 difíceis), 2 lição(ões).
 
 ### Lição 9E2.4_l01: Probabilidade
 
@@ -13660,6 +14092,63 @@ Obs.: ____________________
     - Par: verde ↔ 4%
     - Acerto: Correto! Divida a quantidade de cada cor pelo total (25) e passe para porcentagem: vermelha (5/25) = 20%; amarela (3/25) = 12%; preta (7/25) = 28%; verde (1/25) = 4%.
     - Erro: Divida a quantidade de cada cor pelo total (25) e passe para porcentagem: vermelha (5/25) = 20%; amarela (3/25) = 12%; preta (7/25) = 28%; verde (1/25) = 4%.
+    - Obs.: ____________________
+
+- [ ] **9E2.4_q105** (múltipla escolha, fácil, contextualizada, fonte: ia) A urna da figura tem bolas do mesmo tamanho. Sorteando uma, qual é a probabilidade de sair uma bola vermelha?
+    - Figura: sorteio (Urna com 3 bolas de cor vermelha e 7 de cor azul.)
+    - A) 3/7 (por que está errada: Comparou com as bolas da outra cor, não com o total.)
+    - B) 7/10 (por que está errada: Calculou a chance da outra cor.)
+    - C) 3/10  **(correta)**
+    - D) 1/10 (por que está errada: Contou só uma bola vermelha.)
+    - Acerto: Correto! 3 de 10 bolas.
+    - Erro: Probabilidade = favoráveis sobre o total: 3/10.
+    - Obs.: ____________________
+
+- [ ] **9E2.4_q106** (múltipla escolha, fácil, contextualizada, fonte: ia) A urna da figura tem bolas do mesmo tamanho. Sorteando uma, qual é a probabilidade de sair uma bola verde?
+    - Figura: sorteio (Urna com 1 bolas de cor verde e 4 de cor amarela.)
+    - A) 1/4 (por que está errada: Comparou com as bolas da outra cor, não com o total.)
+    - B) 4/5 (por que está errada: Calculou a chance da outra cor.)
+    - C) 1/2 (por que está errada: Achou que, por serem duas cores, a chance é meio a meio.)
+    - D) 1/5  **(correta)**
+    - Acerto: Correto! 1 de 5 bolas.
+    - Erro: Probabilidade = favoráveis sobre o total: 1/5.
+    - Obs.: ____________________
+
+- [ ] **9E2.4_q107** (múltipla escolha, fácil, contextualizada, fonte: ia) A urna da figura tem bolas do mesmo tamanho. Sorteando uma, qual é a probabilidade de sair uma bola preta?
+    - Figura: sorteio (Urna com 2 bolas de cor preta e 6 de cor branca.)
+    - A) 2/8  **(correta)**
+    - B) 2/6 (por que está errada: Comparou com as bolas da outra cor, não com o total.)
+    - C) 6/8 (por que está errada: Calculou a chance da outra cor.)
+    - D) 1/8 (por que está errada: Contou só uma bola preta.)
+    - Acerto: Correto! 2 de 8 bolas.
+    - Erro: Probabilidade = favoráveis sobre o total: 2/8.
+    - Obs.: ____________________
+
+- [ ] **9E2.4_q108** (numérica, fácil, contextualizada, fonte: ia) A roleta da figura tem partes iguais. Qual é a probabilidade, em porcentagem, de parar na cor azul?
+    - Figura: sorteio (Roleta com 4 partes iguais: azul, vermelha, vermelha, verde.)
+    - Resposta: **25** (forma pedida: decimal)
+    - Erro previsto 1: Contou as partes, sem transformar em porcentagem.
+    - Erro previsto 75: Calculou a chance de não sair essa cor.
+    - Acerto: Correto! 1 de 4 partes = 25%.
+    - Erro: Divida as partes azul pelo total (1/4) e multiplique por 100.
+    - Obs.: ____________________
+
+- [ ] **9E2.4_q109** (numérica, fácil, contextualizada, fonte: ia) A roleta da figura tem partes iguais. Qual é a probabilidade, em porcentagem, de parar na cor vermelha?
+    - Figura: sorteio (Roleta com 5 partes iguais: vermelha, amarela, amarela, amarela, azul.)
+    - Resposta: **20** (forma pedida: decimal)
+    - Erro previsto 1: Contou as partes, sem transformar em porcentagem.
+    - Erro previsto 80: Calculou a chance de não sair essa cor.
+    - Acerto: Correto! 1 de 5 partes = 20%.
+    - Erro: Divida as partes vermelha pelo total (1/5) e multiplique por 100.
+    - Obs.: ____________________
+
+- [ ] **9E2.4_q110** (numérica, fácil, contextualizada, fonte: ia) A roleta da figura tem partes iguais. Qual é a probabilidade, em porcentagem, de parar na cor verde?
+    - Figura: sorteio (Roleta com 10 partes iguais: verde, verde, verde, azul, azul, vermelha, vermelha, vermelha, vermelha, vermelha.)
+    - Resposta: **30** (forma pedida: decimal)
+    - Erro previsto 3: Contou as partes, sem transformar em porcentagem.
+    - Erro previsto 70: Calculou a chance de não sair essa cor.
+    - Acerto: Correto! 3 de 10 partes = 30%.
+    - Erro: Divida as partes verde pelo total (3/10) e multiplique por 100.
     - Obs.: ____________________
 
 ### 9E1.2: Representar dados em tabelas e gráficos

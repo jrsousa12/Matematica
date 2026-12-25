@@ -118,7 +118,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Uma operadora de celular oferece um plano de <strong>R$ 40,00 mensais</strong> mais <strong>R$ 1,50 por gigabyte</strong> extra usado. Se Marina pode gastar <strong>no máximo R$ 70,00</strong> no mês, qual inequação determina quantos gigabytes extras <em>g</em> ela pode usar?",
+    "enunciado": "A tabela mostra o plano de uma operadora de celular. Se Marina pode gastar <strong>no máximo R$ 70,00</strong> no mês, qual inequação determina quantos gigabytes extras <em>g</em> ela pode usar?",
     "alternativas": [
       "40 + 1,5g ≤ 70",
       "40 + 1,5g ≥ 70",
@@ -132,6 +132,29 @@
       "B": "≥ 70 indicaria gastar pelo menos 70 reais.",
       "C": "A taxa fixa é 40 e a variável por GB é 1,5g.",
       "D": "'No máximo 70' inclui a possibilidade de gastar exatamente 70 (≤)."
+    },
+    "arquivo": "questoes/9A1.2.json",
+    "habilidadeDoArquivo": "9A1.2",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Plano do celular",
+        "cabecalho": [
+          "Cobrança",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Mensalidade",
+            "R$ 40,00"
+          ],
+          [
+            "Cada gigabyte extra",
+            "R$ 1,50"
+          ]
+        ]
+      },
+      "descricao": "Tabela do plano: mensalidade de R$ 40,00 e R$ 1,50 por gigabyte extra."
     }
   },
   {
@@ -226,7 +249,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Em um concurso com 50 questões, cada acerto (<em>a</em>) vale 4 pontos e cada erro (<em>e</em>) desconta 1 ponto. Um candidato respondeu todas as 50 questões e obteve <strong>pelo menos 140 pontos</strong>. Qual sistema de sentenças descreve a situação?",
+    "enunciado": "A tabela mostra a pontuação de um concurso com 50 questões. Um candidato respondeu todas, com <em>a</em> acertos e <em>e</em> erros, e obteve <strong>pelo menos 140 pontos</strong>. Qual sistema de sentenças descreve a situação?",
     "alternativas": [
       "a + e = 50 e 4a + e ≥ 140",
       "a − e = 50 e 4a − e ≥ 140",
@@ -240,6 +263,29 @@
       "A": "O erro desconta 1 ponto (−e), não soma (+e).",
       "B": "A soma de acertos e erros é 50 (a + e = 50).",
       "C": "'Pelo menos 140' significa maior ou igual (≥ 140), não ≤."
+    },
+    "arquivo": "questoes/9A1.2.json",
+    "habilidadeDoArquivo": "9A1.2",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Concurso",
+        "cabecalho": [
+          "Resposta",
+          "Pontos"
+        ],
+        "linhas": [
+          [
+            "Acerto",
+            "ganha 4"
+          ],
+          [
+            "Erro",
+            "perde 1"
+          ]
+        ]
+      },
+      "descricao": "Tabela da pontuação: cada acerto ganha 4 pontos e cada erro perde 1 ponto."
     }
   },
   {
@@ -332,7 +378,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Um frete cobra R$ 30,00 fixos mais R$ 4,00 por quilômetro rodado. Se o cliente tem orçamento de no máximo R$ 110,00 (modelado por <strong>30 + 4x ≤ 110</strong>), qual é a distância máxima <em>x</em>, em km, que pode ser percorrida?",
+    "enunciado": "A tabela mostra o preço de um frete. Se o cliente pode gastar no máximo R$ 110,00, qual é a distância máxima <em>x</em>, em km, que pode ser percorrida?",
     "resposta": "20",
     "erros_previstos": [
       {
@@ -345,7 +391,30 @@
       }
     ],
     "explicacao_acerto": "Correto! 4x ≤ 110 − 30 → 4x ≤ 80 → x ≤ 20 km.",
-    "explicacao_erro": "30 + 4x ≤ 110 → 4x ≤ 80 → x ≤ 20 km."
+    "explicacao_erro": "30 + 4x ≤ 110 → 4x ≤ 80 → x ≤ 20 km.",
+    "arquivo": "questoes/9A1.2.json",
+    "habilidadeDoArquivo": "9A1.2",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Frete",
+        "cabecalho": [
+          "Cobrança",
+          "Valor"
+        ],
+        "linhas": [
+          [
+            "Taxa fixa",
+            "R$ 30,00"
+          ],
+          [
+            "Cada quilômetro",
+            "R$ 4,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela do frete: taxa fixa de R$ 30,00 e R$ 4,00 por quilômetro."
+    }
   },
   {
     "id": "9A1.2_q014",
@@ -1903,7 +1972,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "dificil",
     "contextualizada": false,
-    "enunciado": "Em uma loja, cada camiseta custa R$ 35,00 e há uma taxa fixa de entrega de R$ 15,00 por pedido. Se um cliente pagou R$ 225,00 no total, quantas camisetas ele comprou?",
+    "enunciado": "A tabela mostra os preços de uma loja. Um cliente fez um pedido de camisetas e pagou <strong>R$ 225,00</strong> no total. Quantas camisetas ele comprou?",
     "explicacao_acerto": "Correto! Montando 35x + 15 = 225 → 35x = 210 → x = 210 ÷ 35 = 6 camisetas.",
     "explicacao_erro": "A resposta certa é 6. Desconte a entrega (225 − 15 = 210) e divida pelo preço unitário: 210 ÷ 35 = 6.",
     "alternativas": [
@@ -1923,6 +1992,29 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9A1.2.json",
+    "habilidadeDoArquivo": "9A1.2",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Loja",
+        "cabecalho": [
+          "Item",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "Cada camiseta",
+            "R$ 35,00"
+          ],
+          [
+            "Entrega (por pedido)",
+            "R$ 15,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela da loja: camiseta a R$ 35,00 cada e entrega de R$ 15,00 por pedido."
     }
   }
 ]

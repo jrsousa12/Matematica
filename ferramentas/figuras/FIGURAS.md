@@ -14,7 +14,7 @@ Fração em círculos divididos em partes iguais (pizza); mais de um círculo pa
 
 Exemplo: `{"molde":"fracao_pizza","dados":{"partes":8,"pintadas":3}}`
 
-### `fracao_barra` (9N1.7, 9N1.8; usado 41x; impressão d292450f)
+### `fracao_barra` (9N1.7, 9N1.8; usado 43x; impressão d292450f)
 
 Fração em barras retangulares divididas em partes iguais; mais de uma barra para frações maiores que 1.
 
@@ -24,7 +24,7 @@ Fração em barras retangulares divididas em partes iguais; mais de uma barra pa
 
 Exemplo: `{"molde":"fracao_barra","dados":{"partes":5,"pintadas":7}}`
 
-### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 90x; impressão adf51ba2)
+### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 92x; impressão adf51ba2)
 
 Reta numérica com marcas igualmente espaçadas, subdivisões e pontos destacados com letra.
 
@@ -49,7 +49,7 @@ Exemplo: `{"molde":"raizes","dados":{"itens":[{"tipo":"quadrado","medida":81,"un
 
 ## Estatística: gráficos
 
-### `grafico_colunas` (9E1.2, 9E2.1, 9E2.2; usado 87x; impressão 164a6c22)
+### `grafico_colunas` (9E1.2, 9E2.1, 9E2.2; usado 89x; impressão 164a6c22)
 
 Gráfico de colunas (ou de barras deitadas), simples ou agrupado, com valores e legenda.
 
@@ -76,7 +76,7 @@ Gráfico de linhas (uma a quatro séries), com pontos marcados e valores.
 
 Exemplo: `{"molde":"grafico_linhas","dados":{"titulo":"Temperatura máxima (°C)","rotulos":["Seg","Ter","Qua","Qui","Sex"],"series":[{"valores":[24,27,25,30,28]}]}}`
 
-### `grafico_setores` (9E1.2, 9E2.1, 9N2.3; usado 35x; impressão 18b92cd4)
+### `grafico_setores` (9E1.2, 9E2.1, 9N2.3; usado 36x; impressão 18b92cd4)
 
 Gráfico de setores (pizza) com legenda e porcentagens calculadas a partir dos valores.
 
@@ -88,7 +88,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 599x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 651x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 
@@ -112,7 +112,7 @@ Exemplo: `{"molde":"pictograma","dados":{"titulo":"Garrafas recolhidas","valorIc
 
 ## Probabilidade: sorteio
 
-### `sorteio` (9E2.4; usado 32x; impressão 4b18ede8)
+### `sorteio` (9E2.4; usado 41x; impressão 4b18ede8)
 
 Sorteio para probabilidade: urna com bolas coloridas, roleta de partes iguais, as faces de um dado ou as faces de uma moeda.
 
@@ -164,7 +164,7 @@ Exemplo: `{"molde":"poligono","dados":{"lados":6,"nomes":true,"diagonais":true}}
 
 Exemplo: `{"molde":"angulo","dados":{"graus":50,"nomes":["A","O","B"]}}`
 
-### `retangulo` (9M2.2, 9M2.3; usado 35x; impressão 87d7a18b)
+### `retangulo` (9M2.2, 9M2.3; usado 43x; impressão 87d7a18b)
 
 Retângulo ou quadrado em escala, com medidas e malha opcional (contar quadradinhos de área).
 
@@ -250,7 +250,7 @@ Exemplo: `{"molde":"semelhantes","dados":{"lados":[4,3,2.5],"razao":1.5,"rotulos
 
 ## Plano cartesiano e malha
 
-### `plano_cartesiano` (9G2.8, 9G1.1, 9A1.5, 9A1.8, 9A2.5; usado 124x; impressão 0d64134a)
+### `plano_cartesiano` (9G2.8, 9G1.1, 9A1.5, 9A1.8, 9A2.5; usado 125x; impressão 0d64134a)
 
 Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (transformações) e gráficos de retas e parábolas.
 
@@ -305,7 +305,7 @@ Exemplo: `{"molde":"planificacao","dados":{"tipo":"cubo","celulas":[[0,0],[1,0],
 
 ## Álgebra
 
-### `balanca` (9A1.1, 9A1.2; usado 0x; impressão caab51b2)
+### `balanca` (9A1.1, 9A1.2; usado 8x; impressão caab51b2)
 
 Balança de dois pratos com caixas de valor desconhecido (x) e pesos numerados; equilibrada = equação.
 
@@ -316,7 +316,7 @@ Balança de dois pratos com caixas de valor desconhecido (x) e pesos numerados; 
 
 Exemplo: `{"molde":"balanca","dados":{"esquerda":["x","x",3],"direita":[11],"valorX":4}}`
 
-### `sequencia` (9A1.3; usado 0x; impressão 8855de05)
+### `sequencia` (9A1.3; usado 1x; impressão 8855de05)
 
 Sequência de figuras com bolinhas (em quadrado, triângulo ou linha), com a figura seguinte em branco ("?").
 

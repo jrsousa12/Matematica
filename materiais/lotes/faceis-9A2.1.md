@@ -97,3 +97,8 @@ A tabela mostra os passageiros levados por um táxi aquático, em uma relação 
 
 _Acerto:_ Correto! Cada unidade vale 12: 9 × 12 = 108.
 _Erro:_ Descubra o valor de 1 (12) e multiplique por 9.
+
+
+---
+**Aprovado em 2026-12-25:** 8 questões entraram no banco.
+IDs definitivos: 9A2.1_q103 → 9A2.1_q103; 9A2.1_q104 → 9A2.1_q104; 9A2.1_q105 → 9A2.1_q105; 9A2.1_q106 → 9A2.1_q106; 9A2.1_q107 → 9A2.1_q107; 9A2.1_q108 → 9A2.1_q108; 9A2.1_q109 → 9A2.1_q109; 9A2.1_q110 → 9A2.1_q110

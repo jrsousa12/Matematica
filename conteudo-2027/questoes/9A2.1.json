@@ -2539,5 +2539,429 @@
     "explicacao_erro": "Inversas: multiplique os dois valores conhecidos e divida pelo novo. 2 · x = 64, x = 32; 4 · x = 16, x = 4; 3 · x = 54, x = 18; 9 · x = 54, x = 6.",
     "uso": "pratica",
     "ativa": true
+  },
+  {
+    "id": "9A2.1_q103",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço dos pães, em uma relação de proporção direta. Quanto custam 10 pães? (resposta em reais)",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Padaria",
+        "cabecalho": [
+          "Pães",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "2",
+            "R$ 1,60"
+          ],
+          [
+            "4",
+            "R$ 3,20"
+          ],
+          [
+            "10",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Padaria: 2, R$ 1,60; 4, R$ 3,20; 10, ?."
+    },
+    "explicacao_acerto": "Correto! Cada unidade vale 0,8: 10 × 0,8 = 8.",
+    "explicacao_erro": "Descubra o valor de 1 (0,8) e multiplique por 10.",
+    "conta": "10*0,8",
+    "resposta": "8",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "9,2",
+        "motivo": "Somou a diferença, como se a relação fosse de adição."
+      },
+      {
+        "resposta": "3,2",
+        "motivo": "Repetiu o último valor da tabela."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q104",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o número de páginas feitas por uma impressora, em uma relação de proporção direta. Quantas páginas a impressora faz em 6 minutos?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Impressora",
+        "cabecalho": [
+          "Minutos",
+          "Páginas"
+        ],
+        "linhas": [
+          [
+            "1",
+            "15"
+          ],
+          [
+            "2",
+            "30"
+          ],
+          [
+            "6",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Impressora: 1, 15; 2, 30; 6, ?."
+    },
+    "explicacao_acerto": "Correto! Cada unidade vale 15: 6 × 15 = 90.",
+    "explicacao_erro": "Descubra o valor de 1 (15) e multiplique por 6.",
+    "conta": "6*15",
+    "resposta": "90",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "34",
+        "motivo": "Somou a diferença, como se a relação fosse de adição."
+      },
+      {
+        "resposta": "30",
+        "motivo": "Repetiu o último valor da tabela."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q105",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a distância percorrida por um ciclista, em uma relação de proporção direta. Quantos quilômetros o ciclista percorre em 4 horas?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Ciclista",
+        "cabecalho": [
+          "Horas",
+          "Quilômetros"
+        ],
+        "linhas": [
+          [
+            "1",
+            "18"
+          ],
+          [
+            "2",
+            "36"
+          ],
+          [
+            "4",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Ciclista: 1, 18; 2, 36; 4, ?."
+    },
+    "explicacao_acerto": "Correto! Cada unidade vale 18: 4 × 18 = 72.",
+    "explicacao_erro": "Descubra o valor de 1 (18) e multiplique por 4.",
+    "conta": "4*18",
+    "resposta": "72",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "38",
+        "motivo": "Somou a diferença, como se a relação fosse de adição."
+      },
+      {
+        "resposta": "36",
+        "motivo": "Repetiu o último valor da tabela."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q106",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a farinha usada em uma receita de bolo, em uma relação de proporção direta. Quantas xícaras de farinha são usadas em 5 bolos?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Receita",
+        "cabecalho": [
+          "Bolos",
+          "Xícaras de farinha"
+        ],
+        "linhas": [
+          [
+            "1",
+            "3"
+          ],
+          [
+            "2",
+            "6"
+          ],
+          [
+            "5",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Receita: 1, 3; 2, 6; 5, ?."
+    },
+    "explicacao_acerto": "Correto! Cada unidade vale 3: 5 × 3 = 15.",
+    "explicacao_erro": "Descubra o valor de 1 (3) e multiplique por 5.",
+    "conta": "5*3",
+    "resposta": "15",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "9",
+        "motivo": "Somou a diferença, como se a relação fosse de adição."
+      },
+      {
+        "resposta": "6",
+        "motivo": "Repetiu o último valor da tabela."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q107",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o preço de uma fruta na feira, em uma relação de proporção direta. Quanto custam 5 quilos? (resposta em reais)",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Feira",
+        "cabecalho": [
+          "Quilos",
+          "Preço"
+        ],
+        "linhas": [
+          [
+            "1",
+            "R$ 7,00"
+          ],
+          [
+            "3",
+            "R$ 21,00"
+          ],
+          [
+            "5",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Feira: 1, R$ 7,00; 3, R$ 21,00; 5, ?."
+    },
+    "explicacao_acerto": "Correto! Cada unidade vale 7: 5 × 7 = 35.",
+    "explicacao_erro": "Descubra o valor de 1 (7) e multiplique por 5.",
+    "conta": "5*7",
+    "resposta": "35",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "23",
+        "motivo": "Somou a diferença, como se a relação fosse de adição."
+      },
+      {
+        "resposta": "21",
+        "motivo": "Repetiu o último valor da tabela."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q108",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra a água que sai de uma torneira, em uma relação de proporção direta. Quantos litros saem da torneira em 8 minutos?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Torneira",
+        "cabecalho": [
+          "Minutos",
+          "Litros"
+        ],
+        "linhas": [
+          [
+            "2",
+            "18"
+          ],
+          [
+            "3",
+            "27"
+          ],
+          [
+            "8",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Torneira: 2, 18; 3, 27; 8, ?."
+    },
+    "explicacao_acerto": "Correto! Cada unidade vale 9: 8 × 9 = 72.",
+    "explicacao_erro": "Descubra o valor de 1 (9) e multiplique por 8.",
+    "conta": "8*9",
+    "resposta": "72",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "32",
+        "motivo": "Somou a diferença, como se a relação fosse de adição."
+      },
+      {
+        "resposta": "27",
+        "motivo": "Repetiu o último valor da tabela."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q109",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra o número de cartões nas caixas de uma gráfica, em uma relação de proporção direta. Quantos cartões há em 6 caixas?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Gráfica",
+        "cabecalho": [
+          "Caixas",
+          "Cartões"
+        ],
+        "linhas": [
+          [
+            "1",
+            "250"
+          ],
+          [
+            "2",
+            "500"
+          ],
+          [
+            "6",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Gráfica: 1, 250; 2, 500; 6, ?."
+    },
+    "explicacao_acerto": "Correto! Cada unidade vale 250: 6 × 250 = 1500.",
+    "explicacao_erro": "Descubra o valor de 1 (250) e multiplique por 6.",
+    "conta": "6*250",
+    "resposta": "1500",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "504",
+        "motivo": "Somou a diferença, como se a relação fosse de adição."
+      },
+      {
+        "resposta": "500",
+        "motivo": "Repetiu o último valor da tabela."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
+  },
+  {
+    "id": "9A2.1_q110",
+    "habilidade": "9A2.1",
+    "tipo": "numerica",
+    "dificuldade": "facil",
+    "contextualizada": true,
+    "enunciado": "A tabela mostra os passageiros levados por um táxi aquático, em uma relação de proporção direta. Quantos passageiros o barco leva em 9 viagens?",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Táxi aquático",
+        "cabecalho": [
+          "Viagens",
+          "Passageiros"
+        ],
+        "linhas": [
+          [
+            "2",
+            "24"
+          ],
+          [
+            "5",
+            "60"
+          ],
+          [
+            "9",
+            "?"
+          ]
+        ]
+      },
+      "descricao": "Tabela Táxi aquático: 2, 24; 5, 60; 9, ?."
+    },
+    "explicacao_acerto": "Correto! Cada unidade vale 12: 9 × 12 = 108.",
+    "explicacao_erro": "Descubra o valor de 1 (12) e multiplique por 9.",
+    "conta": "9*12",
+    "resposta": "108",
+    "forma": "decimal",
+    "erros_previstos": [
+      {
+        "resposta": "64",
+        "motivo": "Somou a diferença, como se a relação fosse de adição."
+      },
+      {
+        "resposta": "60",
+        "motivo": "Repetiu o último valor da tabela."
+      }
+    ],
+    "uso": "pratica",
+    "ativa": true,
+    "fonte": {
+      "tipo": "ia"
+    }
   }
 ]

@@ -6,7 +6,36 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Duas expressões algébricas são equivalentes quando produzem sempre o mesmo resultado para qualquer valor atribuído às variáveis, mesmo escritas de formas diferentes."
+        "texto": "Duas expressões algébricas são equivalentes quando produzem sempre o mesmo resultado para qualquer valor atribuído às variáveis, mesmo escritas de formas diferentes.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Mesmo valor",
+            "cabecalho": [
+              "x",
+              "2(x + 3)",
+              "2x + 6"
+            ],
+            "linhas": [
+              [
+                1,
+                8,
+                8
+              ],
+              [
+                2,
+                10,
+                10
+              ],
+              [
+                5,
+                16,
+                16
+              ]
+            ]
+          },
+          "descricao": "Tabela mostrando que 2(x + 3) e 2x + 6 dão o mesmo resultado para x igual a 1, 2 e 5."
+        }
       },
       {
         "tipo": "exemplo",
