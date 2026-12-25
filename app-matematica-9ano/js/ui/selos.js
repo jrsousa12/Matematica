@@ -1,5 +1,5 @@
 // Selos de conquista nas telas: desenho com o movimento de cada nível, coleção no Perfil (os que faltam em silhueta),
-// selo grande ao tocar e "Novo selo" no Resultado. Desenhos em icons/selos/ (feitos em materiais/selos/gerador/).
+// selo grande ao tocar e "Novo selo" no Resultado. Desenhos em icons/selos/: um centro e uma moldura por área e nível (V2.4 do professor, materiais/pranchas-selos/).
 
 import { resumoSelos, AREAS_SELOS, NIVEIS_SELOS } from '../motor/selos.js';
 import { abrirModal, esc, plural } from './comum.js';
@@ -9,14 +9,15 @@ const ARQUIVO = ['1-bronze', '2-prata', '3-ouro', '4-cristal', '5-lendario'];
 const area = (id) => AREAS_SELOS.find((a) => a.id === id);
 const perfeitas = (n) => plural(n, 'rodada perfeita', 'rodadas perfeitas');
 
-// vivo = com o movimento do nível (só no selo grande; na coleção todos ficam parados).
+// vivo = com o movimento do nível (só no selo grande; na coleção todos ficam parados). Bronze, Prata e Ouro nunca se movem.
 export function desenhoSelo(idArea, nivel, { ganho = true, vivo = false } = {}) {
   const img = (nome) => `<img src="icons/selos/${nome}.svg" alt="" loading="lazy" decoding="async">`;
   const anima = vivo && ganho;
-  return `<span class="selo-area selo-area--${nivel}${ganho ? '' : ' selo-area--falta'}${anima ? ' selo-area--vivo' : ''}" aria-hidden="true">
+  const desenho = `${area(idArea).desenho}-${ARQUIVO[nivel - 1]}`;
+  return `<span class="selo-area selo-area--${nivel}${ganho ? '' : ' selo-area--falta'}${anima ? ' selo-area--vivo' : ''}" data-area="${idArea}" aria-hidden="true">
     ${anima && nivel === 5 ? '<i class="selo-area__raios"></i>' : ''}${anima && nivel >= 4 ? '<i class="selo-area__aura"></i>' : ''}
-    ${img(`centro-${area(idArea).desenho}`)}${img(`moldura-${ARQUIVO[nivel - 1]}`)}
-    ${anima && nivel >= 3 ? '<i class="selo-area__luz"></i>' : ''}${anima && nivel === 5 ? '<b></b><b></b><b></b><b></b><b></b>' : ''}</span>`;
+    ${img(`centro-${desenho}`)}${img(`moldura-${desenho}`)}
+    ${anima && nivel >= 4 ? `<i class="selo-area__luz"></i>${'<b></b>'.repeat(nivel === 5 ? 5 : 3)}` : ''}</span>`;
 }
 
 // O que falta para o próximo selo da área.
