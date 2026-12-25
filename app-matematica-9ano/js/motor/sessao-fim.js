@@ -155,3 +155,5 @@ export async function concluirSessao(sessao) {
 }
 
 export const ultimoResultado = () => repo.obterConfig('ultimo_resultado');
+// A animação do troféu novo aparece uma vez só, mesmo que o aluno reabra o Resultado.
+export const marcarTrofeuVisto = (r) => repo.definirConfig('ultimo_resultado', { ...r, trofeuVisto: true });

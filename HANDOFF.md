@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (24/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.33.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) e a 2.33.0 (bolinha do Simulado, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
+| App do aluno | **`teste` em 2.34.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) e a 2.34.0 (troféu em 3D, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
@@ -60,7 +60,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 2 | Correção: tela de verdadeiro ou falso | ✅ app 2.32.0 (`teste`): opção A, dois blocos iguais e altos |
 | 3 | Correção: destaque nos botões "Voltar" e seta no topo | ✅ app 2.32.0 (`teste`): opção A (contorno, relevo e seta) e seta no topo da Loja, da habilidade e do Plano da véspera. Sem mudança: "Cancelar", "Fechar", "Agora não", "Anterior/Seguinte" e a meta de treino seguem como texto |
 | 4 | Bolinha de notificação no Simulado até o aluno concluir (mini da semana; o de código só depois de digitado) | ✅ app 2.33.0 (`teste`): vermelha, apagada antes da missão do dia (prévia: https://claude.ai/artifact/D2kTJEYBNXz7y71w3gPafp) |
-| 5 | Troféu que surge pequeno, gira e cresce, para com brilho e cintilações e vai para o seu lugar | Prévia enviada, aguardando aprovação: 3D https://claude.ai/artifact/BvTq36GfFswVnqm266Hkin (pedida pelo professor) e a primeira, plana, https://claude.ai/artifact/Bfz1V232KVTSfZYbMpsJkJ |
+| 5 | Troféu que surge pequeno, gira e cresce, para com brilho e cintilações e vai para o seu lugar | ✅ app 2.34.0 (`teste`): em 3D, acabamento B "Brinquedo", base na cor do bimestre; só no troféu novo e uma vez só; o Perfil usa o mesmo desenho parado (prévia: https://claude.ai/artifact/BvTq36GfFswVnqm266Hkin) |
 | 6 | Estrelas do Mapa cintilando com movimento leve (hoje só pulsam a de agora e as que brilham) | A fazer |
 | 7 | Confete mais lento e fluido (hoje 28 peças em 1,8 s, `js/ui/festa.js`) | A fazer |
 | 8 | Animação de atualização enquanto o app carrega | A fazer |
@@ -74,6 +74,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 00a. **Bolinha do Simulado (app 2.33.0, no `teste`):** olhar no celular.
+00b. **Troféu em 3D (app 2.34.0, no `teste`):** vencer o chefão no celular e dizer se o movimento está fluido.
 00. **Correções (app 2.32.0, no `teste`):** olhar no celular; e dizer se "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno.
 0. **Figurinhas e cartas V4 (app 2.28.0):** testar no app de teste e dizer se passa ao principal.
 0b. **Miniaturas dos jogos e laboratórios (app 2.29.0, no `teste`):** olhar no celular e dizer se passa ao principal.

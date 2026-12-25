@@ -17,7 +17,7 @@ import { htmlSelos, ligarSelos } from './selos.js';
 import { bloco } from './blocos-aba.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
-import { svgTrofeu } from './chefao-svg.js';
+import { htmlTrofeu } from './chefao-svg.js';
 import { chaveDoAluno } from '../util/aluno-ativo.js';
 
 // Seções longas do Perfil abertas só na primeira visita (P7b-2); depois, fechadas até o aluno abrir.
@@ -136,7 +136,7 @@ export async function render(container, params, ctx) {
         <summary><h2>Troféus dos bimestres (${r.trofeus.filter((t) => t.conquistado).length} de ${r.trofeus.length})</h2></summary>
         <div class="trofeus-grade">${r.trofeus.map((t) => `
           <div class="trofeu-card ${t.conquistado ? 'trofeu-card--ganho' : 'trofeu-card--falta'}" data-bimestre="${t.bimestre}">
-            ${svgTrofeu(t.conquistado)}<strong>${esc(t.nome)}</strong>
+            ${htmlTrofeu(t.bimestre, t.conquistado)}<strong>${esc(t.nome)}</strong>
             <span class="pequeno">${t.sub}</span>
             <span class="pequeno suave">${t.conquistado ? `Conquistado em ${formatarDiaBr(t.data)}` : 'Vença o chefão do bimestre'}</span>
           </div>`).join('')}</div>

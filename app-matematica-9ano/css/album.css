@@ -104,7 +104,6 @@
 }
 
 .trofeu-card strong { color: var(--texto); font-size: 0.9rem; }
-.trofeu-card__svg { width: 52px; height: 52px; }
 
 /* Cartas colecionáveis (F7.6): desenho grande ao abrir e aviso de carta nova no resultado */
 .carta__desenho { display: flex; justify-content: center; color: var(--cor-primaria); }

@@ -1,7 +1,7 @@
 // Resumo pós-sessão: acertos, XP, moedas, sequência, habilidades dominadas, medalhas e conquistas.
 // Nos simulados, também os acertos por habilidade e a revisão das erradas (resultado-simulado.js).
 
-import { ultimoResultado } from '../motor/sessao-fim.js';
+import { marcarTrofeuVisto, ultimoResultado } from '../motor/sessao-fim.js';
 import { listarHabilidades } from '../db/hab-repo.js';
 import { infoBadge } from '../motor/gamification.js';
 import { iniciarRefazerErros, sessaoEmAndamento } from '../motor/sessao.js';
@@ -10,7 +10,9 @@ import { blocoSimulado } from './resultado-simulado.js';
 import { blocoTreinou, blocoRevisar, revelarRecompensas } from './resultado-ceu.js';
 import { blocoRelampago } from './resultado-relampago.js';
 import { botaoCompartilhar, ligarCompartilhar } from './compartilhar.js';
-import { svgTrofeu } from './chefao-svg.js';
+import { htmlTrofeu } from './chefao-svg.js';
+import { festaDoTrofeu } from './trofeu-festa.js';
+import { confete } from './festa.js';
 import { blocoCartaNova, ligarCartaNova } from './cartas.js';
 import { blocoSelosNovos } from './selos.js';
 import { palavra, visualAtual } from './visual.js';
@@ -37,7 +39,7 @@ function blocoChefao(r) {
   if (!c) return '';
   if (c.venceu) {
     return `<section class="card card--destaque centro pilha-sm recompensa" data-bimestre="${c.bimestre}" data-som="vitoria" data-festa>
-      <div style="color:var(--bim)">${svgTrofeu(true)}</div>
+      ${htmlTrofeu(c.bimestre, true, true)}
       <h2>Chefão derrotado!</h2>
       <p>${c.novoTrofeu ? 'Você conquistou o troféu deste bimestre! Veja no seu Perfil.' : 'Vitória confirmada contra o chefão do bimestre!'}</p>
     </section>`;
@@ -52,6 +54,26 @@ function blocoDiagnostica(r, titulos) {
   return `<section class="card pilha-sm"><h2>Por onde começar</h2>
     <ul class="lista-simples">${r.diagnostica.map((d) => `<li><strong>${esc(titulos.get(d.habilidade) || d.habilidade)}</strong>:
       ${d.acertos} de ${d.total}, ${INICIO[d.inicio] || 'prática normal'}</li>`).join('')}</ul></section>`;
+}
+
+// Troféu novo: primeiro a animação dele (uma vez só), depois as outras recompensas e os baús.
+async function recompensas(container, r) {
+  const alvo = r.chefao?.novoTrofeu && !r.trofeuVisto && container.querySelector('.trofeu-img');
+  if (alvo) {
+    marcarTrofeuVisto(r);
+    const festa = festaDoTrofeu(r.chefao.bimestre, alvo);
+    if (festa) {
+      const cartao = alvo.closest('.recompensa');
+      cartao.classList.remove('recompensa'); // já vai estar à vista quando o troféu pousar
+      container.querySelectorAll('.recompensa').forEach((el) => el.classList.add('recompensa--espera'));
+      await festa;
+      if (!location.hash.startsWith('#/resultado') || !container.contains(cartao)) return; // o aluno saiu no meio: os baús esperam
+      cartao.classList.add('trofeu-pousou');
+      confete(cartao);
+    }
+  }
+  mostrarBausPendentes(); // P5d: baú pequeno da missão da trilha e grande das 3 missões, por cima do Resultado
+  revelarRecompensas(container, r.tipo);
 }
 
 export async function render(container, params, { navegar } = {}) {
@@ -82,6 +104,7 @@ export async function render(container, params, { navegar } = {}) {
         <div class="indicador indicador--moeda"><strong>+${r.moedas}</strong><span class="pequeno">moedas</span></div>
         <div class="indicador indicador--streak"><strong>${r.streak}</strong><span class="pequeno">dias seguidos</span></div>
       </div>`}
+      ${blocoChefao(r)}
       ${r.jaFeito ? '' : blocoSelosNovos(r)}
       ${r.subiuNivel ? `<section class="card card--destaque centro recompensa" data-som="nivel" data-festa><h2>Você chegou ao nível ${r.nivel}!</h2></section>` : ''}
       ${r.dominadas.length ? `<section class="card card--destaque centro pilha-sm recompensa" data-som="dominio" data-festa><h2>Habilidade dominada!</h2>
@@ -91,7 +114,6 @@ export async function render(container, params, { navegar } = {}) {
         <section class="card centro pilha-sm recompensa">${htmlMedalha(m.medalha)}<p><strong>Medalha de ${m.medalha}</strong>
         <br><span class="pequeno suave">${esc(titulos.get(m.habilidade) || m.habilidade)}</span></p></section>`).join('')}
       ${carta.html}
-      ${blocoChefao(r)}
       ${blocoRelampago(r)}
       ${diag ? '' : blocoTreinou(r, titulos)}
       ${blocoRevisar(r)}
@@ -107,8 +129,7 @@ export async function render(container, params, { navegar } = {}) {
       <a class="botao${r.erradas?.length ? ' botao--secundario botao--voltar' : ''}" href="#/home">${palavra('voltar')}</a>
       <a class="botao botao--fantasma" href="#/mapa">Ver o ${palavra('mapa').toLowerCase()}</a>
     </div>`;
-  mostrarBausPendentes(); // P5d: baú pequeno da missão da trilha e grande das 3 missões, por cima do Resultado
-  revelarRecompensas(container, r.tipo);
+  recompensas(container, r);
   ligarCompartilhar(container, r);
   ligarCartaNova(container, carta.cartas);
   container.querySelector('#refazer-erros')?.addEventListener('click', async (e) => {

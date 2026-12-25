@@ -1,0 +1,39 @@
+/* Troféu do bimestre: imagem parada (Resultado e Perfil) e animação do troféu novo (js/ui/trofeu-festa.js).
+   A cena é sempre um céu à noite, em qualquer visual: cores --bau-* e --trofeu-* de tokens.css. */
+.trofeu-img { width: 72px; height: 72px; margin-inline: auto; object-fit: contain; }
+.trofeu-img--grande { width: 104px; height: 104px; }
+.trofeu-img--falta { filter: grayscale(1); opacity: 0.85; }
+.trofeu-pousou { animation: trofeu-pousou 0.55s ease; }
+@keyframes trofeu-pousou { 35% { transform: scale(1.04); } }
+
+.trofeu-festa { position: fixed; inset: 0; z-index: 150; overflow: hidden; text-align: center; color: var(--bau-texto); }
+.trofeu-festa__veu { position: absolute; inset: 0; background: var(--bau-ceu-1); opacity: 0.95; transition: opacity 0.35s; }
+.trofeu-festa[data-fase="voa"] .trofeu-festa__veu { opacity: 0; }
+.trofeu-festa__trofeu { position: absolute; left: 0; top: 0; width: 260px; height: 260px; opacity: 0; will-change: transform; }
+
+.trofeu-festa__luz { position: absolute; left: 50%; top: 42%; opacity: 0; transition: opacity 0.35s; }
+.trofeu-festa[data-fase="brilha"] .trofeu-festa__luz { opacity: 1; }
+.trofeu-festa__luz > * { position: absolute; transform: translate(-50%, -50%); }
+.trofeu-festa__raios {
+  width: 440px; height: 440px; border-radius: 50%; animation: trofeu-roda 9s linear infinite;
+  background: repeating-conic-gradient(var(--trofeu-raio) 0 9deg, transparent 9deg 30deg);
+  -webkit-mask: radial-gradient(#000 20%, transparent 68%); mask: radial-gradient(#000 20%, transparent 68%);
+}
+.trofeu-festa__halo { width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(var(--trofeu-halo), transparent 70%); animation: trofeu-respira 1.1s ease-in-out infinite alternate; }
+.trofeu-festa__cintila { left: var(--x); top: var(--y); width: var(--t); height: var(--t); fill: var(--bau-texto); animation: trofeu-cintila 0.8s ease-in-out var(--d) infinite both; }
+@keyframes trofeu-roda { to { transform: translate(-50%, -50%) rotate(360deg); } }
+@keyframes trofeu-respira { to { transform: translate(-50%, -50%) scale(1.14); } }
+@keyframes trofeu-cintila {
+  0%, 100% { opacity: 0; transform: translate(-50%, -50%) scale(0.2); }
+  50% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(45deg); }
+}
+
+.trofeu-festa__titulo { position: absolute; left: 0; right: 0; top: calc(42% + 140px); padding: 0 var(--esp-4); opacity: 0; transition: opacity 0.35s; }
+.trofeu-festa[data-fase="brilha"] .trofeu-festa__titulo { opacity: 1; }
+.trofeu-festa__titulo h2 { margin: 0; font-family: var(--fonte-titulo, inherit); font-weight: var(--peso-titulo); font-size: 1.9rem; line-height: 1.1; color: var(--bau-metal); }
+.trofeu-festa__titulo p { margin: 0; color: var(--bau-texto); }
+.trofeu-festa__pular {
+  position: absolute; left: 50%; bottom: calc(var(--esp-4) + env(safe-area-inset-bottom)); transform: translateX(-50%);
+  min-width: 96px; min-height: 44px; border: 2px solid var(--bau-texto-suave); border-radius: 22px; background: none; color: var(--bau-texto); font: inherit; cursor: pointer;
+}
+.trofeu-festa[data-fase="voa"] .trofeu-festa__pular { visibility: hidden; }

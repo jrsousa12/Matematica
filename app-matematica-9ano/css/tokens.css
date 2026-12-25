@@ -30,6 +30,7 @@
   /* Baú das missões (P5d): madeira, metal e luz, iguais em todo visual e tema (a tela do baú é sempre um céu à noite) */
   --bau-madeira: #b8642a; --bau-madeira-clara: #d07a38; --bau-madeira-escura: #7a3b12;
   --bau-metal: #ffd23f; --bau-luz: #ffe45c; --bau-contorno: #0a0e33;
+  --trofeu-raio: rgba(255, 214, 90, 0.38); --trofeu-halo: rgba(255, 226, 130, 0.75);
   --bau-ceu-1: #0b1240; --bau-ceu-2: #341470; --bau-texto: #ffffff; --bau-texto-suave: #c9d2ff;
   --selo-brilho: #ffffffd9; --selo-estrela: #ffffff; --selo-raio: #ffd23f70; --selo-aura-azul: #7cc4ffb0; --selo-aura-lilas: #b98cffb8;
   --selo-silhueta: brightness(0);

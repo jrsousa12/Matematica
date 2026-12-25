@@ -5,7 +5,7 @@ import { instalarBancoFalso } from './auxiliar-banco-falso.mjs';
 
 instalarBancoFalso();
 const { ilhaTopoSvg, previaVisualSvg } = await import('../js/ui/visuais-ilustra.js');
-const { svgChefao, svgTrofeu } = await import('../js/ui/chefao-svg.js');
+const { svgChefao, htmlTrofeu } = await import('../js/ui/chefao-svg.js');
 const { cardMini, cardMiniHoje } = await import('../js/ui/home-simulado.js');
 
 test('ilha do topo do Arquipélago: bimestre, nome e as duas ilhas na neblina', () => {
@@ -34,9 +34,11 @@ test('Chefão: um desenho por bimestre, e bimestre desconhecido cai no 1', () =>
   assert.equal(svgChefao(9), svgChefao(1));
 });
 
-test('troféu: conquistado fica mais forte que o que falta', () => {
-  assert.match(svgTrofeu(true), /opacity="0\.28"/);
-  assert.match(svgTrofeu(false), /opacity="0\.1"/);
+test('troféu: um desenho por bimestre, e o que falta fica em cinza', () => {
+  assert.match(htmlTrofeu(3, true), /trofeu-3\.webp/);
+  assert.doesNotMatch(htmlTrofeu(3, true), /--falta|--grande/);
+  assert.match(htmlTrofeu(3, false), /trofeu-img--falta/);
+  assert.match(htmlTrofeu(1, true, true), /trofeu-img--grande/);
 });
 
 test('mini-simulado na Início: só aparece quando dá para fazer agora', () => {
