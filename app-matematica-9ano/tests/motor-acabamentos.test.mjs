@@ -1,0 +1,68 @@
+// Acabamentos das figurinhas e das cartas (V4): regras e desenhos.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { ACABAMENTOS, nivelDaFigurinha, nivelDaCarta, acertosDoNivel, proximoDaCarta, acabamentoAtual } from '../js/motor/acabamentos.js';
+import { FIGURINHAS, CARTAS, svgDaFigurinha, svgDaCarta, SVG_BLOQUEADA, comoImagem } from '../js/ui/colecao/desenhar.js';
+
+const dados = (f) => JSON.parse(readFileSync(new URL(`../js/data/${f}`, import.meta.url), 'utf8'));
+
+test('figurinha: bronze, prata e ouro dão Vibrante, Vitral e Metálico; sem medalha não ganha', () => {
+  assert.deepEqual([null, 'bronze', 'prata', 'ouro'].map((medalha) => nivelDaFigurinha({ medalha, situacao: 'pratica' })), [0, 1, 2, 3]);
+  assert.equal(nivelDaFigurinha(undefined), 0);
+  assert.equal(nivelDaFigurinha({ situacao: 'dominada', medalha: null }), 2, 'dominada em dados antigos vale prata');
+  assert.equal(nivelDaFigurinha({ situacao: 'reforco', medalha: 'ouro' }), 3, 'caiu para reforço: não perde o acabamento');
+});
+
+test('carta: 1×, 1,5× e 2× a meta, arredondando para cima', () => {
+  assert.deepEqual([9, 10, 14, 15, 19, 20].map((a) => nivelDaCarta(10, a)), [0, 1, 1, 2, 2, 3]);
+  assert.equal(acertosDoNivel(25, 2), 38);
+  assert.deepEqual([37, 38].map((a) => nivelDaCarta(25, a)), [1, 2]);
+  assert.equal(acertosDoNivel(1000, 3), 2000);
+});
+
+test('carta do baú: Vibrante antes da meta, e segue a mesma régua depois', () => {
+  assert.equal(nivelDaCarta(500, 3, true), 1);
+  assert.equal(nivelDaCarta(500, 750, true), 2);
+});
+
+test('próximo acabamento da carta: nome e quantos acertos faltam; null no Metálico', () => {
+  const p = (...a) => { const r = proximoDaCarta(...a); return r && [r.id, r.faltam]; };
+  assert.deepEqual(p(10, 4), ['vibrante', 6]);
+  assert.deepEqual(p(10, 12), ['vitral', 3]);
+  assert.deepEqual(p(10, 0, true), ['vitral', 15]);
+  assert.equal(p(10, 20), null);
+});
+
+test('acabamento que aparece: o escolhido, se já foi ganho; senão o maior', () => {
+  assert.equal(acabamentoAtual(3, 'vibrante'), 'vibrante');
+  assert.equal(acabamentoAtual(1, 'metalico'), 'vibrante', 'escolha ainda não ganha não vale');
+  assert.equal(acabamentoAtual(2), 'vitral');
+  assert.equal(acabamentoAtual(2, 'inventado'), 'vitral');
+  assert.equal(acabamentoAtual(0, 'vibrante'), null);
+});
+
+test('um desenho para cada habilidade e para cada carta, sem sobra', () => {
+  const codigos = dados('2027/indice.json').habilidades.map((h) => h.codigo);
+  assert.deepEqual(Object.keys(FIGURINHAS).sort(), [...codigos].sort());
+  for (const c of dados('cartas.json').cartas) assert.ok(CARTAS[c.imagem.match(/(\w+)\.svg$/)[1]], `${c.nome}: falta o desenho`);
+});
+
+test('todo desenho sai inteiro nos 3 acabamentos: sem texto, sem valor vazio e com todas as cores definidas', () => {
+  const vistos = new Set();
+  const todos = [...Object.keys(FIGURINHAS).map((k) => [k, svgDaFigurinha]), ...Object.keys(CARTAS).map((k) => [k, svgDaCarta])];
+  for (const [chave, desenhar] of todos) for (const { id } of ACABAMENTOS) {
+    const svg = desenhar(chave, id);
+    assert.doesNotMatch(svg, /undefined|NaN|<text|<script|\son\w+=/, `${chave} ${id}`);
+    const ids = [...svg.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+    assert.equal(new Set(ids).size, ids.length, `${chave} ${id}: id repetido`);
+    for (const [, alvo] of svg.matchAll(/url\(#([^)]+)\)/g)) assert.ok(ids.includes(alvo), `${chave} ${id}: falta ${alvo}`);
+    vistos.add(svg);
+  }
+  assert.equal(vistos.size, todos.length * 3, 'nenhum desenho repetido');
+  assert.equal(svgDaFigurinha('9X9.9', 'vitral') + svgDaCarta('ninguem', 'vitral'), '');
+});
+
+test('a imagem leva o SVG dentro do próprio endereço', () => {
+  assert.equal(decodeURIComponent(comoImagem(SVG_BLOQUEADA).replace('data:image/svg+xml,', '')), SVG_BLOQUEADA);
+});

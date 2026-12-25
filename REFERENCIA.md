@@ -263,6 +263,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **25/12 (sem versão nova):** figurinhas e cartas V4: 9 desenhos corrigidos e aprovados; regras e desenhos no código, com teste, ainda fora das telas.
 - **24/12, app 2.26.6 (`teste`):** aprovadas 14 figuras de álgebra, 50 questões fáceis com figura e 22 figuras em lições do 2º bimestre.
 - **24/12, app 2.26.5: passagem ao `main`** (antes 2.26.3), com as falas revisadas e as figurinhas novas.
 - **24/12, 2.26.5 (só no `teste`):** as 59 figurinhas trocadas pelas novas do professor, com as cores novas de Geometria e Estatística.
@@ -419,6 +420,10 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 - **Regra (aprovada):** 8 acessórios, só no baú grande, 1 em 10 (`TABELA` em `js/motor/bau.js`, 2 de 20 partes), sem repetir; com os 8 ganhos, vira +25 moedas. Um em uso por vez.
 - **Guardado:** ganhos na config `acessorios`; o que está em uso, na aparência do aluno (`mat9_aparencia`). Cartas do baú e acessórios vão no campo opcional `bau` do arquivo exportado (antes as cartas do baú se perdiam na troca de celular).
 - **Código:** `js/motor/acessorios.js` (lista e `vestirSvg`), `js/ui/mascote.js` (`carregarPose` já lê a peça; `vestirDeNovo` troca em todos os astronautas da tela), `js/ui/perfil-acessorios.js`, `css/acessorios.css`. Desenhos: `materiais/acessorios/gerar.py`, copiados para `icons/acessorios/`. Testes: `motor-acessorios.test.mjs`, `e2e-acessorios.mjs [--fotos]`.
+
+### Acabamentos das figurinhas e cartas, V4 (25/12/2026)
+
+Um desenho por item e 3 acabamentos que só trocam as cores (`js/ui/colecao/`); números desenhados como traço (`tracos.js`), sem `<text>`. Figurinha pela medalha (bronze, prata, ouro), e não por taxa de acerto: com a regra antiga quase só sairia o Vitral. Carta por 1×, 1,5× e 2× a meta (3× pediria 3.000 acertos na última). O nível é calculado na hora, porque nunca cai; só a escolha do aluno precisa ser guardada. Não criar SVG por acabamento.
 
 ### Desenhos do refinamento (24/12/2026, app 2.25.0)
 - **Poses do astronauta** (`icons/mascotes/`, cópias de `materiais/mascotes-v20/poses-25-astronauta/`): apontando 08, dica 10, duvida 14, caminhando 16, pulando 17, relogio 20, surpreso 23, vitoria 24. Pose nova entra em `POSES` (`js/motor/falas.js`) e no `sw.js`.

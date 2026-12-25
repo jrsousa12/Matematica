@@ -40,9 +40,12 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **PASSADO AO MAIN em 24/12/2026 (app 2.26.3, painel 1.18.0), por ordem do professor:** `antes-do-main` disse PODE (54 testes de tela, 100% de cobertura); atualização de um celular com a 1.44.3 e progresso conferida, sem perda. Para voltar: o `main` anterior era `fd4b1f0`.
 
-**Feito (app 2.26.6, no `teste`):** lotes aprovados pelo professor: 14 figuras em álgebra, 50 questões fáceis com figura e 22 figuras nas lições do 2º bimestre. A instrução "V4" das figurinhas ficou parada ("aguarde").
+**Feito (app 2.26.6, no `teste`):** lotes aprovados pelo professor: 14 figuras em álgebra, 50 questões fáceis com figura e 22 figuras nas lições do 2º bimestre. 
+
+**Em andamento (25/12/2026): figurinhas e cartas V4, com 3 acabamentos.** Aprovado pelo professor: os desenhos (`materiais/pranchas-figurinhas-v4/desenhos-aprovados.html`), figurinha pela medalha (bronze = Vibrante, prata = Vitral, ouro = Metálico) e carta por 1×, 1,5× e 2× a meta. **Pronto, com teste, mas ainda não ligado às telas:** `js/motor/acabamentos.js` e `js/ui/colecao/`. **Espera o professor:** a prévia das telas (`previa-telas.html` na mesma pasta) e o texto e a meta das 4 cartas novas (`materiais/lotes/cartas-novas-v4.md`). **Falta depois:** ligar em `album.js`, `cartas.js`, `cartas-svg.js` e Baú; guardar a escolha do aluno (config, exportação e restauração); tirar os SVG de `icons/figurinhas` e `icons/cartas` e do `sw.js`; subir a versão; testes de tela.
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+0. **Figurinhas e cartas V4:** aprovar a prévia das telas e revisar as 4 cartas novas.
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 3º e 4º bimestre.
 
