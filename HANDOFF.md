@@ -48,7 +48,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 0. **Figurinhas e cartas V4 (app 2.28.0):** testar no app de teste e dizer se passa ao principal.
-0b. **Miniaturas dos jogos e laboratórios (item "sem data", iniciado em 25/12/2026):** prévia com 18 desenhos aguarda aprovação e a escolha do cartão, A (desenho em cima, recomendado) ou B (ao lado): https://claude.ai/artifact/KNL5puMH68JN5h6x4J11bH. Desenhos em `materiais/pranchas-miniaturas/miniaturas.js`; nada no app ainda. Depois: mais figuras na 9N1.5 e na 9N2.1.
+0b. **Miniaturas dos jogos e laboratórios (iniciado em 25/12/2026):** cartão A (desenho em cima) aprovado; **prévia 2** (5 desenhos refeitos conforme a atividade real, 5 ajustados) aguarda aprovação: https://claude.ai/artifact/KNL5puMH68JN5h6x4J11bH. Desenhos em `materiais/pranchas-miniaturas/miniaturas.js`; nada no app ainda. **Depois de aprovada (Sonnet):** arquivo próprio em `js/ui/`, cartões de `jogos.js` e `labs.js`, cores `--mini-*` nos 3 visuais (claro e escuro), subtítulo do Simulador de sorte passa a "Cara ou coroa na prática" (aprovado), teste novo e `sw.js`. Em seguida: mais figuras na 9N1.5 e na 9N2.1.
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: miniaturas de jogos e laboratórios e figuras das lições do 3º e 4º bimestre.
 

@@ -16,26 +16,33 @@ const estrela = (x, y, r, c) => {
   });
   return forma(`M${p.join('L')}Z`, c);
 };
-const dado = (x, y, l, c) => caixa(x, y, l, l, c, 7) + [[.27, .27], [.73, .27], [.5, .5], [.27, .73], [.73, .73]]
-  .map(([a, b]) => `<circle cx="${x + a * l}" cy="${y + b * l}" r="${l * .085}" fill="var(--ic-contorno)"/>`).join('');
+
+const moeda = (x, y, r, lado) => bola(x, y, r, 'moeda') + (lado === 'cara'
+  ? risco(`M${x - r * .35} ${y - r * .25}v.1M${x + r * .35} ${y - r * .25}v.1`, 'contorno', r * .24) + risco(`M${x - r * .42} ${y + r * .2}q${r * .42} ${r * .5} ${r * .84} 0`, 'contorno', Math.max(1.8, r * .13))
+  : letra(x, y + r * .48, '1', r * 1.4));
+// Pedaço da parábola de vértice (80, 72), de x = 80 + a até x = 80 + b.
+const parabola = (a, b) => {
+  const y = (p) => (72 - 0.045 * p).toFixed(1);
+  return `M${80 + a} ${y(a * a)}Q${80 + (a + b) / 2} ${y(a * b)} ${80 + b} ${y(b * b)}`;
+};
 
 const JOGOS = {
   decida: () => caixa(53, 14, 54, 62, 'branco', 9) + letra(80, 53, '√2', 24)
     + bola(26, 45, 17, 'coral') + risco('M20 39l12 12M32 39l-12 12', 'contorno', 4)
     + bola(134, 45, 17, 'verde') + risco('M126 46l6 6 10-12', 'contorno', 4),
-  memoria: () => caixa(14, 18, 30, 54, 'roxo') + estrela(29, 45, 9, 'amarelo') + caixa(48, 12, 30, 54, 'branco') + letra(63, 45, '2³', 17)
-    + caixa(82, 12, 30, 54, 'branco') + letra(97, 45, '8', 19) + caixa(116, 18, 30, 54, 'roxo') + estrela(131, 45, 9, 'amarelo')
-    + risco('M63 74c8 7 26 7 34 0', 'amarelo', 3),
-  mitos: () => forma('M22 12h116a9 9 0 0 1 9 9v32a9 9 0 0 1-9 9H66L50 77V62H22a9 9 0 0 1-9-9V21a9 9 0 0 1 9-9z', 'branco')
-    + letra(80, 43, '(a+b)² = a²+b²', 15) + bola(136, 66, 15, 'amarelo') + letra(136, 73, '?', 20),
+  memoria: () => caixa(8, 18, 34, 56, 'roxo') + estrela(25, 46, 10, 'amarelo') + caixa(45, 10, 34, 56, 'branco') + letra(62, 46, '2³', 22)
+    + caixa(82, 10, 34, 56, 'branco') + letra(99, 47, '8', 25) + caixa(119, 18, 34, 56, 'roxo') + estrela(136, 46, 10, 'amarelo')
+    + risco('M62 74c8 8 29 8 37 0', 'amarelo', 3.5),
+  mitos: () => forma('M17 10h126a9 9 0 0 1 9 9v38a9 9 0 0 1-9 9H60L44 82V66H17a9 9 0 0 1-9-9V19a9 9 0 0 1 9-9z', 'branco')
+    + letra(39, 44, '(a+b)²', 17) + letra(122, 44, 'a²+b²', 17) + bola(81, 38, 16, 'amarelo') + letra(81, 47, '?', 26),
   classifique: () => forma('M50 8L65 33H35Z', 'amarelo') + bola(110, 21, 13, 'ciano')
     + [[24, 'M50 57L59 72H41Z'], [84, '']].map(([x, d]) => forma(`M${x} 46h52l-5 36H${x + 5}z`, 'laranja') + caixa(x - 3, 41, 58, 9, 'amarelo', 3)
     + (d ? forma(d, 'branco') : bola(110, 66, 8, 'branco'))).join(''),
   pistas: () => [[12, '1'], [12, '2'], [12, '3']].map(([x, n], i) => caixa(x, 9 + i * 25, 62, 21, i < 2 ? 'branco' : 'roxo', 6)
     + letra(x + 13, 25 + i * 25, n, 14, i < 2 ? undefined : 'var(--ic-branco)') + (i < 2 ? risco(`M36 ${19.5 + i * 25}h${i ? 22 : 29}`, 'cinza', 5) : '')).join('')
     + bola(115, 45, 30, 'amarelo') + letra(115, 60, '?', 42),
-  reta: () => risco('M12 66H148M142 60l6 6-6 6', 'branco', 3) + [0, 1, 2, 3].map((n) => risco(`M${20 + n * 36} 61v10`, 'branco', 3) + letra(20 + n * 36, 85, n, 11, 'var(--ic-branco)')).join('')
-    + [[38, '½', 'ciano'], [70.9, '√2', 'amarelo'], [110, '2,5', 'laranja']].map(([x, t, c]) => forma(`M${x} 62l-6-13h-9V15h30v34h-9z`, c) + letra(x, 38, t, 15)).join('')
+  reta: () => risco('M10 65H150M144 59l6 6-6 6', 'branco', 3) + [0, 1, 2, 3].map((n) => risco(`M${18 + n * 38} 60v10`, 'branco', 3) + letra(18 + n * 38, 86, n, 15, 'var(--ic-branco)')).join('')
+    + [[37, '½', 'ciano'], [71.7, '√2', 'amarelo'], [113, '2,5', 'laranja']].map(([x, t, c]) => forma(`M${x} 60l-6-12h-10V10h32v38h-10z`, c) + letra(x, 36, t, 19)).join('')
 };
 
 const LABS = {
@@ -44,26 +51,30 @@ const LABS = {
     + risco('M62 47v35M62 47H27') + forma('M71 38V3A35 35 0 0 1 106 38Z', 'laranja') + forma('M71 38V10A28 28 0 0 1 99 38Z', 'amarelo')
     + [[46, 32], [44, 60], [76, 62], [81, 28]].map(([x, y]) => bola(x, y, 4.5, 'coral')).join('') + letra(130, 74, '¾', 32, 'var(--mini-traco)'),
   porcentagem: () => forma('M16 45L42 16H134a8 8 0 0 1 8 8V66a8 8 0 0 1-8 8H42Z', 'coral') + bola(41, 45, 6, 'branco') + letra(94, 55, '−20%', 28),
-  mercadinho: () => caixa(28, 36, 104, 42, 'branco', 3) + [0, 1, 2, 3, 4, 5].map((i) => forma(`M${20 + i * 20} 10h20v22a10 9 0 0 1-20 0z`, i % 2 ? 'branco' : 'coral')).join('')
-    + bola(50, 62, 9, 'laranja') + bola(66, 62, 9, 'verde') + bola(82, 62, 9, 'laranja') + caixa(22, 70, 116, 12, 'amarelo', 3) + caixa(97, 48, 30, 17, 'ciano', 4) + letra(112, 61, 'R$', 12),
-  medidas: () => caixa(10, 44, 140, 34, 'amarelo', 5) + [...Array(13)].map((_, i) => risco(`M${20 + i * 10} 44v${i % 5 ? 8 : 15}`)).join('')
-    + [0, 5, 10].map((n) => letra(20 + n * 10, 73, n, 11)).join('') + risco('M20 34H120M27 27l-7 7 7 7M113 27l7 7-7 7', 'coral', 3.5) + letra(70, 23, '10 cm = 10⁻¹ m', 14, 'var(--mini-traco)'),
+  mercadinho: () => caixa(22, 30, 116, 50, 'branco', 3) + [0, 1, 2, 3, 4, 5, 6].map((i) => forma(`M${10 + i * 20} 6h20v20a10 8 0 0 1-20 0z`, i % 2 ? 'branco' : 'coral')).join('')
+    + caixa(30, 43, 22, 30, 'roxo', 3) + risco('M36 43v30', 'branco', 2) + forma('M59 73V50l5-9 5 9v23z', 'laranja') + risco('M59 52h10')
+    + forma('M76 73V44l22 29z', 'ciano') + forma('M82 67v-8l6 8z', 'branco') + caixa(16, 72, 128, 13, 'amarelo', 3) + caixa(100, 40, 44, 24, 'verde', 4) + letra(122, 57, 'R$ 30', 14),
+  medidas: () => caixa(-4, 67, 168, 30, 'cinza', 0) + risco('M8 79h18M44 79h18M80 79h18M116 79h18M152 79h6', 'branco', 4)
+    + forma('M29 38h6v29h-6zM114 38h6v29h-6z', 'laranja') + caixa(4, 12, 57, 30, 'verde') + letra(32.5, 33, '150 km', 15)
+    + risco('M66 27h8M71 22l5 5-5 5', 'coral', 3.5) + caixa(81, 12, 75, 30, 'amarelo') + letra(118.5, 33, '1,5×10<tspan dy="-5" font-size="11">5</tspan><tspan dy="5"> m</tspan>', 15),
   cartesiano: () => traco('M14 74H146M34 86V8M140 68l6 6-6 6M28 14l6-6 6 6') + [1, 2, 3, 4, 5].map((n) => traco(`M${34 + n * 18} 71v6`)).join('') + [1, 2, 3].map((n) => traco(`M31 ${74 - n * 18}h6`)).join('')
     + '<path d="M88 74V38H34" fill="none" stroke="var(--ic-coral)" stroke-width="2.5" stroke-dasharray="5 5"/>' + bola(88, 38, 7, 'amarelo') + letra(118, 33, '(3, 2)', 17, 'var(--mini-traco)'),
-  equacao: () => forma('M74 78L80 26l6 52z', 'laranja') + caixa(60, 76, 40, 8, 'laranja', 3) + caixa(24, 24, 112, 6, 'amarelo', 3) + bola(80, 27, 6, 'coral')
-    + [34, 126].map((x) => traco(`M${x} 30l-14 32M${x} 30l14 32`) + forma(`M${x - 20} 62h40a20 12 0 0 1-40 0z`, 'ciano')).join('')
-    + caixa(21, 42, 26, 20, 'branco', 4) + letra(34, 57, '2x', 14) + caixa(113, 42, 26, 20, 'branco', 4) + letra(126, 57, '6', 15),
-  espaco: () => dado(14, 26, 38, 'branco') + [...Array(36)].map((_, i) => {
-    const c = i % 6, l = Math.floor(i / 6);
-    return `<rect x="${68 + c * 12.5}" y="${8 + l * 12.5}" width="11" height="11" rx="2.5" ${cor(c + l === 5 ? 'amarelo' : 'cinza')} stroke="var(--ic-contorno)" stroke-width="1.5"/>`;
+  equacao: () => forma('M73 78L80 24l7 54z', 'laranja') + caixa(58, 76, 44, 9, 'laranja', 3) + caixa(26, 18, 108, 7, 'amarelo', 3) + bola(80, 21, 7, 'coral')
+    + [36, 124].map((x) => traco(`M${x} 26l-20 34M${x} 26l20 34`) + forma(`M${x - 29} 60h58a29 13 0 0 1-58 0z`, 'ciano')).join('')
+    + caixa(10, 36, 28, 24, 'branco', 4) + letra(24, 54, '2x', 17) + caixa(40, 36, 21, 24, 'branco', 4) + letra(50.5, 54, '6', 18) + caixa(108, 36, 32, 24, 'branco', 4) + letra(124, 54, '14', 18),
+  espaco: () => [['cara', 'cara'], ['cara', 'coroa'], ['coroa', 'cara'], ['coroa', 'coroa']].map(([a, b], i) => {
+    const x = 9 + (i % 2) * 73, y = 7 + Math.floor(i / 2) * 40;
+    return caixa(x, y, 69, 36, i < 3 ? 'ciano' : 'cinza', 8) + moeda(x + 20, y + 18, 13, a) + moeda(x + 49, y + 18, 13, b);
   }).join(''),
-  sorte: () => bola(50, 49, 31, 'moeda-2') + bola(50, 43, 31, 'moeda') + estrela(50, 44, 17, 'amarelo') + `<g transform="rotate(12 115 46)">${dado(90, 21, 50, 'branco')}</g>`,
+  sorte: () => `<g transform="rotate(-14 42 34)">${bola(42, 38, 27, 'moeda-2')}${moeda(42, 33, 27, 'cara')}</g>`
+    + risco('M22 82c8-9 32-9 40 0M10 70c1-3 3-5 5-7M74 70c-1-3-3-5-5-7', 'coral', 3.5)
+    + [['cara', 25, 46, 'ciano'], ['coroa', 63, 34, 'laranja']].map(([l, y, w, c]) => caixa(97, y - 9, w, 18, c, 4) + moeda(96, y, 14, l)).join(''),
   funcao: () => traco('M12 72H148M80 86V6M142 66l6 6-6 6M74 12l6-6 6 6') + risco('M46 12Q80 132 114 12', 'roxo', 5) + risco('M22 84L138 20', 'laranja', 5),
-  queme: () => '<path d="M96 12L148 78H44Z" fill="none" stroke="var(--mini-traco)" stroke-width="2.5" stroke-dasharray="4 6" stroke-linejoin="round"/>'
-    + risco('M43 67L24 84', 'contorno', 12) + risco('M43 67L24 84', 'laranja', 7) + bola(66, 46, 30, 'branco')
-    + '<path d="M83.5 25.3A27 27 0 0 1 58 71.8Z" fill="var(--ic-ciano)"/>' + risco('M83.5 25.3L58 71.8', 'contorno', 3) + '<circle cx="66" cy="46" r="30" fill="none" stroke="var(--ic-contorno)" stroke-width="5"/>',
-  sequencia: () => forma('M66 55h28v28H66z', 'ciano') + forma('M45 34h21v21H45z', 'coral') + forma('M66 34L87 6L115 27L94 55Z', 'amarelo') + forma('M66 34V55H94Z', 'branco')
-    + letra(80, 74, '16', 14) + letra(55.5, 49.5, '9', 14) + letra(90.5, 35.5, '25', 15),
+  queme: () => `<path d="${parabola(-37, 37)}" fill="none" stroke="var(--mini-traco)" stroke-width="3" stroke-dasharray="4 7" stroke-linecap="round"/>`
+    + '<path d="M54 71L36 86" fill="none" stroke="var(--mini-traco)" stroke-width="13" stroke-linecap="round"/>' + risco('M54 71L36 86', 'laranja', 8)
+    + '<circle cx="77" cy="49" r="31" fill="var(--ic-branco)" stroke="var(--mini-traco)" stroke-width="5"/>' + risco(parabola(-24.5, 22.5), 'roxo', 7),
+  sequencia: () => forma('M65 55h29.6v29.6H65z', 'ciano') + forma('M42.8 32.8H65V55H42.8z', 'coral') + forma('M65 32.8L87.2 3.2L116.8 25.4L94.6 55Z', 'amarelo') + forma('M65 32.8V55H94.6Z', 'branco')
+    + letra(79.8, 76, '16', 18) + letra(53.9, 50, '9', 18) + letra(91, 36, '25', 20),
   barras: () => [[24, 24, 'ciano'], [54, 42, 'laranja'], [84, 56, 'amarelo'], [114, 33, 'coral']].map(([x, a, c]) => caixa(x, 70 - a, 22, a, c, 3)).join('')
     + traco('M12 70H148M142 64l6 6-6 6') + [35, 65, 95, 125].map((x, i) => letra(x, 85, i + 1, 12, 'var(--mini-traco)')).join('')
 };
