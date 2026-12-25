@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.36.0';
+const VERSAO = 'mat9-v2.37.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -164,7 +164,7 @@ const ARQUIVOS = [
   'js/ui/som.js',
   'js/ui/antes-missao.js',
   'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js',
-  'js/ui/colecao/desenhar.js', 'js/ui/colecao/tracos.js', 'js/ui/colecao/acabamentos-figurinha.js', 'js/ui/colecao/acabamentos-carta.js', 'js/ui/colecao/figurinhas-na.js', 'js/ui/colecao/figurinhas-gme.js', 'js/ui/colecao/cartas-1.js', 'js/ui/colecao/cartas-2.js', 'js/ui/labs.js', 'js/ui/miniaturas.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/jogo-decida.js', 'js/ui/jogo-memoria.js', 'js/ui/jogo-classifique.js', 'js/ui/jogo-pistas.js', 'js/ui/jogo-reta.js', 'js/ui/labs-jogos.js', 'js/ui/labs-svg.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/imagem-ampliar.js', 'js/motor/imagem.js', 'js/ui/chefao-svg.js',
+  'js/ui/colecao/desenhar.js', 'js/ui/colecao/tracos.js', 'js/ui/colecao/acabamentos-figurinha.js', 'js/ui/colecao/acabamentos-carta.js', 'js/ui/colecao/figurinhas-na.js', 'js/ui/colecao/figurinhas-gme.js', 'js/ui/colecao/cartas-1.js', 'js/ui/colecao/cartas-2.js', 'js/ui/labs.js', 'js/ui/miniaturas.js', 'js/ui/miniaturas-base.js', 'js/ui/miniaturas-jogos.js', 'js/ui/miniaturas-labs.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/jogo-decida.js', 'js/ui/jogo-memoria.js', 'js/ui/jogo-classifique.js', 'js/ui/jogo-pistas.js', 'js/ui/jogo-reta.js', 'js/ui/labs-jogos.js', 'js/ui/labs-svg.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/imagem-ampliar.js', 'js/motor/imagem.js', 'js/ui/chefao-svg.js',
   'js/ui/resultado.js',
   'js/ui/perfil.js',
   'js/ui/ajustes.js',

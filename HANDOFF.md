@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (25/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.36.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) a 2.34.0 (troféu em 3D, 25/12) a 2.35.0 (estrelas do Mapa, 25/12) e a 2.36.0 (confete novo, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
+| App do aluno | **`teste` em 2.37.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) a 2.34.0 (troféu em 3D, 25/12) a 2.35.0 (estrelas do Mapa, 25/12) e a 2.36.0 (confete novo, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
@@ -20,6 +20,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Funcionalidades dos outros projetos | Etapas **1, 2, 3, 4, 5, 7, 8, 9 e 11 concluídas**. Parciais: 6 (app pronto; faltam questões dos tipos novos, 21 de 3.240), 10 (faltam F10.2 e F10.4, Opus), 12 (falta F12.1, Opus; F12.5, relatório cifrado, ❌ excluído pelo professor em 25/12). Etapa 13 é ideia futura, menos a F13.2 (Firebase), decidida em 25/12. Guardados: F4.3, F7.4, F7.9. |
 | Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco, lições e revisão feitos**; falta o material da primeira avaliação. Fevereiro: diagnóstica e calendário. |
 | Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Nenhuma habilidade está abaixo de 50: pedido novo só se o professor quiser. |
+
+**Feito (app 2.37.0, 25/12/2026, no `teste`):** miniaturas V2.1, enviadas pelo professor, no lugar das da 2.29.0 (prévia: https://claude.ai/artifact/B2v1kS2AHTW16dYUF88Gqt). Desenhos em `js/ui/miniaturas-jogos.js`, `-labs.js` e `-base.js`.
 
 **24/12/2026, app 2.25.0: as 5 partes da prancha foram aprovadas pelo professor** (https://claude.ai/artifact/AnEqiWCLnazihPYWMfYXBc). **No app:** 25 figuras em 14 lições do 1º bimestre; astronauta nas telas vazias, na correção, nas missões e no "Carregando" (`REFERENCIA.md`, "Desenhos do refinamento"); 15 cartas ilustradas; 59 figurinhas, uma por habilidade.
 **Acessórios feitos (app 2.26.0):** prévia aprovada em 24/12/2026 (https://claude.ai/artifact/QnNULNFconHewyQz1PvKbs), com a chance de **1 em 10 baús grandes** (decisão do professor). Detalhes: `REFERENCIA.md`, "Acessórios do astronauta".
@@ -79,7 +81,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 00b. **Troféu em 3D (app 2.34.0, no `teste`):** vencer o chefão no celular e dizer se o movimento está fluido; olhar os troféus no Perfil.
 00. **Correções (app 2.32.0, no `teste`):** olhar no celular; e dizer se "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno.
 0. **Figurinhas e cartas V4 (app 2.28.0):** testar no app de teste e dizer se passa ao principal.
-0b. **Miniaturas dos jogos e laboratórios (app 2.29.0, no `teste`):** olhar no celular e dizer se passa ao principal.
+0b. **Miniaturas V2.1 dos jogos e laboratórios (app 2.37.0, no `teste`):** olhar no celular (leitura de "Mito ou verdade" e "Lab de medidas", que têm letra menor; vistos verdes sem legenda no "Espaço amostral") e dizer se passa ao principal.
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: figuras das lições do 3º e 4º bimestre.
 
