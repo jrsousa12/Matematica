@@ -20,7 +20,7 @@ const PAINEL = 'painel-professor-9ano';
 const REPETICOES = 2;
 
 // Regra pura: recebe o que aconteceu em cada etapa e devolve o veredito.
-// resultado: { etapa: 'verificar' | 'unitarios' | 'e2e' | 'cobertura', falhas: [nomes], instavel: bool, semTeste?: n }
+// resultado: { etapa: 'verificar' | 'unitarios' | 'regras do banco' | 'e2e' | 'cobertura', falhas: [nomes], instavel: bool, semTeste?: n }
 export function veredito(resultado) {
   if (resultado.falhas.length) {
     const quem = resultado.falhas.join(', ');
@@ -62,11 +62,20 @@ export function conferirCobertura() {
   return { falhas: contas.faltando.map((f) => f.arquivo), semTeste: contas.semTeste };
 }
 
+// Regras de acesso do banco na nuvem, atacadas no emulador do Firebase (firebase/LEIA.md).
+function rodarRegras() {
+  const r = spawnSync('node', ['--test', join(RAIZ, 'firebase', 'testes', 'regras.test.mjs')], { cwd: RAIZ, encoding: 'utf8', timeout: 300000 });
+  console.log(`regras do banco: ${r.status === 0 ? 'passaram' : 'FALHARAM (node --test firebase/testes/regras.test.mjs)'}`);
+  return r.status === 0 ? [] : ['firebase/firestore.rules'];
+}
+
 export async function principal() {
   const verif = rodarVerificar();
   if (verif.length) return fechar({ etapa: 'verificar', falhas: verif, instavel: false });
   const uni = rodarUnitarios();
   if (uni.length) return fechar({ etapa: 'unitarios', falhas: uni, instavel: false });
+  const regras = rodarRegras();
+  if (regras.length) return fechar({ etapa: 'regras do banco', falhas: regras, instavel: false });
   const e2e = await rodarPontaAPonta([], { repeticoes: REPETICOES, pararNaFalha: true });
   if (e2e.falhas.length) return fechar({ etapa: 'e2e', ...e2e });
   return fechar({ etapa: 'cobertura', instavel: false, ...conferirCobertura() });

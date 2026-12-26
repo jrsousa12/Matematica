@@ -1,0 +1,9 @@
+{
+  "indexes": [],
+  "fieldOverrides": [
+    { "collectionGroup": "dias", "fieldPath": "sessoes", "indexes": [] },
+    { "collectionGroup": "dias", "fieldPath": "respostas", "indexes": [] },
+    { "collectionGroup": "alunos", "fieldPath": "extras", "indexes": [] },
+    { "collectionGroup": "alunos", "fieldPath": "progresso", "indexes": [] }
+  ]
+}

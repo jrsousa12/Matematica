@@ -1,14 +1,16 @@
 # Plano: Firebase (26/12/2026)
 
 Situação: **aprovado em 26/12/2026, com tudo A.** N0 em andamento: rascunho do termo (`materiais/firebase/termo-nuvem.pdf`) e passo a passo
-(`materiais/firebase/criar-projetos.md`) prontos; a aprovação da escola e os 2 projetos ficam com o professor em **fevereiro de 2027** (decisão de 26/12). Nada programado.
+(`materiais/firebase/criar-projetos.md`) prontos; a aprovação da escola e os 2 projetos ficam com o professor em **fevereiro de 2027** (decisão de 26/12).
+**N1 feita em 26/12/2026:** regras de acesso e testes em `firebase/` (`firebase/LEIA.md`). O app e o painel ainda não falam com a nuvem.
 **Consequência:** a turma começa com o arquivo exportado, como hoje, e a nuvem é ligada depois.
 Substitui a regra "sem servidor" da especificação e do planejamento 2027.
 
 ## 1. O que muda para cada um
 
 - **Aluno:** digita uma vez um código de acesso que o professor entrega. Depois disso o progresso vai sozinho, quando há
-  internet. Trocou de celular: digita o código e volta de onde parou.
+  internet. Trocou de celular: o professor gera outro código, e o aluno volta de onde parou
+  (cada código vale uma vez, recomendação de segurança seguida na N1).
 - **Professor:** abre o painel, entra com a conta Google e vê a turma atualizada, sem receber arquivos.
 - **Não muda:** o app funciona inteiro sem internet. O celular continua guardando tudo; a nuvem é uma cópia.
   O arquivo exportado fica como plano B, sem criptografia.
@@ -52,7 +54,7 @@ Escolher São Paulo não coloca tudo no Brasil: o login é a exceção, e o term
 - **Biblioteca:** cópia local em `vendor/` (Firestore na versão leve), nunca carregada da internet. Só é aberta quando o aluno está ligado
   à nuvem. A CSP libera apenas os endereços do Firebase usados.
 - **Ligação:** login anônimo; o app grava `vinculos/{uid}` com o código; a regra só aceita se o convite existir.
-  Código aleatório longo (12 caracteres), que o professor pode cancelar. Não dá para listar convites.
+  Código sorteado de 16 letras e números (`XXXX-XXXX-XXXX-XXXX`), de uso único, com até 60 dias de validade, que o professor pode cancelar. Não dá para listar convites.
 - **Dados:** `turmas/{turma}/alunos/{codigo}` (situação atual) e `.../dias/{AAAA-MM-DD}` (sessões e respostas do dia).
   Um documento por dia porque o Firestore limita cada documento a 1 MiB e o ano inteiro passaria disso.
 - **Fila de envio:** tabela nova no banco do celular com os dias pendentes. Envia ao terminar missão, ao abrir e quando a internet volta.
@@ -91,8 +93,8 @@ O Firebase aceita 100 cadastros por hora por endereço de internet: uma turma no
 | Parte | O que entrega | Quem | Modelo |
 |---|---|---|---|
 | N0 | Decisões acima, termo novo aprovado, 2 projetos criados com passo a passo | Professor, com o Claude | Sonnet |
-| N1 | Regras do banco, testes no emulador e biblioteca local. Sem tela | Claude | Opus |
-| N2 | App: tela do código (prévia antes), fila e envio automático, "enviado em..." no Perfil | Claude | Opus |
+| N1 (feita) | Regras do banco e testes no emulador. Sem tela | Claude | Opus |
+| N2 | Biblioteca local. App: tela do código (prévia antes), fila e envio automático, "enviado em..." no Perfil | Claude | Opus |
 | N3 | Painel: entrar, lista da turma e códigos, receber da nuvem, conferir respostas | Claude | Opus |
 | N4 | Trocar de celular pela nuvem e juntar dois aparelhos | Claude | Opus |
 | N5 | Apagar aluno e turma, cópia de segurança, revisão de segurança, teste em 2 celulares, passagem ao `main` | Claude e professor | Opus |
@@ -105,7 +107,7 @@ Se não ficar pronto a tempo, a turma começa com o arquivo, como hoje, e a nuve
 
 | Risco | Resposta |
 |---|---|
-| Aluno passa o código a um colega | O painel mostra quantos aparelhos usam o código; o professor cancela e gera outro |
+| Aluno passa o código a um colega | O código vale uma vez; o painel mostra os celulares ligados, e o professor desliga e gera outro |
 | Regra do banco errada expõe dados | Tudo negado por padrão, testes no emulador, revisão antes do `main`; sem nome na nuvem |
 | Google muda preço ou regra | O arquivo exportado continua funcionando |
 | Professor perde a conta Google | Verificação em duas etapas, códigos de reserva guardados e uma segunda conta autorizada |

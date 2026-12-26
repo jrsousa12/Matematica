@@ -1,0 +1,77 @@
+# Regras de acesso do banco na nuvem (Firebase, parte N1)
+
+Feito em 26/12/2026 e testado no emulador oficial. **Nada está ligado:** os projetos serão criados em fevereiro de 2027
+(`materiais/firebase/criar-projetos.md`), e o app e o painel ainda não falam com a nuvem.
+
+## Quem pode o quê
+
+| | Aluno (login anônimo + código) | Professor (conta Google autorizada) | Qualquer outro |
+|---|---|---|---|
+| O próprio progresso | Lê e grava | Lê; apaga só com login feito na última hora. **Não altera** | Nada |
+| Progresso de um colega | Nada | Idem | Nada |
+| Códigos de acesso | Usa o seu, uma vez, dentro da validade | Cria (até 60 dias de validade), vê e cancela | Nada |
+| Lista de celulares ligados | Vê só o seu | Vê e desliga; o acesso cai na hora | Nada |
+| Lista de professores | Nada | Confere se está nela | Nada |
+
+Tudo o que não está escrito nas regras é negado.
+
+## Onde cada coisa fica
+
+- `professores/{uid}`: criado à mão no console do Firebase. O e-mail do professor não vai para o código, que é público.
+- `convites/{codigo}`: turma, código do aluno, validade e quem usou.
+- `vinculos/{uid}`: qual celular é de qual aluno.
+- `turmas/{turma}/alunos/{aluno}`: situação atual. `progresso` é conferido campo a campo; `extras` é texto JSON.
+- `turmas/{turma}/alunos/{aluno}/dias/{AAAA-MM-DD}`: `sessoes` e `respostas` do dia, em texto JSON. Em texto a regra consegue
+  limitar o tamanho, e o banco não gasta índice com cada resposta (`firestore.indexes.json`).
+
+## De onde veio cada proteção
+
+| Proteção | Recomendação |
+|---|---|
+| Negar por padrão, mínimo de acesso | OWASP, Proactive Controls C1 e Top 10 A01 |
+| Lista fechada de campos (`hasOnly`), tipo e tamanho conferidos | Firebase, "Control access to specific fields" |
+| Ler um e listar todos são permissões separadas | Firebase, "Securely query data" |
+| Código sorteado (80 bits; o mínimo da OWASP para sessão é 64), de uso único e com validade | OWASP ASVS 5.0 (6.4.1) e Session Management |
+| Gastar o código e ligar o celular na mesma gravação | OWASP WSTG (dois usos ao mesmo tempo) e Firebase `getAfter` |
+| Login recente para apagar | Reautenticação em ação delicada (OWASP) |
+| Nome fora da nuvem, dados só do necessário, prazo para apagar | LGPD, art. 6º (necessidade) |
+| Sem arquivo de "conta de serviço": essa chave ignora todas as regras | Firebase, Security checklist |
+
+## O que as regras não fazem
+
+- **Não leem o texto JSON.** O app não pode pôr o nome ali (conferir com teste na N2), e o painel passa tudo pelo validador (N3).
+- **Não impedem o aluno de inventar as próprias respostas.** O painel vai refazer a correção e o XP (N3).
+- **Não impedem alguém de criar logins anônimos vazios.** Sem código, esse login não lê nem grava nada. O App Check, que o Google recomenda,
+  carrega um script do reCAPTCHA: decidir na N5.
+
+## Lista de segurança para a hora de ligar (N0 e N5)
+
+- [ ] Verificação em duas etapas na conta Google do professor; códigos de reserva em papel
+- [ ] Banco criado em "modo de produção", em São Paulo, e com a proteção contra exclusão ligada
+- [ ] Só Anônimo e Google ativados; `localhost` retirado dos domínios autorizados do projeto principal
+- [ ] Chave do app restrita ao endereço `jrsousa12.github.io` e às APIs usadas
+- [ ] Regras publicadas iguais às deste arquivo, e os testes passando
+- [ ] Documento do professor em `professores/`, e uma segunda conta de reserva
+- [ ] Cópia de segurança pelo painel, guardada fora da nuvem (guia da ANPD para pequeno porte)
+- [ ] Nenhuma chave de conta de serviço criada
+
+## Se vazar ou houver suspeita
+
+1. Publicar regras que negam tudo (`allow read, write: if false`): o app continua no celular, sem a nuvem.
+2. Avisar a escola no mesmo dia. A Resolução CD/ANPD nº 15/2024 dá **3 dias úteis** para comunicar a ANPD e os responsáveis quando houver
+   risco relevante (em dobro para pequeno porte; a escola confirma qual vale).
+3. Anotar o que houve, quais códigos de aluno foram atingidos e o que foi feito.
+
+## Testar
+
+`node --test firebase/testes/regras.test.mjs` (uns 10 s; precisa de Java 21; na primeira vez baixa 137 MB do Google).
+Também roda dentro do `antes-do-main.mjs`. Mudou uma regra: crie o caso recusado **e** o caso parecido que é aceito.
+
+## Fontes
+
+- https://firebase.google.com/docs/firestore/security/rules-fields · https://firebase.google.com/docs/firestore/security/rules-query
+- https://firebase.google.com/docs/firestore/security/rules-conditions · https://firebase.google.com/support/guides/security-checklist
+- https://top10proactive.owasp.org/the-top-10/c1-accesscontrol/ · https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html
+- https://cornucopia.owasp.org/taxonomy/asvs-5.0/06-authentication/04-authentication-factor-lifecycle-and-recovery
+- https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte
+- https://www.normasbrasil.com.br/norma/?id=458235 (Resolução CD/ANPD nº 15/2024)

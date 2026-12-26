@@ -1,0 +1,122 @@
+// Regras de acesso do banco na nuvem (Firestore). Plano: materiais/plano-firebase.md. Explicação: firebase/LEIA.md.
+// Princípio: tudo o que não está liberado aqui é negado. Mudou uma regra: rodar "node --test firebase/testes/regras.test.mjs".
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---- Quem é
+    function entrouPor(metodo) {
+      return request.auth != null && request.auth.token.firebase.sign_in_provider == metodo;
+    }
+    // Professor: entrou com a conta Google E o número dele está em "professores" (lista feita só à mão, no console).
+    function professor() {
+      return entrouPor('google.com') && exists(/databases/$(database)/documents/professores/$(request.auth.uid));
+    }
+    // Apagar dados pede login feito na última hora.
+    function professorConfirmado() {
+      return professor() && request.time.toMillis() / 1000 - request.auth.token.auth_time < 3600;
+    }
+    // Aluno: login anônimo ligado, pelo código de acesso, a esta turma e a este aluno. Apagou o vínculo, perdeu o acesso.
+    function eDoAluno(turma, aluno) {
+      let v = get(/databases/$(database)/documents/vinculos/$(request.auth.uid)).data;
+      return v.turma == turma && v.aluno == aluno;
+    }
+
+    // ---- Formatos
+    function identificador(x) { return x is string && x.matches('^[A-Za-z0-9-]{1,24}$'); }
+    // 16 letras e números sorteados (sem 0, 1, I, L, O e U): 80 bits, impossível de adivinhar tentando.
+    function codigoValido(x) { return x is string && x.matches('^[2-9A-HJKMNP-TV-Z]{4}(-[2-9A-HJKMNP-TV-Z]{4}){3}$'); }
+    function conviteAberto(c) { return c.usado_por == null && c.expira_em > request.time; }
+    function texto(x, max) { return x is string && x.size() <= max; }
+    function textoOuNada(x, max) { return x == null || texto(x, max); }
+    function contagem(x, max) { return x is int && x >= 0 && x <= max; }
+    function semPressa() { return request.time > resource.data.enviado_em + duration.value(3, 's'); }
+
+    // Professores: cada um só confere se está na lista. Ninguém grava pelo app nem pelo painel.
+    match /professores/{uid} {
+      allow get: if entrouPor('google.com') && request.auth.uid == uid;
+    }
+
+    // Convites (códigos de acesso): uso único, com validade. Ninguém lista, a não ser o professor.
+    match /convites/{codigo} {
+      allow get: if professor() || (entrouPor('anonymous') && conviteAberto(resource.data));
+      allow list, delete: if professor();
+      allow create: if professor() && codigoValido(codigo)
+        && request.resource.data.keys().hasOnly(['turma', 'aluno', 'criado_em', 'expira_em', 'usado_por', 'usado_em'])
+        && identificador(request.resource.data.turma) && identificador(request.resource.data.aluno)
+        && request.resource.data.criado_em == request.time
+        && request.resource.data.expira_em > request.time
+        && request.resource.data.expira_em <= request.time + duration.value(60, 'd')
+        && request.resource.data.usado_por == null && request.resource.data.usado_em == null;
+      // Usar o código: só junto com a criação do vínculo, na mesma gravação (um código nunca serve a dois celulares).
+      allow update: if entrouPor('anonymous') && conviteAberto(resource.data)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['usado_por', 'usado_em'])
+        && request.resource.data.usado_por == request.auth.uid && request.resource.data.usado_em == request.time
+        && !exists(/databases/$(database)/documents/vinculos/$(request.auth.uid))
+        && getAfter(/databases/$(database)/documents/vinculos/$(request.auth.uid)).data.convite == codigo;
+    }
+
+    // Vínculos: qual celular (login anônimo) é de qual aluno. Não muda; o professor apaga para cortar o acesso.
+    match /vinculos/{uid} {
+      allow get: if professor() || (entrouPor('anonymous') && request.auth.uid == uid);
+      allow list, delete: if professor();
+      allow create: if entrouPor('anonymous') && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['turma', 'aluno', 'convite', 'criado_em'])
+        && request.resource.data.criado_em == request.time
+        && codigoValido(request.resource.data.convite)
+        && vinculoCombina(request.resource.data);
+      function vinculoCombina(v) {
+        let antes = get(/databases/$(database)/documents/convites/$(v.convite)).data;
+        let depois = getAfter(/databases/$(database)/documents/convites/$(v.convite)).data;
+        return conviteAberto(antes) && depois.usado_por == request.auth.uid
+          && v.turma == antes.turma && v.aluno == antes.aluno;
+      }
+    }
+
+    // Situação atual do aluno. Sem nome: campo fora da lista é recusado.
+    match /turmas/{turma}/alunos/{aluno} {
+      allow get: if professor() || (entrouPor('anonymous') && eDoAluno(turma, aluno));
+      allow list: if professor();
+      allow create: if entrouPor('anonymous') && situacaoValida(request.resource.data) && eDoAluno(turma, aluno);
+      allow update: if entrouPor('anonymous') && semPressa() && situacaoValida(request.resource.data) && eDoAluno(turma, aluno);
+      allow delete: if professorConfirmado();
+
+      function situacaoValida(d) {
+        return d.keys().hasOnly(['schema_version', 'app_version', 'content_version', 'enviado_em', 'progresso', 'extras'])
+          && d.enviado_em == request.time
+          && d.schema_version is string && d.schema_version.matches('^[0-9]{1,2}[.][0-9]{1,2}$')
+          && texto(d.app_version, 20) && textoOuNada(d.content_version, 20)
+          && texto(d.extras, 600000) && d.progresso is map && progressoValido(d.progresso);
+      }
+      function progressoValido(p) {
+        return p.keys().hasOnly(['xp_total', 'nivel', 'moedas', 'streak_atual', 'streak_recorde', 'freezes_usados_semana',
+            'semana_ref', 'ultima_missao_data', 'habilidade_atual'])
+          && contagem(p.xp_total, 10000000) && contagem(p.nivel, 100) && contagem(p.moedas, 10000000)
+          && contagem(p.streak_atual, 400) && contagem(p.streak_recorde, 400) && contagem(p.freezes_usados_semana, 7)
+          && textoOuNada(p.semana_ref, 10) && textoOuNada(p.ultima_missao_data, 10) && textoOuNada(p.habilidade_atual, 10);
+      }
+
+      // Um documento por dia de estudo. Listas em texto JSON: a regra limita o tamanho, e o painel confere item por item.
+      match /dias/{dia} {
+        allow get: if professor() || (entrouPor('anonymous') && eDoAluno(turma, aluno));
+        allow list: if professor() || (entrouPor('anonymous') && eDoAluno(turma, aluno));
+        allow create: if entrouPor('anonymous') && diaValido(request.resource.data, 400) && eDoAluno(turma, aluno);
+        // Dia com mais de 35 dias não muda mais: ninguém reescreve o passado.
+        allow update: if entrouPor('anonymous') && semPressa() && diaValido(request.resource.data, 35) && eDoAluno(turma, aluno);
+        allow delete: if professorConfirmado();
+
+        function data(x) { return timestamp.date(int(x[0:4]), int(x[5:7]), int(x[8:10])); }
+        function diaValido(d, idadeMaxima) {
+          return dia.matches('^20[0-9]{2}-[0-9]{2}-[0-9]{2}$')
+            && data(dia) < request.time + duration.value(1, 'd')
+            && data(dia) > request.time - duration.value(idadeMaxima, 'd')
+            && d.keys().hasOnly(['schema_version', 'enviado_em', 'sessoes', 'respostas'])
+            && d.enviado_em == request.time
+            && d.schema_version is string && d.schema_version.matches('^[0-9]{1,2}[.][0-9]{1,2}$')
+            && texto(d.sessoes, 60000) && texto(d.respostas, 200000);
+        }
+      }
+    }
+  }
+}
