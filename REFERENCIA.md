@@ -284,6 +284,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
 - **26/12, prévia da aba Turma do painel (N3):** entrar com o Google, lista da chamada, termo, códigos, receber e respostas para conferir; a aprovar. Sem código.
+- **26/12, testes (sem mudar o app):** `e2e-aluno` e `responderSessao` esperam a tela e o fim da sessão, não um tempo fixo; a medição guarda a mensagem do teste que falha em `ferramentas/saida/cobertura/falhas-e2e.txt`. Bateria completa da 2.48.0 passou.
 - **26/12, app 2.48.0 e painel 1.19.1 (Firebase N4):** trocar de celular pela nuvem e usar dois aparelhos, sem um apagar o envio do outro (`e2e-trocar-celular.mjs`, `e2e-dois-celulares.mjs`, `motor-juntar.test.mjs`); desligado até haver projeto.
 - **26/12, prévia da N4 (sem código):** telas de trocar de celular e usar dois (`materiais/pranchas-dois-celulares/`) e regras de junção (`materiais/plano-firebase.md`, 5.1); aprovada no mesmo dia.
 - **26/12, painel 1.19.0 (Firebase N3):** aba Turma, recebimento da nuvem e correção refeita com o gabarito do painel (`e2e-painel-nuvem.mjs`, contra as regras no emulador); desligado até haver projeto. `e2e-painel-questoes` passou de mais de 100 s para 5 s, com a mesma conferência.
