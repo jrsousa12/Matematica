@@ -93,7 +93,9 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aprovado com tudo A.** N0 em andamento, nada programado. Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
-000000000. **Firebase (N0):** (a) ler o termo novo (`materiais/firebase/termo-nuvem.pdf`) e levar à escola ou Secretaria; (b) criar os 2 projetos (`materiais/firebase/criar-projetos.md`) e mandar os dois blocos `firebaseConfig`. O termo do painel só é trocado quando a nuvem entrar no ar. Já respondido em 26/12: passar ao principal só as correções de segurança (app 2.26.7, painel 1.18.3; bateria rodando, ainda não publicado).
+000000000. **FEVEREIRO DE 2027, Firebase (N0):** (a) levar o termo novo à escola ou Secretaria (`materiais/firebase/termo-nuvem.pdf`); (b) criar os 2 projetos (`materiais/firebase/criar-projetos.md`) e mandar os dois blocos `firebaseConfig`. Até lá a turma usa o arquivo exportado, e o termo atual do painel continua valendo.
+000000000b. **Antes da primeira nota de participação:** preparar as atividades no papel para quem não autorizar o app (decidido em 26/12: mesmo valor).
+000000000c. **Principal:** correções de segurança (app 2.26.7, painel 1.18.3) na bateria final; publicar se ela disser PODE.
 00000000. **Curiosidade com o astronauta e Brasão V3 (app 2.45.0, no `teste`):** olhar no celular (Início e Perfil) e dizer se passam ao principal.
 0000000. **Duas abas nos jogos (app 2.44.0, no `teste`):** olhar no celular e dizer se passa ao principal.
 000000. **Tela de abertura (app 2.39.0, no `teste`):** fechar e abrir o app no celular e dizer se os sinais giram sem travar e se ela passa ao principal.

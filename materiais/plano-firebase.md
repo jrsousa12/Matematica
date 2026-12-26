@@ -1,7 +1,8 @@
 # Plano: Firebase (26/12/2026)
 
 Situação: **aprovado em 26/12/2026, com tudo A.** N0 em andamento: rascunho do termo (`materiais/firebase/termo-nuvem.pdf`) e passo a passo
-(`materiais/firebase/criar-projetos.md`) prontos; faltam a aprovação da escola e os 2 projetos. Nada programado.
+(`materiais/firebase/criar-projetos.md`) prontos; a aprovação da escola e os 2 projetos ficam com o professor em **fevereiro de 2027** (decisão de 26/12). Nada programado.
+**Consequência:** a turma começa com o arquivo exportado, como hoje, e a nuvem é ligada depois.
 Substitui a regra "sem servidor" da especificação e do planejamento 2027.
 
 ## 1. O que muda para cada um
@@ -22,6 +23,8 @@ Substitui a regra "sem servidor" da especificação e do planejamento 2027.
 | 4 | Projetos | **A. Dois:** um para o app de teste e outro para o principal | B. Um só: dado de teste misturado com dado de aluno |
 | 5 | Quando apagar | **A. Em janeiro de 2028**, ou antes se o responsável pedir | B. Outra data |
 | 6 | Quem não autorizar | **A. Usa o app como hoje**, com o arquivo | B. Não participa |
+
+**Nota de participação (26/12/2026, opção A):** quem não autorizar o app faz atividades equivalentes no papel, com o mesmo valor.
 
 ## 3. Onde ficam os dados
 
