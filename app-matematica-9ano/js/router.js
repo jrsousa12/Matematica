@@ -30,6 +30,7 @@ import * as estudar from './ui/estudar.js';
 import * as desafio from './ui/desafio.js';
 import * as adicionarAluno from './ui/alunos-adicionar.js';
 import * as sairDoCelular from './ui/alunos-sair.js';
+import * as ligar from './ui/ligar.js';
 import { htmlCarregando, htmlFalha, prepararEstados } from './ui/estados.js';
 import { obterPerfil, obterProgresso } from './db/progress-repo.js';
 import { liberarTudo } from './db/tudo-liberado.js';
@@ -67,6 +68,7 @@ const ROTAS = {
   extras: { modulo: extras, titulo: 'Materiais extras', barra: true, aba: 'estudar' },
   sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' },
+  ligar: { modulo: ligar, titulo: 'Ligar ao professor', barra: true, aba: 'perfil' },
   'adicionar-aluno': { modulo: adicionarAluno, titulo: 'Outro aluno', barra: false },
   'sair-do-celular': { modulo: sairDoCelular, titulo: 'Sair deste celular', barra: false },
   visual: { modulo: escolherVisual, titulo: 'Visual do app', barra: true, aba: 'perfil' }

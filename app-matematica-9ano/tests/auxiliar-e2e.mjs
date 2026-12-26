@@ -44,7 +44,7 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
   if (!modoLeve) await ctx.addInitScript(() => { try { localStorage.setItem('mat9_modo_leve', 'completo'); localStorage.setItem('teste_mat9_modo_leve', 'completo'); } catch { /* sem armazenamento */ } });
   const page = await ctx.newPage();
   // A curiosidade do dia abre por cima da Início: nos outros testes ela é fechada quando atrapalha um toque.
-  if (!curiosidade) await page.addLocatorHandler(page.locator('dialog.curiosa[open]'), (j) => j.locator('.curiosa__x').click());
+  if (!curiosidade) await page.addLocatorHandler(page.locator('dialog.curiosa[open]'), (j) => j.locator('.curiosa__x').click({ timeout: 2000 }).catch(() => {})); // a janela pode sair sozinha, junto com a tela
   const erros = [];
   page.on('pageerror', (e) => erros.push(e.message));
   page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });

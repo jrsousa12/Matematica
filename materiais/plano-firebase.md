@@ -51,13 +51,13 @@ Escolher São Paulo não coloca tudo no Brasil: o login é a exceção, e o term
 
 ## 5. Como funciona por dentro
 
-- **Biblioteca:** cópia local em `vendor/` (Firestore na versão leve), nunca carregada da internet. Só é aberta quando o aluno está ligado
-  à nuvem. A CSP libera apenas os endereços do Firebase usados.
+- **Sem biblioteca (N2):** o app fala direto com os endereços oficiais do Firebase (REST), em `js/nuvem/rede.js`: menos peso e nenhum código de terceiros.
+  A CSP libera só os 3 endereços usados.
 - **Ligação:** login anônimo; o app grava `vinculos/{uid}` com o código; a regra só aceita se o convite existir.
   Código sorteado de 16 letras e números (`XXXX-XXXX-XXXX-XXXX`), de uso único, com até 60 dias de validade, que o professor pode cancelar. Não dá para listar convites.
 - **Dados:** `turmas/{turma}/alunos/{codigo}` (situação atual) e `.../dias/{AAAA-MM-DD}` (sessões e respostas do dia).
   Um documento por dia porque o Firestore limita cada documento a 1 MiB e o ano inteiro passaria disso.
-- **Fila de envio:** tabela nova no banco do celular com os dias pendentes. Envia ao terminar missão, ao abrir e quando a internet volta.
+- **Fila de envio (N2):** cada dia tem uma marca do último envio; o que mudou ainda falta ir (sem tabela nova). Envia ao terminar missão, ao abrir e quando a internet volta.
   Falhou: tenta depois, sem incomodar o aluno.
 - **Dois celulares:** respostas e sessões se juntam pelo identificador; XP e nível são recalculados a partir delas quando der.
   A regra exata de cada campo é definida e testada na parte N4.
@@ -94,7 +94,7 @@ O Firebase aceita 100 cadastros por hora por endereço de internet: uma turma no
 |---|---|---|---|
 | N0 | Decisões acima, termo novo aprovado, 2 projetos criados com passo a passo | Professor, com o Claude | Sonnet |
 | N1 (feita) | Regras do banco e testes no emulador. Sem tela | Claude | Opus |
-| N2 (prévia em `pranchas-codigo/`, a aprovar) | Biblioteca local. App: tela do código (prévia antes), fila e envio automático, "enviado em..." no Perfil | Claude | Opus |
+| N2 (feita, app 2.47.0) | App: tela do código (prévia antes), fila e envio automático, "enviado em..." no Perfil | Claude | Opus |
 | N3 | Painel: entrar, lista da turma e códigos, receber da nuvem, conferir respostas | Claude | Opus |
 | N4 | Trocar de celular pela nuvem e juntar dois aparelhos | Claude | Opus |
 | N5 | Apagar aluno e turma, cópia de segurança, revisão de segurança, teste em 2 celulares, passagem ao `main` | Claude e professor | Opus |

@@ -1,11 +1,16 @@
 // Telas "Privacidade e responsáveis" (F1.5) e "Fontes de referência" (F1.6), abertas pelo Perfil: #/sobre/privacidade e #/sobre/fontes.
 // Os textos são propostas e seguem o termo de autorização (materiais/termo-lgpd.md); o professor revisa antes da turma.
+import { nuvemExiste } from '../nuvem/config.js';
 
-const PRIVACIDADE = `
+const NUVEM = `<p class="pequeno">Quem recebeu um código do professor envia o progresso pela internet, sozinho, para um serviço do Google
+      (Firebase), guardado em São Paulo. Vão a turma, o número da chamada, as respostas e os pontos. <strong>O nome não vai.</strong>
+      O controle de acesso funciona nos Estados Unidos e guarda um número aleatório e dados técnicos da conexão.</p>`;
+
+const PRIVACIDADE = () => `
   <section class="card pilha-sm">
     <h2>O que fica guardado</h2>
     <p class="pequeno">O nome do estudante, um código de identificação criado pelo próprio app, as respostas, os pontos,
-      as moedas e as medalhas ficam salvos <strong>no celular</strong> do estudante e só saem de lá quando ele exporta o arquivo.</p>
+      as moedas e as medalhas ficam salvos <strong>no celular</strong> do estudante e só saem de lá quando ele exporta o arquivo${nuvemExiste() ? ' ou liga o celular ao professor com um código' : ''}.</p>
   </section>
   <section class="card pilha-sm">
     <h2>O que o app não coleta</h2>
@@ -16,6 +21,7 @@ const PRIVACIDADE = `
     <h2>O que vai ao professor</h2>
     <p class="pequeno">Uma vez por semana, o estudante exporta um arquivo e entrega ao professor. O arquivo serve só para
       o acompanhamento pedagógico da turma. Não há ranking nem exposição pública.</p>
+    ${nuvemExiste() ? NUVEM : ''}
   </section>
   <section class="card pilha-sm">
     <h2>Autorização e controle</h2>
@@ -40,7 +46,7 @@ export async function render(container, params = []) {
   container.innerHTML = `
     <div class="pilha">
       <h1>${fontes ? 'Fontes de referência' : 'Privacidade e responsáveis'}</h1>
-      ${fontes ? cartoesFontes() : PRIVACIDADE}
+      ${fontes ? cartoesFontes() : PRIVACIDADE()}
     </div>`;
 }
 

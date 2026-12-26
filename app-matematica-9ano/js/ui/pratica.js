@@ -3,6 +3,7 @@
 
 import * as sessoes from '../motor/sessao.js';
 import { concluirSessao } from '../motor/sessao-fim.js';
+import { enviarDepois } from '../nuvem/envio.js';
 import { listarHabilidades } from '../db/hab-repo.js';
 import { NOME_DIFICULDADE, toast, esc } from './comum.js';
 import { tocarSe } from './som.js';
@@ -98,6 +99,7 @@ async function oferecerDica(container, sessao, questao) {
 
 async function finalizar(sessao, navegar) {
   await concluirSessao(sessao);
+  enviarDepois(); // nuvem: só se o celular estiver ligado ao professor
   navegar('resultado');
 }
 

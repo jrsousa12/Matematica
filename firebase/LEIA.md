@@ -1,7 +1,7 @@
 # Regras de acesso do banco na nuvem (Firebase, parte N1)
 
 Feito em 26/12/2026 e testado no emulador oficial. **Nada está ligado:** os projetos serão criados em fevereiro de 2027
-(`materiais/firebase/criar-projetos.md`), e o app e o painel ainda não falam com a nuvem.
+(`materiais/firebase/criar-projetos.md`). O app já sabe enviar (N2) e espera os dados do projeto em `app-matematica-9ano/js/nuvem/config.js`; o painel ainda não recebe (N3).
 
 ## Quem pode o quê
 
@@ -39,7 +39,7 @@ Tudo o que não está escrito nas regras é negado.
 
 ## O que as regras não fazem
 
-- **Não leem o texto JSON.** O app não pode pôr o nome ali (conferir com teste na N2), e o painel passa tudo pelo validador (N3).
+- **Não leem o texto JSON.** O app não põe o nome ali (conferido nos testes da N2), e o painel passa tudo pelo validador (N3).
 - **Não impedem o aluno de inventar as próprias respostas.** O painel vai refazer a correção e o XP (N3).
 - **Não impedem alguém de criar logins anônimos vazios.** Sem código, esse login não lê nem grava nada. O App Check, que o Google recomenda,
   carrega um script do reCAPTCHA: decidir na N5.

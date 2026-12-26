@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.46.0';
+const VERSAO = 'mat9-v2.47.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -12,6 +12,7 @@ const ARQUIVOS = [
   'icons/mascotes/astronauta-apontando.svg', 'icons/mascotes/astronauta-dica.svg', 'icons/mascotes/astronauta-duvida.svg', 'icons/mascotes/astronauta-caminhando.svg', 'icons/mascotes/astronauta-pulando.svg', 'icons/mascotes/astronauta-relogio.svg', 'icons/mascotes/astronauta-surpreso.svg', 'icons/mascotes/astronauta-vitoria.svg',
   'js/util/ambiente.js', 'js/util/aluno-ativo.js', 'js/motor/alunos-aparelho.js', 'js/db/alunos-aparelho.js', 'js/db/alunos-resumo.js',
   'js/ui/teclado-senha.js', 'js/ui/alunos-adicionar.js', 'js/ui/alunos-escolher.js', 'js/ui/perfil-alunos.js', 'css/alunos.css',
+  'js/motor/nuvem.js', 'js/db/nuvem-repo.js', 'js/nuvem/config.js', 'js/nuvem/rede.js', 'js/nuvem/envio.js', 'js/ui/ligar.js', 'js/ui/perfil-nuvem.js', 'css/ligar.css',
   'js/motor/senha-esquecida.js', 'js/db/alunos-remover.js', 'js/ui/alunos-esqueci.js', 'js/ui/alunos-sair.js', 'js/ui/exportar.js',
   './',
   'index.html',

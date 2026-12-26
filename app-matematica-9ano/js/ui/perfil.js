@@ -33,6 +33,7 @@ import { htmlPar } from './perfil-par.js';
 import { acessoriosGanhos } from '../db/bau-repo.js';
 import { htmlAcessorios, ligarAcessorios } from './perfil-acessorios.js';
 import { htmlAlunos, ligarAlunos } from './perfil-alunos.js';
+import { htmlEnvio, ligarEnvio } from './perfil-nuvem.js';
 
 function seloHtml(b, streak) {
   const dias = Number(String(b.id).startsWith('streak_') ? String(b.id).slice(7) : 0);
@@ -68,7 +69,7 @@ export async function render(container, params, ctx) {
   const [r, mapa, loja, par, ganhos] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), htmlPar(), acessoriosGanhos()]);
   const acessorios = await htmlAcessorios(ganhos);
   const nome = nomeDoNivel(r.nivel.nivel);
-  const ultima = r.exportacao.ultima_exportacao;
+  const envio = await htmlEnvio(r.exportacao);
   const abertas = primeiraVisita() ? 'open' : '';
   container.innerHTML = `
     <div class="pilha grade-2">
@@ -104,14 +105,7 @@ export async function render(container, params, ctx) {
           <a class="botao botao--secundario botao--compacto" href="#/ranking">Recordes</a></div>
       </section>
 
-      <section class="card pilha-sm">
-        <h2>Enviar progresso ao professor</h2>
-        <p class="pequeno suave">${ultima
-    ? `Última exportação: ${formatarDiaBr(ultima)} (${r.exportacao.total_exportacoes} no total).`
-    : 'Você ainda não exportou nenhuma vez.'}</p>
-        <div class="linha"><button class="botao" id="exportar">Exportar progresso</button>
-          <button class="botao botao--secundario" id="copiar-link-rel">Enviar link (WhatsApp)</button></div>
-      </section>
+      ${envio}
 
       <section class="card pilha-sm">
         <h2>Estatísticas</h2>
@@ -156,6 +150,7 @@ export async function render(container, params, ctx) {
   ligarSelos(container, r.selos);
   ligarBrasao(container, r.nivel.nivel, nome);
   ligarAcessorios(container, ganhos);
+  ligarEnvio(container);
   container.querySelector('#exportar').addEventListener('click', () => abrirExportacao(recarregar));
   container.querySelector('#copiar-link-rel')?.addEventListener('click', async () => {
     const link = gerarLinkRelatorio({ nome: r.perfil.nome, turma: r.perfil.turma_codigo, xp: r.progresso.xp_total,
