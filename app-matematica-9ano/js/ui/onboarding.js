@@ -9,6 +9,8 @@ import { aplicarCeu } from './ceu-dia.js';
 import { htmlEscolhaAparencia, ligarAparencia } from './aparencia.js';
 import { esc } from './comum.js';
 import { abrirRestauracao } from './restaurar.js';
+import { render as abrirLigar } from './ligar.js';
+import { situacaoDoEnvio } from '../nuvem/envio.js';
 import { lerAlunos, sairDoAluno, sincronizarNome } from '../db/alunos-aparelho.js';
 import { NUMERO_ATIVO } from '../util/aluno-ativo.js';
 import { htmlCeuMini } from './ceu-mapa.js';
@@ -18,7 +20,30 @@ export const ceuApagado = () => htmlCeuMini([11, 17, 17, 14].map((n, i) => ({
   numero: i + 1, habilidades: Array.from({ length: n }, (_, k) => ({ codigo: `${i}-${k}`, aberta: false }))
 })));
 
-export async function render(container, params, { navegar }) {
+// Com a nuvem, o código do professor é o caminho principal, e o arquivo fica como opção (N4).
+const htmlTrocou = (comNuvem) => (comNuvem ? `<section class="card pilha-sm">
+          <h2>Já usa o app em outro celular?</h2>
+          <p class="pequeno suave">Peça um código novo ao professor. Ele traz o seu progresso para cá.</p>
+          <button class="botao botao--secundario" type="button" id="tenho-codigo">Tenho um código</button>
+          <details class="ligar__outras"><summary>Tenho o arquivo exportado</summary>
+            <button class="botao botao--secundario" type="button" id="restaurar">Restaurar pelo arquivo</button></details>
+        </section>` : `<section class="card pilha-sm">
+          <h2>Trocou de celular?</h2>
+          <p class="pequeno suave">Se você já usava o app, recupere o seu progresso pelo último arquivo exportado.</p>
+          <button class="botao botao--secundario" type="button" id="restaurar">Restaurar meu progresso</button>
+        </section>`);
+
+const avisoDosDados = (comNuvem) => (comNuvem ? `Seu nome fica salvo <strong>apenas neste celular</strong>. Com o código do professor,
+            os seus acertos vão para ele pela internet, sem o seu nome. Sem código, você exporta um arquivo e entrega a ele.`
+  : `Seu nome e seus acertos ficam salvos <strong>apenas neste celular</strong>.
+            Uma vez por semana você exporta um arquivo e entrega ao professor, só para acompanhamento
+            pedagógico.`);
+
+export async function render(container, params, { navegar, passo = 1 }) {
+  const nuvem = await situacaoDoEnvio();
+  // aoCadastrar: o código era de quem nunca usou a nuvem; segue o cadastro de sempre, já ligado.
+  const pelaNuvem = () => abrirLigar(container, [], { navegar, novo: { aoVoltar: () => render(container, params, { navegar }), aoCadastrar: () => render(container, params, { navegar, passo: 2 }) } });
+  if (nuvem.estado === 'ligado' && passo === 1 && !nuvem.recebido) { await pelaNuvem(); return; } // a internet caiu, ou faltou o nome
   const turma = await turmaConfigurada();
   const daLista = lerAlunos().find((a) => a.n === NUMERO_ATIVO); // celular compartilhado: o nome já foi digitado
   container.innerHTML = `
@@ -35,17 +60,11 @@ export async function render(container, params, { navegar }) {
           <h2 id="titulo-aviso">Aviso de privacidade</h2>
           <p class="pequeno">Este app foi feito pelo seu professor para a prática de exercícios.
             Ele <strong>não coleta e-mail, telefone, fotos ou localização</strong>.</p>
-          <p class="pequeno">Seu nome e seus acertos ficam salvos <strong>apenas neste celular</strong>.
-            Uma vez por semana você exporta um arquivo e entrega ao professor, só para acompanhamento
-            pedagógico. Não há ranking nem exposição pública.</p>
+          <p class="pequeno">${avisoDosDados(nuvem.estado !== 'sem_nuvem')} Não há ranking nem exposição pública.</p>
           <p class="pequeno">Depois do primeiro acesso, o app funciona sem internet. São 10 a 15 minutos por dia.</p>
         </section>
         <button class="botao" type="button" id="continuar">Continuar</button>
-        <section class="card pilha-sm">
-          <h2>Trocou de celular?</h2>
-          <p class="pequeno suave">Se você já usava o app, recupere o seu progresso pelo último arquivo exportado.</p>
-          <button class="botao botao--secundario" type="button" id="restaurar">Restaurar meu progresso</button>
-        </section>
+        ${htmlTrocou(nuvem.estado !== 'sem_nuvem' && nuvem.estado !== 'ligado')}
         ${daLista ? '<button class="botao botao--fantasma" type="button" id="trocar-aluno">Trocar de aluno</button>' : ''}
       </div>
 
@@ -102,6 +121,8 @@ export async function render(container, params, { navegar }) {
     aplicarCeu(gravarCeu(botao.dataset.ceuCad));
     marcarCeu();
   }));
+  if (passo !== 1) irPara(passo);
+  container.querySelector('#tenho-codigo')?.addEventListener('click', pelaNuvem);
   container.querySelector('#continuar').addEventListener('click', () => irPara(2));
   container.querySelector('#voltar-passo').addEventListener('click', () => irPara(1));
   container.querySelector('#voltar-passo-2').addEventListener('click', () => irPara(2));

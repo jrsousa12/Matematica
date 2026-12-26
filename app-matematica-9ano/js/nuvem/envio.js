@@ -5,17 +5,19 @@ import { criarLogin, renovarLogin, lerDocumento, gravar } from './rede.js';
 import { lerNuvem, criarNuvem, mudarNuvem } from '../db/nuvem-repo.js';
 import { separarPacotes, pendencias, agruparCodigo } from '../motor/nuvem.js';
 import { gerarSnapshot } from '../export/snapshot.js';
+import { obterPerfil } from '../db/progress-repo.js';
+import { prepararEnvio } from '../db/juntar-repo.js';
+import { aplicar, baixar, raizDe, receber } from './receber.js';
+import { gravarTudo, outroGravou } from './lotes.js';
 import { hoje, isoLocal } from '../util/datas.js';
 
 export const AVISO = 'mat9-nuvem'; // evento na janela quando a situação do envio muda
-const DIAS_POR_VEZ = 5;
+export const CHEGOU = 'mat9-chegou'; // evento: entrou estudo do outro celular, as telas abertas mudam
 const VALIDADE_MS = 50 * 60 * 1000;
-const PAUSA_MS = 3500; // o banco recusa duas gravações do mesmo documento em menos de 3 s
-const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+const TENTATIVAS = 3;
 
 let cracha = null; // { uid, token, ate }: só na memória
-let enviando = null;
-let ultimaGravacao = -Infinity;
+let enviando = Promise.resolve();
 
 async function obterToken(nuvem) {
   if (cracha?.uid === nuvem.uid && performance.now() < cracha.ate) return cracha.token;
@@ -23,6 +25,13 @@ async function obterToken(nuvem) {
   await mudarNuvem(nuvem.uid, { renovar: r.renovar });
   cracha = { uid: nuvem.uid, token: r.token, ate: performance.now() + VALIDADE_MS };
   return cracha.token;
+}
+
+// Uma vez por vez; pedido feito no meio de um envio roda logo depois, para levar o que acabou de ser respondido.
+function naFila(tarefa) {
+  const minha = enviando.catch(() => {}).then(tarefa);
+  enviando = minha;
+  return minha;
 }
 
 // O login anônimo é reaproveitado: tentar vários códigos não cria um login por tentativa.
@@ -74,56 +83,73 @@ export async function ligarCelular(codigo, { turma, aluno }) {
       const v = await lerVinculo(token, uid);
       if (v?.convite !== convite) throw erro;
     }
-    await mudarNuvem(uid, { turma, aluno, estado: 'ligado', ultimo_envio: null, enviados: {} });
+    await mudarNuvem(uid, { turma, aluno, estado: 'ligado', recebido: false, ultimo_envio: null, enviados: {}, visto: null, cursor: null, chegou: null });
     return { ok: true };
   } catch (erro) { return recusa(erro); }
 }
 
-// Grava um lote. Recusado, com vários dias juntos: tenta um por um, para um dia com defeito não segurar os outros.
-async function gravarLote(ctx, lote) {
-  try {
-    await gravar(ctx.token, lote.map((x) => ({ caminho: x.caminho, dados: x.campos, hora: 'enviado_em' })));
-  } catch (erro) {
-    if (erro.tipo !== 'negado') throw erro;
-    if (!(await lerVinculo(ctx.token, ctx.nuvem.uid))) throw Object.assign(erro, { tipo: 'desligado' });
-    if (lote.length === 1) { ctx.recusados += 1; return; }
-    for (const x of lote) await gravarLote(ctx, [x]);
-    return;
-  }
-  lote.forEach((x) => { ctx.enviados[x.chave] = x.marca; });
-  await mudarNuvem(ctx.nuvem.uid, { enviados: ctx.enviados, ultimo_envio: isoLocal() });
-}
-
+// Busca o que o outro celular fez, junta e só então envia. Outro celular gravou no meio: busca e tenta de novo.
 async function enviarAgora() {
-  const nuvem = await lerNuvem();
-  if (nuvem?.estado !== 'ligado') return 'fora';
-  const pacotes = separarPacotes(await gerarSnapshot());
-  const falta = pendencias(pacotes, nuvem.enviados, hoje());
-  if (!falta.situacao && !falta.dias.length) return 'em_dia';
-  const raiz = `turmas/${nuvem.turma}/alunos/${nuvem.aluno}`;
-  const itens = falta.dias.map((d) => ({ ...d, chave: d.dia, caminho: `${raiz}/dias/${d.dia}` }));
-  const lotes = [];
-  for (let i = 0; i < itens.length; i += DIAS_POR_VEZ) lotes.push(itens.slice(i, i + DIAS_POR_VEZ));
-  if (falta.situacao) lotes.push([{ ...pacotes.situacao, chave: 'situacao', caminho: raiz }]);
   try {
-    const ctx = { nuvem, token: await obterToken(nuvem), enviados: { ...nuvem.enviados }, recusados: 0 };
-    await espera(Math.max(0, ultimaGravacao + PAUSA_MS - performance.now()));
-    for (const lote of lotes) await gravarLote(ctx, lote);
-    return ctx.recusados ? 'parcial' : 'em_dia';
-  } catch (erro) {
-    cracha = null;
-    if (!['desligado', 'login'].includes(erro.tipo)) return 'rede';
-    await mudarNuvem(nuvem.uid, { estado: 'desligado' });
-    return 'desligado';
-  } finally { ultimaGravacao = performance.now(); }
+    for (let vez = 0; vez < TENTATIVAS; vez++) {
+      const nuvem = await lerNuvem();
+      if (nuvem?.estado !== 'ligado' || !(await obterPerfil())) return 'fora';
+      const token = await obterToken(nuvem);
+      const chegou = await receber({ nuvem, token }, vez > 0);
+      if (chegou) outroGravou();
+      if (chegou && (chegou.missoes || chegou.xp)) window.dispatchEvent(new CustomEvent(CHEGOU));
+      const { arquivo, contas } = await prepararEnvio(raizDe(nuvem));
+      const atual = await lerNuvem();
+      const pacotes = separarPacotes(arquivo, contas);
+      const falta = pendencias(pacotes, atual.enviados, hoje());
+      if (!falta.situacao && !falta.dias.length) {
+        if (!atual.ultimo_envio) await mudarNuvem(atual.uid, { ultimo_envio: isoLocal() });
+        return 'em_dia';
+      }
+      try {
+        return (await gravarTudo({ nuvem: atual, token, raiz: raizDe(nuvem) }, falta.dias, pacotes.situacao)) ? 'parcial' : 'em_dia';
+      } catch (erro) { if (erro.tipo !== 'mudou') throw erro; }
+    }
+    return 'rede';
+  } catch (erro) { return falhou(erro); }
 }
 
-// Uma vez por vez; pedido feito no meio de um envio roda logo depois, para levar o que acabou de ser respondido.
+// 'depois': o aluno está no meio de uma prática; ao terminar, o app tenta de novo sozinho.
+async function falhou(erro) {
+  const nuvem = await lerNuvem();
+  let perdeu = ['desligado', 'login'].includes(erro.tipo);
+  if (erro.tipo === 'negado') perdeu = await obterToken(nuvem).then((t) => lerVinculo(t, nuvem.uid)).then((v) => !v, () => false);
+  cracha = null;
+  if (perdeu) { await mudarNuvem(nuvem.uid, { estado: 'desligado' }); return 'desligado'; }
+  if (!erro.tipo) console.error(erro);
+  return erro.tipo === 'depois' ? 'depois' : 'rede';
+}
+
+// ---------- Primeiro recebimento, com telas (ui/ligar-juntar.js)
+let baixado = null;
+const contexto = async () => { const nuvem = await lerNuvem(); return { nuvem, token: await obterToken(nuvem) }; };
+
+// Traz o que está na nuvem, sem juntar ainda. { ok, tinha } ou { ok: false, motivo }
+export const buscarProgresso = (aoAndar) => naFila(async () => {
+  try {
+    const ctx = await contexto();
+    baixado = await baixar({ ...ctx, nuvem: { ...ctx.nuvem, visto: null, cursor: null } }, { aoAndar });
+    if (!baixado.tinha) await mudarNuvem(ctx.nuvem.uid, { recebido: true });
+    return { ok: true, tinha: baixado.tinha };
+  } catch (erro) { return { ok: false, motivo: await falhou(erro) }; }
+});
+
+// Junta com o que está neste celular. perfilNovo: { nome, turma_codigo } no celular sem cadastro.
+// { ok, daqui, nuvem, agora } ou { ok: false, motivo }
+export const juntarProgresso = (perfilNovo) => naFila(async () => {
+  try {
+    return { ok: true, ...(await aplicar(await contexto(), baixado, perfilNovo)) };
+  } catch (erro) { return { ok: false, motivo: await falhou(erro) }; }
+});
+
 export async function enviar() {
   if (!nuvemExiste()) return 'fora';
-  const minha = (enviando || Promise.resolve()).catch(() => {}).then(enviarAgora);
-  enviando = minha;
-  const resultado = await minha;
+  const resultado = await naFila(enviarAgora);
   window.dispatchEvent(new CustomEvent(AVISO, { detail: resultado }));
   return resultado;
 }
@@ -137,11 +163,11 @@ export function ligarEnvioAutomatico() {
   enviarDepois();
 }
 
-// Para o cartão do Perfil: { estado, turma, aluno, ultimo_envio, dias } (dias que ainda faltam ir).
+// Para o cartão do Perfil: { estado, turma, aluno, recebido, ultimo_envio, chegou, dias } (dias que ainda faltam ir).
 export async function situacaoDoEnvio() {
   const nuvem = nuvemExiste() ? await lerNuvem() : null;
   if (!nuvem) return { estado: nuvemExiste() ? 'login' : 'sem_nuvem' };
-  if (nuvem.estado !== 'ligado') return nuvem;
+  if (nuvem.estado !== 'ligado' || !(await obterPerfil())) return nuvem;
   const falta = pendencias(separarPacotes(await gerarSnapshot()), nuvem.enviados, hoje());
   return { ...nuvem, dias: falta.dias.length };
 }

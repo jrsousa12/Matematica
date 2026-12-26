@@ -2,7 +2,7 @@
 // ligado, a situação do envio automático (Firebase N2). Sem projeto configurado, só aparece o envio por arquivo.
 import { ICONES } from './icones.js';
 import { formatarDiaBr, hoje } from '../util/datas.js';
-import { nomesDoVinculo, quandoFoi } from '../motor/nuvem.js';
+import { nomesDoVinculo, quandoFoi, textoDoQueChegou } from '../motor/nuvem.js';
 import { AVISO, enviarDepois, situacaoDoEnvio } from '../nuvem/envio.js';
 import { esc } from './comum.js';
 
@@ -18,10 +18,14 @@ const CONVITE = `<section class="card pilha-sm" id="cartao-ligar"><h2>Ligar ao p
     <p class="pequeno suave">O professor passou um código para você? Digite uma vez, e o seu progresso passa a ir sozinho.</p>
     <a class="botao" href="#/ligar">Digitar o código</a></section>`;
 
-function textoDoEnvio({ estado, dias, turma, aluno, ultimo_envio: ultimo }) {
+function textoDoEnvio({ estado, dias, turma, aluno, recebido, chegou, ultimo_envio: ultimo }) {
   if (estado === 'desligado') {
     return { icone: 'cadeado', titulo: 'Este celular não está mais ligado',
       texto: 'Seu progresso continua guardado aqui. Peça um código novo ao professor.', botao: '<a class="botao" href="#/ligar">Digitar código novo</a>' };
+  }
+  if (recebido === false) {
+    return { icone: 'escudo', titulo: 'Falta trazer o seu progresso', texto: 'O celular já está ligado, e o código não é mais necessário. Precisa de internet só para isso.',
+      botao: '<a class="botao" href="#/ligar">Continuar agora</a>' };
   }
   if (dias || !ultimo) {
     return { icone: 'escudo', titulo: dias === 1 ? '1 dia guardado neste celular' : `${dias} dias guardados neste celular`,
@@ -30,7 +34,7 @@ function textoDoEnvio({ estado, dias, turma, aluno, ultimo_envio: ultimo }) {
   }
   const nomes = nomesDoVinculo({ turma, aluno });
   return { icone: 'certo', titulo: `Enviado ${quandoFoi(ultimo, hoje())}`,
-    texto: `Turma ${esc(nomes.turma)}, ${esc(nomes.aluno)}. Vai sozinho quando você termina uma missão.`, botao: '' };
+    texto: `Turma ${esc(nomes.turma)}, ${esc(nomes.aluno)}. ${chegou ? `Chegou do outro celular ${quandoFoi(chegou.em, hoje())}: ${textoDoQueChegou(chegou)}.` : 'Vai sozinho quando você termina uma missão.'}`, botao: '' };
 }
 
 const estadoHtml = (t) => `<div class="ligar__estado">${ICONES[t.icone]}<div><p><strong>${t.titulo}</strong></p>

@@ -10,7 +10,7 @@ export function montarDaNuvem({ situacao, dias, nome, turma }) {
   let texto;
   const quando = isoLocal(new Date(situacao.enviado_em)); // a nuvem responde na hora de Greenwich
   try {
-    const { perfil, ...extras } = JSON.parse(situacao.extras);
+    const { perfil, nuvem: _contas, ...extras } = JSON.parse(situacao.extras); // _contas: só serve para juntar dois celulares (N4)
     texto = JSON.stringify({ ...extras, schema_version: situacao.schema_version, app_version: situacao.app_version, content_version: situacao.content_version,
       progresso: situacao.progresso, exported_at: quando, turma_codigo: turma, perfil: { ...perfil, nome },
       export_log: { ultima_exportacao: quando, total_exportacoes: null }, sessoes: lista(dias, 'sessoes'), respostas: lista(dias, 'respostas') });

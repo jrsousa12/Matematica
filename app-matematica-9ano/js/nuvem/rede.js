@@ -1,7 +1,8 @@
 // Conversa com o Firebase pelos endereços oficiais (REST), sem biblioteca: login anônimo, leitura e gravação.
-// Erros viram uma palavra: 'rede' (sem internet ou serviço fora), 'negado' (as regras recusaram), 'login' (acesso perdido).
+// Erros viram uma palavra: 'rede' (sem internet ou serviço fora), 'negado' (as regras recusaram), 'login' (acesso perdido),
+// 'mudou' (outro celular gravou antes).
 import { projetoAtual } from './config.js';
-import { campos } from '../motor/nuvem.js';
+import { campos, deCampos } from '../motor/nuvem.js';
 
 const LIMITE_MS = 15000;
 
@@ -42,26 +43,45 @@ export async function renovarLogin(renovar) {
   return { renovar: r.refresh_token, token: r.id_token };
 }
 
-const DO_BANCO = (status) => ({ 403: 'negado', 404: 'vazio' }[status]);
+const MUDOU = ['FAILED_PRECONDITION', 'ALREADY_EXISTS', 'ABORTED'];
+const DO_BANCO = (status, corpo) => (MUDOU.includes(corpo.error?.status) ? 'mudou' : { 403: 'negado', 404: 'vazio' }[status]);
 
-// Lê um documento de textos simples; null quando não existe.
+// Lê um documento; null quando não existe. Em "versao" vem a hora da última gravação, que serve de senha para gravar por cima.
 export async function lerDocumento(token, caminho) {
   try {
     const r = await pedir(`https://firestore.googleapis.com/v1/${base()}/${caminho}`, { headers: autorizar(token) }, DO_BANCO);
-    return Object.fromEntries(Object.entries(r.fields).map(([k, v]) => [k, v.stringValue ?? null]));
+    return { ...deCampos(r.fields), versao: r.updateTime };
   } catch (erro) {
     if (erro.tipo === 'vazio') return null;
     throw erro;
   }
 }
 
-// Grava tudo junto ou nada. escritas: [{ caminho, dados, hora: 'campo com a hora do servidor', so: ['campos a mudar'], novo }]
+// Grava tudo junto ou nada. escritas: [{ caminho, dados, hora: 'campo com a hora do servidor', so: ['campos a mudar'],
+// novo: só se não existir; versao: só se ninguém gravou depois dela }]. Devolve a versão nova de cada documento.
 export async function gravar(token, escritas) {
-  const writes = escritas.map(({ caminho, dados, hora, so, novo }) => ({
+  const writes = escritas.map(({ caminho, dados, hora, so, novo, versao }) => ({
     update: { name: `${base()}/${caminho}`, fields: campos(dados) },
     ...(so ? { updateMask: { fieldPaths: so } } : {}),
-    ...(novo ? { currentDocument: { exists: false } } : {}),
+    ...(novo ? { currentDocument: { exists: false } } : versao ? { currentDocument: { updateTime: versao } } : {}),
     updateTransforms: [{ fieldPath: hora, setToServerValue: 'REQUEST_TIME' }]
   }));
-  await pedir(`https://firestore.googleapis.com/v1/${base()}:commit`, json({ writes }, autorizar(token)), DO_BANCO);
+  const r = await pedir(`https://firestore.googleapis.com/v1/${base()}:commit`, json({ writes }, autorizar(token)), DO_BANCO);
+  return r.writeResults.map((w) => w.updateTime);
+}
+
+// Dias gravados depois da hora "desde" (todos, sem ela): [{ id, enviado_em }], sem o conteúdo.
+export async function listarDias(token, raiz, desde) {
+  const field = { fieldPath: 'enviado_em' };
+  const structuredQuery = { from: [{ collectionId: 'dias' }], select: { fields: [field] },
+    ...(desde ? { where: { fieldFilter: { field, op: 'GREATER_THAN', value: { timestampValue: desde } } } } : {}) };
+  const linhas = await pedir(`https://firestore.googleapis.com/v1/${base()}/${raiz}:runQuery`, json({ structuredQuery }, autorizar(token)), DO_BANCO);
+  return linhas.filter((l) => l.document).map(({ document: d }) => ({ id: d.name.split('/').pop(), ...deCampos(d.fields) }));
+}
+
+// Vários dias de uma vez: [{ id, enviado_em, sessoes, respostas }].
+export async function lerDias(token, raiz, ids) {
+  const documents = ids.map((id) => `${base()}/${raiz}/dias/${id}`);
+  const linhas = await pedir(`https://firestore.googleapis.com/v1/${base()}:batchGet`, json({ documents }, autorizar(token)), DO_BANCO);
+  return linhas.filter((l) => l.found).map(({ found: d }) => ({ id: d.name.split('/').pop(), ...deCampos(d.fields) }));
 }

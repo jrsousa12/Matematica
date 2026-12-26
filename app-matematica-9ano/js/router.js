@@ -37,6 +37,7 @@ import { liberarTudo } from './db/tudo-liberado.js';
 import { ICONES } from './ui/icones.js';
 import { formatarNumero } from './ui/comum.js';
 import { mostrarVoltar } from './ui/topo-voltar.js';
+import { CHEGOU } from './nuvem/envio.js';
 import { marcarAbaDoSimulado } from './ui/aviso-simulado.js';
 
 const ROTAS = {
@@ -146,5 +147,8 @@ export async function renderizar() {
 export function iniciarRouter() {
   prepararEstados();
   window.addEventListener('hashchange', renderizar);
+  window.addEventListener(CHEGOU, () => { // chegou estudo do outro celular: os números da tela mudam
+    if (['home', 'mapa', 'perfil'].includes(lerHash().nome) && !document.querySelector('dialog[open], [role="dialog"]')) renderizar();
+  });
   return renderizar();
 }

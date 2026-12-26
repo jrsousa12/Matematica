@@ -44,15 +44,18 @@ export function assinatura(texto) {
   return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
 }
 
+const marcaDoDia = (d) => assinatura(d.sessoes + d.respostas);
+
 // Arquivo de exportação -> { situacao: { campos, marca }, dias: [{ dia, campos, marca }] }.
-export function separarPacotes(snapshot) {
+// contas (N4): { aparelhos, trofeus, congelados }, o que só serve para juntar dois celulares; vai dentro de extras.
+export function separarPacotes(snapshot, contas) {
   const { schema_version, app_version, content_version, progresso, sessoes, respostas, perfil,
     exported_at: _quando, export_log: _log, turma_codigo: _turma, ...resto } = snapshot;
   const { nome: _nome, ...perfilSemNome } = perfil;
   const situacao = {
     schema_version, app_version, content_version,
     progresso: { ...progresso, ...Object.fromEntries(Object.entries(LIMITES).map(([k, max]) => [k, contagem(progresso[k], max)])) },
-    extras: JSON.stringify({ perfil: perfilSemNome, ...resto })
+    extras: JSON.stringify({ perfil: perfilSemNome, ...resto, ...(contas ? { nuvem: contas } : {}) })
   };
   const porDia = new Map();
   const juntar = (lista, tipo, campo) => lista.forEach((x) => {
@@ -64,10 +67,19 @@ export function separarPacotes(snapshot) {
   juntar(respostas, 'respostas', 'respondida_em');
   const dias = [...porDia].sort(([a], [b]) => a.localeCompare(b)).map(([dia, d]) => {
     const campos = { schema_version, sessoes: JSON.stringify(d.sessoes), respostas: JSON.stringify(d.respostas) };
-    return { dia, campos, marca: assinatura(campos.sessoes + campos.respostas) };
+    return { dia, campos, marca: marcaDoDia(campos) };
   });
   return { situacao: { campos: situacao, marca: assinatura(JSON.stringify(situacao)) }, dias };
 }
+
+// O caminho de volta (N4): situação e dias da nuvem -> arquivo sem nome. dias: [{ id, sessoes, respostas }] em texto.
+// Lança erro se o texto não for JSON; quem chama confere o conteúdo (export/restaurar-2.js, arquivoIntegro).
+export function remontar(situacao, dias) {
+  const junto = (campo) => dias.flatMap((d) => JSON.parse(d[campo]));
+  return { ...JSON.parse(situacao.extras), schema_version: situacao.schema_version, progresso: situacao.progresso,
+    sessoes: junto('sessoes'), respostas: junto('respostas') };
+}
+export const marcasDosDias = (dias) => Object.fromEntries(dias.map((d) => [d.id, marcaDoDia(d)]));
 
 // O que ainda não foi (ou mudou desde o último envio). enviados: { situacao: marca, '2027-02-15': marca }.
 export function pendencias({ situacao, dias }, enviados = {}, hoje) {
@@ -85,6 +97,12 @@ export function valor(v) {
   if (typeof v === 'object') return { mapValue: { fields: campos(v) } };
   return { stringValue: String(v) };
 }
+export function deValor(v) {
+  if ('integerValue' in v) return Number(v.integerValue);
+  if ('mapValue' in v) return deCampos(v.mapValue.fields);
+  return v.stringValue ?? v.timestampValue ?? null;
+}
+export const deCampos = (c = {}) => Object.fromEntries(Object.entries(c).map(([k, v]) => [k, deValor(v)]));
 export const campos = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, valor(v)]));
 
 // ---------- Texto do cartão do Perfil: "hoje, às 19h42"
@@ -92,4 +110,10 @@ export function quandoFoi(iso, hoje) {
   const dias = diferencaDias(iso.slice(0, 10), hoje);
   const dia = dias === 0 ? 'hoje' : dias === 1 ? 'ontem' : `em ${iso.slice(8, 10)}/${iso.slice(5, 7)}`;
   return `${dia}, às ${iso.slice(11, 13)}h${iso.slice(14, 16)}`;
+}
+
+// "2 missões e 60 XP", para o cartão do Perfil; vazio quando não chegou nada que se conte.
+export function textoDoQueChegou({ missoes, xp }) {
+  const partes = [missoes ? `${missoes} ${missoes === 1 ? 'missão' : 'missões'}` : '', xp ? `${xp} XP` : ''].filter(Boolean);
+  return partes.join(' e ');
 }

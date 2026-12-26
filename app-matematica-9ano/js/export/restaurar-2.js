@@ -18,6 +18,9 @@ const adulterado = (s) => !numeros(s.progresso, DO_PROGRESSO) || !numeros(s.expo
   || !s.sessoes.every((x) => numeros(x, ['xp_ganho', 'acertos', 'total']))
   || !s.dominio_habilidade.every((d) => MEDALHAS.includes(d?.medalha));
 
+// O que vem da nuvem (N4) passa pela mesma conferência do arquivo.
+export const arquivoIntegro = (s) => Boolean(s?.perfil?.ra && s.progresso) && LISTAS.every((l) => Array.isArray(s[l])) && !adulterado(s);
+
 // Devolve { ok: true, snapshot } ou { ok: false, erro } com a mensagem para o aluno.
 export function lerExportacao(texto) {
   let s;

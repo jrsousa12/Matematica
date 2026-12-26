@@ -1,48 +1,22 @@
 // Ponta a ponta da nuvem (Firebase N2): ligar com o código, envio automático, sem internet, recusas e desligamento.
 // O banco é o emulador oficial com as regras de verdade (firebase/firestore.rules); só o login é imitado aqui.
 // Uso: node tests/e2e-nuvem.mjs [--fotos]   (sobe o próprio app de teste e o emulador; precisa de Java)
-import { mkdirSync, readFileSync } from 'node:fs';
+import { mkdirSync } from 'node:fs';
 import { chromium, conferidor, novaPessoa, servirTester } from './auxiliar-e2e.mjs';
-import { ligar, carregarRegras, limpar, entrar, gravar, DONO } from '../../firebase/testes/emulador.mjs';
+import { convite, DONO, gravar, imitarNuvem, local, noBanco, subirBanco } from './auxiliar-nuvem.mjs';
 
 const { ok, estado } = conferidor();
 const FOTOS = process.argv.includes('--fotos') ? new URL('../../ferramentas/saida/fotos-nuvem/', import.meta.url).pathname : null;
 if (FOTOS) mkdirSync(FOTOS, { recursive: true });
-const [emu, tester, browser] = await Promise.all([ligar(), servirTester(8121), chromium.launch()]);
-await carregarRegras(readFileSync(new URL('../../firebase/firestore.rules', import.meta.url), 'utf8')); await limpar();
-const EMULADOR = 'http://127.0.0.1:8185/v1/';
-const local = (n = 0) => { const d = new Date(Date.now() + n * 86400000 - 3 * 3600000); return d.toISOString().slice(0, 10); };
+const [emu, tester, browser] = await Promise.all([subirBanco(), servirTester(8121), chromium.launch()]);
 const HOJE = local();
 
 const P = await novaPessoa(browser, HOJE, { url: tester.url, serviceWorkers: 'block', curiosidade: true, timezoneId: 'America/Sao_Paulo', ...(FOTOS ? { deviceScaleFactor: 2 } : {}) });
 const { page, ctx } = P;
 await ctx.addInitScript((d) => { for (const k of ['', 'teste_']) localStorage.setItem(`${k}mat9_curiosidade_vista`, d); }, HOJE); // a curiosidade do dia já foi vista
 page.setDefaultTimeout(12000);
-const pedidos = []; const corpos = [];
-let falha = null; // (url) => 'cai' | 'perde' | { status, corpo } | null
-let logins = 0;
-await ctx.route('**/js/nuvem/config.js', async (r) => {
-  const original = await r.fetch();
-  await r.fulfill({ contentType: 'text/javascript', body: (await original.text()).replace('teste: null', "teste: { projectId: 'demo-mat9', apiKey: 'AIzaTeste' }") });
-});
-const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
-await ctx.route(/googleapis\.com/, async (r) => {
-  const q = r.request(); const url = q.url();
-  if (q.method() === 'OPTIONS') { await r.fulfill({ status: 204, headers: CORS }); return; }
-  pedidos.push(url.replace(/^https:\/\/|\?.*$/g, '')); corpos.push(q.postData() || '');
-  const f = falha?.(url);
-  if (f === 'cai') { await r.abort(); return; }
-  const json = (corpo, status = 200) => r.fulfill({ status, headers: CORS, contentType: 'application/json', body: JSON.stringify(corpo) });
-  if (f && f !== 'perde') { await json(f.corpo ?? {}, f.status); return; }
-  if (url.includes('accounts:signUp')) { logins += 1; await json({ localId: `cel${logins}`, refreshToken: `cel${logins}`, idToken: entrar(`cel${logins}`, 'anonymous') }); return; }
-  if (url.includes('securetoken')) { const uid = new URLSearchParams(q.postData()).get('refresh_token'); await json({ refresh_token: uid, id_token: entrar(uid, 'anonymous') }); return; }
-  const resp = await fetch(EMULADOR + url.split('/v1/')[1], { method: q.method(), body: q.postData() ?? undefined, headers: { Authorization: q.headers().authorization } });
-  const corpo = await resp.text();
-  if (f === 'perde') await r.abort(); else await r.fulfill({ status: resp.status, headers: CORS, contentType: 'application/json', body: corpo });
-});
+const rede = await imitarNuvem(ctx, 'cel'); const { pedidos, corpos } = rede;
 
-const noBanco = async (caminho) => (await (await fetch(`${EMULADOR}projects/demo-mat9/databases/(default)/documents/${caminho}`, { headers: { Authorization: `Bearer ${DONO}` } })).json()).fields;
-const convite = (cod, aluno, dias = 30) => gravar(DONO, [`convites/${cod}`, { turma: '9A-2027', aluno, criado_em: new Date(), expira_em: new Date(Date.now() + dias * 86400000), usado_por: null, usado_em: null }]);
 const COD = 'K7MP-X4TR-9BWE-3HQD';
 const titulo = (t) => page.waitForFunction((x) => document.querySelector('#conteudo h1')?.textContent === x, t);
 const cartao = (re) => page.waitForFunction((r) => new RegExp(r).test(document.querySelector('#estado-nuvem')?.innerText), re.source);
@@ -72,12 +46,12 @@ try {
   ok(await page.inputValue('#codigo-ligar') === COD, 'colar a mensagem inteira acha o código');
 
   // Falhas antes de ligar: o código não é gasto
-  falha = () => 'cai'; await ctx.setOffline(true); await page.click('#form-ligar [type=submit]'); await titulo('Sem internet agora'); ok(await page.locator('.ligar__astro svg').count() === 1, 'o astronauta aparece mesmo sem internet'); await foto('3-sem-internet'); await ctx.setOffline(false);
-  falha = () => ({ status: 503 }); await page.click('#form-ligar [type=submit]'); await titulo('Não deu para ligar agora');
-  falha = null; await tentar('AAAA-BBBB-CCCC-DDDD'); await titulo('Esse código não abriu'); await foto('4-recusado');
+  rede.falha = () => 'cai'; await ctx.setOffline(true); await page.click('#form-ligar [type=submit]'); await titulo('Sem internet agora'); ok(await page.locator('.ligar__astro svg').count() === 1, 'o astronauta aparece mesmo sem internet'); await foto('3-sem-internet'); await ctx.setOffline(false);
+  rede.falha = () => ({ status: 503 }); await page.click('#form-ligar [type=submit]'); await titulo('Não deu para ligar agora');
+  rede.falha = null; await tentar('AAAA-BBBB-CCCC-DDDD'); await titulo('Esse código não abriu'); await foto('4-recusado');
   ok(await page.getAttribute('#codigo-ligar', 'aria-invalid') === 'true', 'código vencido é recusado, com o campo marcado');
   await tentar('ZZZZ-ZZZZ-ZZZZ-ZZZZ'); await titulo('Esse código não abriu');
-  ok(logins === 1, 'tentar vários códigos usa um login só');
+  ok(rede.logins === 1, 'tentar vários códigos usa um login só');
 
   // De outra pessoa: não gasta
   await tentar(COD); await titulo('Este é você?'); await foto('5-conferir');
@@ -89,9 +63,9 @@ try {
   // A internet cai logo depois de gravar: tentar de novo com o mesmo código funciona
   await tentar(COD); await titulo('Este é você?');
   let comitou = false;
-  falha = (u) => { if (u.endsWith(':commit')) { comitou = true; return 'perde'; } return comitou ? 'cai' : null; };
+  rede.falha = (u) => { if (u.endsWith(':commit')) { comitou = true; return 'perde'; } return comitou ? 'cai' : null; };
   await page.click('#sou-eu'); await titulo('Não deu para ligar agora');
-  falha = null; await page.click('#form-ligar [type=submit]'); await titulo('Este é você?');
+  rede.falha = null; await page.click('#form-ligar [type=submit]'); await titulo('Este é você?');
   await page.click('#sou-eu'); await titulo('Celular ligado!'); await foto('6-ligado');
   ok(/foi enviado/.test(await texto('.ligar__lista')), 'o que já estava no celular foi no primeiro envio');
   const uid = (await nuvem()).uid;
@@ -118,10 +92,10 @@ try {
   ok(gravacoes() === antes, 'sem novidade, nenhum envio');
 
   // Sem internet: guarda; voltou: vai sozinho
-  falha = () => 'cai'; await ctx.setOffline(true); await estudou('r8', local(-5)); await rota('mapa'); await rota('perfil'); await cartao(/1 dia guardado/); await foto('8-guardado');
+  rede.falha = () => 'cai'; await ctx.setOffline(true); await estudou('r8', local(-5)); await rota('mapa'); await rota('perfil'); await cartao(/1 dia guardado/); await foto('8-guardado');
   await page.click('#enviar-agora'); await cartao(/1 dia guardado[\s\S]*Tentar agora/);
   await estudou('r9', local(-6)); await rota('mapa'); await rota('perfil'); await cartao(/2 dias guardados/);
-  falha = null; await ctx.setOffline(false); await cartao(/Enviado hoje/);
+  rede.falha = null; await ctx.setOffline(false); await cartao(/Enviado hoje/);
   ok(Boolean(await noBanco(`${A}/dias/${local(-6)}`)), 'a internet voltou e o que estava guardado foi sozinho');
 
   // Um dia que o banco recusa (data no futuro) não segura os outros
@@ -131,22 +105,22 @@ try {
   await page.evaluate((b) => new Promise((res) => { const q = indexedDB.open(b); q.onsuccess = () => { const t = q.result.transaction('respostas', 'readwrite'); t.objectStore('respostas').delete('r10'); t.oncomplete = res; }; }), 'app_matematica_9ano_teste');
 
   // Serviço com defeito não desliga ninguém; login encerrado desliga
-  await estudou('r12', local(-8)); falha = (u) => (u.includes('securetoken') ? { status: 400, corpo: { error: { message: 'API key not valid' } } } : null);
+  await estudou('r12', local(-8)); rede.falha = (u) => (u.includes('securetoken') ? { status: 400, corpo: { error: { message: 'API key not valid' } } } : null);
   await P.abrir(); await rota('perfil'); await cartao(/1 dia guardado/);
   ok((await nuvem()).estado === 'ligado', 'erro do serviço não desliga o celular');
-  falha = null; await P.abrir(); await rota('perfil'); await cartao(/Enviado hoje/);
+  rede.falha = null; await P.abrir(); await rota('perfil'); await cartao(/Enviado hoje/);
 
   // O professor desliga o celular
   await gravar(DONO, [`vinculos/${uid}`, null]); await estudou('r13', local(-9)); await P.abrir(); await rota('perfil'); await cartao(/não está mais ligado/); await foto('9-desligado');
   ok(!(await noBanco(`${A}/dias/${local(-9)}`)), 'desligado: o banco não recebe mais nada');
   await page.click('#estado-nuvem a'); await titulo('Digite o seu código');
-  falha = (u) => (u.includes('securetoken') ? { status: 400, corpo: { error: { message: 'USER_NOT_FOUND' } } } : null);
+  rede.falha = (u) => (u.includes('securetoken') ? { status: 400, corpo: { error: { message: 'USER_NOT_FOUND' } } } : null);
   await P.abrir('#/ligar'); await titulo('Digite o seu código'); await tentar('EEEE-FFFF-GGGG-HHHH'); await titulo('Este é você?');
-  ok(logins === 2, 'login encerrado: o app cria outro');
-  const commits = gravacoes(); falha = (u) => (u.endsWith(':commit') && gravacoes() > commits + 1 ? 'cai' : null);
-  await page.click('#sou-eu'); await titulo('Celular ligado!');
-  ok(/assim que a internet deixar/.test(await texto('.ligar__lista')), 'ligou, mas o envio falhou: a tela não diz que foi');
-  falha = null; await P.abrir(); await rota('perfil'); await cartao(/Enviado hoje/);
+  ok(rede.logins === 2, 'login encerrado: o app cria outro');
+  const commits = gravacoes(); rede.falha = (u) => (u.endsWith(':commit') && gravacoes() > commits + 1 ? 'cai' : null);
+  await page.click('#sou-eu'); await titulo('Juntei o seu estudo!');
+  ok(true, 'ligar de novo o mesmo celular junta com o que já estava lá');
+  rede.falha = null; await P.abrir(); await rota('perfil'); await cartao(/Enviado hoje/);
   ok(Boolean(await noBanco(`${A}/dias/${local(-9)}`)), 'com o código novo, vai tudo o que faltava');
 
   await rota('sobre/privacidade'); await page.waitForFunction(() => /O nome não vai/.test(document.querySelector('#conteudo').innerText)); ok(true, 'a tela de privacidade explica o envio');

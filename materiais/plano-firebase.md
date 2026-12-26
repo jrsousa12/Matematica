@@ -61,31 +61,33 @@ Escolher São Paulo não coloca tudo no Brasil: o login é a exceção, e o term
   Falhou: tenta depois, sem incomodar o aluno.
 - **Recebimento (N3):** ao abrir o painel com a conta aberta, e no botão "Receber agora", vêm só os dias novos. Fica valendo a correção do painel; o que não bate
   aparece em "Respostas para conferir". Um arquivo importado depois do último envio não é trocado.
-- **Para a N4:** o XP ainda não é recalculado. Se um número da chamada tiver dias de dois celulares, eles aparecem juntos com a situação do último que enviou.
 - **Dois celulares:** respostas e sessões se juntam pelo identificador; XP e nível são recalculados a partir delas quando der.
   A regra exata de cada campo está na seção 5.1.
 - **Celular compartilhado:** uma ligação por aluno, com nomes separados, como já é o banco.
 - **Painel:** login Google só do professor (conta fixa nas regras, com verificação em duas etapas). Lê apenas o que mudou e passa pelo **mesmo validador** da importação.
 
-### 5.1 Proposta da N4 (26/12/2026, espera a aprovação do professor)
+### 5.1 Regras da N4 (aprovadas pelo professor e feitas em 26/12/2026, app 2.48.0)
 
 Prévia: https://claude.ai/artifact/XdqRKeBErUW7E3Nbhp4CNa (fonte em `materiais/pranchas-dois-celulares/`).
 
-- **Defeito a resolver:** hoje, dois celulares do mesmo número que estudam no mesmo dia gravam o mesmo documento, e o último apaga o que o outro enviou.
-  Na N4 o app busca, junta e só então envia; grava com a condição de que o documento não mudou desde a leitura e, se mudou, repete.
+- **Defeito resolvido:** antes, dois celulares do mesmo número que estudavam no mesmo dia gravavam o mesmo documento, e o último apagava o que o outro enviou.
+  Agora o app busca, junta e só então envia; grava com a condição de que o documento não mudou desde a leitura e, se mudou, repete.
 - **Quando busca:** ao ligar, ao abrir o app e ao terminar uma missão. Lê a situação e, se mudou, só os dias novos. Enquanto o primeiro recebimento não terminar, não envia nada.
-- **Base:** o celular guarda a última situação já junta. É ela que separa o que é novo do que já veio do outro.
+- **Conta por aparelho:** cada celular tem a sua parte de XP, moedas, dicas, proteções e rodadas perfeitas, e só mexe nela; o total é a soma. Por isso receber duas vezes a mesma coisa não conta em dobro. As partes vão em `extras.nuvem`, que o painel ignora.
+- **Duas gravações em menos de 3 s:** o banco recusa; o app espera e envia de novo. Durante uma prática, juntar fica para depois.
+- **De cada celular:** as missões do dia e os baús. Quem cumprir as 3 missões nos dois celulares abre um baú grande em cada um.
 
 | Campo | Regra |
 |---|---|
 | Respostas e sessões | União pelo identificador |
-| XP | O de um lado mais o das sessões que só o outro tem; vale o maior dos dois cálculos. Nível recalculado |
-| Moedas, dicas e protetores | Nuvem + (celular - base). Sem base: soma se não houver sessão em comum; se houver (veio do mesmo arquivo), o maior |
+| XP | Soma das partes de cada celular. Na primeira junção com sessões em comum (veio do mesmo arquivo), só conta o que passa do que a nuvem já tem. Nível recalculado |
+| Moedas, dicas e protetores | Igual ao XP; o que foi gasto sai da parte de quem gastou. O total nunca fica negativo |
 | Medalhas, selos, cartas, acessórios, temas, códigos | União; na mesma medalha, a melhor |
 | Dias seguidos | Recontados pelas datas; o recorde não diminui |
 | Domínio e revisão | O lado da resposta mais recente de cada item |
 | Preferências e missão pela metade | Ficam em cada celular |
 
+- **Testar no app de teste (depois de criar o projeto):** usar o modo "Aluno começando". No "Tudo liberado" cada celular já nasce com 20.000 XP, e a soma fica sem sentido.
 - **Limite conhecido:** dia com mais de 35 dias que já está na nuvem não muda (regra da N1). Se os dois lados tiverem esse mesmo dia, o celular fica completo, mas o painel só recebe a diferença pelo arquivo.
 - **Celular com estudo de outra pessoa:** o aviso vem antes de gastar o código; o caminho é criar outro espaço no celular compartilhado.
 
@@ -121,7 +123,7 @@ O Firebase aceita 100 cadastros por hora por endereço de internet: uma turma no
 | N1 (feita) | Regras do banco e testes no emulador. Sem tela | Claude | Opus |
 | N2 (feita, app 2.47.0) | App: tela do código (prévia antes), fila e envio automático, "enviado em..." no Perfil | Claude | Opus |
 | N3 (feita, painel 1.19.0) | Painel: entrar, lista da turma e códigos, receber da nuvem, conferir respostas | Claude | Opus |
-| N4 (prévia a aprovar) | Trocar de celular pela nuvem e juntar dois aparelhos | Claude | Opus |
+| N4 (feita, app 2.48.0) | Trocar de celular pela nuvem e juntar dois aparelhos | Claude | Opus |
 | N5 | Apagar aluno e turma, cópia de segurança, revisão de segurança, teste em 2 celulares, passagem ao `main` | Claude e professor | Opus |
 | N6 | Equipes (ideia 12), com plano próprio | Claude | Opus |
 
