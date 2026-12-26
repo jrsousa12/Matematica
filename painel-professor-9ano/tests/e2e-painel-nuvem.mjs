@@ -1,81 +1,10 @@
 // Ponta a ponta da aba Turma (Firebase N3): entrar com o Google, lista da chamada, termo, códigos, receber sozinho,
 // desligar, sem internet e respostas para conferir. O banco é o emulador oficial com as regras de verdade
 // (firebase/firestore.rules); só o Google é imitado. Uso: node tests/e2e-painel-nuvem.mjs [--fotos] (porta 8122; Java)
-import { spawn } from 'node:child_process';
-import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
-import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
-import { separarPacotes } from '../../app-matematica-9ano/js/motor/nuvem.js';
-process.env.EMULADOR_PORTA ??= '8186'; // porta própria: pode rodar junto com o e2e-nuvem.mjs do app
-const { ligar, carregarRegras, limpar, entrar, gravar, DONO, AGORA } = await import('../../firebase/testes/emulador.mjs');
+import { subirPainel } from './auxiliar-painel-nuvem.mjs';
 
-let falhas = 0;
-const ok = (cond, nome) => { console.log(`${cond ? 'OK  ' : 'FALHA'} ${nome}`); if (!cond) falhas++; };
-const FOTOS = process.argv.includes('--fotos') ? fileURLToPath(new URL('../../ferramentas/saida/fotos-painel-nuvem/', import.meta.url)) : null;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
-const URL_PAINEL = 'http://localhost:8122/';
-const EMULADOR = `http://127.0.0.1:${process.env.EMULADOR_PORTA}/v1/`;
-const servidor = spawn('python3', ['-m', 'http.server', '8122'], { cwd: fileURLToPath(new URL('..', import.meta.url)), stdio: 'ignore' });
-const [emu, browser] = await Promise.all([ligar(), chromium.launch()]);
-await carregarRegras(readFileSync(new URL('../../firebase/firestore.rules', import.meta.url), 'utf8')); await limpar();
-await gravar(DONO, ['professores/prof1', { criado: 'à mão' }]);
-
-const ctx = await browser.newContext({ viewport: { width: 1200, height: 900 }, locale: 'pt-BR', timezoneId: 'America/Sao_Paulo', serviceWorkers: 'block', deviceScaleFactor: FOTOS ? 2 : 1 });
-await ctx.grantPermissions(['clipboard-read', 'clipboard-write']);
-const page = await ctx.newPage(); page.setDefaultTimeout(12000);
-const erros = []; page.on('pageerror', (e) => erros.push(e.message)); page.on('console', (m) => m.type() === 'error' && erros.push(m.text()));
-const perguntas = []; let resposta = true;
-page.on('dialog', (d) => { perguntas.push(d.message()); return resposta ? d.accept() : d.dismiss(); });
-
-let conta = 'intruso'; let google = 'ok'; let falha = null; let nonceDoPedido = null; const pedidos = []; const corpos = [];
-const comProjeto = async (r) => { const o = await r.fetch(); await r.fulfill({ contentType: 'text/javascript', body: (await o.text()).replace('principal: null }', "principal: { projectId: 'demo-mat9', apiKey: 'AIzaTeste', clientId: 'cliente-1' } }") }); };
-const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
-let endereco = null;
-await ctx.route('https://accounts.google.com/**', (r) => {
-  endereco = new URL(r.request().url()); const p = endereco.searchParams; nonceDoPedido = p.get('nonce');
-  const volta = google === 'cancela' ? { state: p.get('state'), error: 'access_denied' } : { state: google === 'troca' ? 'outro' : p.get('state'), id_token: 'comprovante-do-google' };
-  return r.fulfill({ contentType: 'text/html', body: `<script>location.replace(${JSON.stringify(`${p.get('redirect_uri')}#${new URLSearchParams(volta)}`)})</script>` });
-});
-await ctx.route(/\/\/[a-z]+\.googleapis\.com/, async (r) => {
-  const q = r.request(); const url = q.url();
-  if (q.method() === 'OPTIONS') { await r.fulfill({ status: 204, headers: CORS }); return; }
-  pedidos.push(url.split('/v1/')[1]); corpos.push(q.postData() || '');
-  const json = (corpo, status = 200) => r.fulfill({ status, headers: CORS, contentType: 'application/json', body: JSON.stringify(corpo) });
-  const f = falha?.(url, q.postData() || '');
-  if (f === 'cai') { await r.abort(); return; }
-  if (f) { await json(f.corpo ?? {}, f.status); return; }
-  if (url.includes('signInWithIdp')) {
-    const b = new URLSearchParams(JSON.parse(q.postData()).postBody); // o Firebase confere: SHA-256 do nonce = nonce do comprovante
-    if (b.get('id_token') !== 'comprovante-do-google' || createHash('sha256').update(b.get('nonce')).digest('hex') !== nonceDoPedido) { await json({ error: { message: 'INVALID_IDP_RESPONSE' } }, 400); return; }
-    await json({ localId: conta, refreshToken: conta, idToken: entrar(conta, 'google.com') }); return;
-  }
-  if (url.includes('securetoken')) { const uid = new URLSearchParams(q.postData()).get('refresh_token'); await json({ refresh_token: uid, id_token: entrar(uid, 'google.com') }); return; }
-  const resp = await fetch(EMULADOR + url.split('/v1/')[1], { method: q.method(), body: q.postData() ?? undefined, headers: { Authorization: q.headers().authorization } });
-  await r.fulfill({ status: resp.status, headers: CORS, contentType: 'application/json', body: await resp.text() });
-});
-
-const lerColecao = async (c) => ((await (await fetch(`${EMULADOR}projects/demo-mat9/databases/(default)/documents/${c}`, { headers: { Authorization: `Bearer ${DONO}` } })).json()).documents ?? []).map((d) => ({ id: d.name.split('/').pop(), aluno: d.fields.aluno?.stringValue, turma: d.fields.turma?.stringValue }));
-const texto = (s) => page.locator(s).innerText();
-const espera = (re, s = 'main') => page.waitForFunction(([r, sel]) => new RegExp(r).test(document.querySelector(sel)?.innerText), [re.source, s]);
-const linha = (nome) => page.locator('tr', { hasText: nome });
-const rota = (h) => page.evaluate((x) => { location.hash = `#/${x}`; }, h);
-const abrir = async (h = 'turma') => { await page.goto('about:blank'); await page.goto(`${URL_PAINEL}#/${h}`); await page.waitForSelector('h1'); };
-const foto = async (nome) => { if (FOTOS) for (const t of ['light', 'dark']) { await page.emulateMedia({ colorScheme: t }); await page.waitForTimeout(200); await page.screenshot({ path: `${FOTOS}${nome}-${t}.png` }); } };
-const receber = async () => { // espera o aviso de fim e a tela redesenhada
-  await page.evaluate(() => { window.fimDoRecebimento = new Promise((r) => { const o = (e) => { if (e.detail.fim) { window.removeEventListener('painel-nuvem', o); r(); } }; window.addEventListener('painel-nuvem', o); }); });
-  await page.click('[data-nuvem=receber]'); await page.evaluate(() => window.fimDoRecebimento); await page.waitForTimeout(250); await page.waitForSelector('.recebido[aria-busy=false]');
-};
-const fechar = () => page.click('#janela-turma [data-fechar]');
-
-// O que o app do aluno manda, montado pelo próprio código do app.
-const exemplo = JSON.parse(readFileSync(new URL('exemplo-2.0.json', import.meta.url), 'utf8'));
-async function enviar(numero, ra, mudar = () => {}) {
-  const s = structuredClone(exemplo); s.perfil.ra = ra; mudar(s);
-  const { situacao, dias } = separarPacotes(s); const base = `turmas/9A-2027/alunos/${numero}`;
-  for (const d of dias) await gravar(DONO, [`${base}/dias/${d.dia}`, { ...d.campos, enviado_em: AGORA }]);
-  await gravar(DONO, [base, { ...situacao.campos, enviado_em: AGORA }]);
-}
+const { N, ok, ctx, page, perguntas, pedidos, corpos, comProjeto, lerColecao, texto, espera, linha, rota, abrir, foto, receber, fechar, enviar, gravar, DONO, AGORA, URL_PAINEL,
+  mudarEntrada, irGoogle, doBanco, semErros, parou, fim } = await subirPainel({ porta: 8122, emulador: 8186, fotos: 'fotos-painel-nuvem' });
 
 try {
   // Sem projeto (como está hoje): dá para preparar a lista e nada sai do computador
@@ -90,15 +19,14 @@ try {
   await ctx.route('**/js/nuvem/config.js', comProjeto);
   await abrir('painel'); await espera(/Entrar para receber da nuvem/); await page.click('main a[href="#/turma"]');
   await page.waitForSelector('#entrar-google'); await foto('2-entrar');
-  const irGoogle = async () => { await page.click('#entrar-google'); await page.waitForURL(/#\/turma/); await page.waitForSelector('h1'); };
-  google = 'cancela'; await irGoogle(); await espera(/foi cancelada/);
-  google = 'troca'; await irGoogle(); await espera(/não confirmou a entrada/); ok(!pedidos.length, 'volta que não é deste pedido é recusada sem falar com o Firebase');
-  google = 'ok'; falha = () => 'cai'; await irGoogle(); await espera(/Não deu para falar com a nuvem/);
-  falha = (u) => (u.includes('/professores/') ? 'cai' : null); await irGoogle(); await espera(/Não deu para falar com a nuvem/);
-  falha = () => ({ status: 400 }); await irGoogle(); await espera(/não confirmou a entrada/);
-  falha = null; await irGoogle(); await espera(/ainda não está liberada[\s\S]*intruso/); ok(true, 'outra conta Google não entra, e a tela mostra o número dela'); await foto('3-conta-errada');
-  conta = 'prof1'; await irGoogle(); await espera(/Recebido hoje/);
-  const p = endereco.searchParams;
+  N.google = 'cancela'; await irGoogle(); await espera(/foi cancelada/);
+  N.google = 'troca'; await irGoogle(); await espera(/não confirmou a entrada/); ok(!pedidos.length, 'volta que não é deste pedido é recusada sem falar com o Firebase');
+  N.google = 'ok'; N.falha = () => 'cai'; await irGoogle(); await espera(/Não deu para falar com a nuvem/);
+  N.falha = (u) => (u.includes('/professores/') ? 'cai' : null); await irGoogle(); await espera(/Não deu para falar com a nuvem/);
+  N.falha = () => ({ status: 400 }); await irGoogle(); await espera(/não confirmou a entrada/);
+  N.falha = null; await irGoogle(); await espera(/ainda não está liberada[\s\S]*intruso/); ok(true, 'outra conta Google não entra, e a tela mostra o número dela'); await foto('3-conta-errada');
+  N.conta = 'prof1'; await irGoogle(); await espera(/Recebido hoje/);
+  const p = N.endereco.searchParams;
   ok(p.get('client_id') === 'cliente-1' && p.get('response_type') === 'id_token' && p.get('scope') === 'openid email' && p.get('redirect_uri') === URL_PAINEL, 'o pedido ao Google leva só o necessário');
   ok(!/id_token|comprovante/.test(await page.evaluate(() => location.href)), 'o comprovante some do endereço');
   const guardado = await page.evaluate(() => [JSON.stringify(localStorage), JSON.stringify(sessionStorage)]);
@@ -115,18 +43,18 @@ try {
   await page.evaluate(() => { window.print = () => { window.imprimiu = true; }; }); await page.click('[data-imprimir]'); ok(await page.evaluate(() => window.imprimiu), 'imprimir abre a impressão');
   await page.emulateMedia({ media: 'print' });
   ok(!(await page.locator('main').isVisible()) && await page.locator('.papel').isVisible() && !(await page.locator('.mensagem').isVisible()), 'no papel sai só o recorte'); await page.emulateMedia({ media: 'screen' });
-  falha = () => 'cai'; await page.click('[data-faz=cancelar]'); await espera(/Confira a internet/, '#janela-turma'); falha = null;
+  N.falha = () => 'cai'; await page.click('[data-faz=cancelar]'); await espera(/Confira a internet/, '#janela-turma'); N.falha = null;
   await page.click('[data-faz=cancelar]'); await page.waitForFunction(() => !document.querySelector('#janela-turma').open); ok((await lerColecao('convites')).length === 0, 'cancelar o código apaga da nuvem');
   await page.click('#termo-2'); await page.waitForSelector('#termo-2:checked'); await page.click('#termo-3'); await page.waitForSelector('#termo-3:checked');
-  falha = (u) => (u.endsWith(':commit') ? { status: 403 } : null); await page.click('#gerar-todos'); await espera(/A nuvem recusou/, '#aviso-turma'); falha = null;
+  N.falha = (u) => (u.endsWith(':commit') ? { status: 403 } : null); await page.click('#gerar-todos'); await espera(/A nuvem recusou/, '#aviso-turma'); N.falha = null;
   await page.evaluate(async () => { const { db } = await import('./js/db/schema.js'); const put = db.config.put; db.config.put = () => { db.config.put = put; return Promise.reject(new Error('ERR_disco_cheio')); }; });
   await page.click('#gerar-todos'); await espera(/Recarregue a página/, '#aviso-turma'); ok(await page.isEnabled('#gerar-todos'), 'erro inesperado avisa e deixa tentar de novo');
   await page.click('#gerar-todos'); await espera(/3 códigos prontos/, '#janela-turma'); await foto('5-codigos');
   ok((await lerColecao('convites')).length === 3 && await page.locator('.papel').count() === 3, 'um código para cada aluno com termo'); await page.mouse.click(5, 5);
   await espera(/Ninguém espera código/); ok(!(await page.locator('#janela-turma').evaluate((j) => j.open)), 'tocar fora fecha a janela');
   await page.click('[data-filtro=falta]'); await page.waitForSelector('[data-filtro=falta][aria-pressed=true]'); ok(await page.locator('tbody tr').count() === 3, 'filtro Falta ligar'); await page.click('[data-filtro=ligado]'); await espera(/Ninguém nesta situação/); await page.click('[data-filtro=todos]');
-  resposta = false; await page.click('#termo-3'); ok(await page.isChecked('#termo-3') && /código é cancelado/.test(perguntas.at(-1)), 'tirar o termo pergunta antes'); resposta = true;
-  falha = () => 'cai'; await page.click('#termo-3'); await espera(/Não deu para falar/, '#aviso-turma'); ok(await page.isChecked('#termo-3'), 'sem internet o termo continua marcado'); falha = null;
+  N.resposta = false; await page.click('#termo-3'); ok(await page.isChecked('#termo-3') && /código é cancelado/.test(perguntas.at(-1)), 'tirar o termo pergunta antes'); N.resposta = true;
+  N.falha = () => 'cai'; await page.click('#termo-3'); await espera(/Não deu para falar/, '#aviso-turma'); ok(await page.isChecked('#termo-3'), 'sem internet o termo continua marcado'); N.falha = null;
   await page.click('#termo-3'); await page.waitForFunction(() => /Sem código/.test(document.querySelector('#termo-3').closest('tr').innerText)); ok(!(await lerColecao('convites')).some((c) => c.aluno === '3'), 'sem o termo, o código deixa de valer');
 
   // Os alunos ligam e enviam
@@ -138,7 +66,6 @@ try {
   ok(/Ligado/.test(await linha('Ana').innerText()) && /Hoje, às/.test(await linha('Ana').innerText()) && /Sem código/.test(await linha('Caio').innerText()), 'recebeu a Ana; o envio com defeito da Bia não atrapalhou; a outra turma não entra');
   ok(/Respostas para conferir[\s\S]*1 resposta[\s\S]*Ana Lima/.test(await texto('main')), 'a resposta que não bate com o gabarito fica para conferir'); await foto('6-turma');
   await page.click('[data-conferir]'); await espera(/Ana Lima: 1 resposta para conferir/, '#janela-turma'); ok(await page.locator('#janela-turma tbody tr').count() === 1, 'a tabela mostra a resposta e o gabarito'); await foto('7-conferir'); await fechar();
-  const doBanco = (t) => page.evaluate(async (x) => { const { db } = await import('./js/db/schema.js'); return db[x].toArray(); }, t);
   ok((await doBanco('respostas')).filter((r) => r.celular_disse_certa && !r.correta).length === 1, 'no painel ela conta como errada');
 
   // Só o que mudou
@@ -155,7 +82,7 @@ try {
   // Mudar a lista
   await rota('turma'); await page.waitForSelector('#mudar-lista'); await page.click('#mudar-lista'); await page.click('#desistir-lista'); await page.click('#mudar-lista');
   await page.fill('#chamada', '2 Ana Lima'); await page.click('#salvar-lista'); await espera(/Mantenha esse número/);
-  await page.fill('#chamada', '1 Ana Lima Alves\n2 Bia Souza\n3 Caio Reis\n4 Davi Melo'); resposta = false; await page.click('#salvar-lista'); ok(/só correção do nome/.test(perguntas.at(-1)), 'mudar o nome de quem já usa a nuvem pergunta antes'); resposta = true;
+  await page.fill('#chamada', '1 Ana Lima Alves\n2 Bia Souza\n3 Caio Reis\n4 Davi Melo'); N.resposta = false; await page.click('#salvar-lista'); ok(/só correção do nome/.test(perguntas.at(-1)), 'mudar o nome de quem já usa a nuvem pergunta antes'); N.resposta = true;
   await page.click('#salvar-lista'); await espera(/Ana Lima Alves/); ok((await doBanco('alunos')).some((a) => a.nome === 'Ana Lima Alves'), 'o nome corrigido vale também no Painel');
 
   // Desligar um celular
@@ -169,24 +96,18 @@ try {
 
   // Sem internet, recusa e fim da entrada
   await linha('Ana').locator('[data-codigo]').click(); await page.waitForSelector('#janela-turma[open]'); await fechar();
-  falha = () => 'cai'; await receber(); await espera(/A nuvem não respondeu/); await ctx.setOffline(true); await receber(); await espera(/Sem internet agora[\s\S]*esperam na nuvem/); await foto('11-sem-internet'); await ctx.setOffline(false);
+  N.falha = () => 'cai'; await receber(); await espera(/A nuvem não respondeu/); await ctx.setOffline(true); await receber(); await espera(/Sem internet agora[\s\S]*esperam na nuvem/); await foto('11-sem-internet'); await ctx.setOffline(false);
   await abrir(); await espera(/A nuvem não respondeu/); await linha('Ana').locator('[data-abrir]').click(); await espera(/conecte à internet/, '#janela-turma'); ok(true, 'sem internet o código não aparece: ele não fica guardado no computador'); await fechar();
-  falha = (u) => (u.includes('securetoken') ? { status: 400, corpo: { error: { message: 'API key not valid' } } } : null); await receber(); ok(/não respondeu/.test(await texto('.recebido')), 'defeito do serviço não tira o professor da conta');
-  falha = (u) => (u.includes(':runQuery') ? { status: 403 } : null); await receber(); await espera(/recusou a entrada/); falha = null; await receber(); await espera(/Recebido hoje/);
-  const mudarEntrada = (campo, v) => page.evaluate(([c, x]) => { const k = Object.keys(sessionStorage).find((i) => i.endsWith('painel_nuvem_entrada')); sessionStorage.setItem(k, JSON.stringify({ ...JSON.parse(sessionStorage.getItem(k)), [c]: x })); }, [campo, v]);
+  N.falha = (u) => (u.includes('securetoken') ? { status: 400, corpo: { error: { message: 'API key not valid' } } } : null); await receber(); ok(/não respondeu/.test(await texto('#faixa .recebido')), 'defeito do serviço não tira o professor da conta');
+  N.falha = (u) => (u.includes(':runQuery') ? { status: 403 } : null); await receber(); await espera(/recusou a entrada/); N.falha = null; await receber(); await espera(/Recebido hoje/);
   await mudarEntrada('desde', Date.now() - 13 * 3600000); await linha('Davi').locator('.marca-termo input').click(); await page.waitForSelector('#entrar-google'); ok(true, 'depois de 12 horas pede para entrar de novo');
   await irGoogle(); await espera(/Recebido hoje/); await mudarEntrada('desde', Date.now() - 13 * 3600000); await linha('Davi').locator('[data-codigo]').click(); await espera(/Entre de novo com o Google/, '#aviso-turma');
-  await abrir(); await irGoogle(); await espera(/Recebido hoje/); falha = (u) => (u.includes('securetoken') ? { status: 400, corpo: { error: { message: 'USER_DISABLED' } } } : null); await abrir(); await page.waitForSelector('#entrar-google'); falha = null; ok(true, 'conta desativada no Firebase sai do painel');
+  await abrir(); await irGoogle(); await espera(/Recebido hoje/); N.falha = (u) => (u.includes('securetoken') ? { status: 400, corpo: { error: { message: 'USER_DISABLED' } } } : null); await abrir(); await page.waitForSelector('#entrar-google'); N.falha = null; ok(true, 'conta desativada no Firebase sai do painel');
   await irGoogle(); await espera(/Recebido hoje/); await page.click('[data-nuvem=sair]'); await page.waitForSelector('#entrar-google'); ok(!(await page.evaluate(() => JSON.stringify(sessionStorage))).includes('prof1'), 'sair apaga a entrada');
   const outra = await ctx.newPage(); await outra.goto(`${URL_PAINEL}#/turma`); await outra.waitForSelector('#entrar-google'); await outra.close();
 
   const nomes = /Ana Lima|Caio Reis|Davi Melo/; ok(!corpos.some((c) => nomes.test(c)) && !pedidos.some((u) => nomes.test(decodeURIComponent(u))), 'nenhum nome de aluno sai do computador');
   const copia = await page.evaluate(async () => JSON.stringify(await (await import('./js/db/backup.js')).gerarBackup())); ok(/Ana Lima Alves/.test(copia) && !copia.includes('prof1') && !copia.includes(codigo), 'o backup leva a lista, nunca a entrada nem os códigos');
-  const graves = erros.filter((e) => !/Failed to load resource|ERR_|reading 'update'/.test(e)); ok(graves.length === 0, `sem erros na página ${graves.join(' | ')}`);
-} catch (e) {
-  ok(false, `parou: ${e.message.split('\n')[0]} | tela: ${(await page.locator('body').innerText().catch(() => '')).slice(0, 500)} | ${pedidos.slice(-3)} | ${erros.slice(-3)}`);
-  console.log(e.stack.split('\n').find((l) => l.includes('e2e-painel-nuvem')));
-}
-await browser.close(); servidor.kill(); emu.desligar();
-console.log(falhas ? `${falhas} falha(s)` : 'Tudo certo.');
-process.exit(falhas ? 1 : 0);
+  semErros();
+} catch (e) { await parou(e, 'e2e-painel-nuvem'); }
+await fim();

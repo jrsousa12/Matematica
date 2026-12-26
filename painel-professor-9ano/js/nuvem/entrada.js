@@ -7,6 +7,7 @@ import { chave } from '../util/ambiente.js';
 const ENTRADA = chave('painel_nuvem_entrada');
 const PEDIDO = chave('painel_nuvem_pedido');
 const VALIDADE_MS = 12 * 3600 * 1000;
+const RECENTE_MS = 50 * 60 * 1000; // apagar pede entrada com menos de 1 hora (firebase/firestore.rules); 10 min de folga
 const CRACHA_MS = 50 * 60 * 1000;
 let cracha = null; // { token, ate }: só na memória
 
@@ -29,9 +30,12 @@ export function entrou() {
   return false;
 }
 
-// Leva ao Google. "estado" e "nonce" provam, na volta, que a resposta é deste pedido.
-export async function irParaGoogle() {
-  const pedido = { estado: sorteio(), nonce: sorteio() };
+// Entrou há pouco tempo? Sem isso o banco recusa apagar.
+export const precisaConfirmar = () => !entrou() || Date.now() - ler(ENTRADA).desde > RECENTE_MS;
+
+// Leva ao Google. para: { aba, apagar } diz a que pergunta voltar depois (ui/janela-apagar.js). "estado" e "nonce" provam, na volta, que a resposta é deste pedido.
+export async function irParaGoogle(para = null) {
+  const pedido = { estado: sorteio(), nonce: sorteio(), para };
   guardar(PEDIDO, pedido);
   const url = new URL('https://accounts.google.com/o/oauth2/v2/auth');
   url.search = new URLSearchParams({ client_id: projetoAtual().clientId, redirect_uri: pagina(), response_type: 'id_token', scope: 'openid email',
@@ -43,8 +47,9 @@ export async function irParaGoogle() {
 export function lerVolta() {
   const p = new URLSearchParams(location.hash.slice(1));
   if (!p.has('state') || !(p.has('id_token') || p.has('error'))) return null;
-  history.replaceState(null, '', `${location.pathname}#/turma`);
-  return { estado: p.get('state'), comprovante: p.get('id_token') };
+  const para = ler(PEDIDO)?.para ?? null;
+  history.replaceState(null, '', `${location.pathname}#/${para?.aba === 'config' ? 'config' : 'turma'}`);
+  return { estado: p.get('state'), comprovante: p.get('id_token'), para };
 }
 
 // Termina a entrada: 'ok', 'cancelou', 'rede', 'recusado' ou { naoLiberada: número da conta }.

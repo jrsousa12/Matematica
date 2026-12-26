@@ -184,7 +184,8 @@ try {
   confere('reset limpa os alunos e mantém a config', (await page.$$('#tabela tbody tr')).length === 0 && (await page.textContent('#topo-turma')).includes('9º Ano B'));
   await page.goto('http://localhost:8081/#/config');
   await page.waitForSelector('#arquivo-backup', { state: 'attached' });
-  await Promise.all([page.waitForEvent('load'), page.setInputFiles('#arquivo-backup', caminhoBk)]);
+  await page.setInputFiles('#arquivo-backup', caminhoBk);
+  await Promise.all([page.waitForEvent('load'), page.click('[data-faz=restaurar]')]);
   await page.goto('http://localhost:8081/#/painel');
   await page.waitForSelector('#tabela tbody tr');
   confere('restaurar backup devolve os 24 alunos', (await page.$$('#tabela tbody tr')).length === 24);

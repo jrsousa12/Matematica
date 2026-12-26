@@ -1,7 +1,9 @@
 // Backup e restauração completa do banco do painel, e reset dos dados dos alunos.
 // Sem interface: a aba Configurações chama estas funções.
 
-import { db } from './schema.js';
+import { db, CONFIG_PADRAO } from './schema.js';
+import { guardarApagados, lerApagados, tirarAluno } from './apagar-repo.js';
+import { diferencaDias, hoje, isoLocal } from '../util/datas.js';
 
 export const VERSAO_BACKUP = 2; // 2 = painel por habilidade (Fase 5); o 1 era por blocos
 const TIPO = 'painel_matematica_9ano_backup';
@@ -30,15 +32,26 @@ export function validarBackup(b) {
   return erros;
 }
 
-// Troca todo o conteúdo do banco pelo do backup, de uma vez (tudo ou nada).
+// Alunos desta turma que foram apagados depois que a cópia foi feita: [{ numero, onde }]. Eles não voltam com ela.
+export async function apagadosDepois(b) {
+  const turma = b.tabelas.config.find((c) => c.key === 'turma_codigo')?.value ?? CONFIG_PADRAO.turma_codigo;
+  const feita = Date.parse(b.gerado_em) || 0;
+  return (await lerApagados()).filter((a) => a.turma === turma && Date.parse(a.em) > feita);
+}
+
+// Troca todo o conteúdo do banco pelo do backup, de uma vez (tudo ou nada), e retira de novo quem foi apagado depois dele.
 export async function restaurarBackup(b) {
   const erros = validarBackup(b);
   if (erros.length) throw new Error(erros[0]);
   await db.transaction('rw', TODAS.map((n) => db[n]), async () => {
+    const [apagados, saem] = [await lerApagados(), await apagadosDepois(b)];
     for (const nome of TODAS) {
       await db[nome].clear();
       await db[nome].bulkPut(b.tabelas[nome] ?? []);
     }
+    for (const { numero, onde } of saem) await tirarAluno(numero, onde);
+    await guardarApagados(await lerApagados(), apagados);
+    await db.config.put({ key: 'ultima_copia', value: b.gerado_em });
   });
 }
 
@@ -49,6 +62,21 @@ export async function resetarDados() {
     for (const nome of nomes) await db[nome].clear();
     await db.config.delete('nuvem_turma');
   });
+}
+
+// Lembrete da cópia: { dias: desde a última (null = nenhuma), lembrar }.
+export const DIAS_ENTRE_COPIAS = 7;
+export async function situacaoDaCopia() {
+  const [ultima, alunos] = await Promise.all([db.config.get('ultima_copia'), db.alunos.count()]);
+  const quando = new Date(ultima?.value ?? NaN);
+  const dias = Number.isNaN(quando.getTime()) ? null : Math.max(0, diferencaDias(isoLocal(quando).slice(0, 10), hoje()));
+  return { dias, lembrar: alunos > 0 && (dias === null || dias >= DIAS_ENTRE_COPIAS) };
+}
+
+export async function baixarCopia(turma) {
+  const copia = await gerarBackup();
+  baixarBackup(copia, nomeBackup(turma, hoje()));
+  await db.config.put({ key: 'ultima_copia', value: copia.gerado_em });
 }
 
 export function nomeBackup(turmaCodigo, dia) {

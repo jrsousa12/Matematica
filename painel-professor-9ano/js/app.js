@@ -8,6 +8,7 @@ import { nuvemExiste } from './nuvem/config.js';
 import { lerVolta, concluirEntrada } from './nuvem/entrada.js';
 import { receber } from './nuvem/receber.js';
 import { definirVolta } from './ui/tab-turma.js';
+import { guardarRetomada } from './ui/janela-apagar.js';
 import { marcarAmbiente } from './util/ambiente.js';
 
 marcarAmbiente(); // painel tester (/teste/): faixa no topo e dados separados
@@ -19,7 +20,11 @@ async function iniciar() {
     await garantirConfigPadrao();
     const config = await lerConfig();
     document.getElementById('topo-turma').textContent = `${config.turma_nome} · ${config.turma_codigo}`;
-    if (volta) definirVolta(await concluirEntrada(volta));
+    if (volta) {
+      const como = await concluirEntrada(volta);
+      definirVolta(como);
+      if (volta.para) guardarRetomada(volta.para, como);
+    }
     iniciarRouter();
     receber(); // nuvem: só se o professor entrou
   } catch (erro) {

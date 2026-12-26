@@ -4,12 +4,15 @@ import { nuvemExiste } from '../nuvem/config.js';
 import { entrou, irParaGoogle } from '../nuvem/entrada.js';
 import { gerarCodigos, cancelarCodigo, desligar } from '../nuvem/codigos.js';
 import * as repo from '../db/turma-repo.js';
+import { dadosDoAluno } from '../db/apagar-repo.js';
 import { lerLista, juntarLista, situacaoDaTurma, precisaDeCodigo, FILTROS, DIAS_DE_ALERTA } from '../planejar/chamada.js';
 import { carregarConteudo } from '../conteudo/carregar.js';
 import { diferencaDias, hoje, isoLocal } from '../util/datas.js';
 import { esc, pilula } from './comum.js';
 import { montarFaixa, quandoFoi } from './faixa-nuvem.js';
-import { janelaCodigo, janelaCodigos, janelaCelular, janelaConferir } from './turma-janela.js';
+import { janelaCodigo, janelaCodigos, janelaAluno, janelaConferir } from './turma-janela.js';
+import { pedirParaApagar, tomarRetomada } from './janela-apagar.js';
+import { htmlLembrete, htmlRecado, copiarAgora } from './lembrete-copia.js';
 
 const ESTADO = { ligado: ['Ligado', 'verde'], codigo: ['Código entregue', 'amarelo'], venceu: ['Código venceu', 'vermelho'], sem: ['Sem código', 'cinza'] };
 const VOLTAS = {
@@ -41,7 +44,7 @@ const htmlLista = (chamada) => `<h1>Turma</h1><section class="cartao entrar"><h2
     ${chamada.length ? '<button class="botao" type="button" id="desistir-lista">Voltar</button>' : ''}</div></section>`;
 
 function htmlEnvio(a) {
-  if (!a.enviado_em) return '<span class="suave">Ainda não enviou</span>';
+  if (!a.enviado_em) return `<span class="suave">${a.soArquivo ? 'Só por arquivo' : 'Ainda não enviou'}</span>`;
   const quando = isoLocal(new Date(a.enviado_em));
   const dias = diferencaDias(quando.slice(0, 10), hoje());
   if (dias > DIAS_DE_ALERTA) return pilula(`Há ${dias} dias`, 'amarelo');
@@ -54,24 +57,24 @@ function linha(a, comNuvem) {
     : ['ligado', 'codigo'].includes(a.estado) ? `<button class="botao" type="button" data-abrir="${a.numero}">${a.estado === 'codigo' ? 'Ver código' : 'Ver celular'}</button>`
       : `<button class="botao" type="button" data-codigo="${a.numero}" ${a.termo ? '' : 'disabled title="Marque o termo assinado primeiro"'}>Gerar código</button>`;
   const validade = a.estado === 'codigo' ? `<br><span class="suave motivos">vale por mais ${a.diasDoCodigo} ${a.diasDoCodigo === 1 ? 'dia' : 'dias'}</span>` : '';
-  return `<tr><td class="num">${a.numero}</td><td class="c-nome"><strong>${esc(a.nome)}</strong></td>
+  return `<tr><td class="num">${a.numero}</td><td class="c-nome"><button class="link-aluno" type="button" data-aluno="${a.numero}">${esc(a.nome)}</button></td>
     <td class="c-termo"><label class="marca-termo"><input type="checkbox" id="termo-${a.numero}" data-termo="${a.numero}" aria-label="Termo assinado de ${esc(a.nome)}" ${a.termo ? 'checked' : ''}></label></td>
     <td class="c-celular">${pilula(...ESTADO[a.estado])}${validade}</td><td class="c-envio">${htmlEnvio(a)}</td><td>${botao}</td></tr>`;
 }
 
-function htmlTurma(alunos, conferir) {
+function htmlTurma(alunos, conferir, avisos) {
   const comNuvem = nuvemExiste();
   const falta = alunos.filter(precisaDeCodigo).length;
   const lista = alunos.filter(FILTROS[filtro][1]);
   const filtros = Object.entries(FILTROS).map(([k, [nome, f]]) => `<button class="botao" type="button" data-filtro="${k}" aria-pressed="${k === filtro}">${nome} ${alunos.filter(f).length}</button>`).join('');
-  return `<h1>Turma</h1><div id="faixa"></div>
+  return `<h1>Turma</h1>${avisos.recado}<div id="faixa"></div>${avisos.lembrete}
     ${comNuvem ? '' : '<section class="cartao recebido"><div><strong>A nuvem ainda não está ligada</strong><p class="suave">Você já pode montar a lista e marcar os termos. Os códigos aparecem quando os projetos do Firebase existirem.</p></div></section>'}
     <section class="cartao"><div class="acoes-turma"><div class="filtro-turma" role="group" aria-label="Mostrar">${filtros}</div>
       ${comNuvem ? `<button class="botao botao--principal" type="button" id="gerar-todos" ${falta ? '' : 'disabled'}>${falta ? `Gerar códigos de quem falta (${falta})` : 'Ninguém espera código'}</button>` : ''}</div>
       <p id="aviso-turma" role="alert"></p>
       ${lista.length ? `<table class="tabela turma"><thead><tr><th class="num">Nº</th><th>Aluno</th><th>Termo</th><th>Celular</th><th>Último envio</th><th></th></tr></thead>
         <tbody>${lista.map((a) => linha(a, comNuvem)).join('')}</tbody></table>` : '<p class="suave">Ninguém nesta situação.</p>'}
-      <p class="suave">Marque "Termo" só depois de receber o termo assinado pelo responsável. <button class="link-aluno" type="button" id="mudar-lista">Mudar a lista</button></p></section>
+      <p class="suave">Marque "Termo" só depois de receber o termo assinado pelo responsável. Toque no nome para ver o aluno ou apagar os dados dele. <button class="link-aluno" type="button" id="mudar-lista">Mudar a lista</button></p></section>
     ${conferir.length ? `<section class="cartao conferir"><h2>Respostas para conferir</h2>
       ${conferir.map((c) => `<p>${pilula(c.respostas.length === 1 ? '1 resposta' : `${c.respostas.length} respostas`, 'amarelo')} <button class="link-aluno" type="button" data-conferir="${esc(c.ra)}">${esc(c.nome)}</button></p>`).join('')}
       <p>O celular marcou como certas, mas o gabarito diz que não. Aqui já contam como erradas.</p>
@@ -83,17 +86,18 @@ async function lerTurma() {
   return situacaoDaTurma(chamada, nuvem, recebidos);
 }
 
-export async function renderizar(el) {
+export async function renderizar(el, recado = '') {
   const redesenhar = () => renderizar(el);
+  const terminou = async (frase) => { await renderizar(el, esc(frase)); el.querySelector('#recado')?.focus(); };
   if (nuvemExiste() && !entrou()) {
     el.innerHTML = htmlEntrar();
-    el.querySelector('#entrar-google').onclick = irParaGoogle;
+    el.querySelector('#entrar-google').onclick = () => irParaGoogle();
     return;
   }
   const alunos = await lerTurma();
   if (!alunos.length) { telaLista(el, alunos, redesenhar); return; }
-  const conferir = await repo.respostasParaConferir();
-  el.innerHTML = htmlTurma(alunos, conferir);
+  const [conferir, lembrete] = await Promise.all([repo.respostasParaConferir(), htmlLembrete()]);
+  el.innerHTML = htmlTurma(alunos, conferir, { recado: htmlRecado(recado), lembrete });
   await montarFaixa(el.querySelector('#faixa'), redesenhar);
   const achar = (n) => alunos.find((a) => a.numero === Number(n));
   const tentar = async (acao) => { const erro = await acao(); if (!erro) await redesenhar(); return erro; };
@@ -108,10 +112,15 @@ export async function renderizar(el) {
     if (numeros.length > 1) janelaCodigos(prontos); else janelaCodigo(prontos[0], () => tentar(() => cancelarCodigo(prontos[0].numero)));
   }
 
+  const verAluno = async (a) => janelaAluno(a, await dadosDoAluno(a.numero), {
+    desligar: (celular) => tentar(() => desligar(a.numero, celular)), apagar: () => pedirParaApagar(a, terminou) });
+
   el.onclick = async (e) => {
     const b = e.target.closest('button');
     if (!b) return;
     if (b.dataset.filtro) { filtro = b.dataset.filtro; await redesenhar(); el.querySelector(`[data-filtro="${filtro}"]`).focus(); }
+    else if (b.dataset.aluno) await verAluno(achar(b.dataset.aluno));
+    else if (b.id === 'baixar-copia') await terminou(await copiarAgora());
     else if (b.id === 'mudar-lista') telaLista(el, alunos, redesenhar);
     else if (b.id === 'gerar-todos') await gerar(alunos.filter(precisaDeCodigo).map((a) => a.numero), b);
     else if (b.dataset.codigo) await gerar([Number(b.dataset.codigo)], b);
@@ -119,7 +128,7 @@ export async function renderizar(el) {
     else if (b.dataset.abrir) {
       const a = achar(b.dataset.abrir);
       if (a.estado === 'codigo') janelaCodigo(a, () => tentar(() => cancelarCodigo(a.numero)));
-      else janelaCelular(a, (celular) => tentar(() => desligar(a.numero, celular)));
+      else await verAluno(a);
     }
   };
   el.onchange = async (e) => {
@@ -134,6 +143,9 @@ export async function renderizar(el) {
     await redesenhar();
     el.querySelector(`#termo-${a.numero}`)?.focus();
   };
+
+  const volta = tomarRetomada('turma'); // voltou do Google para terminar de apagar
+  if (volta && achar(volta.apagar)) pedirParaApagar(achar(volta.apagar), terminou, volta.volta);
 }
 
 function telaLista(el, alunos, voltar) {
@@ -142,7 +154,7 @@ function telaLista(el, alunos, voltar) {
     if (e.target.id === 'desistir-lista') { await voltar(); return; }
     if (e.target.id !== 'salvar-lista') return;
     const lida = lerLista(el.querySelector('#chamada').value);
-    const emUso = new Set(alunos.filter((a) => a.estado !== 'sem' || a.enviado_em).map((a) => a.numero));
+    const emUso = new Set(alunos.filter((a) => a.estado !== 'sem' || a.enviado_em || a.soArquivo).map((a) => a.numero));
     const r = lida.erro ? lida : juntarLista(alunos, lida.alunos, emUso);
     if (r.erro) { el.querySelector('#aviso-lista').textContent = r.erro; return; }
     if (r.confirmar && !confirm(r.confirmar)) return;

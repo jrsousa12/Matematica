@@ -53,14 +53,14 @@ export function novoCodigo() {
 
 // Junta a lista com o que a nuvem respondeu: cada aluno com estado 'ligado', 'codigo', 'venceu' ou 'sem'.
 export function situacaoDaTurma(chamada, { vinculos = [], convites = [] }, recebidos, agora = Date.now()) {
-  const envio = new Map(recebidos.map((r) => [r.numero, r.enviado_em]));
+  const envio = new Map(recebidos.map((r) => [r.numero, r]));
   return chamada.map((a) => {
     const id = String(a.numero);
     const celulares = vinculos.filter((v) => v.aluno === id);
     const abertos = convites.filter((c) => c.aluno === id).sort((x, y) => Date.parse(y.expira_em) - Date.parse(x.expira_em));
     const dias = abertos.length ? Math.ceil((Date.parse(abertos[0].expira_em) - agora) / 86400000) : null;
     const estado = celulares.length ? 'ligado' : dias === null ? 'sem' : dias > 0 ? 'codigo' : 'venceu';
-    return { ...a, estado, celulares, diasDoCodigo: dias, enviado_em: envio.get(a.numero) ?? null };
+    return { ...a, estado, celulares, diasDoCodigo: dias, enviado_em: envio.get(a.numero)?.enviado_em ?? null, soArquivo: Boolean(envio.get(a.numero)?.so_arquivo) };
   });
 }
 

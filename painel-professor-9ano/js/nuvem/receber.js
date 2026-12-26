@@ -14,6 +14,7 @@ import { isoLocal } from '../util/datas.js';
 export const AVISO = 'painel-nuvem'; // evento na janela: começou ou terminou de receber
 const POR_VEZ = 5;
 let andamento = null;
+let parado = false; // apagando ou restaurando: receber no meio traria de volta o que acabou de sair
 let falha = null; // 'rede' | 'negado' | null: como terminou a última tentativa
 const codigos = new Map(); // aluno -> código ainda sem uso. Só na memória: não vai para o banco nem para o backup.
 
@@ -82,9 +83,16 @@ async function receberAgora() {
   return novidades.length;
 }
 
+// Espera o recebimento que estiver andando e não deixa outro começar até a tarefa acabar.
+export async function semReceber(tarefa) {
+  while (andamento) await andamento;
+  parado = true;
+  try { return await tarefa(); } finally { parado = false; }
+}
+
 // Uma vez por vez. Nunca lança: o resultado fica em estadoDoRecebimento() e o evento avisa as telas.
 export function receber() {
-  if (!nuvemExiste() || !entrou()) return Promise.resolve();
+  if (!nuvemExiste() || !entrou() || parado) return Promise.resolve();
   andamento ??= (async () => {
     let novidades = 0;
     try {

@@ -34,7 +34,7 @@ export async function guardarPacotes(numero, { dias, situacao, cursor }) {
   await db.transaction('rw', [db.nuvem_alunos, db.nuvem_dias], async () => {
     const antes = (await db.nuvem_alunos.get(numero)) ?? { numero, ra: null };
     await db.nuvem_dias.bulkPut(dias.map(({ id, sessoes, respostas }) => ({ numero, dia: id, sessoes, respostas })));
-    await db.nuvem_alunos.put({ ...antes, situacao, enviado_em: situacao.enviado_em, cursor, montar: true });
+    await db.nuvem_alunos.put({ ...antes, situacao, enviado_em: situacao.enviado_em, cursor, montar: true, so_arquivo: false });
   });
 }
 

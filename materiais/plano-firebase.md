@@ -91,16 +91,24 @@ Prévia: https://claude.ai/artifact/XdqRKeBErUW7E3Nbhp4CNa (fonte em `materiais/
 - **Limite conhecido:** dia com mais de 35 dias que já está na nuvem não muda (regra da N1). Se os dois lados tiverem esse mesmo dia, o celular fica completo, mas o painel só recebe a diferença pelo arquivo.
 - **Celular com estudo de outra pessoa:** o aviso vem antes de gastar o código; o caminho é criar outro espaço no celular compartilhado.
 
-### 5.2 N5: apagar e guardar (proposta de 26/12/2026, a aprovar)
+### 5.2 N5: apagar e guardar (aprovada e feita em 26/12/2026, painel 1.20.0)
 
-Prévia: https://claude.ai/artifact/UAR6Gbcbv3ZEHQcVQ3WfLg (fonte em `materiais/pranchas-apagar-dados/`).
+Prévia: https://claude.ai/artifact/UAR6Gbcbv3ZEHQcVQ3WfLg (fonte em `materiais/pranchas-apagar-dados/`). O pedido do professor ("faça N5 completa") valeu como
+aprovação das 5 recomendações: apagar da nuvem e daqui já marcado, digitar o código da turma, lembrete de 7 dias, cópia antiga não traz de volta e sem App Check.
 
-- **N5a, apagar um aluno e a turma (painel):** toque no nome abre a janela do aluno, mesmo sem celular ligado. Ordem: códigos e celulares, depois os dias,
-  por último a situação; se parar no meio, o aluno continua aparecendo e dá para continuar. Login com mais de 1 hora: entra de novo e volta à mesma pergunta.
-  Neste computador saem também as fotos do "desfazer" da importação. Turma: digitar o código para confirmar.
-- **N5b, cópia de segurança:** guarda a data da última cópia e lembra depois de 7 dias; restaurar cópia antiga não traz de volta quem foi apagado.
-- **N5c, revisão de segurança:** regras, app e painel; ver se o app apaga o próprio login anônimo ao saber que foi desligado; decidir o App Check (recomendação: não).
-- **Fica para fevereiro, com o projeto criado:** teste em 2 celulares e passagem ao `main`.
+- **Apagar um aluno:** aba Turma, toque no nome. Ordem: códigos e celulares, depois os dias, por último a situação e os códigos já usados; se parar no meio,
+  o aluno continua aparecendo e dá para continuar. Login com mais de 50 minutos: entra de novo e volta à mesma pergunta (o banco recusa com mais de 1 hora).
+  Neste computador saem também as fotos do "desfazer" e o histórico da importação. "Só da nuvem" deixa o aluno no painel, por arquivo.
+- **Quem só manda arquivo** é achado pelo nome igual ao da lista (sem diferença de acento ou maiúscula). Nome diferente ou repetido: a janela não adivinha; acertar o nome da lista.
+- **Apagar a turma:** Configurações, com o código digitado. Só aparece com a nuvem ligada; sem ela, basta "Limpar este computador". Os celulares são desligados
+  antes, e este computador só é limpo depois que a nuvem ficou vazia. Vale para o código de turma que está nas Configurações.
+- **Cópia de segurança:** lembrete na aba Turma 7 dias depois da última, ou logo, se nunca houve. Fica guardado só o número de quem foi apagado e a hora: uma cópia feita antes
+  não o traz de volta. A cópia restaurada depois de "Apagar a turma" volta inteira (é o caminho para guardar as notas), menos quem foi apagado um a um.
+- **Outro computador com o painel** guarda a própria base: apagar também nele. A janela avisa.
+- **Revisão de segurança:** (1) App Check: não. (2) O app **não** apaga o próprio login anônimo: há relato de que o Firebase recusa apagar um login antigo, e o do
+  aluno quase sempre é; o login que sobra não aponta para ninguém, e a lista é limpa à mão em janeiro de 2028 (`firebase/LEIA.md`).
+  (3) As regras aceitam até 20 consultas por gravação, e a geração de códigos podia passar disso: agora são 10 alunos por vez.
+- **Fica para fevereiro, com o projeto criado:** teste em 2 celulares, apagar de verdade no projeto de teste e passagem ao `main`.
 
 ## 6. Segurança
 
@@ -135,7 +143,7 @@ O Firebase aceita 100 cadastros por hora por endereço de internet: uma turma no
 | N2 (feita, app 2.47.0) | App: tela do código (prévia antes), fila e envio automático, "enviado em..." no Perfil | Claude | Opus |
 | N3 (feita, painel 1.19.0) | Painel: entrar, lista da turma e códigos, receber da nuvem, conferir respostas | Claude | Opus |
 | N4 (feita, app 2.48.0) | Trocar de celular pela nuvem e juntar dois aparelhos | Claude | Opus |
-| N5 (prévia feita, a aprovar) | Apagar aluno e turma, cópia de segurança, revisão de segurança, teste em 2 celulares, passagem ao `main` | Claude e professor | Opus |
+| N5 (feita, painel 1.20.0; falta a parte de fevereiro) | Apagar aluno e turma, cópia de segurança, revisão de segurança. **Fevereiro:** teste em 2 celulares e passagem ao `main` | Claude e professor | Opus |
 | N6 | Equipes (ideia 12), com plano próprio | Claude | Opus |
 
 **Antes de a turma começar:** N0 a N3 e N5. Sem o termo assinado, nenhum aluno é ligado à nuvem.

@@ -1,10 +1,10 @@
-// Aba Configurações: código da turma, metas e limites de risco, backup, restauração e reset.
-// Só desenha e valida os campos; o banco fica em js/db/.
+// Aba Configurações: código da turma, metas, limites de risco e PIN. Os cartões de dados (cópia,
+// limpar e apagar a turma) ficam em cartoes-dados.js.
 
 import { db, lerConfig } from '../db/schema.js';
-import { gerarBackup, validarBackup, restaurarBackup, resetarDados, baixarBackup, nomeBackup } from '../db/backup.js';
-import { hoje } from '../util/datas.js';
 import { esc } from './comum.js';
+import { htmlDados, ligarDados } from './cartoes-dados.js';
+import { htmlRecado } from './lembrete-copia.js';
 import { cartaoSenhaEsquecida } from './senha-esquecida.js';
 import { temPin, definirPin, removerPin } from '../util/pin.js';
 
@@ -33,10 +33,10 @@ export function lerFormulario(form) {
 const campo = (nome, rotulo, valor, extra = '') =>
   `<label>${rotulo}<input name="${nome}" value="${esc(valor)}" ${extra}></label>`;
 
-export async function renderizar(el) {
+export async function renderizar(el, recado = '') {
   const config = await lerConfig();
   const numeros = NUMEROS.map(([k, r, min, max]) => campo(k, r, config[k], `type="number" min="${min}" max="${max}" step="1"`)).join('');
-  el.innerHTML = `<h1>Configurações</h1>
+  el.innerHTML = `<h1>Configurações</h1>${htmlRecado(recado)}
     <section class="cartao"><h2>Turma e metas</h2>
       <form class="filtros" id="form-config" novalidate>
         ${campo('turma_codigo', 'Código da turma', config.turma_codigo)}
@@ -46,19 +46,9 @@ export async function renderizar(el) {
       </form>
       <p class="suave">Arquivos de alunos com código de turma diferente deste são recusados na importação.</p>
       <p class="suave" id="aviso-config" role="status"></p></section>
-    <section class="cartao"><h2>Backup</h2>
-      <p>O backup guarda tudo o que está no painel (alunos, histórico, configurações) em um arquivo. Guarde-o fora deste navegador.</p>
-      <p><button type="button" class="botao" id="baixar-backup">Baixar backup</button>
-      <label class="botao">Restaurar backup<input type="file" id="arquivo-backup" accept=".json,application/json" hidden></label></p>
-      <p class="suave" id="aviso-backup" role="status"></p></section>
-    <section class="cartao"><h2>Apagar dados dos alunos</h2>
-      <p>Remove deste computador todos os alunos, a lista da turma e o histórico de importação. O que está na nuvem continua lá e volta quando você receber de novo. As configurações acima ficam. Faça um backup antes.</p>
-      <p><button type="button" class="botao botao--perigo" id="resetar">Apagar dados dos alunos</button></p>
-      <p class="suave" id="aviso-reset" role="status"></p></section>`;
+    ${await htmlDados()}`;
 
   const avisoConfig = el.querySelector('#aviso-config');
-  const avisoBackup = el.querySelector('#aviso-backup');
-  const avisoReset = el.querySelector('#aviso-reset');
 
   el.querySelector('#form-config').addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -69,30 +59,7 @@ export async function renderizar(el) {
     avisoConfig.textContent = 'Configurações salvas.';
   });
 
-  el.querySelector('#baixar-backup').addEventListener('click', async () => {
-    const atual = await lerConfig();
-    baixarBackup(await gerarBackup(), nomeBackup(atual.turma_codigo, hoje()));
-    avisoBackup.textContent = 'Backup gerado. Guarde o arquivo em local seguro.';
-  });
-
-  el.querySelector('#arquivo-backup').addEventListener('change', async (e) => {
-    const arquivo = e.target.files[0];
-    e.target.value = '';
-    if (!arquivo) return;
-    try {
-      const backup = JSON.parse(await arquivo.text());
-      const erros = validarBackup(backup);
-      if (erros.length) { avisoBackup.textContent = erros[0]; return; }
-      if (!confirm('Restaurar este backup vai SUBSTITUIR tudo o que está no painel agora. Continuar?')) return;
-      await restaurarBackup(backup);
-      location.reload();
-    } catch (erro) {
-      console.error(erro);
-      avisoBackup.textContent = 'Não foi possível ler este arquivo como backup.';
-    }
-  });
-
-  el.querySelector('section').after(cartaoSenhaEsquecida());
+  el.querySelector('#form-config').closest('section').after(cartaoSenhaEsquecida());
 
   const pinCard = document.createElement('section');
   pinCard.className = 'cartao';
@@ -110,9 +77,5 @@ export async function renderizar(el) {
     removerPin(); pinCard.querySelector('#aviso-pin').textContent = 'PIN removido.';
   });
 
-  el.querySelector('#resetar').addEventListener('click', async () => {
-    if (!confirm('Apagar TODOS os alunos, a lista da turma e o histórico de importação? Isso não pode ser desfeito.')) return;
-    await resetarDados();
-    avisoReset.textContent = 'Dados dos alunos apagados.';
-  });
+  ligarDados(el, async (frase) => { await renderizar(el, esc(frase)); el.querySelector('#recado')?.focus(); });
 }

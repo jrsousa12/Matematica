@@ -6,7 +6,7 @@ import { db } from './schema.js';
 
 const TABELAS_DO_ALUNO = ['sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'badges'];
 const UNICAS = ['progresso', 'export_log_aluno', 'liberacao_aluno'];
-const TODAS = ['alunos', ...UNICAS, ...TABELAS_DO_ALUNO];
+export const TABELAS = ['alunos', ...UNICAS, ...TABELAS_DO_ALUNO];
 
 // Resumos de bimestres encerrados: um por questão (se vier repetido, soma).
 function juntarResumos(lista) {
@@ -21,7 +21,7 @@ function juntarResumos(lista) {
   return [...por.values()];
 }
 
-const tabelas = () => TODAS.map((nome) => db[nome]);
+const tabelas = () => TABELAS.map((nome) => db[nome]);
 
 // Converte o snapshot do app do aluno nas linhas do banco do painel.
 export function snapshotParaLinhas(s, importadoEm) {

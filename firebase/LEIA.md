@@ -50,7 +50,15 @@ backup. Os códigos de acesso também não são guardados no computador. **O log
 - **Não impedem o aluno de inventar as próprias respostas.** O painel refaz a correção de cada resposta com o gabarito (N3) e vale a dele; o XP ainda é o que o celular manda.
   Quem ler o gabarito dentro do app pode enviar respostas certas: nenhuma conferência pega isso.
 - **Não impedem alguém de criar logins anônimos vazios.** Sem código, esse login não lê nem grava nada. O App Check, que o Google recomenda,
-  carrega um script do reCAPTCHA: decidir na N5.
+  carrega um script do reCAPTCHA no app dos alunos: **decidido na N5 que não**, por enquanto.
+
+## Apagar (N5)
+
+O painel apaga nesta ordem: códigos sem uso e celulares, dias, situação e códigos usados (`painel-professor-9ano/js/nuvem/apagar.js`). As regras aceitam no máximo
+20 consultas por gravação em grupo, e cada documento gasta pelo menos uma: nunca juntar mais de 20 escritas. Passar disso aparece como "negado".
+
+**O login anônimo não sai pelo painel.** Depois de apagar, ele é um número aleatório que não aponta para aluno nem turma. Em **janeiro de 2028**, depois de "Apagar a turma",
+apagar também a lista em Authentication, no console, menos a conta do professor.
 
 ## Lista de segurança para a hora de ligar (N0 e N5)
 
@@ -62,6 +70,7 @@ backup. Os códigos de acesso também não são guardados no computador. **O log
 - [ ] Endereço do painel autorizado no login do Google, e a entrada testada de verdade (passos 14 a 18 do guia)
 - [ ] Documento do professor em `professores/`, e uma segunda conta de reserva
 - [ ] Cópia de segurança pelo painel, guardada fora da nuvem (guia da ANPD para pequeno porte)
+- [ ] No projeto de teste, com aluno inventado: apagar um aluno e a turma, e conferir no console que não sobrou nada
 - [ ] Nenhuma chave de conta de serviço criada
 
 ## Se vazar ou houver suspeita

@@ -7,7 +7,7 @@ import { lerNuvemTurma, guardarNuvemTurma } from '../db/turma-repo.js';
 import { novoCodigo, DIAS_DO_CODIGO } from '../planejar/chamada.js';
 
 const FOLGA_MS = 3600 * 1000; // relógio do computador um pouco adiantado não faz a regra dos 60 dias recusar
-const POR_VEZ = 15;
+const POR_VEZ = 10; // cada um apaga o código velho e cria o novo: 20 escritas, o máximo de consultas das regras por gravação
 
 // Devolve null (deu certo) ou a frase do problema.
 async function fazer(acao) {
