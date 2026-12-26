@@ -108,6 +108,7 @@ aprovação das 5 recomendações: apagar da nuvem e daqui já marcado, digitar 
 - **Revisão de segurança:** (1) App Check: não. (2) O app **não** apaga o próprio login anônimo: há relato de que o Firebase recusa apagar um login antigo, e o do
   aluno quase sempre é; o login que sobra não aponta para ninguém, e a lista é limpa à mão em janeiro de 2028 (`firebase/LEIA.md`).
   (3) As regras aceitam até 20 consultas por gravação, e a geração de códigos podia passar disso: agora são 10 alunos por vez.
+- **ATENÇÃO, não apagar:** os 3 limites do apagar (nome igual ao da lista; outros computadores e arquivos à mão; lista de acessos anônimos em janeiro de 2028) estão no aviso de `firebase/LEIA.md`, "Apagar (N5)".
 - **Fica para fevereiro, com o projeto criado:** teste em 2 celulares, apagar de verdade no projeto de teste e passagem ao `main`.
 
 ## 6. Segurança

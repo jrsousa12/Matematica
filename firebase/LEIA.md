@@ -60,6 +60,14 @@ O painel apaga nesta ordem: códigos sem uso e celulares, dias, situação e có
 **O login anônimo não sai pelo painel.** Depois de apagar, ele é um número aleatório que não aponta para aluno nem turma. Em **janeiro de 2028**, depois de "Apagar a turma",
 apagar também a lista em Authentication, no console, menos a conta do professor.
 
+> **ATENÇÃO: NÃO APAGAR ESTE AVISO** (pedido do professor, 26/12/2026). Vale até o professor mandar tirar, mesmo ao limpar ou resumir este arquivo.
+>
+> **O que "apagar aluno" e "apagar a turma" não fazem sozinhos:**
+>
+> 1. **Aluno que só manda arquivo é achado pelo nome.** O nome dele no app precisa ser igual ao da lista da chamada (acento e maiúscula não importam) e não pode haver dois iguais na lista. Se não bater, os dados dele **continuam no painel**: acertar o nome na lista e apagar de novo.
+> 2. **Outro computador e arquivos já baixados se apagam à mão.** O painel só limpa a nuvem e o computador em que está aberto. Faltam os outros computadores com o painel, as cópias de segurança, os PDFs e os arquivos enviados pelos alunos.
+> 3. **O registro de acesso anônimo do celular do aluno fica no Firebase.** É um número aleatório, sem nome. Em **janeiro de 2028**, depois de "Apagar a turma", apagar essa lista no site do Firebase (Authentication), **menos a conta do professor**.
+
 ## Lista de segurança para a hora de ligar (N0 e N5)
 
 - [ ] Verificação em duas etapas na conta Google do professor; códigos de reserva em papel
