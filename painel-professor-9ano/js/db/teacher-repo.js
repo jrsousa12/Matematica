@@ -36,6 +36,7 @@ export function snapshotParaLinhas(s, importadoEm) {
       app_version: s.app_version ?? null,
       content_version: s.content_version ?? null,
       convertido_de: s.convertido_de ?? null,
+      origem: s.origem ?? 'arquivo', // 'nuvem' ou 'arquivo'
       importado_em: importadoEm
     },
     progresso: { ...s.progresso, ra },
@@ -59,7 +60,7 @@ export async function lerAlunoCompleto(ra) {
   return dados;
 }
 
-async function apagarAluno(ra) {
+export async function apagarAluno(ra) {
   await db.alunos.delete(ra);
   for (const nome of UNICAS) await db[nome].delete(ra);
   for (const nome of TABELAS_DO_ALUNO) await db[nome].where('ra').equals(ra).delete();

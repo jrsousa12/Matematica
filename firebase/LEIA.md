@@ -1,7 +1,8 @@
 # Regras de acesso do banco na nuvem (Firebase, parte N1)
 
 Feito em 26/12/2026 e testado no emulador oficial. **Nada está ligado:** os projetos serão criados em fevereiro de 2027
-(`materiais/firebase/criar-projetos.md`). O app já sabe enviar (N2) e espera os dados do projeto em `app-matematica-9ano/js/nuvem/config.js`; o painel ainda não recebe (N3).
+(`materiais/firebase/criar-projetos.md`). O app já sabe enviar (N2) e o painel já sabe receber (N3). Os dois esperam os dados do projeto em `js/nuvem/config.js` de cada um
+(o do painel tem também o `clientId` do login do Google; um teste confere que os dois apontam para o mesmo projeto).
 
 ## Quem pode o quê
 
@@ -24,6 +25,12 @@ Tudo o que não está escrito nas regras é negado.
 - `turmas/{turma}/alunos/{aluno}/dias/{AAAA-MM-DD}`: `sessoes` e `respostas` do dia, em texto JSON. Em texto a regra consegue
   limitar o tamanho, e o banco não gasta índice com cada resposta (`firestore.indexes.json`).
 
+## Como o professor entra no painel (N3)
+
+Sem biblioteca: a página vai ao Google e volta com um comprovante no endereço, que some na hora; o Firebase confere o comprovante. `state` e `nonce`
+sorteados garantem que a volta é daquele pedido. A entrada fica só na aba (`sessionStorage`), até fechar e por no máximo 12 horas; nunca no banco nem no
+backup. Os códigos de acesso também não são guardados no computador. **O login real do Google só pode ser provado com o projeto criado:** nos testes ele é imitado.
+
 ## De onde veio cada proteção
 
 | Proteção | Recomendação |
@@ -39,8 +46,9 @@ Tudo o que não está escrito nas regras é negado.
 
 ## O que as regras não fazem
 
-- **Não leem o texto JSON.** O app não põe o nome ali (conferido nos testes da N2), e o painel passa tudo pelo validador (N3).
-- **Não impedem o aluno de inventar as próprias respostas.** O painel vai refazer a correção e o XP (N3).
+- **Não leem o texto JSON.** O app não põe o nome ali (conferido nos testes da N2), e o painel passa tudo pelo mesmo validador da importação (N3).
+- **Não impedem o aluno de inventar as próprias respostas.** O painel refaz a correção de cada resposta com o gabarito (N3) e vale a dele; o XP ainda é o que o celular manda.
+  Quem ler o gabarito dentro do app pode enviar respostas certas: nenhuma conferência pega isso.
 - **Não impedem alguém de criar logins anônimos vazios.** Sem código, esse login não lê nem grava nada. O App Check, que o Google recomenda,
   carrega um script do reCAPTCHA: decidir na N5.
 
@@ -51,6 +59,7 @@ Tudo o que não está escrito nas regras é negado.
 - [ ] Só Anônimo e Google ativados; `localhost` retirado dos domínios autorizados do projeto principal
 - [ ] Chave do app restrita ao endereço `jrsousa12.github.io` e às APIs usadas
 - [ ] Regras publicadas iguais às deste arquivo, e os testes passando
+- [ ] Endereço do painel autorizado no login do Google, e a entrada testada de verdade (passos 14 a 18 do guia)
 - [ ] Documento do professor em `professores/`, e uma segunda conta de reserva
 - [ ] Cópia de segurança pelo painel, guardada fora da nuvem (guia da ANPD para pequeno porte)
 - [ ] Nenhuma chave de conta de serviço criada

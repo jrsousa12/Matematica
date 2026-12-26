@@ -23,7 +23,7 @@ export function mapaDoConteudo(questoes) {
 }
 
 // Regra do planejamento 2027: abaixo de 50% nas últimas 10, reforço; 80% ou mais com 20 respondidas, dominada.
-function situacao(ultimas, total) {
+export function situacaoDoDominio(ultimas, total) {
   if (!ultimas.length) return 'pratica';
   const pct = ultimas.filter((u) => u.correta).length / ultimas.length;
   if (pct < 0.5) return 'reforco';
@@ -42,7 +42,7 @@ export function dominioPorHabilidade(respostas) {
     const ultimas = lista.slice(-10).map((r) => ({ questao_id: r.questao_id, correta: r.correta }));
     return {
       habilidade, ultimas, total: lista.length, acertos_total: lista.filter((r) => r.correta).length,
-      situacao: situacao(ultimas, lista.length), medalha: null, medalha_em: null
+      situacao: situacaoDoDominio(ultimas, lista.length), medalha: null, medalha_em: null
     };
   });
 }

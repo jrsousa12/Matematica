@@ -33,6 +33,22 @@ Leva uns 20 minutos, no computador. Os nomes dos botões podem mudar um pouco: s
 12. Na engrenagem, **Configurações do projeto**, **Seus aplicativos**, toque no ícone **Web** (`</>`). Apelido: `app`. **Não** marque Firebase Hosting.
 13. Copie o bloco `firebaseConfig` que aparece e cole na conversa. Ele não é segredo: vai dentro do app, e quem protege os dados são as regras do banco.
 
+### Entrada do professor no painel (aba Turma)
+
+14. Volte em **Authentication**, **Método de login**, toque em **Google** e abra **Configuração do SDK da Web**. Copie só o
+    **ID do cliente da Web** (termina em `.apps.googleusercontent.com`) e cole na conversa. **Não** copie a "chave secreta do cliente".
+15. Abra https://console.cloud.google.com/apis/credentials, confira no alto se o projeto é o mesmo e toque no cliente
+    **Web client (auto created by Google Service)**.
+16. Em **URIs de redirecionamento autorizados**, adicione o endereço do painel, com a barra no fim, e salve:
+    - projeto `mat9-teste`: `https://jrsousa12.github.io/Matematica/teste/painel-professor-9ano/`
+    - projeto `mat9-app`: `https://jrsousa12.github.io/Matematica/painel-professor-9ano/`
+
+### Liberar a sua conta (só depois que o Claude ligar o projeto ao painel)
+
+17. No painel, aba **Turma**, toque em **Entrar com o Google**. Ele vai dizer que a conta ainda não está liberada e mostrar o número dela. Copie.
+18. No Firebase, **Firestore Database**, **Iniciar coleção**: código da coleção `professores`; código do documento: o número copiado;
+    campo `criado`, tipo string, valor `sim`. Salve e entre de novo no painel.
+
 ## Projeto 2: principal
 
 Repita tudo com o nome `mat9-app`.
@@ -40,6 +56,7 @@ Repita tudo com o nome `mat9-app`.
 ## Nunca mande a ninguém, nem ao Claude
 
 - Sua senha ou códigos de verificação.
+- A "chave secreta do cliente" do Google.
 - Arquivo de **conta de serviço** ("Gerar nova chave privada"). Ele abre o banco inteiro, e não vamos precisar dele.
 
 ## Conferência
@@ -49,4 +66,5 @@ Repita tudo com o nome `mat9-app`.
 - [ ] Modo de produção nos dois
 - [ ] Só Anônimo e Google ativados
 - [ ] `jrsousa12.github.io` autorizado nos dois
-- [ ] Os dois blocos `firebaseConfig` enviados na conversa
+- [ ] Os dois blocos `firebaseConfig` e os dois IDs do cliente da Web enviados na conversa
+- [ ] Endereço do painel autorizado nos dois (passo 16)

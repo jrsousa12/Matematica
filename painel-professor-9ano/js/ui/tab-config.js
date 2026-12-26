@@ -52,7 +52,7 @@ export async function renderizar(el) {
       <label class="botao">Restaurar backup<input type="file" id="arquivo-backup" accept=".json,application/json" hidden></label></p>
       <p class="suave" id="aviso-backup" role="status"></p></section>
     <section class="cartao"><h2>Apagar dados dos alunos</h2>
-      <p>Remove todos os alunos importados e o histórico de importação. As configurações acima ficam. Faça um backup antes.</p>
+      <p>Remove deste computador todos os alunos, a lista da turma e o histórico de importação. O que está na nuvem continua lá e volta quando você receber de novo. As configurações acima ficam. Faça um backup antes.</p>
       <p><button type="button" class="botao botao--perigo" id="resetar">Apagar dados dos alunos</button></p>
       <p class="suave" id="aviso-reset" role="status"></p></section>`;
 
@@ -111,7 +111,7 @@ export async function renderizar(el) {
   });
 
   el.querySelector('#resetar').addEventListener('click', async () => {
-    if (!confirm('Apagar TODOS os alunos e o histórico de importação? Isso não pode ser desfeito.')) return;
+    if (!confirm('Apagar TODOS os alunos, a lista da turma e o histórico de importação? Isso não pode ser desfeito.')) return;
     await resetarDados();
     avisoReset.textContent = 'Dados dos alunos apagados.';
   });

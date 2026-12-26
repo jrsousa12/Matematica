@@ -3,13 +3,16 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.18.2';
+const VERSAO = 'painel-v1.19.0';
 // Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
 
 const ARQUIVOS = [
   'js/util/ambiente.js',
+  'css/turma.css', 'js/nuvem/config.js', 'js/nuvem/rede.js', 'js/nuvem/entrada.js', 'js/nuvem/receber.js', 'js/nuvem/codigos.js',
+  'js/planejar/chamada.js', 'js/import/reconferir.js', 'js/import/montar-da-nuvem.js', 'js/db/turma-repo.js',
+  'js/ui/tab-turma.js', 'js/ui/turma-janela.js', 'js/ui/faixa-nuvem.js',
   './',
   'css/componentes.css',
   'css/layout.css',

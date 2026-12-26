@@ -6,8 +6,10 @@ import { db } from './schema.js';
 export const VERSAO_BACKUP = 2; // 2 = painel por habilidade (Fase 5); o 1 era por blocos
 const TIPO = 'painel_matematica_9ano_backup';
 const DADOS_DE_ALUNOS = ['alunos', 'progresso', 'sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'liberacao_aluno', 'badges', 'export_log_aluno', 'import_log', 'import_snapshot'];
+const DA_NUVEM = ['chamada', 'nuvem_alunos', 'nuvem_dias']; // Firebase N3: backup feito antes dela não tem estas tabelas
 // Os simulados gerados pelo professor ficam no backup, mas não são apagados com os dados dos alunos.
-const TODAS = ['config', 'simulados', ...DADOS_DE_ALUNOS];
+const ANTIGAS = ['config', 'simulados', ...DADOS_DE_ALUNOS];
+const TODAS = [...ANTIGAS, ...DA_NUVEM];
 
 export async function gerarBackup(agora = new Date().toISOString()) {
   const tabelas = {};
@@ -22,6 +24,7 @@ export function validarBackup(b) {
   if (b.backup_version !== VERSAO_BACKUP) return [`Versão de backup não suportada: ${b.backup_version}.`];
   const erros = [];
   for (const nome of TODAS) {
+    if (DA_NUVEM.includes(nome) && b.tabelas && !(nome in b.tabelas)) continue;
     if (!Array.isArray(b.tabelas?.[nome])) erros.push(`Faltou a tabela "${nome}" no backup.`);
   }
   return erros;
@@ -34,15 +37,17 @@ export async function restaurarBackup(b) {
   await db.transaction('rw', TODAS.map((n) => db[n]), async () => {
     for (const nome of TODAS) {
       await db[nome].clear();
-      await db[nome].bulkPut(b.tabelas[nome]);
+      await db[nome].bulkPut(b.tabelas[nome] ?? []);
     }
   });
 }
 
 // Apaga alunos, respostas e histórico de importação. A configuração (turma, metas) fica.
 export async function resetarDados() {
-  await db.transaction('rw', DADOS_DE_ALUNOS.map((n) => db[n]), async () => {
-    for (const nome of DADOS_DE_ALUNOS) await db[nome].clear();
+  const nomes = [...DADOS_DE_ALUNOS, ...DA_NUVEM];
+  await db.transaction('rw', [db.config, ...nomes.map((n) => db[n])], async () => {
+    for (const nome of nomes) await db[nome].clear();
+    await db.config.delete('nuvem_turma');
   });
 }
 

@@ -13,6 +13,7 @@ import { abrirModalAluno } from './modal-aluno.js';
 import { contarVisuais, NOMES_VISUAIS } from '../analytics/visuais.js';
 import { alunosComPista } from '../analytics/pistas.js';
 import { htmlQuadroMedalhas } from './quadro-medalhas.js';
+import { montarFaixa } from './faixa-nuvem.js';
 import { montarParticipacao } from './participacao.js';
 import { semanasDeRespostas, htmlGraficoSemanas } from './grafico-semanas.js';
 
@@ -50,7 +51,7 @@ function htmlCards(r, config, visuais, pistas) {
     ${cartao('Sessões por semana', uso, `por aluno ativo (meta ${config.meta_sessoes_semana})`, corUso)}
     ${cartao('Acerto médio', r.acertoMedio === null ? '-' : `${r.acertoMedio}%`, 'respostas do período', r.acertoMedio === null ? 'cinza' : r.acertoMedio >= 60 ? 'verde' : 'amarelo')}
     ${cartao('Alunos em risco', r.emRisco, 'pelo menos 1 sinal de alerta', r.emRisco ? 'vermelho' : 'verde')}
-    ${cartao('Exportação da semana', r.taxaExportacao === null ? '-' : `${r.taxaExportacao}%`, `${r.exportaram} de ${r.total} nos últimos 7 dias (meta ${META_EXPORTACAO}%)`, r.taxaExportacao === null ? 'cinza' : r.taxaExportacao >= META_EXPORTACAO ? 'verde' : 'amarelo')}
+    ${cartao('Envio da semana', r.taxaExportacao === null ? '-' : `${r.taxaExportacao}%`, `${r.exportaram} de ${r.total} nos últimos 7 dias (meta ${META_EXPORTACAO}%)`, r.taxaExportacao === null ? 'cinza' : r.taxaExportacao >= META_EXPORTACAO ? 'verde' : 'amarelo')}
     ${cartaoVisuais(visuais)}
     ${cartaoPistas(pistas)}
   </div>`;
@@ -76,14 +77,14 @@ function linha(a, ordem) {
     <td>${pilula(...FAIXAS[a.faixa])}</td>
     <td class="num">${a.acerto === null ? '-' : `${a.acerto}%`}</td>
     <td class="num">${a.streak}</td>
-    <td>${formatarDiaBr(a.ultimaExportacao)}</td>
+    <td>${formatarDiaBr(a.ultimaExportacao)}<br><span class="suave motivos">${a.origem === 'nuvem' ? 'pela nuvem' : 'por arquivo'}</span></td>
     <td>${miniMapa(a.dominio, ordem)}<div class="suave motivos">Atual: ${esc(a.habilidadeAtual ?? '-')} · ${a.dominadas} dominada(s)</div></td></tr>`;
 }
 
 function htmlTabela(alunos, ordem) {
   if (!alunos.length) return '<p class="suave">Nenhum aluno corresponde aos filtros.</p>';
   return `<div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Aluno</th><th>Situação</th>
-    <th class="num">Sessões/sem.</th><th>Uso</th><th class="num">Acerto</th><th class="num">Streak</th><th>Última exportação</th><th>Habilidades</th></tr></thead>
+    <th class="num">Sessões/sem.</th><th>Uso</th><th class="num">Acerto</th><th class="num">Streak</th><th>Último envio</th><th>Habilidades</th></tr></thead>
     <tbody>${alunos.map((a) => linha(a, ordem)).join('')}</tbody></table></div>`;
 }
 
@@ -91,12 +92,15 @@ const filtros = { tipo: 'inicio', de: '', ate: '', busca: '', situacao: 'todos',
 
 export async function renderizar(el) {
   const [base, config, conteudo] = await Promise.all([lerBase(), lerConfig(), carregarConteudo()]);
+  // Chegou novidade da nuvem: refaz a tela, menos com o professor digitando ou com uma ficha aberta.
+  const aoReceber = ({ novidades }) => { if (novidades && !el.contains(document.activeElement) && !document.querySelector('dialog[open]')) renderizar(el); };
   const ordem = new Map(conteudo.habilidades.map((h) => [h.codigo, h.bimestre * 100 + h.ordem]));
   if (!base.length) {
-    el.innerHTML = '<h1>Painel</h1><section class="cartao"><p>Ainda não há alunos. Importe os arquivos exportados na aba <a href="#/importar">Importar</a>.</p></section>';
+    el.innerHTML = '<h1>Painel</h1><div id="faixa"></div><section class="cartao"><p>Ainda não há alunos. Importe os arquivos exportados na aba <a href="#/importar">Importar</a>.</p></section>';
+    await montarFaixa(el.querySelector('#faixa'), aoReceber);
     return;
   }
-  el.innerHTML = `<h1>Painel</h1><div id="cards"></div>
+  el.innerHTML = `<h1>Painel</h1><div id="faixa"></div><div id="cards"></div>
     <form class="filtros" id="filtros" aria-label="Filtros da tabela">
       <label>Buscar<input type="search" name="busca" placeholder="Nome ou código" value="${esc(filtros.busca)}"></label>
       <label>Situação<select name="situacao"><option value="todos">Todos</option><option value="risco">Com sinal de alerta</option><option value="ok">Em dia</option></select></label>
@@ -106,6 +110,7 @@ export async function renderizar(el) {
       <label>Ordenar por<select name="ordem"><option value="risco">Risco</option><option value="nome">Nome</option><option value="uso">Uso</option><option value="acerto">Acerto</option></select></label>
     </form>
     <p class="suave" id="periodo" aria-live="polite"></p><div id="tabela"></div><div id="participacao"></div>`;
+  await montarFaixa(el.querySelector('#faixa'), aoReceber);
   const form = el.querySelector('#filtros');
   for (const [nome, valor] of Object.entries(filtros)) if (form.elements[nome]) form.elements[nome].value = valor;
 

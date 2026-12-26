@@ -2,7 +2,7 @@
 
 Situação: **aprovado em 26/12/2026, com tudo A.** N0 em andamento: rascunho do termo (`materiais/firebase/termo-nuvem.pdf`) e passo a passo
 (`materiais/firebase/criar-projetos.md`) prontos; a aprovação da escola e os 2 projetos ficam com o professor em **fevereiro de 2027** (decisão de 26/12).
-**N1 feita em 26/12/2026:** regras de acesso e testes em `firebase/` (`firebase/LEIA.md`). O app e o painel ainda não falam com a nuvem.
+**N1 feita em 26/12/2026:** regras de acesso e testes em `firebase/` (`firebase/LEIA.md`). **N2 e N3 feitas no mesmo dia:** o app envia e o painel recebe, desligados até os projetos existirem.
 **Consequência:** a turma começa com o arquivo exportado, como hoje, e a nuvem é ligada depois.
 Substitui a regra "sem servidor" da especificação e do planejamento 2027.
 
@@ -59,6 +59,9 @@ Escolher São Paulo não coloca tudo no Brasil: o login é a exceção, e o term
   Um documento por dia porque o Firestore limita cada documento a 1 MiB e o ano inteiro passaria disso.
 - **Fila de envio (N2):** cada dia tem uma marca do último envio; o que mudou ainda falta ir (sem tabela nova). Envia ao terminar missão, ao abrir e quando a internet volta.
   Falhou: tenta depois, sem incomodar o aluno.
+- **Recebimento (N3):** ao abrir o painel com a conta aberta, e no botão "Receber agora", vêm só os dias novos. Fica valendo a correção do painel; o que não bate
+  aparece em "Respostas para conferir". Um arquivo importado depois do último envio não é trocado.
+- **Para a N4:** o XP ainda não é recalculado. Se um número da chamada tiver dias de dois celulares, eles aparecem juntos com a situação do último que enviou.
 - **Dois celulares:** respostas e sessões se juntam pelo identificador; XP e nível são recalculados a partir delas quando der.
   A regra exata de cada campo é definida e testada na parte N4.
 - **Celular compartilhado:** uma ligação por aluno, com nomes separados, como já é o banco.
@@ -95,7 +98,7 @@ O Firebase aceita 100 cadastros por hora por endereço de internet: uma turma no
 | N0 | Decisões acima, termo novo aprovado, 2 projetos criados com passo a passo | Professor, com o Claude | Sonnet |
 | N1 (feita) | Regras do banco e testes no emulador. Sem tela | Claude | Opus |
 | N2 (feita, app 2.47.0) | App: tela do código (prévia antes), fila e envio automático, "enviado em..." no Perfil | Claude | Opus |
-| N3 (prévia em `pranchas-painel-nuvem/`, a aprovar) | Painel: entrar, lista da turma e códigos, receber da nuvem, conferir respostas | Claude | Opus |
+| N3 (feita, painel 1.19.0) | Painel: entrar, lista da turma e códigos, receber da nuvem, conferir respostas | Claude | Opus |
 | N4 | Trocar de celular pela nuvem e juntar dois aparelhos | Claude | Opus |
 | N5 | Apagar aluno e turma, cópia de segurança, revisão de segurança, teste em 2 celulares, passagem ao `main` | Claude e professor | Opus |
 | N6 | Equipes (ideia 12), com plano próprio | Claude | Opus |

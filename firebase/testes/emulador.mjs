@@ -11,7 +11,7 @@ const SHA256 = '9b6498b7f62714d67f48f59b3818883cd682dbcd46b9f59511de81c97bb5166c
 const PASTA = join(homedir(), '.cache', 'firebase', 'emulators');
 const PROJETO = 'demo-mat9';
 const LIGADO = process.env.EMULADOR_LIGADO; // porta de um emulador já ligado (para rodar muitas vezes seguidas)
-const PORTA = Number(LIGADO || 8185);
+const PORTA = Number(LIGADO || process.env.EMULADOR_PORTA || 8185);
 const RAIZ = `http://127.0.0.1:${PORTA}`;
 const BANCO = `projects/${PROJETO}/databases/(default)/documents`;
 

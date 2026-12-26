@@ -25,7 +25,7 @@ try {
   // ---- Aba Documentos
   await page.goto('http://localhost:8083/#/documentos');
   await page.waitForSelector('.lista-documentos');
-  confere('aba Documentos aparece na barra (9 abas)', (await page.$$('.abas a')).length === 9 && (await page.textContent('.abas a[data-aba=documentos]')) === 'Documentos');
+  confere('aba Documentos aparece na barra (10 abas)', (await page.$$('.abas a')).length === 10 && (await page.textContent('.abas a[data-aba=documentos]')) === 'Documentos');
   const links = await page.$$eval('.lista-documentos a[target=_blank]', (as) => as.map((a) => a.getAttribute('href')));
   confere('aba Documentos lista 4 PDFs (termo, prova A, prova B e gabarito)', links.length === 4 && links.every((l) => l.endsWith('.pdf')), links.join(','));
   for (const l of links) {
@@ -45,16 +45,24 @@ try {
   await page.selectOption('#sel-habilidade', { index: 1 });
   confere('trocar a habilidade volta à questão 1', /Questão 1 de/.test(await page.textContent('.questao-professor .suave')));
   // Todas as questões, de todos os tipos (escolha, V ou F, análise do erro, numérica, ordenar...), mostram a resposta certa.
-  let vistas = 0; let semResposta = 0;
-  for (const h of await page.$$eval('#sel-habilidade option', (os) => os.map((o) => o.value))) {
-    await page.selectOption('#sel-habilidade', h);
-    for (;;) {
-      vistas++;
-      if (!(await page.$('.questao-professor li.certa, .questao-professor .resposta-grande'))) semResposta++;
-      if (await page.isDisabled('#q-proxima')) break;
-      await page.click('#q-proxima');
+  // A volta roda dentro da página: são milhares de questões, e um clique do Playwright em cada uma levaria minutos.
+  const { vistas, semResposta, paradas } = await page.evaluate(() => {
+    const sel = document.querySelector('#sel-habilidade'); const c = { vistas: 0, semResposta: 0, paradas: 0 };
+    for (const h of [...sel.options].map((o) => o.value)) {
+      document.querySelector('#sel-habilidade').value = h;
+      document.querySelector('#sel-habilidade').dispatchEvent(new Event('change', { bubbles: true }));
+      for (let n = 1; ; n++) {
+        c.vistas++;
+        if (!document.querySelector('.questao-professor li.certa, .questao-professor .resposta-grande')) c.semResposta++;
+        if (!document.querySelector('.questao-professor .suave').textContent.includes(`Questão ${n} de`)) { c.paradas++; break; }
+        const prox = document.querySelector('#q-proxima');
+        if (prox.disabled) break;
+        prox.click();
+      }
     }
-  }
+    return c;
+  });
+  confere('Próxima percorre cada habilidade até o fim', paradas === 0, `${paradas} parada(s)`);
   confere(`as ${vistas} questões de todas as habilidades mostram a resposta certa`, vistas > 100 && semResposta === 0, `${semResposta} sem resposta`);
   // Modo projetor: abre na questão da tela, resposta escondida até pedir, Anterior/Próxima e Fechar.
   await page.selectOption('#sel-habilidade', { index: 0 });

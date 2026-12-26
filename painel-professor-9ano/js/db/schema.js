@@ -36,6 +36,13 @@ db.version(2).stores({
   for (const nome of TABELAS_APAGADAS_NA_V2) await tx.table(nome).clear();
 });
 
+// Versão 3 (Firebase N3): lista da chamada (nomes e termo, só neste computador) e os pacotes recebidos da nuvem.
+db.version(3).stores({
+  chamada: 'numero',
+  nuvem_alunos: 'numero',
+  nuvem_dias: '[numero+dia], numero'
+});
+
 export const CONFIG_PADRAO = {
   turma_codigo: '9A-2027',
   turma_nome: '9º Ano A',

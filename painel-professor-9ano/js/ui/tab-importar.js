@@ -80,8 +80,8 @@ export async function renderizar(el) {
     if (!arquivos.length) return;
     $('relatorio').innerHTML = '<p class="carregando">Importando...</p>';
     const lidos = await lerArquivos(arquivos); // antes de qualquer outra espera: o campo é limpo logo depois
-    const mapa = mapaDoConteudo((await carregarConteudo()).questoes);
-    const relatorio = await processarLote(lidos, await lerConfig(), mapa);
+    const { questoes } = await carregarConteudo();
+    const relatorio = await processarLote(lidos, await lerConfig(), mapaDoConteudo(questoes), new Map(questoes.map((q) => [q.id, q])));
     $('relatorio').innerHTML = htmlRelatorio(relatorio);
     await atualizarRodape();
   }
