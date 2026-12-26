@@ -112,7 +112,7 @@ await falha({ blob: false, share: null });
 await page.click('[data-acao=compartilhar]');
 ok(await aviso('Arquivo enviado.'), 'exportar: arquivo enviado');
 await page.click('.modal [data-acao=fechar]');
-await page.waitForTimeout(300);
+await page.getByText('Última exportação:').first().waitFor({ timeout: 10000 }).catch(() => {}); // o Perfil se redesenha depois de gravar
 ok((await page.textContent('body')).includes('Última exportação:'), 'perfil: mostra a última exportação');
 await P.abrir('#/perfil/exportar');
 await page.waitForSelector('#area-json', { state: 'attached' });

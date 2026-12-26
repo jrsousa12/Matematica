@@ -9,6 +9,14 @@ import { VERSOES_2 } from './montador-2.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
 
+// Números e medalhas vão para a tela: texto no lugar deles é arquivo adulterado (poderia virar código na tela).
+const numeros = (obj, nomes) => nomes.every((n) => obj?.[n] === undefined || obj[n] === null || Number.isFinite(obj[n]));
+const DO_PROGRESSO = ['xp_total', 'nivel', 'moedas', 'streak_atual', 'streak_recorde', 'freezes_usados_semana', 'sequencia_acertos'];
+const MEDALHAS = [undefined, null, 'bronze', 'prata', 'ouro'];
+const adulterado = (s) => !numeros(s.progresso, DO_PROGRESSO) || !numeros(s.export_log, ['total_exportacoes'])
+  || !s.sessoes.every((x) => numeros(x, ['xp_ganho', 'acertos', 'total']))
+  || !s.dominio_habilidade.every((d) => MEDALHAS.includes(d?.medalha));
+
 // Devolve { ok: true, snapshot } ou { ok: false, erro } com a mensagem para o aluno.
 export function lerExportacao(texto) {
   let s;
@@ -26,6 +34,7 @@ export function lerExportacao(texto) {
   if (!s.perfil?.nome || !s.perfil?.ra || !s.turma_codigo || !s.progresso || LISTAS.some((l) => !Array.isArray(s[l]))) {
     return { ok: false, erro: 'O arquivo está incompleto. Exporte de novo no celular antigo.' };
   }
+  if (adulterado(s)) return { ok: false, erro: 'O arquivo foi alterado e não pode ser restaurado. Exporte de novo no celular antigo.' };
   return { ok: true, snapshot: s };
 }
 

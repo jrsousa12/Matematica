@@ -31,7 +31,8 @@ await page.addInitScript(() => {
     speak(u) { window.__falado.push(u.text); setTimeout(() => u.onend?.(), 30); }, cancel() {} } });
 });
 await page.goto(URL_APP + 'index.html?x=' + Date.now());
-await page.waitForTimeout(1200);
+await page.waitForSelector('#continuar:visible, #nome:visible'); // o app terminou de abrir: só então a tela de teste toma o lugar
+await page.waitForTimeout(300);
 
 const montar = (q, quem = 'corpoQuestao') => page.evaluate(async ([questao, f]) => {
   const ui = await import('./js/ui/questao-ui.js');

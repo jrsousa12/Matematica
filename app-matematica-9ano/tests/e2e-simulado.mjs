@@ -21,7 +21,13 @@ const texto = () => page.locator('body').innerText();
 async function responderProva(P, acertar) {
   let acertos = 0;
   for (let i = 0; i < 45; i++) {
-    await P.page.waitForTimeout(700); // folga: com o banco maior a tela demora mais a trocar de questão
+    // Espera o estado, não um tempo fixo: a questão i gravada como a da vez e desenhada, ou a prova acabada.
+    for (let k = 0; k < 75; k++) {
+      await P.page.waitForTimeout(200);
+      if (!(await P.page.locator('[data-formato]').count())) { if (i > 0) break; continue; }
+      const s = (await P.ler('config', 'sessao_atual'))?.value;
+      if (s?.corrente && s.itens.length === i && (await P.page.locator('.pontos .feito').count()) === i) break;
+    }
     if (!(await P.page.locator('[data-formato]').count())) break;
     ok((await P.page.locator('.feedback').count()) === 0, `simulado não corrige na hora (questão ${i + 1})`);
     if (i === 0) ok((await P.page.locator('.modo-prova').count()) === 1, 'simulado em modo prova (sóbrio)');
