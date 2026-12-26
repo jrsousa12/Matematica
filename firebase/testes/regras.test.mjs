@@ -167,6 +167,7 @@ test('convite e vínculo: cada campo conferido', async () => {
   await sim(gravar(DONO, [c, convite(base)], [`convites/${COD(8)}`, convite(base)]));
   const gasto = (uid, e) => [c, usar(uid, { ...base, ...e })];
   const novo = entrar('novo', 'anonymous');
+  await nao(gravar(novo, gasto('novo'), ['vinculos/novo', vinculo(COD(7))], ['vinculos/amigo', vinculo(COD(7))]), 'ligar dois celulares de uma vez');
   await nao(gravar(novo, gasto('novo'), ['vinculos/novo', vinculo(COD(7), { nome: 'Ana' })]), 'campo a mais');
   await nao(gravar(novo, gasto('novo'), ['vinculos/novo', vinculo(COD(7), { criado_em: emDias(-9) })]), 'data inventada');
   await nao(gravar(novo, gasto('novo'), ['vinculos/novo', vinculo(COD(7), { turma: '9B-2027' })]), 'outra turma');
