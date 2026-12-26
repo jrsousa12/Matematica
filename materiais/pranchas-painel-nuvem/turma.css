@@ -1,0 +1,46 @@
+/* Aba Turma (Firebase N3): peças novas do painel. Usa só as variáveis do painel. */
+.botao--principal { background: var(--cor-primaria); border-color: var(--cor-primaria); color: var(--cor-sobre-primaria); }
+.botao--principal:hover { background: var(--cor-primaria-forte); }
+.botao:disabled { opacity: .55; cursor: not-allowed; }
+
+.recebido { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-3) var(--esp-5); margin: var(--esp-4) 0; }
+.recebido > div { flex: 1 1 260px; }
+.recebido p { margin: 0; }
+.recebido strong { font-size: var(--texto-lg); }
+.recebido--calmo { background: var(--cor-amarelo-suave); border-color: var(--cor-amarelo); }
+
+.entrar { max-width: 640px; }
+.entrar p { margin: 0 0 var(--esp-4); }
+.entrar ul { margin: 0 0 var(--esp-5); padding-left: var(--esp-5); display: grid; gap: var(--esp-2); }
+.lista-chamada { display: block; width: 100%; min-height: 190px; margin: var(--esp-2) 0 var(--esp-4); padding: var(--esp-3); font: inherit; line-height: 1.7; color: var(--cor-texto); background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); }
+
+.filtro-turma { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin: 0; }
+.filtro-turma .botao[aria-pressed="true"] { background: var(--cor-primaria-suave); border-color: var(--cor-primaria); color: var(--cor-primaria-forte); }
+.acoes-turma { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--esp-3); margin-bottom: var(--esp-3); }
+.turma td { vertical-align: middle; }
+.turma td:last-child { text-align: right; }
+.turma .num { width: 3em; }
+.turma input[type="checkbox"] { width: 22px; height: 22px; accent-color: var(--cor-primaria); vertical-align: middle; }
+.marca-termo { display: inline-flex; align-items: center; min-height: 40px; min-width: 40px; cursor: pointer; }
+
+.conferir { margin-top: var(--esp-5); }
+.codigos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); margin: var(--esp-4) 0; border: 1px dashed var(--cor-cinza); border-width: 1px 0 0 1px; }
+.papel { padding: var(--esp-4); border: 1px dashed var(--cor-cinza); border-width: 0 1px 1px 0; }
+.papel p { margin: 0; font-size: var(--texto-sm); }
+.papel .codigo { margin: var(--esp-2) 0; font-size: 1.25rem; font-weight: 800; letter-spacing: .04em; white-space: nowrap; color: var(--cor-primaria-forte); }
+.mensagem { padding: var(--esp-3) var(--esp-4); background: var(--cor-superficie-2); border-radius: var(--raio-sm); }
+.botoes { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin: var(--esp-4) 0 0; }
+.celular { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--esp-3); }
+.celular p { margin: 0; }
+
+/* No celular, cada aluno vira um bloco: a tabela não rola de lado. */
+@media (max-width: 640px) {
+  .turma thead { display: none; }
+  .turma tr { display: grid; grid-template-columns: 2em minmax(0, 1fr) auto; align-items: center; gap: 2px var(--esp-2); padding: var(--esp-3) 0; border-bottom: 1px solid var(--cor-borda); }
+  .turma td { padding: 0; border: 0; grid-column: 2; }
+  .turma td.num { width: auto; grid-column: 1; grid-row: 1; }
+  .turma td.c-nome { grid-row: 1; }
+  .turma td:last-child { grid-column: 3; grid-row: 1 / 4; }
+  .turma .c-termo label::after { content: "Termo assinado"; margin-left: var(--esp-2); }
+  .turma .c-termo { order: 4; }
+}

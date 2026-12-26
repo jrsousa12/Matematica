@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Turma na nuvem no painel</title>
+<meta name="claude:search" content="Prévia da aba Turma de um painel do professor de matemática. Funciona ao clique: entrar com o Google, colar a lista da chamada, marcar o termo assinado, gerar códigos de acesso, receber o progresso e desligar um celular. Protótipo de telas claro, com alunos inventados e perguntas para aprovação no fim.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="painel/tokens.css">
+<link rel="stylesheet" href="painel/layout.css">
+<link rel="stylesheet" href="painel/componentes.css">
+<link rel="stylesheet" href="painel/planejar.css">
+<link rel="stylesheet" href="turma.css">
+<link rel="stylesheet" href="previa.css">
+</head>
+<body>
+<nav class="previa" aria-label="Situações da prévia"><strong>Prévia: escolha a situação</strong>
+  <div id="situacoes"></div></nav>
+<div class="tela">
+  <header class="topo">
+    <div class="topo__marca"><span class="topo__titulo">Painel do Professor</span><span class="topo__sub">9º Ano A · 9A-2027</span></div>
+    <div class="abas" role="navigation" aria-label="Seções do painel"><a href="#painel" data-aba="painel">Painel</a><a href="#turma" data-aba="turma">Turma</a><span>Habilidades</span><span>Questões</span><span>Liberação</span><span>Simulados</span><span>Importar</span><span>Exportar</span><span>Documentos</span><span>Configurações</span></div>
+  </header>
+  <main id="conteudo"></main>
+</div>
+<section class="decidir"><div>
+  <h2>O que preciso que você decida</h2>
+  <dl>
+    <div><dt>Só gerar código com o termo assinado?</dt><dd>Recomendo que sim. Sem a marca em "Termo", o botão do código fica travado, e nenhum aluno entra na nuvem por engano.</dd></div>
+    <div><dt>Ficar conectado até quando?</dt><dd>Recomendo até fechar o navegador. Em computador da escola, ninguém encontra a turma aberta no dia seguinte.</dd></div>
+    <div><dt>Qual correção vale?</dt><dd>Recomendo a do painel. Ele refaz cada resposta com o gabarito e avisa quando o celular disse outra coisa. O aviso é uma pista, não uma prova.</dd></div>
+    <div><dt>Os nomes e o lugar estão bons?</dt><dd>A aba nova se chama "Turma" e fica ao lado de "Painel". Importar por arquivo continua igual, para quem não usa a nuvem.</dd></div>
+  </dl>
+  <p>Alunos, códigos e números desta página são inventados. O painel tem só o tema claro, então a prévia também.</p>
+</div></section>
+<dialog class="modal" id="janela" aria-labelledby="janela-titulo"></dialog>
+<script src="previa.js"></script>
+</body>
+</html>

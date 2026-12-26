@@ -278,6 +278,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **26/12, prévia da aba Turma do painel (N3):** entrar com o Google, lista da chamada, termo, códigos, receber e respostas para conferir; a aprovar. Sem código.
 - **26/12, app 2.47.0 (Firebase N2):** tela "Ligar ao professor" e envio automático, testados contra as regras no emulador (`e2e-nuvem.mjs`); desligado até haver projeto.
 - **26/12, prévia da tela do código (N2):** `materiais/pranchas-codigo/`, a aprovar; nada no app.
 - **26/12, regras do Firebase (N1):** `firebase/firestore.rules`, 12 testes de ataque no emulador e etapa nova no `antes-do-main`; nada ligado.
