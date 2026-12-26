@@ -278,6 +278,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **26/12, app 2.26.7 e painel 1.18.3 (`main`):** só as correções de segurança, por ordem do professor; três testes instáveis consertados (cantos, imagem, simulado).
 - **26/12, plano do Firebase** aprovado com tudo A; rascunho do termo novo e passo a passo dos projetos (N0); só documentos.
 - **26/12, app 2.46.0 e painel 1.18.2 (`teste`):** auditoria de segurança (injeções corrigidas no painel e na restauração do app, CSP, testes), `sw-rede.js`, testes grandes divididos.
 - **26/12, app 2.45.0 (`teste`):** curiosidade do dia contada pelo astronauta (`js/ui/curiosidade.js`, `css/curiosidade.css`; ideia 11, opção B), fora dos stories; Brasão V3 enviado pelo professor (`js/ui/brasao-{desenho,pecas,simbolos,camadas}.js`).
