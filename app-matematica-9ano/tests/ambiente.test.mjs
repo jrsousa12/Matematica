@@ -14,3 +14,16 @@ test('chaves do aparelho ganham prefixo só no tester', () => {
   assert.equal(chave('mat9_visual', true), 'teste_mat9_visual');
   assert.equal(painel.chave('painel_pin_hash', true), 'teste_painel_pin_hash');
 });
+
+test('os dois modos do tester não dividem chave nem banco', async () => {
+  const { chave: c, cartaoModoTeste, MODO_COMUM, TUDO_LIBERADO } = await import('../js/util/ambiente.js');
+  const { nomeDoBanco } = await import('../js/util/aluno-ativo.js');
+  assert.equal(c('x', true, true), 'teste_comum_x');
+  assert.equal(c('x', false, true), 'x');
+  assert.equal(nomeDoBanco(2, true, true), 'app_matematica_9ano_teste_comum_a2');
+  assert.equal(nomeDoBanco(1, false, true), 'app_matematica_9ano');
+  assert.equal(MODO_COMUM, false); // fora do navegador
+  assert.equal(TUDO_LIBERADO, false);
+  assert.equal(cartaoModoTeste(false), '');
+  assert.match(cartaoModoTeste(true, true), /data-modo-teste="comum" aria-pressed="true"/);
+});

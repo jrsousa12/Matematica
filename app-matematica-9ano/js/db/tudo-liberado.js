@@ -5,7 +5,7 @@
 import { db } from './schema.js';
 import * as repo from './progress-repo.js';
 import * as hab from './hab-repo.js';
-import { EM_TESTE } from '../util/ambiente.js';
+import { TUDO_LIBERADO } from '../util/ambiente.js';
 import { codigoLiberacao } from '../motor/liberacao.js';
 import { dominioVazio, ULTIMAS, TOTAL_DOMINADA } from '../motor/dominio.js';
 import { AREAS_SELOS, NIVEIS_SELOS } from '../motor/selos.js';
@@ -33,7 +33,7 @@ const lojaCheia = (antes) => {
     temas: ITENS.filter((i) => i.tipo === 'tema').map((i) => i.id), avatares: AVATARES.map((a) => a.id) };
 };
 
-export async function liberarTudo(teste = EM_TESTE) {
+export async function liberarTudo(teste = TUDO_LIBERADO) {
   if (!teste || (await repo.obterConfig(MARCA)) === VERSAO_LIBERACAO) return false;
   const habilidades = await hab.listarHabilidades();
   if (!habilidades.length) return false; // conteúdo ainda não carregou: tenta de novo na próxima tela

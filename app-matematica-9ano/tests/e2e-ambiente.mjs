@@ -75,6 +75,30 @@ try {
   await page.keyboard.press('Escape');
   await P.abrir('#/album');
   ok(await page.locator('.figurinha--colada').count() === 0, 'principal: álbum continua vazio');
+  // Modo de teste: "Aluno começando" tem dados próprios e travas; a faixa traz o botão de volta
+  await ir(`${T}#/configuracoes`);
+  await page.click('[data-modo-teste="tudo"]'); // já ligado: não faz nada
+  await page.click('[data-modo-teste="comum"]'); await page.waitForTimeout(1500);
+  ok(await page.waitForSelector('#nome, #continuar', { state: 'attached' }).catch(() => null), 'aluno começando: abre no cadastro');
+  ok((await page.textContent('.faixa-teste')).includes('Aluno começando'), 'aluno começando: faixa diz o modo');
+  await P.cadastrar('Aluno Comum');
+  await ir(`${T}#/album`);
+  ok(await page.locator('.figurinha--colada').count() === 0, 'aluno começando: álbum vazio');
+  await ir(`${T}#/cartas`);
+  ok(await page.locator('.figurinha--colada').count() === 0, 'aluno começando: nenhuma carta');
+  await page.click('.faixa-teste button'); await page.waitForTimeout(1500);
+  ok(await page.locator('.faixa-teste button').count() === 0, 'voltar: faixa de sempre');
+  await ir(`${T}#/perfil`);
+  ok((await page.textContent('#conteudo')).includes('Aluno Tester'), 'voltar: mesmo aluno do tudo liberado');
+  await ir(`${T}#/album`);
+  ok(await page.locator('.figurinha--falta').count() === 0, 'voltar: álbum continua completo');
+  await ir(`${T}#/configuracoes`);
+  await page.click('[data-modo-teste="comum"]'); await page.waitForTimeout(1500);
+  await ir(`${T}#/perfil`);
+  ok((await page.textContent('#conteudo')).includes('Aluno Comum'), 'de novo no aluno começando: continua de onde parou');
+  await page.click('.faixa-teste button'); await page.waitForTimeout(1500);
+  await P.abrir('#/configuracoes');
+  ok(await page.locator('[data-modo-teste]').count() === 0, 'principal: sem o cartão Modo de teste');
   // De volta ao principal: aluno e visual intactos
   await P.abrir('#/perfil');
   ok((await page.textContent('#conteudo')).includes('Aluno Principal'), 'principal: continua com o próprio aluno');

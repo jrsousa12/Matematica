@@ -1,6 +1,7 @@
 // Configurações (V6.2b e V6.8), aberta pela engrenagem do Perfil: letra, tema, som, vibração, animações, alto contraste,
 // espaçamento amplo, ouvir o texto (voz e leitura sozinha, js/ui/voz-ajustes.js), instalar o app, tela cheia (Etapa 1 das funcionalidades, js/ui/aparelho.js) e zerar o progresso (js/ui/zerar.js).
 // Tudo vale só para este aparelho (js/db/preferencias.js). "Visual do app" entra na Etapa 2 (plano do visual V6).
+import { cartaoModoTeste, ligarModoTeste } from '../util/ambiente.js';
 import { lerPreferencia, gravarPreferencia, visuaisLiberados } from '../db/preferencias.js';
 import { cartaoAjustes, cartaoTema, ligarAjustes, aplicarPreferencias } from './ajustes.js';
 import { cartaoCeu, ligarCartaoCeu } from './ceu-dia.js';
@@ -46,6 +47,7 @@ export async function render(container) {
   container.innerHTML = `
     <div class="pilha grade-2">
             <h1 class="sr">Configurações</h1>
+      ${cartaoModoTeste()}
       ${cartaoAjustes()}
       ${visuaisLiberados().length > 1 ? `<section class="card pilha-sm"><h2>Visual do app</h2>
         <p class="pequeno suave">Atual: <strong>${VISUAIS[visualAtual()].nome}</strong>. Troque entre Constelação e Arquipélago.</p>
@@ -66,6 +68,7 @@ export async function render(container) {
       ${versao ? `<p class="pequeno suave grade-2__inteiro" id="versao-app">Versão do app: ${versao}</p>` : ''}
     </div>`;
   ligarAjustes(container);
+  ligarModoTeste(container);
   ligarCartaoCeu(container);
   ligarCartaoAparencia(container);
   ligarModoLeve(container);
