@@ -221,6 +221,8 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **Correções e ideias do professor (25/12):** app 2.31.1 (`teste`) com a compra dupla e a Início vazia corrigidas; verdadeiro ou falso e botões Voltar feitos no 2.32.0 (opções A aprovadas, 25/12); bolinha do Simulado no 2.33.0; troféu em 3D no 2.34.0; estrelas do Mapa cintilando e flutuando no 2.35.0; confete novo no 2.36.0; Resultado com rolagem e vibração no 2.40.0; brasão novo (15 níveis, peças e curva de XP até 18.700) no 2.41.0. Fila das 12 ideias: `HANDOFF.md`, "Ideias do professor".
 
+**26/12:** plano do Firebase escrito (`materiais/plano-firebase.md`), aguardando validação: N0 a N3 e N5 antes de a turma começar.
+
 **26/12:** app 2.46.0 e painel 1.18.2 (`teste`): auditoria de segurança e testes. Falta passar ao principal.
 
 **26/12:** app 2.45.0 (`teste`): curiosidade do dia com o astronauta (ideia 11) e Brasão V3. Falta o professor ver. Só resta a ideia 12 (equipes, depende do Firebase).

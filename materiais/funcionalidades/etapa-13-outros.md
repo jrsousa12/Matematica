@@ -11,7 +11,7 @@ Itens que mudam a arquitetura ou dependem de decisões já tomadas em sentido co
 ### F13.2 Nuvem opcional (Firebase) com código do aluno
 - **O que é:** histórico sincronizado entre aparelhos; código por aluno.
 - **Onde ver:** FIS `nuvem.js`, `firebase-config.js`, README ("Nuvem opcional").
-- **No 9º ano:** **decidido pelo professor em 25/12/2026: vamos usar o Firebase.** Falta o plano (Opus), validado antes de qualquer código. Ver `REFERENCIA.md`, "Firebase".
+- **No 9º ano:** **decidido pelo professor em 25/12/2026: vamos usar o Firebase.** Plano em `materiais/plano-firebase.md` (26/12/2026), falta validar. Ver `REFERENCIA.md`, "Firebase".
 
 ### F13.3 Mascote com expressões e que muda com o horário e a prova
 - **O que é:** mascote em SVG (normal, feliz, festa, pensando, triste), com acessórios na véspera e no dia da prova.

@@ -90,10 +90,10 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 12 | Equipes: montadas pelo professor no painel, ou pelos alunos com convite pelo app ou WhatsApp | A fazer por último; depende do Firebase (plano do Opus antes) |
 
 Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simulados (Praticar > Simulado). **Excluída pelo professor:** lápis que desenha o certo ou o errado (era do visual Caderno); não propor de novo.
-**Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. Nada programado ainda: antes, plano validado (região, login dos alunos, LGPD e termo, regras de acesso, modo avião). Ver `REFERENCIA.md`, "Firebase".
+**Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aguardando a validação dele (6 decisões).** Nada programado. Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
-000000000. **Decidir:** (a) passar ao principal as correções de segurança; (b) o site publica o repositório inteiro (material, gabaritos, este arquivo), que já é público no GitHub: restringir a publicação aos dois apps? (mexe no `main`); (c) a exportação do aluno não é assinada, então um aluno pode adulterar XP e missões: pesar isso na nota de participação.
+000000000. **Firebase:** responder às 6 decisões da seção 2 de `materiais/plano-firebase.md`. Já respondido em 26/12: passar ao principal só as correções de segurança (app 2.26.7, painel 1.18.3; bateria rodando, ainda não publicado).
 00000000. **Curiosidade com o astronauta e Brasão V3 (app 2.45.0, no `teste`):** olhar no celular (Início e Perfil) e dizer se passam ao principal.
 0000000. **Duas abas nos jogos (app 2.44.0, no `teste`):** olhar no celular e dizer se passa ao principal.
 000000. **Tela de abertura (app 2.39.0, no `teste`):** fechar e abrir o app no celular e dizer se os sinais giram sem travar e se ela passa ao principal.

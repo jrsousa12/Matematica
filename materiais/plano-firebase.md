@@ -1,0 +1,114 @@
+# Plano: Firebase (26/12/2026)
+
+Situação: **aguardando a validação do professor. Nada programado.** Decisão de usar o Firebase: 25/12/2026.
+Ao ser aprovado, substitui a regra "sem servidor" da especificação e do planejamento 2027.
+
+## 1. O que muda para cada um
+
+- **Aluno:** digita uma vez um código de acesso que o professor entrega. Depois disso o progresso vai sozinho, quando há
+  internet. Trocou de celular: digita o código e volta de onde parou.
+- **Professor:** abre o painel, entra com a conta Google e vê a turma atualizada, sem receber arquivos.
+- **Não muda:** o app funciona inteiro sem internet. O celular continua guardando tudo; a nuvem é uma cópia.
+  O arquivo exportado fica como plano B, sem criptografia.
+
+## 2. Decisões do professor
+
+| Nº | Decisão | Recomendação | Outra opção |
+|---|---|---|---|
+| 1 | Como o aluno entra | **A. Código de acesso** gerado no painel, sem e-mail nem telefone | B. Conta Google do aluno: entrega o e-mail de menores e exige que todos tenham conta |
+| 2 | O nome vai para a nuvem? | **A. Não.** Vai só o código; o nome fica no computador do professor, na lista da turma | B. Vai o nome, guardado em São Paulo |
+| 3 | Plano do Firebase | **A. Gratuito (Spark)**, sem cartão | B. Pago por uso (Blaze): só se um dia precisarmos de Cloud Functions |
+| 4 | Projetos | **A. Dois:** um para o app de teste e outro para o principal | B. Um só: dado de teste misturado com dado de aluno |
+| 5 | Quando apagar | **A. Em janeiro de 2028**, ou antes se o responsável pedir | B. Outra data |
+| 6 | Quem não autorizar | **A. Usa o app como hoje**, com o arquivo | B. Não participa |
+
+## 3. Onde ficam os dados
+
+| Dado | Onde | Observação |
+|---|---|---|
+| Progresso, respostas e sessões | Firestore em **São Paulo** (`southamerica-east1`) | A região é escolhida na criação e não troca depois |
+| Login | **Estados Unidos** | O Firebase Authentication só funciona lá. Por isso o login do aluno é anônimo: fica um número aleatório e dados técnicos do acesso (como o endereço de internet), sem nome nem e-mail |
+| Nome do aluno | Computador do professor (decisão 2A) | |
+
+Escolher São Paulo não coloca tudo no Brasil: o login é a exceção, e o termo precisa dizer isso.
+
+## 4. LGPD
+
+- Código mais desempenho continua sendo dado pessoal de menor, mesmo sem o nome.
+- O termo atual diz que os dados "ficam salvos apenas no celular". **Deixa de ser verdade: é preciso termo novo, assinado
+  antes de qualquer envio.** Deve dizer: o que vai, para quê, onde fica (Brasil, e login nos Estados Unidos), quem vê,
+  até quando, como pedir para apagar e que a participação é opcional.
+- A escola ou a Secretaria deve aprovar o termo e o uso. Este plano não substitui a orientação jurídica delas,
+  inclusive sobre o ECA Digital (Lei 15.211/2025) e as regras do Google para uso por menores, que a pesquisa não esclareceu.
+- Sem Google Analytics, sem propaganda, sem ranking público.
+- Painel com "Apagar os dados deste aluno" e "Apagar a turma".
+
+## 5. Como funciona por dentro
+
+- **Biblioteca:** cópia local em `vendor/` (Firestore na versão leve), nunca carregada da internet. Só é aberta quando o aluno está ligado
+  à nuvem. A CSP libera apenas os endereços do Firebase usados.
+- **Ligação:** login anônimo; o app grava `vinculos/{uid}` com o código; a regra só aceita se o convite existir.
+  Código aleatório longo (12 caracteres), que o professor pode cancelar. Não dá para listar convites.
+- **Dados:** `turmas/{turma}/alunos/{codigo}` (situação atual) e `.../dias/{AAAA-MM-DD}` (sessões e respostas do dia).
+  Um documento por dia porque o Firestore limita cada documento a 1 MiB e o ano inteiro passaria disso.
+- **Fila de envio:** tabela nova no banco do celular com os dias pendentes. Envia ao terminar missão, ao abrir e quando a internet volta.
+  Falhou: tenta depois, sem incomodar o aluno.
+- **Dois celulares:** respostas e sessões se juntam pelo identificador; XP e nível são recalculados a partir delas quando der.
+  A regra exata de cada campo é definida e testada na parte N4.
+- **Celular compartilhado:** uma ligação por aluno, com nomes separados, como já é o banco.
+- **Painel:** login Google só do professor (conta fixa nas regras, com verificação em duas etapas). Lê apenas o que mudou e passa pelo **mesmo validador** da importação.
+
+## 6. Segurança
+
+- **Regras do banco:** o aluno lê e grava só o que é dele, no formato e tamanho certos, e não apaga; só o professor lê a turma e
+  cria códigos. Todo o resto é negado. A hora do envio é a do servidor.
+- **Testes das regras** no emulador do Firebase: aluno A tentando ler ou gravar no aluno B, sem login, campo a mais, texto no lugar de número.
+- As correções de 26/12 (texto escapado, números conferidos, CSP) continuam necessárias.
+- A chave de configuração do Firebase é pública por natureza; quem protege são as regras. Restringir a chave ao endereço do site.
+- **Trapaça:** o painel tem o gabarito e pode refazer a correção de cada resposta, conferir o XP e marcar o que não bate, **de graça**.
+  Nem o plano pago impediria tudo: o gabarito vai dentro do app, então quem o ler pode enviar respostas certas.
+
+## 7. Custo
+
+Limites gratuitos do Firestore: 50.000 leituras e 20.000 gravações por dia, 1 GiB guardado. Conta estimada para 40 alunos:
+
+| Uso | Estimativa | Limite |
+|---|---|---|
+| Gravações por dia | 40 alunos x 5 envios x 2 documentos = 400 | 20.000 |
+| Leituras por dia no painel | 40 alunos x 2 documentos x 10 aberturas = 800 | 50.000 |
+| Painel num computador novo, no fim do ano | 40 alunos x 200 dias = 8.000 leituras, uma vez | 50.000 |
+| Espaço no ano | 40 alunos x 2 MB = 80 MB | 1 GiB |
+
+Passou do limite no plano gratuito: o serviço para até renovar, sem cobrança, e o celular guarda e envia depois.
+O Firebase aceita 100 cadastros por hora por endereço de internet: uma turma no mesmo wi-fi cabe.
+
+## 8. Partes (uma por vez, sempre primeiro no `teste`)
+
+| Parte | O que entrega | Quem | Modelo |
+|---|---|---|---|
+| N0 | Decisões acima, termo novo aprovado, 2 projetos criados com passo a passo | Professor, com o Claude | Sonnet |
+| N1 | Regras do banco, testes no emulador e biblioteca local. Sem tela | Claude | Opus |
+| N2 | App: tela do código (prévia antes), fila e envio automático, "enviado em..." no Perfil | Claude | Opus |
+| N3 | Painel: entrar, lista da turma e códigos, receber da nuvem, conferir respostas | Claude | Opus |
+| N4 | Trocar de celular pela nuvem e juntar dois aparelhos | Claude | Opus |
+| N5 | Apagar aluno e turma, cópia de segurança, revisão de segurança, teste em 2 celulares, passagem ao `main` | Claude e professor | Opus |
+| N6 | Equipes (ideia 12), com plano próprio | Claude | Opus |
+
+**Antes de a turma começar:** N0 a N3 e N5. Sem o termo assinado, nenhum aluno é ligado à nuvem.
+Se não ficar pronto a tempo, a turma começa com o arquivo, como hoje, e a nuvem é ligada depois sem perder nada.
+
+## 9. Riscos
+
+| Risco | Resposta |
+|---|---|
+| Aluno passa o código a um colega | O painel mostra quantos aparelhos usam o código; o professor cancela e gera outro |
+| Regra do banco errada expõe dados | Tudo negado por padrão, testes no emulador, revisão antes do `main`; sem nome na nuvem |
+| Google muda preço ou regra | O arquivo exportado continua funcionando |
+| Professor perde a conta Google | Verificação em duas etapas, códigos de reserva guardados e uma segunda conta autorizada |
+
+## 10. Fontes
+
+- Preços e limites: https://firebase.google.com/docs/projects/billing/firebase-pricing-plans e https://firebase.google.com/docs/firestore/quotas
+- Regiões: https://firebase.google.com/docs/firestore/locations
+- Onde o login é processado: https://firebase.google.com/support/privacy (reconferir na N0)
+- Limites de cadastro: https://firebase.google.com/docs/auth/limits
