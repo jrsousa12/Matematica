@@ -58,3 +58,26 @@
 .avatar-perfil { display: inline-flex; flex: none; }
 .avatar-perfil .avatar { width: 56px; height: 56px; }
 .linha-nome { display: flex; align-items: center; gap: var(--esp-3); min-width: 0; }
+
+/* Brasão V3: contorno do nome na faixa e movimento sutil só no Ouro (níveis 11–15) */
+.brasao__nome--v3 { stroke: #080b26; stroke-width: 2.8px; paint-order: stroke; letter-spacing: 0.03em; }
+@keyframes brasao-pulso-aura {
+  0%, 100% { opacity: 0.68; transform: scale(0.98); }
+  50% { opacity: 1; transform: scale(1.03); }
+}
+@keyframes brasao-gira-raios {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes brasao-cintila {
+  0%, 100% { opacity: 0.35; transform: scale(0.75); }
+  50% { opacity: 1; transform: scale(1.12); }
+}
+.v3-anim .aura-css { transform-origin: 100px 100px; animation: brasao-pulso-aura 4.2s ease-in-out infinite; }
+.v3-anim .raios-css { transform-origin: 100px 100px; animation: brasao-gira-raios 34s linear infinite; }
+.v3-anim .estrela-cintila { animation: brasao-cintila 2.6s ease-in-out infinite; }
+.v3-anim .estrela-cintila:nth-child(2n) { animation-delay: 0.8s; }
+.v3-anim .estrela-cintila:nth-child(3n) { animation-delay: 1.5s; }
+@media (prefers-reduced-motion: reduce) {
+  .v3-anim .aura-css, .v3-anim .raios-css, .v3-anim .estrela-cintila { animation: none; }
+}

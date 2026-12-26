@@ -9,6 +9,7 @@ const ok = (c, m) => { console.log(`${c ? 'OK  ' : 'FALHA'} ${m}`); if (!c) falh
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ ...devices['Galaxy S5'], serviceWorkers: 'allow' });
 const page = await ctx.newPage();
+await page.addLocatorHandler(page.locator('dialog.curiosa[open]'), (j) => j.locator('.curiosa__x').click()); // curiosidade do dia
 const erros = [];
 page.on('pageerror', (e) => erros.push(e.message));
 await page.clock.setFixedTime(new Date('2027-02-15T10:00:00-03:00')); // dentro do calendário de exemplo

@@ -25,7 +25,7 @@ export const nomeDoBanco = (n = NUMERO_ATIVO, teste = EM_TESTE, comum = MODO_COM
 
 // Todas as preferências que são do aluno: "Sair deste celular" apaga estas (js/db/alunos-remover.js). Preferência nova
 // criada com chaveDoAluno() entra aqui; tests/alunos-remover.test.mjs acusa a que faltar.
-export const CHAVES_DO_ALUNO = ['mat9_letra', 'mat9_visual', 'mat9_aviso_visuais', 'mat9_stories_vistos', 'mat9_aviso_passagem',
+export const CHAVES_DO_ALUNO = ['mat9_letra', 'mat9_visual', 'mat9_aviso_visuais', 'mat9_stories_vistos', 'mat9_curiosidade_vista', 'mat9_aviso_passagem',
   'mat9_som', 'mat9_vibracao', 'mat9_animacoes', 'mat9_contraste', 'mat9_espacamento', 'mat9_ler_sozinho', 'mat9_tema',
   'mat9_ceu', 'mat9_aparencia', 'mat9_perfil_secoes', 'mat9_brasao'];
 

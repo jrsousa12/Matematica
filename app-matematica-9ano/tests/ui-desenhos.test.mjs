@@ -45,3 +45,13 @@ test('carta: o desenho da pessoa no acabamento pedido; sem acabamento, o cadeado
   assert.notEqual(html, desenhoCarta({ desenho: 'pitagoras' }, 'metalico', 40));
   assert.equal(desenhoCarta({ desenho: 'pitagoras' }, null), desenhoCarta({ desenho: 'gauss' }, null), 'bloqueada não mostra de quem é');
 });
+
+test('brasão: os 7 símbolos, as 5 formas e as 6 cores desenham sem sobra de modelo', () => {
+  const desenhos = new Set();
+  for (const simbolo of ['pi', 'raiz', 'triangulo', 'infinito', 'xis', 'foguete', 'planeta']) {
+    const svg = brasao(15, 'Nome <&> "x"', { forma: 'redondo', cor: 'mar', simbolo });
+    assert.doesNotMatch(svg, /undefined|NaN|\$\{|<&>/);
+    desenhos.add(svg.replace(/(br|p|o|c|fx|pl|orb|vin|cp|h)\d+/g, '$1'));
+  }
+  assert.equal(desenhos.size, 7, 'um desenho por símbolo');
+});

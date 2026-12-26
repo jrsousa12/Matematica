@@ -38,11 +38,13 @@ export function conferidor() {
 // Uma "pessoa" com celular próprio: contexto do navegador, página, relógio simulado e leitura do banco.
 // Modo leve (P1d): fica em "animações completas", para a máquina dos testes, mais lenta, não cortar o que
 // os testes conferem (confete, passos da lição). Só o e2e-modo-leve.mjs passa { modoLeve: true }.
-export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = URL_APP, ...opcoes } = {}) {
+export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = URL_APP, curiosidade = false, ...opcoes } = {}) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, acceptDownloads: true,
     permissions: ['clipboard-read', 'clipboard-write'], ...opcoes });
   if (!modoLeve) await ctx.addInitScript(() => { try { localStorage.setItem('mat9_modo_leve', 'completo'); localStorage.setItem('teste_mat9_modo_leve', 'completo'); } catch { /* sem armazenamento */ } });
   const page = await ctx.newPage();
+  // A curiosidade do dia abre por cima da Início: nos outros testes ela é fechada quando atrapalha um toque.
+  if (!curiosidade) await page.addLocatorHandler(page.locator('dialog.curiosa[open]'), (j) => j.locator('.curiosa__x').click());
   const erros = [];
   page.on('pageerror', (e) => erros.push(e.message));
   page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });

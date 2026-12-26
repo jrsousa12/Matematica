@@ -78,6 +78,15 @@ export function gravarStoriesVistos(vistos) {
   try { localStorage.setItem(CHAVE_STORIES, JSON.stringify(vistos)); } catch { /* vale só nesta visita */ }
 }
 
+// Curiosidade do dia: o dia em que o aluno fechou o aviso do astronauta. Não entra no backup.
+const CHAVE_CURIOSIDADE = chaveDoAluno('mat9_curiosidade_vista');
+export function curiosidadeVista(dia) {
+  try { return localStorage.getItem(CHAVE_CURIOSIDADE) === dia; } catch { return false; }
+}
+export function marcarCuriosidadeVista(dia) {
+  try { localStorage.setItem(CHAVE_CURIOSIDADE, dia); } catch { /* vale só nesta visita */ }
+}
+
 // Passagem (P1e): no principal, quem tinha escolhido Caderno ou Arquipélago vê uma vez "o app ganhou um visual novo".
 const CHAVE_AVISO_PASSAGEM = chaveDoAluno('mat9_aviso_passagem');
 

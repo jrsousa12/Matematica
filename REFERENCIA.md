@@ -36,6 +36,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 ## Decisões tomadas (não estão explícitas na especificação)
 
+- **Curiosidade do dia (26/12/2026, app 2.45.0):** janela (`<dialog>`) na Início com o astronauta; marca o dia só quando o aluno fecha (`mat9_curiosidade_vista`, por aluno); não abre por cima de baú, story ou folha. Nos testes de tela, `novaPessoa` fecha a janela quando ela atrapalha um toque (`curiosidade: true` desliga isso).
+
 - **Modo de teste (26/12/2026, app 2.43.0):** o aluno começando usa banco `..._teste_comum` e chaves `teste_comum_` (`js/util/ambiente.js`: `MODO_COMUM`, `TUDO_LIBERADO`; a escolha fica em `teste_mat9_modo_comum`). O que vale só com tudo liberado usa `TUDO_LIBERADO`, não `EM_TESTE`.
 - **App de teste com tudo liberado (26/12/2026, app 2.42.0):** pedido do professor, para ver todas as telas. `js/db/tudo-liberado.js` preenche o banco de teste na primeira tela de cada aluno (marca na config `tudo_liberado`; o que for feito depois fica). Cartas: 2.000 acertos de sobra em `contarAcertos`. No teste o chefão com troféu pode ser enfrentado de novo e o troféu comemora outra vez. Recompensa nova no app: incluir no módulo e subir `VERSAO_LIBERACAO`. O desafio do bimestre continua pedindo o código D-.
 - **Brasão e curva de XP (25/12/2026, app 2.41.0):** decisão do professor: 15 níveis (Poeira a Universo), um desenho por nível; formato, cor e símbolo à escolha do aluno, **abertos por nível** (não se compram); curva 0, 150, 400, 750, 1.200, 1.800, 2.600, 3.600, 4.800, 6.200, 7.900, 9.900, 12.300, 15.200 e 18.700 XP. A escolha fica no aparelho (`mat9_brasao`, por aluno) e não vai na exportação. Os temas da Loja seguem abrindo nos níveis 3 e 5 (agora 400 e 1.200 XP). No Arquipélago (só teste) os 15 nomes são náuticos, ainda não revisados. Regras em `js/motor/brasao.js`, desenho em `js/ui/brasao-desenho.js`.
@@ -274,6 +276,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **26/12, app 2.45.0 (`teste`):** curiosidade do dia contada pelo astronauta (`js/ui/curiosidade.js`, `css/curiosidade.css`; ideia 11, opção B), fora dos stories; Brasão V3 enviado pelo professor (`js/ui/brasao-{desenho,pecas,simbolos,camadas}.js`).
 - **26/12, app 2.44.0 (`teste`):** "Jogos e laboratórios" em duas abas (ideia 10, opção A da prévia https://claude.ai/artifact/CZxJHxFaY7fzy3nrnNtyu2); cartões só com desenho e nome; laboratório tocado sobe até o alto.
 - **26/12, app 2.43.0 (`teste`):** botão "Modo de teste" (tudo liberado ou aluno começando).
 - **26/12, app 2.42.0 (`teste`):** app de teste com tudo liberado (`js/db/tudo-liberado.js`).

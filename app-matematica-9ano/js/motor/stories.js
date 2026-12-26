@@ -5,7 +5,7 @@ import { numeroDoDia } from '../util/datas.js';
 import { mostrarContagem, faseDaProva, textoFaltam } from './prova.js';
 
 // Ordem de base dos stories (fora o "instalar", que é sempre o primeiro). A cada dia a fila gira um passo.
-export const ORDEM_BASE = ['exportar', 'tarefa', 'chefao', 'desafioBim', 'diagnostica', 'desafio', 'mini', 'semana', 'curiosidade', 'prova', 'passagem', 'visual'];
+export const ORDEM_BASE = ['exportar', 'tarefa', 'chefao', 'desafioBim', 'diagnostica', 'desafio', 'mini', 'semana', 'prova', 'passagem', 'visual'];
 
 const bim = (n) => `${n}º bimestre`;
 const story = (id, rotulo, nome, icone, cor, slides, cta = null, acao = false) => ({ id, rotulo, nome, icone, cor, slides, cta, acao });
@@ -65,9 +65,6 @@ const CONSTRUTORES = {
       { titulo: 'Últimos 7 dias', dados: [[String(s.dias), s.dias === 1 ? 'dia de estudo' : 'dias de estudo'], [String(s.questoes), 'questões'], [`${s.pct}%`, 'de acerto']] }])];
   },
 
-  curiosidade: (r, c) => !c.curiosidade ? [] : [story('curiosidade', 'Curiosidade', 'Curiosidade do dia', 'lampada', 'roxo',
-    [{ titulo: 'Você sabia?', texto: c.curiosidade }])],
-
   prova: (r) => {
     if (!mostrarContagem(r.prova)) return [];
     const perto = faseDaProva(r.prova.faltam) !== 'contagem';
@@ -92,7 +89,7 @@ const INSTALAR_IOS = story('instalar', 'Instalar', 'Instale o app', 'celular', '
   { titulo: 'Fica na tela do celular', texto: 'Abre mais rápido e funciona sem internet.' },
   { titulo: 'Como instalar', texto: 'No Safari, toque em Compartilhar (o quadrado com a seta para cima) e depois em Adicionar à Tela de Início.' }]);
 
-// r = resumoHome(); ctx = { dia: 'AAAA-MM-DD', desafios (desafiosAbertos()), instalar, ios, passagem, novosVisuais, curiosidade (texto ou null), miniLivre, vistos: { id: dia } }.
+// r = resumoHome(); ctx = { dia: 'AAAA-MM-DD', desafios (desafiosAbertos()), instalar, ios, passagem, novosVisuais, miniLivre, vistos: { id: dia } }.
 // Ordem: "instalar" sempre primeiro; os demais giram a cada dia (um deles abre a fila); os já vistos hoje vão para o fim.
 export function montarStories(r, ctx = {}) {
   const vistos = ctx.vistos || {};

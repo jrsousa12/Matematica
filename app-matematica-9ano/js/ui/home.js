@@ -15,7 +15,7 @@ import { executarAcao } from './home-acoes.js';
 import { situacaoFerias } from '../motor/sessao-ferias.js';
 import { htmlFerias } from './ferias.js';
 import { instalarEmAberto, emIphone, dispensarInstalar } from './aparelho.js';
-import { textoCuriosidade } from './curiosidade.js';
+import { mostrarCuriosidade } from './curiosidade.js';
 import { carregarPose, htmlMascote } from './mascote.js';
 import { htmlFala, ligarMascote } from './home-mascote.js';
 import { carregarFalas } from '../util/extras.js';
@@ -84,7 +84,7 @@ export async function render(container, params, { navegar }) {
   const dia = hoje();
   const ctx = {
     dia, miniLivre, desafios, vistos: lerStoriesVistos(dia), instalar: instalarEmAberto(), ios: emIphone(),
-    novosVisuais: mostrarAvisoVisuais(), passagem: mostrarAvisoPassagem(), curiosidade: await textoCuriosidade(r)
+    novosVisuais: mostrarAvisoVisuais(), passagem: mostrarAvisoPassagem()
   };
   if (container.isConnected === false) return; // outra tela já abriu por cima
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
@@ -101,6 +101,8 @@ export async function render(container, params, { navegar }) {
 
   // Os toques são ligados antes de qualquer espera: com o conteúdo grande, buscar as missões leva uns instantes
   // e um toque nesse intervalo se perdia (o botão já aparecia, mas ainda não respondia).
+  let tocou = false;
+  raiz.addEventListener('click', () => { tocou = true; }, { once: true, capture: true });
   ligarTrilha(raiz, trilha, balao);
   ligarMascote(raiz);
   raiz.addEventListener('click', async (e) => {
@@ -111,5 +113,6 @@ export async function render(container, params, { navegar }) {
   });
   montarMissoes(raiz, await obterMissoesHoje().catch(() => null)); // P5d
   container.querySelector('.no--agora')?.scrollIntoView({ block: 'center' });
-  mostrarBausPendentes(); // P5d: baú que ficou para abrir (ex.: app fechado no meio)
+  await mostrarBausPendentes(); // P5d: baú que ficou para abrir (ex.: app fechado no meio)
+  await mostrarCuriosidade(raiz, r, () => tocou).catch(() => {}); // o astronauta nunca pode atrapalhar a Início
 }
