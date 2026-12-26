@@ -1,7 +1,8 @@
 # Plano: Firebase (26/12/2026)
 
-Situação: **aguardando a validação do professor. Nada programado.** Decisão de usar o Firebase: 25/12/2026.
-Ao ser aprovado, substitui a regra "sem servidor" da especificação e do planejamento 2027.
+Situação: **aprovado em 26/12/2026, com tudo A.** N0 em andamento: rascunho do termo (`materiais/firebase/termo-nuvem.pdf`) e passo a passo
+(`materiais/firebase/criar-projetos.md`) prontos; faltam a aprovação da escola e os 2 projetos. Nada programado.
+Substitui a regra "sem servidor" da especificação e do planejamento 2027.
 
 ## 1. O que muda para cada um
 
