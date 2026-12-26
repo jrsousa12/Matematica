@@ -1,0 +1,38 @@
+/* Só da prévia: barra de situações e perguntas. Não vai para o painel. */
+:root { color-scheme: light; }
+body { background: #fff; overflow-x: clip; }
+.previa { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px max(16px, 2vw); background: #1d3d94; color: #fff; }
+.previa div { display: flex; flex-wrap: wrap; gap: 8px; }
+.previa button { min-height: 44px; padding: 8px 14px; border: 1px solid #a9bcf2; border-radius: 8px; background: transparent; color: #fff; font: inherit; cursor: pointer; }
+.previa button[aria-pressed="true"] { background: #fff; color: #1d3d94; font-weight: 700; }
+.previa button:focus-visible { outline: 3px solid #ffd23f; outline-offset: 2px; }
+.tela { background: var(--cor-fundo); min-height: 640px; padding-bottom: 24px; }
+.tela .topo { position: static; }
+.abas span { padding: 8px 12px; font-size: var(--texto-sm); font-weight: 600; color: var(--cor-texto-suave); white-space: nowrap; }
+.decidir { background: #e3e9fb; padding: clamp(28px, 4vw, 56px) max(16px, 2vw); }
+.decidir > div { max-width: 1152px; margin: auto; }
+.decidir h2 { margin: 0; font-size: clamp(26px, 3.4vw, 34px); line-height: 1.1; }
+.decidir dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 24px 48px; margin: 24px 0; }
+.decidir dt { font-size: 1.15rem; font-weight: 700; }
+.decidir dd { margin: 4px 0 0; }
+.decidir p { margin: 0; font-size: 15px; color: #37435f; }
+/* Peças novas, que irão para o painel depois da aprovação. */
+.escolha { display: grid; gap: var(--esp-2); margin: var(--esp-4) 0; padding: 0; border: 0; }
+.escolha legend { padding: 0; margin-bottom: var(--esp-2); font-weight: 700; }
+.escolha label { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 2px var(--esp-3); padding: var(--esp-3); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); cursor: pointer; }
+.escolha label:has(:checked) { border-color: var(--cor-primaria); background: var(--cor-primaria-suave); }
+.escolha input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--cor-primaria); }
+.escolha span { grid-column: 2; font-size: var(--texto-sm); }
+.zona { margin-top: var(--esp-5); padding-top: var(--esp-4); border-top: 1px solid var(--cor-borda); }
+.zona h3 { margin-top: 0; }
+.confirma { background: var(--cor-vermelho); border-color: var(--cor-vermelho); color: #fff; }
+.confirma:hover:not(:disabled) { background: #8f1d17; }
+.digitar { display: grid; gap: var(--esp-2); max-width: 20rem; font-weight: 600; }
+.digitar input { padding: 10px var(--esp-3); font: inherit; border: 1px solid var(--cor-cinza); border-radius: var(--raio-sm); }
+progress { display: block; width: 100%; height: 14px; accent-color: var(--cor-primaria); }
+main .cartao + .cartao { margin-top: var(--esp-4); }
+.tela .cartao p { max-width: 75ch; }
+.modal { color-scheme: light; }
+.modal ul { padding-left: var(--esp-5); }
+.aviso-verde { background: var(--cor-verde-suave); border-color: var(--cor-verde); }
+.tela .turma td:last-child { text-align: left; }
