@@ -26,7 +26,8 @@ export async function render(container, params) {
       </div>`;
     montarLab(ativo, container.querySelector('#lab-palco'));
     container.querySelectorAll('[data-lab]').forEach((b) => {
-      b.addEventListener('click', () => { ativo = b.dataset.lab; desenhar(); });
+      // O laboratório aberto fica no alto da tela: sem subir, o toque num cartão de baixo parece não fazer nada
+      b.addEventListener('click', () => { ativo = b.dataset.lab; desenhar(); window.scrollTo(0, 0); });
     });
   };
   desenhar();

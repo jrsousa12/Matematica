@@ -19,15 +19,22 @@ ok(await page.locator('[data-jogo]').count() === 6, 'os 6 jogos da fila aparecem
 ok(await page.locator('.selo-breve').count() === 0, 'Decida rápido, Jogo da memória, Mito ou verdade, Classifique e Qual é? e Ordenar na reta prontos; nenhum "Em breve"');
 ok(await page.locator('a[data-jogo=decida]').count() === 1, 'Decida rápido abre pelo cartão');
 ok(/Hoje ainda valem 3 partidas/.test(await page.textContent('[data-aviso-moedas]')), 'aviso das 3 partidas pagas do dia');
-const labs = await page.locator('a[data-lab]').count();
-ok(labs >= 10, `laboratórios dentro da tela (${labs})`);
+ok(await page.locator('a[data-lab]').count() === 0, 'a aba Jogos não mostra os laboratórios');
 
-// Laboratório abre e volta para os jogos; Voltar da tela dos jogos volta à Início
+// Aba Laboratórios: os 12, o Voltar do laboratório cai nela e o Voltar dela vai ao Praticar
+await page.click('[data-aba=labs]');
+ok(await page.locator('a[data-lab]').count() === 12 && await page.locator('[data-jogo]').count() === 0, 'a aba Laboratórios mostra os 12');
+ok(await page.locator('[data-aba=labs][aria-selected=true]').count() === 1, 'a aba aberta fica marcada');
 await page.locator('a[data-lab]').first().click();
 await page.waitForSelector('#lab-palco');
-await page.click('a[href="#/jogos"]');
-await page.waitForSelector('#t-jogos');
-ok(true, 'laboratório volta para "Jogos e laboratórios"');
+await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+await page.click('button[data-lab=barras]');
+ok(await page.evaluate(() => window.scrollY) === 0, 'tocar num cartão de baixo sobe até o laboratório aberto');
+await page.click('#topo-voltar');
+await page.waitForSelector('[data-aba=labs][aria-selected=true]');
+ok(await page.getAttribute('#topo-voltar', 'href') === '#/praticar', 'da aba Laboratórios, Voltar vai ao Praticar');
+await page.click('[data-aba=jogos]');
+ok(page.url().endsWith('#/jogos') && await page.locator('a[data-jogo]').count() === 6, 'volta para a aba Jogos');
 
 // A aba Praticar leva à mesma tela (repaginação P2a)
 await page.evaluate(() => { location.hash = '#/praticar'; });

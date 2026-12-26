@@ -33,7 +33,7 @@ await Promise.all(['light', 'dark'].map(async (esquema) => {
   const P = await novaPessoa(browser, '2027-03-01', { url: T.url, viewport: { width: 360, height: 740 }, colorScheme: esquema });
   const { page } = P;
   await P.abrir(); await P.cadastrar('Aluno Miniatura');
-  for (const [rota, total] of [['#/jogos', 18], ['#/labs', 12]]) {
+  for (const [rota, total] of [['#/jogos', 6], ['#/jogos/labs', 12], ['#/labs', 12]]) {
     await P.abrir(rota);
     await page.waitForSelector('.lab-card .mini');
     ok(await page.locator('.lab-card .mini').count() === total, `${esquema} ${rota}: ${total} miniaturas`);
@@ -45,7 +45,7 @@ await Promise.all(['light', 'dark'].map(async (esquema) => {
         const colunas = await page.evaluate(() => getComputedStyle(document.querySelector('.labs-grade')).gridTemplateColumns.split(' ').length);
         ok(largura < 600 ? colunas === 2 : colunas > 2, `${esquema} ${rota} ${visual} ${largura}px: ${colunas} cartões por linha`);
         ok(ruins.length === 0, `${esquema} ${rota} ${visual} ${largura}px: nada cortado ${ruins.join('; ')}`);
-        if (FOTOS && largura !== 320) await page.screenshot({ path: `${PASTA}${rota.slice(2)}-${visual}-${largura}-${esquema}.png`, fullPage: true });
+        if (FOTOS && largura !== 320) await page.screenshot({ path: `${PASTA}${rota.slice(2).replace('/', '-')}-${visual}-${largura}-${esquema}.png`, fullPage: true });
       }
     }
     await page.evaluate(() => { document.documentElement.dataset.letra = 'maior'; document.documentElement.dataset.espacamento = 'amplo'; });

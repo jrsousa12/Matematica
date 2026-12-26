@@ -3,7 +3,7 @@
 import { ICONES } from './icones.js';
 
 const DESTINOS = {
-  caderno: 'praticar', flashcards: 'praticar', jogos: 'praticar', labs: 'jogos',
+  caderno: 'praticar', flashcards: 'praticar', jogos: 'praticar', labs: 'jogos/labs',
   glossario: 'estudar', colinhas: 'estudar', tabelas: 'estudar', extras: 'estudar',
   album: 'perfil', loja: 'perfil', habilidade: 'mapa', vespera: 'home', cartas: 'perfil', ranking: 'perfil', configuracoes: 'perfil', sobre: 'perfil', visual: 'configuracoes'
 };
@@ -11,7 +11,7 @@ const DESTINOS = {
 export function destinoDoVoltar(nome, params = []) {
   // Praticar e Estudar só têm volta nas telas de dentro (#/praticar/relampago, #/estudar/licoes)
   if (nome === 'praticar' || nome === 'estudar') return params.length ? nome : '';
-  if (nome === 'jogos' && params.length) return 'jogos';
+  if (nome === 'jogos' && params.length && params[0] !== 'labs') return 'jogos';
   return DESTINOS[nome] || '';
 }
 

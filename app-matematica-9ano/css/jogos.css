@@ -2,6 +2,31 @@
 
 a.lab-card { text-decoration: none; }
 
+.jogos-abas {
+  display: flex;
+  gap: 6px;
+  padding: 5px;
+  border-radius: var(--raio-peca);
+  background: var(--barra-fundo);
+}
+
+.jogos-abas button {
+  flex: 1;
+  min-width: 0;
+  min-height: 46px;
+  padding: var(--esp-2);
+  border: 0;
+  border-radius: var(--raio-sm);
+  font: inherit;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  color: var(--barra-texto);
+  background: transparent;
+  cursor: pointer;
+}
+
+.jogos-abas button[aria-selected="true"] { background: var(--barra-ativa); color: var(--cor-sobre-primaria); }
+
 .lab-card--breve {
   cursor: default;
   border-style: dashed;

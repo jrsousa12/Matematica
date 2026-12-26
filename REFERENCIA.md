@@ -274,7 +274,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
-- **26/12 (`teste`):** prévia da organização dos jogos (ideia 10), 3 opções; aguardando a escolha.
+- **26/12, app 2.44.0 (`teste`):** "Jogos e laboratórios" em duas abas (ideia 10, opção A da prévia https://claude.ai/artifact/CZxJHxFaY7fzy3nrnNtyu2); cartões só com desenho e nome; laboratório tocado sobe até o alto.
 - **26/12, app 2.43.0 (`teste`):** botão "Modo de teste" (tudo liberado ou aluno começando).
 - **26/12, app 2.42.0 (`teste`):** app de teste com tudo liberado (`js/db/tudo-liberado.js`).
 - **25/12, app 2.41.0 (`teste`):** brasão novo com 15 níveis, peças escolhidas pelo aluno e curva de XP até 18.700 (prévia aprovada: https://claude.ai/artifact/7hhdnqV1RyCtVphHvdB14E).

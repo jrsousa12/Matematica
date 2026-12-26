@@ -1,6 +1,7 @@
 // Tela "Jogos e laboratórios" (Etapa 8, F8.0): jogos rápidos em cima e os Laboratórios (Etapa 9) embaixo.
 // Aberta por cartão na Início e pelo Perfil; a barra de baixo continua com 4 botões.
-// Rota #/jogos lista; #/jogos/<id> abre um jogo pronto (cada jogo exporta abrir(container)).
+// Duas abas (ideia 10, 26/12/2026): Jogos e Laboratórios, cartões só com o desenho e o nome.
+// Rota #/jogos lista os jogos; #/jogos/labs, os laboratórios; #/jogos/<id> abre um jogo pronto (cada jogo exporta abrir(container)).
 
 import { LABS } from './labs-jogos.js';
 import { obterJogos } from '../db/jogos-repo.js';
@@ -23,7 +24,7 @@ export const JOGOS = [
 function cartaoJogo(j, recorde) {
   const pronto = Boolean(j.carregar);
   const rec = recorde ? `<span class="pequeno suave">Recorde: ${recorde.pontos}</span>` : '';
-  const corpo = `${miniatura(j.id)}<span class="lab-card__texto"><strong>${esc(j.titulo)}</strong><span class="pequeno">${esc(j.desc)}</span>${pronto ? rec : '<span class="selo-breve pequeno">Em breve</span>'}</span>`;
+  const corpo = `${miniatura(j.id)}<span class="lab-card__texto"><strong>${esc(j.titulo)}</strong>${pronto ? rec : '<span class="selo-breve pequeno">Em breve</span>'}</span>`;
   return pronto
     ? `<a class="lab-card" href="#/jogos/${j.id}" data-jogo="${j.id}">${corpo}</a>`
     : `<div class="lab-card lab-card--breve" data-jogo="${j.id}" aria-disabled="true">${corpo}</div>`;
@@ -39,21 +40,30 @@ export async function render(container, params) {
   const cfg = await obterJogos();
   const restam = partidasPagasRestantes(cfg, hoje());
   const aviso = restam
-    ? `Cada partida terminada vale ${MOEDAS_POR_PARTIDA} moedas, até ${PARTIDAS_PAGAS_POR_DIA} por dia. Hoje ainda ${restam === 1 ? 'vale 1 partida' : `valem ${restam} partidas`}.`
+    ? `${MOEDAS_POR_PARTIDA} moedas por partida, até ${PARTIDAS_PAGAS_POR_DIA} por dia. Hoje ainda ${restam === 1 ? 'vale 1 partida' : `valem ${restam} partidas`}.`
     : 'Você já ganhou as moedas dos jogos hoje. Pode continuar jogando pelo recorde.';
+  const paineis = {
+    jogos: () => `<p class="pequeno suave jogo-aviso" data-aviso-moedas>${ICONES.moeda} ${aviso}</p>
+      <div class="labs-grade">${JOGOS.map((j) => cartaoJogo(j, cfg.recordes[j.id])).join('')}</div>`,
+    labs: () => `<div class="labs-grade">${LABS.map((l) => `<a class="lab-card" href="#/labs/${l.id}" data-lab="${l.id}">${miniatura(l.id)}
+      <span class="lab-card__texto"><strong>${esc(l.titulo)}</strong></span></a>`).join('')}</div>`
+  };
+  const abas = [['jogos', `Jogos (${JOGOS.length})`], ['labs', `Laboratórios (${LABS.length})`]];
   container.innerHTML = `<div class="pilha">
     <h1 class="sr">Jogos e laboratórios</h1>
-    <section class="card pilha-sm" aria-labelledby="t-jogos">
-      <h2 id="t-jogos">Jogos rápidos</h2>
-      <p class="pequeno suave jogo-aviso" data-aviso-moedas>${ICONES.moeda} ${aviso} Jogos não valem XP nem mudam o seu domínio.</p>
-      <div class="labs-grade">${JOGOS.map((j) => cartaoJogo(j, cfg.recordes[j.id])).join('')}</div>
-    </section>
-    <section class="card pilha-sm" aria-labelledby="t-labs">
-      <h2 id="t-labs">Laboratórios interativos</h2>
-      <p class="pequeno suave">Mexa nos números e veja a Matemática mudar na hora.</p>
-      <div class="labs-grade">${LABS.map((l) => `<a class="lab-card" href="#/labs/${l.id}" data-lab="${l.id}">${miniatura(l.id)}
-        <span class="lab-card__texto"><strong>${esc(l.titulo)}</strong>
-        <span class="pequeno suave">${esc(l.sub)}</span></span></a>`).join('')}</div>
-    </section>
+    <div class="jogos-abas" role="tablist">${abas.map(([id, nome]) => `<button type="button" role="tab" id="t-${id}" aria-controls="painel-jogos" data-aba="${id}">${nome}</button>`).join('')}</div>
+    <section class="card pilha-sm" id="painel-jogos" role="tabpanel"></section>
   </div>`;
+  const painel = container.querySelector('#painel-jogos');
+  const mostrar = (aba) => {
+    painel.innerHTML = paineis[aba]();
+    painel.setAttribute('aria-labelledby', `t-${aba}`);
+    container.querySelectorAll('[data-aba]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.aba === aba)));
+  };
+  container.querySelectorAll('[data-aba]').forEach((b) => b.addEventListener('click', () => {
+    // A aba fica no endereço (sem entrar no histórico) para o Voltar de um laboratório cair nela
+    history.replaceState(null, '', b.dataset.aba === 'labs' ? '#/jogos/labs' : '#/jogos');
+    mostrar(b.dataset.aba);
+  }));
+  mostrar(params[0] === 'labs' ? 'labs' : 'jogos');
 }

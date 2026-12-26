@@ -21,6 +21,8 @@ test('a seta de voltar só aparece nas telas de dentro', () => {
   assert.equal(destinoDoVoltar('praticar'), '');
   assert.equal(destinoDoVoltar('praticar', ['relampago']), 'praticar');
   assert.equal(destinoDoVoltar('jogos', ['memoria']), 'jogos');
+  assert.equal(destinoDoVoltar('jogos', ['labs']), 'praticar');
+  assert.equal(destinoDoVoltar('labs', ['pizza']), 'jogos/labs');
   assert.equal(destinoDoVoltar('home'), '');
   assert.deepEqual(['loja', 'habilidade', 'vespera'].map((t) => destinoDoVoltar(t)), ['perfil', 'mapa', 'home']);
   const el = { hidden: true, innerHTML: '', setAttribute(n, v) { this[n] = v; } };

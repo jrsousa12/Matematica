@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (25/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.43.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) a 2.34.0 (troféu em 3D, 25/12) a 2.35.0 (estrelas do Mapa, 25/12) a 2.36.0 (confete novo, 25/12) e as seguintes até a 2.40.0 (Resultado com rolagem, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
+| App do aluno | **`teste` em 2.44.0 (painel 1.18.1); `main` em 2.26.5 (painel 1.18.0).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) a 2.34.0 (troféu em 3D, 25/12) a 2.35.0 (estrelas do Mapa, 25/12) a 2.36.0 (confete novo, 25/12) e as seguintes até a 2.40.0 (Resultado com rolagem, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `c74fba5`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
@@ -20,6 +20,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Funcionalidades dos outros projetos | Etapas **1, 2, 3, 4, 5, 7, 8, 9 e 11 concluídas**. Parciais: 6 (app pronto; faltam questões dos tipos novos, 21 de 3.240), 10 (faltam F10.2 e F10.4, Opus), 12 (falta F12.1, Opus; F12.5, relatório cifrado, ❌ excluído pelo professor em 25/12). Etapa 13 é ideia futura, menos a F13.2 (Firebase), decidida em 25/12. Guardados: F4.3, F7.4, F7.9. |
 | Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco, lições e revisão feitos**; falta o material da primeira avaliação. Fevereiro: diagnóstica e calendário. |
 | Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Nenhuma habilidade está abaixo de 50: pedido novo só se o professor quiser. |
+
+**Feito (app 2.44.0, 26/12/2026, no `teste`):** tela "Jogos e laboratórios" em duas abas; tocar num laboratório sobe até ele, e o Voltar dele cai na aba Laboratórios. Testes das partes mexidas passando; a bateria completa não rodou.
 
 **Feito (app 2.43.0, 26/12/2026, no `teste`):** botão "Modo de teste" em Configurações (prévia aprovada: https://claude.ai/artifact/8wtA426kXi62gQX5zKeoM9): **Tudo liberado** ou **Aluno começando**, cada um com os seus dados; no segundo, a faixa vermelha tem o botão de volta. **Falta o professor testar no celular.** Testes das partes mexidas passando; a bateria completa não rodou.
 
@@ -79,7 +81,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 7 | Confete mais lento e fluido | ✅ app 2.36.0 (`teste`): dois canhões e depois chuva, 130 peças com sinais de Matemática, cores vivas (prévia: https://claude.ai/artifact/Ckuj26KeZ2xpJHq8dAAUtF) |
 | 8 | Animação de atualização enquanto o app carrega | ✅ app 2.39.0 (`teste`): opção C, sinais em órbita, aprovada com as frases (prévia: https://claude.ai/artifact/RALQgYEYFUUGFRCFiRXhcb) |
 | 9 | Resultado com rolagem automática, valores aparecendo junto e vibração em cada parte | ✅ app 2.40.0 (`teste`): ritmo calmo e termina nos botões (escolhas A e A); só o celular vibra, a tela não treme (prévia: https://claude.ai/artifact/XHyMECJco3jHz25iodZeG3) |
-| 10 | Apresentação dos jogos (as miniaturas já entraram na 2.29.0; falta a organização da tela) | Prévia enviada em 26/12, **aguardando a escolha** entre A (duas abas), B (jogo do dia) e C (por assunto): https://claude.ai/artifact/CZxJHxFaY7fzy3nrnNtyu2 |
+| 10 | Apresentação dos jogos (as miniaturas já entraram na 2.29.0; falta a organização da tela) | ✅ app 2.44.0 (`teste`): opção A, duas abas (Jogos e Laboratórios), cartões só com desenho e nome (prévia: https://claude.ai/artifact/CZxJHxFaY7fzy3nrnNtyu2) |
 | 11 | Curiosidade do dia como notificação flutuante dentro do app (hoje é um story) | A fazer |
 | 12 | Equipes: montadas pelo professor no painel, ou pelos alunos com convite pelo app ou WhatsApp | A fazer por último; depende do Firebase (plano do Opus antes) |
 
@@ -87,6 +89,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. Nada programado ainda: antes, plano validado (região, login dos alunos, LGPD e termo, regras de acesso, modo avião). Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+0000000. **Duas abas nos jogos (app 2.44.0, no `teste`):** olhar no celular e dizer se passa ao principal.
 000000. **Tela de abertura (app 2.39.0, no `teste`):** fechar e abrir o app no celular e dizer se os sinais giram sem travar e se ela passa ao principal.
 00000. **Selos V2.4 (app 2.38.0, no `teste`):** abrir a coleção no Perfil, tocar num Cristal e num Lendário, e dizer se o movimento está fluido e se passa ao principal.
 0000. **Confete novo (app 2.36.0, no `teste`):** olhar no celular (baú, novo nível ou recorde) e dizer se o movimento está fluido.

@@ -83,7 +83,7 @@ ok(diario?.length === 1 && (await P.ler('config', 'atividades_casa'))?.value?.a1
 // Laboratórios: os 12 abrem pela tela de Jogos e cada um responde ao toque.
 const palco = () => texto('#lab-palco');
 const deslizar = (sel, v) => page.$eval(sel, (el, x) => { el.value = x; el.dispatchEvent(new Event('input')); }, String(v));
-await P.abrir('#/jogos');
+await P.abrir('#/jogos/labs');
 await page.click('a[href="#/labs/porcentagem"]');
 await page.waitForSelector('#lab-palco [data-tp]');
 ok(/Resultado: R\$ 80,00/.test(await palco()), 'lab porcentagem: 20% de desconto em R$ 100 dá R$ 80,00');
