@@ -21,6 +21,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | Planejamento 2027 | Fases 0 a 6 **feitas**. **Fase 8 (QA no celular e em modo avião): feita pelo professor em 21/12.** **Fase 7 (conteúdo do 1º bimestre): banco, lições e revisão feitos**; falta o material da primeira avaliação. Fevereiro: diagnóstica e calendário. |
 | Pedidos ao Gemini | Pedidos e `materiais/para-gemini/LEIA.md` em dia (ver a seção 10 do LEIA). Nenhuma habilidade está abaixo de 50: pedido novo só se o professor quiser. |
 
+**Esperando o professor (26/12/2026): prévia da N4**, trocar de celular e usar dois: https://claude.ai/artifact/XdqRKeBErUW7E3Nbhp4CNa. Regras de junção em `materiais/plano-firebase.md`, seção 5.1. Nada programado; só depois do "aprovado".
+
 **Feito (painel 1.19.0, 26/12/2026, no `teste`): Firebase N3, aba Turma.** Entrar com o Google, lista da chamada, termo, códigos para imprimir ou mandar, receber sozinho, desligar celular e "Respostas para conferir" (prévia aprovada: https://claude.ai/artifact/FdJ49wj5EoQvWLnFMQEixz). **Hoje só a lista e o termo funcionam**: o resto espera os projetos do Firebase (fevereiro). O login real do Google só pode ser testado com o projeto criado. **Mudou já para todos:** o painel refaz a correção também dos arquivos importados. A bateria completa não rodou. **Próxima parte: N4** (troca de celular e dois aparelhos).
 
 **Feito (app 2.47.0, 26/12/2026, no `teste`): Firebase N2.** "Ligar ao professor" no Perfil (prévia aprovada: https://claude.ai/artifact/7nJnF33SvfgtKAaj2NTCzD) e envio sozinho ao terminar uma missão, ao abrir e quando a internet volta. **Não aparece para ninguém** enquanto `js/nuvem/config.js` estiver sem projeto. O termo ganhou "a turma e o número da chamada". A bateria completa não rodou.
@@ -99,6 +101,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **LISTA DO PROFESSOR (o que depende só dele):**
 000000000. **FEVEREIRO DE 2027, Firebase (N0):** (a) levar o termo novo à escola ou Secretaria (`materiais/firebase/termo-nuvem.pdf`); (b) criar os 2 projetos (`materiais/firebase/criar-projetos.md`) e mandar os dois blocos `firebaseConfig` e os dois IDs do cliente da Web (passos 14 a 18 do guia). Até lá a turma usa o arquivo exportado, e o termo atual do painel continua valendo.
 000000000b. **Antes da primeira nota de participação:** preparar as atividades no papel para quem não autorizar o app (decidido em 26/12: mesmo valor).
+000000000d. **Aprovar a prévia da N4 (trocar de celular e usar dois):** https://claude.ai/artifact/XdqRKeBErUW7E3Nbhp4CNa. Decidir: os dois celulares continuam ligados? moedas somadas? textos.
 000000000c. **AINDA NÃO FEITO: teste da aba Turma no computador (painel 1.19.0, no `teste`).** O professor estava sem o computador em 26/12/2026. Abrir https://jrsousa12.github.io/Matematica/teste/painel-professor-9ano/#/turma, colar uma lista com nomes inventados, marcar alguns termos e usar "Mudar a lista"; dizer se ficou bom.
 00000000. **Curiosidade com o astronauta e Brasão V3 (app 2.45.0, no `teste`):** olhar no celular (Início e Perfil) e dizer se passam ao principal.
 0000000. **Duas abas nos jogos (app 2.44.0, no `teste`):** olhar no celular e dizer se passa ao principal.

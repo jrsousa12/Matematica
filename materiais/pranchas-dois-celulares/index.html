@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Trocar de celular e usar dois</title>
+<meta name="claude:search" content="Prévia das telas em que o aluno troca de celular, ou usa dois, num app de matemática. Traz um celular que funciona ao toque, com tema claro e escuro, uma galeria com cada situação e as regras de como o progresso dos dois celulares se junta. Protótipo de telas, mockup.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:"Baloo 2";font-weight:400 800;src:url(../pranchas-codigo/fontes/baloo-2.woff2) format("woff2")}
+@font-face{font-family:Lexend;font-weight:400 700;src:url(../pranchas-codigo/fontes/lexend.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1030);--ink:light-dark(#1a1f36,#eef1ff);--soft:light-dark(#4f587f,#b9c2ee);--line:light-dark(#d5dbef,#343b73);--key:light-dark(#0a6f8f,#5ef0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.hero{background:linear-gradient(165deg,#0b1240,#1b1160 55%,#341470);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px)}.hero p{color:#d5dcff;margin-top:12px}
+.fone{position:relative;border:10px solid #05071f;border-radius:44px;overflow:hidden;background:#0b1240;box-shadow:0 0 0 2px #56609f}
+.fone iframe{display:block;border:0;width:390px;height:760px;transform-origin:0 0}
+fieldset{border:0;padding:0;margin:26px 0 0}legend{padding:0;margin-bottom:8px;font-weight:600}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 16px/1.2 Lexend,system-ui,sans-serif;min-height:44px;padding:8px 16px;border-radius:12px;cursor:pointer}
+.ops button{color:#fff;background:#ffffff14;border:2px solid #7f8cd6}.ops button[aria-pressed=true]{background:#fff;color:#0b1240;border-color:#fff}
+:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+h2{font-size:clamp(26px,3.4vw,36px)}.sec+.sec{margin-top:clamp(40px,5vw,72px)}.sec>p{color:var(--soft);margin-top:8px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:32px 28px;margin-top:24px}
+figure{margin:0;max-width:340px;width:100%;justify-self:center}
+figure .fone{border-width:7px;border-radius:32px;box-shadow:0 0 0 1px var(--line)}
+figure iframe{pointer-events:none}
+figcaption{margin-top:12px}figcaption h3{font-size:21px}figcaption p{color:var(--soft);margin-top:4px}
+figure button{margin-top:8px;padding:8px 0;background:none;border:0;color:var(--key);text-decoration:underline;text-underline-offset:4px}
+.regras{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 40px;margin:16px 0 0}.regras div{padding:16px 0;border-top:1px solid var(--line)}.regras dt{font-weight:600}.regras dd{margin:4px 0 0;color:var(--soft)}
+.dec{background:light-dark(#eef3ff,#171c4d)}.dec dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px;margin:24px 0 0}
+.dec dt{font:800 21px/1.2 "Baloo 2",Lexend,sans-serif}.dec dd{margin:6px 0 0;color:var(--soft)}
+@media(min-width:1000px){.grade{grid-template-columns:repeat(var(--n),minmax(0,1fr))}}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .fone{width:min(100%,400px);margin:auto}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <div>
+    <h1>Trocar de celular sem perder nada</h1>
+    <p>Com um código novo, o progresso volta no celular novo. Quem usa dois celulares vê o mesmo estudo nos dois. O celular desta página funciona: toque nele.</p>
+    <fieldset><legend>Em qual celular o aluno digita o código</legend><div class="ops">
+      <button type="button" id="b-novo" aria-pressed="true">Celular novo</button><button type="button" id="b-usado" aria-pressed="false">Celular que já tem estudo</button></div></fieldset>
+    <fieldset><legend>Internet do celular</legend><div class="ops">
+      <button type="button" id="b-net" aria-pressed="true">Com internet</button><button type="button" id="b-semnet" aria-pressed="false">Sem internet</button></div></fieldset>
+    <fieldset><legend>Tema do app</legend><div class="ops">
+      <button type="button" id="b-claro" aria-pressed="true">Claro</button><button type="button" id="b-escuro" aria-pressed="false">Escuro</button></div></fieldset>
+    <fieldset><legend>Recomeçar</legend><div class="ops"><button type="button" id="b-inicio">Voltar ao começo</button></div></fieldset>
+  </div>
+  <div class="fone" id="grande"><iframe title="Celular de teste" src="tela.html#comeco"></iframe></div>
+</div></header>
+<main class="band"><div class="in" id="galeria"></div></main>
+<section class="band"><div class="in"><h2>Como os dois celulares se juntam</h2><dl class="regras" id="regras"></dl></div></section>
+<section class="band dec"><div class="in"><h2>O que preciso que você decida</h2><dl>
+  <div><dt>Os dois celulares continuam ligados?</dt><dd>Recomendo que sim: o aluno estuda no celular da mãe e no dele, e tudo se junta. Se um celular for perdido ou vendido, você o desliga na aba Turma.</dd></div>
+  <div><dt>Moedas somadas estão bem?</dt><dd>Recomendo que sim. O app separa o que é novo do que já veio do outro celular, então a mesma moeda não conta duas vezes.</dd></div>
+  <div><dt>Os textos estão bons para a turma?</dt><dd>Leia como um aluno leria, principalmente a tela "Este é você?" do celular que já tem estudo. Diga qual frase trocar.</dd></div>
+</dl></div></section>
+<script>
+{
+  const SECOES = [
+    ['Celular novo', 'O aluno pede um código novo e digita na primeira tela do app.', [
+      ['comeco', 'Na primeira tela', 'O código vira o caminho principal. O arquivo exportado continua como opção.'],
+      ['trazendo', 'Trazendo', 'Depois de digitar e confirmar o número da chamada.'],
+      ['nome', 'Nome', 'O nome não vai para a nuvem, então o aluno digita de novo.'],
+      ['voltou', 'De volta', 'O astronauta volta com a aparência padrão; ele se ajusta em Configurações.']]],
+    ['Celular que já tem estudo', 'Acontece quando o aluno começou no celular novo antes de receber o código.', [
+      ['confirmarusado', 'Avisar antes', 'O app mostra o que já existe ali. O código ainda não foi gasto.'],
+      ['juntou', 'Juntou', 'A conta aparece para o aluno confiar no resultado.'],
+      ['naomeu', 'Era de outra pessoa', 'O estudo do irmão não vai para o número errado.']]],
+    ['No dia a dia, com dois celulares', 'Ao abrir o app e ao terminar uma missão, cada celular busca o que o outro fez.', [
+      ['dois', 'Em dia', 'O cartão do Perfil conta o que chegou do outro celular.'],
+      ['guardado', 'Sem internet', 'Os dois podem estudar separados e se juntam depois.'],
+      ['desligado', 'Desligado por você', 'O estudo continua no celular, à espera de um código.'],
+      ['caiu', 'A internet caiu no meio', 'O aluno não precisa pedir outro código.']]]];
+  const REGRAS = [
+    ['Respostas e missões', 'Ficam as dos dois. A mesma missão nunca entra duas vezes.'],
+    ['XP e nível', 'O XP das missões que só um celular tinha entra na soma. O nível é calculado de novo.'],
+    ['Moedas, dicas e protetores', 'Soma o que cada celular ganhou e desconta o que cada um gastou.'],
+    ['Medalhas, selos, cartas e acessórios', 'Ficam todos. Se a mesma medalha está nos dois, vale a melhor.'],
+    ['Dias seguidos', 'Contados de novo com os dias de estudo dos dois. O recorde nunca diminui.'],
+    ['Revisão', 'Para cada questão, vale o celular em que ela foi respondida por último.'],
+    ['Preferências', 'Tamanho da letra, tema e som continuam sendo de cada celular.'],
+    ['Missão pela metade', 'Continua só no celular em que começou, até ser terminada.']];
+  const $ = (s) => document.querySelector(s);
+  $('#galeria').innerHTML = SECOES.map(([t, p, l]) => `<section class="sec"><h2>${t}</h2><p>${p}</p><div class="grade" style="--n:${l.length}">${l.map(([e, n, d]) =>
+    `<figure><div class="fone"><iframe title="${n}" src="tela.html#${e}" tabindex="-1"></iframe></div><figcaption><h3>${n}</h3><p>${d}</p><button type="button" data-abrir="${e}">Abrir no celular de teste</button></figcaption></figure>`).join('')}</div></section>`).join('');
+  $('#regras').innerHTML = REGRAS.map(([t, d]) => `<div><dt>${t}</dt><dd>${d}</dd></div>`).join('');
+  const quadros = [...document.querySelectorAll('.fone iframe')]; const grande = quadros[0];
+  const pedir = (f, o) => f.contentWindow.postMessage({ previa: 'pedir', ...o }, '*');
+  const ajustar = (fone) => { const f = fone.firstElementChild; const e = fone.clientWidth / 390; f.style.transform = `scale(${e})`; fone.style.height = `${760 * e + fone.offsetHeight - fone.clientHeight}px`; };
+  const obs = new ResizeObserver((l) => l.forEach((x) => ajustar(x.target)));
+  document.querySelectorAll('.fone').forEach((f) => { f.style.boxSizing = 'border-box'; ajustar(f); obs.observe(f); });
+  const raiz = document.documentElement;
+  let tema = (raiz.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark' ? 'escuro' : 'claro';
+  let semNet = false; let celular = 'novo';
+  const marcar = () => { [['b-claro', tema === 'claro'], ['b-escuro', tema === 'escuro'], ['b-net', !semNet], ['b-semnet', semNet], ['b-novo', celular === 'novo'], ['b-usado', celular === 'usado']].forEach(([i, v]) => $(`#${i}`).setAttribute('aria-pressed', String(v))); };
+  const usarTema = (t) => { tema = t; marcar(); quadros.forEach((f) => pedir(f, { tema })); };
+  addEventListener('message', (e) => { const f = quadros.find((q) => q.contentWindow === e.source); if (f && e.data?.previa === 'pronta') pedir(f, { tema, ...(f === grande ? { semNet } : {}) }); });
+  $('#b-claro').onclick = () => usarTema('claro'); $('#b-escuro').onclick = () => usarTema('escuro');
+  const net = (v) => { semNet = v; marcar(); pedir(grande, { semNet }); };
+  $('#b-net').onclick = () => net(false); $('#b-semnet').onclick = () => net(true);
+  const comecar = (c) => { celular = c; marcar(); pedir(grande, { celular, estado: c === 'usado' ? 'digitar' : 'comeco' }); };
+  $('#b-novo').onclick = () => comecar('novo'); $('#b-usado').onclick = () => comecar('usado');
+  $('#b-inicio').onclick = () => comecar(celular);
+  $('#galeria').onclick = (e) => { const b = e.target.closest('[data-abrir]'); if (!b) return; pedir(grande, { estado: b.dataset.abrir });
+    $('#grande').scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+  marcar(); quadros.forEach((f) => pedir(f, { tema }));
+}
+</script>
+</body>
+</html>

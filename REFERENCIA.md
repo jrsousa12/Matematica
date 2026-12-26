@@ -280,6 +280,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
 - **26/12, prévia da aba Turma do painel (N3):** entrar com o Google, lista da chamada, termo, códigos, receber e respostas para conferir; a aprovar. Sem código.
+- **26/12, prévia da N4 (sem código):** telas de trocar de celular e usar dois (`materiais/pranchas-dois-celulares/`) e regras de junção (`materiais/plano-firebase.md`, 5.1); espera a aprovação do professor.
 - **26/12, painel 1.19.0 (Firebase N3):** aba Turma, recebimento da nuvem e correção refeita com o gabarito do painel (`e2e-painel-nuvem.mjs`, contra as regras no emulador); desligado até haver projeto. `e2e-painel-questoes` passou de mais de 100 s para 5 s, com a mesma conferência.
 - **26/12, app 2.47.0 (Firebase N2):** tela "Ligar ao professor" e envio automático, testados contra as regras no emulador (`e2e-nuvem.mjs`); desligado até haver projeto.
 - **26/12, prévia da tela do código (N2):** `materiais/pranchas-codigo/`, a aprovar; nada no app.
