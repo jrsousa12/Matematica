@@ -14,7 +14,7 @@ const { ok, estado } = conferidor();
 const browser = await chromium.launch();
 const TELAS = ['#/home', '#/mapa', '#/loja', '#/perfil', '#/configuracoes', '#/visual'];
 const ESPERADO = { ceu: 'Mapa do ano', arquipelago: 'Mapa do ano' };
-const NIVEL = { ceu: 'Poeira', arquipelago: 'Náufrago' };
+const NIVEL = { ceu: 'Universo', arquipelago: 'Lenda' }; // o app de teste vem com tudo liberado: nível 15
 const semRolagem = (page) => page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
 
 for (const esquema of ['light', 'dark']) {
@@ -69,7 +69,7 @@ for (const esquema of ['light', 'dark']) {
     ok(JSON.parse(json).preferencias?.visual === 'arquipelago', 'a exportação leva o visual escolhido');
     const N = await novaPessoa(browser, '2027-02-16', { url: T.url, viewport: { width: 360, height: 740 } });
     await N.abrir(); await N.page.click('#restaurar');
-    await N.page.fill('#texto-progresso', json); await N.page.click('[data-acao=restaurar]'); await N.page.waitForTimeout(800);
+    await N.page.$eval('#texto-progresso', (t, v) => { t.value = v; }, json); await N.page.click('[data-acao=restaurar]'); await N.page.waitForTimeout(800);
     ok(await N.page.evaluate(() => document.documentElement.dataset.visual) === 'arquipelago', 'troca de celular: o celular novo abre com o mesmo visual');
     await N.page.reload(); await N.page.waitForTimeout(600);
     ok(await N.page.evaluate(() => document.documentElement.dataset.visual) === 'arquipelago', 'troca de celular: o visual continua ao reabrir');

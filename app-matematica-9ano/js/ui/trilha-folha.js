@@ -1,14 +1,18 @@
 // Folha que abre ao tocar numa bolinha da trilha (P3e): resumo da habilidade e o botão certo. Fecha com X, fora, Esc ou ao navegar.
 
 import { esc } from './comum.js';
+import { EM_TESTE } from '../util/ambiente.js';
 import { idDoNo, rotuloDoNo, TEXTO_ESTADO } from './trilha.js';
 
+const botaoChefao = (n) => `<button type="button" class="botao" data-acao="chefao" data-bimestre="${n.bimestre}">Enfrentar chefão</button>`;
+
 function corpo(n, balao) {
-  if (n.estado === 'chefao_feito') return '<p>Você conquistou o troféu deste bimestre. Ele aparece no seu Perfil.</p>';
+  // App de teste: os troféus já vêm ganhos, mas o chefão continua podendo ser enfrentado.
+  if (n.estado === 'chefao_feito') return `<p>Você conquistou o troféu deste bimestre. Ele aparece no seu Perfil.</p>${EM_TESTE ? botaoChefao(n) : ''}`;
   if (n.tipo === 'chefao') {
     return n.estado === 'chefao'
       ? `<p>15 questões do bimestre. Acerte 12 (80%) para conquistar o troféu!</p>
-         <button type="button" class="botao" data-acao="chefao" data-bimestre="${n.bimestre}">Enfrentar chefão</button>`
+         ${botaoChefao(n)}`
       : '<p>O chefão ainda não está disponível. Ele aparece quando o bimestre chega ao fim.</p>';
   }
   if (n.estado === 'fechada') return '<p>Esta habilidade ainda está fechada. O professor abre quando chegar a hora.</p>';

@@ -221,6 +221,8 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **Correções e ideias do professor (25/12):** app 2.31.1 (`teste`) com a compra dupla e a Início vazia corrigidas; verdadeiro ou falso e botões Voltar feitos no 2.32.0 (opções A aprovadas, 25/12); bolinha do Simulado no 2.33.0; troféu em 3D no 2.34.0; estrelas do Mapa cintilando e flutuando no 2.35.0; confete novo no 2.36.0; Resultado com rolagem e vibração no 2.40.0; brasão novo (15 níveis, peças e curva de XP até 18.700) no 2.41.0. Fila das 12 ideias: `HANDOFF.md`, "Ideias do professor".
 
+**26/12:** app 2.42.0 (`teste`): o app de teste vem com tudo liberado, a pedido do professor. Falta o professor ver.
+
 
 **25/12:** tela de abertura (ideia 8, opção C) no `teste` (app 2.39.0), aguardando o professor olhar no celular.
 **25/12:** selos de conquista V2.4 no `teste` (app 2.38.0), aguardando o professor olhar no celular.

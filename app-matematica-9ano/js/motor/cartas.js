@@ -1,12 +1,15 @@
 // Cartas colecionáveis de matemáticos e matemáticas (F7.6) + Ranking no aparelho (F7.4).
 
 import { nivelDaCarta } from './acabamentos.js';
+import { EM_TESTE } from '../util/ambiente.js';
 
 // Os textos ficam em js/data/cartas.json (o professor edita). Funções puras: recebem a lista de cartas.
 
 // Acertos que contam para as cartas: toda resposta certa, menos as da avaliação diagnóstica.
-export function contarAcertos(respostas = []) {
-  return respostas.filter((r) => r.correta && r.origem !== 'diagnostica').length;
+// No app de teste entram acertos de sobra (2 vezes a maior meta), para todas as cartas terem os 3 acabamentos.
+export const ACERTOS_DE_TESTE = 2000;
+export function contarAcertos(respostas = [], teste = EM_TESTE) {
+  return respostas.filter((r) => r.correta && r.origem !== 'diagnostica').length + (teste ? ACERTOS_DE_TESTE : 0);
 }
 
 // doBau = ids das cartas que vieram do baú (P5d, config "cartas_bau"): ganhas antes de chegar aos acertos.

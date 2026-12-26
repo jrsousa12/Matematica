@@ -32,6 +32,7 @@ import * as adicionarAluno from './ui/alunos-adicionar.js';
 import * as sairDoCelular from './ui/alunos-sair.js';
 import { htmlCarregando, htmlFalha, prepararEstados } from './ui/estados.js';
 import { obterPerfil, obterProgresso } from './db/progress-repo.js';
+import { liberarTudo } from './db/tudo-liberado.js';
 import { ICONES } from './ui/icones.js';
 import { formatarNumero } from './ui/comum.js';
 import { mostrarVoltar } from './ui/topo-voltar.js';
@@ -106,6 +107,7 @@ export async function renderizar() {
   const execucao = ++renderizando;
   let { nome, params } = lerHash();
   const temPerfil = Boolean(await obterPerfil());
+  if (temPerfil) await liberarTudo(); // só no app de teste
   if (execucao !== renderizando) return; // o aluno já pediu outra tela
   if (!temPerfil && nome !== 'onboarding') nome = 'onboarding';
   if (temPerfil && nome === 'onboarding') nome = 'home';

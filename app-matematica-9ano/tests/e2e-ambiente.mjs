@@ -62,6 +62,19 @@ try {
   ok(await visual() === 'arquipelago', 'tester: Arquipélago escolhido e aplicado');
   ok(await guardado('teste_mat9_visual') === 'arquipelago' && await guardado('mat9_visual') === 'caderno',
     'preferências separadas (mat9_ e teste_mat9_)');
+  // Tudo liberado no tester (e só nele)
+  const T = `${BASE}teste/app-matematica-9ano/index.html`;
+  await ir(`${T}#/cartas`);
+  ok(await page.locator('.figurinha--falta').count() === 0, 'tester: todas as cartas ganhas');
+  await ir(`${T}#/album`);
+  ok(await page.locator('.figurinha--falta').count() === 0 && await page.locator('.figurinha--colada').count() > 0, 'tester: álbum completo');
+  await ir(`${T}#/home`);
+  ok(await page.locator('.no--fechada, .no--chefao_fechado').count() === 0, 'tester: trilha sem nada fechado');
+  await page.locator('.trilha-bim:not(.trilha-bim--recolhida) [data-no="chefao-1"]').click();
+  ok(await page.locator('.folha-no__janela [data-acao="chefao"]').count() === 1, 'tester: com o troféu, o chefão continua podendo ser enfrentado');
+  await page.keyboard.press('Escape');
+  await P.abrir('#/album');
+  ok(await page.locator('.figurinha--colada').count() === 0, 'principal: álbum continua vazio');
   // De volta ao principal: aluno e visual intactos
   await P.abrir('#/perfil');
   ok((await page.textContent('#conteudo')).includes('Aluno Principal'), 'principal: continua com o próprio aluno');

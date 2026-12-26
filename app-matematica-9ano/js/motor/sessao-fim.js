@@ -1,5 +1,6 @@
 // Fim das sessões e rotina diária (Fase 3): streak, bônus, diagnóstica, medalhas e conquistas.
 
+import { EM_TESTE } from '../util/ambiente.js';
 import * as repo from '../db/progress-repo.js';
 import * as hab from '../db/hab-repo.js';
 import { hoje, isoLocal } from '../util/datas.js';
@@ -93,7 +94,7 @@ export async function concluirSessao(sessao) {
   if (sessao.tipo === 'chefao' && total > 0) {
     const av = avaliarChefao(acertos, total);
     const trofeus = { ...(await repo.obterConfig('trofeus_bimestre') || {}) };
-    const jaTinha = Boolean(trofeus[sessao.bimestre]);
+    const jaTinha = !EM_TESTE && Boolean(trofeus[sessao.bimestre]); // no teste, o troféu sempre comemora de novo
     if (av.venceu && !jaTinha) { trofeus[sessao.bimestre] = dia; config.trofeus_bimestre = trofeus; }
     xpExtra += av.venceu ? 150 : 25;
     moedasExtra += av.venceu ? 50 : 10;
