@@ -130,12 +130,17 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
   const responderSessao = async (acertar = () => true, { fecharBau = true } = {}) => {
     for (let i = 0; i < 30; i++) {
       await page.waitForTimeout(150);
-      if (!(await page.locator('[data-formato]').count())) break;
+      if (!(await page.locator('[data-formato]').count())) { // acabou, ou a próxima questão ainda não foi desenhada
+        if (!(await ler('config', 'sessao_atual'))?.value?.corrente) break;
+        await page.waitForSelector('[data-formato]', { timeout: 10000 });
+      }
       // Fim da sessão: o app já guardou o fim, mas a tela da última questão ainda não trocou para o Resultado (leva ~0,5 s).
       if (!(await ler('config', 'sessao_atual'))?.value?.corrente) { await page.waitForSelector('[data-formato]', { state: 'detached', timeout: 10000 }); break; }
       await responder(acertar(i));
       await page.click('#proxima');
     }
+    // Tudo respondido: espera o app fechar a sessão (XP, dias seguidos e Resultado) antes de conferir.
+    for (let k = 0; k < 50 && (await ler('config', 'sessao_atual'))?.value?.corrente === null; k++) await page.waitForTimeout(100);
     await page.waitForTimeout(500);
     if (fecharBau && await page.locator('.tela-ceu').count()) await fecharBaus();
   };

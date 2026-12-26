@@ -12,7 +12,7 @@ const { page } = A;
 await A.abrir();
 await A.cadastrar('Aluno Teste');
 ok(await page.locator('[data-acao=missao]').count() === 1, 'tela inicial oferece a missão do dia');
-await page.click('[data-acao=missao]'); await page.waitForSelector('#comecar'); await page.click('#comecar'); await page.waitForTimeout(300);
+await page.click('[data-acao=missao]'); await page.waitForSelector('#comecar'); await page.click('#comecar'); await page.waitForSelector('[data-formato]');
 ok((await A.ler('config', 'sessao_atual')).value.plano.length === 8, 'a missão tem 8 questões');
 await A.responderSessao((i) => i !== 0); // erra a primeira
 let prog = await A.ler('progresso', 'aluno');
@@ -30,14 +30,15 @@ const xpAntes = (await A.ler('progresso', 'aluno')).xp_total;
 await acionarStory(page, 'desafio'); await page.waitForSelector('[data-formato]');
 const qd = await A.ler('questoes_hab', (await A.ler('config', 'sessao_atual')).value.corrente.questao_id);
 ok(qd.dificuldade === 'dificil', `desafio é questão difícil (${qd.dificuldade})`);
-await A.responder(true); await page.click('#proxima'); await page.waitForTimeout(500);
+await A.responder(true); await page.click('#proxima');
+await page.waitForFunction(() => location.hash === '#/resultado'); // só aqui o app fechou o desafio; antes, a Início oferece "Continuar"
 ok((await A.ler('progresso', 'aluno')).xp_total - xpAntes >= 25, 'desafio certo rende 10 + 15 de XP');
 await A.abrir('#/home');
 ok(await page.locator('[data-story=desafio]').count() === 0, 'o desafio não reaparece no mesmo dia');
 
 // ---- Exportação 2.0
 await A.abrir('#/perfil');
-await page.click('#exportar'); await page.waitForTimeout(300);
+await page.click('#exportar'); await page.waitForSelector('[data-acao=baixar]');
 const [download] = await Promise.all([page.waitForEvent('download'), page.click('[data-acao=baixar]')]);
 ok(/^9A-2027_[A-Z2-9]{6}_2027-02-15\.json$/.test(download.suggestedFilename()), `nome do arquivo (${download.suggestedFilename()})`);
 await page.waitForTimeout(300);
@@ -61,10 +62,10 @@ ok((await A.ler('progresso', 'aluno')).streak_atual === 0, 'segundo dia perdido 
 // ---- Revisão: o erro de ontem volta na missão (posição 2) e avança para 3 dias
 const B = await novaPessoa(browser, '2027-02-15');
 await B.abrir(); await B.cadastrar('Aluno Revisao');
-await B.page.click('[data-acao=missao]'); await B.page.waitForSelector('#comecar'); await B.page.click('#comecar'); await B.page.waitForTimeout(300);
+await B.page.click('[data-acao=missao]'); await B.page.waitForSelector('#comecar'); await B.page.click('#comecar'); await B.page.waitForSelector('[data-formato]');
 await B.responderSessao((i) => i !== 2);
 await B.dia('2027-02-16'); await B.abrir('#/home');
-await B.page.click('[data-acao=missao]'); await B.page.waitForSelector('#comecar'); await B.page.click('#comecar'); await B.page.waitForTimeout(300);
+await B.page.click('[data-acao=missao]'); await B.page.waitForSelector('#comecar'); await B.page.click('#comecar'); await B.page.waitForSelector('[data-formato]');
 const plano = (await B.ler('config', 'sessao_atual')).value.plano;
 ok(plano.filter((i) => i.origem === 'revisao').length === 1 && plano[1].origem === 'revisao', 'revisão do dia entra na posição 2');
 await B.responderSessao();
@@ -78,7 +79,7 @@ const qs = (await C.ler('questoes_hab')).filter((q) => q.habilidade === '9N1.5')
 await C.gravar('dominio_habilidade', [{ habilidade: '9N1.5', total: 14, acertos_total: 14, situacao: 'pratica', medalha: 'bronze', medalha_em: 'x',
   inicio: null, ultima_atualizacao: 'x', ultimas: qs.slice(0, 10).map((q) => ({ questao_id: q.id, correta: true, peso: 1 })) }]);
 await C.abrir('#/home');
-await C.page.click('[data-acao=missao]'); await C.page.waitForSelector('#comecar'); await C.page.click('#comecar'); await C.page.waitForTimeout(300);
+await C.page.click('[data-acao=missao]'); await C.page.waitForSelector('#comecar'); await C.page.click('#comecar'); await C.page.waitForSelector('[data-formato]');
 await C.responderSessao();
 ok((await C.page.locator('body').innerText()).includes('Habilidade dominada!'), 'resultado anuncia a habilidade dominada');
 const dom = (await C.ler('dominio_habilidade')).find((d) => d.habilidade === '9N1.5');

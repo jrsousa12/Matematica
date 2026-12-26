@@ -78,6 +78,7 @@ test('medir.mjs: só um teste escolhido, teste que falha no relatório e --so-re
   let r = rodar(['ferramentas/cobertura/medir.mjs', '--e2e', 'e2e-mini.mjs'], { MINI_E2E: 'falha' });
   assert.match(r.saida, /FALHOU +app-matematica-9ano\/tests\/e2e-mini\.mjs/);
   assert.match(readFileSync(join(SAIDA(), 'relatorio.md'), 'utf8'), /Testes de ponta a ponta que falharam nesta medição:\*\* .*e2e-mini/);
+  assert.match(readFileSync(join(SAIDA(), 'falhas-e2e.txt'), 'utf8'), /===== e2e-mini, /, 'a mensagem do teste que falhou fica guardada');
   r = rodar(['ferramentas/cobertura/medir.mjs', '--so-relatorio']);
   assert.equal(r.status, 0);
   assert.match(r.saida, /^Cobertura total: \d+%/m);

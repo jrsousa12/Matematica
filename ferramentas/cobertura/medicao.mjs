@@ -1,7 +1,7 @@
 // Núcleo da medição de cobertura: quais arquivos contam, rodar os testes medindo e ler as medições.
 // Usado por medir.mjs (linha de comando) e pelo verificar.mjs (portão).
 import { spawn, spawnSync } from 'node:child_process';
-import { readdirSync, readFileSync, writeFileSync, rmSync, existsSync, mkdirSync, statSync } from 'node:fs';
+import { appendFileSync, readdirSync, readFileSync, writeFileSync, rmSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { linhasDeCodigo, linhasExecutadas, resumo } from './linhas.mjs';
@@ -51,7 +51,7 @@ export const destinoE2eNode = () => join(SAIDA, 'e2e-node');
 
 export async function rodarPontaAPonta(escolhidos = [], { repeticoes = 0, pararNaFalha = false } = {}) {
   const destino = join(SAIDA, 'e2e');
-  if (!escolhidos.length) for (const d of [destino, destinoE2eNode()]) rmSync(d, { recursive: true, force: true });
+  if (!escolhidos.length) for (const d of [destino, destinoE2eNode(), join(SAIDA, 'falhas-e2e.txt')]) rmSync(d, { recursive: true, force: true });
   mkdirSync(destino, { recursive: true });
   const servidor = spawn('python3', ['-m', 'http.server', '8080'], { cwd: join(RAIZ, APP), stdio: 'ignore' });
   await new Promise((r) => setTimeout(r, 1500));
@@ -64,7 +64,11 @@ export async function rodarPontaAPonta(escolhidos = [], { repeticoes = 0, pararN
       const nome = arquivo.split('/').pop().replace('.mjs', '');
       for (const velho of listar(destino, (n) => n.startsWith(`${nome}--`))) rmSync(velho);
       const env = { ...process.env, COBERTURA_E2E: destino, COBERTURA_NOME: nome, NODE_V8_COVERAGE: destinoE2eNode() };
-      const correr = () => spawnSync('node', [arquivo], { cwd: join(arquivo, '..', '..'), env, encoding: 'utf8', timeout: 400000 }).status === 0;
+      const correr = () => {
+        const r = spawnSync('node', [arquivo], { cwd: join(arquivo, '..', '..'), env, encoding: 'utf8', timeout: 400000 });
+        if (r.status !== 0) appendFileSync(join(SAIDA, 'falhas-e2e.txt'), `\n===== ${nome}, ${new Date().toLocaleString('pt-BR')}\n${r.stdout}${r.stderr}`); // para descobrir o motivo depois
+        return r.status === 0;
+      };
       const ok = correr();
       console.log(`${ok ? 'passou' : 'FALHOU'}  ${relative(RAIZ, arquivo)}`);
       if (ok) continue;
