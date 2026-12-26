@@ -77,7 +77,7 @@ test('situação: campo a mais (como o nome), tipo errado, exagero e hora invent
 test('dia de estudo: data, tamanho e passado protegidos', async () => {
   const dia = (d, e) => gravar(ana, [`${A1}/dias/${d}`, estudo(e)]);
   await sim(dia(iso(0))); await sim(dia(iso(-390)), 'dia antigo que ainda não tinha sido enviado');
-  for (const d of [iso(3), iso(-402), '2027-13-01', '2027-1-1', 'hoje', '2027-02-08x']) await nao(dia(d), d);
+  for (const d of [iso(3), iso(-402), '2027-13-01', '2027-1-1', 'hoje', `${iso(0)}x`]) await nao(dia(d), d);
   await nao(dia(iso(-2), { respostas: 'x'.repeat(200001) })); await nao(dia(iso(-2), { sessoes: 'x'.repeat(60001) }));
   await nao(dia(iso(-2), { respostas: [] })); await nao(dia(iso(-2), { nome: 'Ana' })); await sim(dia(iso(-2)));
   const velho = { ...estudo(), enviado_em: emDias(-40) };
@@ -137,7 +137,8 @@ test('apagar dados pede login do professor na última hora', async () => {
   await nao(gravar(entrar('prof', 'anonymous'), [`convites/${COD(5)}`, convite()]), 'número do professor sem a conta Google');
 });
 
-// Os testes daqui em diante cobrem cada condição sozinha: tirar qualquer uma das regras faz algum deles falhar.
+// Os testes daqui em diante cobrem cada condição sozinha. Conferido em 26/12/2026 afrouxando as 105 condições, uma
+// por vez: só passam as que têm outra trava para o mesmo ataque.
 test('atualizar passa pelas mesmas conferências de criar', async () => {
   const velho = { enviado_em: new Date(Date.now() - 60000) }; const dia = `${A1}/dias/${iso(0)}`;
   const repor = () => sim(gravar(DONO, [A1, { ...situacao(), ...velho }], [dia, { ...estudo(), ...velho }]));
