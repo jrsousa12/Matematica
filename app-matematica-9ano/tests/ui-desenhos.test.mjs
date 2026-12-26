@@ -55,3 +55,15 @@ test('brasão: os 7 símbolos, as 5 formas e as 6 cores desenham sem sobra de mo
   }
   assert.equal(desenhos.size, 7, 'um desenho por símbolo');
 });
+
+test('brasão V4: gravação própria de cada cor, metal marcado na faixa e movimento só no Ouro', () => {
+  const de = (nivel, cor = 'anil') => brasao(nivel, 'x', { forma: 'escudo', cor, simbolo: 'pi' });
+  const gravacoes = ['anil', 'mar', 'mata', 'rubi', 'sol', 'noite'].map((cor) => de(1, cor).split('opacity=".72">')[1].split('</g>')[0].replace(/#[0-9a-f]{6}/g, ''));
+  assert.equal(new Set(gravacoes).size, 6, 'seis gravações diferentes, não só a cor');
+  for (const [nivel, romano] of [[4, 'I'], [6, 'I'], [7, 'II'], [10, 'II'], [11, 'III'], [15, 'III']]) {
+    assert.match(de(nivel), new RegExp(`>${romano}</text>`), `nível ${nivel}`);
+  }
+  for (let n = 1; n <= 15; n++) assert.equal(de(n).includes('v4-anim'), n >= 11, `movimento no nível ${n}`);
+  assert.doesNotMatch(de(13), /v4-sheen/);
+  assert.match(de(14), /v4-sheen/, 'a luz que passa só nos níveis 14 e 15');
+});

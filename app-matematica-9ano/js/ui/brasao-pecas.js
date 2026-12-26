@@ -1,4 +1,4 @@
-// Peças comuns do desenho do brasão V3: amarelo, traço escuro, as estrelas e a gema.
+// Peças comuns do desenho do brasão V4: amarelo, traço escuro, as estrelas e a gema.
 
 export const AM = '#ffd23f';
 export const K = '#080b26';
@@ -18,7 +18,7 @@ export function estrelaFacetada(x, y, r, corClara = '#fff3a6', corEscura = '#d69
   }
   const poly = pts.map(([px, py]) => `${px.toFixed(1)},${py.toFixed(1)}`).join(' ');
   out += `<polygon points="${poly}" fill="none" stroke="${K}" stroke-width="2" stroke-linejoin="round"/>`;
-  out += `<circle cx="${x}" cy="${y}" r="${(r * 0.14).toFixed(1)}" fill="#fff" opacity=".7"/></g>`;
+  out += `<circle cx="${x}" cy="${y}" r="${(r * 0.14).toFixed(1)}" fill="#fff" opacity=".78"/></g>`;
   return out;
 }
 
@@ -28,14 +28,15 @@ export function estrelaSimples(x, y, r, f = AM, p = 5, k = 0.45, cls = '') {
     const q = i % 2 ? r * k : r;
     return `${(x + q * Math.cos(a)).toFixed(1)} ${(y + q * Math.sin(a)).toFixed(1)}`;
   }).join('L');
-  return `<path${cls ? ` class="${cls}"` : ''} style="transform-origin:${x}px ${y}px" d="M${d}Z" fill="${f}" stroke="${K}" stroke-width="2.2" stroke-linejoin="round"/>`;
+  return `<path${cls ? ` class="${cls}"` : ''} style="transform-origin:${x}px ${y}px" d="M${d}Z" fill="${f}" stroke="${K}" stroke-width="2.1" stroke-linejoin="round"/>`;
 }
 
 export function gemaFacetada(x, y, rx, ry, cor, corClara, corEscura) {
   return `<g>
     <polygon points="${x},${y - ry} ${x + rx},${y} ${x},${y + ry} ${x - rx},${y}" fill="${cor}" stroke="${K}" stroke-width="1.6" stroke-linejoin="round"/>
-    <polygon points="${x},${y - ry} ${x + rx * 0.48},${y} ${x - rx * 0.48},${y}" fill="${corClara}" opacity=".85"/>
-    <polygon points="${x - rx},${y} ${x - rx * 0.48},${y} ${x},${y + ry}" fill="${corEscura}" opacity=".75"/>
-    <polygon points="${x},${y - ry * 0.55} ${x + rx * 0.36},${y} ${x},${y + ry * 0.55} ${x - rx * 0.36},${y}" fill="none" stroke="#fff" stroke-width=".8" opacity=".65"/>
+    <polygon points="${x},${y - ry} ${x + rx * 0.52},${y} ${x - rx * 0.52},${y}" fill="${corClara}" opacity=".9"/>
+    <polygon points="${x - rx},${y} ${x - rx * 0.52},${y} ${x},${y + ry}" fill="${corEscura}" opacity=".8"/>
+    <polygon points="${x},${y - ry * 0.5} ${x + rx * 0.34},${y} ${x},${y + ry * 0.5} ${x - rx * 0.34},${y}" fill="#fff" opacity=".28"/>
+    <polygon points="${x},${y - ry * 0.5} ${x + rx * 0.34},${y} ${x},${y + ry * 0.5} ${x - rx * 0.34},${y}" fill="none" stroke="#fff" stroke-width=".85" opacity=".72"/>
   </g>`;
 }
