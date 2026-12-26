@@ -36,6 +36,8 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 ## Decisões tomadas (não estão explícitas na especificação)
 
+- **Segurança (26/12/2026, app 2.46.0 e painel 1.18.2):** tudo que vem de arquivo passa por `esc` (que troca também aspas) antes de ir para a tela; número que o app ou o painel mostra é conferido na importação e na restauração (`export/restaurar-2.js`). CSP em cada `index.html`: script só do próprio site; o script de tema do app é liberado por hash (mudou o script, `tests/seguranca-csp.test.mjs` pede o hash novo). Não usar `onclick` nem outro evento escrito no HTML. Campo novo na exportação entra no `e2e-painel-seguranca.mjs`. O professor pediu a recomendação do Penegui (Davi Mikael): não há publicação dele sobre este caso; seguiu-se o padrão OWASP. Aceitos como limite do app sem servidor: códigos conferidos no aparelho e exportação sem assinatura. jsPDF 2.5.2 tem falhas publicadas em funções que o painel não usa (imagem, HTML, formulário): atualizar quando passar a usá-las.
+
 - **Curiosidade do dia (26/12/2026, app 2.45.0):** janela (`<dialog>`) na Início com o astronauta; marca o dia só quando o aluno fecha (`mat9_curiosidade_vista`, por aluno); não abre por cima de baú, story ou folha. Nos testes de tela, `novaPessoa` fecha a janela quando ela atrapalha um toque (`curiosidade: true` desliga isso).
 
 - **Modo de teste (26/12/2026, app 2.43.0):** o aluno começando usa banco `..._teste_comum` e chaves `teste_comum_` (`js/util/ambiente.js`: `MODO_COMUM`, `TUDO_LIBERADO`; a escolha fica em `teste_mat9_modo_comum`). O que vale só com tudo liberado usa `TUDO_LIBERADO`, não `EM_TESTE`.
@@ -276,6 +278,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **26/12, app 2.46.0 e painel 1.18.2 (`teste`):** auditoria de segurança (injeções corrigidas no painel e na restauração do app, CSP, testes), `sw-rede.js`, testes grandes divididos.
 - **26/12, app 2.45.0 (`teste`):** curiosidade do dia contada pelo astronauta (`js/ui/curiosidade.js`, `css/curiosidade.css`; ideia 11, opção B), fora dos stories; Brasão V3 enviado pelo professor (`js/ui/brasao-{desenho,pecas,simbolos,camadas}.js`).
 - **26/12, app 2.44.0 (`teste`):** "Jogos e laboratórios" em duas abas (ideia 10, opção A da prévia https://claude.ai/artifact/CZxJHxFaY7fzy3nrnNtyu2); cartões só com desenho e nome; laboratório tocado sobe até o alto.
 - **26/12, app 2.43.0 (`teste`):** botão "Modo de teste" (tudo liberado ou aluno começando).

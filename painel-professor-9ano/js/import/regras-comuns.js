@@ -4,6 +4,8 @@ export const ehObjeto = (v) => v !== null && typeof v === 'object' && !Array.isA
 export const ehNumero = (v) => typeof v === 'number' && Number.isFinite(v);
 export const ehTexto = (v) => typeof v === 'string' && v.trim() !== '';
 
+const numeroOuNada = (v) => v === undefined || v === null || ehNumero(v);
+
 const NUMEROS_PROGRESSO = ['xp_total', 'nivel', 'moedas', 'streak_atual', 'streak_recorde', 'freezes_usados_semana'];
 
 // Nível 2: perfil, progresso, turma, data e as listas obrigatórias.
@@ -32,6 +34,9 @@ export function valoresBasicos(s) {
   }
   const nivel = s.progresso.nivel;
   if (ehNumero(nivel) && (nivel < 1 || nivel > 10)) erros.push(`progresso.nivel deve estar entre 1 e 10 (veio ${nivel}).`);
+  // Números que o painel mostra: texto no lugar deles é arquivo adulterado (poderia virar código na tela).
+  if (!numeroOuNada(s.export_log?.total_exportacoes)) erros.push('export_log.total_exportacoes deve ser um número.');
+  if (s.sessoes?.some((x) => !numeroOuNada(x?.xp_ganho))) erros.push('O XP de uma sessão deve ser um número.');
   s.badges.forEach((x, i) => {
     if (!ehObjeto(x) || !ehTexto(x.id)) erros.push(`Badge ${i + 1} sem identificador.`);
   });

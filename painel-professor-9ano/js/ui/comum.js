@@ -1,10 +1,8 @@
 // Ajudantes de interface compartilhados pelas abas.
 
-export function esc(valor) {
-  const d = document.createElement('div');
-  d.textContent = valor ?? '';
-  return d.innerHTML;
-}
+// Troca os 5 caracteres que mudam o sentido do HTML, inclusive as aspas: o texto também vai dentro de atributos.
+const HTML = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+export const esc = (valor) => String(valor ?? '').replace(/[&<>"']/g, (c) => HTML[c]);
 
 // Etiqueta colorida (verde, amarelo, vermelho ou cinza).
 export function pilula(texto, cor) {

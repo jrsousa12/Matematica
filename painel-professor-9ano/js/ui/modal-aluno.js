@@ -27,7 +27,7 @@ function htmlSessoes(recentes) {
   if (!recentes.length) return '<p class="suave">Nenhuma sessão registrada.</p>';
   return `<div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Data</th><th>Tipo</th><th>Habilidades</th><th class="num">Acertos</th><th class="num">XP</th></tr></thead>
     <tbody>${recentes.map((s) => `<tr><td>${formatarDataHoraBr(s.data)}</td><td>${esc(s.tipo)}${s.codigo ? `<br><span class="suave">${esc(s.codigo)}</span>` : ''}</td>
-      <td>${esc(s.habilidades)}</td><td class="num">${s.acertos}/${s.total}</td><td class="num">${s.xp ?? '-'}</td></tr>`).join('')}</tbody></table></div>`;
+      <td>${esc(s.habilidades)}</td><td class="num">${s.acertos}/${s.total}</td><td class="num">${esc(s.xp ?? '-')}</td></tr>`).join('')}</tbody></table></div>`;
 }
 
 function htmlDetalhe(d) {
@@ -39,12 +39,12 @@ function htmlDetalhe(d) {
     <p>${pilula(rotuloRisco, corRisco)} ${pilula(rotuloFaixa, corFaixa)}</p>
     ${d.risco.motivos.length ? `<ul class="motivos-lista">${d.risco.motivos.map((m) => `<li>${esc(m)}</li>`).join('')}</ul>` : ''}
     <dl class="fatos">
-      ${fato('Nível', p.nivel ?? '-')}${fato('XP total', numeroBr(p.xp_total ?? 0))}${fato('Moedas', numeroBr(p.moedas ?? 0))}
-      ${fato('Streak atual', p.streak_atual ?? 0)}${fato('Recorde de streak', p.streak_recorde ?? 0)}${fato('Habilidade atual', esc(p.habilidade_atual ?? '-'))}
+      ${fato('Nível', esc(p.nivel ?? '-'))}${fato('XP total', numeroBr(p.xp_total ?? 0))}${fato('Moedas', numeroBr(p.moedas ?? 0))}
+      ${fato('Streak atual', esc(p.streak_atual ?? 0))}${fato('Recorde de streak', esc(p.streak_recorde ?? 0))}${fato('Habilidade atual', esc(p.habilidade_atual ?? '-'))}
       ${fato('Sessões', d.totalSessoes)}${fato('Sessões por semana', numeroBr(d.sessoesPorSemana, 1))}${fato('Acerto no período', d.acerto === null ? '-' : `${d.acerto}%`)}
       ${fato('Respostas', d.totalRespostas)}${fato('Tempo médio por questão', d.tempoMedio === null ? '-' : `${d.tempoMedio} s`)}
       ${fato('Última exportação', `${formatarDiaBr(d.ultimaExportacao)} (${d.diasSemExportar} dias)`)}
-      ${fato('Exportações feitas', d.exportacoes ?? '-')}${fato('Habilidades abertas no celular', d.liberadas)}${fato('Visual do app', esc(d.visual))}
+      ${fato('Exportações feitas', esc(d.exportacoes ?? '-'))}${fato('Habilidades abertas no celular', d.liberadas)}${fato('Visual do app', esc(d.visual))}
       ${fato('Respostas muito rápidas (até 4 s)', `${d.pistaRapidas.rapidas}, das quais ${d.pistaRapidas.chutes} erradas`)}
     </dl>
     ${d.pistaRapidas.pista ? '<p>' + pilula('Pista de chute', 'amarelo') + ' Muitas respostas erradas em até 4 segundos. É só uma pista, não prova: vale conversar com o aluno.</p>' : ''}

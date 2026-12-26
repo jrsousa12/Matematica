@@ -108,3 +108,15 @@ test('desafios (P6c): vão no arquivo, passam no validador do painel e voltam na
   assert.deepEqual((await snap.gerarSnapshot()).desafios, antes.desafios);
   assert.equal((await desafios.obterDesafio(lido.codigo)).tentativas.length, 2);
 });
+
+test('arquivo adulterado (texto onde o app mostra número ou medalha) não é restaurado', () => {
+  const base = { schema_version: '2.0', turma_codigo: '9A', perfil: { nome: 'A', ra: '1' }, progresso: { xp_total: 10, habilidade_atual: '9N1.1' },
+    sessoes: [{ xp_ganho: 5, acertos: 1, total: 2 }], respostas: [], dominio_habilidade: [{ medalha: 'ouro' }, { medalha: null }], badges: [] };
+  assert.equal(lerExportacao(JSON.stringify(base)).ok, true);
+  const mau = '<img src=x onerror=alert(1)>';
+  for (const estraga of [(s) => { s.progresso.moedas = mau; }, (s) => { s.sessoes[0].total = mau; },
+    (s) => { s.export_log = { total_exportacoes: mau }; }, (s) => { s.dominio_habilidade[0].medalha = mau; }]) {
+    const s = structuredClone(base); estraga(s);
+    assert.match(lerExportacao(JSON.stringify(s)).erro, /foi alterado/);
+  }
+});

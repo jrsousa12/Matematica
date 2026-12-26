@@ -27,3 +27,18 @@ test('os dois modos do tester não dividem chave nem banco', async () => {
   assert.equal(cartaoModoTeste(false), '');
   assert.match(cartaoModoTeste(true, true), /data-modo-teste="comum" aria-pressed="true"/);
 });
+
+test('trocar o modo de teste grava ou apaga a chave e recarrega na Início', async () => {
+  const { trocarModo, CHAVE_MODO } = await import('../js/util/ambiente.js');
+  const guardado = new Map();
+  let recargas = 0;
+  globalThis.localStorage = { setItem: (k, v) => guardado.set(k, v), removeItem: (k) => guardado.delete(k), getItem: (k) => guardado.get(k) ?? null };
+  globalThis.history = { replaceState: () => {} };
+  globalThis.location = { reload: () => { recargas += 1; } };
+  trocarModo(true);
+  assert.equal(guardado.get(CHAVE_MODO), '1');
+  trocarModo(false);
+  assert.equal(guardado.has(CHAVE_MODO), false);
+  assert.equal(recargas, 2);
+  delete globalThis.localStorage; delete globalThis.history; delete globalThis.location;
+});

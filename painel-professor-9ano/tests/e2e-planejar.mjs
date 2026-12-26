@@ -3,14 +3,14 @@
 // Confere contra os motores do APP (não os do painel): o código e a prova têm de sair iguais nos dois.
 import { lerCodigoSenha } from '../js/compartilhado/motor/senha-esquecida.js';
 import { spawn, execFileSync } from 'node:child_process';
-import { readdirSync, existsSync, readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { readdirSync, existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { codigoLiberacao, habilidadesLiberadas } from '../../app-matematica-9ano/js/motor/liberacao.js';
 import { montarSimuladoCodigo } from '../../app-matematica-9ano/js/motor/codigo-simulado.js';
 import { lerCodigoDesafio } from '../../app-matematica-9ano/js/motor/desafio.js';
 
+import { comSimulado, comDesafio } from './auxiliar-planejar.mjs';
 import { chromium } from '../../ferramentas/cobertura/navegador.mjs';
 const aqui = join(fileURLToPath(import.meta.url), '..', '..');
 const raiz = join(aqui, '..');
@@ -28,44 +28,6 @@ const confere = (nome, ok, extra = '') => {
   console.log(`${ok ? 'OK    ' : 'FALHA '} ${nome}${ok ? '' : ` ${extra}`}`);
   if (!ok) falhas++;
 };
-
-// Arquivo 2.0 de um aluno que fez o simulado: acerta as questões pares da prova.
-function comSimulado(arquivo, codigo, prova) {
-  const s = JSON.parse(readFileSync(arquivo, 'utf8'));
-  const porId = new Map(conteudo.questoes.map((q) => [q.id, q]));
-  const respostas = prova.itens.map((it, i) => {
-    const q = porId.get(it.questao_id);
-    const certa = i % 2 === 0;
-    // Gabarito no formato que o app grava: letra (múltipla escolha, lacuna, predição), número da linha (análise do erro),
-    // 'V'/'F' (V ou F) e texto curto "a | b" (numérica, ordenar, ligar pares, cálculo guiado).
-    const letras = ['A', 'B', 'C', 'D'];
-    const texto = (v) => (Array.isArray(v) ? v.flat().join(' | ') : String(v));
-    const [boa, ruim] = ['multipla_escolha', 'lacuna', 'predicao'].includes(q.tipo) ? [q.correta, letras.find((l) => l !== q.correta)]
-      : q.tipo === 'analise_erro' ? [String(q.correta), String(q.correta) === '1' ? '2' : '1']
-      : q.tipo === 'verdadeiro_falso' ? (q.correta ? ['V', 'F'] : ['F', 'V'])
-      : q.tipo === 'numerica' ? [q.resposta, '999'] : [texto(q.correta), 'errado'];
-    return { id: `rsim${i}`, sessao_id: 'sim1', questao_id: q.id, habilidade: q.habilidade, tipo: q.tipo, origem: 'simulado', tempo_seg: 30,
-      resposta: certa ? boa : ruim, correta: certa, respondida_em: '2026-03-21T10:00:00-03:00' };
-  });
-  const acertos = respostas.filter((r) => r.correta).length;
-  s.sessoes.push({ id: 'sim1', data: '2026-03-21T10:05:00-03:00', tipo: 'simulado_codigo', codigo, content_version: indice.content_version,
-    habilidades: prova.habilidades, questoes_ids: prova.itens.map((i) => i.questao_id), xp_ganho: 0, acertos, total: respostas.length });
-  s.respostas.push(...respostas);
-  s.exported_at = '2026-03-21T10:10:00-03:00';
-  const destino = join(mkdtempSync(join(tmpdir(), 'painel-sim-')), 'com-simulado.json');
-  writeFileSync(destino, JSON.stringify(s));
-  return { destino, acertos, total: respostas.length };
-}
-
-// Arquivo 2.0 de um aluno que fez 2 tentativas do desafio (5/10 e 9/10).
-function comDesafio(arquivo, codigo) {
-  const s = JSON.parse(readFileSync(arquivo, 'utf8'));
-  s.desafios = [{ codigo, bimestre: 1, tentativas: [{ acertos: 5, total: 10, dia: '2026-03-18' }, { acertos: 9, total: 10, dia: '2026-03-20' }] }];
-  s.exported_at = '2026-03-21T10:20:00-03:00';
-  const destino = join(mkdtempSync(join(tmpdir(), 'painel-des-')), 'com-desafio.json');
-  writeFileSync(destino, JSON.stringify(s));
-  return { destino, nome: s.perfil.nome };
-}
 
 const servidor = spawn('python3', ['-m', 'http.server', '8082'], { cwd: aqui, stdio: 'ignore' });
 await new Promise((r) => setTimeout(r, 1000));
@@ -140,7 +102,7 @@ try {
 
   // Um aluno faz o simulado e exporta: o resultado aparece no painel.
   const aluno = validos2.find((f) => f.includes('900002'));
-  const sim = comSimulado(aluno, codigo, prova);
+  const sim = comSimulado(aluno, codigo, prova, conteudo, indice);
   const r2 = await importar([sim.destino]);
   confere('arquivo com o simulado é importado (atualiza o aluno)', /1 atualizado/.test(r2), r2);
   await page.goto('http://localhost:8082/#/simulados');
