@@ -79,7 +79,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 7 | Confete mais lento e fluido | ✅ app 2.36.0 (`teste`): dois canhões e depois chuva, 130 peças com sinais de Matemática, cores vivas (prévia: https://claude.ai/artifact/Ckuj26KeZ2xpJHq8dAAUtF) |
 | 8 | Animação de atualização enquanto o app carrega | ✅ app 2.39.0 (`teste`): opção C, sinais em órbita, aprovada com as frases (prévia: https://claude.ai/artifact/RALQgYEYFUUGFRCFiRXhcb) |
 | 9 | Resultado com rolagem automática, valores aparecendo junto e vibração em cada parte | ✅ app 2.40.0 (`teste`): ritmo calmo e termina nos botões (escolhas A e A); só o celular vibra, a tela não treme (prévia: https://claude.ai/artifact/XHyMECJco3jHz25iodZeG3) |
-| 10 | Apresentação dos jogos (as miniaturas já entraram na 2.29.0; falta a organização da tela) | A fazer |
+| 10 | Apresentação dos jogos (as miniaturas já entraram na 2.29.0; falta a organização da tela) | Prévia enviada em 26/12, **aguardando a escolha** entre A (duas abas), B (jogo do dia) e C (por assunto): https://claude.ai/artifact/CZxJHxFaY7fzy3nrnNtyu2 |
 | 11 | Curiosidade do dia como notificação flutuante dentro do app (hoje é um story) | A fazer |
 | 12 | Equipes: montadas pelo professor no painel, ou pelos alunos com convite pelo app ou WhatsApp | A fazer por último; depende do Firebase (plano do Opus antes) |
 
