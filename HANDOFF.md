@@ -90,7 +90,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 12 | Equipes: montadas pelo professor no painel, ou pelos alunos com convite pelo app ou WhatsApp | A fazer por último; depende do Firebase (plano do Opus antes) |
 
 Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simulados (Praticar > Simulado). **Excluída pelo professor:** lápis que desenha o certo ou o errado (era do visual Caderno); não propor de novo.
-**Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aprovado com tudo A.** **N1 (regras de acesso) feita em 26/12/2026** em `firebase/`, testada no emulador; nada ligado. Próxima: N2 (prévia da tela do código antes do código). Ver `REFERENCIA.md`, "Firebase".
+**Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aprovado com tudo A.** **N1 (regras de acesso) feita em 26/12/2026** em `firebase/`, testada no emulador; nada ligado. Próxima: N2. **Prévia da tela do código pronta** (`materiais/pranchas-codigo/`), esperando a aprovação do professor antes do código. Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 000000000. **FEVEREIRO DE 2027, Firebase (N0):** (a) levar o termo novo à escola ou Secretaria (`materiais/firebase/termo-nuvem.pdf`); (b) criar os 2 projetos (`materiais/firebase/criar-projetos.md`) e mandar os dois blocos `firebaseConfig`. Até lá a turma usa o arquivo exportado, e o termo atual do painel continua valendo.

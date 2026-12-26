@@ -94,7 +94,7 @@ O Firebase aceita 100 cadastros por hora por endereço de internet: uma turma no
 |---|---|---|---|
 | N0 | Decisões acima, termo novo aprovado, 2 projetos criados com passo a passo | Professor, com o Claude | Sonnet |
 | N1 (feita) | Regras do banco e testes no emulador. Sem tela | Claude | Opus |
-| N2 | Biblioteca local. App: tela do código (prévia antes), fila e envio automático, "enviado em..." no Perfil | Claude | Opus |
+| N2 (prévia em `pranchas-codigo/`, a aprovar) | Biblioteca local. App: tela do código (prévia antes), fila e envio automático, "enviado em..." no Perfil | Claude | Opus |
 | N3 | Painel: entrar, lista da turma e códigos, receber da nuvem, conferir respostas | Claude | Opus |
 | N4 | Trocar de celular pela nuvem e juntar dois aparelhos | Claude | Opus |
 | N5 | Apagar aluno e turma, cópia de segurança, revisão de segurança, teste em 2 celulares, passagem ao `main` | Claude e professor | Opus |

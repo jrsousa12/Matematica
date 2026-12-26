@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Tela do código de acesso</title>
+<meta name="claude:search" content="Prévia da tela em que o aluno digita o código de acesso num app de matemática. Traz um celular que funciona ao toque, com tema claro e escuro, e uma galeria com cada situação: digitar, conferir, erro, sem internet, ligado e envio guardado. Protótipo de telas, mockup.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:"Baloo 2";font-weight:400 800;src:url(fontes/baloo-2.woff2) format("woff2")}
+@font-face{font-family:Lexend;font-weight:400 700;src:url(fontes/lexend.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1030);--ink:light-dark(#1a1f36,#eef1ff);--soft:light-dark(#4f587f,#b9c2ee);--line:light-dark(#d5dbef,#343b73);--key:light-dark(#0a6f8f,#5ef0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.hero{background:linear-gradient(165deg,#0b1240,#1b1160 55%,#341470);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px)}.hero p{color:#d5dcff;margin-top:12px}
+.fone{position:relative;border:10px solid #05071f;border-radius:44px;overflow:hidden;background:#0b1240;box-shadow:0 0 0 2px #56609f}
+.fone iframe{display:block;border:0;width:390px;height:760px;transform-origin:0 0}
+fieldset{border:0;padding:0;margin:26px 0 0}legend{padding:0;margin-bottom:8px;font-weight:600}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 16px/1.2 Lexend,system-ui,sans-serif;min-height:44px;padding:8px 16px;border-radius:12px;cursor:pointer}
+.ops button{color:#fff;background:#ffffff14;border:2px solid #7f8cd6}.ops button[aria-pressed=true]{background:#fff;color:#0b1240;border-color:#fff}
+:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+h2{font-size:clamp(26px,3.4vw,36px)}.sec+.sec{margin-top:clamp(40px,5vw,72px)}.sec>p{color:var(--soft);margin-top:8px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:32px 28px;margin-top:24px}
+figure{margin:0;max-width:340px;width:100%;justify-self:center}
+figure .fone{border-width:7px;border-radius:32px;box-shadow:0 0 0 1px var(--line)}
+figure iframe{pointer-events:none}
+figcaption{margin-top:12px}figcaption h3{font-size:21px}figcaption p{color:var(--soft);margin-top:4px}
+figure button{margin-top:8px;padding:8px 0;background:none;border:0;color:var(--key);text-decoration:underline;text-underline-offset:4px}
+.dec{background:light-dark(#eef3ff,#171c4d)}.dec dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px;margin:24px 0 0}
+.dec dt{font:800 21px/1.2 "Baloo 2",Lexend,sans-serif}.dec dd{margin:6px 0 0;color:var(--soft)}
+@media(min-width:1000px){.grade{grid-template-columns:repeat(var(--n),minmax(0,1fr))}}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .fone{width:min(100%,400px);margin:auto}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <div>
+    <h1>Ligar o celular ao professor</h1>
+    <p>O aluno digita o código uma única vez. Depois disso, o progresso vai sozinho. O celular desta página funciona: toque nele.</p>
+    <fieldset><legend>Código para testar</legend><div class="ops">
+      <button type="button" id="b-certo">Preencher código certo</button><button type="button" id="b-errado">Preencher código errado</button></div></fieldset>
+    <fieldset><legend>Internet do celular</legend><div class="ops">
+      <button type="button" id="b-net" aria-pressed="true">Com internet</button><button type="button" id="b-semnet" aria-pressed="false">Sem internet</button></div></fieldset>
+    <fieldset><legend>Tema do app</legend><div class="ops">
+      <button type="button" id="b-claro" aria-pressed="true">Claro</button><button type="button" id="b-escuro" aria-pressed="false">Escuro</button></div></fieldset>
+    <fieldset><legend>Recomeçar</legend><div class="ops"><button type="button" id="b-inicio">Voltar ao começo</button></div></fieldset>
+  </div>
+  <div class="fone" id="grande"><iframe title="Celular de teste" src="tela.html#perfil"></iframe></div>
+</div></header>
+<main class="band"><div class="in" id="galeria"></div></main>
+<section class="band dec"><div class="in"><h2>O que preciso que você decida</h2><dl>
+  <div><dt>Mostrar o número da chamada?</dt><dd>Recomendo que sim. O código só vale uma vez, e o número deixa o aluno perceber que pegou o papel de um colega antes de gastá-lo. Para isso, o número da chamada vai para a nuvem no lugar do nome.</dd></div>
+  <div><dt>Os textos estão bons para a turma?</dt><dd>Leia como um aluno leria. Diga qual frase trocar.</dd></div>
+  <div><dt>O lugar está certo?</dt><dd>O cartão fica no Perfil, acima de "Enviar progresso ao professor". O envio por arquivo continua para quem não tiver código.</dd></div>
+</dl></div></section>
+<script>
+{
+  const SECOES = [
+    ['Ligar pela primeira vez', 'Leva quatro telas, do Perfil até a confirmação.', [
+      ['perfil', 'Começa no Perfil', 'Um cartão novo convida quem recebeu o código.'],
+      ['digitar', 'Digitar', 'O app mostra quantas letras faltam e o que será enviado.'],
+      ['confirmar', 'Conferir', 'O código ainda não foi gasto. Quem pegou o papel errado para aqui.'],
+      ['pronto', 'Ligado', 'O que já estava no celular vai junto no primeiro envio.']]],
+    ['Quando algo dá errado', 'Nada se perde em nenhum destes casos.', [
+      ['recusado', 'Código recusado', 'Por segurança, o banco não diz se o código está errado, usado ou vencido. O texto cobre os três.'],
+      ['seminternet', 'Sem internet', 'O código continua valendo.'],
+      ['naosou', 'Pegou o papel de outro', 'O código do colega não é gasto.']]],
+    ['Depois de ligado', 'O cartão do Perfil passa a mostrar a situação do envio.', [
+      ['enviado', 'Em dia', 'Mostra quando foi o último envio.'],
+      ['guardado', 'Esperando a internet', 'O aluno continua estudando normalmente.'],
+      ['desligado', 'Desligado pelo professor', 'Acontece quando você cancela o acesso ou o aluno troca de celular.']]]];
+  const $ = (s) => document.querySelector(s);
+  $('#galeria').innerHTML = SECOES.map(([t, p, l]) => `<section class="sec"><h2>${t}</h2><p>${p}</p><div class="grade" style="--n:${l.length}">${l.map(([e, n, d]) =>
+    `<figure><div class="fone"><iframe title="${n}" src="tela.html#${e}" tabindex="-1"></iframe></div><figcaption><h3>${n}</h3><p>${d}</p><button type="button" data-abrir="${e}">Abrir no celular de teste</button></figcaption></figure>`).join('')}</div></section>`).join('');
+  const quadros = [...document.querySelectorAll('.fone iframe')]; const grande = quadros[0];
+  const pedir = (f, o) => f.contentWindow.postMessage({ previa: 'pedir', ...o }, '*');
+  const ajustar = (fone) => { const f = fone.firstElementChild; const e = fone.clientWidth / 390; f.style.transform = `scale(${e})`; fone.style.height = `${760 * e + fone.offsetHeight - fone.clientHeight}px`; };
+  const obs = new ResizeObserver((l) => l.forEach((x) => ajustar(x.target)));
+  document.querySelectorAll('.fone').forEach((f) => { f.style.boxSizing = 'border-box'; ajustar(f); obs.observe(f); });
+  const raiz = document.documentElement;
+  let tema = (raiz.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark' ? 'escuro' : 'claro';
+  let semNet = false;
+  const marcar = () => { [['b-claro', tema === 'claro'], ['b-escuro', tema === 'escuro'], ['b-net', !semNet], ['b-semnet', semNet]].forEach(([i, v]) => $(`#${i}`).setAttribute('aria-pressed', String(v))); };
+  const usarTema = (t) => { tema = t; marcar(); quadros.forEach((f) => pedir(f, { tema })); };
+  addEventListener('message', (e) => { const f = quadros.find((q) => q.contentWindow === e.source); if (f && e.data?.previa === 'pronta') pedir(f, { tema, ...(f === grande ? { semNet } : {}) }); });
+  $('#b-claro').onclick = () => usarTema('claro'); $('#b-escuro').onclick = () => usarTema('escuro');
+  const net = (v) => { semNet = v; marcar(); pedir(grande, { semNet }); };
+  $('#b-net').onclick = () => net(false); $('#b-semnet').onclick = () => net(true);
+  $('#b-certo').onclick = () => pedir(grande, { codigo: 'K7MP-X4TR-9BWE-3HQD', estado: 'digitar' });
+  $('#b-errado').onclick = () => pedir(grande, { codigo: 'R8WC-5NJT-2XKA-Q6VH', estado: 'digitar' });
+  $('#b-inicio').onclick = () => pedir(grande, { codigo: '', estado: 'perfil' });
+  $('#galeria').onclick = (e) => { const b = e.target.closest('[data-abrir]'); if (!b) return; pedir(grande, { estado: b.dataset.abrir });
+    $('#grande').scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+  marcar(); quadros.forEach((f) => pedir(f, { tema }));
+}
+</script>
+</body>
+</html>

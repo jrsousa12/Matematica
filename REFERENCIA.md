@@ -278,6 +278,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **26/12, prévia da tela do código (N2):** `materiais/pranchas-codigo/`, a aprovar; nada no app.
 - **26/12, regras do Firebase (N1):** `firebase/firestore.rules`, 12 testes de ataque no emulador e etapa nova no `antes-do-main`; nada ligado.
 - **26/12, app 2.26.7 e painel 1.18.3 (`main`):** só as correções de segurança, por ordem do professor; três testes instáveis consertados (cantos, imagem, simulado).
 - **26/12, plano do Firebase** aprovado com tudo A; rascunho do termo novo e passo a passo dos projetos (N0); só documentos.
