@@ -1,6 +1,6 @@
 # Plano: laboratório interativo e jogos rápidos
 
-**Situação (27/12/2026):** proposta escrita, **à espera da validação do professor**. Nada foi codificado. São os itens 10 e 11 dos "Ajustes de usabilidade" (tabela no `HANDOFF.md`).
+**Situação (27/12/2026):** **plano validado pelo professor ("tudo recomendado")**. L0 feita: prévia https://claude.ai/artifact/LtrKHWzU2zbagYHB4gtvSb (cópia em `materiais/pranchas-laboratorio/`), **à espera de aprovação**; escolher A (duas abas, recomendada) ou B (tudo na mesma tela). O app ainda não mudou. São os itens 10 e 11 dos "Ajustes de usabilidade" (tabela no `HANDOFF.md`).
 **Regras que valem aqui:** prévia (artefato) aprovada antes do código; uma parte por conversa; tudo no `teste` primeiro; textos e itens de jogo são do professor-autor; laboratórios e jogos continuam fora do domínio, da revisão e do caderno de erros.
 
 ## 1. Como está hoje (medido no código e no app 2.54.0)
@@ -48,7 +48,7 @@
 **Partes, uma por conversa:**
 | Parte | O que entra | Habilidades | Modelo |
 | :---: | :--- | :--- | :--- |
-| L0 | Prévia: tela nova com 1 laboratório funcionando (Pizza), claro e escuro | | Opus |
+| L0 (feita, a aprovar) | Prévia: tela nova com 1 laboratório funcionando (Pizza), claro e escuro | | Opus |
 | L1 | Moldura comum, correção dos 2 defeitos, arquivo dividido por laboratório e Pizza | 9N1.7, 9N1.8, 9N1.9 | Opus |
 | L2 | Loja da porcentagem e Mercadinho | 9N2.3, 9N2.1 | Sonnet |
 | L3 | Equação (1º grau), Medidas | 9A1.1, 9M2.1 | Sonnet |
@@ -71,9 +71,9 @@ Primeiro **conteúdo para o que já existe**, depois jogo novo: a moldura está 
 
 **Não propor de novo:** Relâmpago 60 s (F8.2) e Ligar pares (F8.4), recusados em 16/12/2026.
 
-## 4. O que o professor decide
+## 4. Decidido pelo professor (27/12/2026)
 
-| Nº | Pergunta | Recomendação |
+| Nº | Pergunta | Decisão |
 | :---: | :--- | :--- |
 | 1 | Por onde começar? | L0 e L1 (há defeito a corrigir), depois J1 (serve ao 1º bimestre) |
 | 2 | Os 12 laboratórios ficam? | Sim, reformados aos poucos, na ordem dos bimestres |

@@ -1,6 +1,6 @@
 # Etapa 8 — Jogos rápidos (usam o banco ou listas curtas)
 
-**Continuação (27/12/2026):** reforma e conteúdo novo em `materiais/plano-laboratorios-e-jogos.md` (a validar).
+**Continuação (27/12/2026):** reforma e conteúdo novo em `materiais/plano-laboratorios-e-jogos.md` (validado).
 
 O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jogos"** (onde fica na barra de baixo, moedas e XP dos jogos, molde de rodada comum, como no 5A `app-aluna/js/rodada-jogo.js` e no LB `js/rodada.js`). **Opus** no plano; depois **Sonnet** por jogo.
 
