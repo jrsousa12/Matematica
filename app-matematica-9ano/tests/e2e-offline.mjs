@@ -1,6 +1,7 @@
 // Simula o QA de modo aviao num Android de entrada (tela pequena, CPU lenta).
 // Uso: com o servidor ativo (porta 8080), node tests/e2e-offline.mjs
 import { chromium, devices } from '../../ferramentas/cobertura/navegador.mjs';
+import { marcarNaTela } from './auxiliar-e2e.mjs';
 import { criarCodigoSimulado } from '../js/motor/codigo-simulado.js';
 const URL = process.env.APP_URL || 'http://localhost:8080/';
 let falhas = 0;
@@ -36,13 +37,14 @@ ok((await page.locator('[data-acao=missao]').count()) === 1, 'tour termina na te
 await page.click('[data-acao=missao]'); await page.waitForSelector('#comecar'); await page.click('#comecar'); await page.waitForTimeout(500);
 // Espera a tela aparecer (celular lento e máquina ocupada), em vez de um tempo fixo.
 const chegou = (sel, quantos = 1) => page.waitForFunction(([q, n]) => document.querySelectorAll(q).length === n, [sel, quantos], { timeout: 15000 }).then(() => true, () => false);
-const lerSessao = () => page.evaluate(() => new Promise((res) => { const q = indexedDB.open('app_matematica_9ano');
-  q.onsuccess = () => { const g = q.result.transaction('config').objectStore('config').get('sessao_atual');
-    g.onsuccess = () => res(g.result && g.result.value); }; }));
+const ler = (loja, chave) => page.evaluate(([l, c]) => new Promise((res) => { const q = indexedDB.open('app_matematica_9ano');
+  q.onsuccess = () => { const g = q.result.transaction(l).objectStore(l).get(c); g.onsuccess = () => res(g.result); }; }), [loja, chave]);
+const lerSessao = async () => (await ler('config', 'sessao_atual'))?.value;
+// A questão é sorteada: pode sair qualquer tipo (ordenar, ligar pares...), não só alternativa ou número
+const errar = async () => marcarNaTela(page, await ler('questoes_hab', (await lerSessao()).corrente.questao_id), false);
 for (let i = 0; i < 2; i++) {
-  await page.waitForSelector('#digitado:enabled, .alternativa:enabled'); // espera a questão, não um tempo fixo
-  if (await page.locator('#digitado').count()) { await page.fill('#digitado', '1'); await page.click('#conferir'); }
-  else await page.locator('.alternativa').first().click();
+  await page.waitForSelector('[data-formato] button:enabled'); // espera a questão, não um tempo fixo
+  await errar();
   await page.locator('#proxima').click(); await page.waitForTimeout(400);
 }
 const antes = await lerSessao();
@@ -67,8 +69,7 @@ await page.goto(URL + 'index.html#/praticar/simulado'); await chegou('#codigo-si
 await page.fill('#codigo-simulado', criarCodigoSimulado({ bimestre: 1, mascara: 3, quantidade: 5, semente: 9 }));
 await page.click('#form-simulado button'); await chegou('[data-formato]');
 ok((await page.locator('#titulo-pagina').innerText()) === 'Simulado', 'simulado com código abre offline');
-if (await page.locator('#digitado').count()) { await page.fill('#digitado', '1'); await page.click('#conferir'); }
-else await page.locator('.alternativa').first().click();
+await errar();
 await page.waitForTimeout(600);
 ok((await page.locator('.feedback').count()) === 0 && (await lerSessao()).itens.length === 1, 'simulado offline grava a resposta sem corrigir na hora');
 

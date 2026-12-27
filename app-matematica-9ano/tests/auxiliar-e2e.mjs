@@ -35,6 +35,34 @@ export function conferidor() {
   return { ok, estado };
 }
 
+// Marca na tela a resposta de qualquer tipo de questão, sem esperar correção (serve também para prova sem feedback).
+// certa = true acerta; false erra de propósito.
+export async function marcarNaTela(page, q, certa = true) {
+  if (q.tipo === 'numerica') {
+    await page.fill('#digitado', certa ? q.resposta : '99999'); await page.click('#conferir');
+  } else if (q.tipo === 'verdadeiro_falso') {
+    await page.click(`.alternativa[data-valor="${(q.correta === certa) ? 'V' : 'F'}"]`);
+  } else if (q.tipo === 'ordenar') {
+    await responderOrdenar(page, certa ? q.correta.map(String) : [...q.correta].map(String).reverse());
+  } else if (q.tipo === 'ligar_pares') {
+    const pares = q.correta.map((p) => [String(p[0]), String(p[1])]);
+    for (let i = 0; i < pares.length; i++) {
+      const opcoes = await page.$$eval(`#par-${i} option`, (os) => os.map((o) => o.value).filter(Boolean));
+      const errada = opcoes.find((o) => o !== pares[i][1]);
+      await page.selectOption(`#par-${i}`, certa || i > 0 ? pares[i][1] : errada);
+    }
+    await page.click('#confirmar-tipo');
+  } else if (q.tipo === 'calculo_guiado') {
+    for (let i = 0; i < q.correta.length; i++) await page.fill(`#passo-${i}`, certa || i > 0 ? String(q.correta[i]) : '99999');
+    await page.click('#confirmar-tipo');
+  } else if (q.tipo === 'analise_erro') {
+    const outra = q.linhas.map((_, i) => String(i + 1)).find((v) => v !== String(q.correta));
+    await page.click(`.alternativa[data-valor="${certa ? q.correta : outra}"]`);
+  } else {
+    await page.click(`.alternativa[data-valor="${certa ? q.correta : 'ABCD'.replace(q.correta, '')[0]}"]`);
+  }
+}
+
 // Uma "pessoa" com celular próprio: contexto do navegador, página, relógio simulado e leitura do banco.
 // Modo leve (P1d): fica em "animações completas", para a máquina dos testes, mais lenta, não cortar o que
 // os testes conferem (confete, passos da lição). Só o e2e-modo-leve.mjs passa { modoLeve: true }.
@@ -89,34 +117,10 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
     if (await page.locator('#pular-tour').count()) await page.click('#pular-tour');
     await page.waitForSelector('.trilha-topo');
   };
-  // Responde a questão que está na tela. certa = true acerta; false erra de propósito. Devolve a questão.
-  // Marca a resposta de qualquer tipo, sem esperar correção (serve também para prova sem feedback).
+  // Responde a questão que está na tela, qualquer que seja o tipo. Devolve a questão.
   const marcar = async (certa = true) => {
-    const sess = (await ler('config', 'sessao_atual')).value;
-    const q = await ler('questoes_hab', sess.corrente.questao_id);
-    if (q.tipo === 'numerica') {
-      await page.fill('#digitado', certa ? q.resposta : '99999'); await page.click('#conferir');
-    } else if (q.tipo === 'verdadeiro_falso') {
-      await page.click(`.alternativa[data-valor="${(q.correta === certa) ? 'V' : 'F'}"]`);
-    } else if (q.tipo === 'ordenar') {
-      await responderOrdenar(page, certa ? q.correta.map(String) : [...q.correta].map(String).reverse());
-    } else if (q.tipo === 'ligar_pares') {
-      const pares = q.correta.map((p) => [String(p[0]), String(p[1])]);
-      for (let i = 0; i < pares.length; i++) {
-        const opcoes = await page.$$eval(`#par-${i} option`, (os) => os.map((o) => o.value).filter(Boolean));
-        const errada = opcoes.find((o) => o !== pares[i][1]);
-        await page.selectOption(`#par-${i}`, certa || i > 0 ? pares[i][1] : errada);
-      }
-      await page.click('#confirmar-tipo');
-    } else if (q.tipo === 'calculo_guiado') {
-      for (let i = 0; i < q.correta.length; i++) await page.fill(`#passo-${i}`, certa || i > 0 ? String(q.correta[i]) : '99999');
-      await page.click('#confirmar-tipo');
-    } else if (q.tipo === 'analise_erro') {
-      const outra = q.linhas.map((_, i) => String(i + 1)).find((v) => v !== String(q.correta));
-      await page.click(`.alternativa[data-valor="${certa ? q.correta : outra}"]`);
-    } else {
-      await page.click(`.alternativa[data-valor="${certa ? q.correta : 'ABCD'.replace(q.correta, '')[0]}"]`);
-    }
+    const q = await ler('questoes_hab', (await ler('config', 'sessao_atual')).value.corrente.questao_id);
+    await marcarNaTela(page, q, certa);
     return q;
   };
   const responder = async (certa = true) => {
