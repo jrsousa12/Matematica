@@ -63,7 +63,7 @@ try {
 
   // ---- Celular novo: volta, internet cai no meio, app fechado, nome e progresso igual
   onde = B; await B.P.abrir(); await B.page.waitForSelector('#tenho-codigo'); await B.page.locator('#tenho-codigo').scrollIntoViewIfNeeded(); await B.foto('1-comeco');
-  ok(/vão para ele pela internet, sem o seu nome/.test(await B.texto()), 'o aviso de privacidade fala do envio');
+  ok(/vão pela\s+internet a turma[\s\S]*O seu nome não vai/.test(await B.texto()), 'o aviso de privacidade fala do envio');
   await B.page.click('#tenho-codigo'); await B.titulo('Digite o seu código'); await B.page.click('#voltar-cadastro'); await B.page.waitForSelector('#tenho-codigo');
   await B.page.click('#tenho-codigo'); await B.titulo('Digite o seu código'); await B.digitar(cod('BBBB'));
   let lidos = 0; const pedidosDeDias = []; B.rede.antes = async (u) => { if (u.endsWith(':batchGet')) pedidosDeDias.push(JSON.parse(B.rede.corpos.at(-1)).documents.length); };
