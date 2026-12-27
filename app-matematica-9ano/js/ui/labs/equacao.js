@@ -8,6 +8,7 @@ import { INICIO_2, montarSegundoGrau } from './segundo-grau.js';
 
 export { DESAFIOS } from '../../motor/lab-equacao.js';
 export const INICIO = 'Escolha um número e uma operação. Ela vale para os dois lados.';
+export const inicio = (estado) => (estado.grau === 1 ? INICIO : INICIO_2);
 const nova = (estado, p) => { estado.p = { ...p }; estado.passos = []; estado.n = 1; };
 export const estadoInicial = () => { const e = { exemplo: 0, grau: 1, raizes: { r: -1, s: 3 } }; nova(e, M.EXEMPLOS[0]); return e; };
 export const comecar = (estado, i) => nova(estado, M.DESAFIOS[i].comeco);
@@ -50,7 +51,7 @@ export function montar(palco, extras, { estado, explorar, mexeu }) {
     extras.innerHTML = '';
     if (estado.grau === 1) montarBalanca(lugar, extras, { estado, explorar, mexeu }); else montarSegundoGrau(lugar, estado.raizes, mexeu);
   };
-  ligarEscolha(palco, 'grau', (g) => { estado.grau = Number(g); mostrar(); mexeu(estado.grau === 1 ? INICIO : INICIO_2); });
+  ligarEscolha(palco, 'grau', (g) => { estado.grau = Number(g); mostrar(); mexeu(inicio(estado)); });
   mostrar();
 }
 

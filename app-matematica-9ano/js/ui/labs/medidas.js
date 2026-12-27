@@ -47,9 +47,9 @@ export function montar(palco, extras, { estado, explorar, mexeu }) {
     palco.querySelector('[data-unidade]').textContent = M.unidade(p, explorar ? 'de' : 'para');
     if (!explorar) return;
     ['de', 'para'].forEach((c) => marcarEscolha(palco, c, p[c]));
-    const v = M.ler(p.texto);
-    palco.querySelector('.lab-saida').innerHTML = v === null ? '' : `<strong>= ${M.porExtenso(M.converter(p, v))} ${M.unidade(p, 'para')}</strong>
-      <span>Conta: ${M.conta(p)}</span><span>Notação científica: ${M.cientifica(M.converter(p, v))} ${M.unidade(p, 'para')}</span>`;
+    const r = M.ler(p.texto) === null ? null : M.resultado(p);
+    palco.querySelector('.lab-saida').innerHTML = !r ? '' : `<strong>${r.sinal} ${r.extenso} ${M.unidade(p, 'para')}</strong>
+      <span>Conta: ${M.conta(p)}</span><span>Notação científica: ${r.cientifica} ${M.unidade(p, 'para')}</span>`;
   };
   const mudou = () => { pintar(); mexeu(M.fraseMudou(p)); };
   palco.querySelector('#lab-numero').addEventListener('input', (e) => { p[campo] = e.target.value; mudou(); });

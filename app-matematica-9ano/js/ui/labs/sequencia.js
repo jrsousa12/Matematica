@@ -2,13 +2,15 @@
 // as etapas em ordem com as setas. Contas, etapas e frases em motor/lab-pitagoras.js.
 
 import * as M from '../../motor/lab-pitagoras.js';
+import { copiar } from '../../motor/lab-numeros.js';
 import { esc } from '../comum.js';
 import { arrastar, htmlPasso, ligarPassos, porValor } from './pecas.js';
 
 export { DESAFIOS } from '../../motor/lab-pitagoras.js';
 export const INICIO = 'Arraste a ponta do triângulo, ou use os botões.';
+export const inicio = (estado) => (estado.demonstrar ? 'O quadrado grande e os 4 triângulos são os mesmos nos dois desenhos. O que sobra é igual: a² = b² + c².' : INICIO);
 export const estadoInicial = () => ({ p: { b: 4, c: 3 }, demonstrar: false });
-export const comecar = (estado, i) => { estado.desafio = M.DESAFIOS[i]; estado.p = structuredClone(M.DESAFIOS[i].comeco); };
+export const comecar = (estado, i) => { estado.desafio = M.DESAFIOS[i]; estado.p = copiar(M.DESAFIOS[i].comeco); };
 
 const poligono = (pontos, cor, extra = '') => `<path d="M${pontos.map((q) => q.map((v) => v.toFixed(1)).join(' ')).join('L')}Z" fill="var(${cor})" ${extra}/>`;
 const rotulo = (x, y, t, cor = '--lab-sobre') => `<text x="${x.toFixed(1)}" y="${(y + 5).toFixed(1)}" text-anchor="middle" font-size="15" font-weight="700" fill="var(${cor})">${t}</text>`;
@@ -76,7 +78,7 @@ export function montar(palco, extras, { estado, explorar, mexeu }) {
   extras.querySelector('#lab-porque').addEventListener('click', () => {
     estado.demonstrar = !estado.demonstrar;
     montar(palco, extras, { estado, explorar, mexeu });
-    mexeu(estado.demonstrar ? 'O quadrado grande e os 4 triângulos são os mesmos nos dois desenhos. O que sobra é igual: a² = b² + c².' : INICIO);
+    mexeu(inicio(estado));
     extras.querySelector('#lab-porque').focus();
   });
   if (estado.demonstrar) return;
@@ -97,10 +99,10 @@ export function montar(palco, extras, { estado, explorar, mexeu }) {
   };
   ligarPassos(palco, (k, v) => por(estado.p.b + (k === 'b' ? v : 0), estado.p.c + (k === 'c' ? v : 0)));
   // O que conta é quanto o dedo andou desde o toque: para a direita cresce b, para cima cresce c
-  let inicio;
+  let base;
   arrastar(svg, (x, y, comeco) => {
-    if (comeco) inicio = { x, y, ...estado.p };
-    por(inicio.b + Math.round((x - inicio.x) / 14), inicio.c - Math.round((y - inicio.y) / 14));
+    if (comeco) base = { x, y, ...estado.p };
+    por(base.b + Math.round((x - base.x) / 14), base.c - Math.round((y - base.y) / 14));
   });
   pintar();
 }

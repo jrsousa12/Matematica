@@ -3,13 +3,13 @@
 
 import * as M from '../../motor/lab-cartesiano.js';
 import { arrastar, htmlEscolha, htmlPasso, ligarEscolha, ligarPassos, marcarEscolha, porValor } from './pecas.js';
-import { numero } from '../../motor/lab-numeros.js';
+import { copiar, numero } from '../../motor/lab-numeros.js';
 import { plano } from './plano.js';
 
 export { DESAFIOS } from '../../motor/lab-cartesiano.js';
 export const INICIO = 'Arraste os pontos A e B.';
 export const estadoInicial = () => ({ p: { a: [-3, -2], b: [1, 1] }, qual: 'b' });
-export const comecar = (estado, i) => { estado.p = structuredClone(M.DESAFIOS[i].comeco); estado.qual = 'b'; };
+export const comecar = (estado, i) => { estado.p = copiar(M.DESAFIOS[i].comeco); estado.qual = 'b'; };
 
 const Q = plano([0, 0], M.LIMITE + 0.6);
 

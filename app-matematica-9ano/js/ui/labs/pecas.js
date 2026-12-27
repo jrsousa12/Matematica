@@ -29,14 +29,18 @@ export function ligarEscolha(raiz, nome, aoEscolher) {
   raiz.querySelectorAll(`[data-escolha="${nome}"] [data-opcao]`).forEach((b) => b.addEventListener('click', () => aoEscolher(b.dataset.opcao)));
 }
 
-// Arrastar num desenho: aoPonto(x, y, comeco) recebe o ponto nas medidas do viewBox; o dedo pode sair do desenho sem soltar
-export function arrastar(svg, aoPonto) {
+// Arrastar num desenho: aoPonto(x, y, comeco) recebe o ponto nas medidas do viewBox; o dedo pode sair do desenho sem soltar.
+// vale(x, y), se houver, diz se o toque começou num lugar que se arrasta
+export function arrastar(svg, aoPonto, vale = () => true) {
   let ativo = false;
-  const levar = (e, comeco) => {
+  const ponto = (e) => {
     const r = svg.getBoundingClientRect(); const v = svg.viewBox.baseVal;
-    aoPonto(((e.clientX - r.left) / r.width) * v.width, ((e.clientY - r.top) / r.height) * v.height, comeco);
+    return [((e.clientX - r.left) / r.width) * v.width, ((e.clientY - r.top) / r.height) * v.height];
   };
-  svg.addEventListener('pointerdown', (e) => { svg.setPointerCapture(e.pointerId); ativo = true; levar(e, true); });
-  svg.addEventListener('pointermove', (e) => { if (ativo) levar(e, false); });
+  svg.addEventListener('pointerdown', (e) => {
+    ativo = vale(...ponto(e));
+    if (ativo) { svg.setPointerCapture(e.pointerId); aoPonto(...ponto(e), true); }
+  });
+  svg.addEventListener('pointermove', (e) => { if (ativo) aoPonto(...ponto(e), false); });
   ['pointerup', 'pointercancel'].forEach((ev) => svg.addEventListener(ev, () => { ativo = false; }));
 }

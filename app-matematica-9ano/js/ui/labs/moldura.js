@@ -1,5 +1,5 @@
 // Moldura dos laboratórios reformados (L1): abas Explorar e Desafios, "O que mudou?", correção, moedas e caminho da lição.
-// Cada laboratório exporta: DESAFIOS (texto, comeco, ok, certo, errado), INICIO (frase), estadoInicial() e
+// Cada laboratório exporta: DESAFIOS (texto, comeco, ok, certo, errado), INICIO (frase; ou inicio(estado), se depende dele), estadoInicial() e
 // montar(palco, extras, { estado, explorar, mexeu }), que desenha as peças e chama mexeu(frase) quando o aluno mexe.
 // A moldura nunca redesenha o palco durante o toque: quem arrasta não perde a peça.
 
@@ -109,7 +109,9 @@ export async function abrirLab(container, lab, proximo, { voltando = false } = {
     if (b.dataset.faz) { acoes[b.dataset.faz](); return; }
     if (b.dataset.aba === aba) return;
     aba = b.dataset.aba;
-    if (aba === 'desafios') comecar(indice); else desenhar();
+    if (aba === 'desafios') { comecar(indice); return; }
+    frase = modulo.inicio?.(estado) ?? modulo.INICIO; // a frase dos desafios não serve aqui
+    desenhar();
   });
   const usar = () => avisarConquistas('usados', `lab-${lab.id}`); // só abrir não conta: precisa mexer
   $('palco').addEventListener('click', usar, { once: true });

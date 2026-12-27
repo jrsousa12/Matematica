@@ -32,7 +32,7 @@ await L.desafios('sequencia', [
 ]);
 await page.click('[data-faz=refazer]'); await page.focus('[data-mover="1"][data-v="-1"]'); await page.keyboard.press('Enter');
 ok(await page.evaluate(() => document.activeElement.dataset.mover === '0' && document.activeElement.dataset.v === '1'), 'Pitágoras: pelo teclado, o foco acompanha a etapa');
-await L.aba('explorar'); ok(await conta() === 'a = √25 = 5', 'Pitágoras: dos desafios para o Explorar');
+await L.aba('explorar'); ok(await conta() === 'a = √25 = 5' && /Arraste a ponta/.test(await frase()), 'Pitágoras: dos desafios para o Explorar, com a frase de início');
 await L.estreito('sequencia');
 
 // Quem é este?
@@ -99,6 +99,7 @@ await foto('equacao-2-grau');
 await page.setViewportSize({ width: 320, height: 640 });
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), '2º grau: 320 px sem rolar para o lado');
 await page.setViewportSize({ width: 390, height: 800 });
-await escolher('grau', '1'); ok(await conta() === '2x + 6 = 14', '2º grau: volta para a balança');
+await L.aba('desafios'); await L.aba('explorar'); ok(/Arraste as raízes/.test(await frase()), '2º grau: voltando dos desafios, a frase é a do 2º grau');
+await escolher('grau', '1'); ok(/x.* = /.test(await conta()) && await page.isVisible('#lab-outra') && /Escolha um número/.test(await frase()), '2º grau: volta para a balança');
 
 await L.fim();

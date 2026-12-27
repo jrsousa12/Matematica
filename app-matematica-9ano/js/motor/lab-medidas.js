@@ -27,15 +27,23 @@ const limpo = (v) => Number(v.toPrecision(12)); // 2,4 x 1000 sem a sujeira do c
 export const converter = (p, v) => limpo(p.para >= p.de ? v * fator(p) : v / fator(p));
 export const unidade = (p, qual) => GRANDEZAS[p.grandeza].unidades[p[qual]];
 
+// Minutos em horas e afins podem não fechar (100 min = 1,666... h): aí o resultado é aproximado e sai com 4 algarismos
+export function resultado(p) {
+  const v = ler(p.texto); const r = converter(p, v);
+  const exato = p.para >= p.de || Math.abs(r * fator(p) - v) <= v * 1e-13;
+  const mostrado = exato ? r : Number(r.toPrecision(4));
+  return { sinal: exato ? '=' : '≈', extenso: porExtenso(mostrado), cientifica: cientifica(mostrado) };
+}
+
 const SOBRE = '⁰¹²³⁴⁵⁶⁷⁸⁹';
 export function cientifica(v) {
   if (!v) return '0';
-  const [m, e] = v.toExponential(4).split('e');
-  return `${numero(Number(m), 4)} × 10${Number(e) < 0 ? '⁻' : ''}${[...String(Math.abs(e))].map((d) => SOBRE[d]).join('')}`;
+  const [m, e] = v.toExponential(11).split('e');
+  return `${numero(Number(m), 11)} × 10${Number(e) < 0 ? '⁻' : ''}${[...String(Math.abs(e))].map((d) => SOBRE[d]).join('')}`;
 }
 
-// Número comprido demais para a tela sai só em notação científica
-export const porExtenso = (v) => (v && v < 1e-6 ? cientifica(v) : numero(v, 9));
+// Número pequeno demais para a tela sai só em notação científica
+export const porExtenso = (v) => (v && v < 1e-6 ? cientifica(v) : numero(v, 18));
 
 export function conta(p) {
   if (p.de === p.para) return 'mesma unidade';
@@ -59,6 +67,7 @@ const desafio = (comeco, texto, certo, armadilha) => {
       const v = ler(p.resposta);
       if (v === null) return 'Digite a resposta com um número, como 2,4 ou 150.';
       if (v === armadilha.valor) return armadilha.texto;
+      if (v === ler(comeco.texto)) return 'Você repetiu o número do enunciado. Mudando a unidade, o número também muda.';
       const sobe = comeco.para < comeco.de;
       const menor = v < ler(comeco.texto);
       if (sobe !== menor) return `Em ${unidade(comeco, 'para')}, o número tem de ficar ${sobe ? 'menor' : 'maior'}: a unidade é ${sobe ? 'maior' : 'menor'}.`;

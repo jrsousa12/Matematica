@@ -2,13 +2,13 @@
 // valores em ordem. Nos desafios as medidas ficam escondidas: o aluno calcula e confere. Contas em motor/lab-barras.js.
 
 import * as M from '../../motor/lab-barras.js';
-import { numero } from '../../motor/lab-numeros.js';
+import { copiar, numero } from '../../motor/lab-numeros.js';
 import { arrastar, htmlEscolha, htmlPasso, ligarEscolha, ligarPassos, marcarEscolha, porValor } from './pecas.js';
 
 export { DESAFIOS } from '../../motor/lab-barras.js';
 export const INICIO = 'Arraste uma barra para cima ou para baixo.';
 export const estadoInicial = () => ({ p: { valores: [4, 7, 3, 9, 7] }, qual: 0 });
-export const comecar = (estado, i) => { estado.p = structuredClone(M.DESAFIOS[i].comeco); estado.qual = 0; };
+export const comecar = (estado, i) => { estado.p = copiar(M.DESAFIOS[i].comeco); estado.qual = 0; };
 
 const [ALTO, BASE, LARG] = [22, 172, 60]; // topo do valor 10, linha do zero e largura de cada coluna
 const y = (v) => BASE - (v / M.MAXIMO) * (BASE - ALTO);
@@ -54,6 +54,6 @@ export function montar(palco, extras, { estado, explorar, mexeu }) {
   arrastar(svg, (px, py, comeco) => {
     const i = comeco ? Math.max(0, Math.min(4, Math.floor((px - 10) / LARG))) : estado.qual;
     por(i, Math.round(((BASE - py) / (BASE - ALTO)) * M.MAXIMO));
-  });
+  }, (_, py) => py < BASE + 14); // a reta de baixo só mostra: tocar nela não mexe nas barras
   pintar();
 }

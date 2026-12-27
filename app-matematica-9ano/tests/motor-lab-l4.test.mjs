@@ -52,6 +52,7 @@ test('sorte: desafios', () => {
   assert.match(a.errado(S.lancar(a.comeco, 99, cada(2))), /Foram 99/); assert.match(a.errado(S.lancar(a.comeco, 100, cada(3))), /está em 34%/);
   assert.deepEqual([S.mudarPalpite(b.comeco, 1).palpite, S.mudarPalpite(b.comeco, -1).palpite], [5, 0]);
   assert.ok(b.ok({ ...b.comeco, palpite: 10 })); assert.match(b.certo(), /60 ÷ 6 = 10/); assert.match(b.errado({ palpite: 5 }), /pouco/); assert.match(b.errado({ palpite: 30 }), /muito/);
+  for (const [vezes, certos, vale] of [[300, 41, true], [310, 61, true], [300, 40, false], [310, 62, false], [299, 50, false]]) assert.equal(c.ok({ ...c.comeco, vezes, certos }), vale, `${certos} em ${vezes}`);
   const seis = S.lancar(c.comeco, 300, cada(6)); assert.ok(c.ok(seis)); assert.match(c.certo(seis), /16,7%/); assert.equal(c.ok(S.lancar(c.comeco, 300, cada(2))), false);
 });
 

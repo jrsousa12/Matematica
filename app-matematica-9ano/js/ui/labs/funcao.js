@@ -51,11 +51,11 @@ export function montar(palco, extras, { estado, explorar, mexeu }) {
   };
   ligarPassos(palco, (k, v) => por(M.mudar(estado.p, k, v)));
   ligarEscolha(palco, 'tipo', (t) => por(M.trocarTipo(estado.p, t)));
-  let inicio;
+  let base;
   arrastar(svg, (px, py, comeco) => {
     const y = Q.de(px, py)[1];
-    if (comeco) inicio = y - M.corteY(estado.p);
-    por(M.subir(estado.p, Math.round(y - inicio)));
+    if (comeco) base = y - M.corteY(estado.p);
+    por(M.subir(estado.p, Math.round(y - base)));
   });
   pintar();
 }

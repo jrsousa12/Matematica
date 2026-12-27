@@ -39,19 +39,20 @@ export function fraseMudou(p) {
   return `Saiu ${evento} em ${numero(p.certos)} de ${numero(p.vezes)}: ${porcento(frequencia(p))}. ${dica}`;
 }
 
-const perto = (minimo, folga) => (p) => p.vezes >= minimo && Math.abs(frequencia(p) - teorica(p)) <= folga;
+// Compara o número como o aluno o lê na tela (1 casa), com os limites escritos no pedido
+const entreLimites = (minimo, de, ate) => (p) => { const f = Math.round(frequencia(p) * 10) / 10; return p.vezes >= minimo && f >= de && f <= ate; };
 const faltaPerto = (minimo) => (p) => (p.vezes < minimo ? `Foram ${numero(p.vezes)} lançamentos. Faça pelo menos ${minimo}.`
   : `A frequência está em ${porcento(frequencia(p))}. Lance mais e veja a linha se aproximar da tracejada.`);
 
 export const DESAFIOS = [
   { texto: 'Lance a moeda 100 vezes ou mais, até a cara ficar entre 45% e 55%.', comeco: zerar('moeda'), modo: 'lancar',
-    ok: perto(100, 5), errado: faltaPerto(100),
+    ok: entreLimites(100, 45, 55), errado: faltaPerto(100),
     certo: (p) => `Saiu cara em ${porcento(frequencia(p))} dos ${numero(p.vezes)} lançamentos, perto dos 50% esperados.` },
   { texto: 'Um dado será lançado 60 vezes. Quantas vezes você espera que saia o 6? Dê o seu palpite.', comeco: zerar('dado'), modo: 'palpite',
     ok: (p) => p.palpite === 10,
     certo: () => 'O 6 é 1 das 6 faces: 60 ÷ 6 = 10. Na prática pode sair um pouco mais ou um pouco menos.',
     errado: (p) => `${p.palpite} em 60 ${p.palpite < 10 ? 'é pouco' : 'é muito'}. O 6 é uma das 6 faces, e todas têm a mesma chance.` },
   { texto: 'Lance o dado 300 vezes ou mais, até o 6 ficar entre 13,7% e 19,7%.', comeco: zerar('dado'), modo: 'lancar',
-    ok: perto(300, 3), errado: faltaPerto(300),
+    ok: entreLimites(300, 13.7, 19.7), errado: faltaPerto(300),
     certo: (p) => `O 6 saiu em ${porcento(frequencia(p))} dos ${numero(p.vezes)} lançamentos. A probabilidade é 1/6, cerca de 16,7%.` }
 ];

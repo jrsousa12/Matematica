@@ -2,12 +2,13 @@
 // Contas e frases em motor/lab-mercadinho.js. Nos desafios o total fica escondido: o aluno calcula e confere.
 
 import * as M from '../../motor/lab-mercadinho.js';
+import { copiar } from '../../motor/lab-numeros.js';
 import { htmlEscolha, htmlPasso, ligarEscolha, ligarPassos, marcarEscolha, porValor } from './pecas.js';
 
 export { DESAFIOS } from '../../motor/lab-mercadinho.js';
 export const INICIO = 'Escolha o orçamento e ponha produtos no carrinho.';
 export const estadoInicial = () => ({ p: { orcamento: 60, q: [1, 2, 0, 0] } });
-export const comecar = (estado, i) => { estado.p = structuredClone(M.DESAFIOS[i].comeco); };
+export const comecar = (estado, i) => { estado.p = copiar(M.DESAFIOS[i].comeco); };
 
 const CORES = ['--lab-a', '--lab-b', '--lab-c', '--lab-d'];
 const L = 300;

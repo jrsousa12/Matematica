@@ -61,6 +61,8 @@ await L.estreito('sorte');
 await L.abrir('barras');
 const barras = () => page.getAttribute('#lab-palco svg', 'aria-label');
 ok(/Média\s+6\s+Mediana\s+7\s+Moda\s+7/.test(await valores()), 'barras: média 6, mediana 7 e moda 7');
+await L.arrastar('#lab-palco svg', [[160, 250], [160, 200]]);
+ok(/4, 7, 3, 9, 7$/.test(await barras()), 'barras: tocar na reta numérica não mexe nas barras');
 const vistos = [];
 await L.arrastar('#lab-palco svg', [[100, 67], [100, 100], [130, 130], [200, 172], [100, 190], [100, 60], [100, 5]], async () => vistos.push(await valor('v')));
 ok(vistos.includes('0') && vistos.at(-1) === '10' && /4, 10, 3, 9, 7$/.test(await barras()), `barras: a 2ª barra vai de ponta a ponta, só ela (${vistos})`);

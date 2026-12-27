@@ -1,9 +1,9 @@
 # Plano: laboratório interativo e jogos rápidos
 
-**Situação (27/12/2026):** **plano validado pelo professor ("tudo recomendado")**. Prévia https://claude.ai/artifact/LtrKHWzU2zbagYHB4gtvSb (cópia em `materiais/pranchas-laboratorio/`) seguida na **opção A (duas abas)**. **L0 e L1 feitas (app 2.55.0, `teste`)**; próxima: L2. São os itens 10 e 11 dos "Ajustes de usabilidade" (tabela no `HANDOFF.md`).
+**Situação (27/12/2026):** **plano validado pelo professor ("tudo recomendado")**. Prévia https://claude.ai/artifact/LtrKHWzU2zbagYHB4gtvSb (cópia em `materiais/pranchas-laboratorio/`) seguida na **opção A (duas abas)**. **L0 a L6 feitas (app 2.56.0)**; próxima: J1. São os itens 10 e 11 dos "Ajustes de usabilidade" (tabela no `HANDOFF.md`).
 **Regras que valem aqui:** prévia (artefato) aprovada antes do código; uma parte por conversa; tudo no `teste` primeiro; textos e itens de jogo são do professor-autor; laboratórios e jogos continuam fora do domínio, da revisão e do caderno de erros.
 
-## 1. Como está hoje (medido no código e no app 2.54.0)
+## 1. Como estava antes da reforma (medido no código e no app 2.54.0)
 
 ### Laboratórios: 12, em `js/ui/labs-jogos.js`
 | Laboratório | O que faz hoje | Falta |
@@ -50,13 +50,13 @@
 | :---: | :--- | :--- | :--- |
 | L0 ✅ | Prévia: tela nova com 1 laboratório funcionando (Pizza), claro e escuro | | Opus |
 | L1 ✅ 27/12 | Moldura comum, correção dos 2 defeitos, arquivo dividido por laboratório e Pizza | 9N1.7, 9N1.8, 9N1.9 | Opus |
-| L2 | Loja da porcentagem e Mercadinho | 9N2.3, 9N2.1 | Sonnet |
-| L3 | Equação (1º grau), Medidas | 9A1.1, 9M2.1 | Sonnet |
-| L4 | Espaço amostral, Simulador de sorte, Barras (média e mediana) | 9E2.4, 9E1.5 | Sonnet |
-| L5 | Pitágoras (ordenar a demonstração) e Quem é este? | 9G2.4, 9A1.8 | Sonnet |
-| L6 | Plano cartesiano, Gráfico de função e equação do 2º grau | 9G2.8, 9A1.5, 9A1.8, 9A1.7 | Sonnet |
+| L2 ✅ 27/12 | Loja da porcentagem e Mercadinho | 9N2.3, 9N2.1 | Sonnet |
+| L3 ✅ 27/12 | Equação (1º grau), Medidas | 9A1.1, 9M2.1 | Sonnet |
+| L4 ✅ 27/12 | Espaço amostral, Simulador de sorte, Barras (média e mediana) | 9E2.4, 9E1.5 | Sonnet |
+| L5 ✅ 27/12 | Pitágoras (ordenar a demonstração) e Quem é este? | 9G2.4, 9A1.8 | Sonnet |
+| L6 ✅ 27/12 | Plano cartesiano, Gráfico de função e equação do 2º grau | 9G2.8, 9A1.5, 9A1.8, 9A1.7 | Sonnet |
 
-**Como reformar um laboratório (receita da L1):** contas, frases e `DESAFIOS` em `js/motor/lab-<id>.js`; tela em `js/ui/labs/<id>.js` com `INICIO`, `estadoInicial()`, `comecar(estado, i)` e `montar(palco, extras, { estado, explorar, mexeu })`; em `LABS` (`js/ui/labs-jogos.js`), acrescentar `habilidade`, `licao` e `carregar`, e tirar dali a versão antiga. A resposta do aluno fica em `estado.p`. Abas, correção, moedas e lição são da moldura. Os antigos ficam em `labs-jogos.js` até a vez deles.
+**Como reformar um laboratório (receita da L1):** contas, frases e `DESAFIOS` em `js/motor/lab-<id>.js`; tela em `js/ui/labs/<id>.js` com `INICIO`, `estadoInicial()`, `comecar(estado, i)` e `montar(palco, extras, { estado, explorar, mexeu })`; em `LABS` (`js/ui/labs-jogos.js`), acrescentar `habilidade`, `licao` e `carregar`, e tirar dali a versão antiga. A resposta do aluno fica em `estado.p`. Abas, correção, moedas e lição são da moldura. Peças prontas (− e +, escolha, arrastar) em `js/ui/labs/pecas.js`; plano cartesiano em `js/ui/labs/plano.js`; testes com `tests/auxiliar-labs.mjs`.
 
 A ordem segue os bimestres: L1 e L2 servem ao 1º, L3 e L4 ao 2º, L5 ao 3º e L6 ao 4º.
 

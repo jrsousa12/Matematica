@@ -2,12 +2,13 @@
 // Contas e frases em motor/lab-espaco.js.
 
 import * as M from '../../motor/lab-espaco.js';
+import { copiar } from '../../motor/lab-numeros.js';
 import { htmlEscolha, ligarEscolha, marcarEscolha } from './pecas.js';
 
 export { DESAFIOS } from '../../motor/lab-espaco.js';
 export const INICIO = 'Escolha o experimento e toque nos resultados.';
 export const estadoInicial = () => ({ p: { experimento: 'moedas', marcados: [] } });
-export const comecar = (estado, i) => { estado.p = structuredClone(M.DESAFIOS[i].comeco); };
+export const comecar = (estado, i) => { estado.p = copiar(M.DESAFIOS[i].comeco); };
 
 const PONTOS = { 1: [[0, 0]], 2: [[-1, -1], [1, 1]], 3: [[-1, -1], [0, 0], [1, 1]], 4: [[-1, -1], [1, 1], [-1, 1], [1, -1]],
   5: [[-1, -1], [1, 1], [-1, 1], [1, -1], [0, 0]], 6: [[-1, -1], [1, 1], [-1, 1], [1, -1], [-1, 0], [1, 0]] };

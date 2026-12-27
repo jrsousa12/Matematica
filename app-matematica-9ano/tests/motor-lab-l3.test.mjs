@@ -53,12 +53,20 @@ test('medidas: conversões conferidas na ida e na volta', () => {
   assert.deepEqual([M.conta(de('tempo', 0, 1)), M.conta(de('area', 2, 1)), M.conta(de('area', 1, 1))], ['× 60', '÷ 10.000', 'mesma unidade']);
 });
 
+test('medidas: o resultado é exato, ou diz que é aproximado', () => {
+  const r = (g, a, b, texto) => Object.values(M.resultado({ ...de(g, a, b), texto })).join(' | ');
+  assert.equal(r('comprimento', 0, 1, '123,456'), '= | 123.456 | 1,23456 × 10⁵');
+  assert.equal(r('comprimento', 0, 1, '99,99999'), '= | 99.999,99 | 9,999999 × 10⁴');
+  assert.equal(r('comprimento', 3, 0, '1,23456'), '= | 0,00000123456 | 1,23456 × 10⁻⁶');
+  assert.equal(r('tempo', 1, 0, '100'), '≈ | 1,667 | 1,667 × 10⁰'); assert.equal(r('tempo', 1, 0, '90'), '= | 1,5 | 1,5 × 10⁰');
+});
+
 test('medidas: frases e desafios', () => {
   assert.match(M.fraseMudou(de('comprimento', 0, 1)), /m é menor que km.*multiplica por 1\.000/); assert.match(M.fraseMudou(de('comprimento', 1, 0)), /km é maior que m.*divide/);
   assert.match(M.fraseMudou({ ...de('tempo', 0, 1), texto: '' }), /Digite/); assert.match(M.fraseMudou(de('tempo', 1, 1)), /não muda/);
   const [a, b, c] = M.DESAFIOS; const r = (d, resposta) => ({ ...d.comeco, resposta });
   assert.ok(a.ok(r(a, '3.500')) && a.ok(r(a, '3500,0')) && b.ok(r(b, '0,75')) && b.ok(r(b, '.75')) === false && c.ok(r(c, '20.000')));
   M.DESAFIOS.forEach((d) => { assert.equal(d.ok(d.comeco), false); assert.ok(d.certo().length > 20); assert.match(d.errado(d.comeco), /Digite a resposta/); });
-  assert.match(a.errado(r(a, '350')), /× 100/); assert.match(a.errado(r(a, '0,0035')), /tem de ficar maior/); assert.match(a.errado(r(a, '35000')), /casas/);
+  assert.match(a.errado(r(a, '3,5')), /repetiu/); assert.match(c.errado(r(c, '2')), /repetiu/); assert.match(a.errado(r(a, '350')), /× 100/); assert.match(a.errado(r(a, '0,0035')), /tem de ficar maior/); assert.match(a.errado(r(a, '35000')), /casas/);
   assert.match(b.errado(r(b, '7,5')), /÷ 100/); assert.match(b.errado(r(b, '750000')), /tem de ficar menor/); assert.match(c.errado(r(c, '200')), /quadrado de 100/);
 });

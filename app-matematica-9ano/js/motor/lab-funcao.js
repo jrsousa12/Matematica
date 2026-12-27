@@ -39,7 +39,7 @@ export function raizes(p) {
 }
 export const vertice = (p) => { const x = -p.b / (2 * p.a) || 0; return [x, valor(p, x)]; };
 const aprox = (v) => numero(v, 2);
-export const textoRaizes = (p) => raizes(p).map(aprox).join(' e ') || 'não há';
+export const textoRaizes = (p) => (lei(p) === 'f(x) = 0' ? 'em todos os pontos' : raizes(p).map(aprox).join(' e ') || 'não há');
 
 export function fraseMudou(antes, p) {
   if (p.tipo !== antes.tipo) return p.tipo === 'reta' ? 'Sem x², o gráfico é uma reta.' : 'Com x², o gráfico é uma parábola.';

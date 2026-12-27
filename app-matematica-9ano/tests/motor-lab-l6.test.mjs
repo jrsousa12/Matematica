@@ -28,7 +28,7 @@ const reta = (a, b) => ({ tipo: 'reta', a, b, c: 0 }); const par = (a, b, c) => 
 test('função: lei, raízes e vértice', () => {
   assert.deepEqual([reta(1, 2), reta(-2, 3), reta(0, 0), reta(0, -4), par(1, -4, 3), par(-1, 0, 4), par(2, 1, 0)].map(F.lei), ['f(x) = x + 2', 'f(x) = −2x + 3', 'f(x) = 0', 'f(x) = −4', 'f(x) = x² − 4x + 3', 'f(x) = −x² + 4', 'f(x) = 2x² + x']);
   assert.deepEqual([F.raizes(reta(2, -3)), F.raizes(reta(0, 1)), F.raizes(par(1, -4, 3)), F.raizes(par(1, -2, 1)), F.raizes(par(1, 0, 1))], [[1.5], [], [1, 3], [1], []]);
-  assert.deepEqual([F.vertice(par(1, -4, 3)), F.textoRaizes(par(1, 0, 1)), F.textoRaizes(par(1, 0, -2))], [[2, -1], 'não há', '−1,41 e 1,41']);
+  assert.deepEqual([F.vertice(par(1, -4, 3)), F.textoRaizes(par(1, 0, 1)), F.textoRaizes(reta(0, 0)), F.textoRaizes(par(1, 0, -2))], [[2, -1], 'não há', 'em todos os pontos', '−1,41 e 1,41']);
   for (let a = -3; a <= 3; a++) for (let b = -6; b <= 6; b++) for (let c = -6; c <= 6; c++) if (a) for (const x of F.raizes(par(a, b, c))) assert.ok(Math.abs(F.valor(par(a, b, c), x)) < 1e-9);
 });
 
