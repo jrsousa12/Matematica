@@ -145,12 +145,13 @@ export function montarMissao(completo, rand = Math.random) {
 }
 
 // Treino livre: 8 questões de uma habilidade aberta escolhida pelo aluno.
-export function montarTreino(estado, habilidade, rand = Math.random, quantas = TAMANHO_MISSAO) {
+// curvaFixa: dificuldade de cada posição no lugar da curva da habilidade (missão extra, recomposicao.js).
+export function montarTreino(estado, habilidade, rand = Math.random, quantas = TAMANHO_MISSAO, curvaFixa = null) {
   const ix = indice(estado);
   if (!ix.ordem.includes(habilidade)) return null;
   const usadas = new Set();
   const itens = preencher({ estado: { ...estado, fila: [] }, ix, prio: [habilidade], quantas,
-    usadas, posicoes: Array.from({ length: quantas }, (_, i) => i), rand })
+    usadas, posicoes: Array.from({ length: quantas }, (_, i) => i), rand, curvaFixa })
     .map((i) => ({ ...i, origem: 'treino' }));
   return itens.length ? { itens, habilidade_atual: habilidade } : null;
 }

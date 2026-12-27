@@ -33,7 +33,7 @@ function htmlArea(a) {
     <p class="pequeno suave">${a.ganhos} de ${a.niveis.length} selos</p>
     <div class="barra-progresso" aria-hidden="true"><span style="width:${pct}%"></span></div>
     <p class="pequeno">${textoProximo(a)}</p>
-    <div class="selos-grade">${a.niveis.map((n) => `<button type="button" class="selo-botao" data-selo="${a.id}-${n.nivel}">
+    <div class="selos-grade">${a.niveis.map((n) => `<button type="button" class="selo-botao clicavel" data-selo="${a.id}-${n.nivel}">
       ${desenhoSelo(a.id, n.nivel, { ganho: n.ganho })}<strong>${n.nome}</strong>
       <span class="suave">${n.ganho ? 'Ganho' : `${n.meta} ${n.meta === 1 ? 'perfeita' : 'perfeitas'}`}</span></button>`).join('')}</div>
   </section>`;

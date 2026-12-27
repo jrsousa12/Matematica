@@ -32,8 +32,19 @@
 .botao-dica { justify-self: start; }
 
 /* Perfil (V6.7): brasão do nível e "Seu céu" */
-.nivel-perfil { display: grid; gap: var(--esp-2); text-align: center; }
-.nivel-perfil__brasao { justify-self: center; }
+.nivel-perfil { display: flex; flex-direction: column; gap: var(--esp-2); text-align: center; } /* flex: na grade o brasão não prende no alto */
+.nivel-perfil__palco { display: grid; justify-items: center; gap: var(--esp-1); }
+.nivel-perfil__brasao { padding: 0; border: 0; background: none; border-radius: var(--raio); cursor: pointer; }
+.nivel-perfil__brasao:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+.nivel-perfil--monta .nivel-perfil__palco { position: sticky; top: calc(60px + env(safe-area-inset-top)); z-index: 2; padding: var(--esp-2);
+  border-radius: var(--raio); background: linear-gradient(var(--bau-ceu-1), var(--bau-ceu-2)); }
+.nivel-perfil--monta .brasao { width: 150px; height: 150px; }
+.nivel-perfil--menor.nivel-perfil--monta .nivel-perfil__palco { grid-template-columns: auto auto; justify-content: space-between; align-items: center; }
+.nivel-perfil--menor.nivel-perfil--monta .brasao { width: 60px; height: 60px; }
+.brasao-abas { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-2); margin: var(--esp-2) 0; }
+.brasao-abas button { min-height: 44px; border: 2px solid var(--cor-contorno, var(--cor-borda)); border-radius: 12px; background: var(--cor-superficie);
+  color: var(--cor-texto); font: inherit; font-weight: 700; cursor: pointer; }
+.brasao-abas [aria-selected="true"] { background: var(--cor-primaria); color: var(--cor-superficie); }
 .nivel-perfil__nome { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); }
 .brasao { display: block; width: 180px; height: 180px; }
 .brasao__nome { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); fill: var(--ic-branco, #fff); }

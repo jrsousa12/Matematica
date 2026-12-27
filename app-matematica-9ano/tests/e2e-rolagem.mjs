@@ -54,7 +54,8 @@ await page.click('.barra-inferior [data-aba="perfil"]'); await titulo('Perfil');
 ok(await y() === 0, 'pela barra de baixo, o Perfil abre no topo');
 
 // Troféus vindos do Resultado: abre na seção; na volta, vale o lugar em que o aluno estava
-await page.evaluate(() => { location.hash = '#/perfil/trofeus'; }); await titulo('Perfil');
+await page.evaluate(() => { location.hash = '#/perfil/trofeus'; });
+await page.waitForFunction(() => scrollY > 200 && document.querySelector('#sec-trofeus[open]')); // o app rola até a seção logo depois de abrir
 const loja = await rolarAte('#bloco-loja');
 await page.click('#bloco-loja'); await titulo('Loja');
 await page.goBack(); await titulo('Perfil');
@@ -90,6 +91,7 @@ await page.locator('.estudar-achado').first().click();
 await page.waitForFunction(() => !location.hash.startsWith('#/estudar'));
 await page.waitForTimeout(500);
 await page.goBack(); await titulo('Estudar');
+await page.locator('.estudar-achado').first().waitFor().catch(() => {});
 ok(await page.inputValue('#busca-estudar') === 'potência' && await page.locator('.estudar-achado').count() > 0, 'Estudar: a busca e os resultados continuam lá');
 
 ok(P.erros.length === 0, 'sem erros no console: ' + P.erros.join(' | '));

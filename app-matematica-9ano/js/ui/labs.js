@@ -21,7 +21,8 @@ export async function render(container, params) {
         <div class="labs-grade">
           ${LABS.map((l) => `<button type="button" class="lab-card ${l.id === ativo ? 'lab-card--ativo' : ''}" data-lab="${l.id}">${miniatura(l.id)}
             <span class="lab-card__texto"><strong>${esc(l.titulo)}</strong>
-            <span class="pequeno suave">${esc(l.sub)}</span></span>
+            <span class="pequeno suave">${esc(l.sub)}</span>
+            ${l.id === ativo ? '<span class="ver ver--aberto">Aberto</span>' : '<span class="ver" aria-hidden="true">Abrir</span>'}</span>
           </button>`).join('')}
         </div>
       </div>`;

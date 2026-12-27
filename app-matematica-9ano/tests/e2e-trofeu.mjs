@@ -112,6 +112,37 @@ await page.waitForTimeout(300);
 await foto('5-perfil-escuro');
 await page.emulateMedia({ colorScheme: 'light' });
 
+// ---- Troféu em tela própria: gira, vira com o dedo e fecha
+const noite = page.locator('.janela-noite');
+const giro = () => page.$eval('.janela-noite canvas', (c) => Number(c.dataset.giro));
+await page.locator('.trofeu-card').first().click();
+await page.waitForSelector('.janela-noite canvas');
+ok(/Ganho em 01\/03\/2027\. Arraste para girar\./.test(await noite.innerText()), 'tocar no troféu ganho abre a tela dele, com a data');
+const g1 = await giro(); await page.waitForTimeout(400);
+ok(await giro() > g1, 'o troféu gira sozinho');
+const b = await page.locator('.janela-noite canvas').boundingBox();
+await page.mouse.move(b.x + 200, b.y + 100); await page.mouse.move(b.x + 190, b.y + 100); await page.mouse.down();
+const g2 = await giro(); await page.waitForTimeout(300);
+ok(await giro() - g2 < 0.04, 'para enquanto o dedo segura');
+await page.mouse.move(b.x + 50, b.y + 100); await page.waitForTimeout(100);
+ok(await giro() < g2 - 1, 'arrastar vira o troféu');
+await page.mouse.up();
+await foto('6-tela-do-trofeu');
+await page.keyboard.press('a');
+ok(await noite.count() === 1, 'outra tecla não fecha');
+await page.keyboard.press('Escape');
+ok(await noite.count() === 0 && await page.evaluate(() => document.activeElement.matches('.trofeu-card')), 'Esc fecha e o foco volta para o cartão');
+await page.locator('.trofeu-card').nth(1).click();
+ok(/Vença o chefão do bimestre/.test(await noite.innerText()) && await noite.locator('.trofeu-img--falta').count() === 1 && await noite.locator('canvas').count() === 0, 'o que falta aparece em cinza, com o jeito de ganhar');
+await foto('7-trofeu-que-falta');
+await noite.locator('[data-f]').click();
+await page.evaluate(() => { document.documentElement.dataset.animacoes = 'off'; });
+await page.locator('.trofeu-card').first().click();
+ok(await noite.locator('canvas').count() === 0 && await noite.locator('img').count() === 1 && !/Arraste/.test(await noite.innerText()), 'com animações desligadas, o troféu fica parado');
+await page.evaluate(() => { delete document.documentElement.dataset.animacoes; location.hash = '#/inicio'; });
+await noite.waitFor({ state: 'detached', timeout: 2000 });
+ok(true, 'trocar de tela fecha a janela');
+
 // ---- Sem animação
 for (const [nome, marca] of [['animações desligadas', 'animacoes=off'], ['modo leve', 'leve=on']]) {
   await P.abrir('#/home');
@@ -137,6 +168,9 @@ for (const [nome, modo] of [['sem 3D', 'nada'], ['3D que não aceita o desenho',
   await P.gravar('config', [{ key: 'ultimo_resultado', value: vitoria(1) }]);
   await page.evaluate((m) => { window.__sem3d = m; location.hash = '#/resultado'; }, modo);
   ok(await semFesta() && await visivel(), `aparelho ${nome}: o troféu aparece parado no cartão`);
+  await page.evaluate(() => { location.hash = '#/perfil/trofeus'; });
+  await page.locator('.trofeu-card').first().click();
+  ok(await page.locator('.janela-noite img').count() === 1 && await page.locator('.janela-noite canvas').count() === 0, `aparelho ${nome}: a tela do troféu mostra a imagem`);
 }
 
 await browser.close();

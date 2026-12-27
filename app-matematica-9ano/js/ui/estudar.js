@@ -38,8 +38,9 @@ export async function render(container, params = [], ctx = {}) {
     bloco({ href: '#/extras', icone: 'mais', cor: 'laranja', titulo: 'Extras', texto: 'Materiais para ler mais' }))}
     </div>
   </div>`;
-  const itens = await indice();
   const campo = container.querySelector('#busca-estudar');
+  campo.value = ctx.voltando ? ultimaBusca : ''; // antes de carregar a lista, para não apagar o que o aluno já digitou
+  const itens = await indice();
   const lista = container.querySelector('#achados-estudar');
   const conta = container.querySelector('#conta-estudar');
   const blocos = container.querySelector('#blocos-estudar');
@@ -55,6 +56,5 @@ export async function render(container, params = [], ctx = {}) {
       : 'Nada encontrado no que já foi liberado. Tente outra palavra.';
   };
   campo.addEventListener('input', buscar);
-  campo.value = ctx.voltando ? ultimaBusca : '';
   buscar();
 }

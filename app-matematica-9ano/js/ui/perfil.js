@@ -19,6 +19,7 @@ import { bloco } from './blocos-aba.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
 import { htmlTrofeu } from './chefao-svg.js';
+import { abrirTrofeu } from './trofeu-tela.js';
 import { chaveDoAluno } from '../util/aluno-ativo.js';
 
 // Seções longas do Perfil abertas só na primeira visita (P7b-2); depois, fechadas até o aluno abrir.
@@ -93,12 +94,13 @@ export async function render(container, params, ctx) {
       <details class="pilha-sm grade-2__inteiro secao-aberta" id="sec-trofeus" ${abertas}>
         <summary><h2>Troféus dos bimestres (${r.trofeus.filter((t) => t.conquistado).length} de ${r.trofeus.length})</h2></summary>
         <div class="trofeus-grade">${r.trofeus.map((t) => `
-          <div class="trofeu-card ${t.conquistado ? 'trofeu-card--ganho' : 'trofeu-card--falta'}" data-bimestre="${t.bimestre}">
+          <button type="button" class="trofeu-card ${t.conquistado ? 'trofeu-card--ganho' : 'trofeu-card--falta'}" data-bimestre="${t.bimestre}">
             <div class="trofeu-card__vitrine">${htmlTrofeu(t.bimestre, t.conquistado)}</div>
             <span class="trofeu-card__etiqueta">${t.sub}</span>
             <strong>${esc(t.nome)}</strong>
             <small>${t.conquistado ? `Ganho em ${formatarDiaBr(t.data)}` : 'Vença o chefão'}</small>
-          </div>`).join('')}</div>
+            <span class="ver" aria-hidden="true">Ver</span>
+          </button>`).join('')}</div>
       </details>
 
       ${par.concluidos}
@@ -116,7 +118,8 @@ export async function render(container, params, ctx) {
   ligarAlunos(container, r.perfil.nome);
   ligarSelos(container, r.selos);
   ligarConquistas(container, r.badges, contagens);
-  ligarBrasao(container, r.nivel.nivel, nome);
+  ligarBrasao(container, r.nivel, nome);
+  container.querySelectorAll('.trofeu-card').forEach((b, i) => b.addEventListener('click', () => abrirTrofeu(r.trofeus[i])));
   ligarAcessorios(container, ganhos);
   ligarEnvio(container);
   container.querySelector('#exportar').addEventListener('click', () => abrirExportacao(recarregar));

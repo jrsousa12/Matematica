@@ -183,6 +183,7 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
     ok(await page.locator('.brasao').count() === 1, 'perfil: brasão do nível');
     await page.locator('.nivel-perfil__montar summary').click();
     ok(await page.locator('[data-peca="forma"]').count() === 5 && await page.locator('[data-peca="forma"][data-id="ogiva"]').isDisabled(), 'perfil: peça de nível alto fechada');
+    await page.locator('[data-aba-brasao="cor"]').click();
     await page.locator('[data-peca="cor"][data-id="mata"]').click();
     ok((await page.locator('.brasao').innerHTML()).includes('#2fbf71'), 'perfil: a cor escolhida pinta o brasão');
     await A.abrir('#/inicio'); await A.abrir('#/perfil');

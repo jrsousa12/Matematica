@@ -32,10 +32,11 @@
 .trofeu-card[data-bimestre="3"] { --bim: var(--bim-3); --bim-texto: var(--bim-3-texto); }
 .trofeu-card[data-bimestre="4"] { --bim: var(--bim-4); --bim-texto: var(--bim-4-texto); }
 :root[data-visual] .trofeu-card.trofeu-card {
-  display: grid; grid-template-rows: 116px auto minmax(2.5em, auto) auto; justify-items: center; align-items: center; row-gap: 6px;
+  display: grid; grid-template-rows: 116px auto minmax(2.5em, auto) auto auto; justify-items: center; align-items: center; row-gap: 6px;
   overflow: hidden; padding: 0 0 var(--esp-3); text-align: center; border: 2px solid var(--bim); border-radius: 18px;
-  background: var(--cor-superficie); color: var(--cor-texto); opacity: 1;
+  background: var(--cor-superficie); color: var(--cor-texto); opacity: 1; font: inherit; cursor: pointer;
 }
+.trofeu-card:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
 :root[data-visual] .trofeu-card.trofeu-card--falta { border: 2px dashed var(--cor-texto-suave); }
 .trofeu-card__vitrine { display: grid; place-items: center; width: 100%; height: 100%; background: radial-gradient(circle at 50% 60%, var(--cor-superficie), color-mix(in srgb, var(--bim) 24%, var(--cor-superficie)) 70%); }
 .trofeu-card--falta .trofeu-card__vitrine { background: color-mix(in srgb, var(--cor-texto-suave) 16%, var(--cor-superficie)); }
@@ -75,3 +76,16 @@
   min-width: 96px; min-height: 44px; border: 2px solid var(--bau-texto-suave); border-radius: 22px; background: none; color: var(--bau-texto); font: inherit; cursor: pointer;
 }
 .trofeu-festa[data-fase="voa"] .trofeu-festa__pular { visibility: hidden; }
+
+/* Peça grande em tela cheia (js/ui/janela-noite.js): troféu que gira e brasão */
+.janela-noite {
+  position: fixed; inset: 0; z-index: 150; overflow: auto; display: grid; justify-items: center; align-content: center; gap: var(--esp-3); text-align: center;
+  padding: calc(var(--esp-5) + env(safe-area-inset-top)) var(--esp-4) calc(var(--esp-5) + env(safe-area-inset-bottom));
+  background: radial-gradient(circle at 50% 38%, var(--bau-ceu-2), var(--bau-ceu-1)); color: var(--bau-texto);
+}
+.janela-noite h2 { margin: 0; font-size: 1.8rem; line-height: 1.15; color: var(--bau-texto); }
+.janela-noite p { margin: 0; max-width: 40ch; color: var(--bau-texto-suave); }
+.janela-noite canvas { display: block; width: min(78vw, 320px); aspect-ratio: 1; touch-action: none; cursor: grab; }
+.janela-noite .trofeu-img { width: 220px; height: 220px; }
+.janela-noite .brasao { width: min(78vw, 300px); height: auto; }
+.janela-noite .botao { width: auto; min-width: 160px; }

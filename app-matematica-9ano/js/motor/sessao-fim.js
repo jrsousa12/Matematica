@@ -13,6 +13,7 @@ import * as gami from './gamification.js';
 import { normalizarLoja, gastar } from './loja.js';
 import { novoRecorde } from './relampago.js';
 import { avaliarChefao } from './chefao.js';
+import { MOEDAS_EXTRA } from './recomposicao.js';
 import { contarMissao } from '../db/missoes-repo.js';
 import { conferirConquistas } from '../db/conquistas-repo.js';
 import { contarRodada } from './selos.js';
@@ -91,6 +92,10 @@ export async function concluirSessao(sessao) {
   }
   if (simulado) { xpExtra += gami.XP.simulado; moedasExtra += gami.MOEDAS.simulado; } // não vale o streak
   if (sessao.tipo === 'ferias' && total > 0) xpExtra += gami.XP.missao * 2; // férias: não vale a sequência
+  if (sessao.extra && total > 0 && (await repo.obterConfig('missao_extra'))?.dia !== dia) { // missão extra: paga 1 vez por dia
+    moedasExtra += MOEDAS_EXTRA;
+    config.missao_extra = { dia, habilidade: sessao.extra };
+  }
   let chefao = null;
   if (sessao.tipo === 'chefao' && total > 0) {
     const av = avaliarChefao(acertos, total);
@@ -140,6 +145,7 @@ export async function concluirSessao(sessao) {
     diagnostica: diagnostica ? diagnostica.map(({ habilidade, acertos: a, total: t, dominio }) =>
       ({ habilidade, acertos: a, total: t, inicio: dominio.inicio })) : null,
     refazer: !!sessao.refazer,
+    extra: Boolean(sessao.extra),
     relampago,
     erradas: ['missao', 'treino', 'desafio', 'ferias'].includes(sessao.tipo)
       ? sessao.itens.filter((i) => !i.correta).map((i) => ({ questao_id: i.questao_id, habilidade: i.habilidade, nivel: i.nivel })) : [],

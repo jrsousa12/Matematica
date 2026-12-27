@@ -123,7 +123,7 @@ try {
   rede.falha = null; await P.abrir(); await rota('perfil'); await cartao(/Enviado hoje/);
   ok(Boolean(await noBanco(`${A}/dias/${local(-9)}`)), 'com o código novo, vai tudo o que faltava');
 
-  await rota('sobre/privacidade'); await page.waitForFunction(() => /O nome não vai/.test(document.querySelector('#conteudo').innerText)); ok(true, 'a tela de privacidade explica o envio');
+  await rota('sobre/privacidade'); await page.waitForFunction(() => /seu nome não vai/.test(document.querySelector('#conteudo').innerText)); ok(true, 'a tela de privacidade explica o envio');
   ok(!JSON.stringify(await page.evaluate(async () => { const m = await import('./js/export/snapshot.js'); return m.gerarSnapshot(); })).includes(`"${(await nuvem()).renovar}"`), 'o acesso à nuvem não vai no arquivo de exportação');
   // Zerar no meio não traz a ligação de volta
   await page.evaluate(async () => { const z = await import('./js/db/zerar.js'); await z.zerarProgresso(); const r = await import('./js/db/nuvem-repo.js'); await r.mudarNuvem('cel2', { estado: 'ligado' }); });

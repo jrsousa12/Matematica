@@ -48,7 +48,7 @@ export async function renderCartas(container) {
       <p class="pequeno suave">Você tem ${plural(acertos, 'acerto', 'acertos')}. ${prox ? `Faltam ${prox.faltam} para a próxima carta.` : 'Você tem todas as cartas!'}
       Continue acertando para liberar os acabamentos Vitral e Metálico.</p></section>
     <div class="album-grade">
-      ${lista.map((c) => `<button type="button" class="figurinha ${c.ganha ? 'figurinha--colada' : 'figurinha--falta'}" data-c="${c.id}">
+      ${lista.map((c) => `<button type="button" class="figurinha clicavel ${c.ganha ? 'figurinha--colada' : 'figurinha--falta'}" data-c="${c.id}">
         <span class="figurinha__num">${c.meta} acertos</span>${desenhoCarta(c, c.acabamento, 84)}${htmlNiveis(c.nivel)}
         <span class="figurinha__cod">${esc(c.ganha ? c.nome : 'Bloqueada')}</span></button>`).join('')}
     </div></div>`;

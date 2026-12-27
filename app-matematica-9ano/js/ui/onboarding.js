@@ -8,6 +8,7 @@ import { lerCeu, gravarCeu } from '../db/preferencias.js';
 import { aplicarCeu } from './ceu-dia.js';
 import { htmlEscolhaAparencia, ligarAparencia } from './aparencia.js';
 import { esc } from './comum.js';
+import { htmlAvisoDados } from './aviso-dados.js';
 import { abrirRestauracao } from './restaurar.js';
 import { render as abrirLigar } from './ligar.js';
 import { situacaoDoEnvio } from '../nuvem/envio.js';
@@ -33,12 +34,6 @@ const htmlTrocou = (comNuvem) => (comNuvem ? `<section class="card pilha-sm">
           <button class="botao botao--secundario" type="button" id="restaurar">Restaurar meu progresso</button>
         </section>`);
 
-const avisoDosDados = (comNuvem) => (comNuvem ? `Seu nome fica salvo <strong>apenas neste celular</strong>. Com o código do professor,
-            os seus acertos vão para ele pela internet, sem o seu nome. Sem código, você exporta um arquivo e entrega a ele.`
-  : `Seu nome e seus acertos ficam salvos <strong>apenas neste celular</strong>.
-            Uma vez por semana você exporta um arquivo e entrega ao professor, só para acompanhamento
-            pedagógico.`);
-
 export async function render(container, params, { navegar, passo = 1 }) {
   const nuvem = await situacaoDoEnvio();
   // aoCadastrar: o código era de quem nunca usou a nuvem; segue o cadastro de sempre, já ligado.
@@ -58,9 +53,7 @@ export async function render(container, params, { navegar, passo = 1 }) {
       <div id="passo-1" class="pilha">
         <section class="card pilha-sm" aria-labelledby="titulo-aviso">
           <h2 id="titulo-aviso">Aviso de privacidade</h2>
-          <p class="pequeno">Este app foi feito pelo seu professor para a prática de exercícios.
-            Ele <strong>não coleta e-mail, telefone, fotos ou localização</strong>.</p>
-          <p class="pequeno">${avisoDosDados(nuvem.estado !== 'sem_nuvem')} Não há ranking nem exposição pública.</p>
+          ${htmlAvisoDados()}
           <p class="pequeno">Depois do primeiro acesso, o app funciona sem internet. São 10 a 15 minutos por dia.</p>
         </section>
         <button class="botao" type="button" id="continuar">Continuar</button>

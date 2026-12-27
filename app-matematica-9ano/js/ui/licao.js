@@ -11,6 +11,7 @@ import { avisarConquistas } from './conquista-aviso.js';
 import { listarQuestoesHab, listarHabilidades } from '../db/hab-repo.js';
 import { avaliarResposta, respostaCerta } from '../motor/avaliar.js';
 import { montarTelas } from '../motor/licao.js';
+import { iniciarExtra } from '../motor/sessao-extra.js';
 import { ligarQuestao, marcarCorrecao } from './questao-ui.js';
 import { htmlPista, travarSemRevelar, ligarPista } from './nova-tentativa.js';
 import { htmlTela, htmlCorrecaoGuiada } from './licao-telas.js';
@@ -56,7 +57,8 @@ function ligarGuiado(area, q, aoCorrigir, reabrir) {
   });
 }
 
-export async function render(container, params) {
+// params: [id da lição] ou [id, 'extra'] quando veio da missão extra (no fim, leva às 5 questões).
+export async function render(container, params, { navegar } = {}) {
   const licao = await db.licoes_hab.get(params[0]);
   if (!licao) {
     container.innerHTML = `<div class="card pilha-sm"><h2>Lição em breve</h2>
@@ -70,6 +72,7 @@ export async function render(container, params) {
   const faceis = (await listarQuestoesHab()).filter((q) => q.habilidade === licao.habilidade && q.dificuldade === 'facil'
     && q.uso !== 'diagnostica' && q.ativa !== false && q.tipo !== 'numerica');
   const telas = montarTelas(licao, faceis[0]);
+  const extra = params[1] === 'extra';
   const voltarA = `#/habilidade/${esc(licao.habilidade)}`;
   let n = 0;
 
@@ -90,7 +93,7 @@ export async function render(container, params) {
         ${htmlTela(t, licao)}
         <div class="linha navegacao-licao">
           <button class="botao botao--secundario botao--voltar" id="voltar" ${n === 0 ? 'disabled' : ''}>Voltar</button>
-          ${ultima ? `<a class="botao" href="${voltarA}">Concluir</a>`
+          ${ultima ? (extra ? '<button class="botao" id="fazer-extra">Fazer as 5 questões</button>' : `<a class="botao" href="${voltarA}">Concluir</a>`)
     : `<button class="botao${t.tipo === 'guiado' ? ' botao--secundario' : ''}" id="avancar">Continuar</button>`}
         </div>
       </article>`;
@@ -100,6 +103,11 @@ export async function render(container, params) {
     if (t.tipo === 'fim') { ligarLeiaMais(container, licao); avisarConquistas('licoes', licao.id); } // F4.6; lida até o fim
     // no guiado o amarelo é o Conferir; o Continuar só fica amarelo depois da correção (um amarelo por tela)
     if (t.tipo === 'guiado') ligarGuiado(area, t.questao, () => container.querySelector('#avancar')?.classList.remove('botao--secundario'), () => mostrar());
+    container.querySelector('#fazer-extra')?.addEventListener('click', async (e) => {
+      e.currentTarget.disabled = true;
+      await iniciarExtra(licao.habilidade);
+      navegar('pratica');
+    });
     container.querySelector('#voltar').addEventListener('click', () => { n -= 1; mostrar(); window.scrollTo(0, 0); });
     container.querySelector('#avancar')?.addEventListener('click', () => { n += 1; mostrar(); window.scrollTo(0, 0); });
   };

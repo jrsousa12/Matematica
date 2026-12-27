@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.53.0';
+const VERSAO = 'mat9-v2.54.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -48,7 +48,7 @@ const ARQUIVOS = [
   'css/visual-ceu.css', 'css/tokens-arquipelago.css', 'css/tokens-arquipelago-escuro.css', 'css/visual-arquipelago.css',
   'css/configuracoes.css',
   'css/acessorios.css', 'js/motor/acessorios.js', 'js/ui/perfil-acessorios.js', 'icons/acessorios/bone.svg', 'icons/acessorios/oculos.svg', 'icons/acessorios/fone.svg', 'icons/acessorios/capa.svg', 'icons/acessorios/adesivo-planeta.svg', 'icons/acessorios/adesivo-raio.svg', 'icons/acessorios/capacete-dourado.svg', 'icons/acessorios/mochila-jato.svg',
-  'css/trofeu.css', 'js/motor/trofeu-modelo.js', 'js/motor/trofeu-animacao.js', 'js/ui/trofeu-3d.js', 'js/ui/trofeu-festa.js', 'icons/trofeus/trofeu-1.webp', 'icons/trofeus/trofeu-2.webp', 'icons/trofeus/trofeu-3.webp', 'icons/trofeus/trofeu-4.webp',
+  'css/trofeu.css', 'css/clicavel.css', 'js/motor/trofeu-modelo.js', 'js/motor/trofeu-animacao.js', 'js/ui/trofeu-3d.js', 'js/ui/trofeu-tela.js', 'js/ui/janela-noite.js', 'js/ui/trofeu-festa.js', 'icons/trofeus/trofeu-1.webp', 'icons/trofeus/trofeu-2.webp', 'icons/trofeus/trofeu-3.webp', 'icons/trofeus/trofeu-4.webp',
   'css/abas.css', 'js/motor/aviso-simulado.js', 'js/ui/aviso-simulado.js', 'css/selos.css', 'js/motor/selos.js', 'js/ui/selos.js',
   'icons/selos/centro-numeros-1-bronze.svg', 'icons/selos/centro-numeros-2-prata.svg', 'icons/selos/centro-numeros-3-ouro.svg', 'icons/selos/centro-numeros-4-cristal.svg', 'icons/selos/centro-numeros-5-lendario.svg', 'icons/selos/centro-algebra-1-bronze.svg', 'icons/selos/centro-algebra-2-prata.svg', 'icons/selos/centro-algebra-3-ouro.svg', 'icons/selos/centro-algebra-4-cristal.svg', 'icons/selos/centro-algebra-5-lendario.svg',
   'icons/selos/centro-geometria-1-bronze.svg', 'icons/selos/centro-geometria-2-prata.svg', 'icons/selos/centro-geometria-3-ouro.svg', 'icons/selos/centro-geometria-4-cristal.svg', 'icons/selos/centro-geometria-5-lendario.svg', 'icons/selos/centro-medidas-1-bronze.svg', 'icons/selos/centro-medidas-2-prata.svg', 'icons/selos/centro-medidas-3-ouro.svg', 'icons/selos/centro-medidas-4-cristal.svg', 'icons/selos/centro-medidas-5-lendario.svg',
@@ -64,7 +64,7 @@ const ARQUIVOS = [
   'js/ui/zerar.js', 'js/ui/codigo-professor.js', 'js/motor/trilha-adaptada.js',
   'js/ui/voz.js',
   'js/ui/voz-ajustes.js',
-  'js/ui/sobre.js',
+  'js/ui/sobre.js', 'js/ui/aviso-dados.js',
   'js/app.js',
   'js/router.js', 'js/ui/rolagem.js', 'js/motor/rolagem.js',
   'js/util/datas.js',
@@ -104,7 +104,7 @@ const ARQUIVOS = [
   'js/motor/avaliar.js',
   'js/motor/migracao-2027.js',
   'js/motor/gamification.js',
-  'js/motor/streak.js', 'js/motor/ferias.js', 'js/motor/sessao-ferias.js',
+  'js/motor/streak.js', 'js/motor/ferias.js', 'js/motor/sessao-ferias.js', 'js/motor/sessao-extra.js', 'js/motor/recomposicao.js',
   'js/motor/treinou.js', 'js/motor/album.js', 'js/motor/acabamentos.js', 'js/db/acabamentos-repo.js', 'js/ui/acabamento-escolha.js', 'js/motor/chefao.js', 'js/motor/tarefas-link.js', 'js/motor/cartas.js', 'js/motor/embaralhar.js',
   'js/motor/cadastro.js',
   'js/motor/resumos.js',

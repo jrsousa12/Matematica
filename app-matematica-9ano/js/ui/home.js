@@ -21,7 +21,7 @@ import { htmlFala, ligarMascote } from './home-mascote.js';
 import { carregarFalas } from '../util/extras.js';
 import { falaDaInicio } from '../motor/falas.js';
 import { obterMissoesHoje } from '../db/missoes-repo.js';
-import { montarMissoes } from './missoes.js';
+import { montarMissoes, destinosDasMissoes } from './missoes.js';
 import { mostrarBausPendentes } from './bau.js';
 
 // Toques na trilha: abrir/fechar bimestre recolhido e a folha de cada bolinha.
@@ -111,7 +111,8 @@ export async function render(container, params, { navegar }) {
     botao.disabled = true;
     if (!await executarAcao(botao.dataset.acao, botao.dataset.bimestre, navegar)) botao.disabled = false;
   });
-  montarMissoes(raiz, await obterMissoesHoje().catch(() => null)); // P5d
+  const [missoes, destinos] = await Promise.all([obterMissoesHoje().catch(() => null), destinosDasMissoes(r.habilidade).catch(() => ({}))]);
+  montarMissoes(raiz, missoes, destinos); // P5d
   container.querySelector('.no--agora')?.scrollIntoView({ block: 'center' });
   await mostrarBausPendentes(); // P5d: baú que ficou para abrir (ex.: app fechado no meio)
   await mostrarCuriosidade(raiz, r, () => tocou).catch(() => {}); // o astronauta nunca pode atrapalhar a Início

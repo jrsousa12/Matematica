@@ -62,7 +62,7 @@ export async function render(container) {
           </div>
           <div class="album-grade">
             ${b.itens.map((f) => `
-              <button type="button" class="figurinha ${f.colada ? 'figurinha--colada' : 'figurinha--falta'}"
+              <button type="button" class="figurinha clicavel ${f.colada ? 'figurinha--colada' : 'figurinha--falta'}"
                 data-cod="${esc(f.codigo)}" aria-label="Figurinha ${f.etiqueta}: ${esc(f.titulo)} (${f.colada ? 'colada' : 'faltando'})">
                 <span class="figurinha__num">${f.etiqueta}</span>
                 ${svgFigurinha(f.codigo, f.acabamento)}

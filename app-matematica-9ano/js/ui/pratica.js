@@ -117,7 +117,7 @@ export async function render(container, params, { navegar }) {
   if (!questao) return finalizar(sessao, navegar);
   const titulos = new Map((await listarHabilidades()).map((h) => [h.codigo, h.titulo]));
   if (container.isConnected === false) return; // o aluno já saiu daqui
-  document.getElementById('titulo-pagina').textContent = (sessao.refazer ? 'Refazer os erros' : sessao.relampago ? 'Treino relâmpago' : TITULO[sessao.tipo]) || 'Prática';
+  document.getElementById('titulo-pagina').textContent = (sessao.refazer ? 'Refazer os erros' : sessao.relampago ? 'Treino relâmpago' : sessao.extra ? 'Missão extra' : TITULO[sessao.tipo]) || 'Prática';
   if (precisaAntes(sessao)) {
     container.innerHTML = telaAntes(sessao, titulos);
     ligarAntes(container, sessao, () => render(container, params, { navegar }));

@@ -31,7 +31,7 @@ export function htmlConquistas(badges, contagens, abertas) {
       ${r.ganhas === r.total ? '<div class="card"><strong>Todas as conquistas são suas!</strong></div>' : cartaoPerto(r.perto)}
       ${r.grupos.map((g) => `<section class="card" data-grupo="${g.id}">
         <h3>${esc(g.titulo)} <small>${g.ganhas} de ${g.itens.length}</small></h3>
-        <div class="conquistas__grade">${g.itens.map((c) => `<button type="button" class="conquista" data-badge="${c.id}">
+        <div class="conquistas__grade">${g.itens.map((c) => `<button type="button" class="conquista clicavel" data-badge="${c.id}">
           ${desenhoConquista(c.id, c.ganha)}<strong>${esc(c.titulo)}</strong>${situacao(c)}</button>`).join('')}</div>
       </section>`).join('')}
     </div>

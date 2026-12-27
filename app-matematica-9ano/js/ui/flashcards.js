@@ -20,32 +20,44 @@ const BARALHO = [
 // "a^(-n)" e "10^n" viram expoente de verdade (depois de escapar o texto)
 export const potencias = (t) => esc(t).replace(/\^(?:\(([^)]*)\)|([\w-]+))/g, (_, comParenteses, solto) => `<sup>${(comParenteses ?? solto).replace(/-/g, '−')}</sup>`);
 
+// A carta gira e mostra a resposta no verso (27/12/2026). "Já sei" e "Próxima" só aparecem depois de virar, para o aluno
+// pensar antes. Só a face da frente fica para o leitor de tela.
 export async function render(container) {
   let bim = 0;
   let idx = 0;
-  let virada = false;
   const sabidas = new Set();
 
-  const desenhar = () => {
+  const desenhar = (focar = false) => {
     const lista = bim ? BARALHO.filter((c) => c.b === bim) : BARALHO;
     idx = idx % lista.length;
     const carta = lista[idx];
+    const face = (tras, rotulo, texto, dica) => `<span class="flashcard__face${tras ? ' flashcard__face--tras' : ''}" aria-hidden="${tras}">
+      <span class="rotulo">${rotulo}</span><strong>${potencias(texto)}</strong><span class="pequeno suave">${dica}</span></span>`;
     container.innerHTML = `<div class="pilha">
       <h1 class="sr">Flashcards</h1>
-      <div class="linha">${[0, 1, 2, 3, 4].map((n) => `<button type="button" class="botao botao--compacto ${bim === n ? '' : 'botao--fantasma'}" data-bim="${n}">${n ? `${n}º Bim.` : 'Todos'}</button>`).join('')}</div>
-      <section class="card flashcard ${virada ? 'flashcard--verso' : ''}" id="fc-carta" tabindex="0">
-        <span class="rotulo">${carta.b}º Bimestre · Carta ${idx + 1} de ${lista.length}${sabidas.has(carta.f) ? ' · Já sei' : ''}</span>
-        <h2>${potencias(virada ? carta.v : carta.f)}</h2>
-        <p class="pequeno suave">${virada ? 'Toque para voltar à pergunta' : 'Toque para ver a resposta'}</p>
-      </section>
-      <div class="linha linha--entre">
+      <div class="flashcard-filtros">${[0, 1, 2, 3, 4].map((n) => `<button type="button" class="botao botao--compacto ${bim === n ? '' : 'botao--fantasma'}" data-bim="${n}">${n ? `${n}º Bim.` : 'Todos'}</button>`).join('')}</div>
+      <p class="pequeno suave centro" id="fc-conta">${carta.b}º Bimestre · Carta ${idx + 1} de ${lista.length}${sabidas.has(carta.f) ? ' · Já sei' : ''}</p>
+      <button type="button" class="flashcard" id="fc-carta" aria-live="polite"><span class="flashcard__miolo">
+        ${face(false, 'Pergunta', carta.f, 'Toque para virar')}${face(true, 'Resposta', carta.v, 'Toque para voltar à pergunta')}</span></button>
+      <button type="button" class="botao" id="fc-virar">Virar a carta</button>
+      <div class="linha linha--entre" id="fc-depois" hidden>
         <button type="button" class="botao botao--secundario" id="fc-sei">Já sei</button>
         <button type="button" class="botao" id="fc-prox">Próxima carta</button>
       </div></div>`;
-    container.querySelector('#fc-carta').onclick = () => { virada = !virada; desenhar(); };
-    container.querySelector('#fc-prox').onclick = () => { idx = (idx + 1) % lista.length; virada = false; desenhar(); };
-    container.querySelector('#fc-sei').onclick = () => { sabidas.add(carta.f); idx = (idx + 1) % lista.length; virada = false; desenhar(); };
-    container.querySelectorAll('[data-bim]').forEach((b) => { b.onclick = () => { bim = +b.dataset.bim; idx = 0; virada = false; desenhar(); }; });
+    const el = (id) => container.querySelector(id);
+    const virar = () => {
+      const virada = el('#fc-carta').classList.toggle('flashcard--verso');
+      container.querySelectorAll('.flashcard__face').forEach((f, i) => f.setAttribute('aria-hidden', String((i === 1) !== virada)));
+      el('#fc-virar').hidden = virada;
+      el('#fc-depois').hidden = !virada;
+    };
+    const avancar = () => { idx += 1; desenhar(true); };
+    el('#fc-carta').onclick = virar;
+    el('#fc-virar').onclick = () => { virar(); el('#fc-prox').focus({ preventScroll: true }); };
+    el('#fc-prox').onclick = avancar;
+    el('#fc-sei').onclick = () => { sabidas.add(carta.f); avancar(); };
+    container.querySelectorAll('[data-bim]').forEach((b) => { b.onclick = () => { bim = +b.dataset.bim; idx = 0; desenhar(); }; });
+    if (focar) el('#fc-virar').focus({ preventScroll: true });
   };
   desenhar();
 }

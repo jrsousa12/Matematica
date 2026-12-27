@@ -25,7 +25,7 @@ import { mostrarBausPendentes } from './bau.js';
 import { renderDesafio } from './resultado-desafio.js';
 
 const ROTULO = { missao: 'Missão concluída', treino: 'Treino concluído', desafio: 'Desafio diário', diagnostica: 'Diagnóstica concluída',
-  mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre',
+  extra: 'Missão extra concluída', mini_simulado: 'Mini-simulado concluído', simulado_codigo: 'Simulado concluído', chefao: 'Chefão do bimestre',
   desafio_bimestre: 'Desafio do bimestre', ferias: 'Missão de férias concluída' };
 const INICIO = { reforco: 'começa em reforço (questões mais fáceis)', pratica: 'começa em prática normal', adiantado: 'começa adiantada' };
 
@@ -103,7 +103,7 @@ export async function render(container, params, { navegar } = {}) {
     <div class="pilha tela-ceu">
       <div class="pilha-sm centro">
         ${diag || r.jaFeito ? '' : cabecalhoResultado(visual, r)}
-        <span class="rotulo">${r.refazer ? 'Erros refeitos' : r.relampago ? 'Treino relâmpago' : ROTULO[r.tipo] || 'Sessão concluída'}</span>
+        <span class="rotulo">${r.refazer ? 'Erros refeitos' : r.relampago ? 'Treino relâmpago' : ROTULO[r.extra ? 'extra' : r.tipo] || 'Sessão concluída'}</span>
         <h1>${diag ? `${r.total} questões respondidas` : `${r.acertos} de ${r.total} acertos`}</h1>
         ${fala || `<p class="suave">${sub}</p>`}${r.codigo ? `<p class="pequeno suave">Código ${esc(r.codigo)}</p>` : ''}
         <div class="pontos" aria-hidden="true">${pontos}</div>

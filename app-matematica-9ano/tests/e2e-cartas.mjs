@@ -8,17 +8,17 @@ const P = await novaPessoa(browser, '2027-03-01');
 const { page } = P;
 await P.abrir(); await P.cadastrar('Aluno Cartas');
 
-// tela vazia: 0 de 19, todas bloqueadas, falta 10 para a primeira
+// tela vazia: 0 de 19, todas bloqueadas, falta 40 para a primeira
 await P.abrir('#/cartas');
 ok((await page.textContent('.card strong')).includes('0 de 19 cartas'), 'sem acertos: 0 de 19 cartas');
 ok((await page.locator('.figurinha--falta').count()) === 19, 'as 19 começam bloqueadas');
-ok((await page.textContent('.card p')).includes('Faltam 10'), 'mostra quantos acertos faltam');
+ok((await page.textContent('.card p')).includes('Faltam 40'), 'mostra quantos acertos faltam');
 await page.click('[data-c=c01]');
-ok((await page.textContent('.modal, dialog, body')).includes('Chegue a 10 acertos'), 'carta bloqueada diz a meta');
+ok((await page.textContent('.modal, dialog, body')).includes('Chegue a 40 acertos'), 'carta bloqueada diz a meta');
 
-// 5 acertos antigos + uma missão de 8 certas = cruza a meta de 10: aviso "Carta nova!" no resultado
-await P.gravar('respostas', Array.from({ length: 5 }, (_, i) => ({ id: `antiga-${i}`, sessao_id: 'antiga', questao_id: `x${i}`,
-  habilidade: '9N1.5', correta: true, origem: 'treino', respondida_em: `2027-02-2${i}T10:00:00` })));
+// 35 acertos antigos + uma missão de 8 certas = cruza a meta de 40: aviso "Carta nova!" no resultado
+await P.gravar('respostas', Array.from({ length: 35 }, (_, i) => ({ id: `antiga-${i}`, sessao_id: 'antiga', questao_id: `x${i}`,
+  habilidade: '9N1.5', correta: true, origem: 'treino', respondida_em: `2027-02-20T10:00:${10 + i}` })));
 await P.abrir();
 await page.click('[data-acao=missao]');
 await page.waitForSelector('#comecar'); await page.click('#comecar');
@@ -40,18 +40,18 @@ ok((await page.locator('.figurinha--colada').count()) === ganhas, `carta da meta
 ok(await page.locator('[data-c=c01] img').evaluate(async (i) => { await i.decode(); return i.naturalWidth > 0; }), 'a carta ganha mostra a ilustração');
 ok((await page.textContent('[data-c=c01]')).includes('Pitágoras'), 'a carta ganha mostra o nome');
 
-// acabamentos: 13 acertos = só o Vibrante; com 16, o Vitral abre, o aluno escolhe e a escolha fica guardada
+// acabamentos: 43 acertos = só o Vibrante; com 60, o Vitral abre, o aluno escolhe e a escolha fica guardada
 await page.click('[data-c=c01]');
 const botao = (id) => page.locator(`.modal [data-acabamento=${id}]`);
-ok(await botao('vibrante').isEnabled() && await botao('vitral').isDisabled() && /Faltam 2 acertos para o Vitral/.test(await page.textContent('.modal')), 'com 13 acertos: só o Vibrante, e diz quanto falta para o Vitral');
+ok(await botao('vibrante').isEnabled() && await botao('vitral').isDisabled() && /Faltam 17 acertos para o Vitral/.test(await page.textContent('.modal')), 'com 43 acertos: só o Vibrante, e diz quanto falta para o Vitral');
 await page.click('.modal [data-f]');
-await P.gravar('respostas', Array.from({ length: 3 }, (_, i) => ({ id: `mais-${i}`, sessao_id: 'antiga', questao_id: `y${i}`,
-  habilidade: '9N1.5', correta: true, origem: 'treino', respondida_em: `2027-02-2${i}T11:00:00` })));
+await P.gravar('respostas', Array.from({ length: 17 }, (_, i) => ({ id: `mais-${i}`, sessao_id: 'antiga', questao_id: `y${i}`,
+  habilidade: '9N1.5', correta: true, origem: 'treino', respondida_em: `2027-02-21T11:00:${10 + i}` })));
 await P.abrir('#/cartas'); await page.waitForSelector('.figurinha--colada');
 const imagem = () => page.locator('[data-c=c01] img').getAttribute('src');
 const vitral = await imagem();
 await page.click('[data-c=c01]');
-ok(await botao('vitral').getAttribute('aria-pressed') === 'true' && await botao('metalico').isDisabled(), 'com 16 acertos: o Vitral aparece sozinho e o Metálico continua fechado');
+ok(await botao('vitral').getAttribute('aria-pressed') === 'true' && await botao('metalico').isDisabled(), 'com 60 acertos: o Vitral aparece sozinho e o Metálico continua fechado');
 const mexe = () => page.locator('.modal .colecao-viva .anim-rosacea').evaluate((e) => getComputedStyle(e).animationName);
 ok(await mexe() === 'colecao-gira', 'a carta aberta se mexe');
 ok(await page.locator('.album-grade svg').count() === 0, 'na coleção, as cartas ficam paradas (imagens)');

@@ -24,7 +24,7 @@ export const JOGOS = [
 function cartaoJogo(j, recorde) {
   const pronto = Boolean(j.carregar);
   const rec = recorde ? `<span class="pequeno suave">Recorde: ${recorde.pontos}</span>` : '';
-  const corpo = `${miniatura(j.id)}<span class="lab-card__texto"><strong>${esc(j.titulo)}</strong>${pronto ? rec : '<span class="selo-breve pequeno">Em breve</span>'}</span>`;
+  const corpo = `${miniatura(j.id)}<span class="lab-card__texto"><strong>${esc(j.titulo)}</strong>${pronto ? `${rec}<span class="ver" aria-hidden="true">Jogar</span>` : '<span class="selo-breve pequeno">Em breve</span>'}</span>`;
   return pronto
     ? `<a class="lab-card" href="#/jogos/${j.id}" data-jogo="${j.id}">${corpo}</a>`
     : `<div class="lab-card lab-card--breve" data-jogo="${j.id}" aria-disabled="true">${corpo}</div>`;
@@ -46,7 +46,7 @@ export async function render(container, params) {
     jogos: () => `<p class="pequeno suave jogo-aviso" data-aviso-moedas>${ICONES.moeda} ${aviso}</p>
       <div class="labs-grade">${JOGOS.map((j) => cartaoJogo(j, cfg.recordes[j.id])).join('')}</div>`,
     labs: () => `<div class="labs-grade">${LABS.map((l) => `<a class="lab-card" href="#/labs/${l.id}" data-lab="${l.id}">${miniatura(l.id)}
-      <span class="lab-card__texto"><strong>${esc(l.titulo)}</strong></span></a>`).join('')}</div>`
+      <span class="lab-card__texto"><strong>${esc(l.titulo)}</strong><span class="ver" aria-hidden="true">Abrir</span></span></a>`).join('')}</div>`
   };
   const abas = [['jogos', `Jogos (${JOGOS.length})`], ['labs', `Laboratórios (${LABS.length})`]];
   container.innerHTML = `<div class="pilha">
