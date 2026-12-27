@@ -42,8 +42,8 @@ async function rodar(tema) {
   ok(texto.includes('Acerte 10 questões seguidas.') && texto.includes('6 de 10 acertos'), `${tema}: tocar na que falta diz como ganhar e quanto falta`);
   await foto('aberta', '.modal'); await fechar();
   ok(await page.locator('.modal').count() === 0 && await page.evaluate(() => document.activeElement.dataset.badge) === 'sequencia_10', `${tema}: Fechar volta para a conquista`);
-  texto = await tocar('caderno_limpo');
-  ok(texto.includes('Esvazie o caderno') && await page.locator('.modal .barra-progresso').count() === 0, `${tema}: sem número, só a frase`);
+  texto = await tocar('virou_o_jogo');
+  ok(texto.includes('já errou 2 vezes') && await page.locator('.modal .barra-progresso').count() === 0, `${tema}: sem número, só a frase`);
   await fechar();
   texto = await tocar('streak_7');
   ok(texto.includes('7 dias seguidos de missão.') && texto.includes('Ganha em 26/02/2027'), `${tema}: a ganha diz o que fez e quando`);

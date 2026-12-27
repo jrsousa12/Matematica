@@ -112,11 +112,7 @@ export async function concluirSessao(sessao) {
   }
   const rodada = contarRodada(await repo.obterConfig('selos'), sessao, dia, estado.adaptada); // selos por área (24/12/2026)
   if (rodada.selos) config.selos = rodada.selos;
-  const superacao = (diag || simulado || ehDesafioBim) ? null : {
-    viradas: gami.viradasDaSessao(estado.respostas, sessao.id),
-    cadernoVazio: !estado.fila.some((f) => f.tipo_item === 'questao'),
-    errosJaFeitos: gami.questoesJaErradas(estado.respostas)
-  };
+  const superacao = (diag || simulado || ehDesafioBim) ? null : { viradas: gami.viradasDaSessao(estado.respostas, sessao.id) };
   const novas = await badgesNovas({ progresso, missaoConcluida: missao, acertosSessao: acertos, totalSessao: total, dominio: dominios, superacao });
   const meta = await hab.obterMetaConteudo();
   const xpTotal = sessao.xp_ganho + xpExtra;

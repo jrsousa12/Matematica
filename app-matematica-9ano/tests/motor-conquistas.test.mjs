@@ -12,7 +12,7 @@ test('progresso: dias, habilidades e acertos têm número; as outras não', () =
   assert.deepEqual(progressoDaConquista('streak_14', c), { tem: 9, meta: 14, unidade: 'dias', percentual: 64 });
   assert.deepEqual(progressoDaConquista('dominadas_3', c), { tem: 2, meta: 3, unidade: 'habilidades', percentual: 67 });
   assert.deepEqual(progressoDaConquista('sequencia_10', c), { tem: 6, meta: 10, unidade: 'acertos', percentual: 60 });
-  assert.equal(progressoDaConquista('caderno_limpo', c), null);
+  assert.equal(progressoDaConquista('virou_o_jogo', c), null);
   assert.equal(progressoDaConquista('simulado_1', { simulados: 0 }), null, 'meta 1 não mostra barra');
   assert.deepEqual(progressoDaConquista('questoes_1000', { questoes: 250 }), { tem: 250, meta: 1000, unidade: 'questões', percentual: 25 });
   assert.equal(progressoDaConquista('streak_3', c).percentual, 100, 'nunca passa da meta');

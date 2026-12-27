@@ -31,7 +31,7 @@ const escolher = (obj, campos) => Object.fromEntries(campos.map((c) => [c, obj[c
 // selos (opcional): rodadas perfeitas e datas dos selos por área, para a troca de celular; o painel ignora.
 // loja (V6.7, opcional): estoque e temas comprados, para voltarem na troca de celular; o painel ignora.
 // bau (opcional): cartas e acessórios que saíram do baú, para a troca de celular; some quando não há nenhum.
-// feitos (opcional): lições lidas, jogos usados e dias completos, para as conquistas; o painel ignora.
+// feitos (opcional): lições lidas, jogos usados, dias completos e questões que saíram do caderno, para as conquistas; o painel ignora.
 // acabamentos (opcional): acabamento escolhido em cada figurinha e carta; some quando o aluno não escolheu nenhum.
 export function montarSnapshot2(dados) {
   const { quando, meta = {}, perfil, progresso, log = {} } = dados;

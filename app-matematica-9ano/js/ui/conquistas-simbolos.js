@@ -12,7 +12,7 @@ const livro=P('M60 42C50 33 36 32 26 35V80C36 77 50 78 60 87 70 78 84 77 94 80V3
 const cal=(n,s)=>`<rect x="30" y="31" width="60" height="58" rx="8" fill="#fff" stroke="${K}" stroke-width="3"/>`+P('M30 47V39A8 8 0 0 1 38 31H82A8 8 0 0 1 90 39V47Z','#ff5a2a')+L('M44 25V36M76 25V36','#dfe6ff',3.5,8)+num(n,82,s);
 
 export const SIMBOLOS_NOVOS = {
-  dominadas_10:()=>ceu(10),dominadas_25:()=>ceu(25),
+  dominadas_10:()=>ceu(10),dominadas_25:()=>ceu(25),dominadas_40:()=>ceu(40),
   dominadas_59:()=>`<circle cx="60" cy="60" r="33" fill="#1b1f6b" stroke="${K}" stroke-width="3"/><path d="M38 52 50 40 62 52 78 44 84 62 68 78 48 74 38 52" fill="none" stroke="#8fe9ff" stroke-width="2"/>${[[38,52],[50,40],[78,44],[84,62],[68,78],[48,74]].map(([x,y])=>est(x,y,7,'#ffd23f',1.6)).join('')}${est(62,56,14)}`,
   cinco_mundos:()=>`<path d="M60 60 60 34M60 60 84 52M60 60 75 82M60 60 45 82M60 60 36 52" stroke="#c9f4ff" stroke-width="3"/>${C(60,33,11,'#8b5cff')}${C(85,52,11,'#ff9a3d')}${C(76,83,11,'#2fbf71')}${C(44,83,11,'#f0567a')}${C(35,52,11,'#5ef0ff')}${est(60,60,13)}`,
   questoes_100:()=>pilha(100,28,1),questoes_500:()=>pilha(500,28,2),questoes_1000:()=>pilha('1000',25,3),

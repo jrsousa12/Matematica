@@ -12,7 +12,7 @@ import { registrosBadges } from '../motor/gamification.js';
 const CHAVE = 'feitos';
 export const obterFeitos = async () => normalizarFeitos(await repo.obterConfig(CHAVE));
 
-// campo: 'licoes' | 'usados' | 'dias'. Repetido não conta de novo. Devolve true se era novo.
+// campo: 'licoes' | 'usados' | 'dias' | 'caderno'. Repetido não conta de novo. Devolve true se era novo.
 export async function anotarFeito(campo, id) {
   const f = await obterFeitos();
   if (f[campo].includes(id)) return false;
@@ -21,10 +21,10 @@ export async function anotarFeito(campo, id) {
 }
 
 export async function contagensDasConquistas() {
-  const [progresso, dominio, respostas, sessoes, selos, feitos, dificeis, cartas, doBau] = await Promise.all([
+  const [progresso, dominio, respostas, sessoes, selos, feitos, dificeis, cartas, doBau, calendario] = await Promise.all([
     repo.obterProgresso(), hab.listarDominioHab(), repo.listarRespostas(), repo.listarSessoes(), repo.obterConfig('selos'),
-    obterFeitos(), hab.idsDasDificeis(), carregarCartas(), repo.obterConfig('cartas_bau')]);
-  return contarConquistas({ progresso, dominio, respostas, sessoes, selos, feitos,
+    obterFeitos(), hab.idsDasDificeis(), carregarCartas(), repo.obterConfig('cartas_bau'), hab.obterCalendario()]);
+  return contarConquistas({ progresso, dominio, respostas, sessoes, selos, feitos, pausas: calendario?.pausas,
     dificeis: new Set(dificeis),
     cartas: cartasDesbloqueadas(cartas, contarAcertos(respostas), doBau || []).filter((c) => c.ganha).length });
 }

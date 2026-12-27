@@ -13,9 +13,9 @@ const FORMA = { constancia: 'M60 11A49 49 0 1 1 59.9 11Z', superacao: 'M60 9 104
   pratica: 'M39 11H81L109 39V81L81 109H39L11 81V39Z', explorar: 'M32 12H88Q108 12 108 32V88Q108 108 88 108H32Q12 108 12 88V32Q12 12 32 12Z' };
 const DE = { streak_3: ['constancia', 'br'], streak_7: ['constancia', 'br'], streak_14: ['constancia', 'p'], streak_30: ['constancia', 'o'], streak_60: ['constancia', 'o'],
   virou_o_jogo: ['superacao', 'p'], caderno_limpo: ['superacao', 'o'], primeiro_passo: ['pratica', 'br'], medalha_bronze: ['habilidades', 'br'],
-  medalha_prata: ['habilidades', 'p'], medalha_ouro: ['habilidades', 'o'], dominadas_3: ['habilidades', 'p'], dominadas_5: ['habilidades', 'o'],
+  medalha_prata: ['habilidades', 'p'], medalha_ouro: ['habilidades', 'o'], dominadas_3: ['habilidades', 'p'],
   pratica_perfeita: ['pratica', 'p'], sequencia_10: ['pratica', 'p'],
-  dominadas_10: ['habilidades', 'p'], dominadas_25: ['habilidades', 'o'], dominadas_59: ['habilidades', 'o'], cinco_mundos: ['habilidades', 'p'],
+  dominadas_10: ['habilidades', 'p'], dominadas_25: ['habilidades', 'o'], dominadas_40: ['habilidades', 'o'], dominadas_59: ['habilidades', 'o'], cinco_mundos: ['habilidades', 'p'],
   questoes_100: ['pratica', 'br'], questoes_500: ['pratica', 'p'], questoes_1000: ['pratica', 'o'], mente_dificil: ['pratica', 'o'],
   volta_por_cima: ['superacao', 'br'], virada_10: ['superacao', 'p'], subindo_regua: ['superacao', 'p'],
   licoes_5: ['explorar', 'br'], licoes_20: ['explorar', 'p'], simulado_1: ['explorar', 'br'], explorador: ['explorar', 'br'],
@@ -37,7 +37,6 @@ const SIMBOLO = { ...SIMBOLOS_NOVOS,
     <path d="M54 28C66 22 74 36 88 29V53C74 60 66 46 54 52Z" fill="#ffd23f" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`,
   medalha_bronze: () => fita('#c97a42', '#f8d7b2'), medalha_prata: () => fita('#aab6d6', '#ffffff'), medalha_ouro: () => fita('#f0ac10', '#fff3a6'),
   dominadas_3: () => `<path d="M37 74 60 40 84 74" fill="none" stroke="#c9f4ff" stroke-width="2.4" stroke-dasharray="4 4"/>${est(37, 74, 13)}${est(60, 42, 16)}${est(84, 74, 13)}`,
-  dominadas_5: () => `<path d="M33 58 45 85 60 40 76 85 88 58" fill="none" stroke="#c9f4ff" stroke-width="2.4" stroke-dasharray="4 4"/>${est(33, 57, 11)}${est(45, 85, 11)}${est(60, 40, 16)}${est(76, 85, 11)}${est(88, 57, 11)}`,
   pratica_perfeita: () => `<circle cx="57" cy="64" r="28" fill="#fff" stroke="${K}" stroke-width="3"/><circle cx="57" cy="64" r="20" fill="#ff5a5f"/><circle cx="57" cy="64" r="12.5" fill="#fff"/><circle cx="57" cy="64" r="6" fill="#ff5a5f"/>
     <path d="M57 64 86 35" stroke="${K}" stroke-width="7.5" stroke-linecap="round"/><path d="M57 64 86 35" stroke="#ffd23f" stroke-width="3.4" stroke-linecap="round"/><path d="M79 42V30L89 21V32H100L91 42Z" fill="#ffd23f" stroke="${K}" stroke-width="2.6" stroke-linejoin="round"/>`,
   sequencia_10: () => `<path d="M68 19 34 66H55L48 101 87 50H64Z" fill="#ffd23f" stroke="${K}" stroke-width="3" stroke-linejoin="round"/><path d="M63 31 44 60H51L65 38Z" fill="#fff8cc"/>${num(10, 78, 29)}`

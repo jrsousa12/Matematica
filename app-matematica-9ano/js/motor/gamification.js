@@ -26,14 +26,7 @@ export const CURVA_NIVEIS = [0, 150, 400, 750, 1200, 1800, 2600, 3600, 4800, 620
 export { BADGES, GRUPOS_BADGES } from './conquistas-lista.js';
 
 export const DIAS_CONSTANCIA = [3, 7, 14, 30, 60];
-export const ERROS_PARA_CADERNO_LIMPO = 3;
 export const ERROS_PARA_VIRAR_O_JOGO = 2;
-
-// Quantas questões erradas (distintas) já aparecem nas respostas, fora da diagnóstica e do chefão.
-export function questoesJaErradas(respostas) {
-  return new Set(respostas.filter((r) => r.correta === false && r.origem !== 'diagnostica' && r.origem !== 'chefao')
-    .map((r) => r.questao_id)).size;
-}
 
 // Respostas certas da sessão em questões que já tinham pelo menos 2 erros antes dela (P5e, "Virou o jogo").
 export function viradasDaSessao(respostas, sessaoId) {
@@ -106,12 +99,10 @@ export function avaliarBadges(contexto, jaConquistadas) {
   if (medalhas.some((m) => m >= 3)) add('medalha_ouro');
   const dominadas = medalhas.filter((m) => m >= 2).length;
   if (dominadas >= 3) add('dominadas_3');
-  if (dominadas >= 5) add('dominadas_5');
   if (missaoConcluida && totalSessao >= 3 && acertosSessao === totalSessao) add('pratica_perfeita');
   if ((progresso.sequencia_acertos || 0) >= 10) add('sequencia_10');
-  // superacao (P5e): só vem preenchida ao concluir uma sessão { viradas, cadernoVazio, errosJaFeitos }
+  // superacao (P5e): só vem preenchida ao concluir uma sessão { viradas }
   if (superacao?.viradas > 0) add('virou_o_jogo');
-  if (superacao?.cadernoVazio && superacao.errosJaFeitos >= ERROS_PARA_CADERNO_LIMPO) add('caderno_limpo');
   return novas;
 }
 

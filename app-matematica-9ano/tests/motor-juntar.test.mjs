@@ -71,11 +71,11 @@ test('revisão: vale o lado que respondeu a questão por último', () => {
 test('medalhas, selos, cartas, loja, códigos, troféus e desafios: ficam os dos dois', () => {
   const t = (acertos, dia) => ({ acertos, total: 10, dia });
   const a = arquivo({ badges: [{ id: 'x', conquistada_em: '2027-03-05' }, { id: 'y', conquistada_em: '2027-03-01' }], liberacao: { codigos: ['L1'] }, trofeus: { 1: '2027-03-09' },
-    selos: { N: { perfeitas: 3, datas: ['2027-03-04'] } }, bau: { cartas: ['c1'], acessorios: ['bone'] }, acabamentos: { c1: 'vitral' }, feitos: { licoes: ['l1'], usados: ['lab-sorte'] },
+    selos: { N: { perfeitas: 3, datas: ['2027-03-04'] } }, bau: { cartas: ['c1'], acessorios: ['bone'] }, acabamentos: { c1: 'vitral' }, feitos: { licoes: ['l1'], usados: ['lab-sorte'], caderno: ['q1'] },
     loja: { dicas: 1, protecoes: 1, dicas_gratis: 2, gratis_em: HOJE, temas: ['aurora'], tema: null, compras: [{ item: 'dica', preco: 30, em: '2027-03-02' }] },
     desafios: [{ codigo: 'D-1', bimestre: 1, tentativas: [t(5, '2027-03-01'), t(6, '2027-03-03')] }, { codigo: 'D-2', bimestre: 1, tentativas: [] }] });
   const b = arquivo({ badges: [{ id: 'x', conquistada_em: '2027-03-02' }, { id: 'z', conquistada_em: '2027-03-02' }], liberacao: { codigos: ['L1', 'L2'] },
-    selos: { N: { perfeitas: 2, datas: ['2027-03-02'] } }, bau: { cartas: ['c2', 'c1'], acessorios: [] }, acabamentos: { c1: 'metalico', c2: 'vibrante' }, feitos: { licoes: ['l2', 'l1'], dias: ['2027-03-02'] },
+    selos: { N: { perfeitas: 2, datas: ['2027-03-02'] } }, bau: { cartas: ['c2', 'c1'], acessorios: [] }, acabamentos: { c1: 'metalico', c2: 'vibrante' }, feitos: { licoes: ['l2', 'l1'], dias: ['2027-03-02'], caderno: ['q1', 'q2'] },
     loja: { dicas: 2, dicas_gratis: 1, gratis_em: HOJE, temas: ['nebulosa'], tema: 'nebulosa', compras: [{ item: 'dica', preco: 30, em: '2027-03-01' }] },
     desafios: [{ codigo: 'D-1', bimestre: 1, tentativas: [t(5, '2027-03-01'), t(9, '2027-03-02'), t(7, '2027-03-04')] }],
     nuvem: { aparelhos: { o: { N: 2, dicas: 2 } }, trofeus: { 1: '2027-03-08', 2: '2027-03-10' } } });
@@ -83,7 +83,7 @@ test('medalhas, selos, cartas, loja, códigos, troféus e desafios: ficam os dos
   assert.deepEqual(r.badges.map((x) => [x.id, x.conquistada_em]).sort(), [['x', '2027-03-02'], ['y', '2027-03-01'], ['z', '2027-03-02']]);
   assert.deepEqual(r.selos.N, { perfeitas: 5, datas: ['2027-03-02', HOJE] }, 'a soma alcançou a Prata');
   assert.deepEqual([r.bau, r.acabamentos, r.liberacao.codigos, r.trofeus], [{ cartas: ['c1', 'c2'], acessorios: ['bone'] }, { c1: 'vitral', c2: 'vibrante' }, ['L1', 'L2'], { 1: '2027-03-08', 2: '2027-03-10' }]);
-  assert.deepEqual(r.feitos, { licoes: ['l1', 'l2'], usados: ['lab-sorte'], dias: ['2027-03-02'] });
+  assert.deepEqual(r.feitos, { licoes: ['l1', 'l2'], usados: ['lab-sorte'], dias: ['2027-03-02'], caderno: ['q1', 'q2'] });
   assert.deepEqual([r.loja.dicas, r.loja.protecoes, r.loja.dicas_gratis, r.loja.temas, r.loja.tema, r.loja.compras.length], [3, 1, 1, ['aurora', 'nebulosa'], 'nebulosa', 2]);
   assert.deepEqual(r.desafios.find((d) => d.codigo === 'D-1').tentativas.map((x) => x.acertos), [9, 6, 7], '3 melhores, por dia');
   assert.equal(juntar(arquivo({ loja: { gratis_em: '2027-03-01', dicas_gratis: 1 } }), arquivo({ loja: { gratis_em: HOJE, dicas_gratis: 3 } }), J, OPC).arquivo.loja.dicas_gratis, 3);

@@ -1,16 +1,18 @@
 // Contagens das conquistas (27/12/2026): quase tudo sai do histórico (respostas, sessões, domínio, selos). O que o histórico
-// não guarda fica em "feitos": lições lidas até o fim, jogos e laboratórios usados e dias com todas as missões. Funções puras.
+// não guarda fica em "feitos": lições lidas até o fim, jogos e laboratórios usados,
+// dias com todas as missões e questões que saíram do caderno de erros. Funções puras.
 
 import { METAS } from './conquistas-lista.js';
 import { areaDaHabilidade, normalizarSelos } from './selos.js';
-import { diferencaDias } from '../util/datas.js';
+import { emPausa } from './streak.js';
+import { diferencaDias, somarDias } from '../util/datas.js';
 
 export const PARADO = 7; // dias inteiros sem estudar para valer "Volta por cima"
 const SIMULADOS = ['mini_simulado', 'simulado_codigo'];
 const SEM_CADERNO = ['diagnostica', 'chefao']; // erro aqui não conta como "já tinha errado"
-const CAMPOS_FEITOS = ['licoes', 'usados', 'dias'];
+const CAMPOS_FEITOS = ['licoes', 'usados', 'dias', 'caderno'];
 
-// Aceita o que vier do banco ou de um arquivo: { licoes: [ids], usados: [ids], dias: ['2027-03-01'] }.
+// Aceita o que vier do banco ou de um arquivo: { licoes: [ids], usados: [ids], dias: ['2027-03-01'], caderno: [ids] }.
 export const normalizarFeitos = (f) => Object.fromEntries(CAMPOS_FEITOS.map((c) =>
   [c, [...new Set((Array.isArray(f?.[c]) ? f[c] : []).filter((x) => typeof x === 'string'))]]));
 
@@ -34,8 +36,12 @@ function contarViradas(respostas) {
 
 const vizinhos = (lista, f) => lista.filter((x, i) => i > 0 && f(lista[i - 1], x)).length;
 
+// Dias inteiros sem estudar entre dois dias de estudo, sem contar férias e recessos (pausas do calendário).
+const diasParado = (a, b, pausas) => Array.from({ length: diferencaDias(a, b) - 1 }, (_, i) => somarDias(a, i + 1))
+  .filter((d) => !emPausa(d, pausas)).length;
+
 // dificeis: Set com os ids das questões difíceis. cartas: quantas cartas o aluno tem.
-export function contarConquistas({ progresso = {}, dominio = [], respostas = [], sessoes = [], selos = null, feitos = null, dificeis = new Set(), cartas = 0 }) {
+export function contarConquistas({ progresso = {}, dominio = [], respostas = [], sessoes = [], selos = null, feitos = null, dificeis = new Set(), cartas = 0, pausas = [] }) {
   const dominadas = dominio.filter((d) => ['prata', 'ouro'].includes(d.medalha)).map((d) => d.habilidade);
   const dias = [...new Set(respostas.map((r) => diaDe(r.respondida_em)))].sort();
   const simulados = porData(sessoes.filter((s) => SIMULADOS.includes(s.tipo) && s.total > 0), 'data').map((s) => s.acertos / s.total);
@@ -46,9 +52,9 @@ export function contarConquistas({ progresso = {}, dominio = [], respostas = [],
     dominadas: dominadas.length, areasDominadas: areas(dominadas), areasComSelo: comSelo,
     questoes: respostas.length, revisoes: respostas.filter((r) => r.correta && r.origem === 'revisao').length,
     dificeis: new Set(respostas.filter((r) => r.correta && dificeis.has(r.questao_id)).map((r) => r.questao_id)).size,
-    viradas: contarViradas(respostas), dias: dias.length, voltas: vizinhos(dias, (a, b) => diferencaDias(a, b) > PARADO),
+    viradas: contarViradas(respostas), dias: dias.length, voltas: vizinhos(dias, (a, b) => diasParado(a, b, pausas) >= PARADO),
     simulados: simulados.length, subidas: vizinhos(simulados, (a, b) => b > a),
-    licoes: f.licoes.length, usados: f.usados.length, diasCompletos: f.dias.length, cartas
+    licoes: f.licoes.length, usados: f.usados.length, diasCompletos: f.dias.length, caderno: f.caderno.length, cartas
   };
 }
 

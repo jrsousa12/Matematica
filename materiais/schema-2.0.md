@@ -40,7 +40,7 @@ Campo marcado com **obrigatório** faz o painel recusar o arquivo se faltar ou v
   Sem mudar o `schema_version`: arquivo sem o campo vale e o painel mostra "Não fez". A troca de celular devolve os desafios.
 - `selos` (opcional, desde o app 2.24.0): por área (`N`, `A`, `G`, `M`, `E`), `perfeitas` (rodadas perfeitas) e `datas` (dia em que
   cada selo foi ganho, do Bronze ao Lendário). Serve só para a troca de celular; o painel ignora. Sem mudar o `schema_version`.
-- `feitos` (opcional, desde o app 2.51.0): `{ "licoes": [ids lidos até o fim], "usados": [jogos e laboratórios], "dias": [dias com todas as missões] }`, para as conquistas. O painel ignora.
+- `feitos` (opcional, desde o app 2.51.0): `{ "licoes": [ids lidos até o fim], "usados": [jogos e laboratórios], "dias": [dias com todas as missões], "caderno": [questões que saíram do caderno de erros, desde a 2.52.0] }`, para as conquistas. O painel ignora.
 - `acabamentos` (opcional, desde o app 2.27.0): acabamento escolhido por figurinha ou carta, como `{ "9N1.5": "vitral", "c01": "vibrante" }`. O painel ignora.
 - `bau` (opcional, desde o app 2.26.0): `cartas` (ids das cartas que saíram do baú) e `acessorios` (ids dos acessórios do astronauta).
   Serve só para a troca de celular; o painel ignora. Sem mudar o `schema_version`.

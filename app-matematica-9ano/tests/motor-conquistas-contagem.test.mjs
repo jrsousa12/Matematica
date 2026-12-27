@@ -40,6 +40,14 @@ test('volta por cima: só com 7 dias inteiros parado', () => {
   assert.equal(voltas('2027-03-01', '2027-03-09'), 1, '7 dias parado');
 });
 
+test('volta por cima: férias não contam como parado', () => {
+  const pausas = [{ de: '2027-07-10', ate: '2027-07-25' }];
+  const voltas = (a, b) => contarConquistas({ pausas, respostas: [r('q1', true, a), r('q2', true, b)] }).voltas;
+  assert.equal(voltas('2027-07-09', '2027-07-26'), 0, 'parou só nas férias');
+  assert.equal(voltas('2027-07-05', '2027-07-28'), 0, '4 dias antes e 2 depois das férias');
+  assert.equal(voltas('2027-07-05', '2027-07-29'), 1, '4 dias antes e 3 depois: 7 dias');
+});
+
 test('viradas: questão diferente, em outra sessão, e erro da diagnóstica não vale', () => {
   const c = contarConquistas({ respostas: [r('q1', true, '2027-03-03'), r('q1', false, '2027-03-01'), r('q1', true, '2027-03-04'),
     r('q2', false, '2027-03-01'), r('q2', true, '2027-03-01', '2027-03-01'),
@@ -67,15 +75,15 @@ test('áreas: dominadas pela medalha de prata ou ouro, selos pelas rodadas perfe
 });
 
 test('feitos: dado estragado vira vazio; juntar não repete', () => {
-  assert.deepEqual(normalizarFeitos({ licoes: 'x', usados: [1, 'a', 'a'] }), { licoes: [], usados: ['a'], dias: [] });
-  assert.deepEqual(juntarFeitos({ licoes: ['l1'] }, { licoes: ['l1', 'l2'], dias: ['2027-03-01'] }), { licoes: ['l1', 'l2'], usados: [], dias: ['2027-03-01'] });
+  assert.deepEqual(normalizarFeitos({ licoes: 'x', usados: [1, 'a', 'a'] }), { licoes: [], usados: ['a'], dias: [], caderno: [] });
+  assert.deepEqual(juntarFeitos({ licoes: ['l1'] }, { licoes: ['l1', 'l2'], dias: ['2027-03-01'] }), { licoes: ['l1', 'l2'], usados: [], dias: ['2027-03-01'], caderno: [] });
 });
 
 test('exportar e restaurar leva os feitos; vazio não entra no arquivo', () => {
   const base = { quando: '2027-03-01T10:00:00-03:00', perfil: { nome: 'Ana', ra: '1', turma_codigo: '9A-2027' }, progresso: {} };
   assert.equal('feitos' in montarSnapshot2({ ...base, feitos: normalizarFeitos(null) }), false);
   const arquivo = montarSnapshot2({ ...base, feitos: { licoes: ['l1'], usados: [], dias: [] } });
-  assert.deepEqual(paraBanco(arquivo).config.feitos, { licoes: ['l1'], usados: [], dias: [] });
+  assert.deepEqual(paraBanco(arquivo).config.feitos, { licoes: ['l1'], usados: [], dias: [], caderno: [] });
 });
 
 test('banco: metas batem com o conteúdo publicado', async () => {

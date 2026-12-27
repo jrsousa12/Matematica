@@ -207,24 +207,31 @@ test('P5e: "Virou o jogo" ao acertar uma questão que já tinha 2 erros', async 
   await db.respostas.bulkPut([erroAntigo(alvo, 1), erroAntigo(alvo, 2)]);
   const r = await fim.concluirSessao(await responderTudo(s));
   assert.ok(r.badges.includes('virou_o_jogo'));
-  assert.ok(!r.badges.includes('caderno_limpo'), 'só 1 questão errada antes: caderno ainda não conta');
 });
 
-test('P5e: "Caderno limpo" com a fila vazia depois de 3 questões erradas; uma vez só', async () => {
+// Uma questão na última etapa da revisão, vencida hoje; as outras 9 já saíram do caderno antes.
+async function quaseLimpo(antes = 9) {
   await novoAluno();
+  const alvo = (await sessao.iniciarMissao()).plano[0];
+  await repo.salvarSessaoAtual(null);
+  await db.revisao_hab.put({ tipo_item: 'questao', item: alvo.questao_id, habilidade: alvo.habilidade, etapa: 21, proxima: '2027-02-15', tentativas: 3 });
+  await repo.definirConfig('feitos', { caderno: Array.from({ length: antes }, (_, i) => `x${i}`) });
+  return alvo.questao_id;
+}
+
+test('"Caderno limpo": a 10ª questão que sai do caderno dá a conquista', async () => {
+  const alvo = await quaseLimpo();
   const s = await sessao.iniciarMissao();
-  await db.respostas.bulkPut(s.plano.slice(0, 3).map((i, n) => erroAntigo(i.questao_id, n)));
+  assert.ok(s.plano.some((i) => i.origem === 'revisao' && i.questao_id === alvo));
   const r = await fim.concluirSessao(await responderTudo(s));
+  assert.ok((await repo.obterConfig('feitos')).caderno.includes(alvo));
   assert.ok(r.badges.includes('caderno_limpo'));
-  dia('2027-02-16');
-  const r2 = await fim.concluirSessao(await responderTudo(await sessao.iniciarMissao()));
-  assert.ok(!r2.badges.includes('caderno_limpo'));
 });
 
-test('P5e: com erro ainda no caderno não ganha "Caderno limpo"', async () => {
-  await novoAluno();
-  const s = await sessao.iniciarMissao();
-  await db.respostas.bulkPut(s.plano.slice(0, 3).map((i, n) => erroAntigo(i.questao_id, n)));
-  const r = await fim.concluirSessao(await responderTudo(s, (i) => i !== 5));
-  assert.ok(!r.badges.includes('caderno_limpo'));
+test('"Caderno limpo": com a 9ª, ou errando a revisão, ainda não', async () => {
+  await quaseLimpo(8);
+  assert.ok(!(await fim.concluirSessao(await responderTudo(await sessao.iniciarMissao()))).badges.includes('caderno_limpo'));
+  const alvo = await quaseLimpo();
+  const r = await fim.concluirSessao(await responderTudo(await sessao.iniciarMissao(), () => false));
+  assert.ok(!r.badges.includes('caderno_limpo') && !(await repo.obterConfig('feitos')).caderno.includes(alvo));
 });

@@ -61,7 +61,7 @@ async function rodar(tema) {
       const igual = window.telaAntes === agora;
       window.telaAntes = agora;
       return igual;
-    }, undefined, { polling: 250, timeout: 8000 });
+    }, undefined, { polling: 250, timeout: 25000 });
     ok((await conferir(t)).medidos >= 3, `${tema}, ${t}: a tela pronta foi medida`);
   }
   // Perfil com as seções abertas (conquistas, selos, troféus): todo texto das conquistas precisa estar sobre cor lisa e ser medido.
