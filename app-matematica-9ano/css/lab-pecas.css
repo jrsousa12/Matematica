@@ -48,3 +48,11 @@
 .lab-resultados svg { display: block; width: 100%; height: 30px; }
 .lab-legenda { margin: 6px 0 0; }
 .lab-valores--tres { grid-template-columns: repeat(3, 1fr); }
+
+/* Etapas para pôr em ordem e gráficos */
+.lab-ordem { display: grid; gap: 8px; margin: var(--esp-3) 0 0; padding: 0; list-style: none; }
+.lab-ordem li { display: grid; grid-template-columns: minmax(0, 1fr) 44px 44px; align-items: center; gap: 6px; padding: 8px 8px 11px 12px; border: 2px solid var(--cor-borda); border-radius: 14px; background: var(--cor-superficie-2); line-height: 1.35; }
+.lab-ordem .lab-tecla { padding: 0; font-size: 1.2rem; }
+.lab-desenho--quadrado { max-width: 320px; margin-inline: auto; }
+.lab-ops--duas { grid-template-columns: 1fr 1fr; }
+.lab-duplas .lab-escolha { display: grid; grid-template-columns: 1fr 1fr; margin-top: var(--esp-3); }

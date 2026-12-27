@@ -28,9 +28,3 @@ export function svgFuncao(a, b, c = 0) {
     <polyline points="${pts.join(' ')}" fill="none" stroke="var(--cor-primaria)" stroke-width="3" stroke-linecap="round"/>
   </svg>`;
 }
-
-export function svgQuemE(tipo) {
-  if (tipo === 'triangulo') return '<svg viewBox="0 0 100 80" width="100" height="80"><path d="M15 65 L50 15 L85 65" fill="none" stroke="var(--cor-primaria)" stroke-width="4" stroke-linecap="round"/></svg>';
-  if (tipo === 'parabola') return '<svg viewBox="0 0 100 80" width="100" height="80"><path d="M15 20 Q50 90 85 20" fill="none" stroke="var(--cor-primaria)" stroke-width="4" stroke-linecap="round"/></svg>';
-  return '<svg viewBox="0 0 100 80" width="100" height="80"><path d="M15 65 A35 35 0 0 1 85 65" fill="none" stroke="var(--cor-primaria)" stroke-width="4" stroke-linecap="round"/></svg>';
-}

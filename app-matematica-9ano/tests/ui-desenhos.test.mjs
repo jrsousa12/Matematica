@@ -4,7 +4,6 @@ import assert from 'node:assert/strict';
 import { brasao } from '../js/ui/brasao-desenho.js';
 import { normalizarBrasao } from '../js/motor/brasao.js';
 import { desenhoEstado } from '../js/ui/estados.js';
-import { svgQuemE } from '../js/ui/labs-svg.js';
 import { formaDoPonto } from '../js/ui/mapa-visuais.js';
 import { desenhoCarta } from '../js/ui/cartas-svg.js';
 
@@ -22,12 +21,6 @@ test('brasão: um desenho diferente em cada um dos 15 níveis', () => {
 test('estados: o desenho de "conteúdo novo" e o de tipo desconhecido', () => {
   assert.match(desenhoEstado('novo'), /--ic-ciano/);
   assert.equal(desenhoEstado('qualquer'), desenhoEstado('vazio'));
-});
-
-test('laboratório "Quem é": triângulo, parábola e o arco de reserva', () => {
-  assert.match(svgQuemE('triangulo'), /L50 15/);
-  assert.match(svgQuemE('parabola'), /Q50 90/);
-  assert.match(svgQuemE('circulo'), /A35 35/);
 });
 
 test('Arquipélago: a ilha brilhando tem palmeira e a dominada tem bandeira', () => {

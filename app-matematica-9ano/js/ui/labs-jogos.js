@@ -1,7 +1,7 @@
 // Lista dos 12 laboratórios (F9.1 a F9.12) e a lógica dos que ainda não foram reformados. Os reformados têm `carregar` e ficam em
 // js/ui/labs/. Quem tem controle deslizante ou campo troca só o resultado: redesenhar tudo solta o dedo e tira o campo do lugar.
 
-import { svgPlano, svgFuncao, svgQuemE } from './labs-svg.js';
+import { svgPlano, svgFuncao } from './labs-svg.js';
 
 export const LABS = [
   { id: 'pizza', cod: 'F9.1', titulo: 'Pizza das frações', sub: 'Frações e equivalência',
@@ -20,8 +20,10 @@ export const LABS = [
   { id: 'sorte', cod: 'F9.8', titulo: 'Simulador de sorte', sub: 'Moeda e dado na prática',
     habilidade: '9E2.4', licao: 'Probabilidade', carregar: () => import('./labs/sorte.js') },
   { id: 'funcao', cod: 'F9.9', titulo: 'Gráfico de função', sub: 'Reta (ax+b) e parábola' },
-  { id: 'queme', cod: 'F9.10', titulo: 'Quem é este?', sub: 'Pedaço ampliado' },
-  { id: 'sequencia', cod: 'F9.11', titulo: 'Sequência e Compare', sub: 'Pitágoras e funções' },
+  { id: 'queme', cod: 'F9.10', titulo: 'Quem é este?', sub: 'Gráfico em pedaço ampliado',
+    habilidade: '9A1.8', licao: 'Função afim e quadrática', carregar: () => import('./labs/queme.js') },
+  { id: 'sequencia', cod: 'F9.11', titulo: 'Pitágoras em ordem', sub: 'Quadrados dos lados e demonstração',
+    habilidade: '9G2.4', licao: 'Pitágoras e relações métricas', carregar: () => import('./labs/sequencia.js') },
   { id: 'barras', cod: 'F9.12', titulo: 'Barras e reta numérica', sub: 'Média, mediana e moda',
     habilidade: '9E1.5', licao: 'Calcular média, moda e mediana', carregar: () => import('./labs/barras.js') }
 ];
@@ -44,29 +46,5 @@ export function montarLab(id, el) {
   if (id === 'funcao') {
     return comControles(el, [['fa', 'a', -3, 3, 1], ['fb', 'b', -3, 3, 0], ['fc', 'c (x²)', -1, 1, 0]], ([a, b, c]) => `${svgFuncao(a, b, c)}
       <p class="pequeno"><strong>f(x) = ${c ? `${c}x² + ` : ''}${a}x + ${b}</strong></p>`);
-  }
-  if (id === 'queme') {
-    let resp = '';
-    const draw = () => {
-      el.innerHTML = `<div class="pilha-sm centro">${svgQuemE('parabola')}
-        <p class="pequeno">Que gráfico aparece neste recorte?</p>
-        <div class="linha linha--centro">
-          <button type="button" class="botao botao--compacto" data-r="Reta">Reta (1º grau)</button>
-          <button type="button" class="botao botao--compacto" data-r="Parábola">Parábola (2º grau)</button>
-        </div><p class="pequeno"><strong>${resp}</strong></p></div>`;
-      el.querySelectorAll('[data-r]').forEach((b) => { b.onclick = () => { resp = b.dataset.r === 'Parábola' ? 'Correto! É uma função do 2º grau.' : 'Quase! A curva simétrica é uma parábola.'; draw(); }; });
-    };
-    return draw();
-  }
-  if (id === 'sequencia') {
-    const ordem = ['Identificar os catetos a e b', 'Elevar a e b ao quadrado', 'Somar a² + b² = c²', 'Tirar a raiz de c²'];
-    let idx = 1;
-    const draw = () => {
-      el.innerHTML = `<div class="pilha-sm"><p class="pequeno">Etapas de Pitágoras (${idx}/${ordem.length}):</p>
-        <ol class="pequeno">${ordem.slice(0, idx).map((s) => `<li>${s}</li>`).join('')}</ol>
-        <button type="button" class="botao botao--compacto" id="sq-p">${idx < ordem.length ? 'Revelar próxima' : 'Recomeçar'}</button></div>`;
-      el.querySelector('#sq-p').onclick = () => { idx = idx < ordem.length ? idx + 1 : 1; draw(); };
-    };
-    return draw();
   }
 }
