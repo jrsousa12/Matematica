@@ -1,6 +1,6 @@
 {
  "versao": "2027.0.1",
- "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha). J1 (1º bimestre, 27/12/2026): o que é das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11 e 9N2.4 aguarda a revisão do professor com o Gemini (materiais/lotes/jogos-1bim.md). J4 (2º bimestre, 27/12/2026): o que é das habilidades 9N1.10, 9M2.1, 9A2.2, 9A1.3, 9A1.2, 9A2.3, 9A2.1, 9N2.2, 9E2.4, 9E1.2, 9E2.1, 9E1.5 e 9E1.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-2bim.md).",
+ "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha). J1 (1º bimestre, 27/12/2026): o que é das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11 e 9N2.4 aguarda a revisão do professor com o Gemini (materiais/lotes/jogos-1bim.md). J4 (2º bimestre, 27/12/2026): o que é das habilidades 9N1.10, 9M2.1, 9A2.2, 9A1.3, 9A1.2, 9A2.3, 9A2.1, 9N2.2, 9E2.4, 9E1.2, 9E2.1, 9E1.5 e 9E1.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-2bim.md). J5 (3º bimestre, 27/12/2026): o que é das habilidades 9G1.9, 9G1.10, 9G1.5, 9G2.3, 9M2.2, 9G2.5, 9G2.6, 9G2.4, 9G1.8, 9G2.7, 9G1.2, 9G1.3 e 9M2.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-3bim.md).",
  "itens": [
   {
    "id": "raiz2", "habilidade": "9N1.3", "pergunta": "Que número sou eu?",
@@ -337,6 +337,162 @@
    "pistas": ["Ajudo a resumir dados.", "Sirvo até para dados que não são números, como cores.", "Sou o que mais se repete."],
    "opcoes": ["Moda", "Média", "Mediana", "Amplitude"],
    "porque": "Moda é o valor mais frequente."
+  },
+  {
+   "id": "paral", "habilidade": "9G1.9", "pergunta": "Que retas somos nós?",
+   "pistas": ["Somos duas retas de um mesmo plano.", "Mantemos sempre a mesma distância.", "Nunca nos cruzamos."],
+   "opcoes": ["Paralelas", "Perpendiculares", "Concorrentes", "Coincidentes"],
+   "porque": "Distância constante e nenhum ponto em comum: paralelas."
+  },
+  {
+   "id": "perp", "habilidade": "9G1.9", "pergunta": "Que retas somos nós?",
+   "pistas": ["Somos duas retas que se cruzam.", "No cruzamento há quatro ângulos.", "Todos eles medem 90°."],
+   "opcoes": ["Perpendiculares", "Paralelas", "Coincidentes", "Reversas"],
+   "porque": "Cruzamento em ângulo reto: perpendiculares."
+  },
+  {
+   "id": "colateral", "habilidade": "9G1.10", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a medida de um ângulo entre paralelas, em graus.", "O meu colateral interno mede 65°.", "Juntos somamos 180°."],
+   "opcoes": ["115", "65", "25", "125"],
+   "porque": "180 − 65 = 115."
+  },
+  {
+   "id": "alternos", "habilidade": "9G1.10", "pergunta": "Que ângulos somos nós?",
+   "pistas": ["Ficamos entre as duas paralelas.", "Estamos em lados opostos da transversal.", "Somos iguais e não temos o mesmo vértice."],
+   "opcoes": ["Alternos internos", "Colaterais internos", "Correspondentes", "Opostos pelo vértice"],
+   "porque": "Entre as paralelas e em lados opostos: alternos internos."
+  },
+  {
+   "id": "terceiro", "habilidade": "9G1.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um ângulo de um triângulo, em graus.", "Os outros dois medem 35° e 85°.", "Os três somam 180°."],
+   "opcoes": ["60", "120", "50", "240"],
+   "porque": "180 − 35 − 85 = 60."
+  },
+  {
+   "id": "externo", "habilidade": "9G1.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um ângulo externo de um triângulo, em graus.", "Os dois internos não vizinhos medem 40° e 75°.", "Sou a soma deles."],
+   "opcoes": ["115", "65", "245", "105"],
+   "porque": "40 + 75 = 115."
+  },
+  {
+   "id": "octogono", "habilidade": "9G2.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a soma dos ângulos internos de um polígono, em graus.", "Ele tem 8 lados.", "Ele se divide em 6 triângulos."],
+   "opcoes": ["1080", "1440", "360", "900"],
+   "porque": "6 × 180 = 1080."
+  },
+  {
+   "id": "mediana", "habilidade": "9G2.3", "pergunta": "Que segmento sou eu?",
+   "pistas": ["Parto de um vértice do triângulo.", "Chego ao lado oposto.", "Corto esse lado em duas partes iguais."],
+   "opcoes": ["Mediana", "Altura", "Bissetriz", "Mediatriz"],
+   "porque": "Vértice ao ponto médio: mediana."
+  },
+  {
+   "id": "cerca", "habilidade": "9M2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de metros de cerca.", "O terreno é um retângulo.", "Ele mede 12 m por 8 m."],
+   "opcoes": ["40", "96", "20", "32"],
+   "porque": "2 × (12 + 8) = 40."
+  },
+  {
+   "id": "ladoq", "habilidade": "9M2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o lado de um quadrado, em cm.", "O perímetro dele é 36 cm.", "Os 4 lados são iguais."],
+   "opcoes": ["9", "6", "18", "144"],
+   "porque": "36 ÷ 4 = 9."
+  },
+  {
+   "id": "razao", "habilidade": "9G2.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a razão de semelhança entre dois triângulos.", "Um lado mede 4 cm no menor.", "O lado correspondente mede 12 cm no maior."],
+   "opcoes": ["3", "8", "16", "48"],
+   "porque": "12 ÷ 4 = 3."
+  },
+  {
+   "id": "sombra", "habilidade": "9G2.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a altura de uma árvore, em metros.", "Uma estaca de 1 m faz sombra de 2 m.", "Na mesma hora, a sombra da árvore mede 14 m."],
+   "opcoes": ["7", "28", "13", "15"],
+   "porque": "A altura é metade da sombra: 14 ÷ 2 = 7."
+  },
+  {
+   "id": "tales1", "habilidade": "9G2.6", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o valor de x num problema de paralelas.", "Numa transversal há os segmentos 6 e 9.", "Na outra há 8 e x."],
+   "opcoes": ["12", "11", "6,75", "5"],
+   "porque": "6/9 = 8/x, então x = 12."
+  },
+  {
+   "id": "tales2", "habilidade": "9G2.6", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o comprimento de um segmento.", "Três paralelas cortam duas transversais.", "Numa estão 5 e 15; na outra, x e 12."],
+   "opcoes": ["4", "36", "2", "22"],
+   "porque": "5/15 = x/12, então x = 4."
+  },
+  {
+   "id": "hip", "habilidade": "9G2.4", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a hipotenusa de um triângulo retângulo.", "Os catetos são 8 e 15.", "Sou a raiz de 289."],
+   "opcoes": ["17", "23", "13", "19"],
+   "porque": "64 + 225 = 289 = 17²."
+  },
+  {
+   "id": "cateto", "habilidade": "9G2.4", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um cateto.", "A hipotenusa mede 13.", "O outro cateto mede 12."],
+   "opcoes": ["5", "1", "25", "11"],
+   "porque": "169 − 144 = 25 = 5²."
+  },
+  {
+   "id": "corda", "habilidade": "9G1.8", "pergunta": "Quem sou eu na circunferência?",
+   "pistas": ["Sou um segmento.", "Ligo dois pontos da circunferência.", "Passo pelo centro."],
+   "opcoes": ["Diâmetro", "Raio", "Arco", "Tangente"],
+   "porque": "A corda que passa pelo centro é o diâmetro."
+  },
+  {
+   "id": "tangente", "habilidade": "9G1.8", "pergunta": "Quem sou eu na circunferência?",
+   "pistas": ["Sou uma reta.", "Encosto na circunferência.", "Tenho um só ponto em comum com ela."],
+   "opcoes": ["Tangente", "Secante", "Corda", "Raio"],
+   "porque": "Um só ponto em comum: tangente."
+  },
+  {
+   "id": "pista", "habilidade": "9G2.7", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma distância em metros. Use π = 3.", "A pista é uma circunferência de raio 20 m.", "Dou uma volta completa nela."],
+   "opcoes": ["120", "60", "1200", "40"],
+   "porque": "2 × 3 × 20 = 120."
+  },
+  {
+   "id": "areac", "habilidade": "9G2.7", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a área de um círculo, em m². Use π = 3.", "O diâmetro dele é 6 m.", "O raio é a metade disso."],
+   "opcoes": ["27", "108", "18", "9"],
+   "porque": "3 × 3² = 27."
+  },
+  {
+   "id": "arestas", "habilidade": "9G1.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de arestas.", "O sólido é um prisma.", "A base dele é um hexágono."],
+   "opcoes": ["18", "12", "8", "6"],
+   "porque": "6 + 6 + 6 = 18."
+  },
+  {
+   "id": "nomesol", "habilidade": "9G1.2", "pergunta": "Que sólido sou eu?",
+   "pistas": ["Tenho 5 faces.", "Tenho um só vértice no topo.", "Minha base é um quadrado."],
+   "opcoes": ["Pirâmide quadrada", "Prisma triangular", "Cubo", "Cone"],
+   "porque": "Base quadrada e 4 triângulos que se juntam no topo."
+  },
+  {
+   "id": "abre", "habilidade": "9G1.3", "pergunta": "Que sólido sou eu?",
+   "pistas": ["Posso ser aberto num molde plano.", "No molde há dois círculos.", "Há também um retângulo."],
+   "opcoes": ["Cilindro", "Cone", "Esfera", "Prisma triangular"],
+   "porque": "Duas bases circulares e a lateral retangular."
+  },
+  {
+   "id": "vistas", "habilidade": "9G1.3", "pergunta": "Que sólido sou eu?",
+   "pistas": ["Estou apoiado na minha base.", "De frente, pareço um triângulo.", "De cima, pareço um círculo."],
+   "opcoes": ["Cone", "Cilindro", "Pirâmide quadrada", "Esfera"],
+   "porque": "Só o cone tem essas duas vistas."
+  },
+  {
+   "id": "vbloco", "habilidade": "9M2.4", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o volume de uma caixa, em cm³.", "Ela é um paralelepípedo.", "Mede 5 cm × 4 cm × 3 cm."],
+   "opcoes": ["60", "12", "47", "94"],
+   "porque": "5 × 4 × 3 = 60."
+  },
+  {
+   "id": "litros", "habilidade": "9M2.4", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de litros.", "A caixa d’água é um cubo.", "A aresta mede 1 m."],
+   "opcoes": ["1000", "100", "10", "1"],
+   "porque": "1 m³ = 1000 L."
   }
  ]
 }
