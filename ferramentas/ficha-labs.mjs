@@ -57,9 +57,9 @@ function tabela(arquivos) {
 
 let s = `# Textos dos 12 laboratórios: ficha para revisar com o Gemini
 
-## Mensagem para o Gemini (copiar e colar, com este arquivo anexado)
+## Mensagem para o Gemini (copiar e colar)
 
-> Sou professor de Matemática do 9º ano. A ficha anexada tem os textos dos 12 laboratórios interativos do meu app. Confira: (1) o texto é claro e curto para um aluno do 9º ano; (2) a Matemática está correta; (3) a explicação do acerto e do erro ensina, sem entregar a resposta no erro; (4) o português está correto.
+> Sou professor de Matemática do 9º ano. Leia no projeto, no ramo teste, o arquivo \`materiais/lotes/textos-laboratorios.md\`. Ele tem os textos dos 12 laboratórios interativos do meu app. Confira: (1) o texto é claro e curto para um aluno do 9º ano; (2) a Matemática está correta; (3) a explicação do acerto e do erro ensina, sem entregar a resposta no erro; (4) o português está correto.
 > Na ficha, […] é um número ou trecho que o app preenche na hora, e [um | outro] são as palavras que o app escolhe conforme o caso. Não mude esses colchetes. Não use emojis. Não reescreva o que está bom.
 > Devolva só uma tabela do que mudar, com as colunas: laboratório, onde, texto atual, texto proposto e motivo.
 

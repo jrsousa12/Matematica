@@ -131,11 +131,13 @@ Todas as revisões são do professor com você. A fila está em `materiais/plane
 
 A ficha dos textos dos laboratórios (`materiais/lotes/textos-laboratorios.md`) já traz a mensagem no começo dela.
 
-### Mensagem para revisar os jogos (copiar e colar, com a ficha anexada)
+### Mensagem para revisar os jogos (copiar e colar)
+
+As fichas ficam no projeto, no ramo `teste`, e o Gemini lê direto de lá (professor, 27/12/2026): não precisa anexar. Troque o número do bimestre na mensagem.
 
 Vale para `materiais/lotes/jogos-1bim.md` a `jogos-4bim.md`, **uma ficha por conversa**.
 
-> Sou professor de Matemática do 9º ano. Revise a ficha anexada, com os jogos rápidos do meu app (Decida rápido, Classifique e Qual é?). Em cada item, confira: (1) o texto é claro para um aluno do 9º ano; (2) há uma única resposta certa, e é a marcada; (3) as contas e as afirmações estão corretas; (4) o porquê ensina; (5) no Qual é?, as pistas vão da mais vaga para a mais clara, sem entregar a resposta na primeira.
+> Sou professor de Matemática do 9º ano. Leia no projeto, no ramo teste, o arquivo `materiais/lotes/jogos-1bim.md` e revise os jogos rápidos do meu app (Decida rápido, Classifique e Qual é?). Em cada item, confira: (1) o texto é claro para um aluno do 9º ano; (2) há uma única resposta certa, e é a marcada; (3) as contas e as afirmações estão corretas; (4) o porquê ensina; (5) no Qual é?, as pistas vão da mais vaga para a mais clara, sem entregar a resposta na primeira.
 > Não reescreva o que está bom. Não use emojis.
 > Devolva só uma tabela do que mudar, com as colunas: habilidade, item, texto atual, texto proposto e motivo. Se uma habilidade não precisar de nada, diga "sem mudanças".
 
