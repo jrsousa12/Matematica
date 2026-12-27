@@ -44,12 +44,12 @@ export async function restaurarBackup(b) {
   const erros = validarBackup(b);
   if (erros.length) throw new Error(erros[0]);
   await db.transaction('rw', TODAS.map((n) => db[n]), async () => {
-    const [apagados, saem] = [await lerApagados(), await apagadosDepois(b)];
+    const [apagados, saem, lista] = [await lerApagados(), await apagadosDepois(b), await db.chamada.toArray()];
     for (const nome of TODAS) {
       await db[nome].clear();
       await db[nome].bulkPut(b.tabelas[nome] ?? []);
     }
-    for (const { numero, onde } of saem) await tirarAluno(numero, onde);
+    for (const { numero, onde } of saem) await tirarAluno(numero, onde, lista);
     await guardarApagados(await lerApagados(), apagados);
     await db.config.put({ key: 'ultima_copia', value: b.gerado_em });
   });

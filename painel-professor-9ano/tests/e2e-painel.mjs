@@ -172,6 +172,13 @@ try {
   await page.click('#form-config button[type=submit]');
   await page.waitForFunction(() => /salvas/.test(document.getElementById('aviso-config').textContent));
   confere('configurações salvas aparecem no topo', (await page.textContent('#topo-turma')).includes('9º Ano B'));
+  // Trocar o código da turma esquece o que veio da nuvem da turma antiga; só mudar o nome não mexe
+  const naNuvem = (n) => page.evaluate(async (por) => { const { db } = await import('./js/db/schema.js'); if (por) await db.nuvem_alunos.put({ numero: 1, ra: 'x' }); return db.nuvem_alunos.count(); }, n);
+  const salvar = async () => { await page.evaluate(() => { document.getElementById('aviso-config').textContent = ''; }); await page.click('#form-config button[type=submit]'); await page.waitForFunction(() => /salvas/.test(document.getElementById('aviso-config').textContent)); };
+  await naNuvem(true); await salvar(); const mesma = await naNuvem(false);
+  await page.fill('[name=turma_codigo]', '9B-2027'); await salvar(); const nova = await naNuvem(false);
+  await page.fill('[name=turma_codigo]', '9A-2027'); await salvar();
+  confere('código de turma novo esquece os envios da turma antiga', mesma === 1 && nova === 0);
   const [dlBk] = await Promise.all([page.waitForEvent('download'), page.click('#baixar-backup')]);
   const caminhoBk = await dlBk.path();
   const bk = JSON.parse(readFileSync(caminhoBk, 'utf8'));

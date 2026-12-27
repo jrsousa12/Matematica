@@ -17,10 +17,12 @@ export async function situacaoExtra(teste = TUDO_LIBERADO) {
     return h ? { codigo: h.codigo, titulo: h.titulo, andamento: true } : null;
   }
   const [dominio, licoes, feita] = await Promise.all([hab.listarDominioHab(), hab.listarLicoesHab(), repo.obterConfig('missao_extra')]);
-  const x = escolherExtra({ habilidades, dominio, licoes, dia: hoje(), feitaEm: feita?.dia, teste });
+  const abertas = (await hab.liberadasHoje(habilidades)).liberadas.map((l) => l.codigo);
+  const x = escolherExtra({ habilidades, abertas, dominio, licoes, dia: hoje(), feitaEm: feita?.dia, teste });
   return x && { ...x, andamento: false };
 }
 
+// null quando a habilidade não está aberta.
 export async function iniciarExtra(habilidade) {
   const atual = await repo.obterSessaoAtual();
   if (atual) return atual;

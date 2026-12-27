@@ -29,6 +29,14 @@ test('mudar a lista: guarda o termo e não deixa um número da nuvem passar para
   assert.equal(mudar('1 Ana\n2 Bia', [1, 2]).confirmar, undefined);
 });
 
+test('dois alunos com o mesmo nome não se confundem ao salvar a lista', () => {
+  const antiga = [{ numero: 3, nome: 'Ana Lima', termo: true }, { numero: 7, nome: 'Ana Lima', termo: false }];
+  const mudar = (t, uso) => juntarLista(antiga, lerLista(t).alunos, new Set(uso));
+  assert.deepEqual(mudar('3 Ana Lima\n7 Ana Lima', [7]), { alunos: antiga });
+  assert.deepEqual(mudar('3 Ana Lima\n8 Ana Lima', []).alunos.map((a) => a.termo), [true, false]);
+  assert.match(mudar('3 Ana Lima\n8 Ana Lima', [7]).erro, /Mantenha esse número/);
+});
+
 test('código: sorteado, no formato que o app e as regras aceitam', () => {
   const codigos = Array.from({ length: 300 }, novoCodigo);
   assert.equal(new Set(codigos).size, 300);
@@ -84,11 +92,33 @@ test('reconferir: vale o gabarito do painel, também no domínio, e a marca do c
   const outra = { habilidade: '9N2.1', total: 1, acertos_total: 1, situacao: 'pratica', ultimas: [] };
   const s = reconferir({ respostas: [r('1', 'q1', 'C', true), r('2', 'q2', 'C', true), r('3', 'q9', 'C', true)], dominio_habilidade: [d, outra] }, questoes);
   assert.deepEqual(s.respostas.map((x) => [x.correta, x.celular_disse_certa]), [[false, true], [false, true], [true, undefined]]);
-  assert.deepEqual([s.dominio_habilidade[0].acertos_total, s.dominio_habilidade[0].situacao, s.dominio_habilidade[1]], [0, 'reforco', outra]);
+  assert.deepEqual([s.dominio_habilidade[0].acertos_total, s.dominio_habilidade[0].situacao, s.dominio_habilidade[1]], [0, 'dominada', outra]);
   const certa = reconferir({ respostas: [r('1', 'q1', 'A', false)], dominio_habilidade: [{ ...d, acertos_total: 0 }] }, questoes);
   assert.deepEqual([certa.respostas[0].correta, certa.respostas[0].celular_disse_certa, certa.dominio_habilidade[0].acertos_total], [true, undefined, 1]);
   const igual = reconferir({ respostas: [{ ...r('1', 'q1', 'A', true), celular_disse_certa: true }], dominio_habilidade: [d] }, questoes);
   assert.ok(!('celular_disse_certa' in igual.respostas[0])); assert.equal(igual.dominio_habilidade[0], d);
+});
+
+test('reconferir: só conta o que o app conta, com o peso e a regra dele, e cada resposta na sua entrada', () => {
+  const r = (id, n, extra = {}) => ({ id, sessao_id: 's1', questao_id: 'q1', habilidade: '9N1.5', tipo: 'multipla_escolha', origem: 'missao', resposta: 'A', correta: true, respondida_em: `2027-03-0${n}T10:00:00-03:00`, ...extra });
+  const questoes = new Map([['q1', { tipo: 'multipla_escolha', correta: 'A' }], ['q2', { tipo: 'verdadeiro_falso', correta: true }]]);
+  const u = (questao_id, correta, peso = 1) => ({ questao_id, correta, peso });
+  const d = (ultimas, total, acertos_total) => ({ habilidade: '9N1.5', total, acertos_total, situacao: 'pratica', ultimas });
+  const fazer = (respostas, dominio) => reconferir({ sessoes: [{ id: 's1', tipo: 'missao' }, { id: 's2', tipo: 'desafio_bimestre' }], respostas, dominio_habilidade: [dominio] }, questoes);
+  // chefão, diagnóstica e desafio do bimestre: a resposta muda, o domínio não
+  for (const extra of [{ origem: 'chefao' }, { origem: 'diagnostica' }, { sessao_id: 's2', origem: 'simulado' }]) {
+    const base = d([u('q1', true)], 1, 1); const s = fazer([r('1', 1), r('2', 2, { resposta: 'B', ...extra })], base);
+    assert.equal(s.respostas[1].celular_disse_certa, true); assert.equal(s.dominio_habilidade[0], base);
+  }
+  // a mesma questão duas vezes: só a entrada da resposta errada muda (5 de 10 continua prática)
+  const dez = [r('0', 1, { resposta: 'C' }), ...Array.from({ length: 5 }, (_, i) => r(`c${i}`, 2 + i)), ...Array.from({ length: 4 }, (_, i) => r(`e${i}`, 7, { resposta: 'B', correta: false }))];
+  const s = fazer(dez, d(dez.map((x) => u('q1', x.correta)), 10, 6)).dominio_habilidade[0];
+  assert.deepEqual([s.ultimas.map((x) => x.correta), s.acertos_total, s.situacao], [[false, true, true, true, true, true, false, false, false, false], 5, 'pratica']);
+  // verdadeiro ou falso vale meia; com menos de 5 respostas a situação não muda
+  const vf = fazer([r('1', 1), r('2', 2, { questao_id: 'q2', tipo: 'verdadeiro_falso', resposta: 'F' })], d([u('q1', true), u('q2', true, 0.5)], 1.5, 1.5)).dominio_habilidade[0];
+  assert.deepEqual([vf.acertos_total, vf.situacao, vf.ultimas.map((x) => x.correta)], [1, 'pratica', [true, false]]);
+  // entrada de uma resposta que não veio no arquivo fica como está
+  assert.deepEqual(fazer([r('1', 1, { resposta: 'B' })], d([u('q7', true), u('q1', true)], 2, 2)).dominio_habilidade[0].ultimas.map((x) => x.correta), [true, false]);
 });
 
 test('projeto do Firebase: o painel usa o mesmo do app, só com dados públicos', () => {

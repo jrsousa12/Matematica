@@ -22,6 +22,14 @@ export async function salvarChamada(alunos) {
   });
 }
 
+// Mudou o código da turma: o que veio da nuvem é da turma antiga, e o número 1 de uma não é o número 1 da outra.
+// Quem já está no painel continua; a turma nova é recebida do começo.
+export async function esquecerNuvem() {
+  await db.transaction('rw', [db.config, db.nuvem_alunos, db.nuvem_dias], async () => {
+    await Promise.all([db.nuvem_alunos.clear(), db.nuvem_dias.clear(), db.config.delete('nuvem_turma')]);
+  });
+}
+
 export async function marcarTermo(numero, termo) {
   await db.chamada.put({ ...(await db.chamada.get(numero)), termo });
 }

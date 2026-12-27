@@ -8,8 +8,10 @@ const simples = (t) => String(t ?? '').normalize('NFD').replace(/\p{M}/gu, '').r
 
 // Quem é este número no painel: o que veio da nuvem com ele e, para quem só manda arquivo, o registro com o mesmo nome
 // (se na chamada só houver um com esse nome, e se o registro não for de outro número).
-async function registrosDe(numero) {
-  const [chamada, recebidos, alunos] = await Promise.all([db.chamada.toArray(), db.nuvem_alunos.toArray(), db.alunos.toArray()]);
+// listaDeAntes: a chamada de antes de restaurar, para a cópia que não tem este número na lista (ou não tem lista).
+async function registrosDe(numero, listaDeAntes = []) {
+  const [atual, recebidos, alunos] = await Promise.all([db.chamada.toArray(), db.nuvem_alunos.toArray(), db.alunos.toArray()]);
+  const chamada = atual.some((a) => a.numero === numero) ? atual : listaDeAntes;
   const nome = simples(chamada.find((a) => a.numero === numero)?.nome);
   const unico = nome && chamada.filter((a) => simples(a.nome) === nome).length === 1;
   const meu = recebidos.find((r) => r.numero === numero)?.ra;
@@ -42,8 +44,8 @@ async function tirarDaTela(numero, nome) {
 }
 
 // Dentro de uma transação. onde: 'tudo' ou 'nuvem' (o que veio da nuvem sai, e o aluno continua no painel, por arquivo).
-export async function tirarAluno(numero, onde) {
-  const registros = await registrosDe(numero);
+export async function tirarAluno(numero, onde, listaDeAntes) {
+  const registros = await registrosDe(numero, listaDeAntes);
   const naChamada = await db.chamada.get(numero);
   const elo = await db.nuvem_alunos.get(numero);
   await db.nuvem_dias.where('numero').equals(numero).delete();

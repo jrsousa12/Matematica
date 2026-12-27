@@ -45,7 +45,7 @@ export async function rotinaDiaria() {
   const atual = habilidadeAtual({ liberadas: estado.liberadas, dominio: estado.dominio, comQuestao });
   const progresso = { ...av.progresso, habilidade_atual: atual };
   const novas = await badgesNovas({ progresso, dominio: estado.dominio });
-  await repo.salvarProgresso(progresso);
+  await repo.mudarProgresso(estado.progresso, progresso);
   await repo.salvarBadges(gami.registrosBadges(novas, isoLocal()));
   return { freezes: av.freezesConsumidos, quebrou: av.quebrou, badges: [...novas, ...await conferirConquistas()] };
 }

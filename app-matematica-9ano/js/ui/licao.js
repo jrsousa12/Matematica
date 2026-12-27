@@ -15,7 +15,7 @@ import { iniciarExtra } from '../motor/sessao-extra.js';
 import { ligarQuestao, marcarCorrecao } from './questao-ui.js';
 import { htmlPista, travarSemRevelar, ligarPista } from './nova-tentativa.js';
 import { htmlTela, htmlCorrecaoGuiada } from './licao-telas.js';
-import { esc } from './comum.js';
+import { esc, toast } from './comum.js';
 import { visualAtual } from './visual.js';
 import { marcaDoPonto } from './questao-visuais.js';
 import { sublinharTermos } from './termo.js';
@@ -105,8 +105,8 @@ export async function render(container, params, { navegar } = {}) {
     if (t.tipo === 'guiado') ligarGuiado(area, t.questao, () => container.querySelector('#avancar')?.classList.remove('botao--secundario'), () => mostrar());
     container.querySelector('#fazer-extra')?.addEventListener('click', async (e) => {
       e.currentTarget.disabled = true;
-      await iniciarExtra(licao.habilidade);
-      navegar('pratica');
+      if (await iniciarExtra(licao.habilidade)) navegar('pratica');
+      else toast('Estas questões ainda não estão abertas. Seu professor libera em breve.');
     });
     container.querySelector('#voltar').addEventListener('click', () => { n -= 1; mostrar(); window.scrollTo(0, 0); });
     container.querySelector('#avancar')?.addEventListener('click', () => { n += 1; mostrar(); window.scrollTo(0, 0); });

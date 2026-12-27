@@ -23,12 +23,26 @@ export function lerLista(texto) {
   return { alunos };
 }
 
+// Quem é quem entre as duas listas: Map aluno antigo -> aluno novo. Primeiro número e nome iguais, depois só o nome; cada
+// um casa uma vez, para dois alunos com o mesmo nome não se confundirem.
+function casar(antiga, nova) {
+  const par = new Map();
+  for (const serve of [(a, n) => n.numero === a.numero && igual(n.nome, a.nome), (a, n) => igual(n.nome, a.nome)]) {
+    for (const a of antiga.filter((x) => !par.has(x))) {
+      const n = nova.find((x) => serve(a, x) && ![...par.values()].includes(x));
+      if (n) par.set(a, n);
+    }
+  }
+  return par;
+}
+
 // Troca a lista sem perder o termo e sem misturar alunos na nuvem. emUso: números com celular, código ou progresso.
 // { alunos } | { erro } | { alunos, confirmar: 'pergunta' }
 export function juntarLista(antiga, nova, emUso) {
   const trocas = [];
+  const par = casar(antiga, nova);
   for (const a of antiga) {
-    const mesmo = nova.find((n) => igual(n.nome, a.nome));
+    const mesmo = par.get(a);
     if (!emUso.has(a.numero) || mesmo?.numero === a.numero) continue;
     if (mesmo) return { erro: `${a.nome} já usa a nuvem com o número ${a.numero}. Mantenha esse número.` };
     const outro = nova.find((n) => n.numero === a.numero);
@@ -36,7 +50,7 @@ export function juntarLista(antiga, nova, emUso) {
     trocas.push([a, outro]);
   }
   const alunos = nova.map((n) => {
-    const antes = antiga.find((a) => igual(a.nome, n.nome)) ?? trocas.find(([, novo]) => novo === n)?.[0];
+    const antes = antiga.find((a) => par.get(a) === n) ?? trocas.find(([, novo]) => novo === n)?.[0];
     return { ...n, termo: Boolean(antes?.termo) };
   });
   if (!trocas.length) return { alunos };

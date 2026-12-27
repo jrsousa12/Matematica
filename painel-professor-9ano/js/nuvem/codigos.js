@@ -28,9 +28,10 @@ async function fazer(acao) {
 
 const apagarCodigo = (numero) => (codigoDe(numero) ? [{ apagar: `convites/${codigoDe(numero)}` }] : []);
 
-// Um código para cada número; o código antigo do aluno, se houver, deixa de valer.
-export const gerarCodigos = (numeros) => fazer(async (token, turma) => {
-  await lerLigacoes(token, turma); // outro computador pode ter gerado
+// Um código para cada número; o código antigo do aluno, se houver, deixa de valer. Quem já ligou o celular fica de fora.
+export const gerarCodigos = (pedidos) => fazer(async (token, turma) => {
+  const { vinculos } = await lerLigacoes(token, turma); // outro computador pode ter gerado, e o aluno já ter usado
+  const numeros = pedidos.filter((n) => !vinculos.some((v) => v.aluno === String(n)));
   for (let i = 0; i < numeros.length; i += POR_VEZ) {
     await gravar(token, numeros.slice(i, i + POR_VEZ).flatMap((n) => [...apagarCodigo(n), { criar: `convites/${novoCodigo()}`, hora: 'criado_em',
       dados: { turma, aluno: String(n), expira_em: new Date(Date.now() + DIAS_DO_CODIGO * 86400000 - FOLGA_MS), usado_por: null, usado_em: null } }]));

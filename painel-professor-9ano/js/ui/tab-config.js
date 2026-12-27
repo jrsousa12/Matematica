@@ -1,6 +1,8 @@
 // Aba Configurações: código da turma, metas, limites de risco e PIN. Os cartões de dados (cópia,
 // limpar e apagar a turma) ficam em cartoes-dados.js.
 
+import { semReceber } from '../nuvem/receber.js';
+import { esquecerNuvem } from '../db/turma-repo.js';
 import { db, lerConfig } from '../db/schema.js';
 import { esc } from './comum.js';
 import { htmlDados, ligarDados } from './cartoes-dados.js';
@@ -54,7 +56,10 @@ export async function renderizar(el, recado = '') {
     e.preventDefault();
     const { valores, erro } = lerFormulario(e.target);
     if (erro) { avisoConfig.textContent = erro; return; }
-    await db.config.bulkPut(Object.entries(valores).map(([key, value]) => ({ key, value })));
+    await semReceber(async () => { // receber no meio da troca misturaria as duas turmas
+      if (valores.turma_codigo !== (await lerConfig()).turma_codigo) await esquecerNuvem();
+      await db.config.bulkPut(Object.entries(valores).map(([key, value]) => ({ key, value })));
+    });
     document.getElementById('topo-turma').textContent = `${valores.turma_nome} · ${valores.turma_codigo}`;
     avisoConfig.textContent = 'Configurações salvas.';
   });

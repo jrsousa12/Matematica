@@ -10,10 +10,10 @@ import { CURVA_ADAPTADA, semDificeis } from './trilha-adaptada.js';
 export const MOEDAS_EXTRA = 10;
 
 // Habilidade da missão extra de hoje (a mais antiga na ordem do ano) ou null. Precisa ter lição.
-// feitaEm = dia da última; uma por dia. teste: no app de teste aparece sempre, para o professor ver.
-export function escolherExtra({ habilidades, dominio, licoes, dia, feitaEm = null, teste = false }) {
+// abertas = códigos já liberados: com habilidade fechada as 5 questões não abririam. feitaEm = dia da última; uma por dia. teste: no app de teste aparece sempre, para o professor ver.
+export function escolherExtra({ habilidades, abertas, dominio, licoes, dia, feitaEm = null, teste = false }) {
   if (feitaEm === dia && !teste) return null;
-  const comLicao = ordenarHabilidades(habilidades).map((h) => ({ ...h, licao: licoes.find((l) => l.habilidade === h.codigo)?.id })).filter((h) => h.licao);
+  const comLicao = ordenarHabilidades(habilidades).filter((h) => abertas.includes(h.codigo)).map((h) => ({ ...h, licao: licoes.find((l) => l.habilidade === h.codigo)?.id })).filter((h) => h.licao);
   const precisa = new Set(dominio.filter((d) => d.situacao === 'reforco' && d.ultimas.length >= MIN_SITUACAO).map((d) => d.habilidade));
   const h = comLicao.find((x) => precisa.has(x.codigo)) ?? (teste ? comLicao[0] : null);
   return h ? { codigo: h.codigo, titulo: h.titulo, licao: h.licao } : null;

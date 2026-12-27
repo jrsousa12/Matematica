@@ -7,6 +7,7 @@ instalarBancoFalso();
 const { db } = await import('../js/db/schema.js');
 const { apagarDaqui, dadosDoAluno, lerApagados } = await import('../js/db/apagar-repo.js');
 const copia = await import('../js/db/backup.js');
+const { esquecerNuvem } = await import('../js/db/turma-repo.js');
 const { situacaoDaTurma, juntarLista } = await import('../js/planejar/chamada.js');
 
 const turma = '9A-2027';
@@ -101,6 +102,19 @@ test('restaurar uma cópia antiga não traz de volta quem foi apagado depois del
   const outra = structuredClone(antiga); outra.tabelas.config = [{ key: 'turma_codigo', value: '9B-2028' }];
   assert.deepEqual(await copia.apagadosDepois(outra), []);
   assert.equal((await copia.apagadosDepois({ ...antiga, gerado_em: '<b>' })).length, 2);
+});
+
+test('cópia de antes da aba Turma, sem lista: quem foi apagado é achado pela lista de agora e não volta', async () => {
+  const velha = await copia.gerarBackup('2026-03-10T10:00:00Z');
+  for (const t of ['chamada', 'nuvem_alunos', 'nuvem_dias']) delete velha.tabelas[t];
+  await apagarDaqui({ turma, numero: 1, onde: 'tudo' });
+  await copia.restaurarBackup(structuredClone(velha));
+  assert.deepEqual([await linhasDe('700001'), await linhasDe('700002') > 0], [0, true]);
+});
+
+test('turma nova: o que veio da nuvem da turma antiga sai, e os alunos do painel ficam', async () => {
+  await esquecerNuvem();
+  assert.deepEqual([await db.nuvem_alunos.count(), await db.nuvem_dias.count(), await db.config.get('nuvem_turma'), await db.alunos.count()], [0, 0, undefined, 3]);
 });
 
 test('lista de apagados mexida à mão numa cópia não quebra nem entra', async () => {

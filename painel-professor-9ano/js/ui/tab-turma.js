@@ -109,7 +109,8 @@ export async function renderizar(el, recado = '') {
     if (erro) { botao.disabled = false; avisar(erro); return; }
     await redesenhar();
     const prontos = (await lerTurma()).filter((a) => numeros.includes(a.numero) && a.estado === 'codigo');
-    if (numeros.length > 1) janelaCodigos(prontos); else janelaCodigo(prontos[0], () => tentar(() => cancelarCodigo(prontos[0].numero)));
+    if (!prontos.length) avisar('Não foi preciso gerar código: o celular já está ligado.');
+    else if (numeros.length > 1) janelaCodigos(prontos); else janelaCodigo(prontos[0], () => tentar(() => cancelarCodigo(prontos[0].numero)));
   }
 
   const verAluno = async (a) => janelaAluno(a, await dadosDoAluno(a.numero), {

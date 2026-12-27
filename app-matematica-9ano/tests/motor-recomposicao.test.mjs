@@ -39,13 +39,15 @@ test('escolha: abaixo de 50% com 5 respostas, com lição, a mais antiga na orde
   const habilidades = await hab.listarHabilidades();
   const licoes = await hab.listarLicoesHab();
   const [h1, h2] = habilidades.filter((h) => h.bimestre === 1).sort((a, b) => a.ordem - b.ordem);
-  const base = { habilidades, licoes, dia: '2027-02-15' };
+  const base = { habilidades, licoes, dia: '2027-02-15', abertas: habilidades.map((h) => h.codigo) };
   assert.equal(escolherExtra({ ...base, dominio: [] }), null);
   assert.equal(escolherExtra({ ...base, dominio: [fraca(h1.codigo, 4)] }), null, 'com 4 respostas ainda não');
   assert.equal(escolherExtra({ ...base, dominio: [{ ...fraca(h1.codigo), situacao: 'pratica' }] }), null, 'passou de 50%: some');
   const x = escolherExtra({ ...base, dominio: [fraca(h2.codigo), fraca(h1.codigo)] });
   assert.deepEqual([x.codigo, x.titulo], [h1.codigo, h1.titulo]);
   assert.equal(licoes.find((l) => l.id === x.licao).habilidade, h1.codigo);
+  assert.equal(escolherExtra({ ...base, abertas: [h2.codigo], dominio: [fraca(h2.codigo), fraca(h1.codigo)] }).codigo, h2.codigo, 'habilidade ainda fechada fica de fora');
+  assert.equal(escolherExtra({ ...base, abertas: [], dominio: [fraca(h1.codigo)], teste: true }), null);
   const semLicao = licoes.filter((l) => l.habilidade !== h1.codigo);
   assert.equal(escolherExtra({ ...base, licoes: semLicao, dominio: [fraca(h2.codigo), fraca(h1.codigo)] }).codigo, h2.codigo);
   const feita = { ...base, dominio: [fraca(h1.codigo)], feitaEm: '2027-02-15' };
@@ -93,4 +95,25 @@ test('com outra sessão aberta, a missão extra espera', async () => {
   await db.dominio_habilidade.put(fraca(codigo));
   await sessao.iniciarMissao();
   assert.equal(await extra.situacaoExtra(false), null);
+});
+
+test('habilidade fechada: não é oferecida, e pelo endereço nenhuma sessão é criada', async () => {
+  await novoAluno();
+  const { habilidades, liberadas } = await hab.carregarEstado();
+  const fechada = habilidades.find((h) => !liberadas.some((l) => l.codigo === h.codigo)).codigo;
+  await db.dominio_habilidade.put(fraca(fechada));
+  assert.equal(await extra.situacaoExtra(false), null);
+  assert.equal(await extra.iniciarExtra(fechada), null);
+  assert.equal(await repo.obterSessaoAtual() ?? null, null);
+});
+
+test('rotina do dia: moedas ganhas enquanto ela faz as contas não se perdem', async () => {
+  await novoAluno();
+  await repo.salvarProgresso({ ...await repo.obterProgresso(), moedas: 10, streak_atual: 5, ultima_missao_data: '2027-02-01' });
+  const original = db.badges.toArray; // no meio da rotina, o baú soma 30 moedas
+  let somou = false;
+  db.badges.toArray = async function (...a) { if (!somou) { somou = true; await repo.salvarProgresso({ ...await repo.obterProgresso(), moedas: 40 }); } return original.apply(this, a); };
+  try { await fim.rotinaDiaria(); } finally { db.badges.toArray = original; }
+  const p = await repo.obterProgresso();
+  assert.deepEqual([somou, p.moedas, p.streak_atual], [true, 40, 0]);
 });

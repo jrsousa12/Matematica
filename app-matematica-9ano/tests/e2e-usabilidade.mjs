@@ -132,6 +132,14 @@ if (fotos) {
   for (const id of ['sec-trofeus', 'sec-conquistas']) { await page.evaluate((i) => document.getElementById(i).scrollIntoView(), id); await foto(`escuro-${id}`); }
   await P.abrir('#/jogos'); await foto('escuro-jogos'); await P.abrir('#/flashcards'); await foto('escuro-flashcard');
 }
+// Lição de habilidade ainda fechada, aberta pelo endereço da missão extra: avisa, em vez de ir para uma prática vazia
+const fechada = await page.evaluate(async () => { const m = await import('./js/db/hab-repo.js'); const { habilidades, liberadas } = await m.carregarEstado();
+  return (await m.listarLicoesHab()).find((l) => habilidades.some((x) => x.codigo === l.habilidade) && !liberadas.some((x) => x.codigo === l.habilidade)).id; });
+await P.gravar('config', [{ key: 'sessao_atual', value: null }]);
+await P.abrir(`#/licao/${fechada}/extra`);
+while (await page.locator('#avancar').count()) await page.click('#avancar');
+await page.click('#fazer-extra'); await page.waitForFunction(() => /ainda não estão abertas/.test(document.body.innerText));
+ok(/#\/licao\//.test(page.url()), 'missão extra de habilidade fechada: avisa e continua na lição');
 ok(P.erros.length === 0, `sem erros no console (${P.erros.slice(0, 3).join(' | ')})`);
 await browser.close();
 process.exit(estado.falhas ? 1 : 0);

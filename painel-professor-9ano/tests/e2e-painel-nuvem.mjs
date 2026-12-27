@@ -91,6 +91,13 @@ try {
   await page.waitForFunction(() => !document.querySelector('#janela-turma').open); ok(!(await lerColecao('vinculos')).some((v) => v.id === 'cel1') && (await doBanco('alunos')).length > 0, 'desligado na nuvem; o que chegou continua no painel');
   await linha('Bia').locator('[data-abrir]').click(); await espera(/Ainda não enviou|Último envio/, '#janela-turma'); await fechar();
 
+  // Noutro computador saiu um código e a Ana já o usou: aqui não nasce outro, e a tela diz por quê
+  const antesDoToque = (await lerColecao('convites')).length;
+  await gravar(DONO, ['vinculos/cel1b', { turma: '9A-2027', aluno: '1', convite: 'x', criado_em: AGORA }]);
+  await linha('Ana').locator('[data-codigo]').click(); await espera(/o celular já está ligado/, '#aviso-turma');
+  ok((await lerColecao('convites')).length === antesDoToque && /Ligado/.test(await linha('Ana').innerText()), 'quem já ligou o celular não ganha outro código');
+  await gravar(DONO, ['vinculos/cel1b', null]); await receber(); await linha('Ana').locator('[data-codigo]').waitFor();
+
   // Celular: nada passa da largura
   await page.setViewportSize({ width: 360, height: 740 }); ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'a aba cabe no celular'); await foto('10-celular'); await page.setViewportSize({ width: 1200, height: 900 });
 
