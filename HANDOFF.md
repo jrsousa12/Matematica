@@ -33,7 +33,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Checklist de usabilidade no celular: concluído pelo professor em 27/12/2026**, 27 de 27 "ok", nenhum bug e nenhuma anotação. **A passagem ao `main`, antes marcada para janeiro de 2027, foi feita em 27/12/2026 (app 2.56.1), por ordem do professor:** `antes-do-main` disse PODE (74 testes de tela, 100% de cobertura), com `code-review` (15 pontos corrigidos) e `security-review` (nenhum).
 
-**AJUSTES DE USABILIDADE (pedido do professor, 27/12/2026).** Itens 1 a 10 feitos; falta o 11. Prévia aprovada: https://claude.ai/artifact/3uZyxYH6gRhf9U3qmQitd1 (cópia em `materiais/pranchas-usabilidade/`).
+**AJUSTES DE USABILIDADE (pedido do professor, 27/12/2026).** Itens 1 a 11 feitos (o 11 espera a revisão com o Gemini). Prévia aprovada: https://claude.ai/artifact/3uZyxYH6gRhf9U3qmQitd1 (cópia em `materiais/pranchas-usabilidade/`).
 
 | Nº | Ajuste | Situação |
 | :---: | :--- | :--- |
