@@ -287,6 +287,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **27/12, app 2.59.0 (`teste`), J4:** jogos do 2º bimestre (Decida rápido, Classifique e Qual é? nas 13 habilidades sem jogo), à espera da revisão com o Gemini (`materiais/lotes/jogos-2bim.md`).
 - **27/12, app 2.58.0 (`teste`), J1:** jogos do 1º bimestre (Decida rápido, Classifique e Qual é? nas 8 habilidades sem jogo), à espera da revisão com o Gemini (`materiais/lotes/jogos-1bim.md`).
 - **27/12, app 2.57.0 (`teste`), J3:** partida nova nos 6 jogos (abertura com habilidade e contagem, erros no fim e treino). `motor/jogo-abertura.js`, `ui/jogo-abertura.js`, `ui/jogo-fim.js`.
 - **27/12, prévia da J2 dos jogos rápidos (sem código):** abertura com escolha da habilidade, erros explicados no fim e treino dos erros, à espera da aprovação (`materiais/pranchas-jogos/`).

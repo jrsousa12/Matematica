@@ -1,6 +1,6 @@
 {
  "versao": "2027.0.1",
- "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha). J1 (1º bimestre, 27/12/2026): o que é das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11 e 9N2.4 aguarda a revisão do professor com o Gemini (materiais/lotes/jogos-1bim.md).",
+ "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha). J1 (1º bimestre, 27/12/2026): o que é das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11 e 9N2.4 aguarda a revisão do professor com o Gemini (materiais/lotes/jogos-1bim.md). J4 (2º bimestre, 27/12/2026): o que é das habilidades 9N1.10, 9M2.1, 9A2.2, 9A1.3, 9A1.2, 9A2.3, 9A2.1, 9N2.2, 9E2.4, 9E1.2, 9E2.1, 9E1.5 e 9E1.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-2bim.md).",
  "itens": [
   {
    "id": "raiz2", "habilidade": "9N1.3", "pergunta": "Que número sou eu?",
@@ -181,6 +181,162 @@
    "pistas": ["Divido 20 sem deixar resto.", "Também divido 30 sem deixar resto.", "Sou o maior número que faz isso."],
    "opcoes": ["10", "5", "60", "2"],
    "porque": "MDC(20, 30) = 10."
+  },
+  {
+   "id": "dizima3", "habilidade": "9N1.10", "pergunta": "Que fração sou eu?",
+   "pistas": ["Na forma decimal, nunca termino.", "Meu período é o algarismo 4.", "Sou 0,444..."],
+   "opcoes": ["4/9", "4/10", "4/99", "9/4"],
+   "porque": "Período de um algarismo: 4/9."
+  },
+  {
+   "id": "dizima6", "habilidade": "9N1.10", "pergunta": "Que fração sou eu?",
+   "pistas": ["Sou uma dízima periódica na forma decimal.", "Sou menor que 1/2.", "Sou 0,121212..."],
+   "opcoes": ["4/33", "12/100", "12/9", "1/12"],
+   "porque": "12/99, simplificado por 3, é 4/33."
+  },
+  {
+   "id": "metros", "habilidade": "9M2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de metros.", "Sou maior que 1000.", "Valho o mesmo que 2,5 km."],
+   "opcoes": ["2500", "250", "25 000", "1025"],
+   "porque": "2,5 × 1000 = 2500 m."
+  },
+  {
+   "id": "minutos", "habilidade": "9M2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de minutos.", "Sou maior que 100.", "Valho o mesmo que 2 h 15 min."],
+   "opcoes": ["135", "215", "150", "120"],
+   "porque": "2 × 60 + 15 = 135."
+  },
+  {
+   "id": "valor1", "habilidade": "9A2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o valor de uma expressão.", "A expressão é 3x − 4.", "Aqui x vale 5."],
+   "opcoes": ["11", "31", "4", "19"],
+   "porque": "3 · 5 − 4 = 11."
+  },
+  {
+   "id": "valor2", "habilidade": "9A2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o valor de uma expressão com quadrado.", "A expressão é x² + 1.", "Aqui x vale −3."],
+   "opcoes": ["10", "−8", "−5", "7"],
+   "porque": "(−3)² + 1 = 10."
+  },
+  {
+   "id": "termo10", "habilidade": "9A1.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um termo de uma sequência.", "A sequência é 2, 4, 6, 8...", "Sou o 10º termo."],
+   "opcoes": ["20", "18", "10", "22"],
+   "porque": "O termo de posição n é 2n: 2 · 10 = 20."
+  },
+  {
+   "id": "regra", "habilidade": "9A1.3", "pergunta": "Que expressão sou eu?",
+   "pistas": ["Dou o termo de posição n de uma sequência.", "A sequência é 3, 5, 7, 9...", "Ela cresce de 2 em 2 e começa em 3."],
+   "opcoes": ["2n + 1", "n + 2", "3n", "2n − 1"],
+   "porque": "Para n = 1 dá 3 e para n = 2 dá 5."
+  },
+  {
+   "id": "equacao1", "habilidade": "9A1.2", "pergunta": "Que equação sou eu?",
+   "pistas": ["Represento um problema sobre um número x.", "Falo do triplo dele.", "O triplo de x, menos 5, dá 16."],
+   "opcoes": ["3x − 5 = 16", "3(x − 5) = 16", "5 − 3x = 16", "x/3 − 5 = 16"],
+   "porque": "O triplo é 3x, e depois tira-se 5."
+  },
+  {
+   "id": "desig", "habilidade": "9A1.2", "pergunta": "Que sentença sou eu?",
+   "pistas": ["Falo de uma quantidade q de ingressos.", "Há um limite de 50.", "Podem ser vendidos no máximo 50 ingressos."],
+   "opcoes": ["q ≤ 50", "q ≥ 50", "q < 50", "q = 50"],
+   "porque": "\"No máximo\" inclui o 50."
+  },
+  {
+   "id": "sist1", "habilidade": "9A2.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o maior de dois números.", "A soma dos dois é 30.", "A diferença entre eles é 8."],
+   "opcoes": ["19", "11", "22", "15"],
+   "porque": "19 + 11 = 30 e 19 − 11 = 8."
+  },
+  {
+   "id": "sist2", "habilidade": "9A2.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um número de galinhas.", "No quintal há galinhas e coelhos, 10 animais.", "No total são 28 patas."],
+   "opcoes": ["6", "4", "8", "14"],
+   "porque": "6 galinhas e 4 coelhos: 12 + 16 = 28 patas."
+  },
+  {
+   "id": "regra3", "habilidade": "9A2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um preço em reais.", "4 cadernos iguais custam R$ 24,00.", "Sou o preço de 7 cadernos."],
+   "opcoes": ["42", "27", "168", "48"],
+   "porque": "Cada um custa 6: 7 × 6 = 42."
+  },
+  {
+   "id": "inversa", "habilidade": "9A2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de dias.", "3 pedreiros fazem um muro em 8 dias.", "Sou o tempo de 6 pedreiros no mesmo ritmo."],
+   "opcoes": ["4", "16", "11", "2"],
+   "porque": "O dobro de pedreiros leva a metade: 4 dias."
+  },
+  {
+   "id": "senhas", "habilidade": "9N2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de combinações.", "Há 5 camisas e 3 bermudas.", "Conto os conjuntos de uma camisa e uma bermuda."],
+   "opcoes": ["15", "8", "53", "30"],
+   "porque": "5 × 3 = 15."
+  },
+  {
+   "id": "anagrama", "habilidade": "9N2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de ordens.", "São 4 pessoas diferentes.", "Conto os modos de formar fila com todas."],
+   "opcoes": ["24", "4", "16", "10"],
+   "porque": "4 × 3 × 2 × 1 = 24."
+  },
+  {
+   "id": "provdado", "habilidade": "9E2.4", "pergunta": "Que probabilidade sou eu?",
+   "pistas": ["Sou a chance de um resultado no dado.", "O resultado é maior que 2.", "Valem 3, 4, 5 e 6."],
+   "opcoes": ["2/3", "1/2", "1/6", "4/10"],
+   "porque": "4 faces em 6: 4/6 = 2/3."
+  },
+  {
+   "id": "provurna", "habilidade": "9E2.4", "pergunta": "Que probabilidade sou eu?",
+   "pistas": ["Sou a chance de tirar uma bola azul.", "A urna tem 10 bolas.", "São 3 azuis e 7 vermelhas."],
+   "opcoes": ["30%", "3%", "70%", "43%"],
+   "porque": "3 em 10 = 30%."
+  },
+  {
+   "id": "setores", "habilidade": "9E1.2", "pergunta": "Que gráfico sou eu?",
+   "pistas": ["Sou usado para apresentar dados.", "Mostro partes de um todo.", "Sou um círculo dividido em fatias."],
+   "opcoes": ["Setores", "Linha", "Colunas", "Pictograma"],
+   "porque": "O gráfico de setores é o \"de pizza\"."
+  },
+  {
+   "id": "linha", "habilidade": "9E1.2", "pergunta": "Que gráfico sou eu?",
+   "pistas": ["Sou usado para apresentar dados.", "Mostro bem o que muda com o tempo.", "Ligo os pontos com segmentos."],
+   "opcoes": ["Linha", "Setores", "Colunas", "Tabela"],
+   "porque": "A linha mostra subidas e descidas."
+  },
+  {
+   "id": "totalvendas", "habilidade": "9E2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um total de vendas.", "Junto três dias: 12, 15 e 9.", "Sou a soma deles."],
+   "opcoes": ["36", "12", "15", "24"],
+   "porque": "12 + 15 + 9 = 36."
+  },
+  {
+   "id": "colunas", "habilidade": "9E2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Comparo duas colunas de um gráfico.", "Uma marca 80 e a outra 55.", "Sou quanto a maior passa da menor."],
+   "opcoes": ["25", "135", "35", "55"],
+   "porque": "80 − 55 = 25."
+  },
+  {
+   "id": "media5", "habilidade": "9E1.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a média de uma lista.", "A lista tem as notas 6, 7 e 8.", "Some e divida por 3."],
+   "opcoes": ["7", "21", "6", "8"],
+   "porque": "21 ÷ 3 = 7."
+  },
+  {
+   "id": "mediana5", "habilidade": "9E1.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a mediana de uma lista.", "A lista é 9, 2, 7, 4, 5.", "Coloque em ordem e pegue o do meio."],
+   "opcoes": ["5", "7", "4", "9"],
+   "porque": "Em ordem: 2, 4, 5, 7, 9."
+  },
+  {
+   "id": "amplitude", "habilidade": "9E1.4", "pergunta": "Que medida sou eu?",
+   "pistas": ["Ajudo a ler um conjunto de dados.", "Digo se os valores estão espalhados.", "Sou o maior valor menos o menor."],
+   "opcoes": ["Amplitude", "Média", "Moda", "Mediana"],
+   "porque": "Amplitude mede a distância entre os extremos."
+  },
+  {
+   "id": "moda", "habilidade": "9E1.4", "pergunta": "Que medida sou eu?",
+   "pistas": ["Ajudo a resumir dados.", "Sirvo até para dados que não são números, como cores.", "Sou o que mais se repete."],
+   "opcoes": ["Moda", "Média", "Mediana", "Amplitude"],
+   "porque": "Moda é o valor mais frequente."
   }
  ]
 }
