@@ -25,7 +25,7 @@
 .lab-fracao b { padding: 0 7px 3px; border-bottom: 3px solid currentColor; font-weight: inherit; }
 .lab-fracao i { padding-top: 4px; font-style: normal; }
 
-.lab-passo { display: grid; grid-template-columns: minmax(0, 1fr) 48px 34px 48px; align-items: center; gap: 8px; margin-top: 10px; }
+.lab-passo { display: grid; grid-template-columns: minmax(0, 1fr) 48px 52px 48px; align-items: center; gap: 8px; margin-top: 10px; }
 .lab-passo b { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 1.5rem; text-align: center; }
 .lab-passo button {
   min-height: 46px; padding: 0; border: 3px solid var(--cor-contorno); border-radius: 14px; box-shadow: 0 3px 0 var(--cor-contorno);

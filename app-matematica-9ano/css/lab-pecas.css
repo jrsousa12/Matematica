@@ -1,0 +1,16 @@
+/* Peças dos laboratórios reformados (L2 a L6, js/ui/labs/pecas.js): escolha, desenho, valores e cartões. Só var(). */
+.lab-desenho { display: block; width: 100%; height: auto; margin-top: var(--esp-3); font-family: var(--fonte); }
+.lab-arrasta { cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; }
+
+.lab-escolha { display: flex; flex-wrap: wrap; gap: 8px; }
+.lab-escolha button {
+  flex: 1 1 auto; min-height: 46px; padding: 6px; border: 3px solid var(--cor-borda); border-radius: 14px;
+  background: var(--cor-superficie-2); color: var(--cor-texto); font: inherit; font-weight: 600; cursor: pointer;
+}
+.lab-escolha button[aria-pressed="true"] { border-color: var(--cor-primaria); background: var(--cor-primaria-suave); color: var(--cor-primaria); }
+
+.lab-valores--par { display: grid; grid-template-columns: 1fr 1fr; }
+.lab-valores--par > span { display: grid; justify-items: center; gap: 4px; }
+.lab-cor { display: inline-block; width: 14px; height: 14px; margin-right: 8px; border-radius: 4px; vertical-align: -1px; }
+.lab-passo small { white-space: nowrap; color: var(--cor-texto-suave); }
+.lab-passo[hidden] { display: none; }

@@ -6,8 +6,10 @@ import { svgPlano, svgFuncao, svgBarras, svgQuemE } from './labs-svg.js';
 export const LABS = [
   { id: 'pizza', cod: 'F9.1', titulo: 'Pizza das frações', sub: 'Frações e equivalência',
     habilidade: '9N1.8', licao: 'Frações equivalentes', carregar: () => import('./labs/pizza.js') },
-  { id: 'porcentagem', cod: 'F9.2', titulo: 'Loja da porcentagem', sub: 'Descontos, acréscimos e juros' },
-  { id: 'mercadinho', cod: 'F9.3', titulo: 'Mercadinho', sub: 'Orçamento e proporção' },
+  { id: 'porcentagem', cod: 'F9.2', titulo: 'Loja da porcentagem', sub: 'Descontos, acréscimos e juros',
+    habilidade: '9N2.3', licao: 'Porcentagem básica', carregar: () => import('./labs/porcentagem.js') },
+  { id: 'mercadinho', cod: 'F9.3', titulo: 'Mercadinho', sub: 'Orçamento e as quatro operações',
+    habilidade: '9N2.1', licao: 'Problemas com as quatro operações', carregar: () => import('./labs/mercadinho.js') },
   { id: 'medidas', cod: 'F9.4', titulo: 'Lab de medidas', sub: 'Conversões e notação científica' },
   { id: 'cartesiano', cod: 'F9.5', titulo: 'Plano cartesiano', sub: 'Coordenadas (x, y)' },
   { id: 'equacao', cod: 'F9.6', titulo: 'Equação passo a passo', sub: '1º e 2º grau' },
@@ -30,34 +32,6 @@ function comControles(el, controles, saida) {
 }
 
 export function montarLab(id, el) {
-  if (id === 'porcentagem') {
-    let val = 100, taxa = 20, tipo = 'desc';
-    const draw = () => {
-      const fin = tipo === 'desc' ? val * (1 - taxa / 100) : tipo === 'acr' ? val * (1 + taxa / 100) : val * Math.pow(1 + taxa / 100, 2);
-      el.innerHTML = `<div class="pilha-sm">
-        <div class="linha"><label class="pequeno">Valor R$ <input id="pv" type="number" value="${val}" style="width:80px"></label>
-          <label class="pequeno">Taxa % <input id="pt" type="number" value="${taxa}" style="width:70px"></label></div>
-        <div class="linha">
-          <button type="button" class="botao botao--compacto" data-tp="desc">Desconto</button>
-          <button type="button" class="botao botao--compacto" data-tp="acr">Acréscimo</button>
-          <button type="button" class="botao botao--compacto" data-tp="jur">Juros 2m</button>
-        </div>
-        <p><strong>Resultado: R$ ${fin.toFixed(2).replace('.', ',')}</strong></p></div>`;
-      el.querySelectorAll('[data-tp]').forEach((b) => { b.onclick = () => { val = +el.querySelector('#pv').value; taxa = +el.querySelector('#pt').value; tipo = b.dataset.tp; draw(); }; });
-    };
-    return draw();
-  }
-  if (id === 'mercadinho') {
-    const itens = [{ nome: 'Caderno', p: 18 }, { nome: 'Lápis', p: 4 }, { nome: 'Régua', p: 8 }, { nome: 'Compasso', p: 22 }];
-    const sel = new Set([0]);
-    const draw = () => {
-      const tot = [...sel].reduce((s, i) => s + itens[i].p, 0);
-      el.innerHTML = `<div class="pilha-sm"><p class="pequeno">Orçamento: <strong>R$ 30,00</strong> · Gasto: <strong>R$ ${tot},00</strong> (${tot > 30 ? 'passou!' : `sobram R$ ${30 - tot},00`})</p>
-        <div class="linha">${itens.map((it, i) => `<button type="button" class="botao botao--compacto ${sel.has(i) ? '' : 'botao--fantasma'}" data-i="${i}">${it.nome} (R$${it.p})</button>`).join('')}</div></div>`;
-      el.querySelectorAll('[data-i]').forEach((b) => { b.onclick = () => { const i = +b.dataset.i; sel.has(i) ? sel.delete(i) : sel.add(i); draw(); }; });
-    };
-    return draw();
-  }
   if (id === 'medidas') {
     el.innerHTML = `<div class="pilha-sm"><label class="pequeno">Distância (km) <input id="mk" type="number" value="150" style="width:110px"></label>
       <p class="pequeno" data-saida></p></div>`;
