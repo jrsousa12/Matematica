@@ -1,6 +1,7 @@
 // Resumo pós-sessão: acertos, XP, moedas, sequência, habilidades dominadas, medalhas e conquistas.
 // Nos simulados, também os acertos por habilidade e a revisão das erradas (resultado-simulado.js).
 
+import { blocoConquistasNovas } from './conquistas.js';
 import { marcarTrofeuVisto, ultimoResultado } from '../motor/sessao-fim.js';
 import { listarHabilidades } from '../db/hab-repo.js';
 import { infoBadge } from '../motor/gamification.js';
@@ -127,9 +128,7 @@ export async function render(container, params, { navegar } = {}) {
       ${blocoRevisar(r)}
       ${diag && r.diagnostica ? blocoDiagnostica(r, titulos) : ''}
       ${simulado}
-      ${badges.length ? `<section class="card pilha-sm recompensa"><h2>Nova conquista</h2>
-        <div class="badges">${badges.map((b) => `<div class="badge badge--conquistada">
-          <strong>${esc(b.titulo)}</strong>${esc(b.descricao)}</div>`).join('')}</div></section>` : ''}
+      ${blocoConquistasNovas(badges)}
       <div class="pilha resultado-fim">
       ${r.tipo === 'missao' && r.primeiraDoDia ? '<p class="pequeno suave centro">Missão de hoje registrada na sua sequência.</p>' : ''}
       ${r.erradas?.length ? `<button class="botao" id="refazer-erros">Refazer só os erros (${r.erradas.length})</button>

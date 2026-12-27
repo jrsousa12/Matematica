@@ -31,7 +31,7 @@
 .alternativa--riscada { opacity: 0.45; text-decoration: line-through; }
 .botao-dica { justify-self: start; }
 
-/* Perfil (V6.7): brasão do nível, "Seu céu" e selos das conquistas */
+/* Perfil (V6.7): brasão do nível e "Seu céu" */
 .nivel-perfil { display: grid; gap: var(--esp-2); text-align: center; }
 .nivel-perfil__brasao { justify-self: center; }
 .nivel-perfil__nome { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); }
@@ -47,9 +47,6 @@
 .peca__cor { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; border-radius: 50%; border: 2px solid var(--cor-contorno, var(--cor-borda)); }
 .ceu-mini { width: 100%; height: auto; border-radius: var(--raio); background: linear-gradient(180deg, var(--ceu-1, var(--cor-primaria)), var(--ceu-3, var(--cor-primaria))); padding: var(--esp-2); }
 .ceu-mini .estrela { cursor: default; }
-.selo { display: grid; justify-items: center; gap: 2px; }
-.selo-conquista { width: 52px; height: 52px; }
-.selo--falta strong { color: var(--cor-texto-suave); }
 
 /* Símbolos do perfil (F2.4) */
 .grade-avatares { display: grid; gap: var(--esp-3); grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }

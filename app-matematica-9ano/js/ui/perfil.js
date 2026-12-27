@@ -1,9 +1,8 @@
-// Perfil (V6.7): brasão do nível, "Seu céu" (miniatura do mapa), estatísticas, conquistas em selos (as que faltam
-// em silhueta, com a dica de como ganhar) e exportação (download, compartilhar ou copiar JSON).
+// Perfil (V6.7): brasão do nível, "Seu céu" (miniatura do mapa), estatísticas, conquistas (conquistas.js)
+// e exportação (download, compartilhar ou copiar JSON).
 // P2a (repaginação): caderno e estudo saíram para as abas Praticar e Estudar; a Loja virou cartão aqui.
 
 import { resumoPerfil, resumoMapa } from '../motor/resumos.js';
-import { selo } from './brasoes.js';
 import { htmlBrasao, ligarBrasao } from './perfil-brasao.js';
 import { htmlCeuMini } from './ceu-mapa.js';
 import { abrirExportacao } from './exportar.js';
@@ -13,7 +12,7 @@ import { ICONES } from './icones.js';
 import { cartaoSobre } from './sobre.js';
 import { nomeDoNivel } from './visual.js';
 import { avatar } from './avatares.js';
-import { GRUPOS_BADGES } from '../motor/gamification.js';
+import { htmlConquistas, ligarConquistas } from './conquistas.js';
 import { htmlSelos, ligarSelos } from './selos.js';
 import { bloco } from './blocos-aba.js';
 import { obterLoja } from '../db/loja-repo.js';
@@ -35,41 +34,12 @@ import { htmlAcessorios, ligarAcessorios } from './perfil-acessorios.js';
 import { htmlAlunos, ligarAlunos } from './perfil-alunos.js';
 import { htmlEnvio, ligarEnvio } from './perfil-nuvem.js';
 
-function seloHtml(b, streak) {
-  const dias = Number(String(b.id).startsWith('streak_') ? String(b.id).slice(7) : 0);
-  const falta = !b.conquistada && dias && streak > 0 ? `<span class="suave">Faltam ${dias - streak} dia${dias - streak === 1 ? '' : 's'}</span>` : '';
-  if (!b.conquistada) {
-    // As que faltam: só o nome à vista; "Como ganhar" abre ao tocar.
-    return `<details class="badge selo selo--falta" data-badge="${b.id}">
-      <summary>${selo(false)}<strong>${esc(b.titulo)}</strong></summary>
-      <span>Como ganhar: ${esc(b.descricao)}</span>${falta}
-    </details>`;
-  }
-  return `
-    <div class="badge selo badge--conquistada" data-badge="${b.id}">
-      ${selo(true)}<strong>${esc(b.titulo)}</strong>
-      <span>${esc(b.descricao)}</span>
-      <span class="suave">${formatarDiaBr(b.conquistada_em)}</span>
-    </div>`;
-}
-
-// Conquistas em grupos (P5e): constância, superação e habilidades/prática.
-function badgesHtml(badges, streak) {
-  const porId = new Map(badges.map((b) => [b.id, b]));
-  return GRUPOS_BADGES.map((g) => {
-    const lista = g.ids.map((id) => porId.get(id)).filter(Boolean);
-    return `<section class="grupo-badges" data-grupo="${g.id}">
-      <h3>${esc(g.titulo)} <span class="pequeno suave">${esc(g.legenda)}</span></h3>
-      <div class="badges">${lista.map((b) => seloHtml(b, streak)).join('')}</div>
-    </section>`;
-  }).join('');
-}
-
 export async function render(container, params, ctx) {
   const [r, mapa, loja, par, ganhos] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), htmlPar(), acessoriosGanhos()]);
   const acessorios = await htmlAcessorios(ganhos);
   const nome = nomeDoNivel(r.nivel.nivel);
   const envio = await htmlEnvio(r.exportacao);
+  const contagens = { streak: r.progresso.streak_atual, dominadas: r.estatisticas.dominadas, sequencia: r.progresso.sequencia_acertos };
   const abertas = primeiraVisita() ? 'open' : '';
   container.innerHTML = `
     <div class="pilha grade-2">
@@ -135,10 +105,7 @@ export async function render(container, params, ctx) {
 
       ${htmlSelos(r.selos)}
 
-      <details class="pilha-sm grade-2__inteiro secao-aberta" id="sec-conquistas" ${abertas}>
-        <summary><h2>Conquistas (${r.badges.filter((b) => b.conquistada).length} de ${r.badges.length})</h2></summary>
-        ${badgesHtml(r.badges, r.progresso.streak_atual || 0)}
-      </details>
+      ${htmlConquistas(r.badges, contagens, abertas)}
 
       ${htmlAlunos()}
 
@@ -148,6 +115,7 @@ export async function render(container, params, ctx) {
   const recarregar = () => render(container, [], ctx);
   ligarAlunos(container, r.perfil.nome);
   ligarSelos(container, r.selos);
+  ligarConquistas(container, r.badges, contagens);
   ligarBrasao(container, r.nivel.nivel, nome);
   ligarAcessorios(container, ganhos);
   ligarEnvio(container);

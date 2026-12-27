@@ -115,13 +115,12 @@
 }
 :root[data-visual="ceu"] .trilha__item--fechada,
 :root[data-visual="ceu"] .figurinha--falta,
-:root[data-visual="ceu"] .trofeu-card--falta,
-:root[data-visual="ceu"] .badge:not(.badge--conquistada) {
+:root[data-visual="ceu"] .trofeu-card--falta {
   border-style: dashed;
   box-shadow: none;
   opacity: 0.72;
 }
-:root[data-visual="ceu"] :is(.figurinha--falta, .trofeu-card--falta, .badge:not(.badge--conquistada)) {
+:root[data-visual="ceu"] :is(.figurinha--falta, .trofeu-card--falta) {
   border: 2px dashed var(--cor-borda);
 }
 

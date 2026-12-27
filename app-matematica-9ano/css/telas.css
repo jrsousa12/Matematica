@@ -35,8 +35,6 @@
 .trilha__corpo { flex: 1; min-width: 0; }
 
 /* Badges */
-.badges { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 6.5rem), 1fr)); gap: var(--esp-2); }
-
 .badge {
   overflow-wrap: break-word;
   padding: var(--esp-3) var(--esp-2);

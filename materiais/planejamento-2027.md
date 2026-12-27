@@ -225,7 +225,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **26/12:** app 2.46.0 e painel 1.18.2 (`teste`): auditoria de segurança e testes. Correções no principal desde 26/12 (app 2.26.7, painel 1.18.3).
 
-**26/12:** app 2.49.0 (`teste`): Brasão V4. Seção Conquistas: prévia esperando a escolha do professor (A ou B): https://claude.ai/artifact/86iWhjpgMX8ngMYKRzPmy6.
+**26/12:** app 2.49.0 (`teste`): Brasão V4. App 2.50.0: Conquistas em grade (opção A aprovada). Falta o professor ver. Sem aluno real até fevereiro ou março.
 
 **26/12:** app 2.45.0 (`teste`): curiosidade do dia com o astronauta (ideia 11) e Brasão V3. Falta o professor ver. Só resta a ideia 12 (equipes, depende do Firebase).
 
