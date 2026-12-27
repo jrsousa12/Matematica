@@ -31,6 +31,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Sem aluno real até fevereiro ou março de 2027 (professor, 26/12/2026):** ninguém está jogando; pode-se mudar regras, telas e dados do app à vontade, sem cuidar de progresso antigo. Quando a turma começar, volta a valer o cuidado com os dados.
 
+**Checklist de usabilidade no celular: concluído pelo professor em 27/12/2026**, 27 de 27 "ok", nenhum bug e nenhuma anotação. A passagem do `teste` ao `main` ainda depende da ordem dele (antes: `antes-do-main.mjs` dizendo PODE, `security-review` e `code-review`).
+
 **Feito (app 2.51.0, painel 1.20.1, 27/12/2026, no `teste`): 36 conquistas** (as 15 novas e as 6 opcionais aprovadas pelo professor). Textos, grupos e metas em `js/motor/conquistas-lista.js` (o painel leva cópia); contagens em `conquistas-contagem.js`, tiradas do histórico; o que ele não guarda (lições lidas até o fim, jogos e laboratórios usados, dias com todas as missões) fica na config `feitos`, que vai na exportação e se junta entre celulares. Fora da sessão, a janela "Nova conquista!" aparece na hora (`js/ui/conquista-aviso.js`). No tester, o "tudo liberado" preenche de novo uma vez.
 
 **Feito (app 2.50.0, 26/12/2026, no `teste`): Conquistas em grade** (opção A, prévia aprovada: https://claude.ai/artifact/86iWhjpgMX8ngMYKRzPmy6). 15 medalhas próprias no estilo do Brasão V4, em cinza as que faltam, com barra e "Mais perto"; tocar abre com o como ganhar; o Resultado mostra a medalha nova. Causa do defeito antigo: a classe `.selo` da Início vazava para o Perfil (também em "Desafios concluídos"); removida. Regras de ganhar não mudaram. **Falta o professor ver no celular.** A bateria completa não rodou.
@@ -119,7 +121,6 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **LISTA DO PROFESSOR (o que depende só dele):**
 000000000h. **As 21 conquistas novas (app 2.51.0):** Perfil > Conquistas; no Modo de teste > Aluno começando, ler uma lição até o fim e usar um laboratório para ver a contagem subir.
 000000000f. **Conquistas em grade (app 2.50.0, no `teste`):** olhar no celular, no Perfil e ao terminar uma missão.
-000000000g. **Checklist de usabilidade no celular** (27 testes, https://claude.ai/artifact/EBkXMKnQ2UtnnuictQaei8): ao dizer "terminei o checklist", ler as marcas na coleção `itens` da página.
 000000000d. **Apagar aluno e cópia de segurança (painel 1.20.0, no `teste`):** no mesmo teste do item 000000000c, tocar num nome inventado, abrir "Apagar os dados deste aluno" e baixar uma cópia em Configurações; dizer se ficou claro.
 000000000. **FEVEREIRO DE 2027, Firebase (N0):** (a) levar o termo novo à escola ou Secretaria (`materiais/firebase/termo-nuvem.pdf`); (b) criar os 2 projetos (`materiais/firebase/criar-projetos.md`) e mandar os dois blocos `firebaseConfig` e os dois IDs do cliente da Web (passos 14 a 18 do guia). Até lá a turma usa o arquivo exportado, e o termo atual do painel continua valendo.
 000000000e. **JANEIRO DE 2028 (não apagar este item):** "Apagar a turma" no painel; depois, no site do Firebase, limpar a lista de acessos anônimos, menos a conta do professor; e apagar à mão os outros computadores e os arquivos baixados. Ver o aviso ATENÇÃO no Panorama.
