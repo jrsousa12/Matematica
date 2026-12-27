@@ -12,6 +12,11 @@ export async function comecarLabs(nome) {
   const { page } = P;
   page.setDefaultTimeout(8000);
   await P.abrir(); await P.cadastrar(nome);
+  // O calendário de hoje só abre o 1º bimestre: libera as habilidades dos laboratórios para o caminho da lição aparecer
+  await page.evaluate(async () => {
+    const [{ salvarCalendario }, { LABS }] = await Promise.all([import('./js/db/hab-repo.js'), import('./js/ui/labs-jogos.js')]);
+    await salvarCalendario({ versao: 'teste', habilidades: [...new Set(LABS.map((l) => l.habilidade))].filter(Boolean).map((codigo) => ({ codigo, desde: '2027-01-01' })) });
+  });
   // No 6º laboratório usado abre a janela da conquista: fecha e segue
   await page.addLocatorHandler(page.locator('.modal [data-f]'), async () => { await page.click('.modal [data-f]'); });
 
@@ -29,7 +34,11 @@ export async function comecarLabs(nome) {
     passo: async (chave, vezes = 1) => { for (let i = 0; i < Math.abs(vezes); i++) await page.click(`[data-passo="${chave}${vezes > 0 ? '+' : '-'}"]`); },
     valor: (chave) => texto(`[data-valor="${chave}"]`),
     moedas: () => page.evaluate(async () => (await (await import('./js/db/progress-repo.js')).obterProgresso()).moedas),
-    async abrir(id) { await P.abrir(`#/labs/${id}`); await page.waitForSelector('#lab-palco > *'); },
+    // Pela lista e sem recarregar: recarregando, o calendário do arquivo voltaria
+    async abrir(id) {
+      await page.evaluate(() => { location.hash = '#/labs'; });
+      await page.click(`.labs-grade [data-lab="${id}"]`); await page.waitForSelector('#lab-palco > *');
+    },
     // Ponto do desenho nas medidas do viewBox, levado para a tela
     async ponto(sel, x, y) {
       const alvo = page.locator(sel); await alvo.scrollIntoViewIfNeeded();

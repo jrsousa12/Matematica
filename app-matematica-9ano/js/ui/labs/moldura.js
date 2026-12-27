@@ -17,9 +17,9 @@ import { htmlBarras } from './cartao.js';
 const ultimaAba = {}; // quem foi à lição e voltou reencontra a aba
 
 // Só mostra a lição se a habilidade dela já abriu para o aluno
-async function licaoDoLab(habilidade) {
+async function licaoDoLab({ habilidade, idLicao }) {
   const [{ liberadas }, licoes] = await Promise.all([listarHabilidades().then(liberadasHoje), listarLicoesHab()]);
-  return liberadas.some((h) => (h.codigo ?? h) === habilidade) ? licoes.find((l) => l.habilidade === habilidade) : null;
+  return liberadas.some((h) => (h.codigo ?? h) === habilidade) ? licoes.find((l) => (idLicao ? l.id === idLicao : l.habilidade === habilidade)) : null;
 }
 
 async function atualizarMoedas() {
@@ -29,7 +29,7 @@ async function atualizarMoedas() {
 
 export async function abrirLab(container, lab, proximo, { voltando = false } = {}) {
   const modulo = await lab.carregar();
-  const [feitos, licao] = await Promise.all([obterFeitos(), licaoDoLab(lab.habilidade)]);
+  const [feitos, licao] = await Promise.all([obterFeitos(), licaoDoLab(lab)]);
   const situacao = situacaoDesafios(feitos, lab.id);
   let aba = voltando && ultimaAba[lab.id] || 'explorar';
   let indice = proximoDesafio(situacao);

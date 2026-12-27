@@ -29,17 +29,6 @@ export function svgFuncao(a, b, c = 0) {
   </svg>`;
 }
 
-export function svgBarras(valores) {
-  const max = Math.max(1, ...valores);
-  return `<svg viewBox="0 0 180 110" width="180" height="110" aria-label="Gráfico de barras">
-    <line x1="12" y1="95" x2="168" y2="95" stroke="currentColor" stroke-width="2"/>
-    ${valores.map((v, i) => {
-      const h = Math.round((v / max) * 72);
-      return `<rect x="${22 + i * 36}" y="${95 - h}" width="24" height="${h}" rx="4" fill="var(--cor-primaria)" opacity="0.8"/>`;
-    }).join('')}
-  </svg>`;
-}
-
 export function svgQuemE(tipo) {
   if (tipo === 'triangulo') return '<svg viewBox="0 0 100 80" width="100" height="80"><path d="M15 65 L50 15 L85 65" fill="none" stroke="var(--cor-primaria)" stroke-width="4" stroke-linecap="round"/></svg>';
   if (tipo === 'parabola') return '<svg viewBox="0 0 100 80" width="100" height="80"><path d="M15 20 Q50 90 85 20" fill="none" stroke="var(--cor-primaria)" stroke-width="4" stroke-linecap="round"/></svg>';
