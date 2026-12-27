@@ -14,3 +14,29 @@
 .lab-cor { display: inline-block; width: 14px; height: 14px; margin-right: 8px; border-radius: 4px; vertical-align: -1px; }
 .lab-passo small { white-space: nowrap; color: var(--cor-texto-suave); }
 .lab-passo[hidden] { display: none; }
+.lab-toca [data-degrau] { cursor: pointer; }
+
+/* Equação: a conta, o caminho feito e as operações */
+.lab-conta { margin: var(--esp-2) 0; font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 1.7rem; line-height: 1.2; text-align: center; }
+.lab-passos { margin: 0 0 var(--esp-2); padding-left: 1.4rem; line-height: 1.5; }
+.lab-passos small { margin-left: 6px; color: var(--cor-texto-suave); }
+.lab-passos:empty { display: none; }
+.lab-ops { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 8px; margin-top: var(--esp-3); }
+.lab-tecla {
+  min-height: 48px; padding: 4px 6px; border: 3px solid var(--cor-contorno); border-radius: 14px; box-shadow: 0 3px 0 var(--cor-contorno);
+  background: var(--cor-superficie-2); color: var(--cor-texto); font: inherit; font-weight: 700; cursor: pointer;
+}
+.lab-tecla:active { transform: translateY(3px); box-shadow: none; }
+.lab-tecla:disabled { opacity: 0.4; cursor: default; }
+
+/* Medidas: número digitado, unidades e resultado */
+.lab-linha { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); align-items: center; gap: 8px; margin-top: 10px; }
+.lab-linha select, .lab-campo input {
+  width: 100%; min-width: 0; min-height: 48px; padding: 6px 12px; border: 2px solid var(--cor-borda-campo, var(--cor-texto-suave)); border-radius: 14px;
+  background: var(--cor-superficie); color: var(--cor-texto); font: inherit; font-size: 1.1rem;
+}
+.lab-linha .lab-escolha { gap: 5px; }
+.lab-linha .lab-escolha button { padding: 4px; }
+.lab-campo { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px; margin-top: var(--esp-3); }
+.lab-saida { display: grid; gap: 4px; margin-top: var(--esp-3); min-height: 5.4rem; }
+.lab-saida strong { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 1.45rem; overflow-wrap: anywhere; }
