@@ -1,14 +1,15 @@
 // Laboratório "Equação passo a passo" (F9.6, L3): o aluno escolhe um número e a operação; ela vale para os dois lados da
-// balança. Contas e frases em motor/lab-equacao.js.
+// balança. Em Explorar há também o 2º grau (segundo-grau.js). Contas e frases em motor/lab-equacao.js.
 
 import * as M from '../../motor/lab-equacao.js';
 import { esc } from '../comum.js';
-import { htmlPasso, ligarPassos, porValor } from './pecas.js';
+import { htmlEscolha, htmlPasso, ligarEscolha, ligarPassos, marcarEscolha, porValor } from './pecas.js';
+import { INICIO_2, montarSegundoGrau } from './segundo-grau.js';
 
 export { DESAFIOS } from '../../motor/lab-equacao.js';
 export const INICIO = 'Escolha um número e uma operação. Ela vale para os dois lados.';
 const nova = (estado, p) => { estado.p = { ...p }; estado.passos = []; estado.n = 1; };
-export const estadoInicial = () => { const e = { exemplo: 0 }; nova(e, M.EXEMPLOS[0]); return e; };
+export const estadoInicial = () => { const e = { exemplo: 0, grau: 1, raizes: { r: -1, s: 3 } }; nova(e, M.EXEMPLOS[0]); return e; };
 export const comecar = (estado, i) => nova(estado, M.DESAFIOS[i].comeco);
 
 const MAX_CAIXAS = 6;
@@ -41,6 +42,19 @@ const svgBalanca = (p) => `${svgPrato(84, p.a, p.b)}${svgPrato(236, p.c, p.d)}
   <path d="M136 142L160 120L184 142Z" fill="var(--lab-linha)"/>`;
 
 export function montar(palco, extras, { estado, explorar, mexeu }) {
+  if (!explorar) { montarBalanca(palco, extras, { estado, explorar, mexeu }); return; }
+  palco.innerHTML = `${htmlEscolha('grau', 'Grau da equação', [[1, '1º grau'], [2, '2º grau']])}<div data-grau></div>`;
+  const lugar = palco.querySelector('[data-grau]');
+  const mostrar = () => {
+    marcarEscolha(palco, 'grau', estado.grau);
+    extras.innerHTML = '';
+    if (estado.grau === 1) montarBalanca(lugar, extras, { estado, explorar, mexeu }); else montarSegundoGrau(lugar, estado.raizes, mexeu);
+  };
+  ligarEscolha(palco, 'grau', (g) => { estado.grau = Number(g); mostrar(); mexeu(estado.grau === 1 ? INICIO : INICIO_2); });
+  mostrar();
+}
+
+function montarBalanca(palco, extras, { estado, explorar, mexeu }) {
   palco.innerHTML = `<svg class="lab-desenho" viewBox="0 0 320 146" role="img"></svg>
     <p class="lab-conta" aria-live="polite"></p><ol class="lab-passos"></ol>${htmlPasso('n', 'Número')}
     <div class="lab-ops" role="group" aria-label="Operação nos dois lados">${M.OPERACOES.map((op) => `<button type="button" class="lab-tecla" data-op="${op}"></button>`).join('')}

@@ -22,6 +22,6 @@ export function plano([cx, cy], meia) {
     const pontos = Array.from({ length: 121 }, (_, i) => { const x = cx - meia + (i * meia) / 60; return `${X(x).toFixed(1)},${Math.max(-900, Math.min(1200, Y(f(x)))).toFixed(1)}`; });
     return `<svg x="8" y="8" width="304" height="304" viewBox="8 8 304 304"><polyline points="${pontos.join(' ')}" fill="none" stroke="var(${cor})" stroke-width="4" stroke-linejoin="round"/></svg>`;
   }
-  const ponto = ([x, y], cor, nome = '', raio = 8) => `<circle cx="${X(x)}" cy="${Y(y)}" r="${raio}" fill="var(${cor})" stroke="var(--cor-superficie)" stroke-width="2"/>${nome ? `<text x="${X(x) + (X(x) > 270 ? -13 : 13)}" y="${Y(y) - 11}" text-anchor="${X(x) > 270 ? 'end' : 'start'}" font-size="17" font-weight="700" fill="var(--cor-texto)">${nome}</text>` : ''}`;
+  const ponto = ([x, y], cor, nome = '', raio = 8) => `<circle cx="${X(x)}" cy="${Y(y)}" r="${raio}" fill="var(${cor})" stroke="var(--cor-superficie)" stroke-width="2"/>${nome ? `<text x="${X(x) + (X(x) > 270 ? -13 : 13)}" y="${Y(y) - 11}" text-anchor="${X(x) > 270 ? 'end' : 'start'}" font-size="17" font-weight="700" fill="var(--cor-texto)" stroke="var(--cor-superficie)" stroke-width="5" paint-order="stroke">${nome}</text>` : ''}`;
   return { X, Y, malha, curva, ponto, de: (px, py) => [cx + (px - 160) / escala, cy - (py - 160) / escala] };
 }

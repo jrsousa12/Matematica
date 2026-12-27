@@ -86,63 +86,19 @@ ok(/Aprendi a regra de três\./.test(await texto('.pilha')), 'extras: o diário 
 const diario = (await P.ler('config', 'diario_aluno'))?.value;
 ok(diario?.length === 1 && (await P.ler('config', 'atividades_casa'))?.value?.a1, 'extras: diário e atividade ficam guardados no banco');
 
-// Laboratórios: abrem pela tela de Jogos e cada um responde ao toque (os reformados estão no e2e-labs.mjs).
-const palco = () => texto('#lab-palco');
-const deslizar = (sel, v) => page.$eval(sel, (el, x) => { el.value = x; el.dispatchEvent(new Event('input')); }, String(v));
+// Laboratórios: cada um abre e o 1º toque conta como usado; a conquista aparece uma vez só (o resto está nos e2e-labs*.mjs)
 await P.abrir('#/jogos/labs');
-await page.click('a[href="#/labs/porcentagem"]');
-await page.waitForSelector('#lab-palco [data-tp]');
-ok(/Resultado: R\$ 80,00/.test(await palco()), 'lab porcentagem: 20% de desconto em R$ 100 dá R$ 80,00');
-await page.fill('#pv', '200'); await page.fill('#pt', '10');
-await page.click('[data-tp="acr"]');
-ok(/R\$ 220,00/.test(await palco()), 'lab porcentagem: acréscimo de 10% em R$ 200 dá R$ 220,00');
-await page.click('[data-tp="jur"]');
-ok(/R\$ 242,00/.test(await palco()), 'lab porcentagem: juros de 2 meses a 10% dão R$ 242,00');
 let explorador = 0; // no 6º jogo ou laboratório usado abre a janela da conquista: fecha e segue
 await page.addLocatorHandler(page.locator('.modal [data-nova=explorador]'), async () => { explorador += 1; await page.click('.modal [data-f]'); });
-const lab = async (id) => { await page.click(`[data-lab="${id}"]`); await page.waitForSelector(`.lab-card--ativo[data-lab="${id}"]`); await page.waitForTimeout(100); };
-await lab('mercadinho');
-await page.click('[data-i="3"]');
-ok(/Gasto: R\$ 40,00 \(passou!\)/.test(await palco()), 'lab mercadinho: passar do orçamento avisa');
-await page.click('[data-i="0"]');
-ok(/sobram R\$ 8,00/.test(await palco()), 'lab mercadinho: tirar um item mostra o troco');
-await lab('medidas');
-await page.fill('#mk', '2');
-ok(/2\.000 m/.test(await palco()) && /2\.00 x 10\^3 m/.test(await palco()), 'lab medidas: 2 km = 2.000 m = 2,00 x 10^3');
-await lab('cartesiano');
-await deslizar('#px', -3); await deslizar('#py', 4);
-ok(/\(-3, 4\)/.test(await palco()), 'lab plano cartesiano: o ponto segue os controles');
-await lab('equacao');
-for (let i = 0; i < 3; i++) await page.click('#eq-prox');
-ok(/x = 8 \/ 2 = 4/.test(await palco()) && /Reiniciar/.test(await palco()), 'lab equação: chega ao último passo');
-await page.click('#eq-prox');
-ok(/2x \+ 6 = 14/.test(await palco()), 'lab equação: "Reiniciar" volta ao começo');
-await lab('espaco');
-await page.click('[data-ev="0"]'); await page.click('[data-ev="1"]'); await page.click('[data-ev="1"]');
-ok(/1\/4 marcados/.test(await palco()), 'lab espaço amostral: marca e desmarca resultados');
-await lab('sorte');
-await page.click('#l1'); await page.click('#l20');
-ok(/Lançamentos: 21/.test(await palco()), 'lab sorte: 1 + 20 lançamentos');
-await lab('funcao');
-await deslizar('#fa', 2); await deslizar('#fb', -1); await deslizar('#fc', 1);
-ok(/f\(x\) = 1x² \+ 2x \+ -1/.test(await palco()), 'lab função: a fórmula segue os controles');
-await lab('queme');
-await page.click('[data-r="Reta"]');
-ok(/Quase!/.test(await palco()), 'lab quem é: resposta errada orienta');
-await page.click('[data-r="Parábola"]');
-ok(/Correto!/.test(await palco()), 'lab quem é: resposta certa confirma');
-await lab('sequencia');
-for (let i = 0; i < 3; i++) await page.click('#sq-p');
-ok(await page.locator('#lab-palco ol li').count() === 4 && /Recomeçar/.test(await palco()), 'lab sequência: revela as 4 etapas');
-await page.click('#sq-p');
-ok(await page.locator('#lab-palco ol li').count() === 1, 'lab sequência: "Recomeçar" volta à primeira');
-await lab('barras');
-ok(/Média dos 4 valores: 5\.8/.test(await palco()), 'lab barras: média dos valores iniciais');
-await page.click('#br-sort');
-ok(await page.locator('#lab-palco svg').count() === 1 && /Média dos 4 valores/.test(await palco()), 'lab barras: sortear redesenha');
-ok(explorador === 1, `labs: a conquista Explorador aparece uma vez só (${explorador})`);
-ok(await page.locator('.lab-card--ativo').count() === 1, 'labs: só o laboratório aberto fica marcado');
-ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'labs: sem rolagem para o lado no celular');
+const ids = await page.$$eval('[data-lab]', (l) => l.map((a) => a.dataset.lab));
+for (const id of ids) {
+  await page.evaluate((x) => { location.hash = `#/labs/${x}`; }, id);
+  await page.waitForSelector(`#lab-folha [data-lab-id="${id}"] button`);
+  await page.locator('#lab-palco button:enabled').first().click();
+}
+await page.waitForFunction(async () => (await (await import('./js/db/conquistas-repo.js')).obterFeitos()).usados.filter((u) => u.startsWith('lab-')).length === 12);
+await page.waitForTimeout(400); await page.click('[data-aba=explorar]');
+ok(ids.length === 12 && explorador === 1, `labs: os 12 abrem e respondem; a conquista Explorador aparece uma vez só (${explorador})`);
 
 ok(P.erros.length === 0, `nenhum erro no console${P.erros.length ? `: ${P.erros[0]}` : ''}`);
 await browser.close();

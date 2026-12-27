@@ -89,9 +89,9 @@ async function rodar(tema) {
   ok(await page.locator('.modal').count() === 0, `${tema}: Continuar fecha a janela`);
   await antes('usados', 5);
   await P.abrir('#/labs/sorte');
-  await page.waitForSelector('#l1');
+  await page.waitForSelector('[data-lancar="1"]');
   ok((await feitos()).usados.length === 5, `${tema}: laboratório só aberto não conta`);
-  await page.click('#l1');
+  await page.click('[data-lancar="1"]');
   await janela.locator('[data-nova=explorador] svg').waitFor();
   ok((await feitos()).usados.includes('lab-sorte'), `${tema}: mexer no 6º laboratório dá o Explorador`);
   await page.click('.modal [data-f]');

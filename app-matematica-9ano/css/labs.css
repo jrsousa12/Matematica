@@ -10,10 +10,6 @@
   .labs-grade { grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); }
 }
 
-/* Celular estreito: os controles do laboratório descem em vez de passar da borda */
-#lab-palco .linha { flex-wrap: wrap; }
-#lab-palco input { max-width: 100%; }
-
 .lab-card {
   display: flex;
   flex-direction: column;
@@ -27,11 +23,6 @@
   background: var(--cor-superficie);
   color: var(--cor-texto);
   cursor: pointer;
-}
-
-.lab-card--ativo {
-  border-color: var(--cor-primaria);
-  box-shadow: 0 3px 0 color-mix(in srgb, var(--cor-primaria) 25%, transparent);
 }
 
 .lab-card__texto {

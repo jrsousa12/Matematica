@@ -6,7 +6,7 @@ import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
 const TELAS = ['home', 'mapa', 'praticar', 'estudar', 'perfil', 'loja', 'configuracoes', 'caderno', 'glossario', 'colinhas', 'tabelas',
-  'album', 'cartas', 'ranking', 'jogos', 'labs', 'labs/pizza', 'flashcards', 'extras', 'sobre', 'adicionar-aluno', 'pratica/missao'];
+  'album', 'cartas', 'ranking', 'jogos', 'labs', 'labs/pizza', 'labs/porcentagem', 'labs/mercadinho', 'labs/medidas', 'labs/cartesiano', 'labs/equacao', 'labs/espaco', 'labs/sorte', 'labs/funcao', 'labs/queme', 'labs/sequencia', 'labs/barras', 'flashcards', 'extras', 'sobre', 'adicionar-aluno', 'pratica/missao'];
 
 const medir = () => {
   const cor = (t) => { const v = (t.match(/[\d.]+/g) || []).map(Number); return { rgb: v.slice(0, 3), a: v[3] ?? 1 }; };

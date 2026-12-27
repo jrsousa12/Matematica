@@ -42,7 +42,7 @@ export async function abrirLab(container, lab, proximo, { voltando = false } = {
     <div class="jogos-abas" role="tablist"><button type="button" role="tab" data-aba="explorar" aria-controls="lab-folha">Explorar</button>
       <button type="button" role="tab" data-aba="desafios" aria-controls="lab-folha">Desafios <span id="lab-conta"></span></button></div>
     <section class="card pilha-sm" id="lab-folha" role="tabpanel">
-      <div id="lab-pedido"></div><div id="lab-palco"></div><div id="lab-rodape" class="pilha-sm"></div><div id="lab-extras" class="pilha-sm"></div>
+      <div id="lab-pedido"></div><div id="lab-palco" data-lab-id="${esc(lab.id)}"></div><div id="lab-rodape" class="pilha-sm"></div><div id="lab-extras" class="pilha-sm"></div>
     </section>
     ${licao ? `<a class="botao botao--secundario" id="lab-licao" href="#/licao/${esc(licao.id)}">Ler a lição: ${esc(lab.licao)}</a>` : ''}
   </div>`;
@@ -68,7 +68,11 @@ export async function abrirLab(container, lab, proximo, { voltando = false } = {
   const mexeu = (texto) => {
     frase = texto;
     if (aba === 'explorar') $('frase').textContent = texto;
-    else if (resultado && !resultado.certo) { resultado = null; rodape(); }
+    else if (resultado && !resultado.certo) {
+      // O aviso sai mas o lugar dele fica: se a página encolhesse agora, o desenho fugiria do dedo que está arrastando
+      $('rodape').style.minHeight = `${$('rodape').offsetHeight}px`;
+      resultado = null; rodape();
+    }
   };
   const desenhar = () => {
     ultimaAba[lab.id] = aba;
@@ -76,6 +80,7 @@ export async function abrirLab(container, lab, proximo, { voltando = false } = {
     $('conta').textContent = `${situacao.filter(Boolean).length}/${DESAFIOS_POR_LAB}`;
     $('pedido').innerHTML = htmlPedido();
     $('extras').innerHTML = '';
+    $('rodape').style.minHeight = '';
     rodape();
     modulo.montar($('palco'), $('extras'), { estado, explorar: aba === 'explorar', mexeu });
   };

@@ -27,9 +27,6 @@ ok(await page.locator('a[data-lab]').count() === 12 && await page.locator('[data
 ok(await page.locator('[data-aba=labs][aria-selected=true]').count() === 1, 'a aba aberta fica marcada');
 await page.click('a[data-lab=sorte]');
 await page.waitForSelector('#lab-palco');
-await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
-await page.click('a[data-lab=barras]'); await page.waitForSelector('#br-sort');
-ok(await page.evaluate(() => window.scrollY) === 0, 'tocar num cartão de baixo sobe até o laboratório aberto');
 await page.click('#topo-voltar');
 await page.waitForSelector('[data-aba=labs][aria-selected=true]');
 ok(await page.getAttribute('#topo-voltar', 'href') === '#/praticar', 'da aba Laboratórios, Voltar vai ao Praticar');

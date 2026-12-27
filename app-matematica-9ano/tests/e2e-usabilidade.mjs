@@ -113,7 +113,7 @@ for (const id of ['sec-trofeus', 'sec-selos', 'sec-conquistas']) { await page.ev
 await P.abrir('#/cartas'); ok(await clicaveis('[data-c]'), 'as cartas têm relevo e seta'); await foto('9-cartas');
 await P.abrir('#/album'); ok(await clicaveis('[data-cod]'), 'as figurinhas têm relevo e seta'); await foto('9-album');
 await P.abrir('#/jogos'); ok(await page.locator('.lab-card .ver', { hasText: 'Jogar' }).count() === 6, 'os 6 jogos têm "Jogar"'); await foto('9-jogos');
-await P.abrir('#/labs/sorte'); ok(await page.locator('.ver--aberto').count() === 1 && await page.locator('.ver', { hasText: 'Abrir' }).count() === 11, 'os laboratórios têm "Abrir", e o aberto diz "Aberto"');
+await P.abrir('#/labs'); ok(await page.locator('.ver', { hasText: 'Abrir' }).count() === 12, 'os 12 laboratórios têm "Abrir"');
 await page.locator('.labs-grade').scrollIntoViewIfNeeded(); await foto('9-labs');
 await P.abrir('#/flashcards');
 ok(await page.$$eval('.flashcard__face', (l) => l.every((f) => { const lum = (c) => { const [r, g, b] = c.match(/\d+/g).map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };

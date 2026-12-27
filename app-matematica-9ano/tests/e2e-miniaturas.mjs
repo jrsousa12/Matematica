@@ -56,8 +56,8 @@ await Promise.all(['light', 'dark'].map(async (esquema) => {
   }
   ok(/Cara ou coroa na prática/.test(await page.textContent('[data-lab=sorte]')), `${esquema}: subtítulo novo do Simulador de sorte`);
   await page.click('[data-lab=barras] .mini');
-  await page.waitForSelector('.lab-card--ativo[data-lab=barras]').catch(() => {});
-  ok(await page.locator('.lab-card--ativo[data-lab=barras]').count() === 1, `${esquema}: tocar no desenho abre o laboratório`);
+  await page.waitForSelector('[data-lab-id=barras]').catch(() => {});
+  ok(await page.locator('[data-lab-id=barras]').count() === 1, `${esquema}: tocar no desenho abre o laboratório`);
   ok(P.erros.length === 0, `${esquema}: sem erros ${P.erros.join(' | ')}`);
 }));
 await browser.close(); T.parar();

@@ -1,5 +1,5 @@
-// Ponta a ponta dos laboratórios reformados (moldura e Pizza das frações, L1) e dos defeitos de arrastar, digitar e da curva
-// que não aparecia. Uso: servidor na porta 8080 e  node tests/e2e-labs.mjs [--fotos]  (fotos em ferramentas/saida/fotos-labs/)
+// Ponta a ponta dos laboratórios reformados (moldura e Pizza das frações, L1). Os outros 11: e2e-labs-contas,
+// e2e-labs-dados e e2e-labs-graficos. Uso: servidor na porta 8080 e  node tests/e2e-labs.mjs [--fotos]  (fotos em ferramentas/saida/fotos-labs/)
 import { mkdirSync } from 'node:fs';
 import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
 
@@ -36,7 +36,7 @@ await P.abrir(); await P.cadastrar('Lab Teste');
 await page.evaluate(() => { location.hash = '#/labs'; });
 await page.waitForSelector('a[data-lab]');
 ok(await page.locator('a[data-lab]').count() === 12 && await page.locator('#lab-palco').count() === 0, 'a lista mostra os 12, sem laboratório aberto');
-ok(await page.locator('.lab-barras').count() === 1 && await page.locator('.lab-barras .feito').count() === 0, 'só a Pizza tem as barrinhas, ainda vazias');
+ok(await page.locator('.lab-barras').count() === 12 && await page.locator('.lab-barras .feito').count() === 0, 'os 12 têm as barrinhas, ainda vazias');
 await page.click('[data-lab=pizza]');
 await page.waitForSelector('[data-pizza]');
 ok(await texto('#titulo-pagina') === 'Pizza das frações', 'o laboratório tem tela própria, com o nome no topo');
@@ -116,18 +116,6 @@ await page.setViewportSize({ width: 320, height: 640 }); await P.abrir('#/labs/p
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), '320 px: duas pizzas sem rolar para o lado');
 await foto('6-320');
 await page.setViewportSize({ width: 390, height: 800 });
-
-// Defeitos antigos: controle que travava, campo que perdia o lugar e curva sem cor
-await P.abrir('#/labs/cartesiano'); await page.locator('#px').scrollIntoViewIfNeeded();
-const r = await page.locator('#px').boundingBox(); const meio = r.y + r.height / 2;
-await page.mouse.move(r.x + r.width * 0.74, meio); await page.mouse.down();
-for (const f of [0.6, 0.4, 0.2, 0.01]) await page.mouse.move(r.x + r.width * f, meio);
-await page.mouse.up();
-ok(await page.inputValue('#px') === '-4' && /\(-4, 1\)/.test(await texto('#lab-palco')), 'o controle do Plano cartesiano vai de ponta a ponta sem soltar');
-await P.abrir('#/labs/medidas'); await page.click('#mk'); await page.keyboard.press('End'); await page.keyboard.type('789');
-ok(await page.inputValue('#mk') === '150789' && /150\.789\.000 m/.test(await texto('#lab-palco')), 'digitar vários algarismos em Medidas');
-await P.abrir('#/labs/funcao');
-ok(await page.$eval('#lab-palco polyline', (e) => getComputedStyle(e).stroke) !== 'none', 'a curva do Gráfico de função aparece');
 
 ok(P.erros.length === 0, `sem erro no console ${P.erros.join(' | ')}`);
 await browser.close();
