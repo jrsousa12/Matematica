@@ -129,6 +129,8 @@ O professor quer que você **revise os textos do app seguindo um modelo que ele 
 
 Todas as revisões são do professor com você. A fila está em `materiais/planejamento-2027.md` ("Fila de revisão com o Gemini"). Devolva só a lista do que mudar (item, texto atual, texto proposto e o motivo); o Claude Code aplica e confere.
 
+A ficha dos textos dos laboratórios (`materiais/lotes/textos-laboratorios.md`) já traz a mensagem no começo dela.
+
 ### Mensagem para revisar os jogos (copiar e colar, com a ficha anexada)
 
 Vale para `materiais/lotes/jogos-1bim.md` a `jogos-4bim.md`, **uma ficha por conversa**.

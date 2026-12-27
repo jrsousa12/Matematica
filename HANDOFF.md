@@ -157,6 +157,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aprovado com tudo A.** **N1 (regras de acesso) feita em 26/12/2026** em `firebase/`, testada no emulador; nada ligado. **N2 feita (app 2.47.0, no `teste`)**: tela do código e envio automático, desligados até os projetos existirem (`js/nuvem/config.js`). **N3 (aba Turma), N4 (trocar de celular e usar dois) e N5 (apagar dados e cópia) feitas**, no `teste`. Próxima: fevereiro, com os projetos criados. Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+000000000o. **Textos dos 12 laboratórios:** revisar `materiais/lotes/textos-laboratorios.md` com o Gemini (a mensagem para colar está no começo da ficha).
 000000000n. **Jogos do 4º bimestre (app 2.61.0, no `teste`):** revisar `materiais/lotes/jogos-4bim.md` com o Gemini.
 000000000m. **Jogos do 3º bimestre (app 2.60.0, no `teste`):** revisar `materiais/lotes/jogos-3bim.md` com o Gemini.
 000000000l. **Jogos do 2º bimestre (app 2.59.0, no `teste`):** revisar `materiais/lotes/jogos-2bim.md` com o Gemini.
