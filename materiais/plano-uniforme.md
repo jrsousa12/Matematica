@@ -1,0 +1,32 @@
+# Plano: beleza uniforme do app (pedido do professor, 27/12/2026)
+
+**Situação:** prévia feita: https://claude.ai/artifact/TceBD4E4bCUSMh3KCtDBct (cópia em `materiais/pranchas-uniforme/`), **aguarda as 4 decisões do professor**. Nenhum código do app mudou.
+
+**Pedido:** partes do app estão feias e outras muito bonitas; uniformizar pela mais bonita. Os ícones estão simples demais.
+
+## Diagnóstico (telas do app 2.61.0 fotografadas em 390 x 800, tema claro)
+
+- **A régua (já bonito):** miniaturas dos Jogos e dos Laboratórios, brasão, astronauta, troféus, conquistas, símbolos da Loja.
+- **Ícones:** três famílias convivendo: traço fino em quadrado de cor (`js/ui/blocos-aba.js`), traço fino nos stories (`js/ui/stories-icones.js`) e colorido chapado (`js/ui/icones-ceu.js`, barra e botões). O relâmpago tem três versões.
+- **Telas que precisam subir:** Lições, Colinhas, Treino relâmpago, Materiais extras, Glossário, Tabelas, Configurações, Simulado, "Seus caminhos" da habilidade, stories da Início, Cartas e Álbum bloqueados.
+
+## Decisões
+
+| Nº | Pergunta | Opções | Recomendada | Decisão |
+| :-: | :--- | :--- | :-: | :-: |
+| 1 | Onde ficam os ícones em Praticar e Estudar | A solto; B azulejo de céu; C cartão ilustrado | C | |
+| 2 | Símbolo em cada habilidade (59) | A listas e trilha; B só listas; C não | A | |
+| 3 | Cartas e figurinhas bloqueadas | A sombra do desenho; B cadeado melhor | A | |
+| 4 | Ordem | A a da tabela abaixo; B outra | A | |
+
+## Etapas (depois das decisões; uma por conversa)
+
+| Parte | O que entra | Modelo |
+| :-: | :--- | :-: |
+| U1 | Família única de ícones: 17 desenhos; barra, stories, Praticar e Estudar | Opus |
+| U2 | Os 59 símbolos das habilidades (prévia com todos antes do código) | Opus |
+| U3 | Símbolos nas listas: Lições, Colinhas, Treino relâmpago e trilha | Sonnet |
+| U4 | Extras, Glossário, Tabelas, Simulado e "Seus caminhos" | Sonnet |
+| U5 | Cartas e figurinhas bloqueadas, Configurações e ícones pequenos (prévia antes) | Opus |
+
+Cuidados: cores só por token; conferir claro e escuro, contraste, 320 px e modo leve; no visual Arquipélago, que só existe no teste, os ícones dele continuam.

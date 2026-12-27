@@ -291,6 +291,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 - **27/12, app 2.61.0 (`teste`), J6:** jogos do 4º bimestre (Decida rápido, Classifique e Qual é? nas 13 habilidades sem jogo), à espera da revisão com o Gemini (`materiais/lotes/jogos-4bim.md`); ferramenta nova `ferramentas/ficha-jogos.mjs`, que gera a ficha dos jogos de um bimestre.
 - **27/12:** mensagem pronta para o professor revisar as fichas dos jogos com o Gemini, em `materiais/para-gemini/LEIA.md`, seção 11 (só documentação).
 - **27/12:** ficha dos textos dos 12 laboratórios para o Gemini (`materiais/lotes/textos-laboratorios.md`), gerada pela ferramenta nova `ferramentas/ficha-labs.mjs` (só ferramenta e documento; o app não mudou).
+- **27/12:** plano e prévia da beleza uniforme (`materiais/plano-uniforme.md`, `materiais/pranchas-uniforme/`); o app não mudou.
 - **27/12, app 2.59.0 (`teste`), J4:** jogos do 2º bimestre (Decida rápido, Classifique e Qual é? nas 13 habilidades sem jogo), à espera da revisão com o Gemini (`materiais/lotes/jogos-2bim.md`).
 - **27/12, app 2.58.0 (`teste`), J1:** jogos do 1º bimestre (Decida rápido, Classifique e Qual é? nas 8 habilidades sem jogo), à espera da revisão com o Gemini (`materiais/lotes/jogos-1bim.md`).
 - **27/12, app 2.57.0 (`teste`), J3:** partida nova nos 6 jogos (abertura com habilidade e contagem, erros no fim e treino). `motor/jogo-abertura.js`, `ui/jogo-abertura.js`, `ui/jogo-fim.js`.
