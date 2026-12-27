@@ -12,6 +12,7 @@ import { ICONES } from './icones.js';
 import { cartaoSobre } from './sobre.js';
 import { nomeDoNivel } from './visual.js';
 import { avatar } from './avatares.js';
+import { contagensDasConquistas } from '../db/conquistas-repo.js';
 import { htmlConquistas, ligarConquistas } from './conquistas.js';
 import { htmlSelos, ligarSelos } from './selos.js';
 import { bloco } from './blocos-aba.js';
@@ -35,11 +36,10 @@ import { htmlAlunos, ligarAlunos } from './perfil-alunos.js';
 import { htmlEnvio, ligarEnvio } from './perfil-nuvem.js';
 
 export async function render(container, params, ctx) {
-  const [r, mapa, loja, par, ganhos] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), htmlPar(), acessoriosGanhos()]);
+  const [r, mapa, loja, par, ganhos, contagens] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), htmlPar(), acessoriosGanhos(), contagensDasConquistas()]);
   const acessorios = await htmlAcessorios(ganhos);
   const nome = nomeDoNivel(r.nivel.nivel);
   const envio = await htmlEnvio(r.exportacao);
-  const contagens = { streak: r.progresso.streak_atual, dominadas: r.estatisticas.dominadas, sequencia: r.progresso.sequencia_acertos };
   const abertas = primeiraVisita() ? 'open' : '';
   container.innerHTML = `
     <div class="pilha grade-2">

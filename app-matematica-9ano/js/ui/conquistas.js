@@ -3,11 +3,11 @@
 
 import { resumoConquistas } from '../motor/conquistas.js';
 import { desenhoConquista } from './conquistas-desenho.js';
-import { abrirModal, esc } from './comum.js';
+import { abrirModal, esc, formatarNumero } from './comum.js';
 import { formatarDiaBr } from '../util/datas.js';
 
 const barra = (p) => `<span class="barra-progresso" aria-hidden="true"><span style="width:${p.percentual}%"></span></span>`;
-const conta = (p) => `${p.tem} de ${p.meta} ${p.unidade}`;
+const conta = (p) => `${formatarNumero(p.tem)} de ${formatarNumero(p.meta)} ${p.unidade}`;
 
 function situacao(c) {
   if (c.ganha) return `<small>${c.data ? formatarDiaBr(c.data) : 'Ganha'}</small>`;
@@ -19,7 +19,7 @@ function cartaoPerto(c) {
   const faltam = c.progresso.meta - c.progresso.tem;
   return `<div class="card conquista-perto" data-perto="${c.id}">${desenhoConquista(c.id, false)}
     <div><strong>Mais perto: ${esc(c.titulo)}</strong>
-      <p class="pequeno suave">${conta(c.progresso)}. ${faltam === 1 ? 'Falta 1' : `Faltam ${faltam}`}.</p>${barra(c.progresso)}</div></div>`;
+      <p class="pequeno suave">${conta(c.progresso)}. ${faltam === 1 ? 'Falta 1' : `Faltam ${formatarNumero(faltam)}`}.</p>${barra(c.progresso)}</div></div>`;
 }
 
 // Seção do Perfil. abertas = 'open' na primeira visita.

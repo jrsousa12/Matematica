@@ -50,8 +50,8 @@ test('sequência de acertos zera no erro', () => {
   assert.equal(p.sequencia_acertos, 0);
 });
 
-test('existem exatamente 15 badges', () => {
-  assert.equal(BADGES.length, 15);
+test('existem exatamente 36 badges', () => {
+  assert.equal(BADGES.length, 36);
 });
 
 test('badges de streak e primeiro passo', () => {

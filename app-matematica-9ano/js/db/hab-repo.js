@@ -10,6 +10,7 @@ export const listarHabilidades = () => db.habilidades.orderBy('ordem').toArray()
   .then((l) => l.sort((a, b) => a.bimestre - b.bimestre || a.ordem - b.ordem));
 export const listarQuestoesHab = () => db.questoes_hab.toArray();
 export const obterQuestaoHab = (id) => db.questoes_hab.get(id);
+export const idsDasDificeis = () => db.questoes_hab.where('dificuldade').equals('dificil').primaryKeys(); // só os ids: leve
 export const listarLicoesHab = () => db.licoes_hab.toArray();
 export const listarDominioHab = () => db.dominio_habilidade.toArray();
 export const listarRevisao = () => db.revisao_hab.toArray();

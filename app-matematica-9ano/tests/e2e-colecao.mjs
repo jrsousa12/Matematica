@@ -92,6 +92,8 @@ await page.click('[data-tp="acr"]');
 ok(/R\$ 220,00/.test(await palco()), 'lab porcentagem: acréscimo de 10% em R$ 200 dá R$ 220,00');
 await page.click('[data-tp="jur"]');
 ok(/R\$ 242,00/.test(await palco()), 'lab porcentagem: juros de 2 meses a 10% dão R$ 242,00');
+let explorador = 0; // no 6º jogo ou laboratório usado abre a janela da conquista: fecha e segue
+await page.addLocatorHandler(page.locator('.modal [data-nova=explorador]'), async () => { explorador += 1; await page.click('.modal [data-f]'); });
 const lab = async (id) => { await page.click(`[data-lab="${id}"]`); await page.waitForTimeout(100); };
 await lab('pizza');
 await deslizar('#l-d', 3); await deslizar('#l-n', 3);
@@ -135,6 +137,7 @@ await lab('barras');
 ok(/Média dos 4 valores: 5\.8/.test(await palco()), 'lab barras: média dos valores iniciais');
 await page.click('#br-sort');
 ok(await page.locator('#lab-palco svg').count() === 1 && /Média dos 4 valores/.test(await palco()), 'lab barras: sortear redesenha');
+ok(explorador === 1, `labs: a conquista Explorador aparece uma vez só (${explorador})`);
 ok(await page.locator('.lab-card--ativo').count() === 1, 'labs: só o laboratório aberto fica marcado');
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'labs: sem rolagem para o lado no celular');
 

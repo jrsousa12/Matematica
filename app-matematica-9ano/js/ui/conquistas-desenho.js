@@ -1,25 +1,31 @@
-// Desenho das 15 conquistas (prévia aprovada em 27/12/2026), no estilo do Brasão V4: moldura de metal pela dificuldade
-// (bronze, prata, ouro), esmalte na cor do grupo e um símbolo próprio. Parado, em SVG. Conquista nova: entra em DE e em SIMBOLO.
+// Desenho das 36 conquistas, no estilo do Brasão V4: moldura de metal pela dificuldade (bronze, prata, ouro), forma e esmalte
+// na cor do grupo e um símbolo próprio. Parado, em SVG. Conquista nova: entra em DE e em SIMBOLO (as de 27/12/2026: conquistas-simbolos.js).
 
-const K = '#080b26';
+import { K, est, num } from './conquistas-pecas.js';
+import { SIMBOLOS_NOVOS } from './conquistas-simbolos.js';
+
 const METAL = { br: ['#f5c592', '#8f4920', '#de965b', '#a85928', '#572a10', '#f8d7b2'], p: ['#ffffff', '#94a2c7', '#e6ecff', '#7281a8', '#465378', '#ffffff'],
   o: ['#fff8c4', '#e09a00', '#ffe36e', '#b87200', '#7d4700', '#fff8cc'] };
-const GRUPO = { constancia: ['#ff9a3d', '#8f2e12'], superacao: ['#f0567a', '#751133'], habilidades: ['#1fa7c9', '#083c5e'] };
+const GRUPO = { constancia: ['#ff9a3d', '#8f2e12'], superacao: ['#f0567a', '#751133'], habilidades: ['#1fa7c9', '#083c5e'],
+  pratica: ['#35c878', '#0a4a31'], explorar: ['#8b5cff', '#2b1470'] };
 const FORMA = { constancia: 'M60 11A49 49 0 1 1 59.9 11Z', superacao: 'M60 9 104 34V84L60 109 16 84V34Z',
-  habilidades: 'M60 10 106 24V60C106 86 86 102 60 111 34 102 14 86 14 60V24Z' };
+  habilidades: 'M60 10 106 24V60C106 86 86 102 60 111 34 102 14 86 14 60V24Z',
+  pratica: 'M39 11H81L109 39V81L81 109H39L11 81V39Z', explorar: 'M32 12H88Q108 12 108 32V88Q108 108 88 108H32Q12 108 12 88V32Q12 12 32 12Z' };
 const DE = { streak_3: ['constancia', 'br'], streak_7: ['constancia', 'br'], streak_14: ['constancia', 'p'], streak_30: ['constancia', 'o'], streak_60: ['constancia', 'o'],
-  virou_o_jogo: ['superacao', 'p'], caderno_limpo: ['superacao', 'o'], primeiro_passo: ['habilidades', 'br'], medalha_bronze: ['habilidades', 'br'],
+  virou_o_jogo: ['superacao', 'p'], caderno_limpo: ['superacao', 'o'], primeiro_passo: ['pratica', 'br'], medalha_bronze: ['habilidades', 'br'],
   medalha_prata: ['habilidades', 'p'], medalha_ouro: ['habilidades', 'o'], dominadas_3: ['habilidades', 'p'], dominadas_5: ['habilidades', 'o'],
-  pratica_perfeita: ['habilidades', 'p'], sequencia_10: ['habilidades', 'p'] };
-const est = (x, y, r, f = '#ffd23f', w = 2.4) => `<path d="M${[...Array(10)].map((_, i) => { const a = Math.PI * i / 5 - Math.PI / 2, q = i % 2 ? r * .46 : r;
-  return `${(x + q * Math.cos(a)).toFixed(1)} ${(y + q * Math.sin(a)).toFixed(1)}`; }).join('L')}Z" fill="${f}" stroke="${K}" stroke-width="${w}" stroke-linejoin="round"/>`;
-const num = (t, y, s) => `<text x="60" y="${y}" text-anchor="middle" class="conquista__numero" font-size="${s}" fill="#fff" stroke="${K}" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`;
+  pratica_perfeita: ['pratica', 'p'], sequencia_10: ['pratica', 'p'],
+  dominadas_10: ['habilidades', 'p'], dominadas_25: ['habilidades', 'o'], dominadas_59: ['habilidades', 'o'], cinco_mundos: ['habilidades', 'p'],
+  questoes_100: ['pratica', 'br'], questoes_500: ['pratica', 'p'], questoes_1000: ['pratica', 'o'], mente_dificil: ['pratica', 'o'],
+  volta_por_cima: ['superacao', 'br'], virada_10: ['superacao', 'p'], subindo_regua: ['superacao', 'p'],
+  licoes_5: ['explorar', 'br'], licoes_20: ['explorar', 'p'], simulado_1: ['explorar', 'br'], explorador: ['explorar', 'br'],
+  dias_30: ['constancia', 'p'], dias_100: ['constancia', 'o'], dia_completo: ['constancia', 'p'], cinco_selos: ['habilidades', 'o'], memoria_boa: ['superacao', 'p'], galeria: ['explorar', 'o'] };
 const chama = (n) => `<path d="M61 21C65 35 86 43 86 68 86 86 75 95 60 95S34 86 34 69C34 57 41 51 45 43 48 48 50 50 52 51 51 40 54 29 61 21Z" fill="#ff5a2a" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
   <path d="M61 42C65 52 77 57 77 72 77 84 70 90 60 90S43 84 43 73C43 65 47 62 50 57 53 61 55 62 57 62 56 54 58 47 61 42Z" fill="#ffd23f"/>${num(n, 86, 27)}`;
 const fita = (c, l) => `<path d="M43 24H57L65 50H50ZM77 24H63L55 50H70Z" fill="#6a3fe0" stroke="${K}" stroke-width="2.4" stroke-linejoin="round"/>
   <circle cx="60" cy="68" r="22" fill="${c}" stroke="${K}" stroke-width="3"/><circle cx="60" cy="68" r="16.5" fill="none" stroke="${l}" stroke-width="2"/>${est(60, 68.5, 12, l, 2)}`;
 const seta = 'M37 73A25 25 0 1 1 60 85';
-const SIMBOLO = {
+const SIMBOLO = { ...SIMBOLOS_NOVOS,
   streak_3: () => chama(3), streak_7: () => chama(7), streak_14: () => chama(14), streak_30: () => chama(30), streak_60: () => chama(60),
   virou_o_jogo: () => `<path d="${seta}" fill="none" stroke="${K}" stroke-width="15" stroke-linecap="round"/><path d="${seta}" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round"/>
     <path d="M22 70 51 64 40 90Z" fill="#fff" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>${est(60, 60, 11)}`,

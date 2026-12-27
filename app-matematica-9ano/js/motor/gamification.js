@@ -1,4 +1,6 @@
-// XP, moedas, niveis e os 15 badges (P5e: constância de 60 dias e superação). Funcoes puras, sem acesso ao banco.
+// XP, moedas, niveis e quais conquistas a sessão deu (textos e metas em conquistas-lista.js). Funcoes puras, sem acesso ao banco.
+
+import { BADGES } from './conquistas-lista.js';
 
 export const XP = {
   acerto: 10,
@@ -21,47 +23,7 @@ export const MOEDAS = {
 // 15 níveis para o ano letivo inteiro (25/12/2026).
 export const CURVA_NIVEIS = [0, 150, 400, 750, 1200, 1800, 2600, 3600, 4800, 6200, 7900, 9900, 12300, 15200, 18700];
 
-// descricao = depois de ganhar; como = o que falta fazer.
-export const BADGES = [
-  { id: 'primeiro_passo', titulo: 'Primeiro passo', descricao: 'Concluiu a primeira missão.',
-    como: 'Conclua a primeira missão.' },
-  { id: 'streak_3', titulo: 'Sequência de 3', descricao: '3 dias seguidos de missão.',
-    como: 'Faça a missão 3 dias seguidos.' },
-  { id: 'streak_7', titulo: 'Sequência de 7', descricao: '7 dias seguidos de missão.',
-    como: 'Faça a missão 7 dias seguidos.' },
-  { id: 'streak_14', titulo: 'Sequência de 14', descricao: '14 dias seguidos de missão.',
-    como: 'Faça a missão 14 dias seguidos.' },
-  { id: 'streak_30', titulo: 'Sequência de 30', descricao: '30 dias seguidos de missão.',
-    como: 'Faça a missão 30 dias seguidos.' },
-  { id: 'streak_60', titulo: 'Sequência de 60', descricao: '60 dias seguidos de missão.',
-    como: 'Faça a missão 60 dias seguidos.' },
-  { id: 'medalha_bronze', titulo: 'Medalha de bronze', descricao: '60% nas últimas 10 de uma habilidade.',
-    como: 'Acerte 60% nas últimas 10 questões de uma habilidade.' },
-  { id: 'medalha_prata', titulo: 'Medalha de prata', descricao: 'Dominou uma habilidade (80% com 20 questões).',
-    como: 'Domine uma habilidade: 80% de acerto com 20 questões.' },
-  { id: 'medalha_ouro', titulo: 'Medalha de ouro', descricao: 'Manteve o domínio depois da revisão de 21 dias.',
-    como: 'Mantenha o domínio depois da revisão de 21 dias.' },
-  { id: 'dominadas_3', titulo: '3 habilidades', descricao: 'Dominou 3 habilidades.',
-    como: 'Domine 3 habilidades.' },
-  { id: 'dominadas_5', titulo: '5 habilidades', descricao: 'Dominou 5 habilidades.',
-    como: 'Domine 5 habilidades.' },
-  { id: 'pratica_perfeita', titulo: 'Prática perfeita', descricao: '100% de acerto em uma prática.',
-    como: 'Acerte tudo em uma prática.' },
-  { id: 'sequencia_10', titulo: '10 em sequência', descricao: '10 acertos seguidos.',
-    como: 'Acerte 10 questões seguidas.' },
-  { id: 'virou_o_jogo', titulo: 'Virou o jogo', descricao: 'Acertou uma questão que já tinha errado 2 vezes.',
-    como: 'Acerte uma questão que você já errou 2 vezes.' },
-  { id: 'caderno_limpo', titulo: 'Caderno limpo', descricao: 'Esvaziou o caderno de erros.',
-    como: 'Esvazie o caderno de erros, depois de ter errado 3 questões ou mais.' }
-];
-
-// Grupos do Perfil (P5e): constância, superação e as de habilidades/prática.
-export const GRUPOS_BADGES = [
-  { id: 'constancia', titulo: 'Constância', legenda: 'dias seguidos de missão', ids: ['streak_3', 'streak_7', 'streak_14', 'streak_30', 'streak_60'] },
-  { id: 'superacao', titulo: 'Superação', legenda: 'voltar ao que errou', ids: ['virou_o_jogo', 'caderno_limpo'] },
-  { id: 'habilidades', titulo: 'Habilidades e prática', legenda: 'as outras conquistas',
-    ids: ['primeiro_passo', 'medalha_bronze', 'medalha_prata', 'medalha_ouro', 'dominadas_3', 'dominadas_5', 'pratica_perfeita', 'sequencia_10'] }
-];
+export { BADGES, GRUPOS_BADGES } from './conquistas-lista.js';
 
 export const DIAS_CONSTANCIA = [3, 7, 14, 30, 60];
 export const ERROS_PARA_CADERNO_LIMPO = 3;

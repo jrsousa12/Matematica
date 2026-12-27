@@ -14,6 +14,7 @@ import { normalizarLoja, gastar } from './loja.js';
 import { novoRecorde } from './relampago.js';
 import { avaliarChefao } from './chefao.js';
 import { contarMissao } from '../db/missoes-repo.js';
+import { conferirConquistas } from '../db/conquistas-repo.js';
 import { contarRodada } from './selos.js';
 import { fecharTentativa } from './sessao-desafio.js';
 
@@ -45,7 +46,7 @@ export async function rotinaDiaria() {
   const novas = await badgesNovas({ progresso, dominio: estado.dominio });
   await repo.salvarProgresso(progresso);
   await repo.salvarBadges(gami.registrosBadges(novas, isoLocal()));
-  return { freezes: av.freezesConsumidos, quebrou: av.quebrou, badges: novas };
+  return { freezes: av.freezesConsumidos, quebrou: av.quebrou, badges: [...novas, ...await conferirConquistas()] };
 }
 
 // Conclui a sessão: missão (streak e bônus), diagnóstica (ponto de partida), simulado (bônus), conquistas e registro.
@@ -132,11 +133,12 @@ export async function concluirSessao(sessao) {
   await repo.registrarEvento('sessao_concluida', { id: sessao.id, tipo: sessao.tipo, acertos, total });
   if (missao) await contarMissao({ tipo: 'missao' }); // missões do dia (P5b)
   if (sessao.relampago && total > 0) await contarMissao({ tipo: 'relampago' });
+  const badges = [...novas, ...await conferirConquistas()]; // as de contar, já com esta sessão gravada
   const desafio = ehDesafioBim ? await fecharTentativa(sessao, acertos, total) : null;
 
   const resumo = {
     tipo: sessao.tipo, acertos, total, xp: xpTotal, moedas: sessao.moedas_ganhas + moedasExtra,
-    streak: progresso.streak_atual, primeiraDoDia, badges: novas, subiuNivel: progresso.nivel > nivelAntes,
+    streak: progresso.streak_atual, primeiraDoDia, badges, subiuNivel: progresso.nivel > nivelAntes,
     nivel: progresso.nivel, dominadas: sessao.dominadas, medalhas: sessao.medalhas,
     itens: sessao.itens.map((i) => ({ habilidade: i.habilidade, origem: i.origem, correta: i.correta })),
     diagnostica: diagnostica ? diagnostica.map(({ habilidade, acertos: a, total: t, dominio }) =>

@@ -153,6 +153,7 @@ ok((await texto()).includes('Este desafio terminou') && (await texto()).includes
 
 // P6e: passado o prazo o par some e fica o selo
 await irPara('#/perfil');
+await page.locator('[data-desafio-concluido="1"]').waitFor({ timeout: 15000 }).catch(() => {}); // espera o Perfil desenhar, e não um tempo fixo
 ok((await page.locator('[data-par=ativo]').count()) === 0 && (await page.locator('[data-desafio-concluido="1"]').count()) === 1, 'Perfil depois do prazo: sem o par e com o selo "Desafio concluído"');
 await irPara('#/home'); await page.waitForTimeout(500);
 ok((await page.locator('.trilha-mascote--par').count()) === 0, 'Início depois do prazo: volta o astronauta sozinho');

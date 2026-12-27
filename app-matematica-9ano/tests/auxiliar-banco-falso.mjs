@@ -17,6 +17,7 @@ class Tabela {
     const tabela = this;
     const iguais = (v) => [...tabela.linhas].filter(([, r]) => r[campo] === v);
     return { equals: (v) => ({ async count() { return iguais(v).length; }, async toArray() { return iguais(v).map(([, r]) => structuredClone(r)); },
+      async primaryKeys() { return iguais(v).map(([k]) => k); },
       async delete() { iguais(v).forEach(([k]) => tabela.linhas.delete(k)); } }),
     noneOf: (lista) => ({ async delete() {
       for (const [k, r] of tabela.linhas) if (!lista.includes(r[campo])) tabela.linhas.delete(k);

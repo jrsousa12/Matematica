@@ -1,17 +1,13 @@
 // Quanto falta para cada conquista e qual está mais perto (seção Conquistas do Perfil). Funções puras.
 
-import { BADGES, GRUPOS_BADGES } from './gamification.js';
+import { BADGES, GRUPOS_BADGES, METAS } from './conquistas-lista.js';
 
-const numero = (id) => Number(id.split('_')[1]);
-
-// contagens: { streak, dominadas, sequencia }. null = conquista sem número para contar.
-export function progressoDaConquista(id, { streak = 0, dominadas = 0, sequencia = 0 } = {}) {
-  const conta = id.startsWith('streak_') ? [streak, 'dias'] : id.startsWith('dominadas_') ? [dominadas, 'habilidades']
-    : id === 'sequencia_10' ? [sequencia, 'acertos'] : null;
-  if (!conta) return null;
-  const meta = numero(id);
-  const tem = Math.min(conta[0], meta);
-  return { tem, meta, unidade: conta[1], percentual: Math.round((tem / meta) * 100) };
+// contagens: ver conquistas-contagem.js. null = conquista sem número para mostrar.
+export function progressoDaConquista(id, contagens = {}) {
+  const [campo, meta, unidade] = METAS[id] ?? [];
+  if (!(meta > 1)) return null;
+  const tem = Math.min(contagens[campo] || 0, meta);
+  return { tem, meta, unidade, percentual: Math.round((tem / meta) * 100) };
 }
 
 // badges: lista do resumo do Perfil ({ id, conquistada, conquistada_em }) -> { grupos, ganhas, total, perto }.

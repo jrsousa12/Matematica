@@ -8,6 +8,7 @@
 
 import { novaRodada, itemAtual, responder, avancar, pontosDaRodada } from '../motor/jogo-rodada.js';
 import { gravarPartida } from '../db/jogos-repo.js';
+import { avisarConquistas } from './conquista-aviso.js';
 import { ICONES } from './icones.js';
 import { tocarSe } from './som.js';
 import { confete } from './festa.js';
@@ -91,6 +92,7 @@ export function jogarRodada(container, { jogo, titulo, sortear, desenharItem }) 
     tocarSe(SESSAO_JOGO, fim.recorde ? 'nivel' : 'moedas');
     if (fim.recorde) confete();
     ligarSaida(container);
+    avisarConquistas('usados', jogo);
     container.querySelector('#jogo-de-novo').addEventListener('click', () => jogarRodada(container, { jogo, titulo, sortear, desenharItem }));
   };
 

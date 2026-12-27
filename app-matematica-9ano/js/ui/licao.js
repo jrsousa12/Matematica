@@ -7,6 +7,7 @@ import { db } from '../db/schema.js';
 import { registrarEvento } from '../db/progress-repo.js';
 import { contarMissao } from '../db/missoes-repo.js';
 import { mostrarBausPendentes } from './bau.js';
+import { avisarConquistas } from './conquista-aviso.js';
 import { listarQuestoesHab, listarHabilidades } from '../db/hab-repo.js';
 import { avaliarResposta, respostaCerta } from '../motor/avaliar.js';
 import { montarTelas } from '../motor/licao.js';
@@ -96,7 +97,7 @@ export async function render(container, params) {
     const area = container.querySelector('.tela-licao');
     if (t.tipo === 'exemplo') ligarExemplo(area);
     if (t.tipo !== 'guiado') sublinharTermos(area); // F4.2: termos do glossário tocáveis
-    if (t.tipo === 'fim') ligarLeiaMais(container, licao); // F4.6
+    if (t.tipo === 'fim') { ligarLeiaMais(container, licao); avisarConquistas('licoes', licao.id); } // F4.6; lida até o fim
     // no guiado o amarelo é o Conferir; o Continuar só fica amarelo depois da correção (um amarelo por tela)
     if (t.tipo === 'guiado') ligarGuiado(area, t.questao, () => container.querySelector('#avancar')?.classList.remove('botao--secundario'), () => mostrar());
     container.querySelector('#voltar').addEventListener('click', () => { n -= 1; mostrar(); window.scrollTo(0, 0); });

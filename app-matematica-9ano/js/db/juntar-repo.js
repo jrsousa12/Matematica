@@ -49,8 +49,8 @@ async function gravarArquivo(a, preferencias) {
   await db.revisao_hab.bulkPut(b.revisao);
   await db.badges.bulkPut(b.badges);
   const codigos = new Map([...b.config.codigos_liberacao, ...(await repo.obterConfig('codigos_liberacao'))].map((c) => [c.codigo, c]));
-  const { loja, desafios, selos, cartas_bau, acessorios, acabamentos } = b.config;
-  const config = { loja, selos, cartas_bau, acessorios, acabamentos, desafios: desafios ?? {}, preferencias, trofeus_bimestre: a.trofeus, codigos_liberacao: [...codigos.values()] };
+  const { loja, desafios, selos, cartas_bau, acessorios, acabamentos, feitos } = b.config;
+  const config = { loja, selos, cartas_bau, acessorios, acabamentos, feitos, desafios: desafios ?? {}, preferencias, trofeus_bimestre: a.trofeus, codigos_liberacao: [...codigos.values()] };
   for (const [chave, valor] of Object.entries(config)) await repo.definirConfig(chave, valor);
 }
 

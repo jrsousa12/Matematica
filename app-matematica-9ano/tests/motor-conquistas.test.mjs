@@ -1,4 +1,4 @@
-// Conquistas: quanto falta para cada uma, qual está mais perto e os 15 desenhos.
+// Conquistas: quanto falta para cada uma, qual está mais perto e os 36 desenhos.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { progressoDaConquista, resumoConquistas } from '../js/motor/conquistas.js';
@@ -13,6 +13,8 @@ test('progresso: dias, habilidades e acertos têm número; as outras não', () =
   assert.deepEqual(progressoDaConquista('dominadas_3', c), { tem: 2, meta: 3, unidade: 'habilidades', percentual: 67 });
   assert.deepEqual(progressoDaConquista('sequencia_10', c), { tem: 6, meta: 10, unidade: 'acertos', percentual: 60 });
   assert.equal(progressoDaConquista('caderno_limpo', c), null);
+  assert.equal(progressoDaConquista('simulado_1', { simulados: 0 }), null, 'meta 1 não mostra barra');
+  assert.deepEqual(progressoDaConquista('questoes_1000', { questoes: 250 }), { tem: 250, meta: 1000, unidade: 'questões', percentual: 25 });
   assert.equal(progressoDaConquista('streak_3', c).percentual, 100, 'nunca passa da meta');
   assert.equal(progressoDaConquista('streak_3').tem, 0, 'sem contagens é zero');
 });
@@ -20,7 +22,7 @@ test('progresso: dias, habilidades e acertos têm número; as outras não', () =
 test('resumo: grupos completos, contagem e a mais perto', () => {
   const r = resumoConquistas(ganhas('streak_3', 'streak_7', 'primeiro_passo'), { streak: 9, dominadas: 2, sequencia: 6 });
   assert.equal(r.grupos.flatMap((g) => g.itens).length, BADGES.length);
-  assert.deepEqual([r.ganhas, r.total, r.grupos[0].ganhas], [3, 15, 2]);
+  assert.deepEqual([r.ganhas, r.total, r.grupos[0].ganhas], [3, 36, 2]);
   assert.equal(r.perto.id, 'dominadas_3', '2 de 3 está mais perto que 9 de 14');
   assert.equal(r.grupos[0].itens[0].progresso, null, 'ganha não mostra barra');
   assert.equal(r.grupos[0].itens[0].data, '2027-02-26');
@@ -29,7 +31,7 @@ test('resumo: grupos completos, contagem e a mais perto', () => {
 test('resumo: aluno novo começa pela sequência de 3; quem tem todas não tem "mais perto"', () => {
   assert.equal(resumoConquistas([], {}).perto.id, 'streak_3');
   const todas = resumoConquistas(ganhas(...BADGES.map((b) => b.id)), { streak: 61 });
-  assert.deepEqual([todas.ganhas, todas.perto], [15, null]);
+  assert.deepEqual([todas.ganhas, todas.perto], [36, null]);
 });
 
 test('toda conquista está num grupo, diz como ganhar e tem um desenho só seu', () => {
@@ -42,6 +44,6 @@ test('toda conquista está num grupo, diz como ganhar e tem um desenho só seu',
     assert.match(desenhoConquista(b.id, false), /conquista__medalha--falta/);
     desenhos.add(svg.replace(/cq[me]\d+/g, ''));
   }
-  assert.equal(desenhos.size, 15);
+  assert.equal(desenhos.size, 36);
   assert.equal(temDesenho('nao_existe'), false);
 });

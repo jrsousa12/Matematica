@@ -16,7 +16,7 @@ import { TROFEUS_BIMESTRE } from '../motor/chefao.js';
 import { hoje, isoLocal } from '../util/datas.js';
 
 const MARCA = 'tudo_liberado';
-const VERSAO_LIBERACAO = 1; // subir quando houver recompensa nova: o app de teste preenche de novo
+const VERSAO_LIBERACAO = 2; // subir quando houver recompensa nova: o app de teste preenche de novo
 export const XP_TESTE = 20000;
 export const MOEDAS_TESTE = 9999;
 

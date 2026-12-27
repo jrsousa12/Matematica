@@ -13,6 +13,7 @@ import { gravarAparencia, lerAparencia } from '../db/aparencia.js';
 import { desenhoCarta } from './cartas-svg.js';
 import { abrirProximoBau, bausPendentes } from '../db/bau-repo.js';
 import { carregarCartas } from '../util/extras.js';
+import { avisarConquistas } from './conquista-aviso.js';
 
 // Desenho do baú (cores em tokens.css, --bau-*). A tampa gira no CSS quando a tela ganha a classe "bau--aberto".
 export const svgBau = (classe) => `<svg class="bau-svg ${classe}" viewBox="0 0 120 108" aria-hidden="true">
@@ -111,6 +112,7 @@ export async function mostrarBausPendentes() {
       abertos += 1;
       await telaBau(p);
     }
+    await avisarConquistas(); // a carta do baú pode completar a coleção
   } catch (e) {
     // O baú é um extra: se o banco falhar, o app segue sem ele.
   } finally {
