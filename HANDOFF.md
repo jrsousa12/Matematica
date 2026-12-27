@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (25/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.56.1 (painel 1.20.4); `main` em 2.26.7 (painel 1.18.3, só correções de segurança sobre a 2.26.5).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) a 2.34.0 (troféu em 3D, 25/12) a 2.35.0 (estrelas do Mapa, 25/12) a 2.36.0 (confete novo, 25/12) e as seguintes até a 2.40.0 (Resultado com rolagem, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `2039eaf`. |
+| App do aluno | **`main` e `teste` iguais desde 27/12/2026: app 2.56.1 e painel 1.20.4**, passados ao principal por ordem do professor (antes: app 2.26.7, painel 1.18.3). No principal só aparece o visual Constelação. Para voltar o `main`: anterior em `a52dbe6`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
@@ -31,7 +31,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Sem aluno real até fevereiro ou março de 2027 (professor, 26/12/2026):** ninguém está jogando; pode-se mudar regras, telas e dados do app à vontade, sem cuidar de progresso antigo. Quando a turma começar, volta a valer o cuidado com os dados.
 
-**Checklist de usabilidade no celular: concluído pelo professor em 27/12/2026**, 27 de 27 "ok", nenhum bug e nenhuma anotação. **A passagem do `teste` ao `main` fica para janeiro de 2027 (decisão do professor, 27/12/2026): não propor antes; esperar a ordem dele** (antes: `antes-do-main.mjs` dizendo PODE, `security-review` e `code-review`).
+**Checklist de usabilidade no celular: concluído pelo professor em 27/12/2026**, 27 de 27 "ok", nenhum bug e nenhuma anotação. **A passagem ao `main`, antes marcada para janeiro de 2027, foi feita em 27/12/2026 (app 2.56.1), por ordem do professor:** `antes-do-main` disse PODE (74 testes de tela, 100% de cobertura), com `code-review` (15 pontos corrigidos) e `security-review` (nenhum).
 
 **AJUSTES DE USABILIDADE (pedido do professor, 27/12/2026).** Itens 1 a 10 feitos; falta o 11. Prévia aprovada: https://claude.ai/artifact/3uZyxYH6gRhf9U3qmQitd1 (cópia em `materiais/pranchas-usabilidade/`).
 
