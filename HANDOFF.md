@@ -31,7 +31,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Sem aluno real até fevereiro ou março de 2027 (professor, 26/12/2026):** ninguém está jogando; pode-se mudar regras, telas e dados do app à vontade, sem cuidar de progresso antigo. Quando a turma começar, volta a valer o cuidado com os dados.
 
-**Checklist de usabilidade no celular: concluído pelo professor em 27/12/2026**, 27 de 27 "ok", nenhum bug e nenhuma anotação. A passagem do `teste` ao `main` ainda depende da ordem dele (antes: `antes-do-main.mjs` dizendo PODE, `security-review` e `code-review`).
+**Checklist de usabilidade no celular: concluído pelo professor em 27/12/2026**, 27 de 27 "ok", nenhum bug e nenhuma anotação. **A passagem do `teste` ao `main` fica para janeiro de 2027 (decisão do professor, 27/12/2026): não propor antes; esperar a ordem dele** (antes: `antes-do-main.mjs` dizendo PODE, `security-review` e `code-review`).
 
 **Feito (app 2.51.0, painel 1.20.1, 27/12/2026, no `teste`): 36 conquistas** (as 15 novas e as 6 opcionais aprovadas pelo professor). Textos, grupos e metas em `js/motor/conquistas-lista.js` (o painel leva cópia); contagens em `conquistas-contagem.js`, tiradas do histórico; o que ele não guarda (lições lidas até o fim, jogos e laboratórios usados, dias com todas as missões) fica na config `feitos`, que vai na exportação e se junta entre celulares. Fora da sessão, a janela "Nova conquista!" aparece na hora (`js/ui/conquista-aviso.js`). No tester, o "tudo liberado" preenche de novo uma vez.
 
