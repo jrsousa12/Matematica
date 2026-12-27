@@ -1,6 +1,7 @@
 // Contagens das conquistas (27/12/2026): quase tudo sai do histórico (respostas, sessões, domínio, selos). O que o histórico
 // não guarda fica em "feitos": lições lidas até o fim, jogos e laboratórios usados,
-// dias com todas as missões e questões que saíram do caderno de erros. Funções puras.
+// dias com todas as missões, questões que saíram do caderno de erros e desafios de laboratório (labs: só para as moedas
+// não saírem duas vezes, nem ao trocar de celular). Funções puras.
 
 import { METAS } from './conquistas-lista.js';
 import { areaDaHabilidade, normalizarSelos } from './selos.js';
@@ -10,9 +11,9 @@ import { diferencaDias, somarDias } from '../util/datas.js';
 export const PARADO = 7; // dias inteiros sem estudar para valer "Volta por cima"
 const SIMULADOS = ['mini_simulado', 'simulado_codigo'];
 const SEM_CADERNO = ['diagnostica', 'chefao']; // erro aqui não conta como "já tinha errado"
-const CAMPOS_FEITOS = ['licoes', 'usados', 'dias', 'caderno'];
+const CAMPOS_FEITOS = ['licoes', 'usados', 'dias', 'caderno', 'labs'];
 
-// Aceita o que vier do banco ou de um arquivo: { licoes: [ids], usados: [ids], dias: ['2027-03-01'], caderno: [ids] }.
+// Aceita o que vier do banco ou de um arquivo: { licoes: [ids], usados: [ids], dias: ['2027-03-01'], caderno: [ids], labs: ['pizza-1'] }.
 export const normalizarFeitos = (f) => Object.fromEntries(CAMPOS_FEITOS.map((c) =>
   [c, [...new Set((Array.isArray(f?.[c]) ? f[c] : []).filter((x) => typeof x === 'string'))]]));
 

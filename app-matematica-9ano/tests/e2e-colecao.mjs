@@ -86,7 +86,7 @@ ok(/Aprendi a regra de três\./.test(await texto('.pilha')), 'extras: o diário 
 const diario = (await P.ler('config', 'diario_aluno'))?.value;
 ok(diario?.length === 1 && (await P.ler('config', 'atividades_casa'))?.value?.a1, 'extras: diário e atividade ficam guardados no banco');
 
-// Laboratórios: os 12 abrem pela tela de Jogos e cada um responde ao toque.
+// Laboratórios: abrem pela tela de Jogos e cada um responde ao toque (os reformados estão no e2e-labs.mjs).
 const palco = () => texto('#lab-palco');
 const deslizar = (sel, v) => page.$eval(sel, (el, x) => { el.value = x; el.dispatchEvent(new Event('input')); }, String(v));
 await P.abrir('#/jogos/labs');
@@ -100,10 +100,7 @@ await page.click('[data-tp="jur"]');
 ok(/R\$ 242,00/.test(await palco()), 'lab porcentagem: juros de 2 meses a 10% dão R$ 242,00');
 let explorador = 0; // no 6º jogo ou laboratório usado abre a janela da conquista: fecha e segue
 await page.addLocatorHandler(page.locator('.modal [data-nova=explorador]'), async () => { explorador += 1; await page.click('.modal [data-f]'); });
-const lab = async (id) => { await page.click(`[data-lab="${id}"]`); await page.waitForTimeout(100); };
-await lab('pizza');
-await deslizar('#l-d', 3); await deslizar('#l-n', 3);
-ok(/3\/3 = 100%/.test(await palco()) && await page.locator('#lab-palco svg').count() === 1, 'lab pizza: muda partes e total e desenha a pizza');
+const lab = async (id) => { await page.click(`[data-lab="${id}"]`); await page.waitForSelector(`.lab-card--ativo[data-lab="${id}"]`); await page.waitForTimeout(100); };
 await lab('mercadinho');
 await page.click('[data-i="3"]');
 ok(/Gasto: R\$ 40,00 \(passou!\)/.test(await palco()), 'lab mercadinho: passar do orçamento avisa');

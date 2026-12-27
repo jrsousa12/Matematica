@@ -75,15 +75,15 @@ test('áreas: dominadas pela medalha de prata ou ouro, selos pelas rodadas perfe
 });
 
 test('feitos: dado estragado vira vazio; juntar não repete', () => {
-  assert.deepEqual(normalizarFeitos({ licoes: 'x', usados: [1, 'a', 'a'] }), { licoes: [], usados: ['a'], dias: [], caderno: [] });
-  assert.deepEqual(juntarFeitos({ licoes: ['l1'] }, { licoes: ['l1', 'l2'], dias: ['2027-03-01'] }), { licoes: ['l1', 'l2'], usados: [], dias: ['2027-03-01'], caderno: [] });
+  assert.deepEqual(normalizarFeitos({ licoes: 'x', usados: [1, 'a', 'a'] }), { licoes: [], usados: ['a'], dias: [], caderno: [], labs: [] });
+  assert.deepEqual(juntarFeitos({ licoes: ['l1'] }, { licoes: ['l1', 'l2'], dias: ['2027-03-01'] }), { licoes: ['l1', 'l2'], usados: [], dias: ['2027-03-01'], caderno: [], labs: [] });
 });
 
 test('exportar e restaurar leva os feitos; vazio não entra no arquivo', () => {
   const base = { quando: '2027-03-01T10:00:00-03:00', perfil: { nome: 'Ana', ra: '1', turma_codigo: '9A-2027' }, progresso: {} };
   assert.equal('feitos' in montarSnapshot2({ ...base, feitos: normalizarFeitos(null) }), false);
   const arquivo = montarSnapshot2({ ...base, feitos: { licoes: ['l1'], usados: [], dias: [] } });
-  assert.deepEqual(paraBanco(arquivo).config.feitos, { licoes: ['l1'], usados: [], dias: [], caderno: [] });
+  assert.deepEqual(paraBanco(arquivo).config.feitos, { licoes: ['l1'], usados: [], dias: [], caderno: [], labs: [] });
 });
 
 test('banco: metas batem com o conteúdo publicado', async () => {

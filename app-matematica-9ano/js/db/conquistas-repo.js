@@ -12,7 +12,7 @@ import { registrosBadges } from '../motor/gamification.js';
 const CHAVE = 'feitos';
 export const obterFeitos = async () => normalizarFeitos(await repo.obterConfig(CHAVE));
 
-// campo: 'licoes' | 'usados' | 'dias' | 'caderno'. Repetido não conta de novo. Devolve true se era novo.
+// campo: 'licoes' | 'usados' | 'dias' | 'caderno' | 'labs'. Repetido não conta de novo. Devolve true se era novo.
 export async function anotarFeito(campo, id) {
   const f = await obterFeitos();
   if (f[campo].includes(id)) return false;

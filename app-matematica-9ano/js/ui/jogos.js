@@ -5,11 +5,13 @@
 
 import { LABS } from './labs-jogos.js';
 import { obterJogos } from '../db/jogos-repo.js';
+import { obterFeitos } from '../db/conquistas-repo.js';
 import { partidasPagasRestantes, PARTIDAS_PAGAS_POR_DIA, MOEDAS_POR_PARTIDA } from '../motor/jogo-rodada.js';
 import { hoje } from '../util/datas.js';
 import { ICONES } from './icones.js';
 import { esc } from './comum.js';
 import { miniatura } from './miniaturas.js';
+import { cartaoLab } from './labs/cartao.js';
 
 // Ordem combinada com o professor (16/12/2026). `carregar` entra quando o jogo ficar pronto.
 export const JOGOS = [
@@ -37,7 +39,7 @@ export async function render(container, params) {
     modulo.abrir(container, jogo);
     return;
   }
-  const cfg = await obterJogos();
+  const [cfg, feitos] = await Promise.all([obterJogos(), obterFeitos()]);
   const restam = partidasPagasRestantes(cfg, hoje());
   const aviso = restam
     ? `${MOEDAS_POR_PARTIDA} moedas por partida, até ${PARTIDAS_PAGAS_POR_DIA} por dia. Hoje ainda ${restam === 1 ? 'vale 1 partida' : `valem ${restam} partidas`}.`
@@ -45,8 +47,7 @@ export async function render(container, params) {
   const paineis = {
     jogos: () => `<p class="pequeno suave jogo-aviso" data-aviso-moedas>${ICONES.moeda} ${aviso}</p>
       <div class="labs-grade">${JOGOS.map((j) => cartaoJogo(j, cfg.recordes[j.id])).join('')}</div>`,
-    labs: () => `<div class="labs-grade">${LABS.map((l) => `<a class="lab-card" href="#/labs/${l.id}" data-lab="${l.id}">${miniatura(l.id)}
-      <span class="lab-card__texto"><strong>${esc(l.titulo)}</strong><span class="ver" aria-hidden="true">Abrir</span></span></a>`).join('')}</div>`
+    labs: () => `<div class="labs-grade">${LABS.map((l) => cartaoLab(l, feitos)).join('')}</div>`
   };
   const abas = [['jogos', `Jogos (${JOGOS.length})`], ['labs', `Laboratórios (${LABS.length})`]];
   container.innerHTML = `<div class="pilha">

@@ -83,7 +83,7 @@ test('medalhas, selos, cartas, loja, códigos, troféus e desafios: ficam os dos
   assert.deepEqual(r.badges.map((x) => [x.id, x.conquistada_em]).sort(), [['x', '2027-03-02'], ['y', '2027-03-01'], ['z', '2027-03-02']]);
   assert.deepEqual(r.selos.N, { perfeitas: 5, datas: ['2027-03-02', HOJE] }, 'a soma alcançou a Prata');
   assert.deepEqual([r.bau, r.acabamentos, r.liberacao.codigos, r.trofeus], [{ cartas: ['c1', 'c2'], acessorios: ['bone'] }, { c1: 'vitral', c2: 'vibrante' }, ['L1', 'L2'], { 1: '2027-03-08', 2: '2027-03-10' }]);
-  assert.deepEqual(r.feitos, { licoes: ['l1', 'l2'], usados: ['lab-sorte'], dias: ['2027-03-02'], caderno: ['q1', 'q2'] });
+  assert.deepEqual(r.feitos, { licoes: ['l1', 'l2'], usados: ['lab-sorte'], dias: ['2027-03-02'], caderno: ['q1', 'q2'], labs: [] });
   assert.deepEqual([r.loja.dicas, r.loja.protecoes, r.loja.dicas_gratis, r.loja.temas, r.loja.tema, r.loja.compras.length], [3, 1, 1, ['aurora', 'nebulosa'], 'nebulosa', 2]);
   assert.deepEqual(r.desafios.find((d) => d.codigo === 'D-1').tentativas.map((x) => x.acertos), [9, 6, 7], '3 melhores, por dia');
   assert.equal(juntar(arquivo({ loja: { gratis_em: '2027-03-01', dicas_gratis: 1 } }), arquivo({ loja: { gratis_em: HOJE, dicas_gratis: 3 } }), J, OPC).arquivo.loja.dicas_gratis, 3);

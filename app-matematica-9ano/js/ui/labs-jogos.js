@@ -1,9 +1,11 @@
-// Lógica interativa dos 12 laboratórios da Etapa 9 (F9.1 a F9.12).
+// Lista dos 12 laboratórios (F9.1 a F9.12) e a lógica dos que ainda não foram reformados. Os reformados têm `carregar` e ficam em
+// js/ui/labs/. Quem tem controle deslizante ou campo troca só o resultado: redesenhar tudo solta o dedo e tira o campo do lugar.
 
-import { svgPizza, svgPlano, svgFuncao, svgBarras, svgQuemE } from './labs-svg.js';
+import { svgPlano, svgFuncao, svgBarras, svgQuemE } from './labs-svg.js';
 
 export const LABS = [
-  { id: 'pizza', cod: 'F9.1', titulo: 'Pizza das frações', sub: 'Frações e equivalência' },
+  { id: 'pizza', cod: 'F9.1', titulo: 'Pizza das frações', sub: 'Frações e equivalência',
+    habilidade: '9N1.8', licao: 'Frações equivalentes', carregar: () => import('./labs/pizza.js') },
   { id: 'porcentagem', cod: 'F9.2', titulo: 'Loja da porcentagem', sub: 'Descontos, acréscimos e juros' },
   { id: 'mercadinho', cod: 'F9.3', titulo: 'Mercadinho', sub: 'Orçamento e proporção' },
   { id: 'medidas', cod: 'F9.4', titulo: 'Lab de medidas', sub: 'Conversões e notação científica' },
@@ -17,21 +19,17 @@ export const LABS = [
   { id: 'barras', cod: 'F9.12', titulo: 'Barras e reta numérica', sub: 'Estatística e leitura' }
 ];
 
+// controles: [id, rótulo, mínimo, máximo, valor]; saida(valores) devolve o HTML do resultado
+function comControles(el, controles, saida) {
+  el.innerHTML = `<div class="pilha-sm centro"><div data-saida></div><div class="linha linha--centro">${controles.map(([id, rotulo, min, max, v]) =>
+    `<label class="pequeno">${rotulo} <input type="range" min="${min}" max="${max}" value="${v}" id="${id}"></label>`).join('')}</div></div>`;
+  const campos = controles.map(([id]) => el.querySelector(`#${id}`));
+  const mostrar = () => { el.querySelector('[data-saida]').innerHTML = saida(campos.map((c) => +c.value)); };
+  campos.forEach((c) => { c.oninput = mostrar; });
+  mostrar();
+}
+
 export function montarLab(id, el) {
-  if (id === 'pizza') {
-    let n = 2, d = 4;
-    const draw = () => {
-      el.innerHTML = `<div class="pilha-sm centro">${svgPizza(n, d)}
-        <p><strong>${n}/${d}</strong> = ${(n / d * 100).toFixed(0)}% (equivalente a ${n * 2}/${d * 2})</p>
-        <div class="linha linha--centro">
-          <label class="pequeno">Partes <input type="range" min="1" max="${d}" value="${n}" id="l-n"></label>
-          <label class="pequeno">Total <input type="range" min="2" max="8" value="${d}" id="l-d"></label>
-        </div></div>`;
-      el.querySelector('#l-n').oninput = (e) => { n = +e.target.value; draw(); };
-      el.querySelector('#l-d').oninput = (e) => { d = +e.target.value; if (n > d) n = d; draw(); };
-    };
-    return draw();
-  }
   if (id === 'porcentagem') {
     let val = 100, taxa = 20, tipo = 'desc';
     const draw = () => {
@@ -61,30 +59,21 @@ export function montarLab(id, el) {
     return draw();
   }
   if (id === 'medidas') {
-    let km = 150;
-    const draw = () => {
-      const m = km * 1000;
+    el.innerHTML = `<div class="pilha-sm"><label class="pequeno">Distância (km) <input id="mk" type="number" value="150" style="width:110px"></label>
+      <p class="pequeno" data-saida></p></div>`;
+    const campo = el.querySelector('#mk');
+    const mostrar = () => {
+      const m = (+campo.value || 0) * 1000;
       const exp = m ? Math.floor(Math.log10(Math.abs(m))) : 0;
       const mant = m ? (m / Math.pow(10, exp)).toFixed(2) : 0;
-      el.innerHTML = `<div class="pilha-sm"><label class="pequeno">Distância (km) <input id="mk" type="number" value="${km}" style="width:110px"></label>
-        <p class="pequeno">Em metros: <strong>${m.toLocaleString('pt-BR')} m</strong> · Notação científica: <strong>${mant} x 10^${exp} m</strong></p></div>`;
-      el.querySelector('#mk').oninput = (e) => { km = +e.target.value || 0; draw(); };
+      el.querySelector('[data-saida]').innerHTML = `Em metros: <strong>${m.toLocaleString('pt-BR')} m</strong> · Notação científica: <strong>${mant} x 10^${exp} m</strong>`;
     };
-    return draw();
+    campo.oninput = mostrar;
+    return mostrar();
   }
   if (id === 'cartesiano') {
-    let x = 2, y = 1;
-    const draw = () => {
-      el.innerHTML = `<div class="pilha-sm centro">${svgPlano(x, y)}
-        <p>Ponto <strong>(${x}, ${y})</strong></p>
-        <div class="linha linha--centro">
-          <label class="pequeno">x <input type="range" min="-4" max="4" value="${x}" id="px"></label>
-          <label class="pequeno">y <input type="range" min="-4" max="4" value="${y}" id="py"></label>
-        </div></div>`;
-      el.querySelector('#px').oninput = (e) => { x = +e.target.value; draw(); };
-      el.querySelector('#py').oninput = (e) => { y = +e.target.value; draw(); };
-    };
-    return draw();
+    return comControles(el, [['px', 'x', -4, 4, 2], ['py', 'y', -4, 4, 1]], ([x, y]) => `${svgPlano(x, y)}
+      <p>Ponto <strong>(${x}, ${y})</strong></p>`);
   }
   if (id === 'equacao') {
     let passo = 0;
@@ -121,20 +110,8 @@ export function montarLab(id, el) {
     return draw();
   }
   if (id === 'funcao') {
-    let a = 1, b = 0, c = 0;
-    const draw = () => {
-      el.innerHTML = `<div class="pilha-sm centro">${svgFuncao(a, b, c)}
-        <p class="pequeno"><strong>f(x) = ${c ? `${c}x² + ` : ''}${a}x + ${b}</strong></p>
-        <div class="linha linha--centro">
-          <label class="pequeno">a <input type="range" min="-3" max="3" value="${a}" id="fa"></label>
-          <label class="pequeno">b <input type="range" min="-3" max="3" value="${b}" id="fb"></label>
-          <label class="pequeno">c (x²) <input type="range" min="-1" max="1" value="${c}" id="fc"></label>
-        </div></div>`;
-      el.querySelector('#fa').oninput = (e) => { a = +e.target.value; draw(); };
-      el.querySelector('#fb').oninput = (e) => { b = +e.target.value; draw(); };
-      el.querySelector('#fc').oninput = (e) => { c = +e.target.value; draw(); };
-    };
-    return draw();
+    return comControles(el, [['fa', 'a', -3, 3, 1], ['fb', 'b', -3, 3, 0], ['fc', 'c (x²)', -1, 1, 0]], ([a, b, c]) => `${svgFuncao(a, b, c)}
+      <p class="pequeno"><strong>f(x) = ${c ? `${c}x² + ` : ''}${a}x + ${b}</strong></p>`);
   }
   if (id === 'queme') {
     let resp = '';

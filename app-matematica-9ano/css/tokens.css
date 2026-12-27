@@ -110,6 +110,10 @@
   --mini-fundo: #e3f6fd; --mini-grade: #bfe6f5; --mini-traco: #0a0e33;
   --mini-noite-1: #1b1f6b; --mini-noite-2: #3a1d86;
 
+  /* Laboratórios reformados (js/ui/labs/) */
+  --lab-agora: #ffc21a; --lab-prato: #eef1fa; --lab-linha: #8791b8;
+  --lab-massa: #e0a052; --lab-borda: #a8641f; --lab-queijo: #ffd667; --lab-tomate: #d8452e;
+
   /* Imagem da ficha-resumo (js/ui/ficha-imagem.js): sempre papel claro, também no tema escuro */
   --ficha-papel: #ffffff; --ficha-tinta: #1a1f36; --ficha-tinta-suave: #5a6390; --ficha-caixa: #eef4fb;
   --ficha-coral: #b4382b; --ficha-coral-suave: #fdecea; --ficha-faixa: #2552e0;

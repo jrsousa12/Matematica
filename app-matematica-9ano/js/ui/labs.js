@@ -1,39 +1,27 @@
-// Tela dos Laboratórios Interativos (Etapa 9: F9.1 a F9.12).
+// Tela dos Laboratórios Interativos (Etapa 9). #/labs lista os 12; #/labs/<id> abre um. Os reformados (com `carregar`) têm
+// tela própria na moldura (labs/moldura.js); os outros seguem com o cartão em cima e a lista embaixo até chegar a vez deles
+// (materiais/plano-laboratorios-e-jogos.md).
 
 import { LABS, montarLab } from './labs-jogos.js';
+import { obterFeitos } from '../db/conquistas-repo.js';
 import { esc } from './comum.js';
-import { miniatura } from './miniaturas.js';
 import { avisarConquistas } from './conquista-aviso.js';
+import { cartaoLab } from './labs/cartao.js';
+import { abrirLab } from './labs/moldura.js';
 
-export async function render(container, params) {
-  let ativo = params[0] && LABS.some((l) => l.id === params[0]) ? params[0] : LABS[0].id;
-
-  const desenhar = () => {
-    const atual = LABS.find((l) => l.id === ativo);
-    container.innerHTML = `
-      <div class="pilha">
-        <h1 class="sr">Laboratórios interativos</h1>
-        <section class="card pilha-sm">
-          <span class="rotulo">${esc(atual.sub)}</span>
-          <h2>${esc(atual.titulo)}</h2>
-          <div id="lab-palco"></div>
-        </section>
-        <div class="labs-grade">
-          ${LABS.map((l) => `<button type="button" class="lab-card ${l.id === ativo ? 'lab-card--ativo' : ''}" data-lab="${l.id}">${miniatura(l.id)}
-            <span class="lab-card__texto"><strong>${esc(l.titulo)}</strong>
-            <span class="pequeno suave">${esc(l.sub)}</span>
-            ${l.id === ativo ? '<span class="ver ver--aberto">Aberto</span>' : '<span class="ver" aria-hidden="true">Abrir</span>'}</span>
-          </button>`).join('')}
-        </div>
-      </div>`;
-    const palco = container.querySelector('#lab-palco');
-    montarLab(ativo, palco);
-    const usar = () => avisarConquistas('usados', `lab-${atual.id}`); // só abrir não conta: precisa mexer
-    ['click', 'change'].forEach((ev) => palco.addEventListener(ev, usar, { once: true }));
-    container.querySelectorAll('[data-lab]').forEach((b) => {
-      // O laboratório aberto fica no alto da tela: sem subir, o toque num cartão de baixo parece não fazer nada
-      b.addEventListener('click', () => { ativo = b.dataset.lab; desenhar(); window.scrollTo(0, 0); });
-    });
-  };
-  desenhar();
+export async function render(container, params, ctx = {}) {
+  const i = LABS.findIndex((l) => l.id === params[0]);
+  const atual = LABS[i];
+  if (atual?.carregar) { await abrirLab(container, atual, LABS[(i + 1) % LABS.length], ctx); return; }
+  const feitos = await obterFeitos();
+  container.innerHTML = `<div class="pilha">
+    <h1 class="sr">Laboratórios interativos</h1>
+    ${atual ? `<section class="card pilha-sm"><span class="rotulo">${esc(atual.sub)}</span><h2>${esc(atual.titulo)}</h2><div id="lab-palco"></div></section>` : ''}
+    <div class="labs-grade">${LABS.map((l) => cartaoLab(l, feitos, { ativo: l === atual, sub: true })).join('')}</div>
+  </div>`;
+  if (!atual) return;
+  const palco = container.querySelector('#lab-palco');
+  montarLab(atual.id, palco);
+  const usar = () => avisarConquistas('usados', `lab-${atual.id}`); // só abrir não conta: precisa mexer
+  ['click', 'change'].forEach((ev) => palco.addEventListener(ev, usar, { once: true }));
 }

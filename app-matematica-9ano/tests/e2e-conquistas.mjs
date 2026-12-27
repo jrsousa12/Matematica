@@ -78,7 +78,10 @@ async function rodar(tema) {
   await page.waitForSelector('.navegacao-licao');
   while (await page.locator('.bau-tela').count()) { await page.keyboard.press('Escape'); await page.waitForTimeout(200); }
   ok((await feitos()).licoes.length === 4, `${tema}: lição só aberta não conta`);
-  while (await page.locator('#avancar').count()) await page.click('#avancar');
+  while (await page.locator('#avancar').count()) { // em máquina lenta o baú grande abre atrasado, por cima da lição
+    if (await page.locator('.bau-tela').count()) { await page.keyboard.press('Escape'); await page.waitForTimeout(200); continue; }
+    await page.click('#avancar', { timeout: 1500 }).catch(() => {});
+  }
   await janela.locator('[data-nova=licoes_5] svg').waitFor();
   ok((await feitos()).licoes.includes(licao), `${tema}: no fim da 5ª lição aparece o Leitor atento`);
   await foto('janela', '.modal');
