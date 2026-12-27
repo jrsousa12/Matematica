@@ -225,7 +225,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **26/12:** app 2.46.0 e painel 1.18.2 (`teste`): auditoria de segurança e testes. Correções no principal desde 26/12 (app 2.26.7, painel 1.18.3).
 
-**27/12:** app 2.54.0 (`teste`): voltar para onde estava e os 8 ajustes de usabilidade aprovados, com a missão extra de recomposição e as cartas mais lentas; laboratórios e jogos rápidos terão plano próprio (tabela no `HANDOFF.md`).
+**27/12:** app 2.54.0 (`teste`): voltar para onde estava e os 8 ajustes de usabilidade aprovados, com a missão extra de recomposição e as cartas mais lentas; laboratórios e jogos rápidos com plano escrito, a validar (`materiais/plano-laboratorios-e-jogos.md`).
 
 **26/12:** app 2.49.0 (`teste`): Brasão V4. App 2.50.0: Conquistas em grade (opção A aprovada). App 2.51.0 (27/12): 36 conquistas, com as 21 novas aprovadas. App 2.52.0: 3 regras ajustadas (Caderno limpo, Volta por cima e 40 habilidades). Checklist de usabilidade no celular concluído, sem bugs (27/12). Passagem ao `main`: janeiro de 2027. Falta o professor ver. Sem aluno real até fevereiro ou março.
 
