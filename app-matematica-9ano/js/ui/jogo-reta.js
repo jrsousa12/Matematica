@@ -1,11 +1,12 @@
 // Jogo "Ordenar na reta" (Etapa 8, F8.8): toque nos números, um a um, na ordem pedida (menor ao maior ou o contrário).
 // O número certo vai para a reta; o errado conta um erro. Usa a moldura comum (jogo-rodada.js).
 
-import { htmlJogoFechado } from './estados.js';
-import { jogarRodada } from './jogo-rodada.js';
+import { abrirPartida } from './jogo-abertura.js';
+import { cartaoErro } from './jogo-fim.js';
 import { carregarExtra } from '../util/extras.js';
-import { listarHabilidades, liberadasHoje } from '../db/hab-repo.js';
-import { montarPartida, conferirToque, aprovado, NUMEROS_POR_ITEM } from '../motor/jogo-reta.js';
+import { contarPorHabilidade } from '../motor/jogo-abertura.js';
+import { htmlJogoFechado } from './estados.js';
+import { montarPartida, conferirToque, aprovado, itemValido, NUMEROS_POR_ITEM, ITENS_POR_PARTIDA } from '../motor/jogo-reta.js';
 import { esc } from './comum.js';
 
 function desenharItem(palco, item, responder) {
@@ -33,7 +34,12 @@ function desenharItem(palco, item, responder) {
       if (colocados === NUMEROS_POR_ITEM) {
         const bom = aprovado(erros);
         const semErro = erros === 0 ? 'Sem nenhum erro!' : `${erros} ${erros === 1 ? 'erro' : 'erros'}.`;
-        responder(bom, `${semErro} ${bom ? '' : 'Passe tudo para decimal e compare de novo.'}`);
+        const erro = erros ? { treino: item, cartoes: [cartaoErro({
+          titulo: `Ordem ${item.ordem}`, disse: semErro.replace('.', ''),
+          extra: `<ol class="jogo-erro__ordem">${item.certa.map((id) => item.banco.find((n) => n.id === id))
+            .map((n) => `<li><b>${esc(n.texto)}</b><small>${n.v.toLocaleString('pt-BR', { maximumFractionDigits: 2 }).replace('-', '−')}</small></li>`).join('')}</ol>`
+        })] } : null;
+        responder(bom, `${semErro} ${bom ? '' : 'Passe tudo para decimal e compare de novo.'}`, erro);
       }
       return;
     }
@@ -44,11 +50,12 @@ function desenharItem(palco, item, responder) {
 }
 
 export async function abrir(container, jogo) {
-  const [dados, hab] = await Promise.all([carregarExtra('jogos-reta.json'), listarHabilidades().then(liberadasHoje)]);
-  const sortear = () => montarPartida(dados?.itens, hab.liberadas);
-  if (!dados || !sortear().length) {
-    container.innerHTML = htmlJogoFechado(jogo);
-    return;
-  }
-  jogarRodada(container, { jogo: jogo.id, titulo: jogo.titulo, sortear, desenharItem });
+  const dados = await carregarExtra('jogos-reta.json');
+  if (!dados) { container.innerHTML = htmlJogoFechado(jogo); return; }
+  await abrirPartida(container, {
+    jogo, porPartida: ITENS_POR_PARTIDA, rotulo: ['sequência', 'sequências'],
+    regra: `Toque nos números na ordem pedida. São ${ITENS_POR_PARTIDA} por partida.`,
+    contagem: contarPorHabilidade(dados.itens.filter(itemValido)),
+    montar: (liberadas) => montarPartida(dados.itens, liberadas), desenharItem
+  });
 }

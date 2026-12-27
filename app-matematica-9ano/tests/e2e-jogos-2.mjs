@@ -22,6 +22,7 @@ await page.evaluate(async () => {
 await page.evaluate(() => { location.hash = '#/jogos'; });
 await page.waitForSelector('#t-jogos');
 await page.click('a[data-jogo=decida]');
+await page.click('[data-comecar]');
 await page.waitForSelector('[data-decida-texto]');
 const perguntas = new Set();
 const oPares = { 'Racional ou irracional?': 'Racional', 'É função?': 'É função', 'Semelhantes ou não?': 'Semelhantes' };
@@ -57,6 +58,7 @@ await page.evaluate(async () => {
 await page.evaluate(() => { location.hash = '#/jogos'; });
 await page.waitForSelector('#t-jogos');
 await page.click('a[data-jogo=memoria]');
+await page.click('[data-comecar]');
 await page.waitForSelector('[data-carta]');
 for (let t = 0; t < 3; t++) {
   await page.waitForSelector('[data-carta]');
@@ -101,6 +103,7 @@ await page.evaluate(async () => {
 await page.evaluate(() => { location.hash = '#/jogos'; });
 await page.waitForSelector('#t-jogos');
 await page.click('a[data-jogo=mitos]');
+await page.click('[data-comecar]');
 for (let i = 0; i < 10; i++) {
   await page.waitForSelector('[data-decida-texto]');
   ok((await page.textContent('[data-decida-pergunta]')) === 'Mito ou verdade?', `afirmação ${i + 1}: pergunta Mito ou verdade?`);
@@ -132,6 +135,7 @@ await page.evaluate(() => { location.hash = '#/jogos'; });
 await page.waitForSelector('#t-jogos');
 const classif = await page.evaluate(async () => (await (await fetch('js/data/jogos-classifique.json')).json()).conjuntos);
 await page.click('a[data-jogo=classifique]');
+await page.click('[data-comecar]');
 for (let t = 0; t < 3; t++) {
   await page.waitForSelector('[data-ficha]');
   ok(await page.locator('[data-ficha]').count() === 6, `tabuleiro ${t + 1}: 6 itens`);
@@ -163,6 +167,7 @@ const pistas = await page.evaluate(async () => (await (await fetch('js/data/jogo
 await page.evaluate(() => { location.hash = '#/jogos'; });
 await page.waitForSelector('#t-jogos');
 await page.click('a[data-jogo=pistas]');
+await page.click('[data-comecar]');
 for (let t = 0; t < 8; t++) {
   await page.waitForSelector('[data-pista]');
   ok(await page.locator('[data-pista]').count() === 1, `item ${t + 1}: começa com 1 pista`);

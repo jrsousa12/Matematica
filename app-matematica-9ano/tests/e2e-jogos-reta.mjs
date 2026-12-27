@@ -26,6 +26,7 @@ await page.evaluate(async () => {
 await page.evaluate(() => { location.hash = '#/jogos'; });
 await page.waitForSelector('#t-jogos');
 await page.click('a[data-jogo=reta]');
+await page.click('[data-comecar]');
 for (let t = 0; t < 5; t++) {
   await page.waitForSelector('[data-numero]');
   ok(await page.locator('[data-numero]').count() === 5, `item ${t + 1}: 5 números no banco`);

@@ -1,12 +1,14 @@
 // Jogo da memória (Etapa 8, F8.1): vire duas cartas e ache os pares. Um tabuleiro por item da moldura
 // (jogo-rodada.js); o tabuleiro termina quando todos os pares forem achados.
 
-import { htmlJogoFechado } from './estados.js';
-import { jogarRodada } from './jogo-rodada.js';
+import { abrirPartida } from './jogo-abertura.js';
+import { cartaoErro } from './jogo-fim.js';
 import { carregarExtra } from '../util/extras.js';
-import { listarHabilidades, liberadasHoje } from '../db/hab-repo.js';
-import { montarPartida, formamPar, aprovado, PARES_POR_TABULEIRO } from '../motor/jogo-memoria.js';
+import { contarPorHabilidade } from '../motor/jogo-abertura.js';
+import { htmlJogoFechado } from './estados.js';
+import { montarPartida, formamPar, aprovado, conjuntosValidos, PARES_POR_TABULEIRO, TABULEIROS_POR_PARTIDA } from '../motor/jogo-memoria.js';
 import { esc } from './comum.js';
+import { embaralhar } from '../motor/missao.js';
 
 const PAUSA_ERRO_MS = 900;
 
@@ -38,7 +40,11 @@ function desenharItem(palco, item, responder) {
       abertas = []; achados += 1; atualizar();
       if (achados === PARES_POR_TABULEIRO) {
         const bom = aprovado(erros);
-        responder(bom, `${erros === 0 ? 'Sem nenhum erro!' : `${erros} ${erros === 1 ? 'erro' : 'erros'}.`} ${bom ? '' : 'Tente guardar a posição das cartas antes de virar a segunda.'}`);
+        const erro = bom ? null : { treino: { ...item, cartas: embaralhar(item.cartas, Math.random) }, cartoes: [cartaoErro({
+          titulo: item.titulo, disse: `${erros} erros`, extra: `<ul class="jogo-erro__pares">${item.cartas.filter((c) => c.lado === 'a')
+            .map((c) => `<li>${esc(c.texto)} = ${esc(item.cartas.find((d) => d.par === c.par && d.lado === 'b').texto)}</li>`).join('')}</ul>`
+        })] };
+        responder(bom, `${erros === 0 ? 'Sem nenhum erro!' : `${erros} ${erros === 1 ? 'erro' : 'erros'}.`} ${bom ? '' : 'Tente guardar a posição das cartas antes de virar a segunda.'}`, erro);
       }
       return;
     }
@@ -49,11 +55,12 @@ function desenharItem(palco, item, responder) {
 }
 
 export async function abrir(container, jogo) {
-  const [dados, hab] = await Promise.all([carregarExtra('jogos-memoria.json'), listarHabilidades().then(liberadasHoje)]);
-  const sortear = () => montarPartida(dados?.conjuntos, hab.liberadas);
-  if (!dados || !sortear().length) {
-    container.innerHTML = htmlJogoFechado(jogo);
-    return;
-  }
-  jogarRodada(container, { jogo: jogo.id, titulo: jogo.titulo, sortear, desenharItem });
+  const dados = await carregarExtra('jogos-memoria.json');
+  if (!dados) { container.innerHTML = htmlJogoFechado(jogo); return; }
+  await abrirPartida(container, {
+    jogo, porPartida: PARES_POR_TABULEIRO * TABULEIROS_POR_PARTIDA, rotulo: ['par', 'pares'], semErro: 'Nada para rever!',
+    regra: `Vire duas cartas e ache os pares. São ${TABULEIROS_POR_PARTIDA} tabuleiros por partida.`,
+    contagem: contarPorHabilidade(conjuntosValidos(dados.conjuntos), (c) => c.pares.length),
+    montar: (liberadas) => montarPartida(dados.conjuntos, liberadas), desenharItem
+  });
 }

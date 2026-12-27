@@ -26,6 +26,7 @@ await X.page.evaluate(async () => { // libera tudo para os jogos
 await X.page.evaluate(() => { location.hash = '#/jogos'; }); // sem recarregar: o calendário do arquivo voltaria
 await X.page.waitForSelector('#t-jogos');
 await X.page.click('a[data-jogo=pistas]');
+await X.page.click('[data-comecar]');
 await X.page.waitForSelector('[data-pista]');
 const rotulos = (await X.page.locator('[data-opcao]').allTextContents()).map((x) => x.trim()).sort().join('|');
 const item = pistas.find((i) => [...i.opcoes].sort().join('|') === rotulos);
