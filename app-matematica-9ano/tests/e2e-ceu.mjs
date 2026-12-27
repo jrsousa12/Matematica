@@ -108,6 +108,15 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
     await page.waitForSelector('.chip-bim[data-bim="1"][aria-pressed="true"]');
     ok(await page.locator('.constelacao--fechada').count() === 0 && await page.locator('[data-estrela]').count() === 11, 'mapa: voltar ao 1º bimestre');
   }
+  // Céu vivo: as estrelas cintilam e flutuam, cada uma no seu tempo; com "menos movimento" tudo para
+  const animacoes = () => page.evaluate(() => document.querySelector('.constelacao__svg').getAnimations({ subtree: true }).map((a) => a.animationName));
+  const nomes = await animacoes();
+  ok(['estrela-cintila', 'estrela-chama', 'estrela-voo', 'estrela-halo', 'estrela-lampejo'].every((n) => nomes.includes(n)), `mapa (${esquema}): estrelas cintilam, flutuam e soltam brilho`);
+  ok(await page.locator('.constelacao__svg .estrela__lampejo').count() === 3, 'mapa: brilho de 4 pontas só nas 3 dominadas');
+  ok(new Set(await page.locator('.estrela--viva').evaluateAll((g) => g.map((x) => x.style.getPropertyValue('--t')))).size > 5, 'mapa: cada estrela no seu tempo');
+  await page.emulateMedia({ reducedMotion: 'reduce', colorScheme: esquema });
+  ok((await animacoes()).length === 0, 'mapa: "reduzir movimento" para as estrelas');
+  await page.emulateMedia({ reducedMotion: 'no-preference', colorScheme: esquema });
   await page.locator(`[data-estrela="${habs[3]}"]`).click();
   ok(await page.locator('.ceu-cartao').count() === 1, `mapa (${esquema}): tocar na estrela abre o cartão`);
   await page.waitForTimeout(400);
@@ -136,11 +145,20 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
     await page.click('[data-comprar="nebulosa"]'); await page.click('[data-sim]'); await page.waitForTimeout(300);
     ok(await page.evaluate(() => document.documentElement.dataset.temaCeu) === 'nebulosa', 'loja: tema comprado vai para o céu');
     ok(await page.locator('[data-item="por-do-sol"] .selo-loja--fechado').count() === 1, 'loja: tema de nível alto fica fechado');
+    const antesDuplo = (await A.ler('progresso', 'aluno')).moedas;
+    await page.locator('[data-comprar="protecao"]').click();
+    await page.locator('[data-sim]').evaluate((b) => { b.click(); b.click(); }); await page.waitForTimeout(400);
+    const lojaDuplo = (await A.ler('config', 'loja')).value;
+    ok(lojaDuplo.protecoes === 1 && antesDuplo - (await A.ler('progresso', 'aluno')).moedas === lojaDuplo.compras.at(-1).preco, 'loja: dois toques rápidos em Comprar compram uma vez só');
     ok(await page.locator('.item-avatar').count() === 8, 'loja: 8 símbolos do perfil');
     await page.click('[data-avatar="lua"]'); await page.waitForTimeout(300);
     ok((await A.ler('config', 'loja')).value.avatar === 'lua', 'loja: símbolo de graça é escolhido sem pagar');
     await page.click('[data-comprar="cometa"]'); await page.click('[data-sim]'); await page.waitForTimeout(300);
     ok((await A.ler('config', 'loja')).value.avatar === 'cometa', 'loja: símbolo comprado vira o do perfil');
+    await page.evaluate(() => { window.vazias = 0; new MutationObserver(() => { const c = document.getElementById('conteudo');
+      if (c.querySelector('.inicio-trilha') && !c.querySelector('.trilha-topo')) window.vazias++; }).observe(document.body, { childList: true, subtree: true }); });
+    await page.click('.barra-inferior a[data-aba="home"]'); await page.waitForSelector('.trilha-topo');
+    ok(await page.evaluate(() => window.vazias) === 0, 'Início: nunca aparece vazia, só com o céu, enquanto carrega');
     await A.abrir('#/perfil');
     ok(await page.locator('.avatar-perfil .avatar[aria-label="Símbolo: Cometa"]').count() === 1, 'perfil: mostra o símbolo escolhido');
     await A.abrir('#/loja');
@@ -163,19 +181,19 @@ for (const esquema of FOTOS ? ['light', 'dark'] : ['light']) {
   await A.abrir('#/perfil');
   if (esquema === 'light') {
     ok(await page.locator('.brasao').count() === 1, 'perfil: brasão do nível');
+    await page.locator('.nivel-perfil__montar summary').click();
+    ok(await page.locator('[data-peca="forma"]').count() === 5 && await page.locator('[data-peca="forma"][data-id="ogiva"]').isDisabled(), 'perfil: peça de nível alto fechada');
+    await page.locator('[data-aba-brasao="cor"]').click();
+    await page.locator('[data-peca="cor"][data-id="mata"]').click();
+    ok((await page.locator('.brasao').innerHTML()).includes('#2fbf71'), 'perfil: a cor escolhida pinta o brasão');
+    await A.abrir('#/inicio'); await A.abrir('#/perfil');
+    ok(await page.locator('[data-peca="cor"][data-id="mata"]').getAttribute('aria-pressed') === 'true', 'perfil: a escolha do brasão fica guardada');
     ok(await page.locator('.ceu-mini [data-estrela]').count() === (await A.ler('habilidades')).length, 'perfil: "Seu céu" com todas as estrelas');
     await page.evaluate(() => localStorage.removeItem('mat9_perfil_secoes'));
     await A.abrir('#/inicio'); await A.abrir('#/perfil');
     ok(await page.locator('#sec-conquistas[open]').count() === 1, 'perfil: na primeira visita, conquistas e troféus abertos');
     await A.abrir('#/inicio'); await A.abrir('#/perfil');
     ok(await page.locator('#sec-conquistas[open]').count() === 0 && await page.locator('#sec-trofeus[open]').count() === 0, 'perfil: depois da primeira visita, as seções vêm fechadas');
-    await page.locator('#sec-conquistas > summary').click();
-    ok(await page.locator('.selo--falta').count() > 0 && !/Como ganhar/.test(await page.locator('.selo--falta').first().innerText()), 'perfil: conquista que falta esconde o como ganhar');
-    await page.locator('.selo--falta summary').first().click();
-    ok(/Como ganhar/.test(await page.locator('.selo--falta').first().innerText()), 'perfil: tocar na conquista mostra como ganhar');
-    ok(await page.locator('.grupo-badges').count() === 3 && await page.locator('.grupo-badges[data-grupo="constancia"] [data-badge]').count() === 5
-      && await page.locator('[data-badge="streak_60"], [data-badge="virou_o_jogo"], [data-badge="caderno_limpo"]').count() === 3,
-      'perfil: conquistas em 3 grupos (constância com 5, superação) e as 3 medalhas novas aparecem');
   }
   if (FOTOS) await page.screenshot({ path: `${PASTA}${esquema}-perfil.png`, fullPage: true });
   ok(A.erros.length === 0, `sem erros no console (${A.erros.slice(0, 3).join(' | ')})`);

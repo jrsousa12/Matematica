@@ -30,11 +30,16 @@ import * as estudar from './ui/estudar.js';
 import * as desafio from './ui/desafio.js';
 import * as adicionarAluno from './ui/alunos-adicionar.js';
 import * as sairDoCelular from './ui/alunos-sair.js';
+import * as ligar from './ui/ligar.js';
 import { htmlCarregando, htmlFalha, prepararEstados } from './ui/estados.js';
 import { obterPerfil, obterProgresso } from './db/progress-repo.js';
+import { liberarTudo } from './db/tudo-liberado.js';
 import { ICONES } from './ui/icones.js';
 import { formatarNumero } from './ui/comum.js';
 import { mostrarVoltar } from './ui/topo-voltar.js';
+import { CHEGOU } from './nuvem/envio.js';
+import { marcarAbaDoSimulado } from './ui/aviso-simulado.js';
+import { prepararRolagem, trocouDeTela, manterLugar, reporRolagem, voltando } from './ui/rolagem.js';
 
 const ROTAS = {
   onboarding: { modulo: onboarding, titulo: 'Bem-vindo', barra: false },
@@ -65,6 +70,7 @@ const ROTAS = {
   extras: { modulo: extras, titulo: 'Materiais extras', barra: true, aba: 'estudar' },
   sobre: { modulo: sobre, titulo: 'Sobre o app', barra: true, aba: 'perfil' },
   configuracoes: { modulo: configuracoes, titulo: 'Configurações', barra: true, aba: 'perfil' },
+  ligar: { modulo: ligar, titulo: 'Ligar ao professor', barra: true, aba: 'perfil' },
   'adicionar-aluno': { modulo: adicionarAluno, titulo: 'Outro aluno', barra: false },
   'sair-do-celular': { modulo: sairDoCelular, titulo: 'Sair deste celular', barra: false },
   visual: { modulo: escolherVisual, titulo: 'Visual do app', barra: true, aba: 'perfil' }
@@ -105,6 +111,7 @@ export async function renderizar() {
   const execucao = ++renderizando;
   let { nome, params } = lerHash();
   const temPerfil = Boolean(await obterPerfil());
+  if (temPerfil) await liberarTudo(); // só no app de teste
   if (execucao !== renderizando) return; // o aluno já pediu outra tela
   if (!temPerfil && nome !== 'onboarding') nome = 'onboarding';
   if (temPerfil && nome === 'onboarding') nome = 'home';
@@ -124,10 +131,11 @@ export async function renderizar() {
   mostrarMoedas(rota.barra && nome !== 'loja', execucao);
   container.innerHTML = htmlCarregando();
   try {
-    await rota.modulo.render(container, params, { navegar: irPara });
+    await rota.modulo.render(container, params, { navegar: irPara, voltando: voltando() });
     pronta = true;
     if (execucao !== renderizando) return;
-    window.scrollTo(0, 0);
+    reporRolagem(container); // no topo, ou onde o aluno estava se ele voltou
+    if (rota.barra && temPerfil) marcarAbaDoSimulado().catch((e) => console.error(e));
     // Tela que termina de carregar depois de um toque não tira o foco de onde o aluno já está (ex.: um story aberto).
     const foco = document.activeElement;
     if (!container.contains(foco) && !foco?.closest('[role="dialog"]')) container.focus({ preventScroll: true });
@@ -139,6 +147,10 @@ export async function renderizar() {
 
 export function iniciarRouter() {
   prepararEstados();
-  window.addEventListener('hashchange', renderizar);
-  renderizar();
+  prepararRolagem();
+  window.addEventListener('hashchange', (e) => { trocouDeTela(e); renderizar(); });
+  window.addEventListener(CHEGOU, () => { // chegou estudo do outro celular: os números da tela mudam
+    if (['home', 'mapa', 'perfil'].includes(lerHash().nome) && !document.querySelector('dialog[open], [role="dialog"]')) { manterLugar(); renderizar(); }
+  });
+  return renderizar();
 }

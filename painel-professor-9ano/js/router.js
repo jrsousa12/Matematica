@@ -1,8 +1,9 @@
-// Navegação por hash entre as 9 abas: Painel, Habilidades, Questões, Liberação, Simulados, Importar, Exportar,
+// Navegação por hash entre as 10 abas: Painel, Turma, Habilidades, Questões, Liberação, Simulados, Importar, Exportar,
 // Documentos e Configurações.
 // Cada aba é um módulo com renderizar(elemento).
 
 import * as painel from './ui/tab-painel.js';
+import * as turma from './ui/tab-turma.js';
 import * as habilidades from './ui/tab-habilidades.js';
 import * as questoes from './ui/tab-questoes.js';
 import * as liberacao from './ui/tab-liberacao.js';
@@ -15,6 +16,7 @@ import { EM_TESTE } from './util/ambiente.js';
 
 const ABAS = {
   painel: { titulo: 'Painel', modulo: painel },
+  turma: { titulo: 'Turma', modulo: turma },
   habilidades: { titulo: 'Habilidades', modulo: habilidades },
   questoes: { titulo: 'Questões', modulo: questoes },
   liberacao: { titulo: 'Liberação', modulo: liberacao },

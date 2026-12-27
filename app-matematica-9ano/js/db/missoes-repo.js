@@ -4,6 +4,7 @@
 
 import * as repo from './progress-repo.js';
 import * as hab from './hab-repo.js';
+import { anotarFeito } from './conquistas-repo.js';
 import { contexto, missoesDoDia, registrar, progresso } from '../motor/missoes-dia.js';
 import { hoje } from '../util/datas.js';
 
@@ -27,5 +28,7 @@ export async function contarMissao(...eventos) {
   const dia = hoje();
   const estado = eventos.reduce((e, ev) => registrar(e, ev, dia), await estadoDeHoje(dia));
   await repo.definirConfig(CHAVE, estado);
-  return progresso(estado);
+  const p = progresso(estado);
+  if (p.todas) await anotarFeito('dias', dia); // conquista "Dia completo"
+  return p;
 }

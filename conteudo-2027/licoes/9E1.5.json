@@ -6,7 +6,33 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Média, moda e mediana resumem um conjunto de dados: a média reparte o total igualmente, a moda é o valor mais frequente e a mediana é o valor central após ordenar."
+        "texto": "Média, moda e mediana resumem um conjunto de dados: a média reparte o total igualmente, a moda é o valor mais frequente e a mediana é o valor central após ordenar.",
+        "figura": {
+          "molde": "grafico_colunas",
+          "dados": {
+            "titulo": "Notas de cinco provas",
+            "categorias": [
+              "1ª",
+              "2ª",
+              "3ª",
+              "4ª",
+              "5ª"
+            ],
+            "series": [
+              {
+                "nome": "Nota",
+                "valores": [
+                  6,
+                  8,
+                  5,
+                  8,
+                  8
+                ]
+              }
+            ]
+          },
+          "descricao": "Gráfico de colunas com as notas 6, 8, 5, 8 e 8."
+        }
       },
       {
         "tipo": "exemplo",

@@ -18,14 +18,19 @@ async function lerJson(arquivo) {
   return resp.json();
 }
 
-async function baixar() {
+async function baixar(aoAvancar) {
   const indice = await lerJson('indice.json');
   const salvo = await db.meta.get(CHAVE_VERSAO);
   const temHabilidades = (await db.habilidades.toArray()).length > 0;
   if (!PREVIA && temHabilidades && salvo?.value === indice.content_version) return false;
 
   const comConteudo = indice.bimestres.filter((b) => b.questoes + b.licoes > 0);
-  const pacotes = await Promise.all(comConteudo.map((b) => lerJson(b.arquivo)));
+  let chegaram = 0;
+  const pacotes = await Promise.all(comConteudo.map(async (b) => {
+    const pacote = await lerJson(b.arquivo);
+    aoAvancar(++chegaram / comConteudo.length);
+    return pacote;
+  }));
   await db.transaction('rw', [db.meta, db.habilidades, db.questoes_hab, db.licoes_hab], async () => {
     await db.habilidades.bulkPut(indice.habilidades);
     for (const p of pacotes) {
@@ -87,10 +92,10 @@ const marcarRespostasLista = async (respostas, mapa) => {
   return respostas.map((r) => novas.get(r.id) || r);
 };
 
-export async function carregarConteudo2027() {
+export async function carregarConteudo2027(aoAvancar = () => {}) {
   let atualizado = false;
   try {
-    atualizado = await baixar();
+    atualizado = await baixar(aoAvancar);
   } catch (erro) {
     // Sem rede e sem cache: segue com o que já estiver no banco.
   }

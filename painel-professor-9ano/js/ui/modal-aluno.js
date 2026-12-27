@@ -43,7 +43,7 @@ function htmlDetalhe(d) {
       ${fato('Streak atual', esc(p.streak_atual ?? 0))}${fato('Recorde de streak', esc(p.streak_recorde ?? 0))}${fato('Habilidade atual', esc(p.habilidade_atual ?? '-'))}
       ${fato('Sessões', d.totalSessoes)}${fato('Sessões por semana', numeroBr(d.sessoesPorSemana, 1))}${fato('Acerto no período', d.acerto === null ? '-' : `${d.acerto}%`)}
       ${fato('Respostas', d.totalRespostas)}${fato('Tempo médio por questão', d.tempoMedio === null ? '-' : `${d.tempoMedio} s`)}
-      ${fato('Última exportação', `${formatarDiaBr(d.ultimaExportacao)} (${d.diasSemExportar} dias)`)}
+      ${fato('Último envio', `${formatarDiaBr(d.ultimaExportacao)} (${d.diasSemExportar} dias)`)}
       ${fato('Exportações feitas', esc(d.exportacoes ?? '-'))}${fato('Habilidades abertas no celular', d.liberadas)}${fato('Visual do app', esc(d.visual))}
       ${fato('Respostas muito rápidas (até 4 s)', `${d.pistaRapidas.rapidas}, das quais ${d.pistaRapidas.chutes} erradas`)}
     </dl>

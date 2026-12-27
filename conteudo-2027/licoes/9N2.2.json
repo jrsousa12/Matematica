@@ -6,7 +6,36 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Pelo Princípio Fundamental da Contagem (princípio multiplicativo), quando uma escolha é feita em etapas independentes, multiplicamos a quantidade de opções de cada etapa."
+        "texto": "Pelo Princípio Fundamental da Contagem (princípio multiplicativo), quando uma escolha é feita em etapas independentes, multiplicamos a quantidade de opções de cada etapa.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "2 camisetas × 2 calças",
+            "cabecalho": [
+              "Camiseta",
+              "Calça"
+            ],
+            "linhas": [
+              [
+                "Azul",
+                "Jeans"
+              ],
+              [
+                "Azul",
+                "Preta"
+              ],
+              [
+                "Verde",
+                "Jeans"
+              ],
+              [
+                "Verde",
+                "Preta"
+              ]
+            ]
+          },
+          "descricao": "Tabela com as 4 combinações de 2 camisetas e 2 calças."
+        }
       },
       {
         "tipo": "exemplo",

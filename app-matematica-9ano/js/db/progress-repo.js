@@ -22,6 +22,13 @@ export async function salvarProgresso(progresso) {
   await db.progresso.put({ ...progresso, key: CHAVE_ALUNO });
 }
 
+// Grava só os campos que mudaram entre antes e depois, por cima do que está no banco agora: moedas ou XP ganhos enquanto
+// a conta era feita não se perdem.
+export async function mudarProgresso(antes, depois) {
+  const campos = Object.fromEntries(Object.entries(depois).filter(([k, v]) => v !== antes[k]));
+  await db.transaction('rw', [db.progresso], async () => salvarProgresso({ ...await obterProgresso(), ...campos }));
+}
+
 // ---------- Config ----------
 export async function obterConfig(chave) {
   const reg = await db.config.get(chave);

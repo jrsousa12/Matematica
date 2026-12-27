@@ -43,7 +43,15 @@ test('troca de celular: cartas do baú e acessórios vão no arquivo e voltam; s
   const base = { quando: '2027-03-01T10:00:00', perfil: { nome: 'Ana', ra: 'X', turma_codigo: '9A' }, progresso: {} };
   assert.equal('bau' in montarSnapshot2({ ...base, bau: { cartas: [], acessorios: [] } }), false);
   const arquivo = montarSnapshot2({ ...base, bau: { cartas: ['c05'], acessorios: ['capa'] } });
+  assert.equal('acabamentos' in arquivo, false);
   const { config } = paraBanco(arquivo);
   assert.deepEqual([config.cartas_bau, config.acessorios], [['c05'], ['capa']]);
   assert.deepEqual(paraBanco({ ...arquivo, bau: { acessorios: ['capa', 'x'] } }).config, { ...config, cartas_bau: [], acessorios: ['capa'] });
+});
+
+test('troca de celular: o acabamento escolhido vai no arquivo e volta; valor desconhecido fica de fora', () => {
+  const base = { quando: '2027-03-01T10:00:00', perfil: { nome: 'Ana', ra: 'X', turma_codigo: '9A' }, progresso: {} };
+  assert.equal('acabamentos' in montarSnapshot2({ ...base, acabamentos: {} }), false);
+  const arquivo = montarSnapshot2({ ...base, acabamentos: { c01: 'vibrante', '9N1.5': 'x' } });
+  assert.deepEqual(paraBanco(arquivo).config.acabamentos, { c01: 'vibrante' });
 });

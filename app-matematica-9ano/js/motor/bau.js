@@ -13,10 +13,11 @@ export const TROCA = 25; // moedas no lugar de um item que acabou
 const MAX_ESCUDOS = ITENS.find((i) => i.id === 'protecao').maximo;
 
 // Pesos do item de cada baú (em 20 partes). O pequeno quase sempre dá só moedas; no grande, "moedas" é o lugar
-// da antiga figurinha: em vez de um item, +TROCA moedas.
+// da antiga figurinha: em vez de um item, +TROCA moedas. Carta (27/12/2026, opção A do professor): nunca no pequeno e
+// 1 em 20 no grande, para a coleção de 19 durar o ano; as metas ficam em js/data/cartas.json.
 export const TABELA = {
-  pequeno: { moedas: [5, 15], itens: { nada: 16, escudo: 2, carta: 2 } },
-  grande: { moedas: [20, 40], itens: { carta: 7, moedas: 6, escudo: 5, acessorio: 2 } }
+  pequeno: { moedas: [5, 15], itens: { nada: 18, escudo: 2 } },
+  grande: { moedas: [20, 40], itens: { carta: 1, moedas: 12, escudo: 5, acessorio: 2 } }
 };
 
 const LISTA = { carta: 'cartas', acessorio: 'acessorios' }; // prêmio que se coleciona -> lista do que falta

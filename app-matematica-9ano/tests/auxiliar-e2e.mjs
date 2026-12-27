@@ -35,14 +35,44 @@ export function conferidor() {
   return { ok, estado };
 }
 
+// Marca na tela a resposta de qualquer tipo de questão, sem esperar correção (serve também para prova sem feedback).
+// certa = true acerta; false erra de propósito.
+export async function marcarNaTela(page, q, certa = true) {
+  if (q.tipo === 'numerica') {
+    await page.fill('#digitado', certa ? q.resposta : '99999'); await page.click('#conferir');
+  } else if (q.tipo === 'verdadeiro_falso') {
+    await page.click(`.alternativa[data-valor="${(q.correta === certa) ? 'V' : 'F'}"]`);
+  } else if (q.tipo === 'ordenar') {
+    await responderOrdenar(page, certa ? q.correta.map(String) : [...q.correta].map(String).reverse());
+  } else if (q.tipo === 'ligar_pares') {
+    const pares = q.correta.map((p) => [String(p[0]), String(p[1])]);
+    for (let i = 0; i < pares.length; i++) {
+      const opcoes = await page.$$eval(`#par-${i} option`, (os) => os.map((o) => o.value).filter(Boolean));
+      const errada = opcoes.find((o) => o !== pares[i][1]);
+      await page.selectOption(`#par-${i}`, certa || i > 0 ? pares[i][1] : errada);
+    }
+    await page.click('#confirmar-tipo');
+  } else if (q.tipo === 'calculo_guiado') {
+    for (let i = 0; i < q.correta.length; i++) await page.fill(`#passo-${i}`, certa || i > 0 ? String(q.correta[i]) : '99999');
+    await page.click('#confirmar-tipo');
+  } else if (q.tipo === 'analise_erro') {
+    const outra = q.linhas.map((_, i) => String(i + 1)).find((v) => v !== String(q.correta));
+    await page.click(`.alternativa[data-valor="${certa ? q.correta : outra}"]`);
+  } else {
+    await page.click(`.alternativa[data-valor="${certa ? q.correta : 'ABCD'.replace(q.correta, '')[0]}"]`);
+  }
+}
+
 // Uma "pessoa" com celular próprio: contexto do navegador, página, relógio simulado e leitura do banco.
 // Modo leve (P1d): fica em "animações completas", para a máquina dos testes, mais lenta, não cortar o que
 // os testes conferem (confete, passos da lição). Só o e2e-modo-leve.mjs passa { modoLeve: true }.
-export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = URL_APP, ...opcoes } = {}) {
+export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = URL_APP, curiosidade = false, ...opcoes } = {}) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, acceptDownloads: true,
     permissions: ['clipboard-read', 'clipboard-write'], ...opcoes });
   if (!modoLeve) await ctx.addInitScript(() => { try { localStorage.setItem('mat9_modo_leve', 'completo'); localStorage.setItem('teste_mat9_modo_leve', 'completo'); } catch { /* sem armazenamento */ } });
   const page = await ctx.newPage();
+  // A curiosidade do dia abre por cima da Início: nos outros testes ela é fechada quando atrapalha um toque.
+  if (!curiosidade) await page.addLocatorHandler(page.locator('dialog.curiosa[open]'), (j) => j.locator('.curiosa__x').click({ timeout: 2000 }).catch(() => {})); // a janela pode sair sozinha, junto com a tela
   const erros = [];
   page.on('pageerror', (e) => erros.push(e.message));
   page.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
@@ -50,7 +80,8 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
   await dia(diaInicial);
   // Espera a tela terminar de carregar (celular lento): o conteúdo existe e o "Carregando" já saiu.
   const pronta = () => page.waitForFunction(() => { const c = document.getElementById('conteudo');
-    return c && c.childElementCount > 0 && !c.querySelector('.carregando, .estado--carregando'); }, null, { timeout: 15000 }).catch(() => {});
+    return c && c.childElementCount > 0 && !c.querySelector('.carregando, .estado--carregando')
+      && !document.querySelector('#carga:not([hidden])'); }, null, { timeout: 15000 }).catch(() => {});
   // Prova sem correção: espera a questão i (a partir de 0) estar gravada como a da vez e desenhada.
   const questaoDaVez = async (i) => {
     for (let k = 0; k < 100; k++) {
@@ -86,34 +117,10 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
     if (await page.locator('#pular-tour').count()) await page.click('#pular-tour');
     await page.waitForSelector('.trilha-topo');
   };
-  // Responde a questão que está na tela. certa = true acerta; false erra de propósito. Devolve a questão.
-  // Marca a resposta de qualquer tipo, sem esperar correção (serve também para prova sem feedback).
+  // Responde a questão que está na tela, qualquer que seja o tipo. Devolve a questão.
   const marcar = async (certa = true) => {
-    const sess = (await ler('config', 'sessao_atual')).value;
-    const q = await ler('questoes_hab', sess.corrente.questao_id);
-    if (q.tipo === 'numerica') {
-      await page.fill('#digitado', certa ? q.resposta : '99999'); await page.click('#conferir');
-    } else if (q.tipo === 'verdadeiro_falso') {
-      await page.click(`.alternativa[data-valor="${(q.correta === certa) ? 'V' : 'F'}"]`);
-    } else if (q.tipo === 'ordenar') {
-      await responderOrdenar(page, certa ? q.correta.map(String) : [...q.correta].map(String).reverse());
-    } else if (q.tipo === 'ligar_pares') {
-      const pares = q.correta.map((p) => [String(p[0]), String(p[1])]);
-      for (let i = 0; i < pares.length; i++) {
-        const opcoes = await page.$$eval(`#par-${i} option`, (os) => os.map((o) => o.value).filter(Boolean));
-        const errada = opcoes.find((o) => o !== pares[i][1]);
-        await page.selectOption(`#par-${i}`, certa || i > 0 ? pares[i][1] : errada);
-      }
-      await page.click('#confirmar-tipo');
-    } else if (q.tipo === 'calculo_guiado') {
-      for (let i = 0; i < q.correta.length; i++) await page.fill(`#passo-${i}`, certa || i > 0 ? String(q.correta[i]) : '99999');
-      await page.click('#confirmar-tipo');
-    } else if (q.tipo === 'analise_erro') {
-      const outra = q.linhas.map((_, i) => String(i + 1)).find((v) => v !== String(q.correta));
-      await page.click(`.alternativa[data-valor="${certa ? q.correta : outra}"]`);
-    } else {
-      await page.click(`.alternativa[data-valor="${certa ? q.correta : 'ABCD'.replace(q.correta, '')[0]}"]`);
-    }
+    const q = await ler('questoes_hab', (await ler('config', 'sessao_atual')).value.corrente.questao_id);
+    await marcarNaTela(page, q, certa);
     return q;
   };
   const responder = async (certa = true) => {
@@ -127,12 +134,17 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
   const responderSessao = async (acertar = () => true, { fecharBau = true } = {}) => {
     for (let i = 0; i < 30; i++) {
       await page.waitForTimeout(150);
-      if (!(await page.locator('[data-formato]').count())) break;
+      if (!(await page.locator('[data-formato]').count())) { // acabou, ou a próxima questão ainda não foi desenhada
+        if (!(await ler('config', 'sessao_atual'))?.value?.corrente) break;
+        await page.waitForSelector('[data-formato]', { timeout: 10000 });
+      }
       // Fim da sessão: o app já guardou o fim, mas a tela da última questão ainda não trocou para o Resultado (leva ~0,5 s).
       if (!(await ler('config', 'sessao_atual'))?.value?.corrente) { await page.waitForSelector('[data-formato]', { state: 'detached', timeout: 10000 }); break; }
       await responder(acertar(i));
       await page.click('#proxima');
     }
+    // Tudo respondido: espera o app fechar a sessão (XP, dias seguidos e Resultado) antes de conferir.
+    for (let k = 0; k < 50 && (await ler('config', 'sessao_atual'))?.value?.corrente === null; k++) await page.waitForTimeout(100);
     await page.waitForTimeout(500);
     if (fecharBau && await page.locator('.tela-ceu').count()) await fecharBaus();
   };

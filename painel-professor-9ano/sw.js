@@ -3,13 +3,17 @@
 // assim uma atualizacao publicada chega ao professor sem precisar mexer em nada.
 // Os dados dos alunos ficam no IndexedDB do navegador e nao passam por aqui.
 
-const VERSAO = 'painel-v1.18.3';
+const VERSAO = 'painel-v1.20.4';
 // Painel tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
 
 const ARQUIVOS = [
   'js/util/ambiente.js',
+  'css/turma.css', 'js/nuvem/config.js', 'js/nuvem/rede.js', 'js/nuvem/entrada.js', 'js/nuvem/receber.js', 'js/nuvem/codigos.js',
+  'js/planejar/chamada.js', 'js/import/reconferir.js', 'js/import/montar-da-nuvem.js', 'js/db/turma-repo.js',
+  'js/ui/tab-turma.js', 'js/ui/turma-janela.js', 'js/ui/faixa-nuvem.js',
+  'js/db/apagar-repo.js', 'js/nuvem/apagar.js', 'js/ui/janela.js', 'js/ui/janela-apagar.js', 'js/ui/lembrete-copia.js', 'js/ui/cartoes-dados.js',
   './',
   'css/componentes.css',
   'css/layout.css',
@@ -42,7 +46,7 @@ const ARQUIVOS = [
   'js/compartilhado/motor/codigo-simulado.js',
   'js/compartilhado/motor/liberacao.js',
   'js/compartilhado/motor/missao.js',
-  'js/compartilhado/motor/revisao.js',
+  'js/compartilhado/motor/revisao.js', 'js/compartilhado/motor/dominio.js',
   'js/compartilhado/motor/simulado.js',
   'js/compartilhado/util/datas.js',
   'js/conteudo/carregar.js',
@@ -84,7 +88,7 @@ const ARQUIVOS = [
   'js/ui/desafios-painel.js', 'js/ui/trilha-adaptada.js', 'js/compartilhado/motor/trilha-adaptada.js',
   'js/ui/senha-esquecida.js', 'js/compartilhado/motor/senha-esquecida.js',
   'js/planejar/desafios.js',
-  'js/compartilhado/motor/desafio.js',
+  'js/compartilhado/motor/desafio.js', 'js/compartilhado/motor/conquistas-lista.js',
   'js/util/datas.js',
   'manifest.webmanifest',
   'vendor/dexie.min.js',

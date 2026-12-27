@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-visual="ceu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laboratório novo: Pizza das frações</title>
+<meta name="claude:search" content="Prévia tocável de um laboratório de frações num app de Matemática: pizza que se pinta arrastando o dedo, comparação entre duas pizzas, três desafios com correção e a lista de laboratórios. Dois celulares lado a lado, tema claro e escuro, sobre céu noturno.">
+<link rel="stylesheet" href="css/fontes.css"><link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/tokens-ceu.css"><link rel="stylesheet" href="css/escuro.css">
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/componentes.css"><link rel="stylesheet" href="css/labs.css"><link rel="stylesheet" href="css/visual-ceu.css"><link rel="stylesheet" href="css/clicavel.css">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}
+html,body{overflow-x:clip}body.body{margin:0;padding:0;background:linear-gradient(#0b1240,#1b1160 60%,#341470) no-repeat #341470!important}body.body::before,body.body::after{display:none}
+main{max-width:1120px;margin:auto;padding:28px 16px 80px;color:#fff}
+h1{font-size:36px;line-height:1.05;margin:0 0 8px;color:#fff}
+main>h2{font-size:26px;line-height:1.1;margin:52px 0 8px;color:#fff}
+main>p,.nota{max-width:64ch;margin:0 0 10px;color:#dbe1ff}
+.op{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.op button{min-height:44px;padding:6px 16px;border-radius:12px;border:2px solid #8f9be0;background:none;color:#fff;font:600 15px Lexend,sans-serif;cursor:pointer}
+.op [aria-pressed=true]{background:#ffd23f;color:#2a1a00;border-color:#0a0e33}
+.par{display:grid;grid-template-columns:repeat(2,minmax(0,390px));gap:28px;justify-content:center;align-items:start}
+@media(max-width:700px){.par{grid-template-columns:minmax(0,390px)}}
+/* celular */
+.fone{--pz-massa:#e0a052;--pz-borda:#a8641f;--pz-queijo:#ffd667;--pz-tomate:#d8452e;--pz-prato:#eef1fa;--pz-linha:#8791b8;
+ border:6px solid #05081e;border-radius:32px;overflow:clip;background:linear-gradient(var(--ceu-1),var(--ceu-2) 55%,var(--ceu-3));color:var(--cor-texto)}
+.fone.escuro{--pz-prato:#222b5c;--pz-linha:#7f8cc9;--pz-massa:#b97a35;--pz-queijo:#f0c04f}
+.cima{display:flex;align-items:center;gap:6px;color:#fff;padding:8px 10px;font:800 20px/1.1 "Baloo 2",Lexend,sans-serif}
+.cima button{width:44px;height:44px;border:0;background:none;color:#fff;font:800 30px/1 "Baloo 2";cursor:pointer}.cima span{margin-left:auto;font:600 15px Lexend;color:#ffd23f;padding-right:6px;white-space:nowrap}
+.dentro{padding:6px 12px 18px;display:grid;gap:12px}
+.abas2{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#ffffff1f;border-radius:16px;padding:5px}
+.abas2 button{min-height:44px;border:0;border-radius:12px;background:none;color:#fff;font:800 17px "Baloo 2",Lexend;cursor:pointer}
+.abas2 [aria-pressed=true]{background:#ffd23f;color:#2a1a00}
+.fone .card{padding:16px;margin:0;display:grid;gap:12px;color:var(--cor-texto)}
+.fone p{margin:0}
+.pizzas{display:grid;gap:6px;justify-items:center;align-items:center}.pizzas.duas{grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr)}
+.pizza{width:min(100%,250px);aspect-ratio:1;touch-action:none;cursor:pointer;display:block;-webkit-user-select:none;user-select:none}
+.sinal{font:800 34px/1 "Baloo 2";text-align:center}
+.valores{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 12px;font:800 25px/1 "Baloo 2",Lexend}
+.valores small{font:500 17px Lexend;color:var(--cor-texto-suave)}
+.fr{display:inline-grid;justify-items:center;line-height:1}.fr b{padding:0 7px 3px;border-bottom:3px solid currentColor}.fr i{font-style:normal;padding-top:4px}
+.passo{display:grid;grid-template-columns:minmax(0,1fr) 48px 34px 48px;gap:8px;align-items:center;font-size:16px}
+.passo b{font:800 24px/1 "Baloo 2";text-align:center}
+.passo button{height:46px;border:3px solid var(--cor-contorno);border-radius:14px;background:var(--botao-2-fundo);color:var(--botao-2-texto);font:800 26px/1 "Baloo 2";box-shadow:0 3px 0 var(--cor-contorno);cursor:pointer}
+.passo button:active{transform:translateY(3px);box-shadow:none}.passo button:disabled{opacity:.4;cursor:default}
+.mudou{background:var(--cor-primaria-suave);border-radius:14px;padding:12px;font-size:16px;line-height:1.45;min-height:92px}
+.mudou strong{display:block;color:var(--cor-primaria);font-size:15px}
+.pede{display:grid;gap:4px}.pede strong{font:800 21px/1.2 "Baloo 2",Lexend}
+.tres{display:flex;gap:6px}.tres i{flex:1;height:10px;border-radius:5px;background:var(--cor-borda)}.tres .f{background:var(--cor-certo-vivo)}.tres .a{background:#ffc21a}
+.res{border-radius:14px;padding:12px;border:3px solid;font-size:16px;line-height:1.45}.res.s{background:var(--cor-sucesso-suave);border-color:var(--cor-certo-vivo)}.res.n{background:var(--cor-erro-suave);border-color:var(--cor-errado-vivo)}
+.res strong{display:flex;gap:8px;align-items:center;font:800 19px/1.2 "Baloo 2",Lexend}.res svg{width:22px;height:22px;flex:none}
+.fone .botao{width:100%;margin:0}
+.lista .labs-grade{grid-template-columns:1fr 1fr}.lista .lab-card strong{line-height:1.2}
+.lista .tres{width:100%}.lista .tres i{height:7px}
+#av{position:fixed;left:50%;bottom:20px;translate:-50% 0;width:max-content;max-width:92vw;background:#ffd23f;color:#2a1a00;padding:12px 18px;border-radius:14px;font-weight:600;border:3px solid #0a0e33;z-index:9}#av:empty{display:none}
+button:focus-visible,.pizza:focus-visible{outline:3px solid #5ef0ff;outline-offset:3px}
+@media(max-width:360px){.passo{grid-template-columns:48px minmax(0,1fr) 48px}.passo span{grid-column:1/-1}.cima{font-size:18px}}
+</style></head><body class="body"><main>
+<h1>Laboratório novo: Pizza das frações</h1>
+<p>Toque e arraste de verdade: passe o dedo em volta da pizza para pôr e tirar fatias. Os dois celulares são a mesma tela, no tema claro e no escuro. Aprovada, ela vira o molde dos outros 11 laboratórios.</p>
+<h2 style="margin-top:28px">Onde ficam os desafios?</h2>
+<p class="nota" id="porque"></p>
+<div class="op" id="ab"><button type="button" data-m="A">A. Duas abas (recomendo)</button><button type="button" data-m="B">B. Tudo na mesma tela</button></div>
+<div class="par"><div class="fone" id="f1"></div><div class="fone escuro" id="f2"></div></div>
+<h2>A lista de laboratórios</h2>
+<p>Tocar num cartão abre a tela própria. As três barrinhas mostram quantos desafios o aluno já fez. Elas aparecem só nos laboratórios reformados; os outros seguem como hoje até chegar a vez deles.</p>
+<div class="par" style="margin-top:18px"><div class="fone lista" data-lista></div><div class="fone escuro lista" data-lista></div></div>
+</main><div id="av" role="status"></div>
+<script id="minis" type="application/json">__MINIS__</script>
+<script>{
+const $=(s,r=document)=>r.querySelector(s),av=t=>{$('#av').textContent=t;clearTimeout(av.t);av.t=setTimeout(()=>$('#av').textContent='',2600)};
+const mdc=(a,b)=>b?mdc(b,a%b):a,num=(v)=>v.toLocaleString('pt-BR',{maximumFractionDigits:3}),exato=(n,d,k)=>Number.isInteger(+(n*k/d).toFixed(9));
+const igual=(n,d,k,s='')=>`${exato(n,d,k)?'=':'≈'} ${(n*k/d/(k===1000?1000:k/100)).toLocaleString('pt-BR',{maximumFractionDigits:k===1000?3:1})}${s}`;
+const fr=p=>`${p.n}/${p.d}`,frH=p=>`<span class="fr" role="img" aria-label="${p.n} sobre ${p.d}"><b>${p.n}</b><i>${p.d}</i></span>`;
+const ponto=(a,r)=>[110+r*Math.sin(a),110-r*Math.cos(a)].map(v=>v.toFixed(1)).join(' ');
+const setor=(a,b,r)=>`M110 110L${ponto(a,r)}A${r} ${r} 0 ${b-a>Math.PI?1:0} 1 ${ponto(b,r)}Z`;
+function fatias({n,d}){let s='<circle cx="110" cy="110" r="106" fill="var(--pz-prato)" stroke="var(--pz-linha)" stroke-width="2"/>';const t=2*Math.PI/d;
+ for(let i=0;i<d;i++){const a=i*t,b=a+t;if(i<n){s+=`<path d="${setor(a,b,98)}" fill="var(--pz-massa)"/><path d="${setor(a,b,86)}" fill="var(--pz-queijo)"/>`;
+  for(const [f,r] of d>8?[[.5,66]]:[[.28,64],[.72,64],[.5,38]]){const [x,y]=ponto(a+t*f,r).split(' ');s+=`<circle cx="${x}" cy="${y}" r="${d>8?7:d>5&&r===38?6:9}" fill="var(--pz-tomate)"/>`}
+  s+=`<path d="${setor(a,b,98)}" fill="none" stroke="var(--pz-borda)" stroke-width="3" stroke-linejoin="round"/>`}
+  else s+=`<path d="${setor(a,b,98)}" fill="none" stroke="var(--pz-linha)" stroke-width="2" stroke-dasharray="6 5"/>`}return s}
+const DES=[
+ {t:'Deixe a pizza em 75%.',ok:p=>p.n*4===p.d*3,s:p=>`${fr(p)} é 75%: três quartos da pizza.`,n:p=>`Sua pizza está em ${num(+(p.n*100/p.d).toFixed(1))}%. ${p.d%4?'Com esse total de fatias não dá 75%. Tente outro total.':p.n*4<p.d*3?'Falta pôr fatias.':'Tem fatias demais.'}`},
+ {t:'Monte uma fração igual a 2/3, com 12 fatias no total.',ok:p=>p.n===8&&p.d===12,s:()=>'2/3 = 8/12: multiplicou em cima e embaixo por 4. A parte com pizza é a mesma.',n:p=>p.d!==12?`O total está em ${p.d}. Deixe em 12 fatias.`:`${p.n}/12 é ${p.n<8?'menos':'mais'} que 2/3. De 3 para 12 multiplicou por 4: faça o mesmo com o 2.`},
+ {t:'Monte uma fração maior que 1/2 e menor que 3/4.',ok:p=>p.n*2>p.d&&p.n*4<p.d*3,s:p=>`${fr(p)} fica entre 50% e 75%. Há outras respostas certas.`,n:p=>`${fr(p)} é ${num(+(p.n*100/p.d).toFixed(1))}%. Precisa ficar entre 50% e 75%, sem ser igual a nenhum dos dois.`}];
+const INI='Arraste o dedo em volta da pizza, ou use os botões.';let modo='A';const telas=[];
+function tela(el,ini){
+ const e={aba:'ex',p:{n:3,d:4},q:{n:2,d:3},duas:false,msg:INI,feitos:0,res:null,...ini};
+ const pz=k=>`<svg class="pizza" viewBox="0 0 220 220" data-pz="${k}" role="img" aria-label=""></svg>`;
+ const passos=(k,r)=>`<div class="passo"><span>${r?r+': f':'F'}atias com pizza</span><button type="button" data-k="${k}n-" aria-label="Tirar uma fatia">−</button><b data-v="${k}n"></b><button type="button" data-k="${k}n+" aria-label="Pôr uma fatia">+</button></div>
+  <div class="passo"><span>${r?r+': t':'T'}otal de fatias</span><button type="button" data-k="${k}d-" aria-label="Diminuir o total">−</button><b data-v="${k}d"></b><button type="button" data-k="${k}d+" aria-label="Aumentar o total">+</button></div>`;
+ const mudou=()=>'<div class="mudou" aria-live="polite"><strong>O que mudou?</strong><span data-msg></span></div>';
+ const desafio=()=>e.feitos>2?`<div class="res s"><strong>${OK}Laboratório completo!</strong>Você fez os 3 desafios e ganhou 6 moedas.</div>`:`<div class="pede"><span class="rotulo">Desafio ${e.feitos+1} de 3</span><strong>${DES[e.feitos].t}</strong></div>`;
+ const OK='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="var(--cor-certo-vivo)"/><path d="M6.500 12.500l3.500 3.500 7-8" fill="none" stroke="#0a0e33" stroke-width="3" stroke-linecap="round"/></svg>',NAO='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="var(--cor-errado-vivo)"/><path d="M7.500 7.500l9 9m0-9l-9 9" stroke="#0a0e33" stroke-width="3" stroke-linecap="round"/></svg>';
+ const rodape=()=>e.feitos>2?'<button type="button" class="botao" data-k="outro">Próximo laboratório</button><button type="button" class="botao botao--fantasma" data-k="zera">Fazer os desafios de novo</button>'
+  :(e.res?`<div class="res ${e.res.s?'s':'n'}" role="status"><strong>${e.res.s?OK+'Certo! +2 moedas':NAO+'Ainda não'}</strong>${e.res.t}</div>`:'')+(e.res?.s?`<button type="button" class="botao" data-k="prox">${e.feitos===2?'Terminar':'Próximo desafio'}</button>`:'<button type="button" class="botao" data-k="conf">Conferir</button>');
+ function monta(){const des=modo==='B'||e.aba==='de',ex=modo==='B'||e.aba==='ex',duas=ex&&e.duas&&modo==='A';
+  el.innerHTML=`<div class="cima"><button type="button" data-k="volta" aria-label="Voltar para a lista">‹</button>Pizza das frações<span>${e.feitos} de 3</span></div><div class="dentro">
+  ${modo==='A'?`<div class="abas2"><button type="button" data-k="ex" aria-pressed="${e.aba==='ex'}">Explorar</button><button type="button" data-k="de" aria-pressed="${e.aba==='de'}">Desafios</button></div>`:''}
+  <section class="card">${des?`<div class="tres" aria-hidden="true">${[0,1,2].map(i=>`<i class="${i<e.feitos?'f':i===e.feitos?'a':''}"></i>`).join('')}</div>${desafio()}`:''}
+  <div class="pizzas ${duas?'duas':''}">${pz('p')}${duas?'<span class="sinal" data-sinal></span>'+pz('q'):''}</div><div class="valores" data-val></div>
+  ${passos('p',duas?'1ª':'')}${duas?passos('q','2ª'):''}
+  ${des?rodape():''}${ex?mudou()+(duas?'':`<button type="button" class="botao botao--secundario" data-k="meio">Cortar cada fatia ao meio</button>`)+(modo==='A'?`<button type="button" class="botao botao--fantasma" data-k="duas">${e.duas?'Voltar a uma pizza':'Comparar com outra pizza'}</button>`:''):''}
+  </section><button type="button" class="botao botao--secundario" data-k="licao">Ler a lição: Frações equivalentes</button></div>`;
+  el.querySelectorAll('.pizza').forEach(liga);pinta()}
+ // só troca o miolo do desenho e os números: o dedo que está arrastando não perde a pizza
+ function pinta(){for(const s of el.querySelectorAll('.pizza')){const p=e[s.dataset.pz];s.innerHTML=fatias(p);s.setAttribute('aria-label',`Pizza com ${p.n} de ${p.d} fatias`)}
+  for(const b of el.querySelectorAll('[data-v]'))b.textContent=e[b.dataset.v[0]][b.dataset.v[1]];
+  const duas=$('[data-sinal]',el);if(duas){const c=e.p.n*e.q.d-e.q.n*e.p.d;duas.textContent=c>0?'>':c<0?'<':'='}
+  $('[data-val]',el).innerHTML=duas?`${frH(e.p)}<span>${duas.textContent}</span>${frH(e.q)}`:`${frH(e.p)}<small>${igual(e.p.n,e.p.d,1000)}</small><small>${igual(e.p.n,e.p.d,1000).slice(0,1)==='='||exato(e.p.n,e.p.d,1000)?'=':'≈'} ${num(+(e.p.n*100/e.p.d).toFixed(1))}%</small>`;
+  for(const b of el.querySelectorAll('.passo button')){const [k,c,s]=b.dataset.k,p=e[k];b.disabled=c==='n'?(s==='-'?p.n<1:p.n>=p.d):(s==='-'?p.d<3:p.d>11)}
+  const m=$('[data-msg]',el);if(m)m.textContent=e.msg;const h=$('[data-k=meio]',el);if(h)h.disabled=e.p.d>6}
+ function poe(k,n,d){const a={...e[k]};n=Math.max(0,Math.min(n,d));if(a.n===n&&a.d===d)return;e[k]={n,d};const tinha=e.res;e.res=null;
+  const p=e[k],g=mdc(n,d)||1;
+  if(e.duas&&e.aba==='ex'&&modo==='A'){const c=e.p.n*e.q.d-e.q.n*e.p.d;e.msg=c?`${fr(e.p)} é ${c>0?'maior':'menor'} que ${fr(e.q)}: a pizza ${c>0?'da esquerda':'da direita'} tem mais.`:`${fr(e.p)} e ${fr(e.q)} são equivalentes: a mesma quantidade de pizza.`}
+  else e.msg=a.d!==d?(d>a.d?`Mais fatias no total, cada uma ficou menor: agora vale 1/${d} da pizza.`:`Menos fatias no total, cada uma ficou maior: agora vale 1/${d} da pizza.`)
+   :n===0?'Sem nenhuma fatia, a fração vale 0.':n===d?`${d}/${d} é a pizza inteira: vale 1, ou 100%.`:g>1?`${n}/${d} é a mesma quantidade que ${n/g}/${d/g}.`:`Cada fatia vale 1/${d}. Com ${n}, você tem ${n}/${d}.`;
+  tinha?monta():pinta()}
+ function liga(s){const k=s.dataset.pz;let ult=null;
+  const em=ev=>{const r=s.getBoundingClientRect(),x=ev.clientX-r.left-r.width/2,y=ev.clientY-r.top-r.height/2;return Math.ceil(((Math.atan2(x,-y)+2*Math.PI)%(2*Math.PI))/(2*Math.PI)*e[k].d)||1};
+  s.onpointerdown=ev=>{if(e.res){e.res=null;monta();return}s.setPointerCapture(ev.pointerId);const n=em(ev);ult=n;poe(k,n===1&&e[k].n===1?0:n,e[k].d)};
+  s.onpointermove=ev=>{if(ult===null)return;const n=em(ev);if(n===ult||Math.abs(n-ult)>e[k].d/2)return;ult=n;poe(k,n,e[k].d)};
+  s.onpointerup=s.onpointercancel=()=>{ult=null}}
+ el.onclick=ev=>{const b=ev.target.closest('[data-k]');if(!b)return;const k=b.dataset.k;
+  if(/^[pq][nd][-+]$/.test(k)){const p=e[k[0]],v=k[2]==='+'?1:-1;k[1]==='n'?poe(k[0],p.n+v,p.d):poe(k[0],p.n,p.d+v);$(`[data-k="${k}"]`,el)?.focus({preventScroll:true});return}
+  if(k==='ex'||k==='de'){e.aba=k;e.res=null;monta()}
+  if(k==='meio'){const a=fr(e.p);e.p={n:e.p.n*2,d:e.p.d*2};e.res=null;e.msg=`${a} = ${fr(e.p)}. Multiplicou em cima e embaixo por 2, e a quantidade de pizza não mudou.`;monta()}
+  if(k==='duas'){e.duas=!e.duas;const c=e.p.n*e.q.d-e.q.n*e.p.d;e.msg=e.duas?(c?`${fr(e.p)} é ${c>0?'maior':'menor'} que ${fr(e.q)}: a pizza ${c>0?'da esquerda':'da direita'} tem mais.`:`${fr(e.p)} e ${fr(e.q)} são equivalentes: a mesma quantidade de pizza.`):INI;monta()}
+  if(k==='conf'){const d=DES[e.feitos],s=d.ok(e.p);e.res={s,t:d[s?'s':'n'](e.p)};monta()}
+  if(k==='prox'){e.feitos++;e.res=null;e.p={n:1,d:4};e.msg=INI;monta()}
+  if(k==='zera'){e.feitos=0;e.p={n:1,d:4};monta()}
+  if(k==='volta')av('No app, volta para a lista, no mesmo lugar.');if(k==='licao')av('No app, abre a lição de Frações equivalentes.');if(k==='outro')av('No app, abre o próximo laboratório.')};
+ telas.push(()=>{e.msg=INI;e.res=null;monta()})}
+tela($('#f1'));tela($('#f2'),{aba:'de',p:{n:2,d:4},feitos:0});
+function escolhe(m){modo=m;for(const b of document.querySelectorAll('#ab button'))b.setAttribute('aria-pressed',b.dataset.m===m);
+ $('#porque').textContent=m==='A'?'Explorar é livre, sem certo nem errado; Desafios tem 3 pedidos que o app confere. Cada aba cabe melhor no celular e traz menos coisa para ler de uma vez.':'O desafio fica sempre à vista, acima da pizza, e a exploração vem junto. A tela fica mais comprida e perde a comparação entre duas pizzas.';telas.forEach(f=>f())}
+$('#ab').onclick=ev=>{const b=ev.target.closest('button');if(b)escolhe(b.dataset.m)};
+escolhe('A');
+const L=JSON.parse($('#minis').textContent);
+for(const el of document.querySelectorAll('[data-lista]')){el.innerHTML=`<div class="cima"><button type="button" aria-label="Voltar">‹</button>Laboratórios</div><div class="dentro"><div class="labs-grade">${L.map((l,i)=>`<button type="button" class="lab-card" data-i="${i}">${l.m}<span class="lab-card__texto"><strong>${l.t}</strong><span class="pequeno suave">${l.s}</span>${i?'':'<span class="tres" role="img" aria-label="1 de 3 desafios feitos"><i class="f"></i><i></i><i></i></span>'}<span class="ver" aria-hidden="true">Abrir</span></span></button>`).join('')}</div></div>`;
+ el.onclick=ev=>{const b=ev.target.closest('[data-i]');if(!b)return;b.dataset.i==='0'?$('#f1').scrollIntoView({block:'start'}):av('Este ainda abre como hoje, até chegar a vez dele.')}}
+}</script></body></html>

@@ -18,7 +18,7 @@ export function pedirSenha(container, { titulo, texto = '4 números', rodape = '
       <p class="senha__erro" role="alert" id="senha-erro"></p>
       <div class="senha__teclas">${TECLAS.map((t) => (t === '' ? '<span></span>'
     : `<button type="button" class="tecla ${t === 'apagar' ? 'tecla--apagar' : ''}" data-senha="${t}">${t === 'apagar' ? 'Apagar' : t}</button>`)).join('')}</div>
-      <button type="button" class="botao botao--fantasma" data-acao="voltar">${esc(voltar)}</button>
+      <button type="button" class="botao ${voltar === 'Voltar' ? 'botao--secundario botao--voltar' : 'botao--fantasma'}" data-acao="voltar">${esc(voltar)}</button>
       ${aoEsquecer ? '<button type="button" class="botao botao--fantasma" data-acao="esqueci">Esqueci a senha</button>' : ''}
       ${rodape ? `<p class="pequeno suave centro">${esc(rodape)}</p>` : ''}
     </div>`;

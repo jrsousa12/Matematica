@@ -1,4 +1,4 @@
-// Ícones SVG do Chefão (constelação guardiã) e do Troféu de cada bimestre (F5.6 e F7.8).
+// Desenhos do Chefão (constelação guardiã, em SVG) e do Troféu de cada bimestre (F5.6 e F7.8).
 
 const GUARDIOES = {
   1: '<polygon points="32,8 52,24 44,50 20,50 12,24" fill="currentColor" opacity="0.2" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/><circle cx="32" cy="30" r="6" fill="currentColor"/><path d="M32 8v16M52 24l-14 6M12 24l14 6" stroke="currentColor" stroke-width="2"/>',
@@ -12,10 +12,7 @@ export function svgChefao(bimestre) {
   return `<svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">${corpo}</svg>`;
 }
 
-export function svgTrofeu(conquistado) {
-  const op = conquistado ? '0.28' : '0.1';
-  return `<svg class="trofeu-card__svg" viewBox="0 0 64 64" aria-hidden="true">
-    <path d="M20 14h24v14a12 12 0 0 1-24 0Z" fill="currentColor" opacity="${op}" stroke="currentColor" stroke-width="2.8"/>
-    <path d="M20 18h-6a4 4 0 0 0 0 8h6M44 18h6a4 4 0 0 1 0 8h-6M32 40v10M22 50h20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
-  </svg>`;
+// Troféu parado (imagem tirada do desenho 3D, js/ui/trofeu-3d.js): em cinza enquanto não foi conquistado.
+export function htmlTrofeu(bimestre, conquistado, grande = false) {
+  return `<img class="trofeu-img${grande ? ' trofeu-img--grande' : ''}${conquistado ? '' : ' trofeu-img--falta'}" src="icons/trofeus/trofeu-${bimestre}.webp" alt="" width="288" height="288" decoding="async">`;
 }

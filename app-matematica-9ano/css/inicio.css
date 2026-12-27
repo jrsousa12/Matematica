@@ -1,19 +1,6 @@
-/* Peças comuns da Início e de outras telas: ícone, selo e cartão de atalho (a trilha está em trilha.css, os stories em stories.css). */
+/* Peças comuns da Início e de outras telas: ícone e cartão de atalho (a trilha está em trilha.css, os stories em stories.css). */
 
 .icone { flex: none; vertical-align: -3px; }
-
-.selo {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.12);
-  font-weight: 700;
-  font-size: var(--texto-sm);
-}
-
-.selo small { font-weight: 500; opacity: 0.8; font-size: var(--texto-xs); }
 
 /* Cartões de atalho: compactos, com ícone à esquerda */
 .atalho { display: flex; gap: var(--esp-3); align-items: flex-start; }

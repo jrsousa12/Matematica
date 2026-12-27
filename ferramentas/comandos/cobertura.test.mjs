@@ -36,6 +36,7 @@ before(() => {
     cpSync(join(RAIZ, 'ferramentas/cobertura', f), join(mini, 'ferramentas/cobertura', f));
   }
   escrever('ferramentas/verificar.mjs', "console.log(process.env.MINI_VERIFICAR ? 'FALHA  defeito plantado' : 'OK     tudo');\n");
+  escrever('firebase/testes/regras.test.mjs', "import test from 'node:test';\ntest('regras', () => { if (process.env.MINI_REGRAS) throw new Error('x'); });\n");
   escrever('ferramentas/tests/ok.test.mjs', "import test from 'node:test';\ntest('ok', () => {});\n");
   escrever('app-matematica-9ano/js/soma.js', 'export const soma = (a, b) => a + b;\n');
   escrever('app-matematica-9ano/js/meio.js', 'export function a() { return 1; }\nexport function b() {\n  const x = 2;\n  const y = 3;\n  return x + y;\n}\n');
@@ -77,18 +78,22 @@ test('medir.mjs: só um teste escolhido, teste que falha no relatório e --so-re
   let r = rodar(['ferramentas/cobertura/medir.mjs', '--e2e', 'e2e-mini.mjs'], { MINI_E2E: 'falha' });
   assert.match(r.saida, /FALHOU +app-matematica-9ano\/tests\/e2e-mini\.mjs/);
   assert.match(readFileSync(join(SAIDA(), 'relatorio.md'), 'utf8'), /Testes de ponta a ponta que falharam nesta medição:\*\* .*e2e-mini/);
+  assert.match(readFileSync(join(SAIDA(), 'falhas-e2e.txt'), 'utf8'), /===== e2e-mini, /, 'a mensagem do teste que falhou fica guardada');
   r = rodar(['ferramentas/cobertura/medir.mjs', '--so-relatorio']);
   assert.equal(r.status, 0);
   assert.match(r.saida, /^Cobertura total: \d+%/m);
 });
 
-test('antes-do-main: para no verificar, nos unitários, no teste quebrado e no instável', () => {
+test('antes-do-main: para no verificar, nos unitários, nas regras do banco, no teste quebrado e no instável', () => {
   let r = rodar(['ferramentas/cobertura/antes-do-main.mjs'], { MINI_VERIFICAR: '1' });
   assert.equal(r.status, 1);
   assert.match(r.saida, /NÃO PODE ir para o main: falhou defeito plantado \(verificar\)/);
   r = rodar(['ferramentas/cobertura/antes-do-main.mjs'], { MINI_UNIT: '1' });
   assert.match(r.saida, /NÃO PODE ir para o main: falhou app-matematica-9ano \(unitarios\)/);
+  r = rodar(['ferramentas/cobertura/antes-do-main.mjs'], { MINI_REGRAS: '1' });
+  assert.match(r.saida, /NÃO PODE ir para o main: falhou firebase\/firestore\.rules \(regras do banco\)/);
   r = rodar(['ferramentas/cobertura/antes-do-main.mjs'], { MINI_E2E: 'falha' });
+  assert.match(r.saida, /regras do banco: passaram/);
   assert.match(r.saida, /repetição 2: falhou/);
   assert.match(r.saida, /NÃO PODE ir para o main: falhou app-matematica-9ano\/tests\/e2e-mini\.mjs \(e2e\)/);
   rmSync(join(mini, 'app-matematica-9ano/instavel.txt'), { force: true });

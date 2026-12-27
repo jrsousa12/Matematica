@@ -17,7 +17,7 @@ Rascunho para o professor validar. Nada aqui foi implementado. Depois de aprovad
 | Simulados | Não há | **Mini-simulado semanal**, **bimestral**, **SAEB completo** e **montado pelo professor no painel** |
 | Diagnóstica | Só papel (Pré e Pós) | **Papel** (pesquisa Pré e Pós) **e no app** (1º acesso, orienta o reforço) |
 | Motivação | XP, nível, streak, freeze | Mantém e soma **medalhas por habilidade**, **mapa do ano** e **desafios OBMEP** opcionais |
-| Dados | Exportação JSON, schema 1.0 | **Continua JSON, sem servidor**; schema 2.0 grava também **a letra escolhida** (item que já estava planejado) |
+| Dados | Exportação JSON, schema 1.0 | **Continua JSON, sem servidor** (25/12/2026: o professor decidiu usar o Firebase; muda quando o plano for validado); schema 2.0 grava também **a letra escolhida** (item que já estava planejado) |
 | Conteúdo atual | 10 lições e 150 questões | **Reaproveitado:** cada questão é encaixada na habilidade que cobre |
 
 ## 2. Como cada decisão funciona sem servidor
@@ -209,10 +209,39 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **Feito, da ordem de 23/12:** item 1 (contas conferidas), item 2 (lições das 59 habilidades), item 3 (fichas do 1º bimestre revisadas e corrigidas) e item 6 (passagem ao `main`, app 2.26.3 e painel 1.18.0). Refinamento visual completo: figuras nas lições do 1º bimestre, astronauta nas telas, acessórios, selos, álbum e cartas.
 
+**Figurinhas e cartas V4 (25/12):** feitas no app 2.27.0 (`teste`), com 4 cartas novas. Acabamentos animados no 2.28.0 (`teste`).
+
+**App 2.26.6 no `teste` (24/12):** álgebra com figura, 50 fáceis e figuras das lições do 2º bimestre, aprovadas.
+
 **Falas dos mascotes e figurinhas novas:** no `main` desde 24/12/2026 (app 2.26.5).
 
+**Visual Caderno de campo excluído (25/12):** app 2.31.0 (`teste`), por ordem do professor.
+
+**Relatório cifrado (F12.5) excluído dos planos (25/12):** por ordem do professor; não propor de novo.
+
+**Correções e ideias do professor (25/12):** app 2.31.1 (`teste`) com a compra dupla e a Início vazia corrigidas; verdadeiro ou falso e botões Voltar feitos no 2.32.0 (opções A aprovadas, 25/12); bolinha do Simulado no 2.33.0; troféu em 3D no 2.34.0; estrelas do Mapa cintilando e flutuando no 2.35.0; confete novo no 2.36.0; Resultado com rolagem e vibração no 2.40.0; brasão novo (15 níveis, peças e curva de XP até 18.700) no 2.41.0. Fila das 12 ideias: `HANDOFF.md`, "Ideias do professor".
+
+**26/12:** plano do Firebase aprovado com tudo A (`materiais/plano-firebase.md`), termo na escola e criação dos projetos em fevereiro de 2027 (professor). A turma começa com o arquivo exportado; a nuvem é ligada depois. N1 (regras de acesso) feita; tela do código e envio automático (N2) feitos, desligados até haver projeto. Prévia da aba Turma do painel (N3) a aprovar. Aba Turma do painel (N3, painel 1.19.0) feita. N4 (trocar de celular e usar dois, app 2.48.0) feita, com a bateria completa passando. N5 (apagar aluno e turma, cópia de segurança, painel 1.20.0) feita. Para fevereiro, com os projetos criados: teste em 2 celulares e passagem ao `main`.
+
+**26/12:** app 2.46.0 e painel 1.18.2 (`teste`): auditoria de segurança e testes. Correções no principal desde 26/12 (app 2.26.7, painel 1.18.3).
+
+**27/12:** app 2.54.0 (`teste`): voltar para onde estava e os 8 ajustes de usabilidade aprovados, com a missão extra de recomposição e as cartas mais lentas; laboratórios e jogos rápidos com plano validado (`materiais/plano-laboratorios-e-jogos.md`); laboratório novo, parte L1 (Pizza das frações e moldura), no `teste` (app 2.55.0); L2 a L6 no app 2.56.0: os 12 laboratórios reformados. App 2.56.1 e painel 1.20.4: 8 defeitos da revisão do código corrigidos. Próxima: J1 (jogos do 1º bimestre).
+
+**26/12:** app 2.49.0 (`teste`): Brasão V4. App 2.50.0: Conquistas em grade (opção A aprovada). App 2.51.0 (27/12): 36 conquistas, com as 21 novas aprovadas. App 2.52.0: 3 regras ajustadas (Caderno limpo, Volta por cima e 40 habilidades). Checklist de usabilidade no celular concluído, sem bugs (27/12). Passagem ao `main`: feita em 27/12/2026 (app 2.56.1), por ordem do professor. Falta o professor ver. Sem aluno real até fevereiro ou março.
+
+**26/12:** app 2.45.0 (`teste`): curiosidade do dia com o astronauta (ideia 11) e Brasão V3. Falta o professor ver. Só resta a ideia 12 (equipes, depende do Firebase).
+
+**26/12:** app 2.44.0 (`teste`): jogos e laboratórios em duas abas (ideia 10). Falta o professor ver.
+
+**26/12:** app 2.42.0 (`teste`): o app de teste vem com tudo liberado, a pedido do professor; na 2.43.0, o botão para alternar com o aluno começando. Falta o professor ver.
+
+
+**25/12:** tela de abertura (ideia 8, opção C) no `teste` (app 2.39.0), aguardando o professor olhar no celular.
+**25/12:** selos de conquista V2.4 no `teste` (app 2.38.0), aguardando o professor olhar no celular.
+
+**25/12:** miniaturas V2.1 dos jogos e laboratórios no `teste` (app 2.37.0), aguardando o professor olhar no celular.
 **Falta, na ordem:**
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).
 2. **Até 3 semanas antes de cada bimestre (2º ao 4º):** professor revisa as fichas; figuras nas lições.
 3. **Antes do fim do 1º bimestre:** professor define como usar a nota de participação (a ferramenta está pronta).
-4. **Sem data:** miniaturas de jogos e laboratórios; figuras nas 6 habilidades abaixo da metade com apoio visual (lista no Panorama do `HANDOFF.md`).
+4. **Sem data:** ~~miniaturas de jogos e laboratórios~~ (feitas em 25/12, app 2.29.0, no `teste`); ~~figuras nas 2 habilidades abaixo da metade com apoio visual (9N1.5 e 9N2.1)~~ (66 aprovadas em 25/12, app 2.30.0, no `teste`).

@@ -6,7 +6,39 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Um sistema do 1º grau com duas incógnitas reúne duas equações que devem ser verdadeiras ao mesmo tempo. Podemos resolvê-lo por substituição ou adição."
+        "texto": "Um sistema do 1º grau com duas incógnitas reúne duas equações que devem ser verdadeiras ao mesmo tempo. Podemos resolvê-lo por substituição ou adição.",
+        "figura": {
+          "molde": "plano_cartesiano",
+          "dados": {
+            "x": [
+              0,
+              8
+            ],
+            "y": [
+              0,
+              8
+            ],
+            "funcoes": [
+              {
+                "a": -1,
+                "b": 6
+              },
+              {
+                "a": 1,
+                "b": -2
+              }
+            ],
+            "pontos": [
+              {
+                "x": 4,
+                "y": 2,
+                "rotulo": "P"
+              }
+            ],
+            "coordenadas": true
+          },
+          "descricao": "Duas retas, x + y = 6 e x − y = 2, que se cruzam no ponto P(4, 2)."
+        }
       },
       {
         "tipo": "exemplo",

@@ -35,7 +35,7 @@
 }
 
 /* ... e cada cartão é um pedaço de folha, com a tinta de volta */
-:root[data-visual="ceu"] :is(.card, .folha-no__janela, .indicador, .trilha__item, .badge, .modal, .alternativa, .feedback, .figurinha, .trofeu-card, .lab-card, .campo :is(input, select, textarea)) {
+:root[data-visual="ceu"] :is(.card, .folha-no__janela, .indicador, .trilha__item, .badge, .modal, .alternativa, .feedback, .figurinha, .trofeu-card, .lab-card, .flashcard__face, .campo :is(input, select, textarea)) {
   --cor-texto: var(--folha-texto);
   --cor-texto-suave: var(--folha-texto-suave);
   --cor-primaria: var(--folha-primaria);
@@ -94,6 +94,8 @@
   color: var(--cor-primaria);
 }
 
+:root[data-visual="ceu"] .botao.botao--voltar { background: var(--botao-2-fundo); color: var(--botao-2-texto); }
+
 :root[data-visual="ceu"] :is(.card, .indicador, .badge, .modal, .figurinha, .trofeu-card) {
   border: 1px solid var(--card-borda);
   box-shadow: var(--sombra);
@@ -113,13 +115,12 @@
 }
 :root[data-visual="ceu"] .trilha__item--fechada,
 :root[data-visual="ceu"] .figurinha--falta,
-:root[data-visual="ceu"] .trofeu-card--falta,
-:root[data-visual="ceu"] .badge:not(.badge--conquistada) {
+:root[data-visual="ceu"] .trofeu-card--falta {
   border-style: dashed;
   box-shadow: none;
   opacity: 0.72;
 }
-:root[data-visual="ceu"] :is(.figurinha--falta, .trofeu-card--falta, .badge:not(.badge--conquistada)) {
+:root[data-visual="ceu"] :is(.figurinha--falta, .trofeu-card--falta) {
   border: 2px dashed var(--cor-borda);
 }
 

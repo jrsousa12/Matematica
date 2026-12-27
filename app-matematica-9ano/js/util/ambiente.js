@@ -5,8 +5,37 @@
 export const emTeste = (caminho) => /\/teste\//.test(caminho || '');
 export const EM_TESTE = typeof location !== 'undefined' && emTeste(location.pathname);
 
-// Nome de uma chave guardada no aparelho (localStorage): no tester ganha o prefixo "teste_".
-export const chave = (nome, teste = EM_TESTE) => (teste ? `teste_${nome}` : nome);
+// O tester tem dois modos, cada um com dados próprios: "tudo liberado" (o de sempre) e "aluno começando" (do zero,
+// com as travas de um aluno). A escolha fica nesta chave; o modo é lido ao abrir, e trocar recarrega o app.
+export const CHAVE_MODO = 'teste_mat9_modo_comum';
+const lerModo = () => { try { return localStorage.getItem(CHAVE_MODO) === '1'; } catch { return false; } };
+export const MODO_COMUM = EM_TESTE && lerModo();
+export const TUDO_LIBERADO = EM_TESTE && !MODO_COMUM;
+
+// Nome de uma chave guardada no aparelho (localStorage): no tester ganha o prefixo "teste_" (ou "teste_comum_").
+export const chave = (nome, teste = EM_TESTE, comum = MODO_COMUM) => (teste ? `teste_${comum ? 'comum_' : ''}${nome}` : nome);
+
+export function trocarModo(comum) {
+  if (comum) localStorage.setItem(CHAVE_MODO, '1');
+  else localStorage.removeItem(CHAVE_MODO);
+  history.replaceState(null, '', '#/home');
+  location.reload();
+}
+
+// Cartão "Modo de teste" das Configurações (só no tester).
+export function cartaoModoTeste(teste = EM_TESTE, comum = MODO_COMUM) {
+  if (!teste) return '';
+  const botao = (modo, texto, ligado) => `<button type="button" class="botao botao--secundario botao--compacto" data-modo-teste="${modo}" aria-pressed="${ligado}">${texto}</button>`;
+  return `<section class="card pilha-sm grade-2__inteiro"><h2>Modo de teste</h2>
+    <p class="pequeno suave">Cada modo guarda o seu próprio progresso. Trocar não apaga nada.</p>
+    <div class="opcoes-letra opcoes-2" role="group" aria-label="Modo de teste">${botao('tudo', 'Tudo liberado', !comum)}${botao('comum', 'Aluno começando', comum)}</div></section>`;
+}
+
+export function ligarModoTeste(container) {
+  container.querySelectorAll('[data-modo-teste]').forEach((b) => b.addEventListener('click', () => {
+    if (b.getAttribute('aria-pressed') !== 'true') trocarModo(b.dataset.modoTeste === 'comum');
+  }));
+}
 
 // Marca a página como tester: faixa fixa no topo e "TESTE" no título da aba.
 export function marcarAmbiente(doc = document) {
@@ -17,6 +46,13 @@ export function marcarAmbiente(doc = document) {
   const faixa = doc.createElement('div');
   faixa.className = 'faixa-teste';
   faixa.setAttribute('role', 'note');
-  faixa.textContent = 'Versão de TESTE: os dados daqui não são os do app principal.';
+  faixa.textContent = MODO_COMUM ? 'TESTE · Aluno começando' : 'Versão de TESTE: os dados daqui não são os do app principal.';
+  if (MODO_COMUM) { // o botão de volta aparece em todas as telas, até no cadastro
+    const voltar = doc.createElement('button');
+    voltar.type = 'button';
+    voltar.textContent = 'Voltar ao tudo liberado';
+    voltar.addEventListener('click', () => trocarModo(false));
+    faixa.append(voltar);
+  }
   doc.body.prepend(faixa);
 }

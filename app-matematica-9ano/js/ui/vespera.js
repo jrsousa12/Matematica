@@ -34,7 +34,7 @@ export async function render(container, params, { navegar }) {
       <p class="pequeno suave">Três passos curtos para chegar tranquilo. Faça na ordem que preferir.</p>
       ${r.sessaoEmAndamento ? '<p class="pequeno">Termine a sessão em andamento (na tela inicial) antes de começar um passo.</p>' : ''}</section>
     ${passoFichas(r.fichas)}${passoErros(r)}${passoMini(r)}
-    <a class="botao botao--fantasma" href="#/home">Voltar ao início</a></div>`;
+    <a class="botao botao--secundario botao--voltar" href="#/home">Voltar ao início</a></div>`;
   container.querySelectorAll('[data-vespera]').forEach((b) => b.addEventListener('click', async () => {
     b.disabled = true;
     const sessao = b.dataset.vespera === 'erros' ? await iniciarTreinoErros() : await iniciarMiniSimulado();

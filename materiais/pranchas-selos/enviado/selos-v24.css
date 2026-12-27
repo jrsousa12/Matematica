@@ -1,0 +1,73 @@
+/* Selos V2.4: ZERO brilhos estáticos desenhados dentro dos SVGs.
+   Bronze (1), Prata (2) e Ouro (3) ficam limpos e foscos, sem cintilância.
+   Cristal (4) e Lendário (5) recebem brilho, aura e estrelas 100% animadas via CSS. */
+
+/* Máscaras da varredura luminosa */
+.selo-area--4 .selo-area__luz,
+.selo-area--5 .selo-area__luz {
+  overflow: hidden;
+  z-index: 3;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+.selo-area--4 .selo-area__luz { -webkit-mask-image: url("../icons/selos/moldura-4-cristal.svg"); mask-image: url("../icons/selos/moldura-4-cristal.svg"); }
+.selo-area--5 .selo-area__luz { -webkit-mask-image: url("../icons/selos/moldura-5-lendario.svg"); mask-image: url("../icons/selos/moldura-5-lendario.svg"); }
+
+/* Cores de aura e raios por área (aplicadas via style="--aura-area: ..." no modal aberto) */
+.selo-area--vivo.selo-area--4 .selo-area__aura,
+.selo-area--vivo.selo-area--5 .selo-area__aura {
+  background: radial-gradient(color-mix(in srgb, var(--aura-area, #7cc4ff) 72%, transparent), transparent 68%);
+}
+.selo-area--vivo.selo-area--5 .selo-area__raios {
+  background: repeating-conic-gradient(color-mix(in srgb, var(--aura-area, #ffd23f) 45%, #ffd23f 55%) 0 8deg, transparent 8deg 24deg);
+}
+
+/* Estrelas de brilho 100% animadas sobre o selo (3 em Cristal, 5 em Lendário) */
+.selo-area--4 > b,
+.selo-area--5 > b {
+  display: block;
+  position: absolute;
+  z-index: 4;
+  left: 14%;
+  top: 22%;
+  width: 9.5%;
+  height: 9.5%;
+  background: var(--selo-estrela, #fff);
+  filter: drop-shadow(0 0 3px #fff);
+  opacity: 0;
+  transform: scale(0.1) rotate(0deg);
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+  animation: selo-pisca-v23 2.4s ease-in-out infinite;
+  pointer-events: none;
+}
+.selo-area--4 > b { width: 8.5%; height: 8.5%; }
+.selo-area--4 > b:nth-of-type(2), .selo-area--5 > b:nth-of-type(2) { left: 78%; top: 18%; animation-delay: 0.65s; }
+.selo-area--4 > b:nth-of-type(3), .selo-area--5 > b:nth-of-type(3) { left: 76%; top: 64%; animation-delay: 1.3s; }
+.selo-area--5 > b:nth-of-type(4) { left: 16%; top: 66%; animation-delay: 1.85s; }
+.selo-area--5 > b:nth-of-type(5) { left: 48%; top: 7%;  animation-delay: 1.05s; }
+
+@keyframes selo-pisca-v23 {
+  0%, 100% { opacity: 0; transform: scale(0.15) rotate(0deg); }
+  25%      { opacity: 1; transform: scale(1.05) rotate(22deg); }
+  50%      { opacity: 0.25; transform: scale(0.45) rotate(45deg); }
+  72%      { opacity: 0.95; transform: scale(0.95) rotate(68deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .selo-area--4 > b,
+  .selo-area--5 > b,
+  .selo-area__luz::after,
+  .selo-area__aura,
+  .selo-area__raios,
+  .selo-area--5 {
+    animation: none !important;
+  }
+  .selo-area--4 > b,
+  .selo-area--5 > b {
+    display: none !important;
+  }
+}

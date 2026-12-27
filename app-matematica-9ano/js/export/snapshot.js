@@ -9,20 +9,23 @@ import { montarSnapshot2, SCHEMA_VERSION_2 } from './montador-2.js';
 import { montarLiberacao } from '../motor/liberacao.js';
 import { listarDesafios } from '../db/desafio-repo.js';
 import { acessoriosGanhos, cartasDoBau } from '../db/bau-repo.js';
+import { obterEscolhas } from '../db/acabamentos-repo.js';
+import { obterFeitos } from '../db/conquistas-repo.js';
 import { lerVisual, visuaisLiberados } from '../db/preferencias.js';
 
 export const SCHEMA_VERSION = SCHEMA_VERSION_2;
 
-export async function gerarSnapshot() {
-  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja, desafios, selos, cartas, acessorios] = await Promise.all([
+// perfilNovo: só no celular que está recebendo o progresso da nuvem e ainda não tem cadastro (N4).
+export async function gerarSnapshot(perfilNovo = null) {
+  const [meta, conteudo, perfil, estado, sessoes, badges, log, preferencias, loja, desafios, selos, cartas, acessorios, acabamentos, feitos] = await Promise.all([
     obterMeta(), hab.obterMetaConteudo(), repo.obterPerfil(), hab.carregarEstado(), repo.listarSessoes(),
     repo.listarBadges(), repo.obterExportLog(), repo.obterConfig('preferencias'), repo.obterConfig('loja'), listarDesafios(),
-    repo.obterConfig('selos'), cartasDoBau(), acessoriosGanhos()
+    repo.obterConfig('selos'), cartasDoBau(), acessoriosGanhos(), obterEscolhas(), obterFeitos()
   ]);
   return montarSnapshot2({
     quando: isoLocal(),
     meta: { app_version: meta.app_version, content_version: conteudo.content_version },
-    perfil,
+    perfil: perfil ?? perfilNovo,
     progresso: estado.progresso,
     liberacao: montarLiberacao({ liberadas: estado.liberadas, calendario: estado.calendario, codigos: estado.codigos }),
     preferencias: { ...(preferencias || {}), visual: lerVisual(visuaisLiberados()) }, // visual: parte D do V6 (no principal, sempre a Constelação: P1e)
@@ -35,7 +38,9 @@ export async function gerarSnapshot() {
     loja,
     desafios,
     selos,
-    bau: { cartas, acessorios }
+    bau: { cartas, acessorios },
+    acabamentos,
+    feitos
   });
 }
 

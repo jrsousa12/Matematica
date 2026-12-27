@@ -20,16 +20,29 @@
   --cor-lousa-1: #0f1f4f;
   --cor-lousa-2: #1d3b98;
   --cor-ouro: #f6b93b;
+  --cor-aviso: #ff3b30;
+  --cor-aviso-borda: #ffffff;
   /* verde e vermelho vivos da correcao (fundo de letra branca em negrito) */
   --cor-certo-vivo: #12935f;
   --cor-errado-vivo: #d93a4e;
   --cor-sobre-certo: #ffffff;
+  /* Confete (js/ui/festa.js): 6 cores vivas, cada uma com a sua sombra */
+  --confete-1: #5ef0ff; --confete-1-sombra: #1fb6d6; --confete-2: #4ade80; --confete-2-sombra: #1f9d55;
+  --confete-3: #ffd23f; --confete-3-sombra: #e09b00; --confete-4: #ff6b6b; --confete-4-sombra: #d63a48;
+  --confete-5: #ff8ad8; --confete-5-sombra: #d4499f; --confete-6: #b49bff; --confete-6-sombra: #7d5fe0;
   --peso-titulo: 800;
   /* Baú das missões (P5d): madeira, metal e luz, iguais em todo visual e tema (a tela do baú é sempre um céu à noite) */
   --bau-madeira: #b8642a; --bau-madeira-clara: #d07a38; --bau-madeira-escura: #7a3b12;
   --bau-metal: #ffd23f; --bau-luz: #ffe45c; --bau-contorno: #0a0e33;
+  --trofeu-raio: rgba(255, 214, 90, 0.38); --trofeu-halo: rgba(255, 226, 130, 0.75);
+  /* tela de abertura (css/carga.css): segue o céu escolhido na Loja; sempre escura */
+  --carga-ceu-1: var(--ceu-1, #0b1240); --carga-ceu-2: var(--ceu-2, #1b1160); --carga-ceu-3: var(--ceu-3, #341470);
+  --carga-texto: #ffffff; --carga-texto-suave: #c9d2ff; --carga-estrela: rgba(255, 255, 255, 0.75);
+  --carga-trilho: #46539c; --carga-anel: #5ef0ff; --carga-estrela-cheia: #ffd23f; --carga-contorno: #0a0e33;
+  --carga-sinal-mais: #1fb8e8; --carga-sinal-menos: #a98aff; --carga-sinal-vezes: #2fd09d; --carga-sinal-dividir: #ff8a3d;
   --bau-ceu-1: #0b1240; --bau-ceu-2: #341470; --bau-texto: #ffffff; --bau-texto-suave: #c9d2ff;
-  --selo-brilho: #ffffffd9; --selo-estrela: #ffffff; --selo-raio: #ffd23f70; --selo-aura-azul: #7cc4ffb0; --selo-aura-lilas: #b98cffb8;
+  --selo-brilho: #ffffffd9; --selo-estrela: #ffffff; --selo-raio: #ffd23f70; 
+  --selo-aura-n: #4f8dffb8; --selo-aura-a: #a855f7b8; --selo-aura-g: #2dd4a0b8; --selo-aura-m: #ff9a3db8; --selo-aura-e: #ff5fa8b8;
   --selo-silhueta: brightness(0);
   /* Fundos dos stories da Início, com contraste 4,5 com texto branco (iguais no claro e no escuro: o visor é sempre uma tela cheia colorida) */
   --story-vermelho-1: #c81e53; --story-vermelho-2: #7a1030; --story-vermelho-3: #2a0a20;
@@ -92,6 +105,16 @@
   --fig-grade: #c9d1e3;
   --fig-fundo: #ffffff;
   --fig-alerta: #c2410c;
+
+  /* Miniaturas dos jogos e laboratórios (js/ui/miniaturas.js) */
+  --mini-fundo: #e3f6fd; --mini-grade: #bfe6f5; --mini-traco: #0a0e33;
+  --mini-noite-1: #1b1f6b; --mini-noite-2: #3a1d86;
+
+  /* Laboratórios reformados (js/ui/labs/) */
+  --lab-agora: #ffc21a; --lab-prato: #eef1fa; --lab-linha: #8791b8;
+  --lab-massa: #e0a052; --lab-borda: #a8641f; --lab-queijo: #ffd667; --lab-tomate: #d8452e;
+  --lab-certo: #1f7a4d; --lab-muda: #c2410c; --lab-sobre: #ffffff;
+  --lab-a: #2552e0; --lab-b: #c2410c; --lab-c: #1f7a4d; --lab-d: #7a3fc0;
 
   /* Imagem da ficha-resumo (js/ui/ficha-imagem.js): sempre papel claro, também no tema escuro */
   --ficha-papel: #ffffff; --ficha-tinta: #1a1f36; --ficha-tinta-suave: #5a6390; --ficha-caixa: #eef4fb;

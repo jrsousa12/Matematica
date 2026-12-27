@@ -32,6 +32,8 @@ ok((await A.ler('respostas'))[0].resposta === '-1/4', 'guarda exatamente o que f
 // ---- Verdadeiro ou falso (e figura na mesma questão, se houver)
 await sessaoCom(['9N1.8_q001']);
 ok((await page.locator('[data-formato]').getAttribute('data-formato')) === 'verdadeiro_falso', 'verdadeiro ou falso mostra dois botões');
+const blocos = await page.$$eval('.alternativas--vf .alternativa', (l) => l.map((e) => e.getBoundingClientRect()).map((r) => [Math.round(r.width), Math.round(r.height)]));
+ok(blocos.length === 2 && blocos[0].join() === blocos[1].join() && blocos[0][1] >= 116, `verdadeiro ou falso: blocos iguais e altos (${blocos.join(' e ')})`);
 const vf = await A.ler('questoes_hab', '9N1.8_q001');
 await page.click(`.alternativa[data-valor="${vf.correta ? 'F' : 'V'}"]`); await page.waitForSelector('#proxima');
 ok((await page.locator('.feedback--erro').count()) === 1, 'resposta errada mostra a correção');
@@ -79,7 +81,8 @@ await B.abrir('#/mapa');
 await B.page.click('#bloco-codigo summary');
 await B.page.fill('#codigo', 'L-2222'); await B.page.click('#form-codigo button'); await B.page.waitForTimeout(300);
 ok((await B.page.locator('#erro-codigo').innerText()).includes('não confere'), 'código errado é recusado');
-await B.page.fill('#codigo', codigoLiberacao(3).toLowerCase()); await B.page.click('#form-codigo button'); await B.page.waitForTimeout(500);
+await B.page.fill('#codigo', codigoLiberacao(3).toLowerCase()); await B.page.click('#form-codigo button');
+await B.page.locator('a[data-habilidade]').nth(2).waitFor({ timeout: 10000 }).catch(() => {});
 ok((await B.page.locator('a[data-habilidade]').count()) === 3, 'código libera as 3 primeiras habilidades');
 await B.abrir('#/home');
 await B.page.locator('[data-acao=missao]').first().waitFor({ timeout: 10000 }).catch(() => {}); // espera a tela, não um tempo fixo

@@ -23,7 +23,7 @@ export async function htmlPar() {
   }
   if (concluidos.length) {
     selos = `<section class="pilha-sm grade-2__inteiro" data-par="concluido"><h2>Desafios concluídos</h2><div class="grupo-badges">${concluidos.map((c) => `
-      <div class="badge selo badge--conquistada" data-desafio-concluido="${c.bimestre}"><strong>Desafio concluído</strong>
+      <div class="badge badge--conquistada" data-desafio-concluido="${c.bimestre}"><strong>Desafio concluído</strong>
         <span>${c.bimestre}º bimestre, melhor nota ${c.nota}%</span></div>`).join('')}</div></section>`;
   }
   return { cartao, concluidos: selos };

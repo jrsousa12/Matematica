@@ -99,6 +99,8 @@ export function juntar(migradas, existentes = [], antiga = /^b\d{2}_q\d{2}$/) {
     const velho = porId.get(m.id);
     const extras = Object.entries(velho || {}).filter(([k]) => !(k in m));
     const junto = extras.length ? { ...m, ...Object.fromEntries(extras) } : m;
+    // Figura posta depois numa questão antiga (aprovar-figuras.mjs) fica, com o enunciado feito para ela.
+    if (velho?.figura && !m.figura && velho.enunciado) Object.assign(junto, { enunciado: velho.enunciado, contextualizada: velho.contextualizada });
     // Figura posta depois numa tela da lição (figura-em-licao.mjs) fica, enquanto o texto da tela for o mesmo.
     if (!junto.telas || !velho?.telas) return junto;
     return { ...junto, telas: junto.telas.map((t, i) => (velho.telas[i]?.figura && velho.telas[i].texto === t.texto ? { ...t, figura: velho.telas[i].figura } : t)) };

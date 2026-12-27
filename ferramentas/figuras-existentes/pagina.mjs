@@ -1,0 +1,54 @@
+// Página de revisão das figuras (vira artefato para o professor): cada cartão mostra antes, depois, a figura e as alternativas,
+// com o botão Tirar e a resposta pronta para copiar ("aprovado menos ..."). Função pura; o comando é ferramentas/pagina-figuras.mjs.
+import { desenhar } from '../../app-matematica-9ano/js/figuras/figuras.js';
+import { NOME_TIPO } from '../conteudo/descrever-tipos.mjs';
+
+const DIF = { facil: 'fácil', media: 'média', dificil: 'difícil' };
+
+const respostas = (q) => {
+  if (q.tipo === 'numerica') return `<p class="gab">Resposta: ${q.resposta}</p>`;
+  if (q.tipo === 'verdadeiro_falso') return `<p class="gab">Resposta: ${q.correta ? 'verdadeiro' : 'falso'}</p>`;
+  return `<ul class="alts">${q.alternativas.map((a, i) => { const l = 'ABCD'[i], certa = l === q.correta; return `<li${certa ? ' class="certa"' : ''}>${l}) ${a}${certa ? ' (certa)' : ''}</li>`; }).join('')}</ul>`;
+};
+
+export function cartao(q, antes) {
+  return `<article class="cartao" data-id="${q.id}"><div class="topo"><span class="etq">${q.id} · ${NOME_TIPO[q.tipo]} · ${DIF[q.dificuldade]}</span>`
+    + `<button class="tirar" type="button" aria-pressed="false">Tirar</button></div><p class="antes"><span>Antes:</span> ${antes.enunciado}</p>`
+    + `<p class="enun">${q.enunciado}</p><div class="fig">${desenhar(q.figura).svg}</div>${respostas(q)}</article>`;
+}
+
+// grupos = [{ habilidade, novas, antes, comVisual, total }]
+export function paginaDasFiguras({ titulo, grupos, estilo, toque }) {
+  const n = grupos.reduce((s, g) => s + g.novas.length, 0), nomes = grupos.map((g) => g.habilidade);
+  const secoes = grupos.map((g) => {
+    const depois = g.comVisual + g.novas.length;
+    return `<section class="band" id="h${g.habilidade}"><h2>${g.habilidade}</h2><p class="mut">Com figura: de ${g.comVisual} para ${depois} das ${g.total} questões. A meta é ${Math.ceil(g.total / 2)}, então dá para tirar até ${Math.max(0, depois - Math.ceil(g.total / 2))} sem sair dela.</p>`
+      + `<div class="grade">\n${g.novas.map((q) => cartao(q, g.antes.find((a) => a.id === q.id))).join('\n')}\n</div></section>`;
+  });
+  return `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${titulo}</title>
+<meta name="claude:search" content="Revisão de ${n} questões de matemática do 9º ano que ganham figura (${nomes.join(' e ')}): enunciado antes e depois, figura, resposta e botão para tirar.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600&family=Lilita+One&display=swap" rel="stylesheet">
+<style>
+${estilo}</style>
+</head>
+<body data-chave="revisao-${nomes.join('-')}-${n}">
+<div class="band"><h1>${titulo}</h1><p class="mut">${n} questões ganham figura. O gabarito, as alternativas e as explicações não mudam; só o enunciado. Toque em “Tirar” no que não quiser e copie a resposta no fim da tela.</p>
+<nav>${grupos.map((g) => `<a href="#h${g.habilidade}">${g.habilidade} <span>${g.novas.length}</span></a>`).join('')}</nav></div>
+${secoes.join('\n')}
+<div class="barra" role="region" aria-label="Sua resposta">
+  <p>Sua resposta: <b id="resposta">aprovado</b></p>
+  <button class="copiar" id="copiar" type="button">Copiar resposta</button>
+</div>
+<script>
+${toque}</script>
+</body>
+</html>
+`;
+}

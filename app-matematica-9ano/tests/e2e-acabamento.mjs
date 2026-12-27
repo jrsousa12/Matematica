@@ -39,6 +39,7 @@ for (const esquema of ['light', 'dark']) {
   await page.click('#proxima');
   await P.responderSessao(() => true);
   await page.waitForSelector('.indicador--xp', { timeout: 8000 });
+  await page.waitForSelector('.indicador--brilha', { state: 'attached', timeout: 15000 }).catch(() => {}); // a rolagem revela uma parte por vez
   ok(await page.locator('.indicador--brilha').count() === 1, `${esquema}: cartão de XP com brilho no Resultado`);
   await page.waitForTimeout(1500);
   const xpFim = await page.$eval('.indicador--xp strong', (e) => e.textContent);

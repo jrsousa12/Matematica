@@ -24,9 +24,11 @@ test('toda habilidade do conteúdo cai numa das 5 áreas, e as 5 existem', () =>
   assert.equal(areaDaHabilidade('9X1.1'), null);
 });
 
-test('os 10 desenhos existem e estão na lista do modo avião', () => {
+test('os 50 desenhos (centro e moldura por área e nível) existem e estão na lista do modo avião', () => {
   const sw = readFileSync(new URL('../sw.js', import.meta.url), 'utf8');
-  const nomes = [...AREAS_SELOS.map((a) => `centro-${a.desenho}`), 'moldura-1-bronze', 'moldura-2-prata', 'moldura-3-ouro', 'moldura-4-cristal', 'moldura-5-lendario'];
+  const niveis = ['1-bronze', '2-prata', '3-ouro', '4-cristal', '5-lendario'];
+  const nomes = AREAS_SELOS.flatMap((a) => niveis.flatMap((n) => [`centro-${a.desenho}-${n}`, `moldura-${a.desenho}-${n}`]));
+  assert.equal(nomes.length, 50);
   for (const n of nomes) {
     assert.ok(existsSync(new URL(`../icons/selos/${n}.svg`, import.meta.url)), n);
     assert.ok(sw.includes(`'icons/selos/${n}.svg'`), `sw.js: ${n}`);

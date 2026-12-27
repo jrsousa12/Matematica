@@ -41,7 +41,7 @@ export async function telaEsqueci(container, aluno, { aoVoltar, aoEntrar }) {
         </div>
         <button class="botao" type="submit">Criar senha nova</button>
       </form>`}
-      <button type="button" class="botao botao--fantasma" data-acao="voltar">Voltar</button>
+      <button type="button" class="botao botao--secundario botao--voltar" data-acao="voltar">Voltar</button>
       <p class="pequeno suave centro">Seu progresso continua guardado.</p>
     </div>`;
   container.querySelector('[data-acao="voltar"]').addEventListener('click', aoVoltar);

@@ -1,4 +1,6 @@
-// XP, moedas, niveis e os 15 badges (P5e: constância de 60 dias e superação). Funcoes puras, sem acesso ao banco.
+// XP, moedas, niveis e quais conquistas a sessão deu (textos e metas em conquistas-lista.js). Funcoes puras, sem acesso ao banco.
+
+import { BADGES } from './conquistas-lista.js';
 
 export const XP = {
   acerto: 10,
@@ -18,43 +20,13 @@ export const MOEDAS = {
   simulado: 10
 };
 
-export const CURVA_NIVEIS = [0, 100, 250, 500, 850, 1300, 1900, 2600, 3500, 4500];
+// 15 níveis para o ano letivo inteiro (25/12/2026).
+export const CURVA_NIVEIS = [0, 150, 400, 750, 1200, 1800, 2600, 3600, 4800, 6200, 7900, 9900, 12300, 15200, 18700];
 
-export const BADGES = [
-  { id: 'primeiro_passo', titulo: 'Primeiro passo', descricao: 'Concluiu a primeira missão.' },
-  { id: 'streak_3', titulo: 'Sequência de 3', descricao: '3 dias seguidos de missão.' },
-  { id: 'streak_7', titulo: 'Sequência de 7', descricao: '7 dias seguidos de missão.' },
-  { id: 'streak_14', titulo: 'Sequência de 14', descricao: '14 dias seguidos de missão.' },
-  { id: 'streak_30', titulo: 'Sequência de 30', descricao: '30 dias seguidos de missão.' },
-  { id: 'streak_60', titulo: 'Sequência de 60', descricao: '60 dias seguidos de missão.' },
-  { id: 'medalha_bronze', titulo: 'Medalha de bronze', descricao: '60% nas últimas 10 de uma habilidade.' },
-  { id: 'medalha_prata', titulo: 'Medalha de prata', descricao: 'Dominou uma habilidade (80% com 20 questões).' },
-  { id: 'medalha_ouro', titulo: 'Medalha de ouro', descricao: 'Manteve o domínio depois da revisão de 21 dias.' },
-  { id: 'dominadas_3', titulo: '3 habilidades', descricao: 'Dominou 3 habilidades.' },
-  { id: 'dominadas_5', titulo: '5 habilidades', descricao: 'Dominou 5 habilidades.' },
-  { id: 'pratica_perfeita', titulo: 'Prática perfeita', descricao: '100% de acerto em uma prática.' },
-  { id: 'sequencia_10', titulo: '10 em sequência', descricao: '10 acertos seguidos.' },
-  { id: 'virou_o_jogo', titulo: 'Virou o jogo', descricao: 'Acerte uma questão que você já errou 2 vezes.' },
-  { id: 'caderno_limpo', titulo: 'Caderno limpo', descricao: 'Esvazie o caderno de erros (depois de ter errado 3 questões ou mais).' }
-];
-
-// Grupos do Perfil (P5e): constância, superação e as de habilidades/prática.
-export const GRUPOS_BADGES = [
-  { id: 'constancia', titulo: 'Constância', legenda: 'dias seguidos de missão', ids: ['streak_3', 'streak_7', 'streak_14', 'streak_30', 'streak_60'] },
-  { id: 'superacao', titulo: 'Superação', legenda: 'voltar ao que errou', ids: ['virou_o_jogo', 'caderno_limpo'] },
-  { id: 'habilidades', titulo: 'Habilidades e prática', legenda: 'as outras conquistas',
-    ids: ['primeiro_passo', 'medalha_bronze', 'medalha_prata', 'medalha_ouro', 'dominadas_3', 'dominadas_5', 'pratica_perfeita', 'sequencia_10'] }
-];
+export { BADGES, GRUPOS_BADGES } from './conquistas-lista.js';
 
 export const DIAS_CONSTANCIA = [3, 7, 14, 30, 60];
-export const ERROS_PARA_CADERNO_LIMPO = 3;
 export const ERROS_PARA_VIRAR_O_JOGO = 2;
-
-// Quantas questões erradas (distintas) já aparecem nas respostas, fora da diagnóstica e do chefão.
-export function questoesJaErradas(respostas) {
-  return new Set(respostas.filter((r) => r.correta === false && r.origem !== 'diagnostica' && r.origem !== 'chefao')
-    .map((r) => r.questao_id)).size;
-}
 
 // Respostas certas da sessão em questões que já tinham pelo menos 2 erros antes dela (P5e, "Virou o jogo").
 export function viradasDaSessao(respostas, sessaoId) {
@@ -127,12 +99,10 @@ export function avaliarBadges(contexto, jaConquistadas) {
   if (medalhas.some((m) => m >= 3)) add('medalha_ouro');
   const dominadas = medalhas.filter((m) => m >= 2).length;
   if (dominadas >= 3) add('dominadas_3');
-  if (dominadas >= 5) add('dominadas_5');
   if (missaoConcluida && totalSessao >= 3 && acertosSessao === totalSessao) add('pratica_perfeita');
   if ((progresso.sequencia_acertos || 0) >= 10) add('sequencia_10');
-  // superacao (P5e): só vem preenchida ao concluir uma sessão { viradas, cadernoVazio, errosJaFeitos }
+  // superacao (P5e): só vem preenchida ao concluir uma sessão { viradas }
   if (superacao?.viradas > 0) add('virou_o_jogo');
-  if (superacao?.cadernoVazio && superacao.errosJaFeitos >= ERROS_PARA_CADERNO_LIMPO) add('caderno_limpo');
   return novas;
 }
 

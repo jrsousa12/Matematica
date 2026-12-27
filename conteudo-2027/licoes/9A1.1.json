@@ -6,7 +6,22 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Resolver uma equação do 1º grau é encontrar o valor da incógnita que mantém a balança em equilíbrio, isolando a letra com operações inversas nos dois lados."
+        "texto": "Resolver uma equação do 1º grau é encontrar o valor da incógnita que mantém a balança em equilíbrio, isolando a letra com operações inversas nos dois lados.",
+        "figura": {
+          "molde": "balanca",
+          "dados": {
+            "esquerda": [
+              "x",
+              "x",
+              3
+            ],
+            "direita": [
+              11
+            ],
+            "valorX": 4
+          },
+          "descricao": "Balança em equilíbrio: duas caixas x e um peso de 3 de um lado, peso de 11 do outro."
+        }
       },
       {
         "tipo": "exemplo",

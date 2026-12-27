@@ -6,7 +6,7 @@ import { db } from './schema.js';
 
 const TABELAS_DO_ALUNO = ['sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'badges'];
 const UNICAS = ['progresso', 'export_log_aluno', 'liberacao_aluno'];
-const TODAS = ['alunos', ...UNICAS, ...TABELAS_DO_ALUNO];
+export const TABELAS = ['alunos', ...UNICAS, ...TABELAS_DO_ALUNO];
 
 // Resumos de bimestres encerrados: um por questão (se vier repetido, soma).
 function juntarResumos(lista) {
@@ -21,7 +21,7 @@ function juntarResumos(lista) {
   return [...por.values()];
 }
 
-const tabelas = () => TODAS.map((nome) => db[nome]);
+const tabelas = () => TABELAS.map((nome) => db[nome]);
 
 // Converte o snapshot do app do aluno nas linhas do banco do painel.
 export function snapshotParaLinhas(s, importadoEm) {
@@ -36,6 +36,7 @@ export function snapshotParaLinhas(s, importadoEm) {
       app_version: s.app_version ?? null,
       content_version: s.content_version ?? null,
       convertido_de: s.convertido_de ?? null,
+      origem: s.origem ?? 'arquivo', // 'nuvem' ou 'arquivo'
       importado_em: importadoEm
     },
     progresso: { ...s.progresso, ra },
@@ -59,7 +60,7 @@ export async function lerAlunoCompleto(ra) {
   return dados;
 }
 
-async function apagarAluno(ra) {
+export async function apagarAluno(ra) {
   await db.alunos.delete(ra);
   for (const nome of UNICAS) await db[nome].delete(ra);
   for (const nome of TABELAS_DO_ALUNO) await db[nome].where('ra').equals(ra).delete();

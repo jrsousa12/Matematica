@@ -1,0 +1,49 @@
+/* Movimento da figurinha ou carta aberta (acabamentos Vitral V4.1 e Metálico V4.2 do professor, 25/12/2026).
+   Só o desenho grande do detalhe tem a classe .colecao-viva; na coleção, tudo parado.
+   O modo leve e o "reduzir movimento" param tudo (css/configuracoes.css): por isso a faixa de luz começa invisível. */
+
+.colecao-viva { --corre: 120px; --sobe: -34px; display: block; width: 160px; height: 160px; }
+.colecao-viva--carta { --corre: 195px; --sobe: -56px; }
+
+.colecao-viva :is(.anim-rosacea, .anim-onda, .anim-brilho) { transform-box: fill-box; transform-origin: center; }
+.colecao-viva .anim-faixa { opacity: 0; animation: colecao-faixa 5.2s cubic-bezier(.35, 0, .25, 1) infinite; }
+.colecao-viva .anim-faixa--gold { animation-duration: 4.8s; animation-timing-function: ease-in-out; }
+.colecao-viva .anim-rosacea { animation: colecao-gira 36s linear infinite; }
+.colecao-viva .anim-onda { animation: colecao-gira 42s linear infinite; }
+.colecao-viva .anim-onda--2 { animation-duration: 56s; animation-direction: reverse; }
+.colecao-viva .anim-prisma { animation: colecao-prisma 6.4s ease-in-out infinite; }
+.colecao-viva .anim-prisma--2 { animation-delay: 3.2s; }
+.colecao-viva .anim-aro { animation: colecao-aro 5.6s linear infinite; }
+.colecao-viva .anim-brilho { animation: colecao-brilho 2.8s ease-in-out infinite; }
+.colecao-viva .anim-brilho--2 { animation-duration: 3.4s; animation-delay: .9s; }
+.colecao-viva .anim-brilho--3 { animation-duration: 3.1s; animation-delay: 1.7s; }
+.colecao-viva .anim-brilho--4 { animation-duration: 3.8s; animation-delay: 2.3s; }
+.colecao-viva .anim-poeira { animation: colecao-poeira 4.2s ease-in-out infinite; }
+.colecao-viva .anim-poeira--2 { animation-duration: 4.8s; animation-delay: 1.1s; }
+.colecao-viva .anim-poeira--3 { animation-duration: 3.9s; animation-delay: 2.3s; }
+.colecao-viva .anim-poeira--4 { animation-duration: 5.1s; animation-delay: .6s; }
+.colecao-viva .anim-poeira--5 { animation-duration: 4.5s; animation-delay: 1.7s; }
+.colecao-viva .anim-poeira--6 { animation-duration: 3.7s; animation-delay: 2.9s; }
+
+/* Tocar no desenho apressa a luz */
+.colecao-viva:is(:hover, :active) .anim-faixa { animation-duration: 2.2s; }
+.colecao-viva:is(:hover, :active) .anim-aro { animation-duration: 2.6s; }
+
+@keyframes colecao-faixa {
+  0% { transform: translateX(calc(var(--corre) * -.92)); opacity: 0; }
+  12% { opacity: .9; }
+  48%, 100% { transform: translateX(var(--corre)); opacity: 0; }
+}
+@keyframes colecao-gira { to { transform: rotate(360deg); } }
+@keyframes colecao-prisma { 0%, 100% { opacity: .22; } 50% { opacity: .52; } }
+@keyframes colecao-aro { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes colecao-brilho {
+  0%, 100% { opacity: .28; transform: scale(.78); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+@keyframes colecao-poeira {
+  0% { transform: translateY(10px); opacity: 0; }
+  20% { opacity: .9; }
+  80% { opacity: .65; }
+  100% { transform: translateY(var(--sobe)); opacity: 0; }
+}

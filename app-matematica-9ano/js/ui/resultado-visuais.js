@@ -1,17 +1,7 @@
-// Desenho do topo do Resultado nos visuais Caderno (nota a caneta vermelha, como na folha corrigida) e Arquipélago
+// Desenho do topo do Resultado no visual Arquipélago
 // (ilha com uma bandeirinha por acerto e o barco chegando; baú aberto na prática perfeita). A Constelação não usa:
 // lá o topo são as estrelinhas do progresso. Só decoração (aria-hidden): o número de acertos está no título.
 // Cores e letra só por classe (css/resultado-visuais.css).
-
-function nota(r) {
-  const perfeita = r.total && r.acertos === r.total;
-  return `<svg class="rv rv--caderno" viewBox="0 0 160 84" width="160" height="84" aria-hidden="true">
-    <ellipse class="rv-circulo" cx="80" cy="42" rx="46" ry="30" transform="rotate(-6 80 42)"/>
-    <text class="rv-nota" x="80" y="54" text-anchor="middle">${r.acertos}/${r.total}</text>
-    <path class="rv-rabisco" d="M44 76q12-6 24 0t24 0 24 0"/>
-    ${perfeita ? '<path class="rv-estrela" d="M136 14l3 7 7 .6-5.4 4.6 1.7 7-6.3-3.8-6.3 3.8 1.7-7L126 21.6l7-.6z"/>' : ''}
-  </svg>`;
-}
 
 function ilha(r) {
   const n = Math.min(r.acertos, 10);
@@ -34,7 +24,6 @@ function ilha(r) {
 }
 
 export function cabecalhoResultado(visual, r) {
-  if (visual === 'caderno') return nota(r);
   if (visual === 'arquipelago') return ilha(r);
   return '';
 }

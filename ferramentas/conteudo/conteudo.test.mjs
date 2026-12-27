@@ -157,6 +157,12 @@ test('leia_mais (F4.6): lista de 1 a 8 parágrafos, até 350 palavras, destaque 
   assert.equal(conferirLicaoNova({ ...lic, leia_mais: ['ok'] }, ctx).some((p) => p.includes('leia_mais')), false);
 });
 
+test('juntar: figura posta depois numa questão antiga fica, com o enunciado feito para ela; o resto vem da migração', () => {
+  const figura = { molde: 'tabela', dados: {} };
+  const [r] = juntar([{ id: 'b01_q02', enunciado: 'Calcule 1 + 1.', contextualizada: false, correta: 'B' }], [{ id: 'b01_q02', enunciado: 'A tabela mostra...', contextualizada: true, correta: 'A', figura }]);
+  assert.deepEqual(r, { id: 'b01_q02', enunciado: 'A tabela mostra...', contextualizada: true, correta: 'B', figura });
+});
+
 test('juntar: migrar de novo guarda campo que entrou depois (ex.: leia_mais) e mantém as novas', () => {
   const migradas = [{ id: 'b01', titulo: 'Novo título' }];
   const existentes = [{ id: 'b01', titulo: 'Velho', leia_mais: ['texto'] }, { id: '9N1.5_l01', titulo: 'Nova' }];

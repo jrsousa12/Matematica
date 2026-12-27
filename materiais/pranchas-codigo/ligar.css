@@ -1,0 +1,32 @@
+/* Só o que a tela nova acrescenta ao visual do app. */
+.ligar__topo { display: grid; grid-template-columns: 92px minmax(0, 1fr); align-items: center; gap: var(--esp-3); }
+.ligar__topo .ligar__astro { height: 108px; }
+.ligar__astro { display: block; }
+.ligar__topo h1, .ligar__fim h1 { margin: 0; }
+.ligar__topo p, .ligar__fim p { margin: 4px 0 0; color: var(--ceu-texto-suave); }
+.ligar h1:focus { outline: none; }
+.campo input.ligar__codigo {
+  height: 60px; padding-inline: 4px; text-align: center; font-weight: 700; font-size: clamp(16px, 5.1vw, 21px); letter-spacing: 0.02em;
+}
+.campo input.ligar__codigo::placeholder { font-weight: 500; opacity: 0.55; }
+.campo input.ligar__codigo[aria-invalid="true"] { border-color: var(--cor-erro) !important; }
+.ligar__grupos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 6px; }
+.ligar__grupos i { height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--cor-primaria) var(--p, 0%), var(--cor-borda) var(--p, 0%)); }
+.ligar__erro { margin: 0; padding: var(--esp-3); border-radius: var(--raio-sm); background: var(--cor-erro-suave); color: var(--cor-erro); font-weight: 600; font-size: var(--texto-sm); }
+.ligar__erro--calmo { background: var(--cor-alerta-suave); color: var(--cor-alerta); }
+.ligar__vai { display: grid; gap: var(--esp-2); margin: 0; padding: 0; list-style: none; }
+.ligar__vai li, .ligar__estado { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: var(--esp-2); align-items: start; }
+.ligar__vai .icone, .ligar__estado .icone { width: 26px; height: 26px; }
+.ligar__estado p { margin: 0; }
+.ligar__quem { margin: 0; padding: var(--esp-3); border-radius: var(--raio-sm); background: var(--cor-primaria-suave); text-align: center; }
+.ligar__quem strong { display: block; font-family: var(--fonte-titulo); font-size: 30px; line-height: 1.15; color: var(--cor-primaria); }
+.ligar__fim { text-align: center; }
+.ligar__fim .ligar__astro { width: 170px; height: 200px; margin: 8px auto 4px; }
+.ligar .card .botao + .botao { margin-top: 6px; }
+#ajuda-ligar { margin-top: 4px !important; }
+#ajuda-ligar:empty { display: none; }
+.botao[disabled] { cursor: not-allowed; }
+.ligar__gira { display: inline-block; width: 18px; height: 18px; margin-right: 8px; vertical-align: -3px; border: 3px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: ligar-gira 0.9s linear infinite; }
+@keyframes ligar-gira { to { transform: rotate(1turn); } }
+.ligar__outras summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--cor-primaria); }
+@media (prefers-reduced-motion: reduce) { .ligar__gira { animation: none; } }

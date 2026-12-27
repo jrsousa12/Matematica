@@ -6,7 +6,14 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Probabilidade mede a chance de um evento acontecer em um experimento aleatório: dividimos o número de casos favoráveis pelo total de casos igualmente possíveis."
+        "texto": "Probabilidade mede a chance de um evento acontecer em um experimento aleatório: dividimos o número de casos favoráveis pelo total de casos igualmente possíveis.",
+        "figura": {
+          "molde": "sorteio",
+          "dados": {
+            "objeto": "dado"
+          },
+          "descricao": "As seis faces de um dado, todas com a mesma chance."
+        }
       },
       {
         "tipo": "exemplo",
@@ -82,11 +89,35 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Experimento aleatório é aquele cujo resultado não dá para prever, como lançar um dado. O conjunto de todos os resultados possíveis é o espaço amostral."
+        "texto": "Experimento aleatório é aquele cujo resultado não dá para prever, como lançar um dado. O conjunto de todos os resultados possíveis é o espaço amostral.",
+        "figura": {
+          "molde": "sorteio",
+          "dados": {
+            "objeto": "moeda"
+          },
+          "descricao": "As duas faces de uma moeda: o espaço amostral tem cara e coroa."
+        }
       },
       {
         "tipo": "ideia",
-        "texto": "Se todos os resultados têm a mesma chance, a probabilidade de um evento é o número de resultados favoráveis dividido pelo número de resultados possíveis."
+        "texto": "Se todos os resultados têm a mesma chance, a probabilidade de um evento é o número de resultados favoráveis dividido pelo número de resultados possíveis.",
+        "figura": {
+          "molde": "sorteio",
+          "dados": {
+            "objeto": "urna",
+            "bolas": [
+              {
+                "cor": "vermelha",
+                "quantidade": 3
+              },
+              {
+                "cor": "azul",
+                "quantidade": 5
+              }
+            ]
+          },
+          "descricao": "Urna com 3 bolas vermelhas e 5 azuis: 8 resultados possíveis."
+        }
       },
       {
         "tipo": "exemplo",

@@ -1,21 +1,12 @@
 // Telas "Privacidade e responsáveis" (F1.5) e "Fontes de referência" (F1.6), abertas pelo Perfil: #/sobre/privacidade e #/sobre/fontes.
 // Os textos são propostas e seguem o termo de autorização (materiais/termo-lgpd.md); o professor revisa antes da turma.
+import { htmlAvisoDados } from './aviso-dados.js';
 
-const PRIVACIDADE = `
+const PRIVACIDADE = () => `
   <section class="card pilha-sm">
-    <h2>O que fica guardado</h2>
-    <p class="pequeno">O nome do estudante, um código de identificação criado pelo próprio app, as respostas, os pontos,
-      as moedas e as medalhas ficam salvos <strong>no celular</strong> do estudante e só saem de lá quando ele exporta o arquivo.</p>
-  </section>
-  <section class="card pilha-sm">
-    <h2>O que o app não coleta</h2>
-    <p class="pequeno">O app <strong>não coleta e-mail, telefone, fotos ou localização</strong>, não usa cadastro em site
-      e não tem anúncios. Depois do primeiro acesso, funciona sem internet.</p>
-  </section>
-  <section class="card pilha-sm">
-    <h2>O que vai ao professor</h2>
-    <p class="pequeno">Uma vez por semana, o estudante exporta um arquivo e entrega ao professor. O arquivo serve só para
-      o acompanhamento pedagógico da turma. Não há ranking nem exposição pública.</p>
+    <h2>Aviso de privacidade</h2>
+    ${htmlAvisoDados()}
+    <p class="pequeno">O app não usa cadastro em site e não tem anúncios. Depois do primeiro acesso, funciona sem internet.</p>
   </section>
   <section class="card pilha-sm">
     <h2>Autorização e controle</h2>
@@ -40,7 +31,7 @@ export async function render(container, params = []) {
   container.innerHTML = `
     <div class="pilha">
       <h1>${fontes ? 'Fontes de referência' : 'Privacidade e responsáveis'}</h1>
-      ${fontes ? cartoesFontes() : PRIVACIDADE}
+      ${fontes ? cartoesFontes() : PRIVACIDADE()}
     </div>`;
 }
 

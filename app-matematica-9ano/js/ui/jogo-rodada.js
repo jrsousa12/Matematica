@@ -8,6 +8,7 @@
 
 import { novaRodada, itemAtual, responder, avancar, pontosDaRodada } from '../motor/jogo-rodada.js';
 import { gravarPartida } from '../db/jogos-repo.js';
+import { avisarConquistas } from './conquista-aviso.js';
 import { ICONES } from './icones.js';
 import { tocarSe } from './som.js';
 import { confete } from './festa.js';
@@ -56,7 +57,7 @@ export function telaFim(r, titulo, fim) {
       ${recorde}${moedas}
     </section>
     <button type="button" class="botao" id="jogo-de-novo">Jogar de novo</button>
-    <button type="button" class="botao botao--secundario" data-ir-jogos>Voltar aos jogos</button>
+    <button type="button" class="botao botao--secundario botao--voltar" data-ir-jogos>Voltar aos jogos</button>
   </div>`;
 }
 
@@ -89,8 +90,9 @@ export function jogarRodada(container, { jogo, titulo, sortear, desenharItem }) 
     const fim = await gravarPartida({ jogo, pontos: pontosDaRodada(r), total: r.itens.length });
     container.innerHTML = telaFim(r, titulo, fim);
     tocarSe(SESSAO_JOGO, fim.recorde ? 'nivel' : 'moedas');
-    if (fim.recorde) confete(container);
+    if (fim.recorde) confete();
     ligarSaida(container);
+    avisarConquistas('usados', jogo);
     container.querySelector('#jogo-de-novo').addEventListener('click', () => jogarRodada(container, { jogo, titulo, sortear, desenharItem }));
   };
 

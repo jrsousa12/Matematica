@@ -1,5 +1,5 @@
 /* Imagem da questão (Fase 6, passo 6.1e): moldura clara, toque para ampliar, caixa da descrição e tela cheia.
-   Cores só por tokens (--imagem-*, definidos em tokens.css), iguais nos 3 visuais, claro e escuro. */
+   Cores só por tokens (--imagem-*, definidos em tokens.css), iguais em todos os visuais, claro e escuro. */
 .figura--imagem { margin: 0 0 var(--esp-3); }
 .imagem-toque {
   display: block; width: 100%; padding: var(--esp-2); cursor: zoom-in;

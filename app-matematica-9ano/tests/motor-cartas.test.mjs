@@ -1,22 +1,21 @@
 // Cartas colecionáveis (F7.6): regras puras e o arquivo de dados js/data/cartas.json.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { contarAcertos, cartasDesbloqueadas, cartasNovas, cartasQueFaltam, proximaCarta, rankingAparelho } from '../js/motor/cartas.js';
 
 const { cartas } = JSON.parse(readFileSync(new URL('../js/data/cartas.json', import.meta.url), 'utf8'));
 
-test('dados: 15 cartas, ids e metas sem repetir, metas de 10 a 1000, desenho existente e diferente', () => {
-  assert.equal(cartas.length, 15);
-  assert.equal(new Set(cartas.map((c) => c.id)).size, 15);
-  assert.equal(new Set(cartas.map((c) => c.meta)).size, 15);
-  assert.equal(Math.min(...cartas.map((c) => c.meta)), 10);
+test('dados: 19 cartas, ids e metas sem repetir, metas de 40 a 1000, desenho diferente em cada uma', () => {
+  assert.equal(cartas.length, 19);
+  assert.equal(new Set(cartas.map((c) => c.id)).size, 19);
+  assert.equal(new Set(cartas.map((c) => c.meta)).size, 19);
+  assert.equal(Math.min(...cartas.map((c) => c.meta)), 40);
   assert.equal(Math.max(...cartas.map((c) => c.meta)), 1000);
   for (const c of cartas) {
-    for (const k of ['nome', 'epoca', 'tema', 'fato']) assert.ok(c[k], `${c.id} sem ${k}`);
-    assert.ok(existsSync(new URL(`../${c.imagem}`, import.meta.url)), `${c.id}: falta o desenho ${c.imagem}`);
+    for (const k of ['nome', 'epoca', 'tema', 'fato', 'desenho']) assert.ok(c[k], `${c.id} sem ${k}`);
   }
-  assert.equal(new Set(cartas.map((c) => c.imagem)).size, 15);
+  assert.equal(new Set(cartas.map((c) => c.desenho)).size, 19);
 });
 
 test('contarAcertos ignora erros e a diagnóstica', () => {
@@ -24,18 +23,18 @@ test('contarAcertos ignora erros e a diagnóstica', () => {
 });
 
 test('cartasDesbloqueadas marca as ganhas pela meta', () => {
-  const l = cartasDesbloqueadas(cartas, 25);
-  assert.deepEqual(l.filter((c) => c.ganha).map((c) => c.meta), [10, 25]);
+  const l = cartasDesbloqueadas(cartas, 92);
+  assert.deepEqual(l.filter((c) => c.ganha).map((c) => [c.meta, c.nivel]), [[40, 3], [92, 1]], 'com o nível do acabamento');
 });
 
 test('cartasNovas: só as metas cruzadas nesta sessão', () => {
-  assert.deepEqual(cartasNovas(cartas, 5, 12).map((c) => c.meta), [10]);
-  assert.deepEqual(cartasNovas(cartas, 10, 24).map((c) => c.meta), []);
-  assert.deepEqual(cartasNovas(cartas, 20, 50).map((c) => c.meta), [25, 50]);
+  assert.deepEqual(cartasNovas(cartas, 35, 42).map((c) => c.meta), [40]);
+  assert.deepEqual(cartasNovas(cartas, 40, 91).map((c) => c.meta), []);
+  assert.deepEqual(cartasNovas(cartas, 80, 144).map((c) => c.meta), [92, 144]);
 });
 
 test('proximaCarta diz quantos faltam e some com todas', () => {
-  assert.deepEqual({ id: proximaCarta(cartas, 7).carta.id, faltam: proximaCarta(cartas, 7).faltam }, { id: 'c01', faltam: 3 });
+  assert.deepEqual({ id: proximaCarta(cartas, 37).carta.id, faltam: proximaCarta(cartas, 37).faltam }, { id: 'c01', faltam: 3 });
   assert.equal(proximaCarta(cartas, 1000), null);
 });
 

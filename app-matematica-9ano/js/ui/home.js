@@ -15,13 +15,13 @@ import { executarAcao } from './home-acoes.js';
 import { situacaoFerias } from '../motor/sessao-ferias.js';
 import { htmlFerias } from './ferias.js';
 import { instalarEmAberto, emIphone, dispensarInstalar } from './aparelho.js';
-import { textoCuriosidade } from './curiosidade.js';
+import { mostrarCuriosidade } from './curiosidade.js';
 import { carregarPose, htmlMascote } from './mascote.js';
 import { htmlFala, ligarMascote } from './home-mascote.js';
 import { carregarFalas } from '../util/extras.js';
 import { falaDaInicio } from '../motor/falas.js';
 import { obterMissoesHoje } from '../db/missoes-repo.js';
-import { montarMissoes } from './missoes.js';
+import { montarMissoes, destinosDasMissoes } from './missoes.js';
 import { mostrarBausPendentes } from './bau.js';
 
 // Toques na trilha: abrir/fechar bimestre recolhido e a folha de cada bolinha.
@@ -84,7 +84,7 @@ export async function render(container, params, { navegar }) {
   const dia = hoje();
   const ctx = {
     dia, miniLivre, desafios, vistos: lerStoriesVistos(dia), instalar: instalarEmAberto(), ios: emIphone(),
-    novosVisuais: mostrarAvisoVisuais(), passagem: mostrarAvisoPassagem(), curiosidade: await textoCuriosidade(r)
+    novosVisuais: mostrarAvisoVisuais(), passagem: mostrarAvisoPassagem()
   };
   if (container.isConnected === false) return; // outra tela já abriu por cima
   document.getElementById('topo-extra').textContent = `Nível ${r.nivel.nivel}`;
@@ -92,14 +92,17 @@ export async function render(container, params, { navegar }) {
   const balao = trilha.agora ? botaoAgora(r) : null;
   const par = (await situacaoPar().catch(() => ({ ativo: null }))).ativo;
   const mascote = trilha.agora ? await montarMascote(r, dia, par) : null;
+  const ferias = htmlFerias(await situacaoFerias());
+  // Daqui até o conteúdo entrar não pode haver espera: a tela ficaria só com o céu, vazia, em celular lento.
   container.innerHTML = `${htmlEstrelasFundo()}<div class="pilha inicio-trilha"><div data-stories></div></div>`;
   const raiz = container.querySelector('.inicio-trilha');
   const stories = ligarStories(raiz, r, ctx, navegar);
-  const ferias = htmlFerias(await situacaoFerias());
   raiz.innerHTML = `${htmlTopoTrilha(r)}${stories}${ferias}${htmlMomento(r, balao)}${htmlTrilha(trilha, balao, mascote)}`;
 
   // Os toques são ligados antes de qualquer espera: com o conteúdo grande, buscar as missões leva uns instantes
   // e um toque nesse intervalo se perdia (o botão já aparecia, mas ainda não respondia).
+  let tocou = false;
+  raiz.addEventListener('click', () => { tocou = true; }, { once: true, capture: true });
   ligarTrilha(raiz, trilha, balao);
   ligarMascote(raiz);
   raiz.addEventListener('click', async (e) => {
@@ -108,7 +111,9 @@ export async function render(container, params, { navegar }) {
     botao.disabled = true;
     if (!await executarAcao(botao.dataset.acao, botao.dataset.bimestre, navegar)) botao.disabled = false;
   });
-  montarMissoes(raiz, await obterMissoesHoje().catch(() => null)); // P5d
+  const [missoes, destinos] = await Promise.all([obterMissoesHoje().catch(() => null), destinosDasMissoes(r.habilidade).catch(() => ({}))]);
+  montarMissoes(raiz, missoes, destinos); // P5d
   container.querySelector('.no--agora')?.scrollIntoView({ block: 'center' });
-  mostrarBausPendentes(); // P5d: baú que ficou para abrir (ex.: app fechado no meio)
+  await mostrarBausPendentes(); // P5d: baú que ficou para abrir (ex.: app fechado no meio)
+  await mostrarCuriosidade(raiz, r, () => tocou).catch(() => {}); // o astronauta nunca pode atrapalhar a Início
 }

@@ -6,7 +6,34 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Resolver problemas com tabelas e gráficos exige localizar corretamente os valores nos eixos ou colunas, observar as unidades de medida e aplicar as operações pedidas."
+        "texto": "Resolver problemas com tabelas e gráficos exige localizar corretamente os valores nos eixos ou colunas, observar as unidades de medida e aplicar as operações pedidas.",
+        "figura": {
+          "molde": "grafico_colunas",
+          "dados": {
+            "titulo": "Peças vendidas",
+            "categorias": [
+              "Jan",
+              "Fev"
+            ],
+            "series": [
+              {
+                "nome": "Camisas",
+                "valores": [
+                  40,
+                  55
+                ]
+              },
+              {
+                "nome": "Calças",
+                "valores": [
+                  25,
+                  30
+                ]
+              }
+            ]
+          },
+          "descricao": "Gráfico de colunas: camisas 40 em janeiro e 55 em fevereiro; calças 25 e 30."
+        }
       },
       {
         "tipo": "exemplo",

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-visual="ceu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ajustes de usabilidade</title>
+<meta name="claude:search" content="Prévia tocável de oito ajustes num app de Matemática: flashcard que gira, missões com botão Ir, missão extra, troféu em 3D numa tela própria, editor de brasão, botões nos itens clicáveis, ritmo das cartas e aviso de privacidade. Fundo de céu noturno com cartões brancos, no visual do próprio app.">
+<link rel="stylesheet" href="css/fontes.css"><link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/tokens-ceu.css">
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/componentes.css"><link rel="stylesheet" href="css/telas.css"><link rel="stylesheet" href="css/labs.css">
+<link rel="stylesheet" href="css/loja.css"><link rel="stylesheet" href="css/visual-ceu.css"><link rel="stylesheet" href="css/trilha.css"><link rel="stylesheet" href="css/missoes.css"><link rel="stylesheet" href="css/trofeu.css">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box;min-width:0}
+html,body{overflow-x:clip}body{margin:0;padding:0}
+main{max-width:1080px;margin:auto;padding:28px 16px 90px;color:#fff}
+h1{font-size:34px;line-height:1.05;margin:0 0 8px;color:#fff}
+main>p{max-width:62ch;margin:0;color:#dbe1ff}
+.it{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,390px);gap:20px 48px;align-items:start;margin-top:48px}
+.it>div:first-child{position:sticky;top:16px}.it h2{font-size:25px;line-height:1.1;margin:0 0 8px;color:#fff}.it p{margin:0 0 10px;color:#dbe1ff;max-width:56ch}
+.it .card p,.it dialog p{color:inherit}.it ul{margin:0;padding-left:20px;color:#dbe1ff}.it li{margin:5px 0}
+.op{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.op button{min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid #8f9be0;background:none;color:#fff;font:600 15px Lexend,sans-serif;cursor:pointer}
+.op [aria-pressed=true]{background:#ffd23f;color:#2a1a00;border-color:#0a0e33}
+.card{color:var(--folha-texto)}
+@media(max-width:760px){.it{grid-template-columns:minmax(0,1fr)}.it>div:first-child{position:static}}
+/* flashcard */
+.vira{perspective:1100px;display:block;width:100%;border:0;background:none;padding:0;font:inherit;cursor:pointer}
+.vira span{display:block}.vira .miolo{position:relative;height:230px;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,1.25,.5,1)}
+.vira.v .miolo{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;display:grid!important;place-content:center;gap:10px;text-align:center;padding:18px;border-radius:20px;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fff;color:#1a1f36;border:3px solid #0a0e33}
+.face b{font:800 23px/1.2 "Baloo 2",Lexend,sans-serif}.face small{font-size:14px;color:#5a6390}
+.tras{transform:rotateY(180deg);background:#e3f6fd}.par{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+/* missões */
+.folha{background:#fff;color:#1a1f36;border-radius:24px;padding:18px}.folha h3{font-size:21px;margin:0 0 12px}
+.it .missao-linha{color:#1a1f36;display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:10px;margin:0}
+.ir{min-height:44px;min-width:58px;padding:4px 14px;border:3px solid #0a0e33;border-radius:14px;background:linear-gradient(#ffe45c,#ffb800);color:#2a1a00;font:800 16px "Baloo 2",Lexend;box-shadow:0 3px 0 #0a0e33;cursor:pointer}
+.ir:active{transform:translateY(3px);box-shadow:none}.ir.br{background:#fff;color:#0a0e33}
+.extra{margin-top:12px;border:3px solid #14b88a;background:#e8fbf4;border-radius:16px;padding:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.extra b{display:block;font-size:16px}.extra small{font-size:14px;color:#33506a}
+/* janela cheia */
+dialog{border:0;padding:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;background:radial-gradient(circle at 50% 38%,#4a2a9a,#1b1160 45%,#0b1240);color:#fff;overflow:auto}
+dialog[open]{display:grid;justify-items:center;align-content:center;gap:12px;text-align:center;padding:24px 16px}
+dialog canvas{width:min(78vw,320px);aspect-ratio:1;touch-action:none;cursor:grab}dialog h3{font-size:27px;margin:0;color:#fff}dialog p{margin:0;color:#dbe1ff!important;max-width:40ch}
+dialog .trofeu-img{width:220px;height:220px}dialog .brasao{width:min(78vw,300px);height:auto}
+/* brasão */
+.ed{padding:0;overflow:clip}.pal{position:sticky;top:0;z-index:2;background:linear-gradient(#0b1240,#341470);border-radius:20px 20px 0 0;padding:10px;display:grid;justify-items:center;gap:4px}
+.pal .brasao{width:150px;height:150px}.pal.min{grid-template-columns:52px 1fr auto;align-items:center}.pal.min .brasao{width:52px;height:52px}
+.pal span{color:#fff;font-weight:700}.pal .ir{font-size:14px;min-height:44px}
+.abas{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:12px 14px 0}.abas button{min-height:44px;border:2px solid #7d86b0;border-radius:12px;background:#fff;color:#1a1f36;font:700 15px Lexend;cursor:pointer}
+.abas [aria-pressed=true]{background:#0a6f8f;color:#fff;border-color:#0a6f8f}.ed .pecas{padding:12px 14px 18px;margin:0;color:#1a1f36}
+.tocavel{border:0;background:none;padding:0;cursor:pointer;color:inherit;font:inherit}
+/* botões */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.cx{position:relative;display:grid;justify-items:center;align-content:start;gap:4px;text-align:center;background:#fff;color:#1a1f36;border-radius:20px;padding:12px 10px 14px;border:1px solid transparent;font:inherit;cursor:pointer}
+.cx img{width:92px;height:92px}.cx strong{font-size:15px;line-height:1.25}.cx i{font-style:normal}
+.se{position:relative;width:92px;height:92px}.se img{position:absolute;inset:0;width:100%;height:100%}.cx .mini{width:100%;height:92px}
+.A .cx{border:3px solid #0a0e33;box-shadow:0 5px 0 #0a0e33}.A .cx i{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;background:#0a6f8f;color:#fff;font:800 18px/26px "Baloo 2"}.A .cx i::before{content:"›"}
+.B .cx i{margin-top:6px;border:3px solid #0a0e33;border-radius:14px;padding:6px 18px;background:#fff;font:800 16px "Baloo 2",Lexend;box-shadow:0 3px 0 #0a0e33}.B .cx i::before{content:attr(data-b)}
+/* cartas */
+.rit{display:grid;gap:14px}.rit b{font-size:15px}.lin{display:grid;grid-template-columns:92px minmax(0,1fr) 62px;gap:8px;align-items:center;font-size:14px;margin-top:5px}
+.lin span:nth-child(2){height:14px;border-radius:7px;background:#e4e9f7;overflow:hidden}.lin i{display:block;height:100%;background:#8b5cff;border-radius:7px}
+#aviso{position:fixed;left:50%;bottom:20px;translate:-50% 0;width:max-content;max-width:92vw;background:#ffd23f;color:#2a1a00;padding:12px 18px;border-radius:14px;font-weight:600;border:3px solid #0a0e33;z-index:9}#aviso:empty{display:none}
+@media(prefers-reduced-motion:reduce){.vira .miolo{transition:none}}
+</style></head><body><main>
+<h1>Ajustes de usabilidade</h1>
+<p>Oito ajustes para tocar e julgar. Onde há escolha, a minha recomendação já vem marcada. Nomes e números de aluno são de exemplo.</p>
+
+<section class="it"><div><h2>1. Flashcard que gira</h2><p>Tocar na carta, ou no botão, gira e mostra a resposta no verso. “Já sei” e “Próxima” só aparecem depois de virar, para o aluno pensar antes.</p><p>Com “reduzir movimento” ligado, troca sem girar.</p></div>
+<div><button class="vira" id="fc" type="button" aria-live="polite"><span class="miolo"><span class="face"><small>Pergunta</small><b>Teorema de Pitágoras</b><small>Toque para virar</small></span><span class="face tras"><small>Resposta</small><b>hipotenusa² = cateto² + cateto²</b><small>No triângulo retângulo</small></span></span></button><div class="par" id="fcb"></div></div></section>
+
+<section class="it"><div><h2>2. Missões com botão “Ir”</h2><p>Cada missão leva direto para a tarefa:</p><ul><li>Missão da trilha e “acerte 5 seguidas”: começam a missão.</li><li>Leia uma lição: abre a lição da habilidade atual.</li><li>Revise erros: abre o caderno de erros.</li><li>Treino relâmpago: abre o relâmpago.</li></ul></div>
+<div class="folha"><h3>Missões de hoje</h3><ul class="missoes-lista" id="ms" style="padding:0"></ul></div></section>
+
+<section class="it"><div><h2>3. Missão extra de recomposição</h2><p>Aparece só para o aluno que está abaixo de 50% nas últimas 10 respostas de uma habilidade (com 5 ou mais respondidas).</p><ul><li>Leva à lição curta e depois a 5 questões: 4 fáceis e 1 média.</li><li>Uma por dia, da habilidade mais antiga na ordem do ano.</li><li>Dá 10 moedas. Não é exigida para o baú grande.</li><li>Some quando ele passa de 50%.</li><li>O aluno nunca lê “dificuldade” nem “reforço”.</li></ul></div>
+<div class="folha"><h3>Missões de hoje</h3><div class="extra"><span><b>Missão extra: Potências</b><small>Uma lição curta e 5 questões. Vale 10 moedas.</small></span><button class="ir" data-d="a lição de Potências e, no fim dela, as 5 questões">Ir</button></div></div></section>
+
+<section class="it"><div><h2>4. Troféu em tela própria</h2><p>Tocar abre o troféu em 3D, girando. Dá para girar com o dedo. O que falta aparece em cinza, com o jeito de ganhar.</p></div><div class="g2" id="tr"></div></section>
+
+<section class="it"><div><h2>5. Brasão</h2><p>Tocar no brasão abre ele grande. Na edição, ele fica preso no alto enquanto as peças rolam; “Diminuir” encolhe sem sumir. As peças ficam em 3 abas, em vez de uma lista comprida.</p><div class="op" id="nv"><button data-n="4">Nível 4</button><button data-n="9" aria-pressed="true">Nível 9</button><button data-n="15">Nível 15</button></div></div>
+<div class="card ed"><div class="pal" id="pal"></div><div class="abas" id="ab"></div><div class="pecas" id="pc"></div></div></section>
+
+<section class="it"><div><h2>6. Botões no que é clicável</h2><p>Vale para troféus, selos, cartas, figurinhas, conquistas, jogos e laboratórios.</p><ul><li><b>A, relevo e seta:</b> o cartão inteiro vira botão.</li><li><b>B, botão escrito:</b> “Ver” ou “Jogar” dentro do cartão.</li></ul><p style="margin-top:10px">Recomendo B nos cartões grandes (troféus, jogos, laboratórios) e A nas grades pequenas: são 36 conquistas e 59 figurinhas, e um “Ver” em cada uma pesaria.</p><div class="op" id="bt"><button data-o="A">A, relevo e seta</button><button data-o="B" aria-pressed="true">B, botão escrito</button></div></div><div class="g2 B" id="cx"></div></section>
+
+<section class="it"><div><h2>7. Ritmo das cartas</h2><p>O motivo da pressa é o baú: ele sorteia cartas além das ganhas por acerto. Hoje um aluno que faz 4 missões por semana fecha as 19 cartas antes de 20 semanas.</p><ul><li><b>A:</b> 1ª carta com 40 acertos e uma nova a cada 52, até 1.000. Baú pequeno sem carta; baú grande quase nunca (1 em 20).</li><li><b>B:</b> 1ª com 50 e uma nova a cada 75, até 1.400. Nenhuma carta no baú.</li></ul><p style="margin-top:10px">Recomendo A: a coleção dura o ano letivo.</p><div class="op" id="rt"><button data-r="0">Hoje</button><button data-r="1" aria-pressed="true">A</button><button data-r="2">B</button></div></div><div class="card rit" id="rit"></div></section>
+
+<section class="it"><div><h2>8. Aviso de privacidade</h2><p>Hoje nada sai do celular: o banco na nuvem só liga em fevereiro. O texto novo já conta como será, sem dizer que acontece agora. Aparece no cadastro e em Perfil, Privacidade.</p><p>Quando o banco ligar, a frase “Por enquanto” sai sozinha.</p></div>
+<div class="card"><h3 style="margin:0 0 10px">Aviso de privacidade</h3><p style="margin:0 0 10px">Este app foi feito pelo seu professor para a prática de exercícios. Ele <strong>não coleta e-mail, telefone, fotos ou localização</strong>.</p>
+<p style="margin:0 0 10px"><strong>No seu celular:</strong> ficam o seu nome, as respostas, os pontos e as medalhas.</p>
+<p style="margin:0 0 10px"><strong>No banco de dados do professor:</strong> se ele der um código e você ligar o celular, vão pela internet a turma, o número da chamada, as respostas e os pontos. <strong>O seu nome não vai.</strong> O banco é um serviço do Google (Firebase), guardado em São Paulo. O controle de acesso funciona nos Estados Unidos e guarda um número aleatório e dados técnicos da conexão.</p>
+<p style="margin:0 0 10px">Por enquanto o banco está desligado: você exporta um arquivo e entrega ao professor.</p><p style="margin:0">Só o professor vê os seus dados. Não há ranking nem exposição pública. O responsável pode pedir para apagar tudo.</p></div></section>
+</main><div id="aviso" role="status"></div><dialog id="dl"></dialog>
+<script type="module">
+import { brasao, coresDoBrasao } from './js/ui/brasao-desenho.js';
+import { PECAS, normalizarBrasao } from './js/motor/brasao.js';
+import { miniatura } from './js/ui/miniaturas.js';
+import { criarTrofeu3d } from './js/ui/trofeu-3d.js';
+const $=(i)=>document.getElementById(i),dl=$('dl');let sair=()=>{},t;
+const aviso=(x)=>{$('aviso').textContent=x;clearTimeout(t);t=setTimeout(()=>{$('aviso').textContent=''},2600)};
+const abrir=(h)=>{dl.innerHTML=h+'<button class="ir" data-f>Fechar</button>';dl.showModal()};
+dl.addEventListener('close',()=>{sair();sair=()=>{}});dl.addEventListener('click',(e)=>{if(e.target.closest('[data-f]'))dl.close()});
+document.addEventListener('click',(e)=>{const b=e.target.closest('[data-d]');if(b)aviso('No app: abre '+b.dataset.d+'.')});
+const op=(id,f)=>$(id).addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b)return;$(id).querySelectorAll('button').forEach((x)=>x.setAttribute('aria-pressed',x===b));f(b.dataset)});
+
+let v=false;const fc=()=>{$('fc').classList.toggle('v',v);$('fcb').innerHTML=v?'<button class="ir br" data-x>Já sei</button><button class="ir" data-x>Próxima</button>':'<button class="ir" style="grid-column:1/-1" data-x>Virar a carta</button>'};
+$('fc').onclick=()=>{v=!v;fc()};$('fcb').onclick=(e)=>{if(e.target.closest('[data-x]')){v=!v;fc()}};fc();
+
+const M=[['Faça a missão da trilha',0,'0 de 1','a missão de hoje, já na 1ª questão'],['Leia uma colinha ou lição',0,'0 de 1','a lição da habilidade atual'],['Revise 3 erros',100,'Feita','']];
+$('ms').innerHTML=M.map(([n,p,c,d])=>`<li class="missao-linha ${d?'':'missao-linha--ok'}"><span class="missao-linha__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="${d?'M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z':'M5 13l4 4L19 7'}"/></svg></span><span class="missao-linha__c"><b>${n}</b><span class="missao-barra"><span style="width:${p}%"></span></span><small class="missao-linha__n">${c}</small></span>${d?`<button class="ir" data-d="${d}">Ir</button>`:'<span></span>'}</li>`).join('');
+
+const T=[['1º bimestre','Ganho em 28/04/2027'],['2º bimestre','Ganho em 09/07/2027'],['3º bimestre',''],['4º bimestre','']];
+const abreT=(i)=>{const [n,g]=T[i];
+ if(!g){abrir(`<img class="trofeu-img trofeu-img--falta" src="icons/trofeus/trofeu-${i+1}.webp" alt=""><h3>Troféu do ${n}</h3><p>Vença o chefão do bimestre para ganhar este troféu.</p>`);return}
+ abrir(`<canvas width="640" height="640" aria-label="Troféu girando"></canvas><h3>Troféu do ${n}</h3><p>${g}. Arraste para girar.</p>`);
+ const c=dl.querySelector('canvas'),d=criarTrofeu3d(c,i+1);if(!d){c.outerHTML=`<img class="trofeu-img" src="icons/trofeus/trofeu-${i+1}.webp" alt="">`;return}
+ let g3=0,x=null,p;const parado=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const q=()=>{if(x===null&&!parado)g3+=.018;d.desenhar(g3,.12);p=requestAnimationFrame(q)};q();
+ c.onpointerdown=(e)=>{x=e.clientX;c.setPointerCapture(e.pointerId)};c.onpointermove=(e)=>{if(x!==null){g3+=(e.clientX-x)*.012;x=e.clientX}};c.onpointerup=c.onpointercancel=()=>{x=null};
+ sair=()=>{cancelAnimationFrame(p);d.soltar()}};
+$('tr').className='g2 B';$('tr').innerHTML=T.map(([n,g],i)=>`<button class="cx" data-t="${i}"><img class="trofeu-img ${g?'':'trofeu-img--falta'}" src="icons/trofeus/trofeu-${i+1}.webp" alt=""><strong>${n}</strong><small>${g||'Vença o chefão'}</small><i data-b="Ver"></i></button>`).join('');
+$('tr').onclick=(e)=>{const b=e.target.closest('[data-t]');if(b)abreT(+b.dataset.t)};
+
+let nivel=9,aba='forma',min=false,esc={forma:'hexagono',cor:'mar',simbolo:'raiz'};const NOME='Navegante';
+const bra=()=>brasao(nivel,NOME,normalizarBrasao(esc,nivel));
+const ed=()=>{esc=normalizarBrasao(esc,nivel);$('pal').classList.toggle('min',min);
+ $('pal').innerHTML=`<button class="tocavel" data-g aria-label="Ver o brasão grande">${bra()}</button><span>${NOME}, nível ${nivel}</span><button class="ir br" data-m>${min?'Mostrar':'Diminuir'}</button>`;
+ $('ab').innerHTML=Object.entries(PECAS).map(([k,p])=>`<button data-a="${k}" aria-pressed="${k===aba}">${p.titulo}</button>`).join('');
+ $('pc').innerHTML=PECAS[aba].itens.map((p)=>`<button class="peca" data-p="${p.id}" aria-pressed="${esc[aba]===p.id}" ${p.de>nivel?'disabled':''}>${aba==='cor'?`<i class="peca__cor" style="background:linear-gradient(${coresDoBrasao(p.id)})"></i>`:''}${p.nome}${p.de>nivel?`<small>nível ${p.de}</small>`:''}</button>`).join('')};
+$('pal').onclick=(e)=>{if(e.target.closest('[data-m]')){min=!min;ed()}else if(e.target.closest('[data-g]'))abrir(`${bra()}<h3>${NOME}, nível ${nivel}</h3><p>Faltam 420 XP para o próximo nível.</p>`)};
+$('ab').onclick=(e)=>{const b=e.target.closest('[data-a]');if(b){aba=b.dataset.a;ed()}};$('pc').onclick=(e)=>{const b=e.target.closest('[data-p]');if(b){esc[aba]=b.dataset.p;ed()}};
+op('nv',(d)=>{nivel=+d.n;ed()});ed();
+
+const tro=(n)=>`<img class="trofeu-img" src="icons/trofeus/trofeu-${n}.webp" alt="">`;
+$('cx').innerHTML=[[tro(1),'Troféu do 1º bimestre','Ver'],['<span class="se"><img src="icons/selos/centro-algebra-3-ouro.svg" alt=""><img src="icons/selos/moldura-algebra-3-ouro.svg" alt=""></span>','Selo Ouro em Álgebra','Ver'],[miniatura('decida'),'Decida rápido','Jogar'],[miniatura('funcao'),'Gráfico de função','Abrir']].map(([a,n,b])=>`<button class="cx" data-d="${n}">${a}<strong>${n}</strong><i data-b="${b}"></i></button>`).join('');
+op('bt',(d)=>{$('cx').className='g2 '+d.o});
+
+const R=[{"nome": "Aluno regular (4 missões por semana)", "v": [[["1 mês", 7], ["10 semanas", 15], ["1º semestre", 19], ["ano todo", 19]], [["1 mês", 2], ["10 semanas", 5], ["1º semestre", 9], ["ano todo", 18]], [["1 mês", 1], ["10 semanas", 3], ["1º semestre", 6], ["ano todo", 12]]]}, {"nome": "Aluno dedicado (10 missões por semana)", "v": [[["1 mês", 16], ["10 semanas", 19], ["1º semestre", 19], ["ano todo", 19]], [["1 mês", 6], ["10 semanas", 13], ["1º semestre", 19], ["ano todo", 19]], [["1 mês", 3], ["10 semanas", 8], ["1º semestre", 17], ["ano todo", 19]]]}];
+const rit=(i)=>{$('rit').innerHTML=R.map(({nome,v})=>`<div><b>${nome}</b>${v[i].map(([s,n])=>`<div class="lin"><span>${s}</span><span><i style="width:${n/19*100}%"></i></span><span>${n} de 19</span></div>`).join('')}</div>`).join('')+'<small>Média de 150 alunos simulados com as regras do app.</small>'};
+op('rt',(d)=>rit(+d.r));rit(1);
+</script></body></html>

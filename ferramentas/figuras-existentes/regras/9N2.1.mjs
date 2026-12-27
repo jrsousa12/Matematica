@@ -1,9 +1,7 @@
-// Regras da 9N2.1 (operações, potências, raízes e notação científica): só 4 das 20 questões próprias da habilidade têm dado
-// que a figura pode mostrar (preços, quantidades, o terreno). As demais são conta pura (ex.: "Calcule 2⁵ − 10") e ficam
-// como estão: figura ali só repetiria a conta. Só as "9N2.1_qNNN"; as "b*" vêm da migração (AJUSTES de migracao.mjs).
-import { candidatas } from './util.mjs';
-
-const tab = (titulo, cabecalho, linhas, descricao) => ({ molde: 'tabela', dados: { titulo, cabecalho, linhas }, descricao });
+// Regras da 9N2.1 (operações, potências, raízes e notação científica), escritas à mão: só entram as questões em que a figura guarda o dado
+// (preços, quantidades, pontos na reta, partes pintadas). As de conta pura (ex.: "Calcule 2⁵ − 10") ficam como estão: figura ali só repetiria a conta.
+// 1ª parte: questões próprias (21/12/2026). 2ª parte: migradas "b*" com situação-problema (25/12/2026).
+import { ajustesManuais, tab, reta, barra, barras } from './util.mjs';
 
 const MANUAIS = {
   '9N2.1_q053': { enunciado: 'A figura mostra um terreno quadrado de área igual a 81 m<sup>2</sup>. Quanto mede cada lado desse terreno?',
@@ -14,14 +12,77 @@ const MANUAIS = {
     figura: tab('Reservatório', ['Água no reservatório', 'Usada no pátio'], [['120 litros', '35%']], 'Tabela do reservatório: 120 litros de água, dos quais 35% foram usados no pátio.') },
   '9N2.1_q066': { enunciado: 'A tabela mostra o número de bactérias de duas amostras de um experimento. Qual é o total de bactérias nas duas amostras juntas?',
     figura: tab('Experimento', ['Amostra', 'Bactérias'], [['A', '2 × 10⁵'], ['B', '3 × 10⁴']], 'Tabela do experimento: amostra A, 2 × 10 elevado a 5 bactérias; amostra B, 3 × 10 elevado a 4 bactérias.') },
+
+  // Tabelas: preços, estoque, pontos e saldos
+  b01_q07: { enunciado: 'A tabela mostra o que Mariana comprou. Se ela pagou com uma nota de R$ 200, quanto recebeu de troco?',
+    figura: tab('Compra de Mariana', ['Item', 'Preço'], [['Caderno', 'R$ 28'], ['Mochila', 'R$ 115']], 'Tabela da compra de Mariana: caderno, R$ 28; mochila, R$ 115.') },
+  b01_q10: { enunciado: 'Um ônibus saiu do terminal com 32 passageiros. A tabela mostra quantas pessoas subiram e desceram nas duas paradas seguintes. Com quantos passageiros o ônibus seguiu viagem?',
+    figura: tab('Paradas do ônibus', ['Parada', 'Subiram', 'Desceram'], [['1ª', '14', '9'], ['2ª', '7', '11']], 'Tabela das paradas do ônibus: na 1ª, subiram 14 e desceram 9; na 2ª, subiram 7 e desceram 11.') },
+  b01_q13: { enunciado: 'Uma loja tinha 1.250 camisetas no estoque. A tabela mostra o que aconteceu em três dias. Quantas camisetas há no estoque agora?',
+    figura: tab('Movimento do estoque', ['Dia', 'Movimento', 'Camisetas'], [['Segunda', 'Venda', '380'], ['Terça', 'Venda', '415'], ['Quarta', 'Reposição', '300']], 'Tabela do movimento do estoque: segunda, venda de 380 camisetas; terça, venda de 415; quarta, reposição de 300.') },
+  b01_q15: { enunciado: 'A tabela mostra os pontos de duas equipes antes da última prova de uma gincana e os pontos que cada uma ganhou nessa prova. Quem venceu e por qual diferença de pontos?',
+    figura: tab('Gincana', ['Equipe', 'Antes', 'Última prova'], [['Azul', '1.480', '90'], ['Verde', '1.195', '350']], 'Tabela da gincana: Equipe Azul, 1.480 pontos antes e 90 na última prova; Equipe Verde, 1.195 pontos antes e 350 na última prova.') },
+  b03_q12: { enunciado: 'A tabela mostra a temperatura mínima e a máxima de um dia em uma cidade fria. Qual foi a amplitude térmica (diferença entre a máxima e a mínima) nesse dia?',
+    figura: tab('Temperaturas do dia', ['Mínima', 'Máxima'], [['−6 °C', '+9 °C']], 'Tabela das temperaturas do dia: mínima de −6 °C e máxima de +9 °C.') },
+  b03_q14: { enunciado: 'Ana tinha R$ 150 na conta. A tabela mostra o que aconteceu depois. Qual ficou o saldo final de Ana?',
+    figura: tab('Conta de Ana', ['Movimento', 'Valor'], [['Conta paga', 'R$ 210'], ['Pix recebido', 'R$ 95'], ['Conta paga', 'R$ 60']], 'Tabela da conta de Ana: conta paga de R$ 210, Pix recebido de R$ 95 e conta paga de R$ 60.') },
+  b04_q13: { enunciado: 'A tabela mostra o resultado de Beatriz em uma prova de 20 questões e quantos pontos vale cada uma. Qual foi a pontuação final dela?',
+    figura: tab('Prova de Beatriz', ['Resultado', 'Questões', 'Pontos de cada'], [['Acerto', '14', '+5'], ['Erro', '6', '−2']], 'Tabela da prova de Beatriz: 14 acertos, que valem +5 pontos cada; 6 erros, que valem −2 pontos cada.') },
+  b04_q15: { enunciado: 'A tabela mostra a temperatura em uma montanha em dois momentos. Em média, quantos graus a temperatura variou por hora?',
+    figura: tab('Montanha', ['Momento', 'Temperatura'], [['Início', '+6 °C'], ['5 horas depois', '−14 °C']], 'Tabela da montanha: +6 °C no início e −14 °C cinco horas depois.') },
+  b05_q02: { enunciado: 'A tabela mostra quantas pessoas de uma família foram ao cinema. Todas pagaram o mesmo preço pelo ingresso: R$ 5 cada. Quantos reais foram pagos ao todo?',
+    figura: tab('Ida ao cinema', ['Público', 'Pessoas'], [['Adultos', '4'], ['Crianças', '3']], 'Tabela da ida ao cinema: 4 adultos e 3 crianças.') },
+  b05_q08: { enunciado: 'A tabela mostra os preços de um estacionamento. Quanto pagará um motorista que deixar o carro por 5 horas?',
+    figura: tab('Estacionamento', ['Tempo', 'Preço'], [['Primeira hora', 'R$ 8'], ['Cada hora adicional', 'R$ 3']], 'Tabela do estacionamento: primeira hora, R$ 8; cada hora adicional, R$ 3.') },
+  b05_q10: { enunciado: 'A tabela mostra as caixas de bombons de uma festa. Se 12 bombons foram comidos, quantos restaram?',
+    figura: tab('Bombons da festa', ['Tipo de caixa', 'Caixas', 'Bombons em cada'], [['Grande', '2', '15'], ['Pequena', '3', '10']], 'Tabela dos bombons da festa: 2 caixas grandes com 15 bombons cada e 3 caixas pequenas com 10 bombons cada.') },
+  b05_q15: { enunciado: 'A tabela mostra os resultados de um atleta e quantos pontos vale cada um. Qual expressão fornece a pontuação total dele?',
+    figura: tab('Campeonato', ['Resultado', 'Quantidade', 'Pontos de cada'], [['Vitória', '6', '+10'], ['Derrota', '5', '−4'], ['Empate', '3', '+2']], 'Tabela do campeonato: 6 vitórias, de +10 pontos cada; 5 derrotas, de −4 pontos cada; 3 empates, de +2 pontos cada.') },
+  b07_q12: { enunciado: 'A tabela mostra que fração do dia Carla gasta em cada atividade. Que fração do dia sobra livre para ela?',
+    figura: tab('Dia de Carla', ['Atividade', 'Fração do dia'], [['Dormir', '1/3'], ['Escola', '1/4'], ['Tarefas e esportes', '1/6']], 'Tabela do dia de Carla: dormir, 1/3 do dia; escola, 1/4 do dia; tarefas e esportes, 1/6 do dia.') },
+  b09_q03: { enunciado: 'A tabela mostra os preços de uma lanchonete. Quanto custam um salgado e um suco juntos?',
+    figura: tab('Lanchonete', ['Produto', 'Preço'], [['Salgado', 'R$ 4,50'], ['Suco', 'R$ 3,25']], 'Tabela de preços da lanchonete: salgado, R$ 4,50; suco, R$ 3,25.') },
+  b09_q11: { enunciado: 'A tabela mostra os tempos dos três atletas de uma equipe em uma corrida de revezamento. Qual foi o tempo total da equipe?',
+    figura: tab('Revezamento', ['Atleta', 'Tempo'], [['1º', '12,45 s'], ['2º', '11,8 s'], ['3º', '12,05 s']], 'Tabela do revezamento: 1º atleta, 12,45 segundos; 2º atleta, 11,8 segundos; 3º atleta, 12,05 segundos.') },
+  b09_q15: { enunciado: 'A tabela mostra o peso de uma caixa vazia e o peso dela com 12 pacotes iguais de café dentro. Quanto pesa cada pacote de café?',
+    figura: tab('Pesagem', ['Caixa', 'Peso'], [['Vazia', '0,45 kg'], ['Com 12 pacotes', '6,45 kg']], 'Tabela da pesagem: caixa vazia, 0,45 kg; caixa com 12 pacotes, 6,45 kg.') },
+
+  // Pontos na reta numérica
+  b03_q05: { enunciado: 'O ponto A da figura mostra a temperatura, em °C, que um termômetro marcava no começo da noite. Durante a noite, a temperatura caiu 9 °C. Qual passou a ser a temperatura?',
+    figura: reta(-2, 8, 1, { A: 4 }, 'Reta numérica de −2 a 8, de 1 em 1, com o ponto A marcado em 4.') },
+  b03_q08: { enunciado: 'O ponto S da figura mostra a posição de um submarino, em metros; o zero é a superfície da água. Ele subiu 45 m. Qual é a sua nova posição?',
+    figura: reta(-200, 40, 40, { S: -120 }, 'Reta numérica de −200 a 40, de 40 em 40, com o ponto S marcado em −120.') },
+  b03_q09: { enunciado: 'A figura mostra, na reta numérica, o saldo de gols do time A e do time B em um campeonato de futebol. Qual é a diferença de gols entre o saldo do time B e o do time A?',
+    figura: reta(-5, 7, 1, { A: -4, B: 7 }, 'Reta numérica de −5 a 7, de 1 em 1, com o ponto A em −4 e o ponto B em 7.') },
+  b03_q11: { enunciado: 'O ponto E da figura mostra o andar de onde um elevador partiu; o zero é o térreo e os números negativos são os subsolos. Ele subiu 7 andares e depois desceu 3 andares. Em qual andar ele parou?',
+    figura: reta(-4, 8, 1, { E: -2 }, 'Reta numérica de −4 a 8, de 1 em 1, com o ponto E marcado em −2.') },
+
+  // Partes pintadas de barras
+  b07_q01: { enunciado: 'As duas barras representam a mesma garrafa de suco. As partes pintadas mostram quanto Maria bebeu pela manhã e à tarde. Que fração da garrafa ela bebeu ao todo?',
+    figura: barras(['Manhã', 2, 7], ['Tarde', 3, 7], 'Duas barras divididas em 7 partes iguais cada. Manhã: 2 partes pintadas. Tarde: 3 partes pintadas.') },
+  b07_q03: { enunciado: 'As duas barras representam o mesmo pacote de farinha. As partes pintadas mostram quanto Júlia usou de manhã e à tarde para fazer um bolo. Que fração do pacote de farinha ela usou ao todo?',
+    figura: barras(['Manhã', 2, 5], ['Tarde', 1, 5], 'Duas barras divididas em 5 partes iguais cada. Manhã: 2 partes pintadas. Tarde: 1 parte pintada.') },
+  b07_q05: { enunciado: 'A parte pintada da figura mostra a água que havia em um tanque. Foram gastos <span class="frac"><span>2</span><span>6</span></span> da capacidade do tanque para regar o jardim. Que fração da capacidade restou no tanque?',
+    figura: barra(5, 6, 'Barra que representa o tanque, dividida em 6 partes iguais, com 5 partes pintadas.') },
+  b07_q06: { enunciado: 'As barras representam duas xícaras de mesmo tamanho. As partes pintadas mostram o leite e a água que Paulo usou em uma receita. Que fração de xícara de líquido ele usou ao todo?',
+    figura: barras(['Leite', 1, 2], ['Água', 1, 4], 'Duas barras do mesmo tamanho. Leite: dividida em 2 partes iguais, com 1 pintada. Água: dividida em 4 partes iguais, com 1 pintada.') },
+  b07_q08: { enunciado: 'As duas barras representam o mesmo percurso. As partes pintadas mostram quanto Marcos dirigiu pela manhã e à tarde. Que fração do percurso ele já percorreu?',
+    figura: barras(['Manhã', 2, 5], ['Tarde', 3, 10], 'Duas barras do mesmo tamanho. Manhã: dividida em 5 partes iguais, com 2 pintadas. Tarde: dividida em 10 partes iguais, com 3 pintadas.') },
+  b07_q10: { enunciado: 'A barra inteira representa 1 litro, e a parte pintada mostra o suco que há em uma jarra. Se Bebeto beber <span class="frac"><span>1</span><span>3</span></span> de litro, quanto suco restará na jarra?',
+    figura: barra(3, 4, 'Barra que representa 1 litro, dividida em 4 partes iguais, com 3 partes pintadas.') },
+  b07_q11: { enunciado: 'As duas barras representam o mesmo muro. As partes pintadas mostram quanto João pintou no sábado e no domingo. Que fração do muro ainda falta pintar?',
+    figura: barras(['Sábado', 1, 4], ['Domingo', 2, 3], 'Duas barras do mesmo tamanho. Sábado: dividida em 4 partes iguais, com 1 pintada. Domingo: dividida em 3 partes iguais, com 2 pintadas.') },
+  b08_q03: { enunciado: 'A barra inteira representa 1 metro. A parte pintada mostra o tamanho de um pedaço de fita. Quantos metros de fita há em 3 pedaços iguais a esse?',
+    figura: barra(2, 7, 'Barra que representa 1 metro, dividida em 7 partes iguais, com 2 partes pintadas.') },
+  b08_q04: { enunciado: 'A barra inteira representa uma caixa com 30 bombons. A parte pintada mostra os que são de morango. Quantos bombons são de morango?',
+    figura: barra(2, 5, 'Barra que representa a caixa de bombons, dividida em 5 partes iguais, com 2 partes pintadas.') },
+  b08_q08: { enunciado: 'A barra inteira representa 1 litro, e a parte pintada mostra o suco que há em uma garrafa. Maria bebeu metade desse suco. Que fração de litro ela bebeu?',
+    figura: barra(3, 4, 'Barra que representa 1 litro, dividida em 4 partes iguais, com 3 partes pintadas.') },
+  b08_q10: { enunciado: 'A barra inteira representa um livro de 180 páginas. A parte pintada mostra o que Rafael já leu. Quantas páginas ainda faltam para ele terminar a leitura?',
+    figura: barra(5, 6, 'Barra que representa o livro, dividida em 6 partes iguais, com 5 partes pintadas.') },
+  b08_q13: { enunciado: 'A barra inteira representa o dinheiro que Pedro tinha. A parte pintada mostra o que ele gastou, e ele ainda ficou com R$ 40,00. Quanto dinheiro Pedro tinha inicialmente?',
+    figura: barra(3, 5, 'Barra que representa o dinheiro de Pedro, dividida em 5 partes iguais, com 3 partes pintadas.') },
 };
 
 // Devolve a lista de ajustes { id, enunciado, figura } e as questões que ficaram sem regra (para o relatório).
-export function gerarAjustes(questoes) {
-  const ajustes = [], sem = [];
-  for (const q of candidatas(questoes, '9N2.1')) {
-    const r = MANUAIS[q.id];
-    if (r) ajustes.push({ id: q.id, ...r }); else sem.push(q.id);
-  }
-  return { ajustes, sem };
-}
+export const gerarAjustes = (questoes) => ajustesManuais(questoes, '9N2.1', MANUAIS);

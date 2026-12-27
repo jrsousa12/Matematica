@@ -38,6 +38,22 @@ test('backup leva todas as tabelas e volta igual (tudo ou nada)', async () => {
   assert.equal((await db.simulados.toArray())[0].codigo, 'S-AAAA-BBBB');
 });
 
+test('backup de antes da aba Turma ainda serve; apagar os dados leva também a lista e o que veio da nuvem', async () => {
+  await turmaDeExemplo();
+  await db.chamada.put({ numero: 7, nome: 'Ana', termo: true });
+  await db.config.put({ key: 'nuvem_turma', value: { vinculos: [] } });
+  const b = await backup.gerarBackup();
+  assert.equal(b.tabelas.chamada[0].nome, 'Ana');
+  assert.ok(backup.validarBackup({ ...b, tabelas: { ...b.tabelas, chamada: 'x' } })[0].includes('chamada'));
+  for (const t of ['chamada', 'nuvem_alunos', 'nuvem_dias']) delete b.tabelas[t];
+  assert.deepEqual(backup.validarBackup(b), []);
+  await backup.restaurarBackup(b);
+  assert.equal(await db.chamada.count(), 0);
+  await db.chamada.put({ numero: 7, nome: 'Ana', termo: true });
+  await backup.resetarDados();
+  assert.deepEqual([await db.chamada.count(), await db.config.get('nuvem_turma')], [0, undefined]);
+});
+
 test('backup inválido é recusado e não mexe no banco', async () => {
   await turmaDeExemplo();
   assert.match(backup.validarBackup(null)[0], /não é um backup/);

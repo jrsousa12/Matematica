@@ -38,10 +38,15 @@
 .missao-linha__c b { display: block; font-size: var(--texto-sm); }
 .missao-barra { display: block; height: 9px; margin-top: 6px; border-radius: 5px; background: var(--cor-superficie); overflow: hidden; }
 .missao-barra span { display: block; height: 100%; border-radius: 5px; background: var(--cor-xp, var(--cor-primaria)); }
-.missao-linha__n { font-size: var(--texto-xs); font-weight: 700; color: var(--cor-texto-suave); white-space: nowrap; }
+.missao-linha__n { display: block; margin-top: 4px; font-size: var(--texto-xs); font-weight: 700; color: var(--cor-texto-suave); white-space: nowrap; }
 .missao-linha--ok .missao-barra span { background: var(--cor-certo-vivo); }
 .missao-linha--ok .missao-linha__ico { color: var(--cor-sucesso, var(--cor-certo-vivo)); }
 .missao-linha--ok .missao-linha__n { color: var(--cor-sucesso, var(--cor-certo-vivo)); }
+.folha-missoes .missao-ir { flex: none; min-width: 58px; margin: 0; }
+.missao-extra { display: flex; align-items: center; gap: var(--esp-3); padding: var(--esp-3); border: 3px solid var(--cor-certo-vivo); border-radius: 16px;
+  background: var(--cor-sucesso-suave); color: var(--cor-texto); }
+.missao-extra p { flex: 1; min-width: 0; margin: 0; font-size: var(--texto-sm); }
+.missao-extra b { display: block; font-size: var(--texto-base, 1rem); overflow-wrap: anywhere; }
 .missoes-grande { display: flex; align-items: center; gap: var(--esp-3); padding: var(--esp-3); border-radius: 16px; border: 2px dashed var(--cor-borda); }
 .missoes-grande p { margin: 0; font-size: var(--texto-xs); color: var(--cor-texto-suave); }
 .missoes-grande b { display: block; font-size: var(--texto-sm); color: var(--cor-texto); }

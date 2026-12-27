@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selos de conquista V2.4</title>
+<meta name="claude:search" content="Prévia de tela dos 25 selos de conquista de um app de Matemática: cinco áreas por cinco níveis, em dois celulares, claro e escuro. A pessoa toca num selo para vê-lo grande e em movimento, compara com os selos de hoje e vê cinco desenhos antes e depois da correção.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:dark;--esp-2:8px;--esp-3:14px;--esp-4:20px;--texto-sm:13px;--selo-brilho:#ffffffd9;--selo-estrela:#fff;--selo-raio:#ffd23f70}
+body{margin:0;background:#0b1240;color:#fff;font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1000px;margin:auto;padding:32px 16px 56px}
+h1,h2,h3{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,46px)}main>h2{font-size:28px;margin:52px 0 8px}
+p{margin:8px 0 12px;max-width:66ch}main>p{color:#c9d2ff}
+.op{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.op button,.fechar{min-height:46px;padding:8px 18px;border-radius:14px;border:2px solid #7d8cd0;background:none;color:inherit;font:600 16px Lexend,sans-serif;cursor:pointer}
+.op button[aria-pressed=true]{background:#ffd23f;border-color:#ffd23f;color:#2a1a00}
+button:focus-visible{outline:3px solid #5ef0ff;outline-offset:3px}
+.tels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,328px),1fr));gap:28px;justify-items:center}
+.claro{--s:#fff;--t:#14203a;--v:#55617e;--bd:#e0e6f4;--selo-silhueta:brightness(0)}
+.escuro{--s:#161c44;--t:#e8ecff;--v:#a9b4e0;--bd:#2b3470;--selo-silhueta:brightness(0) invert(1)}
+.tel{width:100%;max-width:392px;border-radius:34px;border:8px solid #05071c;background:linear-gradient(#0b1240,#1b1160 55%,#341470);padding:18px 12px}
+.tel>h3{font:600 15px Lexend,sans-serif;text-align:center;margin-bottom:12px}
+.folha{background:var(--s);color:var(--t);border-radius:20px;padding:14px;margin-bottom:14px}
+.folha h3{font-size:20px;margin-bottom:10px}.suave{color:var(--v)}
+.vivos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:16px}
+.vivos .folha{margin:0;text-align:center;padding:26px 14px 16px;overflow:clip;--selo-tamanho:min(52vw,200px)}
+.vivos p,.par p{font-size:14px;margin:12px auto 0}
+.par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:16px}
+.par .folha{margin:0}.dois{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center;font-size:14px}
+.lupa{display:block;aspect-ratio:1;overflow:hidden;border-radius:50%;position:relative;margin-bottom:6px}
+.lupa img{position:absolute;width:205%;left:-52.5%;top:-44.8%}
+.decide{border:3px solid #ffd23f}
+dialog{border:0;border-radius:24px;padding:24px;width:min(92vw,380px);background:var(--s);color:var(--t);text-align:center}
+dialog::backdrop{background:#05071ccc}dialog h2{font-size:26px;margin-top:18px}dialog p{margin-inline:auto}
+/*CSS*/
+</style></head><body><main>
+<h1>Os 25 selos novos</h1>
+<p>Cada selo ganha um desenho próprio e a fita na cor da área. Toque em qualquer um para ver o selo grande, como no app.</p>
+<div class="op" role="group" aria-label="Versão"><button type="button" id="hoje" aria-pressed="false">Hoje</button><button type="button" id="novo" aria-pressed="true">Como fica</button><button type="button" id="falta" aria-pressed="false">Ainda não ganhos</button></div>
+<div class="tels"><div class="tel claro"><h3>Tema claro</h3><div class="t"></div></div><div class="tel escuro"><h3>Tema escuro</h3><div class="t"></div></div></div>
+<h2>O movimento de cada nível</h2>
+<p>Só o selo grande e o do Resultado se movem. Bronze, Prata e Ouro ficam parados, como você pediu; hoje o Ouro ainda tem uma faixa de luz, que sai.</p>
+<div class="vivos" id="vivos"></div>
+<h2>O que precisei corrigir nos desenhos</h2>
+<p>As versões “Corrigido” já estão nos celulares acima.</p><div class="par" id="par"></div>
+<h2>Você decide: Geometria Lendário</h2>
+<p>A estrela de 6 pontas é igual à Estrela de Davi, um símbolo religioso, e pode gerar comentário na escola. Os celulares acima mostram a opção A.</p>
+<div class="par" id="decide"></div>
+</main><dialog id="d" class="claro"></dialog><script>{
+const S=/*DADOS*/;
+const AR=[['numeros','Números'],['algebra','Álgebra'],['geometria','Geometria'],['medidas','Grandezas e Medidas'],['dados','Probabilidade e Estatística']];
+const NI=['1-bronze','2-prata','3-ouro','4-cristal','5-lendario'],NO=['Bronze','Prata','Ouro','Cristal','Lendário'];
+const AURA={numeros:'#4f8dffb8',algebra:'#a855f7b8',geometria:'#2dd4a0b8',medidas:'#ff9a3db8',dados:'#ff5fa8b8'};
+const $=i=>document.getElementById(i),img=n=>`<img src="${S[n]}" alt="">`;let modo='novo';
+const selo=(a,n,{vivo=false,falta=false,velho=false,centro}={})=>{const an=vivo&&!falta&&!velho;
+return `<span class="selo-area selo-area--${n}${falta?' selo-area--falta':''}${an?' selo-area--vivo':''}" style="--aura-area:${AURA[a]}">${an&&n===5?'<i class="selo-area__raios"></i>':''}${an&&n>3?'<i class="selo-area__aura"></i>':''}${velho?img('v-centro-'+a)+img('v-moldura-'+NI[n-1]):img(centro||`centro-${a}-${NI[n-1]}`)+img(`moldura-${a}-${NI[n-1]}`)}${an&&n>3?'<i class="selo-area__luz"></i>'+'<b></b>'.repeat(n===5?5:3):''}</span>`};
+const tela=()=>{const o={falta:modo==='falta',velho:modo==='hoje'};document.querySelectorAll('.t').forEach(t=>t.innerHTML=AR.map(([a,nome])=>`<div class="folha"><h3>${nome}</h3><div class="selos-grade">${NO.map((n,i)=>`<button type="button" class="selo-botao" data-a="${a}" data-n="${i+1}">${selo(a,i+1,o)}<strong>${n}</strong></button>`).join('')}</div></div>`).join(''));
+['hoje','novo','falta'].forEach(i=>$(i).setAttribute('aria-pressed',i===modo))};
+['hoje','novo','falta'].forEach(i=>$(i).onclick=()=>{modo=i;tela()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,n=+b.dataset.n;$('d').className=b.closest('.escuro')?'escuro':'claro';
+$('d').innerHTML=`<div class="selo-aberto">${selo(a,n,{vivo:true,falta:modo==='falta',velho:modo==='hoje'})}<h2>${NO[n-1]} em ${AR.find(x=>x[0]===a)[1]}</h2></div><p></p><button type="button" class="fechar">Fechar</button>`;$('d').querySelector('.fechar').onclick=()=>$('d').close();$('d').showModal()});
+$('vivos').innerHTML=[['geometria',3,'Ouro: parado e fosco'],['dados',4,'Cristal: faixa de luz, aura na cor da área e 3 estrelas'],['algebra',5,'Lendário: também flutua, tem raios e 5 estrelas']].map(([a,n,t])=>`<div class="folha escuro">${selo(a,n,{vivo:true})}<p>${t}</p></div>`).join('');
+const lupa=(n,t)=>`<div><span class="lupa">${img(n)}</span>${t}</div>`;
+$('par').innerHTML=[['geometria-3-ouro','Pitágoras','O azul era um retângulo e o amarelo estava torto. Agora há um quadrado exato em cada lado do triângulo.'],['algebra-5-lendario','Parábola e reta','As bolinhas estavam fora da curva. Agora marcam onde a reta e a parábola se cruzam.'],['numeros-3-ouro','Raiz quadrada','Saiu um risco branco solto atrás da estrela.'],['numeros-2-prata','Fração','Saiu um quadrado escuro que aparecia atrás da fatia.']].map(([n,h,t])=>`<div class="folha claro"><h3>${h}</h3><div class="dois">${lupa('e-centro-'+n,'Enviado')}${lupa('centro-'+n,'Corrigido')}</div><p>${t}</p></div>`).join('');
+$('decide').innerHTML=[['A: como você enviou','centro-geometria-5-lendario'],['B: icosaedro, sólido de 20 faces','centro-geometria-5-lendario-b']].map(([t,c])=>`<div class="folha claro decide" style="--selo-tamanho:210px;text-align:center"><h3>${t}</h3>${selo('geometria',5,{centro:c})}</div>`).join('');
+tela();
+}</script></body></html>

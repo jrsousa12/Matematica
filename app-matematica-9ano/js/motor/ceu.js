@@ -21,6 +21,15 @@ export function constelacao(n, semente) {
   });
 }
 
+// Ritmo de cada estrela do Mapa (segundos): `t` é a duração de uma respiração e `a` o atraso negativo, para
+// cada uma começar num ponto diferente. Fixo por bimestre e posição: o céu não muda a cada abertura.
+export function ritmo(i, semente) {
+  const sorte = sorteador(semente * 100 + i + 1);
+  sorte(); // o primeiro número de sementes vizinhas sai parecido
+  const t = 2.6 + sorte() * 2.2;
+  return { t: Math.round(t * 100) / 100, a: -Math.round(sorte() * 800) / 100 };
+}
+
 // Estado da estrela: apagada (fechada), contorno (aberta, sem prática), brilhando (em prática ou reforço),
 // acesa (dominada) e ouro (medalha de ouro).
 export function estadoEstrela(h) {

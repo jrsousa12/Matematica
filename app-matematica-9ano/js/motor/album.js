@@ -1,5 +1,7 @@
-// Álbum de figurinhas (F7.5): uma figurinha exclusiva por habilidade, colada ao dominar.
+// Álbum de figurinhas (F7.5): uma figurinha exclusiva por habilidade, colada com a medalha de bronze.
 // Funções puras: sem acesso ao DOM nem ao banco.
+
+import { nivelDaFigurinha } from './acabamentos.js';
 
 const EIXO_NOME = {
   N: 'Números',
@@ -25,7 +27,7 @@ export function figurinhasDoAlbum(habilidades = [], dominio = []) {
   const ordenadas = [...habilidades].sort((a, b) => (a.bimestre - b.bimestre) || ((a.ordem || 0) - (b.ordem || 0)));
   return ordenadas.map((h, i) => {
     const d = dom.get(h.codigo);
-    const colada = Boolean(d && (d.situacao === 'dominada' || d.medalha === 'prata' || d.medalha === 'ouro'));
+    const nivel = nivelDaFigurinha(d);
     const eixo = eixoDaHabilidade(h.codigo);
     return {
       numero: i + 1,
@@ -35,7 +37,8 @@ export function figurinhasDoAlbum(habilidades = [], dominio = []) {
       bimestre: h.bimestre,
       eixo,
       eixoNome: nomeEixo(eixo),
-      colada,
+      nivel,
+      colada: nivel > 0,
       medalha: d?.medalha ?? null
     };
   });

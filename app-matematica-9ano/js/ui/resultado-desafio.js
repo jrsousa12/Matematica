@@ -46,7 +46,7 @@ export async function renderDesafio(container, r, titulos, bimestres) {
     ${d.venceu ? '' : htmlTentativas(d.tentativas, null, proxima ? `${d.restantes === 1 ? 'resta 1 tentativa' : `restam ${d.restantes} tentativas`}` : '')}
     ${erradas ? '<button class="botao" id="ver-erros" aria-expanded="false" aria-controls="erros-desafio">Ver o que errei</button>' : ''}
     ${proxima ? `<a class="botao${erradas ? ' botao--fantasma' : ''}" href="#/desafio/${esc(d.codigo)}">Fazer a tentativa ${d.tentativa + 1}</a>` : ''}
-    <a class="botao botao--fantasma" href="${d.venceu ? '#/home' : '#/praticar/simulado'}">${d.venceu ? 'Voltar para a Início' : 'Voltar'}</a>
+    <a class="botao botao--secundario botao--voltar" href="${d.venceu ? '#/home' : '#/praticar/simulado'}">${d.venceu ? 'Voltar para a Início' : 'Voltar'}</a>
     <div id="erros-desafio" class="pilha desafio-erros" hidden>${erradas ? await blocoSimulado(r, titulos, bimestres) : ''}</div>
   </div>`;
   // O desafio é silencioso como uma prova, mas a vitória toca e vibra (como o baú): por isso o tipo próprio aqui.

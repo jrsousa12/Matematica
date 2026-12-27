@@ -51,7 +51,7 @@ export async function telaAdicionar(container, { aoVoltar }) {
             <span class="erro-campo" id="erro-aluno" role="alert"></span>
           </div>
           <button class="botao" type="submit">Continuar</button>
-          <button class="botao botao--fantasma" type="button" data-acao="voltar">Voltar</button>
+          <button class="botao botao--secundario botao--voltar" type="button" data-acao="voltar">Voltar</button>
         </form>
       </div>`;
     const form = container.querySelector('#form-aluno');

@@ -50,7 +50,7 @@ function calcularAluno(item, periodo, semanas, hojeDia, config) {
   const dominio = dominioDoAluno(item.dominio_habilidade);
   const exportar = diasSemExportar(item, hojeDia);
   return {
-    ra: item.aluno.ra, nome: item.aluno.nome, sessoes: missoes.length, sessoesPorSemana,
+    ra: item.aluno.ra, nome: item.aluno.nome, origem: item.aluno.origem ?? 'arquivo', sessoes: missoes.length, sessoesPorSemana,
     faixa: faixaDeUso(sessoesPorSemana), acerto, acertos, respostas: respostas.length, ativo, streak,
     ultimaExportacao: dia(item.export_log?.ultima_exportacao ?? item.aluno.exported_at), diasSemExportar: exportar,
     habilidadeAtual: item.progresso?.habilidade_atual ?? null, dominio,

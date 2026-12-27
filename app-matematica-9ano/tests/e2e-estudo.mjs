@@ -1,5 +1,5 @@
 // Ponta a ponta da Etapa 4, apoio à lição: Reveja ao errar (F4.1), glossário e termos na lição (F4.2),
-// Minhas colinhas (F4.4), curiosidade do dia (F4.5) e "Quero ler mais" (F4.6).
+// Minhas colinhas (F4.4) (F4.5) e "Quero ler mais" (F4.6).
 // Uso: servidor na porta 8080 e  node tests/e2e-estudo.mjs
 import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
 
@@ -9,15 +9,8 @@ const P = await novaPessoa(browser, '2027-02-15', { viewport: { width: 360, heig
 const { page } = P;
 await P.abrir(); await P.cadastrar('Aluno Estudo');
 
-// F4.5: curiosidade na tela inicial (story), a mesma no mesmo dia
-const lerFato = async () => {
-  await P.abrir('#/home'); await page.waitForSelector('[data-story="curiosidade"]');
-  await page.click('[data-story="curiosidade"]');
-  const t = await page.textContent('.sv__corpo p'); await page.keyboard.press('Escape'); return t;
-};
-const fato = await lerFato();
-ok(fato.length > 20, 'a tela inicial mostra a curiosidade do dia');
-ok(await lerFato() === fato, 'a curiosidade é a mesma no mesmo dia');
+// F4.5 (curiosidade do dia) está em e2e-curiosidade.mjs
+await P.abrir('#/home');
 
 // F4.1: errar na missão e abrir o Reveja
 await page.click('[data-acao=missao]');

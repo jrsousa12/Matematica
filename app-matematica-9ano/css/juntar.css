@@ -1,0 +1,12 @@
+/* Trazer e juntar o progresso de outro celular (js/ui/ligar-juntar.js, Firebase N4). */
+.juntar__conta { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.juntar__conta li { display: flex; justify-content: space-between; gap: var(--esp-3); padding: 10px 0; border-bottom: 1px solid var(--cor-borda); }
+.juntar__conta li:last-child { border: 0; margin-top: 6px; padding: var(--esp-3); border-radius: var(--raio-sm); background: var(--cor-primaria-suave); color: var(--cor-primaria); font-weight: 700; }
+.juntar__conta b { text-align: right; font-variant-numeric: tabular-nums; }
+.juntar__volta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; text-align: center; }
+.juntar__volta div { padding: 12px 4px; border-radius: var(--raio-sm); background: var(--cor-primaria-suave); }
+.juntar__volta strong { display: block; font-family: var(--fonte-titulo); font-size: 26px; line-height: 1.15; color: var(--cor-primaria); }
+.juntar__tem { margin: var(--esp-2) 0; padding: var(--esp-3); border-radius: var(--raio-sm); background: var(--cor-alerta-suave); color: var(--cor-alerta); font-size: var(--texto-sm); }
+.juntar__barra { height: 14px; border-radius: 7px; background: var(--cor-borda); overflow: hidden; }
+.juntar__barra i { display: block; height: 100%; width: var(--p, 0%); border-radius: 7px; background: var(--cor-primaria); }
+.juntar__volta + .ligar__lista { margin: var(--esp-3) 0; }

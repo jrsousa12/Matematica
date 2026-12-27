@@ -10,7 +10,7 @@ export const minutosDe = (total) => Math.round((total * 10) / 8);
 export function planoContinuar(r) {
   const s = r.sessaoEmAndamento;
   if (s && s.tipo !== 'desafio') {
-    return { rotulo: `${ROTULO_SESSAO[s.tipo] || 'Sessão'} em andamento`, titulo: 'Continue de onde parou',
+    return { rotulo: `${s.extra ? 'Missão extra' : ROTULO_SESSAO[s.tipo] || 'Sessão'} em andamento`, titulo: 'Continue de onde parou',
       texto: `${s.itens.length} de ${s.plano.length} questões respondidas.`,
       botao: { texto: 'Continuar de onde parou', acao: 'continuar' } };
   }

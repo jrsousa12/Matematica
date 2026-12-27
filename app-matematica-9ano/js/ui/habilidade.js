@@ -73,7 +73,7 @@ export async function render(container, params, { navegar }) {
           <li><a class="botao botao--fantasma botao--compacto" href="#/licao/${esc(l.id)}">${esc(l.titulo)}</a></li>`).join('')}</ul>` : ''}
         ${podeTreinar ? '' : '<p class="pequeno suave">O treino abre quando a habilidade estiver liberada e tiver questões.</p>'}
       </section>
-      <a class="botao botao--fantasma grade-2__inteiro" href="#/mapa">Voltar ao mapa</a>
+      <a class="botao botao--secundario botao--voltar grade-2__inteiro" href="#/mapa">Voltar ao mapa</a>
     </div>`;
   container.querySelector('#treinar:not([disabled])')?.addEventListener('click', async (e) => {
     const b = e.currentTarget;

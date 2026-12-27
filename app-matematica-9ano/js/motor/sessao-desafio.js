@@ -38,6 +38,9 @@ export async function situacaoDesafio(texto) {
   };
 }
 
+// Guarda o desafio do código digitado, mesmo antes da 1ª tentativa.
+export const guardarDesafio = (texto) => abrirDesafio(lerCodigoDesafio(texto));
+
 // Começa (ou retoma) a tentativa seguinte. Devolve { sessao } ou { erro }.
 export async function iniciarTentativa(texto) {
   const s = await situacaoDesafio(texto);

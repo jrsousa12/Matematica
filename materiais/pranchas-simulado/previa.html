@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prévia: bolinha do Simulado</title>
+<meta name="claude:search" content="Prévia de um app de Matemática do 9º ano: bolinha de aviso que brilha na aba Praticar e no cartão Simulado enquanto há simulado a fazer, em celulares desenhados que respondem ao toque, com duas cores.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Lexend:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(180deg,#0b1240,#1b1160 45%,#341470);color:#fff;font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+main{max-width:900px;margin:auto;padding:32px 16px 56px}
+h1,h2,h3{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:28px;margin-top:48px}h3{font-size:20px}
+p{max-width:68ch;margin:10px 0}.sub{color:#c9d2ff}
+.par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 24px;margin-top:20px;align-items:start}
+.nota{font-size:15px;color:#c9d2ff;margin:4px 0 12px;min-height:46px}
+.cel{max-width:380px;border:6px solid #05081e;border-radius:26px;overflow:hidden;background:linear-gradient(180deg,#0b1240,#1b1160 45%,#341470);display:flex;flex-direction:column;height:600px}
+.topo{padding:12px 14px;font:800 20px "Baloo 2",sans-serif;display:flex;align-items:center;gap:8px;min-height:52px}
+.corpo{flex:1;padding:0 12px 12px;display:grid;gap:12px;align-content:start;overflow:auto}
+.card{display:flex;gap:12px;align-items:center;width:100%;min-height:72px;background:#fff;color:#1a1f36;border:0;border-radius:20px;padding:12px 14px;text-align:left;font:15px/1.4 Lexend,sans-serif;box-shadow:0 10px 24px #05081e66;position:relative}
+.card b{display:block;font:800 19px "Baloo 2",sans-serif;line-height:1.15}.card small{color:#5a6390;font-size:14px}
+button.card{cursor:pointer}.ic{flex:0 0 46px;height:46px;border-radius:12px;display:grid;place-items:center}
+.ic svg{width:26px;height:26px;fill:none;stroke:#0a0e33;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.barra{display:grid;grid-template-columns:repeat(5,1fr);background:#080a28;border-top:2px solid #a0b9ff66;padding:6px 4px}
+.barra button{border:0;background:none;color:#9aa6d9;font:12px Lexend,sans-serif;display:grid;justify-items:center;gap:2px;padding:6px 0;border-radius:12px;cursor:pointer;min-height:54px}
+.barra button[aria-current]{color:#ffd23f;background:#ffd23f24}
+.barra svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2}
+.ico{position:relative;display:block}
+.bola{position:absolute;width:15px;height:15px;border-radius:50%;border:2px solid #fff;background:var(--cor);box-shadow:0 0 6px 2px var(--cor);animation:brilha 1.4s ease-in-out infinite}
+.bola::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--cor);animation:onda 1.4s ease-out infinite}
+.ico .bola{top:-3px;right:-6px}.card .bola{top:-4px;right:-4px;width:19px;height:19px}
+.va{--cor:#ff3b30}.am{--cor:#ffc400}
+@keyframes brilha{50%{transform:scale(1.18);box-shadow:0 0 14px 5px var(--cor)}}
+@keyframes onda{from{transform:scale(.8);opacity:.9}to{transform:scale(2);opacity:0}}
+@media(prefers-reduced-motion:reduce){.bola,.bola::after{animation:none}.bola::after{display:none}}
+.cta{min-height:52px;border:3px solid #0a0e33;border-radius:16px;background:#fff;color:#0a0e33;box-shadow:0 5px 0 #0a0e33;font:800 17px "Baloo 2",sans-serif;cursor:pointer;width:100%;margin-top:6px}
+.de{width:100%}
+.zera{margin-top:12px;min-height:44px;padding:8px 16px;border-radius:12px;border:2px solid #a0b9ff;background:none;color:#fff;font:700 15px Lexend,sans-serif;cursor:pointer}
+.decidir{background:#ffd23f;color:#0a0e33;border-radius:20px;padding:22px 20px;margin-top:48px}.decidir h2{margin:0}.decidir li{margin:10px 0}
+table{border-collapse:collapse;width:100%;margin-top:14px;font-size:15px}td,th{border-bottom:1px solid #a0b9ff55;padding:10px 8px;text-align:left;vertical-align:top}
+</style></head><body><main>
+<h1>Bolinha do Simulado</h1>
+<p class="sub">Toque nos celulares: entre em <b>Praticar</b>, depois em <b>Simulado</b>. A bolinha continua acesa se o aluno só olhar e sair. Ela apaga quando ele conclui.</p>
+<div class="par" id="cels"></div>
+
+<h2>Quando ela acende e apaga</h2>
+<table><tr><th>Caso</th><th>Acende</th><th>Apaga</th></tr>
+<tr><td>Mini-simulado da semana</td><td>Quando dá para fazer (depois da missão do dia)</td><td>Ao concluir; volta na semana seguinte</td></tr>
+<tr><td>Simulado com código</td><td>Depois que o aluno digita o código e começa</td><td>Ao concluir</td></tr>
+<tr><td>Desafio do bimestre</td><td>Depois que o aluno digita o código</td><td>Ao vencer, gastar as tentativas ou passar o prazo</td></tr></table>
+<p>Ela aparece em dois lugares: na aba <b>Praticar</b> da barra de baixo e no cartão <b>Simulado</b>. Se o celular pede menos movimento, fica parada.</p>
+
+<section class="decidir"><h2>O que decidir</h2><ol>
+<li>Cor: <b>A</b> (vermelha) ou <b>B</b> (amarela). Recomendo <b>A</b>: é o sinal de aviso que o aluno já conhece, e o amarelo já marca a aba em que ele está.</li>
+<li>Mini-simulado antes da missão do dia (ainda bloqueado): a bolinha fica <b>apagada</b> ou <b>acesa</b>? Recomendo <b>apagada</b>: acesa, ele tocaria e não teria o que fazer.</li></ol></section>
+</main>
+<script>{
+const P={casa:'M3 10.5 12 3l9 7.5V21h-6v-7H9v7H3z',mapa:'M6 4v16M6 6h11l-2 4 2 4H6',raio:'M13 2 4 14h7l-1 8 9-12h-7z',livro:'M4 5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2zM4 20a2 2 0 0 0 2 2h14',gente:'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0',alvo:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01'};
+const svg=n=>`<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${P[n]}"/></svg>`;
+const card=(ic,cor,t,s,extra='',tag='div',ds='')=>`<${tag} class="card" ${ds}><span class="ic" style="background:${cor}">${svg(ic)}</span><span><b>${t}</b><small>${s}</small></span>${extra}</${tag}>`;
+function celular(cls){
+  const el=document.createElement('div');let tela='home',feito=false;
+  const bola=()=>feito?'':`<i class="bola ${cls}" role="img" aria-label="simulado a fazer"></i>`;
+  const desenha=()=>{
+    const corpo={
+      home:card('casa','#8ee3ff','Início','Missão de hoje feita.'),
+      praticar:card('livro','#fff','Revise seus erros (3)','Refaça as que você errou.')+card('raio','#ffd23f','Treino relâmpago','60 segundos, valendo recorde')+card('alvo','#ffa14a','Simulado','Mini da semana ou com código',bola(),'button','data-ir="simulado"')+card('mapa','#7dffb5','Laboratórios','Experimentos com números'),
+      simulado:feito?card('alvo','#ffa14a','Mini-simulado da semana','Feito. Na segunda-feira tem outro.'):card('alvo','#ffa14a','Mini-simulado da semana','10 questões, como numa prova.<button class="cta" data-fim>Fazer e concluir</button>')
+    }[tela];
+    const abas=[['home','casa','Início'],['mapa','mapa','Mapa'],['praticar','raio','Praticar'],['x','livro','Estudar'],['y','gente','Perfil']];
+    const atual=tela==='simulado'?'praticar':tela;
+    el.querySelector('.cel').innerHTML=`<div class="topo">${{home:'Início',praticar:'Praticar',simulado:'Simulado'}[tela]}</div><div class="corpo">${corpo}</div><div class="barra">${abas.map(([k,i,n])=>`<button data-ir="${k}" ${k===atual?'aria-current="page"':''}><span class="ico">${svg(i)}${k==='praticar'?bola():''}</span>${n}</button>`).join('')}</div>`;
+  };
+  el.innerHTML=`<h3>${cls==='va'?'A: vermelha':'B: amarela'}</h3><p class="nota">${cls==='va'?'Cor de aviso, igual à das notificações do celular.':'Mais suave e na cor do app.'}</p><div class="cel"></div><button class="zera">Recomeçar</button>`;
+  el.addEventListener('click',e=>{
+    if(e.target.closest('.zera')){tela='home';feito=false;}
+    else if(e.target.closest('[data-fim]'))feito=true;
+    else{const b=e.target.closest('[data-ir]');if(!b||!['home','praticar','simulado'].includes(b.dataset.ir))return;tela=b.dataset.ir;}
+    desenha();
+  });
+  desenha();return el;
+}
+document.getElementById('cels').append(celular('va'),celular('am'));
+}</script></body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Apagar dados e cópia de segurança</title>
+<meta name="claude:search" content="Prévia clicável de um painel do professor de matemática: apagar os dados de um aluno, apagar a turma inteira na nuvem e lembrar da cópia de segurança. Mostra as janelas de confirmação, o pedido de nova entrada, a internet que cai no meio e as perguntas para aprovação. Alunos inventados.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="painel/tokens.css">
+<link rel="stylesheet" href="painel/layout.css">
+<link rel="stylesheet" href="painel/componentes.css">
+<link rel="stylesheet" href="painel/planejar.css">
+<link rel="stylesheet" href="painel/turma.css">
+<link rel="stylesheet" href="previa.css">
+</head>
+<body>
+<nav class="previa" aria-label="Situações da prévia"><strong>Prévia: escolha a situação</strong><div id="situacoes"></div></nav>
+<div class="tela">
+  <header class="topo">
+    <div class="topo__marca"><span class="topo__titulo">Painel do Professor</span><span class="topo__sub">9º Ano A · 9A-2027</span></div>
+    <div class="abas" role="navigation" aria-label="Seções do painel"><span>Painel</span><a href="#turma" data-aba="turma">Turma</a><span>Habilidades</span><span>Questões</span><span>Liberação</span><span>Simulados</span><span>Importar</span><span>Exportar</span><span>Documentos</span><a href="#config" data-aba="config">Configurações</a></div>
+  </header>
+  <main id="conteudo"></main>
+</div>
+<section class="decidir"><div>
+  <h2>O que preciso que você decida</h2>
+  <dl>
+    <div><dt>1. O que apagar quando a família pedir?</dt><dd>Recomendo deixar marcado "da nuvem e deste computador". A outra opção serve para quem só não quer mais a nuvem e vai continuar pelo arquivo.</dd></div>
+    <div><dt>2. Digitar o código para apagar a turma?</dt><dd>Recomendo que sim. Apagar a turma não tem volta, e digitar 9A-2027 evita um clique sem querer.</dd></div>
+    <div><dt>3. De quanto em quanto tempo lembrar da cópia?</dt><dd>Recomendo 7 dias. O lembrete aparece na aba Turma e some quando você baixa a cópia.</dd></div>
+    <div><dt>4. Restaurar uma cópia antiga traz de volta quem foi apagado?</dt><dd>Recomendo que não: o painel guarda só o número de quem foi apagado e o retira de novo depois de restaurar. Sem isso, um pedido da família seria desfeito sem você notar.</dd></div>
+    <div><dt>5. Usar o App Check do Google?</dt><dd>Recomendo que não, por enquanto. Ele dificulta logins falsos, mas põe o reCAPTCHA, um código do Google, no app dos alunos. Sem um código seu, um login falso já não lê nem grava nada.</dd></div>
+  </dl>
+  <p>O que o painel não consegue apagar: o que está no celular do aluno, os arquivos de cópia que você já baixou e os arquivos que o aluno já mandou. As janelas avisam isso. Alunos e números desta página são inventados.</p>
+</div></section>
+<dialog class="modal" id="janela" aria-labelledby="janela-titulo"></dialog>
+<script src="previa.js"></script>
+</body>
+</html>

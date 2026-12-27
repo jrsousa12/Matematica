@@ -149,7 +149,13 @@ try {
   await page.setInputFiles('#arquivo-backup', { name: 'b.json', mimeType: 'application/json', buffer: Buffer.from('{}') });
   await page.waitForTimeout(300);
   confere('arquivo que não é backup mostra o erro', (await page.textContent('#aviso-backup')).length > 0);
-  await Promise.all([page.waitForEvent('load'), page.setInputFiles('#arquivo-backup', { name: 'b.json', mimeType: 'application/json', buffer: backup })]);
+  const copiaBoa = { name: 'b.json', mimeType: 'application/json', buffer: backup };
+  await page.setInputFiles('#arquivo-backup', copiaBoa);
+  await page.evaluate(async () => { const { db } = await import('./js/db/schema.js'); const put = db.alunos.bulkPut; db.alunos.bulkPut = () => { db.alunos.bulkPut = put; return Promise.reject(new Error('ERR_disco_cheio')); }; });
+  await page.click('[data-faz=restaurar]');
+  await page.waitForFunction(() => /ficou como estava/.test(document.querySelector('#janela-aviso').textContent));
+  confere('cópia que o banco recusa: avisa e o painel fica como estava', true);
+  await Promise.all([page.waitForEvent('load'), page.click('[data-faz=restaurar]')]);
   await page.waitForTimeout(700);
   confere('backup restaurado: o painel recarrega', page.url().includes('#/config'));
 

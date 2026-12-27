@@ -1,10 +1,10 @@
-// Ponta a ponta da escolha do visual (Etapa 2 do V6): troca entre Constelação, Caderno e Arquipélago,
+// Ponta a ponta da escolha do visual (Etapa 2 do V6): troca entre Constelação e Arquipélago,
 // marca <html data-visual>, nome do nível e do mapa, escolha que continua ao reabrir, sem rolagem lateral nem erro.
 // Uso (sobe o próprio servidor do app de teste):  node tests/e2e-visuais.mjs [--fotos]  (fotos em ferramentas/saida/fotos-visuais/)
 import { mkdirSync } from 'node:fs';
 import { chromium, conferidor, novaPessoa, servirTester } from './auxiliar-e2e.mjs';
 
-// Caderno e Arquipélago só existem no app de teste (repaginação P1e).
+// O Arquipélago só existe no app de teste (repaginação P1e).
 const T = await servirTester(8095);
 
 const FOTOS = process.argv.includes('--fotos');
@@ -13,8 +13,8 @@ if (FOTOS) mkdirSync(PASTA, { recursive: true });
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
 const TELAS = ['#/home', '#/mapa', '#/loja', '#/perfil', '#/configuracoes', '#/visual'];
-const ESPERADO = { ceu: 'Mapa do ano', caderno: 'Sumário', arquipelago: 'Mapa do ano' };
-const NIVEL = { ceu: 'Faísca', caderno: 'Rabisco', arquipelago: 'Náufrago' };
+const ESPERADO = { ceu: 'Mapa do ano', arquipelago: 'Mapa do ano' };
+const NIVEL = { ceu: 'Universo', arquipelago: 'Lenda' }; // o app de teste vem com tudo liberado: nível 15
 const semRolagem = (page) => page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
 
 for (const esquema of ['light', 'dark']) {
@@ -37,7 +37,13 @@ for (const esquema of ['light', 'dark']) {
   }
   await page.reload(); await P.abrir('#/home'); await page.waitForTimeout(250);
   ok(await page.locator('[data-story="visual"]').count() === 0, `${esquema}: o aviso aparece uma vez só`);
-  for (const v of ['caderno', 'arquipelago', 'ceu']) {
+  // Caderno de campo excluído (25/12/2026): não aparece na escolha e quem o usava abre na Constelação
+  await P.abrir('#/visual');
+  ok(await page.locator('[data-vis]').count() === 2 && await page.locator('[data-vis="caderno"]').count() === 0, `${esquema}: a escolha tem só Constelação e Arquipélago`);
+  await page.evaluate(() => localStorage.setItem('teste_mat9_visual', 'caderno'));
+  await page.reload(); await page.waitForTimeout(600);
+  ok(await page.evaluate(() => document.documentElement.dataset.visual) === 'ceu', `${esquema}: quem usava o Caderno abre na Constelação`);
+  for (const v of ['arquipelago', 'ceu']) {
     await P.abrir('#/visual');
     await page.click(`[data-vis="${v}"]`);
     ok(await page.evaluate(() => document.documentElement.dataset.visual) === v, `${esquema}: ${v} ativado na hora`);
@@ -49,7 +55,7 @@ for (const esquema of ['light', 'dark']) {
     await P.abrir('#/mapa');
     ok((await page.textContent('h1')).includes(ESPERADO[v]), `${esquema}, ${v}: o mapa se chama "${ESPERADO[v]}"`);
     const pontos = await page.evaluate(() => ({ mv: document.querySelectorAll('.constelacao .mv').length, estrelas: document.querySelectorAll('.constelacao .estrela__corpo').length }));
-    ok(v === 'ceu' ? pontos.estrelas > 0 && pontos.mv === 0 : pontos.mv > 0 && pontos.estrelas === 0, `${esquema}, ${v}: o mapa desenha ${v === 'ceu' ? 'estrelas' : v === 'caderno' ? 'folhas' : 'ilhas'}, não estrelas`);
+    ok(v === 'ceu' ? pontos.estrelas > 0 && pontos.mv === 0 : pontos.mv > 0 && pontos.estrelas === 0, `${esquema}, ${v}: o mapa desenha ${v === 'ceu' ? 'estrelas' : 'ilhas'}, não estrelas`);
     await P.abrir('#/home');
     ok((await page.textContent('.trilha-topo')).includes(NIVEL[v]), `${esquema}, ${v}: nível com o nome "${NIVEL[v]}"`);
   }
@@ -63,7 +69,7 @@ for (const esquema of ['light', 'dark']) {
     ok(JSON.parse(json).preferencias?.visual === 'arquipelago', 'a exportação leva o visual escolhido');
     const N = await novaPessoa(browser, '2027-02-16', { url: T.url, viewport: { width: 360, height: 740 } });
     await N.abrir(); await N.page.click('#restaurar');
-    await N.page.fill('#texto-progresso', json); await N.page.click('[data-acao=restaurar]'); await N.page.waitForTimeout(800);
+    await N.page.$eval('#texto-progresso', (t, v) => { t.value = v; }, json); await N.page.click('[data-acao=restaurar]'); await N.page.waitForTimeout(800);
     ok(await N.page.evaluate(() => document.documentElement.dataset.visual) === 'arquipelago', 'troca de celular: o celular novo abre com o mesmo visual');
     await N.page.reload(); await N.page.waitForTimeout(600);
     ok(await N.page.evaluate(() => document.documentElement.dataset.visual) === 'arquipelago', 'troca de celular: o visual continua ao reabrir');

@@ -13,6 +13,7 @@ import { gravarAparencia, lerAparencia } from '../db/aparencia.js';
 import { desenhoCarta } from './cartas-svg.js';
 import { abrirProximoBau, bausPendentes } from '../db/bau-repo.js';
 import { carregarCartas } from '../util/extras.js';
+import { avisarConquistas } from './conquista-aviso.js';
 
 // Desenho do baú (cores em tokens.css, --bau-*). A tampa gira no CSS quando a tela ganha a classe "bau--aberto".
 export const svgBau = (classe) => `<svg class="bau-svg ${classe}" viewBox="0 0 120 108" aria-hidden="true">
@@ -34,7 +35,7 @@ function htmlItens(p) {
   if (p.item?.tipo === 'escudo') return `${moedas}<div class="bau-item">${ICONES.escudo}<b>Escudo</b><small>protege a sequência</small></div>`;
   if (p.item?.carta) {
     const c = p.item.carta;
-    return `${moedas}<div class="bau-item bau-item--carta">${desenhoCarta(c, true, 96)}<b>Carta nova</b><small>${esc(c.nome)}</small></div>`;
+    return `${moedas}<div class="bau-item bau-item--carta">${desenhoCarta(c, 'vibrante', 96)}<b>Carta nova</b><small>${esc(c.nome)}</small></div>`;
   }
   if (p.item?.tipo === 'acessorio') {
     return `${moedas}<div class="bau-item bau-item--acessorio"><img src="${arquivoAcessorio(p.item.id)}" alt="" width="66" height="66">
@@ -81,7 +82,7 @@ export async function telaBau(p) {
         botao.setAttribute('aria-hidden', 'true');
         botao.tabIndex = -1;
         tocarSe(null, 'bau');
-        confete(tela);
+        confete();
         tela.querySelector('.bau-premio .botao').focus();
       }, 450);
     };
@@ -111,6 +112,7 @@ export async function mostrarBausPendentes() {
       abertos += 1;
       await telaBau(p);
     }
+    await avisarConquistas(); // a carta do baú pode completar a coleção
   } catch (e) {
     // O baú é um extra: se o banco falhar, o app segue sem ele.
   } finally {

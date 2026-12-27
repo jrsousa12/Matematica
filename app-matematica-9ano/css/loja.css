@@ -31,17 +31,33 @@
 .alternativa--riscada { opacity: 0.45; text-decoration: line-through; }
 .botao-dica { justify-self: start; }
 
-/* Perfil (V6.7): brasão do nível, "Seu céu" e selos das conquistas */
-.nivel-perfil { display: flex; align-items: center; gap: var(--esp-3); }
-.nivel-perfil > .pilha-sm { flex: 1; min-width: 0; }
+/* Perfil (V6.7): brasão do nível e "Seu céu" */
+.nivel-perfil { display: flex; flex-direction: column; gap: var(--esp-2); text-align: center; } /* flex: na grade o brasão não prende no alto */
+.nivel-perfil__palco { display: grid; justify-items: center; gap: var(--esp-1); }
+.nivel-perfil__brasao { padding: 0; border: 0; background: none; border-radius: var(--raio); cursor: pointer; }
+.nivel-perfil__brasao:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+.nivel-perfil--monta .nivel-perfil__palco { position: sticky; top: calc(60px + env(safe-area-inset-top)); z-index: 2; padding: var(--esp-2);
+  border-radius: var(--raio); background: linear-gradient(var(--bau-ceu-1), var(--bau-ceu-2)); }
+.nivel-perfil--monta .brasao { width: 150px; height: 150px; }
+.nivel-perfil--menor.nivel-perfil--monta .nivel-perfil__palco { grid-template-columns: auto auto; justify-content: space-between; align-items: center; }
+.nivel-perfil--menor.nivel-perfil--monta .brasao { width: 60px; height: 60px; }
+.brasao-abas { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-2); margin: var(--esp-2) 0; }
+.brasao-abas button { min-height: 44px; border: 2px solid var(--cor-contorno, var(--cor-borda)); border-radius: 12px; background: var(--cor-superficie);
+  color: var(--cor-texto); font: inherit; font-weight: 700; cursor: pointer; }
+.brasao-abas [aria-selected="true"] { background: var(--cor-primaria); color: var(--cor-superficie); }
 .nivel-perfil__nome { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); }
-.brasao { width: 88px; height: 97px; flex: none; }
-.brasao__num { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 14px; fill: var(--ic-branco, var(--cor-sobre-primaria)); }
+.brasao { display: block; width: 180px; height: 180px; }
+.brasao__nome { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); fill: var(--ic-branco, #fff); }
+.nivel-perfil__montar { text-align: left; }
+.nivel-perfil__montar summary { min-height: 44px; display: flex; align-items: center; justify-content: center; font-weight: 700; cursor: pointer; }
+.pecas { display: flex; flex-wrap: wrap; gap: var(--esp-2); margin: var(--esp-1) 0 var(--esp-3); }
+.peca { font: inherit; font-size: var(--texto-sm, 14px); color: var(--cor-texto); background: var(--cor-superficie); border: 2px solid var(--cor-contorno, var(--cor-borda)); border-radius: var(--raio); padding: var(--esp-1) var(--esp-2); min-height: 44px; cursor: pointer; }
+.peca[aria-pressed="true"] { background: var(--ic-amarelo, var(--cor-primaria-suave)); color: var(--ic-contorno, var(--cor-texto)); font-weight: 700; }
+.peca:disabled { color: var(--cor-texto-suave); border-style: dashed; cursor: default; }
+.peca small { display: block; font-size: 12px; }
+.peca__cor { display: inline-block; width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; border-radius: 50%; border: 2px solid var(--cor-contorno, var(--cor-borda)); }
 .ceu-mini { width: 100%; height: auto; border-radius: var(--raio); background: linear-gradient(180deg, var(--ceu-1, var(--cor-primaria)), var(--ceu-3, var(--cor-primaria))); padding: var(--esp-2); }
 .ceu-mini .estrela { cursor: default; }
-.selo { display: grid; justify-items: center; gap: 2px; }
-.selo-conquista { width: 52px; height: 52px; }
-.selo--falta strong { color: var(--cor-texto-suave); }
 
 /* Símbolos do perfil (F2.4) */
 .grade-avatares { display: grid; gap: var(--esp-3); grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
@@ -50,3 +66,31 @@
 .avatar-perfil { display: inline-flex; flex: none; }
 .avatar-perfil .avatar { width: 56px; height: 56px; }
 .linha-nome { display: flex; align-items: center; gap: var(--esp-3); min-width: 0; }
+
+/* Brasão V4: contorno do nome na faixa e movimento sutil só no Ouro (níveis 11–15) */
+.brasao__nome--v4 { stroke: #080b26; stroke-width: 3.1px; stroke-linejoin: round; paint-order: stroke; letter-spacing: 0.03em; }
+@keyframes v4-pulsa {
+  0%, 100% { opacity: 0.82; }
+  50% { opacity: 1; }
+}
+@keyframes v4-gira {
+  to { transform: rotate(360deg); }
+}
+@keyframes v4-cintila {
+  0%, 100% { opacity: 0.5; transform: scale(0.86); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+@keyframes v4-varre {
+  0%, 60% { transform: translateX(-40px) skewX(-22deg); opacity: 0; }
+  75% { opacity: 0.22; }
+  100% { transform: translateX(300px) skewX(-22deg); opacity: 0; }
+}
+.v4-anim .aura-css { transform-origin: 100px 100px; animation: v4-pulsa 4.5s ease-in-out infinite; }
+.v4-anim .raios-css { transform-origin: 100px 100px; animation: v4-gira 48s linear infinite; }
+.v4-anim .estrela-cintila { animation: v4-cintila 3.2s ease-in-out infinite; }
+.v4-anim .estrela-cintila:nth-child(2n) { animation-delay: 0.8s; }
+.v4-anim .estrela-cintila:nth-child(3n) { animation-delay: 1.5s; }
+.v4-anim .v4-sheen { animation: v4-varre 6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .v4-anim .aura-css, .v4-anim .raios-css, .v4-anim .estrela-cintila, .v4-anim .v4-sheen { animation: none; }
+}

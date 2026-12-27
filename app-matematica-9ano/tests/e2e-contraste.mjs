@@ -6,7 +6,7 @@ import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
 const TELAS = ['home', 'mapa', 'praticar', 'estudar', 'perfil', 'loja', 'configuracoes', 'caderno', 'glossario', 'colinhas', 'tabelas',
-  'album', 'cartas', 'ranking', 'jogos', 'labs', 'flashcards', 'extras', 'sobre', 'adicionar-aluno', 'pratica/missao'];
+  'album', 'cartas', 'ranking', 'jogos', 'labs', 'labs/pizza', 'labs/porcentagem', 'labs/mercadinho', 'labs/medidas', 'labs/cartesiano', 'labs/equacao', 'labs/espaco', 'labs/sorte', 'labs/funcao', 'labs/queme', 'labs/sequencia', 'labs/barras', 'flashcards', 'extras', 'sobre', 'adicionar-aluno', 'pratica/missao'];
 
 const medir = () => {
   const cor = (t) => { const v = (t.match(/[\d.]+/g) || []).map(Number); return { rgb: v.slice(0, 3), a: v[3] ?? 1 }; };
@@ -61,9 +61,14 @@ async function rodar(tema) {
       const igual = window.telaAntes === agora;
       window.telaAntes = agora;
       return igual;
-    }, undefined, { polling: 250, timeout: 8000 });
+    }, undefined, { polling: 250, timeout: 25000 });
     ok((await conferir(t)).medidos >= 3, `${tema}, ${t}: a tela pronta foi medida`);
   }
+  // Perfil com as seções abertas (conquistas, selos, troféus): todo texto das conquistas precisa estar sobre cor lisa e ser medido.
+  await page.evaluate(async () => { (await import('./js/router.js')).navegar('perfil'); });
+  await page.waitForSelector('#sec-conquistas');
+  await page.evaluate(() => document.querySelectorAll('details').forEach((d) => { d.open = true; }));
+  ok((await conferir('perfil com as seções abertas')).medidos >= 80, `${tema}, perfil aberto: selos e conquistas foram medidos`);
   // Celular compartilhado: com 2 alunos, "Sair deste celular"; depois, "Quem vai estudar?", a senha e "Esqueci a senha".
   await page.evaluate(() => localStorage.setItem('mat9_alunos', JSON.stringify([1, 2].map((n) => ({ n, nome: `Aluno ${n}`, sal: 's', senha: 'h' })))));
   const passo = async (fazer, seletor, nome) => { await fazer(); await page.waitForSelector(seletor); await conferir(nome); };

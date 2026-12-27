@@ -4,8 +4,9 @@ import { readFileSync, readdirSync } from 'node:fs';
 
 class Tabela {
   constructor(chave, autoIncremento) { this.chave = chave; this.auto = autoIncremento; this.linhas = new Map(); this.proximo = 1; }
+  chaveDe(o) { return this.chave.startsWith('[') ? this.chave.slice(1, -1).split('+').map((c) => o[c]).join('|') : o[this.chave]; } // [ra+id]
   async get(k) { const r = this.linhas.get(k); return r === undefined ? undefined : structuredClone(r); }
-  async put(o) { this.linhas.set(o[this.chave], structuredClone(o)); return o[this.chave]; }
+  async put(o) { this.linhas.set(this.chaveDe(o), structuredClone(o)); return this.chaveDe(o); }
   async add(o) { if (this.auto && o[this.chave] === undefined) o = { ...o, [this.chave]: this.proximo++ }; return this.put(o); }
   async bulkPut(lista) { for (const o of lista) await this.put(o); }
   async delete(k) { this.linhas.delete(k); }
@@ -14,7 +15,11 @@ class Tabela {
   async toArray() { return [...this.linhas.values()].map((r) => structuredClone(r)); }
   where(campo) {
     const tabela = this;
-    return { noneOf: (lista) => ({ async delete() {
+    const iguais = (v) => [...tabela.linhas].filter(([, r]) => r[campo] === v);
+    return { equals: (v) => ({ async count() { return iguais(v).length; }, async toArray() { return iguais(v).map(([, r]) => structuredClone(r)); },
+      async primaryKeys() { return iguais(v).map(([k]) => k); },
+      async delete() { iguais(v).forEach(([k]) => tabela.linhas.delete(k)); } }),
+    noneOf: (lista) => ({ async delete() {
       for (const [k, r] of tabela.linhas) if (!lista.includes(r[campo])) tabela.linhas.delete(k);
     } }) };
   }

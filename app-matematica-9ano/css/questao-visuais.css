@@ -1,29 +1,7 @@
-/* Questão e correção nos visuais Caderno de campo e Arquipélago (Etapa 2 do V6, parte B1). Marcas do progresso em
-   js/ui/questao-visuais.js; o resto é só estilo. Só var(); carregado depois de visual-caderno.css e visual-arquipelago.css. */
+/* Questão e correção no visual Arquipélago (Etapa 2 do V6, parte B1). Marcas do progresso em
+   js/ui/questao-visuais.js; o resto é só estilo. Só var(); carregado depois de visual-arquipelago.css. */
 
 .questao-topo .pontos { gap: var(--esp-1); }
-
-/* ---------- Caderno: lista de tarefas a lápis ---------- */
-:root[data-visual="caderno"] .pontos span {
-  width: 22px; height: 22px; padding: 1px; box-sizing: border-box; border: 2px solid var(--cor-borda);
-  border-radius: 5px; background: var(--cor-superficie); color: var(--cor-borda);
-}
-:root[data-visual="caderno"] .pontos .certo { color: var(--cad-acerto); border-color: var(--cad-acerto); background: var(--cor-sucesso-suave); }
-:root[data-visual="caderno"] .pontos .errado { color: var(--cor-errado-vivo); border-color: var(--cor-errado-vivo); background: var(--cor-erro-suave); }
-:root[data-visual="caderno"] .pontos .atual { width: 26px; height: 26px; background: var(--cad-marca); }
-.qv-visto, .qv-xis { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
-.qv-lapis { fill: var(--ic-amarelo); stroke: var(--cor-borda); stroke-width: 1.2; stroke-linejoin: round; }
-.qv-lapis-ponta { fill: var(--cor-borda); }
-
-/* Questão: fita adesiva no topo da folha */
-:root[data-visual="caderno"] .card--questao { position: relative; }
-:root[data-visual="caderno"] .card--questao::before {
-  content: ""; position: absolute; top: -11px; left: 50%; width: 72px; height: 20px; margin-left: -36px;
-  background: var(--cad-marca); opacity: 0.85; transform: rotate(-2deg); border-radius: 2px;
-}
-/* Correção: acerto com marca-texto atrás do título; erro com sublinhado ondulado de caneta vermelha */
-:root[data-visual="caderno"] .feedback--acerto .feedback__texto { background: linear-gradient(transparent 58%, var(--cad-marca) 58%); }
-:root[data-visual="caderno"] .feedback--erro .feedback__texto { text-decoration: underline wavy var(--cor-errado-vivo); text-underline-offset: 4px; }
 
 /* ---------- Arquipélago: ilhas pelo caminho ---------- */
 :root[data-visual="arquipelago"] .pontos span {

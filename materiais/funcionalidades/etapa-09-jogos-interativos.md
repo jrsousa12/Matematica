@@ -1,5 +1,7 @@
 # Etapa 9 — Jogos e laboratórios interativos
 
+**Continuação (27/12/2026):** reforma e conteúdo novo em `materiais/plano-laboratorios-e-jogos.md` (validado).
+
 Precisam de desenho e regra própria. Depois da Etapa 8 (molde de jogo). **Opus** no plano de cada um; **Sonnet** no código. Reaproveitar o motor de figuras (`app-matematica-9ano/js/figuras/`, guia `ferramentas/figuras/LEIA.md`).
 
 ### F9.1 Pizza das frações

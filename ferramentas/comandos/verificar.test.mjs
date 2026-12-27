@@ -45,6 +45,13 @@ test('sem a base da cobertura: avisa como gravar', () => {
   assert.match(r.saida, /^AVISO +cobertura: sem base/m);
 });
 
+test('arquivo perto do limite: só avisa, sem falhar', () => {
+  cx.escrever('ferramentas/quase-grande.mjs', 'export const a = 1;\n'.repeat(280));
+  const r = cx.rodar(['ferramentas/verificar.mjs']);
+  cx.apagar('ferramentas/quase-grande.mjs');
+  assert.match(r.saida, /^AVISO +ferramentas\/quase-grande\.mjs: 280 linhas \(perto do limite\)/m);
+  assert.doesNotMatch(r.saida, /^FALHA +ferramentas\/quase-grande/m);
+});
 test('cada defeito plantado aparece, e o verificar sai com erro', () => {
   // tamanho e sw.js: arquivo de 301 linhas, fora da lista ARQUIVOS; um nome na lista que não existe; painel sem a lista
   cx.escrever('app-matematica-9ano/js/util/grande.js', 'export const a = 1;\n'.repeat(301));

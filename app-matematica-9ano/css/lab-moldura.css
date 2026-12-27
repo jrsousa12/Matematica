@@ -1,0 +1,41 @@
+/* Laboratórios reformados (L1, js/ui/labs/): moldura comum e Pizza das frações. Só var(). */
+.lab-novo .botao { width: 100%; justify-content: center; text-align: center; }
+.lab-barras { display: flex; gap: 6px; width: 100%; }
+.lab-barras i { flex: 1; height: 8px; border-radius: 4px; background: var(--cor-borda); }
+.lab-barras .feito { background: var(--cor-certo-vivo); }
+.lab-barras .agora { background: var(--lab-agora); }
+
+.lab-pedido { display: grid; gap: 4px; margin: var(--esp-3) 0 0; }
+.lab-pedido strong { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 1.3rem; line-height: 1.2; }
+.lab-mudou { min-height: 5.8rem; padding: var(--esp-3); border-radius: 14px; background: var(--cor-primaria-suave); line-height: 1.45; }
+.lab-mudou strong { display: block; color: var(--cor-primaria); }
+.lab-res { padding: var(--esp-3); border: 3px solid var(--cor-certo-vivo); border-radius: 14px; background: var(--cor-sucesso-suave); line-height: 1.45; }
+.lab-res--errado { border-color: var(--cor-errado-vivo); background: var(--cor-erro-suave); }
+.lab-res strong { display: flex; align-items: center; gap: 8px; font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 1.2rem; }
+#lab-pedido .lab-res { margin-top: var(--esp-3); }
+
+.lab-pizzas { display: grid; justify-items: center; align-items: center; gap: 6px; }
+.lab-pizzas--duas { grid-template-columns: minmax(0, 1fr) 30px minmax(0, 1fr); }
+.lab-pizza { display: block; width: min(100%, 250px); aspect-ratio: 1; cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; }
+.lab-sinal, .lab-valores { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); line-height: 1; }
+.lab-sinal { font-size: 2.1rem; }
+.lab-valores { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 12px; margin: var(--esp-2) 0; font-size: 1.55rem; }
+.lab-valores small { font-family: var(--fonte); font-weight: 500; font-size: 1.05rem; color: var(--cor-texto-suave); }
+.lab-fracao { display: inline-grid; justify-items: center; }
+.lab-fracao b { padding: 0 7px 3px; border-bottom: 3px solid currentColor; font-weight: inherit; }
+.lab-fracao i { padding-top: 4px; font-style: normal; }
+
+.lab-passo { display: grid; grid-template-columns: minmax(0, 1fr) 48px 52px 48px; align-items: center; gap: 8px; margin-top: 10px; }
+.lab-passo b { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 1.5rem; text-align: center; }
+.lab-passo button {
+  min-height: 46px; padding: 0; border: 3px solid var(--cor-contorno); border-radius: 14px; box-shadow: 0 3px 0 var(--cor-contorno);
+  background: var(--cor-superficie-2); color: var(--cor-texto); font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 1.6rem; line-height: 1; cursor: pointer;
+}
+.lab-passo button:active { transform: translateY(3px); box-shadow: none; }
+.lab-passo button:disabled { opacity: 0.4; cursor: default; }
+@media (max-width: 360px) {
+  .lab-passo { grid-template-columns: 48px minmax(0, 1fr) 48px; }
+  .lab-passo span { grid-column: 1 / -1; }
+}
+/* Tela larga: desenho à esquerda, controles à direita */
+@media (min-width: 900px) { .lab-novo { max-width: 620px; margin-inline: auto; } }

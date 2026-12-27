@@ -6,7 +6,41 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Converter unidades é trocar a escala sem mudar a quantidade real: multiplicamos ao ir para uma unidade menor e dividimos ao ir para uma unidade maior."
+        "texto": "Converter unidades é trocar a escala sem mudar a quantidade real: multiplicamos ao ir para uma unidade menor e dividimos ao ir para uma unidade maior.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Escadinha das medidas",
+            "cabecalho": [
+              "De",
+              "Para",
+              "Conta"
+            ],
+            "linhas": [
+              [
+                "km",
+                "m",
+                "× 1000"
+              ],
+              [
+                "m",
+                "cm",
+                "× 100"
+              ],
+              [
+                "L",
+                "mL",
+                "× 1000"
+              ],
+              [
+                "h",
+                "min",
+                "× 60"
+              ]
+            ]
+          },
+          "descricao": "Tabela de conversões: km para m, vezes 1000; m para cm, vezes 100; L para mL, vezes 1000; h para min, vezes 60."
+        }
       },
       {
         "tipo": "exemplo",

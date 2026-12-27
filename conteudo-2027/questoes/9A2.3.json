@@ -64,7 +64,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Um lanche e um suco custam juntos <strong>R$ 19,00</strong>. Dois lanches e um suco custam <strong>R$ 31,00</strong>. Qual é o preço de um lanche?",
+    "enunciado": "A tabela mostra o valor de dois pedidos em uma lanchonete. Qual é o preço de um lanche?",
     "alternativas": [
       "R$ 7,00",
       "R$ 15,00",
@@ -78,6 +78,32 @@
       "A": "R$ 7,00 é o preço do suco.",
       "B": "15 + 4 = 19, mas 2·15 + 4 = 34 ≠ 31.",
       "D": "10 + 9 = 19, mas 2·10 + 9 = 29 ≠ 31."
+    },
+    "arquivo": "questoes/9A2.3.json",
+    "habilidadeDoArquivo": "9A2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Pedidos",
+        "cabecalho": [
+          "Lanches",
+          "Sucos",
+          "Total"
+        ],
+        "linhas": [
+          [
+            "1",
+            "1",
+            "R$ 19,00"
+          ],
+          [
+            "2",
+            "1",
+            "R$ 31,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela de pedidos: 1 lanche e 1 suco custam R$ 19,00; 2 lanches e 1 suco custam R$ 31,00."
     }
   },
   {
@@ -226,7 +252,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Em uma loja, <strong>3 camisetas e 2 bonés</strong> custam <strong>R$ 170,00</strong>. Já <strong>2 camisetas e 3 bonés</strong> custam <strong>R$ 155,00</strong>. Quanto custa <strong>1 camiseta</strong>?",
+    "enunciado": "A tabela mostra o valor de duas compras em uma loja. Quanto custa <strong>1 camiseta</strong>?",
     "alternativas": [
       "R$ 25,00",
       "R$ 35,00",
@@ -240,6 +266,32 @@
       "A": "R$ 25,00 é o preço de 1 boné.",
       "B": "3(35) + 2(30) = 165 ≠ 170.",
       "C": "Se a camiseta fosse 45, o boné seria 17,50, e 2(45) + 3(17,50) = 142,50 ≠ 155."
+    },
+    "arquivo": "questoes/9A2.3.json",
+    "habilidadeDoArquivo": "9A2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Compras",
+        "cabecalho": [
+          "Camisetas",
+          "Bonés",
+          "Total"
+        ],
+        "linhas": [
+          [
+            "3",
+            "2",
+            "R$ 170,00"
+          ],
+          [
+            "2",
+            "3",
+            "R$ 155,00"
+          ]
+        ]
+      },
+      "descricao": "Tabela de compras: 3 camisetas e 2 bonés custam R$ 170,00; 2 camisetas e 3 bonés custam R$ 155,00."
     }
   },
   {
@@ -796,7 +848,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Um bilhete adulto custa R$ 10 e infantil R$ 5. Se foram vendidos 3 adultos e 4 infantis, qual foi a arrecadação total?",
+    "enunciado": "A tabela mostra os preços dos bilhetes e quantos foram vendidos. Qual foi a arrecadação total?",
     "alternativas": [
       "R$ 50",
       "R$ 40",
@@ -810,6 +862,32 @@
       "B": "Esqueceu parte dos bilhetes.",
       "C": "Errou a multiplicação.",
       "D": "R$ 60 não confere: calculou 6·10."
+    },
+    "arquivo": "questoes/9A2.3.json",
+    "habilidadeDoArquivo": "9A2.3",
+    "figura": {
+      "molde": "tabela",
+      "dados": {
+        "titulo": "Bilhetes",
+        "cabecalho": [
+          "Bilhete",
+          "Preço",
+          "Vendidos"
+        ],
+        "linhas": [
+          [
+            "Adulto",
+            "R$ 10",
+            "3"
+          ],
+          [
+            "Infantil",
+            "R$ 5",
+            "4"
+          ]
+        ]
+      },
+      "descricao": "Tabela de bilhetes: adulto a R$ 10, 3 vendidos; infantil a R$ 5, 4 vendidos."
     }
   },
   {

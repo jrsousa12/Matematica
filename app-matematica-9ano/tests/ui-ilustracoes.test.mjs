@@ -4,16 +4,9 @@ import assert from 'node:assert/strict';
 import { instalarBancoFalso } from './auxiliar-banco-falso.mjs';
 
 instalarBancoFalso();
-const { rabiscoCadernoSvg, ilhaTopoSvg, previaVisualSvg } = await import('../js/ui/visuais-ilustra.js');
-const { svgChefao, svgTrofeu } = await import('../js/ui/chefao-svg.js');
+const { ilhaTopoSvg, previaVisualSvg } = await import('../js/ui/visuais-ilustra.js');
+const { svgChefao, htmlTrofeu } = await import('../js/ui/chefao-svg.js');
 const { cardMini, cardMiniHoje } = await import('../js/ui/home-simulado.js');
-
-test('rabisco do Caderno: a fração 2/3 = 6/9 desenhada', () => {
-  const svg = rabiscoCadernoSvg();
-  assert.match(svg, /class="caderno-rabisco"/);
-  assert.equal((svg.match(/<line /g) || []).length, 2, 'duas barras de fração');
-  assert.match(svg, />6<\/text>/);
-});
 
 test('ilha do topo do Arquipélago: bimestre, nome e as duas ilhas na neblina', () => {
   const svg = ilhaTopoSvg(1, 'Números');
@@ -24,14 +17,13 @@ test('ilha do topo do Arquipélago: bimestre, nome e as duas ilhas na neblina', 
   assert.match(ilhaTopoSvg(), /Ilha 1 · Números/, 'sem argumentos usa a ilha 1');
 });
 
-test('prévia de cada visual: Caderno, Arquipélago e Constelação são desenhos diferentes', () => {
-  const caderno = previaVisualSvg('caderno');
+test('prévia de cada visual: Arquipélago e Constelação são desenhos diferentes', () => {
   const ilhas = previaVisualSvg('arquipelago');
   const ceu = previaVisualSvg('ceu');
-  assert.equal(new Set([caderno, ilhas, ceu]).size, 3);
-  assert.match(caderno, /#fdfaf0/, 'folha de caderno');
+  assert.notEqual(ilhas, ceu);
   assert.match(ilhas, /#0270b0/, 'mar');
   assert.match(ceu, /#1b1160/, 'céu da noite');
+  assert.equal(previaVisualSvg('caderno'), ceu, 'o Caderno foi excluído');
   assert.equal(previaVisualSvg('qualquer'), ceu, 'id desconhecido cai na Constelação');
 });
 
@@ -42,9 +34,11 @@ test('Chefão: um desenho por bimestre, e bimestre desconhecido cai no 1', () =>
   assert.equal(svgChefao(9), svgChefao(1));
 });
 
-test('troféu: conquistado fica mais forte que o que falta', () => {
-  assert.match(svgTrofeu(true), /opacity="0\.28"/);
-  assert.match(svgTrofeu(false), /opacity="0\.1"/);
+test('troféu: um desenho por bimestre, e o que falta fica em cinza', () => {
+  assert.match(htmlTrofeu(3, true), /trofeu-3\.webp/);
+  assert.doesNotMatch(htmlTrofeu(3, true), /--falta|--grande/);
+  assert.match(htmlTrofeu(3, false), /trofeu-img--falta/);
+  assert.match(htmlTrofeu(1, true, true), /trofeu-img--grande/);
 });
 
 test('mini-simulado na Início: só aparece quando dá para fazer agora', () => {

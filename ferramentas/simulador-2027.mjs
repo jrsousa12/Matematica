@@ -10,7 +10,7 @@ import { dominioPorHabilidade } from '../painel-professor-9ano/js/import/convers
 import { criarRng } from './simulador.mjs';
 import { escolherResposta } from './distratores.mjs';
 // Visual do app (parte D do V6): pelo RA, sem gastar sorteio, para não mudar o resto dos alunos fictícios.
-const VISUAIS_FICTICIOS = ['ceu', 'ceu', 'caderno', 'arquipelago'];
+const VISUAIS_FICTICIOS = ['ceu', 'ceu', 'ceu', 'arquipelago'];
 
 const sortear = (rng, lista) => lista[Math.floor(rng() * lista.length)];
 const AJUSTE = { facil: 0.12, media: 0, dificil: -0.18 };

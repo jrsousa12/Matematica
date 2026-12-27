@@ -20,7 +20,7 @@ export function cartaoNovosVisuais() {
     `<figure>${previaVisualSvg(id)}<figcaption>${v.nome}</figcaption></figure>`).join('');
   return `<section class="card pilha-sm" data-aviso-visuais aria-label="Novos visuais">
     <strong>Novos visuais: quer conhecer?</strong>
-    <p class="pequeno suave">Agora o app tem três visuais. Você pode trocar quando quiser; seus pontos e seu progresso continuam iguais.</p>
+    <p class="pequeno suave">Agora o app tem dois visuais. Você pode trocar quando quiser; seus pontos e seu progresso continuam iguais.</p>
     <div class="aviso-visuais__previas">${previas}</div>
     <div class="linha">
       <a class="botao botao--compacto" href="#/visual" data-aviso-visuais-conhecer>Conhecer</a>

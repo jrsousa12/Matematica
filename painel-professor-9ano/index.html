@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob: https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Painel do professor: acompanhamento da turma de Matemática do 9º ano.">
   <meta name="theme-color" content="#1d3d94">
@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="css/componentes.css">
   <link rel="stylesheet" href="css/planejar.css">
   <link rel="stylesheet" href="css/questoes.css">
+  <link rel="stylesheet" href="css/turma.css">
 </head>
 <body>
   <header class="topo">
@@ -26,6 +27,7 @@
     </div>
     <nav class="abas" aria-label="Seções do painel">
       <a href="#/painel" data-aba="painel">Painel</a>
+      <a href="#/turma" data-aba="turma">Turma</a>
       <a href="#/habilidades" data-aba="habilidades">Habilidades</a>
       <a href="#/questoes" data-aba="questoes">Questões</a>
       <a href="#/liberacao" data-aba="liberacao">Liberação</a>

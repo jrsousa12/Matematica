@@ -8,6 +8,7 @@ import { guardarFotoDoLote } from './undo-manager.js';
 import { lerAlunoCompleto, substituirSnapshot } from '../db/teacher-repo.js';
 import { isoLocal } from '../util/datas.js';
 import { converter1para2 } from './conversor-1-para-2.js';
+import { reconferir } from './reconferir.js';
 
 const quando = (iso) => Date.parse(iso);
 
@@ -23,7 +24,7 @@ function ignoradoNoLote(nome, r) {
 }
 
 // Valida todos os arquivos e, entre vários do mesmo RA no lote, mantém só o mais recente.
-function prepararCandidatos(arquivos, config, mapa) {
+function prepararCandidatos(arquivos, config, mapa, questoes) {
   const itens = [];
   const melhorPorRa = new Map();
   for (const arq of arquivos) {
@@ -33,6 +34,7 @@ function prepararCandidatos(arquivos, config, mapa) {
       continue;
     }
     if (r.snapshot.schema_version === '1.0') r.snapshot = converter1para2(r.snapshot, mapa);
+    r.snapshot = { ...reconferir(r.snapshot, questoes), origem: 'arquivo' }; // vale a correção do painel
     const atual = melhorPorRa.get(r.ra);
     if (!atual || quando(r.snapshot.exported_at) > quando(atual.r.snapshot.exported_at)) {
       if (atual) itens.push(ignoradoNoLote(atual.nome, atual.r));
@@ -57,11 +59,11 @@ async function importarCandidato({ nome, r }, antes, importadoEm) {
 }
 
 // arquivos: [{ nome, texto }]. mapa: mapaDoConteudo(questões 2027), para converter o 1.0.
-// Retorna o relatório do lote (e o grava em import_log).
-export async function processarLote(arquivos, config, mapa) {
+// questoes: Map id -> questão, para o painel refazer a correção. Retorna o relatório do lote (e o grava em import_log).
+export async function processarLote(arquivos, config, mapa, questoes = new Map()) {
   const importadoEm = isoLocal();
   const loteId = `lote_${Date.now()}`;
-  const { itens, candidatos } = prepararCandidatos(arquivos, config, mapa);
+  const { itens, candidatos } = prepararCandidatos(arquivos, config, mapa, questoes);
   const antes = {};
   for (const cand of candidatos) {
     try {

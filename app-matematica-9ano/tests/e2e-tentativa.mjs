@@ -1,6 +1,6 @@
 // Ponta a ponta da nova tentativa depois do erro (F3.4): no treino, pista sem revelar a certa, 2ª chance que não grava,
 // "Ver a resposta"; na missão não aparece. Uso: servidor na porta 8080 e  node tests/e2e-tentativa.mjs
-import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+import { chromium, conferidor, novaPessoa, marcarNaTela } from './auxiliar-e2e.mjs';
 
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
@@ -32,11 +32,7 @@ await page.waitForSelector('[data-formato]');
 const sess = (await P.ler('config', 'sessao_atual')).value;
 const q = await P.ler('questoes_hab', sess.corrente.questao_id);
 const antes = (await P.ler('respostas')).length;
-const errar = async () => {
-  if (q.tipo === 'numerica') { await page.fill('#digitado', '99999'); await page.click('#conferir'); }
-  else await page.click(`.alternativa[data-valor="${'ABCD'.replace(q.correta, '')[0]}"]`);
-};
-await errar();
+await marcarNaTela(page, q, false); // qualquer tipo: a questão do treino é uma das erradas, sorteadas
 await page.waitForSelector('#tentar-de-novo');
 ok(await page.locator('.alternativa--correta').count() === 0, 'a pista não revela a alternativa certa');
 ok(await page.locator('#proxima').count() === 0, 'ainda não mostra "Entendi"');
@@ -44,8 +40,7 @@ ok((await P.ler('respostas')).length === antes + 1, 'a 1ª resposta foi gravada'
 
 await page.click('#tentar-de-novo');
 await page.waitForSelector('[data-formato]:not([disabled])');
-if (q.tipo === 'numerica') { await page.fill('#digitado', q.resposta); await page.click('#conferir'); }
-else await page.click(`.alternativa[data-valor="${q.correta}"]`);
+await marcarNaTela(page, q, true); // depois do erro, a sessão já aponta para a próxima: vale a que está na tela
 await page.waitForSelector('#proxima');
 ok((await page.textContent('.feedback__texto')).includes('2ª tentativa'), 'acertou na 2ª tentativa');
 ok((await P.ler('respostas')).length === antes + 1, 'a 2ª tentativa não grava resposta');
@@ -56,8 +51,7 @@ await page.click('#proxima');
 await page.waitForSelector('[data-formato]');
 const q2 = await P.ler('questoes_hab', (await P.ler('config', 'sessao_atual')).value.corrente.questao_id);
 if (q2.tipo !== 'verdadeiro_falso') {
-  if (q2.tipo === 'numerica') { await page.fill('#digitado', '99999'); await page.click('#conferir'); }
-  else await page.click(`.alternativa[data-valor="${'ABCD'.replace(q2.correta, '')[0]}"]`);
+  await marcarNaTela(page, q2, false);
   await page.waitForSelector('#ver-resposta'); await page.click('#ver-resposta');
   await page.waitForSelector('#proxima');
   ok((await page.textContent('.feedback__texto')).includes('resposta certa'), '"Ver a resposta" mostra a certa');

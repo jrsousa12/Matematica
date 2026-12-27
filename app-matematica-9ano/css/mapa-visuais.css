@@ -1,24 +1,5 @@
-/* Mapa do ano nos visuais Caderno (folhas) e Arquipélago (ilhas). Desenhos em js/ui/mapa-visuais.js; o toque e o cartão
+/* Mapa do ano no visual Arquipélago (ilhas). Desenhos em js/ui/mapa-visuais.js; o toque e o cartão
    são os mesmos da Constelação (mapa-ceu.css). Só var(). Cada bimestre fica num painel próprio para ter contraste. */
-
-/* ---------- Caderno: cada bimestre é uma página quadriculada ---------- */
-:root[data-visual="caderno"] .constelacao__svg {
-  padding: var(--esp-2); box-sizing: border-box; overflow: hidden;
-  background: var(--cor-superficie); border: 2px solid var(--cor-borda); border-radius: var(--raio-md, 12px);
-}
-:root[data-visual="caderno"] .ceu-linha { stroke: var(--cor-texto-suave); stroke-width: 0.4; stroke-dasharray: 1.2 1; opacity: 0.7; }
-:root[data-visual="caderno"] .ceu-linha--ligada { stroke: var(--cad-acerto); stroke-width: 0.7; stroke-dasharray: none; opacity: 1; }
-.mv-folha { fill: var(--cor-superficie); stroke: var(--cor-borda); stroke-width: 0.5; stroke-linejoin: round; }
-.mv-dobra { fill: none; stroke: var(--cor-borda); stroke-width: 0.4; stroke-linejoin: round; }
-.mv-risco { stroke: var(--cor-texto-suave); stroke-width: 0.4; stroke-linecap: round; }
-.mv-marca-texto { fill: var(--cad-marca); }
-.mv-visto { fill: none; stroke: var(--cad-acerto); stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; }
-.mv-selo { fill: var(--cor-ouro); stroke: var(--cor-borda); stroke-width: 0.4; }
-.mv-selo-risco { fill: none; stroke: var(--cor-borda); stroke-width: 0.45; stroke-linecap: round; }
-.mv--caderno.estrela--apagada .mv-folha { stroke-dasharray: 1 0.8; opacity: 0.55; }
-.mv--caderno.estrela--brilhando .mv-folha { stroke: var(--bim); stroke-width: 0.8; }
-.mv--caderno.estrela--acesa .mv-folha, .mv--caderno.estrela--ouro .mv-folha { stroke: var(--cad-acerto); stroke-width: 0.8; }
-.mv--caderno.estrela--escolhida .mv-folha { fill: var(--cad-postit); }
 
 /* ---------- Arquipélago: cada bimestre é um pedaço de mar ---------- */
 :root[data-visual="arquipelago"] .constelacao__svg {

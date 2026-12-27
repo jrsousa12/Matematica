@@ -3,6 +3,7 @@
 
 import * as sessoes from '../motor/sessao.js';
 import { concluirSessao } from '../motor/sessao-fim.js';
+import { enviarDepois } from '../nuvem/envio.js';
 import { listarHabilidades } from '../db/hab-repo.js';
 import { NOME_DIFICULDADE, toast, esc } from './comum.js';
 import { tocarSe } from './som.js';
@@ -98,6 +99,7 @@ async function oferecerDica(container, sessao, questao) {
 
 async function finalizar(sessao, navegar) {
   await concluirSessao(sessao);
+  enviarDepois(); // nuvem: só se o celular estiver ligado ao professor
   navegar('resultado');
 }
 
@@ -115,7 +117,7 @@ export async function render(container, params, { navegar }) {
   if (!questao) return finalizar(sessao, navegar);
   const titulos = new Map((await listarHabilidades()).map((h) => [h.codigo, h.titulo]));
   if (container.isConnected === false) return; // o aluno já saiu daqui
-  document.getElementById('titulo-pagina').textContent = (sessao.refazer ? 'Refazer os erros' : sessao.relampago ? 'Treino relâmpago' : TITULO[sessao.tipo]) || 'Prática';
+  document.getElementById('titulo-pagina').textContent = (sessao.refazer ? 'Refazer os erros' : sessao.relampago ? 'Treino relâmpago' : sessao.extra ? 'Missão extra' : TITULO[sessao.tipo]) || 'Prática';
   if (precisaAntes(sessao)) {
     container.innerHTML = telaAntes(sessao, titulos);
     ligarAntes(container, sessao, () => render(container, params, { navegar }));

@@ -66,6 +66,20 @@ ok((await modal.innerText()).includes('Lendário em Geometria') && (await modal.
 const movimentos = () => page.evaluate(() => document.querySelector('.modal').getAnimations({ subtree: true }).filter((a) => /^selo-/.test(a.animationName)).length);
 ok(await movimentos() === 9, `Lendário com brilho, aura, raios, flutuação e 5 estrelas (${await movimentos()} movimentos)`);
 await foto('lendario-claro');
+// Um desenho por área e nível, e o movimento de cada nível
+const grande = async (id, nivel) => page.evaluate(async ([a, n]) => {
+  const { desenhoSelo } = await import('./js/ui/selos.js');
+  const d = document.createElement('div'); d.innerHTML = desenhoSelo(a, n, { vivo: true }); document.querySelector('.modal').append(d);
+  const imgs = [...d.querySelectorAll('img')]; imgs.forEach((i) => { i.loading = 'eager'; }); await Promise.all(imgs.map((i) => i.decode()));
+  const aura = d.querySelector('.selo-area__aura'); const luz = d.querySelector('.selo-area__luz');
+  const r = { nomes: imgs.map((i) => i.src.split('/').pop()).join(' '), movimentos: d.getAnimations({ subtree: true }).length,
+    aura: aura && getComputedStyle(aura).backgroundImage, mascara: luz && await fetch(getComputedStyle(luz).maskImage.slice(5, -2)).then((x) => x.ok) };
+  d.remove(); return r;
+}, [id, nivel]);
+const ouro = await grande('N', 3); const cristal = await grande('E', 4); const lendarioA = await grande('A', 5);
+ok(ouro.nomes === 'centro-numeros-3-ouro.svg moldura-numeros-3-ouro.svg' && ouro.movimentos === 0, 'Ouro usa o desenho da área e fica parado');
+ok(cristal.movimentos === 5 && cristal.mascara, `Cristal com faixa de luz, aura e 3 estrelas (${cristal.movimentos} movimentos)`);
+ok(cristal.aura.startsWith('radial-gradient') && lendarioA.aura.startsWith('radial-gradient') && cristal.aura !== lendarioA.aura, 'a aura tem a cor da área');
 await page.emulateMedia({ reducedMotion: 'reduce' });
 ok(await movimentos() === 0, '"reduzir movimento" para o selo');
 await page.emulateMedia({ reducedMotion: 'no-preference', colorScheme: 'dark' });

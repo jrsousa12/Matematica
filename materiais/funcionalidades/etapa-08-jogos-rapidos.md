@@ -1,5 +1,7 @@
 # Etapa 8 — Jogos rápidos (usam o banco ou listas curtas)
 
+**Continuação (27/12/2026):** reforma e conteúdo novo em `materiais/plano-laboratorios-e-jogos.md` (validado).
+
 O 9º ano ainda não tem jogos. Antes do primeiro: **plano da aba ou cartão "Jogos"** (onde fica na barra de baixo, moedas e XP dos jogos, molde de rodada comum, como no 5A `app-aluna/js/rodada-jogo.js` e no LB `js/rodada.js`). **Opus** no plano; depois **Sonnet** por jogo.
 
 **Plano validado pelo professor (16/12/2026):** tela "Jogos e laboratórios" (`#/jogos`) por cartão na Início e no Perfil, barra com 4 botões; 5 moedas por partida terminada, até 3 pagas por dia, sem XP, recorde por jogo; jogos fora do domínio, da revisão e do caderno de erros; só habilidades liberadas. **F8.2 e F8.4 ❌** (já existem no app). Ordem: F8.0, F8.3, F8.1, F8.5, F8.7, F8.6, F8.8. Detalhes em `REFERENCIA.md` ("Etapa 8, jogos rápidos").

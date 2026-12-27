@@ -28,15 +28,18 @@ function itemHabilidade(h, atual) {
     : `<li><div class="${classe}" aria-disabled="true">${conteudo}</div></li>`;
 }
 
+let ultimoBimestre = null; // o que estava aberto: quem volta de uma habilidade reencontra o mesmo bimestre
+
 export async function render(container, params, ctx, bimEscolhido = null) {
   const mapa = await resumoMapa();
-  const escolhido = bimEscolhido ?? bimestrePadrao(mapa.bimestres, mapa.atual);
+  const escolhido = bimEscolhido || (ctx.voltando && ultimoBimestre) || bimestrePadrao(mapa.bimestres, mapa.atual);
+  ultimoBimestre = escolhido;
   const b = mapa.bimestres.find((x) => x.numero === escolhido);
   container.innerHTML = `
     <div class="pilha">
       <div class="pilha-sm">
         <h1>${palavra('mapa')}</h1>
-        <p class="suave pequeno">${visualAtual() === 'caderno' ? 'Cada folha é uma habilidade do caderno. Toque para abrir a lição ou praticar.' : (visualAtual() === 'arquipelago' ? 'Cada ilha é um bimestre e cada parada é uma habilidade.' : 'Cada estrela é uma habilidade. Ela acende quando você domina a habilidade. Toque numa estrela.')}</p>
+        <p class="suave pequeno">${visualAtual() === 'arquipelago' ? 'Cada ilha é um bimestre e cada parada é uma habilidade.' : 'Cada estrela é uma habilidade. Ela acende quando você domina a habilidade. Toque numa estrela.'}</p>
       </div>
       ${htmlTotal(mapa.bimestres)}
       ${htmlFileira(mapa.bimestres, escolhido)}

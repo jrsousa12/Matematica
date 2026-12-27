@@ -10,7 +10,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Qual é o valor de <em>x</em> na equação <strong>3x + 4 = 19</strong>?",
+    "enunciado": "A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?",
     "alternativas": [
       "15",
       "7",
@@ -24,6 +24,24 @@
       "A": "15 é o valor de 3x; faltou dividir por 3.",
       "B": "Ao passar 4 para o outro lado, subtraímos (19 − 4 = 15), não somamos.",
       "D": "15 ÷ 3 = 5, não 12."
+    },
+    "arquivo": "questoes/9A1.1.json",
+    "habilidadeDoArquivo": "9A1.1",
+    "figura": {
+      "molde": "balanca",
+      "dados": {
+        "esquerda": [
+          "x",
+          "x",
+          "x",
+          4
+        ],
+        "direita": [
+          19
+        ],
+        "valorX": 5
+      },
+      "descricao": "Balança em equilíbrio. Prato da esquerda: 3 caixa(s) x e um peso de 4. Prato da direita: um peso de 19."
     }
   },
   {
@@ -280,7 +298,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Determine o valor de <em>x</em> na equação <strong>2x + 9 = 21</strong>.",
+    "enunciado": "A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?",
     "resposta": "6",
     "erros_previstos": [
       {
@@ -293,7 +311,24 @@
       }
     ],
     "explicacao_acerto": "Correto! 2x = 21 − 9 → 2x = 12 → x = 6.",
-    "explicacao_erro": "2x = 12, logo x = 6."
+    "explicacao_erro": "2x = 12, logo x = 6.",
+    "arquivo": "questoes/9A1.1.json",
+    "habilidadeDoArquivo": "9A1.1",
+    "figura": {
+      "molde": "balanca",
+      "dados": {
+        "esquerda": [
+          "x",
+          "x",
+          9
+        ],
+        "direita": [
+          21
+        ],
+        "valorX": 6
+      },
+      "descricao": "Balança em equilíbrio. Prato da esquerda: 2 caixa(s) x e um peso de 9. Prato da direita: um peso de 21."
+    }
   },
   {
     "id": "9A1.1_q012",
@@ -791,7 +826,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Qual é o valor de x em x + 8 = 20?",
+    "enunciado": "A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?",
     "alternativas": [
       "10",
       "14",
@@ -805,6 +840,22 @@
       "A": "10 não confere: erro de conta.",
       "B": "14 não confere: erro de conta.",
       "D": "Somou em vez de subtrair."
+    },
+    "arquivo": "questoes/9A1.1.json",
+    "habilidadeDoArquivo": "9A1.1",
+    "figura": {
+      "molde": "balanca",
+      "dados": {
+        "esquerda": [
+          "x",
+          8
+        ],
+        "direita": [
+          20
+        ],
+        "valorX": 12
+      },
+      "descricao": "Balança em equilíbrio. Prato da esquerda: 1 caixa(s) x e um peso de 8. Prato da direita: um peso de 20."
     }
   },
   {
@@ -818,7 +869,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Resolva: 4x = 36.",
+    "enunciado": "A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?",
     "alternativas": [
       "6",
       "8",
@@ -832,6 +883,24 @@
       "A": "6 não confere: 4×6=24.",
       "B": "8 não confere: 4×8=32.",
       "C": "32 não confere: subtraindo 4."
+    },
+    "arquivo": "questoes/9A1.1.json",
+    "habilidadeDoArquivo": "9A1.1",
+    "figura": {
+      "molde": "balanca",
+      "dados": {
+        "esquerda": [
+          "x",
+          "x",
+          "x",
+          "x"
+        ],
+        "direita": [
+          36
+        ],
+        "valorX": 9
+      },
+      "descricao": "Balança em equilíbrio. Prato da esquerda: 4 caixa(s) x. Prato da direita: um peso de 36."
     }
   },
   {
@@ -872,7 +941,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Resolva: 2x + 6 = 16.",
+    "enunciado": "A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?",
     "alternativas": [
       "4",
       "5",
@@ -886,6 +955,23 @@
       "A": "4 não confere: 14.",
       "C": "6 não confere: 18.",
       "D": "11 não confere: somou 6 ao 16."
+    },
+    "arquivo": "questoes/9A1.1.json",
+    "habilidadeDoArquivo": "9A1.1",
+    "figura": {
+      "molde": "balanca",
+      "dados": {
+        "esquerda": [
+          "x",
+          "x",
+          6
+        ],
+        "direita": [
+          16
+        ],
+        "valorX": 5
+      },
+      "descricao": "Balança em equilíbrio. Prato da esquerda: 2 caixa(s) x e um peso de 6. Prato da direita: um peso de 16."
     }
   },
   {
@@ -948,7 +1034,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Qual é o valor de x em x + 15 = 30?",
+    "enunciado": "A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?",
     "resposta": "15",
     "erros_previstos": [
       {
@@ -957,7 +1043,23 @@
       }
     ],
     "explicacao_acerto": "Correto! 30 − 15 = 15.",
-    "explicacao_erro": "A resposta correta é 15 (30 − 15 = 15)."
+    "explicacao_erro": "A resposta correta é 15 (30 − 15 = 15).",
+    "arquivo": "questoes/9A1.1.json",
+    "habilidadeDoArquivo": "9A1.1",
+    "figura": {
+      "molde": "balanca",
+      "dados": {
+        "esquerda": [
+          "x",
+          15
+        ],
+        "direita": [
+          30
+        ],
+        "valorX": 15
+      },
+      "descricao": "Balança em equilíbrio. Prato da esquerda: 1 caixa(s) x e um peso de 15. Prato da direita: um peso de 30."
+    }
   },
   {
     "id": "9A1.1_q068",
@@ -1640,7 +1742,7 @@
     "tipo": "multipla_escolha",
     "dificuldade": "facil",
     "contextualizada": false,
-    "enunciado": "A equação x + 9 = 15 tem como solução no conjunto dos números naturais o valor:",
+    "enunciado": "A figura mostra uma balança em equilíbrio. Cada caixa marcada com x tem o mesmo peso. Qual é o valor de x?",
     "explicacao_acerto": "Correto! Subtraindo 9 dos dois lados: x = 15 − 9 = 6.",
     "explicacao_erro": "A resposta certa é 6. Passe o 9 subtraindo: x = 15 − 9 = 6.",
     "alternativas": [
@@ -1660,6 +1762,22 @@
     "fonte": {
       "tipo": "autoral",
       "referencia": "autoral do professor (importada do zip habilidades_saeb_9ano_completo.zip, 11/12/2026)"
+    },
+    "arquivo": "questoes/9A1.1.json",
+    "habilidadeDoArquivo": "9A1.1",
+    "figura": {
+      "molde": "balanca",
+      "dados": {
+        "esquerda": [
+          "x",
+          9
+        ],
+        "direita": [
+          15
+        ],
+        "valorX": 6
+      },
+      "descricao": "Balança em equilíbrio. Prato da esquerda: 1 caixa(s) x e um peso de 9. Prato da direita: um peso de 15."
     }
   },
   {

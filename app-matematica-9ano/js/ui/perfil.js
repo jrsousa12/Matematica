@@ -1,9 +1,9 @@
-// Perfil (V6.7): brasão do nível, "Seu céu" (miniatura do mapa), estatísticas, conquistas em selos (as que faltam
-// em silhueta, com a dica de como ganhar) e exportação (download, compartilhar ou copiar JSON).
+// Perfil (V6.7): brasão do nível, "Seu céu" (miniatura do mapa), estatísticas, conquistas (conquistas.js)
+// e exportação (download, compartilhar ou copiar JSON).
 // P2a (repaginação): caderno e estudo saíram para as abas Praticar e Estudar; a Loja virou cartão aqui.
 
 import { resumoPerfil, resumoMapa } from '../motor/resumos.js';
-import { brasao, selo } from './brasoes.js';
+import { htmlBrasao, ligarBrasao } from './perfil-brasao.js';
 import { htmlCeuMini } from './ceu-mapa.js';
 import { abrirExportacao } from './exportar.js';
 import { esc, toast, formatarNumero } from './comum.js';
@@ -12,12 +12,14 @@ import { ICONES } from './icones.js';
 import { cartaoSobre } from './sobre.js';
 import { nomeDoNivel } from './visual.js';
 import { avatar } from './avatares.js';
-import { GRUPOS_BADGES } from '../motor/gamification.js';
+import { contagensDasConquistas } from '../db/conquistas-repo.js';
+import { htmlConquistas, ligarConquistas } from './conquistas.js';
 import { htmlSelos, ligarSelos } from './selos.js';
 import { bloco } from './blocos-aba.js';
 import { obterLoja } from '../db/loja-repo.js';
 import { avatarAtual } from '../motor/loja.js';
-import { svgTrofeu } from './chefao-svg.js';
+import { htmlTrofeu } from './chefao-svg.js';
+import { abrirTrofeu } from './trofeu-tela.js';
 import { chaveDoAluno } from '../util/aluno-ativo.js';
 
 // Seções longas do Perfil abertas só na primeira visita (P7b-2); depois, fechadas até o aluno abrir.
@@ -32,42 +34,13 @@ import { htmlPar } from './perfil-par.js';
 import { acessoriosGanhos } from '../db/bau-repo.js';
 import { htmlAcessorios, ligarAcessorios } from './perfil-acessorios.js';
 import { htmlAlunos, ligarAlunos } from './perfil-alunos.js';
-
-function seloHtml(b, streak) {
-  const dias = Number(String(b.id).startsWith('streak_') ? String(b.id).slice(7) : 0);
-  const falta = !b.conquistada && dias && streak > 0 ? `<span class="suave">Faltam ${dias - streak} dia${dias - streak === 1 ? '' : 's'}</span>` : '';
-  if (!b.conquistada) {
-    // As que faltam: só o nome à vista; "Como ganhar" abre ao tocar.
-    return `<details class="badge selo selo--falta" data-badge="${b.id}">
-      <summary>${selo(false)}<strong>${esc(b.titulo)}</strong></summary>
-      <span>Como ganhar: ${esc(b.descricao)}</span>${falta}
-    </details>`;
-  }
-  return `
-    <div class="badge selo badge--conquistada" data-badge="${b.id}">
-      ${selo(true)}<strong>${esc(b.titulo)}</strong>
-      <span>${esc(b.descricao)}</span>
-      <span class="suave">${formatarDiaBr(b.conquistada_em)}</span>
-    </div>`;
-}
-
-// Conquistas em grupos (P5e): constância, superação e habilidades/prática.
-function badgesHtml(badges, streak) {
-  const porId = new Map(badges.map((b) => [b.id, b]));
-  return GRUPOS_BADGES.map((g) => {
-    const lista = g.ids.map((id) => porId.get(id)).filter(Boolean);
-    return `<section class="grupo-badges" data-grupo="${g.id}">
-      <h3>${esc(g.titulo)} <span class="pequeno suave">${esc(g.legenda)}</span></h3>
-      <div class="badges">${lista.map((b) => seloHtml(b, streak)).join('')}</div>
-    </section>`;
-  }).join('');
-}
+import { htmlEnvio, ligarEnvio } from './perfil-nuvem.js';
 
 export async function render(container, params, ctx) {
-  const [r, mapa, loja, par, ganhos] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), htmlPar(), acessoriosGanhos()]);
+  const [r, mapa, loja, par, ganhos, contagens] = await Promise.all([resumoPerfil(), resumoMapa(), obterLoja(), htmlPar(), acessoriosGanhos(), contagensDasConquistas()]);
   const acessorios = await htmlAcessorios(ganhos);
   const nome = nomeDoNivel(r.nivel.nivel);
-  const ultima = r.exportacao.ultima_exportacao;
+  const envio = await htmlEnvio(r.exportacao);
   const abertas = primeiraVisita() ? 'open' : '';
   container.innerHTML = `
     <div class="pilha grade-2">
@@ -79,14 +52,7 @@ export async function render(container, params, ctx) {
             aria-label="Configurações">${ICONES.engrenagem}</a>
         </div>
         <p class="pequeno suave">Turma ${esc(r.perfil.turma_codigo)}</p>
-        <div class="nivel-perfil">${brasao(r.nivel.nivel, nome)}
-          <div class="pilha-sm">
-            <strong class="nivel-perfil__nome">${nome} · nível ${r.nivel.nivel}</strong>
-            <div class="barra-progresso" aria-hidden="true"><span style="width:${r.nivel.percentual}%"></span></div>
-            <span class="pequeno">${r.nivel.faltam ? `Faltam ${formatarNumero(r.nivel.faltam)} XP para o nível ${r.nivel.nivel + 1}` : 'Nível máximo!'}</span>
-            <span class="pequeno suave">${formatarNumero(r.progresso.xp_total)} XP · ${formatarNumero(r.progresso.moedas)} moedas</span>
-          </div>
-        </div>
+        ${htmlBrasao(r.nivel, nome, `${formatarNumero(r.progresso.xp_total)} XP · ${formatarNumero(r.progresso.moedas)} moedas`)}
       </section>
 
       ${acessorios}
@@ -104,20 +70,13 @@ export async function render(container, params, ctx) {
 
       <section class="card pilha-sm">
         <h2>Álbum de figurinhas</h2>
-        <p class="pequeno suave">${r.album.coladas} de ${r.album.total} figurinhas coladas (1 por habilidade dominada).</p>
+        <p class="pequeno suave">${r.album.coladas} de ${r.album.total} figurinhas coladas (1 por habilidade com medalha).</p>
         <div class="linha"><a class="botao botao--secundario botao--compacto" href="#/album">Álbum</a>
           <a class="botao botao--secundario botao--compacto" href="#/cartas">Cartas</a>
           <a class="botao botao--secundario botao--compacto" href="#/ranking">Recordes</a></div>
       </section>
 
-      <section class="card pilha-sm">
-        <h2>Enviar progresso ao professor</h2>
-        <p class="pequeno suave">${ultima
-    ? `Última exportação: ${formatarDiaBr(ultima)} (${r.exportacao.total_exportacoes} no total).`
-    : 'Você ainda não exportou nenhuma vez.'}</p>
-        <div class="linha"><button class="botao" id="exportar">Exportar progresso</button>
-          <button class="botao botao--secundario" id="copiar-link-rel">Enviar link (WhatsApp)</button></div>
-      </section>
+      ${envio}
 
       <section class="card pilha-sm">
         <h2>Estatísticas</h2>
@@ -135,21 +94,20 @@ export async function render(container, params, ctx) {
       <details class="pilha-sm grade-2__inteiro secao-aberta" id="sec-trofeus" ${abertas}>
         <summary><h2>Troféus dos bimestres (${r.trofeus.filter((t) => t.conquistado).length} de ${r.trofeus.length})</h2></summary>
         <div class="trofeus-grade">${r.trofeus.map((t) => `
-          <div class="trofeu-card ${t.conquistado ? 'trofeu-card--ganho' : 'trofeu-card--falta'}" data-bimestre="${t.bimestre}">
-            ${svgTrofeu(t.conquistado)}<strong>${esc(t.nome)}</strong>
-            <span class="pequeno">${t.sub}</span>
-            <span class="pequeno suave">${t.conquistado ? `Conquistado em ${formatarDiaBr(t.data)}` : 'Vença o chefão do bimestre'}</span>
-          </div>`).join('')}</div>
+          <button type="button" class="trofeu-card ${t.conquistado ? 'trofeu-card--ganho' : 'trofeu-card--falta'}" data-bimestre="${t.bimestre}">
+            <div class="trofeu-card__vitrine">${htmlTrofeu(t.bimestre, t.conquistado)}</div>
+            <span class="trofeu-card__etiqueta">${t.sub}</span>
+            <strong>${esc(t.nome)}</strong>
+            <small>${t.conquistado ? `Ganho em ${formatarDiaBr(t.data)}` : 'Vença o chefão'}</small>
+            <span class="ver" aria-hidden="true">Ver</span>
+          </button>`).join('')}</div>
       </details>
 
       ${par.concluidos}
 
       ${htmlSelos(r.selos)}
 
-      <details class="pilha-sm grade-2__inteiro secao-aberta" id="sec-conquistas" ${abertas}>
-        <summary><h2>Conquistas (${r.badges.filter((b) => b.conquistada).length} de ${r.badges.length})</h2></summary>
-        ${badgesHtml(r.badges, r.progresso.streak_atual || 0)}
-      </details>
+      ${htmlConquistas(r.badges, contagens, abertas)}
 
       ${htmlAlunos()}
 
@@ -159,7 +117,11 @@ export async function render(container, params, ctx) {
   const recarregar = () => render(container, [], ctx);
   ligarAlunos(container, r.perfil.nome);
   ligarSelos(container, r.selos);
+  ligarConquistas(container, r.badges, contagens);
+  ligarBrasao(container, r.nivel, nome);
+  container.querySelectorAll('.trofeu-card').forEach((b, i) => b.addEventListener('click', () => abrirTrofeu(r.trofeus[i])));
   ligarAcessorios(container, ganhos);
+  ligarEnvio(container);
   container.querySelector('#exportar').addEventListener('click', () => abrirExportacao(recarregar));
   container.querySelector('#copiar-link-rel')?.addEventListener('click', async () => {
     const link = gerarLinkRelatorio({ nome: r.perfil.nome, turma: r.perfil.turma_codigo, xp: r.progresso.xp_total,
@@ -171,5 +133,10 @@ export async function render(container, params, ctx) {
   if (params[0] === 'exportar') {
     history.replaceState(null, '', '#/perfil');
     abrirExportacao(recarregar);
+  }
+  if (params[0] === 'trofeus' && !ctx.voltando) { // "Ver no Perfil" do Resultado do chefão
+    const sec = container.querySelector('#sec-trofeus');
+    sec.open = true;
+    setTimeout(() => sec.scrollIntoView({ block: 'center' }), 50); // depois de o router voltar ao topo
   }
 }

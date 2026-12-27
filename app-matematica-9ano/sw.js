@@ -2,18 +2,18 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.26.7';
+const VERSAO = 'mat9-v2.56.1';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
 importScripts('sw-imagens.js'); // imagemPrimeiro(): cache próprio das imagens, sem a versão no nome
 
 const ARQUIVOS = [
-  'icons/mascotes/astronauta-apontando.svg', 'icons/mascotes/astronauta-dica.svg', 'icons/mascotes/astronauta-duvida.svg', 'icons/mascotes/astronauta-caminhando.svg', 'icons/mascotes/astronauta-pulando.svg', 'icons/mascotes/astronauta-relogio.svg', 'icons/mascotes/astronauta-surpreso.svg', 'icons/mascotes/astronauta-vitoria.svg', 'icons/cartas/ada.svg', 'icons/cartas/alkhwarizmi.svg', 'icons/cartas/avila.svg', 'icons/cartas/bhaskara.svg', 'icons/cartas/euclides.svg', 'icons/cartas/euler.svg', 'icons/cartas/gauss.svg', 'icons/cartas/gomide.svg', 'icons/cartas/hipatia.svg', 'icons/cartas/katherine.svg', 'icons/cartas/kovalevskaya.svg', 'icons/cartas/malbatahan.svg', 'icons/cartas/mirzakhani.svg', 'icons/cartas/noether.svg', 'icons/cartas/pitagoras.svg',
-  'icons/figurinhas/9A1.1.svg', 'icons/figurinhas/9A1.2.svg', 'icons/figurinhas/9A1.3.svg', 'icons/figurinhas/9A1.4.svg', 'icons/figurinhas/9A1.5.svg', 'icons/figurinhas/9A1.6.svg', 'icons/figurinhas/9A1.7.svg', 'icons/figurinhas/9A1.8.svg', 'icons/figurinhas/9A2.1.svg', 'icons/figurinhas/9A2.2.svg', 'icons/figurinhas/9A2.3.svg', 'icons/figurinhas/9A2.4.svg', 'icons/figurinhas/9A2.5.svg', 'icons/figurinhas/9E1.1.svg', 'icons/figurinhas/9E1.2.svg', 'icons/figurinhas/9E1.3.svg', 'icons/figurinhas/9E1.4.svg', 'icons/figurinhas/9E1.5.svg', 'icons/figurinhas/9E2.1.svg', 'icons/figurinhas/9E2.2.svg', 'icons/figurinhas/9E2.3.svg', 'icons/figurinhas/9E2.4.svg', 'icons/figurinhas/9G1.1.svg', 'icons/figurinhas/9G1.10.svg', 'icons/figurinhas/9G1.2.svg', 'icons/figurinhas/9G1.3.svg', 'icons/figurinhas/9G1.4.svg', 'icons/figurinhas/9G1.5.svg', 'icons/figurinhas/9G1.6.svg', 'icons/figurinhas/9G1.7.svg',
-  'icons/figurinhas/9G1.8.svg', 'icons/figurinhas/9G1.9.svg', 'icons/figurinhas/9G2.1.svg', 'icons/figurinhas/9G2.2.svg', 'icons/figurinhas/9G2.3.svg', 'icons/figurinhas/9G2.4.svg', 'icons/figurinhas/9G2.5.svg', 'icons/figurinhas/9G2.6.svg', 'icons/figurinhas/9G2.7.svg', 'icons/figurinhas/9G2.8.svg', 'icons/figurinhas/9M2.1.svg', 'icons/figurinhas/9M2.2.svg', 'icons/figurinhas/9M2.3.svg', 'icons/figurinhas/9M2.4.svg', 'icons/figurinhas/9N1.1.svg', 'icons/figurinhas/9N1.10.svg', 'icons/figurinhas/9N1.11.svg', 'icons/figurinhas/9N1.2.svg', 'icons/figurinhas/9N1.3.svg', 'icons/figurinhas/9N1.4.svg', 'icons/figurinhas/9N1.5.svg', 'icons/figurinhas/9N1.6.svg', 'icons/figurinhas/9N1.7.svg', 'icons/figurinhas/9N1.8.svg', 'icons/figurinhas/9N1.9.svg', 'icons/figurinhas/9N2.1.svg', 'icons/figurinhas/9N2.2.svg', 'icons/figurinhas/9N2.3.svg', 'icons/figurinhas/9N2.4.svg',
+  'icons/mascotes/astronauta-apontando.svg', 'icons/mascotes/astronauta-dica.svg', 'icons/mascotes/astronauta-duvida.svg', 'icons/mascotes/astronauta-caminhando.svg', 'icons/mascotes/astronauta-pulando.svg', 'icons/mascotes/astronauta-relogio.svg', 'icons/mascotes/astronauta-surpreso.svg', 'icons/mascotes/astronauta-vitoria.svg',
   'js/util/ambiente.js', 'js/util/aluno-ativo.js', 'js/motor/alunos-aparelho.js', 'js/db/alunos-aparelho.js', 'js/db/alunos-resumo.js',
   'js/ui/teclado-senha.js', 'js/ui/alunos-adicionar.js', 'js/ui/alunos-escolher.js', 'js/ui/perfil-alunos.js', 'css/alunos.css',
+  'js/motor/nuvem.js', 'js/db/nuvem-repo.js', 'js/nuvem/config.js', 'js/nuvem/rede.js', 'js/nuvem/envio.js', 'js/nuvem/lotes.js', 'js/nuvem/receber.js', 'js/motor/juntar.js', 'js/motor/juntar-dominio.js', 'js/db/juntar-repo.js',
+  'js/ui/ligar.js', 'js/ui/ligar-juntar.js', 'css/juntar.css', 'js/ui/perfil-nuvem.js', 'css/ligar.css',
   'js/motor/senha-esquecida.js', 'js/db/alunos-remover.js', 'js/ui/alunos-esqueci.js', 'js/ui/alunos-sair.js', 'js/ui/exportar.js',
   './',
   'index.html',
@@ -23,7 +23,7 @@ const ARQUIVOS = [
   'icons/icone-512.png',
   'icons/icone-maskable-512.png',
   'vendor/dexie.min.js',
-  'css/fontes.css',
+  'css/fontes.css', 'css/carga.css', 'js/ui/carga.js', 'js/motor/carga.js',
   'css/tokens.css',
   'css/tokens-escuro.css',
   'css/tokens-ceu.css',
@@ -37,20 +37,25 @@ const ARQUIVOS = [
   'css/base.css',
   'css/componentes.css',
   'css/telas.css',
-  'css/inicio.css', 'icons/mascotes/astronauta-flutuando.svg', 'icons/mascotes/astronauta-acenando.svg', 'icons/mascotes/astronauta-comemorando.svg', 'icons/mascotes/astronauta-consolando.svg', 'icons/mascotes/astronauta-feliz.svg', 'icons/mascotes/astronauta-neutro.svg', 'icons/mascotes/astronauta-pensando.svg', 'css/mascote.css', 'css/aparencia.css', 'js/motor/aparencia.js', 'js/motor/tour.js', 'js/db/aparencia.js', 'js/ui/aparencia.js', 'js/motor/mascote.js', 'js/ui/mascote.js', 'js/ui/home-mascote.js', 'js/ui/mascote-fala.js', 'js/ui/trilha.js', 'js/ui/nomes-curtos.js', 'js/ui/topo-voltar.js', 'js/ui/trilha-folha.js', 'css/trilha.css', 'css/stories.css', 'js/ui/stories.js', 'js/ui/stories-icones.js', 'js/ui/home-acoes.js', 'js/ui/ferias.js', 'js/motor/continuar.js', 'js/motor/trilha.js', 'js/motor/stories.js', 'js/motor/falas.js', 'js/data/falas.json',
+  'css/inicio.css', 'icons/mascotes/astronauta-flutuando.svg', 'icons/mascotes/astronauta-acenando.svg', 'icons/mascotes/astronauta-comemorando.svg', 'icons/mascotes/astronauta-consolando.svg', 'icons/mascotes/astronauta-feliz.svg', 'icons/mascotes/astronauta-neutro.svg', 'icons/mascotes/astronauta-pensando.svg', 'css/mascote.css', 'css/aparencia.css', 'js/motor/aparencia.js', 'js/motor/tour.js', 'js/db/aparencia.js', 'js/ui/aparencia.js', 'js/motor/mascote.js', 'js/ui/mascote.js', 'js/ui/home-mascote.js', 'js/ui/mascote-fala.js', 'js/ui/trilha.js', 'js/ui/nomes-curtos.js', 'js/ui/topo-voltar.js', 'js/ui/trilha-folha.js', 'css/trilha.css', 'css/stories.css', 'css/curiosidade.css', 'js/ui/stories.js', 'js/ui/stories-icones.js', 'js/ui/home-acoes.js', 'js/ui/ferias.js', 'js/motor/continuar.js', 'js/motor/trilha.js', 'js/motor/stories.js', 'js/motor/falas.js', 'js/data/falas.json',
   'css/questao.css',
   'css/licao.css',
-  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/labs.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',
+  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/colecao-viva.css', 'css/labs.css', 'css/lab-moldura.css', 'css/lab-pecas.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',
   'css/loja.css',
   'css/estados.css',
   'css/questao-ceu.css',
   'css/telas-grandes.css',
-  'css/visual-ceu.css', 'css/tokens-caderno.css', 'css/tokens-caderno-escuro.css', 'css/visual-caderno.css', 'css/tokens-arquipelago.css', 'css/tokens-arquipelago-escuro.css', 'css/visual-arquipelago.css',
+  'css/visual-ceu.css', 'css/tokens-arquipelago.css', 'css/tokens-arquipelago-escuro.css', 'css/visual-arquipelago.css',
   'css/configuracoes.css',
   'css/acessorios.css', 'js/motor/acessorios.js', 'js/ui/perfil-acessorios.js', 'icons/acessorios/bone.svg', 'icons/acessorios/oculos.svg', 'icons/acessorios/fone.svg', 'icons/acessorios/capa.svg', 'icons/acessorios/adesivo-planeta.svg', 'icons/acessorios/adesivo-raio.svg', 'icons/acessorios/capacete-dourado.svg', 'icons/acessorios/mochila-jato.svg',
-  'css/abas.css', 'css/selos.css', 'js/motor/selos.js', 'js/ui/selos.js',
-  'icons/selos/centro-numeros.svg', 'icons/selos/centro-algebra.svg', 'icons/selos/centro-geometria.svg', 'icons/selos/centro-medidas.svg', 'icons/selos/centro-dados.svg',
-  'icons/selos/moldura-1-bronze.svg', 'icons/selos/moldura-2-prata.svg', 'icons/selos/moldura-3-ouro.svg', 'icons/selos/moldura-4-cristal.svg', 'icons/selos/moldura-5-lendario.svg',
+  'css/trofeu.css', 'css/clicavel.css', 'js/motor/trofeu-modelo.js', 'js/motor/trofeu-animacao.js', 'js/ui/trofeu-3d.js', 'js/ui/trofeu-tela.js', 'js/ui/janela-noite.js', 'js/ui/trofeu-festa.js', 'icons/trofeus/trofeu-1.webp', 'icons/trofeus/trofeu-2.webp', 'icons/trofeus/trofeu-3.webp', 'icons/trofeus/trofeu-4.webp',
+  'css/abas.css', 'js/motor/aviso-simulado.js', 'js/ui/aviso-simulado.js', 'css/selos.css', 'js/motor/selos.js', 'js/ui/selos.js',
+  'icons/selos/centro-numeros-1-bronze.svg', 'icons/selos/centro-numeros-2-prata.svg', 'icons/selos/centro-numeros-3-ouro.svg', 'icons/selos/centro-numeros-4-cristal.svg', 'icons/selos/centro-numeros-5-lendario.svg', 'icons/selos/centro-algebra-1-bronze.svg', 'icons/selos/centro-algebra-2-prata.svg', 'icons/selos/centro-algebra-3-ouro.svg', 'icons/selos/centro-algebra-4-cristal.svg', 'icons/selos/centro-algebra-5-lendario.svg',
+  'icons/selos/centro-geometria-1-bronze.svg', 'icons/selos/centro-geometria-2-prata.svg', 'icons/selos/centro-geometria-3-ouro.svg', 'icons/selos/centro-geometria-4-cristal.svg', 'icons/selos/centro-geometria-5-lendario.svg', 'icons/selos/centro-medidas-1-bronze.svg', 'icons/selos/centro-medidas-2-prata.svg', 'icons/selos/centro-medidas-3-ouro.svg', 'icons/selos/centro-medidas-4-cristal.svg', 'icons/selos/centro-medidas-5-lendario.svg',
+  'icons/selos/centro-dados-1-bronze.svg', 'icons/selos/centro-dados-2-prata.svg', 'icons/selos/centro-dados-3-ouro.svg', 'icons/selos/centro-dados-4-cristal.svg', 'icons/selos/centro-dados-5-lendario.svg',
+  'icons/selos/moldura-numeros-1-bronze.svg', 'icons/selos/moldura-numeros-2-prata.svg', 'icons/selos/moldura-numeros-3-ouro.svg', 'icons/selos/moldura-numeros-4-cristal.svg', 'icons/selos/moldura-numeros-5-lendario.svg', 'icons/selos/moldura-algebra-1-bronze.svg', 'icons/selos/moldura-algebra-2-prata.svg', 'icons/selos/moldura-algebra-3-ouro.svg', 'icons/selos/moldura-algebra-4-cristal.svg', 'icons/selos/moldura-algebra-5-lendario.svg',
+  'icons/selos/moldura-geometria-1-bronze.svg', 'icons/selos/moldura-geometria-2-prata.svg', 'icons/selos/moldura-geometria-3-ouro.svg', 'icons/selos/moldura-geometria-4-cristal.svg', 'icons/selos/moldura-geometria-5-lendario.svg', 'icons/selos/moldura-medidas-1-bronze.svg', 'icons/selos/moldura-medidas-2-prata.svg', 'icons/selos/moldura-medidas-3-ouro.svg', 'icons/selos/moldura-medidas-4-cristal.svg', 'icons/selos/moldura-medidas-5-lendario.svg',
+  'icons/selos/moldura-dados-1-bronze.svg', 'icons/selos/moldura-dados-2-prata.svg', 'icons/selos/moldura-dados-3-ouro.svg', 'icons/selos/moldura-dados-4-cristal.svg', 'icons/selos/moldura-dados-5-lendario.svg',
   'css/ceu-dia.css', 'js/motor/ceu-hora.js', 'js/ui/ceu-dia.js',
   'js/motor/modo-leve.js', 'js/ui/modo-leve.js',
   'js/ui/praticar.js', 'js/ui/estudar.js', 'js/ui/blocos-aba.js', 'js/ui/praticar-relampago.js', 'js/ui/praticar-simulado.js', 'js/ui/estudar-licoes.js',
@@ -59,9 +64,9 @@ const ARQUIVOS = [
   'js/ui/zerar.js', 'js/ui/codigo-professor.js', 'js/motor/trilha-adaptada.js',
   'js/ui/voz.js',
   'js/ui/voz-ajustes.js',
-  'js/ui/sobre.js',
+  'js/ui/sobre.js', 'js/ui/aviso-dados.js',
   'js/app.js',
-  'js/router.js',
+  'js/router.js', 'js/ui/rolagem.js', 'js/motor/rolagem.js',
   'js/util/datas.js',
   'js/util/ids.js',
   'js/db/schema.js',
@@ -75,6 +80,7 @@ const ARQUIVOS = [
   'js/db/progress-repo.js',
   'js/db/preferencias.js',
   'js/db/hab-repo.js',
+  'js/db/tudo-liberado.js',
   'js/motor/sessao.js',
   'js/motor/sessao-fim.js',
   'js/motor/missao.js',
@@ -98,8 +104,8 @@ const ARQUIVOS = [
   'js/motor/avaliar.js',
   'js/motor/migracao-2027.js',
   'js/motor/gamification.js',
-  'js/motor/streak.js', 'js/motor/ferias.js', 'js/motor/sessao-ferias.js',
-  'js/motor/treinou.js', 'js/motor/album.js', 'js/motor/chefao.js', 'js/motor/tarefas-link.js', 'js/motor/cartas.js', 'js/motor/embaralhar.js',
+  'js/motor/streak.js', 'js/motor/ferias.js', 'js/motor/sessao-ferias.js', 'js/motor/sessao-extra.js', 'js/motor/recomposicao.js',
+  'js/motor/treinou.js', 'js/motor/album.js', 'js/motor/acabamentos.js', 'js/db/acabamentos-repo.js', 'js/ui/acabamento-escolha.js', 'js/motor/chefao.js', 'js/motor/tarefas-link.js', 'js/motor/cartas.js', 'js/motor/embaralhar.js',
   'js/motor/cadastro.js',
   'js/motor/resumos.js',
   'js/motor/resposta-numerica.js',
@@ -124,7 +130,9 @@ const ARQUIVOS = [
   'js/ui/ceu-mapa.js', 'js/ui/mapa-fileira.js', 'js/ui/mapa-visuais.js', 'js/ui/questao-visuais.js', 'js/ui/resultado-visuais.js',
   'js/ui/avatares.js',
   'js/ui/loja.js',
-  'js/ui/brasoes.js',
+  'js/ui/conquistas.js', 'js/ui/conquistas-desenho.js', 'js/motor/conquistas.js', 'css/conquistas.css',
+  'js/motor/conquistas-lista.js', 'js/motor/conquistas-contagem.js', 'js/db/conquistas-repo.js', 'js/ui/conquista-aviso.js', 'js/ui/conquistas-pecas.js', 'js/ui/conquistas-simbolos.js',
+  'js/motor/brasao.js', 'js/db/brasao.js', 'js/ui/brasao-desenho.js', 'js/ui/brasao-pecas.js', 'js/ui/brasao-simbolos.js', 'js/ui/brasao-camadas.js', 'js/ui/perfil-brasao.js',
   'js/ui/estados.js',
   'js/ui/aviso-versao.js',
   'js/ui/notificacao-versao.js',
@@ -164,7 +172,11 @@ const ARQUIVOS = [
   'js/ui/nova-tentativa.js',
   'js/ui/som.js',
   'js/ui/antes-missao.js',
-  'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js', 'js/ui/labs.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/jogo-decida.js', 'js/ui/jogo-memoria.js', 'js/ui/jogo-classifique.js', 'js/ui/jogo-pistas.js', 'js/ui/jogo-reta.js', 'js/ui/labs-jogos.js', 'js/ui/labs-svg.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/imagem-ampliar.js', 'js/motor/imagem.js', 'js/ui/chefao-svg.js',
+  'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js',
+  'js/ui/colecao/desenhar.js', 'js/ui/colecao/tracos.js', 'js/ui/colecao/acabamentos-figurinha.js', 'js/ui/colecao/acabamentos-carta.js', 'js/ui/colecao/figurinhas-na.js', 'js/ui/colecao/figurinhas-gme.js', 'js/ui/colecao/cartas-1.js', 'js/ui/colecao/cartas-2.js', 'js/ui/labs.js', 'js/ui/miniaturas.js', 'js/ui/miniaturas-base.js', 'js/ui/miniaturas-jogos.js', 'js/ui/miniaturas-labs.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/jogo-decida.js', 'js/ui/jogo-memoria.js', 'js/ui/jogo-classifique.js', 'js/ui/jogo-pistas.js', 'js/ui/jogo-reta.js', 'js/ui/labs-jogos.js', 'js/ui/labs/cartao.js', 'js/ui/labs/moldura.js', 'js/motor/lab-desafios.js', 'js/motor/lab-numeros.js', 'js/ui/labs/pecas.js',
+  'js/ui/labs/pizza.js', 'js/ui/labs/porcentagem.js', 'js/ui/labs/mercadinho.js', 'js/ui/labs/equacao.js', 'js/ui/labs/medidas.js', 'js/ui/labs/espaco.js', 'js/ui/labs/sorte.js', 'js/ui/labs/barras.js', 'js/ui/labs/plano.js', 'js/ui/labs/sequencia.js', 'js/ui/labs/queme.js', 'js/ui/labs/cartesiano.js', 'js/ui/labs/funcao.js', 'js/ui/labs/segundo-grau.js',
+  'js/motor/lab-pizza.js', 'js/motor/lab-porcentagem.js', 'js/motor/lab-mercadinho.js', 'js/motor/lab-equacao.js', 'js/motor/lab-medidas.js', 'js/motor/lab-espaco.js', 'js/motor/lab-sorte.js', 'js/motor/lab-barras.js', 'js/motor/lab-pitagoras.js', 'js/motor/lab-quem-e.js', 'js/motor/lab-cartesiano.js', 'js/motor/lab-funcao.js', 'js/motor/lab-segundo-grau.js',
+  'js/db/labs-repo.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/imagem-ampliar.js', 'js/motor/imagem.js', 'js/ui/chefao-svg.js',
   'js/ui/resultado.js',
   'js/ui/perfil.js',
   'js/ui/ajustes.js',
@@ -196,99 +208,5 @@ const ARQUIVOS = [
   'js/data/2027/bimestre-4.json'
 ];
 
-self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(CACHE)
-      .then((cache) => cache.addAll(ARQUIVOS.map((a) => new Request(a, { cache: 'reload' }))))
-      .then(() => self.skipWaiting())
-  );
-});
-
-// A página pergunta a versão (js/ui/aviso-versao.js) para avisar o aluno.
-self.addEventListener('message', (event) => {
-  if (event.data === 'versao' && event.ports[0]) event.ports[0].postMessage(VERSAO);
-});
-
-// Notificação de versão nova (js/ui/notificacao-versao.js): só se o aluno ligou em Configurações.
-const CACHE_AVISOS = PREFIXO + 'mat9-avisos';
-
-async function querNotificacao() {
-  try {
-    const r = await (await caches.open(CACHE_AVISOS)).match('notificar');
-    return Boolean(r) && (await r.text()) === 'sim';
-  } catch (e) { return false; }
-}
-
-async function avisarVersaoNova() {
-  if (!(await querNotificacao())) return;
-  const abertas = await self.clients.matchAll({ type: 'window' });
-  if (abertas.some((c) => c.focused && c.visibilityState === 'visible')) return; // app na frente: a faixa já avisa
-  await self.registration.showNotification('Matemática 9º Ano', {
-    body: `Versão nova (${VERSAO.replace(/^.*-v/, '')}) pronta. Toque para abrir o app.`,
-    icon: 'icons/icone-192.png', tag: 'versao-nova'
-  }).catch(() => { /* sem permissão: não avisa */ });
-}
-
-self.addEventListener('activate', (event) => {
-  event.waitUntil(caches.keys().then(async (chaves) => {
-    const minhas = chaves.filter((c) => c.startsWith(PREFIXO + 'mat9-v') && c !== CACHE); // versões antigas deste app
-    const eraAtualizacao = minhas.length > 0;
-    await Promise.all(minhas.map((c) => caches.delete(c)));
-    await self.clients.claim();
-    // Sem await: a notificação só sai com a versão nova já ativa; esperar aqui travaria a troca de versão.
-    if (eraAtualizacao) avisarVersaoNova();
-  }));
-});
-
-self.addEventListener('notificationclick', (event) => {
-  event.notification.close();
-  event.waitUntil(self.clients.matchAll({ type: 'window' })
-    .then((abertas) => (abertas[0] ? abertas[0].focus() : self.clients.openWindow('./'))));
-});
-
-// Android com Chrome e app instalado: o Chrome acorda o app cerca de uma vez por dia para procurar versão nova.
-self.addEventListener('periodicsync', (event) => {
-  if (event.tag === 'procurar-versao') event.waitUntil(self.registration.update().catch(() => {}));
-});
-
-function comLimite(promessa, ms) {
-  return new Promise((resolve, reject) => {
-    const t = setTimeout(() => reject(new Error('tempo esgotado')), ms);
-    promessa.then((r) => { clearTimeout(t); resolve(r); }, (e) => { clearTimeout(t); reject(e); });
-  });
-}
-
-async function redePrimeiro(request) {
-  const cache = await caches.open(CACHE);
-  try {
-    const resposta = await comLimite(fetch(request), 3000);
-    if (resposta && resposta.ok) cache.put(request, resposta.clone());
-    return resposta;
-  } catch (e) {
-    const salvo = await cache.match(request, { ignoreSearch: true });
-    if (salvo) return salvo;
-    if (request.mode === 'navigate') return cache.match('index.html');
-    throw e;
-  }
-}
-
-async function cachePrimeiro(request) {
-  const salvo = await (await caches.open(CACHE)).match(request, { ignoreSearch: true });
-  if (salvo) return salvo;
-  const resposta = await fetch(request);
-  if (resposta && resposta.ok && new URL(request.url).origin === self.location.origin) {
-    const cache = await caches.open(CACHE);
-    cache.put(request, resposta.clone());
-  }
-  return resposta;
-}
-
-self.addEventListener('fetch', (event) => {
-  const { request } = event;
-  if (request.method !== 'GET') return;
-  const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return;
-  if (url.pathname.includes('/imagens/2027/')) { event.respondWith(imagemPrimeiro(request)); return; }
-  const ehConteudo = url.pathname.includes('/js/data/') || request.mode === 'navigate';
-  event.respondWith(ehConteudo ? redePrimeiro(request) : cachePrimeiro(request));
-});
+// Instalação, troca de versão, avisos e respostas sem internet: sw-rede.js (usa as constantes e a lista daqui).
+importScripts('sw-rede.js');

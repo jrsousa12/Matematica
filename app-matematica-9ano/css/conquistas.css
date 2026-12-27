@@ -1,0 +1,22 @@
+/* Conquistas (js/ui/conquistas.js): grade no Perfil, janela ao tocar e "Nova conquista" no Resultado. Desenhos parados. */
+.conquistas { display: grid; gap: var(--esp-3); }
+.conquistas h3 { margin: 0; display: flex; justify-content: space-between; align-items: baseline; gap: var(--esp-2); }
+.conquistas h3 small { color: var(--cor-texto-suave); font-size: var(--texto-sm); }
+.conquistas__grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(max(88px, 28%), 1fr)); gap: var(--esp-3) var(--esp-2); margin-top: var(--esp-3); }
+.conquista { display: grid; gap: 4px; justify-items: center; align-content: start; padding: 4px 0; border: 0; border-radius: var(--raio-sm); background: none;
+  color: inherit; font: inherit; font-size: var(--texto-sm); line-height: 1.25; text-align: center; cursor: pointer; overflow-wrap: anywhere; }
+.conquista:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+.conquista small { color: var(--cor-texto-suave); }
+.conquista .barra-progresso { display: block; width: 80%; height: 8px; }
+.conquista__medalha { display: block; width: 84px; height: auto; margin-inline: auto; }
+.conquista__medalha--falta { filter: grayscale(1); opacity: 0.55; }
+.conquista__numero { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
+.conquista-perto { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--esp-3); align-items: center; }
+.conquista-perto p { margin: 2px 0 var(--esp-2); }
+.conquista-perto .barra-progresso, .conquista-aberta .barra-progresso { display: block; }
+.conquista-aberta .conquista__medalha { width: min(50vw, 180px); }
+.conquista-nova__lista { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--esp-4); }
+.conquista-nova__lista > div { flex: 0 1 170px; }
+.conquista-nova__lista p { margin: 0; }
+.conquista-nova .conquista__medalha { width: 150px; }
+@media (min-width: 700px) { .conquistas__grade { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); } }

@@ -6,7 +6,36 @@
     "telas": [
       {
         "tipo": "ideia",
-        "texto": "Modelar um problema é traduzir frases do português para a linguagem algébrica, escolhendo letras para o que é desconhecido e usando =, <, >, ≤ ou ≥."
+        "texto": "Modelar um problema é traduzir frases do português para a linguagem algébrica, escolhendo letras para o que é desconhecido e usando =, <, >, ≤ ou ≥.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Do português à álgebra",
+            "cabecalho": [
+              "Frase",
+              "Símbolo"
+            ],
+            "linhas": [
+              [
+                "é igual a",
+                "="
+              ],
+              [
+                "menor que",
+                "<"
+              ],
+              [
+                "no máximo",
+                "≤"
+              ],
+              [
+                "no mínimo",
+                "≥"
+              ]
+            ]
+          },
+          "descricao": "Tabela de tradução: é igual a, sinal de igual; menor que; no máximo, menor ou igual; no mínimo, maior ou igual."
+        }
       },
       {
         "tipo": "exemplo",

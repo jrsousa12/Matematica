@@ -91,9 +91,8 @@ test('sua semana: números e plural; sem questões não existe', () => {
   assert.equal(um({ ...base, resumoSemana: { dias: 0, questoes: 0, pct: 0 } }, 'semana'), undefined);
 });
 
-test('curiosidade e visual novo vêm do contexto do aparelho', () => {
-  assert.equal(um(base, 'curiosidade', { curiosidade: 'Zero é par.' }).slides[0].texto, 'Zero é par.');
-  assert.equal(um(base, 'curiosidade', { curiosidade: null }), undefined);
+test('visual novo vem do contexto do aparelho; a curiosidade saiu dos stories', () => {
+  assert.equal(um(base, 'curiosidade', { curiosidade: 'Zero é par.' }), undefined);
   assert.equal(um(base, 'visual', { novosVisuais: true }).cta.href, '#/visual');
   assert.equal(um(base, 'visual', {}), undefined);
 });
@@ -119,9 +118,9 @@ test('prova: contagem leva a estudar; véspera leva ao plano', () => {
 test('todo story tem rótulo, nome, ícone, cor e ao menos um slide; a ordem base cobre todos os tipos', () => {
   const r = { ...base, lembrarExportacao: true, tarefaProfessor: { titulo: 'T' }, chefoes: [1], diagnosticas: [1], desafioDisponivel: true, sessoesHoje: 1,
     resumoSemana: { dias: 1, questoes: 1, pct: 1 }, prova: { faltam: 3 } };
-  const lista = montarStories(r, { dia: '2027-03-05', instalar: true, miniLivre: true, curiosidade: 'x', novosVisuais: true, passagem: true });
-  assert.equal(lista.length, 12);
-  assert.equal(ORDEM_BASE.length, 12);
+  const lista = montarStories(r, { dia: '2027-03-05', instalar: true, miniLivre: true, novosVisuais: true, passagem: true });
+  assert.equal(lista.length, 11);
+  assert.equal(ORDEM_BASE.length, 11);
   for (const s of lista) assert.ok(s.rotulo && s.nome && s.icone && s.cor && s.slides.length >= 1 && s.slides.every((x) => x.titulo), s.id);
 });
 

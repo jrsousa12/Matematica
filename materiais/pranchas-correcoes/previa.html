@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prévia: verdadeiro ou falso e botões Voltar</title>
+<meta name="claude:search" content="Prévia de telas de um app de Matemática do 9º ano. Compara como está hoje e duas opções para a questão de verdadeiro ou falso e para os botões Voltar, em celulares desenhados que respondem ao toque, no tema claro e no escuro.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Lexend:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(180deg,#0b1240,#1b1160 45%,#341470);color:#fff;font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:32px 16px 56px}
+h1,h2,h3{font-family:"Baloo 2",Lexend,sans-serif;font-weight:800;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:30px;margin-top:52px}h3{font-size:20px}
+p{max-width:68ch;margin:10px 0}.sub{color:#c9d2ff}
+.tema{display:flex;gap:8px;margin-top:18px}
+.tema button{min-height:44px;padding:8px 18px;border-radius:12px;border:2px solid #a0b9ff;background:transparent;color:#fff;font:700 16px Lexend,sans-serif;cursor:pointer}
+.tema button[aria-pressed=true]{background:#5ef0ff;color:#0a0e33;border-color:#5ef0ff}
+:focus-visible{outline:4px solid #5ef0ff;outline-offset:2px}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:28px 24px;margin-top:20px;align-items:start}
+.nota{font-size:15px;color:#c9d2ff;margin:4px 0 12px;min-height:46px}
+.cel{--f:#f7f9ff;--s:#fff;--t:#1a1f36;--ts:#5a6390;--p:#0a6f8f;--c:#0a0e33;--ps:#e3f6fd;--ok:#e6f9ee;--no:#fdecea;--okt:#1a7f42;--not:#c0392b;--b:#d5dbef;
+ background:var(--f);color:var(--t);border-radius:26px;overflow:hidden;border:6px solid #05081e;max-width:380px}
+.escuro .cel{--f:#111637;--s:#161c44;--t:#e8ecff;--ts:#9aa6d9;--p:#8ee3ff;--c:#05081e;--ps:#1d2f5e;--ok:#163a2c;--no:#45201d;--okt:#7dffb5;--not:#ffa197;--b:#2b3470}
+.topo{background:#0b1240;color:#fff;font:800 17px "Baloo 2",sans-serif;padding:12px 14px;display:flex;align-items:center;gap:8px;min-height:52px}
+.topo svg{width:26px;height:26px;flex:none}
+.corpo{padding:16px 14px 20px}.ceu{background:linear-gradient(180deg,#0b1240,#341470);--p:#8ee3ff}
+.folha{background:var(--s);border-radius:20px;padding:18px 16px;box-shadow:0 10px 24px #0a0e331f}
+.enun{font-weight:500;font-size:17px;margin:0}
+.alts{display:grid;gap:12px;list-style:none;margin:0;padding:0}
+.alt{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;padding:10px 12px;border:3px solid var(--c);border-radius:16px;background:var(--s);box-shadow:0 4px 0 var(--c);color:var(--t);font:500 17px Lexend,sans-serif;text-align:left;cursor:pointer}
+.alt i{flex:0 0 40px;height:40px;display:grid;place-items:center;background:#1fb8e8;color:#0a0e33;border:2px solid var(--c);border-radius:10px;font:800 17px "Baloo 2",sans-serif}
+.alt:active:not(:disabled){transform:translateY(4px);box-shadow:none}
+.alt:disabled{cursor:default}.alt.apaga{opacity:.6}
+.alt.certa{border-color:#2fbf71;box-shadow:0 4px 0 #2fbf71;background:var(--ok)}.alt.certa i{background:#2fbf71}
+.alt.errada{border-color:#ff7a6b;box-shadow:0 4px 0 #ff7a6b;background:var(--no)}.alt.errada i{background:#ff7a6b}
+.hoje .alts{grid-template-columns:auto auto;gap:8px}.hoje .alt{gap:7px;padding:10px 7px;font-size:15px}.hoje .alt i{flex-basis:32px;height:32px}
+.a .alts{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px}
+.a .alt{flex-direction:column;justify-content:center;gap:8px;min-height:116px;text-align:center;font-weight:700;padding:10px 6px}
+.a .alt i{flex:0 0 44px;width:44px;height:44px}
+.b .alts{margin-top:20px}.b .alt{font-weight:700}.b .alt i{width:40px}
+.res{margin:14px 0 0;font-weight:700;min-height:26px}.res button{margin-left:8px;border:0;background:none;color:var(--p);font:700 15px Lexend,sans-serif;text-decoration:underline;min-height:44px;cursor:pointer}
+.bt{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;border:3px solid transparent;border-radius:16px;font:800 17px "Baloo 2",sans-serif;cursor:pointer;background:none;color:var(--p)}
+.bt+.bt{margin-top:14px}.bt svg{width:22px;height:22px}
+.am{background:linear-gradient(180deg,#ffe45c,#ffb800);border-color:var(--c);color:#2a1a00;box-shadow:0 5px 0 var(--c)}
+.va{background:var(--s);border-color:var(--c);box-shadow:0 5px 0 var(--c);color:var(--t)}
+.vb{border:2px solid var(--p)}
+.am:active,.va:active{transform:translateY(4px);box-shadow:none}
+.leg{font-size:14px;color:#c9d2ff;margin:22px 0 8px}
+.decidir{background:#ffd23f;color:#0a0e33;border-radius:20px;padding:22px 20px;margin-top:52px}.decidir h2{margin:0}.decidir li{margin:8px 0}
+@media(max-width:700px){.nota{min-height:0}}
+</style></head><body><main id="m">
+<h1>Verdadeiro ou falso e botões Voltar</h1>
+<p class="sub">Toque nos celulares como se fosse o app. Compare o que existe hoje com as opções A e B nos dois temas.</p>
+<div class="tema" role="group" aria-label="Tema dos celulares"><button id="claro" aria-pressed="true">Claro</button><button id="escuro" aria-pressed="false">Escuro</button></div>
+
+<h2>Questão de verdadeiro ou falso</h2>
+<p>Hoje os botões têm larguras diferentes (183 e 132 pontos) e encostam no enunciado. Nas opções, eles ficam iguais e com espaço. Verde e coral continuam só para a correção, para a cor não sugerir a resposta.</p>
+<div class="trio" id="vf"></div>
+
+<h2>Botões Voltar</h2>
+<p>Hoje o Voltar é só um texto colorido, sem cara de botão. O amarelo continua reservado para a ação principal de cada tela.</p>
+<div class="trio" id="volta"></div>
+
+<h2>Seta de voltar no topo</h2>
+<p>Caderno de erros, Álbum e Configurações já têm a seta. A Loja, a página da habilidade e o Plano da véspera não têm. A proposta é incluí-la nas três.</p>
+<div class="trio" id="seta"></div>
+
+<section class="decidir"><h2>O que decidir</h2><ol>
+<li>Verdadeiro ou falso: A (dois blocos grandes, lado a lado) ou B (um embaixo do outro). Recomendo <b>A</b>: aproveita melhor a tela e diferencia este tipo de questão da múltipla escolha.</li>
+<li>Voltar: A (com contorno e degrau, como os outros botões) ou B (só contorno fino). Recomendo <b>A</b>: segue o padrão do app.</li>
+<li>Seta no topo da Loja, da habilidade e do Plano da véspera: sim ou não. Recomendo <b>sim</b>.</li></ol></section>
+</main>
+<script>{
+const $=s=>document.querySelector(s);
+const seta='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
+const col=(t,n,c)=>`<div><h3>${t}</h3><p class="nota">${n}</p>${c}</div>`;
+$('#vf').innerHTML=[['hoje','Hoje','Tamanhos diferentes, sem respiro.'],['a','Opção A','Blocos iguais, altos, fáceis de tocar com o polegar.'],['b','Opção B','Largura inteira, no formato da múltipla escolha.']].map(([k,t,n])=>col(t,n,
+`<div class="cel ${k}"><div class="topo">Treino livre</div><div class="corpo"><div class="folha"><p class="enun">No estacionamento (R$ 8 fixo + R$ 4 por hora adicional), pagar R$ 20 corresponde à equação 8 + 4h = 20.</p>
+<ul class="alts" role="list">${[['V','Verdadeiro'],['F','Falso']].map(([v,w])=>`<li><button class="alt" data-v="${v}"><i aria-hidden="true">${v}</i><span>${w}</span></button></li>`).join('')}</ul><p class="res" role="status"></p></div></div></div>`)).join('');
+$('#vf').addEventListener('click',e=>{const cel=e.target.closest('.cel');if(!cel)return;const l=[...cel.querySelectorAll('.alt')],r=cel.querySelector('.res'),b=e.target.closest('.alt');
+if(e.target.closest('[data-de-novo]')){l.forEach(x=>{x.disabled=false;x.className='alt'});r.textContent='';return}
+if(!b||b.disabled)return;const ok=b.dataset.v==='V';l.forEach(x=>{x.disabled=true;x.classList.add(x.dataset.v==='V'?'certa':x===b?'errada':'apaga')});
+r.innerHTML=`<span style="color:var(${ok?'--okt':'--not'})">${ok?'✓ Muito bem!':'✗ Ainda não.'}</span><button data-de-novo>Testar de novo</button>`});
+const dupla=(c,s)=>`<div class="folha"><button class="bt am">Continuar</button><button class="bt ${c}">${s}Voltar</button></div>`;
+$('#volta').innerHTML=[['','Hoje','Texto solto; não parece um botão.',''],['va','Opção A','Contorno e degrau, como os demais botões.',seta],['vb','Opção B','Contorno fino, mais discreto.',seta]].map(([c,t,n,s])=>col(t,n,
+`<div class="cel"><div class="topo">Lição</div><div class="corpo">${dupla(c,s)}</div><div class="corpo ceu"><button class="bt ${c}">${s}Voltar ao mapa</button></div></div>`)).join('');
+$('#seta').innerHTML=[['Loja','Volta ao Perfil.'],['Habilidade','Volta ao Mapa.'],['Plano da véspera','Volta à Início.']].map(([t,n])=>col(t,n,`<div class="cel"><div class="topo">${seta}${t}</div></div>`)).join('');
+for(const id of['claro','escuro'])$('#'+id).addEventListener('click',()=>{$('#m').classList.toggle('escuro',id==='escuro');for(const x of['claro','escuro'])$('#'+x).setAttribute('aria-pressed',x===id)});
+}</script></body></html>

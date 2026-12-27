@@ -1,8 +1,8 @@
-# Plano das 4 ideias futuras (17/12/2026)
+# Plano das 3 ideias futuras (17/12/2026)
 
-Itens: **F12.1** editor de questões no painel, **F12.5** relatório cifrado, **F10.2** animações de resolução passo a passo,
+Itens: **F12.1** editor de questões no painel, **F10.2** animações de resolução passo a passo,
 **F10.4** atividades abertas corrigidas pelo professor. Origem: `materiais/funcionalidades/etapa-10-estudo-extras.md` e
-`etapa-12-painel-ferramentas.md`. **Situação: plano escrito, aguardando a validação do professor.** Nada é programado antes
+`etapa-12-painel-ferramentas.md`. **Situação: plano escrito, aguardando a validação do professor.** O F12.5 (relatório cifrado) foi excluído pelo professor em 25/12/2026: não propor de novo. Nada é programado antes
 do "aprovado"; depois, uma parte por vez, primeiro no `teste`, com testes novos (regra dos 100%).
 
 ## Resumo e ordem sugerida
@@ -12,7 +12,6 @@ do "aprovado"; depois, uma parte por vez, primeiro no `teste`, com testes novos 
 | 1 | F12.1 Editor de questões | **Fazer a versão leve** (escrever, conferir na hora e baixar o arquivo; a aprovação continua igual) | só o painel | médio | Sonnet |
 | 2 | F10.2 Animações passo a passo | **Fazer**, com o aluno avançando passo a passo pelo botão | app, formato 2027, conferidores | grande | Sonnet (player) e Opus (formato) |
 | 3 | F10.4 Atividades abertas | **Fazer só texto** (sem foto), antes de a turma começar, com o termo LGPD atualizado | conteúdo, app, exportação (2.2), painel | grande | Opus |
-| 4 | F12.5 Relatório cifrado | **Não fazer** (❌), pelos motivos da seção 4 | — | — | — |
 
 Por que esta ordem: o editor ajuda logo na produção de questões da primeira avaliação (Fase 7); as animações não mexem
 na exportação; as atividades abertas mudam o formato e o termo, então precisam estar prontas antes de a turma começar.
@@ -85,18 +84,6 @@ com reais, que tem mais questões); (c) quem escreve os passos depois do piloto 
 
 **Decidir:** (a) só texto (recomendo) ou também foto do caderno (pesa no arquivo e é imagem do aluno); (b) devolutiva por link
 ou só na aula; (c) dá XP ou moedas por enviar; (d) quem escreve as primeiras atividades.
-
-## 4. F12.5 Relatório cifrado — recomendação: não fazer
-
-O arquivo do aluno seria trancado com uma chave do professor, e só o painel dele abriria. Motivos para recusar:
-1. **A troca de celular usa o mesmo arquivo.** Trancado, o aluno não consegue restaurar no celular novo (teria de haver dois
-   arquivos, o que confunde o aluno).
-2. **Risco de perder tudo:** se o computador do professor quebrar sem cópia da chave, nenhum arquivo dos alunos abre mais.
-3. **Pouco ganho:** o arquivo tem o nome e o desempenho em matemática; o painel já avisa se o arquivo foi mexido
-   (`js/import/avisos.js`). O 5º ano já recusou pelo mesmo risco.
-
-Se no futuro a escola exigir, o caminho menos arriscado é um arquivo separado só para o professor, com a chave guardada no
-backup do painel e uma cópia impressa. **Decidir:** marcar ❌ (recomendo) ou deixar guardado.
 
 ## Depois da validação
 

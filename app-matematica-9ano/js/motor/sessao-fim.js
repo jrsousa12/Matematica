@@ -1,5 +1,6 @@
 // Fim das sessões e rotina diária (Fase 3): streak, bônus, diagnóstica, medalhas e conquistas.
 
+import { TUDO_LIBERADO } from '../util/ambiente.js';
 import * as repo from '../db/progress-repo.js';
 import * as hab from '../db/hab-repo.js';
 import { hoje, isoLocal } from '../util/datas.js';
@@ -12,7 +13,9 @@ import * as gami from './gamification.js';
 import { normalizarLoja, gastar } from './loja.js';
 import { novoRecorde } from './relampago.js';
 import { avaliarChefao } from './chefao.js';
+import { MOEDAS_EXTRA } from './recomposicao.js';
 import { contarMissao } from '../db/missoes-repo.js';
+import { conferirConquistas } from '../db/conquistas-repo.js';
 import { contarRodada } from './selos.js';
 import { fecharTentativa } from './sessao-desafio.js';
 
@@ -42,9 +45,9 @@ export async function rotinaDiaria() {
   const atual = habilidadeAtual({ liberadas: estado.liberadas, dominio: estado.dominio, comQuestao });
   const progresso = { ...av.progresso, habilidade_atual: atual };
   const novas = await badgesNovas({ progresso, dominio: estado.dominio });
-  await repo.salvarProgresso(progresso);
+  await repo.mudarProgresso(estado.progresso, progresso);
   await repo.salvarBadges(gami.registrosBadges(novas, isoLocal()));
-  return { freezes: av.freezesConsumidos, quebrou: av.quebrou, badges: novas };
+  return { freezes: av.freezesConsumidos, quebrou: av.quebrou, badges: [...novas, ...await conferirConquistas()] };
 }
 
 // Conclui a sessão: missão (streak e bônus), diagnóstica (ponto de partida), simulado (bônus), conquistas e registro.
@@ -89,11 +92,15 @@ export async function concluirSessao(sessao) {
   }
   if (simulado) { xpExtra += gami.XP.simulado; moedasExtra += gami.MOEDAS.simulado; } // não vale o streak
   if (sessao.tipo === 'ferias' && total > 0) xpExtra += gami.XP.missao * 2; // férias: não vale a sequência
+  if (sessao.extra && total > 0 && (await repo.obterConfig('missao_extra'))?.dia !== dia) { // missão extra: paga 1 vez por dia
+    moedasExtra += MOEDAS_EXTRA;
+    config.missao_extra = { dia, habilidade: sessao.extra };
+  }
   let chefao = null;
   if (sessao.tipo === 'chefao' && total > 0) {
     const av = avaliarChefao(acertos, total);
     const trofeus = { ...(await repo.obterConfig('trofeus_bimestre') || {}) };
-    const jaTinha = Boolean(trofeus[sessao.bimestre]);
+    const jaTinha = !TUDO_LIBERADO && Boolean(trofeus[sessao.bimestre]); // no teste, o troféu sempre comemora de novo
     if (av.venceu && !jaTinha) { trofeus[sessao.bimestre] = dia; config.trofeus_bimestre = trofeus; }
     xpExtra += av.venceu ? 150 : 25;
     moedasExtra += av.venceu ? 50 : 10;
@@ -110,11 +117,7 @@ export async function concluirSessao(sessao) {
   }
   const rodada = contarRodada(await repo.obterConfig('selos'), sessao, dia, estado.adaptada); // selos por área (24/12/2026)
   if (rodada.selos) config.selos = rodada.selos;
-  const superacao = (diag || simulado || ehDesafioBim) ? null : {
-    viradas: gami.viradasDaSessao(estado.respostas, sessao.id),
-    cadernoVazio: !estado.fila.some((f) => f.tipo_item === 'questao'),
-    errosJaFeitos: gami.questoesJaErradas(estado.respostas)
-  };
+  const superacao = (diag || simulado || ehDesafioBim) ? null : { viradas: gami.viradasDaSessao(estado.respostas, sessao.id) };
   const novas = await badgesNovas({ progresso, missaoConcluida: missao, acertosSessao: acertos, totalSessao: total, dominio: dominios, superacao });
   const meta = await hab.obterMetaConteudo();
   const xpTotal = sessao.xp_ganho + xpExtra;
@@ -131,16 +134,18 @@ export async function concluirSessao(sessao) {
   await repo.registrarEvento('sessao_concluida', { id: sessao.id, tipo: sessao.tipo, acertos, total });
   if (missao) await contarMissao({ tipo: 'missao' }); // missões do dia (P5b)
   if (sessao.relampago && total > 0) await contarMissao({ tipo: 'relampago' });
+  const badges = [...novas, ...await conferirConquistas()]; // as de contar, já com esta sessão gravada
   const desafio = ehDesafioBim ? await fecharTentativa(sessao, acertos, total) : null;
 
   const resumo = {
     tipo: sessao.tipo, acertos, total, xp: xpTotal, moedas: sessao.moedas_ganhas + moedasExtra,
-    streak: progresso.streak_atual, primeiraDoDia, badges: novas, subiuNivel: progresso.nivel > nivelAntes,
+    streak: progresso.streak_atual, primeiraDoDia, badges, subiuNivel: progresso.nivel > nivelAntes,
     nivel: progresso.nivel, dominadas: sessao.dominadas, medalhas: sessao.medalhas,
     itens: sessao.itens.map((i) => ({ habilidade: i.habilidade, origem: i.origem, correta: i.correta })),
     diagnostica: diagnostica ? diagnostica.map(({ habilidade, acertos: a, total: t, dominio }) =>
       ({ habilidade, acertos: a, total: t, inicio: dominio.inicio })) : null,
     refazer: !!sessao.refazer,
+    extra: Boolean(sessao.extra),
     relampago,
     erradas: ['missao', 'treino', 'desafio', 'ferias'].includes(sessao.tipo)
       ? sessao.itens.filter((i) => !i.correta).map((i) => ({ questao_id: i.questao_id, habilidade: i.habilidade, nivel: i.nivel })) : [],
@@ -155,3 +160,5 @@ export async function concluirSessao(sessao) {
 }
 
 export const ultimoResultado = () => repo.obterConfig('ultimo_resultado');
+// A animação do troféu novo aparece uma vez só, mesmo que o aluno reabra o Resultado.
+export const marcarTrofeuVisto = (r) => repo.definirConfig('ultimo_resultado', { ...r, trofeuVisto: true });

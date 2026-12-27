@@ -5,6 +5,8 @@
 import { progressoInicial } from '../db/schema.js';
 import { normalizarSelos } from '../motor/selos.js';
 import { normalizarGanhos } from '../motor/acessorios.js';
+import { normalizarFeitos } from '../motor/conquistas-contagem.js';
+import { normalizarEscolhas } from '../motor/acabamentos.js';
 import { VERSOES_2 } from './montador-2.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
@@ -16,6 +18,9 @@ const MEDALHAS = [undefined, null, 'bronze', 'prata', 'ouro'];
 const adulterado = (s) => !numeros(s.progresso, DO_PROGRESSO) || !numeros(s.export_log, ['total_exportacoes'])
   || !s.sessoes.every((x) => numeros(x, ['xp_ganho', 'acertos', 'total']))
   || !s.dominio_habilidade.every((d) => MEDALHAS.includes(d?.medalha));
+
+// O que vem da nuvem (N4) passa pela mesma conferência do arquivo.
+export const arquivoIntegro = (s) => Boolean(s?.perfil?.ra && s.progresso) && LISTAS.every((l) => Array.isArray(s[l])) && !adulterado(s);
 
 // Devolve { ok: true, snapshot } ou { ok: false, erro } com a mensagem para o aluno.
 export function lerExportacao(texto) {
@@ -63,7 +68,9 @@ export function paraBanco(s, habilidades = []) {
       ...(s.loja ? { loja: s.loja } : {}),
       ...(s.desafios?.length ? { desafios: Object.fromEntries(s.desafios.map((d) => [d.codigo, d])) } : {}),
       ...(s.selos ? { selos: normalizarSelos(s.selos) } : {}),
-      ...(s.bau ? { cartas_bau: [s.bau.cartas ?? []].flat().map(String), acessorios: normalizarGanhos(s.bau.acessorios) } : {})
+      ...(s.bau ? { cartas_bau: [s.bau.cartas ?? []].flat().map(String), acessorios: normalizarGanhos(s.bau.acessorios) } : {}),
+      ...(s.acabamentos ? { acabamentos: normalizarEscolhas(s.acabamentos) } : {}),
+      ...(s.feitos ? { feitos: normalizarFeitos(s.feitos) } : {})
     }
   };
 }
