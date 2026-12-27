@@ -284,6 +284,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **27/12, prévia da J2 dos jogos rápidos (sem código):** abertura com escolha da habilidade, erros explicados no fim e treino dos erros, à espera da aprovação (`materiais/pranchas-jogos/`).
 - **26/12, só registros:** os 3 limites do apagar viraram aviso "ATENÇÃO: NÃO APAGAR" no `HANDOFF.md` e no `firebase/LEIA.md`, com a regra no `CLAUDE.md` e um item de janeiro de 2028 na lista do professor.
 - **26/12, painel 1.20.0 (Firebase N5):** apagar aluno e turma, lembrete da cópia e restauração sem trazer de volta quem foi apagado (`e2e-painel-apagar.mjs`, `apagar.test.mjs`); códigos gerados de 10 em 10, pelo limite das regras. O app não mudou.
 - **26/12, prévia da aba Turma do painel (N3):** entrar com o Google, lista da chamada, termo, códigos, receber e respostas para conferir; a aprovar. Sem código.

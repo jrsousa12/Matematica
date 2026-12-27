@@ -1,6 +1,6 @@
 # Plano: laboratório interativo e jogos rápidos
 
-**Situação (27/12/2026):** **plano validado pelo professor ("tudo recomendado")**. Prévia https://claude.ai/artifact/LtrKHWzU2zbagYHB4gtvSb (cópia em `materiais/pranchas-laboratorio/`) seguida na **opção A (duas abas)**. **L0 a L6 feitas (app 2.56.0)**; próxima: J1. São os itens 10 e 11 dos "Ajustes de usabilidade" (tabela no `HANDOFF.md`).
+**Situação (27/12/2026):** **plano validado pelo professor ("tudo recomendado")**. Prévia https://claude.ai/artifact/LtrKHWzU2zbagYHB4gtvSb (cópia em `materiais/pranchas-laboratorio/`) seguida na **opção A (duas abas)**. **L0 a L6 feitas (app 2.56.0)**; **prévia da J2 feita em 27/12, aguardando aprovação** (https://claude.ai/artifact/2JQNpxFXL6kEhKs1crrfkp; cópia em `materiais/pranchas-jogos/`); próximas: J1 e, com a prévia aprovada, J3. São os itens 10 e 11 dos "Ajustes de usabilidade" (tabela no `HANDOFF.md`).
 **Regras que valem aqui:** prévia (artefato) aprovada antes do código; uma parte por conversa; tudo no `teste` primeiro; textos e itens de jogo são do professor-autor; laboratórios e jogos continuam fora do domínio, da revisão e do caderno de erros.
 
 ## 1. Como estava antes da reforma (medido no código e no app 2.54.0)
@@ -66,7 +66,7 @@ Primeiro **conteúdo para o que já existe**, depois jogo novo: a moldura está 
 | Parte | O que entra | Quem faz | Modelo |
 | :---: | :--- | :--- | :--- |
 | J1 | Conjuntos do **1º bimestre** nas 8 habilidades sem jogo (9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11, 9N2.4), abrindo os 3 jogos fechados | Claude propõe as fichas; professor aprova | Sonnet |
-| J2 | Prévia de melhorias da partida: escolher a habilidade, ver no fim o que errou e por quê, abertura mais viva | Prévia, depois código | Opus |
+| J2 | Prévia de melhorias da partida: escolher a habilidade, ver no fim o que errou e por quê, abertura mais viva | Prévia feita em 27/12; falta o professor aprovar | Opus |
 | J3 | Código da J2 | Claude | Sonnet |
 | J4 a J6 | Conjuntos do 2º, 3º e 4º bimestres, antes de cada um começar | Claude propõe; professor aprova | Sonnet |
 | J7 | Jogo novo, só se o professor quiser depois de ver a turma jogar | Plano próprio | Opus |
