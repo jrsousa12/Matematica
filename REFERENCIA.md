@@ -289,6 +289,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 - **26/12, prévia da aba Turma do painel (N3):** entrar com o Google, lista da chamada, termo, códigos, receber e respostas para conferir; a aprovar. Sem código.
 - **26/12, prévia da N5 do Firebase (sem código):** apagar aluno, apagar turma e lembrete da cópia de segurança, à espera da aprovação (`materiais/pranchas-apagar-dados/`).
 - **26/12, testes (sem mudar o app):** `e2e-aluno` e `responderSessao` esperam a tela e o fim da sessão, não um tempo fixo; a medição guarda a mensagem do teste que falha em `ferramentas/saida/cobertura/falhas-e2e.txt`. Bateria completa da 2.48.0 passou.
+- **27/12, prévia das 15 conquistas novas e 6 opcionais:** `materiais/pranchas-conquistas/`, a aprovar; nada no app.
 - **26/12, app 2.50.0 (`teste`):** Conquistas em grade com 15 medalhas próprias (`js/motor/conquistas.js`, `js/ui/conquistas.js`, `conquistas-desenho.js`, `css/conquistas.css`; saiu `brasoes.js`); testes `motor-conquistas.test.mjs` e `e2e-conquistas.mjs`; o `e2e-contraste` abre as seções do Perfil.
 - **26/12, app 2.49.0 (`teste`):** Brasão V4 enviado pelo professor (`js/ui/brasao-*.js`, `css/loja.css`), dividido em 4 arquivos e igual ao pacote nas 3.150 combinações; teste novo em `ui-desenhos.test.mjs`.
 - **26/12, app 2.48.0 e painel 1.19.1 (Firebase N4):** trocar de celular pela nuvem e usar dois aparelhos, sem um apagar o envio do outro (`e2e-trocar-celular.mjs`, `e2e-dois-celulares.mjs`, `motor-juntar.test.mjs`); desligado até haver projeto.

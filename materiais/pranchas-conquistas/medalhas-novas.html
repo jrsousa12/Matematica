@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medalhas novas das Conquistas</title>
+<meta name="claude:search" content="Prévia de 15 medalhas novas e 6 opcionais para a seção Conquistas de um app de Matemática. Cada cartão mostra o desenho, o nome e como ganhar; botões mostram ganhas ou em cinza, folha clara ou escura e a tela completa do Perfil. Também: mockup, badges, troféus.">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#141a52;color:#fff;font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Lilita One",Lexend,sans-serif;font-weight:400;line-height:1.1;margin:0}
+header,.ctl,.palco,.notas{max-width:1000px;margin:auto;padding-inline:16px}
+header{padding-top:28px}h1{font-size:36px}header p{max-width:62ch;margin:10px 0 0;color:#dbe1ff}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 24px;padding-block:18px}
+.ctl div{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.ctl span{font-size:14px;color:#dbe1ff;flex-basis:100%}
+button{font:600 15px Lexend,sans-serif;cursor:pointer}button:focus-visible{outline:3px solid #5ef0ff;outline-offset:2px}
+.ctl button{min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid #8f9be0;background:none;color:#fff}
+.ctl [aria-pressed=true]{background:#ffd23f;color:#2a1a00;border-color:#0a0e33}
+.palco{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px;align-items:start}
+.fone{width:100%;max-width:390px;justify-self:center;border:3px solid #0a0e33;border-radius:26px;padding:16px;background:linear-gradient(180deg,#0d1240,#2b1a6b 60%,#0d1240);position:relative}
+.fone h2{font-size:22px;margin-bottom:12px}.leg{margin:0 0 10px;font-weight:600;text-align:center}
+.f{--s:#fff;--t:#1a1f36;--v:#5a6390;--l:#d5dbef;--p:#6a3fe0}.f[data-f=escura]{--s:#1d2450;--t:#eef1ff;--v:#b9c2ee;--l:#3d4784;--p:#a78bff}
+.card{background:var(--s);color:var(--t);border-radius:18px;padding:14px;margin-bottom:14px}
+.card h3{font-size:19px}.card h3 small{font:600 14px Lexend;color:var(--v);float:right;padding-top:3px}
+.bar{display:block;height:9px;border-radius:5px;background:var(--l);overflow:hidden}.bar i{display:block;height:100%;background:var(--p);border-radius:5px}
+.cq{display:block;width:100%;height:auto}.cq--falta{filter:grayscale(1);opacity:.55}
+.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px;margin-top:12px}
+.it{border:0;background:none;color:inherit;padding:0;display:grid;justify-items:center;align-content:start;gap:4px;font-size:14px;line-height:1.25;border-radius:12px}
+.it .cq{width:84px}.it small{font-size:13px;font-weight:400;color:var(--v)}.it .bar{width:80%}
+.prox{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center}.prox p{margin:2px 0 8px;font-size:14px;color:var(--v)}
+.li{display:grid;grid-template-columns:62px 1fr;gap:12px;align-items:center;width:100%;border:0;border-top:1px solid var(--l);background:none;color:inherit;text-align:left;padding:10px 0;line-height:1.3}
+.li:first-of-type{border:0}.li small{display:block;font-size:13px;font-weight:400;color:var(--v)}.li .bar{margin-top:6px}
+.modal{position:absolute;inset:0;background:#080b26cc;border-radius:23px;display:grid;place-items:start center;padding:120px 20px 20px;z-index:3}
+.modal .card{text-align:center;width:100%;position:sticky;top:60px}.modal .cq{width:170px;margin:auto}.modal h3{font-size:24px;margin:8px 0}.modal p{margin:6px 0 12px}
+.modal button{min-height:44px;border:2px solid var(--l);border-radius:12px;background:none;color:inherit;padding:6px 20px}
+.nova{text-align:center}.nova .cq{width:150px;margin:8px auto}.nova p{margin:4px 0}
+.hoje{width:100%;border-radius:12px;display:block}
+.notas{padding-block:28px 48px}.notas ul{padding-left:20px;max-width:68ch}.notas li{margin:6px 0}
+.conquista__medalha{display:block;width:100%;height:auto}.conquista__medalha--falta{filter:grayscale(1);opacity:.55}.conquista__numero{font-family:"Lilita One",sans-serif}
+.it{text-align:center}.it .conquista__medalha{width:84px}.modal .conquista__medalha{width:170px;margin:auto}
+.sec{max-width:1000px;margin:auto;padding:22px 16px 0}.sec>p{margin:6px 0 14px;max-width:62ch;color:#dbe1ff}.sec h2{font-size:26px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.gal .card{margin:0;text-align:center;font-size:14px;line-height:1.3}.gal .conquista__medalha{width:112px;margin:0 auto 6px}.gal b{font-size:16px;display:block}.gal small{font-size:13px;color:var(--v);display:block;margin-top:4px}
+.fone{margin:14px auto 0}
+</style></head><body class="f">
+<header><h1>Medalhas novas das Conquistas</h1><p>As 15 que você escolheu, mais 6 que ainda cabem. O metal da moldura mostra a dificuldade; a forma e a cor mostram o grupo.</p></header>
+<div class="ctl"><div data-g="es"><span>Medalhas</span><button data-v="1">Ganhas</button><button data-v="0">Faltando</button></div><div data-g="fo"><span>Folha</span><button data-v="clara">Clara</button><button data-v="escura">Escura</button></div></div>
+<div class="sec"><h2>As 15 novas</h2><div class="gal" id="n" style="margin-top:14px"></div></div>
+<div class="sec"><h2>Mais 6, se você quiser</h2><p>Com elas seriam 36. A coleção de 30 funciona sem estas.</p><div class="gal" id="x"></div></div>
+<div class="sec"><h2>No Perfil, tudo junto</h2><p>Com 30, “Habilidades e prática” ficaria grande demais. Por isso vira dois grupos, e as antigas de prática (Primeiro passo, Prática perfeita e 10 em sequência) passam para a moldura verde.</p><div class="ctl" style="padding:0"><div data-g="q"><button data-v="30">Com 30</button><button data-v="36">Com 36</button></div></div><div class="fone" id="perfil"></div></div>
+<div class="notas"></div>
+<script>{
+// Desenho das 15 conquistas (prévia aprovada em 27/12/2026), no estilo do Brasão V4: moldura de metal pela dificuldade
+// (bronze, prata, ouro), esmalte na cor do grupo e um símbolo próprio. Parado, em SVG. Conquista nova: entra em DE e em SIMBOLO.
+
+const K = '#080b26';
+const METAL = { br: ['#f5c592', '#8f4920', '#de965b', '#a85928', '#572a10', '#f8d7b2'], p: ['#ffffff', '#94a2c7', '#e6ecff', '#7281a8', '#465378', '#ffffff'],
+  o: ['#fff8c4', '#e09a00', '#ffe36e', '#b87200', '#7d4700', '#fff8cc'] };
+const GRUPO = { constancia: ['#ff9a3d', '#8f2e12'], superacao: ['#f0567a', '#751133'], habilidades: ['#1fa7c9', '#083c5e'] };
+const FORMA = { constancia: 'M60 11A49 49 0 1 1 59.9 11Z', superacao: 'M60 9 104 34V84L60 109 16 84V34Z',
+  habilidades: 'M60 10 106 24V60C106 86 86 102 60 111 34 102 14 86 14 60V24Z' };
+const DE = { streak_3: ['constancia', 'br'], streak_7: ['constancia', 'br'], streak_14: ['constancia', 'p'], streak_30: ['constancia', 'o'], streak_60: ['constancia', 'o'],
+  virou_o_jogo: ['superacao', 'p'], caderno_limpo: ['superacao', 'o'], primeiro_passo: ['habilidades', 'br'], medalha_bronze: ['habilidades', 'br'],
+  medalha_prata: ['habilidades', 'p'], medalha_ouro: ['habilidades', 'o'], dominadas_3: ['habilidades', 'p'], dominadas_5: ['habilidades', 'o'],
+  pratica_perfeita: ['habilidades', 'p'], sequencia_10: ['habilidades', 'p'] };
+const est = (x, y, r, f = '#ffd23f', w = 2.4) => `<path d="M${[...Array(10)].map((_, i) => { const a = Math.PI * i / 5 - Math.PI / 2, q = i % 2 ? r * .46 : r;
+  return `${(x + q * Math.cos(a)).toFixed(1)} ${(y + q * Math.sin(a)).toFixed(1)}`; }).join('L')}Z" fill="${f}" stroke="${K}" stroke-width="${w}" stroke-linejoin="round"/>`;
+const num = (t, y, s) => `<text x="60" y="${y}" text-anchor="middle" class="conquista__numero" font-size="${s}" fill="#fff" stroke="${K}" stroke-width="5" paint-order="stroke" stroke-linejoin="round">${t}</text>`;
+const chama = (n) => `<path d="M61 21C65 35 86 43 86 68 86 86 75 95 60 95S34 86 34 69C34 57 41 51 45 43 48 48 50 50 52 51 51 40 54 29 61 21Z" fill="#ff5a2a" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M61 42C65 52 77 57 77 72 77 84 70 90 60 90S43 84 43 73C43 65 47 62 50 57 53 61 55 62 57 62 56 54 58 47 61 42Z" fill="#ffd23f"/>${num(n, 86, 27)}`;
+const fita = (c, l) => `<path d="M43 24H57L65 50H50ZM77 24H63L55 50H70Z" fill="#6a3fe0" stroke="${K}" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="60" cy="68" r="22" fill="${c}" stroke="${K}" stroke-width="3"/><circle cx="60" cy="68" r="16.5" fill="none" stroke="${l}" stroke-width="2"/>${est(60, 68.5, 12, l, 2)}`;
+const seta = 'M37 73A25 25 0 1 1 60 85';
+const SIMBOLO = {
+  streak_3: () => chama(3), streak_7: () => chama(7), streak_14: () => chama(14), streak_30: () => chama(30), streak_60: () => chama(60),
+  virou_o_jogo: () => `<path d="${seta}" fill="none" stroke="${K}" stroke-width="15" stroke-linecap="round"/><path d="${seta}" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round"/>
+    <path d="M22 70 51 64 40 90Z" fill="#fff" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>${est(60, 60, 11)}`,
+  caderno_limpo: () => `<rect x="37" y="28" width="48" height="62" rx="6" fill="#fff" stroke="${K}" stroke-width="3"/><path d="M37 34a6 6 0 0 1 6-6h6v62h-6a6 6 0 0 1-6-6Z" fill="#6a3fe0" stroke="${K}" stroke-width="3"/>
+    <path d="M32 40H42M32 53H42M32 66H42M32 79H42" stroke="${K}" stroke-width="5.5" stroke-linecap="round"/><path d="M32 40H42M32 53H42M32 66H42M32 79H42" stroke="#dfe6ff" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M56 60 64 69 79 48" fill="none" stroke="${K}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M56 60 64 69 79 48" fill="none" stroke="#2fbf71" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`,
+  primeiro_passo: () => `<path d="M24 92C30 72 90 72 96 92L84 99 60 107 36 99Z" fill="#e6eeff" stroke="${K}" stroke-width="3" stroke-linejoin="round"/><ellipse cx="45" cy="88" rx="6" ry="2.6" fill="#a9b6dd"/><ellipse cx="76" cy="91" rx="5" ry="2.2" fill="#a9b6dd"/>
+    <path d="M52 80V27" stroke="${K}" stroke-width="7.5" stroke-linecap="round"/><path d="M52 80V27" stroke="#dfe6ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M54 28C66 22 74 36 88 29V53C74 60 66 46 54 52Z" fill="#ffd23f" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`,
+  medalha_bronze: () => fita('#c97a42', '#f8d7b2'), medalha_prata: () => fita('#aab6d6', '#ffffff'), medalha_ouro: () => fita('#f0ac10', '#fff3a6'),
+  dominadas_3: () => `<path d="M37 74 60 40 84 74" fill="none" stroke="#c9f4ff" stroke-width="2.4" stroke-dasharray="4 4"/>${est(37, 74, 13)}${est(60, 42, 16)}${est(84, 74, 13)}`,
+  dominadas_5: () => `<path d="M33 58 45 85 60 40 76 85 88 58" fill="none" stroke="#c9f4ff" stroke-width="2.4" stroke-dasharray="4 4"/>${est(33, 57, 11)}${est(45, 85, 11)}${est(60, 40, 16)}${est(76, 85, 11)}${est(88, 57, 11)}`,
+  pratica_perfeita: () => `<circle cx="57" cy="64" r="28" fill="#fff" stroke="${K}" stroke-width="3"/><circle cx="57" cy="64" r="20" fill="#ff5a5f"/><circle cx="57" cy="64" r="12.5" fill="#fff"/><circle cx="57" cy="64" r="6" fill="#ff5a5f"/>
+    <path d="M57 64 86 35" stroke="${K}" stroke-width="7.5" stroke-linecap="round"/><path d="M57 64 86 35" stroke="#ffd23f" stroke-width="3.4" stroke-linecap="round"/><path d="M79 42V30L89 21V32H100L91 42Z" fill="#ffd23f" stroke="${K}" stroke-width="2.6" stroke-linejoin="round"/>`,
+  sequencia_10: () => `<path d="M68 19 34 66H55L48 101 87 50H64Z" fill="#ffd23f" stroke="${K}" stroke-width="3" stroke-linejoin="round"/><path d="M63 31 44 60H51L65 38Z" fill="#fff8cc"/>${num(10, 78, 29)}`
+};
+let usos = 0; // cada desenho na página precisa de gradientes com id próprio
+
+const temDesenho = (id) => id in DE;
+
+// ganha = false: a mesma medalha em cinza.
+function desenhoConquista(id, ganha = true) {
+  const [g, m] = DE[id], M = METAL[m], i = ++usos, d = FORMA[g];
+  return `<svg class="conquista__medalha${ganha ? '' : ' conquista__medalha--falta'}" viewBox="0 0 120 120" aria-hidden="true"><defs>
+    <linearGradient id="cqm${i}" x1="0" y1="0" x2="1" y2="1">${[0, 1, 2, 3].map((j) => `<stop offset="${j / 3}" stop-color="${M[j]}"/>`).join('')}</linearGradient>
+    <radialGradient id="cqe${i}" cx=".4" cy=".3" r=".85"><stop offset="0" stop-color="${GRUPO[g][0]}"/><stop offset="1" stop-color="${GRUPO[g][1]}"/></radialGradient></defs>
+    <path d="${d}" fill="none" stroke="${K}" stroke-width="17" stroke-linejoin="round"/><path d="${d}" fill="url(#cqe${i})" stroke="${M[4]}" stroke-width="12.5" stroke-linejoin="round"/>
+    <path d="${d}" fill="none" stroke="url(#cqm${i})" stroke-width="9.5" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${M[5]}" stroke-width="2" stroke-linejoin="round" opacity=".8"/>
+    <path d="${d}" fill="none" stroke="${K}" stroke-width="2" stroke-linejoin="round" transform="translate(60 60) scale(.87) translate(-60 -60)" opacity=".8"/>${SIMBOLO[id]()}</svg>`;
+}
+GRUPO.pratica=['#35c878','#0a4a31'];GRUPO.explorar=['#8b5cff','#2b1470'];
+FORMA.pratica='M39 11H81L109 39V81L81 109H39L11 81V39Z';FORMA.explorar='M32 12H88Q108 12 108 32V88Q108 108 88 108H32Q12 108 12 88V32Q12 12 32 12Z';
+['primeiro_passo','pratica_perfeita','sequencia_10'].forEach(i=>DE[i][0]='pratica');
+Object.assign(DE,{dominadas_10:['habilidades','p'],dominadas_25:['habilidades','o'],dominadas_59:['habilidades','o'],cinco_mundos:['habilidades','p'],
+questoes_100:['pratica','br'],questoes_500:['pratica','p'],questoes_1000:['pratica','o'],mente_dificil:['pratica','o'],
+volta_por_cima:['superacao','br'],virada_10:['superacao','p'],subindo_regua:['superacao','p'],
+licoes_5:['explorar','br'],licoes_20:['explorar','p'],simulado_1:['explorar','br'],explorador:['explorar','br'],
+dias_30:['constancia','p'],dias_100:['constancia','o'],dia_completo:['constancia','p'],cinco_selos:['habilidades','o'],memoria_boa:['superacao','p'],galeria:['explorar','o']});
+const L=(d,c,w,b=w+6)=>`<path d="${d}" fill="none" stroke="${K}" stroke-width="${b}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const P=(d,f,w=3)=>`<path d="${d}" fill="${f}" stroke="${K}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`;
+const C=(x,y,r,f,w=2.6)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${K}" stroke-width="${w}"/>`;
+const ceu=(n,s=32)=>`${est(60,42,22)}${est(33,50,8)}${est(87,50,8)}${num(n,91,s)}`;
+const pilha=(n,s,k)=>[...Array(k)].map((_,i)=>`<rect x="${34+(k-1-i)*4}" y="${28+(k-1-i)*-4+4}" width="46" height="56" rx="5" fill="${i==k-1?'#fff':'#cfe9da'}" stroke="${K}" stroke-width="2.8"/>`).join('')+`<path d="M41 44H64M41 53H72" stroke="#9fb0c8" stroke-width="4" stroke-linecap="round"/>`+num(n,88,s);
+const livro=P('M60 42C50 33 36 32 26 35V80C36 77 50 78 60 87 70 78 84 77 94 80V35C84 32 70 33 60 42Z','#fff')+P('M60 42V87','none')+'<path d="M34 46Q44 45 52 50M34 56Q44 55 52 60M68 50Q76 45 86 46M68 60Q76 55 86 56" fill="none" stroke="#9fb0d8" stroke-width="3" stroke-linecap="round"/>';
+const cal=(n,s)=>`<rect x="30" y="31" width="60" height="58" rx="8" fill="#fff" stroke="${K}" stroke-width="3"/>`+P('M30 47V39A8 8 0 0 1 38 31H82A8 8 0 0 1 90 39V47Z','#ff5a2a')+L('M44 25V36M76 25V36','#dfe6ff',3.5,8)+num(n,82,s);
+Object.assign(SIMBOLO,{
+dominadas_10:()=>ceu(10),dominadas_25:()=>ceu(25),
+dominadas_59:()=>`<circle cx="60" cy="60" r="33" fill="#1b1f6b" stroke="${K}" stroke-width="3"/><path d="M38 52 50 40 62 52 78 44 84 62 68 78 48 74 38 52" fill="none" stroke="#8fe9ff" stroke-width="2"/>${[[38,52],[50,40],[78,44],[84,62],[68,78],[48,74]].map(([x,y])=>est(x,y,7,'#ffd23f',1.6)).join('')}${est(62,56,14)}`,
+cinco_mundos:()=>`<path d="M60 60 60 34M60 60 84 52M60 60 75 82M60 60 45 82M60 60 36 52" stroke="#c9f4ff" stroke-width="3"/>${C(60,33,11,'#8b5cff')}${C(85,52,11,'#ff9a3d')}${C(76,83,11,'#2fbf71')}${C(44,83,11,'#f0567a')}${C(35,52,11,'#5ef0ff')}${est(60,60,13)}`,
+questoes_100:()=>pilha(100,28,1),questoes_500:()=>pilha(500,28,2),questoes_1000:()=>pilha('1000',25,3),
+mente_dificil:()=>P('M41 88V76C30 69 27 52 36 40 45 27 68 25 79 36 87 44 86 52 91 62L84 66V75Q84 80 78 80H70V88Z','#ffe0c2')+P('M42 45C46 34 62 32 70 40 78 47 74 60 65 62 60 69 48 67 46 60 39 57 38 50 42 45Z','#ff8fae',2.6)+'<path d="M53 42Q57 48 52 53M64 42Q60 50 67 54" fill="none" stroke="#751133" stroke-width="2.4" stroke-linecap="round"/>'+est(84,34,11),
+volta_por_cima:()=>P('M36 76A24 24 0 0 1 84 76Z','#ffd23f')+L('M60 41V32M38 49 32 42M82 49 88 42','#ffd23f',4.5,10)+L('M29 77H91M39 89H81','#fff',4.5,10)+P('M60 57 70 69H50Z','#fff',2.4),
+virada_10:()=>L('M34 53A28 28 0 0 1 84 45','#fff',7,13.5)+P('M92 32 91 57 69 47Z','#fff')+L('M86 67A28 28 0 0 1 36 75','#ffd23f',7,13.5)+P('M28 88 29 63 51 73Z','#ffd23f')+num(10,71,27),
+subindo_regua:()=>P('M30 88V68H44V88ZM53 88V54H67V88ZM76 88V40H90V88Z','#fff')+L('M29 55 50 39 60 45 80 25','#ffd23f',5,11)+P('M69 21 88 18 85 37Z','#ffd23f',2.6),
+licoes_5:()=>livro+num(5,76,31),licoes_20:()=>[['28','#f0567a',46],['43','#ffd23f',56],['58','#5ef0ff',50]].map(([x,c,h])=>`<rect x="${x}" y="${86-h}" width="14" height="${h}" rx="2.5" fill="${c}" stroke="${K}" stroke-width="2.8"/><path d="M${+x+3} ${96-h}H${+x+11}" stroke="${K}" stroke-width="2.4"/>`).join('')+`<rect x="74" y="36" width="14" height="50" rx="2.5" fill="#2fbf71" stroke="${K}" stroke-width="2.8" transform="rotate(-9 81 86)"/>`+L('M24 88H96','#f5c592',4.5,10)+num(20,79,30),
+simulado_1:()=>`<rect x="33" y="29" width="54" height="64" rx="6" fill="#fff" stroke="${K}" stroke-width="3"/><rect x="47" y="23" width="26" height="12" rx="4" fill="#ffd23f" stroke="${K}" stroke-width="2.8"/>${[48,63,78].map((y,i)=>C(44,y,4.6,i==1?'#fff':'#2fbf71',2.2)+`<path d="M54 ${y}H78" stroke="#9fb0d8" stroke-width="4" stroke-linecap="round"/>`).join('')}`,
+explorador:()=>C(60,60,33,'#fff',3)+'<circle cx="60" cy="60" r="26" fill="none" stroke="#c9d2ff" stroke-width="2"/><path d="M60 31V37M60 83V89M31 60H37M83 60H89" stroke="'+K+'" stroke-width="3.4" stroke-linecap="round"/>'+P('M77 41 67 67 53 53Z','#ff5a5f',2.6)+P('M43 79 53 53 67 67Z','#dfe6ff',2.6)+C(60,60,4,'#ffd23f',2),
+dias_30:()=>cal(30,31),dias_100:()=>cal(100,27),
+dia_completo:()=>[33,54,75].map(y=>`<rect x="29" y="${y-8}" width="17" height="17" rx="4.5" fill="#2fbf71" stroke="${K}" stroke-width="2.6"/><path d="M33.5 ${y} 37 ${y+4} 42 ${y-3}" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`+L(`M55 ${y}H88`,'#fff',5,10)).join('')+est(86,85,12),
+cinco_selos:()=>[['#8b5cff',60,34],['#ff9a3d',83,50],['#2fbf71',75,78],['#f0567a',45,78],['#5ef0ff',37,50]].map(([c,x,y])=>`<path d="M${x-5} ${y+7}V${y+19}L${x} ${y+15} ${x+5} ${y+19}V${y+7}Z" fill="${c}" stroke="${K}" stroke-width="2"/>`+C(x,y,10.5,c)+est(x,y,6,'#fff',1.4)).join(''),
+memoria_boa:()=>`<circle cx="60" cy="61" r="31" fill="#fff" stroke="${K}" stroke-width="3"/>`+L('M60 42V62L73 69','#6a3fe0',4.5,4.5)+C(60,62,3.4,K,0)+P('M71 78 81 88 98 66 91 60 80 74 77 71Z','#2fbf71',2.8),
+galeria:()=>`<g transform="rotate(-14 60 90)"><rect x="30" y="34" width="34" height="48" rx="5" fill="#5ef0ff" stroke="${K}" stroke-width="2.8"/></g><g transform="rotate(14 60 90)"><rect x="56" y="34" width="34" height="48" rx="5" fill="#f0567a" stroke="${K}" stroke-width="2.8"/></g><rect x="42" y="31" width="36" height="54" rx="5" fill="#fff" stroke="${K}" stroke-width="3"/><rect x="47" y="36" width="26" height="33" rx="3" fill="#ffd23f"/>${C(60,48,6.5,'#ffe0c2',2.2)}${P('M49 68C50 57 70 57 71 68Z','#6a3fe0',2.2)}<path d="M50 77H70" stroke="${K}" stroke-width="3" stroke-linecap="round"/>`
+});
+
+const T={dominadas_10:['10 habilidades','Domine 10 habilidades.'],dominadas_25:['25 habilidades','Domine 25 habilidades.'],dominadas_59:['Céu completo','Domine as 59 habilidades.'],cinco_mundos:['Cinco mundos','Domine 1 habilidade em cada uma das 5 áreas.'],
+questoes_100:['100 questões','Responda 100 questões.'],questoes_500:['500 questões','Responda 500 questões.'],questoes_1000:['1.000 questões','Responda 1.000 questões.'],mente_dificil:['Mente difícil','Acerte 30 questões difíceis.'],
+volta_por_cima:['Volta por cima','Volte a estudar depois de 7 dias parado.'],virada_10:['Virada em dobro','Acerte 10 questões que você já tinha errado.'],subindo_regua:['Subindo a régua','Tire em um simulado nota maior que a do anterior.'],
+licoes_5:['Leitor atento','Leia 5 lições até o fim.'],licoes_20:['Biblioteca','Leia 20 lições até o fim.'],simulado_1:['Primeiro simulado','Conclua um simulado.'],explorador:['Explorador','Use 6 jogos ou laboratórios diferentes.'],
+dias_30:['30 dias de estudo','Estude em 30 dias, seguidos ou não.'],dias_100:['100 dias de estudo','Estude em 100 dias, seguidos ou não.'],dia_completo:['Dia completo','Feche as 3 missões do dia em 10 dias.'],cinco_selos:['Cinco selos','Ganhe um selo em cada uma das 5 áreas.'],memoria_boa:['Memória boa','Acerte 20 questões de revisão.'],galeria:['Galeria completa','Junte todas as cartas da coleção.'],
+streak_3:['Sequência de 3'],streak_7:['Sequência de 7'],streak_14:['Sequência de 14'],streak_30:['Sequência de 30'],streak_60:['Sequência de 60'],virou_o_jogo:['Virou o jogo'],caderno_limpo:['Caderno limpo'],primeiro_passo:['Primeiro passo'],medalha_bronze:['Medalha de bronze'],medalha_prata:['Medalha de prata'],medalha_ouro:['Medalha de ouro'],dominadas_3:['3 habilidades'],dominadas_5:['5 habilidades'],pratica_perfeita:['Prática perfeita'],sequencia_10:['10 em sequência']};
+const N=['dominadas_10','dominadas_25','dominadas_59','cinco_mundos','questoes_100','questoes_500','questoes_1000','mente_dificil','volta_por_cima','virada_10','subindo_regua','licoes_5','licoes_20','simulado_1','explorador'],X=['dias_30','dias_100','dia_completo','cinco_selos','memoria_boa','galeria'];
+const G=[['Constância',['streak_3','streak_7','streak_14','streak_30','streak_60','dias_30','dias_100','dia_completo']],['Superação',['virou_o_jogo','virada_10','caderno_limpo','volta_por_cima','subindo_regua','memoria_boa']],['Habilidades',['medalha_bronze','medalha_prata','medalha_ouro','dominadas_3','dominadas_5','dominadas_10','dominadas_25','dominadas_59','cinco_mundos','cinco_selos']],['Prática',['primeiro_passo','pratica_perfeita','sequencia_10','questoes_100','questoes_500','questoes_1000','mente_dificil']],['Estudo, provas e jogos',['licoes_5','licoes_20','simulado_1','explorador','galeria']]];
+const M={br:'Bronze',p:'Prata',o:'Ouro'},E={es:'1',fo:'clara',q:'30'},$=i=>document.getElementById(i);
+const card=i=>`<div class="card">${desenhoConquista(i,E.es=='1')}<b>${T[i][0]}</b>${T[i][1]}<small>${M[DE[i][1]]}</small></div>`;
+function tela(){document.body.dataset.f=E.fo;document.querySelectorAll('.ctl button').forEach(b=>b.setAttribute('aria-pressed',E[b.parentNode.dataset.g]==b.dataset.v));
+$('n').innerHTML=N.map(card).join('');$('x').innerHTML=X.map(card).join('');
+const g=G.map(([t,l])=>[t,l.filter(i=>E.q=='36'||!X.includes(i))]);const n=g.reduce((s,x)=>s+x[1].length,0);
+$('perfil').innerHTML=`<h2>Conquistas (${E.es=='1'?n:0} de ${n})</h2>`+g.map(([t,l])=>`<div class="card"><h3>${t} <small>${E.es=='1'?l.length:0} de ${l.length}</small></h3><div class="gr">${l.map(i=>`<div class="it">${desenhoConquista(i,E.es=='1')}<b>${T[i][0]}</b></div>`).join('')}</div></div>`).join('')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b){E[b.parentNode.dataset.g]=b.dataset.v;tela()}});tela();
+}</script></body></html>
