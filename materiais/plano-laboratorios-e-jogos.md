@@ -1,6 +1,6 @@
 # Plano: laboratório interativo e jogos rápidos
 
-**Situação (27/12/2026):** **plano validado pelo professor ("tudo recomendado")**. Prévia https://claude.ai/artifact/LtrKHWzU2zbagYHB4gtvSb (cópia em `materiais/pranchas-laboratorio/`) seguida na **opção A (duas abas)**. **L0 a L6 feitas (app 2.56.0)**; **J2 aprovada (tudo A) e J3 feita em 27/12 (app 2.57.0, `teste`)**; prévia: https://claude.ai/artifact/2JQNpxFXL6kEhKs1crrfkp (cópia em `materiais/pranchas-jogos/`); **J1 feita em 27/12 (app 2.58.0, `teste`)**, falta a revisão com o Gemini (`materiais/lotes/jogos-1bim.md`); **J4 feita em 27/12 (app 2.59.0, `teste`)**, revisão em `materiais/lotes/jogos-2bim.md`; **J5 feita em 27/12 (app 2.60.0, `teste`)**, revisão em `materiais/lotes/jogos-3bim.md`; próxima: J6, antes do 4º bimestre. São os itens 10 e 11 dos "Ajustes de usabilidade" (tabela no `HANDOFF.md`).
+**Situação (27/12/2026):** **plano validado pelo professor ("tudo recomendado")**. Prévia https://claude.ai/artifact/LtrKHWzU2zbagYHB4gtvSb (cópia em `materiais/pranchas-laboratorio/`) seguida na **opção A (duas abas)**. **L0 a L6 feitas (app 2.56.0)**; **J2 aprovada (tudo A) e J3 feita em 27/12 (app 2.57.0, `teste`)**; prévia: https://claude.ai/artifact/2JQNpxFXL6kEhKs1crrfkp (cópia em `materiais/pranchas-jogos/`); **J1 feita em 27/12 (app 2.58.0, `teste`)**, falta a revisão com o Gemini (`materiais/lotes/jogos-1bim.md`); **J4 feita em 27/12 (app 2.59.0, `teste`)**, revisão em `materiais/lotes/jogos-2bim.md`; **J5 feita em 27/12 (app 2.60.0, `teste`)**, revisão em `materiais/lotes/jogos-3bim.md`; **J6 feita em 27/12 (app 2.61.0, `teste`)**, com a ferramenta `ferramentas/ficha-jogos.mjs`, revisão em `materiais/lotes/jogos-4bim.md`. J7 só se o professor pedir. São os itens 10 e 11 dos "Ajustes de usabilidade" (tabela no `HANDOFF.md`).
 **Regras que valem aqui:** prévia (artefato) aprovada antes do código; uma parte por conversa; tudo no `teste` primeiro; textos e itens de jogo são do professor-autor; laboratórios e jogos continuam fora do domínio, da revisão e do caderno de erros.
 
 ## 1. Como estava antes da reforma (medido no código e no app 2.54.0)
@@ -68,7 +68,7 @@ Primeiro **conteúdo para o que já existe**, depois jogo novo: a moldura está 
 | J1 ✅ 27/12 | Conjuntos do **1º bimestre** nas 8 habilidades sem jogo (9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11, 9N2.4), abrindo os 3 jogos fechados | Claude propõe as fichas; professor aprova | Sonnet |
 | J2 | Prévia de melhorias da partida: escolher a habilidade, ver no fim o que errou e por quê, abertura mais viva | ✅ 27/12, aprovada com tudo A | Opus |
 | J3 ✅ 27/12 | Código da J2 (app 2.57.0) | Claude | Sonnet |
-| J4 e J5 ✅ 27/12 · J6 | Conjuntos do 2º e 3º (feitos) e 4º bimestres, antes de cada um começar | Claude propõe; professor aprova | Sonnet |
+| J4, J5 e J6 ✅ 27/12 | Conjuntos do 2º, 3º e 4º bimestres; na J6, também a ferramenta da ficha do Gemini (`ferramentas/ficha-jogos.mjs`) | Claude propõe; professor aprova | Sonnet |
 | J7 | Jogo novo, só se o professor quiser depois de ver a turma jogar | Plano próprio | Opus |
 
 **Não propor de novo:** Relâmpago 60 s (F8.2) e Ligar pares (F8.4), recusados em 16/12/2026.

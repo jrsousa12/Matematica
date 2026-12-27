@@ -1,6 +1,6 @@
 {
  "versao": "2027.0.1",
- "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.7). Cada conjunto tem uma habilidade (só aparece depois que ela é liberada), as caixas e os itens, cada um com a caixa certa. J1 (1º bimestre, 27/12/2026): o que é das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11 e 9N2.4 aguarda a revisão do professor com o Gemini (materiais/lotes/jogos-1bim.md). J4 (2º bimestre, 27/12/2026): o que é das habilidades 9N1.10, 9M2.1, 9A2.2, 9A1.3, 9A1.2, 9A2.3, 9A2.1, 9N2.2, 9E2.4, 9E1.2, 9E2.1, 9E1.5 e 9E1.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-2bim.md). J5 (3º bimestre, 27/12/2026): o que é das habilidades 9G1.9, 9G1.10, 9G1.5, 9G2.3, 9M2.2, 9G2.5, 9G2.6, 9G2.4, 9G1.8, 9G2.7, 9G1.2, 9G1.3 e 9M2.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-3bim.md).",
+ "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.7). Cada conjunto tem uma habilidade (só aparece depois que ela é liberada), as caixas e os itens, cada um com a caixa certa. J1 (1º bimestre, 27/12/2026): o que é das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11 e 9N2.4 aguarda a revisão do professor com o Gemini (materiais/lotes/jogos-1bim.md). J4 (2º bimestre, 27/12/2026): o que é das habilidades 9N1.10, 9M2.1, 9A2.2, 9A1.3, 9A1.2, 9A2.3, 9A2.1, 9N2.2, 9E2.4, 9E1.2, 9E2.1, 9E1.5 e 9E1.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-2bim.md). J5 (3º bimestre, 27/12/2026): o que é das habilidades 9G1.9, 9G1.10, 9G1.5, 9G2.3, 9M2.2, 9G2.5, 9G2.6, 9G2.4, 9G1.8, 9G2.7, 9G1.2, 9G1.3 e 9M2.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-3bim.md). J6 (4º bimestre, 27/12/2026): o que é das habilidades 9G2.8, 9G1.1, 9G2.1, 9A1.5, 9A2.5, 9A1.6, 9A1.7, 9A2.4, 9G2.2, 9E1.1, 9E1.3, 9E2.3 e 9E2.2 aguarda a revisão com o Gemini (materiais/lotes/jogos-4bim.md).",
  "conjuntos": [
   {
    "id": "numeros",
@@ -598,6 +598,110 @@
     { "texto": "90° + 1°", "caixa": "o" },
     { "texto": "2 × 60°", "caixa": "o" },
     { "texto": "360° ÷ 3", "caixa": "o" }
+   ]
+  },
+  {
+   "id": "distancia", "habilidade": "9G2.8",
+   "titulo": "A que distância está de (0, 0)?",
+   "dica": "Some os quadrados das coordenadas e tire a raiz.",
+   "caixas": [{ "id": "a", "rotulo": "5" }, { "id": "b", "rotulo": "10" }, { "id": "c", "rotulo": "13" }],
+   "itens": [
+    { "texto": "(3, 4)", "caixa": "a" },
+    { "texto": "(−3, 4)", "caixa": "a" },
+    { "texto": "(0, 5)", "caixa": "a" },
+    { "texto": "(5, 0)", "caixa": "a" },
+    { "texto": "(4, −3)", "caixa": "a" },
+    { "texto": "(−4, −3)", "caixa": "a" },
+    { "texto": "(6, 8)", "caixa": "b" },
+    { "texto": "(−8, 6)", "caixa": "b" },
+    { "texto": "(10, 0)", "caixa": "b" },
+    { "texto": "(0, −10)", "caixa": "b" },
+    { "texto": "(8, −6)", "caixa": "b" },
+    { "texto": "(−6, −8)", "caixa": "b" },
+    { "texto": "(5, 12)", "caixa": "c" },
+    { "texto": "(−12, 5)", "caixa": "c" },
+    { "texto": "(13, 0)", "caixa": "c" },
+    { "texto": "(0, 13)", "caixa": "c" },
+    { "texto": "(12, −5)", "caixa": "c" },
+    { "texto": "(−5, −12)", "caixa": "c" }
+   ]
+  },
+  {
+   "id": "transformacoes", "habilidade": "9G1.1",
+   "titulo": "Qual é a transformação?",
+   "dica": "Espelha, desliza ou gira?",
+   "caixas": [{ "id": "f", "rotulo": "Reflexão" }, { "id": "t", "rotulo": "Translação" }, { "id": "r", "rotulo": "Rotação" }],
+   "itens": [
+    { "texto": "Imagem no espelho", "caixa": "f" },
+    { "texto": "Montanha refletida no lago", "caixa": "f" },
+    { "texto": "Asas da borboleta", "caixa": "f" },
+    { "texto": "Carimbo e sua marca", "caixa": "f" },
+    { "texto": "(x, y) → (x, −y)", "caixa": "f" },
+    { "texto": "(x, y) → (−x, y)", "caixa": "f" },
+    { "texto": "Gaveta abrindo", "caixa": "t" },
+    { "texto": "Elevador subindo", "caixa": "t" },
+    { "texto": "Porta de correr", "caixa": "t" },
+    { "texto": "Caixa empurrada reto", "caixa": "t" },
+    { "texto": "(x, y) → (x + 3, y)", "caixa": "t" },
+    { "texto": "(x, y) → (x, y − 2)", "caixa": "t" },
+    { "texto": "Ponteiro do relógio", "caixa": "r" },
+    { "texto": "Hélice do ventilador", "caixa": "r" },
+    { "texto": "Volante do carro", "caixa": "r" },
+    { "texto": "Pás do catavento", "caixa": "r" },
+    { "texto": "Porta com dobradiça", "caixa": "r" },
+    { "texto": "(x, y) → (−y, x)", "caixa": "r" }
+   ]
+  },
+  {
+   "id": "raizes", "habilidade": "9A1.7",
+   "titulo": "Quantas raízes reais?",
+   "dica": "Veja o sinal de Δ = b² − 4ac.",
+   "caixas": [{ "id": "d", "rotulo": "Duas" }, { "id": "u", "rotulo": "Uma só" }, { "id": "n", "rotulo": "Nenhuma" }],
+   "itens": [
+    { "texto": "x² − 9 = 0", "caixa": "d" },
+    { "texto": "x² − 5x + 6 = 0", "caixa": "d" },
+    { "texto": "x² + 2x − 3 = 0", "caixa": "d" },
+    { "texto": "x² − 4x = 0", "caixa": "d" },
+    { "texto": "2x² − 8 = 0", "caixa": "d" },
+    { "texto": "x² + x − 6 = 0", "caixa": "d" },
+    { "texto": "x² − 2x + 1 = 0", "caixa": "u" },
+    { "texto": "x² + 4x + 4 = 0", "caixa": "u" },
+    { "texto": "x² − 6x + 9 = 0", "caixa": "u" },
+    { "texto": "x² = 0", "caixa": "u" },
+    { "texto": "x² + 10x + 25 = 0", "caixa": "u" },
+    { "texto": "4x² − 4x + 1 = 0", "caixa": "u" },
+    { "texto": "x² + 1 = 0", "caixa": "n" },
+    { "texto": "x² + 4 = 0", "caixa": "n" },
+    { "texto": "x² + x + 1 = 0", "caixa": "n" },
+    { "texto": "x² − 2x + 5 = 0", "caixa": "n" },
+    { "texto": "2x² + 3 = 0", "caixa": "n" },
+    { "texto": "x² + 3x + 4 = 0", "caixa": "n" }
+   ]
+  },
+  {
+   "id": "variaveis", "habilidade": "9E1.1",
+   "titulo": "Que tipo de variável é?",
+   "dica": "É uma qualidade, uma contagem ou uma medida?",
+   "caixas": [{ "id": "q", "rotulo": "Qualidade" }, { "id": "d", "rotulo": "Contagem" }, { "id": "m", "rotulo": "Medida" }],
+   "itens": [
+    { "texto": "Cor dos olhos", "caixa": "q" },
+    { "texto": "Esporte favorito", "caixa": "q" },
+    { "texto": "Cidade onde mora", "caixa": "q" },
+    { "texto": "Tipo sanguíneo", "caixa": "q" },
+    { "texto": "Meio de transporte", "caixa": "q" },
+    { "texto": "Sabor preferido", "caixa": "q" },
+    { "texto": "Número de irmãos", "caixa": "d" },
+    { "texto": "Gols no jogo", "caixa": "d" },
+    { "texto": "Livros lidos no ano", "caixa": "d" },
+    { "texto": "Alunos na turma", "caixa": "d" },
+    { "texto": "Faltas no mês", "caixa": "d" },
+    { "texto": "Carros na garagem", "caixa": "d" },
+    { "texto": "Altura", "caixa": "m" },
+    { "texto": "Massa do corpo", "caixa": "m" },
+    { "texto": "Tempo até a escola", "caixa": "m" },
+    { "texto": "Temperatura do dia", "caixa": "m" },
+    { "texto": "Água gasta no banho", "caixa": "m" },
+    { "texto": "Distância até a escola", "caixa": "m" }
    ]
   }
  ]

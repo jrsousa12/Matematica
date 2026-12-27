@@ -47,7 +47,9 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 8 | Cartas mais lentas (opção A: a coleção dura o ano) | ✅ app 2.54.0 (`teste`) |
 | 9 | Aviso de privacidade com o banco de dados | ✅ app 2.54.0 (`teste`) |
 | 10 | Reformular o laboratório interativo | ✅ **L0 a L6 feitas (app 2.56.0)**: os 12 laboratórios na tela nova (`materiais/plano-laboratorios-e-jogos.md`). Falta o professor conferir os textos e testar no celular |
-| 11 | Desenvolver os jogos rápidos | **J1 a J5 feitas (app 2.60.0, `teste`)**: partida nova nos 6 jogos e conteúdo do 1º ao 3º bimestre. Falta o professor testar no celular e revisar a J1, a J4 e a J5 com o Gemini (`materiais/lotes/jogos-1bim.md`, `-2bim.md` e `-3bim.md`) |
+| 11 | Desenvolver os jogos rápidos | **J1 a J6 feitas (app 2.61.0, `teste`)**: partida nova nos 6 jogos e conteúdo dos 4 bimestres. Falta o professor testar no celular e revisar a J1, a J4, a J5 e a J6 com o Gemini (`materiais/lotes/jogos-1bim.md` a `jogos-4bim.md`) |
+
+**Feito (app 2.61.0, 27/12/2026, no `teste`): jogos do 4º bimestre (J6) e a ferramenta da ficha.** As 13 habilidades sem jogo ganharam: um modo cada no Decida rápido (143 itens), 2 itens cada no Qual é? (26) e, em 9G2.8, 9G1.1, 9A1.7 e 9E1.1, um conjunto de 18 itens no Classifique (72). Contas conferidas em parte por `tests/dados-jogos-4bim.test.mjs`; **textos ainda sem revisão**: `materiais/lotes/jogos-4bim.md`, com o Gemini. Não passa ao principal antes dela. Ficha gerada por `node ferramentas/ficha-jogos.mjs --bimestre N` (ferramenta nova, pedido do professor).
 
 **Feito (app 2.60.0, 27/12/2026, no `teste`): jogos do 3º bimestre (J5).** As 13 habilidades sem jogo ganharam: um modo cada no Decida rápido (144 itens), 2 itens cada no Qual é? (26) e, em 9G1.5, 9G2.4, 9M2.2 e 9G1.10, um conjunto de 18 itens no Classifique (72). Contas conferidas por `tests/dados-jogos-3bim.test.mjs`; **textos ainda sem revisão**: `materiais/lotes/jogos-3bim.md`, com o Gemini. Não passa ao principal antes dela.
 
@@ -155,6 +157,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aprovado com tudo A.** **N1 (regras de acesso) feita em 26/12/2026** em `firebase/`, testada no emulador; nada ligado. **N2 feita (app 2.47.0, no `teste`)**: tela do código e envio automático, desligados até os projetos existirem (`js/nuvem/config.js`). **N3 (aba Turma), N4 (trocar de celular e usar dois) e N5 (apagar dados e cópia) feitas**, no `teste`. Próxima: fevereiro, com os projetos criados. Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+000000000n. **Jogos do 4º bimestre (app 2.61.0, no `teste`):** revisar `materiais/lotes/jogos-4bim.md` com o Gemini.
 000000000m. **Jogos do 3º bimestre (app 2.60.0, no `teste`):** revisar `materiais/lotes/jogos-3bim.md` com o Gemini.
 000000000l. **Jogos do 2º bimestre (app 2.59.0, no `teste`):** revisar `materiais/lotes/jogos-2bim.md` com o Gemini.
 000000000k. **Jogos do 1º bimestre (app 2.58.0, no `teste`):** revisar `materiais/lotes/jogos-1bim.md` com o Gemini e jogar no celular um Decida rápido, um Classifique e um Qual é?.

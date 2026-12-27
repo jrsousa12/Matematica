@@ -1,6 +1,6 @@
 {
  "versao": "2027.0.1",
- "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha). J1 (1º bimestre, 27/12/2026): o que é das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11 e 9N2.4 aguarda a revisão do professor com o Gemini (materiais/lotes/jogos-1bim.md). J4 (2º bimestre, 27/12/2026): o que é das habilidades 9N1.10, 9M2.1, 9A2.2, 9A1.3, 9A1.2, 9A2.3, 9A2.1, 9N2.2, 9E2.4, 9E1.2, 9E2.1, 9E1.5 e 9E1.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-2bim.md). J5 (3º bimestre, 27/12/2026): o que é das habilidades 9G1.9, 9G1.10, 9G1.5, 9G2.3, 9M2.2, 9G2.5, 9G2.6, 9G2.4, 9G1.8, 9G2.7, 9G1.2, 9G1.3 e 9M2.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-3bim.md).",
+ "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha). J1 (1º bimestre, 27/12/2026): o que é das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11 e 9N2.4 aguarda a revisão do professor com o Gemini (materiais/lotes/jogos-1bim.md). J4 (2º bimestre, 27/12/2026): o que é das habilidades 9N1.10, 9M2.1, 9A2.2, 9A1.3, 9A1.2, 9A2.3, 9A2.1, 9N2.2, 9E2.4, 9E1.2, 9E2.1, 9E1.5 e 9E1.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-2bim.md). J5 (3º bimestre, 27/12/2026): o que é das habilidades 9G1.9, 9G1.10, 9G1.5, 9G2.3, 9M2.2, 9G2.5, 9G2.6, 9G2.4, 9G1.8, 9G2.7, 9G1.2, 9G1.3 e 9M2.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-3bim.md). J6 (4º bimestre, 27/12/2026): o que é das habilidades 9G2.8, 9G1.1, 9G2.1, 9A1.5, 9A2.5, 9A1.6, 9A1.7, 9A2.4, 9G2.2, 9E1.1, 9E1.3, 9E2.3 e 9E2.2 aguarda a revisão com o Gemini (materiais/lotes/jogos-4bim.md).",
  "itens": [
   {
    "id": "raiz2", "habilidade": "9N1.3", "pergunta": "Que número sou eu?",
@@ -493,6 +493,162 @@
    "pistas": ["Sou uma quantidade de litros.", "A caixa d’água é um cubo.", "A aresta mede 1 m."],
    "opcoes": ["1000", "100", "10", "1"],
    "porque": "1 m³ = 1000 L."
+  },
+  {
+   "id": "medio", "habilidade": "9G2.8", "pergunta": "Que ponto é?",
+   "pistas": ["Está no meio de um segmento", "As pontas são (2, 2) e (8, 6)", "Faça a média de cada coordenada"],
+   "opcoes": ["(5, 4)", "(10, 8)", "(6, 4)", "(3, 2)"],
+   "porque": "(2 + 8) ÷ 2 = 5 e (2 + 6) ÷ 2 = 4."
+  },
+  {
+   "id": "quadrante3", "habilidade": "9G2.8", "pergunta": "Onde está o ponto?",
+   "pistas": ["Seu x é negativo", "Seu y é negativo", "É o ponto (−2, −7)"],
+   "opcoes": ["3º quadrante", "1º quadrante", "2º quadrante", "4º quadrante"],
+   "porque": "Com x e y negativos, o ponto fica no 3º quadrante."
+  },
+  {
+   "id": "espelho", "habilidade": "9G1.1", "pergunta": "Qual é a transformação?",
+   "pistas": ["Mantém o tamanho", "Inverte direita e esquerda", "Funciona como um espelho"],
+   "opcoes": ["Reflexão", "Translação", "Rotação", "Ampliação"],
+   "porque": "A reflexão espelha a figura em relação a um eixo."
+  },
+  {
+   "id": "deslizar", "habilidade": "9G1.1", "pergunta": "Qual é a transformação?",
+   "pistas": ["Mantém o tamanho", "Não gira nada", "A figura só desliza"],
+   "opcoes": ["Translação", "Rotação", "Reflexão", "Redução"],
+   "porque": "Na translação todos os pontos andam o mesmo tanto."
+  },
+  {
+   "id": "leste", "habilidade": "9G2.1", "pergunta": "Para onde estou olhando?",
+   "pistas": ["Comecei olhando para o Norte", "Virei só uma vez", "Girei 90° para a direita"],
+   "opcoes": ["Leste", "Oeste", "Sul", "Norte"],
+   "porque": "Do Norte, um quarto de volta à direita leva ao Leste."
+  },
+  {
+   "id": "escala", "habilidade": "9G2.1", "pergunta": "Quanto mede de verdade?",
+   "pistas": ["Está numa planta", "A escala é 1 : 200", "No desenho tem 3 cm"],
+   "opcoes": ["6 m", "600 m", "60 m", "3 m"],
+   "porque": "3 × 200 = 600 cm, ou seja, 6 m."
+  },
+  {
+   "id": "par", "habilidade": "9A1.5", "pergunta": "Qual par é solução?",
+   "pistas": ["A equação é x + y = 9", "O x vale 4", "Some os dois números do par"],
+   "opcoes": ["(4, 5)", "(4, 4)", "(9, 4)", "(5, 5)"],
+   "porque": "4 + 5 = 9."
+  },
+  {
+   "id": "cortey", "habilidade": "9A1.5", "pergunta": "Onde a reta corta o eixo y?",
+   "pistas": ["A equação é y = 3x + 2", "No eixo y o x vale zero", "Calcule 3 × 0 + 2"],
+   "opcoes": ["(0, 2)", "(2, 0)", "(0, 3)", "(0, 5)"],
+   "porque": "Com x = 0, y = 2."
+  },
+  {
+   "id": "corrida", "habilidade": "9A2.5", "pergunta": "Quanto custa a corrida?",
+   "pistas": ["Há uma taxa de R$ 6", "Cada km custa R$ 2", "A corrida teve 5 km"],
+   "opcoes": ["R$ 16", "R$ 40", "R$ 13", "R$ 32"],
+   "porque": "6 + 2 × 5 = 16."
+  },
+  {
+   "id": "lei", "habilidade": "9A2.5", "pergunta": "Qual é a expressão?",
+   "pistas": ["Há uma matrícula de R$ 50", "A mensalidade é de R$ 80", "m é o número de meses"],
+   "opcoes": ["50 + 80m", "80 + 50m", "130m", "50m + 80m"],
+   "porque": "A matrícula é paga uma vez; a mensalidade, m vezes."
+  },
+  {
+   "id": "consecutivos", "habilidade": "9A1.6", "pergunta": "Qual é a equação?",
+   "pistas": ["Fala de dois números seguidos", "O menor é x", "O produto deles é 42"],
+   "opcoes": ["x(x + 1) = 42", "x + (x + 1) = 42", "x² + 1 = 42", "2x + 1 = 42"],
+   "porque": "O produto de x por x + 1 é 42."
+  },
+  {
+   "id": "grau2", "habilidade": "9A1.6", "pergunta": "Qual é do 2º grau?",
+   "pistas": ["Tem uma incógnita", "O maior expoente é 2", "Não tem x³"],
+   "opcoes": ["x² − 4x = 0", "4x − 8 = 0", "x³ − x = 0", "2x + y = 1"],
+   "porque": "Só ela tem x² como maior potência."
+  },
+  {
+   "id": "delta", "habilidade": "9A1.7", "pergunta": "Quanto vale Δ?",
+   "pistas": ["A equação é x² − 5x + 6 = 0", "Use Δ = b² − 4ac", "b = −5, a = 1 e c = 6"],
+   "opcoes": ["1", "49", "−1", "11"],
+   "porque": "25 − 24 = 1."
+  },
+  {
+   "id": "raizes", "habilidade": "9A1.7", "pergunta": "Quais são as raízes?",
+   "pistas": ["A equação é do 2º grau", "É x² − 16 = 0", "Há duas, opostas"],
+   "opcoes": ["−4 e 4", "0 e 16", "Só 4", "−8 e 8"],
+   "porque": "(±4)² = 16."
+  },
+  {
+   "id": "terreno", "habilidade": "9A2.4", "pergunta": "Quanto mede o lado?",
+   "pistas": ["O terreno é quadrado", "A área é 144 m²", "Procure a raiz quadrada"],
+   "opcoes": ["12 m", "72 m", "36 m", "14 m"],
+   "porque": "12² = 144."
+  },
+  {
+   "id": "jardim", "habilidade": "9A2.4", "pergunta": "Qual é a largura?",
+   "pistas": ["O jardim é retangular", "O comprimento é o dobro da largura", "A área é 18 m²"],
+   "opcoes": ["3 m", "6 m", "9 m", "4,5 m"],
+   "porque": "3 × 6 = 18."
+  },
+  {
+   "id": "terceiro-lado", "habilidade": "9G2.2", "pergunta": "Qual lado serve?",
+   "pistas": ["Quero um triângulo", "Dois lados medem 3 e 7", "O terceiro tem de ficar entre 4 e 10"],
+   "opcoes": ["6", "4", "10", "12"],
+   "porque": "Só 6 é maior que 7 − 3 e menor que 7 + 3."
+  },
+  {
+   "id": "quadrado-regua", "habilidade": "9G2.2", "pergunta": "Que figura foi construída?",
+   "pistas": ["Tem quatro lados", "Todos medem 5 cm", "Todos os ângulos são retos"],
+   "opcoes": ["Quadrado", "Losango qualquer", "Retângulo de 5 por 10", "Trapézio"],
+   "porque": "Lados iguais e ângulos retos formam o quadrado."
+  },
+  {
+   "id": "discreta", "habilidade": "9E1.1", "pergunta": "Que tipo de variável é?",
+   "pistas": ["A resposta é um número", "Vem de contagem", "É o número de filhos"],
+   "opcoes": ["Quantitativa discreta", "Quantitativa contínua", "Qualitativa nominal", "Qualitativa ordinal"],
+   "porque": "Contagem dá valores inteiros."
+  },
+  {
+   "id": "amostra", "habilidade": "9E1.1", "pergunta": "Que nome se dá?",
+   "pistas": ["É um grupo de pessoas", "Faz parte de um grupo maior", "É quem responde à pesquisa no lugar de todos"],
+   "opcoes": ["Amostra", "População", "Censo", "Variável"],
+   "porque": "A amostra representa a população."
+  },
+  {
+   "id": "censo", "habilidade": "9E1.3", "pergunta": "Que pesquisa é?",
+   "pistas": ["Ninguém fica de fora", "Custa mais caro", "No Brasil, o IBGE faz uma dessas"],
+   "opcoes": ["Censo", "Pesquisa amostral", "Enquete", "Sorteio"],
+   "porque": "O censo ouve toda a população."
+  },
+  {
+   "id": "lampadas", "habilidade": "9E1.3", "pergunta": "Como pesquisar?",
+   "pistas": ["Uma fábrica quer saber quanto duram suas lâmpadas", "O teste queima a lâmpada", "São milhares de lâmpadas"],
+   "opcoes": ["Testar uma amostra", "Fazer um censo", "Perguntar aos clientes", "Testar só a primeira"],
+   "porque": "Um censo gastaria todas as lâmpadas."
+  },
+  {
+   "id": "primeiro", "habilidade": "9E2.3", "pergunta": "Qual é o passo?",
+   "pistas": ["Faz parte de uma pesquisa", "Vem antes de todos os outros", "Responde: o que quero descobrir?"],
+   "opcoes": ["Definir o objetivo", "Coletar os dados", "Fazer o gráfico", "Escrever a conclusão"],
+   "porque": "O objetivo orienta todo o resto."
+  },
+  {
+   "id": "questionario", "habilidade": "9E2.3", "pergunta": "O que é?",
+   "pistas": ["É usado na coleta", "Tem perguntas", "Quem é pesquisado responde nele"],
+   "opcoes": ["Questionário", "Gráfico", "Relatório", "Amostra"],
+   "porque": "O questionário registra as respostas."
+  },
+  {
+   "id": "metade", "habilidade": "9E2.2", "pergunta": "Quanto é o setor?",
+   "pistas": ["Está num gráfico de setores", "O ângulo é de 180°", "Ocupa metade do círculo"],
+   "opcoes": ["50%", "18%", "25%", "180%"],
+   "porque": "180 ÷ 360 = 0,5."
+  },
+  {
+   "id": "maior-queda", "habilidade": "9E2.2", "pergunta": "Em que mês houve a maior queda?",
+   "pistas": ["Janeiro 120 e fevereiro 150", "Março 180", "Abril 90"],
+   "opcoes": ["Abril", "Fevereiro", "Março", "Janeiro"],
+   "porque": "De 180 para 90 é a única queda."
   }
  ]
 }

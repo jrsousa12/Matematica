@@ -214,6 +214,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Jogos do 1º bimestre (J1): Decida rápido, Classifique e Qual é? em 8 habilidades | `materiais/lotes/jogos-1bim.md` | antes de passar ao `main` | pendente |
 | Jogos do 2º bimestre (J4): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-2bim.md` | antes de passar ao `main` | pendente |
 | Jogos do 3º bimestre (J5): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-3bim.md` | antes de passar ao `main` | pendente |
+| Jogos do 4º bimestre (J6): Decida rápido, Classifique e Qual é? em 13 habilidades (a ficha traz também os de 9A1.8) | `materiais/lotes/jogos-4bim.md` | antes de passar ao `main` | pendente |
 | Textos e desafios dos 12 laboratórios (L1 a L6) | `app-matematica-9ano/js/motor/lab-*.js` | antes de passar ao `main` | pendente |
 | Fichas do pacote de 20/12 dos bimestres 2 a 4 | `materiais/lotes/` (ver o Panorama do `HANDOFF.md`) | até 3 semanas antes de cada bimestre | pendente |
 
