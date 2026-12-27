@@ -28,9 +28,12 @@ function itemHabilidade(h, atual) {
     : `<li><div class="${classe}" aria-disabled="true">${conteudo}</div></li>`;
 }
 
+let ultimoBimestre = null; // o que estava aberto: quem volta de uma habilidade reencontra o mesmo bimestre
+
 export async function render(container, params, ctx, bimEscolhido = null) {
   const mapa = await resumoMapa();
-  const escolhido = bimEscolhido ?? bimestrePadrao(mapa.bimestres, mapa.atual);
+  const escolhido = bimEscolhido || (ctx.voltando && ultimoBimestre) || bimestrePadrao(mapa.bimestres, mapa.atual);
+  ultimoBimestre = escolhido;
   const b = mapa.bimestres.find((x) => x.numero === escolhido);
   container.innerHTML = `
     <div class="pilha">

@@ -19,7 +19,9 @@ async function indice() {
     termos: await carregarGlossario(), tabelas: listaTabelas(), extras: itensExtras() });
 }
 
-export async function render(container, params = []) {
+let ultimaBusca = ''; // quem abre um resultado e volta reencontra a busca
+
+export async function render(container, params = [], ctx = {}) {
   if (params[0] === 'licoes') { await licoes.render(container); return; }
   container.innerHTML = `<div class="pilha aba-blocos" id="t-estudar">
     <section class="card pilha-sm estudar-busca" role="search">
@@ -41,7 +43,8 @@ export async function render(container, params = []) {
   const lista = container.querySelector('#achados-estudar');
   const conta = container.querySelector('#conta-estudar');
   const blocos = container.querySelector('#blocos-estudar');
-  campo.addEventListener('input', () => {
+  const buscar = () => {
+    ultimaBusca = campo.value;
     const q = campo.value.trim();
     const achados = buscarEstudo(itens, q);
     const buscando = q.length >= 2;
@@ -50,5 +53,8 @@ export async function render(container, params = []) {
     conta.textContent = !buscando ? '' : achados.length
       ? `${achados.length} ${achados.length === 1 ? 'resultado' : 'resultados'}.`
       : 'Nada encontrado no que já foi liberado. Tente outra palavra.';
-  });
+  };
+  campo.addEventListener('input', buscar);
+  campo.value = ctx.voltando ? ultimaBusca : '';
+  buscar();
 }

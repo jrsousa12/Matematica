@@ -131,7 +131,7 @@ export async function render(container, params, ctx) {
     history.replaceState(null, '', '#/perfil');
     abrirExportacao(recarregar);
   }
-  if (params[0] === 'trofeus') { // "Ver no Perfil" do Resultado do chefão
+  if (params[0] === 'trofeus' && !ctx.voltando) { // "Ver no Perfil" do Resultado do chefão
     const sec = container.querySelector('#sec-trofeus');
     sec.open = true;
     setTimeout(() => sec.scrollIntoView({ block: 'center' }), 50); // depois de o router voltar ao topo

@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (25/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste` em 2.52.0 (painel 1.20.2); `main` em 2.26.7 (painel 1.18.3, só correções de segurança sobre a 2.26.5).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) a 2.34.0 (troféu em 3D, 25/12) a 2.35.0 (estrelas do Mapa, 25/12) a 2.36.0 (confete novo, 25/12) e as seguintes até a 2.40.0 (Resultado com rolagem, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `2039eaf`. |
+| App do aluno | **`teste` em 2.53.0 (painel 1.20.2); `main` em 2.26.7 (painel 1.18.3, só correções de segurança sobre a 2.26.5).** A 2.26.6 (lotes de 24/12) as 2.27.0 e 2.28.0 (acabamentos, 25/12), a 2.29.0 (miniaturas, 25/12) a 2.30.0 (figuras na 9N1.5 e na 9N2.1, 25/12) a 2.31.0 (Caderno de campo excluído, 25/12) a 2.31.1 e a 2.32.0 (correções, 25/12) a 2.33.0 (bolinha do Simulado, 25/12) a 2.34.0 (troféu em 3D, 25/12) a 2.35.0 (estrelas do Mapa, 25/12) a 2.36.0 (confete novo, 25/12) e as seguintes até a 2.40.0 (Resultado com rolagem, 25/12) só passam ao principal quando o professor pedir. Para voltar o `main`: anterior em `2039eaf`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
@@ -32,6 +32,24 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 **Sem aluno real até fevereiro ou março de 2027 (professor, 26/12/2026):** ninguém está jogando; pode-se mudar regras, telas e dados do app à vontade, sem cuidar de progresso antigo. Quando a turma começar, volta a valer o cuidado com os dados.
 
 **Checklist de usabilidade no celular: concluído pelo professor em 27/12/2026**, 27 de 27 "ok", nenhum bug e nenhuma anotação. **A passagem do `teste` ao `main` fica para janeiro de 2027 (decisão do professor, 27/12/2026): não propor antes; esperar a ordem dele** (antes: `antes-do-main.mjs` dizendo PODE, `security-review` e `code-review`).
+
+**AJUSTES DE USABILIDADE (pedido do professor, 27/12/2026).** Prévia dos itens 2 a 9 à espera de aprovação, um por vez: https://claude.ai/artifact/3uZyxYH6gRhf9U3qmQitd1 (cópia em `materiais/pranchas-usabilidade/`).
+
+| Nº | Ajuste | Situação |
+| :---: | :--- | :--- |
+| 1 | Voltar ao lugar do último botão tocado, no Perfil e nas outras telas | ✅ app 2.53.0 (`teste`) |
+| 2 | Flashcard gira para mostrar a resposta | Prévia, item 1 |
+| 3 | Missões com botão "Ir" que leva à tarefa | Prévia, item 2 |
+| 4 | Missão extra de recomposição | Prévia, item 3 (regras a validar) |
+| 5 | Troféu clicável, em tela própria e com movimento | Prévia, item 4 |
+| 6 | Brasão clicável, e à vista durante a edição | Prévia, item 5 |
+| 7 | Botões nos itens clicáveis | Prévia, item 6 (escolher A ou B) |
+| 8 | Cartas mais lentas (hoje as 19 acabam antes de 20 semanas; a causa principal é o baú) | Prévia, item 7 (escolher A ou B) |
+| 9 | Aviso de privacidade com o banco de dados | Prévia, item 8 (texto a validar) |
+| 10 | Reformular o laboratório interativo | Plano e prévia próprios, em outra conversa |
+| 11 | Desenvolver os jogos rápidos | Plano e prévia próprios, em outra conversa |
+
+**Feito (app 2.53.0, 27/12/2026, no `teste`): voltar para onde estava.** Pela seta do topo, pelos botões "Voltar" ou pelo voltar do celular, a tela reabre no mesmo lugar, com as mesmas partes abertas (seções do Perfil, bimestre e lista do Mapa, bimestre aberto na Início, busca do Estudar). Pela barra de baixo e depois do Resultado, abre no topo. Testes das partes mexidas passando e as linhas novas 100% cobertas; a bateria completa não rodou.
 
 **Feito (app 2.52.0, painel 1.20.2, 27/12/2026, no `teste`): 3 ajustes nas conquistas** (aprovados pelo professor; continuam 36). (1) Caderno limpo: tirar 10 questões do caderno de erros (cada uma sai depois de 4 acertos na revisão; guardadas em `feitos.caderno`); (2) Volta por cima: não conta férias e recessos (`pausas` do calendário); (3) "5 habilidades" virou "40 habilidades". Ano simulado de novo, só com missões: leve 15 a 18, regular 26 e 27, dedicado 31 e 32 (sem a Galeria); o dedicado chega a 35 a 39 habilidades, então a de 40 pede treino extra.
 
@@ -121,6 +139,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aprovado com tudo A.** **N1 (regras de acesso) feita em 26/12/2026** em `firebase/`, testada no emulador; nada ligado. **N2 feita (app 2.47.0, no `teste`)**: tela do código e envio automático, desligados até os projetos existirem (`js/nuvem/config.js`). **N3 (aba Turma), N4 (trocar de celular e usar dois) e N5 (apagar dados e cópia) feitas**, no `teste`. Próxima: fevereiro, com os projetos criados. Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+000000000i. **Ajustes de usabilidade:** abrir a prévia (https://claude.ai/artifact/3uZyxYH6gRhf9U3qmQitd1) e responder por item: aprovado ou o que mudar; escolher A ou B nos itens 6 (botões) e 7 (cartas). No celular, conferir se o Perfil volta ao lugar certo (app 2.53.0).
 000000000h. **As 21 conquistas novas (app 2.51.0):** Perfil > Conquistas; no Modo de teste > Aluno começando, ler uma lição até o fim e usar um laboratório para ver a contagem subir.
 000000000f. **Conquistas em grade (app 2.50.0, no `teste`):** olhar no celular, no Perfil e ao terminar uma missão.
 000000000d. **Apagar aluno e cópia de segurança (painel 1.20.0, no `teste`):** no mesmo teste do item 000000000c, tocar num nome inventado, abrir "Apagar os dados deste aluno" e baixar uma cópia em Configurações; dizer se ficou claro.

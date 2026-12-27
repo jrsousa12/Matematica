@@ -39,6 +39,7 @@ import { formatarNumero } from './ui/comum.js';
 import { mostrarVoltar } from './ui/topo-voltar.js';
 import { CHEGOU } from './nuvem/envio.js';
 import { marcarAbaDoSimulado } from './ui/aviso-simulado.js';
+import { prepararRolagem, trocouDeTela, manterLugar, reporRolagem, voltando } from './ui/rolagem.js';
 
 const ROTAS = {
   onboarding: { modulo: onboarding, titulo: 'Bem-vindo', barra: false },
@@ -130,10 +131,10 @@ export async function renderizar() {
   mostrarMoedas(rota.barra && nome !== 'loja', execucao);
   container.innerHTML = htmlCarregando();
   try {
-    await rota.modulo.render(container, params, { navegar: irPara });
+    await rota.modulo.render(container, params, { navegar: irPara, voltando: voltando() });
     pronta = true;
     if (execucao !== renderizando) return;
-    window.scrollTo(0, 0);
+    reporRolagem(container); // no topo, ou onde o aluno estava se ele voltou
     if (rota.barra && temPerfil) marcarAbaDoSimulado().catch((e) => console.error(e));
     // Tela que termina de carregar depois de um toque não tira o foco de onde o aluno já está (ex.: um story aberto).
     const foco = document.activeElement;
@@ -146,9 +147,10 @@ export async function renderizar() {
 
 export function iniciarRouter() {
   prepararEstados();
-  window.addEventListener('hashchange', renderizar);
+  prepararRolagem();
+  window.addEventListener('hashchange', (e) => { trocouDeTela(e); renderizar(); });
   window.addEventListener(CHEGOU, () => { // chegou estudo do outro celular: os números da tela mudam
-    if (['home', 'mapa', 'perfil'].includes(lerHash().nome) && !document.querySelector('dialog[open], [role="dialog"]')) renderizar();
+    if (['home', 'mapa', 'perfil'].includes(lerHash().nome) && !document.querySelector('dialog[open], [role="dialog"]')) { manterLugar(); renderizar(); }
   });
   return renderizar();
 }
