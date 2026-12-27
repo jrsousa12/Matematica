@@ -124,3 +124,7 @@ O professor quer que você **revise os textos do app seguindo um modelo que ele 
 3. Na revisão, não mude números, contas, gabaritos, IDs nem figuras. Valem os limites de palavras das lições e as regras da seção 4.
 4. Entregue só o JSON revisado. O Claude Code confere e o professor aprova antes de entrar no app.
 5. Depois de combinado, resuma o modelo aqui nesta seção para as próximas vezes.
+
+## 11. Revisões do professor (27/12/2026)
+
+Todas as revisões são do professor com você. A fila está em `materiais/planejamento-2027.md` ("Fila de revisão com o Gemini"). Devolva só a lista do que mudar (item, texto atual, texto proposto e o motivo); o Claude Code aplica e confere.

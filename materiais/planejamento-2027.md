@@ -205,6 +205,16 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 - **Diagnóstica no app (item 4 da ordem proposta): adiada para fevereiro de 2027**, por decisão do professor. Não propor antes.
 - **Calendário 2027 (item 5): também adiado para fevereiro de 2027**, por decisão do professor.
 
+## Fila de revisão com o Gemini (desde 27/12/2026)
+
+**Decisão do professor (27/12/2026): todas as revisões são feitas por ele com o Gemini.** O que precisar de revisão entra nesta tabela; revisado, o professor avisa, o Claude aplica as mudanças e marca aqui.
+
+| O que revisar | Onde está | Prazo | Situação |
+| :--- | :--- | :--- | :---: |
+| Jogos do 1º bimestre (J1): Decida rápido, Classifique e Qual é? em 8 habilidades | `materiais/lotes/jogos-1bim.md` | antes de passar ao `main` | pendente |
+| Textos e desafios dos 12 laboratórios (L1 a L6) | `app-matematica-9ano/js/motor/lab-*.js` | antes de passar ao `main` | pendente |
+| Fichas do pacote de 20/12 dos bimestres 2 a 4 | `materiais/lotes/` (ver o Panorama do `HANDOFF.md`) | até 3 semanas antes de cada bimestre | pendente |
+
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
 
 **Feito, da ordem de 23/12:** item 1 (contas conferidas), item 2 (lições das 59 habilidades), item 3 (fichas do 1º bimestre revisadas e corrigidas) e item 6 (passagem ao `main`, app 2.26.3 e painel 1.18.0). Refinamento visual completo: figuras nas lições do 1º bimestre, astronauta nas telas, acessórios, selos, álbum e cartas.

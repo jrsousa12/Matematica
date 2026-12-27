@@ -39,6 +39,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 ## Decisões tomadas (não estão explícitas na especificação)
 
+- **Revisões (27/12/2026):** todas as revisões (questões, lições, jogos, laboratórios e textos) são do professor com o Gemini. O Claude confere regras e contas e põe o que falta revisar em `materiais/planejamento-2027.md`, "Fila de revisão com o Gemini". Conteúdo novo vai ao `teste` e só passa ao `main` depois da revisão.
 - **Segurança (26/12/2026, app 2.46.0 e painel 1.18.2):** tudo que vem de arquivo passa por `esc` (que troca também aspas) antes de ir para a tela; número que o app ou o painel mostra é conferido na importação e na restauração (`export/restaurar-2.js`). CSP em cada `index.html`: script só do próprio site; o script de tema do app é liberado por hash (mudou o script, `tests/seguranca-csp.test.mjs` pede o hash novo). Não usar `onclick` nem outro evento escrito no HTML. Campo novo na exportação entra no `e2e-painel-seguranca.mjs`. O professor pediu a recomendação do Penegui (Davi Mikael): não há publicação dele sobre este caso; seguiu-se o padrão OWASP. Aceitos como limite do app sem servidor: códigos conferidos no aparelho e exportação sem assinatura. jsPDF 2.5.2 tem falhas publicadas em funções que o painel não usa (imagem, HTML, formulário): atualizar quando passar a usá-las.
 
 - **Curiosidade do dia (26/12/2026, app 2.45.0):** janela (`<dialog>`) na Início com o astronauta; marca o dia só quando o aluno fecha (`mat9_curiosidade_vista`, por aluno); não abre por cima de baú, story ou folha. Nos testes de tela, `novaPessoa` fecha a janela quando ela atrapalha um toque (`curiosidade: true` desliga isso).
@@ -286,6 +287,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **27/12, app 2.58.0 (`teste`), J1:** jogos do 1º bimestre (Decida rápido, Classifique e Qual é? nas 8 habilidades sem jogo), à espera da revisão com o Gemini (`materiais/lotes/jogos-1bim.md`).
 - **27/12, app 2.57.0 (`teste`), J3:** partida nova nos 6 jogos (abertura com habilidade e contagem, erros no fim e treino). `motor/jogo-abertura.js`, `ui/jogo-abertura.js`, `ui/jogo-fim.js`.
 - **27/12, prévia da J2 dos jogos rápidos (sem código):** abertura com escolha da habilidade, erros explicados no fim e treino dos erros, à espera da aprovação (`materiais/pranchas-jogos/`).
 - **26/12, só registros:** os 3 limites do apagar viraram aviso "ATENÇÃO: NÃO APAGAR" no `HANDOFF.md` e no `firebase/LEIA.md`, com a regra no `CLAUDE.md` e um item de janeiro de 2028 na lista do professor.

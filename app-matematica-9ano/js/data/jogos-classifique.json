@@ -1,6 +1,6 @@
 {
  "versao": "2027.0.1",
- "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.7). Cada conjunto tem uma habilidade (só aparece depois que ela é liberada), as caixas e os itens, cada um com a caixa certa.",
+ "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.7). Cada conjunto tem uma habilidade (só aparece depois que ela é liberada), as caixas e os itens, cada um com a caixa certa. J1 (1º bimestre, 27/12/2026): o que é das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11 e 9N2.4 aguarda a revisão do professor com o Gemini (materiais/lotes/jogos-1bim.md).",
  "conjuntos": [
   {
    "id": "numeros",
@@ -286,6 +286,110 @@
      "texto": "Trapézio",
      "caixa": "n"
     }
+   ]
+  },
+  {
+   "id": "meio", "habilidade": "9N1.7",
+   "titulo": "Menos que metade, metade ou mais?",
+   "dica": "Compare o número de cima com a metade do de baixo.",
+   "caixas": [{ "id": "a", "rotulo": "Menor que 1/2" }, { "id": "b", "rotulo": "Igual a 1/2" }, { "id": "c", "rotulo": "Maior que 1/2" }],
+   "itens": [
+    { "texto": "1/3", "caixa": "a" },
+    { "texto": "2/5", "caixa": "a" },
+    { "texto": "3/8", "caixa": "a" },
+    { "texto": "1/4", "caixa": "a" },
+    { "texto": "4/9", "caixa": "a" },
+    { "texto": "2/7", "caixa": "a" },
+    { "texto": "2/4", "caixa": "b" },
+    { "texto": "3/6", "caixa": "b" },
+    { "texto": "5/10", "caixa": "b" },
+    { "texto": "4/8", "caixa": "b" },
+    { "texto": "6/12", "caixa": "b" },
+    { "texto": "10/20", "caixa": "b" },
+    { "texto": "2/3", "caixa": "c" },
+    { "texto": "3/5", "caixa": "c" },
+    { "texto": "5/8", "caixa": "c" },
+    { "texto": "3/4", "caixa": "c" },
+    { "texto": "5/9", "caixa": "c" },
+    { "texto": "4/7", "caixa": "c" }
+   ]
+  },
+  {
+   "id": "equivalentes", "habilidade": "9N1.8",
+   "titulo": "A qual fração cada uma é equivalente?",
+   "dica": "Simplifique: divida em cima e embaixo pelo mesmo número.",
+   "caixas": [{ "id": "a", "rotulo": "1/2" }, { "id": "b", "rotulo": "2/3" }, { "id": "c", "rotulo": "3/4" }],
+   "itens": [
+    { "texto": "4/8", "caixa": "a" },
+    { "texto": "7/14", "caixa": "a" },
+    { "texto": "9/18", "caixa": "a" },
+    { "texto": "12/24", "caixa": "a" },
+    { "texto": "15/30", "caixa": "a" },
+    { "texto": "50/100", "caixa": "a" },
+    { "texto": "4/6", "caixa": "b" },
+    { "texto": "6/9", "caixa": "b" },
+    { "texto": "8/12", "caixa": "b" },
+    { "texto": "10/15", "caixa": "b" },
+    { "texto": "14/21", "caixa": "b" },
+    { "texto": "20/30", "caixa": "b" },
+    { "texto": "6/8", "caixa": "c" },
+    { "texto": "9/12", "caixa": "c" },
+    { "texto": "12/16", "caixa": "c" },
+    { "texto": "15/20", "caixa": "c" },
+    { "texto": "21/28", "caixa": "c" },
+    { "texto": "75/100", "caixa": "c" }
+   ]
+  },
+  {
+   "id": "primos", "habilidade": "9N1.11",
+   "titulo": "Primo ou composto?",
+   "dica": "Primo só se divide por 1 e por ele mesmo.",
+   "caixas": [{ "id": "p", "rotulo": "Primo" }, { "id": "c", "rotulo": "Composto" }],
+   "itens": [
+    { "texto": "2", "caixa": "p" },
+    { "texto": "3", "caixa": "p" },
+    { "texto": "5", "caixa": "p" },
+    { "texto": "7", "caixa": "p" },
+    { "texto": "13", "caixa": "p" },
+    { "texto": "19", "caixa": "p" },
+    { "texto": "23", "caixa": "p" },
+    { "texto": "31", "caixa": "p" },
+    { "texto": "37", "caixa": "p" },
+    { "texto": "4", "caixa": "c" },
+    { "texto": "6", "caixa": "c" },
+    { "texto": "9", "caixa": "c" },
+    { "texto": "15", "caixa": "c" },
+    { "texto": "21", "caixa": "c" },
+    { "texto": "25", "caixa": "c" },
+    { "texto": "27", "caixa": "c" },
+    { "texto": "33", "caixa": "c" },
+    { "texto": "35", "caixa": "c" }
+   ]
+  },
+  {
+   "id": "porcentagens", "habilidade": "9N2.3",
+   "titulo": "Qual porcentagem é igual?",
+   "dica": "Transforme em centésimos.",
+   "caixas": [{ "id": "a", "rotulo": "25%" }, { "id": "b", "rotulo": "50%" }, { "id": "c", "rotulo": "75%" }],
+   "itens": [
+    { "texto": "1/4", "caixa": "a" },
+    { "texto": "0,25", "caixa": "a" },
+    { "texto": "25/100", "caixa": "a" },
+    { "texto": "2/8", "caixa": "a" },
+    { "texto": "5/20", "caixa": "a" },
+    { "texto": "10/40", "caixa": "a" },
+    { "texto": "1/2", "caixa": "b" },
+    { "texto": "0,5", "caixa": "b" },
+    { "texto": "50/100", "caixa": "b" },
+    { "texto": "4/8", "caixa": "b" },
+    { "texto": "0,50", "caixa": "b" },
+    { "texto": "15/30", "caixa": "b" },
+    { "texto": "3/4", "caixa": "c" },
+    { "texto": "0,75", "caixa": "c" },
+    { "texto": "75/100", "caixa": "c" },
+    { "texto": "6/8", "caixa": "c" },
+    { "texto": "15/20", "caixa": "c" },
+    { "texto": "30/40", "caixa": "c" }
    ]
   }
  ]

@@ -12,6 +12,11 @@ await P.abrir('#/jogos');
 await page.waitForSelector('#t-jogos');
 
 // Decida rápido (F8.3): sem habilidade liberada, avisa; liberando as três, joga uma partida de 10
+// (desde a J1 o 1º bimestre tem conteúdo: para ver o jogo fechado, o calendário fica vazio)
+await page.evaluate(async () => {
+  const { salvarCalendario } = await import('./js/db/hab-repo.js');
+  await salvarCalendario({ versao: 'teste', habilidades: [] });
+});
 await page.click('a[data-jogo=decida]');
 await page.waitForSelector('text=Este jogo abre em breve');
 ok(true, 'Decida rápido sem habilidade liberada avisa em vez de abrir vazio');
