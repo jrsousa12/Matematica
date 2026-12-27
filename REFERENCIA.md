@@ -289,6 +289,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 - **26/12, prévia da aba Turma do painel (N3):** entrar com o Google, lista da chamada, termo, códigos, receber e respostas para conferir; a aprovar. Sem código.
 - **26/12, prévia da N5 do Firebase (sem código):** apagar aluno, apagar turma e lembrete da cópia de segurança, à espera da aprovação (`materiais/pranchas-apagar-dados/`).
 - **26/12, testes (sem mudar o app):** `e2e-aluno` e `responderSessao` esperam a tela e o fim da sessão, não um tempo fixo; a medição guarda a mensagem do teste que falha em `ferramentas/saida/cobertura/falhas-e2e.txt`. Bateria completa da 2.48.0 passou.
+- **27/12, regra:** revisão pedagógica é do professor com o Gemini; o Claude só confere as regras e corrige. Análise das conquistas com ano simulado: ver HANDOFF.
 - **27/12, checklist de usabilidade no celular:** 27 de 27 itens "ok" pelo professor, nenhum bug. Decisão: a passagem ao `main` fica para janeiro de 2027.
 - **27/12, app 2.51.0 e painel 1.20.1 (`teste`):** 36 conquistas em 5 grupos (21 novas), config `feitos` na exportação, janela "Nova conquista!" fora da sessão. Decisões: sem conquista de rapidez, de horário nem de comparação entre alunos; lição conta lida até o fim; laboratório conta quando o aluno mexe.
 - **27/12, prévia das 15 conquistas novas e 6 opcionais:** `materiais/pranchas-conquistas/`, a aprovar; nada no app.
