@@ -296,7 +296,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
 - **28/12, app 3.2.0 e painel 1.22.0 (`teste`):** revisão dos textos com o Gemini (12 correções em laboratórios, passo a passo e atividades abertas); os dois pilotos publicados no `teste`.
-- **28/12, app 3.1.0 (`teste`):** 36 medalhas novas das conquistas, V3.3 do professor (`js/ui/medalhas/`, `ferramentas/gerar-medalhas.mjs`; saíram `conquistas-pecas.js` e `conquistas-simbolos.js`). https://claude.ai/artifact/6hguGthtynD1KwwTax5Shc
+- **28/12, app 3.1.0 (`main`):** 36 medalhas novas das conquistas, V3.3 do professor (`js/ui/medalhas/`, `ferramentas/gerar-medalhas.mjs`; saíram `conquistas-pecas.js` e `conquistas-simbolos.js`). https://claude.ai/artifact/6hguGthtynD1KwwTax5Shc
 - **28/12, app 3.0.0 e painel 1.21.1 (`main`):** passagem ao principal por ordem do professor, com o `antes-do-main` dizendo PODE; 9 correções da revisão de código. Número 3.0.0 escolhido por ele. Anterior: `2a00e5b`.
 - **28/12, app 2.69.0 (`teste`):** linhas finas e escuras nos desenhos dos ícones, símbolos e miniaturas (`js/ui/traco-fino.js`).
 - **28/12:** prévia das linhas finas nos desenhos dos ícones (pedido do professor) em `materiais/pranchas-icones-finos/`, https://claude.ai/artifact/TmdjHPiuSJj97jJFbSSXgF. Nada mudou no app.

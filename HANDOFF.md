@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (25/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste`: app 3.1.0 (28/12/2026, medalhas novas das conquistas), esperando o professor olhar. `main`: app 3.0.0. Painel 1.21.1 nos dois.** A 3.0.0 foi passada ao principal por ordem do professor, com o `antes-do-main` dizendo PODE (27.516 de 27.516 linhas executadas) (antes: app 2.65.0). No principal só aparece o visual Constelação. Para voltar o `main`: anterior em `2a00e5b`. |
+| App do aluno | **`teste`: app 3.2.0 e painel 1.22.0 (28/12/2026, textos revisados, passo a passo e atividades abertas), esperando o professor olhar. `main`: app 3.1.0 e painel 1.21.1 (medalhas novas), passado em 28/12/2026 por ordem do professor (`8e7b4c4`; `antes-do-main` PODE, 27.535 de 27.535 linhas). Para voltar o `main`: `ab342f2`.** A 3.0.0 foi passada ao principal por ordem do professor, com o `antes-do-main` dizendo PODE (27.516 de 27.516 linhas executadas) (antes: app 2.65.0). No principal só aparece o visual Constelação.  |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. **Toda revisão é do professor com o Gemini**: fila em `materiais/planejamento-2027.md`. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
@@ -51,7 +51,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Feito (app 3.2.0 e painel 1.22.0, 28/12/2026, no `teste`): revisão dos textos com o Gemini aplicada.** 7 fichas revisadas pelo professor (`materiais/revisoes/revisao-gemini-2026-12-28.md`): 12 das 13 correções entraram (a do enunciado de 9A1.1_q010 não precisa, o app já mostra as frações em pé). Notas opcionais não aplicadas. Com isso, "Ver passo a passo" (10 questões da 9N1.5 e da 9A1.1) e "Explicar" (8 atividades do 1º bimestre) aparecem no app de teste.
 
-**Feito (app 3.1.0, 28/12/2026, no `teste`): 36 medalhas novas das conquistas (pacote V3.3 do professor).** 5 graus: bronze 10, prata 13, ouro 9, lendária 3 e cósmica 1; as regras e os nomes não mudaram. O desenho original fica em `materiais/medalhas-v3-3/`; `node ferramentas/gerar-medalhas.mjs` grava os SVG prontos em `js/ui/medalhas/`. Movimento só em ouro, lendária e cósmica; tudo parado quando falta ganhar, com animações desligadas ou no modo leve. Prévia: https://claude.ai/artifact/6hguGthtynD1KwwTax5Shc (cópia em `materiais/pranchas-conquistas-v3-3/`).
+**Feito (app 3.1.0, 28/12/2026, no `main`): 36 medalhas novas das conquistas (pacote V3.3 do professor).** 5 graus: bronze 10, prata 13, ouro 9, lendária 3 e cósmica 1; as regras e os nomes não mudaram. O desenho original fica em `materiais/medalhas-v3-3/`; `node ferramentas/gerar-medalhas.mjs` grava os SVG prontos em `js/ui/medalhas/`. Movimento só em ouro, lendária e cósmica; tudo parado quando falta ganhar, com animações desligadas ou no modo leve. Prévia: https://claude.ai/artifact/6hguGthtynD1KwwTax5Shc (cópia em `materiais/pranchas-conquistas-v3-3/`).
 
 **Feito (app 3.0.0 e painel 1.21.1, 28/12/2026, no `main`): passagem ao principal** com linhas finas, passo a passo e atividades abertas (os dois últimos só aparecem quando o professor aprovar os textos). Antes dela, `code-review` com 9 pontos corrigidos (reescrita com campo vazio, envio recusado, restauração, correção mudada em outro computador, recebimento com internet que cai, resposta nova no meio da correção, aluno apagado só da nuvem, −2² no conferidor, módulo no conversor) e revisão de segurança sem achados.
 
@@ -181,7 +181,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **LISTA DO PROFESSOR (o que depende só dele):**
 Resumo do que dá para fazer agora, marcável: `materiais/o-que-fazer-agora.md` (28/12/2026).
 000000000z. **Passo a passo e atividades abertas (app 3.2.0, no `teste`):** abrir no celular uma questão da 9N1.5, tocar em "Ver passo a passo" na correção, e responder uma atividade em "Explicar"; dizer se passam ao principal.
-000000000y. **Medalhas novas (app 3.1.0, no `teste`):** olhar no celular, no Perfil > Conquistas (claro e escuro), e dizer se passam ao principal.
+000000000y. **Medalhas novas (app 3.1.0):** olhar no celular, no Perfil > Conquistas (claro e escuro).
 000000000x. **Linhas finas nos ícones (app 3.0.0):** olhar no celular, nos temas claro e escuro.
 000000000w. **Contorno fino (app 3.0.0):** olhar no celular, nos temas claro e escuro.
 000000000v. **Ler o termo da LGPD de novo:** ganhou "as respostas escritas nas atividades abertas" (`painel-professor-9ano/documentos/termo-lgpd.pdf`).
