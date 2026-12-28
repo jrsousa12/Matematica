@@ -287,6 +287,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **28/12:** lista do que o professor pode fazer agora (`materiais/o-que-fazer-agora.md`); fila do Gemini atualizada.
 - **28/12, app 2.65.0 e painel 1.20.4 (`main`):** passagem ao principal por ordem do professor, com o `antes-do-main` dizendo PODE; entraram os jogos J1 a J6 e a beleza uniforme U1 a U5.
 - **28/12, app 2.65.0 (`teste`), U5:** cartas e figurinhas que faltam em sombra do próprio desenho (`js/ui/colecao/sombra.js`), próxima carta no alto, Configurações em 6 grupos com chave liga e desliga (`js/ui/ajuste-peca.js`; o teste lê `aria-checked`, não mais `data-valor`) e 17 ícones pequenos refeitos (`js/ui/icones-ceu.js`). Prévia em `materiais/pranchas-trancados/`.
 - **27/12, app 2.60.0 (`teste`), J5:** jogos do 3º bimestre (Decida rápido, Classifique e Qual é? nas 13 habilidades sem jogo), à espera da revisão com o Gemini (`materiais/lotes/jogos-3bim.md`).

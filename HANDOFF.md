@@ -165,6 +165,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aprovado com tudo A.** **N1 (regras de acesso) feita em 26/12/2026** em `firebase/`, testada no emulador; nada ligado. **N2 feita (app 2.47.0, no `teste`)**: tela do código e envio automático, desligados até os projetos existirem (`js/nuvem/config.js`). **N3 (aba Turma), N4 (trocar de celular e usar dois) e N5 (apagar dados e cópia) feitas**, no `teste`. Próxima: fevereiro, com os projetos criados. Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+Resumo do que dá para fazer agora, marcável: `materiais/o-que-fazer-agora.md` (28/12/2026).
 000000000s. **Cartas, Álbum e Configurações (app 2.65.0, no `teste`):** olhar no celular as cartas e figurinhas em sombra, a tela Configurações e os ícones pequenos.
 000000000r. **Telas novas (app 2.64.0, no `teste`):** olhar no celular Extras, Glossário, Tabelas, Simulado e uma Habilidade, e conferir os símbolos em `materiais/glossario-simbolos.md`.
 000000000q. **Símbolos das habilidades (app 2.63.0, no `teste`):** olhar no celular a trilha, Lições, Colinhas e Treino relâmpago.
