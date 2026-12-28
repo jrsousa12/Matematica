@@ -18,7 +18,7 @@ export const PARES = {
   simples: quadro([12, 18, 24, 30].map((a, i) => caixa(6 + i * 10, 42 - a, 7, a, 'ci', 1.5)).join('')), composto: quadro([12, 18, 26, 38].map((a, i) => caixa(6 + i * 10, 42 - a, 7, a, 'la', 1.5)).join('')),
   media: quadro(forma('M24 27l6 12H18z', 'ro') + risco('M7 26h34', '', 3.2) + bola(13, 20, 4.2, 'ci') + bola(24, 20, 4.2, 'ci') + bola(35, 20, 4.2, 'ci')),
   mediana: quadro([[7, 3], [15, 4], [24, 5.5], [33.5, 6.5]].slice(0, 2).map(([x, r]) => bola(x, 24, r, 'ci')).join('') + bola(24, 24, 5.5, 'co') + bola(34, 24, 3.8, 'ci') + bola(42, 24, 3, 'ci') + risco('M24 10v5M24 33v5', 'co', 3)),
-  moda: quadro(bola(10, 36, 4.6, 'ci') + bola(24, 36, 4.6, 'co') + bola(24, 25, 4.6, 'co') + bola(24, 14, 4.6, 'co') + bola(38, 36, 4.6, 'ci')),
+  moda: quadro(caixa(6, 29, 10, 11, 'ci', 1.5) + caixa(19, 18, 10, 22, 'co', 1.5) + caixa(32, 24, 10, 16, 'ci', 1.5) + risco('M4 41h40', '', 2.6) + estrela(24, 9.5, 7.5, 'am', 2)),
   perimetro: quadro('<rect x="8" y="11" width="32" height="26" fill="none" stroke="var(--ic-coral)" stroke-width="4.5" stroke-dasharray="7 4"/>'), area: quadro(caixa(8, 11, 32, 26, 'am', 2) + risco('M18.7 11v26M29.3 11v26M8 24h32', '', 1.8)), volume: quadro(D.caixote)
 };
 export { iconeIlustrado, quadro };
