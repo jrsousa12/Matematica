@@ -59,11 +59,11 @@ test('função: desafios conferidos em todos os valores', () => {
   });
   assert.deepEqual(certas, [['f(x) = −2x + 3'], ['f(x) = 3x − 1'], ['f(x) = −x² + 4x − 3', 'f(x) = x² − 4x + 3']]);
   F.DESAFIOS[1].pontos.forEach(([x, y]) => assert.equal(F.valor(reta(3, -1), x), y));
-  assert.match(F.DESAFIOS[0].errado(reta(0, 3)), /deitada/); assert.match(F.DESAFIOS[0].errado(reta(1, 3)), /sobe 1/); assert.match(F.DESAFIOS[0].errado(reta(-1, 3)), /desce 1/);
+  assert.match(F.DESAFIOS[0].errado(reta(0, 3)), /fica deitada\.$/); assert.match(F.DESAFIOS[0].errado(reta(1, 3)), /sobe 1 a cada passo\.$/); assert.match(F.DESAFIOS[0].errado(reta(-1, 3)), /desce 1/);
 });
 
 test('2º grau: as raízes voltam pela equação que formaram', () => {
   for (let r = -5; r <= 5; r++) for (let s = -5; s <= 5; s++) assert.deepEqual(F.raizes(G.coeficientes({ r, s })), [...new Set([r, s])].sort((a, b) => a - b).map((v) => v || 0));
   assert.deepEqual([G.equacao({ r: -1, s: 3 }), G.equacao({ r: 2, s: -2 }), G.equacao({ r: 0, s: 0 })], ['x² − 2x − 3 = 0', 'x² − 4 = 0', 'x² = 0']);
-  assert.match(G.fraseRaizes({ r: 2, s: 2 }), /Δ = 0.*x = 2/); assert.match(G.fraseRaizes({ r: 0, s: -3 }), /Soma: −3.*Produto: 0,.*Δ = 9/);
+  assert.match(G.fraseRaizes({ r: 2, s: 2 }), /Δ = 0.*x = 2/); assert.match(G.fraseRaizes({ r: 0, s: -3 }), /Com a = 1, a soma é −3.*produto é 0,.*Δ = 9/);
 });

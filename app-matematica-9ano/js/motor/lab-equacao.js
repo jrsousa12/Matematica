@@ -64,5 +64,5 @@ const conferir = (m, n, x) => `${m} × ${x}${n ? ` ${n < 0 ? '−' : '+'} ${Math
 export const DESAFIOS = [
   desafio({ a: 3, b: 5, c: 0, d: 20 }, 'Primeiro saiu o 5, depois o 3.'),
   desafio({ a: 5, b: 3, c: 2, d: 15 }, 'O x ficou de um lado só.'),
-  desafio({ a: 4, b: -7, c: 2, d: 5 }, 'Para tirar o − 7, somou 7.')
+  desafio({ a: 4, b: -7, c: 2, d: 5 }, 'Para tirar o −7, somou 7.')
 ];

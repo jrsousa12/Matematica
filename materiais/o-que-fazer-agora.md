@@ -1,28 +1,20 @@
 # O que você pode fazer agora (28/12/2026)
 
-App dos alunos: 3.0.0; app de teste: 3.1.0, com as medalhas novas (linhas finas nos botões e nos ícones; passo a passo e atividades abertas aparecem quando você aprovar os textos). Nada daqui é urgente: a turma começa em 2027.
+App dos alunos: 3.1.0. App de teste: 3.2.0, com os textos revisados, o passo a passo e as atividades abertas. Nada daqui é urgente: a turma começa em 2027.
 Marque o que fizer e conte o resultado ao Claude.
 
 ## 1. Revisões com o Gemini
 
 Faça uma ficha por vez e traga a resposta para o Claude aplicar.
 
-- [ ] Passo a passo, 10 questões: `materiais/lotes/passos-piloto.md` (a mensagem pronta está no começo da ficha)
-- [ ] Atividades abertas, 8 do 1º bimestre: `materiais/lotes/abertas-piloto.md` (a mensagem pronta está no começo da ficha)
-- [ ] Textos dos 12 laboratórios: `materiais/lotes/textos-laboratorios.md` (a mensagem pronta está no começo da ficha)
-- [ ] Jogos do 1º bimestre: `materiais/lotes/jogos-1bim.md`
-- [ ] Jogos do 2º bimestre: `materiais/lotes/jogos-2bim.md`
-- [ ] Jogos do 3º bimestre: `materiais/lotes/jogos-3bim.md`
-- [ ] Jogos do 4º bimestre: `materiais/lotes/jogos-4bim.md`
+As 7 fichas de passo a passo, atividades abertas, laboratórios e jogos já foram revisadas e aplicadas (28/12). Falta só:
+
 - [ ] Questões do pacote de 20/12, bimestres 2 a 4: `materiais/lotes/*-pacote-2026-12-20.md` (até 3 semanas antes de cada bimestre)
-
-Mensagem para os jogos (troque o número do bimestre e copie):
-
-> Sou professor de Matemática do 9º ano. Leia no projeto o arquivo `materiais/lotes/jogos-1bim.md`. Para cada item, confira se o texto é claro para o 9º ano, se há uma única resposta certa e se o porquê ensina. Não reescreva o que está bom e não use emojis. Devolva só uma tabela do que mudar, com as colunas: habilidade, item, texto atual, texto proposto e motivo.
 
 ## 2. Testes no celular (app principal)
 
-- [ ] Medalhas novas das conquistas (Perfil > Conquistas, app de teste) e dizer se passam ao principal
+- [ ] Medalhas novas das conquistas (Perfil > Conquistas)
+- [ ] App de teste: "Ver passo a passo" numa questão da 9N1.5 e uma atividade em "Explicar"; dizer se passam ao principal
 - [ ] Contorno fino nos botões e nos desenhos dos ícones, claro e escuro
 - [ ] Cartas, Álbum, Configurações e ícones pequenos
 - [ ] Extras, Glossário, Tabelas, Simulado e uma habilidade (símbolos em `materiais/glossario-simbolos.md`)

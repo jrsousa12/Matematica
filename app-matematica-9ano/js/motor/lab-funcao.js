@@ -55,7 +55,7 @@ export const DESAFIOS = [
   { texto: 'Monte a reta que corta o eixo y em 3 e desce 2 a cada passo para a direita.', comeco: { tipo: 'reta', a: 1, b: 0, c: 0 },
     ok: (p) => p.a === -2 && p.b === 3,
     certo: () => 'f(x) = −2x + 3. O b é onde corta o eixo y, e o a diz quanto sobe ou desce.',
-    errado: (p) => (p.b !== 3 ? `A sua reta corta o eixo y em ${numero(p.b)}.` : `A sua reta ${p.a > 0 ? `sobe ${p.a}` : p.a < 0 ? `desce ${-p.a}` : 'fica deitada'} a cada passo.`) },
+    errado: (p) => (p.b !== 3 ? `A sua reta corta o eixo y em ${numero(p.b)}.` : `A sua reta ${p.a > 0 ? `sobe ${p.a} a cada passo` : p.a < 0 ? `desce ${-p.a} a cada passo` : 'fica deitada'}.`) },
   { texto: 'Monte a reta que passa pelos pontos (0, −1) e (2, 5).', comeco: { tipo: 'reta', a: 1, b: 1, c: 0 }, pontos: [[0, -1], [2, 5]],
     ok: (p) => p.a === 3 && p.b === -1,
     certo: () => 'De x = 0 a x = 2, o y subiu 6: são 3 por passo. f(x) = 3x − 1.',

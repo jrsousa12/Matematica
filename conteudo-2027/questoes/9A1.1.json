@@ -42,7 +42,69 @@
         "valorX": 5
       },
       "descricao": "Balança em equilíbrio. Prato da esquerda: 3 caixa(s) x e um peso de 4. Prato da direita: um peso de 19."
-    }
+    },
+    "resolucao": [
+      {
+        "texto": "Os dois pratos pesam igual: três caixas x mais 4 é o mesmo que 19.",
+        "conta": "3x + 4 = 19",
+        "figura": {
+          "molde": "balanca",
+          "dados": {
+            "esquerda": [
+              "x",
+              "x",
+              "x",
+              4
+            ],
+            "direita": [
+              19
+            ],
+            "valorX": 5
+          },
+          "descricao": "Balança em equilíbrio: três caixas x e um peso de 4 de um lado; um peso de 19 do outro."
+        }
+      },
+      {
+        "texto": "Tire 4 dos dois pratos. A balança continua em equilíbrio.",
+        "conta": "3x = 15",
+        "figura": {
+          "molde": "balanca",
+          "dados": {
+            "esquerda": [
+              "x",
+              "x",
+              "x"
+            ],
+            "direita": [
+              15
+            ],
+            "valorX": 5
+          },
+          "descricao": "Balança em equilíbrio: três caixas x de um lado; um peso de 15 do outro."
+        }
+      },
+      {
+        "texto": "Divida os dois lados por 3 e fique com uma caixa só.",
+        "conta": "x = 5",
+        "figura": {
+          "molde": "balanca",
+          "dados": {
+            "esquerda": [
+              "x"
+            ],
+            "direita": [
+              5
+            ],
+            "valorX": 5
+          },
+          "descricao": "Balança em equilíbrio: uma caixa x de um lado; um peso de 5 do outro."
+        }
+      },
+      {
+        "texto": "Confira: troque x por 5 na equação do começo.",
+        "conta": "3 × 5 + 4 = 19"
+      }
+    ]
   },
   {
     "id": "9A1.1_q002",
@@ -123,7 +185,33 @@
       "A": "Ao passar −9 para a direita, ele vira +9 (5 + 9 = 14).",
       "B": "−4 ÷ 2 seria −2, mas 5 + 9 = +14.",
       "C": "14 é o valor de 2x; faltou dividir por 2."
-    }
+    },
+    "resolucao": [
+      {
+        "texto": "Queremos deixar os termos com x de um lado e os números do outro.",
+        "conta": "6x − 9 = 4x + 5"
+      },
+      {
+        "texto": "Subtraia 4x dos dois lados.",
+        "conta": "2x − 9 = 5"
+      },
+      {
+        "texto": "Some 9 aos dois lados.",
+        "conta": "2x = 14"
+      },
+      {
+        "texto": "Divida os dois lados por 2.",
+        "conta": "x = 7"
+      },
+      {
+        "texto": "Confira o lado esquerdo com x igual a 7.",
+        "conta": "6 × 7 − 9 = 33"
+      },
+      {
+        "texto": "O lado direito dá o mesmo valor. A raiz está certa.",
+        "conta": "4 × 7 + 5 = 33"
+      }
+    ]
   },
   {
     "id": "9A1.1_q005",
@@ -231,7 +319,29 @@
       "B": "20/3 + 20/2 ≠ 10.",
       "C": "6 é o MMC dos denominadores, não o valor de x.",
       "D": "15/3 + 15/2 = 5 + 7,5 = 12,5 ≠ 10."
-    }
+    },
+    "resolucao": [
+      {
+        "texto": "Para tirar as frações, procure um número que 3 e 2 dividem. O menor é 6.",
+        "conta": "<span class=\"frac\"><span>x</span><span>3</span></span> + <span class=\"frac\"><span>x</span><span>2</span></span> = 10"
+      },
+      {
+        "texto": "Multiplique todos os termos por 6, inclusive o 10. Seis terços de x são 2x, e seis meios de x são 3x.",
+        "conta": "2x + 3x = 60"
+      },
+      {
+        "texto": "Some os termos com x.",
+        "conta": "5x = 60"
+      },
+      {
+        "texto": "Divida os dois lados por 5.",
+        "conta": "x = 12"
+      },
+      {
+        "texto": "Confira trocando x por 12 na equação do começo.",
+        "conta": "<span class=\"frac\"><span>12</span><span>3</span></span> + <span class=\"frac\"><span>12</span><span>2</span></span> = 10"
+      }
+    ]
   },
   {
     "id": "9A1.1_q009",
@@ -285,7 +395,33 @@
       "A": "(2·7 − 1)/4 = 13/4 ≠ 12/3.",
       "C": "Ao multiplicar cruzado, lembre de multiplicar os dois termos de cada numerador.",
       "D": "6x − 4x = 2x e 20 + 3 = 23; 23 ÷ 2 = 11,5."
-    }
+    },
+    "resolucao": [
+      {
+        "texto": "São duas frações iguais. Multiplique cruzado: cada numerador pelo denominador do outro lado.",
+        "conta": "3(2x − 1) = 4(x + 5)"
+      },
+      {
+        "texto": "Tire os parênteses: o número de fora multiplica todos os termos de dentro.",
+        "conta": "6x − 3 = 4x + 20"
+      },
+      {
+        "texto": "Subtraia 4x dos dois lados.",
+        "conta": "2x − 3 = 20"
+      },
+      {
+        "texto": "Some 3 aos dois lados.",
+        "conta": "2x = 23"
+      },
+      {
+        "texto": "Divida os dois lados por 2. A raiz pode ter vírgula.",
+        "conta": "x = 11,5"
+      },
+      {
+        "texto": "Confira com x igual a 11,5: o lado esquerdo dá 22 ÷ 4 = 5,5, e o direito dá 16,5 ÷ 3 = 5,5.",
+        "conta": "5,5 = 5,5"
+      }
+    ]
   },
   {
     "id": "9A1.1_q011",
@@ -1410,7 +1546,50 @@
           ]
         ]
       }
-    }
+    },
+    "resolucao": [
+      {
+        "texto": "A taxa fixa de R$ 20 é paga uma vez só. Os R$ 30 são pagos em cada hora, e x é o número de horas.",
+        "conta": "20 + 30x = 110",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Serviço",
+            "cabecalho": [
+              "Item",
+              "Valor"
+            ],
+            "linhas": [
+              [
+                "Taxa fixa",
+                "R$ 20"
+              ],
+              [
+                "Por hora",
+                "R$ 30"
+              ],
+              [
+                "Total",
+                "R$ 110"
+              ]
+            ]
+          },
+          "descricao": "Tabela do serviço: taxa fixa de 20 reais, 30 reais por hora e total de 110 reais."
+        }
+      },
+      {
+        "texto": "Tire a taxa fixa dos dois lados. Sobra só o que foi pago pelas horas.",
+        "conta": "30x = 90"
+      },
+      {
+        "texto": "Divida os dois lados por 30. O serviço durou 3 horas.",
+        "conta": "x = 3"
+      },
+      {
+        "texto": "Confira: a taxa mais 3 horas de serviço.",
+        "conta": "20 + 30 × 3 = 110"
+      }
+    ]
   },
   {
     "id": "9A1.1_q078",

@@ -71,15 +71,15 @@ const desafio = (comeco, texto, certo, armadilha) => {
       const sobe = comeco.para < comeco.de;
       const menor = v < ler(comeco.texto);
       if (sobe !== menor) return `Em ${unidade(comeco, 'para')}, o número tem de ficar ${sobe ? 'menor' : 'maior'}: a unidade é ${sobe ? 'maior' : 'menor'}.`;
-      return `A ideia está certa, mas confira quantas casas a vírgula anda: a conta é ${conta(comeco)}.`;
+      return 'A ideia está certa, mas confira quantas casas a vírgula anda.';
     } };
 };
 
 export const DESAFIOS = [
   desafio({ grandeza: 'comprimento', de: 0, para: 1, texto: '3,5' }, 'Uma caminhada tem 3,5 km. Quantos metros são?',
-    '1 km tem 1.000 m: 3,5 × 1.000 = 3.500 m.', { valor: 350, texto: '350 é 3,5 × 100. De km para m, multiplica por 1.000.' }),
+    '1 km tem 1.000 m: 3,5 × 1.000 = 3.500 m.', { valor: 350, texto: '350 é 3,5 × 100. Quantos metros há em 1 km?' }),
   desafio({ grandeza: 'capacidade', de: 2, para: 1, texto: '750' }, 'Uma garrafa tem 750 mL. Quantos litros são?',
-    '1 L tem 1.000 mL: 750 ÷ 1.000 = 0,75 L.', { valor: 7.5, texto: '7,5 é 750 ÷ 100. De mL para L, divide por 1.000.' }),
+    '1 L tem 1.000 mL: 750 ÷ 1.000 = 0,75 L.', { valor: 7.5, texto: '7,5 é 750 ÷ 100. Quantos mililitros há em 1 litro?' }),
   desafio({ grandeza: 'area', de: 1, para: 2, texto: '2' }, 'Um tapete tem 2 m². Quantos cm² são?',
     'Um quadrado de 1 m tem 100 cm por 100 cm, ou 10.000 cm². Então 2 × 10.000 = 20.000 cm².', { valor: 200, texto: '1 m tem 100 cm, mas 1 m² é um quadrado de 100 cm por 100 cm. Quantos cm² cabem nele?' })
 ];

@@ -323,13 +323,13 @@
       "conta": "x = 11,5"
     },
     {
-      "texto": "Confira com x igual a 11,5: o lado esquerdo dá 22 dividido por 4, e o direito dá 16,5 dividido por 3.",
-      "conta": "22 ÷ 4 = 16,5 ÷ 3"
+      "texto": "Confira com x igual a 11,5: o lado esquerdo dá 22 ÷ 4 = 5,5, e o direito dá 16,5 ÷ 3 = 5,5.",
+      "conta": "5,5 = 5,5"
     }
   ],
   "9A1.1_q077": [
     {
-      "texto": "A taxa fixa é paga uma vez só. Os R$ 30 são pagos em cada hora, e x é o número de horas.",
+      "texto": "A taxa fixa de R$ 20 é paga uma vez só. Os R$ 30 são pagos em cada hora, e x é o número de horas.",
       "conta": "20 + 30x = 110",
       "figura": {
         "molde": "tabela",
