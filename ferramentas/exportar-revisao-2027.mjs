@@ -8,6 +8,7 @@ import { textoSimples as limpa } from './conteudo/regras-texto.mjs';
 
 export const FICHA_2027 = join(RAIZ, 'materiais', 'revisao-conteudo-2027.md');
 const DIF = { facil: 'fácil', media: 'média', dificil: 'difícil' };
+import { linhasDaResolucao } from './conteudo/regras-resolucao.mjs';
 import { NOME_TIPO as TIPO, COMO_MULTIPLA, linhasTipoNovo } from './conteudo/descrever-tipos.mjs';
 
 function licao(l, L) {
@@ -37,7 +38,7 @@ function questao(q, L) {
   } else if (q.tipo === 'verdadeiro_falso') {
     L.push(`    - Gabarito: **${q.correta ? 'verdadeiro' : 'falso'}**`);
   } else linhasTipoNovo(q, limpa).forEach((x) => L.push(`    - ${x}`));
-  L.push(`    - Acerto: ${limpa(q.explicacao_acerto)}`, `    - Erro: ${limpa(q.explicacao_erro)}`, '    - Obs.: ____________________', '');
+  L.push(`    - Acerto: ${limpa(q.explicacao_acerto)}`, `    - Erro: ${limpa(q.explicacao_erro)}`, ...linhasDaResolucao(q.resolucao).map((x) => `    - ${x}`), '    - Obs.: ____________________', '');
 }
 
 export function gerarFicha2027() {

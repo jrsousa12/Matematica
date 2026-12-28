@@ -1,6 +1,7 @@
 // Banco da aba Turma (Firebase N3): lista da chamada, pacotes recebidos da nuvem e a última resposta dela.
 import { db } from './schema.js';
-import { apagarAluno } from './teacher-repo.js';
+import { mudarDeAluno } from './abertas-repo.js';
+import { apagarDeVez } from './teacher-repo.js';
 
 export const lerChamada = () => db.chamada.orderBy('numero').toArray();
 export const lerRecebidos = () => db.nuvem_alunos.toArray();
@@ -46,10 +47,11 @@ export async function guardarPacotes(numero, { dias, situacao, cursor }) {
   });
 }
 
-// O aluno entrou no painel. Trocou de celular (código interno novo)? O registro antigo sai: os dias já vieram juntos.
+// O aluno entrou no painel. Trocou de celular (código interno novo)? O registro antigo sai: os dias já vieram juntos,
+// e as correções das atividades abertas passam para o novo.
 export async function terminarMontagem(numero, ra) {
   const atual = await db.nuvem_alunos.get(numero);
-  if (ra && atual.ra && atual.ra !== ra) await apagarAluno(atual.ra);
+  if (ra && atual.ra && atual.ra !== ra) { await mudarDeAluno(atual.ra, ra); await apagarDeVez(atual.ra); }
   await db.nuvem_alunos.put({ ...atual, ra: ra ?? atual.ra, montar: false });
 }
 

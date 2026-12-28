@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.65.0';
+const VERSAO = 'mat9-v3.0.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -40,7 +40,7 @@ const ARQUIVOS = [
   'css/inicio.css', 'icons/mascotes/astronauta-flutuando.svg', 'icons/mascotes/astronauta-acenando.svg', 'icons/mascotes/astronauta-comemorando.svg', 'icons/mascotes/astronauta-consolando.svg', 'icons/mascotes/astronauta-feliz.svg', 'icons/mascotes/astronauta-neutro.svg', 'icons/mascotes/astronauta-pensando.svg', 'css/mascote.css', 'css/aparencia.css', 'js/motor/aparencia.js', 'js/motor/tour.js', 'js/db/aparencia.js', 'js/ui/aparencia.js', 'js/motor/mascote.js', 'js/ui/mascote.js', 'js/ui/home-mascote.js', 'js/ui/mascote-fala.js', 'js/ui/trilha.js', 'js/ui/nomes-curtos.js', 'js/ui/topo-voltar.js', 'js/ui/trilha-folha.js', 'css/trilha.css', 'css/stories.css', 'css/curiosidade.css', 'js/ui/stories.js', 'js/ui/stories-icones.js', 'js/ui/home-acoes.js', 'js/ui/ferias.js', 'js/motor/continuar.js', 'js/motor/trilha.js', 'js/motor/stories.js', 'js/motor/falas.js', 'js/data/falas.json',
   'css/questao.css',
   'css/licao.css',
-  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/colecao-viva.css', 'css/labs.css', 'css/lab-moldura.css', 'css/lab-pecas.css', 'css/jogos.css', 'css/jogo-partida.css', 'css/extras.css', 'css/questao-tipos.css', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',
+  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/colecao-viva.css', 'css/labs.css', 'css/lab-moldura.css', 'css/lab-pecas.css', 'css/jogos.css', 'css/jogo-partida.css', 'css/extras.css', 'css/questao-tipos.css', 'css/passos.css', 'css/abertas.css', 'js/motor/abertas.js', 'js/db/abertas-repo.js', 'js/nuvem/correcoes.js', 'js/ui/explicar.js', 'js/motor/passos.js', 'js/ui/passos.js', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',
   'css/loja.css',
   'css/estados.css',
   'css/questao-ceu.css',
@@ -58,8 +58,8 @@ const ARQUIVOS = [
   'icons/selos/moldura-dados-1-bronze.svg', 'icons/selos/moldura-dados-2-prata.svg', 'icons/selos/moldura-dados-3-ouro.svg', 'icons/selos/moldura-dados-4-cristal.svg', 'icons/selos/moldura-dados-5-lendario.svg',
   'css/ceu-dia.css', 'js/motor/ceu-hora.js', 'js/ui/ceu-dia.js',
   'js/motor/modo-leve.js', 'js/ui/modo-leve.js',
-  'js/ui/praticar.js', 'js/ui/estudar.js', 'js/ui/blocos-aba.js', 'js/ui/icones-ilustrados.js', 'js/ui/simbolos-habilidade.js', 'css/simbolos.css', 'js/ui/desenhos-estudo.js', 'css/estudo-telas.css', 'js/ui/praticar-relampago.js', 'js/ui/praticar-simulado.js', 'js/ui/estudar-licoes.js',
-  'css/contraste-escuro.css',
+  'js/ui/praticar.js', 'js/ui/estudar.js', 'js/ui/blocos-aba.js', 'js/ui/icones-ilustrados.js', 'js/ui/traco-fino.js', 'js/ui/simbolos-habilidade.js', 'css/simbolos.css', 'js/ui/desenhos-estudo.js', 'css/estudo-telas.css', 'js/ui/praticar-relampago.js', 'js/ui/praticar-simulado.js', 'js/ui/estudar-licoes.js',
+  'css/contraste-escuro.css', 'css/linhas.css',
   'js/ui/aparelho.js',
   'js/ui/zerar.js', 'js/ui/codigo-professor.js', 'js/motor/trilha-adaptada.js',
   'js/ui/voz.js',
@@ -205,7 +205,7 @@ const ARQUIVOS = [
   'js/data/glossario.json', 'js/data/curiosidades.json', 'js/data/cartas.json', 'js/data/jogos-decida.json',
   'js/data/jogos-mitos.json', 'js/data/jogos-memoria.json', 'js/data/jogos-classifique.json', 'js/data/jogos-pistas.json', 'js/data/jogos-reta.json',
   'js/data/2027/indice.json', 'js/data/2027/bimestre-1.json', 'js/data/2027/bimestre-2.json', 'js/data/2027/bimestre-3.json',
-  'js/data/2027/bimestre-4.json'
+  'js/data/2027/bimestre-4.json', 'js/data/2027/abertas.json'
 ];
 
 // Instalação, troca de versão, avisos e respostas sem internet: sw-rede.js (usa as constantes e a lista daqui).

@@ -100,6 +100,7 @@ test('potência e decomposição em fatores primos', async () => {
   const { avaliar } = await import('./racional.mjs');
   assert.equal(avaliar('2*3^2').toString(), '18');
   assert.equal(avaliar('2^3*5').toString(), '40');
+  assert.deepEqual(['−2^2', '(−2)^2', '3 × −2^2', '+2^2', '−−3', '5 − −50%'].map((x) => avaliar(x).toString()), ['-4', '4', '-12', '4', '3', '11/2']);
   const rodar = (q) => {
     const cont = { auto: 0, manual: 0, lida: 0, vf: 0, pendente: [], repetidas: [] }, falhas = [];
     conferirPorConta(q, { cont, falha: (_, m) => falhas.push(m), detalhe: false });

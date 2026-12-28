@@ -1,0 +1,81 @@
+[
+  {
+    "id": "9N1.5_a01",
+    "habilidade": "9N1.5",
+    "titulo": "Menos com menos",
+    "enunciado": "Caio fez a conta −8 − (−5) e respondeu −13. Ele acertou? Faça a conta e explique o que acontece com os sinais.",
+    "esperada": "Não. Subtrair −5 é o mesmo que somar 5. A conta vira −8 + 5, que dá −3. Caio somou 8 e 5 e manteve o sinal, como se fosse −8 − 5.",
+    "criterios": ["Trocou −(−5) por +5.", "Chegou a −3.", "Explicou por que o sinal muda."],
+    "pronto": "Confira: tirar −5 é somar ou subtrair?",
+    "contas": ["-8 + 5 = -3", "-8 - 5 = -13"]
+  },
+  {
+    "id": "9N2.1_a01",
+    "habilidade": "9N2.1",
+    "titulo": "Quantas vans?",
+    "enunciado": "Um grupo de 50 pessoas vai a um passeio em vans de 14 lugares. Lia dividiu 50 por 14, achou 3 e sobraram 8. Ela pediu 3 vans. O pedido está certo? Explique o que significa a sobra.",
+    "esperada": "Não. Três vans levam 42 pessoas, e 8 ficariam sem lugar. São necessárias 4 vans, mesmo que a última não fique cheia.",
+    "criterios": ["Calculou que 3 vans levam 42 pessoas.", "Entendeu que a sobra são 8 pessoas sem lugar.", "Concluiu que são 4 vans."],
+    "pronto": "Confira: onde vão as 8 pessoas da sobra?",
+    "contas": ["3 × 14 = 42", "50 - 42 = 8"]
+  },
+  {
+    "id": "9N1.7_a01",
+    "habilidade": "9N1.7",
+    "titulo": "Um quarto ou não?",
+    "enunciado": "Um retângulo foi dividido em 4 partes de tamanhos diferentes, e uma delas foi pintada. Rui disse que a parte pintada é 1/4 do retângulo. Dá para ter certeza? Explique e diga como a divisão deveria ser.",
+    "esperada": "Não dá para ter certeza. Para cada parte valer 1/4, as 4 partes precisam ter o mesmo tamanho. Com tamanhos diferentes, a parte pintada pode ser maior ou menor que 1/4.",
+    "criterios": ["Disse que não dá para ter certeza.", "Explicou que as partes precisam ter o mesmo tamanho.", "Mostrou como dividir em 4 partes iguais."],
+    "pronto": "As partes têm o mesmo tamanho?"
+  },
+  {
+    "id": "9N1.8_a01",
+    "habilidade": "9N1.8",
+    "titulo": "Quem tem razão?",
+    "enunciado": "Bia disse que 2/3 e 6/9 são a mesma quantidade. Davi disse que 6/9 é maior, porque 6 e 9 são maiores que 2 e 3. Quem tem razão? Mostre com uma conta ou descreva um desenho.",
+    "esperada": "Bia. Multiplicando o numerador e o denominador de 2/3 por 3, chegamos a 6/9. São mais pedaços, só que menores, e a quantidade é a mesma.",
+    "criterios": ["Disse que Bia tem razão.", "Multiplicou ou dividiu os dois números pelo mesmo valor.", "Explicou por que números maiores não fazem uma fração maior."],
+    "pronto": "Compare os pedaços nas duas frações.",
+    "contas": ["6/9 = 2/3"]
+  },
+  {
+    "id": "9N1.9_a01",
+    "habilidade": "9N1.9",
+    "titulo": "0,5 é igual a 5%?",
+    "enunciado": "Ana escreveu que 0,5 é igual a 5%. Ela acertou? Escreva 0,5 como fração e como porcentagem e explique o que pode ter confundido a Ana.",
+    "esperada": "Não. 0,5 é 5 décimos, ou 5/10, que é 1/2. Em porcentagem, é 50%. Já 5% é 5/100, ou 0,05. Ana olhou só para o algarismo 5 e esqueceu a posição dele.",
+    "criterios": ["Escreveu 0,5 como 5/10 ou 1/2.", "Chegou a 50%.", "Mostrou que 5% é 0,05 ou explicou a posição do 5."],
+    "pronto": "Confira: 0,5 é quanto de 100?",
+    "contas": ["5/10 = 1/2", "5/100 = 0,05", "50/100 = 0,5"]
+  },
+  {
+    "id": "9N1.4_a01",
+    "habilidade": "9N1.4",
+    "titulo": "Qual é o maior?",
+    "enunciado": "Leo disse que 0,35 é maior que 0,4, porque 35 é maior que 4. Ele está certo? Explique como comparar os dois números.",
+    "esperada": "Não. 0,4 é o mesmo que 0,40, ou 40 centésimos, e 0,35 são 35 centésimos. Então 0,4 é maior. Também dá para comparar os décimos: 4 décimos são mais que 3 décimos.",
+    "criterios": ["Disse que 0,4 é maior.", "Igualou as casas decimais ou comparou os décimos.", "Explicou o erro de comparar 35 com 4."],
+    "pronto": "Compare 0,35 com 0,40.",
+    "contas": ["0,4 - 0,35 = 0,05"]
+  },
+  {
+    "id": "9N2.3_a01",
+    "habilidade": "9N2.3",
+    "titulo": "O preço voltou?",
+    "enunciado": "Um tênis custava R$ 200. A loja aumentou o preço em 10% e, na semana seguinte, deu 10% de desconto. A vendedora disse: “O preço voltou a ser R$ 200”. Ela está certa? Mostre as contas e explique.",
+    "esperada": "Não. Com o aumento, o preço vai a R$ 220. O desconto é de 10% de R$ 220, ou seja, R$ 22, e o preço final é R$ 198.",
+    "criterios": ["Calculou R$ 220 depois do aumento.", "Tirou 10% de R$ 220, e não de R$ 200.", "Explicou que os 10% foram sobre valores diferentes."],
+    "pronto": "Confira: 10% de quanto?",
+    "contas": ["200 + 20 = 220", "220 × 10/100 = 22", "220 - 22 = 198"]
+  },
+  {
+    "id": "9N2.4_a01",
+    "habilidade": "9N2.4",
+    "titulo": "Os dois ônibus",
+    "enunciado": "Dois ônibus saem juntos do terminal às 6h. Um sai a cada 12 minutos, e o outro, a cada 18 minutos. A que horas eles saem juntos de novo? Mostre como você descobriu e explique por que esse jeito funciona.",
+    "esperada": "Às 6h36. O menor múltiplo comum de 12 e 18 é 36. O primeiro ônibus sai nos minutos 12, 24 e 36, e o outro, nos minutos 18 e 36. O primeiro número que aparece nas duas listas é 36.",
+    "criterios": ["Procurou um múltiplo comum de 12 e 18.", "Achou 36, o menor deles.", "Respondeu 6h36 e explicou o porquê."],
+    "pronto": "Mostre as listas de horários.",
+    "contas": ["3 × 12 = 36", "2 × 18 = 36"]
+  }
+]

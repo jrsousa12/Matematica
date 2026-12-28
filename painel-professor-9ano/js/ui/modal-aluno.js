@@ -6,7 +6,7 @@ import { SITUACOES } from '../analytics/habilidades.js';
 import { formatarDataHoraBr, formatarDiaBr } from '../util/datas.js';
 import { htmlTrilhaAdaptada, mostrarCodigoTrilha } from './trilha-adaptada.js';
 import { htmlSenhaAluno, mostrarCodigoSenha } from './senha-esquecida.js';
-import { esc, pilula, numeroBr, FAIXAS } from './comum.js';
+import { esc, pilula, numeroBr, FAIXAS, SITUACAO_ABERTA } from './comum.js';
 
 const NIVEIS = { ok: ['Em dia', 'verde'], atencao: ['Atenção', 'amarelo'], risco: ['Em risco', 'vermelho'] };
 
@@ -50,6 +50,7 @@ function htmlDetalhe(d) {
     ${d.pistaRapidas.pista ? '<p>' + pilula('Pista de chute', 'amarelo') + ' Muitas respostas erradas em até 4 segundos. É só uma pista, não prova: vale conversar com o aluno.</p>' : ''}
     ${d.convertido ? '<p class="suave">Arquivo do app antigo (1.0), convertido: as respostas foram encaixadas nas habilidades e não têm a letra escolhida.</p>' : ''}
     ${htmlDesafios(d.desafios)}
+    ${htmlAbertas(d.abertas)}
     ${htmlTrilhaAdaptada(d.trilhaAdaptada)}
     ${htmlSenhaAluno(d.ra)}
     <h3>Domínio por habilidade</h3>${htmlHabilidades(d.habilidades)}
@@ -64,6 +65,13 @@ function htmlDesafios(lista) {
   if (!lista.length) return '';
   return `<h3>Desafio do bimestre</h3><dl class="fatos">${lista.map((x) => fato(`Desafio do ${x.bimestre}º bimestre <code>${esc(x.codigo)}</code>`,
     `${x.tentativas.map((t, i) => `Tentativa ${i + 1}: ${t.acertos}/${t.total} (${formatarDiaBr(t.dia)})`).join(' · ') || 'Nenhuma tentativa'}<br>${ROTULO_DESAFIO[x.situacao]}`)).join('')}</dl>`;
+}
+
+// Atividades abertas (F10.4): o que ele escreveu e a situação; corrigir é na aba Abertas.
+function htmlAbertas(lista) {
+  if (!lista.length) return '';
+  return `<h3>Atividades abertas</h3><dl class="fatos">${lista.map((x) => fato(`${esc(x.atividade)} ${pilula(...SITUACAO_ABERTA[x.situacao])}`,
+    `<span class="ab-na-ficha">${esc(x.ultimo.texto)}</span>`)).join('')}</dl>`;
 }
 
 export function abrirModalAluno(item, calc, habilidades) {

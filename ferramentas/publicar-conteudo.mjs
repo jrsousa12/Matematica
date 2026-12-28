@@ -5,11 +5,13 @@
 // Uso (na raiz): node ferramentas/publicar-conteudo.mjs   (rodar sempre que conteudo-2027/ mudar;
 // o conferir-versoes.mjs acusa FALHA se a cópia do app estiver velha). Nada em conteudo-2027/ é alterado.
 // Saída: indice.json (versão, habilidades e resumo dos bimestres) e bimestre-1.json a bimestre-4.json
-// ({ bimestre, questoes, licoes }), um item por linha para a diferença no git ficar legível.
+// ({ bimestre, questoes, licoes }), um item por linha para a diferença no git ficar legível; e abertas.json (atividades abertas,
+// F10.4): no app, só a pergunta; no painel, também a resposta esperada e o que observar.
 import { writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { lerConteudo, RAIZ, PASTA } from './conteudo/leitor.mjs';
 import { lerImagens, listaDoBimestre, gravarImagens, DESTINO_IMAGENS, DESTINO_IMAGENS_PAINEL } from './conteudo/publicar-imagens.mjs';
+import { lerAbertas, paraOApp, paraOPainel, problemasDasAbertas } from './conteudo/regras-abertas.mjs';
 import { gerarCopiaMotores, PASTA_COMPARTILHADA } from './conteudo/copia-painel.mjs';
 
 export const DESTINO = join(RAIZ, 'app-matematica-9ano', 'js', 'data', '2027');
@@ -21,7 +23,7 @@ const limpar = ({ arquivo: _a, habilidadeDoArquivo: _h, conta: _c, ...item }) =>
 
 const lista = (itens) => (itens.length ? `[\n${itens.map((i) => JSON.stringify(i)).join(',\n')}\n]` : '[]');
 
-// Devolve { erros, arquivos: { 'indice.json': texto, 'bimestre-1.json': texto, ... }, imagens: { 'habilidade/id.svg': Buffer } } sem gravar nada.
+// Devolve { erros, arquivos: { 'indice.json': texto, 'bimestre-1.json': texto, ... }, painel (os mesmos, com o abertas.json completo), imagens: { 'habilidade/id.svg': Buffer } } sem gravar nada.
 // Imagens (6.1c): cada bimestre do indice.json ganha "imagens" (a lista que o celular usa para saber o que baixar), só se tiver alguma.
 export function gerarPublicacao(pasta) {
   const c = lerConteudo(pasta);
@@ -46,16 +48,19 @@ export function gerarPublicacao(pasta) {
   };
   arquivos['indice.json'] = `{\n"content_version": ${JSON.stringify(indice.content_version)},\n"origem": ${JSON.stringify(indice.origem)},\n` +
     `"bimestres": ${lista(indice.bimestres)},\n"habilidades": ${lista(indice.habilidades)}\n}\n`;
-  return { erros: [...c.erros, ...errosImagem], arquivos, imagens };
+  const abertas = lerAbertas(pasta ?? PASTA);
+  arquivos['abertas.json'] = `${lista(abertas.map(paraOApp))}\n`;
+  const painel = { ...arquivos, 'abertas.json': `${lista(abertas.map(paraOPainel))}\n` };
+  return { erros: [...c.erros, ...errosImagem, ...problemasDasAbertas(abertas, bimestreDe)], arquivos, painel, imagens };
 }
 
 if (process.argv[1]?.endsWith('publicar-conteudo.mjs')) {
-  const { erros, arquivos, imagens } = gerarPublicacao();
+  const { erros, arquivos, painel, imagens } = gerarPublicacao();
   if (erros.length) { erros.forEach((e) => console.log(`FALHA  ${e}`)); process.exit(1); }
-  for (const pasta of [DESTINO, DESTINO_PAINEL]) {
+  for (const [pasta, textos] of [[DESTINO, arquivos], [DESTINO_PAINEL, painel]]) {
     mkdirSync(pasta, { recursive: true });
-    for (const velho of readdirSync(pasta)) if (!arquivos[velho]) rmSync(join(pasta, velho));
-    for (const [nome, texto] of Object.entries(arquivos)) writeFileSync(join(pasta, nome), texto);
+    for (const velho of readdirSync(pasta)) if (!textos[velho]) rmSync(join(pasta, velho));
+    for (const [nome, texto] of Object.entries(textos)) writeFileSync(join(pasta, nome), texto);
   }
   for (const pasta of [DESTINO_IMAGENS, DESTINO_IMAGENS_PAINEL]) gravarImagens(pasta, imagens);
   for (const [nome, texto] of Object.entries(gerarCopiaMotores())) {

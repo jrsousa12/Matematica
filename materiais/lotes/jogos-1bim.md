@@ -1,6 +1,6 @@
 # Jogos do 1º bimestre (J1, app 2.58.0): ficha para revisar com o Gemini
 
-**Situação:** no app de teste desde 27/12/2026. **Ainda não revisado.** Não passa ao principal antes da revisão.
+**Situação:** no app de teste desde 27/12/2026. **Ainda não revisado.** Já está no app principal desde 28/12/2026, por ordem do professor.
 
 Arquivos: `app-matematica-9ano/js/data/jogos-decida.json`, `jogos-classifique.json` e `jogos-pistas.json` (só os itens das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11, 9N2.4).
 

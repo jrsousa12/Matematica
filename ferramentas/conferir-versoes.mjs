@@ -57,8 +57,9 @@ if (!existsSync(FICHA_2027) || readFileSync(FICHA_2027, 'utf8') !== gerarFicha20
 else ok('materiais/revisao-conteudo-2027.md está em dia com o conteudo-2027');
 
 // (5) cópia do conteúdo 2027 dentro do app e do painel em dia (compara com o texto gerado agora, sem gravar nada)
-const { arquivos, imagens } = gerarPublicacao();
-for (const [pasta, nome] of [[DESTINO, 'app-matematica-9ano'], [DESTINO_PAINEL, 'painel-professor-9ano']]) {
+const { arquivos: doApp, painel, imagens, erros } = gerarPublicacao();
+erros.forEach(falha);
+for (const [pasta, nome, arquivos] of [[DESTINO, 'app-matematica-9ano', doApp], [DESTINO_PAINEL, 'painel-professor-9ano', painel]]) {
   const presentes = existsSync(pasta) ? readdirSync(pasta) : [];
   const velhos = Object.keys(arquivos).filter((f) => !existsSync(join(pasta, f)) || readFileSync(join(pasta, f), 'utf8') !== arquivos[f]);
   const sobrando = presentes.filter((f) => !arquivos[f]);

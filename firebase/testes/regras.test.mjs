@@ -179,3 +179,21 @@ test('convite e vínculo: cada campo conferido', async () => {
   await sim(gravar(prof, ['vinculos/novo', null])); await nao(gravar(novo, ['vinculos/novo', vinculo(COD(7))]));
   await nao(gravar(novo, gasto('novo'), ['vinculos/novo', vinculo(COD(7))]));
 });
+
+test('correção de atividade aberta: só o professor escreve, só o aluno dono lê', async () => {
+  const c = `${A2}/correcoes/9N2.3_a01`;
+  const boa = (extra = {}) => ({ marca: 'parte', comentario: 'Mostre a conta.', resposta_em: '2027-03-10T14:10:00-03:00', corrigida_em: AGORA, ...extra });
+  await sim(gravar(prof, [c, boa()])); await sim(gravar(prof, [c, boa({ marca: 'certo', comentario: '' })]), 'mudar a correção');
+  await sim(ler(bia, c)); await sim(listar(bia, `${A2}/correcoes`)); await sim(ler(prof, c)); await sim(listar(prof, `${A2}/correcoes`));
+  for (const quem of [null, ana, entrar('prof', 'anonymous'), entrar('bia', 'google.com'), entrar('outro', 'google.com')]) {
+    await nao(ler(quem, c)); await nao(listar(quem, `${A2}/correcoes`)); await nao(gravar(quem, [c, boa()])); await nao(gravar(quem, [c, null]));
+  }
+  await nao(gravar(bia, [c, boa()]), 'o aluno não corrige a si mesmo'); await nao(gravar(bia, [c, null]), 'nem apaga');
+  for (const r of [{ marca: 'nota 10' }, { marca: 1 }, { comentario: 'x'.repeat(301) }, { comentario: null }, { resposta_em: 'x'.repeat(41) }, { resposta_em: 5 },
+    { corrigida_em: emDias(-1) }, { nome: 'Bia' }]) await nao(gravar(prof, [c, boa(r)]), JSON.stringify(r));
+  await sim(gravar(prof, [c, boa({ marca: 'ainda', comentario: 'x'.repeat(300) })]), 'no limite');
+  for (const id of ['9N2.3_q01', '9N2.3_a1', '9X2.3_a01', 'x9N2.3_a01']) await nao(gravar(prof, [`${A2}/correcoes/${id}`, boa()]), id);
+  await sim(gravar(prof, [`${A2}/correcoes/9A1.12_a02`, boa()]));
+  await nao(gravar(prof, [`${A1}/correcoes/9N2.3_a01`, boa()]), 'aluno sem nada na nuvem');
+  await nao(gravar(entrar('prof', 'google.com', { minutosAtras: 61 }), [c, null]), 'apagar pede login recente'); await sim(gravar(prof, [c, null]));
+});

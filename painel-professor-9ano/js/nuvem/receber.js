@@ -8,6 +8,7 @@ import { substituirSnapshot } from '../db/teacher-repo.js';
 import * as repo from '../db/turma-repo.js';
 import { montarDaNuvem } from '../import/montar-da-nuvem.js';
 import { reconferir } from '../import/reconferir.js';
+import { acertarCorrecoes } from './correcoes.js';
 import { carregarConteudo } from '../conteudo/carregar.js';
 import { isoLocal } from '../util/datas.js';
 
@@ -80,7 +81,7 @@ async function receberAgora() {
     }
   }
   await repo.guardarNuvemTurma({ ...ligacoes, recebido_em: isoLocal(), novidades, problemas });
-  return novidades.length;
+  return { novidades: novidades.length, token, turma };
 }
 
 // Espera o recebimento que estiver andando e não deixa outro começar até a tarefa acabar.
@@ -96,7 +97,9 @@ export function receber() {
   andamento ??= (async () => {
     let novidades = 0;
     try {
-      novidades = await receberAgora();
+      const chegou = await receberAgora();
+      ({ novidades } = chegou);
+      await acertarCorrecoes(chegou.token, chegou.turma); // por último: se a internet cair aqui, o que já chegou fica registrado
       falha = null;
     } catch (erro) {
       if (erro.tipo === 'login') sair();

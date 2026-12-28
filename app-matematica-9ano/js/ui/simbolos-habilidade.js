@@ -3,6 +3,7 @@
 import { esc } from './comum.js';
 import { COR } from './icones-ilustrados.js';
 import { nomeCurto } from './nomes-curtos.js';
+import { afinar } from './traco-fino.js';
 
 const K = COR[''];
 const JUNTA = 'stroke-linejoin="round" stroke-linecap="round"';
@@ -88,7 +89,7 @@ export const CODIGOS_COM_SIMBOLO = Object.keys(SIMBOLOS);
 // Código sem desenho (habilidade nova): azulejo com "?", e o teste acusa a falta.
 export function simboloHabilidade(codigo, classe = '') {
   const area = /^9[NAGME]/.test(codigo) ? codigo[1].toLowerCase() : 'n';
-  return `<svg class="simbolo ${classe}" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="5.5" width="42" height="41" rx="12" fill="${K}"/><rect class="simbolo__fundo" x="3" y="2" width="42" height="41" rx="12" fill="var(--area-${area})" stroke="${K}" stroke-width="2.4"/><path d="M7.5 12.5a7 7 0 0 1 5.5-6" fill="none" stroke="${COR.br}" stroke-width="2.2" stroke-linecap="round" stroke-opacity=".85"/>${SIMBOLOS[codigo] || txt(24, 31.5, '?', 26)}</svg>`;
+  return afinar(`<svg class="simbolo ${classe}" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="5.5" width="42" height="41" rx="12" fill="${K}"/><rect class="simbolo__fundo" x="3" y="2" width="42" height="41" rx="12" fill="var(--area-${area})" stroke="${K}" stroke-width="2.4"/><path d="M7.5 12.5a7 7 0 0 1 5.5-6" fill="none" stroke="${COR.br}" stroke-width="2.2" stroke-linecap="round" stroke-opacity=".85"/>${SIMBOLOS[codigo] || txt(24, 31.5, '?', 26)}</svg>`);
 }
 
 // Símbolo, nome curto e código: o começo de cada linha em Lições, Colinhas e Treino relâmpago.
@@ -106,5 +107,5 @@ const SELO = {
 export function seloDoEstado(estado) {
   if (!SELO[estado]) return '';
   const [cor, desenho] = SELO[estado];
-  return `<svg class="no__selo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.8" fill="${COR[cor]}" stroke="${K}" stroke-width="2.2"/>${desenho}</svg>`;
+  return afinar(`<svg class="no__selo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.8" fill="${COR[cor]}" stroke="${K}" stroke-width="2.2"/>${desenho}</svg>`);
 }

@@ -1,5 +1,7 @@
 # Jogos do 4º bimestre (app 2.61.0): ficha para revisar com o Gemini
 
+**Situação:** no app de teste desde 27/12/2026. **Ainda não revisado.** Já está no app principal desde 28/12/2026, por ordem do professor.
+
 **O que pedir ao Gemini:** se o texto é claro para o 9º ano, se há uma única resposta certa e se o porquê ensina. Devolver a lista do que mudar, por habilidade e item.
 
 Habilidades: 9G2.8 (Ponto médio e distância no plano cartesiano); 9G1.1 (Transformações no plano (reflexão, translação, rotação)); 9G2.1 (Deslocamento em mapas e plantas); 9A1.5 (Equação com duas variáveis e reta); 9A1.8 (Representações de função afim e quadrática); 9A2.5 (Problemas com função afim); 9A1.6 (Montar equação do 2º grau); 9A1.7 (Resolver equação do 2º grau); 9A2.4 (Problemas com equação do 2º grau); 9G2.2 (Construir figuras com condições dadas); 9E1.1 (População, variáveis e tipos de variável); 9E1.3 (Finalidade de uma pesquisa); 9E2.3 (Passos de uma pesquisa); 9E2.2 (Argumentar com base em tabelas e gráficos).

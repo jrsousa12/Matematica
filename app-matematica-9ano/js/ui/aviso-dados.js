@@ -8,7 +8,8 @@ export const htmlAvisoDados = () => `
     Ele <strong>não coleta e-mail, telefone, fotos ou localização</strong>.</p>
   <p class="pequeno"><strong>No seu celular:</strong> ficam o seu nome, as respostas, os pontos e as medalhas.</p>
   <p class="pequeno"><strong>No banco de dados do professor:</strong> se ele der um código e você ligar o celular, vão pela
-    internet a turma, o número da chamada, as respostas e os pontos. <strong>O seu nome não vai.</strong> O banco é um serviço
+    internet a turma, o número da chamada, as respostas e os pontos. <strong>O seu nome não vai.</strong> O que você escreve nas atividades abertas
+    também vai para o professor. O banco é um serviço
     do Google (Firebase), guardado em São Paulo. O controle de acesso funciona nos Estados Unidos e guarda um número
     aleatório e dados técnicos da conexão.</p>
   ${nuvemExiste() ? '' : '<p class="pequeno">Por enquanto o banco está desligado: você exporta um arquivo e entrega ao professor.</p>'}

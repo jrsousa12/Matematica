@@ -5,6 +5,7 @@ import { db, CHAVE_ALUNO } from './schema.js';
 import * as repo from './progress-repo.js';
 import { lerNuvem, criarNuvem } from './nuvem-repo.js';
 import { gravarVisual, IDS_VISUAIS } from './preferencias.js';
+import { gravarEnvios } from './abertas-repo.js';
 import { gerarSnapshot } from '../export/snapshot.js';
 import { paraBanco } from '../export/restaurar-2.js';
 import { contasParaEnviar, juntar, novoAparelho } from '../motor/juntar.js';
@@ -52,6 +53,7 @@ async function gravarArquivo(a, preferencias) {
   const { loja, desafios, selos, cartas_bau, acessorios, acabamentos, feitos } = b.config;
   const config = { loja, selos, cartas_bau, acessorios, acabamentos, feitos, desafios: desafios ?? {}, preferencias, trofeus_bimestre: a.trofeus, codigos_liberacao: [...codigos.values()] };
   for (const [chave, valor] of Object.entries(config)) await repo.definirConfig(chave, valor);
+  await gravarEnvios(b.config.abertas);
 }
 
 // Bimestre de cada diagnóstica feita no outro celular, para não pedir de novo.

@@ -1,4 +1,4 @@
-// Apagar da nuvem e daqui (Firebase N5). Ordem: primeiro os códigos e os celulares, para nada novo chegar; depois os dias;
+// Apagar da nuvem e daqui (Firebase N5). Ordem: primeiro os códigos e os celulares, para nada novo chegar; depois os dias e as correções;
 // por último a situação e os códigos já usados. Se parar no meio, o aluno continua aparecendo e dá para continuar.
 import { nuvemExiste } from './config.js';
 import { buscar, gravar } from './rede.js';
@@ -37,8 +37,8 @@ async function cortar(token, turma, filtro) {
 
 async function apagarProgresso(token, turma, aluno, usados) {
   const raiz = `turmas/${turma}/alunos/${aluno}`;
-  const dias = await buscar(token, `${raiz}/dias`, { so: ['enviado_em'] });
-  await apagarTodos(token, dias.map((d) => `${raiz}/dias/${d.id}`));
+  const [dias, correcoes] = await Promise.all([buscar(token, `${raiz}/dias`, { so: ['enviado_em'] }), buscar(token, `${raiz}/correcoes`, { so: ['marca'] })]);
+  await apagarTodos(token, [...dias.map((d) => `${raiz}/dias/${d.id}`), ...correcoes.map((c) => `${raiz}/correcoes/${c.id}`)]);
   await apagarTodos(token, [...usados.filter((c) => c.aluno === aluno).map((c) => `convites/${c.id}`), raiz]);
 }
 

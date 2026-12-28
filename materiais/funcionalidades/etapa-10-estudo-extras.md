@@ -12,7 +12,7 @@ Modelo geral: **Sonnet**; animações (F10.2) pedem **Opus** no plano.
 
 ### F10.2 Animações de resolução passo a passo
 
-**Situação:** 💡 Ideia futura (precisa de plano do Opus).
+**Situação:** ✅ código no `teste` em 28/12/2026 (app 2.66.0); falta a revisão do piloto (`materiais/plano-ideias-futuras.md`).
 - **O que é:** a explicação vira uma animação com legendas, pausar e ver de novo.
 - **Onde ver:** FIS `figuras-anim*.js`, `app-animacao.js`; 8A `extras.js` (ciclos animados).
 - **No 9º ano:** sobre o motor de figuras (já tem `--animado` em `figura.mjs ver`).
@@ -28,7 +28,7 @@ Modelo geral: **Sonnet**; animações (F10.2) pedem **Opus** no plano.
 
 ### F10.4 Atividades abertas corrigidas pelo professor
 
-**Situação:** 💡 Ideia futura (Opus: mexe no schema e no painel).
+**Situação:** aprovada em 28/12/2026 com tudo A; código no `teste` (app 2.67.0, painel 1.21.0); falta a revisão das 8 atividades (`materiais/plano-ideias-futuras.md`).
 - **O que é:** o aluno escreve a resolução; vai na exportação; o professor corrige no painel.
 - **Onde ver:** OND `js/abertas.js` e `js/professor.js`.
 - **No 9º ano:** mexe no schema da exportação e no painel (nova aba ou no detalhe do aluno).

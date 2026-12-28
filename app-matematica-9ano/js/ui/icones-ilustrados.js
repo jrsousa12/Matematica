@@ -1,6 +1,8 @@
 // Ícones ilustrados do app (U1 da beleza uniforme, 27/12/2026): a única família de ícones grandes.
 // Quadro de 48 x 48, contorno grosso, luz do alto à esquerda (cor, sombra embaixo à direita, brilho em cima).
 // Usados na barra de baixo, em Praticar, Estudar, Perfil e nos stories (js/ui/stories-icones.js traz os que só eles usam).
+import { afinar } from './traco-fino.js';
+
 export const COR = {
   am: 'var(--ic-amarelo)', ci: 'var(--ic-ciano)', ro: 'var(--ic-roxo)', la: 'var(--ic-laranja)', ve: 'var(--ic-verde)',
   co: 'var(--ic-coral)', br: 'var(--ic-branco)', cz: 'var(--ic-cinza)', mo: 'var(--ic-moeda-2)', '': 'var(--ic-contorno)'
@@ -46,6 +48,8 @@ const DESENHOS = {
     + sombra('M24 12c2-2 4-3 6-3.5-2 8-2 18 0 25-2 .6-4 1.8-6 3.5z', 0.14) + risco('M24 12v25', '', 2)
     + risco('M12 16c3-.6 6 0 8 1.5M12 22c3-.6 6 0 8 1.5M12 28c3-.6 6 0 8 1.5M36 24c-3-.6-6 0-8 1.5', 'cz', 2.4) + forma('M32 6h6v13l-3-3-3 3z', 'co'),
   colinhas: `<g transform="rotate(7 26 26)">${caixa(12, 11, 28, 30, 'ci', 3)}</g><g transform="rotate(-5 22 25)">${forma('M8 9h28v22l-9 9H8z', 'am')}${forma('M36 31h-9v9z', 'mo')}${risco('M14 19h16M14 25h16M14 31h8', '', 2.4)}${brilho('M11 13h10', 1.8)}</g>` + bola(22, 8, 4.5, 'co') + brilho('M20 7a2 2 0 0 1 1.5-1.5', 1.6, 0.9),
+  explicar: forma('M8 5h22l8 8v30H8z', 'br') + sombra('M30 5l8 8v30h-9c4-9 5-22 1-38z', 0.12) + risco('M14 15h12M14 22h8', 'ci', 2.8)
+    + forma('M18 38l3-9 17-17 6 6-17 17z', 'am') + forma('M18 38l3-9 6 6z', 'co') + brilho('M25 28l12-12', 2),
   glossario: forma('M10 8a5 5 0 0 1 5-5h24v35H15a5 5 0 0 0-5 5z', 'ro') + forma('M10 43a5 5 0 0 1 5-5h24v7H15c-3 0-5 0-5-2z', 'br') + sombra('M33 4h6v34h-9c3-10 4-22 3-34z', 0.18)
     + risco('M16 4v33', '', 2) + letra(27.5, 27, 'Aa', 16, 'br') + brilho('M20 8h11', 1.8, 0.6),
   tabelas: caixa(4, 7, 40, 34, 'br', 4)
@@ -70,7 +74,7 @@ const DESENHOS = {
 
 export const NOMES_ILUSTRADOS = Object.keys(DESENHOS);
 
-export const quadro = (corpo, classe = '') => `<svg class="ilustra ${classe}" viewBox="0 0 48 48" aria-hidden="true">${corpo}</svg>`;
+export const quadro = (corpo, classe = '') => `<svg class="ilustra ${classe}" viewBox="0 0 48 48" aria-hidden="true">${afinar(corpo)}</svg>`;
 
 export function iconeIlustrado(nome, classe = '') {
   return quadro(DESENHOS[nome] || DESENHOS.extras, classe);

@@ -1,0 +1,1 @@
+Prévia aprovável da F10.2: https://claude.ai/artifact/5reCoKWvP1sy7VdZTsyab2. O `claro.css` e o `escuro.css` que a `tela.html` usa são cópias do CSS do app, juntadas na ordem do `index.html`; estão só no artefato. O quadro novo está em `passo.js` e `passo.css`.

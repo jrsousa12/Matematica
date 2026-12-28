@@ -26,7 +26,7 @@ await page.waitForSelector('#t-estudar');
 ok(true, 'tocar na seta volta');
 await P.abrir('#/habilidade/9N1.1');
 await page.waitForSelector('.botao--voltar');
-ok(await page.$eval('.botao--voltar', (e) => parseFloat(getComputedStyle(e).borderTopWidth) >= 2 && getComputedStyle(e).borderTopColor !== 'rgba(0, 0, 0, 0)'
+ok(await page.$eval('.botao--voltar', (e) => parseFloat(getComputedStyle(e).borderTopWidth) >= 1 && getComputedStyle(e).borderTopColor !== 'rgba(0, 0, 0, 0)'
   && getComputedStyle(e, '::before').borderLeftWidth === '3px'), '"Voltar ao mapa" tem contorno e seta');
 await P.abrir('#/labs');
 await page.waitForSelector('.lab-card');

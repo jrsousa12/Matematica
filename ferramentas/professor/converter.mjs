@@ -23,8 +23,8 @@ export function paraHtml(t) {
     .replace(/(\w)\^(\d+)/g, '$1<sup>$2</sup>');
 }
 
-function lerCampos(linhas) {          // linhas: [{ n, t }] -> { campos: Map, alts: [], erros: [], linhasErro: [], passos: [], pares: [], problemas: [] }
-  const campos = new Map(), alts = [], erros = [], linhasErro = [], passos = [], pares = [], problemas = [];
+function lerCampos(linhas) {          // linhas: [{ n, t }] -> { campos: Map, alts: [], erros: [], linhasErro: [], passos: [], pares: [], resolucao: [], problemas: [] }
+  const campos = new Map(), alts = [], erros = [], linhasErro = [], passos = [], pares = [], resolucao = [], problemas = [];
   let atual = null;
   for (const { n, t } of linhas) {
     if (!t.trim()) { atual = null; continue; }
@@ -32,21 +32,22 @@ function lerCampos(linhas) {          // linhas: [{ n, t }] -> { campos: Map, al
     if ((m = t.match(/^([A-D])\)\s*(.*?)(\s*\*)?\s*$/))) { alts.push({ letra: m[1], texto: m[2], certa: !!m[3], n }); atual = null; continue; }
     if ((m = t.match(/^Linha\s+(\d+):\s*(.*)$/i))) { linhasErro.push({ num: Number(m[1]), texto: m[2], n }); atual = null; continue; }
     if ((m = t.match(/^Passo\s+(\d+):\s*(.*)$/i))) { passos.push({ num: Number(m[1]), partes: m[2].split('|').map((x) => x.trim()), n }); atual = null; continue; }
+    if ((m = t.match(/^Resolu[cç][aã]o\s+(\d+):\s*(.*)$/i))) { resolucao.push({ num: Number(m[1]), partes: m[2].split(/\s\|(?:\s|$)/).map((x) => x.trim()) }); atual = null; continue; }
     if ((m = t.match(/^Par:\s*(.*)$/i))) { pares.push({ partes: m[1].split('|').map((x) => x.trim()), n }); atual = null; continue; }
     if ((m = t.match(/^Erro\s+(.+?):\s*(.*)$/i))) { atual = { alvo: erros, item: { chave: m[1].trim(), motivo: m[2], n } }; erros.push(atual.item); continue; }
     if ((m = t.match(/^([A-Za-zÀ-ú]+):\s*(.*)$/)) && ROTULOS.includes(SEM_ACENTO(m[1]))) {
       const nome = SEM_ACENTO(m[1]);
       campos.set(nome, { valor: m[2], n }); atual = campos.get(nome); continue;
     }
-    if ((m = t.match(/^([A-Za-zÀ-ú]+):/))) { problemas.push(`linha ${n}: rótulo "${m[1]}:" não existe (valem: Tipo, Dificuldade, Contexto, Enunciado, Resposta, Forma, Gabarito, Conta, Acertou, Errou, Habilidade, Fonte, Ordem, Linha N, Passo N, Par)`); atual = null; continue; }
+    if ((m = t.match(/^([A-Za-zÀ-ú]+):/))) { problemas.push(`linha ${n}: rótulo "${m[1]}:" não existe (valem: Tipo, Dificuldade, Contexto, Enunciado, Resposta, Forma, Gabarito, Conta, Acertou, Errou, Habilidade, Fonte, Ordem, Linha N, Passo N, Par, Resolução N)`); atual = null; continue; }
     if (atual) { if (atual.item) atual.item.motivo += ` ${t.trim()}`; else atual.valor += ` ${t.trim()}`; continue; }
     problemas.push(`linha ${n}: não entendi "${t.trim().slice(0, 40)}" (use um rótulo como Enunciado:, Tipo:, Resposta:, A), Erro A:)`);
   }
-  return { campos, alts, erros, linhasErro, passos, pares, problemas };
+  return { campos, alts, erros, linhasErro, passos, pares, resolucao, problemas };
 }
 
 function montarQuestao(bloco, cabecalho) {
-  const { campos, alts, erros, linhasErro, passos, pares, problemas } = lerCampos(bloco.linhas);
+  const { campos, alts, erros, linhasErro, passos, pares, resolucao, problemas } = lerCampos(bloco.linhas);
   const p = [...problemas], onde = (c) => `linha ${campos.get(c)?.n ?? bloco.n}`;
   const v = (c) => campos.get(c)?.valor.trim() ?? '';
   const falta = (c, nome) => { if (!v(c)) p.push(`linha ${bloco.n}: falta "${nome}:"`); };
@@ -109,6 +110,11 @@ function montarQuestao(bloco, cabecalho) {
   const acerto = paraHtml(v('acertou'));
   q.explicacao_acerto = /^correto/i.test(acerto) ? acerto : `${comeco} ${acerto}`;
   q.explicacao_erro = paraHtml(v('errou'));
+  if (resolucao.length) {              // F10.2: "Resolução 1: explicação | conta" (a conta é opcional)
+    if (resolucao.some((r, i) => r.num !== i + 1)) p.push(`linha ${bloco.n}: escreva "Resolução 1:", "Resolução 2:"... em ordem`);
+    if (resolucao.some((r) => r.partes.length > 2)) p.push(`linha ${bloco.n}: cada "Resolução" tem só uma conta: "explicação | conta" (módulo se escreve sem espaço dentro: |−3|)`);
+    q.resolucao = resolucao.map(({ partes: [t, c] }) => ({ texto: paraHtml(t), ...(c ? { conta: paraHtml(c) } : {}) }));
+  }
   return { q, p };
 }
 

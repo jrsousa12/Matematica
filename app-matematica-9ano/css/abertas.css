@@ -1,0 +1,24 @@
+/* Atividades abertas (F10.4): caminho "Explicar" na habilidade e a tela de escrever, enviada e corrigida. */
+.caminhos .ab-caminho { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr); justify-items: start; align-items: center; column-gap: var(--esp-3); padding-inline: var(--esp-4); text-align: start; }
+.ab-caminho .bloco-aba__icone { grid-row: 1 / 3; }
+.ab-caminho small { align-self: start; }
+.ab-caminho > span:nth-child(2) { align-self: end; }
+.ab-selo { display: inline-block; width: max-content; padding: 3px 12px; border-radius: 99px; font-weight: 700; font-size: var(--texto-sm); background: var(--cor-borda); color: var(--cor-texto); }
+.ab-selo--certo { background: var(--cor-sucesso-suave); }
+.ab-selo--parte { background: var(--ic-amarelo); color: var(--ic-contorno); }
+.ab-topo { display: flex; justify-content: space-between; align-items: center; gap: var(--esp-2); flex-wrap: wrap; }
+.ab-topo .etiqueta { flex: 1 1 180px; width: auto; }
+.ab-pergunta { font-size: var(--texto-md); line-height: 1.5; margin: 0; }
+.ab-campo { display: block; width: 100%; min-height: 168px; resize: vertical; padding: var(--esp-3); border: 2px solid var(--cor-borda); border-radius: 16px; background: var(--cor-superficie); color: var(--cor-texto); font: inherit; line-height: 1.5; }
+.ab-campo:focus { outline: 3px solid var(--cor-primaria); outline-offset: 1px; }
+.ab-teclas { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; }
+.ab-teclas button { min-height: 44px; border: 2px solid var(--cor-borda); border-radius: 12px; background: var(--cor-superficie); color: var(--cor-texto); font: 700 19px Lexend, sans-serif; cursor: pointer; padding: 0; }
+.ab-conta { display: flex; justify-content: space-between; gap: var(--esp-2); font-size: var(--texto-sm); color: var(--cor-texto-suave); }
+.ab-conta p, .ab-aviso { margin: 0; }
+.ab-aviso { font-size: var(--texto-sm); color: var(--cor-texto-suave); }
+.ab-minha { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; padding: var(--esp-3); border-radius: 16px; background: color-mix(in srgb, var(--cor-primaria) 9%, var(--cor-superficie)); line-height: 1.5; }
+.ab-prof { padding: var(--esp-3); border-radius: 16px; background: var(--cor-sucesso-suave); display: grid; gap: var(--esp-2); }
+.ab-prof--parte, .ab-prof--ainda { background: color-mix(in srgb, var(--ic-amarelo) 24%, var(--cor-superficie)); }
+.ab-prof p { margin: 0; }
+.ab-moedas { font-weight: 700; margin: 0; }
+.ab-topo + h1, .card > .ab-minha, .ab-moedas { margin-top: var(--esp-2); }

@@ -39,13 +39,13 @@ export function avaliar(texto) {
   function primario() {
     const k = tokens[i++];
     if (k === undefined) throw new Error('expressao incompleta');
-    if (k === '-') return primario().neg();
-    if (k === '+') return primario();
     if (k === '(') { const v = soma(); if (tokens[i++] !== ')') throw new Error('parenteses'); return v; }
     if (/^\d/.test(k)) return numero(k);
     throw new Error(`token inesperado: ${k}`);
   }
   function posfixo() {
+    if (prox() === '-') { i++; return posfixo().neg(); } // o sinal vem depois da potência: -2^2 = -4, (-2)^2 = 4
+    if (prox() === '+') { i++; return posfixo(); }
     let v = primario();
     while (prox() === '%' || prox() === '^') {
       if (tokens[i++] === '%') { v = v.div(new Q(100n)); continue; }

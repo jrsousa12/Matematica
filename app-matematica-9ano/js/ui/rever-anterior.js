@@ -5,6 +5,7 @@ import { obterQuestaoHab } from '../db/hab-repo.js';
 import { semCorrecao } from '../motor/sessao.js';
 import { respostaCerta, respostaDada } from '../motor/avaliar.js';
 import { enunciadoQuestao } from './questao-ui.js';
+import { botaoPassos, ligarPassos } from './passos.js';
 import { esc } from './comum.js';
 
 const SETA = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -31,6 +32,7 @@ function painel(q, item, posicao, feitas, total) {
         ${item.correta ? '' : `<strong>A certa é:</strong> ${esc(String(respostaCerta(q)))}.`}</p>
       ${motivo}
       <p class="pequeno">${item.correta ? q.explicacao_acerto : q.explicacao_erro}</p>
+      ${botaoPassos(q)}
     </div>
     <div class="linha linha--entre">
       <button class="botao botao--fantasma botao--compacto" id="rever-antes" type="button" ${posicao === 1 ? 'disabled' : ''}>${SETA} Anterior</button>
@@ -58,6 +60,7 @@ export function ligarAnterior(container, sessao) {
     esconder.forEach((el) => el.classList.add('oculto'));
     pilha.insertAdjacentHTML('beforeend', painel(q, item, posicao, feitas, total));
     mostrado = pilha.lastElementChild;
+    ligarPassos(mostrado, q);
     mostrado.querySelector('#rever-antes').addEventListener('click', () => mostrar(posicao - 1));
     mostrado.querySelector('#rever-depois').addEventListener('click', () => mostrar(posicao + 1));
     mostrado.querySelector('#rever-voltar').addEventListener('click', () => {

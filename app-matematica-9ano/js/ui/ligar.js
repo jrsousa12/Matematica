@@ -22,6 +22,7 @@ const INICIO = { pose: 'apontando', titulo: 'Digite o seu código', frase: 'Ele 
 
 const VAI = `<section class="card pilha-sm"><h2>O que vai para o professor</h2><ul class="ligar__lista">
   <li>${ICONES.certo}<span>Suas respostas, seus XP e seus dias de estudo.</span></li>
+  <li>${ICONES.certo}<span>O que você escreve nas atividades abertas.</span></li>
   <li>${ICONES.escudo}<span><strong>Seu nome não vai.</strong> Só a turma e o seu número da chamada.</span></li></ul></section>`;
 
 export const cabeca = (astro, { titulo, frase }) => `<div class="ligar__topo"><span class="ligar__astro">${astro}</span>

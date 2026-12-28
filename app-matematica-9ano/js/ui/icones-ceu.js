@@ -1,6 +1,7 @@
 // Ícones pequenos (18 a 40 px) do visual Constelação (U5 da beleza uniforme, 28/12/2026), da mesma família dos ilustrados:
 // contorno escuro, sombra embaixo à direita e brilho em cima. Toda peça tem cor própria (nada só de contorno), para aparecer
 // também no céu escuro. Mesmos nomes de js/ui/icones.js. As cores vêm dos tokens (--ic-*). Quadro de 24 x 24.
+import { afinar } from './traco-fino.js';
 
 const C = { am: 'var(--ic-amarelo)', ci: 'var(--ic-ciano)', ro: 'var(--ic-roxo)', la: 'var(--ic-laranja)', ve: 'var(--ic-verde)', co: 'var(--ic-coral)', br: 'var(--ic-branco)', cz: 'var(--ic-cinza)', mo: 'var(--ic-moeda-2)', k: 'var(--ic-contorno)' };
 const L = 'stroke-linejoin="round" stroke-linecap="round"';
@@ -32,4 +33,4 @@ const DESENHOS = {
 };
 
 export const ICONES_CEU = Object.fromEntries(Object.entries(DESENHOS).map(([nome, corpo]) =>
-  [nome, `<svg class="icone icone--cor" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">${corpo}</svg>`]));
+  [nome, `<svg class="icone icone--cor" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">${afinar(corpo)}</svg>`]));

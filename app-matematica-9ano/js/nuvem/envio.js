@@ -8,6 +8,7 @@ import { gerarSnapshot } from '../export/snapshot.js';
 import { obterPerfil } from '../db/progress-repo.js';
 import { prepararEnvio } from '../db/juntar-repo.js';
 import { aplicar, baixar, raizDe, receber } from './receber.js';
+import { buscarCorrecoes } from './correcoes.js';
 import { gravarTudo, outroGravou } from './lotes.js';
 import { hoje, isoLocal } from '../util/datas.js';
 
@@ -83,7 +84,7 @@ export async function ligarCelular(codigo, { turma, aluno }) {
       const v = await lerVinculo(token, uid);
       if (v?.convite !== convite) throw erro;
     }
-    await mudarNuvem(uid, { turma, aluno, estado: 'ligado', recebido: false, ultimo_envio: null, enviados: {}, visto: null, cursor: null, chegou: null });
+    await mudarNuvem(uid, { turma, aluno, estado: 'ligado', recebido: false, ultimo_envio: null, enviados: {}, visto: null, cursor: null, correcoes: null, chegou: null });
     return { ok: true };
   } catch (erro) { return recusa(erro); }
 }
@@ -150,6 +151,8 @@ export const juntarProgresso = (perfilNovo) => naFila(async () => {
 export async function enviar() {
   if (!nuvemExiste()) return 'fora';
   const resultado = await naFila(enviarAgora);
+  // Correções do professor: sem internet, ou com as regras antigas no banco, ficam para a próxima vez.
+  if (['em_dia', 'parcial'].includes(resultado)) await naFila(async () => buscarCorrecoes(await contexto())).catch((e) => { if (!e.tipo) console.error(e); });
   window.dispatchEvent(new CustomEvent(AVISO, { detail: resultado }));
   return resultado;
 }

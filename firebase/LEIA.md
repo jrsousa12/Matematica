@@ -10,6 +10,7 @@ Feito em 26/12/2026 e testado no emulador oficial. **Nada está ligado:** os pro
 |---|---|---|---|
 | O próprio progresso | Lê e grava | Lê; apaga só com login feito na última hora. **Não altera** | Nada |
 | Progresso de um colega | Nada | Idem | Nada |
+| Correção das atividades abertas | Lê a sua | Lê e grava; apaga só com login feito na última hora | Nada |
 | Códigos de acesso | Usa o seu, uma vez, dentro da validade | Cria (até 60 dias de validade), vê e cancela | Nada |
 | Lista de celulares ligados | Vê só o seu | Vê e desliga; o acesso cai na hora | Nada |
 | Lista de professores | Nada | Confere se está nela | Nada |
@@ -24,6 +25,9 @@ Tudo o que não está escrito nas regras é negado.
 - `turmas/{turma}/alunos/{aluno}`: situação atual. `progresso` é conferido campo a campo; `extras` é texto JSON.
 - `turmas/{turma}/alunos/{aluno}/dias/{AAAA-MM-DD}`: `sessoes` e `respostas` do dia, em texto JSON. Em texto a regra consegue
   limitar o tamanho, e o banco não gasta índice com cada resposta (`firestore.indexes.json`).
+
+- `turmas/{turma}/alunos/{aluno}/correcoes/{atividade}` (F10.4): `marca` (certo, parte ou ainda), `comentario` (até 300 letras) e
+  `resposta_em`, a hora do envio corrigido. O texto que o aluno escreve vai em `extras`, junto com a situação dele.
 
 ## Como o professor entra no painel (N3)
 
@@ -54,7 +58,7 @@ backup. Os códigos de acesso também não são guardados no computador. **O log
 
 ## Apagar (N5)
 
-O painel apaga nesta ordem: códigos sem uso e celulares, dias, situação e códigos usados (`painel-professor-9ano/js/nuvem/apagar.js`). As regras aceitam no máximo
+O painel apaga nesta ordem: códigos sem uso e celulares, dias e correções, situação e códigos usados (`painel-professor-9ano/js/nuvem/apagar.js`). As regras aceitam no máximo
 20 consultas por gravação em grupo, e cada documento gasta pelo menos uma: nunca juntar mais de 20 escritas. Passar disso aparece como "negado".
 
 **O login anônimo não sai pelo painel.** Depois de apagar, ele é um número aleatório que não aponta para aluno nem turma. Em **janeiro de 2028**, depois de "Apagar a turma",

@@ -1,10 +1,10 @@
 # Etapa 12 — Painel: ferramentas do professor
 
-Modelo geral: **Sonnet**; F12.1 pede **Opus**.
+Modelo geral: **Sonnet**.
 
 ### F12.1 Editor de questões no painel
 
-**Situação:** 💡 Ideia futura (Opus; decidir se vale a tela).
+**Situação:** ❌ Excluído pelo professor em 28/12/2026. Não propor de novo.
 - **O que é:** criar, editar, ocultar e duplicar questões; usar uma como modelo; gera arquivo para publicar.
 - **Onde ver:** 8A `editor.html`, `editor.js`, `banco-proprio.js`; FIS `editor.html`, `editor.js`; 5A `app-aluna/js/motor/ajustes-professor.js`.
 - **No 9º ano:** já existe o caminho `converter-professor.mjs` → rascunho → ficha → aprovar. O editor seria uma tela que gera o mesmo `.md` do professor (sem pular a aprovação e os conferidores).

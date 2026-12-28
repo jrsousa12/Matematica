@@ -14,7 +14,7 @@ const P = await novaPessoa(browser, DIA, { timezoneId: 'America/Sao_Paulo' });
 const { page } = P;
 const foto = async (nome) => { if (fotos) { await page.waitForTimeout(500); await page.screenshot({ path: `${pasta}${nome}.png` }); } };
 const clicaveis = (sel) => page.$$eval(sel, (l) => l.length > 0 && l.every((e) => { const c = getComputedStyle(e);
-  return c.borderTopWidth === '3px' && /0px 5px 0px/.test(c.boxShadow) && getComputedStyle(e, '::after').content.includes('›'); }));
+  return parseFloat(c.borderTopWidth) >= 1 && parseFloat(c.borderTopWidth) <= 2 && /0px 3px 0px/.test(c.boxShadow) && getComputedStyle(e, '::after').content.includes('›'); }));
 
 // ---- Aviso de privacidade no cadastro
 await P.abrir();

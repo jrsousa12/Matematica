@@ -1,9 +1,10 @@
 // Regras do schema 2.0 (ano por habilidades), níveis 2 e 3 do validador. Formato: materiais/schema-2.0.md.
 
+import { MAX_TEXTO } from '../compartilhado/motor/abertas.js';
 import { ehObjeto, ehNumero, ehTexto, estruturaBasica, valoresBasicos } from './regras-comuns.js';
 
 const LISTAS = ['sessoes', 'respostas', 'dominio_habilidade', 'badges'];
-const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao', 'desafios'];
+const LISTAS_OPCIONAIS = ['resumo_respostas', 'revisao', 'desafios', 'abertas'];
 
 export const HABILIDADE = /^9[NAGME]\d+\.\d+$/;
 export const TIPOS_SESSAO = ['missao', 'desafio', 'treino', 'mini_simulado', 'simulado_codigo', 'diagnostica', 'ferias',
@@ -70,13 +71,20 @@ function desafio(x) {
     x.tentativas.every((t) => ehObjeto(t) && contagemOk(t.acertos, t.total) && t.total > 0 && ehTexto(t.dia));
 }
 
+// Atividade aberta (F10.4, opcional): o texto que o aluno enviou.
+function aberta(x) {
+  return ehObjeto(x) && /^9[NAGME]\d+\.\d+_a\d{2}$/.test(x.atividade) && ehTexto(x.texto) && x.texto.length <= MAX_TEXTO &&
+    /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(x.enviada_em) && Date.parse(x.enviada_em) > 0;
+}
+
 const CONFERENCIAS = [
   ['sessoes', sessao, 'Sessão', 'id, data, tipo, acertos e total'],
   ['respostas', resposta, 'Resposta', 'id, questão, habilidade, tipo, origem, resposta, correta e data'],
   ['dominio_habilidade', dominio, 'Domínio', 'habilidade, acertos, total, situação, medalha e últimas'],
   ['resumo_respostas', resumo, 'Resumo', 'questão, habilidade, vezes, acertos e escolhas'],
   ['revisao', itemRevisao, 'Item de revisão', 'tipo, item, etapa e data'],
-  ['desafios', desafio, 'Desafio', 'código D-, bimestre e até 3 tentativas com acertos, total e dia']
+  ['desafios', desafio, 'Desafio', 'código D-, bimestre e até 3 tentativas com acertos, total e dia'],
+  ['abertas', aberta, 'Atividade aberta', 'atividade, texto de até 1.000 letras e data']
 ];
 
 export function valores2(s) {

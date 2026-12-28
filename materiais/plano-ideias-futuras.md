@@ -1,48 +1,17 @@
-# Plano das 3 ideias futuras (17/12/2026)
+# Plano das 2 ideias: passo a passo e atividades abertas
 
-Itens: **F12.1** editor de questões no painel, **F10.2** animações de resolução passo a passo,
-**F10.4** atividades abertas corrigidas pelo professor. Origem: `materiais/funcionalidades/etapa-10-estudo-extras.md` e
-`etapa-12-painel-ferramentas.md`. **Situação: plano escrito, aguardando a validação do professor.** O F12.5 (relatório cifrado) foi excluído pelo professor em 25/12/2026: não propor de novo. Nada é programado antes
-do "aprovado"; depois, uma parte por vez, primeiro no `teste`, com testes novos (regra dos 100%).
+**Aprovado pelo professor em 28/12/2026.** Uma por vez, primeiro no `teste`, com prévia antes do código e testes novos (regra dos 100%).
 
-## Resumo e ordem sugerida
+| Ordem | Item | Situação |
+| :---: | :--- | :--- |
+| 1 | F10.2 Resolução passo a passo | prévia feita em 28/12/2026 (https://claude.ai/artifact/5reCoKWvP1sy7VdZTsyab2, cópia em `materiais/pranchas-passos/`); ✅ tudo A; código no `teste` (app 2.66.0, 28/12/2026). Falta: revisão do piloto (`materiais/lotes/passos-piloto.md`) e publicar os passos |
+| 2 | F10.4 Atividades abertas (só texto) | prévia feita em 28/12/2026 (https://claude.ai/artifact/5SVajRLiTKseBN8zLprh5v, cópia em `materiais/pranchas-abertas/`); ✅ tudo A; código no `teste` (app 2.67.0 e painel 1.21.0, 28/12/2026). Falta: revisão das 8 atividades (`materiais/lotes/abertas-piloto.md`) e publicar |
 
-| Ordem | Item | Recomendação | Mexe em | Tamanho | Modelo do código |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | F12.1 Editor de questões | **Fazer a versão leve** (escrever, conferir na hora e baixar o arquivo; a aprovação continua igual) | só o painel | médio | Sonnet |
-| 2 | F10.2 Animações passo a passo | **Fazer**, com o aluno avançando passo a passo pelo botão | app, formato 2027, conferidores | grande | Sonnet (player) e Opus (formato) |
-| 3 | F10.4 Atividades abertas | **Fazer só texto** (sem foto), antes de a turma começar, com o termo LGPD atualizado | conteúdo, app, exportação (2.2), painel | grande | Opus |
-
-Por que esta ordem: o editor ajuda logo na produção de questões da primeira avaliação (Fase 7); as animações não mexem
-na exportação; as atividades abertas mudam o formato e o termo, então precisam estar prontas antes de a turma começar.
+❌ F12.1, editor de questões no painel: excluído pelo professor em 28/12/2026. Não propor de novo.
 
 ---
 
-## 1. F12.1 Editor de questões no painel
-
-**O que é hoje:** o professor escreve um `.md` no formato de `materiais/modelo-questao-professor.md`, o Claude roda
-`converter-professor.mjs` → rascunho e ficha → aprovação → `aprovar-lote.mjs`. O que dá trabalho é acertar o formato à mão.
-
-**Como fica (versão leve):** aba nova **"Escrever"** no painel.
-- Formulário por tipo (múltipla escolha, numérica, V/F e os 6 tipos novos): habilidade, dificuldade, enunciado,
-  alternativas com a certa marcada, motivo de cada errada, "Acertou" e "Errou".
-- **Conferência na hora**, com as mesmas regras do conversor: 4 alternativas, motivo de cada errada, textos dentro do limite,
-  aviso se a letra certa se repete muito no lote.
-- **Prévia** da questão como o aluno vê (reaproveita a tela da aba Questões).
-- **"Duplicar como modelo"** na aba Questões: abre a questão existente no formulário para fazer uma parecida.
-- Botões **"Baixar arquivo .md"** e **"Copiar"**: o professor manda o arquivo ao Claude e o caminho segue igual
-  (conversor, ficha, aprovação, conferidores). O painel **não publica nada sozinho** (ele não tem servidor).
-- O rascunho fica guardado no banco do painel (não se perde ao fechar) e entra no backup.
-
-**Partes:** 1a gerador do `.md` (regra pura, com teste que passa o texto gerado pelo `converter-professor` e confere que volta
-igual) · 1b aba "Escrever" com formulário, conferência e prévia · 1c "Duplicar como modelo" · 1d testes de ponta a ponta.
-
-**Fica de fora (fase 2, só se o professor pedir):** editar ou ocultar uma questão já publicada. Pede uma linha nova
-`Substitui: 9N1.5_q012` no conversor e um campo `oculta` no conteúdo; é mais delicado porque muda questão que o aluno já respondeu.
-
-**Decidir:** (a) vale a tela? (recomendo sim, versão leve); (b) editar e ocultar publicadas ficam para depois?
-
-## 2. F10.2 Animações de resolução passo a passo
+## 1. F10.2 Animações de resolução passo a passo
 
 **O que já existe:** o motor de figuras tem os moldes `passos` e `resolucao` (até 6 passos, figura opcional em cima) e o
 modo animado, em que os passos surgem um a um (`js/figuras/moldes-explicacao.js`). O app ainda não usa isso na correção.
@@ -56,13 +25,18 @@ modo animado, em que os passos surgem um a um (`js/figuras/moldes-explicacao.js`
 
 **Partes:** 2a campo `resolucao` no formato 2027, no `conferir-estrutura-2027` e no `conferir-figuras` (e no conversor do
 professor: linhas `Passo 1:`, `Passo 2:`...) · 2b o quadro passo a passo (regra pura de avançar e voltar + tela) · 2c ligar na
-correção, na lição e no Reveja · 2d **piloto de conteúdo**: 10 questões de uma habilidade com passos escritos pelo Claude (ou
+correção, na lição e no Anterior (o Reveja abre da correção, que já tem o botão) · 2d **piloto de conteúdo**: 10 questões de uma habilidade com passos escritos pelo Claude (ou
 pelo Gemini), revisados pelo professor antes de publicar · 2e testes.
 
-**Decidir:** (a) passo pelo toque (recomendo) ou animação automática; (b) qual habilidade no piloto (sugestão: 9N1.5, operações
-com reais, que tem mais questões); (c) quem escreve os passos depois do piloto (Claude, Gemini ou o professor).
+**Na prévia (28/12/2026):** o quadro é texto do app, e não desenho, para seguir o tamanho da letra e o alto-falante. Cada passo tem
+`texto`, `conta` (alinhada pelo sinal de igual) e `figura` opcional, que muda com o passo. O aluno avança pelo toque. Corrigir junto: o molde
+`balanca` corta de leve a primeira caixa quando o prato tem 4 itens (2 questões do banco).
 
-## 3. F10.4 Atividades abertas corrigidas pelo professor
+**Decidido pelo professor em 28/12/2026: tudo A.** As opções eram: (1) onde abre: A por cima da tela, B dentro da correção; (2) quando aparece: A errando e acertando,
+B só errando; (3) piloto: A 5 questões da 9N1.5 e 5 da 9A1.1, B 10 da 9N1.5; (4) quem escreve: A Claude no piloto, com revisão do
+professor com o Gemini, e depois o Gemini, B o professor.
+
+## 2. F10.4 Atividades abertas corrigidas pelo professor
 
 **Como fica:**
 - **Atividade aberta** = pergunta sem correção automática, escrita pelo professor no conteúdo (tipo novo `aberta`), com a
@@ -82,10 +56,13 @@ com reais, que tem mais questões); (c) quem escreve os passos depois do piloto 
 **Partes:** 3a plano do formato (tipo `aberta`, schema 2.2) validado · 3b conteúdo e conferidor · 3c tela do app e exportação ·
 3d painel: importar e corrigir · 3e devolutiva por link (se aprovada) · 3f termo, "Sobre" e testes.
 
-**Decidir:** (a) só texto (recomendo) ou também foto do caderno (pesa no arquivo e é imagem do aluno); (b) devolutiva por link
-ou só na aula; (c) dá XP ou moedas por enviar; (d) quem escreve as primeiras atividades.
+**Na prévia (28/12/2026), o que mudou do plano:** o banco na nuvem já existe, então a correção volta por ele, e não por link. No app, a
+atividade é o caminho "Explicar" na página da habilidade, com uma fileira de sinais (× ÷ / % ² ³ √ =). No painel, aba "Abertas" com as marcas
+Certo, Em parte e Ainda não, comentário e frases prontas. A volta pela nuvem pede regra nova no Firebase (o professor grava a correção, o
+aluno só lê a dele) e teste no emulador; o professor publica a regra. "Apagar aluno" e "Apagar a turma" precisam apagar também as respostas e correções.
 
-## Depois da validação
+**Feito em 28/12/2026, com uma diferença do plano:** o `schema_version` ficou em 2.1 (campo opcional `abertas`), para o painel antigo não recusar o arquivo.
 
-Marcar as decisões aqui e na tabela de `materiais/funcionalidades/LEIA.md`, pôr os itens aprovados na fila do `HANDOFF.md`
-na ordem escolhida e registrar as decisões em `REFERENCIA.md`.
+**Decidido pelo professor em 28/12/2026: tudo A:** (1) o que envia: A só texto, B texto e foto; (2) como a correção volta: A no app de quem ligou o celular e na
+aula para os outros, B só na aula; (3) por enviar: A 5 moedas, uma vez por atividade, sem XP, B nada; (4) reescrever: A mais uma vez com "Em parte"
+ou "Ainda não", B um envio só; (5) quem escreve as primeiras: A Claude, 8 do 1º bimestre, com revisão do professor com o Gemini, B o professor.

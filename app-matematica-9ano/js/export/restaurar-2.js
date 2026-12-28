@@ -6,6 +6,7 @@ import { progressoInicial } from '../db/schema.js';
 import { normalizarSelos } from '../motor/selos.js';
 import { normalizarGanhos } from '../motor/acessorios.js';
 import { normalizarFeitos } from '../motor/conquistas-contagem.js';
+import { lerEnvios } from '../motor/abertas.js';
 import { normalizarEscolhas } from '../motor/acabamentos.js';
 import { VERSOES_2 } from './montador-2.js';
 
@@ -67,6 +68,7 @@ export function paraBanco(s, habilidades = []) {
       diagnostica_feita: diagnostica,
       ...(s.loja ? { loja: s.loja } : {}),
       ...(s.desafios?.length ? { desafios: Object.fromEntries(s.desafios.map((d) => [d.codigo, d])) } : {}),
+      abertas: lerEnvios(s.abertas), // sempre: sem o campo, as respostas que estavam no celular saem
       ...(s.selos ? { selos: normalizarSelos(s.selos) } : {}),
       ...(s.bau ? { cartas_bau: [s.bau.cartas ?? []].flat().map(String), acessorios: normalizarGanhos(s.bau.acessorios) } : {}),
       ...(s.acabamentos ? { acabamentos: normalizarEscolhas(s.acabamentos) } : {}),

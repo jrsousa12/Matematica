@@ -79,9 +79,9 @@ async function pessoa(esquema) {
       return { borda: parseFloat(c.borderTopWidth), sombra: c.boxShadow }; };
     return { card: ver('.card'), botao: ver('.botao:not(.botao--fantasma)') };
   });
-  // Contorno A: cartão sem contorno escuro e com sombra desfocada; botão com contorno de 3 px e degrau sólido (desfoque 0)
+  // Contorno A: cartão sem contorno escuro e com sombra desfocada; botão com contorno fino e degrau baixo e sólido (desfoque 0; linhas.css)
   ok(pecas.card && pecas.card.borda <= 1 && /\d+px \d+px [1-9]\d*px/.test(pecas.card.sombra), `contorno A: cartão sem contorno, sombra macia (${pecas.card && pecas.card.sombra})`);
-  ok(pecas.botao && pecas.botao.borda === 3 && /rgb\([^)]*\) 0px 5px 0px/.test(pecas.botao.sombra), `contorno A: botão com degrau (${pecas.botao && pecas.botao.sombra})`);
+  ok(pecas.botao && pecas.botao.borda >= 1 && pecas.botao.borda <= 2 && /rgb\([^)]*\) 0px 3px 0px/.test(pecas.botao.sombra), `contorno A: botão com degrau (${pecas.botao && pecas.botao.sombra})`);
   await page.evaluate(() => { location.hash = '#/rota-que-quebra'; });
   ok(N.erros.length === 0, `abertura sem erros no console (${N.erros.slice(0, 2).join(' | ')})`);
   await N.ctx.close();

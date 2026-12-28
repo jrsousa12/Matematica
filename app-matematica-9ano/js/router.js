@@ -31,6 +31,7 @@ import * as desafio from './ui/desafio.js';
 import * as adicionarAluno from './ui/alunos-adicionar.js';
 import * as sairDoCelular from './ui/alunos-sair.js';
 import * as ligar from './ui/ligar.js';
+import * as explicar from './ui/explicar.js';
 import { htmlCarregando, htmlFalha, prepararEstados } from './ui/estados.js';
 import { obterPerfil, obterProgresso } from './db/progress-repo.js';
 import { liberarTudo } from './db/tudo-liberado.js';
@@ -49,6 +50,7 @@ const ROTAS = {
   habilidade: { modulo: habilidade, titulo: 'Habilidade', barra: true, aba: 'mapa' },
   ficha: { modulo: ficha, titulo: 'Ficha-resumo', barra: false },
   licao: { modulo: licao, titulo: 'Lição', barra: false },
+  explicar: { modulo: explicar, titulo: 'Explicar', barra: false, moedas: true },
   pratica: { modulo: pratica, titulo: 'Prática', barra: false },
   desafio: { modulo: desafio, titulo: 'Desafio', barra: false },
   resultado: { modulo: resultado, titulo: 'Resultado', barra: false },
@@ -128,7 +130,7 @@ export async function renderizar() {
   document.getElementById('topo-extra').textContent = '';
   marcarAba(rota.aba);
   mostrarVoltar(nome, params);
-  mostrarMoedas(rota.barra && nome !== 'loja', execucao);
+  mostrarMoedas((rota.barra && nome !== 'loja') || rota.moedas, execucao);
   container.innerHTML = htmlCarregando();
   try {
     await rota.modulo.render(container, params, { navegar: irPara, voltando: voltando() });
@@ -152,5 +154,6 @@ export function iniciarRouter() {
   window.addEventListener(CHEGOU, () => { // chegou estudo do outro celular: os números da tela mudam
     if (['home', 'mapa', 'perfil'].includes(lerHash().nome) && !document.querySelector('dialog[open], [role="dialog"]')) { manterLugar(); renderizar(); }
   });
+  explicar.avisarCorrecoes(() => { manterLugar(); renderizar(); });
   return renderizar();
 }

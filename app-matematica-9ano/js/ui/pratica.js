@@ -19,6 +19,7 @@ import { visualAtual } from './visual.js';
 import { permiteNovaTentativa, htmlPista, travarSemRevelar, ligarPista, reabrirQuestao } from './nova-tentativa.js';
 import { avaliarResposta } from '../motor/avaliar.js';
 import { podeRever, botaoAnterior, ligarAnterior } from './rever-anterior.js';
+import { ligarPassos } from './passos.js';
 import { ligarReveja } from './reveja.js';
 import { ehRelampago, precisaPronto, telaPronto, ligarPronto, htmlRelogio, ligarRelogio, pararRelogio } from './relogio.js';
 
@@ -153,6 +154,7 @@ export async function render(container, params, { navegar }) {
       marcarCorrecao(container, questao, bruto2, rr.correta, r.certa);
       const fala = await htmlFalaCorrecao(rr.correta, r.sessao.itens.length);
       area.innerHTML = htmlFeedback(questao, rr, bruto2, terminou, fala);
+      ligarPassos(area, questao); // F10.2
       if (!rr.correta) ligarReveja(area, questao); // F4.1
       container.querySelector('#sair').classList.add('oculto');
       container.querySelector('#ver-anterior')?.parentElement.classList.add('oculto');

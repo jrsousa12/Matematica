@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Contorno fino nos botões</title>
+<meta name="claude:search" content="Prévia de visual de um app de Matemática: compara o contorno dos botões de hoje com duas versões mais finas, em fotos de sete telas. Quem abre escolhe a versão e o tema claro ou escuro e vê todas as telas mudarem juntas. Fundo azul-noite com botões amarelos.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Baloo 2";src:url(baloo-2.woff2);font-weight:400 800}
+@font-face{font-family:Lexend;src:url(lexend.woff2);font-weight:300 800}
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(170deg,#0b1240,#1b1160 45%,#341470) fixed;color:#fff;font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:clamp(24px,3.4vw,32px)}
+p{margin:0;max-width:64ch}.sv{color:#c9d2ff}
+section{max-width:1240px;margin:auto;padding:32px max(16px,3vw);display:grid;gap:20px}
+nav{position:sticky;top:env(safe-area-inset-top,0);z-index:2;background:#0b1240;border-block:1px solid #ffffff22}
+nav>div{max-width:1240px;margin:auto;padding:10px max(16px,3vw);display:flex;flex-wrap:wrap;gap:8px 20px}
+nav span{display:flex;gap:6px;flex-wrap:wrap}
+button{font:600 15px/1.2 Lexend,sans-serif;color:#fff;background:#ffffff12;border:1.5px solid #a0b9ff99;border-radius:12px;padding:8px 14px;min-height:44px;cursor:pointer}
+button[aria-pressed=true]{background:#ffd23f;border-color:#ffd23f;color:#2a1a00}
+:focus-visible{outline:3px solid #5ef0ff;outline-offset:2px}
+#telas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 24px}
+figure{margin:0;display:grid;gap:10px;align-content:start;justify-items:center}
+img{width:100%;max-width:390px;height:auto;display:block;border-radius:22px;border:1px solid #ffffff33}
+figcaption{width:100%;max-width:390px;font-size:15px;color:#c9d2ff}figcaption b{display:block;color:#fff;font-size:17px}
+ol{margin:0;padding-left:1.3em;display:grid;gap:14px;max-width:72ch}
+</style></head><body>
+<section><h1>Contorno fino em tudo o que se toca</h1>
+<p class="sv">São fotos do app de verdade com o visual novo aplicado. Troque a versão e o tema: todas as telas mudam juntas. A recomendada é a A.</p></section>
+<nav><div><span role="group" aria-label="Versão" id="v"></span><span role="group" aria-label="Tema" id="t"></span></div></nav>
+<section><p id="diz" aria-live="polite"></p><div id="telas"></div></section>
+<section><h2>O que decidir</h2><ol>
+<li><b>Qual linha?</b> A: fina e suave (1,5 px, azul-lilás). B: fina e escura (2 px, a cor de hoje). Recomendo a A: é a mais leve e continua fácil de ver nos dois temas.</li>
+<li><b>Meta de treino e escolhas de Configurações:</b> A: cada opção vira um botão separado, como nas fotos. B: ficam na barra única de hoje, só com a linha mais fina. Recomendo a A.</li>
+<li><b>Cartões que abrem telas</b> (Jogos, Simulado, lições): A: também ganham contorno. B: ficam sem. Recomendo a A.</li></ol>
+<p class="sv">Não mudam: a barra de baixo, a seta de voltar do topo, as fases da trilha da Início, e o verde e o coral de certo e errado. No tema de alto contraste, as linhas continuam grossas, para quem precisa delas.</p></section>
+<script>{
+const V=[['0','Hoje','Hoje: linha de 3 px, quase preta. Vários botões não têm contorno, e no tema escuro ele quase some.'],['A','A: fina e suave','A: linha de 1,5 px, azul-lilás, com relevo mais baixo. Todos os botões têm contorno.'],['B','B: fina e escura','B: linha de 2 px na cor escura de hoje (clara no tema escuro). Todos os botões têm contorno.']];
+const T=[['light','Claro'],['dark','Escuro']];
+const F=[['habilidade','Habilidade','Caminhos, meta de treino e lições'],['questao','Questão','O X e o "Anterior" ganham contorno'],['correcao','Correção','"Ver a resposta" ganha contorno'],['janela','Janela de confirmar','"Cancelar" ganha contorno'],['praticar','Praticar','Cartões que abrem telas'],['config','Configurações','Escolhas de letra, tema e céu'],['conquistas','Conquistas','Peças que abrem uma janela']];
+let v='A',t='light';const $=(i)=>document.getElementById(i);
+$('telas').innerHTML=F.map(([f,n,d])=>`<figure><img data-f="${f}" width="585" height="1200" alt="Tela ${n}"><figcaption><b>${n}</b>${d}</figcaption></figure>`).join('');
+const pintar=()=>{
+ $('v').innerHTML=V.map(([k,n])=>`<button data-v="${k}" aria-pressed="${k===v}">${n}</button>`).join('');
+ $('t').innerHTML=T.map(([k,n])=>`<button data-t="${k}" aria-pressed="${k===t}">${n}</button>`).join('');
+ $('diz').textContent=V.find((x)=>x[0]===v)[2];
+ document.querySelectorAll('img').forEach((i)=>{i.src=`${i.dataset.f}-${t}-${v}.webp`});};
+document.querySelector('nav').addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.v?'v':'t';if(k==='v')v=b.dataset.v;else t=b.dataset.t;pintar();document.querySelector(`[data-${k}="${k==='v'?v:t}"]`).focus({preventScroll:true});});
+pintar();}</script></body></html>

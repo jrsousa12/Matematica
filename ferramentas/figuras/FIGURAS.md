@@ -305,7 +305,7 @@ Exemplo: `{"molde":"planificacao","dados":{"tipo":"cubo","celulas":[[0,0],[1,0],
 
 ## Álgebra
 
-### `balanca` (9A1.1, 9A1.2; usado 8x; impressão caab51b2)
+### `balanca` (9A1.1, 9A1.2; usado 8x; impressão 1590915c)
 
 Balança de dois pratos com caixas de valor desconhecido (x) e pesos numerados; equilibrada = equação.
 
