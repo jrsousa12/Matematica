@@ -73,9 +73,9 @@ export async function novaPessoa(browser, diaInicial, { modoLeve = false, url = 
   const page = await ctx.newPage();
   // A curiosidade do dia abre por cima da Início: nos outros testes ela é fechada quando atrapalha um toque.
   if (!curiosidade) await page.addLocatorHandler(page.locator('dialog.curiosa[open]'), (j) => {
-    const fechar = j.locator('.curiosa__x');
-    return fechar.click({ timeout: 2000 }) // computador cheio: o toque pode não caber em 2 s, então fecha direto na página
-      .catch(() => fechar.evaluate((b) => b.click(), null, { timeout: 2000 }))
+    // Computador cheio: o toque pode não caber em 2 s. Por isso, sem limite de tempo, fecha direto na página se ainda estiver aberta.
+    return j.locator('.curiosa__x').click({ timeout: 2000 }).catch(() => {})
+      .then(() => page.evaluate(() => document.querySelector('dialog.curiosa[open] .curiosa__x')?.click()))
       .catch(() => {}); // a janela pode sair sozinha, junto com a tela
   });
   const erros = [];

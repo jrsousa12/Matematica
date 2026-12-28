@@ -3,7 +3,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { ACABAMENTOS, nivelDaFigurinha, nivelDaCarta, acertosDoNivel, proximoDaCarta, acabamentoAtual, normalizarEscolhas } from '../js/motor/acabamentos.js';
-import { FIGURINHAS, CARTAS, svgDaFigurinha, svgDaCarta, SVG_BLOQUEADA, comoImagem, comoDesenhoVivo } from '../js/ui/colecao/desenhar.js';
+import { FIGURINHAS, CARTAS, svgDaFigurinha, svgDaCarta, comoImagem, comoDesenhoVivo } from '../js/ui/colecao/desenhar.js';
+import { sombraCarta, sombraFigurinha } from '../js/ui/colecao/sombra.js';
 
 const dados = (f) => JSON.parse(readFileSync(new URL(`../js/data/${f}`, import.meta.url), 'utf8'));
 
@@ -87,5 +88,17 @@ test('todo movimento dos desenhos existe no css/colecao-viva.css', () => {
 });
 
 test('a imagem leva o SVG dentro do próprio endereço', () => {
-  assert.equal(decodeURIComponent(comoImagem(SVG_BLOQUEADA).replace('data:image/svg+xml,', '')), SVG_BLOQUEADA);
+  const svg = sombraFigurinha('9N1.5');
+  assert.equal(decodeURIComponent(comoImagem(svg).replace('data:image/svg+xml,', '')), svg);
+});
+
+test('bloqueadas: cada carta e figurinha tem a sua própria sombra, nunca igual ao desenho ganho', () => {
+  const sombras = [...Object.keys(CARTAS).map(sombraCarta), ...Object.keys(FIGURINHAS).map(sombraFigurinha)];
+  assert.equal(sombras.length, 78);
+  assert.equal(new Set(sombras).size, 78);
+  for (const s of sombras) {
+    assert.match(s, /filter="url\(#d_s\)"/);
+    assert.doesNotMatch(s, /undefined|NaN/);
+  }
+  assert.equal(sombraCarta('nao-existe') + sombraFigurinha('9X1.1'), '');
 });

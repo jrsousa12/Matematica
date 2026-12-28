@@ -10,11 +10,13 @@ await P.abrir(); await P.cadastrar('Aluno Cartas');
 
 // tela vazia: 0 de 19, todas bloqueadas, falta 40 para a primeira
 await P.abrir('#/cartas');
-ok((await page.textContent('.card strong')).includes('0 de 19 cartas'), 'sem acertos: 0 de 19 cartas');
+ok((await page.textContent('#cartas-conta')).includes('0 de 19 cartas'), 'sem acertos: 0 de 19 cartas');
 ok((await page.locator('.figurinha--falta').count()) === 19, 'as 19 começam bloqueadas');
-ok((await page.textContent('.card p')).includes('Faltam 40'), 'mostra quantos acertos faltam');
+ok(/Faltam 40 acertos\s*0 de 40/.test(await page.textContent('.proxima-carta')), 'a próxima carta mostra quantos acertos faltam');
+ok(await page.locator('.figurinha--falta .figurinha__quadro .icone').count() === 19 && new Set(await page.locator('.figurinha--falta img').evaluateAll((l) => l.map((i) => i.src))).size === 19, 'cada carta bloqueada mostra a sua própria sombra, com cadeado');
+ok(await page.locator('.figurinha--falta img').first().evaluate(async (i) => { await i.decode(); return i.naturalWidth > 0; }), 'a sombra aparece como imagem');
 await page.click('[data-c=c01]');
-ok((await page.textContent('.modal, dialog, body')).includes('Chegue a 40 acertos'), 'carta bloqueada diz a meta');
+ok((await page.textContent('.modal, dialog, body')).includes('Chegue a 40 acertos no app para ganhar esta carta. Faltam 40 acertos.') && await page.locator('.modal .barra-carta').count() === 1, 'carta bloqueada diz a meta e quanto falta, com barra');
 
 // 35 acertos antigos + uma missão de 8 certas = cruza a meta de 40: aviso "Carta nova!" no resultado
 await P.gravar('respostas', Array.from({ length: 35 }, (_, i) => ({ id: `antiga-${i}`, sessao_id: 'antiga', questao_id: `x${i}`,
@@ -54,7 +56,7 @@ await page.click('[data-c=c01]');
 ok(await botao('vitral').getAttribute('aria-pressed') === 'true' && await botao('metalico').isDisabled(), 'com 60 acertos: o Vitral aparece sozinho e o Metálico continua fechado');
 const mexe = () => page.locator('.modal .colecao-viva .anim-rosacea').evaluate((e) => getComputedStyle(e).animationName);
 ok(await mexe() === 'colecao-gira', 'a carta aberta se mexe');
-ok(await page.locator('.album-grade svg').count() === 0, 'na coleção, as cartas ficam paradas (imagens)');
+ok(await page.locator('.album-grade .colecao-viva').count() === 0, 'na coleção, as cartas ficam paradas (imagens)');
 await page.evaluate(() => { document.documentElement.dataset.leve = 'on'; });
 ok(await mexe() === 'none' && await page.locator('.modal .anim-faixa').evaluate((e) => getComputedStyle(e).opacity) === '0', 'no modo leve a carta aberta para, sem a faixa de luz por cima');
 await page.evaluate(() => { delete document.documentElement.dataset.leve; });

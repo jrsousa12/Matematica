@@ -49,9 +49,9 @@ for (const t of TAMANHOS) {
 const A = await novaPessoa(browser, '2027-02-15', { viewport: { width: 360, height: 740 } });
 await A.abrir(); await A.cadastrar('Aluno Letra');
 await A.abrir('#/configuracoes');
-await A.page.click('.opcoes-letra [data-letra="maior"]');
+await A.page.click('.grupo-ajustes .meta-barra [data-letra="maior"]');
 ok(await tamanhoLetra(A.page) === 20, 'Muito grande: letra base passa de 16 para 20 px na hora');
-ok((await A.page.getAttribute('.opcoes-letra [data-letra="maior"]', 'aria-pressed')) === 'true', 'o botão escolhido fica marcado');
+ok((await A.page.getAttribute('.grupo-ajustes .meta-barra [data-letra="maior"]', 'aria-pressed')) === 'true', 'o botão escolhido fica marcado');
 for (const tela of TELAS) {
   await A.abrir(tela);
   ok(await semRolagemLateral(A.page), `Muito grande no celular de 360 px, ${tela}: sem rolagem para o lado`);
@@ -61,10 +61,10 @@ await A.abrir('#/configuracoes');
 if (FOTOS) {
   await A.page.evaluate(() => scrollTo(0, 0));
   await A.page.screenshot({ path: `${PASTA}celular-perfil-letra-muito-grande-topo.png` });
-  await A.page.locator('.opcoes-letra').first().scrollIntoViewIfNeeded();
+  await A.page.locator('.grupo-ajustes .meta-barra').first().scrollIntoViewIfNeeded();
   await A.page.screenshot({ path: `${PASTA}celular-perfil-letra-muito-grande-ajuste.png` });
 }
-await A.page.click('.opcoes-letra [data-letra="normal"]');
+await A.page.click('.grupo-ajustes .meta-barra [data-letra="normal"]');
 ok(await tamanhoLetra(A.page) === 16, 'Normal: volta a 16 px');
 ok(A.erros.length === 0, 'ajuste da letra: sem erros no console');
 

@@ -2,6 +2,7 @@
 // as animações pesadas (confete, brilhos, estrelas que pulsam, balanços); as transições curtas ficam.
 // Pistas: o que o aparelho diz de si e a fluidez medida depois que a primeira tela abre (js/motor/modo-leve.js).
 // A medição fica guardada, para o modo leve valer logo na próxima abertura. Também o cartão de Configurações.
+import { linha } from './ajuste-peca.js';
 import { decidirLeve, fluidezRuim } from '../motor/modo-leve.js';
 import { lerModoLeve, gravarModoLeve, lerLentoMedido, gravarLentoMedido } from '../db/preferencias.js';
 
@@ -43,18 +44,15 @@ export function medirFluidez({ espera = 500, duracao = 3000 } = {}) {
   });
 }
 
-// Cartão de Configurações: só aparece com o modo leve ligado sozinho ou com as animações completas escolhidas.
-export function cartaoModoLeve() {
+// Linha de Configurações: só aparece com o modo leve ligado sozinho ou com as animações completas escolhidas.
+export function linhaModoLeve() {
   const completo = lerModoLeve() === 'completo';
   if (!completo && !modoLeveLigado()) return '';
-  return `<section class="card pilha-sm" id="cartao-modo-leve">
-    <h2>Modo leve</h2>
-    <p class="pequeno suave" id="modo-leve-texto">${completo
-    ? 'Você escolheu as animações completas, mesmo que o celular fique lento.'
-    : 'Modo leve ligado: seu celular parece lento, então cortamos as animações mais pesadas.'}</p>
-    <button type="button" class="botao botao--secundario botao--compacto" id="modo-leve-trocar"
-      data-modo="${completo ? 'auto' : 'completo'}">${completo ? 'Voltar ao automático' : 'Usar animações completas'}</button>
-  </section>`;
+  return linha({ titulo: 'Modo leve', atributos: 'id="cartao-modo-leve"',
+    texto: `<span id="modo-leve-texto">${completo ? 'Você escolheu as animações completas, mesmo que o celular fique lento.'
+      : 'Seu celular parece lento, então cortamos as animações mais pesadas.'}</span>`,
+    corpo: `<button type="button" class="botao botao--secundario botao--compacto" id="modo-leve-trocar"
+      data-modo="${completo ? 'auto' : 'completo'}">${completo ? 'Voltar ao automático' : 'Usar animações completas'}</button>` });
 }
 
 export function ligarModoLeve(container) {
@@ -62,7 +60,7 @@ export function ligarModoLeve(container) {
   botao?.addEventListener('click', () => {
     gravarModoLeve(botao.dataset.modo);
     aplicarModoLeve();
-    container.querySelector('#cartao-modo-leve').outerHTML = cartaoModoLeve() || '<span hidden id="cartao-modo-leve"></span>';
+    container.querySelector('#cartao-modo-leve').outerHTML = linhaModoLeve() || '<span hidden id="cartao-modo-leve"></span>';
     ligarModoLeve(container);
   });
 }

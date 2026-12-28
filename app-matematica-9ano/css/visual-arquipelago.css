@@ -101,7 +101,6 @@
 }
 :root[data-visual="arquipelago"] .trilha__num { border: 2.5px solid var(--arq-contorno); }
 :root[data-visual="arquipelago"] .trilha__item--fechada,
-:root[data-visual="arquipelago"] .figurinha--falta,
 :root[data-visual="arquipelago"] .trofeu-card--falta {
   border-style: dashed;
   box-shadow: none;

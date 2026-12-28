@@ -1,7 +1,8 @@
-// Cartão "Tamanho da letra" do Perfil e aplicação da escolha na página (atributo data-letra em <html>; tokens.css).
+// Linhas "Tamanho da letra" e "Tema" de Configurações e aplicação da escolha na página (atributo data-letra em <html>; tokens.css).
 import { lerLetra, gravarLetra, lerPreferencia, lerTema, gravarTema } from '../db/preferencias.js';
+import { linha, barra } from './ajuste-peca.js';
 
-const OPCOES = [['normal', 'Normal'], ['grande', 'Grande'], ['maior', 'Muito grande']];
+const OPCOES = [['normal', 'Normal', '--texto-xs'], ['grande', 'Grande', '--texto-sm'], ['maior', 'Maior', '--texto-md']];
 
 export function aplicarLetra(valor = lerLetra()) {
   const raiz = document.documentElement;
@@ -28,29 +29,11 @@ export function aplicarTema(valor = lerTema()) {
   document.querySelectorAll('link[data-escuro]').forEach((l) => { l.media = MEDIA_TEMA[valor] || MEDIA_TEMA.auto; });
 }
 
-export function cartaoTema() {
-  const atual = lerTema();
-  return `<section class="card pilha-sm">
-    <h2>Tema</h2>
-    <p class="pequeno suave">Automático segue o celular. Vale para todos os visuais.</p>
-    <div class="opcoes-letra" role="group" aria-label="Tema">
-      ${OPCOES_TEMA.map(([v, nome]) => `<button type="button" class="botao botao--secundario botao--compacto"
-        data-tema="${v}" aria-pressed="${v === atual}">${nome}</button>`).join('')}
-    </div>
-  </section>`;
-}
+export const linhaTema = () => linha({ titulo: 'Tema', texto: 'Automático segue o celular.', corpo: barra('data-tema', 'Tema', OPCOES_TEMA, lerTema()) });
 
-export function cartaoAjustes() {
-  const atual = lerLetra();
-  return `<section class="card pilha-sm">
-    <h2>Tamanho da letra</h2>
-    <p class="pequeno suave">Vale só para este aparelho.</p>
-    <div class="opcoes-letra" role="group" aria-label="Tamanho da letra">
-      ${OPCOES.map(([v, nome]) => `<button type="button" class="botao botao--secundario botao--compacto"
-        data-letra="${v}" aria-pressed="${v === atual}">${nome}</button>`).join('')}
-    </div>
-  </section>`;
-}
+// Cada nome aparece no tamanho que ele dá.
+export const linhaLetra = () => linha({ titulo: 'Tamanho da letra',
+  corpo: barra('data-letra', 'Tamanho da letra', OPCOES.map(([v, nome, tamanho]) => [v, `<span style="font-size:var(${tamanho})">${nome}</span>`]), lerLetra()) });
 
 export function ligarAjustes(container) {
   const botoes = container.querySelectorAll('[data-letra]');

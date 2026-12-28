@@ -37,6 +37,7 @@
 /* Simulado: cena no topo do cartão e campo do código maior */
 .cena { width: calc(100% + var(--esp-4) * 2); height: 128px; margin: calc(var(--esp-4) * -1) calc(var(--esp-4) * -1) 0; border: 0; border-radius: var(--raio) var(--raio) 0 0; }
 .cena.bloco-aba__icone svg { width: 98px; height: 98px; }
+.campo-codigo input::placeholder { color: var(--cor-texto-suave); opacity: 1; }
 .campo-codigo input { text-align: center; font-weight: 700; letter-spacing: 0.06em; }
 
 /* Habilidade: símbolo dentro do anel, caminhos 2 x 2 e meta em barra */

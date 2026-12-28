@@ -1,36 +1,35 @@
-// Ícones coloridos do visual Constelação (guia V6.1): traço grosso, cor e contorno escuro. Sem emoji.
-// Mesmos nomes de js/ui/icones.js (que usa este conjunto quando o visual é 'ceu') e mais os da barra.
-// As cores vêm de tokens-ceu.css (--ic-*), nunca fixas aqui.
+// Ícones pequenos (18 a 40 px) do visual Constelação (U5 da beleza uniforme, 28/12/2026), da mesma família dos ilustrados:
+// contorno escuro, sombra embaixo à direita e brilho em cima. Toda peça tem cor própria (nada só de contorno), para aparecer
+// também no céu escuro. Mesmos nomes de js/ui/icones.js. As cores vêm dos tokens (--ic-*). Quadro de 24 x 24.
 
-const c = (nome) => `style="fill:var(--ic-${nome})"`;
-const t = 'style="stroke:var(--ic-contorno)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
-const svg = (corpo) => `<svg class="icone icone--cor" viewBox="0 0 44 44" width="20" height="20" aria-hidden="true">${corpo}</svg>`;
-
-const estrela = '<path d="M22 4l5 11 12 1-9 8 3 12-11-7-11 7 3-12-9-8 12-1z" ';
-const fogo = 'M22 5c7 9 12 14 12 21a12 12 0 0 1-24 0c0-6 4-10 6-13 1 5 3 6 6 6-3-6-2-10 0-14z';
-
-export const ICONES_CEU = {
-  inicio: svg(`<path d="M7 21L22 8l15 13v15H27V27h-10v9H7z" ${c('ciano')} ${t}/>`),
-  mapa: svg(`<path d="M9 30L18 12 29 20 36 9" fill="none" style="stroke:var(--ic-roxo)" stroke-width="3"/>`
-    + `<g ${t} stroke-width="2"><circle cx="9" cy="30" r="4.5" ${c('amarelo')}/><circle cx="18" cy="12" r="4.5" ${c('amarelo')}/>`
-    + `<circle cx="29" cy="20" r="4.5" ${c('amarelo')}/><circle cx="36" cy="9" r="4" ${c('branco')}/></g>`),
-  perfil: svg(`<circle cx="22" cy="16" r="7" ${c('amarelo')} ${t}/><path d="M8 37c2-8 8-11 14-11s12 3 14 11z" ${c('roxo')} ${t}/>`),
-  loja: svg(`<path d="M8 17h28l-3 19H11z" ${c('laranja')} ${t}/><path d="M15 17v-4a7 7 0 0 1 14 0v4" fill="none" ${t}/>`),
-  ajustes: svg(`<circle cx="22" cy="22" r="13" ${c('cinza')} ${t} stroke-dasharray="6 3.5"/><circle cx="22" cy="22" r="5" ${c('branco')} ${t}/>`),
-  chama: svg(`<path d="${fogo}" ${c('laranja')} ${t}/><path d="M22 23c3 4 5 6 5 9a5 5 0 0 1-10 0c0-3 2-5 5-9z" ${c('amarelo')}/>`),
-  estrela: svg(`${estrela}${c('amarelo')} ${t}/>`),
-  moeda: svg(`<circle cx="22" cy="22" r="15" ${c('moeda')} ${t}/><circle cx="22" cy="22" r="9" fill="none" style="stroke:var(--ic-moeda-2)" stroke-width="3"/>`),
-  raio: svg(`<path d="M24 4L10 25h11l-2 15 15-22H23z" ${c('roxo')} ${t}/>`),
-  alvo: svg(`<circle cx="22" cy="22" r="16" ${c('branco')} ${t}/><circle cx="22" cy="22" r="9" ${c('coral')} ${t}/><circle cx="22" cy="22" r="3" ${c('contorno')}/>`),
-  livro: svg(`<path d="M24 13a4 4 0 0 1 4-4h8v24h-8a4 4 0 0 0-4 4zM24 13a4 4 0 0 0-4-4H8v24h12a4 4 0 0 1 4 4z" ${c('ciano')} ${t}/>`),
-  certo: svg(`<circle cx="22" cy="22" r="16" ${c('verde')} ${t}/><path d="M14 22l6 6 11-12" fill="none" style="stroke:var(--ic-contorno)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>`),
-  errado: svg(`<circle cx="22" cy="22" r="16" ${c('coral')} ${t}/><path d="M16 16l12 12M28 16L16 28" style="stroke:var(--ic-contorno)" stroke-width="4.5" stroke-linecap="round"/>`),
-  medalha: svg(`<path d="M15 26l-4 14 11-5 11 5-4-14" ${c('roxo')} ${t}/><circle cx="22" cy="17" r="11" ${c('amarelo')} ${t}/>`),
-  cadeado: svg(`<rect x="9" y="19" width="26" height="19" rx="5" ${c('cinza')} ${t}/><path d="M15 19v-5a7 7 0 0 1 14 0v5" fill="none" ${t}/>`),
-  refazer: svg(`<path d="M8 32a14 14 0 1 1 6 4" fill="none" ${t} stroke-width="3.5"/><path d="M4 28l4 5 5-4" fill="none" ${t} stroke-width="3.5"/><path d="M22 14v9l6 4" fill="none" style="stroke:var(--ic-roxo)" stroke-width="3.5" stroke-linecap="round"/>`),
-  lapis: svg(`<path d="M9 35l2-8L29 9a3 3 0 0 1 5 0l1 1a3 3 0 0 1 0 5L17 33z" ${c('amarelo')} ${t}/><path d="M9 35l2-8 6 6z" ${c('contorno')}/>`),
-  escudo: svg(`<path d="M22 5l15 6v10c0 10-7 16-15 19C14 37 7 31 7 21V11z" ${c('ciano')} ${t}/>`),
-  dica: svg(`<path d="M22 5a12 12 0 0 1 8 21v5H14v-5A12 12 0 0 1 22 5z" ${c('amarelo')} ${t}/><path d="M16 36h12M18 40h8" fill="none" ${t}/>`),
-  som: svg(`<path d="M7 17h7l9-8v26l-9-8H7z" ${c('ciano')} ${t}/><path d="M29 16a8 8 0 0 1 0 12M33 11a14 14 0 0 1 0 22" fill="none" ${t}/>`),
-  cuidado: svg(`<path d="M22 5L40 37H4z" ${c('coral')} ${t}/><path d="M22 16v10M22 31v1" fill="none" style="stroke:var(--ic-contorno)" stroke-width="4" stroke-linecap="round"/>`)
+const C = { am: 'var(--ic-amarelo)', ci: 'var(--ic-ciano)', ro: 'var(--ic-roxo)', la: 'var(--ic-laranja)', ve: 'var(--ic-verde)', co: 'var(--ic-coral)', br: 'var(--ic-branco)', cz: 'var(--ic-cinza)', mo: 'var(--ic-moeda-2)', k: 'var(--ic-contorno)' };
+const L = 'stroke-linejoin="round" stroke-linecap="round"';
+const f = (d, c) => `<path d="${d}" fill="${C[c]}" stroke="${C.k}" stroke-width="1.8" ${L}/>`;
+const s = (d, o = 0.2) => `<path d="${d}" fill="${C.k}" fill-opacity="${o}"/>`;
+const r = (d, c, w) => `<path d="${d}" fill="none" stroke="${C[c]}" stroke-width="${w}" ${L}/>`;
+const dois = (d, c, w = 2.4) => r(d, 'k', w + 2.8) + r(d, c, w); // risco com cor e contorno
+const b = (d, w = 1.5) => `<path d="${d}" fill="none" stroke="${C.br}" stroke-opacity=".8" stroke-width="${w}" ${L}/>`;
+const o = (x, y, q, c, w = 1.8) => `<circle cx="${x}" cy="${y}" r="${q}" fill="${C[c]}" stroke="${C.k}" stroke-width="${w}"/>`;
+const lua = 'M22 12A10 10 0 0 1 4.500 18.600C13 20 19 13 18.600 4.500A10 10 0 0 1 22 12z';
+const DESENHOS = {
+  cadeado: dois('M7.500 11.500V8a4.500 4.500 0 0 1 9 0v3.500', 'cz', 2.2) + f('M6 10.500h12a2 2 0 0 1 2 2V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7.500a2 2 0 0 1 2-2z', 'am') + s('M16 11.400h2a1.200 1.200 0 0 1 1.100 1.200V20a1.200 1.200 0 0 1-1.100 1.100h-7c4-1.500 5.500-5 5-9.700z') + r('M12 15v2.600', 'k', 2.6) + b('M6.500 13h3'),
+  moeda: o(12, 12, 10, 'am') + s(lua, 0.22) + o(12, 12, 5.800, 'mo', 0) + `<path d="M12 7.600l1.300 2.800 3 .3-2.300 2 .7 3-2.700-1.600-2.700 1.600.7-3-2.300-2 3-.3z" fill="${C.am}"/>` + b('M5.200 9.500a7.500 7.500 0 0 1 3-3.600'),
+  estrela: f('M12 1.800l3 6.400 7 .8-5.200 4.800 1.400 7L12 17.300l-6.200 3.500 1.400-7L2 9l7-.8z', 'am') + s('M22 9l-5.200 4.800 1.400 7L12 17.300c5-1 7-4.500 6-8.800z', 0.18) + b('M9.700 9.900L6 10.400'),
+  chama: f('M12.500 1.500c.8 4.500 7 6.500 7 13A7.500 7.500 0 0 1 4.500 14.500c0-3.500 2-5.700 3.300-7.200.4 1.800 1.200 2.900 2.500 3.200.2-3.500.4-6 2.200-9z', 'la') + s('M19 12c.4 5.500-2.500 9-7 9.500 4-2 5.800-6 5-11.500z') + `<path d="M12.200 12.500c.5 2 3 3 3 5.500a3.200 3.200 0 0 1-6.400 0c0-2.300 2.600-3.200 3.400-5.500z" fill="${C.am}"/>` + b('M7 13.500c0-1 .3-2 .8-2.700'),
+  raio: f('M14.500 1.500L4 13.500h6l-2 9 12-13.500h-6.500z', 'am') + s('M20 9L8 22.500l1.700-7.500 6-4.200h-3l.8-1.800z', 0.18) + b('M12.500 5L7.500 11'),
+  certo: o(12, 12, 10, 've') + s(lua) + r('M7 12.500l3.500 3.500L17 8.500', 'br', 3.2),
+  errado: o(12, 12, 10, 'co') + s(lua) + r('M8 8l8 8M16 8l-8 8', 'br', 3.2),
+  dica: f('M12 1.500a7.800 7.800 0 0 1 4.500 14.200V18h-9v-2.300A7.800 7.800 0 0 1 12 1.500z', 'am') + s('M17.500 5c2.500 4 1.500 8-1 10.400V18h-4c3-3 5.500-8 5-13z', 0.18) + f('M8.200 18h7.600v2.600a2 2 0 0 1-2 2h-3.600a2 2 0 0 1-2-2z', 'cz') + b('M7.500 9.500A4.800 4.800 0 0 1 10 5.600'),
+  som: '<g transform="translate(-.6 .7) scale(.94)">' + dois('M17 8.500a5 5 0 0 1 0 7M19.800 5.500a9.200 9.200 0 0 1 0 13', 'am', 1.8) + f('M2 8.500h4.500L13 3.200v17.600l-6.500-5.300H2z', 'ci') + s('M13 9v11.800l-6.500-5.300H4C8 15 11.500 13 13 9z') + b('M4 11h3l3-2.500') + '</g>',
+  cuidado: f('M10.500 2.800a1.800 1.800 0 0 1 3 0l9 16a1.700 1.700 0 0 1-1.500 2.700H3a1.700 1.700 0 0 1-1.500-2.700z', 'la') + s('M13.500 2.800l9 16a1.700 1.700 0 0 1-1.500 2.700h-9c5-3 5-11 1.500-18.700z', 0.16) + r('M12 9v5M12 17.700v.1', 'br', 2.8),
+  escudo: f('M12 1.500l8.500 3v7c0 5.500-3.500 9-8.500 11-5-2-8.500-5.500-8.500-11v-7z', 'ci') + s('M12 1.500l8.500 3v7c0 5.500-3.500 9-8.500 11z') + r('M8.500 11.500l2.700 2.800 4.500-5', 'br', 2.6) + b('M6 6.700l3-1.100'),
+  medalha: f('M7.500 13L4.500 22.300l4-1.300 2.500 1.500 1-5 1 5 2.500-1.500 4 1.300-3-9.300z', 'ro') + o(12, 9, 7.500, 'am') + s('M19.500 9A7.500 7.500 0 0 1 6.600 14.200C13 15 17 10 16.700 3.200A7.500 7.500 0 0 1 19.500 9z') + `<path d="M12 5l1.200 2.600 2.800.3-2.100 1.900.6 2.800-2.500-1.400-2.500 1.400.6-2.800L8 7.900l2.800-.3z" fill="${C.br}"/>`,
+  alvo: o(12, 12, 10, 'br') + o(12, 12, 6, 'co', 1.6) + s(lua, 0.16) + o(12, 12, 2.200, 'br', 1.4),
+  refazer: dois('M19.500 12A7.500 7.500 0 1 1 16.500 6', 'ci', 2.6) + f('M14 1.500l7 4-6.500 4.500z', 'ci'),
+  lapis: f('M2.500 21.500l1.500-6L15.500 4a2.800 2.800 0 0 1 4 0l.5.5a2.800 2.800 0 0 1 0 4L8.500 20z', 'am') + f('M2.500 21.500l1.500-6L8.500 20z', 'br') + f('M14 5.500L15.500 4a2.800 2.800 0 0 1 4 0l.5.5a2.800 2.800 0 0 1 0 4L18.500 10z', 'co') + b('M7.500 14L13 8.500'),
+  engrenagem: `<g fill="${C.cz}" stroke="${C.k}" stroke-width="1.8" stroke-linejoin="round"><path d="M10 1.700h4l.6 2.800 1.900.8 2.400-1.500 2.800 2.800-1.500 2.400.8 1.900 2.800.6v1l-2.800 2.500-.8 1.900 1.500 2.400-2.800 2.800-2.400-1.500-1.900.8-.6 2.800h-4l-.6-2.800-1.900-.8-2.400 1.500-2.800-2.800 1.500-2.400-.8-1.900L.8 14v-4l2.200-.6.8-1.900L2.300 6.600l2.800-2.800 2.400 1.500 1.900-.8z" transform="translate(1.200 1.200) scale(.9)"/></g>` + o(12, 12, 3.800, 'ro'),
+  livro: f('M12 5C9 3 5.500 2.800 2 3.800v15c3.500-1 7-.8 10 1.400 3-2.200 6.500-2.400 10-1.400v-15c-3.500-1-7-.8-10 1.200z', 'br') + `<path d="M12 5C9 3 5.500 2.800 2.900 4.500v13.200c3.400-.6 6.500-.3 9.100 1.500z" fill="${C.ci}"/>` + r('M12 5v15', 'k', 1.6) + r('M15 9c1.400-.6 2.800-.8 4-.7M15 12.500c1.400-.6 2.800-.8 4-.7', 'cz', 1.6)
 };
+
+export const ICONES_CEU = Object.fromEntries(Object.entries(DESENHOS).map(([nome, corpo]) =>
+  [nome, `<svg class="icone icone--cor" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">${corpo}</svg>`]));

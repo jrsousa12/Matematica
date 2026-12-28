@@ -1,10 +1,12 @@
 // Família única de ícones (U1): cada nome usado no app tem desenho próprio e só usa cores dos tokens.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { NOMES_ILUSTRADOS, iconeIlustrado } from '../js/ui/icones-ilustrados.js';
 import { iconeStory } from '../js/ui/stories-icones.js';
 import { bloco } from '../js/ui/blocos-aba.js';
+import { ICONES_CEU } from '../js/ui/icones-ceu.js';
+import { NOMES_GRUPOS, grupo } from '../js/ui/ajuste-peca.js';
 import { VISUAIS } from '../js/ui/visual.js';
 
 const ler = (arquivo) => readFileSync(new URL(`../js/${arquivo}`, import.meta.url), 'utf8');
@@ -40,4 +42,32 @@ test('barra de baixo: os cinco botões da Constelação usam a família nova', (
   assert.deepEqual(Object.keys(icones), ['inicio', 'mapa', 'raio', 'livro', 'perfil']);
   assert.equal(icones.raio, iconeIlustrado('raio'));
   assert.equal(icones.livro, iconeIlustrado('licoes'));
+});
+
+test('ícones pequenos: 17 diferentes, só com cores dos tokens e sem atributo repetido (que apagava o contorno)', () => {
+  const nomes = Object.keys(ICONES_CEU);
+  assert.equal(nomes.length, 17);
+  assert.equal(new Set(Object.values(ICONES_CEU)).size, 17);
+  for (const n of nomes) {
+    semCorFixa(ICONES_CEU[n], n);
+    for (const [peca] of ICONES_CEU[n].matchAll(/<[a-z][^>]*>/g)) {
+      const atributos = [...peca.matchAll(/ ([a-z-]+)="/gi)].map((m) => m[1]);
+      assert.equal(new Set(atributos).size, atributos.length, `${n}: ${peca}`);
+    }
+  }
+});
+
+test('todo ícone pequeno pedido pelo nome existe', () => {
+  const pedidos = readdirSync(new URL('../js/ui/', import.meta.url), { recursive: true }).filter((a) => a.endsWith('.js'))
+    .flatMap((a) => [...ler(`ui/${a.replaceAll('\\', '/')}`).matchAll(/ICONES(?:_CEU)?\.(\w+)/g)].map((m) => m[1]));
+  assert.ok(pedidos.length > 40);
+  pedidos.filter((n) => n !== 'voltar').forEach((n) => assert.ok(ICONES_CEU[n], n)); // a seta de voltar é de linha
+});
+
+test('Configurações: 6 grupos com desenho; grupo sem conteúdo não aparece', () => {
+  assert.equal(NOMES_GRUPOS.length, 6);
+  const topos = NOMES_GRUPOS.map((n) => grupo(n, 'T', 'x'));
+  assert.equal(new Set(topos).size, 6);
+  topos.forEach((t) => semCorFixa(t, 'grupo'));
+  assert.equal(grupo('som', 'T', ''), '');
 });

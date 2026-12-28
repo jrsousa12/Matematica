@@ -287,7 +287,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
-- **28/12:** prévia da U5 da beleza uniforme (`materiais/pranchas-trancados/`), à espera da aprovação; nada mudou no app.
+- **28/12, app 2.65.0 (`teste`), U5:** cartas e figurinhas que faltam em sombra do próprio desenho (`js/ui/colecao/sombra.js`), próxima carta no alto, Configurações em 6 grupos com chave liga e desliga (`js/ui/ajuste-peca.js`; o teste lê `aria-checked`, não mais `data-valor`) e 17 ícones pequenos refeitos (`js/ui/icones-ceu.js`). Prévia em `materiais/pranchas-trancados/`.
 - **27/12, app 2.60.0 (`teste`), J5:** jogos do 3º bimestre (Decida rápido, Classifique e Qual é? nas 13 habilidades sem jogo), à espera da revisão com o Gemini (`materiais/lotes/jogos-3bim.md`).
 - **27/12, app 2.61.0 (`teste`), J6:** jogos do 4º bimestre (Decida rápido, Classifique e Qual é? nas 13 habilidades sem jogo), à espera da revisão com o Gemini (`materiais/lotes/jogos-4bim.md`); ferramenta nova `ferramentas/ficha-jogos.mjs`, que gera a ficha dos jogos de um bimestre.
 - **27/12:** mensagem pronta para o professor revisar as fichas dos jogos com o Gemini, em `materiais/para-gemini/LEIA.md`, seção 11 (só documentação).

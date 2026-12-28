@@ -1,6 +1,7 @@
 // Céu da Constelação (repaginação P1c): marca <html data-ceu="dia"> quando o aluno escolheu "dia e noite"
 // e é dia (css/ceu-dia.css lê a marca). Confere a hora a cada minuto e ao voltar ao app.
-// Também o cartão "Céu" de Configurações (só aparece no visual Constelação).
+// Também a linha "Céu" de Configurações (só aparece no visual Constelação).
+import { linha, barra } from './ajuste-peca.js';
 import { lerCeu, gravarCeu } from '../db/preferencias.js';
 import { ceuDoMomento } from '../motor/ceu-hora.js';
 
@@ -27,18 +28,11 @@ export function ligarRelogioCeu() {
   document.addEventListener('visibilitychange', () => { if (!document.hidden) aplicarCeu(); });
 }
 
-export function cartaoCeu(visual) {
+export function linhaCeu(visual) {
   if (visual !== 'ceu') return '';
   const atual = lerCeu();
-  return `<section class="card pilha-sm">
-    <h2>Céu</h2>
-    <p class="pequeno suave">O fundo do Início, do Mapa e do Perfil.</p>
-    <div class="opcoes-letra" role="group" aria-label="Céu">
-      ${OPCOES.map(([v, nome]) => `<button type="button" class="botao botao--secundario botao--compacto"
-        data-ceu="${v}" aria-pressed="${v === atual}">${nome}</button>`).join('')}
-    </div>
-    <p class="pequeno suave" id="ceu-explica">${OPCOES.find(([v]) => v === atual)[2]}</p>
-  </section>`;
+  return linha({ titulo: 'Céu', texto: `<span id="ceu-explica">${OPCOES.find(([v]) => v === atual)[2]}</span>`,
+    corpo: barra('data-ceu', 'Céu', OPCOES, atual) });
 }
 
 export function ligarCartaoCeu(container) {

@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.64.0';
+const VERSAO = 'mat9-v2.65.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -173,14 +173,14 @@ const ARQUIVOS = [
   'js/ui/som.js',
   'js/ui/antes-missao.js',
   'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js',
-  'js/ui/colecao/desenhar.js', 'js/ui/colecao/tracos.js', 'js/ui/colecao/acabamentos-figurinha.js', 'js/ui/colecao/acabamentos-carta.js', 'js/ui/colecao/figurinhas-na.js', 'js/ui/colecao/figurinhas-gme.js', 'js/ui/colecao/cartas-1.js', 'js/ui/colecao/cartas-2.js', 'js/ui/labs.js', 'js/ui/miniaturas.js', 'js/ui/miniaturas-base.js', 'js/ui/miniaturas-jogos.js', 'js/ui/miniaturas-labs.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/jogo-abertura.js', 'js/ui/jogo-fim.js', 'js/ui/jogo-decida.js', 'js/ui/jogo-memoria.js', 'js/ui/jogo-classifique.js', 'js/ui/jogo-pistas.js', 'js/ui/jogo-reta.js', 'js/ui/labs-jogos.js', 'js/ui/labs/cartao.js', 'js/ui/labs/moldura.js', 'js/motor/lab-desafios.js', 'js/motor/lab-numeros.js', 'js/ui/labs/pecas.js',
+  'js/ui/colecao/desenhar.js', 'js/ui/colecao/sombra.js', 'js/ui/colecao/tracos.js', 'js/ui/colecao/acabamentos-figurinha.js', 'js/ui/colecao/acabamentos-carta.js', 'js/ui/colecao/figurinhas-na.js', 'js/ui/colecao/figurinhas-gme.js', 'js/ui/colecao/cartas-1.js', 'js/ui/colecao/cartas-2.js', 'js/ui/labs.js', 'js/ui/miniaturas.js', 'js/ui/miniaturas-base.js', 'js/ui/miniaturas-jogos.js', 'js/ui/miniaturas-labs.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/jogo-abertura.js', 'js/ui/jogo-fim.js', 'js/ui/jogo-decida.js', 'js/ui/jogo-memoria.js', 'js/ui/jogo-classifique.js', 'js/ui/jogo-pistas.js', 'js/ui/jogo-reta.js', 'js/ui/labs-jogos.js', 'js/ui/labs/cartao.js', 'js/ui/labs/moldura.js', 'js/motor/lab-desafios.js', 'js/motor/lab-numeros.js', 'js/ui/labs/pecas.js',
   'js/ui/labs/pizza.js', 'js/ui/labs/porcentagem.js', 'js/ui/labs/mercadinho.js', 'js/ui/labs/equacao.js', 'js/ui/labs/medidas.js', 'js/ui/labs/espaco.js', 'js/ui/labs/sorte.js', 'js/ui/labs/barras.js', 'js/ui/labs/plano.js', 'js/ui/labs/sequencia.js', 'js/ui/labs/queme.js', 'js/ui/labs/cartesiano.js', 'js/ui/labs/funcao.js', 'js/ui/labs/segundo-grau.js',
   'js/motor/lab-pizza.js', 'js/motor/lab-porcentagem.js', 'js/motor/lab-mercadinho.js', 'js/motor/lab-equacao.js', 'js/motor/lab-medidas.js', 'js/motor/lab-espaco.js', 'js/motor/lab-sorte.js', 'js/motor/lab-barras.js', 'js/motor/lab-pitagoras.js', 'js/motor/lab-quem-e.js', 'js/motor/lab-cartesiano.js', 'js/motor/lab-funcao.js', 'js/motor/lab-segundo-grau.js',
   'js/db/labs-repo.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/imagem-ampliar.js', 'js/motor/imagem.js', 'js/ui/chefao-svg.js',
   'js/ui/resultado.js',
   'js/ui/perfil.js',
   'js/ui/ajustes.js',
-  'js/ui/configuracoes.js',
+  'js/ui/configuracoes.js', 'js/ui/ajuste-peca.js',
   'js/ui/teclado-fisico.js',
   'js/export/snapshot.js',
   'js/export/montador-2.js',

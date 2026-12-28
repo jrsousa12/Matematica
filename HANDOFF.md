@@ -49,7 +49,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 10 | Reformular o laboratório interativo | ✅ **L0 a L6 feitas (app 2.56.0)**: os 12 laboratórios na tela nova (`materiais/plano-laboratorios-e-jogos.md`). Falta o professor conferir os textos e testar no celular |
 | 11 | Desenvolver os jogos rápidos | **J1 a J6 feitas (app 2.61.0, `teste`)**: partida nova nos 6 jogos e conteúdo dos 4 bimestres. Falta o professor testar no celular e revisar a J1, a J4, a J5 e a J6 com o Gemini (`materiais/lotes/jogos-1bim.md` a `jogos-4bim.md`) |
 
-**Esperando o professor: aprovar a prévia da U5** (cartas e figurinhas em sombra, Configurações em 6 grupos, 17 ícones pequenos): https://claude.ai/artifact/2ZA4zRhkFXacXpvRtEfkdA (cópia em `materiais/pranchas-trancados/`). O app não mudou. Aprovada, o código está descrito em `materiais/plano-uniforme.md`.
+**Feito (app 2.65.0, 28/12/2026, no `teste`): beleza uniforme, U5, a última.** Cartas e figurinhas que faltam em sombra, Configurações em 6 grupos e 17 ícones pequenos novos (`materiais/plano-uniforme.md`). 664 testes unitários e os 67 de ponta a ponta do app passaram (`cartas` pedia ajuste no teste; `tentativa` e `trilha` falhavam às vezes com o computador cheio: corrigido em `tests/auxiliar-e2e.mjs`). O `antes-do-main` ainda não rodou nesta versão. Falta o professor olhar no celular.
 
 **Feito (app 2.64.0, 28/12/2026, no `teste`): beleza uniforme, U4.** Extras, Glossário, Tabelas, Simulado e Habilidade com a nova cara (`js/ui/desenhos-estudo.js`, `css/estudo-telas.css`); cada termo do glossário tem o campo `habilidade` para o símbolo (lista em `materiais/glossario-simbolos.md`). 660 unitários e 67 e2e passam (o de velocidade só falhou rodando junto de outros; sozinho passou 2 vezes). `antes-do-main` não rodado. **Próxima: U5** (cartas e figurinhas bloqueadas, Configurações e ícones pequenos; prévia antes).
 
@@ -165,6 +165,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aprovado com tudo A.** **N1 (regras de acesso) feita em 26/12/2026** em `firebase/`, testada no emulador; nada ligado. **N2 feita (app 2.47.0, no `teste`)**: tela do código e envio automático, desligados até os projetos existirem (`js/nuvem/config.js`). **N3 (aba Turma), N4 (trocar de celular e usar dois) e N5 (apagar dados e cópia) feitas**, no `teste`. Próxima: fevereiro, com os projetos criados. Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+000000000s. **Cartas, Álbum e Configurações (app 2.65.0, no `teste`):** olhar no celular as cartas e figurinhas em sombra, a tela Configurações e os ícones pequenos.
 000000000r. **Telas novas (app 2.64.0, no `teste`):** olhar no celular Extras, Glossário, Tabelas, Simulado e uma Habilidade, e conferir os símbolos em `materiais/glossario-simbolos.md`.
 000000000q. **Símbolos das habilidades (app 2.63.0, no `teste`):** olhar no celular a trilha, Lições, Colinhas e Treino relâmpago.
 000000000p. **Ícones novos (app 2.62.0, no `teste`):** olhar no celular a barra, Praticar, Estudar e os stories, e dizer se algum desenho não agradou.

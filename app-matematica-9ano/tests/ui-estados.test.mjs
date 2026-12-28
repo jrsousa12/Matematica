@@ -39,8 +39,8 @@ test('falha ao abrir: com internet é defeito, sem internet explica o que fazer'
   assert.match(htmlJogoFechado({ titulo: 'A < B' }), /A &lt; B[^]*Este jogo abre em breve[^]*#\/jogos/);
 });
 
-test('figurinha: o desenho da habilidade no acabamento pedido; sem acabamento, o cadeado', () => {
+test('figurinha: o desenho da habilidade no acabamento pedido; sem acabamento, a sombra dele', () => {
   assert.equal(svgFigurinha('9N1.1', 'vitral').includes(enderecoFigurinha('9N1.1', 'vitral')), true);
   assert.notEqual(enderecoFigurinha('9N1.1', 'vitral'), enderecoFigurinha('9N1.1', 'metalico'));
-  assert.equal(enderecoFigurinha('9N1.1', null), enderecoFigurinha('9N2.2', null), 'a que falta é igual para todas');
+  assert.notEqual(enderecoFigurinha('9N1.1', null), enderecoFigurinha('9N2.2', null), 'cada uma que falta tem a sua sombra');
 });

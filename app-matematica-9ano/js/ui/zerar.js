@@ -1,14 +1,12 @@
 // Cartão "Zerar progresso" das Configurações (F1.4): o aluno apaga o próprio progresso, depois de ser avisado
 // para exportar e de digitar ZERAR. Não mexe no professor: o painel só perde o aluno quando ele entrega um arquivo novo.
+import { grupo } from './ajuste-peca.js';
 import { zerarProgresso } from '../db/zerar.js';
 import { abrirModal } from './comum.js';
 
-export const cartaoZerar = () => `<section class="card pilha-sm">
-    <h2>Zerar progresso</h2>
-    <p class="pequeno suave">Apaga tudo o que você fez neste celular (pontos, moedas, medalhas e habilidades) e volta ao cadastro.
-      Não dá para desfazer.</p>
-    <button type="button" class="botao botao--secundario botao--compacto" data-acao="zerar">Zerar meu progresso</button>
-  </section>`;
+export const cartaoZerar = () => grupo('apagar', 'Zerar progresso', `
+    <p class="pequeno suave">Apaga pontos, moedas, medalhas e habilidades deste celular e volta ao cadastro. Não dá para desfazer.</p>
+    <button type="button" class="botao botao--secundario botao--compacto" data-acao="zerar">Zerar meu progresso</button>`);
 
 export function ligarZerar(container) {
   container.querySelector('[data-acao="zerar"]')?.addEventListener('click', abrirConfirmacao);

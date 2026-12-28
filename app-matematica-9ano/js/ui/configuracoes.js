@@ -1,46 +1,41 @@
 // Configurações (V6.2b e V6.8), aberta pela engrenagem do Perfil: letra, tema, som, vibração, animações, alto contraste,
 // espaçamento amplo, ouvir o texto (voz e leitura sozinha, js/ui/voz-ajustes.js), instalar o app, tela cheia (Etapa 1 das funcionalidades, js/ui/aparelho.js) e zerar o progresso (js/ui/zerar.js).
-// Tudo vale só para este aparelho (js/db/preferencias.js). "Visual do app" entra na Etapa 2 (plano do visual V6).
+// Desde a U5 da beleza uniforme (28/12/2026), em 6 grupos com desenho; as peças estão em js/ui/ajuste-peca.js.
+// Tudo vale só para este aparelho (js/db/preferencias.js).
 import { cartaoModoTeste, ligarModoTeste } from '../util/ambiente.js';
 import { lerPreferencia, gravarPreferencia, visuaisLiberados } from '../db/preferencias.js';
-import { cartaoAjustes, cartaoTema, ligarAjustes, aplicarPreferencias } from './ajustes.js';
-import { cartaoCeu, ligarCartaoCeu } from './ceu-dia.js';
-import { cartaoAparencia, ligarCartaoAparencia } from './aparencia.js';
-import { cartaoModoLeve, ligarModoLeve } from './modo-leve.js';
+import { grupo, linha, chaveLiga } from './ajuste-peca.js';
+import { linhaLetra, linhaTema, ligarAjustes, aplicarPreferencias } from './ajustes.js';
+import { linhaCeu, ligarCartaoCeu } from './ceu-dia.js';
+import { linhaAparencia, ligarCartaoAparencia } from './aparencia.js';
+import { linhaModoLeve, ligarModoLeve } from './modo-leve.js';
 import { VISUAIS, visualAtual } from './visual.js';
-import { cartoesAparelho, ligarAparelho } from './aparelho.js';
+import { linhasAparelho, ligarAparelho } from './aparelho.js';
 import { cartaoZerar, ligarZerar } from './zerar.js';
 import { cartaoCodigoProfessor, ligarCodigoProfessor } from './codigo-professor.js';
 import { vozDisponivel } from './voz.js';
-import { cartaoVoz, ligarCartaoVoz } from './voz-ajustes.js';
+import { linhaVoz, ligarVoz } from './voz-ajustes.js';
 import { perguntarVersao } from './aviso-versao.js';
 import { notificacaoPossivel, notificacaoLigada, escolherNotificacao } from './notificacao-versao.js';
 
-const ITENS = [
-  ['som', 'Som', 'Sons de acerto e de erro. O simulado fica sempre em silêncio.'],
-  ['vibracao', 'Vibração', 'Vibra de leve no acerto, no nível novo e na habilidade dominada. Só em celulares que vibram (Android).'],
-  ['animacoes', 'Animações', 'Movimentos e transições. Desligue se incomodam.'],
-  ['contraste', 'Alto contraste', 'Cores mais fortes e contornos mais grossos, para ler melhor.'],
-  ['espacamento', 'Espaçamento amplo', 'Mais espaço entre letras, palavras e linhas. Ajuda quem tem dificuldade de leitura, como na dislexia.']
-];
+const ITENS = {
+  som: ['som', 'Som', 'Acerto e erro. O simulado fica sempre em silêncio.'],
+  vibracao: ['vibracao', 'Vibração', 'Vibra de leve no acerto e no nível novo. Só em celulares que vibram (Android).'],
+  animacoes: ['animacoes', 'Animações', 'Movimentos e transições. Desligue se incomodam.'],
+  contraste: ['contraste', 'Alto contraste', 'Cores mais fortes e contornos mais grossos, para ler melhor.'],
+  espacamento: ['espacamento', 'Espaçamento amplo', 'Mais espaço entre letras, palavras e linhas. Ajuda na dislexia.']
+};
 const LER_SOZINHO = ['lerSozinho', 'Ler as perguntas sozinho',
-  'Lê o enunciado em voz alta assim que a questão abre. No simulado, só lê quando você toca no alto-falante.'];
-const NOTIFICACAO = ['notificacao', 'Avisar versão nova por notificação',
-  'Quando sair versão nova, o celular mostra um aviso na barra de notificações. Ao ligar, o celular pede permissão.'];
+  'Lê o enunciado assim que a questão abre. No simulado, só quando você toca no alto-falante.'];
+const NOTIFICACAO = ['notificacao', 'Avisar versão nova',
+  'O celular mostra um aviso quando sair versão nova. Ao ligar, ele pede permissão.'];
 
-function cartaoItem([nome, titulo, ajuda], ligado = lerPreferencia(nome)) {
-  return `<section class="card pilha-sm">
-    <h2>${titulo}</h2>
-    <p class="pequeno suave">${ajuda}</p>
-    <div class="opcoes-letra opcoes-2" role="group" aria-label="${titulo}">
-      <button type="button" class="botao botao--secundario botao--compacto" data-pref="${nome}" data-valor="sim"
-        aria-pressed="${ligado}">Ligado</button>
-      <button type="button" class="botao botao--secundario botao--compacto" data-pref="${nome}" data-valor="nao"
-        aria-pressed="${!ligado}">Desligado</button>
-    </div>
-    ${nome === 'notificacao' ? '<p class="pequeno suave" id="aviso-notificacao" role="status"></p>' : ''}
-  </section>`;
-}
+const chavePref = ([nome, titulo, texto], ligado = lerPreferencia(nome)) => chaveLiga(nome, titulo, texto, ligado);
+
+// O Arquipélago só existe no app de teste: no principal, a linha não aparece.
+const linhaVisual = () => (visuaisLiberados().length > 1 ? linha({ titulo: 'Visual do app',
+  texto: `Atual: <strong>${VISUAIS[visualAtual()].nome}</strong>.`,
+  corpo: '<a class="botao botao--secundario botao--compacto" href="#/visual">Escolher visual</a>' }) : '');
 
 export async function render(container) {
   const versao = await perguntarVersao();
@@ -48,20 +43,10 @@ export async function render(container) {
     <div class="pilha grade-2">
             <h1 class="sr">Configurações</h1>
       ${cartaoModoTeste()}
-      ${cartaoAjustes()}
-      ${visuaisLiberados().length > 1 ? `<section class="card pilha-sm"><h2>Visual do app</h2>
-        <p class="pequeno suave">Atual: <strong>${VISUAIS[visualAtual()].nome}</strong>. Troque entre Constelação e Arquipélago.</p>
-        <a class="botao botao--secundario botao--compacto" href="#/visual">Escolher visual</a>
-      </section>` : ''}
-      ${cartaoTema()}
-      ${cartaoCeu(visualAtual())}
-      ${cartaoAparencia()}
-      ${ITENS.map((item) => cartaoItem(item)).join('')}
-      ${cartaoModoLeve()}
-      ${cartaoVoz()}
-      ${vozDisponivel() ? cartaoItem(LER_SOZINHO) : ''}
-      ${notificacaoPossivel() ? cartaoItem(NOTIFICACAO, await notificacaoLigada()) : ''}
-      ${cartoesAparelho()}
+      ${grupo('tela', 'Aparência', linhaLetra() + linhaTema() + linhaCeu(visualAtual()) + linhaAparencia() + linhaVisual())}
+      ${grupo('som', 'Sons e voz', chavePref(ITENS.som) + chavePref(ITENS.vibracao) + linhaVoz() + (vozDisponivel() ? chavePref(LER_SOZINHO) : ''))}
+      ${grupo('ler', 'Leitura e conforto', chavePref(ITENS.animacoes) + chavePref(ITENS.contraste) + chavePref(ITENS.espacamento) + linhaModoLeve())}
+      ${grupo('celular', 'Este celular', linhasAparelho() + (notificacaoPossivel() ? chavePref(NOTIFICACAO, await notificacaoLigada()) : ''))}
       ${cartaoCodigoProfessor()}
       ${cartaoZerar()}
       <p class="pequeno suave grade-2__inteiro">Estes ajustes ficam guardados só neste aparelho.</p>
@@ -75,20 +60,19 @@ export async function render(container) {
   ligarAparelho(container);
   ligarZerar(container);
   ligarCodigoProfessor(container);
-  ligarCartaoVoz(container);
-  const marcar = (pref, ligado) => container.querySelectorAll(`[data-pref="${pref}"]`)
-    .forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.valor === 'sim') === ligado)));
+  ligarVoz(container);
   container.querySelectorAll('[data-pref]').forEach((botao) => botao.addEventListener('click', async () => {
-    const { pref, valor } = botao.dataset;
+    const { pref } = botao.dataset;
+    const quer = botao.getAttribute('aria-checked') !== 'true';
     if (pref === 'notificacao') {
-      const ligado = await escolherNotificacao(valor === 'sim');
-      marcar(pref, ligado);
-      container.querySelector('#aviso-notificacao').textContent = valor === 'sim' && !ligado
+      const ligado = await escolherNotificacao(quer);
+      botao.setAttribute('aria-checked', String(ligado));
+      container.querySelector('#aviso-notificacao').textContent = quer && !ligado
         ? 'O celular não deixou mostrar notificações. Libere nas configurações do celular e tente de novo.' : '';
       return;
     }
-    gravarPreferencia(pref, valor === 'sim');
+    gravarPreferencia(pref, quer);
     aplicarPreferencias();
-    marcar(pref, valor === 'sim');
+    botao.setAttribute('aria-checked', String(quer));
   }));
 }
