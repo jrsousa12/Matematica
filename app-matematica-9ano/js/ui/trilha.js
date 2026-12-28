@@ -1,16 +1,17 @@
-// Início em trilha (P3e): faixa do bimestre e uma bolinha por habilidade, num caminho em S. Regras em js/motor/trilha.js.
+// Início em trilha (P3e): faixa do bimestre e um símbolo por habilidade, num caminho em S. Regras em js/motor/trilha.js.
 
 import { esc, formatarNumero, NOME_BIMESTRE } from './comum.js';
 import { ICONES } from './icones.js';
 import { nomeDoNivel } from './visual.js';
 import { nomeCurto } from './nomes-curtos.js';
+import { simboloHabilidade, seloDoEstado } from './simbolos-habilidade.js';
+import { iconeStory } from './stories-icones.js';
 import { planoContinuar } from '../motor/continuar.js';
 
-const sv = (corpo) => `<svg viewBox="0 0 24 24" aria-hidden="true">${corpo}</svg>`;
-const ESTRELA = '<path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8z"/>';
-const CADEADO = '<rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>';
-const GLIFO = { feito: sv('<path d="m5 12.5 4.5 4.5L19 7.5"/>'), ouro: sv(ESTRELA), agora: sv(ESTRELA), pratica: sv(ESTRELA),
-  aberta: sv(ESTRELA), fechada: sv(CADEADO), chefao: sv('<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/>'), chefao_fechado: sv(CADEADO), chefao_feito: sv('<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8"/>') };
+// Chefão: o escudo dos stories; com o troféu ganho, a taça. A situação de tudo vira um selo no canto.
+const CHEFAO = { chefao: iconeStory('escudo', 'no__chefao'), chefao_fechado: iconeStory('escudo', 'no__chefao') + seloDoEstado('fechada'),
+  chefao_feito: iconeStory('trofeu', 'no__chefao') + seloDoEstado('feito') };
+const desenhoDoNo = (n) => (n.tipo === 'chefao' ? CHEFAO[n.estado] : simboloHabilidade(n.codigo) + seloDoEstado(n.estado));
 export const TEXTO_ESTADO = { feito: 'dominada', ouro: 'dominada com medalha de ouro', agora: 'a de agora', pratica: 'em prática',
   aberta: 'aberta, ainda sem prática', fechada: 'fechada', chefao: 'chefão liberado', chefao_fechado: 'chefão ainda fechado', chefao_feito: 'troféu do chefão conquistado' };
 
@@ -67,7 +68,7 @@ function htmlNo(n, balao, mascote) {
   const oposto = n.lado === 'direita' ? 'esquerda' : 'direita';
   return `<div class="no-linha"><div class="no-caixa" style="--x:${n.x}">
     ${agora && balao ? htmlBalao(balao) : ''}
-    <button type="button" class="no no--${n.estado}" data-no="${esc(idDoNo(n))}" aria-label="${esc(`${rotuloDoNo(n)}, ${TEXTO_ESTADO[n.estado]}`)}">${GLIFO[n.estado]}</button>
+    <button type="button" class="no no--${n.estado}" data-no="${esc(idDoNo(n))}" aria-label="${esc(`${rotuloDoNo(n)}, ${TEXTO_ESTADO[n.estado]}`)}">${desenhoDoNo(n)}</button>
     <span class="no__nome no__nome--${n.lado}${agora ? ' no__nome--agora' : ''}">${esc(n.tipo === 'chefao' ? rotuloDoNo(n) : nomeCurto(n.codigo, n.titulo))}</span>
     ${agora && mascote ? `<button type="button" class="trilha-mascote trilha-mascote--${oposto}${mascote.par ? ' trilha-mascote--par' : ''}" aria-label="${mascote.par ? 'Astronauta e tatu-bola' : 'Astronauta'}: ouvir de novo">${mascote.svg}${mascote.fala}</button>` : ''}
   </div></div>`;

@@ -1,7 +1,7 @@
 // Ícones ilustrados do app (U1 da beleza uniforme, 27/12/2026): a única família de ícones grandes.
 // Quadro de 48 x 48, contorno grosso, luz do alto à esquerda (cor, sombra embaixo à direita, brilho em cima).
 // Usados na barra de baixo, em Praticar, Estudar, Perfil e nos stories (js/ui/stories-icones.js traz os que só eles usam).
-const COR = {
+export const COR = {
   am: 'var(--ic-amarelo)', ci: 'var(--ic-ciano)', ro: 'var(--ic-roxo)', la: 'var(--ic-laranja)', ve: 'var(--ic-verde)',
   co: 'var(--ic-coral)', br: 'var(--ic-branco)', cz: 'var(--ic-cinza)', mo: 'var(--ic-moeda-2)', '': 'var(--ic-contorno)'
 };

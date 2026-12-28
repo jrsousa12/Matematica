@@ -111,9 +111,9 @@
 .lista-relampago { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); }
 .relampago-hab {
   width: 100%;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 2px var(--esp-3);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-2);
   align-items: center;
   text-align: left;
   font: inherit;
@@ -122,10 +122,7 @@
   min-height: 56px;
 }
 .relampago-hab:disabled { opacity: 0.6; }
-.relampago-hab__codigo { font-weight: 700; color: var(--cor-primaria); }
 .relampago-hab__marca {
-  grid-column: 2;
-  justify-self: start;
   font-size: var(--texto-xs);
   font-weight: 600;
   padding: 1px var(--esp-2);
