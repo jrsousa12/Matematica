@@ -4,7 +4,7 @@
 
 | Ordem | Item | Situação |
 | :---: | :--- | :--- |
-| 1 | F10.2 Resolução passo a passo | prévia feita em 28/12/2026 (https://claude.ai/artifact/5reCoKWvP1sy7VdZTsyab2, cópia em `materiais/pranchas-passos/`); esperando as 4 decisões do professor |
+| 1 | F10.2 Resolução passo a passo | prévia feita em 28/12/2026 (https://claude.ai/artifact/5reCoKWvP1sy7VdZTsyab2, cópia em `materiais/pranchas-passos/`); ✅ tudo A; código no `teste` (app 2.66.0, 28/12/2026). Falta: revisão do piloto (`materiais/lotes/passos-piloto.md`) e publicar os passos |
 | 2 | F10.4 Atividades abertas (só texto) | depois da F10.2 e antes de a turma começar |
 
 ❌ F12.1, editor de questões no painel: excluído pelo professor em 28/12/2026. Não propor de novo.
@@ -25,14 +25,14 @@ modo animado, em que os passos surgem um a um (`js/figuras/moldes-explicacao.js`
 
 **Partes:** 2a campo `resolucao` no formato 2027, no `conferir-estrutura-2027` e no `conferir-figuras` (e no conversor do
 professor: linhas `Passo 1:`, `Passo 2:`...) · 2b o quadro passo a passo (regra pura de avançar e voltar + tela) · 2c ligar na
-correção, na lição e no Reveja · 2d **piloto de conteúdo**: 10 questões de uma habilidade com passos escritos pelo Claude (ou
+correção, na lição e no Anterior (o Reveja abre da correção, que já tem o botão) · 2d **piloto de conteúdo**: 10 questões de uma habilidade com passos escritos pelo Claude (ou
 pelo Gemini), revisados pelo professor antes de publicar · 2e testes.
 
 **Na prévia (28/12/2026):** o quadro é texto do app, e não desenho, para seguir o tamanho da letra e o alto-falante. Cada passo tem
 `texto`, `conta` (alinhada pelo sinal de igual) e `figura` opcional, que muda com o passo. O aluno avança pelo toque. Corrigir junto: o molde
 `balanca` corta de leve a primeira caixa quando o prato tem 4 itens (2 questões do banco).
 
-**Decidir (recomendado: tudo A):** (1) onde abre: A por cima da tela, B dentro da correção; (2) quando aparece: A errando e acertando,
+**Decidido pelo professor em 28/12/2026: tudo A.** As opções eram: (1) onde abre: A por cima da tela, B dentro da correção; (2) quando aparece: A errando e acertando,
 B só errando; (3) piloto: A 5 questões da 9N1.5 e 5 da 9A1.1, B 10 da 9N1.5; (4) quem escreve: A Claude no piloto, com revisão do
 professor com o Gemini, e depois o Gemini, B o professor.
 

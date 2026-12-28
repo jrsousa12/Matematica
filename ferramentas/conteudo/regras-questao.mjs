@@ -6,6 +6,7 @@ import { validar as validarFigura } from '../../app-matematica-9ano/js/figuras/f
 import { lerNumero, conferirNumerica, FORMAS } from '../../app-matematica-9ano/js/motor/resposta-numerica.js';
 import { TIPOS_NOVOS, CAMPOS_NOVOS, problemasTipoNovo } from './regras-tipos-novos.mjs';
 import { problemasImagem } from './regras-imagem.mjs';
+import { problemasDaResolucao } from './regras-resolucao.mjs';
 
 export const TIPOS = ['multipla_escolha', 'numerica', 'verdadeiro_falso', ...TIPOS_NOVOS];
 export const DIFICULDADES = ['facil', 'media', 'dificil'];
@@ -15,7 +16,7 @@ const USOS = ['pratica', 'diagnostica'];
 const TAGS = ['span', 'strong', 'b', 'em', 'i', 'sup', 'sub'];
 const RE_ID = /^(b\d{2}_q\d{2}|9[NAGME][12]\.\d+_q\d{3})$/;
 const COMUNS = ['id', 'habilidade', 'tipo', 'dificuldade', 'contextualizada', 'fonte', 'uso', 'ativa', 'enunciado', 'figura', 'imagem',
-  'explicacao_acerto', 'explicacao_erro', 'conta', 'arquivo', 'habilidadeDoArquivo'];
+  'explicacao_acerto', 'explicacao_erro', 'conta', 'resolucao', 'arquivo', 'habilidadeDoArquivo'];
 const DO_TIPO = {
   multipla_escolha: ['alternativas', 'correta', 'explicacao_alternativas'],
   numerica: ['resposta', 'forma', 'erros_previstos'],
@@ -73,6 +74,7 @@ export function conferirQuestao(q, ctx) {
   if (q.figura !== undefined) validarFigura(q.figura).forEach((e) => p.push(`figura: ${e}`));
   p.push(...problemasImagem(q));
   p.push(...problemasDoTipo(q));
+  p.push(...problemasDaResolucao(q));
   if (q.conta !== undefined && !texto(q.conta)) p.push('"conta" precisa ser um texto com a conta (ex.: "3/4 + 1/2")');
   const aceitos = [...COMUNS, ...(DO_TIPO[q.tipo] ?? [])];
   const estranhos = Object.keys(q).filter((k) => !aceitos.includes(k));

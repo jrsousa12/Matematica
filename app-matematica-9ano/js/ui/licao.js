@@ -15,6 +15,7 @@ import { iniciarExtra } from '../motor/sessao-extra.js';
 import { ligarQuestao, marcarCorrecao } from './questao-ui.js';
 import { htmlPista, travarSemRevelar, ligarPista } from './nova-tentativa.js';
 import { htmlTela, htmlCorrecaoGuiada } from './licao-telas.js';
+import { ligarPassos } from './passos.js';
 import { esc, toast } from './comum.js';
 import { visualAtual } from './visual.js';
 import { marcaDoPonto } from './questao-visuais.js';
@@ -44,6 +45,7 @@ function ligarGuiado(area, q, aoCorrigir, reabrir) {
     const corrigir = () => {
       marcarCorrecao(area, q, bruto, r.correta, respostaCerta(q));
       saida.innerHTML = htmlCorrecaoGuiada(q, r, respostaCerta(q));
+      ligarPassos(saida, q);
       aoCorrigir();
     };
     if (!r.correta && q.tipo !== 'verdadeiro_falso') { // F3.4: pista e nova tentativa antes de ver a resposta

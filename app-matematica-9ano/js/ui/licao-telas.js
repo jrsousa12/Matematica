@@ -7,6 +7,7 @@ import { corpoQuestao } from './questao-ui.js';
 import { ICONES } from './icones.js';
 import { esc } from './comum.js';
 import { botaoOuvir } from './voz.js';
+import { botaoPassos } from './passos.js';
 import { botaoLeiaMais } from './leia-mais.js';
 
 // Alto-falante (F2.1) no canto da tela: lê os trechos com [data-falar].
@@ -72,5 +73,5 @@ export function htmlCorrecaoGuiada(q, r, certa) {
   return `<div class="gaveta"><div class="feedback ${r.correta ? 'feedback--acerto' : 'feedback--erro'}">
     <p class="feedback__titulo"><span class="feedback__selo" aria-hidden="true">${r.correta ? ICONES.certo : ICONES.errado}</span>
       <span class="feedback__texto">${r.correta ? 'Muito bem!' : `A resposta certa é ${certa}.`}</span></p>
-    ${motivo}<p class="pequeno">${r.correta ? q.explicacao_acerto : q.explicacao_erro}</p></div></div>`;
+    ${motivo}<p class="pequeno">${r.correta ? q.explicacao_acerto : q.explicacao_erro}</p>${botaoPassos(q)}</div></div>`;
 }

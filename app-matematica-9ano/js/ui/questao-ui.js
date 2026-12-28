@@ -8,6 +8,7 @@ import { ligarTecladoFisico } from './teclado-fisico.js';
 import { botaoOuvir } from './voz.js';
 import { respostaDada } from '../motor/avaliar.js';
 import { esc } from './comum.js';
+import { botaoPassos } from './passos.js';
 import { htmlImagem } from './imagem-ampliar.js';
 import { EH_NOVO_TIPO, corpoNovoTipo, ligarNovoTipo, marcarNovoTipo } from './questao-tipos.js';
 
@@ -129,6 +130,7 @@ export function htmlFeedback(q, r, bruto, terminou, fala = '') {
         <li><strong>1. O que você respondeu:</strong> ${esc(respostaDada(q, bruto))}${r.motivo ? ` — ${r.motivo}` : ''}</li>
         <li><strong>2. O ponto-chave:</strong> ${q.explicacao_erro}</li>
       </ol>`}
+      ${botaoPassos(q)}
       ${htmlFonte(q)}
       ${extras.join('')}
     </div>

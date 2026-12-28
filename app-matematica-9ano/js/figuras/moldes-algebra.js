@@ -31,13 +31,15 @@ const balanca = {
     + d.esquerda.map((v) => (typeof v === 'number' ? `peso de ${num(v)}` : `caixa ${v}`)).join(', ') + '. Prato da direita: '
     + d.direita.map((v) => (typeof v === 'number' ? `peso de ${num(v)}` : `caixa ${v}`)).join(', ') + '.',
   desenhar(d) {
-    const W = 340, H = 220, cx = 170, topo = 92;
+    // O prato cresce com o número de itens (e o desenho junto), para nenhuma caixa sair da figura.
+    const meio = Math.max(56, Math.max(d.esquerda.length, d.direita.length) * 13 + 4), braco = Math.max(120, meio + 8);
+    const W = 2 * (braco + meio + 4), H = 220, cx = W / 2, topo = 92;
     let incl = 0;
     if (d.equilibrada === false) incl = somaLado(d.esquerda, d.valorX) > somaLado(d.direita, d.valorX) ? 12 : -12;
     const ye = topo + incl, yd = topo - incl;
-    let corpo = poligono([[cx, topo], [cx - 30, 206], [cx + 30, 206]], { preenche: COR.suave, largura: 2 }) + linha(cx - 120, ye, cx + 120, yd, { largura: 3 });
-    [[cx - 120, ye, d.esquerda], [cx + 120, yd, d.direita]].forEach(([px, py, itens], lado) => {
-      corpo += linha(px - 50, py + 34, px, py, { largura: 1.4 }) + linha(px + 50, py + 34, px, py, { largura: 1.4 }) + linha(px - 56, py + 34, px + 56, py + 34, { largura: 3 });
+    let corpo = poligono([[cx, topo], [cx - 30, 206], [cx + 30, 206]], { preenche: COR.suave, largura: 2 }) + linha(cx - braco, ye, cx + braco, yd, { largura: 3 });
+    [[cx - braco, ye, d.esquerda], [cx + braco, yd, d.direita]].forEach(([px, py, itens], lado) => {
+      corpo += linha(px - meio + 6, py + 34, px, py, { largura: 1.4 }) + linha(px + meio - 6, py + 34, px, py, { largura: 1.4 }) + linha(px - meio, py + 34, px + meio, py + 34, { largura: 3 });
       let x = px - (itens.length * 26) / 2;
       itens.forEach((v, i) => {
         const caixa = typeof v === 'string', y = py + 34 - (caixa ? 24 : 22);

@@ -1,12 +1,13 @@
 # O que você pode fazer agora (28/12/2026)
 
-App dos alunos e app de teste estão iguais (2.65.0). Nada daqui é urgente: a turma começa em 2027.
+App dos alunos: 2.65.0. App de teste: 2.66.0 (passo a passo na correção, que aparece quando o piloto for aprovado). Nada daqui é urgente: a turma começa em 2027.
 Marque o que fizer e conte o resultado ao Claude.
 
 ## 1. Revisões com o Gemini
 
 Faça uma ficha por vez e traga a resposta para o Claude aplicar.
 
+- [ ] Passo a passo, 10 questões: `materiais/lotes/passos-piloto.md` (a mensagem pronta está no começo da ficha)
 - [ ] Textos dos 12 laboratórios: `materiais/lotes/textos-laboratorios.md` (a mensagem pronta está no começo da ficha)
 - [ ] Jogos do 1º bimestre: `materiais/lotes/jogos-1bim.md`
 - [ ] Jogos do 2º bimestre: `materiais/lotes/jogos-2bim.md`
@@ -35,7 +36,6 @@ Mensagem para os jogos (troque o número do bimestre e copie):
 
 ## 4. Decisões que esperam você
 
-- [ ] Prévia da resolução passo a passo: responder às 4 decisões (https://claude.ai/artifact/5reCoKWvP1sy7VdZTsyab2)
 - [ ] "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno?
 
 ## 5. Material que só você pode preparar

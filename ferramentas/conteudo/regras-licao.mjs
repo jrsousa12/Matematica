@@ -11,6 +11,7 @@
 // A tela "resumo" não se escreve: o app monta a partir da ficha.
 // Ficha: { topicos: [3 a 5], exemplo: { enunciado, resposta }, cuidado }.
 // Lição provisória (convertida das 10 atuais) pode ficar sem guiado e sem ficha até a Fase 7.
+import { problemasDaResolucao } from './regras-resolucao.mjs';
 import { problemasDoTipo } from './regras-questao.mjs';
 
 const palavras = (t) => String(t).replace(/<[^>]+>/g, ' ').replace(/\[\[|\]\]/g, '').trim().split(/\s+/).filter(Boolean).length;
@@ -41,7 +42,7 @@ function conferirTela(t, onde, ctx, p) {
     curto(p, onde, 'certo', t.certo);
   } else if (t.tipo === 'guiado') {
     if (!t.questao) p.push(`${onde}: guiado sem "questao"`);
-    else problemasDoTipo(t.questao).forEach((e) => p.push(`${onde}: ${e}`));
+    else [...problemasDoTipo(t.questao), ...problemasDaResolucao(t.questao)].forEach((e) => p.push(`${onde}: ${e}`));
     if (!texto(t.dica)) p.push(`${onde}: guiado sem "dica"`);
   } else p.push(`${onde}: tipo "${t.tipo}" não existe (ideia, exemplo, atencao ou guiado)`);
 }
