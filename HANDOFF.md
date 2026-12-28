@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (25/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste`: app 2.67.0 e painel 1.21.0 (28/12/2026, atividades abertas). `main`: app 2.65.0 e painel 1.20.4**, passados ao principal por ordem do professor, com o `antes-do-main` dizendo PODE (26.778 de 26.778 linhas executadas) (antes: app 2.56.1). No principal só aparece o visual Constelação. Para voltar o `main`: anterior em `93d8f01`. |
+| App do aluno | **`teste`: app 2.68.0 (28/12/2026, contorno fino nos botões) e painel 1.21.0 (atividades abertas). `main`: app 2.65.0 e painel 1.20.4**, passados ao principal por ordem do professor, com o `antes-do-main` dizendo PODE (26.778 de 26.778 linhas executadas) (antes: app 2.56.1). No principal só aparece o visual Constelação. Para voltar o `main`: anterior em `93d8f01`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. **Toda revisão é do professor com o Gemini**: fila em `materiais/planejamento-2027.md`. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
@@ -48,6 +48,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 9 | Aviso de privacidade com o banco de dados | ✅ app 2.54.0 (`teste`) |
 | 10 | Reformular o laboratório interativo | ✅ **L0 a L6 feitas (app 2.56.0)**: os 12 laboratórios na tela nova (`materiais/plano-laboratorios-e-jogos.md`). Falta o professor conferir os textos e testar no celular |
 | 11 | Desenvolver os jogos rápidos | **J1 a J6 feitas (app 2.61.0, `teste`)**: partida nova nos 6 jogos e conteúdo dos 4 bimestres. Falta o professor testar no celular e revisar a J1, a J4, a J5 e a J6 com o Gemini (`materiais/lotes/jogos-1bim.md` a `jogos-4bim.md`) |
+
+**Feito (app 2.68.0, 28/12/2026, no `teste`): contorno fino em tudo o que se toca (tudo A).** `css/linhas.css` e os tokens `--borda-peca` (1,5 px), `--degrau` (3 px), `--linha` e `--linha-pe`. "Cancelar", "Fechar", "Anterior", os X, cartões que abrem telas e lições ganharam contorno; meta de treino, escolhas de Configurações e abas viraram um botão por opção. Alto contraste segue com 4 px. Sem mudança: trilha e stories da Início, barra de baixo e seta do topo. Teste novo: `e2e-linhas.mjs` acusa botão sem contorno ou com linha grossa.
 
 **Feito (app 2.67.0 e painel 1.21.0, 28/12/2026, no `teste`): atividades abertas (F10.4, tudo A).** Caminho "Explicar" na habilidade e tela para escrever (rascunho guardado sozinho, 5 moedas no primeiro envio, mais um envio com "Em parte" ou "Ainda não"). Painel: aba "Abertas" para marcar, comentar e devolver. A correção volta pela nuvem a quem ligou o celular; para os outros, na aula. **Nada aparece para o aluno ainda:** a lista publicada está vazia até o professor aprovar as 8 atividades (`materiais/lotes/abertas-piloto.md`; depois `node ferramentas/atividades-abertas.mjs conteudo-2027/rascunho/abertas-piloto.json --aprovar`, `publicar-conteudo` e as versões). A regra nova do Firebase já está em `firebase/firestore.rules`, que será publicado em fevereiro. Testes: `e2e-abertas.mjs`, `e2e-painel-abertas.mjs`, `motor-abertas.test.mjs`, `abertas.test.mjs` (painel e ferramentas) e `regras.test.mjs`. O `antes-do-main` completo fica para a passagem ao principal.
 
@@ -170,7 +172,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 Resumo do que dá para fazer agora, marcável: `materiais/o-que-fazer-agora.md` (28/12/2026).
-000000000w. **Decidir a prévia do contorno fino nos botões:** https://claude.ai/artifact/3CssxAwQKZE1vRBmyKfw1t (3 decisões; "tudo A" serve). CSS pronto em `materiais/pranchas-linhas/linhas.css`; nada mudou no app.
+000000000w. **Contorno fino (app 2.68.0, no `teste`):** olhar no celular, nos temas claro e escuro.
 000000000u. **Revisar com o Gemini as 8 atividades abertas do 1º bimestre (F10.4):** `materiais/lotes/abertas-piloto.md` (a mensagem pronta está no começo da ficha).
 000000000v. **Ler o termo da LGPD de novo:** ganhou "as respostas escritas nas atividades abertas" (`painel-professor-9ano/documentos/termo-lgpd.pdf`).
 000000000t. **Revisar com o Gemini o piloto do passo a passo (F10.2), 10 questões:** `materiais/lotes/passos-piloto.md` (a mensagem pronta está no começo da ficha).
@@ -200,7 +202,7 @@ Resumo do que dá para fazer agora, marcável: `materiais/o-que-fazer-agora.md` 
 000. **Estrelas do Mapa (app 2.35.0, no `teste`):** olhar no celular.
 00a. **Bolinha do Simulado (app 2.33.0, no `teste`):** olhar no celular.
 00b. **Troféu em 3D (app 2.34.0, no `teste`):** vencer o chefão no celular e dizer se o movimento está fluido; olhar os troféus no Perfil.
-00. **Correções (app 2.32.0, no `teste`):** olhar no celular. (Contorno em "Cancelar", "Fechar", "Anterior" e na meta de treino: o professor disse sim em 28/12/2026, com linhas mais finas; ver a prévia no item w.)
+00. **Correções (app 2.32.0, no `teste`):** olhar no celular. (Contorno em "Cancelar", "Fechar", "Anterior" e na meta de treino: feito na 2.68.0, com linhas mais finas.)
 0. **Figurinhas e cartas V4 (app 2.28.0):** testar no app de teste (já está no principal).
 0b. **Miniaturas V2.1 dos jogos e laboratórios (app 2.37.0, no `teste`):** olhar no celular (leitura de "Mito ou verdade" e "Lab de medidas", que têm letra menor; vistos verdes sem legenda no "Espaço amostral") (já está no principal).
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.

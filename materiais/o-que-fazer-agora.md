@@ -1,6 +1,6 @@
 # O que você pode fazer agora (28/12/2026)
 
-App dos alunos: 2.65.0. App de teste: 2.67.0 (passo a passo e atividades abertas, que aparecem quando você aprovar os textos). Nada daqui é urgente: a turma começa em 2027.
+App dos alunos: 2.65.0. App de teste: 2.68.0 (contorno fino nos botões; passo a passo e atividades abertas, que aparecem quando você aprovar os textos). Nada daqui é urgente: a turma começa em 2027.
 Marque o que fizer e conte o resultado ao Claude.
 
 ## 1. Revisões com o Gemini
@@ -22,6 +22,7 @@ Mensagem para os jogos (troque o número do bimestre e copie):
 
 ## 2. Testes no celular (app principal)
 
+- [ ] Contorno fino nos botões, claro e escuro (só no app de teste)
 - [ ] Cartas, Álbum, Configurações e ícones pequenos
 - [ ] Extras, Glossário, Tabelas, Simulado e uma habilidade (símbolos em `materiais/glossario-simbolos.md`)
 - [ ] Ícones e símbolos: barra, Praticar, Estudar, stories, trilha, Lições, Colinhas e Treino relâmpago
@@ -40,7 +41,7 @@ Mensagem para os jogos (troque o número do bimestre e copie):
 - [x] Prévia das atividades abertas: tudo A (28/12/2026)
 - [ ] Termo da LGPD: ler a frase nova sobre as respostas escritas
 - [x] "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno: sim, em todos os botões e com linhas mais finas (28/12/2026)
-- [ ] Prévia do contorno fino: 3 decisões (https://claude.ai/artifact/3CssxAwQKZE1vRBmyKfw1t)
+- [x] Prévia do contorno fino: tudo A (28/12/2026)
 
 ## 5. Material que só você pode preparar
 

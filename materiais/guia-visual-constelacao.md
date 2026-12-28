@@ -34,7 +34,7 @@ O céu escuro fica em volta (Início, Mapa, Perfil, Loja); enunciados, contas e 
 | 3º Geometria | #14b88a | #087a5a (5,1) | #7be8c4 |
 | 4º Funções e pesquisa | #ff8a3d | #b34a0a (5,1) | #ffb784 |
 
-**Alto contraste:** céu preto sem degradê e sem estrelas piscando; folha branca sem quadriculado; contorno de 3 px.
+**Alto contraste:** céu preto sem degradê e sem estrelas piscando; folha branca sem quadriculado; contorno de 4 px.
 
 ## Letras (arquivos dentro do app, licença livre OFL, baixar de fonts.gstatic.com na V6.2)
 
@@ -46,7 +46,7 @@ O céu escuro fica em volta (Início, Mapa, Perfil, Loja); enunciados, contas e 
 ## Peças
 
 - Toque mínimo de 48 px; 12 px entre botões. Cantos: 16 (botões e alternativas), 20 (cartões), 9 (quadrado da letra).
-- "Degrau": contorno de 3 px e sombra sólida de 5 px embaixo; apertado afunda 4 px. Sem sombra borrada.
+- "Degrau" (desde 28/12/2026): contorno de 1,5 px (`--linha`) e sombra sólida de 3 px embaixo (`--linha-pe`), em tudo o que se toca. Sem sombra borrada.
 - Botões: principal (amarelo), secundário (branco), desativado (cinza azulado), preço da Loja (com moeda).
 - Alternativas, 5 estados: normal, escolhida (contorno escuro, fundo #eaf8fe), certa (verde com brilho),
   errada (coral com tremida), apagada depois da resposta. Ao errar, a certa também acende.

@@ -39,6 +39,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 ## Decisões tomadas (não estão explícitas na especificação)
 
+- **Contorno fino (28/12/2026, tudo A; substitui os 3 px do contorno A de 19/12):** tudo o que se toca tem linha de 1,5 px azul-lilás e degrau de 3 px, em `css/linhas.css`, que carrega depois das telas; botão novo com classe própria entra lá. Escolhas em linha são botões separados. Fora: trilha, stories, desenhos, barra de baixo e topo. Alto contraste: 4 px. Prévia: https://claude.ai/artifact/3CssxAwQKZE1vRBmyKfw1t.
 - **Atividades abertas (F10.4, 28/12/2026, tudo A):** só texto, até 1.000 letras; correção volta pela nuvem a quem ligou o celular e na aula para os outros; 5 moedas uma vez, sem XP; mais um envio com "Em parte" ou "Ainda não". `schema_version` ficou em 2.1 (campo opcional `abertas`, como os outros), no lugar do 2.2 do plano: assim painel antigo não recusa o arquivo. A resposta esperada só é publicada no painel. A correção vale para um envio (`resposta_em` igual ao `enviada_em`); no painel fica na tabela `correcoes`, que a importação não troca.
 - **Resolução passo a passo (F10.2, 28/12/2026, tudo A):** o quadro sobe por cima da tela; o botão aparece errando e acertando, nunca em prova; piloto com 5 questões da 9N1.5 e 5 da 9A1.1; o Claude escreve o piloto, o professor revisa com o Gemini e depois o Gemini escreve o resto. O Reveja ficou sem o botão: ele abre da correção, que já tem o botão, e mostra o exemplo da lição.
 - **Editor de questões (F12.1) excluído pelo professor (28/12/2026):** não propor de novo. Questão do professor segue pelo `converter-professor.mjs`.
@@ -291,6 +292,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **28/12, app 2.68.0 (`teste`):** contorno fino em tudo o que se toca (`css/linhas.css`, `tests/e2e-linhas.mjs`).
 - **28/12:** prévia do contorno fino em todos os botões (pedido do professor) em `materiais/pranchas-linhas/`, https://claude.ai/artifact/3CssxAwQKZE1vRBmyKfw1t. Nada mudou no app.
 - **28/12, app 2.67.0 e painel 1.21.0 (`teste`), F10.4:** atividades abertas. App: `js/motor/abertas.js`, `js/db/abertas-repo.js`, `js/ui/explicar.js`, `js/nuvem/correcoes.js`, `css/abertas.css`. Painel (banco versão 4): `js/ui/tab-abertas.js`, `js/analytics/abertas.js`, `js/db/abertas-repo.js`, `js/nuvem/correcoes.js`. Firebase: coleção `correcoes`. Comando `atividades-abertas.mjs`; 8 atividades em rascunho. Termo e aviso de privacidade atualizados. Medição: portas dos testes do painel completadas em `medicao.mjs`.
 - **28/12:** prévia das atividades abertas (F10.4) em `materiais/pranchas-abertas/`; mensagem de revisão do passo a passo na fila do Gemini. Nada mudou no app.

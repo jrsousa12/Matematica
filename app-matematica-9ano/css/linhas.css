@@ -1,0 +1,25 @@
+/* Contorno fino em tudo o que se toca, na Constelação (28/12/2026, prévia aprovada, tudo A). Medidas e cores: --borda-peca,
+   --degrau, --linha e --linha-pe (tokens-ceu.css; no alto contraste, configuracoes.css). Carrega depois das telas. */
+/* peças que já tinham contorno: ficam mais finas e suaves */
+:root[data-visual="ceu"] :is(.botao, .bloco-aba, .alternativa, .tecla, .lab-tecla, .trilha__item, .clicavel, .peca, .brasao-abas button, .estudar-licao, .lab-card) { --cor-contorno: var(--linha); --botao-sombra: 0 var(--degrau) 0 var(--linha-pe); }
+:root[data-visual="ceu"] .botao { box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.4), var(--botao-sombra); }
+:root[data-visual="ceu"] :is(.alternativa, .tecla):not(.alternativa--correta, .alternativa--errada) { box-shadow: 0 2px 0 var(--linha-pe); }
+:root[data-visual="ceu"] .clicavel.clicavel.clicavel { border-width: var(--borda-peca); box-shadow: 0 var(--degrau) 0 var(--linha-pe); }
+:root[data-visual="ceu"] :is(.lab-tecla, .lab-passo button, .flashcard__face) { border: var(--borda-peca) solid var(--linha); box-shadow: 0 2px 0 var(--linha-pe); }
+:root[data-visual="ceu"] :is(.lab-tecla, .lab-passo button):active { box-shadow: none; }
+/* botões que eram só texto: ganham o mesmo contorno, sem sombra */
+:root[data-visual="ceu"] .botao--fantasma { border: var(--borda-peca) solid color-mix(in srgb, currentColor 62%, transparent); box-shadow: none; }
+:root[data-visual="ceu"] :is(.pp-x, .folha-no__fechar, .curiosa__x, .sv__fechar, .questao-topo__sair) { border: var(--borda-peca) solid color-mix(in srgb, currentColor 50%, transparent); border-radius: 12px; }
+:root[data-visual="ceu"] :is(button.bau-link, .sv__depois, .trofeu-gala__link) { border: var(--borda-peca) solid color-mix(in srgb, currentColor 62%, transparent); border-radius: 12px; text-decoration: none; padding: 8px 16px; }
+/* meta de treino e escolhas em linha: cada opção vira um botão */
+:root[data-visual="ceu"] .meta-barra { border: 0; background: none; padding: 0; gap: 8px; }
+:root[data-visual="ceu"] .meta-barra button { border: var(--borda-peca) solid var(--linha); border-radius: 12px; }
+:root[data-visual="ceu"] .ver { --cor-contorno: var(--linha); border-width: var(--borda-peca); box-shadow: 0 2px 0 var(--linha-pe); }
+/* cartões e linhas que abrem outra tela */
+:root[data-visual="ceu"] :is(a.card, button.card):not(.card--destaque, .card--alerta) { border: var(--borda-peca) solid var(--linha); box-shadow: 0 var(--degrau) 0 var(--linha-pe); }
+:root[data-visual="ceu"] .estudar-licao { border: var(--borda-peca) solid var(--linha); }
+:root[data-visual="ceu"] .lab-escolha button { border-width: var(--borda-peca); }
+:root[data-visual="ceu"] .lab-escolha button:not([aria-pressed="true"]) { border-color: var(--linha); }
+/* abas de Jogos, Laboratórios e Extras: também um botão por opção (o contorno segue a cor da letra: ficam no céu e na folha) */
+:root[data-visual="ceu"] .jogos-abas { border: 0; background: none; padding: 0; gap: 8px; }
+:root[data-visual="ceu"] .jogos-abas button { border: var(--borda-peca) solid color-mix(in srgb, currentColor 62%, transparent); border-radius: 12px; }

@@ -43,10 +43,12 @@
   --cor-sobre-letra: #0a0e33;
   --cor-foco: #5ef0ff;
 
-  /* "degrau" (contorno de 3 px e sombra sólida) só nos botões e nas fases (contorno A, 18/12/2026);
-     cartões sem contorno, com sombra macia (--sombra) */
-  --borda-peca: 3px;
-  --degrau: 5px;
+  /* contorno fino e "degrau" baixo em tudo o que se toca (linhas.css, 28/12/2026); --linha = contorno, --linha-pe = sombra
+     de baixo. Cartão que não se toca: sem contorno, com sombra macia (--sombra) */
+  --borda-peca: 1.5px;
+  --degrau: 3px;
+  --linha: #6a74ad;
+  --linha-pe: #8c95c6;
   --raio: 20px;
   --raio-peca: 16px;
   --raio-sm: 12px;
