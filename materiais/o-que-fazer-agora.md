@@ -39,7 +39,8 @@ Mensagem para os jogos (troque o número do bimestre e copie):
 
 - [x] Prévia das atividades abertas: tudo A (28/12/2026)
 - [ ] Termo da LGPD: ler a frase nova sobre as respostas escritas
-- [ ] "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno?
+- [x] "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno: sim, em todos os botões e com linhas mais finas (28/12/2026)
+- [ ] Prévia do contorno fino: 3 decisões (https://claude.ai/artifact/3CssxAwQKZE1vRBmyKfw1t)
 
 ## 5. Material que só você pode preparar
 

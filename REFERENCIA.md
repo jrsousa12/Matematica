@@ -291,6 +291,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **28/12:** prévia do contorno fino em todos os botões (pedido do professor) em `materiais/pranchas-linhas/`, https://claude.ai/artifact/3CssxAwQKZE1vRBmyKfw1t. Nada mudou no app.
 - **28/12, app 2.67.0 e painel 1.21.0 (`teste`), F10.4:** atividades abertas. App: `js/motor/abertas.js`, `js/db/abertas-repo.js`, `js/ui/explicar.js`, `js/nuvem/correcoes.js`, `css/abertas.css`. Painel (banco versão 4): `js/ui/tab-abertas.js`, `js/analytics/abertas.js`, `js/db/abertas-repo.js`, `js/nuvem/correcoes.js`. Firebase: coleção `correcoes`. Comando `atividades-abertas.mjs`; 8 atividades em rascunho. Termo e aviso de privacidade atualizados. Medição: portas dos testes do painel completadas em `medicao.mjs`.
 - **28/12:** prévia das atividades abertas (F10.4) em `materiais/pranchas-abertas/`; mensagem de revisão do passo a passo na fila do Gemini. Nada mudou no app.
 - **28/12, app 2.66.0 (`teste`), F10.2:** resolução passo a passo na correção (`js/ui/passos.js`, `js/motor/passos.js`, `css/passos.css`), regras em `ferramentas/conteudo/regras-resolucao.mjs`, comando `passos-em-existente.mjs`, conversor do professor (`Resolução N:`), piloto de 10 questões em rascunho; molde `balanca` sem corte.

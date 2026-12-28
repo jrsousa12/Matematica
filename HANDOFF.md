@@ -170,6 +170,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 Resumo do que dá para fazer agora, marcável: `materiais/o-que-fazer-agora.md` (28/12/2026).
+000000000w. **Decidir a prévia do contorno fino nos botões:** https://claude.ai/artifact/3CssxAwQKZE1vRBmyKfw1t (3 decisões; "tudo A" serve). CSS pronto em `materiais/pranchas-linhas/linhas.css`; nada mudou no app.
 000000000u. **Revisar com o Gemini as 8 atividades abertas do 1º bimestre (F10.4):** `materiais/lotes/abertas-piloto.md` (a mensagem pronta está no começo da ficha).
 000000000v. **Ler o termo da LGPD de novo:** ganhou "as respostas escritas nas atividades abertas" (`painel-professor-9ano/documentos/termo-lgpd.pdf`).
 000000000t. **Revisar com o Gemini o piloto do passo a passo (F10.2), 10 questões:** `materiais/lotes/passos-piloto.md` (a mensagem pronta está no começo da ficha).
@@ -199,7 +200,7 @@ Resumo do que dá para fazer agora, marcável: `materiais/o-que-fazer-agora.md` 
 000. **Estrelas do Mapa (app 2.35.0, no `teste`):** olhar no celular.
 00a. **Bolinha do Simulado (app 2.33.0, no `teste`):** olhar no celular.
 00b. **Troféu em 3D (app 2.34.0, no `teste`):** vencer o chefão no celular e dizer se o movimento está fluido; olhar os troféus no Perfil.
-00. **Correções (app 2.32.0, no `teste`):** olhar no celular; e dizer se "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno.
+00. **Correções (app 2.32.0, no `teste`):** olhar no celular. (Contorno em "Cancelar", "Fechar", "Anterior" e na meta de treino: o professor disse sim em 28/12/2026, com linhas mais finas; ver a prévia no item w.)
 0. **Figurinhas e cartas V4 (app 2.28.0):** testar no app de teste (já está no principal).
 0b. **Miniaturas V2.1 dos jogos e laboratórios (app 2.37.0, no `teste`):** olhar no celular (leitura de "Mito ou verdade" e "Lab de medidas", que têm letra menor; vistos verdes sem legenda no "Espaço amostral") (já está no principal).
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
