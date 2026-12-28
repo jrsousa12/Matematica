@@ -1,6 +1,6 @@
 # Plano: beleza uniforme do app (pedido do professor, 27/12/2026)
 
-**Situação:** prévia feita: https://claude.ai/artifact/TceBD4E4bCUSMh3KCtDBct (cópia em `materiais/pranchas-uniforme/`), **decisões tomadas em 27/12/2026. U1 (app 2.62.0) e U3 (app 2.63.0) feitas, no teste; U2 aprovada.**
+**Situação:** prévia feita: https://claude.ai/artifact/TceBD4E4bCUSMh3KCtDBct (cópia em `materiais/pranchas-uniforme/`), **decisões tomadas em 27/12/2026. U1 (app 2.62.0), U3 (app 2.63.0) e U4 (app 2.64.0) feitas, no teste; U2 aprovada.**
 
 **Pedido:** partes do app estão feias e outras muito bonitas; uniformizar pela mais bonita. Os ícones estão simples demais.
 
@@ -26,7 +26,7 @@
 | U1 ✅ 27/12 | Família única de ícones: 17 desenhos do app e 7 só dos stories; barra, stories, Praticar e Estudar | Opus |
 | U2 ✅ 27/12, aprovada | Os 59 símbolos das habilidades (prévia com todos antes do código) | Opus |
 | U3 ✅ 27/12 | Símbolos nas listas: Lições, Colinhas, Treino relâmpago e trilha | Sonnet |
-| U4: prévia aprovada 28/12 (símbolo da moda redesenhado: colunas com estrela), falta o código | Extras, Glossário, Tabelas, Simulado e "Seus caminhos" | Sonnet |
+| U4 ✅ 28/12 (app 2.64.0) | Extras, Glossário, Tabelas, Simulado e "Seus caminhos" | Sonnet |
 | U5 | Cartas e figurinhas bloqueadas, Configurações e ícones pequenos (prévia antes) | Opus |
 
 **U2 (prévia):** https://claude.ai/artifact/KAcS11iS6MKf9wR2yr9u16, cópia em `materiais/pranchas-simbolos/` (`simbolos.js` tem os 59 desenhos, já só com as cores do app). Na trilha, a situação vira selo no canto: estrela (dominada), certo (missão feita), cadeado (fechada); a de agora fica maior, com borda verde. Aprovados, os desenhos entram no app na U3. Na U3, a habilidade em prática ganhou um selo próprio (círculo meio cheio), que a prévia não mostrava: sem ele, ficaria igual à aberta.
