@@ -50,7 +50,10 @@ async function rodar(tema) {
   ok(total > 200, `${tema}: ${total} peças medidas ao todo`);
   const fina = await linha('[data-acao=fechar]'); ok(fina >= 1 && fina <= 2, `${tema}: linha fina (${fina})`);
   await page.click('[data-acao=fechar]');
+  const traco = async () => await page.evaluate(() => [...document.querySelectorAll('nav svg.ilustra [style*="--traco-peca"]')].map((e) => parseFloat(getComputedStyle(e).strokeWidth)).reduce((a, b) => Math.max(a, b), 0));
+  ok(Math.abs(await traco() - 1.44) < 0.01, `${tema}: desenho dos ícones com linha fina (${await traco()})`);
   await page.evaluate(() => { document.documentElement.dataset.contraste = 'alto'; });
+  ok(Math.abs(await traco() - 2.4) < 0.01, `${tema}: no alto contraste o desenho dos ícones volta à linha grossa`);
   ok(await linha('.meta-barra button') === 4, `${tema}: no alto contraste a linha continua grossa`);
   ok(P.erros.length === 0, `${tema}: sem erros na página ${P.erros.join(' | ')}`);
 }

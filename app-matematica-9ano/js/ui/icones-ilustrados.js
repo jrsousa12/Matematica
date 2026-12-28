@@ -1,6 +1,8 @@
 // Ícones ilustrados do app (U1 da beleza uniforme, 27/12/2026): a única família de ícones grandes.
 // Quadro de 48 x 48, contorno grosso, luz do alto à esquerda (cor, sombra embaixo à direita, brilho em cima).
 // Usados na barra de baixo, em Praticar, Estudar, Perfil e nos stories (js/ui/stories-icones.js traz os que só eles usam).
+import { afinar } from './traco-fino.js';
+
 export const COR = {
   am: 'var(--ic-amarelo)', ci: 'var(--ic-ciano)', ro: 'var(--ic-roxo)', la: 'var(--ic-laranja)', ve: 'var(--ic-verde)',
   co: 'var(--ic-coral)', br: 'var(--ic-branco)', cz: 'var(--ic-cinza)', mo: 'var(--ic-moeda-2)', '': 'var(--ic-contorno)'
@@ -72,7 +74,7 @@ const DESENHOS = {
 
 export const NOMES_ILUSTRADOS = Object.keys(DESENHOS);
 
-export const quadro = (corpo, classe = '') => `<svg class="ilustra ${classe}" viewBox="0 0 48 48" aria-hidden="true">${corpo}</svg>`;
+export const quadro = (corpo, classe = '') => `<svg class="ilustra ${classe}" viewBox="0 0 48 48" aria-hidden="true">${afinar(corpo)}</svg>`;
 
 export function iconeIlustrado(nome, classe = '') {
   return quadro(DESENHOS[nome] || DESENHOS.extras, classe);

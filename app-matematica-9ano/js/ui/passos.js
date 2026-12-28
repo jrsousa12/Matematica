@@ -6,7 +6,7 @@ import { desenhar } from '../figuras/figuras.js';
 import { temPassos, ehUltimo, figuraNoPasso, passoAnterior, ladosDaConta } from '../motor/passos.js';
 import { botaoOuvir, pararVoz } from './voz.js';
 
-const ESCADA = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g style="stroke:var(--ic-contorno);stroke-width:1.8;stroke-linejoin:round"><rect x="3" y="15" width="6" height="6" rx="1.4" style="fill:var(--ic-ciano)"/><rect x="9" y="9" width="6" height="12" rx="1.4" style="fill:var(--ic-amarelo)"/><rect x="15" y="3" width="6" height="18" rx="1.4" style="fill:var(--ic-verde)"/></g></svg>';
+const ESCADA = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g style="stroke:var(--ic-contorno);stroke-width:calc(1.8px * var(--traco-peca, 1));stroke-linejoin:round"><rect x="3" y="15" width="6" height="6" rx="1.4" style="fill:var(--ic-ciano)"/><rect x="9" y="9" width="6" height="12" rx="1.4" style="fill:var(--ic-amarelo)"/><rect x="15" y="3" width="6" height="18" rx="1.4" style="fill:var(--ic-verde)"/></g></svg>';
 
 export const botaoPassos = (q) => (temPassos(q)
   ? `<button type="button" class="botao botao--secundario pp-abrir" data-passos>${ESCADA}<span>Ver passo a passo</span></button>` : '');

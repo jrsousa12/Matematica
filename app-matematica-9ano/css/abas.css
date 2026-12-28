@@ -19,7 +19,7 @@
   display: grid;
   place-items: center;
   border-radius: var(--raio-sm);
-  border: 2.4px solid var(--ic-contorno);
+  border: var(--borda-peca, 2.4px) solid var(--ic-contorno);
   background: /* azulejo de céu: três estrelas sobre a noite das miniaturas dos jogos */
     radial-gradient(1.3px 1.3px at 18% 22%, var(--ic-branco), transparent),
     radial-gradient(1.3px 1.3px at 84% 30%, var(--ic-amarelo), transparent),

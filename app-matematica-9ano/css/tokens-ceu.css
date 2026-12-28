@@ -47,6 +47,8 @@
      de baixo. Cartão que não se toca: sem contorno, com sombra macia (--sombra) */
   --borda-peca: 1.5px;
   --degrau: 3px;
+  --traco-peca: 0.6; /* desenhos dos ícones: contorno 40% mais fino, na cor de sempre (js/ui/traco-fino.js) */
+  --traco-sinal: 0.8; /* sinais de conta e eixos: só 20% */
   --linha: #6a74ad;
   --linha-pe: #8c95c6;
   --raio: 20px;

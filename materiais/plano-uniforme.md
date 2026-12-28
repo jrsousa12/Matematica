@@ -35,4 +35,6 @@
 
 **U5 (prévia):** https://claude.ai/artifact/2ZA4zRhkFXacXpvRtEfkdA, cópia em `materiais/pranchas-trancados/`. `sombra.js` tira a sombra do próprio desenho de `js/ui/colecao/` (filtro no SVG; serve às 19 cartas e às 59 figurinhas sem desenho novo); `miudos.js` tem os 17 ícones pequenos e os 6 desenhos dos grupos de Configurações. No app: `js/ui/colecao/sombra.js`, `js/ui/icones-ceu.js` (refeito) e `js/ui/ajuste-peca.js` (grupos, linhas, barra e chave de Configurações). Defeito corrigido: cada peça dos ícones pequenos tinha dois atributos `style`, o navegador ignorava o segundo e o contorno sumia; há teste contra isso. "Muito grande" vira "Maior" no tamanho da letra. Cartas ganha a próxima carta no alto, com barra.
 
+**Depois do plano (28/12, app 2.69.0):** linhas finas e escuras em todos os desenhos (`js/ui/traco-fino.js`).
+
 Cuidados: cores só por token; conferir claro e escuro, contraste, 320 px e modo leve; no visual Arquipélago, que só existe no teste, os ícones dele continuam.

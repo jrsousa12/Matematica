@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.68.0';
+const VERSAO = 'mat9-v2.69.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -58,7 +58,7 @@ const ARQUIVOS = [
   'icons/selos/moldura-dados-1-bronze.svg', 'icons/selos/moldura-dados-2-prata.svg', 'icons/selos/moldura-dados-3-ouro.svg', 'icons/selos/moldura-dados-4-cristal.svg', 'icons/selos/moldura-dados-5-lendario.svg',
   'css/ceu-dia.css', 'js/motor/ceu-hora.js', 'js/ui/ceu-dia.js',
   'js/motor/modo-leve.js', 'js/ui/modo-leve.js',
-  'js/ui/praticar.js', 'js/ui/estudar.js', 'js/ui/blocos-aba.js', 'js/ui/icones-ilustrados.js', 'js/ui/simbolos-habilidade.js', 'css/simbolos.css', 'js/ui/desenhos-estudo.js', 'css/estudo-telas.css', 'js/ui/praticar-relampago.js', 'js/ui/praticar-simulado.js', 'js/ui/estudar-licoes.js',
+  'js/ui/praticar.js', 'js/ui/estudar.js', 'js/ui/blocos-aba.js', 'js/ui/icones-ilustrados.js', 'js/ui/traco-fino.js', 'js/ui/simbolos-habilidade.js', 'css/simbolos.css', 'js/ui/desenhos-estudo.js', 'css/estudo-telas.css', 'js/ui/praticar-relampago.js', 'js/ui/praticar-simulado.js', 'js/ui/estudar-licoes.js',
   'css/contraste-escuro.css', 'css/linhas.css',
   'js/ui/aparelho.js',
   'js/ui/zerar.js', 'js/ui/codigo-professor.js', 'js/motor/trilha-adaptada.js',

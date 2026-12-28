@@ -3,8 +3,9 @@
 
 import { JOGOS } from './miniaturas-jogos.js';
 import { LABS } from './miniaturas-labs.js';
+import { afinar } from './traco-fino.js';
 
 export function miniatura(id) {
   const jogo = id in JOGOS;
-  return `<svg class="mini mini--${jogo ? 'jogo' : 'lab'}" viewBox="0 0 160 90" aria-hidden="true" focusable="false">${(jogo ? JOGOS : LABS)[id]()}</svg>`;
+  return `<svg class="mini mini--${jogo ? 'jogo' : 'lab'}" viewBox="0 0 160 90" aria-hidden="true" focusable="false">${afinar((jogo ? JOGOS : LABS)[id]())}</svg>`;
 }

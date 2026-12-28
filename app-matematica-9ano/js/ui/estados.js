@@ -4,6 +4,7 @@
 import { ponta } from './ceu-mapa.js';
 import { esc, toast } from './comum.js';
 import { carregarPose, htmlMascote, poseLida } from './mascote.js';
+import { afinar } from './traco-fino.js';
 
 const traco = 'stroke="var(--ic-contorno, currentColor)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
 const amarelo = 'var(--ic-amarelo, currentColor)';
@@ -20,7 +21,7 @@ const DESENHOS = {
     <polygon points="${ponta(50, 32, 16)}" fill="${amarelo}" ${traco}/>`
 };
 
-export const desenhoEstado = (tipo) => `<svg class="estado__desenho" viewBox="0 0 80 80" aria-hidden="true">${(DESENHOS[tipo] || DESENHOS.vazio)()}</svg>`;
+export const desenhoEstado = (tipo) => `<svg class="estado__desenho" viewBox="0 0 80 80" aria-hidden="true">${afinar((DESENHOS[tipo] || DESENHOS.vazio)())}</svg>`;
 
 const POSE = { carregando: 'caminhando', erro: 'surpreso', offline: 'flutuando', fechado: 'relogio', vazio: 'vitoria' };
 
