@@ -152,7 +152,11 @@ for (let t = 0; t < 8; t++) {
   const rotulos = (await page.locator('[data-opcao]').allTextContents()).map((x) => x.trim()).sort().join('|');
   const certa = pistas.find((i) => [...i.opcoes].sort().join('|') === rotulos).opcoes[0];
   if (t === 0) {
-    while (!(await page.locator('#jogo-proximo').count())) await page.locator('[data-opcao]:enabled', { hasNotText: certa }).first().click();
+    while (!(await page.locator('#jogo-proximo').count())) {
+      const erradas = (await page.locator('[data-opcao]').allTextContents()).map((x) => x.trim() !== certa); // texto inteiro: "17" não é "7"
+      const livres = await page.locator('[data-opcao]').evaluateAll((bs) => bs.map((b) => !b.disabled));
+      await page.locator('[data-opcao]').nth(erradas.findIndex((errada, i) => errada && livres[i])).click();
+    }
   } else await page.evaluate((c) => [...document.querySelectorAll('[data-opcao]')].find((b) => b.textContent === c).click(), certa);
   await proximo();
 }

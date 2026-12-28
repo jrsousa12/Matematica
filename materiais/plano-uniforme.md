@@ -1,6 +1,6 @@
 # Plano: beleza uniforme do app (pedido do professor, 27/12/2026)
 
-**Situação:** prévia feita: https://claude.ai/artifact/TceBD4E4bCUSMh3KCtDBct (cópia em `materiais/pranchas-uniforme/`), **aguarda as 4 decisões do professor**. Nenhum código do app mudou.
+**Situação:** prévia feita: https://claude.ai/artifact/TceBD4E4bCUSMh3KCtDBct (cópia em `materiais/pranchas-uniforme/`), **decisões tomadas em 27/12/2026. U1 feita (app 2.62.0, no teste).**
 
 **Pedido:** partes do app estão feias e outras muito bonitas; uniformizar pela mais bonita. Os ícones estão simples demais.
 
@@ -14,16 +14,16 @@
 
 | Nº | Pergunta | Opções | Recomendada | Decisão |
 | :-: | :--- | :--- | :-: | :-: |
-| 1 | Onde ficam os ícones em Praticar e Estudar | A solto; B azulejo de céu; C cartão ilustrado | C | |
-| 2 | Símbolo em cada habilidade (59) | A listas e trilha; B só listas; C não | A | |
-| 3 | Cartas e figurinhas bloqueadas | A sombra do desenho; B cadeado melhor | A | |
-| 4 | Ordem | A a da tabela abaixo; B outra | A | |
+| 1 | Onde ficam os ícones em Praticar e Estudar | A solto; B azulejo de céu; C cartão ilustrado | C | **B** (azulejo de céu) |
+| 2 | Símbolo em cada habilidade (59) | A listas e trilha; B só listas; C não | A | **A** |
+| 3 | Cartas e figurinhas bloqueadas | A sombra do desenho; B cadeado melhor | A | **A** |
+| 4 | Ordem | A a da tabela abaixo; B outra | A | **A** |
 
 ## Etapas (depois das decisões; uma por conversa)
 
 | Parte | O que entra | Modelo |
 | :-: | :--- | :-: |
-| U1 | Família única de ícones: 17 desenhos; barra, stories, Praticar e Estudar | Opus |
+| U1 ✅ 27/12 | Família única de ícones: 17 desenhos do app e 7 só dos stories; barra, stories, Praticar e Estudar | Opus |
 | U2 | Os 59 símbolos das habilidades (prévia com todos antes do código) | Opus |
 | U3 | Símbolos nas listas: Lições, Colinhas, Treino relâmpago e trilha | Sonnet |
 | U4 | Extras, Glossário, Tabelas, Simulado e "Seus caminhos" | Sonnet |

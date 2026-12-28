@@ -65,7 +65,7 @@ export async function render(container, params, ctx) {
         <a class="botao botao--secundario botao--compacto" href="#/mapa">Ver o mapa</a>
       </section>
 
-      ${bloco({ href: '#/loja', icone: 'loja', cor: 'amarelo', titulo: 'Loja', id: 'bloco-loja',
+      ${bloco({ href: '#/loja', icone: 'loja', titulo: 'Loja', id: 'bloco-loja',
     texto: `${formatarNumero(r.progresso.moedas)} moedas para símbolos, temas e dicas` })}
 
       <section class="card pilha-sm">

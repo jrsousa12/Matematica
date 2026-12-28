@@ -68,8 +68,7 @@
   color: var(--barra-ativa);
   background: rgba(255, 210, 63, 0.14);
 }
-:root[data-visual="ceu"] .barra-inferior a svg { width: 28px; height: 28px; }
-:root[data-visual="ceu"] .barra-inferior a:not([aria-current="page"]) svg { opacity: 0.78; }
+:root[data-visual="ceu"] .barra-inferior a svg { width: 32px; height: 32px; }
 
 /* ---------- Lousa do Início ---------- */
 

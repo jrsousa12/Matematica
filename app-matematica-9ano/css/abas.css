@@ -13,15 +13,20 @@
 .bloco-aba:active { transform: translateY(2px); }
 .bloco-aba:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 3px; }
 .bloco-aba__icone {
-  flex: 0 0 48px;
-  width: 48px;
-  height: 48px;
+  flex: 0 0 60px;
+  width: 60px;
+  height: 60px;
   display: grid;
   place-items: center;
   border-radius: var(--raio-sm);
-  background: var(--bloco-cor, var(--cor-primaria-suave));
-  color: var(--ic-contorno, var(--cor-texto));
+  border: 2.4px solid var(--ic-contorno);
+  background: /* azulejo de céu: três estrelas sobre a noite das miniaturas dos jogos */
+    radial-gradient(1.3px 1.3px at 18% 22%, var(--ic-branco), transparent),
+    radial-gradient(1.3px 1.3px at 84% 30%, var(--ic-amarelo), transparent),
+    radial-gradient(1.3px 1.3px at 74% 86%, var(--ic-branco), transparent),
+    linear-gradient(150deg, var(--mini-noite-1), var(--mini-noite-2));
 }
+.bloco-aba__icone svg { width: 44px; height: 44px; }
 .bloco-aba__texto { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .bloco-aba__titulo {
   font-family: var(--fonte-titulo);
