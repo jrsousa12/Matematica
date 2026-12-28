@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Atividades abertas</title>
+<meta name="claude:search" content="Prévia de uma função nova num app de Matemática: atividades abertas, em que o aluno escreve a resposta e o professor corrige. Um celular e o painel do professor funcionam juntos, e a página lista as decisões.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Baloo 2";src:url(fontes/baloo-2.woff2);font-weight:400 800}
+@font-face{font-family:Lexend;src:url(fontes/lexend.woff2);font-weight:300 800}
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#0b1240,#1b1160 60%,#341470);color:#fff;font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}p{margin:0}
+main{max-width:1280px;margin:auto;padding:clamp(24px,4vw,48px) max(3vw,14px);display:grid;gap:32px}
+header,.dec{display:grid;gap:14px}h1{font-size:clamp(32px,4.6vw,46px)}h2{font-size:24px}.sv{color:#c9d2ff;max-width:66ch}
+.ctl{display:flex;flex-wrap:wrap;gap:14px 28px}.esc{display:grid;gap:6px}.esc div{display:flex;flex-wrap:wrap;gap:8px}
+button{font:800 17px "Baloo 2";color:#fff;background:#ffffff14;border:2px solid #a0b9ff66;border-radius:14px;padding:8px 16px;min-height:44px;cursor:pointer}
+[aria-pressed=true]{background:#ffd23f;color:#2a1a00;border-color:#0a0e33;box-shadow:0 4px 0 #0a0e33}:focus-visible{outline:3px solid #5ef0ff;outline-offset:2px}
+.telas{display:grid;grid-template-columns:400px minmax(0,1fr);gap:28px;align-items:start}figure{margin:0;display:grid;gap:10px}figcaption{font:800 20px "Baloo 2"}
+.fone,.pc{overflow:hidden;height:760px;box-shadow:0 24px 60px #0007}.fone{border:9px solid #05071f;border-radius:42px;background:#0b1240}.pc{border:6px solid #05071f;border-radius:18px;background:#f4f6fb}
+iframe{display:block;width:100%;height:100%;border:0}
+.dec dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px 40px}.dec dt{font-weight:700}.dec dd{margin:2px 0 0;color:#dfe5ff}.dec b{color:#ffd23f}
+@media(max-width:960px){.telas{grid-template-columns:minmax(0,1fr)}.fone{width:100%;max-width:400px;margin:auto;height:720px}}
+</style></head><body><main>
+<header><h1>Atividades abertas</h1>
+<p class="sv">O aluno escreve a resposta com as próprias palavras, e você corrige no painel. As duas telas abaixo estão ligadas: envie uma resposta no celular, corrija a da Ana no painel e veja o comentário voltar.</p>
+<div class="ctl"><div class="esc"><span>Ir direto para</span><div data-g="ponto"><button data-v="hab">Onde fica</button><button data-v="escrever">Escrevendo</button><button data-v="enviada">Enviada</button><button data-v="corrigida">Corrigida</button></div></div>
+<div class="esc"><span>Tema do celular</span><div data-g="tema"><button data-v="claro">Claro</button><button data-v="escuro">Escuro</button></div></div></div><div class="ctl"><div class="esc"><span>Decisão 2: a correção</span><div data-g="nuvem"><button data-v="A">A. Volta no app</button><button data-v="B">B. Só na aula</button></div></div>
+<div class="esc"><span>Decisão 3: por enviar</span><div data-g="moedas"><button data-v="A">A. 5 moedas</button><button data-v="B">B. Nada</button></div></div>
+<div class="esc"><span>Decisão 4: reescrever</span><div data-g="refazer"><button data-v="A">A. Pode melhorar</button><button data-v="B">B. Um envio só</button></div></div></div></header>
+<div class="telas"><figure><figcaption>Celular do aluno</figcaption><div class="fone"><iframe id="aluno" title="Celular do aluno" src="aluno.html"></iframe></div></figure>
+<figure><figcaption>Seu painel, aba nova “Abertas”</figcaption><div class="pc"><iframe id="painel" title="Painel do professor" src="painel.html"></iframe></div></figure></div>
+<section class="dec"><h2>Suas decisões</h2><dl>
+<div><dt>1. O que o aluno envia</dt><dd><b>A (recomendado):</b> só texto. <b>B:</b> texto e foto do caderno. A foto pesa no envio, pode mostrar o rosto ou a casa do aluno e muda o que o termo promete hoje (“não coleta fotos”).</dd></div>
+<div><dt>2. Como a correção volta</dt><dd><b>A (recomendado):</b> aparece no app de quem ligou o celular ao professor; para os outros, você comenta na aula. <b>B:</b> só na aula, para todos.</dd></div>
+<div><dt>3. O que ganha por enviar</dt><dd><b>A (recomendado):</b> 5 moedas, uma vez por atividade, certa ou errada. Não dá XP, para o nível continuar medindo os exercícios. <b>B:</b> nada.</dd></div>
+<div><dt>4. Melhorar a resposta</dt><dd><b>A (recomendado):</b> com “Em parte” ou “Ainda não”, o aluno pode reescrever e enviar mais uma vez. <b>B:</b> um envio só.</dd></div>
+<div><dt>5. Quem escreve as primeiras</dt><dd><b>A (recomendado):</b> eu escrevo 8 do 1º bimestre, com a resposta esperada, e você revisa com o Gemini. <b>B:</b> você escreve.</dd></div>
+</dl>
+<p class="sv">Antes de a turma usar, o termo de autorização e o aviso de privacidade ganham uma frase: “O que o aluno escreve nas atividades abertas também vai para o professor.” O texto é livre, então a tela pede para não escrever dados pessoais. As respostas ficam no banco do professor e vão ser apagadas junto com “Apagar aluno” e “Apagar a turma”. Os nomes e as respostas desta página são inventados.</p></section>
+</main><script>
+{const e={ponto:'hab',tema:'claro',nuvem:'A',moedas:'A',refazer:'A'};
+const T='200 + 10% = 220\n220 − 10% = 200\nEla está certa, porque tirou os mesmos 10%.',C='Confira: 10% de quanto?';
+const manda=(p,m)=>document.getElementById(p).contentWindow.postMessage({para:p,...m},'*');
+const ver=()=>{for(const g in e)document.querySelectorAll(`[data-g=${g}] button`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===e[g]))};
+const cfg=()=>({nuvem:e.nuvem==='A',moedas:e.moedas==='A',refazer:e.refazer==='A'});
+const ponto=()=>{const m=e.moedas==='A'?5:0,P={hab:{tela:'hab',situacao:'nova',texto:'',marca:null,moedas:0},escrever:{tela:'atividade',situacao:'nova',texto:T,marca:null,moedas:0},enviada:{tela:'atividade',situacao:'enviada',texto:T,marca:null,moedas:m},corrigida:{tela:'atividade',situacao:'corrigida',texto:T,marca:'parte',comentario:C,moedas:m}}[e.ponto];
+manda('aluno',{estado:P});manda('painel',{ana:{texto:T,quando:'agora',fora:['hab','escrever'].includes(e.ponto),marca:P.marca,com:P.comentario||'',devolvida:e.ponto==='corrigida'}})};
+document.querySelectorAll('[data-g] button').forEach(b=>b.onclick=()=>{const g=b.parentNode.dataset.g;e[g]=b.dataset.v;ver();
+if(g==='ponto')ponto();else if(g==='tema')manda('aluno',{tema:e.tema});else{e.ponto=g==='refazer'?'corrigida':'enviada';ver();manda('aluno',{cfg:cfg()});ponto();if(g==='nuvem')manda('painel',{nuvem:e.nuvem==='A'})}});
+addEventListener('message',({data:d})=>{if(!d||!d.de)return;
+if(d.tipo==='enviar'){manda('painel',{ana:{texto:d.texto,quando:'agora',fora:false,devolvida:false,marca:null,com:''}});e.ponto='enviada'}
+if(d.tipo==='refazer'){manda('painel',{ana:{fora:true}});e.ponto='escrever'}
+if(d.tipo==='devolver'){manda('aluno',{estado:{situacao:'corrigida',tela:'atividade',marca:d.marca,comentario:d.comentario}});e.ponto='corrigida'}ver()});ver()}
+</script></body></html>

@@ -36,6 +36,7 @@ Mensagem para os jogos (troque o número do bimestre e copie):
 
 ## 4. Decisões que esperam você
 
+- [ ] Prévia das atividades abertas: responder às 5 decisões (https://claude.ai/artifact/5SVajRLiTKseBN8zLprh5v)
 - [ ] "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno?
 
 ## 5. Material que só você pode preparar

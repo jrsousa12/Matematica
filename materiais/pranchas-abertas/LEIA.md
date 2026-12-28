@@ -1,0 +1,1 @@
+Prévia da F10.4: https://claude.ai/artifact/5SVajRLiTKseBN8zLprh5v. `claro.css`, `escuro.css` (CSS do app, na ordem do `index.html`) e `painel.css` (CSS do painel) são cópias e estão só no artefato. O que é novo: `aluno.html`, `aberta.css` e `painel.html`.

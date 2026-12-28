@@ -290,6 +290,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **28/12:** prévia das atividades abertas (F10.4) em `materiais/pranchas-abertas/`; mensagem de revisão do passo a passo na fila do Gemini. Nada mudou no app.
 - **28/12, app 2.66.0 (`teste`), F10.2:** resolução passo a passo na correção (`js/ui/passos.js`, `js/motor/passos.js`, `css/passos.css`), regras em `ferramentas/conteudo/regras-resolucao.mjs`, comando `passos-em-existente.mjs`, conversor do professor (`Resolução N:`), piloto de 10 questões em rascunho; molde `balanca` sem corte.
 - **28/12:** plano das ideias: F10.2 e F10.4 aprovadas, F12.1 (editor de questões) excluída; prévia da F10.2 em `materiais/pranchas-passos/`. Nada mudou no app.
 - **28/12:** lista do que o professor pode fazer agora (`materiais/o-que-fazer-agora.md`); fila do Gemini atualizada.

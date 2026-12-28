@@ -28,7 +28,7 @@ Modelo geral: **Sonnet**; animações (F10.2) pedem **Opus** no plano.
 
 ### F10.4 Atividades abertas corrigidas pelo professor
 
-**Situação:** 💡 Ideia futura (Opus: mexe no schema e no painel).
+**Situação:** aprovada em 28/12/2026; prévia feita, esperando as 5 decisões (`materiais/plano-ideias-futuras.md`).
 - **O que é:** o aluno escreve a resolução; vai na exportação; o professor corrige no painel.
 - **Onde ver:** OND `js/abertas.js` e `js/professor.js`.
 - **No 9º ano:** mexe no schema da exportação e no painel (nova aba ou no detalhe do aluno).

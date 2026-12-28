@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Painel do Professor</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="painel.css"><style>
+.topo{position:static}
+.ab-lista{display:grid;gap:var(--esp-4);margin-top:var(--esp-4)}.ab-lista article{display:grid;gap:var(--esp-3)}
+.ab-cab{display:flex;flex-wrap:wrap;gap:var(--esp-2) var(--esp-3);align-items:center}.ab-cab h3{margin:0;font-size:var(--texto-lg)}.ab-cab .pilula{margin-left:auto}
+.ab-txt{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;padding:var(--esp-3);background:var(--cor-superficie-2);border-radius:var(--raio-sm);line-height:1.55}
+.ab-marcas,.ab-prontos{display:flex;flex-wrap:wrap;gap:var(--esp-2)}
+.ab-marcas .botao{min-height:44px;min-width:104px}.ab-marcas [aria-pressed=true][data-m=certo]{background:var(--cor-verde);border-color:var(--cor-verde);color:#fff}
+.ab-marcas [aria-pressed=true][data-m=parte]{background:var(--cor-amarelo);border-color:var(--cor-amarelo);color:#fff}.ab-marcas [aria-pressed=true][data-m=ainda]{background:var(--cor-vermelho);border-color:var(--cor-vermelho);color:#fff}
+.ab-prontos button{border:1px solid var(--cor-borda);background:none;color:var(--cor-primaria-forte);border-radius:99px;padding:6px 12px;font:inherit;font-size:var(--texto-sm);cursor:pointer;min-height:36px}
+.ab-lista label{display:grid;gap:var(--esp-1);font-weight:600;font-size:var(--texto-sm)}.ab-lista textarea{width:100%;min-height:64px;font:inherit;font-weight:400;font-size:var(--texto-md);padding:var(--esp-2) var(--esp-3);border:1px solid var(--cor-borda);border-radius:var(--raio-sm);resize:vertical;color:inherit}
+.ab-fim{display:flex;flex-wrap:wrap;gap:var(--esp-3);align-items:center}.ab-fim p{margin:0}.botao--cheio{background:var(--cor-primaria);border-color:var(--cor-primaria);color:#fff}.botao--cheio:hover{background:var(--cor-primaria-forte)}.botao:disabled{opacity:.5;cursor:default}
+.ab-resumo{margin:var(--esp-3) 0 0;font-weight:600}.ab-gab{margin-top:var(--esp-3)}.ab-gab summary{cursor:pointer;font-weight:600;padding:var(--esp-1) 0}.ab-gab ul{margin:var(--esp-2) 0 0;padding-left:var(--esp-5)}
+.filtros{margin-top:0}.filtros label{flex:1 1 240px}.filtros select{width:100%}button:focus-visible,textarea:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--cor-primaria);outline-offset:2px}
+</style></head><body>
+<header class="topo"><div class="topo__marca"><span class="topo__titulo">Painel do Professor</span><span class="topo__sub">Matemática 9º Ano</span></div>
+<nav class="abas" aria-label="Seções do painel"></nav></header><main id="c"></main>
+<script type="module">
+document.querySelector('.abas').innerHTML = ['Painel', 'Turma', 'Habilidades', 'Questões', 'Abertas', 'Liberação', 'Simulados', 'Importar', 'Exportar', 'Documentos', 'Configurações']
+  .map((n) => `<a href="#"${n === 'Abertas' ? ' aria-current="page"' : ''}>${n}</a>`).join('');
+const NOME = { certo: ['Certo', 'verde'], parte: ['Em parte', 'amarelo'], ainda: ['Ainda não', 'vermelho'] };
+const PRONTOS = ['Mostre a conta que você fez.', 'Explique por que deu esse valor.', 'Confira: 10% de quanto?', 'Muito bem explicado!'];
+const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// Nomes e respostas inventados.
+let nuvem = true;
+let alunos = [
+  { id: 'ana', nome: 'Ana', quando: 'agora', texto: '', fora: true, marca: null, com: '' },
+  { id: 'bruno', nome: 'Bruno', quando: 'hoje, 14h10', texto: 'Ela está certa porque subiu 10% e depois desceu 10%, então volta para o mesmo valor.', marca: null, com: '' },
+  { id: 'carla', nome: 'Carla', quando: 'ontem, 19h32', texto: '10% de 200 = 20, então foi para 220.\n10% de 220 = 22, então 220 − 22 = 198.\nNão voltou, porque o desconto foi em cima de um preço maior.', marca: 'certo', com: 'Muito bem explicado!', devolvida: true },
+];
+const cartao = (a) => `<article class="cartao" data-id="${a.id}"><div class="ab-cab"><h3>${a.nome}</h3><span class="suave">enviou ${a.quando}</span>
+    <span class="pilula pilula--${a.devolvida ? NOME[a.marca][1] : 'cinza'}">${a.devolvida ? NOME[a.marca][0] : 'Para corrigir'}</span></div>
+  <p class="ab-txt">${esc(a.texto)}</p>
+  ${a.devolvida ? `<p style="margin:0"><strong>Seu comentário:</strong> ${esc(a.com) || 'nenhum'}</p><div><button class="botao" data-mudar>Mudar a correção</button></div>`
+    : `<div class="ab-marcas" role="group" aria-label="Correção de ${a.nome}">${Object.entries(NOME).map(([k, [n]]) => `<button class="botao" data-m="${k}" aria-pressed="${a.marca === k}">${n}</button>`).join('')}</div>
+  <label>Comentário (opcional)<textarea maxlength="300">${esc(a.com)}</textarea></label>
+  <div class="ab-prontos" role="group" aria-label="Comentários prontos">${PRONTOS.map((p) => `<button data-p>${p}</button>`).join('')}</div>
+  <div class="ab-fim"><button class="botao botao--cheio" data-dev ${a.marca ? '' : 'disabled'}>${nuvem ? 'Devolver ao aluno' : 'Guardar a correção'}</button><p class="suave">${a.marca ? '' : 'Escolha uma das três marcas.'}</p></div>`}</article>`;
+function montar() {
+  const l = alunos.filter((a) => !a.fora), falta = l.filter((a) => !a.devolvida).length;
+  document.getElementById('c').innerHTML = `<h1>Atividades abertas</h1><section class="cartao"><div class="filtros"><label>Atividade<select><option>9N2.3 · Porcentagem: aumento e desconto de 10%</option></select></label></div>
+    <p style="margin:var(--esp-3) 0 0">Um tênis custava R$ 200. A loja aumentou o preço em 10% e, na semana seguinte, deu 10% de desconto. A vendedora disse: “O preço voltou a ser R$ 200”. Ela está certa? Mostre as contas e explique.</p>
+    <details class="ab-gab"><summary>Resposta esperada e o que observar</summary><p>Não. Com o aumento, o preço vai a R$ 220. O desconto é de 10% de R$ 220, ou seja, R$ 22, e o preço final é R$ 198.</p>
+      <ul><li>Calculou R$ 220 depois do aumento.</li><li>Tirou 10% de R$ 220, e não de R$ 200.</li><li>Explicou que os 10% foram sobre valores diferentes.</li></ul></details>
+    <p class="ab-resumo">${l.length} de 28 enviaram · ${falta} para corrigir</p></section>
+    <div class="ab-lista">${[...l].sort((a, b) => !!a.devolvida - !!b.devolvida).map(cartao).join('')}</div>`;
+}
+document.addEventListener('click', (ev) => {
+  const t = ev.target; if (t.closest('a')) { ev.preventDefault(); return; }
+  const art = t.closest('[data-id]'); if (!art) return;
+  const a = alunos.find((x) => x.id === art.dataset.id);
+  if (t.dataset.m) a.marca = t.dataset.m;
+  else if ('p' in t.dataset) a.com = a.com.includes(t.textContent) ? a.com : `${a.com} ${t.textContent}`.trim();
+  else if ('mudar' in t.dataset) a.devolvida = false;
+  else if ('dev' in t.dataset) { a.devolvida = true; if (a.id === 'ana') parent.postMessage({ de: 'painel', tipo: 'devolver', marca: a.marca, comentario: a.com }, '*'); }
+  else return;
+  montar();
+});
+document.addEventListener('input', (ev) => { const art = ev.target.closest('[data-id]'); if (art) alunos.find((x) => x.id === art.dataset.id).com = ev.target.value; });
+addEventListener('message', ({ data: d }) => {
+  if (d?.para !== 'painel') return;
+  if (d.ana) Object.assign(alunos[0], d.ana);
+  if ('nuvem' in d) nuvem = d.nuvem;
+  montar();
+});
+montar(); parent.postMessage({ de: 'painel', tipo: 'pronto' }, '*');
+</script></body></html>
