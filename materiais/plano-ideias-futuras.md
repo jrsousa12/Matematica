@@ -1,48 +1,17 @@
-# Plano das 3 ideias futuras (17/12/2026)
+# Plano das 2 ideias: passo a passo e atividades abertas
 
-Itens: **F12.1** editor de questões no painel, **F10.2** animações de resolução passo a passo,
-**F10.4** atividades abertas corrigidas pelo professor. Origem: `materiais/funcionalidades/etapa-10-estudo-extras.md` e
-`etapa-12-painel-ferramentas.md`. **Situação: plano escrito, aguardando a validação do professor.** O F12.5 (relatório cifrado) foi excluído pelo professor em 25/12/2026: não propor de novo. Nada é programado antes
-do "aprovado"; depois, uma parte por vez, primeiro no `teste`, com testes novos (regra dos 100%).
+**Aprovado pelo professor em 28/12/2026.** Uma por vez, primeiro no `teste`, com prévia antes do código e testes novos (regra dos 100%).
 
-## Resumo e ordem sugerida
+| Ordem | Item | Situação |
+| :---: | :--- | :--- |
+| 1 | F10.2 Resolução passo a passo | prévia feita em 28/12/2026 (https://claude.ai/artifact/5reCoKWvP1sy7VdZTsyab2, cópia em `materiais/pranchas-passos/`); esperando as 4 decisões do professor |
+| 2 | F10.4 Atividades abertas (só texto) | depois da F10.2 e antes de a turma começar |
 
-| Ordem | Item | Recomendação | Mexe em | Tamanho | Modelo do código |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | F12.1 Editor de questões | **Fazer a versão leve** (escrever, conferir na hora e baixar o arquivo; a aprovação continua igual) | só o painel | médio | Sonnet |
-| 2 | F10.2 Animações passo a passo | **Fazer**, com o aluno avançando passo a passo pelo botão | app, formato 2027, conferidores | grande | Sonnet (player) e Opus (formato) |
-| 3 | F10.4 Atividades abertas | **Fazer só texto** (sem foto), antes de a turma começar, com o termo LGPD atualizado | conteúdo, app, exportação (2.2), painel | grande | Opus |
-
-Por que esta ordem: o editor ajuda logo na produção de questões da primeira avaliação (Fase 7); as animações não mexem
-na exportação; as atividades abertas mudam o formato e o termo, então precisam estar prontas antes de a turma começar.
+❌ F12.1, editor de questões no painel: excluído pelo professor em 28/12/2026. Não propor de novo.
 
 ---
 
-## 1. F12.1 Editor de questões no painel
-
-**O que é hoje:** o professor escreve um `.md` no formato de `materiais/modelo-questao-professor.md`, o Claude roda
-`converter-professor.mjs` → rascunho e ficha → aprovação → `aprovar-lote.mjs`. O que dá trabalho é acertar o formato à mão.
-
-**Como fica (versão leve):** aba nova **"Escrever"** no painel.
-- Formulário por tipo (múltipla escolha, numérica, V/F e os 6 tipos novos): habilidade, dificuldade, enunciado,
-  alternativas com a certa marcada, motivo de cada errada, "Acertou" e "Errou".
-- **Conferência na hora**, com as mesmas regras do conversor: 4 alternativas, motivo de cada errada, textos dentro do limite,
-  aviso se a letra certa se repete muito no lote.
-- **Prévia** da questão como o aluno vê (reaproveita a tela da aba Questões).
-- **"Duplicar como modelo"** na aba Questões: abre a questão existente no formulário para fazer uma parecida.
-- Botões **"Baixar arquivo .md"** e **"Copiar"**: o professor manda o arquivo ao Claude e o caminho segue igual
-  (conversor, ficha, aprovação, conferidores). O painel **não publica nada sozinho** (ele não tem servidor).
-- O rascunho fica guardado no banco do painel (não se perde ao fechar) e entra no backup.
-
-**Partes:** 1a gerador do `.md` (regra pura, com teste que passa o texto gerado pelo `converter-professor` e confere que volta
-igual) · 1b aba "Escrever" com formulário, conferência e prévia · 1c "Duplicar como modelo" · 1d testes de ponta a ponta.
-
-**Fica de fora (fase 2, só se o professor pedir):** editar ou ocultar uma questão já publicada. Pede uma linha nova
-`Substitui: 9N1.5_q012` no conversor e um campo `oculta` no conteúdo; é mais delicado porque muda questão que o aluno já respondeu.
-
-**Decidir:** (a) vale a tela? (recomendo sim, versão leve); (b) editar e ocultar publicadas ficam para depois?
-
-## 2. F10.2 Animações de resolução passo a passo
+## 1. F10.2 Animações de resolução passo a passo
 
 **O que já existe:** o motor de figuras tem os moldes `passos` e `resolucao` (até 6 passos, figura opcional em cima) e o
 modo animado, em que os passos surgem um a um (`js/figuras/moldes-explicacao.js`). O app ainda não usa isso na correção.
@@ -59,10 +28,15 @@ professor: linhas `Passo 1:`, `Passo 2:`...) · 2b o quadro passo a passo (regra
 correção, na lição e no Reveja · 2d **piloto de conteúdo**: 10 questões de uma habilidade com passos escritos pelo Claude (ou
 pelo Gemini), revisados pelo professor antes de publicar · 2e testes.
 
-**Decidir:** (a) passo pelo toque (recomendo) ou animação automática; (b) qual habilidade no piloto (sugestão: 9N1.5, operações
-com reais, que tem mais questões); (c) quem escreve os passos depois do piloto (Claude, Gemini ou o professor).
+**Na prévia (28/12/2026):** o quadro é texto do app, e não desenho, para seguir o tamanho da letra e o alto-falante. Cada passo tem
+`texto`, `conta` (alinhada pelo sinal de igual) e `figura` opcional, que muda com o passo. O aluno avança pelo toque. Corrigir junto: o molde
+`balanca` corta de leve a primeira caixa quando o prato tem 4 itens (2 questões do banco).
 
-## 3. F10.4 Atividades abertas corrigidas pelo professor
+**Decidir (recomendado: tudo A):** (1) onde abre: A por cima da tela, B dentro da correção; (2) quando aparece: A errando e acertando,
+B só errando; (3) piloto: A 5 questões da 9N1.5 e 5 da 9A1.1, B 10 da 9N1.5; (4) quem escreve: A Claude no piloto, com revisão do
+professor com o Gemini, e depois o Gemini, B o professor.
+
+## 2. F10.4 Atividades abertas corrigidas pelo professor
 
 **Como fica:**
 - **Atividade aberta** = pergunta sem correção automática, escrita pelo professor no conteúdo (tipo novo `aberta`), com a
@@ -84,8 +58,3 @@ com reais, que tem mais questões); (c) quem escreve os passos depois do piloto 
 
 **Decidir:** (a) só texto (recomendo) ou também foto do caderno (pesa no arquivo e é imagem do aluno); (b) devolutiva por link
 ou só na aula; (c) dá XP ou moedas por enviar; (d) quem escreve as primeiras atividades.
-
-## Depois da validação
-
-Marcar as decisões aqui e na tabela de `materiais/funcionalidades/LEIA.md`, pôr os itens aprovados na fila do `HANDOFF.md`
-na ordem escolhida e registrar as decisões em `REFERENCIA.md`.

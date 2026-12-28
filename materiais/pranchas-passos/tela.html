@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-visual="ceu"><head><meta charset="utf-8"><title>Tela do app</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link id="tema" rel="stylesheet" href="claro.css"><link rel="stylesheet" href="passo.css"></head><body class="sem-barra"><script type="module">
+import { DADOS } from './dados.js';
+import { botaoPassos, abrirPassos } from './passo.js';
+// #questão-tema-lugar-aberto. A tela é a do app de verdade, copiada; só o botão e o quadro são novos.
+function montar() {
+  const [q = 'equacao', tema = 'claro', lugar = 'folha', aberto] = location.hash.slice(1).split('-');
+  document.getElementById('tema').href = `${tema}.css`;
+  const d = DADOS[q] || DADOS.equacao;
+  document.body.innerHTML = d.tela;
+  const f = document.querySelector('.feedback');
+  (f.querySelector('.fonte') || f.lastElementChild).insertAdjacentHTML('beforebegin', botaoPassos());
+  const botao = f.querySelector('[data-pp-abrir]');
+  const abrir = () => {
+    if (lugar === 'cartao') { botao.hidden = true; const caixa = document.createElement('div'); botao.after(caixa); abrirPassos(caixa, d.passos, { dentro: true, aoFechar: () => { botao.hidden = false; caixa.remove(); } }); }
+    else abrirPassos(document.body, d.passos, { aoFechar: () => botao.focus() });
+  };
+  botao.addEventListener('click', abrir);
+  const descer = () => scrollTo(0, document.body.scrollHeight);
+  descer(); document.getElementById('tema').onload = descer; setTimeout(descer, 250);
+  if (aberto) abrir();
+}
+document.addEventListener('click', (e) => { if (e.target.closest('a')) e.preventDefault(); });
+addEventListener('hashchange', montar); montar();
+</script></body></html>

@@ -35,7 +35,7 @@ Mensagem para os jogos (troque o número do bimestre e copie):
 
 ## 4. Decisões que esperam você
 
-- [ ] Plano das 3 ideias (`materiais/plano-ideias-futuras.md`): editor de questões, animações passo a passo e atividades abertas. Aprovar, recusar ou deixar para depois.
+- [ ] Prévia da resolução passo a passo: responder às 4 decisões (https://claude.ai/artifact/5reCoKWvP1sy7VdZTsyab2)
 - [ ] "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno?
 
 ## 5. Material que só você pode preparar

@@ -253,7 +253,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 **25/12:** selos de conquista V2.4 no `teste` (app 2.38.0), aguardando o professor olhar no celular.
 
 **25/12:** miniaturas V2.1 dos jogos e laboratórios no `teste` (app 2.37.0), aguardando o professor olhar no celular.
-**27/12:** beleza uniforme do app (`materiais/plano-uniforme.md`): U1 feita (ícones, app 2.62.0, no `teste`); U2 aprovada e U3 feita (59 símbolos na trilha e nas listas, app 2.63.0, no `teste`); U4 feita (app 2.64.0, no `teste`, 28/12); U5 feita (app 2.65.0, no `teste`, 28/12). Plano concluído. **28/12:** app 2.65.0 passado ao principal (`antes-do-main`: PODE).
+**27/12:** beleza uniforme do app (`materiais/plano-uniforme.md`): U1 feita (ícones, app 2.62.0, no `teste`); U2 aprovada e U3 feita (59 símbolos na trilha e nas listas, app 2.63.0, no `teste`); U4 feita (app 2.64.0, no `teste`, 28/12); U5 feita (app 2.65.0, no `teste`, 28/12). Plano concluído. **28/12:** app 2.65.0 passado ao principal (`antes-do-main`: PODE). Aprovadas a resolução passo a passo (F10.2, prévia feita) e as atividades abertas (F10.4); editor de questões excluído (`materiais/plano-ideias-futuras.md`).
 
 **Falta, na ordem:**
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).

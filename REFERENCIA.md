@@ -39,6 +39,7 @@ sw.js                     cache offline; lista ARQUIVOS precisa conter todo arqu
 
 ## Decisões tomadas (não estão explícitas na especificação)
 
+- **Editor de questões (F12.1) excluído pelo professor (28/12/2026):** não propor de novo. Questão do professor segue pelo `converter-professor.mjs`.
 - **Revisões (27/12/2026):** todas as revisões (questões, lições, jogos, laboratórios e textos) são do professor com o Gemini. O Claude confere regras e contas e põe o que falta revisar em `materiais/planejamento-2027.md`, "Fila de revisão com o Gemini". Conteúdo novo vai ao `teste` e só passa ao `main` depois da revisão.
 - **Segurança (26/12/2026, app 2.46.0 e painel 1.18.2):** tudo que vem de arquivo passa por `esc` (que troca também aspas) antes de ir para a tela; número que o app ou o painel mostra é conferido na importação e na restauração (`export/restaurar-2.js`). CSP em cada `index.html`: script só do próprio site; o script de tema do app é liberado por hash (mudou o script, `tests/seguranca-csp.test.mjs` pede o hash novo). Não usar `onclick` nem outro evento escrito no HTML. Campo novo na exportação entra no `e2e-painel-seguranca.mjs`. O professor pediu a recomendação do Penegui (Davi Mikael): não há publicação dele sobre este caso; seguiu-se o padrão OWASP. Aceitos como limite do app sem servidor: códigos conferidos no aparelho e exportação sem assinatura. jsPDF 2.5.2 tem falhas publicadas em funções que o painel não usa (imagem, HTML, formulário): atualizar quando passar a usá-las.
 
@@ -287,6 +288,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **28/12:** plano das ideias: F10.2 e F10.4 aprovadas, F12.1 (editor de questões) excluída; prévia da F10.2 em `materiais/pranchas-passos/`. Nada mudou no app.
 - **28/12:** lista do que o professor pode fazer agora (`materiais/o-que-fazer-agora.md`); fila do Gemini atualizada.
 - **28/12, app 2.65.0 e painel 1.20.4 (`main`):** passagem ao principal por ordem do professor, com o `antes-do-main` dizendo PODE; entraram os jogos J1 a J6 e a beleza uniforme U1 a U5.
 - **28/12, app 2.65.0 (`teste`), U5:** cartas e figurinhas que faltam em sombra do próprio desenho (`js/ui/colecao/sombra.js`), próxima carta no alto, Configurações em 6 grupos com chave liga e desliga (`js/ui/ajuste-peca.js`; o teste lê `aria-checked`, não mais `data-valor`) e 17 ícones pequenos refeitos (`js/ui/icones-ceu.js`). Prévia em `materiais/pranchas-trancados/`.
@@ -421,7 +423,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 
 ## Ideias futuras
 
-- **Itens que pedem o Opus (13/12/2026, pedido do professor: ficam fora da fila):** Etapa 6 inteira (tipos de questão novos: mexe em formato, conferidores e exportação), Etapa 8 (jogos rápidos, a partir do molde de jogo F8.0), Etapa 9 (jogos e laboratórios), Etapa 11 (tarefas e relatório por link: formato e segurança), Etapa 13 (decisões de arquitetura), F10.2 (animações de resolução), F10.4 (atividades abertas corrigidas pelo professor) e F12.1 (editor de questões no painel). O F12.5 (relatório cifrado) saiu dos planos em 25/12/2026. Detalhes de cada um nos arquivos de `materiais/funcionalidades/`. Não iniciar sem o professor pedir.
+- **Itens que pedem o Opus (13/12/2026, pedido do professor: ficam fora da fila):** Etapa 6 inteira (tipos de questão novos: mexe em formato, conferidores e exportação), Etapa 8 (jogos rápidos, a partir do molde de jogo F8.0), Etapa 9 (jogos e laboratórios), Etapa 11 (tarefas e relatório por link: formato e segurança), Etapa 13 (decisões de arquitetura), F10.2 (animações de resolução), F10.4 (atividades abertas corrigidas pelo professor). O F12.5 (relatório cifrado) saiu dos planos em 25/12/2026 e o F12.1 (editor de questões) em 28/12/2026; F10.2 e F10.4 aprovadas em 28/12/2026. Detalhes de cada um nos arquivos de `materiais/funcionalidades/`. Não iniciar sem o professor pedir.
 
 - **Chefão do bimestre (F5.6, pedido do professor, 13/12/2026):** adiado, fora da fila. 15 questões contra um "chefão" desenhado em SVG por constelação, vence com 12, sem correção até o fim (como o simulado), troféu no Perfil (liga ao F7.8). Detalhes em `materiais/funcionalidades/etapa-05-prova-tempo.md`. Precisa de plano do Opus (decidir se não repete o simulado e o visual do chefão). Não iniciar sem o professor pedir.
 
