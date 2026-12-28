@@ -293,6 +293,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **28/12, app 3.0.0 e painel 1.21.1 (`main`):** passagem ao principal por ordem do professor, com o `antes-do-main` dizendo PODE; 9 correções da revisão de código. Número 3.0.0 escolhido por ele. Anterior: `2a00e5b`.
 - **28/12, app 2.69.0 (`teste`):** linhas finas e escuras nos desenhos dos ícones, símbolos e miniaturas (`js/ui/traco-fino.js`).
 - **28/12:** prévia das linhas finas nos desenhos dos ícones (pedido do professor) em `materiais/pranchas-icones-finos/`, https://claude.ai/artifact/TmdjHPiuSJj97jJFbSSXgF. Nada mudou no app.
 - **28/12, app 2.68.0 (`teste`):** contorno fino em tudo o que se toca (`css/linhas.css`, `tests/e2e-linhas.mjs`).

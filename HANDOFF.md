@@ -10,7 +10,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (25/12/2026) |
 | :--- | :--- |
-| App do aluno | **`teste`: app 2.69.0 (28/12/2026, linhas finas nos botões e nos desenhos dos ícones) e painel 1.21.0 (atividades abertas). `main`: app 2.65.0 e painel 1.20.4**, passados ao principal por ordem do professor, com o `antes-do-main` dizendo PODE (26.778 de 26.778 linhas executadas) (antes: app 2.56.1). No principal só aparece o visual Constelação. Para voltar o `main`: anterior em `93d8f01`. |
+| App do aluno | **`main` e `teste` iguais: app 3.0.0 e painel 1.21.1 (28/12/2026)**, passados ao principal por ordem do professor, com o `antes-do-main` dizendo PODE (27.516 de 27.516 linhas executadas) (antes: app 2.65.0). No principal só aparece o visual Constelação. Para voltar o `main`: anterior em `2a00e5b`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
 | Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. **Toda revisão é do professor com o Gemini**: fila em `materiais/planejamento-2027.md`. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
@@ -48,6 +48,8 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 9 | Aviso de privacidade com o banco de dados | ✅ app 2.54.0 (`teste`) |
 | 10 | Reformular o laboratório interativo | ✅ **L0 a L6 feitas (app 2.56.0)**: os 12 laboratórios na tela nova (`materiais/plano-laboratorios-e-jogos.md`). Falta o professor conferir os textos e testar no celular |
 | 11 | Desenvolver os jogos rápidos | **J1 a J6 feitas (app 2.61.0, `teste`)**: partida nova nos 6 jogos e conteúdo dos 4 bimestres. Falta o professor testar no celular e revisar a J1, a J4, a J5 e a J6 com o Gemini (`materiais/lotes/jogos-1bim.md` a `jogos-4bim.md`) |
+
+**Feito (app 3.0.0 e painel 1.21.1, 28/12/2026, no `main`): passagem ao principal** com linhas finas, passo a passo e atividades abertas (os dois últimos só aparecem quando o professor aprovar os textos). Antes dela, `code-review` com 9 pontos corrigidos (reescrita com campo vazio, envio recusado, restauração, correção mudada em outro computador, recebimento com internet que cai, resposta nova no meio da correção, aluno apagado só da nuvem, −2² no conferidor, módulo no conversor) e revisão de segurança sem achados.
 
 **Feito (app 2.69.0, 28/12/2026, no `teste`): linhas finas e escuras nos desenhos dos ícones (escolha do professor; jogos e laboratórios também).** `js/ui/traco-fino.js` afina na saída de cada desenho com os tokens `--traco-peca` (0,6) e `--traco-sinal` (0,8). Alto contraste: grossura original. Testes: `ui-traco-fino.test.mjs` e `e2e-linhas.mjs`.
 
@@ -174,8 +176,8 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 Resumo do que dá para fazer agora, marcável: `materiais/o-que-fazer-agora.md` (28/12/2026).
-000000000x. **Linhas finas nos ícones (app 2.69.0, no `teste`):** olhar no celular, nos temas claro e escuro.
-000000000w. **Contorno fino (app 2.68.0, no `teste`):** olhar no celular, nos temas claro e escuro.
+000000000x. **Linhas finas nos ícones (app 3.0.0):** olhar no celular, nos temas claro e escuro.
+000000000w. **Contorno fino (app 3.0.0):** olhar no celular, nos temas claro e escuro.
 000000000u. **Revisar com o Gemini as 8 atividades abertas do 1º bimestre (F10.4):** `materiais/lotes/abertas-piloto.md` (a mensagem pronta está no começo da ficha).
 000000000v. **Ler o termo da LGPD de novo:** ganhou "as respostas escritas nas atividades abertas" (`painel-professor-9ano/documentos/termo-lgpd.pdf`).
 000000000t. **Revisar com o Gemini o piloto do passo a passo (F10.2), 10 questões:** `materiais/lotes/passos-piloto.md` (a mensagem pronta está no começo da ficha).
