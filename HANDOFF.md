@@ -49,7 +49,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 10 | Reformular o laboratório interativo | ✅ **L0 a L6 feitas (app 2.56.0)**: os 12 laboratórios na tela nova (`materiais/plano-laboratorios-e-jogos.md`). Falta o professor conferir os textos e testar no celular |
 | 11 | Desenvolver os jogos rápidos | **J1 a J6 feitas (app 2.61.0, `teste`)**: partida nova nos 6 jogos e conteúdo dos 4 bimestres. Falta o professor testar no celular e revisar a J1, a J4, a J5 e a J6 com o Gemini (`materiais/lotes/jogos-1bim.md` a `jogos-4bim.md`) |
 
-**Feito (app 2.63.0, 27/12/2026, no `teste`): beleza uniforme, U3.** Os 59 símbolos aprovados (`js/ui/simbolos-habilidade.js`, `css/simbolos.css`, cores `--area-*`) na trilha da Início, em Lições, Colinhas e Treino relâmpago. Na trilha, a situação é um selo no canto: estrela (medalha de ouro), certo (dominada), meia volta (em prática), cadeado (fechada). Habilidade nova precisa de símbolo (o teste acusa). **Próxima: U4** (Extras, Glossário, Tabelas, Simulado e "Seus caminhos"; prévia antes).
+**Feito (app 2.63.0, 27/12/2026, no `teste`): beleza uniforme, U3.** Os 59 símbolos aprovados (`js/ui/simbolos-habilidade.js`, `css/simbolos.css`, cores `--area-*`) na trilha da Início, em Lições, Colinhas e Treino relâmpago. Na trilha, a situação é um selo no canto: estrela (medalha de ouro), certo (dominada), meia volta (em prática), cadeado (fechada). Habilidade nova precisa de símbolo (o teste acusa). **U4: prévia feita** (https://claude.ai/artifact/Vus5giGj7BWMTKDUmDtsXn; Extras, Glossário, Tabelas, Simulado e Habilidade), aguarda aprovação.
 
 **Feito (app 2.62.0, 27/12/2026, no `teste`): beleza uniforme, U1.** Ícones ilustrados numa família só (`js/ui/icones-ilustrados.js`: 17 desenhos; `stories-icones.js`: mais 7 que só os stories usam) na barra, em Praticar, Estudar, Perfil (Loja) e nos stories. Em Praticar e Estudar, azulejo de céu estrelado. Decisões do professor: 1B, 2A, 3A, 4A (`materiais/plano-uniforme.md`).
 
@@ -161,6 +161,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aprovado com tudo A.** **N1 (regras de acesso) feita em 26/12/2026** em `firebase/`, testada no emulador; nada ligado. **N2 feita (app 2.47.0, no `teste`)**: tela do código e envio automático, desligados até os projetos existirem (`js/nuvem/config.js`). **N3 (aba Turma), N4 (trocar de celular e usar dois) e N5 (apagar dados e cópia) feitas**, no `teste`. Próxima: fevereiro, com os projetos criados. Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+000000000r. **Cinco telas novas (U4):** abrir https://claude.ai/artifact/Vus5giGj7BWMTKDUmDtsXn e responder "aprovado" ou dizer o que mudar em cada tela.
 000000000q. **Símbolos das habilidades (app 2.63.0, no `teste`):** olhar no celular a trilha, Lições, Colinhas e Treino relâmpago.
 000000000p. **Ícones novos (app 2.62.0, no `teste`):** olhar no celular a barra, Praticar, Estudar e os stories, e dizer se algum desenho não agradou.
 000000000o. **Textos dos 12 laboratórios:** revisar `materiais/lotes/textos-laboratorios.md` com o Gemini (a mensagem para colar está no começo da ficha).

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Cinco telas de estudo, novas</title>
+<meta name="claude:search" content="Prévia de cinco telas de um app de Matemática: Extras, Glossário, Tabelas, Simulado e Habilidade. Um celular que responde ao toque compara cada tela de hoje com a nova, no tema claro e no escuro.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Baloo 2";src:url(baloo-2.woff2);font-weight:400 800}
+@font-face{font-family:Lexend;src:url(lexend.woff2);font-weight:300 800}
+:root{color-scheme:dark;--ic-contorno:#0a0e33;--ic-amarelo:#ffd23f;--ic-ciano:#5ef0ff;--ic-roxo:#8b5cff;--ic-laranja:#ff7a2f;--ic-verde:#2fbf71;--ic-coral:#ff7a6b;--ic-branco:#fff;--ic-cinza:#c9d2e8;--ic-moeda-2:#d98e00;--mini-noite-1:#1b1f6b;--mini-noite-2:#3a1d86;--fonte-titulo:"Baloo 2";--peso-titulo:800;--sv:#c9d2ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#0b1240,#1b1160 60%,#341470);color:#fff;font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1.12;margin:0;text-wrap:balance}p{margin:0}svg{display:block}.simb text{font-family:"Baloo 2";font-weight:800}
+.pg{max-width:1120px;margin:auto;padding:clamp(24px,4vw,56px) max(4vw,14px);display:grid;grid-template-columns:minmax(0,1fr) 410px;gap:clamp(24px,5vw,64px);align-items:start}
+.lado{display:grid;gap:20px}h1{font-size:clamp(30px,4.6vw,46px)}.sv{color:var(--sv);max-width:58ch}
+.esc{display:flex;flex-wrap:wrap;gap:8px}.esc button{font:800 17px "Baloo 2";color:#fff;background:#ffffff14;border:2px solid #a0b9ff66;border-radius:14px;padding:8px 16px;min-height:44px;cursor:pointer}.esc [aria-pressed=true]{background:#ffd23f;color:#2a1a00;border-color:#0a0e33;box-shadow:0 4px 0 #0a0e33}
+:focus-visible{outline:3px solid #5ef0ff;outline-offset:2px}
+.mud h2{font-size:26px;margin-bottom:8px}.mud ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:58ch}
+.fone{--f:#fff;--t:#1a1f36;--s:#5a6390;--p:#0a6f8f;--l:#dfe5f5;--v:#eef4ff;border:10px solid #05071f;border-radius:44px;overflow:hidden;background:linear-gradient(170deg,#0b1240,#1b1160 45%,#341470);max-width:410px;width:100%;margin:auto;box-shadow:0 24px 60px #0007}
+.fone.escuro{--f:#141a45;--t:#f2f4ff;--s:#b0b8e6;--p:#7fe3f5;--l:#2c3570;--v:#1d2560}
+.fone header{display:flex;gap:10px;align-items:center;padding:14px 16px;background:#0a0f38;font:800 18px "Baloo 2"}
+#tela{height:700px;overflow-y:auto;padding:14px 12px 24px;display:grid;gap:12px;align-content:start}#tela.foto{padding:0}#tela img{width:100%;height:auto;display:block}
+.c{background:var(--f);color:var(--t);border-radius:18px;padding:14px;display:grid;gap:10px}.c h3{font-size:19px}.pq{font-size:14.5px;line-height:1.45}.su{color:var(--s)}
+.lin{display:flex;gap:12px;align-items:center}.lin>:nth-child(2){flex:1}
+.az{flex:none;width:60px;height:60px;border-radius:14px;border:2.4px solid #0a0e33;display:grid;place-items:center;background:radial-gradient(1.3px 1.3px at 18% 22%,#fff,transparent),radial-gradient(1.3px 1.3px at 84% 30%,#ffd23f,transparent),radial-gradient(1.3px 1.3px at 74% 86%,#fff,transparent),linear-gradient(150deg,var(--mini-noite-1),var(--mini-noite-2))}.az svg{width:44px;height:44px}
+.b{font:800 16px "Baloo 2";border:2.5px solid #0a0e33;border-radius:14px;padding:8px 16px;min-height:44px;background:linear-gradient(#ffe066,#ffc21a);color:#2a1a00;box-shadow:0 4px 0 #0a0e33;cursor:pointer}
+.b--b{background:var(--f);color:var(--p)}.b--g{width:100%;font-size:18px}
+.fe{display:inline-flex;gap:6px;align-items:center;font-weight:600;font-size:14px;color:var(--t)}.fe svg{width:24px}
+.sg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:#0a0f38;border:2px solid #0a0e33;border-radius:16px;padding:4px}.sg button{font:700 14px/1.1 Lexend;color:#c9d2ff;background:none;border:0;border-radius:12px;min-height:44px;padding:4px 2px;cursor:pointer}.sg [aria-pressed=true]{background:#ffd23f;color:#2a1a00}
+.c .sg{background:var(--v);border-color:var(--l)}.c .sg button{color:var(--p)}.c .sg [aria-pressed=true]{color:#2a1a00}
+.du{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pn{background:var(--v);border-radius:14px;padding:10px;display:grid;gap:6px;justify-items:center;align-content:start;text-align:center;font-size:14px;line-height:1.35}.pn svg{width:64px;background:#fff;border-radius:12px;padding:4px}.pn b{font:800 16px/1.15 "Baloo 2"}
+.tr3{grid-template-columns:repeat(3,minmax(0,1fr))}.tr3 .pn{padding:10px 6px}.tr3 svg{width:54px}
+.ps{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ps li{display:flex;gap:12px;align-items:center;font-weight:600}.ps i{flex:none;font:800 15px "Baloo 2";width:30px;height:30px;border-radius:50%;background:#5ef0ff;border:2px solid #0a0e33;color:#0a0e33;display:grid;place-items:center}.ps li:last-child i{background:#2fbf71}.ps li:last-child{font-size:17px}
+.cp{font:16px Lexend;width:100%;border:2px solid var(--l);border-radius:14px;padding:12px;background:var(--f);color:var(--t);min-height:48px}.cp::placeholder{color:var(--s)}
+.chip{font-size:12px;font-weight:700;border-radius:99px;padding:2px 10px;background:var(--v);color:var(--p);justify-self:start}
+.tm{grid-template-columns:52px minmax(0,1fr);align-items:start}.tm .simb{width:52px}.tm>div{display:grid;gap:6px}.ex{background:var(--v);border-left:4px solid #5ef0ff;border-radius:0 12px 12px 0;padding:8px 12px}
+.esco{display:grid;justify-items:center;gap:6px;padding:12px 8px;border-radius:18px;background:var(--f);color:var(--t);border:3px solid transparent;font:800 16px/1.15 "Baloo 2";cursor:pointer;align-content:start}.esco[aria-pressed=true]{border-color:#ffd23f;box-shadow:0 0 0 3px #0a0e33}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:16px}th{background:#1b1f6b;color:#fff;font:800 16px "Baloo 2";text-align:left;padding:8px 12px}th:first-child{border-radius:12px 0 0 0}th:last-child{border-radius:0 12px 0 0}td{padding:9px 12px}tr:nth-child(even) td{background:var(--v)}mark{background:none;color:var(--p);font-weight:800}
+.cena{margin:-14px -14px 0;height:128px;border-radius:18px 18px 0 0;border:0;width:auto;position:relative;overflow:hidden}.cena::after{content:"";position:absolute;inset:auto -10% -44px;height:80px;border-radius:50%;background:#0a0e3366}.cena svg{width:98px;height:98px;position:relative;z-index:1}
+.pr{display:flex;flex-wrap:wrap;gap:8px}.pr span{background:var(--v);border-radius:99px;padding:4px 12px;font-size:14px;font-weight:600}
+.hb{grid-template-columns:112px minmax(0,1fr);align-items:center;gap:14px}.an{position:relative;width:112px;height:112px;display:grid;place-items:center}.an>svg:first-child{position:absolute;inset:0}.an .simb{width:66px}
+.ca{display:grid;justify-items:center;gap:6px;border:2.5px solid var(--l);border-radius:18px;padding:12px 6px;background:var(--f);color:var(--t);font:800 18px/1.1 "Baloo 2";text-align:center;cursor:pointer}.ca small{font:400 13px Lexend;color:var(--s)}.ca--t{background:linear-gradient(#ffe066,#ffc21a);border-color:#0a0e33;color:#2a1a00;box-shadow:0 4px 0 #0a0e33}.ca--t small{color:#2a1a00}
+.ba{height:12px;border-radius:9px;background:var(--l);overflow:hidden}.ba i{display:block;height:100%;background:#2fbf71}
+.li{border:1px solid var(--l);border-radius:12px;padding:10px 12px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600;font-size:15px;line-height:1.3}.li::after{content:"";flex:none;width:9px;height:9px;border:solid var(--p);border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}
+@media(max-width:900px){.pg{grid-template-columns:minmax(0,1fr)}.fone{border-width:7px}}
+</style></head><body><main class="pg">
+<div class="lado"><h1>Cinco telas de estudo, como ficariam</h1><p class="sv">Escolha a tela e compare com a de hoje. Os botões de dentro do celular funcionam.</p>
+<div class="esc" id="qual" role="group" aria-label="Tela"></div>
+<div class="esc" id="modo" role="group" aria-label="Versão"></div>
+<div class="mud" id="mud" aria-live="polite"></div></div>
+<div class="fone" id="fone"><header><svg viewBox="0 0 24 24" width="22" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span id="tit"></span></header><div id="tela" tabindex="0" aria-label="Tela do celular"></div></div>
+</main>
+<script src="simbolos.js"></script>
+<script type="module">
+import { D, PARES, iconeIlustrado, quadro } from './desenhos.js';
+const $=i=>document.getElementById(i), az=(s,k='')=>`<span class="az ${k}">${s}</span>`, d=n=>quadro(D[n]);
+const TELAS={
+ extras:['Extras',['As quatro abas ficam juntas numa barra só, como em Jogos.','Cada atividade de casa ganha o seu desenho, e a feita mostra o certo com a data.','Comparar vira dois quadros lado a lado, com o gráfico ou a figura de cada um.','Passo a passo tem as etapas numeradas, com o resultado em verde.']],
+ glossario:['Glossário',['Cada termo ganha o símbolo da habilidade dele, o mesmo da trilha e das listas.','O exemplo fica separado, num quadro.','O bimestre vira uma etiqueta pequena.']],
+ tabelas:['Tabelas',['As duas tabelas são escolhidas por cartões com desenho.','O cabeçalho fica escuro e as linhas se alternam, para o olho não se perder.','A parte que muda continua colorida.']],
+ simulado:['Simulado',['O mini-simulado da semana ganha uma cena, como nos cartões dos Jogos.','O que ele vale aparece em etiquetas: questões, XP e moedas.','O código do professor vem com o desenho do bilhete e um campo maior.']],
+ habilidade:['Habilidade',['O símbolo da habilidade entra no lugar da estrela, com o anel do domínio em volta.','Os quatro caminhos ficam em 2 por 2, com os desenhos novos. Treinar continua em destaque.','A meta de treino vira uma barra de escolha.','As lições ficam em linhas inteiras para tocar, como na tela Lições.']]
+};
+let tela='extras',modo='novo',aba='casa',tab='p10',meta='5';const fiz={a2:'10/03'};
+const CASA=[['a1','barbante','Triângulo 3-4-5 com barbante','Meça 30 cm, 40 cm e 50 cm num barbante e forme um ângulo reto no canto de uma mesa.'],['a2','etiqueta','Desconto real no mercado','Anote o preço de 2 produtos com desconto e calcule quantos % realmente baixou.'],['a3','caixote','Volume de uma caixa','Meça largura, altura e profundidade de uma caixa em casa e calcule o volume em cm³.'],['a4','familia','Pesquisa rápida na família','Pergunte um dado numérico a 5 pessoas e calcule a média e a mediana.']];
+const sg=(l,at,k)=>`<div class="sg" role="group">${l.map(([i,r])=>`<button type="button" data-${k}="${i}" aria-pressed="${i===at}">${r}</button>`).join('')}</div>`;
+const certo='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.8" fill="#2fbf71" stroke="#0a0e33" stroke-width="2.2"/><path d="M7 12.500l3.5 3.500L17 9" fill="none" stroke="#0a0e33" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const pn=(s,b,x)=>`<div class="pn">${s}<b>${b}</b>${x}</div>`;
+const NOVO={
+ extras(){const corpo={casa:()=>CASA.map(([i,s,h,x])=>`<section class="c"><div class="lin">${az(d(s))}<h3>${h}</h3></div><p class="pq">${x}</p><div>${fiz[i]?`<span class="fe">${certo}Feita em ${fiz[i]}</span>`:`<button type="button" class="b" data-fiz="${i}">Fiz!</button>`}</div></section>`).join(''),
+  comparar:()=>`<section class="c"><h3>Função afim × quadrática</h3><div class="du">${pn(PARES.afim,'Afim','f(x) = ax + b<br>reta, grau 1')}${pn(PARES.quad,'Quadrática','f(x) = ax² + bx + c<br>parábola, grau 2')}</div></section><section class="c"><h3>Juros simples × compostos</h3><div class="du">${pn(PARES.simples,'Simples','Sempre sobre o capital inicial')}${pn(PARES.composto,'Compostos','Juros sobre juros a cada período')}</div></section><section class="c"><h3>Média × mediana × moda</h3><div class="du tr3">${pn(PARES.media,'Média','soma dividida pelo total')}${pn(PARES.mediana,'Mediana','valor central')}${pn(PARES.moda,'Moda','o mais frequente')}</div></section><section class="c"><h3>Perímetro × área × volume</h3><div class="du tr3">${pn(PARES.perimetro,'Perímetro','contorno (cm)')}${pn(PARES.area,'Área','superfície (cm²)')}${pn(PARES.volume,'Volume','espaço (cm³)')}</div></section>`,
+  contas:()=>[['Soma de frações','9N1.7',['1/3 + 1/4','MMC(3, 4) = 12','4/12 + 3/12 = 7/12']],['15% de 240','9N2.3',['10% de 240 = 24','5% de 240 = 12 (metade de 10%)','15% = 24 + 12 = 36']],['Regra de três simples','9A2.1',['4 / 7 = 36 / x','4x = 7 × 36 = 252','x = 252 / 4 = R$ 63']]].map(([h,s,l])=>`<section class="c"><div class="lin"><span style="width:52px;flex:none">${simbolo(s)}</span><h3>${h}</h3></div><ol class="ps">${l.map((x,i)=>`<li><i>${i+1}</i>${x}</li>`).join('')}</ol></section>`).join(''),
+  diario:()=>`<section class="c"><div class="lin">${az(d('diario'))}<h3>O que aprendi hoje</h3></div><textarea class="cp" rows="3" aria-label="O que aprendi hoje" placeholder="Escreva uma anotação curta..."></textarea><button type="button" class="b">Salvar anotação</button></section><section class="c"><span class="chip">10/03/2027</span><p class="pq">Porcentagem de aumento: multiplicar por 1,10.</p></section>`}[aba]();
+  return sg([['casa','Em casa'],['comparar','Comparar'],['contas','Passo a passo'],['diario','Diário']],aba,'aba')+corpo},
+ glossario:()=>`<section class="c"><p class="pq su">Os termos do ano, com explicação curta e um exemplo.</p><input class="cp" type="search" aria-label="Buscar um termo" placeholder="Buscar um termo"></section>`+[['9N2.3','acréscimo','1º bimestre','O valor que se soma a uma quantidade. Em porcentagem, aumentar 10% é multiplicar por 1,10.','Um produto de R$ 80 com acréscimo de 10% passa a custar R$ 88.'],['9M2.3','área','4º bimestre','A medida da superfície de uma figura, em unidades quadradas.','Um retângulo 5 × 3 tem área 15 cm².'],['9G2.4','cateto','3º bimestre','Cada um dos dois lados que formam o ângulo reto de um triângulo retângulo.','No triângulo 3, 4 e 5, os catetos são 3 e 4.'],['9N1.10','dízima periódica','1º bimestre','Decimal em que os algarismos se repetem sem fim.','1/3 = 0,333...']].map(([s,h,b,x,e])=>`<section class="c tm">${simbolo(s)}<div><h3>${h}</h3><span class="chip">${b}</span><p class="pq">${x}</p><p class="pq ex"><b>Exemplo:</b> ${e}</p></div></section>`).join(''),
+ tabelas(){const p10=tab==='p10',sob=n=>String(n).replace('-','⁻').replace(/\d/g,c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[c]);
+  const l=p10?[-3,-2,-1,0,1,2,3,4,5,6].map(e=>[`10<mark>${sob(e)}</mark>`,e<0?`0,<mark>${'0'.repeat(-e-1)}</mark>1`:`1<mark>${'0'.repeat(e)}</mark>`,`<mark>${e<0?-e-1:e}</mark>${e<0?' após a vírgula':''}`]):[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15].map(n=>[`<mark>${n}</mark>`,`${n}² = ${n*n}`,`√${n*n} = <mark>${n}</mark>`]);
+  return `<div class="du">${[['p10','dez','Potências de 10'],['q','raiz','Quadrados e raízes']].map(([i,s,r])=>`<button type="button" class="esco" data-tab="${i}" aria-pressed="${i===tab}">${az(d(s))}${r}</button>`).join('')}</div><section class="c"><p class="pq">${p10?'O expoente diz quantos zeros o número tem. Com expoente negativo, são os zeros depois da vírgula, até o 1.':'A raiz quadrada desfaz o quadrado: se 7² = 49, então √49 = 7.'}</p><table><thead><tr>${(p10?['Potência','Número','Zeros']:['Número','Quadrado','Raiz']).map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${l.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table></section>`},
+ simulado:()=>`<section class="c">${az(iconeIlustrado('alvo'),'cena')}<h3>Mini-simulado da semana</h3><p class="pq">Das habilidades abertas, como numa prova: o resultado aparece no fim.</p><div class="pr"><span>10 questões</span><span>+20 XP</span><span>+10 moedas</span></div><button type="button" class="b b--g">Fazer o mini-simulado</button></section><section class="c"><div class="lin">${az(d('bilhete'))}<h3>Simulado ou desafio com código</h3></div><p class="pq su">O professor passou um código? Digite aqui para começar.</p><input class="cp" aria-label="Código" placeholder="S-7QK2-M9PA" style="font-weight:700;font-size:19px;letter-spacing:.06em;text-align:center"><button type="button" class="b b--b b--g">Começar</button></section>`,
+ habilidade:()=>`<section class="c"><div class="c hb" style="padding:0"><div class="an"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--l)" stroke-width="9"/><circle cx="60" cy="60" r="52" fill="none" stroke="#1fb8e8" stroke-width="9" stroke-linecap="round" stroke-dasharray="${.7*326.700} 326.7" transform="rotate(-90 60 60)"/></svg>${simbolo('9N1.5')}</div><div style="display:grid;gap:6px"><h3>Calcular as quatro operações com números reais</h3><span class="chip">9N1.5 · 1º bimestre</span></div></div><p><b>70% de domínio</b> · Em prática</p><p class="pq su">Banco de questões: 27 de 90 acertadas de primeira</p><div class="ba"><i style="width:30%"></i></div></section>
+ <section class="c"><h3>Seus caminhos</h3><div class="du">${[['licoes','Aprender','Lição'],['colinhas','Lembrar','Ficha-resumo'],['alvo','Treinar','90 questões'],['raio','Relâmpago','60 segundos']].map(([s,r,x])=>`<button type="button" class="ca ${s==='alvo'?'ca--t':''}">${az(iconeIlustrado(s))}${r}<small>${x}</small></button>`).join('')}</div></section>
+ <section class="c"><h3>Meta extra de treino por dia</h3>${sg([['0','Sem meta'],['5','5'],['10','10'],['15','15']],meta,'meta')}</section>
+ <section class="c"><h3>Todas as lições</h3>${['Somar e subtrair com sinais e vírgulas','Adição e subtração com números naturais','Multiplicação e divisão com números naturais'].map(x=>`<div class="li">${x}</div>`).join('')}</section>`
+};
+function pintar(topo=true){
+ $('qual').innerHTML=Object.entries(TELAS).map(([k,[n]])=>`<button type="button" data-q="${k}" aria-pressed="${k===tela}">${n}</button>`).join('');
+ $('modo').innerHTML=[['hoje','Hoje'],['novo','Nova, tema claro'],['escuro','Nova, tema escuro']].map(([k,n])=>`<button type="button" data-m="${k}" aria-pressed="${k===modo}">${n}</button>`).join('');
+ $('mud').innerHTML=`<h2>${TELAS[tela][0]}: o que muda</h2><ul>${TELAS[tela][1].map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ $('tit').textContent=TELAS[tela][0]==='Extras'?'Materiais extras':TELAS[tela][0];$('fone').classList.toggle('escuro',modo==='escuro');
+ const h=modo==='hoje';$('tela').classList.toggle('foto',h);$('fone').querySelector('header').hidden=h;$('fone').querySelector('header').style.display=h?'none':'';
+ $('tela').innerHTML=h?`<img src="hoje-${tela}.webp" width="390" height="844" alt="Tela ${TELAS[tela][0]} de hoje">`:NOVO[tela]();if(topo)$('tela').scrollTop=0;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset;let k;
+ if(v.q)tela=v.q,k='q';else if(v.m)modo=v.m,k='m';else if(v.aba)aba=v.aba,k='aba';else if(v.tab)tab=v.tab,k='tab';else if(v.meta)meta=v.meta,k='meta';else if(v.fiz)fiz[v.fiz]='hoje';else return;
+ pintar(k!=='meta'&&!v.fiz);if(k)document.querySelector(`[data-${k}="${v[k]}"]`)?.focus({preventScroll:true})});
+pintar();
+</script></body></html>
