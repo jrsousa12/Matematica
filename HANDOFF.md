@@ -172,6 +172,7 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 
 **LISTA DO PROFESSOR (o que depende só dele):**
 Resumo do que dá para fazer agora, marcável: `materiais/o-que-fazer-agora.md` (28/12/2026).
+000000000x. **Decidir a prévia das linhas finas nos ícones:** https://claude.ai/artifact/TmdjHPiuSJj97jJFbSSXgF (2 decisões; "tudo A" serve). Regra das larguras em `materiais/pranchas-icones-finos/afinar.js`; nada mudou no app.
 000000000w. **Contorno fino (app 2.68.0, no `teste`):** olhar no celular, nos temas claro e escuro.
 000000000u. **Revisar com o Gemini as 8 atividades abertas do 1º bimestre (F10.4):** `materiais/lotes/abertas-piloto.md` (a mensagem pronta está no começo da ficha).
 000000000v. **Ler o termo da LGPD de novo:** ganhou "as respostas escritas nas atividades abertas" (`painel-professor-9ano/documentos/termo-lgpd.pdf`).
