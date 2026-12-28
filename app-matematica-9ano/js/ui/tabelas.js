@@ -3,6 +3,9 @@
 
 import { TABELAS, listaTabelas } from '../motor/tabelas.js';
 import { esc } from './comum.js';
+import { desenhoEstudo, azulejo } from './desenhos-estudo.js';
+
+const DESENHO = { potencias10: 'dez', quadrados: 'raiz' };
 
 const celula = (partes) => `<td>${partes.map((x) => (x.d ? `<mark class="tabela-destaque">${esc(x.t)}</mark>` : esc(x.t))).join('')}</td>`;
 
@@ -14,9 +17,8 @@ function tabelaHtml(t) {
 
 export async function render(container, params) {
   const id = TABELAS[params[0]] ? params[0] : 'potencias10';
-  container.innerHTML = `<div class="pilha"><section class="card pilha-sm"><h1 class="sr">Tabelas</h1>
-    <p class="pequeno suave">Toque numa tabela. A parte colorida é a que muda de uma linha para a outra.</p>
-    <div class="linha" role="group" aria-label="Escolha a tabela">${listaTabelas().map((t) => `<a class="botao botao--${t.id === id ? '' : 'fantasma '}botao--compacto"
-      href="#/tabelas/${t.id}" ${t.id === id ? 'aria-current="page"' : ''}>${esc(t.nome)}</a>`).join('')}</div></section>
+  container.innerHTML = `<div class="pilha"><h1 class="sr">Tabelas</h1>
+    <div class="escolha-tabelas" role="group" aria-label="Escolha a tabela">${listaTabelas().map((t) => `<a class="card escolha-tabela" href="#/tabelas/${t.id}"
+      ${t.id === id ? 'aria-current="page"' : ''}>${azulejo(desenhoEstudo(DESENHO[t.id]))}<span>${esc(t.nome)}</span></a>`).join('')}</div>
     <section class="card pilha-sm">${tabelaHtml(TABELAS[id])}</section></div>`;
 }

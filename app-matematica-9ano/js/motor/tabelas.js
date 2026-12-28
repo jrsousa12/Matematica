@@ -16,7 +16,7 @@ export const TABELAS = {
     dica: 'O expoente diz quantos zeros o número tem. Com expoente negativo, são os zeros depois da vírgula, até o 1.',
     colunas: ['Potência', 'Número', 'Zeros'],
     linhas: () => Array.from({ length: 10 }, (_, i) => i - 3).map((e) => [
-      [p('10'), p(sobrescrito(e), true)], numero10(e), [p(String(e < 0 ? -e - 1 : e), true), p(e < 0 ? ' depois da vírgula' : '')]])
+      [p('10'), p(sobrescrito(e), true)], numero10(e), [p(String(e < 0 ? -e - 1 : e), true), p(e < 0 ? ' após a vírgula' : '')]])
   },
   quadrados: {
     nome: 'Quadrados perfeitos e raízes',

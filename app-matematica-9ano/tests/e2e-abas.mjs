@@ -153,7 +153,7 @@ ok((await bp.textContent('#conta-estudar')).includes('resultado'), 'busca: diz q
 await buscar('juros compostos');
 ok((await bp.getAttribute('#achados-estudar a', 'href')) === '#/extras/comparar', 'busca: acha o extra, com link para a seção');
 await bp.click('#achados-estudar a'); await bp.waitForTimeout(400);
-ok(await bp.locator('[data-aba="comparar"]:not(.botao--fantasma)').count() === 1, 'extras: abre direto na seção Comparar');
+ok(await bp.locator('[data-aba="comparar"][aria-selected="true"]').count() === 1, 'extras: abre direto na seção Comparar');
 await B.abrir('#/estudar'); await bp.waitForSelector('#busca-estudar');
 await buscar('xyzxyz');
 ok(await bp.locator('#achados-estudar a').count() === 0 && (await bp.textContent('#conta-estudar')).includes('Nada encontrado'), 'busca: sem resultado, avisa');

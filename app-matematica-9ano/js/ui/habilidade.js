@@ -8,17 +8,19 @@ import { iniciarRelampago } from '../motor/sessao-relampago.js';
 import { resumoMetaTreino } from '../motor/resumo-meta.js';
 import { htmlMeta, ligarMeta } from './meta-treino.js';
 import { esc, toast, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.js';
-import { ponta } from './ceu-mapa.js';
 import { ICONES } from './icones.js';
+import { iconeIlustrado } from './icones-ilustrados.js';
+import { azulejo } from './desenhos-estudo.js';
+import { simboloHabilidade } from './simbolos-habilidade.js';
 
 const VOLTA = 2 * Math.PI * 52;
 
 function anel(h) {
   const pct = h.percentual ?? 0;
-  return `<svg class="anel-dominio estrela--${estadoEstrela(h)}" viewBox="0 0 120 120" aria-hidden="true">
+  return `<div class="anel-caixa"><svg class="anel-dominio estrela--${estadoEstrela(h)}" viewBox="0 0 120 120" aria-hidden="true">
     <circle class="anel-dominio__fundo" cx="60" cy="60" r="52"/>
     <circle class="anel-dominio__cheio" cx="60" cy="60" r="52" stroke-dasharray="${((pct / 100) * VOLTA).toFixed(1)} ${VOLTA.toFixed(1)}" transform="rotate(-90 60 60)"/>
-    <polygon class="estrela__corpo" points="${ponta(60, 60, 30)}"/></svg>`;
+    </svg>${simboloHabilidade(h.codigo)}</div>`;
 }
 
 // Barra do banco (F3.6): cobertura de questões acertadas de primeira, diferente do anel de domínio.
@@ -33,7 +35,7 @@ function barraBanco(b) {
 
 function caminho(rotulo, detalhe, icone, attrs, classe = 'botao--secundario') {
   return `<${attrs.startsWith('href') ? 'a' : 'button'} class="botao ${classe} caminho" ${attrs}>
-    <span class="caminho__icone" aria-hidden="true">${icone || ''}</span><span>${rotulo}</span><small>${detalhe}</small>
+    ${azulejo(iconeIlustrado(icone))}<span>${rotulo}</span><small>${detalhe}</small>
   </${attrs.startsWith('href') ? 'a' : 'button'}>`;
 }
 
@@ -49,8 +51,8 @@ export async function render(container, params, { navegar }) {
       <section class="card pilha-sm hab-cab">
         <div class="hab-cab__topo">${anel(h)}
           <div class="pilha-sm">
-            <span class="rotulo">${esc(h.codigo)} · ${NOME_BIMESTRE[h.bimestre]} ${htmlMedalha(h.medalha)}</span>
             <h1>${esc(h.titulo)}</h1>
+            <span class="etiqueta">${esc(h.codigo)} · ${NOME_BIMESTRE[h.bimestre]} ${htmlMedalha(h.medalha)}</span>
           </div>
         </div>
         <p class="hab-cab__dominio"><strong>${dominio}</strong> · ${NOME_SITUACAO[h.situacao]}</p>
@@ -61,16 +63,16 @@ export async function render(container, params, { navegar }) {
       <section class="card pilha-sm">
         <h2>Seus caminhos</h2>
         <div class="caminhos">
-          ${primeira ? caminho('Aprender', 'Lição', ICONES.livro, `href="#/licao/${esc(primeira.id)}"`)
-    : caminho('Aprender', 'Lição em breve', ICONES.livro, 'disabled')}
-          ${primeira ? caminho('Lembrar', 'Ficha-resumo', ICONES.lapis, `href="#/ficha/${esc(h.codigo)}"`)
-    : caminho('Lembrar', 'Ficha em breve', ICONES.lapis, 'disabled')}
-          ${caminho('Treinar', podeTreinar ? `${h.questoes} questões` : 'Ainda fechado', ICONES.alvo, `id="treinar" ${podeTreinar ? '' : 'disabled'}`, '')}
-          ${caminho('Relâmpago', podeTreinar ? '60 segundos' : 'Ainda fechado', ICONES.raio, `id="relampago" ${podeTreinar ? '' : 'disabled'}`)}
+          ${primeira ? caminho('Aprender', 'Lição', 'licoes', `href="#/licao/${esc(primeira.id)}"`)
+    : caminho('Aprender', 'Lição em breve', 'licoes', 'disabled')}
+          ${primeira ? caminho('Lembrar', 'Ficha-resumo', 'colinhas', `href="#/ficha/${esc(h.codigo)}"`)
+    : caminho('Lembrar', 'Ficha em breve', 'colinhas', 'disabled')}
+          ${caminho('Treinar', podeTreinar ? `${h.questoes} questões` : 'Ainda fechado', 'alvo', `id="treinar" ${podeTreinar ? '' : 'disabled'}`, '')}
+          ${caminho('Relâmpago', podeTreinar ? '60 segundos' : 'Ainda fechado', 'raio', `id="relampago" ${podeTreinar ? '' : 'disabled'}`)}
         </div>
         ${podeTreinar ? htmlMeta(meta) : ''}
         ${h.licoes.length > 1 ? `<h3 class="rotulo">Todas as lições</h3><ul class="lista-licoes" role="list">${h.licoes.map((l) => `
-          <li><a class="botao botao--fantasma botao--compacto" href="#/licao/${esc(l.id)}">${esc(l.titulo)}</a></li>`).join('')}</ul>` : ''}
+          <li><a class="estudar-licao" href="#/licao/${esc(l.id)}">${esc(l.titulo)}</a></li>`).join('')}</ul>` : ''}
         ${podeTreinar ? '' : '<p class="pequeno suave">O treino abre quando a habilidade estiver liberada e tiver questões.</p>'}
       </section>
       <a class="botao botao--secundario botao--voltar grade-2__inteiro" href="#/mapa">Voltar ao mapa</a>
