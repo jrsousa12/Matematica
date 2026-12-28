@@ -14,7 +14,7 @@ Fração em círculos divididos em partes iguais (pizza); mais de um círculo pa
 
 Exemplo: `{"molde":"fracao_pizza","dados":{"partes":8,"pintadas":3}}`
 
-### `fracao_barra` (9N1.7, 9N1.8; usado 52x; impressão d292450f)
+### `fracao_barra` (9N1.7, 9N1.8; usado 53x; impressão d292450f)
 
 Fração em barras retangulares divididas em partes iguais; mais de uma barra para frações maiores que 1.
 
@@ -88,7 +88,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 679x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 682x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 
@@ -305,7 +305,7 @@ Exemplo: `{"molde":"planificacao","dados":{"tipo":"cubo","celulas":[[0,0],[1,0],
 
 ## Álgebra
 
-### `balanca` (9A1.1, 9A1.2; usado 8x; impressão 1590915c)
+### `balanca` (9A1.1, 9A1.2; usado 11x; impressão 1590915c)
 
 Balança de dois pratos com caixas de valor desconhecido (x) e pesos numerados; equilibrada = equação.
 
@@ -350,7 +350,7 @@ Resolução de conta ou equação, linha por linha, alinhada pelo sinal de igual
 
 Exemplo: `{"molde":"resolucao","dados":{"titulo":"Resolvendo a equação","linhas":["2x + 3 = 11","2x = 11 − 3","2x = 8","x = 8 ÷ 2","x = 4"],"notas":[null,"o 3 passa subtraindo",null,"o 2 passa dividindo",null]}}`
 
-### `lado_a_lado` (todas; usado 17x; impressão c00fcab1)
+### `lado_a_lado` (todas; usado 19x; impressão c00fcab1)
 
 Molde composto que exibe duas figuras lado a lado (ex.: tabela e gráfico, ou sólido e planificação).
 

@@ -95,7 +95,7 @@ await L.desafios('medidas', [
   { errado: /Digite a resposta/, fazer: digitar('20000'), certo: /20\.000 cm²/ }
 ]);
 await page.click('[data-faz=refazer]'); await page.fill('#lab-numero', '350');
-ok(/multiplica por 1\.000/.test(await L.conferir()), 'medidas: o erro comum ganha explicação própria');
+ok(/Quantos metros há em 1 km\?/.test(await L.conferir()), 'medidas: o erro comum ganha explicação própria');
 await L.estreito('medidas');
 
 await L.fim();
