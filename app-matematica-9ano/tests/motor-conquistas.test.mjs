@@ -5,6 +5,10 @@ import { progressoDaConquista, resumoConquistas } from '../js/motor/conquistas.j
 import { BADGES, GRUPOS_BADGES, registrosBadges } from '../js/motor/gamification.js';
 import { desenhoConquista, temDesenho } from '../js/ui/conquistas-desenho.js';
 
+// O desenho pergunta se as animações estão ligadas (festa.js)
+globalThis.document = { documentElement: { dataset: {} } };
+globalThis.matchMedia = () => ({ matches: false });
+
 const ganhas = (...ids) => registrosBadges(ids, '2027-02-26');
 
 test('progresso: dias, habilidades e acertos têm número; as outras não', () => {
@@ -42,8 +46,26 @@ test('toda conquista está num grupo, diz como ganhar e tem um desenho só seu',
     const svg = desenhoConquista(b.id);
     assert.doesNotMatch(svg, /undefined|NaN|\$\{|--falta/);
     assert.match(desenhoConquista(b.id, false), /conquista__medalha--falta/);
-    desenhos.add(svg.replace(/cq[me]\d+/g, ''));
+    desenhos.add(svg.replace(/cq\d+-/g, ''));
   }
   assert.equal(desenhos.size, 36);
   assert.equal(temDesenho('nao_existe'), false);
+});
+
+test('medalhas: ids próprios a cada uso, letra do app e parada quando falta ou sem animações', () => {
+  const ids = (svg) => [...svg.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
+  const [a, b] = [desenhoConquista('dominadas_59'), desenhoConquista('dominadas_59')];
+  assert.equal(new Set([...ids(a), ...ids(b)]).size, ids(a).length * 2, 'duas iguais na tela não dividem gradiente');
+  for (const m of a.matchAll(/url\(#([^)]+)\)/g)) assert.ok(ids(a).includes(m[1]), m[1]);
+  assert.match(a, /<animateMotion/);
+  assert.doesNotMatch(BADGES.map((c) => desenhoConquista(c.id)).join(''), /§|font-family|<filter|<script|https?:/);
+  for (const parada of [() => desenhoConquista('dominadas_59', false), () => {
+    document.documentElement.dataset.animacoes = 'off';
+    try { return desenhoConquista('dominadas_59'); } finally { delete document.documentElement.dataset.animacoes; }
+  }]) {
+    const svg = parada();
+    assert.match(svg, /conquista__medalha--parada/);
+    assert.doesNotMatch(svg, /<animate|data-parado/);
+    assert.equal(svg.match(/<g transform="translate\(-?[\d.]+ -?[\d.]+\)"><g opacity="[\d.]+"><g><circle/g).length, 10, 'as 5 bolinhas ficam no lugar, atrás e na frente');
+  }
 });

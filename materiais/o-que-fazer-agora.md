@@ -1,6 +1,6 @@
 # O que você pode fazer agora (28/12/2026)
 
-App dos alunos e app de teste: 3.0.0 (linhas finas nos botões e nos ícones; passo a passo e atividades abertas aparecem quando você aprovar os textos). Nada daqui é urgente: a turma começa em 2027.
+App dos alunos: 3.0.0; app de teste: 3.1.0, com as medalhas novas (linhas finas nos botões e nos ícones; passo a passo e atividades abertas aparecem quando você aprovar os textos). Nada daqui é urgente: a turma começa em 2027.
 Marque o que fizer e conte o resultado ao Claude.
 
 ## 1. Revisões com o Gemini
@@ -22,6 +22,7 @@ Mensagem para os jogos (troque o número do bimestre e copie):
 
 ## 2. Testes no celular (app principal)
 
+- [ ] Medalhas novas das conquistas (Perfil > Conquistas, app de teste) e dizer se passam ao principal
 - [ ] Contorno fino nos botões e nos desenhos dos ícones, claro e escuro
 - [ ] Cartas, Álbum, Configurações e ícones pequenos
 - [ ] Extras, Glossário, Tabelas, Simulado e uma habilidade (símbolos em `materiais/glossario-simbolos.md`)

@@ -1,0 +1,163 @@
+/* Conquistas V3.3 — Linha Fina + Ouro + Lendária e Cósmica (sem órbita) (js/ui/conquistas.js).
+   Bronze e Prata 100% foscos e estáticos; animações sutis em Ouro, Lendária e Cósmica (respeitando prefers-reduced-motion). */
+.conquistas { display: grid; gap: var(--esp-3); }
+.conquistas h3 { margin: 0; display: flex; justify-content: space-between; align-items: baseline; gap: var(--esp-2); }
+.conquistas h3 small { color: var(--cor-texto-suave); font-size: var(--texto-sm); }
+.conquistas__grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(max(88px, 28%), 1fr)); gap: var(--esp-3) var(--esp-2); margin-top: var(--esp-3); }
+.conquista { display: grid; gap: 4px; justify-items: center; align-content: start; padding: 4px 0; border: 0; border-radius: var(--raio-sm); background: none;
+  color: inherit; font: inherit; font-size: var(--texto-sm); line-height: 1.25; text-align: center; cursor: pointer; overflow-wrap: anywhere; }
+.conquista:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+.conquista small { color: var(--cor-texto-suave); }
+.conquista .barra-progresso { display: block; width: 80%; height: 8px; }
+.conquista__medalha { display: block; width: 88px; height: auto; margin-inline: auto; }
+.conquista__medalha--falta { filter: grayscale(1); opacity: 0.55; }
+.conquista__numero { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
+.conquista-perto { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: var(--esp-3); align-items: center; }
+.conquista-perto p { margin: 2px 0 var(--esp-2); }
+.conquista-perto .barra-progresso, .conquista-aberta .barra-progresso { display: block; }
+.conquista-aberta .conquista__medalha { width: min(54vw, 196px); }
+.conquista-nova__lista { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--esp-4); }
+.conquista-nova__lista > div { flex: 0 1 176px; }
+.conquista-nova__lista p { margin: 0; }
+.conquista-nova .conquista__medalha { width: 162px; }
+
+@keyframes n-sheen {
+  0%, 68% { opacity: 0; transform: translateX(-60px) skewX(-22deg); }
+  82% { opacity: 0.34; }
+  100% { opacity: 0; transform: translateX(120px) skewX(-22deg); }
+}
+@keyframes n-pulse {
+  0%, 100% { transform: scale(0.8); opacity: 0.32; }
+  45% { transform: scale(1.22); opacity: 1; }
+  70% { transform: scale(0.95); opacity: 0.68; }
+}
+  50% { transform: scale(1.16); opacity: 1; }
+}
+@keyframes n-pulse-b {
+  0%, 100% { transform: scale(1.18); opacity: 1; }
+  50% { transform: scale(0.76); opacity: 0.28; }
+}
+  50% { transform: scale(0.92); opacity: 0.72; }
+}
+@keyframes l-halo { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
+@keyframes c-ring { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes c-neb { 0%, 100% { opacity: 0.82; } 50% { opacity: 1; } }
+
+.n-anim-o .n-sheen { animation: n-sheen 4.8s ease-in-out infinite; }
+.n-anim-l .n-sheen, .n-anim-c .n-sheen { animation: n-sheen 3.5s ease-in-out infinite; }
+.n-anim-l .n-twinkle, .n-anim-c .n-twinkle { transform-origin: center; transform-box: fill-box; animation: n-pulse 2.4s ease-in-out infinite; }
+.n-anim-c .n-twinkle-b { transform-origin: center; transform-box: fill-box; animation: n-pulse-b 2.9s ease-in-out infinite; }
+.n-anim-l .l32-halo, .n-anim-c .l32-halo { animation: l-halo 4s ease-in-out infinite; }
+.n-anim-c .c2-neb { animation: c-neb 5s ease-in-out infinite; }
+.n-anim-c .c2-ring { transform-origin: 100px 100px; animation: c-ring 48s linear infinite; }
+
+.conquista__medalha--falta .n-sheen,
+.conquista__medalha--falta .n-twinkle,
+.conquista__medalha--falta .n-twinkle-b,
+.conquista__medalha--falta .l32-halo,
+.conquista__medalha--falta .c2-neb,
+.conquista__medalha--falta .c2-ring { animation: none !important; opacity: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .n-anim-o .n-sheen,
+  .n-anim-l .n-sheen, .n-anim-c .n-sheen,
+  .n-anim-l .n-twinkle, .n-anim-c .n-twinkle,
+  .n-anim-c .n-twinkle-b,
+  .n-anim-l .l32-halo, .n-anim-c .l32-halo,
+  .n-anim-c .c2-neb, .n-anim-c .c2-ring { animation: none !important; }
+}
+
+@media (min-width: 700px) { .conquistas__grade { grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); } }
+
+@keyframes c-tw-forte {
+  0% { opacity: 0; transform: scale(0.4); }
+  5% { opacity: 1; transform: scale(1.25); }
+  14% { opacity: 0.95; transform: scale(1.0); }
+  23% { opacity: 0; transform: scale(0.45); }
+  100% { opacity: 0; transform: scale(0.4); }
+}
+@keyframes c-tw-medio {
+  0% { opacity: 0; transform: scale(0.5); }
+  6% { opacity: 0.9; transform: scale(1.12); }
+  15% { opacity: 0.7; transform: scale(0.96); }
+  23% { opacity: 0; transform: scale(0.5); }
+  100% { opacity: 0; transform: scale(0.5); }
+}
+@keyframes c-tw-fraco {
+  0% { opacity: 0; transform: scale(0.6); }
+  6% { opacity: 0.62; transform: scale(1.02); }
+  15% { opacity: 0.48; transform: scale(0.9); }
+  23% { opacity: 0; transform: scale(0.6); }
+  100% { opacity: 0; transform: scale(0.6); }
+}
+.c-tw { transform-origin: 0 0; opacity: 0; will-change: opacity, transform; }
+.c-tw--forte { animation: c-tw-forte 12s ease-in-out infinite; }
+.c-tw--medio { animation: c-tw-medio 12s ease-in-out infinite; }
+.c-tw--fraco { animation: c-tw-fraco 12s ease-in-out infinite; }
+.conquista__medalha--falta .c-tw { animation: none !important; opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .c-tw { animation: none !important; opacity: 0.55; }
+}
+
+@keyframes sup-glint {
+  0%, 100% { transform: scale(0.86); opacity: 0.72; }
+  50% { transform: scale(1.18); opacity: 1; }
+}
+@keyframes sup-star {
+  0%, 100% { transform: scale(0.95) rotate(0deg); opacity: 0.92; }
+  50% { transform: scale(1.08) rotate(8deg); opacity: 1; }
+}
+.sup-glint { transform-origin: 0 0; animation: sup-glint 3.2s ease-in-out infinite; }
+.sup-star { transform-origin: 0 0; animation: sup-star 4.5s ease-in-out infinite; }
+.conquista__medalha--falta .sup-glint,
+.conquista__medalha--falta .sup-star { animation: none !important; opacity: 0.5; }
+@media (prefers-reduced-motion: reduce) {
+  .sup-glint, .sup-star { animation: none !important; }
+}
+
+@keyframes fita-sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(1.1deg); } }
+@keyframes fita-sway-c { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(1.6deg); } }
+.fita-sway { transform-origin: 100px 152px; animation: fita-sway 5.2s ease-in-out infinite; }
+.fita-sway-c { transform-origin: 100px 152px; animation: fita-sway-c 4.4s ease-in-out infinite; }
+.conquista__medalha--falta .fita-sway,
+.conquista__medalha--falta .fita-sway-c { animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .fita-sway, .fita-sway-c { animation: none !important; }
+}
+
+/* V3.3 — Astrolábio Celestial Real (dominadas_59): 5 órbitas concêntricas keplerianas */
+@keyframes cosmoSpinCW {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes cosmoStarPulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.06); }
+}
+.orb-c1, .orb-c2, .orb-c3, .orb-c4, .orb-c5 {
+  transform-box: view-box;
+  transform-origin: 100px 92px;
+}
+.orb-c1 { animation: cosmoSpinCW 5.5s linear infinite; }
+.orb-c2 { animation: cosmoSpinCW 8.0s linear infinite; }
+.orb-c3 { animation: cosmoSpinCW 11.0s linear infinite; }
+.orb-c4 { animation: cosmoSpinCW 14.5s linear infinite; }
+.orb-c5 { animation: cosmoSpinCW 19.0s linear infinite; }
+.cosmo-star-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cosmoStarPulse 4s ease-in-out infinite;
+}
+.conquista__medalha--falta .orb-c1,
+.conquista__medalha--falta .orb-c2,
+.conquista__medalha--falta .orb-c3,
+.conquista__medalha--falta .orb-c4,
+.conquista__medalha--falta .orb-c5,
+.conquista__medalha--falta .cosmo-star-pulse {
+  animation: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .orb-c1, .orb-c2, .orb-c3, .orb-c4, .orb-c5, .cosmo-star-pulse {
+    animation: none !important;
+  }
+}
