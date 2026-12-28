@@ -56,12 +56,12 @@ ok(await page.getAttribute('.card--questao [data-ouvir]', 'aria-pressed') === 'f
 // ---- Configurações: ligar "ler sozinho" e escolher a voz
 await A.abrir('#/configuracoes'); await page.waitForSelector('#escolha-voz');
 ok(await page.locator('#escolha-voz option').count() === 2, 'a lista mostra só as vozes em português');
-ok(await page.locator('[data-pref="lerSozinho"][data-valor="nao"][aria-pressed="true"]').count() === 1, '"Ler as perguntas sozinho" começa desligado');
+ok(await page.locator('[data-pref="lerSozinho"][aria-checked="false"]').count() === 1, '"Ler as perguntas sozinho" começa desligado');
 await page.selectOption('#escolha-voz', 'Luciana');
 await limpar(); await page.click('#ouvir-exemplo'); await ouviu();
 ok((await falado())[0]?.voz === 'Luciana', 'o exemplo usa a voz escolhida');
 ok(await page.evaluate(() => localStorage.getItem('mat9_voz')) === 'Luciana', 'a voz escolhida fica guardada');
-await page.click('[data-pref="lerSozinho"][data-valor="sim"]');
+await page.click('[data-pref="lerSozinho"]');
 ok(await page.evaluate(() => localStorage.getItem('mat9_ler_sozinho')) === 'sim', '"ler sozinho" ligado e guardado');
 
 // ---- Com "ler sozinho": a questão é lida ao abrir

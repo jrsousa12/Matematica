@@ -2,7 +2,7 @@
 // Arquivos de codigo: cache primeiro (atualize VERSAO a cada publicacao).
 // Pagina e conteudo (js/data/*.json): rede primeiro com limite de 3 s, depois cache.
 
-const VERSAO = 'mat9-v2.56.1';
+const VERSAO = 'mat9-v2.65.0';
 // App tester (/teste/): caches com prefixo próprio; cada programa apaga só os seus (app, painel, principal e tester).
 const PREFIXO = self.location.pathname.includes('/teste/') ? 'teste-' : '';
 const CACHE = PREFIXO + VERSAO;
@@ -40,7 +40,7 @@ const ARQUIVOS = [
   'css/inicio.css', 'icons/mascotes/astronauta-flutuando.svg', 'icons/mascotes/astronauta-acenando.svg', 'icons/mascotes/astronauta-comemorando.svg', 'icons/mascotes/astronauta-consolando.svg', 'icons/mascotes/astronauta-feliz.svg', 'icons/mascotes/astronauta-neutro.svg', 'icons/mascotes/astronauta-pensando.svg', 'css/mascote.css', 'css/aparencia.css', 'js/motor/aparencia.js', 'js/motor/tour.js', 'js/db/aparencia.js', 'js/ui/aparencia.js', 'js/motor/mascote.js', 'js/ui/mascote.js', 'js/ui/home-mascote.js', 'js/ui/mascote-fala.js', 'js/ui/trilha.js', 'js/ui/nomes-curtos.js', 'js/ui/topo-voltar.js', 'js/ui/trilha-folha.js', 'css/trilha.css', 'css/stories.css', 'css/curiosidade.css', 'js/ui/stories.js', 'js/ui/stories-icones.js', 'js/ui/home-acoes.js', 'js/ui/ferias.js', 'js/motor/continuar.js', 'js/motor/trilha.js', 'js/motor/stories.js', 'js/motor/falas.js', 'js/data/falas.json',
   'css/questao.css',
   'css/licao.css',
-  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/colecao-viva.css', 'css/labs.css', 'css/lab-moldura.css', 'css/lab-pecas.css', 'css/jogos.css', 'css/extras.css', 'css/questao-tipos.css', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',
+  'css/mapa-ceu.css', 'css/mapa-visuais.css', 'css/questao-visuais.css', 'css/resultado-visuais.css', 'css/album.css', 'css/colecao-viva.css', 'css/labs.css', 'css/lab-moldura.css', 'css/lab-pecas.css', 'css/jogos.css', 'css/jogo-partida.css', 'css/extras.css', 'css/questao-tipos.css', 'css/imagem.css', 'js/motor/imagens-baixar.js', 'js/util/imagens-offline.js',
   'css/loja.css',
   'css/estados.css',
   'css/questao-ceu.css',
@@ -58,7 +58,7 @@ const ARQUIVOS = [
   'icons/selos/moldura-dados-1-bronze.svg', 'icons/selos/moldura-dados-2-prata.svg', 'icons/selos/moldura-dados-3-ouro.svg', 'icons/selos/moldura-dados-4-cristal.svg', 'icons/selos/moldura-dados-5-lendario.svg',
   'css/ceu-dia.css', 'js/motor/ceu-hora.js', 'js/ui/ceu-dia.js',
   'js/motor/modo-leve.js', 'js/ui/modo-leve.js',
-  'js/ui/praticar.js', 'js/ui/estudar.js', 'js/ui/blocos-aba.js', 'js/ui/praticar-relampago.js', 'js/ui/praticar-simulado.js', 'js/ui/estudar-licoes.js',
+  'js/ui/praticar.js', 'js/ui/estudar.js', 'js/ui/blocos-aba.js', 'js/ui/icones-ilustrados.js', 'js/ui/simbolos-habilidade.js', 'css/simbolos.css', 'js/ui/desenhos-estudo.js', 'css/estudo-telas.css', 'js/ui/praticar-relampago.js', 'js/ui/praticar-simulado.js', 'js/ui/estudar-licoes.js',
   'css/contraste-escuro.css',
   'js/ui/aparelho.js',
   'js/ui/zerar.js', 'js/ui/codigo-professor.js', 'js/motor/trilha-adaptada.js',
@@ -97,7 +97,7 @@ const ARQUIVOS = [
   'js/motor/ficha.js',
   'js/motor/ceu.js',
   'js/motor/loja.js',
-  'js/motor/jogo-rodada.js',
+  'js/motor/jogo-rodada.js', 'js/motor/jogo-abertura.js',
   'js/motor/jogo-decida.js',
   'js/motor/jogo-memoria.js',
   'js/motor/jogo-classifique.js', 'js/motor/jogo-pistas.js', 'js/motor/jogo-reta.js',
@@ -173,14 +173,14 @@ const ARQUIVOS = [
   'js/ui/som.js',
   'js/ui/antes-missao.js',
   'js/ui/resultado-ceu.js', 'js/ui/album.js', 'js/ui/album-svg.js',
-  'js/ui/colecao/desenhar.js', 'js/ui/colecao/tracos.js', 'js/ui/colecao/acabamentos-figurinha.js', 'js/ui/colecao/acabamentos-carta.js', 'js/ui/colecao/figurinhas-na.js', 'js/ui/colecao/figurinhas-gme.js', 'js/ui/colecao/cartas-1.js', 'js/ui/colecao/cartas-2.js', 'js/ui/labs.js', 'js/ui/miniaturas.js', 'js/ui/miniaturas-base.js', 'js/ui/miniaturas-jogos.js', 'js/ui/miniaturas-labs.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/jogo-decida.js', 'js/ui/jogo-memoria.js', 'js/ui/jogo-classifique.js', 'js/ui/jogo-pistas.js', 'js/ui/jogo-reta.js', 'js/ui/labs-jogos.js', 'js/ui/labs/cartao.js', 'js/ui/labs/moldura.js', 'js/motor/lab-desafios.js', 'js/motor/lab-numeros.js', 'js/ui/labs/pecas.js',
+  'js/ui/colecao/desenhar.js', 'js/ui/colecao/sombra.js', 'js/ui/colecao/tracos.js', 'js/ui/colecao/acabamentos-figurinha.js', 'js/ui/colecao/acabamentos-carta.js', 'js/ui/colecao/figurinhas-na.js', 'js/ui/colecao/figurinhas-gme.js', 'js/ui/colecao/cartas-1.js', 'js/ui/colecao/cartas-2.js', 'js/ui/labs.js', 'js/ui/miniaturas.js', 'js/ui/miniaturas-base.js', 'js/ui/miniaturas-jogos.js', 'js/ui/miniaturas-labs.js', 'js/ui/jogos.js', 'js/ui/jogo-rodada.js', 'js/ui/jogo-abertura.js', 'js/ui/jogo-fim.js', 'js/ui/jogo-decida.js', 'js/ui/jogo-memoria.js', 'js/ui/jogo-classifique.js', 'js/ui/jogo-pistas.js', 'js/ui/jogo-reta.js', 'js/ui/labs-jogos.js', 'js/ui/labs/cartao.js', 'js/ui/labs/moldura.js', 'js/motor/lab-desafios.js', 'js/motor/lab-numeros.js', 'js/ui/labs/pecas.js',
   'js/ui/labs/pizza.js', 'js/ui/labs/porcentagem.js', 'js/ui/labs/mercadinho.js', 'js/ui/labs/equacao.js', 'js/ui/labs/medidas.js', 'js/ui/labs/espaco.js', 'js/ui/labs/sorte.js', 'js/ui/labs/barras.js', 'js/ui/labs/plano.js', 'js/ui/labs/sequencia.js', 'js/ui/labs/queme.js', 'js/ui/labs/cartesiano.js', 'js/ui/labs/funcao.js', 'js/ui/labs/segundo-grau.js',
   'js/motor/lab-pizza.js', 'js/motor/lab-porcentagem.js', 'js/motor/lab-mercadinho.js', 'js/motor/lab-equacao.js', 'js/motor/lab-medidas.js', 'js/motor/lab-espaco.js', 'js/motor/lab-sorte.js', 'js/motor/lab-barras.js', 'js/motor/lab-pitagoras.js', 'js/motor/lab-quem-e.js', 'js/motor/lab-cartesiano.js', 'js/motor/lab-funcao.js', 'js/motor/lab-segundo-grau.js',
   'js/db/labs-repo.js', 'js/ui/cartas.js', 'js/ui/cartas-svg.js', 'js/ui/flashcards.js', 'js/ui/extras.js', 'js/ui/questao-tipos.js', 'js/ui/imagem-ampliar.js', 'js/motor/imagem.js', 'js/ui/chefao-svg.js',
   'js/ui/resultado.js',
   'js/ui/perfil.js',
   'js/ui/ajustes.js',
-  'js/ui/configuracoes.js',
+  'js/ui/configuracoes.js', 'js/ui/ajuste-peca.js',
   'js/ui/teclado-fisico.js',
   'js/export/snapshot.js',
   'js/export/montador-2.js',

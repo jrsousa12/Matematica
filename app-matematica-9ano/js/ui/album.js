@@ -5,8 +5,9 @@ import { figurinhasDoAlbum, resumoAlbum } from '../motor/album.js';
 import { acabamentoAtual, ACABAMENTOS } from '../motor/acabamentos.js';
 import { obterEscolhas } from '../db/acabamentos-repo.js';
 import { svgFigurinha, enderecoFigurinha, figurinhaViva } from './album-svg.js';
-import { htmlNiveis, htmlEscolha, ligarEscolha } from './acabamento-escolha.js';
+import { htmlNiveis, htmlEscolha, htmlQuadro, ligarEscolha } from './acabamento-escolha.js';
 import { esc, abrirModal, NOME_BIMESTRE } from './comum.js';
+import { nomeCurto } from './nomes-curtos.js';
 
 function textoStatus(fig) {
   if (!fig.nivel) return 'Ainda faltando. Ganhe a medalha de bronze nesta habilidade para colar: 60% de acerto nas últimas 10 questões.';
@@ -64,10 +65,10 @@ export async function render(container) {
             ${b.itens.map((f) => `
               <button type="button" class="figurinha clicavel ${f.colada ? 'figurinha--colada' : 'figurinha--falta'}"
                 data-cod="${esc(f.codigo)}" aria-label="Figurinha ${f.etiqueta}: ${esc(f.titulo)} (${f.colada ? 'colada' : 'faltando'})">
-                <span class="figurinha__num">${f.etiqueta}</span>
-                ${svgFigurinha(f.codigo, f.acabamento)}
+                <span class="figurinha__num">${esc(f.codigo)}</span>
+                ${htmlQuadro(svgFigurinha(f.codigo, f.acabamento), f.colada)}
                 ${htmlNiveis(f.nivel)}
-                <span class="figurinha__cod">${esc(f.codigo)}</span>
+                <span class="figurinha__cod">${esc(nomeCurto(f.codigo, f.titulo))}</span>
               </button>`).join('')}
           </div>
         </section>`).join('')}

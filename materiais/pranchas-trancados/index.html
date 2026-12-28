@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Cartas trancadas, Configurações e ícones pequenos</title>
+<meta name="claude:search" content="Prévia de quatro partes de um app de Matemática: cartas e figurinhas que faltam em sombra, Configurações em cinco grupos e 17 ícones pequenos. Um celular que responde ao toque compara hoje com a versão nova, no tema claro e no escuro.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Baloo 2";src:url(baloo-2.woff2);font-weight:400 800}
+@font-face{font-family:Lexend;src:url(lexend.woff2);font-weight:300 800}
+:root{color-scheme:dark;--ic-contorno:#0a0e33;--ic-amarelo:#ffd23f;--ic-ciano:#5ef0ff;--ic-roxo:#8b5cff;--ic-laranja:#ff7a2f;--ic-verde:#2fbf71;--ic-coral:#ff7a6b;--ic-branco:#fff;--ic-cinza:#c9d2e8;--ic-moeda:#ffc21a;--ic-moeda-2:#d98e00;--mini-noite-1:#1b1f6b;--mini-noite-2:#3a1d86;--fonte-titulo:"Baloo 2";--peso-titulo:800;--sv:#c9d2ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,#0b1240,#1b1160 60%,#341470);color:#fff;font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1.12;margin:0;text-wrap:balance}p{margin:0}svg{display:block}.simb text{font-family:"Baloo 2";font-weight:800}
+.pg{max-width:1120px;margin:auto;padding:clamp(24px,4vw,56px) max(4vw,14px);display:grid;grid-template-columns:minmax(0,1fr) 410px;gap:clamp(24px,5vw,64px);align-items:start}
+.lado{display:grid;gap:20px}h1{font-size:clamp(30px,4.6vw,46px)}.sv{color:var(--sv);max-width:58ch}
+.esc{display:flex;flex-wrap:wrap;gap:8px}.esc button{font:800 17px "Baloo 2";color:#fff;background:#ffffff14;border:2px solid #a0b9ff66;border-radius:14px;padding:8px 16px;min-height:44px;cursor:pointer}.esc [aria-pressed=true]{background:#ffd23f;color:#2a1a00;border-color:#0a0e33;box-shadow:0 4px 0 #0a0e33}
+:focus-visible{outline:3px solid #5ef0ff;outline-offset:2px}
+.mud h2{font-size:26px;margin-bottom:8px}.mud ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:58ch}
+.fone{--f:#fff;--t:#1a1f36;--s:#5a6390;--p:#0a6f8f;--l:#dfe5f5;--v:#eef4ff;border:10px solid #05071f;border-radius:44px;overflow:hidden;background:linear-gradient(170deg,#0b1240,#1b1160 45%,#341470);max-width:410px;width:100%;margin:auto;box-shadow:0 24px 60px #0007}
+.fone.escuro{--f:#141a45;--t:#f2f4ff;--s:#b0b8e6;--p:#7fe3f5;--l:#2c3570;--v:#1d2560}
+.fone header{display:flex;gap:10px;align-items:center;padding:14px 16px;background:#0a0f38;font:800 18px "Baloo 2"}
+#tela{height:700px;overflow-y:auto;padding:14px 12px 24px;display:grid;gap:12px;align-content:start}#tela.foto{padding:0}#tela img{width:100%;height:auto;display:block}
+.c{background:var(--f);color:var(--t);border-radius:18px;padding:14px;display:grid;gap:10px}.c h3{font-size:19px}.pq{font-size:14.5px;line-height:1.45}.su{color:var(--s)}
+.lin{display:flex;gap:12px;align-items:center}.lin>:nth-child(2){flex:1}
+.az{flex:none;width:60px;height:60px;border-radius:14px;border:2.4px solid #0a0e33;display:grid;place-items:center;background:radial-gradient(1.3px 1.3px at 18% 22%,#fff,transparent),radial-gradient(1.3px 1.3px at 84% 30%,#ffd23f,transparent),radial-gradient(1.3px 1.3px at 74% 86%,#fff,transparent),linear-gradient(150deg,var(--mini-noite-1),var(--mini-noite-2))}.az svg{width:44px;height:44px}
+.b{font:800 16px "Baloo 2";border:2.5px solid #0a0e33;border-radius:14px;padding:8px 16px;min-height:44px;background:linear-gradient(#ffe066,#ffc21a);color:#2a1a00;box-shadow:0 4px 0 #0a0e33;cursor:pointer}
+.b--b{background:var(--f);color:var(--p)}.b--g{width:100%;font-size:18px}
+.fe{display:inline-flex;gap:6px;align-items:center;font-weight:600;font-size:14px;color:var(--t)}.fe svg{width:24px}
+.sg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;background:#0a0f38;border:2px solid #0a0e33;border-radius:16px;padding:4px}.sg button{font:700 14px/1.1 Lexend;color:#c9d2ff;background:none;border:0;border-radius:12px;min-height:44px;padding:4px 2px;cursor:pointer}.sg [aria-pressed=true]{background:#ffd23f;color:#2a1a00}
+.c .sg{background:var(--v);border-color:var(--l)}.c .sg button{color:var(--p)}.c .sg [aria-pressed=true]{color:#2a1a00}
+.cp{font:16px Lexend;width:100%;border:2px solid var(--l);border-radius:14px;padding:12px;background:var(--f);color:var(--t);min-height:48px}.cp::placeholder{color:var(--s)}
+.chip{font-size:12px;font-weight:700;border-radius:99px;padding:2px 10px;background:var(--v);color:var(--p);justify-self:start}
+.ba{height:12px;border-radius:9px;background:var(--l);overflow:hidden}.ba i{display:block;height:100%;background:#2fbf71}
+.li{border:1px solid var(--l);border-radius:12px;padding:10px 12px;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600;font-size:15px;line-height:1.3}.li::after{content:"";flex:none;width:9px;height:9px;border:solid var(--p);border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}
+@media(max-width:400px){.c .sg button{font-size:13px;letter-spacing:-.02em}}
+@media(max-width:900px){.pg{grid-template-columns:minmax(0,1fr)}.fone{border-width:7px}}
+
+.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.gr h3,.bi{grid-column:1/-1}.bi{display:flex;justify-content:space-between;align-items:baseline;margin-top:8px;font:800 19px "Baloo 2"}.bi small{font:400 14px Lexend;color:var(--sv)}
+.fg{position:relative;display:grid;justify-items:center;align-content:start;gap:4px;padding:8px 3px 10px;border-radius:16px;border:2.5px solid #0a0e33;background:var(--f);color:var(--t);box-shadow:0 4px 0 #0a0e33;cursor:pointer;font:700 12.5px/1.25 Lexend;text-align:center}.fg img{width:100%;max-width:92px;height:auto;display:block}
+.fg small{font:600 12px Lexend;color:var(--s)}.q{position:relative;display:grid}.q .miudo{position:absolute;right:-5px;bottom:-5px;width:28px;height:28px}.pt{display:flex;gap:4px;height:9px}.pt i{width:9px;height:9px;border-radius:50%;background:#ffd23f;border:1.5px solid var(--t)}
+.px{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;align-items:center}.px img{width:92px;display:block}.px>div:last-child{display:grid;gap:6px}.ba{height:12px;border-radius:9px;background:var(--l);overflow:hidden}.ba i{display:block;height:100%;background:#ffc21a}.ba.r i{background:#8b5cff}
+.je{position:absolute;inset:0;background:#05071fcc;display:grid;place-items:center;padding:18px;z-index:5}.je .c{width:100%;justify-items:center;text-align:center}.je img{width:200px;height:200px}.tl{position:relative}
+.cg{display:flex;gap:12px;align-items:center}.aj{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;border-top:1.5px solid var(--l);padding-top:12px}.aj b{font-size:16px;line-height:1.3}.aj p{font-size:14px;line-height:1.4;color:var(--s)}.aj>.sg,.aj>.ch,.aj>.b,.aj>.ast,.aj>.cp,.aj>.in{grid-column:1/-1}.aj>.b{justify-self:start}
+.li0{width:60px;height:44px;border:0;background:none;padding:6px 0;cursor:pointer}.li0 i{display:block;position:relative;width:60px;height:32px;border-radius:99px;border:2.5px solid #0a0e33;background:#8d97bd}.li0 i::after{content:"";position:absolute;left:3px;top:3px;width:21px;height:21px;border-radius:50%;background:#fff;border:2px solid #0a0e33;transition:transform .15s}.li0[aria-checked=true] i{background:#2fbf71}.li0[aria-checked=true] i::after{transform:translateX(27px)}
+.escuro .li0 i,.escuro .fg{border-color:#05071f}.escuro .b--b{border-color:#6f7dd0}.fg small{white-space:nowrap}.ch{display:flex;flex-wrap:wrap;gap:8px}.ch button{width:44px;height:44px;border-radius:50%;border:2.5px solid #0a0e33;cursor:pointer}.ch [aria-pressed=true]{box-shadow:0 0 0 3px var(--f),0 0 0 6px #1fb8e8}.ast{display:flex;gap:14px;align-items:center}#tela .ast img{flex:none;width:58px;height:96px;object-fit:cover}.ast>div{display:grid;gap:8px}.ast .ch{gap:6px}.ast .ch button{width:42px;height:42px}
+.ph{display:flex;flex-wrap:wrap;gap:8px}.ph span{display:inline-flex;gap:6px;align-items:center;background:#ffffff1c;border:1.5px solid #a0b9ff55;border-radius:99px;padding:6px 14px;font-weight:700}.ch4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.ch4 span{display:grid;justify-items:center;gap:4px;border:2px solid #a0b9ff66;border-radius:14px;padding:8px 2px;font-weight:700;font-size:14px;min-height:62px}.ch4 span:first-child{border-color:#5ef0ff}
+.ro{font:800 14px "Baloo 2";color:var(--sv);text-transform:none;margin-top:6px}.rs{display:flex;gap:10px;align-items:center;border-radius:14px;padding:10px 12px;border:2px solid;font-weight:600}.rs.ok{border-color:#2fbf71;background:#2fbf7122}.rs.no{border-color:#ff7a6b;background:#ff7a6b22}
+.it{display:flex;gap:12px;align-items:center}.it>span:first-child{flex:none;width:56px;height:56px;border-radius:14px;background:var(--v);display:grid;place-items:center}.pc{display:inline-flex;gap:6px;align-items:center}.fm{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 4px}.fm span{display:grid;justify-items:center;gap:4px;font-size:12.5px;color:var(--s)}
+.icone{flex:none}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main class="pg">
+<div class="lado"><h1>Cartas trancadas, Configurações e ícones pequenos</h1><p class="sv">Escolha a parte e compare com a de hoje. Toque nas cartas, nas figurinhas e nas chaves dentro do celular.</p>
+<div class="esc" id="qual" role="group" aria-label="Parte"></div>
+<div class="esc" id="modo" role="group" aria-label="Versão"></div>
+<div class="mud" id="mud" aria-live="polite"></div></div>
+<div class="fone tl" id="fone"><header><svg viewBox="0 0 24 24" width="22" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span id="tit"></span></header><div id="tela" tabindex="0" aria-label="Tela do celular"></div><div id="jan"></div></div>
+</main>
+<script src="habilidades.js"></script>
+<script type="module" src="tela.js"></script></body></html>

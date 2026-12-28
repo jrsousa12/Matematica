@@ -1,0 +1,55 @@
+/* Telas de estudo (U4 da beleza uniforme): Extras, Glossário, Tabelas, Simulado e Habilidade. Só var(). */
+.cartao-topo { display: flex; align-items: center; gap: var(--esp-3); }
+.cartao-topo > :last-child { flex: 1; min-width: 0; margin: 0; }
+.cartao-topo .simbolo { width: 52px; height: 52px; }
+.feita { display: flex; align-items: center; gap: var(--esp-2); font-weight: 600; margin: 0; }
+.feita .icone { color: var(--cor-sucesso); }
+
+/* Comparar: quadros lado a lado */
+.comparar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--esp-2); }
+.comparar--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.comparar__lado { display: grid; justify-items: center; align-content: start; gap: var(--esp-1); padding: var(--esp-2); border-radius: var(--raio-sm); background: var(--cor-primaria-suave); text-align: center; overflow-wrap: anywhere; }
+.comparar__lado svg { width: 56px; height: 56px; padding: 4px; border-radius: var(--raio-sm); background: var(--ic-branco); }
+
+/* Passo a passo: etapas numeradas, o resultado em verde */
+.etapas { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--esp-2); counter-reset: etapa; }
+.etapas li { display: flex; align-items: center; gap: var(--esp-3); margin: 0; padding: 0; border: 0; background: none; font-weight: 600; counter-increment: etapa; }
+.etapas li::before { content: counter(etapa); flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; border: 2px solid var(--ic-contorno); background: var(--ic-ciano); color: var(--ic-contorno); font-family: var(--fonte-titulo); }
+.etapas li:last-child::before { background: var(--ic-verde); }
+
+/* Etiqueta pequena e quadro do exemplo */
+.etiqueta { display: inline-block; justify-self: start; align-self: start; padding: 2px 10px; border-radius: 999px; background: var(--cor-primaria-suave); color: var(--cor-primaria); font-size: var(--texto-xs); font-weight: 700; }
+.etiquetas { display: flex; flex-wrap: wrap; gap: var(--esp-2); }
+.exemplo { margin: 0; padding: var(--esp-2) var(--esp-3); border-left: 4px solid var(--cor-primaria); border-radius: 0 var(--raio-sm) var(--raio-sm) 0; background: var(--cor-primaria-suave); }
+.glossario__termo { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: start; gap: var(--esp-3); }
+.glossario__termo > .simbolo { width: 52px; height: 52px; }
+.glossario__corpo { display: grid; gap: var(--esp-2); }
+
+/* Tabelas: escolha por cartão, cabeçalho escuro e linhas alternadas */
+.escolha-tabelas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--esp-2); }
+.escolha-tabela.card { display: grid; justify-items: center; align-content: start; gap: var(--esp-2); padding: var(--esp-3) var(--esp-2); border: 3px solid transparent; font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); text-align: center; text-decoration: none; line-height: 1.15; }
+.escolha-tabela[aria-current="page"] { border-color: var(--ic-amarelo); box-shadow: 0 0 0 3px var(--ic-contorno); }
+.tabela-cores th { background: var(--mini-noite-1); color: var(--ic-branco); border-bottom: 0; font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
+.tabela-cores th:first-child { border-radius: var(--raio-sm) 0 0 0; }
+.tabela-cores th:last-child { border-radius: 0 var(--raio-sm) 0 0; }
+.tabela-cores tbody tr:nth-child(even) td { background: var(--cor-primaria-suave); }
+
+/* Simulado: cena no topo do cartão e campo do código maior */
+.cena { width: calc(100% + var(--esp-4) * 2); height: 128px; margin: calc(var(--esp-4) * -1) calc(var(--esp-4) * -1) 0; border: 0; border-radius: var(--raio) var(--raio) 0 0; }
+.cena.bloco-aba__icone svg { width: 98px; height: 98px; }
+.campo-codigo input::placeholder { color: var(--cor-texto-suave); opacity: 1; }
+.campo-codigo input { text-align: center; font-weight: 700; letter-spacing: 0.06em; }
+
+/* Habilidade: símbolo dentro do anel, caminhos 2 x 2 e meta em barra */
+.anel-caixa { position: relative; flex: none; display: grid; place-items: center; }
+.anel-caixa .anel-dominio { width: 112px; height: 112px; }
+.anel-caixa > .simbolo { position: absolute; width: 64px; height: 64px; }
+.meta-barra { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; padding: 4px; border: 2px solid var(--cor-borda); border-radius: var(--raio); background: var(--cor-primaria-suave); }
+.meta-barra button { min-height: 44px; border: 0; border-radius: var(--raio-sm); background: transparent; color: var(--cor-primaria); font: inherit; font-weight: 700; cursor: pointer; }
+.meta-barra button[aria-pressed="true"] { background: var(--ic-amarelo); color: var(--ic-contorno); }
+.meta-barra button:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+
+/* Quatro abas numa linha no celular estreito, sem partir palavra; glossário com folga entre os cartões */
+.jogos-abas.abas-extras { gap: 4px; }
+.jogos-abas.abas-extras button { padding: var(--esp-1) 2px; font-size: var(--texto-xs); line-height: 1.15; overflow-wrap: normal; }
+#lista-glossario { display: grid; gap: var(--esp-3); margin-top: var(--esp-3); }

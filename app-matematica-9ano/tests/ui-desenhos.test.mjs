@@ -32,11 +32,12 @@ test('Arquipélago: a ilha brilhando tem palmeira e a dominada tem bandeira', ()
   assert.equal(formaDoPonto('ceu', p, 'ouro'), '', 'a Constelação não usa esta forma');
 });
 
-test('carta: o desenho da pessoa no acabamento pedido; sem acabamento, o cadeado', () => {
+test('carta: o desenho da pessoa no acabamento pedido; sem acabamento, a sombra dele', () => {
   const html = desenhoCarta({ desenho: 'pitagoras' }, 'vitral', 40);
   assert.match(html, /<img src="data:image\/svg\+xml,[^"]+" alt="" width="40"/);
   assert.notEqual(html, desenhoCarta({ desenho: 'pitagoras' }, 'metalico', 40));
-  assert.equal(desenhoCarta({ desenho: 'pitagoras' }, null), desenhoCarta({ desenho: 'gauss' }, null), 'bloqueada não mostra de quem é');
+  assert.notEqual(desenhoCarta({ desenho: 'pitagoras' }, null), desenhoCarta({ desenho: 'gauss' }, null), 'cada bloqueada tem a sua sombra');
+  assert.doesNotMatch(decodeURIComponent(desenhoCarta({ desenho: 'pitagoras' }, null)), /pit[aá]goras/i, 'bloqueada não diz de quem é');
 });
 
 test('brasão: os 7 símbolos, as 5 formas e as 6 cores desenham sem sobra de modelo', () => {

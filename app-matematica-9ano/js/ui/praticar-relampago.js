@@ -2,13 +2,13 @@
 import { listaRelampago, iniciarRelampago } from '../motor/sessao-relampago.js';
 import { sessaoEmAndamento } from '../motor/sessao.js';
 import { esc, toast } from './comum.js';
+import { cabecaHabilidade } from './simbolos-habilidade.js';
 
 export async function render(container, navegar) {
   document.getElementById('titulo-pagina').textContent = 'Treino relâmpago';
   const lista = await listaRelampago();
   const itens = lista.map((h, i) => `<li><button type="button" class="card relampago-hab" data-hab="${esc(h.codigo)}">
-      <span class="relampago-hab__codigo">${esc(h.codigo)}</span>
-      <span class="relampago-hab__titulo">${esc(h.titulo)}</span>
+      ${cabecaHabilidade(h.codigo, h.titulo)}
       ${i === 0 && h.praticada ? '<span class="relampago-hab__marca">Última praticada</span>' : ''}
     </button></li>`).join('');
   container.innerHTML = `<div class="pilha" id="t-relampago">

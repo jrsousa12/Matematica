@@ -77,13 +77,11 @@
 .anel-dominio { width: 104px; height: 104px; flex: none; }
 .anel-dominio__fundo { fill: none; stroke: var(--cor-borda); stroke-width: 10; }
 .anel-dominio__cheio { fill: none; stroke: var(--bim); stroke-width: 10; stroke-linecap: round; }
-.anel-dominio .estrela__corpo { stroke-width: 3; }
 .hab-cab__dominio { margin: 0; }
 
-.caminhos { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--esp-2); }
+.caminhos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--esp-2); }
 .caminho { display: grid; justify-items: center; gap: 2px; width: auto; padding: var(--esp-3) var(--esp-1); min-height: 104px; text-align: center; }
 .caminho small { font-family: var(--fonte); font-size: 0.72rem; font-weight: 400; opacity: 0.85; }
-.caminho__icone .icone { width: 30px; height: 30px; }
 
 /* Banco de questões (F3.6): barra reta, para não parecer com o anel de domínio */
 .banco { display: grid; gap: var(--esp-1); }

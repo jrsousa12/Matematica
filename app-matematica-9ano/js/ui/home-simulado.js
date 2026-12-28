@@ -4,23 +4,23 @@ import { iniciarMiniSimulado, abrirSimuladoCodigo } from '../motor/sessao-simula
 import { ehDesafio } from '../motor/sessao-desafio.js';
 import { lerCodigoDesafio } from '../motor/desafio.js';
 import { toast } from './comum.js';
-import { ICONES } from './icones.js';
+import { iconeIlustrado } from './icones-ilustrados.js';
+import { desenhoEstudo, azulejo } from './desenhos-estudo.js';
 
-const atalho = (icone, corpo) => `<section class="card atalho"><span class="atalho__icone">${ICONES[icone]}</span>
-  <div class="atalho__corpo pilha-sm">${corpo}</div></section>`;
+const cartaoTopo = (icone, titulo) => `<div class="cartao-topo">${azulejo(icone)}<h2 class="rotulo">${titulo}</h2></div>`;
 
 // r: resumoHome(); miniLivre: o mini desta semana ainda pode ser feito.
 export function cardMini(r, miniLivre) {
   if (r.semLiberacao || !r.podeMissao || r.sessaoEmAndamento) return '';
-  const titulo = '<span class="rotulo">Mini-simulado da semana</span>';
-  if (!miniLivre) return atalho('alvo', `${titulo}<p class="pequeno suave">Mini-simulado desta semana feito. Na segunda-feira tem outro.</p>`);
-  if (!r.sessoesHoje) {
-    return atalho('alvo', `${titulo}<p class="pequeno suave">10 questões das habilidades abertas, uma vez por semana.
-      Fica disponível depois da missão de hoje.</p>`);
-  }
-  return atalho('alvo', `${titulo}<p class="pequeno">10 questões das habilidades abertas, como numa prova: o resultado
-    aparece no fim. Concluiu, ganha +20 XP e +10 moedas.</p>
-    <button class="botao botao--secundario" data-simulado="mini">Fazer o mini-simulado</button>`);
+  const titulo = 'Mini-simulado da semana';
+  const aviso = (texto) => `<section class="card pilha-sm">${cartaoTopo(iconeIlustrado('alvo'), titulo)}<p class="pequeno suave">${texto}</p></section>`;
+  if (!miniLivre) return aviso('Mini-simulado desta semana feito. Na segunda-feira tem outro.');
+  if (!r.sessoesHoje) return aviso('10 questões das habilidades abertas, uma vez por semana. Fica disponível depois da missão de hoje.');
+  return `<section class="card pilha-sm">${azulejo(iconeIlustrado('alvo'), 'cena')}
+    <h2 class="rotulo">${titulo}</h2>
+    <p class="pequeno">Das habilidades abertas, como numa prova: o resultado aparece no fim.</p>
+    <div class="etiquetas"><span class="etiqueta">10 questões</span><span class="etiqueta">+20 XP</span><span class="etiqueta">+10 moedas</span></div>
+    <button class="botao" data-simulado="mini">Fazer o mini-simulado</button></section>`;
 }
 
 // Início (P3c): o mini só aparece na fileira quando dá para fazê-lo agora; o resto fica em Praticar > Simulado.
@@ -30,16 +30,16 @@ export function cardMiniHoje(r, miniLivre) {
 
 export function cardCodigo(r) {
   if (r.sessaoEmAndamento) return '';
-  return atalho('lapis', `<span class="rotulo">Simulado ou desafio com código</span>
+  return `<section class="card pilha-sm">${cartaoTopo(desenhoEstudo('bilhete'), 'Simulado ou desafio com código')}
     <form class="pilha-sm" id="form-simulado" novalidate>
-      <p class="pequeno">O professor passou um código (por exemplo S-7QK2-M9PA ou D-7QK2-M9PA)? Digite aqui para começar.</p>
-      <div class="campo">
+      <p class="pequeno suave">O professor passou um código? Digite aqui para começar.</p>
+      <div class="campo campo-codigo">
         <label for="codigo-simulado">Código</label>
-        <input id="codigo-simulado" name="codigo" autocomplete="off" autocapitalize="characters" placeholder="S-XXXX-XXXX ou D-XXXX-XXXX">
+        <input id="codigo-simulado" name="codigo" autocomplete="off" autocapitalize="characters" placeholder="S-7QK2-M9PA">
         <span class="erro-campo" id="erro-simulado"></span>
       </div>
       <button class="botao botao--secundario" type="submit">Começar</button>
-    </form>`);
+    </form></section>`;
 }
 
 export function ligarSimulados(container, navegar) {

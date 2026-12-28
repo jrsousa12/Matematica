@@ -110,6 +110,9 @@
   --mini-fundo: #e3f6fd; --mini-grade: #bfe6f5; --mini-traco: #0a0e33;
   --mini-noite-1: #1b1f6b; --mini-noite-2: #3a1d86;
 
+  /* Área da habilidade: fundo do símbolo (js/ui/simbolos-habilidade.js) */
+  --area-n: #5ef0ff; --area-a: #a78bff; --area-g: #4fd68c; --area-m: #ff9a5c; --area-e: #ffd23f;
+
   /* Laboratórios reformados (js/ui/labs/) */
   --lab-agora: #ffc21a; --lab-prato: #eef1fa; --lab-linha: #8791b8;
   --lab-massa: #e0a052; --lab-borda: #a8641f; --lab-queijo: #ffd667; --lab-tomate: #d8452e;

@@ -14,7 +14,7 @@ ok(await page.locator('#topo-voltar').isHidden(), 'Início sem seta');
 await P.abrir('#/praticar');
 await page.waitForSelector('#t-praticar');
 const icone = await page.locator('.blocos-dupla .bloco-aba__icone').first().boundingBox();
-ok(Math.round(icone.width) === 48 && Math.round(icone.height) === 48, 'ícone do cartão menor é quadrado');
+ok(Math.round(icone.width) === 60 && Math.round(icone.height) === 60, 'ícone do cartão menor é quadrado');
 for (const [rota, volta] of [['caderno', 'praticar'], ['glossario', 'estudar'], ['album', 'perfil'], ['praticar/relampago', 'praticar'], ['loja', 'perfil'], ['habilidade/9N1.1', 'mapa'], ['estudar/licoes', 'estudar']]) {
   await P.abrir('#/' + rota);
   await page.waitForSelector('#topo-voltar:visible');

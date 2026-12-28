@@ -25,6 +25,11 @@ ok(await page.locator('.no__nome--esquerda').count() > 0 && await page.locator('
 // ---- Estados, balão e astronauta
 ok(await page.locator('.no--agora').count() === 1, 'uma bolinha de agora');
 ok(await page.locator('.no--fechada').count() > 0 && await page.locator('.no--aberta, .no--pratica, .no--agora').count() > 0, 'há bolinhas abertas e fechadas');
+// U3: cada habilidade com o seu símbolo; a situação vai no selo do canto
+const desenhos = await page.locator('.no[data-no^="9"]').evaluateAll((bs) => bs.map((b) => b.querySelector('.simbolo')?.innerHTML));
+ok(desenhos.length === 59 && desenhos.every(Boolean) && new Set(desenhos).size === 59, `59 símbolos diferentes na trilha (${new Set(desenhos).size})`);
+ok(await page.locator('.no--fechada:not(:has(.no__selo))').count() === 0 && await page.locator('.no--agora .no__selo, .no--aberta .no__selo').count() === 0, 'cadeado só nas fechadas');
+ok(await page.locator('.no--chefao_fechado .no__chefao').count() > 0, 'o chefão usa o escudo ilustrado');
 ok(await page.locator('.no__balao').innerText() === 'COMEÇAR', 'balão COMEÇAR na bolinha de agora');
 ok(await page.locator('.trilha-mascote svg').count() === 1, 'o astronauta aparece ao lado da bolinha de agora');
 const caixa = await page.locator('.no--agora').boundingBox();
@@ -48,6 +53,8 @@ for (const width of [320, 360, 390]) {
     [caixa.style.cssText, astro.className, nome.className] = antes;
     return erros;
   }));
+  const cortados = await page.locator(foco + '.no__nome').evaluateAll((ns) => ns.filter((n) => n.scrollWidth > n.clientWidth + 1).map((n) => n.textContent));
+  ok(cortados.length === 0, `${width}px: nenhum nome cortado de lado (${cortados.join(', ') || 'nenhum'})`);
 }
 await page.setViewportSize({ width: 390, height: 800 });
 ok(fora.length === 0, `o astronauta e o nome cabem na tela em toda a curva (${fora.join('; ') || 'todas'})`);

@@ -25,10 +25,10 @@ export function trocarModo(comum) {
 // Cartão "Modo de teste" das Configurações (só no tester).
 export function cartaoModoTeste(teste = EM_TESTE, comum = MODO_COMUM) {
   if (!teste) return '';
-  const botao = (modo, texto, ligado) => `<button type="button" class="botao botao--secundario botao--compacto" data-modo-teste="${modo}" aria-pressed="${ligado}">${texto}</button>`;
+  const botao = (modo, texto, ligado) => `<button type="button" data-modo-teste="${modo}" aria-pressed="${ligado}">${texto}</button>`;
   return `<section class="card pilha-sm grade-2__inteiro"><h2>Modo de teste</h2>
     <p class="pequeno suave">Cada modo guarda o seu próprio progresso. Trocar não apaga nada.</p>
-    <div class="opcoes-letra opcoes-2" role="group" aria-label="Modo de teste">${botao('tudo', 'Tudo liberado', !comum)}${botao('comum', 'Aluno começando', comum)}</div></section>`;
+    <div class="meta-barra" role="group" aria-label="Modo de teste">${botao('tudo', 'Tudo liberado', !comum)}${botao('comum', 'Aluno começando', comum)}</div></section>`;
 }
 
 export function ligarModoTeste(container) {

@@ -26,6 +26,7 @@ await X.page.evaluate(async () => { // libera tudo para os jogos
 await X.page.evaluate(() => { location.hash = '#/jogos'; }); // sem recarregar: o calendário do arquivo voltaria
 await X.page.waitForSelector('#t-jogos');
 await X.page.click('a[data-jogo=pistas]');
+await X.page.click('[data-comecar]');
 await X.page.waitForSelector('[data-pista]');
 const rotulos = (await X.page.locator('[data-opcao]').allTextContents()).map((x) => x.trim()).sort().join('|');
 const item = pistas.find((i) => [...i.opcoes].sort().join('|') === rotulos);
@@ -101,6 +102,10 @@ await direto.waitForFunction(() => location.hash === '#/praticar');
 ok(true, 'jogos aberto direto: a seta vai para Praticar');
 await direto.click('a[href="#/jogos"]').catch(() => direto.evaluate(() => { location.hash = '#/jogos'; }));
 await direto.waitForSelector('a[data-jogo=pistas]');
+await direto.evaluate(async () => {
+  const { salvarCalendario } = await import('./js/db/hab-repo.js');
+  await salvarCalendario({ versao: 'teste', habilidades: [] });
+});
 await direto.click('a[data-jogo=pistas]');
 await direto.waitForSelector('text=Este jogo abre em breve');
 ok(true, '"Qual é?" sem habilidade liberada avisa');

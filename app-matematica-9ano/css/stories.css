@@ -16,7 +16,7 @@
   display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%;
   background: var(--cor-lousa-2); border: 3px solid var(--cor-lousa-1); color: var(--story-sobre);
 }
-.story__icone { width: 26px; height: 26px; }
+.story__icone { width: 42px; height: 42px; }
 .story:focus-visible, .sv__fechar:focus-visible, .sv__cta:focus-visible, .sv__depois:focus-visible, .sv__lado:focus-visible {
   outline: 3px solid var(--story-sobre); outline-offset: 2px;
 }
@@ -39,12 +39,12 @@ body.sv-aberto { overflow: hidden; }
 .sv__barras b { display: block; width: 0; height: 100%; background: var(--story-sobre); transition: width 0.1s linear; }
 .sv__cab { display: flex; align-items: center; gap: var(--esp-3); margin-top: var(--esp-3); position: relative; z-index: 7; }
 .sv__cab .story__anel { width: 40px; height: 40px; padding: 2px; }
-.sv__cab .story__icone { width: 18px; height: 18px; }
+.sv__cab .story__icone { width: 24px; height: 24px; }
 .sv__cab b { display: block; font-size: var(--texto-md); }
 .sv__sub { display: block; font-size: var(--texto-xs); opacity: 0.85; }
 .sv__fechar { margin-left: auto; background: none; border: 0; color: inherit; font-size: 2rem; line-height: 1; padding: 0 var(--esp-2); cursor: pointer; min-width: 44px; min-height: 44px; }
 .sv__corpo { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: var(--esp-4); padding: 0 var(--esp-2); }
-.sv__glifo { width: 84px; height: 84px; stroke-width: 1.8; }
+.sv__glifo { width: 112px; height: 112px; }
 .sv__corpo h2 { font-size: 1.75rem; line-height: 1.15; text-wrap: balance; }
 .sv__corpo p { font-size: 1.125rem; line-height: 1.4; text-wrap: pretty; }
 .sv__dados { display: flex; gap: var(--esp-2); width: 100%; }

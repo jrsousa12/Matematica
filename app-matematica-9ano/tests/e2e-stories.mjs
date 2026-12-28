@@ -82,7 +82,7 @@ ok(await page.evaluate(() => window.__pediu) === true, 'instalar com o pedido do
 
 // ---- Ação do fim: desafio leva à questão; "Agora não" tira o instalar
 await acionarStory(page, 'desafio');
-await page.waitForTimeout(500);
+await page.waitForURL(/pratica/, { timeout: 10000 }).catch(() => {}); // computador cheio demora mais
 ok(page.url().includes('pratica'), 'o botão do story do desafio começa o desafio');
 await P.abrir('#/inicio');
 await page.click('[data-story="instalar"]'); await page.click('.sv__depois');

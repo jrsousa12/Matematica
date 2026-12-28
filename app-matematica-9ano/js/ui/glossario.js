@@ -3,11 +3,12 @@
 import { carregarGlossario } from '../util/extras.js';
 import { buscarTermos } from '../motor/glossario.js';
 import { esc, NOME_BIMESTRE } from './comum.js';
+import { simboloHabilidade } from './simbolos-habilidade.js';
 
-const cartao = (t) => `<li class="card pilha-sm glossario__termo" id="termo-${esc(t.id)}">
-  <span class="rotulo">${NOME_BIMESTRE[t.bimestre] ?? ''}</span>
-  <h2>${esc(t.termo)}</h2><p>${t.definicao}</p>
-  ${t.exemplo ? `<p class="pequeno"><strong>Exemplo:</strong> ${t.exemplo}</p>` : ''}</li>`;
+const cartao = (t) => `<li class="card glossario__termo" id="termo-${esc(t.id)}">
+  ${simboloHabilidade(t.habilidade)}<div class="glossario__corpo">
+  <h2>${esc(t.termo)}</h2><span class="etiqueta">${NOME_BIMESTRE[t.bimestre] ?? ''}</span><p>${t.definicao}</p>
+  ${t.exemplo ? `<p class="pequeno exemplo"><strong>Exemplo:</strong> ${t.exemplo}</p>` : ''}</div></li>`;
 
 export async function render(container, params = []) {
   const termos = await carregarGlossario();

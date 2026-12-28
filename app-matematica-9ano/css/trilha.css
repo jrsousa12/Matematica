@@ -41,7 +41,7 @@
 .trilha-faixa--botao[aria-expanded="true"] .trilha-faixa__seta { transform: rotate(180deg); }
 .trilha-nos { display: grid; gap: 14px; padding: var(--esp-4) 0 var(--esp-2); }
 
-/* Bolinha: 62 px (74 a de agora), nome ao lado e S pela variável --x (afastamento do centro) */
+/* Símbolo da habilidade: 62 px (76 a de agora), nome ao lado e S pela variável --x (afastamento do centro) */
 .no-linha { display: flex; justify-content: center; }
 .no-caixa { position: relative; transform: translateX(calc(var(--x, 0) * var(--escala-s, 1) * 1px)); }
 /* Com o astronauta ao lado, a bolinha só se afasta do centro até onde ele ainda cabe na tela (metade da bolinha + astronauta) */
@@ -49,22 +49,14 @@
 .no-caixa { --larg-astro: 96px; }
 .no-caixa:has(.trilha-mascote--par) { --larg-astro: min(144px, 50vw - 34px); }
 .no {
-  --cor: var(--ic-cinza);
-  display: grid; place-items: center; width: 62px; height: 56px; border-radius: 50%; border: 0; cursor: pointer;
-  color: #fff; background: var(--cor); box-shadow: 0 6px 0 color-mix(in srgb, var(--cor) 62%, black);
-  transition: transform 0.12s;
+  position: relative; display: grid; place-items: center; width: 62px; height: 62px; padding: 0; border: 0; border-radius: 18px;
+  background: none; cursor: pointer; transition: transform 0.12s;
 }
-.no:active { transform: translateY(4px); box-shadow: 0 2px 0 color-mix(in srgb, var(--cor) 62%, black); }
-.no svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
-.no--feito { --cor: var(--cor-ouro); }
-.no--ouro { --cor: var(--cor-ouro); } .no--ouro svg, .no--agora svg { fill: currentColor; }
-.no--pratica { --cor: var(--cor-primaria-forte); }
-.no--aberta { --cor: var(--ic-ciano); }
-.no--fechada, .no--chefao_fechado { --cor: var(--ic-cinza); opacity: 0.75; }
-.no--chefao { --cor: var(--cor-errado-vivo); }
-.no--chefao_feito { --cor: var(--cor-ouro); }
-.no--agora { --cor: var(--cor-certo-vivo); width: 74px; height: 66px; outline: 6px solid color-mix(in srgb, var(--cor-certo-vivo) 30%, transparent); outline-offset: 6px; }
-.no--agora svg { width: 32px; height: 32px; }
+.no:active { transform: translateY(4px); }
+.no .simbolo, .no .no__chefao { width: 100%; height: 100%; }
+.no .no__selo { position: absolute; right: -7px; bottom: -5px; width: 26px; height: 26px; }
+.no--fechada .simbolo, .no--chefao_fechado .no__chefao { filter: grayscale(1); opacity: 0.6; }
+.no--agora { width: 76px; height: 76px; border-radius: 24px; outline: 5px solid var(--cor-certo-vivo); outline-offset: 3px; }
 .no:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 4px; }
 
 .no__nome {
@@ -96,7 +88,7 @@
 .trilha-mascote--direita { left: calc(100% - 8px); }
 .no-linha:has(.no--agora) { padding-top: 34px; }
 
-@media (max-width: 360px) { .trilha-s { --escala-s: 0.72; } .no__nome { max-width: min(6.5rem, calc(50vw - 72px)); } }
+@media (max-width: 360px) { .trilha-s { --escala-s: 0.72; } .no__nome { max-width: min(6.5rem, calc(50vw - 64px)); } }
 
 /* Folha de toque: embaixo no celular, ao lado no computador */
 .folha-no { position: fixed; inset: 0; z-index: 30; display: flex; align-items: flex-end; justify-content: center; }

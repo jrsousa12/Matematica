@@ -6,11 +6,12 @@ import { dadosFicha } from '../motor/ficha.js';
 import { agruparColinhas } from '../motor/colinhas.js';
 import { corpoFicha } from './ficha-corpo.js';
 import { esc, NOME_BIMESTRE } from './comum.js';
+import { cabecaHabilidade } from './simbolos-habilidade.js';
 import { contarMissao } from '../db/missoes-repo.js';
 import { mostrarBausPendentes } from './bau.js';
 
-const habilidadeHtml = (h) => `<li><details class="erro-caderno">
-  <summary>${esc(h.codigo)} · ${esc(h.titulo)}</summary>
+const habilidadeHtml = (h) => `<li><details class="erro-caderno colinha">
+  <summary>${cabecaHabilidade(h.codigo, h.titulo)}</summary>
   <div class="pilha-sm">${h.licoes.map((l) => `<h3>${esc(l.titulo)}</h3>${corpoFicha(dadosFicha(l))}`).join('')}
     <a class="botao botao--fantasma botao--compacto" href="#/ficha/${esc(h.codigo)}">Abrir a ficha</a></div></details></li>`;
 

@@ -2,6 +2,10 @@
 
 import { ACABAMENTOS } from '../motor/acabamentos.js';
 import { escolherAcabamento } from '../db/acabamentos-repo.js';
+import { ICONES_CEU } from './icones-ceu.js';
+
+// Desenho na grade; o que falta leva o cadeado no canto.
+export const htmlQuadro = (imagem, ganha) => `<span class="figurinha__quadro">${imagem}${ganha ? '' : ICONES_CEU.cadeado}</span>`;
 
 export const htmlNiveis = (nivel) => (nivel
   ? `<span class="niveis" aria-hidden="true">${ACABAMENTOS.map((a) => `<i${a.nivel <= nivel ? ' class="niveis--sim"' : ''}></i>`).join('')}</span>` : '');

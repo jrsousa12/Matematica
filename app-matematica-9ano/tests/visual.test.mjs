@@ -37,3 +37,17 @@ test('P1e: Arquipélago só no app de teste; avisos sem localStorage não aparec
   assert.equal(mostrarAvisoVisuais(true), false, 'sem localStorage');
   assert.doesNotThrow(() => marcarAvisoPassagem());
 });
+
+test('armazenamento bloqueado: letra, tema e céu caem no padrão', async () => {
+  const { lerLetra, lerTema } = await import('../js/db/preferencias.js');
+  const { lerCeu } = await import('../js/db/preferencias.js');
+  const antes = globalThis.localStorage;
+  globalThis.localStorage = { getItem: () => { throw new Error('bloqueado'); }, setItem: () => {} };
+  try {
+    assert.equal(lerLetra(), 'normal');
+    assert.equal(lerTema(), 'auto');
+    assert.equal(lerCeu(), 'escuro');
+  } finally {
+    if (antes === undefined) delete globalThis.localStorage; else globalThis.localStorage = antes;
+  }
+});

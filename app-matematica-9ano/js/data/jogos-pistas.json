@@ -1,6 +1,6 @@
 {
  "versao": "2027.0.1",
- "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha).",
+ "nota": "Revisado e aprovado pelo professor em 17/12/2026 (F8.6). Cada item tem uma habilidade (só aparece depois que ela é liberada), 3 pistas da mais vaga à mais clara e 4 opções; a PRIMEIRA opção é a certa (o app embaralha). J1 (1º bimestre, 27/12/2026): o que é das habilidades 9N2.1, 9N1.1, 9N1.2, 9N1.7, 9N1.8, 9N2.3, 9N1.11 e 9N2.4 aguarda a revisão do professor com o Gemini (materiais/lotes/jogos-1bim.md). J4 (2º bimestre, 27/12/2026): o que é das habilidades 9N1.10, 9M2.1, 9A2.2, 9A1.3, 9A1.2, 9A2.3, 9A2.1, 9N2.2, 9E2.4, 9E1.2, 9E2.1, 9E1.5 e 9E1.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-2bim.md). J5 (3º bimestre, 27/12/2026): o que é das habilidades 9G1.9, 9G1.10, 9G1.5, 9G2.3, 9M2.2, 9G2.5, 9G2.6, 9G2.4, 9G1.8, 9G2.7, 9G1.2, 9G1.3 e 9M2.4 aguarda a revisão com o Gemini (materiais/lotes/jogos-3bim.md). J6 (4º bimestre, 27/12/2026): o que é das habilidades 9G2.8, 9G1.1, 9G2.1, 9A1.5, 9A2.5, 9A1.6, 9A1.7, 9A2.4, 9G2.2, 9E1.1, 9E1.3, 9E2.3 e 9E2.2 aguarda a revisão com o Gemini (materiais/lotes/jogos-4bim.md).",
  "itens": [
   {
    "id": "raiz2", "habilidade": "9N1.3", "pergunta": "Que número sou eu?",
@@ -85,6 +85,570 @@
    "pistas": ["Sou a raiz de uma equação do 1º grau.", "Sou maior que 3 e menor que 5.", "Se me multiplicarem por 3 e somarem 2, o resultado é 14."],
    "opcoes": ["4", "3", "5", "12"],
    "porque": "3x + 2 = 14 dá 3x = 12 e x = 4. Conferindo: 3 · 4 + 2 = 14."
+  },
+  {
+   "id": "troco", "habilidade": "9N2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o resultado de uma conta com compra.", "Sou o troco de R$ 50,00.", "A compra foram 3 cadernos de R$ 12,00."],
+   "opcoes": ["14", "36", "38", "26"],
+   "porque": "3 × 12 = 36 e 50 − 36 = 14."
+  },
+  {
+   "id": "ordem", "habilidade": "9N2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o resultado de uma expressão.", "Nela há soma e multiplicação.", "A expressão é 4 + 6 × 3."],
+   "opcoes": ["22", "30", "13", "42"],
+   "porque": "A multiplicação vem antes: 4 + 18 = 22."
+  },
+  {
+   "id": "decimos", "habilidade": "9N1.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou menor que 1.", "Tenho duas casas depois da vírgula.", "Meu nome é \"nove centésimos\"."],
+   "opcoes": ["0,09", "0,9", "0,009", "9,00"],
+   "porque": "Centésimos ocupam a segunda casa: 0,09."
+  },
+  {
+   "id": "inteiros", "habilidade": "9N1.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou maior que 4 e menor que 5.", "Tenho uma parte inteira e décimos.", "Sou \"quatro inteiros e três décimos\"."],
+   "opcoes": ["4,3", "4,03", "3,4", "43"],
+   "porque": "4 inteiros e 3 décimos se escreve 4,3."
+  },
+  {
+   "id": "compor", "habilidade": "9N1.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um número decimal.", "Tenho 2 unidades e nenhum décimo.", "Sou 2 + 0,05."],
+   "opcoes": ["2,05", "2,5", "0,25", "2,005"],
+   "porque": "5 centésimos ficam na segunda casa: 2,05."
+  },
+  {
+   "id": "milesimo", "habilidade": "9N1.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um algarismo do número 8,421.", "Fico à direita da vírgula.", "Ocupo a ordem dos centésimos."],
+   "opcoes": ["2", "4", "1", "8"],
+   "porque": "4 são os décimos, 2 os centésimos e 1 os milésimos."
+  },
+  {
+   "id": "tresquartos", "habilidade": "9N1.7", "pergunta": "Que fração sou eu?",
+   "pistas": ["Sou menor que 1 inteiro.", "Represento uma figura com 4 partes iguais.", "Três dessas partes estão pintadas."],
+   "opcoes": ["3/4", "1/4", "4/3", "3/7"],
+   "porque": "3 partes pintadas de um total de 4: 3/4."
+  },
+  {
+   "id": "sobra", "habilidade": "9N1.7", "pergunta": "Que fração sou eu?",
+   "pistas": ["Sou a parte que sobrou de uma barra.", "A barra tinha 10 quadradinhos iguais.", "Foram comidos 3 quadradinhos."],
+   "opcoes": ["7/10", "3/10", "7/3", "3/7"],
+   "porque": "Sobraram 10 − 3 = 7 de 10 quadradinhos."
+  },
+  {
+   "id": "irredutivel", "habilidade": "9N1.8", "pergunta": "Que fração sou eu?",
+   "pistas": ["Sou equivalente a 12/18.", "Não dá para me simplificar mais.", "Meu denominador é 3."],
+   "opcoes": ["2/3", "4/6", "1/3", "3/2"],
+   "porque": "12/18 dividido por 6 em cima e embaixo dá 2/3."
+  },
+  {
+   "id": "vinte", "habilidade": "9N1.8", "pergunta": "Que número falta?",
+   "pistas": ["Sou o numerador de uma fração equivalente a 4/5.", "A fração tem denominador 20.", "O 5 virou 20 multiplicando por 4."],
+   "opcoes": ["16", "19", "4", "25"],
+   "porque": "4/5 = 16/20, pois os dois foram multiplicados por 4."
+  },
+  {
+   "id": "desconto", "habilidade": "9N2.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um preço em reais, depois de um desconto.", "O preço era R$ 120,00.", "O desconto foi de 25%."],
+   "opcoes": ["90", "95", "30", "150"],
+   "porque": "25% de 120 é 30, e 120 − 30 = 90."
+  },
+  {
+   "id": "dezporcento", "habilidade": "9N2.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma porcentagem.", "Represento a mesma parte que 3/10.", "Sou três vezes 10%."],
+   "opcoes": ["30%", "3%", "33%", "310%"],
+   "porque": "3/10 = 30/100 = 30%."
+  },
+  {
+   "id": "parprimo", "habilidade": "9N1.11", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um número natural.", "Sou primo.", "Sou o único primo par."],
+   "opcoes": ["2", "1", "4", "3"],
+   "porque": "2 é primo e par; 1 não é primo nem composto."
+  },
+  {
+   "id": "fatorado", "habilidade": "9N1.11", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um número composto.", "Meus fatores primos são só 2 e 3.", "Sou 2 × 2 × 3."],
+   "opcoes": ["12", "18", "7", "24"],
+   "porque": "2 × 2 × 3 = 12."
+  },
+  {
+   "id": "mmc", "habilidade": "9N2.4", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um múltiplo de 6.", "Também sou múltiplo de 8.", "Sou o menor deles, fora o zero."],
+   "opcoes": ["24", "48", "2", "14"],
+   "porque": "MMC(6, 8) = 24."
+  },
+  {
+   "id": "mdc", "habilidade": "9N2.4", "pergunta": "Que número sou eu?",
+   "pistas": ["Divido 20 sem deixar resto.", "Também divido 30 sem deixar resto.", "Sou o maior número que faz isso."],
+   "opcoes": ["10", "5", "60", "2"],
+   "porque": "MDC(20, 30) = 10."
+  },
+  {
+   "id": "dizima3", "habilidade": "9N1.10", "pergunta": "Que fração sou eu?",
+   "pistas": ["Na forma decimal, nunca termino.", "Meu período é o algarismo 4.", "Sou 0,444..."],
+   "opcoes": ["4/9", "4/10", "4/99", "9/4"],
+   "porque": "Período de um algarismo: 4/9."
+  },
+  {
+   "id": "dizima6", "habilidade": "9N1.10", "pergunta": "Que fração sou eu?",
+   "pistas": ["Sou uma dízima periódica na forma decimal.", "Sou menor que 1/2.", "Sou 0,121212..."],
+   "opcoes": ["4/33", "12/100", "12/9", "1/12"],
+   "porque": "12/99, simplificado por 3, é 4/33."
+  },
+  {
+   "id": "metros", "habilidade": "9M2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de metros.", "Sou maior que 1000.", "Valho o mesmo que 2,5 km."],
+   "opcoes": ["2500", "250", "25 000", "1025"],
+   "porque": "2,5 × 1000 = 2500 m."
+  },
+  {
+   "id": "minutos", "habilidade": "9M2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de minutos.", "Sou maior que 100.", "Valho o mesmo que 2 h 15 min."],
+   "opcoes": ["135", "215", "150", "120"],
+   "porque": "2 × 60 + 15 = 135."
+  },
+  {
+   "id": "valor1", "habilidade": "9A2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o valor de uma expressão.", "A expressão é 3x − 4.", "Aqui x vale 5."],
+   "opcoes": ["11", "31", "4", "19"],
+   "porque": "3 · 5 − 4 = 11."
+  },
+  {
+   "id": "valor2", "habilidade": "9A2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o valor de uma expressão com quadrado.", "A expressão é x² + 1.", "Aqui x vale −3."],
+   "opcoes": ["10", "−8", "−5", "7"],
+   "porque": "(−3)² + 1 = 10."
+  },
+  {
+   "id": "termo10", "habilidade": "9A1.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um termo de uma sequência.", "A sequência é 2, 4, 6, 8...", "Sou o 10º termo."],
+   "opcoes": ["20", "18", "10", "22"],
+   "porque": "O termo de posição n é 2n: 2 · 10 = 20."
+  },
+  {
+   "id": "regra", "habilidade": "9A1.3", "pergunta": "Que expressão sou eu?",
+   "pistas": ["Dou o termo de posição n de uma sequência.", "A sequência é 3, 5, 7, 9...", "Ela cresce de 2 em 2 e começa em 3."],
+   "opcoes": ["2n + 1", "n + 2", "3n", "2n − 1"],
+   "porque": "Para n = 1 dá 3 e para n = 2 dá 5."
+  },
+  {
+   "id": "equacao1", "habilidade": "9A1.2", "pergunta": "Que equação sou eu?",
+   "pistas": ["Represento um problema sobre um número x.", "Falo do triplo dele.", "O triplo de x, menos 5, dá 16."],
+   "opcoes": ["3x − 5 = 16", "3(x − 5) = 16", "5 − 3x = 16", "x/3 − 5 = 16"],
+   "porque": "O triplo é 3x, e depois tira-se 5."
+  },
+  {
+   "id": "desig", "habilidade": "9A1.2", "pergunta": "Que sentença sou eu?",
+   "pistas": ["Falo de uma quantidade q de ingressos.", "Há um limite de 50.", "Podem ser vendidos no máximo 50 ingressos."],
+   "opcoes": ["q ≤ 50", "q ≥ 50", "q < 50", "q = 50"],
+   "porque": "\"No máximo\" inclui o 50."
+  },
+  {
+   "id": "sist1", "habilidade": "9A2.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o maior de dois números.", "A soma dos dois é 30.", "A diferença entre eles é 8."],
+   "opcoes": ["19", "11", "22", "15"],
+   "porque": "19 + 11 = 30 e 19 − 11 = 8."
+  },
+  {
+   "id": "sist2", "habilidade": "9A2.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um número de galinhas.", "No quintal há galinhas e coelhos, 10 animais.", "No total são 28 patas."],
+   "opcoes": ["6", "4", "8", "14"],
+   "porque": "6 galinhas e 4 coelhos: 12 + 16 = 28 patas."
+  },
+  {
+   "id": "regra3", "habilidade": "9A2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um preço em reais.", "4 cadernos iguais custam R$ 24,00.", "Sou o preço de 7 cadernos."],
+   "opcoes": ["42", "27", "168", "48"],
+   "porque": "Cada um custa 6: 7 × 6 = 42."
+  },
+  {
+   "id": "inversa", "habilidade": "9A2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de dias.", "3 pedreiros fazem um muro em 8 dias.", "Sou o tempo de 6 pedreiros no mesmo ritmo."],
+   "opcoes": ["4", "16", "11", "2"],
+   "porque": "O dobro de pedreiros leva a metade: 4 dias."
+  },
+  {
+   "id": "senhas", "habilidade": "9N2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de combinações.", "Há 5 camisas e 3 bermudas.", "Conto os conjuntos de uma camisa e uma bermuda."],
+   "opcoes": ["15", "8", "53", "30"],
+   "porque": "5 × 3 = 15."
+  },
+  {
+   "id": "anagrama", "habilidade": "9N2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de ordens.", "São 4 pessoas diferentes.", "Conto os modos de formar fila com todas."],
+   "opcoes": ["24", "4", "16", "10"],
+   "porque": "4 × 3 × 2 × 1 = 24."
+  },
+  {
+   "id": "provdado", "habilidade": "9E2.4", "pergunta": "Que probabilidade sou eu?",
+   "pistas": ["Sou a chance de um resultado no dado.", "O resultado é maior que 2.", "Valem 3, 4, 5 e 6."],
+   "opcoes": ["2/3", "1/2", "1/6", "4/10"],
+   "porque": "4 faces em 6: 4/6 = 2/3."
+  },
+  {
+   "id": "provurna", "habilidade": "9E2.4", "pergunta": "Que probabilidade sou eu?",
+   "pistas": ["Sou a chance de tirar uma bola azul.", "A urna tem 10 bolas.", "São 3 azuis e 7 vermelhas."],
+   "opcoes": ["30%", "3%", "70%", "43%"],
+   "porque": "3 em 10 = 30%."
+  },
+  {
+   "id": "setores", "habilidade": "9E1.2", "pergunta": "Que gráfico sou eu?",
+   "pistas": ["Sou usado para apresentar dados.", "Mostro partes de um todo.", "Sou um círculo dividido em fatias."],
+   "opcoes": ["Setores", "Linha", "Colunas", "Pictograma"],
+   "porque": "O gráfico de setores é o \"de pizza\"."
+  },
+  {
+   "id": "linha", "habilidade": "9E1.2", "pergunta": "Que gráfico sou eu?",
+   "pistas": ["Sou usado para apresentar dados.", "Mostro bem o que muda com o tempo.", "Ligo os pontos com segmentos."],
+   "opcoes": ["Linha", "Setores", "Colunas", "Tabela"],
+   "porque": "A linha mostra subidas e descidas."
+  },
+  {
+   "id": "totalvendas", "habilidade": "9E2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um total de vendas.", "Junto três dias: 12, 15 e 9.", "Sou a soma deles."],
+   "opcoes": ["36", "12", "15", "24"],
+   "porque": "12 + 15 + 9 = 36."
+  },
+  {
+   "id": "colunas", "habilidade": "9E2.1", "pergunta": "Que número sou eu?",
+   "pistas": ["Comparo duas colunas de um gráfico.", "Uma marca 80 e a outra 55.", "Sou quanto a maior passa da menor."],
+   "opcoes": ["25", "135", "35", "55"],
+   "porque": "80 − 55 = 25."
+  },
+  {
+   "id": "media5", "habilidade": "9E1.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a média de uma lista.", "A lista tem as notas 6, 7 e 8.", "Some e divida por 3."],
+   "opcoes": ["7", "21", "6", "8"],
+   "porque": "21 ÷ 3 = 7."
+  },
+  {
+   "id": "mediana5", "habilidade": "9E1.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a mediana de uma lista.", "A lista é 9, 2, 7, 4, 5.", "Coloque em ordem e pegue o do meio."],
+   "opcoes": ["5", "7", "4", "9"],
+   "porque": "Em ordem: 2, 4, 5, 7, 9."
+  },
+  {
+   "id": "amplitude", "habilidade": "9E1.4", "pergunta": "Que medida sou eu?",
+   "pistas": ["Ajudo a ler um conjunto de dados.", "Digo se os valores estão espalhados.", "Sou o maior valor menos o menor."],
+   "opcoes": ["Amplitude", "Média", "Moda", "Mediana"],
+   "porque": "Amplitude mede a distância entre os extremos."
+  },
+  {
+   "id": "moda", "habilidade": "9E1.4", "pergunta": "Que medida sou eu?",
+   "pistas": ["Ajudo a resumir dados.", "Sirvo até para dados que não são números, como cores.", "Sou o que mais se repete."],
+   "opcoes": ["Moda", "Média", "Mediana", "Amplitude"],
+   "porque": "Moda é o valor mais frequente."
+  },
+  {
+   "id": "paral", "habilidade": "9G1.9", "pergunta": "Que retas somos nós?",
+   "pistas": ["Somos duas retas de um mesmo plano.", "Mantemos sempre a mesma distância.", "Nunca nos cruzamos."],
+   "opcoes": ["Paralelas", "Perpendiculares", "Concorrentes", "Coincidentes"],
+   "porque": "Distância constante e nenhum ponto em comum: paralelas."
+  },
+  {
+   "id": "perp", "habilidade": "9G1.9", "pergunta": "Que retas somos nós?",
+   "pistas": ["Somos duas retas que se cruzam.", "No cruzamento há quatro ângulos.", "Todos eles medem 90°."],
+   "opcoes": ["Perpendiculares", "Paralelas", "Coincidentes", "Reversas"],
+   "porque": "Cruzamento em ângulo reto: perpendiculares."
+  },
+  {
+   "id": "colateral", "habilidade": "9G1.10", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a medida de um ângulo entre paralelas, em graus.", "O meu colateral interno mede 65°.", "Juntos somamos 180°."],
+   "opcoes": ["115", "65", "25", "125"],
+   "porque": "180 − 65 = 115."
+  },
+  {
+   "id": "alternos", "habilidade": "9G1.10", "pergunta": "Que ângulos somos nós?",
+   "pistas": ["Ficamos entre as duas paralelas.", "Estamos em lados opostos da transversal.", "Somos iguais e não temos o mesmo vértice."],
+   "opcoes": ["Alternos internos", "Colaterais internos", "Correspondentes", "Opostos pelo vértice"],
+   "porque": "Entre as paralelas e em lados opostos: alternos internos."
+  },
+  {
+   "id": "terceiro", "habilidade": "9G1.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um ângulo de um triângulo, em graus.", "Os outros dois medem 35° e 85°.", "Os três somam 180°."],
+   "opcoes": ["60", "120", "50", "240"],
+   "porque": "180 − 35 − 85 = 60."
+  },
+  {
+   "id": "externo", "habilidade": "9G1.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um ângulo externo de um triângulo, em graus.", "Os dois internos não vizinhos medem 40° e 75°.", "Sou a soma deles."],
+   "opcoes": ["115", "65", "245", "105"],
+   "porque": "40 + 75 = 115."
+  },
+  {
+   "id": "octogono", "habilidade": "9G2.3", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a soma dos ângulos internos de um polígono, em graus.", "Ele tem 8 lados.", "Ele se divide em 6 triângulos."],
+   "opcoes": ["1080", "1440", "360", "900"],
+   "porque": "6 × 180 = 1080."
+  },
+  {
+   "id": "mediana", "habilidade": "9G2.3", "pergunta": "Que segmento sou eu?",
+   "pistas": ["Parto de um vértice do triângulo.", "Chego ao lado oposto.", "Corto esse lado em duas partes iguais."],
+   "opcoes": ["Mediana", "Altura", "Bissetriz", "Mediatriz"],
+   "porque": "Vértice ao ponto médio: mediana."
+  },
+  {
+   "id": "cerca", "habilidade": "9M2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de metros de cerca.", "O terreno é um retângulo.", "Ele mede 12 m por 8 m."],
+   "opcoes": ["40", "96", "20", "32"],
+   "porque": "2 × (12 + 8) = 40."
+  },
+  {
+   "id": "ladoq", "habilidade": "9M2.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o lado de um quadrado, em cm.", "O perímetro dele é 36 cm.", "Os 4 lados são iguais."],
+   "opcoes": ["9", "6", "18", "144"],
+   "porque": "36 ÷ 4 = 9."
+  },
+  {
+   "id": "razao", "habilidade": "9G2.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a razão de semelhança entre dois triângulos.", "Um lado mede 4 cm no menor.", "O lado correspondente mede 12 cm no maior."],
+   "opcoes": ["3", "8", "16", "48"],
+   "porque": "12 ÷ 4 = 3."
+  },
+  {
+   "id": "sombra", "habilidade": "9G2.5", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a altura de uma árvore, em metros.", "Uma estaca de 1 m faz sombra de 2 m.", "Na mesma hora, a sombra da árvore mede 14 m."],
+   "opcoes": ["7", "28", "13", "15"],
+   "porque": "A altura é metade da sombra: 14 ÷ 2 = 7."
+  },
+  {
+   "id": "tales1", "habilidade": "9G2.6", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o valor de x num problema de paralelas.", "Numa transversal há os segmentos 6 e 9.", "Na outra há 8 e x."],
+   "opcoes": ["12", "11", "6,75", "5"],
+   "porque": "6/9 = 8/x, então x = 12."
+  },
+  {
+   "id": "tales2", "habilidade": "9G2.6", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o comprimento de um segmento.", "Três paralelas cortam duas transversais.", "Numa estão 5 e 15; na outra, x e 12."],
+   "opcoes": ["4", "36", "2", "22"],
+   "porque": "5/15 = x/12, então x = 4."
+  },
+  {
+   "id": "hip", "habilidade": "9G2.4", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a hipotenusa de um triângulo retângulo.", "Os catetos são 8 e 15.", "Sou a raiz de 289."],
+   "opcoes": ["17", "23", "13", "19"],
+   "porque": "64 + 225 = 289 = 17²."
+  },
+  {
+   "id": "cateto", "habilidade": "9G2.4", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou um cateto.", "A hipotenusa mede 13.", "O outro cateto mede 12."],
+   "opcoes": ["5", "1", "25", "11"],
+   "porque": "169 − 144 = 25 = 5²."
+  },
+  {
+   "id": "corda", "habilidade": "9G1.8", "pergunta": "Quem sou eu na circunferência?",
+   "pistas": ["Sou um segmento.", "Ligo dois pontos da circunferência.", "Passo pelo centro."],
+   "opcoes": ["Diâmetro", "Raio", "Arco", "Tangente"],
+   "porque": "A corda que passa pelo centro é o diâmetro."
+  },
+  {
+   "id": "tangente", "habilidade": "9G1.8", "pergunta": "Quem sou eu na circunferência?",
+   "pistas": ["Sou uma reta.", "Encosto na circunferência.", "Tenho um só ponto em comum com ela."],
+   "opcoes": ["Tangente", "Secante", "Corda", "Raio"],
+   "porque": "Um só ponto em comum: tangente."
+  },
+  {
+   "id": "pista", "habilidade": "9G2.7", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma distância em metros. Use π = 3.", "A pista é uma circunferência de raio 20 m.", "Dou uma volta completa nela."],
+   "opcoes": ["120", "60", "1200", "40"],
+   "porque": "2 × 3 × 20 = 120."
+  },
+  {
+   "id": "areac", "habilidade": "9G2.7", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou a área de um círculo, em m². Use π = 3.", "O diâmetro dele é 6 m.", "O raio é a metade disso."],
+   "opcoes": ["27", "108", "18", "9"],
+   "porque": "3 × 3² = 27."
+  },
+  {
+   "id": "arestas", "habilidade": "9G1.2", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de arestas.", "O sólido é um prisma.", "A base dele é um hexágono."],
+   "opcoes": ["18", "12", "8", "6"],
+   "porque": "6 + 6 + 6 = 18."
+  },
+  {
+   "id": "nomesol", "habilidade": "9G1.2", "pergunta": "Que sólido sou eu?",
+   "pistas": ["Tenho 5 faces.", "Tenho um só vértice no topo.", "Minha base é um quadrado."],
+   "opcoes": ["Pirâmide quadrada", "Prisma triangular", "Cubo", "Cone"],
+   "porque": "Base quadrada e 4 triângulos que se juntam no topo."
+  },
+  {
+   "id": "abre", "habilidade": "9G1.3", "pergunta": "Que sólido sou eu?",
+   "pistas": ["Posso ser aberto num molde plano.", "No molde há dois círculos.", "Há também um retângulo."],
+   "opcoes": ["Cilindro", "Cone", "Esfera", "Prisma triangular"],
+   "porque": "Duas bases circulares e a lateral retangular."
+  },
+  {
+   "id": "vistas", "habilidade": "9G1.3", "pergunta": "Que sólido sou eu?",
+   "pistas": ["Estou apoiado na minha base.", "De frente, pareço um triângulo.", "De cima, pareço um círculo."],
+   "opcoes": ["Cone", "Cilindro", "Pirâmide quadrada", "Esfera"],
+   "porque": "Só o cone tem essas duas vistas."
+  },
+  {
+   "id": "vbloco", "habilidade": "9M2.4", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou o volume de uma caixa, em cm³.", "Ela é um paralelepípedo.", "Mede 5 cm × 4 cm × 3 cm."],
+   "opcoes": ["60", "12", "47", "94"],
+   "porque": "5 × 4 × 3 = 60."
+  },
+  {
+   "id": "litros", "habilidade": "9M2.4", "pergunta": "Que número sou eu?",
+   "pistas": ["Sou uma quantidade de litros.", "A caixa d’água é um cubo.", "A aresta mede 1 m."],
+   "opcoes": ["1000", "100", "10", "1"],
+   "porque": "1 m³ = 1000 L."
+  },
+  {
+   "id": "medio", "habilidade": "9G2.8", "pergunta": "Que ponto é?",
+   "pistas": ["Está no meio de um segmento", "As pontas são (2, 2) e (8, 6)", "Faça a média de cada coordenada"],
+   "opcoes": ["(5, 4)", "(10, 8)", "(6, 4)", "(3, 2)"],
+   "porque": "(2 + 8) ÷ 2 = 5 e (2 + 6) ÷ 2 = 4."
+  },
+  {
+   "id": "quadrante3", "habilidade": "9G2.8", "pergunta": "Onde está o ponto?",
+   "pistas": ["Seu x é negativo", "Seu y é negativo", "É o ponto (−2, −7)"],
+   "opcoes": ["3º quadrante", "1º quadrante", "2º quadrante", "4º quadrante"],
+   "porque": "Com x e y negativos, o ponto fica no 3º quadrante."
+  },
+  {
+   "id": "espelho", "habilidade": "9G1.1", "pergunta": "Qual é a transformação?",
+   "pistas": ["Mantém o tamanho", "Inverte direita e esquerda", "Funciona como um espelho"],
+   "opcoes": ["Reflexão", "Translação", "Rotação", "Ampliação"],
+   "porque": "A reflexão espelha a figura em relação a um eixo."
+  },
+  {
+   "id": "deslizar", "habilidade": "9G1.1", "pergunta": "Qual é a transformação?",
+   "pistas": ["Mantém o tamanho", "Não gira nada", "A figura só desliza"],
+   "opcoes": ["Translação", "Rotação", "Reflexão", "Redução"],
+   "porque": "Na translação todos os pontos andam o mesmo tanto."
+  },
+  {
+   "id": "leste", "habilidade": "9G2.1", "pergunta": "Para onde estou olhando?",
+   "pistas": ["Comecei olhando para o Norte", "Virei só uma vez", "Girei 90° para a direita"],
+   "opcoes": ["Leste", "Oeste", "Sul", "Norte"],
+   "porque": "Do Norte, um quarto de volta à direita leva ao Leste."
+  },
+  {
+   "id": "escala", "habilidade": "9G2.1", "pergunta": "Quanto mede de verdade?",
+   "pistas": ["Está numa planta", "A escala é 1 : 200", "No desenho tem 3 cm"],
+   "opcoes": ["6 m", "600 m", "60 m", "3 m"],
+   "porque": "3 × 200 = 600 cm, ou seja, 6 m."
+  },
+  {
+   "id": "par", "habilidade": "9A1.5", "pergunta": "Qual par é solução?",
+   "pistas": ["A equação é x + y = 9", "O x vale 4", "Some os dois números do par"],
+   "opcoes": ["(4, 5)", "(4, 4)", "(9, 4)", "(5, 5)"],
+   "porque": "4 + 5 = 9."
+  },
+  {
+   "id": "cortey", "habilidade": "9A1.5", "pergunta": "Onde a reta corta o eixo y?",
+   "pistas": ["A equação é y = 3x + 2", "No eixo y o x vale zero", "Calcule 3 × 0 + 2"],
+   "opcoes": ["(0, 2)", "(2, 0)", "(0, 3)", "(0, 5)"],
+   "porque": "Com x = 0, y = 2."
+  },
+  {
+   "id": "corrida", "habilidade": "9A2.5", "pergunta": "Quanto custa a corrida?",
+   "pistas": ["Há uma taxa de R$ 6", "Cada km custa R$ 2", "A corrida teve 5 km"],
+   "opcoes": ["R$ 16", "R$ 40", "R$ 13", "R$ 32"],
+   "porque": "6 + 2 × 5 = 16."
+  },
+  {
+   "id": "lei", "habilidade": "9A2.5", "pergunta": "Qual é a expressão?",
+   "pistas": ["Há uma matrícula de R$ 50", "A mensalidade é de R$ 80", "m é o número de meses"],
+   "opcoes": ["50 + 80m", "80 + 50m", "130m", "50m + 80m"],
+   "porque": "A matrícula é paga uma vez; a mensalidade, m vezes."
+  },
+  {
+   "id": "consecutivos", "habilidade": "9A1.6", "pergunta": "Qual é a equação?",
+   "pistas": ["Fala de dois números seguidos", "O menor é x", "O produto deles é 42"],
+   "opcoes": ["x(x + 1) = 42", "x + (x + 1) = 42", "x² + 1 = 42", "2x + 1 = 42"],
+   "porque": "O produto de x por x + 1 é 42."
+  },
+  {
+   "id": "grau2", "habilidade": "9A1.6", "pergunta": "Qual é do 2º grau?",
+   "pistas": ["Tem uma incógnita", "O maior expoente é 2", "Não tem x³"],
+   "opcoes": ["x² − 4x = 0", "4x − 8 = 0", "x³ − x = 0", "2x + y = 1"],
+   "porque": "Só ela tem x² como maior potência."
+  },
+  {
+   "id": "delta", "habilidade": "9A1.7", "pergunta": "Quanto vale Δ?",
+   "pistas": ["A equação é x² − 5x + 6 = 0", "Use Δ = b² − 4ac", "b = −5, a = 1 e c = 6"],
+   "opcoes": ["1", "49", "−1", "11"],
+   "porque": "25 − 24 = 1."
+  },
+  {
+   "id": "raizes", "habilidade": "9A1.7", "pergunta": "Quais são as raízes?",
+   "pistas": ["A equação é do 2º grau", "É x² − 16 = 0", "Há duas, opostas"],
+   "opcoes": ["−4 e 4", "0 e 16", "Só 4", "−8 e 8"],
+   "porque": "(±4)² = 16."
+  },
+  {
+   "id": "terreno", "habilidade": "9A2.4", "pergunta": "Quanto mede o lado?",
+   "pistas": ["O terreno é quadrado", "A área é 144 m²", "Procure a raiz quadrada"],
+   "opcoes": ["12 m", "72 m", "36 m", "14 m"],
+   "porque": "12² = 144."
+  },
+  {
+   "id": "jardim", "habilidade": "9A2.4", "pergunta": "Qual é a largura?",
+   "pistas": ["O jardim é retangular", "O comprimento é o dobro da largura", "A área é 18 m²"],
+   "opcoes": ["3 m", "6 m", "9 m", "4,5 m"],
+   "porque": "3 × 6 = 18."
+  },
+  {
+   "id": "terceiro-lado", "habilidade": "9G2.2", "pergunta": "Qual lado serve?",
+   "pistas": ["Quero um triângulo", "Dois lados medem 3 e 7", "O terceiro tem de ficar entre 4 e 10"],
+   "opcoes": ["6", "4", "10", "12"],
+   "porque": "Só 6 é maior que 7 − 3 e menor que 7 + 3."
+  },
+  {
+   "id": "quadrado-regua", "habilidade": "9G2.2", "pergunta": "Que figura foi construída?",
+   "pistas": ["Tem quatro lados", "Todos medem 5 cm", "Todos os ângulos são retos"],
+   "opcoes": ["Quadrado", "Losango qualquer", "Retângulo de 5 por 10", "Trapézio"],
+   "porque": "Lados iguais e ângulos retos formam o quadrado."
+  },
+  {
+   "id": "discreta", "habilidade": "9E1.1", "pergunta": "Que tipo de variável é?",
+   "pistas": ["A resposta é um número", "Vem de contagem", "É o número de filhos"],
+   "opcoes": ["Quantitativa discreta", "Quantitativa contínua", "Qualitativa nominal", "Qualitativa ordinal"],
+   "porque": "Contagem dá valores inteiros."
+  },
+  {
+   "id": "amostra", "habilidade": "9E1.1", "pergunta": "Que nome se dá?",
+   "pistas": ["É um grupo de pessoas", "Faz parte de um grupo maior", "É quem responde à pesquisa no lugar de todos"],
+   "opcoes": ["Amostra", "População", "Censo", "Variável"],
+   "porque": "A amostra representa a população."
+  },
+  {
+   "id": "censo", "habilidade": "9E1.3", "pergunta": "Que pesquisa é?",
+   "pistas": ["Ninguém fica de fora", "Custa mais caro", "No Brasil, o IBGE faz uma dessas"],
+   "opcoes": ["Censo", "Pesquisa amostral", "Enquete", "Sorteio"],
+   "porque": "O censo ouve toda a população."
+  },
+  {
+   "id": "lampadas", "habilidade": "9E1.3", "pergunta": "Como pesquisar?",
+   "pistas": ["Uma fábrica quer saber quanto duram suas lâmpadas", "O teste queima a lâmpada", "São milhares de lâmpadas"],
+   "opcoes": ["Testar uma amostra", "Fazer um censo", "Perguntar aos clientes", "Testar só a primeira"],
+   "porque": "Um censo gastaria todas as lâmpadas."
+  },
+  {
+   "id": "primeiro", "habilidade": "9E2.3", "pergunta": "Qual é o passo?",
+   "pistas": ["Faz parte de uma pesquisa", "Vem antes de todos os outros", "Responde: o que quero descobrir?"],
+   "opcoes": ["Definir o objetivo", "Coletar os dados", "Fazer o gráfico", "Escrever a conclusão"],
+   "porque": "O objetivo orienta todo o resto."
+  },
+  {
+   "id": "questionario", "habilidade": "9E2.3", "pergunta": "O que é?",
+   "pistas": ["É usado na coleta", "Tem perguntas", "Quem é pesquisado responde nele"],
+   "opcoes": ["Questionário", "Gráfico", "Relatório", "Amostra"],
+   "porque": "O questionário registra as respostas."
+  },
+  {
+   "id": "metade", "habilidade": "9E2.2", "pergunta": "Quanto é o setor?",
+   "pistas": ["Está num gráfico de setores", "O ângulo é de 180°", "Ocupa metade do círculo"],
+   "opcoes": ["50%", "18%", "25%", "180%"],
+   "porque": "180 ÷ 360 = 0,5."
+  },
+  {
+   "id": "maior-queda", "habilidade": "9E2.2", "pergunta": "Em que mês houve a maior queda?",
+   "pistas": ["Janeiro 120 e fevereiro 150", "Março 180", "Abril 90"],
+   "opcoes": ["Abril", "Fevereiro", "Março", "Janeiro"],
+   "porque": "De 180 para 90 é a única queda."
   }
  ]
 }

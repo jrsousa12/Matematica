@@ -7,32 +7,44 @@ import { acabamentoAtual, acertosDoNivel, proximoDaCarta } from '../motor/acabam
 import { obterEscolhas } from '../db/acabamentos-repo.js';
 import { carregarCartas } from '../util/extras.js';
 import { desenhoCarta, enderecoCarta, cartaViva } from './cartas-svg.js';
-import { htmlNiveis, htmlEscolha, ligarEscolha } from './acabamento-escolha.js';
-import { esc, abrirModal, plural } from './comum.js';
+import { htmlNiveis, htmlEscolha, htmlQuadro, ligarEscolha } from './acabamento-escolha.js';
+import { esc, abrirModal, plural, formatarNumero } from './comum.js';
 import { formatarDiaBr } from '../util/datas.js';
 
 // Junta a cada carta o acabamento que aparece e o que falta para o próximo.
 const vestir = (lista, escolhas, acertos, doBau) => lista.map((c) => ({
-  ...c, acabamento: acabamentoAtual(c.nivel, escolhas[c.id]), proximo: proximoDaCarta(c.meta, acertos, doBau.includes(c.id))
+  ...c, acabamento: acabamentoAtual(c.nivel, escolhas[c.id]), proximo: proximoDaCarta(c.meta, acertos, doBau.includes(c.id)), acertos
 }));
 
+const faltam = (n) => (n === 1 ? 'Falta 1 acerto' : `Faltam ${formatarNumero(n)} acertos`);
+const barra = (acertos, meta) => `<div class="barra-progresso barra-carta" aria-hidden="true"><span style="width:${Math.round((acertos / meta) * 100)}%"></span></div>`;
+
 function textoProximo(c) {
-  if (!c.ganha) return `Chegue a ${c.meta} acertos no app para ganhar esta carta.`;
-  return c.proximo ? `${c.proximo.faltam === 1 ? 'Falta 1 acerto' : `Faltam ${c.proximo.faltam} acertos`} para o ${c.proximo.nome}.` : 'Você tem todos os acabamentos!';
+  if (!c.ganha) return `Chegue a ${formatarNumero(c.meta)} acertos no app para ganhar esta carta. ${faltam(c.meta - c.acertos)}.`;
+  return c.proximo ? `${faltam(c.proximo.faltam)} para o ${c.proximo.nome}.` : 'Você tem todos os acabamentos!';
 }
 
 function abrirCarta(c, naGrade) {
   const endereco = (id) => enderecoCarta(c, id);
   const vivo = (id) => cartaViva(c, id);
   const { el, fechar } = abrirModal(`<div class="pilha-sm centro carta-aberta">
-    <span class="rotulo">${c.ganha ? `${esc(c.tema)} · ${esc(c.epoca)}` : `${c.meta} acertos`}</span>
+    <span class="rotulo">${c.ganha ? `${esc(c.tema)} · ${esc(c.epoca)}` : `${formatarNumero(c.meta)} acertos`}</span>
     <div class="carta__desenho">${c.ganha ? vivo(c.acabamento) : desenhoCarta(c, null, 160)}</div><h2>${esc(c.ganha ? c.nome : 'Carta bloqueada')}</h2>
     ${c.ganha ? `<p class="pequeno">${esc(c.fato)}</p>` : ''}
     ${htmlEscolha({ nivel: c.nivel, atual: c.acabamento, endereco, condicao: (a) => `${acertosDoNivel(c.meta, a.nivel)} acertos` })}
-    <p class="pequeno suave">${textoProximo(c)}</p>
+    <p class="pequeno suave">${textoProximo(c)}</p>${c.ganha ? '' : barra(c.acertos, c.meta)}
     <button type="button" class="botao botao--fantasma botao--compacto" data-f>Fechar</button></div>`);
   el.querySelector('[data-f]').onclick = fechar;
   ligarEscolha(el, { chave: c.id, palco: el.querySelector('.carta__desenho'), vivo, naGrade, endereco, aoTrocar: (id) => { c.acabamento = id; } });
+}
+
+// No alto da coleção: a sombra da próxima carta e quanto falta para ela.
+function htmlProxima(prox, acertos) {
+  if (!prox) return `<section class="card pilha-sm"><h2>Você tem todas as cartas!</h2>
+    <p class="pequeno suave">São ${plural(acertos, 'acerto', 'acertos')}. Continue acertando para liberar os acabamentos Vitral e Metálico.</p></section>`;
+  return `<section class="card proxima-carta">${desenhoCarta(prox.carta, null, 92)}<div class="pilha-sm"><h2>Próxima carta</h2>
+    <p>${faltam(prox.faltam)}</p>${barra(acertos, prox.carta.meta)}
+    <p class="pequeno suave">${formatarNumero(acertos)} de ${formatarNumero(prox.carta.meta)}</p></div></section>`;
 }
 
 export async function renderCartas(container) {
@@ -44,12 +56,11 @@ export async function renderCartas(container) {
 
   container.innerHTML = `<div class="pilha">
     <h1 class="sr">Cartas colecionáveis</h1>
-    <section class="card pilha-sm"><strong>${ganhas} de ${lista.length} cartas</strong>
-      <p class="pequeno suave">Você tem ${plural(acertos, 'acerto', 'acertos')}. ${prox ? `Faltam ${prox.faltam} para a próxima carta.` : 'Você tem todas as cartas!'}
-      Continue acertando para liberar os acabamentos Vitral e Metálico.</p></section>
+    ${htmlProxima(prox, acertos)}
+    <div class="linha linha--entre"><h2>Sua coleção</h2><span class="pequeno suave" id="cartas-conta">${ganhas} de ${lista.length} cartas</span></div>
     <div class="album-grade">
       ${lista.map((c) => `<button type="button" class="figurinha clicavel ${c.ganha ? 'figurinha--colada' : 'figurinha--falta'}" data-c="${c.id}">
-        <span class="figurinha__num">${c.meta} acertos</span>${desenhoCarta(c, c.acabamento, 84)}${htmlNiveis(c.nivel)}
+        <span class="figurinha__num">${formatarNumero(c.meta)} acertos</span>${htmlQuadro(desenhoCarta(c, c.acabamento, 84), c.ganha)}${htmlNiveis(c.nivel)}
         <span class="figurinha__cod">${esc(c.ganha ? c.nome : 'Bloqueada')}</span></button>`).join('')}
     </div></div>`;
 

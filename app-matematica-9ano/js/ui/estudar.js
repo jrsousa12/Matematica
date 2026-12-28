@@ -31,11 +31,11 @@ export async function render(container, params = [], ctx = {}) {
     </section>
     <ul class="lista-simples pilha-sm" role="list" id="achados-estudar" hidden></ul>
     <div class="pilha aba-blocos" id="blocos-estudar">
-    ${bloco({ href: '#/estudar/licoes', icone: 'livro', cor: 'ciano', titulo: 'Lições', texto: 'Reveja as lições já abertas', id: 'bloco-licoes' })}
-    ${dupla(bloco({ href: '#/colinhas', icone: 'nota', cor: 'amarelo', titulo: 'Colinhas', texto: 'Fichas curtas das habilidades' }),
-    bloco({ href: '#/glossario', icone: 'letras', cor: 'roxo', titulo: 'Glossário', texto: 'Termos do ano' }))}
-    ${dupla(bloco({ href: '#/tabelas', icone: 'tabela', cor: 'verde', titulo: 'Tabelas', texto: 'Para consultar' }),
-    bloco({ href: '#/extras', icone: 'mais', cor: 'laranja', titulo: 'Extras', texto: 'Materiais para ler mais' }))}
+    ${bloco({ href: '#/estudar/licoes', icone: 'licoes', titulo: 'Lições', texto: 'Reveja as lições já abertas', id: 'bloco-licoes' })}
+    ${dupla(bloco({ href: '#/colinhas', icone: 'colinhas', titulo: 'Colinhas', texto: 'Fichas curtas das habilidades' }),
+    bloco({ href: '#/glossario', icone: 'glossario', titulo: 'Glossário', texto: 'Termos do ano' }))}
+    ${dupla(bloco({ href: '#/tabelas', icone: 'tabelas', titulo: 'Tabelas', texto: 'Para consultar' }),
+    bloco({ href: '#/extras', icone: 'extras', titulo: 'Extras', texto: 'Materiais para ler mais' }))}
     </div>
   </div>`;
   const campo = container.querySelector('#busca-estudar');

@@ -110,6 +110,7 @@ await rp.click('.barra-inferior a[data-aba="praticar"]'); await rp.waitForTimeou
 await rp.click('#bloco-relampago'); await rp.waitForSelector('#t-relampago');
 ok(await rp.textContent('#titulo-pagina') === 'Treino relâmpago' && await marcada(rp) === 'praticar', 'relâmpago: tela própria, com Praticar marcada');
 const codigos = await rp.$$eval('[data-hab]', (bs) => bs.map((b) => b.dataset.hab));
+ok(await rp.locator('.relampago-hab .simbolo').count() === codigos.length, 'relâmpago: cada habilidade com o seu símbolo');
 ok(codigos.length >= 2, `relâmpago: lista as habilidades abertas com questões rápidas (${codigos.length})`);
 ok(await rp.locator('.relampago-hab__marca').count() === 0, 'relâmpago: sem prática, nenhuma marcada como "Última praticada"');
 await R.gravar('respostas', [{ id: 'r-teste', sessao_id: 's0', questao_id: 'x', bloco_id: 'b', habilidade: codigos[1], respondida_em: '2027-02-28T10:00:00', correta: true }]);
@@ -152,7 +153,7 @@ ok((await bp.textContent('#conta-estudar')).includes('resultado'), 'busca: diz q
 await buscar('juros compostos');
 ok((await bp.getAttribute('#achados-estudar a', 'href')) === '#/extras/comparar', 'busca: acha o extra, com link para a seção');
 await bp.click('#achados-estudar a'); await bp.waitForTimeout(400);
-ok(await bp.locator('[data-aba="comparar"]:not(.botao--fantasma)').count() === 1, 'extras: abre direto na seção Comparar');
+ok(await bp.locator('[data-aba="comparar"][aria-selected="true"]').count() === 1, 'extras: abre direto na seção Comparar');
 await B.abrir('#/estudar'); await bp.waitForSelector('#busca-estudar');
 await buscar('xyzxyz');
 ok(await bp.locator('#achados-estudar a').count() === 0 && (await bp.textContent('#conta-estudar')).includes('Nada encontrado'), 'busca: sem resultado, avisa');
@@ -167,6 +168,7 @@ ok(await bp.inputValue('#busca-glossario') === termo.termo && await bp.locator(`
 await B.abrir('#/estudar'); await bp.click('#bloco-licoes'); await bp.waitForSelector('#t-estudar-licoes');
 if (FOTOS) await bp.screenshot({ path: `${PASTA}light-estudar-licoes.png`, fullPage: true });
 ok(await bp.textContent('#titulo-pagina') === 'Lições' && await marcada(bp) === 'estudar', 'lições: tela própria, com Estudar marcada');
+ok(await bp.locator('.hab-cabeca .simbolo').count() > 0 && (await bp.locator('.estudar-licao').first().boundingBox()).height >= 44, 'lições: símbolo na habilidade e linha boa de tocar');
 const primeira = await bp.getAttribute('.estudar-licao', 'href');
 ok(await bp.locator('.estudar-licao').count() > 0 && primeira.startsWith('#/licao/'), 'lições: lista as lições abertas');
 const tituloLicao = (await bp.textContent('.estudar-licao')).trim();

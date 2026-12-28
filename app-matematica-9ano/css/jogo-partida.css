@@ -1,0 +1,41 @@
+/* Abertura, contagem e fim dos jogos rápidos (J3, prévia J2). Só tokens. */
+
+.jogo-cena { display: flex; align-items: center; gap: var(--esp-3); min-height: 146px; }
+.jogo-cena__astro { flex: none; width: 112px; height: 146px; }
+.jogo-cena .fala-card__balao { font-size: var(--texto-sm); }
+.jogo-cena .fala-card__balao b { display: block; font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); }
+
+.jogo-desenho { width: 100%; max-width: 220px; margin: 0 auto; }
+.jogo-desenho .mini { display: block; width: 100%; height: auto; border-radius: var(--raio-sm); }
+
+.jogo-habs { display: grid; gap: var(--esp-2); border: 0; margin: 0; padding: 0; min-width: 0; }
+.jogo-habs legend { padding: 0; margin-bottom: var(--esp-2); font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: var(--texto-md); }
+.jogo-habs label {
+  display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: var(--esp-3); align-items: center; min-height: 54px;
+  padding: var(--esp-2) var(--esp-3); border: 2px solid var(--cor-borda); border-radius: var(--raio-sm); line-height: 1.25; cursor: pointer;
+}
+.jogo-habs label:has(:checked) { border-color: var(--cor-primaria); background: var(--cor-primaria-suave); }
+.jogo-habs input { width: 22px; height: 22px; margin: 0; accent-color: var(--cor-primaria); }
+.jogo-habs b, .jogo-habs small { display: block; }
+.jogo-habs small { color: var(--cor-texto-suave); font-size: var(--texto-xs); }
+
+.jogo-conta {
+  position: fixed; inset: 0; z-index: 40; display: grid; place-content: center; justify-items: center; gap: var(--esp-2);
+  border: 0; font: inherit; color: var(--ceu-texto, #fff); background: linear-gradient(var(--ceu-1, #0b1240), var(--ceu-3, #341470)); cursor: pointer;
+}
+.jogo-conta strong { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); font-size: 9rem; line-height: 1; color: var(--cor-ouro); animation: jogo-pum 0.65s cubic-bezier(0.2, 1.4, 0.4, 1); }
+@keyframes jogo-pum { from { transform: scale(0.3); opacity: 0; } 45% { transform: scale(1); opacity: 1; } }
+
+.jogo-fim__linha { display: flex; align-items: center; justify-content: center; gap: var(--esp-3); }
+.jogo-fim__astro { flex: none; width: 84px; height: 110px; }
+
+.jogo-erros h2 { font-size: var(--texto-md); }
+.jogo-erro { display: grid; gap: var(--esp-2); padding-top: var(--esp-3); border-top: 2px solid var(--cor-borda); overflow-wrap: anywhere; }
+.jogo-erro h3 { font-size: var(--texto-md); }
+.jogo-erro__disse { display: flex; flex-wrap: wrap; gap: var(--esp-1) var(--esp-4); }
+.jogo-erro__disse span { display: flex; gap: 6px; align-items: center; }
+.jogo-erro__disse .icone { flex: none; width: 20px; height: 20px; }
+.jogo-erro__pares { margin: 0; padding-left: var(--esp-4); }
+.jogo-erro__ordem { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--esp-2); margin: 0; padding: 0; list-style: none; }
+.jogo-erro__ordem li { display: grid; justify-items: center; min-width: 52px; padding: var(--esp-1) var(--esp-2); border: 2px solid var(--cor-borda); border-radius: var(--raio-sm); }
+.jogo-erro__ordem small { color: var(--cor-texto-suave); }

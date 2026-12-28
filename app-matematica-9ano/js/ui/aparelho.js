@@ -11,6 +11,7 @@ const noIphone = () => /iphone|ipad|ipod/i.test(navigator.userAgent)
   || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 // Chamada no boot (js/app.js): guarda o pedido e tira os cartões quando o app é instalado.
+import { linha } from './ajuste-peca.js';
 import { chave } from '../util/ambiente.js';
 export function captarPedidoDeInstalacao() {
   addEventListener('beforeinstallprompt', (ev) => {
@@ -65,15 +66,12 @@ export async function instalarApp() {
   return outcome === 'accepted';
 }
 
-// Cartões das Configurações: instalar (se ainda não instalado) e tela cheia (se o navegador deixar).
-export function cartoesAparelho() {
-  const instalar = jaInstalado() ? '' : `<section class="card pilha-sm" data-instalar>
-    <h2>Instalar o app</h2>${corpoInstalar()}</section>`;
-  const cheia = jaInstalado() || !document.fullscreenEnabled ? '' : `<section class="card pilha-sm">
-    <h2>Tela cheia</h2>
-    <p class="pequeno suave">Esconde a barra do navegador. Para sair, use o botão de novo ou o voltar do celular.</p>
-    <button type="button" class="botao botao--secundario botao--compacto" data-tela-cheia>${textoTelaCheia()}</button>
-  </section>`;
+// Linhas das Configurações: instalar (se ainda não instalado) e tela cheia (se o navegador deixar).
+export function linhasAparelho() {
+  const instalar = jaInstalado() ? '' : linha({ titulo: 'Instalar o app', atributos: 'data-instalar', corpo: corpoInstalar() });
+  const cheia = jaInstalado() || !document.fullscreenEnabled ? '' : linha({ titulo: 'Tela cheia',
+    texto: 'Esconde a barra do navegador. Para sair, use o botão de novo ou o voltar do celular.',
+    corpo: `<button type="button" class="botao botao--secundario botao--compacto" data-tela-cheia>${textoTelaCheia()}</button>` });
   return instalar + cheia;
 }
 

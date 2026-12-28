@@ -205,6 +205,19 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 - **Diagnóstica no app (item 4 da ordem proposta): adiada para fevereiro de 2027**, por decisão do professor. Não propor antes.
 - **Calendário 2027 (item 5): também adiado para fevereiro de 2027**, por decisão do professor.
 
+## Fila de revisão com o Gemini (desde 27/12/2026)
+
+**Decisão do professor (27/12/2026): todas as revisões são feitas por ele com o Gemini.** O que precisar de revisão entra nesta tabela; revisado, o professor avisa, o Claude aplica as mudanças e marca aqui.
+
+| O que revisar | Onde está | Prazo | Situação |
+| :--- | :--- | :--- | :---: |
+| Jogos do 1º bimestre (J1): Decida rápido, Classifique e Qual é? em 8 habilidades | `materiais/lotes/jogos-1bim.md` | antes de passar ao `main` | pendente |
+| Jogos do 2º bimestre (J4): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-2bim.md` | antes de passar ao `main` | pendente |
+| Jogos do 3º bimestre (J5): Decida rápido, Classifique e Qual é? em 13 habilidades | `materiais/lotes/jogos-3bim.md` | antes de passar ao `main` | pendente |
+| Jogos do 4º bimestre (J6): Decida rápido, Classifique e Qual é? em 13 habilidades (a ficha traz também os de 9A1.8) | `materiais/lotes/jogos-4bim.md` | antes de passar ao `main` | pendente |
+| Textos e desafios dos 12 laboratórios (L1 a L6) | `materiais/lotes/textos-laboratorios.md` | antes de passar ao `main` | pendente |
+| Fichas do pacote de 20/12 dos bimestres 2 a 4 | `materiais/lotes/` (ver o Panorama do `HANDOFF.md`) | até 3 semanas antes de cada bimestre | pendente |
+
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
 
 **Feito, da ordem de 23/12:** item 1 (contas conferidas), item 2 (lições das 59 habilidades), item 3 (fichas do 1º bimestre revisadas e corrigidas) e item 6 (passagem ao `main`, app 2.26.3 e painel 1.18.0). Refinamento visual completo: figuras nas lições do 1º bimestre, astronauta nas telas, acessórios, selos, álbum e cartas.
@@ -225,7 +238,7 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 
 **26/12:** app 2.46.0 e painel 1.18.2 (`teste`): auditoria de segurança e testes. Correções no principal desde 26/12 (app 2.26.7, painel 1.18.3).
 
-**27/12:** app 2.54.0 (`teste`): voltar para onde estava e os 8 ajustes de usabilidade aprovados, com a missão extra de recomposição e as cartas mais lentas; laboratórios e jogos rápidos com plano validado (`materiais/plano-laboratorios-e-jogos.md`); laboratório novo, parte L1 (Pizza das frações e moldura), no `teste` (app 2.55.0); L2 a L6 no app 2.56.0: os 12 laboratórios reformados. App 2.56.1 e painel 1.20.4: 8 defeitos da revisão do código corrigidos. Próxima: J1 (jogos do 1º bimestre).
+**27/12:** app 2.54.0 (`teste`): voltar para onde estava e os 8 ajustes de usabilidade aprovados, com a missão extra de recomposição e as cartas mais lentas; laboratórios e jogos rápidos com plano validado (`materiais/plano-laboratorios-e-jogos.md`); laboratório novo, parte L1 (Pizza das frações e moldura), no `teste` (app 2.55.0); L2 a L6 no app 2.56.0: os 12 laboratórios reformados. App 2.56.1 e painel 1.20.4: 8 defeitos da revisão do código corrigidos. Partida nova dos jogos (J2 e J3) feita no app 2.57.0 (`teste`). Próxima: J1 (jogos do 1º bimestre).
 
 **26/12:** app 2.49.0 (`teste`): Brasão V4. App 2.50.0: Conquistas em grade (opção A aprovada). App 2.51.0 (27/12): 36 conquistas, com as 21 novas aprovadas. App 2.52.0: 3 regras ajustadas (Caderno limpo, Volta por cima e 40 habilidades). Checklist de usabilidade no celular concluído, sem bugs (27/12). Passagem ao `main`: feita em 27/12/2026 (app 2.56.1), por ordem do professor. Falta o professor ver. Sem aluno real até fevereiro ou março.
 
@@ -240,6 +253,8 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 **25/12:** selos de conquista V2.4 no `teste` (app 2.38.0), aguardando o professor olhar no celular.
 
 **25/12:** miniaturas V2.1 dos jogos e laboratórios no `teste` (app 2.37.0), aguardando o professor olhar no celular.
+**27/12:** beleza uniforme do app (`materiais/plano-uniforme.md`): U1 feita (ícones, app 2.62.0, no `teste`); U2 aprovada e U3 feita (59 símbolos na trilha e nas listas, app 2.63.0, no `teste`); U4 feita (app 2.64.0, no `teste`, 28/12); U5 feita (app 2.65.0, no `teste`, 28/12). Plano concluído. **28/12:** app 2.65.0 passado ao principal (`antes-do-main`: PODE).
+
 **Falta, na ordem:**
 1. **Fevereiro de 2027** (não propor antes): diagnóstica no app (item 4) e calendário escolar (item 5).
 2. **Até 3 semanas antes de cada bimestre (2º ao 4º):** professor revisa as fichas; figuras nas lições.

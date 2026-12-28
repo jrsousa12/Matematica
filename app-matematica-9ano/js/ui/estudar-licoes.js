@@ -2,9 +2,10 @@
 import * as hab from '../db/hab-repo.js';
 import { agruparColinhas } from '../motor/colinhas.js';
 import { esc, NOME_BIMESTRE } from './comum.js';
+import { cabecaHabilidade } from './simbolos-habilidade.js';
 
-const habilidadeHtml = (h) => `<li class="pilha-sm"><span class="rotulo">${esc(h.codigo)} · ${esc(h.titulo)}</span>
-  <ul class="lista-simples pilha-sm" role="list">${h.licoes.map((l) => `<li><a class="botao botao--fantasma botao--compacto estudar-licao"
+const habilidadeHtml = (h) => `<li class="licoes-hab">${cabecaHabilidade(h.codigo, h.titulo)}
+  <ul class="lista-simples" role="list">${h.licoes.map((l) => `<li><a class="estudar-licao"
     href="#/licao/${esc(l.id)}">${esc(l.titulo)}</a></li>`).join('')}</ul></li>`;
 
 export async function render(container) {

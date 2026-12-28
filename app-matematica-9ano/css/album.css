@@ -27,13 +27,9 @@
   box-shadow: 0 3px 0 color-mix(in srgb, var(--bim, var(--cor-primaria)) 25%, transparent);
 }
 
-.figurinha--falta {
-  border-style: dashed;
-  color: var(--texto-suave);
-  opacity: 0.55;
-}
-
-.figurinha__svg { width: 76px; height: 76px; }
+.figurinha__quadro { position: relative; display: block; }
+.figurinha__quadro .icone { position: absolute; right: -6px; bottom: -6px; width: 28px; height: 28px; }
+.figurinha__svg { display: block; width: 84px; height: 84px; }
 .figurinha__num { font-size: 0.72rem; font-weight: 700; color: var(--texto-suave); }
 .figurinha__cod { font-size: 0.72rem; font-weight: 700; color: var(--texto); }
 
@@ -77,5 +73,8 @@
 /* Cartas colecionáveis (F7.6): desenho grande ao abrir e aviso de carta nova no resultado */
 .carta__desenho { display: flex; justify-content: center; color: var(--cor-primaria); }
 .carta__imagem { border-radius: var(--raio-sm); object-fit: cover; max-width: 100%; }
+.carta-aberta .barra-carta { width: 100%; }
+.barra-carta > span { background: var(--ic-amarelo); }
+.proxima-carta { display: grid; grid-template-columns: 92px minmax(0, 1fr); align-items: center; gap: var(--esp-3); }
 .carta-nova { width: 100%; font: inherit; color: inherit; cursor: pointer; }
 .carta-nova__desenhos { display: flex; justify-content: center; gap: var(--esp-3); color: var(--cor-primaria); }

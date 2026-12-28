@@ -1,11 +1,12 @@
 // Jogo "Qual é?" (Etapa 8, F8.6): até 3 pistas para adivinhar o número, a figura ou a função.
 // Começa com 1 pista; "Mais uma pista" ou uma opção errada mostram a seguinte. Usa a moldura comum (jogo-rodada.js).
 
-import { htmlJogoFechado } from './estados.js';
-import { jogarRodada } from './jogo-rodada.js';
+import { abrirPartida } from './jogo-abertura.js';
+import { cartaoErro } from './jogo-fim.js';
 import { carregarExtra } from '../util/extras.js';
-import { listarHabilidades, liberadasHoje } from '../db/hab-repo.js';
-import { montarPartida, conferirOpcao, pistasVisiveis, acabouAsPistas, PISTAS_POR_ITEM } from '../motor/jogo-pistas.js';
+import { contarPorHabilidade } from '../motor/jogo-abertura.js';
+import { htmlJogoFechado } from './estados.js';
+import { montarPartida, conferirOpcao, pistasVisiveis, acabouAsPistas, itemValido, PISTAS_POR_ITEM, ITENS_POR_PARTIDA } from '../motor/jogo-pistas.js';
 import { esc } from './comum.js';
 
 function desenharItem(palco, item, responder) {
@@ -39,7 +40,11 @@ function desenharItem(palco, item, responder) {
     b.classList.add('decida-opcao--errada');
     if (acabouAsPistas(visiveis)) {
       palco.querySelector(`[data-opcao="${item.certa}"]`)?.classList.add('decida-opcao--certa');
-      responder(false, `Com as ${PISTAS_POR_ITEM} pistas, a resposta era “${esc(certa)}”. ${esc(item.porque)}`);
+      const disse = item.opcoes.find((o) => o.id === b.dataset.opcao)?.rotulo ?? '';
+      responder(false, `Com as ${PISTAS_POR_ITEM} pistas, a resposta era “${esc(certa)}”. ${esc(item.porque)}`, { treino: item, cartoes: [cartaoErro({
+        titulo: item.pergunta, extra: `<ol class="jogo-erro__pares">${item.pistas.map((p) => `<li>${esc(p)}</li>`).join('')}</ol>`,
+        disse: `Você marcou: ${disse}`, certo: `Certo: ${certa}`, porque: item.porque
+      })] });
       return;
     }
     b.disabled = true; // opção já descartada; a pista seguinte aparece
@@ -48,11 +53,12 @@ function desenharItem(palco, item, responder) {
 }
 
 export async function abrir(container, jogo) {
-  const [dados, hab] = await Promise.all([carregarExtra('jogos-pistas.json'), listarHabilidades().then(liberadasHoje)]);
-  const sortear = () => montarPartida(dados?.itens, hab.liberadas);
-  if (!dados || !sortear().length) {
-    container.innerHTML = htmlJogoFechado(jogo);
-    return;
-  }
-  jogarRodada(container, { jogo: jogo.id, titulo: jogo.titulo, sortear, desenharItem });
+  const dados = await carregarExtra('jogos-pistas.json');
+  if (!dados) { container.innerHTML = htmlJogoFechado(jogo); return; }
+  await abrirPartida(container, {
+    jogo, porPartida: ITENS_POR_PARTIDA, rotulo: ['item', 'itens'],
+    regra: `Adivinhe com o menor número de pistas. São ${ITENS_POR_PARTIDA} por partida.`,
+    contagem: contarPorHabilidade(dados.itens.filter(itemValido)),
+    montar: (liberadas) => montarPartida(dados.itens, liberadas), desenharItem
+  });
 }

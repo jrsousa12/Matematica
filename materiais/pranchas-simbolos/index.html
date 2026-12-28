@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Os 59 símbolos das habilidades</title>
+<meta name="claude:search" content="Prévia dos 59 símbolos das habilidades de Matemática do 9º ano, por bimestre, com a cor de cada área. Mostra os símbolos na trilha e nas listas de um celular e deixa marcar os que precisam mudar. Fundo de céu noturno.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Baloo 2";src:url(baloo-2.woff2);font-weight:400 800}
+@font-face{font-family:Lexend;src:url(lexend.woff2);font-weight:300 800}
+:root{color-scheme:dark;--ic-contorno:#0a0e33;--ic-amarelo:#ffd23f;--ic-ciano:#5ef0ff;--ic-roxo:#8b5cff;--ic-laranja:#ff7a2f;--ic-verde:#2fbf71;--ic-coral:#ff7a6b;--ic-branco:#fff;--ic-cinza:#c9d2e8;--sv:#c9d2ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#0b1240;color:#fff;font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}h1{font-size:clamp(32px,5vw,48px)}h2{font-size:clamp(24px,3.4vw,32px)}
+p{margin:0;max-width:62ch}.sv{color:var(--sv)}
+svg{display:block}.simb text{font-family:"Baloo 2",sans-serif;font-weight:800}.simb--off{filter:grayscale(1);opacity:.75}
+.band{padding:clamp(28px,4.5vw,56px) max(5vw,16px)}.in{max-width:1120px;margin:auto;display:grid;gap:20px}
+#topo{background:linear-gradient(160deg,#0b1240,#1b1160 60%,#341470)}
+.areas{display:flex;flex-wrap:wrap;gap:8px}.areas span{border-radius:99px;padding:4px 14px;color:#0a0e33;font-weight:600;font-size:14px}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.gr button{font:600 14px/1.25 Lexend;color:#fff;background:none;border:2px solid transparent;border-radius:18px;padding:10px 4px;display:grid;justify-items:center;align-content:start;gap:8px;cursor:pointer}
+.gr svg{width:72px}.gr small{display:block;font-size:12px;font-weight:400;color:var(--sv)}
+.gr button:hover{background:#ffffff12}.gr [aria-pressed=true]{border-color:#ff7a6b;background:#ff7a6b2e}
+:focus-visible{outline:3px solid #5ef0ff;outline-offset:2px}
+#uso{background:#1b1160}.fones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.fone{border:9px solid #05071f;border-radius:38px;overflow:hidden;background:linear-gradient(170deg,#0b1240,#1b1160 45%,#341470);padding:18px 14px;display:grid;gap:12px;align-content:start}
+.fone h3{font:800 18px "Baloo 2";margin:0}
+.no{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;line-height:1.25}.no i{font-style:normal;position:relative;flex:none;width:62px;display:block}.no small{display:block;color:var(--sv);font-weight:400;font-size:12px}
+.no--agora i{width:76px;filter:drop-shadow(0 0 0 #2fbf71)}.no--agora i::before{content:"";position:absolute;inset:-5px;border-radius:26px;border:5px solid #2fbf71}
+.selo{position:absolute!important;right:-7px;bottom:-5px;width:26px!important}
+.li{background:#fff;color:#1a1f36;border-radius:16px;padding:9px 12px;display:flex;gap:12px;align-items:center;font-weight:600;font-size:15px;line-height:1.25}.li svg{width:44px;flex:none}.li small{display:block;color:#0a6f8f;font-size:12px}
+.esc .li{background:#141a45;color:#fff}.esc .li small{color:#7fe3f5}
+#ped{position:sticky;bottom:0;background:#ffd23f;color:#2a1a00;padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+#ped[hidden]{display:none}#ped p{flex:1 1 220px;font-weight:600;overflow-wrap:anywhere}#ped button{font:800 17px "Baloo 2";color:#fff;background:#0a0e33;border:0;border-radius:14px;padding:10px 20px;min-height:44px;cursor:pointer}
+@media(max-width:860px){.fones{grid-template-columns:minmax(0,390px);justify-content:center}}
+</style></head><body>
+<section class="band" id="topo"><div class="in"><h1>Os 59 símbolos das habilidades</h1><p class="sv">A cor diz a área e o desenho diz o assunto. Toque nos que você quer mudar: a lista dos códigos aparece embaixo, pronta para copiar e me mandar.</p><div class="areas" id="areas"></div></div></section>
+<div id="bims"></div>
+<section class="band" id="uso"><div class="in"><h2>Como ficam no app</h2><p class="sv">Na trilha, a situação de cada habilidade passa a ser um selo no canto do símbolo. A de agora continua maior, com a borda verde.</p>
+<div class="fones"><div class="fone" id="tr"><h3>Trilha da Início</h3></div><div class="fone" id="cl"><h3>Listas, tema claro</h3></div><div class="fone esc" id="es"><h3>Listas, tema escuro</h3></div></div></div></section>
+<div id="ped" role="status" hidden><p id="msg"></p><button type="button" id="cop">Copiar</button></div>
+<script src="simbolos.js"></script><script src="habilidades.js"></script>
+<script>{
+const $=i=>document.getElementById(i),nome=Object.fromEntries(HABS.map(h=>[h[0],h[1]]));
+$('areas').innerHTML=Object.entries(AREAS).map(([k,[n,c]])=>`<span style="background:${c}">${n} (${HABS.filter(h=>h[0][1]===k).length})</span>`).join('');
+$('bims').innerHTML=[1,2,3,4].map(b=>`<section class="band" style="background:${b%2?'#0b1240':'#10174f'}"><div class="in"><h2>${b}º bimestre</h2><div class="gr">${HABS.filter(h=>h[2]===b).map(h=>`<button type="button" data-c="${h[0]}" aria-pressed="false">${simbolo(h[0])}<span>${h[1]}<small>${h[0]}</small></span></button>`).join('')}</div></div></section>`).join('');
+const selo={ouro:['var(--ic-amarelo)','<path d="m12 5.5 2 4.2 4.600.6-3.4 3.200.9 4.6-4.1-2.3-4.1 2.300.9-4.6-3.4-3.2 4.6-.6z" fill="#0a0e33"/>'],feito:['var(--ic-verde)','<path d="M7 12.5l3.5 3.500L17 9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'],fechada:['var(--ic-branco)','<path d="M9 11V9a3 3 0 0 1 6 0v2" fill="none" stroke="#0a0e33" stroke-width="2"/><rect x="7" y="11" width="10" height="7" rx="1.5" fill="#0a0e33"/>']};
+const sl=t=>selo[t]?`<svg class="selo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.8" fill="${selo[t][0]}" stroke="#0a0e33" stroke-width="2.2"/>${selo[t][1]}</svg>`:'';
+$('tr').innerHTML+=[['9N1.5','ouro','Dominada',40],['9N2.1','feito','Missão feita',76],['9N1.1','agora','Agora',92],['9N1.2','','Aberta',64],['9N1.7','','Aberta',30],['9N1.8','fechada','Ainda fechada',10]].map(([c,t,r,x])=>`<div class="no ${t==='agora'?'no--agora':''}" style="padding:4px 0 4px ${x}px"><i>${simbolo(c,t==='fechada')}${sl(t)}</i><span>${nome[c]}<small>${r}</small></span></div>`).join('');
+const L=['9N2.3','9A1.1','9G2.4','9M2.4','9E2.4','9G1.10','9A2.5'];for(const i of ['cl','es'])$(i).innerHTML+=L.map(c=>`<div class="li">${simbolo(c)}<div>${nome[c]}<small>${c}</small></div></div>`).join('');
+const m=new Set();const pedir=()=>{$('ped').hidden=!m.size;$('msg').textContent=`Mudar ${m.size===1?'o símbolo':'os símbolos'}: ${[...m].join(', ')}`;$('cop').textContent='Copiar'};
+$('bims').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;const c=b.dataset.c;m.has(c)?m.delete(c):m.add(c);b.setAttribute('aria-pressed',m.has(c));pedir()});
+$('cop').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('cop').textContent='Copiado'}catch{getSelection().selectAllChildren($('msg'));$('cop').textContent='Selecionado: copie'}});
+}</script></body></html>

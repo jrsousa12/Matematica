@@ -1,7 +1,34 @@
-/* Configurações (V6.2b): "Ligado/Desligado", animações desligadas e alto contraste.
+/* Configurações (V6.2b; em grupos desde a U5): linhas de ajuste, chave liga e desliga, animações desligadas e alto contraste.
    Carregado por último para valer sobre os tokens de cada visual (mesma especificidade). Só var() e cores de contraste. */
-.opcoes-2 { grid-template-columns: repeat(2, 1fr); }
-/* Constelação: o botão escolhido (Ligado/Desligado, tamanho da letra) fica na cor primária com a tinta invertida.
+.ajuste { display: grid; justify-items: start; gap: var(--esp-2); padding-top: var(--esp-3); border-top: 1.5px solid var(--cor-borda); }
+.ajuste h3 { margin: 0; font-size: var(--texto-sm); font-weight: 700; line-height: 1.3; }
+.ajuste p { margin: 0; }
+.ajuste > h3 + p { margin-top: calc(var(--esp-2) * -1 + 2px); }
+.ajuste > :is(.meta-barra, .campo, .ajuste__astronauta) { width: 100%; }
+.ajuste .meta-barra { grid-auto-columns: minmax(min-content, 1fr); }
+.ajuste > .botao { margin-bottom: 6px; } /* folga do degrau até a linha de baixo */
+.ajuste .meta-barra button { padding: 4px 2px; font-size: var(--texto-xs); line-height: 1.15; }
+.grupo-ajustes:not(:has(.ajuste, form, button)) { display: none; }
+.ajuste--chave { grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: var(--esp-3); }
+.ajuste--chave > p { grid-column: 1 / -1; }
+.ajuste--chave > p:empty { display: none; }
+.ajuste__astronauta { display: flex; align-items: center; gap: var(--esp-2); }
+.ajuste__astronauta .apar__astro { width: 64px; height: 96px; }
+.ajuste__astronauta .mascote { transform: scale(1.4); }
+.ajuste__astronauta .apar__cores { gap: 6px; }
+.ajuste__astronauta .apar__grupo b { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } /* só para o leitor de tela */
+
+/* Chave liga e desliga: verde com a bolinha à direita = ligada */
+.chave { width: 60px; min-height: 44px; padding: 0; border: 0; background: none; cursor: pointer; }
+.chave i { display: block; position: relative; width: 60px; height: 32px; border-radius: 99px; border: 2.5px solid var(--ic-contorno); background: color-mix(in srgb, var(--ic-cinza) 60%, var(--ic-contorno)); }
+.chave i::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 21px; height: 21px; border-radius: 50%;
+  border: 2px solid var(--ic-contorno); background: var(--ic-branco); transition: transform 0.15s;
+}
+.chave[aria-checked="true"] i { background: var(--ic-verde); }
+.chave[aria-checked="true"] i::after { transform: translateX(27px); }
+.chave:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; border-radius: 99px; }
+/* Constelação: o botão escolhido (céu, no cadastro) fica na cor primária com a tinta invertida.
    Sem isso, a regra do botão branco de visual-ceu.css cobre a de telas.css. Não usa o amarelo (um só por tela). */
 :root[data-visual="ceu"] .opcoes-letra .botao[aria-pressed="true"] {
   background: var(--cor-primaria);

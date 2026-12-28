@@ -1,11 +1,12 @@
 // Jogo "Classifique" (Etapa 8, F8.7): toque no item e depois na caixa certa (funciona com o dedo e com o teclado).
 // Um tabuleiro por item da moldura (jogo-rodada.js); termina quando todos os itens estiverem nas caixas.
 
-import { htmlJogoFechado } from './estados.js';
-import { jogarRodada } from './jogo-rodada.js';
+import { abrirPartida } from './jogo-abertura.js';
+import { cartaoErro } from './jogo-fim.js';
 import { carregarExtra } from '../util/extras.js';
-import { listarHabilidades, liberadasHoje } from '../db/hab-repo.js';
-import { montarPartida, conferirColocacao, aprovado } from '../motor/jogo-classifique.js';
+import { contarPorHabilidade } from '../motor/jogo-abertura.js';
+import { htmlJogoFechado } from './estados.js';
+import { montarPartida, conferirColocacao, aprovado, conjuntosValidos, ITENS_POR_TABULEIRO, TABULEIROS_POR_PARTIDA } from '../motor/jogo-classifique.js';
 import { esc } from './comum.js';
 
 function desenharItem(palco, item, responder) {
@@ -20,6 +21,7 @@ function desenharItem(palco, item, responder) {
   let escolhida = null;
   let colocados = 0;
   let erros = 0;
+  const trocados = new Map(); // ficha posta na caixa errada -> caixa em que o aluno pôs da 1ª vez
   const atualizar = () => { placar.textContent = `Colocados: ${colocados} de ${item.itens.length} · erros: ${erros}`; };
   atualizar();
 
@@ -41,22 +43,29 @@ function desenharItem(palco, item, responder) {
       colocados += 1; marcar(null); atualizar();
       if (colocados === item.itens.length) {
         const bom = aprovado(erros);
-        responder(bom, `${erros === 0 ? 'Sem nenhum erro!' : `${erros} ${erros === 1 ? 'erro' : 'erros'}.`} ${bom ? '' : 'Releia a dica no alto antes de escolher a caixa.'}`);
+        const nome = (id) => item.caixas.find((c) => c.id === id).rotulo;
+        const fichas = [...trocados.keys()].map((id) => porId.get(id));
+        const erro = fichas.length ? { treino: { ...item, itens: fichas }, cartoes: [...trocados].map(([id, caixaId]) => cartaoErro({
+          acima: item.titulo, titulo: porId.get(id).texto, disse: `Você pôs em ${nome(caixaId)}`, certo: `É ${nome(porId.get(id).caixa)}`
+        })) } : null;
+        responder(bom, `${erros === 0 ? 'Sem nenhum erro!' : `${erros} ${erros === 1 ? 'erro' : 'erros'}.`} ${bom ? '' : 'Releia a dica no alto antes de escolher a caixa.'}`, erro);
       }
       return;
     }
     erros += 1; atualizar();
+    if (!trocados.has(escolhida)) trocados.set(escolhida, caixa.dataset.caixa);
     ficha.classList.add('classif-ficha--errada');
     setTimeout(() => ficha.classList.remove('classif-ficha--errada'), 600);
   }));
 }
 
 export async function abrir(container, jogo) {
-  const [dados, hab] = await Promise.all([carregarExtra('jogos-classifique.json'), listarHabilidades().then(liberadasHoje)]);
-  const sortear = () => montarPartida(dados?.conjuntos, hab.liberadas);
-  if (!dados || !sortear().length) {
-    container.innerHTML = htmlJogoFechado(jogo);
-    return;
-  }
-  jogarRodada(container, { jogo: jogo.id, titulo: jogo.titulo, sortear, desenharItem });
+  const dados = await carregarExtra('jogos-classifique.json');
+  if (!dados) { container.innerHTML = htmlJogoFechado(jogo); return; }
+  await abrirPartida(container, {
+    jogo, porPartida: ITENS_POR_TABULEIRO * TABULEIROS_POR_PARTIDA, rotulo: ['item', 'itens'],
+    regra: `Toque num item e depois na caixa certa. São ${TABULEIROS_POR_PARTIDA} tabuleiros por partida.`,
+    contagem: contarPorHabilidade(conjuntosValidos(dados.conjuntos), (c) => c.itens.length),
+    montar: (liberadas) => montarPartida(dados.conjuntos, liberadas), desenharItem
+  });
 }

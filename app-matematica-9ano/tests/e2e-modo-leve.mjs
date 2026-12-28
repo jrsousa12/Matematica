@@ -40,7 +40,7 @@ const estilos = (page) => page.evaluate(() => {
   const e = await estilos(P.page);
   ok(e.animacao === 'none' && e.transicao === '0.2s', `modo leve: corta a animação e mantém a transição curta (${e.animacao}, ${e.transicao})`);
   await P.abrir('#/configuracoes');
-  ok(/parece lento/.test(await P.page.textContent('#modo-leve-texto')), 'Configurações: "Modo leve ligado: seu celular parece lento"');
+  ok(/parece lento/.test(await P.page.textContent('#modo-leve-texto')), 'Configurações: "Seu celular parece lento"');
   await P.page.click('#modo-leve-trocar');
   ok(await leve(P.page) === null && await P.page.evaluate(() => localStorage.getItem('mat9_modo_leve')) === 'completo',
     '"Usar animações completas": tira o modo leve e guarda a escolha');

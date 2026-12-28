@@ -124,3 +124,21 @@ O professor quer que você **revise os textos do app seguindo um modelo que ele 
 3. Na revisão, não mude números, contas, gabaritos, IDs nem figuras. Valem os limites de palavras das lições e as regras da seção 4.
 4. Entregue só o JSON revisado. O Claude Code confere e o professor aprova antes de entrar no app.
 5. Depois de combinado, resuma o modelo aqui nesta seção para as próximas vezes.
+
+## 11. Revisões do professor (27/12/2026)
+
+Todas as revisões são do professor com você. A fila está em `materiais/planejamento-2027.md` ("Fila de revisão com o Gemini"). Devolva só a lista do que mudar (item, texto atual, texto proposto e o motivo); o Claude Code aplica e confere.
+
+A ficha dos textos dos laboratórios (`materiais/lotes/textos-laboratorios.md`) já traz a mensagem no começo dela.
+
+### Mensagem para revisar os jogos (copiar e colar)
+
+As fichas ficam no projeto, no ramo `teste`, e o Gemini lê direto de lá (professor, 27/12/2026): não precisa anexar. Troque o número do bimestre na mensagem.
+
+Vale para `materiais/lotes/jogos-1bim.md` a `jogos-4bim.md`, **uma ficha por conversa**.
+
+> Sou professor de Matemática do 9º ano. Leia no projeto, no ramo teste, o arquivo `materiais/lotes/jogos-1bim.md` e revise os jogos rápidos do meu app (Decida rápido, Classifique e Qual é?). Em cada item, confira: (1) o texto é claro para um aluno do 9º ano; (2) há uma única resposta certa, e é a marcada; (3) as contas e as afirmações estão corretas; (4) o porquê ensina; (5) no Qual é?, as pistas vão da mais vaga para a mais clara, sem entregar a resposta na primeira.
+> Não reescreva o que está bom. Não use emojis.
+> Devolva só uma tabela do que mudar, com as colunas: habilidade, item, texto atual, texto proposto e motivo. Se uma habilidade não precisar de nada, diga "sem mudanças".
+
+Depois, envie a tabela ao Claude Code: ele aplica, confere e marca a ficha como revisada na fila.

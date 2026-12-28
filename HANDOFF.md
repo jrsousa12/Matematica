@@ -10,9 +10,9 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 | Frente | Situação (25/12/2026) |
 | :--- | :--- |
-| App do aluno | **`main` e `teste` iguais desde 27/12/2026: app 2.56.1 e painel 1.20.4**, passados ao principal por ordem do professor (antes: app 2.26.7, painel 1.18.3). No principal só aparece o visual Constelação. Para voltar o `main`: anterior em `a52dbe6`. |
+| App do aluno | **`main` e `teste` iguais desde 28/12/2026: app 2.65.0 e painel 1.20.4**, passados ao principal por ordem do professor, com o `antes-do-main` dizendo PODE (26.778 de 26.778 linhas executadas) (antes: app 2.56.1). No principal só aparece o visual Constelação. Para voltar o `main`: anterior em `93d8f01`. |
 | Banco de questões | **3.290 questões em 59 habilidades** (2.749 de IA, 541 autorais; 2.018 múltipla escolha, 822 numéricas, 429 V/F, 21 de tipos novos) e **74 lições** (todas as habilidades têm lição). **Todas as habilidades têm 50 ou mais.** |
-| Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. |
+| Revisão do professor | **Fichas do 1º bimestre do pacote de 20/12: revisadas e corrigidas em 24/12** (`materiais/lotes/revisao-1bim-pacote-2026-12-20.md`). As fichas do pacote dos bimestres 2 a 4 ainda não passaram pelo professor: revisar cada bimestre até 3 semanas antes de começar. Contas de todo o banco conferidas em 23/12. **Toda revisão é do professor com o Gemini**: fila em `materiais/planejamento-2027.md`. |
 | Apoio visual | **1.722 questões com figura, tabela ou imagem (52%)**; a meta é metade em cada habilidade e **todas as 59 cumprem** (as 2 últimas em 25/12: 9N1.5 com 47 de 90 e 9N2.1 com 52 de 99). |
 | Proporção de dificuldade | As 5 habilidades com fáceis de menos ganharam 50 questões fáceis em 24/12; o conferidor não acusa mais nenhuma. |
 | Guardadas fora do banco | 6 recusadas pelo conferidor (9N1.8 #17 e #19; 9N1.9 #10, #12, #25 e #27), 15 com texto saindo da figura, 3 de 9G2.1 com rótulos sobrepostos e 75 verdadeiras a mais (`materiais/lotes/sobras-*-pacote-2026-12-20.json`). (O 1º bimestre já fechou com o lote L3.) |
@@ -33,7 +33,7 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 
 **Checklist de usabilidade no celular: concluído pelo professor em 27/12/2026**, 27 de 27 "ok", nenhum bug e nenhuma anotação. **A passagem ao `main`, antes marcada para janeiro de 2027, foi feita em 27/12/2026 (app 2.56.1), por ordem do professor:** `antes-do-main` disse PODE (74 testes de tela, 100% de cobertura), com `code-review` (15 pontos corrigidos) e `security-review` (nenhum).
 
-**AJUSTES DE USABILIDADE (pedido do professor, 27/12/2026).** Itens 1 a 10 feitos; falta o 11. Prévia aprovada: https://claude.ai/artifact/3uZyxYH6gRhf9U3qmQitd1 (cópia em `materiais/pranchas-usabilidade/`).
+**AJUSTES DE USABILIDADE (pedido do professor, 27/12/2026).** Itens 1 a 11 feitos (o 11 espera a revisão com o Gemini). Prévia aprovada: https://claude.ai/artifact/3uZyxYH6gRhf9U3qmQitd1 (cópia em `materiais/pranchas-usabilidade/`).
 
 | Nº | Ajuste | Situação |
 | :---: | :--- | :--- |
@@ -47,7 +47,25 @@ Detalhes (mapa do código, decisões, formato do conteúdo, histórico, ideias f
 | 8 | Cartas mais lentas (opção A: a coleção dura o ano) | ✅ app 2.54.0 (`teste`) |
 | 9 | Aviso de privacidade com o banco de dados | ✅ app 2.54.0 (`teste`) |
 | 10 | Reformular o laboratório interativo | ✅ **L0 a L6 feitas (app 2.56.0)**: os 12 laboratórios na tela nova (`materiais/plano-laboratorios-e-jogos.md`). Falta o professor conferir os textos e testar no celular |
-| 11 | Desenvolver os jogos rápidos | Plano validado; a J1 (conteúdo do 1º bimestre) já pode começar: `materiais/plano-laboratorios-e-jogos.md` (partes J1 a J7) |
+| 11 | Desenvolver os jogos rápidos | **J1 a J6 feitas (app 2.61.0, `teste`)**: partida nova nos 6 jogos e conteúdo dos 4 bimestres. Falta o professor testar no celular e revisar a J1, a J4, a J5 e a J6 com o Gemini (`materiais/lotes/jogos-1bim.md` a `jogos-4bim.md`) |
+
+**Feito (app 2.65.0, 28/12/2026, no `teste`): beleza uniforme, U5, a última.** Cartas e figurinhas que faltam em sombra, Configurações em 6 grupos e 17 ícones pequenos novos (`materiais/plano-uniforme.md`). 664 testes unitários e os 67 de ponta a ponta do app passaram (`cartas` pedia ajuste no teste; `tentativa` e `trilha` falhavam às vezes com o computador cheio: corrigido em `tests/auxiliar-e2e.mjs`). **Passou ao principal em 28/12/2026.** Falta o professor olhar no celular.
+
+**Feito (app 2.64.0, 28/12/2026, no `teste`): beleza uniforme, U4.** Extras, Glossário, Tabelas, Simulado e Habilidade com a nova cara (`js/ui/desenhos-estudo.js`, `css/estudo-telas.css`); cada termo do glossário tem o campo `habilidade` para o símbolo (lista em `materiais/glossario-simbolos.md`). 660 unitários e 67 e2e passam (o de velocidade só falhou rodando junto de outros; sozinho passou 2 vezes). `antes-do-main` não rodado. **Próxima: U5** (cartas e figurinhas bloqueadas, Configurações e ícones pequenos; prévia antes).
+
+**Feito (app 2.63.0, 27/12/2026, no `teste`): beleza uniforme, U3.** Os 59 símbolos aprovados (`js/ui/simbolos-habilidade.js`, `css/simbolos.css`, cores `--area-*`) na trilha da Início, em Lições, Colinhas e Treino relâmpago. Na trilha, a situação é um selo no canto: estrela (medalha de ouro), certo (dominada), meia volta (em prática), cadeado (fechada). Habilidade nova precisa de símbolo (o teste acusa).
+
+**Feito (app 2.62.0, 27/12/2026, no `teste`): beleza uniforme, U1.** Ícones ilustrados numa família só (`js/ui/icones-ilustrados.js`: 17 desenhos; `stories-icones.js`: mais 7 que só os stories usam) na barra, em Praticar, Estudar, Perfil (Loja) e nos stories. Em Praticar e Estudar, azulejo de céu estrelado. Decisões do professor: 1B, 2A, 3A, 4A (`materiais/plano-uniforme.md`).
+
+**Feito (app 2.61.0, 27/12/2026, no `teste`): jogos do 4º bimestre (J6) e a ferramenta da ficha.** As 13 habilidades sem jogo ganharam: um modo cada no Decida rápido (143 itens), 2 itens cada no Qual é? (26) e, em 9G2.8, 9G1.1, 9A1.7 e 9E1.1, um conjunto de 18 itens no Classifique (72). Contas conferidas em parte por `tests/dados-jogos-4bim.test.mjs`; **textos ainda sem revisão**: `materiais/lotes/jogos-4bim.md`, com o Gemini. Não passa ao principal antes dela. Ficha gerada por `node ferramentas/ficha-jogos.mjs --bimestre N` (ferramenta nova, pedido do professor).
+
+**Feito (app 2.60.0, 27/12/2026, no `teste`): jogos do 3º bimestre (J5).** As 13 habilidades sem jogo ganharam: um modo cada no Decida rápido (144 itens), 2 itens cada no Qual é? (26) e, em 9G1.5, 9G2.4, 9M2.2 e 9G1.10, um conjunto de 18 itens no Classifique (72). Contas conferidas por `tests/dados-jogos-3bim.test.mjs`; **textos ainda sem revisão**: `materiais/lotes/jogos-3bim.md`, com o Gemini. Não passa ao principal antes dela.
+
+**Feito (app 2.59.0, 27/12/2026, no `teste`): jogos do 2º bimestre (J4).** As 13 habilidades sem jogo ganharam: um modo cada no Decida rápido (151 itens), 2 itens cada no Qual é? (26) e, em 9N1.10, 9M2.1, 9A2.2 e 9E2.4, um conjunto de 18 itens no Classifique (72). Contas conferidas por `tests/dados-jogos-2bim.test.mjs`; **textos ainda sem revisão**: `materiais/lotes/jogos-2bim.md`, com o Gemini. Não passa ao principal antes dela.
+
+**Feito (app 2.58.0, 27/12/2026, no `teste`): jogos do 1º bimestre (J1).** As 8 habilidades sem jogo ganharam: um modo cada no Decida rápido (94 itens), 2 itens cada no Qual é? (16) e, em 9N1.7, 9N1.8, 9N1.11 e 9N2.3, um conjunto de 18 itens no Classifique (72). Com isso os 3 jogos fechados abrem no 1º bimestre. Contas do gabarito conferidas por teste novo (`tests/dados-jogos-1bim.test.mjs`); **textos ainda sem revisão**: `materiais/lotes/jogos-1bim.md`, com o Gemini. Não passa ao principal antes dela.
+
+**Feito (app 2.57.0, 27/12/2026, no `teste`): partida nova dos jogos (J3).** Nos 6 jogos: abertura com o astronauta e o recorde, escolha da habilidade (quando ela enche uma partida inteira), contagem 3, 2, 1 (um toque pula; sem animação não aparece), lista dos erros no fim com a resposta certa e treino só dos erros (sem moedas e sem recorde). Sair pelo X volta à abertura. Testes: `e2e-jogos-partida.mjs` e `motor-jogo-abertura.test.mjs`. A bateria completa não rodou.
 
 **Feito (app 2.56.1 e painel 1.20.4, 27/12/2026): 8 defeitos achados na revisão do código da 2.46 à 2.55, corrigidos com teste.** App: a missão extra não é mais oferecida em habilidade ainda fechada; moedas ganhas durante a rotina do dia não se perdem. Painel: a correção das respostas refaz o domínio com a mesma regra do app (verdadeiro ou falso vale meia; chefão, diagnóstica e desafio não contam; cada resposta muda só a sua entrada); dois alunos com o mesmo nome na chamada não se confundem; trocar o código da turma esquece os envios da turma antiga; quem já ligou o celular não ganha outro código; aluno apagado não volta com cópia de segurança anterior à aba Turma. Três testes de tela consertados (`e2e-trocar-celular`, com texto antigo; `e2e-offline` e `e2e-tentativa`, que travavam quando saía questão de ordenar).
 
@@ -147,6 +165,16 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 **Decisão do professor (25/12/2026): o projeto vai usar o Firebase**, por ter servidores no Brasil. **Plano escrito em 26/12/2026 (`materiais/plano-firebase.md`), aprovado com tudo A.** **N1 (regras de acesso) feita em 26/12/2026** em `firebase/`, testada no emulador; nada ligado. **N2 feita (app 2.47.0, no `teste`)**: tela do código e envio automático, desligados até os projetos existirem (`js/nuvem/config.js`). **N3 (aba Turma), N4 (trocar de celular e usar dois) e N5 (apagar dados e cópia) feitas**, no `teste`. Próxima: fevereiro, com os projetos criados. Ver `REFERENCIA.md`, "Firebase".
 
 **LISTA DO PROFESSOR (o que depende só dele):**
+000000000s. **Cartas, Álbum e Configurações (app 2.65.0, no `teste`):** olhar no celular as cartas e figurinhas em sombra, a tela Configurações e os ícones pequenos.
+000000000r. **Telas novas (app 2.64.0, no `teste`):** olhar no celular Extras, Glossário, Tabelas, Simulado e uma Habilidade, e conferir os símbolos em `materiais/glossario-simbolos.md`.
+000000000q. **Símbolos das habilidades (app 2.63.0, no `teste`):** olhar no celular a trilha, Lições, Colinhas e Treino relâmpago.
+000000000p. **Ícones novos (app 2.62.0, no `teste`):** olhar no celular a barra, Praticar, Estudar e os stories, e dizer se algum desenho não agradou.
+000000000o. **Textos dos 12 laboratórios:** revisar `materiais/lotes/textos-laboratorios.md` com o Gemini (a mensagem para colar está no começo da ficha).
+000000000n. **Jogos do 4º bimestre (app 2.61.0, no `teste`):** revisar `materiais/lotes/jogos-4bim.md` com o Gemini.
+000000000m. **Jogos do 3º bimestre (app 2.60.0, no `teste`):** revisar `materiais/lotes/jogos-3bim.md` com o Gemini.
+000000000l. **Jogos do 2º bimestre (app 2.59.0, no `teste`):** revisar `materiais/lotes/jogos-2bim.md` com o Gemini.
+000000000k. **Jogos do 1º bimestre (app 2.58.0, no `teste`):** revisar `materiais/lotes/jogos-1bim.md` com o Gemini e jogar no celular um Decida rápido, um Classifique e um Qual é?.
+000000000j. **Partida nova dos jogos (app 2.57.0, no `teste`):** jogar no celular um Mito ou verdade errando de propósito, ver a lista de erros e o "Treinar os que errei" (já está no principal).
 000000000i. **Ajustes de usabilidade:** no celular, no app de teste 2.54.0, conferir: flashcard girando, "Ir" das missões, missão extra, troféu com o dedo, montagem do brasão, os botões e a volta ao lugar certo no Perfil. Depois, conferir no celular a **Pizza das frações** nova (app 2.55.0): arrastar com o dedo, comparar, e os 3 desafios. E os outros 11 laboratórios (app 2.56.0): ler os textos dos 33 desafios e dizer o que mudar. A próxima parte é a J1 (conteúdo dos jogos do 1º bimestre).
 000000000h. **As 21 conquistas novas (app 2.51.0):** Perfil > Conquistas; no Modo de teste > Aluno começando, ler uma lição até o fim e usar um laboratório para ver a contagem subir.
 000000000f. **Conquistas em grade (app 2.50.0, no `teste`):** olhar no celular, no Perfil e ao terminar uma missão.
@@ -155,17 +183,17 @@ Já existiam: esconder e mostrar os itens do Mapa (app 2.15.0) e a área de simu
 000000000e. **JANEIRO DE 2028 (não apagar este item):** "Apagar a turma" no painel; depois, no site do Firebase, limpar a lista de acessos anônimos, menos a conta do professor; e apagar à mão os outros computadores e os arquivos baixados. Ver o aviso ATENÇÃO no Panorama.
 000000000b. **Antes da primeira nota de participação:** preparar as atividades no papel para quem não autorizar o app (decidido em 26/12: mesmo valor).
 000000000c. **AINDA NÃO FEITO: teste da aba Turma no computador (painel 1.19.0, no `teste`).** O professor estava sem o computador em 26/12/2026. Abrir https://jrsousa12.github.io/Matematica/teste/painel-professor-9ano/#/turma, colar uma lista com nomes inventados, marcar alguns termos e usar "Mudar a lista"; dizer se ficou bom.
-00000000. **Curiosidade com o astronauta (app 2.45.0) e Brasão V4 (app 2.49.0), no `teste`:** olhar no celular (Início e Perfil) e dizer se passam ao principal.
-0000000. **Duas abas nos jogos (app 2.44.0, no `teste`):** olhar no celular e dizer se passa ao principal.
-000000. **Tela de abertura (app 2.39.0, no `teste`):** fechar e abrir o app no celular e dizer se os sinais giram sem travar e se ela passa ao principal.
-00000. **Selos V2.4 (app 2.38.0, no `teste`):** abrir a coleção no Perfil, tocar num Cristal e num Lendário, e dizer se o movimento está fluido e se passa ao principal.
+00000000. **Curiosidade com o astronauta (app 2.45.0) e Brasão V4 (app 2.49.0), no `teste`:** olhar no celular (Início e Perfil) (já está no principal).
+0000000. **Duas abas nos jogos (app 2.44.0, no `teste`):** olhar no celular (já está no principal).
+000000. **Tela de abertura (app 2.39.0, no `teste`):** fechar e abrir o app no celular e dizer se os sinais giram sem travar (já está no principal).
+00000. **Selos V2.4 (app 2.38.0, no `teste`):** abrir a coleção no Perfil, tocar num Cristal e num Lendário, e dizer se o movimento está fluido (já está no principal).
 0000. **Confete novo (app 2.36.0, no `teste`):** olhar no celular (baú, novo nível ou recorde) e dizer se o movimento está fluido.
 000. **Estrelas do Mapa (app 2.35.0, no `teste`):** olhar no celular.
 00a. **Bolinha do Simulado (app 2.33.0, no `teste`):** olhar no celular.
 00b. **Troféu em 3D (app 2.34.0, no `teste`):** vencer o chefão no celular e dizer se o movimento está fluido; olhar os troféus no Perfil.
 00. **Correções (app 2.32.0, no `teste`):** olhar no celular; e dizer se "Cancelar", "Fechar", "Anterior" e a meta de treino também ganham contorno.
-0. **Figurinhas e cartas V4 (app 2.28.0):** testar no app de teste e dizer se passa ao principal.
-0b. **Miniaturas V2.1 dos jogos e laboratórios (app 2.37.0, no `teste`):** olhar no celular (leitura de "Mito ou verdade" e "Lab de medidas", que têm letra menor; vistos verdes sem legenda no "Espaço amostral") e dizer se passa ao principal.
+0. **Figurinhas e cartas V4 (app 2.28.0):** testar no app de teste (já está no principal).
+0b. **Miniaturas V2.1 dos jogos e laboratórios (app 2.37.0, no `teste`):** olhar no celular (leitura de "Mito ou verdade" e "Lab de medidas", que têm letra menor; vistos verdes sem legenda no "Espaço amostral") (já está no principal).
 1. **Usar o app principal no celular** e contar o que achar; correções seguem primeiro para o `teste`.
 Fevereiro de 2027: diagnóstica e calendário escolar (não propor antes). Podem ficar para depois: figuras das lições do 3º e 4º bimestre.
 

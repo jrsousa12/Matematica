@@ -75,6 +75,7 @@ ok((await page.locator('.glossario__termo h2').allTextContents()).includes('fun�
 await P.abrir('#/colinhas');
 await page.waitForSelector('.erro-caderno');
 ok(await page.locator('.erro-caderno').count() >= 1, 'as colinhas listam as habilidades abertas com lição');
+ok(await page.locator('.colinha summary .simbolo').count() === await page.locator('.colinha').count(), 'cada colinha com o símbolo da habilidade');
 const estudoAntes = (await P.ler('config', 'missoes_dia'))?.value?.contagem?.estudo ?? 0;
 await page.click('.erro-caderno summary');
 await page.waitForTimeout(300);

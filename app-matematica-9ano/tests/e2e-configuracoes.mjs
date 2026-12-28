@@ -11,44 +11,48 @@ await P.abrir(); await P.cadastrar('Aluno Config');
 await P.abrir('#/perfil');
 
 const marca = (nome) => page.evaluate((n) => document.documentElement.dataset[n] || null, nome);
-const pressionado = (pref, valor) => page.getAttribute(`[data-pref="${pref}"][data-valor="${valor}"]`, 'aria-pressed');
+// Chave liga e desliga: 'sim' = ligada; devolve 'true' quando está no valor perguntado.
+const pressionado = async (pref, valor) => String((await page.getAttribute(`[data-pref="${pref}"]`, 'aria-checked') === 'true') === (valor === 'sim'));
 const pref = (nome) => page.evaluate((n) => localStorage.getItem('mat9_' + n), nome);
 
-ok(await page.locator('.opcoes-letra [data-letra]').count() === 0, 'o Perfil não tem mais o cartão da letra');
+ok(await page.locator('[data-letra][aria-pressed]').count() === 0, 'o Perfil não tem mais o cartão da letra');
 await page.click('a[aria-label="Configurações"]');
 await page.waitForSelector('[data-pref="som"]');
 ok(page.url().endsWith('#/configuracoes'), 'a engrenagem abre #/configuracoes');
-const fundo = (v) => page.$eval(`[data-pref="som"][data-valor="${v}"]`, (b) => getComputedStyle(b).backgroundColor);
-ok(await fundo('sim') !== await fundo('nao'), 'o botão escolhido fica destacado (fundo diferente do outro)');
+const fundo = () => page.$eval('[data-pref="som"] i', (b) => getComputedStyle(b).backgroundColor);
+const corLigada = await fundo(); await page.click('[data-pref="som"]');
+ok(await fundo() !== corLigada && await pressionado('som', 'nao') === 'true', 'a chave muda de cor ao desligar');
+await page.click('[data-pref="som"]');
+ok(await page.locator('.grupo-ajustes').count() === 6 && await page.locator('.grupo-ajustes .cartao-topo svg').count() === 6, '6 grupos, cada um com o seu desenho');
 ok(await page.locator('.barra-inferior a[aria-current="page"][data-aba="perfil"]').count() === 1, 'a aba Perfil continua marcada');
 ok(await pressionado('som', 'sim') === 'true', 'som começa ligado');
 ok(await pressionado('animacoes', 'sim') === 'true', 'animações começam ligadas');
 ok(await pressionado('contraste', 'nao') === 'true', 'alto contraste começa desligado');
 ok(await page.getByText("Visual do app").count() === 0, 'no app principal não há "Visual do app" (só a Constelação, P1e)');
 
-await page.click('[data-pref="animacoes"][data-valor="nao"]');
+await page.click('[data-pref="animacoes"]');
 ok(await marca('animacoes') === 'off', 'animações desligadas: marca na página');
 const trans = await page.evaluate(() => getComputedStyle(document.querySelector('.botao')).transitionDuration);
 ok(trans === '0s', 'animações desligadas: transições a 0 s');
-await page.click('[data-pref="contraste"][data-valor="sim"]');
+await page.click('[data-pref="contraste"]');
 ok(await marca('contraste') === 'alto', 'alto contraste: marca na página');
-await page.click('[data-pref="som"][data-valor="nao"]');
+await page.click('[data-pref="som"]');
 ok(await pressionado('som', 'nao') === 'true' && await pref('som') === 'nao', 'som desligado e guardado');
 ok(await pressionado('vibracao', 'sim') === 'true', 'vibração vem ligada');
-await page.click('[data-pref="vibracao"][data-valor="nao"]');
+await page.click('[data-pref="vibracao"]');
 ok(await pref('vibracao') === 'nao', 'vibração desligada e guardada');
 await page.click('[data-letra="grande"]');
 
 // Notificação de versão nova: vem desligada; ligar (o celular permite) guarda para o app e para o service worker.
 const avisoSW = () => page.evaluate(async () => (await (await caches.open('mat9-avisos')).match('notificar'))?.text() ?? null);
 ok(await pressionado('notificacao', 'nao') === 'true', 'notificação de versão nova começa desligada');
-await page.click('[data-pref="notificacao"][data-valor="sim"]');
-await page.waitForSelector('[data-pref="notificacao"][data-valor="sim"][aria-pressed="true"]');
+await page.click('[data-pref="notificacao"]');
+await page.waitForSelector('[data-pref="notificacao"][aria-checked="true"]');
 ok(await pressionado('notificacao', 'sim') === 'true' && await avisoSW() === 'sim', 'notificação ligada e guardada (app e service worker)');
-await page.click('[data-pref="notificacao"][data-valor="nao"]');
-await page.waitForSelector('[data-pref="notificacao"][data-valor="nao"][aria-pressed="true"]');
+await page.click('[data-pref="notificacao"]');
+await page.waitForSelector('[data-pref="notificacao"][aria-checked="false"]');
 ok(await pressionado('notificacao', 'nao') === 'true' && await avisoSW() === 'nao', 'notificação desligada de novo');
-await page.click('[data-pref="notificacao"][data-valor="sim"]');
+await page.click('[data-pref="notificacao"]');
 await page.waitForFunction(() => localStorage.getItem('mat9_notificacao') === 'sim');
 
 await P.abrir('#/configuracoes');
@@ -108,9 +112,9 @@ await P.abrir('#/configuracoes');
 const espaco = () => page.evaluate(() => getComputedStyle(document.body).letterSpacing + '|' + getComputedStyle(document.body).lineHeight);
 const antes = await espaco();
 ok(await pressionado('espacamento', 'nao') === 'true', 'espaçamento amplo começa desligado');
-await page.click('[data-pref="espacamento"][data-valor="sim"]');
+await page.click('[data-pref="espacamento"]');
 ok(await marca('espacamento') === 'amplo' && await espaco() !== antes, 'espaçamento amplo muda o espaço das letras e das linhas');
-await page.click('[data-pref="espacamento"][data-valor="nao"]');
+await page.click('[data-pref="espacamento"]');
 ok(await marca('espacamento') === null && await espaco() === antes, 'espaçamento amplo desligado volta ao normal');
 await page.click('#topo-voltar');
 await page.click('a[href="#/sobre/privacidade"]');
@@ -123,8 +127,8 @@ ok(await page.getByText('Matriz de Referência do SAEB').count() === 1, 'fontes:
 ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'sobre: sem rolagem para o lado');
 await P.abrir('#/configuracoes');
 
-await page.click('[data-pref="contraste"][data-valor="nao"]');
-await page.click('[data-pref="animacoes"][data-valor="sim"]');
+await page.click('[data-pref="contraste"]');
+await page.click('[data-pref="animacoes"]');
 ok(await marca('contraste') === null && await marca('animacoes') === null, 'ligar de novo tira as marcas');
 // P4c: aparência do astronauta (pele e cabelo) em Configurações, guardada no aparelho.
 await P.abrir('#/configuracoes'); await page.waitForSelector('#titulo-aparencia');

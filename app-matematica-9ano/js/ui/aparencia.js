@@ -1,5 +1,6 @@
 // Escolha de pele e cabelo do astronauta (P4c): o mesmo bloco serve ao passo 3 do cadastro e ao cartão de Configurações.
 // Cada toque grava no aparelho e repinta o astronauta de prévia na hora.
+import { linha } from './ajuste-peca.js';
 import { PELES, CABELOS } from '../motor/aparencia.js';
 import { lerAparencia, gravarAparencia } from '../db/aparencia.js';
 import { carregarPose, htmlMascote } from './mascote.js';
@@ -29,13 +30,9 @@ export async function ligarAparencia(raiz, onde, pose = 'feliz') {
   }));
 }
 
-// Cartão de Configurações.
-export const cartaoAparencia = () => `<section class="card pilha-sm" aria-labelledby="titulo-aparencia">
-  <h2 id="titulo-aparencia">Aparência do astronauta</h2>
-  <div class="apar__linha"><div class="apar__astro apar__astro--pequeno" data-apar-previa></div>
-    <p class="pequeno suave">Troque a pele e o cabelo quando quiser. O astronauta aparece na Início, na correção e no resultado.</p></div>
-  ${htmlEscolhaAparencia('-cfg')}
-</section>`;
+// Linha de Configurações.
+export const linhaAparencia = () => linha({ titulo: 'Astronauta', idTitulo: 'titulo-aparencia', texto: 'Pele e cabelo.',
+  corpo: `<div class="ajuste__astronauta"><div class="apar__astro apar__astro--pequeno" data-apar-previa></div><div class="pilha-sm">${htmlEscolhaAparencia('-cfg')}</div></div>` });
 
-export const ligarCartaoAparencia = (container) => ligarAparencia(container.querySelector('#titulo-aparencia').closest('section'),
+export const ligarCartaoAparencia = (container) => ligarAparencia(container.querySelector('#titulo-aparencia').closest('.ajuste'),
   container.querySelector('[data-apar-previa]'));
