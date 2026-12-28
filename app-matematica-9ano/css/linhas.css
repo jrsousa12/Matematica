@@ -23,3 +23,4 @@
 /* abas de Jogos, Laboratórios e Extras: também um botão por opção (o contorno segue a cor da letra: ficam no céu e na folha) */
 :root[data-visual="ceu"] .jogos-abas { border: 0; background: none; padding: 0; gap: 8px; }
 :root[data-visual="ceu"] .jogos-abas button { border: var(--borda-peca) solid color-mix(in srgb, currentColor 62%, transparent); border-radius: 12px; }
+:root[data-visual="ceu"] .botao--compacto { min-height: 44px; } /* a linha fina encolhia o botão; o toque pede 44 px */
