@@ -1,5 +1,6 @@
 // Atividades abertas (F10.4): o aluno escreve, o professor corrige no painel. Funções puras.
 // registro (config "abertas", por atividade): { rascunho, envios: [{ texto, enviada_em }] }. O rascunho nunca sai do celular.
+// reescrevendo: tocou em "Melhorar a resposta" (continua valendo com o campo vazio).
 // correcao (config "abertas_correcoes", vem da nuvem): { marca, comentario, resposta_em }; vale para o envio com aquela hora.
 
 export const MAX_TEXTO = 1000;
@@ -15,12 +16,12 @@ export const podeEnviar = (texto) => String(texto).trim().length >= 3 && String(
 
 // fase: 'escrever' | 'enviada' | 'corrigida'. Reescrevendo, a correção continua à vista (comentário em cima do campo).
 export function situacaoAberta(registro, correcao) {
-  const { rascunho, envios } = { ...VAZIO, ...registro };
+  const { rascunho, envios, reescrevendo } = { ...VAZIO, ...registro };
   const ultimo = envios.at(-1);
   if (!ultimo) return { fase: 'escrever', texto: rascunho, correcao: null, podeMelhorar: false };
   const vale = correcao?.resposta_em === ultimo.enviada_em ? correcao : null;
   const podeMelhorar = Boolean(vale && vale.marca !== 'certo' && envios.length < MAX_ENVIOS);
-  if (podeMelhorar && rascunho) return { fase: 'escrever', texto: rascunho, correcao: vale, podeMelhorar };
+  if (podeMelhorar && (reescrevendo || rascunho)) return { fase: 'escrever', texto: rascunho, correcao: vale, podeMelhorar };
   return { fase: vale ? 'corrigida' : 'enviada', texto: ultimo.texto, correcao: vale, podeMelhorar };
 }
 
@@ -51,7 +52,9 @@ export const juntarEnvios = (daqui = [], deLa = []) =>
 // Os envios que chegaram, com o que estava sendo escrito neste celular.
 export function comRascunhos(envios, atual) {
   const r = { ...envios };
-  for (const [id, { rascunho }] of Object.entries(atual || {})) if (rascunho) r[id] = { ...VAZIO, ...r[id], rascunho };
+  for (const [id, { rascunho, reescrevendo }] of Object.entries(atual || {})) {
+    if (rascunho || reescrevendo) r[id] = { ...VAZIO, ...r[id], rascunho, ...(reescrevendo ? { reescrevendo } : {}) };
+  }
   return r;
 }
 

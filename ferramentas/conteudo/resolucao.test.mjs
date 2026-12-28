@@ -68,4 +68,7 @@ test('o conversor do professor lê "Resolução 1: texto | conta"', () => {
   assert.deepEqual(erros, []);
   assert.deepEqual(itens[0].resolucao, [{ texto: 'Some as metades.', conta: `${frac(1, 2)} + ${frac(1, 2)} = 1` }, { texto: 'Deu 1.' }]);
   assert.match(converterTexto(md('Resolução 2: a')).erros.join(), /em ordem/);
+  const modulo = converterTexto(md('Resolução 1: O módulo é a distância até o zero: |−3| = 3 |\nResolução 2: Some. | |−3| + 1 = 4'));
+  assert.deepEqual(modulo.itens[0].resolucao, [{ texto: 'O módulo é a distância até o zero: |−3| = 3' }, { texto: 'Some.', conta: '|−3| + 1 = 4' }]);
+  assert.match(converterTexto(md('Resolução 1: a | b | c\nResolução 2: d')).erros.join(), /só uma conta/);
 });

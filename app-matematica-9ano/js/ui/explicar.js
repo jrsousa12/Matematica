@@ -63,7 +63,8 @@ function ligarCampo(container, id, refazer) {
   });
   botao.addEventListener('click', async () => {
     botao.disabled = true;
-    const { moedas } = await enviarAberta(id, campo.value);
+    const { ok, moedas } = await enviarAberta(id, campo.value);
+    if (!ok) return toast('Esta atividade já foi enviada, talvez em outro celular. Seu texto continua aqui: copie se quiser guardar.', 6000);
     enviarDepois();
     refazer(moedas);
   });

@@ -68,7 +68,7 @@ export function paraBanco(s, habilidades = []) {
       diagnostica_feita: diagnostica,
       ...(s.loja ? { loja: s.loja } : {}),
       ...(s.desafios?.length ? { desafios: Object.fromEntries(s.desafios.map((d) => [d.codigo, d])) } : {}),
-      ...(s.abertas ? { abertas: lerEnvios(s.abertas) } : {}),
+      abertas: lerEnvios(s.abertas), // sempre: sem o campo, as respostas que estavam no celular saem
       ...(s.selos ? { selos: normalizarSelos(s.selos) } : {}),
       ...(s.bau ? { cartas_bau: [s.bau.cartas ?? []].flat().map(String), acessorios: normalizarGanhos(s.bau.acessorios) } : {}),
       ...(s.acabamentos ? { acabamentos: normalizarEscolhas(s.acabamentos) } : {}),

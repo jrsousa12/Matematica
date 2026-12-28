@@ -80,6 +80,16 @@ try {
   // Ficha do aluno, e apagar leva as correções
   await rota('painel'); await page.waitForSelector('#tabela .link-aluno'); await page.locator('.link-aluno', { hasText: 'Bia' }).click(); await page.waitForSelector('#modal-aluno[open]');
   ok(/Atividades abertas[\s\S]*9N2\.3_a01[\s\S]*Ainda não[\s\S]*10% de 220 = 22/.test(await texto('#modal-aluno')), 'a ficha mostra a atividade e a situação'); await page.keyboard.press('Escape');
+  // Correção mudada em outro computador, sem nada da Bia por corrigir aqui
+  await irAba(); await page.selectOption('#sel-aberta', ID); await page.waitForTimeout(3100); await receberDaqui();
+  await gravar(DONO, [`${T}/2/correcoes/${ID}`, { marca: 'parte', comentario: 'mudei', resposta_em: hora('00:02'), corrigida_em: new Date() }]);
+  await receberDaqui(); await page.waitForFunction(() => /mudei/.test(document.querySelector('main').innerText)); ok(await situacao('Bia') === 'Em parte', 'correção mudada em outro computador chega aqui');
+  // Resposta nova no meio de "Mudar a correção", com a internet caindo só na hora das correções
+  await card('Bia').locator('[data-mudar]').click(); await card('Bia').locator('textarea').focus(); await enviar(2, '700002', escreveu(['10% de 220 = 22', hora('00:02')], ['Agora: 198', hora('00:10')]));
+  N.falha = (u, corpo) => (/correcoes/.test(corpo) ? 'cai' : null); await receberDaqui(); N.falha = null;
+  ok((await doBanco('config')).find((c) => c.key === 'nuvem_turma').value.novidades.includes('Bia Souza'), 'a internet caiu nas correções: a novidade ficou registrada');
+  await card('Bia').locator('[data-devolver]').click(); await page.waitForFunction(() => /resposta nova de Bia/.test(document.querySelector('#ab-recado').textContent));
+  ok(await situacao('Bia') === 'Para corrigir' && await page.evaluate(() => document.activeElement.tagName === 'TEXTAREA'), 'chegou resposta nova no meio: avisa e o cartão volta para corrigir');
   await rota('turma'); await linha('Bia').locator('[data-aluno]').click(); await page.click('#janela-turma [data-faz=apagar]'); await page.click('#janela-turma [data-faz=sim]'); await espera(/Dados de Bia Souza apagados/);
   ok((await lerColecao(`${T}/2/correcoes`)).length === 0 && !(await doBanco('correcoes')).some((c) => c.ra === '700002'), 'apagar o aluno apaga as correções, aqui e na nuvem');
   semErros();

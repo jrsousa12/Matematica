@@ -61,6 +61,13 @@ try {
   // Correção que chega enquanto ele escreve não toma a tela
   await page.fill('#ab-texto', 'Agora sim: −(−5) = +5'); await corrigir('parte', 'Outro comentário'); await c.enviar();
   ok(await page.inputValue('#ab-texto') === 'Agora sim: −(−5) = +5', 'chegou correção no meio da escrita: o texto não se perde');
+  // O outro celular enviou antes: o app avisa e o texto não some
+  const guardado = await c.banco(async (db, repo) => repo.obterConfig('abertas'));
+  await page.evaluate(async (id) => { const repo = await import('./js/db/progress-repo.js'); const t = await repo.obterConfig('abertas'); t[id] = { rascunho: '', envios: [...t[id].envios, { texto: 'do outro', enviada_em: '2099-01-01T00:00:00-03:00' }] }; await repo.definirConfig('abertas', t); }, ID);
+  await page.click('#ab-enviar'); await page.waitForFunction(() => /já foi enviada/.test(document.querySelector('.aviso-toast')?.innerText ?? ''));
+  ok(await page.inputValue('#ab-texto') === 'Agora sim: −(−5) = +5', 'envio recusado: avisa e mantém o texto no campo');
+  await page.evaluate(async (t) => (await import('./js/db/progress-repo.js')).definirConfig('abertas', t), guardado);
+  await page.fill('#ab-texto', ''); await page.fill('#ab-texto', 'Agora sim: −(−5) = +5');
   // Sem internet: envia do mesmo jeito e sobe depois
   await page.clock.setFixedTime(new Date(Date.now() + 3600000)); // o relógio do teste fica parado: a segunda resposta é mais tarde
   rede.falha = () => 'cai'; await page.click('#ab-enviar'); await espera(/Enviada/);

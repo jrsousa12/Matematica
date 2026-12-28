@@ -32,7 +32,7 @@ function lerCampos(linhas) {          // linhas: [{ n, t }] -> { campos: Map, al
     if ((m = t.match(/^([A-D])\)\s*(.*?)(\s*\*)?\s*$/))) { alts.push({ letra: m[1], texto: m[2], certa: !!m[3], n }); atual = null; continue; }
     if ((m = t.match(/^Linha\s+(\d+):\s*(.*)$/i))) { linhasErro.push({ num: Number(m[1]), texto: m[2], n }); atual = null; continue; }
     if ((m = t.match(/^Passo\s+(\d+):\s*(.*)$/i))) { passos.push({ num: Number(m[1]), partes: m[2].split('|').map((x) => x.trim()), n }); atual = null; continue; }
-    if ((m = t.match(/^Resolu[cç][aã]o\s+(\d+):\s*(.*)$/i))) { resolucao.push({ num: Number(m[1]), partes: m[2].split('|').map((x) => x.trim()) }); atual = null; continue; }
+    if ((m = t.match(/^Resolu[cç][aã]o\s+(\d+):\s*(.*)$/i))) { resolucao.push({ num: Number(m[1]), partes: m[2].split(/\s\|(?:\s|$)/).map((x) => x.trim()) }); atual = null; continue; }
     if ((m = t.match(/^Par:\s*(.*)$/i))) { pares.push({ partes: m[1].split('|').map((x) => x.trim()), n }); atual = null; continue; }
     if ((m = t.match(/^Erro\s+(.+?):\s*(.*)$/i))) { atual = { alvo: erros, item: { chave: m[1].trim(), motivo: m[2], n } }; erros.push(atual.item); continue; }
     if ((m = t.match(/^([A-Za-zÀ-ú]+):\s*(.*)$/)) && ROTULOS.includes(SEM_ACENTO(m[1]))) {
@@ -112,6 +112,7 @@ function montarQuestao(bloco, cabecalho) {
   q.explicacao_erro = paraHtml(v('errou'));
   if (resolucao.length) {              // F10.2: "Resolução 1: explicação | conta" (a conta é opcional)
     if (resolucao.some((r, i) => r.num !== i + 1)) p.push(`linha ${bloco.n}: escreva "Resolução 1:", "Resolução 2:"... em ordem`);
+    if (resolucao.some((r) => r.partes.length > 2)) p.push(`linha ${bloco.n}: cada "Resolução" tem só uma conta: "explicação | conta" (módulo se escreve sem espaço dentro: |−3|)`);
     q.resolucao = resolucao.map(({ partes: [t, c] }) => ({ texto: paraHtml(t), ...(c ? { conta: paraHtml(c) } : {}) }));
   }
   return { q, p };

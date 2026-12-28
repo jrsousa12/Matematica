@@ -30,7 +30,7 @@ export async function abertasDaHabilidade(codigo) {
 
 export const guardarRascunho = (id, rascunho) => mudar(id, (r, s) => (s.fase === 'escrever' ? { ...r, rascunho } : null));
 // "Melhorar a resposta": volta a escrever a partir do que foi enviado.
-export const comecarDeNovo = (id) => mudar(id, (r, s) => (s.podeMelhorar ? { ...r, rascunho: s.texto } : null));
+export const comecarDeNovo = (id) => mudar(id, (r, s) => (s.podeMelhorar ? { ...r, rascunho: s.texto, reescrevendo: true } : null));
 
 // { ok, moedas }: 5 no primeiro envio da atividade, 0 no segundo.
 export async function enviarAberta(id, texto) {

@@ -32,6 +32,18 @@ export const guardarRecebidas = (ra, lista) => db.transaction('rw', [db.correcoe
   }
 });
 
+// Até que hora as correções deste aluno já foram trazidas da nuvem (hora do servidor).
+export const lerCursor = async (numero) => (await db.nuvem_alunos.get(numero))?.correcoes_ate ?? null;
+export const guardarCursor = (numero, correcoes_ate) => db.transaction('rw', [db.nuvem_alunos], async () => {
+  const atual = await db.nuvem_alunos.get(numero);
+  if (atual) await db.nuvem_alunos.put({ ...atual, correcoes_ate });
+});
+
+// Apagado só da nuvem: as correções saíram de lá; se ele ligar de novo, vão outra vez.
+export async function voltarAPendentes(ra) {
+  await db.correcoes.bulkPut((await db.correcoes.where('ra').equals(ra).toArray()).map((c) => ({ ...c, pendente: true })));
+}
+
 // O aluno trocou de código interno (celular novo): as correções vão com ele.
 export async function mudarDeAluno(de, para) {
   await db.correcoes.bulkPut((await db.correcoes.where('ra').equals(de).toArray()).map((c) => ({ ...c, ra: para })));

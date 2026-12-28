@@ -15,6 +15,7 @@ const { db } = await import('../js/db/schema.js');
 const repo = await import('../js/db/progress-repo.js');
 const a = await import('../js/db/abertas-repo.js');
 const { montarSnapshot2 } = await import('../js/export/montador-2.js');
+const { paraBanco } = await import('../js/export/restaurar-2.js');
 const { juntar } = await import('../js/motor/juntar.js');
 
 const H1 = '2027-03-10T10:00:00-03:00', H2 = '2027-03-11T10:00:00-03:00';
@@ -88,6 +89,11 @@ test('banco: 5 moedas só no primeiro envio, um segundo envio depois de corrigid
   assert.deepEqual(await a.guardarCorrecoes([{ id: ID, ...corr('parte', e.enviada_em), corrigida_em: 'z' }, { id: 'ruim' }]), [ID]);
   assert.equal(await a.comecarDeNovo(ID), true);
   assert.equal((await s()).texto, '200 + 20');
+  assert.equal(await a.guardarRascunho(ID, ''), true, 'apagou tudo antes de escrever de novo');
+  assert.deepEqual([(await s()).fase, (await s()).texto], ['escrever', '']);
+  await a.gravarEnvios(m.lerEnvios(await a.obterEnvios()));
+  assert.equal((await s()).fase, 'escrever', 'estudo do outro celular chegou com o campo vazio');
+  assert.equal(await a.guardarRascunho(ID, 'mel'), true);
   mock.timers.setTime(Date.parse(H2));
   assert.deepEqual(await a.enviarAberta(ID, 'melhor'), { ok: true, moedas: 0 });
   assert.deepEqual(await moedas(), [15, 7]);
@@ -95,6 +101,12 @@ test('banco: 5 moedas só no primeiro envio, um segundo envio depois de corrigid
   await a.guardarRascunho('9N1.5_a01', 'aqui');
   await a.gravarEnvios({});
   assert.deepEqual([(await s()).fase, (await a.abertasDaHabilidade('9N1.5'))[0].situacao.texto], ['escrever', 'aqui']);
+});
+
+test('restaurar um arquivo sem atividades não deixa as respostas de quem estava no celular', () => {
+  const arquivo = montarSnapshot2({ quando: H2, perfil: { nome: 'A', ra: '1', turma_codigo: 't', criado_em: H1 }, progresso: { xp_total: 0, moedas: 0 }, liberacao: { codigos: [] },
+    sessoes: [], respostas: [], dominio: [], revisao: [], badges: [], abertas: [] });
+  assert.deepEqual(paraBanco(arquivo).config.abertas, {});
 });
 
 test('conteúdo publicado: o app nunca leva a resposta esperada', () => {

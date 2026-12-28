@@ -89,7 +89,9 @@ export async function renderizar(el) {
       const foi = ligados.has(x.ra) && await devolver();
       await ler(); desenhar();
       el.querySelector('#ab-recado').textContent = foi ? `Correção de ${x.nome} devolvida.` : `Correção de ${x.nome} guardada.`;
-      cartaoDe(x.ra)?.querySelector('[data-mudar]').focus();
+      const agora = atual().alunos.find((i) => i.ra === x.ra);
+      if (agora && agora.ultimo.enviada_em !== x.ultimo.enviada_em) el.querySelector('#ab-recado').textContent = `Chegou uma resposta nova de ${x.nome}: a correção ficou na anterior.`;
+      cartaoDe(x.ra)?.querySelector('[data-mudar], textarea').focus();
     }
   });
 

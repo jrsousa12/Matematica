@@ -71,6 +71,8 @@ test('ida e volta com a nuvem: pendente só de quem tem o celular ligado', async
   await c.guardarRecebidas('RA1', [deLa]); assert.equal((await minhas())[0].marca, 'certo', 'a daqui ainda não foi: fica');
   await c.marcarEnviada((await c.correcoesPendentes())[0].correcao); assert.deepEqual(await c.correcoesPendentes(), []);
   await c.guardarRecebidas('RA1', [deLa]); assert.equal((await minhas())[0].marca, 'ainda');
+  await c.guardarCursor(1, H2); await c.guardarCursor(9, H2);
+  assert.deepEqual([await c.lerCursor(1), await c.lerCursor(2), await c.lerCursor(9)], [H2, null, null]);
   await db.correcoes.clear(); await c.marcarEnviada(p.correcao); assert.equal((await minhas()).length, 0, 'apagada enquanto ia: não volta');
 });
 
@@ -79,6 +81,14 @@ test('celular novo: as correções vão para o código novo', async () => {
   await db.nuvem_alunos.put({ numero: 1, ra: 'RA1', montar: true });
   await terminarMontagem(1, 'RA9');
   assert.deepEqual([(await minhas()).length, (await minhas('RA9')).length], [0, 1]);
+});
+
+test('apagado só da nuvem: a correção já devolvida volta a ficar pendente, para quando ele ligar de novo', async () => {
+  await substituirSnapshot(aluno([envio()]), H1); await corrigir('parte');
+  await db.chamada.put({ numero: 1, nome: 'Aluno RA1' }); await db.nuvem_alunos.put({ numero: 1, ra: 'RA1' });
+  await c.marcarEnviada((await minhas())[0]);
+  await apagarDaqui({ turma: '9A-2027', numero: 1, onde: 'nuvem' });
+  assert.deepEqual((await minhas()).map((x) => [x.marca, x.pendente]), [['parte', true]]);
 });
 
 test('apagar o aluno e limpar tudo levam as correções; a cópia guarda, e cópia antiga continua servindo', async () => {
