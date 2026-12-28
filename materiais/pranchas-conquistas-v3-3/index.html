@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Medalhas novas das conquistas</title>
+<meta name="claude:search" content="Prévia das 36 medalhas novas de conquista de um app de Matemática, separadas por grau (bronze, prata, ouro, lendária e cósmica), como aparecem no app. Quem abre troca entre ganha e por ganhar, claro e escuro, e toca numa medalha para ver grande.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="conquistas.css">
+<style>
+@font-face{font-family:"Baloo 2";src:url(baloo-2.woff2);font-weight:400 800}
+@font-face{font-family:Lexend;src:url(lexend.woff2);font-weight:300 800}
+:root{color-scheme:dark;--fonte-titulo:"Baloo 2",sans-serif;--peso-titulo:800;--esp-2:8px;--esp-3:12px;--esp-4:16px;--texto-sm:14px;--raio-sm:14px;--cor-foco:#5ef0ff;--cartao:#171c4a;--tinta:#fff;--cor-texto-suave:#c9d2ff;--linha:#6f7fd0}
+:root[data-tema=claro]{--cartao:#fff;--tinta:#1c1b3a;--cor-texto-suave:#545a80;--linha:#a7b0dc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(170deg,#0b1240,#1b1160 45%,#341470) fixed;color:#fff;font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1.1;margin:0}
+h1{font-size:clamp(30px,5vw,44px)}h2{font-size:24px}p{margin:0;max-width:64ch}
+main,header{max-width:1100px;margin:auto;padding:24px 16px;display:grid;gap:16px}
+nav{position:sticky;top:env(safe-area-inset-top,0);z-index:2;background:#0b1240;border-block:1px solid #ffffff22}
+nav>div{max-width:1100px;margin:auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px 20px}nav span{display:flex;gap:6px}
+nav button,dialog button{font:600 15px/1.2 Lexend,sans-serif;color:#fff;background:#ffffff12;border:1.5px solid #a0b9ff99;border-radius:12px;padding:8px 14px;min-height:44px;cursor:pointer}
+button[aria-pressed=true]{background:#ffd23f;border-color:#ffd23f;color:#2a1a00}
+:focus-visible{outline:3px solid #5ef0ff;outline-offset:2px}
+main section{background:var(--cartao);color:var(--tinta);border-radius:22px;padding:18px 14px}
+main section>p{color:var(--cor-texto-suave);font-size:15px}
+.conquista{border:1.5px solid var(--linha);padding:10px 4px}
+dialog{border:0;border-radius:22px;background:var(--cartao);color:var(--tinta);width:min(92vw,360px);padding:22px;text-align:center}
+dialog::backdrop{background:#050820cc}dialog>div{display:grid;gap:12px;justify-items:center}dialog button{background:none;color:inherit}
+</style></head><body>
+<header><h1>As 36 medalhas novas</h1><p>São os desenhos do seu pacote V3.3, como já estão no app de teste. Toque numa medalha para ver grande.</p></header>
+<nav><div><span role="group" aria-label="Situação"><button data-k="estado" data-v="ganha">Ganha</button><button data-k="estado" data-v="falta">Por ganhar</button></span><span role="group" aria-label="Tema"><button data-k="tema" data-v="claro">Claro</button><button data-k="tema" data-v="escuro">Escuro</button></span></div></nav>
+<main></main><dialog aria-label="Medalha"><div></div></dialog>
+<script src="dados.js"></script>
+<script>{
+const G=[['c','Cósmica','Órbitas em movimento, coroa e brilhos.'],['l','Lendária','Coroa, halo e brilhos.'],['o','Ouro','Louros e um reflexo que passa de vez em quando.'],['p','Prata','Parada.'],['br','Bronze','Parada.']];
+const e={estado:'ganha',tema:'claro'},main=document.querySelector('main'),dlg=document.querySelector('dialog');
+const pintar=()=>{document.documentElement.dataset.tema=e.tema;document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',e[b.dataset.k]===b.dataset.v));
+main.innerHTML=G.map(([g,n,d])=>{const m=MEDALHAS.filter(x=>x.grau===g);return `<section><h2>${n} (${m.length})</h2><p>${d}</p><div class="conquistas__grade">${m.map(x=>`<button class="conquista" data-id="${x.id}">${x[e.estado]}<strong>${x.titulo}</strong></button>`).join('')}</div></section>`}).join('')};
+document.querySelector('nav').onclick=v=>{const b=v.target.closest('[data-k]');if(b){e[b.dataset.k]=b.dataset.v;pintar()}};
+main.onclick=v=>{const b=v.target.closest('[data-id]');if(!b)return;const x=MEDALHAS.find(m=>m.id===b.dataset.id);
+dlg.firstElementChild.className='conquista-aberta';dlg.firstElementChild.innerHTML=`${x[e.estado].replaceAll(/cq\d+-/g,'g-')}<h2>${x.titulo}</h2><p>${x.como}</p><button>Fechar</button>`;dlg.showModal();dlg.querySelector('button').onclick=()=>dlg.close()};
+pintar()}</script></body></html>

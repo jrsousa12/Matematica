@@ -1,4 +1,5 @@
-/* Conquistas (js/ui/conquistas.js): grade no Perfil, janela ao tocar e "Nova conquista" no Resultado. Desenhos parados. */
+/* Conquistas (js/ui/conquistas.js): grade no Perfil, janela ao tocar e "Nova conquista" no Resultado.
+   Medalhas V3.3: bronze e prata paradas; ouro, lendária e cósmica com movimento sutil (animações no fim do arquivo). */
 .conquistas { display: grid; gap: var(--esp-3); }
 .conquistas h3 { margin: 0; display: flex; justify-content: space-between; align-items: baseline; gap: var(--esp-2); }
 .conquistas h3 small { color: var(--cor-texto-suave); font-size: var(--texto-sm); }
@@ -8,15 +9,51 @@
 .conquista:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
 .conquista small { color: var(--cor-texto-suave); }
 .conquista .barra-progresso { display: block; width: 80%; height: 8px; }
-.conquista__medalha { display: block; width: 84px; height: auto; margin-inline: auto; }
+.conquista__medalha { display: block; width: 88px; height: auto; margin-inline: auto; }
 .conquista__medalha--falta { filter: grayscale(1); opacity: 0.55; }
 .conquista__numero { font-family: var(--fonte-titulo); font-weight: var(--peso-titulo); }
-.conquista-perto { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--esp-3); align-items: center; }
+.conquista-perto { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: var(--esp-3); align-items: center; }
 .conquista-perto p { margin: 2px 0 var(--esp-2); }
 .conquista-perto .barra-progresso, .conquista-aberta .barra-progresso { display: block; }
-.conquista-aberta .conquista__medalha { width: min(50vw, 180px); }
+.conquista-aberta .conquista__medalha { width: min(54vw, 196px); }
 .conquista-nova__lista { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--esp-4); }
-.conquista-nova__lista > div { flex: 0 1 170px; }
+.conquista-nova__lista > div { flex: 0 1 176px; }
 .conquista-nova__lista p { margin: 0; }
-.conquista-nova .conquista__medalha { width: 150px; }
-@media (min-width: 700px) { .conquistas__grade { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); } }
+.conquista-nova .conquista__medalha { width: 162px; }
+@media (min-width: 700px) { .conquistas__grade { grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); } }
+
+/* Movimento das medalhas. .conquista__medalha--parada: a que falta, animações desligadas, modo leve ou menos movimento */
+.n-anim-o .n-sheen { animation: n-sheen 4.8s ease-in-out infinite; }
+:is(.n-anim-l, .n-anim-c) .n-sheen { animation: n-sheen 3.5s ease-in-out infinite; }
+:is(.n-twinkle, .cosmo-star-pulse) { transform-origin: center; transform-box: fill-box; }
+:is(.n-anim-l, .n-anim-c) .n-twinkle { animation: n-pulse 2.4s ease-in-out infinite; }
+:is(.n-anim-l, .n-anim-c) .l32-halo { animation: l-halo 4s ease-in-out infinite; }
+.n-anim-c .c2-neb { animation: c-neb 5s ease-in-out infinite; }
+.n-anim-c .c2-ring { transform-origin: 100px 100px; animation: c-ring 48s linear infinite; }
+:is(.c-tw, .sup-glint, .sup-star) { transform-origin: 0 0; }
+.c-tw { opacity: 0; }
+.c-tw--forte { animation: c-tw-forte 12s ease-in-out infinite; }
+.c-tw--medio { animation: c-tw-medio 12s ease-in-out infinite; }
+.c-tw--fraco { animation: c-tw-fraco 12s ease-in-out infinite; }
+.sup-glint { animation: sup-glint 3.2s ease-in-out infinite; }
+.sup-star { animation: sup-star 4.5s ease-in-out infinite; }
+:is(.fita-sway, .fita-sway-c) { transform-origin: 100px 152px; }
+.fita-sway { animation: fita-sway 5.2s ease-in-out infinite; }
+.fita-sway-c { animation: fita-sway-c 4.4s ease-in-out infinite; }
+.cosmo-star-pulse { animation: cosmoStarPulse 4s ease-in-out infinite; }
+.conquista__medalha--parada * { animation: none !important; }
+.conquista__medalha--parada .n-sheen { opacity: 0; }
+.conquista__medalha--parada .c-tw { opacity: 0.55; }
+@keyframes n-sheen { 0%, 68% { opacity: 0; transform: translateX(-60px) skewX(-22deg); } 82% { opacity: 0.34; } 100% { opacity: 0; transform: translateX(120px) skewX(-22deg); } }
+@keyframes n-pulse { 0%, 100% { transform: scale(0.8); opacity: 0.32; } 45% { transform: scale(1.22); opacity: 1; } 70% { transform: scale(0.95); opacity: 0.68; } }
+@keyframes l-halo { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
+@keyframes c-neb { 0%, 100% { opacity: 0.82; } 50% { opacity: 1; } }
+@keyframes c-ring { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes c-tw-forte { 0% { opacity: 0; transform: scale(0.4); } 5% { opacity: 1; transform: scale(1.25); } 14% { opacity: 0.95; transform: scale(1.0); } 23% { opacity: 0; transform: scale(0.45); } 100% { opacity: 0; transform: scale(0.4); } }
+@keyframes c-tw-medio { 0% { opacity: 0; transform: scale(0.5); } 6% { opacity: 0.9; transform: scale(1.12); } 15% { opacity: 0.7; transform: scale(0.96); } 23% { opacity: 0; transform: scale(0.5); } 100% { opacity: 0; transform: scale(0.5); } }
+@keyframes c-tw-fraco { 0% { opacity: 0; transform: scale(0.6); } 6% { opacity: 0.62; transform: scale(1.02); } 15% { opacity: 0.48; transform: scale(0.9); } 23% { opacity: 0; transform: scale(0.6); } 100% { opacity: 0; transform: scale(0.6); } }
+@keyframes sup-glint { 0%, 100% { transform: scale(0.86); opacity: 0.72; } 50% { transform: scale(1.18); opacity: 1; } }
+@keyframes sup-star { 0%, 100% { transform: scale(0.95) rotate(0deg); opacity: 0.92; } 50% { transform: scale(1.08) rotate(8deg); opacity: 1; } }
+@keyframes fita-sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(1.1deg); } }
+@keyframes fita-sway-c { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(1.6deg); } }
+@keyframes cosmoStarPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
