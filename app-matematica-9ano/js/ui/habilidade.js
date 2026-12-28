@@ -11,6 +11,8 @@ import { esc, toast, NOME_SITUACAO, NOME_BIMESTRE, htmlMedalha } from './comum.j
 import { ICONES } from './icones.js';
 import { iconeIlustrado } from './icones-ilustrados.js';
 import { azulejo } from './desenhos-estudo.js';
+import { htmlCaminhos } from './explicar.js';
+import { abertasDaHabilidade } from '../db/abertas-repo.js';
 import { simboloHabilidade } from './simbolos-habilidade.js';
 
 const VOLTA = 2 * Math.PI * 52;
@@ -40,7 +42,7 @@ function caminho(rotulo, detalhe, icone, attrs, classe = 'botao--secundario') {
 }
 
 export async function render(container, params, { navegar }) {
-  const [h, meta] = await Promise.all([resumoHabilidade(params[0]), resumoMetaTreino()]);
+  const [h, meta, abertas] = await Promise.all([resumoHabilidade(params[0]), resumoMetaTreino(), abertasDaHabilidade(params[0])]);
   if (!h) return navegar('mapa');
   const podeTreinar = h.aberta && h.questoes > 0;
   const dominio = h.percentual === null ? 'Ainda sem respostas' : `${h.percentual}% de domínio`;
@@ -69,6 +71,7 @@ export async function render(container, params, { navegar }) {
     : caminho('Lembrar', 'Ficha em breve', 'colinhas', 'disabled')}
           ${caminho('Treinar', podeTreinar ? `${h.questoes} questões` : 'Ainda fechado', 'alvo', `id="treinar" ${podeTreinar ? '' : 'disabled'}`, '')}
           ${caminho('Relâmpago', podeTreinar ? '60 segundos' : 'Ainda fechado', 'raio', `id="relampago" ${podeTreinar ? '' : 'disabled'}`)}
+          ${htmlCaminhos(abertas, h.aberta)}
         </div>
         ${podeTreinar ? htmlMeta(meta) : ''}
         ${h.licoes.length > 1 ? `<h3 class="rotulo">Todas as lições</h3><ul class="lista-licoes" role="list">${h.licoes.map((l) => `

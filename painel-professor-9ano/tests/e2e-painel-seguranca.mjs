@@ -11,6 +11,9 @@ import { validarSnapshot } from '../js/import/validator.js';
 
 const aqui = join(fileURLToPath(import.meta.url), '..', '..');
 const base = JSON.parse(readFileSync(join(aqui, 'tests', 'exemplo-2.0.json'), 'utf8'));
+// O texto livre do aluno (F10.4) também entra no ataque.
+base.abertas = [{ atividade: '9N2.3_a01', texto: 'Não voltou.', enviada_em: '2027-04-19T19:00:00-03:00' }];
+const ABERTA = [{ id: '9N2.3_a01', habilidade: '9N2.3', titulo: 'T', enunciado: 'E', esperada: 'R', criterios: ['C'] }];
 const URL_PAINEL = 'http://localhost:8084/';
 let falhas = 0;
 const confere = (nome, ok, extra = '') => { console.log(`${ok ? 'OK    ' : 'FALHA '} ${nome}${ok ? '' : ` ${extra}`}`); if (!ok) falhas++; };
@@ -47,7 +50,7 @@ await new Promise((r) => setTimeout(r, 1000));
 const browser = await chromium.launch();
 
 async function percorrer(page) {
-  for (const aba of ['habilidades', 'questoes', 'simulados', 'exportar', 'config', 'importar', 'painel']) {
+  for (const aba of ['habilidades', 'questoes', 'abertas', 'simulados', 'exportar', 'config', 'importar', 'painel']) {
     await page.goto(`${URL_PAINEL}#/${aba}`);
     await page.waitForFunction((a) => location.hash === '#/' + a && !document.querySelector('#conteudo .carregando'), aba);
   }
@@ -67,6 +70,7 @@ async function percorrer(page) {
 
 try {
   const ctx = await browser.newContext({ serviceWorkers: 'block' });
+  await ctx.route('**/js/data/2027/abertas.json', (r) => r.fulfill({ contentType: 'application/json', body: JSON.stringify(ABERTA) }));
   const page = await ctx.newPage();
   const erros = [];
   page.on('pageerror', (e) => erros.push(e.message));

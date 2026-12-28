@@ -79,11 +79,12 @@ export async function buscar(token, colecao, { campo, depoisDe, igual, so } = {}
   return linhas.filter((l) => l.document).map((l) => documento(l.document));
 }
 
-// Grava tudo junto ou nada. escritas: [{ apagar: caminho }] ou [{ criar: caminho, dados, hora: 'campo com a hora do servidor' }]
+// Grava tudo junto ou nada. escritas: [{ apagar: caminho }], [{ criar: caminho, dados, hora: 'campo com a hora do servidor' }]
+// ou [{ trocar: caminho, dados, hora }], que grava por cima do que houver
 export async function gravar(token, escritas) {
-  const writes = escritas.map(({ apagar, criar, dados, hora }) => (apagar ? { delete: `${base()}/${apagar}` } : {
-    update: { name: `${base()}/${criar}`, fields: Object.fromEntries(Object.entries(dados).map(([k, v]) => [k, paraValor(v)])) },
-    currentDocument: { exists: false }, updateTransforms: [{ fieldPath: hora, setToServerValue: 'REQUEST_TIME' }]
+  const writes = escritas.map(({ apagar, criar, trocar, dados, hora }) => (apagar ? { delete: `${base()}/${apagar}` } : {
+    update: { name: `${base()}/${criar ?? trocar}`, fields: Object.fromEntries(Object.entries(dados).map(([k, v]) => [k, paraValor(v)])) },
+    ...(criar ? { currentDocument: { exists: false } } : {}), updateTransforms: [{ fieldPath: hora, setToServerValue: 'REQUEST_TIME' }]
   }));
   await pedir(endereco(':commit'), json({ writes }, cabecalho(token)), DO_BANCO);
 }

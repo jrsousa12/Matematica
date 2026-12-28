@@ -1,6 +1,7 @@
 // Seta de voltar no topo, sempre no mesmo lugar, nas telas secundárias. Fora desta lista não aparece.
 
 import { ICONES } from './icones.js';
+import { habilidadeDa } from '../motor/abertas.js';
 
 const DESTINOS = {
   caderno: 'praticar', flashcards: 'praticar', jogos: 'praticar', labs: 'jogos/labs',
@@ -12,6 +13,7 @@ export function destinoDoVoltar(nome, params = []) {
   // Praticar e Estudar só têm volta nas telas de dentro (#/praticar/relampago, #/estudar/licoes)
   if (nome === 'praticar' || nome === 'estudar') return params.length ? nome : '';
   if (nome === 'jogos' && params.length && params[0] !== 'labs') return 'jogos';
+  if (nome === 'explicar') return `habilidade/${habilidadeDa(params[0])}`;
   return DESTINOS[nome] || '';
 }
 

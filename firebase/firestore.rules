@@ -117,6 +117,21 @@ service cloud.firestore {
             && texto(d.sessoes, 60000) && texto(d.respostas, 200000);
         }
       }
+
+      // Correção de uma atividade aberta (F10.4): só o professor escreve, só o aluno dono lê. O texto do aluno vai em "extras".
+      match /correcoes/{atividade} {
+        allow get, list: if professor() || (entrouPor('anonymous') && eDoAluno(turma, aluno));
+        allow create, update: if professor() && correcaoValida(request.resource.data)
+          && exists(/databases/$(database)/documents/turmas/$(turma)/alunos/$(aluno));
+        allow delete: if professorConfirmado();
+
+        function correcaoValida(d) {
+          return atividade.matches('^9[NAGME][0-9]{1,2}[.][0-9]{1,2}_a[0-9]{2}$')
+            && d.keys().hasOnly(['marca', 'comentario', 'resposta_em', 'corrigida_em'])
+            && d.marca in ['certo', 'parte', 'ainda'] && texto(d.comentario, 300)
+            && texto(d.resposta_em, 40) && d.corrigida_em == request.time;
+        }
+      }
     }
   }
 }

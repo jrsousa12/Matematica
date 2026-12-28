@@ -5,7 +5,7 @@
 | Ordem | Item | Situação |
 | :---: | :--- | :--- |
 | 1 | F10.2 Resolução passo a passo | prévia feita em 28/12/2026 (https://claude.ai/artifact/5reCoKWvP1sy7VdZTsyab2, cópia em `materiais/pranchas-passos/`); ✅ tudo A; código no `teste` (app 2.66.0, 28/12/2026). Falta: revisão do piloto (`materiais/lotes/passos-piloto.md`) e publicar os passos |
-| 2 | F10.4 Atividades abertas (só texto) | prévia feita em 28/12/2026 (https://claude.ai/artifact/5SVajRLiTKseBN8zLprh5v, cópia em `materiais/pranchas-abertas/`); esperando as 5 decisões do professor; pronta antes de a turma começar |
+| 2 | F10.4 Atividades abertas (só texto) | prévia feita em 28/12/2026 (https://claude.ai/artifact/5SVajRLiTKseBN8zLprh5v, cópia em `materiais/pranchas-abertas/`); ✅ tudo A; código no `teste` (app 2.67.0 e painel 1.21.0, 28/12/2026). Falta: revisão das 8 atividades (`materiais/lotes/abertas-piloto.md`) e publicar |
 
 ❌ F12.1, editor de questões no painel: excluído pelo professor em 28/12/2026. Não propor de novo.
 
@@ -61,6 +61,8 @@ atividade é o caminho "Explicar" na página da habilidade, com uma fileira de s
 Certo, Em parte e Ainda não, comentário e frases prontas. A volta pela nuvem pede regra nova no Firebase (o professor grava a correção, o
 aluno só lê a dele) e teste no emulador; o professor publica a regra. "Apagar aluno" e "Apagar a turma" precisam apagar também as respostas e correções.
 
-**Decidir (recomendado: tudo A):** (1) o que envia: A só texto, B texto e foto; (2) como a correção volta: A no app de quem ligou o celular e na
+**Feito em 28/12/2026, com uma diferença do plano:** o `schema_version` ficou em 2.1 (campo opcional `abertas`), para o painel antigo não recusar o arquivo.
+
+**Decidido pelo professor em 28/12/2026: tudo A:** (1) o que envia: A só texto, B texto e foto; (2) como a correção volta: A no app de quem ligou o celular e na
 aula para os outros, B só na aula; (3) por enviar: A 5 moedas, uma vez por atividade, sem XP, B nada; (4) reescrever: A mais uma vez com "Em parte"
 ou "Ainda não", B um envio só; (5) quem escreve as primeiras: A Claude, 8 do 1º bimestre, com revisão do professor com o Gemini, B o professor.

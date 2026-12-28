@@ -12,10 +12,10 @@ import { VISUAIS } from '../js/ui/visual.js';
 const ler = (arquivo) => readFileSync(new URL(`../js/${arquivo}`, import.meta.url), 'utf8');
 const semCorFixa = (svg, nome) => assert.doesNotMatch(svg, /#[0-9a-f]{3,8}\b|undefined|NaN/i, `${nome}: só cores dos tokens`);
 
-test('17 desenhos, todos diferentes, sem cor fixa', () => {
-  assert.equal(NOMES_ILUSTRADOS.length, 17);
+test('18 desenhos, todos diferentes, sem cor fixa', () => {
+  assert.equal(NOMES_ILUSTRADOS.length, 18);
   const desenhos = NOMES_ILUSTRADOS.map((n) => iconeIlustrado(n));
-  assert.equal(new Set(desenhos).size, 17);
+  assert.equal(new Set(desenhos).size, 18);
   desenhos.forEach((d, i) => semCorFixa(d, NOMES_ILUSTRADOS[i]));
   assert.equal(iconeIlustrado('nome-que-nao-existe'), iconeIlustrado('extras'), 'nome errado mostra a mochila, não um buraco');
 });

@@ -8,6 +8,7 @@ import { substituirSnapshot } from '../db/teacher-repo.js';
 import * as repo from '../db/turma-repo.js';
 import { montarDaNuvem } from '../import/montar-da-nuvem.js';
 import { reconferir } from '../import/reconferir.js';
+import { acertarCorrecoes } from './correcoes.js';
 import { carregarConteudo } from '../conteudo/carregar.js';
 import { isoLocal } from '../util/datas.js';
 
@@ -79,6 +80,7 @@ async function receberAgora() {
       if (erro) problemas.push(`${nomeDe(numero)}: ${erro}`); else novidades.push(nomeDe(numero));
     }
   }
+  await acertarCorrecoes(token, turma);
   await repo.guardarNuvemTurma({ ...ligacoes, recebido_em: isoLocal(), novidades, problemas });
   return novidades.length;
 }

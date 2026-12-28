@@ -1,4 +1,4 @@
-// Navegação por hash entre as 10 abas: Painel, Turma, Habilidades, Questões, Liberação, Simulados, Importar, Exportar,
+// Navegação por hash entre as 11 abas: Painel, Turma, Habilidades, Questões, Abertas, Liberação, Simulados, Importar, Exportar,
 // Documentos e Configurações.
 // Cada aba é um módulo com renderizar(elemento).
 
@@ -6,6 +6,7 @@ import * as painel from './ui/tab-painel.js';
 import * as turma from './ui/tab-turma.js';
 import * as habilidades from './ui/tab-habilidades.js';
 import * as questoes from './ui/tab-questoes.js';
+import * as abertas from './ui/tab-abertas.js';
 import * as liberacao from './ui/tab-liberacao.js';
 import * as simulados from './ui/tab-simulados.js';
 import * as importar from './ui/tab-importar.js';
@@ -19,6 +20,7 @@ const ABAS = {
   turma: { titulo: 'Turma', modulo: turma },
   habilidades: { titulo: 'Habilidades', modulo: habilidades },
   questoes: { titulo: 'Questões', modulo: questoes },
+  abertas: { titulo: 'Atividades abertas', modulo: abertas },
   liberacao: { titulo: 'Liberação', modulo: liberacao },
   simulados: { titulo: 'Simulados', modulo: simulados },
   importar: { titulo: 'Importar', modulo: importar },

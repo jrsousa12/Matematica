@@ -1,7 +1,7 @@
 // Apagar um aluno deste computador (Firebase N5): registros, dias recebidos, fotos do "desfazer" e histórico de importação.
 // Fica só o número de quem foi apagado e a hora: serve para uma cópia de segurança antiga não o trazer de volta.
 import { db } from './schema.js';
-import { apagarAluno, TABELAS } from './teacher-repo.js';
+import { apagarDeVez, TABELAS } from './teacher-repo.js';
 
 const DO_APAGAR = [...TABELAS, 'chamada', 'nuvem_alunos', 'nuvem_dias', 'import_log', 'import_snapshot', 'config'];
 const simples = (t) => String(t ?? '').normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ').trim().toLowerCase();
@@ -54,7 +54,7 @@ export async function tirarAluno(numero, onde, listaDeAntes) {
     if (elo?.ra) await db.nuvem_alunos.put({ numero, ra: elo.ra, so_arquivo: true }); // para achar o registro se um dia for apagar tudo
     for (const a of registros) await db.alunos.put({ ...a, origem: 'arquivo' });
   } else {
-    for (const { ra } of registros) await apagarAluno(ra);
+    for (const { ra } of registros) await apagarDeVez(ra);
     await tirarDoHistorico(registros.map((a) => a.ra));
   }
   if (naChamada) await db.chamada.put({ ...naChamada, termo: false });

@@ -4,9 +4,9 @@
 
 import { db } from './schema.js';
 
-const TABELAS_DO_ALUNO = ['sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'badges'];
+const TABELAS_DO_ALUNO = ['sessoes', 'respostas', 'dominio_habilidade', 'resumo_respostas', 'badges', 'abertas'];
 const UNICAS = ['progresso', 'export_log_aluno', 'liberacao_aluno'];
-export const TABELAS = ['alunos', ...UNICAS, ...TABELAS_DO_ALUNO];
+export const TABELAS = ['alunos', ...UNICAS, ...TABELAS_DO_ALUNO, 'correcoes'];
 
 // Resumos de bimestres encerrados: um por questão (se vier repetido, soma).
 function juntarResumos(lista) {
@@ -46,7 +46,8 @@ export function snapshotParaLinhas(s, importadoEm) {
     respostas: comRa(s.respostas),
     dominio_habilidade: comRa(s.dominio_habilidade),
     resumo_respostas: comRa(juntarResumos(s.resumo_respostas ?? [])),
-    badges: comRa(s.badges)
+    badges: comRa(s.badges),
+    abertas: comRa((s.abertas ?? []).map(({ atividade, texto, enviada_em }) => ({ atividade, texto, enviada_em })))
   };
 }
 
@@ -66,10 +67,16 @@ export async function apagarAluno(ra) {
   for (const nome of TABELAS_DO_ALUNO) await db[nome].where('ra').equals(ra).delete();
 }
 
+// O aluno sai do painel: vai junto a correção das atividades abertas, que a importação não troca.
+export async function apagarDeVez(ra) {
+  await apagarAluno(ra);
+  await db.correcoes.where('ra').equals(ra).delete();
+}
+
 async function gravarLinhas(linhas) {
   await db.alunos.put(linhas.alunos);
   for (const nome of UNICAS) if (linhas[nome]) await db[nome].put(linhas[nome]);
-  for (const nome of TABELAS_DO_ALUNO) await db[nome].bulkPut(linhas[nome]);
+  for (const nome of TABELAS_DO_ALUNO) await db[nome].bulkPut(linhas[nome] ?? []); // foto do "desfazer" de antes da tabela existir
 }
 
 // Substitui os dados do aluno pelo snapshot, tudo ou nada.
@@ -84,15 +91,16 @@ export function substituirSnapshot(snapshot, importadoEm) {
 // Volta o aluno ao estado de antes (dados = foto de lerAlunoCompleto, ou null para remover).
 export function restaurarAluno(ra, dados) {
   return db.transaction('rw', tabelas(), async () => {
+    if (!dados) { await apagarDeVez(ra); return; }
     await apagarAluno(ra);
-    if (dados) await gravarLinhas(dados);
+    await gravarLinhas(dados);
   });
 }
 
 // Lê a base inteira, agrupada por RA, para o painel calcular métricas.
 export async function lerBase() {
-  const [alunos, progresso, exportLog, liberacao, ...listas] = await Promise.all([
-    db.alunos.toArray(), db.progresso.toArray(), db.export_log_aluno.toArray(), db.liberacao_aluno.toArray(),
+  const [correcoes, alunos, progresso, exportLog, liberacao, ...listas] = await Promise.all([
+    db.correcoes.toArray(), db.alunos.toArray(), db.progresso.toArray(), db.export_log_aluno.toArray(), db.liberacao_aluno.toArray(),
     ...TABELAS_DO_ALUNO.map((nome) => db[nome].toArray())
   ]);
   const porRa = (lista) => {
@@ -106,12 +114,14 @@ export async function lerBase() {
   const unico = (lista) => new Map(lista.map((x) => [x.ra, x]));
   const [prog, log, lib] = [progresso, exportLog, liberacao].map(unico);
   const agrupadas = listas.map(porRa);
+  const corrigidas = porRa(correcoes);
   return alunos.map((aluno) => {
     const item = {
       aluno,
       progresso: prog.get(aluno.ra) ?? null,
       export_log: log.get(aluno.ra) ?? null,
-      liberacao: lib.get(aluno.ra) ?? null
+      liberacao: lib.get(aluno.ra) ?? null,
+      correcoes: corrigidas.get(aluno.ra) ?? []
     };
     TABELAS_DO_ALUNO.forEach((nome, i) => { item[nome] = agrupadas[i].get(aluno.ra) ?? []; });
     return item;

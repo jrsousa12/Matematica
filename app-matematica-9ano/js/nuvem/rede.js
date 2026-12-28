@@ -71,9 +71,13 @@ export async function gravar(token, escritas) {
 }
 
 // Dias gravados depois da hora "desde" (todos, sem ela): [{ id, enviado_em }], sem o conteúdo.
-export async function listarDias(token, raiz, desde) {
-  const field = { fieldPath: 'enviado_em' };
-  const structuredQuery = { from: [{ collectionId: 'dias' }], select: { fields: [field] },
+export const listarDias = (token, raiz, desde) => listar(token, raiz, 'dias', 'enviado_em', desde, true);
+// O que o professor devolveu depois da hora "desde": [{ id, marca, comentario, resposta_em, corrigida_em }].
+export const listarCorrecoes = (token, raiz, desde) => listar(token, raiz, 'correcoes', 'corrigida_em', desde);
+
+async function listar(token, raiz, collectionId, fieldPath, desde, soAHora) {
+  const field = { fieldPath };
+  const structuredQuery = { from: [{ collectionId }], ...(soAHora ? { select: { fields: [field] } } : {}),
     ...(desde ? { where: { fieldFilter: { field, op: 'GREATER_THAN', value: { timestampValue: desde } } } } : {}) };
   const linhas = await pedir(`https://firestore.googleapis.com/v1/${base()}/${raiz}:runQuery`, json({ structuredQuery }, autorizar(token)), DO_BANCO);
   return linhas.filter((l) => l.document).map(({ document: d }) => ({ id: d.name.split('/').pop(), ...deCampos(d.fields) }));

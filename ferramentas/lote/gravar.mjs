@@ -18,10 +18,10 @@ export function dataLocal(d = new Date()) {
 }
 
 // Questões em rascunho (de todos os lotes, menos "exceto"), cada uma com o nome do lote em "lote".
-// licao-*.json (lições) e passos-*.json (passo a passo) não são lotes de questões: ficam de fora.
+// licao-*.json (lições), passos-*.json (passo a passo) e abertas-*.json (atividades abertas) não são lotes de questões: ficam de fora.
 export function lerRascunhos(exceto) {
   if (!existsSync(PASTA_RASCUNHO)) return [];
-  return readdirSync(PASTA_RASCUNHO).filter((f) => f.endsWith('.json') && !/^(licao|passos)-/.test(f) && f !== `${exceto}.json`)
+  return readdirSync(PASTA_RASCUNHO).filter((f) => f.endsWith('.json') && !/^(licao|passos|abertas)-/.test(f) && f !== `${exceto}.json`)
     .flatMap((f) => JSON.parse(readFileSync(join(PASTA_RASCUNHO, f), 'utf8')).map((q) => ({ ...q, lote: f.slice(0, -5) })));
 }
 

@@ -11,7 +11,7 @@ O aviso que o aluno vê no app já está coerente com este texto. Se o RA for re
 Utilizaremos um aplicativo educativo gratuito, desenvolvido pelo professor da turma, para prática diária de exercícios no celular.
 O aplicativo funciona sem internet após o primeiro acesso e **não coleta e-mail, telefone, fotos ou localização**.
 
-Os dados (nome, um código de identificação gerado pelo próprio aplicativo e acertos) ficam salvos apenas no celular do estudante.
+Os dados (nome, um código de identificação gerado pelo próprio aplicativo, acertos e as respostas escritas nas atividades abertas) ficam salvos apenas no celular do estudante.
 Uma vez por semana, o estudante envia ao professor um arquivo exportado, exclusivamente para acompanhamento pedagógico, sem rankings ou exposição pública.
 
 Estudante: ___________________________ | Responsável: ___________________________

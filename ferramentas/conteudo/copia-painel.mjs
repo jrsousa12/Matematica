@@ -25,6 +25,7 @@ export const COPIAS = [
   ['app-matematica-9ano/js/motor/avaliar.js', 'motor/avaliar.js'],
   ['app-matematica-9ano/js/motor/resposta-numerica.js', 'motor/resposta-numerica.js'],
   ['app-matematica-9ano/js/motor/imagem.js', 'motor/imagem.js'],
+  ['app-matematica-9ano/js/motor/abertas.js', 'motor/abertas.js'],
   ['ferramentas/analise-distratores.mjs', 'analise-distratores.js']
 ];
 

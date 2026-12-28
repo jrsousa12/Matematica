@@ -16,6 +16,9 @@ export function numeroBr(n, casas = 0) {
 // Faixas de uso da pesquisa (rotulo e cor), usadas na tabela e no detalhe do aluno.
 export const FAIXAS = { alta: ['Alta adesão', 'verde'], media: ['Média adesão', 'amarelo'], baixa: ['Baixa adesão', 'vermelho'] };
 
+// Situação de uma atividade aberta (rótulo e cor), na aba Abertas e na ficha do aluno.
+export const SITUACAO_ABERTA = { corrigir: ['Para corrigir', 'cinza'], certo: ['Certo', 'verde'], parte: ['Em parte', 'amarelo'], ainda: ['Ainda não', 'vermelho'] };
+
 // Baixa um texto como arquivo (JSON, CSV etc.).
 export function baixar(texto, nome, tipo = 'application/json') {
   const url = URL.createObjectURL(new Blob([texto], { type: tipo }));

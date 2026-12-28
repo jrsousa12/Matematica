@@ -43,6 +43,12 @@ db.version(3).stores({
   nuvem_dias: '[numero+dia], numero'
 });
 
+// Versão 4 (F10.4): o que o aluno escreveu nas atividades abertas e a correção do professor (não é trocada na importação).
+db.version(4).stores({
+  abertas: '[ra+atividade+enviada_em], ra',
+  correcoes: '[ra+atividade], ra'
+});
+
 export const CONFIG_PADRAO = {
   turma_codigo: '9A-2027',
   turma_nome: '9º Ano A',

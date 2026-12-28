@@ -139,6 +139,12 @@ Ficha: `materiais/lotes/passos-piloto.md` (10 questões: 5 da 9N1.5 e 5 da 9A1.1
 
 Depois, traga a tabela ao Claude Code (ou diga "aprovado"): ele aplica, publica os passos no app de teste e, aprovado o piloto, prepara o pedido para você escrever os passos das outras questões.
 
+### Mensagem para revisar as atividades abertas (F10.4, copiar e colar)
+
+Ficha: `materiais/lotes/abertas-piloto.md` (8 atividades do 1º bimestre). Sem ela, o caminho "Explicar" não aparece no app.
+
+> Sou professor de Matemática do 9º ano. Leia no projeto, no ramo teste, o arquivo `materiais/lotes/abertas-piloto.md`. São perguntas para o aluno responder escrevendo. Em cada uma, confira se a pergunta é clara para o 9º ano, se pede uma explicação (e não só um número), se a resposta esperada está certa e se os itens de "o que observar" ajudam a corrigir. Não reescreva o que está bom. Devolva só uma tabela com: atividade, parte, texto atual, texto proposto e motivo.
+
 ### Mensagem para revisar os jogos (copiar e colar)
 
 As fichas ficam no projeto, no ramo `teste`, e o Gemini lê direto de lá (professor, 27/12/2026): não precisa anexar. Troque o número do bimestre na mensagem.

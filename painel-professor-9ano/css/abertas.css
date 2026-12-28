@@ -1,0 +1,25 @@
+/* Aba Abertas (F10.4): resposta do aluno, três marcas, comentário e devolver. */
+.ab-lista { display: grid; gap: var(--esp-4); margin-top: var(--esp-4); }
+.ab-lista article { display: grid; gap: var(--esp-3); }
+.ab-lista article p { margin: 0; }
+.ab-cab { display: flex; flex-wrap: wrap; gap: var(--esp-2) var(--esp-3); align-items: center; }
+.ab-cab h2 { margin: 0; }
+.ab-cab .pilula { margin-left: auto; }
+.ab-txt { white-space: pre-wrap; overflow-wrap: anywhere; padding: var(--esp-3); background: var(--cor-superficie-2); border-radius: var(--raio-sm); line-height: 1.55; }
+.ab-marcas, .ab-prontos { display: flex; flex-wrap: wrap; gap: var(--esp-2); }
+.ab-marcas .botao { min-height: 44px; min-width: 104px; }
+.ab-marcas [aria-pressed=true] { color: var(--cor-sobre-primaria); }
+.ab-marcas [aria-pressed=true][data-marca=certo] { background: var(--cor-verde); border-color: var(--cor-verde); }
+.ab-marcas [aria-pressed=true][data-marca=parte] { background: var(--cor-amarelo); border-color: var(--cor-amarelo); }
+.ab-marcas [aria-pressed=true][data-marca=ainda] { background: var(--cor-vermelho); border-color: var(--cor-vermelho); }
+.ab-prontos button { min-height: 36px; padding: 6px 12px; border: 1px solid var(--cor-borda); border-radius: 99px; background: none; color: var(--cor-primaria-forte); font: inherit; font-size: var(--texto-sm); cursor: pointer; }
+.ab-lista label { display: grid; gap: var(--esp-1); font-weight: 600; font-size: var(--texto-sm); }
+.ab-lista textarea { width: 100%; min-height: 64px; padding: var(--esp-2) var(--esp-3); border: 1px solid var(--cor-borda); border-radius: var(--raio-sm); font: inherit; font-weight: 400; font-size: var(--texto-md); color: inherit; resize: vertical; }
+.ab-lista textarea:focus-visible, .ab-prontos button:focus-visible, .ab-gab summary:focus-visible { outline: 3px solid var(--cor-primaria); outline-offset: 2px; }
+.ab-fim { display: flex; flex-wrap: wrap; gap: var(--esp-3); align-items: center; }
+.botao--cheio, .botao--cheio:hover { background: var(--cor-primaria); border-color: var(--cor-primaria); color: var(--cor-sobre-primaria); }
+.ab-resumo { margin: var(--esp-3) 0 0; font-weight: 600; }
+.ab-gab { margin-top: var(--esp-3); }
+.ab-gab summary { padding: var(--esp-1) 0; font-weight: 600; cursor: pointer; }
+.ab-na-ficha { white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 400; }
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

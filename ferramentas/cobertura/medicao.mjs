@@ -90,7 +90,7 @@ export async function rodarPontaAPonta(escolhidos = [], { repeticoes = 0, pararN
 
 // Portas em que os testes do painel sobem o servidor (e2e-painel, e2e-planejar, e2e-instalavel); as outras são do app.
 // App e painel têm arquivos com o mesmo nome (ui/comum.js...): a porta decide de quem é.
-const PORTAS_PAINEL = ['8081', '8082', '8085', '8086', '8092', '8122']; // 8086: e2e-painel-cantos; 8122: e2e-painel-nuvem; 8092: cópia no e2e-versao
+const PORTAS_PAINEL = ['8081', '8082', '8083', '8084', '8085', '8086', '8092', '8122', '8124', '8127']; // 8086: e2e-painel-cantos; 8122, 8124 e 8127: painel com nuvem; 8092: cópia no e2e-versao
 
 function arquivoDaUrl(url) {
   const u = new URL(url);
