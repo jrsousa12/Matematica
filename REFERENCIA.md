@@ -295,6 +295,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, sem versão nova:** app em todos os tipos de tela, medição e prévia (`materiais/plano-tipos-de-tela.md`); espera aprovação. https://claude.ai/artifact/TErFFjGRtw9JuuWzmL7yLo
 - **29/12, app 3.2.0 e painel 1.22.0 (`main`):** revisão dos textos com o Gemini (12 correções em laboratórios, passo a passo e atividades abertas); os dois pilotos publicados. Passagem ao principal por ordem do professor. Anterior: `8e7b4c4`.
 - **28/12, app 3.1.0 (`main`):** 36 medalhas novas das conquistas, V3.3 do professor (`js/ui/medalhas/`, `ferramentas/gerar-medalhas.mjs`; saíram `conquistas-pecas.js` e `conquistas-simbolos.js`). https://claude.ai/artifact/6hguGthtynD1KwwTax5Shc
 - **28/12, app 3.0.0 e painel 1.21.1 (`main`):** passagem ao principal por ordem do professor, com o `antes-do-main` dizendo PODE; 9 correções da revisão de código. Número 3.0.0 escolhido por ele. Anterior: `2a00e5b`.
