@@ -914,18 +914,18 @@ Obs.: ____________________
 ### Lição
 - [ ] Lição revisada
 
-Uma fração representa uma ou mais partes iguais de um todo dividido. O número de baixo (denominador) diz em quantas partes iguais o todo foi dividido; o de cima (numerador) diz quantas partes pegamos.
+A fração representa partes iguais de um inteiro. O denominador, embaixo, diz em quantas partes iguais o inteiro foi dividido. O numerador, em cima, diz quantas partes pegamos. Na figura, são 3 das 4 partes.
 
-Frações equivalentes representam a mesma quantidade mesmo com números diferentes. Para encontrá-las, multiplicamos ou dividimos o numerador e o denominador pelo mesmo número (simplificação).
+Frações equivalentes representam a mesma quantidade com números diferentes. Para encontrá-las, multiplique ou divida o numerador e o denominador pelo mesmo número, diferente de zero. Quando dividimos os dois, estamos simplificando a fração.
 
-Para comparar duas frações com denominadores diferentes, podemos transformá-las em frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador para comparar os decimais.
+Para comparar frações com denominadores diferentes, há dois caminhos: escrever frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador e comparar os decimais. Na figura, 0,75 é maior que 0,6.
 
 **Exemplo 1 — Simplificação de fração**
 
 Encontre a fração irredutível equivalente a (18/24).
 
-- Passo 1: Dividimos numerador e denominador por 6 (maior divisor comum): 18 ÷ 6 = 3 e 24 ÷ 6 = 4.
-- Passo 2: Como 3 e 4 não têm divisores comuns além de 1, (3/4) é irredutível.
+- Comece procurando o maior número que divide 18 e 24: é o 6. Divida os dois por ele: 18 ÷ 6 = 3 e 24 ÷ 6 = 4.
+- Agora confira se ainda dá para simplificar: 3 e 4 só têm o 1 como divisor comum, então (3/4) é irredutível.
 - Resposta: (3/4).
 
 
@@ -934,9 +934,9 @@ Encontre a fração irredutível equivalente a (18/24).
 
 Qual fração é maior: (2/3) ou (3/5)?
 
-- Passo 1: Igualamos os denominadores para 15: (2/3) = (10/15) e (3/5) = (9/15).
-- Passo 2: Como (10/15) tem numerador maior que (9/15), (2/3) é maior.
-- Resposta: (2/3).
+- Primeiro escreva as duas com o mesmo denominador, 15: (2/3) = (10/15) e (3/5) = (9/15).
+- Agora compare os numeradores: 10 é maior que 9, então (10/15) é maior que (9/15).
+- Resposta: (2/3) é maior.
 
 
 
@@ -944,9 +944,9 @@ Qual fração é maior: (2/3) ou (3/5)?
 
 Em uma turma de 30 alunos, 18 praticam algum esporte. Que fração irredutível representa os alunos que praticam esporte?
 
-- Passo 1: Montamos a fração parte/todo: (18/30).
-- Passo 2: Simplificamos dividindo cima e baixo por 6: 18 ÷ 6 = 3 e 30 ÷ 6 = 5.
-- Resposta: (3/5).
+- Comece montando a fração: 18 alunos praticam esporte (numerador), de um total de 30 (denominador). Fica (18/30).
+- Agora simplifique, dividindo o numerador e o denominador por 6: 18 ÷ 6 = 3 e 30 ÷ 6 = 5.
+- Resposta: (3/5) dos alunos.
 
 
 

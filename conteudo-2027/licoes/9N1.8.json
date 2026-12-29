@@ -7,7 +7,7 @@
     "telas": [
       {
         "tipo": "texto",
-        "texto": "Uma fração representa uma ou mais partes iguais de um todo dividido. O número de baixo (denominador) diz em quantas partes iguais o todo foi dividido; o de cima (numerador) diz quantas partes pegamos.",
+        "texto": "A fração representa partes iguais de um inteiro. O denominador, embaixo, diz em quantas partes iguais o inteiro foi dividido. O numerador, em cima, diz quantas partes pegamos. Na figura, são 3 das 4 partes.",
         "figura": {
           "molde": "fracao_pizza",
           "dados": {
@@ -19,7 +19,7 @@
       },
       {
         "tipo": "texto",
-        "texto": "Frações equivalentes representam a mesma quantidade mesmo com números diferentes. Para encontrá-las, multiplicamos ou dividimos o numerador e o denominador pelo mesmo número (simplificação).",
+        "texto": "Frações equivalentes representam a mesma quantidade com números diferentes. Para encontrá-las, multiplique ou divida o numerador e o denominador pelo mesmo número, diferente de zero. Quando dividimos os dois, estamos simplificando a fração.",
         "figura": {
           "molde": "lado_a_lado",
           "dados": {
@@ -46,7 +46,7 @@
       },
       {
         "tipo": "texto",
-        "texto": "Para comparar duas frações com denominadores diferentes, podemos transformá-las em frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador para comparar os decimais.",
+        "texto": "Para comparar frações com denominadores diferentes, há dois caminhos: escrever frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador e comparar os decimais. Na figura, 0,75 é maior que 0,6.",
         "figura": {
           "molde": "lado_a_lado",
           "dados": {
@@ -76,8 +76,8 @@
         "titulo": "Exemplo 1 — Simplificação de fração",
         "enunciado": "Encontre a fração irredutível equivalente a <span class=\"frac\"><span>18</span><span>24</span></span>.",
         "passos": [
-          "Passo 1: Dividimos numerador e denominador por 6 (maior divisor comum): 18 ÷ 6 = 3 e 24 ÷ 6 = 4.",
-          "Passo 2: Como 3 e 4 não têm divisores comuns além de 1, <span class=\"frac\"><span>3</span><span>4</span></span> é irredutível.",
+          "Comece procurando o maior número que divide 18 e 24: é o 6. Divida os dois por ele: 18 ÷ 6 = 3 e 24 ÷ 6 = 4.",
+          "Agora confira se ainda dá para simplificar: 3 e 4 só têm o 1 como divisor comum, então <span class=\"frac\"><span>3</span><span>4</span></span> é irredutível.",
           "Resposta: <span class=\"frac\"><span>3</span><span>4</span></span>."
         ]
       },
@@ -86,9 +86,9 @@
         "titulo": "Exemplo 2 — Comparação de frações",
         "enunciado": "Qual fração é maior: <span class=\"frac\"><span>2</span><span>3</span></span> ou <span class=\"frac\"><span>3</span><span>5</span></span>?",
         "passos": [
-          "Passo 1: Igualamos os denominadores para 15: <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>10</span><span>15</span></span> e <span class=\"frac\"><span>3</span><span>5</span></span> = <span class=\"frac\"><span>9</span><span>15</span></span>.",
-          "Passo 2: Como <span class=\"frac\"><span>10</span><span>15</span></span> tem numerador maior que <span class=\"frac\"><span>9</span><span>15</span></span>, <span class=\"frac\"><span>2</span><span>3</span></span> é maior.",
-          "Resposta: <span class=\"frac\"><span>2</span><span>3</span></span>."
+          "Primeiro escreva as duas com o mesmo denominador, 15: <span class=\"frac\"><span>2</span><span>3</span></span> = <span class=\"frac\"><span>10</span><span>15</span></span> e <span class=\"frac\"><span>3</span><span>5</span></span> = <span class=\"frac\"><span>9</span><span>15</span></span>.",
+          "Agora compare os numeradores: 10 é maior que 9, então <span class=\"frac\"><span>10</span><span>15</span></span> é maior que <span class=\"frac\"><span>9</span><span>15</span></span>.",
+          "Resposta: <span class=\"frac\"><span>2</span><span>3</span></span> é maior."
         ]
       },
       {
@@ -96,15 +96,15 @@
         "titulo": "Exemplo 3 — Problema contextualizado (SAEB)",
         "enunciado": "Em uma turma de 30 alunos, 18 praticam algum esporte. Que fração irredutível representa os alunos que praticam esporte?",
         "passos": [
-          "Passo 1: Montamos a fração parte/todo: <span class=\"frac\"><span>18</span><span>30</span></span>.",
-          "Passo 2: Simplificamos dividindo cima e baixo por 6: 18 ÷ 6 = 3 e 30 ÷ 6 = 5.",
-          "Resposta: <span class=\"frac\"><span>3</span><span>5</span></span>."
+          "Comece montando a fração: 18 alunos praticam esporte (numerador), de um total de 30 (denominador). Fica <span class=\"frac\"><span>18</span><span>30</span></span>.",
+          "Agora simplifique, dividindo o numerador e o denominador por 6: 18 ÷ 6 = 3 e 30 ÷ 6 = 5.",
+          "Resposta: <span class=\"frac\"><span>3</span><span>5</span></span> dos alunos."
         ]
       }
     ],
     "leia_mais": [
-      "As frações aparecem em receitas (meia xícara), no relógio (um quarto de hora) e na música, em que as notas valem metade ou um quarto do tempo umas das outras.",
-      "Para comparar frações sem fazer conta, compare cada uma com a metade: <span class=\"frac\"><span>3</span><span>7</span></span> é menor que <span class=\"frac\"><span>1</span><span>2</span></span> (porque 3 é menos da metade de 7) e <span class=\"frac\"><span>5</span><span>8</span></span> é maior. Logo, <span class=\"frac\"><span>5</span><span>8</span></span> > <span class=\"frac\"><span>3</span><span>7</span></span>. Frações com o mesmo numerador também são fáceis: quanto maior o denominador, menor o pedaço."
+      "As frações aparecem em receitas (meia xícara), no relógio (um quarto de hora) e na música, em que algumas notas duram metade ou um quarto do tempo de outras.",
+      "Às vezes dá para comparar frações quase sem fazer conta. Compare cada uma com a metade: <span class=\"frac\"><span>3</span><span>7</span></span> é menor que <span class=\"frac\"><span>1</span><span>2</span></span>, porque 3 é menos da metade de 7, e <span class=\"frac\"><span>5</span><span>8</span></span> é maior que <span class=\"frac\"><span>1</span><span>2</span></span>, porque 5 é mais da metade de 8. Logo, <span class=\"frac\"><span>5</span><span>8</span></span> > <span class=\"frac\"><span>3</span><span>7</span></span>. Quando os numeradores são iguais, também é fácil: quanto maior o denominador, menor a fração."
     ]
   }
 ]

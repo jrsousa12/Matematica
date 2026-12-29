@@ -3657,35 +3657,35 @@ Obs.: ____________________
 
 - [ ] Lição revisada
 
-Uma fração representa uma ou mais partes iguais de um todo dividido. O número de baixo (denominador) diz em quantas partes iguais o todo foi dividido; o de cima (numerador) diz quantas partes pegamos. [figura: fracao_pizza]
+A fração representa partes iguais de um inteiro. O denominador, embaixo, diz em quantas partes iguais o inteiro foi dividido. O numerador, em cima, diz quantas partes pegamos. Na figura, são 3 das 4 partes. [figura: fracao_pizza]
 
-Frações equivalentes representam a mesma quantidade mesmo com números diferentes. Para encontrá-las, multiplicamos ou dividimos o numerador e o denominador pelo mesmo número (simplificação). [figura: lado_a_lado]
+Frações equivalentes representam a mesma quantidade com números diferentes. Para encontrá-las, multiplique ou divida o numerador e o denominador pelo mesmo número, diferente de zero. Quando dividimos os dois, estamos simplificando a fração. [figura: lado_a_lado]
 
-Para comparar duas frações com denominadores diferentes, podemos transformá-las em frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador para comparar os decimais. [figura: lado_a_lado]
+Para comparar frações com denominadores diferentes, há dois caminhos: escrever frações equivalentes com o mesmo denominador ou dividir o numerador pelo denominador e comparar os decimais. Na figura, 0,75 é maior que 0,6. [figura: lado_a_lado]
 
 **Exemplo 1 — Simplificação de fração**
 
 Encontre a fração irredutível equivalente a (18/24).
 
-- Passo 1: Dividimos numerador e denominador por 6 (maior divisor comum): 18 ÷ 6 = 3 e 24 ÷ 6 = 4.
-- Passo 2: Como 3 e 4 não têm divisores comuns além de 1, (3/4) é irredutível.
+- Comece procurando o maior número que divide 18 e 24: é o 6. Divida os dois por ele: 18 ÷ 6 = 3 e 24 ÷ 6 = 4.
+- Agora confira se ainda dá para simplificar: 3 e 4 só têm o 1 como divisor comum, então (3/4) é irredutível.
 - Resposta: (3/4).
 
 **Exemplo 2 — Comparação de frações**
 
 Qual fração é maior: (2/3) ou (3/5)?
 
-- Passo 1: Igualamos os denominadores para 15: (2/3) = (10/15) e (3/5) = (9/15).
-- Passo 2: Como (10/15) tem numerador maior que (9/15), (2/3) é maior.
-- Resposta: (2/3).
+- Primeiro escreva as duas com o mesmo denominador, 15: (2/3) = (10/15) e (3/5) = (9/15).
+- Agora compare os numeradores: 10 é maior que 9, então (10/15) é maior que (9/15).
+- Resposta: (2/3) é maior.
 
 **Exemplo 3 — Problema contextualizado (SAEB)**
 
 Em uma turma de 30 alunos, 18 praticam algum esporte. Que fração irredutível representa os alunos que praticam esporte?
 
-- Passo 1: Montamos a fração parte/todo: (18/30).
-- Passo 2: Simplificamos dividindo cima e baixo por 6: 18 ÷ 6 = 3 e 30 ÷ 6 = 5.
-- Resposta: (3/5).
+- Comece montando a fração: 18 alunos praticam esporte (numerador), de um total de 30 (denominador). Fica (18/30).
+- Agora simplifique, dividindo o numerador e o denominador por 6: 18 ÷ 6 = 3 e 30 ÷ 6 = 5.
+- Resposta: (3/5) dos alunos.
 
 Obs.: ____________________
 
@@ -4256,27 +4256,27 @@ Obs.: ____________________
 
 Escreva (3/5) como decimal e como porcentagem.
 
-- Divida o de cima pelo de baixo: 3 ÷ 5 = [[0,6]].
-- Porcentagem é “de cada 100”: 0,6 = 0,60 = [[60]] em cada 100.
+- Comece pelo decimal, dividindo o numerador pelo denominador: 3 ÷ 5 = [[0,6]].
+- Agora a porcentagem, que quer dizer “de cada 100”: 0,6 = 0,60, ou seja, [[60]] em cada 100.
 - Resposta: 0,6 e 60%.
 
 **Exemplo 2: decimal para fração**
 
 Escreva 0,125 como fração irredutível.
 
-- 0,125 tem 3 casas, então é [[125]] milésimos: (125/1000).
-- Divida em cima e embaixo por 125.
+- Conte as casas decimais: 0,125 tem 3, então são [[125]] milésimos: (125/1000).
+- Agora simplifique, dividindo o numerador e o denominador por 125: 125 ÷ 125 = 1 e 1000 ÷ 125 = 8.
 - Resposta: (1/8).
 
-**Exercício guiado:** Escreva (9/20) como porcentagem. Responda só o número. (dica: Quanto é preciso multiplicar o 20 para chegar a 100?)
+**Exercício guiado:** Escreva (9/20) como porcentagem. Responda só o número. (dica: Pense comigo: por quanto é preciso multiplicar o 20 para chegar a 100? Faça o mesmo com o 9.)
 
 **Exemplo 3: problema (SAEB)**
 
 Numa turma, (3/8) dos alunos preferem futebol e 35% preferem vôlei. Qual esporte tem mais preferência?
 
-- Para comparar, escreva os dois do mesmo jeito.
-- 3 ÷ 8 = [[0,375]], que é 37,5%.
-- Compare: 37,5% é maior que 35%.
+- Para comparar, os dois valores precisam estar escritos do mesmo jeito. Vamos usar a porcentagem.
+- Transforme a fração: 3 ÷ 8 = [[0,375]], que é 37,5%.
+- Agora compare: 37,5% é maior que 35%.
 - Resposta: o futebol.
 
 Obs.: ____________________

@@ -1,0 +1,239 @@
+[
+  {
+    "id": "9N2.1_l01",
+    "habilidade": "9N2.1",
+    "titulo": "Problemas com as quatro operações",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Antes de fazer a conta, descubra o que o problema pede. Em geral, juntar pede adição; tirar ou comparar, subtração; repetir partes iguais, multiplicação; e repartir igualmente, divisão.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "No problema",
+              "A conta é"
+            ],
+            "linhas": [
+              [
+                "juntar",
+                "adição (+)"
+              ],
+              [
+                "tirar ou comparar",
+                "subtração (−)"
+              ],
+              [
+                "repetir partes iguais",
+                "multiplicação (×)"
+              ],
+              [
+                "repartir",
+                "divisão (÷)"
+              ]
+            ]
+          },
+          "descricao": "Tabela: juntar é adição; tirar ou comparar é subtração; repetir partes iguais é multiplicação; repartir é divisão."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1: duas operações",
+        "enunciado": "Lia tinha R$ 50 e comprou 3 cadernos de R$ 12. Quanto sobrou?",
+        "passos": [
+          "Primeiro descubra quanto Lia gastou: 3 × 12 = [[36]].",
+          "Agora tire o gasto do que ela tinha: 50 − 36 = [[14]].",
+          "Resposta: sobraram R$ 14."
+        ]
+      },
+      {
+        "tipo": "ideia",
+        "texto": "Numa expressão, resolva primeiro o que está entre parênteses. Depois faça as multiplicações e divisões e, por fim, as adições e subtrações. Nas operações do mesmo grupo, siga da esquerda para a direita.",
+        "figura": {
+          "molde": "resolucao",
+          "dados": {
+            "linhas": [
+              "5 + 2 × 3 = 5 + 6",
+              "5 + 6 = 11"
+            ],
+            "notas": [
+              null,
+              "a multiplicação veio antes"
+            ]
+          },
+          "descricao": "Resolução: 5 mais 2 vezes 3 é igual a 5 mais 6, que é igual a 11."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2: saldo negativo (SAEB)",
+        "enunciado": "De manhã fazia −6 °C e à tarde, 9 °C. Quanto a temperatura subiu?",
+        "passos": [
+          "Para saber quanto subiu, faça a temperatura final menos a inicial: 9 − (−6).",
+          "Subtrair um número negativo é somar o seu oposto: 9 + 6 = [[15]].",
+          "Resposta: subiu 15 °C."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 3: fração de uma quantidade",
+        "enunciado": "Um livro tem 180 páginas. Rafael leu <span class=\"frac\"><span>5</span><span>6</span></span> dele. Quantas faltam?",
+        "passos": [
+          "Comece por uma parte: <span class=\"frac\"><span>1</span><span>6</span></span> de 180 é 180 ÷ 6 = [[30]].",
+          "O livro inteiro são <span class=\"frac\"><span>6</span><span>6</span></span>. Se Rafael leu <span class=\"frac\"><span>5</span><span>6</span></span>, falta <span class=\"frac\"><span>1</span><span>6</span></span>.",
+          "Resposta: faltam 30 páginas."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Em 50 − 3 × 12, fazer a conta da esquerda para a direita: 47 × 12 = 564.",
+        "certo": "A multiplicação vem antes da subtração: 3 × 12 = 36 e, depois, 50 − 36 = 14."
+      },
+      {
+        "tipo": "guiado",
+        "dica": "Pense comigo: antes do troco, quanto custaram os 20 litros?",
+        "questao": {
+          "tipo": "numerica",
+          "enunciado": "Um motorista pôs 20 litros de gasolina a R$ 5,50 o litro e pagou com R$ 150,00. Qual é o troco, em reais?",
+          "resposta": "40",
+          "explicacao_acerto": "Isso mesmo! A gasolina custou 20 × 5,50 = 110 reais, e o troco é 150 − 110 = 40 reais.",
+          "explicacao_erro": "Descubra primeiro o valor da gasolina: 20 × 5,50 = 110. Depois calcule o troco: 150 − 110 = 40.",
+          "erros_previstos": [
+            {
+              "resposta": "110",
+              "motivo": "Esse é o valor da gasolina, a primeira parte do problema. Falta calcular o troco: 150 − 110."
+            },
+            {
+              "resposta": "144,5",
+              "motivo": "Aqui foi descontado o preço de um litro só. São 20 litros: 20 × 5,50."
+            }
+          ]
+        }
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Leia o problema e descubra o que ele pede antes de fazer a conta.",
+        "Em geral: juntar é adição; tirar ou comparar, subtração; repetir partes iguais, multiplicação; repartir igualmente, divisão.",
+        "Ordem das operações: parênteses; depois × e ÷; por último + e −.",
+        "Subtrair um número negativo é somar o seu oposto."
+      ],
+      "exemplo": {
+        "enunciado": "20 − 4 × (−3)",
+        "resposta": "32"
+      },
+      "cuidado": "A primeira conta pode ser só uma parte da solução. Antes de responder, confira se você chegou ao que a pergunta pede."
+    },
+    "leia_mais": [
+      "Antes de calcular, vale a pena estimar. Se cada litro custa perto de 6 reais, 20 litros custam perto de 120 reais. Se o resultado da conta ficar muito longe disso, é sinal de que houve algum erro.",
+      "Na multiplicação e na divisão de dois números, sinais iguais dão resultado positivo e sinais diferentes dão resultado negativo: (−4) × (−3) = 12 e (−4) × 3 = −12."
+    ]
+  },
+  {
+    "id": "9N2.1_l02",
+    "habilidade": "9N2.1",
+    "titulo": "Potência, raiz e notação científica",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Potência é uma multiplicação de fatores iguais: 2<sup>3</sup> = 2 × 2 × 2 = 8. A raiz quadrada faz o caminho de volta: √81 = 9, porque 9<sup>2</sup> = 81."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1: lado do quadrado",
+        "enunciado": "Um terreno quadrado tem 144 m<sup>2</sup>. Quanto mede o contorno?",
+        "passos": [
+          "Comece pelo lado. A área do quadrado é lado × lado, então o lado é √144 = [[12]] m.",
+          "O contorno é a soma dos 4 lados iguais: 4 × 12 = [[48]].",
+          "Resposta: 48 m."
+        ]
+      },
+      {
+        "tipo": "ideia",
+        "texto": "Quando a base é negativa, observe o expoente. Se ele é par, o resultado é positivo: (−3)<sup>2</sup> = 9. Se é ímpar, o resultado é negativo: (−2)<sup>3</sup> = −8."
+      },
+      {
+        "tipo": "ideia",
+        "texto": "A notação científica encurta a escrita de números muito grandes ou muito pequenos. Escrevemos um número de 1 até menor que 10, multiplicado por uma potência de 10. Veja os exemplos na tabela.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "Exemplos",
+            "cabecalho": [
+              "Número",
+              "Notação científica"
+            ],
+            "linhas": [
+              [
+                "300 000",
+                "3 × 10⁵"
+              ],
+              [
+                "45 000",
+                "4,5 × 10⁴"
+              ],
+              [
+                "0,002",
+                "2 × 10⁻³"
+              ]
+            ]
+          },
+          "descricao": "Tabela com três números e sua notação científica."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2: multiplicar em notação científica (SAEB)",
+        "enunciado": "Calcule (3 × 10<sup>4</sup>) × (4 × 10<sup>2</sup>).",
+        "passos": [
+          "Multiplique primeiro os números que vêm antes das potências: 3 × 4 = [[12]].",
+          "Agora multiplique as potências de 10. Como a base é a mesma, some os expoentes: 4 + 2 = [[6]].",
+          "O resultado é 12 × 10<sup>6</sup>, mas 12 não é menor que 10. Como 12 = 1,2 × 10, o expoente aumenta 1. Resposta: [[1,2 × 10<sup>7</sup>]]."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Calcular 2<sup>5</sup> como 2 × 5 = 10, multiplicando a base pelo expoente.",
+        "certo": "O expoente diz quantas vezes a base aparece como fator: 2<sup>5</sup> = 2 × 2 × 2 × 2 × 2 = 32."
+      },
+      {
+        "tipo": "guiado",
+        "dica": "Pense comigo: no cubo, comprimento, largura e altura são iguais. Que multiplicação dá o volume?",
+        "questao": {
+          "tipo": "numerica",
+          "enunciado": "Uma caixa em forma de cubo tem arestas de 5 cm. Qual é o volume, em cm<sup>3</sup>?",
+          "resposta": "125",
+          "explicacao_acerto": "Isso mesmo! O volume do cubo é 5<sup>3</sup> = 5 × 5 × 5 = 125.",
+          "explicacao_erro": "Multiplique as três medidas do cubo, que são iguais: 5 × 5 = 25 e 25 × 5 = 125.",
+          "erros_previstos": [
+            {
+              "resposta": "15",
+              "motivo": "Aqui a base foi multiplicada pelo expoente: 5 × 3 = 15. O expoente 3 indica 5 × 5 × 5."
+            },
+            {
+              "resposta": "25",
+              "motivo": "Esse é 5<sup>2</sup>, a área de uma face. Para o volume, falta multiplicar pela altura, que também é 5."
+            }
+          ]
+        }
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "O expoente diz quantas vezes a base aparece como fator.",
+        "Raiz quadrada: o número positivo ou zero que, elevado ao quadrado, dá o número de dentro da raiz.",
+        "Base negativa: expoente par dá resultado positivo; expoente ímpar dá resultado negativo.",
+        "Notação científica: um número de 1 até menor que 10, multiplicado por uma potência de 10."
+      ],
+      "exemplo": {
+        "enunciado": "√49 + (−2)<sup>3</sup>",
+        "resposta": "−1"
+      },
+      "cuidado": "Potência não é base vezes expoente: 2<sup>5</sup> é 32, e não 10."
+    },
+    "leia_mais": [
+      "Os cientistas usam a notação científica para escrever números muito grandes ou muito pequenos. A distância da Terra ao Sol, por exemplo, é de cerca de 150 000 000 km, ou seja, 1,5 × 10<sup>8</sup> km.",
+      "Quando a base é 10 e o expoente é negativo, o número fica entre 0 e 1: 10<sup>−3</sup> é o mesmo que 0,001, um milésimo."
+    ]
+  }
+]
