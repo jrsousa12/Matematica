@@ -1,0 +1,103 @@
+/* Todos os tipos de tela (29/12/2026; plano em materiais/plano-tipos-de-tela.md): celular deitado, questão em 2 colunas,
+   monitor grande e celular bem pequeno. Carrega por último. Tablet e computador comuns: telas-grandes.css. */
+
+/* ---- Celular deitado: menu na lateral, topo baixo e questão em 2 colunas ---- */
+@media (orientation: landscape) and (max-height: 540px) and (min-width: 560px) {
+  :root {
+    --escala-tela: 100%; --largura-max: 900px; --largura-leitura: 1000px;
+    --trilho: calc(84px + env(safe-area-inset-left)); --lado: max(var(--esp-4), env(safe-area-inset-right));
+  }
+  body:not(.sem-barra) { padding-left: var(--trilho); }
+  .barra-inferior {
+    top: 0; right: auto; width: var(--trilho); height: auto; padding: 0 0 0 env(safe-area-inset-left); gap: 0;
+    grid-template-columns: 1fr; grid-template-rows: repeat(5, minmax(0, 1fr)); align-content: stretch; justify-content: stretch;
+  }
+  :root[data-visual] .barra-inferior { border-top: 0; border-right: 2px solid var(--ceu-vidro-borda, var(--cor-borda)); }
+  body:has(.faixa-teste) .barra-inferior { padding-top: 26px; } /* app de teste: abaixo da faixa vermelha */
+  .barra-inferior a { flex-direction: column; gap: 0; height: auto; margin: 3px 6px; font-size: 0.8125rem; }
+  :root[data-visual] .barra-inferior a svg { width: 26px; height: 26px; }
+
+  .app-topo { min-height: 48px; padding: 4px var(--lado) 4px var(--esp-4); }
+  body.sem-barra .app-topo { position: static; min-height: 36px; padding: 4px var(--lado) 4px max(var(--esp-4), env(safe-area-inset-left)); }
+  #conteudo { padding: var(--esp-3) var(--lado) var(--esp-5) var(--esp-4); }
+  body.sem-barra #conteudo { padding-left: max(var(--esp-4), env(safe-area-inset-left)); }
+  .folha-no__janela { max-height: 100dvh; overflow: auto; }
+
+  /* Lição: sem a barra do título e com Voltar e Continuar baixos, na largura toda, para sobrar leitura */
+  body:has(.tela-licao) .app-topo { display: none; }
+  .navegacao-licao { max-width: none; padding: 4px 0; }
+  .navegacao-licao .botao { min-height: 44px; padding-block: 4px; }
+
+  /* Questão: o título da barra some e o X, as estrelas e "Questão 1 de 8" ficam numa linha só */
+  body:has(.card--questao) .app-topo { display: none; }
+  #conteudo:has(.card--questao) { padding-top: var(--esp-2); }
+  .pilha:has(> .questao-topo):has(> .card--questao) {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--esp-2) var(--esp-4); align-items: center;
+  }
+  .pilha:has(> .questao-topo):has(> .card--questao) > * { grid-column: 1 / -1; margin-top: 0; }
+  .pilha:has(> .card--questao) > .questao-topo { grid-column: 1; }
+  .pilha:has(> .card--questao) > .questao-meta { grid-column: 2; }
+  .pilha:has(> .card--questao) > :is(.questao-topo, .questao-meta) { grid-row: 1; }
+  .questao-topo__sair { width: 44px; height: 44px; }
+
+  .card--questao {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto 1fr;
+    column-gap: var(--esp-4); align-items: start; padding: var(--esp-3) var(--esp-4);
+  }
+  .card--questao > * { grid-column: 2; margin-top: 0; }
+  .card--questao > :is(.figura, .enunciado-linha, p) { grid-column: 1; }
+  .card--questao > .dica-teclado { grid-column: 2; }
+  .card--questao > :is(.alternativas, .digitada, [data-novo]) { grid-row: 1 / span 3; width: 100%; max-width: none; margin: 0; }
+  .card--questao .figura :is(svg, img) { max-height: max(40vh, 200px); }
+  .card--questao .alternativas { gap: var(--esp-2); }
+  .card--questao .alternativa { min-height: 48px; padding-block: 4px; }
+
+  /* Digitar: "Conferir" ao lado da resposta, para o teclado caber sem rolar */
+  .card--questao .digitada { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px var(--esp-2); }
+  .card--questao .digitada > * { grid-column: 1 / -1; margin: 0; }
+  .card--questao .digitada > .visor { grid-area: 1 / 1; min-height: 48px; padding-block: 2px; }
+  .card--questao .digitada > #conferir { grid-area: 1 / 2; width: auto; min-height: 48px; padding-block: 4px; }
+  .card--questao #dica-digitada { font-size: var(--texto-xs); }
+  .card--questao .teclado { gap: 6px; }
+  .card--questao .tecla { min-height: 44px; padding-block: 2px; }
+}
+
+/* ---- Notebook, tablet deitado e computador: questão com figura em 2 colunas ---- */
+@media (min-width: 1100px) and (min-height: 541px) {
+  body.sem-barra:has(.card--questao > .figura) { --largura-leitura: 1080px; }
+  .card--questao:has(> .figura) {
+    display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr;
+    column-gap: var(--esp-5); align-items: start;
+  }
+  .card--questao:has(> .figura) > * { grid-column: 2; margin-top: 0; }
+  .card--questao:has(> .figura) > :is(.figura, .enunciado-linha, p) { grid-column: 1; }
+  .card--questao:has(> .figura) > :is(.alternativas, .digitada, [data-novo]) { grid-row: 1 / span 3; width: 100%; margin: 0; }
+  .card--questao:has(> .figura) > .digitada { justify-self: center; }
+  .card--questao:has(> .figura) > .dica-teclado { grid-column: 1 / -1; text-align: right; }
+}
+
+/* ---- Monitor grande ---- */
+@media (min-width: 1600px) and (min-height: 800px) {
+  :root { --largura-max: 1440px; --largura-leitura: 900px; --escala-tela: 125%; }
+  body.sem-barra:has(.card--questao > .figura) { --largura-leitura: 1320px; }
+  .inicio-trilha { max-width: 640px; }
+  .grade-2 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .trilha { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---- Celular bem pequeno (e tela de fora do dobrável) ---- */
+@media (max-width: 340px) {
+  #conteudo { padding-inline: var(--esp-3); }
+  .barra-inferior a { font-size: 0.75rem; letter-spacing: -0.02em; }
+  .linha { flex-wrap: wrap; }
+  .questao-meta { flex-wrap: nowrap; }
+  .botao { max-width: 100%; }
+  .tabela-rolagem { overflow-x: auto; }
+  .brasao-abas { grid-template-columns: 1fr; }
+  .lab-tecla { font-size: 0.85rem; padding-inline: 4px; }
+  .alternativas--vf { gap: var(--esp-2); }
+  .alternativas--vf .alternativa { padding-inline: 2px; font-size: 0.875rem; }
+  [role="tab"] { font-size: 0.875rem; padding-inline: 4px; }
+}
+
+.topo-moedas { min-height: 44px; }

@@ -1,6 +1,6 @@
 # Plano: app em todos os tipos de tela (29/12/2026)
 
-Prévia: https://claude.ai/artifact/TErFFjGRtw9JuuWzmL7yLo (cópia em `materiais/pranchas-telas/previa.html`). Rascunho do CSS: `materiais/pranchas-telas/rascunho.css` (não está no app).
+Prévia: https://claude.ai/artifact/TErFFjGRtw9JuuWzmL7yLo (cópia em `materiais/pranchas-telas/previa.html`). CSS que valeu: `css/telas-tipos.css`.
 Completa o plano V5 (`plano-visual-telas-grandes.md`), que continua valendo: barra embaixo no computador, alternativas uma embaixo da outra.
 
 ## Medição (37 telas, 12 tamanhos, de 280 a 2560 px de largura)
@@ -13,15 +13,14 @@ Completa o plano V5 (`plano-visual-telas-grandes.md`), que continua valendo: bar
 | Monitor (1920) | conteúdo em 54% da largura | 75% |
 | Celular mini (280) | Perfil e Tabelas vazam para o lado | nenhum vazamento |
 
-## Decisões do professor (pendentes)
+## Decisões do professor (29/12/2026)
 
-1. Visual dos quatro casos.
-2. App instalado pode girar? Hoje o `manifest.webmanifest` trava em pé (`orientation: portrait`). Recomendação: `any`.
+1. Visual dos quatro casos: **aprovado**.
+2. App instalado pode girar: **sim** (`orientation: any` no `manifest.webmanifest`).
 
-## Depois da aprovação
+## Situação: feito no app 3.3.0 (`teste`)
 
-1. `css/telas-tipos.css` a partir do rascunho (juntar os blocos repetidos), por último no `index.html` e em `ARQUIVOS` do `sw.js`.
-2. Acertar "Conferir" ao lado da resposta no celular deitado (hoje pede rolagem curta).
-3. Conferir tema escuro, Arquipélago, letra muito grande, tipos novos de questão, lição, simulado (relógio no topo) e janelas.
-4. Ampliar `tests/e2e-telas-grandes.mjs` com os 12 tamanhos: sem vazamento lateral, barra à esquerda no deitado, 2 colunas.
-5. Versões, `verificar.mjs`, testes de ponta a ponta, envio ao `teste` e publicação.
+- `css/telas-tipos.css`, o último CSS a carregar. Além da prévia: "Conferir" ao lado da resposta e, na lição, Voltar e Continuar mais baixos no celular deitado.
+- Conferidos: tema escuro, Arquipélago, letra muito grande, os 7 tipos de questão, lição, correção e folha da trilha.
+- Teste: `tests/e2e-tipos-de-tela.mjs` (9 tamanhos, 10 telas e 7 tipos de questão em cada um).
+- Falta: professor olhar num celular de verdade e a passagem ao `main`.
