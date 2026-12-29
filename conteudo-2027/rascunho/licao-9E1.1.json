@@ -1,0 +1,79 @@
+[
+ {
+  "id": "9E1.1_l01",
+  "habilidade": "9E1.1",
+  "titulo": "População, variáveis e tipos de variável",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "População é o grupo inteiro que você quer estudar. Amostra é uma parte dele. Variável é o que você quer saber de cada pessoa ou objeto: pode ser uma categoria (qualitativa) ou uma quantidade (quantitativa)."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Classificando variáveis",
+    "enunciado": "Em uma pesquisa escolar, perguntaram: (A) 'Qual é a sua cor favorita?', (B) 'Quantos irmãos você tem?' e (C) 'Qual é a sua altura em metros?'. Classifique cada variável.",
+    "passos": [
+     "(A) A resposta é uma palavra, como azul ou verde, e não existe uma ordem entre as cores: [[qualitativa nominal]].",
+     "(B) A resposta vem de uma contagem: 0, 1, 2... Não existe 1,5 irmão: [[quantitativa discreta]].",
+     "(C) A resposta vem de uma medida e pode ter casas decimais, como 1,62 m: [[quantitativa contínua]].",
+     "Resposta: A é qualitativa nominal, B é quantitativa discreta e C é quantitativa contínua."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2 — Qualitativa ordinal vs. nominal",
+    "enunciado": "Qual é a diferença entre 'nível de escolaridade' (Fundamental, Médio, Superior) e 'bairro onde mora'?",
+    "passos": [
+     "As duas respostas são palavras, então as duas variáveis são [[qualitativas]].",
+     "Na escolaridade há uma ordem: Fundamental, Médio, Superior. Ela é [[qualitativa ordinal]].",
+     "Entre os bairros não há uma ordem. Bairro é [[qualitativa nominal]].",
+     "Resposta: escolaridade é ordinal, e bairro é nominal."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Achar que todo número é variável quantitativa, como o CEP, o telefone ou o número da camisa.",
+    "certo": "Pergunte: faz sentido somar esses números ou calcular a média? Se não faz, o número é só um nome, e a variável é qualitativa nominal."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Qual das variáveis abaixo é um exemplo de variável <strong>quantitativa contínua</strong>?",
+     "alternativas": [
+      "Quantidade de gols em uma partida",
+      "Tempo gasto (em minutos e segundos) para correr 1 km",
+      "Bairro de residência dos alunos",
+      "Conceito escolar (Insuficiente, Regular, Bom, Ótimo)"
+     ],
+     "correta": "B",
+     "explicacao_acerto": "Isso mesmo! O tempo é medido e pode ter casas decimais, como 4,35 minutos. É quantitativa contínua.",
+     "explicacao_erro": "A quantitativa contínua vem de uma medida. O tempo para correr 1 km é medido e pode ter casas decimais.",
+     "explicacao_alternativas": {
+      "A": "Os gols são contados: 0, 1, 2... Não existe meio gol. A variável é quantitativa discreta.",
+      "C": "O bairro é uma palavra, sem ordem. A variável é qualitativa nominal.",
+      "D": "O conceito é uma palavra, com ordem: de Insuficiente a Ótimo. A variável é qualitativa ordinal."
+     }
+    },
+    "dica": "Pense comigo: em qual opção a resposta vem de uma medida, e não de uma contagem ou de uma palavra?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "População: o grupo inteiro. Amostra: uma parte dele.",
+    "Qualitativa nominal: categorias sem ordem, como cor, cidade e time.",
+    "Qualitativa ordinal: categorias com ordem, como escolaridade e grau de satisfação.",
+    "Quantitativa discreta: vem de contagem (0, 1, 2...). Quantitativa contínua: vem de medida, como massa, tempo e altura."
+   ],
+   "exemplo": {
+    "enunciado": "Como se classifica a variável 'número de livros lidos no ano'?",
+    "resposta": "Quantitativa discreta (resulta de contagem inteira)."
+   },
+   "cuidado": "Número de matrícula, CPF e DDD são só nomes escritos com algarismos: qualitativa nominal."
+  },
+  "leia_mais": [
+   "O tipo de variável ajuda a escolher o gráfico. Para categorias, use barras ou setores. Para medidas, como a altura da turma, use o histograma, que junta os valores em faixas.",
+   "Uma boa amostra se parece com a população. Se você quer saber o esporte favorito da escola e só pergunta ao time de futebol, o resultado sai errado. Sortear as pessoas ajuda a evitar isso."
+  ]
+ }
+]

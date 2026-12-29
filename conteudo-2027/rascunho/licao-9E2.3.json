@@ -1,0 +1,79 @@
+[
+ {
+  "id": "9E2.3_l01",
+  "habilidade": "9E2.3",
+  "titulo": "Passos de uma pesquisa",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Uma pesquisa tem etapas, e a ordem importa. Primeiro, planeje: o objetivo e quem vai responder. Depois, prepare as perguntas, colete as respostas, organize em tabelas e gráficos e, por fim, conclua e divulgue."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Ordenando as etapas da pesquisa",
+    "enunciado": "Um grêmio estudantil quer pesquisar sobre a criação de clubes esportivos na escola. Coloque em ordem: (I) Aplicar o formulário; (II) Definir objetivo e amostra; (III) Apresentar gráficos à direção; (IV) Organizar as respostas em tabela.",
+    "passos": [
+     "Antes de tudo, é preciso saber o que perguntar e a quem: [[II]].",
+     "Com tudo planejado, aplique o formulário: [[I]].",
+     "As respostas chegam misturadas. Organize em uma tabela: [[IV]].",
+     "Com os dados organizados, apresente os gráficos à direção: [[III]].",
+     "Resposta: II → I → IV → III."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2 — Evitando pergunta tendenciosa",
+    "enunciado": "Qual pergunta é mais adequada e neutra para um questionário sobre transporte escolar?",
+    "passos": [
+     "Pergunta 1: “Você não acha que o ônibus escolar deveria ter ar-condicionado?”. Ela já empurra a pessoa para o “sim”.",
+     "Pergunta 2: “Qual melhoria você considera prioritária para o transporte escolar?”. Ela deixa a pessoa dizer o que pensa.",
+     "Resposta: a Pergunta 2, que é neutra."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Sair perguntando antes de definir o objetivo e quem vai responder.",
+    "certo": "Planeje primeiro. Sem um objetivo claro, você pode descobrir no fim que fez as perguntas erradas ou ouviu as pessoas erradas."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Após coletar as respostas de um questionário aplicado a 200 alunos, qual é a <strong>próxima etapa</strong> mais adequada em uma pesquisa estatística?",
+     "alternativas": [
+      "Definir o tema da pesquisa",
+      "Organizar e tabular os dados (frequências, tabelas e gráficos)",
+      "Sortear novamente a amostra",
+      "Descartar as respostas que não agradaram"
+     ],
+     "correta": "B",
+     "explicacao_acerto": "Isso mesmo! Depois da coleta, organize as respostas em tabelas e gráficos. Só então dá para analisar.",
+     "explicacao_erro": "A coleta já foi feita. Agora é preciso organizar: contar as respostas e montar tabelas e gráficos, para depois analisar.",
+     "explicacao_alternativas": {
+      "A": "O tema é a primeira coisa a definir. Sem ele, não dá nem para escrever as perguntas.",
+      "C": "A amostra é escolhida antes da coleta. Os 200 alunos já responderam.",
+      "D": "Todas as respostas contam, também as que não agradam. Tirar algumas muda o resultado e engana quem lê."
+     }
+    },
+    "dica": "Pense comigo: você tem 200 questionários respondidos em cima da mesa. O que precisa fazer antes de tirar uma conclusão?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Etapa 1: planejar o tema, o objetivo e quem vai responder.",
+    "Etapa 2: escrever perguntas neutras, que não empurram para uma resposta.",
+    "Etapa 3: coletar as respostas.",
+    "Etapas 4 e 5: organizar em tabelas e gráficos; depois, analisar e divulgar."
+   ],
+   "exemplo": {
+    "enunciado": "Por que devemos evitar perguntas como 'Você concorda que o uniforme atual é desconfortável?'?",
+    "resposta": "Porque ela induz o entrevistado a responder 'sim', criando viés nos resultados."
+   },
+   "cuidado": "Não mude nem esconda dados para chegar à conclusão que você queria."
+  },
+  "leia_mais": [
+   "Antes da pesquisa de verdade, vale fazer um teste com poucas pessoas. Se alguém não entender uma pergunta, ainda dá tempo de trocar.",
+   "Ao divulgar o resultado, diga também quantas pessoas responderam e quando. Nas pesquisas com amostra sorteada, aparece ainda a margem de erro, que mostra quanto o resultado pode variar."
+  ]
+ }
+]
