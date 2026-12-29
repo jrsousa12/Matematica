@@ -49,7 +49,7 @@ Exemplo: `{"molde":"raizes","dados":{"itens":[{"tipo":"quadrado","medida":81,"un
 
 ## Estatística: gráficos
 
-### `grafico_colunas` (9E1.2, 9E2.1, 9E2.2; usado 89x; impressão 164a6c22)
+### `grafico_colunas` (9E1.2, 9E2.1, 9E2.2; usado 90x; impressão 164a6c22)
 
 Gráfico de colunas (ou de barras deitadas), simples ou agrupado, com valores e legenda.
 
@@ -88,7 +88,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 685x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 686x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 
@@ -127,7 +127,7 @@ Exemplo: `{"molde":"sorteio","dados":{"objeto":"urna","bolas":[{"cor":"vermelha"
 
 ## Geometria: figuras planas
 
-### `triangulo` (9G1.5, 9G1.6, 9G2.3, 9G2.4; usado 57x; impressão b5ed3158)
+### `triangulo` (9G1.5, 9G1.6, 9G2.3, 9G2.4; usado 58x; impressão b5ed3158)
 
 Triângulo com nomes dos vértices, medidas dos lados e dos ângulos, ângulo reto e cevianas (altura, mediana, bissetriz).
 
@@ -164,7 +164,7 @@ Exemplo: `{"molde":"poligono","dados":{"lados":6,"nomes":true,"diagonais":true}}
 
 Exemplo: `{"molde":"angulo","dados":{"graus":50,"nomes":["A","O","B"]}}`
 
-### `retangulo` (9M2.2, 9M2.3; usado 47x; impressão 87d7a18b)
+### `retangulo` (9M2.2, 9M2.3; usado 48x; impressão 87d7a18b)
 
 Retângulo ou quadrado em escala, com medidas e malha opcional (contar quadradinhos de área).
 
@@ -250,7 +250,7 @@ Exemplo: `{"molde":"semelhantes","dados":{"lados":[4,3,2.5],"razao":1.5,"rotulos
 
 ## Plano cartesiano e malha
 
-### `plano_cartesiano` (9G2.8, 9G1.1, 9A1.5, 9A1.8, 9A2.5; usado 122x; impressão 0d64134a)
+### `plano_cartesiano` (9G2.8, 9G1.1, 9A1.5, 9A1.8, 9A2.5; usado 128x; impressão 0d64134a)
 
 Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (transformações) e gráficos de retas e parábolas.
 
@@ -265,7 +265,7 @@ Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (trans
 
 Exemplo: `{"molde":"plano_cartesiano","dados":{"x":[-4,5],"y":[-3,5],"pontos":[{"x":1,"y":3,"rotulo":"A"},{"x":4,"y":-1,"rotulo":"B"}],"segmentos":[["A","B"]],"funcoes":[{"a":0.5,"b":1}]}}`
 
-### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 75x; impressão b6687066)
+### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 76x; impressão b6687066)
 
 Malha quadriculada com figuras (área, perímetro, ampliação, simetria), eixos numerados com escala e caminhos com seta (deslocamento em mapa).
 
@@ -328,7 +328,7 @@ Exemplo: `{"molde":"sequencia","dados":{"termos":[1,3,6],"arranjo":"triangulo","
 
 ## Explicações
 
-### `passos` (todas; usado 0x; impressão 192e31b7)
+### `passos` (todas; usado 2x; impressão 192e31b7)
 
 Explicação em passos numerados (até 6), com figura opcional em cima; animada, cada passo aparece por vez.
 
@@ -350,7 +350,7 @@ Resolução de conta ou equação, linha por linha, alinhada pelo sinal de igual
 
 Exemplo: `{"molde":"resolucao","dados":{"titulo":"Resolvendo a equação","linhas":["2x + 3 = 11","2x = 11 − 3","2x = 8","x = 8 ÷ 2","x = 4"],"notas":[null,"o 3 passa subtraindo",null,"o 2 passa dividindo",null]}}`
 
-### `lado_a_lado` (todas; usado 22x; impressão c00fcab1)
+### `lado_a_lado` (todas; usado 23x; impressão c00fcab1)
 
 Molde composto que exibe duas figuras lado a lado (ex.: tabela e gráfico, ou sólido e planificação).
 

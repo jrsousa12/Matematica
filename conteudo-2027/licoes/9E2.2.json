@@ -1,78 +1,101 @@
 [
- {
-  "id": "9E2.2_l01",
-  "habilidade": "9E2.2",
-  "titulo": "Argumentar com base em tabelas e gráficos",
-  "telas": [
-   {
-    "tipo": "ideia",
-    "texto": "Argumentar com dados é defender uma ideia usando os números de uma tabela ou de um gráfico. “Muita gente vai de ônibus” é fraco. “40% da turma vai de ônibus” é bem mais forte."
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 1 — Lendo tabela e calculando porcentagem",
-    "enunciado": "Uma pesquisa sobre meio de transporte de 80 alunos mostrou: Ônibus = 32, Bicicleta = 20, A pé = 20, Carro = 8. Qual porcentagem vai de ônibus?",
-    "passos": [
-     "Ache o total de alunos: 32 + 20 + 20 + 8 = [[80]].",
-     "Divida a parte que vai de ônibus pelo total: 32 ÷ 80 = [[0,40]].",
-     "Passe para porcentagem: 0,40 × 100% = [[40%]].",
-     "Resposta: 40% dos alunos vão de ônibus."
-    ]
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 2 — Identificando gráfico enganoso",
-    "enunciado": "Um gráfico de barras mostra o lucro de 2024 (R$ 102 mil) com uma barra 3 vezes mais alta que a de 2023 (R$ 100 mil) porque o eixo vertical começa em R$ 99 mil. Essa comparação visual é justa?",
-    "passos": [
-     "Veja o aumento de verdade: de R$ 100 mil para R$ 102 mil são R$ 2 mil a mais, ou [[2%]].",
-     "Agora veja o desenho. O eixo começa em 99, então uma barra tem altura 1 e a outra tem altura 3. Parece que o lucro triplicou.",
-     "Resposta: não é justa. O eixo cortado faz um aumento pequeno parecer enorme."
-    ]
-   },
-   {
-    "tipo": "atencao",
-    "erro": "Olhar só o tamanho das barras, ou comparar quantidades de grupos com tamanhos diferentes.",
-    "certo": "Leia o título, as unidades e o começo do eixo vertical. E, se os grupos têm tamanhos diferentes, compare as porcentagens."
-   },
-   {
-    "tipo": "guiado",
-    "questao": {
-     "tipo": "multipla_escolha",
-     "enunciado": "Na Turma A (20 alunos), 10 gostam de xadrez. Na Turma B (50 alunos), 20 gostam de xadrez. Qual afirmação é <strong>verdadeira</strong>?",
-     "alternativas": [
-      "A Turma B tem maior porcentagem de alunos que gostam de xadrez.",
-      "As duas turmas têm a mesma porcentagem de alunos que gostam de xadrez.",
-      "A Turma A tem menor quantidade absoluta, mas maior porcentagem (50% contra 40%).",
-      "Não é possível comparar turmas de tamanhos diferentes."
-     ],
-     "correta": "C",
-     "explicacao_acerto": "Isso mesmo! Na Turma A, 10/20 = 50%. Na Turma B, 20/50 = 40%. A Turma B tem mais alunos que gostam, mas a A tem a maior porcentagem.",
-     "explicacao_erro": "Calcule cada porcentagem: na Turma A, 10/20 = 50%; na Turma B, 20/50 = 40%. A Turma A tem menos alunos que gostam, 10 contra 20, mas a maior porcentagem.",
-     "explicacao_alternativas": {
-      "A": "A Turma B tem mais alunos que gostam, 20 contra 10. Mas a porcentagem é menor: 20/50 = 40%, e na Turma A é 50%.",
-      "B": "As porcentagens são diferentes: 10/20 = 50% e 20/50 = 40%.",
-      "D": "Dá para comparar, sim. É para isso que serve a porcentagem: ela mostra a parte de cada grupo."
-     }
+  {
+    "id": "9E2.2_l01",
+    "habilidade": "9E2.2",
+    "titulo": "Argumentar com base em tabelas e gráficos",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Argumentar com dados é defender uma ideia usando os números de uma tabela ou de um gráfico. “Muita gente vai de ônibus” é fraco. “40% da turma vai de ônibus” é bem mais forte.",
+        "figura": {
+          "molde": "grafico_colunas",
+          "dados": {
+            "titulo": "Como a turma vai à escola (%)",
+            "categorias": [
+              "Ônibus",
+              "Bicicleta",
+              "A pé",
+              "Carro"
+            ],
+            "series": [
+              {
+                "valores": [
+                  40,
+                  25,
+                  25,
+                  10
+                ]
+              }
+            ]
+          },
+          "descricao": "Gráfico de colunas de como a turma vai à escola: ônibus 40%, bicicleta 25%, a pé 25% e carro 10%."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Lendo tabela e calculando porcentagem",
+        "enunciado": "Uma pesquisa sobre meio de transporte de 80 alunos mostrou: Ônibus = 32, Bicicleta = 20, A pé = 20, Carro = 8. Qual porcentagem vai de ônibus?",
+        "passos": [
+          "Ache o total de alunos: 32 + 20 + 20 + 8 = [[80]].",
+          "Divida a parte que vai de ônibus pelo total: 32 ÷ 80 = [[0,40]].",
+          "Passe para porcentagem: 0,40 × 100% = [[40%]].",
+          "Resposta: 40% dos alunos vão de ônibus."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Identificando gráfico enganoso",
+        "enunciado": "Um gráfico de barras mostra o lucro de 2024 (R$ 102 mil) com uma barra 3 vezes mais alta que a de 2023 (R$ 100 mil) porque o eixo vertical começa em R$ 99 mil. Essa comparação visual é justa?",
+        "passos": [
+          "Veja o aumento de verdade: de R$ 100 mil para R$ 102 mil são R$ 2 mil a mais, ou [[2%]].",
+          "Agora veja o desenho. O eixo começa em 99, então uma barra tem altura 1 e a outra tem altura 3. Parece que o lucro triplicou.",
+          "Resposta: não é justa. O eixo cortado faz um aumento pequeno parecer enorme."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Olhar só o tamanho das barras, ou comparar quantidades de grupos com tamanhos diferentes.",
+        "certo": "Leia o título, as unidades e o começo do eixo vertical. E, se os grupos têm tamanhos diferentes, compare as porcentagens."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Na Turma A (20 alunos), 10 gostam de xadrez. Na Turma B (50 alunos), 20 gostam de xadrez. Qual afirmação é <strong>verdadeira</strong>?",
+          "alternativas": [
+            "A Turma B tem maior porcentagem de alunos que gostam de xadrez.",
+            "As duas turmas têm a mesma porcentagem de alunos que gostam de xadrez.",
+            "A Turma A tem menor quantidade absoluta, mas maior porcentagem (50% contra 40%).",
+            "Não é possível comparar turmas de tamanhos diferentes."
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Isso mesmo! Na Turma A, 10/20 = 50%. Na Turma B, 20/50 = 40%. A Turma B tem mais alunos que gostam, mas a A tem a maior porcentagem.",
+          "explicacao_erro": "Calcule cada porcentagem: na Turma A, 10/20 = 50%; na Turma B, 20/50 = 40%. A Turma A tem menos alunos que gostam, 10 contra 20, mas a maior porcentagem.",
+          "explicacao_alternativas": {
+            "A": "A Turma B tem mais alunos que gostam, 20 contra 10. Mas a porcentagem é menor: 20/50 = 40%, e na Turma A é 50%.",
+            "B": "As porcentagens são diferentes: 10/20 = 50% e 20/50 = 40%.",
+            "D": "Dá para comparar, sim. É para isso que serve a porcentagem: ela mostra a parte de cada grupo."
+          }
+        },
+        "dica": "Pense comigo: que parte da Turma A gosta de xadrez? E da Turma B? Divida cada quantidade pelo total da própria turma."
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Antes de concluir, confira o título, a fonte, as unidades e a escala dos eixos.",
+        "Frequência relativa (%) = (parte ÷ total) × 100%.",
+        "No gráfico de barras, um eixo que não começa em 0 exagera as diferenças.",
+        "No gráfico de setores, as fatias precisam somar 100%."
+      ],
+      "exemplo": {
+        "enunciado": "Em um gráfico de setores, um setor de 90° representa qual porcentagem do total?",
+        "resposta": "90° ÷ 360° = 1/4 = 25%."
+      },
+      "cuidado": "Duas linhas que sobem juntas no gráfico não provam que uma causa a outra."
     },
-    "dica": "Pense comigo: que parte da Turma A gosta de xadrez? E da Turma B? Divida cada quantidade pelo total da própria turma."
-   }
-  ],
-  "ficha": {
-   "topicos": [
-    "Antes de concluir, confira o título, a fonte, as unidades e a escala dos eixos.",
-    "Frequência relativa (%) = (parte ÷ total) × 100%.",
-    "No gráfico de barras, um eixo que não começa em 0 exagera as diferenças.",
-    "No gráfico de setores, as fatias precisam somar 100%."
-   ],
-   "exemplo": {
-    "enunciado": "Em um gráfico de setores, um setor de 90° representa qual porcentagem do total?",
-    "resposta": "90° ÷ 360° = 1/4 = 25%."
-   },
-   "cuidado": "Duas linhas que sobem juntas no gráfico não provam que uma causa a outra."
-  },
-  "leia_mais": [
-   "No verão, sobem as vendas de sorvete e também as de protetor solar. Um não causa o outro: é o calor que aumenta os dois. Por isso, tome cuidado ao ler dois dados que crescem juntos.",
-   "Quer pedir algo à direção da escola? Leve dados. Uma tabela mostrando que 70% dos alunos querem mais livros na biblioteca convence mais do que dizer “todo mundo quer”."
-  ]
- }
+    "leia_mais": [
+      "No verão, sobem as vendas de sorvete e também as de protetor solar. Um não causa o outro: é o calor que aumenta os dois. Por isso, tome cuidado ao ler dois dados que crescem juntos.",
+      "Quer pedir algo à direção da escola? Leve dados. Uma tabela mostrando que 70% dos alunos querem mais livros na biblioteca convence mais do que dizer “todo mundo quer”."
+    ]
+  }
 ]
