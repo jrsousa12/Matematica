@@ -5301,34 +5301,34 @@ Obs.: ____________________
 
 - [ ] Lição revisada
 
-Porcentagem significa uma razão por 100. O símbolo % indica quantas partes estamos tomando de cada 100: por exemplo, 25% = (25/100) = 0,25. [figura: malha_quadriculada]
+Porcentagem é uma razão de denominador 100: o símbolo % indica quantas partes tomamos de cada 100. Na figura, 25 dos 100 quadradinhos estão pintados: 25% = (25/100) = 0,25. [figura: malha_quadriculada]
 
-Algumas porcentagens são muito rápidas de calcular de cabeça: 50% é a metade (dividir por 2), 25% é um quarto (dividir por 4), 10% é a décima parte (dividir por 10) e 1% é dividir por 100. [figura: tabela]
+Algumas porcentagens dá para calcular de cabeça. Para achar 50%, divida por 2 (metade); 25%, divida por 4 (um quarto); 10%, divida por 10 (a décima parte); e 1%, divida por 100. [figura: tabela]
 
-Em problemas de desconto, calculamos o valor da porcentagem e subtraímos do preço original. Em problemas de acréscimo ou juros, somamos ao valor inicial.
+Num desconto, calcule o valor da porcentagem e subtraia do preço original. Num acréscimo, como os juros, calcule o valor da porcentagem e some ao valor inicial.
 
 **Exemplo 1 — Cálculo direto de porcentagem**
 
 Calcule 20% de 150.
 
-- Passo 1: Sabemos que 10% de 150 é 150 ÷ 10 = 15.
-- Passo 2: Como 20% é o dobro de 10%, fazemos 15 × 2 = 30.
+- Comece por uma porcentagem fácil: 10% de 150 é 150 ÷ 10 = 15.
+- Agora use essa conta: 20% é o dobro de 10%, então 15 × 2 = 30.
 - Resposta: 30.
 
 **Exemplo 2 — Desconto em compra (SAEB)**
 
 Uma jaqueta de R$ 160,00 está com 25% de desconto à vista. Quanto custará a jaqueta com o desconto?
 
-- Passo 1: Calculamos 25% de 160 (um quarto de 160): 160 ÷ 4 = 40 reais de desconto.
-- Passo 2: Subtraímos o desconto do valor original: 160 − 40 = 120.
+- Comece pelo valor do desconto: 25% é um quarto, então 160 ÷ 4 = 40 reais.
+- Agora subtraia o desconto do preço original: 160 − 40 = 120.
 - Resposta: R$ 120,00.
 
 **Exemplo 3 — Taxa percentual (parte pelo todo)**
 
 Em uma prova de 25 questões, Lucas acertou 20. Qual foi sua porcentagem de acertos?
 
-- Passo 1: Montamos a fração de acertos: (20/25).
-- Passo 2: Multiplicamos cima e baixo por 4 para o denominador virar 100: (20 × 4/25 × 4) = (80/100).
+- Comece montando a fração: 20 acertos (numerador), de um total de 25 questões (denominador). Fica (20/25).
+- Agora multiplique o numerador e o denominador por 4, para o denominador virar 100: (20 × 4/25 × 4) = (80/100).
 - Resposta: 80%.
 
 Obs.: ____________________
@@ -5341,28 +5341,28 @@ Obs.: ____________________
 
 Um celular custa R$ 500,00 à vista ou 10 parcelas de R$ 55,00. Quanto são os juros?
 
-- A prazo: 10 · 55 = [[550]].
-- Juros: 550 − 500 = [[50]].
-- Taxa: 50 ÷ 500 = 0,10 = 10% a mais sobre o preço à vista.
+- Comece pelo total a prazo: 10 × 55 = [[550]].
+- Os juros são a diferença entre o preço a prazo e o preço à vista: 550 − 500 = [[50]].
+- Para saber a taxa, compare os juros com o preço à vista: 50 ÷ 500 = 0,10, ou seja, 10% a mais.
 - Resposta: R$ 50,00 de juros.
 
 **Exemplo 2: juros e montante**
 
 R$ 1.200,00 aplicados a juros simples de 5% ao mês durante 4 meses. Quais são os juros e o montante?
 
-- Juros de 1 mês: 5% de 1.200 = [[60]].
-- Em 4 meses: 60 · 4 = [[240]].
-- Montante: 1.200 + 240 = [[1440]].
+- Comece pelos juros de 1 mês: 5% de 1.200 = [[60]].
+- No juro simples, todo mês rende o mesmo valor. Em 4 meses: 60 × 4 = [[240]].
+- Por fim, some os juros ao capital para achar o montante: 1.200 + 240 = [[1440]].
 - Resposta: juros de R$ 240,00 e montante de R$ 1.440,00.
 
-**Exercício guiado:** Um capital de R$ 500,00 foi aplicado a juros simples de 2% ao mês durante 3 meses. Quantos reais rendeu de juros? (dica: Calcule primeiro o juro de 1 mês: 2% de 500.)
+**Exercício guiado:** Um capital de R$ 500,00 foi aplicado a juros simples de 2% ao mês durante 3 meses. Quantos reais rendeu de juros? (dica: Pense comigo: quanto rende em 1 mês? Calcule 2% de 500.)
 
 **Exemplo 3: quantos meses**
 
 Em quantos meses R$ 400,00, a juros simples de 5% ao mês, rendem R$ 60,00?
 
-- Juros de 1 mês: 5% de 400 = [[20]].
-- Divida os juros totais pelos de 1 mês: 60 ÷ 20 = [[3]].
+- Comece pelos juros de 1 mês: 5% de 400 = [[20]].
+- Agora veja quantas vezes esse valor cabe nos juros totais: 60 ÷ 20 = [[3]].
 - Resposta: 3 meses.
 
 Obs.: ____________________
@@ -6874,19 +6874,19 @@ Obs.: ____________________
 
 Um ônibus sai a cada 6 minutos e outro a cada 8. Saíram juntos. Depois de quanto tempo sairão juntos de novo?
 
-- Múltiplos de 6: 6, 12, 18, [[24]].
-- Múltiplos de 8: 8, 16, [[24]].
-- Resposta: depois de 24 minutos.
+- Liste os horários do primeiro ônibus, que são os múltiplos de 6: 6, 12, 18, [[24]].
+- Agora os do segundo, que são os múltiplos de 8: 8, 16, [[24]].
+- O primeiro número que aparece nas duas listas é o MMC. Resposta: depois de 24 minutos.
 
 **Exemplo 2: que horas? (SAEB)**
 
 Dois remédios foram tomados às 8 h. Um é a cada 4 horas e o outro a cada 6. A que horas serão tomados juntos de novo?
 
-- MMC de 4 e 6 é [[12]].
-- Some às 8 h: 8 + 12 = [[20]].
+- Os remédios coincidem nos múltiplos comuns de 4 e 6. O menor deles, o MMC, é [[12]]: são 12 horas de espera.
+- Agora some essa espera ao horário inicial, 8 h: 8 + 12 = [[20]].
 - Resposta: às 20 h.
 
-**Exercício guiado:** Uma luz pisca a cada 10 segundos e outra a cada 15. Elas piscaram juntas agora. Depois de quantos segundos piscarão juntas de novo? (dica: Liste os múltiplos de 15 e veja qual é o primeiro que também é de 10.)
+**Exercício guiado:** Uma luz pisca a cada 10 segundos e outra a cada 15. Elas piscaram juntas agora. Depois de quantos segundos piscarão juntas de novo? (dica: Pense comigo: liste os múltiplos de 15. Qual é o primeiro que também é múltiplo de 10?)
 
 Obs.: ____________________
 
@@ -6898,27 +6898,27 @@ Obs.: ____________________
 
 Há 24 lápis e 36 canetas. Qual é o maior número de kits iguais, sem sobrar nada?
 
-- Divisores de 24: 1, 2, 3, 4, 6, 8, [[12]], 24.
-- Divisores de 36: 1, 2, 3, 4, 6, 9, [[12]], 18, 36.
-- Resposta: 12 kits.
+- O número de kits precisa dividir os lápis sem sobra. Divisores de 24: 1, 2, 3, 4, 6, 8, [[12]], 24.
+- Precisa dividir também as canetas. Divisores de 36: 1, 2, 3, 4, 6, 9, [[12]], 18, 36.
+- O maior número que aparece nas duas listas é o 12. Resposta: 12 kits.
 
 **Exemplo 2: o que vai em cada kit**
 
 Nos 12 kits, quantos lápis e quantas canetas vão em cada um?
 
-- Lápis: 24 ÷ 12 = [[2]].
-- Canetas: 36 ÷ 12 = [[3]].
+- Reparta os lápis entre os kits: 24 ÷ 12 = [[2]].
+- Agora reparta as canetas: 36 ÷ 12 = [[3]].
 - Resposta: 2 lápis e 3 canetas.
 
 **Exemplo 3: piso quadrado (SAEB)**
 
 Um chão de 300 cm por 420 cm será coberto com pisos quadrados iguais, os maiores possíveis, sem cortar. Qual é o lado?
 
-- Procure o MDC de 300 e 420.
-- Os dois dividem por 10: 30 e 42, com MDC [[6]].
-- MDC = 10 × 6 = [[60]]. Resposta: lado de 60 cm.
+- O lado do piso precisa caber um número inteiro de vezes em 300 e em 420. Como queremos o maior, procure o MDC.
+- Os dois números são divisíveis por 10. Dividindo, ficam 30 e 42, que têm MDC [[6]].
+- Agora junte os fatores: 10 × 6 = [[60]]. Resposta: lado de 60 cm.
 
-**Exercício guiado:** Duas fitas, de 40 cm e 56 cm, serão cortadas em pedaços iguais, os maiores possíveis, sem sobra. Quantos cm terá cada pedaço? (dica: O pedaço precisa caber um número inteiro de vezes nas duas fitas.)
+**Exercício guiado:** Duas fitas, de 40 cm e 56 cm, serão cortadas em pedaços iguais, os maiores possíveis, sem sobra. Quantos cm terá cada pedaço? (dica: Pense comigo: qual é o maior tamanho que cabe um número inteiro de vezes nas duas fitas?)
 
 Obs.: ____________________
 

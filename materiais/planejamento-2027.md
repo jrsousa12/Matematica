@@ -228,7 +228,8 @@ Prévia aprovada pelo professor ("tudo A"). **Seção 8 feita:** férias, recess
 | Textos das lições 9N1.5_l01 e 9N1.7_l01 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.5.md` e `revisao-licoes-9N1.7.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.7, `teste`) |
 | Textos das lições b06 (9N1.8) e 9N1.9_l01 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.8.md` e `revisao-licoes-9N1.9.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.8, `teste`) |
 | Textos das 4 lições da 9N1.11 e da 9N2.1 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.11.md` e `revisao-licoes-9N2.1.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.9, `teste`) |
-| Textos das 4 lições da 9N2.3 e da 9N2.4 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N2.3.md` e `revisao-licoes-9N2.4.md` | sem prazo | esperando o professor aprovar |
+| Textos das 4 lições da 9N2.3 e da 9N2.4 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N2.3.md` e `revisao-licoes-9N2.4.md` | sem prazo | ✅ aprovadas e aplicadas em 29/12 (app 3.3.10, `teste`) |
+| Textos das lições antigas b01 a b04 da 9N1.5 (revisados pelo Claude) | `materiais/lotes/revisao-licoes-9N1.5-antigas-1.md` | sem prazo | esperando o professor aprovar |
 
 ## Situação em 24/12/2026 (fim do ciclo de refinamento)
 
