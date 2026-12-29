@@ -29230,21 +29230,21 @@ Obs.: ____________________
 
 Em uma pesquisa escolar, perguntaram: (A) 'Qual é a sua cor favorita?', (B) 'Quantos irmãos você tem?' e (C) 'Qual é a sua altura em metros?'. Classifique cada variável.
 
-- (A) Cor favorita é uma palavra/categoria sem ordem natural: [[qualitativa nominal]].
-- (B) Número de irmãos resulta de contagem inteira (0, 1, 2...): [[quantitativa discreta]].
-- (C) Altura resulta de medição contínua (1,62 m, 1,65 m...): [[quantitativa contínua]].
-- Resposta: A = qualitativa nominal; B = quantitativa discreta; C = quantitativa contínua.
+- (A) A resposta é uma palavra, como azul ou verde, e não existe uma ordem entre as cores: [[qualitativa nominal]].
+- (B) A resposta vem de uma contagem: 0, 1, 2... Não existe 1,5 irmão: [[quantitativa discreta]].
+- (C) A resposta vem de uma medida e pode ter casas decimais, como 1,62 m: [[quantitativa contínua]].
+- Resposta: A é qualitativa nominal, B é quantitativa discreta e C é quantitativa contínua.
 
 **Exemplo 2 — Qualitativa ordinal vs. nominal**
 
 Qual é a diferença entre 'nível de escolaridade' (Fundamental, Médio, Superior) e 'bairro onde mora'?
 
-- Ambos são expressos por palavras (variáveis [[qualitativas]]).
-- O nível de escolaridade tem uma ordem natural crescente: é [[qualitativa ordinal]].
-- O bairro não tem ordem hierárquica: é [[qualitativa nominal]].
-- Resposta: Escolaridade é ordinal; bairro é nominal.
+- As duas respostas são palavras, então as duas variáveis são [[qualitativas]].
+- Na escolaridade há uma ordem: Fundamental, Médio, Superior. Ela é [[qualitativa ordinal]].
+- Entre os bairros não há uma ordem. Bairro é [[qualitativa nominal]].
+- Resposta: escolaridade é ordinal, e bairro é nominal.
 
-**Exercício guiado:** Qual das variáveis abaixo é um exemplo de variável quantitativa contínua? (dica: Procure uma variável numérica obtida por medição (e não por contagem de unidades inteiras).)
+**Exercício guiado:** Qual das variáveis abaixo é um exemplo de variável quantitativa contínua? (dica: Pense comigo: em qual opção a resposta vem de uma medida, e não de uma contagem ou de uma palavra?)
 
 Obs.: ____________________
 
@@ -29705,19 +29705,19 @@ Obs.: ____________________
 
 Uma fábrica de lâmpadas quer testar a duração média de um lote de 10 000 unidades (o teste queima a lâmpada até parar). Ela deve fazer um censo ou uma pesquisa amostral?
 
-- Se testasse todas as 10 000 lâmpadas (censo), não sobraria nenhuma para vender.
-- Como o teste é destrutivo e a população é grande, ela seleciona uma [[amostra]] representativa (ex.: 100 lâmpadas).
-- Resposta: Pesquisa amostral.
+- Para medir a duração, é preciso deixar a lâmpada acesa até queimar. Em um censo, as 10 000 queimariam, e não sobraria nenhuma para vender.
+- Então a fábrica testa só uma parte, uma [[amostra]] que representa bem o lote, como 100 lâmpadas.
+- Resposta: pesquisa amostral.
 
 **Exemplo 2 — Identificando a finalidade**
 
 A cantina da escola perguntou aos alunos quais frutas eles preferem para o lanche. Qual é a finalidade dessa pesquisa?
 
-- O público-alvo são os [[alunos]] que consomem na cantina.
-- A informação coletada serve para planejar o cardápio e ajustar o estoque conforme a preferência real.
-- Resposta: Orientar a escolha e a compra de frutas da cantina de acordo com a preferência dos alunos.
+- Veja quem respondeu: os [[alunos]], que compram na cantina.
+- Agora veja para que servem as respostas: a cantina vai saber quais frutas comprar e em que quantidade.
+- Resposta: escolher e comprar as frutas de acordo com a preferência dos alunos.
 
-**Exercício guiado:** Em qual situação a realização de um censo (pesquisa com 100% da população) é a opção mais viável e recomendada? (dica: O censo faz sentido quando a população é pequena ou há tempo/recursos para ouvir todos sem destruir o produto.)
+**Exercício guiado:** Em qual situação a realização de um censo (pesquisa com 100% da população) é a opção mais viável e recomendada? (dica: Pense comigo: em qual situação dá para ouvir todo mundo, sem gastar muito tempo e sem estragar nada?)
 
 Obs.: ____________________
 
@@ -30178,21 +30178,21 @@ Obs.: ____________________
 
 Um grêmio estudantil quer pesquisar sobre a criação de clubes esportivos na escola. Coloque em ordem: (I) Aplicar o formulário; (II) Definir objetivo e amostra; (III) Apresentar gráficos à direção; (IV) Organizar as respostas em tabela.
 
-- Primeiro planejamos o tema, o público e as perguntas: [[II]].
-- Depois aplicamos o formulário para coletar os dados: [[I]].
-- Em seguida tabulamos os resultados: [[IV]].
-- Por fim analisamos e apresentamos os gráficos e conclusões: [[III]].
+- Antes de tudo, é preciso saber o que perguntar e a quem: [[II]].
+- Com tudo planejado, aplique o formulário: [[I]].
+- As respostas chegam misturadas. Organize em uma tabela: [[IV]].
+- Com os dados organizados, apresente os gráficos à direção: [[III]].
 - Resposta: II → I → IV → III.
 
 **Exemplo 2 — Evitando pergunta tendenciosa**
 
 Qual pergunta é mais adequada e neutra para um questionário sobre transporte escolar?
 
-- Pergunta 1: 'Você não acha que o ônibus escolar deveria ter ar-condicionado?' (induz o 'sim').
-- Pergunta 2: 'Qual melhoria você considera prioritária para o transporte escolar?' (permite resposta livre/imparcial).
-- Resposta: A Pergunta 2 é neutra e evita distorcer os dados.
+- Pergunta 1: “Você não acha que o ônibus escolar deveria ter ar-condicionado?”. Ela já empurra a pessoa para o “sim”.
+- Pergunta 2: “Qual melhoria você considera prioritária para o transporte escolar?”. Ela deixa a pessoa dizer o que pensa.
+- Resposta: a Pergunta 2, que é neutra.
 
-**Exercício guiado:** Após coletar as respostas de um questionário aplicado a 200 alunos, qual é a próxima etapa mais adequada em uma pesquisa estatística? (dica: Pense no fluxo: planejar → coletar → organizar → analisar e divulgar.)
+**Exercício guiado:** Após coletar as respostas de um questionário aplicado a 200 alunos, qual é a próxima etapa mais adequada em uma pesquisa estatística? (dica: Pense comigo: você tem 200 questionários respondidos em cima da mesa. O que precisa fazer antes de tirar uma conclusão?)
 
 Obs.: ____________________
 
@@ -30653,20 +30653,20 @@ Obs.: ____________________
 
 Uma pesquisa sobre meio de transporte de 80 alunos mostrou: Ônibus = 32, Bicicleta = 20, A pé = 20, Carro = 8. Qual porcentagem vai de ônibus?
 
-- Somamos o total de alunos: 32 + 20 + 20 + 8 = [[80]].
-- Dividimos a parte pelo todo: 32 ÷ 80 = [[0,40]].
-- Multiplicamos por 100%: 0,40 × 100% = [[40%]].
+- Ache o total de alunos: 32 + 20 + 20 + 8 = [[80]].
+- Divida a parte que vai de ônibus pelo total: 32 ÷ 80 = [[0,40]].
+- Passe para porcentagem: 0,40 × 100% = [[40%]].
 - Resposta: 40% dos alunos vão de ônibus.
 
 **Exemplo 2 — Identificando gráfico enganoso**
 
 Um gráfico de barras mostra o lucro de 2024 (R$ 102 mil) com uma barra 3 vezes mais alta que a de 2023 (R$ 100 mil) porque o eixo vertical começa em R$ 99 mil. Essa comparação visual é justa?
 
-- O aumento real foi de apenas R$ 2 mil sobre R$ 100 mil, ou seja, [[2%]].
-- Como o eixo vertical foi cortado (não começa no zero), a diferença de 2% parece visualmente um salto de 200%.
-- Resposta: Não, o eixo truncado exagera uma variação pequena e induz ao erro.
+- Veja o aumento de verdade: de R$ 100 mil para R$ 102 mil são R$ 2 mil a mais, ou [[2%]].
+- Agora veja o desenho. O eixo começa em 99, então uma barra tem altura 1 e a outra tem altura 3. Parece que o lucro triplicou.
+- Resposta: não é justa. O eixo cortado faz um aumento pequeno parecer enorme.
 
-**Exercício guiado:** Na Turma A (20 alunos), 10 gostam de xadrez. Na Turma B (50 alunos), 20 gostam de xadrez. Qual afirmação é verdadeira? (dica: Calcule a porcentagem de cada turma dividindo a parte pelo total da respectiva turma.)
+**Exercício guiado:** Na Turma A (20 alunos), 10 gostam de xadrez. Na Turma B (50 alunos), 20 gostam de xadrez. Qual afirmação é verdadeira? (dica: Pense comigo: que parte da Turma A gosta de xadrez? E da Turma B? Divida cada quantidade pelo total da própria turma.)
 
 Obs.: ____________________
 
