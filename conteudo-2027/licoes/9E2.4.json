@@ -1,195 +1,195 @@
 [
-  {
-    "id": "9E2.4_l01",
-    "habilidade": "9E2.4",
-    "titulo": "Probabilidade",
-    "telas": [
-      {
-        "tipo": "ideia",
-        "texto": "Probabilidade mede a chance de um evento acontecer em um experimento aleatório: dividimos o número de casos favoráveis pelo total de casos igualmente possíveis.",
-        "figura": {
-          "molde": "sorteio",
-          "dados": {
-            "objeto": "dado"
-          },
-          "descricao": "As seis faces de um dado, todas com a mesma chance."
-        }
-      },
-      {
-        "tipo": "exemplo",
-        "titulo": "Exemplo 1 — Lançamento de dado",
-        "enunciado": "Ao lançar um dado comum de 6 faces, qual é a probabilidade de sair um número primo?",
-        "passos": [
-          "O espaço amostral (todos os resultados possíveis) tem [[6]] elementos: {1, 2, 3, 4, 5, 6}.",
-          "Os números primos entre eles são {2, 3, 5}, ou seja, [[3]] casos favoráveis.",
-          "Dividimos favoráveis por possíveis: [[3/6]] = 1/2 = 0,5 = [[50%]].",
-          "Resposta: 1/2 (ou 50%)."
-        ]
-      },
-      {
-        "tipo": "exemplo",
-        "titulo": "Exemplo 2 — Urna com bolas coloridas",
-        "enunciado": "Uma urna tem 5 bolas azuis, 3 vermelhas e 2 verdes. Sorteando uma bola ao acaso, qual é a probabilidade de ela NÃO ser azul?",
-        "passos": [
-          "Total de bolas na urna: 5 + 3 + 2 = [[10]] bolas.",
-          "As bolas que não são azuis são as vermelhas e verdes: 3 + 2 = [[5]] bolas.",
-          "Calculamos a razão: 5/10 = [[1/2]] = 50%.",
-          "Resposta: 1/2 (ou 50%)."
-        ]
-      },
-      {
-        "tipo": "atencao",
-        "erro": "Achar que o número 1 é primo ou colocar o total de casos no numerador e os favoráveis no denominador (obtendo probabilidade maior que 1).",
-        "certo": "A probabilidade de qualquer evento está sempre entre 0 (impossível) e 1 (certo), ou entre 0% e 100%."
-      },
-      {
-        "tipo": "guiado",
-        "questao": {
-          "tipo": "multipla_escolha",
-          "enunciado": "Em uma rifa com <strong>40 bilhetes</strong> numerados de 1 a 40, Júlia comprou <strong>8 bilhetes</strong>. Qual é a probabilidade percentual de ela ganhar o prêmio?",
-          "alternativas": [
-            "8%",
-            "20%",
-            "25%",
-            "32%"
-          ],
-          "correta": "B",
-          "explicacao_acerto": "Correto! 8/40 = 1/5 = 0,20 = 20%.",
-          "explicacao_erro": "A resposta certa é 20%, pois 8 ÷ 40 = 0,20 = 20%.",
-          "explicacao_alternativas": {
-            "A": "8 é a quantidade de bilhetes, mas o total é 40 (não 100).",
-            "C": "25% equivaleria a 10 bilhetes em 40.",
-            "D": "32% equivaleria a 80% de 40."
-          }
-        },
-        "dica": "Divida os bilhetes de Júlia pelo total de bilhetes e multiplique por 100 para achar a porcentagem."
-      }
-    ],
-    "ficha": {
-      "topicos": [
-        "P(A) = (nº de casos favoráveis) ÷ (nº total de casos possíveis).",
-        "A probabilidade pode ser escrita em fração irredutível, decimal (0 a 1) ou porcentagem (0% a 100%).",
-        "Evento complementar: P(não A) = 1 − P(A)."
-      ],
-      "exemplo": {
-        "enunciado": "Qual é a chance de tirar cara ao lançar uma moeda?",
-        "resposta": "1/2 = 0,5 = 50%."
-      },
-      "cuidado": "Nunca confunda casos favoráveis com casos totais; o resultado nunca pode passar de 1 (ou 100%)."
-    },
-    "leia_mais": [
-      "A Teoria das Probabilidades nasceu no século XVII a partir de cartas trocadas entre os matemáticos franceses Blaise Pascal e Pierre de Fermat sobre jogos de dados. Hoje ela é essencial em previsões do tempo, seguros, genética e inteligência artificial.",
-      "Quando lançamos dois dados, o espaço amostral tem 6 × 6 = 36 pares ordenados. Se quisermos a chance de a soma dar 7, contamos os pares (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1): são 6 em 36, ou 1/6."
-    ]
-  },
-  {
-    "id": "9E2.4_l02",
-    "habilidade": "9E2.4",
-    "titulo": "Espaço amostral e probabilidade",
-    "telas": [
-      {
-        "tipo": "ideia",
-        "texto": "Experimento aleatório é aquele cujo resultado não dá para prever, como lançar um dado. O conjunto de todos os resultados possíveis é o espaço amostral.",
-        "figura": {
-          "molde": "sorteio",
-          "dados": {
-            "objeto": "moeda"
-          },
-          "descricao": "As duas faces de uma moeda: o espaço amostral tem cara e coroa."
-        }
-      },
-      {
-        "tipo": "ideia",
-        "texto": "Se todos os resultados têm a mesma chance, a probabilidade de um evento é o número de resultados favoráveis dividido pelo número de resultados possíveis.",
-        "figura": {
-          "molde": "sorteio",
-          "dados": {
-            "objeto": "urna",
-            "bolas": [
-              {
-                "cor": "vermelha",
-                "quantidade": 3
-              },
-              {
-                "cor": "azul",
-                "quantidade": 5
-              }
-            ]
-          },
-          "descricao": "Urna com 3 bolas vermelhas e 5 azuis: 8 resultados possíveis."
-        }
-      },
-      {
-        "tipo": "exemplo",
-        "titulo": "Exemplo 1: número par no dado",
-        "enunciado": "Ao lançar um dado comum, qual a probabilidade de sair um número par?",
-        "passos": [
-          "Espaço amostral: {1, 2, 3, 4, 5, 6}, ou seja, [[6]] resultados possíveis.",
-          "Favoráveis: 2, 4 e 6, ou seja, [[3]] resultados.",
-          "p = 3/6 = 1/2 = 0,5 = [[50]]%.",
-          "Resposta: 1/2."
-        ]
-      },
-      {
-        "tipo": "atencao",
-        "erro": "Uma caixa tem 3 bolas vermelhas e 5 azuis. Muita gente divide vermelhas por azuis e acha 3/5.",
-        "certo": "O denominador é o total de bolas: 3 + 5 = 8. A probabilidade de sair vermelha é 3/8."
-      },
-      {
-        "tipo": "exemplo",
-        "titulo": "Exemplo 2: roleta",
-        "enunciado": "Uma roleta tem 10 partes iguais, e 3 são amarelas. Qual a probabilidade, em porcentagem, de parar no amarelo?",
-        "passos": [
-          "Resultados possíveis: [[10]].",
-          "Favoráveis: [[3]].",
-          "p = 3/10 = 0,3 = [[30]]%.",
-          "Resposta: 30%."
-        ]
-      },
-      {
-        "tipo": "guiado",
-        "questao": {
-          "tipo": "numerica",
-          "enunciado": "Uma caixa tem 2 bolas vermelhas e 6 azuis. Qual a probabilidade, em porcentagem, de sortear uma bola vermelha?",
-          "resposta": "25",
-          "explicacao_acerto": "Isso! São 8 bolas e 2 são vermelhas: 2/8 = 1/4 = 25%.",
-          "explicacao_erro": "O total é 2 + 6 = 8 bolas. Então p = 2/8 = 1/4 = 25%.",
-          "erros_previstos": [
-            {
-              "resposta": "2",
-              "motivo": "2 é o número de bolas vermelhas. Falta dividir pelo total, 8, e passar para porcentagem."
-            },
-            {
-              "resposta": "75",
-              "motivo": "75% é a chance de sair azul. A pergunta é a vermelha."
-            }
-          ]
-        },
-        "dica": "Some as bolas para achar o total, depois divida as vermelhas pelo total."
-      },
-      {
-        "tipo": "exemplo",
-        "titulo": "Exemplo 3: evento certo e impossível",
-        "enunciado": "Num dado comum, qual a probabilidade de sair 7? E de sair um número menor que 7?",
-        "passos": [
-          "Sair 7: nenhum resultado favorável, então p = [[0]]. É um evento impossível.",
-          "Menor que 7: os [[6]] resultados servem, então p = 6/6 = 1 (100%). É um evento certo.",
-          "Resposta: sair 7 tem probabilidade 0 e sair um número menor que 7 tem probabilidade 1. A probabilidade vai sempre de 0 a 1 (de 0% a 100%)."
-        ]
-      }
-    ],
-    "ficha": {
-      "topicos": [
-        "Espaço amostral: todos os resultados possíveis.",
-        "Probabilidade: favoráveis dividido por possíveis.",
-        "Pode ser escrita como fração, decimal ou porcentagem.",
-        "Vai sempre de 0 (impossível) a 1 (certo)."
-      ],
-      "exemplo": {
-        "enunciado": "Número par em um dado comum",
-        "resposta": "3/6 = 1/2 = 50%"
-      },
-      "cuidado": "O denominador é o total de resultados possíveis, não o número de resultados que não são o evento."
+ {
+  "id": "9E2.4_l01",
+  "habilidade": "9E2.4",
+  "titulo": "Probabilidade",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "A probabilidade mede a chance de algo acontecer. Quando todos os resultados têm a mesma chance, divida o número de casos favoráveis pelo total de casos possíveis. Em um dado comum, cada face tem 1 chance em 6.",
+    "figura": {
+     "molde": "sorteio",
+     "dados": {
+      "objeto": "dado"
+     },
+     "descricao": "As seis faces de um dado, todas com a mesma chance."
     }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Lançamento de dado",
+    "enunciado": "Ao lançar um dado comum de 6 faces, qual é a probabilidade de sair um número primo?",
+    "passos": [
+     "Liste todos os resultados possíveis, o espaço amostral. São [[6]]: {1, 2, 3, 4, 5, 6}.",
+     "Veja quais são primos: {2, 3, 5}. São [[3]] casos favoráveis. O 1 não é primo.",
+     "Divida os favoráveis pelos possíveis: [[3/6]] = 1/2 = 0,5 = [[50%]].",
+     "Resposta: 1/2 (ou 50%)."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2 — Urna com bolas coloridas",
+    "enunciado": "Uma urna tem 5 bolas azuis, 3 vermelhas e 2 verdes. Sorteando uma bola ao acaso, qual é a probabilidade de ela NÃO ser azul?",
+    "passos": [
+     "Conte todas as bolas da urna: 5 + 3 + 2 = [[10]] bolas.",
+     "Não ser azul quer dizer ser vermelha ou verde: 3 + 2 = [[5]] bolas.",
+     "Divida os casos favoráveis pelo total: 5/10 = [[1/2]] = 50%.",
+     "Resposta: 1/2 (ou 50%)."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Contar o 1 como número primo, ou trocar a ordem da divisão e achar um valor maior que 1.",
+    "certo": "O 1 não é primo, porque tem um só divisor. E o total fica sempre embaixo: a probabilidade vai de 0 (impossível) a 1 (certo), ou de 0% a 100%."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Em uma rifa com <strong>40 bilhetes</strong> numerados de 1 a 40, Júlia comprou <strong>8 bilhetes</strong>. Qual é a probabilidade percentual de ela ganhar o prêmio?",
+     "alternativas": [
+      "8%",
+      "20%",
+      "25%",
+      "32%"
+     ],
+     "correta": "B",
+     "explicacao_acerto": "Isso mesmo! São 8 bilhetes em 40: 8/40 = 1/5 = 0,20 = 20%.",
+     "explicacao_erro": "Divida os bilhetes da Júlia pelo total: 8 ÷ 40 = 0,20. Em porcentagem, 20%.",
+     "explicacao_alternativas": {
+      "A": "O 8 é o número de bilhetes. Só seria 8% se a rifa tivesse 100 bilhetes, e ela tem 40.",
+      "C": "O 25% aparece quando se divide 8 por 32, os bilhetes das outras pessoas. O total é 40, com os da Júlia.",
+      "D": "O 32 é o número de bilhetes que não são da Júlia: 40 − 8. A pergunta é sobre a chance de ela ganhar."
+     }
+    },
+    "dica": "Pense comigo: quantos bilhetes são da Júlia? E quantos existem ao todo? Qual desses números fica embaixo na fração?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Probabilidade = casos favoráveis ÷ total de casos possíveis.",
+    "Pode ser escrita como fração, decimal (de 0 a 1) ou porcentagem (de 0% a 100%).",
+    "A chance de algo não acontecer é 1 menos a chance de acontecer."
+   ],
+   "exemplo": {
+    "enunciado": "Qual é a chance de tirar cara ao lançar uma moeda?",
+    "resposta": "1/2 = 0,5 = 50%."
+   },
+   "cuidado": "O total de casos fica sempre embaixo na fração. O resultado nunca passa de 1 (ou 100%)."
+  },
+  "leia_mais": [
+   "O estudo das probabilidades ganhou força no século XVII, com cartas entre os franceses Blaise Pascal e Pierre de Fermat sobre jogos de azar. Hoje ele ajuda na previsão do tempo, nos seguros e na genética.",
+   "Ao lançar dois dados, há 6 × 6 = 36 resultados possíveis. A soma 7 aparece em 6 deles: (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1). A chance é 6 em 36, ou 1/6."
+  ]
+ },
+ {
+  "id": "9E2.4_l02",
+  "habilidade": "9E2.4",
+  "titulo": "Espaço amostral e probabilidade",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Ao lançar uma moeda, não dá para saber o que vai sair: é um experimento aleatório. O conjunto de todos os resultados possíveis se chama espaço amostral. Na moeda, ele tem dois: cara e coroa.",
+    "figura": {
+     "molde": "sorteio",
+     "dados": {
+      "objeto": "moeda"
+     },
+     "descricao": "As duas faces de uma moeda: o espaço amostral tem cara e coroa."
+    }
+   },
+   {
+    "tipo": "ideia",
+    "texto": "Na urna há 3 bolas vermelhas e 5 azuis: 8 resultados possíveis, com a mesma chance. A probabilidade é o número de resultados favoráveis dividido pelo número de resultados possíveis.",
+    "figura": {
+     "molde": "sorteio",
+     "dados": {
+      "objeto": "urna",
+      "bolas": [
+       {
+        "cor": "vermelha",
+        "quantidade": 3
+       },
+       {
+        "cor": "azul",
+        "quantidade": 5
+       }
+      ]
+     },
+     "descricao": "Urna com 3 bolas vermelhas e 5 azuis: 8 resultados possíveis."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1: número par no dado",
+    "enunciado": "Ao lançar um dado comum, qual a probabilidade de sair um número par?",
+    "passos": [
+     "Liste os resultados possíveis: {1, 2, 3, 4, 5, 6}. São [[6]].",
+     "Agora os favoráveis, que são os pares: 2, 4 e 6. São [[3]].",
+     "Divida os favoráveis pelos possíveis: p = 3/6 = 1/2 = 0,5 = [[50]]%.",
+     "Resposta: 1/2."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Em uma caixa com 3 bolas vermelhas e 5 azuis, dividir as vermelhas pelas azuis e achar 3/5.",
+    "certo": "Embaixo vai o total de bolas, contando também as vermelhas: 3 + 5 = 8. A probabilidade de sair vermelha é 3/8."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2: roleta",
+    "enunciado": "Uma roleta tem 10 partes iguais, e 3 são amarelas. Qual a probabilidade, em porcentagem, de parar no amarelo?",
+    "passos": [
+     "As partes são iguais, então todas têm a mesma chance. Resultados possíveis: [[10]].",
+     "Favoráveis, que são as partes amarelas: [[3]].",
+     "Divida e passe para porcentagem: p = 3/10 = 0,3 = [[30]]%.",
+     "Resposta: 30%."
+    ]
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "numerica",
+     "enunciado": "Uma caixa tem 2 bolas vermelhas e 6 azuis. Qual a probabilidade, em porcentagem, de sortear uma bola vermelha?",
+     "resposta": "25",
+     "explicacao_acerto": "Isso mesmo! São 8 bolas ao todo, e 2 são vermelhas: 2/8 = 1/4 = 25%.",
+     "explicacao_erro": "Some todas as bolas: 2 + 6 = 8. Divida as vermelhas pelo total: 2/8 = 1/4 = 25%.",
+     "erros_previstos": [
+      {
+       "resposta": "2",
+       "motivo": "O 2 é o número de bolas vermelhas. Falta dividir pelo total, que é 8, e passar para porcentagem."
+      },
+      {
+       "resposta": "75",
+       "motivo": "O 75% é a chance de sair uma bola azul. A pergunta é sobre a vermelha."
+      }
+     ]
+    },
+    "dica": "Pense comigo: quantas bolas há ao todo na caixa? Dessas, quantas são vermelhas?"
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 3: evento certo e impossível",
+    "enunciado": "Num dado comum, qual a probabilidade de sair 7? E de sair um número menor que 7?",
+    "passos": [
+     "O dado vai de 1 a 6. Nenhum resultado é 7, então p = [[0]]. É um evento impossível.",
+     "Todos os [[6]] resultados são menores que 7, então p = 6/6 = 1 (100%). É um evento certo.",
+     "Resposta: sair 7 tem probabilidade 0, e sair um número menor que 7 tem probabilidade 1. Toda probabilidade fica entre esses dois valores."
+    ]
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Espaço amostral: todos os resultados possíveis.",
+    "Probabilidade: resultados favoráveis divididos pelos possíveis, quando todos têm a mesma chance.",
+    "Pode ser escrita como fração, decimal ou porcentagem.",
+    "Vai de 0 (impossível) a 1 (certo)."
+   ],
+   "exemplo": {
+    "enunciado": "Número par em um dado comum",
+    "resposta": "3/6 = 1/2 = 50%"
+   },
+   "cuidado": "Embaixo na fração vai o total de resultados possíveis, e não só os que são diferentes do que você procura."
   }
+ }
 ]

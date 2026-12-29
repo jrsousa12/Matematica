@@ -11950,21 +11950,21 @@ Obs.: ____________________
 
 A soma de dois números é 30 e a diferença entre eles é 8. Quais são esses números?
 
-- Montamos o sistema: x + y = 30 e x − y = 8.
-- Somamos as duas equações para eliminar y: (x + x) + (y − y) = 30 + 8 → 2x = [[38]] → x = [[19]].
-- Substituímos x = 19 na 1ª equação: 19 + y = 30 → y = [[11]].
-- Resposta: Os números são 19 e 11.
+- Chame os números de x e y e traduza as duas informações: x + y = 30 e x − y = 8.
+- Some as duas equações. O +y e o −y se cancelam: (x + x) + (y − y) = 30 + 8 → 2x = [[38]] → x = [[19]].
+- Agora coloque 19 no lugar de x na primeira equação: 19 + y = 30 → y = [[11]].
+- Resposta: os números são 19 e 11. Confira: 19 + 11 = 30 e 19 − 11 = 8.
 
 **Exemplo 2 — Método da substituição (problema)**
 
 Um caderno e uma caneta custam juntos R$ 22,00. O caderno custa R$ 14,00 a mais que a caneta. Qual é o preço de cada um?
 
-- Equações: c + k = 22 e c = k + 14.
-- Substituímos c na 1ª equação: ([[k + 14]]) + k = 22 → 2k + 14 = 22.
-- Resolvemos para k: 2k = 8 → k = [[4]]. Logo, c = 4 + 14 = [[18]].
-- Resposta: O caderno custa R$ 18,00 e a caneta custa R$ 4,00.
+- Chame de c o preço do caderno e de k o da caneta: c + k = 22 e c = k + 14.
+- A segunda equação já diz quanto vale c. Troque c por k + 14 na primeira: ([[k + 14]]) + k = 22 → 2k + 14 = 22.
+- Tire 14 dos dois lados e divida por 2: 2k = 8 → k = [[4]]. Então c = 4 + 14 = [[18]].
+- Resposta: o caderno custa R$ 18,00 e a caneta custa R$ 4,00.
 
-**Exercício guiado:** Em um estacionamento há 15 veículos entre carros (4 rodas) e motos (2 rodas), totalizando 44 rodas. Quantos carros há nesse estacionamento? (dica: Monte c + m = 15 e 4c + 2m = 44; divida a segunda equação por 2 para facilitar.)
+**Exercício guiado:** Em um estacionamento há 15 veículos entre carros (4 rodas) e motos (2 rodas), totalizando 44 rodas. Quantos carros há nesse estacionamento? (dica: Pense comigo: uma equação conta os veículos e a outra conta as rodas. Quantas rodas têm c carros? E m motos?)
 
 Obs.: ____________________
 
@@ -12416,21 +12416,21 @@ Obs.: ____________________
 
 Se 4 pintores levam 6 dias para pintar um muro, quantos dias levarão 8 pintores no mesmo ritmo?
 
-- Mais pintores trabalhando fazem o serviço em [[menos]] dias: grandezas inversamente proporcionais.
-- O produto (pintores × dias) é constante: 4 × 6 = [[24]].
-- Para 8 pintores: 8 × d = 24 → d = 24 ÷ 8 = [[3]].
+- Com mais pintores, o muro fica pronto em [[menos]] dias. As grandezas são inversamente proporcionais.
+- Nesse caso, pintores vezes dias dá sempre o mesmo valor: 4 × 6 = [[24]].
+- Com 8 pintores: 8 × d = 24 → d = 24 ÷ 8 = [[3]].
 - Resposta: 3 dias.
 
 **Exemplo 2 — Escala em mapas**
 
 Em um mapa de escala 1 : 500.000, duas cidades estão a 4 cm de distância. Qual é a distância real em km?
 
-- Escala 1 : 500.000 significa que 1 cm no mapa vale [[500.000]] cm no real.
-- Multiplicamos por 4: 4 × 500.000 = [[2.000.000]] cm.
-- Convertendo cm para km (dividimos por 100.000): 2.000.000 ÷ 100.000 = [[20]] km.
+- A escala 1 : 500.000 diz que 1 cm no mapa vale [[500.000]] cm na realidade.
+- São 4 cm no mapa, então multiplique: 4 × 500.000 = [[2.000.000]] cm.
+- A pergunta é em km. Como 1 km = 100.000 cm, divida: 2.000.000 ÷ 100.000 = [[20]] km.
 - Resposta: 20 km.
 
-**Exercício guiado:** A uma velocidade média de 80 km/h, um ônibus faz um trajeto em 3 horas. Se fizer o mesmo trajeto a 60 km/h, quanto tempo levará? (dica: Calcule primeiro a distância percorrida (velocidade × tempo) e depois divida pela nova velocidade.)
+**Exercício guiado:** A uma velocidade média de 80 km/h, um ônibus faz um trajeto em 3 horas. Se fizer o mesmo trajeto a 60 km/h, quanto tempo levará? (dica: Pense comigo: o caminho é o mesmo nas duas viagens. Quantos quilômetros ele tem?)
 
 Obs.: ____________________
 
@@ -12442,8 +12442,8 @@ Obs.: ____________________
 
 Um carro percorre 12 km com 1 litro de gasolina. Quantos km percorre com 3 litros?
 
-- Mais gasolina, mais distância: as grandezas são diretas.
-- Monte 1/3 = 12/x e multiplique cruzado: 1 · x = 12 · 3.
+- Com mais gasolina, o carro anda mais. As grandezas são diretas.
+- Monte a proporção 1/3 = 12/x e multiplique cruzado: 1 · x = 12 · 3.
 - Então x = [[36]].
 - Resposta: 36 km.
 
@@ -12451,21 +12451,21 @@ Um carro percorre 12 km com 1 litro de gasolina. Quantos km percorre com 3 litro
 
 A 60 km/h, uma pessoa faz um trajeto em 35 minutos. Quanto tempo leva a 30 km/h?
 
-- Menos velocidade, mais tempo: as grandezas são inversas.
-- Inverta uma razão: 60/30 = x/35.
-- Multiplique cruzado: 30 · x = 60 · 35 = [[2100]].
-- Então x = [[70]].
-- Resposta: 70 minutos.
+- Com menos velocidade, a viagem demora mais. As grandezas são inversas.
+- Por isso, inverta uma das razões: 60/30 = x/35.
+- Agora multiplique cruzado: 30 · x = 60 · 35 = [[2100]].
+- Divida por 30: x = [[70]].
+- Resposta: 70 minutos. A velocidade caiu pela metade, e o tempo dobrou.
 
-**Exercício guiado:** 4 pedreiros constroem um muro em 6 dias. Em quantos dias 8 pedreiros, no mesmo ritmo, constroem o mesmo muro? (dica: Mais pedreiros, menos dias. Inverta uma razão: 8/4 = 6/x.)
+**Exercício guiado:** 4 pedreiros constroem um muro em 6 dias. Em quantos dias 8 pedreiros, no mesmo ritmo, constroem o mesmo muro? (dica: Pense comigo: com mais pedreiros, o muro demora mais ou menos dias? O número de pedreiros dobrou. O que acontece com os dias?)
 
 **Exemplo 3: problema**
 
 2 kg de arroz servem 10 pessoas. Quantos kg são necessários para 25 pessoas?
 
-- Mais pessoas, mais arroz: as grandezas são diretas.
+- Com mais pessoas, é preciso mais arroz. As grandezas são diretas.
 - Monte 2/x = 10/25 e multiplique cruzado: 10 · x = 2 · 25 = [[50]].
-- Então x = [[5]].
+- Divida por 10: x = [[5]].
 - Resposta: 5 kg.
 
 Obs.: ____________________
@@ -13119,23 +13119,23 @@ Obs.: ____________________
 
 Clara tem 4 camisetas, 3 calças e 2 pares de tênis. De quantas maneiras diferentes ela pode se vestir usando 1 camiseta, 1 calça e 1 par de tênis?
 
-- Etapa 1 (camiseta): [[4]] opções.
-- Etapa 2 (calça): [[3]] opções.
-- Etapa 3 (tênis): [[2]] opções.
-- Multiplicamos tudo: 4 × 3 × 2 = [[24]].
+- Conte as opções de cada etapa. Camisetas: [[4]] opções.
+- Calças: [[3]] opções.
+- Tênis: [[2]] opções.
+- Cada camiseta combina com todas as calças e com todos os tênis, então multiplique: 4 × 3 × 2 = [[24]].
 - Resposta: 24 maneiras diferentes.
 
 **Exemplo 2 — Senhas com algarismos distintos**
 
 Quantos números de 3 algarismos distintos podemos formar com os dígitos 1, 2, 3, 4 e 5?
 
-- Para a 1ª posição (centena), há [[5]] opções.
-- Como não pode repetir, para a 2ª posição restam [[4]] opções.
-- Para a 3ª posição restam [[3]] opções.
-- Multiplicamos: 5 × 4 × 3 = [[60]].
+- Pense em três lugares para preencher. No primeiro, há [[5]] opções.
+- Os algarismos precisam ser diferentes. Um já foi usado, então sobram [[4]] opções para o segundo lugar.
+- Para o terceiro lugar, sobram [[3]] opções.
+- Multiplique as etapas: 5 × 4 × 3 = [[60]].
 - Resposta: 60 números.
 
-**Exercício guiado:** Uma lanchonete oferece 3 tipos de pão, 4 tipos de recheio e 2 tipos de molho. Quantos sanduíches diferentes podem ser montados com 1 pão, 1 recheio e 1 molho? (dica: Multiplique o número de opções de pão, recheio e molho.)
+**Exercício guiado:** Uma lanchonete oferece 3 tipos de pão, 4 tipos de recheio e 2 tipos de molho. Quantos sanduíches diferentes podem ser montados com 1 pão, 1 recheio e 1 molho? (dica: Pense comigo: com um tipo de pão, quantos recheios dá para usar? E, para cada um desses, quantos molhos?)
 
 Obs.: ____________________
 
@@ -13585,21 +13585,21 @@ Obs.: ____________________
 
 Ao lançar um dado comum de 6 faces, qual é a probabilidade de sair um número primo?
 
-- O espaço amostral (todos os resultados possíveis) tem [[6]] elementos: {1, 2, 3, 4, 5, 6}.
-- Os números primos entre eles são {2, 3, 5}, ou seja, [[3]] casos favoráveis.
-- Dividimos favoráveis por possíveis: [[3/6]] = 1/2 = 0,5 = [[50%]].
+- Liste todos os resultados possíveis, o espaço amostral. São [[6]]: {1, 2, 3, 4, 5, 6}.
+- Veja quais são primos: {2, 3, 5}. São [[3]] casos favoráveis. O 1 não é primo.
+- Divida os favoráveis pelos possíveis: [[3/6]] = 1/2 = 0,5 = [[50%]].
 - Resposta: 1/2 (ou 50%).
 
 **Exemplo 2 — Urna com bolas coloridas**
 
 Uma urna tem 5 bolas azuis, 3 vermelhas e 2 verdes. Sorteando uma bola ao acaso, qual é a probabilidade de ela NÃO ser azul?
 
-- Total de bolas na urna: 5 + 3 + 2 = [[10]] bolas.
-- As bolas que não são azuis são as vermelhas e verdes: 3 + 2 = [[5]] bolas.
-- Calculamos a razão: 5/10 = [[1/2]] = 50%.
+- Conte todas as bolas da urna: 5 + 3 + 2 = [[10]] bolas.
+- Não ser azul quer dizer ser vermelha ou verde: 3 + 2 = [[5]] bolas.
+- Divida os casos favoráveis pelo total: 5/10 = [[1/2]] = 50%.
 - Resposta: 1/2 (ou 50%).
 
-**Exercício guiado:** Em uma rifa com 40 bilhetes numerados de 1 a 40, Júlia comprou 8 bilhetes. Qual é a probabilidade percentual de ela ganhar o prêmio? (dica: Divida os bilhetes de Júlia pelo total de bilhetes e multiplique por 100 para achar a porcentagem.)
+**Exercício guiado:** Em uma rifa com 40 bilhetes numerados de 1 a 40, Júlia comprou 8 bilhetes. Qual é a probabilidade percentual de ela ganhar o prêmio? (dica: Pense comigo: quantos bilhetes são da Júlia? E quantos existem ao todo? Qual desses números fica embaixo na fração?)
 
 Obs.: ____________________
 
@@ -13611,29 +13611,29 @@ Obs.: ____________________
 
 Ao lançar um dado comum, qual a probabilidade de sair um número par?
 
-- Espaço amostral: {1, 2, 3, 4, 5, 6}, ou seja, [[6]] resultados possíveis.
-- Favoráveis: 2, 4 e 6, ou seja, [[3]] resultados.
-- p = 3/6 = 1/2 = 0,5 = [[50]]%.
+- Liste os resultados possíveis: {1, 2, 3, 4, 5, 6}. São [[6]].
+- Agora os favoráveis, que são os pares: 2, 4 e 6. São [[3]].
+- Divida os favoráveis pelos possíveis: p = 3/6 = 1/2 = 0,5 = [[50]]%.
 - Resposta: 1/2.
 
 **Exemplo 2: roleta**
 
 Uma roleta tem 10 partes iguais, e 3 são amarelas. Qual a probabilidade, em porcentagem, de parar no amarelo?
 
-- Resultados possíveis: [[10]].
-- Favoráveis: [[3]].
-- p = 3/10 = 0,3 = [[30]]%.
+- As partes são iguais, então todas têm a mesma chance. Resultados possíveis: [[10]].
+- Favoráveis, que são as partes amarelas: [[3]].
+- Divida e passe para porcentagem: p = 3/10 = 0,3 = [[30]]%.
 - Resposta: 30%.
 
-**Exercício guiado:** Uma caixa tem 2 bolas vermelhas e 6 azuis. Qual a probabilidade, em porcentagem, de sortear uma bola vermelha? (dica: Some as bolas para achar o total, depois divida as vermelhas pelo total.)
+**Exercício guiado:** Uma caixa tem 2 bolas vermelhas e 6 azuis. Qual a probabilidade, em porcentagem, de sortear uma bola vermelha? (dica: Pense comigo: quantas bolas há ao todo na caixa? Dessas, quantas são vermelhas?)
 
 **Exemplo 3: evento certo e impossível**
 
 Num dado comum, qual a probabilidade de sair 7? E de sair um número menor que 7?
 
-- Sair 7: nenhum resultado favorável, então p = [[0]]. É um evento impossível.
-- Menor que 7: os [[6]] resultados servem, então p = 6/6 = 1 (100%). É um evento certo.
-- Resposta: sair 7 tem probabilidade 0 e sair um número menor que 7 tem probabilidade 1. A probabilidade vai sempre de 0 a 1 (de 0% a 100%).
+- O dado vai de 1 a 6. Nenhum resultado é 7, então p = [[0]]. É um evento impossível.
+- Todos os [[6]] resultados são menores que 7, então p = 6/6 = 1 (100%). É um evento certo.
+- Resposta: sair 7 tem probabilidade 0, e sair um número menor que 7 tem probabilidade 1. Toda probabilidade fica entre esses dois valores.
 
 Obs.: ____________________
 
