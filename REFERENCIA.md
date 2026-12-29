@@ -296,6 +296,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, app 3.3.13 (`teste`):** símbolos das 15 habilidades de Números redesenhados com sombra, brilho e linha fina, e a Lua do perfil consertada (os dois arcos eram iguais e o desenho sumia), aprovados pelo professor.
 - **29/12, app 3.3.12 e painel 1.22.12 (`teste`):** ícones "opção B" desenhados pelo professor (`icones-ilustrados.js`, `icones-ceu.js`, `stories-icones.js`; contorno dos pequenos 20% mais grosso; prévia em `materiais/pranchas-icones-b/`) e textos das lições antigas b05, b07, b08 e b09 da 9N1.5 (também em `licoes-lote2.json` e `licoes-lote3.json`), aprovados pelo professor. Lições do 1º bimestre todas revisadas. Corrigido: conteúdo novo não chegava ao celular que já tinha conteúdo (versão parada em 2027.0.4); agora vale a marca calculada pelo `publicar-conteudo` (`marca` no índice e em cada bimestre; `marca_conteudo_2027` no banco).
 - **29/12, app 3.3.11 e painel 1.22.11 (`teste`):** textos das lições antigas b01 a b04 da 9N1.5 (também em `licoes-lote1.json` e `licoes-lote2.json`) revisados pelo Claude e aprovados pelo professor.
 - **29/12, app 3.3.10 e painel 1.22.10 (`teste`):** textos das 4 lições da 9N2.3 (`b10` também em `licoes-lote3.json`) e da 9N2.4 revisados pelo Claude e aprovados pelo professor.

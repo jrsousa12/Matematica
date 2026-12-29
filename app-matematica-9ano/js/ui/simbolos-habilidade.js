@@ -3,6 +3,7 @@
 import { esc } from './comum.js';
 import { COR } from './icones-ilustrados.js';
 import { nomeCurto } from './nomes-curtos.js';
+import { SIMBOLOS_NUMEROS } from './simbolos-numeros.js';
 import { afinar } from './traco-fino.js';
 
 const K = COR[''];
@@ -18,22 +19,7 @@ const balao = forma('M12 8h24a4 4 0 0 1 4 4v15a4 4 0 0 1-4 4H23l-7 7v-7h-4a4 4 0
 const lupa = linha('M30.5 29.5L38 37', 5) + bola(22, 20.5, 11.5, 'br', 2.8);
 
 const SIMBOLOS = {
-  // Números
-  '9N1.5': linha('M16 10v10M11 15h10M27 15h10M12.5 26.5l7 7M19.5 26.5l-7 7M27 30h10', 3.2) + ponto(32, 25.2) + ponto(32, 34.8),
-  '9N2.1': forma('M14 14h25l-4 13H17z', 'am') + linha('M8 9h4.5L18 31h17', 2.6) + linha('M23 14l1 13M31 14l-1 13', 1.8) + bola(20, 35.5, 2.6) + bola(32, 35.5, 2.6),
-  '9N1.1': txt(24, 29.5, 'dez', 19),
-  '9N1.2': txt(24, 24, '2,5', 19) + forma('M9 29h9v7H9zM18 29h9v7h-9z') + forma('M33 29h5v7h-5z', 'am'),
-  '9N1.7': bola(24, 22.5, 14, 'br', 2.4) + forma('M24 22.5V8.5a14 14 0 1 1-14 14z', 'am') + linha('M24 22.5v14M24 22.5h14', 2),
-  '9N1.8': forma('M9 10h30v10H9z') + forma('M9 10h15v10H9z', 'am') + forma('M9 26h30v10H9z') + forma('M9 26h15v10H9z', 'am') + linha('M16.5 26v10M31.5 26v10', 2),
-  '9N1.9': txt(16, 21, '½', 19) + txt(32.5, 37, '%', 17) + linha('M27 11c5 0 8 3 8 8M32 16l3 3.5 3-3.5', 2.4, '') + linha('M21 35c-5 0-8-3-8-7M10 30l3-3.5 3 3.5', 2.4),
-  '9N1.4': linha('M8 25h32M12 21l-4 4 4 4M36 21l4 4-4 4M14.5 21.5v7M20 21.5v7M31 21.5v7', 2.6) + forma('M25.5 18.5c-3-4-4-5.5-4-7.5a4 4 0 0 1 8 0c0 2-1 3.5-4 7.5z', 'co', 2.2) + bola(25.5, 25, 3, 'am', 2),
-  '9N2.3': txt(24, 31.5, '%', 26),
-  '9N1.11': linha('M24 14L15 30M24 14l9 16', 2.6) + bola(24, 13.5, 6.5, 'am') + bola(14.5, 30.5, 6.5) + bola(33.5, 30.5, 6.5) + txt(24, 17.6, '6', 12) + txt(14.5, 34.6, '2', 12) + txt(33.5, 34.6, '3', 12),
-  '9N2.4': bola(18, 22.5, 10.5) + bola(30, 22.5, 10.5) + forma('M24 13.9a10.5 10.5 0 0 1 0 17.2a10.5 10.5 0 0 1 0-17.2z', 'am', 2.2),
-  '9N1.3': txt(24, 31.5, 'π', 30),
-  '9N1.10': txt(24, 32.5, '0,3', 22) + linha('M28.5 13h9', 3),
-  '9N1.6': txt(20, 33.5, '2', 27) + txt(33, 20.5, '3', 16),
-  '9N2.2': forma('M13 9l-6 4 2.5 6 3-1.5V29h13V17.5l3 1.5L31 13l-6-4c-2 4-10 4-12 0z', 'am') + forma('M26 21h13l1.5 16h-6L32.5 28l-2 9h-6z', 'co'),
+  ...SIMBOLOS_NUMEROS,
   // Álgebra
   '9A2.2': txt(24, 29, 'x=3', 18),
   '9A1.4': forma('M12 13h24a3 3 0 0 1 0 6.5H12a3 3 0 0 1 0-6.5z', 'am') + forma('M12 25.5h24a3 3 0 0 1 0 6.5H12a3 3 0 0 1 0-6.5z', 'am'),
