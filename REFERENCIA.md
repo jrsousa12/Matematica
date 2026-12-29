@@ -296,6 +296,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, app 3.3.11 e painel 1.22.11 (`teste`):** textos das lições antigas b01 a b04 da 9N1.5 (também em `licoes-lote1.json` e `licoes-lote2.json`) revisados pelo Claude e aprovados pelo professor.
 - **29/12, app 3.3.10 e painel 1.22.10 (`teste`):** textos das 4 lições da 9N2.3 (`b10` também em `licoes-lote3.json`) e da 9N2.4 revisados pelo Claude e aprovados pelo professor.
 - **29/12, app 3.3.9 e painel 1.22.9 (`teste`):** textos das 4 lições da 9N1.11 e da 9N2.1 revisados pelo Claude e aprovados pelo professor.
 - **29/12, app 3.3.8 e painel 1.22.8 (`teste`):** textos das lições b06 (9N1.8, também em `licoes-lote2.json`) e 9N1.9_l01 revisados pelo Claude e aprovados pelo professor.
