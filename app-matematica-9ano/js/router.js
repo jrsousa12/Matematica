@@ -127,7 +127,6 @@ export async function renderizar() {
   const irPara = (caminho) => { if (pronta || execucao === renderizando) navegar(caminho); }; // tela atrasada não puxa o aluno
   document.body.classList.toggle('sem-barra', !rota.barra);
   document.getElementById('titulo-pagina').textContent = rota.titulo;
-  document.getElementById('topo-extra').textContent = '';
   marcarAba(rota.aba);
   mostrarVoltar(nome, params);
   mostrarMoedas((rota.barra && nome !== 'loja') || rota.moedas, execucao);

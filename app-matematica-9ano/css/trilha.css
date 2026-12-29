@@ -17,13 +17,15 @@
 
 /* Números do aluno no topo */
 .trilha-topo { display: grid; gap: var(--esp-2); color: var(--ceu-texto); }
-.trilha-topo__linha { display: flex; flex-wrap: wrap; gap: var(--esp-2); align-items: center; }
+.trilha-topo__linha { display: flex; flex-wrap: wrap; gap: var(--esp-1) var(--esp-3); align-items: center; justify-content: space-between; }
 .pilula { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: var(--texto-sm); }
 .pilula b { font-size: var(--texto-md); }
-.pilula--nivel { margin-left: auto; color: var(--ceu-destaque); }
+.pilula--nivel { color: var(--ceu-destaque); }
 .trilha-topo .barra-progresso { height: 8px; }
-.trilha-topo__nota { font-size: var(--texto-xs); color: var(--ceu-texto-suave); }
+.trilha-topo__nota { font-size: var(--texto-xs); line-height: 1.6; color: var(--ceu-texto-suave); }
+.trilha-topo__nota .pilula { margin-right: var(--esp-2); vertical-align: middle; color: var(--ceu-texto); }
 .trilha-momento h2 { font-size: var(--texto-md); }
+.trilha-momento .botao { margin-top: var(--esp-3); }
 
 /* Bimestre: faixa verde e a trilha */
 .trilha-s { display: grid; gap: var(--esp-3); }

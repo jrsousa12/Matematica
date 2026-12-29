@@ -36,7 +36,7 @@
 .nivel-perfil__palco { display: grid; justify-items: center; gap: var(--esp-1); }
 .nivel-perfil__brasao { padding: 0; border: 0; background: none; border-radius: var(--raio); cursor: pointer; }
 .nivel-perfil__brasao:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
-.nivel-perfil--monta .nivel-perfil__palco { position: sticky; top: calc(60px + env(safe-area-inset-top)); z-index: 2; padding: var(--esp-2);
+.nivel-perfil--monta .nivel-perfil__palco { position: sticky; top: calc(var(--alto-faixa, 0px) + 60px + env(safe-area-inset-top)); z-index: 2; padding: var(--esp-2);
   border-radius: var(--raio); background: linear-gradient(var(--bau-ceu-1), var(--bau-ceu-2)); }
 .nivel-perfil--monta .brasao { width: 150px; height: 150px; }
 .nivel-perfil--menor.nivel-perfil--monta .nivel-perfil__palco { grid-template-columns: auto auto; justify-content: space-between; align-items: center; }

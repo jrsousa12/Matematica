@@ -46,7 +46,7 @@ export function marcarAmbiente(doc = document) {
   const faixa = doc.createElement('div');
   faixa.className = 'faixa-teste';
   faixa.setAttribute('role', 'note');
-  faixa.textContent = MODO_COMUM ? 'TESTE · Aluno começando' : 'Versão de TESTE: os dados daqui não são os do app principal.';
+  faixa.textContent = MODO_COMUM ? 'TESTE · Aluno começando' : 'TESTE: dados separados do app principal';
   if (MODO_COMUM) { // o botão de volta aparece em todas as telas, até no cadastro
     const voltar = doc.createElement('button');
     voltar.type = 'button';
@@ -55,4 +55,6 @@ export function marcarAmbiente(doc = document) {
     faixa.append(voltar);
   }
   doc.body.prepend(faixa);
+  // A barra de cima (e o brasão preso na montagem) para logo abaixo da faixa, com qualquer altura e tamanho de letra.
+  new ResizeObserver(() => doc.documentElement.style.setProperty('--alto-faixa', `${faixa.offsetHeight}px`)).observe(faixa);
 }

@@ -1,6 +1,6 @@
 /* Stories da Início (P3g): fileira de bolinhas e o visor de tela cheia. Só var(); fundos nos tokens (--story-*). */
 
-.stories { display: flex; gap: var(--esp-3); overflow-x: auto; padding: var(--esp-2) 2px; scrollbar-width: none; scroll-snap-type: x proximity; }
+.stories { display: flex; justify-content: safe center; gap: var(--esp-3); overflow-x: auto; padding: var(--esp-2) 2px; scrollbar-width: none; scroll-snap-type: x proximity; }
 .stories::-webkit-scrollbar { display: none; }
 .stories:empty { display: none; }
 .story {

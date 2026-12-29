@@ -23,7 +23,7 @@ const rota = (h) => page.evaluate((x) => { location.hash = `#/${x}`; }, h);
 const soltar = async () => { await page.evaluate(() => window.soltar()); await page.waitForTimeout(800); }; // tempo de a tela velha terminar
 const naSobre = async () => (await page.locator('#titulo-pagina').innerText()) === 'Sobre o app'
   && page.url().endsWith('#/sobre') && (await page.locator('#conteudo .inicio-trilha, #conteudo #cartao-alunos').count()) === 0
-  && (await page.locator('#conteudo').innerText()).length > 40 && (await page.locator('#topo-extra').innerText()) === '';
+  && (await page.locator('#conteudo').innerText()).length > 40;
 
 await P.abrir(); await P.cadastrar('Lys Teste');
 
@@ -41,7 +41,7 @@ for (const origem of ['perfil', 'home', 'pratica/missao']) {
 // Sem pressa, tudo continua como antes.
 await rota('perfil'); await page.waitForSelector('#cartao-alunos');
 await rota('home'); await page.waitForSelector('.trilha-topo');
-ok((await page.locator('#topo-extra').innerText()).startsWith('Nível') && (await page.locator('main#conteudo').count()) === 1,
+ok((await page.locator('.pilula--nivel').innerText()).startsWith('Nível') && (await page.locator('main#conteudo').count()) === 1,
   'a Início volta normal, com uma só área de conteúdo');
 
 ok(P.erros.length === 0, 'sem erros no console: ' + P.erros.join(' | '));
