@@ -1,0 +1,226 @@
+[
+  {
+    "id": "9N2.4_l01",
+    "habilidade": "9N2.4",
+    "titulo": "Problemas com o MMC",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Alguns fatos se repetem de tempos em tempos, como a saída de um ônibus. Quando a pergunta é daqui a quanto tempo dois deles vão coincidir de novo, procure o MMC: o menor múltiplo comum."
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1: dois ônibus",
+        "enunciado": "Um ônibus sai a cada 6 minutos e outro a cada 8. Saíram juntos. Depois de quanto tempo sairão juntos de novo?",
+        "passos": [
+          "Liste os horários do primeiro ônibus, que são os múltiplos de 6: 6, 12, 18, [[24]].",
+          "Agora os do segundo, que são os múltiplos de 8: 8, 16, [[24]].",
+          "O primeiro número que aparece nas duas listas é o MMC. Resposta: depois de 24 minutos."
+        ]
+      },
+      {
+        "tipo": "ideia",
+        "texto": "Com números maiores, é mais rápido decompor os dois ao mesmo tempo. Divida por números primos, um de cada vez, até os dois chegarem ao 1. O MMC é o produto dos primos usados.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "titulo": "MMC de 12 e 18",
+            "cabecalho": [
+              "Números",
+              "Primo"
+            ],
+            "linhas": [
+              [
+                "12, 18",
+                "2"
+              ],
+              [
+                "6, 9",
+                "2"
+              ],
+              [
+                "3, 9",
+                "3"
+              ],
+              [
+                "1, 3",
+                "3"
+              ],
+              [
+                "1, 1",
+                "MMC = 36"
+              ]
+            ]
+          },
+          "descricao": "Divisões sucessivas de 12 e 18 por primos, chegando a MMC igual a 36."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2: que horas? (SAEB)",
+        "enunciado": "Dois remédios foram tomados às 8 h. Um é a cada 4 horas e o outro a cada 6. A que horas serão tomados juntos de novo?",
+        "passos": [
+          "Os remédios coincidem nos múltiplos comuns de 4 e 6. O menor deles, o MMC, é [[12]]: são 12 horas de espera.",
+          "Agora some essa espera ao horário inicial, 8 h: 8 + 12 = [[20]].",
+          "Resposta: às 20 h."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que o MMC é sempre o produto dos dois números: 6 × 8 = 48.",
+        "certo": "O produto é um múltiplo comum, mas nem sempre é o menor. O 24 também é múltiplo de 6 e de 8, e é menor que 48. O MMC é 24."
+      },
+      {
+        "tipo": "guiado",
+        "dica": "Pense comigo: liste os múltiplos de 15. Qual é o primeiro que também é múltiplo de 10?",
+        "questao": {
+          "tipo": "numerica",
+          "enunciado": "Uma luz pisca a cada 10 segundos e outra a cada 15. Elas piscaram juntas agora. Depois de quantos segundos piscarão juntas de novo?",
+          "resposta": "30",
+          "explicacao_acerto": "Isso mesmo! O 30 é o menor número, diferente de zero, que é múltiplo de 10 e de 15.",
+          "explicacao_erro": "Liste os múltiplos de cada um: 10, 20, 30... e 15, 30... O primeiro que aparece nas duas listas é o 30.",
+          "erros_previstos": [
+            {
+              "resposta": "150",
+              "motivo": "O 150 é um múltiplo comum, mas não é o menor: as luzes já piscam juntas antes disso."
+            },
+            {
+              "resposta": "5",
+              "motivo": "O 5 é o maior divisor comum (MDC). Aqui o tempo precisa ser múltiplo de 10 e de 15."
+            }
+          ]
+        }
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Repetições que voltam a coincidir pedem o MMC.",
+        "MMC é o menor múltiplo comum diferente de zero.",
+        "Com números maiores, divida os dois por primos até chegarem ao 1 e multiplique os primos usados.",
+        "Se o problema pedir a hora, some o MMC ao horário inicial."
+      ],
+      "exemplo": {
+        "enunciado": "MMC de 6 e 10",
+        "resposta": "30"
+      },
+      "cuidado": "Se a pergunta é “a que horas”, o MMC ainda não é a resposta: ele diz só quanto tempo falta."
+    },
+    "leia_mais": [
+      "O MMC também ajuda a somar frações com denominadores diferentes. Para somar um quarto e um sexto, use o MMC de 4 e 6, que é 12: três doze avos mais dois doze avos são cinco doze avos.",
+      "Quando um número é múltiplo do outro, o MMC é o maior deles. Por exemplo, 20 é múltiplo de 5, então o MMC de 5 e 20 é 20."
+    ]
+  },
+  {
+    "id": "9N2.4_l02",
+    "habilidade": "9N2.4",
+    "titulo": "Problemas com o MDC",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Quando o problema pede para dividir em partes iguais, do maior tamanho possível e sem sobra, procure o MDC: o máximo divisor comum. Na tabela, o maior divisor comum de 8 e 12 é o 4.",
+        "figura": {
+          "molde": "tabela",
+          "dados": {
+            "cabecalho": [
+              "Número",
+              "Divisores"
+            ],
+            "linhas": [
+              [
+                "8",
+                "1, 2, 4, 8"
+              ],
+              [
+                "12",
+                "1, 2, 3, 4, 6, 12"
+              ],
+              [
+                "Comuns",
+                "1, 2, 4"
+              ]
+            ],
+            "destacarLinha": 3
+          },
+          "descricao": "Divisores de 8: 1, 2, 4 e 8. Divisores de 12: 1, 2, 3, 4, 6 e 12. Os comuns são 1, 2 e 4; o maior é 4."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1: montar kits",
+        "enunciado": "Há 24 lápis e 36 canetas. Qual é o maior número de kits iguais, sem sobrar nada?",
+        "passos": [
+          "O número de kits precisa dividir os lápis sem sobra. Divisores de 24: 1, 2, 3, 4, 6, 8, [[12]], 24.",
+          "Precisa dividir também as canetas. Divisores de 36: 1, 2, 3, 4, 6, 9, [[12]], 18, 36.",
+          "O maior número que aparece nas duas listas é o 12. Resposta: 12 kits."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2: o que vai em cada kit",
+        "enunciado": "Nos 12 kits, quantos lápis e quantas canetas vão em cada um?",
+        "passos": [
+          "Reparta os lápis entre os kits: 24 ÷ 12 = [[2]].",
+          "Agora reparta as canetas: 36 ÷ 12 = [[3]].",
+          "Resposta: 2 lápis e 3 canetas."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 3: piso quadrado (SAEB)",
+        "enunciado": "Um chão de 300 cm por 420 cm será coberto com pisos quadrados iguais, os maiores possíveis, sem cortar. Qual é o lado?",
+        "passos": [
+          "O lado do piso precisa caber um número inteiro de vezes em 300 e em 420. Como queremos o maior, procure o MDC.",
+          "Os dois números são divisíveis por 10. Dividindo, ficam 30 e 42, que têm MDC [[6]].",
+          "Agora junte os fatores: 10 × 6 = [[60]]. Resposta: lado de 60 cm."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Usar o MMC quando o problema pede para repartir em partes iguais.",
+        "certo": "Para repartir sem sobra, usamos divisores, então é o MDC. O MMC serve para descobrir quando repetições voltam a coincidir."
+      },
+      {
+        "tipo": "guiado",
+        "dica": "Pense comigo: qual é o maior tamanho que cabe um número inteiro de vezes nas duas fitas?",
+        "questao": {
+          "tipo": "numerica",
+          "enunciado": "Duas fitas, de 40 cm e 56 cm, serão cortadas em pedaços iguais, os maiores possíveis, sem sobra. Quantos cm terá cada pedaço?",
+          "resposta": "8",
+          "explicacao_acerto": "Isso mesmo! O 8 é o maior número que divide 40 e 56 sem deixar resto.",
+          "explicacao_erro": "Procure os divisores comuns de 40 e 56: 1, 2, 4 e 8. O maior deles é o 8, então cada pedaço terá 8 cm.",
+          "erros_previstos": [
+            {
+              "resposta": "4",
+              "motivo": "O 4 divide os dois números, mas existe um divisor comum maior."
+            },
+            {
+              "resposta": "280",
+              "motivo": "O 280 é o MMC de 40 e 56. O pedaço não pode ser maior que a própria fita."
+            },
+            {
+              "resposta": "12",
+              "motivo": "O 12 é o total de pedaços (5 de uma fita e 7 da outra), e não o tamanho de cada um."
+            }
+          ]
+        }
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Partes iguais, as maiores possíveis e sem sobra pedem o MDC.",
+        "MDC é o maior divisor comum de dois ou mais números.",
+        "Se o MDC é o número de grupos, divida cada total por ele para saber o que vai em cada grupo.",
+        "MMC: repetições que coincidem. MDC: repartir em partes iguais."
+      ],
+      "exemplo": {
+        "enunciado": "MDC de 18 e 30",
+        "resposta": "6"
+      },
+      "cuidado": "Leia bem o que o problema pede: o número de grupos ou a quantidade que vai em cada um."
+    },
+    "leia_mais": [
+      "Quando o MDC de dois números é 1, eles são chamados de primos entre si. É o caso de 8 e 15: nenhum dos dois é primo, mas o único divisor comum deles é o 1.",
+      "O MDC também serve para simplificar uma fração de uma vez só. Em 24 sobre 36, o MDC é 12. Dividindo o numerador e o denominador por 12, chegamos a 2 sobre 3."
+    ]
+  }
+]

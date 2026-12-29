@@ -1212,27 +1212,27 @@ Obs.: ____________________
 
 Lia tinha R$ 50 e comprou 3 cadernos de R$ 12. Quanto sobrou?
 
-- Primeiro o gasto: 3 × 12 = [[36]].
-- Depois o troco: 50 − 36 = [[14]].
+- Primeiro descubra quanto Lia gastou: 3 × 12 = [[36]].
+- Agora tire o gasto do que ela tinha: 50 − 36 = [[14]].
 - Resposta: sobraram R$ 14.
 
 **Exemplo 2: saldo negativo (SAEB)**
 
 De manhã fazia −6 °C e à tarde, 9 °C. Quanto a temperatura subiu?
 
-- Subtraia a menor da maior: 9 − (−6).
-- Tirar um negativo é somar: 9 + 6 = [[15]].
+- Para saber quanto subiu, faça a temperatura final menos a inicial: 9 − (−6).
+- Subtrair um número negativo é somar o seu oposto: 9 + 6 = [[15]].
 - Resposta: subiu 15 °C.
 
 **Exemplo 3: fração de uma quantidade**
 
 Um livro tem 180 páginas. Rafael leu (5/6) dele. Quantas faltam?
 
-- (1/6) de 180 é 180 ÷ 6 = [[30]].
-- Se leu (5/6), falta (1/6).
+- Comece por uma parte: (1/6) de 180 é 180 ÷ 6 = [[30]].
+- O livro inteiro são (6/6). Se Rafael leu (5/6), falta (1/6).
 - Resposta: faltam 30 páginas.
 
-**Exercício guiado:** Um motorista pôs 20 litros de gasolina a R$ 5,50 o litro e pagou com R$ 150,00. Qual é o troco, em reais? (dica: Primeiro descubra quanto custaram os 20 litros.)
+**Exercício guiado:** Um motorista pôs 20 litros de gasolina a R$ 5,50 o litro e pagou com R$ 150,00. Qual é o troco, em reais? (dica: Pense comigo: antes do troco, quanto custaram os 20 litros?)
 
 Obs.: ____________________
 
@@ -1244,19 +1244,19 @@ Obs.: ____________________
 
 Um terreno quadrado tem 144 m^2. Quanto mede o contorno?
 
-- O lado é √144 = [[12]] m.
-- O contorno tem 4 lados: 4 × 12 = [[48]].
+- Comece pelo lado. A área do quadrado é lado × lado, então o lado é √144 = [[12]] m.
+- O contorno é a soma dos 4 lados iguais: 4 × 12 = [[48]].
 - Resposta: 48 m.
 
 **Exemplo 2: multiplicar em notação científica (SAEB)**
 
 Calcule (3 × 10^4) × (4 × 10^2).
 
-- Multiplique os números: 3 × 4 = [[12]].
-- Some os expoentes: 4 + 2 = [[6]].
-- 12 × 10^6 ainda passa de 10. Resposta: [[1,2 × 10^7]].
+- Multiplique primeiro os números que vêm antes das potências: 3 × 4 = [[12]].
+- Agora multiplique as potências de 10. Como a base é a mesma, some os expoentes: 4 + 2 = [[6]].
+- O resultado é 12 × 10^6, mas 12 não é menor que 10. Como 12 = 1,2 × 10, o expoente aumenta 1. Resposta: [[1,2 × 10^7]].
 
-**Exercício guiado:** Uma caixa em forma de cubo tem arestas de 5 cm. Qual é o volume, em cm^3? (dica: O cubo tem comprimento, largura e altura iguais.)
+**Exercício guiado:** Uma caixa em forma de cubo tem arestas de 5 cm. Qual é o volume, em cm^3? (dica: Pense comigo: no cubo, comprimento, largura e altura são iguais. Que multiplicação dá o volume?)
 
 Obs.: ____________________
 
@@ -6277,28 +6277,28 @@ Obs.: ____________________
 
 Quais são os divisores de 18?
 
-- Procure os pares de números que, multiplicados, dão 18.
-- 1 × 18, 2 × [[9]] e 3 × [[6]].
+- Procure os pares de números naturais que, multiplicados, dão 18.
+- Teste em ordem, para não esquecer nenhum: 1 × 18, 2 × [[9]] e 3 × [[6]]. O 4 e o 5 não dividem 18, e o 6 já apareceu.
 - Resposta: 1, 2, 3, 6, 9 e 18.
 
 **Exemplo 2: testar se é primo**
 
 O número 29 é primo ou composto?
 
-- Não é par, então não divide por 2.
-- A soma 2 + 9 = [[11]] não é múltipla de 3. E não termina em 0 nem em 5.
-- Não precisa testar mais, pois 7 × 7 = [[49]] já passa de 29.
+- Comece pelo 2: o 29 não é par, então não é divisível por 2.
+- Agora teste o 3 e o 5: a soma 2 + 9 = [[11]] não é múltipla de 3, e o 29 não termina em 0 nem em 5.
+- O próximo primo é o 7, mas já podemos parar, porque 7 × 7 = [[49]] passa de 29.
 - Resposta: 29 é primo.
 
-**Exercício guiado:** Qual destes números é primo? (dica: Some os algarismos de cada número e veja quais dividem por 3.)
+**Exercício guiado:** Qual destes números é primo? (dica: Pense comigo: some os algarismos de cada número. Quais deles são divisíveis por 3?)
 
 **Exemplo 3: problema (SAEB)**
 
 Uma professora quer organizar 24 alunos em filas iguais, com mais de 1 fila e mais de 1 aluno por fila. Quantas opções de número de filas existem?
 
-- O número de filas precisa ser divisor de 24.
-- Divisores de 24: 1, 2, 3, 4, 6, 8, 12 e 24.
-- Tire o 1 (uma fila só) e o 24 (um aluno por fila).
+- Para as filas ficarem iguais, sem sobrar aluno, o número de filas precisa ser divisor de 24.
+- Agora liste os divisores de 24: 1, 2, 3, 4, 6, 8, 12 e 24.
+- Tire o 1, que daria uma fila só, e o 24, que daria um aluno por fila.
 - Resposta: [[6]] opções (2, 3, 4, 6, 8 e 12).
 
 Obs.: ____________________
@@ -6311,26 +6311,27 @@ Obs.: ____________________
 
 Escreva 60 em fatores primos.
 
-- 60 ÷ 2 = [[30]] e 30 ÷ 2 = [[15]].
-- 15 ÷ 3 = [[5]] e 5 ÷ 5 = [[1]].
+- Comece pelo menor primo, o 2, e divida enquanto der: 60 ÷ 2 = [[30]] e 30 ÷ 2 = [[15]].
+- O 15 não é divisível por 2, então passe para os próximos primos: 15 ÷ 3 = [[5]] e 5 ÷ 5 = [[1]].
 - Resposta: 60 = 2² × 3 × 5.
 
 **Exemplo 2: decompor o 72**
 
 Escreva 72 em fatores primos.
 
-- 72 ÷ 2 = 36, 36 ÷ 2 = 18 e 18 ÷ 2 = [[9]].
-- 9 ÷ 3 = 3 e 3 ÷ 3 = [[1]].
+- Comece pelo 2 e divida enquanto der: 72 ÷ 2 = 36, 36 ÷ 2 = 18 e 18 ÷ 2 = [[9]].
+- Agora passe para o 3: 9 ÷ 3 = 3 e 3 ÷ 3 = [[1]].
+- Por fim, conte os fatores: o 2 aparece três vezes e o 3, duas vezes.
 - Resposta: 72 = 2³ × 3².
 
-**Exercício guiado:** Qual número é igual a 2² × 3 × 7? (dica: Comece calculando o 2².)
+**Exercício guiado:** Qual número é igual a 2² × 3 × 7? (dica: Pense comigo: resolva a potência primeiro. Quanto dá 2²?)
 
 **Exemplo 3: problema (SAEB)**
 
 Há 90 alunos, e 90 = 2 × 3² × 5. Dá para formar grupos de 6? E grupos de 4, sem sobrar ninguém?
 
-- 6 = 2 × 3. O 90 tem um 2 e um 3, então dá: 90 ÷ 6 = [[15]] grupos.
-- 4 = 2 × 2. O 90 tem só [[um]] fator 2.
+- Comece decompondo o 6: 6 = 2 × 3. O 90 tem um 2 e um 3 entre os fatores, então dá: 90 ÷ 6 = [[15]] grupos.
+- Agora decomponha o 4: 4 = 2 × 2. São dois fatores 2, mas o 90 tem só [[um]], então não dá.
 - Resposta: grupos de 6, sim; grupos de 4, não.
 
 Obs.: ____________________
