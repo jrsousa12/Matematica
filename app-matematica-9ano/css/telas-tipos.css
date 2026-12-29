@@ -100,4 +100,5 @@
   [role="tab"] { font-size: 0.875rem; padding-inline: 4px; }
 }
 
-.topo-moedas { min-height: 44px; }
+/* Moedas com 44 px para o dedo, sem aumentar a barra de cima (a montagem do brasão conta com a altura dela) */
+.topo-moedas { min-height: 44px; margin-block: -4px; }
