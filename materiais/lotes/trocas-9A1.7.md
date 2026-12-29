@@ -187,3 +187,7 @@ Figura nova (`tabela`, arquivo `trocas-9A1.7/9A1.7_q079.svg`): **Para organizar*
 | 2ª raiz | ? | ? |
 
 Gabarito (não muda): resposta 20
+
+
+---
+**Aprovado em 2026-12-29:** 15 questões trocaram de figura.

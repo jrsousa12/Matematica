@@ -26513,7 +26513,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.8_q058** (múltipla escolha, fácil, fonte: ia) Qual das tabelas representa uma função afim (crescimento constante)?
-    - Figura: tabela
+    - Figura: tabela (Tabela para preencher: para cada lista de valores de y (0, 1, 8; 0, 1, 4; 1, 2, 4; 1, 3, 5), quanto y aumenta de x = 0 a 1 e de x = 1 a 2.)
     - A) x: 0, 1, 2 → y: 0, 1, 8 (por que está errada: Diferenças 1 e 7 (cúbica).)
     - B) x: 0, 1, 2 → y: 0, 1, 4 (por que está errada: Diferenças 1 e 3 (quadrática).)
     - C) x: 0, 1, 2 → y: 1, 2, 4 (por que está errada: Dobra a cada passo (exponencial).)
@@ -27928,7 +27928,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q051** (múltipla escolha, fácil, fonte: ia) Quais são as raízes reais de x² − 25 = 0?
-    - Figura: reta_numerica
+    - Figura: raizes (Quadrado de área 25 e lado x.)
     - A) −5 e 5  **(correta)**
     - B) 0 e 5 (por que está errada: 0² − 25 = −25 ≠ 0.)
     - C) apenas 5 (por que está errada: (−5)² = 25 também é solução.)
@@ -27946,7 +27946,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q053** (múltipla escolha, fácil, fonte: ia) Quais são as raízes de x² − 5x = 0?
-    - Figura: reta_numerica
+    - Figura: tabela (Tabela dos termos: x² é x vezes x; 5x é 5 vezes x.)
     - A) −5 e 0 (por que está errada: −5 colocado em x² − 5x dá 25 + 25 = 50 ≠ 0.)
     - B) 0 e 5  **(correta)**
     - C) −5 e 5 (por que está errada: Fatorando, sai x(x − 5) = 0.)
@@ -27963,7 +27963,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q055** (múltipla escolha, fácil, fonte: ia) Se o discriminante Δ é maior que zero (Δ > 0), quantas raízes reais distintas a equação tem?
-    - Figura: tabela
+    - Figura: tabela (Tabela com as fórmulas: delta é b² menos 4ac; x é menos b, mais ou menos a raiz de delta, dividido por 2a.)
     - A) Nenhuma (por que está errada: Isso ocorre quando Δ < 0.)
     - B) 1 (por que está errada: Isso ocorre quando Δ = 0.)
     - C) 2  **(correta)**
@@ -27980,7 +27980,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q057** (múltipla escolha, fácil, fonte: ia) As raízes de (x − 2)(x − 7) = 0 são:
-    - Figura: reta_numerica
+    - Figura: tabela (Tabela para preencher: o valor de x que zera cada fator, x − 2 e x − 7.)
     - A) −2 e −7 (por que está errada: Os sinais se invertem ao igualar cada parêntese a zero.)
     - B) −2 e 7 (por que está errada: x − 2 = 0 dá x = 2.)
     - C) 2 e −7 (por que está errada: x − 7 = 0 dá x = 7.)
@@ -27998,7 +27998,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q059** (múltipla escolha, fácil, fonte: ia) Qual é a solução da equação 2x² = 18?
-    - Figura: tabela
+    - Figura: balanca (Balança em equilíbrio: dois pesos x² de um lado e 18 do outro.)
     - A) −3 e 3  **(correta)**
     - B) −9 e 9 (por que está errada: Esqueceu de tirar a raiz quadrada de 9.)
     - C) apenas 3 (por que está errada: Faltou a raiz negativa −3.)
@@ -28033,7 +28033,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q063** (múltipla escolha, fácil, fonte: ia) As raízes de x² − 100 = 0 são:
-    - Figura: reta_numerica
+    - Figura: raizes (Quadrado de área 100 e lado x.)
     - A) 0 e 10 (por que está errada: 0 não é raiz.)
     - B) −50 e 50 (por que está errada: Dividiu por 2 em vez de tirar a raiz.)
     - C) −10 e 10  **(correta)**
@@ -28060,7 +28060,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q066** (múltipla escolha, média, fonte: ia) Resolvendo x² − 5x + 6 = 0, qual é o conjunto solução?
-    - Figura: plano_cartesiano
+    - Figura: tabela (Tabela para preencher: a soma das raízes é −b ÷ a e o produto é c ÷ a.)
     - A) {2, 3}  **(correta)**
     - B) {−2, −3} (por que está errada: Soma seria −5, mas é +5.)
     - C) {1, 6} (por que está errada: Soma seria 7, não 5.)
@@ -28070,7 +28070,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q067** (numérica, média, fonte: ia) Qual é a maior raiz de x² − 3x − 10 = 0?
-    - Figura: reta_numerica
+    - Figura: tabela (Tabela dos coeficientes: a = 1, b = −3, c = −10; Δ para calcular.)
     - Resposta: **5**
     - Erro previsto -2: −2 é a menor raiz.
     - Erro previsto 2: Verifique os sinais: (x − 5)(x + 2) = 0.
@@ -28098,7 +28098,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q070** (múltipla escolha, média, fonte: ia) As raízes de 2x² − 6x = 0 são:
-    - Figura: reta_numerica
+    - Figura: tabela (Tabela dos termos: 2x² é 2 vezes x vezes x; 6x é 2 vezes 3 vezes x.)
     - A) −3 e 3 (por que está errada: 2·(−3)² − 6·(−3) = 36 ≠ 0.)
     - B) 0 e 6 (por que está errada: 6 ÷ 2 = 3.)
     - C) 0 e 3  **(correta)**
@@ -28108,7 +28108,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q071** (numérica, média, fonte: ia) Qual é a menor raiz de x² + 2x − 8 = 0?
-    - Figura: reta_numerica
+    - Figura: tabela (Tabela dos coeficientes: a = 1, b = 2, c = −8; Δ para calcular.)
     - Resposta: **-4**
     - Erro previsto 2: 2 é a maior raiz; confira a operação pedida no enunciado.
     - Erro previsto 4: Verifique os sinais: (x + 4)(x − 2) = 0.
@@ -28135,7 +28135,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q074** (múltipla escolha, média, fonte: ia) A solução de 3x² − 12 = 0 é:
-    - Figura: tabela
+    - Figura: tabela (Tabela dos coeficientes: a = 3, b = 0, c = −12.)
     - A) −2 e 2  **(correta)**
     - B) −4 e 4 (por que está errada: Faltou tirar a raiz quadrada de 4.)
     - C) 0 e 4 (por que está errada: 3·0² − 12 = −12 ≠ 0.)
@@ -28154,7 +28154,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q076** (múltipla escolha, difícil, fonte: ia) As raízes de 2x² − 5x + 2 = 0 são:
-    - Figura: plano_cartesiano
+    - Figura: tabela (Tabela dos coeficientes: a = 2, b = −5, c = 2; Δ e 2a para calcular.)
     - A) 1 e 2 (por que está errada: 2·1² − 5·1 + 2 = −1 ≠ 0.)
     - B) 0,5 e 2  **(correta)**
     - C) −0,5 e 2 (por que está errada: Produto das raízes deve ser +1.)
@@ -28164,7 +28164,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q077** (numérica, difícil, fonte: ia) Se as raízes de x² + bx + c = 0 são −3 e 5, qual é o valor de b + c?
-    - Figura: tabela
+    - Figura: tabela (Tabela para preencher: raízes −3 e 5; faltam a soma e o produto.)
     - Resposta: **-17**
     - Erro previsto -13: Verifique o sinal de b: b = −(soma) = −2.
     - Erro previsto 17: Sinais trocados; confira a operação pedida no enunciado.
@@ -28173,7 +28173,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q078** (múltipla escolha, difícil, fonte: ia) Qual é a solução de (x − 1)² = 16?
-    - Figura: reta_numerica
+    - Figura: raizes (Quadrado de área 16 e lado x − 1.)
     - A) −4 e 4 (por que está errada: Esqueceu de somar 1 após tirar a raiz.)
     - B) 3 e 5 (por que está errada: 1 − 4 = −3, não +3.)
     - C) −3 e 5  **(correta)**
@@ -28183,7 +28183,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.7_q079** (numérica, difícil, fonte: ia) Qual é a soma dos quadrados das raízes de x² − 6x + 8 = 0?
-    - Figura: plano_cartesiano
+    - Figura: tabela (Tabela para preencher: o valor de cada raiz e o quadrado dele.)
     - Resposta: **20**
     - Erro previsto 36: 36 é (x₁ + x₂)², não x₁² + x₂².
     - Acerto: Excelente! As raízes são 2 e 4; 2² + 4² = 4 + 16 = 20.
@@ -28467,7 +28467,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) O dobro do quadrado de um número positivo é 50. Qual é esse número?
-    - Figura: tabela
+    - Figura: balanca (Balança em equilíbrio: dois pesos x² de um lado e 50 do outro.)
     - A) 4 (por que está errada: 2·4² = 32.)
     - B) 5  **(correta)**
     - C) 10 (por que está errada: 2·10² = 200.)
@@ -28500,7 +28500,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q059** (numérica, fácil, contextualizada, fonte: ia) O produto de dois números naturais consecutivos é 20. Qual é o menor deles?
-    - Figura: tabela
+    - Figura: retangulo (Retângulo de lados n e n + 1; o desenho não está em escala.)
     - Resposta: **4**
     - Erro previsto 5: 5 é o maior dos dois números.
     - Acerto: Correto! 4 × 5 = 20; o menor é 4.
@@ -28548,7 +28548,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) O triplo do quadrado de um número positivo é 27. Qual é o número?
-    - Figura: tabela
+    - Figura: balanca (Balança em equilíbrio: três pesos x² de um lado e 27 do outro.)
     - A) 6 (por que está errada: 3·6² = 108.)
     - B) 3  **(correta)**
     - C) 9 (por que está errada: 9 é x², falta tirar a raiz.)
@@ -28575,7 +28575,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q068** (numérica, fácil, fonte: ia) Quantas unidades mede o lado de um quadrado cuja área é 225 cm²?
-    - Figura: reta_numerica
+    - Figura: raizes (Quadrado de área 225 cm² e lado desconhecido.)
     - Resposta: **15**
     - Erro previsto 25: 25² = 625; confira a operação pedida no enunciado.
     - Acerto: Muito bem! √225 = 15 cm.
@@ -28636,7 +28636,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q075** (múltipla escolha, média, contextualizada, fonte: ia) A soma dos quadrados de dois números naturais consecutivos é 25. Quais são esses números?
-    - Figura: tabela
+    - Figura: tabela (Tabela dos quadrados: 1, 4, 9, 16 e 25, dos números de 1 a 5.)
     - A) 2 e 3 (por que está errada: 4 + 9 = 13.)
     - B) 4 e 5 (por que está errada: 16 + 25 = 41.)
     - C) 3 e 4  **(correta)**
@@ -28654,7 +28654,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q077** (múltipla escolha, média, contextualizada, fonte: ia) Um polígono tem n(n − 3)/2 = 5 diagonais. Quantos lados ele tem?
-    - Figura: poligono
+    - Figura: tabela (Tabela: com 3 lados, 0 diagonais; falta o número de lados do polígono com 5 diagonais.)
     - A) 4 (por que está errada: Quadrilátero tem 2 diagonais.)
     - B) 7 (por que está errada: Heptágono tem 14 diagonais.)
     - C) 6 (por que está errada: Hexágono tem 9 diagonais.)
@@ -28664,7 +28664,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q078** (numérica, média, contextualizada, fonte: ia) A idade de Ana ao quadrado menos o quíntuplo dela é igual a 14. Quantos anos Ana tem?
-    - Figura: reta_numerica
+    - Figura: tabela (Tabela para preencher: a idade é x; faltam a idade ao quadrado e o quíntuplo; a diferença é 14.)
     - Resposta: **7**
     - Erro previsto 2: 2² − 5·2 = −6 ≠ 14.
     - Acerto: Isso! x² − 5x − 14 = 0 → x = 7 anos.
@@ -28699,7 +28699,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) Um polígono convexo tem 20 diagonais. Quantos lados ele possui?
-    - Figura: poligono
+    - Figura: tabela (Tabela: 4 lados, 2 diagonais; 6 lados, 9 diagonais; falta o número de lados com 20 diagonais.)
     - A) 7 (por que está errada: Heptágono tem 14.)
     - B) 8  **(correta)**
     - C) 9 (por que está errada: Eneágono tem 27.)
@@ -28929,7 +28929,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Um marceneiro tem três ripas de madeira e quer montar uma moldura triangular sem cortá-las. Qual trio de medidas permite fechar o triângulo?
-    - Figura: triangulo
+    - Figura: tabela (Tabela para preencher: a soma das duas menores ripas de cada trio.)
     - A) 3, 4 e 5  **(correta)**
     - B) 1, 2 e 5 (por que está errada: 1 + 2 = 3 < 5.)
     - C) 2, 2 e 5 (por que está errada: 2 + 2 = 4 < 5.)
@@ -28976,7 +28976,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q057** (múltipla escolha, fácil, fonte: ia) Qual trio NÃO forma um triângulo?
-    - Figura: tabela
+    - Figura: tabela (Tabela para preencher: o maior lado de cada trio e a soma dos outros dois.)
     - A) 5, 5 e 5 (por que está errada: 5 + 5 > 5.)
     - B) 6, 8 e 10 (por que está errada: 6 + 8 > 10.)
     - C) 2, 4 e 7  **(correta)**
@@ -29000,7 +29000,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q060** (múltipla escolha, fácil, fonte: ia) O conjunto 7, 7 e 10 forma um triângulo?
-    - Figura: triangulo
+    - Figura: malha_quadriculada (Três ripas em escala na malha: 10, 7 e 7 quadradinhos.)
     - A) Sim, retângulo (por que está errada: 49 + 49 ≠ 100.)
     - B) Sim, equilátero (por que está errada: 10 ≠ 7.)
     - C) Não forma (por que está errada: 7 + 7 = 14 > 10.)
@@ -29016,7 +29016,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q062** (numérica, fácil, fonte: ia) Se um triângulo tem lados 2, 5 e x, qual é o maior valor inteiro possível para x?
-    - Figura: reta_numerica
+    - Figura: triangulo (Triângulo de lados 2, 5 e x. O desenho não está em escala.)
     - Resposta: **6**
     - Erro previsto 7: Com x = 7, 2 + 5 = 7 não fecha.
     - Acerto: Certo! x < 2 + 5 = 7 → maior inteiro é 6.
@@ -29024,7 +29024,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q063** (múltipla escolha, fácil, fonte: ia) É possível formar um triângulo com lados 10, 4 e 4?
-    - Figura: tabela
+    - Figura: malha_quadriculada (Três ripas em escala na malha: 10, 4 e 4 quadradinhos.)
     - A) Não  **(correta)**
     - B) Sim (por que está errada: 4 + 4 = 8 < 10.)
     - C) Apenas se for retângulo (por que está errada: Não fecha.)
@@ -29064,7 +29064,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q068** (numérica, fácil, fonte: ia) Com lados 5, 5 e x (inteiro), qual é o maior valor possível para x?
-    - Figura: reta_numerica
+    - Figura: triangulo (Triângulo de lados 5, 5 e x. O desenho não está em escala.)
     - Resposta: **9**
     - Erro previsto 10: 10 = 5 + 5 não fecha triângulo.
     - Acerto: Correto! x < 10 → maior inteiro é 9.
@@ -29088,7 +29088,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q071** (múltipla escolha, média, fonte: ia) Dois lados de um triângulo medem 5 cm e 9 cm. Qual intervalo contém todas as medidas possíveis do terceiro lado x?
-    - Figura: reta_numerica
+    - Figura: triangulo (Triângulo de lados 9 cm, 5 cm e x. O desenho não está em escala.)
     - A) 4 ≤ x ≤ 14 (por que está errada: A desigualdade é estrita (<), não ≤.)
     - B) 5 < x < 9 (por que está errada: x pode ser maior que 9 (ex.: 10).)
     - C) 0 < x < 14 (por que está errada: x precisa ser maior que 9 − 5 = 4.)
@@ -29098,7 +29098,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q072** (numérica, média, fonte: ia) Quantos valores inteiros pode assumir o terceiro lado x de um triângulo com outros dois lados medindo 4 e 7?
-    - Figura: reta_numerica
+    - Figura: reta_numerica (Reta numérica de 1 a 13, de 1 em 1, sem nenhum ponto marcado.)
     - Resposta: **7**
     - Erro previsto 8: O intervalo é aberto: 4, 5, 6, 7, 8, 9, 10 (7 valores).
     - Acerto: Exato! 3 < x < 11 → x ∈ {4, 5, 6, 7, 8, 9, 10}: 7 valores.
@@ -29106,7 +29106,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q073** (múltipla escolha, média, fonte: ia) Se os lados de um triângulo são x, 6 e 10, qual dos valores abaixo não pode ser x?
-    - Figura: tabela
+    - Figura: triangulo (Triângulo de lados 6, 10 e x. O desenho não está em escala.)
     - A) 17  **(correta)**
     - B) 8 (por que está errada: Com x = 8, temos 6 + 8 = 14 > 10 (forma triângulo).)
     - C) 15 (por que está errada: Com x = 15, temos 6 + 10 = 16 > 15 (forma triângulo).)
@@ -29116,7 +29116,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q074** (numérica, média, fonte: ia) Em um triângulo isósceles, dois lados medem 3 cm e 7 cm. Qual deve ser o perímetro desse triângulo?
-    - Figura: triangulo
+    - Figura: tabela (Tabela para preencher: os trios 3, 3 e 7 e 3, 7 e 7; faltam dizer se formam triângulo e o perímetro.)
     - Resposta: **17**
     - Erro previsto 13: 3, 3 e 7 não formam triângulo (3 + 3 = 6 < 7).
     - Acerto: Certo! Os lados só podem ser 7, 7 e 3 → perímetro = 17 cm.
@@ -29131,7 +29131,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q076** (numérica, média, fonte: ia) Um triângulo tem dois lados medindo 6 cm e 10 cm. Qual é o maior perímetro inteiro possível para esse triângulo?
-    - Figura: tabela
+    - Figura: triangulo (Triângulo de lados 6 cm, 10 cm e x. O desenho não está em escala.)
     - Resposta: **31**
     - Erro previsto 32: Com lado 16, não fecha triângulo.
     - Acerto: Muito bem! Maior x inteiro = 15 → perímetro = 6 + 10 + 15 = 31 cm.
@@ -29139,7 +29139,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q077** (múltipla escolha, média, fonte: ia) Qual é o menor perímetro inteiro possível de um triângulo cujos dois lados medem 5 e 8?
-    - Figura: triangulo
+    - Figura: triangulo (Triângulo de lados 5, 8 e x. O desenho não está em escala.)
     - A) 16 (por que está errada: Se x = 3, 5 + 3 = 8 não fecha.)
     - B) 17  **(correta)**
     - C) 18 (por que está errada: x = 4 já fecha.)
@@ -29149,7 +29149,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q078** (numérica, média, fonte: ia) Em um triângulo isósceles de lados 2 e 6, quanto mede obrigatoriamente o terceiro lado?
-    - Figura: triangulo
+    - Figura: malha_quadriculada (Duas ripas em escala na malha: 6 e 2 quadradinhos.)
     - Resposta: **6**
     - Erro previsto 2: 2, 2 e 6 não fecham triângulo.
     - Acerto: Correto! 2 + 2 = 4 < 6, logo o terceiro lado só pode ser 6.
@@ -29157,7 +29157,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q079** (múltipla escolha, média, fonte: ia) Um arame de 12 cm será dobrado para formar um triângulo de lados inteiros. Qual trio abaixo funciona?
-    - Figura: triangulo
+    - Figura: malha_quadriculada (Um arame de 12 cm, em escala na malha: 12 quadradinhos.)
     - A) 1, 5 e 6 (por que está errada: 1 + 5 = 6.)
     - B) 2, 4 e 6 (por que está errada: 2 + 4 = 6.)
     - C) 3, 4 e 5  **(correta)**
@@ -29167,14 +29167,14 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q080** (verdadeiro ou falso, média, fonte: ia) Em um triângulo, nenhum lado pode medir metade ou mais do perímetro.
-    - Figura: tabela
+    - Figura: tabela (Tabela para preencher: três trios de perímetro 12 (5, 4 e 3; 6, 4 e 2; 7, 3 e 2); falta dizer quais formam triângulo.)
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Pois se um lado ≥ P/2, os outros dois somam ≤ P/2.
     - Erro: Ex.: com P = 12, lado deve ser < 6.
     - Obs.: ____________________
 
 - [ ] **9G2.2_q081** (numérica, difícil, fonte: ia) Quantos valores inteiros existem para o lado x de um triângulo de lados x, 2x e 12?
-    - Figura: reta_numerica
+    - Figura: triangulo (Triângulo de lados x, 2x e 12. O desenho não está em escala.)
     - Resposta: **7**
     - Erro previsto 8: O intervalo válido é 4 < x < 12 → 5, 6, 7, 8, 9, 10, 11 (7 valores).
     - Acerto: Excelente! x + 2x > 12 → x > 4; e x + 12 > 2x → x < 12. Inteiros: 5 a 11 (7 valores).
@@ -29192,7 +29192,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q083** (numérica, difícil, fonte: ia) Quantos triângulos não congruentes de lados inteiros têm perímetro igual a 7?
-    - Figura: tabela
+    - Figura: malha_quadriculada (Uma tira de 7 quadradinhos, em escala na malha: o perímetro.)
     - Resposta: **2**
     - Erro previsto 3: Apenas (3, 3, 1) e (3, 2, 2) fecham; (5, 1, 1) e (4, 2, 1) não fecham.
     - Acerto: Perfeito! Lado máximo < 3,5 → trios válidos: (3, 3, 1) e (3, 2, 2).
@@ -29200,7 +29200,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q084** (múltipla escolha, difícil, fonte: ia) Com segmentos de medidas 2, 4, 6 e 9, quantos triângulos distintos é possível formar escolhendo 3 deles?
-    - Figura: tabela
+    - Figura: malha_quadriculada (Quatro segmentos em escala na malha: 9, 6, 4 e 2 quadradinhos.)
     - A) 1  **(correta)**
     - B) 0 (por que está errada: O trio (4, 6, 9) fecha pois 4 + 6 = 10 > 9.)
     - C) 2 (por que está errada: (2, 4, 6), (2, 4, 9) e (2, 6, 9) falham.)
@@ -29210,7 +29210,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q085** (numérica, difícil, fonte: ia) Em um triângulo de lados a = 5 e b = 12, qual é o maior valor inteiro de c para que o triângulo seja válido?
-    - Figura: reta_numerica
+    - Figura: triangulo (Triângulo de lados a = 5, b = 12 e c. O desenho não está em escala.)
     - Resposta: **16**
     - Erro previsto 17: 5 + 12 = 17 não fecha.
     - Acerto: Muito bem! c < 5 + 12 = 17 → maior inteiro é 16.
@@ -30373,7 +30373,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9E2.3_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a ÚLTIMA etapa de uma pesquisa estatística responsável?
-    - Figura: tabela
+    - Figura: tabela (Tabela das etapas: 1ª definir a pergunta, 2ª coletar os dados, 3ª organizar em tabelas, 4ª analisar; falta a última.)
     - A) Comunicar conclusões e fonte  **(correta)**
     - B) Apagar os dados (por que está errada: Prejudica a transparência.)
     - C) Definir a pergunta (por que está errada: É a primeira etapa.)
@@ -30399,7 +30399,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9E2.3_q058** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) A coleta de dados deve acontecer ANTES da definição das perguntas do questionário.
-    - Figura: tabela
+    - Figura: tabela (Tabela para preencher: a ordem das etapas coletar os dados e definir as perguntas.)
     - Gabarito: **falso**
     - Acerto: Correto! Primeiro elaboramos as perguntas; depois coletamos as respostas.
     - Erro: Definir o instrumento precede a coleta.
@@ -30586,7 +30586,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9E2.3_q080** (múltipla escolha, média, contextualizada, fonte: ia) Em um projeto escolar (tabela), um grupo pulou a etapa de tabulação e desenhou o gráfico direto das folhas soltas. Qual é o risco?
-    - Figura: tabela
+    - Figura: tabela (Tabela do projeto: coletar os dados, sim; tabular os dados, não; desenhar o gráfico, sim.)
     - A) Aumento automático da amostra (por que está errada: Não aumenta a amostra.)
     - B) Nenhum risco (por que está errada: Risco alto de erro.)
     - C) Erros de contagem e dados repetidos ou esquecidos  **(correta)**

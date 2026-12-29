@@ -52,3 +52,7 @@ Figura nova (`tabela`, arquivo `trocas-9E2.3/9E2.3_q080.svg`): **O que o grupo f
 | Desenhar o gráfico | Sim |
 
 Gabarito (não muda): C) Erros de contagem e dados repetidos ou esquecidos
+
+
+---
+**Aprovado em 2026-12-29:** 3 questões trocaram de figura.

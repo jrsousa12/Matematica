@@ -72,6 +72,8 @@ test('os dados propostos (glossário e curiosidades) têm a forma esperada', () 
     }
   }
   const c = JSON.parse(readFileSync(new URL('../js/data/curiosidades.json', import.meta.url), 'utf8')).curiosidades;
+  assert.equal(c.length, 60);
+  assert.equal(new Set(c.map((x) => x.id)).size, 60, 'nenhum id repetido');
   assert.equal(new Set(c.map((x) => x.id)).size, c.length);
   const codigos = new Set(JSON.parse(readFileSync(new URL('../js/data/2027/indice.json', import.meta.url), 'utf8')).habilidades.map((h) => h.codigo));
   assert.ok(c.every((x) => !x.habilidade || codigos.has(x.habilidade)), 'habilidade da curiosidade existe');

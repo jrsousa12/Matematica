@@ -216,3 +216,7 @@ Figura nova (`triangulo`, arquivo `trocas-9G2.2/9G2.2_q085.svg`):
 Triângulo de lados a = 5, b = 12 e c. O desenho não está em escala.
 
 Gabarito (não muda): resposta 16
+
+
+---
+**Aprovado em 2026-12-29:** 19 questões trocaram de figura.

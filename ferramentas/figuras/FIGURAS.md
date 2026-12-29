@@ -24,7 +24,7 @@ Fração em barras retangulares divididas em partes iguais; mais de uma barra pa
 
 Exemplo: `{"molde":"fracao_barra","dados":{"partes":5,"pintadas":7}}`
 
-### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 106x; impressão adf51ba2)
+### `reta_numerica` (9N1.4, 9N1.7, 9N1.9; usado 91x; impressão adf51ba2)
 
 Reta numérica com marcas igualmente espaçadas, subdivisões e pontos destacados com letra.
 
@@ -39,7 +39,7 @@ Exemplo: `{"molde":"reta_numerica","dados":{"inicio":-2,"fim":3,"passo":1,"subdi
 
 ## Radiciação
 
-### `raizes` (9N1.6; usado 6x; impressão f324b4ad)
+### `raizes` (9N1.6; usado 10x; impressão f324b4ad)
 
 Um ou dois quadrados (área) ou cubos (volume), em escala, com a medida dentro e o lado ou a aresta embaixo: raiz quadrada e raiz cúbica.
 
@@ -88,7 +88,7 @@ Exemplo: `{"molde":"grafico_setores","dados":{"titulo":"Esporte preferido","fati
 
 ## Estatística: tabelas
 
-### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 681x; impressão e54e8262)
+### `tabela` (9E1.1, 9E1.2, 9E2.1, 9E1.5; usado 685x; impressão e54e8262)
 
 Tabela simples ou de dupla entrada, com cabeçalho destacado e colunas que se ajustam ao texto.
 
@@ -127,7 +127,7 @@ Exemplo: `{"molde":"sorteio","dados":{"objeto":"urna","bolas":[{"cor":"vermelha"
 
 ## Geometria: figuras planas
 
-### `triangulo` (9G1.5, 9G1.6, 9G2.3, 9G2.4; usado 54x; impressão b5ed3158)
+### `triangulo` (9G1.5, 9G1.6, 9G2.3, 9G2.4; usado 56x; impressão b5ed3158)
 
 Triângulo com nomes dos vértices, medidas dos lados e dos ângulos, ângulo reto e cevianas (altura, mediana, bissetriz).
 
@@ -141,7 +141,7 @@ Triângulo com nomes dos vértices, medidas dos lados e dos ângulos, ângulo re
 
 Exemplo: `{"molde":"triangulo","dados":{"lados":[5,4,3],"reto":"C","rotulosLados":["5 cm","4 cm","3 cm"]}}`
 
-### `poligono` (9G1.4, 9G2.3, 9M2.2; usado 70x; impressão 3de0d998)
+### `poligono` (9G1.4, 9G2.3, 9M2.2; usado 68x; impressão 3de0d998)
 
 Polígono regular ou não regular (3 a 12 lados), com vértices, rótulos e diagonais a partir de um vértice.
 
@@ -164,7 +164,7 @@ Exemplo: `{"molde":"poligono","dados":{"lados":6,"nomes":true,"diagonais":true}}
 
 Exemplo: `{"molde":"angulo","dados":{"graus":50,"nomes":["A","O","B"]}}`
 
-### `retangulo` (9M2.2, 9M2.3; usado 45x; impressão 87d7a18b)
+### `retangulo` (9M2.2, 9M2.3; usado 46x; impressão 87d7a18b)
 
 Retângulo ou quadrado em escala, com medidas e malha opcional (contar quadradinhos de área).
 
@@ -250,7 +250,7 @@ Exemplo: `{"molde":"semelhantes","dados":{"lados":[4,3,2.5],"razao":1.5,"rotulos
 
 ## Plano cartesiano e malha
 
-### `plano_cartesiano` (9G2.8, 9G1.1, 9A1.5, 9A1.8, 9A2.5; usado 125x; impressão 0d64134a)
+### `plano_cartesiano` (9G2.8, 9G1.1, 9A1.5, 9A1.8, 9A2.5; usado 122x; impressão 0d64134a)
 
 Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (transformações) e gráficos de retas e parábolas.
 
@@ -265,7 +265,7 @@ Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (trans
 
 Exemplo: `{"molde":"plano_cartesiano","dados":{"x":[-4,5],"y":[-3,5],"pontos":[{"x":1,"y":3,"rotulo":"A"},{"x":4,"y":-1,"rotulo":"B"}],"segmentos":[["A","B"]],"funcoes":[{"a":0.5,"b":1}]}}`
 
-### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 66x; impressão b6687066)
+### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 72x; impressão b6687066)
 
 Malha quadriculada com figuras (área, perímetro, ampliação, simetria), eixos numerados com escala e caminhos com seta (deslocamento em mapa).
 
@@ -305,7 +305,7 @@ Exemplo: `{"molde":"planificacao","dados":{"tipo":"cubo","celulas":[[0,0],[1,0],
 
 ## Álgebra
 
-### `balanca` (9A1.1, 9A1.2; usado 11x; impressão 1590915c)
+### `balanca` (9A1.1, 9A1.2; usado 14x; impressão 1590915c)
 
 Balança de dois pratos com caixas de valor desconhecido (x) e pesos numerados; equilibrada = equação.
 

@@ -107,3 +107,7 @@ Figura nova (`tabela`, arquivo `trocas-9A2.4/9A2.4_q082.svg`): **Lados e diagona
 | ? | 20 |
 
 Gabarito (não muda): B) 8
+
+
+---
+**Aprovado em 2026-12-29:** 8 questões trocaram de figura.

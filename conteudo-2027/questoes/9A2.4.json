@@ -536,24 +536,17 @@
       "D": "25 é x², falta tirar a raiz."
     },
     "figura": {
-      "molde": "tabela",
+      "molde": "balanca",
       "dados": {
-        "titulo": "Equação",
-        "cabecalho": [
-          "Etapa",
-          "Resultado"
+        "esquerda": [
+          "x²",
+          "x²"
         ],
-        "linhas": [
-          [
-            "2x² = 50",
-            "x² = 25"
-          ],
-          [
-            "Raiz",
-            "x = 5"
-          ]
+        "direita": [
+          50
         ]
-      }
+      },
+      "descricao": "Balança em equilíbrio: dois pesos x² de um lado e 50 do outro."
     }
   },
   {
@@ -652,27 +645,14 @@
     "explicacao_acerto": "Correto! 4 × 5 = 20; o menor é 4.",
     "explicacao_erro": "Procure dois números seguidos cujo produto seja 20.",
     "figura": {
-      "molde": "tabela",
+      "molde": "retangulo",
       "dados": {
-        "titulo": "Consecutivos",
-        "cabecalho": [
-          "Menor",
-          "Maior",
-          "Produto"
-        ],
-        "linhas": [
-          [
-            "3",
-            "4",
-            "12"
-          ],
-          [
-            "4",
-            "5",
-            "20"
-          ]
-        ]
-      }
+        "base": 6,
+        "altura": 5,
+        "rotuloBase": "n + 1",
+        "rotuloAltura": "n"
+      },
+      "descricao": "Retângulo de lados n e n + 1; o desenho não está em escala."
     }
   },
   {
@@ -834,24 +814,18 @@
       "D": "3·1² = 3."
     },
     "figura": {
-      "molde": "tabela",
+      "molde": "balanca",
       "dados": {
-        "titulo": "Equação",
-        "cabecalho": [
-          "Passo",
-          "Resultado"
+        "esquerda": [
+          "x²",
+          "x²",
+          "x²"
         ],
-        "linhas": [
-          [
-            "3x² = 27",
-            "x² = 9"
-          ],
-          [
-            "x > 0",
-            "x = 3"
-          ]
+        "direita": [
+          27
         ]
-      }
+      },
+      "descricao": "Balança em equilíbrio: três pesos x² de um lado e 27 do outro."
     }
   },
   {
@@ -934,18 +908,18 @@
     "explicacao_acerto": "Muito bem! √225 = 15 cm.",
     "explicacao_erro": "Extraia a raiz quadrada de 225.",
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "raizes",
       "dados": {
-        "inicio": 10,
-        "fim": 20,
-        "passo": 2,
-        "pontos": [
+        "itens": [
           {
-            "valor": 15,
-            "rotulo": "15"
+            "tipo": "quadrado",
+            "medida": 225,
+            "unidade": "cm",
+            "lado": "?"
           }
         ]
-      }
+      },
+      "descricao": "Quadrado de área 225 cm² e lado desconhecido."
     }
   },
   {
@@ -1191,26 +1165,35 @@
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Quadrados consecutivos",
+        "titulo": "Quadrados",
         "cabecalho": [
-          "Par",
-          "Soma dos quadrados"
+          "Número",
+          "Quadrado"
         ],
         "linhas": [
           [
-            "2 e 3",
-            "13"
+            "1",
+            "1"
           ],
           [
-            "3 e 4",
+            "2",
+            "4"
+          ],
+          [
+            "3",
+            "9"
+          ],
+          [
+            "4",
+            "16"
+          ],
+          [
+            "5",
             "25"
-          ],
-          [
-            "4 e 5",
-            "41"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela dos quadrados: 1, 4, 9, 16 e 25, dos números de 1 a 5."
     }
   },
   {
@@ -1278,12 +1261,28 @@
       "B": "Heptágono tem 14 diagonais."
     },
     "figura": {
-      "molde": "poligono",
+      "molde": "tabela",
       "dados": {
-        "lados": 5,
-        "regular": true,
-        "diagonais": true
-      }
+        "titulo": "Lados e diagonais",
+        "cabecalho": [
+          "Lados (n)",
+          "n − 3",
+          "n(n − 3) ÷ 2"
+        ],
+        "linhas": [
+          [
+            "3",
+            "0",
+            "0"
+          ],
+          [
+            "?",
+            "?",
+            "5"
+          ]
+        ]
+      },
+      "descricao": "Tabela: com 3 lados, 0 diagonais; falta o número de lados do polígono com 5 diagonais."
     }
   },
   {
@@ -1308,18 +1307,33 @@
     "explicacao_acerto": "Isso! x² − 5x − 14 = 0 → x = 7 anos.",
     "explicacao_erro": "Fatore (x − 7)(x + 2) = 0.",
     "figura": {
-      "molde": "reta_numerica",
+      "molde": "tabela",
       "dados": {
-        "inicio": -3,
-        "fim": 8,
-        "passo": 1,
-        "pontos": [
-          {
-            "valor": 7,
-            "rotulo": "7 anos"
-          }
+        "titulo": "Do texto para a conta",
+        "cabecalho": [
+          "No texto",
+          "Na conta"
+        ],
+        "linhas": [
+          [
+            "Idade de Ana",
+            "x"
+          ],
+          [
+            "Idade ao quadrado",
+            "?"
+          ],
+          [
+            "Quíntuplo da idade",
+            "?"
+          ],
+          [
+            "Diferença",
+            "14"
+          ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: a idade é x; faltam a idade ao quadrado e o quíntuplo; a diferença é 14."
     }
   },
   {
@@ -1455,12 +1469,29 @@
       "D": "Decágono tem 35."
     },
     "figura": {
-      "molde": "poligono",
+      "molde": "tabela",
       "dados": {
-        "lados": 8,
-        "regular": true,
-        "diagonais": true
-      }
+        "titulo": "Lados e diagonais",
+        "cabecalho": [
+          "Lados",
+          "Diagonais"
+        ],
+        "linhas": [
+          [
+            "4",
+            "2"
+          ],
+          [
+            "6",
+            "9"
+          ],
+          [
+            "?",
+            "20"
+          ]
+        ]
+      },
+      "descricao": "Tabela: 4 lados, 2 diagonais; 6 lados, 9 diagonais; falta o número de lados com 20 diagonais."
     }
   },
   {

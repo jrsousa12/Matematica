@@ -638,26 +638,35 @@
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Fechamento",
+        "titulo": "Etapas da pesquisa",
         "cabecalho": [
-          "Item",
-          "Presente?"
+          "Ordem",
+          "Etapa"
         ],
         "linhas": [
           [
-            "Conclusão",
-            "Sim"
+            "1ª",
+            "Definir a pergunta"
           ],
           [
-            "Fonte/data",
-            "Sim"
+            "2ª",
+            "Coletar os dados"
           ],
           [
-            "Tamanho amostral",
-            "Sim"
+            "3ª",
+            "Organizar em tabelas"
+          ],
+          [
+            "4ª",
+            "Analisar"
+          ],
+          [
+            "Última",
+            "?"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela das etapas: 1ª definir a pergunta, 2ª coletar os dados, 3ª organizar em tabelas, 4ª analisar; falta a última."
     }
   },
   {
@@ -782,22 +791,23 @@
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Ordem lógica",
+        "titulo": "Qual vem primeiro?",
         "cabecalho": [
-          "Passo",
-          "Descrição"
+          "Etapa",
+          "Ordem"
         ],
         "linhas": [
           [
-            "1º",
-            "Perguntas"
+            "Coletar os dados",
+            "?"
           ],
           [
-            "2º",
-            "Coleta"
+            "Definir as perguntas",
+            "?"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: a ordem das etapas coletar os dados e definir as perguntas."
     }
   },
   {
@@ -1561,18 +1571,27 @@
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Risco",
+        "titulo": "O que o grupo fez",
         "cabecalho": [
-          "Ação",
-          "Consequência"
+          "Etapa",
+          "Fez?"
         ],
         "linhas": [
           [
-            "Pular tabulação",
-            "Erro de contagem"
+            "Coletar os dados",
+            "Sim"
+          ],
+          [
+            "Tabular os dados",
+            "Não"
+          ],
+          [
+            "Desenhar o gráfico",
+            "Sim"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela do projeto: coletar os dados, sim; tabular os dados, não; desenhar o gráfico, sim."
     }
   },
   {

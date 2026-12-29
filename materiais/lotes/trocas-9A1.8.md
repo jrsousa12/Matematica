@@ -24,3 +24,7 @@ Figura nova (`tabela`, arquivo `trocas-9A1.8/9A1.8_q058.svg`): **Quanto y aument
 | 1, 3, 5 | ? | ? |
 
 Gabarito (não muda): D) x: 0, 1, 2 → y: 1, 3, 5
+
+
+---
+**Aprovado em 2026-12-29:** 1 questões trocaram de figura.

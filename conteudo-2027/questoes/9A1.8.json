@@ -674,22 +674,36 @@
     "figura": {
       "molde": "tabela",
       "dados": {
-        "titulo": "Variação constante",
+        "titulo": "Quanto y aumenta?",
         "cabecalho": [
-          "x",
-          "0",
-          "1",
-          "2"
+          "Valores de y",
+          "De x = 0 a 1",
+          "De x = 1 a 2"
         ],
         "linhas": [
           [
-            "y",
-            "1",
-            "3",
-            "5"
+            "0, 1, 8",
+            "?",
+            "?"
+          ],
+          [
+            "0, 1, 4",
+            "?",
+            "?"
+          ],
+          [
+            "1, 2, 4",
+            "?",
+            "?"
+          ],
+          [
+            "1, 3, 5",
+            "?",
+            "?"
           ]
         ]
-      }
+      },
+      "descricao": "Tabela para preencher: para cada lista de valores de y (0, 1, 8; 0, 1, 4; 1, 2, 4; 1, 3, 5), quanto y aumenta de x = 0 a 1 e de x = 1 a 2."
     }
   },
   {
