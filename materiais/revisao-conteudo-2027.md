@@ -2195,29 +2195,29 @@ Obs.: ____________________
 
 Como se lê 3,25?
 
-- Leia a parte inteira: [[três inteiros]].
-- Leia os algarismos depois da vírgula como um número comum: [[vinte e cinco]].
-- Termine com o nome da última casa. O 5 está na 2ª casa: [[centésimos]].
+- Comece pela parte inteira, que fica antes da vírgula: [[três inteiros]].
+- Agora leia a parte decimal como se fosse um número comum: [[vinte e cinco]].
+- Por fim, diga o nome da última casa decimal. O 5 ocupa a 2ª casa: [[centésimos]].
 - Resposta: três inteiros e vinte e cinco centésimos.
 
 **Exemplo 2: das palavras para o número**
 
 Escreva com algarismos: quatro inteiros e nove milésimos.
 
-- A parte inteira é [[4]].
-- Milésimos pedem [[3 casas]] depois da vírgula.
-- O 9 fica na última casa, e as casas vazias recebem zero: [[009]].
+- Primeiro anote a parte inteira, antes da vírgula: [[4]].
+- Como terminamos em milésimos, vamos precisar de [[3 casas]] depois da vírgula.
+- Coloque o 9 na última casa decimal e preencha os espaços vazios com zero: [[009]].
 - Resposta: 4,009.
 
-**Exercício guiado:** Escreva com algarismos: oito inteiros e seis centésimos. (dica: Quantas casas depois da vírgula os centésimos pedem?)
+**Exercício guiado:** Escreva com algarismos: oito inteiros e seis centésimos. (dica: Pense comigo: quantas casas decimais os centésimos pedem depois da vírgula?)
 
 **Exemplo 3: problema (SAEB)**
 
 A receita médica diz: tomar 2,5 mL do remédio. Como se lê essa medida?
 
-- A parte inteira é 2: [[dois inteiros]].
-- O 5 está na 1ª casa depois da vírgula: [[cinco décimos]].
-- Cinco décimos é a metade de um inteiro: 0,5 = (5/10) = [[(1/2)]].
+- A parte inteira é 2, então começamos com [[dois inteiros]].
+- Na parte decimal, o 5 está na 1ª casa: [[cinco décimos]].
+- Repare que cinco décimos é metade de um inteiro: 0,5 = (5/10) = [[(1/2)]].
 - Resposta: dois inteiros e cinco décimos de mililitro, ou dois mililitros e meio.
 
 Obs.: ____________________
@@ -2673,32 +2673,32 @@ Obs.: ____________________
 
 Decomponha 5,208.
 
-- O 5 está nas unidades: 5 × 1 = [[5]].
-- O 2 está nos décimos: 2 × 0,1 = [[0,2]].
-- O 0 está nos centésimos e não acrescenta nada.
-- O 8 está nos milésimos: 8 × 0,001 = [[0,008]].
+- Na parte inteira, o 5 está nas unidades: 5 × 1 = [[5]].
+- Na parte decimal, o 2 está nos décimos: 2 × 0,1 = [[0,2]].
+- O 0 está nos centésimos: ele guarda o lugar da casa, mas não soma nenhum valor.
+- Por fim, o 8 está nos milésimos: 8 × 0,001 = [[0,008]].
 - Resposta: 5,208 = 5 + 0,2 + 0,008, ou 5 × 1 + 2 × 0,1 + 8 × 0,001.
 
 **Exemplo 2: compor**
 
 Que número tem 3 centenas, 8 unidades e 5 centésimos?
 
-- 3 centenas valem [[300]].
-- 8 unidades valem [[8]].
-- 5 centésimos valem [[0,05]].
-- Some as partes: 300 + 8 + 0,05 = [[308,05]].
+- Comece pelas centenas: 3 centenas valem [[300]].
+- As 8 unidades valem [[8]] (e repare que não há dezenas, então essa casa fica com zero).
+- Na parte decimal, 5 centésimos valem [[0,05]].
+- Agora some todas as partes: 300 + 8 + 0,05 = [[308,05]].
 - Resposta: 308,05.
 
-**Exercício guiado:** Qual número é igual a 2 × 10 + 6 × 1 + 4 × 0,01? Escreva na forma decimal. (dica: Faça cada multiplicação primeiro. Quanto é 4 × 0,01?)
+**Exercício guiado:** Qual número é igual a 2 × 10 + 6 × 1 + 4 × 0,01? Escreva na forma decimal. (dica: Pense comigo: faça cada multiplicação primeiro. Quanto dá 4 × 0,01?)
 
 **Exemplo 3: problema (SAEB)**
 
 Lia tem 3 notas de R$ 10,00, 4 moedas de R$ 1,00, 7 moedas de R$ 0,10 e 1 moeda de R$ 0,05. Quanto ela tem?
 
-- Notas de 10 reais: 3 × 10 = [[30]].
-- Moedas de 1 real: 4 × 1 = [[4]].
-- Moedas de 10 centavos: 7 × 0,10 = [[0,70]].
-- Some tudo: 30 + 4 + 0,70 + 0,05 = [[34,75]].
+- Comece pelas notas de 10 reais: 3 × 10 = [[30]].
+- Some as moedas de 1 real: 4 × 1 = [[4]].
+- Agora as moedas de 10 centavos (décimos de real): 7 × 0,10 = [[0,70]].
+- Junte tudo com a moeda de R$ 0,05: 30 + 4 + 0,70 + 0,05 = [[34,75]].
 - Resposta: R$ 34,75.
 
 Obs.: ____________________
