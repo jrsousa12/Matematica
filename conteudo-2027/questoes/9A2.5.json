@@ -546,24 +546,22 @@
     "explicacao_erro": "Calcule 4 × 50 e some a 1.200.",
     "explicacao_alternativas": {
       "A": "Somou apenas 1 venda.",
-      "C": "R$ 1.350 não confere: somou 3 vendas.",
-      "D": "R$ 1.450 não confere: somou 5 vendas."
+      "C": "Somou 3 vendas.",
+      "D": "Somou 5 vendas."
     },
     "figura": {
       "molde": "grafico_colunas",
       "dados": {
         "categorias": [
           "0",
-          "2",
-          "4"
+          "2"
         ],
         "series": [
           {
             "nome": "Salário (R$)",
             "valores": [
               1200,
-              1300,
-              1400
+              1300
             ]
           }
         ],
@@ -616,7 +614,7 @@
     "explicacao_erro": "Use V(t) = inicial − taxa·t.",
     "explicacao_alternativas": {
       "A": "Está perdendo água, logo é negativo.",
-      "B": "V(t) = 4t − 80 não confere: começa com +80 L.",
+      "B": "Começa com +80 L.",
       "D": "Não se subtrai 80 − 4t como 76t."
     },
     "figura": {
@@ -688,9 +686,9 @@
     "explicacao_acerto": "Certo! Em x = 0, a reta corta o eixo y em 2.",
     "explicacao_erro": "Leia o valor de y no ponto em que x = 0.",
     "explicacao_alternativas": {
-      "B": "R$ 4 não confere: 4 é para x = 2.",
-      "C": "R$ 6 não confere: 6 é para x = 4.",
-      "A": "R$ 8 não confere: 8 é para x = 6."
+      "B": "4 é para x = 2.",
+      "C": "6 é para x = 4.",
+      "A": "8 é para x = 6."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -741,8 +739,8 @@
         "passo": 4,
         "pontos": [
           {
-            "valor": 12,
-            "rotulo": "12 cm"
+            "valor": 20,
+            "rotulo": "20 cm"
           }
         ]
       }
@@ -810,7 +808,7 @@
             "70"
           ],
           [
-            "4",
+            "?",
             "90"
           ],
           [
@@ -841,7 +839,7 @@
     ],
     "correta": "B",
     "explicacao_acerto": "Correto! Distância = velocidade × tempo = 15t.",
-    "explicacao_erro": "A resposta correta é d(t) = 15t (Distância = velocidade × tempo = 15t).",
+    "explicacao_erro": "A resposta correta é d(t) = 15t (distância = velocidade × tempo = 15t).",
     "explicacao_alternativas": {
       "A": "Somar velocidade e tempo não dá distância.",
       "C": "Inverteu multiplicação por divisão.",
@@ -922,7 +920,7 @@
     "explicacao_alternativas": {
       "A": "Subiu apenas 1 hora.",
       "B": "Subiu apenas 2 horas.",
-      "D": "26 °C não confere: subiu 4 horas."
+      "D": "Subiu 4 horas."
     }
   },
   {
@@ -951,7 +949,6 @@
       "dados": {
         "categorias": [
           "1 mês",
-          "2 meses",
           "3 meses"
         ],
         "series": [
@@ -959,7 +956,6 @@
             "nome": "Total (R$)",
             "valores": [
               40,
-              70,
               100
             ]
           }
@@ -990,9 +986,9 @@
     "explicacao_acerto": "Exato! 100 − 10t = 0 → t = 10.",
     "explicacao_erro": "A resposta correta é 10 (100 − 10t = 0 → t = 10).",
     "explicacao_alternativas": {
-      "A": "5 não confere: 100 − 50 = 50.",
-      "C": "15 não confere: 100 − 150 = −50.",
-      "B": "20 não confere: 100 − 200 = −100."
+      "A": "100 − 50 = 50.",
+      "C": "100 − 150 = −50.",
+      "B": "100 − 200 = −100."
     }
   },
   {
@@ -1088,9 +1084,9 @@
             "220"
           ],
           [
-            "3",
-            "300",
-            "300"
+            "?",
+            "?",
+            "?"
           ],
           [
             "4",
@@ -1127,16 +1123,14 @@
       "dados": {
         "rotulos": [
           "0 km",
-          "4 km",
-          "8 km"
+          "4 km"
         ],
         "series": [
           {
             "nome": "Valor (R$)",
             "valores": [
               6,
-              18,
-              30
+              18
             ]
           }
         ],
@@ -1322,7 +1316,7 @@
             "−50"
           ],
           [
-            "10",
+            "?",
             "0"
           ]
         ]
@@ -1349,11 +1343,11 @@
     ],
     "correta": "D",
     "explicacao_acerto": "Correto! Perdeu 80 L em 4 h → 80 ÷ 4 = 20 L/h.",
-    "explicacao_erro": "A resposta correta é 20 L/h (Perdeu 80 L em 4 h → 80 ÷ 4 = 20 L/h).",
+    "explicacao_erro": "A resposta correta é 20 L/h (perdeu 80 L em 4 h → 80 ÷ 4 = 20 L/h).",
     "explicacao_alternativas": {
-      "A": "15 L/h não confere: 15·4 = 60.",
-      "C": "25 L/h não confere: 25·4 = 100.",
-      "B": "30 L/h não confere: 30·4 = 120."
+      "A": "15·4 = 60.",
+      "C": "25·4 = 100.",
+      "B": "30·4 = 120."
     },
     "figura": {
       "molde": "grafico_linhas",
@@ -1416,9 +1410,9 @@
             "0"
           ],
           [
-            "80",
-            "1260",
-            "1760",
+            "?",
+            "?",
+            "?",
             "500"
           ]
         ]
@@ -1468,8 +1462,8 @@
           ],
           [
             "6",
-            "80",
-            "80"
+            "?",
+            "?"
           ],
           [
             "8",
@@ -1569,13 +1563,6 @@
         "y": [
           0,
           19
-        ],
-        "pontos": [
-          {
-            "x": 6,
-            "y": 6,
-            "rotulo": "I"
-          }
         ],
         "funcoes": [
           {

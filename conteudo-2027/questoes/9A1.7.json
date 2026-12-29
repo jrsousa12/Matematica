@@ -504,7 +504,7 @@
     "explicacao_alternativas": {
       "A": "−5 colocado em x² − 5x dá 25 + 25 = 50 ≠ 0.",
       "C": "Fatorando, sai x(x − 5) = 0.",
-      "D": "1 e 5 não confere: 1² − 5 = −4 ≠ 0."
+      "D": "1² − 5 = −4 ≠ 0."
     },
     "figura": {
       "molde": "reta_numerica",
@@ -715,7 +715,7 @@
     "explicacao_alternativas": {
       "B": "Esqueceu de tirar a raiz quadrada de 9.",
       "C": "Faltou a raiz negativa −3.",
-      "D": "0 e 9 não confere: 2·9² = 162 ≠ 18."
+      "D": "2·9² = 162 ≠ 18."
     },
     "figura": {
       "molde": "tabela",
@@ -791,8 +791,8 @@
     "explicacao_erro": "Teste x = 1 e x = −1 nas opções.",
     "explicacao_alternativas": {
       "A": "Essa não tem raízes reais.",
-      "C": "x² − 2x = 0 não confere: raízes são 0 e 2.",
-      "D": "x² − 1 = 1 não confere: raízes são ±√2."
+      "C": "Raízes são 0 e 2.",
+      "D": "Raízes são ±√2."
     }
   },
   {
@@ -860,7 +860,7 @@
     "explicacao_erro": "Isole x² e extraia a raiz quadrada.",
     "explicacao_alternativas": {
       "B": "Dividiu por 2 em vez de tirar a raiz.",
-      "A": "0 e 10 não confere: 0 não é raiz.",
+      "A": "0 não é raiz.",
       "D": "Esqueceu a raiz negativa."
     },
     "figura": {
@@ -1076,9 +1076,9 @@
     "explicacao_acerto": "Muito bem! Δ = 4² − 4·1·5 = −4 < 0, sem raízes reais.",
     "explicacao_erro": "Calcule Δ = b² − 4ac e veja o sinal.",
     "explicacao_alternativas": {
-      "A": "1 não confere: δ não é zero.",
+      "A": "Δ não é zero.",
       "C": "Δ = 16 − 20 = −4 < 0.",
-      "D": "Infinitas não confere: não é identidade."
+      "D": "Não é identidade."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1158,7 +1158,7 @@
     "explicacao_acerto": "Isso! 2x(x − 3) = 0 → x = 0 ou x = 3.",
     "explicacao_erro": "A resposta correta é 0 e 3 (2x(x − 3) = 0 → x = 0 ou x = 3).",
     "explicacao_alternativas": {
-      "B": "0 e 6 não confere: 6 ÷ 2 = 3.",
+      "B": "6 ÷ 2 = 3.",
       "A": "2·(−3)² − 6·(−3) = 36 ≠ 0.",
       "D": "Fatore 2x(x − 3) = 0."
     },
@@ -1247,9 +1247,9 @@
     "explicacao_acerto": "Perfeito! 3 + 5 = 8 e 3·5 = 15.",
     "explicacao_erro": "Procure dois números cuja soma é 8 e o produto é 15.",
     "explicacao_alternativas": {
-      "B": "−3 e −5 não confere: soma seria −8.",
-      "C": "1 e 15 não confere: soma seria 16.",
-      "A": "2 e 6 não confere: produto seria 12."
+      "B": "Soma seria −8.",
+      "C": "Soma seria 16.",
+      "A": "Produto seria 12."
     },
     "figura": {
       "molde": "tabela",
@@ -1334,7 +1334,7 @@
     "explicacao_alternativas": {
       "B": "Faltou tirar a raiz quadrada de 4.",
       "C": "3·0² − 12 = −12 ≠ 0.",
-      "D": "−6 e 6 não confere: 3·6² = 108 ≠ 12."
+      "D": "3·6² = 108 ≠ 12."
     },
     "figura": {
       "molde": "tabela",

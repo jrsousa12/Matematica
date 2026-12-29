@@ -24470,9 +24470,9 @@ Obs.: ____________________
 
 - [ ] **9G2.8_q053** (múltipla escolha, fácil, fonte: ia) Qual é o ponto médio entre A(0, 0) e B(6, 4)?
     - Figura: plano_cartesiano
-    - A) (2, 3) (por que está errada: (2, 3) não confere: inverteu x e y.)
+    - A) (2, 3) (por que está errada: Inverteu x e y.)
     - B) (3, 2)  **(correta)**
-    - C) (6, 4) (por que está errada: (6, 4) não confere: não dividiu por 2.)
+    - C) (6, 4) (por que está errada: Não dividiu por 2.)
     - D) (3, 4) (por que está errada: Não dividiu y por 2.)
     - Acerto: Certo! M = ((0+6)/2, (0+4)/2) = (3, 2).
     - Erro: A resposta correta é (3, 2). M = ((0+6)/2, (0+4)/2) = (3, 2).
@@ -24488,10 +24488,10 @@ Obs.: ____________________
 
 - [ ] **9G2.8_q055** (múltipla escolha, fácil, fonte: ia) A abscissa (coordenada x) do ponto médio entre A(2, 5) e B(10, 1) é:
     - Figura: plano_cartesiano
-    - A) 4 (por que está errada: 4 não confere: calculou (10−2)/2.)
-    - B) 5 (por que está errada: 5 não confere: 5 é média de 5 e 5.)
+    - A) 4 (por que está errada: Calculou (10−2)/2.)
+    - B) 5 (por que está errada: 5 é média de 5 e 5.)
     - C) 6  **(correta)**
-    - D) 8 (por que está errada: 8 não confere: 8 é 10 − 2.)
+    - D) 8 (por que está errada: 8 é 10 − 2.)
     - Acerto: Correto! (2 + 10) ÷ 2 = 6.
     - Erro: A resposta correta é 6. (2 + 10) ÷ 2 = 6.
     - Obs.: ____________________
@@ -24505,7 +24505,7 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.8_q057** (múltipla escolha, fácil, fonte: ia) A fórmula da distância entre A(x₁, y₁) e B(x₂, y₂) é baseada diretamente no:
-    - A) Cálculo de volume (por que está errada: Cálculo de volume não confere: volume é 3D.)
+    - A) Cálculo de volume (por que está errada: Volume é 3D.)
     - B) Teorema de Tales (por que está errada: Tales trata de paralelas.)
     - C) Critério AA (por que está errada: AA trata de semelhança.)
     - D) Teorema de Pitágoras  **(correta)**
@@ -24524,7 +24524,7 @@ Obs.: ____________________
 - [ ] **9G2.8_q059** (múltipla escolha, fácil, fonte: ia) Qual é o ponto médio de A(−2, 4) e B(2, 4)?
     - Figura: plano_cartesiano
     - A) (0, 4)  **(correta)**
-    - B) (2, 4) (por que está errada: (2, 4) não confere: não somou −2 + 2.)
+    - B) (2, 4) (por que está errada: Não somou −2 + 2.)
     - C) (0, 0) (por que está errada: Dividiu y incorretamente.)
     - D) (−2, 0) (por que está errada: Coordenadas erradas.)
     - Acerto: Exato! ((−2+2)/2, (4+4)/2) = (0, 4).
@@ -24540,9 +24540,9 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.8_q061** (múltipla escolha, fácil, fonte: ia) O ponto médio entre (4, 2) e (8, 6) é:
-    - A) (5, 3) (por que está errada: (5, 3) não confere: errou a média.)
+    - A) (5, 3) (por que está errada: Errou a média.)
     - B) (6, 4)  **(correta)**
-    - C) (6, 5) (por que está errada: (6, 5) não confere: errou a média de y.)
+    - C) (6, 5) (por que está errada: Errou a média de y.)
     - D) (12, 8) (por que está errada: Esqueceu de dividir por 2.)
     - Acerto: Isso! ((4+8)/2, (2+6)/2) = (6, 4).
     - Erro: A resposta correta é (6, 4). ((4+8)/2, (2+6)/2) = (6, 4).
@@ -24558,11 +24558,11 @@ Obs.: ____________________
 - [ ] **9G2.8_q063** (múltipla escolha, fácil, fonte: ia) Em qual quadrante está o ponto médio entre (2, 2) e (6, 6)?
     - Figura: plano_cartesiano
     - A) 3º quadrante (por que está errada: x e y seriam negativos.)
-    - B) 2º quadrante (por que está errada: 2º quadrante não confere: x seria negativo.)
+    - B) 2º quadrante (por que está errada: X seria negativo.)
     - C) 1º quadrante  **(correta)**
-    - D) 4º quadrante (por que está errada: 4º quadrante não confere: y seria negativo.)
+    - D) 4º quadrante (por que está errada: Y seria negativo.)
     - Acerto: Exato! M = (4, 4), com x > 0 e y > 0 (1º quadrante).
-    - Erro: A resposta correta é 1º quadrante (M = (4, 4), com x > 0 e y > 0 (1º quadrante)).
+    - Erro: A resposta correta é 1º quadrante (M = (4, 4), com x > 0 e y > 0).
     - Obs.: ____________________
 
 - [ ] **9G2.8_q064** (numérica, média, fonte: ia) Qual é a distância entre os pontos A(1, 1) e B(4, 5)?
@@ -24576,7 +24576,7 @@ Obs.: ____________________
 - [ ] **9G2.8_q065** (múltipla escolha, média, fonte: ia) O ponto médio de AB é M(5, 4). Se A = (2, 1), quais são as coordenadas de B?
     - Figura: plano_cartesiano
     - A) (3, 3) (por que está errada: Subtraiu em vez de usar B = 2M − A.)
-    - B) (7, 5) (por que está errada: (7, 5) não confere: somou M + A.)
+    - B) (7, 5) (por que está errada: Somou M + A.)
     - C) (10, 8) (por que está errada: Multiplicou M por 2 sem subtrair A.)
     - D) (8, 7)  **(correta)**
     - Acerto: Isso! xB = 2(5) − 2 = 8; yB = 2(4) − 1 = 7 → B(8, 7).
@@ -24595,7 +24595,7 @@ Obs.: ____________________
     - Figura: plano_cartesiano
     - A) (−1, 2)  **(correta)**
     - B) (−3, 4) (por que está errada: Subtraiu os valores.)
-    - C) (1, 2) (por que está errada: (1, 2) não confere: sinal trocado no x.)
+    - C) (1, 2) (por que está errada: Sinal trocado no x.)
     - D) (−2, 4) (por que está errada: Esqueceu de dividir por 2.)
     - Acerto: Certo! ((−4+2)/2, (6−2)/2) = (−1, 2).
     - Erro: A resposta correta é (−1, 2). ((−4+2)/2, (6−2)/2) = (−1, 2).
@@ -24613,7 +24613,7 @@ Obs.: ____________________
     - Figura: plano_cartesiano
     - A) 7 (por que está errada: Esqueceu a hipotenusa.)
     - B) 12  **(correta)**
-    - C) 9 (por que está errada: 9 não confere: soma incorreta.)
+    - C) 9 (por que está errada: Soma incorreta.)
     - D) 15 (por que está errada: Perímetro é 4 + 3 + 5 = 12.)
     - Acerto: Exato! Lados: AB = 4, AC = 3, BC = 5 → P = 12.
     - Erro: A resposta correta é 12 (Lados: AB = 4, AC = 3, BC = 5 → P = 12).
@@ -24629,10 +24629,10 @@ Obs.: ____________________
 
 - [ ] **9G2.8_q071** (múltipla escolha, média, fonte: ia) Qual é a distância entre P(3, −1) e Q(−5, 5)?
     - Figura: plano_cartesiano
-    - A) 8 (por que está errada: 8 não confere: apenas Δx = 8.)
-    - B) 12 (por que está errada: 12 não confere: 12 ≠ √100.)
+    - A) 8 (por que está errada: Apenas Δx = 8.)
+    - B) 12 (por que está errada: 12 ≠ √100.)
     - C) 10  **(correta)**
-    - D) 14 (por que está errada: 14 não confere: 14 = 8 + 6.)
+    - D) 14 (por que está errada: 14 = 8 + 6.)
     - Acerto: Isso! Δx = −8, Δy = 6 → d = √(64 + 36) = 10.
     - Erro: A resposta correta é 10 (Δx = −8, Δy = 6 → d = √(64 + 36) = 10).
     - Obs.: ____________________
@@ -24655,9 +24655,9 @@ Obs.: ____________________
 
 - [ ] **9G2.8_q074** (múltipla escolha, difícil, fonte: ia) Qual é o raio de uma circunferência com centro em C(1, 2) que passa pelo ponto P(9, 8)?
     - Figura: plano_cartesiano
-    - A) 8 (por que está errada: 8 não confere: δx = 8 apenas.)
-    - B) 14 (por que está errada: 14 não confere: 14 = 8 + 6.)
-    - C) 12 (por que está errada: 12 não confere: não é √100.)
+    - A) 8 (por que está errada: Δx = 8 apenas.)
+    - B) 14 (por que está errada: 14 = 8 + 6.)
+    - C) 12 (por que está errada: Não é √100.)
     - D) 10  **(correta)**
     - Acerto: Brilhante! r = d(C, P) = √((9−1)² + (8−2)²) = √(64 + 36) = 10.
     - Erro: O raio é a distância do centro ao ponto P.
@@ -24674,9 +24674,9 @@ Obs.: ____________________
 - [ ] **9G2.8_q076** (múltipla escolha, difícil, fonte: ia) Qual ponto abaixo pertence ao eixo x e é equidistante de A(1, 3) e B(5, 3)?
     - Figura: plano_cartesiano
     - A) (3, 0)  **(correta)**
-    - B) (2, 0) (por que está errada: (2, 0) não confere: mais próximo de A.)
-    - C) (4, 0) (por que está errada: (4, 0) não confere: mais próximo de B.)
-    - D) (0, 3) (por que está errada: (0, 3) não confere: não está no eixo x.)
+    - B) (2, 0) (por que está errada: Mais próximo de A.)
+    - C) (4, 0) (por que está errada: Mais próximo de B.)
+    - D) (0, 3) (por que está errada: Não está no eixo x.)
     - Acerto: Exato! O ponto médio de AB tem x = 3, logo (3, 0) está à mesma distância de A e B.
     - Erro: A abscissa deve ser a média entre 1 e 5.
     - Obs.: ____________________
@@ -24990,7 +24990,7 @@ Obs.: ____________________
 
 - [ ] **9G1.1_q056** (múltipla escolha, fácil, contextualizada, fonte: ia) Quando você se olha no espelho, a imagem formada ilustra uma:
     - A) translação (por que está errada: Não há apenas deslizamento.)
-    - B) rotação (por que está errada: rotação não confere: não há giro.)
+    - B) rotação (por que está errada: Não há giro.)
     - C) reflexão  **(correta)**
     - D) redução (por que está errada: O espelho plano não reduz.)
     - Acerto: Isso! O espelho plano realiza uma reflexão.
@@ -25006,7 +25006,7 @@ Obs.: ____________________
 
 - [ ] **9G1.1_q058** (múltipla escolha, fácil, fonte: ia) Qual é o simétrico do ponto (4, 1) em relação ao eixo y?
     - Figura: plano_cartesiano
-    - A) (1, 4) (por que está errada: (1, 4) não confere: isso troca x e y.)
+    - A) (1, 4) (por que está errada: Isso troca x e y.)
     - B) (4, −1) (por que está errada: Isso é reflexão no eixo x.)
     - C) (−4, −1) (por que está errada: Isso é rotação de 180°.)
     - D) (−4, 1)  **(correta)**
@@ -25063,17 +25063,17 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G1.1_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma gaveta que abre em linha reta faz um movimento de:
-    - A) rotação (por que está errada: rotação não confere: a gaveta não gira.)
+    - A) rotação (por que está errada: A gaveta não gira.)
     - B) reflexão (por que está errada: Não há espelhamento.)
     - C) translação  **(correta)**
-    - D) redução (por que está errada: redução não confere: o tamanho não muda.)
+    - D) redução (por que está errada: O tamanho não muda.)
     - Acerto: Correto! Deslizamento em linha reta é translação.
     - Erro: Associe deslizar a translação.
     - Obs.: ____________________
 
 - [ ] **9G1.1_q066** (múltipla escolha, fácil, fonte: ia) Se o ponto P(−2, 3) é refletido sobre o eixo x, para onde ele vai?
     - Figura: plano_cartesiano
-    - A) (3, −2) (por que está errada: (3, −2) não confere: isso troca x e y.)
+    - A) (3, −2) (por que está errada: Isso troca x e y.)
     - B) (2, 3) (por que está errada: Isso é reflexão no eixo y.)
     - C) (2, −3) (por que está errada: Isso é rotação de 180°.)
     - D) (−2, −3)  **(correta)**
@@ -25102,7 +25102,7 @@ Obs.: ____________________
     - A) 5 cm (por que está errada: Somou 2 em vez de multiplicar.)
     - B) 6 cm  **(correta)**
     - C) 9 cm (por que está errada: Elevou ao quadrado (isso vale para área).)
-    - D) 12 cm (por que está errada: 12 cm não confere: multiplicou por 4.)
+    - D) 12 cm (por que está errada: Multiplicou por 4.)
     - Acerto: Isso! Comprimento multiplica pelo fator k: 3·2 = 6 cm.
     - Erro: A resposta correta é 6 cm (Comprimento multiplica pelo fator k: 3·2 = 6 cm).
     - Obs.: ____________________
@@ -25117,8 +25117,8 @@ Obs.: ____________________
 
 - [ ] **9G1.1_q071** (múltipla escolha, média, fonte: ia) O triângulo F foi deslocado para F' seguindo qual vetor de translação (Δx, Δy)?
     - Figura: plano_cartesiano
-    - A) (−3, −2) (por que está errada: (−3, −2) não confere: sinais invertidos.)
-    - B) (+2, +3) (por que está errada: (+2, +3) não confere: inverteu Δx e Δy.)
+    - A) (−3, −2) (por que está errada: Sinais invertidos.)
+    - B) (+2, +3) (por que está errada: Inverteu Δx e Δy.)
     - C) (+3, +2)  **(correta)**
     - D) (+3, −2) (por que está errada: Subiu em y (+2), não desceu.)
     - Acerto: Certo! Cada vértice avançou 3 em x e subiu 2 em y.
@@ -25146,9 +25146,9 @@ Obs.: ____________________
 - [ ] **9G1.1_q074** (múltipla escolha, média, fonte: ia) Se um retângulo tem área 10 cm² e sofre homotetia de fator k = 3, qual será sua nova área?
     - Figura: retangulo
     - A) 90 cm²  **(correta)**
-    - B) 60 cm² (por que está errada: 60 cm² não confere: multiplicou por 6.)
+    - B) 60 cm² (por que está errada: Multiplicou por 6.)
     - C) 30 cm² (por que está errada: Multiplicou por 3 em vez de 3².)
-    - D) 100 cm² (por que está errada: 100 cm² não confere: não é 10².)
+    - D) 100 cm² (por que está errada: Não é 10².)
     - Acerto: Muito bem! Nova área = 10 × 3² = 90 cm².
     - Erro: A resposta correta é 90 cm² (Nova área = 10 × 3² = 90 cm²).
     - Obs.: ____________________
@@ -25163,10 +25163,10 @@ Obs.: ____________________
 
 - [ ] **9G1.1_q076** (múltipla escolha, difícil, fonte: ia) Um polígono regular tem exatamente 8 eixos de simetria. Qual é esse polígono?
     - Figura: poligono
-    - A) Hexágono regular (por que está errada: Hexágono regular não confere: hexágono tem 6.)
+    - A) Hexágono regular (por que está errada: Hexágono tem 6.)
     - B) Octógono regular  **(correta)**
-    - C) Heptágono regular (por que está errada: Heptágono regular não confere: heptágono tem 7.)
-    - D) Eneágono regular (por que está errada: Eneágono regular não confere: eneágono tem 9.)
+    - C) Heptágono regular (por que está errada: Heptágono tem 7.)
+    - D) Eneágono regular (por que está errada: Eneágono tem 9.)
     - Acerto: Brilhante! O número de eixos de simetria de um polígono regular é igual ao número de lados.
     - Erro: A resposta correta é Octógono regular (O número de eixos de simetria de um polígono regular é igual ao número de lados).
     - Obs.: ____________________
@@ -25182,9 +25182,9 @@ Obs.: ____________________
 - [ ] **9G1.1_q078** (múltipla escolha, difícil, fonte: ia) Qual é a distância entre o ponto P(3, 4) e seu simétrico em relação à origem P'(−3, −4)?
     - Figura: plano_cartesiano
     - A) 5 (por que está errada: 5 é a distância até a origem.)
-    - B) 7 (por que está errada: 7 não confere: somou 3 + 4.)
+    - B) 7 (por que está errada: Somou 3 + 4.)
     - C) 10  **(correta)**
-    - D) 14 (por que está errada: 14 não confere: somou Δx + Δy.)
+    - D) 14 (por que está errada: Somou Δx + Δy.)
     - Acerto: Excelente! Δx = 6 e Δy = 8 → d = √(36 + 64) = 10.
     - Erro: Aplique Pitágoras ou dobre a distância até a origem (5 × 2 = 10).
     - Obs.: ____________________
@@ -25468,9 +25468,9 @@ Obs.: ____________________
 - [ ] **9G2.1_q054** (múltipla escolha, fácil, contextualizada, fonte: ia) Voltado para o Sul, ao girar 90° no sentido horário você olha para:
     - Figura: plano_cartesiano
     - A) Leste (por que está errada: Leste é 90° no sentido anti-horário.)
-    - B) Norte (por que está errada: Norte não confere: norte é 180°.)
+    - B) Norte (por que está errada: Norte é 180°.)
     - C) Oeste  **(correta)**
-    - D) Sul (por que está errada: Sul não confere: sul é 0°.)
+    - D) Sul (por que está errada: Sul é 0°.)
     - Acerto: Muito bem! Sentido horário: N → L → S → O.
     - Erro: Acompanhe os ponteiros do relógio.
     - Obs.: ____________________
@@ -25504,9 +25504,9 @@ Obs.: ____________________
 - [ ] **9G2.1_q058** (múltipla escolha, fácil, contextualizada, fonte: ia) Um giro de 45° corresponde a que fração de uma volta completa?
     - Figura: angulo
     - A) 1/8  **(correta)**
-    - B) 1/6 (por que está errada: 1/6 não confere: 1/6 = 60°.)
-    - C) 1/4 (por que está errada: 1/4 não confere: 1/4 = 90°.)
-    - D) 1/12 (por que está errada: 1/12 não confere: 1/12 = 30°.)
+    - B) 1/6 (por que está errada: 1/6 = 60°.)
+    - C) 1/4 (por que está errada: 1/4 = 90°.)
+    - D) 1/12 (por que está errada: 1/12 = 30°.)
     - Acerto: Isso! 360° ÷ 45° = 8 → 1/8 de volta.
     - Erro: A resposta correta é 1/8. 360° ÷ 45° = 8 → 1/8 de volta.
     - Obs.: ____________________
@@ -25522,8 +25522,8 @@ Obs.: ____________________
 - [ ] **9G2.1_q060** (múltipla escolha, fácil, fonte: ia) Em um relógio analógico, de 12h até 3h, quantos graus gira o ponteiro das horas?
     - A) 30° (por que está errada: 30° é apenas 1 hora.)
     - B) 90°  **(correta)**
-    - C) 60° (por que está errada: 60° não confere: 60° são 2 horas.)
-    - D) 180° (por que está errada: 180° não confere: 180° são 6 horas.)
+    - C) 60° (por que está errada: 60° são 2 horas.)
+    - D) 180° (por que está errada: 180° são 6 horas.)
     - Acerto: Exato! 1/4 de volta = 90°.
     - Erro: A resposta correta é 90°. 1/4 de volta = 90°.
     - Obs.: ____________________
@@ -25585,10 +25585,10 @@ Obs.: ____________________
 
 - [ ] **9G2.1_q070** (múltipla escolha, média, fonte: ia) No mapa em malha quadriculada, qual é o deslocamento de A(1, 1) até B(4, 5)?
     - Figura: plano_cartesiano
-    - A) −3 em x, −4 em y (por que está errada: −3 em x, −4 em y não confere: sinais trocados.)
-    - B) +4 em x, +3 em y (por que está errada: +4 em x, +3 em y não confere: inverteu x e y.)
+    - A) −3 em x, −4 em y (por que está errada: Sinais trocados.)
+    - B) +4 em x, +3 em y (por que está errada: Inverteu x e y.)
     - C) +3 em x, +4 em y  **(correta)**
-    - D) +3 em x, −4 em y (por que está errada: +3 em x, −4 em y não confere: subiu em y.)
+    - D) +3 em x, −4 em y (por que está errada: Subiu em y.)
     - Acerto: Correto! (4 − 1, 5 − 1) = (+3, +4).
     - Erro: A resposta correta é +3 em x, +4 em y. (4 − 1, 5 − 1) = (+3, +4).
     - Obs.: ____________________
@@ -25612,9 +25612,9 @@ Obs.: ____________________
 - [ ] **9G2.1_q073** (múltipla escolha, difícil, contextualizada, fonte: ia) Um robô gira 72° para a direita a cada comando. Quantos comandos seguidos ele precisa para dar uma volta completa?
     - Figura: poligono
     - A) 5  **(correta)**
-    - B) 4 (por que está errada: 4 não confere: 4 × 72° = 288°.)
-    - C) 6 (por que está errada: 6 não confere: 6 × 72° = 432°.)
-    - D) 8 (por que está errada: 8 não confere: 8 × 72° = 576°.)
+    - B) 4 (por que está errada: 4 × 72° = 288°.)
+    - C) 6 (por que está errada: 6 × 72° = 432°.)
+    - D) 8 (por que está errada: 8 × 72° = 576°.)
     - Acerto: Excelente! 360° ÷ 72° = 5 comandos.
     - Erro: A resposta correta é 5. 360° ÷ 72° = 5 comandos.
     - Obs.: ____________________
@@ -25631,17 +25631,17 @@ Obs.: ____________________
     - Figura: plano_cartesiano
     - A) Oeste (por que está errada: Oeste é 90° à esquerda.)
     - B) Leste  **(correta)**
-    - C) Sul (por que está errada: Sul não confere: sul é 180°.)
-    - D) Norte (por que está errada: Norte não confere: norte é 0° ou 360°.)
+    - C) Sul (por que está errada: Sul é 180°.)
+    - D) Norte (por que está errada: Norte é 0° ou 360°.)
     - Acerto: Correto! 90° à direita do Norte é o Leste.
     - Erro: A resposta correta é Leste. 90° à direita do Norte é o Leste.
     - Obs.: ____________________
 
-- [ ] **9G2.1_q065** (múltipla escolha, média, contextualizada, fonte: ia) De Norte, uma pessoa faz: +90° horário, +180° e −90° anti-horário. Para onde ela olha no final?
+- [ ] **9G2.1_q065** (múltipla escolha, média, contextualizada, fonte: ia) Partindo do Norte, uma pessoa gira 90° no sentido horário, depois 180° e por fim 90° no sentido anti-horário. Para onde ela olha no final?
     - Figura: plano_cartesiano
     - A) Norte (por que está errada: Soma líquida é 180°.)
-    - B) Leste (por que está errada: Leste não confere: incorreto.)
-    - C) Oeste (por que está errada: Oeste não confere: incorreto.)
+    - B) Leste (por que está errada: O giro líquido é 90° + 180° − 90° = 180°; a partir do Norte, 180° leva ao Sul.)
+    - C) Oeste (por que está errada: O giro líquido é 90° + 180° − 90° = 180°; a partir do Norte, 180° leva ao Sul.)
     - D) Sul  **(correta)**
     - Acerto: Correto! 90° + 180° − 90° = 180° → Sul.
     - Erro: A resposta correta é Sul. 90° + 180° − 90° = 180° → Sul.
@@ -25650,9 +25650,9 @@ Obs.: ____________________
 - [ ] **9G2.1_q067** (múltipla escolha, média, contextualizada, fonte: ia) Um giro de 270° no sentido horário a partir do Norte leva para:
     - Figura: plano_cartesiano
     - A) Oeste  **(correta)**
-    - B) Sul (por que está errada: Sul não confere: sul é 180°.)
+    - B) Sul (por que está errada: Sul é 180°.)
     - C) Leste (por que está errada: Leste é 90° horário.)
-    - D) Norte (por que está errada: Norte não confere: norte é 360°.)
+    - D) Norte (por que está errada: Norte é 360°.)
     - Acerto: Isso! N → L → S → O (270°).
     - Erro: 270° horário equivale a 90° anti-horário.
     - Obs.: ____________________
@@ -25951,17 +25951,17 @@ Obs.: ____________________
 - [ ] **9A1.5_q051** (múltipla escolha, fácil, fonte: ia) Qual par ordenado (x, y) é solução da equação x + y = 7?
     - Figura: tabela
     - A) (2, 5)  **(correta)**
-    - B) (3, 5) (por que está errada: (3, 5) não confere: 3 + 5 = 8, não 7.)
-    - C) (4, 2) (por que está errada: (4, 2) não confere: 4 + 2 = 6, não 7.)
-    - D) (1, 5) (por que está errada: (1, 5) não confere: 1 + 5 = 6, não 7.)
+    - B) (3, 5) (por que está errada: 3 + 5 = 8, não 7.)
+    - C) (4, 2) (por que está errada: 4 + 2 = 6, não 7.)
+    - D) (1, 5) (por que está errada: 1 + 5 = 6, não 7.)
     - Acerto: Correto! 2 + 5 = 7, então (2, 5) satisfaz a equação.
     - Erro: Substitua x e y em x + y e verifique qual soma dá 7.
     - Obs.: ____________________
 
 - [ ] **9A1.5_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Em uma feira, maçãs (x) e peras (y) somam 9 frutas: x + y = 9. Se foram compradas 4 maçãs, quantas peras foram compradas?
-    - A) 4 (por que está errada: 4 não confere: 4 + 4 = 8.)
+    - A) 4 (por que está errada: 4 + 4 = 8.)
     - B) 5  **(correta)**
-    - C) 6 (por que está errada: 6 não confere: 4 + 6 = 10.)
+    - C) 6 (por que está errada: 4 + 6 = 10.)
     - D) 13 (por que está errada: Somou 4 + 9 em vez de subtrair.)
     - Acerto: Isso! 4 + y = 9 dá y = 5 peras.
     - Erro: Substitua x = 4 em x + y = 9 e isole y.
@@ -25986,7 +25986,7 @@ Obs.: ____________________
 - [ ] **9A1.5_q055** (múltipla escolha, fácil, fonte: ia) Observe o ponto A marcado no plano cartesiano. Qual par ordenado representa A?
     - Figura: plano_cartesiano
     - A) (-2, 3) (por que está errada: A está à direita do eixo y, então x é positivo.)
-    - B) (3, 2) (por que está errada: (3, 2) não confere: inverteu x e y.)
+    - B) (3, 2) (por que está errada: Inverteu x e y.)
     - C) (2, 3)  **(correta)**
     - D) (2, -3) (por que está errada: A está acima do eixo x, então y é positivo.)
     - Acerto: Certo! A está em x = 2 e y = 3, logo A = (2, 3).
@@ -26010,8 +26010,8 @@ Obs.: ____________________
 - [ ] **9A1.5_q058** (múltipla escolha, fácil, fonte: ia) Qual dos pontos abaixo está sobre o eixo x (onde y = 0)?
     - Figura: plano_cartesiano
     - A) (0, 5) (por que está errada: (0, 5) está sobre o eixo y.)
-    - B) (1, 5) (por que está errada: (1, 5) não confere: y = 5 ≠ 0.)
-    - C) (5, 5) (por que está errada: (5, 5) não confere: y = 5 ≠ 0.)
+    - B) (1, 5) (por que está errada: y = 5 ≠ 0.)
+    - C) (5, 5) (por que está errada: y = 5 ≠ 0.)
     - D) (5, 0)  **(correta)**
     - Acerto: Exato! Todo ponto sobre o eixo x tem y = 0.
     - Erro: No eixo x, a segunda coordenada (y) é sempre 0.
@@ -26028,9 +26028,9 @@ Obs.: ____________________
 - [ ] **9A1.5_q060** (múltipla escolha, fácil, fonte: ia) Na equação y = x − 3, quando y = 0, qual é o valor de x?
     - Figura: plano_cartesiano
     - A) 3  **(correta)**
-    - B) 0 (por que está errada: 0 não confere: 0 − 3 = −3.)
-    - C) −3 (por que está errada: −3 não confere: −3 − 3 = −6.)
-    - D) 6 (por que está errada: 6 não confere: 6 − 3 = 3.)
+    - B) 0 (por que está errada: 0 − 3 = −3.)
+    - C) −3 (por que está errada: −3 − 3 = −6.)
+    - D) 6 (por que está errada: 6 − 3 = 3.)
     - Acerto: Isso! 0 = x − 3 implica x = 3.
     - Erro: Substitua y = 0 e resolva x − 3 = 0.
     - Obs.: ____________________
@@ -26067,8 +26067,8 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.5_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) A soma de dois números x e y é 12 (x + y = 12). Se y = 7, quanto vale x?
-    - A) 4 (por que está errada: 4 não confere: 4 + 7 = 11.)
-    - B) 6 (por que está errada: 6 não confere: 6 + 7 = 13.)
+    - A) 4 (por que está errada: 4 + 7 = 11.)
+    - B) 6 (por que está errada: 6 + 7 = 13.)
     - C) 5  **(correta)**
     - D) 19 (por que está errada: Somou em vez de subtrair.)
     - Acerto: Muito bem! x = 12 − 7 = 5.
@@ -26085,9 +26085,9 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A1.5_q067** (múltipla escolha, fácil, fonte: ia) Qual par ordenado é solução de y = 3x?
-    - A) (1, 4) (por que está errada: (1, 4) não confere: 3·1 = 3 ≠ 4.)
-    - B) (2, 5) (por que está errada: (2, 5) não confere: 3·2 = 6 ≠ 5.)
-    - C) (3, 6) (por que está errada: (3, 6) não confere: 3·3 = 9 ≠ 6.)
+    - A) (1, 4) (por que está errada: 3·1 = 3 ≠ 4.)
+    - B) (2, 5) (por que está errada: 3·2 = 6 ≠ 5.)
+    - C) (3, 6) (por que está errada: 3·3 = 9 ≠ 6.)
     - D) (2, 6)  **(correta)**
     - Acerto: Certo! Para x = 2, y = 3·2 = 6.
     - Erro: Multiplique x por 3 e confira se dá y.
@@ -26138,10 +26138,10 @@ Obs.: ____________________
 
 - [ ] **9A1.5_q073** (múltipla escolha, média, contextualizada, fonte: ia) Um táxi cobra R$ 6 de bandeirada + R$ 2 por km (y = 2x + 6). Pela tabela, qual é o valor de y para x = 5 km?
     - Figura: tabela
-    - A) R$ 13 (por que está errada: R$ 13 não confere: 2 + 5 + 6 = 13.)
-    - B) R$ 14 (por que está errada: R$ 14 não confere: 2·4 + 6 = 14.)
+    - A) R$ 13 (por que está errada: 2 + 5 + 6 = 13.)
+    - B) R$ 14 (por que está errada: 2·4 + 6 = 14.)
     - C) R$ 16  **(correta)**
-    - D) R$ 18 (por que está errada: R$ 18 não confere: 2·6 + 6 = 18.)
+    - D) R$ 18 (por que está errada: 2·6 + 6 = 18.)
     - Acerto: Exato! y = 2·5 + 6 = 16 reais.
     - Erro: Substitua x = 5 na fórmula y = 2x + 6.
     - Obs.: ____________________
@@ -26476,7 +26476,7 @@ Obs.: ____________________
     - A) crescente (por que está errada: Seria crescente se a > 0.)
     - B) decrescente  **(correta)**
     - C) constante (por que está errada: Seria constante se a = 0.)
-    - D) quadrática (por que está errada: quadrática não confere: não há termo x².)
+    - D) quadrática (por que está errada: Não há termo x².)
     - Acerto: Exato! Como a = −2 < 0, a função é decrescente.
     - Erro: Olhe o sinal do coeficiente que multiplica x.
     - Obs.: ____________________
@@ -26492,7 +26492,7 @@ Obs.: ____________________
 - [ ] **9A1.8_q055** (verdadeiro ou falso, fácil, fonte: ia) A função f(x) = 2x + 5 corta o eixo y no ponto (0, 5).
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! f(0) = 2·0 + 5 = 5.
-    - Erro: A afirmação é verdadeiro (f(0) = 2·0 + 5 = 5).
+    - Erro: A afirmação é verdadeira (f(0) = 2·0 + 5 = 5).
     - Obs.: ____________________
 
 - [ ] **9A1.8_q056** (múltipla escolha, fácil, fonte: ia) Pelo gráfico, a parábola tem concavidade para baixo porque:
@@ -26540,7 +26540,7 @@ Obs.: ____________________
     - A) −2  **(correta)**
     - B) 4 (por que está errada: 4 é o coeficiente angular (inclinação).)
     - C) 2 (por que está errada: Faltou o sinal negativo.)
-    - D) 0 (por que está errada: 0 não confere: f(0) = −2, não 0.)
+    - D) 0 (por que está errada: f(0) = −2, não 0.)
     - Acerto: Certo! b = −2.
     - Erro: Na forma ax + b, o coeficiente linear é b.
     - Obs.: ____________________
@@ -26549,7 +26549,7 @@ Obs.: ____________________
     - Figura: plano_cartesiano
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Como b = 0, f(0) = 0.
-    - Erro: A afirmação é verdadeiro (Como b = 0, f(0) = 0).
+    - Erro: A afirmação é verdadeira (como b = 0, f(0) = 0).
     - Obs.: ____________________
 
 - [ ] **9A1.8_q063** (numérica, fácil, fonte: ia) Qual é o zero (raiz) da função afim f(x) = 2x − 8?
@@ -26563,8 +26563,8 @@ Obs.: ____________________
     - Figura: plano_cartesiano
     - A) decrescente (por que está errada: A reta sobe da esquerda para a direita.)
     - B) crescente  **(correta)**
-    - C) constante (por que está errada: constante não confere: não é horizontal.)
-    - D) quadrática (por que está errada: quadrática não confere: não é curva.)
+    - C) constante (por que está errada: Não é horizontal.)
+    - D) quadrática (por que está errada: Não é curva.)
     - Acerto: Exato! Como y aumenta quando x aumenta, ela é crescente.
     - Erro: Observe o comportamento da reta da esquerda para a direita.
     - Obs.: ____________________
@@ -26572,7 +26572,7 @@ Obs.: ____________________
 - [ ] **9A1.8_q065** (verdadeiro ou falso, fácil, fonte: ia) Na função f(x) = −x² + 4, o vértice é um ponto de máximo.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! Como a = −1 < 0, a parábola abre para baixo e o vértice é o ponto mais alto.
-    - Erro: A afirmação é verdadeiro (Como a = −1 < 0, a parábola abre para baixo e o vértice é o ponto mais alto).
+    - Erro: A afirmação é verdadeira (como a = −1 < 0, a parábola abre para baixo e o vértice é o ponto mais alto).
     - Obs.: ____________________
 
 - [ ] **9A1.8_q066** (numérica, fácil, fonte: ia) Na tabela da função f(x) = x² + 1, qual é o valor de f(2)?
@@ -26595,7 +26595,7 @@ Obs.: ____________________
 - [ ] **9A1.8_q068** (verdadeiro ou falso, fácil, fonte: ia) Uma função quadrática pode ter 0, 1 ou 2 raízes reais.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! A parábola pode não tocar, tocar em 1 ponto ou cortar em 2 pontos o eixo x.
-    - Erro: A afirmação é verdadeiro (A parábola pode não tocar, tocar em 1 ponto ou cortar em 2 pontos o eixo x).
+    - Erro: A afirmação é verdadeira (a parábola pode não tocar, tocar em 1 ponto ou cortar em 2 pontos o eixo x).
     - Obs.: ____________________
 
 - [ ] **9A1.8_q069** (múltipla escolha, fácil, fonte: ia) Pelo gráfico, qual é o ponto mais baixo (vértice) da parábola?
@@ -26647,7 +26647,7 @@ Obs.: ____________________
 - [ ] **9A1.8_q074** (verdadeiro ou falso, média, fonte: ia) A reta f(x) = 2x + 1 e a parábola g(x) = x² não têm ponto em comum no primeiro quadrante.
     - Figura: plano_cartesiano
     - Gabarito: **falso**
-    - Acerto: Falso! Elas se cruzam no ponto (2, 5)? Não: 2²=4 e 2·2+1=5; mas em x ≈ 2,41 elas se cruzam no 1º quadrante.
+    - Acerto: Falso! Igualando x² = 2x + 1, obtemos x = 1 + √2 ≈ 2,41 (com y ≈ 5,83), ponto de encontro no 1º quadrante.
     - Erro: Veja o gráfico: a reta corta a parábola em dois pontos.
     - Obs.: ____________________
 
@@ -26682,7 +26682,7 @@ Obs.: ____________________
 - [ ] **9A1.8_q078** (múltipla escolha, média, fonte: ia) Qual é o eixo de simetria da parábola f(x) = x² − 6x + 5?
     - Figura: plano_cartesiano
     - A) x = 5 (por que está errada: 5 é o corte no eixo y.)
-    - B) x = −3 (por que está errada: x = −3 não confere: sinal invertido.)
+    - B) x = −3 (por que está errada: Sinal invertido.)
     - C) x = 6 (por que está errada: Esqueceu de dividir por 2.)
     - D) x = 3  **(correta)**
     - Acerto: Isso! O eixo de simetria passa pelo vértice: x = −(−6)/2 = 3.
@@ -26699,8 +26699,8 @@ Obs.: ____________________
 - [ ] **9A1.8_q080** (múltipla escolha, média, contextualizada, fonte: ia) A altura de uma bola lançada é h(t) = −t² + 4t (em metros). Pela tabela, em qual instante ela atinge a altura máxima de 4 m?
     - Figura: tabela
     - A) t = 2 s  **(correta)**
-    - B) t = 1 s (por que está errada: t = 1 s não confere: h(1) = 3 m.)
-    - C) t = 3 s (por que está errada: t = 3 s não confere: h(3) = 3 m.)
+    - B) t = 1 s (por que está errada: h(1) = 3 m.)
+    - C) t = 3 s (por que está errada: h(3) = 3 m.)
     - D) t = 4 s (por que está errada: h(4) = 0 m (volta ao chão).)
     - Acerto: Perfeito! Em t = 2 s, h(2) = −4 + 8 = 4 m (vértice).
     - Erro: Procure o maior valor de h(t) na tabela.
@@ -26716,9 +26716,9 @@ Obs.: ____________________
 
 - [ ] **9A1.8_q082** (múltipla escolha, difícil, fonte: ia) Em quais pontos a reta y = x + 2 e a parábola y = x² se cruzam?
     - Figura: plano_cartesiano
-    - A) (−2, 0) e (1, 1) (por que está errada: (−2, 0) e (1, 1) não confere: (−2)² = 4 ≠ 0.)
+    - A) (−2, 0) e (1, 1) (por que está errada: (−2)² = 4 ≠ 0.)
     - B) (−1, 1) e (2, 4)  **(correta)**
-    - C) (0, 2) e (2, 4) (por que está errada: (0, 2) e (2, 4) não confere: 0² = 0 ≠ 2.)
+    - C) (0, 2) e (2, 4) (por que está errada: 0² = 0 ≠ 2.)
     - D) (1, 1) e (2, 4) (por que está errada: Em x = 1, 1 + 2 = 3 ≠ 1.)
     - Acerto: Brilhante! x² = x + 2 → x² − x − 2 = 0 → x = −1 ou x = 2.
     - Erro: Iguale as duas leis e resolva a equação do 2º grau.
@@ -26946,8 +26946,8 @@ Obs.: ____________________
     - Figura: grafico_colunas
     - A) R$ 1.250 (por que está errada: Somou apenas 1 venda.)
     - B) R$ 1.400  **(correta)**
-    - C) R$ 1.350 (por que está errada: R$ 1.350 não confere: somou 3 vendas.)
-    - D) R$ 1.450 (por que está errada: R$ 1.450 não confere: somou 5 vendas.)
+    - C) R$ 1.350 (por que está errada: Somou 3 vendas.)
+    - D) R$ 1.450 (por que está errada: Somou 5 vendas.)
     - Acerto: Isso! 1.200 + 4·50 = 1.400 reais.
     - Erro: Calcule 4 × 50 e some a 1.200.
     - Obs.: ____________________
@@ -26962,7 +26962,7 @@ Obs.: ____________________
 - [ ] **9A2.5_q056** (múltipla escolha, fácil, contextualizada, fonte: ia) Um tanque cheio tem 80 L e perde 4 L por minuto. Qual função descreve o volume V(t)?
     - Figura: tabela
     - A) V(t) = 80 + 4t (por que está errada: Está perdendo água, logo é negativo.)
-    - B) V(t) = 4t − 80 (por que está errada: V(t) = 4t − 80 não confere: começa com +80 L.)
+    - B) V(t) = 4t − 80 (por que está errada: Começa com +80 L.)
     - C) V(t) = 80 − 4t  **(correta)**
     - D) V(t) = 76t (por que está errada: Não se subtrai 80 − 4t como 76t.)
     - Acerto: Exato! Começa em 80 e diminui 4 a cada minuto.
@@ -26978,9 +26978,9 @@ Obs.: ____________________
 
 - [ ] **9A2.5_q058** (múltipla escolha, fácil, contextualizada, fonte: ia) No gráfico, o custo fixo (taxa inicial quando x = 0) é:
     - Figura: plano_cartesiano
-    - A) R$ 8 (por que está errada: R$ 8 não confere: 8 é para x = 6.)
-    - B) R$ 4 (por que está errada: R$ 4 não confere: 4 é para x = 2.)
-    - C) R$ 6 (por que está errada: R$ 6 não confere: 6 é para x = 4.)
+    - A) R$ 8 (por que está errada: 8 é para x = 6.)
+    - B) R$ 4 (por que está errada: 4 é para x = 2.)
+    - C) R$ 6 (por que está errada: 6 é para x = 4.)
     - D) R$ 2  **(correta)**
     - Acerto: Certo! Em x = 0, a reta corta o eixo y em 2.
     - Erro: Leia o valor de y no ponto em que x = 0.
@@ -27017,7 +27017,7 @@ Obs.: ____________________
     - C) d(t) = t/15 (por que está errada: Inverteu multiplicação por divisão.)
     - D) d(t) = 15 − t (por que está errada: Distância aumenta com o tempo.)
     - Acerto: Correto! Distância = velocidade × tempo = 15t.
-    - Erro: A resposta correta é d(t) = 15t (Distância = velocidade × tempo = 15t).
+    - Erro: A resposta correta é d(t) = 15t (distância = velocidade × tempo = 15t).
     - Obs.: ____________________
 
 - [ ] **9A2.5_q063** (numérica, fácil, contextualizada, fonte: ia) Um estacionamento cobra R$ 6 na primeira hora mais R$ 2 por hora extra. Quanto custa ficar 1 + 3 = 4 horas?
@@ -27032,7 +27032,7 @@ Obs.: ____________________
     - A) 20 °C (por que está errada: Subiu apenas 1 hora.)
     - B) 22 °C (por que está errada: Subiu apenas 2 horas.)
     - C) 24 °C  **(correta)**
-    - D) 26 °C (por que está errada: 26 °C não confere: subiu 4 horas.)
+    - D) 26 °C (por que está errada: Subiu 4 horas.)
     - Acerto: Isso! 18 + 2·3 = 24 °C.
     - Erro: A resposta correta é 24 °C (18 + 2·3 = 24 °C).
     - Obs.: ____________________
@@ -27046,9 +27046,9 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.5_q066** (múltipla escolha, fácil, contextualizada, fonte: ia) No modelo V(t) = 100 − 10t, em quanto tempo V(t) chega a zero?
-    - A) 5 (por que está errada: 5 não confere: 100 − 50 = 50.)
-    - B) 20 (por que está errada: 20 não confere: 100 − 200 = −100.)
-    - C) 15 (por que está errada: 15 não confere: 100 − 150 = −50.)
+    - A) 5 (por que está errada: 100 − 50 = 50.)
+    - B) 20 (por que está errada: 100 − 200 = −100.)
+    - C) 15 (por que está errada: 100 − 150 = −50.)
     - D) 10  **(correta)**
     - Acerto: Exato! 100 − 10t = 0 → t = 10.
     - Erro: A resposta correta é 10 (100 − 10t = 0 → t = 10).
@@ -27118,12 +27118,12 @@ Obs.: ____________________
 
 - [ ] **9A2.5_q074** (múltipla escolha, média, contextualizada, fonte: ia) Um reservatório tinha 200 L e após 4 horas está com 120 L, esvaziando em taxa constante. Quantos litros perde por hora?
     - Figura: grafico_linhas
-    - A) 15 L/h (por que está errada: 15 L/h não confere: 15·4 = 60.)
-    - B) 30 L/h (por que está errada: 30 L/h não confere: 30·4 = 120.)
-    - C) 25 L/h (por que está errada: 25 L/h não confere: 25·4 = 100.)
+    - A) 15 L/h (por que está errada: 15·4 = 60.)
+    - B) 30 L/h (por que está errada: 30·4 = 120.)
+    - C) 25 L/h (por que está errada: 25·4 = 100.)
     - D) 20 L/h  **(correta)**
     - Acerto: Correto! Perdeu 80 L em 4 h → 80 ÷ 4 = 20 L/h.
-    - Erro: A resposta correta é 20 L/h (Perdeu 80 L em 4 h → 80 ÷ 4 = 20 L/h).
+    - Erro: A resposta correta é 20 L/h (perdeu 80 L em 4 h → 80 ÷ 4 = 20 L/h).
     - Obs.: ____________________
 
 - [ ] **9A2.5_q075** (numérica, difícil, contextualizada, fonte: ia) Uma fábrica tem custo C(x) = 12x + 300 e receita R(x) = 22x. Quantas peças precisa vender para ter lucro de R$ 500?
@@ -27429,7 +27429,7 @@ Obs.: ____________________
     - A) a = 3, b = 5, c = 2 (por que está errada: Esqueceu o sinal negativo de b.)
     - B) a = 3, b = −5, c = 2  **(correta)**
     - C) a = −5, b = 3, c = 2 (por que está errada: a multiplica x², não x.)
-    - D) a = 3, b = 2, c = −5 (por que está errada: a = 3, b = 2, c = −5 não confere: inverteu b e c.)
+    - D) a = 3, b = 2, c = −5 (por que está errada: Inverteu b e c.)
     - Acerto: Exato! a = 3 (junto de x²), b = −5 (junto de x) e c = 2 (termo independente).
     - Erro: Observe os sinais que acompanham x², x e o número isolado.
     - Obs.: ____________________
@@ -27536,7 +27536,7 @@ Obs.: ____________________
     - A) x² + 5x − 6 = 0 (por que está errada: O termo x·(−5) é −5x.)
     - B) x² − 5x + 6 = 0 (por que está errada: Ao passar 6 para a esquerda, ele vira −6.)
     - C) x² − 5x − 6 = 0  **(correta)**
-    - D) 2x − 5 = 6 (por que está errada: 2x − 5 = 6 não confere: x·x é x², não 2x.)
+    - D) 2x − 5 = 6 (por que está errada: x·x é x², não 2x.)
     - Acerto: Exato! x² − 5x = 6 → x² − 5x − 6 = 0.
     - Erro: Aplique a distributiva e passe 6 para o lado esquerdo.
     - Obs.: ____________________
@@ -27622,7 +27622,7 @@ Obs.: ____________________
     - Figura: tabela
     - A) 2x² − 5x − 2 = 0 (por que está errada: 3 − 1 = +2, não −2.)
     - B) 2x² + 5x + 2 = 0 (por que está errada: 5x passa negativo.)
-    - C) 2x² − 5x + 4 = 0 (por que está errada: 2x² − 5x + 4 = 0 não confere: 3 − 1 = 2, não 4.)
+    - C) 2x² − 5x + 4 = 0 (por que está errada: 3 − 1 = 2, não 4.)
     - D) 2x² − 5x + 2 = 0  **(correta)**
     - Acerto: Isso! 2x² − 5x + 3 − 1 = 0 → 2x² − 5x + 2 = 0.
     - Erro: Traga todos os termos para o lado esquerdo invertendo o sinal.
@@ -27950,7 +27950,7 @@ Obs.: ____________________
     - A) −5 e 0 (por que está errada: −5 colocado em x² − 5x dá 25 + 25 = 50 ≠ 0.)
     - B) 0 e 5  **(correta)**
     - C) −5 e 5 (por que está errada: Fatorando, sai x(x − 5) = 0.)
-    - D) 1 e 5 (por que está errada: 1 e 5 não confere: 1² − 5 = −4 ≠ 0.)
+    - D) 1 e 5 (por que está errada: 1² − 5 = −4 ≠ 0.)
     - Acerto: Certo! x(x − 5) = 0 dá x = 0 ou x = 5.
     - Erro: Coloque x em evidência e iguale cada fator a zero.
     - Obs.: ____________________
@@ -28002,7 +28002,7 @@ Obs.: ____________________
     - A) −3 e 3  **(correta)**
     - B) −9 e 9 (por que está errada: Esqueceu de tirar a raiz quadrada de 9.)
     - C) apenas 3 (por que está errada: Faltou a raiz negativa −3.)
-    - D) 0 e 9 (por que está errada: 0 e 9 não confere: 2·9² = 162 ≠ 18.)
+    - D) 0 e 9 (por que está errada: 2·9² = 162 ≠ 18.)
     - Acerto: Exato! x² = 9 → x = ±3.
     - Erro: Divida por 2 primeiro e depois tire a raiz quadrada.
     - Obs.: ____________________
@@ -28018,8 +28018,8 @@ Obs.: ____________________
 - [ ] **9A1.7_q061** (múltipla escolha, fácil, fonte: ia) Qual das equações abaixo tem raízes −1 e 1?
     - A) x² + 1 = 0 (por que está errada: Essa não tem raízes reais.)
     - B) x² − 1 = 0  **(correta)**
-    - C) x² − 2x = 0 (por que está errada: x² − 2x = 0 não confere: raízes são 0 e 2.)
-    - D) x² − 1 = 1 (por que está errada: x² − 1 = 1 não confere: raízes são ±√2.)
+    - C) x² − 2x = 0 (por que está errada: Raízes são 0 e 2.)
+    - D) x² − 1 = 1 (por que está errada: Raízes são ±√2.)
     - Acerto: Muito bem! (±1)² − 1 = 0.
     - Erro: Teste x = 1 e x = −1 nas opções.
     - Obs.: ____________________
@@ -28034,7 +28034,7 @@ Obs.: ____________________
 
 - [ ] **9A1.7_q063** (múltipla escolha, fácil, fonte: ia) As raízes de x² − 100 = 0 são:
     - Figura: reta_numerica
-    - A) 0 e 10 (por que está errada: 0 e 10 não confere: 0 não é raiz.)
+    - A) 0 e 10 (por que está errada: 0 não é raiz.)
     - B) −50 e 50 (por que está errada: Dividiu por 2 em vez de tirar a raiz.)
     - C) −10 e 10  **(correta)**
     - D) apenas 10 (por que está errada: Esqueceu a raiz negativa.)
@@ -28080,10 +28080,10 @@ Obs.: ____________________
 
 - [ ] **9A1.7_q068** (múltipla escolha, média, fonte: ia) Quantas raízes reais possui x² + 4x + 5 = 0?
     - Figura: plano_cartesiano
-    - A) 1 (por que está errada: 1 não confere: δ não é zero.)
+    - A) 1 (por que está errada: Δ não é zero.)
     - B) Nenhuma  **(correta)**
     - C) 2 (por que está errada: Δ = 16 − 20 = −4 < 0.)
-    - D) Infinitas (por que está errada: Infinitas não confere: não é identidade.)
+    - D) Infinitas (por que está errada: Não é identidade.)
     - Acerto: Muito bem! Δ = 4² − 4·1·5 = −4 < 0, sem raízes reais.
     - Erro: Calcule Δ = b² − 4ac e veja o sinal.
     - Obs.: ____________________
@@ -28100,7 +28100,7 @@ Obs.: ____________________
 - [ ] **9A1.7_q070** (múltipla escolha, média, fonte: ia) As raízes de 2x² − 6x = 0 são:
     - Figura: reta_numerica
     - A) −3 e 3 (por que está errada: 2·(−3)² − 6·(−3) = 36 ≠ 0.)
-    - B) 0 e 6 (por que está errada: 0 e 6 não confere: 6 ÷ 2 = 3.)
+    - B) 0 e 6 (por que está errada: 6 ÷ 2 = 3.)
     - C) 0 e 3  **(correta)**
     - D) 2 e 3 (por que está errada: Fatore 2x(x − 3) = 0.)
     - Acerto: Isso! 2x(x − 3) = 0 → x = 0 ou x = 3.
@@ -28118,9 +28118,9 @@ Obs.: ____________________
 
 - [ ] **9A1.7_q072** (múltipla escolha, média, fonte: ia) Quais são as raízes de x² − 8x + 15 = 0?
     - Figura: tabela
-    - A) 2 e 6 (por que está errada: 2 e 6 não confere: produto seria 12.)
-    - B) −3 e −5 (por que está errada: −3 e −5 não confere: soma seria −8.)
-    - C) 1 e 15 (por que está errada: 1 e 15 não confere: soma seria 16.)
+    - A) 2 e 6 (por que está errada: Produto seria 12.)
+    - B) −3 e −5 (por que está errada: Soma seria −8.)
+    - C) 1 e 15 (por que está errada: Soma seria 16.)
     - D) 3 e 5  **(correta)**
     - Acerto: Perfeito! 3 + 5 = 8 e 3·5 = 15.
     - Erro: Procure dois números cuja soma é 8 e o produto é 15.
@@ -28139,7 +28139,7 @@ Obs.: ____________________
     - A) −2 e 2  **(correta)**
     - B) −4 e 4 (por que está errada: Faltou tirar a raiz quadrada de 4.)
     - C) 0 e 4 (por que está errada: 3·0² − 12 = −12 ≠ 0.)
-    - D) −6 e 6 (por que está errada: −6 e 6 não confere: 3·6² = 108 ≠ 12.)
+    - D) −6 e 6 (por que está errada: 3·6² = 108 ≠ 12.)
     - Acerto: Certo! x² = 4 → x = ±2.
     - Erro: Divida por 3 e tire a raiz quadrada.
     - Obs.: ____________________
@@ -28445,9 +28445,9 @@ Obs.: ____________________
 
 - [ ] **9A2.4_q052** (múltipla escolha, fácil, fonte: ia) O quadrado de um número positivo somado a 5 é igual a 30. Que número é esse?
     - A) 5  **(correta)**
-    - B) 4 (por que está errada: 4 não confere: 4² + 5 = 21.)
-    - C) 6 (por que está errada: 6 não confere: 6² + 5 = 41.)
-    - D) 7 (por que está errada: 7 não confere: 7² + 5 = 54.)
+    - B) 4 (por que está errada: 4² + 5 = 21.)
+    - C) 6 (por que está errada: 6² + 5 = 41.)
+    - D) 7 (por que está errada: 7² + 5 = 54.)
     - Acerto: Exato! x² = 25 → x = 5.
     - Erro: Subtraia 5 de 30 e extraia a raiz quadrada.
     - Obs.: ____________________
@@ -28455,7 +28455,7 @@ Obs.: ____________________
 - [ ] **9A2.4_q053** (verdadeiro ou falso, fácil, contextualizada, fonte: ia) Se o lado de um quadrado dobra, sua área também dobra.
     - Gabarito: **falso**
     - Acerto: Falso! A área é multiplicada por 4, pois (2L)² = 4L².
-    - Erro: A afirmação é falso (A área é multiplicada por 4, pois (2L)² = 4L²).
+    - Erro: A afirmação é falsa (a área é multiplicada por 4, pois (2L)² = 4L²).
     - Obs.: ____________________
 
 - [ ] **9A2.4_q054** (numérica, fácil, contextualizada, fonte: ia) Um terreno quadrado tem área de 121 m². Qual é a medida do seu lado?
@@ -28468,9 +28468,9 @@ Obs.: ____________________
 
 - [ ] **9A2.4_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) O dobro do quadrado de um número positivo é 50. Qual é esse número?
     - Figura: tabela
-    - A) 4 (por que está errada: 4 não confere: 2·4² = 32.)
+    - A) 4 (por que está errada: 2·4² = 32.)
     - B) 5  **(correta)**
-    - C) 10 (por que está errada: 10 não confere: 2·10² = 200.)
+    - C) 10 (por que está errada: 2·10² = 200.)
     - D) 25 (por que está errada: 25 é x², falta tirar a raiz.)
     - Acerto: Isso! 2x² = 50 → x² = 25 → x = 5.
     - Erro: Divida 50 por 2 e depois tire a raiz.
@@ -28488,7 +28488,7 @@ Obs.: ____________________
     - A) 6 m (por que está errada: 6 m é apenas um lado.)
     - B) 12 m (por que está errada: 12 m é apenas 2 lados.)
     - C) 24 m  **(correta)**
-    - D) 36 m (por que está errada: 36 m não confere: 36 m² é a área.)
+    - D) 36 m (por que está errada: 36 m² é a área.)
     - Acerto: Exato! Lado = √36 = 6 m; perímetro = 4·6 = 24 m.
     - Erro: Primeiro ache o lado e depois multiplique por 4.
     - Obs.: ____________________
@@ -28508,9 +28508,9 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q060** (múltipla escolha, fácil, fonte: ia) Qual número positivo multiplicado por ele mesmo dá 144?
-    - A) 11 (por que está errada: 11 não confere: 11² = 121.)
-    - B) 14 (por que está errada: 14 não confere: 14² = 196.)
-    - C) 13 (por que está errada: 13 não confere: 13² = 169.)
+    - A) 11 (por que está errada: 11² = 121.)
+    - B) 14 (por que está errada: 14² = 196.)
+    - C) 13 (por que está errada: 13² = 169.)
     - D) 12  **(correta)**
     - Acerto: Certo! 12² = 144.
     - Erro: Teste os quadrados de 11 a 14.
@@ -28527,15 +28527,15 @@ Obs.: ____________________
 - [ ] **9A2.4_q062** (verdadeiro ou falso, fácil, fonte: ia) Os números 5 e 6 satisfazem x(x + 1) = 30.
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! 5 × 6 = 30.
-    - Erro: A afirmação é verdadeiro (5 × 6 = 30).
+    - Erro: A afirmação é verdadeira (5 × 6 = 30).
     - Obs.: ____________________
 
 - [ ] **9A2.4_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Um jardim retangular tem comprimento igual ao dobro da largura (2x e x) e área 32 m². Quanto mede a largura?
     - Figura: retangulo
     - A) 4 m  **(correta)**
     - B) 8 m (por que está errada: 8 m é o comprimento.)
-    - C) 16 m (por que está errada: 16 m não confere: 16 é x².)
-    - D) 6 m (por que está errada: 6 m não confere: 2·6² = 72 ≠ 32.)
+    - C) 16 m (por que está errada: 16 é x².)
+    - D) 6 m (por que está errada: 2·6² = 72 ≠ 32.)
     - Acerto: Muito bem! 2x² = 32 → x² = 16 → x = 4 m.
     - Erro: A resposta correta é 4 m (2x² = 32 → x² = 16 → x = 4 m).
     - Obs.: ____________________
@@ -28547,12 +28547,12 @@ Obs.: ____________________
     - Erro: Some 9 a 16 e tire a raiz.
     - Obs.: ____________________
 
-- [ ] **9A2.4_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Um triplo do quadrado de um número positivo é 27. Qual é o número?
+- [ ] **9A2.4_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) O triplo do quadrado de um número positivo é 27. Qual é o número?
     - Figura: tabela
-    - A) 6 (por que está errada: 6 não confere: 3·6² = 108.)
+    - A) 6 (por que está errada: 3·6² = 108.)
     - B) 3  **(correta)**
     - C) 9 (por que está errada: 9 é x², falta tirar a raiz.)
-    - D) 1 (por que está errada: 1 não confere: 3·1² = 3.)
+    - D) 1 (por que está errada: 3·1² = 3.)
     - Acerto: Correto! 3x² = 27 → x² = 9 → x = 3.
     - Erro: Divida 27 por 3 e tire a raiz.
     - Obs.: ____________________
@@ -28566,10 +28566,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q067** (múltipla escolha, fácil, contextualizada, fonte: ia) O produto de dois números positivos consecutivos é 42. Qual é o maior?
-    - A) 6 (por que está errada: 6 não confere: 6 é o menor.)
-    - B) 8 (por que está errada: 8 não confere: 7·8 = 56.)
+    - A) 6 (por que está errada: 6 é o menor.)
+    - B) 8 (por que está errada: 7·8 = 56.)
     - C) 7  **(correta)**
-    - D) 21 (por que está errada: 21 não confere: dividiu por 2.)
+    - D) 21 (por que está errada: Dividiu por 2.)
     - Acerto: Isso! 6 × 7 = 42; o maior é 7.
     - Erro: Fatore 42 em dois inteiros seguidos.
     - Obs.: ____________________
@@ -28583,8 +28583,8 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9A2.4_q069** (múltipla escolha, fácil, fonte: ia) Qual é o menor número inteiro positivo cujo quadrado é maior que 30?
-    - A) 5 (por que está errada: 5 não confere: 5² = 25 ≤ 30.)
-    - B) 4 (por que está errada: 4 não confere: 4² = 16.)
+    - A) 5 (por que está errada: 5² = 25 ≤ 30.)
+    - B) 4 (por que está errada: 4² = 16.)
     - C) 7 (por que está errada: 7² = 49, mas 6² = 36 já passa de 30.)
     - D) 6  **(correta)**
     - Acerto: Exato! 5² = 25 e 6² = 36 > 30.
@@ -28602,9 +28602,9 @@ Obs.: ____________________
 - [ ] **9A2.4_q071** (múltipla escolha, média, contextualizada, fonte: ia) A soma de dois números é 12 e o produto é 35. Quais são esses números?
     - Figura: tabela
     - A) 5 e 7  **(correta)**
-    - B) 4 e 8 (por que está errada: 4 e 8 não confere: 4·8 = 32.)
-    - C) 3 e 9 (por que está errada: 3 e 9 não confere: 3·9 = 27.)
-    - D) 6 e 6 (por que está errada: 6 e 6 não confere: 6·6 = 36.)
+    - B) 4 e 8 (por que está errada: 4·8 = 32.)
+    - C) 3 e 9 (por que está errada: 3·9 = 27.)
+    - D) 6 e 6 (por que está errada: 6·6 = 36.)
     - Acerto: Correto! 5 + 7 = 12 e 5·7 = 35.
     - Erro: Resolva x² − 12x + 35 = 0.
     - Obs.: ____________________
@@ -28621,8 +28621,8 @@ Obs.: ____________________
     - Figura: plano_cartesiano
     - A) 3 s (por que está errada: 3 s é o instante da altura máxima.)
     - B) 6 s  **(correta)**
-    - C) 9 s (por que está errada: 9 s não confere: h(9) = −27.)
-    - D) 12 s (por que está errada: 12 s não confere: h(12) = −72.)
+    - C) 9 s (por que está errada: h(9) = −27.)
+    - D) 12 s (por que está errada: h(12) = −72.)
     - Acerto: Isso! −t(t − 6) = 0 → t = 6 s.
     - Erro: Resolva −t² + 6t = 0 para t > 0.
     - Obs.: ____________________
@@ -28637,10 +28637,10 @@ Obs.: ____________________
 
 - [ ] **9A2.4_q075** (múltipla escolha, média, contextualizada, fonte: ia) A soma dos quadrados de dois números naturais consecutivos é 25. Quais são esses números?
     - Figura: tabela
-    - A) 2 e 3 (por que está errada: 2 e 3 não confere: 4 + 9 = 13.)
-    - B) 4 e 5 (por que está errada: 4 e 5 não confere: 16 + 25 = 41.)
+    - A) 2 e 3 (por que está errada: 4 + 9 = 13.)
+    - B) 4 e 5 (por que está errada: 16 + 25 = 41.)
     - C) 3 e 4  **(correta)**
-    - D) 1 e 2 (por que está errada: 1 e 2 não confere: 1 + 4 = 5.)
+    - D) 1 e 2 (por que está errada: 1 + 4 = 5.)
     - Acerto: Muito bem! 3² + 4² = 9 + 16 = 25.
     - Erro: Monte x² + (x + 1)² = 25.
     - Obs.: ____________________
@@ -28671,7 +28671,7 @@ Obs.: ____________________
     - Erro: Fatore (x − 7)(x + 2) = 0.
     - Obs.: ____________________
 
-- [ ] **9A2.4_q079** (numérica, difícil, contextualizada, fonte: ia) Um foto quadrada de lado x ganha uma moldura de 2 cm em toda a volta, chegando a uma área total de 144 cm². Quanto mede o lado da foto?
+- [ ] **9A2.4_q079** (numérica, difícil, contextualizada, fonte: ia) Uma foto quadrada de lado x ganha uma moldura de 2 cm em toda a volta, chegando a uma área total de 144 cm². Quanto mede o lado da foto?
     - Figura: retangulo
     - Resposta: **8**
     - Erro previsto 10: Descontou apenas 2 cm em vez de 4 cm (2 de cada lado).
@@ -28685,7 +28685,7 @@ Obs.: ____________________
     - A) 34 m  **(correta)**
     - B) 28 m (por que está errada: Errou a multiplicação de 17 por 2.)
     - C) 24 m (por que está errada: Confira: 5 + 12 = 17, dobro = 34.)
-    - D) 38 m (por que está errada: 38 m não confere: não é 38.)
+    - D) 38 m (por que está errada: Com lados 5 m e 12 m, o perímetro é 2·(5 + 12) = 34 m, não 38 m.)
     - Acerto: Brilhante! x(x + 7) = 60 → x = 5 e x + 7 = 12; perímetro = 2(5 + 12) = 34 m.
     - Erro: Resolva x² + 7x − 60 = 0 e calcule 2(b + h).
     - Obs.: ____________________
@@ -28700,10 +28700,10 @@ Obs.: ____________________
 
 - [ ] **9A2.4_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) Um polígono convexo tem 20 diagonais. Quantos lados ele possui?
     - Figura: poligono
-    - A) 7 (por que está errada: 7 não confere: heptágono tem 14.)
+    - A) 7 (por que está errada: Heptágono tem 14.)
     - B) 8  **(correta)**
-    - C) 9 (por que está errada: 9 não confere: eneágono tem 27.)
-    - D) 10 (por que está errada: 10 não confere: decágono tem 35.)
+    - C) 9 (por que está errada: Eneágono tem 27.)
+    - D) 10 (por que está errada: Decágono tem 35.)
     - Acerto: Excelente! n(n − 3)/2 = 20 → n² − 3n − 40 = 0 → n = 8 (octógono).
     - Erro: Multiplique 20 por 2 e resolva n² − 3n − 40 = 0.
     - Obs.: ____________________
@@ -28931,8 +28931,8 @@ Obs.: ____________________
 - [ ] **9G2.2_q051** (múltipla escolha, fácil, contextualizada, fonte: ia) Um marceneiro tem três ripas de madeira e quer montar uma moldura triangular sem cortá-las. Qual trio de medidas permite fechar o triângulo?
     - Figura: triangulo
     - A) 3, 4 e 5  **(correta)**
-    - B) 1, 2 e 5 (por que está errada: 1, 2 e 5 não confere: 1 + 2 = 3 < 5.)
-    - C) 2, 2 e 5 (por que está errada: 2, 2 e 5 não confere: 2 + 2 = 4 < 5.)
+    - B) 1, 2 e 5 (por que está errada: 1 + 2 = 3 < 5.)
+    - C) 2, 2 e 5 (por que está errada: 2 + 2 = 4 < 5.)
     - D) 1, 3 e 4 (por que está errada: 1 + 3 = 4 (não é estritamente maior).)
     - Acerto: Correto! 3 + 4 = 7 > 5.
     - Erro: A soma dos dois menores lados deve ser maior que o maior lado.
@@ -28965,7 +28965,7 @@ Obs.: ____________________
     - Figura: triangulo
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! 5 + 5 = 10 > 5 (triângulo equilátero).
-    - Erro: A afirmação é verdadeiro. 5 + 5 = 10 > 5 (triângulo equilátero).
+    - Erro: A afirmação é verdadeira. 5 + 5 = 10 > 5 (triângulo equilátero).
     - Obs.: ____________________
 
 - [ ] **9G2.2_q056** (numérica, fácil, fonte: ia) Dois lados de um triângulo medem 3 cm e 4 cm. O terceiro lado deve ser menor que quantos cm?
@@ -28977,10 +28977,10 @@ Obs.: ____________________
 
 - [ ] **9G2.2_q057** (múltipla escolha, fácil, fonte: ia) Qual trio NÃO forma um triângulo?
     - Figura: tabela
-    - A) 5, 5 e 5 (por que está errada: 5, 5 e 5 não confere: 5 + 5 > 5.)
-    - B) 6, 8 e 10 (por que está errada: 6, 8 e 10 não confere: 6 + 8 > 10.)
+    - A) 5, 5 e 5 (por que está errada: 5 + 5 > 5.)
+    - B) 6, 8 e 10 (por que está errada: 6 + 8 > 10.)
     - C) 2, 4 e 7  **(correta)**
-    - D) 4, 5 e 6 (por que está errada: 4, 5 e 6 não confere: 4 + 5 > 6.)
+    - D) 4, 5 e 6 (por que está errada: 4 + 5 > 6.)
     - Acerto: Muito bem! 2 + 4 = 6 < 7.
     - Erro: A resposta correta é 2, 4 e 7. 2 + 4 = 6 < 7.
     - Obs.: ____________________
@@ -29001,9 +29001,9 @@ Obs.: ____________________
 
 - [ ] **9G2.2_q060** (múltipla escolha, fácil, fonte: ia) O conjunto 7, 7 e 10 forma um triângulo?
     - Figura: triangulo
-    - A) Sim, retângulo (por que está errada: Sim, retângulo não confere: 49 + 49 ≠ 100.)
-    - B) Sim, equilátero (por que está errada: Sim, equilátero não confere: 10 ≠ 7.)
-    - C) Não forma (por que está errada: Não forma não confere: 7 + 7 = 14 > 10.)
+    - A) Sim, retângulo (por que está errada: 49 + 49 ≠ 100.)
+    - B) Sim, equilátero (por que está errada: 10 ≠ 7.)
+    - C) Não forma (por que está errada: 7 + 7 = 14 > 10.)
     - D) Sim, isósceles  **(correta)**
     - Acerto: Correto! 7 + 7 > 10 e dois lados são iguais.
     - Erro: Verifique a desigualdade triangular.
@@ -29026,8 +29026,8 @@ Obs.: ____________________
 - [ ] **9G2.2_q063** (múltipla escolha, fácil, fonte: ia) É possível formar um triângulo com lados 10, 4 e 4?
     - Figura: tabela
     - A) Não  **(correta)**
-    - B) Sim (por que está errada: Sim não confere: 4 + 4 = 8 < 10.)
-    - C) Apenas se for retângulo (por que está errada: Apenas se for retângulo não confere: não fecha.)
+    - B) Sim (por que está errada: 4 + 4 = 8 < 10.)
+    - C) Apenas se for retângulo (por que está errada: Não fecha.)
     - D) Apenas se for equilátero (por que está errada: Lados são diferentes.)
     - Acerto: Isso! 4 + 4 = 8 < 10, não alcançam um ao outro.
     - Erro: A resposta correta é Não. 4 + 4 = 8 < 10, não alcançam um ao outro.
@@ -29037,7 +29037,7 @@ Obs.: ____________________
     - Figura: triangulo
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! 6 + 6 = 12 > 11.
-    - Erro: A afirmação é verdadeiro. 6 + 6 = 12 > 11.
+    - Erro: A afirmação é verdadeira. 6 + 6 = 12 > 11.
     - Obs.: ____________________
 
 - [ ] **9G2.2_q065** (numérica, fácil, fonte: ia) Qual é o menor valor inteiro possível para o terceiro lado de um triângulo cujos outros dois lados medem 4 e 9?
@@ -29060,7 +29060,7 @@ Obs.: ____________________
 - [ ] **9G2.2_q067** (verdadeiro ou falso, fácil, fonte: ia) Os lados 1, 1 e 3 formam um triângulo.
     - Gabarito: **falso**
     - Acerto: Falso! 1 + 1 = 2 < 3.
-    - Erro: A afirmação é falso. 1 + 1 = 2 < 3.
+    - Erro: A afirmação é falsa. 1 + 1 = 2 < 3.
     - Obs.: ____________________
 
 - [ ] **9G2.2_q068** (numérica, fácil, fonte: ia) Com lados 5, 5 e x (inteiro), qual é o maior valor possível para x?
@@ -29072,10 +29072,10 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9G2.2_q069** (múltipla escolha, fácil, fonte: ia) Qual trio de lados abaixo forma um triângulo?
-    - A) 1, 5 e 7 (por que está errada: 1, 5 e 7 não confere: 1 + 5 = 6 < 7.)
-    - B) 2, 6 e 9 (por que está errada: 2, 6 e 9 não confere: 2 + 6 = 8 < 9.)
+    - A) 1, 5 e 7 (por que está errada: 1 + 5 = 6 < 7.)
+    - B) 2, 6 e 9 (por que está errada: 2 + 6 = 8 < 9.)
     - C) 4, 7 e 10  **(correta)**
-    - D) 3, 3 e 8 (por que está errada: 3, 3 e 8 não confere: 3 + 3 = 6 < 8.)
+    - D) 3, 3 e 8 (por que está errada: 3 + 3 = 6 < 8.)
     - Acerto: Certo! 4 + 7 = 11 > 10.
     - Erro: Confira a soma dos dois menores em cada opção.
     - Obs.: ____________________
@@ -29084,7 +29084,7 @@ Obs.: ____________________
     - Figura: triangulo
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! 8 + 8 = 16 > 8.
-    - Erro: A afirmação é verdadeiro. 8 + 8 = 16 > 8.
+    - Erro: A afirmação é verdadeira. 8 + 8 = 16 > 8.
     - Obs.: ____________________
 
 - [ ] **9G2.2_q071** (múltipla escolha, média, fonte: ia) Dois lados de um triângulo medem 5 cm e 9 cm. Qual intervalo contém todas as medidas possíveis do terceiro lado x?
@@ -29108,9 +29108,9 @@ Obs.: ____________________
 - [ ] **9G2.2_q073** (múltipla escolha, média, fonte: ia) Se os lados de um triângulo são x, 6 e 10, qual dos valores abaixo não pode ser x?
     - Figura: tabela
     - A) 17  **(correta)**
-    - B) 8 (por que está errada: 8 não confere: 6 + 8 = 14 > 10.)
-    - C) 15 (por que está errada: 15 não confere: 6 + 10 = 16 > 15.)
-    - D) 5 (por que está errada: 5 não confere: 5 + 6 = 11 > 10.)
+    - B) 8 (por que está errada: Com x = 8, temos 6 + 8 = 14 > 10 (forma triângulo).)
+    - C) 15 (por que está errada: Com x = 15, temos 6 + 10 = 16 > 15 (forma triângulo).)
+    - D) 5 (por que está errada: Com x = 5, temos 5 + 6 = 11 > 10 (forma triângulo).)
     - Acerto: Isso! Com x = 17, 6 + 10 = 16 < 17.
     - Erro: O intervalo válido é 4 < x < 16.
     - Obs.: ____________________
@@ -29127,7 +29127,7 @@ Obs.: ____________________
     - Figura: triangulo
     - Gabarito: **verdadeiro**
     - Acerto: Verdadeiro! 8 + 8 = 16 > 15.
-    - Erro: A afirmação é verdadeiro. 8 + 8 = 16 > 15.
+    - Erro: A afirmação é verdadeira. 8 + 8 = 16 > 15.
     - Obs.: ____________________
 
 - [ ] **9G2.2_q076** (numérica, média, fonte: ia) Um triângulo tem dois lados medindo 6 cm e 10 cm. Qual é o maior perímetro inteiro possível para esse triângulo?
@@ -29142,8 +29142,8 @@ Obs.: ____________________
     - Figura: triangulo
     - A) 16 (por que está errada: Se x = 3, 5 + 3 = 8 não fecha.)
     - B) 17  **(correta)**
-    - C) 18 (por que está errada: 18 não confere: x = 4 já fecha.)
-    - D) 19 (por que está errada: 19 não confere: não é o menor.)
+    - C) 18 (por que está errada: x = 4 já fecha.)
+    - D) 19 (por que está errada: Não é o menor.)
     - Acerto: Exato! Menor x inteiro = 4 → perímetro = 5 + 8 + 4 = 17.
     - Erro: x > 8 − 5 = 3 → mínimo inteiro é 4.
     - Obs.: ____________________
@@ -29158,10 +29158,10 @@ Obs.: ____________________
 
 - [ ] **9G2.2_q079** (múltipla escolha, média, fonte: ia) Um arame de 12 cm será dobrado para formar um triângulo de lados inteiros. Qual trio abaixo funciona?
     - Figura: triangulo
-    - A) 1, 5 e 6 (por que está errada: 1, 5 e 6 não confere: 1 + 5 = 6.)
-    - B) 2, 4 e 6 (por que está errada: 2, 4 e 6 não confere: 2 + 4 = 6.)
+    - A) 1, 5 e 6 (por que está errada: 1 + 5 = 6.)
+    - B) 2, 4 e 6 (por que está errada: 2 + 4 = 6.)
     - C) 3, 4 e 5  **(correta)**
-    - D) 2, 2 e 8 (por que está errada: 2, 2 e 8 não confere: 2 + 2 = 4 < 8.)
+    - D) 2, 2 e 8 (por que está errada: 2 + 2 = 4 < 8.)
     - Acerto: Isso! 3 + 4 + 5 = 12 e 3 + 4 > 5.
     - Erro: Confira soma = 12 e desigualdade triangular.
     - Obs.: ____________________
@@ -29428,8 +29428,8 @@ Obs.: ____________________
     - Figura: grafico_setores
     - A) qualitativa nominal  **(correta)**
     - B) qualitativa ordinal (por que está errada: Não há ordem natural entre ônibus, pé e carro.)
-    - C) quantitativa discreta (por que está errada: quantitativa discreta não confere: não é número.)
-    - D) quantitativa contínua (por que está errada: quantitativa contínua não confere: não é número.)
+    - C) quantitativa discreta (por que está errada: Não é número.)
+    - D) quantitativa contínua (por que está errada: Não é número.)
     - Acerto: Correto! São categorias sem ordenação: qualitativa nominal.
     - Erro: Meio de transporte é uma variável qualitativa nominal.
     - Obs.: ____________________
@@ -29466,16 +29466,16 @@ Obs.: ____________________
 
 - [ ] **9E1.1_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico mostra o número de filhos por família em uma pesquisa. Quantas famílias responderam à pesquisa (tamanho da amostra)?
     - Figura: grafico_colunas
-    - A) 30 (por que está errada: 30 não confere: soma incompleta.)
+    - A) 30 (por que está errada: Soma incompleta.)
     - B) 50  **(correta)**
-    - C) 40 (por que está errada: 40 não confere: soma incompleta.)
-    - D) 60 (por que está errada: 60 não confere: soma maior.)
+    - C) 40 (por que está errada: Soma incompleta.)
+    - D) 60 (por que está errada: Soma maior.)
     - Acerto: Correto! 10 + 20 + 15 + 5 = 50 famílias.
     - Erro: Somando as frequências das 4 barras: 50 famílias.
     - Obs.: ____________________
 
 - [ ] **9E1.1_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Para saber o sabor de sorvete preferido de uma cidade com 50 000 habitantes, um pesquisador entrevistou 500 pessoas. Quem é a população da pesquisa?
-    - A) Os 500 entrevistados (por que está errada: Os 500 entrevistados não confere: essa é a amostra.)
+    - A) Os 500 entrevistados (por que está errada: Essa é a amostra.)
     - B) Os sabores de sorvete (por que está errada: Essa é a variável.)
     - C) Os 50 000 habitantes  **(correta)**
     - D) O pesquisador (por que está errada: Não faz parte da população.)
@@ -29494,7 +29494,7 @@ Obs.: ____________________
 
 - [ ] **9E1.1_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual variável é qualitativa ordinal?
     - A) Tamanho de camiseta (P, M, G)  **(correta)**
-    - B) Bairro de residência (por que está errada: Bairro de residência não confere: nominal.)
+    - B) Bairro de residência (por que está errada: Nominal.)
     - C) Preço de um caderno (por que está errada: Quantitativa contínua.)
     - D) Número de alunos (por que está errada: Quantitativa discreta.)
     - Acerto: Correto! P, M e G possuem uma ordem de tamanho.
@@ -29502,17 +29502,17 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9E1.1_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) O tempo gasto por um aluno para ir de casa à escola (em minutos) é uma variável:
-    - A) qualitativa nominal (por que está errada: qualitativa nominal não confere: é numérica.)
+    - A) qualitativa nominal (por que está errada: É numérica.)
     - B) quantitativa contínua  **(correta)**
     - C) quantitativa discreta (por que está errada: O tempo pode ser fracionado (ex.: 12,5 min).)
-    - D) qualitativa ordinal (por que está errada: qualitativa ordinal não confere: é numérica.)
+    - D) qualitativa ordinal (por que está errada: É numérica.)
     - Acerto: Correto! Tempo é uma medida contínua.
     - Erro: Grandezas medidas em escala contínua são quantitativas contínuas.
     - Obs.: ____________________
 
 - [ ] **9E1.1_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma pesquisa entrevistou 40 estudantes de um colégio com 800 estudantes. A amostra corresponde a:
-    - A) 800 estudantes (por que está errada: 800 estudantes não confere: é a população.)
-    - B) 50 estudantes (por que está errada: 50 estudantes não confere: valor incorreto.)
+    - A) 800 estudantes (por que está errada: É a população.)
+    - B) 50 estudantes (por que está errada: Valor incorreto.)
     - C) 40 estudantes  **(correta)**
     - D) 760 estudantes (por que está errada: São os não entrevistados.)
     - Acerto: Correto! A amostra é o subconjunto selecionado: 40 estudantes.
@@ -29576,10 +29576,10 @@ Obs.: ____________________
 
 - [ ] **9E1.1_q073** (múltipla escolha, média, contextualizada, fonte: ia) Uma escola tem 200 alunos no 8º ano e 200 no 9º ano. O gráfico mostra quantos foram entrevistados de cada série. Qual porcentagem da população total foi amostrada?
     - Figura: grafico_colunas
-    - A) 15% (por que está errada: 15% não confere: erro de fração.)
-    - B) 25% (por que está errada: 25% não confere: erro de divisão.)
+    - A) 15% (por que está errada: Erro de fração.)
+    - B) 25% (por que está errada: Erro de divisão.)
     - C) 20%  **(correta)**
-    - D) 30% (por que está errada: 30% não confere: erro de fração.)
+    - D) 30% (por que está errada: Erro de fração.)
     - Acerto: Correto! Amostra = 40 + 40 = 80; população = 400; 80 ÷ 400 = 20%.
     - Erro: 80 de 400 representa 20%.
     - Obs.: ____________________
@@ -29627,7 +29627,7 @@ Obs.: ____________________
     - Erro: Número de livros é discreta; cor e turno são qualitativas.
     - Obs.: ____________________
 
-- [ ] **9E1.1_q079** (múltipla escolha, média, contextualizada, fonte: ia) Se uma escola tem 300 alunos no turno da manhã e 100 à tarde, uma amostra estratificada de 40 alunos deve conter quantos da manhã (proporção da tabela)?
+- [ ] **9E1.1_q079** (múltipla escolha, média, contextualizada, fonte: ia) Se uma escola tem 300 alunos no turno da manhã e 100 à tarde, uma amostra estratificada de 40 alunos deve conter quantos da manhã (proporção do gráfico)?
     - Figura: grafico_setores
     - A) 10 (por que está errada: Esse é o turno da tarde.)
     - B) 30  **(correta)**
@@ -29650,8 +29650,8 @@ Obs.: ____________________
 - [ ] **9E1.1_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) Uma pesquisa estratificada (tabela) quer entrevistar 10% de cada turma. Qual será o tamanho total da amostra?
     - Figura: tabela
     - A) 12 (por que está errada: Esqueceu uma turma.)
-    - B) 20 (por que está errada: 20 não confere: erro de soma.)
-    - C) 18 (por que está errada: 18 não confere: erro de soma.)
+    - B) 20 (por que está errada: Erro de soma.)
+    - C) 18 (por que está errada: Erro de soma.)
     - D) 15  **(correta)**
     - Acerto: Correto! Total = 40 + 60 + 50 = 150; 10% de 150 = 15 alunos.
     - Erro: 4 + 6 + 5 = 15 alunos entrevistados.
@@ -29679,7 +29679,7 @@ Obs.: ____________________
     - Figura: tabela
     - A) Discreta e contínua (por que está errada: Código não é contagem numérica.)
     - B) Nominal e contínua  **(correta)**
-    - C) Contínua e nominal (por que está errada: Contínua e nominal não confere: ordem trocada.)
+    - C) Contínua e nominal (por que está errada: Ordem trocada.)
     - D) Ordinal e discreta (por que está errada: Nenhuma é ordinal/discreta.)
     - Acerto: Correto! O código apenas identifica o produto (nominal); o preço é quantitativo contínuo.
     - Erro: Códigos numéricos de identificação são qualitativos nominais.
@@ -29862,7 +29862,7 @@ Obs.: ____________________
     - A) Definir o cardápio da cantina  **(correta)**
     - B) Medir a altura dos alunos (por que está errada: Não há dados de altura.)
     - C) Calcular notas de prova (por que está errada: Não trata de notas.)
-    - D) Contar o número de salas (por que está errada: Contar o número de salas não confere: não conta salas.)
+    - D) Contar o número de salas (por que está errada: Não conta salas.)
     - Acerto: Correto! Conhecer os lanches preferidos ajuda a planejar o cardápio da cantina.
     - Erro: A finalidade se relaciona diretamente ao tema pesquisado: lanches.
     - Obs.: ____________________
@@ -29901,7 +29901,7 @@ Obs.: ____________________
     - Figura: tabela
     - A) melhorar os serviços oferecidos  **(correta)**
     - B) escolher notas de matemática (por que está errada: Não avalia provas.)
-    - C) medir o tamanho das mesas (por que está errada: medir o tamanho das mesas não confere: não mede móveis.)
+    - C) medir o tamanho das mesas (por que está errada: Não mede móveis.)
     - D) definir férias de verão (por que está errada: Não define calendário.)
     - Acerto: Correto! Pesquisas de satisfação orientam melhorias no atendimento.
     - Erro: Saber a opinião dos usuários serve para aprimorar o serviço.
@@ -29941,25 +29941,25 @@ Obs.: ____________________
     - Figura: grafico_setores
     - A) Proibir trabalho em dupla (por que está errada: Contraria a preferência.)
     - B) Incluir mais atividades colaborativas  **(correta)**
-    - C) Reduzir o tempo de aula pela metade (por que está errada: Reduzir o tempo de aula pela metade não confere: não se justifica.)
-    - D) Cancelar todas as avaliações (por que está errada: Cancelar todas as avaliações não confere: não se justifica.)
+    - C) Reduzir o tempo de aula pela metade (por que está errada: Não se justifica.)
+    - D) Cancelar todas as avaliações (por que está errada: Não se justifica.)
     - Acerto: Correto! Os dados apoiam incluir dinâmicas em grupo nas aulas.
     - Erro: Usar a pesquisa significa alinhar a ação ao diagnóstico obtido.
     - Obs.: ____________________
 
 - [ ] **9E1.3_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é o principal objetivo do Censo Demográfico realizado no Brasil?
-    - A) Definir o preço do combustível (por que está errada: Definir o preço do combustível não confere: não fixa preços.)
+    - A) Definir o preço do combustível (por que está errada: Não fixa preços.)
     - B) Escolher o campeão brasileiro (por que está errada: Não é pesquisa esportiva.)
     - C) Conhecer quantos somos e como vivemos  **(correta)**
-    - D) Criar novos jogos digitais (por que está errada: Criar novos jogos digitais não confere: sem relação.)
+    - D) Criar novos jogos digitais (por que está errada: Sem relação.)
     - Acerto: Correto! O censo mapeia população, moradia, educação e renda.
     - Erro: O censo fornece dados para planejar saúde, educação e infraestrutura.
     - Obs.: ____________________
 
 - [ ] **9E1.3_q062** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma loja faz pesquisa de pós-venda para saber se o cliente ficou satisfeito. A finalidade é:
-    - A) evitar novas vendas (por que está errada: evitar novas vendas não confere: contraproducente.)
-    - B) apagar o cadastro dos clientes (por que está errada: apagar o cadastro dos clientes não confere: não é o objetivo.)
-    - C) esconder os preços (por que está errada: esconder os preços não confere: sem relação.)
+    - A) evitar novas vendas (por que está errada: Contraproducente.)
+    - B) apagar o cadastro dos clientes (por que está errada: Não é o objetivo.)
+    - C) esconder os preços (por que está errada: Sem relação.)
     - D) identificar falhas e melhorar o atendimento  **(correta)**
     - Acerto: Correto! Ouvir o cliente ajuda a aprimorar produtos e atendimento.
     - Erro: Pesquisa de satisfação guia melhorias contínuas.
@@ -29969,15 +29969,15 @@ Obs.: ____________________
     - A) estimar a intenção de voto em um dado momento  **(correta)**
     - B) substituir a eleição oficial (por que está errada: Não substitui o voto oficial.)
     - C) proibir candidatos (por que está errada: Não tem poder legal.)
-    - D) mudar a data do feriado (por que está errada: mudar a data do feriado não confere: sem relação.)
+    - D) mudar a data do feriado (por que está errada: Sem relação.)
     - Acerto: Correto! Ela mostra um retrato da opinião pública naquele período.
     - Erro: Pesquisas eleitorais estimam preferências em uma data específica.
     - Obs.: ____________________
 
 - [ ] **9E1.3_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Antes de abrir uma padaria em um bairro, um empreendedor pesquisa o fluxo de pessoas. O objetivo é:
-    - A) descobrir a altura dos prédios (por que está errada: descobrir a altura dos prédios não confere: irrelevante.)
+    - A) descobrir a altura dos prédios (por que está errada: Irrelevante.)
     - B) avaliar a demanda de clientes  **(correta)**
-    - C) escolher nomes de ruas (por que está errada: escolher nomes de ruas não confere: irrelevante.)
+    - C) escolher nomes de ruas (por que está errada: Irrelevante.)
     - D) calcular impostos federais (por que está errada: Não depende do fluxo.)
     - Acerto: Correto! Conhecer o fluxo ajuda a estimar o potencial de vendas.
     - Erro: Pesquisas de mercado reduzem riscos ao abrir um negócio.
@@ -29985,9 +29985,9 @@ Obs.: ____________________
 
 - [ ] **9E1.3_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma pesquisa médica acompanha pacientes por 1 ano para testar um novo remédio. Sua finalidade é:
     - A) escolher cor da embalagem (por que está errada: Não é o foco clínico.)
-    - B) medir o tempo de trânsito (por que está errada: medir o tempo de trânsito não confere: sem relação.)
+    - B) medir o tempo de trânsito (por que está errada: Sem relação.)
     - C) verificar eficácia e segurança do tratamento  **(correta)**
-    - D) contar hospitais do país (por que está errada: contar hospitais do país não confere: sem relação.)
+    - D) contar hospitais do país (por que está errada: Sem relação.)
     - Acerto: Correto! Estudos clínicos avaliam benefícios e riscos de tratamentos.
     - Erro: Testes clínicos buscam evidências sobre eficácia e efeitos.
     - Obs.: ____________________
@@ -30019,15 +30019,15 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9E1.3_q070** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma prefeitura conta quantos carros passam por uma avenida em horário de pico. O objetivo mais coerente é:
-    - A) medir salários (por que está errada: medir salários não confere: sem relação.)
+    - A) medir salários (por que está errada: Sem relação.)
     - B) contar quantas escolas existem (por que está errada: Não é a finalidade.)
-    - C) definir notas de prova (por que está errada: definir notas de prova não confere: sem relação.)
+    - C) definir notas de prova (por que está errada: Sem relação.)
     - D) planejar semáforos e vias alternativas  **(correta)**
     - Acerto: Correto! Contagem de tráfego embasa decisões de engenharia de trânsito.
     - Erro: Dados de fluxo viário orientam melhorias na mobilidade.
     - Obs.: ____________________
 
-- [ ] **9E1.3_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela compara duas pesquisas sobre uso de celular. Qual pergunta de pesquisa é respondida diretamente por esses dados?
+- [ ] **9E1.3_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela apresenta uma pesquisa sobre uso de celular. Qual pergunta de pesquisa é respondida diretamente por esses dados?
     - Figura: tabela
     - A) Quanto tempo os alunos usam o celular por dia?  **(correta)**
     - B) Qual é a marca mais cara? (por que está errada: Não há preços na tabela.)
@@ -30049,10 +30049,10 @@ Obs.: ____________________
 
 - [ ] **9E1.3_q073** (múltipla escolha, média, contextualizada, fonte: ia) Uma empresa pesquisou o horário preferido dos clientes para entregas (setores). Se ela pode escolher apenas dois turnos, quais cobrem 80% da demanda?
     - Figura: grafico_setores
-    - A) Tarde e Noite (por que está errada: Tarde e Noite não confere: 30% + 20% = 50%.)
-    - B) Manhã e Noite (por que está errada: Manhã e Noite não confere: 50% + 20% = 70%.)
+    - A) Tarde e Noite (por que está errada: 30% + 20% = 50%.)
+    - B) Manhã e Noite (por que está errada: 50% + 20% = 70%.)
     - C) Manhã e Tarde  **(correta)**
-    - D) Apenas Manhã (por que está errada: Apenas Manhã não confere: apenas 50%.)
+    - D) Apenas Manhã (por que está errada: Apenas 50%.)
     - Acerto: Correto! Manhã (50%) + Tarde (30%) = 80% da demanda.
     - Erro: Somando os dois maiores setores: 50% + 30% = 80%.
     - Obs.: ____________________
@@ -30075,10 +30075,10 @@ Obs.: ____________________
     - Erro: Sem tamanho da amostra e margem de erro não se julga a precisão.
     - Obs.: ____________________
 
-- [ ] **9E1.3_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) Uma pesquisa feita para decidir se a escola deve abrir biblioteca aos sábados (tabela) mostra que a maioria apoia a abertura.
+- [ ] **9E1.3_q076** (verdadeiro ou falso, média, contextualizada, fonte: ia) Uma pesquisa feita para decidir se a escola deve abrir biblioteca aos sábados (gráfico de setores) mostra que a maioria apoia a abertura.
     - Figura: grafico_setores
     - Gabarito: **verdadeiro**
-    - Acerto: Correto! 65% (39 de 60) votaram Sim.
+    - Acerto: Correto! 65% votaram Sim.
     - Erro: A maioria (65%) é favorável à abertura.
     - Obs.: ____________________
 
@@ -30102,9 +30102,9 @@ Obs.: ____________________
 
 - [ ] **9E1.3_q079** (múltipla escolha, média, contextualizada, fonte: ia) Por que uma escola deve repetir a pesquisa de satisfação a cada semestre (gráfico)?
     - Figura: grafico_colunas
-    - A) Para gastar mais papel (por que está errada: Para gastar mais papel não confere: não é objetivo.)
+    - A) Para gastar mais papel (por que está errada: Não é objetivo.)
     - B) Para verificar se as melhorias surtiram efeito  **(correta)**
-    - C) Para mudar o nome da escola (por que está errada: Para mudar o nome da escola não confere: sem relação.)
+    - C) Para mudar o nome da escola (por que está errada: Sem relação.)
     - D) Para repetir os mesmos erros (por que está errada: O objetivo é corrigir erros.)
     - Acerto: Correto! Comparar séries históricas mostra se houve evolução.
     - Erro: Acompanhamento periódico valida o impacto das ações tomadas.
@@ -30112,10 +30112,10 @@ Obs.: ____________________
 
 - [ ] **9E1.3_q080** (múltipla escolha, média, contextualizada, fonte: ia) Um questionário pergunta: "Você concorda que a ótima merenda deve continuar?". Qual é o problema dessa pergunta?
     - Figura: tabela
-    - A) Usa números (por que está errada: Usa números não confere: não usa números.)
+    - A) Usa números (por que está errada: Não usa números.)
     - B) É curta demais (por que está errada: Tamanho não é o erro.)
     - C) É tendenciosa (induz a resposta positiva)  **(correta)**
-    - D) Não tem ponto de interrogação (por que está errada: Não tem ponto de interrogação não confere: tem interrogação.)
+    - D) Não tem ponto de interrogação (por que está errada: Tem interrogação.)
     - Acerto: Correto! O adjetivo "ótima" influencia o entrevistado.
     - Erro: Perguntas de pesquisa devem ser neutras para não distorcer resultados.
     - Obs.: ____________________
@@ -30124,7 +30124,7 @@ Obs.: ____________________
     - Figura: tabela
     - A) Gráficos são inválidos (por que está errada: Gráficos são úteis quando bem lidos.)
     - B) Correlação sempre prova causalidade (por que está errada: Afirmação falsa em estatística.)
-    - C) Vendas nunca variam (por que está errada: Vendas nunca variam não confere: vendas variam.)
+    - C) Vendas nunca variam (por que está errada: Vendas variam.)
     - D) Outros fatores podem ter ocorrido ao mesmo tempo  **(correta)**
     - Acerto: Correto! Fatores sazonais, promoções ou feriados também influenciam vendas.
     - Erro: Correlação observacional não prova automaticamente causalidade única.
@@ -30133,9 +30133,9 @@ Obs.: ____________________
 - [ ] **9E1.3_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela traz uma pesquisa sobre leitura com margem de erro de 3 pontos percentuais. Se o resultado é 42%, qual é o intervalo estimado?
     - Figura: tabela
     - A) De 39% a 45%  **(correta)**
-    - B) De 40% a 44% (por que está errada: De 40% a 44% não confere: usou ±2.)
+    - B) De 40% a 44% (por que está errada: Usou ±2.)
     - C) De 42% a 45% (por que está errada: Aplicou só para cima.)
-    - D) De 36% a 48% (por que está errada: De 36% a 48% não confere: usou ±6.)
+    - D) De 36% a 48% (por que está errada: Usou ±6.)
     - Acerto: Correto! 42% − 3% = 39% e 42% + 3% = 45%.
     - Erro: Subtraímos e somamos a margem de erro: [39%, 45%].
     - Obs.: ____________________
@@ -30337,7 +30337,7 @@ Obs.: ____________________
     - A) Definir o problema/objetivo  **(correta)**
     - B) Coletar os dados (por que está errada: Vem após o planejamento.)
     - C) Desenhar o gráfico (por que está errada: Vem após a organização.)
-    - D) Publicar a conclusão (por que está errada: Publicar a conclusão não confere: é a etapa final.)
+    - D) Publicar a conclusão (por que está errada: É a etapa final.)
     - Acerto: Correto! Tudo começa definindo claramente a pergunta e o objetivo.
     - Erro: Sem objetivo definido não sabemos que dados coletar.
     - Obs.: ____________________
@@ -30346,7 +30346,7 @@ Obs.: ____________________
     - Figura: tabela
     - A) Definição do tema (por que está errada: Vem antes da coleta.)
     - B) Organização e tabulação  **(correta)**
-    - C) Ignorar os dados (por que está errada: Ignorar os dados não confere: inválido.)
+    - C) Ignorar os dados (por que está errada: Inválido.)
     - D) Sorteio de nomes (por que está errada: Faz parte da amostragem (antes).)
     - Acerto: Correto! Após coletar, organizamos os dados em tabelas.
     - Erro: Tabulação prepara os dados para cálculo e gráficos.
@@ -30354,10 +30354,10 @@ Obs.: ____________________
 
 - [ ] **9E2.3_q053** (múltipla escolha, fácil, contextualizada, fonte: ia) O gráfico de colunas faz parte de qual etapa da pesquisa?
     - Figura: grafico_colunas
-    - A) Redação do questionário (por que está errada: Redação do questionário não confere: instrumento.)
-    - B) Escolha da população (por que está errada: Escolha da população não confere: planejamento.)
+    - A) Redação do questionário (por que está errada: Instrumento.)
+    - B) Escolha da população (por que está errada: Planejamento.)
     - C) Apresentação dos dados  **(correta)**
-    - D) Coleta de campo (por que está errada: Coleta de campo não confere: execução.)
+    - D) Coleta de campo (por que está errada: Execução.)
     - Acerto: Correto! Gráficos tornam os resultados fáceis de visualizar e apresentar.
     - Erro: Representação visual pertence à etapa de apresentação/análise.
     - Obs.: ____________________
@@ -30377,7 +30377,7 @@ Obs.: ____________________
     - A) Comunicar conclusões e fonte  **(correta)**
     - B) Apagar os dados (por que está errada: Prejudica a transparência.)
     - C) Definir a pergunta (por que está errada: É a primeira etapa.)
-    - D) Trocar a amostra (por que está errada: Trocar a amostra não confere: altera a coleta.)
+    - D) Trocar a amostra (por que está errada: Altera a coleta.)
     - Acerto: Correto! Divulgar resultados claros com metodologia e fonte encerra o ciclo.
     - Erro: Conclusões bem fundamentadas devem ser comunicadas com transparência.
     - Obs.: ____________________
@@ -30414,19 +30414,19 @@ Obs.: ____________________
 
 - [ ] **9E2.3_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) A etapa em que calculamos média, moda, mediana e porcentagens é chamada de:
     - Figura: tabela
-    - A) Escolha do tema (por que está errada: Escolha do tema não confere: início.)
+    - A) Escolha do tema (por que está errada: Início.)
     - B) Análise dos dados  **(correta)**
-    - C) Impressão de panfletos (por que está errada: Impressão de panfletos não confere: sem relação.)
-    - D) Sorteio de prêmios (por que está errada: Sorteio de prêmios não confere: sem relação.)
+    - C) Impressão de panfletos (por que está errada: Sem relação.)
+    - D) Sorteio de prêmios (por que está errada: Sem relação.)
     - Acerto: Correto! Cálculos estatísticos compõem a análise dos dados.
     - Erro: Na análise transformamos números brutos em informação.
     - Obs.: ____________________
 
 - [ ] **9E2.3_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual é a sequência lógica correta de uma pesquisa?
-    - A) Gráfico → Coleta → Pergunta (por que está errada: Gráfico → Coleta → Pergunta não confere: ordem errada.)
-    - B) Conclusão → Coleta → Objetivo (por que está errada: Conclusão → Coleta → Objetivo não confere: ordem invertida.)
+    - A) Gráfico → Coleta → Pergunta (por que está errada: Ordem errada.)
+    - B) Conclusão → Coleta → Objetivo (por que está errada: Ordem invertida.)
     - C) Objetivo → Coleta → Organização → Análise → Conclusão  **(correta)**
-    - D) Análise → Pergunta → Coleta (por que está errada: Análise → Pergunta → Coleta não confere: ordem errada.)
+    - D) Análise → Pergunta → Coleta (por que está errada: Ordem errada.)
     - Acerto: Correto! Essa é a ordem padrão do método estatístico.
     - Erro: Cada etapa prepara a próxima de forma lógica.
     - Obs.: ____________________
@@ -30442,27 +30442,27 @@ Obs.: ____________________
 
 - [ ] **9E2.3_q063** (múltipla escolha, fácil, contextualizada, fonte: ia) A escolha entre fazer um censo ou uma pesquisa amostral ocorre na etapa de:
     - A) planejamento  **(correta)**
-    - B) conclusão (por que está errada: conclusão não confere: final.)
-    - C) desenho do gráfico (por que está errada: desenho do gráfico não confere: apresentação.)
-    - D) arquivamento (por que está errada: arquivamento não confere: após término.)
+    - B) conclusão (por que está errada: Final.)
+    - C) desenho do gráfico (por que está errada: Apresentação.)
+    - D) arquivamento (por que está errada: Após término.)
     - Acerto: Correto! Definir população e amostra faz parte do planejamento.
     - Erro: Planejamento define como e quem será pesquisado.
     - Obs.: ____________________
 
 - [ ] **9E2.3_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual cuidado é importante ao aplicar um questionário com pessoas?
-    - A) Induzir a resposta desejada (por que está errada: Induzir a resposta desejada não confere: gera viés.)
+    - A) Induzir a resposta desejada (por que está errada: Gera viés.)
     - B) Fazer perguntas claras e neutras  **(correta)**
-    - C) Alterar o que a pessoa disse (por que está errada: Alterar o que a pessoa disse não confere: fraude.)
-    - D) Ignorar respostas que não agradam (por que está errada: Ignorar respostas que não agradam não confere: manipulação.)
+    - C) Alterar o que a pessoa disse (por que está errada: Fraude.)
+    - D) Ignorar respostas que não agradam (por que está errada: Manipulação.)
     - Acerto: Correto! Neutralidade e respeito garantem dados éticos e confiáveis.
     - Erro: Perguntas neutras preservam a veracidade das respostas.
     - Obs.: ____________________
 
 - [ ] **9E2.3_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) O que é "tabulação" em uma pesquisa?
-    - A) Inventar novos dados (por que está errada: Inventar novos dados não confere: errado.)
-    - B) Jogar os dados fora (por que está errada: Jogar os dados fora não confere: errado.)
+    - A) Inventar novos dados (por que está errada: Errado.)
+    - B) Jogar os dados fora (por que está errada: Errado.)
     - C) Organizar os dados coletados em tabelas  **(correta)**
-    - D) Fazer propaganda (por que está errada: Fazer propaganda não confere: errado.)
+    - D) Fazer propaganda (por que está errada: Errado.)
     - Acerto: Correto! Tabular significa contar e dispor as respostas em tabelas.
     - Erro: Tabulação facilita a leitura e os cálculos.
     - Obs.: ____________________
@@ -30505,18 +30505,18 @@ Obs.: ____________________
 - [ ] **9E2.3_q071** (múltipla escolha, média, contextualizada, fonte: ia) Observe o cronograma da pesquisa na tabela. Quantos dias dura todo o projeto do início ao fim?
     - Figura: tabela
     - A) 10  **(correta)**
-    - B) 8 (por que está errada: 8 não confere: soma menor.)
-    - C) 12 (por que está errada: 12 não confere: soma maior.)
-    - D) 14 (por que está errada: 14 não confere: soma maior.)
+    - B) 8 (por que está errada: Soma menor.)
+    - C) 12 (por que está errada: Soma maior.)
+    - D) 14 (por que está errada: Soma maior.)
     - Acerto: Correto! 2 + 4 + 2 + 2 = 10 dias.
     - Erro: Somando as durações das 4 fases: 10 dias.
     - Obs.: ____________________
 
 - [ ] **9E2.3_q072** (múltipla escolha, média, contextualizada, fonte: ia) Durante a revisão dos dados (tabela), 4 de 50 formulários estavam em branco. Qual percentual de formulários foi válido?
     - Figura: tabela
-    - A) 88% (por que está errada: 88% não confere: erro de conta.)
+    - A) 88% (por que está errada: Erro de conta.)
     - B) 92%  **(correta)**
-    - C) 90% (por que está errada: 90% não confere: erro de conta.)
+    - C) 90% (por que está errada: Erro de conta.)
     - D) 96% (por que está errada: Seria 2 inválidos.)
     - Acerto: Correto! Válidos = 46; 46 ÷ 50 = 0,92 = 92%.
     - Erro: A resposta correta é 92% (Válidos = 46; 46 ÷ 50 = 0,92 = 92%).
@@ -30524,10 +30524,10 @@ Obs.: ____________________
 
 - [ ] **9E2.3_q073** (múltipla escolha, média, contextualizada, fonte: ia) No gráfico de planejamento, qual etapa consome exatamente 50% do tempo total (20 horas)?
     - Figura: grafico_colunas
-    - A) Planejamento (por que está errada: Planejamento não confere: 4 h (20%).)
-    - B) Análise (por que está errada: Análise não confere: 4 h (20%).)
+    - A) Planejamento (por que está errada: 4 h (20%).)
+    - B) Análise (por que está errada: 4 h (20%).)
     - C) Coleta  **(correta)**
-    - D) Apresentação (por que está errada: Apresentação não confere: 2 h (10%).)
+    - D) Apresentação (por que está errada: 2 h (10%).)
     - Acerto: Correto! Coleta = 10 h, que é metade das 20 h.
     - Erro: A resposta correta é Coleta (Coleta = 10 h, que é metade das 20 h).
     - Obs.: ____________________
@@ -30544,7 +30544,7 @@ Obs.: ____________________
     - Figura: tabela
     - A) Elimina a necessidade de amostra (por que está errada: Amostra continua necessária.)
     - B) Torna o gráfico impossível de fazer (por que está errada: É fácil tabular essas opções.)
-    - C) Dispensa análise (por que está errada: Dispensa análise não confere: ainda se analisa.)
+    - C) Dispensa análise (por que está errada: Ainda se analisa.)
     - D) Evita forçar uma resposta que não representa o entrevistado  **(correta)**
     - Acerto: Correto! Isso aumenta a qualidade e fidelidade da coleta.
     - Erro: Opções inclusivas evitam respostas aleatórias.
@@ -30560,7 +30560,7 @@ Obs.: ____________________
 - [ ] **9E2.3_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela traz uma pergunta aberta e uma fechada. Por que perguntas fechadas são mais fáceis de tabular em grandes pesquisas?
     - Figura: tabela
     - A) Porque padronizam as respostas em categorias fixas  **(correta)**
-    - B) Porque são sempre menores (por que está errada: Porque são sempre menores não confere: nem sempre.)
+    - B) Porque são sempre menores (por que está errada: Nem sempre.)
     - C) Porque não precisam de revisão (por que está errada: Ainda exigem revisão.)
     - D) Porque impedem porcentagens (por que está errada: Facilitam porcentagens.)
     - Acerto: Correto! Categorias padronizadas agilizam a contagem e os gráficos.
@@ -30580,7 +30580,7 @@ Obs.: ____________________
     - A) Para deixar o relatório mais difícil de ler (por que está errada: Pelo contrário, melhora o rigor.)
     - B) Para permitir transparência e replicação do estudo  **(correta)**
     - C) Para esconder falhas (por que está errada: Aumenta a transparência.)
-    - D) Para evitar gráficos (por que está errada: Para evitar gráficos não confere: sem relação.)
+    - D) Para evitar gráficos (por que está errada: Sem relação.)
     - Acerto: Correto! Documentar a metodologia valida a credibilidade da pesquisa.
     - Erro: Outros leitores precisam avaliar como os dados foram obtidos.
     - Obs.: ____________________
@@ -30590,7 +30590,7 @@ Obs.: ____________________
     - A) Aumento automático da amostra (por que está errada: Não aumenta a amostra.)
     - B) Nenhum risco (por que está errada: Risco alto de erro.)
     - C) Erros de contagem e dados repetidos ou esquecidos  **(correta)**
-    - D) Eliminação de viés (por que está errada: Eliminação de viés não confere: não elimina viés.)
+    - D) Eliminação de viés (por que está errada: Não elimina viés.)
     - Acerto: Correto! Sem tabular e conferir, facilmente ocorrem erros nos gráficos.
     - Erro: A tabulação é a ponte confiável entre a coleta e o gráfico.
     - Obs.: ____________________
@@ -30608,8 +30608,8 @@ Obs.: ____________________
 - [ ] **9E2.3_q082** (múltipla escolha, difícil, contextualizada, fonte: ia) Durante a execução de uma pesquisa online (tabela), apenas 30 de 150 convidados responderam. Qual é a taxa de resposta?
     - Figura: tabela
     - A) 20%  **(correta)**
-    - B) 15% (por que está errada: 15% não confere: erro de fração.)
-    - C) 25% (por que está errada: 25% não confere: erro de fração.)
+    - B) 15% (por que está errada: Erro de fração.)
+    - C) 25% (por que está errada: Erro de fração.)
     - D) 30% (por que está errada: Repetiu o número absoluto.)
     - Acerto: Correto! 30 ÷ 150 = 0,2 = 20%.
     - Erro: Uma taxa de resposta baixa também pode gerar viés.
@@ -30625,9 +30625,9 @@ Obs.: ____________________
 
 - [ ] **9E2.3_q084** (múltipla escolha, difícil, contextualizada, fonte: ia) Após concluir a análise (tabela), o grupo percebe que a amostra não representava bem o turno da noite. Qual é a atitude cientificamente correta?
     - Figura: tabela
-    - A) Esconder a falha e publicar assim mesmo (por que está errada: Esconder a falha e publicar assim mesmo não confere: falta de ética.)
+    - A) Esconder a falha e publicar assim mesmo (por que está errada: Falta de ética.)
     - B) Declarar essa limitação no relatório e, se possível, complementar a coleta  **(correta)**
-    - C) Inventar respostas para o turno da noite (por que está errada: Inventar respostas para o turno da noite não confere: fraude de dados.)
+    - C) Inventar respostas para o turno da noite (por que está errada: Fraude de dados.)
     - D) Multiplicar as respostas da manhã por 2 (por que está errada: Distorce o resultado.)
     - Acerto: Correto! Transparência sobre limitações é essencial na ciência e estatística.
     - Erro: Reconhecer lacunas preserva a credibilidade do estudo.
@@ -30818,10 +30818,10 @@ Obs.: ____________________
 
 - [ ] **9E2.2_q052** (múltipla escolha, fácil, contextualizada, fonte: ia) Analisando a tabela de notas, qual aluno apresentou evolução constante nos três bimestres?
     - Figura: tabela
-    - A) Beto (por que está errada: Beto não confere: caiu do 1º ao 3º.)
+    - A) Beto (por que está errada: Caiu do 1º ao 3º.)
     - B) Ana  **(correta)**
-    - C) Caio (por que está errada: Caio não confere: oscilou.)
-    - D) Nenhum (por que está errada: Nenhum não confere: ana subiu sempre.)
+    - C) Caio (por que está errada: Oscilou.)
+    - D) Nenhum (por que está errada: Ana subiu sempre.)
     - Acerto: Correto! Ana evoluiu 6 → 7 → 8.
     - Erro: Apenas Ana teve aumento em todos os bimestres.
     - Obs.: ____________________
@@ -30843,14 +30843,14 @@ Obs.: ____________________
     - C) falso, diminuíram (por que está errada: Aumentaram de 4 para 8.)
     - D) verdadeiro  **(correta)**
     - Acerto: Correto! De 4 para 8 faltas houve duplicação exata.
-    - Erro: A resposta correta é verdadeiro (De 4 para 8 faltas houve duplicação exata).
+    - Erro: A resposta correta é verdadeiro (de 4 para 8 faltas houve duplicação exata).
     - Obs.: ____________________
 
 - [ ] **9E2.2_q055** (múltipla escolha, fácil, contextualizada, fonte: ia) Um gráfico mostra a venda de sorvetes em 3 estações. Qual argumento é coerente com os dados?
     - Figura: grafico_colunas
     - A) As vendas caem no inverno  **(correta)**
     - B) As vendas são maiores no inverno (por que está errada: Inverno é a menor barra.)
-    - C) Não há diferença entre estações (por que está errada: Não há diferença entre estações não confere: varia de 20 a 80.)
+    - C) Não há diferença entre estações (por que está errada: Varia de 20 a 80.)
     - D) O verão vende menos (por que está errada: Verão é a maior barra.)
     - Acerto: Correto! No verão vendeu 80 e no inverno caiu para 20.
     - Erro: A queda nas temperaturas costuma acompanhar menor procura por sorvete.
@@ -30888,19 +30888,19 @@ Obs.: ____________________
 
 - [ ] **9E2.2_q060** (múltipla escolha, fácil, contextualizada, fonte: ia) Qual loja manteve o mesmo número de vendas em todos os trimestres na tabela?
     - Figura: tabela
-    - A) Loja A (por que está errada: Loja A não confere: variou.)
+    - A) Loja A (por que está errada: Variou.)
     - B) Loja B  **(correta)**
-    - C) Loja C (por que está errada: Loja C não confere: variou.)
+    - C) Loja C (por que está errada: Variou.)
     - D) Nenhuma (por que está errada: Loja B foi constante (30).)
     - Acerto: Correto! A Loja B registrou 30 em todos os períodos.
     - Erro: Constância significa valores iguais ao longo do tempo.
     - Obs.: ____________________
 
 - [ ] **9E2.2_q061** (múltipla escolha, fácil, contextualizada, fonte: ia) Uma manchete diz: "Venda de bicicletas dobrou no bairro". Para avaliar se o argumento é justo, o mais importante é saber:
-    - A) o nome da rua (por que está errada: o nome da rua não confere: irrelevante.)
-    - B) a cor das bicicletas (por que está errada: a cor das bicicletas não confere: irrelevante.)
+    - A) o nome da rua (por que está errada: Irrelevante.)
+    - B) a cor das bicicletas (por que está errada: Irrelevante.)
     - C) o número inicial de bicicletas vendidas  **(correta)**
-    - D) a marca do capacete (por que está errada: a marca do capacete não confere: irrelevante.)
+    - D) a marca do capacete (por que está errada: Irrelevante.)
     - Acerto: Correto! De 1 para 2 também "dobra", mas o impacto é pequeno.
     - Erro: Percentuais sem base absoluta podem enganar.
     - Obs.: ____________________
@@ -30924,19 +30924,19 @@ Obs.: ____________________
     - Obs.: ____________________
 
 - [ ] **9E2.2_q064** (múltipla escolha, fácil, contextualizada, fonte: ia) Quando duas pesquisas têm resultados parecidos, isso:
-    - A) prova que uma copiou a outra (por que está errada: prova que uma copiou a outra não confere: não prova plágio.)
+    - A) prova que uma copiou a outra (por que está errada: Não prova plágio.)
     - B) reforça a confiabilidade do padrão observado  **(correta)**
-    - C) anula ambas (por que está errada: anula ambas não confere: não anula.)
+    - C) anula ambas (por que está errada: Não anula.)
     - D) proíbe novas pesquisas (por que está errada: Reprodutibilidade é positiva.)
     - Acerto: Correto! Resultados consistentes aumentam a confiança na conclusão.
     - Erro: Convergência de evidências fortalece um argumento.
     - Obs.: ____________________
 
 - [ ] **9E2.2_q065** (múltipla escolha, fácil, contextualizada, fonte: ia) Dizer "em média o brasileiro tem 2 filhos" significa que:
-    - A) ninguém tem 1 filho (por que está errada: ninguém tem 1 filho não confere: falso.)
-    - B) toda família tem exatamente 2 filhos (por que está errada: toda família tem exatamente 2 filhos não confere: falso.)
+    - A) ninguém tem 1 filho (por que está errada: Falso.)
+    - B) toda família tem exatamente 2 filhos (por que está errada: Falso.)
     - C) é um resumo numérico, não uma regra para toda família  **(correta)**
-    - D) ninguém tem 3 filhos (por que está errada: ninguém tem 3 filhos não confere: falso.)
+    - D) ninguém tem 3 filhos (por que está errada: Falso.)
     - Acerto: Correto! A média resume o conjunto sem descrever cada caso individual.
     - Erro: Há famílias com 0, 1, 2, 3 ou mais filhos.
     - Obs.: ____________________
@@ -30979,9 +30979,9 @@ Obs.: ____________________
 - [ ] **9E2.2_q071** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra que a Escola X teve mais aprovados (80) que a Y (60). Por que dizer que "X tem melhor taxa de aprovação" é um erro?
     - Figura: tabela
     - A) Porque a taxa de Y (80%) é maior que a de X (40%)  **(correta)**
-    - B) Porque X tem menos alunos (por que está errada: X tem o dobro de alunos.)
-    - C) Porque 60 > 80 (por que está errada: Porque 60 > 80 não confere: falso.)
-    - D) Porque tabelas não mostram aprovação (por que está errada: Porque tabelas não mostram aprovação não confere: mostram.)
+    - B) Porque X tem menos alunos (por que está errada: X tem mais alunos (200 contra 75).)
+    - C) Porque 60 > 80 (por que está errada: Falso.)
+    - D) Porque tabelas não mostram aprovação (por que está errada: Mostram.)
     - Acerto: Correto! X: 80/200 = 40%; Y: 60/75 = 80%.
     - Erro: Comparar absolutos sem considerar o total induz ao erro.
     - Obs.: ____________________
@@ -31028,15 +31028,15 @@ Obs.: ____________________
     - Figura: grafico_colunas
     - Gabarito: **verdadeiro**
     - Acerto: Correto! 32 − 20 = 12 alunos (< 15).
-    - Erro: A afirmação é verdadeiro (32 − 20 = 12 alunos (< 15)).
+    - Erro: A afirmação é verdadeira (32 − 20 = 12 alunos, menor que 15).
     - Obs.: ____________________
 
-- [ ] **9E2.2_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra o salário de dois grupos. Qual argumento é enganoso?
+- [ ] **9E2.2_q077** (múltipla escolha, média, contextualizada, fonte: ia) A tabela mostra os salários de uma equipe. Qual argumento é enganoso?
     - Figura: tabela
     - A) Dizer que todos ganham R$ 4 000  **(correta)**
     - B) Dizer que a moda é R$ 2 000 (por que está errada: Verdadeiro (4 de 5).)
     - C) Dizer que a amplitude é R$ 10 000 (por que está errada: 12 000 − 2 000 = 10 000.)
-    - D) Dizer que a mediana é R$ 2 000 (por que está errada: Dizer que a mediana é R$ 2 000 não confere: verdadeiro.)
+    - D) Dizer que a mediana é R$ 2 000 (por que está errada: Afirmação correta: ordenando os 5 salários, o valor central é R$ 2 000.)
     - Acerto: Correto! Apenas a média é R$ 4 000; 80% do grupo ganha R$ 2 000.
     - Erro: A média não descreve o salário de cada indivíduo.
     - Obs.: ____________________
@@ -31051,10 +31051,10 @@ Obs.: ____________________
 
 - [ ] **9E2.2_q079** (múltipla escolha, média, contextualizada, fonte: ia) Um anúncio exibe o gráfico de 2 meses de vendas e conclui: "crescemos sem parar o ano inteiro". A falha do argumento é:
     - Figura: grafico_colunas
-    - A) usar barras verticais (por que está errada: usar barras verticais não confere: tipo adequado.)
+    - A) usar barras verticais (por que está errada: Tipo adequado.)
     - B) generalizar um período curto para o ano todo  **(correta)**
-    - C) mostrar vendas positivas (por que está errada: mostrar vendas positivas não confere: sem problema.)
-    - D) usar números inteiros (por que está errada: usar números inteiros não confere: sem problema.)
+    - C) mostrar vendas positivas (por que está errada: Sem problema.)
+    - D) usar números inteiros (por que está errada: Sem problema.)
     - Acerto: Correto! Dois meses não provam o comportamento dos outros dez meses.
     - Erro: Amostras temporais curtas não sustentam conclusões anuais.
     - Obs.: ____________________
@@ -31069,11 +31069,11 @@ Obs.: ____________________
     - Erro: Calculando h/R$: A=100, B=120, C=80.
     - Obs.: ____________________
 
-- [ ] **9E2.2_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) O gráfico mostra aumento no número absoluto de casos e na população. O que é necessário calcular para saber se a situação realmente piorou?
+- [ ] **9E2.2_q081** (múltipla escolha, difícil, contextualizada, fonte: ia) A tabela mostra aumento no número absoluto de casos e na população. O que é necessário calcular para saber se a situação realmente piorou?
     - Figura: tabela
-    - A) A moda dos nomes (por que está errada: A moda dos nomes não confere: sem sentido.)
-    - B) A soma dos anos (por que está errada: A soma dos anos não confere: não mede risco.)
-    - C) O produto dos valores (por que está errada: O produto dos valores não confere: sem sentido.)
+    - A) A moda dos nomes (por que está errada: Sem sentido.)
+    - B) A soma dos anos (por que está errada: Não mede risco.)
+    - C) O produto dos valores (por que está errada: Sem sentido.)
     - D) A taxa de casos por habitante  **(correta)**
     - Acerto: Correto! Se a população cresceu proporcionalmente mais que os casos, a taxa caiu.
     - Erro: Comparar taxas relativas corrige o efeito do crescimento populacional.
@@ -31083,8 +31083,8 @@ Obs.: ____________________
     - Figura: tabela
     - A) diminuiu de 1% para 0,8%  **(correta)**
     - B) aumentou de 1% para 1,2% (por que está errada: Não dividiu pela nova população.)
-    - C) manteve-se em 1% (por que está errada: manteve-se em 1% não confere: mudou.)
-    - D) dobrou (por que está errada: dobrou não confere: diminuiu.)
+    - C) manteve-se em 1% (por que está errada: Mudou.)
+    - D) dobrou (por que está errada: Diminuiu.)
     - Acerto: Correto! 100/10 000 = 1% e 120/15 000 = 0,8%.
     - Erro: Apesar do aumento absoluto, a incidência proporcional caiu.
     - Obs.: ____________________

@@ -426,8 +426,8 @@
     "explicacao_acerto": "Correto! 3 + 4 = 7 > 5.",
     "explicacao_erro": "A soma dos dois menores lados deve ser maior que o maior lado.",
     "explicacao_alternativas": {
-      "B": "1, 2 e 5 não confere: 1 + 2 = 3 < 5.",
-      "C": "2, 2 e 5 não confere: 2 + 2 = 4 < 5.",
+      "B": "1 + 2 = 3 < 5.",
+      "C": "2 + 2 = 4 < 5.",
       "D": "1 + 3 = 4 (não é estritamente maior)."
     },
     "figura": {
@@ -540,7 +540,7 @@
     "enunciado": "Com três palitos de <strong>5 cm cada</strong>, é sempre possível formar um triângulo.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 5 + 5 = 10 > 5 (triângulo equilátero).",
-    "explicacao_erro": "A afirmação é verdadeiro. 5 + 5 = 10 > 5 (triângulo equilátero).",
+    "explicacao_erro": "A afirmação é verdadeira. 5 + 5 = 10 > 5 (triângulo equilátero).",
     "figura": {
       "molde": "triangulo",
       "dados": {
@@ -597,9 +597,9 @@
     "explicacao_acerto": "Muito bem! 2 + 4 = 6 < 7.",
     "explicacao_erro": "A resposta correta é 2, 4 e 7. 2 + 4 = 6 < 7.",
     "explicacao_alternativas": {
-      "A": "5, 5 e 5 não confere: 5 + 5 > 5.",
-      "B": "6, 8 e 10 não confere: 6 + 8 > 10.",
-      "D": "4, 5 e 6 não confere: 4 + 5 > 6."
+      "A": "5 + 5 > 5.",
+      "B": "6 + 8 > 10.",
+      "D": "4 + 5 > 6."
     },
     "figura": {
       "molde": "tabela",
@@ -703,9 +703,9 @@
     "explicacao_acerto": "Correto! 7 + 7 > 10 e dois lados são iguais.",
     "explicacao_erro": "Verifique a desigualdade triangular.",
     "explicacao_alternativas": {
-      "B": "Sim, equilátero não confere: 10 ≠ 7.",
-      "C": "Não forma não confere: 7 + 7 = 14 > 10.",
-      "A": "Sim, retângulo não confere: 49 + 49 ≠ 100."
+      "B": "10 ≠ 7.",
+      "C": "7 + 7 = 14 > 10.",
+      "A": "49 + 49 ≠ 100."
     },
     "figura": {
       "molde": "triangulo",
@@ -797,8 +797,8 @@
     "explicacao_acerto": "Isso! 4 + 4 = 8 < 10, não alcançam um ao outro.",
     "explicacao_erro": "A resposta correta é Não. 4 + 4 = 8 < 10, não alcançam um ao outro.",
     "explicacao_alternativas": {
-      "B": "Sim não confere: 4 + 4 = 8 < 10.",
-      "C": "Apenas se for retângulo não confere: não fecha.",
+      "B": "4 + 4 = 8 < 10.",
+      "C": "Não fecha.",
       "D": "Lados são diferentes."
     },
     "figura": {
@@ -834,7 +834,7 @@
     "enunciado": "As medidas <strong>6, 6 e 11</strong> formam um triângulo.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 6 + 6 = 12 > 11.",
-    "explicacao_erro": "A afirmação é verdadeiro. 6 + 6 = 12 > 11.",
+    "explicacao_erro": "A afirmação é verdadeira. 6 + 6 = 12 > 11.",
     "figura": {
       "molde": "triangulo",
       "dados": {
@@ -925,7 +925,7 @@
     "enunciado": "Os lados <strong>1, 1 e 3</strong> formam um triângulo.",
     "correta": false,
     "explicacao_acerto": "Falso! 1 + 1 = 2 < 3.",
-    "explicacao_erro": "A afirmação é falso. 1 + 1 = 2 < 3."
+    "explicacao_erro": "A afirmação é falsa. 1 + 1 = 2 < 3."
   },
   {
     "id": "9G2.2_q068",
@@ -985,9 +985,9 @@
     "explicacao_acerto": "Certo! 4 + 7 = 11 > 10.",
     "explicacao_erro": "Confira a soma dos dois menores em cada opção.",
     "explicacao_alternativas": {
-      "A": "1, 5 e 7 não confere: 1 + 5 = 6 < 7.",
-      "B": "2, 6 e 9 não confere: 2 + 6 = 8 < 9.",
-      "D": "3, 3 e 8 não confere: 3 + 3 = 6 < 8."
+      "A": "1 + 5 = 6 < 7.",
+      "B": "2 + 6 = 8 < 9.",
+      "D": "3 + 3 = 6 < 8."
     }
   },
   {
@@ -1004,7 +1004,7 @@
     "enunciado": "Se os lados medem <strong>8, 8 e 8</strong>, o triângulo é válido e equilátero.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 8 + 8 = 16 > 8.",
-    "explicacao_erro": "A afirmação é verdadeiro. 8 + 8 = 16 > 8.",
+    "explicacao_erro": "A afirmação é verdadeira. 8 + 8 = 16 > 8.",
     "figura": {
       "molde": "triangulo",
       "dados": {
@@ -1124,9 +1124,9 @@
     "explicacao_acerto": "Isso! Com x = 17, 6 + 10 = 16 < 17.",
     "explicacao_erro": "O intervalo válido é 4 < x < 16.",
     "explicacao_alternativas": {
-      "D": "5 não confere: 5 + 6 = 11 > 10.",
-      "B": "8 não confere: 6 + 8 = 14 > 10.",
-      "C": "15 não confere: 6 + 10 = 16 > 15."
+      "D": "Com x = 5, temos 5 + 6 = 11 > 10 (forma triângulo).",
+      "B": "Com x = 8, temos 6 + 8 = 14 > 10 (forma triângulo).",
+      "C": "Com x = 15, temos 6 + 10 = 16 > 15 (forma triângulo)."
     },
     "figura": {
       "molde": "tabela",
@@ -1198,7 +1198,7 @@
     "enunciado": "Em um triângulo, se dois lados medem <strong>8 e 8</strong>, o terceiro lado pode medir <strong>15</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 8 + 8 = 16 > 15.",
-    "explicacao_erro": "A afirmação é verdadeiro. 8 + 8 = 16 > 15.",
+    "explicacao_erro": "A afirmação é verdadeira. 8 + 8 = 16 > 15.",
     "figura": {
       "molde": "triangulo",
       "dados": {
@@ -1278,8 +1278,8 @@
     "explicacao_erro": "x > 8 − 5 = 3 → mínimo inteiro é 4.",
     "explicacao_alternativas": {
       "A": "Se x = 3, 5 + 3 = 8 não fecha.",
-      "C": "18 não confere: x = 4 já fecha.",
-      "D": "19 não confere: não é o menor."
+      "C": "x = 4 já fecha.",
+      "D": "Não é o menor."
     },
     "figura": {
       "molde": "triangulo",
@@ -1356,9 +1356,9 @@
     "explicacao_acerto": "Isso! 3 + 4 + 5 = 12 e 3 + 4 > 5.",
     "explicacao_erro": "Confira soma = 12 e desigualdade triangular.",
     "explicacao_alternativas": {
-      "A": "1, 5 e 6 não confere: 1 + 5 = 6.",
-      "B": "2, 4 e 6 não confere: 2 + 4 = 6.",
-      "D": "2, 2 e 8 não confere: 2 + 2 = 4 < 8."
+      "A": "1 + 5 = 6.",
+      "B": "2 + 4 = 6.",
+      "D": "2 + 2 = 4 < 8."
     },
     "figura": {
       "molde": "triangulo",

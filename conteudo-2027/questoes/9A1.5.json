@@ -426,9 +426,9 @@
     "explicacao_acerto": "Correto! 2 + 5 = 7, então (2, 5) satisfaz a equação.",
     "explicacao_erro": "Substitua x e y em x + y e verifique qual soma dá 7.",
     "explicacao_alternativas": {
-      "B": "(3, 5) não confere: 3 + 5 = 8, não 7.",
-      "C": "(4, 2) não confere: 4 + 2 = 6, não 7.",
-      "D": "(1, 5) não confere: 1 + 5 = 6, não 7."
+      "B": "3 + 5 = 8, não 7.",
+      "C": "4 + 2 = 6, não 7.",
+      "D": "1 + 5 = 6, não 7."
     },
     "figura": {
       "molde": "tabela",
@@ -486,8 +486,8 @@
     "explicacao_acerto": "Isso! 4 + y = 9 dá y = 5 peras.",
     "explicacao_erro": "Substitua x = 4 em x + y = 9 e isole y.",
     "explicacao_alternativas": {
-      "A": "4 não confere: 4 + 4 = 8.",
-      "C": "6 não confere: 4 + 6 = 10.",
+      "A": "4 + 4 = 8.",
+      "C": "4 + 6 = 10.",
       "D": "Somou 4 + 9 em vez de subtrair."
     }
   },
@@ -610,7 +610,7 @@
     "explicacao_acerto": "Certo! A está em x = 2 e y = 3, logo A = (2, 3).",
     "explicacao_erro": "Leia primeiro a coordenada x (horizontal) e depois y (vertical).",
     "explicacao_alternativas": {
-      "B": "(3, 2) não confere: inverteu x e y.",
+      "B": "Inverteu x e y.",
       "A": "A está à direita do eixo y, então x é positivo.",
       "D": "A está acima do eixo x, então y é positivo."
     },
@@ -700,8 +700,8 @@
     "explicacao_erro": "No eixo x, a segunda coordenada (y) é sempre 0.",
     "explicacao_alternativas": {
       "A": "(0, 5) está sobre o eixo y.",
-      "C": "(5, 5) não confere: y = 5 ≠ 0.",
-      "B": "(1, 5) não confere: y = 5 ≠ 0."
+      "C": "y = 5 ≠ 0.",
+      "B": "y = 5 ≠ 0."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -772,9 +772,9 @@
     "explicacao_acerto": "Isso! 0 = x − 3 implica x = 3.",
     "explicacao_erro": "Substitua y = 0 e resolva x − 3 = 0.",
     "explicacao_alternativas": {
-      "C": "−3 não confere: −3 − 3 = −6.",
-      "B": "0 não confere: 0 − 3 = −3.",
-      "D": "6 não confere: 6 − 3 = 3."
+      "C": "−3 − 3 = −6.",
+      "B": "0 − 3 = −3.",
+      "D": "6 − 3 = 3."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -950,8 +950,8 @@
     "explicacao_acerto": "Muito bem! x = 12 − 7 = 5.",
     "explicacao_erro": "Isole x subtraindo 7 de 12.",
     "explicacao_alternativas": {
-      "A": "4 não confere: 4 + 7 = 11.",
-      "B": "6 não confere: 6 + 7 = 13.",
+      "A": "4 + 7 = 11.",
+      "B": "6 + 7 = 13.",
       "D": "Somou em vez de subtrair."
     }
   },
@@ -1022,9 +1022,9 @@
     "explicacao_acerto": "Certo! Para x = 2, y = 3·2 = 6.",
     "explicacao_erro": "Multiplique x por 3 e confira se dá y.",
     "explicacao_alternativas": {
-      "A": "(1, 4) não confere: 3·1 = 3 ≠ 4.",
-      "C": "(3, 6) não confere: 3·3 = 9 ≠ 6.",
-      "B": "(2, 5) não confere: 3·2 = 6 ≠ 5."
+      "A": "3·1 = 3 ≠ 4.",
+      "C": "3·3 = 9 ≠ 6.",
+      "B": "3·2 = 6 ≠ 5."
     }
   },
   {
@@ -1240,9 +1240,9 @@
     "explicacao_acerto": "Exato! y = 2·5 + 6 = 16 reais.",
     "explicacao_erro": "Substitua x = 5 na fórmula y = 2x + 6.",
     "explicacao_alternativas": {
-      "A": "R$ 13 não confere: 2 + 5 + 6 = 13.",
-      "B": "R$ 14 não confere: 2·4 + 6 = 14.",
-      "D": "R$ 18 não confere: 2·6 + 6 = 18."
+      "A": "2 + 5 + 6 = 13.",
+      "B": "2·4 + 6 = 14.",
+      "D": "2·6 + 6 = 18."
     },
     "figura": {
       "molde": "tabela",
@@ -1348,13 +1348,6 @@
           -1,
           10
         ],
-        "pontos": [
-          {
-            "x": 2,
-            "y": 5,
-            "rotulo": "P"
-          }
-        ],
         "funcoes": [
           {
             "a": -3,
@@ -1457,13 +1450,6 @@
         "y": [
           -1,
           6
-        ],
-        "pontos": [
-          {
-            "x": 2,
-            "y": 3,
-            "rotulo": "I"
-          }
         ],
         "funcoes": [
           {
@@ -1717,13 +1703,6 @@
           -3,
           6
         ],
-        "pontos": [
-          {
-            "x": 4,
-            "y": 5,
-            "rotulo": "P"
-          }
-        ],
         "funcoes": [
           {
             "a": 2,
@@ -1780,9 +1759,9 @@
             "30"
           ],
           [
-            "4",
-            "60",
-            "60"
+            "?",
+            "?",
+            "?"
           ],
           [
             "6",
@@ -1828,13 +1807,6 @@
         "y": [
           -1,
           8
-        ],
-        "pontos": [
-          {
-            "x": 4,
-            "y": 7,
-            "rotulo": "I"
-          }
         ],
         "funcoes": [
           {

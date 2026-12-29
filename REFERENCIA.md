@@ -296,6 +296,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, app 3.3.3 e painel 1.22.3 (`teste`):** revisão dos textos do 4º bimestre com o Gemini (14 habilidades, 259 retornos limpos) e 31 figuras que não mostram mais a resposta; 46 figuras a remover ou trocar esperam o professor (`materiais/lotes/revisao-4bim-pacote-2026-12-20.md`).
 - **29/12, app 3.3.2 e painel 1.22.2 (`teste`):** revisão dos textos do 3º bimestre com o Gemini (17 habilidades, 70 linhas e 332 retornos limpos; `materiais/lotes/revisao-3bim-pacote-2026-12-20.md`).
 - **29/12, app 3.3.1 e painel 1.22.1 (`teste`):** revisão dos textos do 2º bimestre com o Gemini (15 habilidades, 163 correções e 446 retornos limpos; `materiais/lotes/revisao-2bim-pacote-2026-12-20.md`).
 - **29/12, app 3.3.0 (`teste`):** app em todos os tipos de tela (`css/telas-tipos.css`): menu na lateral no celular deitado, questão em 2 colunas, monitor grande, celular mini e giro do app instalado liberado. https://claude.ai/artifact/TErFFjGRtw9JuuWzmL7yLo

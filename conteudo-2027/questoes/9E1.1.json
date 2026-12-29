@@ -632,8 +632,8 @@
     "explicacao_erro": "Meio de transporte é uma variável qualitativa nominal.",
     "explicacao_alternativas": {
       "B": "Não há ordem natural entre ônibus, pé e carro.",
-      "C": "quantitativa discreta não confere: não é número.",
-      "D": "quantitativa contínua não confere: não é número."
+      "C": "Não é número.",
+      "D": "Não é número."
     },
     "figura": {
       "molde": "grafico_setores",
@@ -850,9 +850,9 @@
     "explicacao_acerto": "Correto! 10 + 20 + 15 + 5 = 50 famílias.",
     "explicacao_erro": "Somando as frequências das 4 barras: 50 famílias.",
     "explicacao_alternativas": {
-      "A": "30 não confere: soma incompleta.",
-      "C": "40 não confere: soma incompleta.",
-      "D": "60 não confere: soma maior."
+      "A": "Soma incompleta.",
+      "C": "Soma incompleta.",
+      "D": "Soma maior."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -900,7 +900,7 @@
     "explicacao_acerto": "Correto! A população é o conjunto completo estudado: os 50 000 habitantes.",
     "explicacao_erro": "População é o todo; amostra é a parte entrevistada.",
     "explicacao_alternativas": {
-      "A": "Os 500 entrevistados não confere: essa é a amostra.",
+      "A": "Essa é a amostra.",
       "B": "Essa é a variável.",
       "D": "Não faz parte da população."
     }
@@ -954,7 +954,7 @@
     "explicacao_acerto": "Correto! P, M e G possuem uma ordem de tamanho.",
     "explicacao_erro": "Tamanho de roupa é uma categoria ordenada (ordinal).",
     "explicacao_alternativas": {
-      "B": "Bairro de residência não confere: nominal.",
+      "B": "Nominal.",
       "C": "Quantitativa contínua.",
       "D": "Quantitativa discreta."
     }
@@ -981,8 +981,8 @@
     "explicacao_acerto": "Correto! Tempo é uma medida contínua.",
     "explicacao_erro": "Grandezas medidas em escala contínua são quantitativas contínuas.",
     "explicacao_alternativas": {
-      "A": "qualitativa nominal não confere: é numérica.",
-      "D": "qualitativa ordinal não confere: é numérica.",
+      "A": "É numérica.",
+      "D": "É numérica.",
       "C": "O tempo pode ser fracionado (ex.: 12,5 min)."
     }
   },
@@ -1008,8 +1008,8 @@
     "explicacao_acerto": "Correto! A amostra é o subconjunto selecionado: 40 estudantes.",
     "explicacao_erro": "A amostra é a parte pesquisada da população.",
     "explicacao_alternativas": {
-      "A": "800 estudantes não confere: é a população.",
-      "B": "50 estudantes não confere: valor incorreto.",
+      "A": "É a população.",
+      "B": "Valor incorreto.",
       "D": "São os não entrevistados."
     }
   },
@@ -1236,9 +1236,9 @@
     "explicacao_acerto": "Correto! Amostra = 40 + 40 = 80; população = 400; 80 ÷ 400 = 20%.",
     "explicacao_erro": "80 de 400 representa 20%.",
     "explicacao_alternativas": {
-      "A": "15% não confere: erro de fração.",
-      "B": "25% não confere: erro de divisão.",
-      "D": "30% não confere: erro de fração."
+      "A": "Erro de fração.",
+      "B": "Erro de divisão.",
+      "D": "Erro de fração."
     },
     "figura": {
       "molde": "grafico_colunas",
@@ -1334,24 +1334,24 @@
         "titulo": "Pesquisa esportiva",
         "cabecalho": [
           "Variável",
-          "Tipo"
+          "Exemplo"
         ],
         "linhas": [
           [
             "Idade",
-            "Quant."
+            "14 anos"
           ],
           [
             "Horas/sem",
-            "Quant."
+            "3 h"
           ],
           [
             "Esporte",
-            "Qual."
+            "Vôlei"
           ],
           [
             "Gols",
-            "Quant."
+            "2"
           ]
         ]
       }
@@ -1510,7 +1510,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Se uma escola tem 300 alunos no turno da manhã e 100 à tarde, uma amostra estratificada de 40 alunos deve conter quantos da manhã (proporção da tabela)?",
+    "enunciado": "Se uma escola tem 300 alunos no turno da manhã e 100 à tarde, uma amostra estratificada de 40 alunos deve conter quantos da manhã (proporção do gráfico)?",
     "alternativas": [
       "10",
       "30",
@@ -1617,8 +1617,8 @@
     "explicacao_erro": "4 + 6 + 5 = 15 alunos entrevistados.",
     "explicacao_alternativas": {
       "A": "Esqueceu uma turma.",
-      "C": "18 não confere: erro de soma.",
-      "B": "20 não confere: erro de soma."
+      "C": "Erro de soma.",
+      "B": "Erro de soma."
     },
     "figura": {
       "molde": "tabela",
@@ -1758,7 +1758,7 @@
     "explicacao_erro": "Códigos numéricos de identificação são qualitativos nominais.",
     "explicacao_alternativas": {
       "A": "Código não é contagem numérica.",
-      "C": "Contínua e nominal não confere: ordem trocada.",
+      "C": "Ordem trocada.",
       "D": "Nenhuma é ordinal/discreta."
     },
     "figura": {

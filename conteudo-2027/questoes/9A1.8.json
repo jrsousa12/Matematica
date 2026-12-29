@@ -511,7 +511,7 @@
     "explicacao_alternativas": {
       "A": "Seria crescente se a > 0.",
       "C": "Seria constante se a = 0.",
-      "D": "quadrática não confere: não há termo x²."
+      "D": "Não há termo x²."
     }
   },
   {
@@ -574,7 +574,7 @@
     "enunciado": "A função <strong>f(x) = 2x + 5</strong> corta o eixo y no ponto <strong>(0, 5)</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! f(0) = 2·0 + 5 = 5.",
-    "explicacao_erro": "A afirmação é verdadeiro (f(0) = 2·0 + 5 = 5)."
+    "explicacao_erro": "A afirmação é verdadeira (f(0) = 2·0 + 5 = 5)."
   },
   {
     "id": "9A1.8_q056",
@@ -774,7 +774,7 @@
     "explicacao_alternativas": {
       "B": "4 é o coeficiente angular (inclinação).",
       "C": "Faltou o sinal negativo.",
-      "D": "0 não confere: f(0) = −2, não 0."
+      "D": "f(0) = −2, não 0."
     }
   },
   {
@@ -791,7 +791,7 @@
     "enunciado": "O gráfico de <strong>f(x) = 5x</strong> passa pela origem <strong>(0, 0)</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Como b = 0, f(0) = 0.",
-    "explicacao_erro": "A afirmação é verdadeiro (Como b = 0, f(0) = 0).",
+    "explicacao_erro": "A afirmação é verdadeira (como b = 0, f(0) = 0).",
     "figura": {
       "molde": "plano_cartesiano",
       "dados": {
@@ -857,8 +857,8 @@
     "explicacao_erro": "Observe o comportamento da reta da esquerda para a direita.",
     "explicacao_alternativas": {
       "A": "A reta sobe da esquerda para a direita.",
-      "C": "constante não confere: não é horizontal.",
-      "D": "quadrática não confere: não é curva."
+      "C": "Não é horizontal.",
+      "D": "Não é curva."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -894,7 +894,7 @@
     "enunciado": "Na função <strong>f(x) = −x² + 4</strong>, o vértice é um ponto de <strong>máximo</strong>.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! Como a = −1 < 0, a parábola abre para baixo e o vértice é o ponto mais alto.",
-    "explicacao_erro": "A afirmação é verdadeiro (Como a = −1 < 0, a parábola abre para baixo e o vértice é o ponto mais alto)."
+    "explicacao_erro": "A afirmação é verdadeira (como a = −1 < 0, a parábola abre para baixo e o vértice é o ponto mais alto)."
   },
   {
     "id": "9A1.8_q066",
@@ -983,7 +983,7 @@
     "enunciado": "Uma função quadrática pode ter 0, 1 ou 2 raízes reais.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! A parábola pode não tocar, tocar em 1 ponto ou cortar em 2 pontos o eixo x.",
-    "explicacao_erro": "A afirmação é verdadeiro (A parábola pode não tocar, tocar em 1 ponto ou cortar em 2 pontos o eixo x)."
+    "explicacao_erro": "A afirmação é verdadeira (a parábola pode não tocar, tocar em 1 ponto ou cortar em 2 pontos o eixo x)."
   },
   {
     "id": "9A1.8_q069",
@@ -1144,13 +1144,6 @@
           -2,
           4
         ],
-        "pontos": [
-          {
-            "x": 2,
-            "y": -1,
-            "rotulo": "V"
-          }
-        ],
         "funcoes": [
           {
             "a": 1,
@@ -1221,7 +1214,7 @@
     "ativa": true,
     "enunciado": "A reta <strong>f(x) = 2x + 1</strong> e a parábola <strong>g(x) = x²</strong> não têm ponto em comum no primeiro quadrante.",
     "correta": false,
-    "explicacao_acerto": "Falso! Elas se cruzam no ponto (2, 5)? Não: 2²=4 e 2·2+1=5; mas em x ≈ 2,41 elas se cruzam no 1º quadrante.",
+    "explicacao_acerto": "Falso! Igualando x² = 2x + 1, obtemos x = 1 + √2 ≈ 2,41 (com y ≈ 5,83), ponto de encontro no 1º quadrante.",
     "explicacao_erro": "Veja o gráfico: a reta corta a parábola em dois pontos.",
     "figura": {
       "molde": "plano_cartesiano",
@@ -1283,13 +1276,6 @@
         "y": [
           -1,
           6
-        ],
-        "pontos": [
-          {
-            "x": 2,
-            "y": 1,
-            "rotulo": "V"
-          }
         ],
         "funcoes": [
           {
@@ -1427,7 +1413,7 @@
     "explicacao_acerto": "Isso! O eixo de simetria passa pelo vértice: x = −(−6)/2 = 3.",
     "explicacao_erro": "A resposta correta é x = 3 (O eixo de simetria passa pelo vértice: x = −(−6)/2 = 3).",
     "explicacao_alternativas": {
-      "B": "x = −3 não confere: sinal invertido.",
+      "B": "Sinal invertido.",
       "C": "Esqueceu de dividir por 2.",
       "A": "5 é o corte no eixo y."
     },
@@ -1510,8 +1496,8 @@
     "explicacao_acerto": "Perfeito! Em t = 2 s, h(2) = −4 + 8 = 4 m (vértice).",
     "explicacao_erro": "Procure o maior valor de h(t) na tabela.",
     "explicacao_alternativas": {
-      "B": "t = 1 s não confere: h(1) = 3 m.",
-      "C": "t = 3 s não confere: h(3) = 3 m.",
+      "B": "h(1) = 3 m.",
+      "C": "h(3) = 3 m.",
       "D": "h(4) = 0 m (volta ao chão)."
     },
     "figura": {
@@ -1571,13 +1557,6 @@
           -2,
           5
         ],
-        "pontos": [
-          {
-            "x": 3,
-            "y": 4,
-            "rotulo": "V"
-          }
-        ],
         "funcoes": [
           {
             "a": -1,
@@ -1610,8 +1589,8 @@
     "explicacao_acerto": "Brilhante! x² = x + 2 → x² − x − 2 = 0 → x = −1 ou x = 2.",
     "explicacao_erro": "Iguale as duas leis e resolva a equação do 2º grau.",
     "explicacao_alternativas": {
-      "A": "(−2, 0) e (1, 1) não confere: (−2)² = 4 ≠ 0.",
-      "C": "(0, 2) e (2, 4) não confere: 0² = 0 ≠ 2.",
+      "A": "(−2)² = 4 ≠ 0.",
+      "C": "0² = 0 ≠ 2.",
       "D": "Em x = 1, 1 + 2 = 3 ≠ 1."
     },
     "figura": {
@@ -1624,18 +1603,6 @@
         "y": [
           -1,
           6
-        ],
-        "pontos": [
-          {
-            "x": -1,
-            "y": 1,
-            "rotulo": "A"
-          },
-          {
-            "x": 2,
-            "y": 4,
-            "rotulo": "B"
-          }
         ],
         "funcoes": [
           {
@@ -1693,11 +1660,6 @@
             "x": 2,
             "y": -1,
             "rotulo": "V"
-          },
-          {
-            "x": 4,
-            "y": 3,
-            "rotulo": "B"
           }
         ],
         "funcoes": [
@@ -1793,13 +1755,6 @@
         "y": [
           -5,
           3
-        ],
-        "pontos": [
-          {
-            "x": 1,
-            "y": -4,
-            "rotulo": "V"
-          }
         ],
         "funcoes": [
           {

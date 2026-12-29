@@ -457,9 +457,9 @@
     "explicacao_acerto": "Exato! x² = 25 → x = 5.",
     "explicacao_erro": "Subtraia 5 de 30 e extraia a raiz quadrada.",
     "explicacao_alternativas": {
-      "B": "4 não confere: 4² + 5 = 21.",
-      "C": "6 não confere: 6² + 5 = 41.",
-      "D": "7 não confere: 7² + 5 = 54."
+      "B": "4² + 5 = 21.",
+      "C": "6² + 5 = 41.",
+      "D": "7² + 5 = 54."
     }
   },
   {
@@ -476,7 +476,7 @@
     "enunciado": "Se o lado de um quadrado dobra, sua área também dobra.",
     "correta": false,
     "explicacao_acerto": "Falso! A área é multiplicada por 4, pois (2L)² = 4L².",
-    "explicacao_erro": "A afirmação é falso (A área é multiplicada por 4, pois (2L)² = 4L²)."
+    "explicacao_erro": "A afirmação é falsa (a área é multiplicada por 4, pois (2L)² = 4L²)."
   },
   {
     "id": "9A2.4_q054",
@@ -531,8 +531,8 @@
     "explicacao_acerto": "Isso! 2x² = 50 → x² = 25 → x = 5.",
     "explicacao_erro": "Divida 50 por 2 e depois tire a raiz.",
     "explicacao_alternativas": {
-      "A": "4 não confere: 2·4² = 32.",
-      "C": "10 não confere: 2·10² = 200.",
+      "A": "2·4² = 32.",
+      "C": "2·10² = 200.",
       "D": "25 é x², falta tirar a raiz."
     },
     "figura": {
@@ -602,7 +602,7 @@
     "explicacao_alternativas": {
       "A": "6 m é apenas um lado.",
       "B": "12 m é apenas 2 lados.",
-      "D": "36 m não confere: 36 m² é a área."
+      "D": "36 m² é a área."
     },
     "figura": {
       "molde": "retangulo",
@@ -697,9 +697,9 @@
     "explicacao_acerto": "Certo! 12² = 144.",
     "explicacao_erro": "Teste os quadrados de 11 a 14.",
     "explicacao_alternativas": {
-      "A": "11 não confere: 11² = 121.",
-      "C": "13 não confere: 13² = 169.",
-      "B": "14 não confere: 14² = 196."
+      "A": "11² = 121.",
+      "C": "13² = 169.",
+      "B": "14² = 196."
     }
   },
   {
@@ -747,7 +747,7 @@
     "enunciado": "Os números <strong>5 e 6</strong> satisfazem x(x + 1) = 30.",
     "correta": true,
     "explicacao_acerto": "Verdadeiro! 5 × 6 = 30.",
-    "explicacao_erro": "A afirmação é verdadeiro (5 × 6 = 30)."
+    "explicacao_erro": "A afirmação é verdadeira (5 × 6 = 30)."
   },
   {
     "id": "9A2.4_q063",
@@ -772,8 +772,8 @@
     "explicacao_erro": "A resposta correta é 4 m (2x² = 32 → x² = 16 → x = 4 m).",
     "explicacao_alternativas": {
       "B": "8 m é o comprimento.",
-      "C": "16 m não confere: 16 é x².",
-      "D": "6 m não confere: 2·6² = 72 ≠ 32."
+      "C": "16 é x².",
+      "D": "2·6² = 72 ≠ 32."
     },
     "figura": {
       "molde": "retangulo",
@@ -818,7 +818,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Um triplo do quadrado de um número positivo é 27. Qual é o número?",
+    "enunciado": "O triplo do quadrado de um número positivo é 27. Qual é o número?",
     "alternativas": [
       "6",
       "3",
@@ -829,9 +829,9 @@
     "explicacao_acerto": "Correto! 3x² = 27 → x² = 9 → x = 3.",
     "explicacao_erro": "Divida 27 por 3 e tire a raiz.",
     "explicacao_alternativas": {
-      "A": "6 não confere: 3·6² = 108.",
+      "A": "3·6² = 108.",
       "C": "9 é x², falta tirar a raiz.",
-      "D": "1 não confere: 3·1² = 3."
+      "D": "3·1² = 3."
     },
     "figura": {
       "molde": "tabela",
@@ -907,9 +907,9 @@
     "explicacao_acerto": "Isso! 6 × 7 = 42; o maior é 7.",
     "explicacao_erro": "Fatore 42 em dois inteiros seguidos.",
     "explicacao_alternativas": {
-      "A": "6 não confere: 6 é o menor.",
-      "B": "8 não confere: 7·8 = 56.",
-      "D": "21 não confere: dividiu por 2."
+      "A": "6 é o menor.",
+      "B": "7·8 = 56.",
+      "D": "Dividiu por 2."
     }
   },
   {
@@ -970,9 +970,9 @@
     "explicacao_acerto": "Exato! 5² = 25 e 6² = 36 > 30.",
     "explicacao_erro": "A resposta correta é 6 (5² = 25 e 6² = 36 > 30).",
     "explicacao_alternativas": {
-      "A": "5 não confere: 5² = 25 ≤ 30.",
+      "A": "5² = 25 ≤ 30.",
       "C": "7² = 49, mas 6² = 36 já passa de 30.",
-      "B": "4 não confere: 4² = 16."
+      "B": "4² = 16."
     }
   },
   {
@@ -1028,9 +1028,9 @@
     "explicacao_acerto": "Correto! 5 + 7 = 12 e 5·7 = 35.",
     "explicacao_erro": "Resolva x² − 12x + 35 = 0.",
     "explicacao_alternativas": {
-      "B": "4 e 8 não confere: 4·8 = 32.",
-      "C": "3 e 9 não confere: 3·9 = 27.",
-      "D": "6 e 6 não confere: 6·6 = 36."
+      "B": "4·8 = 32.",
+      "C": "3·9 = 27.",
+      "D": "6·6 = 36."
     },
     "figura": {
       "molde": "tabela",
@@ -1107,8 +1107,8 @@
     "explicacao_erro": "Resolva −t² + 6t = 0 para t > 0.",
     "explicacao_alternativas": {
       "A": "3 s é o instante da altura máxima.",
-      "C": "9 s não confere: h(9) = −27.",
-      "D": "12 s não confere: h(12) = −72."
+      "C": "h(9) = −27.",
+      "D": "h(12) = −72."
     },
     "figura": {
       "molde": "plano_cartesiano",
@@ -1184,9 +1184,9 @@
     "explicacao_acerto": "Muito bem! 3² + 4² = 9 + 16 = 25.",
     "explicacao_erro": "Monte x² + (x + 1)² = 25.",
     "explicacao_alternativas": {
-      "A": "2 e 3 não confere: 4 + 9 = 13.",
-      "B": "4 e 5 não confere: 16 + 25 = 41.",
-      "D": "1 e 2 não confere: 1 + 4 = 5."
+      "A": "4 + 9 = 13.",
+      "B": "16 + 25 = 41.",
+      "D": "1 + 4 = 5."
     },
     "figura": {
       "molde": "tabela",
@@ -1333,7 +1333,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Um foto quadrada de lado <strong>x</strong> ganha uma moldura de 2 cm em toda a volta, chegando a uma área total de <strong>144 cm²</strong>. Quanto mede o lado da foto?",
+    "enunciado": "Uma foto quadrada de lado <strong>x</strong> ganha uma moldura de 2 cm em toda a volta, chegando a uma área total de <strong>144 cm²</strong>. Quanto mede o lado da foto?",
     "resposta": "8",
     "erros_previstos": [
       {
@@ -1352,8 +1352,8 @@
       "dados": {
         "base": 12,
         "altura": 12,
-        "rotuloBase": "x + 4",
-        "rotuloAltura": "x + 4"
+        "rotuloBase": "?",
+        "rotuloAltura": "?"
       }
     }
   },
@@ -1381,7 +1381,7 @@
     "explicacao_alternativas": {
       "C": "Confira: 5 + 12 = 17, dobro = 34.",
       "B": "Errou a multiplicação de 17 por 2.",
-      "D": "38 m não confere: não é 38."
+      "D": "Com lados 5 m e 12 m, o perímetro é 2·(5 + 12) = 34 m, não 38 m."
     },
     "figura": {
       "molde": "retangulo",
@@ -1450,9 +1450,9 @@
     "explicacao_acerto": "Excelente! n(n − 3)/2 = 20 → n² − 3n − 40 = 0 → n = 8 (octógono).",
     "explicacao_erro": "Multiplique 20 por 2 e resolva n² − 3n − 40 = 0.",
     "explicacao_alternativas": {
-      "A": "7 não confere: heptágono tem 14.",
-      "C": "9 não confere: eneágono tem 27.",
-      "D": "10 não confere: decágono tem 35."
+      "A": "Heptágono tem 14.",
+      "C": "Eneágono tem 27.",
+      "D": "Decágono tem 35."
     },
     "figura": {
       "molde": "poligono",
@@ -1494,13 +1494,6 @@
         "y": [
           0,
           17
-        ],
-        "pontos": [
-          {
-            "x": 4,
-            "y": 16,
-            "rotulo": "M"
-          }
         ],
         "funcoes": [
           {
