@@ -15,6 +15,9 @@ test('publicação: 4 bimestres + índice, todas as questões e lições, cada u
   for (const b of indice.bimestres) {
     const p = JSON.parse(arquivos[b.arquivo]);
     assert.equal(p.questoes.length, b.questoes);
+    assert.match(b.marca, /^[0-9a-f]{12}$/);
+    assert.equal(p.marca, b.marca);
+    assert.ok(b.licoes > 0, `bimestre ${b.numero} tem lições`);
     for (const item of [...p.questoes, ...p.licoes]) {
       assert.equal(bimDe.get(item.habilidade), b.numero, item.id);
       assert.equal(item.arquivo, undefined);
@@ -26,4 +29,5 @@ test('publicação: 4 bimestres + índice, todas as questões e lições, cada u
   assert.equal(questoes, c.questoes.length);
   assert.equal(licoes, c.licoes.length);
   assert.equal(indice.content_version, c.indice.content_version);
+  assert.match(indice.marca, /^[0-9a-f]{12}$/);
 });

@@ -58,6 +58,26 @@ ok((await P.ler('config', 'migracao_habilidades'))?.value === true, 'migração 
 await P.abrir('#/home');
 await page.waitForTimeout(1000);
 ok((await P.ler('respostas')).length === 2 && (await P.ler('dominio_habilidade')).length === dominio.length, 'reabrir não duplica respostas nem domínio');
+
+// 4) Celular com o conteúdo de antes de uma correção (mesma content_version, sem a lição da 9N2.1): ao abrir, a lição chega.
+// Defeito de 29/12/2026: a tela da habilidade dizia "Lição em breve" para sempre.
+await page.evaluate(() => new Promise((res, rej) => {
+  const pedido = indexedDB.open('app_matematica_9ano');
+  pedido.onerror = rej;
+  pedido.onsuccess = () => {
+    const banco = pedido.result;
+    const t = banco.transaction(['meta', 'licoes_hab'], 'readwrite');
+    t.objectStore('meta').delete('marca_conteudo_2027');
+    t.objectStore('licoes_hab').delete('9N2.1_l01');
+    t.objectStore('licoes_hab').delete('9N2.1_l02');
+    t.oncomplete = () => { banco.close(); res(); };
+  };
+}));
+ok(!(await P.ler('licoes_hab')).some((l) => l.habilidade === '9N2.1'), 'preparo: celular sem as lições da 9N2.1');
+await P.abrir('#/habilidade/9N2.1');
+await page.waitForSelector('.caminho');
+ok(await page.locator('a.caminho', { hasText: 'Aprender' }).count() === 1 && await page.locator('a.caminho', { hasText: 'Lembrar' }).count() === 1, 'lição e ficha da 9N2.1 chegam ao abrir o app');
+ok(await page.getByText('em breve').count() === 0, 'nada de "em breve" numa habilidade que tem lição');
 ok(P.erros.length === 0, 'sem erros no console: ' + P.erros.join(' | '));
 
 await P.ctx.close(); await browser.close();
