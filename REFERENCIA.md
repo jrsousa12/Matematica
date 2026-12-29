@@ -296,6 +296,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, app 3.3.22 e painel 1.22.20 (`teste`):** lote 8 da revisão das lições do 2º ao 4º bimestre (o 1º do 4º bimestre: 9G2.8, 9G1.1, 9G2.1, 9A1.5 e 9A1.8), aprovado pelo professor.
 - **29/12, app 3.3.21 e painel 1.22.19 (`teste`):** lote 7 da revisão das lições do 2º ao 4º bimestre (o último do 3º bimestre: 9G1.8, 9G2.7, 9G1.2, 9G1.3 e 9M2.4), aprovado pelo professor.
 - **29/12, app 3.3.20 e painel 1.22.18 (`teste`):** lote 6 da revisão das lições do 2º ao 4º bimestre (o 2º do 3º bimestre: 9M2.2, 9M2.3, 9G1.7, 9G2.5, 9G2.6 e 9G2.4), aprovado pelo professor.
 - **29/12, app 3.3.19 e painel 1.22.17 (`teste`):** lote 5 da revisão das lições do 2º ao 4º bimestre (o 1º do 3º bimestre: 9G1.9, 9G1.10, 9G1.5, 9G1.6, 9G1.4 e 9G2.3), aprovado pelo professor.

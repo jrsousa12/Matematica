@@ -24297,20 +24297,20 @@ Obs.: ____________________
 
 Determine o ponto médio M do segmento com extremidades A(2, 5) e B(8, 1).
 
-- Calculamos a média das abscissas (x): x_M = (2 + 8) ÷ 2 = 10 ÷ 2 = [[5]].
-- Calculamos a média das ordenadas (y): y_M = (5 + 1) ÷ 2 = 6 ÷ 2 = [[3]].
-- Resposta: O ponto médio é M(5, 3).
+- Faça a média dos valores de x: x_M = (2 + 8) ÷ 2 = 10 ÷ 2 = [[5]].
+- Faça a média dos valores de y: y_M = (5 + 1) ÷ 2 = 6 ÷ 2 = [[3]].
+- Resposta: o ponto médio é M(5, 3).
 
 **Exemplo 2 — Distância entre dois pontos**
 
 Qual é a distância entre os pontos P(1, 2) e Q(4, 6)?
 
-- Calculamos as variações: Δx = 4 − 1 = [[3]] e Δy = 6 − 2 = [[4]].
-- Aplicamos Pitágoras: d = √(3² + 4²) = √(9 + 16) = √[[25]].
-- Extraímos a raiz: d = [[5]].
-- Resposta: A distância entre P e Q é 5 unidades.
+- Veja quanto se anda de P até Q. Na horizontal: 4 − 1 = [[3]]. Na vertical: 6 − 2 = [[4]].
+- Esses são os catetos, e a distância é a hipotenusa: d = √(3² + 4²) = √(9 + 16) = √[[25]].
+- Tire a raiz quadrada: d = [[5]].
+- Resposta: a distância entre P e Q é de 5 unidades.
 
-**Exercício guiado:** Qual é a distância entre os pontos A(0, 0) e B(6, 8) no plano cartesiano? (dica: Use d = √(6² + 8²) como no triângulo retângulo 6-8-10.)
+**Exercício guiado:** Qual é a distância entre os pontos A(0, 0) e B(6, 8) no plano cartesiano? (dica: Pense comigo: de A até B, quanto se anda na horizontal? E na vertical? Que triângulo esses dois caminhos formam?)
 
 Obs.: ____________________
 
@@ -24795,20 +24795,20 @@ Obs.: ____________________
 
 O ponto P(3, 5) sofre uma reflexão em relação ao eixo x. Quais são as coordenadas da sua imagem P'?
 
-- Na reflexão em relação ao eixo x (espelho horizontal), a coordenada x se mantém e a coordenada y troca de sinal.
-- Mantemos x = [[3]].
-- Trocamos o sinal de y = 5, obtendo y' = [[−5]].
-- Resposta: A imagem é P'(3, −5).
+- O eixo x funciona como um espelho deitado. O ponto passa para o outro lado dele, na mesma distância. Então x não muda, e y troca de sinal.
+- O x continua igual: x = [[3]].
+- O y troca de sinal. Era 5 e passa a ser y' = [[−5]].
+- Resposta: a imagem é P'(3, −5).
 
 **Exemplo 2 — Translação no plano**
 
 O ponto A(−2, 4) é transladado 5 unidades para a direita e 3 unidades para baixo. Onde ele vai parar?
 
-- Mover para a direita soma em x: x' = −2 + 5 = [[3]].
-- Mover para baixo subtrai em y: y' = 4 − 3 = [[1]].
-- Resposta: O ponto vai para A'(3, 1).
+- Ir para a direita aumenta o x: x' = −2 + 5 = [[3]].
+- Ir para baixo diminui o y: y' = 4 − 3 = [[1]].
+- Resposta: o ponto vai para A'(3, 1).
 
-**Exercício guiado:** Ao aplicar uma rotação de 180° em torno da origem (0, 0) no ponto P(4, −7), quais são as novas coordenadas? (dica: Uma meia-volta (180°) em torno da origem leva (x, y) para (−x, −y).)
+**Exercício guiado:** Ao aplicar uma rotação de 180° em torno da origem (0, 0) no ponto P(4, −7), quais são as novas coordenadas? (dica: Pense comigo: em uma meia-volta em torno da origem, o ponto vai parar do lado oposto. O que acontece com o sinal de cada coordenada?)
 
 Obs.: ____________________
 
@@ -25296,21 +25296,21 @@ Obs.: ____________________
 
 Partindo da origem (0, 0) voltado para o Leste (+x), um robô anda 4 casas, gira 90° à esquerda e anda 3 casas. Onde ele para?
 
-- Andando 4 casas para o Leste (+x), ele chega a (4, [[0]]).
-- Girar 90° à esquerda de quem olha para o Leste aponta para o Norte ([[+y]]).
-- Andando 3 casas para o Norte, soma 3 em y: (4, [[3]]).
-- Resposta: O robô para no ponto (4, 3).
+- O robô olha para o Leste, que é a direita do plano. Ao andar 4 casas, só o x aumenta: ele chega a (4, [[0]]).
+- Imagine que você é o robô. Olhando para o Leste, a sua esquerda é o Norte, para cima: [[+y]].
+- Agora ele anda 3 casas para o Norte, e só o y aumenta: (4, [[3]]).
+- Resposta: o robô para no ponto (4, 3).
 
 **Exemplo 2 — Deslocamento real pela escala**
 
 Em uma planta na escala 1 : 500, um corredor mede 3 cm de comprimento. Quantos metros ele mede na realidade?
 
-- Na escala 1 : 500, cada 1 cm no desenho vale [[500]] cm na realidade.
-- Multiplicamos: 3 × 500 = [[1 500]] cm.
-- Convertendo para metros (dividindo por 100): 1 500 ÷ 100 = [[15]] m.
-- Resposta: O corredor mede 15 m na realidade.
+- A escala 1 : 500 diz que cada 1 cm do desenho vale [[500]] cm na realidade.
+- São 3 cm no desenho, então multiplique: 3 × 500 = [[1 500]] cm.
+- Cada metro tem 100 cm, então divida por 100: 1 500 ÷ 100 = [[15]] m.
+- Resposta: o corredor mede 15 m na realidade.
 
-**Exercício guiado:** Uma pessoa caminha 6 quarteirões para o Leste e depois 8 quarteirões para o Norte. Se cada quarteirão mede 100 m, qual é a distância em linha reta do ponto inicial até o ponto final? (dica: Leste e Norte são perpendiculares (90°); use Pitágoras nos catetos 600 m e 800 m.)
+**Exercício guiado:** Uma pessoa caminha 6 quarteirões para o Leste e depois 8 quarteirões para o Norte. Se cada quarteirão mede 100 m, qual é a distância em linha reta do ponto inicial até o ponto final? (dica: Pense comigo: que ângulo formam o caminho para o Leste e o caminho para o Norte? Que teorema dá para usar nesse triângulo?)
 
 Obs.: ____________________
 
@@ -25795,20 +25795,20 @@ Obs.: ____________________
 
 O par ordenado (3, 2) é solução da equação 2x + y = 8?
 
-- Substituímos x = [[3]] e y = [[2]] no primeiro membro da equação.
-- Calculamos: 2·(3) + 2 = 6 + 2 = [[8]].
-- Como 8 = 8 (igualdade verdadeira), o par (3, 2) pertence à reta.
-- Resposta: Sim, o par (3, 2) é solução da equação.
+- No par (3, 2), o primeiro número é o x e o segundo é o y. Então x = [[3]] e y = [[2]].
+- Troque as letras na equação: 2·(3) + 2 = 6 + 2 = [[8]].
+- Deu 8, como a equação pede. O par serve, e o ponto (3, 2) está na reta.
+- Resposta: sim, o par (3, 2) é solução da equação.
 
 **Exemplo 2 — Encontrando onde a reta corta os eixos**
 
 Em quais pontos a reta da equação x + 2y = 6 corta o eixo x e o eixo y?
 
-- Para cortar o eixo x, fazemos y = 0: x + 2(0) = 6 => x = [[6]]. Ponto (6, 0).
-- Para cortar o eixo y, fazemos x = 0: 0 + 2y = 6 => y = [[3]]. Ponto (0, 3).
-- Resposta: Corta o eixo x em (6, 0) e o eixo y em (0, 3).
+- No eixo x, todo ponto tem y = 0. Troque y por 0: x + 2(0) = 6, então x = [[6]]. O ponto é (6, 0).
+- No eixo y, todo ponto tem x = 0. Troque x por 0: 0 + 2y = 6, então y = [[3]]. O ponto é (0, 3).
+- Resposta: a reta corta o eixo x em (6, 0) e o eixo y em (0, 3).
 
-**Exercício guiado:** Se o par ordenado (k, 4) é solução da equação 3x − y = 11, qual é o valor de k? (dica: Substitua x por k e y por 4 na equação 3x − y = 11.)
+**Exercício guiado:** Se o par ordenado (k, 4) é solução da equação 3x − y = 11, qual é o valor de k? (dica: Pense comigo: no par (k, 4), qual é o x e qual é o y? Como fica a equação com esses valores?)
 
 Obs.: ____________________
 
@@ -26302,20 +26302,20 @@ Obs.: ____________________
 
 Uma função afim tem gráfico em linha reta que corta o eixo y no ponto (0, 5) e passa por (2, 11). Qual é a sua lei de formação f(x) = ax + b?
 
-- O corte no eixo y dá o valor de b: b = [[5]].
-- Usamos o ponto (2, 11) em f(x) = ax + 5: a·2 + 5 = 11.
-- Resolvemos: 2a = 6 => a = [[3]].
+- No ponto (0, 5), o x é 0. Então f(0) = 5, e esse é o valor de b: b = [[5]].
+- Agora use o outro ponto, (2, 11). Quando x = 2, o resultado é 11: a·2 + 5 = 11.
+- Tire 5 dos dois lados e divida por 2: 2a = 6 → a = [[3]].
 - Resposta: f(x) = 3x + 5.
 
 **Exemplo 2 — Concavidade da parábola**
 
 A função quadrática f(x) = −2x² + 4x + 1 tem concavidade voltada para cima ou para baixo? Onde corta o eixo y?
 
-- O coeficiente a = [[−2]] é negativo (a < 0), então a parábola abre para baixo (tem ponto de máximo).
-- Fazendo x = 0, obtemos f(0) = c = [[1]], logo corta o eixo y em (0, 1).
-- Resposta: Concavidade para baixo e corte no eixo y em (0, 1).
+- Olhe o número que multiplica x²: a = [[−2]]. Ele é negativo, então a parábola abre para baixo e tem um ponto mais alto.
+- No eixo y, x = 0. Troque x por 0: f(0) = [[1]]. A parábola corta o eixo y em (0, 1).
+- Resposta: concavidade para baixo e corte no eixo y em (0, 1).
 
-**Exercício guiado:** Qual das funções abaixo tem como gráfico uma parábola com concavidade voltada para cima? (dica: Procure uma função com x² cujo coeficiente de x² seja positivo.)
+**Exercício guiado:** Qual das funções abaixo tem como gráfico uma parábola com concavidade voltada para cima? (dica: Pense comigo: que funções têm x²? Entre elas, em qual o número que multiplica x² é positivo?)
 
 Obs.: ____________________
 
