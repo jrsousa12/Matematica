@@ -2,6 +2,7 @@
 // habilidade liberada. A moldura comum (placar, recorde, moedas) está em e2e-jogos.mjs.
 // Uso: servidor na porta 8080 e  node tests/e2e-jogos-2.mjs
 import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+import { itemNaTela, textoExato } from './item-das-pistas.mjs';
 
 const { ok, estado } = conferidor();
 const browser = await chromium.launch();
@@ -176,11 +177,10 @@ await page.click('[data-comecar]');
 for (let t = 0; t < 8; t++) {
   await page.waitForSelector('[data-pista]');
   ok(await page.locator('[data-pista]').count() === 1, `item ${t + 1}: começa com 1 pista`);
-  const rotulos = (await page.locator('[data-opcao]').allTextContents()).map((x) => x.trim()).sort().join('|');
-  const item = pistas.find((i) => [...i.opcoes].sort().join('|') === rotulos); // as opções identificam o item (pista 1 se repete)
+  const item = await itemNaTela(page, pistas);
   const certa = item.opcoes[0];
   if (t === 0) { // uma errada de propósito: aparece a 2ª pista e a opção é descartada
-    const errada = page.locator('[data-opcao]', { hasNotText: certa }).first();
+    const errada = page.locator('[data-opcao]', { hasNotText: textoExato(certa) }).first();
     await errada.click();
     ok(await page.locator('[data-pista]').count() === 2, 'opção errada mostra a pista seguinte');
     ok(await errada.isDisabled(), 'opção errada fica descartada');

@@ -3,6 +3,7 @@
 // Uso: servidor na porta 8080 e  node tests/e2e-jogos-partida.mjs [--fotos]
 import { mkdirSync } from 'node:fs';
 import { chromium, conferidor, novaPessoa } from './auxiliar-e2e.mjs';
+import { itemNaTela } from './item-das-pistas.mjs';
 
 const fotos = process.argv.includes('--fotos');
 if (fotos) mkdirSync('../ferramentas/saida/fotos-jogos', { recursive: true });
@@ -149,8 +150,7 @@ await page.click('[data-comecar]');
 const pistas = (await dados('jogos-pistas.json')).itens;
 for (let t = 0; t < 8; t++) {
   await page.waitForSelector('[data-pista]');
-  const rotulos = (await page.locator('[data-opcao]').allTextContents()).map((x) => x.trim()).sort().join('|');
-  const certa = pistas.find((i) => [...i.opcoes].sort().join('|') === rotulos).opcoes[0];
+  const certa = (await itemNaTela(page, pistas)).opcoes[0];
   if (t === 0) {
     while (!(await page.locator('#jogo-proximo').count())) {
       const erradas = (await page.locator('[data-opcao]').allTextContents()).map((x) => x.trim() !== certa); // texto inteiro: "17" não é "7"
