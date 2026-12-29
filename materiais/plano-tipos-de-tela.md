@@ -23,4 +23,4 @@ Completa o plano V5 (`plano-visual-telas-grandes.md`), que continua valendo: bar
 - `css/telas-tipos.css`, o último CSS a carregar. Além da prévia: "Conferir" ao lado da resposta e, na lição, Voltar e Continuar mais baixos no celular deitado.
 - Conferidos: tema escuro, Arquipélago, letra muito grande, os 7 tipos de questão, lição, correção e folha da trilha.
 - Teste: `tests/e2e-tipos-de-tela.mjs` (9 tamanhos, 10 telas e 7 tipos de questão em cada um).
-- Falta: professor olhar num celular de verdade e a passagem ao `main`.
+- Falta: professor olhar num celular de verdade. No `main` desde 29/12/2026 (app 3.3.24).

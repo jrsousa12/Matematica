@@ -1,79 +1,93 @@
 [
- {
-  "id": "9G2.7_l01",
-  "habilidade": "9G2.7",
-  "titulo": "Problemas com circunferência",
-  "telas": [
-   {
-    "tipo": "ideia",
-    "texto": "Divida o contorno de qualquer círculo pelo diâmetro: dá sempre o mesmo número, o π, que é cerca de 3,14. Por isso, o comprimento da circunferência é C = 2·π·r. A área do círculo é A = π·r²."
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 1 — Comprimento da circunferência",
-    "enunciado": "Uma praça circular tem raio de 10 m. Quantos metros de cerca são necessários para contorná-la uma vez? (Use π = 3,14.)",
-    "passos": [
-     "A cerca acompanha o contorno da praça, então calcule o comprimento: C = 2 · π · r.",
-     "Troque r por 10 e π por 3,14: C = 2 × 3,14 × [[10]].",
-     "Faça a conta: C = 6,28 × 10 = [[62,8]] m.",
-     "Resposta: são necessários 62,8 m de cerca."
-    ]
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 2 — Área do círculo",
-    "enunciado": "Qual é a área de um tampo de mesa circular com 2 m de diâmetro? (Use π = 3,14.)",
-    "passos": [
-     "A fórmula da área usa o raio, e o problema deu o diâmetro. Divida por 2: r = d ÷ 2 = 2 ÷ 2 = [[1]] m.",
-     "Agora use a fórmula da área: A = π · r².",
-     "Troque r por 1: A = 3,14 × 1² = [[3,14]] m².",
-     "Resposta: a área é 3,14 m²."
-    ]
-   },
-   {
-    "tipo": "atencao",
-    "erro": "Usar o diâmetro no lugar do raio e calcular A = π·d².",
-    "certo": "Veja se o problema deu o raio ou o diâmetro. Se deu o diâmetro, divida por 2 antes de calcular A = π·r². Com o diâmetro, a área sai 4 vezes maior."
-   },
-   {
-    "tipo": "guiado",
-    "questao": {
-     "tipo": "multipla_escolha",
-     "enunciado": "Uma pista circular tem comprimento total de 314 m. Considerando π = 3,14, qual é o <strong>raio</strong> dessa pista?",
-     "alternativas": [
-      "25 m",
-      "50 m",
-      "100 m",
-      "157 m"
-     ],
-     "correta": "B",
-     "explicacao_acerto": "Isso mesmo! De 314 = 6,28 · r, temos r = 314 ÷ 6,28 = 50 m.",
-     "explicacao_erro": "Use C = 2·π·r: 314 = 2 × 3,14 × r = 6,28 · r. Divida os dois lados por 6,28: r = 50 m.",
-     "explicacao_alternativas": {
-      "A": "Confira: com raio de 25 m, o comprimento é 2 × 3,14 × 25 = 157 m, só a metade da pista.",
-      "C": "O 100 é o diâmetro: 314 ÷ 3,14. O raio é a metade dele.",
-      "D": "O 157 é a metade de 314. Falta ainda dividir por π, 3,14."
-     }
+  {
+    "id": "9G2.7_l01",
+    "habilidade": "9G2.7",
+    "titulo": "Problemas com circunferência",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Divida o contorno de qualquer círculo pelo diâmetro: dá sempre o mesmo número, o π, que é cerca de 3,14. Por isso, o comprimento da circunferência é C = 2·π·r. A área do círculo é A = π·r².",
+        "figura": {
+          "molde": "circunferencia",
+          "dados": {
+            "elementos": [
+              "raio",
+              "diametro"
+            ],
+            "rotulos": {
+              "raio": "r",
+              "diametro": "d"
+            }
+          },
+          "descricao": "Circunferência de centro O com o raio r e o diâmetro d, que vale dois raios."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Comprimento da circunferência",
+        "enunciado": "Uma praça circular tem raio de 10 m. Quantos metros de cerca são necessários para contorná-la uma vez? (Use π = 3,14.)",
+        "passos": [
+          "A cerca acompanha o contorno da praça, então calcule o comprimento: C = 2 · π · r.",
+          "Troque r por 10 e π por 3,14: C = 2 × 3,14 × [[10]].",
+          "Faça a conta: C = 6,28 × 10 = [[62,8]] m.",
+          "Resposta: são necessários 62,8 m de cerca."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Área do círculo",
+        "enunciado": "Qual é a área de um tampo de mesa circular com 2 m de diâmetro? (Use π = 3,14.)",
+        "passos": [
+          "A fórmula da área usa o raio, e o problema deu o diâmetro. Divida por 2: r = d ÷ 2 = 2 ÷ 2 = [[1]] m.",
+          "Agora use a fórmula da área: A = π · r².",
+          "Troque r por 1: A = 3,14 × 1² = [[3,14]] m².",
+          "Resposta: a área é 3,14 m²."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Usar o diâmetro no lugar do raio e calcular A = π·d².",
+        "certo": "Veja se o problema deu o raio ou o diâmetro. Se deu o diâmetro, divida por 2 antes de calcular A = π·r². Com o diâmetro, a área sai 4 vezes maior."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Uma pista circular tem comprimento total de 314 m. Considerando π = 3,14, qual é o <strong>raio</strong> dessa pista?",
+          "alternativas": [
+            "25 m",
+            "50 m",
+            "100 m",
+            "157 m"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Isso mesmo! De 314 = 6,28 · r, temos r = 314 ÷ 6,28 = 50 m.",
+          "explicacao_erro": "Use C = 2·π·r: 314 = 2 × 3,14 × r = 6,28 · r. Divida os dois lados por 6,28: r = 50 m.",
+          "explicacao_alternativas": {
+            "A": "Confira: com raio de 25 m, o comprimento é 2 × 3,14 × 25 = 157 m, só a metade da pista.",
+            "C": "O 100 é o diâmetro: 314 ÷ 3,14. O raio é a metade dele.",
+            "D": "O 157 é a metade de 314. Falta ainda dividir por π, 3,14."
+          }
+        },
+        "dica": "Pense comigo: o comprimento é 2 · π · r. Quanto dá 2 × 3,14? Que conta desfaz essa multiplicação para achar r?"
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Comprimento da circunferência: C = 2·π·r = π·d.",
+        "Área do círculo: A = π·r².",
+        "Área da coroa circular, a parte entre dois círculos de mesmo centro: A = π·(R² − r²).",
+        "Comprimento de um arco de ângulo α: L = (α / 360°) · 2·π·r."
+      ],
+      "exemplo": {
+        "enunciado": "Qual o comprimento de um semicírculo (180°) de raio 4 cm em função de π?",
+        "resposta": "Metade da circunferência: (2·π·4) ÷ 2 = 4π cm."
+      },
+      "cuidado": "Veja como o problema quer a resposta: com π, como 12π, ou em número, usando π = 3,14 ou π = 3."
     },
-    "dica": "Pense comigo: o comprimento é 2 · π · r. Quanto dá 2 × 3,14? Que conta desfaz essa multiplicação para achar r?"
-   }
-  ],
-  "ficha": {
-   "topicos": [
-    "Comprimento da circunferência: C = 2·π·r = π·d.",
-    "Área do círculo: A = π·r².",
-    "Área da coroa circular, a parte entre dois círculos de mesmo centro: A = π·(R² − r²).",
-    "Comprimento de um arco de ângulo α: L = (α / 360°) · 2·π·r."
-   ],
-   "exemplo": {
-    "enunciado": "Qual o comprimento de um semicírculo (180°) de raio 4 cm em função de π?",
-    "resposta": "Metade da circunferência: (2·π·4) ÷ 2 = 4π cm."
-   },
-   "cuidado": "Veja como o problema quer a resposta: com π, como 12π, ou em número, usando π = 3,14 ou π = 3."
-  },
-  "leia_mais": [
-   "Meça com um barbante o contorno de um prato e divida pelo diâmetro. Faça o mesmo com uma tampa. As duas contas dão perto de 3,14. O π tem infinitas casas decimais, que não formam um período: 3,14159265...",
-   "Quando uma roda dá uma volta completa sem escorregar, ela anda uma distância igual ao seu contorno: C = 2·π·r. Assim, contando as voltas, dá para saber quanto uma bicicleta andou."
-  ]
- }
+    "leia_mais": [
+      "Meça com um barbante o contorno de um prato e divida pelo diâmetro. Faça o mesmo com uma tampa. As duas contas dão perto de 3,14. O π tem infinitas casas decimais, que não formam um período: 3,14159265...",
+      "Quando uma roda dá uma volta completa sem escorregar, ela anda uma distância igual ao seu contorno: C = 2·π·r. Assim, contando as voltas, dá para saber quanto uma bicicleta andou."
+    ]
+  }
 ]

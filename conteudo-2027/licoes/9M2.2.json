@@ -1,78 +1,136 @@
 [
- {
-  "id": "9M2.2_l01",
-  "habilidade": "9M2.2",
-  "titulo": "Perímetro de figuras planas",
-  "telas": [
-   {
-    "tipo": "ideia",
-    "texto": "Imagine andar em volta de uma praça até voltar ao ponto de partida. A distância que você andou é o perímetro. Para achar o perímetro, some todos os lados do contorno, sempre na mesma unidade de medida."
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 1 — Perímetro do retângulo e polígono regular",
-    "enunciado": "Calcule o perímetro de um campo retangular de 80 m por 45 m e de um hexágono regular de lado 6 cm.",
-    "passos": [
-     "O retângulo tem 4 lados, iguais de dois em dois: 80 + 45 + 80 + 45 = 2·(80 + 45) = [[250]] m.",
-     "O hexágono regular tem 6 lados iguais, de 6 cm cada: 6 × 6 = [[36]] cm.",
-     "Resposta: 250 m e 36 cm."
-    ]
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 2 — Figura em L (lados faltantes)",
-    "enunciado": "Uma sala em formato de L tem largura total de 10 m, altura total de 7 m e um recorte retangular de 4 m por 3 m em um dos cantos. Qual é o seu perímetro?",
-    "passos": [
-     "Olhe os lados horizontais. O de baixo mede [[10]] m. Os de cima, juntos, cobrem a mesma largura: [[10]] m.",
-     "Agora os verticais. De um lado, a altura é [[7]] m. Do outro, os dois pedaços juntos também dão [[7]] m.",
-     "Some tudo: 10 + 10 + 7 + 7 = [[34]] m. O recorte no canto não mudou o perímetro.",
-     "Resposta: 34 m."
-    ]
-   },
-   {
-    "tipo": "atencao",
-    "erro": "Somar só dois lados do retângulo, ou somar metros com centímetros.",
-    "certo": "O retângulo tem 4 lados: P = 2b + 2h. E, antes de somar, passe todas as medidas para a mesma unidade."
-   },
-   {
-    "tipo": "guiado",
-    "questao": {
-     "tipo": "multipla_escolha",
-     "enunciado": "Um terreno retangular tem <strong>24 m de comprimento</strong> e <strong>15 m de largura</strong>. Quantos metros de tela são necessários para cercá-lo dando <strong>2 voltas completas</strong>?",
-     "alternativas": [
-      "78 m",
-      "39 m",
-      "156 m",
-      "720 m"
-     ],
-     "correta": "C",
-     "explicacao_acerto": "Isso mesmo! Uma volta tem 2·(24 + 15) = 78 m. Duas voltas têm 2 × 78 = 156 m.",
-     "explicacao_erro": "Ache primeiro uma volta, somando os 4 lados: 2·(24 + 15) = 78 m. São 2 voltas, então multiplique: 2 × 78 = 156 m.",
-     "explicacao_alternativas": {
-      "A": "O 78 é a medida de uma volta só. O problema pede 2 voltas.",
-      "B": "O 39 é a soma de um comprimento e uma largura, só metade de uma volta.",
-      "D": "O 720 aparece quando se calcula a área, 24 × 15 = 360, e se dobra. A tela acompanha o contorno, então use o perímetro."
-     }
+  {
+    "id": "9M2.2_l01",
+    "habilidade": "9M2.2",
+    "titulo": "Perímetro de figuras planas",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Imagine andar em volta de uma praça até voltar ao ponto de partida. A distância que você andou é o perímetro. Para achar o perímetro, some todos os lados do contorno, sempre na mesma unidade de medida.",
+        "figura": {
+          "molde": "malha_quadriculada",
+          "dados": {
+            "colunas": 10,
+            "linhas": 7,
+            "figuras": [
+              {
+                "pontos": [
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    8,
+                    2
+                  ],
+                  [
+                    8,
+                    5
+                  ],
+                  [
+                    2,
+                    5
+                  ]
+                ],
+                "rotulo": "Praça"
+              }
+            ],
+            "caminhos": [
+              {
+                "pontos": [
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    9,
+                    1
+                  ],
+                  [
+                    9,
+                    6
+                  ],
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ]
+              }
+            ],
+            "eixos": false
+          },
+          "descricao": "Praça retangular na malha quadriculada, com uma seta que dá a volta em torno dela."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Perímetro do retângulo e polígono regular",
+        "enunciado": "Calcule o perímetro de um campo retangular de 80 m por 45 m e de um hexágono regular de lado 6 cm.",
+        "passos": [
+          "O retângulo tem 4 lados, iguais de dois em dois: 80 + 45 + 80 + 45 = 2·(80 + 45) = [[250]] m.",
+          "O hexágono regular tem 6 lados iguais, de 6 cm cada: 6 × 6 = [[36]] cm.",
+          "Resposta: 250 m e 36 cm."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Figura em L (lados faltantes)",
+        "enunciado": "Uma sala em formato de L tem largura total de 10 m, altura total de 7 m e um recorte retangular de 4 m por 3 m em um dos cantos. Qual é o seu perímetro?",
+        "passos": [
+          "Olhe os lados horizontais. O de baixo mede [[10]] m. Os de cima, juntos, cobrem a mesma largura: [[10]] m.",
+          "Agora os verticais. De um lado, a altura é [[7]] m. Do outro, os dois pedaços juntos também dão [[7]] m.",
+          "Some tudo: 10 + 10 + 7 + 7 = [[34]] m. O recorte no canto não mudou o perímetro.",
+          "Resposta: 34 m."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Somar só dois lados do retângulo, ou somar metros com centímetros.",
+        "certo": "O retângulo tem 4 lados: P = 2b + 2h. E, antes de somar, passe todas as medidas para a mesma unidade."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Um terreno retangular tem <strong>24 m de comprimento</strong> e <strong>15 m de largura</strong>. Quantos metros de tela são necessários para cercá-lo dando <strong>2 voltas completas</strong>?",
+          "alternativas": [
+            "78 m",
+            "39 m",
+            "156 m",
+            "720 m"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Isso mesmo! Uma volta tem 2·(24 + 15) = 78 m. Duas voltas têm 2 × 78 = 156 m.",
+          "explicacao_erro": "Ache primeiro uma volta, somando os 4 lados: 2·(24 + 15) = 78 m. São 2 voltas, então multiplique: 2 × 78 = 156 m.",
+          "explicacao_alternativas": {
+            "A": "O 78 é a medida de uma volta só. O problema pede 2 voltas.",
+            "B": "O 39 é a soma de um comprimento e uma largura, só metade de uma volta.",
+            "D": "O 720 aparece quando se calcula a área, 24 × 15 = 360, e se dobra. A tela acompanha o contorno, então use o perímetro."
+          }
+        },
+        "dica": "Pense comigo: quantos metros de tela são usados em uma volta? E em duas?"
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Perímetro: some todos os lados do contorno.",
+        "Quadrado de lado L: P = 4L. Retângulo de lados b e h: P = 2(b + h).",
+        "Polígono regular de n lados de medida L: P = n · L.",
+        "Para cercar com várias voltas, multiplique o perímetro pelo número de voltas."
+      ],
+      "exemplo": {
+        "enunciado": "Um quadrado tem perímetro de 36 cm. Quanto mede cada lado?",
+        "resposta": "36 ÷ 4 = 9 cm."
+      },
+      "cuidado": "Perímetro é o contorno, medido em m ou cm. Área é a parte de dentro, medida em m² ou cm²."
     },
-    "dica": "Pense comigo: quantos metros de tela são usados em uma volta? E em duas?"
-   }
-  ],
-  "ficha": {
-   "topicos": [
-    "Perímetro: some todos os lados do contorno.",
-    "Quadrado de lado L: P = 4L. Retângulo de lados b e h: P = 2(b + h).",
-    "Polígono regular de n lados de medida L: P = n · L.",
-    "Para cercar com várias voltas, multiplique o perímetro pelo número de voltas."
-   ],
-   "exemplo": {
-    "enunciado": "Um quadrado tem perímetro de 36 cm. Quanto mede cada lado?",
-    "resposta": "36 ÷ 4 = 9 cm."
-   },
-   "cuidado": "Perímetro é o contorno, medido em m ou cm. Área é a parte de dentro, medida em m² ou cm²."
-  },
-  "leia_mais": [
-   "O perímetro aparece quando se compra rodapé para uma sala, se cerca um terreno, se cola fita de LED em volta de um espelho ou se mede uma volta na praça.",
-   "Em uma figura com um recorte no canto, como a sala em L, há um atalho: “empurre” os lados do recorte para fora, até formar um retângulo. O perímetro é o mesmo. A área, não."
-  ]
- }
+    "leia_mais": [
+      "O perímetro aparece quando se compra rodapé para uma sala, se cerca um terreno, se cola fita de LED em volta de um espelho ou se mede uma volta na praça.",
+      "Em uma figura com um recorte no canto, como a sala em L, há um atalho: “empurre” os lados do recorte para fora, até formar um retângulo. O perímetro é o mesmo. A área, não."
+    ]
+  }
 ]

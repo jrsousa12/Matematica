@@ -127,7 +127,7 @@ Exemplo: `{"molde":"sorteio","dados":{"objeto":"urna","bolas":[{"cor":"vermelha"
 
 ## Geometria: figuras planas
 
-### `triangulo` (9G1.5, 9G1.6, 9G2.3, 9G2.4; usado 56x; impressão b5ed3158)
+### `triangulo` (9G1.5, 9G1.6, 9G2.3, 9G2.4; usado 57x; impressão b5ed3158)
 
 Triângulo com nomes dos vértices, medidas dos lados e dos ângulos, ângulo reto e cevianas (altura, mediana, bissetriz).
 
@@ -141,7 +141,7 @@ Triângulo com nomes dos vértices, medidas dos lados e dos ângulos, ângulo re
 
 Exemplo: `{"molde":"triangulo","dados":{"lados":[5,4,3],"reto":"C","rotulosLados":["5 cm","4 cm","3 cm"]}}`
 
-### `poligono` (9G1.4, 9G2.3, 9M2.2; usado 68x; impressão 3de0d998)
+### `poligono` (9G1.4, 9G2.3, 9M2.2; usado 69x; impressão 3de0d998)
 
 Polígono regular ou não regular (3 a 12 lados), com vértices, rótulos e diagonais a partir de um vértice.
 
@@ -164,7 +164,7 @@ Exemplo: `{"molde":"poligono","dados":{"lados":6,"nomes":true,"diagonais":true}}
 
 Exemplo: `{"molde":"angulo","dados":{"graus":50,"nomes":["A","O","B"]}}`
 
-### `retangulo` (9M2.2, 9M2.3; usado 46x; impressão 87d7a18b)
+### `retangulo` (9M2.2, 9M2.3; usado 47x; impressão 87d7a18b)
 
 Retângulo ou quadrado em escala, com medidas e malha opcional (contar quadradinhos de área).
 
@@ -178,7 +178,7 @@ Exemplo: `{"molde":"retangulo","dados":{"base":6,"altura":4,"rotuloBase":"6 m","
 
 ## Geometria: retas e circunferência
 
-### `paralelas_transversal` (9G1.9, 9G1.10, 9G2.3; usado 31x; impressão a60d58df)
+### `paralelas_transversal` (9G1.9, 9G1.10, 9G2.3; usado 33x; impressão a60d58df)
 
 Duas paralelas (r e s) cortadas por uma transversal (t), com os 8 ângulos numerados de 1 a 8.
 
@@ -188,7 +188,7 @@ Duas paralelas (r e s) cortadas por uma transversal (t), com os 8 ângulos numer
 
 Exemplo: `{"molde":"paralelas_transversal","dados":{"angulo":60,"rotulos":{"3":"60°","5":"x"}}}`
 
-### `tales` (9G2.6, 9A2.1; usado 0x; impressão f6d4b563)
+### `tales` (9G2.6, 9A2.1; usado 1x; impressão f6d4b563)
 
 Três paralelas cortadas por duas transversais (teorema de Tales), com as medidas dos segmentos.
 
@@ -198,7 +198,7 @@ Três paralelas cortadas por duas transversais (teorema de Tales), com as medida
 
 Exemplo: `{"molde":"tales","dados":{"esquerda":["4 cm","6 cm"],"direita":["6 cm","x"]}}`
 
-### `circunferencia` (9G1.8, 9G2.7; usado 46x; impressão b7c97389)
+### `circunferencia` (9G1.8, 9G2.7; usado 48x; impressão b7c97389)
 
 Circunferência com centro O e os elementos escolhidos: raio, diâmetro, corda, arco, ângulo central, ângulo inscrito e tangente.
 
@@ -209,7 +209,7 @@ Exemplo: `{"molde":"circunferencia","dados":{"elementos":["raio","arco","angulo_
 
 ## Geometria: Pitágoras e semelhança
 
-### `pitagoras` (9G2.4, 9N1.6; usado 24x; impressão 2a24317e)
+### `pitagoras` (9G2.4, 9N1.6; usado 25x; impressão 2a24317e)
 
 Triângulo retângulo com um quadrado sobre cada lado (ou modo limpo sem quadrados) e altura relativa opcional.
 
@@ -234,7 +234,7 @@ Triângulo retângulo com hipotenusa na base, altura tracejada h e projeções m
 
 Exemplo: `{"molde":"relacoes_metricas","dados":{"m":9,"n":16,"rotulos":["9","16","h","b","c","25"]}}`
 
-### `semelhantes` (9G1.7, 9G2.5, 9A2.1; usado 31x; impressão 559e57c2)
+### `semelhantes` (9G1.7, 9G2.5, 9A2.1; usado 32x; impressão 559e57c2)
 
 Dois triângulos semelhantes lado a lado (o segundo ampliado ou reduzido pela razão), com medidas correspondentes.
 
@@ -265,7 +265,7 @@ Plano cartesiano com eixos, malha, pontos com nome, segmentos, polígonos (trans
 
 Exemplo: `{"molde":"plano_cartesiano","dados":{"x":[-4,5],"y":[-3,5],"pontos":[{"x":1,"y":3,"rotulo":"A"},{"x":4,"y":-1,"rotulo":"B"}],"segmentos":[["A","B"]],"funcoes":[{"a":0.5,"b":1}]}}`
 
-### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 72x; impressão b6687066)
+### `malha_quadriculada` (9M2.2, 9M2.3, 9G1.1, 9G2.1, 9G2.2; usado 75x; impressão b6687066)
 
 Malha quadriculada com figuras (área, perímetro, ampliação, simetria), eixos numerados com escala e caminhos com seta (deslocamento em mapa).
 
@@ -282,7 +282,7 @@ Exemplo: `{"molde":"malha_quadriculada","dados":{"colunas":10,"linhas":6,"figura
 
 ## Sólidos
 
-### `solido` (9G1.2, 9G1.3, 9M2.4; usado 25x; impressão 08d99afc)
+### `solido` (9G1.2, 9G1.3, 9M2.4; usado 26x; impressão 08d99afc)
 
 Sólido em perspectiva (prisma, pirâmide, cubo, paralelepípedo, cilindro, cone, esfera), arestas escondidas tracejadas e medidas.
 
@@ -350,7 +350,7 @@ Resolução de conta ou equação, linha por linha, alinhada pelo sinal de igual
 
 Exemplo: `{"molde":"resolucao","dados":{"titulo":"Resolvendo a equação","linhas":["2x + 3 = 11","2x = 11 − 3","2x = 8","x = 8 ÷ 2","x = 4"],"notas":[null,"o 3 passa subtraindo",null,"o 2 passa dividindo",null]}}`
 
-### `lado_a_lado` (todas; usado 19x; impressão c00fcab1)
+### `lado_a_lado` (todas; usado 22x; impressão c00fcab1)
 
 Molde composto que exibe duas figuras lado a lado (ex.: tabela e gráfico, ou sólido e planificação).
 

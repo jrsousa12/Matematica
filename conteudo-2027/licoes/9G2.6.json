@@ -1,79 +1,93 @@
 [
- {
-  "id": "9G2.6_l01",
-  "habilidade": "9G2.6",
-  "titulo": "Teorema de Tales (paralelas e transversais)",
-  "telas": [
-   {
-    "tipo": "ideia",
-    "texto": "Imagine ruas paralelas cortadas por duas avenidas. Os quarteirões de uma avenida são proporcionais aos da outra. Esse é o Teorema de Tales: retas paralelas cortam duas transversais em segmentos proporcionais."
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 1 — Aplicando a proporção direta",
-    "enunciado": "Três retas paralelas são cortadas por duas transversais. Na primeira transversal os segmentos medem 4 cm e 6 cm; na segunda medem x e 9 cm. Calcule x.",
-    "passos": [
-     "Os segmentos entre as mesmas paralelas são correspondentes: 4 com x, e 6 com 9. Monte a proporção: 4 / 6 = x / [[9]].",
-     "Multiplique cruzado: 6·x = 4 × 9 = [[36]].",
-     "Divida por 6: x = 36 ÷ 6 = [[6]] cm.",
-     "Resposta: x = 6 cm."
-    ]
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 2 — Tales no triângulo",
-    "enunciado": "Em um triângulo ABC, uma reta paralela ao lado BC corta AB em M e AC em N. Se AM = 5, MB = 10 e AN = 4, quanto mede NC?",
-    "passos": [
-     "A reta MN é paralela a BC, então ela divide os lados AB e AC em partes proporcionais: AM / MB = AN / [[NC]].",
-     "Troque as letras pelos valores: 5 / 10 = 4 / NC.",
-     "Multiplique cruzado: 5·NC = 10 × 4 = [[40]].",
-     "Divida por 5: NC = 40 ÷ 5 = [[8]].",
-     "Resposta: NC = 8. Confira: MB é o dobro de AM, e NC é o dobro de AN."
-    ]
-   },
-   {
-    "tipo": "atencao",
-    "erro": "Trocar a ordem em um dos lados da proporção, como cima / baixo de um lado e baixo / cima do outro.",
-    "certo": "Siga a mesma ordem nos dois lados: se começou por cima / baixo na primeira transversal, faça cima / baixo também na segunda."
-   },
-   {
-    "tipo": "guiado",
-    "questao": {
-     "tipo": "multipla_escolha",
-     "enunciado": "Três ruas paralelas são cortadas por duas avenidas transversais. Na avenida 1, dois quarteirões seguidos medem 30 m e 50 m. Na avenida 2, o quarteirão correspondente ao de 30 m mede 45 m. Quanto mede o outro quarteirão da avenida 2?",
-     "alternativas": [
-      "65 m",
-      "75 m",
-      "80 m",
-      "90 m"
-     ],
-     "correta": "B",
-     "explicacao_acerto": "Isso mesmo! De 30 / 50 = 45 / x, temos 30x = 2250. Então x = 75 m.",
-     "explicacao_erro": "Siga a mesma ordem nas duas avenidas: 30 / 50 = 45 / x. Multiplique cruzado: 30x = 50 × 45 = 2250. Divida por 30: x = 75 m.",
-     "explicacao_alternativas": {
-      "A": "O 65 aparece quando se soma: 45 é 15 a mais que 30, então 50 + 15. No Teorema de Tales, as medidas se multiplicam.",
-      "C": "O 80 é a soma 30 + 50, a medida dos dois quarteirões da avenida 1.",
-      "D": "O 90 é o dobro de 45. Só serviria se 50 fosse o dobro de 30."
-     }
+  {
+    "id": "9G2.6_l01",
+    "habilidade": "9G2.6",
+    "titulo": "Teorema de Tales (paralelas e transversais)",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Imagine ruas paralelas cortadas por duas avenidas. Os quarteirões de uma avenida são proporcionais aos da outra. Esse é o Teorema de Tales: retas paralelas cortam duas transversais em segmentos proporcionais.",
+        "figura": {
+          "molde": "tales",
+          "dados": {
+            "esquerda": [
+              "2",
+              "3"
+            ],
+            "direita": [
+              "4",
+              "6"
+            ]
+          },
+          "descricao": "Três paralelas cortadas por duas transversais. Na da esquerda, os segmentos medem 2 e 3; na da direita, 4 e 6."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Aplicando a proporção direta",
+        "enunciado": "Três retas paralelas são cortadas por duas transversais. Na primeira transversal os segmentos medem 4 cm e 6 cm; na segunda medem x e 9 cm. Calcule x.",
+        "passos": [
+          "Os segmentos entre as mesmas paralelas são correspondentes: 4 com x, e 6 com 9. Monte a proporção: 4 / 6 = x / [[9]].",
+          "Multiplique cruzado: 6·x = 4 × 9 = [[36]].",
+          "Divida por 6: x = 36 ÷ 6 = [[6]] cm.",
+          "Resposta: x = 6 cm."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Tales no triângulo",
+        "enunciado": "Em um triângulo ABC, uma reta paralela ao lado BC corta AB em M e AC em N. Se AM = 5, MB = 10 e AN = 4, quanto mede NC?",
+        "passos": [
+          "A reta MN é paralela a BC, então ela divide os lados AB e AC em partes proporcionais: AM / MB = AN / [[NC]].",
+          "Troque as letras pelos valores: 5 / 10 = 4 / NC.",
+          "Multiplique cruzado: 5·NC = 10 × 4 = [[40]].",
+          "Divida por 5: NC = 40 ÷ 5 = [[8]].",
+          "Resposta: NC = 8. Confira: MB é o dobro de AM, e NC é o dobro de AN."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Trocar a ordem em um dos lados da proporção, como cima / baixo de um lado e baixo / cima do outro.",
+        "certo": "Siga a mesma ordem nos dois lados: se começou por cima / baixo na primeira transversal, faça cima / baixo também na segunda."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Três ruas paralelas são cortadas por duas avenidas transversais. Na avenida 1, dois quarteirões seguidos medem 30 m e 50 m. Na avenida 2, o quarteirão correspondente ao de 30 m mede 45 m. Quanto mede o outro quarteirão da avenida 2?",
+          "alternativas": [
+            "65 m",
+            "75 m",
+            "80 m",
+            "90 m"
+          ],
+          "correta": "B",
+          "explicacao_acerto": "Isso mesmo! De 30 / 50 = 45 / x, temos 30x = 2250. Então x = 75 m.",
+          "explicacao_erro": "Siga a mesma ordem nas duas avenidas: 30 / 50 = 45 / x. Multiplique cruzado: 30x = 50 × 45 = 2250. Divida por 30: x = 75 m.",
+          "explicacao_alternativas": {
+            "A": "O 65 aparece quando se soma: 45 é 15 a mais que 30, então 50 + 15. No Teorema de Tales, as medidas se multiplicam.",
+            "C": "O 80 é a soma 30 + 50, a medida dos dois quarteirões da avenida 1.",
+            "D": "O 90 é o dobro de 45. Só serviria se 50 fosse o dobro de 30."
+          }
+        },
+        "dica": "Pense comigo: o quarteirão de 30 m corresponde ao de 45 m. Qual corresponde ao de 50 m? Que proporção dá para montar?"
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Teorema de Tales: se r // s // t, então AB / BC = DE / EF.",
+        "Também vale comparar uma parte com o todo: AB / AC = DE / DF.",
+        "No triângulo, uma reta paralela a um lado divide os outros dois em partes proporcionais."
+      ],
+      "exemplo": {
+        "enunciado": "Se 2 / 5 = x / 15 em duas transversais, qual o valor de x?",
+        "resposta": "5x = 30, então x = 6."
+      },
+      "cuidado": "O Teorema de Tales só vale quando as retas cortadas pelas transversais são paralelas."
     },
-    "dica": "Pense comigo: o quarteirão de 30 m corresponde ao de 45 m. Qual corresponde ao de 50 m? Que proporção dá para montar?"
-   }
-  ],
-  "ficha": {
-   "topicos": [
-    "Teorema de Tales: se r // s // t, então AB / BC = DE / EF.",
-    "Também vale comparar uma parte com o todo: AB / AC = DE / DF.",
-    "No triângulo, uma reta paralela a um lado divide os outros dois em partes proporcionais."
-   ],
-   "exemplo": {
-    "enunciado": "Se 2 / 5 = x / 15 em duas transversais, qual o valor de x?",
-    "resposta": "5x = 30, então x = 6."
-   },
-   "cuidado": "O Teorema de Tales só vale quando as retas cortadas pelas transversais são paralelas."
-  },
-  "leia_mais": [
-   "Em um loteamento com ruas paralelas, dá para calcular a frente de um terreno sem medir com a trena. Basta conhecer as medidas de uma avenida e uma medida da outra.",
-   "Trace em um triângulo uma reta paralela a um dos lados. Ela forma um triângulo menor, que tem os mesmos ângulos do maior. Os dois são semelhantes."
-  ]
- }
+    "leia_mais": [
+      "Em um loteamento com ruas paralelas, dá para calcular a frente de um terreno sem medir com a trena. Basta conhecer as medidas de uma avenida e uma medida da outra.",
+      "Trace em um triângulo uma reta paralela a um dos lados. Ela forma um triângulo menor, que tem os mesmos ângulos do maior. Os dois são semelhantes."
+    ]
+  }
 ]

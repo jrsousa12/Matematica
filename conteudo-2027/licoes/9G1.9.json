@@ -1,78 +1,88 @@
 [
- {
-  "id": "9G1.9_l01",
-  "habilidade": "9G1.9",
-  "titulo": "Retas paralelas, concorrentes e perpendiculares",
-  "telas": [
-   {
-    "tipo": "ideia",
-    "texto": "Pense em duas retas no mesmo plano. Se nunca se cruzam, são paralelas, como os trilhos do trem. Se têm um só ponto em comum, são concorrentes. Se o cruzamento forma ângulos de 90°, são também perpendiculares."
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 1 — Identificando posições no cotidiano",
-    "enunciado": "Observe uma janela retangular: como são as retas dos dois lados opostos e as dos dois lados vizinhos?",
-    "passos": [
-     "O topo e a base da janela ficam sempre à mesma distância e nunca se encontram: são [[paralelos]].",
-     "O topo e a lateral se encontram no canto e formam um ângulo reto, de [[90°]].",
-     "Retas que se cruzam formando 90° são [[perpendiculares]].",
-     "Resposta: lados opostos são paralelos; lados vizinhos são perpendiculares."
-    ]
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 2 — Ângulos em retas concorrentes",
-    "enunciado": "Duas retas concorrentes formam um ângulo agudo de 50°. Qual é a medida dos outros três ângulos?",
-    "passos": [
-     "No cruzamento, o ângulo que fica de frente para o de 50° é oposto pelo vértice (OPV) e tem a mesma medida: [[50°]].",
-     "O ângulo vizinho completa uma linha reta com ele, então os dois somam 180°: 180° − 50° = [[130°]]. O que fica de frente para esse também mede 130°.",
-     "Resposta: os outros três ângulos medem 50°, 130° e 130°."
-    ]
-   },
-   {
-    "tipo": "atencao",
-    "erro": "Achar que perpendiculares não são concorrentes, ou que duas retas são paralelas só porque não se tocam no desenho.",
-    "certo": "Perpendiculares se cruzam, então também são concorrentes. E a reta não acaba onde o desenho acaba: se, continuando, as duas se encontram, elas são concorrentes."
-   },
-   {
-    "tipo": "guiado",
-    "questao": {
-     "tipo": "multipla_escolha",
-     "enunciado": "Duas retas <em>r</em> e <em>s</em> pertencem ao mesmo plano e formam entre si um ângulo de <strong>90°</strong>. Como elas são classificadas?",
-     "alternativas": [
-      "Paralelas distintas",
-      "Coincidentes",
-      "Perpendiculares",
-      "Reversas"
-     ],
-     "correta": "C",
-     "explicacao_acerto": "Isso mesmo! Elas se cruzam e formam ângulos retos, de 90°. São perpendiculares, e escrevemos r ⊥ s.",
-     "explicacao_erro": "O ângulo entre elas é de 90°, ou seja, um ângulo reto. Retas que se cruzam assim são perpendiculares.",
-     "explicacao_alternativas": {
-      "A": "Retas paralelas nunca se cruzam, então não formam ângulo de 90° entre si.",
-      "B": "Retas coincidentes ficam uma em cima da outra, com todos os pontos em comum. Não há cruzamento de 90°.",
-      "D": "Retas reversas não estão no mesmo plano. O problema diz que r e s estão no mesmo plano."
-     }
+  {
+    "id": "9G1.9_l01",
+    "habilidade": "9G1.9",
+    "titulo": "Retas paralelas, concorrentes e perpendiculares",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Pense em duas retas no mesmo plano. Se nunca se cruzam, são paralelas, como os trilhos do trem. Se têm um só ponto em comum, são concorrentes. Se o cruzamento forma ângulos de 90°, são também perpendiculares.",
+        "figura": {
+          "molde": "paralelas_transversal",
+          "dados": {
+            "angulo": 90,
+            "rotulos": {
+              "1": "90°"
+            }
+          },
+          "descricao": "Retas r e s paralelas, que nunca se cruzam. A reta t corta as duas formando ângulos de 90°: ela é perpendicular a r e a s."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Identificando posições no cotidiano",
+        "enunciado": "Observe uma janela retangular: como são as retas dos dois lados opostos e as dos dois lados vizinhos?",
+        "passos": [
+          "O topo e a base da janela ficam sempre à mesma distância e nunca se encontram: são [[paralelos]].",
+          "O topo e a lateral se encontram no canto e formam um ângulo reto, de [[90°]].",
+          "Retas que se cruzam formando 90° são [[perpendiculares]].",
+          "Resposta: lados opostos são paralelos; lados vizinhos são perpendiculares."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Ângulos em retas concorrentes",
+        "enunciado": "Duas retas concorrentes formam um ângulo agudo de 50°. Qual é a medida dos outros três ângulos?",
+        "passos": [
+          "No cruzamento, o ângulo que fica de frente para o de 50° é oposto pelo vértice (OPV) e tem a mesma medida: [[50°]].",
+          "O ângulo vizinho completa uma linha reta com ele, então os dois somam 180°: 180° − 50° = [[130°]]. O que fica de frente para esse também mede 130°.",
+          "Resposta: os outros três ângulos medem 50°, 130° e 130°."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que perpendiculares não são concorrentes, ou que duas retas são paralelas só porque não se tocam no desenho.",
+        "certo": "Perpendiculares se cruzam, então também são concorrentes. E a reta não acaba onde o desenho acaba: se, continuando, as duas se encontram, elas são concorrentes."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Duas retas <em>r</em> e <em>s</em> pertencem ao mesmo plano e formam entre si um ângulo de <strong>90°</strong>. Como elas são classificadas?",
+          "alternativas": [
+            "Paralelas distintas",
+            "Coincidentes",
+            "Perpendiculares",
+            "Reversas"
+          ],
+          "correta": "C",
+          "explicacao_acerto": "Isso mesmo! Elas se cruzam e formam ângulos retos, de 90°. São perpendiculares, e escrevemos r ⊥ s.",
+          "explicacao_erro": "O ângulo entre elas é de 90°, ou seja, um ângulo reto. Retas que se cruzam assim são perpendiculares.",
+          "explicacao_alternativas": {
+            "A": "Retas paralelas nunca se cruzam, então não formam ângulo de 90° entre si.",
+            "B": "Retas coincidentes ficam uma em cima da outra, com todos os pontos em comum. Não há cruzamento de 90°.",
+            "D": "Retas reversas não estão no mesmo plano. O problema diz que r e s estão no mesmo plano."
+          }
+        },
+        "dica": "Pense comigo: essas retas se cruzam? Que nome recebem as retas que se cruzam formando um ângulo reto?"
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Paralelas (r // s): no mesmo plano e sem nenhum ponto em comum.",
+        "Concorrentes: têm exatamente 1 ponto em comum.",
+        "Perpendiculares (r ⊥ s): concorrentes que formam 4 ângulos retos (90°).",
+        "Coincidentes: ficam uma sobre a outra, com todos os pontos em comum."
+      ],
+      "exemplo": {
+        "enunciado": "Se r // s e s // t, qual é a relação entre r e t?",
+        "resposta": "r // t (retas paralelas à mesma reta também são paralelas entre si)."
+      },
+      "cuidado": "Fora do plano, há retas que não se cruzam e também não são paralelas: são as reversas."
     },
-    "dica": "Pense comigo: essas retas se cruzam? Que nome recebem as retas que se cruzam formando um ângulo reto?"
-   }
-  ],
-  "ficha": {
-   "topicos": [
-    "Paralelas (r // s): no mesmo plano e sem nenhum ponto em comum.",
-    "Concorrentes: têm exatamente 1 ponto em comum.",
-    "Perpendiculares (r ⊥ s): concorrentes que formam 4 ângulos retos (90°).",
-    "Coincidentes: ficam uma sobre a outra, com todos os pontos em comum."
-   ],
-   "exemplo": {
-    "enunciado": "Se r // s e s // t, qual é a relação entre r e t?",
-    "resposta": "r // t (retas paralelas à mesma reta também são paralelas entre si)."
-   },
-   "cuidado": "Fora do plano, há retas que não se cruzam e também não são paralelas: são as reversas."
-  },
-  "leia_mais": [
-   "Em Geometria, usamos sinais para escrever menos: r // s quer dizer “r é paralela a s”, e r ⊥ s quer dizer “r é perpendicular a s”. No desenho técnico, o esquadro ajuda a traçar os dois tipos de reta.",
-   "Quando duas retas se cruzam, formam-se 4 ângulos. Os que ficam de frente um para o outro são iguais. Os vizinhos somam 180°. Por isso, basta conhecer um deles para achar os outros três."
-  ]
- }
+    "leia_mais": [
+      "Em Geometria, usamos sinais para escrever menos: r // s quer dizer “r é paralela a s”, e r ⊥ s quer dizer “r é perpendicular a s”. No desenho técnico, o esquadro ajuda a traçar os dois tipos de reta.",
+      "Quando duas retas se cruzam, formam-se 4 ângulos. Os que ficam de frente um para o outro são iguais. Os vizinhos somam 180°. Por isso, basta conhecer um deles para achar os outros três."
+    ]
+  }
 ]
