@@ -1,0 +1,125 @@
+[
+ {
+  "id": "9N1.3_l01",
+  "habilidade": "9N1.3",
+  "titulo": "Números racionais e irracionais",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Um número é racional quando pode ser escrito como fração de números inteiros, com denominador diferente de zero. Quando isso é impossível, ele é irracional. Compare os exemplos da tabela.",
+    "figura": {
+     "molde": "tabela",
+     "dados": {
+      "titulo": "Racional ou irracional",
+      "cabecalho": [
+       "Racionais",
+       "Irracionais"
+      ],
+      "linhas": [
+       [
+        "1/2",
+        "√2"
+       ],
+       [
+        "0,75",
+        "√7"
+       ],
+       [
+        "0,333...",
+        "π"
+       ]
+      ]
+     },
+     "descricao": "Tabela: racionais, 1/2, 0,75 e 0,333 periódico; irracionais, raiz de 2, raiz de 7 e pi."
+    }
+   },
+   {
+    "tipo": "ideia",
+    "texto": "Olhe as casas decimais. Nos racionais, elas acabam ou repetem sempre o mesmo grupo de algarismos (dízima periódica). Nos irracionais, elas nunca acabam e nunca formam um grupo que se repete.",
+    "figura": {
+     "molde": "tabela",
+     "dados": {
+      "titulo": "Casas decimais",
+      "cabecalho": [
+       "Número",
+       "Decimal",
+       "Tipo"
+      ],
+      "linhas": [
+       [
+        "3/4",
+        "0,75 (acaba)",
+        "racional"
+       ],
+       [
+        "1/3",
+        "0,333...",
+        "racional"
+       ],
+       [
+        "√2",
+        "1,41421...",
+        "irracional"
+       ]
+      ]
+     },
+     "descricao": "Tabela: 3/4 é decimal exato, 1/3 é dízima periódica e raiz de 2 não tem padrão."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Classificando raízes e decimais",
+    "enunciado": "Classifique os números 0,444..., √25 e √7 em racional ou irracional.",
+    "passos": [
+     "Em 0,444..., o 4 se repete para sempre. É uma dízima periódica, igual a [[4/9]], então é racional.",
+     "√25 é o número positivo que, vezes ele mesmo, dá 25: √25 = [[5]]. Como 5 = 5/1, é racional.",
+     "Nenhum número inteiro ao quadrado dá 7. As casas de √7 ≈ [[2,645751...]] não acabam nem se repetem, então é irracional.",
+     "Resposta: 0,444... e √25 são racionais; √7 é irracional."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Achar que toda raiz quadrada ou todo número com reticências é irracional.",
+    "certo": "Calcule antes de decidir. √36 = 6 é inteiro, e 1,222... é dízima periódica. Os dois podem virar fração, então são racionais."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Qual dos números abaixo é irracional?",
+     "alternativas": [
+      "0,75",
+      "√16",
+      "√10",
+      "−2,333..."
+     ],
+     "correta": "C",
+     "explicacao_acerto": "Isso mesmo! Nenhum número inteiro ao quadrado dá 10. As casas de √10 não acabam nem se repetem, então ele é irracional.",
+     "explicacao_erro": "Veja quais podem virar fração: 0,75 = 3/4, √16 = 4 e −2,333... = −7/3. Só √10 não pode, então ele é o irracional.",
+     "explicacao_alternativas": {
+      "A": "As casas de 0,75 acabam. Ele pode virar fração: 75/100 = 3/4. É racional.",
+      "B": "A raiz é exata: √16 = 4. Todo número inteiro é racional.",
+      "D": "O 3 se repete para sempre: é uma dízima periódica, igual a −7/3. É racional."
+     }
+    },
+    "dica": "Pense comigo: quais dessas raízes dão um número exato? E o que as dízimas periódicas podem virar?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Racionais (ℚ): inteiros, frações, decimais exatos, dízimas periódicas e raízes exatas.",
+    "Irracionais (𝕀): têm infinitas casas que não se repetem em grupo, como π e as raízes não exatas.",
+    "Racionais e irracionais, juntos, formam os números reais (ℝ)."
+   ],
+   "exemplo": {
+    "enunciado": "Classifique √49 e √2.",
+    "resposta": "√49 = 7 (racional) e √2 ≈ 1,4142... (irracional)."
+   },
+   "cuidado": "O número π não é igual a 3,14. O 3,14 é só uma aproximação, usada para facilitar as contas."
+  },
+  "leia_mais": [
+   "Na Grécia Antiga, muitos acreditavam que toda medida podia ser escrita como razão entre dois números inteiros. A diagonal de um quadrado de lado 1 mostrou que não: ela mede √2, que não pode ser escrito como fração.",
+   "Quando somamos um irracional com um racional, o resultado é irracional, como 2 + √3. Mas a conta com dois irracionais pode dar um racional: √2 × √2 = 2 e (5 + √3) + (5 − √3) = 10."
+  ]
+ }
+]

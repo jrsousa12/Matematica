@@ -1,0 +1,111 @@
+[
+ {
+  "id": "9M2.1_l01",
+  "habilidade": "9M2.1",
+  "titulo": "Medidas e conversão de unidades",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Converter uma unidade é escrever a mesma quantidade de outro jeito. Para uma unidade menor, multiplique, porque cabem mais delas. Para uma unidade maior, divida. A tabela mostra por quanto multiplicar.",
+    "figura": {
+     "molde": "tabela",
+     "dados": {
+      "titulo": "Escadinha das medidas",
+      "cabecalho": [
+       "De",
+       "Para",
+       "Conta"
+      ],
+      "linhas": [
+       [
+        "km",
+        "m",
+        "× 1000"
+       ],
+       [
+        "m",
+        "cm",
+        "× 100"
+       ],
+       [
+        "L",
+        "mL",
+        "× 1000"
+       ],
+       [
+        "h",
+        "min",
+        "× 60"
+       ]
+      ]
+     },
+     "descricao": "Tabela de conversões: km para m, vezes 1000; m para cm, vezes 100; L para mL, vezes 1000; h para min, vezes 60."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Comprimento, massa e capacidade",
+    "enunciado": "Converta 2,4 km para metros e 350 mL para litros.",
+    "passos": [
+     "O metro é menor que o quilômetro, então multiplique. Como 1 km = 1.000 m: 2,4 × 1.000 = [[2.400]] m.",
+     "O litro é maior que o mililitro, então divida. Como 1 L = 1.000 mL: 350 ÷ 1.000 = [[0,35]] L.",
+     "Resposta: 2.400 m e 0,35 L."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2 — Área, volume e tempo",
+    "enunciado": "Converta 3 m² para cm² e 1,5 h para minutos.",
+    "passos": [
+     "Um quadrado de 1 m de lado tem 100 cm por 100 cm, que são 10.000 cm². Então 3 × 10.000 = [[30.000]] cm².",
+     "Cada hora tem 60 minutos: 1,5 × 60 = [[90]] min, que é 1 h e 30 min.",
+     "Resposta: 30.000 cm² e 90 min."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Achar que 1,5 h é 1 h e 50 min, ou que 1 m² é 100 cm².",
+    "certo": "Meia hora é metade de 60 minutos: 0,5 h = 30 min. E 1 m² é um quadrado de 100 cm por 100 cm: 100 × 100 = 10.000 cm²."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Uma caixa-d'água tem capacidade de 2 m³. Quantos litros de água cabem nela?",
+     "alternativas": [
+      "20 litros",
+      "200 litros",
+      "2.000 litros",
+      "20.000 litros"
+     ],
+     "correta": "C",
+     "explicacao_acerto": "Isso mesmo! Em cada 1 m³ cabem 1.000 litros. Em 2 m³ cabem 2 × 1.000 = 2.000 litros.",
+     "explicacao_erro": "Em 1 m³ cabem 1.000 litros. A caixa tem 2 m³, então multiplique: 2 × 1.000 = 2.000 litros.",
+     "explicacao_alternativas": {
+      "A": "Aqui 1 m³ foi trocado por 10 litros. Em 1 m³ cabem 1.000 litros.",
+      "B": "Aqui 1 m³ foi trocado por 100 litros. O 100 é de metro para centímetro. Em 1 m³ cabem 1.000 litros.",
+      "D": "Aqui 1 m³ foi trocado por 10.000 litros. Uma caixa de 20.000 litros teria 20 m³."
+     }
+    },
+    "dica": "Pense comigo: em 1 metro cúbico cabem 1.000 litros. E em 2 metros cúbicos?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Comprimento: 1 km = 1.000 m; 1 m = 100 cm = 1.000 mm.",
+    "Massa e capacidade: 1 t = 1.000 kg; 1 kg = 1.000 g; 1 L = 1.000 mL.",
+    "Volume: 1 m³ = 1.000 L e 1 dm³ = 1 L.",
+    "Área e tempo: 1 m² = 10.000 cm²; 1 ha = 10.000 m²; 1 h = 60 min."
+   ],
+   "exemplo": {
+    "enunciado": "Quantos gramas há em 2,5 kg?",
+    "resposta": "2,5 × 1.000 = 2.500 g."
+   },
+   "cuidado": "No tempo, 0,25 h é um quarto de hora, ou seja, 15 minutos, e não 25."
+  },
+  "leia_mais": [
+   "Quase todos os países usam o mesmo conjunto de unidades, o Sistema Internacional (SI). Assim, uma medida feita aqui é entendida em qualquer lugar. Em obras, viagens e remédios, um erro de conversão pode causar um grande problema.",
+   "Imagine um cubo de 10 cm de lado. O volume dele é 10 × 10 × 10 = 1.000 cm³, que é 1 dm³, e nele cabe exatamente 1 litro. Em um cubo de 1 m de lado cabem 1.000 desses cubinhos, então cabem 1.000 litros."
+  ]
+ }
+]

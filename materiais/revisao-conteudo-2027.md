@@ -9442,21 +9442,21 @@ Obs.: ____________________
 
 Calcule o valor de 3x² − 2x + 5 para x = 4.
 
-- Substituímos x por 4 usando parênteses: 3·([[4]])² − 2·([[4]]) + 5.
-- Resolvemos a potência primeiro: 3·[[16]] − 2·4 + 5.
-- Fazemos as multiplicações: [[48]] − [[8]] + 5.
-- Resposta: [[45]].
+- Troque cada x por 4, usando parênteses: 3·([[4]])² − 2·([[4]]) + 5.
+- A potência vem primeiro. Como 4² = 16, fica 3·[[16]] − 2·4 + 5.
+- Agora faça as multiplicações: [[48]] − [[8]] + 5.
+- Por último, resolva da esquerda para a direita: 48 − 8 = 40 e 40 + 5 = 45. Resposta: [[45]].
 
 **Exemplo 2 — Substituição com número negativo**
 
 Calcule o valor de x² − 5y quando x = −3 e y = −2.
 
-- Colocamos os negativos entre parênteses: ([[−3]])² − 5·([[−2]]).
-- Calculamos a potência e a multiplicação: [[9]] − ([[−10]]).
-- Fazemos o jogo de sinais: 9 + 10 = [[19]].
+- Troque as letras pelos números, com os negativos entre parênteses: ([[−3]])² − 5·([[−2]]).
+- Calcule a potência e a multiplicação: (−3)² = 9 e 5·(−2) = −10. Fica [[9]] − ([[−10]]).
+- Subtrair um número negativo é o mesmo que somar o oposto dele: 9 + 10 = [[19]].
 - Resposta: 19.
 
-**Exercício guiado:** Qual é o valor numérico da expressão 2a + b² para a = 5 e b = −3? (dica: Proteja o −3 com parênteses antes de elevar ao quadrado e faça a potência antes da soma.)
+**Exercício guiado:** Qual é o valor numérico da expressão 2a + b² para a = 5 e b = −3? (dica: Pense comigo: coloque o −3 entre parênteses. Quanto dá (−3) vezes (−3)? Faça essa conta antes da soma.)
 
 Obs.: ____________________
 
@@ -9904,19 +9904,19 @@ Obs.: ____________________
 
 Simplifique a expressão 5x + 3y − 2x + y.
 
-- Agrupamos os termos com a mesma parte literal: (5x − 2x) + (3y + 1y).
-- Operamos apenas os coeficientes: (5 − 2)x + (3 + 1)y = [[3]]x + [[4]]y.
-- Resposta: 3x + 4y.
+- Junte os termos que têm a mesma letra: (5x − 2x) + (3y + 1y). O y sozinho vale 1y.
+- Faça a conta só com os números e repita a letra: (5 − 2)x + (3 + 1)y = [[3]]x + [[4]]y.
+- Resposta: 3x + 4y. Pare aqui, porque x e y são letras diferentes.
 
 **Exemplo 2 — Propriedade distributiva**
 
 Encontre uma expressão equivalente a 3(2x − 4) + 5x.
 
-- Aplicamos a distributiva multiplicando 3 por cada termo: 3·2x − 3·4 + 5x = [[6]]x − [[12]] + 5x.
-- Somamos os termos semelhantes em x: (6 + 5)x − 12 = [[11]]x − 12.
+- Multiplique o 3 por cada termo dos parênteses: 3·2x − 3·4 + 5x = [[6]]x − [[12]] + 5x.
+- Agora junte os termos que têm x: (6 + 5)x − 12 = [[11]]x − 12.
 - Resposta: 11x − 12.
 
-**Exercício guiado:** Qual expressão é equivalente a 4(x + 3) − 2x? (dica: Multiplique o 4 por x e por 3 primeiro, depois junte os termos que têm x.)
+**Exercício guiado:** Qual expressão é equivalente a 4(x + 3) − 2x? (dica: Pense comigo: primeiro multiplique o 4 pelo x e também pelo 3. Depois, quais termos têm x e podem ser juntados?)
 
 Obs.: ____________________
 
@@ -10366,20 +10366,20 @@ Obs.: ____________________
 
 Observe a sequência: 5, 9, 13, 17, ... Qual é o 10º termo?
 
-- De um termo para o seguinte, somamos sempre [[4]] unidades.
-- Na posição n = 1 temos 5 = 4·1 + 1; na posição n = 2 temos 9 = 4·2 + 1.
-- A fórmula do termo na posição n é aₙ = [[4n + 1]].
-- Resposta: Para n = 10, temos 4·10 + 1 = [[41]].
+- Veja quanto aumenta de um termo para o outro: 9 − 5 = 4 e 13 − 9 = 4. Somamos sempre [[4]].
+- Compare cada termo com 4 vezes a posição dele: na posição 1, 5 = 4·1 + 1; na posição 2, 9 = 4·2 + 1.
+- Então o termo da posição n é aₙ = [[4n + 1]].
+- Para o 10º termo, troque n por 10: 4·10 + 1 = [[41]]. Resposta: 41.
 
 **Exemplo 2 — Sequência de figuras com palitos**
 
 Um quadrado usa 4 palitos; dois quadrados lado a lado usam 7 palitos; três usam 10. Quantos palitos usam n quadrados?
 
-- Cada novo quadrado acrescenta [[3]] palitos ao anterior.
-- Fica 1 palito inicial fixo mais 3 palitos por quadrado: 1 + [[3n]].
-- Resposta: A expressão é 3n + 1 (para n = 5, são 16 palitos).
+- De 4 para 7 e de 7 para 10, cada novo quadrado acrescenta [[3]] palitos, porque aproveita um lado do anterior.
+- Pense em 1 palito no começo e mais 3 para cada quadrado: 1 + [[3n]].
+- Resposta: 3n + 1 palitos. Confira com n = 3: 3·3 + 1 = 10.
 
-**Exercício guiado:** Qual expressão representa o termo geral da sequência 3, 6, 11, 18, 27, ... em função da posição n (para n = 1, 2, 3, ...)? (dica: Compare cada termo com os quadrados perfeitos (1, 4, 9, 16, 25...).)
+**Exercício guiado:** Qual expressão representa o termo geral da sequência 3, 6, 11, 18, 27, ... em função da posição n (para n = 1, 2, 3, ...)? (dica: Pense comigo: escreva os quadrados 1, 4, 9, 16 e 25 embaixo dos termos. Quanto falta de um para o outro?)
 
 Obs.: ____________________
 
@@ -10829,21 +10829,21 @@ Obs.: ____________________
 
 Resolva a equação 5x − 7 = 2x + 8.
 
-- Subtraímos 2x dos dois lados para agrupar os termos com x: 5x − 2x − 7 = 8 → [[3x]] − 7 = 8.
-- Somamos 7 aos dois lados: 3x = 8 + 7 → 3x = [[15]].
-- Dividimos ambos os lados por 3: x = 15 ÷ 3 = [[5]].
-- Resposta: x = 5.
+- Queremos o x só de um lado. Tire 2x dos dois lados: 5x − 2x − 7 = 8 → [[3x]] − 7 = 8.
+- Para eliminar o −7, some 7 aos dois lados: 3x = 8 + 7 → 3x = [[15]].
+- O 3 multiplica o x. Divida os dois lados por 3: x = 15 ÷ 3 = [[5]].
+- Resposta: x = 5. Confira: 5·5 − 7 = 18 e 2·5 + 8 = 18.
 
 **Exemplo 2 — Equação com parênteses**
 
 Resolva 2(x + 4) = 3x − 1.
 
-- Aplicamos a distributiva: [[2x + 8]] = 3x − 1.
-- Subtraímos 2x dos dois lados: 8 = [[x]] − 1.
-- Somamos 1 aos dois lados: x = [[9]].
+- Comece pelos parênteses, multiplicando o 2 pelos dois termos: [[2x + 8]] = 3x − 1.
+- Tire 2x dos dois lados: 8 = [[x]] − 1.
+- Some 1 aos dois lados: x = [[9]].
 - Resposta: x = 9.
 
-**Exercício guiado:** Qual é a raiz da equação 4x − 10 = 2x + 6? (dica: Deixe os termos com x à esquerda e os números à direita, invertendo os sinais ao mudar de lado.)
+**Exercício guiado:** Qual é a raiz da equação 4x − 10 = 2x + 6? (dica: Pense comigo: o que fazer nos dois lados para o x ficar só na esquerda? E para o −10 sumir de lá?)
 
 Obs.: ____________________
 

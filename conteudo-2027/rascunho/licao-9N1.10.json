@@ -1,0 +1,104 @@
+[
+ {
+  "id": "9N1.10_l01",
+  "habilidade": "9N1.10",
+  "titulo": "Fração geratriz de dízima periódica",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Toda dízima periódica vem de uma fração. Essa fração é a geratriz: dividindo o numerador pelo denominador, a dízima aparece. Olhe a tabela: o que muda de uma linha para a outra?",
+    "figura": {
+     "molde": "tabela",
+     "dados": {
+      "titulo": "Fração e dízima",
+      "cabecalho": [
+       "Fração",
+       "Decimal"
+      ],
+      "linhas": [
+       [
+        "1/9",
+        "0,111..."
+       ],
+       [
+        "4/9",
+        "0,444..."
+       ],
+       [
+        "7/9",
+        "0,777..."
+       ]
+      ]
+     },
+     "descricao": "Tabela: 1/9 é 0,111 periódico; 4/9 é 0,444; 7/9 é 0,777."
+    }
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Dízima periódica simples",
+    "enunciado": "Encontre a fração geratriz de 0,444...",
+    "passos": [
+     "Chame a dízima de x: x = [[0,444...]]",
+     "Só o 4 se repete, então multiplique por 10 para andar uma casa: 10x = [[4,444...]]",
+     "Subtraia uma igualdade da outra. As casas que se repetem somem: 10x − x = 4,444... − 0,444... → 9x = [[4]]",
+     "Divida os dois lados por 9. Resposta: [[4/9]]."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2 — Dízima periódica composta",
+    "enunciado": "Encontre a fração geratriz de 0,1666...",
+    "passos": [
+     "Separe as partes depois da vírgula: o 1 aparece uma vez só (antiperíodo) e o 6 se repete (período).",
+     "Numerador: junte o antiperíodo com um período, 16, e tire o antiperíodo: 16 − 1 = [[15]].",
+     "Denominador: um 9 para o algarismo do período e um 0 para o do antiperíodo: [[90]].",
+     "Simplifique 15/90, dividindo os dois termos por 15. Resposta: [[1/6]]."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Escrever 0,333... = 3/10, ou usar só o 9 no denominador de 0,1666...",
+    "certo": "3/10 é 0,3, que acaba. No denominador, cada algarismo do período vira um 9, e cada algarismo do antiperíodo vira um 0. Por isso 0,333... = 3/9."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Qual é a fração geratriz irredutível de 0,666...?",
+     "alternativas": [
+      "6/10",
+      "2/3",
+      "3/5",
+      "6/99"
+     ],
+     "correta": "B",
+     "explicacao_acerto": "Isso mesmo! 0,666... = 6/9. Dividindo os dois termos por 3, chegamos a 2/3.",
+     "explicacao_erro": "Só um algarismo se repete, então o denominador é 9: 0,666... = 6/9. Simplificando por 3, fica 2/3.",
+     "explicacao_alternativas": {
+      "A": "6/10 é 0,6, que acaba na primeira casa. Aqui o 6 se repete para sempre.",
+      "C": "3/5 também é 0,6, um decimal exato. Aqui o 6 se repete para sempre.",
+      "D": "O 99 é usado quando dois algarismos se repetem: 6/99 = 0,0606... Aqui só um se repete."
+     }
+    },
+    "dica": "Pense comigo: só o 6 se repete. Que número vai no denominador? Depois, dá para simplificar a fração?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Dízima simples: o denominador tem um 9 para cada algarismo do período.",
+    "Dízima composta, numerador: antiperíodo junto com um período, menos o antiperíodo.",
+    "Dízima composta, denominador: um 9 para cada algarismo do período e, depois, um 0 para cada um do antiperíodo.",
+    "No fim, simplifique até a fração ficar irredutível."
+   ],
+   "exemplo": {
+    "enunciado": "Qual é a fração geratriz de 1,222...?",
+    "resposta": "1 + 2/9 = 11/9 (ou (12 − 1)/9 = 11/9)."
+   },
+   "cuidado": "Se a parte inteira não for zero, some-a no fim ou inclua-a na subtração."
+  },
+  "leia_mais": [
+   "Uma surpresa: 0,999... é igual a 1! Chame de x = 0,999... e multiplique por 10: 10x = 9,999... Subtraindo, fica 9x = 9, então x = 1. São duas formas de escrever o mesmo número.",
+   "Para conferir sua resposta, divida o numerador pelo denominador, na mão ou na calculadora. A dízima do começo precisa aparecer de novo. Na calculadora, o último algarismo pode sair arredondado."
+  ]
+ }
+]
