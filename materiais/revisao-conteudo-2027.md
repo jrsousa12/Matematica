@@ -14276,21 +14276,21 @@ Obs.: ____________________
 
 Em uma pesquisa com 40 alunos, 10 preferem futebol. Qual deve ser o ângulo do setor de futebol no gráfico de pizza?
 
-- Calculamos a fração do total: 10/40 = [[1/4]] (ou [[25%]]).
-- Um círculo completo tem [[360°]].
-- Multiplicamos a fração pelo total do círculo: (1/4) × 360° = [[90°]].
+- Veja que parte da turma prefere futebol: 10/40 = [[1/4]] (ou [[25%]]).
+- O círculo inteiro representa todos os alunos e tem [[360°]].
+- O setor precisa ser a mesma parte do círculo: (1/4) × 360° = [[90°]].
 - Resposta: 90°.
 
 **Exemplo 2 — Tabela de frequência relativa**
 
 Em uma turma de 50 estudantes, 15 vão à escola a pé. Qual é a frequência relativa percentual dessa categoria?
 
-- Frequência absoluta (f) = [[15]]; total = [[50]].
-- Frequência relativa = 15 ÷ 50 = [[0,30]].
-- Em porcentagem: 0,30 × 100 = [[30%]].
+- A frequência absoluta é a contagem: [[15]] estudantes vão a pé. O total é [[50]].
+- A frequência relativa compara essa contagem com o total: 15 ÷ 50 = [[0,30]].
+- Para passar para porcentagem, multiplique por 100: 0,30 × 100 = [[30%]].
 - Resposta: 30%.
 
-**Exercício guiado:** Um diretor quer mostrar a evolução mensal da conta de energia da escola de janeiro a dezembro. Qual é o tipo de gráfico mais adequado? (dica: Pense em qual gráfico mostra melhor mudanças de valor mês após mês.)
+**Exercício guiado:** Um diretor quer mostrar a evolução mensal da conta de energia da escola de janeiro a dezembro. Qual é o tipo de gráfico mais adequado? (dica: Pense comigo: o diretor quer ver a conta subindo e descendo mês a mês. Que gráfico mostra isso de um jeito fácil de ver?)
 
 Obs.: ____________________
 
@@ -14740,21 +14740,21 @@ Obs.: ____________________
 
 Uma tabela mostra as vendas de uma loja: Janeiro (Camisas: 40, Calças: 25) e Fevereiro (Camisas: 55, Calças: 30). Qual foi o aumento percentual total de peças vendidas de janeiro para fevereiro?
 
-- Total de janeiro: 40 + 25 = [[65]] peças.
-- Total de fevereiro: 55 + 30 = [[85]] peças.
-- Aumento absoluto: 85 − 65 = [[20]] peças.
-- Resposta: O aumento foi de 20 peças (cerca de 30,8% em relação a janeiro).
+- Some as peças de janeiro: 40 + 25 = [[65]] peças.
+- Some as de fevereiro: 55 + 30 = [[85]] peças.
+- Veja quanto aumentou: 85 − 65 = [[20]] peças.
+- Para achar a porcentagem, divida o aumento pelo valor inicial: 20 ÷ 65 ≈ 0,308. Resposta: aumento de cerca de 30,8%.
 
 **Exemplo 2 — Gráfico com escala em milhares**
 
 Em um gráfico cujo eixo vertical indica 'Produção (em milhares de unidades)', o ano de 2025 marca 12 e o ano de 2026 marca 15,5. Qual foi a produção de 2026?
 
-- Lemos o valor na barra de 2026: [[15,5]].
-- Como o eixo está em milhares, multiplicamos por [[1.000]].
-- 15,5 × 1.000 = [[15.500]] unidades.
+- Leia a marca do ano de 2026: [[15,5]].
+- O eixo está em milhares, então cada 1 do gráfico vale 1.000 unidades. Multiplique por [[1.000]].
+- Faça a conta: 15,5 × 1.000 = [[15.500]] unidades.
 - Resposta: 15.500 unidades.
 
-**Exercício guiado:** Em uma pesquisa com 200 moradores representada em gráfico de setores, 35% preferem transporte de ônibus, 25% usam bicicleta e o restante vai a pé. Quantos moradores vão a pé? (dica: Encontre primeiro a porcentagem restante (100% − 35% − 25%) e depois aplique sobre os 200 moradores.)
+**Exercício guiado:** Em uma pesquisa com 200 moradores representada em gráfico de setores, 35% preferem transporte de ônibus, 25% usam bicicleta e o restante vai a pé. Quantos moradores vão a pé? (dica: Pense comigo: o círculo todo vale 100%. Tirando ônibus e bicicleta, que porcentagem sobra? Quanto é isso de 200?)
 
 Obs.: ____________________
 
@@ -15204,21 +15204,21 @@ Obs.: ____________________
 
 Calcule a média, a moda e a mediana das notas: 6, 8, 5, 8, 8.
 
-- Média: somamos tudo e dividimos por 5 → (6 + 8 + 5 + 8 + 8) ÷ 5 = 35 ÷ 5 = [[7]].
-- Moda: é o valor que mais se repete → [[8]] (aparece 3 vezes).
-- Mediana: ordenamos os dados (5, 6, [[8]], 8, 8) e pegamos o termo do meio → [[8]].
-- Resposta: Média = 7, Moda = 8 e Mediana = 8.
+- Para a média, some as notas e divida pela quantidade delas, 5: (6 + 8 + 5 + 8 + 8) ÷ 5 = 35 ÷ 5 = [[7]].
+- Para a moda, veja qual nota mais aparece: [[8]], que aparece 3 vezes.
+- Para a mediana, ponha as notas em ordem: 5, 6, [[8]], 8, 8. A do meio é a terceira: [[8]].
+- Resposta: média 7, moda 8 e mediana 8.
 
 **Exemplo 2 — Mediana com quantidade par de dados**
 
 Determine a mediana das idades: 14, 11, 15, 12, 18, 13.
 
-- Primeiro ordenamos do menor para o maior: 11, 12, [[13]], [[14]], 15, 18.
-- Como há 6 valores (par), há dois centrais: 13 e 14.
-- Fazemos a média dos dois centrais: (13 + 14) ÷ 2 = [[13,5]].
-- Resposta: Mediana = 13,5.
+- Ponha as idades em ordem, da menor para a maior: 11, 12, [[13]], [[14]], 15, 18.
+- São 6 idades, uma quantidade par. Por isso, duas ficam no meio: 13 e 14.
+- A mediana é a média dessas duas: (13 + 14) ÷ 2 = [[13,5]].
+- Resposta: a mediana é 13,5.
 
-**Exercício guiado:** As temperaturas mínimas registradas em 4 dias foram 18 °C, 22 °C, 16 °C e 20 °C. Qual é a mediana dessas temperaturas? (dica: Ordene os 4 números primeiro e calcule a média entre o 2º e o 3º.)
+**Exercício guiado:** As temperaturas mínimas registradas em 4 dias foram 18 °C, 22 °C, 16 °C e 20 °C. Qual é a mediana dessas temperaturas? (dica: Pense comigo: como ficam as quatro temperaturas em ordem? Quais são as duas do meio?)
 
 Obs.: ____________________
 
@@ -15668,21 +15668,21 @@ Obs.: ____________________
 
 Em uma pequena empresa, 4 funcionários ganham R$ 2.000 e o dono ganha R$ 22.000. Qual medida representa melhor o salário típico?
 
-- A média é (4×2.000 + 22.000) ÷ 5 = [[R$ 6.000]], puxada para cima pelo salário do dono.
-- A mediana (3º valor ordenado em 2.000, 2.000, 2.000, 2.000, 22.000) é [[R$ 2.000]].
-- A amplitude é 22.000 − 2.000 = [[R$ 20.000]], mostrando grande desigualdade.
-- Resposta: A mediana (e a moda), de R$ 2.000, representa melhor o salário típico.
+- Calcule a média: (4×2.000 + 22.000) ÷ 5 = [[R$ 6.000]]. Ninguém ganha isso: o salário do dono puxou a média para cima.
+- Ache a mediana. Em ordem, 2.000, 2.000, 2.000, 2.000, 22.000, o valor do meio é [[R$ 2.000]].
+- Veja a amplitude: 22.000 − 2.000 = [[R$ 20.000]]. Os salários são muito desiguais.
+- Resposta: a mediana, de R$ 2.000, representa melhor o salário típico. A moda também é R$ 2.000.
 
 **Exemplo 2 — Comparando regularidade pela amplitude**
 
 Duas turmas têm média 7,0. Na Turma A as notas vão de 6,0 a 8,0; na Turma B vão de 2,0 a 10,0. Qual turma é mais regular?
 
-- Amplitude da Turma A: 8,0 − 6,0 = [[2,0]].
-- Amplitude da Turma B: 10,0 − 2,0 = [[8,0]].
-- Quanto menor a amplitude, menos dispersos estão os dados.
-- Resposta: A Turma A é mais regular (homogênea).
+- Amplitude da turma A, maior nota menos a menor: 8,0 − 6,0 = [[2,0]].
+- Amplitude da turma B: 10,0 − 2,0 = [[8,0]].
+- Quanto menor a amplitude, mais próximas as notas estão umas das outras.
+- Resposta: a turma A é mais regular.
 
-**Exercício guiado:** Um treinador analisa dois atletas de tiro ao alvo, ambos com média de 8 pontos. O Atleta X teve pontuações entre 7 e 9; o Atleta Y teve pontuações entre 3 e 10. Qual afirmação está correta? (dica: Calcule a amplitude (máximo − mínimo) de cada atleta: menor amplitude significa maior regularidade.)
+**Exercício guiado:** Um treinador analisa dois atletas de tiro ao alvo, ambos com média de 8 pontos. O Atleta X teve pontuações entre 7 e 9; o Atleta Y teve pontuações entre 3 e 10. Qual afirmação está correta? (dica: Pense comigo: qual é a diferença entre a maior e a menor pontuação de cada atleta? O que uma diferença pequena quer dizer?)
 
 Obs.: ____________________
 
