@@ -26763,21 +26763,21 @@ Obs.: ____________________
 
 Um serviço de entrega cobra R$ 6,00 de taxa fixa mais R$ 2,50 por quilômetro rodado. Qual é o custo para uma entrega de 8 km?
 
-- Montamos a função do custo C(x) = 2,50x + [[6]].
-- Substituímos x = 8 km: C(8) = 2,50 × 8 + 6.
-- Calculamos: 20 + 6 = [[26]].
-- Resposta: A entrega custa R$ 26,00.
+- A taxa de R$ 6,00 é paga uma vez só. Os R$ 2,50 se repetem a cada quilômetro. Então C(x) = 2,50x + [[6]].
+- São 8 km, então troque x por 8: C(8) = 2,50 × 8 + 6.
+- Primeiro a multiplicação, depois a soma: 20 + 6 = [[26]].
+- Resposta: a entrega custa R$ 26,00.
 
 **Exemplo 2 — Esvaziamento de um reservatório**
 
 Um tanque tem 500 litros de água e perde 25 litros por minuto. Em quantos minutos ele ficará completamente vazio?
 
-- O volume após t minutos é V(t) = 500 − [[25]]t.
-- Quando o tanque esvazia, V(t) = 0: 500 − 25t = 0.
-- Resolvemos: 25t = 500 => t = 500 ÷ 25 = [[20]] minutos.
-- Resposta: Ficará vazio em 20 minutos.
+- O tanque começa com 500 litros e perde 25 a cada minuto. Depois de t minutos, V(t) = 500 − [[25]]t.
+- Tanque vazio quer dizer V(t) = 0. Então 500 − 25t = 0.
+- Some 25t dos dois lados e divida por 25: 25t = 500 → t = 500 ÷ 25 = [[20]] minutos.
+- Resposta: ficará vazio em 20 minutos.
 
-**Exercício guiado:** Um vendedor recebe salário fixo mensal de R$ 1 500,00 mais R$ 30,00 de comissão por produto vendido. Se ele recebeu R$ 2 100,00 no mês, quantos produtos vendeu? (dica: Subtraia o salário fixo (1 500) do total (2 100) e divida pela comissão (30).)
+**Exercício guiado:** Um vendedor recebe salário fixo mensal de R$ 1 500,00 mais R$ 30,00 de comissão por produto vendido. Se ele recebeu R$ 2 100,00 no mês, quantos produtos vendeu? (dica: Pense comigo: dos R$ 2 100,00, quanto é salário fixo? O que sobra veio das comissões, de R$ 30,00 cada.)
 
 Obs.: ____________________
 
@@ -27261,21 +27261,21 @@ Obs.: ____________________
 
 Um retângulo tem comprimento (x + 3) m e largura x m. Sabendo que sua área é 40 m², monte a equação do 2º grau na forma reduzida.
 
-- A área é comprimento × largura: (x + 3) · x = 40.
-- Aplicamos a distributiva: x² + [[3x]] = 40.
-- Passamos 40 para o primeiro membro: x² + 3x − [[40]] = 0.
+- A área do retângulo é comprimento × largura: (x + 3) · x = 40.
+- Multiplique o x por cada termo dos parênteses: x² + [[3x]] = 40.
+- Para um dos lados ficar zero, tire 40 dos dois lados: x² + 3x − [[40]] = 0.
 - Resposta: x² + 3x − 40 = 0.
 
 **Exemplo 2 — Identificando coeficientes**
 
 Reduza a equação 2x(x − 1) = 5x − 3 à forma ax² + bx + c = 0 e identifique a, b e c.
 
-- Distributiva à esquerda: 2x² − 2x = 5x − 3.
-- Passamos tudo para o lado esquerdo: 2x² − 2x − 5x + 3 = 0.
-- Agrupamos os termos semelhantes: 2x² − [[7x]] + 3 = 0.
-- Resposta: 2x² − 7x + 3 = 0 (a = 2, b = −7, c = 3).
+- Multiplique o 2x por cada termo dos parênteses: 2x² − 2x = 5x − 3.
+- Para o lado direito ficar zero, tire 5x e some 3 dos dois lados: 2x² − 2x − 5x + 3 = 0.
+- Junte os termos com x: −2x − 5x = −7x. Fica 2x² − [[7x]] + 3 = 0.
+- Resposta: 2x² − 7x + 3 = 0, com a = 2, b = −7 e c = 3.
 
-**Exercício guiado:** O quadrado de um número x somado ao seu quádruplo é igual a 21. Qual equação do 2º grau na forma reduzida representa essa frase? (dica: Escreva x² + 4x = 21 e passe o 21 para o lado esquerdo com sinal negativo.)
+**Exercício guiado:** O quadrado de um número x somado ao seu quádruplo é igual a 21. Qual equação do 2º grau na forma reduzida representa essa frase? (dica: Pense comigo: como se escreve o quadrado de x? E o quádruplo de x? Depois, o que falta para um lado ficar zero?)
 
 Obs.: ____________________
 
@@ -27768,26 +27768,26 @@ Obs.: ____________________
 
 - [ ] Lição revisada
 
-**Exemplo 1 — Equação incompleta (b = 0 e c = 0)**
+**Exemplo 1 — Equação incompleta (b = 0 ou c = 0)**
 
 Resolva as equações: (a) x² − 25 = 0 e (b) x² − 6x = 0.
 
-- Em (a): isolamos x² = 25 => x = ±√25 = [[±5]] (raízes −5 e 5).
-- Em (b): colocamos x em evidência: x(x − 6) = 0.
-- Igualamos cada fator a zero: x = [[0]] ou x − 6 = 0 => x = [[6]].
+- Em (a), não há termo com x sozinho. Isole o x²: x² = 25. Dois números ao quadrado dão 25: x = ±√25 = [[±5]].
+- Em (b), não há número sem x. Coloque o x em evidência: x(x − 6) = 0.
+- Se a multiplicação dá zero, um dos fatores é zero: x = [[0]] ou x − 6 = 0, que dá x = [[6]].
 - Resposta: (a) S = {−5, 5}; (b) S = {0, 6}.
 
 **Exemplo 2 — Equação completa com Bhaskara**
 
 Resolva a equação x² − 5x + 6 = 0.
 
-- Identificamos a = 1, b = −5 e c = 6.
-- Calculamos o discriminante: Δ = (−5)² − 4(1)(6) = 25 − 24 = [[1]].
-- Aplicamos Bhaskara: x = (5 ± √1) / 2 = (5 ± 1) / 2.
-- As raízes são x₁ = (5 + 1)/2 = [[3]] e x₂ = (5 − 1)/2 = [[2]].
-- Resposta: S = {2, 3}.
+- Leia os números com os sinais: a = 1, b = −5 e c = 6.
+- Calcule o Δ (delta): Δ = (−5)² − 4(1)(6) = 25 − 24 = [[1]].
+- Use a fórmula. Como b = −5, −b é 5: x = (5 ± √1) / 2 = (5 ± 1) / 2.
+- Faça uma conta com + e outra com −: x₁ = (5 + 1)/2 = [[3]] e x₂ = (5 − 1)/2 = [[2]].
+- Resposta: S = {2, 3}. Confira: 2² − 5 · 2 + 6 = 0 e 3² − 5 · 3 + 6 = 0.
 
-**Exercício guiado:** Quais são as raízes reais da equação x² − 7x + 10 = 0? (dica: Calcule Δ = (−7)² − 4·1·10 = 9 e depois x = (7 ± 3) ÷ 2.)
+**Exercício guiado:** Quais são as raízes reais da equação x² − 7x + 10 = 0? (dica: Pense comigo: quais são os valores de a, b e c, com os sinais? Quanto dá b² − 4ac?)
 
 Obs.: ____________________
 
@@ -28280,22 +28280,22 @@ Obs.: ____________________
 
 Um jardim retangular tem comprimento 4 m maior que a largura e área total de 45 m². Quais são suas dimensões?
 
-- Chamamos a largura de x (com x > 0) e o comprimento de (x + 4).
-- Montamos a área: x(x + 4) = 45 => x² + 4x − 45 = 0.
-- Resolvemos por Bhaskara: Δ = 16 − 4(1)(−45) = 16 + 180 = [[196]] (√196 = 14).
-- x = (−4 ± 14) / 2 => x₁ = [[5]] e x₂ = −9 (descartamos −9 porque largura é positiva).
-- Resposta: Largura 5 m e comprimento 9 m.
+- Chame a largura de x. O comprimento tem 4 m a mais: x + 4.
+- A área é 45: x(x + 4) = 45. Multiplique e tire 45 dos dois lados: x² + 4x − 45 = 0.
+- Calcule o Δ: Δ = 16 − 4(1)(−45) = 16 + 180 = [[196]], e √196 = 14.
+- Use a fórmula: x = (−4 ± 14) / 2. Uma raiz é x₁ = [[5]], e a outra é x₂ = −9. Uma largura não pode ser negativa, então x = 5.
+- Resposta: largura de 5 m e comprimento de 9 m. Confira: 5 × 9 = 45.
 
 **Exemplo 2 — Problema numérico**
 
 O produto de dois números naturais consecutivos é 132. Quais são esses números?
 
-- Os números são n e (n + 1). Temos n(n + 1) = 132 => n² + n − 132 = 0.
-- Δ = 1 − 4(1)(−132) = 529 => √529 = [[23]].
-- n = (−1 ± 23) / 2 => n₁ = [[11]] (e descartamos −12 pois n é natural).
-- Resposta: Os números são 11 e 12.
+- Números consecutivos vêm um depois do outro: n e n + 1. O produto é 132: n(n + 1) = 132, ou n² + n − 132 = 0.
+- Calcule o Δ: Δ = 1 − 4(1)(−132) = 529, e √529 = [[23]].
+- Use a fórmula: n = (−1 ± 23) / 2. Uma raiz é n₁ = [[11]], e a outra é −12, que não é um número natural.
+- Resposta: os números são 11 e 12. Confira: 11 × 12 = 132.
 
-**Exercício guiado:** A soma de um número positivo com o seu quadrado é igual a 30. Qual é esse número? (dica: Monte x² + x − 30 = 0 e escolha a raiz positiva.)
+**Exercício guiado:** A soma de um número positivo com o seu quadrado é igual a 30. Qual é esse número? (dica: Pense comigo: se o número é x, como se escreve o quadrado dele? Que equação diz que a soma dos dois é 30?)
 
 Obs.: ____________________
 
@@ -28774,21 +28774,21 @@ Obs.: ____________________
 
 É possível construir um triângulo com lados medindo 4 cm, 5 cm e 10 cm?
 
-- Pela desigualdade triangular, qualquer lado deve ser menor que a soma dos outros dois (basta testar o maior lado).
-- Somamos os dois menores lados: 4 + 5 = [[9]] cm.
-- Comparamos com o maior lado (10 cm): 9 < [[10]], logo os dois lados menores não se encontram.
-- Resposta: Não é possível construir esse triângulo.
+- Em um triângulo, cada lado é menor que a soma dos outros dois. Basta testar o maior lado, 10 cm.
+- Some os dois lados menores: 4 + 5 = [[9]] cm.
+- Compare com o maior: 9 < [[10]]. Os dois lados menores não se encontram.
+- Resposta: não é possível construir esse triângulo.
 
 **Exemplo 2 — Construção de polígono regular com ângulo central**
 
 Para desenhar um hexágono regular inscrito em uma circunferência usando transferidor e régua, qual ângulo central separa cada vértice consecutivo?
 
-- Dividimos a volta completa (360°) pelo número de lados n = [[6]].
-- Calculamos: 360° ÷ 6 = [[60°]].
-- Marcamos pontos de 60° em 60° na circunferência e ligamos os vizinhos com a régua.
-- Resposta: Ângulo central de 60°.
+- A volta completa tem 360°, e o hexágono tem [[6]] vértices igualmente separados.
+- Divida a volta em 6 partes iguais: 360° ÷ 6 = [[60°]].
+- Marque um ponto a cada 60° na circunferência e ligue os vizinhos com a régua.
+- Resposta: o ângulo central é de 60°.
 
-**Exercício guiado:** Qual conjunto de medidas abaixo permite construir exatamente um triângulo? (dica: Some os dois menores lados e veja se o resultado é estritamente maior que o terceiro lado.)
+**Exercício guiado:** Qual conjunto de medidas abaixo permite construir exatamente um triângulo? (dica: Pense comigo: em cada opção, some os dois lados menores. Em qual delas a soma passa do lado maior?)
 
 Obs.: ____________________
 
