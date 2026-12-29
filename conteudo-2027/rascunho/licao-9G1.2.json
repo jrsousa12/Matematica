@@ -1,0 +1,80 @@
+[
+ {
+  "id": "9G1.2_l01",
+  "habilidade": "9G1.2",
+  "titulo": "Vértices, faces e arestas de prismas e pirâmides",
+  "telas": [
+   {
+    "tipo": "ideia",
+    "texto": "Prismas têm duas bases iguais e paralelas. Pirâmides têm uma base e um vértice fora dela. Nos poliedros convexos vale a Relação de Euler: V + F = A + 2, com vértices (V), faces (F) e arestas (A)."
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 1 — Contando elementos de um prisma",
+    "enunciado": "Quantos vértices (V), faces (F) e arestas (A) tem um prisma de base pentagonal (n = 5)?",
+    "passos": [
+     "Pense nas duas bases. Se cada base tem n lados, V = 2n, F = n + 2 e A = 3n. Aqui, n = 5.",
+     "São 5 vértices em cada base: V = 2 × 5 = [[10]] vértices.",
+     "São 5 faces laterais e 2 bases: F = 5 + 2 = [[7]] faces.",
+     "São 5 arestas em cada base e 5 laterais: A = 3 × 5 = [[15]] arestas. Confira com Euler: 10 + 7 = 15 + 2.",
+     "Resposta: V = 10, F = 7 e A = 15."
+    ]
+   },
+   {
+    "tipo": "exemplo",
+    "titulo": "Exemplo 2 — Contando elementos de uma pirâmide",
+    "enunciado": "Quantos vértices, faces e arestas tem uma pirâmide de base quadrada (n = 4)?",
+    "passos": [
+     "Agora há uma base só. Se ela tem n lados, V = n + 1, F = n + 1 e A = 2n. Aqui, n = 4.",
+     "São 4 vértices na base e 1 no topo: V = 4 + 1 = [[5]] vértices.",
+     "São 4 triângulos e 1 base: F = 4 + 1 = [[5]] faces.",
+     "São 4 arestas na base e 4 que sobem até o topo: A = 2 × 4 = [[8]] arestas. Confira com Euler: 5 + 5 = 8 + 2.",
+     "Resposta: V = 5, F = 5 e A = 8."
+    ]
+   },
+   {
+    "tipo": "atencao",
+    "erro": "Esquecer o + 2 na Relação de Euler, ou contar só as faces laterais e esquecer as bases.",
+    "certo": "Use V + F = A + 2. E conte também as bases: o prisma tem duas (n + 2 faces), e a pirâmide tem uma (n + 1 faces)."
+   },
+   {
+    "tipo": "guiado",
+    "questao": {
+     "tipo": "multipla_escolha",
+     "enunciado": "Um poliedro convexo possui 6 faces e 12 arestas. Quantos vértices ele tem?",
+     "alternativas": [
+      "6",
+      "8",
+      "10",
+      "14"
+     ],
+     "correta": "B",
+     "explicacao_acerto": "Isso mesmo! V + 6 = 12 + 2 = 14, então V = 8. É o caso do cubo.",
+     "explicacao_erro": "Troque F por 6 e A por 12: V + 6 = 12 + 2, ou V + 6 = 14. Tire 6 dos dois lados: V = 8.",
+     "explicacao_alternativas": {
+      "A": "O 6 aparece quando se esquece o + 2: V + 6 = 12. O certo é V + 6 = 12 + 2.",
+      "C": "O 10 é 12 − 2. Na Relação de Euler, some 2 às arestas e depois tire as 6 faces: 14 − 6.",
+      "D": "O 14 é A + 2, ou seja, vértices e faces juntos. Falta tirar as 6 faces."
+     }
+    },
+    "dica": "Pense comigo: na Relação de Euler, V + F = A + 2, que letras você já conhece? Quanto dá A + 2?"
+   }
+  ],
+  "ficha": {
+   "topicos": [
+    "Relação de Euler, para poliedros convexos: V + F = A + 2.",
+    "Prisma com base de n lados: V = 2n, F = n + 2, A = 3n.",
+    "Pirâmide com base de n lados: V = n + 1, F = n + 1, A = 2n."
+   ],
+   "exemplo": {
+    "enunciado": "Um prisma hexagonal (n = 6) tem quantas arestas?",
+    "resposta": "A = 3 × 6 = 18 arestas (6 em cada base + 6 laterais)."
+   },
+   "cuidado": "Cilindro, cone e esfera têm partes curvas. São corpos redondos, e não poliedros."
+  },
+  "leia_mais": [
+   "O suíço Leonhard Euler descobriu essa relação no século XVIII. Ela vale para todo poliedro convexo, da pirâmide de base triangular ao icosaedro, que tem 20 faces. Pegue uma caixa e confira: 8 vértices, 6 faces e 12 arestas.",
+   "Na pirâmide, o número de vértices é sempre igual ao de faces. Cada lado da base dá um vértice e uma face lateral. Depois, some o topo aos vértices e a base às faces."
+  ]
+ }
+]
