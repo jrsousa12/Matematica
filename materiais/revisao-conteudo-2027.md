@@ -7419,12 +7419,12 @@ Obs.: ____________________
 
 Classifique os números 0,444..., √25 e √7 em racional ou irracional.
 
-- 0,444... é uma dízima periódica (equivale a [[4/9]]), portanto é racional.
-- √25 = [[5]], que é inteiro (5/1), portanto é racional.
-- √7 ≈ [[2,645751...]] não tem raiz exata nem período, portanto é irracional.
+- Em 0,444..., o 4 se repete para sempre. É uma dízima periódica, igual a [[4/9]], então é racional.
+- √25 é o número positivo que, vezes ele mesmo, dá 25: √25 = [[5]]. Como 5 = 5/1, é racional.
+- Nenhum número inteiro ao quadrado dá 7. As casas de √7 ≈ [[2,645751...]] não acabam nem se repetem, então é irracional.
 - Resposta: 0,444... e √25 são racionais; √7 é irracional.
 
-**Exercício guiado:** Qual dos números abaixo é irracional? (dica: Verifique qual opção é uma raiz não exata que não pode virar fração.)
+**Exercício guiado:** Qual dos números abaixo é irracional? (dica: Pense comigo: quais dessas raízes dão um número exato? E o que as dízimas periódicas podem virar?)
 
 Obs.: ____________________
 
@@ -7876,21 +7876,21 @@ Obs.: ____________________
 
 Encontre a fração geratriz de 0,444...
 
-- Chamamos a dízima de x: x = [[0,444...]]
-- Como o período tem 1 algarismo (4), multiplicamos por 10: 10x = [[4,444...]]
-- Subtraímos as duas equações: 10x − x = 4,444... − 0,444... → 9x = [[4]]
-- Resposta: [[4/9]].
+- Chame a dízima de x: x = [[0,444...]]
+- Só o 4 se repete, então multiplique por 10 para andar uma casa: 10x = [[4,444...]]
+- Subtraia uma igualdade da outra. As casas que se repetem somem: 10x − x = 4,444... − 0,444... → 9x = [[4]]
+- Divida os dois lados por 9. Resposta: [[4/9]].
 
 **Exemplo 2 — Dízima periódica composta**
 
 Encontre a fração geratriz de 0,1666...
 
-- O algarismo 1 antes do período é o antiperíodo (1 casa) e o 6 é o período (1 casa).
-- No numerador, fazemos (parte até o primeiro período) menos (antiperíodo): 16 − 1 = [[15]].
-- No denominador, colocamos um 9 para o período e um 0 para o antiperíodo: [[90]].
-- Resposta: 15/90, que simplificada por 15 é [[1/6]].
+- Separe as partes depois da vírgula: o 1 aparece uma vez só (antiperíodo) e o 6 se repete (período).
+- Numerador: junte o antiperíodo com um período, 16, e tire o antiperíodo: 16 − 1 = [[15]].
+- Denominador: um 9 para o algarismo do período e um 0 para o do antiperíodo: [[90]].
+- Simplifique 15/90, dividindo os dois termos por 15. Resposta: [[1/6]].
 
-**Exercício guiado:** Qual é a fração geratriz irredutível de 0,666...? (dica: Coloque o algarismo que se repete sobre 9 e simplifique a fração.)
+**Exercício guiado:** Qual é a fração geratriz irredutível de 0,666...? (dica: Pense comigo: só o 6 se repete. Que número vai no denominador? Depois, dá para simplificar a fração?)
 
 Obs.: ____________________
 
@@ -8340,21 +8340,21 @@ Obs.: ____________________
 
 Simplifique (2³ × 2⁵) ÷ 2⁴ e calcule 3⁻².
 
-- Na multiplicação de mesma base, somamos os expoentes: 2³ × 2⁵ = 2^[[8]].
-- Na divisão de mesma base, subtraímos: 2⁸ ÷ 2⁴ = 2^[[4]] = [[16]].
-- No expoente negativo, invertemos a base: 3⁻² = 1 / 3² = [[1/9]].
+- As bases são iguais. Na multiplicação, some os expoentes, 3 + 5: 2³ × 2⁵ = 2^[[8]].
+- Na divisão, subtraia os expoentes, 8 − 4: 2⁸ ÷ 2⁴ = 2^[[4]] = [[16]].
+- O expoente negativo inverte a base: 3⁻² = 1 / 3² = [[1/9]].
 - Resposta: 16 e 1/9.
 
 **Exemplo 2 — Simplificando radicais**
 
 Simplifique √50 e calcule 3√2 + 5√2.
 
-- Fatoramos 50 procurando um quadrado perfeito: 50 = [[25]] × 2.
-- Tiramos a raiz de 25: √50 = √25 × √2 = [[5]]√2.
-- Somamos radicais semelhantes: 3√2 + 5√2 = [[8]]√2.
+- Procure um quadrado perfeito que divida 50. O maior deles é o 25: 50 = [[25]] × 2.
+- O 25 tem raiz exata, então sai da raiz como 5: √50 = √25 × √2 = [[5]]√2.
+- Raízes iguais se juntam como termos com a mesma letra, 3 + 5: 3√2 + 5√2 = [[8]]√2.
 - Resposta: 5√2 e 8√2.
 
-**Exercício guiado:** Qual é o valor de 5⁰ + 2⁻³? (dica: Lembre que todo número diferente de zero elevado a 0 vale 1, e expoente negativo inverte a base.)
+**Exercício guiado:** Qual é o valor de 5⁰ + 2⁻³? (dica: Pense comigo: quanto vale um número diferente de zero elevado a 0? E o que o expoente negativo faz com a base?)
 
 Obs.: ____________________
 
@@ -8980,19 +8980,19 @@ Obs.: ____________________
 
 Converta 2,4 km para metros e 350 mL para litros.
 
-- Como 1 km = 1.000 m, multiplicamos por 1.000: 2,4 × 1.000 = [[2.400]] m.
-- Como 1 L = 1.000 mL, dividimos por 1.000: 350 ÷ 1.000 = [[0,35]] L.
+- O metro é menor que o quilômetro, então multiplique. Como 1 km = 1.000 m: 2,4 × 1.000 = [[2.400]] m.
+- O litro é maior que o mililitro, então divida. Como 1 L = 1.000 mL: 350 ÷ 1.000 = [[0,35]] L.
 - Resposta: 2.400 m e 0,35 L.
 
 **Exemplo 2 — Área, volume e tempo**
 
 Converta 3 m² para cm² e 1,5 h para minutos.
 
-- Em área, cada degrau vale 100: de m² para cm² são 2 degraus (×10.000): 3 × 10.000 = [[30.000]] cm².
-- Em tempo, 1 hora tem 60 minutos: 1,5 × 60 = [[90]] min (1 h e 30 min).
+- Um quadrado de 1 m de lado tem 100 cm por 100 cm, que são 10.000 cm². Então 3 × 10.000 = [[30.000]] cm².
+- Cada hora tem 60 minutos: 1,5 × 60 = [[90]] min, que é 1 h e 30 min.
 - Resposta: 30.000 cm² e 90 min.
 
-**Exercício guiado:** Uma caixa-d'água tem capacidade de 2 m³. Quantos litros de água cabem nela? (dica: Lembre que 1 metro cúbico (m³) comporta exatamente 1.000 litros.)
+**Exercício guiado:** Uma caixa-d'água tem capacidade de 2 m³. Quantos litros de água cabem nela? (dica: Pense comigo: em 1 metro cúbico cabem 1.000 litros. E em 2 metros cúbicos?)
 
 Obs.: ____________________
 
@@ -11421,20 +11421,20 @@ Obs.: ____________________
 
 Um estacionamento cobra R$ 8,00 fixos mais R$ 3,00 por hora. Lucas quer gastar no máximo R$ 26,00. Qual sentença modela o problema?
 
-- Chamamos de x o número de horas estacionadas.
-- O valor total pago é [[8 + 3x]].
-- 'No máximo R$ 26,00' significa menor ou igual a 26 ([[≤]] 26).
+- O que não sabemos é o tempo. Chame de x o número de horas.
+- São 8 reais fixos mais 3 reais por hora. O valor total é [[8 + 3x]].
+- “No máximo R$ 26,00” quer dizer que pode ser 26 ou menos ([[≤]] 26).
 - Resposta: 8 + 3x ≤ 26.
 
 **Exemplo 2 — Montando um sistema de equações**
 
 Em um pacote há 20 moedas, entre moedas de R$ 0,50 (x) e R$ 1,00 (y), totalizando R$ 14,00. Monte o sistema.
 
-- A quantidade total de moedas gera a 1ª equação: [[x + y = 20]].
-- O valor total em reais gera a 2ª equação: [[0,50x + 1,00y = 14]].
+- Comece pela quantidade. São 20 moedas, juntando os dois tipos: [[x + y = 20]].
+- Agora o dinheiro. Multiplique cada quantidade pelo valor da moeda: [[0,50x + 1,00y = 14]].
 - Resposta: { x + y = 20 ; 0,5x + y = 14 }.
 
-**Exercício guiado:** O dobro de um número x somado com 7 é igual ao próprio número aumentado de 19. Qual equação representa essa situação? (dica: Leia por partes: 'dobro de x' = 2x, 'aumentado de 19' = x + 19.)
+**Exercício guiado:** O dobro de um número x somado com 7 é igual ao próprio número aumentado de 19. Qual equação representa essa situação? (dica: Pense comigo: como se escreve o dobro de x? E o próprio número aumentado de 19?)
 
 Obs.: ____________________
 

@@ -296,6 +296,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, app 3.3.16 e painel 1.22.14 (`teste`):** lote 2 da revisão das lições do 2º ao 4º bimestre (9N1.3, 9N1.10, 9N1.6, 9M2.1 e 9A1.2), aprovado pelo professor.
 - **29/12, app 3.3.15 e painel 1.22.13 (`teste`):** lote 1 da revisão das lições do 2º bimestre (9A2.2, 9A1.4, 9A1.3 e 9A1.1), aprovado pelo professor.
 - **29/12, app 3.3.14 (`teste`):** símbolos de Álgebra, Medidas, Geometria e Estatística no padrão detalhado, aprovados pelo professor; os 59 completos, um arquivo por área e as peças em `simbolos-pecas.js`.
 - **29/12, app 3.3.13 (`teste`):** símbolos das 15 habilidades de Números redesenhados com sombra, brilho e linha fina, e a Lua do perfil consertada (os dois arcos eram iguais e o desenho sumia), aprovados pelo professor.
