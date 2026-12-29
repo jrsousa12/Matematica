@@ -16134,20 +16134,20 @@ Obs.: ____________________
 
 Observe uma janela retangular: como são as retas dos dois lados opostos e as dos dois lados vizinhos?
 
-- Os lados opostos (topo e base) mantêm sempre a mesma distância e nunca se encontram: são [[paralelos]].
-- Os lados vizinhos (topo e lateral) se encontram no canto formando um ângulo reto ([[90°]]).
-- Retas que formam 90° são chamadas de [[perpendiculares]].
-- Resposta: Lados opostos são paralelos; lados vizinhos são perpendiculares.
+- O topo e a base da janela ficam sempre à mesma distância e nunca se encontram: são [[paralelos]].
+- O topo e a lateral se encontram no canto e formam um ângulo reto, de [[90°]].
+- Retas que se cruzam formando 90° são [[perpendiculares]].
+- Resposta: lados opostos são paralelos; lados vizinhos são perpendiculares.
 
 **Exemplo 2 — Ângulos em retas concorrentes**
 
 Duas retas concorrentes formam um ângulo agudo de 50°. Qual é a medida dos outros três ângulos?
 
-- O ângulo oposto pelo vértice (OPV) tem a mesma medida: [[50°]].
-- Os ângulos vizinhos (suplementares) somam 180°: 180° − 50° = [[130°]].
-- Resposta: Os outros três ângulos medem 50°, 130° e 130°.
+- No cruzamento, o ângulo que fica de frente para o de 50° é oposto pelo vértice (OPV) e tem a mesma medida: [[50°]].
+- O ângulo vizinho completa uma linha reta com ele, então os dois somam 180°: 180° − 50° = [[130°]]. O que fica de frente para esse também mede 130°.
+- Resposta: os outros três ângulos medem 50°, 130° e 130°.
 
-**Exercício guiado:** Duas retas r e s pertencem ao mesmo plano e formam entre si um ângulo de 90°. Como elas são classificadas? (dica: Lembre qual nome especial recebem as retas concorrentes que formam ângulo reto.)
+**Exercício guiado:** Duas retas r e s pertencem ao mesmo plano e formam entre si um ângulo de 90°. Como elas são classificadas? (dica: Pense comigo: essas retas se cruzam? Que nome recebem as retas que se cruzam formando um ângulo reto?)
 
 Obs.: ____________________
 
@@ -16641,21 +16641,21 @@ Obs.: ____________________
 
 Duas paralelas são cortadas por uma transversal. Um dos ângulos agudos mede 65°. Qual é a medida de um ângulo obtuso formado?
 
-- Todos os 4 ângulos agudos têm a mesma medida: [[65°]] (correspondentes, alternos ou OPV).
-- Qualquer ângulo obtuso é suplementar ao agudo, ou seja, soma [[180°]] com ele.
-- Calculamos: 180° − 65° = [[115°]].
+- Entre paralelas, os 4 ângulos agudos são iguais. Todos medem [[65°]].
+- Um ângulo agudo e um obtuso vizinhos formam uma linha reta, então somam [[180°]].
+- Tire o agudo de 180°: 180° − 65° = [[115°]].
 - Resposta: 115°.
 
 **Exemplo 2 — Equação com alternos internos**
 
 Dois ângulos alternos internos entre paralelas medem (3x + 10)° e (5x − 30)°. Calcule x.
 
-- Ângulos alternos internos (formato de 'Z') são [[iguais]].
-- Igualamos as expressões: 5x − 30 = 3x + 10 → 2x = [[40]].
-- Dividimos por 2: x = [[20]]°.
-- Resposta: x = 20 (cada ângulo mede 70°).
+- Os alternos internos ficam entre as paralelas, um de cada lado da transversal, como nos cantos de um “Z”. Eles são [[iguais]].
+- Então iguale as medidas: 5x − 30 = 3x + 10 → 2x = [[40]].
+- Divida os dois lados por 2: x = [[20]].
+- Resposta: x = 20. Confira: 3 · 20 + 10 = 70 e 5 · 20 − 30 = 70. Cada ângulo mede 70°.
 
-**Exercício guiado:** Duas retas paralelas cortadas por uma transversal formam dois ângulos colaterais internos medindo x e 112°. Qual é o valor de x? (dica: Ângulos colaterais internos ficam do mesmo lado da transversal e dentro das paralelas: eles somam 180°.)
+**Exercício guiado:** Duas retas paralelas cortadas por uma transversal formam dois ângulos colaterais internos medindo x e 112°. Qual é o valor de x? (dica: Pense comigo: os dois ângulos ficam entre as paralelas e do mesmo lado da transversal. Eles são iguais ou somam 180°?)
 
 Obs.: ____________________
 
@@ -17122,20 +17122,20 @@ Obs.: ____________________
 
 Um triângulo tem dois ângulos internos medindo 48° e 72°. Quanto mede o terceiro ângulo?
 
-- Somamos os dois ângulos conhecidos: 48° + 72° = [[120°]].
-- Subtraímos de 180°: 180° − 120° = [[60°]].
+- Some os dois ângulos que você já conhece: 48° + 72° = [[120°]].
+- Os três juntos dão 180°. Veja quanto falta: 180° − 120° = [[60°]].
 - Resposta: 60°.
 
 **Exemplo 2 — Condição de existência**
 
 É possível construir um triângulo com lados medindo 4 cm, 5 cm e 10 cm?
 
-- Testamos se o maior lado é menor que a soma dos outros dois.
-- Soma dos menores: 4 + 5 = [[9]] cm.
-- Como 10 cm é [[maior]] que 9 cm, os lados menores não alcançam para fechar o triângulo.
-- Resposta: Não é possível formar um triângulo.
+- Compare o maior lado, 10 cm, com a soma dos outros dois.
+- Some os dois menores: 4 + 5 = [[9]] cm.
+- O lado de 10 cm é [[maior]] que 9 cm. Mesmo esticados em linha reta, os dois menores não chegam de uma ponta à outra.
+- Resposta: não é possível formar um triângulo.
 
-**Exercício guiado:** Qual dos conjuntos de medidas abaixo pode formar um triângulo? (dica: Some os dois menores lados e veja se o resultado é estritamente maior que o maior lado.)
+**Exercício guiado:** Qual dos conjuntos de medidas abaixo pode formar um triângulo? (dica: Pense comigo: em cada opção, some os dois lados menores. Em qual delas a soma passa do lado maior?)
 
 Obs.: ____________________
 
@@ -17609,20 +17609,20 @@ Obs.: ____________________
 
 Um triângulo tem dois lados de 5 cm e seus ângulos são 45°, 45° e 90°. Como ele se classifica?
 
-- Quanto aos lados, tem dois lados iguais (5 cm e 5 cm): é [[isósceles]].
-- Quanto aos ângulos, possui um ângulo reto ([[90°]]): é [[retângulo]].
-- Resposta: É um triângulo isósceles e retângulo.
+- Olhe os lados. Dois são iguais (5 cm e 5 cm), então ele é [[isósceles]].
+- Agora olhe os ângulos. Um deles é reto ([[90°]]), então ele é [[retângulo]].
+- Resposta: é um triângulo isósceles e retângulo.
 
 **Exemplo 2 — Diferenciando quadriláteros**
 
 Qual é a diferença entre losango, retângulo e quadrado?
 
-- O [[losango]] tem os 4 lados iguais (mas seus ângulos não precisam ser 90°).
-- O [[retângulo]] tem os 4 ângulos retos de 90° (mas seus lados vizinhos podem ser diferentes).
-- O [[quadrado]] reúne as duas coisas: 4 lados iguais E 4 ângulos de 90°.
-- Resposta: Todo quadrado é retângulo e losango ao mesmo tempo.
+- O [[losango]] tem os 4 lados iguais. Os ângulos dele não precisam ser de 90°.
+- O [[retângulo]] tem os 4 ângulos de 90°. Os lados vizinhos dele podem ser diferentes.
+- O [[quadrado]] tem as duas coisas: 4 lados iguais e 4 ângulos de 90°.
+- Resposta: por isso, todo quadrado é também um retângulo e um losango.
 
-**Exercício guiado:** Um triângulo tem ângulos internos medindo 35°, 45° e 100° e todos os três lados com medidas diferentes. Como ele é classificado? (dica: Olhe para o maior ângulo (100° > 90°) e para o fato de os três lados serem diferentes.)
+**Exercício guiado:** Um triângulo tem ângulos internos medindo 35°, 45° e 100° e todos os três lados com medidas diferentes. Como ele é classificado? (dica: Pense comigo: os três lados são diferentes. Que nome isso dá? E o ângulo de 100° é maior ou menor que o reto?)
 
 Obs.: ____________________
 
@@ -18100,21 +18100,21 @@ Obs.: ____________________
 
 Entre o retângulo (lados 4 cm e 6 cm), o losango (ângulos 60° e 120°) e o quadrado, qual é regular?
 
-- O retângulo tem ângulos iguais (90°), mas lados diferentes: [[não regular]].
-- O losango tem lados iguais, mas ângulos diferentes: [[não regular]].
-- O [[quadrado]] tem os 4 lados iguais e os 4 ângulos iguais (90°): é [[regular]].
-- Resposta: Apenas o quadrado é um polígono regular.
+- O retângulo tem os 4 ângulos de 90°, mas os lados são diferentes, 4 cm e 6 cm: [[não regular]].
+- O losango tem os 4 lados iguais, mas os ângulos são diferentes, 60° e 120°: [[não regular]].
+- O [[quadrado]] tem os 4 lados iguais e os 4 ângulos de 90°: é [[regular]].
+- Resposta: só o quadrado é regular.
 
 **Exemplo 2 — Diagonais de um polígono**
 
 Quantas diagonais possui um hexágono (n = 6 lados)?
 
-- Usamos a fórmula d = n(n − 3) ÷ 2.
-- Substituímos n = 6: d = 6·(6 − 3) ÷ 2 = 6·[[3]] ÷ 2.
-- Calculamos: 18 ÷ 2 = [[9]] diagonais.
+- De cada vértice saem n − 3 diagonais, porque ele não se liga a si mesmo nem aos dois vizinhos. A fórmula é d = n(n − 3) ÷ 2.
+- Troque n por 6: d = 6·(6 − 3) ÷ 2 = 6·[[3]] ÷ 2.
+- Dividimos por 2 porque cada diagonal foi contada nas duas pontas: 18 ÷ 2 = [[9]] diagonais.
 - Resposta: 9 diagonais.
 
-**Exercício guiado:** Qual dos polígonos abaixo é sempre um polígono regular? (dica: Procure a figura que garante ao mesmo tempo todos os lados iguais e todos os ângulos iguais.)
+**Exercício guiado:** Qual dos polígonos abaixo é sempre um polígono regular? (dica: Pense comigo: qual dessas figuras tem sempre todos os lados iguais e também todos os ângulos iguais?)
 
 Obs.: ____________________
 
@@ -18549,19 +18549,19 @@ Obs.: ____________________
 
 Qual é a medida de cada ângulo interno de um pentágono regular (n = 5)?
 
-- Calculamos a soma dos ângulos internos: Sᵢ = (5 − 2) × 180° = 3 × 180° = [[540°]].
-- Como o pentágono é regular, os 5 ângulos são iguais: 540° ÷ 5 = [[108°]].
-- Resposta: Cada ângulo interno mede 108°.
+- O pentágono pode ser dividido em 5 − 2 = 3 triângulos: Sᵢ = (5 − 2) × 180° = 3 × 180° = [[540°]].
+- Ele é regular, então os 5 ângulos são iguais. Divida a soma por 5: 540° ÷ 5 = [[108°]].
+- Resposta: cada ângulo interno mede 108°.
 
 **Exemplo 2 — Usando bissetriz e altura no triângulo**
 
 Em um triângulo ABC, o ângulo Â mede 70° e traçamos a bissetriz AD. Quanto mede cada metade do ângulo Â?
 
-- A [[bissetriz]] divide o ângulo do vértice exatamente ao meio.
-- Calculamos: 70° ÷ 2 = [[35°]].
-- Resposta: Cada metade mede 35°.
+- A [[bissetriz]] sai do vértice e divide o ângulo em duas partes iguais.
+- Então divida a medida por 2: 70° ÷ 2 = [[35°]].
+- Resposta: cada metade mede 35°.
 
-**Exercício guiado:** Qual é a soma dos ângulos internos de um hexágono (6 lados)? (dica: Aplique a fórmula Sᵢ = (n − 2) × 180° usando n = 6.)
+**Exercício guiado:** Qual é a soma dos ângulos internos de um hexágono (6 lados)? (dica: Pense comigo: em quantos triângulos dá para dividir um hexágono, partindo de um só vértice? Cada triângulo tem 180°.)
 
 Obs.: ____________________
 
