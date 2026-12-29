@@ -118,7 +118,7 @@
     },
     "uso": "pratica",
     "ativa": true,
-    "enunciado": "Um terreno quadrado tem área de <strong>20 m²</strong>. A medida do lado desse terreno, em metros, é representada por um número:",
+    "enunciado": "A figura mostra um terreno quadrado, com a sua área. A medida do lado desse terreno, em metros, é representada por um número:",
     "alternativas": [
       "irracional, entre 4 e 5.",
       "racional inteiro, igual a 10.",
@@ -132,6 +132,19 @@
       "B": "10 × 10 = 100 m², não 20 m².",
       "C": "4,5² = 20,25, que é maior que 20.",
       "D": "5² = 25 já ultrapassa 20."
+    },
+    "figura": {
+      "molde": "raizes",
+      "dados": {
+        "itens": [
+          {
+            "tipo": "quadrado",
+            "medida": 20,
+            "unidade": "m",
+            "lado": "?"
+          }
+        ]
+      }
     }
   },
   {

@@ -49,3 +49,7 @@ Gabarito (não muda): A) irracional, entre 4 e 5.
 - 9N1.3_q069
 - 9N1.3_q070
 - 9N1.3_q085
+
+
+---
+**Aprovado em 2026-12-29:** 1 questões ganharam figura.

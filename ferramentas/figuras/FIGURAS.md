@@ -39,7 +39,7 @@ Exemplo: `{"molde":"reta_numerica","dados":{"inicio":-2,"fim":3,"passo":1,"subdi
 
 ## Radiciação
 
-### `raizes` (9N1.6; usado 10x; impressão f324b4ad)
+### `raizes` (9N1.6; usado 11x; impressão f324b4ad)
 
 Um ou dois quadrados (área) ou cubos (volume), em escala, com a medida dentro e o lado ou a aresta embaixo: raiz quadrada e raiz cúbica.
 
