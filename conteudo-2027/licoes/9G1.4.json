@@ -1,78 +1,100 @@
 [
- {
-  "id": "9G1.4_l01",
-  "habilidade": "9G1.4",
-  "titulo": "Polígonos regulares e não regulares",
-  "telas": [
-   {
-    "tipo": "ideia",
-    "texto": "Um polígono é regular quando cumpre duas condições ao mesmo tempo: todos os lados são iguais e todos os ângulos internos são iguais. Se falhar uma delas, ele não é regular."
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 1 — Identificando polígonos regulares",
-    "enunciado": "Entre o retângulo (lados 4 cm e 6 cm), o losango (ângulos 60° e 120°) e o quadrado, qual é regular?",
-    "passos": [
-     "O retângulo tem os 4 ângulos de 90°, mas os lados são diferentes, 4 cm e 6 cm: [[não regular]].",
-     "O losango tem os 4 lados iguais, mas os ângulos são diferentes, 60° e 120°: [[não regular]].",
-     "O [[quadrado]] tem os 4 lados iguais e os 4 ângulos de 90°: é [[regular]].",
-     "Resposta: só o quadrado é regular."
-    ]
-   },
-   {
-    "tipo": "exemplo",
-    "titulo": "Exemplo 2 — Diagonais de um polígono",
-    "enunciado": "Quantas diagonais possui um hexágono (n = 6 lados)?",
-    "passos": [
-     "De cada vértice saem n − 3 diagonais, porque ele não se liga a si mesmo nem aos dois vizinhos. A fórmula é d = n(n − 3) ÷ 2.",
-     "Troque n por 6: d = 6·(6 − 3) ÷ 2 = 6·[[3]] ÷ 2.",
-     "Dividimos por 2 porque cada diagonal foi contada nas duas pontas: 18 ÷ 2 = [[9]] diagonais.",
-     "Resposta: 9 diagonais."
-    ]
-   },
-   {
-    "tipo": "atencao",
-    "erro": "Achar que basta ter todos os lados iguais, como o losango, ou todos os ângulos iguais, como o retângulo.",
-    "certo": "O polígono regular precisa das duas condições juntas: lados iguais e ângulos iguais."
-   },
-   {
-    "tipo": "guiado",
-    "questao": {
-     "tipo": "multipla_escolha",
-     "enunciado": "Qual dos polígonos abaixo é sempre um <strong>polígono regular</strong>?",
-     "alternativas": [
-      "Triângulo isósceles",
-      "Losango qualquer",
-      "Retângulo qualquer",
-      "Triângulo equilátero"
-     ],
-     "correta": "D",
-     "explicacao_acerto": "Isso mesmo! Todo triângulo equilátero tem 3 lados iguais e 3 ângulos de 60°.",
-     "explicacao_erro": "Procure a figura que cumpre sempre as duas condições. O triângulo equilátero tem 3 lados iguais e 3 ângulos de 60°.",
-     "explicacao_alternativas": {
-      "A": "O isósceles só precisa ter dois lados iguais. O terceiro pode ser diferente.",
-      "B": "O losango tem lados iguais, mas os ângulos podem ser diferentes, como 60° e 120°.",
-      "C": "O retângulo tem ângulos iguais, mas os lados vizinhos podem ser diferentes."
-     }
+  {
+    "id": "9G1.4_l01",
+    "habilidade": "9G1.4",
+    "titulo": "Polígonos regulares e não regulares",
+    "telas": [
+      {
+        "tipo": "ideia",
+        "texto": "Um polígono é regular quando cumpre duas condições ao mesmo tempo: todos os lados são iguais e todos os ângulos internos são iguais. Se falhar uma delas, ele não é regular.",
+        "figura": {
+          "molde": "lado_a_lado",
+          "dados": {
+            "esquerda": {
+              "molde": "poligono",
+              "dados": {
+                "lados": 5
+              }
+            },
+            "direita": {
+              "molde": "poligono",
+              "dados": {
+                "lados": 5,
+                "regular": false
+              }
+            },
+            "rotuloEsquerda": "Regular",
+            "rotuloDireita": "Não regular",
+            "empilhado": true
+          },
+          "descricao": "Dois pentágonos: o da esquerda tem todos os lados e ângulos iguais, é regular; o da direita não é regular."
+        }
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 1 — Identificando polígonos regulares",
+        "enunciado": "Entre o retângulo (lados 4 cm e 6 cm), o losango (ângulos 60° e 120°) e o quadrado, qual é regular?",
+        "passos": [
+          "O retângulo tem os 4 ângulos de 90°, mas os lados são diferentes, 4 cm e 6 cm: [[não regular]].",
+          "O losango tem os 4 lados iguais, mas os ângulos são diferentes, 60° e 120°: [[não regular]].",
+          "O [[quadrado]] tem os 4 lados iguais e os 4 ângulos de 90°: é [[regular]].",
+          "Resposta: só o quadrado é regular."
+        ]
+      },
+      {
+        "tipo": "exemplo",
+        "titulo": "Exemplo 2 — Diagonais de um polígono",
+        "enunciado": "Quantas diagonais possui um hexágono (n = 6 lados)?",
+        "passos": [
+          "De cada vértice saem n − 3 diagonais, porque ele não se liga a si mesmo nem aos dois vizinhos. A fórmula é d = n(n − 3) ÷ 2.",
+          "Troque n por 6: d = 6·(6 − 3) ÷ 2 = 6·[[3]] ÷ 2.",
+          "Dividimos por 2 porque cada diagonal foi contada nas duas pontas: 18 ÷ 2 = [[9]] diagonais.",
+          "Resposta: 9 diagonais."
+        ]
+      },
+      {
+        "tipo": "atencao",
+        "erro": "Achar que basta ter todos os lados iguais, como o losango, ou todos os ângulos iguais, como o retângulo.",
+        "certo": "O polígono regular precisa das duas condições juntas: lados iguais e ângulos iguais."
+      },
+      {
+        "tipo": "guiado",
+        "questao": {
+          "tipo": "multipla_escolha",
+          "enunciado": "Qual dos polígonos abaixo é sempre um <strong>polígono regular</strong>?",
+          "alternativas": [
+            "Triângulo isósceles",
+            "Losango qualquer",
+            "Retângulo qualquer",
+            "Triângulo equilátero"
+          ],
+          "correta": "D",
+          "explicacao_acerto": "Isso mesmo! Todo triângulo equilátero tem 3 lados iguais e 3 ângulos de 60°.",
+          "explicacao_erro": "Procure a figura que cumpre sempre as duas condições. O triângulo equilátero tem 3 lados iguais e 3 ângulos de 60°.",
+          "explicacao_alternativas": {
+            "A": "O isósceles só precisa ter dois lados iguais. O terceiro pode ser diferente.",
+            "B": "O losango tem lados iguais, mas os ângulos podem ser diferentes, como 60° e 120°.",
+            "C": "O retângulo tem ângulos iguais, mas os lados vizinhos podem ser diferentes."
+          }
+        },
+        "dica": "Pense comigo: qual dessas figuras tem sempre todos os lados iguais e também todos os ângulos iguais?"
+      }
+    ],
+    "ficha": {
+      "topicos": [
+        "Polígono regular: todos os lados iguais e todos os ângulos iguais.",
+        "Nomes pelo número de lados: 3 triângulo, 4 quadrilátero, 5 pentágono, 6 hexágono, 8 octógono, 10 decágono.",
+        "Diagonais de um polígono convexo de n lados: d = n(n − 3) ÷ 2."
+      ],
+      "exemplo": {
+        "enunciado": "Quantas diagonais tem um pentágono (n = 5)?",
+        "resposta": "d = 5·(5 − 3) ÷ 2 = 10 ÷ 2 = 5 diagonais."
+      },
+      "cuidado": "O círculo não é polígono. Polígonos só têm lados retos."
     },
-    "dica": "Pense comigo: qual dessas figuras tem sempre todos os lados iguais e também todos os ângulos iguais?"
-   }
-  ],
-  "ficha": {
-   "topicos": [
-    "Polígono regular: todos os lados iguais e todos os ângulos iguais.",
-    "Nomes pelo número de lados: 3 triângulo, 4 quadrilátero, 5 pentágono, 6 hexágono, 8 octógono, 10 decágono.",
-    "Diagonais de um polígono convexo de n lados: d = n(n − 3) ÷ 2."
-   ],
-   "exemplo": {
-    "enunciado": "Quantas diagonais tem um pentágono (n = 5)?",
-    "resposta": "d = 5·(5 − 3) ÷ 2 = 10 ÷ 2 = 5 diagonais."
-   },
-   "cuidado": "O círculo não é polígono. Polígonos só têm lados retos."
-  },
-  "leia_mais": [
-   "As abelhas fazem os favos com a forma de hexágonos. Eles se encaixam sem deixar buracos e, para guardar a mesma quantidade de mel, gastam menos cera do que quadrados ou triângulos.",
-   "Ligue o centro de um polígono regular a todos os vértices. Ele fica dividido em triângulos isósceles iguais, um para cada lado. No hexágono regular, os 6 triângulos são até equiláteros."
-  ]
- }
+    "leia_mais": [
+      "As abelhas fazem os favos com a forma de hexágonos. Eles se encaixam sem deixar buracos e, para guardar a mesma quantidade de mel, gastam menos cera do que quadrados ou triângulos.",
+      "Ligue o centro de um polígono regular a todos os vértices. Ele fica dividido em triângulos isósceles iguais, um para cada lado. No hexágono regular, os 6 triângulos são até equiláteros."
+    ]
+  }
 ]

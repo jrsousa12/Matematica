@@ -297,6 +297,9 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, app 3.3.26 e painel 1.22.24 (`teste`):** figuras nas 14 lições do 4º bimestre, na primeira tela, aprovadas pelo professor.
+- **29/12, app 3.3.25 e painel 1.22.23 (`teste`):** figuras nas 17 lições do 3º bimestre, na primeira tela, aprovadas pelo professor.
+- **29/12, app 3.3.24 e painel 1.22.22 passados ao `main` (`2fbba4d`), por ordem do professor:** 80 testes de tela e 100% de cobertura. O `e2e-cantos-2` oscilou: "Moda" e "Amplitude", do Qual é?, têm as mesmas opções e o teste confundia as duas; agora os testes acham o item também pela pista (`tests/item-das-pistas.mjs`).
 - **29/12, app 3.3.24 e painel 1.22.22 (`teste`):** lote 10 da revisão das lições do 2º ao 4º bimestre (o último do ano: 9E1.1, 9E1.3, 9E2.3 e 9E2.2), aprovado pelo professor.
 - **29/12, app 3.3.23 e painel 1.22.21 (`teste`):** lote 9 da revisão das lições do 2º ao 4º bimestre (o 2º do 4º bimestre: 9A2.5, 9A1.6, 9A1.7, com o título do exemplo 1 corrigido, 9A2.4 e 9G2.2), aprovado pelo professor.
 - **29/12, app 3.3.22 e painel 1.22.20 (`teste`):** lote 8 da revisão das lições do 2º ao 4º bimestre (o 1º do 4º bimestre: 9G2.8, 9G1.1, 9G2.1, 9A1.5 e 9A1.8), aprovado pelo professor.
