@@ -1,6 +1,6 @@
 // Ponta a ponta do acabamento da tela Início (29/12/2026): a barra de cima para abaixo da faixa de teste ao rolar, o nível
 // aparece uma vez só, os stories ficam no centro quando são poucos, "Continue de onde parou" tem o botão no cartão
-// e a fala do astronauta ocupa o lugar dela, sem vazio nem sobreposição. Sobe o próprio servidor do app de teste.
+// e a fala do astronauta passa por cima dos outros itens, sem deixar vazio. Sobe o próprio servidor do app de teste.
 // Uso: node tests/e2e-inicio.mjs [--fotos]  (fotos em ferramentas/saida/fotos-inicio/)
 import { mkdirSync } from 'node:fs';
 import { chromium, conferidor, novaPessoa, servirTester } from './auxiliar-e2e.mjs';
@@ -28,9 +28,9 @@ for (const [largura, esquema] of [[320, 'light'], [384, 'dark']]) {
   ok(Math.abs((nivel.y + nivel.fim) - (xp.y + xp.fim)) < 6 && nivel.dir <= xp.x, `${nome}: nível e XP na mesma linha`);
   ok(await page.locator('.trilha-topo__nota .pilula--chama').count() === 1, `${nome}: os dias ficam junto do aviso da sequência`);
 
-  // Fala do astronauta: fica na tela, no lugar dela
+  // Fala do astronauta: por cima dos outros itens, sem reservar espaço; a trilha começa logo abaixo das missões
   const missoes = await caixa(page, '.missoes-cartao'), fala = await caixa(page, '.fala'), balao = await caixa(page, '.no__balao-miolo');
-  ok(fala.y >= missoes.fim + 8 && fala.y <= missoes.fim + 40, `${nome}: a fala começa logo abaixo das missões, sem vazio (${Math.round(fala.y - missoes.fim)} px)`);
+  ok(balao.y >= missoes.fim + 6 && balao.y <= missoes.fim + 30, `${nome}: a trilha começa logo abaixo das missões, sem vazio (${Math.round(balao.y - missoes.fim)} px)`);
   ok(fala.fim <= balao.y + 1, `${nome}: a fala não encosta no botão da bolinha`);
 
   // Ao rolar, a barra de cima para logo abaixo da faixa vermelha (que cabe em uma linha)
