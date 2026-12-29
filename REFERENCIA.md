@@ -297,6 +297,7 @@ e, opcional em qualquer tipo, `figura: { molde, dados, descricao? }` do motor de
 ## Histórico (já feito, para consulta)
 
 **Dezembro de 2026, do mais novo para o mais antigo (uma linha por etapa; as novas entram aqui em cima):**
+- **29/12, app 3.3.28 e painel 1.22.25 passados ao `main` (`b2ce3b2`), por ordem do professor:** 81 de 81 testes de tela e 100% de cobertura.
 - **29/12, app 3.3.28 (`teste`):** sete ajustes na tela Início (barra de cima sob a faixa de teste, nível repetido, stories, botão Continuar no cartão e vazio da fala do astronauta), aprovados pelo professor; teste novo `e2e-inicio.mjs`.
 - **29/12, app 3.3.27 e painel 1.22.25 (`teste`):** figura na `9N1.3_q005` (terreno quadrado de 20 m²), aprovada pelo professor; as 59 habilidades cumprem a meta de apoio visual.
 - **29/12, app 3.3.26 e painel 1.22.24 passados ao `main` (`3edd971`), por ordem do professor:** 80 de 80 testes de tela e 100% de cobertura.
